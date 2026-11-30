@@ -2,9 +2,11 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishButton, EnglishEmptyState } from "../components/english/EnglishUi";
-import Card from "../components/ui/Card";
+import { Card, Modal } from "../components/ui";
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { loadAiSettings } from "../features/english/aiSettings";
+import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
+import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import {
   loadLastNovelChapterId,
   loadNovelChapter,
@@ -45,11 +47,7 @@ interface PendingSelection {
   y: number;
 }
 
-const FONT_SIZES = [
-  { label: "小", size: 16, lineHeight: 1.72 },
-  { label: "中", size: 18, lineHeight: 1.75 },
-  { label: "大", size: 20, lineHeight: 1.82 },
-] as const;
+const DUAL_GAP_TARGET = 68;
 
 export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate?: unknown }) {
   const [novelIndex, setNovelIndex] = useState<NovelIndex | null>(null);
@@ -57,8 +55,14 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
   const [chapter, setChapter] = useState<NovelChapterContent | null>(null);
   const [loading, setLoading] = useState(true);
 
-  const [fontIdx, setFontIdx] = useState(1);
+  const [fontIdx, setFontIdx] = useState(0);
+  const [dualPage, setDualPage] = useState(false);
+  const [spreadPage, setSpreadPage] = useState(0);
+  const [bookFlip, setBookFlip] = useState<{ dir: "next" | "prev"; key: number } | null>(null);
+  const [spreadLayout, setSpreadLayout] = useState({ cardWidth: 0, width: 0, height: 0, numCols: 2, totalSpreads: 1 });
   const [immersive, setImmersive] = useState(false);
+  const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
+  const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
   const [openVolumes, setOpenVolumes] = useState<Set<string>>(() => new Set(["vol-1"]));
   const [mobileTocOpen, setMobileTocOpen] = useState(false);
   const [showStudyGuide, setShowStudyGuide] = useState(false);
@@ -90,15 +94,20 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
 
   const [audioBusy, setAudioBusy] = useState(false);
   const [playingAudio, setPlayingAudio] = useState(false);
+  const [hasChapterAudio, setHasChapterAudio] = useState(false);
   const [audioMessage, setAudioMessage] = useState("");
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const audioUrlRef = useRef<string | null>(null);
   const audioStopRef = useRef<(() => void) | null>(null);
   const summaryMicRef = useRef<{ stop: () => void } | null>(null);
-  const tocAsideRef = useRef<HTMLElement | null>(null);
-  const mobileTocRef = useRef<HTMLElement | null>(null);
+  const tocDrawerRef = useRef<HTMLElement | null>(null);
+  const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
   const articleScrollRef = useRef<HTMLDivElement | null>(null);
+  const spreadCardRef = useRef<HTMLDivElement | null>(null);
+  const spreadViewportRef = useRef<HTMLDivElement | null>(null);
+  const spreadTrackRef = useRef<HTMLDivElement | null>(null);
+  const sidePanelsRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     loadVocabMatcher().then(setVocabMatcher).catch(() => {});
@@ -141,16 +150,124 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
   }
 
   useEffect(() => {
-    if (immersive || !novelChapterId) return;
-    const frame = requestAnimationFrame(() => scrollTocToCurrent(tocAsideRef.current));
-    return () => cancelAnimationFrame(frame);
-  }, [novelChapterId, immersive]);
-
-  useEffect(() => {
     if (!mobileTocOpen) return;
-    const frame = requestAnimationFrame(() => scrollTocToCurrent(mobileTocRef.current));
+    const frame = requestAnimationFrame(() => scrollTocToCurrent(tocDrawerRef.current));
     return () => cancelAnimationFrame(frame);
   }, [mobileTocOpen, novelChapterId]);
+
+  useEffect(() => {
+    setToolsDrawerOpen(false);
+    if (!immersive) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && !pending && !activeVocabCard && !mobileTocOpen) {
+        setImmersive(false);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [immersive, pending, activeVocabCard, mobileTocOpen]);
+
+  useEffect(() => {
+    if (!toolsDrawerOpen) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (toolsDrawerRef.current && !toolsDrawerRef.current.contains(e.target as Node)) {
+        setToolsDrawerOpen(false);
+      }
+    };
+    document.addEventListener("pointerdown", onPointerDown, true);
+    return () => document.removeEventListener("pointerdown", onPointerDown, true);
+  }, [toolsDrawerOpen]);
+
+  useEffect(() => {
+    setSpreadPage(0);
+  }, [chapter?.id]);
+
+  const dualSpreadActive = dualPage && spreadLayout.cardWidth >= 960 && spreadLayout.height >= 180;
+
+  useEffect(() => {
+    if (!dualPage) return;
+    const cardEl = spreadCardRef.current;
+    const viewport = spreadViewportRef.current;
+    const track = spreadTrackRef.current;
+    if (!cardEl || !viewport || !track) return;
+
+    let rafId = 0;
+    const measure = () => {
+      cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(() => {
+        const cardWidth = Math.floor(cardEl.clientWidth);
+        const w = Math.floor(viewport.clientWidth);
+        const h = Math.floor(viewport.clientHeight);
+        if (cardWidth < 960 || h < 180 || w <= 0) {
+          setSpreadLayout((prev) =>
+            prev.cardWidth === cardWidth && prev.width === w && prev.height === h && prev.totalSpreads === 1
+              ? prev
+              : { cardWidth, width: w, height: h, numCols: 1, totalSpreads: 1 },
+          );
+          return;
+        }
+        const colW = Math.max(200, Math.floor((w - DUAL_GAP_TARGET) / 2));
+        const exactGap = w - 2 * colW;
+        const colSpan = colW + exactGap;
+        const numCols = Math.max(1, Math.round((track.scrollWidth + exactGap) / colSpan));
+        const totalSpreads = Math.max(1, Math.ceil(numCols / 2));
+        setSpreadLayout((prev) =>
+          prev.cardWidth === cardWidth &&
+          prev.width === w &&
+          prev.height === h &&
+          prev.numCols === numCols &&
+          prev.totalSpreads === totalSpreads
+            ? prev
+            : { cardWidth, width: w, height: h, numCols, totalSpreads },
+        );
+        setSpreadPage((p) => Math.max(0, Math.min(totalSpreads - 1, p)));
+      });
+    };
+
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(cardEl);
+    ro.observe(viewport);
+    return () => {
+      cancelAnimationFrame(rafId);
+      ro.disconnect();
+    };
+  }, [dualPage, dualSpreadActive, chapter?.id, fontIdx, immersive, showVocabHints]);
+
+  function turnSpread(dir: "next" | "prev") {
+    if (dir === "next") {
+      if (spreadPage >= spreadLayout.totalSpreads - 1) return;
+      setSpreadPage((p) => Math.min(spreadLayout.totalSpreads - 1, p + 1));
+    } else {
+      if (spreadPage <= 0) return;
+      setSpreadPage((p) => Math.max(0, p - 1));
+    }
+    setBookFlip({ dir, key: Date.now() });
+  }
+
+  useEffect(() => {
+    if (!bookFlip) return;
+    const t = window.setTimeout(() => setBookFlip(null), 380);
+    return () => window.clearTimeout(t);
+  }, [bookFlip]);
+
+  useEffect(() => {
+    if (!dualSpreadActive) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (pending || activeVocabCard || mobileTocOpen || showStudyGuide || showRetell) return;
+      const el = e.target as HTMLElement | null;
+      if (el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.isContentEditable)) return;
+      if (e.key === "ArrowRight") {
+        e.preventDefault();
+        turnSpread("next");
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        turnSpread("prev");
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [dualSpreadActive, spreadPage, spreadLayout.totalSpreads, pending, activeVocabCard, mobileTocOpen, showStudyGuide, showRetell]);
 
   const progressKey = activeMeta ? `novel:${activeMeta.id}` : "";
   const [progress, setProgress] = useState<ReadingProgress>({ summary: "", annotations: [], lastOpenedAt: 0 });
@@ -163,7 +280,22 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
     if (audioUrlRef.current) URL.revokeObjectURL(audioUrlRef.current);
     audioUrlRef.current = null;
     setPlayingAudio(false);
+    setHasChapterAudio(false);
   }
+
+  useEffect(() => {
+    return registerSpacebarMedia(() => {
+      const player = audioRef.current;
+      if (!player || player.ended) return false;
+      if (player.paused) {
+        void player.play().then(() => setPlayingAudio(true)).catch(() => {});
+      } else {
+        player.pause();
+        setPlayingAudio(false);
+      }
+      return true;
+    });
+  }, []);
 
   useEffect(() => {
     if (!activeMeta) return;
@@ -242,7 +374,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
   }
 
   const activeVolume = novelIndex?.volumes.find((v) => v.id === activeMeta.volumeId) ?? novelIndex?.volumes[0];
-  const fontStyle = FONT_SIZES[fontIdx];
+  const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
   const chapterContent = chapter;
 
   function toggleVolume(volumeId: string) {
@@ -334,7 +466,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
           <p
             style={{
               color: c.fg,
-              fontFamily: 'Georgia, "Times New Roman", serif',
+              fontFamily: READING_FONT_FAMILY,
               fontSize: `${fontStyle.size}px`,
               lineHeight: fontStyle.lineHeight,
             }}
@@ -505,8 +637,14 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
 
   async function playChapter() {
     if (!chapter) return;
-    if (playingAudio) {
-      stopAudio();
+    const current = audioRef.current;
+    if (current && !current.ended) {
+      if (!current.paused) {
+        current.pause();
+        setPlayingAudio(false);
+      } else {
+        void current.play().then(() => setPlayingAudio(true)).catch(() => {});
+      }
       return;
     }
     stopAudio();
@@ -518,6 +656,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
       audioRef.current = player;
       audioUrlRef.current = session.url;
       audioStopRef.current = session.stop;
+      setHasChapterAudio(true);
       player.onended = () => stopAudio();
       player.onerror = () => {
         stopAudio();
@@ -585,13 +724,13 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
     }
   }
 
-  function chip(label: string, onClick: () => void, active = false, disabled = false) {
+  function chip(label: string, onClick: () => void, active = false, disabled = false, extraClass = "") {
     return (
       <button
         type="button"
         disabled={disabled}
         onClick={onClick}
-        className="shrink-0 whitespace-nowrap min-h-8 rounded-lg px-2.5 text-xs font-medium cursor-pointer disabled:cursor-not-allowed disabled:opacity-40"
+        className={`w-full shrink-0 whitespace-nowrap min-h-8 rounded-xl px-2.5 text-xs font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40 ${extraClass}`}
         style={active ? { background: c.accentDim, color: c.accent } : { background: c.inputBg, color: c.fgSub }}
       >
         {label}
@@ -599,16 +738,50 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
     );
   }
 
-  function renderReadingTools(variant: "article" | "bar") {
+  function toggleSidePanel(which: "guide" | "retell") {
+    const opening = which === "guide" ? !showStudyGuide : !showRetell;
+    if (which === "guide") setShowStudyGuide((v) => !v);
+    else setShowRetell((v) => !v);
+    if (opening && !dualPage) {
+      requestAnimationFrame(() => sidePanelsRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    }
+  }
+
+  function renderReadingTools() {
     return (
       <>
-        {variant === "bar" && chip("目录", () => setMobileTocOpen(true), mobileTocOpen)}
-        {chip(showVocabHints ? "词卡波浪线 ✓" : "词卡波浪线", () => setShowVocabHints((v) => !v), showVocabHints)}
-        {chip(`字号 ${fontStyle.label}`, () => setFontIdx((i) => (i + 1) % FONT_SIZES.length))}
-        {chip(audioBusy ? "准备中…" : playingAudio ? "停止朗读" : "朗读本章", () => void playChapter(), playingAudio, audioBusy)}
-        {variant === "bar" && chip("上一章", () => stepChapter(-1), false, currentIdx === 0)}
-        {variant === "bar" && chip("下一章", () => stepChapter(1), false, currentIdx >= allChapters.length - 1)}
-        {chip("沉浸模式", () => { setImmersive(true); setMobileTocOpen(false); })}
+        {chip("目录", () => { setMobileTocOpen((v) => !v); setToolsDrawerOpen(false); }, mobileTocOpen)}
+        {chip(showVocabHints ? "波浪线 ✓" : "波浪线", () => setShowVocabHints((v) => !v), showVocabHints)}
+        {chip(`字号 ${fontStyle.label}`, () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
+        {chip(
+          dualPage ? "双页 ✓" : "双页",
+          () => {
+            setDualPage((v) => !v);
+            setSpreadPage(0);
+          },
+          dualPage,
+          false,
+          "hidden lg:block",
+        )}
+        {chip(
+          audioBusy ? "准备中…" : playingAudio ? "暂停朗读" : hasChapterAudio ? "继续朗读" : "朗读本章",
+          () => void playChapter(),
+          playingAudio || hasChapterAudio,
+          audioBusy,
+        )}
+        {chapterContent.studyGuide && chip("重点讲解", () => toggleSidePanel("guide"), showStudyGuide)}
+        {chip("复述卡", () => toggleSidePanel("retell"), showRetell)}
+        {chip("上一章", () => stepChapter(-1), false, currentIdx === 0)}
+        {chip("下一章", () => stepChapter(1), false, currentIdx >= allChapters.length - 1)}
+        {chip(
+          immersive ? "退出沉浸" : "沉浸模式",
+          () => {
+            setImmersive((v) => !v);
+            setMobileTocOpen(false);
+            setToolsDrawerOpen(false);
+          },
+          immersive,
+        )}
       </>
     );
   }
@@ -681,97 +854,243 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
     );
   }
 
+  const dualColW = dualSpreadActive
+    ? Math.max(200, Math.floor((spreadLayout.width - DUAL_GAP_TARGET) / 2))
+    : 0;
+  const dualExactGap = dualSpreadActive ? spreadLayout.width - 2 * dualColW : DUAL_GAP_TARGET;
+  const dualStride = dualSpreadActive ? spreadLayout.width + dualExactGap : 0;
+
+  const chapterHeader = (
+    <header
+      className={`text-center ${immersive ? "mb-4" : "border-b pb-5 mb-6"}`}
+      style={{ borderColor: c.borderSub, breakAfter: "avoid" }}
+    >
+      {!immersive && (
+        <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
+          RIVER STREET · {activeVolume?.name}
+        </p>
+      )}
+      <h1
+        className={`${immersive ? "text-xl sm:text-2xl" : "mt-2 text-2xl"} font-bold tracking-tight`}
+        style={{ color: c.fg, fontFamily: 'Georgia, "Times New Roman", serif' }}
+      >
+        {chapter.title}
+      </h1>
+      {!immersive && (
+        <p className="mt-1.5 text-xs zen-tnum" style={{ color: c.fgMuted }}>
+          约 {chapter.wordCount} 词 · {currentIdx + 1}/{allChapters.length}
+        </p>
+      )}
+    </header>
+  );
+
   return (
     <>
-    <div className={`zen-page-enter -mx-4 -my-5 flex min-h-0 items-stretch justify-center gap-6 overflow-hidden px-4 md:-mx-7 md:-my-6 md:px-7 ${immersive ? "h-dvh py-8" : "h-[calc(100dvh-3.5rem)] pt-5 md:pt-6"}`}>
-      {!immersive && (
-        <aside
-          ref={tocAsideRef}
-          className="hidden min-h-0 w-[220px] shrink-0 self-stretch overflow-y-auto rounded-2xl p-3 zen-card xl:block"
-          style={{ borderColor: c.borderSub }}
-        >
-          {renderToc(() => {})}
-        </aside>
-      )}
-
+    <div
+      className={
+        immersive
+          ? `fixed inset-0 z-40 flex min-h-0 items-stretch justify-center overflow-hidden px-2.5 py-2.5 sm:px-6 sm:py-3.5 lg:py-4 ${
+              dualPage && !pcDockCollapsed ? "lg:pl-[7.5rem] lg:pr-5" : "lg:px-8"
+            }`
+          : `zen-page-enter -mx-4 -my-5 flex min-h-0 items-stretch justify-center overflow-hidden px-3 md:-mx-7 md:-my-6 md:px-6 h-[calc(100dvh-3.5rem)] py-3 md:py-4 ${
+              dualPage && !pcDockCollapsed ? "lg:pl-[7.5rem] lg:pr-5" : ""
+            }`
+      }
+      style={immersive ? { background: "var(--bg-canvas)" } : undefined}
+    >
       <div
-        className={`min-h-0 w-full max-w-3xl self-stretch ${immersive ? "pb-2" : "pb-20 xl:pb-2"}`}
+        ref={spreadCardRef}
+        className={`relative min-h-0 w-full self-stretch ${
+          dualPage
+            ? "max-w-3xl lg:max-w-[1576px]"
+            : immersive
+              ? "lg:max-w-[min(64rem,calc(100%-14rem))]"
+              : "max-w-3xl"
+        }`}
       >
-        <Card
-          c={c}
-          className="h-full flex flex-col overflow-hidden rounded-2xl zen-paper"
-          style={{ boxShadow: "var(--shadow-book)" }}
+        <div
+          className={
+            dualSpreadActive
+              ? "h-full flex flex-col zen-book-cover"
+              : "h-full flex flex-col overflow-hidden rounded-2xl zen-paper"
+          }
+          style={dualSpreadActive ? undefined : { boxShadow: "var(--shadow-book)", background: c.card, border: `1px solid ${c.border}` }}
         >
-          <div ref={articleScrollRef} className="min-h-0 flex-1 overflow-y-auto">
-            <article className="px-6 py-8 sm:px-12 sm:py-10">
-              <header className={`text-center ${immersive ? "mb-8" : "border-b pb-5 mb-5 xl:mb-0 xl:border-b-0"}`} style={{ borderColor: c.borderSub }}>
-                {!immersive && (
-                  <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
-                    RIVER STREET · {activeVolume?.name}
-                  </p>
-                )}
-                <h1
-                  className="mt-2 text-2xl font-bold tracking-tight"
-                  style={{ color: c.fg, fontFamily: 'Georgia, "Times New Roman", serif' }}
-                >
-                  {chapter.title}
-                </h1>
-                {!immersive && (
-                  <p className="mt-1.5 text-xs zen-tnum" style={{ color: c.fgMuted }}>
-                    约 {chapter.wordCount} 词 · {currentIdx + 1}/{allChapters.length}
-                  </p>
-                )}
-              </header>
-              {!immersive && (
-                <div className="mt-4 mb-7 hidden flex-wrap items-center justify-center gap-1.5 border-b pb-5 xl:flex" style={{ borderColor: c.borderSub }}>
-                  {renderReadingTools("article")}
-                </div>
-              )}
-              <div className="space-y-3.5">{renderParagraphList(paragraphs)}</div>
-              {audioMessage && <p className="mt-6 text-sm" style={{ color: c.danger }}>{audioMessage}</p>}
-              {message && <p className="mt-4 text-sm" style={{ color: c.danger }}>{message}</p>}
-              {!immersive && (
-                <footer className="mt-10 flex items-center justify-between gap-3 border-t pt-6" style={{ borderColor: c.borderSub }}>
-                  <EnglishButton variant="secondary" c={c} disabled={currentIdx === 0} onClick={() => stepChapter(-1)}>
-                    ← 上一章
-                  </EnglishButton>
-                  <EnglishButton variant="primary" c={c} disabled={currentIdx >= allChapters.length - 1} onClick={() => stepChapter(1)}>
-                    下一章 →
-                  </EnglishButton>
-                </footer>
-              )}
-              {!immersive && (
-                <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
-                  {chapterContent.studyGuide && (
-                    <EnglishButton variant="ghost" c={c} onClick={() => setShowStudyGuide((v) => !v)}>
-                      {showStudyGuide ? "收起重点讲解" : "重点讲解"}
-                    </EnglishButton>
+          {dualPage ? (
+            <div className={dualSpreadActive ? "h-full flex flex-col overflow-hidden zen-book-pages" : "h-full flex flex-col overflow-hidden"}>
+              {dualSpreadActive && (
+                <>
+                  {/* Center book spine shading & crease */}
+                  <div className="pointer-events-none absolute inset-0 z-10 zen-book-spine" aria-hidden="true" />
+                  {/* Subtle 3D leaf turn sweep */}
+                  {bookFlip && (
+                    <div
+                      key={bookFlip.key}
+                      aria-hidden="true"
+                      className={`pointer-events-none absolute inset-y-0 z-20 w-1/2 ${
+                        bookFlip.dir === "next" ? "left-1/2 zen-book-leaf-next" : "left-0 zen-book-leaf-prev"
+                      }`}
+                      style={{
+                        background: "var(--bg-paper)",
+                        boxShadow: bookFlip.dir === "next" ? "-8px 0 20px rgba(0,0,0,0.08)" : "8px 0 20px rgba(0,0,0,0.08)",
+                      }}
+                    />
                   )}
-                  <EnglishButton variant="ghost" c={c} onClick={() => setShowRetell((v) => !v)}>
-                    {showRetell ? "收起复述" : "复述卡"}
-                  </EnglishButton>
+                  {/* Book top running headers */}
+                  <div
+                    className="relative z-10 shrink-0 grid grid-cols-2 gap-16 px-8 lg:px-11 pt-3 pb-0.5 text-[10px] tracking-[0.14em] uppercase opacity-50 select-none"
+                    style={{ color: c.fgMuted }}
+                  >
+                    <span className="truncate">RIVER STREET · {activeVolume?.name}</span>
+                    <span className="truncate text-right italic normal-case tracking-normal" style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}>
+                      {chapter.title}
+                    </span>
+                  </div>
+                </>
+              )}
+
+              <div
+                ref={spreadViewportRef}
+                className={`relative z-10 min-h-0 flex-1 ${
+                  dualSpreadActive ? "overflow-hidden mx-6 my-2 lg:mx-9 lg:my-2.5" : "overflow-y-auto px-6 py-8 sm:px-10"
+                }`}
+              >
+                <div
+                  ref={spreadTrackRef}
+                  className={dualSpreadActive ? "transition-transform duration-300 ease-out" : undefined}
+                  style={
+                    dualSpreadActive
+                      ? {
+                          width: `${spreadLayout.width}px`,
+                          height: `${spreadLayout.height}px`,
+                          columnWidth: `${dualColW}px`,
+                          columnGap: `${dualExactGap}px`,
+                          columnFill: "auto",
+                          transform: `translateX(-${spreadPage * dualStride}px)`,
+                        }
+                      : undefined
+                  }
+                >
+                  {(!dualSpreadActive || spreadPage === 0) && (
+                    <header
+                      className={`text-center ${dualSpreadActive ? "border-b pb-3.5 mb-4" : immersive ? "mb-4" : "border-b pb-5 mb-6"}`}
+                      style={{ borderColor: c.borderSub, breakAfter: "avoid" }}
+                    >
+                      {!dualSpreadActive && !immersive && (
+                        <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
+                          RIVER STREET · {activeVolume?.name}
+                        </p>
+                      )}
+                      <h1
+                        className={`${dualSpreadActive ? "text-xl" : immersive ? "text-xl sm:text-2xl" : "mt-2 text-2xl"} font-bold tracking-tight`}
+                        style={{ color: c.fg, fontFamily: 'Georgia, "Times New Roman", serif' }}
+                      >
+                        {chapter.title}
+                      </h1>
+                      {!immersive && (
+                        <p className="mt-1 text-[11px] zen-tnum" style={{ color: c.fgMuted }}>
+                          约 {chapter.wordCount} 词 · {currentIdx + 1}/{allChapters.length}
+                        </p>
+                      )}
+                    </header>
+                  )}
+                  <div className={immersive ? "space-y-3" : "space-y-3.5"}>{renderParagraphList(paragraphs)}</div>
+                  {audioMessage && <p className="mt-6 text-sm" style={{ color: c.danger }}>{audioMessage}</p>}
+                  {message && <p className="mt-4 text-sm" style={{ color: c.danger }}>{message}</p>}
+                </div>
+              </div>
+
+              {dualSpreadActive && (
+                <div
+                  className="relative z-10 shrink-0 grid grid-cols-3 items-center px-8 lg:px-12 py-2.5 text-xs border-t"
+                  style={{ borderColor: c.borderSub }}
+                >
+                  <div className="flex items-center gap-3">
+                    <button
+                      type="button"
+                      disabled={spreadPage === 0}
+                      onClick={() => turnSpread("prev")}
+                      className="rounded-lg px-2.5 py-1 font-medium cursor-pointer transition-opacity disabled:opacity-30 disabled:cursor-not-allowed hover:opacity-80"
+                      style={{ color: c.fgSub }}
+                    >
+                      ← 上一页
+                    </button>
+                    <span className="zen-tnum text-[11px] opacity-60 hidden sm:inline" style={{ color: c.fgMuted, fontFamily: 'Georgia, "Times New Roman", serif' }}>
+                      — {spreadPage * 2 + 1} —
+                    </span>
+                  </div>
+
+                  <span className="text-center text-[11px] zen-tnum opacity-65" style={{ color: c.fgMuted }}>
+                    {spreadPage + 1} / {spreadLayout.totalSpreads} 折页
+                  </span>
+
+                  <div className="flex items-center justify-end gap-3">
+                    {spreadLayout.numCols > spreadPage * 2 + 1 && (
+                      <span className="zen-tnum text-[11px] opacity-60 hidden sm:inline" style={{ color: c.fgMuted, fontFamily: 'Georgia, "Times New Roman", serif' }}>
+                        — {spreadPage * 2 + 2} —
+                      </span>
+                    )}
+                    {spreadPage < spreadLayout.totalSpreads - 1 ? (
+                      <button
+                        type="button"
+                        onClick={() => turnSpread("next")}
+                        className="rounded-lg px-2.5 py-1 font-semibold cursor-pointer hover:opacity-80"
+                        style={{ color: c.accent }}
+                      >
+                        下一页 →
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        disabled={currentIdx >= allChapters.length - 1}
+                        onClick={() => stepChapter(1)}
+                        className="rounded-lg px-3 py-1 font-semibold cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed"
+                        style={{ background: c.accent, color: c.accentFg }}
+                      >
+                        下一章 →
+                      </button>
+                    )}
+                  </div>
                 </div>
               )}
-            </article>
-            {!immersive && (
-              <div className="px-6 pb-8 sm:px-12 space-y-4">
-                {renderSidePanels()}
-              </div>
-            )}
+            </div>
+          ) : (
+            <div ref={articleScrollRef} className="min-h-0 flex-1 overflow-y-auto">
+              <article className={immersive ? "px-5 py-5 sm:px-9 sm:py-6" : "px-6 py-8 sm:px-12 sm:py-10"}>
+                {chapterHeader}
+                <div className={immersive ? "space-y-3" : "space-y-3.5"}>{renderParagraphList(paragraphs)}</div>
+                {audioMessage && <p className="mt-6 text-sm" style={{ color: c.danger }}>{audioMessage}</p>}
+                {message && <p className="mt-4 text-sm" style={{ color: c.danger }}>{message}</p>}
+              </article>
+              {(showStudyGuide || showRetell) && (
+                <div ref={sidePanelsRef} className="px-6 pb-8 sm:px-12 space-y-4">
+                  {renderSidePanels()}
+                </div>
+              )}
+            </div>
+          )}
+        </div>
+
+        {/* PC wide screen (both normal & immersive): vertical tool dock right beside the book card */}
+        {!pcDockCollapsed && (
+          <div
+            className="hidden lg:flex absolute right-full top-1/2 -translate-y-1/2 mr-3 z-40 w-[92px] flex-col gap-1.5 rounded-2xl p-1.5 zen-card zen-glass"
+            style={{ borderColor: c.border }}
+          >
+            {renderReadingTools()}
+            <button
+              type="button"
+              onClick={() => setPcDockCollapsed(true)}
+              title="收起左侧工具栏"
+              className="w-full rounded-lg py-0.5 text-[11px] opacity-65 hover:opacity-100 cursor-pointer"
+              style={{ color: c.fgMuted }}
+            >
+              ‹ 收起
+            </button>
           </div>
-        </Card>
+        )}
       </div>
       </div>
-      {immersive && (
-        <button
-          type="button"
-          onClick={() => setImmersive(false)}
-          className="fixed right-4 top-4 z-50 min-h-8 rounded-lg px-3 text-xs font-medium cursor-pointer zen-card"
-          style={{ color: c.accent, background: c.card }}
-        >
-          退出沉浸
-        </button>
-      )}
 
       {/* Selection Popup (portaled to body so zen-page-enter transform never offsets fixed coords) */}
       {pending &&
@@ -810,12 +1129,26 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
         onToggleBookmark={toggleVocabCardBookmark}
         onToggleMastered={toggleVocabCardMastered}
       />
-      {!immersive && mobileTocOpen && typeof document !== "undefined" && createPortal(
-        <div className="xl:hidden fixed inset-0 z-50">
+      {dualPage && (showStudyGuide || showRetell) && (
+        <Modal
+          c={c}
+          open
+          onClose={() => {
+            setShowStudyGuide(false);
+            setShowRetell(false);
+          }}
+          label={showStudyGuide && showRetell ? "重点讲解与复述" : showStudyGuide ? "重点讲解" : "复述卡"}
+          maxWidthClassName="max-w-2xl"
+        >
+          <div className="space-y-4">{renderSidePanels()}</div>
+        </Modal>
+      )}
+      {mobileTocOpen && typeof document !== "undefined" && createPortal(
+        <div className="fixed inset-0 z-50">
           <button type="button" className="absolute inset-0 cursor-pointer" style={{ background: "rgba(0,0,0,0.45)" }} aria-label="关闭目录" onClick={() => setMobileTocOpen(false)} />
           <aside
-            ref={mobileTocRef}
-            className="absolute inset-y-0 left-0 w-[min(86vw,320px)] overflow-y-auto p-4"
+            ref={tocDrawerRef}
+            className="absolute inset-y-0 left-0 w-[min(86vw,340px)] overflow-y-auto p-4"
             style={{ background: c.card, borderRight: `1px solid ${c.border}` }}
           >
             <div className="mb-3 flex items-center justify-between">
@@ -827,13 +1160,40 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
         </div>,
         document.body,
       )}
-      {!immersive && (
+      {typeof document !== "undefined" && createPortal(
         <div
-          className="xl:hidden fixed bottom-3 inset-x-3 z-40 flex items-center gap-1.5 overflow-x-auto rounded-2xl px-3 py-2.5 zen-card zen-glass"
-          style={{ borderColor: c.border }}
+          className={`fixed left-0 top-1/2 -translate-y-1/2 z-[45] ${
+            !pcDockCollapsed ? "lg:hidden" : ""
+          }`}
         >
-          {renderReadingTools("bar")}
-        </div>
+          {toolsDrawerOpen ? (
+            <div
+              ref={toolsDrawerRef}
+              className="relative z-50 ml-2 w-[96px] flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass"
+              style={{ borderColor: c.border }}
+            >
+              {renderReadingTools()}
+            </div>
+          ) : (
+            <button
+              type="button"
+              onClick={() => {
+                if (pcDockCollapsed && window.innerWidth >= 1024) {
+                  setPcDockCollapsed(false);
+                } else {
+                  setToolsDrawerOpen(true);
+                }
+              }}
+              aria-label="展开阅读工具栏"
+              title="展开阅读工具栏"
+              className="w-2 sm:w-2.5 h-16 rounded-r-md flex items-center justify-center shadow-md cursor-pointer opacity-80 hover:opacity-100 hover:w-3 transition-all"
+              style={{ background: c.accent, color: c.accentFg }}
+            >
+              <span className="w-0.5 h-7 rounded-full bg-white/85" />
+            </button>
+          )}
+        </div>,
+        document.body,
       )}
     </>
   );

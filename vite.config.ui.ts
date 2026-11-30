@@ -3,6 +3,7 @@ import path from "node:path";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
+import { localPodcastsPlugin } from "./scripts/local-podcasts-plugin";
 import { localShowsPlugin } from "./scripts/local-shows-plugin";
 
 /** Vite dev without Miniflare — for macOS < 13.5 where `npm run dev` cannot start. */
@@ -26,7 +27,18 @@ function localCardMediaPlugin(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [localCardMediaPlugin(), localShowsPlugin(import.meta.dirname), react(), tailwindcss()],
+  plugins: [
+    localCardMediaPlugin(),
+    localShowsPlugin(import.meta.dirname),
+    localPodcastsPlugin(import.meta.dirname),
+    react(),
+    tailwindcss(),
+  ],
+  server: {
+    watch: {
+      ignored: ["**/local-media/**"],
+    },
+  },
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "./src"),

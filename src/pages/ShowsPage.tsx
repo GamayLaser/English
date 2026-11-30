@@ -4,6 +4,8 @@ import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import { Button, Card } from "../components/ui";
 import { addUserChunk } from "../features/chunks/chunksStore";
+import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
+import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import { formatTime, parseSubtitles, type SubtitleCue } from "../features/video/srtParser";
 import { loadVocabMatcher, type VocabMatcher } from "../features/vocab/vocabMatcher";
 import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered, speakVocabText } from "../features/vocab/vocabStore";
@@ -34,6 +36,7 @@ type TranscriptRowProps = {
   isActive: boolean;
   isSaved: boolean;
   subMode: SubtitleMode;
+  fontSize: number;
   c: ThemeColors;
   activeLineRef: RefObject<HTMLButtonElement | null>;
   vocabMatcher: VocabMatcher | null;
@@ -48,6 +51,7 @@ const TranscriptRow = memo(function TranscriptRow({
   isActive,
   isSaved,
   subMode,
+  fontSize,
   c,
   activeLineRef,
   vocabMatcher,
@@ -56,9 +60,11 @@ const TranscriptRow = memo(function TranscriptRow({
   onSave,
   onOpenVocab,
 }: TranscriptRowProps) {
+  const rowLineHeight = 1.48;
+  const firstLinePx = Math.round(fontSize * rowLineHeight);
   return (
     <div
-      className="flex items-start gap-1.5 rounded-xl px-2.5 py-2 transition-colors"
+      className="flex items-start gap-2 rounded-xl px-2.5 py-2 transition-colors"
       style={{
         background: isActive ? c.accentDim : "transparent",
         border: `1px solid ${isActive ? `${c.accent}44` : "transparent"}`,
@@ -72,16 +78,20 @@ const TranscriptRow = memo(function TranscriptRow({
       >
         <div className="flex items-start gap-2.5">
           <span
-            className="text-[11px] font-medium zen-tnum mt-0.5 shrink-0"
-            style={{ color: isActive ? c.accent : c.fgDim }}
+            className="inline-flex items-center text-[11px] font-medium zen-tnum shrink-0"
+            style={{ color: isActive ? c.accent : c.fgDim, height: `${firstLinePx}px` }}
           >
             {formatTime(cue.startSec)}
           </span>
-          <div className="min-w-0 space-y-0.5">
+          <div className="min-w-0 space-y-1">
             {subMode !== "hidden" ? (
               <p
-                className="text-[13.5px] leading-snug font-medium"
-                style={{ color: isActive ? c.accent : c.fg }}
+                style={{
+                  color: isActive ? c.accent : c.fg,
+                  fontFamily: READING_FONT_FAMILY,
+                  fontSize: `${fontSize}px`,
+                  lineHeight: rowLineHeight,
+                }}
                 lang="en"
               >
                 <VocabLinkedText
@@ -92,30 +102,38 @@ const TranscriptRow = memo(function TranscriptRow({
                 />
               </p>
             ) : (
-              <p className="text-[13px] italic" style={{ color: c.fgMuted }}>
+              <p
+                className="inline-flex items-center text-[13px] italic"
+                style={{ color: c.fgMuted, minHeight: `${firstLinePx}px` }}
+              >
                 （盲听隐藏 · 点击可跳播）
               </p>
             )}
             {subMode === "bilingual" && cue.zh && (
-              <p className="text-xs leading-snug" style={{ color: c.fgMuted }}>
+              <p
+                className="leading-snug"
+                style={{ color: c.fgMuted, fontSize: `${Math.max(13, fontSize - 6)}px` }}
+              >
                 {cue.zh}
               </p>
             )}
           </div>
         </div>
       </button>
-      <button
-        type="button"
-        onClick={() => onSave(cue)}
-        className="shrink-0 rounded-lg px-2 py-1 text-[11px] font-medium cursor-pointer"
-        style={{
-          background: isSaved ? c.successDim : c.inputBg,
-          color: isSaved ? c.success : c.fgMuted,
-        }}
-        title="收藏到个人语块本"
-      >
-        {isSaved ? "已存" : "收藏"}
-      </button>
+      <div className="shrink-0 flex items-center" style={{ height: `${firstLinePx}px` }}>
+        <button
+          type="button"
+          onClick={() => onSave(cue)}
+          className="rounded-lg px-2 py-1 text-[11px] font-medium cursor-pointer"
+          style={{
+            background: isSaved ? c.successDim : c.inputBg,
+            color: isSaved ? c.success : c.fgMuted,
+          }}
+          title="收藏到个人语块本"
+        >
+          {isSaved ? "已存" : "收藏"}
+        </button>
+      </div>
     </div>
   );
 });
@@ -134,6 +152,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const activeCueIndexRef = useRef(-1);
   const [subMode, setSubMode] = useState<SubtitleMode>("bilingual");
   const [speed, setSpeed] = useState(1.0);
+  const [fontIdx, setFontIdx] = useState(0);
+  const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
   const [loopSentence, setLoopSentence] = useState(false);
   const [lockedCue, setLockedCue] = useState<SubtitleCue | null>(null);
   const [recording, setRecording] = useState(false);
@@ -152,6 +172,17 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const activeLineRef = useRef<HTMLButtonElement | null>(null);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const recordAudioRef = useRef<HTMLAudioElement | null>(null);
+
+  useEffect(() => {
+    return registerSpacebarMedia(() => {
+      const recAudio = recordAudioRef.current;
+      if (recAudio && !recAudio.paused && !recAudio.ended) {
+        recAudio.pause();
+        return true;
+      }
+      return false;
+    });
+  }, []);
 
   useEffect(() => {
     loadVocabMatcher().then(setVocabMatcher).catch(() => {});
@@ -518,7 +549,16 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                       无字幕盲听中 — 先听再对照右侧台词或切换字幕模式
                     </p>
                   ) : activeCue ? (
-                    <p className="mt-1 text-base font-semibold leading-relaxed" style={{ color: c.fg }} lang="en">
+                    <p
+                      className="mt-1"
+                      style={{
+                        color: c.fg,
+                        fontFamily: READING_FONT_FAMILY,
+                        fontSize: `${fontStyle.size}px`,
+                        lineHeight: fontStyle.lineHeight,
+                      }}
+                      lang="en"
+                    >
                       {activeCue.en}
                     </p>
                   ) : (
@@ -628,9 +668,26 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 盲听填空
               </button>
             </div>
-            <span className="text-xs" style={{ color: c.fgMuted }}>
-              {rightTab === "transcript" ? "点击任意句跳播" : "填写空缺实词"}
-            </span>
+            <div
+              className="inline-flex items-center rounded-lg p-0.5"
+              style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}
+              title="台词字号"
+            >
+              {READING_FONT_SIZES.map((fs, idx) => (
+                <button
+                  key={fs.label}
+                  type="button"
+                  onClick={() => setFontIdx(idx)}
+                  className="rounded-md px-2 py-0.5 text-xs font-medium cursor-pointer transition-colors"
+                  style={{
+                    background: fontIdx === idx ? c.card : "transparent",
+                    color: fontIdx === idx ? c.accent : c.fgMuted,
+                  }}
+                >
+                  {fs.label}
+                </button>
+              ))}
+            </div>
           </div>
 
           {rightTab === "cloze" ? (
@@ -726,6 +783,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   isActive={idx === activeCueIndex}
                   isSaved={savedCueIds.has(cue.id)}
                   subMode={subMode}
+                  fontSize={fontStyle.size}
                   c={c}
                   activeLineRef={activeLineRef}
                   vocabMatcher={vocabMatcher}

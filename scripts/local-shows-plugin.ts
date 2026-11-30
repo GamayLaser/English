@@ -43,13 +43,15 @@ export function localShowsPlugin(projectRoot: string): Plugin {
         const filePath = path.join(mediaShowsDir, filename);
         if (!fs.existsSync(filePath) || !fs.statSync(filePath).isFile()) return next();
 
-        const total = fs.statSync(filePath).size;
+        const stat = fs.statSync(filePath);
+        const total = stat.size;
         const mime = MIME_BY_EXT[ext] || "application/octet-stream";
         const range = req.headers.range;
 
         res.setHeader("Accept-Ranges", "bytes");
         res.setHeader("Content-Type", mime);
-        res.setHeader("Cache-Control", "no-store");
+        res.setHeader("Cache-Control", "public, max-age=3600");
+        res.setHeader("ETag", `W/"${total}-${Math.trunc(stat.mtimeMs)}"`);
 
         if (range) {
           const match = /^bytes=(\d+)-(\d*)$/.exec(range);

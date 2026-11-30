@@ -1,6 +1,6 @@
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 
-export type ChunkSource = "reading" | "novel" | "shows" | "show" | "card" | "translator";
+export type ChunkSource = "reading" | "novel" | "shows" | "show" | "podcast" | "card" | "translator";
 
 const MAX_USER_CHUNKS = 1000;
 

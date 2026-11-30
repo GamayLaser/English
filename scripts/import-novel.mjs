@@ -6,9 +6,11 @@ const NOVEL_DIR = path.join(ROOT, "小说正文");
 const OUT_DIR = path.resolve(process.cwd(), "public", "novel-data");
 
 const VOLUMES = [
-  { dir: "第一卷", id: "vol-1", name: "第一卷 · 入门启程" },
-  { dir: "第二卷", id: "vol-2", name: "第二卷 · 日常进阶" },
-  { dir: "第三卷", id: "vol-3", name: "第三卷 · 流利成长" },
+  { dir: "第一卷", id: "vol-1", name: "第一卷 · 被推走的红自行车" },
+  { dir: "第二卷", id: "vol-2", name: "第二卷 · 证明给你看" },
+  { dir: "第三卷", id: "vol-3", name: "第三卷 · 离开河街的人" },
+  { dir: "第四卷", id: "vol-4", name: "第四卷 · 第一次没有退路" },
+  { dir: "第五卷", id: "vol-5", name: "第五卷 · 我们自己的家" },
 ];
 
 function countWords(text) {

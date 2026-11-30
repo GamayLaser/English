@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { EnglishButton, EnglishPageHeader } from "../components/english/EnglishUi";
 import { loadAiSettings } from "../features/english/aiSettings";
+import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { startStreamingReadingAudio } from "../features/reading/elevenLabsTts";
 import { evaluateListening } from "../features/listening/listeningEvaluator";
 import { loadListeningLibrary } from "../features/listening/listeningLibrary";
@@ -64,6 +65,14 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
   const audioStopRef = useRef<(() => void) | null>(null);
   const refs = useRef<Array<HTMLInputElement | null>>([]);
   const lastWorkspaceRevision = useRef(0);
+  const spaceToggleRef = useRef<() => void>(() => {});
+
+  useEffect(() => {
+    return registerSpacebarMedia(() => {
+      spaceToggleRef.current();
+      return true;
+    });
+  }, []);
 
   useEffect(() => {
     if (!workspaceUpdate || lastWorkspaceRevision.current === workspaceUpdate.revision) return;
@@ -153,6 +162,16 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
       setAudioBusy(false);
     }
   }
+
+  spaceToggleRef.current = () => {
+    if (audioBusy) return;
+    if (playing) {
+      player.current?.pause();
+      setPlaying(false);
+    } else {
+      void play();
+    }
+  };
 
   async function score() {
     if (!progress.draft.trim()) {

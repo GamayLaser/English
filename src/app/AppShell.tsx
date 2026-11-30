@@ -1,8 +1,10 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { NavLink, Outlet } from "react-router";
+import { createPortal } from "react-dom";
+import { NavLink, Outlet, useLocation } from "react-router";
 import type { UserProfile } from "@shared/schemas";
 import BrandLogo from "../components/ui/BrandLogo";
 import { loadWrongBook } from "../features/english/storage";
+import { installGlobalSpacebarPlayback } from "../features/media/spacebarPlayback";
 import { loadVocabProgress } from "../features/vocab/vocabStore";
 import type { Theme, ThemeColors } from "../types";
 
@@ -19,6 +21,14 @@ const ICONS = {
     <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
       <rect x="2" y="4" width="20" height="14" rx="2.5" />
       <path d="M8 21h8M12 18v3M10 8.5l5 3-5 3v-6z" />
+    </svg>
+  ),
+  podcasts: (
+    <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
+      <circle cx="12" cy="11" r="2" />
+      <path d="M16.24 7.76a6 6 0 0 1 0 8.48M7.76 16.24a6 6 0 0 1 0-8.48" />
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 19.07a10 10 0 0 1 0-14.14" />
+      <path d="M12 13v8" />
     </svg>
   ),
   reading: (
@@ -92,20 +102,43 @@ const ICONS = {
   ),
 };
 
-const NAV_ITEMS: NavItem[] = [
-  { to: "/today", label: "今日", icon: ICONS.today },
-  { to: "/reading", label: "小说", icon: ICONS.reading },
-  { to: "/shows", label: "美剧", icon: ICONS.shows },
-  { to: "/words", label: "单词", icon: ICONS.word },
-  { to: "/phrases", label: "词组", icon: ICONS.phrase },
-  { to: "/sentences", label: "句子", icon: ICONS.sentence },
-  { to: "/practice", label: "口译", icon: ICONS.practice },
-  { to: "/listening", label: "听力", icon: ICONS.listening },
-  { to: "/writing", label: "写作", icon: ICONS.writing },
-  { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
-  { to: "/reports", label: "报告", icon: ICONS.reports },
-  { to: "/library", label: "题库", icon: ICONS.library },
+const NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
+  {
+    title: "沉浸输入",
+    items: [
+      { to: "/today", label: "今日", icon: ICONS.today },
+      { to: "/reading", label: "小说", icon: ICONS.reading },
+      { to: "/shows", label: "美剧", icon: ICONS.shows },
+      { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
+    ],
+  },
+  {
+    title: "词卡积累",
+    items: [
+      { to: "/words", label: "单词", icon: ICONS.word },
+      { to: "/phrases", label: "词组", icon: ICONS.phrase },
+      { to: "/sentences", label: "句子", icon: ICONS.sentence },
+    ],
+  },
+  {
+    title: "输出训练",
+    items: [
+      { to: "/practice", label: "口译", icon: ICONS.practice },
+      { to: "/listening", label: "听力", icon: ICONS.listening },
+      { to: "/writing", label: "写作", icon: ICONS.writing },
+    ],
+  },
+  {
+    title: "复盘管理",
+    items: [
+      { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
+      { to: "/reports", label: "报告", icon: ICONS.reports },
+      { to: "/library", label: "题库", icon: ICONS.library },
+    ],
+  },
 ];
+
+const NAV_ITEMS: NavItem[] = NAV_GROUPS.flatMap((g) => g.items);
 
 type AppShellProps = {
   theme: Theme;
@@ -124,8 +157,15 @@ function readLearningStats() {
   };
 }
 
-export default function AppShell({ theme, colors, user, onLogout, onToggleTheme }: AppShellProps) {
+export default function AppShell({ theme, colors: _colors, user, onLogout, onToggleTheme }: AppShellProps) {
   const [stats, setStats] = useState(readLearningStats);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const location = useLocation();
+  const activeNav = NAV_ITEMS.find((item) => location.pathname.startsWith(item.to)) ?? NAV_ITEMS[0];
+
+  useEffect(() => {
+    setMobileMenuOpen(false);
+  }, [location.pathname]);
 
   useEffect(() => {
     const refresh = () => setStats(readLearningStats());
@@ -134,6 +174,8 @@ export default function AppShell({ theme, colors, user, onLogout, onToggleTheme 
     return () => window.removeEventListener("workspace:stats-updated", refresh);
   }, [user?.id]);
 
+  useEffect(() => installGlobalSpacebarPlayback(), []);
+
   return (
     <div
       className="h-screen w-screen overflow-hidden flex flex-col"
@@ -141,32 +183,32 @@ export default function AppShell({ theme, colors, user, onLogout, onToggleTheme 
     >
       {/* Minimal Top Navigation Bar */}
       <header
-        className="app-shell-header no-print shrink-0 border-b px-4 md:px-6 zen-glass"
+        className="app-shell-header no-print shrink-0 border-b px-3.5 md:px-6 zen-glass"
         style={{
           background: "var(--bg-surface)",
           borderColor: "var(--border-subtle)",
         }}
       >
-        <div className="mx-auto max-w-[1440px] flex items-center justify-between gap-3 h-14">
+        <div className="mx-auto max-w-[1440px] flex items-center justify-between gap-2.5 h-[52px] lg:h-14">
           {/* Brand */}
-          <NavLink to="/today" className="flex items-center gap-2.5 shrink-0">
-            <BrandLogo size={28} />
+          <NavLink to="/today" className="flex items-center gap-2 shrink-0">
+            <BrandLogo size={26} />
             <span
-              className="text-[19px] font-semibold tracking-tight leading-none -translate-y-[1px] hidden sm:inline"
+              className="text-[18px] font-semibold tracking-tight leading-none -translate-y-[1px]"
               style={{ fontFamily: "var(--font-serif)", color: "var(--text-primary)" }}
             >
               Cadence
             </span>
           </NavLink>
 
-          {/* Horizontal Nav Links */}
-          <nav className="flex items-center gap-0.5 overflow-x-auto zen-no-scrollbar py-1">
+          {/* Desktop Horizontal Nav Links */}
+          <nav className="hidden lg:flex items-center gap-0.5 overflow-x-auto zen-no-scrollbar py-1">
             {NAV_ITEMS.map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
                 className={({ isActive }) =>
-                  `relative inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-[13px] font-medium whitespace-nowrap transition-colors ${
+                  `relative inline-flex items-center gap-1.5 px-2 xl:px-2.5 py-1.5 rounded-lg text-[13px] font-medium whitespace-nowrap transition-colors ${
                     isActive ? "zen-nav-active" : "hover:opacity-85"
                   }`
                 }
@@ -186,8 +228,40 @@ export default function AppShell({ theme, colors, user, onLogout, onToggleTheme 
             ))}
           </nav>
 
-          {/* Right Controls: Stats Pill, Theme Toggle, Auth */}
-          <div className="flex items-center gap-2 shrink-0">
+          {/* Right Controls: Mobile Menu Switcher + Stats Pill + Theme Toggle + Auth */}
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={() => setMobileMenuOpen((v) => !v)}
+              aria-expanded={mobileMenuOpen}
+              aria-label="打开导航菜单"
+              className="lg:hidden inline-flex items-center gap-1.5 rounded-xl px-2.5 py-1.5 text-xs font-semibold cursor-pointer transition-colors"
+              style={{
+                background: mobileMenuOpen ? "var(--accent-soft)" : "var(--bg-subtle)",
+                color: mobileMenuOpen ? "var(--accent-primary)" : "var(--text-primary)",
+              }}
+            >
+              <span className="opacity-85">{activeNav.icon}</span>
+              <span>{activeNav.label}</span>
+              {stats.wrongPending > 0 && (
+                <span
+                  className="h-1.5 w-1.5 rounded-full"
+                  style={{ background: "var(--accent-secondary)" }}
+                />
+              )}
+              <svg
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.2"
+                className={`transition-transform duration-200 ${mobileMenuOpen ? "rotate-180" : ""}`}
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+
             <span
               className="hidden xl:inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-medium zen-tnum"
               style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
@@ -199,20 +273,20 @@ export default function AppShell({ theme, colors, user, onLogout, onToggleTheme 
             <button
               type="button"
               onClick={onToggleTheme}
-              className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium transition-colors hover:opacity-85 cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 rounded-xl h-8 w-8 lg:w-auto lg:px-2.5 text-xs font-medium transition-colors hover:opacity-85 cursor-pointer"
               style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
               title={theme === "dark" ? "切换到白昼英伦书房" : "切换到暗夜影院模式"}
               aria-label="切换主题"
             >
               {theme === "dark" ? ICONS.sun : ICONS.moon}
-              <span className="hidden md:inline">{theme === "dark" ? "白昼" : "暗夜"}</span>
+              <span className="hidden lg:inline">{theme === "dark" ? "白昼" : "暗夜"}</span>
             </button>
 
             {user ? (
               <button
                 type="button"
                 onClick={onLogout}
-                className="rounded-lg px-2.5 py-1.5 text-xs font-medium cursor-pointer"
+                className="rounded-xl px-2.5 py-1.5 text-xs font-medium cursor-pointer"
                 style={{ color: "var(--text-muted)" }}
                 title={`当前账号：${user.username}`}
               >
@@ -221,7 +295,7 @@ export default function AppShell({ theme, colors, user, onLogout, onToggleTheme 
             ) : (
               <NavLink
                 to="/login"
-                className="rounded-lg px-2.5 py-1.5 text-xs font-semibold"
+                className="rounded-xl px-2.5 py-1.5 text-xs font-semibold whitespace-nowrap"
                 style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}
               >
                 登录
@@ -230,6 +304,82 @@ export default function AppShell({ theme, colors, user, onLogout, onToggleTheme 
           </div>
         </div>
       </header>
+
+      {/* Mobile / Tablet Grouped Menu Drawer */}
+      {mobileMenuOpen &&
+        typeof document !== "undefined" &&
+        createPortal(
+          <div className="lg:hidden fixed inset-0 top-[53px] z-50">
+            <button
+              type="button"
+              aria-label="关闭导航菜单"
+              onClick={() => setMobileMenuOpen(false)}
+              className="absolute inset-0 cursor-pointer"
+              style={{ background: "rgba(0, 0, 0, 0.35)" }}
+            />
+            <nav
+              aria-label="全站导航"
+              className="relative mx-3 mt-2 max-h-[calc(100dvh-72px)] overflow-y-auto rounded-2xl p-4 shadow-xl zen-card space-y-4"
+              style={{ background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}
+            >
+              <div
+                className="flex items-center justify-between rounded-xl px-3 py-2 text-xs"
+                style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
+              >
+                <span className="zen-tnum">已掌握词卡 <strong style={{ color: "var(--accent-primary)" }}>{stats.mastered}</strong></span>
+                {stats.wrongPending > 0 ? (
+                  <span className="zen-tnum" style={{ color: "var(--accent-secondary)" }}>
+                    待复习错题 {stats.wrongPending} 道
+                  </span>
+                ) : (
+                  <span>今日学习节奏良好</span>
+                )}
+              </div>
+
+              {NAV_GROUPS.map((group) => (
+                <div key={group.title} className="space-y-2">
+                  <p
+                    className="px-1 text-[11px] font-semibold tracking-[0.14em] uppercase"
+                    style={{ color: "var(--text-muted)" }}
+                  >
+                    {group.title}
+                  </p>
+                  <div className="grid grid-cols-3 sm:grid-cols-4 gap-2">
+                    {group.items.map((item) => (
+                      <NavLink
+                        key={item.to}
+                        to={item.to}
+                        onClick={() => setMobileMenuOpen(false)}
+                        className={({ isActive }) =>
+                          `relative flex items-center justify-center gap-1.5 rounded-xl px-2.5 py-2.5 text-xs font-medium transition-colors ${
+                            isActive ? "zen-nav-active" : ""
+                          }`
+                        }
+                        style={({ isActive }) =>
+                          isActive
+                            ? undefined
+                            : { background: "var(--bg-subtle)", color: "var(--text-secondary)" }
+                        }
+                      >
+                        <span className="shrink-0 opacity-85">{item.icon}</span>
+                        <span>{item.label}</span>
+                        {item.to === "/wrongbook" && stats.wrongPending > 0 && (
+                          <span
+                            className="rounded-full px-1.5 py-0.5 text-[10px] font-semibold zen-tnum leading-none"
+                            style={{ background: "var(--accent-secondary-soft)", color: "var(--accent-secondary)" }}
+                          >
+                            {stats.wrongPending}
+                          </span>
+                        )}
+                      </NavLink>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </nav>
+          </div>,
+          document.body,
+        )}
 
       {/* Main Content */}
       <main className="flex-1 overflow-y-auto min-w-0">

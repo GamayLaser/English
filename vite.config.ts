@@ -4,6 +4,7 @@ import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { cloudflare } from "@cloudflare/vite-plugin";
+import { localPodcastsPlugin } from "./scripts/local-podcasts-plugin";
 import { localShowsPlugin } from "./scripts/local-shows-plugin";
 
 function localCardMediaPlugin(): Plugin {
@@ -29,10 +30,16 @@ export default defineConfig({
   plugins: [
     localCardMediaPlugin(),
     localShowsPlugin(import.meta.dirname),
+    localPodcastsPlugin(import.meta.dirname),
     react(),
     tailwindcss(),
     cloudflare(),
   ],
+  server: {
+    watch: {
+      ignored: ["**/local-media/**"],
+    },
+  },
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "./src"),

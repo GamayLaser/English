@@ -16,7 +16,9 @@
     "upload:cards": "node scripts/upload-cards-to-r2.mjs",
     "split:vocab": "node scripts/split-vocab-data.mjs",
     "shows:clean-srt": "node scripts/clean-srt.mjs",
-    "shows:process": "node scripts/process-shows.mjs"
+    "shows:process": "node scripts/process-shows.mjs",
+    "podcasts:import": "node scripts/import-podcasts.mjs",
+    "podcasts:align": "python scripts/align-podcasts.py --all --workers 2 --threads 6"
   },
   "dependencies": {
     "drizzle-orm": "^0.41.0",

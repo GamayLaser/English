@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from "react";
-import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigate } from "react-router";
+import { BrowserRouter, Navigate, Route, Routes, useNavigate } from "react-router";
 import type { UserProfile } from "@shared/schemas";
 import { activatePrivateWorkspaceStorage } from "../features/persistence/privateWorkspaceStore";
 import { api } from "../lib/api";
@@ -9,6 +9,7 @@ import AppShell from "./AppShell";
 
 const TodayPage = lazy(() => import("../pages/TodayPage"));
 const ShowsPage = lazy(() => import("../pages/ShowsPage"));
+const PodcastsPage = lazy(() => import("../pages/PodcastsPage"));
 const CardsPage = lazy(() => import("../pages/CardsPage"));
 const TranslationPage = lazy(() => import("../pages/TranslationPage"));
 const WrongbookPage = lazy(() => import("../pages/WrongbookPage"));
@@ -18,7 +19,6 @@ const ListeningPractice = lazy(() => import("../pages/ListeningPractice"));
 const WritingPractice = lazy(() => import("../pages/WritingPractice"));
 const ContentLibrary = lazy(() => import("../pages/ContentLibrary"));
 const LoginPage = lazy(() => import("../pages/LoginPage"));
-const FloatingTranslator = lazy(() => import("../components/FloatingTranslator"));
 
 function PageLoader() {
   return <div className="py-16 text-center text-sm opacity-60">正在加载页面…</div>;
@@ -126,7 +126,6 @@ function AppRouter({
   onLogout: () => Promise<void>;
   onToggleTheme: () => void;
 }) {
-  const location = useLocation();
   const navigate = useNavigate();
 
   async function handleLogoutAndRedirect() {
@@ -155,6 +154,7 @@ function AppRouter({
           <Route index element={<Navigate to="/today" replace />} />
           <Route path="/today" element={<TodayPage c={colors} />} />
           <Route path="/shows" element={<ShowsPage c={colors} />} />
+          <Route path="/podcasts" element={<PodcastsPage c={colors} />} />
           <Route path="/words" element={<CardsPage mode="word" c={colors} />} />
           <Route path="/phrases" element={<CardsPage mode="phrase" c={colors} />} />
           <Route path="/sentences" element={<CardsPage mode="sentence" c={colors} />} />
@@ -168,7 +168,6 @@ function AppRouter({
           <Route path="*" element={<Navigate to="/today" replace />} />
         </Route>
       </Routes>
-      {location.pathname !== "/login" && <FloatingTranslator c={colors} />}
     </Suspense>
   );
 }

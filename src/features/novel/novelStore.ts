@@ -32,7 +32,7 @@ export type NovelChapterContent = {
 const LAST_NOVEL_CHAPTER_KEY = "english:last-novel-chapter-v1";
 const CHAPTER_CACHE = new Map<string, NovelChapterContent>();
 let indexCache: NovelIndex | null = null;
-const BOOK_CHAPTER_PREFIX = /^Book (?:One|Two|Three) · Chapter \d+:\s*/i;
+const BOOK_CHAPTER_PREFIX = /^Book (?:One|Two|Three|Four|Five) · Chapter \d+:\s*/i;
 
 function stripBookChapterPrefix(title: string): string {
   return title.replace(BOOK_CHAPTER_PREFIX, "").trim() || title;
