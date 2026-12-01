@@ -11,3 +11,7 @@ public/shows/*.mkv
 local-media/cards-webp/
 local-media/shows/
 local-media/podcasts/
+local-media/novels/
+*.log
+*.log.err
+*.tsbuildinfo

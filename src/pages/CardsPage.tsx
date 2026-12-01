@@ -53,6 +53,218 @@ const STATUS_FILTERS = [
 const SPEEDS = [1.0, 1.2, 0.8];
 const PAGE_BATCH_SIZE = 48;
 
+type CategoryOption = { value: string; label: string; count?: number };
+type CategoryOptionGroup = { label: string; options: CategoryOption[] };
+
+/** 单词 / 词组主题：按学习用途重新划分为 6 组，覆盖全部词库分类。 */
+const CATEGORY_THEME_IDS: Array<{ label: string; ids: string[] }> = [
+  {
+    label: "高频动作与表达",
+    ids: [
+      "daily-routines", "body-actions", "everyday-actions", "hands-tasks", "home-housework",
+      "cooking-actions", "communication-verbs", "digital-actions", "core-verbs", "verb-combinations",
+      "verb-patterns", "organising-phrases", "linking-adverbs", "situation-phrases", "language-learning",
+    ],
+  },
+  {
+    label: "情景 · 社交短语",
+    ids: [
+      "travel-phrases", "everyday-phrases", "scene-phrases", "meal-shopping-phrases", "social-phrases",
+      "health-phrases", "time-phrases", "adjective-phrases", "reference-comparison", "question-patterns",
+      "reference-quantity", "manner-degree", "people-descriptions", "feelings", "condition-state",
+    ],
+  },
+  {
+    label: "人物 · 工作 · 概念",
+    ids: [
+      "body-parts", "people-family", "jobs", "personal-info", "personal-care", "ideas-concepts",
+      "work-business", "general-nouns", "healthcare-items", "sports-hobbies", "celebrations",
+    ],
+  },
+  {
+    label: "家居 · 出行 · 自然",
+    ids: [
+      "home-rooms", "household-items", "kitchen-items", "clothes", "town-places", "transport",
+      "travel-facilities", "geography", "nature-weather", "animals", "materials", "food-items",
+      "drinks-dining", "restaurant", "money-shopping",
+    ],
+  },
+  {
+    label: "描述 · 时间 · 空间",
+    ids: [
+      "size-quality", "food-taste", "colors-shapes", "weather-conditions", "prepositions-place",
+      "prepositions-movement", "place-expressions", "order-quantity", "time-day", "week-seasons",
+      "months-calendar", "time-frequency", "tools-measurement", "school-office", "technology",
+      "objects-parts", "relation-words",
+    ],
+  },
+  {
+    label: "行业专项（外贸 / 美容）",
+    ids: [
+      "trade-sales", "trade-orders", "trade-shipping", "trade-quality", "trade-phrases",
+      "beauty-devices", "beauty-skin", "beauty-components", "beauty-parameters", "beauty-phrases",
+      "beauty-applications", "beauty-hair", "beauty-body", "beauty-facial", "beauty-consultation",
+    ],
+  },
+];
+
+/** 句子情境：按交际场景重新划分为 6 组。 */
+const SENTENCE_TOPIC_THEMES: Array<{ label: string; pattern: RegExp }> = [
+  { label: "沟通与交际", pattern: /greeting|introduction|chat|help|request|reply|refus|opinion|discussion|phone|message/i },
+  { label: "日常生活与消费", pattern: /home|daily|food|dining|shopping|service|money|bank|time|plan|delivery/i },
+  { label: "出行与安全", pattern: /travel|direction|hotel|airport|flight|weather|outdoor|public places|safety|emergenc/i },
+  { label: "工作与学习", pattern: /work|collaborat|learning|understanding|professional|training/i },
+  { label: "健康与情绪", pattern: /health|appointment|feeling|support/i },
+  { label: "行业场景（外贸 / 美容）", pattern: /customer|quote|order|shipping|trade|after-sales|beauty|equipment|installation|troubleshoot/i },
+];
+
+function groupSentenceTopics(topics: string[]): CategoryOptionGroup[] {
+  const buckets = SENTENCE_TOPIC_THEMES.map((theme) => ({ label: theme.label, options: [] as CategoryOption[] }));
+  const rest: CategoryOption[] = [];
+  for (const topic of topics) {
+    const option = { value: topic, label: topic };
+    const idx = SENTENCE_TOPIC_THEMES.findIndex((theme) => theme.pattern.test(topic));
+    if (idx >= 0) buckets[idx].options.push(option);
+    else rest.push(option);
+  }
+  if (rest.length) buckets.push({ label: "其他情境", options: rest });
+  return buckets.filter((bucket) => bucket.options.length > 0);
+}
+
+/** 主题下拉卡片：分组、可搜索、点击外部/Esc 关闭。 */
+function CategoryDropdown({
+  c,
+  value,
+  allValue,
+  allLabel,
+  groups,
+  onChange,
+}: {
+  c: ThemeColors;
+  value: string;
+  allValue: string;
+  allLabel: string;
+  groups: CategoryOptionGroup[];
+  onChange: (value: string) => void;
+}) {
+  const [open, setOpen] = useState(false);
+  const [query, setQuery] = useState("");
+  const rootRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const onPointerDown = (event: PointerEvent) => {
+      if (rootRef.current && !rootRef.current.contains(event.target as Node)) setOpen(false);
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [open]);
+
+  const selected = groups.flatMap((group) => group.options).find((option) => option.value === value);
+  const q = query.trim().toLowerCase();
+  const shownGroups = groups
+    .map((group) => ({
+      label: group.label,
+      options: group.options.filter(
+        (option) => !q || option.label.toLowerCase().includes(q) || option.value.toLowerCase().includes(q),
+      ),
+    }))
+    .filter((group) => group.options.length > 0);
+
+  const choose = (next: string) => {
+    onChange(next);
+    setOpen(false);
+    setQuery("");
+  };
+
+  return (
+    <div ref={rootRef} className="relative">
+      <button
+        type="button"
+        aria-expanded={open}
+        onClick={() => setOpen((prev) => !prev)}
+        className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border px-3 text-[13px] font-medium cursor-pointer transition-colors outline-none sm:w-[240px]"
+        style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
+      >
+        <span className="truncate">{selected?.label ?? allLabel}</span>
+        <svg
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2.5"
+          className={`shrink-0 transition-transform ${open ? "rotate-180" : ""}`}
+        >
+          <polyline points="6 9 12 15 18 9" />
+        </svg>
+      </button>
+
+      {open && (
+        <div
+          className="absolute right-0 top-[calc(100%+8px)] z-50 w-[min(320px,85vw)] rounded-2xl border p-2 zen-card"
+          style={{ background: c.card, borderColor: c.border, boxShadow: "0 18px 40px -16px rgba(15,23,42,0.35)" }}
+        >
+          <div className="px-1 pb-2">
+            <input
+              autoFocus
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="搜索分类…"
+              className="h-8 w-full rounded-lg border px-2.5 text-xs outline-none"
+              style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
+            />
+          </div>
+          <div className="max-h-[300px] overflow-y-auto zen-no-scrollbar">
+            <button
+              type="button"
+              onClick={() => choose(allValue)}
+              className="mb-1 flex w-full items-center justify-between rounded-lg px-2.5 py-1.5 text-left text-[13px] font-medium cursor-pointer"
+              style={{ background: value === allValue ? c.accentDim : "transparent", color: value === allValue ? c.accent : c.fg }}
+            >
+              <span>{allLabel}</span>
+            </button>
+            {shownGroups.map((group) => (
+              <div key={group.label} className="px-1 pb-1.5">
+                <p className="px-2 py-1 text-[11px] font-semibold tracking-wide" style={{ color: c.fgMuted }}>
+                  {group.label}
+                </p>
+                {group.options.map((option) => (
+                  <button
+                    key={option.value}
+                    type="button"
+                    onClick={() => choose(option.value)}
+                    className="flex w-full items-center justify-between gap-2 rounded-lg px-2.5 py-1.5 text-left text-[13px] cursor-pointer"
+                    style={{
+                      background: value === option.value ? c.accentDim : "transparent",
+                      color: value === option.value ? c.accent : c.fg,
+                    }}
+                  >
+                    <span className="truncate">{option.label}</span>
+                    {option.count !== undefined && (
+                      <span className="zen-tnum shrink-0 text-[11px] opacity-60">{option.count}</span>
+                    )}
+                  </button>
+                ))}
+              </div>
+            ))}
+            {shownGroups.length === 0 && (
+              <p className="px-2 py-4 text-center text-xs" style={{ color: c.fgMuted }}>没有匹配的分类</p>
+            )}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 function SpeakerSvg({ size = 16 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -351,22 +563,26 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     return map;
   }, [categories]);
 
-  const PRIORITY_CATEGORY_RE = /(verb|communication|everyday|scene|situation|social|organising|work|business|travel|meal|shopping|idea|phrasal|linking)/i;
-
-  const { adultCategories, basicCategories, visibleCategories } = useMemo(() => {
+  const categoryGroups = useMemo<CategoryOptionGroup[]>(() => {
     const filtered = categories.filter((cat) => {
       if (mode === "sentence" && cat.group !== "sentence") return false;
       if (mode !== "sentence" && cat.group === "sentence") return false;
       return true;
     });
-    const adult = filtered.filter((c) => PRIORITY_CATEGORY_RE.test(c.id) || PRIORITY_CATEGORY_RE.test(c.nameEn));
-    const basic = filtered.filter((c) => !(PRIORITY_CATEGORY_RE.test(c.id) || PRIORITY_CATEGORY_RE.test(c.nameEn)));
-    return {
-      adultCategories: adult,
-      basicCategories: basic,
-      visibleCategories: [...adult, ...basic],
-    };
+    const byId = new Map(filtered.map((cat) => [cat.id, cat]));
+    return CATEGORY_THEME_IDS.map((theme) => ({
+      label: theme.label,
+      options: theme.ids
+        .map((id) => byId.get(id))
+        .filter((cat): cat is VocabCategoryMeta => Boolean(cat))
+        .map((cat) => ({ value: cat.id, label: cat.nameEn, count: cat.count })),
+    })).filter((group) => group.options.length > 0);
   }, [categories, mode]);
+
+  const categoryTotal = useMemo(
+    () => categoryGroups.reduce((sum, group) => sum + group.options.length, 0),
+    [categoryGroups],
+  );
 
   const sentenceTopics = useMemo(() => {
     const set = new Set<string>();
@@ -375,6 +591,8 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     }
     return [...set];
   }, [entries]);
+
+  const sentenceTopicGroups = useMemo(() => groupSentenceTopics(sentenceTopics), [sentenceTopics]);
 
   const filteredCards = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -595,7 +813,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center">
-              <div className="flex-1">
+              <div className="flex-1 sm:pr-5">
                 <SearchField
                   c={c}
                   value={searchQuery}
@@ -604,51 +822,27 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                   label={meta.title}
                 />
               </div>
-              {mode !== "sentence" ? (
-                <select
-                  value={currentCategory}
-                  onChange={(e) => setCurrentCategory(e.target.value)}
-                  className="min-h-9 rounded-xl border px-3 py-1.5 text-[13px] font-medium outline-none sm:w-64"
-                  style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
-                  aria-label="选择主题分类"
-                >
-                  <option value="all">全部主题 ({visibleCategories.length})</option>
-                  {adultCategories.length > 0 && (
-                    <optgroup label="成人高频与进阶">
-                      {adultCategories.map((cat) => (
-                        <option key={cat.id} value={cat.id}>
-                          {cat.nameEn} ({cat.count})
-                        </option>
-                      ))}
-                    </optgroup>
-                  )}
-                  {basicCategories.length > 0 && (
-                    <optgroup label="基础具象词汇（巩固）">
-                      {basicCategories.map((cat) => (
-                        <option key={cat.id} value={cat.id}>
-                          {cat.nameEn} ({cat.count})
-                        </option>
-                      ))}
-                    </optgroup>
-                  )}
-                </select>
-              ) : (
-                sentenceTopics.length > 0 && (
-                  <select
+              <div className="sm:-ml-5 sm:mr-5">
+                {mode !== "sentence" ? (
+                  <CategoryDropdown
+                    c={c}
+                    value={currentCategory}
+                    allValue="all"
+                    allLabel={`全部主题 (${categoryTotal})`}
+                    groups={categoryGroups}
+                    onChange={setCurrentCategory}
+                  />
+                ) : sentenceTopicGroups.length > 0 ? (
+                  <CategoryDropdown
+                    c={c}
                     value={sentenceTopic}
-                    onChange={(e) => setSentenceTopic(e.target.value)}
-                    className="min-h-9 rounded-xl border px-3 py-1.5 text-[13px] font-medium outline-none sm:w-56"
-                    style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
-                  >
-                    <option value="">全部情境 ({sentenceTopics.length})</option>
-                    {sentenceTopics.map((t) => (
-                      <option key={t} value={t}>
-                        {t}
-                      </option>
-                    ))}
-                  </select>
-                )
-              )}
+                    allValue=""
+                    allLabel={`全部情境 (${sentenceTopics.length})`}
+                    groups={sentenceTopicGroups}
+                    onChange={setSentenceTopic}
+                  />
+                ) : null}
+              </div>
             </div>
           </div>
         </Card>

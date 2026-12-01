@@ -26,10 +26,10 @@ export function EnglishPageHeader({ eyebrow, title, description, aside, children
 }
 
 export function EnglishSegmentedTabs({ tabs, value, onChange, ariaLabel, c }: { tabs: EnglishSegment[]; value: string; onChange: (value: string) => void; ariaLabel: string; c: ThemeColors }) {
-  return <div {...englishSegmentedTabListProps(ariaLabel)} className="flex flex-wrap gap-1 rounded-xl p-1" style={{ background: c.inputBg }}>
+  return <div {...englishSegmentedTabListProps(ariaLabel)} className="zen-no-scrollbar flex flex-nowrap gap-1 overflow-x-auto rounded-xl p-1" style={{ background: c.inputBg }}>
     {tabs.map((tab) => {
       const active = tab.id === value;
-      return <button key={tab.id} type="button" role="tab" aria-selected={active} onClick={() => onChange(tab.id)} className={englishSegmentClassName(active)} style={{ background: active ? c.card : "transparent", color: active ? c.fg : c.fgMuted, border: `1px solid ${active ? c.border : "transparent"}` }}>{tab.label}</button>;
+      return <button key={tab.id} type="button" role="tab" aria-selected={active} onClick={() => onChange(tab.id)} className={`${englishSegmentClassName(active)} whitespace-nowrap`} style={{ background: active ? c.card : "transparent", color: active ? c.fg : c.fgMuted, border: `1px solid ${active ? c.border : "transparent"}` }}>{tab.label}</button>;
     })}
   </div>;
 }

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { EnglishButton, EnglishPageHeader } from "../components/english/EnglishUi";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
-import { startStreamingReadingAudio } from "../features/reading/elevenLabsTts";
+import { playBrowserSpeech, stopBrowserSpeech } from "../features/vocab/vocabStore";
 import { evaluateListening } from "../features/listening/listeningEvaluator";
 import { loadListeningLibrary } from "../features/listening/listeningLibrary";
 import {
@@ -56,13 +56,11 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
   );
   const [busy, setBusy] = useState(false);
   const [audioBusy, setAudioBusy] = useState(false);
-  const [ready, setReady] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [showTranscript, setShowTranscript] = useState(false);
   const [instantChecked, setInstantChecked] = useState(false);
   const [message, setMessage] = useState("");
-  const player = useRef<HTMLAudioElement | null>(null);
-  const audioStopRef = useRef<(() => void) | null>(null);
+  const speechPlayingRef = useRef(false);
   const refs = useRef<Array<HTMLInputElement | null>>([]);
   const lastWorkspaceRevision = useRef(0);
   const spaceToggleRef = useRef<() => void>(() => {});
@@ -85,15 +83,12 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
     if (!article) return;
     saveLastListeningArticle(article.id);
     setProgress(loadListeningProgress(article.id));
-    setReady(false);
     setPlaying(false);
     setShowTranscript(false);
     setInstantChecked(false);
     setMessage("");
-    audioStopRef.current?.();
-    audioStopRef.current = null;
-    player.current?.pause();
-    player.current = null;
+    stopBrowserSpeech();
+    speechPlayingRef.current = false;
   }, [article?.id]);
 
   if (!article) return null;
@@ -118,46 +113,28 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
   };
 
   const stop = () => {
-    const audio = player.current;
-    if (!audio) return;
-    audioStopRef.current?.();
-    audioStopRef.current = null;
-    audio.pause();
-    audio.currentTime = 0;
+    stopBrowserSpeech();
+    speechPlayingRef.current = false;
     setPlaying(false);
   };
 
   async function play() {
-    if (player.current) {
-      try {
-        player.current.onended = () => setPlaying(false);
-        await player.current.play();
-        setPlaying(true);
-      } catch (error) {
-        setMessage(error instanceof Error ? error.message : "音频播放失败，请重试。");
-      }
+    if (speechPlayingRef.current) {
+      stop();
       return;
     }
     setAudioBusy(true);
     setMessage("");
     try {
-      const session = await startStreamingReadingAudio({ text: article.content });
-      const audio = session.player;
-      audio.onended = () => {
-        audioStopRef.current = null;
-        setPlaying(false);
-      };
-      audio.onerror = () => setMessage("音频暂时无法播放，请重试。");
-      player.current = audio;
-      audioStopRef.current = session.stop;
-      void session.finished.catch((error: unknown) => {
-        if (player.current !== audio) return;
-        setMessage(error instanceof Error ? error.message : "音频传输中断，请重试。");
-      });
-      setReady(true);
+      speechPlayingRef.current = true;
       setPlaying(true);
+      await playBrowserSpeech(article.content, 1);
+      speechPlayingRef.current = false;
+      setPlaying(false);
     } catch (error) {
-      setMessage(error instanceof Error ? error.message : "音频生成失败，请重试。");
+      speechPlayingRef.current = false;
+      setPlaying(false);
+      setMessage(error instanceof Error ? error.message : "朗读失败，请重试。");
     } finally {
       setAudioBusy(false);
     }
@@ -165,12 +142,8 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
 
   spaceToggleRef.current = () => {
     if (audioBusy) return;
-    if (playing) {
-      player.current?.pause();
-      setPlaying(false);
-    } else {
-      void play();
-    }
+    if (playing) stop();
+    else void play();
   };
 
   async function score() {
@@ -262,7 +235,7 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
                   <polygon points="6 4 20 12 6 20 6 4" />
                 )}
               </svg>
-              {audioBusy ? "正在准备…" : playing ? "停止播放" : ready ? "播放原声" : "准备并播放"}
+              {audioBusy ? "正在准备…" : playing ? "停止朗读" : "朗读原文"}
             </EnglishButton>
           </>
         }

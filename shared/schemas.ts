@@ -26,10 +26,6 @@ export const aiChatInputSchema = z.object({
   responseFormat: z.enum(["json_object"]).nullable().optional().default(null),
 });
 
-export const audioTtsInputSchema = z.object({
-  text: z.string().trim().min(1).max(10_000),
-});
-
 export type UserProfile = {
   id: string;
   username: string;

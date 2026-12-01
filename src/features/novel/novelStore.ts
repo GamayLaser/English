@@ -20,6 +20,14 @@ export type NovelIndex = {
   volumes: NovelVolumeMeta[];
 };
 
+export type NovelCue = {
+  id: string;
+  index: number;
+  startSec: number;
+  endSec: number;
+  text: string;
+};
+
 export type NovelChapterContent = {
   id: string;
   volumeId: string;
@@ -27,6 +35,12 @@ export type NovelChapterContent = {
   wordCount: number;
   story: string;
   studyGuide: string;
+  /** Local TTS audio path; e.g. /novels/vol-1/001-The-Red-Bike.mp3 */
+  audioUrl?: string;
+  audioDurationSec?: number;
+  alignment?: string;
+  /** One cue per story paragraph, in the same order. */
+  cues?: NovelCue[];
 };
 
 const LAST_NOVEL_CHAPTER_KEY = "english:last-novel-chapter-v1";

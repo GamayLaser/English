@@ -15,7 +15,6 @@ import {
   type NovelChapterContent,
   type NovelIndex,
 } from "../features/novel/novelStore";
-import { startStreamingReadingAudio } from "../features/reading/elevenLabsTts";
 import { placeVocabCard, VocabCardPopover } from "../components/english/VocabCardPopover";
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher } from "../features/vocab/vocabMatcher";
 import {
@@ -96,10 +95,13 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
   const [playingAudio, setPlayingAudio] = useState(false);
   const [hasChapterAudio, setHasChapterAudio] = useState(false);
   const [audioMessage, setAudioMessage] = useState("");
+  const [activeCueIndex, setActiveCueIndex] = useState(-1);
+  const [audioRate, setAudioRate] = useState(1);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const audioUrlRef = useRef<string | null>(null);
   const audioStopRef = useRef<(() => void) | null>(null);
+  const cueTickRef = useRef<number | null>(null);
   const summaryMicRef = useRef<{ stop: () => void } | null>(null);
   const tocDrawerRef = useRef<HTMLElement | null>(null);
   const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
@@ -275,12 +277,64 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
   function stopAudio() {
     audioStopRef.current?.();
     audioStopRef.current = null;
+    if (cueTickRef.current !== null) {
+      window.clearInterval(cueTickRef.current);
+      cueTickRef.current = null;
+    }
     audioRef.current?.pause();
     audioRef.current = null;
     if (audioUrlRef.current) URL.revokeObjectURL(audioUrlRef.current);
     audioUrlRef.current = null;
     setPlayingAudio(false);
     setHasChapterAudio(false);
+    setActiveCueIndex(-1);
+  }
+
+  /** Start (or jump within) the local chapter audio at a given cue index. */
+  function playCue(index: number, autoplay = true) {
+    const cues = chapter?.cues;
+    const audioUrl = chapter?.audioUrl;
+    if (!cues?.length || !audioUrl || index < 0 || index >= cues.length) return false;
+    let player = audioRef.current;
+    if (!player) {
+      player = new Audio(audioUrl);
+      player.playbackRate = audioRate;
+      player.onended = () => {
+        setPlayingAudio(false);
+        setActiveCueIndex(-1);
+      };
+      player.onerror = () => {
+        setAudioMessage("本地音频播放失败，请刷新重试。");
+        stopAudio();
+      };
+      audioRef.current = player;
+    }
+    player.currentTime = Math.max(0, cues[index].startSec);
+    setActiveCueIndex(index);
+    setHasChapterAudio(true);
+    if (autoplay) {
+      void player.play().then(() => {
+        setPlayingAudio(true);
+        startCueTracking();
+      }).catch(() => setPlayingAudio(false));
+    }
+    return true;
+  }
+
+  /** Keep the highlighted cue in sync with playback position. */
+  function startCueTracking() {
+    if (cueTickRef.current !== null) return;
+    cueTickRef.current = window.setInterval(() => {
+      const player = audioRef.current;
+      const cues = chapter?.cues;
+      if (!player || player.paused || !cues?.length) return;
+      const t = player.currentTime;
+      let found = -1;
+      for (let i = 0; i < cues.length; i += 1) {
+        if (t >= cues[i].startSec && t < cues[i].endSec) { found = i; break; }
+      }
+      if (found >= 0) setActiveCueIndex((prev) => (prev === found ? prev : found));
+    }, 200);
   }
 
   useEffect(() => {
@@ -447,23 +501,50 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
   }
 
   function renderParagraphList(list: typeof paragraphs) {
-    return list.map((paragraph) => {
+    return list.map((paragraph, paragraphIndex) => {
       const matchingLineIds = [paragraph.id, ...paragraph.legacyLineIds];
       const segments = chapterRenderedParagraphs.get(paragraph.id) ?? [];
       let sourceCursor = 0;
+      const cue = chapter?.cues?.[paragraphIndex];
+      const hasCue = Boolean(chapter?.audioUrl && cue);
+      const isActiveCue = hasCue && activeCueIndex === paragraphIndex;
 
       return (
         <div
           key={paragraph.id}
           data-reading-line={paragraph.id}
+          data-audio-cue={hasCue ? String(paragraphIndex) : undefined}
           onMouseUp={(event) => {
             if (!(event.target instanceof HTMLElement && event.target.closest("button"))) {
               void captureSelection(paragraph.id, paragraph.text);
             }
           }}
-          className="select-text"
+          className={`select-text group relative ${isActiveCue ? "novel-cue-active" : ""}`}
+          style={isActiveCue ? { background: c.accentDim, borderRadius: 6 } : undefined}
         >
+          {hasCue && (
+            <button
+              type="button"
+              onClick={(event) => {
+                event.stopPropagation();
+                playCue(paragraphIndex);
+              }}
+              className="absolute -left-7 top-1 hidden size-5 place-items-center rounded-full text-[11px] opacity-60 transition-opacity hover:opacity-100 lg:grid"
+              style={{ border: `1px solid ${c.accent}`, color: c.accent, background: c.card }}
+              title={isActiveCue ? "暂停" : "从这句开始播放"}
+              aria-label={`播放第 ${paragraphIndex + 1} 句`}
+            >
+              {isActiveCue && playingAudio ? "Ⅱ" : "▶"}
+            </button>
+          )}
           <p
+            onClick={hasCue ? (event) => {
+              if (event.target instanceof HTMLElement && event.target.closest("button")) return;
+              const selection = window.getSelection();
+              if (selection && !selection.isCollapsed) return;
+              playCue(paragraphIndex);
+            } : undefined}
+            className={hasCue ? "cursor-pointer" : undefined}
             style={{
               color: c.fg,
               fontFamily: READING_FONT_FAMILY,
@@ -643,31 +724,49 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
         current.pause();
         setPlayingAudio(false);
       } else {
-        void current.play().then(() => setPlayingAudio(true)).catch(() => {});
+        void current.play().then(() => {
+          setPlayingAudio(true);
+          startCueTracking();
+        }).catch(() => {});
       }
       return;
     }
     stopAudio();
-    setAudioBusy(true);
     setAudioMessage("");
-    try {
-      const session = await startStreamingReadingAudio({ text: chapter.story });
-      const player = session.player;
-      audioRef.current = player;
-      audioUrlRef.current = session.url;
-      audioStopRef.current = session.stop;
-      setHasChapterAudio(true);
-      player.onended = () => stopAudio();
-      player.onerror = () => {
-        stopAudio();
-        setAudioMessage("音频暂时无法播放，请重试。");
-      };
-      setPlayingAudio(true);
-    } catch (error) {
-      setAudioMessage(error instanceof Error ? error.message : "朗读生成失败，请重试。");
-    } finally {
-      setAudioBusy(false);
+
+    if (!chapter.audioUrl || !chapter.cues?.length) {
+      setAudioMessage("本章暂无本地音频。");
+      return;
     }
+
+    setAudioBusy(true);
+    const probe = new Audio(chapter.audioUrl);
+    probe.preload = "metadata";
+    await new Promise<void>((resolve) => {
+      const done = () => resolve();
+      probe.addEventListener("canplay", done, { once: true });
+      probe.addEventListener("error", done, { once: true });
+      window.setTimeout(done, 3500);
+    });
+    setAudioBusy(false);
+    if (probe.error) {
+      setAudioMessage("本地音频播放失败，请检查音频文件。");
+      return;
+    }
+    audioRef.current = probe;
+    probe.playbackRate = audioRate;
+    probe.onended = () => {
+      setPlayingAudio(false);
+      setActiveCueIndex(-1);
+    };
+    probe.onerror = () => setAudioMessage("本地音频播放失败，请重试。");
+    probe.currentTime = chapter.cues[0].startSec;
+    setHasChapterAudio(true);
+    setActiveCueIndex(0);
+    void probe.play().then(() => {
+      setPlayingAudio(true);
+      startCueTracking();
+    }).catch(() => setPlayingAudio(false));
   }
 
   function toggleSummaryVoice() {
@@ -763,11 +862,20 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
           false,
           "hidden lg:block",
         )}
-        {chip(
-          audioBusy ? "准备中…" : playingAudio ? "暂停朗读" : hasChapterAudio ? "继续朗读" : "朗读本章",
+        {chapter?.audioUrl && chip(
+          audioBusy ? "准备中…" : playingAudio ? "暂停" : hasChapterAudio ? "继续" : "听本章",
           () => void playChapter(),
           playingAudio || hasChapterAudio,
           audioBusy,
+        )}
+        {chapter?.audioUrl && chip(
+          `${audioRate}×`,
+          () => {
+            const next = audioRate >= 1.5 ? 0.75 : audioRate >= 1.15 ? 1.5 : audioRate >= 1 ? 1.15 : 1;
+            setAudioRate(next);
+            if (audioRef.current) audioRef.current.playbackRate = next;
+          },
+          audioRate !== 1,
         )}
         {chapterContent.studyGuide && chip("重点讲解", () => toggleSidePanel("guide"), showStudyGuide)}
         {chip("复述卡", () => toggleSidePanel("retell"), showRetell)}

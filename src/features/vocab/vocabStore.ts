@@ -64,19 +64,43 @@ export function getCardImageUrl(item: VocabEntry, cdnBaseUrl = ""): string {
   return `/api/media/cards/${encodeURIComponent(imageId)}.webp`;
 }
 
-export function speakVocabText(text: string, rate = 1.0): void {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-  window.speechSynthesis.cancel();
-  const utterance = new SpeechSynthesisUtterance(text);
+function pickEnglishVoice(): SpeechSynthesisVoice | undefined {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return undefined;
   const voices = window.speechSynthesis.getVoices();
-  const preferred =
+  return (
     voices.find((v) => v.lang.startsWith("en-US") && /natural|google|samantha/i.test(v.name)) ||
     voices.find((v) => v.lang.startsWith("en-US")) ||
-    voices.find((v) => v.lang.startsWith("en"));
-  if (preferred) utterance.voice = preferred;
-  utterance.lang = preferred?.lang || "en-US";
-  utterance.rate = rate;
-  window.speechSynthesis.speak(utterance);
+    voices.find((v) => v.lang.startsWith("en"))
+  );
+}
+
+export function stopBrowserSpeech(): void {
+  if (typeof window !== "undefined" && "speechSynthesis" in window) {
+    window.speechSynthesis.cancel();
+  }
+}
+
+export function playBrowserSpeech(text: string, rate = 1.0): Promise<void> {
+  const content = text.trim();
+  if (!content) return Promise.reject(new Error("没有可朗读的内容。"));
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+    return Promise.reject(new Error("当前浏览器不支持语音朗读。"));
+  }
+  window.speechSynthesis.cancel();
+  return new Promise((resolve, reject) => {
+    const utterance = new SpeechSynthesisUtterance(content);
+    const preferred = pickEnglishVoice();
+    if (preferred) utterance.voice = preferred;
+    utterance.lang = preferred?.lang || "en-US";
+    utterance.rate = rate;
+    utterance.onend = () => resolve();
+    utterance.onerror = () => reject(new Error("朗读失败，请重试。"));
+    window.speechSynthesis.speak(utterance);
+  });
+}
+
+export function speakVocabText(text: string, rate = 1.0): void {
+  void playBrowserSpeech(text, rate).catch(() => undefined);
 }
 
 const BOOKMARK_KEY = "english:vocab-bookmarked-v1";

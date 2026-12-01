@@ -5,6 +5,7 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { localPodcastsPlugin } from "./scripts/local-podcasts-plugin";
 import { localShowsPlugin } from "./scripts/local-shows-plugin";
+import { localNovelAudioPlugin } from "./scripts/local-novel-audio-plugin";
 
 /** Vite dev without Miniflare — for macOS < 13.5 where `npm run dev` cannot start. */
 function localCardMediaPlugin(): Plugin {
@@ -31,12 +32,13 @@ export default defineConfig({
     localCardMediaPlugin(),
     localShowsPlugin(import.meta.dirname),
     localPodcastsPlugin(import.meta.dirname),
+    localNovelAudioPlugin(import.meta.dirname),
     react(),
     tailwindcss(),
   ],
   server: {
     watch: {
-      ignored: ["**/local-media/**"],
+      ignored: ["**/local-media/**", "**/novel-data/**", "**/podcast-data/**"],
     },
   },
   resolve: {

@@ -6,6 +6,7 @@ import tailwindcss from "@tailwindcss/vite";
 import { cloudflare } from "@cloudflare/vite-plugin";
 import { localPodcastsPlugin } from "./scripts/local-podcasts-plugin";
 import { localShowsPlugin } from "./scripts/local-shows-plugin";
+import { localNovelAudioPlugin } from "./scripts/local-novel-audio-plugin";
 
 function localCardMediaPlugin(): Plugin {
   const webpDir = path.resolve(import.meta.dirname, "./local-media/cards-webp");
@@ -31,13 +32,14 @@ export default defineConfig({
     localCardMediaPlugin(),
     localShowsPlugin(import.meta.dirname),
     localPodcastsPlugin(import.meta.dirname),
+    localNovelAudioPlugin(import.meta.dirname),
     react(),
     tailwindcss(),
     cloudflare(),
   ],
   server: {
     watch: {
-      ignored: ["**/local-media/**"],
+      ignored: ["**/local-media/**", "**/novel-data/**", "**/podcast-data/**"],
     },
   },
   resolve: {

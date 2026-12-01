@@ -39,14 +39,12 @@ function formatAudioClock(sec: number): string {
   return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
-type PodcastCueRowProps = {
+type PodcastCueSentenceProps = {
   cue: PodcastCue;
   isActive: boolean;
   isSaved: boolean;
-  fontSize: number;
-  lineHeight: number;
   c: ThemeColors;
-  activeLineRef: RefObject<HTMLButtonElement | null>;
+  activeLineRef: RefObject<HTMLSpanElement | null>;
   vocabMatcher: VocabMatcher | null;
   vocabMastered: Set<string>;
   onJump: (cue: PodcastCue) => void;
@@ -54,12 +52,11 @@ type PodcastCueRowProps = {
   onOpenVocab: (entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => void;
 };
 
-const PodcastCueRow = memo(function PodcastCueRow({
+/** 小说式正文中的一句：无边框、无时间戳，点句跳播，点词查卡。 */
+const PodcastCueSentence = memo(function PodcastCueSentence({
   cue,
   isActive,
   isSaved,
-  fontSize,
-  lineHeight,
   c,
   activeLineRef,
   vocabMatcher,
@@ -67,65 +64,48 @@ const PodcastCueRow = memo(function PodcastCueRow({
   onJump,
   onSave,
   onOpenVocab,
-}: PodcastCueRowProps) {
-  const firstLinePx = Math.round(fontSize * lineHeight);
+}: PodcastCueSentenceProps) {
   return (
-    <div
-      className="group flex items-start justify-between gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-black/[0.025] dark:hover:bg-white/[0.03]"
-      style={{
-        background: isActive ? c.accentDim : undefined,
-        border: `1px solid ${isActive ? `${c.accent}44` : "transparent"}`,
-      }}
-    >
-      <button
+    <span className="podcast-cue">
+      <span
         ref={isActive ? activeLineRef : null}
-        type="button"
+        role="button"
+        tabIndex={0}
+        lang="en"
+        title={`${formatAudioClock(cue.startSec)} · 点击播放本句`}
         onClick={() => onJump(cue)}
-        className="flex-1 text-left cursor-pointer min-w-0"
+        onKeyDown={(event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            onJump(cue);
+          }
+        }}
+        className="podcast-cue-text"
+        data-active={isActive || undefined}
+        style={{
+          color: isActive ? c.accent : undefined,
+          background: isActive ? c.accentDim : undefined,
+        }}
       >
-        <div className="flex items-start gap-2.5">
-          <span
-            className="inline-flex items-center text-[11px] font-medium zen-tnum shrink-0"
-            style={{ color: isActive ? c.accent : c.fgDim, height: `${firstLinePx}px` }}
-          >
-            {formatAudioClock(cue.startSec)}
-          </span>
-          <p
-            className="flex-1 min-w-0"
-            style={{
-              color: isActive ? c.accent : c.fg,
-              fontFamily: READING_FONT_FAMILY,
-              fontSize: `${fontSize}px`,
-              lineHeight,
-            }}
-            lang="en"
-          >
-            <VocabLinkedText
-              text={cue.text}
-              matcher={vocabMatcher}
-              excludedIds={vocabMastered}
-              onOpen={onOpenVocab}
-            />
-          </p>
-        </div>
-      </button>
-      <div className="shrink-0 flex items-center" style={{ height: `${firstLinePx}px` }}>
-        <button
-          type="button"
-          onClick={() => onSave(cue)}
-          className={`rounded-md px-2 py-0.5 text-[11px] font-medium cursor-pointer transition-opacity ${
-            isSaved ? "opacity-100" : "opacity-0 group-hover:opacity-100 focus:opacity-100"
-          }`}
-          style={{
-            background: isSaved ? c.successDim : c.inputBg,
-            color: isSaved ? c.success : c.fgMuted,
-          }}
-          title="收藏本句到个人语块本"
-        >
-          {isSaved ? "已存 ✓" : "收藏"}
-        </button>
-      </div>
-    </div>
+        <VocabLinkedText
+          text={cue.text}
+          matcher={vocabMatcher}
+          excludedIds={vocabMastered}
+          onOpen={onOpenVocab}
+        />
+      </span>
+      <button
+        type="button"
+        data-podcast-save="true"
+        onClick={() => onSave(cue)}
+        className="podcast-cue-save"
+        style={{ color: isSaved ? c.success : c.fgMuted }}
+        title="收藏本句到个人语块本"
+        aria-label="收藏本句"
+      >
+        {isSaved ? "✓" : "+"}
+      </button>{" "}
+    </span>
   );
 });
 
@@ -163,7 +143,9 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [activeVocabCard, setActiveVocabCard] = useState<VocabCardAnchor | null>(null);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
-  const activeLineRef = useRef<HTMLButtonElement | null>(null);
+  const activeLineRef = useRef<HTMLSpanElement | null>(null);
+  const autoScrollPausedRef = useRef(false);
+  const autoScrollResumeTimerRef = useRef<number | null>(null);
 
   useEffect(() => {
     loadVocabMatcher().then(setVocabMatcher).catch(() => { });
@@ -198,10 +180,43 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     return groups;
   }, [cues]);
 
-  useEffect(() => {
-    if (!blindMode && activeCueIndex >= 0 && activeLineRef.current) {
-      activeLineRef.current.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  /** 用户滚轮/触摸浏览时暂停自动居中，停止操作 4 秒后恢复。 */
+  const pauseAutoScroll = useCallback(() => {
+    autoScrollPausedRef.current = true;
+    if (autoScrollResumeTimerRef.current !== null) {
+      window.clearTimeout(autoScrollResumeTimerRef.current);
     }
+    autoScrollResumeTimerRef.current = window.setTimeout(() => {
+      autoScrollPausedRef.current = false;
+      autoScrollResumeTimerRef.current = null;
+      const el = activeLineRef.current;
+      if (el) el.scrollIntoView({ block: "center", behavior: "smooth" });
+    }, 4000);
+  }, []);
+
+  const resumeAutoScroll = useCallback(() => {
+    autoScrollPausedRef.current = false;
+    if (autoScrollResumeTimerRef.current !== null) {
+      window.clearTimeout(autoScrollResumeTimerRef.current);
+      autoScrollResumeTimerRef.current = null;
+    }
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (autoScrollResumeTimerRef.current !== null) {
+        window.clearTimeout(autoScrollResumeTimerRef.current);
+      }
+    };
+  }, []);
+
+  useEffect(() => {
+    if (blindMode || autoScrollPausedRef.current || activeCueIndex < 0) return;
+    const frame = window.requestAnimationFrame(() => {
+      const el = activeLineRef.current;
+      if (el) el.scrollIntoView({ block: "center", behavior: "smooth" });
+    });
+    return () => window.cancelAnimationFrame(frame);
   }, [activeCueIndex, blindMode]);
 
   const filteredEpisodes = useMemo(() => {
@@ -288,6 +303,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     (cue: PodcastCue) => {
       const el = audioRef.current;
       if (!el) return;
+      resumeAutoScroll();
       setLockedCue(cue);
       const idx = cues.findIndex((item) => item.id === cue.id);
       if (idx >= 0) {
@@ -299,7 +315,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       setAudioCurrentTime(nextTime);
       void el.play().catch(() => { });
     },
-    [cues],
+    [cues, resumeAutoScroll],
   );
 
   const saveCue = useCallback(
@@ -575,8 +591,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         </div>
       ) : (
         <div className="space-y-4">
-          {/* Audio Player Bar */}
-          <Card c={c} className="p-4 space-y-3">
+          {/* Audio Player Bar — 滚动文稿时固定可见 */}
+          <Card c={c} className="podcast-player-sticky p-3 md:p-4 space-y-3">
             {episode?.audioUrl ? (
               <>
                 <audio
@@ -775,8 +791,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             </div>
           </Card>
 
-          {/* Transcript */}
-          <Card c={c} className="p-5 md:p-7">
+          {/* Transcript — 小说式正文 */}
+          <Card c={c} className="p-5 md:p-8">
             {epLoading ? (
               <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>
                 正在加载播客文稿…
@@ -794,21 +810,25 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                 </Button>
               </div>
             ) : groupedCues.length > 0 ? (
-              <div className="space-y-5">
+              <div
+                className="podcast-transcript"
+                onWheel={pauseAutoScroll}
+                onTouchMove={pauseAutoScroll}
+                style={{
+                  color: c.fg,
+                  fontFamily: READING_FONT_FAMILY,
+                  fontSize: `${fontStyle.size}px`,
+                  lineHeight: fontStyle.lineHeight,
+                }}
+              >
                 {groupedCues.map((group) => (
-                  <div
-                    key={group.pIdx}
-                    className="space-y-1 pb-3 border-b last:border-b-0 last:pb-0"
-                    style={{ borderColor: c.borderSub }}
-                  >
+                  <p key={group.pIdx} className="podcast-novel-paragraph" lang="en">
                     {group.items.map(({ cue, index }) => (
-                      <PodcastCueRow
+                      <PodcastCueSentence
                         key={cue.id}
                         cue={cue}
                         isActive={index === activeCueIndex}
                         isSaved={savedLines.has(cue.id)}
-                        fontSize={fontStyle.size}
-                        lineHeight={fontStyle.lineHeight}
                         c={c}
                         activeLineRef={activeLineRef}
                         vocabMatcher={vocabMatcher}
@@ -818,75 +838,59 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                         onOpenVocab={openVocabCard}
                       />
                     ))}
-                  </div>
+                  </p>
                 ))}
               </div>
             ) : (
-              <div className="space-y-5">
+              <div
+                className="podcast-transcript"
+                onWheel={pauseAutoScroll}
+                onTouchMove={pauseAutoScroll}
+                style={{
+                  color: c.fg,
+                  fontFamily: READING_FONT_FAMILY,
+                  fontSize: `${fontStyle.size}px`,
+                  lineHeight: fontStyle.lineHeight,
+                }}
+              >
                 {episode?.paragraphs.map((para, pIdx) => {
                   const lines = para.split("\n").map((l) => l.trim()).filter(Boolean);
                   return (
-                    <div
-                      key={pIdx}
-                      className="space-y-1 pb-3 border-b last:border-b-0 last:pb-0"
-                      style={{ borderColor: c.borderSub }}
-                    >
+                    <p key={pIdx} className="podcast-novel-paragraph" lang="en">
                       {lines.map((line, lIdx) => {
                         const lineKey = `${pIdx}-${lIdx}`;
                         const isSaved = savedLines.has(lineKey);
                         return (
-                          <div
-                            key={lineKey}
-                            className="group flex items-start justify-between gap-3 rounded-lg px-2.5 py-1 transition-colors hover:bg-black/[0.025] dark:hover:bg-white/[0.03]"
-                          >
-                            <p
-                              className="flex-1"
-                              style={{
-                                color: c.fg,
-                                fontFamily: READING_FONT_FAMILY,
-                                fontSize: `${fontStyle.size}px`,
-                                lineHeight: fontStyle.lineHeight,
+                          <span key={lineKey} className="podcast-cue">
+                            <VocabLinkedText
+                              text={line}
+                              matcher={vocabMatcher}
+                              excludedIds={vocabMastered}
+                              onOpen={openVocabCard}
+                            />
+                            <button
+                              type="button"
+                              onClick={() => {
+                                addUserChunk({
+                                  en: line,
+                                  zh: "",
+                                  context: `EP ${String(selectedMeta.number).padStart(3, "0")} · ${selectedMeta.title}`,
+                                  source: "podcast",
+                                  sourceRef: selectedMeta.title,
+                                });
+                                setSavedLines((prev) => new Set(prev).add(lineKey));
                               }}
-                              lang="en"
+                              className="podcast-cue-save"
+                              style={{ color: isSaved ? c.success : c.fgMuted }}
+                              title="收藏本句到个人语块本"
+                              aria-label="收藏本句"
                             >
-                              <VocabLinkedText
-                                text={line}
-                                matcher={vocabMatcher}
-                                excludedIds={vocabMastered}
-                                onOpen={openVocabCard}
-                              />
-                            </p>
-                            <div
-                              className="shrink-0 flex items-center"
-                              style={{ height: `${Math.round(fontStyle.size * fontStyle.lineHeight)}px` }}
-                            >
-                              <button
-                                type="button"
-                                onClick={() => {
-                                  addUserChunk({
-                                    en: line,
-                                    zh: "",
-                                    context: `EP ${String(selectedMeta.number).padStart(3, "0")} · ${selectedMeta.title}`,
-                                    source: "podcast",
-                                    sourceRef: selectedMeta.title,
-                                  });
-                                  setSavedLines((prev) => new Set(prev).add(lineKey));
-                                }}
-                                className={`rounded-md px-2 py-0.5 text-[11px] font-medium cursor-pointer transition-opacity ${isSaved ? "opacity-100" : "opacity-0 group-hover:opacity-100 focus:opacity-100"
-                                  }`}
-                                style={{
-                                  background: isSaved ? c.successDim : c.inputBg,
-                                  color: isSaved ? c.success : c.fgMuted,
-                                }}
-                                title="收藏本句到个人语块本"
-                              >
-                                {isSaved ? "已存 ✓" : "收藏"}
-                              </button>
-                            </div>
-                          </div>
+                              {isSaved ? "✓" : "+"}
+                            </button>{" "}
+                          </span>
                         );
                       })}
-                    </div>
+                    </p>
                   );
                 })}
               </div>

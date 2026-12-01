@@ -271,22 +271,24 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
           </div>
         }
       >
-        <div className="flex flex-wrap items-center justify-between gap-2.5">
-          <EnglishSegmentedTabs
-            tabs={[
-              { id: "zh2en", label: "汉译英（口译）" },
-              { id: "en2zh", label: "英译汉" },
-              { id: "mixed", label: "混合" },
-            ]}
-            value={directionMode}
-            onChange={(v) => {
-              const m = v as PracticeDirectionMode;
-              setDirectionMode(m);
-              restart(m, sourceFilter);
-            }}
-            ariaLabel="翻译方向模式"
-            c={c}
-          />
+        <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
+          <div className="min-w-0 flex-1">
+            <EnglishSegmentedTabs
+              tabs={[
+                { id: "zh2en", label: "汉译英（口译）" },
+                { id: "en2zh", label: "英译汉" },
+                { id: "mixed", label: "混合" },
+              ]}
+              value={directionMode}
+              onChange={(v) => {
+                const m = v as PracticeDirectionMode;
+                setDirectionMode(m);
+                restart(m, sourceFilter);
+              }}
+              ariaLabel="翻译方向模式"
+              c={c}
+            />
+          </div>
           <select
             value={sourceFilter}
             onChange={(e) => {
@@ -294,7 +296,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               setSourceFilter(s);
               restart(directionMode, s);
             }}
-            className="min-h-8 rounded-lg border px-2.5 py-1 text-xs font-medium outline-none"
+            className="h-9 w-full shrink-0 rounded-lg border px-2.5 text-xs font-medium outline-none lg:w-[196px]"
             style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
             aria-label="选择语料来源"
           >
@@ -305,7 +307,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         </div>
       </EnglishPageHeader>
 
-      <div className="flex w-full flex-col gap-4">
+      <div className="mx-auto flex w-full max-w-[720px] flex-col gap-4">
         <div className="flex items-center gap-2 px-1">
           <span className="text-xs font-semibold tracking-[0.14em]" style={{ color: c.accent }}>
             {current.direction === "en2zh" ? "ENGLISH → CHINESE" : "CHINESE → ENGLISH"}
