@@ -1,8 +1,7 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+﻿import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishButton, EnglishEmptyState } from "../components/english/EnglishUi";
-import { Card, Modal } from "../components/ui";
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { flushPlaybackPosition, formatPlaybackClock, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
@@ -10,7 +9,7 @@ import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features/media/mediaKeys";
 import { nextPlaybackRate } from "../features/media/playbackRates";
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
-import { DUAL_GAP_TARGET, loadDualPagePreference, saveDualPagePreference, useDualPageSpread } from "../features/reading/dualPageSpread";
+import { DUAL_GAP_TARGET, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
 import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import {
   loadLastNovelChapterId,
@@ -34,14 +33,10 @@ import {
   createReadingParagraphs,
   loadReadingProgress,
   removeAnnotation,
-  saveReadingReport,
-  saveSummary,
-  saveSummaryEvaluation,
   upsertAnnotation,
   type ReadingProgress,
 } from "../features/reading/readingProgress";
 import { getLineSelection } from "../features/reading/readingSelection";
-import { evaluateReadingSummary, type ReadingSummaryEvaluation } from "../features/reading/summaryEvaluator";
 import { quickTranslate } from "../features/translator/quickTranslate";
 import type { ThemeColors } from "../types";
 
@@ -72,8 +67,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
   const [openVolumes, setOpenVolumes] = useState<Set<string>>(() => new Set(["vol-1"]));
   const [mobileTocOpen, setMobileTocOpen] = useState(false);
-  const [showStudyGuide, setShowStudyGuide] = useState(false);
-  const [showRetell, setShowRetell] = useState(false);
+  const pcLayout = usePcLayout();
 
   const [pending, setPending] = useState<PendingSelection | null>(null);
   const [chunkSaved, setChunkSaved] = useState(false);
@@ -93,31 +87,28 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const [vocabBookmarks, setVocabBookmarks] = useState<Set<string>>(() => loadVocabProgress().bookmarked);
   const [vocabMastered, setVocabMastered] = useState<Set<string>>(() => loadVocabProgress().mastered);
 
-  const [summaryText, setSummaryText] = useState("");
-  const [summaryResult, setSummaryResult] = useState<ReadingSummaryEvaluation | null>(null);
-  const [summaryBusy, setSummaryBusy] = useState(false);
-  const [summaryError, setSummaryError] = useState("");
-  const [summaryMic, setSummaryMic] = useState(false);
-
   const [audioBusy, setAudioBusy] = useState(false);
   const [playingAudio, setPlayingAudio] = useState(false);
   const [hasChapterAudio, setHasChapterAudio] = useState(false);
   const [audioMessage, setAudioMessage] = useState("");
   const [activeCueIndex, setActiveCueIndex] = useState(-1);
+  const [seekArmed, setSeekArmed] = useState(false);
+  const seekArmedRef = useRef(false);
   const [audioRate, setAudioRate] = useState(1);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const audioUrlRef = useRef<string | null>(null);
   const audioStopRef = useRef<(() => void) | null>(null);
   const cueTickRef = useRef<number | null>(null);
-  const summaryMicRef = useRef<{ stop: () => void } | null>(null);
   const tocDrawerRef = useRef<HTMLElement | null>(null);
   const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
   const articleScrollRef = useRef<HTMLDivElement | null>(null);
   const spreadCardRef = useRef<HTMLDivElement | null>(null);
   const spreadViewportRef = useRef<HTMLDivElement | null>(null);
   const spreadTrackRef = useRef<HTMLDivElement | null>(null);
-  const sidePanelsRef = useRef<HTMLDivElement | null>(null);
+  const activeLineRef = useRef<HTMLParagraphElement | null>(null);
+  const autoScrollPausedRef = useRef(false);
+  const autoScrollResumeTimerRef = useRef<number | null>(null);
 
   useEffect(() => {
     loadVocabMatcher().then(setVocabMatcher).catch(() => {});
@@ -204,7 +195,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     sessionStorage.setItem(`english:novel-spread:${chapter.id}`, String(spreadPage));
   }, [chapter?.id, spreadPage]);
 
-  const dualSpreadActive = dualPage && spreadLayout.cardWidth >= 960 && spreadLayout.height >= 180;
+  const dualSpreadActive = pcLayout && dualPage && spreadLayout.cardWidth >= 960 && spreadLayout.height >= 180;
 
   useDualPageSpread(
     dualPage,
@@ -235,7 +226,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (pending || activeVocabCard || mobileTocOpen || showStudyGuide || showRetell) return;
+      if (pending || activeVocabCard || mobileTocOpen) return;
       if (isTypingTarget(e.target) || e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
         if (dualSpreadActive) {
@@ -260,7 +251,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [dualSpreadActive, spreadPage, spreadLayout.totalSpreads, pending, activeVocabCard, mobileTocOpen, showStudyGuide, showRetell, chapter, activeCueIndex]);
+  }, [dualSpreadActive, spreadPage, spreadLayout.totalSpreads, pending, activeVocabCard, mobileTocOpen, chapter, activeCueIndex]);
 
   const progressKey = activeMeta ? `novel:${activeMeta.id}` : "";
   const [progress, setProgress] = useState<ReadingProgress>({ summary: "", annotations: [], lastOpenedAt: 0 });
@@ -285,7 +276,12 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   function playCue(index: number, autoplay = true) {
     const cues = chapter?.cues;
     const audioUrl = chapter?.audioUrl;
-    if (!cues?.length || !audioUrl || index < 0 || index >= cues.length) return false;
+    if (!seekArmedRef.current || !cues?.length || !audioUrl || index < 0 || index >= cues.length) return false;
+    autoScrollPausedRef.current = false;
+    if (autoScrollResumeTimerRef.current !== null) {
+      window.clearTimeout(autoScrollResumeTimerRef.current);
+      autoScrollResumeTimerRef.current = null;
+    }
     let player = audioRef.current;
     if (!player) {
       player = new Audio(audioUrl);
@@ -359,11 +355,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     setActiveVocabCard(null);
     setChunkSaved(false);
     setMessage("");
-    setShowStudyGuide(false);
-    setShowRetell(false);
-    setSummaryText("");
-    setSummaryResult(null);
-    setSummaryError("");
+    seekArmedRef.current = false;
+    setSeekArmed(false);
     loadNovelChapter(activeMeta.file)
       .then((data) => {
         if (!active) return;
@@ -385,6 +378,32 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   }, [immersive]);
 
   useEffect(() => () => stopAudio(), []);
+
+  useEffect(() => {
+    return () => {
+      if (autoScrollResumeTimerRef.current !== null) window.clearTimeout(autoScrollResumeTimerRef.current);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (autoScrollPausedRef.current || activeCueIndex < 0) return;
+    const el = activeLineRef.current;
+    if (!el) return;
+    if (dualSpreadActive && spreadLayout.width > 0) {
+      const columnWidth = Math.max(200, Math.floor((spreadLayout.width - DUAL_GAP_TARGET) / 2));
+      const stride = spreadLayout.width + (spreadLayout.width - 2 * columnWidth);
+      const page = Math.max(0, Math.min(spreadLayout.totalSpreads - 1, Math.floor(el.offsetLeft / stride)));
+      setSpreadPage((prev) => (prev === page ? prev : page));
+      return;
+    }
+    const frame = window.requestAnimationFrame(() => {
+      el.scrollIntoView({
+        block: "center",
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+      });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [activeCueIndex, dualSpreadActive, spreadLayout.width, spreadLayout.totalSpreads]);
 
   const paragraphs = useMemo(() => createReadingParagraphs(chapter?.story ?? ""), [chapter?.story]);
 
@@ -440,7 +459,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   const activeVolume = novelIndex?.volumes.find((v) => v.id === activeMeta.volumeId) ?? novelIndex?.volumes[0];
   const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
-  const chapterContent = chapter;
 
   function toggleVolume(volumeId: string) {
     setOpenVolumes((prev) => {
@@ -534,13 +552,14 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
           style={isActiveCue ? { background: c.accentDim, borderRadius: 6 } : undefined}
         >
           <p
-            onClick={hasCue ? (event) => {
+            ref={isActiveCue ? activeLineRef : undefined}
+            onClick={hasCue && seekArmed ? (event) => {
               if (event.target instanceof HTMLElement && event.target.closest("button")) return;
               const selection = window.getSelection();
               if (selection && !selection.isCollapsed) return;
               playCue(paragraphIndex);
             } : undefined}
-            className={hasCue ? "cursor-pointer" : undefined}
+            className={hasCue && seekArmed ? "cursor-pointer" : undefined}
             style={{
               color: c.fg,
               fontFamily: READING_FONT_FAMILY,
@@ -721,6 +740,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         setPlayingAudio(false);
       } else {
         void current.play().then(() => {
+          seekArmedRef.current = true;
+          setSeekArmed(true);
           setPlayingAudio(true);
           startCueTracking();
         }).catch(() => {});
@@ -758,78 +779,21 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     probe.onerror = () => setAudioMessage("音频加载失败，请重试。");
     const resumeAt = loadPlaybackPosition(`novel:${chapter.id}`);
     const duration = Number.isFinite(probe.duration) ? probe.duration : 0;
-    probe.currentTime = resumeAt > 1 && (duration === 0 || resumeAt < duration - 1) ? resumeAt : chapter.cues[0].startSec;
+    const startAt = resumeAt > 1 && (duration === 0 || resumeAt < duration - 1) ? resumeAt : chapter.cues[0].startSec;
+    probe.currentTime = startAt;
     if (resumeAt > 1) setAudioMessage(`从 ${formatPlaybackClock(resumeAt)} 继续`);
+    let cueIndex = 0;
+    for (let i = 0; i < chapter.cues.length; i += 1) {
+      if (startAt >= chapter.cues[i].startSec && startAt < chapter.cues[i].endSec) cueIndex = i;
+    }
     setHasChapterAudio(true);
-    setActiveCueIndex(0);
+    setActiveCueIndex(cueIndex);
     void probe.play().then(() => {
+      seekArmedRef.current = true;
+      setSeekArmed(true);
       setPlayingAudio(true);
       startCueTracking();
     }).catch(() => setPlayingAudio(false));
-  }
-
-  function toggleSummaryVoice() {
-    if (summaryMic) {
-      summaryMicRef.current?.stop();
-      setSummaryMic(false);
-      return;
-    }
-    const w = window as unknown as Record<string, unknown>;
-    const Ctor = (w.SpeechRecognition || w.webkitSpeechRecognition) as (new () => {
-      lang: string;
-      interimResults: boolean;
-      onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null;
-      onerror: (() => void) | null;
-      onend: (() => void) | null;
-      start: () => void;
-      stop: () => void;
-    }) | undefined;
-    if (!Ctor) {
-      setSummaryError("当前浏览器不支持语音识别，请直接打字复述。");
-      return;
-    }
-    const rec = new Ctor();
-    rec.lang = "en-US";
-    rec.interimResults = false;
-    rec.onresult = (e) => {
-      const text = e.results?.[0]?.[0]?.transcript?.trim();
-      if (text) setSummaryText((prev) => (prev ? `${prev} ${text}` : text));
-    };
-    rec.onerror = () => setSummaryMic(false);
-    rec.onend = () => setSummaryMic(false);
-    summaryMicRef.current = rec;
-    setSummaryMic(true);
-    rec.start();
-  }
-
-  async function submitSummary() {
-    if (!chapter || !summaryText.trim()) return;
-    const settings = loadAiSettings();
-    setSummaryBusy(true);
-    setSummaryError("");
-    try {
-      const article = { id: progressKey, title: chapter.title, content: chapter.story, source: "built-in" as const };
-      const result = await evaluateReadingSummary({
-        settings,
-        article,
-        summary: summaryText.trim(),
-      });
-      setSummaryResult(result);
-      saveSummary(progressKey, summaryText.trim());
-      const saved = saveSummaryEvaluation(progressKey, result);
-      setProgress(saved);
-      saveReadingReport({
-        article,
-        summary: summaryText.trim(),
-        summaryEvaluation: result,
-        annotations: saved.annotations,
-        completedAt: Date.now(),
-      });
-    } catch (error) {
-      setSummaryError(error instanceof Error ? error.message : "复述评分失败，请重试。");
-    } finally {
-      setSummaryBusy(false);
-    }
   }
 
   function chip(label: string, onClick: () => void, active = false, disabled = false, extraClass = "") {
@@ -847,22 +811,13 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     );
   }
 
-  function toggleSidePanel(which: "guide" | "retell") {
-    const opening = which === "guide" ? !showStudyGuide : !showRetell;
-    if (which === "guide") setShowStudyGuide((v) => !v);
-    else setShowRetell((v) => !v);
-    if (opening && !dualPage) {
-      requestAnimationFrame(() => sidePanelsRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }));
-    }
-  }
-
   function renderReadingTools() {
     return (
       <>
         {chip("目录", () => { setMobileTocOpen((v) => !v); setToolsDrawerOpen(false); }, mobileTocOpen)}
         {chip(showVocabHints ? "波浪线 ✓" : "波浪线", () => setShowVocabHints((v) => !v), showVocabHints)}
         {chip(`字号 ${fontStyle.label}`, () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
-        {chip(
+        {pcLayout && chip(
           dualPage ? (spreadLayout.cardWidth > 0 && spreadLayout.cardWidth < 960 ? "双页（需宽屏）" : "双页 ✓") : "双页",
           () => {
             setDualPage((v) => {
@@ -872,8 +827,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
             setSpreadPage(0);
           },
           dualPage,
-          false,
-          "hidden lg:block",
         )}
         {chapter?.audioUrl && chip(
           audioBusy ? "准备中…" : playingAudio ? "暂停" : hasChapterAudio ? "继续" : "听本章",
@@ -890,8 +843,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
           },
           audioRate !== 1,
         )}
-        {chapterContent.studyGuide && chip("重点讲解", () => toggleSidePanel("guide"), showStudyGuide)}
-        {chip("复述卡", () => toggleSidePanel("retell"), showRetell)}
         {chip("上一章", () => stepChapter(-1), false, currentIdx === 0)}
         {chip("下一章", () => stepChapter(1), false, currentIdx >= allChapters.length - 1)}
         {chip(
@@ -907,73 +858,23 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     );
   }
 
-  function renderSidePanels() {
-    return (
-      <>
-        {showStudyGuide && chapterContent.studyGuide && (
-          <Card c={c}>
-            <div className="p-4 whitespace-pre-line text-sm leading-relaxed" style={{ color: c.fgSub }}>
-              {chapterContent.studyGuide}
-            </div>
-          </Card>
-        )}
-        {showRetell && (
-          <Card c={c}>
-            <div className="p-4 space-y-3">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <div>
-                  <h3 className="text-sm font-semibold" style={{ color: c.fg }}>用 2~3 句英文复述本章</h3>
-                  <p className="mt-1 text-xs" style={{ color: c.fgMuted }}>合上书自己讲一遍，AI 帮你改得更地道</p>
-                </div>
-                <EnglishButton variant={summaryMic ? "danger" : "secondary"} c={c} onClick={toggleSummaryVoice}>
-                  {summaryMic ? "停止录音" : "语音复述"}
-                </EnglishButton>
-              </div>
-              <textarea
-                value={summaryText}
-                onChange={(e) => setSummaryText(e.target.value)}
-                rows={4}
-                placeholder="用简单的英文说说这一章发生了什么…"
-                className="w-full resize-y rounded-xl border px-3 py-2 text-sm leading-relaxed outline-none focus:ring-2 focus:ring-[var(--accent-primary)]/35"
-                style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
-              />
-              {summaryError && <p className="text-xs" style={{ color: c.danger }}>{summaryError}</p>}
-              <div className="flex justify-end">
-                <EnglishButton variant="primary" c={c} disabled={summaryBusy || !summaryText.trim()} onClick={() => void submitSummary()}>
-                  {summaryBusy ? "正在点评…" : "提交点评"}
-                </EnglishButton>
-              </div>
-              {summaryResult && (
-                <div className="rounded-xl p-3 space-y-2" style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}>
-                  <div className="flex items-center justify-between">
-                    <span className="text-sm font-semibold" style={{ color: c.fg }}>复述点评</span>
-                    <span className="type-title" style={{ color: c.accent }}>{summaryResult.score} 分</span>
-                  </div>
-                  <p className="text-sm leading-relaxed" style={{ color: c.fgSub }}>{summaryResult.feedback}</p>
-                  <p className="text-xs" style={{ color: c.fgMuted }}>已写入阅读报告，可在「报告」页查看。</p>
-                  {summaryResult.modelSummary && (
-                    <div className="mt-2 rounded-lg p-3 space-y-1.5" style={{ background: "var(--accent-soft)" }}>
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="text-xs font-semibold" style={{ color: c.accent }}>母语者复述示范</span>
-                        <button
-                          type="button"
-                          onClick={() => speakVocabText(summaryResult.modelSummary!, 0.9)}
-                          className="rounded px-2 py-0.5 text-xs font-medium cursor-pointer"
-                          style={{ background: c.card, color: c.accent }}
-                        >
-                          朗读示范
-                        </button>
-                      </div>
-                      <p className="text-sm leading-relaxed" style={{ color: c.fg }} lang="en">{summaryResult.modelSummary}</p>
-                    </div>
-                  )}
-                </div>
-              )}
-            </div>
-          </Card>
-        )}
-      </>
-    );
+  function pauseAutoScroll() {
+    autoScrollPausedRef.current = true;
+    if (autoScrollResumeTimerRef.current !== null) window.clearTimeout(autoScrollResumeTimerRef.current);
+    autoScrollResumeTimerRef.current = window.setTimeout(() => {
+      autoScrollPausedRef.current = false;
+      autoScrollResumeTimerRef.current = null;
+      const el = activeLineRef.current;
+      if (!el) return;
+      if (dualSpreadActive && spreadLayout.width > 0) {
+        const columnWidth = Math.max(200, Math.floor((spreadLayout.width - DUAL_GAP_TARGET) / 2));
+        const stride = spreadLayout.width + (spreadLayout.width - 2 * columnWidth);
+        const page = Math.max(0, Math.min(spreadLayout.totalSpreads - 1, Math.floor(el.offsetLeft / stride)));
+        setSpreadPage((prev) => (prev === page ? prev : page));
+        return;
+      }
+      el.scrollIntoView({ block: "center", behavior: "smooth" });
+    }, 4000);
   }
 
   const dualColW = dualSpreadActive
@@ -1080,6 +981,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                 <div
                   ref={spreadTrackRef}
                   className={dualSpreadActive ? "transition-transform duration-300 ease-out" : undefined}
+                  onWheel={pauseAutoScroll}
+                  onTouchMove={pauseAutoScroll}
                   style={
                     dualSpreadActive
                       ? {
@@ -1140,18 +1043,13 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
               )}
             </div>
           ) : (
-            <div ref={articleScrollRef} className="min-h-0 flex-1 overflow-y-auto">
+            <div ref={articleScrollRef} onWheel={pauseAutoScroll} onTouchMove={pauseAutoScroll} className="min-h-0 flex-1 overflow-y-auto">
               <article className={immersive ? "px-5 py-5 sm:px-9 sm:py-6" : "px-6 py-8 sm:px-12 sm:py-10"}>
                 {chapterHeader}
                 <div className={immersive ? "space-y-3" : "space-y-3.5"}>{renderParagraphList(paragraphs)}</div>
                 {audioMessage && <p className="mt-6 text-sm" style={{ color: c.danger }}>{audioMessage}</p>}
                 {message && <p className="mt-4 text-sm" style={{ color: c.danger }}>{message}</p>}
               </article>
-              {(showStudyGuide || showRetell) && (
-                <div ref={sidePanelsRef} className="px-6 pb-8 sm:px-12 space-y-4">
-                  {renderSidePanels()}
-                </div>
-              )}
             </div>
           )}
         </div>
@@ -1218,20 +1116,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         onToggleBookmark={toggleVocabCardBookmark}
         onToggleMastered={toggleVocabCardMastered}
       />
-      {dualPage && (showStudyGuide || showRetell) && (
-        <Modal
-          c={c}
-          open
-          onClose={() => {
-            setShowStudyGuide(false);
-            setShowRetell(false);
-          }}
-          label={showStudyGuide && showRetell ? "重点讲解与复述" : showStudyGuide ? "重点讲解" : "复述卡"}
-          maxWidthClassName="max-w-2xl"
-        >
-          <div className="space-y-4">{renderSidePanels()}</div>
-        </Modal>
-      )}
       {mobileTocOpen && typeof document !== "undefined" && createPortal(
         <div className="fixed inset-0 z-50">
           <button type="button" className="absolute inset-0 cursor-pointer" style={{ background: "rgba(0,0,0,0.45)" }} aria-label="关闭目录" onClick={() => setMobileTocOpen(false)} />

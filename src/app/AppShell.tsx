@@ -115,8 +115,6 @@ const ICONS = {
   ),
 };
 
-const LIBRARY_ITEM: NavItem = { to: "/library", label: "题库", icon: ICONS.library };
-
 const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = [
   {
     title: "今日",
@@ -158,6 +156,7 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
     items: [
       { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
       { to: "/reports", label: "报告", icon: ICONS.reports },
+      { to: "/library", label: "题库", icon: ICONS.library },
     ],
   },
 ];
@@ -274,11 +273,9 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
   const [syncNotice, setSyncNotice] = useState("");
   const location = useLocation();
   const vocabRoute = location.pathname.startsWith("/words") || location.pathname.startsWith("/phrases") || location.pathname.startsWith("/sentences");
-  const activeNav = location.pathname.startsWith("/library")
-    ? LIBRARY_ITEM
-    : vocabRoute
-      ? NAV_GROUPS.find((group) => group.title === "词汇")?.items[0] ?? NAV_ITEMS[0]
-      : NAV_ITEMS.find((item) => location.pathname.startsWith(item.to)) ?? NAV_ITEMS[0];
+  const activeNav = vocabRoute
+    ? NAV_GROUPS.find((group) => group.title === "词汇")?.items[0] ?? NAV_ITEMS[0]
+    : NAV_ITEMS.find((item) => location.pathname.startsWith(item.to)) ?? NAV_ITEMS[0];
 
   useEffect(() => {
     setMobileMenuOpen(false);
@@ -426,14 +423,6 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
               已掌握 {stats.mastered}
             </span>
 
-            <NavLink
-              to="/library"
-              className="hidden sm:inline-flex rounded-xl px-2.5 py-1.5 text-xs font-medium"
-              style={{ color: "var(--text-secondary)" }}
-            >
-              题库
-            </NavLink>
-
             <button
               type="button"
               onClick={onToggleTheme}
@@ -500,7 +489,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
                 )}
               </div>
 
-              {[...NAV_GROUPS, { title: "管理", items: [LIBRARY_ITEM] }].map((group) => (
+              {NAV_GROUPS.map((group) => (
                 <div key={group.title} className="space-y-2">
                   <p
                     className="px-1 text-[11px] font-semibold tracking-[0.14em] uppercase"

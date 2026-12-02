@@ -1,4 +1,4 @@
-import { useEffect, type Dispatch, type RefObject, type SetStateAction } from "react";
+import { useEffect, useState, type Dispatch, type RefObject, type SetStateAction } from "react";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 
 /** 双页分栏中间书脊间隙（与小说阅读一致） */
@@ -15,6 +15,19 @@ export function loadDualPagePreference(): boolean {
 
 export function saveDualPagePreference(enabled: boolean) {
   workspaceStorage.setItem(DUAL_PAGE_KEY, enabled ? "1" : "0");
+}
+
+/** Dual-page controls and layout only apply on a desktop-width window. */
+export function usePcLayout() {
+  const [pc, setPc] = useState(() => typeof window !== "undefined" && window.matchMedia("(min-width: 1024px)").matches);
+  useEffect(() => {
+    const query = window.matchMedia("(min-width: 1024px)");
+    const update = () => setPc(query.matches);
+    update();
+    query.addEventListener("change", update);
+    return () => query.removeEventListener("change", update);
+  }, []);
+  return pc;
 }
 
 export type SpreadLayoutState = {

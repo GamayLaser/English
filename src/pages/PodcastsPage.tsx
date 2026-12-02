@@ -7,7 +7,7 @@ import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features
 import { flushPlaybackPosition, formatPlaybackClock, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { PLAYBACK_RATES, nextPlaybackRate } from "../features/media/playbackRates";
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
-import { DUAL_GAP_TARGET, INITIAL_SPREAD_LAYOUT, loadDualPagePreference, saveDualPagePreference, useDualPageSpread } from "../features/reading/dualPageSpread";
+import { DUAL_GAP_TARGET, INITIAL_SPREAD_LAYOUT, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
 import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import {
   loadCompletedPodcastIds,
@@ -67,6 +67,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
   const [savedLines, setSavedLines] = useState<Set<string>>(() => new Set());
   const [isPlaying, setIsPlaying] = useState(false);
+  const [seekArmed, setSeekArmed] = useState(false);
+  const seekArmedRef = useRef(false);
   const [resumeNote, setResumeNote] = useState("");
   const resumeAtRef = useRef(0);
   const [audioDuration, setAudioDuration] = useState(0);
@@ -131,7 +133,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const groupedCues = useMemo(() => groupPodcastCues(episode, cues), [episode, cues]);
   useEffect(() => { setExtraGroups(0); }, [episode?.id]);
 
-  const dualSpreadActive = dualPage && spreadLayout.cardWidth >= 960 && spreadLayout.height >= 180;
+  const pcLayout = usePcLayout();
+  const dualSpreadActive = pcLayout && dualPage && spreadLayout.cardWidth >= 960 && spreadLayout.height >= 180;
 
   const holdSpreadSave = useRef(false);
   useEffect(() => {
@@ -284,6 +287,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     setActiveVocabCard(null);
     setSavedLines(new Set());
     setIsPlaying(false);
+    seekArmedRef.current = false;
+    setSeekArmed(false);
     setAudioDuration(0);
     paintProgress(0);
     activeCueIndexRef.current = -1;
@@ -361,7 +366,10 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     const el = audioRef.current;
     if (!el) return;
     if (el.paused || el.ended) {
-      void el.play().catch(() => { });
+      void el.play().then(() => {
+        seekArmedRef.current = true;
+        setSeekArmed(true);
+      }).catch(() => { });
     } else {
       el.pause();
     }
@@ -370,7 +378,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const jumpToCue = useCallback(
     (cue: PodcastCue) => {
       const el = audioRef.current;
-      if (!el) return;
+      if (!el || !seekArmedRef.current) return;
       resumeAutoScroll();
       setLockedCue(cue);
       const idx = cues.findIndex((item) => item.id === cue.id);
@@ -488,13 +496,13 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         <p
           ref={active ? activeLineRef : undefined}
           lang="en"
-          onClick={cue ? (event) => {
+          onClick={cue && seekArmed ? (event) => {
             if (event.target instanceof HTMLElement && event.target.closest("button")) return;
             const selection = window.getSelection();
             if (selection && !selection.isCollapsed) return;
             jumpToCue(cue);
           } : undefined}
-          className={cue ? "cursor-pointer" : undefined}
+          className={cue && seekArmed ? "cursor-pointer" : undefined}
           style={{
             color: c.fg,
             fontFamily: READING_FONT_FAMILY,
@@ -569,7 +577,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         {chip("目录", () => { setTocOpen((open) => !open); setToolsDrawerOpen(false); }, tocOpen)}
         {chip(showVocabHints ? "波浪线 ✓" : "波浪线", () => setShowVocabHints((value) => !value), showVocabHints)}
         {chip(`字号 ${fontStyle.label}`, () => setFontIdx((index) => (index + 1) % READING_FONT_SIZES.length))}
-        {chip(
+        {pcLayout && chip(
           dualPage ? (spreadLayout.cardWidth > 0 && spreadLayout.cardWidth < 960 ? "双页（需宽屏）" : "双页 ✓") : "双页",
           () => {
             setDualPage((value) => {
@@ -579,8 +587,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             setSpreadPage(0);
           },
           dualPage,
-          false,
-          "hidden lg:block",
         )}
         {episode?.audioUrl && chip(isPlaying ? "暂停" : "听本章", () => toggleAudioPlayback(), isPlaying)}
         {episode?.audioUrl && chip(
@@ -588,8 +594,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
           () => setSpeed((value) => SPEEDS[(SPEEDS.indexOf(value) + 1) % SPEEDS.length]),
           speed !== 1,
         )}
-        {chip("上一章", () => { if (prevEp) void openEpisode(prevEp); }, false, !prevEp)}
-        {chip("下一章", () => { if (nextEp) void openEpisode(nextEp); }, false, !nextEp)}
+        {chip("上一篇", () => { if (prevEp) void openEpisode(prevEp); }, false, !prevEp)}
+        {chip("下一篇", () => { if (nextEp) void openEpisode(nextEp); }, false, !nextEp)}
         {chip(
           immersive ? "退出沉浸" : "沉浸模式",
           () => {
@@ -746,7 +752,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                     }
                   >
                     {epLoading ? (
-                      <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>正在打开这一章…</p>
+                      <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>正在打开这一篇…</p>
                     ) : (
                       <>
                         {(!dualSpreadActive || spreadPage === 0) && (
@@ -788,7 +794,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                     onNext={() => (spreadPage < spreadLayout.totalSpreads - 1 ? turnSpread("next") : nextEp && void openEpisode(nextEp))}
                     prevDisabled={spreadPage === 0}
                     nextDisabled={spreadPage >= spreadLayout.totalSpreads - 1 && !nextEp}
-                    nextLabel={spreadPage < spreadLayout.totalSpreads - 1 ? "下一页 →" : "下一章 →"}
+                    nextLabel={spreadPage < spreadLayout.totalSpreads - 1 ? "下一页 →" : "下一篇 →"}
                     nextSolid={spreadPage >= spreadLayout.totalSpreads - 1}
                     centerExtra="折页"
                     leftMark={`— ${spreadPage * 2 + 1} —`}
@@ -800,7 +806,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               <div className="min-h-0 flex-1 overflow-y-auto">
                 <article className={immersive ? "px-5 py-5 sm:px-9 sm:py-6" : "px-6 py-8 sm:px-12 sm:py-10"}>
                   {epLoading ? (
-                    <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>正在打开这一章…</p>
+                    <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>正在打开这一篇…</p>
                   ) : (
                     <>
                       {chapterHeader}

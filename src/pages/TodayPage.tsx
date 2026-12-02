@@ -216,7 +216,7 @@ export default function TodayPage({ c }: { c: ThemeColors }) {
               AI 表达批改 & 错题复习
             </h3>
             <p className="type-secondary mt-1.5 min-h-[40px]" style={{ color: c.fgMuted }}>
-              通过汉译英与小说复述检验输出，错题自动复习。
+              通过汉译英检验输出，错题自动复习。
             </p>
           </div>
           <div className="flex flex-wrap gap-2 pt-1">
