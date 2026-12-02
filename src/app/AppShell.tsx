@@ -546,14 +546,6 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           document.body,
         )}
 
-      {storageMode === "local" && (
-        <div
-          className="no-print shrink-0 px-4 py-1.5 text-center text-xs"
-          style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
-        >
-          学习记录保存在这台电脑上。创建 Cloudflare 账号后可以同步到云端，现在刷新也不会丢失。
-        </div>
-      )}
       {syncNotice && storageMode === "remote" && (
         <div
           className="no-print shrink-0 px-4 py-1.5 text-center text-xs"
