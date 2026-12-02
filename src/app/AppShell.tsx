@@ -85,13 +85,6 @@ const ICONS = {
       <path d="M18 20V10M12 20V4M6 20v-6" />
     </svg>
   ),
-  listenRead: (
-    <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
-      <path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z" />
-      <path d="M16.5 8.5a3.5 3.5 0 0 1 0 5" />
-      <path d="M19 6a7 7 0 0 1 0 10" />
-    </svg>
-  ),
   train: (
     <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
       <path d="M9 11l3 3L22 4" />
@@ -131,13 +124,19 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
     items: [{ to: "/today", label: "今日", icon: ICONS.today }],
   },
   {
-    title: "听读",
-    icon: ICONS.listenRead,
-    items: [
-      { to: "/reading", label: "小说", icon: ICONS.reading },
-      { to: "/shows", label: "美剧", icon: ICONS.shows },
-      { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
-    ],
+    title: "小说",
+    icon: ICONS.reading,
+    items: [{ to: "/reading", label: "小说", icon: ICONS.reading }],
+  },
+  {
+    title: "美剧",
+    icon: ICONS.shows,
+    items: [{ to: "/shows", label: "美剧", icon: ICONS.shows }],
+  },
+  {
+    title: "播客",
+    icon: ICONS.podcasts,
+    items: [{ to: "/podcasts", label: "播客", icon: ICONS.podcasts }],
   },
   {
     title: "词汇",
@@ -278,7 +277,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
   const activeNav = location.pathname.startsWith("/library")
     ? LIBRARY_ITEM
     : vocabRoute
-      ? NAV_GROUPS[2].items[0]
+      ? NAV_GROUPS.find((group) => group.title === "词汇")?.items[0] ?? NAV_ITEMS[0]
       : NAV_ITEMS.find((item) => location.pathname.startsWith(item.to)) ?? NAV_ITEMS[0];
 
   useEffect(() => {
