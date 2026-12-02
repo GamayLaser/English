@@ -1,27 +1,8 @@
 import type { PodcastCue, PodcastEpisodeContent } from "./podcastStore";
 
-const TINY_PARA_MAX = 36;
-
-/** 将过碎的单句段落并入上一段，避免双栏排版时散落。 */
+/** 每一段单独成块，不把短句并进上一段。 */
 export function mergePodcastParagraphIndices(paragraphs: string[]): number[][] {
-  const blocks: number[][] = [];
-  let current: number[] = [];
-
-  for (let i = 0; i < paragraphs.length; i++) {
-    const text = paragraphs[i].trim();
-    const lines = text.split("\n").map((l) => l.trim()).filter(Boolean);
-    const tiny = lines.length <= 1 && text.length > 0 && text.length <= TINY_PARA_MAX;
-
-    if (tiny && current.length > 0) {
-      current.push(i);
-    } else {
-      if (current.length) blocks.push(current);
-      current = [i];
-    }
-  }
-  if (current.length) blocks.push(current);
-
-  return blocks;
+  return paragraphs.map((_, index) => [index]);
 }
 
 export type PodcastCueGroup = {

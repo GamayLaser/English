@@ -1096,7 +1096,7 @@ html.dark .novel-vocab-hit:hover {
   background-color: var(--accent-soft);
 }
 
-/* ── 播客文稿：小说式连续正文 ─────────────────────────────────────── */
+/* ── 播客文稿：一段一行，不连成正文 ───────────────────────────────── */
 .podcast-transcript {
   width: 100%;
   max-width: 720px;
@@ -1109,15 +1109,11 @@ html.dark .novel-vocab-hit:hover {
 }
 
 .podcast-para-group {
-  margin: 0 0 1.6em;
-  text-indent: 2em;
-  text-align: justify;
-  text-justify: inter-word;
+  margin: 0;
+  text-indent: 0;
+  text-align: start;
   letter-spacing: 0.01em;
   overflow-wrap: break-word;
-  break-inside: avoid;
-  -webkit-column-break-inside: avoid;
-  page-break-inside: avoid;
 }
 
 .podcast-para-group:last-child {
@@ -1125,7 +1121,8 @@ html.dark .novel-vocab-hit:hover {
 }
 
 .podcast-cue {
-  display: inline;
+  display: block;
+  margin: 0 0 0.95em;
 }
 
 .podcast-cue-text {
