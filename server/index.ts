@@ -38,12 +38,14 @@ if (serveStaticFiles) {
   });
 }
 
-await initDb(process.env.DATABASE_URL);
+function listen() {
+  serve({
+    fetch: (request) => app.fetch(request, env),
+    port,
+    hostname: "0.0.0.0",
+  }, (info) => {
+    console.log(`Cadence Node listening on ${info.port}`);
+  });
+}
 
-serve({
-  fetch: (request) => app.fetch(request, env),
-  port,
-  hostname: "0.0.0.0",
-}, (info) => {
-  console.log(`Cadence Node listening on ${info.port}`);
-});
+void initDb(process.env.DATABASE_URL).then(listen);
