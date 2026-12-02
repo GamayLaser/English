@@ -1,8 +1,7 @@
-import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
-import { Button, Card } from "../components/ui";
 import { addUserChunk, loadUserChunks } from "../features/chunks/chunksStore";
 import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features/media/mediaKeys";
 import { flushPlaybackPosition, formatPlaybackClock, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
@@ -42,76 +41,6 @@ function formatAudioClock(sec: number): string {
   return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
-type PodcastCueSentenceProps = {
-  cue: PodcastCue;
-  isActive: boolean;
-  isSaved: boolean;
-  c: ThemeColors;
-  activeLineRef: RefObject<HTMLSpanElement | null>;
-  vocabMatcher: VocabMatcher | null;
-  vocabMastered: Set<string>;
-  onJump: (cue: PodcastCue) => void;
-  onSave: (cue: PodcastCue) => void;
-  onOpenVocab: (entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => void;
-};
-
-/** 小说式正文中的一句：无边框、无时间戳，点句跳播，点词查卡。 */
-const PodcastCueSentence = memo(function PodcastCueSentence({
-  cue,
-  isActive,
-  isSaved,
-  c,
-  activeLineRef,
-  vocabMatcher,
-  vocabMastered,
-  onJump,
-  onSave,
-  onOpenVocab,
-}: PodcastCueSentenceProps) {
-  return (
-    <span className="podcast-cue">
-      <span
-        ref={isActive ? activeLineRef : null}
-        role="button"
-        tabIndex={0}
-        lang="en"
-        title={`${formatAudioClock(cue.startSec)} · 点击播放本句`}
-        onClick={() => onJump(cue)}
-        onKeyDown={(event) => {
-          if (event.key === "Enter" || event.key === " ") {
-            event.preventDefault();
-            onJump(cue);
-          }
-        }}
-        className="podcast-cue-text"
-        data-active={isActive || undefined}
-        style={{
-          color: isActive ? c.accent : undefined,
-          background: isActive ? c.accentDim : undefined,
-        }}
-      >
-        <VocabLinkedText
-          text={cue.text}
-          matcher={vocabMatcher}
-          excludedIds={vocabMastered}
-          onOpen={onOpenVocab}
-        />
-      </span>
-      <button
-        type="button"
-        data-podcast-save="true"
-        onClick={() => onSave(cue)}
-        className="podcast-cue-save"
-        style={{ color: isSaved ? c.success : c.fgMuted }}
-        title="收藏本句到个人语块本"
-        aria-label="收藏本句"
-      >
-        {isSaved ? "✓" : "+"}
-      </button>{" "}
-    </span>
-  );
-});
-
 export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [episodes, setEpisodes] = useState<PodcastEpisodeMeta[]>([]);
   const [loading, setLoading] = useState(true);
@@ -130,7 +59,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [spreadPage, setSpreadPage] = useState(0);
   const [extraGroups, setExtraGroups] = useState(0);
   const [spreadLayout, setSpreadLayout] = useState(INITIAL_SPREAD_LAYOUT);
-  const [blindMode, setBlindMode] = useState(false);
+  const [immersive, setImmersive] = useState(false);
+  const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
+  const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
+  const [showVocabHints, setShowVocabHints] = useState(true);
+  const [bookFlip, setBookFlip] = useState<{ dir: "next" | "prev"; key: number } | null>(null);
   const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
   const [savedLines, setSavedLines] = useState<Set<string>>(() => new Set());
   const [isPlaying, setIsPlaying] = useState(false);
@@ -167,7 +100,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     const pct = Math.min(100, (Math.min(t, safe) / safe) * 100);
     bar.style.background = `linear-gradient(to right, ${accentRef.current} 0%, ${accentRef.current} ${pct}%, ${trackRef.current} ${pct}%, ${trackRef.current} 100%)`;
   }, []);
-  const activeLineRef = useRef<HTMLSpanElement | null>(null);
+  const activeLineRef = useRef<HTMLParagraphElement | null>(null);
+  const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
   const spreadCardRef = useRef<HTMLDivElement | null>(null);
   const tocDrawerRef = useRef<HTMLElement | null>(null);
   const openedOnceRef = useRef(false);
@@ -222,7 +156,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     spreadTrackRef,
     setSpreadLayout,
     setSpreadPage,
-    `${episode?.id ?? ""}:${fontIdx}:${blindMode}:${groupedCues.length}:${selectedMeta?.id ?? ""}:${dualSpreadActive}`,
+    `${episode?.id ?? ""}:${fontIdx}:${immersive}:${showVocabHints}:${groupedCues.length}:${selectedMeta?.id ?? ""}:${dualSpreadActive}`,
   );
 
   function turnSpread(dir: "next" | "prev") {
@@ -233,11 +167,38 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       if (spreadPage <= 0) return;
       setSpreadPage((p) => Math.max(0, p - 1));
     }
+    setBookFlip({ dir, key: Date.now() });
   }
 
   useEffect(() => {
+    if (!bookFlip) return;
+    const timer = window.setTimeout(() => setBookFlip(null), 380);
+    return () => window.clearTimeout(timer);
+  }, [bookFlip]);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("novel-immersive", immersive);
+    return () => document.documentElement.classList.remove("novel-immersive");
+  }, [immersive]);
+
+  useEffect(() => {
+    if (!toolsDrawerOpen) return;
+    const onPointerDown = (event: PointerEvent) => {
+      if (toolsDrawerRef.current && !toolsDrawerRef.current.contains(event.target as Node)) {
+        setToolsDrawerOpen(false);
+      }
+    };
+    document.addEventListener("pointerdown", onPointerDown, true);
+    return () => document.removeEventListener("pointerdown", onPointerDown, true);
+  }, [toolsDrawerOpen]);
+
+  useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (activeVocabCard || isTypingTarget(e.target) || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === "Escape" && immersive && !activeVocabCard && !tocOpen) {
+        setImmersive(false);
+        return;
+      }
+      if (activeVocabCard || tocOpen || isTypingTarget(e.target) || e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
         if (dualSpreadActive) {
           e.preventDefault();
@@ -258,7 +219,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [dualSpreadActive, spreadPage, spreadLayout.totalSpreads, activeVocabCard, selectedMeta, cues]);
+  }, [dualSpreadActive, spreadPage, spreadLayout.totalSpreads, activeVocabCard, tocOpen, immersive, selectedMeta, cues]);
 
   const dualColW = dualSpreadActive
     ? Math.max(200, Math.floor((spreadLayout.width - DUAL_GAP_TARGET) / 2))
@@ -297,7 +258,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }, []);
 
   useEffect(() => {
-    if (blindMode || autoScrollPausedRef.current || activeCueIndex < 0) return;
+    if (autoScrollPausedRef.current || activeCueIndex < 0) return;
     const el = activeLineRef.current;
     if (!el) return;
     if (dualSpreadActive && dualStride > 0) {
@@ -309,7 +270,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       el.scrollIntoView({ block: "center", behavior: "smooth" });
     });
     return () => window.cancelAnimationFrame(frame);
-  }, [activeCueIndex, blindMode, dualSpreadActive, dualStride]);
+  }, [activeCueIndex, dualSpreadActive, dualStride]);
 
   const openEpisode = useCallback(async (meta: PodcastEpisodeMeta) => {
     flushPlaybackPosition();
@@ -516,101 +477,57 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     return groups;
   }, [episodes]);
 
-  const transcriptTypography = {
-    color: c.fg,
-    fontFamily: READING_FONT_FAMILY,
-    fontSize: `${fontStyle.size}px`,
-    lineHeight: fontStyle.lineHeight,
-  } as const;
+  function renderReadingLine(key: string, text: string, cue: PodcastCue | null, active: boolean) {
+    return (
+      <div
+        key={key}
+        data-audio-cue={cue ? cue.id : undefined}
+        className={`select-text group relative ${active ? "novel-cue-active" : ""}`}
+        style={active ? { background: c.accentDim, borderRadius: 6 } : undefined}
+      >
+        <p
+          ref={active ? activeLineRef : undefined}
+          lang="en"
+          onClick={cue ? (event) => {
+            if (event.target instanceof HTMLElement && event.target.closest("button")) return;
+            const selection = window.getSelection();
+            if (selection && !selection.isCollapsed) return;
+            jumpToCue(cue);
+          } : undefined}
+          className={cue ? "cursor-pointer" : undefined}
+          style={{
+            color: c.fg,
+            fontFamily: READING_FONT_FAMILY,
+            fontSize: `${fontStyle.size}px`,
+            lineHeight: fontStyle.lineHeight,
+          }}
+        >
+          <VocabLinkedText
+            text={text}
+            matcher={showVocabHints ? vocabMatcher : null}
+            excludedIds={vocabMastered}
+            onOpen={openVocabCard}
+          />
+        </p>
+      </div>
+    );
+  }
 
   function renderTranscriptBody() {
     if (groupedCues.length > 0) {
-      const activeGroup = Math.max(0, groupedCues.findIndex((group) => group.items.some((item) => item.index === activeCueIndex)));
-      const visibleCount = dualSpreadActive
-        ? groupedCues.length
-        : Math.min(groupedCues.length, Math.max(40, activeGroup + 12) + extraGroups);
-      const groups = groupedCues.slice(0, visibleCount);
-      return (
-        <>
-          {groups.map((group) => (
-            <div key={group.key} className="podcast-para-group" lang="en">
-              {group.items.map(({ cue, index }) => (
-                <PodcastCueSentence
-                  key={cue.id}
-                  cue={cue}
-                  isActive={index === activeCueIndex}
-                  isSaved={savedLines.has(cue.id)}
-                  c={c}
-                  activeLineRef={activeLineRef}
-                  vocabMatcher={vocabMatcher}
-                  vocabMastered={vocabMastered}
-                  onJump={jumpToCue}
-                  onSave={saveCue}
-                  onOpenVocab={openVocabCard}
-                />
-              ))}
-            </div>
-          ))}
-          {!dualSpreadActive && visibleCount < groupedCues.length && (
-            <button
-              type="button"
-              className="mt-4 rounded-lg px-3 py-2 text-sm font-medium"
-              style={{ color: c.accent }}
-              onClick={() => setExtraGroups((count) => count + 40)}
-            >
-              继续显示后面 {groupedCues.length - visibleCount} 段
-            </button>
-          )}
-        </>
+      return groupedCues.flatMap((group) =>
+        group.items.map(({ cue, index }) => renderReadingLine(cue.id, cue.text, cue, index === activeCueIndex)),
       );
     }
     const blocks = episode ? mergePodcastParagraphIndices(episode.paragraphs) : [];
-    return blocks.map((indices) => {
+    return blocks.flatMap((indices) => {
       const lines = indices.flatMap((pIdx) =>
         (episode?.paragraphs[pIdx] ?? "")
           .split("\n")
-          .map((l) => l.trim())
-          .filter(Boolean)
-          .map((line) => ({ pIdx, line })),
+          .map((line) => line.trim())
+          .filter(Boolean),
       );
-      const key = indices.join("-");
-      return (
-        <div key={key} className="podcast-para-group" lang="en">
-          {lines.map(({ pIdx, line }, lIdx) => {
-            const lineKey = `${pIdx}-${lIdx}`;
-            const isSaved = savedLines.has(lineKey);
-            return (
-              <span key={`${key}-${lineKey}`} className="podcast-cue">
-                <VocabLinkedText
-                  text={line}
-                  matcher={vocabMatcher}
-                  excludedIds={vocabMastered}
-                  onOpen={openVocabCard}
-                />
-                <button
-                  type="button"
-                  onClick={() => {
-                    addUserChunk({
-                      en: line,
-                      zh: "",
-                      context: `EP ${String(selectedMeta?.number ?? 0).padStart(3, "0")} · ${selectedMeta?.title ?? ""}`,
-                      source: "podcast",
-                      sourceRef: selectedMeta?.title,
-                    });
-                    setSavedLines((prev) => new Set(prev).add(lineKey));
-                  }}
-                  className="podcast-cue-save"
-                  style={{ color: isSaved ? c.success : c.fgMuted }}
-                  title="收藏本句到个人语块本"
-                  aria-label="收藏本句"
-                >
-                  {isSaved ? "✓" : "+"}
-                </button>{" "}
-              </span>
-            );
-          })}
-        </div>
-      );
+      return lines.map((line, lineIndex) => renderReadingLine(`${indices.join("-")}-${lineIndex}`, line, null, false));
     });
   }
 
@@ -631,381 +548,318 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     );
   }
 
-  return (
-    <div className="space-y-5">
-      <div
-        className="flex flex-wrap items-center justify-between gap-3 rounded-2xl px-4 py-2.5"
-        style={{ background: c.card, border: `1px solid ${c.border}` }}
+  function chip(label: string, onClick: () => void, active = false, disabled = false, extraClass = "") {
+    return (
+      <button
+        type="button"
+        disabled={disabled}
+        onClick={onClick}
+        title={label.includes("×") ? MEDIA_SHORTCUT_HINT : undefined}
+        className={`w-full shrink-0 whitespace-nowrap min-h-8 rounded-xl px-2.5 text-xs font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40 ${extraClass}`}
+        style={active ? { background: c.accentDim, color: c.accent } : { background: c.inputBg, color: c.fgSub }}
       >
-        <div className="flex items-center gap-3 min-w-0">
-          <Button c={c} variant="secondary" className="px-3 py-1.5 text-xs" onClick={() => setTocOpen(true)}>
-            目录
-          </Button>
-          <div className="min-w-0 flex items-center gap-2">
-            <span
-              className="rounded-md px-2 py-0.5 text-[11px] font-bold zen-tnum shrink-0"
-              style={{ background: c.accentDim, color: c.accent }}
-            >
-              第 {selectedMeta.number} 章
-            </span>
-            <h1 className="text-sm md:text-base font-semibold truncate" style={{ color: c.fg }} lang="en">
-              {selectedMeta.title}
-            </h1>
-            <span className="hidden sm:inline text-xs zen-tnum shrink-0" style={{ color: c.fgDim }}>
-              · {activeIdx + 1}/{episodes.length} · 约 {selectedMeta.estimatedMinutes} 分钟
-            </span>
-          </div>
-        </div>
+        {label}
+      </button>
+    );
+  }
 
-        <div className="flex items-center gap-2 flex-wrap">
-          <button
-            type="button"
-            onClick={() => toggleCompleted(selectedMeta.id)}
-            className="rounded-lg px-2.5 py-1 text-xs font-medium cursor-pointer transition-colors"
-            style={{
-              background: completedIds.has(selectedMeta.id) ? c.successDim : c.inputBg,
-              color: completedIds.has(selectedMeta.id) ? c.success : c.fgMuted,
-              border: `1px solid ${c.border}`,
-            }}
-          >
-            {completedIds.has(selectedMeta.id) ? "✓ 已听完" : "标记听完"}
-          </button>
-          <Button c={c} variant="ghost" className="px-2.5 py-1 text-xs" disabled={!prevEp} onClick={() => prevEp && void openEpisode(prevEp)}>
-            上一章
-          </Button>
-          <Button c={c} variant="ghost" className="px-2.5 py-1 text-xs" disabled={!nextEp} onClick={() => nextEp && void openEpisode(nextEp)}>
-            下一章
-          </Button>
-        </div>
-      </div>
+  function renderReadingTools() {
+    return (
+      <>
+        {chip("目录", () => { setTocOpen((open) => !open); setToolsDrawerOpen(false); }, tocOpen)}
+        {chip(showVocabHints ? "波浪线 ✓" : "波浪线", () => setShowVocabHints((value) => !value), showVocabHints)}
+        {chip(`字号 ${fontStyle.label}`, () => setFontIdx((index) => (index + 1) % READING_FONT_SIZES.length))}
+        {chip(
+          dualPage ? (spreadLayout.cardWidth > 0 && spreadLayout.cardWidth < 960 ? "双页（需宽屏）" : "双页 ✓") : "双页",
+          () => {
+            setDualPage((value) => {
+              saveDualPagePreference(!value);
+              return !value;
+            });
+            setSpreadPage(0);
+          },
+          dualPage,
+          false,
+          "hidden lg:block",
+        )}
+        {episode?.audioUrl && chip(isPlaying ? "暂停" : "听本章", () => toggleAudioPlayback(), isPlaying)}
+        {episode?.audioUrl && chip(
+          `${speed}×`,
+          () => setSpeed((value) => SPEEDS[(SPEEDS.indexOf(value) + 1) % SPEEDS.length]),
+          speed !== 1,
+        )}
+        {chip("上一章", () => { if (prevEp) void openEpisode(prevEp); }, false, !prevEp)}
+        {chip("下一章", () => { if (nextEp) void openEpisode(nextEp); }, false, !nextEp)}
+        {chip(
+          immersive ? "退出沉浸" : "沉浸模式",
+          () => {
+            setImmersive((value) => !value);
+            setTocOpen(false);
+            setToolsDrawerOpen(false);
+          },
+          immersive,
+        )}
+      </>
+    );
+  }
 
-      {error && (
-        <p className="text-xs px-3 py-2 rounded-xl" style={{ background: c.dangerDim, color: c.danger }}>
-          {error}
+  const activeVolume = volumes.find((volume) => volume.chapters.some((chapter) => chapter.id === selectedMeta.id));
+  const chapterHeader = (
+    <header
+      className={`text-center ${immersive ? "mb-4" : "border-b pb-5 mb-6"}`}
+      style={{ borderColor: c.borderSub, breakAfter: "avoid" }}
+    >
+      {!immersive && (
+        <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
+          DAILY ENGLISH TALK · {activeVolume?.name}
         </p>
       )}
+      <h1
+        className={`${immersive ? "text-xl sm:text-2xl" : "mt-2 text-2xl"} font-bold tracking-tight`}
+        style={{ color: c.fg, fontFamily: READING_FONT_FAMILY }}
+        lang="en"
+      >
+        {selectedMeta.title}
+      </h1>
+      {!immersive && (
+        <p className="mt-1.5 text-xs zen-tnum" style={{ color: c.fgMuted }}>
+          约 {episode?.wordCount ?? selectedMeta.wordCount} 词 · {activeIdx + 1}/{episodes.length}
+        </p>
+      )}
+    </header>
+  );
 
-      <div className="zen-page-enter -mx-4 -my-5 flex h-[calc(100dvh-3.5rem)] min-h-0 items-stretch justify-center overflow-hidden px-3 py-3 md:-mx-7 md:-my-6 md:px-6 md:py-4 lg:px-8">
-          <div
-            ref={spreadCardRef}
-            className="relative flex min-h-0 w-full max-w-3xl flex-col gap-3 self-stretch lg:max-w-[1576px]"
-          >
-          <Card c={c} className="podcast-player-sticky shrink-0 p-3 md:p-4 space-y-3">
-            {episode?.audioUrl ? (
-              <>
-                <audio
-                  key={episode.id}
-                  ref={audioRef}
-                  preload="metadata"
-                  src={episode.audioUrl}
-                  onLoadedMetadata={(e) => {
-                    const duration = e.currentTarget.duration;
-                    if (Number.isFinite(duration)) setAudioDuration(duration);
-                    e.currentTarget.playbackRate = speed;
-                    const saved = resumeAtRef.current;
-                    if (saved > 1 && (!Number.isFinite(duration) || saved < duration - 1)) {
-                      e.currentTarget.currentTime = saved;
-                      paintProgress(saved);
-                    }
-                  }}
-                  onDurationChange={(e) => {
-                    if (Number.isFinite(e.currentTarget.duration)) {
-                      setAudioDuration(e.currentTarget.duration);
-                    }
-                  }}
-                  onTimeUpdate={(e) => handleTimeUpdate(e.currentTarget.currentTime)}
-                  onSeeked={(e) => handleTimeUpdate(e.currentTarget.currentTime)}
-                  onPlay={() => setIsPlaying(true)}
-                  onPause={() => setIsPlaying(false)}
-                  onEnded={() => {
-                    setIsPlaying(false);
-                    if (selectedMeta && !completedIds.has(selectedMeta.id)) {
-                      toggleCompleted(selectedMeta.id);
-                    }
-                  }}
-                  onError={() => setError("音频加载失败，请确认本集音频文件还在本地。")}
-                  className="hidden"
-                />
-                <div className="flex items-center gap-3">
-                  <button
-                    type="button"
-                    onClick={toggleAudioPlayback}
-                    aria-label={isPlaying ? "暂停播放" : "开始播放"}
-                    className="shrink-0 h-10 w-10 rounded-full grid place-items-center cursor-pointer transition-transform hover:scale-105"
-                    style={{ background: c.accent, color: c.accentFg }}
-                  >
-                    {isPlaying ? (
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                        <rect x="6" y="4" width="4" height="16" rx="1" />
-                        <rect x="14" y="4" width="4" height="16" rx="1" />
-                      </svg>
-                    ) : (
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" className="translate-x-0.5">
-                        <polygon points="6 4 20 12 6 20 6 4" />
-                      </svg>
-                    )}
-                  </button>
-
-                  <div className="flex-1 min-w-0 space-y-1">
-                    <input
-                      ref={progressBarRef}
-                      type="range"
-                      min={0}
-                      max={audioDuration || 1}
-                      step={0.1}
-                      disabled={!audioDuration}
-                      defaultValue={0}
-                      onChange={(e) => {
-                        const val = Number(e.target.value);
-                        if (audioRef.current) audioRef.current.currentTime = val;
-                        paintProgress(val);
-                      }}
-                      aria-label="播客音频进度条"
-                      className="w-full h-2 rounded-full appearance-none cursor-pointer accent-current"
-                      style={{ color: c.accent }}
-                    />
-                    <div className="flex items-center justify-between text-[11px] zen-tnum" style={{ color: c.fgDim }}>
-                      <span ref={elapsedRef}>00:00</span>
-                      <span>{resumeNote || (audioDuration > 0 ? formatAudioClock(audioDuration) : "--:--")}</span>
-                    </div>
-                  </div>
-                </div>
-              </>
-            ) : (
-              <p className="text-xs" style={{ color: c.fgMuted }}>
-                {epLoading ? "正在加载音频…" : "本集暂无音频文件。"}
-              </p>
-            )}
-
-            <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-              <div className="flex items-center gap-1.5 flex-wrap">
-                {cues.length > 0 ? (
-                  <>
-                    <Button c={c} variant="secondary" className="px-2.5 py-1 text-xs" onClick={() => stepCue(-1)}>
-                      ← 上一句
-                    </Button>
-                    <Button c={c} variant="secondary" className="px-2.5 py-1 text-xs" onClick={() => stepCue(0)}>
-                      重听本句
-                    </Button>
-                    <Button c={c} variant="secondary" className="px-2.5 py-1 text-xs" onClick={() => stepCue(1)}>
-                      下一句 →
-                    </Button>
-                    <Button
-                      c={c}
-                      variant={loopSentence ? "primary" : "secondary"}
-                      className="px-2.5 py-1 text-xs"
-                      onClick={() => {
-                        const next = !loopSentence;
-                        setLoopSentence(next);
-                        if (next && activeCue) setLockedCue(activeCue);
-                      }}
-                    >
-                      {loopSentence ? "单句循环 ✓" : "单句循环"}
-                    </Button>
-                  </>
-                ) : (
-                  <>
-                    <Button c={c} variant="secondary" className="px-2.5 py-1 text-xs" onClick={() => seekBy(-10)}>
-                      ↺ -10s
-                    </Button>
-                    <Button c={c} variant="secondary" className="px-2.5 py-1 text-xs" onClick={() => seekBy(10)}>
-                      +10s ↻
-                    </Button>
-                  </>
-                )}
-                <Button
-                  c={c}
-                  variant="ghost"
-                  className="px-2.5 py-1 text-xs zen-tnum"
-                  onClick={() =>
-                    setSpeed((s) => SPEEDS[(SPEEDS.indexOf(s) + 1) % SPEEDS.length])
-                  }
-                  title="点击切换播放倍速"
-                >
-                  {speed}x
-                </Button>
-                <span className="hidden xl:inline text-[11px]" style={{ color: c.fgDim }}>{MEDIA_SHORTCUT_HINT}</span>
-              </div>
-
-              <div className="flex items-center gap-2 flex-wrap">
-                <div
-                  className="inline-flex items-center rounded-lg p-0.5"
-                  style={{ background: c.inputBg, border: `1px solid ${c.border}` }}
-                  title="正文字号"
-                >
-                  {READING_FONT_SIZES.map((fs, idx) => (
-                    <button
-                      key={fs.label}
-                      type="button"
-                      onClick={() => setFontIdx(idx)}
-                      className="rounded-md px-2 py-1 text-xs font-medium cursor-pointer transition-colors"
-                      style={{
-                        background: fontIdx === idx ? c.card : "transparent",
-                        color: fontIdx === idx ? c.accent : c.fgMuted,
-                      }}
-                    >
-                      {fs.label}
-                    </button>
-                  ))}
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    setDualPage((v) => {
-                      saveDualPagePreference(!v);
-                      return !v;
-                    });
-                    setSpreadPage(0);
-                  }}
-                  className="rounded-md px-2.5 py-1 text-xs font-medium cursor-pointer"
-                  style={{
-                    background: dualPage ? c.accentDim : c.inputBg,
-                    color: dualPage ? c.accent : c.fgMuted,
-                    border: `1px solid ${c.border}`,
-                  }}
-                >
-                  {dualPage ? (spreadLayout.cardWidth > 0 && spreadLayout.cardWidth < 960 ? "双页（需宽屏）" : "双页 ✓") : "双页"}
-                </button>
-                <div
-                  className="inline-flex items-center rounded-lg p-0.5"
-                  style={{ background: c.inputBg, border: `1px solid ${c.border}` }}
-                >
-                  <button
-                    type="button"
-                    onClick={() => setBlindMode(false)}
-                    className="rounded-md px-2.5 py-1 text-xs font-medium cursor-pointer"
-                    style={{
-                      background: !blindMode ? c.card : "transparent",
-                      color: !blindMode ? c.fg : c.fgMuted,
-                    }}
-                  >
-                    显示文稿
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setBlindMode(true)}
-                    className="rounded-md px-2.5 py-1 text-xs font-medium cursor-pointer"
-                    style={{
-                      background: blindMode ? c.card : "transparent",
-                      color: blindMode ? c.fg : c.fgMuted,
-                    }}
-                  >
-                    盲听模式
-                  </button>
-                </div>
-              </div>
-            </div>
-          </Card>
-
+  return (
+    <>
+      <div
+        className={
+          immersive
+            ? `fixed inset-0 z-40 flex min-h-0 items-stretch justify-center overflow-hidden px-2.5 py-2.5 sm:px-6 sm:py-3.5 lg:py-4 ${
+                dualPage && !pcDockCollapsed ? "lg:pl-[7.5rem] lg:pr-5" : "lg:px-8"
+              }`
+            : `zen-page-enter -mx-4 -my-5 flex min-h-0 items-stretch justify-center overflow-hidden px-3 md:-mx-7 md:-my-6 md:px-6 h-[calc(100dvh-3.5rem)] py-3 md:py-4 ${
+                dualPage && !pcDockCollapsed ? "lg:pl-[7.5rem] lg:pr-5" : ""
+              }`
+        }
+        style={immersive ? { background: "var(--bg-canvas)" } : undefined}
+      >
+        <div
+          ref={spreadCardRef}
+          className={`relative min-h-0 w-full self-stretch ${
+            dualPage
+              ? "max-w-3xl lg:max-w-[1576px]"
+              : immersive
+                ? "lg:max-w-[min(64rem,calc(100%-14rem))]"
+                : "max-w-3xl"
+          }`}
+        >
+          {episode?.audioUrl && (
+            <audio
+              key={episode.id}
+              ref={audioRef}
+              preload="metadata"
+              src={episode.audioUrl}
+              onLoadedMetadata={(e) => {
+                const duration = e.currentTarget.duration;
+                if (Number.isFinite(duration)) setAudioDuration(duration);
+                e.currentTarget.playbackRate = speed;
+                const saved = resumeAtRef.current;
+                if (saved > 1 && (!Number.isFinite(duration) || saved < duration - 1)) {
+                  e.currentTarget.currentTime = saved;
+                  paintProgress(saved);
+                }
+              }}
+              onDurationChange={(e) => {
+                if (Number.isFinite(e.currentTarget.duration)) setAudioDuration(e.currentTarget.duration);
+              }}
+              onTimeUpdate={(e) => handleTimeUpdate(e.currentTarget.currentTime)}
+              onSeeked={(e) => handleTimeUpdate(e.currentTarget.currentTime)}
+              onPlay={() => setIsPlaying(true)}
+              onPause={() => setIsPlaying(false)}
+              onEnded={() => {
+                setIsPlaying(false);
+                if (selectedMeta && !completedIds.has(selectedMeta.id)) toggleCompleted(selectedMeta.id);
+              }}
+              onError={() => setError("音频加载失败，请确认本集音频文件还在本地。")}
+              className="hidden"
+            />
+          )}
           <div
             className={
               dualSpreadActive
-                ? "podcast-read-book relative flex min-h-0 flex-1 flex-col zen-book-cover"
-                : "podcast-read-book flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl zen-paper"
+                ? "h-full flex flex-col zen-book-cover"
+                : "h-full flex flex-col overflow-hidden rounded-2xl zen-paper"
             }
-            style={
-              dualSpreadActive
-                ? undefined
-                : {
-                    boxShadow: "var(--shadow-book)",
-                    background: "var(--bg-paper)",
-                    border: `1px solid ${c.border}`,
-                  }
-            }
+            style={dualSpreadActive ? undefined : { boxShadow: "var(--shadow-book)", background: c.card, border: `1px solid ${c.border}` }}
           >
-            <div
-              className={
-                dualSpreadActive
-                  ? "relative flex min-h-0 flex-1 flex-col overflow-hidden zen-book-pages"
-                  : "flex min-h-0 flex-1 flex-col min-h-0"
-              }
-            >
-            {dualSpreadActive && <div className="pointer-events-none absolute inset-0 z-10 zen-book-spine" aria-hidden="true" />}
-            {dualSpreadActive && selectedMeta && (
-              <div
-                className="relative z-10 grid shrink-0 grid-cols-2 gap-16 border-b px-8 pb-1 pt-3 text-[10px] uppercase tracking-[0.14em] opacity-50 lg:px-11"
-                style={{ color: c.fgMuted, borderColor: c.borderSub }}
-              >
-                <span className="truncate">DAILY ENGLISH TALK</span>
-                <span
-                  className="truncate text-right italic normal-case tracking-normal"
-                  style={{ fontFamily: READING_FONT_FAMILY }}
-                  lang="en"
+            {dualPage ? (
+              <div className={dualSpreadActive ? "h-full flex flex-col overflow-hidden zen-book-pages" : "h-full flex flex-col overflow-hidden"}>
+                {dualSpreadActive && (
+                  <>
+                    <div className="pointer-events-none absolute inset-0 z-10 zen-book-spine" aria-hidden="true" />
+                    {bookFlip && (
+                      <div
+                        key={bookFlip.key}
+                        aria-hidden="true"
+                        className={`pointer-events-none absolute inset-y-0 z-20 w-1/2 ${
+                          bookFlip.dir === "next" ? "left-1/2 zen-book-leaf-next" : "left-0 zen-book-leaf-prev"
+                        }`}
+                        style={{
+                          background: "var(--bg-paper)",
+                          boxShadow: bookFlip.dir === "next" ? "-8px 0 20px rgba(0,0,0,0.08)" : "8px 0 20px rgba(0,0,0,0.08)",
+                        }}
+                      />
+                    )}
+                    <div
+                      className="relative z-10 shrink-0 grid grid-cols-2 gap-16 px-8 lg:px-11 pt-3 pb-0.5 text-[10px] tracking-[0.14em] uppercase opacity-50 select-none"
+                      style={{ color: c.fgMuted }}
+                    >
+                      <span className="truncate">DAILY ENGLISH TALK · {activeVolume?.name}</span>
+                      <span className="truncate text-right italic normal-case tracking-normal" style={{ fontFamily: READING_FONT_FAMILY }} lang="en">
+                        {selectedMeta.title}
+                      </span>
+                    </div>
+                  </>
+                )}
+                <div
+                  ref={spreadViewportRef}
+                  className={`relative z-10 min-h-0 flex-1 ${
+                    dualSpreadActive ? "overflow-hidden mx-6 my-2 lg:mx-9 lg:my-2.5" : "overflow-y-auto px-6 py-8 sm:px-10"
+                  }`}
                 >
-                  {selectedMeta.title}
-                </span>
+                  <div
+                    ref={spreadTrackRef}
+                    className={dualSpreadActive ? "transition-transform duration-300 ease-out" : undefined}
+                    onWheel={pauseAutoScroll}
+                    onTouchMove={pauseAutoScroll}
+                    style={
+                      dualSpreadActive
+                        ? {
+                            width: `${spreadLayout.width}px`,
+                            height: `${spreadLayout.height}px`,
+                            columnWidth: `${dualColW}px`,
+                            columnGap: `${dualExactGap}px`,
+                            columnFill: "auto",
+                            transform: `translateX(-${spreadPage * dualStride}px)`,
+                          }
+                        : undefined
+                    }
+                  >
+                    {epLoading ? (
+                      <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>正在打开这一章…</p>
+                    ) : (
+                      <>
+                        {(!dualSpreadActive || spreadPage === 0) && (
+                          <header
+                            className={`text-center ${dualSpreadActive ? "border-b pb-3.5 mb-4" : immersive ? "mb-4" : "border-b pb-5 mb-6"}`}
+                            style={{ borderColor: c.borderSub, breakAfter: "avoid" }}
+                          >
+                            {!dualSpreadActive && !immersive && (
+                              <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
+                                DAILY ENGLISH TALK · {activeVolume?.name}
+                              </p>
+                            )}
+                            <h1
+                              className={`${dualSpreadActive ? "text-xl" : immersive ? "text-xl sm:text-2xl" : "mt-2 text-2xl"} font-bold tracking-tight`}
+                              style={{ color: c.fg, fontFamily: READING_FONT_FAMILY }}
+                              lang="en"
+                            >
+                              {selectedMeta.title}
+                            </h1>
+                            {!immersive && (
+                              <p className="mt-1 text-[11px] zen-tnum" style={{ color: c.fgMuted }}>
+                                约 {episode?.wordCount ?? selectedMeta.wordCount} 词 · {activeIdx + 1}/{episodes.length}
+                              </p>
+                            )}
+                          </header>
+                        )}
+                        <div className={immersive ? "space-y-3" : "space-y-3.5"}>{renderTranscriptBody()}</div>
+                        {error && <p className="mt-6 text-sm" style={{ color: c.danger }}>{error}</p>}
+                      </>
+                    )}
+                  </div>
+                </div>
+                {dualSpreadActive && !epLoading && (
+                  <BookSpreadFooter
+                    c={c}
+                    page={spreadPage}
+                    total={spreadLayout.totalSpreads}
+                    onPrev={() => turnSpread("prev")}
+                    onNext={() => (spreadPage < spreadLayout.totalSpreads - 1 ? turnSpread("next") : nextEp && void openEpisode(nextEp))}
+                    prevDisabled={spreadPage === 0}
+                    nextDisabled={spreadPage >= spreadLayout.totalSpreads - 1 && !nextEp}
+                    nextLabel={spreadPage < spreadLayout.totalSpreads - 1 ? "下一页 →" : "下一章 →"}
+                    nextSolid={spreadPage >= spreadLayout.totalSpreads - 1}
+                    centerExtra="折页"
+                    leftMark={`— ${spreadPage * 2 + 1} —`}
+                    rightMark={spreadLayout.numCols > spreadPage * 2 + 1 ? `— ${spreadPage * 2 + 2} —` : undefined}
+                  />
+                )}
+              </div>
+            ) : (
+              <div className="min-h-0 flex-1 overflow-y-auto">
+                <article className={immersive ? "px-5 py-5 sm:px-9 sm:py-6" : "px-6 py-8 sm:px-12 sm:py-10"}>
+                  {epLoading ? (
+                    <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>正在打开这一章…</p>
+                  ) : (
+                    <>
+                      {chapterHeader}
+                      <div className={immersive ? "space-y-3" : "space-y-3.5"}>{renderTranscriptBody()}</div>
+                      {error && <p className="mt-6 text-sm" style={{ color: c.danger }}>{error}</p>}
+                    </>
+                  )}
+                </article>
               </div>
             )}
-
-            <div
-              ref={spreadViewportRef}
-              className={
-                dualSpreadActive
-                  ? "podcast-read-pane relative z-10 mx-6 my-2 min-h-0 flex-1 overflow-hidden lg:mx-9 lg:my-2.5"
-                  : "podcast-read-pane min-h-0 flex-1 overflow-y-auto px-6 py-8 sm:px-10"
-              }
-            >
-              {epLoading ? (
-                <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>
-                  正在加载播客文稿…
-                </p>
-              ) : blindMode ? (
-                <div className="py-14 text-center space-y-3">
-                  <p className="text-sm font-medium" style={{ color: c.fg }}>
-                    盲听模式已开启
-                  </p>
-                  <p className="text-xs" style={{ color: c.fgMuted }}>
-                    专注听音频理解大意，需要核对细节时可随时切回「显示文稿」。
-                  </p>
-                  <Button c={c} variant="secondary" className="px-3 py-1.5 text-xs" onClick={() => setBlindMode(false)}>
-                    显示文稿对照
-                  </Button>
-                </div>
-              ) : (
-                <div
-                  ref={spreadTrackRef}
-                  className={`podcast-transcript podcast-transcript-in-book ${dualSpreadActive ? "transition-transform duration-300 ease-out" : ""}`}
-                  onWheel={pauseAutoScroll}
-                  onTouchMove={pauseAutoScroll}
-                  style={{
-                    ...transcriptTypography,
-                    ...(dualSpreadActive
-                      ? {
-                          width: `${spreadLayout.width}px`,
-                          height: `${spreadLayout.height}px`,
-                          columnWidth: `${dualColW}px`,
-                          columnGap: `${dualExactGap}px`,
-                          columnFill: "auto",
-                          transform: `translateX(-${spreadPage * dualStride}px)`,
-                        }
-                      : undefined),
-                  }}
-                >
-                  {renderTranscriptBody()}
-                </div>
-              )}
-            </div>
-
-            {dualSpreadActive && !blindMode && !epLoading && (
-              <BookSpreadFooter
-                c={c}
-                page={spreadPage}
-                total={spreadLayout.totalSpreads}
-                onPrev={() => turnSpread("prev")}
-                onNext={() => (spreadPage < spreadLayout.totalSpreads - 1 ? turnSpread("next") : nextEp && void openEpisode(nextEp))}
-                prevDisabled={spreadPage === 0}
-                nextDisabled={spreadPage >= spreadLayout.totalSpreads - 1 && !nextEp}
-                nextLabel={spreadPage < spreadLayout.totalSpreads - 1 ? "下一页 →" : "下一章 →"}
-                nextSolid={spreadPage >= spreadLayout.totalSpreads - 1}
-                leftMark={`— ${spreadPage * 2 + 1} —`}
-                rightMark={spreadLayout.numCols > spreadPage * 2 + 1 ? `— ${spreadPage * 2 + 2} —` : undefined}
-              />
-            )}
-            </div>
           </div>
+          {!pcDockCollapsed && (
+            <div
+              className="hidden lg:flex absolute right-full top-1/2 -translate-y-1/2 mr-3 z-40 w-[92px] flex-col gap-1.5 rounded-2xl p-1.5 zen-card zen-glass"
+              style={{ borderColor: c.border }}
+            >
+              {renderReadingTools()}
+              <button
+                type="button"
+                onClick={() => setPcDockCollapsed(true)}
+                title="收起左侧工具栏"
+                className="w-full rounded-lg py-0.5 text-[11px] opacity-65 hover:opacity-100 cursor-pointer"
+                style={{ color: c.fgMuted }}
+              >
+                ‹ 收起
+              </button>
+            </div>
+          )}
         </div>
-        </div>
+      </div>
+
+      {typeof document !== "undefined" && createPortal(
+        <div className={`fixed left-0 top-1/2 -translate-y-1/2 z-[45] ${!pcDockCollapsed ? "lg:hidden" : ""}`}>
+          {toolsDrawerOpen ? (
+            <div
+              ref={toolsDrawerRef}
+              className="relative z-50 ml-2 w-[96px] flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass"
+              style={{ borderColor: c.border }}
+            >
+              {renderReadingTools()}
+            </div>
+          ) : (
+            <button
+              type="button"
+              onClick={() => {
+                if (pcDockCollapsed && window.innerWidth >= 1024) setPcDockCollapsed(false);
+                else setToolsDrawerOpen(true);
+              }}
+              aria-label="展开阅读工具栏"
+              title="展开阅读工具栏"
+              className="w-2 sm:w-2.5 h-16 rounded-r-md flex items-center justify-center shadow-md cursor-pointer opacity-80 hover:opacity-100 hover:w-3 transition-all"
+              style={{ background: c.accent, color: c.accentFg }}
+            >
+              <span className="w-0.5 h-7 rounded-full bg-white/85" />
+            </button>
+          )}
+        </div>,
+        document.body,
+      )}
 
       {tocOpen && typeof document !== "undefined" && createPortal(
         <div className="fixed inset-0 z-50">
@@ -1091,6 +945,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         onToggleBookmark={toggleVocabCardBookmark}
         onToggleMastered={toggleVocabCardMastered}
       />
-    </div>
+    </>
   );
 }
