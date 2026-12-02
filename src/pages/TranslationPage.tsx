@@ -9,7 +9,7 @@ import { loadAiSettings } from "../features/english/aiSettings";
 import { evaluateTranslation } from "../features/english/deepseekEvaluator";
 import { recordSentenceAttempt } from "../features/english/learningStats";
 import { AUTO_ADVANCE_MS, shouldAutoAdvance, shouldFocusAnswerInput } from "../features/english/practiceFlow";
-import { createPracticeSet, type PracticeDirectionMode } from "../features/english/practiceScheduler";
+import { createPracticeSet, createWrongBookSet, type PracticeDirectionMode } from "../features/english/practiceScheduler";
 import { loadSentenceLibrary } from "../features/english/sentenceLibrary";
 import {
   clearTranslationPracticeSession,
@@ -26,7 +26,7 @@ import {
 import type { Evaluation, PracticeQuestion } from "../features/english/types";
 import type { ThemeColors } from "../types";
 
-export type PracticeSourceFilter = "smart" | "chunks" | "builtin";
+type PracticeSourceFilter = "smart" | "chunks" | "builtin";
 
 function createGroup(directionMode: PracticeDirectionMode = "zh2en", sourceFilter: PracticeSourceFilter = "smart") {
   const history = loadSchedulerHistory();
@@ -59,6 +59,10 @@ function createGroup(directionMode: PracticeDirectionMode = "zh2en", sourceFilte
   return questions;
 }
 
+function confirmRestart(hasProgress: boolean) {
+  return !hasProgress || window.confirm("切换会重新开始本组，当前作答不会保留。继续吗？");
+}
+
 function createSession(directionMode: PracticeDirectionMode = "zh2en", sourceFilter: PracticeSourceFilter = "smart"): TranslationPracticeSession {
   return { questions: createGroup(directionMode, sourceFilter), index: 0, answer: "", attempts: [], evaluation: null };
 }
@@ -74,10 +78,12 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
   const wrongIdParam = searchParams.get("wrongId");
+  const sourceParam = searchParams.get("source");
   const [practice, setPractice] = useState<TranslationPracticeSession>(loadOrCreateSession);
   const { questions, index, answer, evaluation, attempts } = practice;
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
+  const [holdAdvance, setHoldAdvance] = useState(false);
   const [finished, setFinished] = useState(false);
   const [directionMode, setDirectionMode] = useState<PracticeDirectionMode>("zh2en");
   const [sourceFilter, setSourceFilter] = useState<PracticeSourceFilter>("smart");
@@ -108,7 +114,13 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         direction: "zh2en",
         previousIssues: wrongItem.latestAttempt?.evaluation.issues ?? [],
       };
-      const base = createGroup("zh2en", "smart").filter((q) => q.sentence.id !== wrongIdParam);
+      const history = loadSchedulerHistory();
+      const base = createPracticeSet({
+        library: loadSentenceLibrary(),
+        wrongBook: loadWrongBook(),
+        ...history,
+        directionMode: "zh2en",
+      }).filter((q) => q.sentence.id !== wrongIdParam);
       replacePractice({
         questions: [targetQuestion, ...base],
         index: 0,
@@ -121,6 +133,17 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     }
     setSearchParams({}, { replace: true });
   }, [wrongIdParam]);
+
+  useEffect(() => {
+    if (sourceParam !== "wrongbook") return;
+    const questions = createWrongBookSet(loadWrongBook(), "zh2en");
+    if (questions.length > 0) {
+      replacePractice({ questions, index: 0, answer: "", attempts: [], evaluation: null });
+      setFinished(false);
+      setMessage(`本组 ${questions.length} 题全部来自错题本。`);
+    }
+    setSearchParams({}, { replace: true });
+  }, [sourceParam]);
 
   const hasSpeech =
     typeof window !== "undefined" &&
@@ -186,10 +209,14 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   }
 
   useEffect(() => {
-    if (!evaluation || !shouldAutoAdvance(evaluation.verdict)) return;
+    setHoldAdvance(false);
+  }, [index]);
+
+  useEffect(() => {
+    if (!evaluation || holdAdvance || !shouldAutoAdvance(evaluation.verdict)) return;
     const timer = window.setTimeout(next, AUTO_ADVANCE_MS);
     return () => window.clearTimeout(timer);
-  }, [evaluation, index]);
+  }, [evaluation, index, holdAdvance]);
 
   useEffect(() => {
     if (!shouldFocusAnswerInput({ view: "practice", hasEvaluation: Boolean(evaluation), finished })) return;
@@ -264,7 +291,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         aside={
           <div className="flex items-center gap-3 rounded-xl px-3.5 py-2" style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}>
             <span className="type-title zen-tnum" style={{ color: c.fg }}>{String(index + 1).padStart(2, "0")}</span>
-            <span className="text-xs zen-tnum" style={{ color: c.fgMuted }}>/ {String(questions.length).padStart(2, "0")}</span>
+            <span className="text-xs zen-tnum" style={{ color: c.fgMuted }}>本组 {questions.length} 题</span>
             <div className="h-1.5 w-20 overflow-hidden rounded-full" style={{ background: c.card }}>
               <div className="h-full rounded-full transition-all duration-300" style={{ width: `${((index + 1) / questions.length) * 100}%`, background: c.accent }} />
             </div>
@@ -282,6 +309,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               value={directionMode}
               onChange={(v) => {
                 const m = v as PracticeDirectionMode;
+                if (m === directionMode || !confirmRestart(attempts.length > 0 || answer.trim().length > 0)) return;
                 setDirectionMode(m);
                 restart(m, sourceFilter);
               }}
@@ -293,6 +321,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             value={sourceFilter}
             onChange={(e) => {
               const s = e.target.value as PracticeSourceFilter;
+              if (s === sourceFilter || !confirmRestart(attempts.length > 0 || answer.trim().length > 0)) return;
               setSourceFilter(s);
               restart(directionMode, s);
             }}
@@ -370,8 +399,8 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         ) : (
           <>
             <DiffFeedbackCard c={c} answer={answer} evaluation={evaluation} />
-            {shouldAutoAdvance(evaluation.verdict) ? (
-              <AutoAdvance c={c} />
+            {shouldAutoAdvance(evaluation.verdict) && !holdAdvance ? (
+              <AutoAdvance c={c} onStay={() => setHoldAdvance(true)} />
             ) : (
               <Button type="button" variant="primary" c={c} className="self-center" onClick={next}>
                 {index === questions.length - 1 ? "完成练习" : "下一题"}

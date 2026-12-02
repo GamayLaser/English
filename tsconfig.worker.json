@@ -12,12 +12,12 @@
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "types": ["@cloudflare/workers-types"],
+    "types": ["node"],
     "baseUrl": ".",
     "paths": {
       "@shared/*": ["./shared/*"],
       "@worker/*": ["./worker/*"]
     }
   },
-  "include": ["worker", "shared"]
+  "include": ["worker", "server", "shared"]
 }

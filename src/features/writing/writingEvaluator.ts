@@ -1,8 +1,6 @@
 import type { AiSettings, WritingTopic } from "../english/types";
 import type { WritingEvaluation } from "./writingTypes";
-import { createAiChatRequestBody } from "../ai/chatRequest";
-
-const endpoint = "/api/ai/chat";
+import { createAiChatRequestBody, postAiChat } from "../ai/chatRequest";
 
 function clamp(value: unknown, min: number, max: number) {
   return typeof value === "number" && Number.isFinite(value) ? Math.max(min, Math.min(max, Math.round(value))) : null;
@@ -41,17 +39,11 @@ export function parseWritingEvaluation(content: unknown): WritingEvaluation {
 
 export async function evaluateWriting({ settings, topic, draft }: { settings: AiSettings; topic: WritingTopic; draft: string }, request: typeof fetch = fetch): Promise<WritingEvaluation> {
   if (!draft.trim()) throw new Error("请先完成作文后再提交评分。");
-  const response = await request(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: createAiChatRequestBody({
-      maxTokens: 900,
-      responseFormat: "json_object",
-      messages: [{ role: "system", content: "只输出符合要求的 JSON。" }, { role: "user", content: prompt(topic, draft.trim()) }],
-    }),
-  });
-  if (!response.ok) throw new Error("模型请求失败，请检查服务器 AI 配置与网络连接后重试");
-  const payload = await response.json() as { choices?: Array<{ message?: { content?: string } }> };
-  return parseWritingEvaluation(payload.choices?.[0]?.message?.content);
+  const content = await postAiChat(createAiChatRequestBody({
+    maxTokens: 900,
+    responseFormat: "json_object",
+    messages: [{ role: "system", content: "只输出符合要求的 JSON。" }, { role: "user", content: prompt(topic, draft.trim()) }],
+  }), request);
+  return parseWritingEvaluation(content);
 }
 

@@ -1,4 +1,5 @@
 import type { UserProfile } from "@shared/schemas";
+import { postAiChat } from "../features/ai/chatRequest";
 
 async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
   const res = await fetch(url, {
@@ -31,5 +32,8 @@ export const api = {
     logout: () => requestJson<{ ok: boolean }>("/api/auth/logout", { method: "POST" }),
   },
   health: () =>
-    requestJson<{ status: string; runtime: string; cardsCdnUrl: string }>("/api/health"),
+    requestJson<{ status: string; runtime: string; cardsCdnUrl: string; mediaCdnUrl?: string }>("/api/health"),
+  ai: {
+    chat: (body: string) => postAiChat(body),
+  },
 };

@@ -1,5 +1,5 @@
 import type { AiSettings, ErrorTag, Evaluation, EvaluationIssue, PracticeQuestion } from "./types";
-import { createAiChatRequestBody } from "../ai/chatRequest";
+import { createAiChatRequestBody, postAiChat } from "../ai/chatRequest";
 
 export interface EvaluationInput {
   settings: AiSettings;
@@ -7,7 +7,6 @@ export interface EvaluationInput {
   answer: string;
 }
 
-const endpoint = "/api/ai/chat";
 const allowedTags: ErrorTag[] = ["meaning", "grammar", "word_order", "collocation", "naturalness"];
 
 function prompt(question: PracticeQuestion, answer: string) {
@@ -50,17 +49,11 @@ export function parseEvaluation(content: unknown): Evaluation {
 }
 
 export async function evaluateTranslation({ settings, question, answer }: EvaluationInput, request = fetch): Promise<Evaluation> {
-  const response = await request(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: createAiChatRequestBody({
-      maxTokens: 900,
-      responseFormat: "json_object",
-      messages: [{ role: "system", content: "只输出符合要求的 JSON。" }, { role: "user", content: prompt(question, answer) }],
-    }),
-  });
-  if (!response.ok) throw new Error("模型请求失败，请检查服务器 AI 配置与网络连接后重试");
-  const payload = await response.json() as { choices?: Array<{ message?: { content?: string } }> };
-  return parseEvaluation(payload.choices?.[0]?.message?.content);
+  const content = await postAiChat(createAiChatRequestBody({
+    maxTokens: 900,
+    responseFormat: "json_object",
+    messages: [{ role: "system", content: "只输出符合要求的 JSON。" }, { role: "user", content: prompt(question, answer) }],
+  }), request);
+  return parseEvaluation(content);
 }
 

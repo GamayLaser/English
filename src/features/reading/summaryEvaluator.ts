@@ -1,7 +1,5 @@
 import type { AiSettings, ReadingArticle } from "../english/types";
-import { createAiChatRequestBody } from "../ai/chatRequest";
-
-const endpoint = "/api/ai/chat";
+import { createAiChatRequestBody, postAiChat } from "../ai/chatRequest";
 
 export interface ReadingSummaryEvaluation {
   score: number;
@@ -41,17 +39,11 @@ export function parseReadingSummaryEvaluation(content: unknown): ReadingSummaryE
 
 export async function evaluateReadingSummary({ settings, article, summary }: ReadingSummaryEvaluationInput, request = fetch): Promise<ReadingSummaryEvaluation> {
   if (!summary.trim()) throw new Error("请先填写文章大意后再提交评分。");
-  const response = await request(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: createAiChatRequestBody({
-      maxTokens: 700,
-      responseFormat: "json_object",
-      messages: [{ role: "system", content: "只输出符合要求的 JSON。" }, { role: "user", content: prompt(article, summary) }],
-    }),
-  });
-  if (!response.ok) throw new Error("模型请求失败，请检查服务器 AI 配置与网络连接后重试");
-  const payload = await response.json() as { choices?: Array<{ message?: { content?: string } }> };
-  return parseReadingSummaryEvaluation(payload.choices?.[0]?.message?.content);
+  const content = await postAiChat(createAiChatRequestBody({
+    maxTokens: 700,
+    responseFormat: "json_object",
+    messages: [{ role: "system", content: "只输出符合要求的 JSON。" }, { role: "user", content: prompt(article, summary) }],
+  }), request);
+  return parseReadingSummaryEvaluation(content);
 }
 

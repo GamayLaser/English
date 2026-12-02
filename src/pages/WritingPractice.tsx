@@ -10,13 +10,11 @@ import { completeWritingGroup, loadLastWritingTopic, loadWritingProgress, saveLa
 import { evaluateWriting } from "../features/writing/writingEvaluator";
 import type { ThemeColors } from "../types";
 import Card from "../components/ui/Card";
-import type { WorkspaceUpdate } from "../features/persistence/workspaceUpdateRouting";
-
-export function countEnglishWords(text: string) {
+function countEnglishWords(text: string) {
   return text.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g)?.length ?? 0;
 }
 
-export default function WritingPractice({ c, workspaceUpdate = null }: { c: ThemeColors; workspaceUpdate?: WorkspaceUpdate | null }) {
+export default function WritingPractice({ c }: { c: ThemeColors }) {
   const [topics] = useState(loadWritingTopics);
   const [topicId, setTopicId] = useState(() => {
     const saved = loadLastWritingTopic();
@@ -32,13 +30,6 @@ export default function WritingPractice({ c, workspaceUpdate = null }: { c: Them
   const [topicModalOpen, setTopicModalOpen] = useState(false);
   const [chunkMode, setChunkMode] = useState(false);
   const draftInputRef = useRef<HTMLTextAreaElement>(null);
-  const lastWorkspaceRevision = useRef(0);
-
-  useEffect(() => {
-    if (!workspaceUpdate || lastWorkspaceRevision.current === workspaceUpdate.revision) return;
-    lastWorkspaceRevision.current = workspaceUpdate.revision;
-    if (topic && workspaceUpdate.keys.includes("english:writing-progress-v2")) setProgress(loadWritingProgress(topic.id));
-  }, [workspaceUpdate?.revision, topic?.id]);
 
   useEffect(() => {
     if (!topic) return;
@@ -88,11 +79,19 @@ export default function WritingPractice({ c, workspaceUpdate = null }: { c: Them
   async function evaluateDraft() {
     if (!progress.draft.trim()) { setMessage("请先完成作文后再提交评分。"); return; }
     const settings = loadAiSettings();
-    if (!settings) { setMessage("请先在设置中保存 DeepSeek API Key。"); return; }
     setBusy(true);
     setMessage("");
+    const scoredTopic = chunkMode
+      ? {
+          ...topic,
+          minWords: 60,
+          recommendedWords: 80,
+          prompt: `${topic.prompt}\n必须自然用上这些英文语块：${targetChunks.map((chunk) => chunk.en).join("；")}。全文控制在 60 到 80 词。`,
+          requiredPoints: [...topic.requiredPoints, ...targetChunks.map((chunk) => `使用语块：${chunk.en}`)],
+        }
+      : topic;
     try {
-      setProgress(saveWritingEvaluation(topic.id, await evaluateWriting({ settings, topic, draft: progress.draft })));
+      setProgress(saveWritingEvaluation(topic.id, await evaluateWriting({ settings, topic: scoredTopic, draft: progress.draft })));
     } catch (error) {
       setMessage(error instanceof Error ? error.message : "评分失败，请重试。");
     } finally {
@@ -219,18 +218,10 @@ export default function WritingPractice({ c, workspaceUpdate = null }: { c: Them
         </div>
         <div className="max-h-[55vh] overflow-y-auto space-y-2 pr-1">
           {topics
-            .map((item, idx) => ({ item, idx }))
-            .filter(({ idx }) =>
-              levelFilter === "all"
-                ? true
-                : levelFilter === "basic"
-                  ? idx < 10
-                  : levelFilter === "intermediate"
-                    ? idx >= 10 && idx < 20
-                    : idx >= 20,
-            )
-            .map(({ item, idx }) => {
+            .filter((item) => levelFilter === "all" || item.level === levelFilter)
+            .map((item) => {
             const isCurrent = item.id === topic.id;
+            const courseNumber = topics.findIndex((entry) => entry.id === item.id) + 1;
             return (
               <button
                 key={item.id}
@@ -246,7 +237,7 @@ export default function WritingPractice({ c, workspaceUpdate = null }: { c: Them
                 }}
               >
                 <p className="text-xs font-semibold" style={{ color: isCurrent ? c.accent : c.fgMuted }}>
-                  题目 {idx + 1} · 建议 {item.minWords}–{item.recommendedWords} 词
+                  题目 {courseNumber} · {item.level === "basic" ? "基础" : item.level === "intermediate" ? "进阶" : "真实场景"} · 建议 {item.minWords}–{item.recommendedWords} 词
                 </p>
                 <p className="mt-1 text-sm font-medium leading-snug" style={{ color: c.fg }}>
                   {item.prompt}

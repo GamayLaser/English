@@ -53,7 +53,7 @@ function registerInflections(base: string, entry: VocabEntry, lookup: Map<string
 export function loadVocabMatcher(): Promise<VocabMatcher> {
   if (cachedMatcherPromise) return cachedMatcherPromise;
   cachedMatcherPromise = (async () => {
-    const categories = await loadVocabIndex();
+    const categories = (await loadVocabIndex()).filter((category) => category.group !== "sentence");
     const entries = await loadAllVocabEntries(categories);
     const lookup = new Map<string, VocabEntry>();
 
@@ -96,7 +96,8 @@ export function tokenizeVocabMatches(
   if (!text || !matcher?.regex) return [{ text }];
 
   const tokens: VocabToken[] = [];
-  const regex = new RegExp(matcher.regex.source, matcher.regex.flags);
+  const regex = matcher.regex;
+  regex.lastIndex = 0;
   let lastIndex = 0;
   let match: RegExpExecArray | null;
 

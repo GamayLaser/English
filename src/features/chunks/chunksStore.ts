@@ -116,6 +116,13 @@ export function toggleUserChunkMastered(id: string): UserChunk[] {
   return updated;
 }
 
+export function restoreUserChunk(chunk: UserChunk): UserChunk[] {
+  const existing = loadUserChunks().filter((item) => item.id !== chunk.id && item.en.toLowerCase() !== chunk.en.toLowerCase());
+  const updated = [chunk, ...existing].slice(0, MAX_USER_CHUNKS);
+  saveUserChunks(updated);
+  return updated;
+}
+
 export function removeUserChunk(id: string): UserChunk[] {
   const updated = loadUserChunks().filter((c) => c.id !== id);
   saveUserChunks(updated);

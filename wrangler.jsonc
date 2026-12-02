@@ -25,6 +25,7 @@
   ],
   "vars": {
     "DEEPSEEK_MODEL": "deepseek-chat",
-    "PUBLIC_CARDS_CDN_URL": ""
+    "PUBLIC_CARDS_CDN_URL": "",
+    "PUBLIC_MEDIA_CDN_URL": ""
   }
 }

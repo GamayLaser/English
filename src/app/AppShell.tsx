@@ -1,10 +1,11 @@
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { NavLink, Outlet, useLocation } from "react-router";
 import type { UserProfile } from "@shared/schemas";
 import BrandLogo from "../components/ui/BrandLogo";
 import { loadWrongBook } from "../features/english/storage";
 import { installGlobalSpacebarPlayback } from "../features/media/spacebarPlayback";
+import { replaceFailedPrivateWorkspaceWithCloud, retryFailedPrivateWorkspaceSaves, subscribePrivateWorkspaceSyncErrors, type WorkspaceStorageMode } from "../features/persistence/privateWorkspaceStore";
 import { loadVocabProgress } from "../features/vocab/vocabStore";
 import type { Theme, ThemeColors } from "../types";
 
@@ -84,6 +85,25 @@ const ICONS = {
       <path d="M18 20V10M12 20V4M6 20v-6" />
     </svg>
   ),
+  listenRead: (
+    <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
+      <path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z" />
+      <path d="M16.5 8.5a3.5 3.5 0 0 1 0 5" />
+      <path d="M19 6a7 7 0 0 1 0 10" />
+    </svg>
+  ),
+  train: (
+    <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
+      <path d="M9 11l3 3L22 4" />
+      <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+    </svg>
+  ),
+  mine: (
+    <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="4" />
+      <path d="M4 21a8 8 0 0 1 16 0" />
+    </svg>
+  ),
   library: (
     <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
       <path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" />
@@ -102,48 +122,139 @@ const ICONS = {
   ),
 };
 
-const NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
+const LIBRARY_ITEM: NavItem = { to: "/library", label: "题库", icon: ICONS.library };
+
+const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = [
   {
-    title: "沉浸输入",
+    title: "今日",
+    icon: ICONS.today,
+    items: [{ to: "/today", label: "今日", icon: ICONS.today }],
+  },
+  {
+    title: "听读",
+    icon: ICONS.listenRead,
     items: [
-      { to: "/today", label: "今日", icon: ICONS.today },
       { to: "/reading", label: "小说", icon: ICONS.reading },
       { to: "/shows", label: "美剧", icon: ICONS.shows },
       { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
     ],
   },
   {
-    title: "词卡积累",
-    items: [
-      { to: "/words", label: "单词", icon: ICONS.word },
-      { to: "/phrases", label: "词组", icon: ICONS.phrase },
-      { to: "/sentences", label: "句子", icon: ICONS.sentence },
-    ],
+    title: "词汇",
+    icon: ICONS.word,
+    items: [{ to: "/words", label: "词汇", icon: ICONS.word }],
   },
   {
-    title: "输出训练",
+    title: "训练",
+    icon: ICONS.train,
     items: [
       { to: "/practice", label: "口译", icon: ICONS.practice },
-      { to: "/listening", label: "听力", icon: ICONS.listening },
+      { to: "/listening", label: "听写", icon: ICONS.listening },
       { to: "/writing", label: "写作", icon: ICONS.writing },
     ],
   },
   {
-    title: "复盘管理",
+    title: "我的",
+    icon: ICONS.mine,
     items: [
       { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
       { to: "/reports", label: "报告", icon: ICONS.reports },
-      { to: "/library", label: "题库", icon: ICONS.library },
     ],
   },
 ];
 
 const NAV_ITEMS: NavItem[] = NAV_GROUPS.flatMap((g) => g.items);
 
+function DesktopNavMenu({
+  title,
+  icon,
+  items,
+  active,
+  open,
+  badge,
+  onToggle,
+  onClose,
+}: {
+  title: string;
+  icon: ReactNode;
+  items: NavItem[];
+  active: boolean;
+  open: boolean;
+  badge?: number;
+  onToggle: () => void;
+  onClose: () => void;
+}) {
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const [box, setBox] = useState<{ top: number; left: number } | null>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const place = () => {
+      const rect = buttonRef.current?.getBoundingClientRect();
+      if (!rect) return;
+      const headerBottom = buttonRef.current?.closest("header")?.getBoundingClientRect().bottom ?? rect.bottom;
+      setBox({ top: Math.max(rect.bottom, headerBottom) + 6, left: rect.left });
+    };
+    place();
+    window.addEventListener("resize", place);
+    window.addEventListener("scroll", place, true);
+    return () => {
+      window.removeEventListener("resize", place);
+      window.removeEventListener("scroll", place, true);
+    };
+  }, [open]);
+
+  return (
+    <div className="relative" data-nav-menu>
+      <button
+        ref={buttonRef}
+        type="button"
+        aria-haspopup="menu"
+        aria-expanded={open}
+        onClick={onToggle}
+        className={`inline-flex items-center gap-1.5 px-2 xl:px-2.5 py-1.5 rounded-lg text-[13px] font-medium whitespace-nowrap cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${active ? "zen-nav-active" : ""}`}
+        style={active ? undefined : { color: "var(--text-secondary)" }}
+      >
+        <span className="shrink-0 opacity-85">{icon}</span>
+        <span>{title}</span>
+        {badge ? (
+          <span className="rounded-full px-1.5 py-0.5 text-[10px] font-semibold zen-tnum leading-none" style={{ background: "var(--accent-secondary-soft)", color: "var(--accent-secondary)" }}>
+            {badge}
+          </span>
+        ) : null}
+      </button>
+      {open && box && createPortal(
+        <div
+          role="menu"
+          data-nav-menu
+          className="fixed z-[80] min-w-36 rounded-xl p-1.5 shadow-lg"
+          style={{ top: box.top, left: box.left, background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}
+        >
+          {items.map((item) => (
+            <NavLink
+              key={item.to}
+              to={item.to}
+              role="menuitem"
+              className={({ isActive }) => `flex items-center gap-2 rounded-lg px-3 py-2 text-sm ${isActive ? "zen-nav-active" : ""}`}
+              style={({ isActive }) => (isActive ? undefined : { color: "var(--text-secondary)" })}
+              onClick={onClose}
+            >
+              <span className="shrink-0 opacity-85">{item.icon}</span>
+              <span>{item.label}</span>
+            </NavLink>
+          ))}
+        </div>,
+        document.body,
+      )}
+    </div>
+  );
+}
+
 type AppShellProps = {
   theme: Theme;
   colors: ThemeColors;
   user?: UserProfile | null;
+  storageMode?: WorkspaceStorageMode | "loading";
   onLogout?: () => void;
   onToggleTheme: () => void;
 };
@@ -157,15 +268,50 @@ function readLearningStats() {
   };
 }
 
-export default function AppShell({ theme, colors: _colors, user, onLogout, onToggleTheme }: AppShellProps) {
+export default function AppShell({ theme, colors: _colors, user, storageMode = "loading", onLogout, onToggleTheme }: AppShellProps) {
   const [stats, setStats] = useState(readLearningStats);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [openGroup, setOpenGroup] = useState<string | null>(null);
+  const [syncNotice, setSyncNotice] = useState("");
   const location = useLocation();
-  const activeNav = NAV_ITEMS.find((item) => location.pathname.startsWith(item.to)) ?? NAV_ITEMS[0];
+  const vocabRoute = location.pathname.startsWith("/words") || location.pathname.startsWith("/phrases") || location.pathname.startsWith("/sentences");
+  const activeNav = location.pathname.startsWith("/library")
+    ? LIBRARY_ITEM
+    : vocabRoute
+      ? NAV_GROUPS[2].items[0]
+      : NAV_ITEMS.find((item) => location.pathname.startsWith(item.to)) ?? NAV_ITEMS[0];
 
   useEffect(() => {
     setMobileMenuOpen(false);
+    setOpenGroup(null);
   }, [location.pathname]);
+
+  useEffect(() => {
+    if (!openGroup) return;
+    const onPointerDown = (event: PointerEvent) => {
+      const target = event.target as HTMLElement | null;
+      if (target?.closest("[data-nav-menu]")) return;
+      setOpenGroup(null);
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpenGroup(null);
+    };
+    window.addEventListener("pointerdown", onPointerDown);
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      window.removeEventListener("pointerdown", onPointerDown);
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [openGroup]);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setMobileMenuOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [mobileMenuOpen]);
 
   useEffect(() => {
     const refresh = () => setStats(readLearningStats());
@@ -175,6 +321,8 @@ export default function AppShell({ theme, colors: _colors, user, onLogout, onTog
   }, [user?.id]);
 
   useEffect(() => installGlobalSpacebarPlayback(), []);
+
+  useEffect(() => subscribePrivateWorkspaceSyncErrors((message) => setSyncNotice(message)), []);
 
   return (
     <div
@@ -202,30 +350,39 @@ export default function AppShell({ theme, colors: _colors, user, onLogout, onTog
           </NavLink>
 
           {/* Desktop Horizontal Nav Links */}
-          <nav className="hidden lg:flex items-center gap-0.5 overflow-x-auto zen-no-scrollbar py-1">
-            {NAV_ITEMS.map((item) => (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                className={({ isActive }) =>
-                  `relative inline-flex items-center gap-1.5 px-2 xl:px-2.5 py-1.5 rounded-lg text-[13px] font-medium whitespace-nowrap transition-colors ${
-                    isActive ? "zen-nav-active" : "hover:opacity-85"
-                  }`
-                }
-                style={({ isActive }) => (isActive ? undefined : { color: "var(--text-secondary)" })}
-              >
-                <span className="shrink-0 opacity-85">{item.icon}</span>
-                <span>{item.label}</span>
-                {item.to === "/wrongbook" && stats.wrongPending > 0 && (
-                  <span
-                    className="rounded-full px-1.5 py-0.5 text-[10px] font-semibold zen-tnum leading-none"
-                    style={{ background: "var(--accent-secondary-soft)", color: "var(--accent-secondary)" }}
+          <nav className="hidden lg:flex items-center gap-0.5 overflow-visible py-1">
+            {NAV_GROUPS.map((group) => {
+              const groupActive = group.title === "词汇"
+                ? vocabRoute
+                : group.items.some((item) => location.pathname.startsWith(item.to));
+              if (group.items.length === 1) {
+                const item = group.items[0];
+                return (
+                  <NavLink
+                    key={item.to}
+                    to={item.to}
+                    className={`relative inline-flex items-center gap-1.5 px-2 xl:px-2.5 py-1.5 rounded-lg text-[13px] font-medium whitespace-nowrap transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${groupActive ? "zen-nav-active" : "hover:opacity-85"}`}
+                    style={groupActive ? undefined : { color: "var(--text-secondary)" }}
                   >
-                    {stats.wrongPending}
-                  </span>
-                )}
-              </NavLink>
-            ))}
+                    <span className="shrink-0 opacity-85">{item.icon}</span>
+                    <span>{item.label}</span>
+                  </NavLink>
+                );
+              }
+              return (
+                <DesktopNavMenu
+                  key={group.title}
+                  title={group.title}
+                  icon={group.icon}
+                  items={group.items}
+                  active={groupActive}
+                  open={openGroup === group.title}
+                  badge={group.title === "我的" ? stats.wrongPending : 0}
+                  onToggle={() => setOpenGroup((current) => (current === group.title ? null : group.title))}
+                  onClose={() => setOpenGroup(null)}
+                />
+              );
+            })}
           </nav>
 
           {/* Right Controls: Mobile Menu Switcher + Stats Pill + Theme Toggle + Auth */}
@@ -234,7 +391,7 @@ export default function AppShell({ theme, colors: _colors, user, onLogout, onTog
               type="button"
               onClick={() => setMobileMenuOpen((v) => !v)}
               aria-expanded={mobileMenuOpen}
-              aria-label="打开导航菜单"
+              aria-label={mobileMenuOpen ? "关闭导航菜单" : "打开导航菜单"}
               className="lg:hidden inline-flex items-center gap-1.5 rounded-xl px-2.5 py-1.5 text-xs font-semibold cursor-pointer transition-colors"
               style={{
                 background: mobileMenuOpen ? "var(--accent-soft)" : "var(--bg-subtle)",
@@ -269,6 +426,14 @@ export default function AppShell({ theme, colors: _colors, user, onLogout, onTog
             >
               已掌握 {stats.mastered}
             </span>
+
+            <NavLink
+              to="/library"
+              className="hidden sm:inline-flex rounded-xl px-2.5 py-1.5 text-xs font-medium"
+              style={{ color: "var(--text-secondary)" }}
+            >
+              题库
+            </NavLink>
 
             <button
               type="button"
@@ -336,7 +501,7 @@ export default function AppShell({ theme, colors: _colors, user, onLogout, onTog
                 )}
               </div>
 
-              {NAV_GROUPS.map((group) => (
+              {[...NAV_GROUPS, { title: "管理", items: [LIBRARY_ITEM] }].map((group) => (
                 <div key={group.title} className="space-y-2">
                   <p
                     className="px-1 text-[11px] font-semibold tracking-[0.14em] uppercase"
@@ -380,6 +545,29 @@ export default function AppShell({ theme, colors: _colors, user, onLogout, onTog
           </div>,
           document.body,
         )}
+
+      {storageMode === "local" && (
+        <div
+          className="no-print shrink-0 px-4 py-1.5 text-center text-xs"
+          style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
+        >
+          学习记录保存在这台电脑上。创建 Cloudflare 账号后可以同步到云端，现在刷新也不会丢失。
+        </div>
+      )}
+      {syncNotice && storageMode === "remote" && (
+        <div
+          className="no-print shrink-0 px-4 py-1.5 text-center text-xs"
+          style={{ background: "var(--accent-secondary-soft)", color: "var(--accent-secondary)" }}
+        >
+          {syncNotice}
+          {syncNotice.includes("另一台设备") && (
+            <span className="ml-3 inline-flex gap-2">
+              <button type="button" className="underline" onClick={() => retryFailedPrivateWorkspaceSaves()}>继续用本机</button>
+              <button type="button" className="underline" onClick={() => void replaceFailedPrivateWorkspaceWithCloud()}>改用云端</button>
+            </span>
+          )}
+        </div>
+      )}
 
       {/* Main Content */}
       <main className="flex-1 overflow-y-auto min-w-0">

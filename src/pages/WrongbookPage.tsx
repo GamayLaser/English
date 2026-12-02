@@ -3,7 +3,7 @@ import { useNavigate } from "react-router";
 import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { ERROR_LABELS } from "../components/english/RadarScoreCard";
 import { Button, Card } from "../components/ui";
-import { loadWrongBook, removeWrongBookItem } from "../features/english/storage";
+import { loadWrongBook, removeWrongBookItem, saveWrongBook } from "../features/english/storage";
 import type { WrongBookItem } from "../features/english/types";
 import { speakVocabText } from "../features/vocab/vocabStore";
 import type { ThemeColors } from "../types";
@@ -21,10 +21,23 @@ export default function WrongbookPage({
     (a, b) => b.wrongCount - a.wrongCount || (a.lastReviewedAt || 0) - (b.lastReviewedAt || 0),
   );
   const [expandedId, setExpandedId] = useState<string | null>(null);
-  const goPractice = onStartPractice ?? (() => navigate("/practice"));
+  const [showPassed, setShowPassed] = useState(false);
+  const [removedItem, setRemovedItem] = useState<WrongBookItem | null>(null);
+  const pending = items.filter((item) => item.lastVerdict !== "acceptable");
+  const visible = showPassed ? items : pending;
+  const goPractice = onStartPractice ?? (() => navigate("/practice?source=wrongbook"));
 
-  function handleRemove(sentenceId: string) {
-    setRawItems(removeWrongBookItem(sentenceId));
+  function handleRemove(item: WrongBookItem) {
+    setRawItems(removeWrongBookItem(item.sentence.id));
+    setRemovedItem(item);
+  }
+
+  function undoRemove() {
+    if (!removedItem) return;
+    const next = [removedItem, ...loadWrongBook().filter((item) => item.sentence.id !== removedItem.sentence.id)];
+    saveWrongBook(next);
+    setRawItems(next);
+    setRemovedItem(null);
   }
 
   return (
@@ -33,15 +46,20 @@ export default function WrongbookPage({
         c={c}
         eyebrow="REVIEW QUEUE"
         title="错题本"
-        description="下一组练习按 30% 比例自动抽取这些题目；错得更多、越久未复习的优先。"
+        description="默认只显示还没通过的题。开始强化后，这一组全部来自错题本。"
         aside={
           <div className="flex items-center gap-2">
             <span
               className="rounded-xl px-3 py-2 text-xs font-semibold zen-tnum"
               style={{ background: c.inputBg, color: c.fgMuted }}
             >
-              共 {items.length} 题
+              待复习 {pending.length} 题
             </span>
+            {items.length > pending.length && (
+              <Button type="button" variant="secondary" c={c} onClick={() => setShowPassed((v) => !v)}>
+                {showPassed ? "隐藏已通过" : `已通过 ${items.length - pending.length}`}
+              </Button>
+            )}
             <Button type="button" variant="primary" c={c} onClick={goPractice}>
               开始错题强化
             </Button>
@@ -49,7 +67,14 @@ export default function WrongbookPage({
         }
       />
 
-      {items.length === 0 ? (
+      {removedItem && (
+        <div className="flex items-center justify-between gap-3 rounded-xl px-4 py-3 text-sm" style={{ background: c.inputBg, color: c.fg }}>
+          <span>已移出「{removedItem.sentence.en.slice(0, 42)}」</span>
+          <Button type="button" variant="secondary" c={c} onClick={undoRemove}>撤销</Button>
+        </div>
+      )}
+
+      {visible.length === 0 ? (
         <Card c={c}>
           <p className="py-14 text-center text-sm" style={{ color: c.fgMuted }}>
             还没有需要复习的题目。
@@ -57,7 +82,7 @@ export default function WrongbookPage({
         </Card>
       ) : (
         <div className="space-y-3">
-          {items.map((item) => {
+          {visible.map((item) => {
             const isOpen = expandedId === item.sentence.id;
             return (
               <Card key={item.sentence.id} c={c} className="p-5 space-y-3">
@@ -107,7 +132,7 @@ export default function WrongbookPage({
                       type="button"
                       variant="ghost"
                       c={c}
-                      onClick={() => handleRemove(item.sentence.id)}
+                      onClick={() => handleRemove(item)}
                     >
                       移出
                     </Button>

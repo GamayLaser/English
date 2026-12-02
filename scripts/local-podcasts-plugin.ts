@@ -19,7 +19,7 @@ export function localPodcastsPlugin(projectRoot: string): Plugin {
   return {
     name: "local-podcasts",
     configureServer(server) {
-      server.middlewares.use("/podcasts", (req, res, next) => {
+      const handler = (req: import("node:http").IncomingMessage, res: import("node:http").ServerResponse, next: () => void) => {
         if (req.method !== "GET" && req.method !== "HEAD") return next();
         const raw = (req.url || "").split("?")[0].replace(/^\/+/, "");
         let filename: string;
@@ -77,7 +77,9 @@ export function localPodcastsPlugin(projectRoot: string): Plugin {
         const stream = fs.createReadStream(filePath);
         res.on("close", () => stream.destroy());
         stream.pipe(res);
-      });
+      };
+      server.middlewares.use("/podcasts", handler);
+      server.middlewares.use("/api/media/podcasts", handler);
     },
   };
 }

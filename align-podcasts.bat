@@ -4,7 +4,7 @@ cd /d "%~dp0"
 echo Aligning remaining podcast episodes with faster-whisper...
 echo (Already aligned episodes will be skipped automatically.)
 echo.
-python -u "scripts\align-podcasts.py" --all --workers 2 --threads 6
+python -u "scripts\pipeline\align-podcasts.py" --all --workers 2 --threads 6
 echo.
 if %errorlevel% equ 0 (
   echo All podcast episodes aligned successfully!

@@ -343,7 +343,7 @@ export default function ReportsPage({ c }: { c: ThemeColors }) {
           <p className="type-title zen-tnum mt-0.5" style={{ color: "var(--text-primary)" }}>{totalGroups} 组</p>
         </Card>
         <Card c={c} className="px-4 py-3">
-          <p className="text-xs" style={{ color: "var(--text-muted)" }}>近 7 天正确率</p>
+          <p className="text-xs" style={{ color: "var(--text-muted)" }}>近 7 天口译正确率</p>
           <p className="type-title zen-tnum mt-0.5" style={{ color: "var(--accent-primary)" }}>{avgRate}%</p>
         </Card>
         <Card c={c} className="px-4 py-3">

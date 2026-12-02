@@ -1,5 +1,6 @@
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 import { GREETINGS_LISTENING } from "../english/greetingsCourseContent";
+import { levelFromCourseIndex, levelFromWordCount } from "../english/practiceLevel";
 
 import type { ImportListeningResult, ListeningArticle } from "../english/types";
 
@@ -10,6 +11,7 @@ export const DEFAULT_LISTENING_ARTICLES: ListeningArticle[] = GREETINGS_LISTENIN
   title,
   content,
   source: "built-in",
+  level: levelFromCourseIndex(index),
 }));
 
 const norm = (value: string) => value.trim().replace(/\s+/g, " ").toLocaleLowerCase();
@@ -17,7 +19,12 @@ const norm = (value: string) => value.trim().replace(/\s+/g, " ").toLocaleLowerC
 export function loadListeningLibrary() {
   try {
     const saved = JSON.parse(workspaceStorage.getItem(key) ?? "") as unknown;
-    if (Array.isArray(saved)) return [...DEFAULT_LISTENING_ARTICLES, ...saved.filter((item): item is ListeningArticle => Boolean(item && typeof item === "object" && (item as ListeningArticle).source === "imported"))];
+    if (Array.isArray(saved)) {
+      const imported = saved
+        .filter((item): item is ListeningArticle => Boolean(item && typeof item === "object" && (item as ListeningArticle).source === "imported"))
+        .map((item) => ({ ...item, level: item.level ?? levelFromWordCount(item.content) }));
+      return [...DEFAULT_LISTENING_ARTICLES, ...imported];
+    }
   } catch { /* defaults below */ }
   return DEFAULT_LISTENING_ARTICLES;
 }
@@ -43,7 +50,7 @@ export async function importListeningWorkbook(buffer: ArrayBuffer, existing: Lis
     else if (known.has(rowKey)) result.duplicates += 1;
     else {
       known.add(rowKey);
-      result.added.push({ id: `listening-import-${Date.now()}-${index}`, title, content, source: "imported" });
+      result.added.push({ id: `listening-import-${Date.now()}-${index}`, title, content, source: "imported", level: levelFromWordCount(content) });
     }
   });
   if (!result.added.length) throw new Error("没有可导入的有效听力原文，请检查 Excel 内容。");

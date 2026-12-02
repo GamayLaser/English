@@ -1,8 +1,10 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 import type { ThemeColors } from "../../types";
 import { englishSegmentClassName, englishSegmentedTabListProps, type EnglishButtonVariant } from "./englishUiStyles";
-import { uiButtonClassName, uiButtonStyle, filterChipClassName, filterChipStyle, uiFocusRingClassName } from "../ui/styles";
+import { filterChipClassName, filterChipStyle } from "../ui/styles";
+import Button from "../ui/Button";
 import Card from "../ui/Card";
+import EmptyState from "../ui/EmptyState";
 
 export interface EnglishSegment {
   id: string;
@@ -34,18 +36,6 @@ export function EnglishSegmentedTabs({ tabs, value, onChange, ariaLabel, c }: { 
   </div>;
 }
 
-export function EnglishUnderlineTabs({ tabs, value, onChange, ariaLabel, c }: { tabs: readonly EnglishSegment[]; value: string; onChange: (value: string) => void; ariaLabel: string; c: ThemeColors }) {
-  return <div role="tablist" aria-label={ariaLabel} className="zen-fade-mask zen-no-scrollbar flex items-end overflow-x-auto border-b" style={{ borderColor: c.border }}>
-    {tabs.map((tab) => {
-      const active = tab.id === value;
-      return <button key={tab.id} type="button" role="tab" aria-selected={active} onClick={() => onChange(tab.id)} className={`relative shrink-0 px-4 pb-3 pt-1 text-sm font-semibold transition-colors ${uiFocusRingClassName}`} style={{ color: active ? c.fg : c.fgDim }}>
-        {tab.label}
-        {active && <span className="absolute bottom-0 left-2 right-2 h-0.5 rounded-full" style={{ background: c.accent }} />}
-      </button>;
-    })}
-  </div>;
-}
-
 export function EnglishFilterTabs({ tabs, value, onChange, ariaLabel, c }: { tabs: readonly EnglishSegment[]; value: string; onChange: (value: string) => void; ariaLabel: string; c: ThemeColors }) {
   return <div role="tablist" aria-label={ariaLabel} className="flex flex-wrap gap-2">
     {tabs.map((tab) => {
@@ -58,19 +48,9 @@ export function EnglishFilterTabs({ tabs, value, onChange, ariaLabel, c }: { tab
 }
 
 export function EnglishButton({ variant, c, className = "", style, ...props }: ButtonHTMLAttributes<HTMLButtonElement> & { variant: EnglishButtonVariant; c: ThemeColors }) {
-  return <button {...props} className={`${uiButtonClassName(variant, props.disabled)} ${className}`} style={{ ...uiButtonStyle(variant, c), ...style }} />;
+  return <Button variant={variant} c={c} className={className} style={style} {...props} />;
 }
 
 export function EnglishEmptyState({ title, description, action, c }: { title: string; description: string; action?: ReactNode; c: ThemeColors }) {
-  return <div className="rounded-2xl border border-dashed px-5 py-12 text-center" style={{ borderColor: c.border, background: c.inputBg }}><h3 className="text-base font-semibold" style={{ color: c.fg }}>{title}</h3><p className="mx-auto mt-2 max-w-md text-sm leading-relaxed" style={{ color: c.fgMuted }}>{description}</p>{action && <div className="mt-5">{action}</div>}</div>;
-}
-
-export function EnglishRecordCard({ title, subtitle, aside, open, onToggle, children, c }: { title: ReactNode; subtitle?: ReactNode; aside?: ReactNode; open: boolean; onToggle: () => void; children?: ReactNode; c: ThemeColors }) {
-  return <article className="overflow-hidden rounded-xl" style={{ background: c.inputBg, border: `1px solid ${open ? `${c.accent}66` : c.borderSub}` }}>
-    <button type="button" onClick={onToggle} className={`flex w-full items-center justify-between gap-4 px-5 py-4 text-left transition-colors ${uiFocusRingClassName}`}>
-      <div className="min-w-0"><p className="text-sm font-semibold" style={{ color: c.fg }}>{title}</p>{subtitle && <p className="mt-1 text-xs leading-relaxed" style={{ color: c.fgMuted }}>{subtitle}</p>}</div>
-      <div className="flex shrink-0 items-center gap-3">{aside}<span className="text-sm" style={{ color: c.accent }}>{open ? "收起" : "查看详情"}</span></div>
-    </button>
-    {open && children && <div className="border-t px-5 py-5" style={{ borderColor: c.border }}>{children}</div>}
-  </article>;
+  return <EmptyState c={c} title={title} description={description} action={action} />;
 }

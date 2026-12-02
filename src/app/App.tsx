@@ -1,7 +1,8 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from "react";
-import { BrowserRouter, Navigate, Route, Routes, useNavigate } from "react-router";
+import { BrowserRouter, Link, Navigate, Outlet, Route, Routes, useNavigate } from "react-router";
 import type { UserProfile } from "@shared/schemas";
-import { activatePrivateWorkspaceStorage } from "../features/persistence/privateWorkspaceStore";
+import { setMediaBaseUrl } from "../features/media/mediaUrl";
+import { activatePrivateWorkspaceStorage, type WorkspaceStorageMode } from "../features/persistence/privateWorkspaceStore";
 import { api } from "../lib/api";
 import { buildTheme } from "../theme/palette";
 import type { Theme } from "../types";
@@ -24,8 +25,25 @@ function PageLoader() {
   return <div className="py-16 text-center text-sm opacity-60">正在加载页面…</div>;
 }
 
+function NotFoundPage() {
+  return (
+    <div className="py-20 text-center">
+      <h1 className="text-lg font-semibold">没有这个页面</h1>
+      <p className="mt-2 text-sm opacity-70">地址可能写错了。</p>
+      <Link to="/today" className="mt-4 inline-block text-sm font-medium underline">回到今日</Link>
+    </div>
+  );
+}
+
+function StorageGate({ ready }: { ready: boolean }) {
+  if (!ready) {
+    return <div className="py-16 text-center text-sm opacity-60">正在打开学习记录…</div>;
+  }
+  return <Outlet />;
+}
+
 export default function App() {
-  const [ready, setReady] = useState(false);
+  const [storageMode, setStorageMode] = useState<WorkspaceStorageMode | "loading">("loading");
   const [user, setUser] = useState<UserProfile | null>(null);
   const [theme, setTheme] = useState<Theme>(() => {
     try {
@@ -52,20 +70,30 @@ export default function App() {
     (async () => {
       let namespace = "dev-user";
       try {
-        const res = await api.auth.me();
+        const res = await Promise.race([
+          api.auth.me(),
+          new Promise<never>((_, reject) => setTimeout(() => reject(new Error("timeout")), 4000)),
+        ]);
         if (active && res.user) {
           setUser(res.user);
           namespace = res.user.id;
         }
       } catch {
-        // Fallback to local dev workspace when unauthenticated
+        // No account backend yet. Learning data stays on this device.
       }
-      await activatePrivateWorkspaceStorage(namespace).catch((err) =>
-        console.warn("Cloudflare D1 workspace init warning:", err),
-      );
-    })().finally(() => {
-      if (active) setReady(true);
-    });
+      try {
+        const health = await Promise.race([
+          api.health(),
+          new Promise<never>((_, reject) => setTimeout(() => reject(new Error("timeout")), 3000)),
+        ]);
+        setMediaBaseUrl(health.mediaCdnUrl || "");
+      } catch {
+        setMediaBaseUrl("");
+      }
+      if (!active) return;
+      const mode = await activatePrivateWorkspaceStorage(namespace);
+      if (active) setStorageMode(mode);
+    })();
     return () => {
       active = false;
     };
@@ -73,9 +101,9 @@ export default function App() {
 
   async function handleAuthenticated(nextUser: UserProfile) {
     setUser(nextUser);
-    await activatePrivateWorkspaceStorage(nextUser.id).catch((err) =>
-      console.warn("Cloudflare D1 workspace switch warning:", err),
-    );
+    setStorageMode("loading");
+    const mode = await activatePrivateWorkspaceStorage(nextUser.id);
+    setStorageMode(mode);
   }
 
   async function handleLogout() {
@@ -83,18 +111,9 @@ export default function App() {
       await api.auth.logout();
     } catch {}
     setUser(null);
-    await activatePrivateWorkspaceStorage("dev-user").catch(() => {});
-  }
-
-  if (!ready) {
-    return (
-      <main
-        className="min-h-screen grid place-items-center text-sm"
-        style={{ background: colors.bg, color: colors.fgDim }}
-      >
-        正在连接 Cloudflare D1 数据库…
-      </main>
-    );
+    setStorageMode("loading");
+    const mode = await activatePrivateWorkspaceStorage("dev-user");
+    setStorageMode(mode);
   }
 
   return (
@@ -103,6 +122,7 @@ export default function App() {
         theme={theme}
         colors={colors}
         user={user}
+        storageMode={storageMode}
         onAuthenticated={handleAuthenticated}
         onLogout={handleLogout}
         onToggleTheme={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
@@ -115,6 +135,7 @@ function AppRouter({
   theme,
   colors,
   user,
+  storageMode,
   onAuthenticated,
   onLogout,
   onToggleTheme,
@@ -122,6 +143,7 @@ function AppRouter({
   theme: Theme;
   colors: ReturnType<typeof buildTheme>;
   user: UserProfile | null;
+  storageMode: WorkspaceStorageMode | "loading";
   onAuthenticated: (u: UserProfile) => Promise<void>;
   onLogout: () => Promise<void>;
   onToggleTheme: () => void;
@@ -146,11 +168,13 @@ function AppRouter({
               theme={theme}
               colors={colors}
               user={user}
+              storageMode={storageMode}
               onLogout={() => void handleLogoutAndRedirect()}
               onToggleTheme={onToggleTheme}
             />
           }
         >
+          <Route element={<StorageGate ready={storageMode !== "loading"} />}>
           <Route index element={<Navigate to="/today" replace />} />
           <Route path="/today" element={<TodayPage c={colors} />} />
           <Route path="/shows" element={<ShowsPage c={colors} />} />
@@ -165,7 +189,8 @@ function AppRouter({
           <Route path="/wrongbook" element={<WrongbookPage c={colors} />} />
           <Route path="/reports" element={<ReportsPage c={colors} />} />
           <Route path="/library" element={<ContentLibrary c={colors} />} />
-          <Route path="*" element={<Navigate to="/today" replace />} />
+          <Route path="*" element={<NotFoundPage />} />
+          </Route>
         </Route>
       </Routes>
     </Suspense>

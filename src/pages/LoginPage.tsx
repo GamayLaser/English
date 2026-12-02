@@ -31,7 +31,7 @@ export default function LoginPage({
           ? await api.auth.login(username, password)
           : await api.auth.register(username, password);
       onAuthenticated(res.user);
-      navigate("/words", { replace: true });
+      navigate("/today", { replace: true });
     } catch (err) {
       setError(err instanceof Error ? err.message : "操作失败");
     } finally {
@@ -125,7 +125,7 @@ export default function LoginPage({
               type="button"
               variant="secondary"
               c={c}
-              onClick={() => navigate("/words")}
+              onClick={() => navigate("/today")}
               className="w-full"
             >
               返回学习工作台

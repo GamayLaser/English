@@ -5,10 +5,13 @@ import type { ThemeColors } from "../../types";
 import { Button, Card } from "../ui";
 import { computeAggregateDimensions, computeDimensionScores, ERROR_LABELS, RadarChart5D, ScoreGauge } from "./RadarScoreCard";
 
-export function AutoAdvance({ c }: { c: ThemeColors }) {
+export function AutoAdvance({ c, onStay }: { c: ThemeColors; onStay: () => void }) {
   return (
     <div className="self-center rounded-xl px-5 py-3 text-center" style={{ background: c.successDim, color: c.success }}>
       <p className="text-sm font-semibold">回答正确，即将自动进入下一题</p>
+      <button type="button" onClick={onStay} className="mt-2 text-xs font-semibold underline cursor-pointer" style={{ color: c.success }}>
+        留在这题
+      </button>
       <div className="mt-2 h-1.5 w-52 overflow-hidden rounded-full" style={{ background: c.inputBg }}>
         <div
           data-testid="auto-advance-progress"

@@ -1,43 +1,19 @@
-import fs from "node:fs";
 import path from "node:path";
-import { defineConfig, type Plugin } from "vite";
+import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
-import { cloudflare } from "@cloudflare/vite-plugin";
-import { localPodcastsPlugin } from "./scripts/local-podcasts-plugin";
-import { localShowsPlugin } from "./scripts/local-shows-plugin";
-import { localNovelAudioPlugin } from "./scripts/local-novel-audio-plugin";
 
-function localCardMediaPlugin(): Plugin {
-  const webpDir = path.resolve(import.meta.dirname, "./local-media/cards-webp");
-  return {
-    name: "local-card-media",
-    configureServer(server) {
-      server.middlewares.use("/api/media/cards", (req, res, next) => {
-        const raw = (req.url || "").split("?")[0].replace(/^\/+/, "");
-        const filename = decodeURIComponent(raw);
-        if (!/^[a-zA-Z0-9._-]+\.webp$/.test(filename)) return next();
-        const filePath = path.join(webpDir, filename);
-        if (!fs.existsSync(filePath)) return next();
-        res.setHeader("Content-Type", "image/webp");
-        res.setHeader("Cache-Control", "public, max-age=3600");
-        fs.createReadStream(filePath).pipe(res);
-      });
-    },
-  };
-}
+const apiPort = process.env.API_PORT || "8787";
 
 export default defineConfig({
   plugins: [
-    localCardMediaPlugin(),
-    localShowsPlugin(import.meta.dirname),
-    localPodcastsPlugin(import.meta.dirname),
-    localNovelAudioPlugin(import.meta.dirname),
     react(),
     tailwindcss(),
-    cloudflare(),
   ],
   server: {
+    proxy: {
+      "/api": `http://127.0.0.1:${apiPort}`,
+    },
     watch: {
       ignored: ["**/local-media/**", "**/novel-data/**", "**/podcast-data/**"],
     },

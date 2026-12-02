@@ -25,7 +25,7 @@ export function localShowsPlugin(projectRoot: string): Plugin {
     name: "local-shows",
     configureServer(server) {
       // Serve video files from local-media/shows with Range support
-      server.middlewares.use("/shows", (req, res, next) => {
+      const handler = (req: import("node:http").IncomingMessage, res: import("node:http").ServerResponse, next: () => void) => {
         if (req.method !== "GET" && req.method !== "HEAD") return next();
         const raw = (req.url || "").split("?")[0].replace(/^\/+/, "");
         let filename: string;
@@ -83,7 +83,9 @@ export function localShowsPlugin(projectRoot: string): Plugin {
         const stream = fs.createReadStream(filePath);
         res.on("close", () => stream.destroy());
         stream.pipe(res);
-      });
+      };
+      server.middlewares.use("/shows", handler);
+      server.middlewares.use("/api/media/shows", handler);
 
       server.middlewares.use("/api/shows", (req, res, next) => {
         const pathname = (req.url || "").split("?")[0];

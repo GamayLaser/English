@@ -4,6 +4,7 @@ import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { Button, Card, Modal } from "../components/ui";
 import { loadReports, loadWrongBook } from "../features/english/storage";
 import {
+  restoreUserChunk,
   getDueUserChunks,
   loadUserChunks,
   recordUserChunkReview,
@@ -11,6 +12,8 @@ import {
   toggleUserChunkMastered,
   type UserChunk,
 } from "../features/chunks/chunksStore";
+import { hasPlaybackUpdatedSince } from "../features/media/playbackProgress";
+import { loadTodayModules } from "../features/persistence/todayActivity";
 import { loadListeningReports } from "../features/listening/listeningProgress";
 import { loadReadingReports } from "../features/reading/readingProgress";
 import { loadVocabProgress, speakVocabText } from "../features/vocab/vocabStore";
@@ -68,6 +71,7 @@ export default function TodayPage({ c }: { c: ThemeColors }) {
   const [reviewIdx, setReviewIdx] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [showAllChunks, setShowAllChunks] = useState(false);
+  const [removedChunk, setRemovedChunk] = useState<UserChunk | null>(null);
 
   useEffect(() => {
     const refresh = () => setTick((t) => t + 1);
@@ -91,6 +95,20 @@ export default function TodayPage({ c }: { c: ThemeColors }) {
   }
 
   const activeReviewChunk = reviewQueue[reviewIdx] ?? null;
+  const startOfToday = new Date();
+  startOfToday.setHours(0, 0, 0, 0);
+  const todayStart = startOfToday.getTime();
+  const todayModules = loadTodayModules();
+  const stepDone = {
+    vocab: todayModules.has("vocab"),
+    listen: hasPlaybackUpdatedSince(todayStart),
+    output: todayModules.has("output") || [
+      ...loadReports().map((item) => item.createdAt),
+      ...loadReadingReports().map((item) => item.completedAt),
+      ...loadListeningReports().map((item) => item.completedAt),
+      ...loadWritingReports().map((item) => item.completedAt),
+    ].some((time) => time >= todayStart),
+  };
   const totalSessions =
     loadReports().length +
     loadReadingReports().length +
@@ -127,8 +145,8 @@ export default function TodayPage({ c }: { c: ThemeColors }) {
               >
                 STEP 1 · 词汇反应
               </span>
-              <span className="text-xs font-medium zen-tnum" style={{ color: c.fgMuted }}>
-                已掌握 {vocab.mastered.size}
+              <span className="text-xs font-medium zen-tnum" style={{ color: stepDone.vocab ? c.success : c.fgMuted }}>
+                {stepDone.vocab ? "今日已完成" : `已掌握 ${vocab.mastered.size}`}
               </span>
             </div>
             <h3 className="type-title mt-3" style={{ color: c.fg }}>
@@ -157,20 +175,23 @@ export default function TodayPage({ c }: { c: ThemeColors }) {
               >
                 STEP 2 · 美剧语流
               </span>
-              <span className="text-xs font-medium zen-tnum" style={{ color: c.fgMuted }}>
-                已收藏 {vocab.bookmarked.size}
+              <span className="text-xs font-medium zen-tnum" style={{ color: stepDone.listen ? c.success : c.fgMuted }}>
+                {stepDone.listen ? "今日已完成" : `已收藏 ${vocab.bookmarked.size}`}
               </span>
             </div>
             <h3 className="type-title mt-3" style={{ color: c.fg }}>
-              情景对话 & 听力磨耳朵
+              美剧、播客和情景句子
             </h3>
             <p className="type-secondary mt-1.5 min-h-[40px]" style={{ color: c.fgMuted }}>
-              从情景短对话过渡到美剧原声精听与跟读对比。
+              看美剧、听播客，再用情景句子把说法记下来。
             </p>
           </div>
           <div className="flex flex-wrap gap-2 pt-1">
             <Button c={c} variant="primary" onClick={() => navigate("/shows")}>
               美剧精听
+            </Button>
+            <Button c={c} variant="secondary" onClick={() => navigate("/podcasts")}>
+              播客
             </Button>
             <Button c={c} variant="secondary" onClick={() => navigate("/sentences")}>
               情景句子
@@ -187,8 +208,8 @@ export default function TodayPage({ c }: { c: ThemeColors }) {
               >
                 STEP 3 · 输出巩固
               </span>
-              <span className="text-xs font-medium zen-tnum" style={{ color: c.fgMuted }}>
-                已完成 {totalSessions} 组
+              <span className="text-xs font-medium zen-tnum" style={{ color: stepDone.output ? c.success : c.fgMuted }}>
+                {stepDone.output ? "今日已完成" : `已完成 ${totalSessions} 组`}
               </span>
             </div>
             <h3 className="type-title mt-3" style={{ color: c.fg }}>
@@ -284,6 +305,24 @@ export default function TodayPage({ c }: { c: ThemeColors }) {
             </div>
           </div>
 
+          {removedChunk && (
+            <div className="mt-4 flex items-center justify-between gap-3 rounded-xl px-3 py-2 text-sm" style={{ background: c.inputBg, color: c.fg }}>
+              <span>已移除「{removedChunk.en.slice(0, 42)}」</span>
+              <button
+                type="button"
+                className="font-semibold cursor-pointer"
+                style={{ color: c.accent }}
+                onClick={() => {
+                  restoreUserChunk(removedChunk);
+                  setRemovedChunk(null);
+                  setTick((value) => value + 1);
+                }}
+              >
+                撤销
+              </button>
+            </div>
+          )}
+
           {chunks.length === 0 ? (
             <p className="mt-4 text-sm" style={{ color: c.fgMuted }}>
               还没有收藏语块。去「阅读训练（连载小说）」划词、或在「美剧精听」点台词旁的「收藏」，就会统一汇总到这里复习。
@@ -337,7 +376,11 @@ export default function TodayPage({ c }: { c: ThemeColors }) {
                     </button>
                     <button
                       type="button"
-                      onClick={() => removeUserChunk(chunk.id)}
+                      onClick={() => {
+                        removeUserChunk(chunk.id);
+                        setRemovedChunk(chunk);
+                        setTick((value) => value + 1);
+                      }}
                       className="text-[11px] cursor-pointer"
                       style={{ color: c.fgMuted }}
                     >
@@ -378,10 +421,22 @@ export default function TodayPage({ c }: { c: ThemeColors }) {
             </div>
 
             <div className="rounded-2xl p-6 text-center space-y-3" style={{ background: "var(--bg-subtle)", border: "1px solid var(--border-subtle)" }}>
-              <p className="text-xs font-semibold" style={{ color: c.accent }}>看中文，试着开口说出英文</p>
+              <p className="text-xs font-semibold" style={{ color: c.accent }}>
+                {activeReviewChunk.zh ? "看中文，试着开口说出英文" : "听音写英文：先听一遍，再把这句写出来"}
+              </p>
               <h3 className="text-xl font-bold" style={{ color: "var(--text-primary)" }}>
-                {activeReviewChunk.zh || "（无中文释义，点击下方查看原文）"}
+                {activeReviewChunk.zh || "这一句没有中文。先听，再自己写英文。"}
               </h3>
+              {!activeReviewChunk.zh && !revealed && (
+                <button
+                  type="button"
+                  onClick={() => speakVocabText(activeReviewChunk.en, 0.9)}
+                  className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium cursor-pointer"
+                  style={{ background: c.accentDim, color: c.accent }}
+                >
+                  听这一句
+                </button>
+              )}
               {activeReviewChunk.context && (
                 <p className="text-xs" style={{ color: "var(--text-muted)" }}>
                   出处：{activeReviewChunk.context}

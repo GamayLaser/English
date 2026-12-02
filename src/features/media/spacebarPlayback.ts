@@ -61,6 +61,7 @@ export function installGlobalSpacebarPlayback(): () => void {
     if (e.defaultPrevented || e.isComposing || e.repeat) return;
     if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
     if (isEditableOrInteractiveInput(e.target)) return;
+    if (e.target instanceof Element && e.target.closest('[role="button"], button, a')) return;
     if (document.querySelector('[aria-modal="true"], [role="dialog"]')) return;
 
     for (let i = handlers.length - 1; i >= 0; i--) {

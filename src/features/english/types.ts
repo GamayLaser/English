@@ -31,9 +31,10 @@ export interface WritingTopic {
   recommendedWords: number;
   requiredPoints: string[];
   vocabularyHints: string[];
+  level: "basic" | "intermediate" | "real";
 }
 export type ListeningArticleSource = "built-in" | "imported";
-export interface ListeningArticle { id: string; title: string; content: string; source: ListeningArticleSource; }
+export interface ListeningArticle { id: string; title: string; content: string; source: ListeningArticleSource; level: "basic" | "intermediate" | "real"; }
 export interface ImportListeningResult { added: ListeningArticle[]; duplicates: number; invalid: number; }
 
 export interface ImportReadingResult {

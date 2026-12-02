@@ -121,8 +121,7 @@ export default function ContentLibrary({
 
   const tabs = [
     { id: "sentences", label: "句子" },
-    { id: "articles", label: "阅读文章" },
-    { id: "listening", label: "听力原文" },
+    { id: "listening", label: "听写原文" },
   ]
 
   const selectTab = (value: string) => {
@@ -148,7 +147,7 @@ export default function ContentLibrary({
               内容库
             </h2>
             <p className="type-secondary mt-1" style={{ color: c.fgMuted }}>
-              管理翻译、阅读和听力练习内容。
+              管理口译句子和听写原文。阅读短文还没有练习页，先不放在题库里。
             </p>
           </div>
           {showTabs && (
@@ -210,7 +209,7 @@ function ListeningContent({ c }: { c: ThemeColors }) {
       <ContentHeader
         c={c}
         title="听力原文"
-        description="点击卡片可在右侧查看完整原文；听力练习会用它生成音频。"
+        description="点击卡片可在右侧查看完整原文。听写练习会用浏览器朗读这段文字。"
         format="标题、英文听力原文"
         inputRef={inputRef}
         onUpload={upload}

@@ -3,8 +3,12 @@ import type { VocabEntry } from "@shared/schemas";
 import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import { Button, Card } from "../components/ui";
-import { addUserChunk } from "../features/chunks/chunksStore";
+import { addUserChunk, loadUserChunks } from "../features/chunks/chunksStore";
+import { resolveMediaUrl } from "../features/media/mediaUrl";
+import { flushPlaybackPosition, formatPlaybackClock, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
+import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features/media/mediaKeys";
+import { nextPlaybackRate, PLAYBACK_RATES } from "../features/media/playbackRates";
 import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import { formatTime, parseSubtitles, type SubtitleCue } from "../features/video/srtParser";
 import { loadVocabMatcher, type VocabMatcher } from "../features/vocab/vocabMatcher";
@@ -24,7 +28,7 @@ type ShowItem = {
 
 type SubtitleMode = "bilingual" | "en" | "hidden";
 
-const SPEEDS = [0.75, 0.85, 1.0, 1.15];
+const SPEEDS = PLAYBACK_RATES;
 
 function formatBytes(bytes: number): string {
   if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(0)} KB`;
@@ -144,10 +148,13 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [showsLoading, setShowsLoading] = useState(true);
 
   const [activeTitle, setActiveTitle] = useState("未选择视频");
+  const [resumeNote, setResumeNote] = useState("");
+  const activeShowIdRef = useRef("");
   const [videoSrc, setVideoSrc] = useState("");
   const [cropBottom, setCropBottom] = useState(0);
   const [videoAspect, setVideoAspect] = useState("16 / 9");
   const [cues, setCues] = useState<SubtitleCue[]>([]);
+  const [cueShown, setCueShown] = useState(90);
   const [activeCueIndex, setActiveCueIndex] = useState(-1);
   const activeCueIndexRef = useRef(-1);
   const [subMode, setSubMode] = useState<SubtitleMode>("bilingual");
@@ -172,6 +179,43 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const activeLineRef = useRef<HTMLButtonElement | null>(null);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const recordAudioRef = useRef<HTMLAudioElement | null>(null);
+  const compareTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (compareTimerRef.current !== null) window.clearTimeout(compareTimerRef.current);
+    };
+  }, []);
+
+  useEffect(() => {
+    const saved = loadUserChunks().filter((chunk) => chunk.source === "shows");
+    const ids = new Set<string>();
+    for (const cue of cues) {
+      const en = cue.en.trim().toLowerCase();
+      if (saved.some((chunk) => chunk.sourceRef === cue.id || chunk.en.trim().toLowerCase() === en)) ids.add(cue.id);
+    }
+    setSavedCueIds(ids);
+  }, [cues]);
+
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (activeVocabCard || isTypingTarget(event.target) || event.metaKey || event.ctrlKey || event.altKey) return;
+      if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+        if (nudgeMediaTime(videoRef.current, event.key === "ArrowRight" ? 5 : -5)) event.preventDefault();
+      } else if (event.key === "[") {
+        event.preventDefault();
+        stepCue(-1);
+      } else if (event.key === "]") {
+        event.preventDefault();
+        stepCue(1);
+      } else if (event.key === "s" || event.key === "S") {
+        event.preventDefault();
+        setSpeed((current) => nextPlaybackRate(current));
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [activeVocabCard, cues]);
 
   useEffect(() => {
     return registerSpacebarMedia(() => {
@@ -191,10 +235,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     let active = true;
-    fetch("/api/shows")
-      .then((res) => (res.ok ? res.json() : Promise.reject(new Error("无法读取片库"))))
+    fetch("/shows/index.json")
+      .then((res) => (res.ok ? res.json() : fetch("/api/shows").then((live) => (live.ok ? live.json() : Promise.reject(new Error("无法读取片库"))))))
       .then((data: { videos?: ShowItem[] }) => {
-        if (active) setShows(data.videos ?? []);
+        if (!active) return;
+        setShows((data.videos ?? []).map((item) => ({ ...item, videoUrl: resolveMediaUrl(item.videoUrl) })));
       })
       .catch(() => {
         if (active) setStatusMessage("无法读取 public/shows 片库。");
@@ -208,6 +253,14 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }, []);
 
   const activeCue = activeCueIndex >= 0 ? cues[activeCueIndex] : null;
+
+  useEffect(() => {
+    setCueShown(90);
+  }, [videoSrc]);
+
+  useEffect(() => {
+    if (activeCueIndex + 12 > cueShown) setCueShown(activeCueIndex + 36);
+  }, [activeCueIndex, cueShown]);
 
   useEffect(() => {
     if (videoRef.current) {
@@ -225,6 +278,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     const el = videoRef.current;
     if (!el) return;
     const t = el.currentTime;
+    if (activeShowIdRef.current) rememberPlaybackPosition(`show:${activeShowIdRef.current}`, t);
     const idx = cues.findIndex((cue) => t >= cue.startSec && t <= cue.endSec);
     if (idx !== activeCueIndexRef.current) {
       activeCueIndexRef.current = idx;
@@ -254,7 +308,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   const saveCue = useCallback(
     (cue: SubtitleCue) => {
-      addUserChunk({ en: cue.en, zh: cue.zh, context: activeTitle, source: "shows" });
+      addUserChunk({ en: cue.en, zh: cue.zh, context: activeTitle, source: "shows", sourceRef: cue.id });
       setSavedCueIds((prev) => {
         if (prev.has(cue.id)) return prev;
         const next = new Set(prev);
@@ -273,14 +327,15 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     }
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const rec = new MediaRecorder(stream);
+      const mimeType = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4"].find((type) => MediaRecorder.isTypeSupported(type)) ?? "";
+      const rec = mimeType ? new MediaRecorder(stream, { mimeType }) : new MediaRecorder(stream);
       const chunks: BlobPart[] = [];
       rec.ondataavailable = (e) => {
         if (e.data.size > 0) chunks.push(e.data);
       };
       rec.onstop = () => {
         stream.getTracks().forEach((t) => t.stop());
-        const blob = new Blob(chunks, { type: "audio/webm" });
+        const blob = new Blob(chunks, { type: rec.mimeType || "audio/webm" });
         if (myRecordingUrl) URL.revokeObjectURL(myRecordingUrl);
         const url = URL.createObjectURL(blob);
         setMyRecordingUrl(url);
@@ -301,7 +356,9 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       vid.currentTime = targetCue.startSec;
       void vid.play().catch(() => {});
       const ms = Math.max(800, (targetCue.endSec - targetCue.startSec) * 1000 / speed);
-      window.setTimeout(() => {
+      if (compareTimerRef.current !== null) window.clearTimeout(compareTimerRef.current);
+      compareTimerRef.current = window.setTimeout(() => {
+        compareTimerRef.current = null;
         vid.pause();
         const audio = new Audio(myRecordingUrl);
         recordAudioRef.current?.pause();
@@ -357,7 +414,12 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }
 
   async function selectShow(item: ShowItem) {
-    setVideoSrc(item.videoUrl);
+    flushPlaybackPosition();
+    activeShowIdRef.current = item.id;
+    const saved = loadPlaybackPosition(`show:${item.id}`);
+    setResumeNote(saved > 1 ? `从 ${formatPlaybackClock(saved)} 继续` : "");
+    setStatusMessage("");
+    setVideoSrc(resolveMediaUrl(item.videoUrl));
     setCropBottom(item.cropBottom || 0);
     setVideoAspect("16 / 9");
     setActiveTitle(item.title);
@@ -421,6 +483,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             </Button>
             <h1 className="type-title truncate max-w-[240px] sm:max-w-md" style={{ color: c.fg }}>
               {activeTitle}
+              {resumeNote ? <span className="ml-2 text-xs font-normal" style={{ color: c.fgMuted }}>{resumeNote}</span> : null}
             </h1>
             {cues.length > 0 && (
               <span
@@ -506,13 +569,18 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 src={videoSrc}
                 controls
                 onLoadedMetadata={(e) => {
-                  const { videoWidth, videoHeight } = e.currentTarget;
+                  const { videoWidth, videoHeight, duration } = e.currentTarget;
                   if (videoWidth > 0 && videoHeight > 0) {
                     const h = cropBottom > 0 ? videoHeight * (1 - cropBottom) : videoHeight;
                     setVideoAspect(`${videoWidth} / ${h}`);
                   }
+                  const saved = loadPlaybackPosition(`show:${activeShowIdRef.current}`);
+                  if (saved > 1 && (!Number.isFinite(duration) || saved < duration - 1)) {
+                    e.currentTarget.currentTime = saved;
+                  }
                 }}
                 onTimeUpdate={handleTimeUpdate}
+                onError={() => setStatusMessage("视频加载失败，请确认本地视频文件还在。")}
                 className="h-full w-full bg-black"
                 style={{ objectFit: cropBottom > 0 ? "cover" : "contain", objectPosition: "center top" }}
               />
@@ -608,6 +676,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 >
                   {speed}x
                 </Button>
+                <span className="hidden xl:inline text-[11px]" style={{ color: c.fgDim }}>{MEDIA_SHORTCUT_HINT}</span>
               </div>
 
               {/* Shadowing Group */}
@@ -776,7 +845,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 </p>
               </div>
             ) : (
-              cues.map((cue, idx) => (
+              cues.slice(0, cueShown).map((cue, idx) => (
                 <TranscriptRow
                   key={cue.id}
                   cue={cue}
@@ -793,6 +862,16 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   onOpenVocab={openVocabCard}
                 />
               ))
+            )}
+            {cueShown < cues.length && (
+              <button
+                type="button"
+                className="w-full rounded-xl py-2 text-xs font-semibold cursor-pointer"
+                style={{ background: c.inputBg, color: c.accent }}
+                onClick={() => setCueShown((count) => count + 80)}
+              >
+                继续显示后面 {cues.length - cueShown} 句
+              </button>
             )}
           </div>
           )}
@@ -849,7 +928,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                         <div
                           className="h-full w-full flex items-center justify-center"
                           style={{
-                            background: "linear-gradient(135deg, rgba(28,69,50,0.85), rgba(15,23,42,0.95))",
+                            background: "linear-gradient(135deg, rgba(29,35,31,0.82), rgba(15,18,16,0.94))",
                           }}
                         >
                           <span className="font-mono text-lg font-bold tracking-wider text-white/75">
@@ -875,7 +954,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                         <span
                           className="rounded-md px-2 py-0.5 text-[10.5px] font-medium backdrop-blur-sm"
                           style={{
-                            background: item.subtitleUrl ? "rgba(28, 69, 50, 0.82)" : "rgba(0, 0, 0, 0.55)",
+                            background: item.subtitleUrl ? "rgba(29, 35, 31, 0.78)" : "rgba(0, 0, 0, 0.55)",
                             color: "#fff",
                           }}
                         >

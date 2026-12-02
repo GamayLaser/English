@@ -2,7 +2,7 @@ import { and, eq, gt } from "drizzle-orm";
 import { getCookie } from "hono/cookie";
 import type { Context, MiddlewareHandler } from "hono";
 import type { UserProfile } from "@shared/schemas";
-import { createDb } from "../db";
+import { getDb } from "../db";
 import { sessions, users } from "../db/schema";
 import type { Env } from "../env";
 import { sha256Hex } from "../services/crypto";
@@ -20,7 +20,8 @@ export async function resolveSessionUser<T extends { Bindings: Env }>(
   const token = getCookie(c, SESSION_COOKIE_NAME);
   if (!token) return null;
 
-  const db = createDb(c.env.DB);
+  const db = getDb();
+  if (!db) return null;
   const tokenHash = await sha256Hex(token);
   const now = new Date();
 

@@ -1,0 +1,11 @@
+/novel-data/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/podcast-data/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/vocab-data/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/shows/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800

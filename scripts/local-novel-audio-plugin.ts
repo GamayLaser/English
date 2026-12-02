@@ -15,7 +15,7 @@ export function localNovelAudioPlugin(projectRoot: string): Plugin {
   return {
     name: "local-novel-audio",
     configureServer(server) {
-      server.middlewares.use("/novels", (req, res, next) => {
+      const handler = (req: import("node:http").IncomingMessage, res: import("node:http").ServerResponse, next: () => void) => {
         if (req.method !== "GET" && req.method !== "HEAD") return next();
 
         const raw = (req.url || "").split("?")[0].replace(/^\/+/, "");
@@ -78,7 +78,9 @@ export function localNovelAudioPlugin(projectRoot: string): Plugin {
         const stream = fs.createReadStream(resolved);
         res.on("close", () => stream.destroy());
         stream.pipe(res);
-      });
+      };
+      server.middlewares.use("/novels", handler);
+      server.middlewares.use("/api/media/novels", handler);
     },
   };
 }

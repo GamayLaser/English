@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { EnglishButton, EnglishPageHeader } from "../components/english/EnglishUi";
+import { Link } from "react-router";
+import { EnglishButton, EnglishEmptyState, EnglishPageHeader } from "../components/english/EnglishUi";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { playBrowserSpeech, stopBrowserSpeech } from "../features/vocab/vocabStore";
@@ -15,9 +16,8 @@ import {
 } from "../features/listening/listeningProgress";
 import type { ThemeColors } from "../types";
 import Card from "../components/ui/Card";
-import type { WorkspaceUpdate } from "../features/persistence/workspaceUpdateRouting";
 
-export const countDictationWords = (value: string) =>
+const countDictationWords = (value: string) =>
   value.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g)?.length ?? 0;
 
 function AudioVisualizerBars({ active, color }: { active: boolean; color: string }) {
@@ -41,7 +41,7 @@ function AudioVisualizerBars({ active, color }: { active: boolean; color: string
   );
 }
 
-export default function ListeningPractice({ c, workspaceUpdate = null }: { c: ThemeColors; workspaceUpdate?: WorkspaceUpdate | null }) {
+export default function ListeningPractice({ c }: { c: ThemeColors }) {
   const [articles, setArticles] = useState(loadListeningLibrary);
   const [id, setId] = useState(() => {
     const saved = loadLastListeningArticle();
@@ -62,22 +62,11 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
   const [message, setMessage] = useState("");
   const speechPlayingRef = useRef(false);
   const refs = useRef<Array<HTMLInputElement | null>>([]);
-  const lastWorkspaceRevision = useRef(0);
-  const spaceToggleRef = useRef<() => void>(() => {});
+  const spaceToggleRef = useRef<() => boolean>(() => false);
 
   useEffect(() => {
-    return registerSpacebarMedia(() => {
-      spaceToggleRef.current();
-      return true;
-    });
+    return registerSpacebarMedia(() => spaceToggleRef.current());
   }, []);
-
-  useEffect(() => {
-    if (!workspaceUpdate || lastWorkspaceRevision.current === workspaceUpdate.revision) return;
-    lastWorkspaceRevision.current = workspaceUpdate.revision;
-    if (workspaceUpdate.keys.includes("english:listening-library-v2")) setArticles(loadListeningLibrary());
-    if (article && workspaceUpdate.keys.includes("english:listening-progress-v2")) setProgress(loadListeningProgress(article.id));
-  }, [workspaceUpdate?.revision, article?.id]);
 
   useEffect(() => {
     if (!article) return;
@@ -91,7 +80,16 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
     speechPlayingRef.current = false;
   }, [article?.id]);
 
-  if (!article) return null;
+  if (!article) {
+    return (
+      <EnglishEmptyState
+        c={c}
+        title="还没有听写材料"
+        description="题库里的听力原文会显示在这里。"
+        action={<Link to="/library" className="text-sm font-medium underline">去题库添加</Link>}
+      />
+    );
+  }
 
   const referenceWords: string[] =
     article.content.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*[.,!?;:]?/g) ?? [];
@@ -141,9 +139,10 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
   }
 
   spaceToggleRef.current = () => {
-    if (audioBusy) return;
+    if (audioBusy) return false;
     if (playing) stop();
     else void play();
+    return true;
   };
 
   async function score() {
@@ -153,10 +152,6 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
     }
 
     const settings = loadAiSettings();
-    if (!settings) {
-      setMessage("请先在设置中保存 DeepSeek API Key。");
-      return;
-    }
 
     setBusy(true);
     try {
@@ -179,7 +174,7 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
         c={c}
         eyebrow="LISTENING DICTATION"
         title={article.title}
-        description="听原声逐词默写，输入空格自动跳转下一格，提交后由 AI 逐词比对评分。"
+        description="听浏览器朗读后逐词默写。空格播放或暂停，输入空格键以外的字符会跳到下一格。"
         aside={
           <>
             <AudioVisualizerBars active={playing} color={c.accent} />
@@ -205,15 +200,7 @@ export default function ListeningPractice({ c, workspaceUpdate = null }: { c: Th
                   aria-label="选择听力原文"
                 >
                   {articles
-                    .filter((_, idx) =>
-                      levelFilter === "all"
-                        ? true
-                        : levelFilter === "basic"
-                          ? idx < 10
-                          : levelFilter === "intermediate"
-                            ? idx >= 10 && idx < 20
-                            : idx >= 20,
-                    )
+                    .filter((item) => levelFilter === "all" || item.level === levelFilter)
                     .map((item) => (
                       <option key={item.id} value={item.id}>
                         {item.title}

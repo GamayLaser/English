@@ -2,7 +2,11 @@ node_modules
 dist
 .wrangler
 .dev.vars
+.env
+.env.*
+!.env.example
 *.local
+local-media/
 public/shows/*.mp4
 public/shows/*.webm
 public/shows/*.m4v

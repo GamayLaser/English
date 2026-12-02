@@ -50,10 +50,16 @@ export async function loadCategoryEntries(categoryId: string): Promise<VocabEntr
   return list;
 }
 
+let catalogCache: VocabEntry[] | null = null;
+
 export async function loadAllVocabEntries(categories: VocabCategoryMeta[]): Promise<VocabEntry[]> {
-  const lists = await Promise.all(
-    categories.filter((c) => c.count > 0).map((c) => loadCategoryEntries(c.id)),
-  );
+  const wordCategories = categories.filter((category) => category.count > 0 && category.group !== "sentence");
+  if (!catalogCache) {
+    const catalogRes = await fetch("/vocab-data/catalog.json");
+    if (catalogRes.ok) catalogCache = (await catalogRes.json()) as VocabEntry[];
+  }
+  if (catalogCache) return catalogCache;
+  const lists = await Promise.all(wordCategories.map((category) => loadCategoryEntries(category.id)));
   return lists.flat();
 }
 
@@ -120,12 +126,13 @@ function readSet(key: string): Set<string> {
 }
 
 export function loadVocabProgress() {
-  const speedRaw = Number(workspaceStorage.getItem(SPEED_KEY) || "1.0");
+  const speedRaw = Number(workspaceStorage.getItem(SPEED_KEY) || "1");
   const modeRaw = workspaceStorage.getItem(MODE_KEY);
+  const knownSpeeds = [0.75, 0.8, 0.9, 1, 1.2, 1.25, 1.5];
   return {
     bookmarked: readSet(BOOKMARK_KEY),
     mastered: readSet(MASTERED_KEY),
-    speed: [0.8, 1.0, 1.2].includes(speedRaw) ? speedRaw : 1.0,
+    speed: knownSpeeds.some((rate) => Math.abs(rate - speedRaw) < 0.02) ? speedRaw : 1,
     mode: (modeRaw === "word" || modeRaw === "phrase" || modeRaw === "sentence"
       ? modeRaw
       : "word") as VocabMode,
@@ -150,8 +157,4 @@ export function saveVocabMastered(ids: Set<string>): void {
 
 export function saveVocabSpeed(speed: number): void {
   workspaceStorage.setItem(SPEED_KEY, String(speed));
-}
-
-export function saveVocabMode(mode: VocabMode): void {
-  workspaceStorage.setItem(MODE_KEY, mode);
 }

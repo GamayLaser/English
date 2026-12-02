@@ -1,6 +1,6 @@
 import { Hono } from "hono";
 import { aiChatInputSchema } from "@shared/schemas";
-import { createDb } from "../db";
+import { getDb } from "../db";
 import { aiUsageLogs } from "../db/schema";
 import type { Env } from "../env";
 import { requireAuth, type AuthVariables } from "../middleware/auth";
@@ -36,20 +36,20 @@ aiRoutes.post("/ai/chat", requireAuth, async (c) => {
     }),
   });
 
-  const db = createDb(c.env.DB);
+  const db = getDb();
   const user = c.get("user");
 
   if (!upstream.ok) {
-    c.executionCtx.waitUntil(
-      db.insert(aiUsageLogs).values({
+    if (db) {
+      await db.insert(aiUsageLogs).values({
         id: crypto.randomUUID(),
         userId: user.id,
         feature: "chat",
         status: "error",
         durationMs: Date.now() - startedAt,
         createdAt: new Date(),
-      }),
-    );
+      }).catch(() => undefined);
+    }
     return c.json({ error: "模型服务暂时不可用，请稍后重试" }, 502);
   }
 
@@ -57,8 +57,8 @@ aiRoutes.post("/ai/chat", requireAuth, async (c) => {
     usage?: { prompt_tokens?: number; completion_tokens?: number };
   };
 
-  c.executionCtx.waitUntil(
-    db.insert(aiUsageLogs).values({
+  if (db) {
+    await db.insert(aiUsageLogs).values({
       id: crypto.randomUUID(),
       userId: user.id,
       feature: "chat",
@@ -67,8 +67,8 @@ aiRoutes.post("/ai/chat", requireAuth, async (c) => {
       inputTokens: data.usage?.prompt_tokens ?? null,
       outputTokens: data.usage?.completion_tokens ?? null,
       createdAt: new Date(),
-    }),
-  );
+    }).catch(() => undefined);
+  }
 
   return c.json(data);
 });

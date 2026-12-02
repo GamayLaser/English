@@ -2,6 +2,7 @@ const namespace = "workspace";
 const legacySnapshotKey = "state-v1";
 const prefixes = ["workspace:", "todo:", "diary:", "ledger:", "fitness:", "english:", "reading:", "listening:", "writing:", "knowledge:", "expressions:", "dedao:", "intel:", "inspiration:", "mywork:"];
 const recoveryKeyPrefix = "personal-workbench:pending-sync-v1:";
+const localKeyPrefix = "personal-workbench:local-v1:";
 
 type StoredRecord = { key: string; value: unknown; version: number };
 type WorkspaceEntries = { needsMigration: boolean; migrationValues: Record<string, string>; values: Record<string, string>; versions: Record<string, number> };
@@ -10,6 +11,7 @@ type WorkspaceChangeListener = (keys: string[]) => void;
 class SyncConflictError extends Error {}
 
 let active = false;
+let remote = false;
 let values = new Map<string, string>();
 let versions = new Map<string, number>();
 const dirty = new Map<string, string | null>();
@@ -35,7 +37,9 @@ export function privateWorkspaceSaveErrorMessage(status: number): string {
 
 export function subscribePrivateWorkspaceSyncErrors(listener: SyncErrorListener) {
   syncErrorListeners.add(listener);
-  return () => syncErrorListeners.delete(listener);
+  return () => {
+    syncErrorListeners.delete(listener);
+  };
 }
 
 export function subscribePrivateWorkspaceChanges(listener: WorkspaceChangeListener) {
@@ -102,6 +106,45 @@ export function isPrivateWorkspaceKey(key: string) {
   return prefixes.some((prefix) => key.startsWith(prefix));
 }
 
+export type WorkspaceStorageMode = "remote" | "local";
+
+export function getWorkspaceStorageMode(): WorkspaceStorageMode | "off" {
+  if (!active) return "off";
+  return remote ? "remote" : "local";
+}
+
+function readLocalSnapshot(): Record<string, string> {
+  if (!recoveryUserId) return {};
+  try {
+    const raw = localStorage.getItem(`${localKeyPrefix}${recoveryUserId}`);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as unknown;
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
+    return Object.fromEntries(Object.entries(parsed).filter((entry): entry is [string, string] =>
+      isPrivateWorkspaceKey(entry[0]) && typeof entry[1] === "string"));
+  } catch {
+    return {};
+  }
+}
+
+let localSnapshotTimer: number | undefined;
+
+function writeLocalSnapshot(immediate = false) {
+  const userId = recoveryUserId;
+  if (!userId) return;
+  if (localSnapshotTimer !== undefined) window.clearTimeout(localSnapshotTimer);
+  const commit = () => {
+    localSnapshotTimer = undefined;
+    try {
+      localStorage.setItem(`${localKeyPrefix}${userId}`, JSON.stringify(Object.fromEntries(values)));
+    } catch {
+      // Private mode or a full disk: keep the in-memory copy for this page.
+    }
+  };
+  if (immediate) commit();
+  else localSnapshotTimer = window.setTimeout(commit, 200);
+}
+
 function legacyEntries(value: unknown): Record<string, string> {
   if (typeof value === "string") {
     try { value = JSON.parse(value); } catch { return {}; }
@@ -160,9 +203,9 @@ export function workspaceEntriesFromRecords(records: StoredRecord[]): WorkspaceE
   return { needsMigration: Object.keys(migrationValues).length > 0, migrationValues, values, versions };
 }
 
-async function fetchWithTimeout(url: string, request: RequestInit): Promise<Response> {
+async function fetchWithTimeout(url: string, request: RequestInit, timeoutMs = 10_000): Promise<Response> {
   const controller = new AbortController();
-  const timer = window.setTimeout(() => controller.abort(), 10_000);
+  const timer = window.setTimeout(() => controller.abort(), timeoutMs);
   try {
     return await fetch(url, { ...request, signal: controller.signal });
   } catch (error) {
@@ -173,8 +216,8 @@ async function fetchWithTimeout(url: string, request: RequestInit): Promise<Resp
   }
 }
 
-async function listRemoteRecords(): Promise<StoredRecord[]> {
-  const response = await fetchWithTimeout(`/api/private-records/${namespace}`, { credentials: "include" });
+async function listRemoteRecords(timeoutMs = 10_000): Promise<StoredRecord[]> {
+  const response = await fetchWithTimeout(`/api/private-records/${namespace}`, { credentials: "include" }, timeoutMs);
   if (!response.ok) throw new Error("无法读取你的云端工作台数据。");
   const body = await response.json() as { records?: StoredRecord[] };
   return body.records ?? [];
@@ -184,6 +227,20 @@ async function listRemoteVersions(): Promise<Array<{ key: string; version: numbe
   const response = await fetchWithTimeout(`/api/private-records/${namespace}/manifest`, { credentials: "include" });
   if (!response.ok) throw new Error("无法检查云端工作台数据。");
   const body = await response.json() as { records?: Array<{ key: string; version: number }> };
+  return body.records ?? [];
+}
+
+async function getRemoteRecords(keys: string[]): Promise<StoredRecord[] | null> {
+  if (!keys.length) return [];
+  const response = await fetchWithTimeout(`/api/private-records/${namespace}/batch`, {
+    method: "POST",
+    credentials: "include",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ keys }),
+  });
+  if (response.status === 404) return null;
+  if (!response.ok) throw new Error("无法读取更新后的云端数据。");
+  const body = await response.json() as { records?: StoredRecord[] };
   return body.records ?? [];
 }
 
@@ -225,7 +282,7 @@ function schedule(key: string, delay = 250) {
 }
 
 function persistKey(key: string, keepalive = false): Promise<boolean> {
-  if (!active) return Promise.resolve(!dirty.has(key));
+  if (!active || !remote) return Promise.resolve(true);
   const inFlight = saving.get(key);
   if (inFlight) return inFlight;
   if (!dirty.has(key)) return Promise.resolve(true);
@@ -282,6 +339,8 @@ function persistKey(key: string, keepalive = false): Promise<boolean> {
 }
 
 function queue(key: string, value: string | null) {
+  writeLocalSnapshot();
+  if (!remote) return;
   saveFailures.delete(key);
   dirty.set(key, value);
   recovery.set(key, value);
@@ -309,31 +368,53 @@ export const workspaceStorage = {
   },
 };
 
-export async function activatePrivateWorkspaceStorage(userId = "anonymous"): Promise<void> {
+export async function activatePrivateWorkspaceStorage(userId = "anonymous"): Promise<WorkspaceStorageMode> {
   const generation = ++sessionGeneration;
-  const remote = workspaceEntriesFromRecords(await listRemoteRecords());
-  if (generation !== sessionGeneration) return;
-  values = new Map(Object.entries(remote.values));
-  versions = new Map(Object.entries(remote.versions));
-  active = true;
   recoveryUserId = userId;
-  for (const [key, value] of readRecoveryBackup(userId)) {
-    recovery.set(key, value);
-    dirty.set(key, value);
-    if (value === null) values.delete(key);
-    else values.set(key, value);
-    schedule(key, 0);
-  }
-  if (!pagehideListening) { window.addEventListener("pagehide", flushWhenPageHides); pagehideListening = true; }
-  if (remote.needsMigration) {
-    for (const [key, value] of Object.entries(remote.migrationValues)) {
-      // A newer recovered edit must not be replaced by normalization of an
-      // older server record (e.g. ledger arrays written by background sync).
-      if (!dirty.has(key) && !saving.has(key)) queue(key, value);
+  active = false;
+  remote = false;
+  try {
+    const remoteEntries = workspaceEntriesFromRecords(await listRemoteRecords(4_000));
+    if (generation !== sessionGeneration) return "remote";
+    values = new Map(Object.entries(remoteEntries.values));
+    versions = new Map(Object.entries(remoteEntries.versions));
+    remote = true;
+    active = true;
+    if (values.size === 0) {
+      for (const [key, value] of Object.entries(readLocalSnapshot())) {
+        values.set(key, value);
+        queue(key, value);
+      }
     }
-    void flushPrivateWorkspaceStorage().then((saved) => {
-      if (!saved) notifySyncError("旧版数据正在后台修复，暂时未能保存。");
-    });
+    for (const [key, value] of readRecoveryBackup(userId)) {
+      recovery.set(key, value);
+      dirty.set(key, value);
+      if (value === null) values.delete(key);
+      else values.set(key, value);
+      schedule(key, 0);
+    }
+    if (!pagehideListening) { window.addEventListener("pagehide", flushWhenPageHides); pagehideListening = true; }
+    if (remoteEntries.needsMigration) {
+      for (const [key, value] of Object.entries(remoteEntries.migrationValues)) {
+        // A newer recovered edit must not be replaced by normalization of an
+        // older server record (e.g. ledger arrays written by background sync).
+        if (!dirty.has(key) && !saving.has(key)) queue(key, value);
+      }
+      void flushPrivateWorkspaceStorage().then((saved) => {
+        if (!saved) notifySyncError("旧版数据正在后台修复，暂时未能保存。");
+      });
+    }
+    writeLocalSnapshot(true);
+    return "remote";
+  } catch {
+    if (generation !== sessionGeneration) return "local";
+    values = new Map(Object.entries(readLocalSnapshot()));
+    versions = new Map();
+    dirty.clear();
+    remote = false;
+    active = true;
+    if (!pagehideListening) { window.addEventListener("pagehide", flushWhenPageHides); pagehideListening = true; }
+    return "local";
   }
 }
 
@@ -351,11 +432,19 @@ export async function refreshPrivateWorkspaceStorage(): Promise<boolean> {
     const staleKeys = [...manifest].filter(([key, version]) =>
       versions.get(key) !== version && !dirty.has(key) && !saving.has(key));
     const downloaded: Array<{ key: string; record: StoredRecord | null }> = [];
-    for (let offset = 0; offset < staleKeys.length; offset += 6) {
-      const batch = await Promise.all(staleKeys.slice(offset, offset + 6).map(async ([key]) =>
-        ({ key, record: await getRemoteRecord(key) })));
-      if (!active || generation !== sessionGeneration) return false;
-      downloaded.push(...batch);
+    const staleKeyNames = staleKeys.map(([key]) => key);
+    const batched = await getRemoteRecords(staleKeyNames);
+    if (!active || generation !== sessionGeneration) return false;
+    if (batched) {
+      const byKey = new Map(batched.map((record) => [record.key, record]));
+      for (const key of staleKeyNames) downloaded.push({ key, record: byKey.get(key) ?? null });
+    } else {
+      for (let offset = 0; offset < staleKeys.length; offset += 6) {
+        const batch = await Promise.all(staleKeys.slice(offset, offset + 6).map(async ([key]) =>
+          ({ key, record: await getRemoteRecord(key) })));
+        if (!active || generation !== sessionGeneration) return false;
+        downloaded.push(...batch);
+      }
     }
     for (const { key, record } of downloaded) {
       if (dirty.has(key) || saving.has(key) || !record) continue;
@@ -392,6 +481,29 @@ export async function refreshPrivateWorkspaceStorage(): Promise<boolean> {
   finally { if (refreshPromise === pending) refreshPromise = null; }
 }
 
+export function retryFailedPrivateWorkspaceSaves() {
+  for (const key of saveFailures.keys()) schedule(key, 0);
+  notifySyncError("");
+}
+
+export async function replaceFailedPrivateWorkspaceWithCloud() {
+  const keys = [...saveFailures.keys()];
+  for (const key of keys) {
+    dirty.delete(key);
+    const remoteRecord = await getRemoteRecord(key);
+    if (remoteRecord) {
+      const value = normalizeDirectValue(key, remoteRecord.value);
+      if (value !== null) values.set(key, value);
+      versions.set(key, remoteRecord.version);
+    }
+    saveFailures.delete(key);
+    notifySaveStatus(key);
+  }
+  writeLocalSnapshot(true);
+  if (keys.length) for (const listener of changeListeners) listener(keys);
+  notifySyncError("");
+}
+
 export async function flushPrivateWorkspaceStorage(options: { keepalive?: boolean } = {}): Promise<boolean> {
   for (const [key, timer] of timers) {
     window.clearTimeout(timer);
@@ -403,7 +515,8 @@ export async function flushPrivateWorkspaceStorage(options: { keepalive?: boolea
 }
 
 function flushWhenPageHides() {
-  void flushPrivateWorkspaceStorage({ keepalive: true });
+  writeLocalSnapshot(true);
+  if (remote) void flushPrivateWorkspaceStorage({ keepalive: true });
 }
 
 function clearPrivateWorkspaceMemory(clearRecovery: boolean) {
@@ -411,6 +524,7 @@ function clearPrivateWorkspaceMemory(clearRecovery: boolean) {
   sessionGeneration++;
   refreshPromise = null;
   active = false;
+  remote = false;
   values.clear();
   versions.clear();
   dirty.clear();
@@ -445,6 +559,7 @@ export function resetPrivateWorkspaceMemoryForTests() {
   recovery.clear();
   saving.clear();
   active = false;
+  remote = false;
   recoveryUserId = null;
   sessionGeneration++;
   refreshPromise = null;

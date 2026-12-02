@@ -52,7 +52,7 @@ export async function verifyPassword(password: string, stored: string): Promise<
   );
   const derived = new Uint8Array(
     await crypto.subtle.deriveBits(
-      { name: "PBKDF2", salt, iterations, hash: "SHA-256" },
+      { name: "PBKDF2", salt: new Uint8Array(salt), iterations, hash: "SHA-256" },
       keyMaterial,
       expected.length * 8,
     ),

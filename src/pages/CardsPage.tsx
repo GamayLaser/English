@@ -1,7 +1,9 @@
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { NavLink } from "react-router";
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { Button, Card, EmptyState, FilterChip, Modal, SearchField } from "../components/ui";
 import { addUserChunk } from "../features/chunks/chunksStore";
+import { markTodayModule } from "../features/persistence/todayActivity";
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
 import {
@@ -50,7 +52,7 @@ const STATUS_FILTERS = [
   { id: "unmastered", label: "待复习" },
 ] as const;
 
-const SPEEDS = [1.0, 1.2, 0.8];
+const SPEEDS: number[] = [0.75, 0.9, 1, 1.25, 1.5];
 const PAGE_BATCH_SIZE = 48;
 
 type CategoryOption = { value: string; label: string; count?: number };
@@ -188,7 +190,9 @@ function CategoryDropdown({
     <div ref={rootRef} className="relative">
       <button
         type="button"
+        aria-haspopup="listbox"
         aria-expanded={open}
+        aria-controls="vocab-category-list"
         onClick={() => setOpen((prev) => !prev)}
         className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border px-3 text-[13px] font-medium cursor-pointer transition-colors outline-none sm:w-[240px]"
         style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
@@ -218,13 +222,16 @@ function CategoryDropdown({
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder="搜索分类…"
+              aria-label="搜索分类"
               className="h-8 w-full rounded-lg border px-2.5 text-xs outline-none"
               style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
             />
           </div>
-          <div className="max-h-[300px] overflow-y-auto zen-no-scrollbar">
+          <div id="vocab-category-list" role="listbox" aria-label="词汇分类" className="max-h-[300px] overflow-y-auto zen-no-scrollbar">
             <button
               type="button"
+              role="option"
+              aria-selected={value === allValue}
               onClick={() => choose(allValue)}
               className="mb-1 flex w-full items-center justify-between rounded-lg px-2.5 py-1.5 text-left text-[13px] font-medium cursor-pointer"
               style={{ background: value === allValue ? c.accentDim : "transparent", color: value === allValue ? c.accent : c.fg }}
@@ -240,6 +247,8 @@ function CategoryDropdown({
                   <button
                     key={option.value}
                     type="button"
+                    role="option"
+                    aria-selected={value === option.value}
                     onClick={() => choose(option.value)}
                     className="flex w-full items-center justify-between gap-2 rounded-lg px-2.5 py-1.5 text-left text-[13px] cursor-pointer"
                     style={{
@@ -359,10 +368,12 @@ const VocabCardItem = memo(function VocabCardItem({
       </div>
 
       {item.entryType !== "sentence" && (
-        <div
+        <button
+          type="button"
           className="vocab-illustration-frame"
           onClick={() => speakVocabText(item.audioText || item.word, speed)}
           title="点击图片朗读"
+          aria-label={`朗读 ${item.word}`}
         >
           <div className="vocab-img-wrapper">
             <img
@@ -373,7 +384,7 @@ const VocabCardItem = memo(function VocabCardItem({
               className="vocab-card-img"
             />
           </div>
-        </div>
+        </button>
       )}
 
       <div className="vocab-card-body">
@@ -673,6 +684,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   }, [entries]);
 
   const toggleMastered = useCallback((id: string) => {
+    markTodayModule("vocab");
     setMastered((prev) => {
       const next = new Set(prev);
       if (next.has(id)) next.delete(id);
@@ -785,6 +797,27 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                 <p className="type-secondary mt-1" style={{ color: c.fgMuted }}>
                   {meta.subtitle}
                 </p>
+                <div className="mt-3 flex flex-wrap gap-1.5" role="tablist" aria-label="词汇类型">
+                  {([
+                    ["/words", "word", "单词"],
+                    ["/phrases", "phrase", "词组"],
+                    ["/sentences", "sentence", "句子"],
+                  ] as const).map(([to, id, label]) => (
+                    <NavLink
+                      key={id}
+                      to={to}
+                      role="tab"
+                      aria-selected={mode === id}
+                      className="rounded-lg px-3 py-1.5 text-xs font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                      style={{
+                        background: mode === id ? c.accent : c.inputBg,
+                        color: mode === id ? c.accentFg : c.fgMuted,
+                      }}
+                    >
+                      {label}
+                    </NavLink>
+                  ))}
+                </div>
               </div>
               <div className="flex flex-wrap items-center gap-2">
                 <Button c={c} variant="secondary" onClick={() => window.print()}>
@@ -1180,9 +1213,26 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                     disabled={answered}
                     onClick={() => {
                       setQuizSelectedId(opt.id);
+                      markTodayModule("vocab");
                       if (opt.id === activeQuiz.target.id) {
                         setQuizScore((s) => s + 1);
+                        return;
                       }
+                      const missedId = activeQuiz.target.id;
+                      setMastered((prev) => {
+                        if (!prev.has(missedId)) return prev;
+                        const next = new Set(prev);
+                        next.delete(missedId);
+                        saveVocabMastered(next);
+                        return next;
+                      });
+                      setBookmarked((prev) => {
+                        if (prev.has(missedId)) return prev;
+                        const next = new Set(prev);
+                        next.add(missedId);
+                        saveVocabBookmarks(next);
+                        return next;
+                      });
                     }}
                     className="flex items-center justify-between gap-3 rounded-xl px-4 py-3 text-left text-sm font-medium transition-all cursor-pointer disabled:cursor-default"
                     style={{ background: bg, border: `1px solid ${border}`, color }}

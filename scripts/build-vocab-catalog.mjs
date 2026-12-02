@@ -1,0 +1,16 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const root = path.resolve("public/vocab-data");
+const index = JSON.parse(fs.readFileSync(path.join(root, "index.json"), "utf8"));
+const entries = [];
+for (const category of index) {
+  if (!category.count || category.group === "sentence") continue;
+  const file = path.join(root, "categories", `${category.id}.json`);
+  if (!fs.existsSync(file)) continue;
+  const list = JSON.parse(fs.readFileSync(file, "utf8"));
+  if (Array.isArray(list)) entries.push(...list);
+}
+const out = path.join(root, "catalog.json");
+fs.writeFileSync(out, JSON.stringify(entries));
+console.log(`catalog ${entries.length} entries, ${fs.statSync(out).size} bytes`);

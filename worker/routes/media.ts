@@ -1,0 +1,86 @@
+import fs from "node:fs";
+import path from "node:path";
+import { Readable } from "node:stream";
+import type { Context } from "hono";
+import type { Env } from "../env";
+
+const TYPES = new Set(["cards", "novels", "podcasts", "shows"]);
+
+const MIME: Record<string, string> = {
+  webp: "image/webp",
+  mp3: "audio/mpeg",
+  m4a: "audio/mp4",
+  aac: "audio/aac",
+  wav: "audio/wav",
+  mp4: "video/mp4",
+  m4v: "video/mp4",
+  webm: "video/webm",
+  mov: "video/quicktime",
+};
+
+function resolveMediaFile(root: string, key: string): string | null {
+  const [type, ...rest] = key.split("/");
+  if (!type || rest.length === 0) return null;
+  const relatives = type === "cards"
+    ? [path.join("cards", ...rest), path.join("cards-webp", ...rest)]
+    : [path.join(type, ...rest)];
+  const rootResolved = path.resolve(root);
+  for (const relative of relatives) {
+    const full = path.resolve(rootResolved, relative);
+    if (full !== rootResolved && !full.startsWith(rootResolved + path.sep)) continue;
+    if (fs.existsSync(full) && fs.statSync(full).isFile()) return full;
+  }
+  return null;
+}
+
+function parseRange(header: string, size: number): { start: number; end: number } | "unsatisfiable" | null {
+  const match = /^bytes=(\d*)-(\d*)$/.exec(header.trim());
+  if (!match) return null;
+  if (match[1] === "" && match[2] === "") return null;
+  if (match[1] === "") {
+    const suffix = Number(match[2]);
+    if (!Number.isFinite(suffix) || suffix <= 0) return "unsatisfiable";
+    return { start: Math.max(0, size - suffix), end: size - 1 };
+  }
+  const start = Number(match[1]);
+  const end = match[2] === "" ? size - 1 : Number(match[2]);
+  if (!Number.isFinite(start) || !Number.isFinite(end) || start < 0 || start > end || start >= size) return "unsatisfiable";
+  return { start, end: Math.min(end, size - 1) };
+}
+
+export async function handleMedia(c: Context<{ Bindings: Env }>): Promise<Response> {
+  const key = decodeURIComponent(c.req.path.replace(/^\/api\/media\//, "")).replace(/^\/+/, "");
+  const [type, ...rest] = key.split("/");
+  const ext = key.split(".").pop()?.toLowerCase() ?? "";
+  if (!TYPES.has(type) || rest.length === 0 || rest.some((part) => !part || part === "." || part === "..") || !MIME[ext]) {
+    return c.json({ error: "Invalid path" }, 400);
+  }
+
+  const filePath = resolveMediaFile(c.env.MEDIA_ROOT, key);
+  if (!filePath) return c.json({ error: "Not Found" }, 404);
+
+  const size = fs.statSync(filePath).size;
+  const headers = new Headers();
+  headers.set("Content-Type", MIME[ext]);
+  headers.set("Accept-Ranges", "bytes");
+  headers.set("Cache-Control", "public, max-age=31536000, immutable");
+
+  const range = c.req.header("Range");
+  const parsed = range ? parseRange(range, size) : null;
+  if (parsed === "unsatisfiable") {
+    headers.set("Content-Range", `bytes */${size}`);
+    return new Response(null, { status: 416, headers });
+  }
+
+  const start = parsed?.start ?? 0;
+  const end = parsed?.end ?? size - 1;
+  headers.set("Content-Length", String(end - start + 1));
+  if (parsed) {
+    headers.set("Content-Range", `bytes ${start}-${end}/${size}`);
+  }
+  const status = parsed ? 206 : 200;
+  if (c.req.method === "HEAD") return new Response(null, { status, headers });
+
+  const stream = fs.createReadStream(filePath, { start, end });
+  return new Response(Readable.toWeb(stream) as ReadableStream, { status, headers });
+}

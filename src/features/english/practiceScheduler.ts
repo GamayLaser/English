@@ -1,4 +1,4 @@
-import type { PracticeQuestion, Sentence, WrongBookItem } from "./types";
+import type { EvaluationIssue, PracticeQuestion, Sentence, WrongBookItem } from "./types";
 
 export const PRACTICE_GROUP_SIZE = 40;
 const REVIEW_RATIO = 0.3;
@@ -64,15 +64,37 @@ export function createPracticeSet({
     .slice(0, PRACTICE_GROUP_SIZE - reviews.length)
     .map((sentence) => ({ sentence, kind: "fresh" as const, previousIssues: [] }));
 
-  return shuffled([...reviews, ...fresh]).map((item, index) => {
-    const direction =
-      directionMode === "zh2en"
-        ? ("zh2en" as const)
-        : directionMode === "en2zh"
-          ? ("en2zh" as const)
-          : index % 2 === 0
-            ? ("zh2en" as const)
-            : ("en2zh" as const);
-    return { ...item, direction };
-  });
+  return shuffled([...reviews, ...fresh]).map((item, index) => directionOf(item, index, directionMode));
+}
+
+/** A practice set made only of wrong-book items. Does not touch the scheduler counters. */
+export function createWrongBookSet(
+  wrongBook: WrongBookItem[],
+  directionMode: PracticeDirectionMode = "zh2en",
+): PracticeQuestion[] {
+  const pending = wrongBook.filter((item) => item.lastVerdict !== "acceptable");
+  const source = pending.length > 0 ? pending : wrongBook;
+  return shuffled(source)
+    .slice(0, PRACTICE_GROUP_SIZE)
+    .map((item, index) => directionOf({
+      sentence: item.sentence,
+      kind: "review" as const,
+      previousIssues: item.latestAttempt?.evaluation.issues ?? [],
+    }, index, directionMode));
+}
+
+function directionOf<T extends { sentence: Sentence; kind: "review" | "fresh"; previousIssues: EvaluationIssue[] }>(
+  item: T,
+  index: number,
+  directionMode: PracticeDirectionMode,
+) {
+  const direction =
+    directionMode === "zh2en"
+      ? ("zh2en" as const)
+      : directionMode === "en2zh"
+        ? ("en2zh" as const)
+        : index % 2 === 0
+          ? ("zh2en" as const)
+          : ("en2zh" as const);
+  return { ...item, direction };
 }

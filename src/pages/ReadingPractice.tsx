@@ -5,7 +5,12 @@ import { EnglishButton, EnglishEmptyState } from "../components/english/EnglishU
 import { Card, Modal } from "../components/ui";
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { loadAiSettings } from "../features/english/aiSettings";
+import { flushPlaybackPosition, formatPlaybackClock, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
+import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features/media/mediaKeys";
+import { nextPlaybackRate } from "../features/media/playbackRates";
+import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
+import { DUAL_GAP_TARGET, loadDualPagePreference, saveDualPagePreference, useDualPageSpread } from "../features/reading/dualPageSpread";
 import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import {
   loadLastNovelChapterId,
@@ -29,6 +34,9 @@ import {
   createReadingParagraphs,
   loadReadingProgress,
   removeAnnotation,
+  saveReadingReport,
+  saveSummary,
+  saveSummaryEvaluation,
   upsertAnnotation,
   type ReadingProgress,
 } from "../features/reading/readingProgress";
@@ -46,16 +54,16 @@ interface PendingSelection {
   y: number;
 }
 
-const DUAL_GAP_TARGET = 68;
-
-export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate?: unknown }) {
+export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const [novelIndex, setNovelIndex] = useState<NovelIndex | null>(null);
   const [novelChapterId, setNovelChapterId] = useState<string>(() => loadLastNovelChapterId() ?? "");
   const [chapter, setChapter] = useState<NovelChapterContent | null>(null);
   const [loading, setLoading] = useState(true);
+  const [chapterState, setChapterState] = useState<"loading" | "ready" | "error">("loading");
+  const [chapterRetry, setChapterRetry] = useState(0);
 
   const [fontIdx, setFontIdx] = useState(0);
-  const [dualPage, setDualPage] = useState(false);
+  const [dualPage, setDualPage] = useState(loadDualPagePreference);
   const [spreadPage, setSpreadPage] = useState(0);
   const [bookFlip, setBookFlip] = useState<{ dir: "next" | "prev"; key: number } | null>(null);
   const [spreadLayout, setSpreadLayout] = useState({ cardWidth: 0, width: 0, height: 0, numCols: 2, totalSpreads: 1 });
@@ -180,61 +188,33 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
     return () => document.removeEventListener("pointerdown", onPointerDown, true);
   }, [toolsDrawerOpen]);
 
+  const holdSpreadSave = useRef(false);
   useEffect(() => {
-    setSpreadPage(0);
+    if (!chapter?.id) return;
+    holdSpreadSave.current = true;
+    const saved = Number(sessionStorage.getItem(`english:novel-spread:${chapter.id}`) ?? "0");
+    setSpreadPage(Number.isFinite(saved) ? Math.max(0, Math.floor(saved)) : 0);
   }, [chapter?.id]);
+  useEffect(() => {
+    if (!chapter?.id) return;
+    if (holdSpreadSave.current) {
+      holdSpreadSave.current = false;
+      return;
+    }
+    sessionStorage.setItem(`english:novel-spread:${chapter.id}`, String(spreadPage));
+  }, [chapter?.id, spreadPage]);
 
   const dualSpreadActive = dualPage && spreadLayout.cardWidth >= 960 && spreadLayout.height >= 180;
 
-  useEffect(() => {
-    if (!dualPage) return;
-    const cardEl = spreadCardRef.current;
-    const viewport = spreadViewportRef.current;
-    const track = spreadTrackRef.current;
-    if (!cardEl || !viewport || !track) return;
-
-    let rafId = 0;
-    const measure = () => {
-      cancelAnimationFrame(rafId);
-      rafId = requestAnimationFrame(() => {
-        const cardWidth = Math.floor(cardEl.clientWidth);
-        const w = Math.floor(viewport.clientWidth);
-        const h = Math.floor(viewport.clientHeight);
-        if (cardWidth < 960 || h < 180 || w <= 0) {
-          setSpreadLayout((prev) =>
-            prev.cardWidth === cardWidth && prev.width === w && prev.height === h && prev.totalSpreads === 1
-              ? prev
-              : { cardWidth, width: w, height: h, numCols: 1, totalSpreads: 1 },
-          );
-          return;
-        }
-        const colW = Math.max(200, Math.floor((w - DUAL_GAP_TARGET) / 2));
-        const exactGap = w - 2 * colW;
-        const colSpan = colW + exactGap;
-        const numCols = Math.max(1, Math.round((track.scrollWidth + exactGap) / colSpan));
-        const totalSpreads = Math.max(1, Math.ceil(numCols / 2));
-        setSpreadLayout((prev) =>
-          prev.cardWidth === cardWidth &&
-          prev.width === w &&
-          prev.height === h &&
-          prev.numCols === numCols &&
-          prev.totalSpreads === totalSpreads
-            ? prev
-            : { cardWidth, width: w, height: h, numCols, totalSpreads },
-        );
-        setSpreadPage((p) => Math.max(0, Math.min(totalSpreads - 1, p)));
-      });
-    };
-
-    measure();
-    const ro = new ResizeObserver(measure);
-    ro.observe(cardEl);
-    ro.observe(viewport);
-    return () => {
-      cancelAnimationFrame(rafId);
-      ro.disconnect();
-    };
-  }, [dualPage, dualSpreadActive, chapter?.id, fontIdx, immersive, showVocabHints]);
+  useDualPageSpread(
+    dualPage,
+    spreadCardRef,
+    spreadViewportRef,
+    spreadTrackRef,
+    setSpreadLayout,
+    setSpreadPage,
+    `${chapter?.id ?? ""}:${fontIdx}:${immersive}:${showVocabHints}:${dualSpreadActive}`,
+  );
 
   function turnSpread(dir: "next" | "prev") {
     if (dir === "next") {
@@ -254,22 +234,33 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
   }, [bookFlip]);
 
   useEffect(() => {
-    if (!dualSpreadActive) return;
     const onKeyDown = (e: KeyboardEvent) => {
       if (pending || activeVocabCard || mobileTocOpen || showStudyGuide || showRetell) return;
-      const el = e.target as HTMLElement | null;
-      if (el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.isContentEditable)) return;
-      if (e.key === "ArrowRight") {
+      if (isTypingTarget(e.target) || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+        if (dualSpreadActive) {
+          e.preventDefault();
+          turnSpread(e.key === "ArrowRight" ? "next" : "prev");
+        } else if (nudgeMediaTime(audioRef.current, e.key === "ArrowRight" ? 5 : -5)) {
+          e.preventDefault();
+        }
+      } else if ((e.key === "[" || e.key === "]") && chapter?.cues?.length) {
         e.preventDefault();
-        turnSpread("next");
-      } else if (e.key === "ArrowLeft") {
+        const base = activeCueIndex >= 0 ? activeCueIndex : 0;
+        const next = Math.max(0, Math.min(chapter.cues.length - 1, base + (e.key === "]" ? 1 : -1)));
+        playCue(next);
+      } else if (e.key === "s" || e.key === "S") {
         e.preventDefault();
-        turnSpread("prev");
+        setAudioRate((current) => {
+          const next = nextPlaybackRate(current);
+          if (audioRef.current) audioRef.current.playbackRate = next;
+          return next;
+        });
       }
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [dualSpreadActive, spreadPage, spreadLayout.totalSpreads, pending, activeVocabCard, mobileTocOpen, showStudyGuide, showRetell]);
+  }, [dualSpreadActive, spreadPage, spreadLayout.totalSpreads, pending, activeVocabCard, mobileTocOpen, showStudyGuide, showRetell, chapter, activeCueIndex]);
 
   const progressKey = activeMeta ? `novel:${activeMeta.id}` : "";
   const [progress, setProgress] = useState<ReadingProgress>({ summary: "", annotations: [], lastOpenedAt: 0 });
@@ -329,6 +320,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
       const cues = chapter?.cues;
       if (!player || player.paused || !cues?.length) return;
       const t = player.currentTime;
+      if (chapter?.id) rememberPlaybackPosition(`novel:${chapter.id}`, t);
       let found = -1;
       for (let i = 0; i < cues.length; i += 1) {
         if (t >= cues[i].startSec && t < cues[i].endSec) { found = i; break; }
@@ -352,9 +344,15 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
   }, []);
 
   useEffect(() => {
-    if (!activeMeta) return;
+    if (loading) return;
+    if (!activeMeta) {
+      setChapterState("error");
+      return;
+    }
     let active = true;
+    flushPlaybackPosition();
     stopAudio();
+    setChapterState("loading");
     saveLastNovelChapterId(activeMeta.id);
     setProgress(loadReadingProgress(`novel:${activeMeta.id}`));
     setPending(null);
@@ -368,16 +366,18 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
     setSummaryError("");
     loadNovelChapter(activeMeta.file)
       .then((data) => {
-        if (active) {
-          setChapter(data);
-          articleScrollRef.current?.scrollTo({ top: 0, behavior: "smooth" });
-        }
+        if (!active) return;
+        setChapter(data);
+        setChapterState("ready");
+        articleScrollRef.current?.scrollTo({ top: 0, behavior: "smooth" });
       })
-      .catch(() => { });
+      .catch(() => {
+        if (active) setChapterState("error");
+      });
     return () => {
       active = false;
     };
-  }, [activeMeta?.id]);
+  }, [loading, activeMeta?.id, chapterRetry]);
 
   useEffect(() => {
     document.documentElement.classList.toggle("novel-immersive", immersive);
@@ -419,12 +419,23 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
     return map;
   }, [paragraphs, progress.annotations, showVocabHints, vocabMatcher, vocabMastered]);
 
-  if (loading) {
-    return <div className="py-20 text-center text-sm" style={{ color: c.fgMuted }}>正在打开小说目录…</div>;
+  if (loading || chapterState === "loading") {
+    return (
+      <div className="py-20 text-center text-sm" style={{ color: c.fgMuted }}>
+        {loading ? "正在打开小说目录…" : "正在打开这一章…"}
+      </div>
+    );
   }
 
-  if (!activeMeta || !chapter) {
-    return <EnglishEmptyState c={c} title="未找到小说章节" description="请确认 public/novel-data 已生成。" />;
+  if (chapterState === "error" || !activeMeta || !chapter) {
+    return (
+      <EnglishEmptyState
+        c={c}
+        title="这一章没有打开"
+        description="章节内容没有加载成功。"
+        action={<EnglishButton c={c} variant="secondary" onClick={() => setChapterRetry((n) => n + 1)}>重试</EnglishButton>}
+      />
+    );
   }
 
   const activeVolume = novelIndex?.volumes.find((v) => v.id === activeMeta.volumeId) ?? novelIndex?.volumes[0];
@@ -522,21 +533,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
           className={`select-text group relative ${isActiveCue ? "novel-cue-active" : ""}`}
           style={isActiveCue ? { background: c.accentDim, borderRadius: 6 } : undefined}
         >
-          {hasCue && (
-            <button
-              type="button"
-              onClick={(event) => {
-                event.stopPropagation();
-                playCue(paragraphIndex);
-              }}
-              className="absolute -left-7 top-1 hidden size-5 place-items-center rounded-full text-[11px] opacity-60 transition-opacity hover:opacity-100 lg:grid"
-              style={{ border: `1px solid ${c.accent}`, color: c.accent, background: c.card }}
-              title={isActiveCue ? "暂停" : "从这句开始播放"}
-              aria-label={`播放第 ${paragraphIndex + 1} 句`}
-            >
-              {isActiveCue && playingAudio ? "Ⅱ" : "▶"}
-            </button>
-          )}
           <p
             onClick={hasCue ? (event) => {
               if (event.target instanceof HTMLElement && event.target.closest("button")) return;
@@ -750,7 +746,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
     });
     setAudioBusy(false);
     if (probe.error) {
-      setAudioMessage("本地音频播放失败，请检查音频文件。");
+      setAudioMessage("音频加载失败，请确认这一章的音频文件还在。");
       return;
     }
     audioRef.current = probe;
@@ -759,8 +755,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
       setPlayingAudio(false);
       setActiveCueIndex(-1);
     };
-    probe.onerror = () => setAudioMessage("本地音频播放失败，请重试。");
-    probe.currentTime = chapter.cues[0].startSec;
+    probe.onerror = () => setAudioMessage("音频加载失败，请重试。");
+    const resumeAt = loadPlaybackPosition(`novel:${chapter.id}`);
+    const duration = Number.isFinite(probe.duration) ? probe.duration : 0;
+    probe.currentTime = resumeAt > 1 && (duration === 0 || resumeAt < duration - 1) ? resumeAt : chapter.cues[0].startSec;
+    if (resumeAt > 1) setAudioMessage(`从 ${formatPlaybackClock(resumeAt)} 继续`);
     setHasChapterAudio(true);
     setActiveCueIndex(0);
     void probe.play().then(() => {
@@ -809,13 +808,23 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
     setSummaryBusy(true);
     setSummaryError("");
     try {
-      setSummaryResult(
-        await evaluateReadingSummary({
-          settings,
-          article: { id: progressKey, title: chapter.title, content: chapter.story, source: "built-in" },
-          summary: summaryText,
-        }),
-      );
+      const article = { id: progressKey, title: chapter.title, content: chapter.story, source: "built-in" as const };
+      const result = await evaluateReadingSummary({
+        settings,
+        article,
+        summary: summaryText.trim(),
+      });
+      setSummaryResult(result);
+      saveSummary(progressKey, summaryText.trim());
+      const saved = saveSummaryEvaluation(progressKey, result);
+      setProgress(saved);
+      saveReadingReport({
+        article,
+        summary: summaryText.trim(),
+        summaryEvaluation: result,
+        annotations: saved.annotations,
+        completedAt: Date.now(),
+      });
     } catch (error) {
       setSummaryError(error instanceof Error ? error.message : "复述评分失败，请重试。");
     } finally {
@@ -829,6 +838,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
         type="button"
         disabled={disabled}
         onClick={onClick}
+        title={label.includes("×") ? MEDIA_SHORTCUT_HINT : undefined}
         className={`w-full shrink-0 whitespace-nowrap min-h-8 rounded-xl px-2.5 text-xs font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40 ${extraClass}`}
         style={active ? { background: c.accentDim, color: c.accent } : { background: c.inputBg, color: c.fgSub }}
       >
@@ -853,9 +863,12 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
         {chip(showVocabHints ? "波浪线 ✓" : "波浪线", () => setShowVocabHints((v) => !v), showVocabHints)}
         {chip(`字号 ${fontStyle.label}`, () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
         {chip(
-          dualPage ? "双页 ✓" : "双页",
+          dualPage ? (spreadLayout.cardWidth > 0 && spreadLayout.cardWidth < 960 ? "双页（需宽屏）" : "双页 ✓") : "双页",
           () => {
-            setDualPage((v) => !v);
+            setDualPage((v) => {
+              saveDualPagePreference(!v);
+              return !v;
+            });
             setSpreadPage(0);
           },
           dualPage,
@@ -871,7 +884,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
         {chapter?.audioUrl && chip(
           `${audioRate}×`,
           () => {
-            const next = audioRate >= 1.5 ? 0.75 : audioRate >= 1.15 ? 1.5 : audioRate >= 1 ? 1.15 : 1;
+            const next = nextPlaybackRate(audioRate);
             setAudioRate(next);
             if (audioRef.current) audioRef.current.playbackRate = next;
           },
@@ -937,6 +950,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
                     <span className="type-title" style={{ color: c.accent }}>{summaryResult.score} 分</span>
                   </div>
                   <p className="text-sm leading-relaxed" style={{ color: c.fgSub }}>{summaryResult.feedback}</p>
+                  <p className="text-xs" style={{ color: c.fgMuted }}>已写入阅读报告，可在「报告」页查看。</p>
                   {summaryResult.modelSummary && (
                     <div className="mt-2 rounded-lg p-3 space-y-1.5" style={{ background: "var(--accent-soft)" }}>
                       <div className="flex items-center justify-between gap-2">
@@ -980,7 +994,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
       )}
       <h1
         className={`${immersive ? "text-xl sm:text-2xl" : "mt-2 text-2xl"} font-bold tracking-tight`}
-        style={{ color: c.fg, fontFamily: 'Georgia, "Times New Roman", serif' }}
+        style={{ color: c.fg, fontFamily: READING_FONT_FAMILY }}
       >
         {chapter.title}
       </h1>
@@ -1050,7 +1064,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
                     style={{ color: c.fgMuted }}
                   >
                     <span className="truncate">RIVER STREET · {activeVolume?.name}</span>
-                    <span className="truncate text-right italic normal-case tracking-normal" style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}>
+                    <span className="truncate text-right italic normal-case tracking-normal" style={{ fontFamily: READING_FONT_FAMILY }}>
                       {chapter.title}
                     </span>
                   </div>
@@ -1091,7 +1105,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
                       )}
                       <h1
                         className={`${dualSpreadActive ? "text-xl" : immersive ? "text-xl sm:text-2xl" : "mt-2 text-2xl"} font-bold tracking-tight`}
-                        style={{ color: c.fg, fontFamily: 'Georgia, "Times New Roman", serif' }}
+                        style={{ color: c.fg, fontFamily: READING_FONT_FAMILY }}
                       >
                         {chapter.title}
                       </h1>
@@ -1109,57 +1123,20 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
               </div>
 
               {dualSpreadActive && (
-                <div
-                  className="relative z-10 shrink-0 grid grid-cols-3 items-center px-8 lg:px-12 py-2.5 text-xs border-t"
-                  style={{ borderColor: c.borderSub }}
-                >
-                  <div className="flex items-center gap-3">
-                    <button
-                      type="button"
-                      disabled={spreadPage === 0}
-                      onClick={() => turnSpread("prev")}
-                      className="rounded-lg px-2.5 py-1 font-medium cursor-pointer transition-opacity disabled:opacity-30 disabled:cursor-not-allowed hover:opacity-80"
-                      style={{ color: c.fgSub }}
-                    >
-                      ← 上一页
-                    </button>
-                    <span className="zen-tnum text-[11px] opacity-60 hidden sm:inline" style={{ color: c.fgMuted, fontFamily: 'Georgia, "Times New Roman", serif' }}>
-                      — {spreadPage * 2 + 1} —
-                    </span>
-                  </div>
-
-                  <span className="text-center text-[11px] zen-tnum opacity-65" style={{ color: c.fgMuted }}>
-                    {spreadPage + 1} / {spreadLayout.totalSpreads} 折页
-                  </span>
-
-                  <div className="flex items-center justify-end gap-3">
-                    {spreadLayout.numCols > spreadPage * 2 + 1 && (
-                      <span className="zen-tnum text-[11px] opacity-60 hidden sm:inline" style={{ color: c.fgMuted, fontFamily: 'Georgia, "Times New Roman", serif' }}>
-                        — {spreadPage * 2 + 2} —
-                      </span>
-                    )}
-                    {spreadPage < spreadLayout.totalSpreads - 1 ? (
-                      <button
-                        type="button"
-                        onClick={() => turnSpread("next")}
-                        className="rounded-lg px-2.5 py-1 font-semibold cursor-pointer hover:opacity-80"
-                        style={{ color: c.accent }}
-                      >
-                        下一页 →
-                      </button>
-                    ) : (
-                      <button
-                        type="button"
-                        disabled={currentIdx >= allChapters.length - 1}
-                        onClick={() => stepChapter(1)}
-                        className="rounded-lg px-3 py-1 font-semibold cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed"
-                        style={{ background: c.accent, color: c.accentFg }}
-                      >
-                        下一章 →
-                      </button>
-                    )}
-                  </div>
-                </div>
+                <BookSpreadFooter
+                  c={c}
+                  page={spreadPage}
+                  total={spreadLayout.totalSpreads}
+                  onPrev={() => turnSpread("prev")}
+                  onNext={() => (spreadPage < spreadLayout.totalSpreads - 1 ? turnSpread("next") : stepChapter(1))}
+                  prevDisabled={spreadPage === 0}
+                  nextDisabled={spreadPage >= spreadLayout.totalSpreads - 1 && currentIdx >= allChapters.length - 1}
+                  nextLabel={spreadPage < spreadLayout.totalSpreads - 1 ? "下一页 →" : "下一章 →"}
+                  nextSolid={spreadPage >= spreadLayout.totalSpreads - 1}
+                  centerExtra="折页"
+                  leftMark={`— ${spreadPage * 2 + 1} —`}
+                  rightMark={spreadLayout.numCols > spreadPage * 2 + 1 ? `— ${spreadPage * 2 + 2} —` : undefined}
+                />
               )}
             </div>
           ) : (
@@ -1209,9 +1186,13 @@ export default function ReadingPractice({ c }: { c: ThemeColors; workspaceUpdate
             style={{ left: pending.x, top: pending.y }}
           >
             <p className="text-xs" style={{ color: c.fgMuted }}>“{pending.text}”</p>
-            <p className="mt-2 text-base font-semibold" style={{ color: c.fg }}>
-              {busy ? "正在翻译…" : pending.translation || "暂未获得译文"}
-            </p>
+            <input
+              value={pending.translation}
+              onChange={(e) => setPending((current) => (current ? { ...current, translation: e.target.value } : current))}
+              placeholder={busy ? "正在翻译…" : "译文，也可以自己填写"}
+              className="mt-2 w-full rounded-lg border px-2.5 py-1.5 text-sm outline-none"
+              style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
+            />
             <div className="mt-4 flex flex-wrap items-center gap-2">
               <EnglishButton variant="primary" c={c} disabled={busy || !pending.translation} onClick={addAnnotation}>
                 标注在文中

@@ -1,7 +1,7 @@
-import { and, eq } from "drizzle-orm";
+import { and, eq, inArray } from "drizzle-orm";
 import { Hono } from "hono";
 import { privateRecordUpsertSchema } from "@shared/schemas";
-import { createDb } from "../db";
+import { getDb } from "../db";
 import { privateRecords } from "../db/schema";
 import type { Env } from "../env";
 import { requireAuth, type AuthVariables } from "../middleware/auth";
@@ -13,7 +13,8 @@ recordRoutes.use("*", requireAuth);
 recordRoutes.get("/:namespace", async (c) => {
   const namespace = c.req.param("namespace");
   const user = c.get("user");
-  const db = createDb(c.env.DB);
+  const db = getDb();
+  if (!db) return c.json({ error: "数据库未配置，学习记录保存在这台电脑上。" }, 503);
 
   const rows = await db
     .select({
@@ -38,7 +39,8 @@ recordRoutes.get("/:namespace", async (c) => {
 recordRoutes.get("/:namespace/manifest", async (c) => {
   const namespace = c.req.param("namespace");
   const user = c.get("user");
-  const db = createDb(c.env.DB);
+  const db = getDb();
+  if (!db) return c.json({ error: "数据库未配置，学习记录保存在这台电脑上。" }, 503);
 
   const rows = await db
     .select({
@@ -51,11 +53,43 @@ recordRoutes.get("/:namespace/manifest", async (c) => {
   return c.json({ records: rows });
 });
 
+recordRoutes.post("/:namespace/batch", async (c) => {
+  const namespace = c.req.param("namespace");
+  const user = c.get("user");
+  const body = await c.req.json().catch(() => null) as { keys?: unknown } | null;
+  const keys = Array.isArray(body?.keys) ? body.keys.filter((key): key is string => typeof key === "string").slice(0, 200) : [];
+  if (!keys.length) return c.json({ records: [] });
+  const db = getDb();
+  if (!db) return c.json({ error: "数据库未配置，学习记录保存在这台电脑上。" }, 503);
+  const rows = await db
+    .select({
+      key: privateRecords.recordKey,
+      value: privateRecords.value,
+      version: privateRecords.version,
+    })
+    .from(privateRecords)
+    .where(
+      and(
+        eq(privateRecords.userId, user.id),
+        eq(privateRecords.namespace, namespace),
+        inArray(privateRecords.recordKey, keys),
+      ),
+    );
+  return c.json({
+    records: rows.map((row) => ({
+      key: row.key,
+      value: JSON.parse(row.value) as unknown,
+      version: row.version,
+    })),
+  });
+});
+
 recordRoutes.get("/:namespace/:key", async (c) => {
   const namespace = c.req.param("namespace");
   const key = c.req.param("key");
   const user = c.get("user");
-  const db = createDb(c.env.DB);
+  const db = getDb();
+  if (!db) return c.json({ error: "数据库未配置，学习记录保存在这台电脑上。" }, 503);
 
   const rows = await db
     .select({
@@ -95,23 +129,26 @@ recordRoutes.put("/:namespace/:key", async (c) => {
     return c.json({ error: "数据格式不正确" }, 400);
   }
 
-  const db = createDb(c.env.DB);
+  const db = getDb();
+  if (!db) return c.json({ error: "数据库未配置，学习记录保存在这台电脑上。" }, 503);
   const now = new Date();
   const serialized = JSON.stringify(parsed.data.value ?? null);
 
-  const existing = await db
-    .select({ id: privateRecords.id, version: privateRecords.version })
+  const whereCurrent = and(
+    eq(privateRecords.userId, user.id),
+    eq(privateRecords.namespace, namespace),
+    eq(privateRecords.recordKey, key),
+  );
+  const current = await db
+    .select({ version: privateRecords.version })
     .from(privateRecords)
-    .where(
-      and(
-        eq(privateRecords.userId, user.id),
-        eq(privateRecords.namespace, namespace),
-        eq(privateRecords.recordKey, key),
-      ),
-    )
+    .where(whereCurrent)
     .limit(1);
 
-  if (existing.length === 0) {
+  if (!current[0]) {
+    if (parsed.data.version !== 0) {
+      return c.json({ error: "云端数据已更新，请刷新后重试", currentVersion: 0 }, 409);
+    }
     await db.insert(privateRecords).values({
       id: crypto.randomUUID(),
       userId: user.id,
@@ -125,16 +162,15 @@ recordRoutes.put("/:namespace/:key", async (c) => {
     return c.json({ record: { key, version: 1 } });
   }
 
-  const current = existing[0];
-  if (parsed.data.version !== current.version) {
-    return c.json({ error: "云端数据已更新，请刷新后重试", currentVersion: current.version }, 409);
+  if (current[0].version !== parsed.data.version) {
+    return c.json({ error: "云端数据已更新，请刷新后重试", currentVersion: current[0].version }, 409);
   }
 
-  const nextVersion = current.version + 1;
+  const nextVersion = current[0].version + 1;
   await db
     .update(privateRecords)
     .set({ value: serialized, version: nextVersion, updatedAt: now })
-    .where(eq(privateRecords.id, current.id));
+    .where(and(whereCurrent, eq(privateRecords.version, parsed.data.version)));
 
   return c.json({ record: { key, version: nextVersion } });
 });
@@ -143,7 +179,8 @@ recordRoutes.delete("/:namespace/:key", async (c) => {
   const namespace = c.req.param("namespace");
   const key = c.req.param("key");
   const user = c.get("user");
-  const db = createDb(c.env.DB);
+  const db = getDb();
+  if (!db) return c.json({ error: "数据库未配置，学习记录保存在这台电脑上。" }, 503);
 
   await db
     .delete(privateRecords)

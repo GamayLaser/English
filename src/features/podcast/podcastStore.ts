@@ -1,3 +1,4 @@
+import { resolveMediaUrl } from "../media/mediaUrl";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 
 export type PodcastEpisodeMeta = {
@@ -43,16 +44,23 @@ export async function loadPodcastIndex(): Promise<PodcastIndex> {
   if (indexCache) return indexCache;
   const res = await fetch("/podcast-data/index.json");
   if (!res.ok) throw new Error("无法加载播客目录");
-  indexCache = (await res.json()) as PodcastIndex;
+  const data = (await res.json()) as PodcastIndex;
+  for (const episode of data.episodes) episode.audioUrl = resolveMediaUrl(episode.audioUrl) || null;
+  indexCache = data;
   return indexCache;
 }
 
 export async function loadPodcastEpisode(file: string): Promise<PodcastEpisodeContent> {
   const cached = EPISODE_CACHE.get(file);
   if (cached) return cached;
-  const res = await fetch(`/podcast-data/episodes/${file}`);
+  const [res, cueRes] = await Promise.all([
+    fetch(`/podcast-data/episodes/${file}`),
+    fetch(`/podcast-data/cues/${file}`),
+  ]);
   if (!res.ok) throw new Error("无法加载播客文稿");
   const data = (await res.json()) as PodcastEpisodeContent;
+  if (!data.cues?.length && cueRes.ok) data.cues = (await cueRes.json()) as PodcastCue[];
+  data.audioUrl = resolveMediaUrl(data.audioUrl) || null;
   EPISODE_CACHE.set(file, data);
   return data;
 }

@@ -1,4 +1,5 @@
 import { GREETINGS_WRITING } from "../english/greetingsCourseContent";
+import { levelFromCourseIndex } from "../english/practiceLevel";
 import type { WritingTopic } from "../english/types";
 
 interface ChineseWritingTask {
@@ -51,6 +52,7 @@ export const DEFAULT_WRITING_TOPICS: WritingTopic[] = GREETINGS_WRITING.map(([, 
     recommendedWords,
     requiredPoints: [...task.requiredPoints],
     vocabularyHints: [...vocabularyHints],
+    level: levelFromCourseIndex(index),
   };
 });
 

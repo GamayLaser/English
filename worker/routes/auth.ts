@@ -2,7 +2,7 @@ import { eq } from "drizzle-orm";
 import { Hono } from "hono";
 import { deleteCookie, setCookie } from "hono/cookie";
 import { loginInputSchema, registerInputSchema } from "@shared/schemas";
-import { createDb } from "../db";
+import { getDb } from "../db";
 import { sessions, users } from "../db/schema";
 import type { Env } from "../env";
 import { resolveSessionUser, SESSION_COOKIE_NAME } from "../middleware/auth";
@@ -36,7 +36,8 @@ authRoutes.post("/register", async (c) => {
     return c.json({ error: "用户名至少 3 位，密码至少 8 位" }, 400);
   }
 
-  const db = createDb(c.env.DB);
+  const db = getDb();
+  if (!db) return c.json({ error: "数据库未配置，学习记录保存在这台电脑上。" }, 503);
   const normalized = parsed.data.username.toLowerCase();
   const existing = await db
     .select({ id: users.id })
@@ -94,7 +95,8 @@ authRoutes.post("/login", async (c) => {
     return c.json({ error: "请输入有效的用户名和密码" }, 400);
   }
 
-  const db = createDb(c.env.DB);
+  const db = getDb();
+  if (!db) return c.json({ error: "数据库未配置，学习记录保存在这台电脑上。" }, 503);
   const normalized = parsed.data.username.toLowerCase();
   const rows = await db
     .select()
@@ -135,8 +137,8 @@ authRoutes.post("/login", async (c) => {
 authRoutes.post("/logout", async (c) => {
   const resolved = await resolveSessionUser(c);
   if (resolved) {
-    const db = createDb(c.env.DB);
-    await db.delete(sessions).where(eq(sessions.id, resolved.sessionId));
+    const db = getDb();
+    if (db) await db.delete(sessions).where(eq(sessions.id, resolved.sessionId));
   }
   deleteCookie(c, SESSION_COOKIE_NAME, { path: "/" });
   return c.json({ ok: true });
