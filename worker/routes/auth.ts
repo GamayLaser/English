@@ -60,6 +60,7 @@ authRoutes.post("/register", async (c) => {
     passwordHash,
     role: "member",
     isEnabled: true,
+    allowedMenus: '["cards","practice","reading","listening","writing","wrongbook"]',
     createdAt: now,
     updatedAt: now,
   });

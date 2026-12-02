@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS users (
   password_hash VARCHAR(255) NOT NULL,
   role ENUM('admin', 'member') NOT NULL DEFAULT 'member',
   is_enabled BOOLEAN NOT NULL DEFAULT TRUE,
-  allowed_menus LONGTEXT NOT NULL,
+  allowed_menus LONGTEXT NOT NULL DEFAULT '["cards","practice","reading","listening","writing","wrongbook"]',
   created_at DATETIME(3) NOT NULL,
   updated_at DATETIME(3) NOT NULL,
   UNIQUE KEY users_username_normalized_idx (username_normalized)
@@ -69,10 +69,6 @@ async function ensureMysqlSchema(pool: mysql.Pool): Promise<void> {
   for (const statement of statements) {
     await pool.query(statement);
   }
-  await pool.query(
-    `INSERT IGNORE INTO users (id, username, username_normalized, password_hash, role, is_enabled, allowed_menus, created_at, updated_at)
-     VALUES ('dev-user', 'dev', 'dev', 'disabled-during-dev', 'admin', 1, '["cards","practice","reading","listening","writing","wrongbook"]', '1970-01-01 00:00:00.000', '1970-01-01 00:00:00.000')`,
-  );
 }
 
 export async function initDb(databaseUrl: string | undefined): Promise<void> {

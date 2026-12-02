@@ -60,25 +60,12 @@ export async function resolveSessionUser<T extends { Bindings: Env }>(
   };
 }
 
-const DEV_GUEST_USER: UserProfile = {
-  id: "dev-user",
-  username: "dev",
-  role: "admin",
-  allowedMenus: ["cards", "practice", "reading", "listening", "writing", "wrongbook"],
-};
-
 export const requireAuth: MiddlewareHandler<{
   Bindings: Env;
   Variables: AuthVariables;
 }> = async (c, next) => {
   const resolved = await resolveSessionUser(c);
-  if (!resolved) {
-    // Temporary dev bypass: allow unauthenticated access until login is re-enabled.
-    c.set("user", DEV_GUEST_USER);
-    c.set("sessionId", "dev-session");
-    await next();
-    return;
-  }
+  if (!resolved) return c.json({ error: "请先登录" }, 401);
   c.set("user", resolved.user);
   c.set("sessionId", resolved.sessionId);
   await next();

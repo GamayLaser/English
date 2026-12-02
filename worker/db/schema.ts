@@ -36,6 +36,8 @@ export const sessions = mysqlTable(
   ],
 );
 
+// One JSON document per learner and key. A new feature adds a record_key
+// (for example english:wrongbook-v3) under namespace "workspace"; it does not need a new table.
 export const privateRecords = mysqlTable(
   "private_records",
   {
