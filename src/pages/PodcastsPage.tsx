@@ -1,8 +1,8 @@
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
+import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
-import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
-import { Button, Card, FilterChip, SearchField } from "../components/ui";
+import { Button, Card } from "../components/ui";
 import { addUserChunk, loadUserChunks } from "../features/chunks/chunksStore";
 import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features/media/mediaKeys";
 import { flushPlaybackPosition, formatPlaybackClock, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
@@ -28,10 +28,7 @@ import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
 
 const SPEEDS = PLAYBACK_RATES;
-
-function formatMB(bytes: number): string {
-  return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
-}
+const CHAPTERS_PER_VOLUME = 20;
 
 function formatAudioClock(sec: number): string {
   if (!Number.isFinite(sec) || sec < 0) return "00:00";
@@ -119,14 +116,13 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [episodes, setEpisodes] = useState<PodcastEpisodeMeta[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
-  const [search, setSearch] = useState("");
-  const [filter, setFilter] = useState<"all" | "unheard" | "done">("all");
+  const [tocOpen, setTocOpen] = useState(false);
+  const [openVolumes, setOpenVolumes] = useState<Set<string>>(() => new Set());
 
   const [selectedMeta, setSelectedMeta] = useState<PodcastEpisodeMeta | null>(null);
   const [episode, setEpisode] = useState<PodcastEpisodeContent | null>(null);
   const [epLoading, setEpLoading] = useState(false);
 
-  const [lastId, setLastId] = useState<string | null>(() => loadLastPodcastId());
   const [completedIds, setCompletedIds] = useState<Set<string>>(() => loadCompletedPodcastIds());
   const [speed, setSpeed] = useState(1.0);
   const [fontIdx, setFontIdx] = useState(0);
@@ -173,6 +169,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }, []);
   const activeLineRef = useRef<HTMLSpanElement | null>(null);
   const spreadCardRef = useRef<HTMLDivElement | null>(null);
+  const tocDrawerRef = useRef<HTMLElement | null>(null);
+  const openedOnceRef = useRef(false);
   const spreadViewportRef = useRef<HTMLDivElement | null>(null);
   const spreadTrackRef = useRef<HTMLDivElement | null>(null);
   const autoScrollPausedRef = useRef(false);
@@ -313,19 +311,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     return () => window.cancelAnimationFrame(frame);
   }, [activeCueIndex, blindMode, dualSpreadActive, dualStride]);
 
-  const filteredEpisodes = useMemo(() => {
-    const q = search.trim().toLowerCase();
-    return episodes.filter((ep) => {
-      if (filter === "done" && !completedIds.has(ep.id)) return false;
-      if (filter === "unheard" && completedIds.has(ep.id)) return false;
-      if (!q) return true;
-      return (
-        ep.title.toLowerCase().includes(q) ||
-        String(ep.number).padStart(3, "0").includes(q)
-      );
-    });
-  }, [episodes, search, filter, completedIds]);
-
   const openEpisode = useCallback(async (meta: PodcastEpisodeMeta) => {
     flushPlaybackPosition();
     audioRef.current?.pause();
@@ -344,7 +329,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     setActiveCueIndex(-1);
     setLockedCue(null);
     setError("");
-    setLastId(meta.id);
     saveLastPodcastId(meta.id);
     try {
       const content = await loadPodcastEpisode(meta.file);
@@ -358,18 +342,42 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     }
   }, [paintProgress]);
 
-  function backToLibrary() {
-    audioRef.current?.pause();
-    setSelectedMeta(null);
-    setEpisode(null);
-    setIsPlaying(false);
-    setAudioDuration(0);
-    paintProgress(0);
-    activeCueIndexRef.current = -1;
-    setActiveCueIndex(-1);
-    setLockedCue(null);
-    setActiveVocabCard(null);
-  }
+  useEffect(() => {
+    if (openedOnceRef.current || loading || !episodes.length) return;
+    openedOnceRef.current = true;
+    const saved = loadLastPodcastId();
+    const start = episodes.find((ep) => ep.id === saved) ?? episodes[0];
+    void openEpisode(start);
+  }, [loading, episodes, openEpisode]);
+
+  useEffect(() => {
+    if (!selectedMeta) return;
+    const start = Math.floor((selectedMeta.number - 1) / CHAPTERS_PER_VOLUME) * CHAPTERS_PER_VOLUME + 1;
+    const id = `vol-${start}`;
+    setOpenVolumes((prev) => (prev.has(id) ? prev : new Set(prev).add(id)));
+  }, [selectedMeta]);
+
+  useEffect(() => {
+    if (!tocOpen) return;
+    const frame = requestAnimationFrame(() => {
+      const root = tocDrawerRef.current;
+      const el = root?.querySelector<HTMLElement>("[data-podcast-current='true']");
+      if (!root || !el) return;
+      const rootRect = root.getBoundingClientRect();
+      const elRect = el.getBoundingClientRect();
+      root.scrollTop += elRect.top - rootRect.top - root.clientHeight / 2 + elRect.height / 2;
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [tocOpen, selectedMeta?.id]);
+
+  useEffect(() => {
+    if (!tocOpen) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setTocOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [tocOpen]);
 
   function toggleCompleted(id: string) {
     const next = new Set(completedIds);
@@ -496,6 +504,17 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const activeIdx = selectedMeta ? episodes.findIndex((e) => e.id === selectedMeta.id) : -1;
   const prevEp = activeIdx > 0 ? episodes[activeIdx - 1] : null;
   const nextEp = activeIdx >= 0 && activeIdx < episodes.length - 1 ? episodes[activeIdx + 1] : null;
+  const volumes = useMemo(() => {
+    const groups: { id: string; name: string; chapters: PodcastEpisodeMeta[] }[] = [];
+    for (let i = 0; i < episodes.length; i += CHAPTERS_PER_VOLUME) {
+      const chapters = episodes.slice(i, i + CHAPTERS_PER_VOLUME);
+      if (!chapters.length) continue;
+      const start = chapters[0].number;
+      const end = chapters[chapters.length - 1].number;
+      groups.push({ id: `vol-${start}`, name: `第 ${start}–${end} 集`, chapters });
+    }
+    return groups;
+  }, [episodes]);
 
   const transcriptTypography = {
     color: c.fg,
@@ -595,74 +614,70 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     });
   }
 
+  function toggleVolume(volumeId: string) {
+    setOpenVolumes((prev) => {
+      const next = new Set(prev);
+      if (next.has(volumeId)) next.delete(volumeId);
+      else next.add(volumeId);
+      return next;
+    });
+  }
+
+  if (!selectedMeta) {
+    return (
+      <div className="py-20 text-center text-sm" style={{ color: c.fgMuted }}>
+        {error || (loading ? "正在打开播客目录…" : "正在打开这一集…")}
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-5">
-      {!selectedMeta ? (
-        <EnglishPageHeader
-          c={c}
-          eyebrow="Podcast Immersion · Daily English Talk"
-          title="播客精听"
-          description="双人真实日常英语对话播客，支持倍速听力、盲听训练、点词查卡与句段收藏。"
-          aside={
-            <div
-              className="rounded-xl px-3.5 py-2 text-xs font-medium zen-tnum"
-              style={{ background: c.card, border: `1px solid ${c.border}`, color: c.fgMuted }}
+      <div
+        className="flex flex-wrap items-center justify-between gap-3 rounded-2xl px-4 py-2.5"
+        style={{ background: c.card, border: `1px solid ${c.border}` }}
+      >
+        <div className="flex items-center gap-3 min-w-0">
+          <Button c={c} variant="secondary" className="px-3 py-1.5 text-xs" onClick={() => setTocOpen(true)}>
+            目录
+          </Button>
+          <div className="min-w-0 flex items-center gap-2">
+            <span
+              className="rounded-md px-2 py-0.5 text-[11px] font-bold zen-tnum shrink-0"
+              style={{ background: c.accentDim, color: c.accent }}
             >
-              已听完 <strong style={{ color: c.accent }}>{completedIds.size}</strong> / {episodes.length} 集
-            </div>
-          }
-        />
-      ) : (
-        <div
-          className="flex flex-wrap items-center justify-between gap-3 rounded-2xl px-4 py-2.5"
-          style={{ background: c.card, border: `1px solid ${c.border}` }}
-        >
-          <div className="flex items-center gap-3 min-w-0">
-            <Button c={c} variant="secondary" className="px-3 py-1.5 text-xs" onClick={backToLibrary}>
-              ← 返回播客库
-            </Button>
-            <div className="min-w-0 flex items-center gap-2">
-              <span
-                className="rounded-md px-2 py-0.5 text-[11px] font-bold zen-tnum shrink-0"
-                style={{ background: c.accentDim, color: c.accent }}
-              >
-                EP {String(selectedMeta.number).padStart(3, "0")}
-              </span>
-              <h1 className="text-sm md:text-base font-semibold truncate" style={{ color: c.fg }}>
-                {selectedMeta.title}
-              </h1>
-              <span className="hidden sm:inline text-xs zen-tnum shrink-0" style={{ color: c.fgDim }}>
-                · 约 {selectedMeta.estimatedMinutes} 分钟 · {selectedMeta.wordCount} 词
-              </span>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-2 flex-wrap">
-            <button
-              type="button"
-              onClick={() => toggleCompleted(selectedMeta.id)}
-              className="rounded-lg px-2.5 py-1 text-xs font-medium cursor-pointer transition-colors"
-              style={{
-                background: completedIds.has(selectedMeta.id) ? c.successDim : c.inputBg,
-                color: completedIds.has(selectedMeta.id) ? c.success : c.fgMuted,
-                border: `1px solid ${c.border}`,
-              }}
-            >
-              {completedIds.has(selectedMeta.id) ? "✓ 已听完" : "标记听完"}
-            </button>
-            {prevEp && (
-              <Button c={c} variant="ghost" className="px-2.5 py-1 text-xs" onClick={() => void openEpisode(prevEp)}>
-                上一集
-              </Button>
-            )}
-            {nextEp && (
-              <Button c={c} variant="ghost" className="px-2.5 py-1 text-xs" onClick={() => void openEpisode(nextEp)}>
-                下一集
-              </Button>
-            )}
+              第 {selectedMeta.number} 章
+            </span>
+            <h1 className="text-sm md:text-base font-semibold truncate" style={{ color: c.fg }} lang="en">
+              {selectedMeta.title}
+            </h1>
+            <span className="hidden sm:inline text-xs zen-tnum shrink-0" style={{ color: c.fgDim }}>
+              · {activeIdx + 1}/{episodes.length} · 约 {selectedMeta.estimatedMinutes} 分钟
+            </span>
           </div>
         </div>
-      )}
+
+        <div className="flex items-center gap-2 flex-wrap">
+          <button
+            type="button"
+            onClick={() => toggleCompleted(selectedMeta.id)}
+            className="rounded-lg px-2.5 py-1 text-xs font-medium cursor-pointer transition-colors"
+            style={{
+              background: completedIds.has(selectedMeta.id) ? c.successDim : c.inputBg,
+              color: completedIds.has(selectedMeta.id) ? c.success : c.fgMuted,
+              border: `1px solid ${c.border}`,
+            }}
+          >
+            {completedIds.has(selectedMeta.id) ? "✓ 已听完" : "标记听完"}
+          </button>
+          <Button c={c} variant="ghost" className="px-2.5 py-1 text-xs" disabled={!prevEp} onClick={() => prevEp && void openEpisode(prevEp)}>
+            上一章
+          </Button>
+          <Button c={c} variant="ghost" className="px-2.5 py-1 text-xs" disabled={!nextEp} onClick={() => nextEp && void openEpisode(nextEp)}>
+            下一章
+          </Button>
+        </div>
+      </div>
 
       {error && (
         <p className="text-xs px-3 py-2 rounded-xl" style={{ background: c.dangerDim, color: c.danger }}>
@@ -670,123 +685,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         </p>
       )}
 
-      {!selectedMeta ? (
-        <div className="space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="w-full sm:w-80">
-              <SearchField
-                c={c}
-                label="搜索播客分集"
-                value={search}
-                onChange={setSearch}
-                placeholder="搜索集数或话题，如 weekend, hotel..."
-              />
-            </div>
-            <div className="flex items-center gap-1.5">
-              {(
-                [
-                  { id: "all", label: `全部 (${episodes.length})` },
-                  { id: "unheard", label: "未听" },
-                  { id: "done", label: `已听完 (${completedIds.size})` },
-                ] as const
-              ).map((tab) => (
-                <FilterChip
-                  key={tab.id}
-                  c={c}
-                  active={filter === tab.id}
-                  onClick={() => setFilter(tab.id)}
-                >
-                  {tab.label}
-                </FilterChip>
-              ))}
-            </div>
-          </div>
-
-          {loading ? (
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {[1, 2, 3, 4, 5, 6].map((n) => (
-                <div
-                  key={n}
-                  className="h-28 rounded-2xl animate-pulse"
-                  style={{ background: c.card, border: `1px solid ${c.border}` }}
-                />
-              ))}
-            </div>
-          ) : filteredEpisodes.length === 0 ? (
-            <Card c={c} className="p-10 text-center">
-              <p className="text-sm" style={{ color: c.fgMuted }}>
-                没有找到匹配的播客分集。
-              </p>
-            </Card>
-          ) : (
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {filteredEpisodes.map((ep) => {
-                const isDone = completedIds.has(ep.id);
-                const isLast = lastId === ep.id;
-                return (
-                  <button
-                    key={ep.id}
-                    type="button"
-                    onClick={() => void openEpisode(ep)}
-                    className="group text-left rounded-2xl p-4 transition-all duration-200 hover:-translate-y-0.5 cursor-pointer flex flex-col justify-between gap-3"
-                    style={{
-                      background: c.card,
-                      border: `1px solid ${isLast ? c.accent : c.border}`,
-                      boxShadow: "var(--shadow-card)",
-                    }}
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <span
-                        className="rounded-md px-2 py-0.5 text-[11px] font-bold zen-tnum"
-                        style={{ background: c.accentDim, color: c.accent }}
-                      >
-                        EP {String(ep.number).padStart(3, "0")}
-                      </span>
-                      <div className="flex items-center gap-1.5">
-                        {isLast && (
-                          <span
-                            className="rounded-md px-2 py-0.5 text-[11px] font-medium"
-                            style={{ background: c.inputBg, color: c.accent }}
-                          >
-                            上次收听
-                          </span>
-                        )}
-                        {isDone && (
-                          <span
-                            className="rounded-md px-2 py-0.5 text-[11px] font-medium"
-                            style={{ background: c.successDim, color: c.success }}
-                          >
-                            ✓ 已听完
-                          </span>
-                        )}
-                      </div>
-                    </div>
-
-                    <p
-                      className="text-sm font-semibold leading-snug line-clamp-2"
-                      style={{ color: c.fg }}
-                      lang="en"
-                    >
-                      {ep.title}
-                    </p>
-
-                    <div className="flex items-center justify-between text-xs zen-tnum" style={{ color: c.fgDim }}>
-                      <span>
-                        约 {ep.estimatedMinutes} 分钟 · {ep.wordCount} 词
-                        {ep.size > 0 ? ` · ${formatMB(ep.size)}` : ""}
-                      </span>
-                      <span className="group-hover:translate-x-0.5 transition-transform" style={{ color: c.accent }}>
-                        收听 →
-                      </span>
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
-          )}
-        </div>
-      ) : (
-        <div className="zen-page-enter -mx-4 -my-5 flex h-[calc(100dvh-3.5rem)] min-h-0 items-stretch justify-center overflow-hidden px-3 py-3 md:-mx-7 md:-my-6 md:px-6 md:py-4 lg:px-8">
+      <div className="zen-page-enter -mx-4 -my-5 flex h-[calc(100dvh-3.5rem)] min-h-0 items-stretch justify-center overflow-hidden px-3 py-3 md:-mx-7 md:-my-6 md:px-6 md:py-4 lg:px-8">
           <div
             ref={spreadCardRef}
             className="relative flex min-h-0 w-full max-w-3xl flex-col gap-3 self-stretch lg:max-w-[1576px]"
@@ -1094,15 +993,92 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                 page={spreadPage}
                 total={spreadLayout.totalSpreads}
                 onPrev={() => turnSpread("prev")}
-                onNext={() => turnSpread("next")}
+                onNext={() => (spreadPage < spreadLayout.totalSpreads - 1 ? turnSpread("next") : nextEp && void openEpisode(nextEp))}
                 prevDisabled={spreadPage === 0}
-                nextDisabled={spreadPage >= spreadLayout.totalSpreads - 1}
+                nextDisabled={spreadPage >= spreadLayout.totalSpreads - 1 && !nextEp}
+                nextLabel={spreadPage < spreadLayout.totalSpreads - 1 ? "下一页 →" : "下一章 →"}
+                nextSolid={spreadPage >= spreadLayout.totalSpreads - 1}
+                leftMark={`— ${spreadPage * 2 + 1} —`}
+                rightMark={spreadLayout.numCols > spreadPage * 2 + 1 ? `— ${spreadPage * 2 + 2} —` : undefined}
               />
             )}
             </div>
           </div>
         </div>
         </div>
+
+      {tocOpen && typeof document !== "undefined" && createPortal(
+        <div className="fixed inset-0 z-50">
+          <button type="button" className="absolute inset-0 cursor-pointer" style={{ background: "rgba(0,0,0,0.45)" }} aria-label="关闭目录" onClick={() => setTocOpen(false)} />
+          <aside
+            ref={tocDrawerRef}
+            className="absolute inset-y-0 left-0 w-[min(86vw,340px)] overflow-y-auto p-4"
+            style={{ background: c.card, borderRight: `1px solid ${c.border}` }}
+          >
+            <div className="mb-3 flex items-center justify-between">
+              <span className="text-sm font-semibold" style={{ color: c.fg }}>章节目录</span>
+              <button type="button" className="rounded-lg px-2 py-1 text-xs cursor-pointer" style={{ color: c.fgMuted }} onClick={() => setTocOpen(false)}>关闭</button>
+            </div>
+            <nav aria-label="播客章节目录">
+              <p className="px-1 pb-2 text-xs font-semibold tracking-[0.16em] uppercase" style={{ color: c.accent }}>
+                目录
+              </p>
+              <div className="space-y-1">
+                {volumes.map((volume) => {
+                  const open = openVolumes.has(volume.id);
+                  const containsCurrent = volume.chapters.some((chapter) => chapter.id === selectedMeta.id);
+                  return (
+                    <div key={volume.id}>
+                      <button
+                        type="button"
+                        aria-expanded={open}
+                        onClick={() => toggleVolume(volume.id)}
+                        className="flex w-full items-center gap-2 rounded-lg px-2 py-2 text-left text-sm font-semibold cursor-pointer"
+                        style={{ color: containsCurrent ? c.accent : c.fg }}
+                      >
+                        <span className="w-3 shrink-0 text-xs" style={{ color: c.fgMuted }}>{open ? "▾" : "▸"}</span>
+                        <span className="min-w-0 flex-1 truncate">{volume.name}</span>
+                        <span className="shrink-0 text-[11px] zen-tnum" style={{ color: c.fgMuted }}>{volume.chapters.length}</span>
+                      </button>
+                      {open && (
+                        <ul className="ml-3 border-l py-1" style={{ borderColor: c.borderSub }}>
+                          {volume.chapters.map((chapter) => {
+                            const isCurrent = chapter.id === selectedMeta.id;
+                            const isDone = completedIds.has(chapter.id);
+                            return (
+                              <li key={chapter.id}>
+                                <button
+                                  type="button"
+                                  data-podcast-current={isCurrent ? "true" : undefined}
+                                  title={chapter.title}
+                                  onClick={() => {
+                                    void openEpisode(chapter);
+                                    setTocOpen(false);
+                                  }}
+                                  className="flex w-full items-center gap-2 rounded-md px-2.5 py-1.5 text-left text-xs cursor-pointer"
+                                  style={{
+                                    color: isCurrent ? c.accent : c.fgSub,
+                                    background: isCurrent ? c.accentDim : "transparent",
+                                    fontWeight: isCurrent ? 600 : 400,
+                                  }}
+                                >
+                                  <span className="w-7 shrink-0 zen-tnum">{String(chapter.number).padStart(3, "0")}</span>
+                                  <span className="min-w-0 flex-1 truncate" lang="en">{chapter.title}</span>
+                                  {isDone && <span className="shrink-0" style={{ color: c.success }}>✓</span>}
+                                </button>
+                              </li>
+                            );
+                          })}
+                        </ul>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            </nav>
+          </aside>
+        </div>,
+        document.body,
       )}
 
       <VocabCardPopover
