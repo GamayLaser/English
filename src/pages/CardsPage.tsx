@@ -1,4 +1,5 @@
-import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { NavLink } from "react-router";
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { Button, Card, EmptyState, FilterChip, Modal, SearchField } from "../components/ui";
@@ -14,6 +15,7 @@ import {
   loadCategoryEntries,
   loadVocabIndex,
   loadVocabProgress,
+  prefetchCardImage,
   saveVocabBookmarks,
   saveVocabMastered,
   saveVocabSpeed,
@@ -300,11 +302,14 @@ function MasteredSvg() {
   );
 }
 
-function HighlightedSentence({ sentence, word }: { sentence: string; word: string }) {
-  const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  if (!escaped) return <>{sentence}</>;
-  const regex = new RegExp(`(\\b${escaped}\\b)`, "gi");
-  const parts = sentence.split(regex);
+const HighlightedSentence = memo(function HighlightedSentence({ sentence, word }: { sentence: string; word: string }) {
+  const parts = useMemo(() => {
+    const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    if (!escaped) return null;
+    const regex = new RegExp(`(\\b${escaped}\\b)`, "gi");
+    return sentence.split(regex);
+  }, [sentence, word]);
+  if (!parts) return <>{sentence}</>;
   return (
     <>
       {parts.map((part, i) =>
@@ -312,7 +317,7 @@ function HighlightedSentence({ sentence, word }: { sentence: string; word: strin
       )}
     </>
   );
-}
+});
 
 const VocabCardItem = memo(function VocabCardItem({
   item,
@@ -507,9 +512,11 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
 
   const [currentCategory, setCurrentCategory] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState("");
+  const deferredSearchQuery = useDeferredValue(searchQuery);
   const [sentenceTopic, setSentenceTopic] = useState("");
   const [activeFilter, setActiveFilter] = useState("all");
   const [visibleLimit, setVisibleLimit] = useState(PAGE_BATCH_SIZE);
+  const [printing, setPrinting] = useState(false);
   const loadMoreRef = useRef<HTMLDivElement | null>(null);
 
   const initial = useMemo(() => loadVocabProgress(), []);
@@ -606,7 +613,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const sentenceTopicGroups = useMemo(() => groupSentenceTopics(sentenceTopics), [sentenceTopics]);
 
   const filteredCards = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
+    const q = deferredSearchQuery.trim().toLowerCase();
     return entries.filter((item) => {
       if (getEntryMode(item) !== mode) return false;
       if (mode === "sentence" && sentenceTopic && item.topic !== sentenceTopic) return false;
@@ -623,11 +630,11 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
         (item.pattern || "").toLowerCase().includes(q)
       );
     });
-  }, [entries, mode, sentenceTopic, activeFilter, bookmarked, mastered, searchQuery]);
+  }, [entries, mode, sentenceTopic, activeFilter, bookmarked, mastered, deferredSearchQuery]);
 
   useEffect(() => {
     setVisibleLimit(PAGE_BATCH_SIZE);
-  }, [mode, currentCategory, activeFilter, searchQuery, sentenceTopic]);
+  }, [mode, currentCategory, activeFilter, deferredSearchQuery, sentenceTopic]);
 
   const visibleCards = useMemo(
     () => filteredCards.slice(0, visibleLimit),
@@ -705,6 +712,14 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
 
   useEffect(() => {
     if (!flashcardOpen) return;
+    const nextCard = flashcardList[flashcardIndex + 1];
+    const prevCard = flashcardList[flashcardIndex - 1];
+    if (nextCard) prefetchCardImage(nextCard, cdnBaseUrl);
+    if (prevCard) prefetchCardImage(prevCard, cdnBaseUrl);
+  }, [flashcardOpen, flashcardIndex, flashcardList, cdnBaseUrl]);
+
+  useEffect(() => {
+    if (!flashcardOpen) return;
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") setFlashcardOpen(false);
       else if (e.key === " ") {
@@ -771,14 +786,31 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const activeQuiz = quizQuestions[quizIndex] ?? null;
   const quizFinished = quizOpen && quizQuestions.length > 0 && quizIndex >= quizQuestions.length;
 
+  useEffect(() => {
+    const onBeforePrint = () => setPrinting(true);
+    const onAfterPrint = () => setPrinting(false);
+    window.addEventListener("beforeprint", onBeforePrint);
+    window.addEventListener("afterprint", onAfterPrint);
+    return () => {
+      window.removeEventListener("beforeprint", onBeforePrint);
+      window.removeEventListener("afterprint", onAfterPrint);
+    };
+  }, []);
+
+  const handlePrint = () => {
+    flushSync(() => setPrinting(true));
+    window.print();
+  };
+
   const printSheets = useMemo(() => {
+    if (!printing) return [];
     const sheets: VocabEntry[][] = [];
     const perSheet = mode === "sentence" ? 8 : 16;
     for (let i = 0; i < filteredCards.length; i += perSheet) {
       sheets.push(filteredCards.slice(i, i + perSheet));
     }
     return sheets;
-  }, [filteredCards, mode]);
+  }, [printing, filteredCards, mode]);
 
   return (
     <div className="space-y-5 pb-8 zen-page-enter">
@@ -820,7 +852,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                 </div>
               </div>
               <div className="flex flex-wrap items-center gap-2">
-                <Button c={c} variant="secondary" onClick={() => window.print()}>
+                <Button c={c} variant="secondary" onClick={handlePrint}>
                   打印 A4
                 </Button>
                 <Button c={c} variant="secondary" onClick={cycleSpeed}>
@@ -1280,34 +1312,36 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
         ) : null}
       </Modal>
 
-      {/* A4 Print Sheets */}
-      <section className="print-only" aria-label="A4 vocabulary sheets">
-        {printSheets.map((sheet, idx) => (
-          <article key={idx} className="print-sheet">
-            <header className="print-sheet-header">
-              <span>{meta.title}</span>
-              <span>
-                {idx + 1} / {printSheets.length}
-              </span>
-            </header>
-            <div className={mode === "sentence" ? "print-grid-sentence" : "print-grid-card"}>
-              {sheet.map((item) => (
-                <div key={item.id} className="print-cell">
-                  {item.entryType !== "sentence" && (
-                    <img
-                      src={getCardImageUrl(item, cdnBaseUrl)}
-                      alt={item.word}
-                      className="print-cell-img"
-                    />
-                  )}
-                  <strong className="print-cell-word">{item.word}</strong>
-                  <span className="print-cell-def">{item.definition}</span>
-                </div>
-              ))}
-            </div>
-          </article>
-        ))}
-      </section>
+      {/* A4 Print Sheets (mounted only while printing to keep DOM light) */}
+      {printing && (
+        <section className="print-only" aria-label="A4 vocabulary sheets">
+          {printSheets.map((sheet, idx) => (
+            <article key={idx} className="print-sheet">
+              <header className="print-sheet-header">
+                <span>{meta.title}</span>
+                <span>
+                  {idx + 1} / {printSheets.length}
+                </span>
+              </header>
+              <div className={mode === "sentence" ? "print-grid-sentence" : "print-grid-card"}>
+                {sheet.map((item) => (
+                  <div key={item.id} className="print-cell">
+                    {item.entryType !== "sentence" && (
+                      <img
+                        src={getCardImageUrl(item, cdnBaseUrl)}
+                        alt={item.word}
+                        className="print-cell-img"
+                      />
+                    )}
+                    <strong className="print-cell-word">{item.word}</strong>
+                    <span className="print-cell-def">{item.definition}</span>
+                  </div>
+                ))}
+              </div>
+            </article>
+          ))}
+        </section>
+      )}
     </div>
   );
 }

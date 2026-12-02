@@ -4,6 +4,7 @@ import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import { Button, Card } from "../components/ui";
 import { addUserChunk, loadUserChunks } from "../features/chunks/chunksStore";
+import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { resolveMediaUrl } from "../features/media/mediaUrl";
 import { flushPlaybackPosition, formatPlaybackClock, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
@@ -180,6 +181,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const recorderRef = useRef<MediaRecorder | null>(null);
   const recordAudioRef = useRef<HTMLAudioElement | null>(null);
   const compareTimerRef = useRef<number | null>(null);
+  const pendingSeekSecRef = useRef<number | null>(null);
+  const skipNextAutoScrollRef = useRef(false);
 
   useEffect(() => {
     return () => {
@@ -269,6 +272,10 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }, [speed, videoSrc]);
 
   useEffect(() => {
+    if (skipNextAutoScrollRef.current) {
+      skipNextAutoScrollRef.current = false;
+      return;
+    }
     if (activeCueIndex >= 0 && activeLineRef.current) {
       activeLineRef.current.scrollIntoView({ block: "nearest", behavior: "smooth" });
     }
@@ -279,7 +286,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     if (!el) return;
     const t = el.currentTime;
     if (activeShowIdRef.current) rememberPlaybackPosition(`show:${activeShowIdRef.current}`, t);
-    const idx = cues.findIndex((cue) => t >= cue.startSec && t <= cue.endSec);
+    const idx = findCueIndexAtTime(cues, t);
     if (idx !== activeCueIndexRef.current) {
       activeCueIndexRef.current = idx;
       setActiveCueIndex(idx);
@@ -294,13 +301,21 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     (cue: SubtitleCue) => {
       const el = videoRef.current;
       if (!el) return;
+      skipNextAutoScrollRef.current = true;
       setLockedCue(cue);
-      const idx = cues.findIndex((cItem) => cItem.id === cue.id);
-      if (idx >= 0) {
-        activeCueIndexRef.current = idx;
-        setActiveCueIndex(idx);
+      const idx = findCueIndexAtTime(cues, cue.startSec + 0.001);
+      const resolvedIdx = idx >= 0 ? idx : cues.findIndex((cItem) => cItem.id === cue.id);
+      if (resolvedIdx >= 0) {
+        activeCueIndexRef.current = resolvedIdx;
+        setActiveCueIndex(resolvedIdx);
       }
-      el.currentTime = cue.startSec + 0.01;
+      const targetSec = cue.startSec + 0.01;
+      if (el.readyState >= 1) {
+        pendingSeekSecRef.current = null;
+        el.currentTime = targetSec;
+      } else {
+        pendingSeekSecRef.current = targetSec;
+      }
       void el.play().catch(() => {});
     },
     [cues],
@@ -415,6 +430,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   async function selectShow(item: ShowItem) {
     flushPlaybackPosition();
+    pendingSeekSecRef.current = null;
     activeShowIdRef.current = item.id;
     const saved = loadPlaybackPosition(`show:${item.id}`);
     setResumeNote(saved > 1 ? `从 ${formatPlaybackClock(saved)} 继续` : "");
@@ -566,6 +582,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             >
               <video
                 ref={videoRef}
+                preload="auto"
                 src={videoSrc}
                 controls
                 onLoadedMetadata={(e) => {
@@ -573,6 +590,12 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   if (videoWidth > 0 && videoHeight > 0) {
                     const h = cropBottom > 0 ? videoHeight * (1 - cropBottom) : videoHeight;
                     setVideoAspect(`${videoWidth} / ${h}`);
+                  }
+                  const pendingSeek = pendingSeekSecRef.current;
+                  if (pendingSeek !== null) {
+                    pendingSeekSecRef.current = null;
+                    e.currentTarget.currentTime = pendingSeek;
+                    return;
                   }
                   const saved = loadPlaybackPosition(`show:${activeShowIdRef.current}`);
                   if (saved > 1 && (!Number.isFinite(duration) || saved < duration - 1)) {
@@ -922,6 +945,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                           src={item.posterUrl}
                           alt={item.title}
                           loading="lazy"
+                          decoding="async"
                           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                         />
                       ) : (

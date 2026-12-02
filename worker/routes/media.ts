@@ -18,7 +18,7 @@ const MIME: Record<string, string> = {
   mov: "video/quicktime",
 };
 
-function resolveMediaFile(root: string, key: string): string | null {
+async function resolveMediaFile(root: string, key: string): Promise<{ filePath: string; size: number } | null> {
   const [type, ...rest] = key.split("/");
   if (!type || rest.length === 0) return null;
   const relatives = type === "cards"
@@ -28,7 +28,12 @@ function resolveMediaFile(root: string, key: string): string | null {
   for (const relative of relatives) {
     const full = path.resolve(rootResolved, relative);
     if (full !== rootResolved && !full.startsWith(rootResolved + path.sep)) continue;
-    if (fs.existsSync(full) && fs.statSync(full).isFile()) return full;
+    try {
+      const stat = await fs.promises.stat(full);
+      if (stat.isFile()) return { filePath: full, size: stat.size };
+    } catch {
+      // Try next candidate path.
+    }
   }
   return null;
 }
@@ -56,10 +61,10 @@ export async function handleMedia(c: Context<{ Bindings: Env }>): Promise<Respon
     return c.json({ error: "Invalid path" }, 400);
   }
 
-  const filePath = resolveMediaFile(c.env.MEDIA_ROOT, key);
-  if (!filePath) return c.json({ error: "Not Found" }, 404);
+  const resolved = await resolveMediaFile(c.env.MEDIA_ROOT, key);
+  if (!resolved) return c.json({ error: "Not Found" }, 404);
 
-  const size = fs.statSync(filePath).size;
+  const { filePath, size } = resolved;
   const headers = new Headers();
   headers.set("Content-Type", MIME[ext]);
   headers.set("Accept-Ranges", "bytes");
@@ -81,6 +86,14 @@ export async function handleMedia(c: Context<{ Bindings: Env }>): Promise<Respon
   const status = parsed ? 206 : 200;
   if (c.req.method === "HEAD") return new Response(null, { status, headers });
 
-  const stream = fs.createReadStream(filePath, { start, end });
+  const stream = fs.createReadStream(filePath, { start, end, highWaterMark: 256 * 1024 });
+  const signal = c.req.raw.signal;
+  if (signal) {
+    if (signal.aborted) {
+      stream.destroy();
+    } else {
+      signal.addEventListener("abort", () => stream.destroy(), { once: true });
+    }
+  }
   return new Response(Readable.toWeb(stream) as ReadableStream, { status, headers });
 }

@@ -30,59 +30,160 @@ export function dialogueLines(item: VocabEntry): string[] {
 }
 
 let indexCache: VocabCategoryMeta[] | null = null;
+let indexPromise: Promise<VocabCategoryMeta[]> | null = null;
 const categoryCache = new Map<string, VocabEntry[]>();
+const categoryPromises = new Map<string, Promise<VocabEntry[]>>();
+let cardsCdnBase = "";
+
+export function setCardsBaseUrl(url: string): void {
+  cardsCdnBase = url.replace(/\/$/, "");
+}
+
+export function getCardsBaseUrl(): string {
+  return cardsCdnBase;
+}
 
 export async function loadVocabIndex(): Promise<VocabCategoryMeta[]> {
   if (indexCache) return indexCache;
-  const res = await fetch("/vocab-data/index.json");
-  if (!res.ok) throw new Error("无法加载词库目录");
-  indexCache = (await res.json()) as VocabCategoryMeta[];
-  return indexCache;
+  if (!indexPromise) {
+    indexPromise = fetch("/vocab-data/index.json")
+      .then(async (res) => {
+        if (!res.ok) throw new Error("无法加载词库目录");
+        const data = (await res.json()) as VocabCategoryMeta[];
+        indexCache = data;
+        return data;
+      })
+      .catch((err) => {
+        indexPromise = null;
+        throw err;
+      });
+  }
+  return indexPromise;
 }
 
 export async function loadCategoryEntries(categoryId: string): Promise<VocabEntry[]> {
   const cached = categoryCache.get(categoryId);
   if (cached) return cached;
-  const res = await fetch(`/vocab-data/categories/${encodeURIComponent(categoryId)}.json`);
-  if (!res.ok) throw new Error(`无法加载分类 ${categoryId}`);
-  const list = (await res.json()) as VocabEntry[];
-  categoryCache.set(categoryId, list);
-  return list;
+  let pending = categoryPromises.get(categoryId);
+  if (!pending) {
+    pending = fetch(`/vocab-data/categories/${encodeURIComponent(categoryId)}.json`)
+      .then(async (res) => {
+        if (!res.ok) throw new Error(`无法加载分类 ${categoryId}`);
+        const list = (await res.json()) as VocabEntry[];
+        categoryCache.set(categoryId, list);
+        return list;
+      })
+      .finally(() => {
+        categoryPromises.delete(categoryId);
+      });
+    categoryPromises.set(categoryId, pending);
+  }
+  return pending;
 }
 
 let catalogCache: VocabEntry[] | null = null;
+let catalogPromise: Promise<VocabEntry[]> | null = null;
 
 export async function loadAllVocabEntries(categories: VocabCategoryMeta[]): Promise<VocabEntry[]> {
-  const wordCategories = categories.filter((category) => category.count > 0 && category.group !== "sentence");
-  if (!catalogCache) {
-    const catalogRes = await fetch("/vocab-data/catalog.json");
-    if (catalogRes.ok) catalogCache = (await catalogRes.json()) as VocabEntry[];
-  }
   if (catalogCache) return catalogCache;
-  const lists = await Promise.all(wordCategories.map((category) => loadCategoryEntries(category.id)));
-  return lists.flat();
+  if (!catalogPromise) {
+    const wordCategories = categories.filter((category) => category.count > 0 && category.group !== "sentence");
+    catalogPromise = (async () => {
+      try {
+        const catalogRes = await fetch("/vocab-data/catalog.json");
+        if (catalogRes.ok) {
+          catalogCache = (await catalogRes.json()) as VocabEntry[];
+          return catalogCache;
+        }
+      } catch {
+        // Fall back to loading per-category files below.
+      }
+      const lists = await Promise.all(wordCategories.map((category) => loadCategoryEntries(category.id)));
+      return lists.flat();
+    })().catch((err) => {
+      catalogPromise = null;
+      throw err;
+    });
+  }
+  return catalogPromise;
 }
 
-export function getCardImageUrl(item: VocabEntry, cdnBaseUrl = ""): string {
+export function getCardImageUrl(item: VocabEntry, cdnBaseUrl = cardsCdnBase): string {
   const imageId = item.imageId || item.id;
-  const base = cdnBaseUrl.replace(/\/$/, "");
+  const base = (cdnBaseUrl || cardsCdnBase).replace(/\/$/, "");
   if (base) return `${base}/${encodeURIComponent(imageId)}.webp`;
   return `/api/media/cards/${encodeURIComponent(imageId)}.webp`;
 }
 
-function pickEnglishVoice(): SpeechSynthesisVoice | undefined {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return undefined;
-  const voices = window.speechSynthesis.getVoices();
+const prefetchedImageUrls = new Set<string>();
+
+export function prefetchCardImage(item: VocabEntry, cdnBaseUrl = cardsCdnBase): void {
+  if (typeof window === "undefined" || item.entryType === "sentence") return;
+  const url = getCardImageUrl(item, cdnBaseUrl);
+  if (prefetchedImageUrls.has(url)) return;
+  if (prefetchedImageUrls.size > 400) prefetchedImageUrls.clear();
+  prefetchedImageUrls.add(url);
+  const img = new Image();
+  img.decoding = "async";
+  img.src = url;
+}
+
+let cachedVoice: SpeechSynthesisVoice | null | undefined;
+let speechTimer: number | undefined;
+let speechActiveReject: ((err: Error) => void) | null = null;
+
+function selectPreferredEnglishVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | null {
+  if (!voices.length) return null;
+  // Local OS voices speak in <50ms; remote "Natural"/"Google" voices incur 0.6–3s cloud TTS latency per click.
+  const localEnUs = voices.filter((v) => v.localService && v.lang.startsWith("en-US"));
+  const localEn = voices.filter((v) => v.localService && v.lang.startsWith("en"));
+  const remoteEnUs = voices.filter((v) => v.lang.startsWith("en-US"));
+  const remoteEn = voices.filter((v) => v.lang.startsWith("en"));
+
+  const pickBest = (list: SpeechSynthesisVoice[]) =>
+    list.find((v) => /samantha|aria|jenny|guy|zira|david|mark|daniel/i.test(v.name)) || list[0];
+
   return (
-    voices.find((v) => v.lang.startsWith("en-US") && /natural|google|samantha/i.test(v.name)) ||
-    voices.find((v) => v.lang.startsWith("en-US")) ||
-    voices.find((v) => v.lang.startsWith("en"))
+    (localEnUs.length ? pickBest(localEnUs) : undefined) ||
+    (localEn.length ? pickBest(localEn) : undefined) ||
+    (remoteEnUs.length ? pickBest(remoteEnUs) : undefined) ||
+    (remoteEn.length ? pickBest(remoteEn) : undefined) ||
+    null
   );
 }
 
+function getEnglishVoice(): SpeechSynthesisVoice | undefined {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return undefined;
+  if (cachedVoice !== undefined) return cachedVoice ?? undefined;
+  const voices = window.speechSynthesis.getVoices();
+  if (!voices.length) return undefined;
+  cachedVoice = selectPreferredEnglishVoice(voices);
+  return cachedVoice ?? undefined;
+}
+
+if (typeof window !== "undefined" && "speechSynthesis" in window) {
+  const synth = window.speechSynthesis;
+  const warmVoices = () => {
+    const voices = synth.getVoices();
+    if (voices.length) {
+      cachedVoice = selectPreferredEnglishVoice(voices);
+    }
+  };
+  warmVoices();
+  synth.addEventListener?.("voiceschanged", warmVoices);
+}
+
 export function stopBrowserSpeech(): void {
+  if (speechTimer !== undefined && typeof window !== "undefined") {
+    window.clearTimeout(speechTimer);
+    speechTimer = undefined;
+  }
+  if (speechActiveReject) {
+    speechActiveReject = null;
+  }
   if (typeof window !== "undefined" && "speechSynthesis" in window) {
-    window.speechSynthesis.cancel();
+    const synth = window.speechSynthesis;
+    if (synth.speaking || synth.pending) synth.cancel();
   }
 }
 
@@ -92,16 +193,48 @@ export function playBrowserSpeech(text: string, rate = 1.0): Promise<void> {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) {
     return Promise.reject(new Error("当前浏览器不支持语音朗读。"));
   }
-  window.speechSynthesis.cancel();
+  const synth = window.speechSynthesis;
+  if (speechTimer !== undefined) {
+    window.clearTimeout(speechTimer);
+    speechTimer = undefined;
+  }
+  const needsCancel = synth.speaking || synth.pending;
+  if (needsCancel) synth.cancel();
+  if (synth.paused) synth.resume();
+
   return new Promise((resolve, reject) => {
-    const utterance = new SpeechSynthesisUtterance(content);
-    const preferred = pickEnglishVoice();
-    if (preferred) utterance.voice = preferred;
-    utterance.lang = preferred?.lang || "en-US";
-    utterance.rate = rate;
-    utterance.onend = () => resolve();
-    utterance.onerror = () => reject(new Error("朗读失败，请重试。"));
-    window.speechSynthesis.speak(utterance);
+    speechActiveReject = reject;
+    const speakNow = () => {
+      const utterance = new SpeechSynthesisUtterance(content);
+      const preferred = getEnglishVoice();
+      if (preferred) utterance.voice = preferred;
+      utterance.lang = preferred?.lang || "en-US";
+      utterance.rate = rate;
+      utterance.onend = () => {
+        if (speechActiveReject === reject) speechActiveReject = null;
+        resolve();
+      };
+      utterance.onerror = (event) => {
+        if (speechActiveReject === reject) speechActiveReject = null;
+        if (event.error === "canceled" || event.error === "interrupted") {
+          resolve();
+          return;
+        }
+        reject(new Error("朗读失败，请重试。"));
+      };
+      synth.speak(utterance);
+    };
+
+    // Calling cancel() and speak() synchronously in Chromium on Windows can stall the speech queue;
+    // only yield a brief tick when cancelling active speech, otherwise speak synchronously on click.
+    if (needsCancel) {
+      speechTimer = window.setTimeout(() => {
+        speechTimer = undefined;
+        speakNow();
+      }, 20);
+    } else {
+      speakNow();
+    }
   });
 }
 

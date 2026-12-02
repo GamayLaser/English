@@ -1,8 +1,9 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
+import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import { addUserChunk, loadUserChunks } from "../features/chunks/chunksStore";
+import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features/media/mediaKeys";
 import { flushPlaybackPosition, formatPlaybackClock, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { PLAYBACK_RATES, nextPlaybackRate } from "../features/media/playbackRates";
@@ -40,6 +41,67 @@ function formatAudioClock(sec: number): string {
   }
   return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
+
+const PodcastCueRow = memo(function PodcastCueRow({
+  text,
+  cue,
+  active,
+  seekArmed,
+  fontSize,
+  lineHeight,
+  c,
+  vocabMatcher,
+  vocabMastered,
+  activeLineRef,
+  onJumpCue,
+  onOpenVocab,
+}: {
+  text: string;
+  cue: PodcastCue | null;
+  active: boolean;
+  seekArmed: boolean;
+  fontSize: number;
+  lineHeight: number;
+  c: ThemeColors;
+  vocabMatcher: VocabMatcher | null;
+  vocabMastered: Set<string>;
+  activeLineRef?: RefObject<HTMLParagraphElement | null>;
+  onJumpCue: (cue: PodcastCue) => void;
+  onOpenVocab: (entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => void;
+}) {
+  return (
+    <div
+      data-audio-cue={cue ? cue.id : undefined}
+      className={`select-text group relative ${active ? "novel-cue-active" : ""}`}
+      style={active ? { background: c.accentDim, borderRadius: 6 } : undefined}
+    >
+      <p
+        ref={activeLineRef}
+        lang="en"
+        onClick={cue && seekArmed ? (event) => {
+          if (event.target instanceof HTMLElement && event.target.closest("button")) return;
+          const selection = window.getSelection();
+          if (selection && !selection.isCollapsed) return;
+          onJumpCue(cue);
+        } : undefined}
+        className={cue && seekArmed ? "cursor-pointer" : undefined}
+        style={{
+          color: c.fg,
+          fontFamily: READING_FONT_FAMILY,
+          fontSize: `${fontSize}px`,
+          lineHeight,
+        }}
+      >
+        <VocabLinkedText
+          text={text}
+          matcher={vocabMatcher}
+          excludedIds={vocabMastered}
+          onOpen={onOpenVocab}
+        />
+      </p>
+    </div>
+  );
+});
 
 export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [episodes, setEpisodes] = useState<PodcastEpisodeMeta[]>([]);
@@ -430,7 +492,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       void audioRef.current.play().catch(() => { });
       return;
     }
-    const idx = cues.findIndex((cue) => t >= cue.startSec && t <= cue.endSec);
+    const idx = findCueIndexAtTime(cues, t);
     if (idx !== activeCueIndexRef.current) {
       activeCueIndexRef.current = idx;
       setActiveCueIndex(idx);
@@ -485,46 +547,31 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     return groups;
   }, [episodes]);
 
-  function renderReadingLine(key: string, text: string, cue: PodcastCue | null, active: boolean) {
-    return (
-      <div
-        key={key}
-        data-audio-cue={cue ? cue.id : undefined}
-        className={`select-text group relative ${active ? "novel-cue-active" : ""}`}
-        style={active ? { background: c.accentDim, borderRadius: 6 } : undefined}
-      >
-        <p
-          ref={active ? activeLineRef : undefined}
-          lang="en"
-          onClick={cue && seekArmed ? (event) => {
-            if (event.target instanceof HTMLElement && event.target.closest("button")) return;
-            const selection = window.getSelection();
-            if (selection && !selection.isCollapsed) return;
-            jumpToCue(cue);
-          } : undefined}
-          className={cue && seekArmed ? "cursor-pointer" : undefined}
-          style={{
-            color: c.fg,
-            fontFamily: READING_FONT_FAMILY,
-            fontSize: `${fontStyle.size}px`,
-            lineHeight: fontStyle.lineHeight,
-          }}
-        >
-          <VocabLinkedText
-            text={text}
-            matcher={showVocabHints ? vocabMatcher : null}
-            excludedIds={vocabMastered}
-            onOpen={openVocabCard}
-          />
-        </p>
-      </div>
-    );
-  }
+  const activeMatcher = showVocabHints ? vocabMatcher : null;
 
   function renderTranscriptBody() {
     if (groupedCues.length > 0) {
       return groupedCues.flatMap((group) =>
-        group.items.map(({ cue, index }) => renderReadingLine(cue.id, cue.text, cue, index === activeCueIndex)),
+        group.items.map(({ cue, index }) => {
+          const active = index === activeCueIndex;
+          return (
+            <PodcastCueRow
+              key={cue.id}
+              text={cue.text}
+              cue={cue}
+              active={active}
+              seekArmed={seekArmed}
+              fontSize={fontStyle.size}
+              lineHeight={fontStyle.lineHeight}
+              c={c}
+              vocabMatcher={activeMatcher}
+              vocabMastered={vocabMastered}
+              activeLineRef={active ? activeLineRef : undefined}
+              onJumpCue={jumpToCue}
+              onOpenVocab={openVocabCard}
+            />
+          );
+        }),
       );
     }
     const blocks = episode ? mergePodcastParagraphIndices(episode.paragraphs) : [];
@@ -535,7 +582,22 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
           .map((line) => line.trim())
           .filter(Boolean),
       );
-      return lines.map((line, lineIndex) => renderReadingLine(`${indices.join("-")}-${lineIndex}`, line, null, false));
+      return lines.map((line, lineIndex) => (
+        <PodcastCueRow
+          key={`${indices.join("-")}-${lineIndex}`}
+          text={line}
+          cue={null}
+          active={false}
+          seekArmed={seekArmed}
+          fontSize={fontStyle.size}
+          lineHeight={fontStyle.lineHeight}
+          c={c}
+          vocabMatcher={activeMatcher}
+          vocabMastered={vocabMastered}
+          onJumpCue={jumpToCue}
+          onOpenVocab={openVocabCard}
+        />
+      ));
     });
   }
 
@@ -663,7 +725,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             <audio
               key={episode.id}
               ref={audioRef}
-              preload="metadata"
+              preload="auto"
               src={episode.audioUrl}
               onLoadedMetadata={(e) => {
                 const duration = e.currentTarget.duration;

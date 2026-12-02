@@ -1,8 +1,8 @@
-import { useEffect, useMemo, useState, type MouseEvent } from "react";
+import { memo, useMemo, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { tokenizeVocabMatches, type VocabMatcher } from "../../features/vocab/vocabMatcher";
-import { getCardImageUrl, speakVocabText } from "../../features/vocab/vocabStore";
+import { getCardImageUrl, prefetchCardImage, speakVocabText } from "../../features/vocab/vocabStore";
 import type { ThemeColors } from "../../types";
 
 export type VocabCardAnchor = {
@@ -34,7 +34,7 @@ export function placeVocabCard(
   return { entry, x, y, above, contextSentence };
 }
 
-export function VocabLinkedText({
+export const VocabLinkedText = memo(function VocabLinkedText({
   text,
   matcher,
   excludedIds,
@@ -50,31 +50,34 @@ export function VocabLinkedText({
   onOpen: (entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => void;
 }) {
   const tokens = useMemo(
-    () => tokenizeVocabMatches(text, matcher, { excludedIds }),
-    [text, matcher, excludedIds],
+    () => tokenizeVocabMatches(text, matcher),
+    [text, matcher],
   );
   return (
     <>
-      {tokens.map((token, index) =>
-        token.entry ? (
+      {tokens.map((token, index) => {
+        const entry = token.entry;
+        const activeEntry = entry && !excludedIds?.has(entry.id) ? entry : undefined;
+        return activeEntry ? (
           <span
-            key={`${index}-${token.text}`}
+            key={index}
             className={hitClassName ?? "novel-vocab-hit"}
-            onClick={(event) => onOpen(token.entry!, event, text)}
+            onPointerEnter={() => prefetchCardImage(activeEntry)}
+            onClick={(event) => onOpen(activeEntry, event, text)}
           >
             {token.text}
           </span>
         ) : (
-          <span key={`${index}-plain`} className={className}>
+          <span key={index} className={className}>
             {token.text}
           </span>
-        ),
-      )}
+        );
+      })}
     </>
   );
-}
+});
 
-export function VocabCardPopover({
+const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
   c,
   card,
   bookmarked,
@@ -85,7 +88,7 @@ export function VocabCardPopover({
   onToggleMastered,
 }: {
   c: ThemeColors;
-  card: VocabCardAnchor | null;
+  card: VocabCardAnchor;
   bookmarked: boolean;
   mastered: boolean;
   cdnBaseUrl: string;
@@ -94,11 +97,7 @@ export function VocabCardPopover({
   onToggleMastered: (entryId: string) => void;
 }) {
   const [imgOk, setImgOk] = useState(true);
-  useEffect(() => {
-    setImgOk(true);
-  }, [card?.entry.id]);
-  if (!card || typeof document === "undefined") return null;
-  return createPortal(
+  return (
     <>
       <div className="fixed inset-0 z-[55]" onClick={onClose} aria-hidden="true" />
       <div
@@ -147,11 +146,13 @@ export function VocabCardPopover({
           </div>
         </div>
 
-        {imgOk && (
+        {imgOk && card.entry.entryType !== "sentence" && (
           <div className="w-full aspect-[4/3] overflow-hidden rounded-xl flex items-center justify-center">
             <img
               src={getCardImageUrl(card.entry, cdnBaseUrl)}
               alt={card.entry.word}
+              decoding="async"
+              fetchPriority="high"
               className="vocab-card-img"
               onError={() => setImgOk(false)}
             />
@@ -194,7 +195,42 @@ export function VocabCardPopover({
           )}
         </div>
       </div>
-    </>,
+    </>
+  );
+});
+
+export const VocabCardPopover = memo(function VocabCardPopover({
+  c,
+  card,
+  bookmarked,
+  mastered,
+  cdnBaseUrl,
+  onClose,
+  onToggleBookmark,
+  onToggleMastered,
+}: {
+  c: ThemeColors;
+  card: VocabCardAnchor | null;
+  bookmarked: boolean;
+  mastered: boolean;
+  cdnBaseUrl: string;
+  onClose: () => void;
+  onToggleBookmark: (entry: VocabEntry, contextSentence: string) => void;
+  onToggleMastered: (entryId: string) => void;
+}) {
+  if (!card || typeof document === "undefined") return null;
+  return createPortal(
+    <VocabCardPopoverBody
+      key={card.entry.id}
+      c={c}
+      card={card}
+      bookmarked={bookmarked}
+      mastered={mastered}
+      cdnBaseUrl={cdnBaseUrl}
+      onClose={onClose}
+      onToggleBookmark={onToggleBookmark}
+      onToggleMastered={onToggleMastered}
+    />,
     document.body,
   );
-}
+});

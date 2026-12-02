@@ -3,6 +3,7 @@ import { BrowserRouter, Link, Navigate, Outlet, Route, Routes, useNavigate } fro
 import type { UserProfile } from "@shared/schemas";
 import { setMediaBaseUrl } from "../features/media/mediaUrl";
 import { activatePrivateWorkspaceStorage, type WorkspaceStorageMode } from "../features/persistence/privateWorkspaceStore";
+import { setCardsBaseUrl } from "../features/vocab/vocabStore";
 import { api } from "../lib/api";
 import { buildTheme } from "../theme/palette";
 import type { Theme } from "../types";
@@ -69,28 +70,23 @@ export default function App() {
     let active = true;
     (async () => {
       let namespace = "dev-user";
-      try {
-        const res = await Promise.race([
+      const [me, health] = await Promise.all([
+        Promise.race([
           api.auth.me(),
           new Promise<never>((_, reject) => setTimeout(() => reject(new Error("timeout")), 4000)),
-        ]);
-        if (active && res.user) {
-          setUser(res.user);
-          namespace = res.user.id;
-        }
-      } catch {
-        // No account backend yet. Learning data stays on this device.
-      }
-      try {
-        const health = await Promise.race([
+        ]).catch(() => null),
+        Promise.race([
           api.health(),
           new Promise<never>((_, reject) => setTimeout(() => reject(new Error("timeout")), 3000)),
-        ]);
-        setMediaBaseUrl(health.mediaCdnUrl || "");
-      } catch {
-        setMediaBaseUrl("");
-      }
+        ]).catch(() => null),
+      ]);
       if (!active) return;
+      if (me?.user) {
+        setUser(me.user);
+        namespace = me.user.id;
+      }
+      setMediaBaseUrl(health?.mediaCdnUrl || "");
+      setCardsBaseUrl(health?.cardsCdnUrl || "");
       const mode = await activatePrivateWorkspaceStorage(namespace);
       if (active) setStorageMode(mode);
     })();

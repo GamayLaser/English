@@ -1,9 +1,10 @@
-﻿import { useEffect, useMemo, useRef, useState } from "react";
+import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishButton, EnglishEmptyState } from "../components/english/EnglishUi";
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { loadAiSettings } from "../features/english/aiSettings";
+import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { flushPlaybackPosition, formatPlaybackClock, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features/media/mediaKeys";
@@ -23,6 +24,7 @@ import { placeVocabCard, VocabCardPopover } from "../components/english/VocabCar
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher } from "../features/vocab/vocabMatcher";
 import {
   loadVocabProgress,
+  prefetchCardImage,
   saveVocabBookmarks,
   saveVocabMastered,
   speakVocabText,
@@ -34,6 +36,7 @@ import {
   loadReadingProgress,
   removeAnnotation,
   upsertAnnotation,
+  type ReadingParagraph,
   type ReadingProgress,
 } from "../features/reading/readingProgress";
 import { getLineSelection } from "../features/reading/readingSelection";
@@ -48,6 +51,132 @@ interface PendingSelection {
   x: number;
   y: number;
 }
+
+type RenderedSegment = {
+  text: string;
+  translation?: string;
+  vocabTokens?: ReturnType<typeof tokenizeVocabMatches>;
+};
+
+const NovelParagraphItem = memo(function NovelParagraphItem({
+  paragraph,
+  paragraphIndex,
+  matchingLineIds,
+  segments,
+  hasCue,
+  seekArmed,
+  isActiveCue,
+  fontSize,
+  lineHeight,
+  c,
+  vocabMastered,
+  activeLineRef,
+  onCaptureSelection,
+  onPlayCue,
+  onVocabHitClick,
+  onRemoveNote,
+}: {
+  paragraph: ReadingParagraph;
+  paragraphIndex: number;
+  matchingLineIds: string[];
+  segments: RenderedSegment[];
+  hasCue: boolean;
+  seekArmed: boolean;
+  isActiveCue: boolean;
+  fontSize: number;
+  lineHeight: number;
+  c: ThemeColors;
+  vocabMastered: Set<string>;
+  activeLineRef?: RefObject<HTMLParagraphElement | null>;
+  onCaptureSelection: (lineId: string, text: string) => void;
+  onPlayCue: (index: number) => void;
+  onVocabHitClick: (entry: VocabEntry, event: MouseEvent<HTMLSpanElement>, contextSentence: string) => void;
+  onRemoveNote: (lineIds: string[], selectedText: string, startIndex: number) => void;
+}) {
+  let sourceCursor = 0;
+  return (
+    <div
+      data-reading-line={paragraph.id}
+      data-audio-cue={hasCue ? String(paragraphIndex) : undefined}
+      onMouseUp={(event) => {
+        if (!(event.target instanceof HTMLElement && event.target.closest("button"))) {
+          onCaptureSelection(paragraph.id, paragraph.text);
+        }
+      }}
+      className={`select-text group relative ${isActiveCue ? "novel-cue-active" : ""}`}
+      style={isActiveCue ? { background: c.accentDim, borderRadius: 6 } : undefined}
+    >
+      <p
+        ref={activeLineRef}
+        onClick={hasCue && seekArmed ? (event) => {
+          if (event.target instanceof HTMLElement && event.target.closest("button")) return;
+          const selection = window.getSelection();
+          if (selection && !selection.isCollapsed) return;
+          onPlayCue(paragraphIndex);
+        } : undefined}
+        className={hasCue && seekArmed ? "cursor-pointer" : undefined}
+        style={{
+          color: c.fg,
+          fontFamily: READING_FONT_FAMILY,
+          fontSize: `${fontSize}px`,
+          lineHeight,
+        }}
+      >
+        {segments.map((segment, index) => {
+          const startIndex = paragraph.text.indexOf(segment.text, sourceCursor);
+          sourceCursor = startIndex + segment.text.length;
+          return segment.translation ? (
+            <span
+              key={`${segment.text}-${index}`}
+              data-reading-segment
+              data-reading-start={startIndex}
+              className="relative mx-0.5 inline-block align-baseline leading-none"
+            >
+              <span data-reading-original className="underline decoration-dotted underline-offset-4" style={{ textDecorationColor: c.accent }}>
+                {segment.text}
+              </span>
+              <span
+                className="group absolute left-1/2 top-[calc(100%+0.15rem)] inline-flex -translate-x-1/2 items-center whitespace-nowrap font-sans text-xs font-medium leading-none"
+                style={{ color: c.accent }}
+              >
+                <span>{segment.translation}</span>
+                <button
+                  type="button"
+                  onClick={() => onRemoveNote(matchingLineIds, segment.text, startIndex)}
+                  className="ml-1 grid size-3.5 place-items-center rounded-full text-[10px] opacity-0 transition-opacity group-hover:opacity-100 focus:opacity-100"
+                  style={{ background: c.card, border: `1px solid ${c.accent}`, color: c.accent }}
+                  aria-label={`删除 ${segment.text} 的释义`}
+                >
+                  ×
+                </button>
+              </span>
+            </span>
+          ) : (
+            <span key={`${segment.text}-${index}`} data-reading-segment data-reading-start={startIndex}>
+              {segment.vocabTokens
+                ? segment.vocabTokens.map((tok, tokIdx) => {
+                    const activeEntry = tok.entry && !vocabMastered.has(tok.entry.id) ? tok.entry : undefined;
+                    return activeEntry ? (
+                      <span
+                        key={tokIdx}
+                        className="novel-vocab-hit"
+                        onPointerEnter={() => prefetchCardImage(activeEntry)}
+                        onClick={(e) => onVocabHitClick(activeEntry, e, paragraph.text)}
+                      >
+                        {tok.text}
+                      </span>
+                    ) : (
+                      tok.text
+                    );
+                  })
+                : segment.text}
+            </span>
+          );
+        })}
+      </p>
+    </div>
+  );
+});
 
 export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const [novelIndex, setNovelIndex] = useState<NovelIndex | null>(null);
@@ -98,8 +227,12 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const audioUrlRef = useRef<string | null>(null);
-  const audioStopRef = useRef<(() => void) | null>(null);
-  const cueTickRef = useRef<number | null>(null);
+  const chapterRef = useRef<NovelChapterContent | null>(null);
+  chapterRef.current = chapter;
+  const audioRateRef = useRef(audioRate);
+  audioRateRef.current = audioRate;
+  const hasChapterAudioRef = useRef(false);
+  const skipNextAutoScrollRef = useRef(false);
   const tocDrawerRef = useRef<HTMLElement | null>(null);
   const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
   const articleScrollRef = useRef<HTMLDivElement | null>(null);
@@ -255,82 +388,117 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   const progressKey = activeMeta ? `novel:${activeMeta.id}` : "";
   const [progress, setProgress] = useState<ReadingProgress>({ summary: "", annotations: [], lastOpenedAt: 0 });
+  const progressKeyRef = useRef(progressKey);
+  progressKeyRef.current = progressKey;
+  const progressRef = useRef(progress);
+  progressRef.current = progress;
 
-  function stopAudio() {
-    audioStopRef.current?.();
-    audioStopRef.current = null;
-    if (cueTickRef.current !== null) {
-      window.clearInterval(cueTickRef.current);
-      cueTickRef.current = null;
+  const stopAudio = useCallback(() => {
+    const player = audioRef.current;
+    if (player) {
+      player.pause();
+      player.ontimeupdate = null;
+      player.onseeked = null;
+      player.onended = null;
+      player.onerror = null;
+      player.removeAttribute("src");
+      player.load();
+      audioRef.current = null;
     }
-    audioRef.current?.pause();
-    audioRef.current = null;
     if (audioUrlRef.current) URL.revokeObjectURL(audioUrlRef.current);
     audioUrlRef.current = null;
+    hasChapterAudioRef.current = false;
+    setAudioBusy(false);
     setPlayingAudio(false);
     setHasChapterAudio(false);
     setActiveCueIndex(-1);
-  }
+  }, []);
+
+  const syncCueFromPlayer = useCallback((player: HTMLAudioElement) => {
+    const currentChapter = chapterRef.current;
+    const cues = currentChapter?.cues;
+    if (!cues?.length) return;
+    const t = player.currentTime;
+    if (!player.paused && currentChapter?.id) {
+      rememberPlaybackPosition(`novel:${currentChapter.id}`, t);
+    }
+    const found = findCueIndexAtTime(cues, t, { inclusiveEnd: false });
+    if (found >= 0) {
+      setActiveCueIndex((prev) => (prev === found ? prev : found));
+    }
+  }, []);
+
+  const prepareChapterAudio = useCallback((data: NovelChapterContent): HTMLAudioElement | null => {
+    if (!data.audioUrl || !data.cues?.length) return null;
+    const existing = audioRef.current;
+    if (existing && audioUrlRef.current === data.audioUrl) return existing;
+
+    const player = new Audio(data.audioUrl);
+    player.preload = "auto";
+    player.playbackRate = audioRateRef.current;
+    player.ontimeupdate = () => syncCueFromPlayer(player);
+    player.onseeked = () => syncCueFromPlayer(player);
+    player.onplay = () => setPlayingAudio(true);
+    player.onpause = () => setPlayingAudio(false);
+    player.onended = () => {
+      setPlayingAudio(false);
+      setActiveCueIndex(-1);
+    };
+    player.onerror = () => {
+      setAudioMessage("本地音频播放失败，请刷新重试。");
+      stopAudio();
+    };
+    player.load();
+    audioRef.current = player;
+    audioUrlRef.current = data.audioUrl;
+    return player;
+  }, [stopAudio, syncCueFromPlayer]);
 
   /** Start (or jump within) the local chapter audio at a given cue index. */
-  function playCue(index: number, autoplay = true) {
-    const cues = chapter?.cues;
-    const audioUrl = chapter?.audioUrl;
+  const playCue = useCallback((index: number, autoplay = true) => {
+    const currentChapter = chapterRef.current;
+    const cues = currentChapter?.cues;
+    const audioUrl = currentChapter?.audioUrl;
     if (!seekArmedRef.current || !cues?.length || !audioUrl || index < 0 || index >= cues.length) return false;
     autoScrollPausedRef.current = false;
     if (autoScrollResumeTimerRef.current !== null) {
       window.clearTimeout(autoScrollResumeTimerRef.current);
       autoScrollResumeTimerRef.current = null;
     }
-    let player = audioRef.current;
-    if (!player) {
-      player = new Audio(audioUrl);
-      player.playbackRate = audioRate;
-      player.onended = () => {
-        setPlayingAudio(false);
-        setActiveCueIndex(-1);
-      };
-      player.onerror = () => {
-        setAudioMessage("本地音频播放失败，请刷新重试。");
-        stopAudio();
-      };
-      audioRef.current = player;
+    const player = audioRef.current ?? prepareChapterAudio(currentChapter);
+    if (!player) return false;
+    skipNextAutoScrollRef.current = true;
+    const targetSec = Math.max(0, cues[index].startSec);
+    if (player.readyState >= 1) {
+      player.currentTime = targetSec;
+    } else {
+      player.addEventListener("loadedmetadata", () => {
+        player.currentTime = targetSec;
+      }, { once: true });
     }
-    player.currentTime = Math.max(0, cues[index].startSec);
     setActiveCueIndex(index);
+    hasChapterAudioRef.current = true;
     setHasChapterAudio(true);
     if (autoplay) {
       void player.play().then(() => {
         setPlayingAudio(true);
-        startCueTracking();
       }).catch(() => setPlayingAudio(false));
     }
     return true;
-  }
-
-  /** Keep the highlighted cue in sync with playback position. */
-  function startCueTracking() {
-    if (cueTickRef.current !== null) return;
-    cueTickRef.current = window.setInterval(() => {
-      const player = audioRef.current;
-      const cues = chapter?.cues;
-      if (!player || player.paused || !cues?.length) return;
-      const t = player.currentTime;
-      if (chapter?.id) rememberPlaybackPosition(`novel:${chapter.id}`, t);
-      let found = -1;
-      for (let i = 0; i < cues.length; i += 1) {
-        if (t >= cues[i].startSec && t < cues[i].endSec) { found = i; break; }
-      }
-      if (found >= 0) setActiveCueIndex((prev) => (prev === found ? prev : found));
-    }, 200);
-  }
+  }, [prepareChapterAudio]);
 
   useEffect(() => {
     return registerSpacebarMedia(() => {
       const player = audioRef.current;
       if (!player || player.ended) return false;
       if (player.paused) {
-        void player.play().then(() => setPlayingAudio(true)).catch(() => {});
+        void player.play().then(() => {
+          seekArmedRef.current = true;
+          setSeekArmed(true);
+          hasChapterAudioRef.current = true;
+          setHasChapterAudio(true);
+          setPlayingAudio(true);
+        }).catch(() => {});
       } else {
         player.pause();
         setPlayingAudio(false);
@@ -360,8 +528,10 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     loadNovelChapter(activeMeta.file)
       .then((data) => {
         if (!active) return;
+        chapterRef.current = data;
         setChapter(data);
         setChapterState("ready");
+        prepareChapterAudio(data);
         articleScrollRef.current?.scrollTo({ top: 0, behavior: "smooth" });
       })
       .catch(() => {
@@ -370,7 +540,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     return () => {
       active = false;
     };
-  }, [loading, activeMeta?.id, chapterRetry]);
+  }, [loading, activeMeta?.id, chapterRetry, prepareChapterAudio, stopAudio]);
 
   useEffect(() => {
     document.documentElement.classList.toggle("novel-immersive", immersive);
@@ -387,6 +557,10 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     if (autoScrollPausedRef.current || activeCueIndex < 0) return;
+    if (skipNextAutoScrollRef.current) {
+      skipNextAutoScrollRef.current = false;
+      return;
+    }
     const el = activeLineRef.current;
     if (!el) return;
     if (dualSpreadActive && spreadLayout.width > 0) {
@@ -409,34 +583,77 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   const chapterRenderedParagraphs = useMemo(() => {
     const seenIds = new Set<string>();
-    const map = new Map<
-      string,
-      Array<{
-        text: string;
-        translation?: string;
-        vocabTokens?: ReturnType<typeof tokenizeVocabMatches>;
-      }>
-    >();
+    const map = new Map<string, { matchingLineIds: string[]; segments: RenderedSegment[] }>();
     for (const paragraph of paragraphs) {
       const matchingLineIds = [paragraph.id, ...paragraph.legacyLineIds];
       const notes = progress.annotations.filter((note) => matchingLineIds.includes(note.lineId));
       const segments = buildAnnotatedSegments(paragraph.text, notes);
-      map.set(
-        paragraph.id,
-        segments.map((seg) => ({
+      map.set(paragraph.id, {
+        matchingLineIds,
+        segments: segments.map((seg) => ({
           ...seg,
           vocabTokens:
             !seg.translation && showVocabHints && vocabMatcher
-              ? tokenizeVocabMatches(seg.text, vocabMatcher, {
-                  seenIds,
-                  excludedIds: vocabMastered,
-                })
+              ? tokenizeVocabMatches(seg.text, vocabMatcher, { seenIds })
               : undefined,
         })),
-      );
+      });
     }
     return map;
-  }, [paragraphs, progress.annotations, showVocabHints, vocabMatcher, vocabMastered]);
+  }, [paragraphs, progress.annotations, showVocabHints, vocabMatcher]);
+
+  const handleVocabHitClick = useCallback(
+    (entry: VocabEntry, event: MouseEvent<HTMLSpanElement>, contextSentence: string) => {
+      const card = placeVocabCard(entry, event, contextSentence);
+      if (!card) return;
+      setPending(null);
+      setActiveVocabCard(card);
+      speakVocabText(entry.audioText || entry.word, 0.95);
+    },
+    [],
+  );
+
+  const captureSelection = useCallback(async (lineId: string, sourceText: string) => {
+    const selection = window.getSelection();
+    const selectedRangeText = selection?.toString() ?? "";
+    const lineIdFor = (node: Node | null) => {
+      const element = node instanceof Element ? node : node?.parentElement;
+      return element?.closest<HTMLElement>("[data-reading-line]")?.dataset.readingLine ?? null;
+    };
+    const selectedText = getLineSelection(
+      { text: selectedRangeText, anchorLineId: lineIdFor(selection?.anchorNode ?? null), focusLineId: lineIdFor(selection?.focusNode ?? null) },
+      lineId,
+    );
+    if (!selectedText) {
+      setPending(null);
+      return;
+    }
+    const range = selection?.rangeCount ? selection.getRangeAt(0) : null;
+    const startIndex = selectionStartIndex(range, selectedRangeText, selectedText, sourceText);
+    const rect = range?.getBoundingClientRect();
+    const x = rect ? Math.min(window.innerWidth - 170, Math.max(170, rect.left + rect.width / 2)) : window.innerWidth / 2;
+    const y = rect ? rect.bottom + 12 : 120;
+    setPending({ lineId, text: selectedText, startIndex, translation: "", x, y });
+    setChunkSaved(false);
+    setMessage("");
+    const settings = loadAiSettings();
+    setBusy(true);
+    try {
+      const translation = await quickTranslate({ settings, text: selectedText, mode: "en2zh" });
+      setPending((current) => (current?.lineId === lineId && current.text === selectedText ? { ...current, translation } : current));
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : "翻译失败，请重试。");
+    } finally {
+      setBusy(false);
+    }
+  }, []);
+
+  const removeNote = useCallback((lineIds: string[], selectedText: string, startIndex: number) => {
+    const key = progressKeyRef.current;
+    const currentProgress = progressRef.current;
+    const next = lineIds.reduce((current, lineId) => removeAnnotation(key, lineId, selectedText, startIndex), currentProgress);
+    setProgress(next);
+  }, []);
 
   if (loading || chapterState === "loading") {
     return (
@@ -531,107 +748,32 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   function renderParagraphList(list: typeof paragraphs) {
     return list.map((paragraph, paragraphIndex) => {
-      const matchingLineIds = [paragraph.id, ...paragraph.legacyLineIds];
-      const segments = chapterRenderedParagraphs.get(paragraph.id) ?? [];
-      let sourceCursor = 0;
+      const rendered = chapterRenderedParagraphs.get(paragraph.id);
       const cue = chapter?.cues?.[paragraphIndex];
       const hasCue = Boolean(chapter?.audioUrl && cue);
       const isActiveCue = hasCue && activeCueIndex === paragraphIndex;
-
       return (
-        <div
+        <NovelParagraphItem
           key={paragraph.id}
-          data-reading-line={paragraph.id}
-          data-audio-cue={hasCue ? String(paragraphIndex) : undefined}
-          onMouseUp={(event) => {
-            if (!(event.target instanceof HTMLElement && event.target.closest("button"))) {
-              void captureSelection(paragraph.id, paragraph.text);
-            }
-          }}
-          className={`select-text group relative ${isActiveCue ? "novel-cue-active" : ""}`}
-          style={isActiveCue ? { background: c.accentDim, borderRadius: 6 } : undefined}
-        >
-          <p
-            ref={isActiveCue ? activeLineRef : undefined}
-            onClick={hasCue && seekArmed ? (event) => {
-              if (event.target instanceof HTMLElement && event.target.closest("button")) return;
-              const selection = window.getSelection();
-              if (selection && !selection.isCollapsed) return;
-              playCue(paragraphIndex);
-            } : undefined}
-            className={hasCue && seekArmed ? "cursor-pointer" : undefined}
-            style={{
-              color: c.fg,
-              fontFamily: READING_FONT_FAMILY,
-              fontSize: `${fontStyle.size}px`,
-              lineHeight: fontStyle.lineHeight,
-            }}
-          >
-            {segments.map((segment, index) => {
-              const startIndex = paragraph.text.indexOf(segment.text, sourceCursor);
-              sourceCursor = startIndex + segment.text.length;
-              return segment.translation ? (
-                <span
-                  key={`${segment.text}-${index}`}
-                  data-reading-segment
-                  data-reading-start={startIndex}
-                  className="relative mx-0.5 inline-block align-baseline leading-none"
-                >
-                  <span data-reading-original className="underline decoration-dotted underline-offset-4" style={{ textDecorationColor: c.accent }}>
-                    {segment.text}
-                  </span>
-                  <span
-                    className="group absolute left-1/2 top-[calc(100%+0.15rem)] inline-flex -translate-x-1/2 items-center whitespace-nowrap font-sans text-xs font-medium leading-none"
-                    style={{ color: c.accent }}
-                  >
-                    <span>{segment.translation}</span>
-                    <button
-                      type="button"
-                      onClick={() => removeNote(matchingLineIds, segment.text, startIndex)}
-                      className="ml-1 grid size-3.5 place-items-center rounded-full text-[10px] opacity-0 transition-opacity group-hover:opacity-100 focus:opacity-100"
-                      style={{ background: c.card, border: `1px solid ${c.accent}`, color: c.accent }}
-                      aria-label={`删除 ${segment.text} 的释义`}
-                    >
-                      ×
-                    </button>
-                  </span>
-                </span>
-              ) : (
-                <span key={`${segment.text}-${index}`} data-reading-segment data-reading-start={startIndex}>
-                  {segment.vocabTokens
-                    ? segment.vocabTokens.map((tok, tokIdx) =>
-                        tok.entry ? (
-                          <span
-                            key={`${tokIdx}-${tok.text}`}
-                            className="novel-vocab-hit"
-                            onClick={(e) => handleVocabHitClick(tok.entry!, e, paragraph.text)}
-                          >
-                            {tok.text}
-                          </span>
-                        ) : (
-                          tok.text
-                        ),
-                      )
-                    : segment.text}
-                </span>
-              );
-            })}
-          </p>
-        </div>
+          paragraph={paragraph}
+          paragraphIndex={paragraphIndex}
+          matchingLineIds={rendered?.matchingLineIds ?? [paragraph.id, ...paragraph.legacyLineIds]}
+          segments={rendered?.segments ?? []}
+          hasCue={hasCue}
+          seekArmed={seekArmed}
+          isActiveCue={isActiveCue}
+          fontSize={fontStyle.size}
+          lineHeight={fontStyle.lineHeight}
+          c={c}
+          vocabMastered={vocabMastered}
+          activeLineRef={isActiveCue ? activeLineRef : undefined}
+          onCaptureSelection={captureSelection}
+          onPlayCue={playCue}
+          onVocabHitClick={handleVocabHitClick}
+          onRemoveNote={removeNote}
+        />
       );
     });
-  }
-
-  function handleVocabHitClick(
-    entry: VocabEntry,
-    event: React.MouseEvent<HTMLSpanElement>,
-    contextSentence: string,
-  ) {
-    const card = placeVocabCard(entry, event, contextSentence);
-    if (!card) return;
-    setPending(null);
-    setActiveVocabCard(card);
-    speakVocabText(entry.audioText || entry.word, 0.95);
   }
 
   function toggleVocabCardBookmark(entry: VocabEntry, contextSentence: string) {
@@ -665,41 +807,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     if (next) setNovelChapterId(next.id);
   }
 
-  async function captureSelection(lineId: string, sourceText: string) {
-    const selection = window.getSelection();
-    const selectedRangeText = selection?.toString() ?? "";
-    const lineIdFor = (node: Node | null) => {
-      const element = node instanceof Element ? node : node?.parentElement;
-      return element?.closest<HTMLElement>("[data-reading-line]")?.dataset.readingLine ?? null;
-    };
-    const selectedText = getLineSelection(
-      { text: selectedRangeText, anchorLineId: lineIdFor(selection?.anchorNode ?? null), focusLineId: lineIdFor(selection?.focusNode ?? null) },
-      lineId,
-    );
-    if (!selectedText) {
-      setPending(null);
-      return;
-    }
-    const range = selection?.rangeCount ? selection.getRangeAt(0) : null;
-    const startIndex = selectionStartIndex(range, selectedRangeText, selectedText, sourceText);
-    const rect = range?.getBoundingClientRect();
-    const x = rect ? Math.min(window.innerWidth - 170, Math.max(170, rect.left + rect.width / 2)) : window.innerWidth / 2;
-    const y = rect ? rect.bottom + 12 : 120;
-    setPending({ lineId, text: selectedText, startIndex, translation: "", x, y });
-    setChunkSaved(false);
-    setMessage("");
-    const settings = loadAiSettings();
-    setBusy(true);
-    try {
-      const translation = await quickTranslate({ settings, text: selectedText, mode: "en2zh" });
-      setPending((current) => (current?.lineId === lineId && current.text === selectedText ? { ...current, translation } : current));
-    } catch (error) {
-      setMessage(error instanceof Error ? error.message : "翻译失败，请重试。");
-    } finally {
-      setBusy(false);
-    }
-  }
-
   function addAnnotation() {
     if (!pending?.translation) return;
     setProgress(
@@ -726,15 +833,15 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     setChunkSaved(true);
   }
 
-  function removeNote(lineIds: string[], selectedText: string, startIndex: number) {
-    const next = lineIds.reduce((current, lineId) => removeAnnotation(progressKey, lineId, selectedText, startIndex), progress);
-    setProgress(next);
-  }
-
-  async function playChapter() {
+  function playChapter() {
     if (!chapter) return;
-    const current = audioRef.current;
-    if (current && !current.ended) {
+    const current = audioRef.current ?? prepareChapterAudio(chapter);
+    if (!current || !chapter.cues?.length) {
+      setAudioMessage("本章暂无本地音频。");
+      return;
+    }
+
+    if (hasChapterAudioRef.current && !current.ended) {
       if (!current.paused) {
         current.pause();
         setPlayingAudio(false);
@@ -743,56 +850,36 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
           seekArmedRef.current = true;
           setSeekArmed(true);
           setPlayingAudio(true);
-          startCueTracking();
         }).catch(() => {});
       }
       return;
     }
-    stopAudio();
+
     setAudioMessage("");
-
-    if (!chapter.audioUrl || !chapter.cues?.length) {
-      setAudioMessage("本章暂无本地音频。");
-      return;
-    }
-
-    setAudioBusy(true);
-    const probe = new Audio(chapter.audioUrl);
-    probe.preload = "metadata";
-    await new Promise<void>((resolve) => {
-      const done = () => resolve();
-      probe.addEventListener("canplay", done, { once: true });
-      probe.addEventListener("error", done, { once: true });
-      window.setTimeout(done, 3500);
-    });
-    setAudioBusy(false);
-    if (probe.error) {
-      setAudioMessage("音频加载失败，请确认这一章的音频文件还在。");
-      return;
-    }
-    audioRef.current = probe;
-    probe.playbackRate = audioRate;
-    probe.onended = () => {
-      setPlayingAudio(false);
-      setActiveCueIndex(-1);
-    };
-    probe.onerror = () => setAudioMessage("音频加载失败，请重试。");
+    current.playbackRate = audioRate;
     const resumeAt = loadPlaybackPosition(`novel:${chapter.id}`);
-    const duration = Number.isFinite(probe.duration) ? probe.duration : 0;
+    const duration = Number.isFinite(current.duration) ? current.duration : 0;
     const startAt = resumeAt > 1 && (duration === 0 || resumeAt < duration - 1) ? resumeAt : chapter.cues[0].startSec;
-    probe.currentTime = startAt;
-    if (resumeAt > 1) setAudioMessage(`从 ${formatPlaybackClock(resumeAt)} 继续`);
-    let cueIndex = 0;
-    for (let i = 0; i < chapter.cues.length; i += 1) {
-      if (startAt >= chapter.cues[i].startSec && startAt < chapter.cues[i].endSec) cueIndex = i;
+    const applyStartTime = () => {
+      const liveDuration = Number.isFinite(current.duration) ? current.duration : 0;
+      const target = resumeAt > 1 && (liveDuration === 0 || resumeAt < liveDuration - 1) ? resumeAt : chapter.cues![0].startSec;
+      current.currentTime = target;
+    };
+    if (current.readyState >= 1) {
+      current.currentTime = startAt;
+    } else {
+      current.addEventListener("loadedmetadata", applyStartTime, { once: true });
     }
+    if (resumeAt > 1) setAudioMessage(`从 ${formatPlaybackClock(resumeAt)} 继续`);
+    const foundCue = findCueIndexAtTime(chapter.cues, startAt, { inclusiveEnd: false });
+    const cueIndex = foundCue >= 0 ? foundCue : 0;
+    hasChapterAudioRef.current = true;
     setHasChapterAudio(true);
     setActiveCueIndex(cueIndex);
-    void probe.play().then(() => {
-      seekArmedRef.current = true;
-      setSeekArmed(true);
+    seekArmedRef.current = true;
+    setSeekArmed(true);
+    void current.play().then(() => {
       setPlayingAudio(true);
-      startCueTracking();
     }).catch(() => setPlayingAudio(false));
   }
 

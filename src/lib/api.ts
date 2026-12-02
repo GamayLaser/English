@@ -16,6 +16,11 @@ async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
   return (await res.json()) as T;
 }
 
+type HealthInfo = { status: string; runtime: string; cardsCdnUrl: string; mediaCdnUrl?: string };
+
+let cachedHealth: HealthInfo | null = null;
+let healthPromise: Promise<HealthInfo> | null = null;
+
 export const api = {
   auth: {
     me: () => requestJson<{ user: UserProfile | null }>("/api/auth/me"),
@@ -31,8 +36,21 @@ export const api = {
       }),
     logout: () => requestJson<{ ok: boolean }>("/api/auth/logout", { method: "POST" }),
   },
-  health: () =>
-    requestJson<{ status: string; runtime: string; cardsCdnUrl: string; mediaCdnUrl?: string }>("/api/health"),
+  health: () => {
+    if (cachedHealth) return Promise.resolve(cachedHealth);
+    if (!healthPromise) {
+      healthPromise = requestJson<HealthInfo>("/api/health")
+        .then((res) => {
+          cachedHealth = res;
+          return res;
+        })
+        .catch((err) => {
+          healthPromise = null;
+          throw err;
+        });
+    }
+    return healthPromise;
+  },
   ai: {
     chat: (body: string) => postAiChat(body),
   },
