@@ -13,13 +13,20 @@ import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
 import { DUAL_GAP_TARGET, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
 import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import {
+  DEFAULT_NOVEL_CHAPTER_ID,
   loadLastNovelChapterId,
   loadNovelChapter,
   loadNovelIndex,
+  novelChapterFileFromId,
+  prefetchNovelChapter,
+  readCachedLastChapter,
+  readCachedNovelIndex,
+  saveCachedLastChapter,
   saveLastNovelChapterId,
   type NovelChapterContent,
   type NovelIndex,
 } from "../features/novel/novelStore";
+import { subscribePrivateWorkspaceChanges } from "../features/persistence/privateWorkspaceStore";
 import { placeVocabCard, VocabCardPopover } from "../components/english/VocabCardPopover";
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher } from "../features/vocab/vocabMatcher";
 import {
@@ -179,11 +186,14 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
 });
 
 export default function ReadingPractice({ c }: { c: ThemeColors }) {
-  const [novelIndex, setNovelIndex] = useState<NovelIndex | null>(null);
-  const [novelChapterId, setNovelChapterId] = useState<string>(() => loadLastNovelChapterId() ?? "");
-  const [chapter, setChapter] = useState<NovelChapterContent | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [chapterState, setChapterState] = useState<"loading" | "ready" | "error">("loading");
+  const [novelIndex, setNovelIndex] = useState<NovelIndex | null>(() => readCachedNovelIndex());
+  const [novelChapterId, setNovelChapterId] = useState<string>(() => loadLastNovelChapterId() || DEFAULT_NOVEL_CHAPTER_ID);
+  const [chapter, setChapter] = useState<NovelChapterContent | null>(() =>
+    readCachedLastChapter(loadLastNovelChapterId() || DEFAULT_NOVEL_CHAPTER_ID),
+  );
+  const [chapterState, setChapterState] = useState<"loading" | "ready" | "error">(() =>
+    readCachedLastChapter(loadLastNovelChapterId() || DEFAULT_NOVEL_CHAPTER_ID) ? "ready" : "loading",
+  );
   const [chapterRetry, setChapterRetry] = useState(0);
 
   const [fontIdx, setFontIdx] = useState(0);
@@ -250,11 +260,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       .then((idx) => {
         setNovelIndex(idx);
         const all = idx.volumes.flatMap((v) => v.chapters);
-        if (!novelChapterId || !all.some((ch) => ch.id === novelChapterId)) {
-          if (all[0]) setNovelChapterId(all[0].id);
+        if (all.length && !all.some((ch) => ch.id === novelChapterId)) {
+          setNovelChapterId(all[0].id);
         }
       })
-      .finally(() => setLoading(false));
+      .catch(() => {});
   }, []);
 
   const allChapters = useMemo(
@@ -263,7 +273,21 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   );
 
   const currentIdx = Math.max(0, allChapters.findIndex((ch) => ch.id === novelChapterId));
-  const activeMeta = allChapters[currentIdx] ?? null;
+  const activeMeta = useMemo(() => {
+    const found = allChapters.find((ch) => ch.id === novelChapterId);
+    if (found) return found;
+    if (novelChapterId) {
+      return {
+        id: novelChapterId,
+        volumeId: chapter?.volumeId ?? (novelChapterId.split("/")[0] || "vol-1"),
+        volumeName: "",
+        file: novelChapterFileFromId(novelChapterId),
+        title: chapter?.id === novelChapterId ? chapter.title : "",
+        wordCount: chapter?.id === novelChapterId ? chapter.wordCount : 0,
+      };
+    }
+    return allChapters[0] ?? null;
+  }, [allChapters, novelChapterId, chapter]);
 
   useEffect(() => {
     if (!activeMeta) return;
@@ -508,39 +532,70 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   }, []);
 
   useEffect(() => {
-    if (loading) return;
     if (!activeMeta) {
       setChapterState("error");
       return;
     }
     let active = true;
-    flushPlaybackPosition();
-    stopAudio();
-    setChapterState("loading");
+    const isInitialLoad = chapterRef.current?.id === activeMeta.id;
+    if (!isInitialLoad) {
+      flushPlaybackPosition();
+      stopAudio();
+      if (!chapterRef.current) setChapterState("loading");
+      articleScrollRef.current?.scrollTo({ top: 0, behavior: "smooth" });
+    }
     saveLastNovelChapterId(activeMeta.id);
     setProgress(loadReadingProgress(`novel:${activeMeta.id}`));
     setPending(null);
     setActiveVocabCard(null);
     setChunkSaved(false);
     setMessage("");
-    seekArmedRef.current = false;
-    setSeekArmed(false);
+    if (!isInitialLoad) {
+      seekArmedRef.current = false;
+      setSeekArmed(false);
+    }
+
+    const hydrateChapter = (data: NovelChapterContent) => {
+      if (!active) return;
+      chapterRef.current = data;
+      setChapter(data);
+      setChapterState("ready");
+      saveCachedLastChapter(data);
+      prepareChapterAudio(data);
+      const nextCh = allChapters[currentIdx + 1];
+      const prevCh = allChapters[currentIdx - 1];
+      if (nextCh) prefetchNovelChapter(nextCh.file);
+      if (prevCh) prefetchNovelChapter(prevCh.file);
+    };
+
+    const cachedSameChapter = readCachedLastChapter(activeMeta.id);
+    if (cachedSameChapter && !isInitialLoad) {
+      hydrateChapter(cachedSameChapter);
+    }
+
     loadNovelChapter(activeMeta.file)
-      .then((data) => {
-        if (!active) return;
-        chapterRef.current = data;
-        setChapter(data);
-        setChapterState("ready");
-        prepareChapterAudio(data);
-        articleScrollRef.current?.scrollTo({ top: 0, behavior: "smooth" });
-      })
+      .then((data) => hydrateChapter(data))
       .catch(() => {
-        if (active) setChapterState("error");
+        if (active && !chapterRef.current) setChapterState("error");
       });
     return () => {
       active = false;
     };
-  }, [loading, activeMeta?.id, chapterRetry, prepareChapterAudio, stopAudio]);
+  }, [activeMeta?.id, activeMeta?.file, chapterRetry, prepareChapterAudio, stopAudio, allChapters, currentIdx]);
+
+  useEffect(() => {
+    return subscribePrivateWorkspaceChanges((keys) => {
+      if (activeMeta && keys.includes(`reading:${`novel:${activeMeta.id}`}`)) {
+        setProgress(loadReadingProgress(`novel:${activeMeta.id}`));
+      }
+      if (keys.includes("english:vocab-bookmarked-v1")) {
+        setVocabBookmarks(loadVocabProgress().bookmarked);
+      }
+      if (keys.includes("english:vocab-mastered-v1")) {
+        setVocabMastered(loadVocabProgress().mastered);
+      }
+    });
+  }, [activeMeta?.id]);
 
   useEffect(() => {
     document.documentElement.classList.toggle("novel-immersive", immersive);
@@ -655,15 +710,15 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     setProgress(next);
   }, []);
 
-  if (loading || chapterState === "loading") {
+  if (!chapter && chapterState === "loading") {
     return (
       <div className="py-20 text-center text-sm" style={{ color: c.fgMuted }}>
-        {loading ? "正在打开小说目录…" : "正在打开这一章…"}
+        正在打开这一章…
       </div>
     );
   }
 
-  if (chapterState === "error" || !activeMeta || !chapter) {
+  if ((chapterState === "error" && !chapter) || !activeMeta || !chapter) {
     return (
       <EnglishEmptyState
         c={c}
@@ -675,6 +730,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   }
 
   const activeVolume = novelIndex?.volumes.find((v) => v.id === activeMeta.volumeId) ?? novelIndex?.volumes[0];
+  const volumeLabel = activeVolume?.name || (chapter.volumeId ? chapter.volumeId.toUpperCase() : "RIVER STREET");
   const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
 
   function toggleVolume(volumeId: string) {
@@ -977,7 +1033,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     >
       {!immersive && (
         <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
-          RIVER STREET · {activeVolume?.name}
+          RIVER STREET · {volumeLabel}
         </p>
       )}
       <h1
@@ -1051,7 +1107,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                     className="relative z-10 shrink-0 grid grid-cols-2 gap-16 px-8 lg:px-11 pt-3 pb-0.5 text-[10px] tracking-[0.14em] uppercase opacity-50 select-none"
                     style={{ color: c.fgMuted }}
                   >
-                    <span className="truncate">RIVER STREET · {activeVolume?.name}</span>
+                    <span className="truncate">RIVER STREET · {volumeLabel}</span>
                     <span className="truncate text-right italic normal-case tracking-normal" style={{ fontFamily: READING_FONT_FAMILY }}>
                       {chapter.title}
                     </span>
@@ -1090,7 +1146,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                     >
                       {!dualSpreadActive && !immersive && (
                         <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
-                          RIVER STREET · {activeVolume?.name}
+                          RIVER STREET · {volumeLabel}
                         </p>
                       )}
                       <h1

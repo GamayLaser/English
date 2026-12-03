@@ -3,6 +3,7 @@ const legacySnapshotKey = "state-v1";
 const prefixes = ["workspace:", "todo:", "diary:", "ledger:", "fitness:", "english:", "reading:", "listening:", "writing:", "knowledge:", "expressions:", "dedao:", "intel:", "inspiration:", "mywork:"];
 const recoveryKeyPrefix = "personal-workbench:pending-sync-v1:";
 const localKeyPrefix = "personal-workbench:local-v1:";
+const LAST_USER_ID_KEY = "personal-workbench:last-user-id-v1";
 
 type StoredRecord = { key: string; value: unknown; version: number };
 type WorkspaceEntries = { needsMigration: boolean; migrationValues: Record<string, string>; values: Record<string, string>; versions: Record<string, number> };
@@ -22,6 +23,7 @@ const syncErrorListeners = new Set<SyncErrorListener>();
 const changeListeners = new Set<WorkspaceChangeListener>();
 const saveStatusListeners = new Set<(key: string) => void>();
 const saveFailures = new Map<string, string>();
+const transientRetryCounts = new Map<string, number>();
 let pagehideListening = false;
 let refreshPromise: Promise<boolean> | null = null;
 let sessionGeneration = 0;
@@ -113,10 +115,26 @@ export function getWorkspaceStorageMode(): WorkspaceStorageMode | "off" {
   return remote ? "remote" : "local";
 }
 
-function readLocalSnapshot(): Record<string, string> {
-  if (!recoveryUserId) return {};
+function readLastUserId(): string {
   try {
-    const raw = localStorage.getItem(`${localKeyPrefix}${recoveryUserId}`);
+    return localStorage.getItem(LAST_USER_ID_KEY) || "dev-user";
+  } catch {
+    return "dev-user";
+  }
+}
+
+function saveLastUserId(userId: string) {
+  try {
+    localStorage.setItem(LAST_USER_ID_KEY, userId);
+  } catch {
+    // Ignore storage errors in private browsing.
+  }
+}
+
+function readLocalSnapshot(userId = recoveryUserId): Record<string, string> {
+  if (!userId) return {};
+  try {
+    const raw = localStorage.getItem(`${localKeyPrefix}${userId}`);
     if (!raw) return {};
     const parsed = JSON.parse(raw) as unknown;
     if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
@@ -203,7 +221,7 @@ export function workspaceEntriesFromRecords(records: StoredRecord[]): WorkspaceE
   return { needsMigration: Object.keys(migrationValues).length > 0, migrationValues, values, versions };
 }
 
-async function fetchWithTimeout(url: string, request: RequestInit, timeoutMs = 10_000): Promise<Response> {
+async function fetchWithTimeout(url: string, request: RequestInit, timeoutMs = 15_000): Promise<Response> {
   const controller = new AbortController();
   const timer = window.setTimeout(() => controller.abort(), timeoutMs);
   try {
@@ -287,6 +305,7 @@ function persistKey(key: string, keepalive = false): Promise<boolean> {
   if (inFlight) return inFlight;
   if (!dirty.has(key)) return Promise.resolve(true);
   saveFailures.delete(key);
+  if (saveFailures.size === 0) notifySyncError("");
   notifySaveStatus(key);
   const pending = (async () => {
     let conflictRetries = 0;
@@ -300,6 +319,9 @@ function persistKey(key: string, keepalive = false): Promise<boolean> {
             recovery.delete(key);
             writeRecoveryBackup();
           }
+          transientRetryCounts.delete(key);
+          saveFailures.delete(key);
+          if (saveFailures.size === 0) notifySyncError("");
           conflictRetries = 0;
         } catch (error) {
           // A version conflict is normal when the same account is used on two devices.
@@ -321,7 +343,15 @@ function persistKey(key: string, keepalive = false): Promise<boolean> {
           }
           // An edit made while this request was in flight must win over the failed payload.
           if (!dirty.has(key)) dirty.set(key, value);
-          if (!(error instanceof SyncConflictError)) schedule(key, 1_500);
+          if (!(error instanceof SyncConflictError)) {
+            const count = (transientRetryCounts.get(key) ?? 0) + 1;
+            transientRetryCounts.set(key, count);
+            schedule(key, count === 1 ? 800 : 2_000);
+            if (count === 1) {
+              // Silently retry the first transient timeout/network hiccup before surfacing a warning.
+              return false;
+            }
+          }
           const message = error instanceof Error ? error.message : "云端数据保存失败，系统会自动重试。";
           saveFailures.set(key, message);
           notifySyncError(message);
@@ -338,15 +368,41 @@ function persistKey(key: string, keepalive = false): Promise<boolean> {
   return pending;
 }
 
+const preSyncDirtyKeys = new Set<string>();
+
 function queue(key: string, value: string | null) {
   writeLocalSnapshot();
-  if (!remote) return;
+  if (!remote) {
+    preSyncDirtyKeys.add(key);
+    return;
+  }
   saveFailures.delete(key);
   dirty.set(key, value);
   recovery.set(key, value);
   writeRecoveryBackup();
   schedule(key);
   notifySaveStatus(key);
+}
+
+/** Hydrate workspace memory synchronously from localStorage so routes render immediately with zero gate delay. */
+export function primeLocalWorkspaceStorage(userId?: string): void {
+  if (active) return;
+  const resolvedUserId = userId || readLastUserId();
+  recoveryUserId = resolvedUserId;
+  values = new Map(Object.entries(readLocalSnapshot(resolvedUserId)));
+  for (const [key, value] of readRecoveryBackup(resolvedUserId)) {
+    if (value === null) values.delete(key);
+    else values.set(key, value);
+  }
+  versions = new Map();
+  dirty.clear();
+  preSyncDirtyKeys.clear();
+  remote = false;
+  active = true;
+  if (typeof window !== "undefined" && !pagehideListening) {
+    window.addEventListener("pagehide", flushWhenPageHides);
+    pagehideListening = true;
+  }
 }
 
 export const workspaceStorage = {
@@ -370,18 +426,47 @@ export const workspaceStorage = {
 
 export async function activatePrivateWorkspaceStorage(userId = "anonymous"): Promise<WorkspaceStorageMode> {
   const generation = ++sessionGeneration;
-  recoveryUserId = userId;
-  active = false;
-  remote = false;
+  const sameUser = active && recoveryUserId === userId;
+  if (!sameUser) {
+    recoveryUserId = userId;
+    values = new Map(Object.entries(readLocalSnapshot(userId)));
+    versions = new Map();
+    dirty.clear();
+    preSyncDirtyKeys.clear();
+    remote = false;
+    active = true;
+  }
+  saveLastUserId(userId);
   try {
     const remoteEntries = workspaceEntriesFromRecords(await listRemoteRecords(4_000));
     if (generation !== sessionGeneration) return "remote";
-    values = new Map(Object.entries(remoteEntries.values));
+    const changedKeys: string[] = [];
+    const nextValues = new Map(Object.entries(remoteEntries.values));
+    if (sameUser && preSyncDirtyKeys.size > 0) {
+      for (const dirtyKey of preSyncDirtyKeys) {
+        const localVal = values.get(dirtyKey);
+        if (localVal === undefined) nextValues.delete(dirtyKey);
+        else nextValues.set(dirtyKey, localVal);
+      }
+    }
+    for (const key of new Set([...values.keys(), ...nextValues.keys()])) {
+      if (values.get(key) !== nextValues.get(key)) changedKeys.push(key);
+    }
+    values = nextValues;
     versions = new Map(Object.entries(remoteEntries.versions));
     remote = true;
     active = true;
+    if (sameUser && preSyncDirtyKeys.size > 0) {
+      for (const dirtyKey of preSyncDirtyKeys) {
+        const localVal = values.get(dirtyKey) ?? null;
+        dirty.set(dirtyKey, localVal);
+        recovery.set(dirtyKey, localVal);
+        schedule(dirtyKey, 0);
+      }
+      preSyncDirtyKeys.clear();
+    }
     if (values.size === 0) {
-      for (const [key, value] of Object.entries(readLocalSnapshot())) {
+      for (const [key, value] of Object.entries(readLocalSnapshot(userId))) {
         values.set(key, value);
         queue(key, value);
       }
@@ -405,10 +490,18 @@ export async function activatePrivateWorkspaceStorage(userId = "anonymous"): Pro
       });
     }
     writeLocalSnapshot(true);
+    if (changedKeys.length) {
+      for (const listener of changeListeners) listener(changedKeys);
+    }
+    if (typeof window !== "undefined") {
+      window.dispatchEvent(new CustomEvent("workspace:stats-updated"));
+    }
     return "remote";
   } catch {
     if (generation !== sessionGeneration) return "local";
-    values = new Map(Object.entries(readLocalSnapshot()));
+    if (!sameUser) {
+      values = new Map(Object.entries(readLocalSnapshot(userId)));
+    }
     versions = new Map();
     dirty.clear();
     remote = false;

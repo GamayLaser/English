@@ -11,10 +11,16 @@ import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
 import { DUAL_GAP_TARGET, INITIAL_SPREAD_LAYOUT, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
 import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import {
+  DEFAULT_PODCAST_ID,
   loadCompletedPodcastIds,
   loadLastPodcastId,
   loadPodcastEpisode,
   loadPodcastIndex,
+  podcastFileFromId,
+  prefetchPodcastEpisode,
+  readCachedLastEpisode,
+  readCachedPodcastIndex,
+  saveCachedLastEpisode,
   saveCompletedPodcastIds,
   saveLastPodcastId,
   type PodcastCue,
@@ -104,15 +110,34 @@ const PodcastCueRow = memo(function PodcastCueRow({
 });
 
 export default function PodcastsPage({ c }: { c: ThemeColors }) {
-  const [episodes, setEpisodes] = useState<PodcastEpisodeMeta[]>([]);
-  const [loading, setLoading] = useState(true);
+  const initialIndex = readCachedPodcastIndex();
+  const initialEpId = loadLastPodcastId() || DEFAULT_PODCAST_ID;
+  const initialEpisode = readCachedLastEpisode(initialEpId);
+  const initialMeta =
+    initialIndex?.episodes.find((ep) => ep.id === initialEpId) ??
+    initialIndex?.episodes[0] ??
+    (initialEpisode
+      ? {
+          id: initialEpisode.id,
+          number: initialEpisode.number,
+          title: initialEpisode.title,
+          file: podcastFileFromId(initialEpisode.id),
+          audioUrl: initialEpisode.audioUrl,
+          size: 0,
+          wordCount: initialEpisode.wordCount,
+          estimatedMinutes: initialEpisode.estimatedMinutes,
+        }
+      : null);
+
+  const [episodes, setEpisodes] = useState<PodcastEpisodeMeta[]>(() => initialIndex?.episodes ?? []);
+  const [loading, setLoading] = useState(() => !initialIndex?.episodes.length);
   const [error, setError] = useState("");
   const [tocOpen, setTocOpen] = useState(false);
   const [openVolumes, setOpenVolumes] = useState<Set<string>>(() => new Set());
 
-  const [selectedMeta, setSelectedMeta] = useState<PodcastEpisodeMeta | null>(null);
-  const [episode, setEpisode] = useState<PodcastEpisodeContent | null>(null);
-  const [epLoading, setEpLoading] = useState(false);
+  const [selectedMeta, setSelectedMeta] = useState<PodcastEpisodeMeta | null>(() => initialMeta);
+  const [episode, setEpisode] = useState<PodcastEpisodeContent | null>(() => initialEpisode);
+  const [epLoading, setEpLoading] = useState(() => !initialEpisode);
 
   const [completedIds, setCompletedIds] = useState<Set<string>>(() => loadCompletedPodcastIds());
   const [speed, setSpeed] = useState(1.0);
@@ -337,15 +362,17 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     return () => window.cancelAnimationFrame(frame);
   }, [activeCueIndex, dualSpreadActive, dualStride]);
 
-  const openEpisode = useCallback(async (meta: PodcastEpisodeMeta) => {
+  const openEpisode = useCallback(async (meta: PodcastEpisodeMeta, preserveCurrent = true) => {
     flushPlaybackPosition();
     audioRef.current?.pause();
     const saved = loadPlaybackPosition(`podcast:${meta.id}`);
     resumeAtRef.current = saved;
     setResumeNote(saved > 1 ? `从 ${formatPlaybackClock(saved)} 继续` : "");
     setSelectedMeta(meta);
-    setEpisode(null);
-    setEpLoading(true);
+    if (!preserveCurrent) {
+      setEpisode(null);
+      setEpLoading(true);
+    }
     setActiveVocabCard(null);
     setSavedLines(new Set());
     setIsPlaying(false);
@@ -361,22 +388,62 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     try {
       const content = await loadPodcastEpisode(meta.file);
       setEpisode(content);
+      saveCachedLastEpisode(content);
       const savedText = new Set(loadUserChunks().filter((chunk) => chunk.source === "podcast").map((chunk) => chunk.en.trim().toLowerCase()));
       setSavedLines(new Set((content.cues ?? []).filter((cue) => savedText.has(cue.text.trim().toLowerCase())).map((cue) => cue.id)));
+      const idx = episodes.findIndex((item) => item.id === meta.id);
+      if (idx >= 0) {
+        if (episodes[idx + 1]) prefetchPodcastEpisode(episodes[idx + 1].file);
+        if (episodes[idx - 1]) prefetchPodcastEpisode(episodes[idx - 1].file);
+      }
     } catch {
       setError("加载播客文稿失败。");
     } finally {
       setEpLoading(false);
     }
-  }, [paintProgress]);
+  }, [paintProgress, episodes]);
+
+  useEffect(() => {
+    const startId = loadLastPodcastId() || DEFAULT_PODCAST_ID;
+    const startFile = podcastFileFromId(startId);
+    // Warm the initial episode transcript in parallel with the episode index.
+    void loadPodcastEpisode(startFile)
+      .then((content) => {
+        if (!openedOnceRef.current) {
+          setEpisode(content);
+          saveCachedLastEpisode(content);
+          setEpLoading(false);
+          setSelectedMeta((prev) => prev ?? {
+            id: content.id,
+            number: content.number,
+            title: content.title,
+            file: startFile,
+            audioUrl: content.audioUrl,
+            size: 0,
+            wordCount: content.wordCount,
+            estimatedMinutes: content.estimatedMinutes,
+          });
+        }
+      })
+      .catch(() => {});
+  }, []);
 
   useEffect(() => {
     if (openedOnceRef.current || loading || !episodes.length) return;
     openedOnceRef.current = true;
     const saved = loadLastPodcastId();
     const start = episodes.find((ep) => ep.id === saved) ?? episodes[0];
-    void openEpisode(start);
-  }, [loading, episodes, openEpisode]);
+    setSelectedMeta(start);
+    if (episode && episode.id === start.id) {
+      const idx = episodes.findIndex((item) => item.id === start.id);
+      if (idx >= 0) {
+        if (episodes[idx + 1]) prefetchPodcastEpisode(episodes[idx + 1].file);
+        if (episodes[idx - 1]) prefetchPodcastEpisode(episodes[idx - 1].file);
+      }
+      return;
+    }
+    void openEpisode(start, false);
+  }, [loading, episodes, openEpisode, episode]);
 
   useEffect(() => {
     if (!selectedMeta) return;

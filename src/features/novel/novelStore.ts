@@ -45,47 +45,132 @@ export type NovelChapterContent = {
   cues?: NovelCue[];
 };
 
+export const DEFAULT_NOVEL_CHAPTER_ID = "vol-1/001-The-Red-Bike";
+
 const LAST_NOVEL_CHAPTER_KEY = "english:last-novel-chapter-v1";
+const NOVEL_INDEX_CACHE_KEY = "novel:index-cache-v1";
+const NOVEL_LAST_CHAPTER_CACHE_KEY = "novel:last-chapter-cache-v1";
 const CHAPTER_CACHE = new Map<string, NovelChapterContent>();
+const CHAPTER_PROMISES = new Map<string, Promise<NovelChapterContent>>();
 let indexCache: NovelIndex | null = null;
+let indexPromise: Promise<NovelIndex> | null = null;
 const BOOK_CHAPTER_PREFIX = /^Book (?:One|Two|Three|Four|Five) · Chapter \d+:\s*/i;
 
 function stripBookChapterPrefix(title: string): string {
   return title.replace(BOOK_CHAPTER_PREFIX, "").trim() || title;
 }
 
+export function novelChapterFileFromId(chapterId: string): string {
+  if (/^vol-\d+\/[^/]+$/i.test(chapterId)) return `${chapterId}.json`;
+  return `${DEFAULT_NOVEL_CHAPTER_ID}.json`;
+}
+
+export function readCachedNovelIndex(): NovelIndex | null {
+  if (indexCache) return indexCache;
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = localStorage.getItem(NOVEL_INDEX_CACHE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as NovelIndex;
+    if (parsed?.volumes?.length) {
+      indexCache = parsed;
+      return parsed;
+    }
+  } catch {
+    // Ignore invalid cache.
+  }
+  return null;
+}
+
+export function readCachedLastChapter(expectedId?: string | null): NovelChapterContent | null {
+  const targetId = expectedId || DEFAULT_NOVEL_CHAPTER_ID;
+  const cachedByFile = CHAPTER_CACHE.get(novelChapterFileFromId(targetId));
+  if (cachedByFile) return cachedByFile;
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = localStorage.getItem(NOVEL_LAST_CHAPTER_CACHE_KEY);
+    if (!raw) return null;
+    const data = JSON.parse(raw) as NovelChapterContent;
+    if (!data?.id || !data.story || data.id !== targetId) return null;
+    data.title = stripBookChapterPrefix(data.title);
+    if (data.audioUrl) data.audioUrl = resolveMediaUrl(data.audioUrl);
+    CHAPTER_CACHE.set(novelChapterFileFromId(data.id), data);
+    return data;
+  } catch {
+    return null;
+  }
+}
+
+export function saveCachedLastChapter(data: NovelChapterContent): void {
+  if (typeof window === "undefined") return;
+  try {
+    localStorage.setItem(NOVEL_LAST_CHAPTER_CACHE_KEY, JSON.stringify(data));
+  } catch {
+    // Ignore storage quota errors.
+  }
+}
+
 export async function loadNovelIndex(): Promise<NovelIndex> {
   if (indexCache) return indexCache;
-  const res = await fetch("/novel-data/index.json");
-  if (!res.ok) throw new Error("无法加载小说目录");
-  const data = (await res.json()) as NovelIndex;
-  const volumes = await Promise.all(data.volumes.map(async (volume) => {
-    if (volume.chapters?.length) return volume;
-    if (!volume.file) return { ...volume, chapters: [] };
-    const fileRes = await fetch(`/novel-data/${volume.file}`);
-    if (!fileRes.ok) throw new Error("无法加载分册目录");
-    const body = (await fileRes.json()) as { chapters?: NovelChapterMeta[] };
-    return { ...volume, chapters: body.chapters ?? [] };
-  }));
-  for (const volume of volumes) {
-    for (const chapter of volume.chapters) {
-      chapter.title = stripBookChapterPrefix(chapter.title);
-    }
+  if (!indexPromise) {
+    indexPromise = (async () => {
+      const res = await fetch("/novel-data/index.json");
+      if (!res.ok) throw new Error("无法加载小说目录");
+      const data = (await res.json()) as NovelIndex;
+      const volumes = await Promise.all(data.volumes.map(async (volume) => {
+        if (volume.chapters?.length) return volume;
+        if (!volume.file) return { ...volume, chapters: [] };
+        const fileRes = await fetch(`/novel-data/${volume.file}`);
+        if (!fileRes.ok) throw new Error("无法加载分册目录");
+        const body = (await fileRes.json()) as { chapters?: NovelChapterMeta[] };
+        return { ...volume, chapters: body.chapters ?? [] };
+      }));
+      for (const volume of volumes) {
+        for (const chapter of volume.chapters) {
+          chapter.title = stripBookChapterPrefix(chapter.title);
+        }
+      }
+      const next = { volumes };
+      indexCache = next;
+      try {
+        localStorage.setItem(NOVEL_INDEX_CACHE_KEY, JSON.stringify(next));
+      } catch {
+        // Ignore storage quota errors.
+      }
+      return next;
+    })().catch((err) => {
+      indexPromise = null;
+      throw err;
+    });
   }
-  indexCache = { volumes };
-  return indexCache;
+  return indexPromise;
 }
 
 export async function loadNovelChapter(file: string): Promise<NovelChapterContent> {
   const cached = CHAPTER_CACHE.get(file);
   if (cached) return cached;
-  const res = await fetch(`/novel-data/chapters/${file}`);
-  if (!res.ok) throw new Error("无法加载章节内容");
-  const data = (await res.json()) as NovelChapterContent;
-  data.title = stripBookChapterPrefix(data.title);
-  if (data.audioUrl) data.audioUrl = resolveMediaUrl(data.audioUrl);
-  CHAPTER_CACHE.set(file, data);
-  return data;
+  let pending = CHAPTER_PROMISES.get(file);
+  if (!pending) {
+    pending = fetch(`/novel-data/chapters/${file}`)
+      .then(async (res) => {
+        if (!res.ok) throw new Error("无法加载章节内容");
+        const data = (await res.json()) as NovelChapterContent;
+        data.title = stripBookChapterPrefix(data.title);
+        if (data.audioUrl) data.audioUrl = resolveMediaUrl(data.audioUrl);
+        CHAPTER_CACHE.set(file, data);
+        return data;
+      })
+      .finally(() => {
+        CHAPTER_PROMISES.delete(file);
+      });
+    CHAPTER_PROMISES.set(file, pending);
+  }
+  return pending;
+}
+
+export function prefetchNovelChapter(file: string | undefined): void {
+  if (!file || CHAPTER_CACHE.has(file) || CHAPTER_PROMISES.has(file)) return;
+  void loadNovelChapter(file).catch(() => undefined);
 }
 
 export function loadLastNovelChapterId(): string | null {

@@ -74,7 +74,14 @@ async function ensureMysqlSchema(pool: mysql.Pool): Promise<void> {
 export async function initDb(databaseUrl: string | undefined): Promise<void> {
   if (!databaseUrl) return;
   try {
-    const pool = mysql.createPool(databaseUrl);
+    const pool = mysql.createPool({
+      uri: databaseUrl,
+      waitForConnections: true,
+      connectionLimit: 10,
+      enableKeepAlive: true,
+      keepAliveInitialDelay: 10_000,
+      connectTimeout: 8_000,
+    });
     await pool.query("SELECT 1");
     await ensureMysqlSchema(pool);
     database = drizzle(pool, { schema, mode: "default" });

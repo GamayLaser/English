@@ -2,7 +2,7 @@ import { lazy, Suspense, useEffect, useMemo, useState } from "react";
 import { BrowserRouter, Link, Navigate, Outlet, Route, Routes, useNavigate } from "react-router";
 import type { UserProfile } from "@shared/schemas";
 import { setMediaBaseUrl } from "../features/media/mediaUrl";
-import { activatePrivateWorkspaceStorage, type WorkspaceStorageMode } from "../features/persistence/privateWorkspaceStore";
+import { activatePrivateWorkspaceStorage, primeLocalWorkspaceStorage, type WorkspaceStorageMode } from "../features/persistence/privateWorkspaceStore";
 import { setCardsBaseUrl } from "../features/vocab/vocabStore";
 import { api } from "../lib/api";
 import { buildTheme } from "../theme/palette";
@@ -44,7 +44,10 @@ function StorageGate({ ready }: { ready: boolean }) {
 }
 
 export default function App() {
-  const [storageMode, setStorageMode] = useState<WorkspaceStorageMode | "loading">("loading");
+  const [storageMode, setStorageMode] = useState<WorkspaceStorageMode | "loading">(() => {
+    primeLocalWorkspaceStorage();
+    return "local";
+  });
   const [user, setUser] = useState<UserProfile | null>(null);
   const [theme, setTheme] = useState<Theme>(() => {
     try {
