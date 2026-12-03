@@ -5,7 +5,7 @@ import { EnglishButton, EnglishEmptyState } from "../components/english/EnglishU
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { findCueIndexAtTime } from "../features/media/cueLookup";
-import { flushPlaybackPosition, formatPlaybackClock, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
+import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features/media/mediaKeys";
 import { nextPlaybackRate } from "../features/media/playbackRates";
@@ -973,7 +973,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     } else {
       current.addEventListener("loadedmetadata", applyStartTime, { once: true });
     }
-    if (resumeAt > 1) setAudioMessage(`从 ${formatPlaybackClock(resumeAt)} 继续`);
     const foundCue = findCueIndexAtTime(chapter.cues, startAt, { inclusiveEnd: false });
     const cueIndex = foundCue >= 0 ? foundCue : 0;
     hasChapterAudioRef.current = true;

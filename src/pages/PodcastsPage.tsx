@@ -5,7 +5,7 @@ import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor
 import { addUserChunk, loadUserChunks } from "../features/chunks/chunksStore";
 import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features/media/mediaKeys";
-import { flushPlaybackPosition, formatPlaybackClock, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
+import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { PLAYBACK_RATES, nextPlaybackRate } from "../features/media/playbackRates";
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
 import { DUAL_GAP_TARGET, INITIAL_SPREAD_LAYOUT, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
@@ -161,7 +161,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [seekArmed, setSeekArmed] = useState(false);
   const seekArmedRef = useRef(false);
-  const [resumeNote, setResumeNote] = useState("");
   const resumeAtRef = useRef(0);
   const [audioDuration, setAudioDuration] = useState(0);
   const [activeCueIndex, setActiveCueIndex] = useState(-1);
@@ -397,7 +396,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     audioRef.current?.pause();
     const saved = loadPlaybackPosition(`podcast:${meta.id}`);
     resumeAtRef.current = saved;
-    setResumeNote(saved > 1 ? `从 ${formatPlaybackClock(saved)} 继续` : "");
     setSelectedMeta(meta);
     if (!preserveCurrent) {
       setEpisode(null);

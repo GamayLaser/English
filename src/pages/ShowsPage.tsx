@@ -6,7 +6,7 @@ import { Button, Card } from "../components/ui";
 import { addUserChunk, loadUserChunks } from "../features/chunks/chunksStore";
 import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { resolveMediaUrl } from "../features/media/mediaUrl";
-import { flushPlaybackPosition, formatPlaybackClock, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
+import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features/media/mediaKeys";
 import { nextPlaybackRate, PLAYBACK_RATES } from "../features/media/playbackRates";
@@ -149,7 +149,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [showsLoading, setShowsLoading] = useState(true);
 
   const [activeTitle, setActiveTitle] = useState("未选择视频");
-  const [resumeNote, setResumeNote] = useState("");
   const activeShowIdRef = useRef("");
   const [videoSrc, setVideoSrc] = useState("");
   const [cropBottom, setCropBottom] = useState(0);
@@ -441,8 +440,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     flushPlaybackPosition();
     pendingSeekSecRef.current = null;
     activeShowIdRef.current = item.id;
-    const saved = loadPlaybackPosition(`show:${item.id}`);
-    setResumeNote(saved > 1 ? `从 ${formatPlaybackClock(saved)} 继续` : "");
     setStatusMessage("");
     setVideoSrc(resolveMediaUrl(item.videoUrl));
     setCropBottom(item.cropBottom || 0);
@@ -514,7 +511,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             </Button>
             <h1 className="text-sm lg:text-base font-semibold truncate min-w-0" style={{ color: c.fg }}>
               {activeTitle}
-              {resumeNote ? <span className="hidden sm:inline ml-2 text-xs font-normal" style={{ color: c.fgMuted }}>{resumeNote}</span> : null}
             </h1>
             {cues.length > 0 && (
               <span
