@@ -528,10 +528,27 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     return true;
   }, [prepareChapterAudio]);
 
+  const closeChapterAudio = useCallback(() => {
+    const player = audioRef.current;
+    const currentChapter = chapterRef.current;
+    if (player && currentChapter?.id && player.currentTime > 1) {
+      rememberPlaybackPosition(`novel:${currentChapter.id}`, player.currentTime);
+    }
+    flushPlaybackPosition();
+    player?.pause();
+    autoPlayNextRef.current = false;
+    hasChapterAudioRef.current = false;
+    seekArmedRef.current = false;
+    setSeekArmed(false);
+    setHasChapterAudio(false);
+    setPlayingAudio(false);
+    setActiveCueIndex(-1);
+  }, []);
+
   useEffect(() => {
     return registerSpacebarMedia(() => {
       const player = audioRef.current;
-      if (!player || player.ended) return false;
+      if (!player || !hasChapterAudioRef.current || player.ended) return false;
       if (player.paused) {
         void player.play().then(() => {
           seekArmedRef.current = true;
@@ -1028,6 +1045,10 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
           () => void playChapter(),
           playingAudio || hasChapterAudio,
           audioBusy,
+        )}
+        {chapter?.audioUrl && (playingAudio || hasChapterAudio || seekArmed) && chip(
+          "关闭音频",
+          closeChapterAudio,
         )}
         {chapter?.audioUrl && chip(
           `${audioRate}×`,

@@ -532,6 +532,22 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     }
   }
 
+  function closeAudioPlayback() {
+    const el = audioRef.current;
+    if (el && selectedMeta && el.currentTime > 1) {
+      rememberPlaybackPosition(`podcast:${selectedMeta.id}`, el.currentTime);
+    }
+    flushPlaybackPosition();
+    el?.pause();
+    autoPlayNextRef.current = false;
+    seekArmedRef.current = false;
+    setSeekArmed(false);
+    setIsPlaying(false);
+    activeCueIndexRef.current = -1;
+    setActiveCueIndex(-1);
+    setLockedCue(null);
+  }
+
   const jumpToCue = useCallback(
     (cue: PodcastCue) => {
       const el = audioRef.current;
@@ -750,7 +766,15 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
           },
           dualPage,
         )}
-        {episode?.audioUrl && chip(isPlaying ? "暂停" : "听本章", () => toggleAudioPlayback(), isPlaying)}
+        {episode?.audioUrl && chip(
+          isPlaying ? "暂停" : seekArmed ? "继续" : "听本章",
+          () => toggleAudioPlayback(),
+          isPlaying || seekArmed,
+        )}
+        {episode?.audioUrl && (isPlaying || seekArmed) && chip(
+          "关闭音频",
+          closeAudioPlayback,
+        )}
         {episode?.audioUrl && chip(
           `${speed}×`,
           () => {
@@ -881,7 +905,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               }}
               onTimeUpdate={(e) => handleTimeUpdate(e.currentTarget.currentTime)}
               onSeeked={(e) => handleTimeUpdate(e.currentTarget.currentTime)}
-              onPlay={() => setIsPlaying(true)}
+              onPlay={() => {
+                seekArmedRef.current = true;
+                setSeekArmed(true);
+                setIsPlaying(true);
+              }}
               onPause={() => setIsPlaying(false)}
               onEnded={() => {
                 if (selectedMeta && !completedIds.has(selectedMeta.id)) toggleCompleted(selectedMeta.id);
