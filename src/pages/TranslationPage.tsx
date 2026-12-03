@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useRef, useState } from "react";
-import { useNavigate, useSearchParams } from "react-router";
-import { AutoAdvance, DiffFeedbackCard, PracticeCompletedCard } from "../components/english/DiffFeedbackCard";
+import { useEffect, useRef, useState } from "react";
+import { useSearchParams } from "react-router";
+import { AutoAdvance, DiffFeedbackCard } from "../components/english/DiffFeedbackCard";
 import { ERROR_LABELS } from "../components/english/RadarScoreCard";
 import { Button } from "../components/ui";
 import { loadUserChunks } from "../features/chunks/chunksStore";
@@ -12,11 +12,9 @@ import { createPracticeSet, createWrongBookSet, type PracticeDirectionMode } fro
 import { loadSentenceLibrary } from "../features/english/sentenceLibrary";
 import {
   clearTranslationPracticeSession,
-  loadReports,
   loadSchedulerHistory,
   loadTranslationPracticeSession,
   loadWrongBook,
-  saveReports,
   saveSchedulerHistory,
   saveTranslationPracticeSession,
   upsertWrongBookItem,
@@ -27,7 +25,7 @@ import type { ThemeColors } from "../types";
 
 type PracticeSourceFilter = "smart" | "chunks" | "builtin";
 
-function createGroup(directionMode: PracticeDirectionMode = "zh2en", sourceFilter: PracticeSourceFilter = "smart") {
+function buildQuestionBatch(directionMode: PracticeDirectionMode = "zh2en", sourceFilter: PracticeSourceFilter = "smart") {
   const history = loadSchedulerHistory();
   const baseQuestions = createPracticeSet({
     library: loadSentenceLibrary(),
@@ -58,12 +56,8 @@ function createGroup(directionMode: PracticeDirectionMode = "zh2en", sourceFilte
   return questions;
 }
 
-function confirmRestart(hasProgress: boolean) {
-  return !hasProgress || window.confirm("切换会重新开始本组，当前作答不会保留。继续吗？");
-}
-
 function createSession(directionMode: PracticeDirectionMode = "zh2en", sourceFilter: PracticeSourceFilter = "smart"): TranslationPracticeSession {
-  return { questions: createGroup(directionMode, sourceFilter), index: 0, answer: "", attempts: [], evaluation: null };
+  return { questions: buildQuestionBatch(directionMode, sourceFilter), index: 0, answer: "", attempts: [], evaluation: null };
 }
 
 function loadOrCreateSession(): TranslationPracticeSession {
@@ -74,7 +68,6 @@ function loadOrCreateSession(): TranslationPracticeSession {
 }
 
 export default function TranslationPage({ c }: { c: ThemeColors }) {
-  const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
   const wrongIdParam = searchParams.get("wrongId");
   const sourceParam = searchParams.get("source");
@@ -83,7 +76,6 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [holdAdvance, setHoldAdvance] = useState(false);
-  const [finished, setFinished] = useState(false);
   const [directionMode, setDirectionMode] = useState<PracticeDirectionMode>("zh2en");
   const [sourceFilter, setSourceFilter] = useState<PracticeSourceFilter>("smart");
   const [micActive, setMicActive] = useState(false);
@@ -127,7 +119,6 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         attempts: [],
         evaluation: null,
       });
-      setFinished(false);
       setMessage("");
     }
     setSearchParams({}, { replace: true });
@@ -135,11 +126,10 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     if (sourceParam !== "wrongbook") return;
-    const questions = createWrongBookSet(loadWrongBook(), "zh2en");
-    if (questions.length > 0) {
-      replacePractice({ questions, index: 0, answer: "", attempts: [], evaluation: null });
-      setFinished(false);
-      setMessage(`本组 ${questions.length} 题全部来自错题本。`);
+    const wrongQuestions = createWrongBookSet(loadWrongBook(), "zh2en");
+    if (wrongQuestions.length > 0) {
+      replacePractice({ questions: wrongQuestions, index: 0, answer: "", attempts: [], evaluation: null });
+      setMessage(`优先安排错题本中的 ${wrongQuestions.length} 道待复习题。`);
     }
     setSearchParams({}, { replace: true });
   }, [sourceParam]);
@@ -152,15 +142,6 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     setPractice(next);
     saveTranslationPracticeSession(next);
   }
-
-  const accepted = attempts.filter((item) => item.evaluation.verdict === "acceptable").length;
-  const tags = useMemo(
-    () =>
-      attempts
-        .flatMap((item) => item.evaluation.errorTags)
-        .reduce<Record<string, number>>((all, tag) => ({ ...all, [tag]: (all[tag] ?? 0) + 1 }), {}),
-    [attempts],
-  );
 
   async function submit() {
     if (!current) return;
@@ -175,7 +156,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     try {
       const result: Evaluation = await evaluateTranslation({ settings, question: current, answer });
       const attempt = { question: current, answer, evaluation: result, completedAt: Date.now() };
-      replacePractice({ ...practice, attempts: [...attempts, attempt], evaluation: result });
+      replacePractice({ ...practice, attempts: [...attempts, attempt].slice(-50), evaluation: result });
       recordSentenceAttempt(current.sentence.id, result.score, attempt.completedAt);
       const isChunkItem = current.sentence.id.startsWith("chunk:");
       if (result.verdict === "needs_improvement" || (current.kind === "review" && !isChunkItem)) {
@@ -190,26 +171,33 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
 
   function next() {
     stopMic();
-    if (index === questions.length - 1) {
-      saveReports([{ date: new Date().toLocaleDateString("zh-CN"), attempts, createdAt: Date.now() }, ...loadReports()]);
-      clearTranslationPracticeSession();
-      setFinished(true);
-      return;
+    if (index + 1 >= questions.length) {
+      const nextBatch = buildQuestionBatch(directionMode, sourceFilter);
+      replacePractice({
+        ...practice,
+        questions: nextBatch,
+        index: 0,
+        answer: "",
+        evaluation: null,
+      });
+    } else {
+      replacePractice({ ...practice, index: index + 1, answer: "", evaluation: null });
     }
-    replacePractice({ ...practice, index: index + 1, answer: "", evaluation: null });
     setMessage("");
   }
 
-  function restart(nextDir = directionMode, nextSource = sourceFilter) {
+  function switchSettings(nextDir = directionMode, nextSource = sourceFilter) {
     stopMic();
-    replacePractice(createSession(nextDir, nextSource));
-    setFinished(false);
+    replacePractice({
+      ...createSession(nextDir, nextSource),
+      attempts,
+    });
     setMessage("");
   }
 
   useEffect(() => {
     setHoldAdvance(false);
-  }, [index]);
+  }, [index, questions]);
 
   useEffect(() => {
     if (!evaluation || holdAdvance || !shouldAutoAdvance(evaluation.verdict)) return;
@@ -218,10 +206,10 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   }, [evaluation, index, holdAdvance]);
 
   useEffect(() => {
-    if (!shouldFocusAnswerInput({ view: "practice", hasEvaluation: Boolean(evaluation), finished })) return;
+    if (!shouldFocusAnswerInput({ view: "practice", hasEvaluation: Boolean(evaluation), finished: false })) return;
     const frame = window.requestAnimationFrame(() => answerInputRef.current?.focus());
     return () => window.cancelAnimationFrame(frame);
-  }, [index, evaluation, finished]);
+  }, [index, evaluation]);
 
   function toggleVoiceAnswer() {
     if (micActive) {
@@ -262,22 +250,6 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     void submit();
   }
 
-  if (finished) {
-    return (
-      <div className="container-focus pb-8">
-        <PracticeCompletedCard
-          c={c}
-          total={questions.length}
-          accepted={accepted}
-          tags={tags}
-          attempts={attempts}
-          onRestart={() => restart()}
-          onWrongBook={() => navigate("/wrongbook")}
-        />
-      </div>
-    );
-  }
-
   const prompt = current.direction === "en2zh" ? current.sentence.en : current.sentence.zh;
 
   return (
@@ -308,9 +280,9 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                 role="tab"
                 aria-selected={active}
                 onClick={() => {
-                  if (id === directionMode || !confirmRestart(attempts.length > 0 || answer.trim().length > 0)) return;
+                  if (id === directionMode) return;
                   setDirectionMode(id);
-                  restart(id, sourceFilter);
+                  switchSettings(id, sourceFilter);
                 }}
                 className="rounded-lg px-2.5 py-1 text-xs font-medium whitespace-nowrap cursor-pointer transition-colors"
                 style={{
@@ -330,9 +302,9 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             value={sourceFilter}
             onChange={(e) => {
               const s = e.target.value as PracticeSourceFilter;
-              if (s === sourceFilter || !confirmRestart(attempts.length > 0 || answer.trim().length > 0)) return;
+              if (s === sourceFilter) return;
               setSourceFilter(s);
-              restart(directionMode, s);
+              switchSettings(directionMode, s);
             }}
             className="h-7 sm:h-8 rounded-lg border px-2 text-xs font-medium outline-none"
             style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
@@ -346,7 +318,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             className="rounded-lg px-2 py-1 text-xs font-semibold zen-tnum shrink-0"
             style={{ background: c.inputBg, color: c.accent }}
           >
-            {index + 1}/{questions.length}
+            已答 {attempts.length} 题
           </span>
         </div>
       </div>
@@ -354,7 +326,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
       <div className="mx-auto flex w-full max-w-[720px] flex-col gap-2.5 sm:gap-3.5">
         <div
           data-testid="translation-prompt"
-          className="relative overflow-hidden rounded-2xl border px-3.5 py-3 sm:px-6 sm:py-5 text-center"
+          className="relative overflow-hidden rounded-2xl border px-3.5 py-3.5 sm:px-6 sm:py-5 text-center"
           style={{ background: "var(--bg-surface)", borderColor: "var(--border-subtle)" }}
         >
           <div className="mb-1.5 flex items-center justify-center gap-2">
@@ -363,7 +335,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             </span>
             {current.kind === "review" && (
               <span className="rounded-md px-1.5 py-0.5 text-[11px] font-medium" style={{ background: c.accentDim, color: c.accent }}>
-                复习
+                错题复习
               </span>
             )}
             {current.kind === "review" && current.previousIssues.length > 0 && (
@@ -372,7 +344,11 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               </span>
             )}
           </div>
-          <p data-testid="translation-prompt-text" className="mx-auto w-full break-words text-base sm:text-xl font-semibold leading-snug" style={{ color: c.fg }}>
+          <p
+            data-testid="translation-prompt-text"
+            className="mx-auto w-full break-words text-2xl sm:text-3xl md:text-[34px] font-bold leading-snug tracking-tight"
+            style={{ color: c.fg }}
+          >
             {prompt}
           </p>
         </div>
@@ -441,7 +417,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               <AutoAdvance c={c} onStay={() => setHoldAdvance(true)} />
             ) : (
               <Button type="button" variant="primary" c={c} className="self-center" onClick={next}>
-                {index === questions.length - 1 ? "完成练习" : "下一题"}
+                下一题
               </Button>
             )}
           </>

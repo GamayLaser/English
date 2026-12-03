@@ -33,8 +33,8 @@ import {
   type PodcastEpisodeMeta,
 } from "../features/podcast/podcastStore";
 import { groupPodcastCues, mergePodcastParagraphIndices } from "../features/podcast/podcastParagraphs";
-import { loadVocabMatcher, type VocabMatcher } from "../features/vocab/vocabMatcher";
-import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered, speakVocabText } from "../features/vocab/vocabStore";
+import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../features/vocab/vocabMatcher";
+import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered } from "../features/vocab/vocabStore";
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
 
@@ -63,6 +63,7 @@ const PodcastCueRow = memo(function PodcastCueRow({
   c,
   vocabMatcher,
   vocabMastered,
+  tokens,
   activeLineRef,
   onJumpCue,
   onOpenVocab,
@@ -76,6 +77,7 @@ const PodcastCueRow = memo(function PodcastCueRow({
   c: ThemeColors;
   vocabMatcher: VocabMatcher | null;
   vocabMastered: Set<string>;
+  tokens?: VocabToken[];
   activeLineRef?: RefObject<HTMLParagraphElement | null>;
   onJumpCue: (cue: PodcastCue) => void;
   onOpenVocab: (entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => void;
@@ -110,6 +112,7 @@ const PodcastCueRow = memo(function PodcastCueRow({
             text={text}
             matcher={vocabMatcher}
             excludedIds={vocabMastered}
+            tokens={tokens}
             onOpen={onOpenVocab}
           />
         </span>
@@ -618,7 +621,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     const card = placeVocabCard(entry, event, sentence);
     if (!card) return;
     setActiveVocabCard(card);
-    speakVocabText(entry.audioText || entry.word, 0.95);
   }, []);
 
   function toggleVocabCardBookmark(entry: VocabEntry, contextSentence: string) {
@@ -663,6 +665,40 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
 
   const activeMatcher = showVocabHints ? vocabMatcher : null;
 
+  const paragraphFallbackBlocks = useMemo(() => {
+    if (groupedCues.length > 0 || !episode) return [];
+    return mergePodcastParagraphIndices(episode.paragraphs).map((indices) => ({
+      keyPrefix: indices.join("-"),
+      lines: indices.flatMap((pIdx) =>
+        (episode.paragraphs[pIdx] ?? "")
+          .split("\n")
+          .map((line) => line.trim())
+          .filter(Boolean),
+      ),
+    }));
+  }, [groupedCues.length, episode]);
+
+  const episodeTokensByKey = useMemo(() => {
+    const map = new Map<string, VocabToken[]>();
+    if (!activeMatcher) return map;
+    const seenIds = new Set<string>();
+    if (groupedCues.length > 0) {
+      for (const group of groupedCues) {
+        for (const { cue } of group.items) {
+          map.set(cue.id, tokenizeVocabMatches(cue.text, activeMatcher, { seenIds, excludedIds: vocabMastered }));
+        }
+      }
+      return map;
+    }
+    for (const block of paragraphFallbackBlocks) {
+      block.lines.forEach((line, lineIndex) => {
+        const key = `${block.keyPrefix}-${lineIndex}`;
+        map.set(key, tokenizeVocabMatches(line, activeMatcher, { seenIds, excludedIds: vocabMastered }));
+      });
+    }
+    return map;
+  }, [activeMatcher, groupedCues, paragraphFallbackBlocks, vocabMastered]);
+
   function renderTranscriptBody() {
     if (groupedCues.length > 0) {
       return groupedCues.flatMap((group) =>
@@ -680,6 +716,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               c={c}
               vocabMatcher={activeMatcher}
               vocabMastered={vocabMastered}
+              tokens={episodeTokensByKey.get(cue.id)}
               activeLineRef={active ? activeLineRef : undefined}
               onJumpCue={jumpToCue}
               onOpenVocab={openVocabCard}
@@ -688,31 +725,28 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         }),
       );
     }
-    const blocks = episode ? mergePodcastParagraphIndices(episode.paragraphs) : [];
-    return blocks.flatMap((indices) => {
-      const lines = indices.flatMap((pIdx) =>
-        (episode?.paragraphs[pIdx] ?? "")
-          .split("\n")
-          .map((line) => line.trim())
-          .filter(Boolean),
-      );
-      return lines.map((line, lineIndex) => (
-        <PodcastCueRow
-          key={`${indices.join("-")}-${lineIndex}`}
-          text={line}
-          cue={null}
-          active={false}
-          seekArmed={seekArmed}
-          fontSize={fontStyle.size}
-          lineHeight={fontStyle.lineHeight}
-          c={c}
-          vocabMatcher={activeMatcher}
-          vocabMastered={vocabMastered}
-          onJumpCue={jumpToCue}
-          onOpenVocab={openVocabCard}
-        />
-      ));
-    });
+    return paragraphFallbackBlocks.flatMap((block) =>
+      block.lines.map((line, lineIndex) => {
+        const key = `${block.keyPrefix}-${lineIndex}`;
+        return (
+          <PodcastCueRow
+            key={key}
+            text={line}
+            cue={null}
+            active={false}
+            seekArmed={seekArmed}
+            fontSize={fontStyle.size}
+            lineHeight={fontStyle.lineHeight}
+            c={c}
+            vocabMatcher={activeMatcher}
+            vocabMastered={vocabMastered}
+            tokens={episodeTokensByKey.get(key)}
+            onJumpCue={jumpToCue}
+            onOpenVocab={openVocabCard}
+          />
+        );
+      }),
+    );
   }
 
   function toggleVolume(volumeId: string) {

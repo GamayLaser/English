@@ -39,7 +39,6 @@ import {
   prefetchCardImage,
   saveVocabBookmarks,
   saveVocabMastered,
-  speakVocabText,
 } from "../features/vocab/vocabStore";
 import { api } from "../lib/api";
 import {
@@ -717,13 +716,13 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
           ...seg,
           vocabTokens:
             !seg.translation && showVocabHints && vocabMatcher
-              ? tokenizeVocabMatches(seg.text, vocabMatcher, { seenIds })
+              ? tokenizeVocabMatches(seg.text, vocabMatcher, { seenIds, excludedIds: vocabMastered })
               : undefined,
         })),
       });
     }
     return map;
-  }, [paragraphs, progress.annotations, showVocabHints, vocabMatcher]);
+  }, [paragraphs, progress.annotations, showVocabHints, vocabMatcher, vocabMastered]);
 
   const handleVocabHitClick = useCallback(
     (entry: VocabEntry, event: MouseEvent<HTMLSpanElement>, contextSentence: string) => {
@@ -731,7 +730,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       if (!card) return;
       setPending(null);
       setActiveVocabCard(card);
-      speakVocabText(entry.audioText || entry.word, 0.95);
     },
     [],
   );

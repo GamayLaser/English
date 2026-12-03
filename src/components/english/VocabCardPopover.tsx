@@ -1,7 +1,7 @@
 import { memo, useMemo, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
-import { tokenizeVocabMatches, type VocabMatcher } from "../../features/vocab/vocabMatcher";
+import { tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../../features/vocab/vocabMatcher";
 import { getCardImageUrl, prefetchCardImage } from "../../features/vocab/vocabStore";
 import type { ThemeColors } from "../../types";
 
@@ -38,6 +38,7 @@ export const VocabLinkedText = memo(function VocabLinkedText({
   text,
   matcher,
   excludedIds,
+  tokens: precomputedTokens,
   className,
   hitClassName,
   onOpen,
@@ -45,13 +46,14 @@ export const VocabLinkedText = memo(function VocabLinkedText({
   text: string;
   matcher: VocabMatcher | null;
   excludedIds?: Set<string>;
+  tokens?: VocabToken[];
   className?: string;
   hitClassName?: string;
   onOpen: (entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => void;
 }) {
   const tokens = useMemo(
-    () => tokenizeVocabMatches(text, matcher),
-    [text, matcher],
+    () => precomputedTokens ?? tokenizeVocabMatches(text, matcher, { excludedIds }),
+    [precomputedTokens, text, matcher, excludedIds],
   );
   return (
     <>

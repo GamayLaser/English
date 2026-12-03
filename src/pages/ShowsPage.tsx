@@ -13,8 +13,8 @@ import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
 import { nextPlaybackRate, PLAYBACK_RATES } from "../features/media/playbackRates";
 import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import { formatTime, parseSubtitles, type SubtitleCue } from "../features/video/srtParser";
-import { loadVocabMatcher, type VocabMatcher } from "../features/vocab/vocabMatcher";
-import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered, speakVocabText } from "../features/vocab/vocabStore";
+import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../features/vocab/vocabMatcher";
+import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered } from "../features/vocab/vocabStore";
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
 
@@ -63,6 +63,7 @@ type TranscriptRowProps = {
   activeLineRef: RefObject<HTMLDivElement | null>;
   vocabMatcher: VocabMatcher | null;
   vocabMastered: Set<string>;
+  tokens?: VocabToken[];
   onJump: (cue: SubtitleCue) => void;
   onOpenVocab: (entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => void;
 };
@@ -76,6 +77,7 @@ const TranscriptRow = memo(function TranscriptRow({
   activeLineRef,
   vocabMatcher,
   vocabMastered,
+  tokens,
   onJump,
   onOpenVocab,
 }: TranscriptRowProps) {
@@ -115,6 +117,7 @@ const TranscriptRow = memo(function TranscriptRow({
               text={cue.en}
               matcher={vocabMatcher}
               excludedIds={vocabMastered}
+              tokens={tokens}
               onOpen={onOpenVocab}
             />
           </p>
@@ -147,7 +150,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [cropBottom, setCropBottom] = useState(0);
   const [videoAspect, setVideoAspect] = useState("16 / 9");
   const [cues, setCues] = useState<SubtitleCue[]>([]);
-  const [cueShown, setCueShown] = useState(90);
   const [activeCueIndex, setActiveCueIndex] = useState(-1);
   const activeCueIndexRef = useRef(-1);
   const [subMode, setSubMode] = useState<SubtitleMode>("bilingual");
@@ -156,13 +158,16 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
   const [loopSentence, setLoopSentence] = useState(false);
   const [lockedCue, setLockedCue] = useState<SubtitleCue | null>(null);
-  const [recording, setRecording] = useState(false);
-  const [myRecordingUrl, setMyRecordingUrl] = useState<string | null>(null);
   const [audioOnlyMode, setAudioOnlyMode] = useState(false);
   const [mediaPlaying, setMediaPlaying] = useState(false);
   const [mediaTime, setMediaTime] = useState(0);
   const [mediaDuration, setMediaDuration] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
+  const [cssLandscapeFs, setCssLandscapeFs] = useState(false);
+  const [portraitViewport, setPortraitViewport] = useState(() =>
+    typeof window !== "undefined" ? window.innerHeight > window.innerWidth : false,
+  );
+  const [controlsVisible, setControlsVisible] = useState(true);
   const [vocabMatcher, setVocabMatcher] = useState<VocabMatcher | null>(null);
   const [cdnBaseUrl, setCdnBaseUrl] = useState("");
   const [vocabBookmarks, setVocabBookmarks] = useState<Set<string>>(() => loadVocabProgress().bookmarked);
@@ -176,9 +181,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const transcriptScrollRef = useRef<HTMLDivElement | null>(null);
   const activeLineRef = useRef<HTMLDivElement | null>(null);
   const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
-  const recorderRef = useRef<MediaRecorder | null>(null);
-  const recordAudioRef = useRef<HTMLAudioElement | null>(null);
-  const compareTimerRef = useRef<number | null>(null);
+  const controlsTimerRef = useRef<number | null>(null);
   const pendingSeekSecRef = useRef<number | null>(null);
   const skipNextAutoScrollRef = useRef(false);
 
@@ -194,10 +197,31 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }, [toolsDrawerOpen]);
 
   useEffect(() => {
+    const updateOrientation = () => setPortraitViewport(window.innerHeight > window.innerWidth);
+    window.addEventListener("resize", updateOrientation);
     return () => {
-      if (compareTimerRef.current !== null) window.clearTimeout(compareTimerRef.current);
+      window.removeEventListener("resize", updateOrientation);
+      if (controlsTimerRef.current !== null) window.clearTimeout(controlsTimerRef.current);
     };
   }, []);
+
+  const bumpControls = useCallback(() => {
+    setControlsVisible(true);
+    if (controlsTimerRef.current !== null) window.clearTimeout(controlsTimerRef.current);
+    controlsTimerRef.current = window.setTimeout(() => {
+      const vid = videoRef.current;
+      if (vid && !vid.paused && !vid.ended) setControlsVisible(false);
+    }, 2800);
+  }, []);
+
+  useEffect(() => {
+    if (!mediaPlaying) {
+      setControlsVisible(true);
+      if (controlsTimerRef.current !== null) window.clearTimeout(controlsTimerRef.current);
+    } else {
+      bumpControls();
+    }
+  }, [mediaPlaying, bumpControls]);
 
   const vttTrackUrl = useMemo(() => {
     if (!cues.length || subMode === "hidden") return "";
@@ -212,41 +236,30 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }, [vttTrackUrl]);
 
   useEffect(() => {
-    const syncNativeTrackMode = (showNative: boolean) => {
-      const tracks = videoRef.current?.textTracks;
-      if (!tracks || tracks.length === 0) return;
-      tracks[0].mode = showNative ? "showing" : "hidden";
-    };
     const onFsChange = () => {
       const fsEl = document.fullscreenElement || (document as unknown as { webkitFullscreenElement?: Element }).webkitFullscreenElement;
-      const inStage = Boolean(fsEl && videoStageRef.current && fsEl === videoStageRef.current);
-      const inNativeVideoFs = Boolean(fsEl && videoRef.current && fsEl === videoRef.current);
-      setIsFullscreen(inStage || inNativeVideoFs);
-      syncNativeTrackMode(inNativeVideoFs);
-    };
-    const videoEl = videoRef.current;
-    const onWebkitBegin = () => {
-      setIsFullscreen(true);
-      syncNativeTrackMode(true);
-    };
-    const onWebkitEnd = () => {
-      setIsFullscreen(false);
-      syncNativeTrackMode(false);
+      const active = Boolean(fsEl && videoStageRef.current && fsEl === videoStageRef.current);
+      setIsFullscreen(active);
+      if (!active) {
+        try {
+          (screen.orientation as { unlock?: () => void } | undefined)?.unlock?.();
+        } catch {}
+      }
     };
     document.addEventListener("fullscreenchange", onFsChange);
     document.addEventListener("webkitfullscreenchange", onFsChange);
-    videoEl?.addEventListener("webkitbeginfullscreen", onWebkitBegin);
-    videoEl?.addEventListener("webkitendfullscreen", onWebkitEnd);
     return () => {
       document.removeEventListener("fullscreenchange", onFsChange);
       document.removeEventListener("webkitfullscreenchange", onFsChange);
-      videoEl?.removeEventListener("webkitbeginfullscreen", onWebkitBegin);
-      videoEl?.removeEventListener("webkitendfullscreen", onWebkitEnd);
     };
   }, [videoSrc]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape" && cssLandscapeFs) {
+        setCssLandscapeFs(false);
+        return;
+      }
       if (activeVocabCard || isTypingTarget(event.target) || event.metaKey || event.ctrlKey || event.altKey) return;
       if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
         if (nudgeMediaTime(videoRef.current, event.key === "ArrowRight" ? 5 : -5)) event.preventDefault();
@@ -257,18 +270,19 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [activeVocabCard]);
+  }, [activeVocabCard, cssLandscapeFs]);
 
   useEffect(() => {
     return registerSpacebarMedia(() => {
-      const recAudio = recordAudioRef.current;
-      if (recAudio && !recAudio.paused && !recAudio.ended) {
-        recAudio.pause();
+      const vid = videoRef.current;
+      if (vid && videoSrc) {
+        if (vid.paused || vid.ended) void vid.play().catch(() => {});
+        else vid.pause();
         return true;
       }
       return false;
     });
-  }, []);
+  }, [videoSrc]);
 
   useEffect(() => {
     loadVocabMatcher().then(setVocabMatcher).catch(() => {});
@@ -295,14 +309,17 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }, []);
 
   const activeCue = activeCueIndex >= 0 ? cues[activeCueIndex] : null;
+  const anyFullscreen = isFullscreen || cssLandscapeFs;
 
-  useEffect(() => {
-    setCueShown(90);
-  }, [videoSrc]);
-
-  useEffect(() => {
-    if (activeCueIndex + 12 > cueShown) setCueShown(activeCueIndex + 36);
-  }, [activeCueIndex, cueShown]);
+  const cueTokensById = useMemo(() => {
+    const map = new Map<string, VocabToken[]>();
+    if (!vocabMatcher || cues.length === 0) return map;
+    const seenIds = new Set<string>();
+    for (const cue of cues) {
+      map.set(cue.id, tokenizeVocabMatches(cue.en, vocabMatcher, { seenIds, excludedIds: vocabMastered }));
+    }
+    return map;
+  }, [cues, vocabMatcher, vocabMastered]);
 
   useEffect(() => {
     if (videoRef.current) {
@@ -371,29 +388,38 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   );
 
   async function toggleStageFullscreen() {
+    if (cssLandscapeFs) {
+      setCssLandscapeFs(false);
+      return;
+    }
     const fsDoc = document as Document & {
       webkitFullscreenElement?: Element;
       webkitExitFullscreen?: () => Promise<void>;
     };
     if (fsDoc.fullscreenElement || fsDoc.webkitFullscreenElement) {
+      try {
+        (screen.orientation as { unlock?: () => void } | undefined)?.unlock?.();
+      } catch {}
       if (fsDoc.exitFullscreen) await fsDoc.exitFullscreen().catch(() => {});
       else if (fsDoc.webkitExitFullscreen) await fsDoc.webkitExitFullscreen().catch(() => {});
       return;
     }
     const stage = videoStageRef.current as (HTMLDivElement & { webkitRequestFullscreen?: () => Promise<void> }) | null;
     if (stage?.requestFullscreen) {
-      await stage.requestFullscreen().catch(() => {
-        const v = videoRef.current as (HTMLVideoElement & { webkitEnterFullscreen?: () => void }) | null;
-        v?.webkitEnterFullscreen?.();
-      });
-      return;
+      try {
+        await stage.requestFullscreen();
+        try {
+          await (screen.orientation as { lock?: (mode: string) => Promise<void> } | undefined)?.lock?.("landscape");
+        } catch {}
+        return;
+      } catch {
+        // Fall back to CSS landscape fullscreen below.
+      }
     }
-    if (stage?.webkitRequestFullscreen) {
-      await stage.webkitRequestFullscreen().catch(() => {});
-      return;
-    }
-    const v = videoRef.current as (HTMLVideoElement & { webkitEnterFullscreen?: () => void }) | null;
-    v?.webkitEnterFullscreen?.();
+    setCssLandscapeFs(true);
+    try {
+      await (screen.orientation as { lock?: (mode: string) => Promise<void> } | undefined)?.lock?.("landscape");
+    } catch {}
   }
 
   function togglePlayPause() {
@@ -401,67 +427,13 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     if (!el) return;
     if (el.paused || el.ended) void el.play().catch(() => {});
     else el.pause();
-  }
-
-  async function toggleShadowRecord() {
-    if (recording && recorderRef.current) {
-      recorderRef.current.stop();
-      setRecording(false);
-      return;
-    }
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const mimeType = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4"].find((type) => MediaRecorder.isTypeSupported(type)) ?? "";
-      const rec = mimeType ? new MediaRecorder(stream, { mimeType }) : new MediaRecorder(stream);
-      const chunks: BlobPart[] = [];
-      rec.ondataavailable = (e) => {
-        if (e.data.size > 0) chunks.push(e.data);
-      };
-      rec.onstop = () => {
-        stream.getTracks().forEach((t) => t.stop());
-        const blob = new Blob(chunks, { type: rec.mimeType || "audio/webm" });
-        if (myRecordingUrl) URL.revokeObjectURL(myRecordingUrl);
-        const url = URL.createObjectURL(blob);
-        setMyRecordingUrl(url);
-      };
-      recorderRef.current = rec;
-      rec.start();
-      setRecording(true);
-    } catch {
-      setStatusMessage("无法访问麦克风，请检查浏览器权限。");
-    }
-  }
-
-  function playShadowComparison() {
-    if (!myRecordingUrl) return;
-    const targetCue = lockedCue ?? activeCue;
-    const vid = videoRef.current;
-    if (vid && targetCue) {
-      vid.currentTime = targetCue.startSec;
-      void vid.play().catch(() => {});
-      const ms = Math.max(800, (targetCue.endSec - targetCue.startSec) * 1000 / speed);
-      if (compareTimerRef.current !== null) window.clearTimeout(compareTimerRef.current);
-      compareTimerRef.current = window.setTimeout(() => {
-        compareTimerRef.current = null;
-        vid.pause();
-        const audio = new Audio(myRecordingUrl);
-        recordAudioRef.current?.pause();
-        recordAudioRef.current = audio;
-        void audio.play().catch(() => {});
-      }, ms);
-      return;
-    }
-    const audio = new Audio(myRecordingUrl);
-    recordAudioRef.current?.pause();
-    recordAudioRef.current = audio;
-    void audio.play().catch(() => {});
+    bumpControls();
   }
 
   const openVocabCard = useCallback((entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => {
     const card = placeVocabCard(entry, event, sentence);
     if (!card) return;
     setActiveVocabCard(card);
-    speakVocabText(entry.audioText || entry.word, 0.95);
   }, []);
 
   function toggleVocabCardBookmark(entry: VocabEntry, contextSentence: string) {
@@ -515,12 +487,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   function backToLibrary() {
     videoRef.current?.pause();
-    if (recorderRef.current && recorderRef.current.state !== "inactive") {
-      try {
-        recorderRef.current.stop();
-      } catch {}
-    }
-    setRecording(false);
+    setCssLandscapeFs(false);
     setVideoSrc("");
     setActiveTitle("未选择视频");
     setCropBottom(0);
@@ -592,8 +559,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           loopSentence,
           !cues.length,
         )}
-        {toolChip(recording ? "停止录音" : "跟读录音", () => void toggleShadowRecord(), recording, false, recording)}
-        {myRecordingUrl && toolChip("原声对比", playShadowComparison, true)}
       </>
     );
   }
@@ -602,7 +567,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     <div
       className={
         videoSrc
-          ? `zen-page-enter -mx-3 -my-3 sm:-mx-4 sm:-my-4 px-1 pt-1.5 pb-1.5 sm:px-2 h-[calc(100dvh-3.5rem)] flex flex-col gap-1.5 overflow-hidden md:-mx-7 md:-my-6 md:px-2.5 md:pt-2 md:pb-2 ${
+          ? `${cssLandscapeFs ? "" : "zen-page-enter "}-mx-3 -my-3 sm:-mx-4 sm:-my-4 px-1 pt-1.5 pb-1.5 sm:px-2 h-[calc(100dvh-3.5rem)] flex flex-col gap-1.5 overflow-hidden md:-mx-7 md:-my-6 md:px-2.5 md:pt-2 md:pb-2 ${
               !pcDockCollapsed ? "lg:pl-[6.25rem] lg:pr-1.5" : "lg:px-2"
             }`
           : "space-y-4 pb-8 zen-page-enter"
@@ -653,25 +618,41 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             )}
           </div>
 
-          <Card c={c} className={audioOnlyMode && !isFullscreen ? "overflow-hidden p-2.5 sm:p-3" : "overflow-hidden"}>
+          <Card c={c} className={audioOnlyMode && !anyFullscreen ? "overflow-hidden p-2.5 sm:p-3" : "overflow-hidden"}>
             <div
               ref={videoStageRef}
+              onMouseMove={bumpControls}
+              onClick={togglePlayPause}
               className={
-                audioOnlyMode && !isFullscreen
+                audioOnlyMode && !anyFullscreen
                   ? "sr-only w-px h-px overflow-hidden pointer-events-none"
-                  : isFullscreen
-                    ? "relative w-full h-full overflow-hidden flex items-center justify-center bg-black"
-                    : "relative w-full overflow-hidden flex items-center justify-center bg-black max-h-[32dvh] sm:max-h-[38dvh] lg:max-h-none"
+                  : cssLandscapeFs
+                    ? "fixed z-[90] overflow-hidden flex items-center justify-center bg-black"
+                    : isFullscreen
+                      ? "relative w-full h-full overflow-hidden flex items-center justify-center bg-black"
+                      : "relative w-full overflow-hidden flex items-center justify-center bg-black max-h-[32dvh] sm:max-h-[38dvh] lg:max-h-none cursor-pointer"
               }
-              style={!audioOnlyMode && !isFullscreen ? { aspectRatio: videoAspect } : undefined}
+              style={
+                cssLandscapeFs
+                  ? portraitViewport
+                    ? {
+                        top: "50%",
+                        left: "50%",
+                        width: "100dvh",
+                        height: "100dvw",
+                        transform: "translate(-50%, -50%) rotate(90deg)",
+                      }
+                    : { inset: 0, width: "100dvw", height: "100dvh" }
+                  : !audioOnlyMode && !isFullscreen
+                    ? { aspectRatio: videoAspect }
+                    : undefined
+              }
             >
               <video
                 ref={videoRef}
                 preload="auto"
                 playsInline
                 src={videoSrc}
-                controls
-                controlsList="nodownload nofullscreen"
                 onPlay={() => setMediaPlaying(true)}
                 onPause={() => setMediaPlaying(false)}
                 onEnded={() => setMediaPlaying(false)}
@@ -681,9 +662,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   if (videoWidth > 0 && videoHeight > 0) {
                     const h = cropBottom > 0 ? videoHeight * (1 - cropBottom) : videoHeight;
                     setVideoAspect(`${videoWidth} / ${h}`);
-                  }
-                  if (e.currentTarget.textTracks?.[0]) {
-                    e.currentTarget.textTracks[0].mode = "hidden";
                   }
                   const pendingSeek = pendingSeekSecRef.current;
                   if (pendingSeek !== null) {
@@ -705,32 +683,22 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   <track kind="subtitles" src={vttTrackUrl} srcLang="en" label="Subtitles" />
                 )}
               </video>
-              <button
-                type="button"
-                onClick={() => void toggleStageFullscreen()}
-                aria-label={isFullscreen ? "退出全屏" : "全屏播放（含字幕）"}
-                title={isFullscreen ? "退出全屏" : "全屏播放（含字幕）"}
-                className="absolute right-2 top-2 z-20 grid size-7 sm:size-8 place-items-center rounded-lg bg-black/45 text-white/90 hover:bg-black/65 transition-colors cursor-pointer"
-              >
-                {isFullscreen ? (
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3" />
-                  </svg>
-                ) : (
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
-                  </svg>
-                )}
-              </button>
+
               {activeCue && subMode !== "hidden" && (
                 <div
-                  className={`pointer-events-none absolute inset-x-3 lg:inset-x-4 flex flex-col items-center text-center gap-0.5 ${
-                    isFullscreen ? "bottom-5 sm:bottom-8" : "bottom-2 sm:bottom-3 lg:bottom-4"
+                  className={`pointer-events-none absolute inset-x-3 lg:inset-x-4 flex flex-col items-center text-center gap-0.5 transition-all duration-200 ${
+                    controlsVisible
+                      ? anyFullscreen
+                        ? "bottom-12 sm:bottom-14"
+                        : "bottom-10 sm:bottom-11"
+                      : anyFullscreen
+                        ? "bottom-4 sm:bottom-6"
+                        : "bottom-2 sm:bottom-3"
                   }`}
                 >
                   <span
                     className={`px-1.5 font-semibold text-white leading-snug ${
-                      isFullscreen ? "text-base sm:text-xl md:text-2xl" : "text-xs sm:text-sm md:text-base"
+                      anyFullscreen ? "text-base sm:text-xl md:text-2xl" : "text-xs sm:text-sm md:text-base"
                     }`}
                     style={{ textShadow: "0 1px 3px rgba(0,0,0,0.95), 0 0 8px rgba(0,0,0,0.85)" }}
                   >
@@ -739,7 +707,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   {subMode === "bilingual" && activeCue.zh && (
                     <span
                       className={`px-1 text-slate-100 leading-snug ${
-                        isFullscreen ? "text-sm sm:text-base" : "text-[11px] lg:text-xs"
+                        anyFullscreen ? "text-sm sm:text-base" : "text-[11px] lg:text-xs"
                       }`}
                       style={{ textShadow: "0 1px 3px rgba(0,0,0,0.95), 0 0 8px rgba(0,0,0,0.85)" }}
                     >
@@ -748,9 +716,70 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   )}
                 </div>
               )}
+
+              {/* Unified Single Player Bar with ONE Landscape-Fullscreen Button */}
+              <div
+                onClick={(e) => e.stopPropagation()}
+                className={`absolute inset-x-0 bottom-0 z-20 flex items-center gap-2 px-2.5 py-1.5 bg-gradient-to-t from-black/80 via-black/45 to-transparent text-white transition-opacity duration-200 ${
+                  controlsVisible ? "opacity-100" : "opacity-0 pointer-events-none"
+                }`}
+              >
+                <button
+                  type="button"
+                  onClick={togglePlayPause}
+                  aria-label={mediaPlaying ? "暂停" : "播放"}
+                  className="grid size-7 shrink-0 place-items-center rounded-md hover:bg-white/15 cursor-pointer"
+                >
+                  {mediaPlaying ? (
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                      <rect x="6" y="4" width="4" height="16" rx="1" />
+                      <rect x="14" y="4" width="4" height="16" rx="1" />
+                    </svg>
+                  ) : (
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" className="ml-0.5">
+                      <polygon points="6 4 20 12 6 20 6 4" />
+                    </svg>
+                  )}
+                </button>
+                <span className="shrink-0 text-[11px] font-medium zen-tnum text-white/90">
+                  {formatTime(mediaTime)} / {formatTime(mediaDuration)}
+                </span>
+                <input
+                  type="range"
+                  min={0}
+                  max={mediaDuration || 100}
+                  step={0.5}
+                  value={Math.min(mediaTime, mediaDuration || 100)}
+                  onChange={(e) => {
+                    const sec = Number(e.target.value);
+                    setMediaTime(sec);
+                    if (videoRef.current) videoRef.current.currentTime = sec;
+                    bumpControls();
+                  }}
+                  aria-label="视频进度"
+                  className="flex-1 min-w-0 h-1 cursor-pointer accent-white"
+                />
+                <button
+                  type="button"
+                  onClick={() => void toggleStageFullscreen()}
+                  aria-label={anyFullscreen ? "退出横屏全屏" : "横屏全屏"}
+                  title={anyFullscreen ? "退出全屏" : "横屏全屏（含字幕）"}
+                  className="grid size-7 shrink-0 place-items-center rounded-md hover:bg-white/15 cursor-pointer"
+                >
+                  {anyFullscreen ? (
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3" />
+                    </svg>
+                  ) : (
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                    </svg>
+                  )}
+                </button>
+              </div>
             </div>
 
-            {audioOnlyMode && !isFullscreen && (
+            {audioOnlyMode && !anyFullscreen && (
               <div className="flex items-center gap-2.5">
                 <button
                   type="button"
@@ -844,7 +873,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 </p>
               </div>
             ) : (
-              cues.slice(0, cueShown).map((cue, idx) => (
+              cues.map((cue, idx) => (
                 <TranscriptRow
                   key={cue.id}
                   cue={cue}
@@ -855,20 +884,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   activeLineRef={activeLineRef}
                   vocabMatcher={vocabMatcher}
                   vocabMastered={vocabMastered}
+                  tokens={cueTokensById.get(cue.id)}
                   onJump={jumpToCue}
                   onOpenVocab={openVocabCard}
                 />
               ))
-            )}
-            {cueShown < cues.length && (
-              <button
-                type="button"
-                className="w-full rounded-xl py-2 text-xs font-semibold cursor-pointer"
-                style={{ background: c.inputBg, color: c.accent }}
-                onClick={() => setCueShown((count) => count + 80)}
-              >
-                继续显示后面 {cues.length - cueShown} 句
-              </button>
             )}
           </div>
         </Card>
