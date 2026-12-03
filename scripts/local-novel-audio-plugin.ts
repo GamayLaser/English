@@ -30,7 +30,7 @@ export function localNovelAudioPlugin(projectRoot: string): Plugin {
         const parts = relative.split("/");
         if (parts.length !== 2 || !parts[0] || !parts[1]) return next();
         if (parts.some((p) => p.includes("..") || p.includes("\\") || p.includes("\0"))) return next();
-        if (!/^vol-[1-5]$/.test(parts[0])) return next();
+        if (!/^vol-[1-6]$/.test(parts[0])) return next();
         if (path.extname(parts[1]).toLowerCase() !== ".mp3") return next();
 
         const filePath = path.join(novelsDir, parts[0], parts[1]);

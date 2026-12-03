@@ -1,1 +1,571 @@
-{"id":"vol-5/061-Eight-at-the-Factory","volumeId":"vol-5","title":"Book Five · Chapter 61: Eight at the Factory","wordCount":618,"story":"The agreed checking day comes in June.\n\nRonan buys two return tickets to Lumen. The sixty-yuan cost goes into their business record. Mia puts the tickets in the folder beside the appointment note.\n\nThey have spent the preparation weeks answering enquiries and paying the ordinary bills as they fall due. Now the factory has confirmed that the eight units are ready for their agreed check.\n\nAt the gate, a worker finds both their names on the visitors' page. He directs them to the checking area, where Mr Peng is waiting.\n\nEight S-10 units stand in a clear row. Their cartons are beside the packing table.\n\nRonan stops for a moment before opening the folder.\n\nMia touches his arm.\n\n“Eight,” she says.\n\n“I counted.”\n\n“I thought you might.”\n\nThe factory technician brings the current batch records. They begin with the selected set and the actual units in front of them.\n\nMia reads the agreed parts from the order. The technician shows them on the first unit and identifies its record. Ronan writes the reference on his working note.\n\nThe front panel matches the current instructions. The supplied parts match the selected set. The technician performs the planned checks and enters the results while Mia watches.\n\nThen they move to the next unit.\n\nThey continue through all eight. Mia asks a question when a technical entry needs explaining. The technician shows her the relevant current record before answering.\n\nRonan checks the physical details needed for the journey. He compares the full stand size with the agreed information. At the packing table, he checks the carton dimensions against the actual cartons.\n\nThe factory worker brings the recorded packed weights. Ronan matches those to the current packing choice before adding them to the transport page.\n\nThese are the eight units Clara will receive. He wants the report to let her follow them clearly.\n\nHalfway through, the technician pauses to answer another worker's question. That worker has his own check to finish before lunch.\n\nRonan and Mia use the pause to compare their notes. They find the same references beside the same units. When the technician returns, they continue from the next marked place.\n\nBy late morning, all eight have completed the agreed product checks. Each has the correct selected parts and its own completed technical record.\n\nThey inspect the packing supports too. The stands sit firmly in the fitted pieces. The carton surfaces are dry and clean. Mia checks where the product papers will go inside each one.\n\nMr Peng comes back as they finish that stage.\n\n“Enough work for a morning?” he asks.\n\n“Enough to make the afternoon useful,” Ronan says, holding up the unfinished picture list.\n\nMr Peng arranges permission for them to use the factory camera in the checking area. The technician will need it for another job later. They agree to complete their photographs first and return it before leaving.\n\nAt lunch, Ronan and Mia sit on a shaded bench with the food they brought. His shirt is damp between the shoulders. She stretches her fingers before opening her food box.\n\n“Tired?” he asks.\n\n“Hungry first.”\n\nHe gives her the larger portion of vegetables. She moves half back onto his rice.\n\nThey eat without opening the folder again. A worker on the next bench offers them a little salt. Mia thanks him and passes it to Ronan.\n\nMia takes a little scrap of paper from her bag. During the bus journey, she drew the shape of a sleeping passenger's hat.\n\nRonan studies it, then looks at her.\n\n“I thought he was awake.”\n\n“The hat was very still.”\n\nThey laugh quietly in the shade. When the break ends, they gather their things and return to finish the eight rows.","studyGuide":"## 词句提示\n\nbatch＝本次的一批；dimension＝实际尺寸；portion＝一份中的部分；fitted＝按形状贴合的。\n\n## 理解问题\n\n1. 两人在哪里、怎样实际检查全部八台？Ronan与Mia分别核实了哪些内容？\n2. 往返花费是多少？照片和逐台对应记录完成了吗，相机是谁的？\n\n## 读句子\n\n**These are the eight units Clara will receive.**\n\n拆开看：These are / the eight units / Clara will receive.\n\n眼前这些就是／这八台实物／Clara之后将收到的。","estimatedMinutes":5,"volumeTitle":"第五卷 · 我们自己的家","chapterIndex":61}
+{
+  "id": "vol-5/061-Eight-at-the-Factory",
+  "volumeId": "vol-5",
+  "title": "Book Five · Chapter 61: Eight at the Factory",
+  "wordCount": 618,
+  "story": "The agreed checking day comes in June.\n\nRonan buys two return tickets to Lumen. The sixty-yuan cost goes into their business record. Mia puts the tickets in the folder beside the appointment note.\n\nThey have spent the preparation weeks answering enquiries and paying the ordinary bills as they fall due. Now the factory has confirmed that the eight units are ready for their agreed check.\n\nAt the gate, a worker finds both their names on the visitors' page. He directs them to the checking area, where Mr Peng is waiting.\n\nEight S-10 units stand in a clear row. Their cartons are beside the packing table.\n\nRonan stops for a moment before opening the folder.\n\nMia touches his arm.\n\n“Eight,” she says.\n\n“I counted.”\n\n“I thought you might.”\n\nThe factory technician brings the current batch records. They begin with the selected set and the actual units in front of them.\n\nMia reads the agreed parts from the order. The technician shows them on the first unit and identifies its record. Ronan writes the reference on his working note.\n\nThe front panel matches the current instructions. The supplied parts match the selected set. The technician performs the planned checks and enters the results while Mia watches.\n\nThen they move to the next unit.\n\nThey continue through all eight. Mia asks a question when a technical entry needs explaining. The technician shows her the relevant current record before answering.\n\nRonan checks the physical details needed for the journey. He compares the full stand size with the agreed information. At the packing table, he checks the carton dimensions against the actual cartons.\n\nThe factory worker brings the recorded packed weights. Ronan matches those to the current packing choice before adding them to the transport page.\n\nThese are the eight units Clara will receive. He wants the report to let her follow them clearly.\n\nHalfway through, the technician pauses to answer another worker's question. That worker has his own check to finish before lunch.\n\nRonan and Mia use the pause to compare their notes. They find the same references beside the same units. When the technician returns, they continue from the next marked place.\n\nBy late morning, all eight have completed the agreed product checks. Each has the correct selected parts and its own completed technical record.\n\nThey inspect the packing supports too. The stands sit firmly in the fitted pieces. The carton surfaces are dry and clean. Mia checks where the product papers will go inside each one.\n\nMr Peng comes back as they finish that stage.\n\n“Enough work for a morning?” he asks.\n\n“Enough to make the afternoon useful,” Ronan says, holding up the unfinished picture list.\n\nMr Peng arranges permission for them to use the factory camera in the checking area. The technician will need it for another job later. They agree to complete their photographs first and return it before leaving.\n\nAt lunch, Ronan and Mia sit on a shaded bench with the food they brought. His shirt is damp between the shoulders. She stretches her fingers before opening her food box.\n\n“Tired?” he asks.\n\n“Hungry first.”\n\nHe gives her the larger portion of vegetables. She moves half back onto his rice.\n\nThey eat without opening the folder again. A worker on the next bench offers them a little salt. Mia thanks him and passes it to Ronan.\n\nMia takes a little scrap of paper from her bag. During the bus journey, she drew the shape of a sleeping passenger's hat.\n\nRonan studies it, then looks at her.\n\n“I thought he was awake.”\n\n“The hat was very still.”\n\nThey laugh quietly in the shade. When the break ends, they gather their things and return to finish the eight rows.",
+  "studyGuide": "## 词句提示\n\nbatch＝本次的一批；dimension＝实际尺寸；portion＝一份中的部分；fitted＝按形状贴合的。\n\n## 理解问题\n\n1. 两人在哪里、怎样实际检查全部八台？Ronan与Mia分别核实了哪些内容？\n2. 往返花费是多少？照片和逐台对应记录完成了吗，相机是谁的？\n\n## 读句子\n\n**These are the eight units Clara will receive.**\n\n拆开看：These are / the eight units / Clara will receive.\n\n眼前这些就是／这八台实物／Clara之后将收到的。",
+  "cues": [
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 2.74,
+      "endSec": 5.12,
+      "text": "The agreed checking day comes in June."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 5.46,
+      "endSec": 8.14,
+      "text": "Ronan buys two return tickets to Lumen."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 8.4,
+      "endSec": 11.34,
+      "text": "The sixty-yuan cost goes into their business record."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s3",
+      "index": 3,
+      "paragraphIndex": 1,
+      "startSec": 11.54,
+      "endSec": 14.84,
+      "text": "Mia puts the tickets in the folder beside the appointment note."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s4",
+      "index": 4,
+      "paragraphIndex": 2,
+      "startSec": 14.94,
+      "endSec": 20.66,
+      "text": "They have spent the preparation weeks answering enquiries and paying the ordinary bills as they fall due."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s5",
+      "index": 5,
+      "paragraphIndex": 2,
+      "startSec": 21.1,
+      "endSec": 25.22,
+      "text": "Now the factory has confirmed that the eight units are ready for their agreed check."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s6",
+      "index": 6,
+      "paragraphIndex": 3,
+      "startSec": 25.54,
+      "endSec": 29.04,
+      "text": "At the gate, a worker finds both their names on the visitors' page."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s7",
+      "index": 7,
+      "paragraphIndex": 3,
+      "startSec": 29.28,
+      "endSec": 32.24,
+      "text": "He directs them to the checking area, where Mr Peng is waiting."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s8",
+      "index": 8,
+      "paragraphIndex": 4,
+      "startSec": 32.4,
+      "endSec": 34.52,
+      "text": "Eight S-10 units stand in a clear row."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s9",
+      "index": 9,
+      "paragraphIndex": 4,
+      "startSec": 34.68,
+      "endSec": 36.78,
+      "text": "Their cartons are beside the packing table."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s10",
+      "index": 10,
+      "paragraphIndex": 5,
+      "startSec": 36.96,
+      "endSec": 39.68,
+      "text": "Ronan stops for a moment before opening the folder."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s11",
+      "index": 11,
+      "paragraphIndex": 6,
+      "startSec": 39.84,
+      "endSec": 41.0,
+      "text": "Mia touches his arm."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s12",
+      "index": 12,
+      "paragraphIndex": 7,
+      "startSec": 41.28,
+      "endSec": 42.38,
+      "text": "“Eight,” she says."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s13",
+      "index": 13,
+      "paragraphIndex": 8,
+      "startSec": 42.84,
+      "endSec": 43.58,
+      "text": "“I counted.”"
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s14",
+      "index": 14,
+      "paragraphIndex": 9,
+      "startSec": 43.76,
+      "endSec": 44.78,
+      "text": "“I thought you might.”"
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s15",
+      "index": 15,
+      "paragraphIndex": 10,
+      "startSec": 44.96,
+      "endSec": 47.84,
+      "text": "The factory technician brings the current batch records."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s16",
+      "index": 16,
+      "paragraphIndex": 10,
+      "startSec": 47.96,
+      "endSec": 51.4,
+      "text": "They begin with the selected set and the actual units in front of them."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s17",
+      "index": 17,
+      "paragraphIndex": 11,
+      "startSec": 51.64,
+      "endSec": 54.06,
+      "text": "Mia reads the agreed parts from the order."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s18",
+      "index": 18,
+      "paragraphIndex": 11,
+      "startSec": 54.2,
+      "endSec": 57.96,
+      "text": "The technician shows them on the first unit and identifies its record."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s19",
+      "index": 19,
+      "paragraphIndex": 11,
+      "startSec": 58.22,
+      "endSec": 60.62,
+      "text": "Ronan writes the reference on his working note."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s20",
+      "index": 20,
+      "paragraphIndex": 12,
+      "startSec": 60.76,
+      "endSec": 63.32,
+      "text": "The front panel matches the current instructions."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s21",
+      "index": 21,
+      "paragraphIndex": 12,
+      "startSec": 63.72,
+      "endSec": 66.12,
+      "text": "The supplied parts match the selected set."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s22",
+      "index": 22,
+      "paragraphIndex": 12,
+      "startSec": 66.38,
+      "endSec": 70.64,
+      "text": "The technician performs the planned checks and enters the results while Mia watches."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s23",
+      "index": 23,
+      "paragraphIndex": 13,
+      "startSec": 70.9,
+      "endSec": 72.48,
+      "text": "Then they move to the next unit."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s24",
+      "index": 24,
+      "paragraphIndex": 14,
+      "startSec": 72.54,
+      "endSec": 74.18,
+      "text": "They continue through all eight."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s25",
+      "index": 25,
+      "paragraphIndex": 14,
+      "startSec": 74.36,
+      "endSec": 77.66,
+      "text": "Mia asks a question when a technical entry needs explaining."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s26",
+      "index": 26,
+      "paragraphIndex": 14,
+      "startSec": 77.8,
+      "endSec": 81.66,
+      "text": "The technician shows her the relevant current record before answering."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s27",
+      "index": 27,
+      "paragraphIndex": 15,
+      "startSec": 81.96,
+      "endSec": 85.12,
+      "text": "Ronan checks the physical details needed for the journey."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s28",
+      "index": 28,
+      "paragraphIndex": 15,
+      "startSec": 85.48,
+      "endSec": 88.9,
+      "text": "He compares the full stand size with the agreed information."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s29",
+      "index": 29,
+      "paragraphIndex": 15,
+      "startSec": 89.2,
+      "endSec": 93.36,
+      "text": "At the packing table, he checks the carton dimensions against the actual cartons."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s30",
+      "index": 30,
+      "paragraphIndex": 16,
+      "startSec": 93.56,
+      "endSec": 96.24,
+      "text": "The factory worker brings the recorded packed weights."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s31",
+      "index": 31,
+      "paragraphIndex": 16,
+      "startSec": 96.48,
+      "endSec": 100.96,
+      "text": "Ronan matches those to the current packing choice before adding them to the transport page."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s32",
+      "index": 32,
+      "paragraphIndex": 17,
+      "startSec": 101.24,
+      "endSec": 103.68,
+      "text": "These are the eight units Clara will receive."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s33",
+      "index": 33,
+      "paragraphIndex": 17,
+      "startSec": 103.84,
+      "endSec": 106.38,
+      "text": "He wants the report to let her follow them clearly."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s34",
+      "index": 34,
+      "paragraphIndex": 18,
+      "startSec": 106.78,
+      "endSec": 110.78,
+      "text": "Halfway through, the technician pauses to answer another worker's question."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s35",
+      "index": 35,
+      "paragraphIndex": 18,
+      "startSec": 110.96,
+      "endSec": 113.72,
+      "text": "That worker has his own check to finish before lunch."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s36",
+      "index": 36,
+      "paragraphIndex": 19,
+      "startSec": 114.04,
+      "endSec": 116.82,
+      "text": "Ronan and Mia use the pause to compare their notes."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s37",
+      "index": 37,
+      "paragraphIndex": 19,
+      "startSec": 116.96,
+      "endSec": 119.82,
+      "text": "They find the same references beside the same units."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s38",
+      "index": 38,
+      "paragraphIndex": 19,
+      "startSec": 120.0,
+      "endSec": 123.74,
+      "text": "When the technician returns, they continue from the next marked place."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s39",
+      "index": 39,
+      "paragraphIndex": 20,
+      "startSec": 124.04,
+      "endSec": 127.68,
+      "text": "By late morning, all eight have completed the agreed product checks."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s40",
+      "index": 40,
+      "paragraphIndex": 20,
+      "startSec": 128.1,
+      "endSec": 132.2,
+      "text": "Each has the correct selected parts and its own completed technical record."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s41",
+      "index": 41,
+      "paragraphIndex": 21,
+      "startSec": 132.38,
+      "endSec": 134.58,
+      "text": "They inspect the packing supports too."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s42",
+      "index": 42,
+      "paragraphIndex": 21,
+      "startSec": 134.84,
+      "endSec": 137.4,
+      "text": "The stands sit firmly in the fitted pieces."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s43",
+      "index": 43,
+      "paragraphIndex": 21,
+      "startSec": 137.7,
+      "endSec": 140.34,
+      "text": "The carton surfaces are dry and clean."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s44",
+      "index": 44,
+      "paragraphIndex": 21,
+      "startSec": 140.58,
+      "endSec": 143.94,
+      "text": "Mia checks where the product papers will go inside each one."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s45",
+      "index": 45,
+      "paragraphIndex": 22,
+      "startSec": 144.06,
+      "endSec": 146.78,
+      "text": "Mr Peng comes back as they finish that stage."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s46",
+      "index": 46,
+      "paragraphIndex": 23,
+      "startSec": 147.12,
+      "endSec": 149.46,
+      "text": "“Enough work for a morning?” he asks."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s47",
+      "index": 47,
+      "paragraphIndex": 24,
+      "startSec": 149.88,
+      "endSec": 151.8,
+      "text": "“Enough to make the afternoon useful,”"
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s48",
+      "index": 48,
+      "paragraphIndex": 24,
+      "startSec": 151.94,
+      "endSec": 154.82,
+      "text": "Ronan says, holding up the unfinished picture list."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s49",
+      "index": 49,
+      "paragraphIndex": 25,
+      "startSec": 155.2,
+      "endSec": 159.58,
+      "text": "Mr Peng arranges permission for them to use the factory camera in the checking area."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s50",
+      "index": 50,
+      "paragraphIndex": 25,
+      "startSec": 159.76,
+      "endSec": 162.34,
+      "text": "The technician will need it for another job later."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s51",
+      "index": 51,
+      "paragraphIndex": 25,
+      "startSec": 162.48,
+      "endSec": 166.08,
+      "text": "They agree to complete their photographs first and return it before leaving."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s52",
+      "index": 52,
+      "paragraphIndex": 26,
+      "startSec": 166.46,
+      "endSec": 170.52,
+      "text": "At lunch, Ronan and Mia sit on a shaded bench with the food they brought."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s53",
+      "index": 53,
+      "paragraphIndex": 26,
+      "startSec": 170.88,
+      "endSec": 172.94,
+      "text": "His shirt is damp between the shoulders."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s54",
+      "index": 54,
+      "paragraphIndex": 26,
+      "startSec": 173.12,
+      "endSec": 175.88,
+      "text": "She stretches her fingers before opening her food box."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s55",
+      "index": 55,
+      "paragraphIndex": 27,
+      "startSec": 176.12,
+      "endSec": 177.6,
+      "text": "“Tired?” he asks."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s56",
+      "index": 56,
+      "paragraphIndex": 28,
+      "startSec": 177.6,
+      "endSec": 178.5,
+      "text": "“Hungry first.”"
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s57",
+      "index": 57,
+      "paragraphIndex": 29,
+      "startSec": 178.62,
+      "endSec": 180.86,
+      "text": "He gives her the larger portion of vegetables."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s58",
+      "index": 58,
+      "paragraphIndex": 29,
+      "startSec": 181.02,
+      "endSec": 182.8,
+      "text": "She moves half back onto his rice."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s59",
+      "index": 59,
+      "paragraphIndex": 30,
+      "startSec": 182.9,
+      "endSec": 184.76,
+      "text": "They eat without opening the folder again."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s60",
+      "index": 60,
+      "paragraphIndex": 30,
+      "startSec": 184.96,
+      "endSec": 187.62,
+      "text": "A worker on the next bench offers them a little salt."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s61",
+      "index": 61,
+      "paragraphIndex": 30,
+      "startSec": 187.68,
+      "endSec": 189.82,
+      "text": "Mia thanks him and passes it to Ronan."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s62",
+      "index": 62,
+      "paragraphIndex": 31,
+      "startSec": 190.0,
+      "endSec": 192.38,
+      "text": "Mia takes a little scrap of paper from her bag."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s63",
+      "index": 63,
+      "paragraphIndex": 31,
+      "startSec": 192.84,
+      "endSec": 196.98,
+      "text": "During the bus journey, she drew the shape of a sleeping passenger's hat."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s64",
+      "index": 64,
+      "paragraphIndex": 32,
+      "startSec": 197.22,
+      "endSec": 199.5,
+      "text": "Ronan studies it, then looks at her."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s65",
+      "index": 65,
+      "paragraphIndex": 33,
+      "startSec": 199.82,
+      "endSec": 201.1,
+      "text": "“I thought he was awake.”"
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s66",
+      "index": 66,
+      "paragraphIndex": 34,
+      "startSec": 201.4,
+      "endSec": 203.06,
+      "text": "“The hat was very still.”"
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s67",
+      "index": 67,
+      "paragraphIndex": 35,
+      "startSec": 203.32,
+      "endSec": 205.28,
+      "text": "They laugh quietly in the shade."
+    },
+    {
+      "id": "vol-5/061-Eight-at-the-Factory-s68",
+      "index": 68,
+      "paragraphIndex": 35,
+      "startSec": 205.58,
+      "endSec": 209.96,
+      "text": "When the break ends, they gather their things and return to finish the eight rows."
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-5/061-Eight-at-the-Factory.mp3",
+  "audioDurationSec": 210.349,
+  "alignmentSource": {
+    "audioSha256": "840b1eedead31ca421de818ca688affc697915bfad6577a87601af4d8ea85147",
+    "textSha256": "b05b316bac26b23e47784d3313367378aaec278d78cc30592a738290d2722d9f",
+    "spokenTokensSha256": "6876a659d2dd56413cb7b5dc4659d966ace690c154b3bc9c70e9ecedff2851d4"
+  }
+}

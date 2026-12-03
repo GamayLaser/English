@@ -17,9 +17,14 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DEFAULT_SHOWS_DIR = path.resolve(__dirname, "../public/shows");
+const DEFAULT_SHOWS_DIR = path.resolve(__dirname, "../../public/shows");
 const CJK_RE = /[\u4e00-\u9fff]/;
-const TERMINAL_PUNCT_RE = /[.!?…]["”'’)\]]*$/;
+
+function isCompleteSentenceEnd(text) {
+  const trimmed = text.trim().replace(/["”'’)\]]+$/, "");
+  if (/(?:\.\.\.|…)$/.test(trimmed)) return false;
+  return /[.!?]$/.test(trimmed);
+}
 
 function parseTimestamp(raw) {
   const cleaned = raw.trim().replace(",", ".");
@@ -52,6 +57,7 @@ function formatSrtTimestamp(sec) {
 function cleanLine(line) {
   let cleaned = line.replace(/<[^>]+>/g, "").replace(/\{[^}]+\}/g, "").trim();
   cleaned = cleaned.replace(/^[-–—]\s+/, "").trim();
+  cleaned = cleaned.replace(/\s+[-–—]\s+/g, " ").trim();
   cleaned = cleaned
     .replace(/^(?:[A-Z][A-Za-z.'-]*)(?:\s+[A-Z0-9][A-Za-z0-9.'-]*){0,2}:\s*/, "")
     .trim();
@@ -122,20 +128,25 @@ export function cleanSrtContent(content) {
     const prev = merged[merged.length - 1];
     const gap = prev ? curr.startSec - prev.endSec : Infinity;
     const isMusic = prev ? prev.en.startsWith("♪") || curr.en.startsWith("♪") : false;
+    const prevComplete = prev ? isCompleteSentenceEnd(prev.en) : true;
+    const startsLower = /^[a-z]/.test(curr.en.trim());
     const shouldMerge =
       Boolean(prev) &&
       !isMusic &&
-      gap <= 1.2 &&
-      !TERMINAL_PUNCT_RE.test(prev.en.trim()) &&
-      prev.en.length + curr.en.length <= 220;
+      ((!prevComplete && gap <= 1.5) || (startsLower && gap <= 1.8)) &&
+      prev.en.length + curr.en.length <= 240;
 
     if (prev && shouldMerge) {
       prev.endSec = Math.max(prev.endSec, curr.endSec);
-      prev.en = `${prev.en.trim()} ${curr.en.trim()}`;
+      const prevJoined = startsLower ? prev.en.trim().replace(/\s*(?:\.\.\.|…)$/, "") : prev.en.trim();
+      prev.en = `${prevJoined} ${curr.en.trim()}`;
       if (prev.zh && curr.zh) prev.zh = `${prev.zh.trim()} ${curr.zh.trim()}`;
       else if (curr.zh) prev.zh = curr.zh;
     } else {
-      merged.push({ ...curr });
+      const normalizedEn = /^[a-z]/.test(curr.en)
+        ? curr.en[0].toUpperCase() + curr.en.slice(1)
+        : curr.en;
+      merged.push({ ...curr, en: normalizedEn });
     }
   }
 

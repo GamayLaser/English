@@ -1,0 +1,619 @@
+{
+  "id": "vol-6/063-The-Longer-Catalogue",
+  "volumeId": "vol-6",
+  "title": "Book Six · Chapter 063: The Longer Catalogue",
+  "wordCount": 661,
+  "story": "In February, a supplier sends Ronan a bright catalogue.\n\nIt contains more kinds of salon equipment than Riverlight has ever sold. Each page has a photograph, a short description, and an attractive line about what the product can do.\n\nRonan opens one picture after another. He can imagine a fuller website and a wider group of buyers.\n\nWhen Mia comes in, he has already made a list.\n\n“Twelve?” she asks.\n\n“Twelve worth looking at.”\n\n“Which one do you understand best?”\n\nHe points to a steamer that resembles their S-10. Mia opens its current material beside the picture.\n\nThe body looks familiar. The supplied parts and instructions are different. The photograph has made it seem closer to their known product than it really is.\n\nRonan takes his hand from the mouse.\n\n“All right. That one needs questions.”\n\n“So do the other eleven.”\n\nShe says it without anger. She likes learning about new products too. She wants a reason for choosing one and enough time to understand it.\n\nThey put the catalogue beside actual buyer questions from the past few months. Several requests concern uses they do not currently supply. Two ask about an improvement to the information for the existing set.\n\nThe second group can be helped now.\n\nFor the first, Ronan chooses one product to investigate. There is a specific repeated need behind it, and the supplier can answer initial questions.\n\nHe calls the supplier and asks who can answer questions about that exact model. The person who sent the catalogue passes him to a colleague. Ronan writes down the colleague's name and repeats the model before asking anything else. The first useful answer takes longer than opening twelve photographs. It also gives him something he can check when the next reply arrives.\n\nHe does not add it to their public product list yet.\n\nHana works through the supplier's reply during her scheduled hours. She finds a sentence that sounds like an answer but gives no actual information.\n\n“It says easy service,” she tells Ronan. “What can we ask them to show?”\n\nHe reads it again. The phrase had pleased him the first time.\n\n“Ask for the current service material and which parts the user can actually deal with.”\n\nMia adds the intended user and market questions. The supplier's next answer is shorter and less exciting than the catalogue.\n\nSome information is available. Some has not been supplied. The learning work is real, and so is the gap.\n\nRonan thanks the supplier and keeps the item under investigation.\n\nBy Friday, the original list of twelve has become one research item and two useful changes to current material.\n\nHe has a strange feeling of having done more work to obtain a smaller list.\n\nMia reads the changes and approves them.\n\n“This one will help Isabel,” she says.\n\nThey send the relevant current clarification to her without pretending it is a new machine or a new feature. She replies that it answers a question from her own staff.\n\nRonan enjoys that reply more than he expected.\n\nThat evening, he meets Tao for football. The ground is damp, and his first attempt to turn quickly ends with one hand on the grass.\n\nTao offers him a hand.\n\n“Twelve new moves?”\n\n“One. Still under investigation.”\n\nThey laugh, and Ronan plays more carefully until his feet trust the ground.\n\nWhen he gets home, Mia is drawing at the table. Nora is asleep. A small patch of green is drying on the paper.\n\nHe looks closely.\n\n“The frame from the market?”\n\n“The colour I remembered.”\n\n“You did not need to buy it.”\n\n“I wanted the colour, not the frame.”\n\nHe sits beside her and watches a darker green meet the first patch.\n\nFor a while, the picture contains no person, machine, or useful business idea. He likes it anyway.\n\nMia passes him a clean piece of paper.\n\n“Your turn.”\n\nHe draws the football, then adds his own muddy hand beside it. She studies it seriously before laughing.",
+  "studyGuide": "## 词句提示\n\ncatalogue＝产品目录；resemble＝看起来相像；investigate＝进一步了解、调查；clarification＝澄清说明。\n\n## 理解问题\n\n1. 为什么外观相似的机器仍不能直接当成已懂的产品？\n2. 十二项兴趣怎样变成具体可做的结果？\n\n## 读句子\n\n**He draws the football, then adds his own muddy hand beside it.**\n\n拆开看：He draws the football / then adds / his own muddy hand beside it.\n\n他画出足球，再在旁边加上自己沾泥的手。",
+  "cues": [
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 2.48,
+      "endSec": 5.54,
+      "text": "In February, a supplier sends Ronan a bright catalogue."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 5.62,
+      "endSec": 9.2,
+      "text": "It contains more kinds of salon equipment than Riverlight has ever sold."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 9.46,
+      "endSec": 14.62,
+      "text": "Each page has a photograph, a short description, and an attractive line about what the product can do."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s3",
+      "index": 3,
+      "paragraphIndex": 2,
+      "startSec": 15.04,
+      "endSec": 17.4,
+      "text": "Ronan opens one picture after another."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s4",
+      "index": 4,
+      "paragraphIndex": 2,
+      "startSec": 17.6,
+      "endSec": 21.02,
+      "text": "He can imagine a fuller website and a wider group of buyers."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s5",
+      "index": 5,
+      "paragraphIndex": 3,
+      "startSec": 21.44,
+      "endSec": 23.68,
+      "text": "When Mia comes in, he has already made a list."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s6",
+      "index": 6,
+      "paragraphIndex": 4,
+      "startSec": 23.84,
+      "endSec": 25.34,
+      "text": "“Twelve?” she asks."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s7",
+      "index": 7,
+      "paragraphIndex": 5,
+      "startSec": 25.48,
+      "endSec": 26.74,
+      "text": "“Twelve worth looking at.”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s8",
+      "index": 8,
+      "paragraphIndex": 6,
+      "startSec": 26.82,
+      "endSec": 28.48,
+      "text": "“Which one do you understand best?”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s9",
+      "index": 9,
+      "paragraphIndex": 7,
+      "startSec": 28.6,
+      "endSec": 31.2,
+      "text": "He points to a steamer that resembles their S-10."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s10",
+      "index": 10,
+      "paragraphIndex": 7,
+      "startSec": 31.44,
+      "endSec": 34.06,
+      "text": "Mia opens its current material beside the picture."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s11",
+      "index": 11,
+      "paragraphIndex": 8,
+      "startSec": 34.18,
+      "endSec": 35.58,
+      "text": "The body looks familiar."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s12",
+      "index": 12,
+      "paragraphIndex": 8,
+      "startSec": 35.66,
+      "endSec": 38.08,
+      "text": "The supplied parts and instructions are different."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s13",
+      "index": 13,
+      "paragraphIndex": 8,
+      "startSec": 38.12,
+      "endSec": 42.16,
+      "text": "The photograph has made it seem closer to their known product than it really is."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s14",
+      "index": 14,
+      "paragraphIndex": 9,
+      "startSec": 42.64,
+      "endSec": 44.48,
+      "text": "Ronan takes his hand from the mouse."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s15",
+      "index": 15,
+      "paragraphIndex": 10,
+      "startSec": 44.74,
+      "endSec": 45.32,
+      "text": "“All right."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s16",
+      "index": 16,
+      "paragraphIndex": 10,
+      "startSec": 45.4,
+      "endSec": 46.66,
+      "text": "That one needs questions.”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s17",
+      "index": 17,
+      "paragraphIndex": 11,
+      "startSec": 46.86,
+      "endSec": 48.14,
+      "text": "“So do the other eleven.”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s18",
+      "index": 18,
+      "paragraphIndex": 12,
+      "startSec": 48.32,
+      "endSec": 49.68,
+      "text": "She says it without anger."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s19",
+      "index": 19,
+      "paragraphIndex": 12,
+      "startSec": 49.88,
+      "endSec": 51.82,
+      "text": "She likes learning about new products too."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s20",
+      "index": 20,
+      "paragraphIndex": 12,
+      "startSec": 52.06,
+      "endSec": 55.32,
+      "text": "She wants a reason for choosing one and enough time to understand it."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s21",
+      "index": 21,
+      "paragraphIndex": 13,
+      "startSec": 55.46,
+      "endSec": 59.46,
+      "text": "They put the catalogue beside actual buyer questions from the past few months."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s22",
+      "index": 22,
+      "paragraphIndex": 13,
+      "startSec": 59.72,
+      "endSec": 63.22,
+      "text": "Several requests concern uses they do not currently supply."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s23",
+      "index": 23,
+      "paragraphIndex": 13,
+      "startSec": 63.62,
+      "endSec": 67.22,
+      "text": "Two ask about an improvement to the information for the existing set."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s24",
+      "index": 24,
+      "paragraphIndex": 14,
+      "startSec": 67.44,
+      "endSec": 69.08,
+      "text": "The second group can be helped now."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s25",
+      "index": 25,
+      "paragraphIndex": 15,
+      "startSec": 69.32,
+      "endSec": 72.54,
+      "text": "For the first, Ronan chooses one product to investigate."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s26",
+      "index": 26,
+      "paragraphIndex": 15,
+      "startSec": 72.66,
+      "endSec": 77.3,
+      "text": "There is a specific repeated need behind it, and the supplier can answer initial questions."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s27",
+      "index": 27,
+      "paragraphIndex": 16,
+      "startSec": 77.54,
+      "endSec": 81.62,
+      "text": "He calls the supplier and asks who can answer questions about that exact model."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s28",
+      "index": 28,
+      "paragraphIndex": 16,
+      "startSec": 81.82,
+      "endSec": 85.02,
+      "text": "The person who sent the catalogue passes him to a colleague."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s29",
+      "index": 29,
+      "paragraphIndex": 16,
+      "startSec": 85.38,
+      "endSec": 90.34,
+      "text": "Ronan writes down the colleague's name and repeats the model before asking anything else."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s30",
+      "index": 30,
+      "paragraphIndex": 16,
+      "startSec": 90.64,
+      "endSec": 94.76,
+      "text": "The first useful answer takes longer than opening twelve photographs."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s31",
+      "index": 31,
+      "paragraphIndex": 16,
+      "startSec": 95.04,
+      "endSec": 98.96,
+      "text": "It also gives him something he can check when the next reply arrives."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s32",
+      "index": 32,
+      "paragraphIndex": 17,
+      "startSec": 99.22,
+      "endSec": 101.86,
+      "text": "He does not add it to their public product list yet."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s33",
+      "index": 33,
+      "paragraphIndex": 18,
+      "startSec": 102.14,
+      "endSec": 105.96,
+      "text": "Hana works through the supplier's reply during her scheduled hours."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s34",
+      "index": 34,
+      "paragraphIndex": 18,
+      "startSec": 106.44,
+      "endSec": 110.92,
+      "text": "She finds a sentence that sounds like an answer but gives no actual information."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s35",
+      "index": 35,
+      "paragraphIndex": 19,
+      "startSec": 111.24,
+      "endSec": 113.84,
+      "text": "“It says easy service,” she tells Ronan."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s36",
+      "index": 36,
+      "paragraphIndex": 19,
+      "startSec": 113.96,
+      "endSec": 115.38,
+      "text": "“What can we ask them to show?”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s37",
+      "index": 37,
+      "paragraphIndex": 20,
+      "startSec": 115.6,
+      "endSec": 116.58,
+      "text": "He reads it again."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s38",
+      "index": 38,
+      "paragraphIndex": 20,
+      "startSec": 116.76,
+      "endSec": 118.94,
+      "text": "The phrase had pleased him the first time."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s39",
+      "index": 39,
+      "paragraphIndex": 21,
+      "startSec": 119.2,
+      "endSec": 123.46,
+      "text": "“Ask for the current service material and which parts the user can actually deal with.”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s40",
+      "index": 40,
+      "paragraphIndex": 22,
+      "startSec": 123.7,
+      "endSec": 126.7,
+      "text": "Mia adds the intended user and market questions."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s41",
+      "index": 41,
+      "paragraphIndex": 22,
+      "startSec": 127.1,
+      "endSec": 131.26,
+      "text": "The supplier's next answer is shorter and less exciting than the catalogue."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s42",
+      "index": 42,
+      "paragraphIndex": 23,
+      "startSec": 131.5,
+      "endSec": 133.26,
+      "text": "Some information is available."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s43",
+      "index": 43,
+      "paragraphIndex": 23,
+      "startSec": 133.44,
+      "endSec": 134.96,
+      "text": "Some has not been supplied."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s44",
+      "index": 44,
+      "paragraphIndex": 23,
+      "startSec": 135.1,
+      "endSec": 137.6,
+      "text": "The learning work is real, and so is the gap."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s45",
+      "index": 45,
+      "paragraphIndex": 24,
+      "startSec": 137.96,
+      "endSec": 141.68,
+      "text": "Ronan thanks the supplier and keeps the item under investigation."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s46",
+      "index": 46,
+      "paragraphIndex": 25,
+      "startSec": 142.06,
+      "endSec": 148.72,
+      "text": "By Friday, the original list of twelve has become one research item and two useful changes to current material."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s47",
+      "index": 47,
+      "paragraphIndex": 26,
+      "startSec": 149.08,
+      "endSec": 153.04,
+      "text": "He has a strange feeling of having done more work to obtain a smaller list."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s48",
+      "index": 48,
+      "paragraphIndex": 27,
+      "startSec": 153.32,
+      "endSec": 155.54,
+      "text": "Mia reads the changes and approves them."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s49",
+      "index": 49,
+      "paragraphIndex": 28,
+      "startSec": 155.78,
+      "endSec": 157.84,
+      "text": "“This one will help Isabel,” she says."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s50",
+      "index": 50,
+      "paragraphIndex": 29,
+      "startSec": 158.02,
+      "endSec": 163.34,
+      "text": "They send the relevant current clarification to her without pretending it is a new machine or a new feature."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s51",
+      "index": 51,
+      "paragraphIndex": 29,
+      "startSec": 163.58,
+      "endSec": 166.74,
+      "text": "She replies that it answers a question from her own staff."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s52",
+      "index": 52,
+      "paragraphIndex": 30,
+      "startSec": 167.02,
+      "endSec": 170.02,
+      "text": "Ronan enjoys that reply more than he expected."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s53",
+      "index": 53,
+      "paragraphIndex": 31,
+      "startSec": 170.42,
+      "endSec": 172.42,
+      "text": "That evening, he meets Tao for football."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s54",
+      "index": 54,
+      "paragraphIndex": 31,
+      "startSec": 172.54,
+      "endSec": 176.96,
+      "text": "The ground is damp, and his first attempt to turn quickly ends with one hand on the grass."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s55",
+      "index": 55,
+      "paragraphIndex": 32,
+      "startSec": 177.12,
+      "endSec": 178.38,
+      "text": "Tao offers him a hand."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s56",
+      "index": 56,
+      "paragraphIndex": 33,
+      "startSec": 178.52,
+      "endSec": 179.56,
+      "text": "“Twelve new moves?”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s57",
+      "index": 57,
+      "paragraphIndex": 34,
+      "startSec": 179.82,
+      "endSec": 180.14,
+      "text": "“One."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s58",
+      "index": 58,
+      "paragraphIndex": 34,
+      "startSec": 180.2,
+      "endSec": 181.62,
+      "text": "Still under investigation.”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s59",
+      "index": 59,
+      "paragraphIndex": 35,
+      "startSec": 181.72,
+      "endSec": 185.32,
+      "text": "They laugh, and Ronan plays more carefully until his feet trust the ground."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s60",
+      "index": 60,
+      "paragraphIndex": 36,
+      "startSec": 185.52,
+      "endSec": 187.82,
+      "text": "When he gets home, Mia is drawing at the table."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s61",
+      "index": 61,
+      "paragraphIndex": 36,
+      "startSec": 188.02,
+      "endSec": 189.12,
+      "text": "Nora is asleep."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s62",
+      "index": 62,
+      "paragraphIndex": 36,
+      "startSec": 189.24,
+      "endSec": 191.92,
+      "text": "A small patch of green is drying on the paper."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s63",
+      "index": 63,
+      "paragraphIndex": 37,
+      "startSec": 192.26,
+      "endSec": 193.3,
+      "text": "He looks closely."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s64",
+      "index": 64,
+      "paragraphIndex": 38,
+      "startSec": 193.5,
+      "endSec": 194.9,
+      "text": "“The frame from the market?”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s65",
+      "index": 65,
+      "paragraphIndex": 39,
+      "startSec": 195.02,
+      "endSec": 196.34,
+      "text": "“The colour I remembered.”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s66",
+      "index": 66,
+      "paragraphIndex": 40,
+      "startSec": 196.48,
+      "endSec": 197.82,
+      "text": "“You did not need to buy it.”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s67",
+      "index": 67,
+      "paragraphIndex": 41,
+      "startSec": 197.98,
+      "endSec": 199.7,
+      "text": "“I wanted the colour, not the frame.”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s68",
+      "index": 68,
+      "paragraphIndex": 42,
+      "startSec": 199.96,
+      "endSec": 203.52,
+      "text": "He sits beside her and watches a darker green meet the first patch."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s69",
+      "index": 69,
+      "paragraphIndex": 43,
+      "startSec": 203.7,
+      "endSec": 208.24,
+      "text": "For a while, the picture contains no person, machine, or useful business idea."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s70",
+      "index": 70,
+      "paragraphIndex": 43,
+      "startSec": 208.42,
+      "endSec": 209.54,
+      "text": "He likes it anyway."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s71",
+      "index": 71,
+      "paragraphIndex": 44,
+      "startSec": 209.72,
+      "endSec": 211.84,
+      "text": "Mia passes him a clean piece of paper."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s72",
+      "index": 72,
+      "paragraphIndex": 45,
+      "startSec": 212.12,
+      "endSec": 212.94,
+      "text": "“Your turn.”"
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s73",
+      "index": 73,
+      "paragraphIndex": 46,
+      "startSec": 213.4,
+      "endSec": 217.58,
+      "text": "He draws the football, then adds his own muddy hand beside it."
+    },
+    {
+      "id": "vol-6/063-The-Longer-Catalogue-s74",
+      "index": 74,
+      "paragraphIndex": 46,
+      "startSec": 217.84,
+      "endSec": 220.56,
+      "text": "She studies it seriously before laughing."
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-6/063-The-Longer-Catalogue.mp3",
+  "audioDurationSec": 220.855,
+  "alignmentSource": {
+    "audioSha256": "31d1deb5080a0d17814ee1f32b3ac6a72b4436c8cbda3935ae1cfd54d66ac467",
+    "textSha256": "25d106cf1d42a6a936c4dd7190df4aa6a424c68e7dd2844cd7280766dfe72351",
+    "spokenTokensSha256": "b08f155306892259ea63bc28dcf418b0e8659dfc7fbd7e7741e31f7391dd5ab1"
+  }
+}

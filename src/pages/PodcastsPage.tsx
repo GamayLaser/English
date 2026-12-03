@@ -601,6 +601,18 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     jumpToCue(cues[targetIdx]);
   }
 
+  useEffect(() => {
+    if (!isPlaying) return;
+    let rafId = 0;
+    const tick = () => {
+      const el = audioRef.current;
+      if (el) handleTimeUpdate(el.currentTime);
+      rafId = window.requestAnimationFrame(tick);
+    };
+    rafId = window.requestAnimationFrame(tick);
+    return () => window.cancelAnimationFrame(rafId);
+  }, [isPlaying, cues, loopSentence, lockedCue]);
+
   function handleTimeUpdate(t: number) {
     paintProgress(t);
     if (selectedMeta && seekArmedRef.current) rememberPlaybackPosition(`podcast:${selectedMeta.id}`, t);

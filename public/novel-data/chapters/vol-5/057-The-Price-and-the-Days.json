@@ -1,1 +1,611 @@
-{"id":"vol-5/057-The-Price-and-the-Days","volumeId":"vol-5","title":"Book Five · Chapter 57: The Price and the Days","wordCount":645,"story":"Ronan brings Jade's transport quote to the meal table.\n\nMia has Lumen's current offer beside it. Their new batch page lies between the two.\n\nThey begin with what Clara would pay.\n\nThe goods price is one hundred and ninety euros for each unit. For eight, the goods total is fifteen hundred and twenty euros.\n\nThe quoted international transport is three hundred and twenty euros. Jade's service for this order is forty euros.\n\nThe whole amount is eighteen hundred and eighty euros.\n\nRonan adds the lines twice. Mia checks the quantity and the selected set against Clara's message.\n\nThe factory's eight-thousand-four-hundred-yuan price stays on the purchase page. They will use actual bank and settlement records when money moves between currencies.\n\nMia turns to the dates.\n\n“Now this part.”\n\nLumen needs fifteen working days after confirming the deposit. The selected configuration must be agreed before that period starts.\n\nRonan opens the calendar.\n\nHe counts the working days, then stops at the factory's proposed ready date.\n\nClara's requested period is later. That leaves some time for the inspection, final papers, collection, and the international journey.\n\nHe asks Jade to review the route before he puts a delivery estimate in the offer.\n\nMs Xu replies with the available transport arrangement. The booking and actual departure will still need confirmation when the goods are ready.\n\nRonan writes the stages in their real order.\n\nClara reads the draft and asks a useful question.\n\n“Does fifteen working days mean the goods will be here then?”\n\nHe answers clearly. That is the factory preparation period. The agreed check comes next, followed by the transport steps shown in the offer.\n\nHe gives her the current arrival estimate and explains which dates they can confirm later.\n\nHer next reply accepts that distinction. She would rather have the stages shown clearly than discover them after paying.\n\nClara also tells him about a short family visit she has planned. Her receiving space will be closed during those days.\n\nRonan puts the dates beside the delivery estimate. He asks who can receive the cartons if the transport schedule changes.\n\nShe gives him the name of a colleague and the agreed contact number. He sends those details to Jade for the booking record.\n\nHe leaves the family visit on the calendar too. Clara has a life beyond waiting for their boxes.\n\nMia reads the exchange beside him.\n\n“You answered the day she meant.”\n\n“I almost answered the day on the factory page.”\n\nShe touches his arm.\n\nHe returns to the payment notes.\n\nThey have enough business money for Lumen's first payment. They have checked the bank record before making that decision.\n\nThe second factory payment needs a clear place in the plan too.\n\n“What happens if the buyer's money is still with Jade?” he asks.\n\nMia pulls another chair close.\n\n“Then we arrange the timing before accepting the order.”\n\nThey put the proposed buyer payments beside the factory payments.\n\nThe total can work. The order of the payments matters as well.\n\nRonan calls Ms Xu and asks for an appointment. She tells them to bring the proposed terms and the factory's actual offer.\n\nThey agree a time for the following afternoon.\n\nAfter the call, Mia goes to make tea. Ronan stays at the table, looking at the two sets of dates.\n\nHe remembers the excitement of seeing eight in Clara's message. He still feels it.\n\nNow he can also see the work inside the number.\n\nMia returns with two cups.\n\n“You have been looking at that page for a long time.”\n\n“I found where tomorrow goes.”\n\n“Jade's office?”\n\nHe smiles.\n\n“Yes. With you.”\n\nShe sets his cup on the clear side of the table.\n\nThey drink while the room grows quiet around them. When she starts telling him about her own buyer's questions, he turns the batch page over and listens.\n\nHer conversation has room on the table too.","studyGuide":"## 词句提示\n\nestimate＝估计的时间或数值；stage＝阶段；preparation＝准备；terms＝双方商定的条件。\n\n## 理解问题\n\n1. 八台对外报价怎样合计成1880欧元？它与8400元人民币采购价能直接相加或相减吗？\n2. 十五个工作日指哪个阶段？为什么两人还要在接单前谈清付款先后顺序？\n\n## 读句子\n\n**The order of the payments matters as well.**\n\n拆开看：The order of the payments / matters / as well.\n\n各笔付款的先后顺序／同样／很重要。","estimatedMinutes":5,"volumeTitle":"第五卷 · 我们自己的家","chapterIndex":57}
+{
+  "id": "vol-5/057-The-Price-and-the-Days",
+  "volumeId": "vol-5",
+  "title": "Book Five · Chapter 57: The Price and the Days",
+  "wordCount": 645,
+  "story": "Ronan brings Jade's transport quote to the meal table.\n\nMia has Lumen's current offer beside it. Their new batch page lies between the two.\n\nThey begin with what Clara would pay.\n\nThe goods price is one hundred and ninety euros for each unit. For eight, the goods total is fifteen hundred and twenty euros.\n\nThe quoted international transport is three hundred and twenty euros. Jade's service for this order is forty euros.\n\nThe whole amount is eighteen hundred and eighty euros.\n\nRonan adds the lines twice. Mia checks the quantity and the selected set against Clara's message.\n\nThe factory's eight-thousand-four-hundred-yuan price stays on the purchase page. They will use actual bank and settlement records when money moves between currencies.\n\nMia turns to the dates.\n\n“Now this part.”\n\nLumen needs fifteen working days after confirming the deposit. The selected configuration must be agreed before that period starts.\n\nRonan opens the calendar.\n\nHe counts the working days, then stops at the factory's proposed ready date.\n\nClara's requested period is later. That leaves some time for the inspection, final papers, collection, and the international journey.\n\nHe asks Jade to review the route before he puts a delivery estimate in the offer.\n\nMs Xu replies with the available transport arrangement. The booking and actual departure will still need confirmation when the goods are ready.\n\nRonan writes the stages in their real order.\n\nClara reads the draft and asks a useful question.\n\n“Does fifteen working days mean the goods will be here then?”\n\nHe answers clearly. That is the factory preparation period. The agreed check comes next, followed by the transport steps shown in the offer.\n\nHe gives her the current arrival estimate and explains which dates they can confirm later.\n\nHer next reply accepts that distinction. She would rather have the stages shown clearly than discover them after paying.\n\nClara also tells him about a short family visit she has planned. Her receiving space will be closed during those days.\n\nRonan puts the dates beside the delivery estimate. He asks who can receive the cartons if the transport schedule changes.\n\nShe gives him the name of a colleague and the agreed contact number. He sends those details to Jade for the booking record.\n\nHe leaves the family visit on the calendar too. Clara has a life beyond waiting for their boxes.\n\nMia reads the exchange beside him.\n\n“You answered the day she meant.”\n\n“I almost answered the day on the factory page.”\n\nShe touches his arm.\n\nHe returns to the payment notes.\n\nThey have enough business money for Lumen's first payment. They have checked the bank record before making that decision.\n\nThe second factory payment needs a clear place in the plan too.\n\n“What happens if the buyer's money is still with Jade?” he asks.\n\nMia pulls another chair close.\n\n“Then we arrange the timing before accepting the order.”\n\nThey put the proposed buyer payments beside the factory payments.\n\nThe total can work. The order of the payments matters as well.\n\nRonan calls Ms Xu and asks for an appointment. She tells them to bring the proposed terms and the factory's actual offer.\n\nThey agree a time for the following afternoon.\n\nAfter the call, Mia goes to make tea. Ronan stays at the table, looking at the two sets of dates.\n\nHe remembers the excitement of seeing eight in Clara's message. He still feels it.\n\nNow he can also see the work inside the number.\n\nMia returns with two cups.\n\n“You have been looking at that page for a long time.”\n\n“I found where tomorrow goes.”\n\n“Jade's office?”\n\nHe smiles.\n\n“Yes. With you.”\n\nShe sets his cup on the clear side of the table.\n\nThey drink while the room grows quiet around them. When she starts telling him about her own buyer's questions, he turns the batch page over and listens.\n\nHer conversation has room on the table too.",
+  "studyGuide": "## 词句提示\n\nestimate＝估计的时间或数值；stage＝阶段；preparation＝准备；terms＝双方商定的条件。\n\n## 理解问题\n\n1. 八台对外报价怎样合计成1880欧元？它与8400元人民币采购价能直接相加或相减吗？\n2. 十五个工作日指哪个阶段？为什么两人还要在接单前谈清付款先后顺序？\n\n## 读句子\n\n**The order of the payments matters as well.**\n\n拆开看：The order of the payments / matters / as well.\n\n各笔付款的先后顺序／同样／很重要。",
+  "cues": [
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 2.96,
+      "endSec": 5.96,
+      "text": "Ronan brings Jade's transport quote to the meal table."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 6.12,
+      "endSec": 8.44,
+      "text": "Mia has Lumen's current offer beside it."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 8.58,
+      "endSec": 10.84,
+      "text": "Their new batch page lies between the two."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s3",
+      "index": 3,
+      "paragraphIndex": 2,
+      "startSec": 10.84,
+      "endSec": 12.76,
+      "text": "They begin with what Clara would pay."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s4",
+      "index": 4,
+      "paragraphIndex": 3,
+      "startSec": 12.98,
+      "endSec": 16.36,
+      "text": "The goods price is one hundred and ninety euros for each unit."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s5",
+      "index": 5,
+      "paragraphIndex": 3,
+      "startSec": 16.52,
+      "endSec": 19.94,
+      "text": "For eight, the goods total is fifteen hundred and twenty euros."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s6",
+      "index": 6,
+      "paragraphIndex": 4,
+      "startSec": 20.36,
+      "endSec": 24.22,
+      "text": "The quoted international transport is three hundred and twenty euros."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s7",
+      "index": 7,
+      "paragraphIndex": 4,
+      "startSec": 24.5,
+      "endSec": 27.24,
+      "text": "Jade's service for this order is forty euros."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s8",
+      "index": 8,
+      "paragraphIndex": 5,
+      "startSec": 27.4,
+      "endSec": 30.36,
+      "text": "The whole amount is eighteen hundred and eighty euros."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s9",
+      "index": 9,
+      "paragraphIndex": 6,
+      "startSec": 30.62,
+      "endSec": 32.52,
+      "text": "Ronan adds the lines twice."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s10",
+      "index": 10,
+      "paragraphIndex": 6,
+      "startSec": 32.8,
+      "endSec": 36.46,
+      "text": "Mia checks the quantity and the selected set against Clara's message."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s11",
+      "index": 11,
+      "paragraphIndex": 7,
+      "startSec": 36.74,
+      "endSec": 41.38,
+      "text": "The factory's eight-thousand-four-hundred-yuan price stays on the purchase page."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s12",
+      "index": 12,
+      "paragraphIndex": 7,
+      "startSec": 41.78,
+      "endSec": 45.98,
+      "text": "They will use actual bank and settlement records when money moves between currencies."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s13",
+      "index": 13,
+      "paragraphIndex": 8,
+      "startSec": 46.32,
+      "endSec": 47.58,
+      "text": "Mia turns to the dates."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s14",
+      "index": 14,
+      "paragraphIndex": 9,
+      "startSec": 47.8,
+      "endSec": 48.72,
+      "text": "“Now this part.”"
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s15",
+      "index": 15,
+      "paragraphIndex": 10,
+      "startSec": 48.9,
+      "endSec": 52.12,
+      "text": "Lumen needs fifteen working days after confirming the deposit."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s16",
+      "index": 16,
+      "paragraphIndex": 10,
+      "startSec": 52.16,
+      "endSec": 55.78,
+      "text": "The selected configuration must be agreed before that period starts."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s17",
+      "index": 17,
+      "paragraphIndex": 11,
+      "startSec": 56.0,
+      "endSec": 57.54,
+      "text": "Ronan opens the calendar."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s18",
+      "index": 18,
+      "paragraphIndex": 12,
+      "startSec": 57.66,
+      "endSec": 61.72,
+      "text": "He counts the working days, then stops at the factory's proposed ready date."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s19",
+      "index": 19,
+      "paragraphIndex": 13,
+      "startSec": 61.94,
+      "endSec": 64.02,
+      "text": "Clara's requested period is later."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s20",
+      "index": 20,
+      "paragraphIndex": 13,
+      "startSec": 64.38,
+      "endSec": 69.7,
+      "text": "That leaves some time for the inspection, final papers, collection, and the international journey."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s21",
+      "index": 21,
+      "paragraphIndex": 14,
+      "startSec": 69.96,
+      "endSec": 74.06,
+      "text": "He asks Jade to review the route before he puts a delivery estimate in the offer."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s22",
+      "index": 22,
+      "paragraphIndex": 15,
+      "startSec": 74.44,
+      "endSec": 77.72,
+      "text": "Ms Xu replies with the available transport arrangement."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s23",
+      "index": 23,
+      "paragraphIndex": 15,
+      "startSec": 77.88,
+      "endSec": 82.26,
+      "text": "The booking and actual departure will still need confirmation when the goods are ready."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s24",
+      "index": 24,
+      "paragraphIndex": 16,
+      "startSec": 82.62,
+      "endSec": 85.3,
+      "text": "Ronan writes the stages in their real order."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s25",
+      "index": 25,
+      "paragraphIndex": 17,
+      "startSec": 85.64,
+      "endSec": 88.46,
+      "text": "Clara reads the draft and asks a useful question."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s26",
+      "index": 26,
+      "paragraphIndex": 18,
+      "startSec": 88.7,
+      "endSec": 91.44,
+      "text": "“Does fifteen working days mean the goods will be here then?”"
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s27",
+      "index": 27,
+      "paragraphIndex": 19,
+      "startSec": 91.66,
+      "endSec": 92.76,
+      "text": "He answers clearly."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s28",
+      "index": 28,
+      "paragraphIndex": 19,
+      "startSec": 92.88,
+      "endSec": 94.94,
+      "text": "That is the factory preparation period."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s29",
+      "index": 29,
+      "paragraphIndex": 19,
+      "startSec": 95.04,
+      "endSec": 99.26,
+      "text": "The agreed check comes next, followed by the transport steps shown in the offer."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s30",
+      "index": 30,
+      "paragraphIndex": 20,
+      "startSec": 99.46,
+      "endSec": 103.92,
+      "text": "He gives her the current arrival estimate and explains which dates they can confirm later."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s31",
+      "index": 31,
+      "paragraphIndex": 21,
+      "startSec": 104.2,
+      "endSec": 106.66,
+      "text": "Her next reply accepts that distinction."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s32",
+      "index": 32,
+      "paragraphIndex": 21,
+      "startSec": 107.08,
+      "endSec": 111.02,
+      "text": "She would rather have the stages shown clearly than discover them after paying."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s33",
+      "index": 33,
+      "paragraphIndex": 22,
+      "startSec": 111.28,
+      "endSec": 114.78,
+      "text": "Clara also tells him about a short family visit she has planned."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s34",
+      "index": 34,
+      "paragraphIndex": 22,
+      "startSec": 114.96,
+      "endSec": 117.7,
+      "text": "Her receiving space will be closed during those days."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s35",
+      "index": 35,
+      "paragraphIndex": 23,
+      "startSec": 118.02,
+      "endSec": 120.6,
+      "text": "Ronan puts the dates beside the delivery estimate."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s36",
+      "index": 36,
+      "paragraphIndex": 23,
+      "startSec": 120.68,
+      "endSec": 124.48,
+      "text": "He asks who can receive the cartons if the transport schedule changes."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s37",
+      "index": 37,
+      "paragraphIndex": 24,
+      "startSec": 124.78,
+      "endSec": 128.22,
+      "text": "She gives him the name of a colleague and the agreed contact number."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s38",
+      "index": 38,
+      "paragraphIndex": 24,
+      "startSec": 128.56,
+      "endSec": 131.4,
+      "text": "He sends those details to Jade for the booking record."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s39",
+      "index": 39,
+      "paragraphIndex": 25,
+      "startSec": 131.52,
+      "endSec": 133.94,
+      "text": "He leaves the family visit on the calendar too."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s40",
+      "index": 40,
+      "paragraphIndex": 25,
+      "startSec": 134.16,
+      "endSec": 136.9,
+      "text": "Clara has a life beyond waiting for their boxes."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s41",
+      "index": 41,
+      "paragraphIndex": 26,
+      "startSec": 137.12,
+      "endSec": 139.12,
+      "text": "Mia reads the exchange beside him."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s42",
+      "index": 42,
+      "paragraphIndex": 27,
+      "startSec": 139.24,
+      "endSec": 140.74,
+      "text": "“You answered the day she meant.”"
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s43",
+      "index": 43,
+      "paragraphIndex": 28,
+      "startSec": 140.96,
+      "endSec": 143.5,
+      "text": "“I almost answered the day on the factory page.”"
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s44",
+      "index": 44,
+      "paragraphIndex": 29,
+      "startSec": 143.74,
+      "endSec": 144.84,
+      "text": "She touches his arm."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s45",
+      "index": 45,
+      "paragraphIndex": 30,
+      "startSec": 144.98,
+      "endSec": 146.62,
+      "text": "He returns to the payment notes."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s46",
+      "index": 46,
+      "paragraphIndex": 31,
+      "startSec": 146.74,
+      "endSec": 149.52,
+      "text": "They have enough business money for Lumen's first payment."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s47",
+      "index": 47,
+      "paragraphIndex": 31,
+      "startSec": 149.86,
+      "endSec": 152.88,
+      "text": "They have checked the bank record before making that decision."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s48",
+      "index": 48,
+      "paragraphIndex": 32,
+      "startSec": 153.06,
+      "endSec": 156.44,
+      "text": "The second factory payment needs a clear place in the plan too."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s49",
+      "index": 49,
+      "paragraphIndex": 33,
+      "startSec": 156.72,
+      "endSec": 160.4,
+      "text": "“What happens if the buyer's money is still with Jade?” he asks."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s50",
+      "index": 50,
+      "paragraphIndex": 34,
+      "startSec": 160.58,
+      "endSec": 162.36,
+      "text": "Mia pulls another chair close."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s51",
+      "index": 51,
+      "paragraphIndex": 35,
+      "startSec": 162.6,
+      "endSec": 165.52,
+      "text": "“Then we arrange the timing before accepting the order.”"
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s52",
+      "index": 52,
+      "paragraphIndex": 36,
+      "startSec": 165.76,
+      "endSec": 169.14,
+      "text": "They put the proposed buyer payments beside the factory payments."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s53",
+      "index": 53,
+      "paragraphIndex": 37,
+      "startSec": 169.3,
+      "endSec": 170.42,
+      "text": "The total can work."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s54",
+      "index": 54,
+      "paragraphIndex": 37,
+      "startSec": 170.82,
+      "endSec": 173.02,
+      "text": "The order of the payments matters as well."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s55",
+      "index": 55,
+      "paragraphIndex": 38,
+      "startSec": 173.28,
+      "endSec": 175.96,
+      "text": "Ronan calls Ms Xu and asks for an appointment."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s56",
+      "index": 56,
+      "paragraphIndex": 38,
+      "startSec": 176.06,
+      "endSec": 179.56,
+      "text": "She tells them to bring the proposed terms and the factory's actual offer."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s57",
+      "index": 57,
+      "paragraphIndex": 39,
+      "startSec": 179.66,
+      "endSec": 182.02,
+      "text": "They agree a time for the following afternoon."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s58",
+      "index": 58,
+      "paragraphIndex": 40,
+      "startSec": 182.36,
+      "endSec": 184.28,
+      "text": "After the call, Mia goes to make tea."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s59",
+      "index": 59,
+      "paragraphIndex": 40,
+      "startSec": 184.5,
+      "endSec": 187.48,
+      "text": "Ronan stays at the table, looking at the two sets of dates."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s60",
+      "index": 60,
+      "paragraphIndex": 41,
+      "startSec": 187.6,
+      "endSec": 190.76,
+      "text": "He remembers the excitement of seeing eight in Clara's message."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s61",
+      "index": 61,
+      "paragraphIndex": 41,
+      "startSec": 190.96,
+      "endSec": 192.1,
+      "text": "He still feels it."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s62",
+      "index": 62,
+      "paragraphIndex": 42,
+      "startSec": 192.48,
+      "endSec": 195.18,
+      "text": "Now he can also see the work inside the number."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s63",
+      "index": 63,
+      "paragraphIndex": 43,
+      "startSec": 195.44,
+      "endSec": 197.38,
+      "text": "Mia returns with two cups."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s64",
+      "index": 64,
+      "paragraphIndex": 44,
+      "startSec": 197.66,
+      "endSec": 200.46,
+      "text": "“You have been looking at that page for a long time.”"
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s65",
+      "index": 65,
+      "paragraphIndex": 45,
+      "startSec": 200.78,
+      "endSec": 202.62,
+      "text": "“I found where tomorrow goes.”"
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s66",
+      "index": 66,
+      "paragraphIndex": 46,
+      "startSec": 202.92,
+      "endSec": 203.96,
+      "text": "“Jade's office?”"
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s67",
+      "index": 67,
+      "paragraphIndex": 47,
+      "startSec": 204.2,
+      "endSec": 205.08,
+      "text": "He smiles."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s68",
+      "index": 68,
+      "paragraphIndex": 48,
+      "startSec": 205.32,
+      "endSec": 205.78,
+      "text": "“Yes."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s69",
+      "index": 69,
+      "paragraphIndex": 48,
+      "startSec": 206.04,
+      "endSec": 206.62,
+      "text": "With you.”"
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s70",
+      "index": 70,
+      "paragraphIndex": 49,
+      "startSec": 207.1,
+      "endSec": 209.64,
+      "text": "She sets his cup on the clear side of the table."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s71",
+      "index": 71,
+      "paragraphIndex": 50,
+      "startSec": 209.84,
+      "endSec": 212.44,
+      "text": "They drink while the room grows quiet around them."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s72",
+      "index": 72,
+      "paragraphIndex": 50,
+      "startSec": 212.84,
+      "endSec": 219.34,
+      "text": "When she starts telling him about her own buyer's questions, he turns the batch page over and listens."
+    },
+    {
+      "id": "vol-5/057-The-Price-and-the-Days-s73",
+      "index": 73,
+      "paragraphIndex": 51,
+      "startSec": 219.74,
+      "endSec": 222.76,
+      "text": "Her conversation has room on the table too."
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-5/057-The-Price-and-the-Days.mp3",
+  "audioDurationSec": 223.182,
+  "alignmentSource": {
+    "audioSha256": "b9bc92ba63582c90fedef87237c5aca8496a7395666c4d7bb8291a81239ff558",
+    "textSha256": "a7b34db90e168bbc3b360f627019996f7c5aa707f7f4c851e6e2d0958212c00f",
+    "spokenTokensSha256": "fd2ea555a6da61b3a626458759b1100a0be85e4eaed8938394572ccd16d594bd"
+  }
+}

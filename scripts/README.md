@@ -24,5 +24,6 @@
 - `npm run split:vocab`
 - `npm run upload:cards`
 - 根目录 `align-novels.bat` 会跑小说对齐和检查
+- 根目录 `align-novel-56.bat` 专用于第五、六卷的精细逐句对齐和验收，详见 `docs/novel-56-alignment.md`。
 
 `extract-en-subs.swift`、`audit-novel.mjs`、`import-novel.mjs`、`convert-cards-webp.py` 没有 npm 命令，需要时在 `scripts/pipeline` 里直接运行。

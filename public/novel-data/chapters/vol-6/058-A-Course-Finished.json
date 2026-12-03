@@ -1,0 +1,587 @@
+{
+  "id": "vol-6/058-A-Course-Finished",
+  "volumeId": "vol-6",
+  "title": "Book Six · Chapter 058: A Course Finished",
+  "wordCount": 666,
+  "story": "Hana brings her course result on a Friday morning in December.\n\nShe has passed the final assessment and completed the current course. The paper in her hand is slightly bent from the bus journey.\n\nMia asks to see it. Ronan comes out of the workroom before Hana has finished explaining the mark.\n\n“You passed?”\n\n“I did.”\n\nHe reads the result, then gives it back carefully.\n\n“What will you do with your evenings now?” Mia asks.\n\n“Sleep first.”\n\n“That sounds like a useful plan.”\n\nHana laughs. She wants to keep practising her English, but there is no new class beginning next Monday. This part of her life has actually finished.\n\nShe tells them about another student who began the course with more confidence and ended it with more questions. They helped each other practise before the assessment. Hana would like to meet her for lunch next week. Mia asks about the lunch place, and Hana describes it before putting the course paper safely in her bag. Then she begins the agreed morning's work.\n\nJade's final statement for Isabel's six-unit order has arrived. Ronan checks it with Mia before asking Hana to update the customer page.\n\nThe buyer paid sixteen hundred and twenty euros to Jade. Twelve hundred was for the goods, three hundred and sixty for transport, and sixty for the agent's service.\n\nThe transport has been completed within its agreed charge. Jade keeps those transport and service sums for their stated purposes.\n\nThe actual conversion of Riverlight's goods proceeds is ninety-nine hundred and sixty yuan. A separate thirty-yuan bank charge leaves ninety-nine hundred and thirty to arrive in the business account.\n\nMia checks the transfer. It has arrived in full.\n\nAgainst those proceeds, they have paid Lumen sixty-six hundred yuan. The two factory journeys cost sixty in all.\n\nAfter those direct costs and the bank charge, thirty-two hundred and seventy yuan remains from this batch. It still has to contribute to wages, equipment, communications, and the other costs of operating the business.\n\nRonan closes the settlement field with the actual date. The six units have now been paid for, supplied, accepted, and settled.\n\nHana reads the completed summary from the customer's point of view.\n\n“The next message does not have to ask where these six went,” she says.\n\n“No,” Mia answers. “We know.”\n\nThey return to the wider accounts. Ordinary repeat orders have continued alongside Isabel's batch. The founders check the actual receipts and supplier costs rather than treating one named buyer as their whole business.\n\nThe work phone's sixty-six-yuan service has been paid each month since activation. October, November, and the current December payments are recorded. The separate family basic mobile remains a household cost.\n\nThe webcam and headset's two hundred and forty yuan is a real equipment expense. The annual website and email service is already paid through the coming September.\n\nThey leave money for current commitments, wages, required employment costs, and a quieter period. The remaining actual earnings permit each founder to transfer fifteen hundred yuan for living costs.\n\nThe two transfers bring three thousand to the household fund. Mia records them separately from supplier money.\n\nDecember's nine-hundred-yuan rent and the eighty-yuan home internet bill are paid from that household fund. Mr He's original nine-hundred-yuan deposit remains where it is under the current rental agreement.\n\nAt noon, Hana finishes her work. They confirm the week's nine hours and pay her one hundred and eighty yuan.\n\nMia brings out a small card she and Ronan have signed for the course result. There is no unpaid extra task hidden inside it.\n\nHana reads it and smiles.\n\n“You spelled my name correctly.”\n\n“We checked the original material,” Ronan says.\n\nShe laughs and puts it beside the course paper.\n\nWhen she leaves, Mia stands in the doorway watching her walk toward the bus stop at an ordinary pace.\n\n“No running for class today,” she says.\n\nRonan looks at the completed order page, then closes it.\n\n“Shall we have lunch?”\n\n“Yes,” Mia says. “Before it becomes another course.”",
+  "studyGuide": "## 词句提示\n\nassessment＝考核；alongside＝与……同时；contribute＝为……分担或作出贡献；activation＝开通。\n\n## 理解问题\n\n1. 六台结付后实际到账多少？3270元为什么不是可全部提走的净利润？\n2. Hana的课程、工资和夫妻家庭提款分别怎样实际落实？\n\n## 读句子\n\n**This part of her life has actually finished.**\n\n拆开看：This part of her life / has actually / finished.\n\n她生活里的这一阶段确实已经结束了。",
+  "cues": [
+    {
+      "id": "vol-6/058-A-Course-Finished-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 2.9,
+      "endSec": 6.14,
+      "text": "Hana brings her course result on a Friday morning in December."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 6.46,
+      "endSec": 10.02,
+      "text": "She has passed the final assessment and completed the current course."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 10.58,
+      "endSec": 13.66,
+      "text": "The paper in her hand is slightly bent from the bus journey."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s3",
+      "index": 3,
+      "paragraphIndex": 2,
+      "startSec": 13.9,
+      "endSec": 15.28,
+      "text": "Mia asks to see it."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s4",
+      "index": 4,
+      "paragraphIndex": 2,
+      "startSec": 15.66,
+      "endSec": 19.54,
+      "text": "Ronan comes out of the workroom before Hana has finished explaining the mark."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s5",
+      "index": 5,
+      "paragraphIndex": 3,
+      "startSec": 20.0,
+      "endSec": 20.82,
+      "text": "“You passed?”"
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s6",
+      "index": 6,
+      "paragraphIndex": 4,
+      "startSec": 21.2,
+      "endSec": 21.78,
+      "text": "“I did.”"
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s7",
+      "index": 7,
+      "paragraphIndex": 5,
+      "startSec": 22.24,
+      "endSec": 25.12,
+      "text": "He reads the result, then gives it back carefully."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s8",
+      "index": 8,
+      "paragraphIndex": 6,
+      "startSec": 25.5,
+      "endSec": 27.16,
+      "text": "“What will you do with your evenings now?”"
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s9",
+      "index": 9,
+      "paragraphIndex": 6,
+      "startSec": 27.4,
+      "endSec": 28.24,
+      "text": "Mia asks."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s10",
+      "index": 10,
+      "paragraphIndex": 7,
+      "startSec": 28.72,
+      "endSec": 29.64,
+      "text": "“Sleep first.”"
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s11",
+      "index": 11,
+      "paragraphIndex": 8,
+      "startSec": 30.16,
+      "endSec": 32.12,
+      "text": "“That sounds like a useful plan.”"
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s12",
+      "index": 12,
+      "paragraphIndex": 9,
+      "startSec": 32.5,
+      "endSec": 33.42,
+      "text": "Hana laughs."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s13",
+      "index": 13,
+      "paragraphIndex": 9,
+      "startSec": 33.8,
+      "endSec": 38.84,
+      "text": "She wants to keep practising her English, but there is no new class beginning next Monday."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s14",
+      "index": 14,
+      "paragraphIndex": 9,
+      "startSec": 39.44,
+      "endSec": 41.84,
+      "text": "This part of her life has actually finished."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s15",
+      "index": 15,
+      "paragraphIndex": 10,
+      "startSec": 42.38,
+      "endSec": 48.24,
+      "text": "She tells them about another student who began the course with more confidence and ended it with more questions."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s16",
+      "index": 16,
+      "paragraphIndex": 10,
+      "startSec": 48.68,
+      "endSec": 51.24,
+      "text": "They helped each other practise before the assessment."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s17",
+      "index": 17,
+      "paragraphIndex": 10,
+      "startSec": 51.74,
+      "endSec": 54.12,
+      "text": "Hana would like to meet her for lunch next week."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s18",
+      "index": 18,
+      "paragraphIndex": 10,
+      "startSec": 54.58,
+      "endSec": 60.72,
+      "text": "Mia asks about the lunch place, and Hana describes it before putting the course paper safely in her bag."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s19",
+      "index": 19,
+      "paragraphIndex": 10,
+      "startSec": 61.2,
+      "endSec": 63.8,
+      "text": "Then she begins the agreed morning's work."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s20",
+      "index": 20,
+      "paragraphIndex": 11,
+      "startSec": 64.48,
+      "endSec": 68.66,
+      "text": "Jade's final statement for Isabel's six-unit order has arrived."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s21",
+      "index": 21,
+      "paragraphIndex": 11,
+      "startSec": 69.2,
+      "endSec": 73.74,
+      "text": "Ronan checks it with Mia before asking Hana to update the customer page."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s22",
+      "index": 22,
+      "paragraphIndex": 12,
+      "startSec": 74.16,
+      "endSec": 77.5,
+      "text": "The buyer paid sixteen hundred and twenty euros to Jade."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s23",
+      "index": 23,
+      "paragraphIndex": 12,
+      "startSec": 77.98,
+      "endSec": 84.64,
+      "text": "Twelve hundred was for the goods, three hundred and sixty for transport, and sixty for the agent's service."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s24",
+      "index": 24,
+      "paragraphIndex": 13,
+      "startSec": 85.2,
+      "endSec": 88.32,
+      "text": "The transport has been completed within its agreed charge."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s25",
+      "index": 25,
+      "paragraphIndex": 13,
+      "startSec": 88.92,
+      "endSec": 93.32,
+      "text": "Jade keeps those transport and service sums for their stated purposes."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s26",
+      "index": 26,
+      "paragraphIndex": 14,
+      "startSec": 93.96,
+      "endSec": 99.98,
+      "text": "The actual conversion of Riverlight's goods proceeds is ninety-nine hundred and sixty yuan."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s27",
+      "index": 27,
+      "paragraphIndex": 14,
+      "startSec": 100.38,
+      "endSec": 105.82,
+      "text": "A separate thirty-yuan bank charge leaves ninety-nine hundred and thirty to arrive in the business account."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s28",
+      "index": 28,
+      "paragraphIndex": 15,
+      "startSec": 106.36,
+      "endSec": 107.74,
+      "text": "Mia checks the transfer."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s29",
+      "index": 29,
+      "paragraphIndex": 15,
+      "startSec": 108.16,
+      "endSec": 109.66,
+      "text": "It has arrived in full."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s30",
+      "index": 30,
+      "paragraphIndex": 16,
+      "startSec": 110.24,
+      "endSec": 114.76,
+      "text": "Against those proceeds, they have paid Lumen sixty-six hundred yuan."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s31",
+      "index": 31,
+      "paragraphIndex": 16,
+      "startSec": 115.24,
+      "endSec": 118.04,
+      "text": "The two factory journeys cost sixty in all."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s32",
+      "index": 32,
+      "paragraphIndex": 17,
+      "startSec": 118.72,
+      "endSec": 125.12,
+      "text": "After those direct costs and the bank charge, thirty-two hundred and seventy yuan remains from this batch."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s33",
+      "index": 33,
+      "paragraphIndex": 17,
+      "startSec": 125.58,
+      "endSec": 131.88,
+      "text": "It still has to contribute to wages, equipment, communications, and the other costs of operating the business."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s34",
+      "index": 34,
+      "paragraphIndex": 18,
+      "startSec": 132.52,
+      "endSec": 135.62,
+      "text": "Ronan closes the settlement field with the actual date."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s35",
+      "index": 35,
+      "paragraphIndex": 18,
+      "startSec": 136.1,
+      "endSec": 140.88,
+      "text": "The six units have now been paid for, supplied, accepted, and settled."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s36",
+      "index": 36,
+      "paragraphIndex": 19,
+      "startSec": 141.4,
+      "endSec": 144.94,
+      "text": "Hana reads the completed summary from the customer's point of view."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s37",
+      "index": 37,
+      "paragraphIndex": 20,
+      "startSec": 145.52,
+      "endSec": 149.42,
+      "text": "“The next message does not have to ask where these six went,” she says."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s38",
+      "index": 38,
+      "paragraphIndex": 21,
+      "startSec": 149.92,
+      "endSec": 150.3,
+      "text": "“No,”"
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s39",
+      "index": 39,
+      "paragraphIndex": 21,
+      "startSec": 150.6,
+      "endSec": 151.48,
+      "text": "Mia answers."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s40",
+      "index": 40,
+      "paragraphIndex": 21,
+      "startSec": 151.92,
+      "endSec": 152.48,
+      "text": "“We know.”"
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s41",
+      "index": 41,
+      "paragraphIndex": 22,
+      "startSec": 152.82,
+      "endSec": 154.64,
+      "text": "They return to the wider accounts."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s42",
+      "index": 42,
+      "paragraphIndex": 22,
+      "startSec": 155.2,
+      "endSec": 159.26,
+      "text": "Ordinary repeat orders have continued alongside Isabel's batch."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s43",
+      "index": 43,
+      "paragraphIndex": 22,
+      "startSec": 159.74,
+      "endSec": 166.98,
+      "text": "The founders check the actual receipts and supplier costs rather than treating one named buyer as their whole business."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s44",
+      "index": 44,
+      "paragraphIndex": 23,
+      "startSec": 167.58,
+      "endSec": 172.6,
+      "text": "The work phone's sixty-six-yuan service has been paid each month since activation."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s45",
+      "index": 45,
+      "paragraphIndex": 23,
+      "startSec": 173.32,
+      "endSec": 177.32,
+      "text": "October, November, and the current December payments are recorded."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s46",
+      "index": 46,
+      "paragraphIndex": 23,
+      "startSec": 177.74,
+      "endSec": 181.48,
+      "text": "The separate family basic mobile remains a household cost."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s47",
+      "index": 47,
+      "paragraphIndex": 24,
+      "startSec": 182.04,
+      "endSec": 187.2,
+      "text": "The webcam and headset's two hundred and forty yuan is a real equipment expense."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s48",
+      "index": 48,
+      "paragraphIndex": 24,
+      "startSec": 187.82,
+      "endSec": 192.66,
+      "text": "The annual website and email service is already paid through the coming September."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s49",
+      "index": 49,
+      "paragraphIndex": 25,
+      "startSec": 193.22,
+      "endSec": 199.8,
+      "text": "They leave money for current commitments, wages, required employment costs, and a quieter period."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s50",
+      "index": 50,
+      "paragraphIndex": 25,
+      "startSec": 200.2,
+      "endSec": 206.54,
+      "text": "The remaining actual earnings permit each founder to transfer fifteen hundred yuan for living costs."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s51",
+      "index": 51,
+      "paragraphIndex": 26,
+      "startSec": 207.08,
+      "endSec": 210.6,
+      "text": "The two transfers bring three thousand to the household fund."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s52",
+      "index": 52,
+      "paragraphIndex": 26,
+      "startSec": 211.18,
+      "endSec": 213.9,
+      "text": "Mia records them separately from supplier money."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s53",
+      "index": 53,
+      "paragraphIndex": 27,
+      "startSec": 214.58,
+      "endSec": 221.48,
+      "text": "December's nine-hundred-yuan rent and the eighty-yuan home internet bill are paid from that household fund."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s54",
+      "index": 54,
+      "paragraphIndex": 27,
+      "startSec": 221.88,
+      "endSec": 227.42,
+      "text": "Mr He's original nine-hundred-yuan deposit remains where it is under the current rental agreement."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s55",
+      "index": 55,
+      "paragraphIndex": 28,
+      "startSec": 228.0,
+      "endSec": 230.14,
+      "text": "At noon, Hana finishes her work."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s56",
+      "index": 56,
+      "paragraphIndex": 28,
+      "startSec": 230.62,
+      "endSec": 234.76,
+      "text": "They confirm the week's nine hours and pay her one hundred and eighty yuan."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s57",
+      "index": 57,
+      "paragraphIndex": 29,
+      "startSec": 235.2,
+      "endSec": 239.16,
+      "text": "Mia brings out a small card she and Ronan have signed for the course result."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s58",
+      "index": 58,
+      "paragraphIndex": 29,
+      "startSec": 239.6,
+      "endSec": 242.92,
+      "text": "There is no unpaid extra task hidden inside it."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s59",
+      "index": 59,
+      "paragraphIndex": 30,
+      "startSec": 243.34,
+      "endSec": 245.24,
+      "text": "Hana reads it and smiles."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s60",
+      "index": 60,
+      "paragraphIndex": 31,
+      "startSec": 245.78,
+      "endSec": 247.44,
+      "text": "“You spelled my name correctly.”"
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s61",
+      "index": 61,
+      "paragraphIndex": 32,
+      "startSec": 247.8,
+      "endSec": 249.58,
+      "text": "“We checked the original material,”"
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s62",
+      "index": 62,
+      "paragraphIndex": 32,
+      "startSec": 249.76,
+      "endSec": 250.58,
+      "text": "Ronan says."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s63",
+      "index": 63,
+      "paragraphIndex": 33,
+      "startSec": 250.98,
+      "endSec": 253.48,
+      "text": "She laughs and puts it beside the course paper."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s64",
+      "index": 64,
+      "paragraphIndex": 34,
+      "startSec": 253.94,
+      "endSec": 259.4,
+      "text": "When she leaves, Mia stands in the doorway watching her walk toward the bus stop at an ordinary pace."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s65",
+      "index": 65,
+      "paragraphIndex": 35,
+      "startSec": 260.14,
+      "endSec": 262.4,
+      "text": "“No running for class today,” she says."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s66",
+      "index": 66,
+      "paragraphIndex": 36,
+      "startSec": 262.8,
+      "endSec": 265.98,
+      "text": "Ronan looks at the completed order page, then closes it."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s67",
+      "index": 67,
+      "paragraphIndex": 37,
+      "startSec": 266.34,
+      "endSec": 267.28,
+      "text": "“Shall we have lunch?”"
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s68",
+      "index": 68,
+      "paragraphIndex": 38,
+      "startSec": 267.86,
+      "endSec": 268.36,
+      "text": "“Yes,”"
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s69",
+      "index": 69,
+      "paragraphIndex": 38,
+      "startSec": 268.52,
+      "endSec": 269.18,
+      "text": "Mia says."
+    },
+    {
+      "id": "vol-6/058-A-Course-Finished-s70",
+      "index": 70,
+      "paragraphIndex": 38,
+      "startSec": 269.52,
+      "endSec": 271.22,
+      "text": "“Before it becomes another course.”"
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-6/058-A-Course-Finished.mp3",
+  "audioDurationSec": 271.529,
+  "alignmentSource": {
+    "audioSha256": "b514a91fbef83ee6e9602ff86e3b58c0e7707826be23904cbae305fd18da1c19",
+    "textSha256": "ad1a63bc5c63a6a417db76d69a64a3225ff3902f9542924d1a09a114d7d7ad57",
+    "spokenTokensSha256": "e390a87d30c6f6390733f7c47e9afc3363c62925420711a527b3523b1e95fd67"
+  }
+}

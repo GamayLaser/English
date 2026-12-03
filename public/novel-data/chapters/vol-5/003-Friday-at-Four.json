@@ -1,1 +1,907 @@
-{"id":"vol-5/003-Friday-at-Four","volumeId":"vol-5","title":"Book Five · Chapter 3: Friday at Four","wordCount":683,"story":"On Monday, Ronan and Mia ask the manager for a meeting.\n\nShe opens her diary.\n\n“Friday at four. Can you bring your current work lists?”\n\nThey agree.\n\nFor the next few days, Ronan notices the clock more often. He still answers calls and checks orders. Now he also writes down who is waiting for each answer.\n\nOn Thursday, a buyer changes a delivery address. Ronan corrects the open file and tells Ben. He puts the new address on his work list too.\n\nThe list must be useful to someone else.\n\nOn Friday, Mia reaches the manager's door before he does.\n\n“Ready?” she asks.\n\n“I have three pages.”\n\n“I asked about you.”\n\nHe takes a breath.\n\n“As ready as I can be.”\n\nThe manager invites them in. She has two clear chairs beside her desk.\n\nRonan sits with the pages on his knees.\n\nHe explains their plan. A small business from home. Beauty equipment they can understand and support. No employees at the beginning.\n\nHe tells her they are still checking the costs and the space.\n\n“Have you accepted any orders?” she asks.\n\n“No.”\n\n“From our buyers?”\n\n“No. We have no independent buyers yet.”\n\nShe looks at Mia.\n\n“Is this what you want too?”\n\n“Yes,” Mia says. “We have different skills. We both want to make more of the decisions.”\n\nThe manager reads their work lists.\n\nShe asks about the delivery due next week. Mia explains which checks are complete and which factory answer is still needed. Eva already knows about the open question.\n\nThen the manager looks at Ronan's list.\n\n“You have made the dates clear.”\n\n“I can show Ben the full files.”\n\n“You will need to. A list helps. It does not finish the work.”\n\nRonan nods.\n\nHe asks about leaving in six weeks. They discuss the orders likely to remain open then. The manager will review the work with Ben and Eva before confirming dates.\n\nNothing is signed at this meeting.\n\nRonan expected to feel lighter after saying it aloud. There are still weeks of calls, checks, and difficult conversations ahead.\n\nThe manager puts his pages down.\n\nThen she turns to Mia.\n\n“I was going to speak to you next week.”\n\nMia waits.\n\n“We need someone to lead the product checks across two factories. You have improved the way we catch packing errors here.”\n\nRonan looks at Mia. She has stopped moving her pencil.\n\nThe manager describes the work. More visits to factories. Clearer authority to stop an incomplete check. Higher pay. Some travel.\n\nShe will give Mia the proposed duties and pay in writing.\n\n“You do not need to answer today,” she says.\n\nRonan feels a quick, unkind thought.\n\nWhy today?\n\nThen he looks at Mia's work list. This is her work. The offer is for her.\n\n“May I take the weekend to think?” Mia asks.\n\n“Of course.”\n\nThey finish the meeting. Ronan picks up his pages and thanks the manager. Mia asks when she can collect the written proposal.\n\nOutside, the office is still busy.\n\nA driver wants a signature. The telephone rings at Ben's desk. Someone has put a warm cup where Ronan left his pen.\n\nHe moves the cup and returns to his last task.\n\nAfter work, he meets Mia by the gate.\n\nThey walk past the food shop without stopping.\n\n“What do you think?” he asks at last.\n\n“I want to read the full offer.”\n\n“Do you want to stay?”\n\n“I do not know yet.”\n\nHe presses his lips together.\n\nShe sees it.\n\n“Are you angry?”\n\n“Afraid.”\n\n“Of what?”\n\n“That you will choose it.”\n\nMia stops walking.\n\n“Then we should talk about what that would mean. You do not have to guess the whole future now.”\n\nA bus passes, loud enough to hide the next few seconds.\n\nRonan waits until he can hear her again.\n\n“Your room or mine?” he asks.\n\n“Mine. There is a computer in the way.”\n\nHe laughs a little.\n\nAt the corner, they turn back for supper. Mia chooses the vegetables. Ronan carries the bag.\n\nHer hand is free when they leave the shop. He reaches for it, and she takes his.","studyGuide":"## 词句提示\n\ndiary＝日程本；authority＝作决定的权限；proposed＝提出供考虑的；in writing＝以书面形式。\n\n## 理解问题\n\n1. 这次会谈是否已经确定并签好了离职日期？Ronan提出的时间是什么？\n2. 经理向Mia提出了什么机会？Mia当场接受或拒绝了吗？Ronan说出了怎样的担心？\n\n## 读句子\n\n**This is her work. The offer is for her.**\n\n拆开看：This / is her work. / The offer / is for her.\n\n这是／她做出来的工作。／这个机会／也是向她提出的。","estimatedMinutes":6,"volumeTitle":"第五卷 · 我们自己的家","chapterIndex":3}
+{
+  "id": "vol-5/003-Friday-at-Four",
+  "volumeId": "vol-5",
+  "title": "Book Five · Chapter 3: Friday at Four",
+  "wordCount": 683,
+  "story": "On Monday, Ronan and Mia ask the manager for a meeting.\n\nShe opens her diary.\n\n“Friday at four. Can you bring your current work lists?”\n\nThey agree.\n\nFor the next few days, Ronan notices the clock more often. He still answers calls and checks orders. Now he also writes down who is waiting for each answer.\n\nOn Thursday, a buyer changes a delivery address. Ronan corrects the open file and tells Ben. He puts the new address on his work list too.\n\nThe list must be useful to someone else.\n\nOn Friday, Mia reaches the manager's door before he does.\n\n“Ready?” she asks.\n\n“I have three pages.”\n\n“I asked about you.”\n\nHe takes a breath.\n\n“As ready as I can be.”\n\nThe manager invites them in. She has two clear chairs beside her desk.\n\nRonan sits with the pages on his knees.\n\nHe explains their plan. A small business from home. Beauty equipment they can understand and support. No employees at the beginning.\n\nHe tells her they are still checking the costs and the space.\n\n“Have you accepted any orders?” she asks.\n\n“No.”\n\n“From our buyers?”\n\n“No. We have no independent buyers yet.”\n\nShe looks at Mia.\n\n“Is this what you want too?”\n\n“Yes,” Mia says. “We have different skills. We both want to make more of the decisions.”\n\nThe manager reads their work lists.\n\nShe asks about the delivery due next week. Mia explains which checks are complete and which factory answer is still needed. Eva already knows about the open question.\n\nThen the manager looks at Ronan's list.\n\n“You have made the dates clear.”\n\n“I can show Ben the full files.”\n\n“You will need to. A list helps. It does not finish the work.”\n\nRonan nods.\n\nHe asks about leaving in six weeks. They discuss the orders likely to remain open then. The manager will review the work with Ben and Eva before confirming dates.\n\nNothing is signed at this meeting.\n\nRonan expected to feel lighter after saying it aloud. There are still weeks of calls, checks, and difficult conversations ahead.\n\nThe manager puts his pages down.\n\nThen she turns to Mia.\n\n“I was going to speak to you next week.”\n\nMia waits.\n\n“We need someone to lead the product checks across two factories. You have improved the way we catch packing errors here.”\n\nRonan looks at Mia. She has stopped moving her pencil.\n\nThe manager describes the work. More visits to factories. Clearer authority to stop an incomplete check. Higher pay. Some travel.\n\nShe will give Mia the proposed duties and pay in writing.\n\n“You do not need to answer today,” she says.\n\nRonan feels a quick, unkind thought.\n\nWhy today?\n\nThen he looks at Mia's work list. This is her work. The offer is for her.\n\n“May I take the weekend to think?” Mia asks.\n\n“Of course.”\n\nThey finish the meeting. Ronan picks up his pages and thanks the manager. Mia asks when she can collect the written proposal.\n\nOutside, the office is still busy.\n\nA driver wants a signature. The telephone rings at Ben's desk. Someone has put a warm cup where Ronan left his pen.\n\nHe moves the cup and returns to his last task.\n\nAfter work, he meets Mia by the gate.\n\nThey walk past the food shop without stopping.\n\n“What do you think?” he asks at last.\n\n“I want to read the full offer.”\n\n“Do you want to stay?”\n\n“I do not know yet.”\n\nHe presses his lips together.\n\nShe sees it.\n\n“Are you angry?”\n\n“Afraid.”\n\n“Of what?”\n\n“That you will choose it.”\n\nMia stops walking.\n\n“Then we should talk about what that would mean. You do not have to guess the whole future now.”\n\nA bus passes, loud enough to hide the next few seconds.\n\nRonan waits until he can hear her again.\n\n“Your room or mine?” he asks.\n\n“Mine. There is a computer in the way.”\n\nHe laughs a little.\n\nAt the corner, they turn back for supper. Mia chooses the vegetables. Ronan carries the bag.\n\nHer hand is free when they leave the shop. He reaches for it, and she takes his.",
+  "studyGuide": "## 词句提示\n\ndiary＝日程本；authority＝作决定的权限；proposed＝提出供考虑的；in writing＝以书面形式。\n\n## 理解问题\n\n1. 这次会谈是否已经确定并签好了离职日期？Ronan提出的时间是什么？\n2. 经理向Mia提出了什么机会？Mia当场接受或拒绝了吗？Ronan说出了怎样的担心？\n\n## 读句子\n\n**This is her work. The offer is for her.**\n\n拆开看：This / is her work. / The offer / is for her.\n\n这是／她做出来的工作。／这个机会／也是向她提出的。",
+  "cues": [
+    {
+      "id": "vol-5/003-Friday-at-Four-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 1.96,
+      "endSec": 4.58,
+      "text": "On Monday, Ronan and Mia ask the manager for a meeting."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 4.58,
+      "endSec": 5.82,
+      "text": "She opens her diary."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s2",
+      "index": 2,
+      "paragraphIndex": 2,
+      "startSec": 6.0,
+      "endSec": 6.96,
+      "text": "“Friday at four."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s3",
+      "index": 3,
+      "paragraphIndex": 2,
+      "startSec": 7.06,
+      "endSec": 8.58,
+      "text": "Can you bring your current work lists?”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s4",
+      "index": 4,
+      "paragraphIndex": 3,
+      "startSec": 8.68,
+      "endSec": 9.28,
+      "text": "They agree."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s5",
+      "index": 5,
+      "paragraphIndex": 4,
+      "startSec": 9.38,
+      "endSec": 12.3,
+      "text": "For the next few days, Ronan notices the clock more often."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s6",
+      "index": 6,
+      "paragraphIndex": 4,
+      "startSec": 12.4,
+      "endSec": 14.7,
+      "text": "He still answers calls and checks orders."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s7",
+      "index": 7,
+      "paragraphIndex": 4,
+      "startSec": 14.86,
+      "endSec": 17.74,
+      "text": "Now he also writes down who is waiting for each answer."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s8",
+      "index": 8,
+      "paragraphIndex": 5,
+      "startSec": 17.96,
+      "endSec": 20.86,
+      "text": "On Thursday, a buyer changes a delivery address."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s9",
+      "index": 9,
+      "paragraphIndex": 5,
+      "startSec": 21.3,
+      "endSec": 23.92,
+      "text": "Ronan corrects the open file and tells Ben."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s10",
+      "index": 10,
+      "paragraphIndex": 5,
+      "startSec": 24.08,
+      "endSec": 26.28,
+      "text": "He puts the new address on his work list too."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s11",
+      "index": 11,
+      "paragraphIndex": 6,
+      "startSec": 26.5,
+      "endSec": 28.44,
+      "text": "The list must be useful to someone else."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s12",
+      "index": 12,
+      "paragraphIndex": 7,
+      "startSec": 28.62,
+      "endSec": 31.68,
+      "text": "On Friday, Mia reaches the manager's door before he does."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s13",
+      "index": 13,
+      "paragraphIndex": 8,
+      "startSec": 31.86,
+      "endSec": 32.94,
+      "text": "“Ready?” she asks."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s14",
+      "index": 14,
+      "paragraphIndex": 9,
+      "startSec": 33.1,
+      "endSec": 34.38,
+      "text": "“I have three pages.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s15",
+      "index": 15,
+      "paragraphIndex": 10,
+      "startSec": 34.62,
+      "endSec": 35.74,
+      "text": "“I asked about you.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s16",
+      "index": 16,
+      "paragraphIndex": 11,
+      "startSec": 35.88,
+      "endSec": 36.8,
+      "text": "He takes a breath."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s17",
+      "index": 17,
+      "paragraphIndex": 12,
+      "startSec": 36.88,
+      "endSec": 38.16,
+      "text": "“As ready as I can be.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s18",
+      "index": 18,
+      "paragraphIndex": 13,
+      "startSec": 38.42,
+      "endSec": 40.06,
+      "text": "The manager invites them in."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s19",
+      "index": 19,
+      "paragraphIndex": 13,
+      "startSec": 40.26,
+      "endSec": 42.6,
+      "text": "She has two clear chairs beside her desk."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s20",
+      "index": 20,
+      "paragraphIndex": 14,
+      "startSec": 43.02,
+      "endSec": 45.2,
+      "text": "Ronan sits with the pages on his knees."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s21",
+      "index": 21,
+      "paragraphIndex": 15,
+      "startSec": 45.42,
+      "endSec": 46.78,
+      "text": "He explains their plan."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s22",
+      "index": 22,
+      "paragraphIndex": 15,
+      "startSec": 47.0,
+      "endSec": 48.48,
+      "text": "A small business from home."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s23",
+      "index": 23,
+      "paragraphIndex": 15,
+      "startSec": 48.64,
+      "endSec": 51.12,
+      "text": "Beauty equipment they can understand and support."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s24",
+      "index": 24,
+      "paragraphIndex": 15,
+      "startSec": 51.28,
+      "endSec": 52.74,
+      "text": "No employees at the beginning."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s25",
+      "index": 25,
+      "paragraphIndex": 16,
+      "startSec": 52.74,
+      "endSec": 55.58,
+      "text": "He tells her they are still checking the costs and the space."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s26",
+      "index": 26,
+      "paragraphIndex": 17,
+      "startSec": 55.88,
+      "endSec": 57.9,
+      "text": "“Have you accepted any orders?” she asks."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s27",
+      "index": 27,
+      "paragraphIndex": 18,
+      "startSec": 58.12,
+      "endSec": 58.48,
+      "text": "“No.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s28",
+      "index": 28,
+      "paragraphIndex": 19,
+      "startSec": 58.7,
+      "endSec": 59.66,
+      "text": "“From our buyers?”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s29",
+      "index": 29,
+      "paragraphIndex": 20,
+      "startSec": 59.88,
+      "endSec": 60.16,
+      "text": "“No."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s30",
+      "index": 30,
+      "paragraphIndex": 20,
+      "startSec": 60.16,
+      "endSec": 62.14,
+      "text": "We have no independent buyers yet.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s31",
+      "index": 31,
+      "paragraphIndex": 21,
+      "startSec": 62.24,
+      "endSec": 63.1,
+      "text": "She looks at Mia."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s32",
+      "index": 32,
+      "paragraphIndex": 22,
+      "startSec": 63.46,
+      "endSec": 64.82,
+      "text": "“Is this what you want too?”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s33",
+      "index": 33,
+      "paragraphIndex": 23,
+      "startSec": 65.28,
+      "endSec": 65.68,
+      "text": "“Yes,”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s34",
+      "index": 34,
+      "paragraphIndex": 23,
+      "startSec": 65.68,
+      "endSec": 66.3,
+      "text": "Mia says."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s35",
+      "index": 35,
+      "paragraphIndex": 23,
+      "startSec": 66.48,
+      "endSec": 67.72,
+      "text": "“We have different skills."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s36",
+      "index": 36,
+      "paragraphIndex": 23,
+      "startSec": 67.88,
+      "endSec": 69.86,
+      "text": "We both want to make more of the decisions.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s37",
+      "index": 37,
+      "paragraphIndex": 24,
+      "startSec": 70.18,
+      "endSec": 71.9,
+      "text": "The manager reads their work lists."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s38",
+      "index": 38,
+      "paragraphIndex": 25,
+      "startSec": 71.9,
+      "endSec": 73.96,
+      "text": "She asks about the delivery due next week."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s39",
+      "index": 39,
+      "paragraphIndex": 25,
+      "startSec": 74.22,
+      "endSec": 78.04,
+      "text": "Mia explains which checks are complete and which factory answer is still needed."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s40",
+      "index": 40,
+      "paragraphIndex": 25,
+      "startSec": 78.22,
+      "endSec": 80.36,
+      "text": "Eva already knows about the open question."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s41",
+      "index": 41,
+      "paragraphIndex": 26,
+      "startSec": 80.48,
+      "endSec": 82.44,
+      "text": "Then the manager looks at Ronan's list."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s42",
+      "index": 42,
+      "paragraphIndex": 27,
+      "startSec": 82.62,
+      "endSec": 84.06,
+      "text": "“You have made the dates clear.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s43",
+      "index": 43,
+      "paragraphIndex": 28,
+      "startSec": 84.38,
+      "endSec": 86.28,
+      "text": "“I can show Ben the full files.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s44",
+      "index": 44,
+      "paragraphIndex": 29,
+      "startSec": 86.7,
+      "endSec": 87.66,
+      "text": "“You will need to."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s45",
+      "index": 45,
+      "paragraphIndex": 29,
+      "startSec": 87.94,
+      "endSec": 88.78,
+      "text": "A list helps."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s46",
+      "index": 46,
+      "paragraphIndex": 29,
+      "startSec": 88.98,
+      "endSec": 90.42,
+      "text": "It does not finish the work.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s47",
+      "index": 47,
+      "paragraphIndex": 30,
+      "startSec": 90.72,
+      "endSec": 91.74,
+      "text": "Ronan nods."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s48",
+      "index": 48,
+      "paragraphIndex": 31,
+      "startSec": 91.88,
+      "endSec": 94.08,
+      "text": "He asks about leaving in six weeks."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s49",
+      "index": 49,
+      "paragraphIndex": 31,
+      "startSec": 94.2,
+      "endSec": 97.0,
+      "text": "They discuss the orders likely to remain open then."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s50",
+      "index": 50,
+      "paragraphIndex": 31,
+      "startSec": 97.2,
+      "endSec": 101.36,
+      "text": "The manager will review the work with Ben and Eva before confirming dates."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s51",
+      "index": 51,
+      "paragraphIndex": 32,
+      "startSec": 101.66,
+      "endSec": 103.46,
+      "text": "Nothing is signed at this meeting."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s52",
+      "index": 52,
+      "paragraphIndex": 33,
+      "startSec": 103.76,
+      "endSec": 106.96,
+      "text": "Ronan expected to feel lighter after saying it aloud."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s53",
+      "index": 53,
+      "paragraphIndex": 33,
+      "startSec": 107.32,
+      "endSec": 111.14,
+      "text": "There are still weeks of calls, checks, and difficult conversations ahead."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s54",
+      "index": 54,
+      "paragraphIndex": 34,
+      "startSec": 111.32,
+      "endSec": 113.1,
+      "text": "The manager puts his pages down."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s55",
+      "index": 55,
+      "paragraphIndex": 35,
+      "startSec": 113.1,
+      "endSec": 114.28,
+      "text": "Then she turns to Mia."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s56",
+      "index": 56,
+      "paragraphIndex": 36,
+      "startSec": 114.58,
+      "endSec": 116.22,
+      "text": "“I was going to speak to you next week.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s57",
+      "index": 57,
+      "paragraphIndex": 37,
+      "startSec": 116.36,
+      "endSec": 117.02,
+      "text": "Mia waits."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s58",
+      "index": 58,
+      "paragraphIndex": 38,
+      "startSec": 117.18,
+      "endSec": 120.26,
+      "text": "“We need someone to lead the product checks across two factories."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s59",
+      "index": 59,
+      "paragraphIndex": 38,
+      "startSec": 120.4,
+      "endSec": 123.04,
+      "text": "You have improved the way we catch packing errors here.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s60",
+      "index": 60,
+      "paragraphIndex": 39,
+      "startSec": 123.26,
+      "endSec": 124.44,
+      "text": "Ronan looks at Mia."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s61",
+      "index": 61,
+      "paragraphIndex": 39,
+      "startSec": 124.62,
+      "endSec": 126.28,
+      "text": "She has stopped moving her pencil."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s62",
+      "index": 62,
+      "paragraphIndex": 40,
+      "startSec": 126.46,
+      "endSec": 128.26,
+      "text": "The manager describes the work."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s63",
+      "index": 63,
+      "paragraphIndex": 40,
+      "startSec": 128.66,
+      "endSec": 130.16,
+      "text": "More visits to factories."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s64",
+      "index": 64,
+      "paragraphIndex": 40,
+      "startSec": 130.32,
+      "endSec": 132.9,
+      "text": "Clearer authority to stop an incomplete check."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s65",
+      "index": 65,
+      "paragraphIndex": 40,
+      "startSec": 133.02,
+      "endSec": 133.68,
+      "text": "Higher pay."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s66",
+      "index": 66,
+      "paragraphIndex": 40,
+      "startSec": 133.68,
+      "endSec": 134.38,
+      "text": "Some travel."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s67",
+      "index": 67,
+      "paragraphIndex": 41,
+      "startSec": 134.38,
+      "endSec": 137.14,
+      "text": "She will give Mia the proposed duties and pay in writing."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s68",
+      "index": 68,
+      "paragraphIndex": 42,
+      "startSec": 137.4,
+      "endSec": 139.38,
+      "text": "“You do not need to answer today,” she says."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s69",
+      "index": 69,
+      "paragraphIndex": 43,
+      "startSec": 139.58,
+      "endSec": 141.82,
+      "text": "Ronan feels a quick, unkind thought."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s70",
+      "index": 70,
+      "paragraphIndex": 44,
+      "startSec": 141.9,
+      "endSec": 142.48,
+      "text": "Why today?"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s71",
+      "index": 71,
+      "paragraphIndex": 45,
+      "startSec": 142.48,
+      "endSec": 143.96,
+      "text": "Then he looks at Mia's work list."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s72",
+      "index": 72,
+      "paragraphIndex": 45,
+      "startSec": 144.12,
+      "endSec": 144.98,
+      "text": "This is her work."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s73",
+      "index": 73,
+      "paragraphIndex": 45,
+      "startSec": 145.02,
+      "endSec": 146.22,
+      "text": "The offer is for her."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s74",
+      "index": 74,
+      "paragraphIndex": 46,
+      "startSec": 146.4,
+      "endSec": 148.02,
+      "text": "“May I take the weekend to think?”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s75",
+      "index": 75,
+      "paragraphIndex": 46,
+      "startSec": 148.24,
+      "endSec": 149.04,
+      "text": "Mia asks."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s76",
+      "index": 76,
+      "paragraphIndex": 47,
+      "startSec": 149.22,
+      "endSec": 149.96,
+      "text": "“Of course.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s77",
+      "index": 77,
+      "paragraphIndex": 48,
+      "startSec": 150.4,
+      "endSec": 151.58,
+      "text": "They finish the meeting."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s78",
+      "index": 78,
+      "paragraphIndex": 48,
+      "startSec": 151.86,
+      "endSec": 154.64,
+      "text": "Ronan picks up his pages and thanks the manager."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s79",
+      "index": 79,
+      "paragraphIndex": 48,
+      "startSec": 154.82,
+      "endSec": 157.54,
+      "text": "Mia asks when she can collect the written proposal."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s80",
+      "index": 80,
+      "paragraphIndex": 49,
+      "startSec": 157.76,
+      "endSec": 159.7,
+      "text": "Outside, the office is still busy."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s81",
+      "index": 81,
+      "paragraphIndex": 50,
+      "startSec": 159.88,
+      "endSec": 161.44,
+      "text": "A driver wants a signature."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s82",
+      "index": 82,
+      "paragraphIndex": 50,
+      "startSec": 161.58,
+      "endSec": 163.68,
+      "text": "The telephone rings at Ben's desk."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s83",
+      "index": 83,
+      "paragraphIndex": 50,
+      "startSec": 163.92,
+      "endSec": 166.74,
+      "text": "Someone has put a warm cup where Ronan left his pen."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s84",
+      "index": 84,
+      "paragraphIndex": 51,
+      "startSec": 166.92,
+      "endSec": 169.66,
+      "text": "He moves the cup and returns to his last task."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s85",
+      "index": 85,
+      "paragraphIndex": 52,
+      "startSec": 169.9,
+      "endSec": 172.02,
+      "text": "After work, he meets Mia by the gate."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s86",
+      "index": 86,
+      "paragraphIndex": 53,
+      "startSec": 172.4,
+      "endSec": 174.88,
+      "text": "They walk past the food shop without stopping."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s87",
+      "index": 87,
+      "paragraphIndex": 54,
+      "startSec": 175.1,
+      "endSec": 177.1,
+      "text": "“What do you think?” he asks at last."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s88",
+      "index": 88,
+      "paragraphIndex": 55,
+      "startSec": 177.28,
+      "endSec": 178.72,
+      "text": "“I want to read the full offer.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s89",
+      "index": 89,
+      "paragraphIndex": 56,
+      "startSec": 178.82,
+      "endSec": 179.78,
+      "text": "“Do you want to stay?”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s90",
+      "index": 90,
+      "paragraphIndex": 57,
+      "startSec": 179.96,
+      "endSec": 181.02,
+      "text": "“I do not know yet.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s91",
+      "index": 91,
+      "paragraphIndex": 58,
+      "startSec": 181.08,
+      "endSec": 182.44,
+      "text": "He presses his lips together."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s92",
+      "index": 92,
+      "paragraphIndex": 59,
+      "startSec": 182.44,
+      "endSec": 183.12,
+      "text": "She sees it."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s93",
+      "index": 93,
+      "paragraphIndex": 60,
+      "startSec": 183.2,
+      "endSec": 184.02,
+      "text": "“Are you angry?”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s94",
+      "index": 94,
+      "paragraphIndex": 61,
+      "startSec": 184.22,
+      "endSec": 184.88,
+      "text": "“Afraid.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s95",
+      "index": 95,
+      "paragraphIndex": 62,
+      "startSec": 185.1,
+      "endSec": 185.68,
+      "text": "“Of what?”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s96",
+      "index": 96,
+      "paragraphIndex": 63,
+      "startSec": 185.9,
+      "endSec": 187.16,
+      "text": "“That you will choose it.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s97",
+      "index": 97,
+      "paragraphIndex": 64,
+      "startSec": 187.26,
+      "endSec": 188.52,
+      "text": "Mia stops walking."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s98",
+      "index": 98,
+      "paragraphIndex": 65,
+      "startSec": 188.74,
+      "endSec": 190.6,
+      "text": "“Then we should talk about what that would mean."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s99",
+      "index": 99,
+      "paragraphIndex": 65,
+      "startSec": 190.6,
+      "endSec": 192.76,
+      "text": "You do not have to guess the whole future now.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s100",
+      "index": 100,
+      "paragraphIndex": 66,
+      "startSec": 193.2,
+      "endSec": 196.44,
+      "text": "A bus passes, loud enough to hide the next few seconds."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s101",
+      "index": 101,
+      "paragraphIndex": 67,
+      "startSec": 196.68,
+      "endSec": 198.64,
+      "text": "Ronan waits until he can hear her again."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s102",
+      "index": 102,
+      "paragraphIndex": 68,
+      "startSec": 198.92,
+      "endSec": 200.92,
+      "text": "“Your room or mine?” he asks."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s103",
+      "index": 103,
+      "paragraphIndex": 69,
+      "startSec": 201.12,
+      "endSec": 201.58,
+      "text": "“Mine."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s104",
+      "index": 104,
+      "paragraphIndex": 69,
+      "startSec": 201.58,
+      "endSec": 203.08,
+      "text": "There is a computer in the way.”"
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s105",
+      "index": 105,
+      "paragraphIndex": 70,
+      "startSec": 203.22,
+      "endSec": 204.1,
+      "text": "He laughs a little."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s106",
+      "index": 106,
+      "paragraphIndex": 71,
+      "startSec": 204.22,
+      "endSec": 206.18,
+      "text": "At the corner, they turn back for supper."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s107",
+      "index": 107,
+      "paragraphIndex": 71,
+      "startSec": 206.34,
+      "endSec": 207.9,
+      "text": "Mia chooses the vegetables."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s108",
+      "index": 108,
+      "paragraphIndex": 71,
+      "startSec": 208.1,
+      "endSec": 209.42,
+      "text": "Ronan carries the bag."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s109",
+      "index": 109,
+      "paragraphIndex": 72,
+      "startSec": 209.42,
+      "endSec": 211.48,
+      "text": "Her hand is free when they leave the shop."
+    },
+    {
+      "id": "vol-5/003-Friday-at-Four-s110",
+      "index": 110,
+      "paragraphIndex": 72,
+      "startSec": 211.64,
+      "endSec": 213.7,
+      "text": "He reaches for it, and she takes his."
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-5/003-Friday-at-Four.mp3",
+  "audioDurationSec": 213.953,
+  "alignmentSource": {
+    "audioSha256": "5c3c82397e220879b29c08e9728f65f2ebb778a14543648b0584a8f6b1b83cc3",
+    "textSha256": "b1be2000656ad515b79345068144e5acfc36e95a67264ca528f9ec9afc0424c0",
+    "spokenTokensSha256": "70ce495d627935b84b2fbad4358fed1d59397de7eb571a660921261c2fde0086"
+  }
+}

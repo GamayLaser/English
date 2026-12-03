@@ -1,1 +1,795 @@
-{"id":"vol-5/050-The-Question-in-Winter","volumeId":"vol-5","title":"Book Five · Chapter 50: The Question in Winter","wordCount":620,"story":"The evenings grow cooler.\n\nMia brings a blanket from the cupboard and puts it over her knees. Ronan closes the bedroom window before joining her on the bed.\n\nThey have finished work for the day. The plant stands near the window, with one new leaf opening beside the older ones.\n\nMia points to it.\n\n“You see? Progress.”\n\n“I thought we were resting.”\n\n“We are. The plant is busy.”\n\nHe smiles and sits beside her.\n\nShe has been thinking about a visit to her home city. Her mother has asked when they might come together. There are work dates and travel costs to arrange before they can choose a week.\n\n“I would like you to see more of my home,” she says.\n\n“I would like that.”\n\n“My brother has several stories ready.”\n\n“About you?”\n\n“Probably the wrong ones.”\n\n“The most interesting kind.”\n\nShe pushes his shoulder gently, then leaves her hand there.\n\nFor a while, they talk about the journey. Then Mia looks at him more carefully.\n\n“Do you want to get married?”\n\nRonan turns toward her.\n\n“Yes.”\n\n“To me?”\n\n“Yes.”\n\n“Then why do we always move that conversation to another month?”\n\nHe looks at their hands on the blanket.\n\nThe business keeps them busy. They need to arrange money too. He has talked about those things before.\n\nHe has also left something out.\n\n“I kept waiting until I could give you more,” he says.\n\n“A bigger room?”\n\n“That. More certainty.”\n\n“About work?”\n\n“About being able to look after you.”\n\nMia is quiet for a moment.\n\nHe lifts his eyes to her face.\n\n“I know you can look after yourself.”\n\n“I can also want a husband,” she says.\n\nHe takes her hand properly.\n\n“I want to be that husband.”\n\nShe smiles, but she has another question.\n\n“What kind?”\n\nHe looks at the woman beside him and thinks before answering.\n\n“One who listens when your answer is different. One who comes home and notices you are here.”\n\n“You are here most of the day already.”\n\n“I can still miss things.”\n\n“Yes,” she says softly. “So can I.”\n\nShe moves a little closer.\n\n“I want to keep doing work I care about. I want ordinary evenings too. I want us to ask about the other person's day, even when we think we saw all of it.”\n\nRonan nods.\n\n“And sometimes I want a morning to myself,” he says.\n\n“Good. I can use the whole table.”\n\nThey laugh, and the room feels warmer.\n\nThen he asks her the question.\n\n“Will you marry me?”\n\n“Yes.”\n\nShe puts her other hand over his.\n\n“I want to marry you.”\n\nHe has imagined saying something grand after that answer. Now he only moves closer and kisses her.\n\nShe laughs against his face when the blanket begins to slide. He catches it, and they pull it over both their knees.\n\nThey sit together until Mia reaches for the calendar.\n\n“We should ask our families about dates.”\n\n“And find out where we need to take our papers.”\n\n“Yes. Before buying tickets.”\n\nThey talk about a small celebration. They want the people close to them to have time to come. They want to know the actual cost before making promises.\n\nRonan offers to call his parents the next day. Mia will speak to hers herself.\n\nHer home city stays on the page as a place they want to visit together. The journey has begun to mean something more.\n\nHe sets the calendar on the shelf.\n\nFor tonight, there are no tickets to buy.\n\nMia leans against him and says the new word quietly.\n\n“Husband.”\n\n“Not quite yet.”\n\n“I am practising.”\n\nHe kisses her hair.\n\n“Then I should practise too.”\n\nShe looks up, waiting.\n\n“Wife.”\n\nHer smile comes before his next kiss.","studyGuide":"## 词句提示\n\ncertainty＝确定感；leave out＝漏掉、没有说出的部分；look after＝照顾；celebration＝庆祝活动。\n\n## 理解问题\n\n1. Ronan迟迟没有认真推进婚事，除了工作与费用，还担心什么？Mia想要怎样的婚姻生活？\n2. 两人本章达成了什么决定？是否已经完成登记或订好旅行，接下来准备核实什么？\n\n## 读句子\n\n**I want to marry you.**\n\n拆开看：I / want to marry / you.\n\n我／想要结婚的对象／是你。","estimatedMinutes":5,"volumeTitle":"第五卷 · 我们自己的家","chapterIndex":50}
+{
+  "id": "vol-5/050-The-Question-in-Winter",
+  "volumeId": "vol-5",
+  "title": "Book Five · Chapter 50: The Question in Winter",
+  "wordCount": 620,
+  "story": "The evenings grow cooler.\n\nMia brings a blanket from the cupboard and puts it over her knees. Ronan closes the bedroom window before joining her on the bed.\n\nThey have finished work for the day. The plant stands near the window, with one new leaf opening beside the older ones.\n\nMia points to it.\n\n“You see? Progress.”\n\n“I thought we were resting.”\n\n“We are. The plant is busy.”\n\nHe smiles and sits beside her.\n\nShe has been thinking about a visit to her home city. Her mother has asked when they might come together. There are work dates and travel costs to arrange before they can choose a week.\n\n“I would like you to see more of my home,” she says.\n\n“I would like that.”\n\n“My brother has several stories ready.”\n\n“About you?”\n\n“Probably the wrong ones.”\n\n“The most interesting kind.”\n\nShe pushes his shoulder gently, then leaves her hand there.\n\nFor a while, they talk about the journey. Then Mia looks at him more carefully.\n\n“Do you want to get married?”\n\nRonan turns toward her.\n\n“Yes.”\n\n“To me?”\n\n“Yes.”\n\n“Then why do we always move that conversation to another month?”\n\nHe looks at their hands on the blanket.\n\nThe business keeps them busy. They need to arrange money too. He has talked about those things before.\n\nHe has also left something out.\n\n“I kept waiting until I could give you more,” he says.\n\n“A bigger room?”\n\n“That. More certainty.”\n\n“About work?”\n\n“About being able to look after you.”\n\nMia is quiet for a moment.\n\nHe lifts his eyes to her face.\n\n“I know you can look after yourself.”\n\n“I can also want a husband,” she says.\n\nHe takes her hand properly.\n\n“I want to be that husband.”\n\nShe smiles, but she has another question.\n\n“What kind?”\n\nHe looks at the woman beside him and thinks before answering.\n\n“One who listens when your answer is different. One who comes home and notices you are here.”\n\n“You are here most of the day already.”\n\n“I can still miss things.”\n\n“Yes,” she says softly. “So can I.”\n\nShe moves a little closer.\n\n“I want to keep doing work I care about. I want ordinary evenings too. I want us to ask about the other person's day, even when we think we saw all of it.”\n\nRonan nods.\n\n“And sometimes I want a morning to myself,” he says.\n\n“Good. I can use the whole table.”\n\nThey laugh, and the room feels warmer.\n\nThen he asks her the question.\n\n“Will you marry me?”\n\n“Yes.”\n\nShe puts her other hand over his.\n\n“I want to marry you.”\n\nHe has imagined saying something grand after that answer. Now he only moves closer and kisses her.\n\nShe laughs against his face when the blanket begins to slide. He catches it, and they pull it over both their knees.\n\nThey sit together until Mia reaches for the calendar.\n\n“We should ask our families about dates.”\n\n“And find out where we need to take our papers.”\n\n“Yes. Before buying tickets.”\n\nThey talk about a small celebration. They want the people close to them to have time to come. They want to know the actual cost before making promises.\n\nRonan offers to call his parents the next day. Mia will speak to hers herself.\n\nHer home city stays on the page as a place they want to visit together. The journey has begun to mean something more.\n\nHe sets the calendar on the shelf.\n\nFor tonight, there are no tickets to buy.\n\nMia leans against him and says the new word quietly.\n\n“Husband.”\n\n“Not quite yet.”\n\n“I am practising.”\n\nHe kisses her hair.\n\n“Then I should practise too.”\n\nShe looks up, waiting.\n\n“Wife.”\n\nHer smile comes before his next kiss.",
+  "studyGuide": "## 词句提示\n\ncertainty＝确定感；leave out＝漏掉、没有说出的部分；look after＝照顾；celebration＝庆祝活动。\n\n## 理解问题\n\n1. Ronan迟迟没有认真推进婚事，除了工作与费用，还担心什么？Mia想要怎样的婚姻生活？\n2. 两人本章达成了什么决定？是否已经完成登记或订好旅行，接下来准备核实什么？\n\n## 读句子\n\n**I want to marry you.**\n\n拆开看：I / want to marry / you.\n\n我／想要结婚的对象／是你。",
+  "cues": [
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 2.76,
+      "endSec": 4.28,
+      "text": "The evenings grow cooler."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 4.66,
+      "endSec": 7.58,
+      "text": "Mia brings a blanket from the cupboard and puts it over her knees."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 8.18,
+      "endSec": 11.68,
+      "text": "Ronan closes the bedroom window before joining her on the bed."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s3",
+      "index": 3,
+      "paragraphIndex": 2,
+      "startSec": 12.14,
+      "endSec": 13.76,
+      "text": "They have finished work for the day."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s4",
+      "index": 4,
+      "paragraphIndex": 2,
+      "startSec": 14.14,
+      "endSec": 18.66,
+      "text": "The plant stands near the window, with one new leaf opening beside the older ones."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s5",
+      "index": 5,
+      "paragraphIndex": 3,
+      "startSec": 19.02,
+      "endSec": 20.08,
+      "text": "Mia points to it."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s6",
+      "index": 6,
+      "paragraphIndex": 4,
+      "startSec": 20.36,
+      "endSec": 20.94,
+      "text": "“You see?"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s7",
+      "index": 7,
+      "paragraphIndex": 4,
+      "startSec": 21.2,
+      "endSec": 21.94,
+      "text": "Progress.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s8",
+      "index": 8,
+      "paragraphIndex": 5,
+      "startSec": 22.46,
+      "endSec": 23.66,
+      "text": "“I thought we were resting.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s9",
+      "index": 9,
+      "paragraphIndex": 6,
+      "startSec": 24.16,
+      "endSec": 24.8,
+      "text": "“We are."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s10",
+      "index": 10,
+      "paragraphIndex": 6,
+      "startSec": 25.2,
+      "endSec": 26.38,
+      "text": "The plant is busy.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s11",
+      "index": 11,
+      "paragraphIndex": 7,
+      "startSec": 26.8,
+      "endSec": 28.9,
+      "text": "He smiles and sits beside her."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s12",
+      "index": 12,
+      "paragraphIndex": 8,
+      "startSec": 29.1,
+      "endSec": 31.72,
+      "text": "She has been thinking about a visit to her home city."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s13",
+      "index": 13,
+      "paragraphIndex": 8,
+      "startSec": 32.14,
+      "endSec": 34.52,
+      "text": "Her mother has asked when they might come together."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s14",
+      "index": 14,
+      "paragraphIndex": 8,
+      "startSec": 34.88,
+      "endSec": 39.14,
+      "text": "There are work dates and travel costs to arrange before they can choose a week."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s15",
+      "index": 15,
+      "paragraphIndex": 9,
+      "startSec": 39.72,
+      "endSec": 42.36,
+      "text": "“I would like you to see more of my home,” she says."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s16",
+      "index": 16,
+      "paragraphIndex": 10,
+      "startSec": 42.7,
+      "endSec": 43.66,
+      "text": "“I would like that.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s17",
+      "index": 17,
+      "paragraphIndex": 11,
+      "startSec": 44.14,
+      "endSec": 46.26,
+      "text": "“My brother has several stories ready.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s18",
+      "index": 18,
+      "paragraphIndex": 12,
+      "startSec": 46.7,
+      "endSec": 47.38,
+      "text": "“About you?”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s19",
+      "index": 19,
+      "paragraphIndex": 13,
+      "startSec": 47.88,
+      "endSec": 49.24,
+      "text": "“Probably the wrong ones.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s20",
+      "index": 20,
+      "paragraphIndex": 14,
+      "startSec": 49.7,
+      "endSec": 51.24,
+      "text": "“The most interesting kind.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s21",
+      "index": 21,
+      "paragraphIndex": 15,
+      "startSec": 51.68,
+      "endSec": 54.82,
+      "text": "She pushes his shoulder gently, then leaves her hand there."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s22",
+      "index": 22,
+      "paragraphIndex": 16,
+      "startSec": 55.24,
+      "endSec": 57.24,
+      "text": "For a while, they talk about the journey."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s23",
+      "index": 23,
+      "paragraphIndex": 16,
+      "startSec": 57.5,
+      "endSec": 59.4,
+      "text": "Then Mia looks at him more carefully."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s24",
+      "index": 24,
+      "paragraphIndex": 17,
+      "startSec": 59.78,
+      "endSec": 61.04,
+      "text": "“Do you want to get married?”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s25",
+      "index": 25,
+      "paragraphIndex": 18,
+      "startSec": 61.24,
+      "endSec": 62.58,
+      "text": "Ronan turns toward her."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s26",
+      "index": 26,
+      "paragraphIndex": 19,
+      "startSec": 62.84,
+      "endSec": 63.32,
+      "text": "“Yes.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s27",
+      "index": 27,
+      "paragraphIndex": 20,
+      "startSec": 63.62,
+      "endSec": 64.1,
+      "text": "“To me?”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s28",
+      "index": 28,
+      "paragraphIndex": 21,
+      "startSec": 64.58,
+      "endSec": 65.08,
+      "text": "“Yes.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s29",
+      "index": 29,
+      "paragraphIndex": 22,
+      "startSec": 65.62,
+      "endSec": 68.88,
+      "text": "“Then why do we always move that conversation to another month?”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s30",
+      "index": 30,
+      "paragraphIndex": 23,
+      "startSec": 69.12,
+      "endSec": 70.9,
+      "text": "He looks at their hands on the blanket."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s31",
+      "index": 31,
+      "paragraphIndex": 24,
+      "startSec": 71.3,
+      "endSec": 72.8,
+      "text": "The business keeps them busy."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s32",
+      "index": 32,
+      "paragraphIndex": 24,
+      "startSec": 73.26,
+      "endSec": 74.9,
+      "text": "They need to arrange money too."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s33",
+      "index": 33,
+      "paragraphIndex": 24,
+      "startSec": 75.26,
+      "endSec": 77.24,
+      "text": "He has talked about those things before."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s34",
+      "index": 34,
+      "paragraphIndex": 25,
+      "startSec": 77.42,
+      "endSec": 79.1,
+      "text": "He has also left something out."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s35",
+      "index": 35,
+      "paragraphIndex": 26,
+      "startSec": 79.54,
+      "endSec": 82.28,
+      "text": "“I kept waiting until I could give you more,” he says."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s36",
+      "index": 36,
+      "paragraphIndex": 27,
+      "startSec": 82.62,
+      "endSec": 83.46,
+      "text": "“A bigger room?”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s37",
+      "index": 37,
+      "paragraphIndex": 28,
+      "startSec": 83.8,
+      "endSec": 84.24,
+      "text": "“That."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s38",
+      "index": 38,
+      "paragraphIndex": 28,
+      "startSec": 84.52,
+      "endSec": 85.52,
+      "text": "More certainty.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s39",
+      "index": 39,
+      "paragraphIndex": 29,
+      "startSec": 85.98,
+      "endSec": 86.74,
+      "text": "“About work?”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s40",
+      "index": 40,
+      "paragraphIndex": 30,
+      "startSec": 87.12,
+      "endSec": 88.66,
+      "text": "“About being able to look after you.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s41",
+      "index": 41,
+      "paragraphIndex": 31,
+      "startSec": 89.14,
+      "endSec": 90.74,
+      "text": "Mia is quiet for a moment."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s42",
+      "index": 42,
+      "paragraphIndex": 32,
+      "startSec": 90.94,
+      "endSec": 92.72,
+      "text": "He lifts his eyes to her face."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s43",
+      "index": 43,
+      "paragraphIndex": 33,
+      "startSec": 93.24,
+      "endSec": 94.86,
+      "text": "“I know you can look after yourself.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s44",
+      "index": 44,
+      "paragraphIndex": 34,
+      "startSec": 95.38,
+      "endSec": 97.68,
+      "text": "“I can also want a husband,” she says."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s45",
+      "index": 45,
+      "paragraphIndex": 35,
+      "startSec": 98.12,
+      "endSec": 99.58,
+      "text": "He takes her hand properly."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s46",
+      "index": 46,
+      "paragraphIndex": 36,
+      "startSec": 99.98,
+      "endSec": 101.34,
+      "text": "“I want to be that husband.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s47",
+      "index": 47,
+      "paragraphIndex": 37,
+      "startSec": 101.68,
+      "endSec": 103.92,
+      "text": "She smiles, but she has another question."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s48",
+      "index": 48,
+      "paragraphIndex": 38,
+      "startSec": 104.4,
+      "endSec": 105.16,
+      "text": "“What kind?”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s49",
+      "index": 49,
+      "paragraphIndex": 39,
+      "startSec": 105.5,
+      "endSec": 108.38,
+      "text": "He looks at the woman beside him and thinks before answering."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s50",
+      "index": 50,
+      "paragraphIndex": 40,
+      "startSec": 108.88,
+      "endSec": 111.22,
+      "text": "“One who listens when your answer is different."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s51",
+      "index": 51,
+      "paragraphIndex": 40,
+      "startSec": 111.56,
+      "endSec": 113.86,
+      "text": "One who comes home and notices you are here.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s52",
+      "index": 52,
+      "paragraphIndex": 41,
+      "startSec": 114.3,
+      "endSec": 116.18,
+      "text": "“You are here most of the day already.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s53",
+      "index": 53,
+      "paragraphIndex": 42,
+      "startSec": 116.62,
+      "endSec": 118.02,
+      "text": "“I can still miss things.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s54",
+      "index": 54,
+      "paragraphIndex": 43,
+      "startSec": 118.46,
+      "endSec": 120.2,
+      "text": "“Yes,” she says softly."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s55",
+      "index": 55,
+      "paragraphIndex": 43,
+      "startSec": 120.5,
+      "endSec": 121.26,
+      "text": "“So can I.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s56",
+      "index": 56,
+      "paragraphIndex": 44,
+      "startSec": 121.72,
+      "endSec": 123.02,
+      "text": "She moves a little closer."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s57",
+      "index": 57,
+      "paragraphIndex": 45,
+      "startSec": 123.48,
+      "endSec": 125.54,
+      "text": "“I want to keep doing work I care about."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s58",
+      "index": 58,
+      "paragraphIndex": 45,
+      "startSec": 125.74,
+      "endSec": 127.68,
+      "text": "I want ordinary evenings too."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s59",
+      "index": 59,
+      "paragraphIndex": 45,
+      "startSec": 128.12,
+      "endSec": 132.28,
+      "text": "I want us to ask about the other person's day, even when we think we saw all of it.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s60",
+      "index": 60,
+      "paragraphIndex": 46,
+      "startSec": 132.66,
+      "endSec": 133.66,
+      "text": "Ronan nods."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s61",
+      "index": 61,
+      "paragraphIndex": 47,
+      "startSec": 134.04,
+      "endSec": 136.86,
+      "text": "“And sometimes I want a morning to myself,” he says."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s62",
+      "index": 62,
+      "paragraphIndex": 48,
+      "startSec": 137.26,
+      "endSec": 137.68,
+      "text": "“Good."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s63",
+      "index": 63,
+      "paragraphIndex": 48,
+      "startSec": 137.92,
+      "endSec": 139.34,
+      "text": "I can use the whole table.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s64",
+      "index": 64,
+      "paragraphIndex": 49,
+      "startSec": 139.74,
+      "endSec": 141.78,
+      "text": "They laugh, and the room feels warmer."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s65",
+      "index": 65,
+      "paragraphIndex": 50,
+      "startSec": 142.08,
+      "endSec": 143.54,
+      "text": "Then he asks her the question."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s66",
+      "index": 66,
+      "paragraphIndex": 51,
+      "startSec": 143.94,
+      "endSec": 144.86,
+      "text": "“Will you marry me?”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s67",
+      "index": 67,
+      "paragraphIndex": 52,
+      "startSec": 145.38,
+      "endSec": 145.88,
+      "text": "“Yes.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s68",
+      "index": 68,
+      "paragraphIndex": 53,
+      "startSec": 146.36,
+      "endSec": 148.04,
+      "text": "She puts her other hand over his."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s69",
+      "index": 69,
+      "paragraphIndex": 54,
+      "startSec": 148.58,
+      "endSec": 149.62,
+      "text": "“I want to marry you.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s70",
+      "index": 70,
+      "paragraphIndex": 55,
+      "startSec": 150.04,
+      "endSec": 153.18,
+      "text": "He has imagined saying something grand after that answer."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s71",
+      "index": 71,
+      "paragraphIndex": 55,
+      "startSec": 153.6,
+      "endSec": 156.16,
+      "text": "Now he only moves closer and kisses her."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s72",
+      "index": 72,
+      "paragraphIndex": 56,
+      "startSec": 156.52,
+      "endSec": 159.68,
+      "text": "She laughs against his face when the blanket begins to slide."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s73",
+      "index": 73,
+      "paragraphIndex": 56,
+      "startSec": 160.0,
+      "endSec": 162.84,
+      "text": "He catches it, and they pull it over both their knees."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s74",
+      "index": 74,
+      "paragraphIndex": 57,
+      "startSec": 163.36,
+      "endSec": 166.16,
+      "text": "They sit together until Mia reaches for the calendar."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s75",
+      "index": 75,
+      "paragraphIndex": 58,
+      "startSec": 166.6,
+      "endSec": 168.6,
+      "text": "“We should ask our families about dates.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s76",
+      "index": 76,
+      "paragraphIndex": 59,
+      "startSec": 169.1,
+      "endSec": 171.32,
+      "text": "“And find out where we need to take our papers.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s77",
+      "index": 77,
+      "paragraphIndex": 60,
+      "startSec": 171.92,
+      "endSec": 172.42,
+      "text": "“Yes."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s78",
+      "index": 78,
+      "paragraphIndex": 60,
+      "startSec": 172.94,
+      "endSec": 174.38,
+      "text": "Before buying tickets.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s79",
+      "index": 79,
+      "paragraphIndex": 61,
+      "startSec": 174.9,
+      "endSec": 177.0,
+      "text": "They talk about a small celebration."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s80",
+      "index": 80,
+      "paragraphIndex": 61,
+      "startSec": 177.36,
+      "endSec": 180.16,
+      "text": "They want the people close to them to have time to come."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s81",
+      "index": 81,
+      "paragraphIndex": 61,
+      "startSec": 180.5,
+      "endSec": 183.86,
+      "text": "They want to know the actual cost before making promises."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s82",
+      "index": 82,
+      "paragraphIndex": 62,
+      "startSec": 184.56,
+      "endSec": 187.26,
+      "text": "Ronan offers to call his parents the next day."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s83",
+      "index": 83,
+      "paragraphIndex": 62,
+      "startSec": 187.7,
+      "endSec": 189.56,
+      "text": "Mia will speak to hers herself."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s84",
+      "index": 84,
+      "paragraphIndex": 63,
+      "startSec": 190.12,
+      "endSec": 194.06,
+      "text": "Her home city stays on the page as a place they want to visit together."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s85",
+      "index": 85,
+      "paragraphIndex": 63,
+      "startSec": 194.54,
+      "endSec": 196.84,
+      "text": "The journey has begun to mean something more."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s86",
+      "index": 86,
+      "paragraphIndex": 64,
+      "startSec": 197.26,
+      "endSec": 199.08,
+      "text": "He sets the calendar on the shelf."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s87",
+      "index": 87,
+      "paragraphIndex": 65,
+      "startSec": 199.46,
+      "endSec": 201.64,
+      "text": "For tonight, there are no tickets to buy."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s88",
+      "index": 88,
+      "paragraphIndex": 66,
+      "startSec": 202.04,
+      "endSec": 204.96,
+      "text": "Mia leans against him and says the new word quietly."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s89",
+      "index": 89,
+      "paragraphIndex": 67,
+      "startSec": 205.38,
+      "endSec": 206.02,
+      "text": "“Husband.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s90",
+      "index": 90,
+      "paragraphIndex": 68,
+      "startSec": 206.42,
+      "endSec": 207.38,
+      "text": "“Not quite yet.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s91",
+      "index": 91,
+      "paragraphIndex": 69,
+      "startSec": 207.82,
+      "endSec": 208.94,
+      "text": "“I am practising.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s92",
+      "index": 92,
+      "paragraphIndex": 70,
+      "startSec": 209.24,
+      "endSec": 210.32,
+      "text": "He kisses her hair."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s93",
+      "index": 93,
+      "paragraphIndex": 71,
+      "startSec": 210.66,
+      "endSec": 212.1,
+      "text": "“Then I should practise too.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s94",
+      "index": 94,
+      "paragraphIndex": 72,
+      "startSec": 212.54,
+      "endSec": 213.86,
+      "text": "She looks up, waiting."
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s95",
+      "index": 95,
+      "paragraphIndex": 73,
+      "startSec": 214.3,
+      "endSec": 214.86,
+      "text": "“Wife.”"
+    },
+    {
+      "id": "vol-5/050-The-Question-in-Winter-s96",
+      "index": 96,
+      "paragraphIndex": 74,
+      "startSec": 215.44,
+      "endSec": 217.6,
+      "text": "Her smile comes before his next kiss."
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-5/050-The-Question-in-Winter.mp3",
+  "audioDurationSec": 217.933,
+  "alignmentSource": {
+    "audioSha256": "9a63b1a79e77583d78c6c7f1d0fd1897ae1a6bb373c296335a48040aa84b2790",
+    "textSha256": "437656da93d06aaeaf4729b8115060ed99c2f4900d8bbaa5cfc99a153e81e764",
+    "spokenTokensSha256": "8c5d18be67b8ca7d896c395b7ce7d0486a59f8c82b55b7674d48917a370dcee6"
+  }
+}

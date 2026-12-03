@@ -345,6 +345,30 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     }
   }, [activeCueIndex]);
 
+  useEffect(() => {
+    if (!mediaPlaying) return;
+    let rafId = 0;
+    const tick = () => {
+      const el = videoRef.current;
+      if (el) {
+        const t = el.currentTime;
+        setMediaTime(t);
+        const idx = findCueIndexAtTime(cues, t);
+        if (idx !== activeCueIndexRef.current) {
+          activeCueIndexRef.current = idx;
+          setActiveCueIndex(idx);
+        }
+        if (loopSentence && lockedCue && t >= lockedCue.endSec) {
+          el.currentTime = lockedCue.startSec;
+          void el.play().catch(() => {});
+        }
+      }
+      rafId = window.requestAnimationFrame(tick);
+    };
+    rafId = window.requestAnimationFrame(tick);
+    return () => window.cancelAnimationFrame(rafId);
+  }, [mediaPlaying, cues, loopSentence, lockedCue]);
+
   function handleTimeUpdate() {
     const el = videoRef.current;
     if (!el) return;

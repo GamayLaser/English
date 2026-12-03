@@ -1,1 +1,659 @@
-{"id":"vol-5/119-The-Help-They-Ask-About","volumeId":"vol-5","title":"Book Five · Chapter 119: The Help They Ask About","wordCount":699,"story":"In February, Mia calls her mother after supper.\n\nRonan finishes the dishes while they talk. He hears laughter first, then Mia asking about her brother's new work plans.\n\nHer mother has news about a friend too. They are planning a short trip when the weather improves.\n\nMia listens before explaining why she wanted a longer call. She and Ronan hope to become parents, and they have begun thinking about help.\n\nThere is no pregnancy news to announce. She says that before her mother's questions can run ahead.\n\nHer mother laughs softly. “I heard the word and started packing.”\n\n“Leave the bag open for now.”\n\nThey talk about what a visit could mean. Her mother might arrange several days when the time comes, if they choose dates together.\n\nShe cannot promise to move into their home or be there every week. Mia does not ask her to.\n\n“I want you to visit because you want to,” she says.\n\n“I would want to. I also have things here.”\n\nMia nods, though her mother cannot see it. She asks about the trip again before they say goodbye.\n\nRonan puts the dry bowls away. “How does she feel?”\n\n“Pleased. Already imagining a bag.”\n\n“We should give her room to carry it.”\n\nMia smiles. “A guest room somewhere nearby, like before. If she comes.”\n\nThey sit at the meal table with warm drinks. Ronan tells her he has been thinking about his parents' short visit too.\n\nThey both want to help, but they have their own work. Their offers should be something the couple can ask about, not something to build every weekday around.\n\n“Most days would be ours,” Mia says.\n\nRonan asks which part worries her most. She thinks about the sudden needs they cannot put on a calendar.\n\n“A buyer can usually wait a little,” she says. “Someone very small may not.”\n\nHe nods. They have learnt to tell buyers when an answer will come, rather than answer everything at once.\n\nThat might help, though it will not solve every day. He suggests keeping one clear place for the work that truly needs both of them.\n\nMia wants them to try it with their ordinary orders now. They choose the next week, leaving their evenings open unless something already agreed needs attention.\n\nShe takes a sip of her drink. It has cooled while they were talking, and he offers to make another.\n\n“I want us to have those evenings together,” Ronan says.\n\nShe turns her cup slowly. “You say that easily tonight.”\n\n“Some days I won't say it easily.”\n\nShe looks at him, and he smiles without making a joke. “I still mean it.”\n\nThat week gives them ordinary practice. Mia needs a clear afternoon for a detailed buyer conversation she arranged herself.\n\nRonan handles the other messages and prepares supper. He leaves her supplier choice open until she has heard the buyer's actual need.\n\nAfter the call, she has a workable answer and a hungry face.\n\n“Food?” he asks.\n\n“Please.”\n\nThey eat before turning her notes into an offer. Ronan reads the English, and Mia keeps the decision about the product and service scope.\n\nThe buyer accepts the offer later that week. It is a small order, with full payment confirmed through Jade before Riverlight purchases the goods.\n\nThey arrange and inspect the chosen unit, pay the supplier and agreed delivery costs, and follow its journey.\n\nIn March, the buyer receives and accepts it. Jade settles the paid goods amount, and Riverlight's bank receives the credit.\n\nMia closes the order after matching its expenses. The gain is modest, and it is hers to feel proud of within their shared business.\n\nOn Saturday, she wants to cook a dish her mother described. Ronan agrees to cut the vegetables exactly as requested.\n\n“How exactly?” he asks.\n\nShe shows him with her fingers. He cuts the first piece and holds it up.\n\n“A promising beginning,” she says.\n\nThey cook with the window open a little. Later, the food is good enough that Mia calls her mother again to say so.\n\nRonan listens from the sink, smiling at the pleasure in her voice. Then he washes the last plate and goes to sit beside her.","studyGuide":"## 词句提示\n\nannounce＝宣布消息；workable＝行得通的；modest＝不大、适度的；promising＝有希望的。\n\n## 理解问题\n\n1. Mia母亲可能提供的帮助怎样限定？两人是否把亲友安排成了长期照顾者？\n2. Mia自己谈成的小单怎样实际完成？Ronan在其中如何合作？\n\n## 读句子\n\n**I also have things here.**\n\n拆开看：I also have / things / here.\n\n我在这里，也有自己的事情。","estimatedMinutes":6,"volumeTitle":"第五卷 · 我们自己的家","chapterIndex":119}
+{
+  "id": "vol-5/119-The-Help-They-Ask-About",
+  "volumeId": "vol-5",
+  "title": "Book Five · Chapter 119: The Help They Ask About",
+  "wordCount": 699,
+  "story": "In February, Mia calls her mother after supper.\n\nRonan finishes the dishes while they talk. He hears laughter first, then Mia asking about her brother's new work plans.\n\nHer mother has news about a friend too. They are planning a short trip when the weather improves.\n\nMia listens before explaining why she wanted a longer call. She and Ronan hope to become parents, and they have begun thinking about help.\n\nThere is no pregnancy news to announce. She says that before her mother's questions can run ahead.\n\nHer mother laughs softly. “I heard the word and started packing.”\n\n“Leave the bag open for now.”\n\nThey talk about what a visit could mean. Her mother might arrange several days when the time comes, if they choose dates together.\n\nShe cannot promise to move into their home or be there every week. Mia does not ask her to.\n\n“I want you to visit because you want to,” she says.\n\n“I would want to. I also have things here.”\n\nMia nods, though her mother cannot see it. She asks about the trip again before they say goodbye.\n\nRonan puts the dry bowls away. “How does she feel?”\n\n“Pleased. Already imagining a bag.”\n\n“We should give her room to carry it.”\n\nMia smiles. “A guest room somewhere nearby, like before. If she comes.”\n\nThey sit at the meal table with warm drinks. Ronan tells her he has been thinking about his parents' short visit too.\n\nThey both want to help, but they have their own work. Their offers should be something the couple can ask about, not something to build every weekday around.\n\n“Most days would be ours,” Mia says.\n\nRonan asks which part worries her most. She thinks about the sudden needs they cannot put on a calendar.\n\n“A buyer can usually wait a little,” she says. “Someone very small may not.”\n\nHe nods. They have learnt to tell buyers when an answer will come, rather than answer everything at once.\n\nThat might help, though it will not solve every day. He suggests keeping one clear place for the work that truly needs both of them.\n\nMia wants them to try it with their ordinary orders now. They choose the next week, leaving their evenings open unless something already agreed needs attention.\n\nShe takes a sip of her drink. It has cooled while they were talking, and he offers to make another.\n\n“I want us to have those evenings together,” Ronan says.\n\nShe turns her cup slowly. “You say that easily tonight.”\n\n“Some days I won't say it easily.”\n\nShe looks at him, and he smiles without making a joke. “I still mean it.”\n\nThat week gives them ordinary practice. Mia needs a clear afternoon for a detailed buyer conversation she arranged herself.\n\nRonan handles the other messages and prepares supper. He leaves her supplier choice open until she has heard the buyer's actual need.\n\nAfter the call, she has a workable answer and a hungry face.\n\n“Food?” he asks.\n\n“Please.”\n\nThey eat before turning her notes into an offer. Ronan reads the English, and Mia keeps the decision about the product and service scope.\n\nThe buyer accepts the offer later that week. It is a small order, with full payment confirmed through Jade before Riverlight purchases the goods.\n\nThey arrange and inspect the chosen unit, pay the supplier and agreed delivery costs, and follow its journey.\n\nIn March, the buyer receives and accepts it. Jade settles the paid goods amount, and Riverlight's bank receives the credit.\n\nMia closes the order after matching its expenses. The gain is modest, and it is hers to feel proud of within their shared business.\n\nOn Saturday, she wants to cook a dish her mother described. Ronan agrees to cut the vegetables exactly as requested.\n\n“How exactly?” he asks.\n\nShe shows him with her fingers. He cuts the first piece and holds it up.\n\n“A promising beginning,” she says.\n\nThey cook with the window open a little. Later, the food is good enough that Mia calls her mother again to say so.\n\nRonan listens from the sink, smiling at the pleasure in her voice. Then he washes the last plate and goes to sit beside her.",
+  "studyGuide": "## 词句提示\n\nannounce＝宣布消息；workable＝行得通的；modest＝不大、适度的；promising＝有希望的。\n\n## 理解问题\n\n1. Mia母亲可能提供的帮助怎样限定？两人是否把亲友安排成了长期照顾者？\n2. Mia自己谈成的小单怎样实际完成？Ronan在其中如何合作？\n\n## 读句子\n\n**I also have things here.**\n\n拆开看：I also have / things / here.\n\n我在这里，也有自己的事情。",
+  "cues": [
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 2.96,
+      "endSec": 5.36,
+      "text": "In February, Mia calls her mother after supper."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 5.68,
+      "endSec": 7.9,
+      "text": "Ronan finishes the dishes while they talk."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 8.02,
+      "endSec": 11.78,
+      "text": "He hears laughter first, then Mia asking about her brother's new work plans."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s3",
+      "index": 3,
+      "paragraphIndex": 2,
+      "startSec": 11.96,
+      "endSec": 13.92,
+      "text": "Her mother has news about a friend too."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s4",
+      "index": 4,
+      "paragraphIndex": 2,
+      "startSec": 14.1,
+      "endSec": 16.74,
+      "text": "They are planning a short trip when the weather improves."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s5",
+      "index": 5,
+      "paragraphIndex": 3,
+      "startSec": 16.98,
+      "endSec": 20.42,
+      "text": "Mia listens before explaining why she wanted a longer call."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s6",
+      "index": 6,
+      "paragraphIndex": 3,
+      "startSec": 20.88,
+      "endSec": 24.88,
+      "text": "She and Ronan hope to become parents, and they have begun thinking about help."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s7",
+      "index": 7,
+      "paragraphIndex": 4,
+      "startSec": 25.1,
+      "endSec": 27.56,
+      "text": "There is no pregnancy news to announce."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s8",
+      "index": 8,
+      "paragraphIndex": 4,
+      "startSec": 27.8,
+      "endSec": 31.0,
+      "text": "She says that before her mother's questions can run ahead."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s9",
+      "index": 9,
+      "paragraphIndex": 5,
+      "startSec": 31.24,
+      "endSec": 32.9,
+      "text": "Her mother laughs softly."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s10",
+      "index": 10,
+      "paragraphIndex": 5,
+      "startSec": 33.22,
+      "endSec": 35.32,
+      "text": "“I heard the word and started packing.”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s11",
+      "index": 11,
+      "paragraphIndex": 6,
+      "startSec": 35.58,
+      "endSec": 37.38,
+      "text": "“Leave the bag open for now.”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s12",
+      "index": 12,
+      "paragraphIndex": 7,
+      "startSec": 37.68,
+      "endSec": 39.58,
+      "text": "They talk about what a visit could mean."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s13",
+      "index": 13,
+      "paragraphIndex": 7,
+      "startSec": 40.02,
+      "endSec": 44.34,
+      "text": "Her mother might arrange several days when the time comes, if they choose dates together."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s14",
+      "index": 14,
+      "paragraphIndex": 8,
+      "startSec": 44.56,
+      "endSec": 47.9,
+      "text": "She cannot promise to move into their home or be there every week."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s15",
+      "index": 15,
+      "paragraphIndex": 8,
+      "startSec": 48.1,
+      "endSec": 49.4,
+      "text": "Mia does not ask her to."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s16",
+      "index": 16,
+      "paragraphIndex": 9,
+      "startSec": 49.76,
+      "endSec": 52.1,
+      "text": "“I want you to visit because you want to,” she says."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s17",
+      "index": 17,
+      "paragraphIndex": 10,
+      "startSec": 52.34,
+      "endSec": 53.18,
+      "text": "“I would want to."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s18",
+      "index": 18,
+      "paragraphIndex": 10,
+      "startSec": 53.18,
+      "endSec": 54.64,
+      "text": "I also have things here.”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s19",
+      "index": 19,
+      "paragraphIndex": 11,
+      "startSec": 54.84,
+      "endSec": 57.14,
+      "text": "Mia nods, though her mother cannot see it."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s20",
+      "index": 20,
+      "paragraphIndex": 11,
+      "startSec": 57.32,
+      "endSec": 60.08,
+      "text": "She asks about the trip again before they say goodbye."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s21",
+      "index": 21,
+      "paragraphIndex": 12,
+      "startSec": 60.48,
+      "endSec": 62.4,
+      "text": "Ronan puts the dry bowls away."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s22",
+      "index": 22,
+      "paragraphIndex": 12,
+      "startSec": 62.64,
+      "endSec": 63.6,
+      "text": "“How does she feel?”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s23",
+      "index": 23,
+      "paragraphIndex": 13,
+      "startSec": 63.76,
+      "endSec": 64.38,
+      "text": "“Pleased."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s24",
+      "index": 24,
+      "paragraphIndex": 13,
+      "startSec": 64.58,
+      "endSec": 66.06,
+      "text": "Already imagining a bag.”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s25",
+      "index": 25,
+      "paragraphIndex": 14,
+      "startSec": 66.2,
+      "endSec": 67.74,
+      "text": "“We should give her room to carry it.”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s26",
+      "index": 26,
+      "paragraphIndex": 15,
+      "startSec": 67.82,
+      "endSec": 68.72,
+      "text": "Mia smiles."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s27",
+      "index": 27,
+      "paragraphIndex": 15,
+      "startSec": 68.92,
+      "endSec": 71.18,
+      "text": "“A guest room somewhere nearby, like before."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s28",
+      "index": 28,
+      "paragraphIndex": 15,
+      "startSec": 71.18,
+      "endSec": 72.0,
+      "text": "If she comes.”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s29",
+      "index": 29,
+      "paragraphIndex": 16,
+      "startSec": 72.22,
+      "endSec": 74.5,
+      "text": "They sit at the meal table with warm drinks."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s30",
+      "index": 30,
+      "paragraphIndex": 16,
+      "startSec": 74.8,
+      "endSec": 78.18,
+      "text": "Ronan tells her he has been thinking about his parents' short visit too."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s31",
+      "index": 31,
+      "paragraphIndex": 17,
+      "startSec": 78.4,
+      "endSec": 80.76,
+      "text": "They both want to help, but they have their own work."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s32",
+      "index": 32,
+      "paragraphIndex": 17,
+      "startSec": 81.16,
+      "endSec": 86.42,
+      "text": "Their offers should be something the couple can ask about, not something to build every weekday around."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s33",
+      "index": 33,
+      "paragraphIndex": 18,
+      "startSec": 86.8,
+      "endSec": 88.56,
+      "text": "“Most days would be ours,”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s34",
+      "index": 34,
+      "paragraphIndex": 18,
+      "startSec": 88.66,
+      "endSec": 89.4,
+      "text": "Mia says."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s35",
+      "index": 35,
+      "paragraphIndex": 19,
+      "startSec": 89.66,
+      "endSec": 92.14,
+      "text": "Ronan asks which part worries her most."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s36",
+      "index": 36,
+      "paragraphIndex": 19,
+      "startSec": 92.38,
+      "endSec": 95.52,
+      "text": "She thinks about the sudden needs they cannot put on a calendar."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s37",
+      "index": 37,
+      "paragraphIndex": 20,
+      "startSec": 95.84,
+      "endSec": 98.38,
+      "text": "“A buyer can usually wait a little,” she says."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s38",
+      "index": 38,
+      "paragraphIndex": 20,
+      "startSec": 98.68,
+      "endSec": 100.48,
+      "text": "“Someone very small may not.”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s39",
+      "index": 39,
+      "paragraphIndex": 21,
+      "startSec": 100.62,
+      "endSec": 101.36,
+      "text": "He nods."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s40",
+      "index": 40,
+      "paragraphIndex": 21,
+      "startSec": 101.76,
+      "endSec": 106.24,
+      "text": "They have learnt to tell buyers when an answer will come, rather than answer everything at once."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s41",
+      "index": 41,
+      "paragraphIndex": 22,
+      "startSec": 106.54,
+      "endSec": 109.1,
+      "text": "That might help, though it will not solve every day."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s42",
+      "index": 42,
+      "paragraphIndex": 22,
+      "startSec": 109.32,
+      "endSec": 113.36,
+      "text": "He suggests keeping one clear place for the work that truly needs both of them."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s43",
+      "index": 43,
+      "paragraphIndex": 23,
+      "startSec": 113.72,
+      "endSec": 116.66,
+      "text": "Mia wants them to try it with their ordinary orders now."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s44",
+      "index": 44,
+      "paragraphIndex": 23,
+      "startSec": 116.9,
+      "endSec": 122.1,
+      "text": "They choose the next week, leaving their evenings open unless something already agreed needs attention."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s45",
+      "index": 45,
+      "paragraphIndex": 24,
+      "startSec": 122.54,
+      "endSec": 123.98,
+      "text": "She takes a sip of her drink."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s46",
+      "index": 46,
+      "paragraphIndex": 24,
+      "startSec": 124.18,
+      "endSec": 127.38,
+      "text": "It has cooled while they were talking, and he offers to make another."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s47",
+      "index": 47,
+      "paragraphIndex": 25,
+      "startSec": 127.7,
+      "endSec": 129.7,
+      "text": "“I want us to have those evenings together,”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s48",
+      "index": 48,
+      "paragraphIndex": 25,
+      "startSec": 129.7,
+      "endSec": 130.48,
+      "text": "Ronan says."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s49",
+      "index": 49,
+      "paragraphIndex": 26,
+      "startSec": 130.48,
+      "endSec": 132.18,
+      "text": "She turns her cup slowly."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s50",
+      "index": 50,
+      "paragraphIndex": 26,
+      "startSec": 132.36,
+      "endSec": 133.98,
+      "text": "“You say that easily tonight.”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s51",
+      "index": 51,
+      "paragraphIndex": 27,
+      "startSec": 134.16,
+      "endSec": 136.14,
+      "text": "“Some days I won't say it easily.”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s52",
+      "index": 52,
+      "paragraphIndex": 28,
+      "startSec": 136.3,
+      "endSec": 139.1,
+      "text": "She looks at him, and he smiles without making a joke."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s53",
+      "index": 53,
+      "paragraphIndex": 28,
+      "startSec": 139.4,
+      "endSec": 140.38,
+      "text": "“I still mean it.”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s54",
+      "index": 54,
+      "paragraphIndex": 29,
+      "startSec": 140.54,
+      "endSec": 142.76,
+      "text": "That week gives them ordinary practice."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s55",
+      "index": 55,
+      "paragraphIndex": 29,
+      "startSec": 143.22,
+      "endSec": 147.94,
+      "text": "Mia needs a clear afternoon for a detailed buyer conversation she arranged herself."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s56",
+      "index": 56,
+      "paragraphIndex": 30,
+      "startSec": 148.32,
+      "endSec": 151.3,
+      "text": "Ronan handles the other messages and prepares supper."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s57",
+      "index": 57,
+      "paragraphIndex": 30,
+      "startSec": 151.42,
+      "endSec": 155.52,
+      "text": "He leaves her supplier choice open until she has heard the buyer's actual need."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s58",
+      "index": 58,
+      "paragraphIndex": 31,
+      "startSec": 155.88,
+      "endSec": 159.22,
+      "text": "After the call, she has a workable answer and a hungry face."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s59",
+      "index": 59,
+      "paragraphIndex": 32,
+      "startSec": 159.52,
+      "endSec": 161.0,
+      "text": "“Food?” he asks."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s60",
+      "index": 60,
+      "paragraphIndex": 33,
+      "startSec": 161.16,
+      "endSec": 161.86,
+      "text": "“Please.”"
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s61",
+      "index": 61,
+      "paragraphIndex": 34,
+      "startSec": 162.18,
+      "endSec": 164.7,
+      "text": "They eat before turning her notes into an offer."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s62",
+      "index": 62,
+      "paragraphIndex": 34,
+      "startSec": 165.1,
+      "endSec": 169.58,
+      "text": "Ronan reads the English, and Mia keeps the decision about the product and service scope."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s63",
+      "index": 63,
+      "paragraphIndex": 35,
+      "startSec": 169.86,
+      "endSec": 172.02,
+      "text": "The buyer accepts the offer later that week."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s64",
+      "index": 64,
+      "paragraphIndex": 35,
+      "startSec": 172.24,
+      "endSec": 177.2,
+      "text": "It is a small order, with full payment confirmed through Jade before Riverlight purchases the goods."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s65",
+      "index": 65,
+      "paragraphIndex": 36,
+      "startSec": 177.44,
+      "endSec": 183.16,
+      "text": "They arrange and inspect the chosen unit, pay the supplier and agreed delivery costs, and follow its journey."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s66",
+      "index": 66,
+      "paragraphIndex": 37,
+      "startSec": 183.46,
+      "endSec": 186.12,
+      "text": "In March, the buyer receives and accepts it."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s67",
+      "index": 67,
+      "paragraphIndex": 37,
+      "startSec": 186.42,
+      "endSec": 190.56,
+      "text": "Jade settles the paid goods amount, and Riverlight's bank receives the credit."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s68",
+      "index": 68,
+      "paragraphIndex": 38,
+      "startSec": 190.82,
+      "endSec": 193.64,
+      "text": "Mia closes the order after matching its expenses."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s69",
+      "index": 69,
+      "paragraphIndex": 38,
+      "startSec": 193.88,
+      "endSec": 197.88,
+      "text": "The gain is modest, and it is hers to feel proud of within their shared business."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s70",
+      "index": 70,
+      "paragraphIndex": 39,
+      "startSec": 198.14,
+      "endSec": 201.14,
+      "text": "On Saturday, she wants to cook a dish her mother described."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s71",
+      "index": 71,
+      "paragraphIndex": 39,
+      "startSec": 201.28,
+      "endSec": 204.62,
+      "text": "Ronan agrees to cut the vegetables exactly as requested."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s72",
+      "index": 72,
+      "paragraphIndex": 40,
+      "startSec": 204.8,
+      "endSec": 206.72,
+      "text": "“How exactly?” he asks."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s73",
+      "index": 73,
+      "paragraphIndex": 41,
+      "startSec": 206.88,
+      "endSec": 208.48,
+      "text": "She shows him with her fingers."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s74",
+      "index": 74,
+      "paragraphIndex": 41,
+      "startSec": 208.9,
+      "endSec": 211.22,
+      "text": "He cuts the first piece and holds it up."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s75",
+      "index": 75,
+      "paragraphIndex": 42,
+      "startSec": 211.58,
+      "endSec": 213.68,
+      "text": "“A promising beginning,” she says."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s76",
+      "index": 76,
+      "paragraphIndex": 43,
+      "startSec": 213.98,
+      "endSec": 215.92,
+      "text": "They cook with the window open a little."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s77",
+      "index": 77,
+      "paragraphIndex": 43,
+      "startSec": 216.06,
+      "endSec": 220.06,
+      "text": "Later, the food is good enough that Mia calls her mother again to say so."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s78",
+      "index": 78,
+      "paragraphIndex": 44,
+      "startSec": 220.54,
+      "endSec": 224.44,
+      "text": "Ronan listens from the sink, smiling at the pleasure in her voice."
+    },
+    {
+      "id": "vol-5/119-The-Help-They-Ask-About-s79",
+      "index": 79,
+      "paragraphIndex": 44,
+      "startSec": 224.72,
+      "endSec": 228.0,
+      "text": "Then he washes the last plate and goes to sit beside her."
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-5/119-The-Help-They-Ask-About.mp3",
+  "audioDurationSec": 228.244,
+  "alignmentSource": {
+    "audioSha256": "53caf981e7112316478be11899bb7f46ba16f0d142447fa30278db1c52895f7b",
+    "textSha256": "6350e96ff4f3c7819052211daf7f6b60d1798dde66cac1d49e84430136112ae5",
+    "spokenTokensSha256": "2342d4bedbc594c61fa976f6029582188b15a92d0fb47a05fa9b3e67be28355b"
+  }
+}

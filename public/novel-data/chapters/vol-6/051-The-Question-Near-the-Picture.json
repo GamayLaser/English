@@ -1,0 +1,627 @@
+{
+  "id": "vol-6/051-The-Question-Near-the-Picture",
+  "volumeId": "vol-6",
+  "title": "Book Six · Chapter 051: The Question Near the Picture",
+  "wordCount": 707,
+  "story": "Late in October, Hana finds the same question in two buyer messages.\n\nNeither writer is asking about the price yet. Both want to know which loose pieces come with the current S-10 set.\n\nThe answer is on the website. It sits farther down the page than the photograph that first catches their attention.\n\nHana opens the page and reads it as if she has never seen the machine.\n\n“I would stop here,” she says, pointing beside the picture.\n\nMia sits down to look. Ronan comes in after settling Nora with her cloth book within his sight.\n\nHana has copied the two actual questions onto a note. One writer has found the dimensions; the other has found the intended use. Neither has found the complete list. Mia follows their different routes through the page before deciding where the new link should go. The problem is clearer when she looks at what the readers actually did.\n\nThey already improved one line during the summer advertising test. Now Hana wants the fuller supplied-parts list linked clearly from that same place.\n\nRonan checks the small editing instructions Jin left them. He can make this approved text change without buying another redesign project.\n\nMia compares the proposed wording with the current product material. They keep the version named and the photographs matched.\n\nThen Ronan adds the clear link and opens the public page again. Hana follows it on the other computer.\n\nThis time, the list is easy to find from the first picture.\n\nThey test the contact form afterward. The marked test goes into its own record. It does not join the real buyer inquiries.\n\nEarly in October, Ronan added Google Analytics to the website, following its setup instructions. He tested a marked visit and checked that it appeared in the report. Its records begin with that setup, not with the website's launch.\n\nRonan opens their website report next. The area once called Traffic Sources now has the newer Acquisition name.\n\nHe has read Google's October announcement. The labels have changed, but he still has to decide what question to ask.\n\nHana points to a group of visits.\n\n“Are those new buyers?”\n\n“Visits recorded through that route,” he answers. “Some people may come more than once.”\n\nHe compares the report with their actual messages. A new writer says she found the product through a search. Another came from a link someone sent her. One source remains uncertain.\n\nThey keep the uncertain one uncertain instead of choosing the most pleasing box.\n\nThe advertising test is still paused. Its hundred-yuan balance has not become a new order or a fresh monthly expense.\n\nMia opens Isabel's record. Her two paid samples came from their March meeting and the work afterward. A website visit during October cannot rewrite that beginning.\n\nRonan saves the short review and returns to a genuine product question.\n\nThe new buyer has supplied enough detail for him to ask something useful. He writes a reply about the intended work and the available space, then reads it aloud.\n\nMia listens without taking the keyboard.\n\n“That is clear,” she says.\n\nHe sends it and feels a quiet pleasure. He remembers the years when he needed someone else beside him for almost every such reply.\n\nAt noon, Hana closes the work files. Her course has its final assessment in the coming weeks. She has practised her presentation without learning every sentence by heart.\n\n“What if I forget a word?” she asks.\n\n“Say it another way,” Ronan answers.\n\n“That sounds easy when you say it.”\n\n“It took me a long time to say it.”\n\nShe grins and leaves for her own afternoon.\n\nMia takes Nora into the kitchen while Ronan makes lunch. Their daughter points firmly at a bowl on the table.\n\n“Blue,” she says.\n\nRonan holds up the blue bowl.\n\nNora shakes her head and points at the red one.\n\nMia looks at him. “Say it another way.”\n\nHe puts the red bowl down in front of Nora. She accepts it at once.\n\nAfter lunch, Isabel's next message arrives. She wants to talk about a first order of six machines and asks whether they can meet on a computer call.\n\nRonan calls Mia over. This time, he is already smiling before she reads the quantity.",
+  "studyGuide": "## 词句提示\n\nloose pieces＝分开放置的小配件；genuine＝真实的；uncertain＝尚不确定的；by heart＝凭记忆熟记。\n\n## 理解问题\n\n1. Hana发现买家在哪里找不到所需信息，三人怎样改进？\n2. 网站访问、真实询问和Isabel的来源为什么要分别记录？\n\n## 读句子\n\n**They keep the uncertain one uncertain instead of choosing the most pleasing box.**\n\n拆开看：They keep the uncertain one uncertain / instead of choosing / the most pleasing box.\n\n他们让不确定的来源保持不确定，没有挑一个最令人满意的分类。\n\n## 时代依据\n\n现实依据：[Google 2013年10月9日原刊](https://analytics.googleblog.com/2013/10/)说明Acquisition报告与Channels开始逐步推出。本文不把访问、表单或测试提交视为买家或成交。",
+  "cues": [
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 3.2,
+      "endSec": 7.44,
+      "text": "Late in October, Hana finds the same question in two buyer messages."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 7.78,
+      "endSec": 10.32,
+      "text": "Neither writer is asking about the price yet."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 10.56,
+      "endSec": 14.26,
+      "text": "Both want to know which loose pieces come with the current S-10 set."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s3",
+      "index": 3,
+      "paragraphIndex": 2,
+      "startSec": 14.46,
+      "endSec": 16.16,
+      "text": "The answer is on the website."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s4",
+      "index": 4,
+      "paragraphIndex": 2,
+      "startSec": 16.32,
+      "endSec": 20.58,
+      "text": "It sits farther down the page than the photograph that first catches their attention."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s5",
+      "index": 5,
+      "paragraphIndex": 3,
+      "startSec": 20.98,
+      "endSec": 24.58,
+      "text": "Hana opens the page and reads it as if she has never seen the machine."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s6",
+      "index": 6,
+      "paragraphIndex": 4,
+      "startSec": 24.98,
+      "endSec": 27.94,
+      "text": "“I would stop here,” she says, pointing beside the picture."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s7",
+      "index": 7,
+      "paragraphIndex": 5,
+      "startSec": 28.1,
+      "endSec": 29.38,
+      "text": "Mia sits down to look."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s8",
+      "index": 8,
+      "paragraphIndex": 5,
+      "startSec": 29.6,
+      "endSec": 33.12,
+      "text": "Ronan comes in after settling Nora with her cloth book within his sight."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s9",
+      "index": 9,
+      "paragraphIndex": 6,
+      "startSec": 33.32,
+      "endSec": 36.2,
+      "text": "Hana has copied the two actual questions onto a note."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s10",
+      "index": 10,
+      "paragraphIndex": 6,
+      "startSec": 36.44,
+      "endSec": 40.26,
+      "text": "One writer has found the dimensions; the other has found the intended use."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s11",
+      "index": 11,
+      "paragraphIndex": 6,
+      "startSec": 40.52,
+      "endSec": 42.36,
+      "text": "Neither has found the complete list."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s12",
+      "index": 12,
+      "paragraphIndex": 6,
+      "startSec": 42.78,
+      "endSec": 47.28,
+      "text": "Mia follows their different routes through the page before deciding where the new link should go."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s13",
+      "index": 13,
+      "paragraphIndex": 6,
+      "startSec": 47.62,
+      "endSec": 51.04,
+      "text": "The problem is clearer when she looks at what the readers actually did."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s14",
+      "index": 14,
+      "paragraphIndex": 7,
+      "startSec": 51.26,
+      "endSec": 55.0,
+      "text": "They already improved one line during the summer advertising test."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s15",
+      "index": 15,
+      "paragraphIndex": 7,
+      "startSec": 55.3,
+      "endSec": 59.78,
+      "text": "Now Hana wants the fuller supplied-parts list linked clearly from that same place."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s16",
+      "index": 16,
+      "paragraphIndex": 8,
+      "startSec": 60.12,
+      "endSec": 63.48,
+      "text": "Ronan checks the small editing instructions Jin left them."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s17",
+      "index": 17,
+      "paragraphIndex": 8,
+      "startSec": 63.84,
+      "endSec": 68.16,
+      "text": "He can make this approved text change without buying another redesign project."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s18",
+      "index": 18,
+      "paragraphIndex": 9,
+      "startSec": 68.42,
+      "endSec": 71.88,
+      "text": "Mia compares the proposed wording with the current product material."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s19",
+      "index": 19,
+      "paragraphIndex": 9,
+      "startSec": 71.98,
+      "endSec": 74.8,
+      "text": "They keep the version named and the photographs matched."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s20",
+      "index": 20,
+      "paragraphIndex": 10,
+      "startSec": 75.02,
+      "endSec": 78.64,
+      "text": "Then Ronan adds the clear link and opens the public page again."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s21",
+      "index": 21,
+      "paragraphIndex": 10,
+      "startSec": 78.94,
+      "endSec": 81.2,
+      "text": "Hana follows it on the other computer."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s22",
+      "index": 22,
+      "paragraphIndex": 11,
+      "startSec": 81.42,
+      "endSec": 84.84,
+      "text": "This time, the list is easy to find from the first picture."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s23",
+      "index": 23,
+      "paragraphIndex": 12,
+      "startSec": 85.2,
+      "endSec": 87.24,
+      "text": "They test the contact form afterward."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s24",
+      "index": 24,
+      "paragraphIndex": 12,
+      "startSec": 87.4,
+      "endSec": 89.58,
+      "text": "The marked test goes into its own record."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s25",
+      "index": 25,
+      "paragraphIndex": 12,
+      "startSec": 89.72,
+      "endSec": 91.92,
+      "text": "It does not join the real buyer inquiries."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s26",
+      "index": 26,
+      "paragraphIndex": 13,
+      "startSec": 92.2,
+      "endSec": 97.38,
+      "text": "Early in October, Ronan added Google Analytics to the website, following its setup instructions."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s27",
+      "index": 27,
+      "paragraphIndex": 13,
+      "startSec": 97.6,
+      "endSec": 100.66,
+      "text": "He tested a marked visit and checked that it appeared in the report."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s28",
+      "index": 28,
+      "paragraphIndex": 13,
+      "startSec": 100.86,
+      "endSec": 104.22,
+      "text": "Its records begin with that setup, not with the website's launch."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s29",
+      "index": 29,
+      "paragraphIndex": 14,
+      "startSec": 104.5,
+      "endSec": 107.02,
+      "text": "Ronan opens their website report next."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s30",
+      "index": 30,
+      "paragraphIndex": 14,
+      "startSec": 107.4,
+      "endSec": 111.4,
+      "text": "The area once called Traffic Sources now has the newer Acquisition name."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s31",
+      "index": 31,
+      "paragraphIndex": 15,
+      "startSec": 111.64,
+      "endSec": 113.94,
+      "text": "He has read Google's October announcement."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s32",
+      "index": 32,
+      "paragraphIndex": 15,
+      "startSec": 113.98,
+      "endSec": 117.82,
+      "text": "The labels have changed, but he still has to decide what question to ask."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s33",
+      "index": 33,
+      "paragraphIndex": 16,
+      "startSec": 118.06,
+      "endSec": 119.72,
+      "text": "Hana points to a group of visits."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s34",
+      "index": 34,
+      "paragraphIndex": 17,
+      "startSec": 119.88,
+      "endSec": 121.16,
+      "text": "“Are those new buyers?”"
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s35",
+      "index": 35,
+      "paragraphIndex": 18,
+      "startSec": 121.38,
+      "endSec": 123.94,
+      "text": "“Visits recorded through that route,” he answers."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s36",
+      "index": 36,
+      "paragraphIndex": 18,
+      "startSec": 124.14,
+      "endSec": 126.12,
+      "text": "“Some people may come more than once.”"
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s37",
+      "index": 37,
+      "paragraphIndex": 19,
+      "startSec": 126.38,
+      "endSec": 129.1,
+      "text": "He compares the report with their actual messages."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s38",
+      "index": 38,
+      "paragraphIndex": 19,
+      "startSec": 129.58,
+      "endSec": 132.32,
+      "text": "A new writer says she found the product through a search."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s39",
+      "index": 39,
+      "paragraphIndex": 19,
+      "startSec": 132.64,
+      "endSec": 134.72,
+      "text": "Another came from a link someone sent her."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s40",
+      "index": 40,
+      "paragraphIndex": 19,
+      "startSec": 134.98,
+      "endSec": 136.94,
+      "text": "One source remains uncertain."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s41",
+      "index": 41,
+      "paragraphIndex": 20,
+      "startSec": 137.04,
+      "endSec": 141.3,
+      "text": "They keep the uncertain one uncertain instead of choosing the most pleasing box."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s42",
+      "index": 42,
+      "paragraphIndex": 21,
+      "startSec": 141.64,
+      "endSec": 143.98,
+      "text": "The advertising test is still paused."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s43",
+      "index": 43,
+      "paragraphIndex": 21,
+      "startSec": 144.16,
+      "endSec": 148.8,
+      "text": "Its hundred-yuan balance has not become a new order or a fresh monthly expense."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s44",
+      "index": 44,
+      "paragraphIndex": 22,
+      "startSec": 149.12,
+      "endSec": 151.06,
+      "text": "Mia opens Isabel's record."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s45",
+      "index": 45,
+      "paragraphIndex": 22,
+      "startSec": 151.44,
+      "endSec": 155.26,
+      "text": "Her two paid samples came from their March meeting and the work afterward."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s46",
+      "index": 46,
+      "paragraphIndex": 22,
+      "startSec": 155.58,
+      "endSec": 159.0,
+      "text": "A website visit during October cannot rewrite that beginning."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s47",
+      "index": 47,
+      "paragraphIndex": 23,
+      "startSec": 159.3,
+      "endSec": 163.32,
+      "text": "Ronan saves the short review and returns to a genuine product question."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s48",
+      "index": 48,
+      "paragraphIndex": 24,
+      "startSec": 163.6,
+      "endSec": 167.38,
+      "text": "The new buyer has supplied enough detail for him to ask something useful."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s49",
+      "index": 49,
+      "paragraphIndex": 24,
+      "startSec": 167.62,
+      "endSec": 172.6,
+      "text": "He writes a reply about the intended work and the available space, then reads it aloud."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s50",
+      "index": 50,
+      "paragraphIndex": 25,
+      "startSec": 173.0,
+      "endSec": 175.12,
+      "text": "Mia listens without taking the keyboard."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s51",
+      "index": 51,
+      "paragraphIndex": 26,
+      "startSec": 175.32,
+      "endSec": 176.84,
+      "text": "“That is clear,” she says."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s52",
+      "index": 52,
+      "paragraphIndex": 27,
+      "startSec": 176.98,
+      "endSec": 178.9,
+      "text": "He sends it and feels a quiet pleasure."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s53",
+      "index": 53,
+      "paragraphIndex": 27,
+      "startSec": 178.98,
+      "endSec": 183.46,
+      "text": "He remembers the years when he needed someone else beside him for almost every such reply."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s54",
+      "index": 54,
+      "paragraphIndex": 28,
+      "startSec": 183.7,
+      "endSec": 185.86,
+      "text": "At noon, Hana closes the work files."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s55",
+      "index": 55,
+      "paragraphIndex": 28,
+      "startSec": 186.0,
+      "endSec": 188.84,
+      "text": "Her course has its final assessment in the coming weeks."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s56",
+      "index": 56,
+      "paragraphIndex": 28,
+      "startSec": 189.02,
+      "endSec": 192.88,
+      "text": "She has practised her presentation without learning every sentence by heart."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s57",
+      "index": 57,
+      "paragraphIndex": 29,
+      "startSec": 193.14,
+      "endSec": 195.6,
+      "text": "“What if I forget a word?” she asks."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s58",
+      "index": 58,
+      "paragraphIndex": 30,
+      "startSec": 195.6,
+      "endSec": 196.54,
+      "text": "“Say it another way,”"
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s59",
+      "index": 59,
+      "paragraphIndex": 30,
+      "startSec": 196.54,
+      "endSec": 197.54,
+      "text": "Ronan answers."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s60",
+      "index": 60,
+      "paragraphIndex": 31,
+      "startSec": 197.68,
+      "endSec": 199.38,
+      "text": "“That sounds easy when you say it.”"
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s61",
+      "index": 61,
+      "paragraphIndex": 32,
+      "startSec": 199.56,
+      "endSec": 201.3,
+      "text": "“It took me a long time to say it.”"
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s62",
+      "index": 62,
+      "paragraphIndex": 33,
+      "startSec": 201.38,
+      "endSec": 203.52,
+      "text": "She grins and leaves for her own afternoon."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s63",
+      "index": 63,
+      "paragraphIndex": 34,
+      "startSec": 203.52,
+      "endSec": 206.22,
+      "text": "Mia takes Nora into the kitchen while Ronan makes lunch."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s64",
+      "index": 64,
+      "paragraphIndex": 34,
+      "startSec": 206.32,
+      "endSec": 208.64,
+      "text": "Their daughter points firmly at a bowl on the table."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s65",
+      "index": 65,
+      "paragraphIndex": 35,
+      "startSec": 208.72,
+      "endSec": 209.82,
+      "text": "“Blue,” she says."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s66",
+      "index": 66,
+      "paragraphIndex": 36,
+      "startSec": 210.0,
+      "endSec": 211.6,
+      "text": "Ronan holds up the blue bowl."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s67",
+      "index": 67,
+      "paragraphIndex": 37,
+      "startSec": 211.74,
+      "endSec": 213.86,
+      "text": "Nora shakes her head and points at the red one."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s68",
+      "index": 68,
+      "paragraphIndex": 38,
+      "startSec": 213.86,
+      "endSec": 214.72,
+      "text": "Mia looks at him."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s69",
+      "index": 69,
+      "paragraphIndex": 38,
+      "startSec": 215.12,
+      "endSec": 216.4,
+      "text": "“Say it another way.”"
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s70",
+      "index": 70,
+      "paragraphIndex": 39,
+      "startSec": 216.64,
+      "endSec": 218.92,
+      "text": "He puts the red bowl down in front of Nora."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s71",
+      "index": 71,
+      "paragraphIndex": 39,
+      "startSec": 219.16,
+      "endSec": 220.5,
+      "text": "She accepts it at once."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s72",
+      "index": 72,
+      "paragraphIndex": 40,
+      "startSec": 220.9,
+      "endSec": 223.56,
+      "text": "After lunch, Isabel's next message arrives."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s73",
+      "index": 73,
+      "paragraphIndex": 40,
+      "startSec": 223.7,
+      "endSec": 229.28,
+      "text": "She wants to talk about a first order of six machines and asks whether they can meet on a computer call."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s74",
+      "index": 74,
+      "paragraphIndex": 41,
+      "startSec": 229.62,
+      "endSec": 231.06,
+      "text": "Ronan calls Mia over."
+    },
+    {
+      "id": "vol-6/051-The-Question-Near-the-Picture-s75",
+      "index": 75,
+      "paragraphIndex": 41,
+      "startSec": 231.24,
+      "endSec": 234.86,
+      "text": "This time, he is already smiling before she reads the quantity."
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-6/051-The-Question-Near-the-Picture.mp3",
+  "audioDurationSec": 235.058,
+  "alignmentSource": {
+    "audioSha256": "067e90e315024c45d8e7f46826e2b9247d42723c0f95618d74cac90aede6140b",
+    "textSha256": "36b6ac6c51f1916b6152519796f651f3e781fd57aa461eec7855e99420d6eed6",
+    "spokenTokensSha256": "1266c8b3d371ff01e6c65c97134380c1abc06960099e18e9f7ed735ee55c7197"
+  }
+}

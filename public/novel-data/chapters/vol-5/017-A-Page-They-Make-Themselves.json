@@ -1,1 +1,707 @@
-{"id":"vol-5/017-A-Page-They-Make-Themselves","volumeId":"vol-5","title":"Book Five · Chapter 17: A Page They Make Themselves","wordCount":666,"story":"During the week, both Ronan and Mia still leave home for Clearwater each morning.\n\nHe works with Ben on the orders that will need another person. She visits a factory and returns with a question about a fitting. They are still paid to do their present jobs, and the work fills their days.\n\nOn Sunday morning, their own computer waits beside the front wall.\n\nMia puts her small mirror on the table.\n\n“Our model,” she says.\n\nRonan looks into it and pushes his hair into place.\n\n“Much better.”\n\n“The mirror. Not you.”\n\nThey want to practise making a simple information page from the beginning. No company file is open. Ronan starts with a blank page while Mia takes out their tape.\n\nShe measures the mirror's width and height. He writes the numbers with the word for the unit beside each one.\n\nThen he adds a sentence.\n\n“A very good mirror.”\n\nMia reads it aloud.\n\n“How good?”\n\n“Very.”\n\n“What can I see from those words?”\n\n“That I like the mirror.”\n\nShe smiles and puts it in front of him again.\n\n“Tell me something about the mirror.”\n\nHe looks more carefully. There is a plain frame, a small stand, and a little mark near one corner.\n\nHe writes a few direct sentences about those things. Mia checks the size against her measurements. One number has moved into the wrong line.\n\nShe points to it without saying anything.\n\n“A very tall mirror,” Ronan says.\n\n“A very careless writer.”\n\nHe fixes the number. Then they change places.\n\nMia adds a short note about the stand. Ronan asks whether it folds flat. She turns the mirror around and checks before she answers.\n\nIt does. She changes the note to say so.\n\nThey have seen this mirror many times. Looking at it for a clear description takes longer than simply knowing it is on the shelf.\n\nRonan gives the practice page a name and saves it. Then they try sending it between their personal email accounts.\n\nThe first message arrives without the file.\n\nMia opens it and looks at the empty space beneath Ronan's words.\n\n“A very light mirror.”\n\nHe laughs, adds the file, and sends it again. This time, she can open the right page.\n\nShe checks the saved version too. The corrected number is still there.\n\nBy lunchtime, they have made one small practice page themselves. They have also found several ways to get it wrong.\n\nRonan stretches his arms above his head.\n\n“Another page?”\n\nMia takes the bus-stop note from beside the fruit bowl.\n\n“Another kind of afternoon.”\n\nHe looks at the note, then at the sunlight across the floor.\n\n“The lake.”\n\n“If you can leave the mirror alone.”\n\nHe sets it back on her shelf and turns off the computer.\n\nThey take the bus they found on the public page. At the lake, the entrance is easy to find. A row of trees shades part of the path.\n\nThey walk until Mia sees a bench facing the water. Ronan sits at one end and stretches out his legs.\n\nShe sits close enough that his shoulder touches hers.\n\nNear the path, a man is trying to photograph a dog. The dog turns away each time the man raises the camera. At last, the man puts it down, and the dog looks straight at him.\n\nRonan laughs. Mia laughs too.\n\n“A difficult model,” he says.\n\nShe rests her head against his shoulder.\n\n“Our mirror was easier.”\n\nThey buy cold tea from a stall beside the path. Mia holds both cups while Ronan finds a place for the empty wrappers. When he comes back, she has tried a drink from each.\n\n“Which is mine?” he asks.\n\nShe hands him one.\n\n“The full one.”\n\nHe lifts the cup toward her in thanks. She lifts hers, and they touch the cups together without spilling a drop.\n\nThey stay until the shade moves beyond the end of the bench. On the bus home, Mia falls asleep for two stops, with his hand beneath hers.","studyGuide":"## 词句提示\n\nwidth＝宽度；frame＝边框；fold flat＝折平；description＝描述。\n\n## 理解问题\n\n1. 两人怎样从实际观察做出练习资料？空泛的“很好”和明确描述有什么区别？\n2. 他们发送文件时遇到什么问题？这是不是正式订单资料，他们平日是否仍在Clearwater工作？\n\n## 读句子\n\n**Tell me something about the mirror.**\n\n拆开看：Tell me / something / about the mirror.\n\n告诉我／一些具体内容／关于这面镜子。","estimatedMinutes":6,"volumeTitle":"第五卷 · 我们自己的家","chapterIndex":17}
+{
+  "id": "vol-5/017-A-Page-They-Make-Themselves",
+  "volumeId": "vol-5",
+  "title": "Book Five · Chapter 17: A Page They Make Themselves",
+  "wordCount": 666,
+  "story": "During the week, both Ronan and Mia still leave home for Clearwater each morning.\n\nHe works with Ben on the orders that will need another person. She visits a factory and returns with a question about a fitting. They are still paid to do their present jobs, and the work fills their days.\n\nOn Sunday morning, their own computer waits beside the front wall.\n\nMia puts her small mirror on the table.\n\n“Our model,” she says.\n\nRonan looks into it and pushes his hair into place.\n\n“Much better.”\n\n“The mirror. Not you.”\n\nThey want to practise making a simple information page from the beginning. No company file is open. Ronan starts with a blank page while Mia takes out their tape.\n\nShe measures the mirror's width and height. He writes the numbers with the word for the unit beside each one.\n\nThen he adds a sentence.\n\n“A very good mirror.”\n\nMia reads it aloud.\n\n“How good?”\n\n“Very.”\n\n“What can I see from those words?”\n\n“That I like the mirror.”\n\nShe smiles and puts it in front of him again.\n\n“Tell me something about the mirror.”\n\nHe looks more carefully. There is a plain frame, a small stand, and a little mark near one corner.\n\nHe writes a few direct sentences about those things. Mia checks the size against her measurements. One number has moved into the wrong line.\n\nShe points to it without saying anything.\n\n“A very tall mirror,” Ronan says.\n\n“A very careless writer.”\n\nHe fixes the number. Then they change places.\n\nMia adds a short note about the stand. Ronan asks whether it folds flat. She turns the mirror around and checks before she answers.\n\nIt does. She changes the note to say so.\n\nThey have seen this mirror many times. Looking at it for a clear description takes longer than simply knowing it is on the shelf.\n\nRonan gives the practice page a name and saves it. Then they try sending it between their personal email accounts.\n\nThe first message arrives without the file.\n\nMia opens it and looks at the empty space beneath Ronan's words.\n\n“A very light mirror.”\n\nHe laughs, adds the file, and sends it again. This time, she can open the right page.\n\nShe checks the saved version too. The corrected number is still there.\n\nBy lunchtime, they have made one small practice page themselves. They have also found several ways to get it wrong.\n\nRonan stretches his arms above his head.\n\n“Another page?”\n\nMia takes the bus-stop note from beside the fruit bowl.\n\n“Another kind of afternoon.”\n\nHe looks at the note, then at the sunlight across the floor.\n\n“The lake.”\n\n“If you can leave the mirror alone.”\n\nHe sets it back on her shelf and turns off the computer.\n\nThey take the bus they found on the public page. At the lake, the entrance is easy to find. A row of trees shades part of the path.\n\nThey walk until Mia sees a bench facing the water. Ronan sits at one end and stretches out his legs.\n\nShe sits close enough that his shoulder touches hers.\n\nNear the path, a man is trying to photograph a dog. The dog turns away each time the man raises the camera. At last, the man puts it down, and the dog looks straight at him.\n\nRonan laughs. Mia laughs too.\n\n“A difficult model,” he says.\n\nShe rests her head against his shoulder.\n\n“Our mirror was easier.”\n\nThey buy cold tea from a stall beside the path. Mia holds both cups while Ronan finds a place for the empty wrappers. When he comes back, she has tried a drink from each.\n\n“Which is mine?” he asks.\n\nShe hands him one.\n\n“The full one.”\n\nHe lifts the cup toward her in thanks. She lifts hers, and they touch the cups together without spilling a drop.\n\nThey stay until the shade moves beyond the end of the bench. On the bus home, Mia falls asleep for two stops, with his hand beneath hers.",
+  "studyGuide": "## 词句提示\n\nwidth＝宽度；frame＝边框；fold flat＝折平；description＝描述。\n\n## 理解问题\n\n1. 两人怎样从实际观察做出练习资料？空泛的“很好”和明确描述有什么区别？\n2. 他们发送文件时遇到什么问题？这是不是正式订单资料，他们平日是否仍在Clearwater工作？\n\n## 读句子\n\n**Tell me something about the mirror.**\n\n拆开看：Tell me / something / about the mirror.\n\n告诉我／一些具体内容／关于这面镜子。",
+  "cues": [
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 2.92,
+      "endSec": 6.78,
+      "text": "During the week, both Ronan and Mia still leave home for Clearwater each morning."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 6.9,
+      "endSec": 9.8,
+      "text": "He works with Ben on the orders that will need another person."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 9.98,
+      "endSec": 13.04,
+      "text": "She visits a factory and returns with a question about a fitting."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s3",
+      "index": 3,
+      "paragraphIndex": 1,
+      "startSec": 13.18,
+      "endSec": 16.82,
+      "text": "They are still paid to do their present jobs, and the work fills their days."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s4",
+      "index": 4,
+      "paragraphIndex": 2,
+      "startSec": 17.12,
+      "endSec": 20.52,
+      "text": "On Sunday morning, their own computer waits beside the front wall."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s5",
+      "index": 5,
+      "paragraphIndex": 3,
+      "startSec": 20.92,
+      "endSec": 22.94,
+      "text": "Mia puts her small mirror on the table."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s6",
+      "index": 6,
+      "paragraphIndex": 4,
+      "startSec": 23.18,
+      "endSec": 24.42,
+      "text": "“Our model,” she says."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s7",
+      "index": 7,
+      "paragraphIndex": 5,
+      "startSec": 24.66,
+      "endSec": 27.16,
+      "text": "Ronan looks into it and pushes his hair into place."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s8",
+      "index": 8,
+      "paragraphIndex": 6,
+      "startSec": 27.44,
+      "endSec": 28.16,
+      "text": "“Much better.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s9",
+      "index": 9,
+      "paragraphIndex": 7,
+      "startSec": 28.3,
+      "endSec": 28.8,
+      "text": "“The mirror."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s10",
+      "index": 10,
+      "paragraphIndex": 7,
+      "startSec": 28.8,
+      "endSec": 29.4,
+      "text": "Not you.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s11",
+      "index": 11,
+      "paragraphIndex": 8,
+      "startSec": 29.7,
+      "endSec": 33.22,
+      "text": "They want to practise making a simple information page from the beginning."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s12",
+      "index": 12,
+      "paragraphIndex": 8,
+      "startSec": 33.4,
+      "endSec": 35.12,
+      "text": "No company file is open."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s13",
+      "index": 13,
+      "paragraphIndex": 8,
+      "startSec": 35.4,
+      "endSec": 38.6,
+      "text": "Ronan starts with a blank page while Mia takes out their tape."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s14",
+      "index": 14,
+      "paragraphIndex": 9,
+      "startSec": 38.78,
+      "endSec": 40.86,
+      "text": "She measures the mirror's width and height."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s15",
+      "index": 15,
+      "paragraphIndex": 9,
+      "startSec": 41.26,
+      "endSec": 44.34,
+      "text": "He writes the numbers with the word for the unit beside each one."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s16",
+      "index": 16,
+      "paragraphIndex": 10,
+      "startSec": 44.42,
+      "endSec": 45.72,
+      "text": "Then he adds a sentence."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s17",
+      "index": 17,
+      "paragraphIndex": 11,
+      "startSec": 46.02,
+      "endSec": 47.14,
+      "text": "“A very good mirror.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s18",
+      "index": 18,
+      "paragraphIndex": 12,
+      "startSec": 47.26,
+      "endSec": 48.36,
+      "text": "Mia reads it aloud."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s19",
+      "index": 19,
+      "paragraphIndex": 13,
+      "startSec": 48.5,
+      "endSec": 49.18,
+      "text": "“How good?”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s20",
+      "index": 20,
+      "paragraphIndex": 14,
+      "startSec": 49.4,
+      "endSec": 49.88,
+      "text": "“Very.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s21",
+      "index": 21,
+      "paragraphIndex": 15,
+      "startSec": 50.02,
+      "endSec": 51.52,
+      "text": "“What can I see from those words?”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s22",
+      "index": 22,
+      "paragraphIndex": 16,
+      "startSec": 51.66,
+      "endSec": 52.84,
+      "text": "“That I like the mirror.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s23",
+      "index": 23,
+      "paragraphIndex": 17,
+      "startSec": 52.98,
+      "endSec": 55.02,
+      "text": "She smiles and puts it in front of him again."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s24",
+      "index": 24,
+      "paragraphIndex": 18,
+      "startSec": 55.2,
+      "endSec": 56.6,
+      "text": "“Tell me something about the mirror.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s25",
+      "index": 25,
+      "paragraphIndex": 19,
+      "startSec": 56.68,
+      "endSec": 57.92,
+      "text": "He looks more carefully."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s26",
+      "index": 26,
+      "paragraphIndex": 19,
+      "startSec": 58.04,
+      "endSec": 62.14,
+      "text": "There is a plain frame, a small stand, and a little mark near one corner."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s27",
+      "index": 27,
+      "paragraphIndex": 20,
+      "startSec": 62.5,
+      "endSec": 65.34,
+      "text": "He writes a few direct sentences about those things."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s28",
+      "index": 28,
+      "paragraphIndex": 20,
+      "startSec": 65.5,
+      "endSec": 67.74,
+      "text": "Mia checks the size against her measurements."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s29",
+      "index": 29,
+      "paragraphIndex": 20,
+      "startSec": 68.04,
+      "endSec": 70.02,
+      "text": "One number has moved into the wrong line."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s30",
+      "index": 30,
+      "paragraphIndex": 21,
+      "startSec": 70.02,
+      "endSec": 72.2,
+      "text": "She points to it without saying anything."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s31",
+      "index": 31,
+      "paragraphIndex": 22,
+      "startSec": 72.5,
+      "endSec": 73.68,
+      "text": "“A very tall mirror,”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s32",
+      "index": 32,
+      "paragraphIndex": 22,
+      "startSec": 73.68,
+      "endSec": 74.52,
+      "text": "Ronan says."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s33",
+      "index": 33,
+      "paragraphIndex": 23,
+      "startSec": 74.74,
+      "endSec": 76.18,
+      "text": "“A very careless writer.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s34",
+      "index": 34,
+      "paragraphIndex": 24,
+      "startSec": 76.38,
+      "endSec": 77.36,
+      "text": "He fixes the number."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s35",
+      "index": 35,
+      "paragraphIndex": 24,
+      "startSec": 77.36,
+      "endSec": 78.7,
+      "text": "Then they change places."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s36",
+      "index": 36,
+      "paragraphIndex": 25,
+      "startSec": 78.9,
+      "endSec": 80.92,
+      "text": "Mia adds a short note about the stand."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s37",
+      "index": 37,
+      "paragraphIndex": 25,
+      "startSec": 81.16,
+      "endSec": 83.38,
+      "text": "Ronan asks whether it folds flat."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s38",
+      "index": 38,
+      "paragraphIndex": 25,
+      "startSec": 83.7,
+      "endSec": 86.72,
+      "text": "She turns the mirror around and checks before she answers."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s39",
+      "index": 39,
+      "paragraphIndex": 26,
+      "startSec": 86.92,
+      "endSec": 87.48,
+      "text": "It does."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s40",
+      "index": 40,
+      "paragraphIndex": 26,
+      "startSec": 87.68,
+      "endSec": 89.38,
+      "text": "She changes the note to say so."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s41",
+      "index": 41,
+      "paragraphIndex": 27,
+      "startSec": 89.54,
+      "endSec": 91.42,
+      "text": "They have seen this mirror many times."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s42",
+      "index": 42,
+      "paragraphIndex": 27,
+      "startSec": 91.58,
+      "endSec": 96.04,
+      "text": "Looking at it for a clear description takes longer than simply knowing it is on the shelf."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s43",
+      "index": 43,
+      "paragraphIndex": 28,
+      "startSec": 96.34,
+      "endSec": 99.2,
+      "text": "Ronan gives the practice page a name and saves it."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s44",
+      "index": 44,
+      "paragraphIndex": 28,
+      "startSec": 99.3,
+      "endSec": 102.5,
+      "text": "Then they try sending it between their personal email accounts."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s45",
+      "index": 45,
+      "paragraphIndex": 29,
+      "startSec": 102.7,
+      "endSec": 105.24,
+      "text": "The first message arrives without the file."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s46",
+      "index": 46,
+      "paragraphIndex": 30,
+      "startSec": 105.64,
+      "endSec": 109.32,
+      "text": "Mia opens it and looks at the empty space beneath Ronan's words."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s47",
+      "index": 47,
+      "paragraphIndex": 31,
+      "startSec": 109.66,
+      "endSec": 110.92,
+      "text": "“A very light mirror.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s48",
+      "index": 48,
+      "paragraphIndex": 32,
+      "startSec": 111.06,
+      "endSec": 113.58,
+      "text": "He laughs, adds the file, and sends it again."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s49",
+      "index": 49,
+      "paragraphIndex": 32,
+      "startSec": 113.86,
+      "endSec": 116.08,
+      "text": "This time, she can open the right page."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s50",
+      "index": 50,
+      "paragraphIndex": 33,
+      "startSec": 116.32,
+      "endSec": 118.18,
+      "text": "She checks the saved version too."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s51",
+      "index": 51,
+      "paragraphIndex": 33,
+      "startSec": 118.42,
+      "endSec": 120.24,
+      "text": "The corrected number is still there."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s52",
+      "index": 52,
+      "paragraphIndex": 34,
+      "startSec": 120.42,
+      "endSec": 124.06,
+      "text": "By lunchtime, they have made one small practice page themselves."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s53",
+      "index": 53,
+      "paragraphIndex": 34,
+      "startSec": 124.18,
+      "endSec": 126.86,
+      "text": "They have also found several ways to get it wrong."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s54",
+      "index": 54,
+      "paragraphIndex": 35,
+      "startSec": 127.28,
+      "endSec": 129.46,
+      "text": "Ronan stretches his arms above his head."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s55",
+      "index": 55,
+      "paragraphIndex": 36,
+      "startSec": 129.76,
+      "endSec": 130.68,
+      "text": "“Another page?”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s56",
+      "index": 56,
+      "paragraphIndex": 37,
+      "startSec": 130.88,
+      "endSec": 133.68,
+      "text": "Mia takes the bus-stop note from beside the fruit bowl."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s57",
+      "index": 57,
+      "paragraphIndex": 38,
+      "startSec": 133.82,
+      "endSec": 135.14,
+      "text": "“Another kind of afternoon.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s58",
+      "index": 58,
+      "paragraphIndex": 39,
+      "startSec": 135.32,
+      "endSec": 137.86,
+      "text": "He looks at the note, then at the sunlight across the floor."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s59",
+      "index": 59,
+      "paragraphIndex": 40,
+      "startSec": 138.0,
+      "endSec": 138.56,
+      "text": "“The lake.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s60",
+      "index": 60,
+      "paragraphIndex": 41,
+      "startSec": 138.72,
+      "endSec": 140.4,
+      "text": "“If you can leave the mirror alone.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s61",
+      "index": 61,
+      "paragraphIndex": 42,
+      "startSec": 140.58,
+      "endSec": 143.38,
+      "text": "He sets it back on her shelf and turns off the computer."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s62",
+      "index": 62,
+      "paragraphIndex": 43,
+      "startSec": 143.48,
+      "endSec": 146.0,
+      "text": "They take the bus they found on the public page."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s63",
+      "index": 63,
+      "paragraphIndex": 43,
+      "startSec": 146.28,
+      "endSec": 148.58,
+      "text": "At the lake, the entrance is easy to find."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s64",
+      "index": 64,
+      "paragraphIndex": 43,
+      "startSec": 149.0,
+      "endSec": 151.24,
+      "text": "A row of trees shades part of the path."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s65",
+      "index": 65,
+      "paragraphIndex": 44,
+      "startSec": 151.26,
+      "endSec": 153.84,
+      "text": "They walk until Mia sees a bench facing the water."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s66",
+      "index": 66,
+      "paragraphIndex": 44,
+      "startSec": 154.16,
+      "endSec": 156.52,
+      "text": "Ronan sits at one end and stretches out his legs."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s67",
+      "index": 67,
+      "paragraphIndex": 45,
+      "startSec": 156.52,
+      "endSec": 159.06,
+      "text": "She sits close enough that his shoulder touches hers."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s68",
+      "index": 68,
+      "paragraphIndex": 46,
+      "startSec": 159.24,
+      "endSec": 161.72,
+      "text": "Near the path, a man is trying to photograph a dog."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s69",
+      "index": 69,
+      "paragraphIndex": 46,
+      "startSec": 161.84,
+      "endSec": 164.8,
+      "text": "The dog turns away each time the man raises the camera."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s70",
+      "index": 70,
+      "paragraphIndex": 46,
+      "startSec": 164.96,
+      "endSec": 167.98,
+      "text": "At last, the man puts it down, and the dog looks straight at him."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s71",
+      "index": 71,
+      "paragraphIndex": 47,
+      "startSec": 168.26,
+      "endSec": 169.22,
+      "text": "Ronan laughs."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s72",
+      "index": 72,
+      "paragraphIndex": 47,
+      "startSec": 169.42,
+      "endSec": 170.46,
+      "text": "Mia laughs too."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s73",
+      "index": 73,
+      "paragraphIndex": 48,
+      "startSec": 170.9,
+      "endSec": 172.48,
+      "text": "“A difficult model,” he says."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s74",
+      "index": 74,
+      "paragraphIndex": 49,
+      "startSec": 172.7,
+      "endSec": 174.52,
+      "text": "She rests her head against his shoulder."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s75",
+      "index": 75,
+      "paragraphIndex": 50,
+      "startSec": 174.78,
+      "endSec": 176.04,
+      "text": "“Our mirror was easier.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s76",
+      "index": 76,
+      "paragraphIndex": 51,
+      "startSec": 176.14,
+      "endSec": 178.8,
+      "text": "They buy cold tea from a stall beside the path."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s77",
+      "index": 77,
+      "paragraphIndex": 51,
+      "startSec": 178.92,
+      "endSec": 182.7,
+      "text": "Mia holds both cups while Ronan finds a place for the empty wrappers."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s78",
+      "index": 78,
+      "paragraphIndex": 51,
+      "startSec": 182.84,
+      "endSec": 185.24,
+      "text": "When he comes back, she has tried a drink from each."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s79",
+      "index": 79,
+      "paragraphIndex": 52,
+      "startSec": 185.44,
+      "endSec": 187.4,
+      "text": "“Which is mine?” he asks."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s80",
+      "index": 80,
+      "paragraphIndex": 53,
+      "startSec": 187.5,
+      "endSec": 188.42,
+      "text": "She hands him one."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s81",
+      "index": 81,
+      "paragraphIndex": 54,
+      "startSec": 188.54,
+      "endSec": 189.4,
+      "text": "“The full one.”"
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s82",
+      "index": 82,
+      "paragraphIndex": 55,
+      "startSec": 189.54,
+      "endSec": 191.46,
+      "text": "He lifts the cup toward her in thanks."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s83",
+      "index": 83,
+      "paragraphIndex": 55,
+      "startSec": 191.98,
+      "endSec": 196.16,
+      "text": "She lifts hers, and they touch the cups together without spilling a drop."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s84",
+      "index": 84,
+      "paragraphIndex": 56,
+      "startSec": 196.44,
+      "endSec": 199.88,
+      "text": "They stay until the shade moves beyond the end of the bench."
+    },
+    {
+      "id": "vol-5/017-A-Page-They-Make-Themselves-s85",
+      "index": 85,
+      "paragraphIndex": 56,
+      "startSec": 200.3,
+      "endSec": 205.38,
+      "text": "On the bus home, Mia falls asleep for two stops, with his hand beneath hers."
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-5/017-A-Page-They-Make-Themselves.mp3",
+  "audioDurationSec": 206.086,
+  "alignmentSource": {
+    "audioSha256": "593331c9dd6859ceed52d8eeb0cbeb00b525825a59b4a7fa047b2ab9f078d7c9",
+    "textSha256": "7f3e094974841bcfff4f156871df1f37c70fa1f5d91c2c28d954ab8989110e48",
+    "spokenTokensSha256": "cdcc2cd70634532dfcdd20a4d6ff233177063d8e4d32fee7819d441b5fb32aa9"
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "id": "vol-6/013-What-Comes-in-the-Box",
+  "volumeId": "vol-6",
+  "title": "Book Six · Chapter 013: What Comes in the Box",
+  "wordCount": 680,
+  "story": "The worker sets an open carton beside the product table.\n\nMia has photographed the current S-10 and its supplied parts. Now she wants to see how the same set fits into its box.\n\n“You sell the photograph,” Isabel says. “I have to open the carton.”\n\nMia looks up. “Then I should see both.”\n\nThe worker lifts the support piece and shows where the stand rests. It is familiar from Mia's earlier visits, but she sees something she missed in the wide product picture.\n\nTwo small parts sit below the large ones. Once the top layer is in place, they disappear from view.\n\n“Can you show those before closing it?” she asks.\n\nThe worker takes out the top support again. Mia makes a note beside each part, then photographs the open carton with permission.\n\nShe will still need to check the words and pictures together at home. A photograph can show where something rests without explaining what it is.\n\nMia checks the camera screen before putting it away. One corner of the carton is too dark. She asks the worker to turn it toward the window and takes a second picture. The small pieces are visible now.\n\nIsabel asks for the list of what comes with the current set. Mr Peng gives her a copy. She checks it against the table instead of putting it straight into her bag.\n\n“You have done this before,” Mia says.\n\n“Sometimes the box has taught me things the sales page did not.”\n\nShe smiles, but her finger stays on the list.\n\nAfter the packing demonstration, Mia asks about routine cleaning. Mr Peng calls the product worker back to explain the current instructions. They use the written guide and point to the relevant pieces.\n\nMia asks him to repeat one part more slowly. She would rather ask now than turn an uncertain note into a buyer's answer later.\n\nIsabel waits. Then she asks whether replacement parts can be identified from the same guide.\n\nMr Peng shows them the part references. Availability and cost will need checking when a replacement is actually requested. He does not promise that every item will always be waiting on a shelf.\n\nMia likes the answer better than a quick yes.\n\nLeo glances at the clock. Their time at Lumen is limited, and the other visitor still wants to see the packing area.\n\nMia closes her main question page. She has one short section left for the new product Ronan noticed.\n\nThe factory has a related item on display. Mr Peng explains its intended use and the choices available. The picture had made the whole range seem very close to what Riverlight already knew.\n\nAt the table, the differences are easier to see. The supplied pieces and service questions are not the same.\n\n“Can we put it on your next list?” Mr Peng asks.\n\n“Not yet,” Mia says. “Please send the current information first.”\n\nShe wants to learn more. She does not yet know enough to give a buyer a firm answer about it.\n\nMr Peng agrees and writes her request down. The conversation moves on without anger or a lost friendship.\n\nAs they leave the room, Isabel walks beside her.\n\n“I expected you to ask for the whole range,” she says.\n\n“My husband hoped I would bring home a little more of it.”\n\n“And will you?”\n\n“Information. That is lighter than stock.”\n\nIsabel laughs. She puts her own catalogue under one arm.\n\n“I need that rule for my bag.”\n\nThey eat a quick lunch near the factory. Mia's meal costs twenty-four yuan, which she pays from the travel cash. Isabel wants to know how Riverlight handles questions after a sale.\n\nMia explains their present size and Jade's export role. They work with a limited range and check the actual version and destination before a firm offer.\n\n“Send me your details,” Isabel says. “I want to read them when I am home.”\n\nMia gives her the company card. Isabel gives one back and writes a direct email address on it.\n\nMia puts it inside her question folder before reaching for her tea.",
+  "studyGuide": "## 词句提示\n\ntop layer＝上层；routine cleaning＝日常清洁；availability＝是否可取得、是否有货；firm answer＝可以明确负责的答复。\n\n## 理解问题\n\n1. Mia在实物包装中发现了宽幅照片没有表达清楚的什么事情？\n2. 她为什么暂不把新产品列入销售范围？Isabel提出的是怎样的下一步？\n\n## 读句子\n\n**Information. That is lighter than stock.**\n\n拆开看：Information. / That is lighter / than stock.\n\n带回资料。那可比带库存轻多了。",
+  "cues": [
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 2.34,
+      "endSec": 5.28,
+      "text": "The worker sets an open carton beside the product table."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 5.38,
+      "endSec": 8.44,
+      "text": "Mia has photographed the current S-10 and its supplied parts."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 8.62,
+      "endSec": 11.4,
+      "text": "Now she wants to see how the same set fits into its box."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s3",
+      "index": 3,
+      "paragraphIndex": 2,
+      "startSec": 11.72,
+      "endSec": 12.92,
+      "text": "“You sell the photograph,”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s4",
+      "index": 4,
+      "paragraphIndex": 2,
+      "startSec": 12.92,
+      "endSec": 13.74,
+      "text": "Isabel says."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s5",
+      "index": 5,
+      "paragraphIndex": 2,
+      "startSec": 13.92,
+      "endSec": 15.24,
+      "text": "“I have to open the carton.”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s6",
+      "index": 6,
+      "paragraphIndex": 3,
+      "startSec": 15.38,
+      "endSec": 16.18,
+      "text": "Mia looks up."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s7",
+      "index": 7,
+      "paragraphIndex": 3,
+      "startSec": 16.3,
+      "endSec": 17.6,
+      "text": "“Then I should see both.”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s8",
+      "index": 8,
+      "paragraphIndex": 4,
+      "startSec": 17.74,
+      "endSec": 21.12,
+      "text": "The worker lifts the support piece and shows where the stand rests."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s9",
+      "index": 9,
+      "paragraphIndex": 4,
+      "startSec": 21.52,
+      "endSec": 26.62,
+      "text": "It is familiar from Mia's earlier visits, but she sees something she missed in the wide product picture."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s10",
+      "index": 10,
+      "paragraphIndex": 5,
+      "startSec": 26.92,
+      "endSec": 29.2,
+      "text": "Two small parts sit below the large ones."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s11",
+      "index": 11,
+      "paragraphIndex": 5,
+      "startSec": 29.42,
+      "endSec": 32.14,
+      "text": "Once the top layer is in place, they disappear from view."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s12",
+      "index": 12,
+      "paragraphIndex": 6,
+      "startSec": 32.34,
+      "endSec": 35.14,
+      "text": "“Can you show those before closing it?” she asks."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s13",
+      "index": 13,
+      "paragraphIndex": 7,
+      "startSec": 35.3,
+      "endSec": 37.42,
+      "text": "The worker takes out the top support again."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s14",
+      "index": 14,
+      "paragraphIndex": 7,
+      "startSec": 37.66,
+      "endSec": 42.22,
+      "text": "Mia makes a note beside each part, then photographs the open carton with permission."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s15",
+      "index": 15,
+      "paragraphIndex": 8,
+      "startSec": 42.64,
+      "endSec": 46.0,
+      "text": "She will still need to check the words and pictures together at home."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s16",
+      "index": 16,
+      "paragraphIndex": 8,
+      "startSec": 46.26,
+      "endSec": 50.3,
+      "text": "A photograph can show where something rests without explaining what it is."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s17",
+      "index": 17,
+      "paragraphIndex": 9,
+      "startSec": 50.66,
+      "endSec": 53.42,
+      "text": "Mia checks the camera screen before putting it away."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s18",
+      "index": 18,
+      "paragraphIndex": 9,
+      "startSec": 53.84,
+      "endSec": 56.06,
+      "text": "One corner of the carton is too dark."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s19",
+      "index": 19,
+      "paragraphIndex": 9,
+      "startSec": 56.3,
+      "endSec": 60.1,
+      "text": "She asks the worker to turn it toward the window and takes a second picture."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s20",
+      "index": 20,
+      "paragraphIndex": 9,
+      "startSec": 60.34,
+      "endSec": 62.3,
+      "text": "The small pieces are visible now."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s21",
+      "index": 21,
+      "paragraphIndex": 10,
+      "startSec": 62.78,
+      "endSec": 65.74,
+      "text": "Isabel asks for the list of what comes with the current set."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s22",
+      "index": 22,
+      "paragraphIndex": 10,
+      "startSec": 65.94,
+      "endSec": 67.5,
+      "text": "Mr Peng gives her a copy."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s23",
+      "index": 23,
+      "paragraphIndex": 10,
+      "startSec": 67.66,
+      "endSec": 71.08,
+      "text": "She checks it against the table instead of putting it straight into her bag."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s24",
+      "index": 24,
+      "paragraphIndex": 11,
+      "startSec": 71.36,
+      "endSec": 72.6,
+      "text": "“You have done this before,”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s25",
+      "index": 25,
+      "paragraphIndex": 11,
+      "startSec": 72.6,
+      "endSec": 73.28,
+      "text": "Mia says."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s26",
+      "index": 26,
+      "paragraphIndex": 12,
+      "startSec": 73.46,
+      "endSec": 76.88,
+      "text": "“Sometimes the box has taught me things the sales page did not.”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s27",
+      "index": 27,
+      "paragraphIndex": 13,
+      "startSec": 77.04,
+      "endSec": 79.6,
+      "text": "She smiles, but her finger stays on the list."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s28",
+      "index": 28,
+      "paragraphIndex": 14,
+      "startSec": 79.98,
+      "endSec": 83.74,
+      "text": "After the packing demonstration, Mia asks about routine cleaning."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s29",
+      "index": 29,
+      "paragraphIndex": 14,
+      "startSec": 84.12,
+      "endSec": 87.9,
+      "text": "Mr Peng calls the product worker back to explain the current instructions."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s30",
+      "index": 30,
+      "paragraphIndex": 14,
+      "startSec": 88.14,
+      "endSec": 90.92,
+      "text": "They use the written guide and point to the relevant pieces."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s31",
+      "index": 31,
+      "paragraphIndex": 15,
+      "startSec": 91.22,
+      "endSec": 93.76,
+      "text": "Mia asks him to repeat one part more slowly."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s32",
+      "index": 32,
+      "paragraphIndex": 15,
+      "startSec": 93.94,
+      "endSec": 98.24,
+      "text": "She would rather ask now than turn an uncertain note into a buyer's answer later."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s33",
+      "index": 33,
+      "paragraphIndex": 16,
+      "startSec": 98.5,
+      "endSec": 99.36,
+      "text": "Isabel waits."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s34",
+      "index": 34,
+      "paragraphIndex": 16,
+      "startSec": 99.54,
+      "endSec": 103.62,
+      "text": "Then she asks whether replacement parts can be identified from the same guide."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s35",
+      "index": 35,
+      "paragraphIndex": 17,
+      "startSec": 103.82,
+      "endSec": 106.08,
+      "text": "Mr Peng shows them the part references."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s36",
+      "index": 36,
+      "paragraphIndex": 17,
+      "startSec": 106.54,
+      "endSec": 111.22,
+      "text": "Availability and cost will need checking when a replacement is actually requested."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s37",
+      "index": 37,
+      "paragraphIndex": 17,
+      "startSec": 111.46,
+      "endSec": 115.18,
+      "text": "He does not promise that every item will always be waiting on a shelf."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s38",
+      "index": 38,
+      "paragraphIndex": 18,
+      "startSec": 115.44,
+      "endSec": 117.88,
+      "text": "Mia likes the answer better than a quick yes."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s39",
+      "index": 39,
+      "paragraphIndex": 19,
+      "startSec": 118.28,
+      "endSec": 119.9,
+      "text": "Leo glances at the clock."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s40",
+      "index": 40,
+      "paragraphIndex": 19,
+      "startSec": 120.14,
+      "endSec": 124.8,
+      "text": "Their time at Lumen is limited, and the other visitor still wants to see the packing area."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s41",
+      "index": 41,
+      "paragraphIndex": 20,
+      "startSec": 125.02,
+      "endSec": 127.18,
+      "text": "Mia closes her main question page."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s42",
+      "index": 42,
+      "paragraphIndex": 20,
+      "startSec": 127.62,
+      "endSec": 131.14,
+      "text": "She has one short section left for the new product Ronan noticed."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s43",
+      "index": 43,
+      "paragraphIndex": 21,
+      "startSec": 131.38,
+      "endSec": 133.84,
+      "text": "The factory has a related item on display."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s44",
+      "index": 44,
+      "paragraphIndex": 21,
+      "startSec": 134.04,
+      "endSec": 137.38,
+      "text": "Mr Peng explains its intended use and the choices available."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s45",
+      "index": 45,
+      "paragraphIndex": 21,
+      "startSec": 137.52,
+      "endSec": 141.44,
+      "text": "The picture had made the whole range seem very close to what Riverlight already knew."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s46",
+      "index": 46,
+      "paragraphIndex": 22,
+      "startSec": 141.7,
+      "endSec": 143.98,
+      "text": "At the table, the differences are easier to see."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s47",
+      "index": 47,
+      "paragraphIndex": 22,
+      "startSec": 144.2,
+      "endSec": 147.32,
+      "text": "The supplied pieces and service questions are not the same."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s48",
+      "index": 48,
+      "paragraphIndex": 23,
+      "startSec": 147.56,
+      "endSec": 149.26,
+      "text": "“Can we put it on your next list?”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s49",
+      "index": 49,
+      "paragraphIndex": 23,
+      "startSec": 149.68,
+      "endSec": 150.8,
+      "text": "Mr Peng asks."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s50",
+      "index": 50,
+      "paragraphIndex": 24,
+      "startSec": 151.0,
+      "endSec": 151.58,
+      "text": "“Not yet,”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s51",
+      "index": 51,
+      "paragraphIndex": 24,
+      "startSec": 151.58,
+      "endSec": 152.22,
+      "text": "Mia says."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s52",
+      "index": 52,
+      "paragraphIndex": 24,
+      "startSec": 152.38,
+      "endSec": 154.46,
+      "text": "“Please send the current information first.”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s53",
+      "index": 53,
+      "paragraphIndex": 25,
+      "startSec": 154.62,
+      "endSec": 155.68,
+      "text": "She wants to learn more."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s54",
+      "index": 54,
+      "paragraphIndex": 25,
+      "startSec": 155.68,
+      "endSec": 158.72,
+      "text": "She does not yet know enough to give a buyer a firm answer about it."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s55",
+      "index": 55,
+      "paragraphIndex": 26,
+      "startSec": 158.8,
+      "endSec": 161.1,
+      "text": "Mr Peng agrees and writes her request down."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s56",
+      "index": 56,
+      "paragraphIndex": 26,
+      "startSec": 161.2,
+      "endSec": 164.72,
+      "text": "The conversation moves on without anger or a lost friendship."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s57",
+      "index": 57,
+      "paragraphIndex": 27,
+      "startSec": 164.84,
+      "endSec": 167.4,
+      "text": "As they leave the room, Isabel walks beside her."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s58",
+      "index": 58,
+      "paragraphIndex": 28,
+      "startSec": 167.66,
+      "endSec": 170.62,
+      "text": "“I expected you to ask for the whole range,” she says."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s59",
+      "index": 59,
+      "paragraphIndex": 29,
+      "startSec": 171.06,
+      "endSec": 173.6,
+      "text": "“My husband hoped I would bring home a little more of it.”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s60",
+      "index": 60,
+      "paragraphIndex": 30,
+      "startSec": 173.88,
+      "endSec": 174.54,
+      "text": "“And will you?”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s61",
+      "index": 61,
+      "paragraphIndex": 31,
+      "startSec": 174.7,
+      "endSec": 175.44,
+      "text": "“Information."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s62",
+      "index": 62,
+      "paragraphIndex": 31,
+      "startSec": 175.44,
+      "endSec": 176.84,
+      "text": "That is lighter than stock.”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s63",
+      "index": 63,
+      "paragraphIndex": 32,
+      "startSec": 177.12,
+      "endSec": 177.98,
+      "text": "Isabel laughs."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s64",
+      "index": 64,
+      "paragraphIndex": 32,
+      "startSec": 177.98,
+      "endSec": 180.22,
+      "text": "She puts her own catalogue under one arm."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s65",
+      "index": 65,
+      "paragraphIndex": 33,
+      "startSec": 180.4,
+      "endSec": 182.0,
+      "text": "“I need that rule for my bag.”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s66",
+      "index": 66,
+      "paragraphIndex": 34,
+      "startSec": 182.1,
+      "endSec": 183.92,
+      "text": "They eat a quick lunch near the factory."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s67",
+      "index": 67,
+      "paragraphIndex": 34,
+      "startSec": 184.1,
+      "endSec": 188.06,
+      "text": "Mia's meal costs twenty-four yuan, which she pays from the travel cash."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s68",
+      "index": 68,
+      "paragraphIndex": 34,
+      "startSec": 188.26,
+      "endSec": 191.88,
+      "text": "Isabel wants to know how Riverlight handles questions after a sale."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s69",
+      "index": 69,
+      "paragraphIndex": 35,
+      "startSec": 192.22,
+      "endSec": 195.5,
+      "text": "Mia explains their present size and Jade's export role."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s70",
+      "index": 70,
+      "paragraphIndex": 35,
+      "startSec": 195.64,
+      "endSec": 200.34,
+      "text": "They work with a limited range and check the actual version and destination before a firm offer."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s71",
+      "index": 71,
+      "paragraphIndex": 36,
+      "startSec": 200.58,
+      "endSec": 201.72,
+      "text": "“Send me your details,”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s72",
+      "index": 72,
+      "paragraphIndex": 36,
+      "startSec": 201.76,
+      "endSec": 202.62,
+      "text": "Isabel says."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s73",
+      "index": 73,
+      "paragraphIndex": 36,
+      "startSec": 202.82,
+      "endSec": 204.38,
+      "text": "“I want to read them when I am home.”"
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s74",
+      "index": 74,
+      "paragraphIndex": 37,
+      "startSec": 204.64,
+      "endSec": 206.1,
+      "text": "Mia gives her the company card."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s75",
+      "index": 75,
+      "paragraphIndex": 37,
+      "startSec": 206.36,
+      "endSec": 209.82,
+      "text": "Isabel gives one back and writes a direct email address on it."
+    },
+    {
+      "id": "vol-6/013-What-Comes-in-the-Box-s76",
+      "index": 76,
+      "paragraphIndex": 38,
+      "startSec": 210.02,
+      "endSec": 213.56,
+      "text": "Mia puts it inside her question folder before reaching for her tea."
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-6/013-What-Comes-in-the-Box.mp3",
+  "audioDurationSec": 213.762,
+  "alignmentSource": {
+    "audioSha256": "fe03fb0a36dcfb48b95a0b959c4986ae5f43c6a17d8ad2e4a7307cd6b331ce60",
+    "textSha256": "2ff585bd880790271685d8e6829435d4582730504703da265cef6ef5fd1ad7d5",
+    "spokenTokensSha256": "e7bb30c632a904b2cf3f3e69350876c98f67be626c43500970fe22300c3d5484"
+  }
+}

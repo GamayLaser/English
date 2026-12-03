@@ -30,6 +30,7 @@ export type NovelCue = {
   startSec: number;
   endSec: number;
   text: string;
+  paragraphIndex?: number;
 };
 
 export type NovelChapterContent = {
@@ -43,7 +44,8 @@ export type NovelChapterContent = {
   audioUrl?: string;
   audioDurationSec?: number;
   alignment?: string;
-  /** One cue per story paragraph, in the same order. */
+  cueGranularity?: "sentence";
+  /** Paragraph cues by default; sentence cues opt in through cueGranularity. */
   cues?: NovelCue[];
 };
 
@@ -52,13 +54,15 @@ export const DEFAULT_NOVEL_CHAPTER_ID = "vol-1/001-The-Red-Bike";
 const LAST_NOVEL_CHAPTER_KEY = "english:last-novel-chapter-v1";
 const NOVEL_FONT_IDX_KEY = "english:novel-font-idx-v1";
 const NOVEL_RATE_KEY = "english:novel-rate-v1";
-const NOVEL_INDEX_CACHE_KEY = "novel:index-cache-v2";
-const NOVEL_LAST_CHAPTER_CACHE_KEY = "novel:last-chapter-cache-v1";
+const NOVEL_INDEX_CACHE_KEY = "novel:index-cache-v3";
+const NOVEL_LAST_CHAPTER_CACHE_KEY = "novel:last-chapter-cache-v2";
 const CHAPTER_CACHE = new Map<string, NovelChapterContent>();
 const CHAPTER_PROMISES = new Map<string, Promise<NovelChapterContent>>();
+// Bust HTTP caches together with the revised text and matching audio timelines.
+const NOVEL_DATA_REVISION = "20261203-56-precision";
 let indexCache: NovelIndex | null = null;
 let indexPromise: Promise<NovelIndex> | null = null;
-const BOOK_CHAPTER_PREFIX = /^Book (?:One|Two|Three|Four|Five) · Chapter \d+:\s*/i;
+const BOOK_CHAPTER_PREFIX = /^Book (?:One|Two|Three|Four|Five|Six) · Chapter \d+:\s*/i;
 
 const ENGLISH_VOLUME_NAMES: Record<string, string> = {
   "vol-1": "Book One · The Red Bike",
@@ -66,6 +70,7 @@ const ENGLISH_VOLUME_NAMES: Record<string, string> = {
   "vol-3": "Book Three · Leaving River Street",
   "vol-4": "Book Four · No Way Back",
   "vol-5": "Book Five · Our Own Home",
+  "vol-6": "Book Six",
 };
 
 function stripBookChapterPrefix(title: string): string {
@@ -130,13 +135,13 @@ export async function loadNovelIndex(): Promise<NovelIndex> {
   if (indexCache) return indexCache;
   if (!indexPromise) {
     indexPromise = (async () => {
-      const res = await fetch("/novel-data/index.json");
+      const res = await fetch(`/novel-data/index.json?v=${NOVEL_DATA_REVISION}`);
       if (!res.ok) throw new Error("无法加载小说目录");
       const data = (await res.json()) as NovelIndex;
       const volumes = await Promise.all(data.volumes.map(async (volume) => {
         if (volume.chapters?.length) return volume;
         if (!volume.file) return { ...volume, chapters: [] };
-        const fileRes = await fetch(`/novel-data/${volume.file}`);
+        const fileRes = await fetch(`/novel-data/${volume.file}?v=${NOVEL_DATA_REVISION}`);
         if (!fileRes.ok) throw new Error("无法加载分册目录");
         const body = (await fileRes.json()) as { chapters?: NovelChapterMeta[] };
         return { ...volume, chapters: body.chapters ?? [] };
@@ -171,7 +176,7 @@ export async function loadNovelChapter(file: string): Promise<NovelChapterConten
   if (cached) return cached;
   let pending = CHAPTER_PROMISES.get(file);
   if (!pending) {
-    pending = fetch(`/novel-data/chapters/${file}`)
+    pending = fetch(`/novel-data/chapters/${file}?v=${NOVEL_DATA_REVISION}`)
       .then(async (res) => {
         if (!res.ok) throw new Error("无法加载章节内容");
         const data = (await res.json()) as NovelChapterContent;

@@ -1,0 +1,603 @@
+{
+  "id": "vol-6/068-A-Room-for-the-Day",
+  "volumeId": "vol-6",
+  "title": "Book Six · Chapter 068: A Room for the Day",
+  "wordCount": 661,
+  "story": "Mia loses the same sentence three times on Wednesday afternoon.\n\nThe buyer's question is open on the screen. Nora needs help with a sleeve, the fixed telephone rings, and Ronan asks where the latest supplier reply has been saved.\n\nNone of these things is unusual. Together, they use up the small space Mia had for thinking.\n\nShe takes her hands from the keyboard.\n\n“I need twenty minutes.”\n\nRonan looks up.\n\n“For this answer. Then I want us to talk about the room.”\n\nHe takes the telephone message and brings Nora into the living room. He has already finished the urgent part of his own task.\n\nMia closes the door and reads the buyer's actual question again.\n\nThis time, she writes the answer she meant to write. The product detail is clear, and Ronan can check the final English later.\n\nWhen she comes out, Nora has put several blocks inside a bowl. Ronan is sitting beside her without trying to improve the arrangement.\n\nMia sits on the sofa.\n\n“I do not want her whole home to be the place beside our office.”\n\nHe follows her look toward the workroom.\n\nThe second computer helped. The phone helped. Neither gave them another room or an extra quiet hour.\n\nThey walk through the current spaces together. The workroom holds the company table, equipment, and papers. Elsewhere, family things move whenever work needs a corner.\n\nMia's drawing folder can be put away quickly. That has made it easy to put away too often.\n\nRonan touches the closed folder.\n\n“What would you do with this room if the work moved?”\n\n“Leave a picture out until I am ready to finish it.”\n\n“And Nora?”\n\n“Give her space where she does not have to wait for a call to end.”\n\nHe considers his own wish. He wants to finish at the end of a workday and actually come home. Even on good evenings, he can feel the open page through the wall.\n\nMia does not ask him to give up the business they built here. She wants its next place to give their family a real change too.\n\nThey agree to investigate a small separate office. First, they need current prices, travel times, and a full list of costs.\n\nMia also wants a journey short enough to leave time for their daughter. She does not want an office that takes the best part of the evening before anyone reaches home. Ronan adds the bus routes and actual walking distance to the questions. A room can look close on a small map and feel far away after a long working day.\n\nRonan writes the questions down. He stops before searching for the largest window in every building nearby.\n\n“Enough space for the work,” Mia says.\n\n“And a door we can leave through.”\n\nShe smiles. “That would be a useful feature.”\n\nThe following day, he takes Nora out while Mia has an hour with her drawings. Their daughter is interested in a puddle after the rain.\n\nRonan keeps her beside him and shows her the sky reflected in the water.\n\nNora looks up at the real sky, then down again. She tries to touch the reflected light with one careful finger.\n\nHe lets her look. There is nowhere they need to be at the end of the minute.\n\nWhen they come home, Mia has left a picture on the table to dry. It stays there after tea.\n\nRonan moves their cups to another space rather than asking her to clear it.\n\nThat evening, they finish the buyer's reply together. Mia's explanation needs only one small English change.\n\nThey send it, close the workroom, and return to the drawing.\n\nNora points to a blue patch and says the colour correctly.\n\nMia kneels beside her.\n\n“Yes. Blue.”\n\nRonan says it too. Nora gives him a patient look, as if he has learned something she already knew.\n\nHe makes his voice serious. “Thank you.”\n\nMia laughs, and the picture remains on the table overnight.",
+  "studyGuide": "## 词句提示\n\nsleeve＝衣袖；reflected＝反射出来的；puddle＝水洼；investigate＝实地了解、调查。\n\n## 理解问题\n\n1. Mia要求的不只是二十分钟，还包括怎样的家庭变化？\n2. 夫妻目前对独立办公室做出什么决定，哪些尚需调查？\n\n## 读句子\n\n**Mia kneels beside her.**\n\n拆开看：Mia / kneels / beside her.\n\nMia在女儿身旁跪下来。",
+  "cues": [
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 3.04,
+      "endSec": 6.92,
+      "text": "Mia loses the same sentence three times on Wednesday afternoon."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 7.48,
+      "endSec": 10.02,
+      "text": "The buyer's question is open on the screen."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 10.6,
+      "endSec": 18.62,
+      "text": "Nora needs help with a sleeve, the fixed telephone rings, and Ronan asks where the latest supplier reply has been saved."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s3",
+      "index": 3,
+      "paragraphIndex": 2,
+      "startSec": 19.2,
+      "endSec": 21.06,
+      "text": "None of these things is unusual."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s4",
+      "index": 4,
+      "paragraphIndex": 2,
+      "startSec": 21.38,
+      "endSec": 25.0,
+      "text": "Together, they use up the small space Mia had for thinking."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s5",
+      "index": 5,
+      "paragraphIndex": 3,
+      "startSec": 25.48,
+      "endSec": 27.3,
+      "text": "She takes her hands from the keyboard."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s6",
+      "index": 6,
+      "paragraphIndex": 4,
+      "startSec": 27.78,
+      "endSec": 29.06,
+      "text": "“I need twenty minutes.”"
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s7",
+      "index": 7,
+      "paragraphIndex": 5,
+      "startSec": 29.5,
+      "endSec": 30.54,
+      "text": "Ronan looks up."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s8",
+      "index": 8,
+      "paragraphIndex": 6,
+      "startSec": 30.88,
+      "endSec": 31.84,
+      "text": "“For this answer."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s9",
+      "index": 9,
+      "paragraphIndex": 6,
+      "startSec": 32.2,
+      "endSec": 34.06,
+      "text": "Then I want us to talk about the room.”"
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s10",
+      "index": 10,
+      "paragraphIndex": 7,
+      "startSec": 34.6,
+      "endSec": 38.46,
+      "text": "He takes the telephone message and brings Nora into the living room."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s11",
+      "index": 11,
+      "paragraphIndex": 7,
+      "startSec": 38.86,
+      "endSec": 41.86,
+      "text": "He has already finished the urgent part of his own task."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s12",
+      "index": 12,
+      "paragraphIndex": 8,
+      "startSec": 42.4,
+      "endSec": 46.32,
+      "text": "Mia closes the door and reads the buyer's actual question again."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s13",
+      "index": 13,
+      "paragraphIndex": 9,
+      "startSec": 46.9,
+      "endSec": 50.06,
+      "text": "This time, she writes the answer she meant to write."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s14",
+      "index": 14,
+      "paragraphIndex": 9,
+      "startSec": 50.46,
+      "endSec": 55.02,
+      "text": "The product detail is clear, and Ronan can check the final English later."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s15",
+      "index": 15,
+      "paragraphIndex": 10,
+      "startSec": 55.5,
+      "endSec": 59.32,
+      "text": "When she comes out, Nora has put several blocks inside a bowl."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s16",
+      "index": 16,
+      "paragraphIndex": 10,
+      "startSec": 59.9,
+      "endSec": 63.56,
+      "text": "Ronan is sitting beside her without trying to improve the arrangement."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s17",
+      "index": 17,
+      "paragraphIndex": 11,
+      "startSec": 63.98,
+      "endSec": 65.54,
+      "text": "Mia sits on the sofa."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s18",
+      "index": 18,
+      "paragraphIndex": 12,
+      "startSec": 66.0,
+      "endSec": 69.06,
+      "text": "“I do not want her whole home to be the place beside our office.”"
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s19",
+      "index": 19,
+      "paragraphIndex": 13,
+      "startSec": 69.54,
+      "endSec": 71.58,
+      "text": "He follows her look toward the workroom."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s20",
+      "index": 20,
+      "paragraphIndex": 14,
+      "startSec": 71.96,
+      "endSec": 73.46,
+      "text": "The second computer helped."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s21",
+      "index": 21,
+      "paragraphIndex": 14,
+      "startSec": 73.84,
+      "endSec": 74.9,
+      "text": "The phone helped."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s22",
+      "index": 22,
+      "paragraphIndex": 14,
+      "startSec": 75.36,
+      "endSec": 78.5,
+      "text": "Neither gave them another room or an extra quiet hour."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s23",
+      "index": 23,
+      "paragraphIndex": 15,
+      "startSec": 78.94,
+      "endSec": 81.04,
+      "text": "They walk through the current spaces together."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s24",
+      "index": 24,
+      "paragraphIndex": 15,
+      "startSec": 81.44,
+      "endSec": 85.36,
+      "text": "The workroom holds the company table, equipment, and papers."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s25",
+      "index": 25,
+      "paragraphIndex": 15,
+      "startSec": 86.0,
+      "endSec": 89.6,
+      "text": "Elsewhere, family things move whenever work needs a corner."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s26",
+      "index": 26,
+      "paragraphIndex": 16,
+      "startSec": 90.16,
+      "endSec": 92.6,
+      "text": "Mia's drawing folder can be put away quickly."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s27",
+      "index": 27,
+      "paragraphIndex": 16,
+      "startSec": 93.02,
+      "endSec": 95.66,
+      "text": "That has made it easy to put away too often."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s28",
+      "index": 28,
+      "paragraphIndex": 17,
+      "startSec": 96.14,
+      "endSec": 98.04,
+      "text": "Ronan touches the closed folder."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s29",
+      "index": 29,
+      "paragraphIndex": 18,
+      "startSec": 98.52,
+      "endSec": 101.0,
+      "text": "“What would you do with this room if the work moved?”"
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s30",
+      "index": 30,
+      "paragraphIndex": 19,
+      "startSec": 101.44,
+      "endSec": 104.1,
+      "text": "“Leave a picture out until I am ready to finish it.”"
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s31",
+      "index": 31,
+      "paragraphIndex": 20,
+      "startSec": 104.62,
+      "endSec": 105.28,
+      "text": "“And Nora?”"
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s32",
+      "index": 32,
+      "paragraphIndex": 21,
+      "startSec": 105.72,
+      "endSec": 109.1,
+      "text": "“Give her space where she does not have to wait for a call to end.”"
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s33",
+      "index": 33,
+      "paragraphIndex": 22,
+      "startSec": 109.6,
+      "endSec": 111.14,
+      "text": "He considers his own wish."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s34",
+      "index": 34,
+      "paragraphIndex": 22,
+      "startSec": 111.64,
+      "endSec": 115.12,
+      "text": "He wants to finish at the end of a workday and actually come home."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s35",
+      "index": 35,
+      "paragraphIndex": 22,
+      "startSec": 115.74,
+      "endSec": 119.86,
+      "text": "Even on good evenings, he can feel the open page through the wall."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s36",
+      "index": 36,
+      "paragraphIndex": 23,
+      "startSec": 120.36,
+      "endSec": 123.34,
+      "text": "Mia does not ask him to give up the business they built here."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s37",
+      "index": 37,
+      "paragraphIndex": 23,
+      "startSec": 123.76,
+      "endSec": 127.34,
+      "text": "She wants its next place to give their family a real change too."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s38",
+      "index": 38,
+      "paragraphIndex": 24,
+      "startSec": 127.86,
+      "endSec": 131.06,
+      "text": "They agree to investigate a small separate office."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s39",
+      "index": 39,
+      "paragraphIndex": 24,
+      "startSec": 131.68,
+      "endSec": 137.14,
+      "text": "First, they need current prices, travel times, and a full list of costs."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s40",
+      "index": 40,
+      "paragraphIndex": 25,
+      "startSec": 137.7,
+      "endSec": 141.28,
+      "text": "Mia also wants a journey short enough to leave time for their daughter."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s41",
+      "index": 41,
+      "paragraphIndex": 25,
+      "startSec": 141.78,
+      "endSec": 146.78,
+      "text": "She does not want an office that takes the best part of the evening before anyone reaches home."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s42",
+      "index": 42,
+      "paragraphIndex": 25,
+      "startSec": 147.26,
+      "endSec": 151.28,
+      "text": "Ronan adds the bus routes and actual walking distance to the questions."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s43",
+      "index": 43,
+      "paragraphIndex": 25,
+      "startSec": 151.86,
+      "endSec": 156.82,
+      "text": "A room can look close on a small map and feel far away after a long working day."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s44",
+      "index": 44,
+      "paragraphIndex": 26,
+      "startSec": 157.44,
+      "endSec": 159.3,
+      "text": "Ronan writes the questions down."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s45",
+      "index": 45,
+      "paragraphIndex": 26,
+      "startSec": 159.74,
+      "endSec": 163.92,
+      "text": "He stops before searching for the largest window in every building nearby."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s46",
+      "index": 46,
+      "paragraphIndex": 27,
+      "startSec": 164.62,
+      "endSec": 165.94,
+      "text": "“Enough space for the work,”"
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s47",
+      "index": 47,
+      "paragraphIndex": 27,
+      "startSec": 166.1,
+      "endSec": 166.76,
+      "text": "Mia says."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s48",
+      "index": 48,
+      "paragraphIndex": 28,
+      "startSec": 167.14,
+      "endSec": 168.76,
+      "text": "“And a door we can leave through.”"
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s49",
+      "index": 49,
+      "paragraphIndex": 29,
+      "startSec": 169.18,
+      "endSec": 170.1,
+      "text": "She smiles."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s50",
+      "index": 50,
+      "paragraphIndex": 29,
+      "startSec": 170.58,
+      "endSec": 172.04,
+      "text": "“That would be a useful feature.”"
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s51",
+      "index": 51,
+      "paragraphIndex": 30,
+      "startSec": 172.46,
+      "endSec": 176.86,
+      "text": "The following day, he takes Nora out while Mia has an hour with her drawings."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s52",
+      "index": 52,
+      "paragraphIndex": 30,
+      "startSec": 177.4,
+      "endSec": 180.32,
+      "text": "Their daughter is interested in a puddle after the rain."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s53",
+      "index": 53,
+      "paragraphIndex": 31,
+      "startSec": 180.96,
+      "endSec": 185.02,
+      "text": "Ronan keeps her beside him and shows her the sky reflected in the water."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s54",
+      "index": 54,
+      "paragraphIndex": 32,
+      "startSec": 185.7,
+      "endSec": 188.84,
+      "text": "Nora looks up at the real sky, then down again."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s55",
+      "index": 55,
+      "paragraphIndex": 32,
+      "startSec": 189.34,
+      "endSec": 192.78,
+      "text": "She tries to touch the reflected light with one careful finger."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s56",
+      "index": 56,
+      "paragraphIndex": 33,
+      "startSec": 193.12,
+      "endSec": 194.02,
+      "text": "He lets her look."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s57",
+      "index": 57,
+      "paragraphIndex": 33,
+      "startSec": 194.52,
+      "endSec": 197.0,
+      "text": "There is nowhere they need to be at the end of the minute."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s58",
+      "index": 58,
+      "paragraphIndex": 34,
+      "startSec": 197.36,
+      "endSec": 200.88,
+      "text": "When they come home, Mia has left a picture on the table to dry."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s59",
+      "index": 59,
+      "paragraphIndex": 34,
+      "startSec": 201.42,
+      "endSec": 202.88,
+      "text": "It stays there after tea."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s60",
+      "index": 60,
+      "paragraphIndex": 35,
+      "startSec": 203.48,
+      "endSec": 207.52,
+      "text": "Ronan moves their cups to another space rather than asking her to clear it."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s61",
+      "index": 61,
+      "paragraphIndex": 36,
+      "startSec": 208.1,
+      "endSec": 211.0,
+      "text": "That evening, they finish the buyer's reply together."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s62",
+      "index": 62,
+      "paragraphIndex": 36,
+      "startSec": 211.52,
+      "endSec": 215.26,
+      "text": "Mia's explanation needs only one small English change."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s63",
+      "index": 63,
+      "paragraphIndex": 37,
+      "startSec": 215.7,
+      "endSec": 219.42,
+      "text": "They send it, close the workroom, and return to the drawing."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s64",
+      "index": 64,
+      "paragraphIndex": 38,
+      "startSec": 220.1,
+      "endSec": 223.2,
+      "text": "Nora points to a blue patch and says the colour correctly."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s65",
+      "index": 65,
+      "paragraphIndex": 39,
+      "startSec": 223.7,
+      "endSec": 225.08,
+      "text": "Mia kneels beside her."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s66",
+      "index": 66,
+      "paragraphIndex": 40,
+      "startSec": 225.48,
+      "endSec": 225.98,
+      "text": "“Yes."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s67",
+      "index": 67,
+      "paragraphIndex": 40,
+      "startSec": 226.34,
+      "endSec": 226.84,
+      "text": "Blue.”"
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s68",
+      "index": 68,
+      "paragraphIndex": 41,
+      "startSec": 227.24,
+      "endSec": 228.42,
+      "text": "Ronan says it too."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s69",
+      "index": 69,
+      "paragraphIndex": 41,
+      "startSec": 228.98,
+      "endSec": 232.88,
+      "text": "Nora gives him a patient look, as if he has learned something she already knew."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s70",
+      "index": 70,
+      "paragraphIndex": 42,
+      "startSec": 233.22,
+      "endSec": 234.78,
+      "text": "He makes his voice serious."
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s71",
+      "index": 71,
+      "paragraphIndex": 42,
+      "startSec": 235.38,
+      "endSec": 236.0,
+      "text": "“Thank you.”"
+    },
+    {
+      "id": "vol-6/068-A-Room-for-the-Day-s72",
+      "index": 72,
+      "paragraphIndex": 43,
+      "startSec": 236.54,
+      "endSec": 239.88,
+      "text": "Mia laughs, and the picture remains on the table overnight."
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-6/068-A-Room-for-the-Day.mp3",
+  "audioDurationSec": 240.158,
+  "alignmentSource": {
+    "audioSha256": "ed5d695e153aafe41c9df92197d122e40e69108d6345fd501e75c6078f850a4d",
+    "textSha256": "01aa024b146a469326a7093933b5a82f74153fea8c55c2499d9479c2bff37ad5",
+    "spokenTokensSha256": "e0d98dfc56936bdbd6aa7cf728c7be73b91697654b9e065aff2fe791b17e98b9"
+  }
+}

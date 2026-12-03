@@ -19,3 +19,5 @@ local-media/novels/
 *.log
 *.log.err
 *.tsbuildinfo
+__pycache__/
+*.py[cod]

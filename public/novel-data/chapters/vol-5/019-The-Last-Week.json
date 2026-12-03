@@ -1,1 +1,619 @@
-{"id":"vol-5/019-The-Last-Week","volumeId":"vol-5","title":"Book Five · Chapter 19: The Last Week","wordCount":610,"story":"On Monday of Ronan's last week, the driver at Clearwater's gate asks him to hold the door.\n\nRonan holds it while a small cart rolls through. One wheel makes the same tired noise it made last month.\n\n“Still here?” the driver says.\n\n“Until Friday.”\n\n“Good. Hold it a little longer.”\n\nThere is another cart behind the first.\n\nAt his desk, Ronan opens the day's messages. Ben is already speaking to one of the buyers whose work he has taken over. Across the room, Mia and Eva are looking at a factory visit plan.\n\nRonan hangs his bag in its usual place. He has a final set of replies to check and two small tasks to finish. He starts with the one that needs an answer before lunch.\n\nThe morning passes quickly.\n\nAt noon, Eva asks whether he wants noodles with the others. He begins to say he has work, then looks at the clock.\n\nThe reply has gone. Nobody is waiting beside his desk.\n\n“Yes,” he says. “I would.”\n\nThey sit at the shop where the server knows which bowl Ben usually wants. Mia moves a chair to let another customer pass, then sits beside Eva. Ronan takes the place opposite them.\n\nEva has a parcel with her. She sets it carefully on an empty chair.\n\n“A machine part?” Ronan asks.\n\n“A wedding present for my friend. Please do not drop it into the soup.”\n\n“Will there be a big party?” Mia asks.\n\n“A family lunch. She wanted something small. Her mother keeps finding more people for the table.”\n\nThey laugh. Eva describes the latest family argument over chairs. Nobody at the table can agree how many chairs a small lunch needs.\n\nBen looks at Ronan.\n\n“You could lend her one of your tables.”\n\n“We have only just stopped carrying tables,” Ronan says.\n\nMia puts a hand over her eyes.\n\n“Do not make him picture it.”\n\nThe noodles arrive. For a while, everyone is busy with hot bowls and the sauce in the middle of the table.\n\nRonan watches Mia listen to Eva. She asks about the friend, then tells Eva something that makes both women laugh. They have conversations he does not need to join.\n\nHe turns toward Ben and asks about the family trip Ben mentioned earlier that morning. Ben shows him the train times on a folded paper. He is looking forward to two days without the office telephone.\n\nBack at work, Mia takes the parcel into a cupboard so it will stay clear of deliveries. Eva goes to make a call. Ben asks Ronan one last question about an older file, and they find the answer together.\n\nOn Thursday evening, Ronan clears his personal things from the desk drawer.\n\nThere is a book, an old food-shop receipt, and a clean pair of socks in a bag. He cannot remember when he left the socks there.\n\nMia looks over his shoulder.\n\n“Emergency office equipment?”\n\n“Very useful in wet weather.”\n\n“Have you ever used them?”\n\n“I was waiting for an emergency.”\n\nShe laughs and gives him his empty lunch box.\n\nHe leaves the company papers in their marked places. The work drawer will be checked with Ben tomorrow. His own bag is lighter than he expected.\n\nBefore going, he walks to the product room. Eva is closing a cupboard. He thanks her for the times she found the right version when he brought her the wrong one.\n\n“Not every time,” she says.\n\n“Enough times.”\n\nShe smiles and switches off the light.\n\nAt the gate, Mia takes his arm. They walk toward the bus stop with his bag between them, and she asks what he wants for supper tomorrow.","studyGuide":"## 词句提示\n\nopposite＝在对面；parcel＝包裹；emergency＝紧急情况；version＝版本。\n\n## 理解问题\n\n1. 最后一个工作周里，同事们仍有哪些自己的工作和生活？Ronan有没有把他们的日常全变成自己的告别活动？\n2. Ronan清走了哪些私人物品，留下哪些东西？正式交接和最后工作日是否已经在本章完成？\n\n## 读句子\n\n**They have conversations he does not need to join.**\n\n拆开看：They have conversations / he does not need to join.\n\n她们有自己的谈话／不需要他每次都参与。","estimatedMinutes":5,"volumeTitle":"第五卷 · 我们自己的家","chapterIndex":19}
+{
+  "id": "vol-5/019-The-Last-Week",
+  "volumeId": "vol-5",
+  "title": "Book Five · Chapter 19: The Last Week",
+  "wordCount": 610,
+  "story": "On Monday of Ronan's last week, the driver at Clearwater's gate asks him to hold the door.\n\nRonan holds it while a small cart rolls through. One wheel makes the same tired noise it made last month.\n\n“Still here?” the driver says.\n\n“Until Friday.”\n\n“Good. Hold it a little longer.”\n\nThere is another cart behind the first.\n\nAt his desk, Ronan opens the day's messages. Ben is already speaking to one of the buyers whose work he has taken over. Across the room, Mia and Eva are looking at a factory visit plan.\n\nRonan hangs his bag in its usual place. He has a final set of replies to check and two small tasks to finish. He starts with the one that needs an answer before lunch.\n\nThe morning passes quickly.\n\nAt noon, Eva asks whether he wants noodles with the others. He begins to say he has work, then looks at the clock.\n\nThe reply has gone. Nobody is waiting beside his desk.\n\n“Yes,” he says. “I would.”\n\nThey sit at the shop where the server knows which bowl Ben usually wants. Mia moves a chair to let another customer pass, then sits beside Eva. Ronan takes the place opposite them.\n\nEva has a parcel with her. She sets it carefully on an empty chair.\n\n“A machine part?” Ronan asks.\n\n“A wedding present for my friend. Please do not drop it into the soup.”\n\n“Will there be a big party?” Mia asks.\n\n“A family lunch. She wanted something small. Her mother keeps finding more people for the table.”\n\nThey laugh. Eva describes the latest family argument over chairs. Nobody at the table can agree how many chairs a small lunch needs.\n\nBen looks at Ronan.\n\n“You could lend her one of your tables.”\n\n“We have only just stopped carrying tables,” Ronan says.\n\nMia puts a hand over her eyes.\n\n“Do not make him picture it.”\n\nThe noodles arrive. For a while, everyone is busy with hot bowls and the sauce in the middle of the table.\n\nRonan watches Mia listen to Eva. She asks about the friend, then tells Eva something that makes both women laugh. They have conversations he does not need to join.\n\nHe turns toward Ben and asks about the family trip Ben mentioned earlier that morning. Ben shows him the train times on a folded paper. He is looking forward to two days without the office telephone.\n\nBack at work, Mia takes the parcel into a cupboard so it will stay clear of deliveries. Eva goes to make a call. Ben asks Ronan one last question about an older file, and they find the answer together.\n\nOn Thursday evening, Ronan clears his personal things from the desk drawer.\n\nThere is a book, an old food-shop receipt, and a clean pair of socks in a bag. He cannot remember when he left the socks there.\n\nMia looks over his shoulder.\n\n“Emergency office equipment?”\n\n“Very useful in wet weather.”\n\n“Have you ever used them?”\n\n“I was waiting for an emergency.”\n\nShe laughs and gives him his empty lunch box.\n\nHe leaves the company papers in their marked places. The work drawer will be checked with Ben tomorrow. His own bag is lighter than he expected.\n\nBefore going, he walks to the product room. Eva is closing a cupboard. He thanks her for the times she found the right version when he brought her the wrong one.\n\n“Not every time,” she says.\n\n“Enough times.”\n\nShe smiles and switches off the light.\n\nAt the gate, Mia takes his arm. They walk toward the bus stop with his bag between them, and she asks what he wants for supper tomorrow.",
+  "studyGuide": "## 词句提示\n\nopposite＝在对面；parcel＝包裹；emergency＝紧急情况；version＝版本。\n\n## 理解问题\n\n1. 最后一个工作周里，同事们仍有哪些自己的工作和生活？Ronan有没有把他们的日常全变成自己的告别活动？\n2. Ronan清走了哪些私人物品，留下哪些东西？正式交接和最后工作日是否已经在本章完成？\n\n## 读句子\n\n**They have conversations he does not need to join.**\n\n拆开看：They have conversations / he does not need to join.\n\n她们有自己的谈话／不需要他每次都参与。",
+  "cues": [
+    {
+      "id": "vol-5/019-The-Last-Week-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 2.02,
+      "endSec": 6.34,
+      "text": "On Monday of Ronan's last week, the driver at Clearwater's gate asks him to hold the door."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 6.6,
+      "endSec": 9.04,
+      "text": "Ronan holds it while a small cart rolls through."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 9.3,
+      "endSec": 12.22,
+      "text": "One wheel makes the same tired noise it made last month."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s3",
+      "index": 3,
+      "paragraphIndex": 2,
+      "startSec": 12.38,
+      "endSec": 13.92,
+      "text": "“Still here?” the driver says."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s4",
+      "index": 4,
+      "paragraphIndex": 3,
+      "startSec": 14.12,
+      "endSec": 15.08,
+      "text": "“Until Friday.”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s5",
+      "index": 5,
+      "paragraphIndex": 4,
+      "startSec": 15.2,
+      "endSec": 15.52,
+      "text": "“Good."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s6",
+      "index": 6,
+      "paragraphIndex": 4,
+      "startSec": 15.52,
+      "endSec": 16.64,
+      "text": "Hold it a little longer.”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s7",
+      "index": 7,
+      "paragraphIndex": 5,
+      "startSec": 16.84,
+      "endSec": 18.74,
+      "text": "There is another cart behind the first."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s8",
+      "index": 8,
+      "paragraphIndex": 6,
+      "startSec": 18.94,
+      "endSec": 21.68,
+      "text": "At his desk, Ronan opens the day's messages."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s9",
+      "index": 9,
+      "paragraphIndex": 6,
+      "startSec": 22.14,
+      "endSec": 25.64,
+      "text": "Ben is already speaking to one of the buyers whose work he has taken over."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s10",
+      "index": 10,
+      "paragraphIndex": 6,
+      "startSec": 25.78,
+      "endSec": 29.18,
+      "text": "Across the room, Mia and Eva are looking at a factory visit plan."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s11",
+      "index": 11,
+      "paragraphIndex": 7,
+      "startSec": 29.52,
+      "endSec": 31.62,
+      "text": "Ronan hangs his bag in its usual place."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s12",
+      "index": 12,
+      "paragraphIndex": 7,
+      "startSec": 31.74,
+      "endSec": 35.58,
+      "text": "He has a final set of replies to check and two small tasks to finish."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s13",
+      "index": 13,
+      "paragraphIndex": 7,
+      "startSec": 35.8,
+      "endSec": 38.44,
+      "text": "He starts with the one that needs an answer before lunch."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s14",
+      "index": 14,
+      "paragraphIndex": 8,
+      "startSec": 38.58,
+      "endSec": 40.14,
+      "text": "The morning passes quickly."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s15",
+      "index": 15,
+      "paragraphIndex": 9,
+      "startSec": 40.44,
+      "endSec": 43.86,
+      "text": "At noon, Eva asks whether he wants noodles with the others."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s16",
+      "index": 16,
+      "paragraphIndex": 9,
+      "startSec": 44.26,
+      "endSec": 46.8,
+      "text": "He begins to say he has work, then looks at the clock."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s17",
+      "index": 17,
+      "paragraphIndex": 10,
+      "startSec": 46.92,
+      "endSec": 48.14,
+      "text": "The reply has gone."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s18",
+      "index": 18,
+      "paragraphIndex": 10,
+      "startSec": 48.36,
+      "endSec": 50.28,
+      "text": "Nobody is waiting beside his desk."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s19",
+      "index": 19,
+      "paragraphIndex": 11,
+      "startSec": 50.52,
+      "endSec": 51.46,
+      "text": "“Yes,” he says."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s20",
+      "index": 20,
+      "paragraphIndex": 11,
+      "startSec": 51.68,
+      "endSec": 52.28,
+      "text": "“I would.”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s21",
+      "index": 21,
+      "paragraphIndex": 12,
+      "startSec": 52.42,
+      "endSec": 55.98,
+      "text": "They sit at the shop where the server knows which bowl Ben usually wants."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s22",
+      "index": 22,
+      "paragraphIndex": 12,
+      "startSec": 56.14,
+      "endSec": 59.92,
+      "text": "Mia moves a chair to let another customer pass, then sits beside Eva."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s23",
+      "index": 23,
+      "paragraphIndex": 12,
+      "startSec": 60.14,
+      "endSec": 62.1,
+      "text": "Ronan takes the place opposite them."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s24",
+      "index": 24,
+      "paragraphIndex": 13,
+      "startSec": 62.34,
+      "endSec": 63.82,
+      "text": "Eva has a parcel with her."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s25",
+      "index": 25,
+      "paragraphIndex": 13,
+      "startSec": 63.94,
+      "endSec": 66.22,
+      "text": "She sets it carefully on an empty chair."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s26",
+      "index": 26,
+      "paragraphIndex": 14,
+      "startSec": 66.62,
+      "endSec": 67.54,
+      "text": "“A machine part?”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s27",
+      "index": 27,
+      "paragraphIndex": 14,
+      "startSec": 67.64,
+      "endSec": 68.6,
+      "text": "Ronan asks."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s28",
+      "index": 28,
+      "paragraphIndex": 15,
+      "startSec": 68.8,
+      "endSec": 70.3,
+      "text": "“A wedding present for my friend."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s29",
+      "index": 29,
+      "paragraphIndex": 15,
+      "startSec": 70.42,
+      "endSec": 72.08,
+      "text": "Please do not drop it into the soup.”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s30",
+      "index": 30,
+      "paragraphIndex": 16,
+      "startSec": 72.26,
+      "endSec": 73.54,
+      "text": "“Will there be a big party?”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s31",
+      "index": 31,
+      "paragraphIndex": 16,
+      "startSec": 73.54,
+      "endSec": 74.3,
+      "text": "Mia asks."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s32",
+      "index": 32,
+      "paragraphIndex": 17,
+      "startSec": 74.44,
+      "endSec": 75.28,
+      "text": "“A family lunch."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s33",
+      "index": 33,
+      "paragraphIndex": 17,
+      "startSec": 75.28,
+      "endSec": 76.4,
+      "text": "She wanted something small."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s34",
+      "index": 34,
+      "paragraphIndex": 17,
+      "startSec": 76.4,
+      "endSec": 78.6,
+      "text": "Her mother keeps finding more people for the table.”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s35",
+      "index": 35,
+      "paragraphIndex": 18,
+      "startSec": 78.68,
+      "endSec": 79.34,
+      "text": "They laugh."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s36",
+      "index": 36,
+      "paragraphIndex": 18,
+      "startSec": 79.52,
+      "endSec": 82.58,
+      "text": "Eva describes the latest family argument over chairs."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s37",
+      "index": 37,
+      "paragraphIndex": 18,
+      "startSec": 82.78,
+      "endSec": 86.28,
+      "text": "Nobody at the table can agree how many chairs a small lunch needs."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s38",
+      "index": 38,
+      "paragraphIndex": 19,
+      "startSec": 86.46,
+      "endSec": 87.66,
+      "text": "Ben looks at Ronan."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s39",
+      "index": 39,
+      "paragraphIndex": 20,
+      "startSec": 87.98,
+      "endSec": 89.64,
+      "text": "“You could lend her one of your tables.”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s40",
+      "index": 40,
+      "paragraphIndex": 21,
+      "startSec": 89.88,
+      "endSec": 91.96,
+      "text": "“We have only just stopped carrying tables,”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s41",
+      "index": 41,
+      "paragraphIndex": 21,
+      "startSec": 91.98,
+      "endSec": 92.8,
+      "text": "Ronan says."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s42",
+      "index": 42,
+      "paragraphIndex": 22,
+      "startSec": 93.0,
+      "endSec": 94.66,
+      "text": "Mia puts a hand over her eyes."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s43",
+      "index": 43,
+      "paragraphIndex": 23,
+      "startSec": 94.82,
+      "endSec": 96.24,
+      "text": "“Do not make him picture it.”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s44",
+      "index": 44,
+      "paragraphIndex": 24,
+      "startSec": 96.38,
+      "endSec": 97.52,
+      "text": "The noodles arrive."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s45",
+      "index": 45,
+      "paragraphIndex": 24,
+      "startSec": 97.64,
+      "endSec": 101.98,
+      "text": "For a while, everyone is busy with hot bowls and the sauce in the middle of the table."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s46",
+      "index": 46,
+      "paragraphIndex": 25,
+      "startSec": 102.18,
+      "endSec": 104.22,
+      "text": "Ronan watches Mia listen to Eva."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s47",
+      "index": 47,
+      "paragraphIndex": 25,
+      "startSec": 104.38,
+      "endSec": 108.52,
+      "text": "She asks about the friend, then tells Eva something that makes both women laugh."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s48",
+      "index": 48,
+      "paragraphIndex": 25,
+      "startSec": 108.92,
+      "endSec": 111.64,
+      "text": "They have conversations he does not need to join."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s49",
+      "index": 49,
+      "paragraphIndex": 26,
+      "startSec": 111.86,
+      "endSec": 116.42,
+      "text": "He turns toward Ben and asks about the family trip Ben mentioned earlier that morning."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s50",
+      "index": 50,
+      "paragraphIndex": 26,
+      "startSec": 116.74,
+      "endSec": 119.62,
+      "text": "Ben shows him the train times on a folded paper."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s51",
+      "index": 51,
+      "paragraphIndex": 26,
+      "startSec": 119.82,
+      "endSec": 123.08,
+      "text": "He is looking forward to two days without the office telephone."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s52",
+      "index": 52,
+      "paragraphIndex": 27,
+      "startSec": 123.34,
+      "endSec": 127.76,
+      "text": "Back at work, Mia takes the parcel into a cupboard so it will stay clear of deliveries."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s53",
+      "index": 53,
+      "paragraphIndex": 27,
+      "startSec": 128.04,
+      "endSec": 129.48,
+      "text": "Eva goes to make a call."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s54",
+      "index": 54,
+      "paragraphIndex": 27,
+      "startSec": 129.84,
+      "endSec": 134.44,
+      "text": "Ben asks Ronan one last question about an older file, and they find the answer together."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s55",
+      "index": 55,
+      "paragraphIndex": 28,
+      "startSec": 134.82,
+      "endSec": 138.62,
+      "text": "On Thursday evening, Ronan clears his personal things from the desk drawer."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s56",
+      "index": 56,
+      "paragraphIndex": 29,
+      "startSec": 138.82,
+      "endSec": 143.18,
+      "text": "There is a book, an old food-shop receipt, and a clean pair of socks in a bag."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s57",
+      "index": 57,
+      "paragraphIndex": 29,
+      "startSec": 143.38,
+      "endSec": 145.64,
+      "text": "He cannot remember when he left the socks there."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s58",
+      "index": 58,
+      "paragraphIndex": 30,
+      "startSec": 145.78,
+      "endSec": 147.14,
+      "text": "Mia looks over his shoulder."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s59",
+      "index": 59,
+      "paragraphIndex": 31,
+      "startSec": 147.46,
+      "endSec": 149.08,
+      "text": "“Emergency office equipment?”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s60",
+      "index": 60,
+      "paragraphIndex": 32,
+      "startSec": 149.28,
+      "endSec": 150.94,
+      "text": "“Very useful in wet weather.”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s61",
+      "index": 61,
+      "paragraphIndex": 33,
+      "startSec": 151.32,
+      "endSec": 152.58,
+      "text": "“Have you ever used them?”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s62",
+      "index": 62,
+      "paragraphIndex": 34,
+      "startSec": 152.86,
+      "endSec": 154.7,
+      "text": "“I was waiting for an emergency.”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s63",
+      "index": 63,
+      "paragraphIndex": 35,
+      "startSec": 155.12,
+      "endSec": 157.74,
+      "text": "She laughs and gives him his empty lunch box."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s64",
+      "index": 64,
+      "paragraphIndex": 36,
+      "startSec": 158.04,
+      "endSec": 160.88,
+      "text": "He leaves the company papers in their marked places."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s65",
+      "index": 65,
+      "paragraphIndex": 36,
+      "startSec": 161.14,
+      "endSec": 163.8,
+      "text": "The work drawer will be checked with Ben tomorrow."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s66",
+      "index": 66,
+      "paragraphIndex": 36,
+      "startSec": 164.12,
+      "endSec": 166.56,
+      "text": "His own bag is lighter than he expected."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s67",
+      "index": 67,
+      "paragraphIndex": 37,
+      "startSec": 166.72,
+      "endSec": 169.0,
+      "text": "Before going, he walks to the product room."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s68",
+      "index": 68,
+      "paragraphIndex": 37,
+      "startSec": 169.26,
+      "endSec": 170.82,
+      "text": "Eva is closing a cupboard."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s69",
+      "index": 69,
+      "paragraphIndex": 37,
+      "startSec": 171.22,
+      "endSec": 175.62,
+      "text": "He thanks her for the times she found the right version when he brought her the wrong one."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s70",
+      "index": 70,
+      "paragraphIndex": 38,
+      "startSec": 175.96,
+      "endSec": 177.98,
+      "text": "“Not every time,” she says."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s71",
+      "index": 71,
+      "paragraphIndex": 39,
+      "startSec": 178.24,
+      "endSec": 179.34,
+      "text": "“Enough times.”"
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s72",
+      "index": 72,
+      "paragraphIndex": 40,
+      "startSec": 179.74,
+      "endSec": 182.02,
+      "text": "She smiles and switches off the light."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s73",
+      "index": 73,
+      "paragraphIndex": 41,
+      "startSec": 182.32,
+      "endSec": 184.1,
+      "text": "At the gate, Mia takes his arm."
+    },
+    {
+      "id": "vol-5/019-The-Last-Week-s74",
+      "index": 74,
+      "paragraphIndex": 41,
+      "startSec": 184.28,
+      "endSec": 189.68,
+      "text": "They walk toward the bus stop with his bag between them, and she asks what he wants for supper tomorrow."
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-5/019-The-Last-Week.mp3",
+  "audioDurationSec": 189.974,
+  "alignmentSource": {
+    "audioSha256": "cd2d579592a79744e0f657291d661bbe773f8d606c4f529a9b3901eb0cd1d7c0",
+    "textSha256": "28afa84026c20c0aa6a650c802a7870440b0fdf9b7d00d01ef161a69118ed247",
+    "spokenTokensSha256": "397a5c0ebcab916a010b879d35d1dc04ee8caea19e8d03d414db2d997930e598"
+  }
+}

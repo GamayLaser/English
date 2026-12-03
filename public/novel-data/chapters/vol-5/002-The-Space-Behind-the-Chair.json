@@ -1,1 +1,795 @@
-{"id":"vol-5/002-The-Space-Behind-the-Chair","volumeId":"vol-5","title":"Book Five · Chapter 2: The Space Behind the Chair","wordCount":646,"story":"The computer arrives at five.\n\nRonan carries the screen upstairs with the shopkeeper. Mia follows with the keyboard and mouse. The computer itself is still in the delivery vehicle.\n\nAt the top of the stairs, Ronan steps sideways.\n\nThe screen passes through Mia's doorway. His elbow does not.\n\n“Stop,” she says.\n\n“I have.”\n\n“Your elbow has not.”\n\nHe moves back a little. The shopkeeper changes his grip, and they get through without touching the wall.\n\nThe man brings up the computer next. He sets everything on the table and connects the parts. Mia checks the list on the receipt.\n\nThey start the computer together. Ronan opens the test page from the shop.\n\nThe words and numbers are still there.\n\nAfter the shopkeeper leaves, Mia tries to pull out her chair.\n\nIt reaches the bed before she can sit down.\n\nRonan looks at the gap.\n\n“We can move the table.”\n\nThey move it toward the window. Now the chair fits, but the curtain rests against the back of the screen.\n\nMia moves the curtain aside. Ronan sits down.\n\n“Better.”\n\n“Get up.”\n\nHe turns to her.\n\n“Already?”\n\n“I need to reach the cooking corner.”\n\nHe pulls his knees in. She passes, but only just.\n\nThey both look at the room.\n\nThe table seemed large when it held two cups and a notebook. With the computer on it, even the cups need a plan.\n\n“We could eat on the bed,” Ronan says.\n\nMia does not answer.\n\nHe looks at her again. She is holding the empty keyboard box against her chest.\n\n“Not a good idea?”\n\n“I want to eat at my table.”\n\n“Our table,” he says without thinking.\n\nShe puts the box down.\n\n“The computer is ours. This is still my room.”\n\nHe feels heat rise into his face.\n\n“I know.”\n\n“Do you?”\n\nHe looks toward the shelf. His notebook is there. His jacket hangs behind the door. He has begun leaving things here without asking each time.\n\nHe likes how ordinary that feels. He has also allowed himself to decide what it means.\n\n“I want a place with you,” he says.\n\nMia sits on the bed.\n\n“For work?”\n\n“For living too.”\n\nHer shoulders relax a little.\n\n“Then ask me about living.”\n\nHe sits beside her, leaving room between them.\n\n“Would you want that?”\n\n“Yes.”\n\nThe answer comes so quickly that he smiles before he can stop himself.\n\nMia smiles too.\n\n“But we need a room we can both live in. I do not want to lose my kitchen and call it a business plan.”\n\nHe takes her hand.\n\n“I do not want that either.”\n\nThey talk about his room and hers. They are still paying for separate places. Moving together could change the costs, but it would also change their days.\n\nMia likes reading alone before sleep. Ronan sometimes talks through a problem long after the other person wants quiet.\n\n“I can improve,” he says.\n\n“You can also finish a sentence.”\n\nHe closes his mouth.\n\nShe leans against him and laughs.\n\nThey agree to look at other rooms before deciding. Ronan will ask his landlord about the end of his present agreement. Mia will ask her landlord the same question.\n\nNobody packs a bag that evening.\n\nFirst, they move the table away from the window again. They put the screen at one end and the keyboard beneath it when they are not working.\n\nThere is space for two bowls at the other end. Ronan's chair can turn toward the door without blocking Mia's path.\n\nIt will do for now.\n\nHe folds the empty boxes and puts them out of the way. They keep the receipt with their own purchase notes.\n\nMia washes the vegetables. Ronan waits for the sink, then rinses the rice.\n\nAt supper, his foot touches hers under the table.\n\n“Too little room?” he asks.\n\nShe leaves her foot where it is.\n\n“This part is fine.”","studyGuide":"## 词句提示\n\nelbow＝肘部；gap＝空隙；block＝挡住；for now＝暂时、目前。\n\n## 理解问题\n\n1. 电脑送到后，房间出现了什么实际问题？他们最后怎样临时安排？\n2. Mia为什么纠正“我们的桌子”这句话？两人是否已经搬到一起住了？\n\n## 读句子\n\n**The computer is ours. This is still my room.**\n\n拆开看：The computer / is ours. / This / is still my room.\n\n电脑／是我们共同的。／这个地方／仍是我现在的房间。","estimatedMinutes":5,"volumeTitle":"第五卷 · 我们自己的家","chapterIndex":2}
+{
+  "id": "vol-5/002-The-Space-Behind-the-Chair",
+  "volumeId": "vol-5",
+  "title": "Book Five · Chapter 2: The Space Behind the Chair",
+  "wordCount": 646,
+  "story": "The computer arrives at five.\n\nRonan carries the screen upstairs with the shopkeeper. Mia follows with the keyboard and mouse. The computer itself is still in the delivery vehicle.\n\nAt the top of the stairs, Ronan steps sideways.\n\nThe screen passes through Mia's doorway. His elbow does not.\n\n“Stop,” she says.\n\n“I have.”\n\n“Your elbow has not.”\n\nHe moves back a little. The shopkeeper changes his grip, and they get through without touching the wall.\n\nThe man brings up the computer next. He sets everything on the table and connects the parts. Mia checks the list on the receipt.\n\nThey start the computer together. Ronan opens the test page from the shop.\n\nThe words and numbers are still there.\n\nAfter the shopkeeper leaves, Mia tries to pull out her chair.\n\nIt reaches the bed before she can sit down.\n\nRonan looks at the gap.\n\n“We can move the table.”\n\nThey move it toward the window. Now the chair fits, but the curtain rests against the back of the screen.\n\nMia moves the curtain aside. Ronan sits down.\n\n“Better.”\n\n“Get up.”\n\nHe turns to her.\n\n“Already?”\n\n“I need to reach the cooking corner.”\n\nHe pulls his knees in. She passes, but only just.\n\nThey both look at the room.\n\nThe table seemed large when it held two cups and a notebook. With the computer on it, even the cups need a plan.\n\n“We could eat on the bed,” Ronan says.\n\nMia does not answer.\n\nHe looks at her again. She is holding the empty keyboard box against her chest.\n\n“Not a good idea?”\n\n“I want to eat at my table.”\n\n“Our table,” he says without thinking.\n\nShe puts the box down.\n\n“The computer is ours. This is still my room.”\n\nHe feels heat rise into his face.\n\n“I know.”\n\n“Do you?”\n\nHe looks toward the shelf. His notebook is there. His jacket hangs behind the door. He has begun leaving things here without asking each time.\n\nHe likes how ordinary that feels. He has also allowed himself to decide what it means.\n\n“I want a place with you,” he says.\n\nMia sits on the bed.\n\n“For work?”\n\n“For living too.”\n\nHer shoulders relax a little.\n\n“Then ask me about living.”\n\nHe sits beside her, leaving room between them.\n\n“Would you want that?”\n\n“Yes.”\n\nThe answer comes so quickly that he smiles before he can stop himself.\n\nMia smiles too.\n\n“But we need a room we can both live in. I do not want to lose my kitchen and call it a business plan.”\n\nHe takes her hand.\n\n“I do not want that either.”\n\nThey talk about his room and hers. They are still paying for separate places. Moving together could change the costs, but it would also change their days.\n\nMia likes reading alone before sleep. Ronan sometimes talks through a problem long after the other person wants quiet.\n\n“I can improve,” he says.\n\n“You can also finish a sentence.”\n\nHe closes his mouth.\n\nShe leans against him and laughs.\n\nThey agree to look at other rooms before deciding. Ronan will ask his landlord about the end of his present agreement. Mia will ask her landlord the same question.\n\nNobody packs a bag that evening.\n\nFirst, they move the table away from the window again. They put the screen at one end and the keyboard beneath it when they are not working.\n\nThere is space for two bowls at the other end. Ronan's chair can turn toward the door without blocking Mia's path.\n\nIt will do for now.\n\nHe folds the empty boxes and puts them out of the way. They keep the receipt with their own purchase notes.\n\nMia washes the vegetables. Ronan waits for the sink, then rinses the rice.\n\nAt supper, his foot touches hers under the table.\n\n“Too little room?” he asks.\n\nShe leaves her foot where it is.\n\n“This part is fine.”",
+  "studyGuide": "## 词句提示\n\nelbow＝肘部；gap＝空隙；block＝挡住；for now＝暂时、目前。\n\n## 理解问题\n\n1. 电脑送到后，房间出现了什么实际问题？他们最后怎样临时安排？\n2. Mia为什么纠正“我们的桌子”这句话？两人是否已经搬到一起住了？\n\n## 读句子\n\n**The computer is ours. This is still my room.**\n\n拆开看：The computer / is ours. / This / is still my room.\n\n电脑／是我们共同的。／这个地方／仍是我现在的房间。",
+  "cues": [
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 2.66,
+      "endSec": 4.54,
+      "text": "The computer arrives at five."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 4.98,
+      "endSec": 7.88,
+      "text": "Ronan carries the screen upstairs with the shopkeeper."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 8.18,
+      "endSec": 10.36,
+      "text": "Mia follows with the keyboard and mouse."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s3",
+      "index": 3,
+      "paragraphIndex": 1,
+      "startSec": 10.82,
+      "endSec": 13.66,
+      "text": "The computer itself is still in the delivery vehicle."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s4",
+      "index": 4,
+      "paragraphIndex": 2,
+      "startSec": 14.1,
+      "endSec": 16.9,
+      "text": "At the top of the stairs, Ronan steps sideways."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s5",
+      "index": 5,
+      "paragraphIndex": 3,
+      "startSec": 17.26,
+      "endSec": 19.54,
+      "text": "The screen passes through Mia's doorway."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s6",
+      "index": 6,
+      "paragraphIndex": 3,
+      "startSec": 19.78,
+      "endSec": 21.06,
+      "text": "His elbow does not."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s7",
+      "index": 7,
+      "paragraphIndex": 4,
+      "startSec": 21.52,
+      "endSec": 22.82,
+      "text": "“Stop,” she says."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s8",
+      "index": 8,
+      "paragraphIndex": 5,
+      "startSec": 23.1,
+      "endSec": 23.8,
+      "text": "“I have.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s9",
+      "index": 9,
+      "paragraphIndex": 6,
+      "startSec": 24.24,
+      "endSec": 25.48,
+      "text": "“Your elbow has not.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s10",
+      "index": 10,
+      "paragraphIndex": 7,
+      "startSec": 25.88,
+      "endSec": 27.1,
+      "text": "He moves back a little."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s11",
+      "index": 11,
+      "paragraphIndex": 7,
+      "startSec": 27.38,
+      "endSec": 31.56,
+      "text": "The shopkeeper changes his grip, and they get through without touching the wall."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s12",
+      "index": 12,
+      "paragraphIndex": 8,
+      "startSec": 32.1,
+      "endSec": 34.22,
+      "text": "The man brings up the computer next."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s13",
+      "index": 13,
+      "paragraphIndex": 8,
+      "startSec": 34.56,
+      "endSec": 37.56,
+      "text": "He sets everything on the table and connects the parts."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s14",
+      "index": 14,
+      "paragraphIndex": 8,
+      "startSec": 38.04,
+      "endSec": 40.06,
+      "text": "Mia checks the list on the receipt."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s15",
+      "index": 15,
+      "paragraphIndex": 9,
+      "startSec": 40.4,
+      "endSec": 42.0,
+      "text": "They start the computer together."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s16",
+      "index": 16,
+      "paragraphIndex": 9,
+      "startSec": 42.56,
+      "endSec": 45.32,
+      "text": "Ronan opens the test page from the shop."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s17",
+      "index": 17,
+      "paragraphIndex": 10,
+      "startSec": 45.74,
+      "endSec": 47.88,
+      "text": "The words and numbers are still there."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s18",
+      "index": 18,
+      "paragraphIndex": 11,
+      "startSec": 48.4,
+      "endSec": 51.58,
+      "text": "After the shopkeeper leaves, Mia tries to pull out her chair."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s19",
+      "index": 19,
+      "paragraphIndex": 12,
+      "startSec": 52.24,
+      "endSec": 54.52,
+      "text": "It reaches the bed before she can sit down."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s20",
+      "index": 20,
+      "paragraphIndex": 13,
+      "startSec": 54.96,
+      "endSec": 56.18,
+      "text": "Ronan looks at the gap."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s21",
+      "index": 21,
+      "paragraphIndex": 14,
+      "startSec": 56.48,
+      "endSec": 57.7,
+      "text": "“We can move the table.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s22",
+      "index": 22,
+      "paragraphIndex": 15,
+      "startSec": 58.04,
+      "endSec": 59.5,
+      "text": "They move it toward the window."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s23",
+      "index": 23,
+      "paragraphIndex": 15,
+      "startSec": 59.98,
+      "endSec": 63.54,
+      "text": "Now the chair fits, but the curtain rests against the back of the screen."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s24",
+      "index": 24,
+      "paragraphIndex": 16,
+      "startSec": 63.86,
+      "endSec": 65.54,
+      "text": "Mia moves the curtain aside."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s25",
+      "index": 25,
+      "paragraphIndex": 16,
+      "startSec": 65.88,
+      "endSec": 67.06,
+      "text": "Ronan sits down."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s26",
+      "index": 26,
+      "paragraphIndex": 17,
+      "startSec": 67.44,
+      "endSec": 67.9,
+      "text": "“Better.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s27",
+      "index": 27,
+      "paragraphIndex": 18,
+      "startSec": 68.32,
+      "endSec": 68.9,
+      "text": "“Get up.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s28",
+      "index": 28,
+      "paragraphIndex": 19,
+      "startSec": 69.2,
+      "endSec": 70.14,
+      "text": "He turns to her."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s29",
+      "index": 29,
+      "paragraphIndex": 20,
+      "startSec": 70.48,
+      "endSec": 71.06,
+      "text": "“Already?”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s30",
+      "index": 30,
+      "paragraphIndex": 21,
+      "startSec": 71.64,
+      "endSec": 73.34,
+      "text": "“I need to reach the cooking corner.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s31",
+      "index": 31,
+      "paragraphIndex": 22,
+      "startSec": 73.74,
+      "endSec": 74.9,
+      "text": "He pulls his knees in."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s32",
+      "index": 32,
+      "paragraphIndex": 22,
+      "startSec": 75.26,
+      "endSec": 77.16,
+      "text": "She passes, but only just."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s33",
+      "index": 33,
+      "paragraphIndex": 23,
+      "startSec": 77.36,
+      "endSec": 78.6,
+      "text": "They both look at the room."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s34",
+      "index": 34,
+      "paragraphIndex": 24,
+      "startSec": 79.14,
+      "endSec": 82.54,
+      "text": "The table seemed large when it held two cups and a notebook."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s35",
+      "index": 35,
+      "paragraphIndex": 24,
+      "startSec": 82.86,
+      "endSec": 85.7,
+      "text": "With the computer on it, even the cups need a plan."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s36",
+      "index": 36,
+      "paragraphIndex": 25,
+      "startSec": 86.3,
+      "endSec": 87.52,
+      "text": "“We could eat on the bed,”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s37",
+      "index": 37,
+      "paragraphIndex": 25,
+      "startSec": 87.68,
+      "endSec": 88.48,
+      "text": "Ronan says."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s38",
+      "index": 38,
+      "paragraphIndex": 26,
+      "startSec": 88.8,
+      "endSec": 90.0,
+      "text": "Mia does not answer."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s39",
+      "index": 39,
+      "paragraphIndex": 27,
+      "startSec": 90.28,
+      "endSec": 91.36,
+      "text": "He looks at her again."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s40",
+      "index": 40,
+      "paragraphIndex": 27,
+      "startSec": 91.72,
+      "endSec": 94.84,
+      "text": "She is holding the empty keyboard box against her chest."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s41",
+      "index": 41,
+      "paragraphIndex": 28,
+      "startSec": 95.32,
+      "endSec": 96.32,
+      "text": "“Not a good idea?”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s42",
+      "index": 42,
+      "paragraphIndex": 29,
+      "startSec": 96.72,
+      "endSec": 98.1,
+      "text": "“I want to eat at my table.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s43",
+      "index": 43,
+      "paragraphIndex": 30,
+      "startSec": 98.52,
+      "endSec": 100.62,
+      "text": "“Our table,” he says without thinking."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s44",
+      "index": 44,
+      "paragraphIndex": 31,
+      "startSec": 100.86,
+      "endSec": 102.24,
+      "text": "She puts the box down."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s45",
+      "index": 45,
+      "paragraphIndex": 32,
+      "startSec": 102.64,
+      "endSec": 104.04,
+      "text": "“The computer is ours."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s46",
+      "index": 46,
+      "paragraphIndex": 32,
+      "startSec": 104.3,
+      "endSec": 105.56,
+      "text": "This is still my room.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s47",
+      "index": 47,
+      "paragraphIndex": 33,
+      "startSec": 105.98,
+      "endSec": 108.02,
+      "text": "He feels heat rise into his face."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s48",
+      "index": 48,
+      "paragraphIndex": 34,
+      "startSec": 108.44,
+      "endSec": 108.92,
+      "text": "“I know.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s49",
+      "index": 49,
+      "paragraphIndex": 35,
+      "startSec": 109.36,
+      "endSec": 109.92,
+      "text": "“Do you?”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s50",
+      "index": 50,
+      "paragraphIndex": 36,
+      "startSec": 110.26,
+      "endSec": 111.5,
+      "text": "He looks toward the shelf."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s51",
+      "index": 51,
+      "paragraphIndex": 36,
+      "startSec": 111.7,
+      "endSec": 112.88,
+      "text": "His notebook is there."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s52",
+      "index": 52,
+      "paragraphIndex": 36,
+      "startSec": 113.3,
+      "endSec": 115.36,
+      "text": "His jacket hangs behind the door."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s53",
+      "index": 53,
+      "paragraphIndex": 36,
+      "startSec": 115.72,
+      "endSec": 118.74,
+      "text": "He has begun leaving things here without asking each time."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s54",
+      "index": 54,
+      "paragraphIndex": 37,
+      "startSec": 119.2,
+      "endSec": 121.3,
+      "text": "He likes how ordinary that feels."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s55",
+      "index": 55,
+      "paragraphIndex": 37,
+      "startSec": 121.66,
+      "endSec": 124.48,
+      "text": "He has also allowed himself to decide what it means."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s56",
+      "index": 56,
+      "paragraphIndex": 38,
+      "startSec": 125.0,
+      "endSec": 126.78,
+      "text": "“I want a place with you,” he says."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s57",
+      "index": 57,
+      "paragraphIndex": 39,
+      "startSec": 127.12,
+      "endSec": 128.32,
+      "text": "Mia sits on the bed."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s58",
+      "index": 58,
+      "paragraphIndex": 40,
+      "startSec": 128.6,
+      "endSec": 129.26,
+      "text": "“For work?”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s59",
+      "index": 59,
+      "paragraphIndex": 41,
+      "startSec": 129.6,
+      "endSec": 130.52,
+      "text": "“For living too.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s60",
+      "index": 60,
+      "paragraphIndex": 42,
+      "startSec": 130.86,
+      "endSec": 132.5,
+      "text": "Her shoulders relax a little."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s61",
+      "index": 61,
+      "paragraphIndex": 43,
+      "startSec": 132.82,
+      "endSec": 134.24,
+      "text": "“Then ask me about living.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s62",
+      "index": 62,
+      "paragraphIndex": 44,
+      "startSec": 134.64,
+      "endSec": 137.06,
+      "text": "He sits beside her, leaving room between them."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s63",
+      "index": 63,
+      "paragraphIndex": 45,
+      "startSec": 137.38,
+      "endSec": 138.36,
+      "text": "“Would you want that?”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s64",
+      "index": 64,
+      "paragraphIndex": 46,
+      "startSec": 138.84,
+      "endSec": 139.34,
+      "text": "“Yes.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s65",
+      "index": 65,
+      "paragraphIndex": 47,
+      "startSec": 139.88,
+      "endSec": 143.82,
+      "text": "The answer comes so quickly that he smiles before he can stop himself."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s66",
+      "index": 66,
+      "paragraphIndex": 48,
+      "startSec": 144.3,
+      "endSec": 145.48,
+      "text": "Mia smiles too."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s67",
+      "index": 67,
+      "paragraphIndex": 49,
+      "startSec": 145.9,
+      "endSec": 147.84,
+      "text": "“But we need a room we can both live in."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s68",
+      "index": 68,
+      "paragraphIndex": 49,
+      "startSec": 148.3,
+      "endSec": 151.4,
+      "text": "I do not want to lose my kitchen and call it a business plan.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s69",
+      "index": 69,
+      "paragraphIndex": 50,
+      "startSec": 151.84,
+      "endSec": 152.82,
+      "text": "He takes her hand."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s70",
+      "index": 70,
+      "paragraphIndex": 51,
+      "startSec": 153.18,
+      "endSec": 154.48,
+      "text": "“I do not want that either.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s71",
+      "index": 71,
+      "paragraphIndex": 52,
+      "startSec": 154.96,
+      "endSec": 156.94,
+      "text": "They talk about his room and hers."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s72",
+      "index": 72,
+      "paragraphIndex": 52,
+      "startSec": 157.24,
+      "endSec": 159.44,
+      "text": "They are still paying for separate places."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s73",
+      "index": 73,
+      "paragraphIndex": 52,
+      "startSec": 159.96,
+      "endSec": 164.1,
+      "text": "Moving together could change the costs, but it would also change their days."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s74",
+      "index": 74,
+      "paragraphIndex": 53,
+      "startSec": 164.68,
+      "endSec": 166.98,
+      "text": "Mia likes reading alone before sleep."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s75",
+      "index": 75,
+      "paragraphIndex": 53,
+      "startSec": 167.56,
+      "endSec": 172.14,
+      "text": "Ronan sometimes talks through a problem long after the other person wants quiet."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s76",
+      "index": 76,
+      "paragraphIndex": 54,
+      "startSec": 172.62,
+      "endSec": 174.36,
+      "text": "“I can improve,” he says."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s77",
+      "index": 77,
+      "paragraphIndex": 55,
+      "startSec": 174.7,
+      "endSec": 176.44,
+      "text": "“You can also finish a sentence.”"
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s78",
+      "index": 78,
+      "paragraphIndex": 56,
+      "startSec": 176.84,
+      "endSec": 178.08,
+      "text": "He closes his mouth."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s79",
+      "index": 79,
+      "paragraphIndex": 57,
+      "startSec": 178.52,
+      "endSec": 180.42,
+      "text": "She leans against him and laughs."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s80",
+      "index": 80,
+      "paragraphIndex": 58,
+      "startSec": 180.68,
+      "endSec": 183.32,
+      "text": "They agree to look at other rooms before deciding."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s81",
+      "index": 81,
+      "paragraphIndex": 58,
+      "startSec": 183.98,
+      "endSec": 187.52,
+      "text": "Ronan will ask his landlord about the end of his present agreement."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s82",
+      "index": 82,
+      "paragraphIndex": 58,
+      "startSec": 188.02,
+      "endSec": 190.62,
+      "text": "Mia will ask her landlord the same question."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s83",
+      "index": 83,
+      "paragraphIndex": 59,
+      "startSec": 191.16,
+      "endSec": 193.22,
+      "text": "Nobody packs a bag that evening."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s84",
+      "index": 84,
+      "paragraphIndex": 60,
+      "startSec": 193.72,
+      "endSec": 196.68,
+      "text": "First, they move the table away from the window again."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s85",
+      "index": 85,
+      "paragraphIndex": 60,
+      "startSec": 197.1,
+      "endSec": 201.32,
+      "text": "They put the screen at one end and the keyboard beneath it when they are not working."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s86",
+      "index": 86,
+      "paragraphIndex": 61,
+      "startSec": 201.8,
+      "endSec": 204.34,
+      "text": "There is space for two bowls at the other end."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s87",
+      "index": 87,
+      "paragraphIndex": 61,
+      "startSec": 204.88,
+      "endSec": 208.62,
+      "text": "Ronan's chair can turn toward the door without blocking Mia's path."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s88",
+      "index": 88,
+      "paragraphIndex": 62,
+      "startSec": 209.06,
+      "endSec": 210.12,
+      "text": "It will do for now."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s89",
+      "index": 89,
+      "paragraphIndex": 63,
+      "startSec": 210.68,
+      "endSec": 213.72,
+      "text": "He folds the empty boxes and puts them out of the way."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s90",
+      "index": 90,
+      "paragraphIndex": 63,
+      "startSec": 214.2,
+      "endSec": 216.72,
+      "text": "They keep the receipt with their own purchase notes."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s91",
+      "index": 91,
+      "paragraphIndex": 64,
+      "startSec": 217.28,
+      "endSec": 219.18,
+      "text": "Mia washes the vegetables."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s92",
+      "index": 92,
+      "paragraphIndex": 64,
+      "startSec": 219.74,
+      "endSec": 222.72,
+      "text": "Ronan waits for the sink, then rinses the rice."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s93",
+      "index": 93,
+      "paragraphIndex": 65,
+      "startSec": 223.32,
+      "endSec": 225.74,
+      "text": "At supper, his foot touches hers under the table."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s94",
+      "index": 94,
+      "paragraphIndex": 66,
+      "startSec": 226.12,
+      "endSec": 227.96,
+      "text": "“Too little room?” he asks."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s95",
+      "index": 95,
+      "paragraphIndex": 67,
+      "startSec": 228.28,
+      "endSec": 229.84,
+      "text": "She leaves her foot where it is."
+    },
+    {
+      "id": "vol-5/002-The-Space-Behind-the-Chair-s96",
+      "index": 96,
+      "paragraphIndex": 68,
+      "startSec": 230.3,
+      "endSec": 231.64,
+      "text": "“This part is fine.”"
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-5/002-The-Space-Behind-the-Chair.mp3",
+  "audioDurationSec": 231.955,
+  "alignmentSource": {
+    "audioSha256": "d650ef13888c0946c14bc2334c9c3220cb18dba5b822659c6c6c83707f85a41e",
+    "textSha256": "1e2ff3199fcc7a9654f3935c3264e70b205ab820c52ff8189b946a548efa4a1a",
+    "spokenTokensSha256": "3d42c815280b9cf49053517fe5a0f77d186b57e7797a61e99923db80c15ed5a8"
+  }
+}

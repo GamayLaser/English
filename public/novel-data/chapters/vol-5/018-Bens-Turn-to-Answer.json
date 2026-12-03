@@ -1,1 +1,731 @@
-{"id":"vol-5/018-Bens-Turn-to-Answer","volumeId":"vol-5","title":"Book Five · Chapter 18: Ben's Turn to Answer","wordCount":642,"story":"On Monday of the fourth week after the first meeting, Ronan moves a chair beside Ben's desk.\n\nHis last day is still more than two weeks away. They have time to practise the change before it becomes necessary.\n\nBen puts an open order file between them.\n\n“Show me where you would begin.”\n\nRonan starts to explain the whole order. After a minute, Ben raises one hand.\n\n“Begin today.”\n\nRonan looks at the newest message. The buyer has asked to change the receiving address. The goods are not ready to leave yet.\n\nHe points to the message and the address already in the file.\n\n“We need to confirm which address replaces this one. Then we need to tell the person arranging collection.”\n\n“Has either part happened?”\n\n“Not yet.”\n\n“Good. That is where we begin.”\n\nBen takes the keyboard. Ronan moves his chair back a little.\n\nBen writes a short question to the buyer. He uses the order reference and asks for the full new address. He puts his own name at the end.\n\nRonan leans forward.\n\n“I usually say—”\n\nThen he stops.\n\nBen looks at him.\n\n“Is something wrong?”\n\n“No. The question is clear.”\n\n“Then let me sound like myself.”\n\nRonan sits back and smiles.\n\nThe buyer replies before lunch. The new address is complete, and the message says to use it instead of the old one.\n\nBen updates the order file and tells the collection contact. He asks for a reply to confirm the change. Ronan watches the new address take the place of the old one on the current page.\n\nThen the telephone rings.\n\nIt is the buyer, asking whether the message was clear.\n\nRonan begins to lift his hand toward the receiver on Ben's desk.\n\nBen gets there first.\n\nHe answers the question and explains the change already made. Ronan can hear only half the conversation, but Ben does not need help.\n\nAfter the call, Ben writes the time and result beside the message.\n\n“Your turn to watch,” he says.\n\n“I noticed.”\n\n“Your hand noticed a little later.”\n\nRonan laughs and puts both hands around his cup.\n\nAt lunch, Ben asks about the new home. Ronan describes the two tables and the bedroom door. Ben asks which part he likes best.\n\nRonan thinks for a moment.\n\n“We can eat without moving the keyboard.”\n\n“A large improvement.”\n\n“And I can cook before Mia gets home.”\n\n“Can you?”\n\n“I made soup last week.”\n\n“And?”\n\n“We drank plenty of water.”\n\nBen laughs so hard that he puts his cup down before he takes another drink.\n\nThey work through the other open tasks that afternoon. Some remain with Ronan for now. Others have a named person ready to take them. They check that each person can find the current facts without asking him to repeat the whole story.\n\nFor one older question, Ronan cannot remember the latest factory answer.\n\nHe opens the company file and finds it. The answer is there, beside the right date.\n\n“I thought you knew everything in these,” Ben says.\n\n“Only when the file is open.”\n\n“A useful system.”\n\nBy the end of the afternoon, Ben has received confirmation from the collection contact. The address change is complete.\n\nRonan marks the task finished on the shared work list. Then he puts the file where Ben can reach it the next morning.\n\nHis own book and lunch box are waiting beneath his desk.\n\nAt the gate, Mia asks how the day went.\n\n“Ben answered my buyer.”\n\n“Clearwater's buyer.”\n\n“Yes. And he did it well.”\n\n“You sound surprised.”\n\n“Only that he managed without my hand.”\n\nShe looks at his hand and takes it.\n\n“This one?”\n\n“It has had a difficult day.”\n\n“I will give it something else to do.”\n\nAt the food shop, she passes him the bag of vegetables. He carries it home while she tells him about her own day.","studyGuide":"## 词句提示\n\nreplace＝替换；reference＝识别某笔订单的编号；receiver＝电话听筒；confirmation＝确认回复。\n\n## 理解问题\n\n1. Ben怎样实际接手地址变更，怎样确认这件事已经完成？\n2. Ronan为什么需要收住伸向电话的手？他这天已经离职了吗，公司买家资料放在哪里？\n\n## 读句子\n\n**Then let me sound like myself.**\n\n拆开看：Then / let me sound / like myself.\n\n那么／让我表达得／像我自己。","estimatedMinutes":5,"volumeTitle":"第五卷 · 我们自己的家","chapterIndex":18}
+{
+  "id": "vol-5/018-Bens-Turn-to-Answer",
+  "volumeId": "vol-5",
+  "title": "Book Five · Chapter 18: Ben's Turn to Answer",
+  "wordCount": 642,
+  "story": "On Monday of the fourth week after the first meeting, Ronan moves a chair beside Ben's desk.\n\nHis last day is still more than two weeks away. They have time to practise the change before it becomes necessary.\n\nBen puts an open order file between them.\n\n“Show me where you would begin.”\n\nRonan starts to explain the whole order. After a minute, Ben raises one hand.\n\n“Begin today.”\n\nRonan looks at the newest message. The buyer has asked to change the receiving address. The goods are not ready to leave yet.\n\nHe points to the message and the address already in the file.\n\n“We need to confirm which address replaces this one. Then we need to tell the person arranging collection.”\n\n“Has either part happened?”\n\n“Not yet.”\n\n“Good. That is where we begin.”\n\nBen takes the keyboard. Ronan moves his chair back a little.\n\nBen writes a short question to the buyer. He uses the order reference and asks for the full new address. He puts his own name at the end.\n\nRonan leans forward.\n\n“I usually say—”\n\nThen he stops.\n\nBen looks at him.\n\n“Is something wrong?”\n\n“No. The question is clear.”\n\n“Then let me sound like myself.”\n\nRonan sits back and smiles.\n\nThe buyer replies before lunch. The new address is complete, and the message says to use it instead of the old one.\n\nBen updates the order file and tells the collection contact. He asks for a reply to confirm the change. Ronan watches the new address take the place of the old one on the current page.\n\nThen the telephone rings.\n\nIt is the buyer, asking whether the message was clear.\n\nRonan begins to lift his hand toward the receiver on Ben's desk.\n\nBen gets there first.\n\nHe answers the question and explains the change already made. Ronan can hear only half the conversation, but Ben does not need help.\n\nAfter the call, Ben writes the time and result beside the message.\n\n“Your turn to watch,” he says.\n\n“I noticed.”\n\n“Your hand noticed a little later.”\n\nRonan laughs and puts both hands around his cup.\n\nAt lunch, Ben asks about the new home. Ronan describes the two tables and the bedroom door. Ben asks which part he likes best.\n\nRonan thinks for a moment.\n\n“We can eat without moving the keyboard.”\n\n“A large improvement.”\n\n“And I can cook before Mia gets home.”\n\n“Can you?”\n\n“I made soup last week.”\n\n“And?”\n\n“We drank plenty of water.”\n\nBen laughs so hard that he puts his cup down before he takes another drink.\n\nThey work through the other open tasks that afternoon. Some remain with Ronan for now. Others have a named person ready to take them. They check that each person can find the current facts without asking him to repeat the whole story.\n\nFor one older question, Ronan cannot remember the latest factory answer.\n\nHe opens the company file and finds it. The answer is there, beside the right date.\n\n“I thought you knew everything in these,” Ben says.\n\n“Only when the file is open.”\n\n“A useful system.”\n\nBy the end of the afternoon, Ben has received confirmation from the collection contact. The address change is complete.\n\nRonan marks the task finished on the shared work list. Then he puts the file where Ben can reach it the next morning.\n\nHis own book and lunch box are waiting beneath his desk.\n\nAt the gate, Mia asks how the day went.\n\n“Ben answered my buyer.”\n\n“Clearwater's buyer.”\n\n“Yes. And he did it well.”\n\n“You sound surprised.”\n\n“Only that he managed without my hand.”\n\nShe looks at his hand and takes it.\n\n“This one?”\n\n“It has had a difficult day.”\n\n“I will give it something else to do.”\n\nAt the food shop, she passes him the bag of vegetables. He carries it home while she tells him about her own day.",
+  "studyGuide": "## 词句提示\n\nreplace＝替换；reference＝识别某笔订单的编号；receiver＝电话听筒；confirmation＝确认回复。\n\n## 理解问题\n\n1. Ben怎样实际接手地址变更，怎样确认这件事已经完成？\n2. Ronan为什么需要收住伸向电话的手？他这天已经离职了吗，公司买家资料放在哪里？\n\n## 读句子\n\n**Then let me sound like myself.**\n\n拆开看：Then / let me sound / like myself.\n\n那么／让我表达得／像我自己。",
+  "cues": [
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s0",
+      "index": 0,
+      "paragraphIndex": 0,
+      "startSec": 2.9,
+      "endSec": 8.08,
+      "text": "On Monday of the fourth week after the first meeting, Ronan moves a chair beside Ben's desk."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s1",
+      "index": 1,
+      "paragraphIndex": 1,
+      "startSec": 8.58,
+      "endSec": 11.26,
+      "text": "His last day is still more than two weeks away."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s2",
+      "index": 2,
+      "paragraphIndex": 1,
+      "startSec": 11.54,
+      "endSec": 15.1,
+      "text": "They have time to practise the change before it becomes necessary."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s3",
+      "index": 3,
+      "paragraphIndex": 2,
+      "startSec": 15.64,
+      "endSec": 18.18,
+      "text": "Ben puts an open order file between them."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s4",
+      "index": 4,
+      "paragraphIndex": 3,
+      "startSec": 18.62,
+      "endSec": 19.84,
+      "text": "“Show me where you would begin.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s5",
+      "index": 5,
+      "paragraphIndex": 4,
+      "startSec": 20.44,
+      "endSec": 22.68,
+      "text": "Ronan starts to explain the whole order."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s6",
+      "index": 6,
+      "paragraphIndex": 4,
+      "startSec": 23.2,
+      "endSec": 25.64,
+      "text": "After a minute, Ben raises one hand."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s7",
+      "index": 7,
+      "paragraphIndex": 5,
+      "startSec": 26.1,
+      "endSec": 27.0,
+      "text": "“Begin today.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s8",
+      "index": 8,
+      "paragraphIndex": 6,
+      "startSec": 27.46,
+      "endSec": 29.46,
+      "text": "Ronan looks at the newest message."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s9",
+      "index": 9,
+      "paragraphIndex": 6,
+      "startSec": 29.82,
+      "endSec": 32.76,
+      "text": "The buyer has asked to change the receiving address."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s10",
+      "index": 10,
+      "paragraphIndex": 6,
+      "startSec": 33.14,
+      "endSec": 35.22,
+      "text": "The goods are not ready to leave yet."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s11",
+      "index": 11,
+      "paragraphIndex": 7,
+      "startSec": 35.46,
+      "endSec": 38.78,
+      "text": "He points to the message and the address already in the file."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s12",
+      "index": 12,
+      "paragraphIndex": 8,
+      "startSec": 39.3,
+      "endSec": 42.2,
+      "text": "“We need to confirm which address replaces this one."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s13",
+      "index": 13,
+      "paragraphIndex": 8,
+      "startSec": 42.48,
+      "endSec": 45.3,
+      "text": "Then we need to tell the person arranging collection.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s14",
+      "index": 14,
+      "paragraphIndex": 9,
+      "startSec": 45.86,
+      "endSec": 47.2,
+      "text": "“Has either part happened?”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s15",
+      "index": 15,
+      "paragraphIndex": 10,
+      "startSec": 47.62,
+      "endSec": 48.36,
+      "text": "“Not yet.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s16",
+      "index": 16,
+      "paragraphIndex": 11,
+      "startSec": 48.86,
+      "endSec": 49.3,
+      "text": "“Good."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s17",
+      "index": 17,
+      "paragraphIndex": 11,
+      "startSec": 49.54,
+      "endSec": 50.78,
+      "text": "That is where we begin.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s18",
+      "index": 18,
+      "paragraphIndex": 12,
+      "startSec": 51.26,
+      "endSec": 52.6,
+      "text": "Ben takes the keyboard."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s19",
+      "index": 19,
+      "paragraphIndex": 12,
+      "startSec": 52.94,
+      "endSec": 54.82,
+      "text": "Ronan moves his chair back a little."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s20",
+      "index": 20,
+      "paragraphIndex": 13,
+      "startSec": 55.12,
+      "endSec": 57.2,
+      "text": "Ben writes a short question to the buyer."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s21",
+      "index": 21,
+      "paragraphIndex": 13,
+      "startSec": 57.52,
+      "endSec": 60.9,
+      "text": "He uses the order reference and asks for the full new address."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s22",
+      "index": 22,
+      "paragraphIndex": 13,
+      "startSec": 61.22,
+      "endSec": 62.8,
+      "text": "He puts his own name at the end."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s23",
+      "index": 23,
+      "paragraphIndex": 14,
+      "startSec": 63.16,
+      "endSec": 64.44,
+      "text": "Ronan leans forward."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s24",
+      "index": 24,
+      "paragraphIndex": 15,
+      "startSec": 64.8,
+      "endSec": 65.82,
+      "text": "“I usually say—”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s25",
+      "index": 25,
+      "paragraphIndex": 16,
+      "startSec": 66.04,
+      "endSec": 66.92,
+      "text": "Then he stops."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s26",
+      "index": 26,
+      "paragraphIndex": 17,
+      "startSec": 67.22,
+      "endSec": 68.14,
+      "text": "Ben looks at him."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s27",
+      "index": 27,
+      "paragraphIndex": 18,
+      "startSec": 68.5,
+      "endSec": 69.48,
+      "text": "“Is something wrong?”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s28",
+      "index": 28,
+      "paragraphIndex": 19,
+      "startSec": 69.84,
+      "endSec": 70.22,
+      "text": "“No."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s29",
+      "index": 29,
+      "paragraphIndex": 19,
+      "startSec": 70.5,
+      "endSec": 71.7,
+      "text": "The question is clear.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s30",
+      "index": 30,
+      "paragraphIndex": 20,
+      "startSec": 72.24,
+      "endSec": 73.88,
+      "text": "“Then let me sound like myself.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s31",
+      "index": 31,
+      "paragraphIndex": 21,
+      "startSec": 74.52,
+      "endSec": 76.38,
+      "text": "Ronan sits back and smiles."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s32",
+      "index": 32,
+      "paragraphIndex": 22,
+      "startSec": 76.82,
+      "endSec": 78.86,
+      "text": "The buyer replies before lunch."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s33",
+      "index": 33,
+      "paragraphIndex": 22,
+      "startSec": 79.32,
+      "endSec": 84.04,
+      "text": "The new address is complete, and the message says to use it instead of the old one."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s34",
+      "index": 34,
+      "paragraphIndex": 23,
+      "startSec": 84.64,
+      "endSec": 88.24,
+      "text": "Ben updates the order file and tells the collection contact."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s35",
+      "index": 35,
+      "paragraphIndex": 23,
+      "startSec": 88.56,
+      "endSec": 91.24,
+      "text": "He asks for a reply to confirm the change."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s36",
+      "index": 36,
+      "paragraphIndex": 23,
+      "startSec": 92.02,
+      "endSec": 96.48,
+      "text": "Ronan watches the new address take the place of the old one on the current page."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s37",
+      "index": 37,
+      "paragraphIndex": 24,
+      "startSec": 96.96,
+      "endSec": 98.46,
+      "text": "Then the telephone rings."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s38",
+      "index": 38,
+      "paragraphIndex": 25,
+      "startSec": 98.9,
+      "endSec": 102.14,
+      "text": "It is the buyer, asking whether the message was clear."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s39",
+      "index": 39,
+      "paragraphIndex": 26,
+      "startSec": 102.6,
+      "endSec": 106.3,
+      "text": "Ronan begins to lift his hand toward the receiver on Ben's desk."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s40",
+      "index": 40,
+      "paragraphIndex": 27,
+      "startSec": 106.8,
+      "endSec": 108.14,
+      "text": "Ben gets there first."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s41",
+      "index": 41,
+      "paragraphIndex": 28,
+      "startSec": 108.5,
+      "endSec": 111.92,
+      "text": "He answers the question and explains the change already made."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s42",
+      "index": 42,
+      "paragraphIndex": 28,
+      "startSec": 112.5,
+      "endSec": 116.96,
+      "text": "Ronan can hear only half the conversation, but Ben does not need help."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s43",
+      "index": 43,
+      "paragraphIndex": 29,
+      "startSec": 117.54,
+      "endSec": 121.54,
+      "text": "After the call, Ben writes the time and result beside the message."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s44",
+      "index": 44,
+      "paragraphIndex": 30,
+      "startSec": 122.02,
+      "endSec": 123.92,
+      "text": "“Your turn to watch,” he says."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s45",
+      "index": 45,
+      "paragraphIndex": 31,
+      "startSec": 124.24,
+      "endSec": 125.0,
+      "text": "“I noticed.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s46",
+      "index": 46,
+      "paragraphIndex": 32,
+      "startSec": 125.46,
+      "endSec": 127.18,
+      "text": "“Your hand noticed a little later.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s47",
+      "index": 47,
+      "paragraphIndex": 33,
+      "startSec": 127.64,
+      "endSec": 130.42,
+      "text": "Ronan laughs and puts both hands around his cup."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s48",
+      "index": 48,
+      "paragraphIndex": 34,
+      "startSec": 130.86,
+      "endSec": 133.24,
+      "text": "At lunch, Ben asks about the new home."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s49",
+      "index": 49,
+      "paragraphIndex": 34,
+      "startSec": 133.7,
+      "endSec": 136.56,
+      "text": "Ronan describes the two tables and the bedroom door."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s50",
+      "index": 50,
+      "paragraphIndex": 34,
+      "startSec": 136.94,
+      "endSec": 139.16,
+      "text": "Ben asks which part he likes best."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s51",
+      "index": 51,
+      "paragraphIndex": 35,
+      "startSec": 139.52,
+      "endSec": 140.88,
+      "text": "Ronan thinks for a moment."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s52",
+      "index": 52,
+      "paragraphIndex": 36,
+      "startSec": 141.24,
+      "endSec": 143.22,
+      "text": "“We can eat without moving the keyboard.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s53",
+      "index": 53,
+      "paragraphIndex": 37,
+      "startSec": 143.62,
+      "endSec": 144.94,
+      "text": "“A large improvement.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s54",
+      "index": 54,
+      "paragraphIndex": 38,
+      "startSec": 145.26,
+      "endSec": 147.26,
+      "text": "“And I can cook before Mia gets home.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s55",
+      "index": 55,
+      "paragraphIndex": 39,
+      "startSec": 147.62,
+      "endSec": 148.24,
+      "text": "“Can you?”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s56",
+      "index": 56,
+      "paragraphIndex": 40,
+      "startSec": 148.64,
+      "endSec": 150.0,
+      "text": "“I made soup last week.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s57",
+      "index": 57,
+      "paragraphIndex": 41,
+      "startSec": 150.54,
+      "endSec": 150.86,
+      "text": "“And?”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s58",
+      "index": 58,
+      "paragraphIndex": 42,
+      "startSec": 151.06,
+      "endSec": 152.46,
+      "text": "“We drank plenty of water.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s59",
+      "index": 59,
+      "paragraphIndex": 43,
+      "startSec": 152.88,
+      "endSec": 157.04,
+      "text": "Ben laughs so hard that he puts his cup down before he takes another drink."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s60",
+      "index": 60,
+      "paragraphIndex": 44,
+      "startSec": 157.54,
+      "endSec": 160.48,
+      "text": "They work through the other open tasks that afternoon."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s61",
+      "index": 61,
+      "paragraphIndex": 44,
+      "startSec": 160.96,
+      "endSec": 162.78,
+      "text": "Some remain with Ronan for now."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s62",
+      "index": 62,
+      "paragraphIndex": 44,
+      "startSec": 163.4,
+      "endSec": 165.92,
+      "text": "Others have a named person ready to take them."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s63",
+      "index": 63,
+      "paragraphIndex": 44,
+      "startSec": 166.46,
+      "endSec": 172.3,
+      "text": "They check that each person can find the current facts without asking him to repeat the whole story."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s64",
+      "index": 64,
+      "paragraphIndex": 45,
+      "startSec": 172.92,
+      "endSec": 177.82,
+      "text": "For one older question, Ronan cannot remember the latest factory answer."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s65",
+      "index": 65,
+      "paragraphIndex": 46,
+      "startSec": 178.22,
+      "endSec": 180.74,
+      "text": "He opens the company file and finds it."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s66",
+      "index": 66,
+      "paragraphIndex": 46,
+      "startSec": 181.1,
+      "endSec": 183.48,
+      "text": "The answer is there, beside the right date."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s67",
+      "index": 67,
+      "paragraphIndex": 47,
+      "startSec": 183.94,
+      "endSec": 185.72,
+      "text": "“I thought you knew everything in these,”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s68",
+      "index": 68,
+      "paragraphIndex": 47,
+      "startSec": 185.9,
+      "endSec": 186.6,
+      "text": "Ben says."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s69",
+      "index": 69,
+      "paragraphIndex": 48,
+      "startSec": 187.02,
+      "endSec": 188.7,
+      "text": "“Only when the file is open.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s70",
+      "index": 70,
+      "paragraphIndex": 49,
+      "startSec": 189.28,
+      "endSec": 190.48,
+      "text": "“A useful system.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s71",
+      "index": 71,
+      "paragraphIndex": 50,
+      "startSec": 190.98,
+      "endSec": 196.1,
+      "text": "By the end of the afternoon, Ben has received confirmation from the collection contact."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s72",
+      "index": 72,
+      "paragraphIndex": 50,
+      "startSec": 196.5,
+      "endSec": 198.24,
+      "text": "The address change is complete."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s73",
+      "index": 73,
+      "paragraphIndex": 51,
+      "startSec": 198.8,
+      "endSec": 202.02,
+      "text": "Ronan marks the task finished on the shared work list."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s74",
+      "index": 74,
+      "paragraphIndex": 51,
+      "startSec": 202.46,
+      "endSec": 205.42,
+      "text": "Then he puts the file where Ben can reach it the next morning."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s75",
+      "index": 75,
+      "paragraphIndex": 52,
+      "startSec": 205.78,
+      "endSec": 208.88,
+      "text": "His own book and lunch box are waiting beneath his desk."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s76",
+      "index": 76,
+      "paragraphIndex": 53,
+      "startSec": 209.34,
+      "endSec": 211.86,
+      "text": "At the gate, Mia asks how the day went."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s77",
+      "index": 77,
+      "paragraphIndex": 54,
+      "startSec": 212.38,
+      "endSec": 213.88,
+      "text": "“Ben answered my buyer.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s78",
+      "index": 78,
+      "paragraphIndex": 55,
+      "startSec": 214.24,
+      "endSec": 215.38,
+      "text": "“Clearwater's buyer.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s79",
+      "index": 79,
+      "paragraphIndex": 56,
+      "startSec": 215.7,
+      "endSec": 216.2,
+      "text": "“Yes."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s80",
+      "index": 80,
+      "paragraphIndex": 56,
+      "startSec": 216.46,
+      "endSec": 217.36,
+      "text": "And he did it well.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s81",
+      "index": 81,
+      "paragraphIndex": 57,
+      "startSec": 217.74,
+      "endSec": 219.08,
+      "text": "“You sound surprised.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s82",
+      "index": 82,
+      "paragraphIndex": 58,
+      "startSec": 219.46,
+      "endSec": 221.42,
+      "text": "“Only that he managed without my hand.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s83",
+      "index": 83,
+      "paragraphIndex": 59,
+      "startSec": 221.88,
+      "endSec": 223.68,
+      "text": "She looks at his hand and takes it."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s84",
+      "index": 84,
+      "paragraphIndex": 60,
+      "startSec": 224.04,
+      "endSec": 224.68,
+      "text": "“This one?”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s85",
+      "index": 85,
+      "paragraphIndex": 61,
+      "startSec": 225.12,
+      "endSec": 226.48,
+      "text": "“It has had a difficult day.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s86",
+      "index": 86,
+      "paragraphIndex": 62,
+      "startSec": 227.02,
+      "endSec": 228.68,
+      "text": "“I will give it something else to do.”"
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s87",
+      "index": 87,
+      "paragraphIndex": 63,
+      "startSec": 229.32,
+      "endSec": 232.68,
+      "text": "At the food shop, she passes him the bag of vegetables."
+    },
+    {
+      "id": "vol-5/018-Bens-Turn-to-Answer-s88",
+      "index": 88,
+      "paragraphIndex": 63,
+      "startSec": 233.22,
+      "endSec": 236.06,
+      "text": "He carries it home while she tells him about her own day."
+    }
+  ],
+  "cueGranularity": "sentence",
+  "alignment": "ctc-wav2vec2-fp32-v2",
+  "audioUrl": "/novels/vol-5/018-Bens-Turn-to-Answer.mp3",
+  "audioDurationSec": 236.353,
+  "alignmentSource": {
+    "audioSha256": "d36e9d183a37c94b40e90207d37b7e2069adc4299eb84a5181857ba6e865e5c7",
+    "textSha256": "7124eb6e641d464775768210724f68919a3dcc6d9424781d6dea62b8403f5fb6",
+    "spokenTokensSha256": "65a39dd4a9208b99873b19c03a41bf8cd02db5d3c2353e97936bf45c40fef37f"
+  }
+}
