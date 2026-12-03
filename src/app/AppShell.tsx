@@ -59,8 +59,7 @@ const ICONS = {
   ),
   practice: (
     <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
-      <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
-      <path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8" />
+      <path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6" />
     </svg>
   ),
   listening: (
@@ -149,7 +148,7 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
     title: "训练",
     icon: ICONS.train,
     items: [
-      { to: "/practice", label: "口译", icon: ICONS.practice },
+      { to: "/practice", label: "翻译", icon: ICONS.practice },
       { to: "/listening", label: "听写", icon: ICONS.listening },
       { to: "/writing", label: "写作", icon: ICONS.writing },
     ],
@@ -191,7 +190,7 @@ const MOBILE_NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
   {
     title: "训练",
     items: [
-      { to: "/practice", label: "口译", icon: ICONS.practice },
+      { to: "/practice", label: "翻译", icon: ICONS.practice },
       { to: "/listening", label: "听写", icon: ICONS.listening },
       { to: "/writing", label: "写作", icon: ICONS.writing },
     ],

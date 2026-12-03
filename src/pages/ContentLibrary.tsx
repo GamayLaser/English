@@ -147,7 +147,7 @@ export default function ContentLibrary({
               内容库
             </h2>
             <p className="type-secondary mt-1" style={{ color: c.fgMuted }}>
-              管理口译句子和听写原文。阅读短文还没有练习页，先不放在题库里。
+              管理翻译句子和听写原文。阅读短文还没有练习页，先不放在题库里。
             </p>
           </div>
           {showTabs && (

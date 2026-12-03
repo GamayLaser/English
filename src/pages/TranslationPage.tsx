@@ -78,22 +78,8 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const [holdAdvance, setHoldAdvance] = useState(false);
   const [directionMode, setDirectionMode] = useState<PracticeDirectionMode>("zh2en");
   const [sourceFilter, setSourceFilter] = useState<PracticeSourceFilter>("smart");
-  const [micActive, setMicActive] = useState(false);
   const answerInputRef = useRef<HTMLTextAreaElement>(null);
-  const micRef = useRef<{ stop: () => void } | null>(null);
   const current = questions[index];
-
-  function stopMic() {
-    if (micRef.current) {
-      try {
-        micRef.current.stop();
-      } catch {}
-      micRef.current = null;
-    }
-    setMicActive(false);
-  }
-
-  useEffect(() => () => stopMic(), []);
 
   useEffect(() => {
     if (!wrongIdParam) return;
@@ -134,10 +120,6 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     setSearchParams({}, { replace: true });
   }, [sourceParam]);
 
-  const hasSpeech =
-    typeof window !== "undefined" &&
-    Boolean((window as unknown as Record<string, unknown>).SpeechRecognition || (window as unknown as Record<string, unknown>).webkitSpeechRecognition);
-
   function replacePractice(next: TranslationPracticeSession) {
     setPractice(next);
     saveTranslationPracticeSession(next);
@@ -150,7 +132,6 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
       setMessage("请输入翻译后再提交。");
       return;
     }
-    stopMic();
     setBusy(true);
     setMessage("");
     try {
@@ -170,7 +151,6 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   }
 
   function next() {
-    stopMic();
     if (index + 1 >= questions.length) {
       const nextBatch = buildQuestionBatch(directionMode, sourceFilter);
       replacePractice({
@@ -187,7 +167,6 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   }
 
   function switchSettings(nextDir = directionMode, nextSource = sourceFilter) {
-    stopMic();
     replacePractice({
       ...createSession(nextDir, nextSource),
       attempts,
@@ -211,39 +190,6 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     return () => window.cancelAnimationFrame(frame);
   }, [index, evaluation]);
 
-  function toggleVoiceAnswer() {
-    if (micActive) {
-      micRef.current?.stop();
-      setMicActive(false);
-      return;
-    }
-    const w = window as unknown as Record<string, unknown>;
-    const Ctor = (w.SpeechRecognition || w.webkitSpeechRecognition) as
-      | (new () => {
-          lang: string;
-          interimResults: boolean;
-          onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null;
-          onerror: (() => void) | null;
-          onend: (() => void) | null;
-          start: () => void;
-          stop: () => void;
-        })
-      | undefined;
-    if (!Ctor) return;
-    const rec = new Ctor();
-    rec.lang = current.direction === "zh2en" ? "en-US" : "zh-CN";
-    rec.interimResults = false;
-    rec.onresult = (e) => {
-      const text = e.results?.[0]?.[0]?.transcript?.trim();
-      if (text) replacePractice({ ...practice, answer: answer ? `${answer} ${text}` : text });
-    };
-    rec.onerror = () => setMicActive(false);
-    rec.onend = () => setMicActive(false);
-    micRef.current = rec;
-    setMicActive(true);
-    rec.start();
-  }
-
   function onAnswerKeyDown(event: React.KeyboardEvent<HTMLTextAreaElement>) {
     if (event.key !== "Enter" || event.shiftKey || event.nativeEvent.isComposing || busy || evaluation || !answer.trim()) return;
     event.preventDefault();
@@ -256,13 +202,13 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     <div className="container-focus space-y-2.5 sm:space-y-4 pb-8 zen-page-enter">
       {/* Slim Top Control Bar */}
       <div
-        className="mx-auto flex w-full max-w-[720px] flex-wrap items-center justify-between gap-2 rounded-2xl border px-2.5 py-2 sm:px-3.5"
+        className="mx-auto flex w-full max-w-[720px] flex-col gap-2 sm:flex-row sm:items-center sm:justify-between rounded-2xl border p-2 sm:px-3.5 sm:py-2"
         style={{ background: "var(--bg-surface)", borderColor: "var(--border-subtle)" }}
       >
         <div
           role="tablist"
           aria-label="翻译方向模式"
-          className="flex items-center gap-1 rounded-xl p-0.5"
+          className="grid grid-cols-3 sm:flex items-center gap-1 rounded-xl p-0.5 w-full sm:w-auto"
           style={{ background: c.inputBg }}
         >
           {(
@@ -284,7 +230,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                   setDirectionMode(id);
                   switchSettings(id, sourceFilter);
                 }}
-                className="rounded-lg px-2.5 py-1 text-xs font-medium whitespace-nowrap cursor-pointer transition-colors"
+                className="rounded-lg px-2.5 py-1.5 sm:py-1 text-xs font-medium text-center whitespace-nowrap cursor-pointer transition-colors"
                 style={{
                   background: active ? c.card : "transparent",
                   color: active ? c.fg : c.fgMuted,
@@ -297,7 +243,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
           })}
         </div>
 
-        <div className="flex items-center gap-2 ml-auto">
+        <div className="flex items-center gap-2 w-full sm:w-auto sm:ml-auto">
           <select
             value={sourceFilter}
             onChange={(e) => {
@@ -306,7 +252,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               setSourceFilter(s);
               switchSettings(directionMode, s);
             }}
-            className="h-7 sm:h-8 rounded-lg border px-2 text-xs font-medium outline-none"
+            className="h-8 flex-1 min-w-0 sm:flex-none rounded-lg border px-2.5 text-xs font-medium outline-none"
             style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
             aria-label="选择语料来源"
           >
@@ -315,7 +261,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             <option value="builtin">内置句库</option>
           </select>
           <span
-            className="rounded-lg px-2 py-1 text-xs font-semibold zen-tnum shrink-0"
+            className="inline-flex h-8 items-center rounded-lg px-2.5 text-xs font-semibold zen-tnum shrink-0"
             style={{ background: c.inputBg, color: c.accent }}
           >
             已答 {attempts.length} 题
@@ -356,43 +302,22 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         {!evaluation ? (
           <>
             <div className="w-full rounded-2xl border p-3 sm:p-4 md:p-5 zen-card" style={{ borderColor: "var(--border-subtle)" }}>
-              {/* Top Action Bar inside Input Box so mobile keyboard never covers Submit / Mic */}
+              {/* Top Action Bar inside Input Box so mobile keyboard never covers Submit */}
               <div className="mb-2 flex items-center justify-between gap-2">
                 <label htmlFor="translation-answer" className="text-xs sm:text-sm font-semibold" style={{ color: c.fg }}>
                   你的译文
                 </label>
-                <div className="flex items-center gap-1.5">
-                  {hasSpeech && (
-                    <button
-                      type="button"
-                      onClick={toggleVoiceAnswer}
-                      className="inline-flex h-8 items-center gap-1 rounded-xl px-2.5 text-xs font-medium cursor-pointer transition-colors"
-                      style={
-                        micActive
-                          ? { background: c.dangerDim, color: c.danger }
-                          : { background: c.inputBg, color: c.fgSub, border: `1px solid ${c.borderSub}` }
-                      }
-                      aria-label={micActive ? "停止口译录音" : "语音口译输入"}
-                    >
-                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                        <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
-                        <path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8" />
-                      </svg>
-                      <span>{micActive ? "停止" : "语音"}</span>
-                    </button>
-                  )}
-                  <Button
-                    type="button"
-                    variant="primary"
-                    c={c}
-                    aria-label="提交翻译"
-                    disabled={busy || !answer.trim()}
-                    onClick={() => void submit()}
-                    className="h-8 px-3.5 text-xs font-semibold"
-                  >
-                    {busy ? "提交中…" : "提交译文"}
-                  </Button>
-                </div>
+                <Button
+                  type="button"
+                  variant="primary"
+                  c={c}
+                  aria-label="提交翻译"
+                  disabled={busy || !answer.trim()}
+                  onClick={() => void submit()}
+                  className="h-8 px-3.5 text-xs font-semibold"
+                >
+                  {busy ? "提交中…" : "提交译文"}
+                </Button>
               </div>
               <textarea
                 id="translation-answer"
@@ -403,7 +328,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                 value={answer}
                 onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
                 onKeyDown={onAnswerKeyDown}
-                placeholder={hasSpeech ? "在此输入译文，或点右上角「语音」口译输入…" : "在这里输入你的译文…"}
+                placeholder="在这里输入你的译文…"
                 className="w-full resize-y rounded-xl border px-3 py-2 text-sm sm:text-base leading-relaxed outline-none transition focus:border-[var(--accent-primary)] focus:ring-4 focus:ring-[var(--accent-primary)]/15 min-h-[72px] md:min-h-[112px]"
                 style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg, caretColor: c.accent }}
               />
