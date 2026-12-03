@@ -1,4 +1,5 @@
 import { memo, useCallback, useEffect, useRef, useState, type MouseEvent, type RefObject } from "react";
+import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
@@ -43,7 +44,7 @@ type TranscriptRowProps = {
   subMode: SubtitleMode;
   fontSize: number;
   c: ThemeColors;
-  activeLineRef: RefObject<HTMLButtonElement | null>;
+  activeLineRef: RefObject<HTMLDivElement | null>;
   vocabMatcher: VocabMatcher | null;
   vocabMastered: Set<string>;
   onJump: (cue: SubtitleCue) => void;
@@ -65,79 +66,92 @@ const TranscriptRow = memo(function TranscriptRow({
   onSave,
   onOpenVocab,
 }: TranscriptRowProps) {
-  const rowLineHeight = 1.48;
-  const firstLinePx = Math.round(fontSize * rowLineHeight);
+  const rowLineHeight = 1.5;
   return (
     <div
-      className="flex items-start gap-2 rounded-xl px-2.5 py-2 transition-colors"
+      ref={isActive ? activeLineRef : undefined}
+      className="rounded-xl px-1.5 py-1.5 sm:px-2.5 sm:py-2 transition-colors"
       style={{
         background: isActive ? c.accentDim : "transparent",
         border: `1px solid ${isActive ? `${c.accent}44` : "transparent"}`,
       }}
     >
-      <button
-        ref={isActive ? activeLineRef : null}
-        type="button"
-        onClick={() => onJump(cue)}
-        className="flex-1 text-left cursor-pointer min-w-0"
-      >
-        <div className="flex items-start gap-2.5">
-          <span
-            className="inline-flex items-center text-[11px] font-medium zen-tnum shrink-0"
-            style={{ color: isActive ? c.accent : c.fgDim, height: `${firstLinePx}px` }}
-          >
-            {formatTime(cue.startSec)}
-          </span>
-          <div className="min-w-0 space-y-1">
-            {subMode !== "hidden" ? (
-              <p
-                style={{
-                  color: isActive ? c.accent : c.fg,
-                  fontFamily: READING_FONT_FAMILY,
-                  fontSize: `${fontSize}px`,
-                  lineHeight: rowLineHeight,
-                }}
-                lang="en"
-              >
-                <VocabLinkedText
-                  text={cue.en}
-                  matcher={vocabMatcher}
-                  excludedIds={vocabMastered}
-                  onOpen={onOpenVocab}
-                />
-              </p>
-            ) : (
-              <p
-                className="inline-flex items-center text-[13px] italic"
-                style={{ color: c.fgMuted, minHeight: `${firstLinePx}px` }}
-              >
-                （盲听隐藏 · 点击可跳播）
-              </p>
-            )}
-            {subMode === "bilingual" && cue.zh && (
-              <p
-                className="leading-snug"
-                style={{ color: c.fgMuted, fontSize: `${Math.max(13, fontSize - 6)}px` }}
-              >
-                {cue.zh}
-              </p>
-            )}
-          </div>
-        </div>
-      </button>
-      <div className="shrink-0 flex items-center" style={{ height: `${firstLinePx}px` }}>
+      <div className="flex items-center justify-between gap-2 mb-0.5">
+        <button
+          type="button"
+          onClick={() => onJump(cue)}
+          className="text-[11px] font-medium zen-tnum leading-none cursor-pointer"
+          style={{ color: isActive ? c.accent : c.fgDim }}
+        >
+          {formatTime(cue.startSec)}
+        </button>
         <button
           type="button"
           onClick={() => onSave(cue)}
-          className="rounded-lg px-2 py-1 text-[11px] font-medium cursor-pointer"
+          className="grid size-6 -mr-0.5 place-items-center rounded-md cursor-pointer transition-colors"
           style={{
-            background: isSaved ? c.successDim : c.inputBg,
-            color: isSaved ? c.success : c.fgMuted,
+            background: isSaved ? c.successDim : "transparent",
+            color: isSaved ? c.success : c.fgDim,
           }}
-          title="收藏到个人语块本"
+          title={isSaved ? "已存语块本" : "收藏到个人语块本"}
+          aria-label={isSaved ? "已收藏" : "收藏到个人语块本"}
         >
-          {isSaved ? "已存" : "收藏"}
+          <svg
+            width="13"
+            height="13"
+            viewBox="0 0 24 24"
+            fill={isSaved ? "currentColor" : "none"}
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+          </svg>
         </button>
+      </div>
+      <div
+        role="button"
+        tabIndex={0}
+        onClick={() => onJump(cue)}
+        onKeyDown={(e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            onJump(cue);
+          }
+        }}
+        className="w-full text-left cursor-pointer min-w-0 space-y-1 outline-none"
+      >
+        {subMode !== "hidden" ? (
+          <p
+            style={{
+              color: isActive ? c.accent : c.fg,
+              fontFamily: READING_FONT_FAMILY,
+              fontSize: `${fontSize}px`,
+              lineHeight: rowLineHeight,
+            }}
+            lang="en"
+          >
+            <VocabLinkedText
+              text={cue.en}
+              matcher={vocabMatcher}
+              excludedIds={vocabMastered}
+              onOpen={onOpenVocab}
+            />
+          </p>
+        ) : (
+          <p className="text-[13px] italic" style={{ color: c.fgMuted }}>
+            （盲听隐藏 · 点击可跳播）
+          </p>
+        )}
+        {subMode === "bilingual" && cue.zh && (
+          <p
+            className="leading-snug"
+            style={{ color: c.fgMuted, fontSize: `${Math.max(13, fontSize - 6)}px` }}
+          >
+            {cue.zh}
+          </p>
+        )}
       </div>
     </div>
   );
@@ -174,15 +188,29 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [vocabBookmarks, setVocabBookmarks] = useState<Set<string>>(() => loadVocabProgress().bookmarked);
   const [vocabMastered, setVocabMastered] = useState<Set<string>>(() => loadVocabProgress().mastered);
   const [activeVocabCard, setActiveVocabCard] = useState<VocabCardAnchor | null>(null);
+  const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
+  const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
 
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const transcriptScrollRef = useRef<HTMLDivElement | null>(null);
-  const activeLineRef = useRef<HTMLButtonElement | null>(null);
+  const activeLineRef = useRef<HTMLDivElement | null>(null);
+  const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const recordAudioRef = useRef<HTMLAudioElement | null>(null);
   const compareTimerRef = useRef<number | null>(null);
   const pendingSeekSecRef = useRef<number | null>(null);
   const skipNextAutoScrollRef = useRef(false);
+
+  useEffect(() => {
+    if (!toolsDrawerOpen) return;
+    const onPointerDown = (event: PointerEvent) => {
+      if (toolsDrawerRef.current && !toolsDrawerRef.current.contains(event.target as Node)) {
+        setToolsDrawerOpen(false);
+      }
+    };
+    document.addEventListener("pointerdown", onPointerDown, true);
+    return () => document.removeEventListener("pointerdown", onPointerDown, true);
+  }, [toolsDrawerOpen]);
 
   useEffect(() => {
     return () => {
@@ -484,11 +512,84 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const prevShow = activeShowIdx > 0 ? shows[activeShowIdx - 1] : null;
   const nextShow = activeShowIdx >= 0 && activeShowIdx < shows.length - 1 ? shows[activeShowIdx + 1] : null;
 
+  const cycleSubMode = () => {
+    setSubMode((curr) => (curr === "bilingual" ? "en" : curr === "en" ? "hidden" : "bilingual"));
+  };
+  const subModeLabel = subMode === "bilingual" ? "双语" : subMode === "en" ? "英文" : "盲听";
+
+  function toolChip(
+    label: string,
+    onClick: () => void,
+    active = false,
+    disabled = false,
+    danger = false,
+  ) {
+    return (
+      <button
+        type="button"
+        disabled={disabled}
+        onClick={onClick}
+        title={label.includes("×") ? MEDIA_SHORTCUT_HINT : undefined}
+        className="w-full shrink-0 whitespace-nowrap min-h-8 rounded-xl px-2.5 text-xs font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40"
+        style={
+          danger
+            ? { background: c.dangerDim, color: c.danger }
+            : active
+              ? { background: c.accentDim, color: c.accent }
+              : { background: c.inputBg, color: c.fgSub }
+        }
+      >
+        {label}
+      </button>
+    );
+  }
+
+  function renderShowsTools() {
+    return (
+      <>
+        {toolChip("返回片库", () => { setToolsDrawerOpen(false); backToLibrary(); })}
+        {toolChip(`字幕 ${subModeLabel}`, cycleSubMode, subMode !== "bilingual")}
+        {toolChip(
+          rightTab === "cloze" ? "看台词" : "盲听填空",
+          () => {
+            setRightTab((tab) => {
+              const next = tab === "cloze" ? "transcript" : "cloze";
+              if (next === "cloze") setClozeChecked(false);
+              return next;
+            });
+          },
+          rightTab === "cloze",
+        )}
+        {toolChip(`字号 ${fontStyle.label}`, () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
+        {toolChip(`${speed}×`, () => setSpeed((s) => SPEEDS[(SPEEDS.indexOf(s) + 1) % SPEEDS.length]), speed !== 1)}
+        {toolChip("上一句", () => stepCue(-1), false, !cues.length)}
+        {toolChip("重听本句", () => stepCue(0), false, !cues.length)}
+        {toolChip("下一句", () => stepCue(1), false, !cues.length)}
+        {toolChip(
+          "单句循环",
+          () => {
+            const next = !loopSentence;
+            setLoopSentence(next);
+            if (next && activeCue) setLockedCue(activeCue);
+          },
+          loopSentence,
+          !cues.length,
+        )}
+        {toolChip(recording ? "停止录音" : "跟读录音", () => void toggleShadowRecord(), recording, false, recording)}
+        {myRecordingUrl && toolChip("原声对比", playShadowComparison, true)}
+        {shows.length > 1 && toolChip("上一集", () => { if (prevShow) void selectShow(prevShow); }, false, !prevShow)}
+        {shows.length > 1 && toolChip("下一集", () => { if (nextShow) void selectShow(nextShow); }, false, !nextShow)}
+      </>
+    );
+  }
+
   return (
     <div
       className={
         videoSrc
-          ? "zen-page-enter -mx-4 -my-5 px-3 pt-2 pb-2 h-[calc(100dvh-3.5rem)] flex flex-col gap-2 overflow-hidden md:-mx-7 md:-my-6 md:px-6 md:pt-3 md:pb-3 lg:mx-0 lg:my-0 lg:h-auto lg:block lg:space-y-4 lg:p-0 lg:pb-8 lg:overflow-visible"
+          ? `zen-page-enter -mx-4 -my-5 px-1 pt-1.5 pb-1.5 sm:px-2 h-[calc(100dvh-3.5rem)] flex flex-col gap-1.5 overflow-hidden md:-mx-7 md:-my-6 md:px-2.5 md:pt-2 md:pb-2 ${
+              !pcDockCollapsed ? "lg:pl-[6.25rem] lg:pr-1.5" : "lg:px-2"
+            }`
           : "space-y-4 pb-8 zen-page-enter"
       }
     >
@@ -499,83 +600,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           title="美剧精听"
           description="片库来自 public/shows。点击任意剧集进入精听详情页。"
         />
-      ) : (
-        /* Slim Studio Top Bar */
-        <div
-          className="shrink-0 flex flex-wrap items-center justify-between gap-2 rounded-2xl px-3 py-2 lg:px-4 lg:py-2.5 zen-card"
-          style={{ borderColor: c.borderSub }}
-        >
-          <div className="flex items-center gap-2 min-w-0 flex-1">
-            <Button c={c} variant="secondary" onClick={backToLibrary}>
-              ← 返回
-            </Button>
-            <h1 className="text-sm lg:text-base font-semibold truncate min-w-0" style={{ color: c.fg }}>
-              {activeTitle}
-            </h1>
-            {cues.length > 0 && (
-              <span
-                className="shrink-0 rounded-full px-2 py-0.5 text-[11px] font-medium zen-tnum"
-                style={{ background: c.inputBg, color: c.fgMuted }}
-              >
-                {activeCueIndex >= 0 ? `${activeCueIndex + 1}/${cues.length}` : `${cues.length} 句`}
-              </span>
-            )}
-          </div>
-
-          <div className="flex items-center gap-1.5 shrink-0">
-            {/* Subtitle Mode Segmented Control */}
-            <div
-              role="tablist"
-              aria-label="字幕显示模式"
-              className="inline-flex items-center rounded-xl p-0.5 lg:p-1 gap-0.5"
-              style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}
-            >
-              {(
-                [
-                  { id: "bilingual", label: "双语", desktopLabel: "中英双语" },
-                  { id: "en", label: "英文", desktopLabel: "仅看英文" },
-                  { id: "hidden", label: "盲听", desktopLabel: "盲听" },
-                ] as const
-              ).map((item) => {
-                const active = subMode === item.id;
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={active}
-                    onClick={() => setSubMode(item.id)}
-                    className="rounded-lg px-2 py-1 lg:px-2.5 text-xs font-medium transition-all cursor-pointer"
-                    style={
-                      active
-                        ? { background: c.card, color: c.fg, boxShadow: "0 1px 2px rgba(15,23,42,0.06)" }
-                        : { color: c.fgMuted }
-                    }
-                  >
-                    <span className="lg:hidden">{item.label}</span>
-                    <span className="hidden lg:inline">{item.desktopLabel}</span>
-                  </button>
-                );
-              })}
-            </div>
-
-            {shows.length > 1 && (
-              <div className="hidden lg:flex items-center gap-1">
-                <Button c={c} variant="ghost" disabled={!prevShow} onClick={() => prevShow && void selectShow(prevShow)}>
-                  上一集
-                </Button>
-                <Button c={c} variant="ghost" disabled={!nextShow} onClick={() => nextShow && void selectShow(nextShow)}>
-                  下一集
-                </Button>
-              </div>
-            )}
-          </div>
-        </div>
-      )}
+      ) : null}
 
       {statusMessage && (
         <p
-          className="shrink-0 rounded-xl px-4 py-2 text-xs lg:text-sm"
+          className="shrink-0 rounded-xl px-3 py-1.5 text-xs lg:text-sm"
           style={{ background: c.accentDim, color: c.accent }}
         >
           {statusMessage}
@@ -583,13 +612,35 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       )}
 
       {videoSrc ? (
-        /* Main Player + Transcript Studio */
-        <div className="flex-1 min-h-0 flex flex-col gap-2 lg:grid lg:gap-5 lg:grid-cols-[1.55fr_1fr] lg:items-stretch">
-        {/* Top (Mobile) / Left (Desktop): Pinned Video Player + Transport Controls */}
-        <div className="shrink-0 flex flex-col gap-2 lg:gap-3.5 min-w-0">
+        /* Main Player + Transcript Studio (with Novel-style collapsible dock) */
+        <div className="relative flex-1 min-h-0 w-full max-w-[1680px] mx-auto flex flex-col gap-1.5 lg:grid lg:gap-4 lg:grid-cols-[1.45fr_1fr] lg:items-stretch">
+        {/* Top (Mobile) / Left (Desktop): Pinned Video Player */}
+        <div className="shrink-0 flex flex-col gap-2 min-w-0">
+          {/* Ultra-slim 1-line episode title strip (no bulky card chrome) */}
+          <div className="flex items-center justify-between gap-2 px-1">
+            <div className="flex items-center gap-1.5 min-w-0">
+              <button
+                type="button"
+                onClick={backToLibrary}
+                className="shrink-0 rounded-lg px-2 py-0.5 text-xs font-medium cursor-pointer"
+                style={{ background: c.inputBg, color: c.fgSub }}
+              >
+                ← 片库
+              </button>
+              <h1 className="text-xs sm:text-sm font-semibold truncate min-w-0" style={{ color: c.fg }}>
+                {activeTitle}
+              </h1>
+            </div>
+            {cues.length > 0 && (
+              <span className="shrink-0 text-[11px] font-medium zen-tnum" style={{ color: c.fgMuted }}>
+                {activeCueIndex >= 0 ? `${activeCueIndex + 1}/${cues.length}` : `${cues.length} 句`}
+              </span>
+            )}
+          </div>
+
           <Card c={c} className="overflow-hidden">
             <div
-              className="relative w-full overflow-hidden flex items-center justify-center bg-black max-h-[29dvh] sm:max-h-[34dvh] lg:max-h-none"
+              className="relative w-full overflow-hidden flex items-center justify-center bg-black max-h-[32dvh] sm:max-h-[38dvh] lg:max-h-none"
               style={{ aspectRatio: videoAspect }}
             >
               <video
@@ -635,57 +686,10 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             </div>
           </Card>
 
-          {/* Compact Mobile Transport Bar (keeps transcript tall & video pinned) */}
-          <div className="flex lg:hidden items-center gap-1.5 overflow-x-auto zen-no-scrollbar py-0.5">
-            <Button c={c} variant="secondary" disabled={!cues.length} onClick={() => stepCue(-1)}>
-              上一句
-            </Button>
-            <Button c={c} variant="secondary" disabled={!cues.length} onClick={() => stepCue(0)}>
-              重听
-            </Button>
-            <Button c={c} variant="secondary" disabled={!cues.length} onClick={() => stepCue(1)}>
-              下一句
-            </Button>
-            <Button
-              c={c}
-              variant="ghost"
-              onClick={() => setSpeed((s) => SPEEDS[(SPEEDS.indexOf(s) + 1) % SPEEDS.length])}
-            >
-              {speed}x
-            </Button>
-            <Button
-              c={c}
-              variant={loopSentence ? "primary" : "secondary"}
-              disabled={!cues.length}
-              onClick={() => {
-                const next = !loopSentence;
-                setLoopSentence(next);
-                if (next && activeCue) setLockedCue(activeCue);
-              }}
-            >
-              {loopSentence ? "循环 ✓" : "循环"}
-            </Button>
-            <Button
-              c={c}
-              variant={recording ? "danger" : "secondary"}
-              onClick={() => void toggleShadowRecord()}
-            >
-              {recording ? "停止" : "跟读"}
-            </Button>
-            {myRecordingUrl && (
-              <Button c={c} variant="primary" onClick={playShadowComparison}>
-                对比
-              </Button>
-            )}
-          </div>
-
-          {/* Desktop Spotlight + Transport & Shadowing Dock */}
-          <Card c={c} className="hidden lg:block p-5 space-y-3.5">
-            {cues.length > 0 && (
-              <div
-                className="rounded-xl px-4 py-3 flex items-start justify-between gap-3"
-                style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}
-              >
+          {/* Desktop Current Sentence Spotlight (compact, actions moved to collapsible dock) */}
+          {cues.length > 0 && (
+            <Card c={c} className="hidden lg:block p-3.5">
+              <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center gap-2 text-[11px] font-medium" style={{ color: c.fgMuted }}>
                     <span className="zen-tnum">{activeCue ? formatTime(activeCue.startSec) : "00:00"}</span>
@@ -718,126 +722,27 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 {activeCue && (
                   <button
                     type="button"
-                    onClick={() => {
-                      addUserChunk({ en: activeCue.en, zh: activeCue.zh, context: activeTitle, source: "shows" });
-                      setSavedCueIds((prev) => new Set(prev).add(activeCue.id));
-                    }}
-                    className="shrink-0 rounded-lg px-2.5 py-1.5 text-xs font-medium cursor-pointer"
+                    onClick={() => saveCue(activeCue)}
+                    className="grid size-8 shrink-0 place-items-center rounded-lg cursor-pointer"
                     style={{
-                      background: savedCueIds.has(activeCue.id) ? c.successDim : c.card,
+                      background: savedCueIds.has(activeCue.id) ? c.successDim : c.inputBg,
                       color: savedCueIds.has(activeCue.id) ? c.success : c.accent,
-                      border: `1px solid ${c.borderSub}`,
                     }}
+                    title={savedCueIds.has(activeCue.id) ? "已存语块本" : "收藏本句"}
+                    aria-label="收藏本句"
                   >
-                    {savedCueIds.has(activeCue.id) ? "已存语块 ✓" : "收藏本句"}
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill={savedCueIds.has(activeCue.id) ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2">
+                      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                    </svg>
                   </button>
                 )}
               </div>
-            )}
-
-            <div className="flex flex-wrap items-center justify-between gap-2.5">
-              {/* Playback Group */}
-              <div className="flex flex-wrap items-center gap-1.5">
-                <Button c={c} variant="secondary" disabled={!cues.length} onClick={() => stepCue(-1)}>
-                  ← 上一句
-                </Button>
-                <Button c={c} variant="secondary" disabled={!cues.length} onClick={() => stepCue(0)}>
-                  重听本句
-                </Button>
-                <Button c={c} variant="secondary" disabled={!cues.length} onClick={() => stepCue(1)}>
-                  下一句 →
-                </Button>
-                <Button
-                  c={c}
-                  variant="ghost"
-                  onClick={() =>
-                    setSpeed((s) => SPEEDS[(SPEEDS.indexOf(s) + 1) % SPEEDS.length])
-                  }
-                >
-                  {speed}x
-                </Button>
-                <span className="hidden xl:inline text-[11px]" style={{ color: c.fgDim }}>{MEDIA_SHORTCUT_HINT}</span>
-              </div>
-
-              {/* Shadowing Group */}
-              <div className="flex flex-wrap items-center gap-1.5">
-                <Button
-                  c={c}
-                  variant={loopSentence ? "primary" : "secondary"}
-                  disabled={!cues.length}
-                  onClick={() => {
-                    const next = !loopSentence;
-                    setLoopSentence(next);
-                    if (next && activeCue) setLockedCue(activeCue);
-                  }}
-                >
-                  {loopSentence ? "单句循环 ✓" : "单句循环"}
-                </Button>
-                <Button
-                  c={c}
-                  variant={recording ? "danger" : "secondary"}
-                  onClick={() => void toggleShadowRecord()}
-                >
-                  {recording ? "停止录音" : "跟读录音"}
-                </Button>
-                {myRecordingUrl && (
-                  <Button c={c} variant="primary" onClick={playShadowComparison}>
-                    原声 → 我的对比
-                  </Button>
-                )}
-              </div>
-            </div>
-          </Card>
+            </Card>
+          )}
         </div>
 
-        {/* Bottom (Mobile) / Right (Desktop): Independent Scrolling Transcript / Cloze */}
-        <Card c={c} className="flex flex-col flex-1 min-h-0 lg:flex-none lg:h-[620px]">
-          <div
-            className="px-4 py-3 border-b flex items-center justify-between gap-2"
-            style={{ borderColor: c.borderSub }}
-          >
-            <div className="flex items-center gap-1.5 rounded-lg p-0.5" style={{ background: c.inputBg }}>
-              <button
-                type="button"
-                onClick={() => setRightTab("transcript")}
-                className="rounded-md px-2.5 py-1 text-xs font-medium cursor-pointer"
-                style={rightTab === "transcript" ? { background: c.card, color: c.fg } : { color: c.fgMuted }}
-              >
-                台词 ({cues.length})
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  setRightTab("cloze");
-                  setClozeChecked(false);
-                }}
-                className="rounded-md px-2.5 py-1 text-xs font-medium cursor-pointer"
-                style={rightTab === "cloze" ? { background: c.card, color: c.fg } : { color: c.fgMuted }}
-              >
-                盲听填空
-              </button>
-            </div>
-            <div
-              className="inline-flex items-center rounded-lg p-0.5"
-              style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}
-              title="台词字号"
-            >
-              {READING_FONT_SIZES.map((fs, idx) => (
-                <button
-                  key={fs.label}
-                  type="button"
-                  onClick={() => setFontIdx(idx)}
-                  className="rounded-md px-2 py-0.5 text-xs font-medium cursor-pointer transition-colors"
-                  style={{
-                    background: fontIdx === idx ? c.card : "transparent",
-                    color: fontIdx === idx ? c.accent : c.fgMuted,
-                  }}
-                >
-                  {fs.label}
-                </button>
-              ))}
-            </div>
-          </div>
+        {/* Bottom (Mobile) / Right (Desktop): Full-Width Independent Scrolling Transcript / Cloze */}
+        <Card c={c} className="flex flex-col flex-1 min-h-0 overflow-hidden">
 
           {rightTab === "cloze" ? (
             <div className="flex-1 overflow-y-auto p-4 space-y-4">
@@ -917,7 +822,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
               )}
             </div>
           ) : (
-            <div ref={transcriptScrollRef} className="flex-1 min-h-0 overflow-y-auto p-3 space-y-1.5">
+            <div ref={transcriptScrollRef} className="flex-1 min-h-0 overflow-y-auto px-1.5 py-2 sm:p-2.5 space-y-1">
             {cues.length === 0 ? (
               <div className="h-full grid place-items-center text-center px-4">
                 <p className="text-sm" style={{ color: c.fgMuted }}>
@@ -956,6 +861,24 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           </div>
           )}
         </Card>
+
+        {!pcDockCollapsed && (
+          <div
+            className="hidden lg:flex absolute right-full top-1/2 -translate-y-1/2 mr-3 z-40 w-[92px] flex-col gap-1.5 rounded-2xl p-1.5 zen-card zen-glass"
+            style={{ borderColor: c.border }}
+          >
+            {renderShowsTools()}
+            <button
+              type="button"
+              onClick={() => setPcDockCollapsed(true)}
+              title="收起左侧工具栏"
+              className="w-full rounded-lg py-0.5 text-[11px] opacity-65 hover:opacity-100 cursor-pointer"
+              style={{ color: c.fgMuted }}
+            >
+              ‹ 收起
+            </button>
+          </div>
+        )}
       </div>
       ) : (
         /* Cinema Poster Show Library (2-layer: Canvas -> Poster Cards) */
@@ -1079,6 +1002,34 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             </div>
           )}
         </section>
+      )}
+      {videoSrc && typeof document !== "undefined" && createPortal(
+        <div className={`fixed right-0 top-1/2 -translate-y-1/2 z-[45] ${!pcDockCollapsed ? "lg:hidden" : ""}`}>
+          {toolsDrawerOpen ? (
+            <div
+              ref={toolsDrawerRef}
+              className="relative z-50 mr-2 w-[96px] flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass"
+              style={{ borderColor: c.border }}
+            >
+              {renderShowsTools()}
+            </div>
+          ) : (
+            <button
+              type="button"
+              onClick={() => {
+                if (pcDockCollapsed && window.innerWidth >= 1024) setPcDockCollapsed(false);
+                else setToolsDrawerOpen(true);
+              }}
+              aria-label="展开操作栏"
+              title="展开操作栏"
+              className="w-2 sm:w-2.5 h-16 rounded-l-md flex items-center justify-center shadow-md cursor-pointer opacity-80 hover:opacity-100 hover:w-3 transition-all"
+              style={{ background: c.accent, color: c.accentFg }}
+            >
+              <span className="w-0.5 h-7 rounded-full bg-white/85" />
+            </button>
+          )}
+        </div>,
+        document.body,
       )}
       <VocabCardPopover
         c={c}

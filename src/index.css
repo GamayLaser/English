@@ -1099,7 +1099,7 @@ html.dark .novel-vocab-hit:hover {
 /* ── Inline cue highlight with symmetrical left/right padding on every wrapped line ── */
 .zen-cue-text {
   display: inline;
-  padding: 2px 8px;
+  padding: 2px 6px;
   border-radius: 6px;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;

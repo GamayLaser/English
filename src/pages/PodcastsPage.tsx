@@ -860,11 +860,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       <div
         className={
           immersive
-            ? `fixed inset-0 z-40 flex min-h-0 items-stretch justify-center overflow-hidden px-1.5 py-2 sm:px-4 sm:py-3 lg:py-4 ${
-                !pcDockCollapsed ? "lg:pl-[6.75rem] lg:pr-3" : "lg:px-4"
+            ? `fixed inset-0 z-40 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 py-1.5 sm:px-2 sm:py-2.5 lg:py-3 ${
+                !pcDockCollapsed ? "lg:pl-[6.25rem] lg:pr-1.5" : "lg:px-2"
               }`
-            : `zen-page-enter -mx-4 -my-5 flex min-h-0 items-stretch justify-center overflow-hidden px-1.5 sm:px-3 md:-mx-7 md:-my-6 md:px-4 h-[calc(100dvh-3.5rem)] py-2.5 md:py-3.5 ${
-                !pcDockCollapsed ? "lg:pl-[6.75rem] lg:pr-3" : "lg:px-4"
+            : `zen-page-enter -mx-4 -my-5 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 sm:px-2 md:-mx-7 md:-my-6 md:px-2.5 h-[calc(100dvh-3.5rem)] py-1.5 sm:py-2.5 ${
+                !pcDockCollapsed ? "lg:pl-[6.25rem] lg:pr-1.5" : "lg:px-2"
               }`
         }
         style={immersive ? { background: "var(--bg-canvas)" } : undefined}
@@ -875,7 +875,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             dualPage
               ? "max-w-5xl lg:max-w-[1720px]"
               : immersive
-                ? "max-w-5xl lg:max-w-[min(74rem,calc(100%-8.5rem))]"
+                ? "max-w-5xl lg:max-w-[min(74rem,calc(100%-7.5rem))]"
                 : "max-w-5xl"
           }`}
         >
@@ -955,7 +955,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                       />
                     )}
                     <div
-                      className="relative z-10 shrink-0 grid grid-cols-2 gap-12 px-5 lg:px-7 pt-3 pb-0.5 text-[10px] tracking-[0.14em] uppercase opacity-50 select-none"
+                      className="relative z-10 shrink-0 grid grid-cols-2 gap-12 px-3 lg:px-5 pt-3 pb-0.5 text-[10px] tracking-[0.14em] uppercase opacity-50 select-none"
                       style={{ color: c.fgMuted }}
                     >
                       <span className="truncate">DAILY ENGLISH TALK · {activeVolume?.name}</span>
@@ -968,7 +968,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                 <div
                   ref={spreadViewportRef}
                   className={`relative z-10 min-h-0 flex-1 ${
-                    dualSpreadActive ? "overflow-hidden mx-3.5 my-2 lg:mx-5 lg:my-2.5" : "overflow-y-auto px-3.5 py-5 sm:px-7 sm:py-7"
+                    dualSpreadActive ? "overflow-hidden mx-2 my-1.5 lg:mx-3 lg:my-2" : "overflow-y-auto px-1.5 py-4 sm:px-4 sm:py-5"
                   }`}
                 >
                   <div
@@ -1043,7 +1043,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               </div>
             ) : (
               <div className="min-h-0 flex-1 overflow-y-auto">
-                <article className={immersive ? "px-3.5 py-4 sm:px-7 sm:py-5" : "px-3.5 py-5 sm:px-7 sm:py-7"}>
+                <article className={immersive ? "px-1.5 py-3.5 sm:px-4 sm:py-4" : "px-1.5 py-4 sm:px-4 sm:py-5"}>
                   {epLoading ? (
                     <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>正在打开这一篇…</p>
                   ) : (
