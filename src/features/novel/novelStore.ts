@@ -37,8 +37,10 @@ export type NovelChapterContent = {
   id: string;
   volumeId: string;
   title: string;
+  titleZh?: string;
   wordCount: number;
   story: string;
+  zhParagraphs?: string[];
   studyGuide: string;
   /** Chapter audio, e.g. /novels/vol-1/001-The-Red-Bike.mp3 */
   audioUrl?: string;
@@ -54,12 +56,13 @@ export const DEFAULT_NOVEL_CHAPTER_ID = "vol-1/001-The-Red-Bike";
 const LAST_NOVEL_CHAPTER_KEY = "english:last-novel-chapter-v1";
 const NOVEL_FONT_IDX_KEY = "english:novel-font-idx-v1";
 const NOVEL_RATE_KEY = "english:novel-rate-v1";
+const NOVEL_SHOW_ZH_KEY = "english:novel-show-zh-v1";
 const NOVEL_INDEX_CACHE_KEY = "novel:index-cache-v4";
-const NOVEL_LAST_CHAPTER_CACHE_KEY = "novel:last-chapter-cache-v3";
+const NOVEL_LAST_CHAPTER_CACHE_KEY = "novel:last-chapter-cache-v4";
 const CHAPTER_CACHE = new Map<string, NovelChapterContent>();
 const CHAPTER_PROMISES = new Map<string, Promise<NovelChapterContent>>();
 // Bust HTTP caches together with the revised text and matching audio timelines.
-const NOVEL_DATA_REVISION = "20261203-56-final";
+const NOVEL_DATA_REVISION = "20261203-bilingual-1";
 let indexCache: NovelIndex | null = null;
 let indexPromise: Promise<NovelIndex> | null = null;
 const BOOK_CHAPTER_PREFIX = /^Book (?:One|Two|Three|Four|Five|Six) · Chapter \d+:\s*/i;
@@ -222,4 +225,12 @@ export function loadNovelRate(): number {
 
 export function saveNovelRate(rate: number): void {
   workspaceStorage.setItem(NOVEL_RATE_KEY, String(rate));
+}
+
+export function loadNovelShowZh(): boolean {
+  return workspaceStorage.getItem(NOVEL_SHOW_ZH_KEY) !== "0";
+}
+
+export function saveNovelShowZh(show: boolean): void {
+  workspaceStorage.setItem(NOVEL_SHOW_ZH_KEY, show ? "1" : "0");
 }

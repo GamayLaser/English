@@ -20,6 +20,7 @@ import {
   loadNovelFontIdx,
   loadNovelIndex,
   loadNovelRate,
+  loadNovelShowZh,
   novelChapterFileFromId,
   prefetchNovelChapter,
   readCachedLastChapter,
@@ -28,6 +29,7 @@ import {
   saveLastNovelChapterId,
   saveNovelFontIdx,
   saveNovelRate,
+  saveNovelShowZh,
   type NovelChapterContent,
   type NovelIndex,
 } from "../features/novel/novelStore";
@@ -231,6 +233,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const [vocabMatcher, setVocabMatcher] = useState<VocabMatcher | null>(null);
   const [cdnBaseUrl, setCdnBaseUrl] = useState("");
   const [showVocabHints, setShowVocabHints] = useState(true);
+  const [showZh, setShowZh] = useState(loadNovelShowZh);
   const [activeVocabCard, setActiveVocabCard] = useState<{
     entry: VocabEntry;
     x: number;
@@ -710,6 +713,9 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         setAudioRate(rate);
         if (audioRef.current) audioRef.current.playbackRate = rate;
       }
+      if (keys.includes("english:novel-show-zh-v1")) {
+        setShowZh(loadNovelShowZh());
+      }
     });
   }, [activeMeta?.id]);
 
@@ -957,24 +963,65 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         />
       );
     });
-    if (chapter?.cueGranularity !== "sentence") return items;
-    const groups = new Map<string, { scope: ReadingSelectionScope; children: ReactNode[] }>();
+    if (chapter?.cueGranularity !== "sentence") {
+      return items.map((item, paragraphIndex) => {
+        const paragraph = list[paragraphIndex];
+        const zh = showZh ? chapter?.zhParagraphs?.[paragraphIndex] : undefined;
+        return (
+          <div key={paragraph.id} style={dualSpreadActive ? { breakInside: "avoid" } : undefined}>
+            {item}
+            {zh && (
+              <p
+                data-reading-zh
+                className="mt-1 select-none leading-relaxed"
+                style={{ color: c.fgMuted, fontSize: `${Math.max(13, fontStyle.size - 5)}px` }}
+              >
+                {zh}
+              </p>
+            )}
+          </div>
+        );
+      });
+    }
+    const groups = new Map<string, { scope: ReadingSelectionScope; pIdx?: number; children: ReactNode[] }>();
     items.forEach((item, index) => {
       const paragraph = list[index];
       const scope = "selectionScope" in paragraph
         ? paragraph.selectionScope : { id: paragraph.id, text: paragraph.text, startIndex: 0 };
-      const children = groups.get(scope.id)?.children ?? [];
+      const existing = groups.get(scope.id);
+      const children = existing?.children ?? [];
       if (children.length) children.push(" ");
       children.push(item);
-      groups.set(scope.id, { scope, children });
+      const cueParaIdx = chapter?.cues?.[index]?.paragraphIndex;
+      const pIdx = existing?.pIdx ?? (typeof cueParaIdx === "number" ? cueParaIdx : undefined);
+      groups.set(scope.id, { scope, pIdx, children });
     });
-    return [...groups].map(([id, { scope, children }]) => (
-      <div key={id} data-reading-line={id} onMouseUp={(event) => {
-        if (!(event.target instanceof HTMLElement && event.target.closest("button"))) {
-          void captureSelection(scope.id, scope.text);
-        }
-      }}>{children}</div>
-    ));
+    return [...groups].map(([id, { scope, pIdx, children }]) => {
+      const zh = showZh && typeof pIdx === "number" ? chapter?.zhParagraphs?.[pIdx] : undefined;
+      return (
+        <div
+          key={id}
+          data-reading-line={id}
+          style={dualSpreadActive ? { breakInside: "avoid" } : undefined}
+          onMouseUp={(event) => {
+            const target = event.target as HTMLElement | null;
+            if (target?.closest("button") || target?.closest("[data-reading-zh]")) return;
+            void captureSelection(scope.id, scope.text);
+          }}
+        >
+          <div>{children}</div>
+          {zh && (
+            <p
+              data-reading-zh
+              className="mt-1 select-none leading-relaxed"
+              style={{ color: c.fgMuted, fontSize: `${Math.max(13, fontStyle.size - 5)}px` }}
+            >
+              {zh}
+            </p>
+          )}
+        </div>
+      );
+    });
   }
 
   function toggleVocabCardBookmark(entry: VocabEntry, contextSentence: string) {
@@ -1107,6 +1154,12 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     return (
       <>
         {chip("目录", () => { setMobileTocOpen((v) => !v); setToolsDrawerOpen(false); }, mobileTocOpen)}
+        {chapter?.zhParagraphs?.length ? chip("双语", () => {
+          setShowZh((v) => {
+            saveNovelShowZh(!v);
+            return !v;
+          });
+        }, showZh) : null}
         {chip("波浪线", () => setShowVocabHints((v) => !v), showVocabHints)}
         {chip(`字号 ${fontStyle.label}`, () => {
           setFontIdx((i) => {
@@ -1225,6 +1278,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       >
         {chapter.title}
       </h1>
+      {showZh && chapter.titleZh && (
+        <p className="mt-1 text-sm font-medium" style={{ color: c.fgSub }}>
+          {chapter.titleZh}
+        </p>
+      )}
       {!immersive && (
         <p className="mt-1.5 text-xs zen-tnum" style={{ color: c.fgMuted }}>
           约 {chapter.wordCount} 词 · {currentIdx + 1}/{allChapters.length}
@@ -1338,6 +1396,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                       >
                         {chapter.title}
                       </h1>
+                      {showZh && chapter.titleZh && (
+                        <p className="mt-1 text-sm font-medium" style={{ color: c.fgSub }}>
+                          {chapter.titleZh}
+                        </p>
+                      )}
                       {!immersive && (
                         <p className="mt-1 text-[11px] zen-tnum" style={{ color: c.fgMuted }}>
                           约 {chapter.wordCount} 词 · {currentIdx + 1}/{allChapters.length}
