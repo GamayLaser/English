@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router";
 import { AutoAdvance, DiffFeedbackCard, PracticeCompletedCard } from "../components/english/DiffFeedbackCard";
-import { EnglishPageHeader, EnglishSegmentedTabs } from "../components/english/EnglishUi";
 import { ERROR_LABELS } from "../components/english/RadarScoreCard";
 import { Button } from "../components/ui";
 import { loadUserChunks } from "../features/chunks/chunksStore";
@@ -282,41 +281,51 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const prompt = current.direction === "en2zh" ? current.sentence.en : current.sentence.zh;
 
   return (
-    <div className="container-focus space-y-5 pb-8 zen-page-enter">
-      <EnglishPageHeader
-        c={c}
-        eyebrow="TRANSLATION PRACTICE"
-        title="句子翻译 · 口译输出"
-        description="默认以汉译英为主，支持语音口译输入与 AI 5 维精批。"
-        aside={
-          <div className="flex items-center gap-3 rounded-xl px-3.5 py-2" style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}>
-            <span className="type-title zen-tnum" style={{ color: c.fg }}>{String(index + 1).padStart(2, "0")}</span>
-            <span className="text-xs zen-tnum" style={{ color: c.fgMuted }}>本组 {questions.length} 题</span>
-            <div className="h-1.5 w-20 overflow-hidden rounded-full" style={{ background: c.card }}>
-              <div className="h-full rounded-full transition-all duration-300" style={{ width: `${((index + 1) / questions.length) * 100}%`, background: c.accent }} />
-            </div>
-          </div>
-        }
+    <div className="container-focus space-y-2.5 sm:space-y-4 pb-8 zen-page-enter">
+      {/* Slim Top Control Bar */}
+      <div
+        className="mx-auto flex w-full max-w-[720px] flex-wrap items-center justify-between gap-2 rounded-2xl border px-2.5 py-2 sm:px-3.5"
+        style={{ background: "var(--bg-surface)", borderColor: "var(--border-subtle)" }}
       >
-        <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
-          <div className="min-w-0 flex-1">
-            <EnglishSegmentedTabs
-              tabs={[
-                { id: "zh2en", label: "汉译英（口译）" },
-                { id: "en2zh", label: "英译汉" },
-                { id: "mixed", label: "混合" },
-              ]}
-              value={directionMode}
-              onChange={(v) => {
-                const m = v as PracticeDirectionMode;
-                if (m === directionMode || !confirmRestart(attempts.length > 0 || answer.trim().length > 0)) return;
-                setDirectionMode(m);
-                restart(m, sourceFilter);
-              }}
-              ariaLabel="翻译方向模式"
-              c={c}
-            />
-          </div>
+        <div
+          role="tablist"
+          aria-label="翻译方向模式"
+          className="flex items-center gap-1 rounded-xl p-0.5"
+          style={{ background: c.inputBg }}
+        >
+          {(
+            [
+              ["zh2en", "汉译英"],
+              ["en2zh", "英译汉"],
+              ["mixed", "混合"],
+            ] as const
+          ).map(([id, label]) => {
+            const active = directionMode === id;
+            return (
+              <button
+                key={id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => {
+                  if (id === directionMode || !confirmRestart(attempts.length > 0 || answer.trim().length > 0)) return;
+                  setDirectionMode(id);
+                  restart(id, sourceFilter);
+                }}
+                className="rounded-lg px-2.5 py-1 text-xs font-medium whitespace-nowrap cursor-pointer transition-colors"
+                style={{
+                  background: active ? c.card : "transparent",
+                  color: active ? c.fg : c.fgMuted,
+                  border: `1px solid ${active ? c.border : "transparent"}`,
+                }}
+              >
+                {label}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="flex items-center gap-2 ml-auto">
           <select
             value={sourceFilter}
             onChange={(e) => {
@@ -325,76 +334,105 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               setSourceFilter(s);
               restart(directionMode, s);
             }}
-            className="h-9 w-full shrink-0 rounded-lg border px-2.5 text-xs font-medium outline-none lg:w-[196px]"
+            className="h-7 sm:h-8 rounded-lg border px-2 text-xs font-medium outline-none"
             style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
             aria-label="选择语料来源"
           >
-            <option value="smart">智能调度（错题+语块）</option>
-            <option value="chunks">个人语块本优先</option>
+            <option value="smart">智能调度</option>
+            <option value="chunks">语块本优先</option>
             <option value="builtin">内置句库</option>
           </select>
-        </div>
-      </EnglishPageHeader>
-
-      <div className="mx-auto flex w-full max-w-[720px] flex-col gap-4">
-        <div className="flex items-center gap-2 px-1">
-          <span className="text-xs font-semibold tracking-[0.14em]" style={{ color: c.accent }}>
-            {current.direction === "en2zh" ? "ENGLISH → CHINESE" : "CHINESE → ENGLISH"}
+          <span
+            className="rounded-lg px-2 py-1 text-xs font-semibold zen-tnum shrink-0"
+            style={{ background: c.inputBg, color: c.accent }}
+          >
+            {index + 1}/{questions.length}
           </span>
-          {current.kind === "review" && (
-            <span className="rounded-md px-2 py-0.5 text-xs font-medium" style={{ background: c.accentDim, color: c.accent }}>
-              复习题
-            </span>
-          )}
         </div>
+      </div>
 
-        {current.kind === "review" && current.previousIssues.length > 0 && (
-          <p className="rounded-xl px-4 py-2.5 text-sm" style={{ background: c.inputBg, color: c.fgMuted, border: `1px solid ${c.borderSub}` }}>
-            上次薄弱点：{current.previousIssues.map((item) => ERROR_LABELS[item.category]).join("、")}
-          </p>
-        )}
-
+      <div className="mx-auto flex w-full max-w-[720px] flex-col gap-2.5 sm:gap-3.5">
         <div
           data-testid="translation-prompt"
-          className="relative overflow-hidden rounded-2xl border px-5 py-7 text-center md:px-10 md:py-10"
+          className="relative overflow-hidden rounded-2xl border px-3.5 py-3 sm:px-6 sm:py-5 text-center"
           style={{ background: "var(--bg-surface)", borderColor: "var(--border-subtle)" }}
         >
-          <p data-testid="translation-prompt-text" className="mx-auto w-full break-words type-prompt" style={{ color: c.fg }}>
+          <div className="mb-1.5 flex items-center justify-center gap-2">
+            <span className="text-[11px] font-semibold tracking-[0.14em]" style={{ color: c.accent }}>
+              {current.direction === "en2zh" ? "EN → ZH" : "ZH → EN"}
+            </span>
+            {current.kind === "review" && (
+              <span className="rounded-md px-1.5 py-0.5 text-[11px] font-medium" style={{ background: c.accentDim, color: c.accent }}>
+                复习
+              </span>
+            )}
+            {current.kind === "review" && current.previousIssues.length > 0 && (
+              <span className="text-[11px] truncate" style={{ color: c.fgMuted }}>
+                · {current.previousIssues.map((item) => ERROR_LABELS[item.category]).join("、")}
+              </span>
+            )}
+          </div>
+          <p data-testid="translation-prompt-text" className="mx-auto w-full break-words text-base sm:text-xl font-semibold leading-snug" style={{ color: c.fg }}>
             {prompt}
           </p>
         </div>
 
         {!evaluation ? (
           <>
-            <div className="w-full rounded-2xl border p-4 md:p-6 zen-card" style={{ borderColor: "var(--border-subtle)" }}>
-              <label htmlFor="translation-answer" className="mb-2.5 block text-sm font-semibold" style={{ color: c.fg }}>
-                你的译文
-              </label>
+            <div className="w-full rounded-2xl border p-3 sm:p-4 md:p-5 zen-card" style={{ borderColor: "var(--border-subtle)" }}>
+              {/* Top Action Bar inside Input Box so mobile keyboard never covers Submit / Mic */}
+              <div className="mb-2 flex items-center justify-between gap-2">
+                <label htmlFor="translation-answer" className="text-xs sm:text-sm font-semibold" style={{ color: c.fg }}>
+                  你的译文
+                </label>
+                <div className="flex items-center gap-1.5">
+                  {hasSpeech && (
+                    <button
+                      type="button"
+                      onClick={toggleVoiceAnswer}
+                      className="inline-flex h-8 items-center gap-1 rounded-xl px-2.5 text-xs font-medium cursor-pointer transition-colors"
+                      style={
+                        micActive
+                          ? { background: c.dangerDim, color: c.danger }
+                          : { background: c.inputBg, color: c.fgSub, border: `1px solid ${c.borderSub}` }
+                      }
+                      aria-label={micActive ? "停止口译录音" : "语音口译输入"}
+                    >
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
+                        <path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8" />
+                      </svg>
+                      <span>{micActive ? "停止" : "语音"}</span>
+                    </button>
+                  )}
+                  <Button
+                    type="button"
+                    variant="primary"
+                    c={c}
+                    aria-label="提交翻译"
+                    disabled={busy || !answer.trim()}
+                    onClick={() => void submit()}
+                    className="h-8 px-3.5 text-xs font-semibold"
+                  >
+                    {busy ? "提交中…" : "提交译文"}
+                  </Button>
+                </div>
+              </div>
               <textarea
                 id="translation-answer"
                 data-testid="translation-answer"
                 aria-label="你的翻译"
-                rows={3}
+                rows={2}
                 ref={answerInputRef}
                 value={answer}
                 onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
                 onKeyDown={onAnswerKeyDown}
-                placeholder="在这里输入你的译文，或点击下方语音口译输入…"
-                className="w-full resize-y rounded-xl border px-4 py-3 text-base leading-7 outline-none transition focus:border-[var(--accent-primary)] focus:ring-4 focus:ring-[var(--accent-primary)]/15 md:min-h-32"
+                placeholder={hasSpeech ? "在此输入译文，或点右上角「语音」口译输入…" : "在这里输入你的译文…"}
+                className="w-full resize-y rounded-xl border px-3 py-2 text-sm sm:text-base leading-relaxed outline-none transition focus:border-[var(--accent-primary)] focus:ring-4 focus:ring-[var(--accent-primary)]/15 min-h-[72px] md:min-h-[112px]"
                 style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg, caretColor: c.accent }}
               />
-              <div className="mt-4 flex flex-wrap items-center justify-end gap-2">
-                {hasSpeech && (
-                  <Button type="button" variant={micActive ? "danger" : "secondary"} c={c} onClick={toggleVoiceAnswer}>
-                    {micActive ? "停止口译录音" : "语音口译输入"}
-                  </Button>
-                )}
-                <Button type="button" variant="primary" c={c} aria-label="提交翻译" disabled={busy || !answer.trim()} onClick={() => void submit()} className="w-full sm:w-auto">
-                  {busy ? "正在提交…" : "提交译文"}
-                </Button>
-              </div>
             </div>
-            {message && <p className="text-sm" style={{ color: c.danger }}>{message}</p>}
+            {message && <p className="text-xs sm:text-sm" style={{ color: c.danger }}>{message}</p>}
           </>
         ) : (
           <>

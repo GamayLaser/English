@@ -683,8 +683,14 @@ body::-webkit-scrollbar,
 /* ── Original 卡片/ Vocab & Sentence Card Styles ─────────────────────────── */
 .vocab-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+@media (min-width: 640px) {
+  .vocab-cards-grid {
+    gap: 18px;
+  }
 }
 
 .vocab-card {

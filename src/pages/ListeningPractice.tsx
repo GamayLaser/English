@@ -102,12 +102,17 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   };
 
   const change = (index: number, value: string) => {
+    const hasTrailingSpace = /\s$/.test(value);
     const nextWords = Array.from({ length: count }, (_, wordIndex) => words[wordIndex] ?? "");
     const addedWords = value.trim().split(/\s+/).filter(Boolean);
     nextWords[index] = addedWords[0] ?? "";
     addedWords.slice(1).forEach((word, offset) => { if (index + offset + 1 < count) nextWords[index + offset + 1] = word; });
     save(nextWords.slice(0, count));
-    if (addedWords.length > 1) window.setTimeout(() => refs.current[Math.min(index + addedWords.length, count - 1)]?.focus(), 0);
+    if (addedWords.length > 1) {
+      window.setTimeout(() => refs.current[Math.min(index + addedWords.length, count - 1)]?.focus(), 0);
+    } else if (hasTrailingSpace && addedWords.length === 1 && index + 1 < count) {
+      window.setTimeout(() => refs.current[index + 1]?.focus(), 0);
+    }
   };
 
   const stop = () => {
@@ -169,21 +174,20 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   }
 
   return (
-    <div className="container-focus flex flex-col gap-5 pb-8 zen-page-enter">
+    <div className="container-focus flex flex-col gap-3 sm:gap-5 pb-8 zen-page-enter">
       <EnglishPageHeader
         c={c}
         eyebrow="LISTENING DICTATION"
         title={article.title}
-        description="听浏览器朗读后逐词默写。空格播放或暂停，输入空格键以外的字符会跳到下一格。"
+        description="听朗读逐词默写；空格或输入完一词自动跳下一格。"
         aside={
-          <>
-            <AudioVisualizerBars active={playing} color={c.accent} />
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2 w-full sm:w-auto">
             {articles.length > 1 && (
-              <>
+              <div className="flex items-center gap-2 min-w-0">
                 <select
                   value={levelFilter}
                   onChange={(e) => setLevelFilter(e.target.value as typeof levelFilter)}
-                  className="min-h-9 rounded-xl border px-2.5 py-1.5 text-[13px] font-medium outline-none"
+                  className="h-9 shrink-0 rounded-xl border px-2 text-xs sm:text-[13px] font-medium outline-none"
                   style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
                   aria-label="筛选听力难度"
                 >
@@ -195,7 +199,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                 <select
                   value={article.id}
                   onChange={(e) => setId(e.target.value)}
-                  className="min-h-9 rounded-xl border px-3 py-1.5 text-[13px] font-medium outline-none max-w-[200px]"
+                  className="h-9 min-w-0 flex-1 rounded-xl border px-2.5 text-xs sm:text-[13px] font-medium outline-none sm:max-w-[200px]"
                   style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
                   aria-label="选择听力原文"
                 >
@@ -207,46 +211,47 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                       </option>
                     ))}
                 </select>
-              </>
+              </div>
             )}
-            <EnglishButton
-              variant={playing ? "danger" : "primary"}
-              c={c}
-              disabled={audioBusy}
-              onClick={() => (playing ? stop() : void play())}
-            >
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                {playing ? (
-                  <rect x="6" y="6" width="12" height="12" rx="2" />
-                ) : (
-                  <polygon points="6 4 20 12 6 20 6 4" />
-                )}
-              </svg>
-              {audioBusy ? "正在准备…" : playing ? "停止朗读" : "朗读原文"}
-            </EnglishButton>
-          </>
+            <div className="flex items-center justify-between sm:justify-start gap-2">
+              <AudioVisualizerBars active={playing} color={c.accent} />
+              <EnglishButton
+                variant={playing ? "danger" : "primary"}
+                c={c}
+                disabled={audioBusy}
+                onClick={() => (playing ? stop() : void play())}
+                className="flex-1 sm:flex-none justify-center"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  {playing ? (
+                    <rect x="6" y="6" width="12" height="12" rx="2" />
+                  ) : (
+                    <polygon points="6 4 20 12 6 20 6 4" />
+                  )}
+                </svg>
+                {audioBusy ? "正在准备…" : playing ? "停止朗读" : "朗读原文"}
+              </EnglishButton>
+            </div>
+          </div>
         }
       />
 
-      <Card c={c} className="p-5 md:p-8">
-        <div className="flex justify-between gap-5">
-          <div>
-            <h3 className="font-semibold" style={{ color: c.fg }}>
+      <Card c={c} className="p-3.5 sm:p-5 md:p-8">
+        <div className="flex items-start justify-between gap-3">
+          <div className="min-w-0">
+            <h3 className="text-sm sm:text-base font-semibold" style={{ color: c.fg }}>
               你的默写
             </h3>
-            <p className="mt-1.5 text-sm" style={{ color: c.fgMuted }}>
-              每个下划线填写一个单词；输入空格会自动跳到下一格。
+            <p className="mt-1 text-xs sm:text-sm" style={{ color: c.fgMuted }}>
+              每条下划线填写一个单词，输入空格自动跳下一格。
             </p>
           </div>
-          <span className="shrink-0 self-start rounded-xl px-3 py-1.5 text-[13px] font-semibold tabular-nums" style={{ background: c.inputBg, color: c.fgMuted }}>
+          <span className="shrink-0 rounded-xl px-2.5 py-1 text-xs sm:text-[13px] font-semibold tabular-nums" style={{ background: c.inputBg, color: c.fgMuted }}>
             {countDictationWords(progress.draft)} / {count} 词
           </span>
         </div>
 
-        <div
-          className="flex flex-wrap gap-x-6 gap-y-9 py-2"
-          style={{ marginTop: "2rem" }}
-        >
+        <div className="mt-4 sm:mt-7 flex flex-wrap gap-x-2.5 gap-y-4 sm:gap-x-5 sm:gap-y-7 py-1">
           {referenceWords.map((reference, index) => {
             const standardWord = reference.replace(/[.,!?;:]/g, "");
             const currentWord = showTranscript ? standardWord : words[index] ?? "";
@@ -262,8 +267,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
             return (
               <span
                 key={index}
-                className="inline-flex items-end gap-2"
-                style={{ marginRight: "0.65rem", marginBottom: "0.2rem" }}
+                className="inline-flex items-end gap-1 max-w-full"
               >
                 <input
                   ref={(node) => {
@@ -271,6 +275,10 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                   }}
                   value={currentWord}
                   readOnly={showTranscript}
+                  autoCapitalize="none"
+                  autoCorrect="off"
+                  spellCheck={false}
+                  enterKeyHint={index === count - 1 ? "done" : "next"}
                   onChange={(event) => {
                     setInstantChecked(false);
                     change(index, event.target.value);
@@ -281,7 +289,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                       refs.current[index + 1]?.focus();
                     }
                   }}
-            className="bg-transparent px-2 pb-2 text-[21px] leading-relaxed font-serif text-center outline-none"
+                  className="bg-transparent px-1 sm:px-2 pb-1 sm:pb-1.5 text-base sm:text-[20px] leading-relaxed font-serif text-center outline-none max-w-full"
                   style={{
                     width: `${wordLength}ch`,
                     boxSizing: "content-box",
@@ -291,26 +299,28 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                     backgroundRepeat: "no-repeat",
                     backgroundSize: "100% 2px",
                     color: instantChecked ? (isMatched ? c.success : c.danger) : c.fg,
-                                      }}
+                  }}
                   aria-label={`第 ${index + 1} 个默写单词`}
                 />
-                <span className="pb-1 text-base" style={{ color: c.fg }}>
-                  {punctuation}
-                </span>
+                {punctuation && (
+                  <span className="pb-0.5 text-sm sm:text-base" style={{ color: c.fg }}>
+                    {punctuation}
+                  </span>
+                )}
               </span>
             );
           })}
         </div>
 
         {message && (
-          <p className="mt-5 text-sm" style={{ color: c.danger }}>
+          <p className="mt-4 text-xs sm:text-sm" style={{ color: c.danger }}>
             {message}
           </p>
         )}
 
         {instantChecked && (
           <div
-            className="mt-5 rounded-xl px-4 py-3 text-sm flex flex-wrap items-center justify-between gap-2"
+            className="mt-4 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm flex flex-wrap items-center justify-between gap-2"
             style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}
           >
             <span style={{ color: c.fg }}>
@@ -323,7 +333,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
           </div>
         )}
 
-        <div className="mt-7 flex flex-wrap items-center justify-end gap-3">
+        <div className="mt-5 sm:mt-7 grid grid-cols-2 sm:flex sm:flex-wrap sm:items-center sm:justify-end gap-2 sm:gap-3">
           <EnglishButton
             variant="secondary"
             c={c}
@@ -338,7 +348,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
           >
             {showTranscript ? "隐藏原文" : "显示原文"}
           </EnglishButton>
-          <EnglishButton variant="primary" c={c} disabled={busy} onClick={() => void score()}>
+          <EnglishButton variant="primary" c={c} disabled={busy} onClick={() => void score()} className="col-span-2 sm:w-auto">
             {busy ? "AI 正在解析…" : "AI 深度解析与评分"}
           </EnglishButton>
         </div>

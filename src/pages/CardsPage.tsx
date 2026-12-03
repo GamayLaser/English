@@ -1,6 +1,4 @@
 import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
-import { flushSync } from "react-dom";
-import { NavLink } from "react-router";
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { Button, Card, EmptyState, FilterChip, Modal, SearchField } from "../components/ui";
 import { addUserChunk } from "../features/chunks/chunksStore";
@@ -18,43 +16,35 @@ import {
   prefetchCardImage,
   saveVocabBookmarks,
   saveVocabMastered,
-  saveVocabSpeed,
   speakVocabText,
   type VocabMode,
 } from "../features/vocab/vocabStore";
 
 const MODE_META: Record<
   VocabMode,
-  { eyebrow: string; title: string; subtitle: string; searchPlaceholder: string }
+  { title: string; searchPlaceholder: string }
 > = {
   word: {
-    eyebrow: "Visual Words",
     title: "单词词卡",
-    subtitle: "结合插画与高频例句记忆核心日常单词，支持 3D 翻卡与 A4 打印。",
     searchPlaceholder: "搜索英文单词、中文释义或例句…",
   },
   phrase: {
-    eyebrow: "Useful Phrases",
     title: "词组搭配",
-    subtitle: "聚焦动词短语、介词搭配与高频习惯表达。",
     searchPlaceholder: "搜索英文词组、搭配或例句…",
   },
   sentence: {
-    eyebrow: "Everyday Sentences",
     title: "情景句子",
-    subtitle: "按真实生活场景分组的短对话与高频句型。",
     searchPlaceholder: "搜索英文句子、对话或情境…",
   },
 };
 
 const STATUS_FILTERS = [
   { id: "all", label: "全部" },
+  { id: "unmastered", label: "未掌握" },
   { id: "bookmarked", label: "已收藏" },
   { id: "mastered", label: "已掌握" },
-  { id: "unmastered", label: "待复习" },
 ] as const;
 
-const SPEEDS: number[] = [0.75, 0.9, 1, 1.25, 1.5];
 const PAGE_BATCH_SIZE = 48;
 
 type CategoryOption = { value: string; label: string; count?: number };
@@ -196,18 +186,38 @@ function CategoryDropdown({
         aria-expanded={open}
         aria-controls="vocab-category-list"
         onClick={() => setOpen((prev) => !prev)}
-        className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border px-3 text-[13px] font-medium cursor-pointer transition-colors outline-none sm:w-[240px]"
-        style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
+        className="flex h-9 sm:h-10 w-full items-center justify-between gap-2 rounded-xl border px-3 text-[13px] font-medium cursor-pointer transition-all outline-none sm:w-[228px]"
+        style={{
+          background: value !== allValue || open ? c.card : c.inputBg,
+          borderColor: open || value !== allValue ? c.accent : c.inputBorder,
+          color: value !== allValue ? c.accent : c.fg,
+          boxShadow: open ? `0 0 0 3px ${c.accentDim}` : undefined,
+        }}
       >
-        <span className="truncate">{selected?.label ?? allLabel}</span>
+        <span className="flex items-center gap-2 min-w-0">
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className="shrink-0 opacity-75"
+          >
+            <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
+          </svg>
+          <span className="truncate">{selected?.label ?? allLabel}</span>
+        </span>
         <svg
           width="14"
           height="14"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
-          strokeWidth="2.5"
-          className={`shrink-0 transition-transform ${open ? "rotate-180" : ""}`}
+          strokeWidth="2.3"
+          className={`shrink-0 opacity-75 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
         >
           <polyline points="6 9 12 15 18 9" />
         </svg>
@@ -215,7 +225,7 @@ function CategoryDropdown({
 
       {open && (
         <div
-          className="absolute right-0 top-[calc(100%+8px)] z-50 w-[min(320px,85vw)] rounded-2xl border p-2 zen-card"
+          className="absolute left-0 sm:left-auto sm:right-0 top-[calc(100%+6px)] z-50 w-full sm:w-[320px] rounded-2xl border p-2 zen-card"
           style={{ background: c.card, borderColor: c.border, boxShadow: "0 18px 40px -16px rgba(15,23,42,0.35)" }}
         >
           <div className="px-1 pb-2">
@@ -229,16 +239,17 @@ function CategoryDropdown({
               style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
             />
           </div>
-          <div id="vocab-category-list" role="listbox" aria-label="词汇分类" className="max-h-[300px] overflow-y-auto zen-no-scrollbar">
+          <div id="vocab-category-list" role="listbox" aria-label="词汇分类" className="max-h-[280px] overflow-y-auto zen-no-scrollbar">
             <button
               type="button"
               role="option"
               aria-selected={value === allValue}
               onClick={() => choose(allValue)}
-              className="mb-1 flex w-full items-center justify-between rounded-lg px-2.5 py-1.5 text-left text-[13px] font-medium cursor-pointer"
+              className="mb-1 flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-left text-[13px] font-medium cursor-pointer"
               style={{ background: value === allValue ? c.accentDim : "transparent", color: value === allValue ? c.accent : c.fg }}
             >
               <span>{allLabel}</span>
+              {value === allValue && <span className="text-xs">✓</span>}
             </button>
             {shownGroups.map((group) => (
               <div key={group.label} className="px-1 pb-1.5">
@@ -252,7 +263,7 @@ function CategoryDropdown({
                     role="option"
                     aria-selected={value === option.value}
                     onClick={() => choose(option.value)}
-                    className="flex w-full items-center justify-between gap-2 rounded-lg px-2.5 py-1.5 text-left text-[13px] cursor-pointer"
+                    className="flex w-full items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-left text-[13px] cursor-pointer transition-colors"
                     style={{
                       background: value === option.value ? c.accentDim : "transparent",
                       color: value === option.value ? c.accent : c.fg,
@@ -324,7 +335,6 @@ const VocabCardItem = memo(function VocabCardItem({
   catName,
   showCategoryTag,
   cdnBaseUrl,
-  speed,
   isBookmarked,
   isMastered,
   onToggleBookmark,
@@ -334,7 +344,6 @@ const VocabCardItem = memo(function VocabCardItem({
   catName: string;
   showCategoryTag: boolean;
   cdnBaseUrl: string;
-  speed: number;
   isBookmarked: boolean;
   isMastered: boolean;
   onToggleBookmark: (id: string) => void;
@@ -376,7 +385,7 @@ const VocabCardItem = memo(function VocabCardItem({
         <button
           type="button"
           className="vocab-illustration-frame"
-          onClick={() => speakVocabText(item.audioText || item.word, speed)}
+          onClick={() => speakVocabText(item.audioText || item.word, 1)}
           title="点击图片朗读"
           aria-label={`朗读 ${item.word}`}
         >
@@ -400,7 +409,7 @@ const VocabCardItem = memo(function VocabCardItem({
           <button
             type="button"
             className="vocab-audio-btn"
-            onClick={() => speakVocabText(item.audioText || item.word, speed)}
+            onClick={() => speakVocabText(item.audioText || item.word, 1)}
             aria-label="朗读单词"
             title="朗读单词"
           >
@@ -423,7 +432,7 @@ const VocabCardItem = memo(function VocabCardItem({
                 type="button"
                 className="vocab-sentence-audio-btn"
                 onClick={() =>
-                  speakVocabText(item.exampleAudio || item.sentence || item.word, speed)
+                  speakVocabText(item.exampleAudio || item.sentence || item.word, 1)
                 }
                 title="朗读例句"
                 aria-label="朗读例句"
@@ -440,14 +449,12 @@ const VocabCardItem = memo(function VocabCardItem({
 
 const SentenceCardItem = memo(function SentenceCardItem({
   item,
-  speed,
   isBookmarked,
   isMastered,
   onToggleBookmark,
   onToggleMastered,
 }: {
   item: VocabEntry;
-  speed: number;
   isBookmarked: boolean;
   isMastered: boolean;
   onToggleBookmark: (id: string) => void;
@@ -463,7 +470,7 @@ const SentenceCardItem = memo(function SentenceCardItem({
           <button
             type="button"
             className="vocab-audio-btn"
-            onClick={() => speakVocabText(item.exampleAudio || item.sentence || item.word, speed)}
+            onClick={() => speakVocabText(item.exampleAudio || item.sentence || item.word, 1)}
             aria-label="朗读句子"
             title="朗读句子"
           >
@@ -516,11 +523,9 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const [sentenceTopic, setSentenceTopic] = useState("");
   const [activeFilter, setActiveFilter] = useState("all");
   const [visibleLimit, setVisibleLimit] = useState(PAGE_BATCH_SIZE);
-  const [printing, setPrinting] = useState(false);
   const loadMoreRef = useRef<HTMLDivElement | null>(null);
 
   const initial = useMemo(() => loadVocabProgress(), []);
-  const [speed, setSpeed] = useState<number>(initial.speed);
   const [bookmarked, setBookmarked] = useState<Set<string>>(initial.bookmarked);
   const [mastered, setMastered] = useState<Set<string>>(initial.mastered);
 
@@ -528,13 +533,6 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const [flashcardIndex, setFlashcardIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
   const [shuffledOrder, setShuffledOrder] = useState<VocabEntry[] | null>(null);
-
-  type QuizQuestion = { target: VocabEntry; options: VocabEntry[] };
-  const [quizOpen, setQuizOpen] = useState(false);
-  const [quizQuestions, setQuizQuestions] = useState<QuizQuestion[]>([]);
-  const [quizIndex, setQuizIndex] = useState(0);
-  const [quizSelectedId, setQuizSelectedId] = useState<string | null>(null);
-  const [quizScore, setQuizScore] = useState(0);
 
   useEffect(() => {
     api.health().then((h) => setCdnBaseUrl(h.cardsCdnUrl || "")).catch(() => undefined);
@@ -701,12 +699,6 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     });
   }, []);
 
-  const cycleSpeed = () => {
-    const next = SPEEDS[(SPEEDS.indexOf(speed) + 1) % SPEEDS.length];
-    setSpeed(next);
-    saveVocabSpeed(next);
-  };
-
   const flashcardList = shuffledOrder ?? filteredCards;
   const activeFlashcard = flashcardList[flashcardIndex] ?? null;
 
@@ -756,129 +748,29 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     setIsFlipped(false);
   };
 
-  const startAudioQuiz = () => {
-    if (filteredCards.length < 4) return;
-    const pool = [...filteredCards];
-    const unmasteredFirst = [
-      ...pool.filter((item) => !mastered.has(item.id)).sort(() => Math.random() - 0.5),
-      ...pool.filter((item) => mastered.has(item.id)).sort(() => Math.random() - 0.5),
-    ].slice(0, 10);
-
-    const built: QuizQuestion[] = unmasteredFirst.map((target) => {
-      const distractors = pool
-        .filter((item) => item.id !== target.id)
-        .sort(() => Math.random() - 0.5)
-        .slice(0, 3);
-      const options = [target, ...distractors].sort(() => Math.random() - 0.5);
-      return { target, options };
-    });
-
-    setQuizQuestions(built);
-    setQuizIndex(0);
-    setQuizSelectedId(null);
-    setQuizScore(0);
-    setQuizOpen(true);
-    if (built[0]) {
-      speakVocabText(built[0].target.audioText || built[0].target.word, speed);
-    }
-  };
-
-  const activeQuiz = quizQuestions[quizIndex] ?? null;
-  const quizFinished = quizOpen && quizQuestions.length > 0 && quizIndex >= quizQuestions.length;
-
-  useEffect(() => {
-    const onBeforePrint = () => setPrinting(true);
-    const onAfterPrint = () => setPrinting(false);
-    window.addEventListener("beforeprint", onBeforePrint);
-    window.addEventListener("afterprint", onAfterPrint);
-    return () => {
-      window.removeEventListener("beforeprint", onBeforePrint);
-      window.removeEventListener("afterprint", onAfterPrint);
-    };
-  }, []);
-
-  const handlePrint = () => {
-    flushSync(() => setPrinting(true));
-    window.print();
-  };
-
-  const printSheets = useMemo(() => {
-    if (!printing) return [];
-    const sheets: VocabEntry[][] = [];
-    const perSheet = mode === "sentence" ? 8 : 16;
-    for (let i = 0; i < filteredCards.length; i += perSheet) {
-      sheets.push(filteredCards.slice(i, i + perSheet));
-    }
-    return sheets;
-  }, [printing, filteredCards, mode]);
-
   return (
-    <div className="space-y-5 pb-8 zen-page-enter">
-      <div className="no-print space-y-5">
-        {/* Top Hero & Controls */}
+    <div className="space-y-3.5 sm:space-y-4 pb-8 zen-page-enter">
+      <div className="space-y-3 sm:space-y-4">
+        {/* Compact Top Controls */}
         <Card c={c} wash={c.accentDim}>
-          <div className="p-5 md:p-6 space-y-4">
-            <div className="flex flex-wrap items-start justify-between gap-4">
-              <div>
-                <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>
-                  {meta.eyebrow}
-                </p>
-                <h2 className="type-page mt-1" style={{ color: c.fg }}>
-                  {meta.title}
-                </h2>
-                <p className="type-secondary mt-1" style={{ color: c.fgMuted }}>
-                  {meta.subtitle}
-                </p>
-                <div className="mt-3 flex flex-wrap gap-1.5" role="tablist" aria-label="词汇类型">
-                  {([
-                    ["/words", "word", "单词"],
-                    ["/phrases", "phrase", "词组"],
-                    ["/sentences", "sentence", "句子"],
-                  ] as const).map(([to, id, label]) => (
-                    <NavLink
-                      key={id}
-                      to={to}
-                      role="tab"
-                      aria-selected={mode === id}
-                      className="rounded-lg px-3 py-1.5 text-xs font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
-                      style={{
-                        background: mode === id ? c.accent : c.inputBg,
-                        color: mode === id ? c.accentFg : c.fgMuted,
-                      }}
-                    >
-                      {label}
-                    </NavLink>
-                  ))}
-                </div>
-              </div>
-              <div className="flex flex-wrap items-center gap-2">
-                <Button c={c} variant="secondary" onClick={handlePrint}>
-                  打印 A4
-                </Button>
-                <Button c={c} variant="secondary" onClick={cycleSpeed}>
-                  语速 {speed.toFixed(1)}x
-                </Button>
-                <Button
-                  c={c}
-                  variant="secondary"
-                  onClick={startAudioQuiz}
-                  disabled={filteredCards.length < 4}
-                >
-                  听音辨词
-                </Button>
-                <Button
-                  c={c}
-                  variant="primary"
-                  onClick={openFlashcards}
-                  disabled={!filteredCards.length}
-                >
-                  翻卡练习 ({filteredCards.length})
-                </Button>
-              </div>
+          <div className="p-3 sm:p-4 space-y-2.5 sm:space-y-3">
+            <div className="flex items-center justify-between gap-3">
+              <h2 className="text-lg sm:text-xl font-bold tracking-tight" style={{ color: c.fg, fontFamily: "var(--font-serif)" }}>
+                {meta.title}
+              </h2>
+              <Button
+                c={c}
+                variant="primary"
+                onClick={openFlashcards}
+                disabled={!filteredCards.length}
+                className="shrink-0 h-8 sm:h-9 px-3 text-xs sm:text-[13px]"
+              >
+                翻卡练习 ({filteredCards.length})
+              </Button>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center">
-              <div className="flex-1 sm:pr-5">
+            <div className="flex flex-col sm:flex-row gap-2 sm:gap-2.5 items-stretch sm:items-center">
+              <div className="flex-1 min-w-0">
                 <SearchField
                   c={c}
                   value={searchQuery}
@@ -887,7 +779,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                   label={meta.title}
                 />
               </div>
-              <div className="sm:-ml-5 sm:mr-5">
+              <div className="shrink-0">
                 {mode !== "sentence" ? (
                   <CategoryDropdown
                     c={c}
@@ -913,7 +805,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
         </Card>
 
         {/* Status Filter & Count Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-3 px-0.5">
+        <div className="flex flex-wrap items-center justify-between gap-2 px-0.5">
           <div className="flex flex-wrap items-center gap-1.5">
             {STATUS_FILTERS.map((chip) => (
               <FilterChip
@@ -927,9 +819,9 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
               </FilterChip>
             ))}
           </div>
-          <div className="flex items-center gap-3">
-            <p className="type-secondary zen-tnum" style={{ color: c.fgMuted }}>
-              共 {filteredCards.length} 条记录
+          <div className="flex items-center gap-2">
+            <p className="text-xs sm:text-sm zen-tnum" style={{ color: c.fgMuted }}>
+              {filteredCards.length} 张
             </p>
             {(searchQuery || activeFilter !== "all" || sentenceTopic) && (
               <Button
@@ -984,7 +876,6 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                     <SentenceCardItem
                       key={item.id}
                       item={item}
-                      speed={speed}
                       isBookmarked={bookmarked.has(item.id)}
                       isMastered={mastered.has(item.id)}
                       onToggleBookmark={toggleBookmark}
@@ -1004,7 +895,6 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                 catName={item.topic || categoryNameById.get(item.category) || ""}
                 showCategoryTag={currentCategory === "all"}
                 cdnBaseUrl={cdnBaseUrl}
-                speed={speed}
                 isBookmarked={bookmarked.has(item.id)}
                 isMastered={mastered.has(item.id)}
                 onToggleBookmark={toggleBookmark}
@@ -1080,7 +970,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                     type="button"
                     onClick={(e) => {
                       e.stopPropagation();
-                      speakVocabText(activeFlashcard.audioText || activeFlashcard.word, speed);
+                      speakVocabText(activeFlashcard.audioText || activeFlashcard.word, 1);
                     }}
                     className="mt-3 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium cursor-pointer"
                     style={{ background: c.accentDim, color: c.accent }}
@@ -1152,196 +1042,6 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
           </div>
         )}
       </Modal>
-
-      {/* Audio Quiz Modal */}
-      <Modal
-        c={c}
-        open={quizOpen}
-        onClose={() => setQuizOpen(false)}
-        label="听音辨词闯关"
-        maxWidthClassName="max-w-lg"
-      >
-        {quizFinished ? (
-          <div className="space-y-5 text-center py-4">
-            <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>
-              QUIZ COMPLETE
-            </p>
-            <h3 className="type-display" style={{ color: c.fg }}>
-              {quizScore} / {quizQuestions.length} 题正确
-            </h3>
-            <p className="type-secondary" style={{ color: c.fgMuted }}>
-              {quizScore >= Math.ceil(quizQuestions.length * 0.8)
-                ? "听音反应很敏捷！可以继续挑战下一组或进入情景句子。"
-                : "多听几遍慢速发音，耳朵会越来越熟悉这些高频表达。"}
-            </p>
-            <div className="flex justify-center gap-3 pt-2">
-              <Button c={c} variant="secondary" onClick={() => setQuizOpen(false)}>
-                返回词卡
-              </Button>
-              <Button c={c} variant="primary" onClick={startAudioQuiz}>
-                再来一轮
-              </Button>
-            </div>
-          </div>
-        ) : activeQuiz ? (
-          <div className="space-y-5">
-            <div className="flex items-center justify-between">
-              <span className="type-secondary zen-tnum" style={{ color: c.fgMuted }}>
-                第 {quizIndex + 1} / {quizQuestions.length} 题
-              </span>
-              <Button c={c} variant="ghost" onClick={() => setQuizOpen(false)}>
-                退出
-              </Button>
-            </div>
-
-            <div
-              className="rounded-2xl p-6 text-center space-y-3"
-              style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}
-            >
-              <p className="text-xs font-medium" style={{ color: c.fgMuted }}>
-                听发音，选出正确的中文释义
-              </p>
-              <button
-                type="button"
-                onClick={() =>
-                  speakVocabText(activeQuiz.target.audioText || activeQuiz.target.word, speed)
-                }
-                className="mx-auto inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-transform hover:scale-105 cursor-pointer"
-                style={{ background: c.accent, color: c.accentFg }}
-              >
-                <SpeakerSvg size={16} />
-                <span>重听发音 ({speed.toFixed(1)}x)</span>
-              </button>
-              {quizSelectedId && (
-                <p className="text-lg font-bold pt-1" style={{ color: c.fg }} lang="en">
-                  {activeQuiz.target.word}
-                </p>
-              )}
-            </div>
-
-            <div className="grid gap-2.5">
-              {activeQuiz.options.map((opt) => {
-                const answered = quizSelectedId !== null;
-                const isCorrect = opt.id === activeQuiz.target.id;
-                const isChosen = opt.id === quizSelectedId;
-                let bg = c.card;
-                let border = c.border;
-                let color = c.fg;
-                if (answered) {
-                  if (isCorrect) {
-                    bg = c.successDim;
-                    border = c.success;
-                    color = c.success;
-                  } else if (isChosen) {
-                    bg = c.dangerDim;
-                    border = c.danger;
-                    color = c.danger;
-                  }
-                }
-                return (
-                  <button
-                    key={opt.id}
-                    type="button"
-                    disabled={answered}
-                    onClick={() => {
-                      setQuizSelectedId(opt.id);
-                      markTodayModule("vocab");
-                      if (opt.id === activeQuiz.target.id) {
-                        setQuizScore((s) => s + 1);
-                        return;
-                      }
-                      const missedId = activeQuiz.target.id;
-                      setMastered((prev) => {
-                        if (!prev.has(missedId)) return prev;
-                        const next = new Set(prev);
-                        next.delete(missedId);
-                        saveVocabMastered(next);
-                        return next;
-                      });
-                      setBookmarked((prev) => {
-                        if (prev.has(missedId)) return prev;
-                        const next = new Set(prev);
-                        next.add(missedId);
-                        saveVocabBookmarks(next);
-                        return next;
-                      });
-                    }}
-                    className="flex items-center justify-between gap-3 rounded-xl px-4 py-3 text-left text-sm font-medium transition-all cursor-pointer disabled:cursor-default"
-                    style={{ background: bg, border: `1px solid ${border}`, color }}
-                  >
-                    <span>{opt.definition}</span>
-                    {answered && (
-                      <span className="text-xs font-semibold shrink-0" lang="en">
-                        {opt.word}
-                      </span>
-                    )}
-                  </button>
-                );
-              })}
-            </div>
-
-            {quizSelectedId && (
-              <div className="flex items-center justify-between pt-1">
-                <Button
-                  c={c}
-                  variant={mastered.has(activeQuiz.target.id) ? "secondary" : "ghost"}
-                  onClick={() => toggleMastered(activeQuiz.target.id)}
-                >
-                  {mastered.has(activeQuiz.target.id) ? "已掌握" : "标记掌握"}
-                </Button>
-                <Button
-                  c={c}
-                  variant="primary"
-                  onClick={() => {
-                    const nextIdx = quizIndex + 1;
-                    setQuizIndex(nextIdx);
-                    setQuizSelectedId(null);
-                    if (quizQuestions[nextIdx]) {
-                      speakVocabText(
-                        quizQuestions[nextIdx].target.audioText || quizQuestions[nextIdx].target.word,
-                        speed,
-                      );
-                    }
-                  }}
-                >
-                  {quizIndex + 1 >= quizQuestions.length ? "查看成绩" : "下一题 →"}
-                </Button>
-              </div>
-            )}
-          </div>
-        ) : null}
-      </Modal>
-
-      {/* A4 Print Sheets (mounted only while printing to keep DOM light) */}
-      {printing && (
-        <section className="print-only" aria-label="A4 vocabulary sheets">
-          {printSheets.map((sheet, idx) => (
-            <article key={idx} className="print-sheet">
-              <header className="print-sheet-header">
-                <span>{meta.title}</span>
-                <span>
-                  {idx + 1} / {printSheets.length}
-                </span>
-              </header>
-              <div className={mode === "sentence" ? "print-grid-sentence" : "print-grid-card"}>
-                {sheet.map((item) => (
-                  <div key={item.id} className="print-cell">
-                    {item.entryType !== "sentence" && (
-                      <img
-                        src={getCardImageUrl(item, cdnBaseUrl)}
-                        alt={item.word}
-                        className="print-cell-img"
-                      />
-                    )}
-                    <strong className="print-cell-word">{item.word}</strong>
-                    <span className="print-cell-def">{item.definition}</span>
-                  </div>
-                ))}
-              </div>
-            </article>
-          ))}
-        </section>
-      )}
     </div>
   );
 }

@@ -150,10 +150,10 @@ export default function TodayPage({ c }: { c: ThemeColors }) {
               </span>
             </div>
             <h3 className="type-title mt-3" style={{ color: c.fg }}>
-              视觉词卡 & 听音辨词
+              视觉词卡 & 翻卡记忆
             </h3>
             <p className="type-secondary mt-1.5 min-h-[40px]" style={{ color: c.fgMuted }}>
-              插画例句记高频词，配合听音辨词训练条件反射。
+              插画例句记高频词，配合 3D 翻卡巩固记忆反应。
             </p>
           </div>
           <div className="flex flex-wrap gap-2 pt-1">

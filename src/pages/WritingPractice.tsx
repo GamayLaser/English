@@ -105,12 +105,12 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
     if (nextTopicId) setTopicId(nextTopicId);
   }
 
-  return <div className="container-focus flex flex-col gap-5 pb-8 zen-page-enter">
+  return <div className="container-focus flex flex-col gap-3.5 sm:gap-5 pb-8 zen-page-enter">
     <EnglishPageHeader
       c={c}
       eyebrow="WRITING PRACTICE"
       title="写作训练"
-      description={`至少 ${topic.minWords} 词，建议写到 ${topic.recommendedWords} 词左右；草稿会自动保存到云端。`}
+      description={`至少 ${topic.minWords} 词，建议 ${topic.recommendedWords} 词左右；草稿自动保存。`}
       aside={
         <>
           {targetChunks.length > 0 && (
@@ -118,42 +118,43 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
               variant={chunkMode ? "primary" : "secondary"}
               c={c}
               onClick={() => setChunkMode((v) => !v)}
+              className="text-xs sm:text-sm"
             >
               {chunkMode ? "语块造句模式 ✓" : "从语块本出题"}
             </EnglishButton>
           )}
           {topics.length > 1 && (
-            <EnglishButton variant="secondary" c={c} onClick={() => setTopicModalOpen(true)}>
-              切换题目 ({topics.findIndex((t) => t.id === topic.id) + 1}/{topics.length})
+            <EnglishButton variant="secondary" c={c} onClick={() => setTopicModalOpen(true)} className="text-xs sm:text-sm">
+              换题 ({topics.findIndex((t) => t.id === topic.id) + 1}/{topics.length})
             </EnglishButton>
           )}
-          <span className="shrink-0 rounded-xl px-3.5 py-2 text-[13px] font-semibold tabular-nums" style={{ background: wordCount >= effectiveMinWords ? c.successDim : c.inputBg, color: wordCount >= effectiveMinWords ? c.success : c.fgMuted }}>{wordCount} / {effectiveMinWords} 词</span>
+          <span className="shrink-0 rounded-xl px-3 py-1.5 sm:py-2 text-xs sm:text-[13px] font-semibold tabular-nums" style={{ background: wordCount >= effectiveMinWords ? c.successDim : c.inputBg, color: wordCount >= effectiveMinWords ? c.success : c.fgMuted }}>{wordCount} / {effectiveMinWords} 词</span>
         </>
       }
     />
     <Card c={c}>
-      <div className="p-5 md:p-6">
+      <div className="p-3.5 sm:p-5 md:p-6">
         <div>
           <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>
             {chunkMode ? "CHUNK CHALLENGE · 60–80 WORDS" : "TOPIC PROMPT"}
           </p>
-          <h3 className="mt-1.5 text-lg font-semibold leading-snug" style={{ color: c.fg }}>
+          <h3 className="mt-1 text-base sm:text-lg font-semibold leading-snug" style={{ color: c.fg }}>
             {chunkMode
               ? `用下方 ${targetChunks.length} 个你收藏的语块，写一段 60–80 词的真实生活或工作记录`
               : topic.prompt}
           </h3>
         </div>
-        <div className="mt-4 grid gap-3 md:grid-cols-2"><section className="rounded-xl p-4" style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}><p className="text-xs font-semibold" style={{ color: c.fg }}>需要写到</p><ol className="mt-2 space-y-1.5 text-[13px] leading-relaxed" style={{ color: c.fgSub }}>{topic.requiredPoints.map((point, index) => <li key={point}><span className="mr-1.5 font-semibold" style={{ color: c.accent }}>{index + 1}.</span>{point}</li>)}</ol></section><section className="rounded-xl p-4" style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}><p className="text-xs font-semibold" style={{ color: c.fg }}>可以参考的词</p><div className="mt-2 flex flex-wrap gap-1.5">{topic.vocabularyHints.map((word) => <span key={word} className="rounded-lg px-2.5 py-1 text-xs font-medium" style={{ background: c.card, color: c.accent, border: `1px solid ${c.borderSub}` }}>{word}</span>)}</div></section></div>
+        <div className="mt-3 sm:mt-4 grid gap-2.5 sm:gap-3 md:grid-cols-2"><section className="rounded-xl p-3 sm:p-4" style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}><p className="text-xs font-semibold" style={{ color: c.fg }}>需要写到</p><ol className="mt-1.5 space-y-1 text-xs sm:text-[13px] leading-relaxed" style={{ color: c.fgSub }}>{topic.requiredPoints.map((point, index) => <li key={point}><span className="mr-1.5 font-semibold" style={{ color: c.accent }}>{index + 1}.</span>{point}</li>)}</ol></section><section className="rounded-xl p-3 sm:p-4" style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}><p className="text-xs font-semibold" style={{ color: c.fg }}>可以参考的词</p><div className="mt-1.5 flex flex-wrap gap-1.5">{topic.vocabularyHints.map((word) => <span key={word} className="rounded-lg px-2 py-0.5 text-xs font-medium" style={{ background: c.card, color: c.accent, border: `1px solid ${c.borderSub}` }}>{word}</span>)}</div></section></div>
       </div>
     </Card>
     <Card c={c}>
-      <div className="p-5 md:p-8"><div className="flex items-center justify-between gap-4"><div><h3 className="text-base font-semibold" style={{ color: c.fg }}>你的作文</h3><p className="mt-1 text-sm" style={{ color: c.fgMuted }}>完成后可交给 AI 从内容、语法、词汇、结构四维评分。</p></div><span className="text-xs font-medium" style={{ color: wordCount >= effectiveMinWords ? c.success : c.fgMuted }}>{wordCount >= effectiveMinWords ? "已达到最低词数" : `还差 ${effectiveMinWords - wordCount} 词`}</span></div>
+      <div className="p-3.5 sm:p-5 md:p-8"><div className="flex items-center justify-between gap-3"><div><h3 className="text-sm sm:text-base font-semibold" style={{ color: c.fg }}>你的作文</h3><p className="mt-0.5 text-xs sm:text-sm hidden sm:block" style={{ color: c.fgMuted }}>完成后可交给 AI 从内容、语法、词汇、结构四维评分。</p></div><span className="text-xs font-medium shrink-0" style={{ color: wordCount >= effectiveMinWords ? c.success : c.fgMuted }}>{wordCount >= effectiveMinWords ? "已达到最低词数" : `还差 ${effectiveMinWords - wordCount} 词`}</span></div>
         {targetChunks.length > 0 && (
-          <div className="mt-4 rounded-xl p-3.5 space-y-2" style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}>
+          <div className="mt-3 sm:mt-4 rounded-xl p-2.5 sm:p-3.5 space-y-2" style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}>
             <p className="text-xs font-semibold" style={{ color: c.fgMuted }}>
-              尝试在作文中用上你收藏的语块（点击可插入，用上后自动变绿）：
+              点选插入收藏语块（用上后自动变绿）：
             </p>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap gap-1.5 sm:gap-2">
               {targetChunks.map((ch) => {
                 const used = progress.draft.toLowerCase().includes(ch.en.toLowerCase());
                 return (
@@ -161,7 +162,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
                     key={ch.id}
                     type="button"
                     onClick={() => insertChunkAtCursor(ch.en)}
-                    className="rounded-lg px-2.5 py-1 text-xs font-medium transition-colors cursor-pointer"
+                    className="rounded-lg px-2 py-1 text-xs font-medium transition-colors cursor-pointer"
                     style={{
                       background: used ? c.successDim : c.card,
                       color: used ? c.success : c.accent,
@@ -176,9 +177,9 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
             </div>
           </div>
         )}
-        <textarea ref={draftInputRef} value={progress.draft} onChange={(event) => updateDraft(event.target.value)} placeholder="在这里写下你的英语短文…" className="type-english mt-5 min-h-72 w-full resize-y rounded-2xl px-5 py-4 outline-none transition focus:ring-2 focus:ring-[var(--accent-primary)]/35" style={{ background: c.inputBg, border: `1px solid ${c.inputBorder}`, color: c.fg, caretColor: c.accent }} />
-        {message && <p className="mt-4 text-sm" style={{ color: c.danger }}>{message}</p>}
-        <div className="mt-5 flex justify-end"><EnglishButton variant="primary" c={c} disabled={busy} onClick={() => void evaluateDraft()}>{busy ? "AI 正在评分…" : "交给 AI 评分与解析"}</EnglishButton></div>
+        <textarea ref={draftInputRef} value={progress.draft} onChange={(event) => updateDraft(event.target.value)} placeholder="在这里写下你的英语短文…" className="type-english mt-3 sm:mt-5 min-h-44 sm:min-h-60 md:min-h-72 w-full resize-y rounded-2xl px-3.5 py-2.5 sm:px-5 sm:py-4 text-sm sm:text-base outline-none transition focus:ring-2 focus:ring-[var(--accent-primary)]/35" style={{ background: c.inputBg, border: `1px solid ${c.inputBorder}`, color: c.fg, caretColor: c.accent }} />
+        {message && <p className="mt-3 text-xs sm:text-sm" style={{ color: c.danger }}>{message}</p>}
+        <div className="mt-4 sm:mt-5 flex justify-end"><EnglishButton variant="primary" c={c} disabled={busy} onClick={() => void evaluateDraft()} className="w-full sm:w-auto justify-center">{busy ? "AI 正在评分…" : "交给 AI 评分与解析"}</EnglishButton></div>
         {progress.evaluation && <WritingEvaluationCard c={c} draft={progress.draft} evaluation={progress.evaluation} onComplete={completeGroup} />}
       </div>
     </Card>
@@ -305,7 +306,7 @@ function WritingEvaluationCard({ c, draft, evaluation, onComplete }: { c: ThemeC
       )}
 
       <div className="flex justify-end pt-2">
-        <EnglishButton variant="primary" c={c} onClick={onComplete}>完成本组并进入下一组</EnglishButton>
+        <EnglishButton variant="primary" c={c} onClick={onComplete} className="w-full sm:w-auto justify-center">完成本组并进入下一组</EnglishButton>
       </div>
     </section>
   );

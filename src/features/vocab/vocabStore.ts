@@ -3,23 +3,9 @@ import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 
 export type VocabMode = "word" | "phrase" | "sentence";
 
-const REVIEWED_EXPRESSION_IDS = new Set([
-  "next-to",
-  "in-front-of",
-  "out-of",
-  "wash-your-hands",
-  "comb-your-hair",
-  "brush-your-hair",
-  "each-other",
-  "no-smoking",
-  "no-parking",
-]);
-
 export function getEntryMode(item: VocabEntry): VocabMode {
   if (item.entryType === "sentence") return "sentence";
-  if (item.cardMode === "word" || item.cardMode === "phrase") return item.cardMode;
-  if (/phrase|phr\.|verb pattern/i.test(item.pos || "")) return "phrase";
-  return REVIEWED_EXPRESSION_IDS.has(item.id) ? "phrase" : "word";
+  return /\s+/.test((item.word || "").trim()) ? "phrase" : "word";
 }
 
 export function dialogueLines(item: VocabEntry): string[] {

@@ -1046,7 +1046,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
           dualPage,
         )}
         {chapter?.audioUrl && chip(
-          audioBusy ? "准备中…" : playingAudio ? "暂停" : hasChapterAudio ? "继续" : "听本章",
+          audioBusy ? "准备中…" : playingAudio ? "暂停" : hasChapterAudio ? "继续" : "播放音频",
           () => void playChapter(),
           playingAudio || hasChapterAudio,
           audioBusy,
@@ -1160,7 +1160,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
           ? `fixed inset-0 z-40 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 py-1.5 sm:px-2 sm:py-2.5 lg:py-3 ${
               !pcDockCollapsed ? "lg:pl-[6.25rem] lg:pr-1.5" : "lg:px-2"
             }`
-          : `zen-page-enter -mx-4 -my-5 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 sm:px-2 md:-mx-7 md:-my-6 md:px-2.5 h-[calc(100dvh-3.5rem)] py-1.5 sm:py-2.5 ${
+          : `zen-page-enter -mx-3 -my-3 sm:-mx-4 sm:-my-4 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 sm:px-2 md:-mx-7 md:-my-6 md:px-2.5 h-[calc(100dvh-3.5rem)] py-1.5 sm:py-2.5 ${
               !pcDockCollapsed ? "lg:pl-[6.25rem] lg:pr-1.5" : "lg:px-2"
             }`
       }

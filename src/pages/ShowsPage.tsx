@@ -1,15 +1,15 @@
-import { memo, useCallback, useEffect, useRef, useState, type MouseEvent, type RefObject } from "react";
+import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
-import { Button, Card } from "../components/ui";
-import { addUserChunk, loadUserChunks } from "../features/chunks/chunksStore";
+import { Card } from "../components/ui";
+import { addUserChunk } from "../features/chunks/chunksStore";
 import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { resolveMediaUrl } from "../features/media/mediaUrl";
 import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
-import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features/media/mediaKeys";
+import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
 import { nextPlaybackRate, PLAYBACK_RATES } from "../features/media/playbackRates";
 import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import { formatTime, parseSubtitles, type SubtitleCue } from "../features/video/srtParser";
@@ -17,6 +17,23 @@ import { loadVocabMatcher, type VocabMatcher } from "../features/vocab/vocabMatc
 import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered, speakVocabText } from "../features/vocab/vocabStore";
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
+
+function toVttTimestamp(sec: number): string {
+  const s = Math.max(0, sec);
+  const h = Math.floor(s / 3600);
+  const m = Math.floor((s % 3600) / 60);
+  const rem = s % 60;
+  return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${rem.toFixed(3).padStart(6, "0")}`;
+}
+
+function buildWebVtt(cues: SubtitleCue[], subMode: SubtitleMode): string {
+  if (subMode === "hidden" || cues.length === 0) return "WEBVTT\n\n";
+  const blocks = cues.map((cue, idx) => {
+    const text = subMode === "bilingual" && cue.zh ? `${cue.en}\n${cue.zh}` : cue.en;
+    return `${idx + 1}\n${toVttTimestamp(cue.startSec)} --> ${toVttTimestamp(cue.endSec)}\n${text}`;
+  });
+  return `WEBVTT\n\n${blocks.join("\n\n")}\n`;
+}
 
 type ShowItem = {
   id: string;
@@ -40,7 +57,6 @@ function formatBytes(bytes: number): string {
 type TranscriptRowProps = {
   cue: SubtitleCue;
   isActive: boolean;
-  isSaved: boolean;
   subMode: SubtitleMode;
   fontSize: number;
   c: ThemeColors;
@@ -48,14 +64,12 @@ type TranscriptRowProps = {
   vocabMatcher: VocabMatcher | null;
   vocabMastered: Set<string>;
   onJump: (cue: SubtitleCue) => void;
-  onSave: (cue: SubtitleCue) => void;
   onOpenVocab: (entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => void;
 };
 
 const TranscriptRow = memo(function TranscriptRow({
   cue,
   isActive,
-  isSaved,
   subMode,
   fontSize,
   c,
@@ -63,7 +77,6 @@ const TranscriptRow = memo(function TranscriptRow({
   vocabMatcher,
   vocabMastered,
   onJump,
-  onSave,
   onOpenVocab,
 }: TranscriptRowProps) {
   const rowLineHeight = 1.5;
@@ -76,40 +89,6 @@ const TranscriptRow = memo(function TranscriptRow({
         border: `1px solid ${isActive ? `${c.accent}44` : "transparent"}`,
       }}
     >
-      <div className="flex items-center justify-between gap-2 mb-0.5">
-        <button
-          type="button"
-          onClick={() => onJump(cue)}
-          className="text-[11px] font-medium zen-tnum leading-none cursor-pointer"
-          style={{ color: isActive ? c.accent : c.fgDim }}
-        >
-          {formatTime(cue.startSec)}
-        </button>
-        <button
-          type="button"
-          onClick={() => onSave(cue)}
-          className="grid size-6 -mr-0.5 place-items-center rounded-md cursor-pointer transition-colors"
-          style={{
-            background: isSaved ? c.successDim : "transparent",
-            color: isSaved ? c.success : c.fgDim,
-          }}
-          title={isSaved ? "已存语块本" : "收藏到个人语块本"}
-          aria-label={isSaved ? "已收藏" : "收藏到个人语块本"}
-        >
-          <svg
-            width="13"
-            height="13"
-            viewBox="0 0 24 24"
-            fill={isSaved ? "currentColor" : "none"}
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-          </svg>
-        </button>
-      </div>
       <div
         role="button"
         tabIndex={0}
@@ -179,10 +158,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [lockedCue, setLockedCue] = useState<SubtitleCue | null>(null);
   const [recording, setRecording] = useState(false);
   const [myRecordingUrl, setMyRecordingUrl] = useState<string | null>(null);
-  const [savedCueIds, setSavedCueIds] = useState<Set<string>>(() => new Set());
-  const [rightTab, setRightTab] = useState<"transcript" | "cloze">("transcript");
-  const [clozeInputs, setClozeInputs] = useState<Record<string, string>>({});
-  const [clozeChecked, setClozeChecked] = useState(false);
+  const [audioOnlyMode, setAudioOnlyMode] = useState(false);
+  const [mediaPlaying, setMediaPlaying] = useState(false);
+  const [mediaTime, setMediaTime] = useState(0);
+  const [mediaDuration, setMediaDuration] = useState(0);
+  const [isFullscreen, setIsFullscreen] = useState(false);
   const [vocabMatcher, setVocabMatcher] = useState<VocabMatcher | null>(null);
   const [cdnBaseUrl, setCdnBaseUrl] = useState("");
   const [vocabBookmarks, setVocabBookmarks] = useState<Set<string>>(() => loadVocabProgress().bookmarked);
@@ -191,6 +171,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
   const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
 
+  const videoStageRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const transcriptScrollRef = useRef<HTMLDivElement | null>(null);
   const activeLineRef = useRef<HTMLDivElement | null>(null);
@@ -218,27 +199,57 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     };
   }, []);
 
+  const vttTrackUrl = useMemo(() => {
+    if (!cues.length || subMode === "hidden") return "";
+    const blob = new Blob([buildWebVtt(cues, subMode)], { type: "text/vtt;charset=utf-8" });
+    return URL.createObjectURL(blob);
+  }, [cues, subMode]);
+
   useEffect(() => {
-    const saved = loadUserChunks().filter((chunk) => chunk.source === "shows");
-    const ids = new Set<string>();
-    for (const cue of cues) {
-      const en = cue.en.trim().toLowerCase();
-      if (saved.some((chunk) => chunk.sourceRef === cue.id || chunk.en.trim().toLowerCase() === en)) ids.add(cue.id);
-    }
-    setSavedCueIds(ids);
-  }, [cues]);
+    return () => {
+      if (vttTrackUrl) URL.revokeObjectURL(vttTrackUrl);
+    };
+  }, [vttTrackUrl]);
+
+  useEffect(() => {
+    const syncNativeTrackMode = (showNative: boolean) => {
+      const tracks = videoRef.current?.textTracks;
+      if (!tracks || tracks.length === 0) return;
+      tracks[0].mode = showNative ? "showing" : "hidden";
+    };
+    const onFsChange = () => {
+      const fsEl = document.fullscreenElement || (document as unknown as { webkitFullscreenElement?: Element }).webkitFullscreenElement;
+      const inStage = Boolean(fsEl && videoStageRef.current && fsEl === videoStageRef.current);
+      const inNativeVideoFs = Boolean(fsEl && videoRef.current && fsEl === videoRef.current);
+      setIsFullscreen(inStage || inNativeVideoFs);
+      syncNativeTrackMode(inNativeVideoFs);
+    };
+    const videoEl = videoRef.current;
+    const onWebkitBegin = () => {
+      setIsFullscreen(true);
+      syncNativeTrackMode(true);
+    };
+    const onWebkitEnd = () => {
+      setIsFullscreen(false);
+      syncNativeTrackMode(false);
+    };
+    document.addEventListener("fullscreenchange", onFsChange);
+    document.addEventListener("webkitfullscreenchange", onFsChange);
+    videoEl?.addEventListener("webkitbeginfullscreen", onWebkitBegin);
+    videoEl?.addEventListener("webkitendfullscreen", onWebkitEnd);
+    return () => {
+      document.removeEventListener("fullscreenchange", onFsChange);
+      document.removeEventListener("webkitfullscreenchange", onFsChange);
+      videoEl?.removeEventListener("webkitbeginfullscreen", onWebkitBegin);
+      videoEl?.removeEventListener("webkitendfullscreen", onWebkitEnd);
+    };
+  }, [videoSrc]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (activeVocabCard || isTypingTarget(event.target) || event.metaKey || event.ctrlKey || event.altKey) return;
       if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
         if (nudgeMediaTime(videoRef.current, event.key === "ArrowRight" ? 5 : -5)) event.preventDefault();
-      } else if (event.key === "[") {
-        event.preventDefault();
-        stepCue(-1);
-      } else if (event.key === "]") {
-        event.preventDefault();
-        stepCue(1);
       } else if (event.key === "s" || event.key === "S") {
         event.preventDefault();
         setSpeed((current) => nextPlaybackRate(current));
@@ -246,7 +257,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [activeVocabCard, cues]);
+  }, [activeVocabCard]);
 
   useEffect(() => {
     return registerSpacebarMedia(() => {
@@ -321,6 +332,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     const el = videoRef.current;
     if (!el) return;
     const t = el.currentTime;
+    setMediaTime(t);
+    if (Number.isFinite(el.duration) && el.duration > 0) setMediaDuration(el.duration);
     if (activeShowIdRef.current) rememberPlaybackPosition(`show:${activeShowIdRef.current}`, t);
     const idx = findCueIndexAtTime(cues, t);
     if (idx !== activeCueIndexRef.current) {
@@ -357,18 +370,38 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     [cues],
   );
 
-  const saveCue = useCallback(
-    (cue: SubtitleCue) => {
-      addUserChunk({ en: cue.en, zh: cue.zh, context: activeTitle, source: "shows", sourceRef: cue.id });
-      setSavedCueIds((prev) => {
-        if (prev.has(cue.id)) return prev;
-        const next = new Set(prev);
-        next.add(cue.id);
-        return next;
+  async function toggleStageFullscreen() {
+    const fsDoc = document as Document & {
+      webkitFullscreenElement?: Element;
+      webkitExitFullscreen?: () => Promise<void>;
+    };
+    if (fsDoc.fullscreenElement || fsDoc.webkitFullscreenElement) {
+      if (fsDoc.exitFullscreen) await fsDoc.exitFullscreen().catch(() => {});
+      else if (fsDoc.webkitExitFullscreen) await fsDoc.webkitExitFullscreen().catch(() => {});
+      return;
+    }
+    const stage = videoStageRef.current as (HTMLDivElement & { webkitRequestFullscreen?: () => Promise<void> }) | null;
+    if (stage?.requestFullscreen) {
+      await stage.requestFullscreen().catch(() => {
+        const v = videoRef.current as (HTMLVideoElement & { webkitEnterFullscreen?: () => void }) | null;
+        v?.webkitEnterFullscreen?.();
       });
-    },
-    [activeTitle],
-  );
+      return;
+    }
+    if (stage?.webkitRequestFullscreen) {
+      await stage.webkitRequestFullscreen().catch(() => {});
+      return;
+    }
+    const v = videoRef.current as (HTMLVideoElement & { webkitEnterFullscreen?: () => void }) | null;
+    v?.webkitEnterFullscreen?.();
+  }
+
+  function togglePlayPause() {
+    const el = videoRef.current;
+    if (!el) return;
+    if (el.paused || el.ended) void el.play().catch(() => {});
+    else el.pause();
+  }
 
   async function toggleShadowRecord() {
     if (recording && recorderRef.current) {
@@ -422,13 +455,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     recordAudioRef.current?.pause();
     recordAudioRef.current = audio;
     void audio.play().catch(() => {});
-  }
-
-  function stepCue(delta: -1 | 0 | 1) {
-    if (!cues.length) return;
-    const base = activeCueIndex >= 0 ? activeCueIndex : 0;
-    const targetIdx = Math.max(0, Math.min(cues.length - 1, base + delta));
-    jumpToCue(cues[targetIdx]);
   }
 
   const openVocabCard = useCallback((entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => {
@@ -504,13 +530,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     activeCueIndexRef.current = -1;
     setActiveCueIndex(-1);
     setActiveVocabCard(null);
-    setClozeInputs({});
-    setClozeChecked(false);
+    setAudioOnlyMode(false);
+    setMediaPlaying(false);
+    setMediaTime(0);
+    setMediaDuration(0);
   }
-
-  const activeShowIdx = shows.findIndex((s) => s.videoUrl === videoSrc);
-  const prevShow = activeShowIdx > 0 ? shows[activeShowIdx - 1] : null;
-  const nextShow = activeShowIdx >= 0 && activeShowIdx < shows.length - 1 ? shows[activeShowIdx + 1] : null;
 
   const cycleSubMode = () => {
     setSubMode((curr) => (curr === "bilingual" ? "en" : curr === "en" ? "hidden" : "bilingual"));
@@ -529,7 +553,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         type="button"
         disabled={disabled}
         onClick={onClick}
-        title={label.includes("×") ? MEDIA_SHORTCUT_HINT : undefined}
         className="w-full shrink-0 whitespace-nowrap min-h-8 rounded-xl px-2.5 text-xs font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40"
         style={
           danger
@@ -548,23 +571,17 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     return (
       <>
         {toolChip("返回片库", () => { setToolsDrawerOpen(false); backToLibrary(); })}
-        {toolChip(`字幕 ${subModeLabel}`, cycleSubMode, subMode !== "bilingual")}
         {toolChip(
-          rightTab === "cloze" ? "看台词" : "盲听填空",
+          audioOnlyMode ? "视频模式" : "语音模式",
           () => {
-            setRightTab((tab) => {
-              const next = tab === "cloze" ? "transcript" : "cloze";
-              if (next === "cloze") setClozeChecked(false);
-              return next;
-            });
+            setAudioOnlyMode((prev) => !prev);
+            setToolsDrawerOpen(false);
           },
-          rightTab === "cloze",
+          audioOnlyMode,
         )}
+        {toolChip(`字幕 ${subModeLabel}`, cycleSubMode, subMode !== "bilingual")}
         {toolChip(`字号 ${fontStyle.label}`, () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
         {toolChip(`${speed}×`, () => setSpeed((s) => SPEEDS[(SPEEDS.indexOf(s) + 1) % SPEEDS.length]), speed !== 1)}
-        {toolChip("上一句", () => stepCue(-1), false, !cues.length)}
-        {toolChip("重听本句", () => stepCue(0), false, !cues.length)}
-        {toolChip("下一句", () => stepCue(1), false, !cues.length)}
         {toolChip(
           "单句循环",
           () => {
@@ -577,8 +594,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         )}
         {toolChip(recording ? "停止录音" : "跟读录音", () => void toggleShadowRecord(), recording, false, recording)}
         {myRecordingUrl && toolChip("原声对比", playShadowComparison, true)}
-        {shows.length > 1 && toolChip("上一集", () => { if (prevShow) void selectShow(prevShow); }, false, !prevShow)}
-        {shows.length > 1 && toolChip("下一集", () => { if (nextShow) void selectShow(nextShow); }, false, !nextShow)}
       </>
     );
   }
@@ -587,7 +602,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     <div
       className={
         videoSrc
-          ? `zen-page-enter -mx-4 -my-5 px-1 pt-1.5 pb-1.5 sm:px-2 h-[calc(100dvh-3.5rem)] flex flex-col gap-1.5 overflow-hidden md:-mx-7 md:-my-6 md:px-2.5 md:pt-2 md:pb-2 ${
+          ? `zen-page-enter -mx-3 -my-3 sm:-mx-4 sm:-my-4 px-1 pt-1.5 pb-1.5 sm:px-2 h-[calc(100dvh-3.5rem)] flex flex-col gap-1.5 overflow-hidden md:-mx-7 md:-my-6 md:px-2.5 md:pt-2 md:pb-2 ${
               !pcDockCollapsed ? "lg:pl-[6.25rem] lg:pr-1.5" : "lg:px-2"
             }`
           : "space-y-4 pb-8 zen-page-enter"
@@ -638,10 +653,17 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             )}
           </div>
 
-          <Card c={c} className="overflow-hidden">
+          <Card c={c} className={audioOnlyMode && !isFullscreen ? "overflow-hidden p-2.5 sm:p-3" : "overflow-hidden"}>
             <div
-              className="relative w-full overflow-hidden flex items-center justify-center bg-black max-h-[32dvh] sm:max-h-[38dvh] lg:max-h-none"
-              style={{ aspectRatio: videoAspect }}
+              ref={videoStageRef}
+              className={
+                audioOnlyMode && !isFullscreen
+                  ? "sr-only w-px h-px overflow-hidden pointer-events-none"
+                  : isFullscreen
+                    ? "relative w-full h-full overflow-hidden flex items-center justify-center bg-black"
+                    : "relative w-full overflow-hidden flex items-center justify-center bg-black max-h-[32dvh] sm:max-h-[38dvh] lg:max-h-none"
+              }
+              style={!audioOnlyMode && !isFullscreen ? { aspectRatio: videoAspect } : undefined}
             >
               <video
                 ref={videoRef}
@@ -649,11 +671,19 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 playsInline
                 src={videoSrc}
                 controls
+                controlsList="nodownload nofullscreen"
+                onPlay={() => setMediaPlaying(true)}
+                onPause={() => setMediaPlaying(false)}
+                onEnded={() => setMediaPlaying(false)}
                 onLoadedMetadata={(e) => {
                   const { videoWidth, videoHeight, duration } = e.currentTarget;
+                  if (Number.isFinite(duration) && duration > 0) setMediaDuration(duration);
                   if (videoWidth > 0 && videoHeight > 0) {
                     const h = cropBottom > 0 ? videoHeight * (1 - cropBottom) : videoHeight;
                     setVideoAspect(`${videoWidth} / ${h}`);
+                  }
+                  if (e.currentTarget.textTracks?.[0]) {
+                    e.currentTarget.textTracks[0].mode = "hidden";
                   }
                   const pendingSeek = pendingSeekSecRef.current;
                   if (pendingSeek !== null) {
@@ -670,159 +700,143 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 onError={() => setStatusMessage("视频加载失败，请确认本地视频文件还在。")}
                 className="h-full w-full bg-black"
                 style={{ objectFit: cropBottom > 0 ? "cover" : "contain", objectPosition: "center top" }}
-              />
+              >
+                {vttTrackUrl && (
+                  <track kind="subtitles" src={vttTrackUrl} srcLang="en" label="Subtitles" />
+                )}
+              </video>
+              <button
+                type="button"
+                onClick={() => void toggleStageFullscreen()}
+                aria-label={isFullscreen ? "退出全屏" : "全屏播放（含字幕）"}
+                title={isFullscreen ? "退出全屏" : "全屏播放（含字幕）"}
+                className="absolute right-2 top-2 z-20 grid size-7 sm:size-8 place-items-center rounded-lg bg-black/45 text-white/90 hover:bg-black/65 transition-colors cursor-pointer"
+              >
+                {isFullscreen ? (
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3" />
+                  </svg>
+                ) : (
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                  </svg>
+                )}
+              </button>
               {activeCue && subMode !== "hidden" && (
-                <div className="pointer-events-none absolute inset-x-3 lg:inset-x-4 bottom-10 lg:bottom-12 flex flex-col items-center text-center gap-0.5 lg:gap-1">
-                  <span className="rounded-lg bg-black/80 px-2.5 py-0.5 lg:px-3 lg:py-1 text-xs sm:text-sm md:text-base font-semibold text-white">
+                <div
+                  className={`pointer-events-none absolute inset-x-3 lg:inset-x-4 flex flex-col items-center text-center gap-0.5 ${
+                    isFullscreen ? "bottom-5 sm:bottom-8" : "bottom-2 sm:bottom-3 lg:bottom-4"
+                  }`}
+                >
+                  <span
+                    className={`px-1.5 font-semibold text-white leading-snug ${
+                      isFullscreen ? "text-base sm:text-xl md:text-2xl" : "text-xs sm:text-sm md:text-base"
+                    }`}
+                    style={{ textShadow: "0 1px 3px rgba(0,0,0,0.95), 0 0 8px rgba(0,0,0,0.85)" }}
+                  >
                     {activeCue.en}
                   </span>
                   {subMode === "bilingual" && activeCue.zh && (
-                    <span className="rounded-md bg-black/75 px-2 py-0.5 text-[11px] lg:text-xs text-slate-200">
+                    <span
+                      className={`px-1 text-slate-100 leading-snug ${
+                        isFullscreen ? "text-sm sm:text-base" : "text-[11px] lg:text-xs"
+                      }`}
+                      style={{ textShadow: "0 1px 3px rgba(0,0,0,0.95), 0 0 8px rgba(0,0,0,0.85)" }}
+                    >
                       {activeCue.zh}
                     </span>
                   )}
                 </div>
               )}
             </div>
+
+            {audioOnlyMode && !isFullscreen && (
+              <div className="flex items-center gap-2.5">
+                <button
+                  type="button"
+                  onClick={togglePlayPause}
+                  aria-label={mediaPlaying ? "暂停播放" : "开始播放"}
+                  className="grid size-8 shrink-0 place-items-center rounded-full cursor-pointer"
+                  style={{ background: c.accent, color: c.accentFg }}
+                >
+                  {mediaPlaying ? (
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                      <rect x="6" y="4" width="4" height="16" rx="1" />
+                      <rect x="14" y="4" width="4" height="16" rx="1" />
+                    </svg>
+                  ) : (
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" className="ml-0.5">
+                      <polygon points="6 4 20 12 6 20 6 4" />
+                    </svg>
+                  )}
+                </button>
+                <span className="shrink-0 text-[11px] font-medium zen-tnum" style={{ color: c.fgMuted }}>
+                  {formatTime(mediaTime)} / {formatTime(mediaDuration)}
+                </span>
+                <input
+                  type="range"
+                  min={0}
+                  max={mediaDuration || 100}
+                  step={0.5}
+                  value={Math.min(mediaTime, mediaDuration || 100)}
+                  onChange={(e) => {
+                    const sec = Number(e.target.value);
+                    setMediaTime(sec);
+                    if (videoRef.current) videoRef.current.currentTime = sec;
+                  }}
+                  aria-label="播放进度"
+                  className="flex-1 min-w-0 h-1.5 cursor-pointer"
+                  style={{ accentColor: c.accent }}
+                />
+                <button
+                  type="button"
+                  onClick={() => setAudioOnlyMode(false)}
+                  className="shrink-0 rounded-lg px-2 py-1 text-[11px] font-medium cursor-pointer"
+                  style={{ background: c.inputBg, color: c.fgSub }}
+                >
+                  看视频
+                </button>
+              </div>
+            )}
           </Card>
 
           {/* Desktop Current Sentence Spotlight (compact, actions moved to collapsible dock) */}
           {cues.length > 0 && (
             <Card c={c} className="hidden lg:block p-3.5">
-              <div className="flex items-start justify-between gap-3">
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-center gap-2 text-[11px] font-medium" style={{ color: c.fgMuted }}>
-                    <span className="zen-tnum">{activeCue ? formatTime(activeCue.startSec) : "00:00"}</span>
-                    <span>·</span>
-                    <span>{loopSentence ? "单句循环锁定中" : "当前精听句"}</span>
-                  </div>
-                  {subMode === "hidden" ? (
-                    <p className="mt-1 text-sm italic" style={{ color: c.fgMuted }}>
-                      无字幕盲听中 — 先听再对照右侧台词或切换字幕模式
-                    </p>
-                  ) : activeCue ? (
-                    <p
-                      className="mt-1"
-                      style={{
-                        color: c.fg,
-                        fontFamily: READING_FONT_FAMILY,
-                        fontSize: `${fontStyle.size}px`,
-                        lineHeight: fontStyle.lineHeight,
-                      }}
-                      lang="en"
-                    >
-                      {activeCue.en}
-                    </p>
-                  ) : (
-                    <p className="mt-1 text-sm" style={{ color: c.fgMuted }}>
-                      播放视频或点击右侧任意一句开始精听
-                    </p>
-                  )}
-                </div>
-                {activeCue && (
-                  <button
-                    type="button"
-                    onClick={() => saveCue(activeCue)}
-                    className="grid size-8 shrink-0 place-items-center rounded-lg cursor-pointer"
+              <div className="min-w-0">
+                <p className="text-[11px] font-medium" style={{ color: c.fgMuted }}>
+                  {loopSentence ? "单句循环锁定中" : "当前精听句"}
+                </p>
+                {subMode === "hidden" ? (
+                  <p className="mt-1 text-sm italic" style={{ color: c.fgMuted }}>
+                    无字幕盲听中 — 先听再对照右侧台词或切换字幕模式
+                  </p>
+                ) : activeCue ? (
+                  <p
+                    className="mt-1"
                     style={{
-                      background: savedCueIds.has(activeCue.id) ? c.successDim : c.inputBg,
-                      color: savedCueIds.has(activeCue.id) ? c.success : c.accent,
+                      color: c.fg,
+                      fontFamily: READING_FONT_FAMILY,
+                      fontSize: `${fontStyle.size}px`,
+                      lineHeight: fontStyle.lineHeight,
                     }}
-                    title={savedCueIds.has(activeCue.id) ? "已存语块本" : "收藏本句"}
-                    aria-label="收藏本句"
+                    lang="en"
                   >
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill={savedCueIds.has(activeCue.id) ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2">
-                      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                    </svg>
-                  </button>
+                    {activeCue.en}
+                  </p>
+                ) : (
+                  <p className="mt-1 text-sm" style={{ color: c.fgMuted }}>
+                    播放视频或点击右侧任意一句开始精听
+                  </p>
                 )}
               </div>
             </Card>
           )}
         </div>
 
-        {/* Bottom (Mobile) / Right (Desktop): Full-Width Independent Scrolling Transcript / Cloze */}
+        {/* Bottom (Mobile) / Right (Desktop): Full-Width Independent Scrolling Transcript */}
         <Card c={c} className="flex flex-col flex-1 min-h-0 overflow-hidden">
-
-          {rightTab === "cloze" ? (
-            <div className="flex-1 overflow-y-auto p-4 space-y-4">
-              {cues.length === 0 ? (
-                <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>
-                  从片库选择带字幕的一集后，这里会出现填空。
-                </p>
-              ) : (
-                <>
-                  {cues.slice(Math.max(0, activeCueIndex), Math.max(0, activeCueIndex) + 4).map((cue) => {
-                    const tokens = cue.en.split(/\s+/).filter(Boolean);
-                    const targetIdx = tokens.findIndex((t) => /^[a-zA-Z]{4,}$/.test(t.replace(/[.,!?;:'"]/g, "")));
-                    return (
-                      <div
-                        key={cue.id}
-                        className="rounded-xl p-3.5 space-y-2"
-                        style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}
-                      >
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="text-[11px] zen-tnum" style={{ color: c.fgMuted }}>
-                            {formatTime(cue.startSec)}
-                          </span>
-                          <button
-                            type="button"
-                            onClick={() => jumpToCue(cue)}
-                            className="text-xs font-medium cursor-pointer"
-                            style={{ color: c.accent }}
-                          >
-                            播放这句
-                          </button>
-                        </div>
-                        <p className="text-sm leading-loose flex flex-wrap items-center gap-1.5" lang="en">
-                          {tokens.map((tok, i) => {
-                            if (i !== targetIdx) {
-                              return (
-                                <span key={i} style={{ color: c.fg }}>
-                                  <VocabLinkedText
-                                    text={tok}
-                                    matcher={vocabMatcher}
-                                    excludedIds={vocabMastered}
-                                    onOpen={openVocabCard}
-                                  />
-                                </span>
-                              );
-                            }
-                            const clean = tok.replace(/[.,!?;:'"]/g, "");
-                            const key = `${cue.id}-${i}`;
-                            const val = clozeInputs[key] ?? "";
-                            const ok = val.trim().toLowerCase() === clean.toLowerCase();
-                            return (
-                              <input
-                                key={i}
-                                value={val}
-                                onChange={(e) => {
-                                  setClozeChecked(false);
-                                  setClozeInputs((prev) => ({ ...prev, [key]: e.target.value }));
-                                }}
-                                placeholder={"_".repeat(Math.min(8, clean.length))}
-                                className="w-24 rounded-md border-b-2 bg-transparent px-1.5 py-0.5 text-center text-sm font-semibold outline-none"
-                                style={{
-                                  borderColor: clozeChecked ? (ok ? c.success : c.danger) : c.accent,
-                                  color: clozeChecked ? (ok ? c.success : c.danger) : c.fg,
-                                }}
-                              />
-                            );
-                          })}
-                        </p>
-                      </div>
-                    );
-                  })}
-                  <div className="flex justify-end">
-                    <Button c={c} variant="primary" onClick={() => setClozeChecked(true)}>
-                      核对填空
-                    </Button>
-                  </div>
-                </>
-              )}
-            </div>
-          ) : (
-            <div ref={transcriptScrollRef} className="flex-1 min-h-0 overflow-y-auto px-1.5 py-2 sm:p-2.5 space-y-1">
+          <div ref={transcriptScrollRef} className="flex-1 min-h-0 overflow-y-auto px-1.5 py-2 sm:p-2.5 space-y-1">
             {cues.length === 0 ? (
               <div className="h-full grid place-items-center text-center px-4">
                 <p className="text-sm" style={{ color: c.fgMuted }}>
@@ -835,7 +849,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   key={cue.id}
                   cue={cue}
                   isActive={idx === activeCueIndex}
-                  isSaved={savedCueIds.has(cue.id)}
                   subMode={subMode}
                   fontSize={fontStyle.size}
                   c={c}
@@ -843,7 +856,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   vocabMatcher={vocabMatcher}
                   vocabMastered={vocabMastered}
                   onJump={jumpToCue}
-                  onSave={saveCue}
                   onOpenVocab={openVocabCard}
                 />
               ))
@@ -859,7 +871,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
               </button>
             )}
           </div>
-          )}
         </Card>
 
         {!pcDockCollapsed && (

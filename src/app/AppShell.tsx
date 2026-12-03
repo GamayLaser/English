@@ -139,7 +139,11 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
   {
     title: "词汇",
     icon: ICONS.word,
-    items: [{ to: "/words", label: "词汇", icon: ICONS.word }],
+    items: [
+      { to: "/words", label: "单词", icon: ICONS.word },
+      { to: "/phrases", label: "词组", icon: ICONS.phrase },
+      { to: "/sentences", label: "句子", icon: ICONS.sentence },
+    ],
   },
   {
     title: "训练",
@@ -591,7 +595,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
 
       {/* Main Content */}
       <main className="flex-1 overflow-y-auto min-w-0">
-        <div className="w-full px-4 py-5 md:px-7 md:py-6">
+        <div className="w-full px-3 py-3 sm:px-4 sm:py-4 md:px-7 md:py-6">
           <Outlet />
         </div>
       </main>
