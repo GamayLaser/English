@@ -19,6 +19,7 @@ import {
   loadPodcastFontIdx,
   loadPodcastIndex,
   loadPodcastRate,
+  loadPodcastShowZh,
   podcastFileFromId,
   prefetchPodcastEpisode,
   readCachedLastEpisode,
@@ -28,6 +29,7 @@ import {
   saveLastPodcastId,
   savePodcastFontIdx,
   savePodcastRate,
+  savePodcastShowZh,
   type PodcastCue,
   type PodcastEpisodeContent,
   type PodcastEpisodeMeta,
@@ -55,11 +57,13 @@ function formatAudioClock(sec: number): string {
 
 const PodcastCueRow = memo(function PodcastCueRow({
   text,
+  zhText,
   cue,
   active,
   seekArmed,
   fontSize,
   lineHeight,
+  breakInside,
   c,
   vocabMatcher,
   vocabMastered,
@@ -69,11 +73,13 @@ const PodcastCueRow = memo(function PodcastCueRow({
   onOpenVocab,
 }: {
   text: string;
+  zhText?: string;
   cue: PodcastCue | null;
   active: boolean;
   seekArmed: boolean;
   fontSize: number;
   lineHeight: number;
+  breakInside?: boolean;
   c: ThemeColors;
   vocabMatcher: VocabMatcher | null;
   vocabMastered: Set<string>;
@@ -86,6 +92,7 @@ const PodcastCueRow = memo(function PodcastCueRow({
     <div
       data-audio-cue={cue ? cue.id : undefined}
       className={`select-text group relative ${active ? "novel-cue-active" : ""}`}
+      style={breakInside ? { breakInside: "avoid" } : undefined}
     >
       <p
         ref={activeLineRef}
@@ -117,6 +124,18 @@ const PodcastCueRow = memo(function PodcastCueRow({
           />
         </span>
       </p>
+      {zhText ? (
+        <p
+          data-podcast-zh
+          className="mt-1 select-none leading-relaxed"
+          style={{
+            color: c.fgMuted,
+            fontSize: `${Math.max(13, fontSize - 4)}px`,
+          }}
+        >
+          {zhText}
+        </p>
+      ) : null}
     </div>
   );
 });
@@ -162,6 +181,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
   const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
   const [showVocabHints, setShowVocabHints] = useState(true);
+  const [showZh, setShowZh] = useState(loadPodcastShowZh);
   const [bookFlip, setBookFlip] = useState<{ dir: "next" | "prev"; key: number } | null>(null);
   const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
   const [savedLines, setSavedLines] = useState<Set<string>>(() => new Set());
@@ -228,6 +248,9 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       if (keys.includes("english:podcast-rate-v1")) {
         setSpeed(loadPodcastRate());
       }
+      if (keys.includes("english:podcast-show-zh-v1")) {
+        setShowZh(loadPodcastShowZh());
+      }
       if (keys.includes("english:completed-podcasts-v1")) {
         setCompletedIds(loadCompletedPodcastIds());
       }
@@ -271,6 +294,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     sessionStorage.setItem(`english:podcast-spread:${episode.id}`, String(spreadPage));
   }, [episode?.id, spreadPage]);
 
+  const hasBilingual = useMemo(
+    () => cues.some((cue) => Boolean(cue.zh)) || Boolean(episode?.zhParagraphs?.length),
+    [cues, episode?.zhParagraphs],
+  );
+
   useDualPageSpread(
     dualPage && Boolean(selectedMeta),
     spreadCardRef,
@@ -278,7 +306,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     spreadTrackRef,
     setSpreadLayout,
     setSpreadPage,
-    `${episode?.id ?? ""}:${fontIdx}:${immersive}:${showVocabHints}:${groupedCues.length}:${selectedMeta?.id ?? ""}:${dualSpreadActive}`,
+    `${episode?.id ?? ""}:${fontIdx}:${immersive}:${showVocabHints}:${showZh && hasBilingual}:${groupedCues.length}:${selectedMeta?.id ?? ""}:${dualSpreadActive}`,
   );
 
   function turnSpread(dir: "next" | "prev") {
@@ -579,7 +607,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       if (!selectedMeta) return;
       addUserChunk({
         en: cue.text,
-        zh: "",
+        zh: cue.zh || "",
         context: `EP ${String(selectedMeta.number).padStart(3, "0")} · ${selectedMeta.title}`,
         source: "podcast",
         sourceRef: selectedMeta.title,
@@ -681,12 +709,17 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     if (groupedCues.length > 0 || !episode) return [];
     return mergePodcastParagraphIndices(episode.paragraphs).map((indices) => ({
       keyPrefix: indices.join("-"),
-      lines: indices.flatMap((pIdx) =>
-        (episode.paragraphs[pIdx] ?? "")
+      lines: indices.flatMap((pIdx) => {
+        const enLines = (episode.paragraphs[pIdx] ?? "")
           .split("\n")
           .map((line) => line.trim())
-          .filter(Boolean),
-      ),
+          .filter(Boolean);
+        const zhLines = (episode.zhParagraphs?.[pIdx] ?? "")
+          .split("\n")
+          .map((line) => line.trim())
+          .filter(Boolean);
+        return enLines.map((en, i) => ({ en, zh: zhLines[i] || "" }));
+      }),
     }));
   }, [groupedCues.length, episode]);
 
@@ -703,9 +736,9 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       return map;
     }
     for (const block of paragraphFallbackBlocks) {
-      block.lines.forEach((line, lineIndex) => {
+      block.lines.forEach(({ en }, lineIndex) => {
         const key = `${block.keyPrefix}-${lineIndex}`;
-        map.set(key, tokenizeVocabMatches(line, activeMatcher, { seenIds, excludedIds: vocabMastered }));
+        map.set(key, tokenizeVocabMatches(en, activeMatcher, { seenIds, excludedIds: vocabMastered }));
       });
     }
     return map;
@@ -720,11 +753,13 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             <PodcastCueRow
               key={cue.id}
               text={cue.text}
+              zhText={showZh ? cue.zh : undefined}
               cue={cue}
               active={active}
               seekArmed={seekArmed}
               fontSize={fontStyle.size}
               lineHeight={fontStyle.lineHeight}
+              breakInside={dualSpreadActive}
               c={c}
               vocabMatcher={activeMatcher}
               vocabMastered={vocabMastered}
@@ -738,17 +773,19 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       );
     }
     return paragraphFallbackBlocks.flatMap((block) =>
-      block.lines.map((line, lineIndex) => {
+      block.lines.map(({ en, zh }, lineIndex) => {
         const key = `${block.keyPrefix}-${lineIndex}`;
         return (
           <PodcastCueRow
             key={key}
-            text={line}
+            text={en}
+            zhText={showZh && zh ? zh : undefined}
             cue={null}
             active={false}
             seekArmed={seekArmed}
             fontSize={fontStyle.size}
             lineHeight={fontStyle.lineHeight}
+            breakInside={dualSpreadActive}
             c={c}
             vocabMatcher={activeMatcher}
             vocabMastered={vocabMastered}
@@ -798,6 +835,19 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       <>
         {chip("目录", () => { setTocOpen((open) => !open); setToolsDrawerOpen(false); }, tocOpen)}
         {chip("波浪线", () => setShowVocabHints((value) => !value), showVocabHints)}
+        {hasBilingual
+          ? chip(
+              "双语",
+              () => {
+                setShowZh((value) => {
+                  const next = !value;
+                  savePodcastShowZh(next);
+                  return next;
+                });
+              },
+              showZh,
+            )
+          : null}
         {chip(`字号 ${fontStyle.label}`, () => {
           setFontIdx((index) => {
             const next = (index + 1) % READING_FONT_SIZES.length;
@@ -893,6 +943,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       >
         {selectedMeta.title}
       </h1>
+      {showZh && episode?.titleZh && (
+        <p className="mt-1 text-sm font-medium" style={{ color: c.fgMuted }}>
+          {episode.titleZh}
+        </p>
+      )}
       {!immersive && (
         <p className="mt-1.5 text-xs zen-tnum" style={{ color: c.fgMuted }}>
           约 {episode?.wordCount ?? selectedMeta.wordCount} 词 · {activeIdx + 1}/{episodes.length}
@@ -1056,6 +1111,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                             >
                               {selectedMeta.title}
                             </h1>
+                            {showZh && episode?.titleZh && (
+                              <p className="mt-1 text-sm font-medium" style={{ color: c.fgMuted }}>
+                                {episode.titleZh}
+                              </p>
+                            )}
                             {!immersive && (
                               <p className="mt-1 text-[11px] zen-tnum" style={{ color: c.fgMuted }}>
                                 约 {episode?.wordCount ?? selectedMeta.wordCount} 词 · {activeIdx + 1}/{episodes.length}

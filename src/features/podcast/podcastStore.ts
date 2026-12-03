@@ -24,16 +24,19 @@ export type PodcastCue = {
   startSec: number;
   endSec: number;
   text: string;
+  zh?: string;
 };
 
 export type PodcastEpisodeContent = {
   id: string;
   number: number;
   title: string;
+  titleZh?: string;
   audioUrl: string | null;
   wordCount: number;
   estimatedMinutes: number;
   paragraphs: string[];
+  zhParagraphs?: string[];
   cues?: PodcastCue[];
 };
 
@@ -43,8 +46,9 @@ const LAST_PODCAST_KEY = "english:last-podcast-ep-v1";
 const COMPLETED_PODCASTS_KEY = "english:completed-podcasts-v1";
 const PODCAST_FONT_IDX_KEY = "english:podcast-font-idx-v1";
 const PODCAST_RATE_KEY = "english:podcast-rate-v1";
+const PODCAST_SHOW_ZH_KEY = "english:podcast-show-zh-v1";
 const PODCAST_INDEX_CACHE_KEY = "podcast:index-cache-v1";
-const PODCAST_LAST_EP_CACHE_KEY = "podcast:last-ep-cache-v1";
+const PODCAST_LAST_EP_CACHE_KEY = "podcast:last-ep-cache-v2";
 const EPISODE_CACHE = new Map<string, PodcastEpisodeContent>();
 const EPISODE_PROMISES = new Map<string, Promise<PodcastEpisodeContent>>();
 let indexCache: PodcastIndex | null = null;
@@ -194,4 +198,12 @@ export function loadPodcastRate(): number {
 
 export function savePodcastRate(rate: number): void {
   workspaceStorage.setItem(PODCAST_RATE_KEY, String(rate));
+}
+
+export function loadPodcastShowZh(): boolean {
+  return workspaceStorage.getItem(PODCAST_SHOW_ZH_KEY) !== "0";
+}
+
+export function savePodcastShowZh(show: boolean): void {
+  workspaceStorage.setItem(PODCAST_SHOW_ZH_KEY, show ? "1" : "0");
 }

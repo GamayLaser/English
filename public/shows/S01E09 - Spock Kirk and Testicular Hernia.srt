@@ -1,1383 +1,1729 @@
 1
 00:00:01,420 --> 00:00:06,592
 Captain kirk: The enterprise is preparing to leave beta III in star system c-111.
+柯克舰长：企业号正准备离开C-111星系的贝塔三号行星。
 
 2
 00:00:07,690 --> 00:00:16,080
 Sociologist lindstrom is remaining behind with a party of experts who will help restore the planet's culture to a human form.
+社会学家林德斯特伦将与一批专家留下来，协助将这颗星球的文明恢复到人类形态。
 
 3
 00:00:16,100 --> 00:00:17,340
 The late landru, captain.
+已故的兰德鲁，舰长。
 
 4
 00:00:17,860 --> 00:00:19,696
 A marvelous feat of engineering.
+真是了不起的工程壮举。
 
 5
 00:00:20,000 --> 00:00:23,240
 A computer capable of directing the lives of millions of human beings.
+一台能够指引数百万人生活的计算机。
 
 6
 00:00:23,260 --> 00:00:25,040
 But only a machine, Mr. Spock.
+但它终究只是台机器，斯波克先生。
 
 7
 00:00:25,200 --> 00:00:31,748
 The original landru programmed it with all his knowledge, but he couldn't give it his wisdom, his compassion, his understanding, his soul.
+初代兰德鲁把全部知识都编入了它的程序，却无法赋予它自己的智慧、仁慈、理解力以及灵魂。
 
 8
 00:00:31,860 --> 00:00:34,696
 I prefer the concrete, the graspable, the provable.
+我更偏爱具体的、可把握的、可证实的事物。
 
 9
 00:00:35,050 --> 00:00:37,427
 You'd make a splendid computer, Mr. Spock.
+你倒很适合当台出色的计算机，斯波克先生。
 
 10
 00:00:39,230 --> 00:00:40,050
 That is very kind of you, captain.
+多谢夸奖，舰长。
 
 11
 00:00:41,310 --> 00:00:44,530
 That's humorous, because Spock is half human and half vulcan.
+这可真好笑，因为斯波克有一半人类血统，一半瓦肯人血统。
 
 12
 00:00:44,730 --> 00:00:46,940
 But he's ashamed of his human side.
+但他为自己人性的一面感到羞耻。
 
 13
 00:00:47,170 --> 00:00:48,830
 That's why I identify with him.
+这就是我跟他很有共鸣的原因。
 
 14
 00:00:50,920 --> 00:00:53,020
 Good luck. I gravitate a little more towards kirk.
+那祝你好运咯。我倒是更偏向柯克一点。
 
 15
 00:00:53,040 --> 00:00:53,540
 Why?
+为什么？
 
 16
 00:00:54,490 --> 00:01:00,470
 Be-cause... everything he says... He makes sound so im-portant.
+因……为……他说的每一句话……听着都……那么重……要。
 
 17
 00:01:00,950 --> 00:01:02,490
 I should hope so... He's the captain.
+理应如此……毕竟他是舰长。
 
 18
 00:01:04,174 --> 00:01:04,510
 Sheldon.
+谢尔顿。
 
 19
 00:01:04,530 --> 00:01:06,250
 Do me a favor.
+帮我个忙。
 
 20
 00:01:06,640 --> 00:01:08,800
 Go help your brother study for his math test tomorrow.
+去帮你哥复习明天的数学考试。
 
 21
 00:01:09,060 --> 00:01:10,690
 Is that really a good use of my time?
+这真的算是在合理利用我的时间吗？
 
 22
 00:01:11,110 --> 00:01:12,990
 Come on. I'm asking nice.
+得了吧，我都好声好气求你了。
 
 23
 00:01:13,010 --> 00:01:15,070
 If he doesn't pass, he won't be able to play football.
+要是他考不及格，就没法打橄榄球了。
 
 24
 00:01:15,090 --> 00:01:17,190
 You realize he's often mean to me.
+你该知道他平时对我有多坏。
 
 25
 00:01:17,610 --> 00:01:20,430
 So? Your mother's mean to me. I still try to be helpful.
+那又怎样？你妈对我也不好，我还不照样尽量搭把手。
 
 26
 00:01:21,390 --> 00:01:22,950
 Does she break wind on your head?
+她会对着你脑袋放屁吗？
 
 27
 00:01:22,970 --> 00:01:24,730
 Because that's what Georgie does to me.
+因为小乔治就是这么对我的。
 
 28
 00:01:26,320 --> 00:01:27,320
 Can you help me out here?
+你就不能帮帮我吗？
 
 29
 00:01:31,380 --> 00:01:33,560
 I'll do it if you take me to the train store.
+你带我去火车模型店我就去。
 
 30
 00:01:34,060 --> 00:01:34,840
 You got it.
+没问题。
 
 31
 00:01:38,070 --> 00:01:39,690
 And buy me whatever I want.
+还得我想买啥就买啥。
 
 32
 00:01:39,950 --> 00:01:40,950
 Connie, what are you doing?
+康妮，你在干嘛呢？
 
 33
 00:01:41,530 --> 00:01:46,577
 Just providing my grandson with financial guidance.
+就是给我外孙做点理财指导罢了。
 
 34
 00:01:46,650 --> 00:01:47,750
 Don't mock the captain.
+别拿舰长开涮。
 
 35
 00:01:48,430 --> 00:01:51,970
 If Georgie passes his test, I'll get you whatever you want... Under 20 bucks.
+要是小乔治考试及格，你想买什么我都给你买……二十美元以内。
 
 36
 00:01:54,100 --> 00:01:54,620
 Deal.
+成交。
 
 37
 00:01:59,396 --> 00:02:00,396
 Why?
+为什么？
 
 38
 00:02:00,920 --> 00:02:03,120
 I guess I like him better than you.
+大概是我喜欢他胜过喜欢你吧。
 
 39
 00:02:06,200 --> 00:02:06,840
 Georgie?
+小乔治？
 
 40
 00:02:07,060 --> 00:02:09,950
 What? Dad told me to help you study for the math test.
+干嘛？爸让我来帮你复习数学考试。
 
 41
 00:02:10,120 --> 00:02:11,560
 I don't need your help. Get lost.
+我用不着你帮忙，滚一边去。
 
 42
 00:02:11,820 --> 00:02:13,220
 George sr.: Georgie, let him help you!
+乔治：小乔治，让他帮你！
 
 43
 00:02:13,460 --> 00:02:14,580
 Fine. Come in!
+行吧，进来吧！
 
 44
 00:02:17,680 --> 00:02:18,420
 Oh, dear.
+天哪。
 
 45
 00:02:18,800 --> 00:02:19,800
 What's your problem?
+你什么毛病啊？
 
 46
 00:02:20,020 --> 00:02:23,620
 No problem. I'll just... Tidy while we talk.
+没毛病，我就是……边说边收拾一下。
 
 47
 00:02:24,500 --> 00:02:25,460
 Help yourself.
+请便。
 
 48
 00:02:25,660 --> 00:02:29,873
 Before we start, I'd like to get a sense of how much algebra you know. 'Kay.
+开始之前，我想先摸一下你的代数底子。行。
 
 49
 00:02:30,610 --> 00:02:34,822
 Do you understand solving and graphing linear inequalities? Sure.
+线性不等式的求解和画图你懂吗？懂啊。
 
 50
 00:02:35,420 --> 00:02:36,820
 Great. Explain it to me.
+很好，那你给我讲讲。
 
 51
 00:02:37,840 --> 00:02:42,563
 Uh... First you solve 'em... And then you graph 'em.
+呃……先把它们解出来……然后再画到图上。
 
 52
 00:02:43,410 --> 00:02:44,910
 And how do you do that?
+那具体怎么操作呢？
 
 53
 00:02:45,170 --> 00:02:47,172
 Uh, you know, carefully.
+呃，就……小心谨慎地做呗。
 
 54
 00:02:47,970 --> 00:02:48,990
 Excuse me.
+失陪一下。
 
 55
 00:02:51,450 --> 00:02:53,310
 $20 isn't gonna do it.
+二十块钱可搞不定。
 
 56
 00:02:56,244 --> 00:03:11,009
 J'j' nobody else is stronger than I am j'j' j'j' yesterday I moved a mountain j'j' n I bet I could be your hero j'j' n I am a mighty little man n“ n I am a mighty little man. J'j'
+♪ 没人比我更强大 ♪ 昨天我移走了一座山 ♪ 我敢说我能当你的英雄 ♪ 我是个强大的小家伙 ♪ 我是个强大的小家伙 ♪
 
 57
 00:03:18,150 --> 00:03:20,530
 So you collect all the terms linear in x.
+所以你要把所有含x的一次项合并到一起。
 
 58
 00:03:20,590 --> 00:03:21,450
 See? Simple.
+瞧见没？很简单吧。
 
 59
 00:03:21,870 --> 00:03:22,770
 Maybe for you.
+对你来说也许吧。
 
 60
 00:03:23,190 --> 00:03:24,950
 No, it's simple for everybody.
+不，对谁来说都很简单。
 
 61
 00:03:24,970 --> 00:03:27,150
 Now you collect all the terms linear in y.
+现在把所有含y的一次项合并到一起。
 
 62
 00:03:28,190 --> 00:03:29,150
 I don't get it.
+我没听懂。
 
 63
 00:03:29,680 --> 00:03:30,980
 Try this. Close your eyes.
+试试这样，闭上眼睛。
 
 64
 00:03:33,040 --> 00:03:38,140
 'Kay. Can you see the slope of the line given by the coefficients of x and y?
+好。你能从x和y的系数看出这条直线的斜率吗？
 
 65
 00:03:38,160 --> 00:03:38,680
 No.
+看不出。
 
 66
 00:03:39,440 --> 00:03:40,480
 What do you see?
+那你看见什么了？
 
 67
 00:03:40,920 --> 00:03:41,480
 Darkness.
+一片漆黑。
 
 68
 00:03:42,340 --> 00:03:43,240
 Try harder.
+再使劲想想。
 
 69
 00:03:44,810 --> 00:03:45,450
 Wait.
+等等。
 
 70
 00:03:46,500 --> 00:03:49,240
 I see Elle MacPherson in a bikini.
+我看见穿着比基尼的艾尔·麦克弗森了。
 
 71
 00:03:50,350 --> 00:03:51,130
 Ooh, it just fell off.
+噢，比基尼刚滑下来了。
 
 72
 00:03:51,530 --> 00:03:54,150
 Dad! I'll make it $40! Keep going!
+爸！我加到四十块！继续教！
 
 73
 00:03:55,470 --> 00:03:57,530
 Maybe the problem is you're not a good teacher.
+兴许问题在于你不会教呢。
 
 74
 00:03:57,830 --> 00:04:00,450
 Unlikely. Regardless, I am your only hope.
+不太可能。不管怎样，我是你唯一的希望了。
 
 75
 00:04:01,180 --> 00:04:02,860
 What do you see when you close your eyes?
+那你闭上眼睛能看见什么？
 
 76
 00:04:03,670 --> 00:04:10,170
 I see quadrant one as red, quadrant two is soft and plush... Quadrant three smells like lavender, and quadrant four is overlaid with a fibonacci spiral.
+我看到第一象限是红色的，第二象限柔软蓬松……第三象限闻起来像薰衣草，第四象限上还叠着一道斐波那契螺旋。
 
 77
 00:04:14,300 --> 00:04:15,500
 That's really weird.
+你这也太怪了吧。
 
 78
 00:04:16,100 --> 00:04:20,562
 No. What's really weird is doing simple algebra and thinking about a girl in a bikini.
+才不是，真正奇怪的是做个简单代数题还能想到穿比基尼的姑娘。
 
 79
 00:04:21,790 --> 00:04:22,370
 I disagree.
+我可不这么觉得。
 
 80
 00:04:23,500 --> 00:04:24,000
 Dad!
+爸！
 
 81
 00:04:24,020 --> 00:04:24,980
 George sr.: Keep going.
+乔治：继续。
 
 82
 00:04:25,000 --> 00:04:28,688
 And when you divide by a negative number, you have to reverse the direction of the inequality.
+而且当你除以一个负数时，必须把不等号的方向反过来。
 
 83
 00:04:31,130 --> 00:04:32,330
 I'm tired. I'm going to bed.
+我累了，我要睡觉去了。
 
 84
 00:04:32,390 --> 00:04:34,790
 But we're not done. You're going to fail.
+可咱们还没讲完呢，你会挂科的。
 
 85
 00:04:34,890 --> 00:04:37,170
 I get enough of what you said. I'll be fine.
+你讲的我已经听懂差不多了，我没事的。
 
 86
 00:04:37,270 --> 00:04:40,850
 It was at that moment I decided I was not cut out for teaching.
+就在那一刻，我认定自己不是当老师的料。
 
 87
 00:04:41,250 --> 00:04:44,990
 I consoled myself with the knowledge that I was wonderful at everything else.
+我只能这样宽慰自己：好在我在其他所有事上都很出色。
 
 88
 00:04:45,570 --> 00:04:48,640
 N n take one and pass it back.
+拿一份往后传。
 
 89
 00:04:48,660 --> 00:04:51,290
 Take one and pass it back.
+拿一份往后传。
 
 90
 00:04:51,760 --> 00:04:55,000
 As you all know, this test'll count for 25% of your final grade.
+你们都知道，这次考试占期末总成绩的百分之二十五。
 
 91
 00:04:55,820 --> 00:04:57,400
 Be sure to show all your work.
+务必把所有解题步骤都写出来。
 
 92
 00:04:57,520 --> 00:05:00,640
 If you get stuck on a question, move on and come back to it at the end.
+遇到卡壳的题就先跳过，最后再回头做。
 
 93
 00:05:01,160 --> 00:05:05,289
 And I shouldn't have to say this, but if there's any cheating, I will see it.
+本来不该我多嘴提醒，但谁要是敢作弊，我都看得一清二楚。
 
 94
 00:05:05,540 --> 00:05:07,460
 I got eyes in the back of my head.
+我后脑勺可长着眼睛呢。
 
 95
 00:05:07,760 --> 00:05:09,220
 I got more eyes than a potato.
+我身上的眼睛比土豆芽眼还多。
 
 96
 00:05:11,180 --> 00:05:11,660
 Ms. Ingram?
+英格拉姆老师？
 
 97
 00:05:12,140 --> 00:05:13,820
 Yeah, Sheldon. I'm done.
+怎么了，谢尔顿？我做完了。
 
 98
 00:05:14,280 --> 00:05:14,740
 What?
+什么？
 
 99
 00:05:15,280 --> 00:05:16,740
 I enjoyed it very much.
+我做得很开心。
 
 100
 00:05:16,760 --> 00:05:18,060
 I'll take another if you have one.
+您要是还有卷子，我再来一份。
 
 101
 00:05:18,280 --> 00:05:20,080
 No, I don't have another one.
+没有，我可没有多余的了。
 
 102
 00:05:21,180 --> 00:05:22,640
 J-Just read ahead in the textbook.
+你、你就自己预习后面的课本吧。
 
 103
 00:05:22,660 --> 00:05:23,460
 Oh, boy.
+我的天哪。
 
 104
 00:05:28,330 --> 00:05:31,470
 Seeing my brother struggle was difficult for me.
+看着我哥这么挣扎，我心里也不好受。
 
 105
 00:05:32,130 --> 00:05:36,968
 As his tutor, I took his failure personally, almost as if! Had failed.
+作为他的辅导老师，我把他的失败归咎于自己，简直就像是我自己考砸了一样。
 
 106
 00:05:37,310 --> 00:05:40,610
 Which was odd, because I knew how dumb he was.
+这挺反常的，毕竟我心里再清楚不过他有多笨。
 
 107
 00:05:41,940 --> 00:05:43,860
 Georgie, how'd you do on that math test today?
+小乔治，今天那场数学考试考得怎么样？
 
 108
 00:05:44,360 --> 00:05:44,900
 It was tough.
+太难了。
 
 109
 00:05:45,260 --> 00:05:45,940
 I don't know.
+我也说不好。
 
 110
 00:05:46,240 --> 00:05:47,783
 I'm sorry I wasn't more help.
+抱歉我没能帮上更大的忙。
 
 111
 00:05:48,120 --> 00:05:48,720
 Me, too.
+我也是。
 
 112
 00:05:49,180 --> 00:05:50,848
 That's all right, baby, you tried.
+没关系，宝贝，你尽力了。
 
 113
 00:05:51,140 --> 00:05:52,520
 Yeah. It's okay, baby.
+对啊，没事的，宝贝。
 
 114
 00:05:54,980 --> 00:05:57,000
 I don't understand what went wrong.
+我真搞不懂到底是哪儿出了岔子。
 
 115
 00:05:57,490 --> 00:06:00,990
 Is there any chance you drank alcohol when you were pregnant with Georgie?
+你怀小乔治的时候有没有可能喝过酒？
 
 116
 00:06:01,370 --> 00:06:01,870
 No!
+没有！
 
 117
 00:06:02,190 --> 00:06:03,500
 Well, don't be so high-and-mighty.
+切，别摆出一副圣人架子。
 
 118
 00:06:03,710 --> 00:06:05,190
 I drank when I was pregnant with you.
+我怀你的时候就喝过酒。
 
 119
 00:06:05,210 --> 00:06:06,190
 You turned out fine.
+你不也照样好好的。
 
 120
 00:06:06,990 --> 00:06:09,410
 These days everybody's like, "don't drink, don't smoke."
+如今的人天天嚷嚷着“别喝酒、别抽烟”。
 
 121
 00:06:09,510 --> 00:06:12,210
 I swear. Texas is turning into California.
+我敢发誓，得克萨斯州都快变成加利福尼亚了。
 
 122
 00:06:13,020 --> 00:06:15,040
 You realize there's nothing I can do if you fail.
+你心里清楚，要是你不及格，我也无能为力。
 
 123
 00:06:15,560 --> 00:06:16,320
 You're off the team.
+你就得离开球队。
 
 124
 00:06:16,600 --> 00:06:17,160
 I know.
+我知道。
 
 125
 00:06:17,520 --> 00:06:20,740
 Well, I'm gonna ask Jesus to help you get a good grade on that test.
+那好，我就去求耶稣保佑你这次考试拿个好成绩。
 
 126
 00:06:22,210 --> 00:06:24,550
 Shouldn't you have asked him before he took it?
+难道不该在他考试之前就求吗？
 
 127
 00:06:24,570 --> 00:06:28,110
 The man Rose from the dead... I think he can fix a test after the fact.
+人家都能死而复生……事后改个考试成绩想必也不在话下。
 
 128
 00:06:28,310 --> 00:06:34,441
 You know, I hear you say things like that, and I wonder if maybe I did have a few too many whiskey sours when you were in my belly.
+听你这么说，我倒真怀疑当年怀你的时候，是不是威士忌酸酒喝得有点多了。
 
 129
 00:06:43,020 --> 00:06:43,800
 Not me, but not bad.
+不是我的，但也还不错。
 
 130
 00:06:46,970 --> 00:06:50,640
 I would say "a" for effort, but... that's an "f."
+我本想看在努力的份上给个“A”，可……这实打实是个“F”啊。
 
 131
 00:06:55,360 --> 00:06:56,420
 What? How bad is it?
+怎么了？考得有多惨？
 
 132
 00:06:56,940 --> 00:06:58,040
 You got a "b."
+你考了个“B”。
 
 133
 00:07:00,071 --> 00:07:01,239
 Are you kidding?
+你开玩笑的吧？
 
 134
 00:07:01,660 --> 00:07:03,000
 I don't believe it.
+真不敢相信。
 
 135
 00:07:04,080 --> 00:07:04,800
 Me, neither.
+我也不敢信。
 
 136
 00:07:05,810 --> 00:07:06,550
 Me, neither.
+我也是。
 
 137
 00:07:09,580 --> 00:07:12,120
 So, I guess I have to rethink my abilities.
+这么看来，我得重新审视一下自己的能力了。
 
 138
 00:07:12,320 --> 00:07:14,240
 Clearly, I'm a wonderful teacher.
+很显然，我是个了不起的好老师。
 
 139
 00:07:15,470 --> 00:07:17,130
 Georgie didn't pass because of you.
+小乔治及格可不是因为你。
 
 140
 00:07:17,470 --> 00:07:18,310
 What do you mean?
+你这话什么意思？
 
 141
 00:07:19,880 --> 00:07:20,600
 He cheated.
+他作弊了。
 
 142
 00:07:21,160 --> 00:07:23,420
 He had the answers written on the bottom of his shoe.
+他把答案写在了鞋底上。
 
 143
 00:07:24,420 --> 00:07:25,500
 He wouldn't do that.
+他不会那么干的。
 
 144
 00:07:25,780 --> 00:07:27,860
 When you cheat in school, you only cheat yourself.
+在学校作弊，归根结底是在骗自己。
 
 145
 00:07:28,680 --> 00:07:29,760
 Where'd you get that?
+你打哪儿听来的这话？
 
 146
 00:07:30,040 --> 00:07:32,660
 An inspirational poster outside the boys' room.
+男厕所外头的励志海报上写的。
 
 147
 00:07:32,760 --> 00:07:34,678
 I saw what I saw, Sheldon.
+我亲眼所见，谢尔顿。
 
 148
 00:07:36,270 --> 00:07:38,950
 Well, if this is true, he needs to turn himself in.
+嗯，如果这是真的，他必须去自首。
 
 149
 00:07:39,050 --> 00:07:41,510
 That'll never happen. He'll get kicked off the team.
+他绝不可能去自首的，会被踢出校队的。
 
 150
 00:07:41,680 --> 00:07:43,520
 I'm sorry, I can't accept this.
+抱歉，我无法接受这种事。
 
 151
 00:07:43,540 --> 00:07:45,360
 There mustbe another explanation.
+肯定还有别的解释。
 
 152
 00:07:45,680 --> 00:07:47,400
 If you don't believe me, look at his shoes.
+你要是不信我，自己去看看他的鞋。
 
 153
 00:07:47,660 --> 00:07:48,280
 I will.
+我会的。
 
 154
 00:08:01,910 --> 00:08:04,079
 This is quite a workout.
+这还真是个体力活。
 
 155
 00:08:12,978 --> 00:08:14,854
 N n
+♪ （哼唱声）
 
 156
 00:08:39,379 --> 00:08:41,089
 N n
+♪ （哼唱声）
 
 157
 00:08:49,180 --> 00:08:51,599
 You dirty bird.
+你这个卑鄙的家伙。
 
 158
 00:08:53,380 --> 00:08:54,360
 What are you doing in here?
+你在这儿干嘛呢？
 
 159
 00:08:54,990 --> 00:08:55,630
 You cheated.
+你作弊了。
 
 160
 00:08:55,870 --> 00:08:56,750
 No, I didn't.
+我没有。
 
 161
 00:08:59,710 --> 00:09:01,610
 I'm holding the evidence.
+证据就在我手里攥着呢。
 
 162
 00:09:02,130 --> 00:09:03,030
 Let me see that.
+拿来给我看看。
 
 163
 00:09:07,090 --> 00:09:08,257
 I don't see nothin'.
+我啥也没看见啊。
 
 164
 00:09:08,880 --> 00:09:12,967
 = that's obstruction of justice, as well as disgusting.
+这既是在妨碍司法公正，又恶心透顶。
 
 165
 00:09:13,180 --> 00:09:18,600
 Oh, relax. By passing that test, I get to play football, and you get to go to the train store.
+行了，放轻松。我通过考试就能继续打橄榄球，你也能去火车模型店了。
 
 166
 00:09:18,620 --> 00:09:19,680
 Everybody wins.
+皆大欢喜嘛。
 
 167
 00:09:19,900 --> 00:09:21,160
 But what about the truth?
+可真相怎么办？
 
 168
 00:09:21,630 --> 00:09:22,950
 What about it?
+真相能怎么着？
 
 169
 00:09:23,310 --> 00:09:24,890
 It's supposed to set us free.
+真理本该让我们得以自由啊。
 
 170
 00:09:25,390 --> 00:09:26,570
 Who told you that?
+谁跟你说的？
 
 171
 00:09:26,850 --> 00:09:27,470
 The Bible.
+《圣经》上说的。
 
 172
 00:09:28,210 --> 00:09:30,610
 Since when do you care about what's in the Bible?
+你打什么时候起开始在乎《圣经》里写什么了？
 
 173
 00:09:31,090 --> 00:09:33,176
 When it helps me win an argument.
+在它能帮我赢下辩论的时候。
 
 174
 00:09:33,610 --> 00:09:36,290
 The Bible also says honor thy father and thy mother.
+《圣经》里还说要孝敬父母呢。
 
 175
 00:09:36,590 --> 00:09:38,790
 And if you open your mouth, you're gonna make them sad.
+你要是敢说漏嘴，可是会让他们伤心的。
 
 176
 00:09:39,640 --> 00:09:40,380
 He had me.
+他将了我一军。
 
 177
 00:09:41,080 --> 00:09:44,040
 Somehow, the mullet-headed simpleton had me.
+不知怎的，这个顶着鲻鱼头的蠢货竟然将了我一军。
 
 178
 00:09:45,210 --> 00:09:46,330
 This isn't over.
+这事没完。
 
 179
 00:09:46,650 --> 00:09:48,410
 Oh, yeah? What are you gonna do?
+是吗？那你能拿我怎么样？
 
 180
 00:09:50,650 --> 00:09:51,570
 All right, maybe it's over.
+好吧，也许真完了。
 
 181
 00:09:56,206 --> 00:09:57,415
 Meemaw?
+姥姥？
 
 182
 00:10:04,610 --> 00:10:08,170
 I assume you've read the surgeon general's report on the dangers of smoking?
+我猜你肯定读过卫生局局长关于吸烟危害的报告吧？
 
 183
 00:10:08,930 --> 00:10:10,730
 I'm gonna wait till they turn it into a movie.
+我打算等他们把它拍成电影再看。
 
 184
 00:10:11,910 --> 00:10:12,890
 Is that your new train?
+那是你的新小火车吗？
 
 185
 00:10:13,170 --> 00:10:16,430
 Yes. It's my reward for helping Georgie pass the math test.
+是的，是我帮小乔治通过数学考试的奖励。
 
 186
 00:10:17,330 --> 00:10:19,270
 You don't seem too happy about it.
+你看起来倒不太高兴啊。
 
 187
 00:10:19,870 --> 00:10:21,350
 I don't feel like I earned it.
+我觉得这并不是我凭本事挣来的。
 
 188
 00:10:21,850 --> 00:10:22,470
 Why not?
+为什么？
 
 189
 00:10:23,270 --> 00:10:24,370
 Can you keep a secret?
+你能保守秘密吗？
 
 190
 00:10:24,770 --> 00:10:27,470
 Well, at my age, the question is can I remember one.
+哎呀，到我这把年纪，问题是还记不记得住秘密。
 
 191
 00:10:28,160 --> 00:10:28,760
 Try me.
+那你考考我。
 
 192
 00:10:31,040 --> 00:10:32,880
 Georgie cheated on the test.
+小乔治考试作弊了。
 
 193
 00:10:33,993 --> 00:10:34,619
 0h.
+哦。
 
 194
 00:10:34,690 --> 00:10:36,270
 And nothing bad happened.
+结果什么坏事也没发生。
 
 195
 00:10:36,290 --> 00:10:40,627
 He gets to stay on the football team, mom and dad are proud of him; I even got a train for helping.
+他留在了橄榄球队，爸妈还以他为荣，连我都因为帮他得了一列小火车。
 
 196
 00:10:40,950 --> 00:10:43,130
 So you're feeling guilty.
+所以你觉得内疚了。
 
 197
 00:10:43,430 --> 00:10:44,410
 Very much so.
+非常内疚。
 
 198
 00:10:46,420 --> 00:10:48,422
 Well, that's a real conundrum.
+嗯，这可真是个难题啊。
 
 199
 00:10:48,700 --> 00:10:51,760
 Have you been reading the word of the day calendar I gave you for your birthday?
+我送你的生日礼物“每日一词”日历，你一直有在看吧？
 
 200
 00:10:52,860 --> 00:10:55,154
 Indubitably.
+毋庸置疑。
 
 201
 00:10:57,310 --> 00:10:58,550
 So what do you think?
+那你怎么看？
 
 202
 00:10:59,240 --> 00:11:01,540
 I don't think you should let it bother you very much.
+我觉得你别把这事太往心里去。
 
 203
 00:11:01,580 --> 00:11:06,660
 I mean, there's always gonna be people in this world who are playing fast and loose with the rules.
+我的意思是，这世上总有那么些人办事不讲规矩、投机取巧。
 
 204
 00:11:06,680 --> 00:11:08,280
 And your brother's one of them.
+而你哥哥就是这种人。
 
 205
 00:11:11,140 --> 00:11:12,850
 That's how captain kirk is on Star Trek.
+《星际迷航》里的柯克船长也是这样的。
 
 206
 00:11:13,180 --> 00:11:15,980
 Well, there you go, and he's, like, the main guy on that show.
+瞧，这不就对了，而且他还是那部剧的男主角呢。
 
 207
 00:11:16,120 --> 00:11:18,620
 No, Mr. Spock is the main guy.
+不，斯波克先生才是主角。
 
 208
 00:11:18,680 --> 00:11:19,820
 I stand corrected.
+受教了。
 
 209
 00:11:22,970 --> 00:11:25,470
 Although kirk is usually the one who saves the enterprise.
+不过通常拯救企业号的人可是柯克。
 
 210
 00:11:26,290 --> 00:11:28,830
 Because he doesn't always follow the rules?
+就因为他不总是按规矩办事吗？
 
 211
 00:11:29,770 --> 00:11:32,010
 He even cheated on a test when he was a cadet.
+他当学员的时候甚至在考试里作过弊呢。
 
 212
 00:11:33,030 --> 00:11:34,970
 The kobayashi mar... The what?
+小林丸…… 什么玩意儿？
 
 213
 00:11:35,270 --> 00:11:38,204
 Kobayashi mar... Kirk is a legend because of it.
+小林丸……柯克就是靠这个成了传奇。
 
 214
 00:11:38,224 --> 00:11:44,050
 Ko-kobayashi mar... Sounds like something you eat at benihana's.
+小、小林丸……听着像在红花铁板烧吃的菜。
 
 215
 00:11:44,520 --> 00:11:45,560
 Have you ever been to one of those?
+你去过那种店吗？
 
 216
 00:11:45,700 --> 00:11:46,980
 They make you sit with strangers.
+他们让人跟陌生人拼桌坐一块儿。
 
 217
 00:11:47,080 --> 00:11:47,560
 It's crazy.
+简直太离谱了。
 
 218
 00:11:50,820 --> 00:11:52,640
 Do you think a Spock could become a kirk?
+你觉得一个“斯波克”能变成“柯克”吗？
 
 219
 00:11:53,940 --> 00:11:58,862
 Well, in my experience, most people stay the miserable bastards they are their whole entire life.
+嗯，依我的经验，大多数人一辈子都改不了那副讨厌鬼的德行。
 
 220
 00:11:59,320 --> 00:12:02,400
 But... I have seen some folks change.
+不过……我也确实见过有人改变。
 
 221
 00:12:05,585 --> 00:12:06,585
 Hmm.
+嗯。
 
 222
 00:12:09,630 --> 00:12:11,790
 All right. Well, I'm gonna go play with this train.
+好吧，那我去玩这列小火车了。
 
 223
 00:12:11,810 --> 00:12:12,630
 You do that.
+去吧。
 
 224
 00:12:30,300 --> 00:12:30,900
 Georgie?
+小乔治？
 
 225
 00:12:31,200 --> 00:12:31,820
 Go away.
+走开。
 
 226
 00:12:31,920 --> 00:12:33,300
 I need to ask a favor.
+我有事想请你帮个忙。
 
 227
 00:12:33,660 --> 00:12:34,110
 What?
+干嘛？
 
 228
 00:12:34,280 --> 00:12:35,980
 It's private. Can I come in?
+这是私事，我能进去说吗？
 
 229
 00:12:37,170 --> 00:12:38,050
 Come on.
+进来吧。
 
 230
 00:12:43,130 --> 00:12:44,030
 What do you want?
+你想干嘛？
 
 231
 00:12:44,830 --> 00:12:48,570
 It occurs to me you have something in common with captain kirk.
+我突然发现你和柯克船长有个共同点。
 
 232
 00:12:48,930 --> 00:12:50,150
 We both have cool hair?
+我俩发型都很酷？
 
 233
 00:12:50,350 --> 00:12:53,630
 In order to succeed, you both play fast and loose with the rules.
+为了成功，你们都会无视规则、投机取巧。
 
 234
 00:12:54,480 --> 00:12:55,960
 Yeah, I suppose we do.
+没错，我想也是。
 
 235
 00:12:56,260 --> 00:12:58,900
 When you cheated on the math test, what was your strategy?
+你数学考试作弊的时候，用的什么策略？
 
 236
 00:12:59,870 --> 00:13:03,150
 Well, I guess the most important part was not stepping on anything wet before the test.
+嗯，我觉得最关键的是考前千万别踩到湿东西。
 
 237
 00:13:04,560 --> 00:13:05,740
 And not getting an "a."
+还有就是别拿“A”。
 
 238
 00:13:06,310 --> 00:13:07,670
 Why wouldn't you want an "a"?
+你干嘛不想拿“A”？
 
 239
 00:13:08,570 --> 00:13:10,290
 'Cause that would raise suspicions.
+因为那样会引起怀疑。
 
 240
 00:13:10,930 --> 00:13:12,010
 Who would believe I got an "a"?
+谁会信我能考个“A”啊？
 
 241
 00:13:12,920 --> 00:13:13,520
 Wow.
+哇。
 
 242
 00:13:13,860 --> 00:13:14,660
 Tell me more.
+再多跟我说说。
 
 243
 00:13:15,230 --> 00:13:19,651
 Okay, when you're telling a lie, it's important to throw in some details.
+好吧，说谎的时候，往里头加点细节很重要。
 
 244
 00:13:19,930 --> 00:13:30,710
 Like, when I was wanted to spend the night at Ricky's house, and mom asked me if his mom and dad were gonna be home, I said, not only are they be gonna be home, his dad was gonna teach us How to cook Turkey legs in the smoker.
+比如，有次我想去里奇家过夜，妈问我他爸妈在不在家，我就说，他们不仅在家，他爸还要教我们怎么用熏肉炉烤火鸡腿呢。
 
 245
 00:13:31,090 --> 00:13:32,850
 I like Turkey legs. Were they good?
+我喜欢火鸡腿，好吃吗？
 
 246
 00:13:33,150 --> 00:13:35,319
 There weren't any Turkey legs, you dope.
+根本就没有火鸡腿，你个傻瓜。
 
 247
 00:13:35,670 --> 00:13:37,070
 His parents were in Branson.
+他爸妈去了布兰森。
 
 248
 00:13:37,510 --> 00:13:39,890
 That's incredible. I totally believed you.
+太不可思议了，我完全信了你的话。
 
 249
 00:13:40,950 --> 00:13:41,550
 Details.
+靠的就是细节。
 
 250
 00:13:42,210 --> 00:13:44,170
 Now get out of here, I got to finish reading this.
+好了快出去吧，我还得把这本看完呢。
 
 251
 00:13:45,690 --> 00:13:48,170
 Thank you, Georgie, that was very helpful.
+谢谢你，小乔治，这对我很有帮助。
 
 252
 00:13:50,150 --> 00:13:51,410
 Did you hear that?
+你听到了吗？
 
 253
 00:13:51,950 --> 00:13:52,400
 What?
+听到什么？
 
 254
 00:13:53,110 --> 00:13:55,190
 Sounds like Georgie and Sheldon are getting along.
+听着好像小乔治和谢尔顿处得挺融洽啊。
 
 255
 00:13:55,430 --> 00:13:55,880
 Really?
+真的吗？
 
 256
 00:13:56,820 --> 00:13:57,760
 That can't be right.
+不可能吧。
 
 257
 00:13:58,060 --> 00:13:59,020
 I just heard it.
+我刚刚亲耳听见的。
 
 258
 00:13:59,140 --> 00:14:00,800
 Maybe there's hope for those two after all.
+没准这俩孩子终究还是有救的。
 
 259
 00:14:01,530 --> 00:14:03,070
 Or it's a sign of the apocalypse.
+要么就是世界末日的征兆。
 
 260
 00:14:03,770 --> 00:14:05,030
 Honey, I'm-I'm watching this.
+亲爱的，我正看电视呢。
 
 261
 00:14:10,950 --> 00:14:14,350
 So you'll have to find someone else to hold your ankles in pe. Today.
+所以今天体育课你得找别人帮你按脚踝了。
 
 262
 00:14:14,610 --> 00:14:15,850
 I'm sorry, what?
+不好意思，你说啥？
 
 263
 00:14:15,990 --> 00:14:18,810
 I've suffered a terrible injury and won't be able to attend.
+我受了重伤，没法去上课了。
 
 264
 00:14:19,130 --> 00:14:19,730
 What happened?
+怎么了？
 
 265
 00:14:20,390 --> 00:14:21,310
 See for yourself.
+你自己看吧。
 
 266
 00:14:24,030 --> 00:14:28,533
 "Dear coach Wilkins, please excuse my son, Sheldon, "from p.E.
+“敬爱的威尔金斯教练，请准许我儿子谢尔顿免上体育课。
 
 267
 00:14:29,010 --> 00:14:33,890
 "He has experienced a testicular hernia, "and needs to rest for the next six to eight weeks.
+他得了睾丸疝气，接下来六到八周需要静养。
 
 268
 00:14:34,170 --> 00:14:35,670
 Sincerely, Mary Cooper."
+玛丽·库珀谨上。”
 
 269
 00:14:38,050 --> 00:14:39,110
 Testicular hernia?
+睾丸疝气？
 
 270
 00:14:39,370 --> 00:14:41,706
 That's called details.
+这就叫细节。
 
 271
 00:14:43,470 --> 00:14:45,090
 Ooh, that's rough.
+喔，那可真够受的。
 
 272
 00:14:45,620 --> 00:14:46,245
 Hmm.
+嗯。
 
 273
 00:14:46,670 --> 00:14:47,150
 How'd it happen?
+怎么弄伤的？
 
 274
 00:14:47,450 --> 00:14:54,790
 It's hard to say, but some risk factors include: Heavy lifting, a chronic cough and repetitive straining during bowel movements.
+这很难说，但一些风险因素包括：提重物、慢性咳嗽，以及排便时反复用力过度。
 
 275
 00:14:55,250 --> 00:14:56,170
 I've been there.
+我也遭过这罪。
 
 276
 00:14:56,980 --> 00:14:58,020
 Hmm. All right.
+嗯，好吧。
 
 277
 00:14:58,130 --> 00:15:01,270
 Guess I'll see you in... Six to eight weeks.
+看来咱们得……六到八周后再见了。
 
 278
 00:15:07,960 --> 00:15:14,550
 I don't know if other supervillains started their careers by getting out of re, but that's where I began.
+我不知道其他超级反派是不是靠逃体育课起家的，但我的反派生涯就是这么开始的。
 
 279
 00:15:15,740 --> 00:15:22,840
 Emboldened by my faux hernia, I started taking books out of the library... Without getting the cards stamped.
+假疝气给了我底气，我开始从图书馆借书……而且不盖借书卡戳。
 
 280
 00:15:23,540 --> 00:15:24,800
 You didn't check out those books.
+你没办借阅登记吧。
 
 281
 00:15:25,040 --> 00:15:25,600
 I know.
+我知道。
 
 282
 00:15:26,680 --> 00:15:30,040
 Before you judge me too harshly, I always brought them back on time.
+先别急着苛责我，我每次可都是按时归还的。
 
 283
 00:15:30,850 --> 00:15:33,030
 I was a rule-breaker, not a lunatic.
+我只是个违规者，又不是疯子。
 
 284
 00:15:33,810 --> 00:15:41,401
 But perhaps my most satisfying transgression was duping my sister into relinquishing control of the TV.
+不过，我最得意的一次越轨之举，或许是骗我妹妹让出电视控制权。
 
 285
 00:15:43,620 --> 00:15:44,160
 Hello.
+你好啊。
 
 286
 00:15:44,760 --> 00:15:45,680
 What's that for?
+你拿这干嘛？
 
 287
 00:15:46,560 --> 00:15:49,660
 Oh, this? I was just digging for money in meemaw's backyard.
+哦，这个啊？我刚在姥姥家后院挖钱呢。
 
 288
 00:15:50,290 --> 00:15:51,550
 There's money there?
+那儿有钱？
 
 289
 00:15:52,070 --> 00:15:54,130
 Oh, yes. I already found 75 cents.
+哦，是啊，我已经挖到75美分了。
 
 290
 00:15:54,870 --> 00:15:56,350
 Who do you think left it?
+你觉得是谁埋在那儿的？
 
 291
 00:15:57,580 --> 00:16:00,080
 If I were to guess, I'd say pirates with holes in their pockets.
+要我猜的话，应该是口袋破了洞的海盗掉的吧。
 
 292
 00:16:01,060 --> 00:16:02,280
 Can I use your shovel?
+我能用你的铁锹吗？
 
 293
 00:16:03,200 --> 00:16:04,420
 Be my guest.
+请便。
 
 294
 00:16:05,100 --> 00:16:07,060
 Oh, baby, I'm gonna be rich.
+哦耶，我要发大财啦。
 
 295
 00:16:10,413 --> 00:16:13,666
 Today, we're going to learn about sir Isaac Newton.
+今天，我们要学习关于艾萨克·牛顿爵士的知识。
 
 296
 00:16:14,280 --> 00:16:15,523
 Hello, old friend.
+你好啊，老朋友。
 
 297
 00:16:15,543 --> 00:16:17,187
 One of the world's greatest scientists...
+他是世界上最伟大的科学家之一……
 
 298
 00:16:21,799 --> 00:16:22,799
 See you tomorrow, Wayne.
+明天见，韦恩。
 
 299
 00:16:22,980 --> 00:16:24,523
 You have a good one, George.
+回见，乔治，祝你顺心。
 
 300
 00:16:25,140 --> 00:16:26,220
 Hey, how's your son doing?
+嘿，你儿子最近怎么样了？
 
 301
 00:16:26,721 --> 00:16:27,721
 Georgie?
+小乔治吗？
 
 302
 00:16:27,760 --> 00:16:28,860
 No, the smart one.
+不，聪明那个。
 
 303
 00:16:30,720 --> 00:16:32,000
 He's fine. Why?
+他挺好的啊，怎么了？
 
 304
 00:16:32,380 --> 00:16:33,320
 What about the hernia?
+那疝气呢？
 
 305
 00:16:34,310 --> 00:16:35,030
 What hernia?
+什么疝气？
 
 306
 00:16:35,590 --> 00:16:37,466
 The one your wife said he had.
+你老婆说他得的那个啊。
 
 307
 00:16:41,120 --> 00:16:42,580
 Happened to me while I was in the army.
+我当年在部队服役时也得过。
 
 308
 00:16:43,060 --> 00:16:45,860
 I was in a bar in Georgia, tried to lift up this big gal.
+当时在佐治亚州一家酒吧里，我想抱起一个大块头姑娘。
 
 309
 00:16:47,510 --> 00:16:49,090
 Swear I could hear something pop down there.
+我发誓我都听见下面“啪”地响了一声。
 
 310
 00:16:49,410 --> 00:16:50,745
 Sheldon gave you this note?
+这张假条是谢尔顿给你的？
 
 311
 00:16:50,810 --> 00:16:51,260
 Yeah.
+对啊。
 
 312
 00:16:51,940 --> 00:16:53,100
 I didn't write this.
+这不是我写的。
 
 313
 00:16:53,520 --> 00:16:54,140
 You sure?
+你确定？
 
 314
 00:16:54,820 --> 00:16:55,839
 Looks like your handwriting.
+看着挺像你的笔迹啊。
 
 315
 00:16:55,980 --> 00:16:57,440
 It's got that little swoopy thing going on.
+上面还有那种飘逸的小弯钩呢。
 
 316
 00:16:57,520 --> 00:16:58,560
 I didn't write it.
+真不是我写的。
 
 317
 00:16:58,580 --> 00:17:00,740
 And I think I'd know if my son had a hernia.
+而且我儿子要是得了疝气，我还能不知道吗。
 
 318
 00:17:01,320 --> 00:17:04,239
 So what, Sheldon forged a letter to get out of re?
+所以说，谢尔顿为了翘体育课伪造了一封假条？
 
 319
 00:17:04,340 --> 00:17:05,420
 Looks like it.
+看起来是这样。
 
 320
 00:17:06,340 --> 00:17:07,240
 How about that.
+好家伙，真有他的。
 
 321
 00:17:08,270 --> 00:17:09,770
 Don't be proud of him.
+你可别为他感到骄傲。
 
 322
 00:17:10,310 --> 00:17:12,750
 Can't help it. First time he ever seemed like my kid.
+忍不住嘛，他头一回让我觉得真像我亲儿子。
 
 323
 00:17:14,120 --> 00:17:16,360
 Do you have any idea what's gotten into him?
+你知道他最近是中了什么邪吗？
 
 324
 00:17:18,410 --> 00:17:18,930
 I might.
+我大概知道。
 
 325
 00:17:19,570 --> 00:17:20,250
 Well?
+那快说啊？
 
 326
 00:17:21,120 --> 00:17:26,770
 Have you ever heard of... Mobokachi kaboom?
+你听说过……莫博卡奇卡布姆吗？
 
 327
 00:17:27,330 --> 00:17:27,790
 Wait.
+等等。
 
 328
 00:17:29,130 --> 00:17:31,070
 Koshimaki Magoo.
+科希马基马古。
 
 329
 00:17:31,090 --> 00:17:32,730
 Wait a minute, I'm gonna get this.
+等会儿，我马上就能想起来了。
 
 330
 00:17:36,790 --> 00:17:42,630
 "Dear professor proton, "I would very much like to meet you, "and I only have three weeks to live.
+“敬爱的质子教授，我非常想见您一面，而且我只剩三周可活了。
 
 331
 00:17:42,730 --> 00:17:45,170
 "Please come visit me here in medford, Texas.
+请来得克萨斯州梅德福看望我吧。
 
 332
 00:17:45,590 --> 00:17:46,850
 "Sincerely, Sheldon Cooper.
+谢尔顿·库珀谨上。
 
 333
 00:17:47,190 --> 00:17:49,330
 P.s. My meemaw makes excellent brisket."
+附言：我姥姥做的烤牛腩特别好吃。”
 
 334
 00:17:49,350 --> 00:17:49,970
 Sheldon.
+谢尔顿。
 
 335
 00:17:50,090 --> 00:17:51,710
 Would you like to explain this note?
+你想解释一下这张纸条是怎么回事吗？
 
 336
 00:17:54,780 --> 00:17:55,230
 Well?
+说啊？
 
 337
 00:17:55,460 --> 00:17:57,680
 I was trying to be more like Georgie.
+我只是想学得更像小乔治一点。
 
 338
 00:17:58,080 --> 00:17:58,900
 That's a dumb idea.
+这主意可真够蠢的。
 
 339
 00:17:59,220 --> 00:18:01,280
 We don't want Georgie to be like Georgie.
+我们连小乔治都不想他像小乔治呢。
 
 340
 00:18:02,470 --> 00:18:05,570
 Well, let me start by saying how very sorry I am.
+呃，那请允许我先表达我深深的歉意。
 
 341
 00:18:12,050 --> 00:18:20,308
 Despite my explanation that I was embracing my inner kirk, my mother had me make amends for all my misdeeds.
+尽管我解释说我只是在释放内心的柯克船长，我妈还是让我为自己所有的恶行做出补偿。
 
 342
 00:18:20,610 --> 00:18:24,250
 Starting in the library, where I had to reshelve hundreds of books.
+先是从图书馆开始，我得把几百本书重新上架。
 
 343
 00:18:25,890 --> 00:18:28,150
 Well, to be honest, that one was a hoot.
+好吧，老实说，那一项其实挺好玩的。
 
 344
 00:18:28,170 --> 00:18:31,850
 The amends got worse when coach Wilkins made me climb the rope.
+等到威尔金斯教练罚我爬绳子时，赎罪就变得难受多了。
 
 345
 00:18:33,040 --> 00:18:38,212
 Lacking any upper body strength, I hung there like a salami in a deli window.
+由于毫无上肢力量，我就那么挂在绳上，活像熟食店橱窗里吊着的萨拉米香肠。
 
 346
 00:18:38,730 --> 00:18:46,488
 And finally, I had to apologize to my meemaw, who was an unfortunate victim of my sister's treasure hunt.
+最后，我还得向姥姥道歉，她不幸成了我妹妹寻宝行动的受害者。

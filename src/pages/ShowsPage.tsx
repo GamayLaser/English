@@ -1017,7 +1017,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                             color: "#fff",
                           }}
                         >
-                          {item.subtitleUrl ? "英文字幕" : "纯视频"}
+                          {item.subtitleUrl ? "双语字幕" : "纯视频"}
                         </span>
                       </div>
 

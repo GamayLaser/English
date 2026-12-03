@@ -20,8 +20,15 @@ function parseTimestamp(raw: string): number {
   return Number(cleaned) || 0;
 }
 
+const CJK_RE = /[\u4e00-\u9fff]/;
+
 function stripTags(line: string): string {
-  let cleaned = line.replace(/<[^>]+>/g, "").replace(/\{[^}]+\}/g, "").trim();
+  const withoutMarkup = line.replace(/<[^>]+>/g, "").replace(/\{[^}]+\}/g, "").trim();
+  if (!withoutMarkup) return "";
+  if (CJK_RE.test(withoutMarkup)) {
+    return withoutMarkup.replace(/^[-–—]\s+/, "").trim();
+  }
+  let cleaned = withoutMarkup;
   // Remove speaker-turn leading/inline dashes (e.g. "- And raise you a quarter.")
   cleaned = cleaned.replace(/^[-–—]\s+/, "").trim();
   cleaned = cleaned.replace(/\s+[-–—]\s+/g, " ").trim();
@@ -49,8 +56,6 @@ function stripTags(line: string): string {
   }
   return cleaned;
 }
-
-const CJK_RE = /[\u4e00-\u9fff]/;
 
 function isCompleteSentenceEnd(text: string): boolean {
   const trimmed = text.trim().replace(/["”'’)\]]+$/, "");

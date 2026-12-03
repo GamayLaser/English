@@ -1,1447 +1,1809 @@
 1
 00:00:09,680 --> 00:00:11,580
 I've always loved trains.
+我一直很喜欢火车。
 
 2
 00:00:14,190 --> 00:00:21,750
 In fact, if my career in theoretical physics hadn't worked out, my backup plan was to become a professional ticket taker.
+事实上，要是我没能在理论物理领域有所建树，我的备选计划就是当一名职业检票员。
 
 3
 00:00:21,770 --> 00:00:23,230
 Or hobo.
+或者当个流浪汉。
 
 4
 00:00:30,640 --> 00:00:43,426
 And when I figured out that trains allowed me to prove Newton's first law... An object in motion stays in motion with the same speed and in the same direction unless acted upon by an unbalanced force...
+而当我发现火车能帮我验证牛顿第一定律时——“除非受到非平衡力的作用，否则运动中的物体会保持原有速度和方向继续运动”——
 
 5
 00:00:43,600 --> 00:00:48,646
 I felt like Neil Armstrong on the moon, alone and happy.
+我觉得自己就像月球上的尼尔·阿姆斯特朗，孤独却快乐。
 
 6
 00:00:48,774 --> 00:00:50,275
 Shelly, dinner's ready!
+小谢利，开饭啦！
 
 7
 00:00:50,295 --> 00:00:54,070
 Ibe-bop-a-iula, baby, what I say I I don't care how dimwitted you are.
+哔啵巴鲁啦，宝贝，听我说——我不管你有多愚钝。
 
 8
 00:00:55,790 --> 00:00:58,910
 Scientific principles have to make you smile.
+科学原理总会让人会心一笑。
 
 9
 00:00:58,930 --> 00:01:04,852
 Of course, nobody I knew in east Texas in 1989 cared about newtonian physics.
+当然，1989年我在得克萨斯州东部认识的人里，没谁在乎牛顿物理学。
 
 10
 00:01:05,180 --> 00:01:08,800
 The only Newtons they cared about were Wayne and fig.
+他们唯一在乎的“牛顿”，只有韦恩·牛顿和牛顿无花果饼干。
 
 11
 00:01:09,127 --> 00:01:12,900
 Sheldon, if you don't get in here, I'm gonna lick your toothbrush! Coming!
+- 谢尔顿，你要是再不进来，我就舔你的牙刷！ - 来了！
 
 12
 00:01:12,920 --> 00:01:14,220
 That's my sister.
+这就是我妹妹。
 
 13
 00:01:14,720 --> 00:01:15,940
 And she's done it before.
+而且她以前真干过这事。
 
 14
 00:01:17,010 --> 00:01:18,637
 ♪ J'do the walk of life
+♪ 迈出人生的舞步
 
 15
 00:01:19,221 --> 00:01:20,722
 ♪ j'yeah, he do the walk of life.
+♪ 没错，他正迈着人生的舞步。
 
 16
 00:01:21,680 --> 00:01:23,750
 The hell were you doing out there? George, language.
+- 你在外头到底干嘛呢？ - 乔治，注意用词。
 
 17
 00:01:23,990 --> 00:01:25,450
 What language? So?
+- 我哪句说脏话了？ - 所以呢？
 
 18
 00:01:25,690 --> 00:01:27,670
 I was exploring dimensional kinematics.
+我在探索维度运动学。
 
 19
 00:01:28,710 --> 00:01:29,490
 Admit it... he's adopted.
+承认吧……他是领养的。
 
 20
 00:01:29,630 --> 00:01:32,170
 How can I be adopted when I have a twin sister?
+我都有个双胞胎妹妹了，怎么可能是领养的？
 
 21
 00:01:32,570 --> 00:01:34,090
 Think, monkey, think.
+动动脑子吧，猴子。
 
 22
 00:01:34,210 --> 00:01:34,890
 That's enough.
+够了啊。
 
 23
 00:01:35,150 --> 00:01:35,930
 No one's adopted.
+谁都不是领养的。
 
 24
 00:01:36,030 --> 00:01:37,070
 I wish I was.
+我倒希望我是。
 
 25
 00:01:37,090 --> 00:01:38,230
 That can still be arranged.
+这事现在安排也还来得及。
 
 26
 00:01:38,950 --> 00:01:39,810
 Now, let's pray.
+好了，咱们祷告吧。
 
 27
 00:01:39,970 --> 00:01:41,030
 A moment, please.
+请稍等一下。
 
 28
 00:01:44,050 --> 00:01:47,450
 Leave him be. He can hold hands with his family. It won't kill him.
+随他去吧，让他跟家人牵手，又不会要他的命。
 
 29
 00:01:47,470 --> 00:01:48,510
 We don't know that.
+那可说不准。
 
 30
 00:01:49,010 --> 00:01:51,030
 Georgie, did you wash your hands before dinner?
+小乔治，你晚饭前洗手了吗？
 
 31
 00:01:51,050 --> 00:01:52,290
 Or even this week?
+或者说，这星期洗过手吗？
 
 32
 00:01:52,570 --> 00:01:53,570
 None of your business.
+用不着你管。
 
 33
 00:01:54,450 --> 00:01:54,910
 Hence the mittens.
+所以才戴手套。
 
 34
 00:01:57,190 --> 00:02:02,612
 Thank you, god, for this food we're about to receive and for the nourishment of our bodies, and bless the hands that prepared it.
+感谢主赐予我们即将享用的食物，滋养我们的身体，也请保佑准备这顿饭的双手。
 
 35
 00:02:03,140 --> 00:02:04,140
 Amen.
+阿门。
 
 36
 00:02:06,518 --> 00:02:06,980
 How come we ain't got no tater tots?
+怎么今天没有炸薯球啊？
 
 37
 00:02:07,000 --> 00:02:09,580
 I made tater tots last night.
+我昨晚才做过炸薯球。
 
 38
 00:02:10,300 --> 00:02:12,600
 I'd take tater tots over mashed potaters any day.
+换作哪天我都宁愿吃炸薯球，也不要吃土豆泥。
 
 39
 00:02:12,780 --> 00:02:15,780
 Just eat what I made you. Can we at least have tater tots tomorrow?
+- 我做什么你就吃什么。 - 那明天好歹能吃炸薯球吧？
 
 40
 00:02:15,820 --> 00:02:20,783
 It was family dinners like this that led me to adopt a mid-Atlantic accent.
+正是这样一家人吃饭的日常，才让我决定改用中大西洋口音。
 
 41
 00:02:21,160 --> 00:02:24,540
 Nobel prize winners... Ought not be orderin' tater tots.
+诺贝尔奖得主……可不该张口闭口点炸薯球。
 
 42
 00:02:24,640 --> 00:02:26,560
 Everybody excited to start school Monday?
+周一就要开学了，大家都期待吗？
 
 43
 00:02:26,780 --> 00:02:27,420
 I am.
+我很期待。
 
 44
 00:02:27,580 --> 00:02:28,360
 I guess so.
+大概吧。
 
 45
 00:02:30,170 --> 00:02:30,580
 Georgie?
+小乔治呢？
 
 46
 00:02:30,600 --> 00:02:32,160
 Freshman year, that's a big deal.
+高一了啊，这可是件大事。
 
 47
 00:02:32,320 --> 00:02:35,240
 How can I be excited when he's gonna be in the same grade as me?
+他都要跟我同年级了，我哪还期待得起来啊？
 
 48
 00:02:35,560 --> 00:02:38,940
 Don't worry, Georgie, I'm not planning on being in the ninth grade for very long.
+别担心，小乔治，我不打算在九年级待太久。
 
 49
 00:02:39,380 --> 00:02:42,680
 All I know is he's not in the same grade as me anymore, and I'm thrilled.
+我只知道他总算不再跟我一个年级了，我开心得要命。
 
 50
 00:02:43,060 --> 00:02:44,680
 Good luck with your finger painting.
+祝你手指画涂得愉快。
 
 51
 00:02:44,920 --> 00:02:46,820
 You're gonna get your ass kicked in high school.
+你去上高中准会被人揍扁的。
 
 52
 00:02:46,840 --> 00:02:48,020
 Hey, language.
+喂，注意用词。
 
 53
 00:02:48,400 --> 00:02:49,580
 I'm not going to be assaulted.
+我才不会遭到人身攻击。
 
 54
 00:02:49,920 --> 00:02:51,800
 High school is a haven for higher learning.
+高中可是追求高深学问的净土。
 
 55
 00:02:51,980 --> 00:02:52,800
 Oh, dear god.
+哦，我的老天爷啊。
 
 56
 00:02:53,280 --> 00:02:56,632
 Speaking of god, who's going to church with me tomorrow? George sr.: Ican't.
+- 说到上帝，明天谁跟我一起去教堂？ - 我去不了。
 
 57
 00:02:57,240 --> 00:02:58,020
 I'm meeting with the other coaches.
+我要跟其他教练碰头开会。
 
 58
 00:02:58,400 --> 00:02:59,580
 You can't meet after church?
+不能做完礼拜再去开会吗？
 
 59
 00:02:59,820 --> 00:03:01,520
 No, Mary, I can't meet after church.
+不行，玛丽，做完礼拜去不了。
 
 60
 00:03:03,430 --> 00:03:04,030
 Georgie?
+小乔治？
 
 61
 00:03:04,450 --> 00:03:05,710
 I got to study my playbook.
+我得研究战术手册。
 
 62
 00:03:09,860 --> 00:03:10,840
 I'll go with you, mom.
+妈妈，我陪你去。
 
 63
 00:03:11,550 --> 00:03:12,670
 Why are you going?
+你去干嘛？
 
 64
 00:03:12,690 --> 00:03:15,530
 You don't believe in god. No, but I believe in mom.
+- 你又不信上帝。 - 是不信，但我信妈妈。
 
 65
 00:03:15,970 --> 00:03:17,370
 I'll take it. Missy?
+这话我爱听。米茜呢？
 
 66
 00:03:17,750 --> 00:03:20,550
 Can't, Heather asked me to... You're goin'. Son of a bitch.
+- 去不了，希瑟约了我…… - 你去定了。 - 真他妈见鬼。
 
 67
 00:03:21,530 --> 00:03:22,770
 Hey. Ow!
+- 喂！ - 哎哟！
 
 68
 00:03:24,820 --> 00:03:28,140
 Missy... Don't you throw something at the dinner table. George Jr.
+- 米茜…… - 饭桌上别乱扔东西，小乔治。
 
 69
 00:03:29,100 --> 00:03:32,340
 Jane goodall had to go to Africa to study apes.
+珍·古道尔还得远赴非洲研究猿猴，
 
 70
 00:03:32,521 --> 00:03:33,146
 Hey!
+喂！
 
 71
 00:03:33,730 --> 00:03:35,607
 [Just had to go to dinner.
+我只需要坐上饭桌就行了。
 
 72
 00:03:36,150 --> 00:03:37,567
 Never at the dinner table!
+饭桌上绝对不许动手！
 
 73
 00:03:37,776 --> 00:03:39,194
 You knock that off, George!
+你给我消停点，乔治！
 
 74
 00:03:39,403 --> 00:03:41,238
 D-Do not retaliate!
+别——别还手啊！
 
 75
 00:03:41,446 --> 00:03:45,283
 ♪ J'onward, Christian soldiers
+♪ 前进，基督精兵
 
 76
 00:03:45,492 --> 00:03:49,913
 ♪ j”marching as to war
+♪ 迈步上战场
 
 77
 00:03:50,122 --> 00:03:54,752
 ♪ j”with the cross of Jesus
+♪ 随耶稣十字架
 
 78
 00:03:54,960 --> 00:04:00,549
 ♪ j”going on before.
+♪ 勇往直向前
 
 79
 00:04:00,966 --> 00:04:08,432
 In Matthew nine, verse four, Jesus said, "why would you entertain evil thoughts in your hearts?"
+在《马太福音》第九章第四节，耶稣说道：“你们为什么心里怀着恶念？”
 
 80
 00:04:09,057 --> 00:04:10,976
 Do you have evil thoughts? Shh.
+- 你心里有恶念吗？ - 嘘。
 
 81
 00:04:11,184 --> 00:04:12,978
 I just don't think this part applies to me.
+我只是觉得这段话对我并不适用。
 
 82
 00:04:13,186 --> 00:04:15,147
 That's fine. Be quiet and listen.
+行行行，安静听着就是了。
 
 83
 00:04:16,274 --> 00:04:17,274
 I'm only nine years old.
+我才九岁。
 
 84
 00:04:17,442 --> 00:04:19,276
 Most evil doesn't start till puberty.
+绝大多数恶念都要到青春期才开始滋生。
 
 85
 00:04:21,236 --> 00:04:21,945
 Hello.
+你好。
 
 86
 00:04:22,154 --> 00:04:27,910
 8, "finally, brothers, whatever is..." Do you have evil thoughts?
+- 第八节，“弟兄们，我还有未尽的话，凡是……” - 你心里有恶念吗？
 
 87
 00:04:28,118 --> 00:04:29,118
 I'm having one right now.
+我现在脑子里就有一个。
 
 88
 00:04:29,453 --> 00:04:30,496
 Really? What is it?
+真的吗？是什么？
 
 89
 00:04:30,704 --> 00:04:33,332
 When we get home, I'm gonna kick your little balls.
+等咱们回了家，我就一脚踢爆你的小蛋蛋。
 
 90
 00:04:34,170 --> 00:04:36,255
 You can't. They haven't descended yet.
+你踢不着的，它们还没降下来呢。
 
 91
 00:04:37,810 --> 00:04:39,130
 Mom? What?
+- 妈妈？ - 怎么了？
 
 92
 00:04:39,190 --> 00:04:41,350
 When should I be expecting my testicles?
+我大概什么时候能指望我的睾丸降下来？
 
 93
 00:04:41,548 --> 00:04:44,670
 "Whatever is admirable..." What is wrong with him?
+- “凡是有美名的……” - 他到底怎么回事？
 
 94
 00:04:45,210 --> 00:04:46,970
 Nothin' is wrong with him.
+他好着呢，什么毛病没有。
 
 95
 00:04:46,990 --> 00:04:49,110
 Now, turn around before I knock your lights out.
+赶紧给我转过去，不然我一巴掌把你打晕。
 
 96
 00:04:49,810 --> 00:04:51,830
 Think continually on these things.
+这些事你们都要思念。
 
 97
 00:04:52,330 --> 00:04:54,470
 A good thought leads to a good thing.
+善念会结出善果。
 
 98
 00:04:54,990 --> 00:04:59,230
 You feel it in your body. You feel it in your... My mom was my Christian soldier.
+- 你能在身体里感受到，在你的…… - 我妈妈就是我的基督精兵。
 
 99
 00:04:59,524 --> 00:05:04,590
 Leads to evil things and sits there and... And for the record, they descended when I was 15.
+- 就会引出恶行，盘踞在那里…… - 顺便一提，我的睾丸是十五岁那年降下来的。
 
 100
 00:05:15,730 --> 00:05:18,830
 Shelly, it's your last day of summer. Go out and enjoy it.
+小谢利，今天是暑假最后一天了，出去好好玩玩吧。
 
 101
 00:05:18,850 --> 00:05:20,790
 But I have to learn the student handbook.
+可我还得背熟《学生手册》呢。
 
 102
 00:05:21,290 --> 00:05:25,470
 Ooh, did you know extreme hairstyles, goatees and mustaches are not allowed?
+哎呀，你知道学校不准留夸张发型、山羊胡和八字胡吗？
 
 103
 00:05:25,490 --> 00:05:28,290
 I didn't. I personally find that very reassuring.
+- 这我倒不知道。 - 我个人觉得这条规定非常令人安心。
 
 104
 00:05:28,430 --> 00:05:30,850
 Look what a beautiful day it is.
+瞧今天天气多好啊。
 
 105
 00:05:43,360 --> 00:05:44,480
 Go play.
+出去玩吧。
 
 106
 00:05:45,000 --> 00:05:48,580
 "Go play“... if only life were that simple.
+“出去玩”……要是人生真有这么简单就好了。
 
 107
 00:05:54,790 --> 00:05:56,270
 There, I played.
+好了，我玩过了。
 
 108
 00:05:56,430 --> 00:05:57,514
 Hey, Sheldon!
+嘿，谢尔顿！
 
 109
 00:05:58,020 --> 00:05:59,520
 Hello, Billy sparks.
+你好，比利·斯帕克斯。
 
 110
 00:05:59,700 --> 00:06:04,288
 Hello, Matilda sparks. I heard you're going to high school tomorrow. I am.
+你好，玛蒂尔达·斯帕克斯。 - 听说你明天就要上高中了。 - 是的。
 
 111
 00:06:04,380 --> 00:06:07,680
 You're going to have to find someone else to torment on the playground.
+以后你在操场上得另找别人折磨了。
 
 112
 00:06:08,830 --> 00:06:09,430
 "Torment"?
+“折磨”是啥意思？
 
 113
 00:06:10,470 --> 00:06:12,090
 It means to maliciously harass.
+意思就是恶意骚扰。
 
 114
 00:06:12,110 --> 00:06:13,130
 "Her ass“?
+“她的屁股”？
 
 115
 00:06:14,030 --> 00:06:14,830
 That's funny.
+这词真逗。
 
 116
 00:06:15,370 --> 00:06:16,310
 Well, this was nice.
+好了，今天聊得很愉快。
 
 117
 00:06:17,130 --> 00:06:18,070
 Hey, doofus!
+嘿，呆瓜！
 
 118
 00:06:20,146 --> 00:06:21,314
 Mom!
+妈妈！
 
 119
 00:06:21,780 --> 00:06:22,600
 Good girl. Mom!
+- 好姑娘。 - 妈妈！
 
 120
 00:06:22,620 --> 00:06:24,660
 What am [supposed to do? His feet are growing.
+那我能怎么办？他的脚还在长啊。
 
 121
 00:06:27,650 --> 00:06:29,150
 George sr.: Why can't he wear Georgie's old shoes?
+他干嘛不能穿小乔治的旧鞋？
 
 122
 00:06:29,400 --> 00:06:30,660
 He won't hold your hand.
+他连你的手都不肯牵。
 
 123
 00:06:30,680 --> 00:06:33,240
 You think he's gonna put his feet in his brother's smelly shoes?
+你觉得他会把脚伸进他哥那双臭鞋里吗？
 
 124
 00:06:33,260 --> 00:06:35,120
 George sr.: Well, we damn well better cut back somewhere.
+那咱们无论如何得在别的地方省着点花了。
 
 125
 00:06:35,160 --> 00:06:36,660
 Will you please keep your voice down?
+你能不能小点声？
 
 126
 00:06:37,920 --> 00:06:39,480
 They're fighting about you again.
+他们又因为你吵起来了。
 
 127
 00:06:39,790 --> 00:06:41,470
 They're fighting about money.
+他们是因为钱在吵架。
 
 128
 00:06:41,830 --> 00:06:43,910
 It's a common argument in marriages.
+这是婚姻里很常见的争执。
 
 129
 00:06:47,150 --> 00:06:48,010
 Lights out.
+熄灯了。
 
 130
 00:06:48,310 --> 00:06:49,010
 Big day tomorrow.
+明天可是大日子。
 
 131
 00:06:51,240 --> 00:06:51,780
 Mom?
+妈妈？
 
 132
 00:06:52,096 --> 00:06:53,096
 Hmm?
+嗯？
 
 133
 00:06:53,116 --> 00:06:54,900
 Do we have financial problems?
+咱们家是不是遇到经济困难了？
 
 134
 00:06:56,560 --> 00:06:58,200
 Don't you worry about that.
+你别操心这个。
 
 135
 00:06:58,320 --> 00:06:59,080
 We are fine.
+咱们家好着呢。
 
 136
 00:06:59,870 --> 00:07:00,550
 Now, go to sleep.
+好了，快睡吧。
 
 137
 00:07:03,330 --> 00:07:06,110
 She's lying. She just said that to make you feel better.
+她撒谎呢，她那么说只是为了让你心里好受点。
 
 138
 00:07:07,360 --> 00:07:08,560
 Mom doesn't lie.
+妈妈才不撒谎。
 
 139
 00:07:09,560 --> 00:07:14,565
 Sure, she thinks the earth was made in six days, but that's 'cause she's gullible, not a liar.
+行吧，她是相信地球是六天造出来的，但那是因为她轻信，不是爱撒谎。
 
 140
 00:07:19,164 --> 00:07:22,168
 Mom, Sheldon can't find his bowtie.
+妈，谢尔顿找不到他的领结了。
 
 141
 00:07:22,910 --> 00:07:24,650
 Really? I laid it out for him.
+真的吗？我明明给他摆出来了啊。
 
 142
 00:07:24,750 --> 00:07:26,752
 Leave it alone, Mary. He doesn't need a bowtie.
+别管了，玛丽，他不需要戴领结。
 
 143
 00:07:27,130 --> 00:07:29,550
 It's his first day of school. Let him wear what he wants.
+今天是他开学第一天，随他想穿什么就穿什么吧。
 
 144
 00:07:30,175 --> 00:07:32,178
 Mom, I can't find my bowtie!
+妈妈，我找不到我的领结了！
 
 145
 00:07:32,650 --> 00:07:34,736
 Dear lord, why's he got to wear a bowtie?
+我的老天啊，他非得戴个领结干嘛？
 
 146
 00:07:35,720 --> 00:07:37,080
 Can I drive in with you?
+我能搭你的车去学校吗？
 
 147
 00:07:37,780 --> 00:07:38,300
 Sure.
+行啊。
 
 148
 00:07:38,950 --> 00:07:40,690
 Everybody's gonna know he's your brother.
+这下全校人都要知道他是你弟弟了。
 
 149
 00:07:40,710 --> 00:07:42,110
 It's gonna be awful for you.
+你可要惨咯。
 
 150
 00:07:42,830 --> 00:07:43,510
 Tell her to shut up.
+让她闭嘴。
 
 151
 00:07:44,360 --> 00:07:45,180
 She's not wrong.
+她也没说错。
 
 152
 00:07:47,060 --> 00:07:48,860
 It's got to be here. It's not.
+- 它肯定就在这儿。 - 不在这儿。
 
 153
 00:07:48,960 --> 00:07:51,440
 It's not! Shelly, stay calm. We'll find it.
+- 不在啊！ - 小谢利，冷静点，咱们能找到的。
 
 154
 00:07:51,620 --> 00:07:54,960
 My tie is gone! My tie is gone! Shelly, you don't really need a tie.
+- 我的领结不见了！我的领结不见了！ - 小谢利，你其实不戴领结也行。
 
 155
 00:07:55,440 --> 00:07:58,570
 I have to find my tie. I have to find my tie.
+我必须找到我的领结，我必须找到我的领结。
 
 156
 00:07:58,590 --> 00:07:59,670
 Be right back.
+马上回来。
 
 157
 00:08:00,121 --> 00:08:03,166
 Professor proton wears a bowtie!
+质子教授就戴领结！
 
 158
 00:08:05,200 --> 00:08:08,140
 George junior, give me back that bowtie right now! I didn't take it!
+- 小乔治，立刻把领结还给我！ - 我没拿！
 
 159
 00:08:08,160 --> 00:08:10,871
 Don't you lie to me! I'm not lying!
+- 少跟我撒谎！ - 我真没撒谎！
 
 160
 00:08:11,390 --> 00:08:14,470
 We'll see about that. Stay out of my room!
+- 那我倒要搜搜看。 - 别进我房间！
 
 161
 00:08:14,490 --> 00:08:16,110
 She's gonna find your dirty magazines.
+她要翻出你的黄色杂志咯。
 
 162
 00:08:16,390 --> 00:08:17,130
 Shut up!
+闭嘴！
 
 163
 00:08:17,830 --> 00:08:19,450
 You are not having a good day.
+你今天可真够倒霉的。
 
 164
 00:08:28,150 --> 00:08:29,150
 Ugh!
+呃啊！
 
 165
 00:08:29,170 --> 00:08:33,760
 Hey. Hey, he didn't take it.
+哎，哎，不是他拿的。
 
 166
 00:08:33,780 --> 00:08:35,674
 Then what happened to it?! I can't find my bowtie!
+- 那领结去哪儿了？！ - 我找不到我的领结！
 
 167
 00:08:35,740 --> 00:08:37,701
 I'll check in the bathroom!
+我去卫生间找找看！
 
 168
 00:08:37,960 --> 00:08:39,000
 I took it.
+是我拿的。
 
 169
 00:08:40,110 --> 00:08:43,290
 Why would you do that? Mary, the boy is nine years old and going into high school.
+- 你干嘛要这么做？ - 玛丽，这孩子才九岁就要去上高中了。
 
 170
 00:08:43,630 --> 00:08:45,230
 Isn't that weird enough?
+这还不够怪的吗？
 
 171
 00:08:45,570 --> 00:08:46,946
 Give it to me. Come on.
+快点，把它给我。
 
 172
 00:08:47,050 --> 00:08:48,510
 It's not just Sheldon.
+不光是为了谢尔顿。
 
 173
 00:08:49,710 --> 00:08:50,568
 Georgie's gonna be in class with him.
+小乔治还得跟他同班上课呢。
 
 174
 00:08:50,588 --> 00:08:52,298
 Not in the bathroom!
+卫生间里也没有！
 
 175
 00:08:52,630 --> 00:08:53,798
 Give it.
+给我。
 
 176
 00:08:55,802 --> 00:08:57,470
 ♪ think about it
+♪ 仔细想一想
 
 177
 00:08:58,138 --> 00:09:00,598
 ♪ there must be higher love
+♪ 世上定有至高之爱
 
 178
 00:09:01,142 --> 00:09:08,273
 ♪ down in the heart or hidden in the stars above -j” without it... -would you like to play a driving game?
+♪ 深藏心底，或隐于头顶星辰之上，若没有它…… - 你想玩个乘车游戏吗？
 
 179
 00:09:08,430 --> 00:09:10,030
 Not really. I always lose.
+不太想，我老是输。
 
 180
 00:09:10,350 --> 00:09:11,770
 I know. That's why it's fun.
+我知道，所以才好玩嘛。
 
 181
 00:09:12,090 --> 00:09:17,137
 How about license plates with prime numbers followed by a cons...? Why don't we just talk?
+- 要不咱们找车牌号里质数后面跟着辅…… - 咱们干脆聊聊天好吗？
 
 182
 00:09:17,470 --> 00:09:18,070
 Very well.
+好吧。
 
 183
 00:09:20,170 --> 00:09:23,610
 You understand that some people are gonna be intimidated by you 'cause of how smart you are?
+你明白有些人会因为你太聪明而心里发怵吗？
 
 184
 00:09:25,050 --> 00:09:28,370
 Or maybe they'll recognize my intellect and make me their leader.
+也说不定他们会认可我的才智，推举我当领袖。
 
 185
 00:09:29,880 --> 00:09:31,500
 Lord, look after my son.
+主啊，请看顾我的儿子。
 
 186
 00:09:31,520 --> 00:09:33,680
 Don't let him get stuffed in a gym bag.
+别让他被人塞进运动包里。
 
 187
 00:09:35,426 --> 00:09:39,054
 ♪ bring me a higher love, oh, oh
+♪ 赐予我至高之爱，哦，哦
 
 188
 00:09:40,138 --> 00:09:42,098
 ♪ bring me a higher love...
+♪ 赐予我至高之爱……
 
 189
 00:09:47,890 --> 00:09:48,430
 Oh, dear.
+哎呀天呐。
 
 190
 00:09:48,710 --> 00:09:49,350
 Yeah.
+是啊。
 
 191
 00:09:50,570 --> 00:09:52,690
 That boy has an exposed tattoo.
+那个男孩身上露出了文身。
 
 192
 00:09:52,930 --> 00:09:53,510
 He does.
+是啊。
 
 193
 00:09:53,750 --> 00:09:56,790
 I wonder if he knows that's in violation of the dress code.
+不知道他知不知道这违反了着装规范。
 
 194
 00:09:57,580 --> 00:10:01,292
 Speaking of which, how about we lose the bowtie?
+说到这个，咱们把领结摘了吧？
 
 195
 00:10:01,970 --> 00:10:02,610
 Why?
+为什么？
 
 196
 00:10:03,290 --> 00:10:06,070
 Look around, honey. None of the other kids are wearing one.
+看看周围吧，宝贝，别的孩子都不戴这玩意儿。
 
 197
 00:10:06,130 --> 00:10:07,670
 Well, perhaps I'll start a fad.
+嗯，没准我能引领一股潮流呢。
 
 198
 00:10:07,690 --> 00:10:09,410
 No, you won't. Please trust mommy.
+你不会的。听妈妈一回吧。
 
 199
 00:10:11,550 --> 00:10:12,590
 All right, tell you what.
+好吧，这样好了。
 
 200
 00:10:13,010 --> 00:10:17,473
 You take it off, and this weekend, I'll take you to radioshack.
+你把它摘下来，这周末我就带你去无线电小屋。
 
 201
 00:10:18,260 --> 00:10:19,260
 Hmm?
+怎么样？
 
 202
 00:10:26,890 --> 00:10:28,190
 You doing okay?
+感觉还好吗？
 
 203
 00:10:28,750 --> 00:10:29,550
 I guess.
+还行吧。
 
 204
 00:10:31,470 --> 00:10:32,810
 I smell ammonia.
+我闻到了氨水的味道。
 
 205
 00:10:33,490 --> 00:10:35,650
 They must've done a thorough cleaning recently.
+他们最近肯定刚做过彻底的清洁。
 
 206
 00:10:36,370 --> 00:10:37,350
 I like that.
+我喜欢这样。
 
 207
 00:10:38,470 --> 00:10:41,050
 And remember, if anybody bothers you, what do you say?
+记住，要是有人找你麻烦，你怎么说？
 
 208
 00:10:41,290 --> 00:10:42,910
 My dad's a football coach.
+我爸爸是橄榄球教练。
 
 209
 00:10:43,170 --> 00:10:45,390
 And? My brother's a football player.
+还有呢？我哥哥是橄榄球队员。
 
 210
 00:10:45,510 --> 00:10:45,960
 Good.
+很好。
 
 211
 00:10:46,880 --> 00:10:48,140
 Hey, mom, look.
+嘿，妈妈，你看。
 
 212
 00:10:48,160 --> 00:10:49,160
 That girl's pregnant.
+那个女生怀孕了。
 
 213
 00:10:50,420 --> 00:10:51,200
 Congratulations.
+恭喜啊。
 
 214
 00:10:56,910 --> 00:10:58,650
 Well, that was revolting.
+呃，真是令人作呕。
 
 215
 00:10:59,910 --> 00:11:01,871
 All right. This is your homeroom.
+好了，这就是你的班主任教室。
 
 216
 00:11:02,260 --> 00:11:03,480
 Do you want me to go in with you?
+要我陪你进去吗？
 
 217
 00:11:03,740 --> 00:11:06,140
 No. Although I could've used you in the restroom.
+不用。不过刚才在洗手间里我倒是挺需要你在场的。
 
 218
 00:11:07,000 --> 00:11:10,370
 Okay, well... You have a good day.
+好吧，那……祝你今天过得愉快。
 
 219
 00:11:10,570 --> 00:11:13,030
 And I'll pick you up after school, same door we came in.
+放学我来接你，就在咱们进来的那个门。
 
 220
 00:11:13,580 --> 00:11:15,760
 Are you crying or having an allergy attack?
+你是在哭，还是过敏犯了？
 
 221
 00:11:17,370 --> 00:11:17,970
 Allergies.
+过敏了。
 
 222
 00:11:18,330 --> 00:11:19,610
 It's probably the ammonia.
+可能是氨水惹的祸。
 
 223
 00:11:20,010 --> 00:11:20,510
 Probably.
+可能是吧。
 
 224
 00:11:22,220 --> 00:11:24,560
 Okay. Let the learning begin.
+好了，开始学习吧。
 
 225
 00:11:34,670 --> 00:11:38,174
 All right, everybody, my name is Ms. Macelroy.
+好了，同学们，我叫麦克尔罗伊老师。
 
 226
 00:11:38,740 --> 00:11:45,413
 In addition to being your homeroom teacher, I'll be seeing some of you in my English class, and some of you on the volleyball court.
+除了当你们的班主任之外，你们当中有些人会在英语课上见到我，有些人会在排球场上见到我。
 
 227
 00:11:45,760 --> 00:11:54,060
 Just to give you a little history, I've been here at medford for 29 years... I taught some of your older brothers and sisters, and sadly, some of your parents.
+跟大家简单交代一下我的资历，我在梅德福德高中教了29年书……教过你们中一些人的哥哥姐姐，说来伤感，还教过你们中一些人的父母。
 
 228
 00:11:56,520 --> 00:11:57,540
 Not much I haven't seen.
+我什么世面没见过。
 
 229
 00:11:57,560 --> 00:11:58,780
 Until today.
+直到今天。
 
 230
 00:11:59,770 --> 00:12:07,110
 I'm sure you're well aware we have a student with us, who, despite his young age, is remarkably gifted.
+我想你们都很清楚，咱们班来了位新同学，虽然年纪小，但天赋异禀。
 
 231
 00:12:07,370 --> 00:12:09,990
 And I expect y'all to make him feel welcome.
+我希望大伙儿能让他感受到欢迎。
 
 232
 00:12:11,930 --> 00:12:12,950
 Yes, Sheldon?
+说吧，谢尔顿？
 
 233
 00:12:13,530 --> 00:12:26,001
 Per the student dress and grooming code, this boy's hair is too long, this boy is wearing sports attire outside of a designated area and this girl's blouse is diaphanous, which means I can see her brassiere.
+根据学生着装与仪容规范，这位男生的头发过长，这位男生在非指定区域穿着运动服，还有这位女生的衬衫材质半透明，也就是说我能透过去看到她的胸罩。
 
 234
 00:12:27,530 --> 00:12:28,650
 Thank you.
+谢谢你的提醒。
 
 235
 00:12:28,670 --> 00:12:30,130
 I will take that into account.
+我会把这些情况考虑进去的。
 
 236
 00:12:30,870 --> 00:12:31,410
 All right.
+好了。
 
 237
 00:12:31,770 --> 00:12:33,790
 We have a few minutes before first period.
+离第一节课还有几分钟。
 
 238
 00:12:33,870 --> 00:12:35,650
 I need y'all to fill out these forms.
+大家把这些表格填一下。
 
 239
 00:12:36,490 --> 00:12:36,940
 What?
+怎么了？
 
 240
 00:12:37,200 --> 00:12:44,249
 Also in violation of the grooming code on page 48, article five, subsection b, you have a bit of a mustache.
+另外，依据仪容规范第48页第五条第2款，您嘴上也长了点儿小胡子，同样违规了。
 
 241
 00:12:45,260 --> 00:12:50,060
 This is a stupid idea. This boy does not belong in our school.
+这主意蠢透了。这孩子根本不该来我们学校。
 
 242
 00:12:50,580 --> 00:12:52,240
 Come on Vicky, it's just the first day.
+得了吧，维姬，这才第一天呢。
 
 243
 00:12:52,260 --> 00:12:54,100
 Why don't we all just take a deep breath here?
+大家都先深呼吸，冷静一下行吗？
 
 244
 00:12:54,120 --> 00:12:57,420
 The hell with that. Five minutes into my math class, he questioned my credentials.
+冷静个屁啊。我的数学课才上了五分钟，他就质疑我的执教资格。
 
 245
 00:12:58,080 --> 00:13:01,540
 How am I supposed to control a classroom when a kid accuses me of being in breach of the hygiene code?
+有个小屁孩当众指责我违反了个人卫生规范，我还怎么管得住全班学生？
 
 246
 00:13:01,960 --> 00:13:05,640
 Well, Hubert, it wouldn't kill you to shower a little more often. George, you want to weigh in here?
+嗯，休伯特，你多洗几次澡也掉不了块肉。乔治，你对此有什么看法吗？
 
 247
 00:13:06,860 --> 00:13:09,480
 Well... Oral Roberts university is a wonderful school.
+那个……奥罗尔·罗伯茨大学可是所好学校。
 
 248
 00:13:09,500 --> 00:13:14,797
 He said I was intimidated by his intelligence, and then, he offered to be my "leader."
+他说我对他的智商心里发怵，接着还主动提出要当我的“领袖”。
 
 249
 00:14:01,010 --> 00:14:01,890
 Do you know this sonata?
+你知道这首奏鸣曲吗？
 
 250
 00:14:02,430 --> 00:14:02,880
 No.
+不知道。
 
 251
 00:14:03,650 --> 00:14:05,110
 How long have you played the piano?
+你弹钢琴多久了？
 
 252
 00:14:06,370 --> 00:14:07,530
 I don't play piano.
+我不弹钢琴。
 
 253
 00:14:09,760 --> 00:14:11,820
 George, you got any thoughts here?
+乔治，你有什么想法吗？
 
 254
 00:14:12,400 --> 00:14:13,160
 I certainly do.
+我当然有。
 
 255
 00:14:15,420 --> 00:14:16,200
 Mary, tell him.
+玛丽，你跟他说。
 
 256
 00:14:16,960 --> 00:14:18,860
 It's simple. We don't have a choice.
+很简单，我们别无选择。
 
 257
 00:14:19,340 --> 00:14:20,720
 Well, you gave it a shot.
+嗯，你们也算尽力试过了。
 
 258
 00:14:21,140 --> 00:14:24,560
 We wish you luck with Sheldon elsewhere... No, no, no.
+祝你们带谢尔顿去别处一切顺利……不，不，不。
 
 259
 00:14:24,880 --> 00:14:26,100
 We don't have a choice.
+我们别无选择。
 
 260
 00:14:26,120 --> 00:14:27,260
 He's got to stay here.
+他必须留在这儿。
 
 261
 00:14:27,680 --> 00:14:29,300
 We can't afford private school.
+我们供不起私立学校。
 
 262
 00:14:29,380 --> 00:14:30,620
 I sure can't homeschool him.
+我也肯定没法在家教他。
 
 263
 00:14:30,640 --> 00:14:32,851
 He's doing calculus and euclidean something or other.
+他现在都在学微积分和什么欧几里得啥的了。
 
 264
 00:14:33,040 --> 00:14:34,080
 Euclidean geometry.
+欧几里得几何。
 
 265
 00:14:34,480 --> 00:14:35,660
 Guess where I learned that.
+猜猜我是在哪儿学的？
 
 266
 00:14:36,020 --> 00:14:37,380
 Yeah, yeah, we know.
+行了行了，我们知道了。
 
 267
 00:14:38,680 --> 00:14:44,200
 All I care about is that my son gets the education he deserves, so you all are gonna have to figure this out.
+我唯一在乎的就是让我儿子受到他应得的教育，所以这事儿你们自己想办法解决吧。
 
 268
 00:14:44,220 --> 00:14:46,000
 Coach, can you help me out here, please?
+教练，求你帮我说句话行不行？
 
 269
 00:14:46,680 --> 00:14:47,680
 'Cause I'm dyin'.
+我都快招架不住了。
 
 270
 00:14:51,380 --> 00:14:52,200
 I'd rather not.
+我还是别掺和了。
 
 271
 00:14:57,270 --> 00:14:57,970
 G minor.
+G小调。
 
 272
 00:15:02,880 --> 00:15:03,540
 E flat.
+降E调。
 
 273
 00:15:06,080 --> 00:15:06,620
 C minor.
+C小调。
 
 274
 00:15:09,880 --> 00:15:11,080
 You have perfect pitch.
+你有绝对音感。
 
 275
 00:15:11,580 --> 00:15:12,380
 Okay.
+好吧。
 
 276
 00:15:13,290 --> 00:15:16,270
 Sweetheart, you should really pursue music.
+孩子，你真的应该走音乐这条路。
 
 277
 00:15:16,750 --> 00:15:18,990
 No, thank you. Musicians take drugs.
+不用了，谢谢。音乐人都吸毒。
 
 278
 00:15:20,260 --> 00:15:22,500
 Is there a faculty restroom I could use?
+请问有教职工专用洗手间能借用一下吗？
 
 279
 00:15:27,568 --> 00:15:28,568
 ♪ ooh...
+♪ 哦……
 
 280
 00:15:29,946 --> 00:15:31,531
 ♪ ooh...
+♪ 哦……
 
 281
 00:15:37,640 --> 00:15:38,900
 Cooper, Stinson, you're up.
+库珀，斯廷森，到你们上场了。
 
 282
 00:15:39,380 --> 00:15:42,040
 Hey, look, it's the dumb brother.
+嘿，快看，那个傻哥哥来了。
 
 283
 00:15:44,530 --> 00:15:45,190
 Okay.
+好啊你。
 
 284
 00:15:53,880 --> 00:15:54,680
 That's enough. Hey.
+够了，喂。
 
 285
 00:15:56,472 --> 00:15:57,632
 Hey, that's enough!
+喂，住手！
 
 286
 00:15:57,682 --> 00:15:58,868
 George sr.: Hey, hey! That's enough!
+老乔治：喂，喂！都给我住手！
 
 287
 00:15:59,500 --> 00:15:59,980
 Georgie.
+小乔治。
 
 288
 00:16:00,130 --> 00:16:01,690
 Georgie! Georgie!
+小乔治！小乔治！
 
 289
 00:16:01,710 --> 00:16:03,270
 Stop! Stop!
+站住！站住！
 
 290
 00:16:06,480 --> 00:16:07,140
 What the hell is wrong with you?
+你到底怎么回事？
 
 291
 00:16:11,830 --> 00:16:12,650
 You okay?
+你没事吧？
 
 292
 00:16:13,130 --> 00:16:14,690
 No, I'm not okay.
+不，我一点儿也不好。
 
 293
 00:16:23,930 --> 00:16:25,090
 Where you think you're going?
+你以为你要去哪儿？
 
 294
 00:16:25,470 --> 00:16:27,430
 I quit. I don't want to play anymore!
+我不干了，我再也不想打球了！
 
 295
 00:16:27,570 --> 00:16:29,530
 Since when? Since right now!
+从什么时候开始的？就从现在开始！
 
 296
 00:16:29,550 --> 00:16:32,220
 All right, what is going on?
+行了，到底怎么了？
 
 297
 00:16:32,240 --> 00:16:34,200
 What do you think's going on?!
+你觉得还能怎么了？！
 
 298
 00:16:35,470 --> 00:16:36,290
 You mean Sheldon?
+你是说谢尔顿吗？
 
 299
 00:16:39,470 --> 00:16:40,990
 You can't let that bother you.
+你不能让那种事影响你。
 
 300
 00:16:41,010 --> 00:16:42,050
 It doesn't bother you?
+难道你就不烦吗？
 
 301
 00:16:42,310 --> 00:16:43,990
 You got called to the principal's office.
+你都被叫去校长办公室了。
 
 302
 00:16:44,540 --> 00:16:46,000
 Yeah, that wasn't so great.
+是啊，那滋味确实不怎么样。
 
 303
 00:16:46,580 --> 00:16:48,200
 I can't be in the same school as him!
+我受不了跟他在同一所学校待着！
 
 304
 00:16:48,280 --> 00:16:49,840
 Well, I don't see what choice you have.
+那我也没看出你还有什么别的选择。
 
 305
 00:16:49,940 --> 00:16:52,920
 Right. Ever since he could talk, I quit having any choices.
+对啊。打从他会说话那天起，我就再也没有选择权了。
 
 306
 00:17:00,490 --> 00:17:01,650
 I know it's hard.
+我知道这很难受。
 
 307
 00:17:03,670 --> 00:17:08,873
 I'm telling you, as your coach, quit your whining, get your uniform on and you get your ass back out there.
+我以教练的身份告诉你，别在这儿哼哼唧唧的，把球衣穿上，赶紧给我滚回球场去。
 
 308
 00:17:10,020 --> 00:17:11,320
 But what about as my dad?
+那作为我爸爸呢？
 
 309
 00:17:12,660 --> 00:17:14,180
 Your dad is having a bad day.
+你爸爸今天也过得很糟心。
 
 310
 00:17:14,760 --> 00:17:15,540
 Listen to your coach.
+听你教练的话吧。
 
 311
 00:17:24,540 --> 00:17:26,560
 Can a clock be powered by an ordinary potato?
+一只普通的土豆能给时钟供电吗？
 
 312
 00:17:26,580 --> 00:17:31,793
 I hope so, boys and girls, or this is going to be a really boring episode.
+小朋友们，但愿如此，不然这一集可就无聊透顶了。
 
 313
 00:17:32,200 --> 00:17:35,120
 The supplies you'll need... Why can't we watch ducktales?
+你需要准备的材料有……为什么咱们不能看《唐老鸭俱乐部》？
 
 314
 00:17:35,680 --> 00:17:38,320
 'Cause we don't learn anything watching ducktales.
+因为看《唐老鸭俱乐部》学不到任何知识。
 
 315
 00:17:38,670 --> 00:17:41,790
 It's TV; We aren't supposed to learn.
+这是看电视，本来就不是用来学习的。
 
 316
 00:17:41,912 --> 00:17:47,124
 Two alligator grips and, let's see... Of course, a clock.
+两个鳄鱼夹，还有，我看看……当然，少不了时钟。
 
 317
 00:17:47,610 --> 00:17:49,810
 Missy, go somewhere else. I need to talk to your brother.
+米茜，去别处待着，我得跟你哥哥说句话。
 
 318
 00:17:49,830 --> 00:17:53,506
 Why don't you go somewhere else and I can watch duck... Go!
+你怎么不去别处待着，好让我看《唐老鸭》……快去！
 
 319
 00:17:53,850 --> 00:17:55,270
 I hate everybody.
+我讨厌所有人。
 
 320
 00:17:55,690 --> 00:17:58,210
 It's time for science.
+科学时间到了。
 
 321
 00:18:01,230 --> 00:18:04,170
 Hey, he was about to power a clock with a potato.
+喂，他正要用土豆给时钟供电呢。
 
 322
 00:18:04,570 --> 00:18:05,290
 Not possible.
+那不可能。
 
 323
 00:18:05,630 --> 00:18:07,210
 Now, listen... Am I in trouble?
+听着……我闯祸了吗？
 
 324
 00:18:07,750 --> 00:18:08,330
 No.
+没有。
 
 325
 00:18:09,600 --> 00:18:11,360
 Maybe. Just listen.
+也许吧。听我说就是了。
 
 326
 00:18:13,420 --> 00:18:16,880
 You're not gonna make it in this school if you keep ratting people out.
+你要是老打别人小报告，在这所学校是混不下去的。
 
 327
 00:18:16,900 --> 00:18:19,920
 But they were breaking the grooming codes and the dress codes.
+可他们确实违反了仪容规范和着装规范啊。
 
 328
 00:18:19,940 --> 00:18:24,310
 I saw one boy with a t-shirt that said... "Bite me."
+我还看见一个男生的T恤上写着……“咬我呀”。
 
 329
 00:18:24,330 --> 00:18:27,260
 Yeah. That-that's terrible.
+是啊，那、那确实太不像话了。
 
 330
 00:18:27,280 --> 00:18:29,600
 Sheldon, let me tell you a little story.
+谢尔顿，我给你讲个小故事。
 
 331
 00:18:30,120 --> 00:18:32,220
 Did you ever wonder why we moved from galveston to medford?
+你有没有想过咱们为什么从加尔维斯顿搬到梅德福德？
 
 332
 00:18:32,580 --> 00:18:35,600
 No. I tend to wonder about the bigger questions.
+没有。我通常更喜欢思考宏大的问题。
 
 333
 00:18:35,900 --> 00:18:37,460
 Okay, well, here's why.
+好吧，原因其实是这样的。
 
 334
 00:18:37,480 --> 00:18:41,790
 Your dad had a real good coaching job and I saw some grown-ups breaking rules.
+你爸我当时有份很不错的教练工作，后来我看见几个大人破坏规矩。
 
 335
 00:18:43,730 --> 00:18:44,570
 What'd they do?
+他们干了什么？
 
 336
 00:18:45,090 --> 00:18:50,410
 I-It's kind of complicated, but... Football coaches aren't allowed to recruit kids from other high schools to play on their teams.
+这、这事儿有点复杂，不过……橄榄球教练是不允许从别的高中挖学生来自己队里打球的。
 
 337
 00:18:51,450 --> 00:18:52,610
 And you told on them?
+然后你就去举报他们了？
 
 338
 00:18:52,730 --> 00:18:54,650
 Yeah. You know what happened?
+是啊。你知道后来怎么着了吗？
 
 339
 00:18:54,850 --> 00:18:57,270
 Justice descended upon the rule breakers?
+正义降临到那些违规者头上了？
 
 340
 00:18:58,800 --> 00:19:00,480
 I got fired, Sheldon.
+我被解雇了，谢尔顿。
 
 341
 00:19:01,300 --> 00:19:02,620
 And I got a bad reputation.
+还落了一身臭名声。
 
 342
 00:19:03,520 --> 00:19:06,160
 Oh. That's why you drink so much beer.
+哦，怪不得你喝那么多啤酒。
 
 343
 00:19:09,940 --> 00:19:11,440
 Just do yourself a favor.
+就当帮自己一个忙。
 
 344
 00:19:11,760 --> 00:19:16,055
 Okay? Go to school tomorrow, and mind your own business.
+好吗？明天去上学，管好你自己的事就行了。
 
 345
 00:19:16,800 --> 00:19:17,250
 All right?
+行吗？
 
 346
 00:19:19,570 --> 00:19:20,030
 Dad.
+爸爸。
 
 347
 00:19:21,890 --> 00:19:23,830
 Are you sad that you got fired?
+你被解雇了，会难过吗？
 
 348
 00:19:27,120 --> 00:19:28,020
 Mostly angry.
+更多的是生气。
 
 349
 00:19:30,720 --> 00:19:31,300
 But yeah.
+不过说起来。
 
 350
 00:19:33,620 --> 00:19:34,620
 Maybe a little sad.
+可能也有点儿难过吧。
 
 351
 00:19:43,110 --> 00:19:44,330
 All right, let's say grace.
+好了，咱们做饭前祷告吧。
 
 352
 00:19:50,039 --> 00:19:53,250
 Thank you, god, for this food we are about to receive.
+感谢上帝赐予我们即将享用的食物。
 
 353
 00:20:02,130 --> 00:20:05,050
 That was the first time I held my father's hand.
+那是我生平第一次牵我父亲的手。
 
 354
 00:20:05,806 --> 00:20:08,474
 Our bodies and bless the hands that prepared it.
+滋养我们的身体，也请赐福给制作食物的双手。
 
 355
 00:20:09,100 --> 00:20:10,102
 Amen.
+阿门。
 
 356
 00:20:10,309 --> 00:20:11,478
 Amen. Amen.
+阿门。阿门。
 
 357
 00:20:14,272 --> 00:20:17,442
 Hey, George Jr., wait your turn.
+嘿，小乔治，等轮到你再拿。
 
 358
 00:20:17,850 --> 00:20:24,023
 I wouldn't touch my brother's hand until 17 years later, thanks to the invention of purell.
+直到十七年后，多亏了普瑞来免洗洗手液的发明，我才肯碰我哥哥的手。
 
 359
 00:20:38,630 --> 00:20:40,048
 You know what I find comforting?
+你知道什么让我觉得特别安心吗？
 
 360
 00:20:40,220 --> 00:20:41,080
 What's that, baby?
+什么呀，宝贝？
 
 361
 00:20:41,560 --> 00:20:44,960
 In a world filled with uncertainty, this place will be here forever.
+在这个充满不确定性的世界里，这里将永远存在。
 
 362
 00:20:47,556 --> 00:20:49,598
 Hey, Sheldon, how you doing?
+嘿，谢尔顿，最近怎么样啊？
