@@ -14,15 +14,20 @@ import { DUAL_GAP_TARGET, loadDualPagePreference, saveDualPagePreference, useDua
 import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import {
   DEFAULT_NOVEL_CHAPTER_ID,
+  getEnglishVolumeName,
   loadLastNovelChapterId,
   loadNovelChapter,
+  loadNovelFontIdx,
   loadNovelIndex,
+  loadNovelRate,
   novelChapterFileFromId,
   prefetchNovelChapter,
   readCachedLastChapter,
   readCachedNovelIndex,
   saveCachedLastChapter,
   saveLastNovelChapterId,
+  saveNovelFontIdx,
+  saveNovelRate,
   type NovelChapterContent,
   type NovelIndex,
 } from "../features/novel/novelStore";
@@ -196,7 +201,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   );
   const [chapterRetry, setChapterRetry] = useState(0);
 
-  const [fontIdx, setFontIdx] = useState(0);
+  const [fontIdx, setFontIdx] = useState(loadNovelFontIdx);
   const [dualPage, setDualPage] = useState(loadDualPagePreference);
   const [spreadPage, setSpreadPage] = useState(0);
   const [bookFlip, setBookFlip] = useState<{ dir: "next" | "prev"; key: number } | null>(null);
@@ -233,7 +238,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const [activeCueIndex, setActiveCueIndex] = useState(-1);
   const [seekArmed, setSeekArmed] = useState(false);
   const seekArmedRef = useRef(false);
-  const [audioRate, setAudioRate] = useState(1);
+  const [audioRate, setAudioRate] = useState(loadNovelRate);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const audioUrlRef = useRef<string | null>(null);
@@ -242,6 +247,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const audioRateRef = useRef(audioRate);
   audioRateRef.current = audioRate;
   const hasChapterAudioRef = useRef(false);
+  const autoPlayNextRef = useRef(false);
   const skipNextAutoScrollRef = useRef(false);
   const tocDrawerRef = useRef<HTMLElement | null>(null);
   const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
@@ -273,6 +279,10 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   );
 
   const currentIdx = Math.max(0, allChapters.findIndex((ch) => ch.id === novelChapterId));
+  const allChaptersRef = useRef(allChapters);
+  allChaptersRef.current = allChapters;
+  const currentIdxRef = useRef(currentIdx);
+  currentIdxRef.current = currentIdx;
   const activeMeta = useMemo(() => {
     const found = allChapters.find((ch) => ch.id === novelChapterId);
     if (found) return found;
@@ -401,6 +411,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         e.preventDefault();
         setAudioRate((current) => {
           const next = nextPlaybackRate(current);
+          saveNovelRate(next);
           if (audioRef.current) audioRef.current.playbackRate = next;
           return next;
         });
@@ -465,6 +476,12 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     player.onplay = () => setPlayingAudio(true);
     player.onpause = () => setPlayingAudio(false);
     player.onended = () => {
+      const nextChapter = allChaptersRef.current[currentIdxRef.current + 1];
+      if (nextChapter) {
+        autoPlayNextRef.current = true;
+        setNovelChapterId(nextChapter.id);
+        return;
+      }
       setPlayingAudio(false);
       setActiveCueIndex(-1);
     };
@@ -561,7 +578,28 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       setChapter(data);
       setChapterState("ready");
       saveCachedLastChapter(data);
-      prepareChapterAudio(data);
+      const player = prepareChapterAudio(data);
+      if (autoPlayNextRef.current && player && data.cues?.length) {
+        autoPlayNextRef.current = false;
+        const firstCueStart = data.cues[0].startSec;
+        if (player.readyState >= 1) {
+          player.currentTime = firstCueStart;
+        } else {
+          player.addEventListener("loadedmetadata", () => {
+            player.currentTime = firstCueStart;
+          }, { once: true });
+        }
+        hasChapterAudioRef.current = true;
+        setHasChapterAudio(true);
+        setActiveCueIndex(0);
+        seekArmedRef.current = true;
+        setSeekArmed(true);
+        void player.play().then(() => {
+          setPlayingAudio(true);
+        }).catch(() => setPlayingAudio(false));
+      } else {
+        autoPlayNextRef.current = false;
+      }
       const nextCh = allChapters[currentIdx + 1];
       const prevCh = allChapters[currentIdx - 1];
       if (nextCh) prefetchNovelChapter(nextCh.file);
@@ -593,6 +631,14 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       }
       if (keys.includes("english:vocab-mastered-v1")) {
         setVocabMastered(loadVocabProgress().mastered);
+      }
+      if (keys.includes("english:novel-font-idx-v1")) {
+        setFontIdx(loadNovelFontIdx());
+      }
+      if (keys.includes("english:novel-rate-v1")) {
+        const rate = loadNovelRate();
+        setAudioRate(rate);
+        if (audioRef.current) audioRef.current.playbackRate = rate;
       }
     });
   }, [activeMeta?.id]);
@@ -730,7 +776,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   }
 
   const activeVolume = novelIndex?.volumes.find((v) => v.id === activeMeta.volumeId) ?? novelIndex?.volumes[0];
-  const volumeLabel = activeVolume?.name || (chapter.volumeId ? chapter.volumeId.toUpperCase() : "RIVER STREET");
+  const volumeLabel = getEnglishVolumeName(chapter.volumeId || activeMeta.volumeId, activeVolume?.name || "Book");
+  const nextChapter = allChapters[currentIdx + 1] ?? null;
   const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
 
   function toggleVolume(volumeId: string) {
@@ -958,8 +1005,14 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     return (
       <>
         {chip("目录", () => { setMobileTocOpen((v) => !v); setToolsDrawerOpen(false); }, mobileTocOpen)}
-        {chip(showVocabHints ? "波浪线 ✓" : "波浪线", () => setShowVocabHints((v) => !v), showVocabHints)}
-        {chip(`字号 ${fontStyle.label}`, () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
+        {chip("波浪线", () => setShowVocabHints((v) => !v), showVocabHints)}
+        {chip(`字号 ${fontStyle.label}`, () => {
+          setFontIdx((i) => {
+            const next = (i + 1) % READING_FONT_SIZES.length;
+            saveNovelFontIdx(next);
+            return next;
+          });
+        })}
         {pcLayout && chip(
           dualPage ? (spreadLayout.cardWidth > 0 && spreadLayout.cardWidth < 960 ? "双页（需宽屏）" : "双页 ✓") : "双页",
           () => {
@@ -982,12 +1035,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
           () => {
             const next = nextPlaybackRate(audioRate);
             setAudioRate(next);
+            saveNovelRate(next);
             if (audioRef.current) audioRef.current.playbackRate = next;
           },
           audioRate !== 1,
         )}
-        {chip("上一章", () => stepChapter(-1), false, currentIdx === 0)}
-        {chip("下一章", () => stepChapter(1), false, currentIdx >= allChapters.length - 1)}
         {chip(
           immersive ? "退出沉浸" : "沉浸模式",
           () => {
@@ -998,6 +1050,31 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
           immersive,
         )}
       </>
+    );
+  }
+
+  function renderChapterEndFooter() {
+    return (
+      <div
+        className="mt-8 pt-6 border-t flex items-center justify-center"
+        style={{ borderColor: c.borderSub, breakInside: "avoid" }}
+      >
+        {nextChapter ? (
+          <EnglishButton
+            variant="primary"
+            c={c}
+            onClick={() => stepChapter(1)}
+          >
+            <span className="truncate max-w-[260px]" lang="en">
+              下一章 · {nextChapter.title} →
+            </span>
+          </EnglishButton>
+        ) : (
+          <span className="text-xs" style={{ color: c.fgMuted }}>
+            已读完最后一章
+          </span>
+        )}
+      </div>
     );
   }
 
@@ -1163,6 +1240,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                     </header>
                   )}
                   <div className={immersive ? "space-y-3" : "space-y-3.5"}>{renderParagraphList(paragraphs)}</div>
+                  {renderChapterEndFooter()}
                   {audioMessage && <p className="mt-6 text-sm" style={{ color: c.danger }}>{audioMessage}</p>}
                   {message && <p className="mt-4 text-sm" style={{ color: c.danger }}>{message}</p>}
                 </div>
@@ -1190,6 +1268,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
               <article className={immersive ? "px-5 py-5 sm:px-9 sm:py-6" : "px-6 py-8 sm:px-12 sm:py-10"}>
                 {chapterHeader}
                 <div className={immersive ? "space-y-3" : "space-y-3.5"}>{renderParagraphList(paragraphs)}</div>
+                {renderChapterEndFooter()}
                 {audioMessage && <p className="mt-6 text-sm" style={{ color: c.danger }}>{audioMessage}</p>}
                 {message && <p className="mt-4 text-sm" style={{ color: c.danger }}>{message}</p>}
               </article>
@@ -1278,14 +1357,14 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       )}
       {typeof document !== "undefined" && createPortal(
         <div
-          className={`fixed left-0 top-1/2 -translate-y-1/2 z-[45] ${
+          className={`fixed right-0 top-1/2 -translate-y-1/2 z-[45] ${
             !pcDockCollapsed ? "lg:hidden" : ""
           }`}
         >
           {toolsDrawerOpen ? (
             <div
               ref={toolsDrawerRef}
-              className="relative z-50 ml-2 w-[96px] flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass"
+              className="relative z-50 mr-2 w-[96px] flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass"
               style={{ borderColor: c.border }}
             >
               {renderReadingTools()}
@@ -1302,7 +1381,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
               }}
               aria-label="展开阅读工具栏"
               title="展开阅读工具栏"
-              className="w-2 sm:w-2.5 h-16 rounded-r-md flex items-center justify-center shadow-md cursor-pointer opacity-80 hover:opacity-100 hover:w-3 transition-all"
+              className="w-2 sm:w-2.5 h-16 rounded-l-md flex items-center justify-center shadow-md cursor-pointer opacity-80 hover:opacity-100 hover:w-3 transition-all"
               style={{ background: c.accent, color: c.accentFg }}
             >
               <span className="w-0.5 h-7 rounded-full bg-white/85" />

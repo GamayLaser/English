@@ -1,5 +1,7 @@
 import { resolveMediaUrl } from "../media/mediaUrl";
+import { PLAYBACK_RATES } from "../media/playbackRates";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
+import { READING_FONT_SIZES } from "../reading/typography";
 
 export type PodcastEpisodeMeta = {
   id: string;
@@ -39,6 +41,8 @@ export const DEFAULT_PODCAST_ID = "ep-001";
 
 const LAST_PODCAST_KEY = "english:last-podcast-ep-v1";
 const COMPLETED_PODCASTS_KEY = "english:completed-podcasts-v1";
+const PODCAST_FONT_IDX_KEY = "english:podcast-font-idx-v1";
+const PODCAST_RATE_KEY = "english:podcast-rate-v1";
 const PODCAST_INDEX_CACHE_KEY = "podcast:index-cache-v1";
 const PODCAST_LAST_EP_CACHE_KEY = "podcast:last-ep-cache-v1";
 const EPISODE_CACHE = new Map<string, PodcastEpisodeContent>();
@@ -172,4 +176,22 @@ export function loadCompletedPodcastIds(): Set<string> {
 
 export function saveCompletedPodcastIds(ids: Set<string>): void {
   workspaceStorage.setItem(COMPLETED_PODCASTS_KEY, JSON.stringify([...ids]));
+}
+
+export function loadPodcastFontIdx(): number {
+  const raw = Number(workspaceStorage.getItem(PODCAST_FONT_IDX_KEY));
+  return Number.isInteger(raw) && raw >= 0 && raw < READING_FONT_SIZES.length ? raw : 0;
+}
+
+export function savePodcastFontIdx(idx: number): void {
+  workspaceStorage.setItem(PODCAST_FONT_IDX_KEY, String(idx));
+}
+
+export function loadPodcastRate(): number {
+  const raw = Number(workspaceStorage.getItem(PODCAST_RATE_KEY));
+  return PLAYBACK_RATES.some((r) => Math.abs(r - raw) < 0.02) ? raw : 1;
+}
+
+export function savePodcastRate(rate: number): void {
+  workspaceStorage.setItem(PODCAST_RATE_KEY, String(rate));
 }

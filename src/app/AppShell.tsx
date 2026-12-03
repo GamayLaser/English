@@ -163,6 +163,47 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
 
 const NAV_ITEMS: NavItem[] = NAV_GROUPS.flatMap((g) => g.items);
 
+const MOBILE_NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
+  {
+    title: "今日",
+    items: [{ to: "/today", label: "今日", icon: ICONS.today }],
+  },
+  {
+    title: "精读与视听",
+    items: [
+      { to: "/reading", label: "小说", icon: ICONS.reading },
+      { to: "/shows", label: "美剧", icon: ICONS.shows },
+      { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
+    ],
+  },
+  {
+    title: "词汇",
+    items: [
+      { to: "/words", label: "单词", icon: ICONS.word },
+      { to: "/phrases", label: "词组", icon: ICONS.phrase },
+      { to: "/sentences", label: "句子", icon: ICONS.sentence },
+    ],
+  },
+  {
+    title: "训练",
+    items: [
+      { to: "/practice", label: "口译", icon: ICONS.practice },
+      { to: "/listening", label: "听写", icon: ICONS.listening },
+      { to: "/writing", label: "写作", icon: ICONS.writing },
+    ],
+  },
+  {
+    title: "我的",
+    items: [
+      { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
+      { to: "/reports", label: "报告", icon: ICONS.reports },
+      { to: "/library", label: "题库", icon: ICONS.library },
+    ],
+  },
+];
+
+const MOBILE_NAV_ITEMS: NavItem[] = MOBILE_NAV_GROUPS.flatMap((g) => g.items);
+
 function DesktopNavMenu({
   title,
   icon,
@@ -273,9 +314,8 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
   const [syncNotice, setSyncNotice] = useState("");
   const location = useLocation();
   const vocabRoute = location.pathname.startsWith("/words") || location.pathname.startsWith("/phrases") || location.pathname.startsWith("/sentences");
-  const activeNav = vocabRoute
-    ? NAV_GROUPS.find((group) => group.title === "词汇")?.items[0] ?? NAV_ITEMS[0]
-    : NAV_ITEMS.find((item) => location.pathname.startsWith(item.to)) ?? NAV_ITEMS[0];
+  const activeNav =
+    MOBILE_NAV_ITEMS.find((item) => location.pathname.startsWith(item.to)) ?? MOBILE_NAV_ITEMS[0];
 
   useEffect(() => {
     setMobileMenuOpen(false);
@@ -388,7 +428,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
               onClick={() => setMobileMenuOpen((v) => !v)}
               aria-expanded={mobileMenuOpen}
               aria-label={mobileMenuOpen ? "关闭导航菜单" : "打开导航菜单"}
-              className="lg:hidden inline-flex items-center gap-1.5 rounded-xl px-2.5 py-1.5 text-xs font-semibold cursor-pointer transition-colors"
+              className="lg:hidden inline-flex items-center justify-center gap-1.5 h-8 rounded-xl px-2.5 text-xs font-semibold cursor-pointer transition-colors"
               style={{
                 background: mobileMenuOpen ? "var(--accent-soft)" : "var(--bg-subtle)",
                 color: mobileMenuOpen ? "var(--accent-primary)" : "var(--text-primary)",
@@ -439,8 +479,8 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
               <button
                 type="button"
                 onClick={onLogout}
-                className="rounded-xl px-2.5 py-1.5 text-xs font-medium cursor-pointer"
-                style={{ color: "var(--text-muted)" }}
+                className="inline-flex items-center justify-center h-8 rounded-xl px-2.5 text-xs font-medium cursor-pointer"
+                style={{ background: "var(--bg-subtle)", color: "var(--text-muted)" }}
                 title={`当前账号：${user.username}`}
               >
                 退出
@@ -448,7 +488,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
             ) : (
               <NavLink
                 to="/login"
-                className="rounded-xl px-2.5 py-1.5 text-xs font-semibold whitespace-nowrap"
+                className="inline-flex items-center justify-center h-8 rounded-xl px-2.5 text-xs font-semibold whitespace-nowrap"
                 style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}
               >
                 登录
@@ -489,7 +529,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
                 )}
               </div>
 
-              {NAV_GROUPS.map((group) => (
+              {MOBILE_NAV_GROUPS.map((group) => (
                 <div key={group.title} className="space-y-2">
                   <p
                     className="px-1 text-[11px] font-semibold tracking-[0.14em] uppercase"

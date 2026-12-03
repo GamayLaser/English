@@ -10,12 +10,15 @@ import { PLAYBACK_RATES, nextPlaybackRate } from "../features/media/playbackRate
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
 import { DUAL_GAP_TARGET, INITIAL_SPREAD_LAYOUT, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
 import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
+import { subscribePrivateWorkspaceChanges } from "../features/persistence/privateWorkspaceStore";
 import {
   DEFAULT_PODCAST_ID,
   loadCompletedPodcastIds,
   loadLastPodcastId,
   loadPodcastEpisode,
+  loadPodcastFontIdx,
   loadPodcastIndex,
+  loadPodcastRate,
   podcastFileFromId,
   prefetchPodcastEpisode,
   readCachedLastEpisode,
@@ -23,6 +26,8 @@ import {
   saveCachedLastEpisode,
   saveCompletedPodcastIds,
   saveLastPodcastId,
+  savePodcastFontIdx,
+  savePodcastRate,
   type PodcastCue,
   type PodcastEpisodeContent,
   type PodcastEpisodeMeta,
@@ -140,8 +145,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [epLoading, setEpLoading] = useState(() => !initialEpisode);
 
   const [completedIds, setCompletedIds] = useState<Set<string>>(() => loadCompletedPodcastIds());
-  const [speed, setSpeed] = useState(1.0);
-  const [fontIdx, setFontIdx] = useState(0);
+  const [speed, setSpeed] = useState(loadPodcastRate);
+  const [fontIdx, setFontIdx] = useState(loadPodcastFontIdx);
   const [dualPage, setDualPage] = useState(loadDualPagePreference);
   const [spreadPage, setSpreadPage] = useState(0);
   const [extraGroups, setExtraGroups] = useState(0);
@@ -194,6 +199,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const spreadCardRef = useRef<HTMLDivElement | null>(null);
   const tocDrawerRef = useRef<HTMLElement | null>(null);
   const openedOnceRef = useRef(false);
+  const autoPlayNextRef = useRef(false);
   const spreadViewportRef = useRef<HTMLDivElement | null>(null);
   const spreadTrackRef = useRef<HTMLDivElement | null>(null);
   const autoScrollPausedRef = useRef(false);
@@ -206,6 +212,26 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       .then((data) => setEpisodes(data.episodes))
       .catch(() => setError("无法读取播客目录。"))
       .finally(() => setLoading(false));
+  }, []);
+
+  useEffect(() => {
+    return subscribePrivateWorkspaceChanges((keys) => {
+      if (keys.includes("english:podcast-font-idx-v1")) {
+        setFontIdx(loadPodcastFontIdx());
+      }
+      if (keys.includes("english:podcast-rate-v1")) {
+        setSpeed(loadPodcastRate());
+      }
+      if (keys.includes("english:completed-podcasts-v1")) {
+        setCompletedIds(loadCompletedPodcastIds());
+      }
+      if (keys.includes("english:vocab-bookmarked-v1")) {
+        setVocabBookmarks(loadVocabProgress().bookmarked);
+      }
+      if (keys.includes("english:vocab-mastered-v1")) {
+        setVocabMastered(loadVocabProgress().mastered);
+      }
+    });
   }, []);
 
   useEffect(() => {
@@ -304,7 +330,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         stepCue(1);
       } else if (e.key === "s" || e.key === "S") {
         e.preventDefault();
-        setSpeed((current) => nextPlaybackRate(current));
+        setSpeed((current) => {
+          const next = nextPlaybackRate(current);
+          savePodcastRate(next);
+          return next;
+        });
       }
     };
     window.addEventListener("keydown", onKeyDown);
@@ -600,7 +630,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }
 
   const activeIdx = selectedMeta ? episodes.findIndex((e) => e.id === selectedMeta.id) : -1;
-  const prevEp = activeIdx > 0 ? episodes[activeIdx - 1] : null;
   const nextEp = activeIdx >= 0 && activeIdx < episodes.length - 1 ? episodes[activeIdx + 1] : null;
   const volumes = useMemo(() => {
     const groups: { id: string; name: string; chapters: PodcastEpisodeMeta[] }[] = [];
@@ -704,8 +733,14 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     return (
       <>
         {chip("目录", () => { setTocOpen((open) => !open); setToolsDrawerOpen(false); }, tocOpen)}
-        {chip(showVocabHints ? "波浪线 ✓" : "波浪线", () => setShowVocabHints((value) => !value), showVocabHints)}
-        {chip(`字号 ${fontStyle.label}`, () => setFontIdx((index) => (index + 1) % READING_FONT_SIZES.length))}
+        {chip("波浪线", () => setShowVocabHints((value) => !value), showVocabHints)}
+        {chip(`字号 ${fontStyle.label}`, () => {
+          setFontIdx((index) => {
+            const next = (index + 1) % READING_FONT_SIZES.length;
+            savePodcastFontIdx(next);
+            return next;
+          });
+        })}
         {pcLayout && chip(
           dualPage ? (spreadLayout.cardWidth > 0 && spreadLayout.cardWidth < 960 ? "双页（需宽屏）" : "双页 ✓") : "双页",
           () => {
@@ -720,11 +755,15 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         {episode?.audioUrl && chip(isPlaying ? "暂停" : "听本章", () => toggleAudioPlayback(), isPlaying)}
         {episode?.audioUrl && chip(
           `${speed}×`,
-          () => setSpeed((value) => SPEEDS[(SPEEDS.indexOf(value) + 1) % SPEEDS.length]),
+          () => {
+            setSpeed((value) => {
+              const next = SPEEDS[(SPEEDS.indexOf(value) + 1) % SPEEDS.length];
+              savePodcastRate(next);
+              return next;
+            });
+          },
           speed !== 1,
         )}
-        {chip("上一篇", () => { if (prevEp) void openEpisode(prevEp); }, false, !prevEp)}
-        {chip("下一篇", () => { if (nextEp) void openEpisode(nextEp); }, false, !nextEp)}
         {chip(
           immersive ? "退出沉浸" : "沉浸模式",
           () => {
@@ -735,6 +774,32 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
           immersive,
         )}
       </>
+    );
+  }
+
+  function renderEpisodeEndFooter() {
+    return (
+      <div
+        className="mt-8 pt-6 border-t flex items-center justify-center"
+        style={{ borderColor: c.borderSub, breakInside: "avoid" }}
+      >
+        {nextEp ? (
+          <button
+            type="button"
+            onClick={() => void openEpisode(nextEp)}
+            className="inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold cursor-pointer transition-opacity hover:opacity-90"
+            style={{ background: c.accent, color: c.accentFg }}
+          >
+            <span className="truncate max-w-[260px]" lang="en">
+              下一篇 · {nextEp.title} →
+            </span>
+          </button>
+        ) : (
+          <span className="text-xs" style={{ color: c.fgMuted }}>
+            已读完最后一篇
+          </span>
+        )}
+      </div>
     );
   }
 
@@ -798,6 +863,15 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                 const duration = e.currentTarget.duration;
                 if (Number.isFinite(duration)) setAudioDuration(duration);
                 e.currentTarget.playbackRate = speed;
+                if (autoPlayNextRef.current) {
+                  autoPlayNextRef.current = false;
+                  e.currentTarget.currentTime = 0;
+                  paintProgress(0);
+                  seekArmedRef.current = true;
+                  setSeekArmed(true);
+                  void e.currentTarget.play().catch(() => { });
+                  return;
+                }
                 const saved = resumeAtRef.current;
                 if (saved > 1 && (!Number.isFinite(duration) || saved < duration - 1)) {
                   e.currentTarget.currentTime = saved;
@@ -812,8 +886,13 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               onPlay={() => setIsPlaying(true)}
               onPause={() => setIsPlaying(false)}
               onEnded={() => {
-                setIsPlaying(false);
                 if (selectedMeta && !completedIds.has(selectedMeta.id)) toggleCompleted(selectedMeta.id);
+                if (nextEp) {
+                  autoPlayNextRef.current = true;
+                  void openEpisode(nextEp);
+                  return;
+                }
+                setIsPlaying(false);
               }}
               onError={() => setError("音频加载失败，请确认本集音频文件还在本地。")}
               className="hidden"
@@ -909,6 +988,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                           </header>
                         )}
                         <div className={immersive ? "space-y-3" : "space-y-3.5"}>{renderTranscriptBody()}</div>
+                        {renderEpisodeEndFooter()}
                         {error && <p className="mt-6 text-sm" style={{ color: c.danger }}>{error}</p>}
                       </>
                     )}
@@ -940,6 +1020,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                     <>
                       {chapterHeader}
                       <div className={immersive ? "space-y-3" : "space-y-3.5"}>{renderTranscriptBody()}</div>
+                      {renderEpisodeEndFooter()}
                       {error && <p className="mt-6 text-sm" style={{ color: c.danger }}>{error}</p>}
                     </>
                   )}
@@ -968,11 +1049,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       </div>
 
       {typeof document !== "undefined" && createPortal(
-        <div className={`fixed left-0 top-1/2 -translate-y-1/2 z-[45] ${!pcDockCollapsed ? "lg:hidden" : ""}`}>
+        <div className={`fixed right-0 top-1/2 -translate-y-1/2 z-[45] ${!pcDockCollapsed ? "lg:hidden" : ""}`}>
           {toolsDrawerOpen ? (
             <div
               ref={toolsDrawerRef}
-              className="relative z-50 ml-2 w-[96px] flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass"
+              className="relative z-50 mr-2 w-[96px] flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass"
               style={{ borderColor: c.border }}
             >
               {renderReadingTools()}
@@ -986,7 +1067,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               }}
               aria-label="展开阅读工具栏"
               title="展开阅读工具栏"
-              className="w-2 sm:w-2.5 h-16 rounded-r-md flex items-center justify-center shadow-md cursor-pointer opacity-80 hover:opacity-100 hover:w-3 transition-all"
+              className="w-2 sm:w-2.5 h-16 rounded-l-md flex items-center justify-center shadow-md cursor-pointer opacity-80 hover:opacity-100 hover:w-3 transition-all"
               style={{ background: c.accent, color: c.accentFg }}
             >
               <span className="w-0.5 h-7 rounded-full bg-white/85" />

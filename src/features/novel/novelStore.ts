@@ -1,5 +1,7 @@
 import { resolveMediaUrl } from "../media/mediaUrl";
+import { PLAYBACK_RATES } from "../media/playbackRates";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
+import { READING_FONT_SIZES } from "../reading/typography";
 
 export type NovelChapterMeta = {
   id: string;
@@ -48,7 +50,9 @@ export type NovelChapterContent = {
 export const DEFAULT_NOVEL_CHAPTER_ID = "vol-1/001-The-Red-Bike";
 
 const LAST_NOVEL_CHAPTER_KEY = "english:last-novel-chapter-v1";
-const NOVEL_INDEX_CACHE_KEY = "novel:index-cache-v1";
+const NOVEL_FONT_IDX_KEY = "english:novel-font-idx-v1";
+const NOVEL_RATE_KEY = "english:novel-rate-v1";
+const NOVEL_INDEX_CACHE_KEY = "novel:index-cache-v2";
 const NOVEL_LAST_CHAPTER_CACHE_KEY = "novel:last-chapter-cache-v1";
 const CHAPTER_CACHE = new Map<string, NovelChapterContent>();
 const CHAPTER_PROMISES = new Map<string, Promise<NovelChapterContent>>();
@@ -56,8 +60,20 @@ let indexCache: NovelIndex | null = null;
 let indexPromise: Promise<NovelIndex> | null = null;
 const BOOK_CHAPTER_PREFIX = /^Book (?:One|Two|Three|Four|Five) · Chapter \d+:\s*/i;
 
+const ENGLISH_VOLUME_NAMES: Record<string, string> = {
+  "vol-1": "Book One · The Red Bike",
+  "vol-2": "Book Two · Prove It to You",
+  "vol-3": "Book Three · Leaving River Street",
+  "vol-4": "Book Four · No Way Back",
+  "vol-5": "Book Five · Our Own Home",
+};
+
 function stripBookChapterPrefix(title: string): string {
   return title.replace(BOOK_CHAPTER_PREFIX, "").trim() || title;
+}
+
+export function getEnglishVolumeName(volumeId: string, fallback = ""): string {
+  return ENGLISH_VOLUME_NAMES[volumeId] ?? fallback;
 }
 
 export function novelChapterFileFromId(chapterId: string): string {
@@ -126,8 +142,12 @@ export async function loadNovelIndex(): Promise<NovelIndex> {
         return { ...volume, chapters: body.chapters ?? [] };
       }));
       for (const volume of volumes) {
+        volume.name = getEnglishVolumeName(volume.id, volume.name);
         for (const chapter of volume.chapters) {
           chapter.title = stripBookChapterPrefix(chapter.title);
+          if (chapter.volumeTitle) {
+            chapter.volumeTitle = getEnglishVolumeName(volume.id, chapter.volumeTitle);
+          }
         }
       }
       const next = { volumes };
@@ -179,4 +199,22 @@ export function loadLastNovelChapterId(): string | null {
 
 export function saveLastNovelChapterId(id: string): void {
   workspaceStorage.setItem(LAST_NOVEL_CHAPTER_KEY, id);
+}
+
+export function loadNovelFontIdx(): number {
+  const raw = Number(workspaceStorage.getItem(NOVEL_FONT_IDX_KEY));
+  return Number.isInteger(raw) && raw >= 0 && raw < READING_FONT_SIZES.length ? raw : 0;
+}
+
+export function saveNovelFontIdx(idx: number): void {
+  workspaceStorage.setItem(NOVEL_FONT_IDX_KEY, String(idx));
+}
+
+export function loadNovelRate(): number {
+  const raw = Number(workspaceStorage.getItem(NOVEL_RATE_KEY));
+  return PLAYBACK_RATES.some((r) => Math.abs(r - raw) < 0.02) ? raw : 1;
+}
+
+export function saveNovelRate(rate: number): void {
+  workspaceStorage.setItem(NOVEL_RATE_KEY, String(rate));
 }

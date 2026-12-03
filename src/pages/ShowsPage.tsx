@@ -177,6 +177,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [activeVocabCard, setActiveVocabCard] = useState<VocabCardAnchor | null>(null);
 
   const videoRef = useRef<HTMLVideoElement | null>(null);
+  const transcriptScrollRef = useRef<HTMLDivElement | null>(null);
   const activeLineRef = useRef<HTMLButtonElement | null>(null);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const recordAudioRef = useRef<HTMLAudioElement | null>(null);
@@ -276,8 +277,16 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       skipNextAutoScrollRef.current = false;
       return;
     }
-    if (activeCueIndex >= 0 && activeLineRef.current) {
-      activeLineRef.current.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    const container = transcriptScrollRef.current;
+    const el = activeLineRef.current;
+    if (activeCueIndex < 0 || !container || !el) return;
+    // Scroll only inside the transcript container so ancestor <main> never pushes the mobile video out of view.
+    const cRect = container.getBoundingClientRect();
+    const eRect = el.getBoundingClientRect();
+    if (eRect.top < cRect.top + 8) {
+      container.scrollBy({ top: eRect.top - cRect.top - 12, behavior: "smooth" });
+    } else if (eRect.bottom > cRect.bottom - 8) {
+      container.scrollBy({ top: eRect.bottom - cRect.bottom + 12, behavior: "smooth" });
     }
   }, [activeCueIndex]);
 
@@ -479,7 +488,13 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const nextShow = activeShowIdx >= 0 && activeShowIdx < shows.length - 1 ? shows[activeShowIdx + 1] : null;
 
   return (
-    <div className="space-y-4 pb-8 zen-page-enter">
+    <div
+      className={
+        videoSrc
+          ? "zen-page-enter -mx-4 -my-5 px-3 pt-2 pb-2 h-[calc(100dvh-3.5rem)] flex flex-col gap-2 overflow-hidden md:-mx-7 md:-my-6 md:px-6 md:pt-3 md:pb-3 lg:mx-0 lg:my-0 lg:h-auto lg:block lg:space-y-4 lg:p-0 lg:pb-8 lg:overflow-visible"
+          : "space-y-4 pb-8 zen-page-enter"
+      }
+    >
       {!videoSrc ? (
         <EnglishPageHeader
           c={c}
@@ -490,40 +505,40 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       ) : (
         /* Slim Studio Top Bar */
         <div
-          className="flex flex-wrap items-center justify-between gap-3 rounded-2xl px-4 py-2.5 zen-card"
+          className="shrink-0 flex flex-wrap items-center justify-between gap-2 rounded-2xl px-3 py-2 lg:px-4 lg:py-2.5 zen-card"
           style={{ borderColor: c.borderSub }}
         >
-          <div className="flex flex-wrap items-center gap-2.5 min-w-0">
+          <div className="flex items-center gap-2 min-w-0 flex-1">
             <Button c={c} variant="secondary" onClick={backToLibrary}>
-              ← 返回片库
+              ← 返回
             </Button>
-            <h1 className="type-title truncate max-w-[240px] sm:max-w-md" style={{ color: c.fg }}>
+            <h1 className="text-sm lg:text-base font-semibold truncate min-w-0" style={{ color: c.fg }}>
               {activeTitle}
-              {resumeNote ? <span className="ml-2 text-xs font-normal" style={{ color: c.fgMuted }}>{resumeNote}</span> : null}
+              {resumeNote ? <span className="hidden sm:inline ml-2 text-xs font-normal" style={{ color: c.fgMuted }}>{resumeNote}</span> : null}
             </h1>
             {cues.length > 0 && (
               <span
-                className="rounded-full px-2.5 py-0.5 text-[11px] font-medium zen-tnum"
+                className="shrink-0 rounded-full px-2 py-0.5 text-[11px] font-medium zen-tnum"
                 style={{ background: c.inputBg, color: c.fgMuted }}
               >
-                {activeCueIndex >= 0 ? `${activeCueIndex + 1} / ${cues.length} 句` : `${cues.length} 句`}
+                {activeCueIndex >= 0 ? `${activeCueIndex + 1}/${cues.length}` : `${cues.length} 句`}
               </span>
             )}
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex items-center gap-1.5 shrink-0">
             {/* Subtitle Mode Segmented Control */}
             <div
               role="tablist"
               aria-label="字幕显示模式"
-              className="inline-flex items-center rounded-xl p-1 gap-0.5"
+              className="inline-flex items-center rounded-xl p-0.5 lg:p-1 gap-0.5"
               style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}
             >
               {(
                 [
-                  { id: "bilingual", label: "中英双语" },
-                  { id: "en", label: "仅看英文" },
-                  { id: "hidden", label: "盲听" },
+                  { id: "bilingual", label: "双语", desktopLabel: "中英双语" },
+                  { id: "en", label: "英文", desktopLabel: "仅看英文" },
+                  { id: "hidden", label: "盲听", desktopLabel: "盲听" },
                 ] as const
               ).map((item) => {
                 const active = subMode === item.id;
@@ -534,21 +549,22 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                     role="tab"
                     aria-selected={active}
                     onClick={() => setSubMode(item.id)}
-                    className="rounded-lg px-2.5 py-1 text-xs font-medium transition-all cursor-pointer"
+                    className="rounded-lg px-2 py-1 lg:px-2.5 text-xs font-medium transition-all cursor-pointer"
                     style={
                       active
                         ? { background: c.card, color: c.fg, boxShadow: "0 1px 2px rgba(15,23,42,0.06)" }
                         : { color: c.fgMuted }
                     }
                   >
-                    {item.label}
+                    <span className="lg:hidden">{item.label}</span>
+                    <span className="hidden lg:inline">{item.desktopLabel}</span>
                   </button>
                 );
               })}
             </div>
 
             {shows.length > 1 && (
-              <div className="hidden sm:flex items-center gap-1">
+              <div className="hidden lg:flex items-center gap-1">
                 <Button c={c} variant="ghost" disabled={!prevShow} onClick={() => prevShow && void selectShow(prevShow)}>
                   上一集
                 </Button>
@@ -563,7 +579,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
       {statusMessage && (
         <p
-          className="rounded-xl px-4 py-2.5 text-sm"
+          className="shrink-0 rounded-xl px-4 py-2 text-xs lg:text-sm"
           style={{ background: c.accentDim, color: c.accent }}
         >
           {statusMessage}
@@ -572,17 +588,18 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
       {videoSrc ? (
         /* Main Player + Transcript Studio */
-        <div className="grid gap-5 lg:grid-cols-[1.55fr_1fr] items-stretch">
-        {/* Left: Video Player + Current Sentence Focus + Transport Dock */}
-        <div className="flex flex-col gap-3.5 min-w-0">
+        <div className="flex-1 min-h-0 flex flex-col gap-2 lg:grid lg:gap-5 lg:grid-cols-[1.55fr_1fr] lg:items-stretch">
+        {/* Top (Mobile) / Left (Desktop): Pinned Video Player + Transport Controls */}
+        <div className="shrink-0 flex flex-col gap-2 lg:gap-3.5 min-w-0">
           <Card c={c} className="overflow-hidden">
             <div
-              className="relative w-full overflow-hidden flex items-center justify-center bg-black"
+              className="relative w-full overflow-hidden flex items-center justify-center bg-black max-h-[29dvh] sm:max-h-[34dvh] lg:max-h-none"
               style={{ aspectRatio: videoAspect }}
             >
               <video
                 ref={videoRef}
                 preload="auto"
+                playsInline
                 src={videoSrc}
                 controls
                 onLoadedMetadata={(e) => {
@@ -608,12 +625,12 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 style={{ objectFit: cropBottom > 0 ? "cover" : "contain", objectPosition: "center top" }}
               />
               {activeCue && subMode !== "hidden" && (
-                <div className="pointer-events-none absolute inset-x-4 bottom-12 flex flex-col items-center text-center gap-1">
-                  <span className="rounded-lg bg-black/80 px-3 py-1 text-sm md:text-base font-semibold text-white">
+                <div className="pointer-events-none absolute inset-x-3 lg:inset-x-4 bottom-10 lg:bottom-12 flex flex-col items-center text-center gap-0.5 lg:gap-1">
+                  <span className="rounded-lg bg-black/80 px-2.5 py-0.5 lg:px-3 lg:py-1 text-xs sm:text-sm md:text-base font-semibold text-white">
                     {activeCue.en}
                   </span>
                   {subMode === "bilingual" && activeCue.zh && (
-                    <span className="rounded-md bg-black/75 px-2.5 py-0.5 text-xs text-slate-200">
+                    <span className="rounded-md bg-black/75 px-2 py-0.5 text-[11px] lg:text-xs text-slate-200">
                       {activeCue.zh}
                     </span>
                   )}
@@ -622,8 +639,52 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             </div>
           </Card>
 
-          {/* Current Sentence Spotlight + Transport & Shadowing Dock */}
-          <Card c={c} className="p-4 md:p-5 space-y-3.5">
+          {/* Compact Mobile Transport Bar (keeps transcript tall & video pinned) */}
+          <div className="flex lg:hidden items-center gap-1.5 overflow-x-auto zen-no-scrollbar py-0.5">
+            <Button c={c} variant="secondary" disabled={!cues.length} onClick={() => stepCue(-1)}>
+              上一句
+            </Button>
+            <Button c={c} variant="secondary" disabled={!cues.length} onClick={() => stepCue(0)}>
+              重听
+            </Button>
+            <Button c={c} variant="secondary" disabled={!cues.length} onClick={() => stepCue(1)}>
+              下一句
+            </Button>
+            <Button
+              c={c}
+              variant="ghost"
+              onClick={() => setSpeed((s) => SPEEDS[(SPEEDS.indexOf(s) + 1) % SPEEDS.length])}
+            >
+              {speed}x
+            </Button>
+            <Button
+              c={c}
+              variant={loopSentence ? "primary" : "secondary"}
+              disabled={!cues.length}
+              onClick={() => {
+                const next = !loopSentence;
+                setLoopSentence(next);
+                if (next && activeCue) setLockedCue(activeCue);
+              }}
+            >
+              {loopSentence ? "循环 ✓" : "循环"}
+            </Button>
+            <Button
+              c={c}
+              variant={recording ? "danger" : "secondary"}
+              onClick={() => void toggleShadowRecord()}
+            >
+              {recording ? "停止" : "跟读"}
+            </Button>
+            {myRecordingUrl && (
+              <Button c={c} variant="primary" onClick={playShadowComparison}>
+                对比
+              </Button>
+            )}
+          </div>
+
+          {/* Desktop Spotlight + Transport & Shadowing Dock */}
+          <Card c={c} className="hidden lg:block p-5 space-y-3.5">
             {cues.length > 0 && (
               <div
                 className="rounded-xl px-4 py-3 flex items-start justify-between gap-3"
@@ -733,8 +794,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           </Card>
         </div>
 
-        {/* Right: Interactive Subtitle Transcript / Cloze Dictation */}
-        <Card c={c} className="flex flex-col h-[500px] lg:h-[620px]">
+        {/* Bottom (Mobile) / Right (Desktop): Independent Scrolling Transcript / Cloze */}
+        <Card c={c} className="flex flex-col flex-1 min-h-0 lg:flex-none lg:h-[620px]">
           <div
             className="px-4 py-3 border-b flex items-center justify-between gap-2"
             style={{ borderColor: c.borderSub }}
@@ -860,7 +921,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
               )}
             </div>
           ) : (
-            <div className="flex-1 overflow-y-auto p-3 space-y-1.5">
+            <div ref={transcriptScrollRef} className="flex-1 min-h-0 overflow-y-auto p-3 space-y-1.5">
             {cues.length === 0 ? (
               <div className="h-full grid place-items-center text-center px-4">
                 <p className="text-sm" style={{ color: c.fgMuted }}>

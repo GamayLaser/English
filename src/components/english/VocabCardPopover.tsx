@@ -2,7 +2,7 @@ import { memo, useMemo, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { tokenizeVocabMatches, type VocabMatcher } from "../../features/vocab/vocabMatcher";
-import { getCardImageUrl, prefetchCardImage, speakVocabText } from "../../features/vocab/vocabStore";
+import { getCardImageUrl, prefetchCardImage } from "../../features/vocab/vocabStore";
 import type { ThemeColors } from "../../types";
 
 export type VocabCardAnchor = {
@@ -22,7 +22,7 @@ export function placeVocabCard(
   if (selection && !selection.isCollapsed && selection.toString().trim().length > 0) return null;
   event.stopPropagation();
   const rect = event.currentTarget.getBoundingClientRect();
-  const cardWidth = 304;
+  const cardWidth = 280;
   const x = Math.min(
     Math.max(cardWidth / 2 + 12, rect.left + rect.width / 2),
     window.innerWidth - cardWidth / 2 - 12,
@@ -101,56 +101,60 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
     <>
       <div className="fixed inset-0 z-[55]" onClick={onClose} aria-hidden="true" />
       <div
-        className={`fixed z-[60] w-[304px] max-h-[82vh] overflow-y-auto -translate-x-1/2 rounded-2xl p-4 zen-card zen-modal space-y-3 ${card.above ? "-translate-y-full" : ""}`}
+        className={`fixed z-[60] w-[280px] max-h-[82vh] overflow-y-auto -translate-x-1/2 rounded-2xl p-3.5 zen-card zen-modal space-y-2.5 ${card.above ? "-translate-y-full" : ""}`}
         style={{ left: card.x, top: card.y }}
       >
-        <div className="flex items-center justify-between gap-2">
-          <span
-            className="rounded-md px-2 py-0.5 text-[11px] font-semibold"
-            style={{ background: "var(--bg-subtle)", color: "var(--text-muted)" }}
+        <div className="flex items-center justify-end gap-1.5">
+          <button
+            type="button"
+            onClick={() => onToggleBookmark(card.entry, card.contextSentence)}
+            className="grid size-7 place-items-center rounded-lg cursor-pointer transition-colors"
+            style={{
+              background: bookmarked ? c.accentDim : "var(--bg-subtle)",
+              color: bookmarked ? c.accent : c.fgMuted,
+            }}
+            title={bookmarked ? "取消收藏" : "收藏"}
+            aria-label={bookmarked ? "取消收藏" : "收藏"}
           >
-            {card.entry.topic || "词卡联动"}
-          </span>
-          <div className="flex items-center gap-1">
-            <button
-              type="button"
-              onClick={() => onToggleBookmark(card.entry, card.contextSentence)}
-              className="rounded-lg px-2 py-1 text-xs font-medium cursor-pointer"
-              style={{
-                background: bookmarked ? c.accentDim : "var(--bg-subtle)",
-                color: bookmarked ? c.accent : c.fgMuted,
-              }}
-            >
-              {bookmarked ? "已收藏 ★" : "收藏"}
-            </button>
-            <button
-              type="button"
-              onClick={() => onToggleMastered(card.entry.id)}
-              className="rounded-lg px-2 py-1 text-xs font-medium cursor-pointer"
-              style={{
-                background: mastered ? c.successDim : "var(--bg-subtle)",
-                color: mastered ? c.success : c.fgMuted,
-              }}
-            >
-              {mastered ? "已掌握 ✓" : "掌握"}
-            </button>
-            <button
-              type="button"
-              onClick={onClose}
-              className="rounded-lg px-1.5 py-1 text-xs cursor-pointer"
-              style={{ color: c.fgMuted }}
-              aria-label="关闭单词卡片"
-            >
-              ✕
-            </button>
-          </div>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill={bookmarked ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            onClick={() => onToggleMastered(card.entry.id)}
+            className="grid size-7 place-items-center rounded-lg cursor-pointer transition-colors"
+            style={{
+              background: mastered ? c.successDim : "var(--bg-subtle)",
+              color: mastered ? c.success : c.fgMuted,
+            }}
+            title={mastered ? "取消已掌握" : "标记已掌握"}
+            aria-label={mastered ? "取消已掌握" : "标记已掌握"}
+          >
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            onClick={onClose}
+            className="grid size-7 place-items-center rounded-lg cursor-pointer transition-colors"
+            style={{ background: "var(--bg-subtle)", color: c.fgMuted }}
+            aria-label="关闭单词卡片"
+            title="关闭"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
         </div>
 
         {imgOk && card.entry.entryType !== "sentence" && (
           <div className="w-full aspect-[4/3] overflow-hidden rounded-xl flex items-center justify-center">
             <img
               src={getCardImageUrl(card.entry, cdnBaseUrl)}
-              alt={card.entry.word}
+              alt={card.entry.definition || card.entry.word}
               decoding="async"
               fetchPriority="high"
               className="vocab-card-img"
@@ -159,41 +163,13 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
           </div>
         )}
 
-        <div className="space-y-1.5">
-          <div className="flex items-center justify-between gap-2">
-            <h4 className="text-lg font-bold leading-snug" style={{ color: "var(--text-primary)" }} lang="en">
-              {card.entry.word}
-            </h4>
-            <button
-              type="button"
-              onClick={() => speakVocabText(card.entry.audioText || card.entry.word, 0.95)}
-              className="shrink-0 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer"
-              style={{ background: c.accentDim, color: c.accent }}
-            >
-              朗读
-            </button>
-          </div>
-          <div className="flex items-baseline gap-2 text-sm">
-            {card.entry.pos && (
-              <span
-                className="shrink-0 rounded px-1.5 py-0.5 text-[11px] font-semibold"
-                style={{ background: c.accentDim, color: c.accent }}
-              >
-                {card.entry.pos}
-              </span>
-            )}
-            <span style={{ color: "var(--text-secondary)" }}>{card.entry.definition}</span>
-          </div>
-          {card.entry.sentence && (
-            <p
-              className="rounded-xl px-3 py-2 text-xs leading-relaxed mt-1"
-              style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
-              lang="en"
-            >
-              {card.entry.sentence}
-            </p>
-          )}
-        </div>
+        <p
+          className="text-sm leading-relaxed text-center px-1"
+          style={{ color: "var(--text-primary)" }}
+          lang="en"
+        >
+          {card.entry.definition}
+        </p>
       </div>
     </>
   );
