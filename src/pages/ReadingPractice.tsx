@@ -116,7 +116,6 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
         }
       }}
       className={`select-text group relative ${isActiveCue ? "novel-cue-active" : ""}`}
-      style={isActiveCue ? { background: c.accentDim, borderRadius: 6 } : undefined}
     >
       <p
         ref={activeLineRef}
@@ -134,6 +133,10 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
           lineHeight,
         }}
       >
+        <span
+          className="zen-cue-text"
+          style={isActiveCue ? { background: c.accentDim } : undefined}
+        >
         {segments.map((segment, index) => {
           const startIndex = paragraph.text.indexOf(segment.text, sourceCursor);
           sourceCursor = startIndex + segment.text.length;
@@ -185,6 +188,7 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
             </span>
           );
         })}
+        </span>
       </p>
     </div>
   );
@@ -450,6 +454,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   }, []);
 
   const syncCueFromPlayer = useCallback((player: HTMLAudioElement) => {
+    if (!hasChapterAudioRef.current || !seekArmedRef.current) return;
     const currentChapter = chapterRef.current;
     const cues = currentChapter?.cues;
     if (!cues?.length) return;
@@ -871,7 +876,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       const rendered = chapterRenderedParagraphs.get(paragraph.id);
       const cue = chapter?.cues?.[paragraphIndex];
       const hasCue = Boolean(chapter?.audioUrl && cue);
-      const isActiveCue = hasCue && activeCueIndex === paragraphIndex;
+      const isActiveCue = hasCue && (playingAudio || hasChapterAudio || seekArmed) && activeCueIndex === paragraphIndex;
       return (
         <NovelParagraphItem
           key={paragraph.id}
@@ -1152,11 +1157,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     <div
       className={
         immersive
-          ? `fixed inset-0 z-40 flex min-h-0 items-stretch justify-center overflow-hidden px-2.5 py-2.5 sm:px-6 sm:py-3.5 lg:py-4 ${
-              dualPage && !pcDockCollapsed ? "lg:pl-[7.5rem] lg:pr-5" : "lg:px-8"
+          ? `fixed inset-0 z-40 flex min-h-0 items-stretch justify-center overflow-hidden px-1.5 py-2 sm:px-4 sm:py-3 lg:py-4 ${
+              !pcDockCollapsed ? "lg:pl-[6.75rem] lg:pr-3" : "lg:px-4"
             }`
-          : `zen-page-enter -mx-4 -my-5 flex min-h-0 items-stretch justify-center overflow-hidden px-3 md:-mx-7 md:-my-6 md:px-6 h-[calc(100dvh-3.5rem)] py-3 md:py-4 ${
-              dualPage && !pcDockCollapsed ? "lg:pl-[7.5rem] lg:pr-5" : ""
+          : `zen-page-enter -mx-4 -my-5 flex min-h-0 items-stretch justify-center overflow-hidden px-1.5 sm:px-3 md:-mx-7 md:-my-6 md:px-4 h-[calc(100dvh-3.5rem)] py-2.5 md:py-3.5 ${
+              !pcDockCollapsed ? "lg:pl-[6.75rem] lg:pr-3" : "lg:px-4"
             }`
       }
       style={immersive ? { background: "var(--bg-canvas)" } : undefined}
@@ -1165,10 +1170,10 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         ref={spreadCardRef}
         className={`relative min-h-0 w-full self-stretch ${
           dualPage
-            ? "max-w-3xl lg:max-w-[1576px]"
+            ? "max-w-5xl lg:max-w-[1720px]"
             : immersive
-              ? "lg:max-w-[min(64rem,calc(100%-14rem))]"
-              : "max-w-3xl"
+              ? "max-w-5xl lg:max-w-[min(74rem,calc(100%-8.5rem))]"
+              : "max-w-5xl"
         }`}
       >
         <div
@@ -1201,7 +1206,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                   )}
                   {/* Book top running headers */}
                   <div
-                    className="relative z-10 shrink-0 grid grid-cols-2 gap-16 px-8 lg:px-11 pt-3 pb-0.5 text-[10px] tracking-[0.14em] uppercase opacity-50 select-none"
+                    className="relative z-10 shrink-0 grid grid-cols-2 gap-12 px-5 lg:px-7 pt-3 pb-0.5 text-[10px] tracking-[0.14em] uppercase opacity-50 select-none"
                     style={{ color: c.fgMuted }}
                   >
                     <span className="truncate">RIVER STREET · {volumeLabel}</span>
@@ -1215,7 +1220,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
               <div
                 ref={spreadViewportRef}
                 className={`relative z-10 min-h-0 flex-1 ${
-                  dualSpreadActive ? "overflow-hidden mx-6 my-2 lg:mx-9 lg:my-2.5" : "overflow-y-auto px-6 py-8 sm:px-10"
+                  dualSpreadActive ? "overflow-hidden mx-3.5 my-2 lg:mx-5 lg:my-2.5" : "overflow-y-auto px-3.5 py-5 sm:px-7 sm:py-7"
                 }`}
               >
                 <div
@@ -1285,7 +1290,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
             </div>
           ) : (
             <div ref={articleScrollRef} onWheel={pauseAutoScroll} onTouchMove={pauseAutoScroll} className="min-h-0 flex-1 overflow-y-auto">
-              <article className={immersive ? "px-5 py-5 sm:px-9 sm:py-6" : "px-6 py-8 sm:px-12 sm:py-10"}>
+              <article className={immersive ? "px-3.5 py-4 sm:px-7 sm:py-5" : "px-3.5 py-5 sm:px-7 sm:py-7"}>
                 {chapterHeader}
                 <div className={immersive ? "space-y-3" : "space-y-3.5"}>{renderParagraphList(paragraphs)}</div>
                 {renderChapterEndFooter()}

@@ -1095,3 +1095,12 @@ html.dark .novel-vocab-hit:hover {
   text-decoration-color: rgba(230, 162, 60, 0.6);
   background-color: var(--accent-soft);
 }
+
+/* ── Inline cue highlight with symmetrical left/right padding on every wrapped line ── */
+.zen-cue-text {
+  display: inline;
+  padding: 2px 8px;
+  border-radius: 6px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}

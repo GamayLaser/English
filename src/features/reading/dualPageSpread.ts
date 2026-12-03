@@ -2,7 +2,7 @@ import { useEffect, useState, type Dispatch, type RefObject, type SetStateAction
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 
 /** 双页分栏中间书脊间隙（与小说阅读一致） */
-export const DUAL_GAP_TARGET = 68;
+export const DUAL_GAP_TARGET = 48;
 const DUAL_PAGE_KEY = "english:dual-page-v1";
 
 /** Wide screens start in the book spread. A saved choice wins over the default. */
