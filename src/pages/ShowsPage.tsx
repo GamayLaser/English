@@ -129,7 +129,7 @@ const TranscriptRow = memo(function TranscriptRow({
         {subMode === "bilingual" && cue.zh && (
           <p
             className="leading-snug"
-            style={{ color: c.fgMuted, fontSize: `${Math.max(13, fontSize - 6)}px` }}
+            style={{ color: c.fgMuted, fontSize: `${Math.max(11, fontSize - 8)}px` }}
           >
             {cue.zh}
           </p>
@@ -732,7 +732,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   {subMode === "bilingual" && activeCue.zh && (
                     <span
                       className={`px-1 text-slate-100 leading-snug ${
-                        anyFullscreen ? "text-sm sm:text-base" : "text-[11px] lg:text-xs"
+                        anyFullscreen ? "text-xs sm:text-sm" : "text-[10px] lg:text-[11px]"
                       }`}
                       style={{ textShadow: "0 1px 3px rgba(0,0,0,0.95), 0 0 8px rgba(0,0,0,0.85)" }}
                     >

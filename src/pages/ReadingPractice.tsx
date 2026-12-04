@@ -974,7 +974,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
               <p
                 data-reading-zh
                 className="mt-1 select-none text-left leading-relaxed"
-                style={{ color: c.fgMuted, fontSize: `${Math.max(13, fontStyle.size - 5)}px` }}
+                style={{ color: c.fgMuted, fontSize: `${Math.max(11, fontStyle.size - 7)}px` }}
               >
                 {zh}
               </p>
@@ -1014,7 +1014,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
             <p
               data-reading-zh
               className="mt-1 select-none text-left leading-relaxed"
-              style={{ color: c.fgMuted, fontSize: `${Math.max(13, fontStyle.size - 5)}px` }}
+              style={{ color: c.fgMuted, fontSize: `${Math.max(11, fontStyle.size - 7)}px` }}
             >
               {zh}
             </p>

@@ -130,7 +130,7 @@ const PodcastCueRow = memo(function PodcastCueRow({
           className="mt-1 select-none text-left leading-relaxed"
           style={{
             color: c.fgMuted,
-            fontSize: `${Math.max(13, fontSize - 4)}px`,
+            fontSize: `${Math.max(12, fontSize - 6)}px`,
           }}
         >
           {zhText}
