@@ -1,3 +1,4 @@
+import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
@@ -183,6 +184,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   const videoStageRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
+  useStudyActivity({ module: "shows", contentId: activeShowIdRef.current || videoSrc, title: activeTitle, enabled: Boolean(videoSrc), background: audioOnlyMode, media: () => videoRef.current });
   const transcriptScrollRef = useRef<HTMLDivElement | null>(null);
   const activeLineRef = useRef<HTMLDivElement | null>(null);
   const toolsDrawerRef = useRef<HTMLDivElement | null>(null);

@@ -1,3 +1,5 @@
+import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
+import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router";
 import { AutoAdvance, DiffFeedbackCard } from "../components/english/DiffFeedbackCard";
@@ -80,6 +82,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const [sourceFilter, setSourceFilter] = useState<PracticeSourceFilter>("smart");
   const answerInputRef = useRef<HTMLTextAreaElement>(null);
   const current = questions[index];
+  useStudyActivity({ module: "translation", contentId: current?.sentence.id ?? "", title: current?.sentence.en ?? "", enabled: Boolean(answer.trim()) });
 
   useEffect(() => {
     if (!wrongIdParam) return;
@@ -134,9 +137,13 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     }
     setBusy(true);
     setMessage("");
+    const owner = captureLearningOwner();
     try {
       const result: Evaluation = await evaluateTranslation({ settings, question: current, answer });
-      const attempt = { question: current, answer, evaluation: result, completedAt: Date.now() };
+      if (!isLearningOwnerCurrent(owner)) return;
+      const attempt = { question: current, answer, evaluation: result, completedAt: Date.now(), learningEventId: crypto.randomUUID() };
+      recordLearningAssessment({ id: attempt.learningEventId, module: "translation", contentId: current.sentence.id, title: current.sentence.en,
+        occurredAt: attempt.completedAt, score: result.score, verdict: result.verdict, details: { prompt: current.direction === "en2zh" ? current.sentence.en : current.sentence.zh, answer, feedback: result.feedback, kind: current.kind } }, owner);
       replacePractice({ ...practice, attempts: [...attempts, attempt].slice(-50), evaluation: result });
       recordSentenceAttempt(current.sentence.id, result.score, attempt.completedAt);
       const isChunkItem = current.sentence.id.startsWith("chunk:");

@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from "react";
+import { useStudyActivity } from "../features/learning/useStudyActivity";
+import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
 import { Link } from "react-router";
 import { EnglishButton, EnglishEmptyState, EnglishPageHeader } from "../components/english/EnglishUi";
 import { loadAiSettings } from "../features/english/aiSettings";
@@ -13,6 +15,7 @@ import {
   saveLastListeningArticle,
   saveListeningDraft,
   saveListeningEvaluation,
+  saveListeningReport,
 } from "../features/listening/listeningProgress";
 import type { ThemeColors } from "../types";
 import Card from "../components/ui/Card";
@@ -61,6 +64,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   const [instantChecked, setInstantChecked] = useState(false);
   const [message, setMessage] = useState("");
   const speechPlayingRef = useRef(false);
+  useStudyActivity({ module: "listening", contentId: article?.id ?? "", title: article?.title ?? "", enabled: playing || Boolean(progress.draft.trim()) });
   const refs = useRef<Array<HTMLInputElement | null>>([]);
   const spaceToggleRef = useRef<() => boolean>(() => false);
 
@@ -159,13 +163,15 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
     const settings = loadAiSettings();
 
     setBusy(true);
+    const owner = captureLearningOwner();
     try {
-      setProgress(
-        saveListeningEvaluation(
-          article.id,
-          await evaluateListening({ settings, article, dictation: words.filter(Boolean).join(" ") }),
-        ),
-      );
+      const evaluation = await evaluateListening({ settings, article, dictation: words.filter(Boolean).join(" ") });
+      if (!isLearningOwnerCurrent(owner)) return;
+      const next = saveListeningEvaluation(article.id, evaluation);
+      setProgress(next); saveListeningReport(article, next);
+      recordLearningAssessment({ id: next.learning!.id, module: "listening", contentId: article.id, title: article.title,
+        occurredAt: next.learning!.at!, score: next.learning!.firstScore!, verdict: next.learning!.firstScore! >= 60 ? "acceptable" : "needs_improvement",
+        details: { prompt: article.content, answer: words.filter(Boolean).join(" "), feedback: "feedback" in evaluation ? String(evaluation.feedback) : "" } }, owner);
     } catch (error) {
       setMessage(error instanceof Error ? error.message : "评分失败，请重试。");
     } finally {

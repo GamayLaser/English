@@ -8,6 +8,7 @@ import { api } from "../lib/api";
 import { buildTheme } from "../theme/palette";
 import type { Theme } from "../types";
 import AppShell from "./AppShell";
+import { setLearningUser } from "../features/learning/learningStore";
 
 const TodayPage = lazy(() => import("../pages/TodayPage"));
 const ShowsPage = lazy(() => import("../pages/ShowsPage"));
@@ -47,7 +48,7 @@ function StorageGate({ ready }: { ready: boolean }) {
 export default function App() {
   const [storageMode, setStorageMode] = useState<WorkspaceStorageMode | "loading">(() => {
     primeLocalWorkspaceStorage();
-    return "local";
+    return "loading";
   });
   const [user, setUser] = useState<UserProfile | null>(null);
   const [theme, setTheme] = useState<Theme>(() => {
@@ -92,7 +93,7 @@ export default function App() {
       setMediaBaseUrl(health?.mediaCdnUrl || "");
       setCardsBaseUrl(health?.cardsCdnUrl || "");
       const mode = await activatePrivateWorkspaceStorage(namespace);
-      if (active) setStorageMode(mode);
+      if (active) { setLearningUser(me?.user?.id ?? null); setStorageMode(mode); }
     })();
     return () => {
       active = false;
@@ -100,19 +101,23 @@ export default function App() {
   }, []);
 
   async function handleAuthenticated(nextUser: UserProfile) {
+    setLearningUser(undefined);
     setUser(nextUser);
     setStorageMode("loading");
     const mode = await activatePrivateWorkspaceStorage(nextUser.id);
+    setLearningUser(nextUser.id);
     setStorageMode(mode);
   }
 
   async function handleLogout() {
+    setLearningUser(undefined);
     try {
       await api.auth.logout();
     } catch {}
     setUser(null);
     setStorageMode("loading");
     const mode = await activatePrivateWorkspaceStorage("dev-user");
+    setLearningUser(null);
     setStorageMode(mode);
   }
 

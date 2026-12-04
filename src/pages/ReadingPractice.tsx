@@ -1,5 +1,6 @@
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject, type ReactNode } from "react";
 import { createPortal } from "react-dom";
+import { useStudyActivity } from "../features/learning/useStudyActivity";
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishButton, EnglishEmptyState } from "../components/english/EnglishUi";
 import { addUserChunk } from "../features/chunks/chunksStore";
@@ -212,6 +213,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     readCachedLastChapter(loadLastNovelChapterId() || DEFAULT_NOVEL_CHAPTER_ID) ? "ready" : "loading",
   );
   const [chapterRetry, setChapterRetry] = useState(0);
+  useStudyActivity({ module: "novel", contentId: chapter?.id ?? "", title: chapter?.title ?? "", enabled: chapterState === "ready" });
 
   const [fontIdx, setFontIdx] = useState(loadNovelFontIdx);
   const [dualPage, setDualPage] = useState(loadDualPagePreference);

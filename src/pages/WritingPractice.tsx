@@ -1,3 +1,5 @@
+import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
+import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { EnglishButton, EnglishEmptyState, EnglishPageHeader } from "../components/english/EnglishUi";
 import { Modal } from "../components/ui";
@@ -6,7 +8,7 @@ import { speakVocabText } from "../features/vocab/vocabStore";
 import { loadAiSettings } from "../features/english/aiSettings";
 import type { WritingTopic } from "../features/english/types";
 import { loadWritingTopics } from "../features/writing/writingLibrary";
-import { completeWritingGroup, loadLastWritingTopic, loadWritingProgress, saveLastWritingTopic, saveWritingDraft, saveWritingEvaluation, type WritingProgress } from "../features/writing/writingProgress";
+import { saveWritingReport, completeWritingGroup, loadLastWritingTopic, loadWritingProgress, saveLastWritingTopic, saveWritingDraft, saveWritingEvaluation, type WritingProgress } from "../features/writing/writingProgress";
 import { evaluateWriting } from "../features/writing/writingEvaluator";
 import type { ThemeColors } from "../types";
 import Card from "../components/ui/Card";
@@ -30,6 +32,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
   const [topicModalOpen, setTopicModalOpen] = useState(false);
   const [chunkMode, setChunkMode] = useState(false);
   const draftInputRef = useRef<HTMLTextAreaElement>(null);
+  useStudyActivity({ module: "writing", contentId: topic?.id ?? "", title: topic?.title ?? "", enabled: Boolean(progress.draft.trim()) });
 
   useEffect(() => {
     if (!topic) return;
@@ -81,6 +84,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
     const settings = loadAiSettings();
     setBusy(true);
     setMessage("");
+    const owner = captureLearningOwner();
     const scoredTopic = chunkMode
       ? {
           ...topic,
@@ -91,7 +95,14 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
         }
       : topic;
     try {
-      setProgress(saveWritingEvaluation(topic.id, await evaluateWriting({ settings, topic: scoredTopic, draft: progress.draft })));
+      const evaluation = await evaluateWriting({ settings, topic: scoredTopic, draft: progress.draft });
+      if (!isLearningOwnerCurrent(owner)) return;
+      const next = saveWritingEvaluation(topic.id, evaluation);
+      setProgress(next);
+      saveWritingReport({ topic, draft: next.draft, evaluation, completedAt: Date.now(), learningEventId: next.learning?.id, learningAt: next.learning?.at, learningScore: next.learning?.firstScore });
+      recordLearningAssessment({ id: next.learning!.id, module: "writing", contentId: topic.id, title: topic.title,
+        occurredAt: next.learning!.at!, score: next.learning!.firstScore!, verdict: next.learning!.firstScore! >= 60 ? "acceptable" : "needs_improvement",
+        details: { prompt: scoredTopic.prompt, answer: next.draft, feedback: evaluation.feedback } }, owner);
     } catch (error) {
       setMessage(error instanceof Error ? error.message : "评分失败，请重试。");
     } finally {

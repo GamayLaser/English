@@ -1,4 +1,4 @@
-import { boolean, datetime, index, int, longtext, mysqlEnum, mysqlTable, uniqueIndex, varchar } from "drizzle-orm/mysql-core";
+import { bigint, boolean, datetime, index, int, longtext, mysqlEnum, mysqlTable, primaryKey, uniqueIndex, varchar } from "drizzle-orm/mysql-core";
 
 export const users = mysqlTable(
   "users",
@@ -72,3 +72,17 @@ export const aiUsageLogs = mysqlTable(
   },
   (table) => [index("ai_usage_logs_user_created_idx").on(table.userId, table.createdAt)],
 );
+
+export const learningEvents = mysqlTable("learning_events", {
+  id: varchar("id", { length: 96 }).notNull(),
+  userId: varchar("user_id", { length: 64 }).notNull().references(() => users.id, { onDelete: "cascade" }),
+  kind: varchar("kind", { length: 16 }).notNull(),
+  module: varchar("module", { length: 24 }).notNull(),
+  contentId: varchar("content_id", { length: 255 }).notNull(),
+  title: varchar("title", { length: 255 }).notNull(),
+  occurredAt: bigint("occurred_at", { mode: "number" }).notNull(),
+  endedAt: bigint("ended_at", { mode: "number" }),
+  score: int("score"),
+  verdict: varchar("verdict", { length: 32 }),
+  details: longtext("details"),
+}, table => [primaryKey({ columns: [table.userId, table.id] }), index("learning_events_user_time_idx").on(table.userId, table.occurredAt)]);

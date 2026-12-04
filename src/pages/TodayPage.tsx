@@ -1,8 +1,7 @@
+import HomeLearningOverview from "../features/learning/HomeLearningOverview";
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router";
-import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { Button, Card, Modal } from "../components/ui";
-import { loadReports, loadWrongBook } from "../features/english/storage";
 import {
   restoreUserChunk,
   getDueUserChunks,
@@ -12,47 +11,8 @@ import {
   toggleUserChunkMastered,
   type UserChunk,
 } from "../features/chunks/chunksStore";
-import { hasPlaybackUpdatedSince } from "../features/media/playbackProgress";
-import { loadTodayModules } from "../features/persistence/todayActivity";
-import { loadListeningReports } from "../features/listening/listeningProgress";
-import { loadReadingReports } from "../features/reading/readingProgress";
-import { loadVocabProgress, speakVocabText } from "../features/vocab/vocabStore";
-import { loadWritingReports } from "../features/writing/writingProgress";
-import { hueDimOf, hueOf } from "../theme/palette";
+import { speakVocabText } from "../features/vocab/vocabStore";
 import type { ThemeColors } from "../types";
-
-const SURVIVAL_PHRASES = [
-  {
-    en: "Sorry, I didn't catch that.",
-    zh: "抱歉，我没听清。",
-    tip: "没听懂老外说话时最自然的回应",
-  },
-  {
-    en: "Could you speak a bit slower?",
-    zh: "能说慢一点吗？",
-    tip: "礼貌请求对方放慢语速",
-  },
-  {
-    en: "What does that mean?",
-    zh: "那是什么意思？",
-    tip: "遇到生词或听不懂的表达直接问",
-  },
-  {
-    en: "That makes sense.",
-    zh: "有道理 / 原来如此。",
-    tip: "美剧高频接话词，表示听懂并认同",
-  },
-  {
-    en: "I'm still learning English.",
-    zh: "我还在学英语。",
-    tip: "开场白神器，老外听完会自动放慢语速",
-  },
-  {
-    en: "Sounds good to me!",
-    zh: "听起来不错 / 就这么定了！",
-    tip: "日常答应邀约或方案的万能回答",
-  },
-] as const;
 
 function SpeakerIcon() {
   return (
@@ -80,10 +40,8 @@ export default function TodayPage({ c }: { c: ThemeColors }) {
   }, []);
 
   void tick;
-  const vocab = loadVocabProgress();
   const chunks = loadUserChunks();
   const dueChunks = getDueUserChunks();
-  const wrongPending = loadWrongBook().filter((item) => item.lastVerdict !== "acceptable").length;
 
   function startChunkReview() {
     const list = dueChunks.length > 0 ? dueChunks : chunks.filter((ch) => !ch.mastered);
@@ -95,191 +53,9 @@ export default function TodayPage({ c }: { c: ThemeColors }) {
   }
 
   const activeReviewChunk = reviewQueue[reviewIdx] ?? null;
-  const startOfToday = new Date();
-  startOfToday.setHours(0, 0, 0, 0);
-  const todayStart = startOfToday.getTime();
-  const todayModules = loadTodayModules();
-  const stepDone = {
-    vocab: todayModules.has("vocab"),
-    listen: hasPlaybackUpdatedSince(todayStart),
-    output: todayModules.has("output") || [
-      ...loadReports().map((item) => item.createdAt),
-      ...loadReadingReports().map((item) => item.completedAt),
-      ...loadListeningReports().map((item) => item.completedAt),
-      ...loadWritingReports().map((item) => item.completedAt),
-    ].some((time) => time >= todayStart),
-  };
-  const totalSessions =
-    loadReports().length +
-    loadReadingReports().length +
-    loadListeningReports().length +
-    loadWritingReports().length;
-
   return (
     <div className="space-y-5 pb-8 zen-page-enter">
-      <EnglishPageHeader
-        c={c}
-        eyebrow="TODAY'S PLAN"
-        title="今日学习"
-        description="围绕「听懂美剧 + 正常口语交流」设计的每日学习路径，按顺序完成今日训练。"
-        aside={
-          <div className="flex flex-wrap items-center gap-2">
-            <Button c={c} variant="secondary" onClick={() => navigate("/wrongbook")}>
-              待复习错题 ({wrongPending})
-            </Button>
-            <Button c={c} variant="primary" onClick={() => navigate("/words")}>
-              开始今日词卡
-            </Button>
-          </div>
-        }
-      />
-
-      {/* 3-Step Daily Path */}
-      <div className="grid gap-4 md:grid-cols-3">
-        <Card c={c} hover wash={hueDimOf(c, "blue")} className="p-5 flex flex-col justify-between gap-4">
-          <div>
-            <div className="flex items-center justify-between gap-2">
-              <span
-                className="rounded-md px-2 py-0.5 text-[11px] font-semibold tracking-wider"
-                style={{ background: c.accentDim, color: c.accent }}
-              >
-                STEP 1 · 词汇反应
-              </span>
-              <span className="text-xs font-medium zen-tnum" style={{ color: stepDone.vocab ? c.success : c.fgMuted }}>
-                {stepDone.vocab ? "今日已完成" : `已掌握 ${vocab.mastered.size}`}
-              </span>
-            </div>
-            <h3 className="type-title mt-3" style={{ color: c.fg }}>
-              视觉词卡 & 翻卡记忆
-            </h3>
-            <p className="type-secondary mt-1.5 min-h-[40px]" style={{ color: c.fgMuted }}>
-              插画例句记高频词，配合 3D 翻卡巩固记忆反应。
-            </p>
-          </div>
-          <div className="flex flex-wrap gap-2 pt-1">
-            <Button c={c} variant="primary" onClick={() => navigate("/words")}>
-              进入单词卡
-            </Button>
-            <Button c={c} variant="secondary" onClick={() => navigate("/phrases")}>
-              高频词组
-            </Button>
-          </div>
-        </Card>
-
-        <Card c={c} hover wash={hueDimOf(c, "teal")} className="p-5 flex flex-col justify-between gap-4">
-          <div>
-            <div className="flex items-center justify-between gap-2">
-              <span
-                className="rounded-md px-2 py-0.5 text-[11px] font-semibold tracking-wider"
-                style={{ background: hueDimOf(c, "teal"), color: hueOf(c, "teal") }}
-              >
-                STEP 2 · 美剧语流
-              </span>
-              <span className="text-xs font-medium zen-tnum" style={{ color: stepDone.listen ? c.success : c.fgMuted }}>
-                {stepDone.listen ? "今日已完成" : `已收藏 ${vocab.bookmarked.size}`}
-              </span>
-            </div>
-            <h3 className="type-title mt-3" style={{ color: c.fg }}>
-              美剧、播客和情景句子
-            </h3>
-            <p className="type-secondary mt-1.5 min-h-[40px]" style={{ color: c.fgMuted }}>
-              看美剧、听播客，再用情景句子把说法记下来。
-            </p>
-          </div>
-          <div className="flex flex-wrap gap-2 pt-1">
-            <Button c={c} variant="primary" onClick={() => navigate("/shows")}>
-              美剧精听
-            </Button>
-            <Button c={c} variant="secondary" onClick={() => navigate("/podcasts")}>
-              播客
-            </Button>
-            <Button c={c} variant="secondary" onClick={() => navigate("/sentences")}>
-              情景句子
-            </Button>
-          </div>
-        </Card>
-
-        <Card c={c} hover wash={hueDimOf(c, "violet")} className="p-5 flex flex-col justify-between gap-4">
-          <div>
-            <div className="flex items-center justify-between gap-2">
-              <span
-                className="rounded-md px-2 py-0.5 text-[11px] font-semibold tracking-wider"
-                style={{ background: hueDimOf(c, "violet"), color: hueOf(c, "violet") }}
-              >
-                STEP 3 · 输出巩固
-              </span>
-              <span className="text-xs font-medium zen-tnum" style={{ color: stepDone.output ? c.success : c.fgMuted }}>
-                {stepDone.output ? "今日已完成" : `已完成 ${totalSessions} 组`}
-              </span>
-            </div>
-            <h3 className="type-title mt-3" style={{ color: c.fg }}>
-              AI 表达批改 & 错题复习
-            </h3>
-            <p className="type-secondary mt-1.5 min-h-[40px]" style={{ color: c.fgMuted }}>
-              通过汉译英检验输出，错题自动复习。
-            </p>
-          </div>
-          <div className="flex flex-wrap gap-2 pt-1">
-            <Button c={c} variant="primary" onClick={() => navigate("/practice")}>
-              句子翻译
-            </Button>
-            <Button c={c} variant="secondary" onClick={() => navigate("/reading")}>
-              阅读训练
-            </Button>
-          </div>
-        </Card>
-      </div>
-
-      {/* Survival Phrases for Adult Beginners */}
-      <Card c={c}>
-        <div className="p-5 md:p-6">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>
-                SURVIVAL PHRASES
-              </p>
-              <h3 className="type-title mt-1" style={{ color: c.fg }}>
-                零基础交流急救句（点击即听 · 建议跟读）
-              </h3>
-            </div>
-            <Button c={c} variant="ghost" onClick={() => navigate("/sentences")}>
-              查看全部情景句 →
-            </Button>
-          </div>
-
-          <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {SURVIVAL_PHRASES.map((phrase) => (
-              <button
-                key={phrase.en}
-                type="button"
-                onClick={() => speakVocabText(phrase.en, 0.9)}
-                className="group flex flex-col justify-between rounded-xl p-4 text-left transition-all hover:-translate-y-0.5 cursor-pointer"
-                style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}
-              >
-                <div className="flex items-start justify-between gap-3">
-                  <p className="text-[15px] font-semibold leading-snug" style={{ color: "var(--text-primary)" }}>
-                    {phrase.en}
-                  </p>
-                  <span
-                    className="grid size-7 shrink-0 place-items-center rounded-full transition-colors"
-                    style={{ background: c.accentDim, color: c.accent }}
-                  >
-                    <SpeakerIcon />
-                  </span>
-                </div>
-                <div className="mt-2.5">
-                  <p className="text-[13.5px] font-medium" style={{ color: "var(--text-secondary)" }}>
-                    {phrase.zh}
-                  </p>
-                  <p className="mt-1 text-[11.5px]" style={{ color: "var(--text-muted)" }}>
-                    {phrase.tip}
-                  </p>
-                </div>
-              </button>
-            ))}
-          </div>
-        </div>
-      </Card>
+      <HomeLearningOverview c={c} />
 
       {/* Unified Personal Chunks (my_chunks) */}
       <Card c={c}>

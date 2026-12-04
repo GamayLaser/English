@@ -64,6 +64,23 @@ CREATE TABLE IF NOT EXISTS ai_usage_logs (
   KEY ai_usage_logs_user_created_idx (user_id, created_at),
   CONSTRAINT ai_usage_logs_user_fk FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE SET NULL
 );
+
+CREATE TABLE IF NOT EXISTS learning_events (
+  id VARCHAR(96) NOT NULL,
+  user_id VARCHAR(64) NOT NULL,
+  kind VARCHAR(16) NOT NULL,
+  module VARCHAR(24) NOT NULL,
+  content_id VARCHAR(255) NOT NULL,
+  title VARCHAR(255) NOT NULL,
+  occurred_at BIGINT NOT NULL,
+  ended_at BIGINT NULL,
+  score INT NULL,
+  verdict VARCHAR(32) NULL,
+  details LONGTEXT NULL,
+  PRIMARY KEY (user_id, id),
+  KEY learning_events_user_time_idx (user_id, occurred_at),
+  CONSTRAINT learning_events_user_fk FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
 `;
 
 async function ensureMysqlSchema(pool: mysql.Pool): Promise<void> {

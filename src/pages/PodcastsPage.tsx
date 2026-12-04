@@ -1,3 +1,4 @@
+import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
@@ -207,6 +208,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [activeVocabCard, setActiveVocabCard] = useState<VocabCardAnchor | null>(null);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  useStudyActivity({ module: "podcasts", contentId: selectedMeta?.id ?? "", title: selectedMeta?.title ?? "", background: true, media: () => audioRef.current });
   const progressBarRef = useRef<HTMLInputElement | null>(null);
   const elapsedRef = useRef<HTMLSpanElement | null>(null);
   const accentRef = useRef(c.accent);

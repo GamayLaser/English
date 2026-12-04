@@ -5,6 +5,7 @@ import { adminRoutes } from "./routes/admin";
 import { authRoutes } from "./routes/auth";
 import { handleMedia } from "./routes/media";
 import { recordRoutes } from "./routes/records";
+import { learningRoutes } from "./routes/learning";
 
 const app = new Hono<{ Bindings: Env }>();
 
@@ -23,6 +24,7 @@ app.route("/api/auth", authRoutes);
 app.route("/api/admin", adminRoutes);
 app.route("/api", aiRoutes);
 app.route("/api/private-records", recordRoutes);
+app.route("/api/learning", learningRoutes);
 
 app.all("/api/*", (c) => c.json({ error: "Not Found" }, 404));
 

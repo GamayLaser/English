@@ -1,18 +1,24 @@
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 import type { WritingTopic } from "../english/types";
 import type { WritingEvaluation } from "./writingTypes";
+import { legacyLearningId } from "@shared/learning";
 
 const progressKey = "english:writing-progress-v2";
 const lastTopicKey = "english:writing-last-topic-v2";
 const reportsKey = "english:writing-reports-v2";
 
 export interface WritingProgress {
+  learning?: { id: string; at?: number; firstScore?: number };
+  completed?: boolean;
   draft: string;
   evaluation?: WritingEvaluation;
   lastOpenedAt: number;
 }
 
 export interface WritingReport {
+  learningEventId?: string;
+  learningAt?: number;
+  learningScore?: number;
   topic: WritingTopic;
   draft: string;
   evaluation: WritingEvaluation;
@@ -20,17 +26,25 @@ export interface WritingReport {
 }
 
 export function loadWritingProgress(topicId: string): WritingProgress {
-  return loadProgressMap()[topicId] ?? emptyProgress();
+  const progress = loadProgressMap()[topicId] ?? emptyProgress();
+  if (!progress.learning && progress.draft) {
+    const report = loadWritingReports().find(item => item.topic.id === topicId && item.draft === progress.draft);
+    if (report) return { ...progress, learning: { id: report.learningEventId ?? legacyLearningId("writing", topicId, report.completedAt), at: report.learningAt ?? report.completedAt, firstScore: report.learningScore ?? report.evaluation.totalScore } };
+  }
+  return progress;
 }
 
 export function saveWritingDraft(topicId: string, draft: string): WritingProgress {
-  const progress = { ...loadWritingProgress(topicId), draft, evaluation: undefined, lastOpenedAt: Date.now() };
+  const previous = loadWritingProgress(topicId);
+  const progress = { ...previous, learning: previous.completed ? { id: crypto.randomUUID() } : previous.learning ?? { id: crypto.randomUUID() }, completed: false, draft, evaluation: undefined, lastOpenedAt: Date.now() };
   saveProgress(topicId, progress);
   return progress;
 }
 
 export function saveWritingEvaluation(topicId: string, evaluation: WritingEvaluation): WritingProgress {
-  const progress = { ...loadWritingProgress(topicId), evaluation, lastOpenedAt: Date.now() };
+  const previous = loadWritingProgress(topicId);
+  const now = Date.now();
+  const progress = { ...previous, learning: { id: previous.learning?.id ?? crypto.randomUUID(), at: previous.learning?.at ?? now, firstScore: previous.learning?.firstScore ?? evaluation.totalScore }, evaluation, lastOpenedAt: now };
   saveProgress(topicId, progress);
   return progress;
 }
@@ -58,12 +72,15 @@ export function formatWritingReportTitle(report: Pick<WritingReport, "topic" | "
 
 export function saveWritingReport(input: WritingReport): WritingReport[] {
   const snapshot: WritingReport = {
+    learningEventId: input.learningEventId,
+    learningAt: input.learningAt,
+    learningScore: input.learningScore,
     topic: { ...input.topic, requiredPoints: [...input.topic.requiredPoints], vocabularyHints: [...input.topic.vocabularyHints] },
     draft: input.draft,
     evaluation: { ...input.evaluation, scores: { ...input.evaluation.scores }, strengths: [...input.evaluation.strengths], improvements: [...input.evaluation.improvements] },
     completedAt: input.completedAt,
   };
-  const reports = [snapshot, ...loadWritingReports()].sort((a, b) => b.completedAt - a.completedAt).slice(0, 30);
+  const reports = [snapshot, ...loadWritingReports().filter(report => !snapshot.learningEventId || report.learningEventId !== snapshot.learningEventId)].sort((a, b) => b.completedAt - a.completedAt).slice(0, 30);
   workspaceStorage.setItem(reportsKey, JSON.stringify(reports));
   return reports;
 }
@@ -75,7 +92,8 @@ export function nextWritingTopicId(topics: WritingTopic[], topicId: string): str
 }
 
 export function completeWritingGroup({ topics, topic, progress, completedAt }: { topics: WritingTopic[]; topic: WritingTopic; progress: WritingProgress; completedAt: number }): { nextTopicId: string | null } {
-  if (progress.evaluation) saveWritingReport({ topic, draft: progress.draft, evaluation: progress.evaluation, completedAt });
+  if (progress.evaluation) saveWritingReport({ topic, draft: progress.draft, evaluation: progress.evaluation, completedAt, learningEventId: progress.learning?.id, learningAt: progress.learning?.at, learningScore: progress.learning?.firstScore });
+  saveProgress(topic.id, { ...progress, completed: true });
   return { nextTopicId: nextWritingTopicId(topics, topic.id) };
 }
 

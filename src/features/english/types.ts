@@ -80,6 +80,7 @@ export interface PracticeQuestion {
 }
 
 export interface PracticeAttempt {
+  learningEventId?: string;
   question: PracticeQuestion;
   answer: string;
   evaluation: Evaluation;

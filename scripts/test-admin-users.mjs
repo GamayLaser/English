@@ -10,7 +10,7 @@ import { MySqlDialect } from 'drizzle-orm/mysql-core';
 // Only the external database is replaced. The actual router, authorization,
 // validation, password hashing and Drizzle query generation run unchanged.
 const compiled = await build({
-  stdin: { contents: 'export { adminRoutes } from "./worker/routes/admin"; export { authRoutes } from "./worker/routes/auth"; export { hashPassword } from "./worker/services/crypto";', resolveDir: process.cwd(), loader: 'ts' },
+  stdin: { contents: 'export { adminRoutes } from "./worker/routes/admin"; export { authRoutes } from "./worker/routes/auth"; export { learningRoutes } from "./worker/routes/learning"; export { hashPassword } from "./worker/services/crypto";', resolveDir: process.cwd(), loader: 'ts' },
   bundle: true, platform: 'node',
   format: 'esm', write: false, alias: { '@shared': path.resolve('shared') },
   plugins: [{ name: 'test-database', setup(builder) {
@@ -24,7 +24,7 @@ const temporaryDirectory = await mkdtemp(path.join(tmpdir(), 'cadence-admin-test
 const modulePath = path.join(temporaryDirectory, 'admin-routes.mjs');
 await writeFile(modulePath, compiled.outputFiles[0].text);
 after(async () => { await unlink(modulePath); await rmdir(temporaryDirectory); });
-const { adminRoutes, authRoutes, hashPassword } = await import(pathToFileURL(modulePath).href);
+const { adminRoutes, authRoutes, learningRoutes, hashPassword } = await import(pathToFileURL(modulePath).href);
 const dialect = new MySqlDialect();
 const tableName = table => table[Symbol.for('drizzle:Name')];
 const queryParams = expression => dialect.sqlToQuery(expression).params;
@@ -71,7 +71,10 @@ function fixture({ role = 'admin', failSessionDelete = false, onUserRead } = {})
       } };
     },
     insert(table) {
-      return { async values(value) { state[tableName(table)].push(value); } };
+      return { values(value) {
+        const save=()=>{ (state[tableName(table)]??=[]).push(value); };
+        return { then(resolve,reject){return Promise.resolve().then(save).then(resolve,reject);},onDuplicateKeyUpdate(){return Promise.resolve().then(save);} };
+      } };
     },
     async transaction(operation) {
       const before = structuredClone(state);
@@ -153,4 +156,27 @@ test('a password reset racing with an old-password login cannot create a new val
   const response = await loggingIn;
   assert.equal(response.status, 401);
   assert.equal(data.state.sessions.filter(row => row.userId === 'member-id').length, 0);
+});
+
+const learningPost=body=>learningRoutes.request('http://localhost/events',{method:'POST',headers:{'Content-Type':'application/json',Cookie:'english_session=test-session'},body:JSON.stringify(body)});
+const sampleEvent=()=>({id:'learning-test',kind:'assessment',module:'translation',contentId:'sentence',title:'A sentence',occurredAt:Date.now(),score:70,verdict:'acceptable'});
+test('learning records require an authenticated session',async()=>{
+ fixture();assert.equal((await learningRoutes.request('http://localhost/events?from=0&until=1000')).status,401);
+});
+test('a stale tab cannot upload its learning to a different signed-in account',async()=>{
+ fixture();assert.equal((await learningPost({actorId:'old-account',events:[sampleEvent()]})).status,409);
+});
+test('learning API rejects invalid grades, hidden user IDs and fabricated long intervals',async()=>{
+ fixture();
+ for(const event of [{...sampleEvent(),score:101},{...sampleEvent(),userId:'another-user'},
+   {id:'interval',kind:'activity',module:'novel',contentId:'chapter',title:'Chapter',occurredAt:1000,endedAt:100000}]){
+  assert.equal((await learningPost({actorId:'admin-id',events:[event]})).status,400);
+ }
+});
+test('learning API assigns ownership from the session and saves an assessment',async()=>{
+ const data=fixture();assert.equal((await learningPost({actorId:'admin-id',events:[sampleEvent()]})).status,200);
+ assert.equal(data.state.learning_events[0].userId,'admin-id');assert.equal(data.state.learning_events[0].score,70);
+});
+test('reading cloud learning requires the current account header',async()=>{
+ fixture();assert.equal((await learningRoutes.request('http://localhost/events?from=0&until=1000',{headers:{Cookie:'english_session=test-session','X-Learning-User':'another-user'}})).status,409);
 });
