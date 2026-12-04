@@ -501,7 +501,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     setCues([]);
     if (!item.subtitleUrl) return;
     try {
-      const res = await fetch(item.subtitleUrl);
+      const sep = item.subtitleUrl.includes("?") ? "&" : "?";
+      const res = await fetch(`${item.subtitleUrl}${sep}v=20261204-bilingual-1`);
       if (!res.ok) return;
       setCues(parseSubtitles(await res.text()));
     } catch {

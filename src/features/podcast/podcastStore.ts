@@ -41,14 +41,15 @@ export type PodcastEpisodeContent = {
 };
 
 export const DEFAULT_PODCAST_ID = "ep-001";
+export const PODCAST_DATA_REVISION = "20261204-bilingual-1";
 
 const LAST_PODCAST_KEY = "english:last-podcast-ep-v1";
 const COMPLETED_PODCASTS_KEY = "english:completed-podcasts-v1";
 const PODCAST_FONT_IDX_KEY = "english:podcast-font-idx-v1";
 const PODCAST_RATE_KEY = "english:podcast-rate-v1";
 const PODCAST_SHOW_ZH_KEY = "english:podcast-show-zh-v1";
-const PODCAST_INDEX_CACHE_KEY = "podcast:index-cache-v1";
-const PODCAST_LAST_EP_CACHE_KEY = "podcast:last-ep-cache-v2";
+const PODCAST_INDEX_CACHE_KEY = "podcast:index-cache-v2";
+const PODCAST_LAST_EP_CACHE_KEY = "podcast:last-ep-cache-v3";
 const EPISODE_CACHE = new Map<string, PodcastEpisodeContent>();
 const EPISODE_PROMISES = new Map<string, Promise<PodcastEpisodeContent>>();
 let indexCache: PodcastIndex | null = null;
@@ -108,7 +109,7 @@ export function saveCachedLastEpisode(ep: PodcastEpisodeContent): void {
 export async function loadPodcastIndex(): Promise<PodcastIndex> {
   if (indexCache) return indexCache;
   if (!indexPromise) {
-    indexPromise = fetch("/podcast-data/index.json")
+    indexPromise = fetch(`/podcast-data/index.json?v=${PODCAST_DATA_REVISION}`)
       .then(async (res) => {
         if (!res.ok) throw new Error("无法加载播客目录");
         const data = (await res.json()) as PodcastIndex;
@@ -135,8 +136,8 @@ export async function loadPodcastEpisode(file: string): Promise<PodcastEpisodeCo
   let pending = EPISODE_PROMISES.get(file);
   if (!pending) {
     pending = Promise.all([
-      fetch(`/podcast-data/episodes/${file}`),
-      fetch(`/podcast-data/cues/${file}`),
+      fetch(`/podcast-data/episodes/${file}?v=${PODCAST_DATA_REVISION}`),
+      fetch(`/podcast-data/cues/${file}?v=${PODCAST_DATA_REVISION}`),
     ])
       .then(async ([res, cueRes]) => {
         if (!res.ok) throw new Error("无法加载播客文稿");
