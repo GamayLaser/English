@@ -4,7 +4,7 @@ import { serve } from "@hono/node-server";
 import { serveStatic } from "@hono/node-server/serve-static";
 import app from "../worker/index";
 import type { Env } from "../worker/env";
-import { initDb } from "../worker/db";
+import { ensureAdminUser, initDb } from "../worker/db";
 
 const port = Number(process.env.PORT || 3000);
 const serveStaticFiles = process.env.SERVE_STATIC !== "0";
@@ -48,4 +48,6 @@ function listen() {
   });
 }
 
-void initDb(process.env.DATABASE_URL).then(listen);
+void initDb(process.env.DATABASE_URL)
+  .then(() => ensureAdminUser(process.env.ADMIN_USERNAME, process.env.ADMIN_PASSWORD))
+  .then(listen);

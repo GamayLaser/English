@@ -1,4 +1,4 @@
-import type { UserProfile } from "@shared/schemas";
+import type { AdminUserSummary, UserProfile } from "@shared/schemas";
 import { postAiChat } from "../features/ai/chatRequest";
 
 async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
@@ -53,5 +53,17 @@ export const api = {
   },
   ai: {
     chat: (body: string) => postAiChat(body),
+  },
+  admin: {
+    listUsers: () => requestJson<{ users: AdminUserSummary[] }>("/api/admin/users"),
+    updateUser: (id: string, body: { isEnabled?: boolean; role?: "admin" | "member"; password?: string }) =>
+      requestJson<{ ok: boolean }>(`/api/admin/users/${encodeURIComponent(id)}`, {
+        method: "PATCH",
+        body: JSON.stringify(body),
+      }),
+    deleteUser: (id: string) =>
+      requestJson<{ ok: boolean }>(`/api/admin/users/${encodeURIComponent(id)}`, {
+        method: "DELETE",
+      }),
   },
 };

@@ -1,6 +1,7 @@
 import { Hono } from "hono";
 import type { Env } from "./env";
 import { aiRoutes } from "./routes/ai";
+import { adminRoutes } from "./routes/admin";
 import { authRoutes } from "./routes/auth";
 import { handleMedia } from "./routes/media";
 import { recordRoutes } from "./routes/records";
@@ -19,6 +20,7 @@ app.get("/api/health", (c) =>
 app.on(["GET", "HEAD"], "/api/media/*", handleMedia);
 
 app.route("/api/auth", authRoutes);
+app.route("/api/admin", adminRoutes);
 app.route("/api", aiRoutes);
 app.route("/api/private-records", recordRoutes);
 

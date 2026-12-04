@@ -26,6 +26,24 @@ export const aiChatInputSchema = z.object({
   responseFormat: z.enum(["json_object"]).nullable().optional().default(null),
 });
 
+export const adminUpdateUserSchema = z.object({
+  isEnabled: z.boolean().optional(),
+  role: z.enum(["admin", "member"]).optional(),
+  password: z.string().min(8).max(256).optional(),
+});
+
+export type AdminUserSummary = {
+  id: string;
+  username: string;
+  role: "admin" | "member";
+  isEnabled: boolean;
+  createdAt: string;
+  updatedAt: string;
+  lastActiveAt: string | null;
+  lastSyncAt: string | null;
+  recordCount: number;
+};
+
 export type UserProfile = {
   id: string;
   username: string;

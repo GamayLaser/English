@@ -479,15 +479,35 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
             </button>
 
             {user ? (
-              <button
-                type="button"
-                onClick={onLogout}
-                className="inline-flex items-center justify-center h-8 rounded-xl px-2.5 text-xs font-medium cursor-pointer"
-                style={{ background: "var(--bg-subtle)", color: "var(--text-muted)" }}
-                title={`当前账号：${user.username}`}
-              >
-                退出
-              </button>
+              <>
+                {user.role === "admin" && (
+                  <NavLink
+                    to="/admin"
+                    className={({ isActive }) =>
+                      `inline-flex items-center justify-center h-8 rounded-xl px-2.5 text-xs font-semibold whitespace-nowrap transition-colors ${
+                        isActive ? "zen-nav-active" : ""
+                      }`
+                    }
+                    style={({ isActive }) =>
+                      isActive
+                        ? undefined
+                        : { background: "var(--accent-soft)", color: "var(--accent-primary)" }
+                    }
+                    title="管理已注册用户"
+                  >
+                    用户管理
+                  </NavLink>
+                )}
+                <button
+                  type="button"
+                  onClick={onLogout}
+                  className="inline-flex items-center justify-center h-8 rounded-xl px-2.5 text-xs font-medium cursor-pointer"
+                  style={{ background: "var(--bg-subtle)", color: "var(--text-muted)" }}
+                  title={`当前账号：${user.username}`}
+                >
+                  退出
+                </button>
+              </>
             ) : (
               <NavLink
                 to="/login"
@@ -572,6 +592,26 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
                   </div>
                 </div>
               ))}
+              {user?.role === "admin" && (
+                <div className="pt-1 border-t" style={{ borderColor: "var(--border-subtle)" }}>
+                  <NavLink
+                    to="/admin"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className={({ isActive }) =>
+                      `flex items-center justify-center rounded-xl px-3 py-2.5 text-xs font-semibold transition-colors ${
+                        isActive ? "zen-nav-active" : ""
+                      }`
+                    }
+                    style={({ isActive }) =>
+                      isActive
+                        ? undefined
+                        : { background: "var(--accent-soft)", color: "var(--accent-primary)" }
+                    }
+                  >
+                    管理员 · 注册用户管理
+                  </NavLink>
+                </div>
+              )}
             </nav>
           </div>,
           document.body,

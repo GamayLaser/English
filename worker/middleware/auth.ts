@@ -70,3 +70,15 @@ export const requireAuth: MiddlewareHandler<{
   c.set("sessionId", resolved.sessionId);
   await next();
 };
+
+export const requireAdmin: MiddlewareHandler<{
+  Bindings: Env;
+  Variables: AuthVariables;
+}> = async (c, next) => {
+  const resolved = await resolveSessionUser(c);
+  if (!resolved) return c.json({ error: "请先登录" }, 401);
+  if (resolved.user.role !== "admin") return c.json({ error: "仅管理员可访问" }, 403);
+  c.set("user", resolved.user);
+  c.set("sessionId", resolved.sessionId);
+  await next();
+};

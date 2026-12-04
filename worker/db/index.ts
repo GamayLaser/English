@@ -1,5 +1,7 @@
+import { eq } from "drizzle-orm";
 import { drizzle, type MySql2Database } from "drizzle-orm/mysql2";
 import mysql from "mysql2/promise";
+import { hashPassword } from "../services/crypto";
 import * as schema from "./schema";
 
 export type AppDb = MySql2Database<typeof schema>;
@@ -90,4 +92,42 @@ export async function initDb(databaseUrl: string | undefined): Promise<void> {
     const message = error instanceof Error ? error.message : String(error);
     console.error(`MySQL 不可用，学习记录继续保存在浏览器。${message}`);
   }
+}
+
+export async function ensureAdminUser(username?: string, password?: string): Promise<void> {
+  if (!database || !username) return;
+  const trimmed = username.trim();
+  if (trimmed.length < 3) return;
+  const normalized = trimmed.toLowerCase();
+  const now = new Date();
+  const existing = await database
+    .select({ id: schema.users.id, role: schema.users.role, isEnabled: schema.users.isEnabled })
+    .from(schema.users)
+    .where(eq(schema.users.usernameNormalized, normalized))
+    .limit(1);
+
+  if (existing.length > 0) {
+    const current = existing[0];
+    if (current.role !== "admin" || !current.isEnabled) {
+      await database
+        .update(schema.users)
+        .set({ role: "admin", isEnabled: true, updatedAt: now })
+        .where(eq(schema.users.id, current.id));
+    }
+    return;
+  }
+
+  if (!password || password.length < 8) return;
+  const passwordHash = await hashPassword(password);
+  await database.insert(schema.users).values({
+    id: crypto.randomUUID(),
+    username: trimmed,
+    usernameNormalized: normalized,
+    passwordHash,
+    role: "admin",
+    isEnabled: true,
+    allowedMenus: '["cards","practice","reading","listening","writing","wrongbook"]',
+    createdAt: now,
+    updatedAt: now,
+  });
 }
