@@ -80,7 +80,7 @@
 /* ── 设计 Token（与 App.tsx ThemeColors / zen-* 实用类保持同步） ── */
 @theme inline {
   /* 字体栈 */
-  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif;
+  --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   /* 颜色全部指向下面的暖纸 / 暗夜变量，不再保留一套深蓝色票。 */
@@ -122,7 +122,7 @@
 html.light {
   --font-reading: Georgia, "Times New Roman", "Songti SC", serif;
   --font-serif: var(--font-reading);
-  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif;
+  --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --bg-canvas: #F5F0E6;
@@ -1109,4 +1109,10 @@ html.dark .novel-vocab-hit:hover {
   border-radius: 4px;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
+}
+
+/* Prevent fullwidth CJK opening quotes/brackets on desktop Windows from indenting right */
+.bilingual-zh {
+  font-family: var(--font-sans);
+  text-spacing-trim: trim-start;
 }

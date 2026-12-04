@@ -6,6 +6,6 @@ export const READING_FONT_SIZES = [
   { label: "大", size: 25, lineHeight: 1.88, zhSize: 18, zhLineHeight: 1.65 },
 ] as const;
 
-export const BILINGUAL_ZH_CLASS = "mt-1 select-none text-left";
+export const BILINGUAL_ZH_CLASS = "bilingual-zh mt-1 select-none text-left";
 
 export type ReadingFontSizeOption = (typeof READING_FONT_SIZES)[number];
