@@ -11,7 +11,7 @@ import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition }
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
 import { nextPlaybackRate, PLAYBACK_RATES } from "../features/media/playbackRates";
-import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
+import { BILINGUAL_ZH_CLASS, READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import { formatTime, parseSubtitles, type SubtitleCue } from "../features/video/srtParser";
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../features/vocab/vocabMatcher";
 import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered } from "../features/vocab/vocabStore";
@@ -59,6 +59,9 @@ type TranscriptRowProps = {
   isActive: boolean;
   subMode: SubtitleMode;
   fontSize: number;
+  lineHeight: number;
+  zhFontSize: number;
+  zhLineHeight: number;
   c: ThemeColors;
   activeLineRef: RefObject<HTMLDivElement | null>;
   vocabMatcher: VocabMatcher | null;
@@ -73,6 +76,9 @@ const TranscriptRow = memo(function TranscriptRow({
   isActive,
   subMode,
   fontSize,
+  lineHeight,
+  zhFontSize,
+  zhLineHeight,
   c,
   activeLineRef,
   vocabMatcher,
@@ -81,7 +87,6 @@ const TranscriptRow = memo(function TranscriptRow({
   onJump,
   onOpenVocab,
 }: TranscriptRowProps) {
-  const rowLineHeight = 1.5;
   return (
     <div
       ref={isActive ? activeLineRef : undefined}
@@ -101,7 +106,7 @@ const TranscriptRow = memo(function TranscriptRow({
             onJump(cue);
           }
         }}
-        className="w-full text-left cursor-pointer min-w-0 space-y-1 outline-none"
+        className="w-full text-left cursor-pointer min-w-0 outline-none"
       >
         {subMode !== "hidden" ? (
           <p
@@ -109,7 +114,7 @@ const TranscriptRow = memo(function TranscriptRow({
               color: isActive ? c.accent : c.fg,
               fontFamily: READING_FONT_FAMILY,
               fontSize: `${fontSize}px`,
-              lineHeight: rowLineHeight,
+              lineHeight,
             }}
             lang="en"
           >
@@ -128,8 +133,8 @@ const TranscriptRow = memo(function TranscriptRow({
         )}
         {subMode === "bilingual" && cue.zh && (
           <p
-            className="leading-snug"
-            style={{ color: c.fgMuted, fontSize: `${Math.max(11, fontSize - 8)}px` }}
+            className={BILINGUAL_ZH_CLASS}
+            style={{ color: c.fgMuted, fontSize: `${zhFontSize}px`, lineHeight: zhLineHeight }}
           >
             {cue.zh}
           </p>
@@ -905,6 +910,9 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   isActive={idx === activeCueIndex}
                   subMode={subMode}
                   fontSize={fontStyle.size}
+                  lineHeight={fontStyle.lineHeight}
+                  zhFontSize={fontStyle.zhSize}
+                  zhLineHeight={fontStyle.zhLineHeight}
                   c={c}
                   activeLineRef={activeLineRef}
                   vocabMatcher={vocabMatcher}

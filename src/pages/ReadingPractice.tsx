@@ -11,7 +11,7 @@ import { isTypingTarget, MEDIA_SHORTCUT_HINT, nudgeMediaTime } from "../features
 import { nextPlaybackRate } from "../features/media/playbackRates";
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
 import { DUAL_GAP_TARGET, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
-import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
+import { BILINGUAL_ZH_CLASS, READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import {
   DEFAULT_NOVEL_CHAPTER_ID,
   getEnglishVolumeName,
@@ -973,8 +973,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
             {zh && (
               <p
                 data-reading-zh
-                className="mt-1 select-none text-left leading-relaxed"
-                style={{ color: c.fgMuted, fontSize: `${Math.max(11, fontStyle.size - 7)}px` }}
+                className={BILINGUAL_ZH_CLASS}
+                style={{ color: c.fgMuted, fontSize: `${fontStyle.zhSize}px`, lineHeight: fontStyle.zhLineHeight }}
               >
                 {zh}
               </p>
@@ -1013,8 +1013,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
           {zh && (
             <p
               data-reading-zh
-              className="mt-1 select-none text-left leading-relaxed"
-              style={{ color: c.fgMuted, fontSize: `${Math.max(11, fontStyle.size - 7)}px` }}
+              className={BILINGUAL_ZH_CLASS}
+              style={{ color: c.fgMuted, fontSize: `${fontStyle.zhSize}px`, lineHeight: fontStyle.zhLineHeight }}
             >
               {zh}
             </p>

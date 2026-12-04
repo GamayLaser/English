@@ -9,7 +9,7 @@ import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition }
 import { PLAYBACK_RATES, nextPlaybackRate } from "../features/media/playbackRates";
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
 import { DUAL_GAP_TARGET, INITIAL_SPREAD_LAYOUT, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
-import { READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
+import { BILINGUAL_ZH_CLASS, READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import { subscribePrivateWorkspaceChanges } from "../features/persistence/privateWorkspaceStore";
 import {
   DEFAULT_PODCAST_ID,
@@ -63,6 +63,8 @@ const PodcastCueRow = memo(function PodcastCueRow({
   seekArmed,
   fontSize,
   lineHeight,
+  zhFontSize,
+  zhLineHeight,
   breakInside,
   c,
   vocabMatcher,
@@ -79,6 +81,8 @@ const PodcastCueRow = memo(function PodcastCueRow({
   seekArmed: boolean;
   fontSize: number;
   lineHeight: number;
+  zhFontSize: number;
+  zhLineHeight: number;
   breakInside?: boolean;
   c: ThemeColors;
   vocabMatcher: VocabMatcher | null;
@@ -127,10 +131,11 @@ const PodcastCueRow = memo(function PodcastCueRow({
       {zhText ? (
         <p
           data-podcast-zh
-          className="mt-1 select-none text-left leading-relaxed"
+          className={BILINGUAL_ZH_CLASS}
           style={{
             color: c.fgMuted,
-            fontSize: `${Math.max(12, fontSize - 6)}px`,
+            fontSize: `${zhFontSize}px`,
+            lineHeight: zhLineHeight,
           }}
         >
           {zhText}
@@ -759,6 +764,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               seekArmed={seekArmed}
               fontSize={fontStyle.size}
               lineHeight={fontStyle.lineHeight}
+              zhFontSize={fontStyle.zhSize}
+              zhLineHeight={fontStyle.zhLineHeight}
               breakInside={dualSpreadActive}
               c={c}
               vocabMatcher={activeMatcher}
@@ -785,6 +792,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             seekArmed={seekArmed}
             fontSize={fontStyle.size}
             lineHeight={fontStyle.lineHeight}
+            zhFontSize={fontStyle.zhSize}
+            zhLineHeight={fontStyle.zhLineHeight}
             breakInside={dualSpreadActive}
             c={c}
             vocabMatcher={activeMatcher}
