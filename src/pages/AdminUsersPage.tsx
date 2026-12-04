@@ -21,7 +21,11 @@ function formatDateTime(iso: string | null): string {
   return `${y}-${m}-${day} ${hh}:${mm}`;
 }
 
-export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: UserProfile | null }) {
+export default function AdminUsersPage({ c, user, onSessionEnded }: {
+  c: ThemeColors;
+  user: UserProfile | null;
+  onSessionEnded: () => Promise<void>;
+}) {
   const navigate = useNavigate();
   const [rows, setRows] = useState<AdminUserSummary[]>([]);
   const [loading, setLoading] = useState(true);
@@ -36,6 +40,16 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
   const [deleteTarget, setDeleteTarget] = useState<AdminUserSummary | null>(null);
 
   const isAdmin = user?.role === "admin";
+  const busy = busyId !== null;
+  const closePasswordModal = useCallback(() => {
+    if (busyId !== null) return;
+    setPasswordTarget(null);
+    setNextPassword("");
+  }, [busyId]);
+  const closeDeleteModal = useCallback(() => {
+    if (busyId !== null) return;
+    setDeleteTarget(null);
+  }, [busyId]);
 
   const loadUsers = useCallback(async () => {
     if (!isAdmin) {
@@ -116,14 +130,19 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
   async function submitResetPassword(e: FormEvent) {
     e.preventDefault();
     if (!passwordTarget) return;
-    setBusyId(passwordTarget.id);
+    const target = passwordTarget;
+    setBusyId(target.id);
     setError("");
     setNotice("");
     try {
-      await api.admin.updateUser(passwordTarget.id, { password: nextPassword });
-      setNotice(`已重置「${passwordTarget.username}」的登录密码，对方需重新登录`);
+      await api.admin.updateUser(target.id, { password: nextPassword });
       setPasswordTarget(null);
       setNextPassword("");
+      if (target.id === user?.id) {
+        await onSessionEnded();
+        return;
+      }
+      setNotice(`已重置「${target.username}」的登录密码，对方需重新登录`);
     } catch (err) {
       setError(err instanceof Error ? err.message : "重置密码失败");
     } finally {
@@ -190,7 +209,7 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
         title="注册用户管理"
         description="查看全部注册账号、最近活跃与云端同步数据条数，并支持启用/禁用、权限切换、重置密码或清理账号。"
         aside={
-          <EnglishButton variant="secondary" c={c} disabled={loading} onClick={() => void loadUsers()}>
+          <EnglishButton variant="secondary" c={c} disabled={loading || busy} onClick={() => void loadUsers()}>
             {loading ? "刷新中…" : "刷新列表"}
           </EnglishButton>
         }
@@ -258,10 +277,10 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
             <div className="space-y-2.5">
               {filteredRows.map((row) => {
                 const isSelf = row.id === user.id;
-                const rowBusy = busyId === row.id;
                 return (
                   <div
                     key={row.id}
+                    aria-busy={busyId === row.id}
                     className="rounded-xl p-3.5 flex flex-col lg:flex-row lg:items-center justify-between gap-3"
                     style={{ background: c.bg, border: `1px solid ${c.borderSub}` }}
                   >
@@ -308,7 +327,7 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
                       <EnglishButton
                         variant="secondary"
                         c={c}
-                        disabled={isSelf || rowBusy}
+                        disabled={isSelf || busy}
                         onClick={() => void toggleEnabled(row)}
                       >
                         {row.isEnabled ? "禁用" : "启用"}
@@ -316,7 +335,7 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
                       <EnglishButton
                         variant="secondary"
                         c={c}
-                        disabled={isSelf || rowBusy}
+                        disabled={isSelf || busy}
                         onClick={() => void toggleRole(row)}
                       >
                         {row.role === "admin" ? "设为成员" : "设为管理员"}
@@ -324,7 +343,7 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
                       <EnglishButton
                         variant="secondary"
                         c={c}
-                        disabled={rowBusy}
+                        disabled={busy}
                         onClick={() => {
                           setNextPassword("");
                           setPasswordTarget(row);
@@ -335,7 +354,7 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
                       <EnglishButton
                         variant="ghost"
                         c={c}
-                        disabled={isSelf || rowBusy}
+                        disabled={isSelf || busy}
                         style={isSelf ? undefined : { color: c.danger }}
                         onClick={() => setDeleteTarget(row)}
                       >
@@ -352,7 +371,7 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
 
       <Modal
         open={Boolean(passwordTarget)}
-        onClose={() => setPasswordTarget(null)}
+        onClose={closePasswordModal}
         label="重置用户密码"
         c={c}
       >
@@ -367,6 +386,9 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
           </div>
           <input
             type="password"
+            aria-label="新密码"
+            autoComplete="new-password"
+            disabled={busy}
             required
             minLength={8}
             maxLength={256}
@@ -377,11 +399,11 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
             style={uiFieldStyle(c)}
           />
           <div className="flex justify-end gap-2">
-            <EnglishButton type="button" variant="ghost" c={c} onClick={() => setPasswordTarget(null)}>
+            <EnglishButton type="button" variant="ghost" c={c} disabled={busy} onClick={closePasswordModal}>
               取消
             </EnglishButton>
-            <EnglishButton type="submit" variant="primary" c={c} disabled={busyId === passwordTarget?.id}>
-              确认重置
+            <EnglishButton type="submit" variant="primary" c={c} disabled={busy}>
+              {busy ? "正在重置…" : "确认重置"}
             </EnglishButton>
           </div>
         </form>
@@ -389,7 +411,7 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
 
       <Modal
         open={Boolean(deleteTarget)}
-        onClose={() => setDeleteTarget(null)}
+        onClose={closeDeleteModal}
         label="确认删除账号"
         c={c}
       >
@@ -403,18 +425,18 @@ export default function AdminUsersPage({ c, user }: { c: ThemeColors; user: User
             </p>
           </div>
           <div className="flex justify-end gap-2">
-            <EnglishButton type="button" variant="ghost" c={c} onClick={() => setDeleteTarget(null)}>
+            <EnglishButton type="button" variant="ghost" c={c} disabled={busy} onClick={closeDeleteModal}>
               取消
             </EnglishButton>
             <EnglishButton
               type="button"
               variant="primary"
               c={c}
-              disabled={busyId === deleteTarget?.id}
+              disabled={busy}
               style={{ background: c.danger, color: "#fff" }}
               onClick={() => void confirmDelete()}
             >
-              确认删除
+              {busy ? "正在删除…" : "确认删除"}
             </EnglishButton>
           </div>
         </div>

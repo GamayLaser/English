@@ -30,6 +30,8 @@ export const adminUpdateUserSchema = z.object({
   isEnabled: z.boolean().optional(),
   role: z.enum(["admin", "member"]).optional(),
   password: z.string().min(8).max(256).optional(),
+}).strict().refine(value => Object.values(value).some(item => item !== undefined), {
+  message: "至少提供一项用户状态、权限或新密码",
 });
 
 export type AdminUserSummary = {

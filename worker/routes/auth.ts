@@ -109,30 +109,37 @@ authRoutes.post("/login", async (c) => {
   if (!user || !(await verifyPassword(parsed.data.password, user.passwordHash))) {
     return c.json({ error: "用户名或密码错误" }, 401);
   }
-  if (!user.isEnabled) {
-    return c.json({ error: "该账号已被禁用" }, 403);
-  }
-
   const now = new Date();
   const token = generateSessionToken();
-  await db.insert(sessions).values({
-    id: crypto.randomUUID(),
-    userId: user.id,
-    tokenHash: await sha256Hex(token),
-    expiresAt: new Date(now.getTime() + SESSION_TTL_MS),
-    lastUsedAt: now,
-    createdAt: now,
+  const result = await db.transaction(async (tx) => {
+    // Serialize session creation with administrator resets/disables. A login
+    // that checked the previous hash must not recreate a session after reset.
+    const [current] = await tx.select().from(users).where(eq(users.id, user.id)).limit(1).for("update");
+    if (!current || current.passwordHash !== user.passwordHash) {
+      return { error: "用户名或密码错误", status: 401 as const };
+    }
+    if (!current.isEnabled) {
+      return { error: "该账号已被禁用", status: 403 as const };
+    }
+    await tx.insert(sessions).values({
+      id: crypto.randomUUID(),
+      userId: current.id,
+      tokenHash: await sha256Hex(token),
+      expiresAt: new Date(now.getTime() + SESSION_TTL_MS),
+      lastUsedAt: now,
+      createdAt: now,
+    });
+    return { user: {
+      id: current.id,
+      username: current.username,
+      role: current.role,
+      allowedMenus: JSON.parse(current.allowedMenus) as string[],
+    } };
   });
+  if ("error" in result) return c.json({ error: result.error }, result.status);
 
   setSessionCookie(c, token);
-  return c.json({
-    user: {
-      id: user.id,
-      username: user.username,
-      role: user.role,
-      allowedMenus: JSON.parse(user.allowedMenus) as string[],
-    },
-  });
+  return c.json({ user: result.user });
 });
 
 authRoutes.post("/logout", async (c) => {

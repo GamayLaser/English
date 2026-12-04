@@ -77,7 +77,7 @@ adminRoutes.patch("/users/:id", async (c) => {
   const body = await c.req.json().catch(() => null);
   const parsed = adminUpdateUserSchema.safeParse(body);
   if (!parsed.success) {
-    return c.json({ error: "参数无效（密码至少需要 8 位）" }, 400);
+    return c.json({ error: "参数无效：请提供状态、权限或至少 8 位的新密码" }, 400);
   }
 
   const { isEnabled, role, password } = parsed.data;
@@ -111,11 +111,12 @@ adminRoutes.patch("/users/:id", async (c) => {
   if (role) updates.role = role;
   if (password) updates.passwordHash = await hashPassword(password);
 
-  await db.update(users).set(updates).where(eq(users.id, targetId));
-
-  if (isEnabled === false || password) {
-    await db.delete(sessions).where(eq(sessions.userId, targetId));
-  }
+  await db.transaction(async (tx) => {
+    await tx.update(users).set(updates).where(eq(users.id, targetId));
+    if (isEnabled === false || password) {
+      await tx.delete(sessions).where(eq(sessions.userId, targetId));
+    }
+  });
 
   return c.json({ ok: true });
 });

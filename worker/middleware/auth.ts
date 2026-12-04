@@ -1,4 +1,4 @@
-import { and, eq, gt } from "drizzle-orm";
+import { and, eq, gt, lte } from "drizzle-orm";
 import { getCookie } from "hono/cookie";
 import type { Context, MiddlewareHandler } from "hono";
 import type { UserProfile } from "@shared/schemas";
@@ -28,6 +28,7 @@ export async function resolveSessionUser<T extends { Bindings: Env }>(
   const rows = await db
     .select({
       sessionId: sessions.id,
+      lastUsedAt: sessions.lastUsedAt,
       userId: users.id,
       username: users.username,
       role: users.role,
@@ -41,6 +42,15 @@ export async function resolveSessionUser<T extends { Bindings: Env }>(
 
   const row = rows[0];
   if (!row || !row.isEnabled) return null;
+
+  // Keep activity accurate without writing on every cloud-sync request. The
+  // condition also prevents an older concurrent request moving time backwards.
+  const activityCutoff = new Date(now.getTime() - 60_000);
+  if (row.lastUsedAt <= activityCutoff) {
+    await db.update(sessions).set({ lastUsedAt: now }).where(
+      and(eq(sessions.id, row.sessionId), lte(sessions.lastUsedAt, activityCutoff)),
+    );
+  }
 
   let parsedMenus: string[] = [];
   try {

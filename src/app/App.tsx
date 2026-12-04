@@ -189,7 +189,7 @@ function AppRouter({
           <Route path="/wrongbook" element={<WrongbookPage c={colors} />} />
           <Route path="/reports" element={<ReportsPage c={colors} />} />
           <Route path="/library" element={<ContentLibrary c={colors} />} />
-          <Route path="/admin" element={<AdminUsersPage c={colors} user={user} />} />
+          <Route path="/admin" element={<AdminUsersPage c={colors} user={user} onSessionEnded={handleLogoutAndRedirect} />} />
           <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Route>
