@@ -598,7 +598,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       className={
         videoSrc
           ? `${cssLandscapeFs ? "" : "zen-page-enter "}-mx-3 -my-3 sm:-mx-4 sm:-my-4 px-1 pt-1.5 pb-1.5 sm:px-2 h-[calc(100dvh-3.5rem)] flex flex-col gap-1.5 overflow-hidden md:-mx-7 md:-my-6 md:px-2.5 md:pt-2 md:pb-2 ${
-              !pcDockCollapsed ? "lg:pl-[6.25rem] lg:pr-1.5" : "lg:px-2"
+              !pcDockCollapsed ? "lg:pr-[6.75rem] lg:pl-1.5" : "lg:px-2"
             }`
           : "space-y-4 pb-8 zen-page-enter"
       }
@@ -928,18 +928,18 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
         {!pcDockCollapsed && (
           <div
-            className="hidden lg:flex absolute right-full top-1/2 -translate-y-1/2 mr-3 z-40 w-[92px] flex-col gap-1.5 rounded-2xl p-1.5 zen-card zen-glass"
+            className="hidden lg:flex absolute left-full top-1/2 -translate-y-1/2 ml-3 z-40 w-[92px] flex-col gap-1.5 rounded-2xl p-1.5 zen-card zen-glass"
             style={{ borderColor: c.border }}
           >
             {renderShowsTools()}
             <button
               type="button"
               onClick={() => setPcDockCollapsed(true)}
-              title="收起左侧工具栏"
+              title="收起右侧工具栏"
               className="w-full rounded-lg py-0.5 text-[11px] opacity-65 hover:opacity-100 cursor-pointer"
               style={{ color: c.fgMuted }}
             >
-              ‹ 收起
+              收起 ›
             </button>
           </div>
         )}
