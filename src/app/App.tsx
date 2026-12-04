@@ -21,6 +21,7 @@ const ReadingPractice = lazy(() => import("../pages/ReadingPractice"));
 const ListeningPractice = lazy(() => import("../pages/ListeningPractice"));
 const WritingPractice = lazy(() => import("../pages/WritingPractice"));
 const ContentLibrary = lazy(() => import("../pages/ContentLibrary"));
+const ChunksPage = lazy(() => import("../pages/ChunksPage"));
 const AdminUsersPage = lazy(() => import("../pages/AdminUsersPage"));
 const LoginPage = lazy(() => import("../pages/LoginPage"));
 
@@ -194,6 +195,7 @@ function AppRouter({
           <Route path="/wrongbook" element={<WrongbookPage c={colors} />} />
           <Route path="/reports" element={<ReportsPage c={colors} />} />
           <Route path="/library" element={<ContentLibrary c={colors} />} />
+          <Route path="/chunks" element={<ChunksPage c={colors} />} />
           <Route path="/admin" element={<AdminUsersPage c={colors} user={user} onSessionEnded={handleLogoutAndRedirect} />} />
           <Route path="*" element={<NotFoundPage />} />
           </Route>

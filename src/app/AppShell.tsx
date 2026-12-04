@@ -1,5 +1,5 @@
 import { navigationIcons as ICONS } from "../components/ui/navigationIcons";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { NavLink, Outlet, useLocation } from "react-router";
 import type { UserProfile } from "@shared/schemas";
@@ -13,6 +13,13 @@ import type { Theme, ThemeColors } from "../types";
 type NavItem = { to: string; label: string; icon: ReactNode };
 
 
+
+const MINE_BASE_ITEMS: NavItem[] = [
+  { to: "/chunks", label: "语块", icon: ICONS.chunks },
+  { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
+  { to: "/reports", label: "报告", icon: ICONS.reports },
+  { to: "/library", label: "题库", icon: ICONS.library },
+];
 
 const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = [
   {
@@ -56,15 +63,9 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
   {
     title: "我的",
     icon: ICONS.mine,
-    items: [
-      { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
-      { to: "/reports", label: "报告", icon: ICONS.reports },
-      { to: "/library", label: "题库", icon: ICONS.library },
-    ],
+    items: MINE_BASE_ITEMS,
   },
 ];
-
-const NAV_ITEMS: NavItem[] = NAV_GROUPS.flatMap((g) => g.items);
 
 const MOBILE_NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
   {
@@ -97,15 +98,9 @@ const MOBILE_NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
   },
   {
     title: "我的",
-    items: [
-      { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
-      { to: "/reports", label: "报告", icon: ICONS.reports },
-      { to: "/library", label: "题库", icon: ICONS.library },
-    ],
+    items: MINE_BASE_ITEMS,
   },
 ];
-
-const MOBILE_NAV_ITEMS: NavItem[] = MOBILE_NAV_GROUPS.flatMap((g) => g.items);
 
 function DesktopNavMenu({
   title,
@@ -216,9 +211,29 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const [syncNotice, setSyncNotice] = useState("");
   const location = useLocation();
+  const isAdmin = user?.role === "admin";
+  const navGroups = useMemo(
+    () =>
+      NAV_GROUPS.map((group) =>
+        group.title === "我的" && isAdmin
+          ? { ...group, items: [...group.items, { to: "/admin", label: "用户管理", icon: ICONS.admin }] }
+          : group,
+      ),
+    [isAdmin],
+  );
+  const mobileNavGroups = useMemo(
+    () =>
+      MOBILE_NAV_GROUPS.map((group) =>
+        group.title === "我的" && isAdmin
+          ? { ...group, items: [...group.items, { to: "/admin", label: "用户管理", icon: ICONS.admin }] }
+          : group,
+      ),
+    [isAdmin],
+  );
+  const mobileNavItems = useMemo(() => mobileNavGroups.flatMap((g) => g.items), [mobileNavGroups]);
   const vocabRoute = location.pathname.startsWith("/words") || location.pathname.startsWith("/phrases") || location.pathname.startsWith("/sentences");
   const activeNav =
-    MOBILE_NAV_ITEMS.find((item) => location.pathname.startsWith(item.to)) ?? MOBILE_NAV_ITEMS[0];
+    mobileNavItems.find((item) => location.pathname.startsWith(item.to)) ?? mobileNavItems[0];
 
   useEffect(() => {
     setMobileMenuOpen(false);
@@ -290,7 +305,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
 
           {/* Desktop Horizontal Nav Links */}
           <nav className="hidden lg:flex items-center gap-0.5 overflow-visible py-1">
-            {NAV_GROUPS.map((group) => {
+            {navGroups.map((group) => {
               const groupActive = group.title === "词汇"
                 ? vocabRoute
                 : group.items.some((item) => location.pathname.startsWith(item.to));
@@ -379,35 +394,15 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
             </button>
 
             {user ? (
-              <>
-                {user.role === "admin" && (
-                  <NavLink
-                    to="/admin"
-                    className={({ isActive }) =>
-                      `inline-flex items-center justify-center h-8 rounded-xl px-2.5 text-xs font-semibold whitespace-nowrap transition-colors ${
-                        isActive ? "zen-nav-active" : ""
-                      }`
-                    }
-                    style={({ isActive }) =>
-                      isActive
-                        ? undefined
-                        : { background: "var(--accent-soft)", color: "var(--accent-primary)" }
-                    }
-                    title="管理已注册用户"
-                  >
-                    用户管理
-                  </NavLink>
-                )}
-                <button
-                  type="button"
-                  onClick={onLogout}
-                  className="inline-flex items-center justify-center h-8 rounded-xl px-2.5 text-xs font-medium cursor-pointer"
-                  style={{ background: "var(--bg-subtle)", color: "var(--text-muted)" }}
-                  title={`当前账号：${user.username}`}
-                >
-                  退出
-                </button>
-              </>
+              <button
+                type="button"
+                onClick={onLogout}
+                className="inline-flex items-center justify-center h-8 rounded-xl px-2.5 text-xs font-medium cursor-pointer"
+                style={{ background: "var(--bg-subtle)", color: "var(--text-muted)" }}
+                title={`当前账号：${user.username}`}
+              >
+                退出
+              </button>
             ) : (
               <NavLink
                 to="/login"
@@ -452,7 +447,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
                 )}
               </div>
 
-              {MOBILE_NAV_GROUPS.map((group) => (
+              {mobileNavGroups.map((group) => (
                 <div key={group.title} className="space-y-2">
                   <p
                     className="px-1 text-[11px] font-semibold tracking-[0.14em] uppercase"
@@ -492,26 +487,6 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
                   </div>
                 </div>
               ))}
-              {user?.role === "admin" && (
-                <div className="pt-1 border-t" style={{ borderColor: "var(--border-subtle)" }}>
-                  <NavLink
-                    to="/admin"
-                    onClick={() => setMobileMenuOpen(false)}
-                    className={({ isActive }) =>
-                      `flex items-center justify-center rounded-xl px-3 py-2.5 text-xs font-semibold transition-colors ${
-                        isActive ? "zen-nav-active" : ""
-                      }`
-                    }
-                    style={({ isActive }) =>
-                      isActive
-                        ? undefined
-                        : { background: "var(--accent-soft)", color: "var(--accent-primary)" }
-                    }
-                  >
-                    管理员 · 注册用户管理
-                  </NavLink>
-                </div>
-              )}
             </nav>
           </div>,
           document.body,

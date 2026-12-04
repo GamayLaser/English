@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router";
 import { AutoAdvance, DiffFeedbackCard } from "../components/english/DiffFeedbackCard";
 import { ERROR_LABELS } from "../components/english/RadarScoreCard";
-import { Button } from "../components/ui";
+import { Button, SelectDropdown } from "../components/ui";
 import { loadUserChunks } from "../features/chunks/chunksStore";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { evaluateTranslation } from "../features/english/deepseekEvaluator";
@@ -251,22 +251,25 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         </div>
 
         <div className="flex items-center gap-2 w-full sm:w-auto sm:ml-auto">
-          <select
+          <SelectDropdown
+            c={c}
             value={sourceFilter}
-            onChange={(e) => {
-              const s = e.target.value as PracticeSourceFilter;
+            ariaLabel="选择语料来源"
+            align="right"
+            className="flex-1 min-w-0 sm:flex-none sm:w-[132px]"
+            buttonClassName="!h-8 !rounded-lg !text-xs"
+            options={[
+              { value: "smart", label: "智能调度" },
+              { value: "chunks", label: "语块本优先" },
+              { value: "builtin", label: "内置句库" },
+            ]}
+            onChange={(next) => {
+              const s = next as PracticeSourceFilter;
               if (s === sourceFilter) return;
               setSourceFilter(s);
               switchSettings(directionMode, s);
             }}
-            className="h-8 flex-1 min-w-0 sm:flex-none rounded-lg border px-2.5 text-xs font-medium outline-none"
-            style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
-            aria-label="选择语料来源"
-          >
-            <option value="smart">智能调度</option>
-            <option value="chunks">语块本优先</option>
-            <option value="builtin">内置句库</option>
-          </select>
+          />
           <span
             className="inline-flex h-8 items-center rounded-lg px-2.5 text-xs font-semibold zen-tnum shrink-0"
             style={{ background: c.inputBg, color: c.accent }}

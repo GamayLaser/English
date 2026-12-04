@@ -18,7 +18,7 @@ import {
   saveListeningReport,
 } from "../features/listening/listeningProgress";
 import type { ThemeColors } from "../types";
-import Card from "../components/ui/Card";
+import { Card, SelectDropdown } from "../components/ui";
 
 const countDictationWords = (value: string) =>
   value.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g)?.length ?? 0;
@@ -44,8 +44,21 @@ function AudioVisualizerBars({ active, color }: { active: boolean; color: string
   );
 }
 
+const LEVEL_OPTIONS = [
+  { value: "all", label: "全部难度" },
+  { value: "basic", label: "基础" },
+  { value: "intermediate", label: "进阶" },
+  { value: "real", label: "真实场景" },
+] as const;
+
+const LEVEL_HINTS: Record<string, string> = {
+  basic: "基础",
+  intermediate: "进阶",
+  real: "真实场景",
+};
+
 export default function ListeningPractice({ c }: { c: ThemeColors }) {
-  const [articles, setArticles] = useState(loadListeningLibrary);
+  const [articles] = useState(loadListeningLibrary);
   const [id, setId] = useState(() => {
     const saved = loadLastListeningArticle();
     if (saved && articles.some((a) => a.id === saved)) return saved;
@@ -53,12 +66,13 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
     return firstPending?.id ?? articles[0]?.id ?? "";
   });
   const [levelFilter, setLevelFilter] = useState<"all" | "basic" | "intermediate" | "real">("all");
-  const article = articles.find((item) => item.id === id) ?? articles[0];
+  const filteredArticles = articles.filter((item) => levelFilter === "all" || item.level === levelFilter);
+  const articlePool = filteredArticles.length ? filteredArticles : articles;
+  const article = articlePool.find((item) => item.id === id) ?? articlePool[0];
   const [progress, setProgress] = useState(() =>
     article ? loadListeningProgress(article.id) : { draft: "", lastOpenedAt: 0 },
   );
   const [busy, setBusy] = useState(false);
-  const [audioBusy, setAudioBusy] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [showTranscript, setShowTranscript] = useState(false);
   const [instantChecked, setInstantChecked] = useState(false);
@@ -70,6 +84,13 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     return registerSpacebarMedia(() => spaceToggleRef.current());
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      stopBrowserSpeech();
+      speechPlayingRef.current = false;
+    };
   }, []);
 
   useEffect(() => {
@@ -130,7 +151,6 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
       stop();
       return;
     }
-    setAudioBusy(true);
     setMessage("");
     try {
       speechPlayingRef.current = true;
@@ -142,20 +162,17 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
       speechPlayingRef.current = false;
       setPlaying(false);
       setMessage(error instanceof Error ? error.message : "朗读失败，请重试。");
-    } finally {
-      setAudioBusy(false);
     }
   }
 
   spaceToggleRef.current = () => {
-    if (audioBusy) return false;
     if (playing) stop();
     else void play();
     return true;
   };
 
   async function score() {
-    if (!progress.draft.trim()) {
+    if (!words.some((w) => w.trim())) {
       setMessage("请先完成默写后再提交评分。");
       return;
     }
@@ -190,33 +207,37 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
           <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2 w-full sm:w-auto">
             {articles.length > 1 && (
               <div className="flex items-center gap-2 min-w-0">
-                <select
+                <SelectDropdown
+                  c={c}
                   value={levelFilter}
-                  onChange={(e) => setLevelFilter(e.target.value as typeof levelFilter)}
-                  className="h-9 shrink-0 rounded-xl border px-2 text-xs sm:text-[13px] font-medium outline-none"
-                  style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
-                  aria-label="筛选听力难度"
-                >
-                  <option value="all">全部难度</option>
-                  <option value="basic">基础</option>
-                  <option value="intermediate">进阶</option>
-                  <option value="real">真实场景</option>
-                </select>
-                <select
+                  ariaLabel="筛选听力难度"
+                  options={[...LEVEL_OPTIONS]}
+                  className="shrink-0 w-[112px] sm:w-[118px]"
+                  onChange={(nextLevel) => {
+                    const typed = nextLevel as typeof levelFilter;
+                    setLevelFilter(typed);
+                    const matching = articles.filter((item) => typed === "all" || item.level === typed);
+                    if (matching.length && !matching.some((item) => item.id === article.id)) {
+                      const nextPending = matching.find((item) => !loadListeningProgress(item.id).evaluation);
+                      setId((nextPending ?? matching[0]).id);
+                    }
+                  }}
+                />
+                <SelectDropdown
+                  c={c}
                   value={article.id}
-                  onChange={(e) => setId(e.target.value)}
-                  className="h-9 min-w-0 flex-1 rounded-xl border px-2.5 text-xs sm:text-[13px] font-medium outline-none sm:max-w-[200px]"
-                  style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
-                  aria-label="选择听力原文"
-                >
-                  {articles
-                    .filter((item) => levelFilter === "all" || item.level === levelFilter)
-                    .map((item) => (
-                      <option key={item.id} value={item.id}>
-                        {item.title}
-                      </option>
-                    ))}
-                </select>
+                  ariaLabel="选择听力原文"
+                  searchable={articlePool.length > 6}
+                  searchPlaceholder="搜索文章标题…"
+                  align="right"
+                  className="min-w-0 flex-1 sm:w-[216px]"
+                  options={articlePool.map((item) => ({
+                    value: item.id,
+                    label: item.title,
+                    hint: loadListeningProgress(item.id).evaluation ? "已评分" : LEVEL_HINTS[item.level],
+                  }))}
+                  onChange={(nextId) => setId(nextId)}
+                />
               </div>
             )}
             <div className="flex items-center justify-between sm:justify-start gap-2">
@@ -224,7 +245,6 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
               <EnglishButton
                 variant={playing ? "danger" : "primary"}
                 c={c}
-                disabled={audioBusy}
                 onClick={() => (playing ? stop() : void play())}
                 className="flex-1 sm:flex-none justify-center"
               >
@@ -235,7 +255,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                     <polygon points="6 4 20 12 6 20 6 4" />
                   )}
                 </svg>
-                {audioBusy ? "正在准备…" : playing ? "停止朗读" : "朗读原文"}
+                {playing ? "停止朗读" : "朗读原文"}
               </EnglishButton>
             </div>
           </div>
@@ -261,7 +281,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
           {referenceWords.map((reference, index) => {
             const standardWord = reference.replace(/[.,!?;:]/g, "");
             const currentWord = showTranscript ? standardWord : words[index] ?? "";
-            const wordLength = Math.max(3, standardWord.length, currentWord.length + 0.4);
+            const charCount = Math.max(4, standardWord.length, currentWord.length);
             const punctuation = reference.match(/[.,!?;:]+$/)?.[0];
             const isMatched = currentWord.trim().toLowerCase() === standardWord.toLowerCase();
             const underlineColor = instantChecked
@@ -293,12 +313,26 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                     if (event.key === " ") {
                       event.preventDefault();
                       refs.current[index + 1]?.focus();
+                    } else if (event.key === "Backspace" && !currentWord && index > 0) {
+                      event.preventDefault();
+                      refs.current[index - 1]?.focus();
+                    } else if (event.key === "ArrowLeft" && event.currentTarget.selectionStart === 0 && index > 0) {
+                      event.preventDefault();
+                      refs.current[index - 1]?.focus();
+                    } else if (
+                      event.key === "ArrowRight" &&
+                      event.currentTarget.selectionEnd === currentWord.length &&
+                      index + 1 < count
+                    ) {
+                      event.preventDefault();
+                      refs.current[index + 1]?.focus();
                     }
                   }}
-                  className="bg-transparent px-1 sm:px-2 pb-1 sm:pb-1.5 text-base sm:text-[20px] leading-relaxed font-serif text-center outline-none max-w-full"
+                  className="bg-transparent px-2 pb-1.5 sm:pb-2 text-base sm:text-[20px] leading-normal font-serif text-center outline-none max-w-full"
                   style={{
-                    width: `${wordLength}ch`,
-                    boxSizing: "content-box",
+                    width: `calc(${charCount}ch + 1.25rem)`,
+                    minWidth: "3.25rem",
+                    boxSizing: "border-box",
                     border: "none",
                     backgroundImage: `linear-gradient(90deg, ${underlineColor}, ${instantChecked ? underlineColor : c.fgMuted})`,
                     backgroundPosition: "left bottom",
@@ -309,7 +343,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                   aria-label={`第 ${index + 1} 个默写单词`}
                 />
                 {punctuation && (
-                  <span className="pb-0.5 text-sm sm:text-base" style={{ color: c.fg }}>
+                  <span className="pb-1.5 sm:pb-2 text-sm sm:text-base" style={{ color: c.fg }}>
                     {punctuation}
                   </span>
                 )}
@@ -380,7 +414,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                 c={c}
                 onClick={() => {
                   const nextArticleId = completeListeningGroup({
-                    articles,
+                    articles: articlePool,
                     article,
                     progress: { ...progress, draft: words.filter(Boolean).join(" ") },
                     completedAt: Date.now(),
