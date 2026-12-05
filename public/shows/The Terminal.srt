@@ -91,7 +91,7 @@ Sir. Sir. Passport.
 Thank you.
 
 24
-00:02:18,860 --> 00:02:22,433
+00:02:18,972 --> 00:02:22,433
 Welcome, Mr. Navorski.
 
 25
@@ -239,7 +239,7 @@ How are we doing on that? Do we have an interpreter?
 But I understand that you speak a little English.
 
 61
-00:05:14,430 --> 00:05:16,280
+00:05:14,540 --> 00:05:16,280
 Yes. You do?
 
 62
@@ -799,7 +799,7 @@ until you get approval from Washington.
 Really? I don't know what to say.
 
 201
-00:19:11,300 --> 00:19:14,540
+00:19:11,520 --> 00:19:14,540
 Jesus. Richard, is this real? Oh, it's real, Frank.
 
 202
@@ -967,7 +967,7 @@ You released him, sir. You put him there.
 Why doesn't he walk out the doors? Why doesn't he try to escape?
 
 243
-00:22:30,470 --> 00:22:34,460
+00:22:30,560 --> 00:22:34,460
 Sir, you told him to wait. I didn't think he'd actually do it.
 
 244
@@ -975,11 +975,11 @@ Sir, you told him to wait. I didn't think he'd actually do it.
 I mean, he's in a crack. Who the hell waits in a crack?
 
 245
-00:22:42,030 --> 00:22:43,405
+00:22:42,030 --> 00:22:43,345
 No news from the State Department,
 
 246
-00:22:43,405 --> 00:22:45,947
+00:22:43,345 --> 00:22:45,947
 but we can deport him in a few days.
 
 247
@@ -1527,7 +1527,7 @@ It's my job. Stay off my floor. Stay away from my mop.
 Food. If you touch it again, I kill you.
 
 383
-00:37:42,240 --> 00:37:44,730
+00:37:42,560 --> 00:37:45,012
 Hey. I'm Enrique Cruz.
 
 384
@@ -1823,7 +1823,7 @@ It's a man of misery.
 Misery?
 
 457
-00:42:43,350 --> 00:42:47,840
+00:42:43,420 --> 00:42:47,840
 Mystery? No, no. Misery. Man of misery.
 
 458
@@ -1919,11 +1919,11 @@ then the CBP will be forced to begin Expedited Removal Procedures,
 to bring you to an immigration judge and let you plead your case for asylum.
 
 481
-00:44:28,880 --> 00:44:29,460
+00:44:27,206 --> 00:44:29,416
 Asylum.
 
 482
-00:44:29,510 --> 00:44:34,200
+00:44:29,500 --> 00:44:34,588
 Unfortunately, the courts are so backed up with asylum cases
 
 483
@@ -1959,7 +1959,7 @@ You can go to New York City tonight.
 But you only get to go if we can establish a credible fear.
 
 491
-00:45:08,730 --> 00:45:12,040
+00:45:10,200 --> 00:45:12,040
 Fear? Mmm-hmm. Fear.
 
 492
@@ -2071,7 +2071,7 @@ Viktor, please don't be afraid to tell me you're afraid of Krakozhia.
 Is home. I am not afraid from my home.
 
 519
-00:46:55,480 --> 00:46:58,760
+00:46:55,580 --> 00:46:58,760
 So? I go to New York City now?
 
 520
@@ -2151,7 +2151,7 @@ You make a habit out of listening to other people's conversations?
 No, I try to call home.
 
 539
-00:48:39,480 --> 00:48:41,580
+00:48:39,620 --> 00:48:41,580
 So then...
 
 540
@@ -2327,7 +2327,7 @@ but if you'd like to grab some dinner, we can run right out and catch a cab.
 I know a place that has the greatest cannelloni.
 
 583
-00:51:36,060 --> 00:51:38,260
+00:51:36,340 --> 00:51:38,260
 No, I can't.
 
 584
@@ -2355,7 +2355,7 @@ I am so sorry.
 I must come off like a complete nut job or something.
 
 590
-00:52:00,570 --> 00:52:02,730
+00:52:00,493 --> 00:52:02,730
 No. I didn't want to eat alone.
 
 591
@@ -2687,7 +2687,7 @@ What is in there?
 This is jazz.
 
 673
-00:59:45,100 --> 00:59:47,124
+00:59:45,290 --> 00:59:47,124
 Jazz? Jazz, yes.
 
 674
@@ -2747,15 +2747,15 @@ I checked it out. There were witnesses.
 Those are Cher's panties.
 
 688
-01:00:27,320 --> 01:00:28,830
+01:00:27,374 --> 01:00:29,125
 Ready? Hurry up.
 
 689
-01:00:28,940 --> 01:00:31,510
+01:00:29,209 --> 01:00:31,919
 So, will we share the panties?
 
 690
-01:00:31,740 --> 01:00:33,240
+01:00:32,004 --> 01:00:33,296
 No, no, no. Not if I win.
 
 691
@@ -2879,7 +2879,7 @@ His stomach is so full up with poison that his body rejects it,
 and he doesn't die.
 
 721
-01:02:12,260 --> 01:02:15,480
+01:02:12,400 --> 01:02:15,480
 See? Ego. Saved his life.
 
 722
@@ -3043,7 +3043,7 @@ I know that. How much?
 $19 an hour.
 
 762
-01:04:36,860 --> 01:04:40,820
+01:04:36,915 --> 01:04:40,760
 Unbelievable. Do you know that's more than I make?
 
 763
@@ -3103,7 +3103,7 @@ Well, what about a federal prison?
 Well, what about another airport?
 
 777
-01:05:29,950 --> 01:05:32,050
+01:05:29,980 --> 01:05:32,511
 Hello? Hello?
 
 778
@@ -3119,7 +3119,7 @@ Did you try the FBI? I tried everybody. Nobody'll take him.
 You want me to bring him back to the terminal?
 
 781
-01:05:46,960 --> 01:05:50,300
+01:05:47,040 --> 01:05:50,300
 No. From now on, Navorski lives here.
 
 782
@@ -3283,7 +3283,7 @@ I help you? Why? I don't want anybody to get hurt.
 This guy's very upset.
 
 822
-01:08:10,410 --> 01:08:14,039
+01:08:10,520 --> 01:08:13,964
 Just calm him down, and I'll let you back in the terminal.
 
 823
@@ -3943,7 +3943,7 @@ On sale, $149.99.
 That's a bargain.
 
 987
-01:23:16,070 --> 01:23:18,210
+01:23:16,241 --> 01:23:18,210
 Napoleon? Yes, yes.
 
 988
@@ -4247,7 +4247,7 @@ So, when do you come back?
 I will be here.
 
 1063
-01:29:15,000 --> 01:29:17,440
+01:29:15,017 --> 01:29:17,440
 But what if your schedule changes?
 
 1064
@@ -4255,7 +4255,7 @@ But what if your schedule changes?
 Maybe we should exchange phone numbers.
 
 1065
-01:29:20,127 --> 01:29:22,510
+01:29:20,188 --> 01:29:22,510
 No. I will be here.
 
 1066
@@ -4363,15 +4363,15 @@ Do you know why he's here and where he's from?
 No. We're just friends.
 
 1092
-01:34:14,260 --> 01:34:16,750
+01:34:14,274 --> 01:34:16,608
 Have you noticed that he hides a can
 
 1093
-01:34:16,750 --> 01:34:19,320
+01:34:16,693 --> 01:34:20,404
 of dry roasted peanuts in his bag?
 
 1094
-01:34:20,410 --> 01:34:23,480
+01:34:20,660 --> 01:34:23,480
 So? What do you make of that?
 
 1095
@@ -4531,7 +4531,7 @@ It no work.
 It should shoot, big water up to ceiling.
 
 1134
-01:37:39,770 --> 01:37:45,880
+01:37:41,180 --> 01:37:45,880
 Just tell me the truth. Did you escape from an institution?
 
 1135
@@ -4895,7 +4895,7 @@ Dixon.
 The war in my country is over.
 
 1225
-01:46:24,020 --> 01:46:27,480
+01:46:24,170 --> 01:46:27,480
 Yeah. I know. Congratulations.
 
 1226
@@ -4999,7 +4999,7 @@ Yep.
 And then there's this guy, Enrique Cruz. I think you also know Enrique.
 
 1251
-01:48:16,960 --> 01:48:21,880
+01:48:17,032 --> 01:48:21,880
 Enrique has been letting people into the food preparation area.
 
 1252
@@ -5019,7 +5019,7 @@ But I'm going to have to let him go.
 And then there's Gupta Rajan. He's a janitor.
 
 1256
-01:48:33,190 --> 01:48:37,680
+01:48:33,260 --> 01:48:37,680
 But he's wanted for assaulting a police officer back in India in 1979.
 
 1257
@@ -5203,7 +5203,7 @@ We're right behind you.
 Viktor's leaving.
 
 1302
-01:53:17,430 --> 01:53:20,990
+01:53:17,374 --> 01:53:20,990
 Monica, Viktor's leaving. I know. He's going home.
 
 1303
@@ -5211,7 +5211,7 @@ Monica, Viktor's leaving. I know. He's going home.
 He's going for the front door, out to the city.
 
 1304
-01:53:23,490 --> 01:53:25,270
+01:53:23,500 --> 01:53:25,173
 What? Oh, my...
 
 1305
@@ -5379,7 +5379,7 @@ They have happy hour specials and live music. Do you like jazz?
 Let's do Killer Joe. It worked all right last night.
 
 1346
-01:58:47,880 --> 01:58:50,790
+01:58:47,860 --> 01:58:50,790
 Yes? You are Benny Golson?
 
 1347

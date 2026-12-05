@@ -21,5 +21,13 @@ class FinalizeTests(unittest.TestCase):
         cues=[dict(text='The good thing about Vietnam.')]
         words=[dict(word=w,start=a,end=b,probability=.99) for w,a,b in [('The',10.,23.),('good',23.,23.2),('thing',23.2,23.5),('about',23.5,23.7),('Vietnam',23.7,24.2)]]
         self.assertNotIn('start',observed_endpoints(cues,words)[0])
+    def test_first_word_detached_across_silence_is_not_a_reliable_prefix(self):
+        cues=[dict(text='So you look for answers.')]
+        words=[dict(word=w,start=a,end=b,probability=.99) for w,a,b in [('So',10.,10.1),('you',11.4,11.5),('look',11.5,11.7),('for',11.7,11.8),('answers',11.8,12.1)]]
+        self.assertNotIn('start',observed_endpoints(cues,words)[0])
+    def test_scattered_caption_lead_ins_are_not_a_coherent_edition_clock(self):
+        cues=[dict(start=100+i*6,end=104+i*6) for i in range(6)]
+        evidence=[dict(start=c['start']+d,end=c['end']-.8,coverage=1.,probability=.95) for c,d in zip(cues,[-.2,.25,-2.2,-1.9,-.03,-1.45])]
+        validate_source_clock(cues,evidence)
 
 if __name__=='__main__':unittest.main()

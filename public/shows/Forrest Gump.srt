@@ -151,7 +151,7 @@ Mama said that the "Forrest" part
 was to remind me that sometimes we all do things that,
 
 39
-00:06:04,871 --> 00:06:07,020
+00:06:04,900 --> 00:06:07,700
 well, just don't make no sense.
 
 40
@@ -367,7 +367,7 @@ You don't say much, do you?
 "First, there..." Mama, what's "vacation" mean?
 
 93
-00:09:52,150 --> 00:09:54,610
+00:09:52,200 --> 00:09:54,885
 Vacation? Where Daddy went.
 
 94
@@ -379,7 +379,7 @@ Vacation's when you go somewhere
 and you don't ever come back.
 
 96
-00:10:09,090 --> 00:10:12,940
+00:10:09,360 --> 00:10:12,940
 Anyway, I guess you could say me and Mama was on our own.
 
 97
@@ -427,7 +427,7 @@ One time, a young man was staying with us,
 and he had him a guitar case.
 
 108
-00:11:01,260 --> 00:11:04,900
+00:11:01,202 --> 00:11:04,840
 Forrest! I told you not to bother this nice young man.
 
 109
@@ -439,11 +439,11 @@ Oh, no, that's all right, ma'am.
 I was just showing him a thing or two on the guitar here.
 
 111
-00:11:08,800 --> 00:11:12,200
+00:11:09,580 --> 00:11:12,588
 All right, but your supper's ready if y'all want to eat.
 
 112
-00:11:12,520 --> 00:11:14,280
+00:11:12,604 --> 00:11:14,280
 Yeah, that sounds good. Thank you, ma'am.
 
 113
@@ -1431,7 +1431,7 @@ Congratulations. How does it feel to be an All-American?
 It's an honor, sir.
 
 359
-00:30:21,400 --> 00:30:23,560
+00:30:21,612 --> 00:30:23,560
 Congratulations. How does it feel to be an All-American?
 
 360
@@ -1439,7 +1439,7 @@ Congratulations. How does it feel to be an All-American?
 Very good, sir.
 
 361
-00:30:26,220 --> 00:30:28,500
+00:30:26,241 --> 00:30:28,500
 Congratulations. How does it feel to be an All-American?
 
 362
@@ -1447,7 +1447,7 @@ Congratulations. How does it feel to be an All-American?
 Very good, sir.
 
 363
-00:30:30,450 --> 00:30:34,248
+00:30:30,579 --> 00:30:34,248
 Congratulations. How do you feel? I gotta pee.
 
 364
@@ -1495,7 +1495,7 @@ Now can you believe it?
 After only five years of playing football, I got a college degree.
 
 375
-00:31:20,980 --> 00:31:22,560
+00:31:20,720 --> 00:31:22,797
 Congratulations, son.
 
 376
@@ -1507,7 +1507,7 @@ Mama was so proud.
 Forrest, I'm so proud of you. Here, I'll hold this for you.
 
 378
-00:31:30,800 --> 00:31:32,520
+00:31:30,860 --> 00:31:32,520
 Congratulations, son.
 
 379
@@ -1567,7 +1567,7 @@ I didn't know who I might meet, or what they might ask.
 You ever been on a real shrimp boat?
 
 393
-00:32:20,890 --> 00:32:24,240
+00:32:21,120 --> 00:32:24,240
 No, but I been on a real big boat.
 
 394
@@ -1931,7 +1931,7 @@ Just... You can't keep doing this all the time.
 I can't help it. I love you.
 
 484
-00:38:23,270 --> 00:38:26,520
+00:38:23,300 --> 00:38:26,520
 Forrest, you don't know what love is.
 
 485
@@ -2231,11 +2231,11 @@ If you boys are hungry, we got steaks burning right over here.
 Two standing orders in this platoon:
 
 559
-00:44:01,450 --> 00:44:03,720
+00:44:01,620 --> 00:44:03,720
 one, take good care of your feet,
 
 560
-00:44:04,010 --> 00:44:08,860
+00:44:04,200 --> 00:44:09,271
 two, try not to do anything stupid, like getting yourself killed.
 
 561
@@ -2287,7 +2287,7 @@ but I think some of America's best young men served in this war.
 There was Dallas, from Phoenix,
 
 573
-00:45:44,210 --> 00:45:46,780
+00:45:44,320 --> 00:45:46,780
 Cleveland, he was from Detroit.
 
 574
@@ -2367,7 +2367,7 @@ rain that flew in sideways.
 And sometimes, rain even seemed to come straight up from underneath.
 
 593
-00:47:02,420 --> 00:47:04,946
+00:47:02,570 --> 00:47:04,946
 Shoot, it even rained at night.
 
 594
@@ -2879,7 +2879,7 @@ It was a bullet, wasn't it?
 A bullet? That jumped up and bit you.
 
 721
-00:56:44,930 --> 00:56:47,070
+00:56:45,027 --> 00:56:47,070
 Oh, yes, sir.
 
 722
@@ -2939,7 +2939,7 @@ Cooper, Larson,
 Webster,
 
 736
-00:57:57,490 --> 00:58:01,018
+00:57:57,516 --> 00:58:01,018
 Gump. Gump. I'm Forrest Gump.
 
 737
@@ -3003,7 +3003,7 @@ All right.
 For some reason, Ping-Pong came very natural to me.
 
 752
-00:59:15,240 --> 00:59:18,100
+00:59:15,552 --> 00:59:17,750
 See? Any idiot can play.
 
 753
@@ -3131,7 +3131,7 @@ Yes, sir!
 As you were.
 
 784
-01:02:18,440 --> 01:02:22,440
+01:02:18,820 --> 01:02:22,440
 Son, you've been awarded the Medal of Honor.
 
 785
@@ -3599,7 +3599,7 @@ And how she'd discovered ways to expand her mind
 and learn how to live in harmony,
 
 901
-01:10:58,720 --> 01:11:02,560
+01:11:00,220 --> 01:11:02,560
 which must be out west somewhere,
 
 902
@@ -3663,7 +3663,7 @@ You know what I think?
 I think you should go home to Greenbow, Alabama!
 
 917
-01:12:05,690 --> 01:12:10,580
+01:12:06,040 --> 01:12:10,580
 Forrest, we have very different lives, you know.
 
 918
@@ -3975,15 +3975,15 @@ I'll get to walk beside him in the kingdom of heaven.
 Did you hear what I said?
 
 995
-01:18:12,950 --> 01:18:17,120
+01:18:13,100 --> 01:18:17,120
 Walk beside him in the kingdom of heaven.
 
 996
-01:18:17,160 --> 01:18:19,860
+01:18:17,180 --> 01:18:20,320
 Well, kiss my crippled ass.
 
 997
-01:18:20,220 --> 01:18:23,600
+01:18:20,320 --> 01:18:23,600
 God is listening? What a crock of shit.
 
 998
@@ -4539,7 +4539,7 @@ Now, Bubba had told me everything he knew about shrimping,
 but you know what I found out?
 
 1136
-01:28:46,740 --> 01:28:48,700
+01:28:47,072 --> 01:28:48,700
 Shrimping is tough.
 
 1137
@@ -4755,7 +4755,7 @@ Speaking with local officials, this reporter has learned,
 in fact, only one shrimping boat actually survived the storm.
 
 1190
-01:36:13,200 --> 01:36:15,978
+01:36:13,280 --> 01:36:15,978
 Louise. Louise, there's Forrest.
 
 1191
@@ -4903,7 +4903,7 @@ Why are you dying, Mama? It's my time.
 It's just my time.
 
 1227
-01:40:11,920 --> 01:40:16,160
+01:40:12,090 --> 01:40:16,020
 Now, don't you be afraid, sweetheart.
 
 1228
@@ -4923,7 +4923,7 @@ I didn't know it, but I was destined to be your mama.
 I did the best I could. You did good, Mama.
 
 1232
-01:40:35,140 --> 01:40:40,220
+01:40:35,260 --> 01:40:40,220
 Well, I happen to believe you make your own destiny.
 
 1233
@@ -5599,11 +5599,11 @@ I'm supposed to go on the number nine bus to Richmond Street
 and get off and go one block left to 1947 Henry Street, Apartment 4.
 
 1401
-01:59:35,919 --> 01:59:39,588
+01:59:35,878 --> 01:59:38,760
 Why, you don't need to take a bus.
 
 1402
-01:59:39,714 --> 01:59:44,260
+01:59:39,330 --> 01:59:44,140
 Henry Street is just five or six blocks down that way.
 
 1403
@@ -5711,7 +5711,7 @@ Listen, next week my schedule changes, so I'll be able to... But thanks...
 No problem. Got to go, Jen, I'm double-parked.
 
 1429
-02:01:36,626 --> 02:01:38,582
+02:01:36,706 --> 02:01:38,582
 Okay. Thanks. Bye.
 
 1430
@@ -5843,7 +5843,7 @@ Okay.
 Please take your seats.
 
 1462
-02:04:54,170 --> 02:04:56,410
+02:04:54,404 --> 02:04:56,410
 Forrest? It's time to start.
 
 1463
@@ -5895,7 +5895,7 @@ Lieutenant Dan. Hi, Forrest.
 Lieutenant Dan, this is my Jenny.
 
 1475
-02:06:30,380 --> 02:06:33,080
+02:06:30,708 --> 02:06:32,980
 Hey. It's nice to meet you finally.
 
 1476
@@ -6119,7 +6119,7 @@ If there's anything you need, I won't be far away.
 Here's your bus. Okay.
 
 1531
-02:13:07,790 --> 02:13:11,090
+02:13:08,397 --> 02:13:11,090
 Hey. I know this.
 
 1532

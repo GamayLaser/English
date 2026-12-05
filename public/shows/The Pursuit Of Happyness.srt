@@ -591,7 +591,7 @@ For what?
 I wanna see about a job there.
 
 149
-00:10:54,100 --> 00:10:55,880
+00:10:54,185 --> 00:10:55,880
 Yeah? What job?
 
 150
@@ -1531,7 +1531,7 @@ Somebody, uh, stole a scanner. I had to run the old girl down...
 Whatever.
 
 384
-00:23:34,980 --> 00:23:37,312
+00:23:34,777 --> 00:23:37,312
 What? Whatever, Chris.
 
 385
@@ -1587,7 +1587,7 @@ You said that before, when I got pregnant. "It'll be fine."
 So you don't trust me now?
 
 398
-00:24:05,490 --> 00:24:07,660
+00:24:05,680 --> 00:24:07,660
 Whatever. I don't care.
 
 399
@@ -1991,7 +1991,7 @@ and the Declaration of Independence...
 and the part about our right to life,
 
 499
-00:31:30,480 --> 00:31:33,060
+00:31:30,640 --> 00:31:33,060
 liberty and the pursuit of happiness.
 
 500
@@ -2067,11 +2067,11 @@ in the morning.
 We're interviewing for the internships.
 
 518
-00:32:52,780 --> 00:32:53,900
+00:32:52,780 --> 00:32:53,855
 You got a pen and paper?
 
 519
-00:32:54,060 --> 00:32:56,587
+00:32:53,870 --> 00:32:56,587
 Uh. Yes. Uh, yes, I do.
 
 520
@@ -2339,7 +2339,7 @@ Come on.
 Christopher.
 
 586
-00:37:15,580 --> 00:37:18,299
+00:37:15,447 --> 00:37:18,299
 Hey. Listen, I need the rent. Yeah.
 
 587
@@ -2459,11 +2459,11 @@ I... I have to pick up my son.
 You verify at 9:30 tomorrow.
 
 616
-00:39:22,850 --> 00:39:26,080
+00:39:23,226 --> 00:39:26,093
 Sir... I have a job interview at Dean Witter
 
 617
-00:39:26,080 --> 00:39:27,862
+00:39:26,095 --> 00:39:27,862
 at 10:15 tomorrow morning.
 
 618
@@ -2807,7 +2807,7 @@ One too many, apparently.
 Was he ever dressed like this?
 
 703
-00:44:30,810 --> 00:44:33,570
+00:44:30,840 --> 00:44:34,017
 No. No. Jacket and tie.
 
 704
@@ -2943,7 +2943,7 @@ What are you talking...? You hounded me for this.
 You stood here...
 
 737
-00:46:11,350 --> 00:46:13,960
+00:46:12,301 --> 00:46:13,960
 Listen. There's no salary. No.
 
 738
@@ -3239,7 +3239,7 @@ Yep.
 Hey. You know what today is?
 
 811
-00:53:40,820 --> 00:53:42,080
+00:53:40,866 --> 00:53:42,020
 Yeah. What?
 
 812
@@ -3299,7 +3299,7 @@ Oh-ho!
 Okay.
 
 826
-00:54:08,860 --> 00:54:11,315
+00:54:08,760 --> 00:54:11,305
 Yeah. I don't know, you know.
 
 827
@@ -3851,7 +3851,7 @@ Did you see it? I lost my shoe.
 No, I'm sorry.
 
 964
-01:01:07,111 --> 01:01:10,362
+01:01:07,111 --> 01:01:10,100
 Hey. Hey. Where are you going?
 
 965
@@ -4891,7 +4891,7 @@ which was millions.
 Yeah!
 
 1224
-01:13:23,698 --> 01:13:27,265
+01:13:23,698 --> 01:13:25,400
 It was a way to another place.
 
 1225
@@ -4967,7 +4967,7 @@ I'm gonna let you direct our fund.
 That's just not gonna happen anytime soon, buddy.
 
 1243
-01:14:02,720 --> 01:14:04,380
+01:14:02,700 --> 01:14:04,503
 So... you know, come on, relax.
 
 1244
@@ -5043,7 +5043,7 @@ Jackrabbit.
 Seemed we were...
 
 1262
-01:15:23,060 --> 01:15:24,899
+01:15:23,060 --> 01:15:23,800
 doing good.
 
 1263
@@ -5367,7 +5367,7 @@ No. No, no. Uh... Just give me a second.
 I'm sure I can... I'm gonna be able to figure it out.
 
 1343
-01:20:38,431 --> 01:20:40,932
+01:20:38,680 --> 01:20:40,932
 Chris. Chris. Just come back when it's working.
 
 1344
@@ -5375,7 +5375,7 @@ Chris. Chris. Just come back when it's working.
 No. No. I... I... I have to fix it now.
 
 1345
-01:20:42,670 --> 01:20:42,930
+01:20:42,586 --> 01:20:43,968
 No.
 
 1346
@@ -5671,7 +5671,7 @@ We gotta find someplace safe.
 Like what?
 
 1419
-01:26:54,960 --> 01:26:57,842
+01:26:54,908 --> 01:26:57,842
 Um... we need a cave.
 
 1420
@@ -5783,7 +5783,7 @@ Awesome.
 Hey, let 'em win a round.
 
 1447
-01:29:09,960 --> 01:29:12,160
+01:29:09,943 --> 01:29:12,160
 Deborah. Someone's asking for you.
 
 1448
@@ -6483,7 +6483,7 @@ Here's my number. Call me, okay?
 Yes, sir. Absolutely. Thank you very much.
 
 1622
-01:40:01,340 --> 01:40:03,640
+01:40:01,292 --> 01:40:03,640
 Chris. You got five bucks?
 
 1623
@@ -6591,11 +6591,11 @@ Unless you wanna... sleep in a room with me
 for the rest of your life.
 
 1649
-01:42:50,578 --> 01:42:53,047
+01:42:50,630 --> 01:42:53,047
 I don't mind. Hm.
 
 1650
-01:42:53,049 --> 01:42:54,815
+01:42:53,049 --> 01:42:54,060
 Yeah, you will.
 
 1651
@@ -6859,7 +6859,7 @@ Rumor has it you signed 31 accounts for us
 from Pacific Bell.
 
 1716
-01:47:48,810 --> 01:47:50,177
+01:47:48,761 --> 01:47:50,177
 Yeah, I, uh...
 
 1717
@@ -6967,7 +6967,7 @@ I thought I'd, uh...
 wear a shirt today.
 
 1743
-01:49:37,600 --> 01:49:40,540
+01:49:37,619 --> 01:49:40,540
 Um... you know, being the last day and all.
 
 1744
@@ -7003,7 +7003,7 @@ Would you like that, Chris?
 Yes, sir.
 
 1752
-01:50:02,720 --> 01:50:05,240
+01:50:02,711 --> 01:50:05,210
 Good. We couldn't be happier.
 
 1753
@@ -7115,15 +7115,15 @@ Hey, Dad, listen to this. Knock, knock.
 What? Who's there?
 
 1780
-01:53:00,610 --> 01:53:02,310
+01:53:00,339 --> 01:53:02,310
 Shelby. Shelby who?
 
 1781
-01:53:07,400 --> 01:53:08,820
+01:53:07,329 --> 01:53:08,728
 Knock, knock. Who's there?
 
 1782
-01:53:08,900 --> 01:53:10,560
+01:53:08,730 --> 01:53:10,463
 Nobody. Nobody who?
 
 1783

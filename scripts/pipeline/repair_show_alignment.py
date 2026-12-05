@@ -16,7 +16,7 @@ from show_alignment import ROOT,WORK,parse_srt,tokens,decode,cached_emissions,ct
 VERSION='shows-medium-en-review-v3'
 MODEL=None
 
-def repair_text(text):
+def repair_text(text,repair_i=True):
     music=bool(re.search(r'[♪♫]|(?:^|\s)[JjNn][\"\x27’‘“”\ufffd]+',text))
     if music:
         text=re.sub(r'^[♪♫\s]+|[♪♫\s]+$','',text)
@@ -26,6 +26,9 @@ def repair_text(text):
     text=re.sub(r"\b[A-Z][A-Za-z0-9.'’-]*(?: [A-Z][A-Za-z0-9.'’-]*){0,2}:\s+",'',text)
     text=re.sub(r'\s+',' ',text).strip()
     text=re.sub(r'\b0[hH]\b','Oh',text)
+    if repair_i:
+        text=re.sub(r'\bl\b','I',text)
+        text=re.sub(r'\bl([tnf])\b',lambda m:'I'+m[1],text)
     return ('♪ '+text if music and text else text),music
 
 def verify_first_pass_identity(report,job):

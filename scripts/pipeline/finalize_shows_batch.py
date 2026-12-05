@@ -15,7 +15,7 @@ from show_alignment import acoustic_text
 from alignment_crosscheck import map_words
 from repair_show_alignment import repair_text,verify_first_pass_identity,source_exclusion
 
-VERSION='source-checked-asr-consensus-release-v1'
+VERSION='source-checked-asr-consensus-release-v2'
 
 def validate_source_clock(cues,evidence,endpoints=None):
     blocks={};tails={}
@@ -33,7 +33,9 @@ def validate_source_clock(cues,evidence,endpoints=None):
     bad={minute:delta for minute,delta in medians.items() if abs(delta)>.6
          and len(tails.get(minute,[]))>=3 and delta*statistics.median(tails[minute])>0
          and abs(statistics.median(tails[minute]))>.35
-         and abs(delta-statistics.median(tails[minute]))<.5}
+         and abs(delta-statistics.median(tails[minute]))<.5
+         and statistics.median(abs(v-statistics.median(blocks[minute])) for v in blocks[minute])<=.3
+         and statistics.median(abs(v-statistics.median(tails[minute])) for v in tails[minute])<=.3}
     if bad:raise ValueError('Source edition/clock mismatch: '+str(bad))
     return medians
 
@@ -84,12 +86,13 @@ def observed_endpoints(cues,words):
             probability=statistics.mean(w.get('probability',.7) for w in hits)
             if probability<.75 or any(w['end']<=w['start'] for w in hits):continue
             if any(w['end']-w['start']>min(1.3,.45+.1*len(w['text'])) for w in hits):continue
-            if any(y['start']-x['end']>1.5 for x,y in zip(hits,hits[1:])):continue
+            if any(y['start']-x['end']>(.45 if side=='start' else 1.5) for x,y in zip(hits,hits[1:])):continue
             row[side]=hits[0]['start'] if side=='start' else hits[-1]['end']
             row[side+'Tokens']=len(hits);row[side+'Probability']=probability
         if 'start' not in row and a<b and a in mapping:
             word=mapping[a]
-            if word.get('probability',0)>=.75 and 0<word['end']-word['start']<=min(1.3,.45+.1*len(word['text'])):
+            detached=a+1<b and a+1 in mapping and mapping[a+1]['start']-word['end']>.45
+            if not detached and word.get('probability',0)>=.75 and 0<word['end']-word['start']<=min(1.3,.45+.1*len(word['text'])):
                 row.update(start=word['start'],startTokens=1,startProbability=word['probability'])
         result.append(row)
     return result
@@ -138,16 +141,18 @@ def prepare(job,write=False):
     assert center_path.exists() or not write,'Complete center-channel review before publishing'
     if center_path.exists():
         payload=json.loads(center_path.read_text(encoding='utf-8'))
-        assert payload['version']=='dialogue-center-boundaries-v1'
+        assert payload['version'] in ('dialogue-center-boundaries-v1','dialogue-center-boundaries-v2')
         assert payload['sourceFingerprint']==job['sourceFingerprint'] and payload['subtitleSha256']==job['subtitleSha256']
-        center={r['index']:r for r in payload['results'] if 'start' in r and r.get('text',repair_text(cues[r['index']]['text'])[0])==cleaned[r['index']]['text']}
+        center={r['index']:r for r in payload['results'] if 'start' in r
+            and not (payload['version']=='dialogue-center-boundaries-v1' and r['method']=='center-independent-medium-prefix')
+            and r.get('text',repair_text(cues[r['index']]['text'],repair_i=False)[0])==cleaned[r['index']]['text']}
     second_path=WORK/'repair-reports'/(name+'.json');second={};blocked=set()
     if second_path.exists():
         payload=json.loads(second_path.read_text(encoding='utf-8'))
         if payload.get('version')=='shows-medium-en-review-v3' and payload.get('sourceFingerprint')==job['sourceFingerprint'] and payload.get('subtitleSha256')==job['subtitleSha256']:
             blocked={r['index'] for r in payload['review']}
             blocked|={r['previousIndex'] for r in payload['review'] if 'previousIndex' in r}
-            second={c['sourceIndex']:c for c in payload.get('alignedCues',[]) if c['sourceIndex'] not in blocked and c['method'].startswith('medium')}
+            second={c['sourceIndex']:c for c in payload.get('alignedCues',[]) if c['sourceIndex'] not in blocked and c['method'].startswith('medium') and c['text']==cleaned[c['sourceIndex']]['text']}
     def original(i,text,reason):
         cue=cues[i]
         local=sorted(anchors,key=lambda a:abs(a['index']-i))[:8]

@@ -283,7 +283,7 @@ Along time ago. Eat your apple slices.
 So we eat in the library every day.
 
 72
-00:02:59,460 --> 00:03:00,480
+00:02:59,221 --> 00:03:00,420
 You're welcome to join us.
 
 73
@@ -295,7 +295,7 @@ It's much better than the cafeteria.
 It's quiet, and a lot less food gets thrown at us.
 
 75
-00:03:06,000 --> 00:03:08,670
+00:03:06,187 --> 00:03:08,670
 Yeah. Maybe I'll see y'all tomorrow.
 
 76
@@ -499,7 +499,7 @@ You didn't mention she was black.
 Was I supposed to?
 
 126
-00:05:12,420 --> 00:05:13,940
+00:05:12,740 --> 00:05:13,940
 No, 'course not.
 
 127
@@ -603,7 +603,7 @@ I know.
 He's been on the phone with that girl for almost an hour.
 
 152
-00:06:21,220 --> 00:06:22,560
+00:06:21,006 --> 00:06:22,430
 Sheldon's got a girlfriend.
 
 153
@@ -1039,11 +1039,11 @@ The screen is supposed to be huge. They also have
 a great geology exhibit.
 
 261
-00:10:45,040 --> 00:10:46,800
+00:10:44,978 --> 00:10:46,750
 Well, it's in Houston...
 
 262
-00:10:46,805 --> 00:10:48,640
+00:10:46,770 --> 00:10:48,640
 How are we gonna get there? I'll drive.
 
 263
@@ -1067,7 +1067,7 @@ They'll be fine.
 Count me in.
 
 268
-00:10:59,900 --> 00:11:01,240
+00:11:00,077 --> 00:11:01,190
 Glad you're not my son.
 
 269
@@ -1255,7 +1255,7 @@ I don't care!
 Sheldon, I need to get in there.
 
 315
-00:13:04,290 --> 00:13:05,744
+00:13:04,159 --> 00:13:05,744
 Poop at meemaw's!
 
 316
@@ -1407,7 +1407,7 @@ No, ma'am. I'm a very safe driver.
 You've got nothing to worry about. Good.
 
 353
-00:14:43,520 --> 00:14:46,280
+00:14:43,660 --> 00:14:46,280
 Good. Have you made this trip before?
 
 354
@@ -1419,7 +1419,7 @@ A few times, yes. Mm-hmm.
 Mm-hmm. You smoke marijuana?
 
 356
-00:14:51,090 --> 00:14:52,840
+00:14:51,099 --> 00:14:52,930
 Mom! No, ma'am
 
 357
@@ -1447,7 +1447,7 @@ I had some trepidation, but...
 Having met you, I'm feeling a lot better.
 
 363
-00:15:07,320 --> 00:15:10,020
+00:15:07,240 --> 00:15:09,880
 Good. You've got nothing to worry about, Mrs. Cooper.
 
 364
@@ -1455,7 +1455,7 @@ Good. You've got nothing to worry about, Mrs. Cooper.
 I've been babysitting kids for years.
 
 365
-00:15:12,650 --> 00:15:14,650
+00:15:12,454 --> 00:15:14,650
 Babysitting... babysitting...
 
 366
@@ -1603,7 +1603,7 @@ Are you suggesting I'm not emotionally mature?
 I was hinting at it.
 
 402
-00:16:46,150 --> 00:16:49,760
+00:16:46,220 --> 00:16:49,760
 Regardless, I'm not interested in making any more friends.
 
 403
@@ -1695,7 +1695,7 @@ Libby's got feelings for me,
 but I think it's better we just stay friends.
 
 425
-00:17:53,030 --> 00:17:55,840
+00:17:53,640 --> 00:17:55,840
 I've been giving geology some more thought.
 
 426

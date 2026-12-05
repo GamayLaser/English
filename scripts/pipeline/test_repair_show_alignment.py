@@ -30,5 +30,7 @@ class RepairTests(unittest.TestCase):
         self.assertEqual(repair_text("n I bet I could be your hero j'j'"),('♪ I bet I could be your hero',True))
     def test_time_expression_is_not_a_speaker_label(self):
         self.assertEqual(repair_text('At 10:15 tomorrow morning.')[0],'At 10:15 tomorrow morning.')
+    def test_lowercase_ell_ocr_does_not_replace_real_words(self):
+        self.assertEqual(repair_text("l'm here. lt's true. ln case l don't see you, leave later.")[0],"I'm here. It's true. In case I don't see you, leave later.")
 
 if __name__=='__main__':unittest.main()

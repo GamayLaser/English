@@ -11,7 +11,7 @@ from precision_alignment import emissions
 from finalize_shows_batch import source_centered_edges,observed_endpoints
 from repair_show_alignment import repair_text,recognize
 
-VERSION='dialogue-center-boundaries-v1'
+VERSION='dialogue-center-boundaries-v2'
 
 def refine(job,threads):
     name=job['id'];began=time.time()
@@ -45,7 +45,7 @@ def refine(job,threads):
             c=cues[i];text,_=repair_text(c['text'])
             next_start=cues[i+1]['start']-left if i+1<len(cues) else None
             edges=source_centered_edges(block,text,dict(start=c['start']-left,end=c['end']-left),vocab,next_start)
-            row=dict(index=i,method='center-supported-ctc',**edges)
+            row=dict(index=i,text=text,method='center-supported-ctc',**edges)
             for side in ['start','end']:
                 if side in row:row[side]=round(row[side]+left,3)
             rows.append(row)

@@ -15,7 +15,7 @@ and the oceans had risen to drown so many cities...
 along all the shorelines of the world.
 
 5
-00:01:23,670 --> 00:01:27,060
+00:01:23,760 --> 00:01:27,060
 Amsterdam, Venice, New York...
 
 6
@@ -135,7 +135,7 @@ All right
 There's the rub
 
 35
-00:03:06,840 --> 00:03:10,520
+00:03:06,940 --> 00:03:10,520
 Undress. At Cybertronics of New Jersey
 
 36
@@ -455,11 +455,11 @@ Of our 2,000 employees, a surprising few...
 met your minimum requirements for the in-house testing
 
 115
-00:09:51,560 --> 00:09:54,960
+00:09:51,640 --> 00:09:54,960
 Initiate. Employment record, quality of lifestyle...
 
 116
-00:09:55,240 --> 00:09:58,200
+00:09:55,360 --> 00:09:58,200
 Query, internal data...
 
 117
@@ -639,7 +639,7 @@ I had to sign a letter of agreement, or they wouldn't even let you see David
 You have to sign it too. Right here
 
 161
-00:13:50,780 --> 00:13:55,000
+00:13:50,895 --> 00:13:54,930
 Monica, don't imprint until you're entirely sure
 
 162
@@ -651,15 +651,15 @@ Silly man. Of course I'm not sure
 Would you like me to sleep now?
 
 164
-00:14:32,002 --> 00:14:33,993
+00:14:31,820 --> 00:14:33,993
 Good idea. Good idea. - Um...
 
 165
-00:14:34,104 --> 00:14:37,807
+00:14:34,104 --> 00:14:37,640
 Monica? - Uh, well, it's late, you know
 
 166
-00:14:37,808 --> 00:14:40,276
+00:14:37,640 --> 00:14:40,276
 It's after 9:00, so... - Yeah. Ten past
 
 167
@@ -1056,10 +1056,10 @@ I have an urgent call from your husband
 
 265
 00:29:13,960 --> 00:29:17,280
-Yes, I will. David, l-I need to talk to the phone now
+Yes, I will. David, I-I need to talk to the phone now
 
 266
-00:29:17,280 --> 00:29:20,500
+00:29:17,280 --> 00:29:20,513
 Monica? Monica? Can you hear me, Monica?
 
 267
@@ -1143,7 +1143,7 @@ Teddy. Come here, Teddy. - Teddy, come!
 Come here, Teddy. - Come, Teddy! Come!
 
 287
-00:31:08,640 --> 00:31:10,665
+00:31:08,765 --> 00:31:10,665
 Mommy! Mommy!
 
 288
@@ -1283,7 +1283,7 @@ That looks like a peacock.
 Can you say "peacock"?
 
 322
-00:33:50,370 --> 00:33:52,920
+00:33:50,460 --> 00:33:53,793
 Peacock. - Can you say "pee"?
 
 323
@@ -1475,7 +1475,7 @@ David! Martin, put the fork down. - Is it in the manual book?
 Stop. Stop, David. - Put it down now. David, stop it!
 
 370
-00:36:54,760 --> 00:36:57,740
+00:36:54,777 --> 00:36:57,740
 Martin, you're provoking him, okay? Stop it.
 
 371
@@ -1691,7 +1691,7 @@ He was playing a game, he made a mistake, and...
 He's practically human. - That's not how he looked holding the knife
 
 424
-00:41:56,820 --> 00:41:58,900
+00:41:56,960 --> 00:41:58,900
 Scissors. - It was a weapon
 
 425
@@ -1811,7 +1811,7 @@ Our serving man has it
 It's so they don't go picking up fire with their bare hands and stuff
 
 454
-00:43:52,400 --> 00:43:54,340
+00:43:52,761 --> 00:43:54,340
 Watch. Watch this
 
 455
@@ -2731,7 +2731,7 @@ Mike, do you have any reports of any missing kids, any missing children?
 All right, thanks, Mike. - We should get in there
 
 684
-01:11:03,810 --> 01:11:05,900
+01:11:04,040 --> 01:11:05,900
 Boy. You, boy
 
 685
@@ -3507,7 +3507,7 @@ A fairy's tale
 No. Fairy tale
 
 878
-01:28:26,020 --> 01:28:28,140
+01:28:26,120 --> 01:28:29,509
 No. Fairy tale.
 
 879
@@ -4411,7 +4411,7 @@ Please make me a real boy...
 so my mommy will love me and let me stay with her
 
 1104
-02:04:14,880 --> 02:04:18,620
+02:04:14,940 --> 02:04:18,620
 David, I will do anything that is possible,
 
 1105
@@ -4463,7 +4463,7 @@ Will Mommy be coming home soon?
 Is she out shopping with Martin now?
 
 1117
-02:05:12,600 --> 02:05:16,220
+02:05:12,640 --> 02:05:16,220
 David, she can never come home...
 
 1118
@@ -4691,7 +4691,7 @@ Maybe the one day will be like that one day inside the amphibicopter
 Maybe it will last forever
 
 1174
-02:10:26,260 --> 02:10:31,220
+02:10:26,560 --> 02:10:31,220
 David, you are the enduring memory of the human race.
 
 1175
@@ -4756,7 +4756,7 @@ I must have dozed off
 
 1190
 02:13:25,270 --> 02:13:29,104
-How long have l... - Would you like some coffee?
+How long have I... - Would you like some coffee?
 
 1191
 02:13:29,280 --> 02:13:31,799

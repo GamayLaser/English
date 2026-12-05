@@ -27,7 +27,7 @@ def main(wait):
         try:
             html=get('/?release-check='+str(int(time.time()))).decode()
             assert expected_asset in html,'Frontend deployment pending'
-            assert get('/shows/index.json?v=20261205-batch17-1')==expected_index,'Index deployment pending'
+            assert get('/shows/index.json?v=20261205-batch17-2')==expected_index,'Index deployment pending'
             break
         except Exception:
             if time.time()>=deadline:raise
