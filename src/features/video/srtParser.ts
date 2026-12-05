@@ -98,7 +98,7 @@ function mergeSentenceCues(cues: SubtitleCue[]): SubtitleCue[] {
   }));
 }
 
-export function parseSubtitles(content: string): SubtitleCue[] {
+export function parseSubtitles(content: string, options: { aligned?: boolean } = {}): SubtitleCue[] {
   const normalized = content.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n").trim();
   if (!normalized) return [];
 
@@ -128,7 +128,9 @@ export function parseSubtitles(content: string): SubtitleCue[] {
 
     const textLines = lines
       .slice(timeLineIdx + 1)
-      .map(stripTags)
+      .map(options.aligned
+        ? (line) => line.replace(/<[^>]+>/g, "").replace(/\{[^}]+\}/g, "").trim()
+        : stripTags)
       .filter(Boolean);
     if (!textLines.length) continue;
 
@@ -150,7 +152,7 @@ export function parseSubtitles(content: string): SubtitleCue[] {
     });
   }
 
-  return mergeSentenceCues(cues);
+  return options.aligned ? cues : mergeSentenceCues(cues);
 }
 
 export function formatTime(sec: number): string {

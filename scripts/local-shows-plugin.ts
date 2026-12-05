@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
 import type { Plugin } from "vite";
 
 const VIDEO_EXT = new Set([".mp4", ".webm", ".m4v", ".mov"]);
@@ -99,6 +100,8 @@ export function localShowsPlugin(projectRoot: string): Plugin {
         const posters = new Map<string, string>();
         const crops = new Map<string, number>();
         const titles = new Map<string, string>();
+        const metadata = new Map<string, { publish?: boolean; cueGranularity?: string; subtitleLanguages?: string[] }>();
+        const revisions = new Map<string, string>();
 
         const scanDir = (dir: string) => {
           if (!fs.existsSync(dir)) return;
@@ -109,14 +112,21 @@ export function localShowsPlugin(projectRoot: string): Plugin {
             const fullPath = path.join(dir, name);
             if (!fs.statSync(fullPath).isFile()) continue;
             if (VIDEO_EXT.has(ext)) videos.set(stem, { file: name, size: fs.statSync(fullPath).size });
-            else if (SUB_EXT.has(ext)) subs.set(stem, name);
+            else if (SUB_EXT.has(ext)) {
+              subs.set(stem, name);
+              revisions.set(stem, createHash("sha256").update(fs.readFileSync(fullPath)).digest("hex").slice(0, 16));
+            }
             else if (POSTER_EXT.has(ext)) posters.set(stem, name);
             else if (ext === ".json") {
               try {
                 const meta = JSON.parse(fs.readFileSync(fullPath, "utf8").replace(/^\uFEFF/, "")) as {
                   cropBottom?: number;
                   title?: string;
+                  publish?: boolean;
+                  cueGranularity?: string;
+                  subtitleLanguages?: string[];
                 };
+                metadata.set(stem, meta);
                 if (typeof meta.cropBottom === "number") crops.set(stem, meta.cropBottom);
                 if (typeof meta.title === "string" && meta.title.trim()) titles.set(stem, meta.title.trim());
               } catch {
@@ -130,6 +140,7 @@ export function localShowsPlugin(projectRoot: string): Plugin {
         scanDir(mediaShowsDir);
 
         const items = [...videos.entries()]
+          .filter(([stem]) => metadata.get(stem)?.publish !== false)
           .map(([stem, video]) => ({
             id: stem,
             title: titles.get(stem) ?? stem.replace(/[_-]+/g, " "),
@@ -138,6 +149,9 @@ export function localShowsPlugin(projectRoot: string): Plugin {
             posterUrl: posters.has(stem) ? `/shows/${encodeURIComponent(posters.get(stem)!)}` : null,
             size: video.size,
             cropBottom: crops.get(stem) ?? 0,
+            cueGranularity: metadata.get(stem)?.cueGranularity,
+            subtitleLanguages: metadata.get(stem)?.subtitleLanguages,
+            subtitleRevision: revisions.get(stem),
           }))
           .sort((a, b) => a.title.localeCompare(b.title, "en", { numeric: true }));
 

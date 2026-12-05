@@ -4,6 +4,7 @@
  */
 import { readdir, readFile, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -29,7 +30,7 @@ async function scan(dir, into) {
     if (!info.isFile()) continue;
     const slot = into.get(stem) ?? { stem };
     if (VIDEO_EXT.has(ext)) slot.video = { file: name, size: info.size };
-    else if (SUB_EXT.has(ext)) slot.subtitle = name;
+    else if (SUB_EXT.has(ext)) { slot.subtitle = name; slot.subtitlePath = full; }
     else if (POSTER_RANK.has(ext) && POSTER_RANK.get(ext) > (slot.posterRank ?? 0)) {
       slot.poster = name;
       slot.posterRank = POSTER_RANK.get(ext);
@@ -48,11 +49,16 @@ for (const slot of found.values()) {
   if (!slot.video) continue;
   let title = slot.stem.replace(/[_-]+/g, " ");
   let cropBottom = 0;
+  let subtitleLanguages;
+  let cueGranularity;
   if (slot.metaFile) {
     try {
       const meta = JSON.parse((await readFile(slot.metaFile, "utf8")).replace(/^\uFEFF/, ""));
+      if (meta.publish === false) continue;
       if (typeof meta.title === "string" && meta.title.trim()) title = meta.title.trim();
       if (typeof meta.cropBottom === "number") cropBottom = meta.cropBottom;
+      if (Array.isArray(meta.subtitleLanguages)) subtitleLanguages = meta.subtitleLanguages.filter(value => value === "en" || value === "zh");
+      if (meta.cueGranularity === "aligned") cueGranularity = "aligned";
     } catch {
       // A bad sidecar keeps the filename title.
     }
@@ -65,6 +71,9 @@ for (const slot of found.values()) {
     posterUrl: slot.poster ? `/shows/${encodeURIComponent(slot.poster)}` : null,
     size: slot.video.size,
     cropBottom,
+    ...(subtitleLanguages?.length ? { subtitleLanguages } : {}),
+    ...(cueGranularity ? { cueGranularity } : {}),
+    ...(slot.subtitlePath ? { subtitleRevision: createHash("sha256").update(await readFile(slot.subtitlePath)).digest("hex").slice(0, 16) } : {}),
   });
 }
 

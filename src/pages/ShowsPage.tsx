@@ -41,6 +41,9 @@ type ShowItem = {
   title: string;
   videoUrl: string;
   subtitleUrl: string | null;
+  subtitleLanguages?: string[];
+  cueGranularity?: "aligned";
+  subtitleRevision?: string;
   posterUrl?: string | null;
   size: number;
   cropBottom: number;
@@ -298,14 +301,14 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     let active = true;
-    fetch("/shows/index.json")
+    fetch("/shows/index.json?v=20261205-batch17-1")
       .then((res) => (res.ok ? res.json() : fetch("/api/shows").then((live) => (live.ok ? live.json() : Promise.reject(new Error("无法读取片库"))))))
       .then((data: { videos?: ShowItem[] }) => {
         if (!active) return;
         setShows((data.videos ?? []).map((item) => ({ ...item, videoUrl: resolveMediaUrl(item.videoUrl) })));
       })
       .catch(() => {
-        if (active) setStatusMessage("无法读取 public/shows 片库。");
+        if (active) setStatusMessage("无法读取片库，请稍后重试。");
       })
       .finally(() => {
         if (active) setShowsLoading(false);
@@ -509,9 +512,9 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     if (!item.subtitleUrl) return;
     try {
       const sep = item.subtitleUrl.includes("?") ? "&" : "?";
-      const res = await fetch(`${item.subtitleUrl}${sep}v=20261204-bilingual-1`);
+      const res = await fetch(`${item.subtitleUrl}${sep}v=${item.subtitleRevision ?? "20261204-bilingual-1"}`);
       if (!res.ok) return;
-      setCues(parseSubtitles(await res.text()));
+      setCues(parseSubtitles(await res.text(), { aligned: item.cueGranularity === "aligned" }));
     } catch {
       setStatusMessage("字幕读取失败。");
     }
@@ -536,9 +539,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }
 
   const cycleSubMode = () => {
-    setSubMode((curr) => (curr === "bilingual" ? "en" : curr === "en" ? "hidden" : "bilingual"));
+    setSubMode((curr) => cues.some(cue => cue.zh)
+      ? (curr === "bilingual" ? "en" : curr === "en" ? "hidden" : "bilingual")
+      : (curr === "hidden" ? "en" : "hidden"));
   };
-  const subModeLabel = subMode === "bilingual" ? "双语" : subMode === "en" ? "英文" : "盲听";
+  const subModeLabel = subMode === "hidden" ? "盲听" : subMode === "bilingual" && cues.some(cue => cue.zh) ? "双语" : "英文";
 
   function toolChip(
     label: string,
@@ -610,7 +615,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           c={c}
           eyebrow="TV SHOW STUDIO"
           title="美剧精听"
-          description="片库来自 public/shows。点击任意剧集进入精听详情页。"
+          description="选择一部作品，点击字幕开始精听。"
         />
       ) : null}
 
@@ -951,7 +956,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         <section className="space-y-4">
           <div className="flex items-center justify-between gap-3">
             <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>
-              SHOW LIBRARY · {shows.length} 集
+              SHOW LIBRARY · {shows.length} 部作品
             </p>
           </div>
 
@@ -960,7 +965,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           ) : shows.length === 0 ? (
             <Card c={c} className="p-8 text-center">
               <p className="text-sm" style={{ color: c.fgMuted }}>
-                public/shows 里还没有视频。把 .mp4 和同名 .srt 放进这个文件夹后刷新页面。
+                片库暂时还没有作品。
               </p>
             </Card>
           ) : (
@@ -1028,7 +1033,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                             color: "#fff",
                           }}
                         >
-                          {item.subtitleUrl ? "双语字幕" : "纯视频"}
+                          {item.subtitleUrl ? (item.subtitleLanguages?.length === 1 && item.subtitleLanguages[0] === "en" ? "英文字幕" : "双语字幕") : "纯视频"}
                         </span>
                       </div>
 

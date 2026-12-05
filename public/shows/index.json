@@ -1,13 +1,70 @@
 {
   "videos": [
     {
+      "id": "AI.Artificial Intelligence",
+      "title": "AI.Artificial Intelligence",
+      "videoUrl": "/shows/AI.Artificial%20Intelligence.mp4",
+      "subtitleUrl": "/shows/AI.Artificial%20Intelligence.srt",
+      "posterUrl": "/shows/AI.Artificial%20Intelligence.webp",
+      "size": 1039280702,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "d9ea8bf0e6369ef7"
+    },
+    {
+      "id": "Flipped",
+      "title": "Flipped",
+      "videoUrl": "/shows/Flipped.mp4",
+      "subtitleUrl": "/shows/Flipped.srt",
+      "posterUrl": "/shows/Flipped.webp",
+      "size": 651308581,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "cd2cebd8c12bdbf8"
+    },
+    {
+      "id": "Forrest Gump",
+      "title": "Forrest Gump",
+      "videoUrl": "/shows/Forrest%20Gump.mp4",
+      "subtitleUrl": "/shows/Forrest%20Gump.srt",
+      "posterUrl": "/shows/Forrest%20Gump.webp",
+      "size": 1134439906,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "72c58f659e0a29fb"
+    },
+    {
+      "id": "I Am Sam",
+      "title": "I Am Sam",
+      "videoUrl": "/shows/I%20Am%20Sam.mp4",
+      "subtitleUrl": "/shows/I%20Am%20Sam.srt",
+      "posterUrl": "/shows/I%20Am%20Sam.webp",
+      "size": 1054625848,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "06883b505c9c6883"
+    },
+    {
       "id": "S01E01 - Pilot",
       "title": "S01E01 · Pilot",
       "videoUrl": "/shows/S01E01%20-%20Pilot.mp4",
       "subtitleUrl": "/shows/S01E01%20-%20Pilot.srt",
       "posterUrl": "/shows/S01E01%20-%20Pilot.webp",
       "size": 257571721,
-      "cropBottom": 0
+      "cropBottom": 0,
+      "subtitleRevision": "0429d1d8d9258055"
     },
     {
       "id": "S01E02 - Rockets Communists and the Dewey Decimal System",
@@ -16,7 +73,8 @@
       "subtitleUrl": "/shows/S01E02%20-%20Rockets%20Communists%20and%20the%20Dewey%20Decimal%20System.srt",
       "posterUrl": "/shows/S01E02%20-%20Rockets%20Communists%20and%20the%20Dewey%20Decimal%20System.webp",
       "size": 220280010,
-      "cropBottom": 0
+      "cropBottom": 0,
+      "subtitleRevision": "5a377aa4c314aa81"
     },
     {
       "id": "S01E03 - Poker Faith and Eggs",
@@ -25,7 +83,8 @@
       "subtitleUrl": "/shows/S01E03%20-%20Poker%20Faith%20and%20Eggs.srt",
       "posterUrl": "/shows/S01E03%20-%20Poker%20Faith%20and%20Eggs.webp",
       "size": 248014428,
-      "cropBottom": 0
+      "cropBottom": 0,
+      "subtitleRevision": "4b24ead5b92a902e"
     },
     {
       "id": "S01E04 - A Therapist a Comic Book and a Breakfast Sausage",
@@ -34,7 +93,8 @@
       "subtitleUrl": "/shows/S01E04%20-%20A%20Therapist%20a%20Comic%20Book%20and%20a%20Breakfast%20Sausage.srt",
       "posterUrl": "/shows/S01E04%20-%20A%20Therapist%20a%20Comic%20Book%20and%20a%20Breakfast%20Sausage.webp",
       "size": 230192500,
-      "cropBottom": 0
+      "cropBottom": 0,
+      "subtitleRevision": "602106d71335cfcb"
     },
     {
       "id": "S01E05 - A Solar Calculator a Game Ball and a Cheerleaders Bosom",
@@ -43,7 +103,8 @@
       "subtitleUrl": "/shows/S01E05%20-%20A%20Solar%20Calculator%20a%20Game%20Ball%20and%20a%20Cheerleaders%20Bosom.srt",
       "posterUrl": "/shows/S01E05%20-%20A%20Solar%20Calculator%20a%20Game%20Ball%20and%20a%20Cheerleaders%20Bosom.webp",
       "size": 238534055,
-      "cropBottom": 0
+      "cropBottom": 0,
+      "subtitleRevision": "d764748815e98547"
     },
     {
       "id": "S01E06 - A Patch a Modem and a Zantac",
@@ -52,7 +113,8 @@
       "subtitleUrl": "/shows/S01E06%20-%20A%20Patch%20a%20Modem%20and%20a%20Zantac.srt",
       "posterUrl": "/shows/S01E06%20-%20A%20Patch%20a%20Modem%20and%20a%20Zantac.webp",
       "size": 229102540,
-      "cropBottom": 0
+      "cropBottom": 0,
+      "subtitleRevision": "42108d3a6d327836"
     },
     {
       "id": "S01E07 - A Brisket Voodoo and Cannonball Run",
@@ -61,7 +123,8 @@
       "subtitleUrl": "/shows/S01E07%20-%20A%20Brisket%20Voodoo%20and%20Cannonball%20Run.srt",
       "posterUrl": "/shows/S01E07%20-%20A%20Brisket%20Voodoo%20and%20Cannonball%20Run.webp",
       "size": 230181600,
-      "cropBottom": 0
+      "cropBottom": 0,
+      "subtitleRevision": "268a73c457e0d020"
     },
     {
       "id": "S01E08 - Cape Canaveral Schrodingers Cat and Cyndi Laupers Hair",
@@ -70,7 +133,8 @@
       "subtitleUrl": "/shows/S01E08%20-%20Cape%20Canaveral%20Schrodingers%20Cat%20and%20Cyndi%20Laupers%20Hair.srt",
       "posterUrl": "/shows/S01E08%20-%20Cape%20Canaveral%20Schrodingers%20Cat%20and%20Cyndi%20Laupers%20Hair.webp",
       "size": 230262805,
-      "cropBottom": 0
+      "cropBottom": 0,
+      "subtitleRevision": "e9eb83610d06e398"
     },
     {
       "id": "S01E09 - Spock Kirk and Testicular Hernia",
@@ -79,7 +143,8 @@
       "subtitleUrl": "/shows/S01E09%20-%20Spock%20Kirk%20and%20Testicular%20Hernia.srt",
       "posterUrl": "/shows/S01E09%20-%20Spock%20Kirk%20and%20Testicular%20Hernia.webp",
       "size": 233245761,
-      "cropBottom": 0
+      "cropBottom": 0,
+      "subtitleRevision": "3a82e1e375df9378"
     },
     {
       "id": "S01E10 - An Eagle Feather a String Bean and an Eskimo",
@@ -88,7 +153,190 @@
       "subtitleUrl": "/shows/S01E10%20-%20An%20Eagle%20Feather%20a%20String%20Bean%20and%20an%20Eskimo.srt",
       "posterUrl": "/shows/S01E10%20-%20An%20Eagle%20Feather%20a%20String%20Bean%20and%20an%20Eskimo.webp",
       "size": 227747473,
-      "cropBottom": 0
+      "cropBottom": 0,
+      "subtitleRevision": "ee1bc373959165fb"
+    },
+    {
+      "id": "S01E13 - Young Sheldon",
+      "title": "S01E13 · Young Sheldon",
+      "videoUrl": "/shows/S01E13%20-%20Young%20Sheldon.mp4",
+      "subtitleUrl": "/shows/S01E13%20-%20Young%20Sheldon.srt",
+      "posterUrl": "/shows/S01E13%20-%20Young%20Sheldon.webp",
+      "size": 158693753,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "9a689327e1671b22"
+    },
+    {
+      "id": "S01E14 - Young Sheldon",
+      "title": "S01E14 · Young Sheldon",
+      "videoUrl": "/shows/S01E14%20-%20Young%20Sheldon.mp4",
+      "subtitleUrl": "/shows/S01E14%20-%20Young%20Sheldon.srt",
+      "posterUrl": "/shows/S01E14%20-%20Young%20Sheldon.webp",
+      "size": 161459365,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "b8581d71511ee95b"
+    },
+    {
+      "id": "S01E15 - Young Sheldon",
+      "title": "S01E15 · Young Sheldon",
+      "videoUrl": "/shows/S01E15%20-%20Young%20Sheldon.mp4",
+      "subtitleUrl": "/shows/S01E15%20-%20Young%20Sheldon.srt",
+      "posterUrl": "/shows/S01E15%20-%20Young%20Sheldon.webp",
+      "size": 196399910,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "7270e72a69117426"
+    },
+    {
+      "id": "S01E16 - Young Sheldon",
+      "title": "S01E16 · Young Sheldon",
+      "videoUrl": "/shows/S01E16%20-%20Young%20Sheldon.mp4",
+      "subtitleUrl": "/shows/S01E16%20-%20Young%20Sheldon.srt",
+      "posterUrl": "/shows/S01E16%20-%20Young%20Sheldon.webp",
+      "size": 151524828,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "128efd165136dd4c"
+    },
+    {
+      "id": "S01E17 - Young Sheldon",
+      "title": "S01E17 · Young Sheldon",
+      "videoUrl": "/shows/S01E17%20-%20Young%20Sheldon.mp4",
+      "subtitleUrl": "/shows/S01E17%20-%20Young%20Sheldon.srt",
+      "posterUrl": "/shows/S01E17%20-%20Young%20Sheldon.webp",
+      "size": 167043424,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "5b14fe0b22004bdd"
+    },
+    {
+      "id": "S01E18 - Young Sheldon",
+      "title": "S01E18 · Young Sheldon",
+      "videoUrl": "/shows/S01E18%20-%20Young%20Sheldon.mp4",
+      "subtitleUrl": "/shows/S01E18%20-%20Young%20Sheldon.srt",
+      "posterUrl": "/shows/S01E18%20-%20Young%20Sheldon.webp",
+      "size": 147896737,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "f7c08756ce8cdb4f"
+    },
+    {
+      "id": "S01E19 - Young Sheldon",
+      "title": "S01E19 · Young Sheldon",
+      "videoUrl": "/shows/S01E19%20-%20Young%20Sheldon.mp4",
+      "subtitleUrl": "/shows/S01E19%20-%20Young%20Sheldon.srt",
+      "posterUrl": "/shows/S01E19%20-%20Young%20Sheldon.webp",
+      "size": 146520279,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "f9bc2dc81474ec64"
+    },
+    {
+      "id": "S01E20 - Young Sheldon",
+      "title": "S01E20 · Young Sheldon",
+      "videoUrl": "/shows/S01E20%20-%20Young%20Sheldon.mp4",
+      "subtitleUrl": "/shows/S01E20%20-%20Young%20Sheldon.srt",
+      "posterUrl": "/shows/S01E20%20-%20Young%20Sheldon.webp",
+      "size": 154866284,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "72c8ea459b5e1870"
+    },
+    {
+      "id": "S01E21 - Young Sheldon",
+      "title": "S01E21 · Young Sheldon",
+      "videoUrl": "/shows/S01E21%20-%20Young%20Sheldon.mp4",
+      "subtitleUrl": "/shows/S01E21%20-%20Young%20Sheldon.srt",
+      "posterUrl": "/shows/S01E21%20-%20Young%20Sheldon.webp",
+      "size": 142032379,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "ef015c9f1fe8a424"
+    },
+    {
+      "id": "S01E22 - Young Sheldon",
+      "title": "S01E22 · Young Sheldon",
+      "videoUrl": "/shows/S01E22%20-%20Young%20Sheldon.mp4",
+      "subtitleUrl": "/shows/S01E22%20-%20Young%20Sheldon.srt",
+      "posterUrl": "/shows/S01E22%20-%20Young%20Sheldon.webp",
+      "size": 130259051,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "3ecdf25b431322e6"
+    },
+    {
+      "id": "The Pursuit Of Happyness",
+      "title": "The Pursuit Of Happyness",
+      "videoUrl": "/shows/The%20Pursuit%20Of%20Happyness.mp4",
+      "subtitleUrl": "/shows/The%20Pursuit%20Of%20Happyness.srt",
+      "posterUrl": "/shows/The%20Pursuit%20Of%20Happyness.webp",
+      "size": 795613315,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "f5d5e46a51172a50"
+    },
+    {
+      "id": "The Terminal",
+      "title": "The Terminal",
+      "videoUrl": "/shows/The%20Terminal.mp4",
+      "subtitleUrl": "/shows/The%20Terminal.srt",
+      "posterUrl": "/shows/The%20Terminal.webp",
+      "size": 1125397885,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "857bcd39949a09c1"
+    },
+    {
+      "id": "The Truman Show",
+      "title": "The Truman Show",
+      "videoUrl": "/shows/The%20Truman%20Show.mp4",
+      "subtitleUrl": "/shows/The%20Truman%20Show.srt",
+      "posterUrl": "/shows/The%20Truman%20Show.webp",
+      "size": 898084514,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "302b541a51a5c154"
     }
   ]
 }
