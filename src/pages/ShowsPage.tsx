@@ -717,7 +717,15 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 style={{ objectFit: cropBottom > 0 ? "cover" : "contain", objectPosition: "center top" }}
               >
                 {vttTrackUrl && (
-                  <track kind="subtitles" src={vttTrackUrl} srcLang="en" label="Subtitles" />
+                  <track
+                    key={vttTrackUrl}
+                    default
+                    kind="subtitles"
+                    src={vttTrackUrl}
+                    srcLang="en"
+                    label="Subtitles"
+                    onLoad={(event) => { event.currentTarget.track.mode = "showing"; }}
+                  />
                 )}
               </video>
 
