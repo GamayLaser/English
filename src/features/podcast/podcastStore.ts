@@ -62,7 +62,7 @@ export type PodcastEpisodeContent = {
 };
 
 export const DEFAULT_PODCAST_ID = "ep-001";
-export const PODCAST_DATA_REVISION = "20261204-bilingual-1";
+export const PODCAST_DATA_REVISION = "20261206-englishpod-200";
 
 const LAST_PODCAST_KEY = "english:last-podcast-ep-v1";
 const COMPLETED_PODCASTS_KEY = "english:completed-podcasts-v1";
