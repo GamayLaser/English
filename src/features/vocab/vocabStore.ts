@@ -30,10 +30,12 @@ export function getCardsBaseUrl(): string {
   return cardsCdnBase;
 }
 
+const VOCAB_DATA_REVISION = "20261206-family";
+
 export async function loadVocabIndex(): Promise<VocabCategoryMeta[]> {
   if (indexCache) return indexCache;
   if (!indexPromise) {
-    indexPromise = fetch("/vocab-data/index.json")
+    indexPromise = fetch(`/vocab-data/index.json?v=${VOCAB_DATA_REVISION}`)
       .then(async (res) => {
         if (!res.ok) throw new Error("无法加载词库目录");
         const data = (await res.json()) as VocabCategoryMeta[];
@@ -53,7 +55,7 @@ export async function loadCategoryEntries(categoryId: string): Promise<VocabEntr
   if (cached) return cached;
   let pending = categoryPromises.get(categoryId);
   if (!pending) {
-    pending = fetch(`/vocab-data/categories/${encodeURIComponent(categoryId)}.json`)
+    pending = fetch(`/vocab-data/categories/${encodeURIComponent(categoryId)}.json?v=${VOCAB_DATA_REVISION}`)
       .then(async (res) => {
         if (!res.ok) throw new Error(`无法加载分类 ${categoryId}`);
         const list = (await res.json()) as VocabEntry[];
