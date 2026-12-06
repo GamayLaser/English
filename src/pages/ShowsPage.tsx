@@ -687,7 +687,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             >
               <video
                 ref={videoRef}
-                preload="auto"
+                preload="metadata"
                 playsInline
                 src={videoSrc}
                 onPlay={() => setMediaPlaying(true)}

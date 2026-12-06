@@ -497,7 +497,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     if (existing) stopAudio();
 
     const player = new Audio(data.audioUrl);
-    player.preload = "auto";
+    player.preload = "metadata";
     player.playbackRate = audioRateRef.current;
     player.ontimeupdate = () => syncCueFromPlayer(player);
     player.onseeked = () => syncCueFromPlayer(player);

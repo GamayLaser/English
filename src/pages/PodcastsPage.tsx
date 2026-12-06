@@ -19,6 +19,8 @@ import {
   loadPodcastEpisode,
   loadPodcastFontIdx,
   loadPodcastIndex,
+  podcastVolumeId,
+  groupPodcastVolumes,
   loadPodcastRate,
   loadPodcastShowZh,
   podcastFileFromId,
@@ -42,7 +44,6 @@ import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
 
 const SPEEDS = PLAYBACK_RATES;
-const CHAPTERS_PER_VOLUME = 20;
 
 function formatAudioClock(sec: number): string {
   if (!Number.isFinite(sec) || sec < 0) return "00:00";
@@ -517,8 +518,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     if (!selectedMeta) return;
-    const start = Math.floor((selectedMeta.number - 1) / CHAPTERS_PER_VOLUME) * CHAPTERS_PER_VOLUME + 1;
-    const id = `vol-${start}`;
+    const id = podcastVolumeId(selectedMeta);
     setOpenVolumes((prev) => (prev.has(id) ? prev : new Set(prev).add(id)));
   }, [selectedMeta]);
 
@@ -698,17 +698,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
 
   const activeIdx = selectedMeta ? episodes.findIndex((e) => e.id === selectedMeta.id) : -1;
   const nextEp = activeIdx >= 0 && activeIdx < episodes.length - 1 ? episodes[activeIdx + 1] : null;
-  const volumes = useMemo(() => {
-    const groups: { id: string; name: string; chapters: PodcastEpisodeMeta[] }[] = [];
-    for (let i = 0; i < episodes.length; i += CHAPTERS_PER_VOLUME) {
-      const chapters = episodes.slice(i, i + CHAPTERS_PER_VOLUME);
-      if (!chapters.length) continue;
-      const start = chapters[0].number;
-      const end = chapters[chapters.length - 1].number;
-      groups.push({ id: `vol-${start}`, name: `第 ${start}–${end} 集`, chapters });
-    }
-    return groups;
-  }, [episodes]);
+  const volumes = useMemo(() => groupPodcastVolumes(episodes), [episodes]);
 
   const activeMatcher = showVocabHints ? vocabMatcher : null;
 
@@ -995,7 +985,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             <audio
               key={episode.id}
               ref={audioRef}
-              preload="auto"
+              preload="metadata"
               src={episode.audioUrl}
               onLoadedMetadata={(e) => {
                 const duration = e.currentTarget.duration;
