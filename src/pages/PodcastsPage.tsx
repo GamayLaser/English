@@ -171,6 +171,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [loading, setLoading] = useState(() => !initialIndex?.episodes.length);
   const [error, setError] = useState("");
   const [tocOpen, setTocOpen] = useState(false);
+  const [tocSeries, setTocSeries] = useState<"all" | "daily" | "englishpod">("all");
   const [openVolumes, setOpenVolumes] = useState<Set<string>>(() => new Set());
 
   const [selectedMeta, setSelectedMeta] = useState<PodcastEpisodeMeta | null>(() => initialMeta);
@@ -1227,11 +1228,44 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               <button type="button" className="rounded-lg px-2 py-1 text-xs cursor-pointer" style={{ color: c.fgMuted }} onClick={() => setTocOpen(false)}>关闭</button>
             </div>
             <nav aria-label="播客章节目录">
+              <div className="mb-2 flex flex-wrap gap-1 px-1" role="tablist" aria-label="播客系列筛选">
+                {(
+                  [
+                    { id: "all", label: "全部" },
+                    { id: "daily", label: "日常播客" },
+                    { id: "englishpod", label: "EnglishPod 讲解" },
+                  ] as const
+                ).map((tab) => {
+                  const active = tocSeries === tab.id;
+                  return (
+                    <button
+                      key={tab.id}
+                      type="button"
+                      role="tab"
+                      aria-selected={active}
+                      onClick={() => setTocSeries(tab.id)}
+                      className="rounded-lg px-2 py-1 text-xs font-medium cursor-pointer transition-colors"
+                      style={{
+                        background: active ? c.accentDim : c.inputBg,
+                        color: active ? c.accent : c.fgMuted,
+                      }}
+                    >
+                      {tab.label}
+                    </button>
+                  );
+                })}
+              </div>
               <p className="px-1 pb-2 text-xs font-semibold tracking-[0.16em] uppercase" style={{ color: c.accent }}>
                 目录
               </p>
               <div className="space-y-1">
-                {volumes.map((volume) => {
+                {volumes
+                  .filter((volume) => {
+                    if (tocSeries === "daily") return !volume.id.startsWith("englishpod-");
+                    if (tocSeries === "englishpod") return volume.id.startsWith("englishpod-");
+                    return true;
+                  })
+                  .map((volume) => {
                   const open = openVolumes.has(volume.id);
                   const containsCurrent = volume.chapters.some((chapter) => chapter.id === selectedMeta.id);
                   return (
