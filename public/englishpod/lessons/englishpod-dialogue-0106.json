@@ -160,5 +160,8 @@
       "startSec": 68.82,
       "endSec": 71.58
     }
-  ]
+  ],
+  "quality": {
+    "status": "ready"
+  }
 }
