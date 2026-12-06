@@ -157,6 +157,34 @@
       "subtitleRevision": "ee1bc373959165fb"
     },
     {
+      "id": "S01E11 - Young Sheldon",
+      "title": "S01E11 · Young Sheldon",
+      "videoUrl": "/shows/S01E11%20-%20Young%20Sheldon.mp4",
+      "subtitleUrl": "/shows/S01E11%20-%20Young%20Sheldon.srt",
+      "posterUrl": "/shows/S01E11%20-%20Young%20Sheldon.webp",
+      "size": 129068430,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "c6fc9cf9fd7f0432"
+    },
+    {
+      "id": "S01E12 - Young Sheldon",
+      "title": "S01E12 · Young Sheldon",
+      "videoUrl": "/shows/S01E12%20-%20Young%20Sheldon.mp4",
+      "subtitleUrl": "/shows/S01E12%20-%20Young%20Sheldon.srt",
+      "posterUrl": "/shows/S01E12%20-%20Young%20Sheldon.webp",
+      "size": 141014669,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "802382b72cf17d5f"
+    },
+    {
       "id": "S01E13 - Young Sheldon",
       "title": "S01E13 · Young Sheldon",
       "videoUrl": "/shows/S01E13%20-%20Young%20Sheldon.mp4",
