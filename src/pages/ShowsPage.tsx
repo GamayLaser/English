@@ -20,23 +20,6 @@ import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered } from "../fea
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
 
-function toVttTimestamp(sec: number): string {
-  const s = Math.max(0, sec);
-  const h = Math.floor(s / 3600);
-  const m = Math.floor((s % 3600) / 60);
-  const rem = s % 60;
-  return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${rem.toFixed(3).padStart(6, "0")}`;
-}
-
-function buildWebVtt(cues: SubtitleCue[], subMode: SubtitleMode): string {
-  if (subMode === "hidden" || cues.length === 0) return "WEBVTT\n\n";
-  const blocks = cues.map((cue, idx) => {
-    const text = subMode === "bilingual" && cue.zh ? `${cue.en}\n${cue.zh}` : cue.en;
-    return `${idx + 1}\n${toVttTimestamp(cue.startSec)} --> ${toVttTimestamp(cue.endSec)}\n${text}`;
-  });
-  return `WEBVTT\n\n${blocks.join("\n\n")}\n`;
-}
-
 type ShowItem = {
   id: string;
   title: string;
@@ -240,18 +223,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       bumpControls();
     }
   }, [mediaPlaying, bumpControls]);
-
-  const vttTrackUrl = useMemo(() => {
-    if (!cues.length || subMode === "hidden") return "";
-    const blob = new Blob([buildWebVtt(cues, subMode)], { type: "text/vtt;charset=utf-8" });
-    return URL.createObjectURL(blob);
-  }, [cues, subMode]);
-
-  useEffect(() => {
-    return () => {
-      if (vttTrackUrl) URL.revokeObjectURL(vttTrackUrl);
-    };
-  }, [vttTrackUrl]);
 
   useEffect(() => {
     const onFsChange = () => {
@@ -728,19 +699,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 onError={() => setStatusMessage("视频加载失败，请确认本地视频文件还在。")}
                 className="h-full w-full bg-black"
                 style={{ objectFit: cropBottom > 0 ? "cover" : "contain", objectPosition: "center top" }}
-              >
-                {vttTrackUrl && (
-                  <track
-                    key={vttTrackUrl}
-                    default
-                    kind="subtitles"
-                    src={vttTrackUrl}
-                    srcLang="en"
-                    label="Subtitles"
-                    onLoad={(event) => { event.currentTarget.track.mode = "showing"; }}
-                  />
-                )}
-              </video>
+              />
 
               {activeCue && subMode !== "hidden" && (
                 <div
@@ -974,17 +933,132 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       </div>
       ) : (() => {
         /* Cinema Poster Show Library (2-layer: Canvas -> Poster Cards) */
-          const seriesCount = shows.filter(isSeriesItem).length;
-          const movieCount = shows.length - seriesCount;
-          const filteredShows =
+          const seriesItems = shows.filter(isSeriesItem);
+          const movieItems = shows.filter((item) => !isSeriesItem(item));
+          const seriesCount = seriesItems.length;
+          const movieCount = movieItems.length;
+          const filteredCount =
+            showCategory === "all" ? shows.length : showCategory === "series" ? seriesCount : movieCount;
+
+          const renderShowCard = (item: ShowItem, idx: number) => {
+            const isSeries = isSeriesItem(item);
+            return (
+              <Card
+                key={item.id}
+                c={c}
+                hover
+                className="group overflow-hidden cursor-pointer flex flex-col"
+              >
+                <div
+                  role="button"
+                  tabIndex={0}
+                  onClick={() => void selectShow(item)}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                      e.preventDefault();
+                      void selectShow(item);
+                    }
+                  }}
+                  className="flex flex-col h-full text-left outline-none"
+                >
+                  {/* 16:9 Video Cover */}
+                  <div className="relative aspect-video w-full overflow-hidden bg-[#0F172A]">
+                    {item.posterUrl ? (
+                      <img
+                        src={item.posterUrl}
+                        alt={item.title}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                      />
+                    ) : (
+                      <div
+                        className="h-full w-full flex items-center justify-center"
+                        style={{
+                          background: "linear-gradient(135deg, rgba(29,35,31,0.82), rgba(15,18,16,0.94))",
+                        }}
+                      >
+                        <span className="font-mono text-lg font-bold tracking-wider text-white/75">
+                          {item.id}
+                        </span>
+                      </div>
+                    )}
+
+                    {/* Subtle Bottom Gradient */}
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-0"
+                      style={{
+                        background: "linear-gradient(to top, rgba(0,0,0,0.58) 0%, rgba(0,0,0,0.08) 45%, transparent 100%)",
+                      }}
+                    />
+
+                    {/* Top Badges */}
+                    <div className="absolute top-2.5 inset-x-2.5 flex items-center justify-between gap-2">
+                      <span className="rounded-md bg-black/55 px-2 py-0.5 font-mono text-xs font-semibold text-white backdrop-blur-sm">
+                        {isSeries ? `美剧 · ${String(idx + 1).padStart(2, "0")}` : "电影"}
+                      </span>
+                      <span
+                        className="rounded-md px-2 py-0.5 text-xs font-medium backdrop-blur-sm"
+                        style={{
+                          background: item.subtitleUrl ? "rgba(29, 35, 31, 0.78)" : "rgba(0, 0, 0, 0.55)",
+                          color: "#fff",
+                        }}
+                      >
+                        {item.subtitleUrl ? (item.subtitleLanguages?.length === 1 && item.subtitleLanguages[0] === "en" ? "英文字幕" : "双语字幕") : "纯视频"}
+                      </span>
+                    </div>
+
+                    {/* Center Hover Play Button */}
+                    <div className="absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+                      <span className="grid size-11 place-items-center rounded-full bg-white/90 text-[#14171F] shadow-lg backdrop-blur-sm">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="ml-0.5">
+                          <polygon points="6 4 20 12 6 20 6 4" />
+                        </svg>
+                      </span>
+                    </div>
+                  </div>
+
+                  {/* Clean Card Footer */}
+                  <div className="px-4 py-3.5 flex items-center justify-between gap-3">
+                    <div className="min-w-0">
+                      <p className="text-[15px] font-semibold truncate" style={{ color: c.fg }}>
+                        {item.title}
+                      </p>
+                      <p className="mt-0.5 text-xs" style={{ color: c.fgMuted }}>
+                        {isSeries ? "美剧剧集" : "完整电影"} · {item.subtitleUrl ? "点击进入精听" : "无外挂字幕"}
+                      </p>
+                    </div>
+                    <span
+                      className="grid size-8 shrink-0 place-items-center rounded-full transition-colors"
+                      style={{ background: c.accentDim, color: c.accent }}
+                      aria-hidden="true"
+                    >
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M5 12h14M13 5l7 7-7 7" />
+                      </svg>
+                    </span>
+                  </div>
+                </div>
+              </Card>
+            );
+          };
+
+          const sections =
             showCategory === "all"
-              ? shows
-              : shows.filter((item) => (showCategory === "series" ? isSeriesItem(item) : !isSeriesItem(item)));
+              ? [
+                  { key: "movie", title: "电影", subtitle: `${movieCount} 部完整电影`, items: movieItems },
+                  { key: "series", title: "美剧", subtitle: `${seriesCount} 集剧集`, items: seriesItems },
+                ].filter((sec) => sec.items.length > 0)
+              : showCategory === "movie"
+                ? [{ key: "movie", title: "电影", subtitle: `${movieCount} 部完整电影`, items: movieItems }]
+                : [{ key: "series", title: "美剧", subtitle: `${seriesCount} 集剧集`, items: seriesItems }];
+
           return (
-        <section className="space-y-4">
+        <section className="space-y-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>
-              MEDIA LIBRARY · {filteredShows.length} 部作品
+              MEDIA LIBRARY · {filteredCount} 部作品
             </p>
             <div className="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="影视分类">
               {(
@@ -1014,117 +1088,29 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
           {showsLoading ? (
             <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>正在读取片库…</p>
-          ) : filteredShows.length === 0 ? (
+          ) : filteredCount === 0 ? (
             <Card c={c} className="p-8 text-center">
               <p className="text-sm" style={{ color: c.fgMuted }}>
                 当前分类下暂时还没有作品。
               </p>
             </Card>
           ) : (
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-              {filteredShows.map((item, idx) => {
-                const isSeries = isSeriesItem(item);
-                return (
-                <Card
-                  key={item.id}
-                  c={c}
-                  hover
-                  className="group overflow-hidden cursor-pointer flex flex-col"
-                >
-                  <div
-                    role="button"
-                    tabIndex={0}
-                    onClick={() => void selectShow(item)}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
-                        e.preventDefault();
-                        void selectShow(item);
-                      }
-                    }}
-                    className="flex flex-col h-full text-left outline-none"
-                  >
-                    {/* 16:9 Video Cover */}
-                    <div className="relative aspect-video w-full overflow-hidden bg-[#0F172A]">
-                      {item.posterUrl ? (
-                        <img
-                          src={item.posterUrl}
-                          alt={item.title}
-                          loading="lazy"
-                          decoding="async"
-                          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
-                        />
-                      ) : (
-                        <div
-                          className="h-full w-full flex items-center justify-center"
-                          style={{
-                            background: "linear-gradient(135deg, rgba(29,35,31,0.82), rgba(15,18,16,0.94))",
-                          }}
-                        >
-                          <span className="font-mono text-lg font-bold tracking-wider text-white/75">
-                            {item.id}
-                          </span>
-                        </div>
-                      )}
-
-                      {/* Subtle Bottom Gradient */}
-                      <div
-                        aria-hidden="true"
-                        className="pointer-events-none absolute inset-0"
-                        style={{
-                          background: "linear-gradient(to top, rgba(0,0,0,0.58) 0%, rgba(0,0,0,0.08) 45%, transparent 100%)",
-                        }}
-                      />
-
-                      {/* Top Badges */}
-                      <div className="absolute top-2.5 inset-x-2.5 flex items-center justify-between gap-2">
-                        <span className="rounded-md bg-black/55 px-2 py-0.5 font-mono text-xs font-semibold text-white backdrop-blur-sm">
-                          {isSeries ? `美剧 · ${String(idx + 1).padStart(2, "0")}` : "电影"}
-                        </span>
-                        <span
-                          className="rounded-md px-2 py-0.5 text-xs font-medium backdrop-blur-sm"
-                          style={{
-                            background: item.subtitleUrl ? "rgba(29, 35, 31, 0.78)" : "rgba(0, 0, 0, 0.55)",
-                            color: "#fff",
-                          }}
-                        >
-                          {item.subtitleUrl ? (item.subtitleLanguages?.length === 1 && item.subtitleLanguages[0] === "en" ? "英文字幕" : "双语字幕") : "纯视频"}
-                        </span>
-                      </div>
-
-                      {/* Center Hover Play Button */}
-                      <div className="absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-200 group-hover:opacity-100">
-                        <span className="grid size-11 place-items-center rounded-full bg-white/90 text-[#14171F] shadow-lg backdrop-blur-sm">
-                          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="ml-0.5">
-                            <polygon points="6 4 20 12 6 20 6 4" />
-                          </svg>
-                        </span>
-                      </div>
-                    </div>
-
-                    {/* Clean Card Footer */}
-                    <div className="px-4 py-3.5 flex items-center justify-between gap-3">
-                      <div className="min-w-0">
-                        <p className="text-[15px] font-semibold truncate" style={{ color: c.fg }}>
-                          {item.title}
-                        </p>
-                        <p className="mt-0.5 text-xs" style={{ color: c.fgMuted }}>
-                          {isSeries ? "美剧剧集" : "完整电影"} · {item.subtitleUrl ? "点击进入精听" : "无外挂字幕"}
-                        </p>
-                      </div>
-                      <span
-                        className="grid size-8 shrink-0 place-items-center rounded-full transition-colors"
-                        style={{ background: c.accentDim, color: c.accent }}
-                        aria-hidden="true"
-                      >
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                          <path d="M5 12h14M13 5l7 7-7 7" />
-                        </svg>
-                      </span>
-                    </div>
+            <div className="space-y-8">
+              {sections.map((sec) => (
+                <div key={sec.key} className="space-y-3.5">
+                  <div className="flex items-baseline justify-between gap-2 border-b pb-2" style={{ borderColor: c.borderSub }}>
+                    <h2 className="text-base font-semibold tracking-tight" style={{ color: c.fg }}>
+                      {sec.title}
+                    </h2>
+                    <span className="text-xs font-medium" style={{ color: c.fgMuted }}>
+                      {sec.subtitle}
+                    </span>
                   </div>
-                </Card>
-                );
-              })}
+                  <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                    {sec.items.map((item, idx) => renderShowCard(item, idx))}
+                  </div>
+                </div>
+              ))}
             </div>
           )}
         </section>

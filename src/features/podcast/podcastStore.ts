@@ -62,7 +62,7 @@ export type PodcastEpisodeContent = {
 };
 
 export const DEFAULT_PODCAST_ID = "ep-001";
-export const PODCAST_DATA_REVISION = "20261206-englishpod-365";
+export const PODCAST_DATA_REVISION = "20261206-englishpod-punct-v2";
 
 const LAST_PODCAST_KEY = "english:last-podcast-ep-v1";
 const COMPLETED_PODCASTS_KEY = "english:completed-podcasts-v1";
@@ -172,7 +172,7 @@ export async function loadPodcastEpisode(file: string): Promise<PodcastEpisodeCo
   let pending = EPISODE_PROMISES.get(file);
   if (!pending) {
     if (/^englishpod-podcast-\d{4}\.json$/.test(file)) {
-      pending = fetch(`/englishpod/podcasts/${file}`)
+      pending = fetch(`/englishpod/podcasts/${file}?v=${PODCAST_DATA_REVISION}`)
         .then(async (res) => {
           if (!res.ok || !res.headers.get("content-type")?.includes("json")) {
             throw new Error("这期 EnglishPod 尚未通过制作检查。");

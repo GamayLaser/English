@@ -2,6 +2,8 @@ import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
+import { EnglishButton, EnglishPageHeader } from "../components/english/EnglishUi";
+import { Card } from "../components/ui";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import { addUserChunk, loadUserChunks } from "../features/chunks/chunksStore";
 import { findCueIndexAtTime } from "../features/media/cueLookup";
@@ -170,8 +172,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [episodes, setEpisodes] = useState<PodcastEpisodeMeta[]>(() => initialIndex?.episodes ?? []);
   const [loading, setLoading] = useState(() => !initialIndex?.episodes.length);
   const [error, setError] = useState("");
+  const [viewMode, setViewMode] = useState<"hub" | "player">("hub");
+  const [activeSeries, setActiveSeries] = useState<"daily" | "englishpod">(() =>
+    initialEpId.startsWith("englishpod-") ? "englishpod" : "daily",
+  );
   const [tocOpen, setTocOpen] = useState(false);
-  const [tocSeries, setTocSeries] = useState<"all" | "daily" | "englishpod">("all");
   const [openVolumes, setOpenVolumes] = useState<Set<string>>(() => new Set());
 
   const [selectedMeta, setSelectedMeta] = useState<PodcastEpisodeMeta | null>(() => initialMeta);
@@ -464,9 +469,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       const savedText = new Set(loadUserChunks().filter((chunk) => chunk.source === "podcast").map((chunk) => chunk.en.trim().toLowerCase()));
       setSavedLines(new Set((content.cues ?? []).filter((cue) => savedText.has(cue.text.trim().toLowerCase())).map((cue) => cue.id)));
       const idx = episodes.findIndex((item) => item.id === meta.id);
-      if (idx >= 0) {
-        if (episodes[idx + 1]) prefetchPodcastEpisode(episodes[idx + 1].file);
-        if (episodes[idx - 1]) prefetchPodcastEpisode(episodes[idx - 1].file);
+      if (idx >= 0 && episodes[idx + 1]) {
+        prefetchPodcastEpisode(episodes[idx + 1].file);
       }
     } catch {
       setError("加载播客文稿失败。");
@@ -508,9 +512,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     setSelectedMeta(start);
     if (episode && episode.id === start.id) {
       const idx = episodes.findIndex((item) => item.id === start.id);
-      if (idx >= 0) {
-        if (episodes[idx + 1]) prefetchPodcastEpisode(episodes[idx + 1].file);
-        if (episodes[idx - 1]) prefetchPodcastEpisode(episodes[idx - 1].file);
+      if (idx >= 0 && episodes[idx + 1]) {
+        prefetchPodcastEpisode(episodes[idx + 1].file);
       }
       return;
     }
@@ -697,9 +700,16 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     saveVocabMastered(next);
   }
 
-  const activeIdx = selectedMeta ? episodes.findIndex((e) => e.id === selectedMeta.id) : -1;
-  const nextEp = activeIdx >= 0 && activeIdx < episodes.length - 1 ? episodes[activeIdx + 1] : null;
-  const volumes = useMemo(() => groupPodcastVolumes(episodes), [episodes]);
+  const seriesEpisodes = useMemo(
+    () =>
+      episodes.filter((ep) =>
+        activeSeries === "englishpod" ? ep.id.startsWith("englishpod-") : !ep.id.startsWith("englishpod-"),
+      ),
+    [episodes, activeSeries],
+  );
+  const activeIdx = selectedMeta ? seriesEpisodes.findIndex((e) => e.id === selectedMeta.id) : -1;
+  const nextEp = activeIdx >= 0 && activeIdx < seriesEpisodes.length - 1 ? seriesEpisodes[activeIdx + 1] : null;
+  const volumes = useMemo(() => groupPodcastVolumes(seriesEpisodes), [seriesEpisodes]);
 
   const activeMatcher = showVocabHints ? vocabMatcher : null;
 
@@ -809,6 +819,93 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     });
   }
 
+  function enterSeries(series: "daily" | "englishpod", openToc = false) {
+    setActiveSeries(series);
+    setViewMode("player");
+    setTocOpen(openToc);
+    const pool = episodes.filter((ep) =>
+      series === "englishpod" ? ep.id.startsWith("englishpod-") : !ep.id.startsWith("englishpod-"),
+    );
+    if (!pool.length) return;
+    const currentInPool = selectedMeta && pool.some((ep) => ep.id === selectedMeta.id) ? selectedMeta : pool[0];
+    if (!selectedMeta || selectedMeta.id !== currentInPool.id || !episode || episode.id !== currentInPool.id) {
+      void openEpisode(currentInPool);
+    }
+  }
+
+  if (viewMode === "hub") {
+    const dailyPool = episodes.filter((ep) => !ep.id.startsWith("englishpod-"));
+    const epPool = episodes.filter((ep) => ep.id.startsWith("englishpod-"));
+    const dailyDone = dailyPool.filter((ep) => completedIds.has(ep.id)).length;
+    const epDone = epPool.filter((ep) => completedIds.has(ep.id)).length;
+    const seriesCards = [
+      {
+        id: "daily" as const,
+        eyebrow: "DAILY ENGLISH TALK",
+        title: "日常英语播客",
+        desc: "120 期双语精讲，涵盖生活会话、地道表达与文化背景，支持中英对照与逐句精听。",
+        count: dailyPool.length || 120,
+        done: dailyDone,
+        preview: dailyPool[0]?.title ?? "EP 001",
+      },
+      {
+        id: "englishpod" as const,
+        eyebrow: "ENGLISHPOD PODCASTS",
+        title: "EnglishPod 讲解",
+        desc: "365 期经典情景播客，外教深入拆解核心词汇、实用句型与地道用法。",
+        count: epPool.length || 365,
+        done: epDone,
+        preview: epPool[0]?.title ?? "EnglishPod 001",
+      },
+    ];
+    return (
+      <div className="container-focus space-y-6 pb-8 zen-page-enter">
+        <EnglishPageHeader
+          c={c}
+          eyebrow="PODCAST LIBRARY"
+          title="英语播客"
+          description="选择你要收听的播客系列，支持逐句点读、倍速精听与生词收藏。"
+        />
+        {loading && !episodes.length ? (
+          <div className="py-16 text-center text-sm" style={{ color: c.fgMuted }}>
+            {error || "正在加载播客目录…"}
+          </div>
+        ) : (
+          <div className="grid gap-5 md:grid-cols-2">
+            {seriesCards.map((item) => (
+              <Card key={item.id} c={c} hover className="p-6 flex flex-col justify-between gap-5">
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-semibold tracking-[0.16em] uppercase" style={{ color: c.accent }}>
+                      {item.eyebrow}
+                    </span>
+                    <span className="rounded-full px-2.5 py-0.5 text-xs font-medium zen-tnum" style={{ background: c.accentDim, color: c.accent }}>
+                      已完成 {item.done} / {item.count} 期
+                    </span>
+                  </div>
+                  <h2 className="text-xl font-bold tracking-tight" style={{ color: c.fg }}>
+                    {item.title}
+                  </h2>
+                  <p className="text-sm leading-relaxed" style={{ color: c.fgMuted }}>
+                    {item.desc}
+                  </p>
+                </div>
+                <div className="flex flex-wrap items-center gap-2.5 pt-2">
+                  <EnglishButton c={c} variant="primary" onClick={() => enterSeries(item.id, false)}>
+                    进入收听 →
+                  </EnglishButton>
+                  <EnglishButton c={c} variant="secondary" onClick={() => enterSeries(item.id, true)}>
+                    浏览目录
+                  </EnglishButton>
+                </div>
+              </Card>
+            ))}
+          </div>
+        )}
+      </div>
+    );
+  }
+
   if (!selectedMeta) {
     return (
       <div className="py-20 text-center text-sm" style={{ color: c.fgMuted }}>
@@ -835,6 +932,12 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   function renderReadingTools() {
     return (
       <>
+        {chip("切换播客", () => {
+          closeAudioPlayback();
+          setTocOpen(false);
+          setToolsDrawerOpen(false);
+          setViewMode("hub");
+        })}
         {chip("目录", () => { setTocOpen((open) => !open); setToolsDrawerOpen(false); }, tocOpen)}
         {chip("波浪线", () => setShowVocabHints((value) => !value), showVocabHints)}
         {hasBilingual
@@ -935,7 +1038,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     >
       {!immersive && (
         <p className="text-xs font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
-          DAILY ENGLISH TALK · {activeVolume?.name}
+          {selectedMeta.id.startsWith("englishpod-") ? "ENGLISHPOD PODCAST" : "DAILY ENGLISH TALK"} · {activeVolume?.name}
         </p>
       )}
       <h1
@@ -952,7 +1055,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       )}
       {!immersive && (
         <p className="mt-1.5 text-xs zen-tnum" style={{ color: c.fgMuted }}>
-          约 {episode?.wordCount ?? selectedMeta.wordCount} 词 · {activeIdx + 1}/{episodes.length}
+          约 {episode?.wordCount ?? selectedMeta.wordCount} 词 · {activeIdx + 1}/{seriesEpisodes.length}
         </p>
       )}
     </header>
@@ -1061,7 +1164,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                       className="relative z-10 shrink-0 grid grid-cols-2 gap-12 px-3 lg:px-5 pt-3 pb-0.5 text-xs tracking-[0.14em] uppercase opacity-50 select-none"
                       style={{ color: c.fgMuted }}
                     >
-                      <span className="truncate">DAILY ENGLISH TALK · {activeVolume?.name}</span>
+                      <span className="truncate">{selectedMeta.id.startsWith("englishpod-") ? "ENGLISHPOD PODCAST" : "DAILY ENGLISH TALK"} · {activeVolume?.name}</span>
                       <span className="truncate text-right italic normal-case tracking-normal" style={{ fontFamily: READING_FONT_FAMILY }} lang="en">
                         {selectedMeta.title}
                       </span>
@@ -1228,44 +1331,25 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               <button type="button" className="rounded-lg px-2 py-1 text-xs cursor-pointer" style={{ color: c.fgMuted }} onClick={() => setTocOpen(false)}>关闭</button>
             </div>
             <nav aria-label="播客章节目录">
-              <div className="mb-2 flex flex-wrap gap-1 px-1" role="tablist" aria-label="播客系列筛选">
-                {(
-                  [
-                    { id: "all", label: "全部" },
-                    { id: "daily", label: "日常播客" },
-                    { id: "englishpod", label: "EnglishPod 讲解" },
-                  ] as const
-                ).map((tab) => {
-                  const active = tocSeries === tab.id;
-                  return (
-                    <button
-                      key={tab.id}
-                      type="button"
-                      role="tab"
-                      aria-selected={active}
-                      onClick={() => setTocSeries(tab.id)}
-                      className="rounded-lg px-2 py-1 text-xs font-medium cursor-pointer transition-colors"
-                      style={{
-                        background: active ? c.accentDim : c.inputBg,
-                        color: active ? c.accent : c.fgMuted,
-                      }}
-                    >
-                      {tab.label}
-                    </button>
-                  );
-                })}
+              <div className="mb-3 flex items-center justify-between gap-2 px-1">
+                <p className="text-xs font-semibold tracking-[0.16em] uppercase" style={{ color: c.accent }}>
+                  {activeSeries === "englishpod" ? "EnglishPod 讲解" : "日常英语播客"}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    closeAudioPlayback();
+                    setTocOpen(false);
+                    setViewMode("hub");
+                  }}
+                  className="rounded-lg px-2 py-1 text-xs font-medium cursor-pointer"
+                  style={{ background: c.inputBg, color: c.fgSub }}
+                >
+                  切换播客
+                </button>
               </div>
-              <p className="px-1 pb-2 text-xs font-semibold tracking-[0.16em] uppercase" style={{ color: c.accent }}>
-                目录
-              </p>
               <div className="space-y-1">
-                {volumes
-                  .filter((volume) => {
-                    if (tocSeries === "daily") return !volume.id.startsWith("englishpod-");
-                    if (tocSeries === "englishpod") return volume.id.startsWith("englishpod-");
-                    return true;
-                  })
-                  .map((volume) => {
+                {volumes.map((volume) => {
                   const open = openVolumes.has(volume.id);
                   const containsCurrent = volume.chapters.some((chapter) => chapter.id === selectedMeta.id);
                   return (

@@ -34,7 +34,6 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
       <div className="flex flex-col sm:flex-row sm:items-center gap-3">
         <SelectDropdown c={c} value={selected.id} ariaLabel={englishPod ? "选择 EnglishPod 对话" : "选择美语从头学课程"} searchable options={pool.map(item => ({ value: item.id, label: item.title, hint: STATUS_LABELS[item.status ?? "pending"] }))} onChange={id => setParams({ lesson: id })} className="w-full sm:w-80" />
         <p className="text-xs sm:ml-auto" style={{ color: c.fgMuted }}>{ready} / {catalogue.length} 课可学习</p>
-        <EnglishButton c={c} variant="secondary" onClick={refresh}>刷新课程</EnglishButton>
       </div>
       {indexError && <p role="alert" className="text-sm" style={{ color: c.danger }}>{indexError}</p>}
     </Card>

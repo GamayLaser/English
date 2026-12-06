@@ -10,5 +10,14 @@
 /shows/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
+/englishpod/lessons/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/englishpod/podcasts/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/american-english/lessons/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
 /media-cache-sw.js
   Cache-Control: no-cache
