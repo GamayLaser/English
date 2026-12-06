@@ -262,10 +262,37 @@ export function speakVocabText(text: string, rate = 1.0): void {
 let vocabClipAudio: HTMLAudioElement | null = null;
 let vocabClipStopAt: number | null = null;
 let vocabClipPlayToken = 0;
+let vocabClipRaf = 0;
+
+function stopVocabClipMonitor(): void {
+  if (vocabClipRaf) {
+    cancelAnimationFrame(vocabClipRaf);
+    vocabClipRaf = 0;
+  }
+}
+
+function startVocabClipMonitor(audio: HTMLAudioElement, token: number): void {
+  stopVocabClipMonitor();
+  const tick = () => {
+    if (token !== vocabClipPlayToken || audio.paused) {
+      vocabClipRaf = 0;
+      return;
+    }
+    if (!audio.seeking && vocabClipStopAt !== null && audio.currentTime >= vocabClipStopAt) {
+      audio.pause();
+      vocabClipStopAt = null;
+      vocabClipRaf = 0;
+      return;
+    }
+    vocabClipRaf = requestAnimationFrame(tick);
+  };
+  vocabClipRaf = requestAnimationFrame(tick);
+}
 
 export function stopVocabClipAudio(): void {
   vocabClipPlayToken++;
   vocabClipStopAt = null;
+  stopVocabClipMonitor();
   if (vocabClipAudio && !vocabClipAudio.paused) {
     vocabClipAudio.pause();
   }
@@ -283,40 +310,62 @@ export function playVocabEntryAudio(
   }
 
   stopBrowserSpeech();
+  stopVocabClipMonitor();
+  vocabClipStopAt = null;
   const token = ++vocabClipPlayToken;
   const resolved = resolveMediaUrl(item.audioUrl);
+  const targetHref = new URL(resolved, window.location.origin).href;
+
   if (!vocabClipAudio) {
     vocabClipAudio = new Audio();
-    vocabClipAudio.preload = "metadata";
-    vocabClipAudio.addEventListener("timeupdate", () => {
-      if (vocabClipAudio && vocabClipStopAt !== null && vocabClipAudio.currentTime >= vocabClipStopAt) {
-        vocabClipAudio.pause();
-        vocabClipStopAt = null;
-      }
-    });
+    vocabClipAudio.preload = "auto";
   }
 
   const audio = vocabClipAudio;
   const startSec = Math.max(0, Number(item.audioStartSec ?? 0));
   const endSec = Number.isFinite(item.audioEndSec) ? Number(item.audioEndSec) : null;
-  vocabClipStopAt = endSec;
 
-  const startPlayback = () => {
+  const seekAndPlay = () => {
     if (token !== vocabClipPlayToken) return;
     audio.playbackRate = rate;
-    if (Math.abs(audio.currentTime - startSec) > 0.08) {
-      audio.currentTime = startSec;
-    }
-    void audio.play().catch(() => {
-      if (token === vocabClipPlayToken) {
-        speakVocabText(textFallback, rate);
+
+    const armAndPlay = () => {
+      if (token !== vocabClipPlayToken) return;
+      vocabClipStopAt = endSec;
+      const p = audio.play();
+      if (p) {
+        p.then(() => {
+          if (token === vocabClipPlayToken) startVocabClipMonitor(audio, token);
+        }).catch((err: unknown) => {
+          const name = err instanceof Error ? err.name : "";
+          if (name === "AbortError") return;
+          if (token === vocabClipPlayToken) speakVocabText(textFallback, rate);
+        });
+      } else {
+        startVocabClipMonitor(audio, token);
       }
-    });
+    };
+
+    if (Math.abs(audio.currentTime - startSec) > 0.08) {
+      let settled = false;
+      const onSeeked = () => {
+        if (settled) return;
+        settled = true;
+        armAndPlay();
+      };
+      audio.addEventListener("seeked", onSeeked, { once: true });
+      audio.currentTime = startSec;
+      // Fallback in case browser does not fire seeked promptly
+      window.setTimeout(onSeeked, 120);
+    } else {
+      armAndPlay();
+    }
   };
 
-  if (audio.src !== new URL(resolved, window.location.origin).href) {
+  if (audio.src !== targetHref) {
+    audio.pause();
     audio.src = resolved;
-    audio.addEventListener("loadedmetadata", startPlayback, { once: true });
+    audio.addEventListener("loadedmetadata", seekAndPlay, { once: true });
     audio.addEventListener(
       "error",
       () => {
@@ -325,10 +374,12 @@ export function playVocabEntryAudio(
       { once: true },
     );
     audio.load();
+    // Unlock audio element synchronously within user gesture on mobile browsers
+    void audio.play().catch(() => undefined);
   } else if (audio.readyState >= 1) {
-    startPlayback();
+    seekAndPlay();
   } else {
-    audio.addEventListener("loadedmetadata", startPlayback, { once: true });
+    audio.addEventListener("loadedmetadata", seekAndPlay, { once: true });
   }
 }
 
