@@ -705,9 +705,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   useEffect(() => {
     if (!flashcardOpen) return;
     const nextCard = flashcardList[flashcardIndex + 1];
-    const prevCard = flashcardList[flashcardIndex - 1];
     if (nextCard) prefetchCardImage(nextCard, cdnBaseUrl);
-    if (prevCard) prefetchCardImage(prevCard, cdnBaseUrl);
   }, [flashcardOpen, flashcardIndex, flashcardList, cdnBaseUrl]);
 
   useEffect(() => {

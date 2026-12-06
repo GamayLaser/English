@@ -39,7 +39,6 @@ import { placeVocabCard, VocabCardPopover } from "../components/english/VocabCar
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher } from "../features/vocab/vocabMatcher";
 import {
   loadVocabProgress,
-  prefetchCardImage,
   saveVocabBookmarks,
   saveVocabMastered,
 } from "../features/vocab/vocabStore";
@@ -184,7 +183,6 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
                       <span
                         key={tokIdx}
                         className="novel-vocab-hit"
-                        onPointerEnter={() => prefetchCardImage(activeEntry)}
                         onClick={(e) => onVocabHitClick(activeEntry, e, paragraph.text)}
                       >
                         {tok.text}
@@ -649,29 +647,31 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       setChapter(data);
       setChapterState("ready");
       saveCachedLastChapter(data);
-      const player = prepareChapterAudio(data);
-      if (autoPlayNextRef.current && player && data.cues?.length) {
+      if (autoPlayNextRef.current && data.audioUrl && data.cues?.length) {
         autoPlayNextRef.current = false;
-        const firstCueStart = data.cues[0].startSec;
-        if (player.readyState >= 1) {
-          player.currentTime = firstCueStart;
-        } else {
-          player.addEventListener("loadedmetadata", () => {
-            if (audioRef.current !== player) return;
+        const player = prepareChapterAudio(data);
+        if (player) {
+          const firstCueStart = data.cues[0].startSec;
+          if (player.readyState >= 1) {
             player.currentTime = firstCueStart;
-          }, { once: true });
+          } else {
+            player.addEventListener("loadedmetadata", () => {
+              if (audioRef.current !== player) return;
+              player.currentTime = firstCueStart;
+            }, { once: true });
+          }
+          hasChapterAudioRef.current = true;
+          setHasChapterAudio(true);
+          setActiveCueIndex(0);
+          seekArmedRef.current = true;
+          setSeekArmed(true);
+          void player.play().then(() => {
+            if (audioRef.current !== player || player.paused) return;
+            setPlayingAudio(true);
+          }).catch(() => {
+            if (audioRef.current === player) setPlayingAudio(false);
+          });
         }
-        hasChapterAudioRef.current = true;
-        setHasChapterAudio(true);
-        setActiveCueIndex(0);
-        seekArmedRef.current = true;
-        setSeekArmed(true);
-        void player.play().then(() => {
-          if (audioRef.current !== player || player.paused) return;
-          setPlayingAudio(true);
-        }).catch(() => {
-          if (audioRef.current === player) setPlayingAudio(false);
-        });
       } else {
         autoPlayNextRef.current = false;
       }

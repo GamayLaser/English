@@ -22,11 +22,40 @@ const env: Env = {
 };
 
 if (serveStaticFiles) {
+  app.get("/englishpod/*", async (c, next) => {
+    const pathname = new URL(c.req.url).pathname;
+    if (pathname === "/englishpod" || pathname === "/englishpod/") return next();
+    const relative = pathname.slice("/englishpod/".length);
+    if (!/^(?:(?:index|catalogue|podcasts)\.json|(?:lessons|podcasts)\/englishpod-(?:dialogue|podcast)-\d{4}\.(?:json|txt|srt))$/.test(relative)) return c.notFound();
+    try {
+      const body = await fs.promises.readFile(path.resolve("public/englishpod", relative), "utf8");
+      return c.body(body, 200, { "Content-Type": relative.endsWith(".json") ? "application/json; charset=utf-8" : "text/plain; charset=utf-8", "Cache-Control": "no-store" });
+    } catch { return c.notFound(); }
+  });
+  // Production reads the live pipeline output; a running batch need not rebuild the app.
+  app.get("/american-english/*", async (c, next) => {
+    const pathname = new URL(c.req.url).pathname;
+    if (pathname === "/american-english" || pathname === "/american-english/") return next();
+    const relative = pathname.slice("/american-english/".length);
+    if (!/^(?:(?:index|titles)\.json|lessons\/(?:starter|beginner|intermediate|advanced)-\d{3}\.(?:json|txt|srt))$/.test(relative)) return c.notFound();
+    const file = path.resolve("public/american-english", relative);
+    try {
+      const body = await fs.promises.readFile(file, "utf8");
+      return c.body(body, 200, { "Content-Type": relative.endsWith(".json") ? "application/json; charset=utf-8" : "text/plain; charset=utf-8", "Cache-Control": "no-store" });
+    } catch { return c.notFound(); }
+  });
   app.use("*", async (c, next) => {
     await next();
     const requestPath = new URL(c.req.url).pathname;
-    const cacheable = /^\/(novel-data|podcast-data|vocab-data|shows)\//.test(requestPath) && requestPath.endsWith(".json");
-    if (cacheable && !c.res.headers.has("Cache-Control")) {
+    if (c.res.headers.has("Cache-Control")) return;
+    if (requestPath.startsWith("/assets/")) {
+      c.res.headers.set("Cache-Control", "public, max-age=31536000, immutable");
+      return;
+    }
+    const cacheable =
+      /^\/(novel-data|podcast-data|vocab-data|shows|englishpod|american-english)\//.test(requestPath) &&
+      /\.(json|srt|webp|svg)$/i.test(requestPath);
+    if (cacheable) {
       c.res.headers.set("Cache-Control", "public, max-age=86400, stale-while-revalidate=604800");
     }
   });
@@ -34,6 +63,7 @@ if (serveStaticFiles) {
   app.get("*", async (c) => {
     const indexPath = path.join(staticRoot, "index.html");
     if (!fs.existsSync(indexPath)) return c.text("页面还没有构建", 404);
+    c.header("Cache-Control", "no-cache");
     return c.html(fs.readFileSync(indexPath, "utf8"));
   });
 }

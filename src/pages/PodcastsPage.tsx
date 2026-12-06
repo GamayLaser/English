@@ -985,7 +985,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             <audio
               key={episode.id}
               ref={audioRef}
-              preload="metadata"
+              preload={seekArmed || isPlaying ? "auto" : "metadata"}
               src={episode.audioUrl}
               onLoadedMetadata={(e) => {
                 const duration = e.currentTarget.duration;

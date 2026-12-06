@@ -2,7 +2,7 @@ import { memo, useMemo, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../../features/vocab/vocabMatcher";
-import { getCardImageUrl, prefetchCardImage } from "../../features/vocab/vocabStore";
+import { getCardImageUrl } from "../../features/vocab/vocabStore";
 import type { ThemeColors } from "../../types";
 
 export type VocabCardAnchor = {
@@ -64,7 +64,6 @@ export const VocabLinkedText = memo(function VocabLinkedText({
           <span
             key={index}
             className={hitClassName ?? "novel-vocab-hit"}
-            onPointerEnter={() => prefetchCardImage(activeEntry)}
             onClick={(event) => onOpen(activeEntry, event, text)}
           >
             {token.text}

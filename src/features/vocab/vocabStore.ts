@@ -105,6 +105,8 @@ const prefetchedImageUrls = new Set<string>();
 
 export function prefetchCardImage(item: VocabEntry, cdnBaseUrl = cardsCdnBase): void {
   if (typeof window === "undefined" || item.entryType === "sentence") return;
+  const conn = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+  if (conn?.saveData || conn?.effectiveType === "slow-2g" || conn?.effectiveType === "2g") return;
   const url = getCardImageUrl(item, cdnBaseUrl);
   if (prefetchedImageUrls.has(url)) return;
   if (prefetchedImageUrls.size > 400) prefetchedImageUrls.clear();

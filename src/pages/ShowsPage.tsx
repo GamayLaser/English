@@ -521,7 +521,12 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }
 
   function backToLibrary() {
-    videoRef.current?.pause();
+    const el = videoRef.current;
+    if (el) {
+      el.pause();
+      el.removeAttribute("src");
+      el.load();
+    }
     setCssLandscapeFs(false);
     setVideoSrc("");
     setActiveTitle("未选择视频");
@@ -687,7 +692,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             >
               <video
                 ref={videoRef}
-                preload="metadata"
+                preload={mediaPlaying ? "auto" : "metadata"}
                 playsInline
                 src={videoSrc}
                 onPlay={() => setMediaPlaying(true)}

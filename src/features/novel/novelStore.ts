@@ -198,6 +198,10 @@ export async function loadNovelChapter(file: string): Promise<NovelChapterConten
 
 export function prefetchNovelChapter(file: string | undefined): void {
   if (!file || CHAPTER_CACHE.has(file) || CHAPTER_PROMISES.has(file)) return;
+  if (typeof navigator !== "undefined") {
+    const conn = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+    if (conn?.saveData || conn?.effectiveType === "slow-2g" || conn?.effectiveType === "2g") return;
+  }
   void loadNovelChapter(file).catch(() => undefined);
 }
 

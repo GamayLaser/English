@@ -18,6 +18,27 @@ export type PodcastIndex = {
   episodes: PodcastEpisodeMeta[];
 };
 
+export function podcastVolumeId(episode: Pick<PodcastEpisodeMeta, 'id' | 'number'>): string {
+  const source = episode.id.startsWith('englishpod-') ? 'englishpod' : 'podcast';
+  return `${source}-vol-${Math.floor((episode.number - 1) / 20) * 20 + 1}`;
+}
+
+export function groupPodcastVolumes(episodes: PodcastEpisodeMeta[]) {
+  const groups = new Map<string, { id: string; name: string; chapters: PodcastEpisodeMeta[] }>();
+  for (const episode of episodes) {
+    const id = podcastVolumeId(episode);
+    let group = groups.get(id);
+    if (!group) {
+      const start = Math.floor((episode.number - 1) / 20) * 20 + 1;
+      const source = episode.id.startsWith('englishpod-') ? 'EnglishPod 讲解' : '日常英语播客';
+      group = { id, name: `${source} · 第 ${start}–${start + 19} 集`, chapters: [] };
+      groups.set(id, group);
+    }
+    group.chapters.push(episode);
+  }
+  return [...groups.values()];
+}
+
 export type PodcastCue = {
   id: string;
   paragraphIndex: number;
@@ -56,6 +77,7 @@ let indexCache: PodcastIndex | null = null;
 let indexPromise: Promise<PodcastIndex> | null = null;
 
 export function podcastFileFromId(id: string): string {
+  if (/^englishpod-podcast-\d{4}$/.test(id)) return `${id}.json`;
   const m = /^ep-(\d+)$/i.exec(id);
   if (m) return `${m[1].padStart(3, "0")}.json`;
   return "001.json";
@@ -106,13 +128,27 @@ export function saveCachedLastEpisode(ep: PodcastEpisodeContent): void {
   }
 }
 
+function shouldSkipPrefetch(): boolean {
+  if (typeof navigator === "undefined") return true;
+  const conn = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+  return Boolean(conn?.saveData || conn?.effectiveType === "slow-2g" || conn?.effectiveType === "2g");
+}
+
 export async function loadPodcastIndex(): Promise<PodcastIndex> {
   if (indexCache) return indexCache;
   if (!indexPromise) {
-    indexPromise = fetch(`/podcast-data/index.json?v=${PODCAST_DATA_REVISION}`)
-      .then(async (res) => {
+    indexPromise = Promise.all([
+      fetch(`/podcast-data/index.json?v=${PODCAST_DATA_REVISION}`),
+      fetch("/englishpod/podcasts.json").catch(() => null),
+    ])
+      .then(async ([res, englishPodRes]) => {
         if (!res.ok) throw new Error("无法加载播客目录");
         const data = (await res.json()) as PodcastIndex;
+        if (englishPodRes?.ok && englishPodRes.headers.get('content-type')?.includes('json')) {
+          const englishPod = await englishPodRes.json() as PodcastIndex;
+          const existing = new Set(data.episodes.map(item => item.id));
+          data.episodes.push(...englishPod.episodes.filter(item => !existing.has(item.id)));
+        }
         try {
           localStorage.setItem(PODCAST_INDEX_CACHE_KEY, JSON.stringify(data));
         } catch {
@@ -135,28 +171,44 @@ export async function loadPodcastEpisode(file: string): Promise<PodcastEpisodeCo
   if (cached) return cached;
   let pending = EPISODE_PROMISES.get(file);
   if (!pending) {
-    pending = Promise.all([
-      fetch(`/podcast-data/episodes/${file}?v=${PODCAST_DATA_REVISION}`),
-      fetch(`/podcast-data/cues/${file}?v=${PODCAST_DATA_REVISION}`),
-    ])
-      .then(async ([res, cueRes]) => {
-        if (!res.ok) throw new Error("无法加载播客文稿");
-        const data = (await res.json()) as PodcastEpisodeContent;
-        if (!data.cues?.length && cueRes.ok) data.cues = (await cueRes.json()) as PodcastCue[];
-        data.audioUrl = resolveMediaUrl(data.audioUrl) || null;
-        EPISODE_CACHE.set(file, data);
-        return data;
-      })
-      .finally(() => {
-        EPISODE_PROMISES.delete(file);
-      });
+    if (/^englishpod-podcast-\d{4}\.json$/.test(file)) {
+      pending = fetch(`/englishpod/podcasts/${file}`)
+        .then(async (res) => {
+          if (!res.ok || !res.headers.get("content-type")?.includes("json")) {
+            throw new Error("这期 EnglishPod 尚未通过制作检查。");
+          }
+          const data = (await res.json()) as PodcastEpisodeContent;
+          data.audioUrl = resolveMediaUrl(data.audioUrl) || null;
+          EPISODE_CACHE.set(file, data);
+          return data;
+        })
+        .finally(() => {
+          EPISODE_PROMISES.delete(file);
+        });
+    } else {
+      pending = Promise.all([
+        fetch(`/podcast-data/episodes/${file}?v=${PODCAST_DATA_REVISION}`),
+        fetch(`/podcast-data/cues/${file}?v=${PODCAST_DATA_REVISION}`),
+      ])
+        .then(async ([res, cueRes]) => {
+          if (!res.ok) throw new Error("无法加载播客文稿");
+          const data = (await res.json()) as PodcastEpisodeContent;
+          if (!data.cues?.length && cueRes.ok) data.cues = (await cueRes.json()) as PodcastCue[];
+          data.audioUrl = resolveMediaUrl(data.audioUrl) || null;
+          EPISODE_CACHE.set(file, data);
+          return data;
+        })
+        .finally(() => {
+          EPISODE_PROMISES.delete(file);
+        });
+    }
     EPISODE_PROMISES.set(file, pending);
   }
   return pending;
 }
 
 export function prefetchPodcastEpisode(file: string | undefined): void {
-  if (!file || EPISODE_CACHE.has(file) || EPISODE_PROMISES.has(file)) return;
+  if (!file || shouldSkipPrefetch() || EPISODE_CACHE.has(file) || EPISODE_PROMISES.has(file)) return;
   void loadPodcastEpisode(file).catch(() => undefined);
 }
 
