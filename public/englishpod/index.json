@@ -1,12 +1,12 @@
 {
   "state": "ready",
-  "total": 199,
+  "total": 200,
   "counts": {
-    "ready": 199,
+    "ready": 200,
     "needs-review": 0,
     "error": 0
   },
-  "updatedAt": "2026-12-06T11:24:22+0800",
+  "updatedAt": "2026-12-06T11:51:52+0800",
   "lessons": [
     {
       "id": "englishpod-dialogue-0001",
@@ -1963,6 +1963,18 @@
       "pdfSha256": "26228973293893b0db48c688556523454df289119f357330abc7c5871cfab3b1",
       "status": "ready",
       "duration": 87.719
+    },
+    {
+      "id": "englishpod-dialogue-0164",
+      "title": "EnglishPod 164 · Apology Letter",
+      "englishTitle": "Apology Letter",
+      "category": "beginner",
+      "lesson": 164,
+      "audioUrl": "/englishpod/englishpod-dialogue-0164.mp3",
+      "kind": "dg",
+      "pdfSha256": "beea0f12dc842859add0ee3301158ecdff1d23d08a32a24e665c505f9705adbf",
+      "status": "ready",
+      "duration": 117.224
     },
     {
       "id": "englishpod-dialogue-0165",
