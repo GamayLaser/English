@@ -325,61 +325,72 @@ export function playVocabEntryAudio(
   const startSec = Math.max(0, Number(item.audioStartSec ?? 0));
   const endSec = Number.isFinite(item.audioEndSec) ? Number(item.audioEndSec) : null;
 
-  const seekAndPlay = () => {
+  const startMonitoring = () => {
     if (token !== vocabClipPlayToken) return;
+    audio.muted = false;
     audio.playbackRate = rate;
-
-    const armAndPlay = () => {
-      if (token !== vocabClipPlayToken) return;
-      vocabClipStopAt = endSec;
-      const p = audio.play();
-      if (p) {
-        p.then(() => {
-          if (token === vocabClipPlayToken) startVocabClipMonitor(audio, token);
-        }).catch((err: unknown) => {
-          const name = err instanceof Error ? err.name : "";
-          if (name === "AbortError") return;
-          if (token === vocabClipPlayToken) speakVocabText(textFallback, rate);
-        });
-      } else {
-        startVocabClipMonitor(audio, token);
-      }
-    };
-
-    if (Math.abs(audio.currentTime - startSec) > 0.08) {
-      let settled = false;
-      const onSeeked = () => {
-        if (settled) return;
-        settled = true;
-        armAndPlay();
-      };
-      audio.addEventListener("seeked", onSeeked, { once: true });
-      audio.currentTime = startSec;
-      // Fallback in case browser does not fire seeked promptly
-      window.setTimeout(onSeeked, 120);
-    } else {
-      armAndPlay();
+    vocabClipStopAt = endSec;
+    if (audio.paused) {
+      void audio.play().catch(() => undefined);
     }
+    startVocabClipMonitor(audio, token);
   };
 
   if (audio.src !== targetHref) {
     audio.pause();
+    audio.muted = true;
     audio.src = resolved;
-    audio.addEventListener("loadedmetadata", seekAndPlay, { once: true });
+    audio.addEventListener(
+      "loadedmetadata",
+      () => {
+        if (token !== vocabClipPlayToken) return;
+        if (startSec > 0.05) {
+          audio.addEventListener("seeked", startMonitoring, { once: true });
+          audio.currentTime = startSec;
+        } else {
+          startMonitoring();
+        }
+      },
+      { once: true },
+    );
     audio.addEventListener(
       "error",
       () => {
-        if (token === vocabClipPlayToken) speakVocabText(textFallback, rate);
+        if (token === vocabClipPlayToken) {
+          audio.muted = false;
+          speakVocabText(textFallback, rate);
+        }
       },
       { once: true },
     );
     audio.load();
-    // Unlock audio element synchronously within user gesture on mobile browsers
+    // Unlock audio element synchronously inside user click without leaking 0s intro
     void audio.play().catch(() => undefined);
   } else if (audio.readyState >= 1) {
-    seekAndPlay();
+    audio.muted = false;
+    audio.playbackRate = rate;
+    if (Math.abs(audio.currentTime - startSec) > 0.08) {
+      audio.addEventListener("seeked", startMonitoring, { once: true });
+      audio.currentTime = startSec;
+      void audio.play().catch(() => undefined);
+    } else {
+      startMonitoring();
+    }
   } else {
-    audio.addEventListener("loadedmetadata", seekAndPlay, { once: true });
+    audio.addEventListener(
+      "loadedmetadata",
+      () => {
+        if (token !== vocabClipPlayToken) return;
+        if (startSec > 0.05) {
+          audio.addEventListener("seeked", startMonitoring, { once: true });
+          audio.currentTime = startSec;
+        } else {
+          startMonitoring();
+        }
+      },
+      { once: true },
+    );
+    void audio.play().catch(() => undefined);
   }
 }
 
