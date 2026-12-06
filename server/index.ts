@@ -48,6 +48,10 @@ if (serveStaticFiles) {
     await next();
     const requestPath = new URL(c.req.url).pathname;
     if (c.res.headers.has("Cache-Control")) return;
+    if (requestPath === "/media-cache-sw.js") {
+      c.res.headers.set("Cache-Control", "no-cache");
+      return;
+    }
     if (requestPath.startsWith("/assets/")) {
       c.res.headers.set("Cache-Control", "public, max-age=31536000, immutable");
       return;
