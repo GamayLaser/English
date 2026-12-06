@@ -13,6 +13,7 @@ import {
   loadCategoryEntries,
   loadVocabIndex,
   loadVocabProgress,
+  playVocabEntryAudio,
   prefetchCardImage,
   saveVocabBookmarks,
   saveVocabMastered,
@@ -114,15 +115,28 @@ const SENTENCE_TOPIC_THEMES: Array<{ label: string; pattern: RegExp }> = [
 
 function groupSentenceTopics(topics: string[]): CategoryOptionGroup[] {
   const buckets = SENTENCE_TOPIC_THEMES.map((theme) => ({ label: theme.label, options: [] as CategoryOption[] }));
+  const chapterMap = new Map<string, CategoryOption[]>();
   const rest: CategoryOption[] = [];
   for (const topic of topics) {
     const option = { value: topic, label: topic };
+    const chMatch = /^(Ch\d+)/i.exec(topic);
+    if (chMatch) {
+      const chKey = chMatch[1].toUpperCase();
+      const arr = chapterMap.get(chKey) ?? [];
+      arr.push(option);
+      chapterMap.set(chKey, arr);
+      continue;
+    }
     const idx = SENTENCE_TOPIC_THEMES.findIndex((theme) => theme.pattern.test(topic));
     if (idx >= 0) buckets[idx].options.push(option);
     else rest.push(option);
   }
-  if (rest.length) buckets.push({ label: "其他情境", options: rest });
-  return buckets.filter((bucket) => bucket.options.length > 0);
+  const result = buckets.filter((bucket) => bucket.options.length > 0);
+  for (const [chKey, options] of [...chapterMap.entries()].sort()) {
+    result.push({ label: `亲子英文 · ${chKey}`, options });
+  }
+  if (rest.length) result.push({ label: "其他情境", options: rest });
+  return result;
 }
 
 /** 主题下拉卡片：分组、可搜索、点击外部/Esc 关闭。 */
@@ -470,7 +484,7 @@ const SentenceCardItem = memo(function SentenceCardItem({
           <button
             type="button"
             className="vocab-audio-btn"
-            onClick={() => speakVocabText(item.exampleAudio || item.sentence || item.word, 1)}
+            onClick={() => playVocabEntryAudio(item, 1)}
             aria-label="朗读句子"
             title="朗读句子"
           >
@@ -815,6 +829,26 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                 ) : null}
               </div>
             </div>
+            {mode === "sentence" && categories.filter((cat) => cat.group === "sentence").length > 1 && (
+              <div className="flex flex-wrap items-center gap-1.5 pt-0.5" role="tablist" aria-label="句子库切换">
+                {categories
+                  .filter((cat) => cat.group === "sentence")
+                  .map((cat) => (
+                    <FilterChip
+                      key={cat.id}
+                      c={c}
+                      active={currentCategory === cat.id}
+                      onClick={() => {
+                        setCurrentCategory(cat.id);
+                        setSentenceTopic("");
+                        setVisibleLimit(PAGE_BATCH_SIZE);
+                      }}
+                    >
+                      {cat.nameZh || cat.nameEn} ({cat.count})
+                    </FilterChip>
+                  ))}
+              </div>
+            )}
           </div>
         </Card>
 
@@ -984,7 +1018,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                     type="button"
                     onClick={(e) => {
                       e.stopPropagation();
-                      speakVocabText(activeFlashcard.audioText || activeFlashcard.word, 1);
+                      playVocabEntryAudio(activeFlashcard, 1, activeFlashcard.audioText || activeFlashcard.word);
                     }}
                     className="mt-3 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium cursor-pointer"
                     style={{ background: c.accentDim, color: c.accent }}

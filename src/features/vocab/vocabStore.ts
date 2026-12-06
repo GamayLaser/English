@@ -1,4 +1,5 @@
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
+import { resolveMediaUrl } from "../media/mediaUrl";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 
 export type VocabMode = "word" | "phrase" | "sentence";
@@ -252,7 +253,81 @@ export function playBrowserSpeech(text: string, rate = 1.0): Promise<void> {
 }
 
 export function speakVocabText(text: string, rate = 1.0): void {
+  stopVocabClipAudio();
   void playBrowserSpeech(text, rate).catch(() => undefined);
+}
+
+let vocabClipAudio: HTMLAudioElement | null = null;
+let vocabClipStopAt: number | null = null;
+let vocabClipPlayToken = 0;
+
+export function stopVocabClipAudio(): void {
+  vocabClipPlayToken++;
+  vocabClipStopAt = null;
+  if (vocabClipAudio && !vocabClipAudio.paused) {
+    vocabClipAudio.pause();
+  }
+}
+
+export function playVocabEntryAudio(
+  item: Pick<VocabEntry, "audioText" | "exampleAudio" | "sentence" | "word" | "audioUrl" | "audioStartSec" | "audioEndSec">,
+  rate = 1.0,
+  fallbackText?: string,
+): void {
+  const textFallback = fallbackText || item.exampleAudio || item.sentence || item.audioText || item.word;
+  if (!item.audioUrl || typeof window === "undefined") {
+    speakVocabText(textFallback, rate);
+    return;
+  }
+
+  stopBrowserSpeech();
+  const token = ++vocabClipPlayToken;
+  const resolved = resolveMediaUrl(item.audioUrl);
+  if (!vocabClipAudio) {
+    vocabClipAudio = new Audio();
+    vocabClipAudio.preload = "metadata";
+    vocabClipAudio.addEventListener("timeupdate", () => {
+      if (vocabClipAudio && vocabClipStopAt !== null && vocabClipAudio.currentTime >= vocabClipStopAt) {
+        vocabClipAudio.pause();
+        vocabClipStopAt = null;
+      }
+    });
+  }
+
+  const audio = vocabClipAudio;
+  const startSec = Math.max(0, Number(item.audioStartSec ?? 0));
+  const endSec = Number.isFinite(item.audioEndSec) ? Number(item.audioEndSec) : null;
+  vocabClipStopAt = endSec;
+
+  const startPlayback = () => {
+    if (token !== vocabClipPlayToken) return;
+    audio.playbackRate = rate;
+    if (Math.abs(audio.currentTime - startSec) > 0.08) {
+      audio.currentTime = startSec;
+    }
+    void audio.play().catch(() => {
+      if (token === vocabClipPlayToken) {
+        speakVocabText(textFallback, rate);
+      }
+    });
+  };
+
+  if (audio.src !== new URL(resolved, window.location.origin).href) {
+    audio.src = resolved;
+    audio.addEventListener("loadedmetadata", startPlayback, { once: true });
+    audio.addEventListener(
+      "error",
+      () => {
+        if (token === vocabClipPlayToken) speakVocabText(textFallback, rate);
+      },
+      { once: true },
+    );
+    audio.load();
+  } else if (audio.readyState >= 1) {
+    startPlayback();
+  } else {
+    audio.addEventListener("loadedmetadata", startPlayback, { once: true });
+  }
 }
 
 const BOOKMARK_KEY = "english:vocab-bookmarked-v1";

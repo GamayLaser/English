@@ -86,6 +86,7 @@ export type UserProfile = {
 export type VocabCategoryMeta = {
   id: string;
   nameEn: string;
+  nameZh?: string;
   icon: string;
   description: string;
   group: string;
@@ -107,6 +108,9 @@ export type VocabEntry = {
   imageStatus?: string;
   audioText?: string;
   exampleAudio?: string;
+  audioUrl?: string;
+  audioStartSec?: number;
+  audioEndSec?: number;
   pattern?: string;
   usage?: string;
 };
