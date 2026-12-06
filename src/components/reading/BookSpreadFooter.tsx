@@ -43,17 +43,17 @@ export function BookSpreadFooter({
           ← 上一页
         </button>
         {leftMark && (
-          <span className="zen-tnum hidden text-[11px] opacity-60 sm:inline" style={{ color: c.fgMuted, fontFamily: "var(--font-reading)" }}>
+          <span className="zen-tnum hidden text-xs opacity-60 sm:inline" style={{ color: c.fgMuted, fontFamily: "var(--font-reading)" }}>
             {leftMark}
           </span>
         )}
       </div>
-      <span className="text-center text-[11px] zen-tnum opacity-60" style={{ color: c.fgMuted }}>
+      <span className="text-center text-xs zen-tnum opacity-60" style={{ color: c.fgMuted }}>
         {page + 1} / {total}{centerExtra ? ` ${centerExtra}` : ""}
       </span>
       <div className="flex items-center justify-end gap-3">
         {rightMark && (
-          <span className="zen-tnum hidden text-[11px] opacity-60 sm:inline" style={{ color: c.fgMuted, fontFamily: "var(--font-reading)" }}>
+          <span className="zen-tnum hidden text-xs opacity-60 sm:inline" style={{ color: c.fgMuted, fontFamily: "var(--font-reading)" }}>
             {rightMark}
           </span>
         )}

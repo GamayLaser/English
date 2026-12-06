@@ -253,7 +253,7 @@ function CategoryDropdown({
             </button>
             {shownGroups.map((group) => (
               <div key={group.label} className="px-1 pb-1.5">
-                <p className="px-2 py-1 text-[11px] font-semibold tracking-wide" style={{ color: c.fgMuted }}>
+                <p className="px-2 py-1 text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>
                   {group.label}
                 </p>
                 {group.options.map((option) => (
@@ -271,7 +271,7 @@ function CategoryDropdown({
                   >
                     <span className="truncate">{option.label}</span>
                     {option.count !== undefined && (
-                      <span className="zen-tnum shrink-0 text-[11px] opacity-60">{option.count}</span>
+                      <span className="zen-tnum shrink-0 text-xs opacity-60">{option.count}</span>
                     )}
                   </button>
                 ))}
@@ -557,17 +557,33 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     if (!categories.length) return;
     let active = true;
     setLoading(true);
-    const loader =
-      currentCategory === "all"
-        ? loadAllVocabEntries(categories)
-        : loadCategoryEntries(currentCategory);
-    loader
-      .then((list) => {
-        if (active) setEntries(list);
-      })
-      .finally(() => {
-        if (active) setLoading(false);
-      });
+    if (currentCategory === "all") {
+      const wordCats = categories.filter((cat) => cat.count > 0 && cat.group !== "sentence");
+      const firstBatch = wordCats.slice(0, 2);
+      Promise.all(firstBatch.map((cat) => loadCategoryEntries(cat.id)))
+        .then((lists) => {
+          if (active) {
+            setEntries(lists.flat());
+            setLoading(false);
+          }
+          return loadAllVocabEntries(categories);
+        })
+        .then((all) => {
+          if (active) setEntries(all);
+        })
+        .catch(() => {})
+        .finally(() => {
+          if (active) setLoading(false);
+        });
+    } else {
+      loadCategoryEntries(currentCategory)
+        .then((list) => {
+          if (active) setEntries(list);
+        })
+        .finally(() => {
+          if (active) setLoading(false);
+        });
+    }
     return () => {
       active = false;
     };

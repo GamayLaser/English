@@ -4,7 +4,7 @@ import { Readable } from "node:stream";
 import type { Context } from "hono";
 import type { Env } from "../env";
 
-const TYPES = new Set(["cards", "novels", "podcasts", "shows"]);
+const TYPES = new Set(["cards", "novels", "podcasts", "shows", "american-english", "englishpod"]);
 
 const MIME: Record<string, string> = {
   webp: "image/webp",

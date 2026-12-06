@@ -152,7 +152,7 @@ export default function SelectDropdown({
                     <span className="min-w-0 truncate">{option.label}</span>
                     <span className="flex items-center gap-1.5 shrink-0">
                       {option.hint && (
-                        <span className="text-[11px] font-normal" style={{ color: c.fgMuted }}>
+                        <span className="text-xs font-normal" style={{ color: c.fgMuted }}>
                           {option.hint}
                         </span>
                       )}

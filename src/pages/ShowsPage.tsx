@@ -5,6 +5,7 @@ import type { VocabEntry } from "@shared/schemas";
 import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import { Card } from "../components/ui";
+import { filterChipClassName, filterChipStyle } from "../components/ui/styles";
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { resolveMediaUrl } from "../features/media/mediaUrl";
@@ -148,9 +149,16 @@ const TranscriptRow = memo(function TranscriptRow({
   );
 });
 
+type ShowCategory = "all" | "series" | "movie";
+
+function isSeriesItem(item: ShowItem): boolean {
+  return /\bS\d{1,2}E\d{1,2}\b/i.test(item.title) || /\bS\d{1,2}E\d{1,2}\b/i.test(item.id);
+}
+
 export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [statusMessage, setStatusMessage] = useState("");
   const [shows, setShows] = useState<ShowItem[]>([]);
+  const [showCategory, setShowCategory] = useState<ShowCategory>("all");
   const [showsLoading, setShowsLoading] = useState(true);
 
   const [activeTitle, setActiveTitle] = useState("未选择视频");
@@ -618,9 +626,9 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       {!videoSrc ? (
         <EnglishPageHeader
           c={c}
-          eyebrow="TV SHOW STUDIO"
-          title="美剧精听"
-          description="选择一部作品，点击字幕开始精听。"
+          eyebrow="CINEMA & SERIES STUDIO"
+          title="影视精听"
+          description="选择美剧或电影，点击字幕开始精听。"
         />
       ) : null}
 
@@ -654,7 +662,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
               </h1>
             </div>
             {cues.length > 0 && (
-              <span className="shrink-0 text-[11px] font-medium zen-tnum" style={{ color: c.fgMuted }}>
+              <span className="shrink-0 text-xs font-medium zen-tnum" style={{ color: c.fgMuted }}>
                 {activeCueIndex >= 0 ? `${activeCueIndex + 1}/${cues.length}` : `${cues.length} 句`}
               </span>
             )}
@@ -757,7 +765,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   {subMode === "bilingual" && activeCue.zh && (
                     <span
                       className={`px-1 text-slate-100 leading-snug ${
-                        anyFullscreen ? "text-xs sm:text-sm" : "text-[10px] lg:text-[11px]"
+                        anyFullscreen ? "text-xs sm:text-sm" : "text-xs lg:text-xs"
                       }`}
                       style={{ textShadow: "0 1px 3px rgba(0,0,0,0.95), 0 0 8px rgba(0,0,0,0.85)" }}
                     >
@@ -791,7 +799,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                     </svg>
                   )}
                 </button>
-                <span className="shrink-0 text-[11px] font-medium zen-tnum text-white/90">
+                <span className="shrink-0 text-xs font-medium zen-tnum text-white/90">
                   {formatTime(mediaTime)} / {formatTime(mediaDuration)}
                 </span>
                 <input
@@ -849,7 +857,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                     </svg>
                   )}
                 </button>
-                <span className="shrink-0 text-[11px] font-medium zen-tnum" style={{ color: c.fgMuted }}>
+                <span className="shrink-0 text-xs font-medium zen-tnum" style={{ color: c.fgMuted }}>
                   {formatTime(mediaTime)} / {formatTime(mediaDuration)}
                 </span>
                 <input
@@ -870,7 +878,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 <button
                   type="button"
                   onClick={() => setAudioOnlyMode(false)}
-                  className="shrink-0 rounded-lg px-2 py-1 text-[11px] font-medium cursor-pointer"
+                  className="shrink-0 rounded-lg px-2 py-1 text-xs font-medium cursor-pointer"
                   style={{ background: c.inputBg, color: c.fgSub }}
                 >
                   看视频
@@ -883,7 +891,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           {cues.length > 0 && (
             <Card c={c} className="hidden lg:block p-3.5">
               <div className="min-w-0">
-                <p className="text-[11px] font-medium" style={{ color: c.fgMuted }}>
+                <p className="text-xs font-medium" style={{ color: c.fgMuted }}>
                   {loopSentence ? "单句循环锁定中" : "当前精听句"}
                 </p>
                 {subMode === "hidden" ? (
@@ -956,7 +964,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
               type="button"
               onClick={() => setPcDockCollapsed(true)}
               title="收起右侧工具栏"
-              className="w-full rounded-lg py-0.5 text-[11px] opacity-65 hover:opacity-100 cursor-pointer"
+              className="w-full rounded-lg py-0.5 text-xs opacity-65 hover:opacity-100 cursor-pointer"
               style={{ color: c.fgMuted }}
             >
               收起 ›
@@ -964,26 +972,59 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           </div>
         )}
       </div>
-      ) : (
+      ) : (() => {
         /* Cinema Poster Show Library (2-layer: Canvas -> Poster Cards) */
+          const seriesCount = shows.filter(isSeriesItem).length;
+          const movieCount = shows.length - seriesCount;
+          const filteredShows =
+            showCategory === "all"
+              ? shows
+              : shows.filter((item) => (showCategory === "series" ? isSeriesItem(item) : !isSeriesItem(item)));
+          return (
         <section className="space-y-4">
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center justify-between gap-3">
             <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>
-              SHOW LIBRARY · {shows.length} 部作品
+              MEDIA LIBRARY · {filteredShows.length} 部作品
             </p>
+            <div className="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="影视分类">
+              {(
+                [
+                  { id: "all", label: `全部 (${shows.length})` },
+                  { id: "series", label: `美剧 (${seriesCount})` },
+                  { id: "movie", label: `电影 (${movieCount})` },
+                ] as const
+              ).map((tab) => {
+                const active = showCategory === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={active}
+                    onClick={() => setShowCategory(tab.id)}
+                    className={filterChipClassName(true)}
+                    style={filterChipStyle(active, c)}
+                  >
+                    {tab.label}
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
           {showsLoading ? (
             <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>正在读取片库…</p>
-          ) : shows.length === 0 ? (
+          ) : filteredShows.length === 0 ? (
             <Card c={c} className="p-8 text-center">
               <p className="text-sm" style={{ color: c.fgMuted }}>
-                片库暂时还没有作品。
+                当前分类下暂时还没有作品。
               </p>
             </Card>
           ) : (
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-              {shows.map((item, idx) => (
+              {filteredShows.map((item, idx) => {
+                const isSeries = isSeriesItem(item);
+                return (
                 <Card
                   key={item.id}
                   c={c}
@@ -1036,11 +1077,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
                       {/* Top Badges */}
                       <div className="absolute top-2.5 inset-x-2.5 flex items-center justify-between gap-2">
-                        <span className="rounded-md bg-black/55 px-2 py-0.5 font-mono text-[11px] font-semibold text-white backdrop-blur-sm">
-                          EP {String(idx + 1).padStart(2, "0")}
+                        <span className="rounded-md bg-black/55 px-2 py-0.5 font-mono text-xs font-semibold text-white backdrop-blur-sm">
+                          {isSeries ? `美剧 · ${String(idx + 1).padStart(2, "0")}` : "电影"}
                         </span>
                         <span
-                          className="rounded-md px-2 py-0.5 text-[10.5px] font-medium backdrop-blur-sm"
+                          className="rounded-md px-2 py-0.5 text-xs font-medium backdrop-blur-sm"
                           style={{
                             background: item.subtitleUrl ? "rgba(29, 35, 31, 0.78)" : "rgba(0, 0, 0, 0.55)",
                             color: "#fff",
@@ -1066,8 +1107,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                         <p className="text-[15px] font-semibold truncate" style={{ color: c.fg }}>
                           {item.title}
                         </p>
-                        <p className="mt-0.5 text-xs zen-tnum" style={{ color: c.fgMuted }}>
-                          {formatBytes(item.size)} · {item.subtitleUrl ? "点击进入精听" : "无外挂字幕"}
+                        <p className="mt-0.5 text-xs" style={{ color: c.fgMuted }}>
+                          {isSeries ? "美剧剧集" : "完整电影"} · {item.subtitleUrl ? "点击进入精听" : "无外挂字幕"}
                         </p>
                       </div>
                       <span
@@ -1082,11 +1123,13 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                     </div>
                   </div>
                 </Card>
-              ))}
+                );
+              })}
             </div>
           )}
         </section>
-      )}
+          );
+        })()}
       {videoSrc && typeof document !== "undefined" && createPortal(
         <div className={`fixed right-0 top-1/2 -translate-y-1/2 z-[45] ${!pcDockCollapsed ? "lg:hidden" : ""}`}>
           {toolsDrawerOpen ? (

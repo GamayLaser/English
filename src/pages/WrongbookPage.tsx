@@ -135,7 +135,7 @@ export default function WrongbookPage({
                       {item.latestAttempt.evaluation.issues.map((issue, idx) => (
                         <span
                           key={idx}
-                          className="rounded-full px-2 py-0.5 text-[11px] font-medium"
+                          className="rounded-full px-2 py-0.5 text-xs font-medium"
                           style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
                         >
                           {ERROR_LABELS[issue.category]}
@@ -161,7 +161,7 @@ export default function WrongbookPage({
 
                 <div className="flex items-center justify-between gap-2 pt-2 border-t" style={{ borderColor: "var(--border-subtle)" }}>
                   <span
-                    className="rounded-full px-2.5 py-0.5 text-[11px] font-medium zen-tnum"
+                    className="rounded-full px-2.5 py-0.5 text-xs font-medium zen-tnum"
                     style={{ background: "var(--bg-subtle)", color: "var(--text-muted)" }}
                   >
                     错 {item.wrongCount} 次 · 复习 {item.reviewCount} 次

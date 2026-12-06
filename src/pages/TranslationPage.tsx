@@ -286,16 +286,16 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
           style={{ background: "var(--bg-surface)", borderColor: "var(--border-subtle)" }}
         >
           <div className="mb-1.5 flex items-center justify-center gap-2">
-            <span className="text-[11px] font-semibold tracking-[0.14em]" style={{ color: c.accent }}>
+            <span className="text-xs font-semibold tracking-[0.14em]" style={{ color: c.accent }}>
               {current.direction === "en2zh" ? "EN → ZH" : "ZH → EN"}
             </span>
             {current.kind === "review" && (
-              <span className="rounded-md px-1.5 py-0.5 text-[11px] font-medium" style={{ background: c.accentDim, color: c.accent }}>
+              <span className="rounded-md px-1.5 py-0.5 text-xs font-medium" style={{ background: c.accentDim, color: c.accent }}>
                 错题复习
               </span>
             )}
             {current.kind === "review" && current.previousIssues.length > 0 && (
-              <span className="text-[11px] truncate" style={{ color: c.fgMuted }}>
+              <span className="text-xs truncate" style={{ color: c.fgMuted }}>
                 · {current.previousIssues.map((item) => ERROR_LABELS[item.category]).join("、")}
               </span>
             )}

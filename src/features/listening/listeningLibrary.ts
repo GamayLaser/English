@@ -1,18 +1,29 @@
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
-import { GREETINGS_LISTENING } from "../english/greetingsCourseContent";
-import { levelFromCourseIndex, levelFromWordCount } from "../english/practiceLevel";
+import { ALL_COURSES, type CourseCategory } from "../americanEnglish/course";
+import { levelFromWordCount } from "../english/practiceLevel";
 
 import type { ImportListeningResult, ListeningArticle } from "../english/types";
 
 const key = "english:listening-library-v2";
 
-export const DEFAULT_LISTENING_ARTICLES: ListeningArticle[] = GREETINGS_LISTENING.map(([title, content], index) => ({
-  id: `greetings-listening-${index + 1}`,
-  title,
-  content,
+export const DEFAULT_LISTENING_ARTICLES: ListeningArticle[] = ALL_COURSES.map(entry => ({
+  id: entry.id,
+  courseId: entry.id,
+  category: entry.category,
+  title: entry.title,
+  content: "",
   source: "built-in",
-  level: levelFromCourseIndex(index),
+  level: entry.category === "advanced" ? "real" : entry.category === "intermediate" ? "intermediate" : "basic",
 }));
+
+export function listeningOrigin(item: ListeningArticle): string {
+  return item.source === "imported" ? "imported" : item.courseId?.startsWith("englishpod-") ? "englishpod" : "american-english";
+}
+
+export function listeningCategory(item: ListeningArticle): CourseCategory {
+  if (item.category) return item.category;
+  return item.level === "real" ? "advanced" : item.level === "intermediate" ? "intermediate" : "beginner";
+}
 
 const norm = (value: string) => value.trim().replace(/\s+/g, " ").toLocaleLowerCase();
 

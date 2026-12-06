@@ -6,6 +6,8 @@ export function setMediaBaseUrl(url: string) {
 }
 
 const STREAMED = [
+  /^\/englishpod\/englishpod-dialogue-\d{4}\.mp3$/,
+  /^\/american-english\/(starter|beginner|intermediate|advanced)-\d{3}\.mp3$/,
   /^\/podcasts\/[^/]+\.(m4a|mp3|mp4|aac|wav)$/i,
   /^\/novels\/vol-[1-6]\/[^/]+\.mp3$/i,
   /^\/shows\/[^/]+\.(mp4|m4v|webm|mov)$/i,

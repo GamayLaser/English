@@ -933,7 +933,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       style={{ borderColor: c.borderSub, breakAfter: "avoid" }}
     >
       {!immersive && (
-        <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
+        <p className="text-xs font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
           DAILY ENGLISH TALK · {activeVolume?.name}
         </p>
       )}
@@ -1057,7 +1057,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                       />
                     )}
                     <div
-                      className="relative z-10 shrink-0 grid grid-cols-2 gap-12 px-3 lg:px-5 pt-3 pb-0.5 text-[10px] tracking-[0.14em] uppercase opacity-50 select-none"
+                      className="relative z-10 shrink-0 grid grid-cols-2 gap-12 px-3 lg:px-5 pt-3 pb-0.5 text-xs tracking-[0.14em] uppercase opacity-50 select-none"
                       style={{ color: c.fgMuted }}
                     >
                       <span className="truncate">DAILY ENGLISH TALK · {activeVolume?.name}</span>
@@ -1101,7 +1101,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                             style={{ borderColor: c.borderSub, breakAfter: "avoid" }}
                           >
                             {!dualSpreadActive && !immersive && (
-                              <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
+                              <p className="text-xs font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
                                 DAILY ENGLISH TALK · {activeVolume?.name}
                               </p>
                             )}
@@ -1118,7 +1118,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                               </p>
                             )}
                             {!immersive && (
-                              <p className="mt-1 text-[11px] zen-tnum" style={{ color: c.fgMuted }}>
+                              <p className="mt-1 text-xs zen-tnum" style={{ color: c.fgMuted }}>
                                 约 {episode?.wordCount ?? selectedMeta.wordCount} 词 · {activeIdx + 1}/{episodes.length}
                               </p>
                             )}
@@ -1175,7 +1175,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                 type="button"
                 onClick={() => setPcDockCollapsed(true)}
                 title="收起右侧工具栏"
-                className="w-full rounded-lg py-0.5 text-[11px] opacity-65 hover:opacity-100 cursor-pointer"
+                className="w-full rounded-lg py-0.5 text-xs opacity-65 hover:opacity-100 cursor-pointer"
                 style={{ color: c.fgMuted }}
               >
                 收起 ›
@@ -1245,7 +1245,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                       >
                         <span className="w-3 shrink-0 text-xs" style={{ color: c.fgMuted }}>{open ? "▾" : "▸"}</span>
                         <span className="min-w-0 flex-1 truncate">{volume.name}</span>
-                        <span className="shrink-0 text-[11px] zen-tnum" style={{ color: c.fgMuted }}>{volume.chapters.length}</span>
+                        <span className="shrink-0 text-xs zen-tnum" style={{ color: c.fgMuted }}>{volume.chapters.length}</span>
                       </button>
                       {open && (
                         <ul className="ml-3 border-l py-1" style={{ borderColor: c.borderSub }}>

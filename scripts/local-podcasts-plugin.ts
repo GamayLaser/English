@@ -13,11 +13,11 @@ const MIME_BY_EXT: Record<string, string> = {
 /**
  * Serves local-media/podcasts/* over /podcasts/* with HTTP 206 Range support.
  */
-export function localPodcastsPlugin(projectRoot: string): Plugin {
-  const mediaPodcastsDir = path.resolve(projectRoot, "local-media/podcasts");
+export function localPodcastsPlugin(projectRoot: string, mediaType: "podcasts" | "american-english" | "englishpod" = "podcasts"): Plugin {
+  const mediaPodcastsDir = path.resolve(projectRoot, `local-media/${mediaType}`);
 
   return {
-    name: "local-podcasts",
+    name: `local-${mediaType}`,
     configureServer(server) {
       const handler = (req: import("node:http").IncomingMessage, res: import("node:http").ServerResponse, next: () => void) => {
         if (req.method !== "GET" && req.method !== "HEAD") return next();
@@ -78,8 +78,8 @@ export function localPodcastsPlugin(projectRoot: string): Plugin {
         res.on("close", () => stream.destroy());
         stream.pipe(res);
       };
-      server.middlewares.use("/podcasts", handler);
-      server.middlewares.use("/api/media/podcasts", handler);
+      server.middlewares.use(`/${mediaType}`, handler);
+      server.middlewares.use(`/api/media/${mediaType}`, handler);
     },
   };
 }

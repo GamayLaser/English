@@ -69,6 +69,31 @@ export async function loadCategoryEntries(categoryId: string): Promise<VocabEntr
 
 let catalogCache: VocabEntry[] | null = null;
 let catalogPromise: Promise<VocabEntry[]> | null = null;
+let matcherCache: VocabEntry[] | null = null;
+let matcherPromise: Promise<VocabEntry[]> | null = null;
+
+export async function loadVocabMatcherEntries(categories: VocabCategoryMeta[]): Promise<VocabEntry[]> {
+  if (catalogCache) return catalogCache;
+  if (matcherCache) return matcherCache;
+  if (!matcherPromise) {
+    matcherPromise = (async () => {
+      try {
+        const res = await fetch("/vocab-data/matcher-index.json");
+        if (res.ok) {
+          matcherCache = (await res.json()) as VocabEntry[];
+          return matcherCache;
+        }
+      } catch {
+        // Fall back to full catalog below.
+      }
+      return loadAllVocabEntries(categories);
+    })().catch((err) => {
+      matcherPromise = null;
+      throw err;
+    });
+  }
+  return matcherPromise;
+}
 
 export async function loadAllVocabEntries(categories: VocabCategoryMeta[]): Promise<VocabEntry[]> {
   if (catalogCache) return catalogCache;

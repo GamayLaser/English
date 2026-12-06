@@ -11,7 +11,7 @@ import type { ThemeColors } from "../../types";
 const ICON_KEYS = { novel:"reading", shows:"shows", podcasts:"podcasts", translation:"practice", writing:"writing", listening:"listening" } as const;
 const COPY: Record<LearningModule,{en:string;hint:string;action:string;unit:string}> = {
   novel:{en:"READ",hint:"让故事带着你，自然读下去。",action:"开始阅读",unit:"阅读"},
-  shows:{en:"WATCH",hint:"看一小段，听懂一句真实的英语。",action:"看看美剧",unit:"观看"},
+  shows:{en:"WATCH",hint:"看一小段，听懂一句真实的英语。",action:"看看影视",unit:"观看"},
   podcasts:{en:"LISTEN",hint:"给耳朵一点英语，走路时也可以。",action:"听听播客",unit:"收听"},
   translation:{en:"TRANSLATE",hint:"从一句开始，把想法说出来。",action:"练习一句",unit:"练习"},
   writing:{en:"WRITE",hint:"写下几句，也是一点新的进步。",action:"开始写作",unit:"练习"},

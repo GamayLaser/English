@@ -33,9 +33,9 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
     items: [{ to: "/reading", label: "小说", icon: ICONS.reading }],
   },
   {
-    title: "美剧",
+    title: "影视",
     icon: ICONS.shows,
-    items: [{ to: "/shows", label: "美剧", icon: ICONS.shows }],
+    items: [{ to: "/shows", label: "影视", icon: ICONS.shows }],
   },
   {
     title: "播客",
@@ -86,7 +86,7 @@ const MOBILE_NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
     title: "精读与视听",
     items: [
       { to: "/reading", label: "小说", icon: ICONS.reading },
-      { to: "/shows", label: "美剧", icon: ICONS.shows },
+      { to: "/shows", label: "影视", icon: ICONS.shows },
       { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
       { to: "/american-english", label: "美语从头学", icon: ICONS.listening },
       { to: "/englishpod", label: "EnglishPod 对话", icon: ICONS.listening },

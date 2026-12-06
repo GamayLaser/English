@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react"
+import { useCourseLesson } from "../features/americanEnglish/useCourse"
 
 import { loadSentenceLearningStats } from "../features/english/learningStats"
 
@@ -179,6 +180,7 @@ function ListeningContent({ c }: { c: ThemeColors }) {
     [message, setMessage] = useState(""),
     [selected, setSelected] = useState<ListeningArticle | null>(null)
   const [visibleCount, setVisibleCount] = useState(24)
+  const course = useCourseLesson(selected?.courseId)
   const inputRef = useRef<HTMLInputElement>(null)
   async function upload(e: React.ChangeEvent<HTMLInputElement>) {
     const f = e.target.files?.[0]
@@ -209,7 +211,7 @@ function ListeningContent({ c }: { c: ThemeColors }) {
       <ContentHeader
         c={c}
         title="听力原文"
-        description="点击卡片可在右侧查看完整原文。听写练习会用浏览器朗读这段文字。"
+        description="美语从头学课程使用原始录音；点击卡片查看英文原文。自行导入的文本使用浏览器朗读。"
         format="标题、英文听力原文"
         inputRef={inputRef}
         onUpload={upload}
@@ -247,7 +249,7 @@ function ListeningContent({ c }: { c: ThemeColors }) {
                   {x.title}
                 </h3>
                 <p className="mt-4 text-xs" style={{ color: c.fgMuted }}>
-                  {x.content.match(/[A-Za-z]+/g)?.length ?? 0} 词 · 点击查看全文
+                  {x.courseId ? "课程原录音 · 点击查看英文文本" : `${x.content.match(/[A-Za-z]+/g)?.length ?? 0} 词 · 点击查看全文`}
                 </p>
               </div>
               {x.source === "imported" && (
@@ -268,7 +270,7 @@ function ListeningContent({ c }: { c: ThemeColors }) {
       {selected && (
         <ContentDrawer
           title={selected.title}
-          content={selected.content}
+          content={selected.courseId ? course.lesson?.content ?? course.error ?? "正在加载课程…" : selected.content}
           c={c}
           onClose={() => setSelected(null)}
         />

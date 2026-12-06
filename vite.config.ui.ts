@@ -32,6 +32,8 @@ export default defineConfig({
     localCardMediaPlugin(),
     localShowsPlugin(import.meta.dirname),
     localPodcastsPlugin(import.meta.dirname),
+    localPodcastsPlugin(import.meta.dirname, "american-english"),
+    localPodcastsPlugin(import.meta.dirname, "englishpod"),
     localNovelAudioPlugin(import.meta.dirname),
     react(),
     tailwindcss(),

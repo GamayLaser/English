@@ -226,7 +226,7 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
               className="rounded-xl px-3 py-2.5"
               style={{ background: c.bg, border: `1px solid ${c.borderSub}` }}
             >
-              <p className="text-[11px]" style={{ color: c.fgMuted }}>{stat.label}</p>
+              <p className="text-xs" style={{ color: c.fgMuted }}>{stat.label}</p>
               <p className="mt-0.5 text-xl font-bold zen-tnum" style={{ color: stat.color }}>{stat.value}</p>
             </div>
           ))}
@@ -290,7 +290,7 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
                           {row.username}
                         </span>
                         <span
-                          className="rounded-full px-2 py-0.5 text-[11px] font-medium"
+                          className="rounded-full px-2 py-0.5 text-xs font-medium"
                           style={
                             row.role === "admin"
                               ? { background: c.accentDim, color: c.accent }
@@ -300,7 +300,7 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
                           {row.role === "admin" ? "管理员" : "成员"}
                         </span>
                         <span
-                          className="rounded-full px-2 py-0.5 text-[11px] font-medium"
+                          className="rounded-full px-2 py-0.5 text-xs font-medium"
                           style={
                             row.isEnabled
                               ? { background: c.successDim, color: c.success }
@@ -310,7 +310,7 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
                           {row.isEnabled ? "正常" : "已禁用"}
                         </span>
                         {isSelf && (
-                          <span className="text-[11px]" style={{ color: c.fgMuted }}>
+                          <span className="text-xs" style={{ color: c.fgMuted }}>
                             （当前登录）
                           </span>
                         )}

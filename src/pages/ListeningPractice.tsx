@@ -1,13 +1,17 @@
 import { useEffect, useRef, useState } from "react";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
-import { Link } from "react-router";
+import { Link, useSearchParams } from "react-router";
+import { CATEGORIES } from "../features/americanEnglish/course";
+import { useCourseLesson } from "../features/americanEnglish/useCourse";
+import CourseAudio from "../features/americanEnglish/CourseAudio";
+import { dictationWords } from "../features/listening/dictationWords";
 import { EnglishButton, EnglishEmptyState, EnglishPageHeader } from "../components/english/EnglishUi";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { playBrowserSpeech, stopBrowserSpeech } from "../features/vocab/vocabStore";
 import { evaluateListening } from "../features/listening/listeningEvaluator";
-import { loadListeningLibrary } from "../features/listening/listeningLibrary";
+import { listeningCategory, listeningOrigin, loadListeningLibrary } from "../features/listening/listeningLibrary";
 import {
   completeListeningGroup,
   loadLastListeningArticle,
@@ -21,7 +25,7 @@ import type { ThemeColors } from "../types";
 import { Card, SelectDropdown } from "../components/ui";
 
 const countDictationWords = (value: string) =>
-  value.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g)?.length ?? 0;
+  dictationWords(value).length;
 
 function AudioVisualizerBars({ active, color }: { active: boolean; color: string }) {
   const barHeights = [40, 75, 55, 90, 60, 85, 45, 95, 65, 80, 50, 70];
@@ -45,30 +49,36 @@ function AudioVisualizerBars({ active, color }: { active: boolean; color: string
 }
 
 const LEVEL_OPTIONS = [
-  { value: "all", label: "全部难度" },
-  { value: "basic", label: "基础" },
-  { value: "intermediate", label: "进阶" },
-  { value: "real", label: "真实场景" },
+  { value: "all", label: "全部类别" },
+  ...CATEGORIES.map(item => ({ value: item.value, label: item.label })),
 ] as const;
 
 const LEVEL_HINTS: Record<string, string> = {
-  basic: "基础",
-  intermediate: "进阶",
-  real: "真实场景",
+  starter: "入门",
+  beginner: "初级",
+  intermediate: "中级",
+  advanced: "高级",
 };
 
 export default function ListeningPractice({ c }: { c: ThemeColors }) {
+  const [params] = useSearchParams();
   const [articles] = useState(loadListeningLibrary);
   const [id, setId] = useState(() => {
+    const requested = params.get("lesson");
+    if (requested && articles.some(a => a.id === requested)) return requested;
     const saved = loadLastListeningArticle();
     if (saved && articles.some((a) => a.id === saved)) return saved;
     const firstPending = articles.find((a) => !loadListeningProgress(a.id).evaluation);
     return firstPending?.id ?? articles[0]?.id ?? "";
   });
-  const [levelFilter, setLevelFilter] = useState<"all" | "basic" | "intermediate" | "real">("all");
-  const filteredArticles = articles.filter((item) => levelFilter === "all" || item.level === levelFilter);
-  const articlePool = filteredArticles.length ? filteredArticles : articles;
-  const article = articlePool.find((item) => item.id === id) ?? articlePool[0];
+  const [levelFilter, setLevelFilter] = useState("all");
+  const [originFilter, setOriginFilter] = useState(() => listeningOrigin(articles.find(item => item.id === id) ?? articles[0]));
+  const originArticles = articles.filter(item => originFilter === "all" || listeningOrigin(item) === originFilter);
+  const filteredArticles = originArticles.filter((item) => levelFilter === "all" || listeningCategory(item) === levelFilter);
+  const articlePool = filteredArticles;
+  const baseArticle = articlePool.find((item) => item.id === id) ?? articlePool[0];
+  const course = useCourseLesson(baseArticle?.courseId);
+  const article = baseArticle ? { ...baseArticle, content: course.lesson?.content ?? baseArticle.content } : undefined;
   const [progress, setProgress] = useState(() =>
     article ? loadListeningProgress(article.id) : { draft: "", lastOpenedAt: 0 },
   );
@@ -83,8 +93,8 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   const spaceToggleRef = useRef<() => boolean>(() => false);
 
   useEffect(() => {
-    return registerSpacebarMedia(() => spaceToggleRef.current());
-  }, []);
+    if (!article?.courseId) return registerSpacebarMedia(() => spaceToggleRef.current());
+  }, [article?.courseId]);
 
   useEffect(() => {
     return () => {
@@ -116,8 +126,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
     );
   }
 
-  const referenceWords: string[] =
-    article.content.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*[.,!?;:]?/g) ?? [];
+  const referenceWords = dictationWords(article.content);
   const count = referenceWords.length;
   const words = progress.draft.includes("\u001f") ? progress.draft.split("\u001f") : (progress.draft.trim() ? progress.draft.trim().split(/\s+/) : []);
 
@@ -147,6 +156,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   };
 
   async function play() {
+    if (!article || article.courseId) return;
     if (speechPlayingRef.current) {
       stop();
       return;
@@ -172,6 +182,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   };
 
   async function score() {
+    if (!article || !article.content.trim()) return;
     if (!words.some((w) => w.trim())) {
       setMessage("请先完成默写后再提交评分。");
       return;
@@ -202,21 +213,24 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
         c={c}
         eyebrow="LISTENING DICTATION"
         title={article.title}
-        description="听朗读逐词默写；空格或输入完一词自动跳下一格。"
+        description="听原录音逐词默写，可按句反复播放；空格跳到下一格。"
         aside={
           <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2 w-full sm:w-auto">
             {articles.length > 1 && (
-              <div className="flex items-center gap-2 min-w-0">
+              <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 min-w-0">
+                <SelectDropdown c={c} value={originFilter} ariaLabel="筛选听写来源" className="w-full sm:w-[130px] shrink-0"
+                  options={[{ value: "all", label: "全部来源" }, { value: "american-english", label: "美语从头学" }, { value: "englishpod", label: "EnglishPod 对话" }, ...(articles.some(item => item.source === "imported") ? [{ value: "imported", label: "导入材料" }] : [])]}
+                  onChange={value => { setOriginFilter(value); setLevelFilter("all"); const next = articles.find(item => value === "all" || listeningOrigin(item) === value); if (next) setId(next.id); }} />
                 <SelectDropdown
                   c={c}
                   value={levelFilter}
-                  ariaLabel="筛选听力难度"
-                  options={[...LEVEL_OPTIONS]}
+                  ariaLabel="筛选听写类别"
+                  options={LEVEL_OPTIONS.filter(option => option.value === "all" || originArticles.some(item => listeningCategory(item) === option.value))}
                   className="shrink-0 w-[112px] sm:w-[118px]"
                   onChange={(nextLevel) => {
                     const typed = nextLevel as typeof levelFilter;
                     setLevelFilter(typed);
-                    const matching = articles.filter((item) => typed === "all" || item.level === typed);
+                    const matching = originArticles.filter((item) => typed === "all" || listeningCategory(item) === typed);
                     if (matching.length && !matching.some((item) => item.id === article.id)) {
                       const nextPending = matching.find((item) => !loadListeningProgress(item.id).evaluation);
                       setId((nextPending ?? matching[0]).id);
@@ -234,13 +248,13 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                   options={articlePool.map((item) => ({
                     value: item.id,
                     label: item.title,
-                    hint: loadListeningProgress(item.id).evaluation ? "已评分" : LEVEL_HINTS[item.level],
+                    hint: loadListeningProgress(item.id).evaluation ? "已评分" : LEVEL_HINTS[listeningCategory(item)],
                   }))}
                   onChange={(nextId) => setId(nextId)}
                 />
               </div>
             )}
-            <div className="flex items-center justify-between sm:justify-start gap-2">
+            {!article.courseId && <div className="flex items-center justify-between sm:justify-start gap-2">
               <AudioVisualizerBars active={playing} color={c.accent} />
               <EnglishButton
                 variant={playing ? "danger" : "primary"}
@@ -257,12 +271,17 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                 </svg>
                 {playing ? "停止朗读" : "朗读原文"}
               </EnglishButton>
-            </div>
+            </div>}
           </div>
         }
       />
 
-      <Card c={c} className="p-3.5 sm:p-5 md:p-8">
+      {article.courseId && <Card c={c} className="p-3.5 sm:p-5">
+        {course.loading && <p className="text-sm" style={{ color: c.fgMuted }}>正在加载课程原音与文本…</p>}
+        {course.error && <div className="space-y-3"><p role="status" className="text-sm" style={{ color: c.fgMuted }}>{course.error}</p><EnglishButton c={c} variant="secondary" onClick={course.retry}>重试加载</EnglishButton><Link to={article.courseId.startsWith("englishpod-") ? "/englishpod" : "/american-english"} className="ml-3 text-sm underline">查看课程制作状态</Link></div>}
+        {course.lesson && <CourseAudio key={course.lesson.id} c={c} lesson={course.lesson} transcript={showTranscript} onPlayingChange={setPlaying} />}
+      </Card>}
+      {(!article.courseId || course.lesson) && <Card c={c} className="p-3.5 sm:p-5 md:p-8">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
             <h3 className="text-sm sm:text-base font-semibold" style={{ color: c.fg }}>
@@ -428,7 +447,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
             </div>
           </section>
         )}
-      </Card>
+      </Card>}
     </div>
   );
 }

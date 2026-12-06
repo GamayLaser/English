@@ -130,7 +130,7 @@ export function DiffFeedbackCard({ c, answer, evaluation }: { c: ThemeColors; an
             >
               <div className="flex items-center gap-2 mb-1">
                 <span
-                  className="text-[11px] px-2 py-0.5 rounded-md font-medium"
+                  className="text-xs px-2 py-0.5 rounded-md font-medium"
                   style={{ background: c.dangerDim, color: c.danger }}
                 >
                   {ERROR_LABELS[issue.category]}

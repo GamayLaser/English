@@ -1,5 +1,5 @@
 import type { VocabEntry } from "@shared/schemas";
-import { getEntryMode, loadAllVocabEntries, loadVocabIndex } from "./vocabStore";
+import { getEntryMode, loadVocabIndex, loadVocabMatcherEntries } from "./vocabStore";
 
 export interface VocabMatcher {
   wordLookup: Map<string, VocabEntry>;
@@ -71,7 +71,7 @@ export function loadVocabMatcher(): Promise<VocabMatcher> {
   if (cachedMatcherPromise) return cachedMatcherPromise;
   cachedMatcherPromise = (async () => {
     const categories = (await loadVocabIndex()).filter((category) => category.group !== "sentence");
-    const entries = await loadAllVocabEntries(categories);
+    const entries = await loadVocabMatcherEntries(categories);
     const wordLookup = new Map<string, VocabEntry>();
     const phraseLookup = new Map<string, VocabEntry>();
     const phraseFirstWords = new Set<string>();

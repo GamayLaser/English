@@ -182,15 +182,15 @@ export default function ReportsPage({ c }: { c: ThemeColors }) {
 
       <div className="grid grid-cols-3 gap-2.5 sm:gap-3">
         <Card c={c} className="px-3 py-2.5 sm:px-4 sm:py-3">
-          <p className="text-[11px] sm:text-xs" style={{ color: "var(--text-muted)" }}>听力报告</p>
+          <p className="text-xs sm:text-xs" style={{ color: "var(--text-muted)" }}>听力报告</p>
           <p className="type-title zen-tnum mt-0.5" style={{ color: "var(--text-primary)" }}>{listeningReports.length} 篇</p>
         </Card>
         <Card c={c} className="px-3 py-2.5 sm:px-4 sm:py-3">
-          <p className="text-[11px] sm:text-xs" style={{ color: "var(--text-muted)" }}>写作报告</p>
+          <p className="text-xs sm:text-xs" style={{ color: "var(--text-muted)" }}>写作报告</p>
           <p className="type-title zen-tnum mt-0.5" style={{ color: "var(--accent-primary)" }}>{writingReports.length} 篇</p>
         </Card>
         <Card c={c} className="px-3 py-2.5 sm:px-4 sm:py-3">
-          <p className="text-[11px] sm:text-xs" style={{ color: "var(--text-muted)" }}>个人语块库</p>
+          <p className="text-xs sm:text-xs" style={{ color: "var(--text-muted)" }}>个人语块库</p>
           <p className="type-title zen-tnum mt-0.5" style={{ color: "var(--text-primary)" }}>{chunksCount} 条</p>
         </Card>
       </div>

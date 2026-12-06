@@ -83,7 +83,7 @@ def title_prefix(data, decoded):
         raise ValueError(f"Cannot locate story after title: {data['id']}")
     return lead[:max(0,match.b-match.a)].strip('|')
 
-def ctc_align(logp, tokens):
+def ctc_align_reference(logp, tokens):
     tokens = np.asarray(tokens, dtype=np.int32)
     states = np.zeros(2 * len(tokens) + 1, dtype=np.int32)
     states[1::2] = tokens
@@ -117,6 +117,17 @@ def ctc_align(logp, tokens):
         lo, hi = min(points), max(points) + 1
         spans.append((lo, hi, float(np.exp(logp[points, label]).mean())))
     return spans
+
+
+def ctc_align(logp, tokens):
+    if not len(tokens) or not len(logp):
+        raise ValueError('No alignable speech characters')
+    # Keep the low-overhead reference path for short sentence windows. Long
+    # complete sequences use the exactly equivalent, reachability-pruned graph.
+    if len(tokens) >= 256 and len(logp) >= 512:
+        from ctc_exact import align
+        return align(logp, tokens)
+    return ctc_align_reference(logp, tokens)
 
 def emissions(audio, threads):
     global SESSION

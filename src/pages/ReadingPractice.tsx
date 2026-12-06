@@ -166,7 +166,7 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
                 <button
                   type="button"
                   onClick={() => onRemoveNote(matchingLineIds, segment.text, startIndex, segment.originalAnnotation)}
-                  className="ml-1 grid size-3.5 place-items-center rounded-full text-[10px] opacity-0 transition-opacity group-hover:opacity-100 focus:opacity-100"
+                  className="ml-1 grid size-3.5 place-items-center rounded-full text-xs opacity-0 transition-opacity group-hover:opacity-100 focus:opacity-100"
                   style={{ background: c.card, border: `1px solid ${c.accent}`, color: c.accent }}
                   aria-label={`删除 ${segment.text} 的释义`}
                 >
@@ -897,7 +897,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                 >
                   <span className="w-3 shrink-0 text-xs" style={{ color: c.fgMuted }}>{open ? "▾" : "▸"}</span>
                   <span className="min-w-0 flex-1 truncate">{volume.name}</span>
-                  <span className="shrink-0 text-[11px] zen-tnum" style={{ color: c.fgMuted }}>{volume.chapters.length}</span>
+                  <span className="shrink-0 text-xs zen-tnum" style={{ color: c.fgMuted }}>{volume.chapters.length}</span>
                 </button>
                 {open && (
                   <ul className="ml-3 border-l py-1" style={{ borderColor: c.borderSub }}>
@@ -1270,7 +1270,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       style={{ borderColor: c.borderSub, breakAfter: "avoid" }}
     >
       {!immersive && (
-        <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
+        <p className="text-xs font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
           RIVER STREET · {volumeLabel}
         </p>
       )}
@@ -1347,7 +1347,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                   )}
                   {/* Book top running headers */}
                   <div
-                    className="relative z-10 shrink-0 grid grid-cols-2 gap-12 px-3 lg:px-5 pt-3 pb-0.5 text-[10px] tracking-[0.14em] uppercase opacity-50 select-none"
+                    className="relative z-10 shrink-0 grid grid-cols-2 gap-12 px-3 lg:px-5 pt-3 pb-0.5 text-xs tracking-[0.14em] uppercase opacity-50 select-none"
                     style={{ color: c.fgMuted }}
                   >
                     <span className="truncate">RIVER STREET · {volumeLabel}</span>
@@ -1388,7 +1388,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                       style={{ borderColor: c.borderSub, breakAfter: "avoid" }}
                     >
                       {!dualSpreadActive && !immersive && (
-                        <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
+                        <p className="text-xs font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
                           RIVER STREET · {volumeLabel}
                         </p>
                       )}
@@ -1404,7 +1404,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                         </p>
                       )}
                       {!immersive && (
-                        <p className="mt-1 text-[11px] zen-tnum" style={{ color: c.fgMuted }}>
+                        <p className="mt-1 text-xs zen-tnum" style={{ color: c.fgMuted }}>
                           约 {chapter.wordCount} 词 · {currentIdx + 1}/{allChapters.length}
                         </p>
                       )}
@@ -1458,7 +1458,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
               type="button"
               onClick={() => setPcDockCollapsed(true)}
               title="收起右侧工具栏"
-              className="w-full rounded-lg py-0.5 text-[11px] opacity-65 hover:opacity-100 cursor-pointer"
+              className="w-full rounded-lg py-0.5 text-xs opacity-65 hover:opacity-100 cursor-pointer"
               style={{ color: c.fgMuted }}
             >
               收起 ›

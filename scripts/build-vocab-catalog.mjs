@@ -13,4 +13,16 @@ for (const category of index) {
 }
 const out = path.join(root, "catalog.json");
 fs.writeFileSync(out, JSON.stringify(entries));
-console.log(`catalog ${entries.length} entries, ${fs.statSync(out).size} bytes`);
+const matcherEntries = entries.map((e) => ({
+  id: e.id,
+  category: e.category,
+  word: e.word,
+  definition: e.definition,
+  ...(e.entryType ? { entryType: e.entryType } : {}),
+  ...(e.imageId && e.imageId !== e.id ? { imageId: e.imageId } : {}),
+}));
+const matcherOut = path.join(root, "matcher-index.json");
+fs.writeFileSync(matcherOut, JSON.stringify(matcherEntries));
+console.log(
+  `catalog ${entries.length} entries (${fs.statSync(out).size} bytes), matcher-index (${fs.statSync(matcherOut).size} bytes)`,
+);

@@ -41,7 +41,7 @@ const SOURCE_LABELS: Record<SourceFilter, string> = {
   all: "全部来源",
   novel: "小说",
   podcast: "播客",
-  shows: "美剧",
+  shows: "影视",
   card: "词卡",
   translator: "翻译",
 };
@@ -146,7 +146,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
         c={c}
         eyebrow="MY CHUNKS · 个人语块本"
         title="我的语块本"
-        description="集中管理你在小说、播客、美剧与词卡中收藏的地道表达，支持按来源筛选与间隔重复回译复习。"
+        description="集中管理你在小说、播客、影视与词卡中收藏的地道表达，支持按来源筛选与间隔重复回译复习。"
         aside={
           <>
             {counts.pending > 0 && (
@@ -172,7 +172,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
               className="rounded-xl px-3 py-2.5"
               style={{ background: c.bg, border: `1px solid ${c.borderSub}` }}
             >
-              <p className="text-[11px]" style={{ color: c.fgMuted }}>{stat.label}</p>
+              <p className="text-xs" style={{ color: c.fgMuted }}>{stat.label}</p>
               <p className="mt-0.5 text-xl font-bold zen-tnum" style={{ color: stat.color }}>{stat.value}</p>
             </div>
           ))}
@@ -204,7 +204,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
         <EnglishEmptyState
           c={c}
           title="还没有收藏语块"
-          description="去「小说」划词收藏、或在「播客」「美剧」「词卡」里点收藏，地道表达就会自动汇总到这里。"
+          description="去「小说」划词收藏、或在「播客」「影视」「词卡」里点收藏，地道表达就会自动汇总到这里。"
           action={
             <div className="flex flex-wrap justify-center gap-2">
               <EnglishButton variant="primary" c={c} onClick={() => navigate("/reading")}>
@@ -310,13 +310,13 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
                         )}
                         <div className="mt-2 flex flex-wrap items-center gap-1.5">
                           <span
-                            className="rounded-md px-1.5 py-0.5 text-[10px] font-semibold"
+                            className="rounded-md px-1.5 py-0.5 text-xs font-semibold"
                             style={{ background: c.inputBg, color: c.fgMuted }}
                           >
                             {SOURCE_LABELS[bucket]}
                           </span>
                           {chunk.context && (
-                            <span className="text-[11px] truncate max-w-full" style={{ color: c.fgMuted }} title={chunk.context}>
+                            <span className="text-xs truncate max-w-full" style={{ color: c.fgMuted }} title={chunk.context}>
                               {chunk.context}
                             </span>
                           )}
@@ -326,7 +326,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
                         <button
                           type="button"
                           onClick={() => toggleUserChunkMastered(chunk.id)}
-                          className="rounded-lg px-2.5 py-1 text-[11px] font-semibold cursor-pointer"
+                          className="rounded-lg px-2.5 py-1 text-xs font-semibold cursor-pointer"
                           style={{
                             background: chunk.mastered ? c.successDim : c.inputBg,
                             color: chunk.mastered ? c.success : c.fgMuted,
@@ -341,7 +341,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
                             setRemovedChunk(chunk);
                             setTick((value) => value + 1);
                           }}
-                          className="text-[11px] cursor-pointer hover:opacity-80"
+                          className="text-xs cursor-pointer hover:opacity-80"
                           style={{ color: c.fgMuted }}
                         >
                           移除
