@@ -43,6 +43,16 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
     items: [{ to: "/podcasts", label: "播客", icon: ICONS.podcasts }],
   },
   {
+    title: "美语从头学",
+    icon: ICONS.listening,
+    items: [{ to: "/american-english", label: "美语从头学", icon: ICONS.listening }],
+  },
+  {
+    title: "EnglishPod",
+    icon: ICONS.listening,
+    items: [{ to: "/englishpod", label: "EnglishPod 对话", icon: ICONS.listening }],
+  },
+  {
     title: "词汇",
     icon: ICONS.word,
     items: [
@@ -78,6 +88,8 @@ const MOBILE_NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
       { to: "/reading", label: "小说", icon: ICONS.reading },
       { to: "/shows", label: "美剧", icon: ICONS.shows },
       { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
+      { to: "/american-english", label: "美语从头学", icon: ICONS.listening },
+      { to: "/englishpod", label: "EnglishPod 对话", icon: ICONS.listening },
     ],
   },
   {
@@ -280,15 +292,16 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
 
   return (
     <div
-      className="h-screen w-screen overflow-hidden flex flex-col"
+      className="min-h-dvh w-full flex flex-col"
       style={{ background: "var(--bg-canvas)", color: "var(--text-primary)" }}
     >
       {/* Minimal Top Navigation Bar */}
       <header
-        className="app-shell-header no-print shrink-0 border-b px-3.5 md:px-6 zen-glass"
+        className="app-shell-header no-print sticky top-0 z-30 shrink-0 border-b px-3.5 md:px-6 zen-glass"
         style={{
           background: "var(--bg-surface)",
           borderColor: "var(--border-subtle)",
+          paddingTop: "env(safe-area-inset-top)",
         }}
       >
         <div className="mx-auto max-w-[1440px] flex items-center justify-between gap-2.5 h-[52px] lg:h-14">
@@ -346,7 +359,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
               onClick={() => setMobileMenuOpen((v) => !v)}
               aria-expanded={mobileMenuOpen}
               aria-label={mobileMenuOpen ? "关闭导航菜单" : "打开导航菜单"}
-              className="lg:hidden inline-flex items-center justify-center gap-1.5 h-8 rounded-xl px-2.5 text-xs font-semibold cursor-pointer transition-colors"
+              className="lg:hidden inline-flex items-center justify-center gap-1.5 min-h-11 rounded-xl px-3 text-xs font-semibold cursor-pointer transition-colors"
               style={{
                 background: mobileMenuOpen ? "var(--accent-soft)" : "var(--bg-subtle)",
                 color: mobileMenuOpen ? "var(--accent-primary)" : "var(--text-primary)",
@@ -374,7 +387,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
             </button>
 
             <span
-              className="hidden xl:inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-medium zen-tnum"
+              className="hidden xl:inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium zen-tnum"
               style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
               title="已掌握词卡数"
             >
@@ -384,7 +397,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
             <button
               type="button"
               onClick={onToggleTheme}
-              className="inline-flex items-center justify-center gap-1.5 rounded-xl h-8 w-8 lg:w-auto lg:px-2.5 text-xs font-medium transition-colors hover:opacity-85 cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 rounded-xl size-11 lg:h-9 lg:w-auto lg:px-2.5 text-xs font-medium transition-colors hover:opacity-85 cursor-pointer"
               style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
               title={theme === "dark" ? "切换到白昼英伦书房" : "切换到暗夜影院模式"}
               aria-label="切换主题"
@@ -396,8 +409,12 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
             {user ? (
               <button
                 type="button"
-                onClick={onLogout}
-                className="inline-flex items-center justify-center h-8 rounded-xl px-2.5 text-xs font-medium cursor-pointer"
+                onClick={() => {
+                  if (window.confirm("确定要退出当前账号吗？")) {
+                    onLogout?.();
+                  }
+                }}
+                className="inline-flex items-center justify-center min-h-11 lg:min-h-9 rounded-xl px-3 text-xs font-medium cursor-pointer"
                 style={{ background: "var(--bg-subtle)", color: "var(--text-muted)" }}
                 title={`当前账号：${user.username}`}
               >
@@ -406,7 +423,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
             ) : (
               <NavLink
                 to="/login"
-                className="inline-flex items-center justify-center h-8 rounded-xl px-2.5 text-xs font-semibold whitespace-nowrap"
+                className="inline-flex items-center justify-center min-h-11 lg:min-h-9 rounded-xl px-3 text-xs font-semibold whitespace-nowrap"
                 style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}
               >
                 登录
@@ -508,8 +525,11 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
       )}
 
       {/* Main Content */}
-      <main className="flex-1 overflow-y-auto min-w-0">
-        <div className="w-full px-3 py-3 sm:px-4 sm:py-4 md:px-7 md:py-6">
+      <main className="flex-1 min-w-0">
+        <div
+          className="w-full px-3 py-3 sm:px-4 sm:py-4 md:px-7 md:py-6"
+          style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}
+        >
           <Outlet />
         </div>
       </main>

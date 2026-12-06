@@ -424,7 +424,10 @@ export const workspaceStorage = {
   },
 };
 
-export async function activatePrivateWorkspaceStorage(userId = "anonymous"): Promise<WorkspaceStorageMode> {
+export async function activatePrivateWorkspaceStorage(
+  userId = "anonymous",
+  options?: { remoteSync?: boolean },
+): Promise<WorkspaceStorageMode> {
   const generation = ++sessionGeneration;
   const sameUser = active && recoveryUserId === userId;
   if (!sameUser) {
@@ -437,6 +440,12 @@ export async function activatePrivateWorkspaceStorage(userId = "anonymous"): Pro
     active = true;
   }
   saveLastUserId(userId);
+  if (options?.remoteSync === false) {
+    if (typeof window !== "undefined") {
+      window.dispatchEvent(new CustomEvent("workspace:stats-updated"));
+    }
+    return "local";
+  }
   try {
     const remoteEntries = workspaceEntriesFromRecords(await listRemoteRecords(4_000));
     if (generation !== sessionGeneration) return "remote";

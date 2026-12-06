@@ -7,7 +7,7 @@ export const uiFocusRingClassName =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-primary)]/40";
 
 export function uiButtonClassName(variant: UiButtonVariant, disabled = false) {
-  const base = `inline-flex min-h-9 items-center justify-center gap-1.5 rounded-xl px-3.5 py-1.5 text-[13px] font-medium tracking-[-0.005em] transition-all active:scale-[0.98] disabled:pointer-events-none disabled:opacity-45 disabled:hover:translate-y-0 cursor-pointer ${uiFocusRingClassName}`;
+  const base = `inline-flex min-h-11 md:min-h-9 items-center justify-center gap-1.5 rounded-xl px-3.5 py-1.5 text-[13px] font-medium tracking-[-0.005em] transition-all active:scale-[0.98] disabled:pointer-events-none disabled:opacity-45 disabled:hover:translate-y-0 cursor-pointer ${uiFocusRingClassName}`;
   const motion =
     variant === "primary"
       ? " ui-btn-primary"
@@ -20,12 +20,12 @@ export function uiButtonClassName(variant: UiButtonVariant, disabled = false) {
 }
 
 export function uiIconButtonClassName() {
-  return `inline-grid size-9 shrink-0 place-items-center rounded-xl ui-btn-ghost transition-all cursor-pointer ${uiFocusRingClassName}`;
+  return `inline-grid size-11 md:size-9 shrink-0 place-items-center rounded-xl ui-btn-ghost transition-all cursor-pointer ${uiFocusRingClassName}`;
 }
 
 export function filterChipClassName(compact = false) {
   return `inline-flex items-center justify-center gap-1 rounded-lg font-medium transition-colors cursor-pointer ${uiFocusRingClassName} ${
-    compact ? "min-h-7 px-2.5 text-[12px]" : "min-h-8 px-3 text-[12.5px]"
+    compact ? "min-h-9 md:min-h-7 px-2.5 text-[12px]" : "min-h-10 md:min-h-8 px-3 text-[12.5px]"
   }`;
 }
 
@@ -65,7 +65,7 @@ export function uiButtonStyle(variant: UiButtonVariant, c: ThemeColors): CSSProp
 }
 
 export function uiFieldClassName() {
-  return `min-h-9 w-full rounded-xl px-3.5 py-2 text-[13.5px] outline-none transition-colors ${uiFocusRingClassName}`;
+  return `min-h-11 md:min-h-9 w-full rounded-xl px-3.5 py-2 text-base md:text-[13.5px] outline-none transition-colors ${uiFocusRingClassName}`;
 }
 
 export function uiFieldStyle(c: ThemeColors): CSSProperties {

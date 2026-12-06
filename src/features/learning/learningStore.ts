@@ -1,5 +1,4 @@
-import { deduplicateEvents, legacyLearningId, periodBounds, type LearningEvent, type LearningModule } from "@shared/learning";
-import { learningEventSchema } from "@shared/learningSchema";
+import { deduplicateEvents, LEARNING_MODULES, legacyLearningId, periodBounds, type LearningEvent, type LearningModule } from "@shared/learning";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 
 export type LearningResume = { module: LearningModule; contentId: string; title: string; at: number };
@@ -22,8 +21,44 @@ const outboxPrefix = (id: string) => `cadence:learning-outbox-v1:${encodeURIComp
 const outboxKey = (id: string, event: LearningEvent) => `${outboxPrefix(id)}${event.id}:${event.endedAt ?? event.occurredAt}`;
 // Disk-full failures must still be eligible for immediate network synchronization.
 const volatileOutbox = new Map<string, LearningEvent>();
+const LEARNING_MODULE_SET = new Set<string>(LEARNING_MODULES);
+const ID_RE = /^[a-zA-Z0-9:_-]{1,96}$/;
+
+function isLearningEvent(item: unknown): item is LearningEvent {
+  if (!item || typeof item !== "object" || Array.isArray(item)) return false;
+  const e = item as Record<string, unknown>;
+  if (typeof e.id !== "string" || !ID_RE.test(e.id)) return false;
+  if (typeof e.module !== "string" || !LEARNING_MODULE_SET.has(e.module)) return false;
+  if (typeof e.contentId !== "string" || e.contentId.length < 1 || e.contentId.length > 255) return false;
+  if (typeof e.title !== "string" || e.title.length < 1 || e.title.length > 255) return false;
+  if (typeof e.occurredAt !== "number" || !Number.isInteger(e.occurredAt) || e.occurredAt < 0 || e.occurredAt > 8_640_000_000_000_000) return false;
+  if (e.kind === "activity") {
+    return (
+      typeof e.endedAt === "number" &&
+      Number.isInteger(e.endedAt) &&
+      e.endedAt > e.occurredAt &&
+      e.endedAt - e.occurredAt <= 60_000
+    );
+  }
+  if (e.kind === "assessment") {
+    if (e.module !== "translation" && e.module !== "writing" && e.module !== "listening") return false;
+    if (typeof e.score !== "number" || !Number.isInteger(e.score) || e.score < 0 || e.score > 100) return false;
+    if (e.verdict !== "acceptable" && e.verdict !== "needs_improvement") return false;
+    if (e.details !== undefined) {
+      if (!e.details || typeof e.details !== "object" || Array.isArray(e.details)) return false;
+      const d = e.details as Record<string, unknown>;
+      if (d.prompt !== undefined && (typeof d.prompt !== "string" || d.prompt.length > 20000)) return false;
+      if (d.answer !== undefined && (typeof d.answer !== "string" || d.answer.length > 20000)) return false;
+      if (d.feedback !== undefined && (typeof d.feedback !== "string" || d.feedback.length > 12000)) return false;
+      if (d.kind !== undefined && d.kind !== "fresh" && d.kind !== "review") return false;
+    }
+    return true;
+  }
+  return false;
+}
+
 function validEvents(value: unknown): LearningEvent[] {
-  return Array.isArray(value) ? value.flatMap(item => { const parsed = learningEventSchema.safeParse(item); return parsed.success ? [parsed.data] : []; }) : [];
+  return Array.isArray(value) ? value.filter(isLearningEvent) : [];
 }
 function readOutbox(id: string): LearningEvent[] {
   const prefix = outboxPrefix(id);

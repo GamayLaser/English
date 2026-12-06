@@ -312,22 +312,10 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         {!evaluation ? (
           <>
             <div className="w-full rounded-2xl border p-3 sm:p-4 md:p-5 zen-card" style={{ borderColor: "var(--border-subtle)" }}>
-              {/* Top Action Bar inside Input Box so mobile keyboard never covers Submit */}
               <div className="mb-2 flex items-center justify-between gap-2">
                 <label htmlFor="translation-answer" className="text-xs sm:text-sm font-semibold" style={{ color: c.fg }}>
                   你的译文
                 </label>
-                <Button
-                  type="button"
-                  variant="primary"
-                  c={c}
-                  aria-label="提交翻译"
-                  disabled={busy || !answer.trim()}
-                  onClick={() => void submit()}
-                  className="h-8 px-3.5 text-xs font-semibold"
-                >
-                  {busy ? "提交中…" : "提交译文"}
-                </Button>
               </div>
               <textarea
                 id="translation-answer"
@@ -339,9 +327,22 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                 onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
                 onKeyDown={onAnswerKeyDown}
                 placeholder="在这里输入你的译文…"
-                className="w-full resize-y rounded-xl border px-3 py-2 text-sm sm:text-base leading-relaxed outline-none transition focus:border-[var(--accent-primary)] focus:ring-4 focus:ring-[var(--accent-primary)]/15 min-h-[72px] md:min-h-[112px]"
+                className="w-full resize-y rounded-xl border px-3 py-2 text-base leading-relaxed outline-none transition focus:border-[var(--accent-primary)] focus:ring-4 focus:ring-[var(--accent-primary)]/15 min-h-[84px] md:min-h-[112px]"
                 style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg, caretColor: c.accent }}
               />
+              <div className="mt-3">
+                <Button
+                  type="button"
+                  variant="primary"
+                  c={c}
+                  aria-label="提交翻译"
+                  disabled={busy || !answer.trim()}
+                  onClick={() => void submit()}
+                  className="w-full sm:w-auto sm:min-w-[140px] font-semibold"
+                >
+                  {busy ? "提交中…" : "提交译文"}
+                </Button>
+              </div>
             </div>
             {message && <p className="text-xs sm:text-sm" style={{ color: c.danger }}>{message}</p>}
           </>

@@ -145,7 +145,7 @@ html.light {
 
   --text-primary: #1D231F;
   --text-secondary: #525B54;
-  --text-muted: #848C85;
+  --text-muted: #6B726C;
 
   --status-success: #2A6B4F;
   --status-success-soft: rgba(42, 107, 79, 0.10);
@@ -181,16 +181,16 @@ html.dark {
   --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.35);
   --shadow-book: 0 16px 40px rgba(0, 0, 0, 0.55);
 
-  --accent-primary: #E6A23C;
-  --accent-hover: #F2B450;
+  --accent-primary: #4FA37A;
+  --accent-hover: #62B58D;
   --accent-on-primary: #0B0D12;
-  --accent-soft: rgba(230, 162, 60, 0.14);
+  --accent-soft: rgba(79, 163, 122, 0.16);
   --accent-secondary: #D97706;
   --accent-secondary-soft: rgba(217, 119, 6, 0.16);
 
   --text-primary: #ECEAE4;
-  --text-secondary: #9CA3AF;
-  --text-muted: #646B7A;
+  --text-secondary: #A8AFBA;
+  --text-muted: #8A92A0;
 
   --status-success: #34D399;
   --status-success-soft: rgba(52, 211, 153, 0.14);
@@ -200,26 +200,33 @@ html.dark {
   --status-warning-fg: #0B0D12;
   --status-error: #F87171;
   --status-error-soft: rgba(248, 113, 113, 0.12);
-  --accent-soft-strong: rgba(230, 162, 60, 0.22);
+  --accent-soft-strong: rgba(79, 163, 122, 0.24);
   --radius-card: 14px;
   --radius-btn: 9px;
 
-  --c-accent: #E6A23C;
+  --c-accent: #4FA37A;
   --c-success: #34D399;
   --c-warning: #E6A23C;
   --c-danger: #F87171;
-  --c-info: #E6A23C;
-  --c-active: rgba(230, 162, 60, 0.14);
+  --c-info: #4FA37A;
+  --c-active: rgba(79, 163, 122, 0.16);
 }
 
 html,
 body,
 #root {
-  height: 100%;
+  min-height: 100%;
   width: 100%;
   margin: 0;
   padding: 0;
-  overflow: hidden;
+}
+
+@media (max-width: 767px) {
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
 }
 
 body {

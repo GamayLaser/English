@@ -18,7 +18,7 @@ export const RADAR_DIMS: Array<{ key: ErrorTag; label: string }> = [
 ];
 
 export function computeDimensionScores(evaluation: Evaluation): Record<ErrorTag, number> {
-  const base = Math.max(40, evaluation.score);
+  const base = Math.max(0, Math.min(100, evaluation.score));
   const dims: Record<ErrorTag, number> = {
     meaning: base,
     grammar: base,
@@ -28,12 +28,12 @@ export function computeDimensionScores(evaluation: Evaluation): Record<ErrorTag,
   };
   for (const issue of evaluation.issues) {
     if (dims[issue.category] !== undefined) {
-      dims[issue.category] = Math.max(25, dims[issue.category] - 25);
+      dims[issue.category] = Math.max(0, dims[issue.category] - 25);
     }
   }
   for (const key of Object.keys(dims) as ErrorTag[]) {
     if (!evaluation.issues.some((i) => i.category === key)) {
-      dims[key] = Math.min(100, Math.max(dims[key], evaluation.verdict === "acceptable" ? Math.max(base, 92) : base));
+      dims[key] = Math.min(100, evaluation.verdict === "acceptable" ? Math.max(base, 92) : base);
     }
   }
   return dims;
@@ -70,7 +70,7 @@ export function RadarChart5D({ scores, c, size = 220 }: { scores: Record<ErrorTa
   );
 
   const dataPoints = RADAR_DIMS.map((dim, i) => {
-    const sc = Math.max(15, Math.min(100, scores[dim.key] ?? 70));
+    const sc = Math.max(0, Math.min(100, scores[dim.key] ?? 0));
     const rad = (sc / 100) * r;
     return {
       x: cx + rad * Math.cos(angles[i]),

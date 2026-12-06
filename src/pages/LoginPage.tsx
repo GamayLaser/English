@@ -74,13 +74,20 @@ export default function LoginPage({
           )}
 
           <div className="space-y-1.5">
-            <label className="block text-xs font-medium" style={{ color: c.fgSub }}>
+            <label htmlFor="login-username" className="block text-xs font-medium" style={{ color: c.fgSub }}>
               用户名
             </label>
             <input
+              id="login-username"
+              name="username"
               type="text"
               required
               minLength={3}
+              autoComplete="username"
+              autoCapitalize="none"
+              autoCorrect="off"
+              spellCheck={false}
+              inputMode="text"
               value={username}
               onChange={(e) => setUsername(e.target.value)}
               placeholder="至少 3 个字符"
@@ -90,13 +97,16 @@ export default function LoginPage({
           </div>
 
           <div className="space-y-1.5">
-            <label className="block text-xs font-medium" style={{ color: c.fgSub }}>
+            <label htmlFor="login-password" className="block text-xs font-medium" style={{ color: c.fgSub }}>
               密码（至少 8 位）
             </label>
             <input
+              id="login-password"
+              name="password"
               type="password"
               required
               minLength={8}
+              autoComplete={mode === "login" ? "current-password" : "new-password"}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="请输入密码"

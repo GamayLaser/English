@@ -7,7 +7,10 @@ export async function postAiChat(body: string, request: typeof fetch = fetch, si
     body,
     signal,
   });
-  if (!response.ok) throw new Error("模型请求失败，请检查服务器配置与网络连接后重试");
+  if (!response.ok) {
+    const errBody = await response.json().catch(() => null) as { error?: string } | null;
+    throw new Error(errBody?.error || "模型请求失败，请检查服务器配置与网络连接后重试");
+  }
   const payload = await response.json() as { choices?: Array<{ message?: { content?: string } }> };
   const content = payload.choices?.[0]?.message?.content;
   if (!content) throw new Error("模型没有返回内容，请重试");

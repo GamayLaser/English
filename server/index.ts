@@ -12,13 +12,15 @@ const staticRoot = path.resolve(process.env.STATIC_ROOT || "dist/client");
 
 const env: Env = {
   MEDIA_ROOT: path.resolve(process.env.MEDIA_ROOT || "local-media"),
-  SESSION_SECRET: process.env.SESSION_SECRET || "dev-session-secret",
   DEEPSEEK_API_KEY: process.env.DEEPSEEK_API_KEY,
   DEEPSEEK_MODEL: process.env.DEEPSEEK_MODEL,
   PUBLIC_CARDS_CDN_URL: process.env.PUBLIC_CARDS_CDN_URL || "",
   PUBLIC_MEDIA_CDN_URL: process.env.PUBLIC_MEDIA_CDN_URL || "",
   ADMIN_USERNAME: process.env.ADMIN_USERNAME,
   ADMIN_PASSWORD: process.env.ADMIN_PASSWORD,
+  ALLOW_OPEN_REGISTRATION: process.env.ALLOW_OPEN_REGISTRATION,
+  REGISTRATION_INVITE_CODE: process.env.REGISTRATION_INVITE_CODE,
+  AI_DAILY_QUOTA: process.env.AI_DAILY_QUOTA,
 };
 
 if (serveStaticFiles) {

@@ -1,11 +1,39 @@
 import { z } from "zod";
 
+const COMMON_WEAK_PASSWORDS = new Set([
+  "12345678",
+  "123456789",
+  "1234567890",
+  "password",
+  "password123",
+  "qwertyui",
+  "qwerty123",
+  "admin123",
+  "admin1234",
+  "letmein1",
+  "welcome1",
+  "abc12345",
+  "11111111",
+  "00000000",
+  "iloveyou",
+]);
+
+function isStrongEnoughPassword(value: string) {
+  return !COMMON_WEAK_PASSWORDS.has(value.trim().toLowerCase());
+}
+
 export const loginInputSchema = z.object({
   username: z.string().trim().min(3).max(64),
   password: z.string().min(8).max(256),
 });
 
-export const registerInputSchema = loginInputSchema;
+export const registerInputSchema = z.object({
+  username: z.string().trim().min(3).max(64),
+  password: z.string().min(8).max(256).refine(isStrongEnoughPassword, {
+    message: "密码过于简单，请换一个更复杂的密码",
+  }),
+  inviteCode: z.string().trim().max(64).optional(),
+});
 
 export const privateRecordUpsertSchema = z.object({
   value: z.unknown(),
@@ -13,23 +41,25 @@ export const privateRecordUpsertSchema = z.object({
 });
 
 export const aiChatInputSchema = z.object({
-  maxTokens: z.number().int().min(1).max(2_000).default(900),
+  maxTokens: z.number().int().min(1).max(1_500).default(900),
   messages: z
     .array(
       z.object({
         role: z.enum(["system", "user"]),
-        content: z.string().min(1).max(80_000),
+        content: z.string().min(1).max(12_000),
       }),
     )
     .min(1)
-    .max(8),
+    .max(2),
   responseFormat: z.enum(["json_object"]).nullable().optional().default(null),
 });
 
 export const adminUpdateUserSchema = z.object({
   isEnabled: z.boolean().optional(),
   role: z.enum(["admin", "member"]).optional(),
-  password: z.string().min(8).max(256).optional(),
+  password: z.string().min(8).max(256).refine(isStrongEnoughPassword, {
+    message: "密码过于简单，请换一个更复杂的密码",
+  }).optional(),
 }).strict().refine(value => Object.values(value).some(item => item !== undefined), {
   message: "至少提供一项用户状态、权限或新密码",
 });
