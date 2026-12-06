@@ -1,0 +1,71 @@
+{
+  "id": "beginner-091",
+  "title": "初级 91 · Computers（电子计算机）",
+  "category": "beginner",
+  "lesson": 91,
+  "audioUrl": "/american-english/beginner-091.mp3",
+  "duration": 37.669,
+  "content": "Lesson 91, Computers.\nComputers are becoming a part of our everyday life.\nIn fact, they are almost everywhere.\nIn many countries, more and more companies are replacing people with computers.\nTelephone companies are no exception.\nWhen making a long-distance call on a pay phone in America, you will no longer talk to an operator.\nInstead, a computer will answer.\nIt will tell you what to do.\nNo wonder people say that computers are taking over the world.",
+  "cues": [
+    {
+      "id": "beginner-091-001",
+      "text": "Lesson 91, Computers.",
+      "startSec": 1.58,
+      "endSec": 3.92
+    },
+    {
+      "id": "beginner-091-002",
+      "text": "Computers are becoming a part of our everyday life.",
+      "startSec": 4.66,
+      "endSec": 7.82
+    },
+    {
+      "id": "beginner-091-003",
+      "text": "In fact, they are almost everywhere.",
+      "startSec": 8.44,
+      "endSec": 10.86
+    },
+    {
+      "id": "beginner-091-004",
+      "text": "In many countries, more and more companies are replacing people with computers.",
+      "startSec": 11.42,
+      "endSec": 16.26
+    },
+    {
+      "id": "beginner-091-005",
+      "text": "Telephone companies are no exception.",
+      "startSec": 17.06,
+      "endSec": 19.4
+    },
+    {
+      "id": "beginner-091-006",
+      "text": "When making a long-distance call on a pay phone in America, you will no longer talk to an operator.",
+      "startSec": 20.06,
+      "endSec": 26.34
+    },
+    {
+      "id": "beginner-091-007",
+      "text": "Instead, a computer will answer.",
+      "startSec": 26.8,
+      "endSec": 28.89
+    },
+    {
+      "id": "beginner-091-008",
+      "text": "It will tell you what to do.",
+      "startSec": 28.89,
+      "endSec": 31.2
+    },
+    {
+      "id": "beginner-091-009",
+      "text": "No wonder people say that computers are taking over the world.",
+      "startSec": 31.74,
+      "endSec": 35.34
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "950ed8f9d540d81e119eea52457fe1db56328847b695a4534ea1a65d6aa94a9f",
+    "automaticChecksOnly": true
+  }
+}

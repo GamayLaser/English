@@ -1,0 +1,83 @@
+{
+  "id": "intermediate-093",
+  "title": "中级 93 · One Good Turn Deserves Another（善有善报）",
+  "category": "intermediate",
+  "lesson": 93,
+  "audioUrl": "/american-english/intermediate-093.mp3",
+  "duration": 57.992,
+  "content": "LESSON 93.\nONE GOOD TURN DESERVES ANOTHER One good turn deserves another.\nThat's the lesson five store clerks learned recently.\nEvery day a strange old man came to their supermarket to buy groceries.\nOnce he came in wearing only one shoe, recalled one of the clerks.\nAnd although he grumbled a lot, and they often had to stand there listening to him, he was a nice old man.\nThe clerks befriended him and even helped him carry his groceries.\nOne day when he fell ill with cancer, they even visited him in the hospital.\nThe old man turned out to be a retired doctor.\nAnd, of course, when he died, he didn't die a pauper.\nHe left $70,000 in his will to thank them for their kindness.",
+  "cues": [
+    {
+      "id": "intermediate-093-001",
+      "text": "LESSON 93.",
+      "startSec": 4.1,
+      "endSec": 5.4
+    },
+    {
+      "id": "intermediate-093-002",
+      "text": "ONE GOOD TURN DESERVES ANOTHER One good turn deserves another.",
+      "startSec": 6.16,
+      "endSec": 12.12
+    },
+    {
+      "id": "intermediate-093-003",
+      "text": "That's the lesson five store clerks learned recently.",
+      "startSec": 12.8,
+      "endSec": 15.98
+    },
+    {
+      "id": "intermediate-093-004",
+      "text": "Every day a strange old man came to their supermarket to buy groceries.",
+      "startSec": 16.84,
+      "endSec": 21.32
+    },
+    {
+      "id": "intermediate-093-005",
+      "text": "Once he came in wearing only one shoe, recalled one of the clerks.",
+      "startSec": 22.34,
+      "endSec": 26.08
+    },
+    {
+      "id": "intermediate-093-006",
+      "text": "And although he grumbled a lot, and they often had to stand there listening to him, he was a nice old man.",
+      "startSec": 26.84,
+      "endSec": 33.06
+    },
+    {
+      "id": "intermediate-093-007",
+      "text": "The clerks befriended him and even helped him carry his groceries.",
+      "startSec": 33.76,
+      "endSec": 37.72
+    },
+    {
+      "id": "intermediate-093-008",
+      "text": "One day when he fell ill with cancer, they even visited him in the hospital.",
+      "startSec": 38.72,
+      "endSec": 43.06
+    },
+    {
+      "id": "intermediate-093-009",
+      "text": "The old man turned out to be a retired doctor.",
+      "startSec": 43.7,
+      "endSec": 46.28
+    },
+    {
+      "id": "intermediate-093-010",
+      "text": "And, of course, when he died, he didn't die a pauper.",
+      "startSec": 46.9,
+      "endSec": 50.1
+    },
+    {
+      "id": "intermediate-093-011",
+      "text": "He left $70,000 in his will to thank them for their kindness.",
+      "startSec": 50.62,
+      "endSec": 55.42
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "d39abec868383d083addebde33853dd16ee644898aeb28eda7512693744c4f46",
+    "automaticChecksOnly": true
+  }
+}

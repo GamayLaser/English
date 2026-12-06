@@ -1,0 +1,83 @@
+{
+  "id": "beginner-029",
+  "title": "初级 29 · Poor Dick（可怜的迪克）",
+  "category": "beginner",
+  "lesson": 29,
+  "audioUrl": "/american-english/beginner-029.mp3",
+  "duration": 32.653,
+  "content": "Lesson 29.\nPoor Dick.\nThere are holes in Dick's shoes.\nHe needs new shoes.\nDick doesn't want cheap shoes.\nHe wants expensive shoes.\nBut he doesn't have any money.\nHe needs a job.\nHe is looking for one, but he isn't having any luck.\nNo one wants to give him a job because his shoes have holes in them.\nPoor Dick.",
+  "cues": [
+    {
+      "id": "beginner-029-001",
+      "text": "Lesson 29.",
+      "startSec": 1.26,
+      "endSec": 2.6
+    },
+    {
+      "id": "beginner-029-002",
+      "text": "Poor Dick.",
+      "startSec": 2.96,
+      "endSec": 4.1
+    },
+    {
+      "id": "beginner-029-003",
+      "text": "There are holes in Dick's shoes.",
+      "startSec": 4.86,
+      "endSec": 6.96
+    },
+    {
+      "id": "beginner-029-004",
+      "text": "He needs new shoes.",
+      "startSec": 7.4,
+      "endSec": 8.94
+    },
+    {
+      "id": "beginner-029-005",
+      "text": "Dick doesn't want cheap shoes.",
+      "startSec": 9.52,
+      "endSec": 11.66
+    },
+    {
+      "id": "beginner-029-006",
+      "text": "He wants expensive shoes.",
+      "startSec": 12.16,
+      "endSec": 14.08
+    },
+    {
+      "id": "beginner-029-007",
+      "text": "But he doesn't have any money.",
+      "startSec": 14.64,
+      "endSec": 17.24
+    },
+    {
+      "id": "beginner-029-008",
+      "text": "He needs a job.",
+      "startSec": 17.78,
+      "endSec": 19.02
+    },
+    {
+      "id": "beginner-029-009",
+      "text": "He is looking for one, but he isn't having any luck.",
+      "startSec": 19.6,
+      "endSec": 23.32
+    },
+    {
+      "id": "beginner-029-010",
+      "text": "No one wants to give him a job because his shoes have holes in them.",
+      "startSec": 24.16,
+      "endSec": 28.7
+    },
+    {
+      "id": "beginner-029-011",
+      "text": "Poor Dick.",
+      "startSec": 29.28,
+      "endSec": 30.4
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "d5394e831d39649ff74f44fc579072c0dd373cac90a08384d3825753a4ae39bd",
+    "automaticChecksOnly": true
+  }
+}

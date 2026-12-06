@@ -1,0 +1,113 @@
+{
+  "id": "starter-002",
+  "title": "入门 2 · Courtesy（礼貌）",
+  "category": "starter",
+  "lesson": 2,
+  "audioUrl": "/american-english/starter-002.mp3",
+  "duration": 38.295,
+  "content": "Lesson 2, courtesy,\npart A.\nExcuse me, are you Anne?\nNo, I'm not.\nOh, I'm sorry.\nWho's Anne?\nShe is.\nThank you.\nYou're welcome.\nPart B.\nHi, I'm Tom.\nI beg your pardon?\nI'm Tom.\nOh, hi Tom, I'm May.\nNice to meet you May.\nPleased to meet you!",
+  "cues": [
+    {
+      "id": "starter-002-001",
+      "text": "Lesson 2, courtesy,",
+      "startSec": 1.84,
+      "endSec": 4.08
+    },
+    {
+      "id": "starter-002-002",
+      "text": "part A.",
+      "startSec": 4.64,
+      "endSec": 5.42
+    },
+    {
+      "id": "starter-002-003",
+      "text": "Excuse me, are you Anne?",
+      "startSec": 6.52,
+      "endSec": 9.08
+    },
+    {
+      "id": "starter-002-004",
+      "text": "No, I'm not.",
+      "startSec": 9.46,
+      "endSec": 10.86
+    },
+    {
+      "id": "starter-002-005",
+      "text": "Oh, I'm sorry.",
+      "startSec": 11.58,
+      "endSec": 12.64
+    },
+    {
+      "id": "starter-002-006",
+      "text": "Who's Anne?",
+      "startSec": 12.98,
+      "endSec": 14.04
+    },
+    {
+      "id": "starter-002-007",
+      "text": "She is.",
+      "startSec": 14.34,
+      "endSec": 15.22
+    },
+    {
+      "id": "starter-002-008",
+      "text": "Thank you.",
+      "startSec": 15.52,
+      "endSec": 16.22
+    },
+    {
+      "id": "starter-002-009",
+      "text": "You're welcome.",
+      "startSec": 16.5,
+      "endSec": 17.46
+    },
+    {
+      "id": "starter-002-010",
+      "text": "Part B.",
+      "startSec": 21.12,
+      "endSec": 22.12
+    },
+    {
+      "id": "starter-002-011",
+      "text": "Hi, I'm Tom.",
+      "startSec": 24.14,
+      "endSec": 25.98
+    },
+    {
+      "id": "starter-002-012",
+      "text": "I beg your pardon?",
+      "startSec": 26.48,
+      "endSec": 27.72
+    },
+    {
+      "id": "starter-002-013",
+      "text": "I'm Tom.",
+      "startSec": 28.38,
+      "endSec": 29.2
+    },
+    {
+      "id": "starter-002-014",
+      "text": "Oh, hi Tom, I'm May.",
+      "startSec": 29.7,
+      "endSec": 32.1
+    },
+    {
+      "id": "starter-002-015",
+      "text": "Nice to meet you May.",
+      "startSec": 32.76,
+      "endSec": 33.885
+    },
+    {
+      "id": "starter-002-016",
+      "text": "Pleased to meet you!",
+      "startSec": 33.885,
+      "endSec": 35.61
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "bdd75166f33aa09e797f5b63c1516574919b08bc4fb15d047be2faa7b8a2add6",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-031",
+  "title": "中级 31 · Good Feng Shui in New York（纽约好风水）",
+  "category": "intermediate",
+  "lesson": 31,
+  "audioUrl": "/american-english/intermediate-031.mp3",
+  "duration": 58.645,
+  "content": "Lesson 31 Good Feng Shui in New York Feng shui, or geomancy in English, is becoming more and more popular in America.\nThe Chinese consider feng shui old news, but to Americans it's something brand new.\nStore and homeowners are consulting feng shui masters for advice.\nHow did this ancient Chinese tradition make its way across the seas?\nThe answer is quite simple.\nChinese businessmen have been building high-rises in America.\nThey deem it necessary to rely on feng shui experts, just as they would at home.\nMore and more wealthy Americans are beginning to believe in geomancy.\nThey say that geomancers in New York make 250 US dollars an hour.\nIn view of this, we can foresee a bright future for geomancy in America.",
+  "cues": [
+    {
+      "id": "intermediate-031-001",
+      "text": "Lesson 31 Good Feng Shui in New York Feng shui, or geomancy in English, is becoming more and more popular in America.",
+      "startSec": 3.4,
+      "endSec": 13.86
+    },
+    {
+      "id": "intermediate-031-002",
+      "text": "The Chinese consider feng shui old news, but to Americans it's something brand new.",
+      "startSec": 14.56,
+      "endSec": 20.28
+    },
+    {
+      "id": "intermediate-031-003",
+      "text": "Store and homeowners are consulting feng shui masters for advice.",
+      "startSec": 20.96,
+      "endSec": 24.86
+    },
+    {
+      "id": "intermediate-031-004",
+      "text": "How did this ancient Chinese tradition make its way across the seas?",
+      "startSec": 25.9,
+      "endSec": 29.74
+    },
+    {
+      "id": "intermediate-031-005",
+      "text": "The answer is quite simple.",
+      "startSec": 30.3,
+      "endSec": 31.79
+    },
+    {
+      "id": "intermediate-031-006",
+      "text": "Chinese businessmen have been building high-rises in America.",
+      "startSec": 31.79,
+      "endSec": 35.62
+    },
+    {
+      "id": "intermediate-031-007",
+      "text": "They deem it necessary to rely on feng shui experts, just as they would at home.",
+      "startSec": 36.3,
+      "endSec": 41.02
+    },
+    {
+      "id": "intermediate-031-008",
+      "text": "More and more wealthy Americans are beginning to believe in geomancy.",
+      "startSec": 41.58,
+      "endSec": 45.38
+    },
+    {
+      "id": "intermediate-031-009",
+      "text": "They say that geomancers in New York make 250 US dollars an hour.",
+      "startSec": 45.94,
+      "endSec": 50.78
+    },
+    {
+      "id": "intermediate-031-010",
+      "text": "In view of this, we can foresee a bright future for geomancy in America.",
+      "startSec": 51.36,
+      "endSec": 56.28
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "7652f48d5eafcabd9824d636e778886a2fcb9231770bb2dac39aa5cb79186b3b",
+    "automaticChecksOnly": true
+  }
+}

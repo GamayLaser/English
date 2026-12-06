@@ -1,0 +1,149 @@
+{
+  "id": "intermediate-048",
+  "title": "中级 48 · Fast Food, Slow Service（急惊风遇上慢郎中）",
+  "category": "intermediate",
+  "lesson": 48,
+  "audioUrl": "/american-english/intermediate-048.mp3",
+  "duration": 53.316,
+  "content": "Lesson 48.\nFast food, slow service.\nTess is a cashier at a fast food restaurant.\nMichael is a customer in a hurry.\nGood afternoon, sir.\nHow are you today?\nSave it, lady.\nJust get me a burger and fries.\nWould you care for a drink or anything else?\nListen, though I know you're trying to be nice, I don't have all day.\nIf I want anything else, I'll mention it, okay?\nAre you sure you don't want a dessert?\nA milkshake, maybe?\nNo.\nJust go and bring me my order, will you?\nWait a minute.\nYou look familiar.\nYou're Michael Jordan, aren't you?\nTell me, how does it feel to be such a famous basketball player?\nThat's it.\nI've had enough.\nI'm going to a real fast food restaurant.",
+  "cues": [
+    {
+      "id": "intermediate-048-001",
+      "text": "Lesson 48.",
+      "startSec": 3.2,
+      "endSec": 4.52
+    },
+    {
+      "id": "intermediate-048-002",
+      "text": "Fast food, slow service.",
+      "startSec": 4.86,
+      "endSec": 7.1
+    },
+    {
+      "id": "intermediate-048-003",
+      "text": "Tess is a cashier at a fast food restaurant.",
+      "startSec": 8.2,
+      "endSec": 11.36
+    },
+    {
+      "id": "intermediate-048-004",
+      "text": "Michael is a customer in a hurry.",
+      "startSec": 11.66,
+      "endSec": 13.92
+    },
+    {
+      "id": "intermediate-048-005",
+      "text": "Good afternoon, sir.",
+      "startSec": 14.76,
+      "endSec": 16.04
+    },
+    {
+      "id": "intermediate-048-006",
+      "text": "How are you today?",
+      "startSec": 16.22,
+      "endSec": 17.4
+    },
+    {
+      "id": "intermediate-048-007",
+      "text": "Save it, lady.",
+      "startSec": 17.84,
+      "endSec": 18.66
+    },
+    {
+      "id": "intermediate-048-008",
+      "text": "Just get me a burger and fries.",
+      "startSec": 18.86,
+      "endSec": 20.56
+    },
+    {
+      "id": "intermediate-048-009",
+      "text": "Would you care for a drink or anything else?",
+      "startSec": 20.7,
+      "endSec": 23.16
+    },
+    {
+      "id": "intermediate-048-010",
+      "text": "Listen, though I know you're trying to be nice, I don't have all day.",
+      "startSec": 23.52,
+      "endSec": 26.94
+    },
+    {
+      "id": "intermediate-048-011",
+      "text": "If I want anything else, I'll mention it, okay?",
+      "startSec": 27.16,
+      "endSec": 29.74
+    },
+    {
+      "id": "intermediate-048-012",
+      "text": "Are you sure you don't want a dessert?",
+      "startSec": 29.94,
+      "endSec": 31.84
+    },
+    {
+      "id": "intermediate-048-013",
+      "text": "A milkshake, maybe?",
+      "startSec": 31.84,
+      "endSec": 33.32
+    },
+    {
+      "id": "intermediate-048-014",
+      "text": "No.",
+      "startSec": 33.84,
+      "endSec": 34.28
+    },
+    {
+      "id": "intermediate-048-015",
+      "text": "Just go and bring me my order, will you?",
+      "startSec": 34.54,
+      "endSec": 36.62
+    },
+    {
+      "id": "intermediate-048-016",
+      "text": "Wait a minute.",
+      "startSec": 36.92,
+      "endSec": 37.86
+    },
+    {
+      "id": "intermediate-048-017",
+      "text": "You look familiar.",
+      "startSec": 38.1,
+      "endSec": 39.56
+    },
+    {
+      "id": "intermediate-048-018",
+      "text": "You're Michael Jordan, aren't you?",
+      "startSec": 39.88,
+      "endSec": 41.9
+    },
+    {
+      "id": "intermediate-048-019",
+      "text": "Tell me, how does it feel to be such a famous basketball player?",
+      "startSec": 42.22,
+      "endSec": 46.3
+    },
+    {
+      "id": "intermediate-048-020",
+      "text": "That's it.",
+      "startSec": 47.24,
+      "endSec": 47.82
+    },
+    {
+      "id": "intermediate-048-021",
+      "text": "I've had enough.",
+      "startSec": 47.92,
+      "endSec": 48.72
+    },
+    {
+      "id": "intermediate-048-022",
+      "text": "I'm going to a real fast food restaurant.",
+      "startSec": 48.96,
+      "endSec": 51.16
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "6ae0c3fa0a815c896b4d3317836907ddf1fce4d050cc9cbd166d798f19db595d",
+    "automaticChecksOnly": true
+  }
+}

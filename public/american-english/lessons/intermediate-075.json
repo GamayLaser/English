@@ -1,0 +1,83 @@
+{
+  "id": "intermediate-075",
+  "title": "中级 75 · The Amish（亚米希人）",
+  "category": "intermediate",
+  "lesson": 75,
+  "audioUrl": "/american-english/intermediate-075.mp3",
+  "duration": 55.798,
+  "content": "Lesson 75,\nthe Amish.\nIn the heart of America, in the states of Pennsylvania, Ohio, and Indiana, live some people who are not your typical Americans.\nIn order to lead simple lives, they don't use cars.\nInstead, they drive horse-drawn buggies.\nThey don't use electric lights either, not to mention telephones.\nThey make their own clothing which looks ancient, and to make matters worse, they don't speak English but German among themselves.\nThese people are the Amish.\nThey settled in America almost 300 years ago.\nMost of them are farmers who stay away from the temptations of the city.\nAs modern life becomes more and more complicated, the Amish way of life seems to make more and more sense.",
+  "cues": [
+    {
+      "id": "intermediate-075-001",
+      "text": "Lesson 75,",
+      "startSec": 3.48,
+      "endSec": 5.08
+    },
+    {
+      "id": "intermediate-075-002",
+      "text": "the Amish.",
+      "startSec": 5.48,
+      "endSec": 6.34
+    },
+    {
+      "id": "intermediate-075-003",
+      "text": "In the heart of America, in the states of Pennsylvania, Ohio, and Indiana, live some people who are not your typical Americans.",
+      "startSec": 7.68,
+      "endSec": 16.38
+    },
+    {
+      "id": "intermediate-075-004",
+      "text": "In order to lead simple lives, they don't use cars.",
+      "startSec": 16.84,
+      "endSec": 20.26
+    },
+    {
+      "id": "intermediate-075-005",
+      "text": "Instead, they drive horse-drawn buggies.",
+      "startSec": 20.64,
+      "endSec": 23.28
+    },
+    {
+      "id": "intermediate-075-006",
+      "text": "They don't use electric lights either, not to mention telephones.",
+      "startSec": 23.64,
+      "endSec": 27.58
+    },
+    {
+      "id": "intermediate-075-007",
+      "text": "They make their own clothing which looks ancient, and to make matters worse, they don't speak English but German among themselves.",
+      "startSec": 27.96,
+      "endSec": 36.08
+    },
+    {
+      "id": "intermediate-075-008",
+      "text": "These people are the Amish.",
+      "startSec": 36.52,
+      "endSec": 38.22
+    },
+    {
+      "id": "intermediate-075-009",
+      "text": "They settled in America almost 300 years ago.",
+      "startSec": 38.44,
+      "endSec": 41.84
+    },
+    {
+      "id": "intermediate-075-010",
+      "text": "Most of them are farmers who stay away from the temptations of the city.",
+      "startSec": 42.32,
+      "endSec": 46.6
+    },
+    {
+      "id": "intermediate-075-011",
+      "text": "As modern life becomes more and more complicated, the Amish way of life seems to make more and more sense.",
+      "startSec": 47.14,
+      "endSec": 53.28
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "6a5bf26684ce8ef76de152bd40e3a7b1cb746f4ed5d406a130402c846291dbc9",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "intermediate-062",
+  "title": "中级 62 · Keep the Change（不用找了）",
+  "category": "intermediate",
+  "lesson": 62,
+  "audioUrl": "/american-english/intermediate-062.mp3",
+  "duration": 53.133,
+  "content": "LESSON 62.\nKEEP THE CHANGE.\nJimmy is at the Boston airport.\nHe hails a taxi.\nWhere to, buddy?\nThe Sheraton Hotel, please.\nOkay.\nIs this your first time in Boston?\nYes.\nWhat's a good place for sightseeing?\nIf you have a lot of time on your hands, you can walk the Freedom Trail.\nI'm kind of strapped for time.\nIn that case, whatever else you do, you must check out the observatory on the 63rd floor of the John Hancock Building.\nIsn't the building all glass?\nThat's right.\nYou can't miss it.\nHere's your hotel.\nThat'll be $17.50, please.\nHere's $20.\nKeep the change.",
+  "cues": [
+    {
+      "id": "intermediate-062-001",
+      "text": "LESSON 62.",
+      "startSec": 3.62,
+      "endSec": 4.92
+    },
+    {
+      "id": "intermediate-062-002",
+      "text": "KEEP THE CHANGE.",
+      "startSec": 5.42,
+      "endSec": 6.58
+    },
+    {
+      "id": "intermediate-062-003",
+      "text": "Jimmy is at the Boston airport.",
+      "startSec": 7.64,
+      "endSec": 10.04
+    },
+    {
+      "id": "intermediate-062-004",
+      "text": "He hails a taxi.",
+      "startSec": 10.42,
+      "endSec": 11.74
+    },
+    {
+      "id": "intermediate-062-005",
+      "text": "Where to, buddy?",
+      "startSec": 13.16,
+      "endSec": 14.16
+    },
+    {
+      "id": "intermediate-062-006",
+      "text": "The Sheraton Hotel, please.",
+      "startSec": 15.14,
+      "endSec": 16.74
+    },
+    {
+      "id": "intermediate-062-007",
+      "text": "Okay.",
+      "startSec": 17.86,
+      "endSec": 18.44
+    },
+    {
+      "id": "intermediate-062-008",
+      "text": "Is this your first time in Boston?",
+      "startSec": 18.82,
+      "endSec": 20.62
+    },
+    {
+      "id": "intermediate-062-009",
+      "text": "Yes.",
+      "startSec": 21.78,
+      "endSec": 22.28
+    },
+    {
+      "id": "intermediate-062-010",
+      "text": "What's a good place for sightseeing?",
+      "startSec": 22.72,
+      "endSec": 24.48
+    },
+    {
+      "id": "intermediate-062-011",
+      "text": "If you have a lot of time on your hands, you can walk the Freedom Trail.",
+      "startSec": 25.38,
+      "endSec": 29.16
+    },
+    {
+      "id": "intermediate-062-012",
+      "text": "I'm kind of strapped for time.",
+      "startSec": 30.16,
+      "endSec": 32.06
+    },
+    {
+      "id": "intermediate-062-013",
+      "text": "In that case, whatever else you do, you must check out the observatory on the 63rd floor of the John Hancock Building.",
+      "startSec": 32.84,
+      "endSec": 39.8
+    },
+    {
+      "id": "intermediate-062-014",
+      "text": "Isn't the building all glass?",
+      "startSec": 40.96,
+      "endSec": 43.04
+    },
+    {
+      "id": "intermediate-062-015",
+      "text": "That's right.",
+      "startSec": 43.52,
+      "endSec": 44.28
+    },
+    {
+      "id": "intermediate-062-016",
+      "text": "You can't miss it.",
+      "startSec": 44.46,
+      "endSec": 45.48
+    },
+    {
+      "id": "intermediate-062-017",
+      "text": "Here's your hotel.",
+      "startSec": 45.94,
+      "endSec": 46.96
+    },
+    {
+      "id": "intermediate-062-018",
+      "text": "That'll be $17.50, please.",
+      "startSec": 47.3,
+      "endSec": 49.46
+    },
+    {
+      "id": "intermediate-062-019",
+      "text": "Here's $20.",
+      "startSec": 50.64,
+      "endSec": 51.82
+    },
+    {
+      "id": "intermediate-062-020",
+      "text": "Keep the change.",
+      "startSec": 51.98,
+      "endSec": 52.9
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "25e6fa10bbf0c4051c2c6270002eb1c7defb336874145a447ea48b3065c6d3f6",
+    "automaticChecksOnly": true
+  }
+}

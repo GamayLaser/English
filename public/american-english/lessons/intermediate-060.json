@@ -1,0 +1,95 @@
+{
+  "id": "intermediate-060",
+  "title": "中级 60 · How to Attract Boys（如何吸引男孩子）",
+  "category": "intermediate",
+  "lesson": 60,
+  "audioUrl": "/american-english/intermediate-060.mp3",
+  "duration": 47.987,
+  "content": "Lesson 60.\nHow to Attract Boys?\nJason is talking to Kate, a classmate he likes very much.\nI don't understand why you dye your hair and wear all kinds of weird clothes, Kate.\nI guess that's how I attract boys.\nYes, but the wrong kind of boys.\nWhat do you mean?\nThe type of guys who go out with you wear earrings and have tattoos on their arms.\nWhat kind of guys do you think I should go out with, then?\nUh, somebody like me, for instance?\nOh, is that so?\nThe day will come when you know I'm right.\nWe'll see.",
+  "cues": [
+    {
+      "id": "intermediate-060-001",
+      "text": "Lesson 60.",
+      "startSec": 3.56,
+      "endSec": 4.72
+    },
+    {
+      "id": "intermediate-060-002",
+      "text": "How to Attract Boys?",
+      "startSec": 5.18,
+      "endSec": 6.82
+    },
+    {
+      "id": "intermediate-060-003",
+      "text": "Jason is talking to Kate, a classmate he likes very much.",
+      "startSec": 8.28,
+      "endSec": 12.6
+    },
+    {
+      "id": "intermediate-060-004",
+      "text": "I don't understand why you dye your hair and wear all kinds of weird clothes, Kate.",
+      "startSec": 13.62,
+      "endSec": 18.72
+    },
+    {
+      "id": "intermediate-060-005",
+      "text": "I guess that's how I attract boys.",
+      "startSec": 19.04,
+      "endSec": 21.42
+    },
+    {
+      "id": "intermediate-060-006",
+      "text": "Yes, but the wrong kind of boys.",
+      "startSec": 21.98,
+      "endSec": 24.64
+    },
+    {
+      "id": "intermediate-060-007",
+      "text": "What do you mean?",
+      "startSec": 24.86,
+      "endSec": 25.96
+    },
+    {
+      "id": "intermediate-060-008",
+      "text": "The type of guys who go out with you wear earrings and have tattoos on their arms.",
+      "startSec": 26.68,
+      "endSec": 31.66
+    },
+    {
+      "id": "intermediate-060-009",
+      "text": "What kind of guys do you think I should go out with, then?",
+      "startSec": 31.86,
+      "endSec": 35.16
+    },
+    {
+      "id": "intermediate-060-010",
+      "text": "Uh, somebody like me, for instance?",
+      "startSec": 35.84,
+      "endSec": 38.9
+    },
+    {
+      "id": "intermediate-060-011",
+      "text": "Oh, is that so?",
+      "startSec": 39.44,
+      "endSec": 41.1
+    },
+    {
+      "id": "intermediate-060-012",
+      "text": "The day will come when you know I'm right.",
+      "startSec": 41.94,
+      "endSec": 44.3
+    },
+    {
+      "id": "intermediate-060-013",
+      "text": "We'll see.",
+      "startSec": 44.56,
+      "endSec": 45.46
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "e9b36994bef5db094ab12f2a879b21423b7e8e5f49fbc6c4b65ddcb2ef0e7022",
+    "automaticChecksOnly": true
+  }
+}

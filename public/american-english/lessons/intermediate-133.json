@@ -1,0 +1,119 @@
+{
+  "id": "intermediate-133",
+  "title": "中级 133 · Smile, Everybody!（大家一起来微笑!）",
+  "category": "intermediate",
+  "lesson": 133,
+  "audioUrl": "/american-english/intermediate-133.mp3",
+  "duration": 59.716,
+  "content": "Lesson 133.\nSmile, everybody!\nWhen you're smiling, the whole world smiles with you.\nThese are the words taken from an old song.\nThese words must have given Tomoji Kondo a bright idea.\nHe started smiling classes.\nNow, they're all over Japan.\nPeople from all walks of life, aged 20 to 83, attend these classes.\nAs you enter the class, you must shout out, Conbalois!\nGood evening, as loudly and cheerfully as possible.\nThen, you're supposed to make direct eye contact and smile as you shake hands with your classmates.\nNo bowing is necessary.\nLaughing is not allowed either.\nAccording to Kondo,\nsmiling immediately makes you feel better.\nSound like a good idea?\nWhy not give it a try?",
+  "cues": [
+    {
+      "id": "intermediate-133-001",
+      "text": "Lesson 133.",
+      "startSec": 3.32,
+      "endSec": 5.48
+    },
+    {
+      "id": "intermediate-133-002",
+      "text": "Smile, everybody!",
+      "startSec": 5.98,
+      "endSec": 7.24
+    },
+    {
+      "id": "intermediate-133-003",
+      "text": "When you're smiling, the whole world smiles with you.",
+      "startSec": 8.46,
+      "endSec": 11.4
+    },
+    {
+      "id": "intermediate-133-004",
+      "text": "These are the words taken from an old song.",
+      "startSec": 12.1,
+      "endSec": 14.5
+    },
+    {
+      "id": "intermediate-133-005",
+      "text": "These words must have given Tomoji Kondo a bright idea.",
+      "startSec": 15.02,
+      "endSec": 18.82
+    },
+    {
+      "id": "intermediate-133-006",
+      "text": "He started smiling classes.",
+      "startSec": 19.36,
+      "endSec": 21.04
+    },
+    {
+      "id": "intermediate-133-007",
+      "text": "Now, they're all over Japan.",
+      "startSec": 21.44,
+      "endSec": 23.64
+    },
+    {
+      "id": "intermediate-133-008",
+      "text": "People from all walks of life, aged 20 to 83, attend these classes.",
+      "startSec": 24.42,
+      "endSec": 29.48
+    },
+    {
+      "id": "intermediate-133-009",
+      "text": "As you enter the class, you must shout out, Conbalois!",
+      "startSec": 29.48,
+      "endSec": 34.64
+    },
+    {
+      "id": "intermediate-133-010",
+      "text": "Good evening, as loudly and cheerfully as possible.",
+      "startSec": 35.3,
+      "endSec": 38.68
+    },
+    {
+      "id": "intermediate-133-011",
+      "text": "Then, you're supposed to make direct eye contact and smile as you shake hands with your classmates.",
+      "startSec": 39.5,
+      "endSec": 45.02
+    },
+    {
+      "id": "intermediate-133-012",
+      "text": "No bowing is necessary.",
+      "startSec": 45.42,
+      "endSec": 46.92
+    },
+    {
+      "id": "intermediate-133-013",
+      "text": "Laughing is not allowed either.",
+      "startSec": 47.44,
+      "endSec": 49.06
+    },
+    {
+      "id": "intermediate-133-014",
+      "text": "According to Kondo,",
+      "startSec": 49.68,
+      "endSec": 50.74
+    },
+    {
+      "id": "intermediate-133-015",
+      "text": "smiling immediately makes you feel better.",
+      "startSec": 51.32,
+      "endSec": 53.7
+    },
+    {
+      "id": "intermediate-133-016",
+      "text": "Sound like a good idea?",
+      "startSec": 54.2,
+      "endSec": 55.44
+    },
+    {
+      "id": "intermediate-133-017",
+      "text": "Why not give it a try?",
+      "startSec": 55.94,
+      "endSec": 57.14
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "896a49d398db70e1e755d8578e55d79c511f2feb17ea86f6635c2a8852963cd7",
+    "automaticChecksOnly": true
+  }
+}

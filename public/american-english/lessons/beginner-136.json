@@ -1,0 +1,107 @@
+{
+  "id": "beginner-136",
+  "title": "初级 136 · Are You Free?（你有空吗？）",
+  "category": "beginner",
+  "lesson": 136,
+  "audioUrl": "/american-english/beginner-136.mp3",
+  "duration": 23.745,
+  "content": "Lesson one.\nHundred.\nAnd thirty.-six.\nAre you free?\nHi, Lisa.\nAre you free this Saturday?\nYes.\nWhy?\nWould you like to go to a party with me?\nOkay.\nWill you pick me up at my place?\nSure.\nIs eight o'clock all right?\nThat'll be fine.\nSee you then.",
+  "cues": [
+    {
+      "id": "beginner-136-001",
+      "text": "Lesson one.",
+      "startSec": 1.94,
+      "endSec": 2.72
+    },
+    {
+      "id": "beginner-136-002",
+      "text": "Hundred.",
+      "startSec": 2.72,
+      "endSec": 3.12
+    },
+    {
+      "id": "beginner-136-003",
+      "text": "And thirty.-six.",
+      "startSec": 3.12,
+      "endSec": 4.0
+    },
+    {
+      "id": "beginner-136-004",
+      "text": "Are you free?",
+      "startSec": 4.5,
+      "endSec": 5.48
+    },
+    {
+      "id": "beginner-136-005",
+      "text": "Hi, Lisa.",
+      "startSec": 6.74,
+      "endSec": 7.68
+    },
+    {
+      "id": "beginner-136-006",
+      "text": "Are you free this Saturday?",
+      "startSec": 8.14,
+      "endSec": 9.76
+    },
+    {
+      "id": "beginner-136-007",
+      "text": "Yes.",
+      "startSec": 9.9,
+      "endSec": 10.4
+    },
+    {
+      "id": "beginner-136-008",
+      "text": "Why?",
+      "startSec": 10.4,
+      "endSec": 10.92
+    },
+    {
+      "id": "beginner-136-009",
+      "text": "Would you like to go to a party with me?",
+      "startSec": 11.26,
+      "endSec": 13.44
+    },
+    {
+      "id": "beginner-136-010",
+      "text": "Okay.",
+      "startSec": 13.9,
+      "endSec": 14.5
+    },
+    {
+      "id": "beginner-136-011",
+      "text": "Will you pick me up at my place?",
+      "startSec": 14.7,
+      "endSec": 16.82
+    },
+    {
+      "id": "beginner-136-012",
+      "text": "Sure.",
+      "startSec": 17.06,
+      "endSec": 17.6
+    },
+    {
+      "id": "beginner-136-013",
+      "text": "Is eight o'clock all right?",
+      "startSec": 17.88,
+      "endSec": 19.34
+    },
+    {
+      "id": "beginner-136-014",
+      "text": "That'll be fine.",
+      "startSec": 19.54,
+      "endSec": 20.64
+    },
+    {
+      "id": "beginner-136-015",
+      "text": "See you then.",
+      "startSec": 20.88,
+      "endSec": 21.64
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "e3398c014704c2fa874e0ba563ca4475dda20e5351180191e7a3c65b16abbf87",
+    "automaticChecksOnly": true
+  }
+}

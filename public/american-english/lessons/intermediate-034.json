@@ -1,0 +1,113 @@
+{
+  "id": "intermediate-034",
+  "title": "中级 34 · A Lifesaving Kiss（救命的一吻）",
+  "category": "intermediate",
+  "lesson": 34,
+  "audioUrl": "/american-english/intermediate-034.mp3",
+  "duration": 53.29,
+  "content": "Lesson 34.\nA Life-Saving Kiss.\nTonya is a beautiful lifeguard.\nShe has just saved Marvin from drowning in the ocean.\nI feel a little groggy.\nThat's natural.\nYou nearly drowned a minute ago.\nYou saved my life.\nYou're my savior.\nDon't get too excited.\nA minute ago you weren't breathing, and I had to give you CPR.\nOh, I wish I could remember that mouth-to-mouth resuscitation with such a beautiful woman as you.\nTake it easy, okay?\nOh wait.\nI feel faint again.\nNice try, buddy, but don't even dream about it.",
+  "cues": [
+    {
+      "id": "intermediate-034-001",
+      "text": "Lesson 34.",
+      "startSec": 3.38,
+      "endSec": 4.7
+    },
+    {
+      "id": "intermediate-034-002",
+      "text": "A Life-Saving Kiss.",
+      "startSec": 5.1,
+      "endSec": 6.62
+    },
+    {
+      "id": "intermediate-034-003",
+      "text": "Tonya is a beautiful lifeguard.",
+      "startSec": 7.78,
+      "endSec": 10.22
+    },
+    {
+      "id": "intermediate-034-004",
+      "text": "She has just saved Marvin from drowning in the ocean.",
+      "startSec": 10.58,
+      "endSec": 13.8
+    },
+    {
+      "id": "intermediate-034-005",
+      "text": "I feel a little groggy.",
+      "startSec": 16.68,
+      "endSec": 18.5
+    },
+    {
+      "id": "intermediate-034-006",
+      "text": "That's natural.",
+      "startSec": 18.84,
+      "endSec": 20.0
+    },
+    {
+      "id": "intermediate-034-007",
+      "text": "You nearly drowned a minute ago.",
+      "startSec": 20.24,
+      "endSec": 22.42
+    },
+    {
+      "id": "intermediate-034-008",
+      "text": "You saved my life.",
+      "startSec": 23.84,
+      "endSec": 25.2
+    },
+    {
+      "id": "intermediate-034-009",
+      "text": "You're my savior.",
+      "startSec": 25.5,
+      "endSec": 26.66
+    },
+    {
+      "id": "intermediate-034-010",
+      "text": "Don't get too excited.",
+      "startSec": 26.94,
+      "endSec": 28.48
+    },
+    {
+      "id": "intermediate-034-011",
+      "text": "A minute ago you weren't breathing, and I had to give you CPR.",
+      "startSec": 28.8,
+      "endSec": 33.16
+    },
+    {
+      "id": "intermediate-034-012",
+      "text": "Oh, I wish I could remember that mouth-to-mouth resuscitation with such a beautiful woman as you.",
+      "startSec": 34.04,
+      "endSec": 41.26
+    },
+    {
+      "id": "intermediate-034-013",
+      "text": "Take it easy, okay?",
+      "startSec": 41.68,
+      "endSec": 43.68
+    },
+    {
+      "id": "intermediate-034-014",
+      "text": "Oh wait.",
+      "startSec": 44.52,
+      "endSec": 45.24
+    },
+    {
+      "id": "intermediate-034-015",
+      "text": "I feel faint again.",
+      "startSec": 45.9,
+      "endSec": 47.34
+    },
+    {
+      "id": "intermediate-034-016",
+      "text": "Nice try, buddy, but don't even dream about it.",
+      "startSec": 47.68,
+      "endSec": 51.02
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "4ed666e330ca39205e77c51141ea3fbd37079a02fef887885af3a8066a9833a0",
+    "automaticChecksOnly": true
+  }
+}

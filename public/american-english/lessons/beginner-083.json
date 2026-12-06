@@ -1,0 +1,59 @@
+{
+  "id": "beginner-083",
+  "title": "初级 83 · A Nice Person（大好人）",
+  "category": "beginner",
+  "lesson": 83,
+  "audioUrl": "/american-english/beginner-083.mp3",
+  "duration": 28.343,
+  "content": "Lesson 83.\nA nice person.\nShelly doesn't like people who are unreliable.\nShe especially doesn't like people who tell lies.\nOn the other hand, she likes people who are humorous and honest.\nShe really likes people that are easy going and sincere.\nHowever, regardless of whom she likes or dislikes, she is nice to everyone.",
+  "cues": [
+    {
+      "id": "beginner-083-001",
+      "text": "Lesson 83.",
+      "startSec": 1.56,
+      "endSec": 2.8
+    },
+    {
+      "id": "beginner-083-002",
+      "text": "A nice person.",
+      "startSec": 3.12,
+      "endSec": 4.26
+    },
+    {
+      "id": "beginner-083-003",
+      "text": "Shelly doesn't like people who are unreliable.",
+      "startSec": 5.22,
+      "endSec": 7.9
+    },
+    {
+      "id": "beginner-083-004",
+      "text": "She especially doesn't like people who tell lies.",
+      "startSec": 8.48,
+      "endSec": 11.28
+    },
+    {
+      "id": "beginner-083-005",
+      "text": "On the other hand, she likes people who are humorous and honest.",
+      "startSec": 11.96,
+      "endSec": 16.06
+    },
+    {
+      "id": "beginner-083-006",
+      "text": "She really likes people that are easy going and sincere.",
+      "startSec": 16.74,
+      "endSec": 20.26
+    },
+    {
+      "id": "beginner-083-007",
+      "text": "However, regardless of whom she likes or dislikes, she is nice to everyone.",
+      "startSec": 20.9,
+      "endSec": 26.32
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "5cf9cc9a09ee50c10a44ffa66ab4f537fea8a934a21b22df6ad0386faedfad8d",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "beginner-108",
+  "title": "初级 108 · Slow Down（慢下来）",
+  "category": "beginner",
+  "lesson": 108,
+  "audioUrl": "/american-english/beginner-108.mp3",
+  "duration": 17.476,
+  "content": "Lesson 108.\nSlow down.\nSlow down, Carl.\nI can't keep up with you.\nYou walk as slow as a snail.\nHow do you keep so fit?\nI work out as often as I can.",
+  "cues": [
+    {
+      "id": "beginner-108-001",
+      "text": "Lesson 108.",
+      "startSec": 1.82,
+      "endSec": 3.4
+    },
+    {
+      "id": "beginner-108-002",
+      "text": "Slow down.",
+      "startSec": 3.7,
+      "endSec": 4.92
+    },
+    {
+      "id": "beginner-108-003",
+      "text": "Slow down, Carl.",
+      "startSec": 5.34,
+      "endSec": 6.6
+    },
+    {
+      "id": "beginner-108-004",
+      "text": "I can't keep up with you.",
+      "startSec": 6.62,
+      "endSec": 8.14
+    },
+    {
+      "id": "beginner-108-005",
+      "text": "You walk as slow as a snail.",
+      "startSec": 8.54,
+      "endSec": 10.76
+    },
+    {
+      "id": "beginner-108-006",
+      "text": "How do you keep so fit?",
+      "startSec": 11.16,
+      "endSec": 12.82
+    },
+    {
+      "id": "beginner-108-007",
+      "text": "I work out as often as I can.",
+      "startSec": 13.14,
+      "endSec": 15.18
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "d90e26d0ef28a1642cf8cdcf37dd510261c3a7d8f6205121367dbb59a10313ad",
+    "automaticChecksOnly": true
+  }
+}

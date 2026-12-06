@@ -1,0 +1,71 @@
+{
+  "id": "beginner-072",
+  "title": "初级 72 · Remember to Wash（别忘了漱洗）",
+  "category": "beginner",
+  "lesson": 72,
+  "audioUrl": "/american-english/beginner-072.mp3",
+  "duration": 22.387,
+  "content": "Lesson 72.\nRemember to wash.\nDon't forget to brush your teeth before you go to bed.\nYes, Mom.\nAnd remember to wash your hands before meals.\nYes, Mom.\nAnything else?\nYes.\nRemind me to tell your sister the same thing.",
+  "cues": [
+    {
+      "id": "beginner-072-001",
+      "text": "Lesson 72.",
+      "startSec": 0.86,
+      "endSec": 2.32
+    },
+    {
+      "id": "beginner-072-002",
+      "text": "Remember to wash.",
+      "startSec": 2.68,
+      "endSec": 4.1
+    },
+    {
+      "id": "beginner-072-003",
+      "text": "Don't forget to brush your teeth before you go to bed.",
+      "startSec": 5.12,
+      "endSec": 8.82
+    },
+    {
+      "id": "beginner-072-004",
+      "text": "Yes, Mom.",
+      "startSec": 9.04,
+      "endSec": 9.92
+    },
+    {
+      "id": "beginner-072-005",
+      "text": "And remember to wash your hands before meals.",
+      "startSec": 10.38,
+      "endSec": 13.58
+    },
+    {
+      "id": "beginner-072-006",
+      "text": "Yes, Mom.",
+      "startSec": 14.0,
+      "endSec": 14.82
+    },
+    {
+      "id": "beginner-072-007",
+      "text": "Anything else?",
+      "startSec": 15.18,
+      "endSec": 16.1
+    },
+    {
+      "id": "beginner-072-008",
+      "text": "Yes.",
+      "startSec": 16.4,
+      "endSec": 16.92
+    },
+    {
+      "id": "beginner-072-009",
+      "text": "Remind me to tell your sister the same thing.",
+      "startSec": 17.2,
+      "endSec": 20.18
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "5d9de2ee08c9abeb9fdb252015860a7709186123287a908e4d269f30fbe07dc2",
+    "automaticChecksOnly": true
+  }
+}

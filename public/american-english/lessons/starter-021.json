@@ -1,0 +1,125 @@
+{
+  "id": "starter-021",
+  "title": "入门 21 · Changing Money（换钱）",
+  "category": "starter",
+  "lesson": 21,
+  "audioUrl": "/american-english/starter-021.mp3",
+  "duration": 53.838,
+  "content": "Lesson 21.\nChanging money.\nPart a.\nI would like to cash these travelers checks please.\nHow much do you have?\n500 US dollars.\nDo you have any identification?\nWill my passport do?\nThat'll be fine.\nPart B.\nWhat's the exchange rate for US dollars please?\nWhich currency do you want to change your money into?\nHong Kong dollars please.\nIt's seven point eight nine Hong Kong dollars to one US dollar.\nCan you change 100 US dollars?\nHow do you want your money?\nSeven hundreds, eight tens, and the rest in change, please.\nNo problem.",
+  "cues": [
+    {
+      "id": "starter-021-001",
+      "text": "Lesson 21.",
+      "startSec": 1.68,
+      "endSec": 3.1
+    },
+    {
+      "id": "starter-021-002",
+      "text": "Changing money.",
+      "startSec": 3.42,
+      "endSec": 4.46
+    },
+    {
+      "id": "starter-021-003",
+      "text": "Part a.",
+      "startSec": 4.98,
+      "endSec": 5.78
+    },
+    {
+      "id": "starter-021-004",
+      "text": "I would like to cash these travelers checks please.",
+      "startSec": 8.14,
+      "endSec": 11.0
+    },
+    {
+      "id": "starter-021-005",
+      "text": "How much do you have?",
+      "startSec": 11.46,
+      "endSec": 12.84
+    },
+    {
+      "id": "starter-021-006",
+      "text": "500 US dollars.",
+      "startSec": 13.1,
+      "endSec": 14.98
+    },
+    {
+      "id": "starter-021-007",
+      "text": "Do you have any identification?",
+      "startSec": 15.36,
+      "endSec": 17.58
+    },
+    {
+      "id": "starter-021-008",
+      "text": "Will my passport do?",
+      "startSec": 17.9,
+      "endSec": 19.36
+    },
+    {
+      "id": "starter-021-009",
+      "text": "That'll be fine.",
+      "startSec": 19.8,
+      "endSec": 20.9
+    },
+    {
+      "id": "starter-021-010",
+      "text": "Part B.",
+      "startSec": 23.18,
+      "endSec": 23.84
+    },
+    {
+      "id": "starter-021-011",
+      "text": "What's the exchange rate for US dollars please?",
+      "startSec": 25.94,
+      "endSec": 28.96
+    },
+    {
+      "id": "starter-021-012",
+      "text": "Which currency do you want to change your money into?",
+      "startSec": 29.64,
+      "endSec": 32.78
+    },
+    {
+      "id": "starter-021-013",
+      "text": "Hong Kong dollars please.",
+      "startSec": 33.28,
+      "endSec": 35.04
+    },
+    {
+      "id": "starter-021-014",
+      "text": "It's seven point eight nine Hong Kong dollars to one US dollar.",
+      "startSec": 35.62,
+      "endSec": 40.52
+    },
+    {
+      "id": "starter-021-015",
+      "text": "Can you change 100 US dollars?",
+      "startSec": 40.92,
+      "endSec": 43.62
+    },
+    {
+      "id": "starter-021-016",
+      "text": "How do you want your money?",
+      "startSec": 44.18,
+      "endSec": 45.44
+    },
+    {
+      "id": "starter-021-017",
+      "text": "Seven hundreds, eight tens, and the rest in change, please.",
+      "startSec": 46.0,
+      "endSec": 50.16
+    },
+    {
+      "id": "starter-021-018",
+      "text": "No problem.",
+      "startSec": 50.4,
+      "endSec": 51.52
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "795d1e208fa908a8039e1b472e2745c7d0031e54eabbcc33b7430bc07120ed5d",
+    "automaticChecksOnly": true
+  }
+}

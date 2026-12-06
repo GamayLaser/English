@@ -1,0 +1,59 @@
+{
+  "id": "beginner-032",
+  "title": "初级 32 · Coins for the Phone（打投币电话）",
+  "category": "beginner",
+  "lesson": 32,
+  "audioUrl": "/american-english/beginner-032.mp3",
+  "duration": 17.868,
+  "content": "Lesson 32, coins for the phone.\nHi Connie, do you have any change?\nWhat for?\nI want some coins for the pay phone.\nI see, here you are.\nThank you.\nYou're welcome.",
+  "cues": [
+    {
+      "id": "beginner-032-001",
+      "text": "Lesson 32, coins for the phone.",
+      "startSec": 0.68,
+      "endSec": 3.86
+    },
+    {
+      "id": "beginner-032-002",
+      "text": "Hi Connie, do you have any change?",
+      "startSec": 5.4,
+      "endSec": 8.2
+    },
+    {
+      "id": "beginner-032-003",
+      "text": "What for?",
+      "startSec": 8.38,
+      "endSec": 9.14
+    },
+    {
+      "id": "beginner-032-004",
+      "text": "I want some coins for the pay phone.",
+      "startSec": 9.8,
+      "endSec": 11.94
+    },
+    {
+      "id": "beginner-032-005",
+      "text": "I see, here you are.",
+      "startSec": 12.18,
+      "endSec": 13.78
+    },
+    {
+      "id": "beginner-032-006",
+      "text": "Thank you.",
+      "startSec": 13.9,
+      "endSec": 14.6
+    },
+    {
+      "id": "beginner-032-007",
+      "text": "You're welcome.",
+      "startSec": 14.74,
+      "endSec": 15.6
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "332fe06a5cfc01d6c21fe60f354fc6a323d90b86676364196d1031997fc1ebdb",
+    "automaticChecksOnly": true
+  }
+}

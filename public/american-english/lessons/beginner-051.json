@@ -1,0 +1,77 @@
+{
+  "id": "beginner-051",
+  "title": "初级 51 · My Girlfriend（我的女友）",
+  "category": "beginner",
+  "lesson": 51,
+  "audioUrl": "/american-english/beginner-051.mp3",
+  "duration": 33.933,
+  "content": "Lesson 51 My Girlfriend\nMy girlfriend always complains.\nAccording to her, I should be more ambitious.\nI should work harder and earn more money.\nShe also thinks I should live in a bigger and nicer apartment.\nIn a way, she's right.\nHowever, she should be more considerate and less critical.\nAfter all, I am trying my best.\nBesides,\nmoney isn't everything.",
+  "cues": [
+    {
+      "id": "beginner-051-001",
+      "text": "Lesson 51 My Girlfriend",
+      "startSec": 1.34,
+      "endSec": 3.92
+    },
+    {
+      "id": "beginner-051-002",
+      "text": "My girlfriend always complains.",
+      "startSec": 4.82,
+      "endSec": 7.36
+    },
+    {
+      "id": "beginner-051-003",
+      "text": "According to her, I should be more ambitious.",
+      "startSec": 7.86,
+      "endSec": 10.88
+    },
+    {
+      "id": "beginner-051-004",
+      "text": "I should work harder and earn more money.",
+      "startSec": 11.52,
+      "endSec": 14.12
+    },
+    {
+      "id": "beginner-051-005",
+      "text": "She also thinks I should live in a bigger and nicer apartment.",
+      "startSec": 14.6,
+      "endSec": 18.22
+    },
+    {
+      "id": "beginner-051-006",
+      "text": "In a way, she's right.",
+      "startSec": 19.06,
+      "endSec": 20.86
+    },
+    {
+      "id": "beginner-051-007",
+      "text": "However, she should be more considerate and less critical.",
+      "startSec": 21.54,
+      "endSec": 25.44
+    },
+    {
+      "id": "beginner-051-008",
+      "text": "After all, I am trying my best.",
+      "startSec": 26.1,
+      "endSec": 28.62
+    },
+    {
+      "id": "beginner-051-009",
+      "text": "Besides,",
+      "startSec": 28.62,
+      "endSec": 29.92
+    },
+    {
+      "id": "beginner-051-010",
+      "text": "money isn't everything.",
+      "startSec": 30.3,
+      "endSec": 31.58
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "d894ed68412f40cda84ef439e64f88bf60007f47a3c6d1d8eacffa44b035688c",
+    "automaticChecksOnly": true
+  }
+}

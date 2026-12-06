@@ -1,0 +1,101 @@
+{
+  "id": "beginner-021",
+  "title": "初级 21 · I Don't Know Anyone（我谁都不认识）",
+  "category": "beginner",
+  "lesson": 21,
+  "audioUrl": "/american-english/beginner-021.mp3",
+  "duration": 34.795,
+  "content": "Lesson 21.\nI don't know anyone.\nI don't know anyone at this party.\nThere's a strange man.\nHe has a big nose and small ears.\nI don't know him.\nThere are two women.\nThey're wearing glasses.\nI don't know them either.\nThere is a cute young girl.\nShe has long hair and fair skin.\nShe's dancing with someone.\nI like her.\nBut everyone else does too.",
+  "cues": [
+    {
+      "id": "beginner-021-001",
+      "text": "Lesson 21.",
+      "startSec": 1.24,
+      "endSec": 2.5
+    },
+    {
+      "id": "beginner-021-002",
+      "text": "I don't know anyone.",
+      "startSec": 3.1,
+      "endSec": 4.56
+    },
+    {
+      "id": "beginner-021-003",
+      "text": "I don't know anyone at this party.",
+      "startSec": 5.64,
+      "endSec": 7.76
+    },
+    {
+      "id": "beginner-021-004",
+      "text": "There's a strange man.",
+      "startSec": 8.58,
+      "endSec": 9.82
+    },
+    {
+      "id": "beginner-021-005",
+      "text": "He has a big nose and small ears.",
+      "startSec": 10.52,
+      "endSec": 12.94
+    },
+    {
+      "id": "beginner-021-006",
+      "text": "I don't know him.",
+      "startSec": 13.72,
+      "endSec": 14.64
+    },
+    {
+      "id": "beginner-021-007",
+      "text": "There are two women.",
+      "startSec": 15.38,
+      "endSec": 16.6
+    },
+    {
+      "id": "beginner-021-008",
+      "text": "They're wearing glasses.",
+      "startSec": 17.38,
+      "endSec": 18.82
+    },
+    {
+      "id": "beginner-021-009",
+      "text": "I don't know them either.",
+      "startSec": 19.62,
+      "endSec": 20.98
+    },
+    {
+      "id": "beginner-021-010",
+      "text": "There is a cute young girl.",
+      "startSec": 21.86,
+      "endSec": 23.44
+    },
+    {
+      "id": "beginner-021-011",
+      "text": "She has long hair and fair skin.",
+      "startSec": 23.98,
+      "endSec": 26.24
+    },
+    {
+      "id": "beginner-021-012",
+      "text": "She's dancing with someone.",
+      "startSec": 26.86,
+      "endSec": 28.36
+    },
+    {
+      "id": "beginner-021-013",
+      "text": "I like her.",
+      "startSec": 29.16,
+      "endSec": 29.96
+    },
+    {
+      "id": "beginner-021-014",
+      "text": "But everyone else does too.",
+      "startSec": 30.52,
+      "endSec": 32.62
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "316c0b6b56647f8f64c803ab7f09a7bc1b40bc2d8e8e92653e8fed855ecbbda0",
+    "automaticChecksOnly": true
+  }
+}

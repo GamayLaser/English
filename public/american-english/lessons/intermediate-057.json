@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-057",
+  "title": "中级 57 · New Asian Generation（亚洲新生代）",
+  "category": "intermediate",
+  "lesson": 57,
+  "audioUrl": "/american-english/intermediate-057.mp3",
+  "duration": 53.029,
+  "content": "Lesson 57,\nNew Asian Generation.\nIn the past, the children of Asia had very few choices.\nA son would usually follow in his father's footsteps and do the same kind of job as his father.\nBut now, young people have higher education, which opens doors to new kinds of jobs.\nTV exposes kids to new ideas from other countries.\nSo, the younger generation of Asians are doing things their parents never dreamed of.\nThey're investing in stocks or dyeing their hair purple.\nUnfortunately, some are also getting into trouble with sex and drugs.\nAsian parents whose children are doing all this do have a reason to be worried.",
+  "cues": [
+    {
+      "id": "intermediate-057-001",
+      "text": "Lesson 57,",
+      "startSec": 3.78,
+      "endSec": 5.26
+    },
+    {
+      "id": "intermediate-057-002",
+      "text": "New Asian Generation.",
+      "startSec": 5.64,
+      "endSec": 7.68
+    },
+    {
+      "id": "intermediate-057-003",
+      "text": "In the past, the children of Asia had very few choices.",
+      "startSec": 8.94,
+      "endSec": 13.02
+    },
+    {
+      "id": "intermediate-057-004",
+      "text": "A son would usually follow in his father's footsteps and do the same kind of job as his father.",
+      "startSec": 13.44,
+      "endSec": 19.58
+    },
+    {
+      "id": "intermediate-057-005",
+      "text": "But now, young people have higher education, which opens doors to new kinds of jobs.",
+      "startSec": 20.02,
+      "endSec": 25.94
+    },
+    {
+      "id": "intermediate-057-006",
+      "text": "TV exposes kids to new ideas from other countries.",
+      "startSec": 26.4,
+      "endSec": 30.02
+    },
+    {
+      "id": "intermediate-057-007",
+      "text": "So, the younger generation of Asians are doing things their parents never dreamed of.",
+      "startSec": 30.02,
+      "endSec": 36.16
+    },
+    {
+      "id": "intermediate-057-008",
+      "text": "They're investing in stocks or dyeing their hair purple.",
+      "startSec": 36.58,
+      "endSec": 40.02
+    },
+    {
+      "id": "intermediate-057-009",
+      "text": "Unfortunately, some are also getting into trouble with sex and drugs.",
+      "startSec": 40.52,
+      "endSec": 45.38
+    },
+    {
+      "id": "intermediate-057-010",
+      "text": "Asian parents whose children are doing all this do have a reason to be worried.",
+      "startSec": 45.82,
+      "endSec": 50.7
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "18dffff145386d0d4f965c330fba99d5d6dd76bb8ca8c2417cc198daeaf6db30",
+    "automaticChecksOnly": true
+  }
+}

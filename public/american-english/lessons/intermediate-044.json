@@ -1,0 +1,137 @@
+{
+  "id": "intermediate-044",
+  "title": "中级 44 · Better Off with E-mail?（电子邮件会更好?）",
+  "category": "intermediate",
+  "lesson": 44,
+  "audioUrl": "/american-english/intermediate-044.mp3",
+  "duration": 56.999,
+  "content": "Lesson 44.\nBetter off with email?\nSteve is chatting with his sister, Diana.\nGee, Diana.\nYou're always at home.\nDon't you have any friends to go out with?\nSure I do.\nBut all my friends are either out shopping or they're boring.\nAnd you know I hate shopping.\nGet a boyfriend.\nI'm sure you won't be bored then.\nActually, I want to meet some interesting guys, but I don't know how to.\nWhy don't you try email?\nYou might get lucky.\nI don't think so.\nBesides, dating through email is neither personal nor romantic.\nWhy don't you introduce me to some of your friends?\nWhy didn't I think of that?\nHow about my best friend Fred?\nUm, maybe I'll be better off with email.",
+  "cues": [
+    {
+      "id": "intermediate-044-001",
+      "text": "Lesson 44.",
+      "startSec": 3.86,
+      "endSec": 5.18
+    },
+    {
+      "id": "intermediate-044-002",
+      "text": "Better off with email?",
+      "startSec": 5.56,
+      "endSec": 7.24
+    },
+    {
+      "id": "intermediate-044-003",
+      "text": "Steve is chatting with his sister, Diana.",
+      "startSec": 8.4,
+      "endSec": 11.08
+    },
+    {
+      "id": "intermediate-044-004",
+      "text": "Gee, Diana.",
+      "startSec": 11.84,
+      "endSec": 12.96
+    },
+    {
+      "id": "intermediate-044-005",
+      "text": "You're always at home.",
+      "startSec": 12.96,
+      "endSec": 14.16
+    },
+    {
+      "id": "intermediate-044-006",
+      "text": "Don't you have any friends to go out with?",
+      "startSec": 14.36,
+      "endSec": 16.48
+    },
+    {
+      "id": "intermediate-044-007",
+      "text": "Sure I do.",
+      "startSec": 16.7,
+      "endSec": 17.8
+    },
+    {
+      "id": "intermediate-044-008",
+      "text": "But all my friends are either out shopping or they're boring.",
+      "startSec": 18.04,
+      "endSec": 21.92
+    },
+    {
+      "id": "intermediate-044-009",
+      "text": "And you know I hate shopping.",
+      "startSec": 22.22,
+      "endSec": 24.12
+    },
+    {
+      "id": "intermediate-044-010",
+      "text": "Get a boyfriend.",
+      "startSec": 24.56,
+      "endSec": 25.59
+    },
+    {
+      "id": "intermediate-044-011",
+      "text": "I'm sure you won't be bored then.",
+      "startSec": 25.59,
+      "endSec": 27.56
+    },
+    {
+      "id": "intermediate-044-012",
+      "text": "Actually, I want to meet some interesting guys, but I don't know how to.",
+      "startSec": 28.02,
+      "endSec": 32.66
+    },
+    {
+      "id": "intermediate-044-013",
+      "text": "Why don't you try email?",
+      "startSec": 32.66,
+      "endSec": 34.84
+    },
+    {
+      "id": "intermediate-044-014",
+      "text": "You might get lucky.",
+      "startSec": 35.22,
+      "endSec": 36.3
+    },
+    {
+      "id": "intermediate-044-015",
+      "text": "I don't think so.",
+      "startSec": 36.58,
+      "endSec": 37.78
+    },
+    {
+      "id": "intermediate-044-016",
+      "text": "Besides, dating through email is neither personal nor romantic.",
+      "startSec": 38.08,
+      "endSec": 42.86
+    },
+    {
+      "id": "intermediate-044-017",
+      "text": "Why don't you introduce me to some of your friends?",
+      "startSec": 43.36,
+      "endSec": 46.16
+    },
+    {
+      "id": "intermediate-044-018",
+      "text": "Why didn't I think of that?",
+      "startSec": 46.88,
+      "endSec": 48.54
+    },
+    {
+      "id": "intermediate-044-019",
+      "text": "How about my best friend Fred?",
+      "startSec": 49.1,
+      "endSec": 50.86
+    },
+    {
+      "id": "intermediate-044-020",
+      "text": "Um, maybe I'll be better off with email.",
+      "startSec": 51.46,
+      "endSec": 54.54
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "2be318f600f1d2230de102bac54816e211de2876384ff0fbe309ba1121ec25d5",
+    "automaticChecksOnly": true
+  }
+}

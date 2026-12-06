@@ -1,0 +1,65 @@
+{
+  "id": "beginner-131",
+  "title": "初级 131 · If I Were a Millionaire（假如我是百万富翁）",
+  "category": "beginner",
+  "lesson": 131,
+  "audioUrl": "/american-english/beginner-131.mp3",
+  "duration": 35.03,
+  "content": "Lesson 131.\nIf I were a millionaire.\nWhat would you do if you were a millionaire?\nMany people would buy a house or travel the world.\nAs for me, I would start a school.\nIf I had a school, I would be able to educate many children and teach them right from wrong.\nAnyone will tell you that children are a country's future.\nIf my dream comes true, I will be very happy because I will be doing my country a good service.",
+  "cues": [
+    {
+      "id": "beginner-131-001",
+      "text": "Lesson 131.",
+      "startSec": 1.56,
+      "endSec": 3.76
+    },
+    {
+      "id": "beginner-131-002",
+      "text": "If I were a millionaire.",
+      "startSec": 4.28,
+      "endSec": 5.94
+    },
+    {
+      "id": "beginner-131-003",
+      "text": "What would you do if you were a millionaire?",
+      "startSec": 6.44,
+      "endSec": 9.3
+    },
+    {
+      "id": "beginner-131-004",
+      "text": "Many people would buy a house or travel the world.",
+      "startSec": 9.88,
+      "endSec": 12.92
+    },
+    {
+      "id": "beginner-131-005",
+      "text": "As for me, I would start a school.",
+      "startSec": 13.5,
+      "endSec": 15.74
+    },
+    {
+      "id": "beginner-131-006",
+      "text": "If I had a school, I would be able to educate many children and teach them right from wrong.",
+      "startSec": 16.26,
+      "endSec": 22.0
+    },
+    {
+      "id": "beginner-131-007",
+      "text": "Anyone will tell you that children are a country's future.",
+      "startSec": 22.64,
+      "endSec": 25.825
+    },
+    {
+      "id": "beginner-131-008",
+      "text": "If my dream comes true, I will be very happy because I will be doing my country a good service.",
+      "startSec": 25.825,
+      "endSec": 32.73
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "a01bf9981ccea564119317bbb3476a5c03425da9591a4b1c49535f615228cbe9",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "id": "starter-014",
+  "title": "入门 14 · At the Clothing Store（在服装店）",
+  "category": "starter",
+  "lesson": 14,
+  "audioUrl": "/american-english/starter-014.mp3",
+  "duration": 48.3,
+  "content": "Lesson 14.\nAt the clothing store.\nPart A.\nCan I have a look at that jacket, please?\nWhat size do you wear?\nExtra large.\nHere you are.\nCan I try it on?\nSure, go ahead.\nPart B.\nMay I help you?\nYes, please.\nI'm looking for a necktie.\nAny special brand?\nNo, just something simple and not too expensive.\nHow about this one?\nThat's fine.\nHow much is it?\nIt's only ten US dollars and it's on sale.\nOkay, I'll take it.\nThanks.",
+  "cues": [
+    {
+      "id": "starter-014-001",
+      "text": "Lesson 14.",
+      "startSec": 1.74,
+      "endSec": 2.98
+    },
+    {
+      "id": "starter-014-002",
+      "text": "At the clothing store.",
+      "startSec": 3.48,
+      "endSec": 5.04
+    },
+    {
+      "id": "starter-014-003",
+      "text": "Part A.",
+      "startSec": 5.52,
+      "endSec": 6.48
+    },
+    {
+      "id": "starter-014-004",
+      "text": "Can I have a look at that jacket, please?",
+      "startSec": 9.0,
+      "endSec": 11.38
+    },
+    {
+      "id": "starter-014-005",
+      "text": "What size do you wear?",
+      "startSec": 11.76,
+      "endSec": 13.1
+    },
+    {
+      "id": "starter-014-006",
+      "text": "Extra large.",
+      "startSec": 13.52,
+      "endSec": 14.54
+    },
+    {
+      "id": "starter-014-007",
+      "text": "Here you are.",
+      "startSec": 14.72,
+      "endSec": 15.64
+    },
+    {
+      "id": "starter-014-008",
+      "text": "Can I try it on?",
+      "startSec": 15.96,
+      "endSec": 17.34
+    },
+    {
+      "id": "starter-014-009",
+      "text": "Sure, go ahead.",
+      "startSec": 17.64,
+      "endSec": 19.08
+    },
+    {
+      "id": "starter-014-010",
+      "text": "Part B.",
+      "startSec": 22.28,
+      "endSec": 23.28
+    },
+    {
+      "id": "starter-014-011",
+      "text": "May I help you?",
+      "startSec": 23.86,
+      "endSec": 24.74
+    },
+    {
+      "id": "starter-014-012",
+      "text": "Yes, please.",
+      "startSec": 25.1,
+      "endSec": 25.92
+    },
+    {
+      "id": "starter-014-013",
+      "text": "I'm looking for a necktie.",
+      "startSec": 26.04,
+      "endSec": 28.08
+    },
+    {
+      "id": "starter-014-014",
+      "text": "Any special brand?",
+      "startSec": 28.68,
+      "endSec": 30.04
+    },
+    {
+      "id": "starter-014-015",
+      "text": "No, just something simple and not too expensive.",
+      "startSec": 30.64,
+      "endSec": 34.2
+    },
+    {
+      "id": "starter-014-016",
+      "text": "How about this one?",
+      "startSec": 34.2,
+      "endSec": 36.22
+    },
+    {
+      "id": "starter-014-017",
+      "text": "That's fine.",
+      "startSec": 36.68,
+      "endSec": 37.52
+    },
+    {
+      "id": "starter-014-018",
+      "text": "How much is it?",
+      "startSec": 37.72,
+      "endSec": 38.74
+    },
+    {
+      "id": "starter-014-019",
+      "text": "It's only ten US dollars and it's on sale.",
+      "startSec": 39.18,
+      "endSec": 43.24
+    },
+    {
+      "id": "starter-014-020",
+      "text": "Okay, I'll take it.",
+      "startSec": 43.92,
+      "endSec": 45.4
+    },
+    {
+      "id": "starter-014-021",
+      "text": "Thanks.",
+      "startSec": 45.4,
+      "endSec": 45.9
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "434869c3f389db17ca9939e390566d42dd91c02d6f5d5ad210c4fee30b5c3bf4",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-137",
+  "title": "中级 137 · Going to the Barber's（上理发厅）",
+  "category": "intermediate",
+  "lesson": 137,
+  "audioUrl": "/american-english/intermediate-137.mp3",
+  "duration": 58.358,
+  "content": "Lesson 1 37 going to the barbers in\nThe old days going to the barbers was as simple as ABC you sit down the barber cuts your hair you pay you leave And that's it\nNowadays the hairstylist will ask you how you would like your hair done How on earth do I know I'm no barber, so what do I do?\nI go to the same guy all the time as soon as he sees me.\nHe says same as before I I reply with a smile, yes please.\nIn 20 minutes the job is done.\nFor those of you who don't know what to say to the barber, just remember the two S's, short and simple.\nWhen I was abroad it always worked.\nDon't forget to give the barber a tip before you leave though, it's their custom.\nIf you don't, make sure you don't go back or you might get something else curd as well.",
+  "cues": [
+    {
+      "id": "intermediate-137-001",
+      "text": "Lesson 1 37 going to the barbers in",
+      "startSec": 4.22,
+      "endSec": 7.6
+    },
+    {
+      "id": "intermediate-137-002",
+      "text": "The old days going to the barbers was as simple as ABC you sit down the barber cuts your hair you pay you leave And that's it",
+      "startSec": 8.5,
+      "endSec": 17.2
+    },
+    {
+      "id": "intermediate-137-003",
+      "text": "Nowadays the hairstylist will ask you how you would like your hair done How on earth do I know I'm no barber, so what do I do?",
+      "startSec": 18.06,
+      "endSec": 26.64
+    },
+    {
+      "id": "intermediate-137-004",
+      "text": "I go to the same guy all the time as soon as he sees me.",
+      "startSec": 26.84,
+      "endSec": 30.8
+    },
+    {
+      "id": "intermediate-137-005",
+      "text": "He says same as before I I reply with a smile, yes please.",
+      "startSec": 30.8,
+      "endSec": 35.66
+    },
+    {
+      "id": "intermediate-137-006",
+      "text": "In 20 minutes the job is done.",
+      "startSec": 36.18,
+      "endSec": 38.14
+    },
+    {
+      "id": "intermediate-137-007",
+      "text": "For those of you who don't know what to say to the barber, just remember the two S's, short and simple.",
+      "startSec": 38.72,
+      "endSec": 45.1
+    },
+    {
+      "id": "intermediate-137-008",
+      "text": "When I was abroad it always worked.",
+      "startSec": 45.56,
+      "endSec": 47.72
+    },
+    {
+      "id": "intermediate-137-009",
+      "text": "Don't forget to give the barber a tip before you leave though, it's their custom.",
+      "startSec": 48.26,
+      "endSec": 52.74
+    },
+    {
+      "id": "intermediate-137-010",
+      "text": "If you don't, make sure you don't go back or you might get something else curd as well.",
+      "startSec": 53.22,
+      "endSec": 58.32
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "658e50de4bfa1df73df0ab64d48373c8b583f67cf388d69f126f19939f8bbec8",
+    "automaticChecksOnly": true
+  }
+}

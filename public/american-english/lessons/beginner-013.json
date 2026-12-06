@@ -1,0 +1,89 @@
+{
+  "id": "beginner-013",
+  "title": "初级 13 · Nobody Is at Home（没人在家）",
+  "category": "beginner",
+  "lesson": 13,
+  "audioUrl": "/american-english/beginner-013.mp3",
+  "duration": 38.087,
+  "content": "Lesson 13.\nNobody is at home.\nNobody is at home at the Wong's house.\nMr. Wong is working in his office.\nMrs. Wong is shopping at the supermarket.\nTony is sitting on the bus.\nHe's on his way to the gym.\nTina is studying at the library.\nRover is not at home either.\nIt's running around the neighborhood.\nIt's not chasing Mrs. Lee's cat.\nIt's chasing Mrs. Lee!",
+  "cues": [
+    {
+      "id": "beginner-013-001",
+      "text": "Lesson 13.",
+      "startSec": 1.58,
+      "endSec": 2.78
+    },
+    {
+      "id": "beginner-013-002",
+      "text": "Nobody is at home.",
+      "startSec": 3.1,
+      "endSec": 4.64
+    },
+    {
+      "id": "beginner-013-003",
+      "text": "Nobody is at home at the Wong's house.",
+      "startSec": 5.74,
+      "endSec": 8.64
+    },
+    {
+      "id": "beginner-013-004",
+      "text": "Mr. Wong is working in his office.",
+      "startSec": 9.26,
+      "endSec": 11.88
+    },
+    {
+      "id": "beginner-013-005",
+      "text": "Mrs. Wong is shopping at the supermarket.",
+      "startSec": 12.56,
+      "endSec": 15.8
+    },
+    {
+      "id": "beginner-013-006",
+      "text": "Tony is sitting on the bus.",
+      "startSec": 16.58,
+      "endSec": 18.66
+    },
+    {
+      "id": "beginner-013-007",
+      "text": "He's on his way to the gym.",
+      "startSec": 19.34,
+      "endSec": 21.12
+    },
+    {
+      "id": "beginner-013-008",
+      "text": "Tina is studying at the library.",
+      "startSec": 22.1,
+      "endSec": 24.68
+    },
+    {
+      "id": "beginner-013-009",
+      "text": "Rover is not at home either.",
+      "startSec": 25.84,
+      "endSec": 27.96
+    },
+    {
+      "id": "beginner-013-010",
+      "text": "It's running around the neighborhood.",
+      "startSec": 28.68,
+      "endSec": 30.64
+    },
+    {
+      "id": "beginner-013-011",
+      "text": "It's not chasing Mrs. Lee's cat.",
+      "startSec": 31.36,
+      "endSec": 33.62
+    },
+    {
+      "id": "beginner-013-012",
+      "text": "It's chasing Mrs. Lee!",
+      "startSec": 34.04,
+      "endSec": 35.72
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "89dac49164111a25c6a7294c78001fb822539076e46167474fd43300fef385f1",
+    "automaticChecksOnly": true
+  }
+}

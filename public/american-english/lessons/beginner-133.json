@@ -1,0 +1,71 @@
+{
+  "id": "beginner-133",
+  "title": "初级 133 · Dealing with Exams（应付考试）",
+  "category": "beginner",
+  "lesson": 133,
+  "audioUrl": "/american-english/beginner-133.mp3",
+  "duration": 45.375,
+  "content": "Lesson 133,\nDealing with Exams\nExaminations are an important part of every student's life.\nStudents must, therefore, know how to deal with them.\nThere are three important things a student must do to get ready for an exam.\nFirst, he must work out a study plan.\nSecond, he must always keep his mind fresh by setting aside some time for exercise.\nAnd last but not least, he must review what he has studied at least three times.\nAfter all, success can only be achieved through hard work.",
+  "cues": [
+    {
+      "id": "beginner-133-001",
+      "text": "Lesson 133,",
+      "startSec": 1.32,
+      "endSec": 3.48
+    },
+    {
+      "id": "beginner-133-002",
+      "text": "Dealing with Exams",
+      "startSec": 3.9,
+      "endSec": 5.4
+    },
+    {
+      "id": "beginner-133-003",
+      "text": "Examinations are an important part of every student's life.",
+      "startSec": 6.32,
+      "endSec": 10.24
+    },
+    {
+      "id": "beginner-133-004",
+      "text": "Students must, therefore, know how to deal with them.",
+      "startSec": 10.84,
+      "endSec": 14.38
+    },
+    {
+      "id": "beginner-133-005",
+      "text": "There are three important things a student must do to get ready for an exam.",
+      "startSec": 15.08,
+      "endSec": 19.96
+    },
+    {
+      "id": "beginner-133-006",
+      "text": "First, he must work out a study plan.",
+      "startSec": 20.72,
+      "endSec": 23.5
+    },
+    {
+      "id": "beginner-133-007",
+      "text": "Second, he must always keep his mind fresh by setting aside some time for exercise.",
+      "startSec": 23.5,
+      "endSec": 30.64
+    },
+    {
+      "id": "beginner-133-008",
+      "text": "And last but not least, he must review what he has studied at least three times.",
+      "startSec": 31.62,
+      "endSec": 37.96
+    },
+    {
+      "id": "beginner-133-009",
+      "text": "After all, success can only be achieved through hard work.",
+      "startSec": 38.6,
+      "endSec": 43.06
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "f44e56688331bef2becf9d7c4d49d53a1f1e9d9f6434bbbad691a2717f66737d",
+    "automaticChecksOnly": true
+  }
+}

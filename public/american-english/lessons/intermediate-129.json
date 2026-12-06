@@ -1,0 +1,95 @@
+{
+  "id": "intermediate-129",
+  "title": "中级 129 · Dog Days Off（爱犬假）",
+  "category": "intermediate",
+  "lesson": 129,
+  "audioUrl": "/american-english/intermediate-129.mp3",
+  "duration": 53.029,
+  "content": "Lesson 129.\nDog Days Off Have you ever made an excuse for not going to work?\nI guess most people have.\nBut have you ever called in for a day off because your dog is sick?\nI bet you haven't.\nMost people wouldn't have the guts.\nHowever, some companies in New Zealand find this as an acceptable reason for taking a day off.\nIt is counted as paid sick leave.\nThe reason, they say, is simple.\nA sick dog is as much a dependent as a sick child.\nThat makes plenty of sense, doesn't it?\nThis is now known in New Zealand as Dog Days Off.\nI wonder what the bosses in Taiwan will say if someone calls in for a Dog Day Off.",
+  "cues": [
+    {
+      "id": "intermediate-129-001",
+      "text": "Lesson 129.",
+      "startSec": 4.06,
+      "endSec": 6.14
+    },
+    {
+      "id": "intermediate-129-002",
+      "text": "Dog Days Off Have you ever made an excuse for not going to work?",
+      "startSec": 6.52,
+      "endSec": 11.9
+    },
+    {
+      "id": "intermediate-129-003",
+      "text": "I guess most people have.",
+      "startSec": 12.68,
+      "endSec": 14.28
+    },
+    {
+      "id": "intermediate-129-004",
+      "text": "But have you ever called in for a day off because your dog is sick?",
+      "startSec": 14.74,
+      "endSec": 18.3
+    },
+    {
+      "id": "intermediate-129-005",
+      "text": "I bet you haven't.",
+      "startSec": 18.78,
+      "endSec": 19.84
+    },
+    {
+      "id": "intermediate-129-006",
+      "text": "Most people wouldn't have the guts.",
+      "startSec": 20.3,
+      "endSec": 22.08
+    },
+    {
+      "id": "intermediate-129-007",
+      "text": "However, some companies in New Zealand find this as an acceptable reason for taking a day off.",
+      "startSec": 22.94,
+      "endSec": 28.62
+    },
+    {
+      "id": "intermediate-129-008",
+      "text": "It is counted as paid sick leave.",
+      "startSec": 29.14,
+      "endSec": 31.16
+    },
+    {
+      "id": "intermediate-129-009",
+      "text": "The reason, they say, is simple.",
+      "startSec": 31.74,
+      "endSec": 33.44
+    },
+    {
+      "id": "intermediate-129-010",
+      "text": "A sick dog is as much a dependent as a sick child.",
+      "startSec": 33.94,
+      "endSec": 37.44
+    },
+    {
+      "id": "intermediate-129-011",
+      "text": "That makes plenty of sense, doesn't it?",
+      "startSec": 38.04,
+      "endSec": 40.04
+    },
+    {
+      "id": "intermediate-129-012",
+      "text": "This is now known in New Zealand as Dog Days Off.",
+      "startSec": 41.08,
+      "endSec": 44.42
+    },
+    {
+      "id": "intermediate-129-013",
+      "text": "I wonder what the bosses in Taiwan will say if someone calls in for a Dog Day Off.",
+      "startSec": 45.22,
+      "endSec": 50.56
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "a26a4c4265b1ec16fca9a308a447bd25e31e4b417e42da771aad01c8bc06fc9e",
+    "automaticChecksOnly": true
+  }
+}

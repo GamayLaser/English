@@ -1,0 +1,65 @@
+{
+  "id": "beginner-073",
+  "title": "初级 73 · Joe's Restaurant（乔的餐厅）",
+  "category": "beginner",
+  "lesson": 73,
+  "audioUrl": "/american-english/beginner-073.mp3",
+  "duration": 29.936,
+  "content": "Lesson 73,\nJoe's Restaurant\nJoe is learning how to cook.\nHe has to learn because he wants to start a small restaurant.\nHis mother is teaching him.\nShe used to be a chef at a big restaurant.\nWith her help, he ought to have no problem.\nI'm sure Joe's Restaurant is going to be the best restaurant in town.",
+  "cues": [
+    {
+      "id": "beginner-073-001",
+      "text": "Lesson 73,",
+      "startSec": 1.24,
+      "endSec": 2.84
+    },
+    {
+      "id": "beginner-073-002",
+      "text": "Joe's Restaurant",
+      "startSec": 3.36,
+      "endSec": 4.7
+    },
+    {
+      "id": "beginner-073-003",
+      "text": "Joe is learning how to cook.",
+      "startSec": 6.18,
+      "endSec": 8.14
+    },
+    {
+      "id": "beginner-073-004",
+      "text": "He has to learn because he wants to start a small restaurant.",
+      "startSec": 8.78,
+      "endSec": 12.76
+    },
+    {
+      "id": "beginner-073-005",
+      "text": "His mother is teaching him.",
+      "startSec": 13.52,
+      "endSec": 15.1
+    },
+    {
+      "id": "beginner-073-006",
+      "text": "She used to be a chef at a big restaurant.",
+      "startSec": 15.9,
+      "endSec": 18.78
+    },
+    {
+      "id": "beginner-073-007",
+      "text": "With her help, he ought to have no problem.",
+      "startSec": 19.36,
+      "endSec": 22.44
+    },
+    {
+      "id": "beginner-073-008",
+      "text": "I'm sure Joe's Restaurant is going to be the best restaurant in town.",
+      "startSec": 23.2,
+      "endSec": 27.72
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "e7de1dcf12a25df94b451f03fa2c8d42028ae593788ae281e09d2cdf12ffde24",
+    "automaticChecksOnly": true
+  }
+}

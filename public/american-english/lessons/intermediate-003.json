@@ -1,0 +1,71 @@
+{
+  "id": "intermediate-003",
+  "title": "中级 3 · The City of Song（音乐之都）",
+  "category": "intermediate",
+  "lesson": 3,
+  "audioUrl": "/american-english/intermediate-003.mp3",
+  "duration": 43.938,
+  "content": "Lesson 3.\nThe City of Song.\nListening to music is the favorite pastime of many people all over the world.\nThis is especially true for people living in Vienna, the city of song.\nBeing the home of Mozart, this city is the birthplace of classical music and the waltz.\nMusic fills the air in Vienna.\nGoing to public concerts is often free of charge.\nAnd don't forget, Vienna is also home to the world-famous Vienna Boys' Choir.\nNo wonder people say Austria is always alive with the sound of music.",
+  "cues": [
+    {
+      "id": "intermediate-003-001",
+      "text": "Lesson 3.",
+      "startSec": 3.48,
+      "endSec": 4.44
+    },
+    {
+      "id": "intermediate-003-002",
+      "text": "The City of Song.",
+      "startSec": 4.8,
+      "endSec": 6.26
+    },
+    {
+      "id": "intermediate-003-003",
+      "text": "Listening to music is the favorite pastime of many people all over the world.",
+      "startSec": 7.18,
+      "endSec": 12.32
+    },
+    {
+      "id": "intermediate-003-004",
+      "text": "This is especially true for people living in Vienna, the city of song.",
+      "startSec": 12.8,
+      "endSec": 17.42
+    },
+    {
+      "id": "intermediate-003-005",
+      "text": "Being the home of Mozart, this city is the birthplace of classical music and the waltz.",
+      "startSec": 17.94,
+      "endSec": 23.94
+    },
+    {
+      "id": "intermediate-003-006",
+      "text": "Music fills the air in Vienna.",
+      "startSec": 24.62,
+      "endSec": 26.7
+    },
+    {
+      "id": "intermediate-003-007",
+      "text": "Going to public concerts is often free of charge.",
+      "startSec": 27.2,
+      "endSec": 30.44
+    },
+    {
+      "id": "intermediate-003-008",
+      "text": "And don't forget, Vienna is also home to the world-famous Vienna Boys' Choir.",
+      "startSec": 30.98,
+      "endSec": 36.34
+    },
+    {
+      "id": "intermediate-003-009",
+      "text": "No wonder people say Austria is always alive with the sound of music.",
+      "startSec": 36.72,
+      "endSec": 41.62
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "e767773ffdce73261a1bc5df195197891855d947356e4d3e57a273092d146ed8",
+    "automaticChecksOnly": true
+  }
+}

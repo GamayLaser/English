@@ -1,0 +1,59 @@
+{
+  "id": "beginner-118",
+  "title": "初级 118 · The Eiffel Tower（埃菲尔铁塔）",
+  "category": "beginner",
+  "lesson": 118,
+  "audioUrl": "/american-english/beginner-118.mp3",
+  "duration": 17.946,
+  "content": "Lesson 118.\nThe Eiffel Tower.\nHave you ever been to Paris?\nNo, I haven't.\nThen you have never seen the Eiffel Tower?\nNo, I haven't.\nWhat a pity.",
+  "cues": [
+    {
+      "id": "beginner-118-001",
+      "text": "Lesson 118.",
+      "startSec": 1.78,
+      "endSec": 3.56
+    },
+    {
+      "id": "beginner-118-002",
+      "text": "The Eiffel Tower.",
+      "startSec": 3.82,
+      "endSec": 4.94
+    },
+    {
+      "id": "beginner-118-003",
+      "text": "Have you ever been to Paris?",
+      "startSec": 6.3,
+      "endSec": 8.06
+    },
+    {
+      "id": "beginner-118-004",
+      "text": "No, I haven't.",
+      "startSec": 8.38,
+      "endSec": 9.88
+    },
+    {
+      "id": "beginner-118-005",
+      "text": "Then you have never seen the Eiffel Tower?",
+      "startSec": 10.18,
+      "endSec": 12.57
+    },
+    {
+      "id": "beginner-118-006",
+      "text": "No, I haven't.",
+      "startSec": 12.57,
+      "endSec": 14.26
+    },
+    {
+      "id": "beginner-118-007",
+      "text": "What a pity.",
+      "startSec": 14.34,
+      "endSec": 15.34
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "80d84c711d8e99c386b29b5b7da427dd2ba86bb285250473353160d360826d61",
+    "automaticChecksOnly": true
+  }
+}

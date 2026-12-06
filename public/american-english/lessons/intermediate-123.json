@@ -1,0 +1,113 @@
+{
+  "id": "intermediate-123",
+  "title": "中级 123 · Early to Bed, Early to Rise（早睡早起身体好）",
+  "category": "intermediate",
+  "lesson": 123,
+  "audioUrl": "/american-english/intermediate-123.mp3",
+  "duration": 64.0,
+  "content": "Lesson 123.\nEarly to bed, early to rise.\nEarly to bed, early to rise, so goes an old saying.\nBut how many of us are in the habit of doing that?\nNot many, I bet.\nMost of us need an alarm clock to wake us up.\nBut even that doesn't always work.\nIt's too easy to punch the off button and fall asleep again.\nThe Lazybones alarm clock may be the solution to our problem.\nIt's specially designed so that it cannot be switched off with a simple push of a button.\nThe clock has several protective shelves.\nYou must open these shelves one by one before you can turn off the alarm.\nIf you don't, it'll keep on saying, good morning!\nGood morning.\nSo if any of you Lazybones need a morning call that really gets you out of bed.\nThis clock might be just the thing for you.",
+  "cues": [
+    {
+      "id": "intermediate-123-001",
+      "text": "Lesson 123.",
+      "startSec": 3.96,
+      "endSec": 5.9
+    },
+    {
+      "id": "intermediate-123-002",
+      "text": "Early to bed, early to rise.",
+      "startSec": 6.5,
+      "endSec": 9.0
+    },
+    {
+      "id": "intermediate-123-003",
+      "text": "Early to bed, early to rise, so goes an old saying.",
+      "startSec": 10.42,
+      "endSec": 14.58
+    },
+    {
+      "id": "intermediate-123-004",
+      "text": "But how many of us are in the habit of doing that?",
+      "startSec": 14.96,
+      "endSec": 18.06
+    },
+    {
+      "id": "intermediate-123-005",
+      "text": "Not many, I bet.",
+      "startSec": 18.4,
+      "endSec": 19.66
+    },
+    {
+      "id": "intermediate-123-006",
+      "text": "Most of us need an alarm clock to wake us up.",
+      "startSec": 20.1,
+      "endSec": 22.86
+    },
+    {
+      "id": "intermediate-123-007",
+      "text": "But even that doesn't always work.",
+      "startSec": 23.28,
+      "endSec": 25.28
+    },
+    {
+      "id": "intermediate-123-008",
+      "text": "It's too easy to punch the off button and fall asleep again.",
+      "startSec": 25.68,
+      "endSec": 29.46
+    },
+    {
+      "id": "intermediate-123-009",
+      "text": "The Lazybones alarm clock may be the solution to our problem.",
+      "startSec": 30.14,
+      "endSec": 33.88
+    },
+    {
+      "id": "intermediate-123-010",
+      "text": "It's specially designed so that it cannot be switched off with a simple push of a button.",
+      "startSec": 34.34,
+      "endSec": 39.52
+    },
+    {
+      "id": "intermediate-123-011",
+      "text": "The clock has several protective shelves.",
+      "startSec": 40.02,
+      "endSec": 42.3
+    },
+    {
+      "id": "intermediate-123-012",
+      "text": "You must open these shelves one by one before you can turn off the alarm.",
+      "startSec": 42.7,
+      "endSec": 47.56
+    },
+    {
+      "id": "intermediate-123-013",
+      "text": "If you don't, it'll keep on saying, good morning!",
+      "startSec": 48.1,
+      "endSec": 51.64
+    },
+    {
+      "id": "intermediate-123-014",
+      "text": "Good morning.",
+      "startSec": 51.88,
+      "endSec": 52.86
+    },
+    {
+      "id": "intermediate-123-015",
+      "text": "So if any of you Lazybones need a morning call that really gets you out of bed.",
+      "startSec": 53.42,
+      "endSec": 58.4
+    },
+    {
+      "id": "intermediate-123-016",
+      "text": "This clock might be just the thing for you.",
+      "startSec": 58.74,
+      "endSec": 61.2
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "6ee767147fcb83afd57d9ad16a4b13e55f3bdfb48c81c4d8cd6ae935ceeaa58e",
+    "automaticChecksOnly": true
+  }
+}

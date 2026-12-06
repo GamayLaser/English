@@ -1,0 +1,71 @@
+{
+  "id": "beginner-086",
+  "title": "初级 86 · What's Your Blood Type?（你是什么血型？）",
+  "category": "beginner",
+  "lesson": 86,
+  "audioUrl": "/american-english/beginner-086.mp3",
+  "duration": 20.062,
+  "content": "Lesson 86.\nWhat's your blood type?\nWhat's your blood type, Luke?\nIt's A, I think.\nWhy do you ask?\nWell, mine's B.\nSo?\nThey say people with A blood type get along very well with those with B blood type.\nReally?",
+  "cues": [
+    {
+      "id": "beginner-086-001",
+      "text": "Lesson 86.",
+      "startSec": 1.46,
+      "endSec": 2.68
+    },
+    {
+      "id": "beginner-086-002",
+      "text": "What's your blood type?",
+      "startSec": 2.9,
+      "endSec": 4.26
+    },
+    {
+      "id": "beginner-086-003",
+      "text": "What's your blood type, Luke?",
+      "startSec": 4.96,
+      "endSec": 6.6
+    },
+    {
+      "id": "beginner-086-004",
+      "text": "It's A, I think.",
+      "startSec": 7.52,
+      "endSec": 8.9
+    },
+    {
+      "id": "beginner-086-005",
+      "text": "Why do you ask?",
+      "startSec": 9.36,
+      "endSec": 10.42
+    },
+    {
+      "id": "beginner-086-006",
+      "text": "Well, mine's B.",
+      "startSec": 10.82,
+      "endSec": 11.82
+    },
+    {
+      "id": "beginner-086-007",
+      "text": "So?",
+      "startSec": 12.58,
+      "endSec": 13.1
+    },
+    {
+      "id": "beginner-086-008",
+      "text": "They say people with A blood type get along very well with those with B blood type.",
+      "startSec": 13.66,
+      "endSec": 18.82
+    },
+    {
+      "id": "beginner-086-009",
+      "text": "Really?",
+      "startSec": 19.2,
+      "endSec": 19.86
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "3d171c49e0426513fc265c9211891d3cbe2d339ad1e72e8cd1838e4282b2341e",
+    "automaticChecksOnly": true
+  }
+}

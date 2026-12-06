@@ -1,0 +1,71 @@
+{
+  "id": "beginner-040",
+  "title": "初级 40 · Everybody Spoke English（大家都说英语）",
+  "category": "beginner",
+  "lesson": 40,
+  "audioUrl": "/american-english/beginner-040.mp3",
+  "duration": 21.603,
+  "content": "Lesson 40.\nEverybody spoke English.\nWelcome back.\nWhat was America like?\nOkay, I guess.\nWhat do you mean by, I guess?\nWell, frankly speaking, it was terrible.\nWhy?\nEverybody only spoke English.",
+  "cues": [
+    {
+      "id": "beginner-040-001",
+      "text": "Lesson 40.",
+      "startSec": 0.49,
+      "endSec": 1.93
+    },
+    {
+      "id": "beginner-040-002",
+      "text": "Everybody spoke English.",
+      "startSec": 2.46,
+      "endSec": 4.26
+    },
+    {
+      "id": "beginner-040-003",
+      "text": "Welcome back.",
+      "startSec": 5.24,
+      "endSec": 6.18
+    },
+    {
+      "id": "beginner-040-004",
+      "text": "What was America like?",
+      "startSec": 6.44,
+      "endSec": 7.96
+    },
+    {
+      "id": "beginner-040-005",
+      "text": "Okay, I guess.",
+      "startSec": 8.6,
+      "endSec": 9.8
+    },
+    {
+      "id": "beginner-040-006",
+      "text": "What do you mean by, I guess?",
+      "startSec": 10.12,
+      "endSec": 12.58
+    },
+    {
+      "id": "beginner-040-007",
+      "text": "Well, frankly speaking, it was terrible.",
+      "startSec": 13.04,
+      "endSec": 15.94
+    },
+    {
+      "id": "beginner-040-008",
+      "text": "Why?",
+      "startSec": 16.16,
+      "endSec": 16.84
+    },
+    {
+      "id": "beginner-040-009",
+      "text": "Everybody only spoke English.",
+      "startSec": 17.44,
+      "endSec": 19.42
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "bf2b9ff68ab627f25821b5a30ba698cbc82be4a7e92b445f02a9a1c5f0fd1ede",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "intermediate-058",
+  "title": "中级 58 · Like Father, Like Son（有其父必有其子）",
+  "category": "intermediate",
+  "lesson": 58,
+  "audioUrl": "/american-english/intermediate-058.mp3",
+  "duration": 48.771,
+  "content": "Lesson 58.\nLike father, like son.\nTom, whose parents are conservative, is talking to Karen, whose parents are open-minded.\nBoy, I'm really fed up with my dad.\nWhy?\nWhat's the problem?\nMy dad, whose upbringing was very strict, expects me to live by his old rules.\nThat's too bad.\nHe must be crazy.\nYou know what?\nHe even buys clothes for me, the styles of which belong to the 50s.\nWhat a nut.\nHey, stop calling my dad names.\nBut I thought...\nNo matter what, he's still my dad.\nLike father, like son.",
+  "cues": [
+    {
+      "id": "intermediate-058-001",
+      "text": "Lesson 58.",
+      "startSec": 3.36,
+      "endSec": 4.66
+    },
+    {
+      "id": "intermediate-058-002",
+      "text": "Like father, like son.",
+      "startSec": 5.02,
+      "endSec": 6.78
+    },
+    {
+      "id": "intermediate-058-003",
+      "text": "Tom, whose parents are conservative, is talking to Karen, whose parents are open-minded.",
+      "startSec": 8.08,
+      "endSec": 14.08
+    },
+    {
+      "id": "intermediate-058-004",
+      "text": "Boy, I'm really fed up with my dad.",
+      "startSec": 15.04,
+      "endSec": 17.92
+    },
+    {
+      "id": "intermediate-058-005",
+      "text": "Why?",
+      "startSec": 18.08,
+      "endSec": 18.62
+    },
+    {
+      "id": "intermediate-058-006",
+      "text": "What's the problem?",
+      "startSec": 18.62,
+      "endSec": 19.94
+    },
+    {
+      "id": "intermediate-058-007",
+      "text": "My dad, whose upbringing was very strict, expects me to live by his old rules.",
+      "startSec": 20.58,
+      "endSec": 26.44
+    },
+    {
+      "id": "intermediate-058-008",
+      "text": "That's too bad.",
+      "startSec": 26.7,
+      "endSec": 27.95
+    },
+    {
+      "id": "intermediate-058-009",
+      "text": "He must be crazy.",
+      "startSec": 27.95,
+      "endSec": 29.79
+    },
+    {
+      "id": "intermediate-058-010",
+      "text": "You know what?",
+      "startSec": 29.79,
+      "endSec": 31.16
+    },
+    {
+      "id": "intermediate-058-011",
+      "text": "He even buys clothes for me, the styles of which belong to the 50s.",
+      "startSec": 31.5,
+      "endSec": 36.16
+    },
+    {
+      "id": "intermediate-058-012",
+      "text": "What a nut.",
+      "startSec": 36.54,
+      "endSec": 37.8
+    },
+    {
+      "id": "intermediate-058-013",
+      "text": "Hey, stop calling my dad names.",
+      "startSec": 38.04,
+      "endSec": 40.48
+    },
+    {
+      "id": "intermediate-058-014",
+      "text": "But I thought...",
+      "startSec": 40.62,
+      "endSec": 41.74
+    },
+    {
+      "id": "intermediate-058-015",
+      "text": "No matter what, he's still my dad.",
+      "startSec": 41.74,
+      "endSec": 44.48
+    },
+    {
+      "id": "intermediate-058-016",
+      "text": "Like father, like son.",
+      "startSec": 44.76,
+      "endSec": 46.46
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "3fd87b383586c569ded235b516430f51b27de5ef6e4dd91b75f475b83fd5561e",
+    "automaticChecksOnly": true
+  }
+}

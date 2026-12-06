@@ -1,0 +1,107 @@
+{
+  "id": "intermediate-078",
+  "title": "中级 78 · Believe It or Not（信不信由你）",
+  "category": "intermediate",
+  "lesson": 78,
+  "audioUrl": "/american-english/intermediate-078.mp3",
+  "duration": 42.397,
+  "content": "Lesson 78.\nBelieve it or not.\nMy friend Andy is talking to his girlfriend Jenny about what I said in the previous lesson.\nSo, who did you go to the movies with?\nNobody.\nWhat do you mean nobody?\nDon't shout at me.\nAllow me to explain.\nI'm waiting.\nUh, that was my, uh, brother.\nDo you expect me to believe that?\nYou can believe what you want.\nI'll never get you to tell me the truth, I guess.\nWhy don't you believe me?\nBecause I had dinner with your brother last night.",
+  "cues": [
+    {
+      "id": "intermediate-078-001",
+      "text": "Lesson 78.",
+      "startSec": 3.68,
+      "endSec": 5.02
+    },
+    {
+      "id": "intermediate-078-002",
+      "text": "Believe it or not.",
+      "startSec": 5.32,
+      "endSec": 6.74
+    },
+    {
+      "id": "intermediate-078-003",
+      "text": "My friend Andy is talking to his girlfriend Jenny about what I said in the previous lesson.",
+      "startSec": 8.04,
+      "endSec": 13.4
+    },
+    {
+      "id": "intermediate-078-004",
+      "text": "So, who did you go to the movies with?",
+      "startSec": 14.1,
+      "endSec": 16.8
+    },
+    {
+      "id": "intermediate-078-005",
+      "text": "Nobody.",
+      "startSec": 17.02,
+      "endSec": 17.88
+    },
+    {
+      "id": "intermediate-078-006",
+      "text": "What do you mean nobody?",
+      "startSec": 18.46,
+      "endSec": 20.07
+    },
+    {
+      "id": "intermediate-078-007",
+      "text": "Don't shout at me.",
+      "startSec": 20.07,
+      "endSec": 21.62
+    },
+    {
+      "id": "intermediate-078-008",
+      "text": "Allow me to explain.",
+      "startSec": 21.88,
+      "endSec": 23.38
+    },
+    {
+      "id": "intermediate-078-009",
+      "text": "I'm waiting.",
+      "startSec": 23.92,
+      "endSec": 24.72
+    },
+    {
+      "id": "intermediate-078-010",
+      "text": "Uh, that was my, uh, brother.",
+      "startSec": 25.22,
+      "endSec": 28.04
+    },
+    {
+      "id": "intermediate-078-011",
+      "text": "Do you expect me to believe that?",
+      "startSec": 28.42,
+      "endSec": 30.28
+    },
+    {
+      "id": "intermediate-078-012",
+      "text": "You can believe what you want.",
+      "startSec": 30.48,
+      "endSec": 32.22
+    },
+    {
+      "id": "intermediate-078-013",
+      "text": "I'll never get you to tell me the truth, I guess.",
+      "startSec": 32.5,
+      "endSec": 35.42
+    },
+    {
+      "id": "intermediate-078-014",
+      "text": "Why don't you believe me?",
+      "startSec": 35.66,
+      "endSec": 37.26
+    },
+    {
+      "id": "intermediate-078-015",
+      "text": "Because I had dinner with your brother last night.",
+      "startSec": 37.64,
+      "endSec": 40.18
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "4ca0ce3a6466d30f9f93eb4243bff33e0cbdcd80dc79662591849ae0c4d30354",
+    "automaticChecksOnly": true
+  }
+}

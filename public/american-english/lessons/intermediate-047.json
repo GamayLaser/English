@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-047",
+  "title": "中级 47 · Fast-food Talk（快餐趣谈）",
+  "category": "intermediate",
+  "lesson": 47,
+  "audioUrl": "/american-english/intermediate-047.mp3",
+  "duration": 50.573,
+  "content": "Lesson 47,\nFast Food Talk Though it is generally accepted that junk food is not healthful, American fast food restaurants are popping up all over the world.\nThese restaurants are for people who are always in a rush.\nIf they don't have time to sit down to a regular meal, they race over to the nearest McDonald's.\nThere they can quickly satisfy their hunger.\nBecause Americans like things done immediately, they often order their food quickly at fast food restaurants.\nThey say, a burger fries in a Coke.\nThough it's not polite, it's efficient.\nSo, when you are in the States, try to order this way.\nAfter all, in America, do as the Americans do.",
+  "cues": [
+    {
+      "id": "intermediate-047-001",
+      "text": "Lesson 47,",
+      "startSec": 3.66,
+      "endSec": 5.08
+    },
+    {
+      "id": "intermediate-047-002",
+      "text": "Fast Food Talk Though it is generally accepted that junk food is not healthful, American fast food restaurants are popping up all over the world.",
+      "startSec": 5.42,
+      "endSec": 15.64
+    },
+    {
+      "id": "intermediate-047-003",
+      "text": "These restaurants are for people who are always in a rush.",
+      "startSec": 16.02,
+      "endSec": 19.16
+    },
+    {
+      "id": "intermediate-047-004",
+      "text": "If they don't have time to sit down to a regular meal, they race over to the nearest McDonald's.",
+      "startSec": 19.66,
+      "endSec": 25.04
+    },
+    {
+      "id": "intermediate-047-005",
+      "text": "There they can quickly satisfy their hunger.",
+      "startSec": 25.4,
+      "endSec": 27.94
+    },
+    {
+      "id": "intermediate-047-006",
+      "text": "Because Americans like things done immediately, they often order their food quickly at fast food restaurants.",
+      "startSec": 28.86,
+      "endSec": 35.24
+    },
+    {
+      "id": "intermediate-047-007",
+      "text": "They say, a burger fries in a Coke.",
+      "startSec": 35.64,
+      "endSec": 38.08
+    },
+    {
+      "id": "intermediate-047-008",
+      "text": "Though it's not polite, it's efficient.",
+      "startSec": 38.7,
+      "endSec": 40.88
+    },
+    {
+      "id": "intermediate-047-009",
+      "text": "So, when you are in the States, try to order this way.",
+      "startSec": 41.42,
+      "endSec": 44.58
+    },
+    {
+      "id": "intermediate-047-010",
+      "text": "After all, in America, do as the Americans do.",
+      "startSec": 45.08,
+      "endSec": 48.34
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "04e18c4496ae06be8a37125b8c3be657c02209e92d8fdca4a23b8d8bb4481306",
+    "automaticChecksOnly": true
+  }
+}

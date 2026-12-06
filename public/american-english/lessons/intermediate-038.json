@@ -1,0 +1,137 @@
+{
+  "id": "intermediate-038",
+  "title": "中级 38 · That's Fashion（那才叫做时髦）",
+  "category": "intermediate",
+  "lesson": 38,
+  "audioUrl": "/american-english/intermediate-038.mp3",
+  "duration": 58.906,
+  "content": "Lesson 38.\nThat's fashion.\nAndy and Jess are at a fashion designer's party.\nMy God, Jess.\nWhat's that on Betty's head?\nBeats me.\nHow weird.\nI think it's a new kind of hat.\nOh, really?\nIf you ask me, it's more like a bird's nest.\nHow stupid it looks!\nYou think so?\nHey, wait a minute.\nYou might be right.\nThere's something moving in the nest.\nI mean hat Gee whiz it's a bird.\nHoly cow.\nHow does she keep it from flying away?\nDon't you see she's got it fastened to a gold chain around her neck If the bird were strong enough it could fly her to the moon so to speak\nThat would really be funny well, that's fashion",
+  "cues": [
+    {
+      "id": "intermediate-038-001",
+      "text": "Lesson 38.",
+      "startSec": 3.48,
+      "endSec": 4.7
+    },
+    {
+      "id": "intermediate-038-002",
+      "text": "That's fashion.",
+      "startSec": 5.14,
+      "endSec": 6.14
+    },
+    {
+      "id": "intermediate-038-003",
+      "text": "Andy and Jess are at a fashion designer's party.",
+      "startSec": 7.58,
+      "endSec": 10.58
+    },
+    {
+      "id": "intermediate-038-004",
+      "text": "My God, Jess.",
+      "startSec": 11.9,
+      "endSec": 13.32
+    },
+    {
+      "id": "intermediate-038-005",
+      "text": "What's that on Betty's head?",
+      "startSec": 13.64,
+      "endSec": 15.5
+    },
+    {
+      "id": "intermediate-038-006",
+      "text": "Beats me.",
+      "startSec": 15.68,
+      "endSec": 16.5
+    },
+    {
+      "id": "intermediate-038-007",
+      "text": "How weird.",
+      "startSec": 16.82,
+      "endSec": 17.68
+    },
+    {
+      "id": "intermediate-038-008",
+      "text": "I think it's a new kind of hat.",
+      "startSec": 17.68,
+      "endSec": 20.08
+    },
+    {
+      "id": "intermediate-038-009",
+      "text": "Oh, really?",
+      "startSec": 20.6,
+      "endSec": 21.28
+    },
+    {
+      "id": "intermediate-038-010",
+      "text": "If you ask me, it's more like a bird's nest.",
+      "startSec": 21.28,
+      "endSec": 24.32
+    },
+    {
+      "id": "intermediate-038-011",
+      "text": "How stupid it looks!",
+      "startSec": 24.62,
+      "endSec": 26.06
+    },
+    {
+      "id": "intermediate-038-012",
+      "text": "You think so?",
+      "startSec": 26.22,
+      "endSec": 27.34
+    },
+    {
+      "id": "intermediate-038-013",
+      "text": "Hey, wait a minute.",
+      "startSec": 27.72,
+      "endSec": 29.44
+    },
+    {
+      "id": "intermediate-038-014",
+      "text": "You might be right.",
+      "startSec": 29.54,
+      "endSec": 30.8
+    },
+    {
+      "id": "intermediate-038-015",
+      "text": "There's something moving in the nest.",
+      "startSec": 31.02,
+      "endSec": 32.94
+    },
+    {
+      "id": "intermediate-038-016",
+      "text": "I mean hat Gee whiz it's a bird.",
+      "startSec": 33.06,
+      "endSec": 37.06
+    },
+    {
+      "id": "intermediate-038-017",
+      "text": "Holy cow.",
+      "startSec": 37.28,
+      "endSec": 38.66
+    },
+    {
+      "id": "intermediate-038-018",
+      "text": "How does she keep it from flying away?",
+      "startSec": 39.0,
+      "endSec": 41.4
+    },
+    {
+      "id": "intermediate-038-019",
+      "text": "Don't you see she's got it fastened to a gold chain around her neck If the bird were strong enough it could fly her to the moon so to speak",
+      "startSec": 42.1,
+      "endSec": 51.26
+    },
+    {
+      "id": "intermediate-038-020",
+      "text": "That would really be funny well, that's fashion",
+      "startSec": 53.04,
+      "endSec": 56.46
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "55f504ca59e69abc86d29bf1fada524b2dd8c5c5d8a87d50d5737314c772df8b",
+    "automaticChecksOnly": true
+  }
+}

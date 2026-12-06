@@ -1,0 +1,89 @@
+{
+  "id": "intermediate-082",
+  "title": "中级 82 · Being Around Nature（投入大自然的怀抱）",
+  "category": "intermediate",
+  "lesson": 82,
+  "audioUrl": "/american-english/intermediate-082.mp3",
+  "duration": 56.425,
+  "content": "Lesson 82,\nBeing Around Nature Ruby is trying to get her friend, Tony, to go bird watching with her.\nYou really should get some exercise, Tony.\nWhy don't you come bird watching with me this weekend?\nThat sounds boring.\nWhat's bird watching all about, anyway?\nBird watchers study birds in their natural surroundings.\nIt's a great hobby!\nWhat's the fun in that?\nWe enjoy listening to different birds sing looking at them fly and watching how they behave What else?\nWell, it's also relaxing to be around nature and walking in the mountains helps keep you fit Nothing's more relaxing than watching TV in my air-conditioned room.\nYou're hopeless and you're bird-brained",
+  "cues": [
+    {
+      "id": "intermediate-082-001",
+      "text": "Lesson 82,",
+      "startSec": 3.34,
+      "endSec": 4.72
+    },
+    {
+      "id": "intermediate-082-002",
+      "text": "Being Around Nature Ruby is trying to get her friend, Tony, to go bird watching with her.",
+      "startSec": 5.08,
+      "endSec": 12.42
+    },
+    {
+      "id": "intermediate-082-003",
+      "text": "You really should get some exercise, Tony.",
+      "startSec": 13.42,
+      "endSec": 15.98
+    },
+    {
+      "id": "intermediate-082-004",
+      "text": "Why don't you come bird watching with me this weekend?",
+      "startSec": 16.42,
+      "endSec": 19.34
+    },
+    {
+      "id": "intermediate-082-005",
+      "text": "That sounds boring.",
+      "startSec": 19.94,
+      "endSec": 21.4
+    },
+    {
+      "id": "intermediate-082-006",
+      "text": "What's bird watching all about, anyway?",
+      "startSec": 21.72,
+      "endSec": 24.06
+    },
+    {
+      "id": "intermediate-082-007",
+      "text": "Bird watchers study birds in their natural surroundings.",
+      "startSec": 24.34,
+      "endSec": 27.8
+    },
+    {
+      "id": "intermediate-082-008",
+      "text": "It's a great hobby!",
+      "startSec": 28.02,
+      "endSec": 29.44
+    },
+    {
+      "id": "intermediate-082-009",
+      "text": "What's the fun in that?",
+      "startSec": 29.98,
+      "endSec": 31.06
+    },
+    {
+      "id": "intermediate-082-010",
+      "text": "We enjoy listening to different birds sing looking at them fly and watching how they behave What else?",
+      "startSec": 31.06,
+      "endSec": 39.0
+    },
+    {
+      "id": "intermediate-082-011",
+      "text": "Well, it's also relaxing to be around nature and walking in the mountains helps keep you fit Nothing's more relaxing than watching TV in my air-conditioned room.",
+      "startSec": 39.28,
+      "endSec": 50.88
+    },
+    {
+      "id": "intermediate-082-012",
+      "text": "You're hopeless and you're bird-brained",
+      "startSec": 51.22,
+      "endSec": 54.12
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "3a0cf8c4e843c53ac607c93734a04527cdc07058a9ccba6175264c5628d33c27",
+    "automaticChecksOnly": true
+  }
+}

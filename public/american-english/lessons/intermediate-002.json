@@ -1,0 +1,107 @@
+{
+  "id": "intermediate-002",
+  "title": "中级 2 · How to Improve Your English（如何提高你的英文）",
+  "category": "intermediate",
+  "lesson": 2,
+  "audioUrl": "/american-english/intermediate-002.mp3",
+  "duration": 38.661,
+  "content": "Lesson 2.\nHow to improve your English.\nMac is talking to his friend Don.\nHey, Don.\nHow are you doing in your English class?\nNot so well, I'm afraid.\nWhat's the problem?\nI'm not improving.\nTell me, how come your English is so good?\nWell, uh, I have an American girlfriend.\nAha!\nThat's it.\nNow I know what to do.\nHey, come back!\nI was just kidding!",
+  "cues": [
+    {
+      "id": "intermediate-002-001",
+      "text": "Lesson 2.",
+      "startSec": 3.22,
+      "endSec": 4.12
+    },
+    {
+      "id": "intermediate-002-002",
+      "text": "How to improve your English.",
+      "startSec": 4.64,
+      "endSec": 6.52
+    },
+    {
+      "id": "intermediate-002-003",
+      "text": "Mac is talking to his friend Don.",
+      "startSec": 7.84,
+      "endSec": 10.22
+    },
+    {
+      "id": "intermediate-002-004",
+      "text": "Hey, Don.",
+      "startSec": 11.28,
+      "endSec": 12.18
+    },
+    {
+      "id": "intermediate-002-005",
+      "text": "How are you doing in your English class?",
+      "startSec": 12.4,
+      "endSec": 14.54
+    },
+    {
+      "id": "intermediate-002-006",
+      "text": "Not so well, I'm afraid.",
+      "startSec": 15.24,
+      "endSec": 16.96
+    },
+    {
+      "id": "intermediate-002-007",
+      "text": "What's the problem?",
+      "startSec": 17.54,
+      "endSec": 18.62
+    },
+    {
+      "id": "intermediate-002-008",
+      "text": "I'm not improving.",
+      "startSec": 19.48,
+      "endSec": 20.72
+    },
+    {
+      "id": "intermediate-002-009",
+      "text": "Tell me, how come your English is so good?",
+      "startSec": 21.06,
+      "endSec": 23.96
+    },
+    {
+      "id": "intermediate-002-010",
+      "text": "Well, uh, I have an American girlfriend.",
+      "startSec": 24.68,
+      "endSec": 28.4
+    },
+    {
+      "id": "intermediate-002-011",
+      "text": "Aha!",
+      "startSec": 29.1,
+      "endSec": 30.04
+    },
+    {
+      "id": "intermediate-002-012",
+      "text": "That's it.",
+      "startSec": 30.14,
+      "endSec": 30.88
+    },
+    {
+      "id": "intermediate-002-013",
+      "text": "Now I know what to do.",
+      "startSec": 31.3,
+      "endSec": 32.76
+    },
+    {
+      "id": "intermediate-002-014",
+      "text": "Hey, come back!",
+      "startSec": 33.76,
+      "endSec": 35.08
+    },
+    {
+      "id": "intermediate-002-015",
+      "text": "I was just kidding!",
+      "startSec": 35.3,
+      "endSec": 36.36
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "b482c75a3f607fc0348424bab8b53e0d5b698038d8bf77df77f3bb9590213163",
+    "automaticChecksOnly": true
+  }
+}

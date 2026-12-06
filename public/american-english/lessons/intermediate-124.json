@@ -1,0 +1,101 @@
+{
+  "id": "intermediate-124",
+  "title": "中级 124 · Don't Be a Lazybones（莫做懒骨头）",
+  "category": "intermediate",
+  "lesson": 124,
+  "audioUrl": "/american-english/intermediate-124.mp3",
+  "duration": 41.352,
+  "content": "Lesson 124.\nDon't be a Lazybones.\nDaisy and Herbie are chatting.\nHow come you were late for school again this morning, Herbie?\nDidn't you just buy a Lazybones alarm clock?\nYes, I did.\nDid you forget to set it?\nNo, I didn't.\nDidn't it wake you up?\nIt sure did.\nSo what happened?\nI had a hard time switching the alarm off, so I gave up.\nWhat do you mean you gave up?\nI threw it out the window and went back to sleep.",
+  "cues": [
+    {
+      "id": "intermediate-124-001",
+      "text": "Lesson 124.",
+      "startSec": 3.94,
+      "endSec": 6.0
+    },
+    {
+      "id": "intermediate-124-002",
+      "text": "Don't be a Lazybones.",
+      "startSec": 6.56,
+      "endSec": 8.26
+    },
+    {
+      "id": "intermediate-124-003",
+      "text": "Daisy and Herbie are chatting.",
+      "startSec": 9.44,
+      "endSec": 11.4
+    },
+    {
+      "id": "intermediate-124-004",
+      "text": "How come you were late for school again this morning, Herbie?",
+      "startSec": 12.26,
+      "endSec": 15.52
+    },
+    {
+      "id": "intermediate-124-005",
+      "text": "Didn't you just buy a Lazybones alarm clock?",
+      "startSec": 15.92,
+      "endSec": 18.96
+    },
+    {
+      "id": "intermediate-124-006",
+      "text": "Yes, I did.",
+      "startSec": 19.6,
+      "endSec": 20.66
+    },
+    {
+      "id": "intermediate-124-007",
+      "text": "Did you forget to set it?",
+      "startSec": 20.96,
+      "endSec": 22.62
+    },
+    {
+      "id": "intermediate-124-008",
+      "text": "No, I didn't.",
+      "startSec": 23.16,
+      "endSec": 24.18
+    },
+    {
+      "id": "intermediate-124-009",
+      "text": "Didn't it wake you up?",
+      "startSec": 24.42,
+      "endSec": 25.76
+    },
+    {
+      "id": "intermediate-124-010",
+      "text": "It sure did.",
+      "startSec": 26.26,
+      "endSec": 27.22
+    },
+    {
+      "id": "intermediate-124-011",
+      "text": "So what happened?",
+      "startSec": 27.64,
+      "endSec": 28.94
+    },
+    {
+      "id": "intermediate-124-012",
+      "text": "I had a hard time switching the alarm off, so I gave up.",
+      "startSec": 29.6,
+      "endSec": 33.18
+    },
+    {
+      "id": "intermediate-124-013",
+      "text": "What do you mean you gave up?",
+      "startSec": 33.48,
+      "endSec": 35.46
+    },
+    {
+      "id": "intermediate-124-014",
+      "text": "I threw it out the window and went back to sleep.",
+      "startSec": 35.92,
+      "endSec": 38.8
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "cfa4c6a9e32fd618fb32d025ee5869f567899cca8e2538989ab18b1fc46093ec",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "intermediate-117",
+  "title": "中级 117 · Cheer Up!（高兴点吧!）",
+  "category": "intermediate",
+  "lesson": 117,
+  "audioUrl": "/american-english/intermediate-117.mp3",
+  "duration": 49.215,
+  "content": "Lesson 117.\nCheer up!\nGrouchy people are always complaining for no reason.\nDo you have a husband or boyfriend like that?\nIs he driving you crazy with his complaints?\nDon't worry.\nCheer up!\nThere's still some hope.\nA recent medical report says that doctors have found a cure.\nThey say that some men are grouchy because they have a physical problem.\nIn other words, they are sick.\nThey need medical help.\nSo the next time your better half is grouchy, don't just sit there.\nTake him to the doctors.\nThere's one strange thing about the report, though.\nIt doesn't say anything about grouchy girlfriends or wives.",
+  "cues": [
+    {
+      "id": "intermediate-117-001",
+      "text": "Lesson 117.",
+      "startSec": 4.08,
+      "endSec": 6.06
+    },
+    {
+      "id": "intermediate-117-002",
+      "text": "Cheer up!",
+      "startSec": 6.98,
+      "endSec": 7.84
+    },
+    {
+      "id": "intermediate-117-003",
+      "text": "Grouchy people are always complaining for no reason.",
+      "startSec": 9.14,
+      "endSec": 12.34
+    },
+    {
+      "id": "intermediate-117-004",
+      "text": "Do you have a husband or boyfriend like that?",
+      "startSec": 12.9,
+      "endSec": 15.08
+    },
+    {
+      "id": "intermediate-117-005",
+      "text": "Is he driving you crazy with his complaints?",
+      "startSec": 15.52,
+      "endSec": 17.84
+    },
+    {
+      "id": "intermediate-117-006",
+      "text": "Don't worry.",
+      "startSec": 18.36,
+      "endSec": 19.12
+    },
+    {
+      "id": "intermediate-117-007",
+      "text": "Cheer up!",
+      "startSec": 19.32,
+      "endSec": 20.02
+    },
+    {
+      "id": "intermediate-117-008",
+      "text": "There's still some hope.",
+      "startSec": 20.32,
+      "endSec": 21.6
+    },
+    {
+      "id": "intermediate-117-009",
+      "text": "A recent medical report says that doctors have found a cure.",
+      "startSec": 22.14,
+      "endSec": 26.06
+    },
+    {
+      "id": "intermediate-117-010",
+      "text": "They say that some men are grouchy because they have a physical problem.",
+      "startSec": 26.62,
+      "endSec": 30.34
+    },
+    {
+      "id": "intermediate-117-011",
+      "text": "In other words, they are sick.",
+      "startSec": 30.76,
+      "endSec": 32.44
+    },
+    {
+      "id": "intermediate-117-012",
+      "text": "They need medical help.",
+      "startSec": 32.74,
+      "endSec": 34.06
+    },
+    {
+      "id": "intermediate-117-013",
+      "text": "So the next time your better half is grouchy, don't just sit there.",
+      "startSec": 34.9,
+      "endSec": 38.86
+    },
+    {
+      "id": "intermediate-117-014",
+      "text": "Take him to the doctors.",
+      "startSec": 39.14,
+      "endSec": 40.4
+    },
+    {
+      "id": "intermediate-117-015",
+      "text": "There's one strange thing about the report, though.",
+      "startSec": 40.84,
+      "endSec": 43.22
+    },
+    {
+      "id": "intermediate-117-016",
+      "text": "It doesn't say anything about grouchy girlfriends or wives.",
+      "startSec": 43.58,
+      "endSec": 46.86
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "daebaa695fe14061c8ac67404713b7e957183f5a65eef04e93e5f213a181815c",
+    "automaticChecksOnly": true
+  }
+}

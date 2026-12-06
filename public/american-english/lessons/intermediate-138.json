@@ -1,0 +1,125 @@
+{
+  "id": "intermediate-138",
+  "title": "中级 138 · Don't Catch a Cold（小心不要感冒了）",
+  "category": "intermediate",
+  "lesson": 138,
+  "audioUrl": "/american-english/intermediate-138.mp3",
+  "duration": 50.651,
+  "content": "Lesson 138.\nDon't catch a cold.\nAngela bumps into her old friend Ben on the street.\nHey, Ben, you look as if you need a haircut.\nYeah, I will be wearing pigtails soon if I don't get my haircut.\nBut I hate going to the barbers.\nWhy don't you get a crew cut?\nThat way you won't need to go to the barbers so often.\nBetter still, maybe I should go around bald, right?\nHey, that's cool.\nYou bet.\nThat'll be so cool.\nI might catch a cold.\nNo problem.\nJust wear a wig.\nYou know, Angela, you do actually have a sense of humor.\nWell, when it comes to talking about your hair, what could be funnier?\nGet out of here, you clown.",
+  "cues": [
+    {
+      "id": "intermediate-138-001",
+      "text": "Lesson 138.",
+      "startSec": 4.28,
+      "endSec": 5.8
+    },
+    {
+      "id": "intermediate-138-002",
+      "text": "Don't catch a cold.",
+      "startSec": 6.1,
+      "endSec": 7.38
+    },
+    {
+      "id": "intermediate-138-003",
+      "text": "Angela bumps into her old friend Ben on the street.",
+      "startSec": 8.5,
+      "endSec": 11.88
+    },
+    {
+      "id": "intermediate-138-004",
+      "text": "Hey, Ben, you look as if you need a haircut.",
+      "startSec": 13.44,
+      "endSec": 16.14
+    },
+    {
+      "id": "intermediate-138-005",
+      "text": "Yeah, I will be wearing pigtails soon if I don't get my haircut.",
+      "startSec": 17.6,
+      "endSec": 21.26
+    },
+    {
+      "id": "intermediate-138-006",
+      "text": "But I hate going to the barbers.",
+      "startSec": 21.7,
+      "endSec": 23.94
+    },
+    {
+      "id": "intermediate-138-007",
+      "text": "Why don't you get a crew cut?",
+      "startSec": 24.36,
+      "endSec": 25.87
+    },
+    {
+      "id": "intermediate-138-008",
+      "text": "That way you won't need to go to the barbers so often.",
+      "startSec": 25.87,
+      "endSec": 29.16
+    },
+    {
+      "id": "intermediate-138-009",
+      "text": "Better still, maybe I should go around bald, right?",
+      "startSec": 29.52,
+      "endSec": 32.63
+    },
+    {
+      "id": "intermediate-138-010",
+      "text": "Hey, that's cool.",
+      "startSec": 32.63,
+      "endSec": 33.87
+    },
+    {
+      "id": "intermediate-138-011",
+      "text": "You bet.",
+      "startSec": 33.87,
+      "endSec": 34.94
+    },
+    {
+      "id": "intermediate-138-012",
+      "text": "That'll be so cool.",
+      "startSec": 35.2,
+      "endSec": 36.5
+    },
+    {
+      "id": "intermediate-138-013",
+      "text": "I might catch a cold.",
+      "startSec": 36.9,
+      "endSec": 38.08
+    },
+    {
+      "id": "intermediate-138-014",
+      "text": "No problem.",
+      "startSec": 38.26,
+      "endSec": 39.05
+    },
+    {
+      "id": "intermediate-138-015",
+      "text": "Just wear a wig.",
+      "startSec": 39.05,
+      "endSec": 40.08
+    },
+    {
+      "id": "intermediate-138-016",
+      "text": "You know, Angela, you do actually have a sense of humor.",
+      "startSec": 40.8,
+      "endSec": 44.52
+    },
+    {
+      "id": "intermediate-138-017",
+      "text": "Well, when it comes to talking about your hair, what could be funnier?",
+      "startSec": 44.84,
+      "endSec": 48.64
+    },
+    {
+      "id": "intermediate-138-018",
+      "text": "Get out of here, you clown.",
+      "startSec": 49.0,
+      "endSec": 50.651
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "16e498238a3a8314f23afa8487c3aaa675b03081cb293b6ce8ee8d1b676fcc1d",
+    "automaticChecksOnly": true
+  }
+}

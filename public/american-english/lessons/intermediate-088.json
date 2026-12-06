@@ -1,0 +1,149 @@
+{
+  "id": "intermediate-088",
+  "title": "中级 88 · Bon Voyage!（一路顺风!）",
+  "category": "intermediate",
+  "lesson": 88,
+  "audioUrl": "/american-english/intermediate-088.mp3",
+  "duration": 50.495,
+  "content": "Lesson 88.\nBon voyage!\nJoe is standing in the check-in line at the airport.\nHe has two bags to check in and one carry-on.\nHello, sir.\nMay I have your passport and ticket, please?\nHere you are.\nI'd like to have an aisle seat in the smoking section, please.\nI'll see what I can do.\nI'm sorry.\nThey've all been taken.\nHow about a window seat?\nSure.\nIt doesn't really matter.\nWhat gate does my flight depart from?\nGate 2.\nHere's your boarding pass.\nWe'll begin boarding in about an hour.\nGood.\nThat will give me time to take advantage of the duty-free shop.\nBon voyage!\nThank you.",
+  "cues": [
+    {
+      "id": "intermediate-088-001",
+      "text": "Lesson 88.",
+      "startSec": 3.76,
+      "endSec": 4.98
+    },
+    {
+      "id": "intermediate-088-002",
+      "text": "Bon voyage!",
+      "startSec": 5.4,
+      "endSec": 6.44
+    },
+    {
+      "id": "intermediate-088-003",
+      "text": "Joe is standing in the check-in line at the airport.",
+      "startSec": 7.62,
+      "endSec": 10.62
+    },
+    {
+      "id": "intermediate-088-004",
+      "text": "He has two bags to check in and one carry-on.",
+      "startSec": 10.9,
+      "endSec": 13.94
+    },
+    {
+      "id": "intermediate-088-005",
+      "text": "Hello, sir.",
+      "startSec": 15.08,
+      "endSec": 15.96
+    },
+    {
+      "id": "intermediate-088-006",
+      "text": "May I have your passport and ticket, please?",
+      "startSec": 16.24,
+      "endSec": 18.72
+    },
+    {
+      "id": "intermediate-088-007",
+      "text": "Here you are.",
+      "startSec": 19.26,
+      "endSec": 20.22
+    },
+    {
+      "id": "intermediate-088-008",
+      "text": "I'd like to have an aisle seat in the smoking section, please.",
+      "startSec": 20.84,
+      "endSec": 23.82
+    },
+    {
+      "id": "intermediate-088-009",
+      "text": "I'll see what I can do.",
+      "startSec": 24.08,
+      "endSec": 25.42
+    },
+    {
+      "id": "intermediate-088-010",
+      "text": "I'm sorry.",
+      "startSec": 26.32,
+      "endSec": 27.14
+    },
+    {
+      "id": "intermediate-088-011",
+      "text": "They've all been taken.",
+      "startSec": 27.36,
+      "endSec": 28.64
+    },
+    {
+      "id": "intermediate-088-012",
+      "text": "How about a window seat?",
+      "startSec": 29.04,
+      "endSec": 30.56
+    },
+    {
+      "id": "intermediate-088-013",
+      "text": "Sure.",
+      "startSec": 31.14,
+      "endSec": 31.6
+    },
+    {
+      "id": "intermediate-088-014",
+      "text": "It doesn't really matter.",
+      "startSec": 31.82,
+      "endSec": 33.0
+    },
+    {
+      "id": "intermediate-088-015",
+      "text": "What gate does my flight depart from?",
+      "startSec": 33.6,
+      "endSec": 35.62
+    },
+    {
+      "id": "intermediate-088-016",
+      "text": "Gate 2.",
+      "startSec": 35.82,
+      "endSec": 36.64
+    },
+    {
+      "id": "intermediate-088-017",
+      "text": "Here's your boarding pass.",
+      "startSec": 37.52,
+      "endSec": 38.96
+    },
+    {
+      "id": "intermediate-088-018",
+      "text": "We'll begin boarding in about an hour.",
+      "startSec": 39.2,
+      "endSec": 41.42
+    },
+    {
+      "id": "intermediate-088-019",
+      "text": "Good.",
+      "startSec": 41.94,
+      "endSec": 42.46
+    },
+    {
+      "id": "intermediate-088-020",
+      "text": "That will give me time to take advantage of the duty-free shop.",
+      "startSec": 42.82,
+      "endSec": 46.14
+    },
+    {
+      "id": "intermediate-088-021",
+      "text": "Bon voyage!",
+      "startSec": 46.38,
+      "endSec": 47.4
+    },
+    {
+      "id": "intermediate-088-022",
+      "text": "Thank you.",
+      "startSec": 47.64,
+      "endSec": 48.24
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "9899d72981eae8b520159195f361ff91eb7afb125c28168b004bf636b7091585",
+    "automaticChecksOnly": true
+  }
+}

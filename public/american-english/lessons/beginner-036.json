@@ -1,0 +1,65 @@
+{
+  "id": "beginner-036",
+  "title": "初级 36 · A Lot of Bills（许多账单）",
+  "category": "beginner",
+  "lesson": 36,
+  "audioUrl": "/american-english/beginner-036.mp3",
+  "duration": 17.789,
+  "content": "Lesson 36.\nA lot of bills.\nDo you have any money with you?\nNot much.\nWhy?\nI need to borrow some.\nWhat's the matter?\nI have a lot of bills to pay this month.",
+  "cues": [
+    {
+      "id": "beginner-036-001",
+      "text": "Lesson 36.",
+      "startSec": 1.34,
+      "endSec": 2.56
+    },
+    {
+      "id": "beginner-036-002",
+      "text": "A lot of bills.",
+      "startSec": 3.18,
+      "endSec": 4.62
+    },
+    {
+      "id": "beginner-036-003",
+      "text": "Do you have any money with you?",
+      "startSec": 6.52,
+      "endSec": 8.22
+    },
+    {
+      "id": "beginner-036-004",
+      "text": "Not much.",
+      "startSec": 8.44,
+      "endSec": 9.17
+    },
+    {
+      "id": "beginner-036-005",
+      "text": "Why?",
+      "startSec": 9.17,
+      "endSec": 9.57
+    },
+    {
+      "id": "beginner-036-006",
+      "text": "I need to borrow some.",
+      "startSec": 9.57,
+      "endSec": 11.4
+    },
+    {
+      "id": "beginner-036-007",
+      "text": "What's the matter?",
+      "startSec": 11.54,
+      "endSec": 12.52
+    },
+    {
+      "id": "beginner-036-008",
+      "text": "I have a lot of bills to pay this month.",
+      "startSec": 13.42,
+      "endSec": 15.72
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "54f088f5fb2c91f09b05c5d423f1dfb54015f3a74fb829ddd97d0a3626942961",
+    "automaticChecksOnly": true
+  }
+}

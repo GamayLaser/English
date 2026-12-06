@@ -1,0 +1,83 @@
+{
+  "id": "intermediate-007",
+  "title": "中级 7 · Doctor Death（死亡医生）",
+  "category": "intermediate",
+  "lesson": 7,
+  "audioUrl": "/american-english/intermediate-007.mp3",
+  "duration": 46.367,
+  "content": "Lesson 7.\nDr. Death Whether very sick people should be helped to end their own lives is a question many people cannot answer.\nHowever, Dr. Kevorkian is an exception.\nThat he has done this more than 20 times is known to everyone.\nSome say what he is doing is immoral.\nThey call him Dr. Death.\nOthers say what he is doing is merciful.\nThey call it mercy killing.\nWhether Dr. Kevorkian should be allowed to continue doing this is a real problem for the government.\nThere seem to be two sides to the argument.\nWhich side are you on?",
+  "cues": [
+    {
+      "id": "intermediate-007-001",
+      "text": "Lesson 7.",
+      "startSec": 3.46,
+      "endSec": 4.5
+    },
+    {
+      "id": "intermediate-007-002",
+      "text": "Dr. Death Whether very sick people should be helped to end their own lives is a question many people cannot answer.",
+      "startSec": 4.94,
+      "endSec": 13.72
+    },
+    {
+      "id": "intermediate-007-003",
+      "text": "However, Dr. Kevorkian is an exception.",
+      "startSec": 14.16,
+      "endSec": 17.34
+    },
+    {
+      "id": "intermediate-007-004",
+      "text": "That he has done this more than 20 times is known to everyone.",
+      "startSec": 17.74,
+      "endSec": 21.96
+    },
+    {
+      "id": "intermediate-007-005",
+      "text": "Some say what he is doing is immoral.",
+      "startSec": 22.54,
+      "endSec": 25.04
+    },
+    {
+      "id": "intermediate-007-006",
+      "text": "They call him Dr. Death.",
+      "startSec": 25.28,
+      "endSec": 26.96
+    },
+    {
+      "id": "intermediate-007-007",
+      "text": "Others say what he is doing is merciful.",
+      "startSec": 27.48,
+      "endSec": 30.04
+    },
+    {
+      "id": "intermediate-007-008",
+      "text": "They call it mercy killing.",
+      "startSec": 30.4,
+      "endSec": 32.16
+    },
+    {
+      "id": "intermediate-007-009",
+      "text": "Whether Dr. Kevorkian should be allowed to continue doing this is a real problem for the government.",
+      "startSec": 32.72,
+      "endSec": 38.8
+    },
+    {
+      "id": "intermediate-007-010",
+      "text": "There seem to be two sides to the argument.",
+      "startSec": 39.14,
+      "endSec": 41.74
+    },
+    {
+      "id": "intermediate-007-011",
+      "text": "Which side are you on?",
+      "startSec": 42.1,
+      "endSec": 43.64
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "342a14259d87da253e58cfd2d95f665e6811928bc0f4ee79cd3452a09412df89",
+    "automaticChecksOnly": true
+  }
+}

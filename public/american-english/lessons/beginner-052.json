@@ -1,0 +1,83 @@
+{
+  "id": "beginner-052",
+  "title": "初级 52 · Sam's OK（山姆不错）",
+  "category": "beginner",
+  "lesson": 52,
+  "audioUrl": "/american-english/beginner-052.mp3",
+  "duration": 23.354,
+  "content": "Lesson 52.\nSam's okay.\nDo you like Ray or Sam?\nI like Ray.\nWhy?\nSam's okay, but Ray's taller, cuter, and more interesting.\nWhat about you?\nI like Sam better.\nWhy?\nHe's less proud.\nBesides, he's richer.",
+  "cues": [
+    {
+      "id": "beginner-052-001",
+      "text": "Lesson 52.",
+      "startSec": 1.3,
+      "endSec": 2.68
+    },
+    {
+      "id": "beginner-052-002",
+      "text": "Sam's okay.",
+      "startSec": 3.04,
+      "endSec": 4.32
+    },
+    {
+      "id": "beginner-052-003",
+      "text": "Do you like Ray or Sam?",
+      "startSec": 4.94,
+      "endSec": 7.08
+    },
+    {
+      "id": "beginner-052-004",
+      "text": "I like Ray.",
+      "startSec": 7.46,
+      "endSec": 8.36
+    },
+    {
+      "id": "beginner-052-005",
+      "text": "Why?",
+      "startSec": 8.96,
+      "endSec": 9.62
+    },
+    {
+      "id": "beginner-052-006",
+      "text": "Sam's okay, but Ray's taller, cuter, and more interesting.",
+      "startSec": 9.92,
+      "endSec": 13.9
+    },
+    {
+      "id": "beginner-052-007",
+      "text": "What about you?",
+      "startSec": 14.14,
+      "endSec": 15.0
+    },
+    {
+      "id": "beginner-052-008",
+      "text": "I like Sam better.",
+      "startSec": 15.6,
+      "endSec": 16.8
+    },
+    {
+      "id": "beginner-052-009",
+      "text": "Why?",
+      "startSec": 16.94,
+      "endSec": 17.52
+    },
+    {
+      "id": "beginner-052-010",
+      "text": "He's less proud.",
+      "startSec": 18.06,
+      "endSec": 19.2
+    },
+    {
+      "id": "beginner-052-011",
+      "text": "Besides, he's richer.",
+      "startSec": 19.5,
+      "endSec": 21.24
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "35b3ad2c75ea6e98a4f95ad87cf6ec08a9d1f5045f8c0a4cb58eb3b916988836",
+    "automaticChecksOnly": true
+  }
+}

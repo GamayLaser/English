@@ -1,0 +1,83 @@
+{
+  "id": "beginner-143",
+  "title": "初级 143 · Man's Best Friend（人类最好的朋友）",
+  "category": "beginner",
+  "lesson": 143,
+  "audioUrl": "/american-english/beginner-143.mp3",
+  "duration": 45.244,
+  "content": "Lesson 143.\nMan's Best Friend The dog is man's best friend.\nHe can do many things for us.\nHe can protect our homes.\nHe can guide the blind.\nHe is loyal to his master and never asks for a pay raise.\nThe dog has also made many contributions to English.\nFor example, if there were no dogs, how could a husband tell his wife her cooking tastes like dog food?\nHow could the weathermen say it's raining cats and dogs?\nSo, the next time a dog lifts a leg to your bicycle, don't kick him.\nBend down and say, take your time.",
+  "cues": [
+    {
+      "id": "beginner-143-001",
+      "text": "Lesson 143.",
+      "startSec": 2.2,
+      "endSec": 4.4
+    },
+    {
+      "id": "beginner-143-002",
+      "text": "Man's Best Friend The dog is man's best friend.",
+      "startSec": 4.64,
+      "endSec": 8.68
+    },
+    {
+      "id": "beginner-143-003",
+      "text": "He can do many things for us.",
+      "startSec": 9.08,
+      "endSec": 10.72
+    },
+    {
+      "id": "beginner-143-004",
+      "text": "He can protect our homes.",
+      "startSec": 11.24,
+      "endSec": 12.66
+    },
+    {
+      "id": "beginner-143-005",
+      "text": "He can guide the blind.",
+      "startSec": 13.06,
+      "endSec": 14.34
+    },
+    {
+      "id": "beginner-143-006",
+      "text": "He is loyal to his master and never asks for a pay raise.",
+      "startSec": 14.84,
+      "endSec": 18.98
+    },
+    {
+      "id": "beginner-143-007",
+      "text": "The dog has also made many contributions to English.",
+      "startSec": 20.08,
+      "endSec": 23.68
+    },
+    {
+      "id": "beginner-143-008",
+      "text": "For example, if there were no dogs, how could a husband tell his wife her cooking tastes like dog food?",
+      "startSec": 24.26,
+      "endSec": 30.47
+    },
+    {
+      "id": "beginner-143-009",
+      "text": "How could the weathermen say it's raining cats and dogs?",
+      "startSec": 30.47,
+      "endSec": 34.5
+    },
+    {
+      "id": "beginner-143-010",
+      "text": "So, the next time a dog lifts a leg to your bicycle, don't kick him.",
+      "startSec": 35.26,
+      "endSec": 39.76
+    },
+    {
+      "id": "beginner-143-011",
+      "text": "Bend down and say, take your time.",
+      "startSec": 40.36,
+      "endSec": 43.1
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "f28f37a06a62b1d902d6512d6716ababd148e5e4aa4fc884d6348e7d427ed0cc",
+    "automaticChecksOnly": true
+  }
+}

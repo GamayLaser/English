@@ -1,0 +1,113 @@
+{
+  "id": "intermediate-010",
+  "title": "中级 10 · What Are Friends For?（要不然要朋友干嘛?）",
+  "category": "intermediate",
+  "lesson": 10,
+  "audioUrl": "/american-english/intermediate-010.mp3",
+  "duration": 40.281,
+  "content": "Lesson 10.\nWhat are friends for?\nJane meets her old friend, Fred.\nHi, Fred.\nHow's everything?\nNot so good, I'm afraid.\nSupporting a family is becoming more and more difficult these days.\nWhat you say can't be more true.\nEverything is so expensive.\nI can hardly make ends meet myself.\nOh, really?\nDo you need any money?\nWhat I have is not much, but I can loan you some.\nI'm okay.\nThanks for being so thoughtful anyway.\nWhat are friends for?",
+  "cues": [
+    {
+      "id": "intermediate-010-001",
+      "text": "Lesson 10.",
+      "startSec": 3.28,
+      "endSec": 4.22
+    },
+    {
+      "id": "intermediate-010-002",
+      "text": "What are friends for?",
+      "startSec": 4.62,
+      "endSec": 5.92
+    },
+    {
+      "id": "intermediate-010-003",
+      "text": "Jane meets her old friend, Fred.",
+      "startSec": 7.16,
+      "endSec": 9.46
+    },
+    {
+      "id": "intermediate-010-004",
+      "text": "Hi, Fred.",
+      "startSec": 10.22,
+      "endSec": 11.0
+    },
+    {
+      "id": "intermediate-010-005",
+      "text": "How's everything?",
+      "startSec": 11.12,
+      "endSec": 12.12
+    },
+    {
+      "id": "intermediate-010-006",
+      "text": "Not so good, I'm afraid.",
+      "startSec": 12.64,
+      "endSec": 14.32
+    },
+    {
+      "id": "intermediate-010-007",
+      "text": "Supporting a family is becoming more and more difficult these days.",
+      "startSec": 14.68,
+      "endSec": 18.58
+    },
+    {
+      "id": "intermediate-010-008",
+      "text": "What you say can't be more true.",
+      "startSec": 18.82,
+      "endSec": 20.98
+    },
+    {
+      "id": "intermediate-010-009",
+      "text": "Everything is so expensive.",
+      "startSec": 21.34,
+      "endSec": 23.3
+    },
+    {
+      "id": "intermediate-010-010",
+      "text": "I can hardly make ends meet myself.",
+      "startSec": 23.66,
+      "endSec": 26.06
+    },
+    {
+      "id": "intermediate-010-011",
+      "text": "Oh, really?",
+      "startSec": 26.64,
+      "endSec": 27.56
+    },
+    {
+      "id": "intermediate-010-012",
+      "text": "Do you need any money?",
+      "startSec": 27.94,
+      "endSec": 29.18
+    },
+    {
+      "id": "intermediate-010-013",
+      "text": "What I have is not much, but I can loan you some.",
+      "startSec": 29.58,
+      "endSec": 32.64
+    },
+    {
+      "id": "intermediate-010-014",
+      "text": "I'm okay.",
+      "startSec": 32.88,
+      "endSec": 33.68
+    },
+    {
+      "id": "intermediate-010-015",
+      "text": "Thanks for being so thoughtful anyway.",
+      "startSec": 33.94,
+      "endSec": 36.22
+    },
+    {
+      "id": "intermediate-010-016",
+      "text": "What are friends for?",
+      "startSec": 36.74,
+      "endSec": 37.78
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "6803db04fd5f13a3308a91aab8d5fd50ea11bc0e95f1c8ae241b368e3ba0bea7",
+    "automaticChecksOnly": true
+  }
+}

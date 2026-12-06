@@ -1,0 +1,155 @@
+{
+  "id": "starter-001",
+  "title": "入门 1 · Greetings（打招呼）",
+  "category": "starter",
+  "lesson": 1,
+  "audioUrl": "/american-english/starter-001.mp3",
+  "duration": 38.008,
+  "content": "Lesson one.\nGreetings.\nPart A.\nGood morning, May.\nHow are you?\nHi, Tom.\nI'm fine.\nAnd you?\nNot bad.\nThanks.\nGood.\nSee you.\nBye.\nPart B.\nHi, May.\nHow's it going?\nGreat.\nAnd how are you doing?\nNot bad.\nOkay.\nSee you later.\nTake care.\nYou too!",
+  "cues": [
+    {
+      "id": "starter-001-001",
+      "text": "Lesson one.",
+      "startSec": 1.68,
+      "endSec": 2.72
+    },
+    {
+      "id": "starter-001-002",
+      "text": "Greetings.",
+      "startSec": 3.2,
+      "endSec": 4.06
+    },
+    {
+      "id": "starter-001-003",
+      "text": "Part A.",
+      "startSec": 4.82,
+      "endSec": 5.7
+    },
+    {
+      "id": "starter-001-004",
+      "text": "Good morning, May.",
+      "startSec": 6.76,
+      "endSec": 7.96
+    },
+    {
+      "id": "starter-001-005",
+      "text": "How are you?",
+      "startSec": 8.2,
+      "endSec": 9.06
+    },
+    {
+      "id": "starter-001-006",
+      "text": "Hi, Tom.",
+      "startSec": 9.62,
+      "endSec": 10.54
+    },
+    {
+      "id": "starter-001-007",
+      "text": "I'm fine.",
+      "startSec": 10.74,
+      "endSec": 11.64
+    },
+    {
+      "id": "starter-001-008",
+      "text": "And you?",
+      "startSec": 11.78,
+      "endSec": 12.44
+    },
+    {
+      "id": "starter-001-009",
+      "text": "Not bad.",
+      "startSec": 13.14,
+      "endSec": 14.0
+    },
+    {
+      "id": "starter-001-010",
+      "text": "Thanks.",
+      "startSec": 14.06,
+      "endSec": 14.64
+    },
+    {
+      "id": "starter-001-011",
+      "text": "Good.",
+      "startSec": 15.08,
+      "endSec": 15.6
+    },
+    {
+      "id": "starter-001-012",
+      "text": "See you.",
+      "startSec": 15.78,
+      "endSec": 16.42
+    },
+    {
+      "id": "starter-001-013",
+      "text": "Bye.",
+      "startSec": 16.72,
+      "endSec": 17.36
+    },
+    {
+      "id": "starter-001-014",
+      "text": "Part B.",
+      "startSec": 21.6,
+      "endSec": 22.24
+    },
+    {
+      "id": "starter-001-015",
+      "text": "Hi, May.",
+      "startSec": 23.72,
+      "endSec": 24.44
+    },
+    {
+      "id": "starter-001-016",
+      "text": "How's it going?",
+      "startSec": 24.88,
+      "endSec": 26.02
+    },
+    {
+      "id": "starter-001-017",
+      "text": "Great.",
+      "startSec": 26.56,
+      "endSec": 27.22
+    },
+    {
+      "id": "starter-001-018",
+      "text": "And how are you doing?",
+      "startSec": 27.66,
+      "endSec": 29.34
+    },
+    {
+      "id": "starter-001-019",
+      "text": "Not bad.",
+      "startSec": 30.0,
+      "endSec": 30.88
+    },
+    {
+      "id": "starter-001-020",
+      "text": "Okay.",
+      "startSec": 31.3,
+      "endSec": 31.92
+    },
+    {
+      "id": "starter-001-021",
+      "text": "See you later.",
+      "startSec": 32.06,
+      "endSec": 33.0
+    },
+    {
+      "id": "starter-001-022",
+      "text": "Take care.",
+      "startSec": 33.4,
+      "endSec": 34.18
+    },
+    {
+      "id": "starter-001-023",
+      "text": "You too!",
+      "startSec": 34.4,
+      "endSec": 35.38
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "f8cff85a5d59729f21b7d416698b99957302e220aebaba756a52d4c6dc151dbf",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "beginner-048",
+  "title": "初级 48 · Don't Mention It（别客气）",
+  "category": "beginner",
+  "lesson": 48,
+  "audioUrl": "/american-english/beginner-048.mp3",
+  "duration": 15.935,
+  "content": "Lesson 48.\nDon't mention it.\nExcuse me, Chris.\nCould you pass me the sugar, please?\nSure.\nHere you are.\nThanks.\nDon't mention it.",
+  "cues": [
+    {
+      "id": "beginner-048-001",
+      "text": "Lesson 48.",
+      "startSec": 1.04,
+      "endSec": 2.38
+    },
+    {
+      "id": "beginner-048-002",
+      "text": "Don't mention it.",
+      "startSec": 2.64,
+      "endSec": 3.82
+    },
+    {
+      "id": "beginner-048-003",
+      "text": "Excuse me, Chris.",
+      "startSec": 6.18,
+      "endSec": 7.32
+    },
+    {
+      "id": "beginner-048-004",
+      "text": "Could you pass me the sugar, please?",
+      "startSec": 7.62,
+      "endSec": 9.8
+    },
+    {
+      "id": "beginner-048-005",
+      "text": "Sure.",
+      "startSec": 10.12,
+      "endSec": 10.6
+    },
+    {
+      "id": "beginner-048-006",
+      "text": "Here you are.",
+      "startSec": 10.6,
+      "endSec": 11.6
+    },
+    {
+      "id": "beginner-048-007",
+      "text": "Thanks.",
+      "startSec": 11.98,
+      "endSec": 12.64
+    },
+    {
+      "id": "beginner-048-008",
+      "text": "Don't mention it.",
+      "startSec": 12.82,
+      "endSec": 13.88
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "1c34cc8d91eac39a4ac40a70ef49f7ea97998665a0ce5b35c3118a85a74e4739",
+    "automaticChecksOnly": true
+  }
+}

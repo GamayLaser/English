@@ -1,0 +1,155 @@
+{
+  "id": "intermediate-102",
+  "title": "中级 102 · Old Wives' Tales（无稽之谈）",
+  "category": "intermediate",
+  "lesson": 102,
+  "audioUrl": "/american-english/intermediate-102.mp3",
+  "duration": 66.586,
+  "content": "Lesson 102.\nOld wives' tales.\nConnie and Willie are talking about the previous lesson.\nDo you believe what they say about chili peppers?\nFrankly speaking, I don't.\nThe last time I got hurt playing soccer, my mom told me not to eat anything spicy.\nShe said it will irritate the wound.\nMy mom is the same.\nFor example, according to her, eating fish eyes is good for the eyes.\nIf you think that's weird, listen to this.\nMy mom says eating pig's brains makes you smart.\nAre you kidding?\nFrankly speaking, I don't believe in any of these old wives' tales.\nI wish you would tell that to my mom.\nI'm sick of eating pig's brains.\nPoor guy.\nDon't tell anyone, okay?\nOr I'll never hear the end of it.\nOkay.\nIt doesn't work anyway.\nWhat do you mean?\nI'm only kidding.\nYou're at least as smart as a pig.",
+  "cues": [
+    {
+      "id": "intermediate-102-001",
+      "text": "Lesson 102.",
+      "startSec": 3.66,
+      "endSec": 5.26
+    },
+    {
+      "id": "intermediate-102-002",
+      "text": "Old wives' tales.",
+      "startSec": 6.04,
+      "endSec": 7.4
+    },
+    {
+      "id": "intermediate-102-003",
+      "text": "Connie and Willie are talking about the previous lesson.",
+      "startSec": 8.6,
+      "endSec": 12.06
+    },
+    {
+      "id": "intermediate-102-004",
+      "text": "Do you believe what they say about chili peppers?",
+      "startSec": 12.88,
+      "endSec": 15.88
+    },
+    {
+      "id": "intermediate-102-005",
+      "text": "Frankly speaking, I don't.",
+      "startSec": 16.48,
+      "endSec": 18.26
+    },
+    {
+      "id": "intermediate-102-006",
+      "text": "The last time I got hurt playing soccer, my mom told me not to eat anything spicy.",
+      "startSec": 18.74,
+      "endSec": 23.8
+    },
+    {
+      "id": "intermediate-102-007",
+      "text": "She said it will irritate the wound.",
+      "startSec": 24.08,
+      "endSec": 25.94
+    },
+    {
+      "id": "intermediate-102-008",
+      "text": "My mom is the same.",
+      "startSec": 26.14,
+      "endSec": 27.62
+    },
+    {
+      "id": "intermediate-102-009",
+      "text": "For example, according to her, eating fish eyes is good for the eyes.",
+      "startSec": 27.88,
+      "endSec": 32.76
+    },
+    {
+      "id": "intermediate-102-010",
+      "text": "If you think that's weird, listen to this.",
+      "startSec": 33.26,
+      "endSec": 35.74
+    },
+    {
+      "id": "intermediate-102-011",
+      "text": "My mom says eating pig's brains makes you smart.",
+      "startSec": 36.5,
+      "endSec": 39.78
+    },
+    {
+      "id": "intermediate-102-012",
+      "text": "Are you kidding?",
+      "startSec": 40.08,
+      "endSec": 41.24
+    },
+    {
+      "id": "intermediate-102-013",
+      "text": "Frankly speaking, I don't believe in any of these old wives' tales.",
+      "startSec": 41.62,
+      "endSec": 46.02
+    },
+    {
+      "id": "intermediate-102-014",
+      "text": "I wish you would tell that to my mom.",
+      "startSec": 46.5,
+      "endSec": 48.48
+    },
+    {
+      "id": "intermediate-102-015",
+      "text": "I'm sick of eating pig's brains.",
+      "startSec": 49.0,
+      "endSec": 50.92
+    },
+    {
+      "id": "intermediate-102-016",
+      "text": "Poor guy.",
+      "startSec": 51.0,
+      "endSec": 51.98
+    },
+    {
+      "id": "intermediate-102-017",
+      "text": "Don't tell anyone, okay?",
+      "startSec": 52.64,
+      "endSec": 54.16
+    },
+    {
+      "id": "intermediate-102-018",
+      "text": "Or I'll never hear the end of it.",
+      "startSec": 54.56,
+      "endSec": 56.12
+    },
+    {
+      "id": "intermediate-102-019",
+      "text": "Okay.",
+      "startSec": 56.3,
+      "endSec": 56.94
+    },
+    {
+      "id": "intermediate-102-020",
+      "text": "It doesn't work anyway.",
+      "startSec": 57.2,
+      "endSec": 58.66
+    },
+    {
+      "id": "intermediate-102-021",
+      "text": "What do you mean?",
+      "startSec": 59.4,
+      "endSec": 60.2
+    },
+    {
+      "id": "intermediate-102-022",
+      "text": "I'm only kidding.",
+      "startSec": 60.5,
+      "endSec": 61.64
+    },
+    {
+      "id": "intermediate-102-023",
+      "text": "You're at least as smart as a pig.",
+      "startSec": 61.82,
+      "endSec": 63.94
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "74ac9594bac8082daea65525bab252140bfb7e1ddd755670b2b9ea3a2161aa98",
+    "automaticChecksOnly": true
+  }
+}

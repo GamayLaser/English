@@ -1,0 +1,119 @@
+{
+  "id": "intermediate-083",
+  "title": "中级 83 · Man's Best Friend（人类最好的朋友）",
+  "category": "intermediate",
+  "lesson": 83,
+  "audioUrl": "/american-english/intermediate-083.mp3",
+  "duration": 56.79,
+  "content": "Lesson 83,\nMan's Best Friend\nOf all the animals of the Chinese horoscope, the dog really stands out.\nWhich other animal can compare to the dog?\nThe horse?\nNo, he's always horsing around.\nThe monkey?\nNo, he's always monkeying around.\nThe dog is a loyal companion.\nHe makes us feel safe.\nHe helps us keep thieves out of our homes.\nThe dog has also helped us with our English.\nFor example, if there were no dogs, how could people complain about leading a dog's life?\nAnd how could the weatherman say, it's raining cats and dogs?\nThe dog is truly man's best friend.\nSo the next time a dog lifts a leg to your car, don't get angry.\nJust let it obey the call of nature.",
+  "cues": [
+    {
+      "id": "intermediate-083-001",
+      "text": "Lesson 83,",
+      "startSec": 3.58,
+      "endSec": 4.92
+    },
+    {
+      "id": "intermediate-083-002",
+      "text": "Man's Best Friend",
+      "startSec": 5.28,
+      "endSec": 6.62
+    },
+    {
+      "id": "intermediate-083-003",
+      "text": "Of all the animals of the Chinese horoscope, the dog really stands out.",
+      "startSec": 8.16,
+      "endSec": 12.86
+    },
+    {
+      "id": "intermediate-083-004",
+      "text": "Which other animal can compare to the dog?",
+      "startSec": 13.4,
+      "endSec": 16.02
+    },
+    {
+      "id": "intermediate-083-005",
+      "text": "The horse?",
+      "startSec": 16.36,
+      "endSec": 17.08
+    },
+    {
+      "id": "intermediate-083-006",
+      "text": "No, he's always horsing around.",
+      "startSec": 17.48,
+      "endSec": 19.68
+    },
+    {
+      "id": "intermediate-083-007",
+      "text": "The monkey?",
+      "startSec": 19.92,
+      "endSec": 20.7
+    },
+    {
+      "id": "intermediate-083-008",
+      "text": "No, he's always monkeying around.",
+      "startSec": 20.98,
+      "endSec": 23.56
+    },
+    {
+      "id": "intermediate-083-009",
+      "text": "The dog is a loyal companion.",
+      "startSec": 24.1,
+      "endSec": 26.02
+    },
+    {
+      "id": "intermediate-083-010",
+      "text": "He makes us feel safe.",
+      "startSec": 26.28,
+      "endSec": 27.88
+    },
+    {
+      "id": "intermediate-083-011",
+      "text": "He helps us keep thieves out of our homes.",
+      "startSec": 28.24,
+      "endSec": 30.88
+    },
+    {
+      "id": "intermediate-083-012",
+      "text": "The dog has also helped us with our English.",
+      "startSec": 31.09,
+      "endSec": 33.55
+    },
+    {
+      "id": "intermediate-083-013",
+      "text": "For example, if there were no dogs, how could people complain about leading a dog's life?",
+      "startSec": 34.12,
+      "endSec": 40.08
+    },
+    {
+      "id": "intermediate-083-014",
+      "text": "And how could the weatherman say, it's raining cats and dogs?",
+      "startSec": 40.48,
+      "endSec": 44.1
+    },
+    {
+      "id": "intermediate-083-015",
+      "text": "The dog is truly man's best friend.",
+      "startSec": 44.9,
+      "endSec": 47.16
+    },
+    {
+      "id": "intermediate-083-016",
+      "text": "So the next time a dog lifts a leg to your car, don't get angry.",
+      "startSec": 47.62,
+      "endSec": 51.62
+    },
+    {
+      "id": "intermediate-083-017",
+      "text": "Just let it obey the call of nature.",
+      "startSec": 51.88,
+      "endSec": 54.2
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "aedaee94490d068f8562f268139a948099dc9477de0eef137a96bb28372a7dc9",
+    "automaticChecksOnly": true
+  }
+}

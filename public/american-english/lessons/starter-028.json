@@ -1,0 +1,107 @@
+{
+  "id": "starter-028",
+  "title": "入门 28 · Going to the Movies（看电影）",
+  "category": "starter",
+  "lesson": 28,
+  "audioUrl": "/american-english/starter-028.mp3",
+  "duration": 46.054,
+  "content": "Lesson 28 going to the movies part a Can I have two tickets for Titanic please for what time the 930 p.m.\nShow, please?\nI'm afraid it's full.\nHow about the midnight show?\nThat'll be fine Can I have our seats up front, please?\nSure.\nThat'll be $20, please\npart B\nWhere were you last night?\nI was at the movies.\nI went to see Titanic How was it?\nIt was fantastic.\nThe main actor and actress really did a good job.\nSounds like it was a very good movie.\nYou can say that again!",
+  "cues": [
+    {
+      "id": "starter-028-001",
+      "text": "Lesson 28 going to the movies part a Can I have two tickets for Titanic please for what time the 930 p.m.",
+      "startSec": 1.6,
+      "endSec": 12.35
+    },
+    {
+      "id": "starter-028-002",
+      "text": "Show, please?",
+      "startSec": 12.35,
+      "endSec": 13.2
+    },
+    {
+      "id": "starter-028-003",
+      "text": "I'm afraid it's full.",
+      "startSec": 13.54,
+      "endSec": 14.78
+    },
+    {
+      "id": "starter-028-004",
+      "text": "How about the midnight show?",
+      "startSec": 14.98,
+      "endSec": 16.5
+    },
+    {
+      "id": "starter-028-005",
+      "text": "That'll be fine Can I have our seats up front, please?",
+      "startSec": 16.72,
+      "endSec": 20.68
+    },
+    {
+      "id": "starter-028-006",
+      "text": "Sure.",
+      "startSec": 21.02,
+      "endSec": 21.7
+    },
+    {
+      "id": "starter-028-007",
+      "text": "That'll be $20, please",
+      "startSec": 22.0,
+      "endSec": 23.88
+    },
+    {
+      "id": "starter-028-008",
+      "text": "part B",
+      "startSec": 24.59,
+      "endSec": 25.77
+    },
+    {
+      "id": "starter-028-009",
+      "text": "Where were you last night?",
+      "startSec": 27.42,
+      "endSec": 28.94
+    },
+    {
+      "id": "starter-028-010",
+      "text": "I was at the movies.",
+      "startSec": 29.34,
+      "endSec": 30.58
+    },
+    {
+      "id": "starter-028-011",
+      "text": "I went to see Titanic How was it?",
+      "startSec": 30.9,
+      "endSec": 33.88
+    },
+    {
+      "id": "starter-028-012",
+      "text": "It was fantastic.",
+      "startSec": 34.24,
+      "endSec": 35.8
+    },
+    {
+      "id": "starter-028-013",
+      "text": "The main actor and actress really did a good job.",
+      "startSec": 36.16,
+      "endSec": 39.56
+    },
+    {
+      "id": "starter-028-014",
+      "text": "Sounds like it was a very good movie.",
+      "startSec": 40.0,
+      "endSec": 42.14
+    },
+    {
+      "id": "starter-028-015",
+      "text": "You can say that again!",
+      "startSec": 42.28,
+      "endSec": 43.8
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "5645a3371a196f647262f8343a70e2097efd457606f5831828e8ac0d909bf5c8",
+    "automaticChecksOnly": true
+  }
+}

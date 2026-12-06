@@ -1,0 +1,71 @@
+{
+  "id": "intermediate-053",
+  "title": "中级 53 · Monkeying Around（猴子吃大餐）",
+  "category": "intermediate",
+  "lesson": 53,
+  "audioUrl": "/american-english/intermediate-053.mp3",
+  "duration": 48.588,
+  "content": "Lesson 53,\nMonkeying Around.\nThai people believe that keeping monkeys happy brings good luck, so every year there's a day on which they have a special treat for monkeys called the annual monkey feast.\nHundreds of monkeys come from the mountains to sit at long buffet tables, which are piled high with bananas, peanuts, watermelons, and cabbage.\nMonkeys will be monkeys.\nSo they fool around and fights break out, but nobody seems to care.\nNeither do the monkeys.\nThey just stare back at the crowds of people who turn out to watch them.\nThen they continue to monkey around and have a good time.",
+  "cues": [
+    {
+      "id": "intermediate-053-001",
+      "text": "Lesson 53,",
+      "startSec": 3.68,
+      "endSec": 5.16
+    },
+    {
+      "id": "intermediate-053-002",
+      "text": "Monkeying Around.",
+      "startSec": 5.54,
+      "endSec": 7.06
+    },
+    {
+      "id": "intermediate-053-003",
+      "text": "Thai people believe that keeping monkeys happy brings good luck, so every year there's a day on which they have a special treat for monkeys called the annual monkey feast.",
+      "startSec": 8.24,
+      "endSec": 19.2
+    },
+    {
+      "id": "intermediate-053-004",
+      "text": "Hundreds of monkeys come from the mountains to sit at long buffet tables, which are piled high with bananas, peanuts, watermelons, and cabbage.",
+      "startSec": 19.72,
+      "endSec": 29.2
+    },
+    {
+      "id": "intermediate-053-005",
+      "text": "Monkeys will be monkeys.",
+      "startSec": 29.72,
+      "endSec": 31.36
+    },
+    {
+      "id": "intermediate-053-006",
+      "text": "So they fool around and fights break out, but nobody seems to care.",
+      "startSec": 31.66,
+      "endSec": 36.24
+    },
+    {
+      "id": "intermediate-053-007",
+      "text": "Neither do the monkeys.",
+      "startSec": 36.6,
+      "endSec": 38.0
+    },
+    {
+      "id": "intermediate-053-008",
+      "text": "They just stare back at the crowds of people who turn out to watch them.",
+      "startSec": 38.34,
+      "endSec": 42.2
+    },
+    {
+      "id": "intermediate-053-009",
+      "text": "Then they continue to monkey around and have a good time.",
+      "startSec": 42.68,
+      "endSec": 46.3
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "41a8bf9683687441490f6a14863110299cd556bc04e04d55764c4628e20f59bc",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "intermediate-008",
+  "title": "中级 8 · No Hearts or No Brains?（铁石心肠还是没脑筋?）",
+  "category": "intermediate",
+  "lesson": 8,
+  "audioUrl": "/american-english/intermediate-008.mp3",
+  "duration": 43.598,
+  "content": "Lesson 8.\nNo hearts or no brains.\nHelen and Dick are talking about the previous article.\nI don't understand how people can think Dr. Kevorkian is doing the right thing.\nWell, helping people die with dignity is not that bad, is it?\nDon't you know?\nWhere there is life, there is hope.\nCome on, be realistic.\nThose people who want to die are suffering.\nIt's better that they go quickly and painlessly.\nAll you men have no hearts.\nAnd all you women have no brains.",
+  "cues": [
+    {
+      "id": "intermediate-008-001",
+      "text": "Lesson 8.",
+      "startSec": 2.89,
+      "endSec": 4.23
+    },
+    {
+      "id": "intermediate-008-002",
+      "text": "No hearts or no brains.",
+      "startSec": 4.72,
+      "endSec": 6.8
+    },
+    {
+      "id": "intermediate-008-003",
+      "text": "Helen and Dick are talking about the previous article.",
+      "startSec": 7.98,
+      "endSec": 11.4
+    },
+    {
+      "id": "intermediate-008-004",
+      "text": "I don't understand how people can think Dr. Kevorkian is doing the right thing.",
+      "startSec": 12.46,
+      "endSec": 17.4
+    },
+    {
+      "id": "intermediate-008-005",
+      "text": "Well, helping people die with dignity is not that bad, is it?",
+      "startSec": 18.1,
+      "endSec": 22.66
+    },
+    {
+      "id": "intermediate-008-006",
+      "text": "Don't you know?",
+      "startSec": 22.86,
+      "endSec": 23.84
+    },
+    {
+      "id": "intermediate-008-007",
+      "text": "Where there is life, there is hope.",
+      "startSec": 24.02,
+      "endSec": 26.36
+    },
+    {
+      "id": "intermediate-008-008",
+      "text": "Come on, be realistic.",
+      "startSec": 26.64,
+      "endSec": 28.68
+    },
+    {
+      "id": "intermediate-008-009",
+      "text": "Those people who want to die are suffering.",
+      "startSec": 29.02,
+      "endSec": 31.56
+    },
+    {
+      "id": "intermediate-008-010",
+      "text": "It's better that they go quickly and painlessly.",
+      "startSec": 31.8,
+      "endSec": 35.9
+    },
+    {
+      "id": "intermediate-008-011",
+      "text": "All you men have no hearts.",
+      "startSec": 36.36,
+      "endSec": 38.64
+    },
+    {
+      "id": "intermediate-008-012",
+      "text": "And all you women have no brains.",
+      "startSec": 39.08,
+      "endSec": 41.24
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "022d6e540db4e78a578375b5f8c297f697fa48f596323d2e236b77c697c405c8",
+    "automaticChecksOnly": true
+  }
+}

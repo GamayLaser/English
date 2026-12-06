@@ -1,0 +1,65 @@
+{
+  "id": "beginner-065",
+  "title": "初级 65 · The Fortune-teller（算命师）",
+  "category": "beginner",
+  "lesson": 65,
+  "audioUrl": "/american-english/beginner-065.mp3",
+  "duration": 32.758,
+  "content": "Lesson 65.\nThe Fortune Teller My friend Mike is a fortune teller.\nHe often tells me many things about my future.\nFirst, I will become a father next year.\nThen, I will get a promotion and earn a lot of money.\nTwo years later, I will buy a new car.\nSoon after that, I will be able to afford a new house.\nI'm not superstitious, but I hope he's right.",
+  "cues": [
+    {
+      "id": "beginner-065-001",
+      "text": "Lesson 65.",
+      "startSec": 1.02,
+      "endSec": 2.5
+    },
+    {
+      "id": "beginner-065-002",
+      "text": "The Fortune Teller My friend Mike is a fortune teller.",
+      "startSec": 2.66,
+      "endSec": 7.12
+    },
+    {
+      "id": "beginner-065-003",
+      "text": "He often tells me many things about my future.",
+      "startSec": 7.64,
+      "endSec": 11.06
+    },
+    {
+      "id": "beginner-065-004",
+      "text": "First, I will become a father next year.",
+      "startSec": 11.76,
+      "endSec": 14.82
+    },
+    {
+      "id": "beginner-065-005",
+      "text": "Then, I will get a promotion and earn a lot of money.",
+      "startSec": 15.62,
+      "endSec": 19.18
+    },
+    {
+      "id": "beginner-065-006",
+      "text": "Two years later, I will buy a new car.",
+      "startSec": 19.92,
+      "endSec": 22.42
+    },
+    {
+      "id": "beginner-065-007",
+      "text": "Soon after that, I will be able to afford a new house.",
+      "startSec": 23.14,
+      "endSec": 26.7
+    },
+    {
+      "id": "beginner-065-008",
+      "text": "I'm not superstitious, but I hope he's right.",
+      "startSec": 27.52,
+      "endSec": 30.66
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "b536810e9d25f0b444887fd211a736a1784725025a608fbb0338b740b2287195",
+    "automaticChecksOnly": true
+  }
+}

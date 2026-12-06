@@ -1,0 +1,143 @@
+{
+  "id": "intermediate-054",
+  "title": "中级 54 · Variety Is the Spice of Life（人生要多彩多姿）",
+  "category": "intermediate",
+  "lesson": 54,
+  "audioUrl": "/american-english/intermediate-054.mp3",
+  "duration": 53.264,
+  "content": "Lesson 54.\nVariety is the spice of life.\nBarney and Debbie are on vacation in Bangkok.\nSo where are you taking me out to dinner tonight, Barney?\nLet's go to Phuket.\nIt has the most beautiful sunsets that you will ever see.\nThat's also where you can get a wide range of exotic foods.\nSounds good.\nWhat have you got in mind?\nI've been dying to try monkey brains again.\nWhat?\nYou've got to be kidding!\nNo way!\nCome on!\nHaven't you learned that variety is the spice of life?\nYou just said again!\nHave you tried it before?\nSure!\nIt's delicious!\nNo wonder!\nSometimes you act like a monkey!",
+  "cues": [
+    {
+      "id": "intermediate-054-001",
+      "text": "Lesson 54.",
+      "startSec": 3.36,
+      "endSec": 4.66
+    },
+    {
+      "id": "intermediate-054-002",
+      "text": "Variety is the spice of life.",
+      "startSec": 5.06,
+      "endSec": 7.34
+    },
+    {
+      "id": "intermediate-054-003",
+      "text": "Barney and Debbie are on vacation in Bangkok.",
+      "startSec": 8.68,
+      "endSec": 11.78
+    },
+    {
+      "id": "intermediate-054-004",
+      "text": "So where are you taking me out to dinner tonight, Barney?",
+      "startSec": 12.74,
+      "endSec": 15.88
+    },
+    {
+      "id": "intermediate-054-005",
+      "text": "Let's go to Phuket.",
+      "startSec": 16.64,
+      "endSec": 17.88
+    },
+    {
+      "id": "intermediate-054-006",
+      "text": "It has the most beautiful sunsets that you will ever see.",
+      "startSec": 18.28,
+      "endSec": 21.98
+    },
+    {
+      "id": "intermediate-054-007",
+      "text": "That's also where you can get a wide range of exotic foods.",
+      "startSec": 22.48,
+      "endSec": 25.96
+    },
+    {
+      "id": "intermediate-054-008",
+      "text": "Sounds good.",
+      "startSec": 26.22,
+      "endSec": 27.28
+    },
+    {
+      "id": "intermediate-054-009",
+      "text": "What have you got in mind?",
+      "startSec": 27.56,
+      "endSec": 29.12
+    },
+    {
+      "id": "intermediate-054-010",
+      "text": "I've been dying to try monkey brains again.",
+      "startSec": 29.56,
+      "endSec": 32.4
+    },
+    {
+      "id": "intermediate-054-011",
+      "text": "What?",
+      "startSec": 32.56,
+      "endSec": 33.04
+    },
+    {
+      "id": "intermediate-054-012",
+      "text": "You've got to be kidding!",
+      "startSec": 33.42,
+      "endSec": 35.18
+    },
+    {
+      "id": "intermediate-054-013",
+      "text": "No way!",
+      "startSec": 35.24,
+      "endSec": 36.36
+    },
+    {
+      "id": "intermediate-054-014",
+      "text": "Come on!",
+      "startSec": 36.7,
+      "endSec": 37.56
+    },
+    {
+      "id": "intermediate-054-015",
+      "text": "Haven't you learned that variety is the spice of life?",
+      "startSec": 37.84,
+      "endSec": 40.76
+    },
+    {
+      "id": "intermediate-054-016",
+      "text": "You just said again!",
+      "startSec": 41.06,
+      "endSec": 42.82
+    },
+    {
+      "id": "intermediate-054-017",
+      "text": "Have you tried it before?",
+      "startSec": 43.08,
+      "endSec": 44.72
+    },
+    {
+      "id": "intermediate-054-018",
+      "text": "Sure!",
+      "startSec": 45.08,
+      "endSec": 45.57
+    },
+    {
+      "id": "intermediate-054-019",
+      "text": "It's delicious!",
+      "startSec": 45.57,
+      "endSec": 46.74
+    },
+    {
+      "id": "intermediate-054-020",
+      "text": "No wonder!",
+      "startSec": 47.1,
+      "endSec": 48.3
+    },
+    {
+      "id": "intermediate-054-021",
+      "text": "Sometimes you act like a monkey!",
+      "startSec": 48.7,
+      "endSec": 51.1
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "7b7e4b2a852584407c08c532bef9d088a10862eb19d911144a53af22762024a1",
+    "automaticChecksOnly": true
+  }
+}

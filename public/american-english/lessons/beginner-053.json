@@ -1,0 +1,59 @@
+{
+  "id": "beginner-053",
+  "title": "初级 53 · Country Life（乡间生活）",
+  "category": "beginner",
+  "lesson": 53,
+  "audioUrl": "/american-english/beginner-053.mp3",
+  "duration": 26.619,
+  "content": "Lesson 53,\nCountry Life My parents prefer to live in the country.\nThe streets there are cleaner,\nthe air is fresher, and the people are nicer and friendlier.\nBesides, it is busier and noisier in the city.\nBut above all, it is safer to live in the country.\nMy parents believe in saying, safety first.",
+  "cues": [
+    {
+      "id": "beginner-053-001",
+      "text": "Lesson 53,",
+      "startSec": 1.1,
+      "endSec": 2.56
+    },
+    {
+      "id": "beginner-053-002",
+      "text": "Country Life My parents prefer to live in the country.",
+      "startSec": 2.82,
+      "endSec": 7.0
+    },
+    {
+      "id": "beginner-053-003",
+      "text": "The streets there are cleaner,",
+      "startSec": 7.32,
+      "endSec": 9.08
+    },
+    {
+      "id": "beginner-053-004",
+      "text": "the air is fresher, and the people are nicer and friendlier.",
+      "startSec": 9.46,
+      "endSec": 13.08
+    },
+    {
+      "id": "beginner-053-005",
+      "text": "Besides, it is busier and noisier in the city.",
+      "startSec": 13.62,
+      "endSec": 16.82
+    },
+    {
+      "id": "beginner-053-006",
+      "text": "But above all, it is safer to live in the country.",
+      "startSec": 17.34,
+      "endSec": 20.54
+    },
+    {
+      "id": "beginner-053-007",
+      "text": "My parents believe in saying, safety first.",
+      "startSec": 21.12,
+      "endSec": 24.06
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "197493802ae11a2a0113c39dcda04090b3b17763074acd45f350f98f170aed91",
+    "automaticChecksOnly": true
+  }
+}

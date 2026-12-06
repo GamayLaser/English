@@ -1,0 +1,59 @@
+{
+  "id": "beginner-028",
+  "title": "初级 28 · I Always Walk（我都是走路去）",
+  "category": "beginner",
+  "lesson": 28,
+  "audioUrl": "/american-english/beginner-028.mp3",
+  "duration": 20.82,
+  "content": "Lesson 28.\nI always walk.\nHow do you go to school, Judy?\nI usually take a bus, but sometimes I ride my bicycle.\nWhat about you?\nI live near our school, so I always walk.\nYou're lucky.",
+  "cues": [
+    {
+      "id": "beginner-028-001",
+      "text": "Lesson 28.",
+      "startSec": 1.2,
+      "endSec": 2.48
+    },
+    {
+      "id": "beginner-028-002",
+      "text": "I always walk.",
+      "startSec": 2.88,
+      "endSec": 4.08
+    },
+    {
+      "id": "beginner-028-003",
+      "text": "How do you go to school, Judy?",
+      "startSec": 5.34,
+      "endSec": 7.22
+    },
+    {
+      "id": "beginner-028-004",
+      "text": "I usually take a bus, but sometimes I ride my bicycle.",
+      "startSec": 7.58,
+      "endSec": 11.68
+    },
+    {
+      "id": "beginner-028-005",
+      "text": "What about you?",
+      "startSec": 12.1,
+      "endSec": 13.14
+    },
+    {
+      "id": "beginner-028-006",
+      "text": "I live near our school, so I always walk.",
+      "startSec": 13.94,
+      "endSec": 17.22
+    },
+    {
+      "id": "beginner-028-007",
+      "text": "You're lucky.",
+      "startSec": 17.54,
+      "endSec": 18.64
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "6803bec72bd01a7b15da64ec9c4670657500d1ae66cf446259e305e001488da7",
+    "automaticChecksOnly": true
+  }
+}

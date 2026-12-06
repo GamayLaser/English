@@ -1,0 +1,59 @@
+{
+  "id": "beginner-055",
+  "title": "初级 55 · More Is Not Always Better（多未必佳）",
+  "category": "beginner",
+  "lesson": 55,
+  "audioUrl": "/american-english/beginner-055.mp3",
+  "duration": 31.347,
+  "content": "Lesson 55.\nMore is not always better.\nSome people have more money than others.\nHowever, they are not necessarily happier.\nOn the other hand, some people are as poor as church mice, but they are happy.\nIn a way, these poor people are as rich as kings.\nTherefore, I always remember my Father's words, More is not always better.",
+  "cues": [
+    {
+      "id": "beginner-055-001",
+      "text": "Lesson 55.",
+      "startSec": 1.3,
+      "endSec": 2.82
+    },
+    {
+      "id": "beginner-055-002",
+      "text": "More is not always better.",
+      "startSec": 3.18,
+      "endSec": 5.46
+    },
+    {
+      "id": "beginner-055-003",
+      "text": "Some people have more money than others.",
+      "startSec": 6.38,
+      "endSec": 8.66
+    },
+    {
+      "id": "beginner-055-004",
+      "text": "However, they are not necessarily happier.",
+      "startSec": 9.2,
+      "endSec": 12.22
+    },
+    {
+      "id": "beginner-055-005",
+      "text": "On the other hand, some people are as poor as church mice, but they are happy.",
+      "startSec": 13.02,
+      "endSec": 18.28
+    },
+    {
+      "id": "beginner-055-006",
+      "text": "In a way, these poor people are as rich as kings.",
+      "startSec": 18.92,
+      "endSec": 22.7
+    },
+    {
+      "id": "beginner-055-007",
+      "text": "Therefore, I always remember my Father's words, More is not always better.",
+      "startSec": 23.32,
+      "endSec": 29.18
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "dd3e58e35af4ba7aabc568224fc4c9e7862255b255ae8251387cc1b91961f2a5",
+    "automaticChecksOnly": true
+  }
+}

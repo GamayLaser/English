@@ -1,0 +1,65 @@
+{
+  "id": "beginner-103",
+  "title": "初级 103 · Air Pollution（空气污染）",
+  "category": "beginner",
+  "lesson": 103,
+  "audioUrl": "/american-english/beginner-103.mp3",
+  "duration": 34.22,
+  "content": "Lesson 103,\nAir Pollution Why do people get headaches in a crowded stuffy room?\nBecause they are breathing bad air.\nPeople who breathe bad air for a long time can get really sick.\nThey may even get lung cancer and die.\nPeople need fresh air.\nFresh air cleans the blood.\nFor our health's sake, we should all, therefore, do our part to fight against air pollution.",
+  "cues": [
+    {
+      "id": "beginner-103-001",
+      "text": "Lesson 103,",
+      "startSec": 1.48,
+      "endSec": 3.36
+    },
+    {
+      "id": "beginner-103-002",
+      "text": "Air Pollution Why do people get headaches in a crowded stuffy room?",
+      "startSec": 3.86,
+      "endSec": 9.08
+    },
+    {
+      "id": "beginner-103-003",
+      "text": "Because they are breathing bad air.",
+      "startSec": 9.6,
+      "endSec": 12.5
+    },
+    {
+      "id": "beginner-103-004",
+      "text": "People who breathe bad air for a long time can get really sick.",
+      "startSec": 13.16,
+      "endSec": 17.42
+    },
+    {
+      "id": "beginner-103-005",
+      "text": "They may even get lung cancer and die.",
+      "startSec": 17.94,
+      "endSec": 20.98
+    },
+    {
+      "id": "beginner-103-006",
+      "text": "People need fresh air.",
+      "startSec": 21.5,
+      "endSec": 23.12
+    },
+    {
+      "id": "beginner-103-007",
+      "text": "Fresh air cleans the blood.",
+      "startSec": 23.76,
+      "endSec": 25.35
+    },
+    {
+      "id": "beginner-103-008",
+      "text": "For our health's sake, we should all, therefore, do our part to fight against air pollution.",
+      "startSec": 25.35,
+      "endSec": 31.94
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "e6c6eacc83737f364d49859592e3f292d54c55a181ce13f544fe68463ae895ab",
+    "automaticChecksOnly": true
+  }
+}

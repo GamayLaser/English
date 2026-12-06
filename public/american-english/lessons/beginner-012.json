@@ -1,0 +1,71 @@
+{
+  "id": "beginner-012",
+  "title": "初级 12 · Where's Chen from?（小陈是哪一国人？）",
+  "category": "beginner",
+  "lesson": 12,
+  "audioUrl": "/american-english/beginner-012.mp3",
+  "duration": 22.909,
+  "content": "Lesson 12.\nWhere's Chen from?\nWhere's Chen from?\nHe's from Malaysia.\nReally?\nHe looks Chinese.\nAs a matter of fact, he is Chinese.\nBut he really is from Malaysia.\nThat's very interesting.",
+  "cues": [
+    {
+      "id": "beginner-012-001",
+      "text": "Lesson 12.",
+      "startSec": 1.28,
+      "endSec": 2.34
+    },
+    {
+      "id": "beginner-012-002",
+      "text": "Where's Chen from?",
+      "startSec": 2.82,
+      "endSec": 4.58
+    },
+    {
+      "id": "beginner-012-003",
+      "text": "Where's Chen from?",
+      "startSec": 6.48,
+      "endSec": 7.76
+    },
+    {
+      "id": "beginner-012-004",
+      "text": "He's from Malaysia.",
+      "startSec": 8.22,
+      "endSec": 9.6
+    },
+    {
+      "id": "beginner-012-005",
+      "text": "Really?",
+      "startSec": 10.2,
+      "endSec": 10.8
+    },
+    {
+      "id": "beginner-012-006",
+      "text": "He looks Chinese.",
+      "startSec": 11.1,
+      "endSec": 12.44
+    },
+    {
+      "id": "beginner-012-007",
+      "text": "As a matter of fact, he is Chinese.",
+      "startSec": 13.32,
+      "endSec": 15.78
+    },
+    {
+      "id": "beginner-012-008",
+      "text": "But he really is from Malaysia.",
+      "startSec": 16.12,
+      "endSec": 18.58
+    },
+    {
+      "id": "beginner-012-009",
+      "text": "That's very interesting.",
+      "startSec": 19.16,
+      "endSec": 20.78
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "86e71c2fe6f747e851749ed19cf7365f43ea9c9a8860d3aed9e958c4fc5f5c98",
+    "automaticChecksOnly": true
+  }
+}

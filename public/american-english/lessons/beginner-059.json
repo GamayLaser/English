@@ -1,0 +1,59 @@
+{
+  "id": "beginner-059",
+  "title": "初级 59 · My Best Friend（我最好的朋友）",
+  "category": "beginner",
+  "lesson": 59,
+  "audioUrl": "/american-english/beginner-059.mp3",
+  "duration": 29.127,
+  "content": "Lesson 59 my best friend My best friend is the most thoughtful person in the world.\nWhen I'm sad, he is the most sympathetic.\nWhen I'm sick, he is the most concerned.\nWhen I'm in trouble, he is the most helpful.\nIn fact, he is the most dependable person in the world.\nHe is the closest person to me.\nHe is my father.",
+  "cues": [
+    {
+      "id": "beginner-059-001",
+      "text": "Lesson 59 my best friend My best friend is the most thoughtful person in the world.",
+      "startSec": 1.04,
+      "endSec": 8.34
+    },
+    {
+      "id": "beginner-059-002",
+      "text": "When I'm sad, he is the most sympathetic.",
+      "startSec": 8.82,
+      "endSec": 11.78
+    },
+    {
+      "id": "beginner-059-003",
+      "text": "When I'm sick, he is the most concerned.",
+      "startSec": 12.52,
+      "endSec": 15.26
+    },
+    {
+      "id": "beginner-059-004",
+      "text": "When I'm in trouble, he is the most helpful.",
+      "startSec": 15.98,
+      "endSec": 18.92
+    },
+    {
+      "id": "beginner-059-005",
+      "text": "In fact, he is the most dependable person in the world.",
+      "startSec": 19.48,
+      "endSec": 22.9
+    },
+    {
+      "id": "beginner-059-006",
+      "text": "He is the closest person to me.",
+      "startSec": 23.42,
+      "endSec": 25.36
+    },
+    {
+      "id": "beginner-059-007",
+      "text": "He is my father.",
+      "startSec": 25.82,
+      "endSec": 27.0
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "d164355bfe74929bb1735e69f057f844eee79f5b68cb5911ed2c6fe20707ac0a",
+    "automaticChecksOnly": true
+  }
+}

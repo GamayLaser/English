@@ -1,0 +1,137 @@
+{
+  "id": "starter-015",
+  "title": "入门 15 · At the Department Store（在百货商店）",
+  "category": "starter",
+  "lesson": 15,
+  "audioUrl": "/american-english/starter-015.mp3",
+  "duration": 52.062,
+  "content": "Lesson fifteen.\nAt the department store.\nPart A.\nCan you help me, please?\nSure.\nWhat can I do for you?\nI'm looking for a gift for my son's birthday.\nHow about this video game?\nThat's a good idea.\nCan you gift wrap it, please?\nSure.\nNo problem.\nPart B.\nExcuse me, do you have a blue dress my size?\nI think so.\nLet me take your measurements.\nOkay, how about this dress over here?\nDo you have a fitting room?\nIt's in the corner over there.\nThank you.",
+  "cues": [
+    {
+      "id": "starter-015-001",
+      "text": "Lesson fifteen.",
+      "startSec": 1.8,
+      "endSec": 3.02
+    },
+    {
+      "id": "starter-015-002",
+      "text": "At the department store.",
+      "startSec": 3.62,
+      "endSec": 5.34
+    },
+    {
+      "id": "starter-015-003",
+      "text": "Part A.",
+      "startSec": 6.08,
+      "endSec": 7.06
+    },
+    {
+      "id": "starter-015-004",
+      "text": "Can you help me, please?",
+      "startSec": 9.28,
+      "endSec": 10.7
+    },
+    {
+      "id": "starter-015-005",
+      "text": "Sure.",
+      "startSec": 11.16,
+      "endSec": 11.8
+    },
+    {
+      "id": "starter-015-006",
+      "text": "What can I do for you?",
+      "startSec": 12.08,
+      "endSec": 13.38
+    },
+    {
+      "id": "starter-015-007",
+      "text": "I'm looking for a gift for my son's birthday.",
+      "startSec": 13.68,
+      "endSec": 16.7
+    },
+    {
+      "id": "starter-015-008",
+      "text": "How about this video game?",
+      "startSec": 17.38,
+      "endSec": 19.14
+    },
+    {
+      "id": "starter-015-009",
+      "text": "That's a good idea.",
+      "startSec": 19.34,
+      "endSec": 20.68
+    },
+    {
+      "id": "starter-015-010",
+      "text": "Can you gift wrap it, please?",
+      "startSec": 20.96,
+      "endSec": 22.64
+    },
+    {
+      "id": "starter-015-011",
+      "text": "Sure.",
+      "startSec": 22.88,
+      "endSec": 23.4
+    },
+    {
+      "id": "starter-015-012",
+      "text": "No problem.",
+      "startSec": 23.4,
+      "endSec": 24.6
+    },
+    {
+      "id": "starter-015-013",
+      "text": "Part B.",
+      "startSec": 27.74,
+      "endSec": 28.84
+    },
+    {
+      "id": "starter-015-014",
+      "text": "Excuse me, do you have a blue dress my size?",
+      "startSec": 30.96,
+      "endSec": 33.87
+    },
+    {
+      "id": "starter-015-015",
+      "text": "I think so.",
+      "startSec": 33.87,
+      "endSec": 36.1
+    },
+    {
+      "id": "starter-015-016",
+      "text": "Let me take your measurements.",
+      "startSec": 36.3,
+      "endSec": 38.0
+    },
+    {
+      "id": "starter-015-017",
+      "text": "Okay, how about this dress over here?",
+      "startSec": 38.46,
+      "endSec": 41.52
+    },
+    {
+      "id": "starter-015-018",
+      "text": "Do you have a fitting room?",
+      "startSec": 42.32,
+      "endSec": 44.0
+    },
+    {
+      "id": "starter-015-019",
+      "text": "It's in the corner over there.",
+      "startSec": 45.02,
+      "endSec": 46.94
+    },
+    {
+      "id": "starter-015-020",
+      "text": "Thank you.",
+      "startSec": 47.6,
+      "endSec": 48.48
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "5fbd4d62ee35ca7d33eafef5e82513fef243379f637a6b6efbc2ac511d8df381",
+    "automaticChecksOnly": true
+  }
+}

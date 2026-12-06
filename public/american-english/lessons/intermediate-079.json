@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-079",
+  "title": "中级 79 · The Weaker Sex?（女人是弱者?）",
+  "category": "intermediate",
+  "lesson": 79,
+  "audioUrl": "/american-english/intermediate-079.mp3",
+  "duration": 49.659,
+  "content": "Lesson 79.\nThe weaker sex?\nWho says that women are the weaker sex?\n16-year-old Kelly Williams from St. Petersburg, Florida is the first female wrestler to fight against boys and beat them.\nWho would have thought that possible not so very long ago?\nHer success, though, has angered some people.\nThey say she should have been banned from wrestling because it will cause the boys to think impure thoughts.\nWhen asked about this, Kelly said, people live in their own worlds and nobody has the right to force their values on others.\nShould women be allowed to wrestle with men in competition?\nWhat do you think?",
+  "cues": [
+    {
+      "id": "intermediate-079-001",
+      "text": "Lesson 79.",
+      "startSec": 3.28,
+      "endSec": 4.7
+    },
+    {
+      "id": "intermediate-079-002",
+      "text": "The weaker sex?",
+      "startSec": 5.12,
+      "endSec": 6.16
+    },
+    {
+      "id": "intermediate-079-003",
+      "text": "Who says that women are the weaker sex?",
+      "startSec": 7.58,
+      "endSec": 10.1
+    },
+    {
+      "id": "intermediate-079-004",
+      "text": "16-year-old Kelly Williams from St. Petersburg, Florida is the first female wrestler to fight against boys and beat them.",
+      "startSec": 10.64,
+      "endSec": 18.64
+    },
+    {
+      "id": "intermediate-079-005",
+      "text": "Who would have thought that possible not so very long ago?",
+      "startSec": 19.08,
+      "endSec": 22.66
+    },
+    {
+      "id": "intermediate-079-006",
+      "text": "Her success, though, has angered some people.",
+      "startSec": 22.98,
+      "endSec": 25.84
+    },
+    {
+      "id": "intermediate-079-007",
+      "text": "They say she should have been banned from wrestling because it will cause the boys to think impure thoughts.",
+      "startSec": 26.3,
+      "endSec": 33.36
+    },
+    {
+      "id": "intermediate-079-008",
+      "text": "When asked about this, Kelly said, people live in their own worlds and nobody has the right to force their values on others.",
+      "startSec": 33.78,
+      "endSec": 42.12
+    },
+    {
+      "id": "intermediate-079-009",
+      "text": "Should women be allowed to wrestle with men in competition?",
+      "startSec": 42.62,
+      "endSec": 46.02
+    },
+    {
+      "id": "intermediate-079-010",
+      "text": "What do you think?",
+      "startSec": 46.34,
+      "endSec": 47.3
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "5db4b9d338ceef8a90a9cbae2eae577ef264c2951793ef43735cd56e6703806d",
+    "automaticChecksOnly": true
+  }
+}

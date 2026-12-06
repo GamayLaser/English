@@ -1,0 +1,47 @@
+{
+  "id": "beginner-109",
+  "title": "初级 109 · Discovering Africa（探索非洲）",
+  "category": "beginner",
+  "lesson": 109,
+  "audioUrl": "/american-english/beginner-109.mp3",
+  "duration": 35.03,
+  "content": "Lesson 109 Discovering Africa David Livingstone was a doctor and explorer from Scotland.\nHe is famous for traveling 29,000 miles in Africa during the 19th century.\nHe discovered many rivers, lakes and mountains, including the Victoria Falls,\nthe biggest waterfall in the world.\nMost of all, he is highly respected because he helped to abolish slave trade in Africa.",
+  "cues": [
+    {
+      "id": "beginner-109-001",
+      "text": "Lesson 109 Discovering Africa David Livingstone was a doctor and explorer from Scotland.",
+      "startSec": 1.36,
+      "endSec": 9.58
+    },
+    {
+      "id": "beginner-109-002",
+      "text": "He is famous for traveling 29,000 miles in Africa during the 19th century.",
+      "startSec": 10.06,
+      "endSec": 16.24
+    },
+    {
+      "id": "beginner-109-003",
+      "text": "He discovered many rivers, lakes and mountains, including the Victoria Falls,",
+      "startSec": 16.88,
+      "endSec": 22.56
+    },
+    {
+      "id": "beginner-109-004",
+      "text": "the biggest waterfall in the world.",
+      "startSec": 23.0,
+      "endSec": 25.4
+    },
+    {
+      "id": "beginner-109-005",
+      "text": "Most of all, he is highly respected because he helped to abolish slave trade in Africa.",
+      "startSec": 26.14,
+      "endSec": 32.72
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "66e7892005bd7c1cb9167d5317754cbcf8d8a86dfb626984fa50be4b21c11c9c",
+    "automaticChecksOnly": true
+  }
+}

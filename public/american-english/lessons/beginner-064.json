@@ -1,0 +1,77 @@
+{
+  "id": "beginner-064",
+  "title": "初级 64 · Dan's a Good Swimmer（丹很会游泳）",
+  "category": "beginner",
+  "lesson": 64,
+  "audioUrl": "/american-english/beginner-064.mp3",
+  "duration": 23.771,
+  "content": "Lesson 64.\nDan's a good swimmer.\nDan's a good swimmer, isn't he?\nYes.\nIn fact, he's a lifeguard.\nWow!\nCan he teach me the butterfly and the backstroke?\nYes.\nHe can also teach you the freestyle and the breaststroke.\nGreat!",
+  "cues": [
+    {
+      "id": "beginner-064-001",
+      "text": "Lesson 64.",
+      "startSec": 1.06,
+      "endSec": 2.46
+    },
+    {
+      "id": "beginner-064-002",
+      "text": "Dan's a good swimmer.",
+      "startSec": 2.86,
+      "endSec": 4.66
+    },
+    {
+      "id": "beginner-064-003",
+      "text": "Dan's a good swimmer, isn't he?",
+      "startSec": 5.82,
+      "endSec": 7.96
+    },
+    {
+      "id": "beginner-064-004",
+      "text": "Yes.",
+      "startSec": 8.38,
+      "endSec": 8.9
+    },
+    {
+      "id": "beginner-064-005",
+      "text": "In fact, he's a lifeguard.",
+      "startSec": 9.22,
+      "endSec": 11.02
+    },
+    {
+      "id": "beginner-064-006",
+      "text": "Wow!",
+      "startSec": 11.2,
+      "endSec": 11.72
+    },
+    {
+      "id": "beginner-064-007",
+      "text": "Can he teach me the butterfly and the backstroke?",
+      "startSec": 12.1,
+      "endSec": 15.22
+    },
+    {
+      "id": "beginner-064-008",
+      "text": "Yes.",
+      "startSec": 15.84,
+      "endSec": 16.44
+    },
+    {
+      "id": "beginner-064-009",
+      "text": "He can also teach you the freestyle and the breaststroke.",
+      "startSec": 16.76,
+      "endSec": 20.4
+    },
+    {
+      "id": "beginner-064-010",
+      "text": "Great!",
+      "startSec": 20.7,
+      "endSec": 21.34
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "c65062413d48b70872f5e3712b73ea483e730865b968382100cbcf0e090d54b3",
+    "automaticChecksOnly": true
+  }
+}

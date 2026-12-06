@@ -1,0 +1,77 @@
+{
+  "id": "beginner-038",
+  "title": "初级 38 · Nobody Answered the Phone（没人接电话）",
+  "category": "beginner",
+  "lesson": 38,
+  "audioUrl": "/american-english/beginner-038.mp3",
+  "duration": 25.313,
+  "content": "Lesson 38.\nNobody answered the phone.\nJay and Rita are brother and sister.\nHi Jay.\nWhere did you go last night?\nI stayed home.\nBut I called you many times.\nNobody answered the phone.\nThat's impossible.\nOh, mom probably forgot to pay the phone bill again.",
+  "cues": [
+    {
+      "id": "beginner-038-001",
+      "text": "Lesson 38.",
+      "startSec": 0.4,
+      "endSec": 1.98
+    },
+    {
+      "id": "beginner-038-002",
+      "text": "Nobody answered the phone.",
+      "startSec": 2.48,
+      "endSec": 4.34
+    },
+    {
+      "id": "beginner-038-003",
+      "text": "Jay and Rita are brother and sister.",
+      "startSec": 6.1,
+      "endSec": 8.46
+    },
+    {
+      "id": "beginner-038-004",
+      "text": "Hi Jay.",
+      "startSec": 8.98,
+      "endSec": 9.92
+    },
+    {
+      "id": "beginner-038-005",
+      "text": "Where did you go last night?",
+      "startSec": 10.1,
+      "endSec": 11.74
+    },
+    {
+      "id": "beginner-038-006",
+      "text": "I stayed home.",
+      "startSec": 12.2,
+      "endSec": 13.08
+    },
+    {
+      "id": "beginner-038-007",
+      "text": "But I called you many times.",
+      "startSec": 13.4,
+      "endSec": 15.34
+    },
+    {
+      "id": "beginner-038-008",
+      "text": "Nobody answered the phone.",
+      "startSec": 15.62,
+      "endSec": 17.2
+    },
+    {
+      "id": "beginner-038-009",
+      "text": "That's impossible.",
+      "startSec": 17.74,
+      "endSec": 18.94
+    },
+    {
+      "id": "beginner-038-010",
+      "text": "Oh, mom probably forgot to pay the phone bill again.",
+      "startSec": 19.5,
+      "endSec": 23.08
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "3d224f64ca7327c7adaf67fcda280c0f0f35b8e0972b6f2f799fd0cadc383c6d",
+    "automaticChecksOnly": true
+  }
+}

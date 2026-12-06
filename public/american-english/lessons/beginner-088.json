@@ -1,0 +1,59 @@
+{
+  "id": "beginner-088",
+  "title": "初级 88 · You Need a Vacation（你需要度个假）",
+  "category": "beginner",
+  "lesson": 88,
+  "audioUrl": "/american-english/beginner-088.mp3",
+  "duration": 18.678,
+  "content": "Lesson 88.\nYou need a vacation.\nWhat's the matter, Luke?\nYou look stressed out.\nI'm under a lot of pressure at work.\nYou need a long vacation.\nI know, but I really don't have the time.",
+  "cues": [
+    {
+      "id": "beginner-088-001",
+      "text": "Lesson 88.",
+      "startSec": 1.48,
+      "endSec": 2.46
+    },
+    {
+      "id": "beginner-088-002",
+      "text": "You need a vacation.",
+      "startSec": 2.82,
+      "endSec": 4.24
+    },
+    {
+      "id": "beginner-088-003",
+      "text": "What's the matter, Luke?",
+      "startSec": 5.24,
+      "endSec": 6.56
+    },
+    {
+      "id": "beginner-088-004",
+      "text": "You look stressed out.",
+      "startSec": 6.64,
+      "endSec": 8.14
+    },
+    {
+      "id": "beginner-088-005",
+      "text": "I'm under a lot of pressure at work.",
+      "startSec": 8.82,
+      "endSec": 10.94
+    },
+    {
+      "id": "beginner-088-006",
+      "text": "You need a long vacation.",
+      "startSec": 11.46,
+      "endSec": 13.22
+    },
+    {
+      "id": "beginner-088-007",
+      "text": "I know, but I really don't have the time.",
+      "startSec": 13.7,
+      "endSec": 16.38
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "f2f69815dd2bd55d8eb70c846063dab9ccd4e87ea204ac945056b60ca22eab69",
+    "automaticChecksOnly": true
+  }
+}

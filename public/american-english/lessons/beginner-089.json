@@ -1,0 +1,53 @@
+{
+  "id": "beginner-089",
+  "title": "初级 89 · Australia（澳大利亚）",
+  "category": "beginner",
+  "lesson": 89,
+  "audioUrl": "/american-english/beginner-089.mp3",
+  "duration": 32.0,
+  "content": "Lesson 89, Australia.\nAustralia is a unique country.\nIt's the world's largest island, but it's also the world's smallest continent.\nIn fact, Australia is the only country that is also a continent.\nIt's about the size of the United States, but it has a population of only 16.5 million.\nIf it sounds like an interesting place to visit, that's because it is.",
+  "cues": [
+    {
+      "id": "beginner-089-001",
+      "text": "Lesson 89, Australia.",
+      "startSec": 1.56,
+      "endSec": 3.74
+    },
+    {
+      "id": "beginner-089-002",
+      "text": "Australia is a unique country.",
+      "startSec": 4.38,
+      "endSec": 6.76
+    },
+    {
+      "id": "beginner-089-003",
+      "text": "It's the world's largest island, but it's also the world's smallest continent.",
+      "startSec": 7.56,
+      "endSec": 12.86
+    },
+    {
+      "id": "beginner-089-004",
+      "text": "In fact, Australia is the only country that is also a continent.",
+      "startSec": 13.38,
+      "endSec": 18.06
+    },
+    {
+      "id": "beginner-089-005",
+      "text": "It's about the size of the United States, but it has a population of only 16.5 million.",
+      "startSec": 18.86,
+      "endSec": 25.38
+    },
+    {
+      "id": "beginner-089-006",
+      "text": "If it sounds like an interesting place to visit, that's because it is.",
+      "startSec": 26.0,
+      "endSec": 29.82
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "9a5c4f52530278691b4dfaa4bbc3eb48856a76e3473501e9c72a56e0bb0642cf",
+    "automaticChecksOnly": true
+  }
+}

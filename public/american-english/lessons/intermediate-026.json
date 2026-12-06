@@ -1,0 +1,125 @@
+{
+  "id": "intermediate-026",
+  "title": "中级 26 · The Missing Tip（失踪的小费）",
+  "category": "intermediate",
+  "lesson": 26,
+  "audioUrl": "/american-english/intermediate-026.mp3",
+  "duration": 56.869,
+  "content": "Lesson 26.\nThe Missing Tip.\nChen is in America.\nHis American friend, Daisy,\nsuggested having lunch with him at a restaurant.\nWhy is that waiter so angry?\nThose people who just left didn't seem to give him any tip, which made him angry.\nIs that absolutely necessary here?\nKind of.\nIt's the custom.\nYou can't really avoid leaving at least a small tip.\nBut suppose the service is bad.\nIn that case, of course, we don't leave one.\nAnd does the waiter know that's why you didn't give him a tip?\nExactly.\nIt's just like telling him off.\nNo wonder he's so angry.\nWell, in fact, the people did leave him a tip, but that kid over there took it.",
+  "cues": [
+    {
+      "id": "intermediate-026-001",
+      "text": "Lesson 26.",
+      "startSec": 3.46,
+      "endSec": 4.78
+    },
+    {
+      "id": "intermediate-026-002",
+      "text": "The Missing Tip.",
+      "startSec": 5.2,
+      "endSec": 6.38
+    },
+    {
+      "id": "intermediate-026-003",
+      "text": "Chen is in America.",
+      "startSec": 7.52,
+      "endSec": 8.96
+    },
+    {
+      "id": "intermediate-026-004",
+      "text": "His American friend, Daisy,",
+      "startSec": 9.32,
+      "endSec": 11.3
+    },
+    {
+      "id": "intermediate-026-005",
+      "text": "suggested having lunch with him at a restaurant.",
+      "startSec": 11.6,
+      "endSec": 14.52
+    },
+    {
+      "id": "intermediate-026-006",
+      "text": "Why is that waiter so angry?",
+      "startSec": 15.52,
+      "endSec": 17.44
+    },
+    {
+      "id": "intermediate-026-007",
+      "text": "Those people who just left didn't seem to give him any tip, which made him angry.",
+      "startSec": 17.64,
+      "endSec": 23.2
+    },
+    {
+      "id": "intermediate-026-008",
+      "text": "Is that absolutely necessary here?",
+      "startSec": 23.8,
+      "endSec": 26.16
+    },
+    {
+      "id": "intermediate-026-009",
+      "text": "Kind of.",
+      "startSec": 26.4,
+      "endSec": 27.36
+    },
+    {
+      "id": "intermediate-026-010",
+      "text": "It's the custom.",
+      "startSec": 27.5,
+      "endSec": 28.52
+    },
+    {
+      "id": "intermediate-026-011",
+      "text": "You can't really avoid leaving at least a small tip.",
+      "startSec": 28.84,
+      "endSec": 32.29
+    },
+    {
+      "id": "intermediate-026-012",
+      "text": "But suppose the service is bad.",
+      "startSec": 32.29,
+      "endSec": 35.24
+    },
+    {
+      "id": "intermediate-026-013",
+      "text": "In that case, of course, we don't leave one.",
+      "startSec": 35.58,
+      "endSec": 38.3
+    },
+    {
+      "id": "intermediate-026-014",
+      "text": "And does the waiter know that's why you didn't give him a tip?",
+      "startSec": 39.0,
+      "endSec": 42.54
+    },
+    {
+      "id": "intermediate-026-015",
+      "text": "Exactly.",
+      "startSec": 42.78,
+      "endSec": 43.62
+    },
+    {
+      "id": "intermediate-026-016",
+      "text": "It's just like telling him off.",
+      "startSec": 43.62,
+      "endSec": 45.92
+    },
+    {
+      "id": "intermediate-026-017",
+      "text": "No wonder he's so angry.",
+      "startSec": 46.36,
+      "endSec": 48.02
+    },
+    {
+      "id": "intermediate-026-018",
+      "text": "Well, in fact, the people did leave him a tip, but that kid over there took it.",
+      "startSec": 48.3,
+      "endSec": 53.84
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "02d7612eb91813c60849ad3003dd755e37e627e0238ddd50d7c3a38d64a24707",
+    "automaticChecksOnly": true
+  }
+}

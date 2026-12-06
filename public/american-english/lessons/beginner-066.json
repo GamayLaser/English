@@ -1,0 +1,65 @@
+{
+  "id": "beginner-066",
+  "title": "初级 66 · Will It Leave on Time?（它会准时开吗？）",
+  "category": "beginner",
+  "lesson": 66,
+  "audioUrl": "/american-english/beginner-066.mp3",
+  "duration": 17.424,
+  "content": "Lesson 66.\nWill it leave on time?\nExcuse me.\nWhen will the next train leave?\nIn ten minutes.\nWill it leave on time?\nIt always does.\nThank you.",
+  "cues": [
+    {
+      "id": "beginner-066-001",
+      "text": "Lesson 66.",
+      "startSec": 0.94,
+      "endSec": 2.24
+    },
+    {
+      "id": "beginner-066-002",
+      "text": "Will it leave on time?",
+      "startSec": 2.92,
+      "endSec": 4.5
+    },
+    {
+      "id": "beginner-066-003",
+      "text": "Excuse me.",
+      "startSec": 5.68,
+      "endSec": 6.7
+    },
+    {
+      "id": "beginner-066-004",
+      "text": "When will the next train leave?",
+      "startSec": 6.98,
+      "endSec": 8.9
+    },
+    {
+      "id": "beginner-066-005",
+      "text": "In ten minutes.",
+      "startSec": 9.38,
+      "endSec": 10.44
+    },
+    {
+      "id": "beginner-066-006",
+      "text": "Will it leave on time?",
+      "startSec": 10.78,
+      "endSec": 12.4
+    },
+    {
+      "id": "beginner-066-007",
+      "text": "It always does.",
+      "startSec": 12.64,
+      "endSec": 14.18
+    },
+    {
+      "id": "beginner-066-008",
+      "text": "Thank you.",
+      "startSec": 14.44,
+      "endSec": 15.14
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "0cac2ac6493f676b5a816229a83f4c89dec74cdf03c5f322812263c2c7eb5997",
+    "automaticChecksOnly": true
+  }
+}

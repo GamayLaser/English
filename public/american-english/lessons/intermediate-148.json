@@ -1,0 +1,125 @@
+{
+  "id": "intermediate-148",
+  "title": "中级 148 · What a Terrible Experience（多么可怕的经历）",
+  "category": "intermediate",
+  "lesson": 148,
+  "audioUrl": "/american-english/intermediate-148.mp3",
+  "duration": 44.434,
+  "content": "Lesson 148.\nWhat a terrible experience.\nJeff is in a school play with his classmates.\nHey Jeff, what's the matter?\nI forgot my lines.\nIf you forgot your lines, you should make something up.\nWhat should I say?\nAnything.\nIf you don't say anything soon, you'll ruin the whole play.\nOkay, okay.\nI love you!\nYou're an idiot.\nWhat was that about?\nI think I'm gonna faint.\nDon't.\nIf you do that will be the end of the play.\nGood.\nGoodbye!",
+  "cues": [
+    {
+      "id": "intermediate-148-001",
+      "text": "Lesson 148.",
+      "startSec": 3.44,
+      "endSec": 4.94
+    },
+    {
+      "id": "intermediate-148-002",
+      "text": "What a terrible experience.",
+      "startSec": 5.06,
+      "endSec": 6.88
+    },
+    {
+      "id": "intermediate-148-003",
+      "text": "Jeff is in a school play with his classmates.",
+      "startSec": 7.62,
+      "endSec": 10.46
+    },
+    {
+      "id": "intermediate-148-004",
+      "text": "Hey Jeff, what's the matter?",
+      "startSec": 11.86,
+      "endSec": 14.34
+    },
+    {
+      "id": "intermediate-148-005",
+      "text": "I forgot my lines.",
+      "startSec": 14.84,
+      "endSec": 16.54
+    },
+    {
+      "id": "intermediate-148-006",
+      "text": "If you forgot your lines, you should make something up.",
+      "startSec": 16.76,
+      "endSec": 20.08
+    },
+    {
+      "id": "intermediate-148-007",
+      "text": "What should I say?",
+      "startSec": 20.54,
+      "endSec": 21.68
+    },
+    {
+      "id": "intermediate-148-008",
+      "text": "Anything.",
+      "startSec": 22.14,
+      "endSec": 23.04
+    },
+    {
+      "id": "intermediate-148-009",
+      "text": "If you don't say anything soon, you'll ruin the whole play.",
+      "startSec": 23.24,
+      "endSec": 27.02
+    },
+    {
+      "id": "intermediate-148-010",
+      "text": "Okay, okay.",
+      "startSec": 27.76,
+      "endSec": 28.72
+    },
+    {
+      "id": "intermediate-148-011",
+      "text": "I love you!",
+      "startSec": 29.76,
+      "endSec": 30.54
+    },
+    {
+      "id": "intermediate-148-012",
+      "text": "You're an idiot.",
+      "startSec": 32.0,
+      "endSec": 33.2
+    },
+    {
+      "id": "intermediate-148-013",
+      "text": "What was that about?",
+      "startSec": 33.52,
+      "endSec": 35.46
+    },
+    {
+      "id": "intermediate-148-014",
+      "text": "I think I'm gonna faint.",
+      "startSec": 36.04,
+      "endSec": 37.54
+    },
+    {
+      "id": "intermediate-148-015",
+      "text": "Don't.",
+      "startSec": 37.76,
+      "endSec": 38.42
+    },
+    {
+      "id": "intermediate-148-016",
+      "text": "If you do that will be the end of the play.",
+      "startSec": 38.58,
+      "endSec": 41.42
+    },
+    {
+      "id": "intermediate-148-017",
+      "text": "Good.",
+      "startSec": 41.98,
+      "endSec": 42.52
+    },
+    {
+      "id": "intermediate-148-018",
+      "text": "Goodbye!",
+      "startSec": 43.4,
+      "endSec": 44.38
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "dc86013902a4d23bcdbc6b96f99f35bfc83ad78012590a08240839c0eeb0b08f",
+    "automaticChecksOnly": true
+  }
+}

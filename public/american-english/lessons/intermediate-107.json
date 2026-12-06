@@ -1,0 +1,71 @@
+{
+  "id": "intermediate-107",
+  "title": "中级 107 · Seeing Is Believing（眼见为实）",
+  "category": "intermediate",
+  "lesson": 107,
+  "audioUrl": "/american-english/intermediate-107.mp3",
+  "duration": 61.022,
+  "content": "Lesson 107.\nSeeing is believing.\nWearing glasses can be a real day-to-day hassle, not to mention using contact lenses, which have to be cleaned, rinsed, and disinfected every so often.\nFortunately, however, for those millions of contact lens users, there's a new product out, the One Day AccuView.\nThese new disposable contact lenses are designed to be convenient and rather inexpensive because the idea is to throw them away after use at the end of each day.\nWhat's even better is, if you are planning to give them a try for the first time, the manufacturers will give you your first five pairs for free.\nIf you don't think that's possible, why not go down to your local optician and check it out?\nNo one will blame you for doing that.\nAfter all, seeing is believing.",
+  "cues": [
+    {
+      "id": "intermediate-107-001",
+      "text": "Lesson 107.",
+      "startSec": 3.9,
+      "endSec": 5.58
+    },
+    {
+      "id": "intermediate-107-002",
+      "text": "Seeing is believing.",
+      "startSec": 5.98,
+      "endSec": 7.56
+    },
+    {
+      "id": "intermediate-107-003",
+      "text": "Wearing glasses can be a real day-to-day hassle, not to mention using contact lenses, which have to be cleaned, rinsed, and disinfected every so often.",
+      "startSec": 8.74,
+      "endSec": 19.18
+    },
+    {
+      "id": "intermediate-107-004",
+      "text": "Fortunately, however, for those millions of contact lens users, there's a new product out, the One Day AccuView.",
+      "startSec": 19.7,
+      "endSec": 27.04
+    },
+    {
+      "id": "intermediate-107-005",
+      "text": "These new disposable contact lenses are designed to be convenient and rather inexpensive because the idea is to throw them away after use at the end of each day.",
+      "startSec": 27.54,
+      "endSec": 38.14
+    },
+    {
+      "id": "intermediate-107-006",
+      "text": "What's even better is, if you are planning to give them a try for the first time, the manufacturers will give you your first five pairs for free.",
+      "startSec": 38.6,
+      "endSec": 47.68
+    },
+    {
+      "id": "intermediate-107-007",
+      "text": "If you don't think that's possible, why not go down to your local optician and check it out?",
+      "startSec": 48.14,
+      "endSec": 53.52
+    },
+    {
+      "id": "intermediate-107-008",
+      "text": "No one will blame you for doing that.",
+      "startSec": 53.96,
+      "endSec": 55.96
+    },
+    {
+      "id": "intermediate-107-009",
+      "text": "After all, seeing is believing.",
+      "startSec": 56.3,
+      "endSec": 58.76
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "aad5fa58075e2498b67479c06c376f8987fdcfd29898481306cf13c12137985d",
+    "automaticChecksOnly": true
+  }
+}

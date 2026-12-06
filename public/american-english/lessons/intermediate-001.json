@@ -1,0 +1,101 @@
+{
+  "id": "intermediate-001",
+  "title": "中级 1 · Rome Wasn't Built in a Day（罗马不是一天建成的）",
+  "category": "intermediate",
+  "lesson": 1,
+  "audioUrl": "/american-english/intermediate-001.mp3",
+  "duration": 42.971,
+  "content": "Lesson 1.\nRome wasn't built in a day.\nEnglish is an international language.\nTherefore, it is necessary for us to learn it.\nIt can be rewarding or just a waste of time.\nIt's up to you.\nIt depends on how you study it.\nHere are some tips about learning English.\nFirst, don't be afraid to make mistakes.\nYou will learn from them.\nSecond, you must not be shy.\nBe thick-skinned and speak up.\nFinally, you must be patient.\nRemember, Rome wasn't built in a day.",
+  "cues": [
+    {
+      "id": "intermediate-001-001",
+      "text": "Lesson 1.",
+      "startSec": 3.76,
+      "endSec": 4.74
+    },
+    {
+      "id": "intermediate-001-002",
+      "text": "Rome wasn't built in a day.",
+      "startSec": 5.2,
+      "endSec": 7.24
+    },
+    {
+      "id": "intermediate-001-003",
+      "text": "English is an international language.",
+      "startSec": 8.64,
+      "endSec": 10.82
+    },
+    {
+      "id": "intermediate-001-004",
+      "text": "Therefore, it is necessary for us to learn it.",
+      "startSec": 11.2,
+      "endSec": 14.0
+    },
+    {
+      "id": "intermediate-001-005",
+      "text": "It can be rewarding or just a waste of time.",
+      "startSec": 14.66,
+      "endSec": 17.42
+    },
+    {
+      "id": "intermediate-001-006",
+      "text": "It's up to you.",
+      "startSec": 17.78,
+      "endSec": 18.64
+    },
+    {
+      "id": "intermediate-001-007",
+      "text": "It depends on how you study it.",
+      "startSec": 19.28,
+      "endSec": 21.04
+    },
+    {
+      "id": "intermediate-001-008",
+      "text": "Here are some tips about learning English.",
+      "startSec": 21.58,
+      "endSec": 23.88
+    },
+    {
+      "id": "intermediate-001-009",
+      "text": "First, don't be afraid to make mistakes.",
+      "startSec": 24.82,
+      "endSec": 27.54
+    },
+    {
+      "id": "intermediate-001-010",
+      "text": "You will learn from them.",
+      "startSec": 27.94,
+      "endSec": 29.08
+    },
+    {
+      "id": "intermediate-001-011",
+      "text": "Second, you must not be shy.",
+      "startSec": 29.8,
+      "endSec": 32.02
+    },
+    {
+      "id": "intermediate-001-012",
+      "text": "Be thick-skinned and speak up.",
+      "startSec": 32.44,
+      "endSec": 34.86
+    },
+    {
+      "id": "intermediate-001-013",
+      "text": "Finally, you must be patient.",
+      "startSec": 35.36,
+      "endSec": 37.44
+    },
+    {
+      "id": "intermediate-001-014",
+      "text": "Remember, Rome wasn't built in a day.",
+      "startSec": 37.74,
+      "endSec": 40.72
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "b3af1e8e3e52bbc2852ffcafbdc11578dea7f54bed647ed7db1658619313216a",
+    "automaticChecksOnly": true
+  }
+}

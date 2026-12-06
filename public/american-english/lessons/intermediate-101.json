@@ -1,0 +1,83 @@
+{
+  "id": "intermediate-101",
+  "title": "中级 101 · A Red-hot Cure（火辣辣的药物）",
+  "category": "intermediate",
+  "lesson": 101,
+  "audioUrl": "/american-english/intermediate-101.mp3",
+  "duration": 62.72,
+  "content": "LESSON 101.\nA RED HOT CURE Have you ever had an operation?\nIf you have, you'll know that surgical scars can leave you with a burning pain for months and sometimes even years.\nFrankly speaking, the pain is sometimes so unbearable it's hard to even stand the weight of your own clothes on the scars.\nGenerally speaking, most ordinary painkillers won't work.\nBesides, they are so powerful that they may cause side effects.\nFortunately, according to a recent study, doctors say there is a red-hot cure, chili peppers.\nOintment is made from the ingredient that makes chili peppers hot.\nIt kind of short-circuits the pain.\nThe ointment is sold in a tube that lasts a month and costs only $16.\nIt's considered the newest, most creative, and inexpensive way of dealing with the problem.",
+  "cues": [
+    {
+      "id": "intermediate-101-001",
+      "text": "LESSON 101.",
+      "startSec": 3.66,
+      "endSec": 5.36
+    },
+    {
+      "id": "intermediate-101-002",
+      "text": "A RED HOT CURE Have you ever had an operation?",
+      "startSec": 5.76,
+      "endSec": 10.52
+    },
+    {
+      "id": "intermediate-101-003",
+      "text": "If you have, you'll know that surgical scars can leave you with a burning pain for months and sometimes even years.",
+      "startSec": 11.04,
+      "endSec": 18.1
+    },
+    {
+      "id": "intermediate-101-004",
+      "text": "Frankly speaking, the pain is sometimes so unbearable it's hard to even stand the weight of your own clothes on the scars.",
+      "startSec": 18.64,
+      "endSec": 25.66
+    },
+    {
+      "id": "intermediate-101-005",
+      "text": "Generally speaking, most ordinary painkillers won't work.",
+      "startSec": 26.28,
+      "endSec": 30.0
+    },
+    {
+      "id": "intermediate-101-006",
+      "text": "Besides, they are so powerful that they may cause side effects.",
+      "startSec": 30.62,
+      "endSec": 35.0
+    },
+    {
+      "id": "intermediate-101-007",
+      "text": "Fortunately, according to a recent study, doctors say there is a red-hot cure, chili peppers.",
+      "startSec": 36.1,
+      "endSec": 42.4
+    },
+    {
+      "id": "intermediate-101-008",
+      "text": "Ointment is made from the ingredient that makes chili peppers hot.",
+      "startSec": 42.76,
+      "endSec": 46.24
+    },
+    {
+      "id": "intermediate-101-009",
+      "text": "It kind of short-circuits the pain.",
+      "startSec": 47.2,
+      "endSec": 49.22
+    },
+    {
+      "id": "intermediate-101-010",
+      "text": "The ointment is sold in a tube that lasts a month and costs only $16.",
+      "startSec": 49.74,
+      "endSec": 54.84
+    },
+    {
+      "id": "intermediate-101-011",
+      "text": "It's considered the newest, most creative, and inexpensive way of dealing with the problem.",
+      "startSec": 55.42,
+      "endSec": 60.4
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "b6afedf4dd71702b65487e7a7e9c068fe69dd5e30c9c1dbc5168fbe4f28a177d",
+    "automaticChecksOnly": true
+  }
+}

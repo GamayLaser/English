@@ -1,0 +1,71 @@
+{
+  "id": "beginner-047",
+  "title": "初级 47 · Be Polite（要有礼貌）",
+  "category": "beginner",
+  "lesson": 47,
+  "audioUrl": "/american-english/beginner-047.mp3",
+  "duration": 29.179,
+  "content": "Lesson 47.\nBe polite.\nEveryone should be polite.\nPolite people show good manners.\nMoreover, they are popular.\nOn the other hand, rude people are looked down upon.\nRudeness shows poor education.\nTherefore, why not be polite?\nA simple please, thank you, or you're welcome can make a big difference.",
+  "cues": [
+    {
+      "id": "beginner-047-001",
+      "text": "Lesson 47.",
+      "startSec": 1.28,
+      "endSec": 2.58
+    },
+    {
+      "id": "beginner-047-002",
+      "text": "Be polite.",
+      "startSec": 2.96,
+      "endSec": 3.96
+    },
+    {
+      "id": "beginner-047-003",
+      "text": "Everyone should be polite.",
+      "startSec": 5.18,
+      "endSec": 6.64
+    },
+    {
+      "id": "beginner-047-004",
+      "text": "Polite people show good manners.",
+      "startSec": 7.14,
+      "endSec": 9.42
+    },
+    {
+      "id": "beginner-047-005",
+      "text": "Moreover, they are popular.",
+      "startSec": 10.0,
+      "endSec": 11.86
+    },
+    {
+      "id": "beginner-047-006",
+      "text": "On the other hand, rude people are looked down upon.",
+      "startSec": 12.62,
+      "endSec": 15.84
+    },
+    {
+      "id": "beginner-047-007",
+      "text": "Rudeness shows poor education.",
+      "startSec": 16.5,
+      "endSec": 18.6
+    },
+    {
+      "id": "beginner-047-008",
+      "text": "Therefore, why not be polite?",
+      "startSec": 19.44,
+      "endSec": 21.48
+    },
+    {
+      "id": "beginner-047-009",
+      "text": "A simple please, thank you, or you're welcome can make a big difference.",
+      "startSec": 22.18,
+      "endSec": 27.04
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "5be5b9f724172706b08b45ce2b1d8ddf4808e8b31cd8b0077200fdc2f626a942",
+    "automaticChecksOnly": true
+  }
+}

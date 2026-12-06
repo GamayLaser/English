@@ -1,0 +1,53 @@
+{
+  "id": "beginner-080",
+  "title": "初级 80 · I'm Good at Cooking（我擅长烹饪）",
+  "category": "beginner",
+  "lesson": 80,
+  "audioUrl": "/american-english/beginner-080.mp3",
+  "duration": 14.994,
+  "content": "Lesson 80.\nI'm good at cooking.\nAre you good at sewing?\nNo, but I'm good at cooking.\nWhat about you?\nI'm not good at cooking, but I'm fond of eating.",
+  "cues": [
+    {
+      "id": "beginner-080-001",
+      "text": "Lesson 80.",
+      "startSec": 1.16,
+      "endSec": 2.58
+    },
+    {
+      "id": "beginner-080-002",
+      "text": "I'm good at cooking.",
+      "startSec": 3.1,
+      "endSec": 4.46
+    },
+    {
+      "id": "beginner-080-003",
+      "text": "Are you good at sewing?",
+      "startSec": 5.0,
+      "endSec": 6.42
+    },
+    {
+      "id": "beginner-080-004",
+      "text": "No, but I'm good at cooking.",
+      "startSec": 6.92,
+      "endSec": 9.24
+    },
+    {
+      "id": "beginner-080-005",
+      "text": "What about you?",
+      "startSec": 9.62,
+      "endSec": 10.68
+    },
+    {
+      "id": "beginner-080-006",
+      "text": "I'm not good at cooking, but I'm fond of eating.",
+      "startSec": 11.24,
+      "endSec": 14.46
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "74631bab269a35273133dd86141c916e4dce0e3796ffe6eb0bcb349c0cba70fa",
+    "automaticChecksOnly": true
+  }
+}

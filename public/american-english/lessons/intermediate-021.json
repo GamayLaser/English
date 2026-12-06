@@ -1,0 +1,101 @@
+{
+  "id": "intermediate-021",
+  "title": "中级 21 · Coffee Bathing（咖啡浴）",
+  "category": "intermediate",
+  "lesson": 21,
+  "audioUrl": "/american-english/intermediate-021.mp3",
+  "duration": 46.42,
+  "content": "Lesson 21.\nCoffee Bathing.\nWhen the Japanese ask you, Would you like some coffee?\nThink twice before you answer.\nIn Japan, it is quite popular to have a coffee bath.\nFor about 20 US dollars, you can get a ground coffee bath.\nThat is, they boil you in coffee.\nThe coffee smells good, but you'll probably feel the heat.\nIt sounds like fun, doesn't it?\nWell, the Japanese don't do it for fun.\nThey believe it helps cure diseases.\nWho knows?\nMaybe it's true.\nBut in spite of what they say, I'll just take my coffee and a cup, thank you.",
+  "cues": [
+    {
+      "id": "intermediate-021-001",
+      "text": "Lesson 21.",
+      "startSec": 3.52,
+      "endSec": 4.82
+    },
+    {
+      "id": "intermediate-021-002",
+      "text": "Coffee Bathing.",
+      "startSec": 5.32,
+      "endSec": 6.44
+    },
+    {
+      "id": "intermediate-021-003",
+      "text": "When the Japanese ask you, Would you like some coffee?",
+      "startSec": 7.5,
+      "endSec": 10.8
+    },
+    {
+      "id": "intermediate-021-004",
+      "text": "Think twice before you answer.",
+      "startSec": 11.28,
+      "endSec": 13.14
+    },
+    {
+      "id": "intermediate-021-005",
+      "text": "In Japan, it is quite popular to have a coffee bath.",
+      "startSec": 13.84,
+      "endSec": 17.54
+    },
+    {
+      "id": "intermediate-021-006",
+      "text": "For about 20 US dollars, you can get a ground coffee bath.",
+      "startSec": 18.2,
+      "endSec": 22.36
+    },
+    {
+      "id": "intermediate-021-007",
+      "text": "That is, they boil you in coffee.",
+      "startSec": 22.62,
+      "endSec": 24.98
+    },
+    {
+      "id": "intermediate-021-008",
+      "text": "The coffee smells good, but you'll probably feel the heat.",
+      "startSec": 25.48,
+      "endSec": 28.94
+    },
+    {
+      "id": "intermediate-021-009",
+      "text": "It sounds like fun, doesn't it?",
+      "startSec": 29.88,
+      "endSec": 31.66
+    },
+    {
+      "id": "intermediate-021-010",
+      "text": "Well, the Japanese don't do it for fun.",
+      "startSec": 32.16,
+      "endSec": 34.6
+    },
+    {
+      "id": "intermediate-021-011",
+      "text": "They believe it helps cure diseases.",
+      "startSec": 35.08,
+      "endSec": 37.14
+    },
+    {
+      "id": "intermediate-021-012",
+      "text": "Who knows?",
+      "startSec": 37.56,
+      "endSec": 38.3
+    },
+    {
+      "id": "intermediate-021-013",
+      "text": "Maybe it's true.",
+      "startSec": 38.44,
+      "endSec": 39.36
+    },
+    {
+      "id": "intermediate-021-014",
+      "text": "But in spite of what they say, I'll just take my coffee and a cup, thank you.",
+      "startSec": 39.78,
+      "endSec": 44.08
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "1dede4534cd861d3f797013c311e7aca5eba72613499087bb62a4d0167a946df",
+    "automaticChecksOnly": true
+  }
+}

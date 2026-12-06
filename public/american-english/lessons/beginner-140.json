@@ -1,0 +1,59 @@
+{
+  "id": "beginner-140",
+  "title": "初级 140 · What's New?（近况如何？）",
+  "category": "beginner",
+  "lesson": 140,
+  "audioUrl": "/american-english/beginner-140.mp3",
+  "duration": 19.618,
+  "content": "Lesson one hundred and forty, what's new?\nHi, Kelly.\nWhat's new?\nMy father told us that we'll soon be moving.\nThat's awful.\nUh, why?\nI won't have anyone to make fun of anymore.",
+  "cues": [
+    {
+      "id": "beginner-140-001",
+      "text": "Lesson one hundred and forty, what's new?",
+      "startSec": 1.82,
+      "endSec": 4.64
+    },
+    {
+      "id": "beginner-140-002",
+      "text": "Hi, Kelly.",
+      "startSec": 5.7,
+      "endSec": 6.44
+    },
+    {
+      "id": "beginner-140-003",
+      "text": "What's new?",
+      "startSec": 6.76,
+      "endSec": 7.42
+    },
+    {
+      "id": "beginner-140-004",
+      "text": "My father told us that we'll soon be moving.",
+      "startSec": 7.66,
+      "endSec": 10.62
+    },
+    {
+      "id": "beginner-140-005",
+      "text": "That's awful.",
+      "startSec": 11.14,
+      "endSec": 12.12
+    },
+    {
+      "id": "beginner-140-006",
+      "text": "Uh, why?",
+      "startSec": 13.7,
+      "endSec": 14.38
+    },
+    {
+      "id": "beginner-140-007",
+      "text": "I won't have anyone to make fun of anymore.",
+      "startSec": 14.8,
+      "endSec": 17.46
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "fe86995c0f767bf85499c229ffb614b09da9d83387cfea3249b9f8ef1d495537",
+    "automaticChecksOnly": true
+  }
+}

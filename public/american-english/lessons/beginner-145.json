@@ -1,0 +1,59 @@
+{
+  "id": "beginner-145",
+  "title": "初级 145 · Billy's Goal in Life（比利的人生目标）",
+  "category": "beginner",
+  "lesson": 145,
+  "audioUrl": "/american-english/beginner-145.mp3",
+  "duration": 38.269,
+  "content": "Lesson 145 Billy's Goal in Life\nSome people have goals in life.\nFor these people, it is important to achieve their goals.\nAs for my brother Billy, his goal in life is to make people happy.\nHe tries to accomplish this by being a good student and an obedient son.\nIn this way, he is able to give joy to those who are dearest to him, his teachers and his family.\nIt's too bad we don't all have goals like Billy.",
+  "cues": [
+    {
+      "id": "beginner-145-001",
+      "text": "Lesson 145 Billy's Goal in Life",
+      "startSec": 1.9,
+      "endSec": 6.04
+    },
+    {
+      "id": "beginner-145-002",
+      "text": "Some people have goals in life.",
+      "startSec": 7.24,
+      "endSec": 9.24
+    },
+    {
+      "id": "beginner-145-003",
+      "text": "For these people, it is important to achieve their goals.",
+      "startSec": 9.64,
+      "endSec": 13.24
+    },
+    {
+      "id": "beginner-145-004",
+      "text": "As for my brother Billy, his goal in life is to make people happy.",
+      "startSec": 14.06,
+      "endSec": 18.6
+    },
+    {
+      "id": "beginner-145-005",
+      "text": "He tries to accomplish this by being a good student and an obedient son.",
+      "startSec": 19.12,
+      "endSec": 24.46
+    },
+    {
+      "id": "beginner-145-006",
+      "text": "In this way, he is able to give joy to those who are dearest to him, his teachers and his family.",
+      "startSec": 24.46,
+      "endSec": 31.92
+    },
+    {
+      "id": "beginner-145-007",
+      "text": "It's too bad we don't all have goals like Billy.",
+      "startSec": 32.46,
+      "endSec": 35.82
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "4b55e6453a9b31cc53a195af7136f71e1e3667c5d9527f97ced6d6b55f740477",
+    "automaticChecksOnly": true
+  }
+}

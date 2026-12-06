@@ -1,0 +1,119 @@
+{
+  "id": "starter-029",
+  "title": "入门 29 · Job Interviews（求职面试）",
+  "category": "starter",
+  "lesson": 29,
+  "audioUrl": "/american-english/starter-029.mp3",
+  "duration": 53.081,
+  "content": "Lesson 29, job interviews, part A.\nTell me, Mr. Wong, why do you want to join our company?\nIt has a good reputation.\nDo you have any work experience?\nNot much, but I am willing to learn.\nWhy did you quit your last job?\nI think I'll have a better future with your company.\nPart B,\ndo you have any questions?\nYes, will I have to work overtime?\nSometimes.\nHow about holidays?\nAfter a year, you'll get an annual leave of seven days.\nAnd is there a year-end bonus?\nThat depends.\nIf you work hard and the company makes money, you'll get one.\nThat sounds fair.",
+  "cues": [
+    {
+      "id": "starter-029-001",
+      "text": "Lesson 29, job interviews, part A.",
+      "startSec": 1.62,
+      "endSec": 5.7
+    },
+    {
+      "id": "starter-029-002",
+      "text": "Tell me, Mr. Wong, why do you want to join our company?",
+      "startSec": 6.86,
+      "endSec": 10.76
+    },
+    {
+      "id": "starter-029-003",
+      "text": "It has a good reputation.",
+      "startSec": 11.24,
+      "endSec": 13.06
+    },
+    {
+      "id": "starter-029-004",
+      "text": "Do you have any work experience?",
+      "startSec": 13.32,
+      "endSec": 15.48
+    },
+    {
+      "id": "starter-029-005",
+      "text": "Not much, but I am willing to learn.",
+      "startSec": 15.86,
+      "endSec": 18.64
+    },
+    {
+      "id": "starter-029-006",
+      "text": "Why did you quit your last job?",
+      "startSec": 19.2,
+      "endSec": 21.3
+    },
+    {
+      "id": "starter-029-007",
+      "text": "I think I'll have a better future with your company.",
+      "startSec": 21.64,
+      "endSec": 24.72
+    },
+    {
+      "id": "starter-029-008",
+      "text": "Part B,",
+      "startSec": 25.9,
+      "endSec": 26.84
+    },
+    {
+      "id": "starter-029-009",
+      "text": "do you have any questions?",
+      "startSec": 29.46,
+      "endSec": 30.98
+    },
+    {
+      "id": "starter-029-010",
+      "text": "Yes, will I have to work overtime?",
+      "startSec": 31.44,
+      "endSec": 33.68
+    },
+    {
+      "id": "starter-029-011",
+      "text": "Sometimes.",
+      "startSec": 33.68,
+      "endSec": 34.58
+    },
+    {
+      "id": "starter-029-012",
+      "text": "How about holidays?",
+      "startSec": 35.8,
+      "endSec": 37.22
+    },
+    {
+      "id": "starter-029-013",
+      "text": "After a year, you'll get an annual leave of seven days.",
+      "startSec": 37.78,
+      "endSec": 41.7
+    },
+    {
+      "id": "starter-029-014",
+      "text": "And is there a year-end bonus?",
+      "startSec": 42.1,
+      "endSec": 44.18
+    },
+    {
+      "id": "starter-029-015",
+      "text": "That depends.",
+      "startSec": 44.48,
+      "endSec": 45.42
+    },
+    {
+      "id": "starter-029-016",
+      "text": "If you work hard and the company makes money, you'll get one.",
+      "startSec": 45.68,
+      "endSec": 49.34
+    },
+    {
+      "id": "starter-029-017",
+      "text": "That sounds fair.",
+      "startSec": 49.72,
+      "endSec": 51.0
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "3e2b374abb194dac6311790b2cc41e2fab47a3ae33b7b268ae3dd84e79879c04",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "beginner-115",
+  "title": "初级 115 · Wait and See（静候观望）",
+  "category": "beginner",
+  "lesson": 115,
+  "audioUrl": "/american-english/beginner-115.mp3",
+  "duration": 36.284,
+  "content": "Lesson 115.\nWait and see.\nCliff and Bonnie have known each other for two years.\nThey have talked about getting married since last year.\nCliff has already decided that Bonnie is the right girl for him.\nHowever, Bonnie has not really made up her mind about him yet.\nShe likes Cliff a lot, but she thinks he's not ambitious enough.\nBonnie knows that getting married is a serious matter, so she's going to wait and see before she makes a final decision.",
+  "cues": [
+    {
+      "id": "beginner-115-001",
+      "text": "Lesson 115.",
+      "startSec": 1.48,
+      "endSec": 3.26
+    },
+    {
+      "id": "beginner-115-002",
+      "text": "Wait and see.",
+      "startSec": 3.94,
+      "endSec": 4.96
+    },
+    {
+      "id": "beginner-115-003",
+      "text": "Cliff and Bonnie have known each other for two years.",
+      "startSec": 5.54,
+      "endSec": 8.58
+    },
+    {
+      "id": "beginner-115-004",
+      "text": "They have talked about getting married since last year.",
+      "startSec": 9.18,
+      "endSec": 12.3
+    },
+    {
+      "id": "beginner-115-005",
+      "text": "Cliff has already decided that Bonnie is the right girl for him.",
+      "startSec": 13.1,
+      "endSec": 17.12
+    },
+    {
+      "id": "beginner-115-006",
+      "text": "However, Bonnie has not really made up her mind about him yet.",
+      "startSec": 17.72,
+      "endSec": 21.7
+    },
+    {
+      "id": "beginner-115-007",
+      "text": "She likes Cliff a lot, but she thinks he's not ambitious enough.",
+      "startSec": 22.22,
+      "endSec": 26.25
+    },
+    {
+      "id": "beginner-115-008",
+      "text": "Bonnie knows that getting married is a serious matter, so she's going to wait and see before she makes a final decision.",
+      "startSec": 26.25,
+      "endSec": 33.92
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "f383639b2b8496807383efb63e2ce45e060c7e4a343bdc52edf7d6efee1da628",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "beginner-056",
+  "title": "初级 56 · I Want the Cheaper One（我要买那块便宜的手表）",
+  "category": "beginner",
+  "lesson": 56,
+  "audioUrl": "/american-english/beginner-056.mp3",
+  "duration": 20.114,
+  "content": "Lesson 56.\nI want the cheaper one.\nWhy is this watch more expensive than that one?\nBecause its brand name is more famous.\nIs it more reliable?\nNo, not really.\nThen I want the cheaper one.",
+  "cues": [
+    {
+      "id": "beginner-056-001",
+      "text": "Lesson 56.",
+      "startSec": 1.06,
+      "endSec": 2.38
+    },
+    {
+      "id": "beginner-056-002",
+      "text": "I want the cheaper one.",
+      "startSec": 3.04,
+      "endSec": 4.62
+    },
+    {
+      "id": "beginner-056-003",
+      "text": "Why is this watch more expensive than that one?",
+      "startSec": 6.36,
+      "endSec": 9.42
+    },
+    {
+      "id": "beginner-056-004",
+      "text": "Because its brand name is more famous.",
+      "startSec": 9.82,
+      "endSec": 12.16
+    },
+    {
+      "id": "beginner-056-005",
+      "text": "Is it more reliable?",
+      "startSec": 12.82,
+      "endSec": 14.1
+    },
+    {
+      "id": "beginner-056-006",
+      "text": "No, not really.",
+      "startSec": 14.34,
+      "endSec": 15.68
+    },
+    {
+      "id": "beginner-056-007",
+      "text": "Then I want the cheaper one.",
+      "startSec": 16.08,
+      "endSec": 17.98
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "b9f1dea732614d85e6f0015664d38eaa615957ddce553d4eaf0577d1ef5a9a78",
+    "automaticChecksOnly": true
+  }
+}

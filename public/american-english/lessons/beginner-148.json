@@ -1,0 +1,59 @@
+{
+  "id": "beginner-148",
+  "title": "初级 148 · Hurry Back（快点回来）",
+  "category": "beginner",
+  "lesson": 148,
+  "audioUrl": "/american-english/beginner-148.mp3",
+  "duration": 16.039,
+  "content": "Lesson 148.\nHurry back.\nHey Stan, can you do me a favor?\nSure.\nWhat is it?\nCan you keep an eye on the kids while I go to the doctor's?\nOkay, but hurry back.",
+  "cues": [
+    {
+      "id": "beginner-148-001",
+      "text": "Lesson 148.",
+      "startSec": 1.8,
+      "endSec": 3.78
+    },
+    {
+      "id": "beginner-148-002",
+      "text": "Hurry back.",
+      "startSec": 4.1,
+      "endSec": 5.04
+    },
+    {
+      "id": "beginner-148-003",
+      "text": "Hey Stan, can you do me a favor?",
+      "startSec": 5.78,
+      "endSec": 8.06
+    },
+    {
+      "id": "beginner-148-004",
+      "text": "Sure.",
+      "startSec": 8.24,
+      "endSec": 8.86
+    },
+    {
+      "id": "beginner-148-005",
+      "text": "What is it?",
+      "startSec": 9.14,
+      "endSec": 9.96
+    },
+    {
+      "id": "beginner-148-006",
+      "text": "Can you keep an eye on the kids while I go to the doctor's?",
+      "startSec": 10.24,
+      "endSec": 13.7
+    },
+    {
+      "id": "beginner-148-007",
+      "text": "Okay, but hurry back.",
+      "startSec": 13.9,
+      "endSec": 15.7
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "9d744e5e99739e0122e12e8d885704768992d8de82a547fd14b96e37125cc506",
+    "automaticChecksOnly": true
+  }
+}

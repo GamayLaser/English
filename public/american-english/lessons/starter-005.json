@@ -1,0 +1,131 @@
+{
+  "id": "starter-005",
+  "title": "入门 5 · Occupations（职业）",
+  "category": "starter",
+  "lesson": 5,
+  "audioUrl": "/american-english/starter-005.mp3",
+  "duration": 44.095,
+  "content": "Lesson 5.\nOccupations.\nPart A.\nExcuse me, Mr. Lee.\nThis is Ms. Lin.\nHow do you do, Ms. Lin?\nHow do you do?\nMs. Lin works for IBM.\nWhat a coincidence.\nI work in a computer company, too.\nPart B.\nHi, Tom.\nI'd like you to meet my friend, Sal.\nPleased to meet you, Sal.\nSame here.\nSo, what do you do, Sal?\nI'm a secretary.\nWhat about you?\nI'm a pilot.",
+  "cues": [
+    {
+      "id": "starter-005-001",
+      "text": "Lesson 5.",
+      "startSec": 2.22,
+      "endSec": 3.34
+    },
+    {
+      "id": "starter-005-002",
+      "text": "Occupations.",
+      "startSec": 3.68,
+      "endSec": 4.8
+    },
+    {
+      "id": "starter-005-003",
+      "text": "Part A.",
+      "startSec": 5.28,
+      "endSec": 6.08
+    },
+    {
+      "id": "starter-005-004",
+      "text": "Excuse me, Mr. Lee.",
+      "startSec": 8.66,
+      "endSec": 10.14
+    },
+    {
+      "id": "starter-005-005",
+      "text": "This is Ms. Lin.",
+      "startSec": 10.24,
+      "endSec": 11.42
+    },
+    {
+      "id": "starter-005-006",
+      "text": "How do you do, Ms. Lin?",
+      "startSec": 12.04,
+      "endSec": 13.56
+    },
+    {
+      "id": "starter-005-007",
+      "text": "How do you do?",
+      "startSec": 14.0,
+      "endSec": 14.86
+    },
+    {
+      "id": "starter-005-008",
+      "text": "Ms. Lin works for IBM.",
+      "startSec": 16.02,
+      "endSec": 17.92
+    },
+    {
+      "id": "starter-005-009",
+      "text": "What a coincidence.",
+      "startSec": 18.42,
+      "endSec": 19.64
+    },
+    {
+      "id": "starter-005-010",
+      "text": "I work in a computer company, too.",
+      "startSec": 20.04,
+      "endSec": 22.08
+    },
+    {
+      "id": "starter-005-011",
+      "text": "Part B.",
+      "startSec": 23.88,
+      "endSec": 24.52
+    },
+    {
+      "id": "starter-005-012",
+      "text": "Hi, Tom.",
+      "startSec": 26.62,
+      "endSec": 27.4
+    },
+    {
+      "id": "starter-005-013",
+      "text": "I'd like you to meet my friend, Sal.",
+      "startSec": 28.14,
+      "endSec": 30.24
+    },
+    {
+      "id": "starter-005-014",
+      "text": "Pleased to meet you, Sal.",
+      "startSec": 30.96,
+      "endSec": 32.56
+    },
+    {
+      "id": "starter-005-015",
+      "text": "Same here.",
+      "startSec": 32.88,
+      "endSec": 33.76
+    },
+    {
+      "id": "starter-005-016",
+      "text": "So, what do you do, Sal?",
+      "startSec": 35.14,
+      "endSec": 37.24
+    },
+    {
+      "id": "starter-005-017",
+      "text": "I'm a secretary.",
+      "startSec": 37.72,
+      "endSec": 39.0
+    },
+    {
+      "id": "starter-005-018",
+      "text": "What about you?",
+      "startSec": 39.24,
+      "endSec": 40.24
+    },
+    {
+      "id": "starter-005-019",
+      "text": "I'm a pilot.",
+      "startSec": 40.96,
+      "endSec": 41.94
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "2a389cb8fb1418738a073f356219abac2cc9e6efc74aec1822a924e547305475",
+    "automaticChecksOnly": true
+  }
+}

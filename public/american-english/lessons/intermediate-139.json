@@ -1,0 +1,101 @@
+{
+  "id": "intermediate-139",
+  "title": "中级 139 · The Dancing Cop（泰国“舞”警）",
+  "category": "intermediate",
+  "lesson": 139,
+  "audioUrl": "/american-english/intermediate-139.mp3",
+  "duration": 60.839,
+  "content": "LESSON 139.\nTHE DANCING COP Do you want to be a traffic cop in Thailand?\nAre you a good dancer?\nIf you aren't, you won't stand a chance.\nTraffic cops in Thailand dance as they direct traffic.\nThese cops are good entertainers.\nThey twist and turn and make fancy movements with their white gloved hands.\nEveryone agrees they help ease tension on the roads.\nAnd, because they make people smile and feel happy, the image of Bangkok policemen has improved by leaps and bounds.\nAs a result, motorists have become more cooperative and understanding.\nOdd as it may be, it seems to work.\nDon't forget to also keep your eye on the road, though.\nIf you don't, you might cause an accident.\nYou can be sure the cops won't be dancing then.",
+  "cues": [
+    {
+      "id": "intermediate-139-001",
+      "text": "LESSON 139.",
+      "startSec": 3.98,
+      "endSec": 5.56
+    },
+    {
+      "id": "intermediate-139-002",
+      "text": "THE DANCING COP Do you want to be a traffic cop in Thailand?",
+      "startSec": 5.74,
+      "endSec": 10.98
+    },
+    {
+      "id": "intermediate-139-003",
+      "text": "Are you a good dancer?",
+      "startSec": 11.52,
+      "endSec": 12.7
+    },
+    {
+      "id": "intermediate-139-004",
+      "text": "If you aren't, you won't stand a chance.",
+      "startSec": 13.06,
+      "endSec": 15.68
+    },
+    {
+      "id": "intermediate-139-005",
+      "text": "Traffic cops in Thailand dance as they direct traffic.",
+      "startSec": 16.5,
+      "endSec": 20.54
+    },
+    {
+      "id": "intermediate-139-006",
+      "text": "These cops are good entertainers.",
+      "startSec": 21.22,
+      "endSec": 23.18
+    },
+    {
+      "id": "intermediate-139-007",
+      "text": "They twist and turn and make fancy movements with their white gloved hands.",
+      "startSec": 23.54,
+      "endSec": 28.16
+    },
+    {
+      "id": "intermediate-139-008",
+      "text": "Everyone agrees they help ease tension on the roads.",
+      "startSec": 28.84,
+      "endSec": 32.26
+    },
+    {
+      "id": "intermediate-139-009",
+      "text": "And, because they make people smile and feel happy, the image of Bangkok policemen has improved by leaps and bounds.",
+      "startSec": 32.92,
+      "endSec": 41.54
+    },
+    {
+      "id": "intermediate-139-010",
+      "text": "As a result, motorists have become more cooperative and understanding.",
+      "startSec": 42.12,
+      "endSec": 46.7
+    },
+    {
+      "id": "intermediate-139-011",
+      "text": "Odd as it may be, it seems to work.",
+      "startSec": 47.46,
+      "endSec": 50.3
+    },
+    {
+      "id": "intermediate-139-012",
+      "text": "Don't forget to also keep your eye on the road, though.",
+      "startSec": 50.96,
+      "endSec": 53.82
+    },
+    {
+      "id": "intermediate-139-013",
+      "text": "If you don't, you might cause an accident.",
+      "startSec": 54.22,
+      "endSec": 56.92
+    },
+    {
+      "id": "intermediate-139-014",
+      "text": "You can be sure the cops won't be dancing then.",
+      "startSec": 57.44,
+      "endSec": 60.7
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "46afda69394c2aa109e60baf28190234e85873a16d0d0f45c261468d605b0991",
+    "automaticChecksOnly": true
+  }
+}

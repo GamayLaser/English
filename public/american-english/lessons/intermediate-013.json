@@ -1,0 +1,71 @@
+{
+  "id": "intermediate-013",
+  "title": "中级 13 · Health Comes First（健康至上）",
+  "category": "intermediate",
+  "lesson": 13,
+  "audioUrl": "/american-english/intermediate-013.mp3",
+  "duration": 46.55,
+  "content": "Lesson 13.\nHealth comes first.\nSmoking is bad in that it is harmful to one's health.\nIn spite of the fact that doctors have even warned that it causes cancer, people still keep on smoking.\nIn some Western countries, however, people are beginning to kick the bad habit.\nThey realize that health should come first.\nTo help them quit smoking, there are laws against cigarette advertising and smoking in public places.\nThis is praiseworthy, except that Western countries are now selling cigarettes in the East in greater numbers than ever.\nThat they are doing this is immoral, don't you think?",
+  "cues": [
+    {
+      "id": "intermediate-013-001",
+      "text": "Lesson 13.",
+      "startSec": 3.66,
+      "endSec": 4.94
+    },
+    {
+      "id": "intermediate-013-002",
+      "text": "Health comes first.",
+      "startSec": 5.26,
+      "endSec": 6.62
+    },
+    {
+      "id": "intermediate-013-003",
+      "text": "Smoking is bad in that it is harmful to one's health.",
+      "startSec": 7.62,
+      "endSec": 11.02
+    },
+    {
+      "id": "intermediate-013-004",
+      "text": "In spite of the fact that doctors have even warned that it causes cancer, people still keep on smoking.",
+      "startSec": 11.58,
+      "endSec": 17.74
+    },
+    {
+      "id": "intermediate-013-005",
+      "text": "In some Western countries, however, people are beginning to kick the bad habit.",
+      "startSec": 18.6,
+      "endSec": 23.52
+    },
+    {
+      "id": "intermediate-013-006",
+      "text": "They realize that health should come first.",
+      "startSec": 24.14,
+      "endSec": 26.42
+    },
+    {
+      "id": "intermediate-013-007",
+      "text": "To help them quit smoking, there are laws against cigarette advertising and smoking in public places.",
+      "startSec": 27.06,
+      "endSec": 32.725
+    },
+    {
+      "id": "intermediate-013-008",
+      "text": "This is praiseworthy, except that Western countries are now selling cigarettes in the East in greater numbers than ever.",
+      "startSec": 32.725,
+      "endSec": 40.31
+    },
+    {
+      "id": "intermediate-013-009",
+      "text": "That they are doing this is immoral, don't you think?",
+      "startSec": 41.1,
+      "endSec": 43.98
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "a38d2dda7c7f32c6ea9f0f2ef62feeaf9d5383bfc42a0a833fe316d1d8311492",
+    "automaticChecksOnly": true
+  }
+}

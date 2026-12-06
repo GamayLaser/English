@@ -1,0 +1,71 @@
+{
+  "id": "beginner-068",
+  "title": "初级 68 · Are You Going to Come?（你会来吗？）",
+  "category": "beginner",
+  "lesson": 68,
+  "audioUrl": "/american-english/beginner-068.mp3",
+  "duration": 21.159,
+  "content": "Lesson 68.\nAre you going to come?\nAre you going to come to my wedding?\nOf course.\nGood.\nAre you going to bring your girlfriend?\nYes, she likes weddings.\nSo, when are you going to get married?\nWe haven't decided yet.",
+  "cues": [
+    {
+      "id": "beginner-068-001",
+      "text": "Lesson 68.",
+      "startSec": 0.4,
+      "endSec": 2.12
+    },
+    {
+      "id": "beginner-068-002",
+      "text": "Are you going to come?",
+      "startSec": 2.8,
+      "endSec": 4.22
+    },
+    {
+      "id": "beginner-068-003",
+      "text": "Are you going to come to my wedding?",
+      "startSec": 5.44,
+      "endSec": 7.14
+    },
+    {
+      "id": "beginner-068-004",
+      "text": "Of course.",
+      "startSec": 7.7,
+      "endSec": 8.58
+    },
+    {
+      "id": "beginner-068-005",
+      "text": "Good.",
+      "startSec": 8.7,
+      "endSec": 9.38
+    },
+    {
+      "id": "beginner-068-006",
+      "text": "Are you going to bring your girlfriend?",
+      "startSec": 9.7,
+      "endSec": 11.8
+    },
+    {
+      "id": "beginner-068-007",
+      "text": "Yes, she likes weddings.",
+      "startSec": 12.2,
+      "endSec": 14.16
+    },
+    {
+      "id": "beginner-068-008",
+      "text": "So, when are you going to get married?",
+      "startSec": 14.42,
+      "endSec": 16.98
+    },
+    {
+      "id": "beginner-068-009",
+      "text": "We haven't decided yet.",
+      "startSec": 17.34,
+      "endSec": 19.04
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "cfa07867ec04b358c66a6982bd01f8c44d07a4788effe0d56949eb5c55667412",
+    "automaticChecksOnly": true
+  }
+}

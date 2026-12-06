@@ -1,0 +1,71 @@
+{
+  "id": "beginner-011",
+  "title": "初级 11 · My Foreign Classmates（我的外籍同学）",
+  "category": "beginner",
+  "lesson": 11,
+  "audioUrl": "/american-english/beginner-011.mp3",
+  "duration": 26.384,
+  "content": "Lesson 11, My Foreign Classmates There are several foreign students in my class.\nJohn is American.\nHe's from the United States.\nLaura is Spanish.\nShe's from Spain.\nChun and Huang are Chinese, but they are not from China.\nThey're from Malaysia.\nThey're overseas Chinese.\nWe're from different countries, but we all get along well.",
+  "cues": [
+    {
+      "id": "beginner-011-001",
+      "text": "Lesson 11, My Foreign Classmates There are several foreign students in my class.",
+      "startSec": 1.22,
+      "endSec": 7.56
+    },
+    {
+      "id": "beginner-011-002",
+      "text": "John is American.",
+      "startSec": 8.04,
+      "endSec": 9.36
+    },
+    {
+      "id": "beginner-011-003",
+      "text": "He's from the United States.",
+      "startSec": 9.64,
+      "endSec": 11.1
+    },
+    {
+      "id": "beginner-011-004",
+      "text": "Laura is Spanish.",
+      "startSec": 11.82,
+      "endSec": 12.96
+    },
+    {
+      "id": "beginner-011-005",
+      "text": "She's from Spain.",
+      "startSec": 13.3,
+      "endSec": 14.26
+    },
+    {
+      "id": "beginner-011-006",
+      "text": "Chun and Huang are Chinese, but they are not from China.",
+      "startSec": 15.14,
+      "endSec": 18.7
+    },
+    {
+      "id": "beginner-011-007",
+      "text": "They're from Malaysia.",
+      "startSec": 18.92,
+      "endSec": 20.06
+    },
+    {
+      "id": "beginner-011-008",
+      "text": "They're overseas Chinese.",
+      "startSec": 20.46,
+      "endSec": 22.06
+    },
+    {
+      "id": "beginner-011-009",
+      "text": "We're from different countries, but we all get along well.",
+      "startSec": 22.66,
+      "endSec": 26.2
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "ca42f51000201a9c112ccab3223ace273e5ecf09066f873f9252490529cd14cc",
+    "automaticChecksOnly": true
+  }
+}

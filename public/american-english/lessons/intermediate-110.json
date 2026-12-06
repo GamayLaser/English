@@ -1,0 +1,125 @@
+{
+  "id": "intermediate-110",
+  "title": "中级 110 · Killing Is No Solution（屠杀并非解决之道）",
+  "category": "intermediate",
+  "lesson": 110,
+  "audioUrl": "/american-english/intermediate-110.mp3",
+  "duration": 63.791,
+  "content": "Lesson 110.\nKilling is no solution.\nTwo Australians, Mac and Jill, are camping on Kangaroo Island.\nLook, there's a koala hugging a tree.\nThey're really so cute.\nJill, why are you crying?\nThe government's planning on killing them because they may starve to death soon.\nWhat a stupid idea.\nThey should try saving them instead.\nI agree.\nLet's start a campaign to save them.\nIf we can find 5000 people to each take one home, the problem will be solved.\nThat's a good idea.\nYou know, there are about 18 million people in Australia.\n5000 is only 0.027% of the population.\nLet's do it then.\nKilling as a solution to a problem is just not right.\nYou can say that again.",
+  "cues": [
+    {
+      "id": "intermediate-110-001",
+      "text": "Lesson 110.",
+      "startSec": 4.12,
+      "endSec": 5.68
+    },
+    {
+      "id": "intermediate-110-002",
+      "text": "Killing is no solution.",
+      "startSec": 6.16,
+      "endSec": 8.02
+    },
+    {
+      "id": "intermediate-110-003",
+      "text": "Two Australians, Mac and Jill, are camping on Kangaroo Island.",
+      "startSec": 9.4,
+      "endSec": 14.24
+    },
+    {
+      "id": "intermediate-110-004",
+      "text": "Look, there's a koala hugging a tree.",
+      "startSec": 15.02,
+      "endSec": 17.68
+    },
+    {
+      "id": "intermediate-110-005",
+      "text": "They're really so cute.",
+      "startSec": 18.1,
+      "endSec": 19.74
+    },
+    {
+      "id": "intermediate-110-006",
+      "text": "Jill, why are you crying?",
+      "startSec": 20.28,
+      "endSec": 22.22
+    },
+    {
+      "id": "intermediate-110-007",
+      "text": "The government's planning on killing them because they may starve to death soon.",
+      "startSec": 22.36,
+      "endSec": 27.84
+    },
+    {
+      "id": "intermediate-110-008",
+      "text": "What a stupid idea.",
+      "startSec": 28.6,
+      "endSec": 30.16
+    },
+    {
+      "id": "intermediate-110-009",
+      "text": "They should try saving them instead.",
+      "startSec": 30.64,
+      "endSec": 32.47
+    },
+    {
+      "id": "intermediate-110-010",
+      "text": "I agree.",
+      "startSec": 32.47,
+      "endSec": 33.98
+    },
+    {
+      "id": "intermediate-110-011",
+      "text": "Let's start a campaign to save them.",
+      "startSec": 34.34,
+      "endSec": 36.58
+    },
+    {
+      "id": "intermediate-110-012",
+      "text": "If we can find 5000 people to each take one home, the problem will be solved.",
+      "startSec": 36.9,
+      "endSec": 42.64
+    },
+    {
+      "id": "intermediate-110-013",
+      "text": "That's a good idea.",
+      "startSec": 43.1,
+      "endSec": 44.32
+    },
+    {
+      "id": "intermediate-110-014",
+      "text": "You know, there are about 18 million people in Australia.",
+      "startSec": 44.64,
+      "endSec": 48.06
+    },
+    {
+      "id": "intermediate-110-015",
+      "text": "5000 is only 0.027% of the population.",
+      "startSec": 48.58,
+      "endSec": 53.96
+    },
+    {
+      "id": "intermediate-110-016",
+      "text": "Let's do it then.",
+      "startSec": 54.18,
+      "endSec": 55.44
+    },
+    {
+      "id": "intermediate-110-017",
+      "text": "Killing as a solution to a problem is just not right.",
+      "startSec": 56.08,
+      "endSec": 59.46
+    },
+    {
+      "id": "intermediate-110-018",
+      "text": "You can say that again.",
+      "startSec": 59.66,
+      "endSec": 61.1
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "1c87cefc882b3247a56c94d81c012df7aafb0fdc6c785ba7367bafa8548eced4",
+    "automaticChecksOnly": true
+  }
+}

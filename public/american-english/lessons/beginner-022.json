@@ -1,0 +1,71 @@
+{
+  "id": "beginner-022",
+  "title": "初级 22 · Do You Want to Dance?（你想跳舞吗？）",
+  "category": "beginner",
+  "lesson": 22,
+  "audioUrl": "/american-english/beginner-022.mp3",
+  "duration": 19.226,
+  "content": "Lesson 22.\nDo you want to dance?\nHello.\nDo you want to dance?\nNo, thanks.\nDo you want a drink?\nNo, thank you.\nWhat do you want?\nI just want you to go away.",
+  "cues": [
+    {
+      "id": "beginner-022-001",
+      "text": "Lesson 22.",
+      "startSec": 1.22,
+      "endSec": 2.54
+    },
+    {
+      "id": "beginner-022-002",
+      "text": "Do you want to dance?",
+      "startSec": 2.92,
+      "endSec": 4.28
+    },
+    {
+      "id": "beginner-022-003",
+      "text": "Hello.",
+      "startSec": 5.82,
+      "endSec": 6.46
+    },
+    {
+      "id": "beginner-022-004",
+      "text": "Do you want to dance?",
+      "startSec": 7.14,
+      "endSec": 8.34
+    },
+    {
+      "id": "beginner-022-005",
+      "text": "No, thanks.",
+      "startSec": 8.68,
+      "endSec": 9.66
+    },
+    {
+      "id": "beginner-022-006",
+      "text": "Do you want a drink?",
+      "startSec": 10.28,
+      "endSec": 11.46
+    },
+    {
+      "id": "beginner-022-007",
+      "text": "No, thank you.",
+      "startSec": 11.82,
+      "endSec": 12.78
+    },
+    {
+      "id": "beginner-022-008",
+      "text": "What do you want?",
+      "startSec": 13.5,
+      "endSec": 14.58
+    },
+    {
+      "id": "beginner-022-009",
+      "text": "I just want you to go away.",
+      "startSec": 14.86,
+      "endSec": 16.94
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "7e0ac0eb1c8c474beeaa8e8f4fdcc4b8ef3c33b75fa7b520f01048711f2ddb0d",
+    "automaticChecksOnly": true
+  }
+}

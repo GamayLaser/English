@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-069",
+  "title": "中级 69 · Mean What You Say（说话算话）",
+  "category": "intermediate",
+  "lesson": 69,
+  "audioUrl": "/american-english/intermediate-069.mp3",
+  "duration": 53.055,
+  "content": "Lesson 69,\nmean what you say.\nSome people say that promises are made to be broken.\nThat certainly seems to be true in this cutthroat society that we live in.\nBut if you break your promise, you will ruin your reputation, and no one will trust you anymore.\nSo whenever we say, I give you my word, we should mean it.\nThere is nothing worse than to be let down by others because they have not kept their promises.\nIn fact, it isn't so difficult to keep promises.\nJust remember never to promise anything we are not sure we can live up to.\nIn short, therefore, to be trustworthy, we should always say what we mean and mean what we say.",
+  "cues": [
+    {
+      "id": "intermediate-069-001",
+      "text": "Lesson 69,",
+      "startSec": 3.62,
+      "endSec": 5.14
+    },
+    {
+      "id": "intermediate-069-002",
+      "text": "mean what you say.",
+      "startSec": 5.48,
+      "endSec": 6.96
+    },
+    {
+      "id": "intermediate-069-003",
+      "text": "Some people say that promises are made to be broken.",
+      "startSec": 7.94,
+      "endSec": 11.38
+    },
+    {
+      "id": "intermediate-069-004",
+      "text": "That certainly seems to be true in this cutthroat society that we live in.",
+      "startSec": 11.86,
+      "endSec": 16.52
+    },
+    {
+      "id": "intermediate-069-005",
+      "text": "But if you break your promise, you will ruin your reputation, and no one will trust you anymore.",
+      "startSec": 16.98,
+      "endSec": 23.4
+    },
+    {
+      "id": "intermediate-069-006",
+      "text": "So whenever we say, I give you my word, we should mean it.",
+      "startSec": 23.92,
+      "endSec": 28.08
+    },
+    {
+      "id": "intermediate-069-007",
+      "text": "There is nothing worse than to be let down by others because they have not kept their promises.",
+      "startSec": 28.44,
+      "endSec": 34.3
+    },
+    {
+      "id": "intermediate-069-008",
+      "text": "In fact, it isn't so difficult to keep promises.",
+      "startSec": 34.8,
+      "endSec": 38.22
+    },
+    {
+      "id": "intermediate-069-009",
+      "text": "Just remember never to promise anything we are not sure we can live up to.",
+      "startSec": 38.64,
+      "endSec": 43.72
+    },
+    {
+      "id": "intermediate-069-010",
+      "text": "In short, therefore, to be trustworthy, we should always say what we mean and mean what we say.",
+      "startSec": 44.12,
+      "endSec": 50.84
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "ce6e8ccf44eb55244d06e25d0eeefbecf646d8e6ae29fd26684d6472d792a289",
+    "automaticChecksOnly": true
+  }
+}

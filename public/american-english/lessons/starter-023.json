@@ -1,0 +1,125 @@
+{
+  "id": "starter-023",
+  "title": "入门 23 · At the Airport I（在机场（一））",
+  "category": "starter",
+  "lesson": 23,
+  "audioUrl": "/american-english/starter-023.mp3",
+  "duration": 50.756,
+  "content": "Lesson 23 At the airport, 1, part A This is the arrival lounge.\nI know.\nWhere is the departure lounge?\nCome follow me.\nThere!\nThe check-in counters are over there.\nDon't we have to go pay the airport tax first?\nNo, we pay it after we check in.\nPart B\nGood morning.\nMay I have your passport please?\nHere you are.\nSmoking or non-smoking?\nNon-smoking.\nAisle or window seat?\nWindow seat, please.\nDo you have any luggage to check in?\nYes, this is my carry-on luggage and I'll check in these two suitcases.",
+  "cues": [
+    {
+      "id": "starter-023-001",
+      "text": "Lesson 23 At the airport, 1, part A This is the arrival lounge.",
+      "startSec": 1.72,
+      "endSec": 9.42
+    },
+    {
+      "id": "starter-023-002",
+      "text": "I know.",
+      "startSec": 9.94,
+      "endSec": 10.62
+    },
+    {
+      "id": "starter-023-003",
+      "text": "Where is the departure lounge?",
+      "startSec": 11.0,
+      "endSec": 12.98
+    },
+    {
+      "id": "starter-023-004",
+      "text": "Come follow me.",
+      "startSec": 13.22,
+      "endSec": 14.5
+    },
+    {
+      "id": "starter-023-005",
+      "text": "There!",
+      "startSec": 14.96,
+      "endSec": 15.66
+    },
+    {
+      "id": "starter-023-006",
+      "text": "The check-in counters are over there.",
+      "startSec": 15.92,
+      "endSec": 18.1
+    },
+    {
+      "id": "starter-023-007",
+      "text": "Don't we have to go pay the airport tax first?",
+      "startSec": 18.58,
+      "endSec": 21.86
+    },
+    {
+      "id": "starter-023-008",
+      "text": "No, we pay it after we check in.",
+      "startSec": 22.38,
+      "endSec": 24.96
+    },
+    {
+      "id": "starter-023-009",
+      "text": "Part B",
+      "startSec": 26.46,
+      "endSec": 27.46
+    },
+    {
+      "id": "starter-023-010",
+      "text": "Good morning.",
+      "startSec": 28.64,
+      "endSec": 29.34
+    },
+    {
+      "id": "starter-023-011",
+      "text": "May I have your passport please?",
+      "startSec": 29.64,
+      "endSec": 31.56
+    },
+    {
+      "id": "starter-023-012",
+      "text": "Here you are.",
+      "startSec": 31.73,
+      "endSec": 32.71
+    },
+    {
+      "id": "starter-023-013",
+      "text": "Smoking or non-smoking?",
+      "startSec": 33.18,
+      "endSec": 34.8
+    },
+    {
+      "id": "starter-023-014",
+      "text": "Non-smoking.",
+      "startSec": 35.1,
+      "endSec": 36.2
+    },
+    {
+      "id": "starter-023-015",
+      "text": "Aisle or window seat?",
+      "startSec": 36.8,
+      "endSec": 38.36
+    },
+    {
+      "id": "starter-023-016",
+      "text": "Window seat, please.",
+      "startSec": 38.74,
+      "endSec": 40.06
+    },
+    {
+      "id": "starter-023-017",
+      "text": "Do you have any luggage to check in?",
+      "startSec": 40.52,
+      "endSec": 42.82
+    },
+    {
+      "id": "starter-023-018",
+      "text": "Yes, this is my carry-on luggage and I'll check in these two suitcases.",
+      "startSec": 43.2,
+      "endSec": 48.52
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "1c78ab8ca1f002b2df0e542d497cb9b90cdabfaa6f23f3861184ededf381f739",
+    "automaticChecksOnly": true
+  }
+}

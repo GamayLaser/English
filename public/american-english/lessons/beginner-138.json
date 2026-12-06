@@ -1,0 +1,59 @@
+{
+  "id": "beginner-138",
+  "title": "初级 138 · You're Beautiful（你很漂亮）",
+  "category": "beginner",
+  "lesson": 138,
+  "audioUrl": "/american-english/beginner-138.mp3",
+  "duration": 17.162,
+  "content": "Lesson 138.\nYou're beautiful.\nMay I take your photograph, Jane?\nPlease don't.\nWhy not?\nYou're beautiful.\nWell, I do not consider myself photogenic.",
+  "cues": [
+    {
+      "id": "beginner-138-001",
+      "text": "Lesson 138.",
+      "startSec": 1.72,
+      "endSec": 3.68
+    },
+    {
+      "id": "beginner-138-002",
+      "text": "You're beautiful.",
+      "startSec": 4.02,
+      "endSec": 5.28
+    },
+    {
+      "id": "beginner-138-003",
+      "text": "May I take your photograph, Jane?",
+      "startSec": 6.06,
+      "endSec": 8.06
+    },
+    {
+      "id": "beginner-138-004",
+      "text": "Please don't.",
+      "startSec": 8.2,
+      "endSec": 9.18
+    },
+    {
+      "id": "beginner-138-005",
+      "text": "Why not?",
+      "startSec": 9.56,
+      "endSec": 10.34
+    },
+    {
+      "id": "beginner-138-006",
+      "text": "You're beautiful.",
+      "startSec": 10.58,
+      "endSec": 11.5
+    },
+    {
+      "id": "beginner-138-007",
+      "text": "Well, I do not consider myself photogenic.",
+      "startSec": 11.74,
+      "endSec": 14.8
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "4c2197d1fd56f5cbf10cb557430d7230b25676e1bef4b74f2f0b212ee3ada8d8",
+    "automaticChecksOnly": true
+  }
+}

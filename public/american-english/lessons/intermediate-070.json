@@ -1,0 +1,107 @@
+{
+  "id": "intermediate-070",
+  "title": "中级 70 · A Promise Is a Promise（君子一言，驷马难追）",
+  "category": "intermediate",
+  "lesson": 70,
+  "audioUrl": "/american-english/intermediate-070.mp3",
+  "duration": 47.543,
+  "content": "Lesson 70.\nA promise is a promise.\nLarry is talking to his classmate, Hedy.\nHi, Hedy.\nWhat seems to be bothering you?\nI don't understand why my boyfriend finds it so hard to keep his word.\nWhat has he done this time?\nWell, he made a date with me to see a movie last night, but he stood me up.\nWhat a lousy guy.\nI know, and there's nothing worse than to be in love with such a guy.\nWhy don't you just dump him?\nI can't.\nWhy not?\nI promised I'd never leave him, and a promise is a promise.\nOh boy.",
+  "cues": [
+    {
+      "id": "intermediate-070-001",
+      "text": "Lesson 70.",
+      "startSec": 3.36,
+      "endSec": 4.54
+    },
+    {
+      "id": "intermediate-070-002",
+      "text": "A promise is a promise.",
+      "startSec": 4.94,
+      "endSec": 6.66
+    },
+    {
+      "id": "intermediate-070-003",
+      "text": "Larry is talking to his classmate, Hedy.",
+      "startSec": 8.08,
+      "endSec": 11.06
+    },
+    {
+      "id": "intermediate-070-004",
+      "text": "Hi, Hedy.",
+      "startSec": 11.72,
+      "endSec": 12.54
+    },
+    {
+      "id": "intermediate-070-005",
+      "text": "What seems to be bothering you?",
+      "startSec": 13.04,
+      "endSec": 14.52
+    },
+    {
+      "id": "intermediate-070-006",
+      "text": "I don't understand why my boyfriend finds it so hard to keep his word.",
+      "startSec": 15.08,
+      "endSec": 19.76
+    },
+    {
+      "id": "intermediate-070-007",
+      "text": "What has he done this time?",
+      "startSec": 20.14,
+      "endSec": 21.96
+    },
+    {
+      "id": "intermediate-070-008",
+      "text": "Well, he made a date with me to see a movie last night, but he stood me up.",
+      "startSec": 22.04,
+      "endSec": 27.8
+    },
+    {
+      "id": "intermediate-070-009",
+      "text": "What a lousy guy.",
+      "startSec": 28.3,
+      "endSec": 29.63
+    },
+    {
+      "id": "intermediate-070-010",
+      "text": "I know, and there's nothing worse than to be in love with such a guy.",
+      "startSec": 29.63,
+      "endSec": 34.7
+    },
+    {
+      "id": "intermediate-070-011",
+      "text": "Why don't you just dump him?",
+      "startSec": 35.1,
+      "endSec": 36.9
+    },
+    {
+      "id": "intermediate-070-012",
+      "text": "I can't.",
+      "startSec": 37.16,
+      "endSec": 38.1
+    },
+    {
+      "id": "intermediate-070-013",
+      "text": "Why not?",
+      "startSec": 38.3,
+      "endSec": 39.08
+    },
+    {
+      "id": "intermediate-070-014",
+      "text": "I promised I'd never leave him, and a promise is a promise.",
+      "startSec": 39.44,
+      "endSec": 43.8
+    },
+    {
+      "id": "intermediate-070-015",
+      "text": "Oh boy.",
+      "startSec": 44.32,
+      "endSec": 45.14
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "2c5800d4db13aad4225f21769cd1edabc627f6c87476e8b416d35cc3a5bb27d9",
+    "automaticChecksOnly": true
+  }
+}

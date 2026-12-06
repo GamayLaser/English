@@ -1,0 +1,53 @@
+{
+  "id": "beginner-076",
+  "title": "初级 76 · I Want to Be a Doctor（我想当医生）",
+  "category": "beginner",
+  "lesson": 76,
+  "audioUrl": "/american-english/beginner-076.mp3",
+  "duration": 17.293,
+  "content": "Lesson 76.\nI want to be a doctor.\nWhat do you want to be when you grow up?\nI want to be a doctor.\nWhy?\nI want to help sick people.",
+  "cues": [
+    {
+      "id": "beginner-076-001",
+      "text": "Lesson 76.",
+      "startSec": 0.8,
+      "endSec": 2.08
+    },
+    {
+      "id": "beginner-076-002",
+      "text": "I want to be a doctor.",
+      "startSec": 2.76,
+      "endSec": 4.42
+    },
+    {
+      "id": "beginner-076-003",
+      "text": "What do you want to be when you grow up?",
+      "startSec": 5.6,
+      "endSec": 7.72
+    },
+    {
+      "id": "beginner-076-004",
+      "text": "I want to be a doctor.",
+      "startSec": 8.88,
+      "endSec": 10.7
+    },
+    {
+      "id": "beginner-076-005",
+      "text": "Why?",
+      "startSec": 11.48,
+      "endSec": 12.32
+    },
+    {
+      "id": "beginner-076-006",
+      "text": "I want to help sick people.",
+      "startSec": 13.16,
+      "endSec": 15.02
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "cd1bc1b07c914147773c816e81411d39c7dd5deafe56ed2e18f8f56fe2e5d312",
+    "automaticChecksOnly": true
+  }
+}

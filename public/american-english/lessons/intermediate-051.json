@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-051",
+  "title": "中级 51 · Thanksgiving（感恩节）",
+  "category": "intermediate",
+  "lesson": 51,
+  "audioUrl": "/american-english/intermediate-051.mp3",
+  "duration": 52.637,
+  "content": "LESSON 51,\nTHANKSGIVING\nThanksgiving, which falls on the fourth Thursday of November, is one of the biggest American holidays.\nThis holiday started in the early 1600s after settlers arrived in America.\nThese people who came from Europe didn't know how to survive in the wild new country.\nLuckily, they met some friendly American Indians, who showed them how to hunt turkeys and grow corn.\nIn the fall, after the harvest, the settlers had a great feast.\nThey invited the Indians to thank them for their help.\nToday, the tradition continues.\nOn Thanksgiving Day, Americans invite their friends over for a turkey dinner and give thanks for what they have.",
+  "cues": [
+    {
+      "id": "intermediate-051-001",
+      "text": "LESSON 51,",
+      "startSec": 3.2,
+      "endSec": 4.56
+    },
+    {
+      "id": "intermediate-051-002",
+      "text": "THANKSGIVING",
+      "startSec": 4.94,
+      "endSec": 5.98
+    },
+    {
+      "id": "intermediate-051-003",
+      "text": "Thanksgiving, which falls on the fourth Thursday of November, is one of the biggest American holidays.",
+      "startSec": 7.24,
+      "endSec": 13.4
+    },
+    {
+      "id": "intermediate-051-004",
+      "text": "This holiday started in the early 1600s after settlers arrived in America.",
+      "startSec": 13.86,
+      "endSec": 18.72
+    },
+    {
+      "id": "intermediate-051-005",
+      "text": "These people who came from Europe didn't know how to survive in the wild new country.",
+      "startSec": 19.56,
+      "endSec": 24.52
+    },
+    {
+      "id": "intermediate-051-006",
+      "text": "Luckily, they met some friendly American Indians, who showed them how to hunt turkeys and grow corn.",
+      "startSec": 25.14,
+      "endSec": 30.9
+    },
+    {
+      "id": "intermediate-051-007",
+      "text": "In the fall, after the harvest, the settlers had a great feast.",
+      "startSec": 30.9,
+      "endSec": 35.7
+    },
+    {
+      "id": "intermediate-051-008",
+      "text": "They invited the Indians to thank them for their help.",
+      "startSec": 36.76,
+      "endSec": 39.9
+    },
+    {
+      "id": "intermediate-051-009",
+      "text": "Today, the tradition continues.",
+      "startSec": 40.82,
+      "endSec": 43.08
+    },
+    {
+      "id": "intermediate-051-010",
+      "text": "On Thanksgiving Day, Americans invite their friends over for a turkey dinner and give thanks for what they have.",
+      "startSec": 43.54,
+      "endSec": 50.3
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "09a1a4ec47b339f751b9c01b6f7990b60d64f5e577e028d15a382db3fbe3ef7d",
+    "automaticChecksOnly": true
+  }
+}

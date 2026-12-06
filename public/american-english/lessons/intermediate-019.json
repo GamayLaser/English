@@ -1,0 +1,101 @@
+{
+  "id": "intermediate-019",
+  "title": "中级 19 · Blame It on Men（都怪男人）",
+  "category": "intermediate",
+  "lesson": 19,
+  "audioUrl": "/american-english/intermediate-019.mp3",
+  "duration": 49.685,
+  "content": "Lesson 19.\nBlame it on men.\nWhat's the real reason women get fat?\nIt's not chocolate or ice cream.\nAccording to a recent report which was published in London, it's men.\nA magazine suggested men have a special warning written on their foreheads.\nI can make you fat.\nWhat do you think of that idea?\nThe report claims that when women fall in love, they tend to eat more.\nWhen they get married, they cook more.\nAnd when they get pregnant, of course, they gain weight.\nThey blame it on men.\nSo girls, if you want to lose weight, you don't have to go on a diet.\nJust dump your boyfriends.",
+  "cues": [
+    {
+      "id": "intermediate-019-001",
+      "text": "Lesson 19.",
+      "startSec": 3.54,
+      "endSec": 4.74
+    },
+    {
+      "id": "intermediate-019-002",
+      "text": "Blame it on men.",
+      "startSec": 5.24,
+      "endSec": 6.54
+    },
+    {
+      "id": "intermediate-019-003",
+      "text": "What's the real reason women get fat?",
+      "startSec": 7.82,
+      "endSec": 10.32
+    },
+    {
+      "id": "intermediate-019-004",
+      "text": "It's not chocolate or ice cream.",
+      "startSec": 10.64,
+      "endSec": 12.8
+    },
+    {
+      "id": "intermediate-019-005",
+      "text": "According to a recent report which was published in London, it's men.",
+      "startSec": 13.26,
+      "endSec": 17.76
+    },
+    {
+      "id": "intermediate-019-006",
+      "text": "A magazine suggested men have a special warning written on their foreheads.",
+      "startSec": 18.28,
+      "endSec": 23.12
+    },
+    {
+      "id": "intermediate-019-007",
+      "text": "I can make you fat.",
+      "startSec": 23.58,
+      "endSec": 25.02
+    },
+    {
+      "id": "intermediate-019-008",
+      "text": "What do you think of that idea?",
+      "startSec": 25.5,
+      "endSec": 27.36
+    },
+    {
+      "id": "intermediate-019-009",
+      "text": "The report claims that when women fall in love, they tend to eat more.",
+      "startSec": 27.96,
+      "endSec": 32.6
+    },
+    {
+      "id": "intermediate-019-010",
+      "text": "When they get married, they cook more.",
+      "startSec": 32.96,
+      "endSec": 35.26
+    },
+    {
+      "id": "intermediate-019-011",
+      "text": "And when they get pregnant, of course, they gain weight.",
+      "startSec": 35.56,
+      "endSec": 38.6
+    },
+    {
+      "id": "intermediate-019-012",
+      "text": "They blame it on men.",
+      "startSec": 38.9,
+      "endSec": 40.22
+    },
+    {
+      "id": "intermediate-019-013",
+      "text": "So girls, if you want to lose weight, you don't have to go on a diet.",
+      "startSec": 40.84,
+      "endSec": 45.46
+    },
+    {
+      "id": "intermediate-019-014",
+      "text": "Just dump your boyfriends.",
+      "startSec": 45.74,
+      "endSec": 47.36
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "d60349294e84d6e7b51cff47cbf200731c27ca90089672dab24201b3b9c0f2be",
+    "automaticChecksOnly": true
+  }
+}

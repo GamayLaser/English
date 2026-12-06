@@ -1,0 +1,143 @@
+{
+  "id": "intermediate-074",
+  "title": "中级 74 · Get with It, Bob（别土了，鲍勃）",
+  "category": "intermediate",
+  "lesson": 74,
+  "audioUrl": "/american-english/intermediate-074.mp3",
+  "duration": 52.062,
+  "content": "Lesson 74.\nGet with it, Bob.\nBob, who is Chinese, is speaking to his American classmate, Jill.\nHi, Bob.\nWhat's up?\nI don't see anything up in the sky.\nDo you?\nNo, Bob.\nWhat's up is slang for what's happening.\nWell, why didn't you just ask me that in the first place?\nGet with it, Bob.\nEveryone uses slang in America.\nIt makes speech more colorful.\nI'm having enough trouble learning English.\nBut you should give it your best shot, Bob.\nWhy?\nHow else can you get to meet American chicks?\nWhat chicks?\nI don't like eggs.\nChicks means girls, you fool.\nOh, I give up.",
+  "cues": [
+    {
+      "id": "intermediate-074-001",
+      "text": "Lesson 74.",
+      "startSec": 3.7,
+      "endSec": 5.06
+    },
+    {
+      "id": "intermediate-074-002",
+      "text": "Get with it, Bob.",
+      "startSec": 5.68,
+      "endSec": 7.02
+    },
+    {
+      "id": "intermediate-074-003",
+      "text": "Bob, who is Chinese, is speaking to his American classmate, Jill.",
+      "startSec": 8.24,
+      "endSec": 13.0
+    },
+    {
+      "id": "intermediate-074-004",
+      "text": "Hi, Bob.",
+      "startSec": 13.64,
+      "endSec": 14.44
+    },
+    {
+      "id": "intermediate-074-005",
+      "text": "What's up?",
+      "startSec": 14.54,
+      "endSec": 15.3
+    },
+    {
+      "id": "intermediate-074-006",
+      "text": "I don't see anything up in the sky.",
+      "startSec": 16.16,
+      "endSec": 18.29
+    },
+    {
+      "id": "intermediate-074-007",
+      "text": "Do you?",
+      "startSec": 18.29,
+      "endSec": 19.02
+    },
+    {
+      "id": "intermediate-074-008",
+      "text": "No, Bob.",
+      "startSec": 19.5,
+      "endSec": 20.32
+    },
+    {
+      "id": "intermediate-074-009",
+      "text": "What's up is slang for what's happening.",
+      "startSec": 20.6,
+      "endSec": 23.42
+    },
+    {
+      "id": "intermediate-074-010",
+      "text": "Well, why didn't you just ask me that in the first place?",
+      "startSec": 23.88,
+      "endSec": 27.16
+    },
+    {
+      "id": "intermediate-074-011",
+      "text": "Get with it, Bob.",
+      "startSec": 27.32,
+      "endSec": 28.74
+    },
+    {
+      "id": "intermediate-074-012",
+      "text": "Everyone uses slang in America.",
+      "startSec": 29.08,
+      "endSec": 31.24
+    },
+    {
+      "id": "intermediate-074-013",
+      "text": "It makes speech more colorful.",
+      "startSec": 31.56,
+      "endSec": 33.285
+    },
+    {
+      "id": "intermediate-074-014",
+      "text": "I'm having enough trouble learning English.",
+      "startSec": 33.285,
+      "endSec": 36.17
+    },
+    {
+      "id": "intermediate-074-015",
+      "text": "But you should give it your best shot, Bob.",
+      "startSec": 36.38,
+      "endSec": 38.7
+    },
+    {
+      "id": "intermediate-074-016",
+      "text": "Why?",
+      "startSec": 38.98,
+      "endSec": 39.56
+    },
+    {
+      "id": "intermediate-074-017",
+      "text": "How else can you get to meet American chicks?",
+      "startSec": 39.96,
+      "endSec": 43.14
+    },
+    {
+      "id": "intermediate-074-018",
+      "text": "What chicks?",
+      "startSec": 43.62,
+      "endSec": 44.4
+    },
+    {
+      "id": "intermediate-074-019",
+      "text": "I don't like eggs.",
+      "startSec": 44.66,
+      "endSec": 45.7
+    },
+    {
+      "id": "intermediate-074-020",
+      "text": "Chicks means girls, you fool.",
+      "startSec": 46.06,
+      "endSec": 48.28
+    },
+    {
+      "id": "intermediate-074-021",
+      "text": "Oh, I give up.",
+      "startSec": 48.88,
+      "endSec": 49.9
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "10ac82768c8d5a556da8b370ee83edf9354cd5ddec1f5d5f3bdaacbdd641e8e8",
+    "automaticChecksOnly": true
+  }
+}

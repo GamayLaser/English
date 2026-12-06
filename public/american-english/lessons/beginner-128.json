@@ -1,0 +1,65 @@
+{
+  "id": "beginner-128",
+  "title": "初级 128 · The Job Interview（工作面试）",
+  "category": "beginner",
+  "lesson": 128,
+  "audioUrl": "/american-english/beginner-128.mp3",
+  "duration": 22.465,
+  "content": "Lesson 128.\nThe job interview.\nHow did the job interview go?\nIt went very well, thanks.\nWhat's the name of the company?\nZhonghua Computers.\nI've heard it has a good reputation.\nThat's why I applied for a job there.",
+  "cues": [
+    {
+      "id": "beginner-128-001",
+      "text": "Lesson 128.",
+      "startSec": 2.3,
+      "endSec": 4.42
+    },
+    {
+      "id": "beginner-128-002",
+      "text": "The job interview.",
+      "startSec": 4.7,
+      "endSec": 5.9
+    },
+    {
+      "id": "beginner-128-003",
+      "text": "How did the job interview go?",
+      "startSec": 6.9,
+      "endSec": 8.7
+    },
+    {
+      "id": "beginner-128-004",
+      "text": "It went very well, thanks.",
+      "startSec": 9.02,
+      "endSec": 10.84
+    },
+    {
+      "id": "beginner-128-005",
+      "text": "What's the name of the company?",
+      "startSec": 11.22,
+      "endSec": 12.68
+    },
+    {
+      "id": "beginner-128-006",
+      "text": "Zhonghua Computers.",
+      "startSec": 13.42,
+      "endSec": 14.8
+    },
+    {
+      "id": "beginner-128-007",
+      "text": "I've heard it has a good reputation.",
+      "startSec": 15.26,
+      "endSec": 17.52
+    },
+    {
+      "id": "beginner-128-008",
+      "text": "That's why I applied for a job there.",
+      "startSec": 17.84,
+      "endSec": 20.3
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "3cdccbc2533442fe186556eb43bea5ec7578d5452ee691f2096e653bff20d1aa",
+    "automaticChecksOnly": true
+  }
+}

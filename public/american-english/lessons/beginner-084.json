@@ -1,0 +1,71 @@
+{
+  "id": "beginner-084",
+  "title": "初级 84 · What's She Like?（她是什么样的人呢？）",
+  "category": "beginner",
+  "lesson": 84,
+  "audioUrl": "/american-english/beginner-084.mp3",
+  "duration": 20.375,
+  "content": "Lesson 84.\nWhat's she like?\nHi Larry.\nWould you like to meet my roommate Sally?\nSure.\nWhat's she like?\nShe's just your type.\nWhat do you mean?\nShe's just like you, a bookworm.",
+  "cues": [
+    {
+      "id": "beginner-084-001",
+      "text": "Lesson 84.",
+      "startSec": 1.52,
+      "endSec": 2.92
+    },
+    {
+      "id": "beginner-084-002",
+      "text": "What's she like?",
+      "startSec": 3.32,
+      "endSec": 4.56
+    },
+    {
+      "id": "beginner-084-003",
+      "text": "Hi Larry.",
+      "startSec": 5.14,
+      "endSec": 6.02
+    },
+    {
+      "id": "beginner-084-004",
+      "text": "Would you like to meet my roommate Sally?",
+      "startSec": 6.3,
+      "endSec": 8.76
+    },
+    {
+      "id": "beginner-084-005",
+      "text": "Sure.",
+      "startSec": 9.36,
+      "endSec": 10.0
+    },
+    {
+      "id": "beginner-084-006",
+      "text": "What's she like?",
+      "startSec": 10.48,
+      "endSec": 11.52
+    },
+    {
+      "id": "beginner-084-007",
+      "text": "She's just your type.",
+      "startSec": 11.94,
+      "endSec": 13.56
+    },
+    {
+      "id": "beginner-084-008",
+      "text": "What do you mean?",
+      "startSec": 14.22,
+      "endSec": 15.12
+    },
+    {
+      "id": "beginner-084-009",
+      "text": "She's just like you, a bookworm.",
+      "startSec": 15.4,
+      "endSec": 18.04
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "84f35964a23890adda419e200c28a057cbca6f57eea5c08ef6acc95a6932833b",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "beginner-092",
+  "title": "初级 92 · Hold On, Please（请等一下）",
+  "category": "beginner",
+  "lesson": 92,
+  "audioUrl": "/american-english/beginner-092.mp3",
+  "duration": 24.32,
+  "content": "Lesson 92.\nHold on, please.\nThis is the operator.\nIs Mr. Ken Wong there, please?\nYes, this is he.\nI have a collect call from England.\nWho's calling?\nIt's a Mr. John Smith.\nDo you accept the charges?\nSure.\nHold on, please.",
+  "cues": [
+    {
+      "id": "beginner-092-001",
+      "text": "Lesson 92.",
+      "startSec": 1.62,
+      "endSec": 2.84
+    },
+    {
+      "id": "beginner-092-002",
+      "text": "Hold on, please.",
+      "startSec": 3.36,
+      "endSec": 4.66
+    },
+    {
+      "id": "beginner-092-003",
+      "text": "This is the operator.",
+      "startSec": 6.74,
+      "endSec": 7.96
+    },
+    {
+      "id": "beginner-092-004",
+      "text": "Is Mr. Ken Wong there, please?",
+      "startSec": 8.2,
+      "endSec": 10.2
+    },
+    {
+      "id": "beginner-092-005",
+      "text": "Yes, this is he.",
+      "startSec": 10.62,
+      "endSec": 12.2
+    },
+    {
+      "id": "beginner-092-006",
+      "text": "I have a collect call from England.",
+      "startSec": 12.7,
+      "endSec": 14.64
+    },
+    {
+      "id": "beginner-092-007",
+      "text": "Who's calling?",
+      "startSec": 15.1,
+      "endSec": 16.08
+    },
+    {
+      "id": "beginner-092-008",
+      "text": "It's a Mr. John Smith.",
+      "startSec": 16.42,
+      "endSec": 18.18
+    },
+    {
+      "id": "beginner-092-009",
+      "text": "Do you accept the charges?",
+      "startSec": 18.26,
+      "endSec": 19.86
+    },
+    {
+      "id": "beginner-092-010",
+      "text": "Sure.",
+      "startSec": 20.08,
+      "endSec": 20.54
+    },
+    {
+      "id": "beginner-092-011",
+      "text": "Hold on, please.",
+      "startSec": 20.82,
+      "endSec": 21.88
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "550774b88b611ae6a8b2d02871ffbae4af25aad02e31829b71119ab6dd21f5a9",
+    "automaticChecksOnly": true
+  }
+}

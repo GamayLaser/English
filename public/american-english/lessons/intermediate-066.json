@@ -1,0 +1,143 @@
+{
+  "id": "intermediate-066",
+  "title": "中级 66 · It's Nap Time（现在是午睡时间）",
+  "category": "intermediate",
+  "lesson": 66,
+  "audioUrl": "/american-english/intermediate-066.mp3",
+  "duration": 64.078,
+  "content": "Lesson 66.\nIt's nap time.\nMr. Mishima, a Japanese tourist, enters a bank in Milan, Italy.\nUh, excuse me.\nExcuse me!\nAh!\nWhat do you want?\nYou scared the life out of me!\nI'd like to cash a traveler's check, please.\nAt this hour?\nYou must be kidding.\nBut it's two in the afternoon.\nThat's right!\nAnd as usual, it's nap time.\nCome back at 3 or 4.\nWe don't work the same hours as you do in your country.\nBut I have to cash this check.\nI have no cash.\nDon't worry.\nYou won't need any cash.\nAll of Italy is asleep at this moment.",
+  "cues": [
+    {
+      "id": "intermediate-066-001",
+      "text": "Lesson 66.",
+      "startSec": 3.7,
+      "endSec": 5.08
+    },
+    {
+      "id": "intermediate-066-002",
+      "text": "It's nap time.",
+      "startSec": 5.48,
+      "endSec": 6.56
+    },
+    {
+      "id": "intermediate-066-003",
+      "text": "Mr. Mishima, a Japanese tourist, enters a bank in Milan, Italy.",
+      "startSec": 7.98,
+      "endSec": 13.02
+    },
+    {
+      "id": "intermediate-066-004",
+      "text": "Uh, excuse me.",
+      "startSec": 14.86,
+      "endSec": 16.18
+    },
+    {
+      "id": "intermediate-066-005",
+      "text": "Excuse me!",
+      "startSec": 21.38,
+      "endSec": 22.44
+    },
+    {
+      "id": "intermediate-066-006",
+      "text": "Ah!",
+      "startSec": 22.94,
+      "endSec": 23.26
+    },
+    {
+      "id": "intermediate-066-007",
+      "text": "What do you want?",
+      "startSec": 23.6,
+      "endSec": 24.72
+    },
+    {
+      "id": "intermediate-066-008",
+      "text": "You scared the life out of me!",
+      "startSec": 24.9,
+      "endSec": 26.76
+    },
+    {
+      "id": "intermediate-066-009",
+      "text": "I'd like to cash a traveler's check, please.",
+      "startSec": 27.74,
+      "endSec": 30.48
+    },
+    {
+      "id": "intermediate-066-010",
+      "text": "At this hour?",
+      "startSec": 30.7,
+      "endSec": 31.7
+    },
+    {
+      "id": "intermediate-066-011",
+      "text": "You must be kidding.",
+      "startSec": 31.92,
+      "endSec": 33.24
+    },
+    {
+      "id": "intermediate-066-012",
+      "text": "But it's two in the afternoon.",
+      "startSec": 33.54,
+      "endSec": 35.4
+    },
+    {
+      "id": "intermediate-066-013",
+      "text": "That's right!",
+      "startSec": 35.58,
+      "endSec": 36.5
+    },
+    {
+      "id": "intermediate-066-014",
+      "text": "And as usual, it's nap time.",
+      "startSec": 36.7,
+      "endSec": 39.04
+    },
+    {
+      "id": "intermediate-066-015",
+      "text": "Come back at 3 or 4.",
+      "startSec": 39.46,
+      "endSec": 41.62
+    },
+    {
+      "id": "intermediate-066-016",
+      "text": "We don't work the same hours as you do in your country.",
+      "startSec": 41.96,
+      "endSec": 45.24
+    },
+    {
+      "id": "intermediate-066-017",
+      "text": "But I have to cash this check.",
+      "startSec": 45.76,
+      "endSec": 47.68
+    },
+    {
+      "id": "intermediate-066-018",
+      "text": "I have no cash.",
+      "startSec": 48.26,
+      "endSec": 49.54
+    },
+    {
+      "id": "intermediate-066-019",
+      "text": "Don't worry.",
+      "startSec": 49.82,
+      "endSec": 50.8
+    },
+    {
+      "id": "intermediate-066-020",
+      "text": "You won't need any cash.",
+      "startSec": 51.04,
+      "endSec": 52.92
+    },
+    {
+      "id": "intermediate-066-021",
+      "text": "All of Italy is asleep at this moment.",
+      "startSec": 53.28,
+      "endSec": 56.12
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "e0fa43e7c818cd85d1f47335eff291b2870cd50c0fb29f65f2255397faf5a2d2",
+    "automaticChecksOnly": true
+  }
+}

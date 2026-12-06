@@ -1,0 +1,59 @@
+{
+  "id": "beginner-142",
+  "title": "初级 142 · No Smoking（禁止吸烟）",
+  "category": "beginner",
+  "lesson": 142,
+  "audioUrl": "/american-english/beginner-142.mp3",
+  "duration": 17.189,
+  "content": "Lesson 142.\nNo smoking.\nCan I have an ashtray, please?\nI'm sorry, sir.\nThis is a non-smoking section.\nWhere's the smoking section?\nOver there.",
+  "cues": [
+    {
+      "id": "beginner-142-001",
+      "text": "Lesson 142.",
+      "startSec": 2.26,
+      "endSec": 4.3
+    },
+    {
+      "id": "beginner-142-002",
+      "text": "No smoking.",
+      "startSec": 4.66,
+      "endSec": 5.8
+    },
+    {
+      "id": "beginner-142-003",
+      "text": "Can I have an ashtray, please?",
+      "startSec": 6.52,
+      "endSec": 8.4
+    },
+    {
+      "id": "beginner-142-004",
+      "text": "I'm sorry, sir.",
+      "startSec": 8.66,
+      "endSec": 9.61
+    },
+    {
+      "id": "beginner-142-005",
+      "text": "This is a non-smoking section.",
+      "startSec": 9.61,
+      "endSec": 11.68
+    },
+    {
+      "id": "beginner-142-006",
+      "text": "Where's the smoking section?",
+      "startSec": 12.06,
+      "endSec": 13.58
+    },
+    {
+      "id": "beginner-142-007",
+      "text": "Over there.",
+      "startSec": 13.98,
+      "endSec": 14.84
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "24215beb5698680120b81577577f3a8fdb64f59523619c1bf1f723347647d35e",
+    "automaticChecksOnly": true
+  }
+}

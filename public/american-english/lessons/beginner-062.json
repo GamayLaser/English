@@ -1,0 +1,71 @@
+{
+  "id": "beginner-062",
+  "title": "初级 62 · Practice Makes Perfect（熟能生巧）",
+  "category": "beginner",
+  "lesson": 62,
+  "audioUrl": "/american-english/beginner-062.mp3",
+  "duration": 20.689,
+  "content": "Lesson 62.\nPractice makes perfect.\nCan you help me gift wrap this, please?\nSure.\nWow!\nYou did that beautifully.\nWell, I practice daily.\nPractice makes perfect, right?\nCertainly.",
+  "cues": [
+    {
+      "id": "beginner-062-001",
+      "text": "Lesson 62.",
+      "startSec": 0.52,
+      "endSec": 2.24
+    },
+    {
+      "id": "beginner-062-002",
+      "text": "Practice makes perfect.",
+      "startSec": 2.8,
+      "endSec": 4.7
+    },
+    {
+      "id": "beginner-062-003",
+      "text": "Can you help me gift wrap this, please?",
+      "startSec": 5.58,
+      "endSec": 8.0
+    },
+    {
+      "id": "beginner-062-004",
+      "text": "Sure.",
+      "startSec": 8.62,
+      "endSec": 9.26
+    },
+    {
+      "id": "beginner-062-005",
+      "text": "Wow!",
+      "startSec": 10.36,
+      "endSec": 11.1
+    },
+    {
+      "id": "beginner-062-006",
+      "text": "You did that beautifully.",
+      "startSec": 11.38,
+      "endSec": 13.04
+    },
+    {
+      "id": "beginner-062-007",
+      "text": "Well, I practice daily.",
+      "startSec": 13.28,
+      "endSec": 15.1
+    },
+    {
+      "id": "beginner-062-008",
+      "text": "Practice makes perfect, right?",
+      "startSec": 15.6,
+      "endSec": 17.44
+    },
+    {
+      "id": "beginner-062-009",
+      "text": "Certainly.",
+      "startSec": 17.58,
+      "endSec": 18.46
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "137ba67858c6b0eed571d039d36233c13ed3ff04ea3c333e0ad4eca1c1251bf4",
+    "automaticChecksOnly": true
+  }
+}

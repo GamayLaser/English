@@ -1,0 +1,77 @@
+{
+  "id": "beginner-123",
+  "title": "初级 123 · An Accident（一桩事故）",
+  "category": "beginner",
+  "lesson": 123,
+  "audioUrl": "/american-english/beginner-123.mp3",
+  "duration": 39.523,
+  "content": "Lesson one hundred and twenty-three.\nAn accident.\nSally and her husband Jack have both been driving for three years.\nJack has always driven very carefully.\nHe has never been in an accident.\nSally, however, has never been a good driver.\nShe has already gotten into four accidents this year.\nEach time she has an accident, she claims that it was not her fault.\nYesterday Sally drove into a tree.\nShe blamed it on the tree, saying that she honked the horn but the tree didn't get out of the way.",
+  "cues": [
+    {
+      "id": "beginner-123-001",
+      "text": "Lesson one hundred and twenty-three.",
+      "startSec": 1.98,
+      "endSec": 4.06
+    },
+    {
+      "id": "beginner-123-002",
+      "text": "An accident.",
+      "startSec": 4.34,
+      "endSec": 5.3
+    },
+    {
+      "id": "beginner-123-003",
+      "text": "Sally and her husband Jack have both been driving for three years.",
+      "startSec": 5.88,
+      "endSec": 10.28
+    },
+    {
+      "id": "beginner-123-004",
+      "text": "Jack has always driven very carefully.",
+      "startSec": 10.98,
+      "endSec": 13.36
+    },
+    {
+      "id": "beginner-123-005",
+      "text": "He has never been in an accident.",
+      "startSec": 13.74,
+      "endSec": 15.48
+    },
+    {
+      "id": "beginner-123-006",
+      "text": "Sally, however, has never been a good driver.",
+      "startSec": 15.92,
+      "endSec": 18.84
+    },
+    {
+      "id": "beginner-123-007",
+      "text": "She has already gotten into four accidents this year.",
+      "startSec": 19.32,
+      "endSec": 22.76
+    },
+    {
+      "id": "beginner-123-008",
+      "text": "Each time she has an accident, she claims that it was not her fault.",
+      "startSec": 23.36,
+      "endSec": 27.42
+    },
+    {
+      "id": "beginner-123-009",
+      "text": "Yesterday Sally drove into a tree.",
+      "startSec": 28.12,
+      "endSec": 30.74
+    },
+    {
+      "id": "beginner-123-010",
+      "text": "She blamed it on the tree, saying that she honked the horn but the tree didn't get out of the way.",
+      "startSec": 31.28,
+      "endSec": 37.18
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "0795d6982f79feca61e038f36f270a7189a3cb204c045905fa0a095b24b6fa0f",
+    "automaticChecksOnly": true
+  }
+}

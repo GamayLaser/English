@@ -1,0 +1,83 @@
+{
+  "id": "beginner-033",
+  "title": "初级 33 · She Wants to Wear Something Formal（她想穿正式的衣服）",
+  "category": "beginner",
+  "lesson": 33,
+  "audioUrl": "/american-english/beginner-033.mp3",
+  "duration": 35.265,
+  "content": "Lesson 33.\nShe wants to wear something formal.\nJudy is looking for something nice to wear for a job interview.\nShe wants to wear something formal.\nUnfortunately, she doesn't have anything except casual clothes.\nJudy is worried.\nShe has nothing suitable to wear.\nSo, she puts on her best casual clothes.\nShe goes to the interview.\nGuess what?\nJudy gets the job!",
+  "cues": [
+    {
+      "id": "beginner-033-001",
+      "text": "Lesson 33.",
+      "startSec": 1.18,
+      "endSec": 2.54
+    },
+    {
+      "id": "beginner-033-002",
+      "text": "She wants to wear something formal.",
+      "startSec": 2.9,
+      "endSec": 5.36
+    },
+    {
+      "id": "beginner-033-003",
+      "text": "Judy is looking for something nice to wear for a job interview.",
+      "startSec": 6.6,
+      "endSec": 10.7
+    },
+    {
+      "id": "beginner-033-004",
+      "text": "She wants to wear something formal.",
+      "startSec": 11.48,
+      "endSec": 13.84
+    },
+    {
+      "id": "beginner-033-005",
+      "text": "Unfortunately, she doesn't have anything except casual clothes.",
+      "startSec": 14.58,
+      "endSec": 19.14
+    },
+    {
+      "id": "beginner-033-006",
+      "text": "Judy is worried.",
+      "startSec": 19.84,
+      "endSec": 20.94
+    },
+    {
+      "id": "beginner-033-007",
+      "text": "She has nothing suitable to wear.",
+      "startSec": 21.6,
+      "endSec": 24.04
+    },
+    {
+      "id": "beginner-033-008",
+      "text": "So, she puts on her best casual clothes.",
+      "startSec": 24.58,
+      "endSec": 27.5
+    },
+    {
+      "id": "beginner-033-009",
+      "text": "She goes to the interview.",
+      "startSec": 28.02,
+      "endSec": 29.29
+    },
+    {
+      "id": "beginner-033-010",
+      "text": "Guess what?",
+      "startSec": 29.29,
+      "endSec": 30.82
+    },
+    {
+      "id": "beginner-033-011",
+      "text": "Judy gets the job!",
+      "startSec": 31.32,
+      "endSec": 33.02
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "78fe1fd94f6b85d20d9af9c19fdf8220128c97e98b66145a1514cf7763fbcbba",
+    "automaticChecksOnly": true
+  }
+}

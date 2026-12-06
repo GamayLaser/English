@@ -1,0 +1,71 @@
+{
+  "id": "beginner-010",
+  "title": "初级 10 · What Are You Doing?（你在做什么？）",
+  "category": "beginner",
+  "lesson": 10,
+  "audioUrl": "/american-english/beginner-010.mp3",
+  "duration": 21.838,
+  "content": "Lesson 10.\nWhat are you doing?\nBetty and Bob are talking on the telephone.\nHi, Bob.\nWhat are you doing?\nI'm watching TV.\nHow about you?\nI'm doing my homework.\nYou are a good student, Betty.",
+  "cues": [
+    {
+      "id": "beginner-010-001",
+      "text": "Lesson 10.",
+      "startSec": 1.6,
+      "endSec": 2.58
+    },
+    {
+      "id": "beginner-010-002",
+      "text": "What are you doing?",
+      "startSec": 3.2,
+      "endSec": 4.68
+    },
+    {
+      "id": "beginner-010-003",
+      "text": "Betty and Bob are talking on the telephone.",
+      "startSec": 5.64,
+      "endSec": 8.68
+    },
+    {
+      "id": "beginner-010-004",
+      "text": "Hi, Bob.",
+      "startSec": 9.26,
+      "endSec": 10.1
+    },
+    {
+      "id": "beginner-010-005",
+      "text": "What are you doing?",
+      "startSec": 10.32,
+      "endSec": 11.54
+    },
+    {
+      "id": "beginner-010-006",
+      "text": "I'm watching TV.",
+      "startSec": 12.34,
+      "endSec": 13.66
+    },
+    {
+      "id": "beginner-010-007",
+      "text": "How about you?",
+      "startSec": 14.16,
+      "endSec": 15.08
+    },
+    {
+      "id": "beginner-010-008",
+      "text": "I'm doing my homework.",
+      "startSec": 15.62,
+      "endSec": 17.14
+    },
+    {
+      "id": "beginner-010-009",
+      "text": "You are a good student, Betty.",
+      "startSec": 17.72,
+      "endSec": 19.66
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "233c3c9c235abdd5240a460dcb94f9200c7f47528e7be210cbd3350ff2aea06a",
+    "automaticChecksOnly": true
+  }
+}

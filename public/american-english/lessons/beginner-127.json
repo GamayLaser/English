@@ -1,0 +1,59 @@
+{
+  "id": "beginner-127",
+  "title": "初级 127 · An Honest Man（诚实的人）",
+  "category": "beginner",
+  "lesson": 127,
+  "audioUrl": "/american-english/beginner-127.mp3",
+  "duration": 29.701,
+  "content": "Lesson 127.\nAn Honest Man If you are honest, people will trust you.\nIt is important for a person to have a reputation for being honest.\nIf a person is dishonest, no one will want to be his friend.\nHe will soon become an outcast.\nOn the other hand, an honest man wins the respect of others.\nHonesty is indeed the best policy.",
+  "cues": [
+    {
+      "id": "beginner-127-001",
+      "text": "Lesson 127.",
+      "startSec": 1.92,
+      "endSec": 3.96
+    },
+    {
+      "id": "beginner-127-002",
+      "text": "An Honest Man If you are honest, people will trust you.",
+      "startSec": 4.46,
+      "endSec": 8.86
+    },
+    {
+      "id": "beginner-127-003",
+      "text": "It is important for a person to have a reputation for being honest.",
+      "startSec": 9.42,
+      "endSec": 13.26
+    },
+    {
+      "id": "beginner-127-004",
+      "text": "If a person is dishonest, no one will want to be his friend.",
+      "startSec": 13.92,
+      "endSec": 17.66
+    },
+    {
+      "id": "beginner-127-005",
+      "text": "He will soon become an outcast.",
+      "startSec": 18.3,
+      "endSec": 20.1
+    },
+    {
+      "id": "beginner-127-006",
+      "text": "On the other hand, an honest man wins the respect of others.",
+      "startSec": 20.72,
+      "endSec": 24.4
+    },
+    {
+      "id": "beginner-127-007",
+      "text": "Honesty is indeed the best policy.",
+      "startSec": 24.8,
+      "endSec": 27.6
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "e2c25a6f6f79600e01c052fd903a4bb9efa37ae19c24a8c4349fef09929b04a9",
+    "automaticChecksOnly": true
+  }
+}

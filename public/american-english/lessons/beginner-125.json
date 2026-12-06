@@ -1,0 +1,83 @@
+{
+  "id": "beginner-125",
+  "title": "初级 125 · Studying Seriously（认真地学）",
+  "category": "beginner",
+  "lesson": 125,
+  "audioUrl": "/american-english/beginner-125.mp3",
+  "duration": 42.344,
+  "content": "Lesson 125.\nStudying Seriously\nJohn has been trying to learn how to play the guitar.\nHe has been taking lessons for half a year.\nHowever, he hasn't been studying seriously.\nHe has only been going to his lessons every now and then.\nMoreover, he seldom practices.\nOn the other hand, his cousin Tim has been playing the guitar for about three months.\nHe plays much better than John.\nTim isn't more talented than John, though.\nHe is just more determined.",
+  "cues": [
+    {
+      "id": "beginner-125-001",
+      "text": "Lesson 125.",
+      "startSec": 2.18,
+      "endSec": 4.38
+    },
+    {
+      "id": "beginner-125-002",
+      "text": "Studying Seriously",
+      "startSec": 4.62,
+      "endSec": 6.24
+    },
+    {
+      "id": "beginner-125-003",
+      "text": "John has been trying to learn how to play the guitar.",
+      "startSec": 7.5,
+      "endSec": 10.62
+    },
+    {
+      "id": "beginner-125-004",
+      "text": "He has been taking lessons for half a year.",
+      "startSec": 11.26,
+      "endSec": 13.8
+    },
+    {
+      "id": "beginner-125-005",
+      "text": "However, he hasn't been studying seriously.",
+      "startSec": 14.58,
+      "endSec": 17.76
+    },
+    {
+      "id": "beginner-125-006",
+      "text": "He has only been going to his lessons every now and then.",
+      "startSec": 18.32,
+      "endSec": 21.92
+    },
+    {
+      "id": "beginner-125-007",
+      "text": "Moreover, he seldom practices.",
+      "startSec": 22.58,
+      "endSec": 25.26
+    },
+    {
+      "id": "beginner-125-008",
+      "text": "On the other hand, his cousin Tim has been playing the guitar for about three months.",
+      "startSec": 26.0,
+      "endSec": 31.27
+    },
+    {
+      "id": "beginner-125-009",
+      "text": "He plays much better than John.",
+      "startSec": 31.27,
+      "endSec": 34.08
+    },
+    {
+      "id": "beginner-125-010",
+      "text": "Tim isn't more talented than John, though.",
+      "startSec": 34.86,
+      "endSec": 37.42
+    },
+    {
+      "id": "beginner-125-011",
+      "text": "He is just more determined.",
+      "startSec": 37.76,
+      "endSec": 39.82
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "9d891b70ae5e1708c6140c58aa28feec24c7853addf853142944129604439f44",
+    "automaticChecksOnly": true
+  }
+}

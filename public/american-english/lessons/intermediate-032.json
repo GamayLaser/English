@@ -1,0 +1,155 @@
+{
+  "id": "intermediate-032",
+  "title": "中级 32 · Goldfish, Souls and Coffee Tables（金鱼、灵魂和茶几）",
+  "category": "intermediate",
+  "lesson": 32,
+  "audioUrl": "/american-english/intermediate-032.mp3",
+  "duration": 63.033,
+  "content": "Lesson 32.\nGoldfish, Souls, and Coffee Tables.\nMs. Smith, an American, is talking to Mr. Ting, an expert on feng shui.\nWhat changes would you suggest for my house?\nI think that you should get an aquarium with goldfish.\nWhy?\nGoldfish bring good luck.\nOkay.\nAnything else?\nYou should also get rid of that mirror in front of your bed.\nWhy?\nYour soul travels at night.\nIt must find its way back to the body.\nThe soul might see your body in the mirror and get confused.\nHmm, really?\nWhat else?\nUmm... Ouch!\nAnd get rid of this table.\nWhy?\nIt's just a coffee table.\nIt's dangerous.\nIt will bring you bad luck.\nUh, are you sure?",
+  "cues": [
+    {
+      "id": "intermediate-032-001",
+      "text": "Lesson 32.",
+      "startSec": 3.48,
+      "endSec": 4.72
+    },
+    {
+      "id": "intermediate-032-002",
+      "text": "Goldfish, Souls, and Coffee Tables.",
+      "startSec": 5.24,
+      "endSec": 8.3
+    },
+    {
+      "id": "intermediate-032-003",
+      "text": "Ms. Smith, an American, is talking to Mr. Ting, an expert on feng shui.",
+      "startSec": 9.3,
+      "endSec": 15.24
+    },
+    {
+      "id": "intermediate-032-004",
+      "text": "What changes would you suggest for my house?",
+      "startSec": 16.42,
+      "endSec": 19.12
+    },
+    {
+      "id": "intermediate-032-005",
+      "text": "I think that you should get an aquarium with goldfish.",
+      "startSec": 19.96,
+      "endSec": 23.54
+    },
+    {
+      "id": "intermediate-032-006",
+      "text": "Why?",
+      "startSec": 23.8,
+      "endSec": 24.46
+    },
+    {
+      "id": "intermediate-032-007",
+      "text": "Goldfish bring good luck.",
+      "startSec": 25.1,
+      "endSec": 26.9
+    },
+    {
+      "id": "intermediate-032-008",
+      "text": "Okay.",
+      "startSec": 27.3,
+      "endSec": 27.9
+    },
+    {
+      "id": "intermediate-032-009",
+      "text": "Anything else?",
+      "startSec": 28.26,
+      "endSec": 29.16
+    },
+    {
+      "id": "intermediate-032-010",
+      "text": "You should also get rid of that mirror in front of your bed.",
+      "startSec": 29.74,
+      "endSec": 33.16
+    },
+    {
+      "id": "intermediate-032-011",
+      "text": "Why?",
+      "startSec": 33.44,
+      "endSec": 34.04
+    },
+    {
+      "id": "intermediate-032-012",
+      "text": "Your soul travels at night.",
+      "startSec": 34.64,
+      "endSec": 36.5
+    },
+    {
+      "id": "intermediate-032-013",
+      "text": "It must find its way back to the body.",
+      "startSec": 36.78,
+      "endSec": 39.38
+    },
+    {
+      "id": "intermediate-032-014",
+      "text": "The soul might see your body in the mirror and get confused.",
+      "startSec": 39.72,
+      "endSec": 43.7
+    },
+    {
+      "id": "intermediate-032-015",
+      "text": "Hmm, really?",
+      "startSec": 44.24,
+      "endSec": 45.58
+    },
+    {
+      "id": "intermediate-032-016",
+      "text": "What else?",
+      "startSec": 46.04,
+      "endSec": 46.92
+    },
+    {
+      "id": "intermediate-032-017",
+      "text": "Umm... Ouch!",
+      "startSec": 47.68,
+      "endSec": 50.06
+    },
+    {
+      "id": "intermediate-032-018",
+      "text": "And get rid of this table.",
+      "startSec": 50.8,
+      "endSec": 52.36
+    },
+    {
+      "id": "intermediate-032-019",
+      "text": "Why?",
+      "startSec": 52.74,
+      "endSec": 53.28
+    },
+    {
+      "id": "intermediate-032-020",
+      "text": "It's just a coffee table.",
+      "startSec": 53.5,
+      "endSec": 55.18
+    },
+    {
+      "id": "intermediate-032-021",
+      "text": "It's dangerous.",
+      "startSec": 55.7,
+      "endSec": 56.76
+    },
+    {
+      "id": "intermediate-032-022",
+      "text": "It will bring you bad luck.",
+      "startSec": 57.06,
+      "endSec": 58.72
+    },
+    {
+      "id": "intermediate-032-023",
+      "text": "Uh, are you sure?",
+      "startSec": 59.26,
+      "endSec": 60.78
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "7aeab6012c597b4b6df0cc500eb49dbad841864630843f8a37ae509360ea206c",
+    "automaticChecksOnly": true
+  }
+}

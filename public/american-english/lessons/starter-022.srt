@@ -1,0 +1,103 @@
+1
+00:00:01,700 --> 00:00:02,980
+Lesson 22.
+
+2
+00:00:03,480 --> 00:00:05,300
+Booking an Airline Ticket.
+
+3
+00:00:05,700 --> 00:00:06,440
+Part A.
+
+4
+00:00:07,140 --> 00:00:07,620
+Hi.
+
+5
+00:00:08,100 --> 00:00:09,700
+My name is John Lynn.
+
+6
+00:00:10,180 --> 00:00:12,680
+I'd like to book a flight to Rome, please.
+
+7
+00:00:13,060 --> 00:00:16,800
+Do you wish to fly first class, business or economy?
+
+8
+00:00:17,180 --> 00:00:17,900
+Economy.
+
+9
+00:00:18,320 --> 00:00:19,520
+Date of departure?
+
+10
+00:00:19,940 --> 00:00:21,040
+July 4th.
+
+11
+00:00:22,000 --> 00:00:22,600
+Okay.
+
+12
+00:00:22,780 --> 00:00:24,680
+You're booked on flight number CX.
+
+13
+00:00:24,680 --> 00:00:26,200
+167.
+
+14
+00:00:26,480 --> 00:00:33,260
+It departs at 11.15 a.m. Part B.
+
+15
+00:00:35,680 --> 00:00:37,660
+Japan Airlines, can I help you?
+
+16
+00:00:38,120 --> 00:00:40,420
+Yes, I'm Mr. Peter Lye.
+
+17
+00:00:40,660 --> 00:00:44,260
+I'd like to reserve a round-trip ticket to Paris, please.
+
+18
+00:00:44,480 --> 00:00:46,380
+Which class and for when?
+
+19
+00:00:46,940 --> 00:00:49,060
+Business class for this Sunday.
+
+20
+00:00:49,480 --> 00:00:50,640
+One moment, please.
+
+21
+00:00:51,740 --> 00:00:56,200
+Okay, I've booked you on flight number 007.
+
+22
+00:00:56,560 --> 00:00:58,020
+It departs at 5.30.
+
+23
+00:00:58,020 --> 00:01:02,020
+P.m. Please call back on Friday to reconfirm.
+
+24
+00:01:02,400 --> 00:01:02,980
+Okay.
+
+25
+00:01:03,180 --> 00:01:08,700
+Your confirmation code number is XE3849.
+
+26
+00:01:09,140 --> 00:01:09,820
+Thank you.

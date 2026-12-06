@@ -1,0 +1,107 @@
+{
+  "id": "intermediate-043",
+  "title": "中级 43 · Hi-tech Romance（高科技恋情）",
+  "category": "intermediate",
+  "lesson": 43,
+  "audioUrl": "/american-english/intermediate-043.mp3",
+  "duration": 60.839,
+  "content": "Lesson 43.\nHigh-Tech Romance Both Charlene and Robert are librarians.\nCharlene is from America and Robert is from Australia.\nFour days after they met face to face for the first time, they got married.\nThat was quick, you might think.\nActually, they had known each other for nine months before they met.\nThanks to email, electronic mail, they had been corresponding with each other through their computers.\nIt all started when Charlene came across Robert's note in her computer.\nShe replied to it.\nFrom then on, they would not only get in touch, but flirt with each other.\nThat was how this high-tech romance began.\nSound interesting?\nWell, if you're looking for a spouse, why not give it a try?\nWho knows?\nYou might be just as lucky as Charlene and Robert.",
+  "cues": [
+    {
+      "id": "intermediate-043-001",
+      "text": "Lesson 43.",
+      "startSec": 3.7,
+      "endSec": 5.06
+    },
+    {
+      "id": "intermediate-043-002",
+      "text": "High-Tech Romance Both Charlene and Robert are librarians.",
+      "startSec": 5.52,
+      "endSec": 10.5
+    },
+    {
+      "id": "intermediate-043-003",
+      "text": "Charlene is from America and Robert is from Australia.",
+      "startSec": 11.0,
+      "endSec": 14.48
+    },
+    {
+      "id": "intermediate-043-004",
+      "text": "Four days after they met face to face for the first time, they got married.",
+      "startSec": 15.3,
+      "endSec": 19.86
+    },
+    {
+      "id": "intermediate-043-005",
+      "text": "That was quick, you might think.",
+      "startSec": 20.5,
+      "endSec": 22.26
+    },
+    {
+      "id": "intermediate-043-006",
+      "text": "Actually, they had known each other for nine months before they met.",
+      "startSec": 22.86,
+      "endSec": 26.68
+    },
+    {
+      "id": "intermediate-043-007",
+      "text": "Thanks to email, electronic mail, they had been corresponding with each other through their computers.",
+      "startSec": 27.26,
+      "endSec": 33.08
+    },
+    {
+      "id": "intermediate-043-008",
+      "text": "It all started when Charlene came across Robert's note in her computer.",
+      "startSec": 33.08,
+      "endSec": 38.02
+    },
+    {
+      "id": "intermediate-043-009",
+      "text": "She replied to it.",
+      "startSec": 38.62,
+      "endSec": 39.76
+    },
+    {
+      "id": "intermediate-043-010",
+      "text": "From then on, they would not only get in touch, but flirt with each other.",
+      "startSec": 40.1,
+      "endSec": 44.34
+    },
+    {
+      "id": "intermediate-043-011",
+      "text": "That was how this high-tech romance began.",
+      "startSec": 44.94,
+      "endSec": 48.0
+    },
+    {
+      "id": "intermediate-043-012",
+      "text": "Sound interesting?",
+      "startSec": 48.52,
+      "endSec": 49.48
+    },
+    {
+      "id": "intermediate-043-013",
+      "text": "Well, if you're looking for a spouse, why not give it a try?",
+      "startSec": 49.86,
+      "endSec": 53.42
+    },
+    {
+      "id": "intermediate-043-014",
+      "text": "Who knows?",
+      "startSec": 53.76,
+      "endSec": 54.48
+    },
+    {
+      "id": "intermediate-043-015",
+      "text": "You might be just as lucky as Charlene and Robert.",
+      "startSec": 55.08,
+      "endSec": 58.32
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "c8a173f3db4b5b3c7b76aab89503b5b61930ee597966b6448c2ed5a1d319964f",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "intermediate-108",
+  "title": "中级 108 · No Free Lunch（没有白吃的午餐）",
+  "category": "intermediate",
+  "lesson": 108,
+  "audioUrl": "/american-english/intermediate-108.mp3",
+  "duration": 52.95,
+  "content": "Lesson 108.\nNo free lunch.\nHoping to get free contact lenses, Freddy goes to the optician.\nCould you help me check my eyes, please?\nSure.\nPlease have a seat and put on these glasses.\nNow, tell me, which letters seem clearer?\nThe ones on the right.\nOkay.\nCan you read these price tags?\nYes.\nThey're as clear as daylight.\nFine.\nRead out the highest amount.\nOne hundred US dollars.\nRight.\nThat's what it'll cost you.\nBut I thought the contact lenses are free.\nYes, but you'll have to pay for our service.\nNo wonder, they say, there's no such thing as a free lunch.",
+  "cues": [
+    {
+      "id": "intermediate-108-001",
+      "text": "Lesson 108.",
+      "startSec": 4.22,
+      "endSec": 5.86
+    },
+    {
+      "id": "intermediate-108-002",
+      "text": "No free lunch.",
+      "startSec": 6.46,
+      "endSec": 7.76
+    },
+    {
+      "id": "intermediate-108-003",
+      "text": "Hoping to get free contact lenses, Freddy goes to the optician.",
+      "startSec": 9.14,
+      "endSec": 13.32
+    },
+    {
+      "id": "intermediate-108-004",
+      "text": "Could you help me check my eyes, please?",
+      "startSec": 14.24,
+      "endSec": 16.4
+    },
+    {
+      "id": "intermediate-108-005",
+      "text": "Sure.",
+      "startSec": 16.72,
+      "endSec": 17.38
+    },
+    {
+      "id": "intermediate-108-006",
+      "text": "Please have a seat and put on these glasses.",
+      "startSec": 17.68,
+      "endSec": 20.62
+    },
+    {
+      "id": "intermediate-108-007",
+      "text": "Now, tell me, which letters seem clearer?",
+      "startSec": 21.12,
+      "endSec": 24.38
+    },
+    {
+      "id": "intermediate-108-008",
+      "text": "The ones on the right.",
+      "startSec": 24.92,
+      "endSec": 26.22
+    },
+    {
+      "id": "intermediate-108-009",
+      "text": "Okay.",
+      "startSec": 26.76,
+      "endSec": 27.34
+    },
+    {
+      "id": "intermediate-108-010",
+      "text": "Can you read these price tags?",
+      "startSec": 27.68,
+      "endSec": 29.56
+    },
+    {
+      "id": "intermediate-108-011",
+      "text": "Yes.",
+      "startSec": 30.02,
+      "endSec": 30.54
+    },
+    {
+      "id": "intermediate-108-012",
+      "text": "They're as clear as daylight.",
+      "startSec": 30.92,
+      "endSec": 32.4
+    },
+    {
+      "id": "intermediate-108-013",
+      "text": "Fine.",
+      "startSec": 32.74,
+      "endSec": 33.38
+    },
+    {
+      "id": "intermediate-108-014",
+      "text": "Read out the highest amount.",
+      "startSec": 33.7,
+      "endSec": 35.42
+    },
+    {
+      "id": "intermediate-108-015",
+      "text": "One hundred US dollars.",
+      "startSec": 35.96,
+      "endSec": 37.46
+    },
+    {
+      "id": "intermediate-108-016",
+      "text": "Right.",
+      "startSec": 37.8,
+      "endSec": 38.32
+    },
+    {
+      "id": "intermediate-108-017",
+      "text": "That's what it'll cost you.",
+      "startSec": 38.56,
+      "endSec": 40.06
+    },
+    {
+      "id": "intermediate-108-018",
+      "text": "But I thought the contact lenses are free.",
+      "startSec": 40.46,
+      "endSec": 42.76
+    },
+    {
+      "id": "intermediate-108-019",
+      "text": "Yes, but you'll have to pay for our service.",
+      "startSec": 43.08,
+      "endSec": 46.0
+    },
+    {
+      "id": "intermediate-108-020",
+      "text": "No wonder, they say, there's no such thing as a free lunch.",
+      "startSec": 46.58,
+      "endSec": 50.46
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "21d31e3002fbbc1c52c69aaed3dd246f589988be23119dd1ef82f7ba82620e0d",
+    "automaticChecksOnly": true
+  }
+}

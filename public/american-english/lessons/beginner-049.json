@@ -1,0 +1,83 @@
+{
+  "id": "beginner-049",
+  "title": "初级 49 · Never Talk to Strangers（千万别跟陌生人说话）",
+  "category": "beginner",
+  "lesson": 49,
+  "audioUrl": "/american-english/beginner-049.mp3",
+  "duration": 38.922,
+  "content": "Lesson 49, Never Talk to Strangers\nSomething strange happened to me yesterday.\nOn my way to school, I met a stranger.\nHe stopped me and said, You are Betty, aren't you?\nNo, I replied.\nHe asked me, You know me, don't you?\nI don't, I answered.\nThen he said, You owe me a hundred dollars, don't you?\nI ran away.\nAt that moment, I remembered my mother's words.\nNever talk to strangers.",
+  "cues": [
+    {
+      "id": "beginner-049-001",
+      "text": "Lesson 49, Never Talk to Strangers",
+      "startSec": 1.16,
+      "endSec": 4.76
+    },
+    {
+      "id": "beginner-049-002",
+      "text": "Something strange happened to me yesterday.",
+      "startSec": 6.1,
+      "endSec": 8.72
+    },
+    {
+      "id": "beginner-049-003",
+      "text": "On my way to school, I met a stranger.",
+      "startSec": 9.38,
+      "endSec": 11.84
+    },
+    {
+      "id": "beginner-049-004",
+      "text": "He stopped me and said, You are Betty, aren't you?",
+      "startSec": 12.46,
+      "endSec": 15.88
+    },
+    {
+      "id": "beginner-049-005",
+      "text": "No, I replied.",
+      "startSec": 16.58,
+      "endSec": 18.16
+    },
+    {
+      "id": "beginner-049-006",
+      "text": "He asked me, You know me, don't you?",
+      "startSec": 18.62,
+      "endSec": 21.64
+    },
+    {
+      "id": "beginner-049-007",
+      "text": "I don't, I answered.",
+      "startSec": 22.24,
+      "endSec": 24.02
+    },
+    {
+      "id": "beginner-049-008",
+      "text": "Then he said, You owe me a hundred dollars, don't you?",
+      "startSec": 24.72,
+      "endSec": 28.67
+    },
+    {
+      "id": "beginner-049-009",
+      "text": "I ran away.",
+      "startSec": 28.67,
+      "endSec": 30.58
+    },
+    {
+      "id": "beginner-049-010",
+      "text": "At that moment, I remembered my mother's words.",
+      "startSec": 30.96,
+      "endSec": 34.06
+    },
+    {
+      "id": "beginner-049-011",
+      "text": "Never talk to strangers.",
+      "startSec": 34.68,
+      "endSec": 36.42
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "28a4fa9abb99547d494e27e38133130df3f8dc1c8996276fcef66a24999d8502",
+    "automaticChecksOnly": true
+  }
+}

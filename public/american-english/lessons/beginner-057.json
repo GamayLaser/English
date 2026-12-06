@@ -1,0 +1,53 @@
+{
+  "id": "beginner-057",
+  "title": "初级 57 · The Elephant and the Whale（大象与鲸鱼）",
+  "category": "beginner",
+  "lesson": 57,
+  "audioUrl": "/american-english/beginner-057.mp3",
+  "duration": 32.575,
+  "content": "Lesson 57 The Elephant and the Whale The biggest and strongest animal on land is the elephant.\nThe largest and heaviest animal in the sea is the whale.\nIt's also the biggest eater in the world.\nIt eats a ton of food a day.\nIt looks like a fish, but it is really a mammal.\nAlthough the elephant and the whale are both mammals, they are indeed very different.",
+  "cues": [
+    {
+      "id": "beginner-057-001",
+      "text": "Lesson 57 The Elephant and the Whale The biggest and strongest animal on land is the elephant.",
+      "startSec": 0.88,
+      "endSec": 9.28
+    },
+    {
+      "id": "beginner-057-002",
+      "text": "The largest and heaviest animal in the sea is the whale.",
+      "startSec": 9.8,
+      "endSec": 13.32
+    },
+    {
+      "id": "beginner-057-003",
+      "text": "It's also the biggest eater in the world.",
+      "startSec": 13.94,
+      "endSec": 16.56
+    },
+    {
+      "id": "beginner-057-004",
+      "text": "It eats a ton of food a day.",
+      "startSec": 17.22,
+      "endSec": 19.04
+    },
+    {
+      "id": "beginner-057-005",
+      "text": "It looks like a fish, but it is really a mammal.",
+      "startSec": 19.58,
+      "endSec": 23.28
+    },
+    {
+      "id": "beginner-057-006",
+      "text": "Although the elephant and the whale are both mammals, they are indeed very different.",
+      "startSec": 23.94,
+      "endSec": 30.16
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "7a04689ff6de99275755ce2525c5748ccab411ebed444e3cedefb367be105f22",
+    "automaticChecksOnly": true
+  }
+}

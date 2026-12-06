@@ -1,0 +1,143 @@
+{
+  "id": "starter-019",
+  "title": "入门 19 · Booking a Room（订房间）",
+  "category": "starter",
+  "lesson": 19,
+  "audioUrl": "/american-english/starter-019.mp3",
+  "duration": 57.835,
+  "content": "Lesson 19.\nBooking a room.\nPart A.\nExcuse me, do you have a single room?\nSorry, we're fully booked.\nThe only room available at the moment is a twin room.\nOkay, I'll take it.\nMay I have your name please?\nI'm John Lee.\nHow many days do you want to stay?\nFive days.\nPart B.\nExcuse me, my name is Jack Wu.\nI'd like to book a room.\nSingle or double?\nWhat are the rates?\nIt's 100 US for a single and 150 US for a double.\nI'll take a single for three days.\nOkay, just come to the front desk at the lobby.\nOkay, I'll arrive tomorrow.\nSee you then!",
+  "cues": [
+    {
+      "id": "starter-019-001",
+      "text": "Lesson 19.",
+      "startSec": 1.72,
+      "endSec": 2.92
+    },
+    {
+      "id": "starter-019-002",
+      "text": "Booking a room.",
+      "startSec": 3.3,
+      "endSec": 4.5
+    },
+    {
+      "id": "starter-019-003",
+      "text": "Part A.",
+      "startSec": 5.26,
+      "endSec": 6.22
+    },
+    {
+      "id": "starter-019-004",
+      "text": "Excuse me, do you have a single room?",
+      "startSec": 6.88,
+      "endSec": 9.72
+    },
+    {
+      "id": "starter-019-005",
+      "text": "Sorry, we're fully booked.",
+      "startSec": 10.1,
+      "endSec": 11.82
+    },
+    {
+      "id": "starter-019-006",
+      "text": "The only room available at the moment is a twin room.",
+      "startSec": 12.22,
+      "endSec": 15.78
+    },
+    {
+      "id": "starter-019-007",
+      "text": "Okay, I'll take it.",
+      "startSec": 16.34,
+      "endSec": 17.78
+    },
+    {
+      "id": "starter-019-008",
+      "text": "May I have your name please?",
+      "startSec": 18.02,
+      "endSec": 19.68
+    },
+    {
+      "id": "starter-019-009",
+      "text": "I'm John Lee.",
+      "startSec": 20.12,
+      "endSec": 21.26
+    },
+    {
+      "id": "starter-019-010",
+      "text": "How many days do you want to stay?",
+      "startSec": 21.8,
+      "endSec": 24.1
+    },
+    {
+      "id": "starter-019-011",
+      "text": "Five days.",
+      "startSec": 24.38,
+      "endSec": 25.4
+    },
+    {
+      "id": "starter-019-012",
+      "text": "Part B.",
+      "startSec": 27.86,
+      "endSec": 28.82
+    },
+    {
+      "id": "starter-019-013",
+      "text": "Excuse me, my name is Jack Wu.",
+      "startSec": 30.14,
+      "endSec": 32.895
+    },
+    {
+      "id": "starter-019-014",
+      "text": "I'd like to book a room.",
+      "startSec": 32.895,
+      "endSec": 34.87
+    },
+    {
+      "id": "starter-019-015",
+      "text": "Single or double?",
+      "startSec": 35.34,
+      "endSec": 36.74
+    },
+    {
+      "id": "starter-019-016",
+      "text": "What are the rates?",
+      "startSec": 37.36,
+      "endSec": 38.4
+    },
+    {
+      "id": "starter-019-017",
+      "text": "It's 100 US for a single and 150 US for a double.",
+      "startSec": 38.96,
+      "endSec": 44.8
+    },
+    {
+      "id": "starter-019-018",
+      "text": "I'll take a single for three days.",
+      "startSec": 45.4,
+      "endSec": 47.54
+    },
+    {
+      "id": "starter-019-019",
+      "text": "Okay, just come to the front desk at the lobby.",
+      "startSec": 48.28,
+      "endSec": 51.84
+    },
+    {
+      "id": "starter-019-020",
+      "text": "Okay, I'll arrive tomorrow.",
+      "startSec": 52.34,
+      "endSec": 54.32
+    },
+    {
+      "id": "starter-019-021",
+      "text": "See you then!",
+      "startSec": 54.8,
+      "endSec": 55.78
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "5ae32068ec6fa9bf9386c95c4595ed92b2423c6eb51694fac7ff4ce10ffea415",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "beginner-132",
+  "title": "初级 132 · A Good Citizen（好公民）",
+  "category": "beginner",
+  "lesson": 132,
+  "audioUrl": "/american-english/beginner-132.mp3",
+  "duration": 22.465,
+  "content": "Lesson 132.\nA good citizen.\nHow can I be a good citizen?\nWell, always ask yourself what you can do for your country and not what your country can do for you.\nWow!\nThat was very well said.",
+  "cues": [
+    {
+      "id": "beginner-132-001",
+      "text": "Lesson 132.",
+      "startSec": 1.7,
+      "endSec": 3.86
+    },
+    {
+      "id": "beginner-132-002",
+      "text": "A good citizen.",
+      "startSec": 4.54,
+      "endSec": 5.78
+    },
+    {
+      "id": "beginner-132-003",
+      "text": "How can I be a good citizen?",
+      "startSec": 7.64,
+      "endSec": 10.0
+    },
+    {
+      "id": "beginner-132-004",
+      "text": "Well, always ask yourself what you can do for your country and not what your country can do for you.",
+      "startSec": 10.36,
+      "endSec": 17.36
+    },
+    {
+      "id": "beginner-132-005",
+      "text": "Wow!",
+      "startSec": 17.7,
+      "endSec": 18.34
+    },
+    {
+      "id": "beginner-132-006",
+      "text": "That was very well said.",
+      "startSec": 18.78,
+      "endSec": 20.46
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "694a4f2340868e8fbd39cd49869f0fe3537437679f840a142a3d7f80a11aae42",
+    "automaticChecksOnly": true
+  }
+}

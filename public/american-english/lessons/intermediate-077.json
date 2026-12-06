@@ -1,0 +1,95 @@
+{
+  "id": "intermediate-077",
+  "title": "中级 77 · Think Before You Speak（三思而后言）",
+  "category": "intermediate",
+  "lesson": 77,
+  "audioUrl": "/american-english/intermediate-077.mp3",
+  "duration": 55.615,
+  "content": "Lesson 77 Think Before You Speak\nSometimes we say things without thinking.\nVery often a thoughtless remark may hurt others feelings or cause a misunderstanding or an embarrassment.\nWe must, therefore, always think before we speak.\nOnce I told an old friend how beautiful his girlfriend looked when I saw them together at a movie theater the other day.\nUnfortunately, I made a mistake.\nIt happened that she wasn't with my friend.\nShe was with someone else.\nI had let the cat out of the bag, so to speak.\nI had never been so embarrassed in my life.\nI certainly learned my lesson, but at a very high price.\nHis girlfriend never spoke to me again.\nAnd to make matters worse, it is rumored that they eventually broke up.",
+  "cues": [
+    {
+      "id": "intermediate-077-001",
+      "text": "Lesson 77 Think Before You Speak",
+      "startSec": 3.7,
+      "endSec": 7.36
+    },
+    {
+      "id": "intermediate-077-002",
+      "text": "Sometimes we say things without thinking.",
+      "startSec": 7.93,
+      "endSec": 11.29
+    },
+    {
+      "id": "intermediate-077-003",
+      "text": "Very often a thoughtless remark may hurt others feelings or cause a misunderstanding or an embarrassment.",
+      "startSec": 11.94,
+      "endSec": 18.38
+    },
+    {
+      "id": "intermediate-077-004",
+      "text": "We must, therefore, always think before we speak.",
+      "startSec": 18.92,
+      "endSec": 22.16
+    },
+    {
+      "id": "intermediate-077-005",
+      "text": "Once I told an old friend how beautiful his girlfriend looked when I saw them together at a movie theater the other day.",
+      "startSec": 23.26,
+      "endSec": 29.52
+    },
+    {
+      "id": "intermediate-077-006",
+      "text": "Unfortunately, I made a mistake.",
+      "startSec": 30.38,
+      "endSec": 32.2
+    },
+    {
+      "id": "intermediate-077-007",
+      "text": "It happened that she wasn't with my friend.",
+      "startSec": 32.2,
+      "endSec": 35.14
+    },
+    {
+      "id": "intermediate-077-008",
+      "text": "She was with someone else.",
+      "startSec": 35.44,
+      "endSec": 36.76
+    },
+    {
+      "id": "intermediate-077-009",
+      "text": "I had let the cat out of the bag, so to speak.",
+      "startSec": 37.38,
+      "endSec": 39.86
+    },
+    {
+      "id": "intermediate-077-010",
+      "text": "I had never been so embarrassed in my life.",
+      "startSec": 40.56,
+      "endSec": 42.66
+    },
+    {
+      "id": "intermediate-077-011",
+      "text": "I certainly learned my lesson, but at a very high price.",
+      "startSec": 43.2,
+      "endSec": 46.54
+    },
+    {
+      "id": "intermediate-077-012",
+      "text": "His girlfriend never spoke to me again.",
+      "startSec": 47.02,
+      "endSec": 49.16
+    },
+    {
+      "id": "intermediate-077-013",
+      "text": "And to make matters worse, it is rumored that they eventually broke up.",
+      "startSec": 49.48,
+      "endSec": 53.34
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "03ab8f7a0a85ac331cb74bff3d8cd3f0977c4f320ac95ccf98141d84a3418b67",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "intermediate-098",
+  "title": "中级 98 · Speaking from the Grave（地府之言）",
+  "category": "intermediate",
+  "lesson": 98,
+  "audioUrl": "/american-english/intermediate-098.mp3",
+  "duration": 57.025,
+  "content": "Lesson 98.\nSpeaking from the grave.\nTwo students, Beth and Carl, are talking about the red-haired mummies.\nCan you imagine what it was like 4,000 years ago?\nThat's hard to imagine.\nBut if the mummies could speak, they could certainly tell us a great deal.\nWell, that, of course, is impossible.\nBut scientists can tell a lot from the things the explorers found.\nI know!\nFor example, they think the 4,000-year-old mummies were Celts.\nWho were the Celts?\nThey were an ancient European people who settled in Britain even before the Romans existed.\nWow!\nThat's amazing!\nSo, you see, although mummies don't really speak, they are speaking from their graves.\nStop it!\nYou're giving me the creeps!",
+  "cues": [
+    {
+      "id": "intermediate-098-001",
+      "text": "Lesson 98.",
+      "startSec": 3.68,
+      "endSec": 4.98
+    },
+    {
+      "id": "intermediate-098-002",
+      "text": "Speaking from the grave.",
+      "startSec": 5.5,
+      "endSec": 7.16
+    },
+    {
+      "id": "intermediate-098-003",
+      "text": "Two students, Beth and Carl, are talking about the red-haired mummies.",
+      "startSec": 8.32,
+      "endSec": 13.28
+    },
+    {
+      "id": "intermediate-098-004",
+      "text": "Can you imagine what it was like 4,000 years ago?",
+      "startSec": 14.1,
+      "endSec": 17.8
+    },
+    {
+      "id": "intermediate-098-005",
+      "text": "That's hard to imagine.",
+      "startSec": 18.32,
+      "endSec": 19.62
+    },
+    {
+      "id": "intermediate-098-006",
+      "text": "But if the mummies could speak, they could certainly tell us a great deal.",
+      "startSec": 19.94,
+      "endSec": 23.56
+    },
+    {
+      "id": "intermediate-098-007",
+      "text": "Well, that, of course, is impossible.",
+      "startSec": 23.82,
+      "endSec": 26.12
+    },
+    {
+      "id": "intermediate-098-008",
+      "text": "But scientists can tell a lot from the things the explorers found.",
+      "startSec": 26.32,
+      "endSec": 30.14
+    },
+    {
+      "id": "intermediate-098-009",
+      "text": "I know!",
+      "startSec": 30.14,
+      "endSec": 31.5
+    },
+    {
+      "id": "intermediate-098-010",
+      "text": "For example, they think the 4,000-year-old mummies were Celts.",
+      "startSec": 32.0,
+      "endSec": 35.7
+    },
+    {
+      "id": "intermediate-098-011",
+      "text": "Who were the Celts?",
+      "startSec": 36.0,
+      "endSec": 37.2
+    },
+    {
+      "id": "intermediate-098-012",
+      "text": "They were an ancient European people who settled in Britain even before the Romans existed.",
+      "startSec": 38.06,
+      "endSec": 43.34
+    },
+    {
+      "id": "intermediate-098-013",
+      "text": "Wow!",
+      "startSec": 43.84,
+      "endSec": 44.42
+    },
+    {
+      "id": "intermediate-098-014",
+      "text": "That's amazing!",
+      "startSec": 44.52,
+      "endSec": 45.72
+    },
+    {
+      "id": "intermediate-098-015",
+      "text": "So, you see, although mummies don't really speak, they are speaking from their graves.",
+      "startSec": 46.32,
+      "endSec": 51.8
+    },
+    {
+      "id": "intermediate-098-016",
+      "text": "Stop it!",
+      "startSec": 52.06,
+      "endSec": 52.88
+    },
+    {
+      "id": "intermediate-098-017",
+      "text": "You're giving me the creeps!",
+      "startSec": 53.0,
+      "endSec": 54.68
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "c1d68689f386a2b54be8e025b2a1e028b21e12652f1fc24bdcde7024b2be2eb8",
+    "automaticChecksOnly": true
+  }
+}

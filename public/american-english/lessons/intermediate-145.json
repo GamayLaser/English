@@ -1,0 +1,71 @@
+{
+  "id": "intermediate-145",
+  "title": "中级 145 · Breakfast Improves Mental Sharpness（早餐使头脑灵敏）",
+  "category": "intermediate",
+  "lesson": 145,
+  "audioUrl": "/american-english/intermediate-145.mp3",
+  "duration": 56.346,
+  "content": "Lesson 145 Breakfast Improves Mental Sharpness If you are not in the habit of having breakfast, then you should start doing so.\nA recent study shows that not only is breakfast the most important meal of the day, but it is also important to eat it at the right time.\nThe timing of breakfast may affect one's performance in school or at work.\nFor instance, if children eat breakfast 30 minutes before school, they will probably do better than those who eat it two hours earlier.\nWhat you eat is also an important factor.\nIf you eat sweet foods, they will probably improve your ability to think and remember.\nIn brief, the study claims that they improve mental sharpness.\nIf I were you, I would give it a try.\nAfter all, what's there to lose?",
+  "cues": [
+    {
+      "id": "intermediate-145-001",
+      "text": "Lesson 145 Breakfast Improves Mental Sharpness If you are not in the habit of having breakfast, then you should start doing so.",
+      "startSec": 3.66,
+      "endSec": 13.7
+    },
+    {
+      "id": "intermediate-145-002",
+      "text": "A recent study shows that not only is breakfast the most important meal of the day, but it is also important to eat it at the right time.",
+      "startSec": 14.1,
+      "endSec": 22.68
+    },
+    {
+      "id": "intermediate-145-003",
+      "text": "The timing of breakfast may affect one's performance in school or at work.",
+      "startSec": 23.1,
+      "endSec": 27.73
+    },
+    {
+      "id": "intermediate-145-004",
+      "text": "For instance, if children eat breakfast 30 minutes before school, they will probably do better than those who eat it two hours earlier.",
+      "startSec": 27.73,
+      "endSec": 37.02
+    },
+    {
+      "id": "intermediate-145-005",
+      "text": "What you eat is also an important factor.",
+      "startSec": 37.8,
+      "endSec": 40.52
+    },
+    {
+      "id": "intermediate-145-006",
+      "text": "If you eat sweet foods, they will probably improve your ability to think and remember.",
+      "startSec": 40.9,
+      "endSec": 46.16
+    },
+    {
+      "id": "intermediate-145-007",
+      "text": "In brief, the study claims that they improve mental sharpness.",
+      "startSec": 46.72,
+      "endSec": 50.66
+    },
+    {
+      "id": "intermediate-145-008",
+      "text": "If I were you, I would give it a try.",
+      "startSec": 51.06,
+      "endSec": 53.31
+    },
+    {
+      "id": "intermediate-145-009",
+      "text": "After all, what's there to lose?",
+      "startSec": 53.31,
+      "endSec": 56.18
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "4ec97b36568754f84c3db1f3d4ee72261d28a9bc81ec7077bba2098df1313ff5",
+    "automaticChecksOnly": true
+  }
+}

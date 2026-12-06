@@ -1,0 +1,119 @@
+{
+  "id": "intermediate-125",
+  "title": "中级 125 · Partying with Foreigners（与老外同乐）",
+  "category": "intermediate",
+  "lesson": 125,
+  "audioUrl": "/american-english/intermediate-125.mp3",
+  "duration": 62.511,
+  "content": "Lesson 125.\nPartying with Foreigners\nPartying is fun, but have you ever been invited to a party by a foreigner?\nWhat should you wear?\nShould you bring anything?\nIf so, what?\nDon't worry.\nToday we are going to give you some tips about partying with foreigners.\nFirst, you should ask if it is a formal or casual party.\nThen you will know what to wear.\nIt's as simple as that.\nAt a casual party, it is customary to bring a bottle of wine or some other refreshment.\nIt is not considered polite to bring someone along with you unless you first ask your host.\nAt more formal parties like birthdays, a small gift will be sufficient.\nGiving money would cause some embarrassment.\nFinally, never overstay your welcome.\nWhen it's getting late, it's time to thank your host for a wonderful evening and say goodnight.",
+  "cues": [
+    {
+      "id": "intermediate-125-001",
+      "text": "Lesson 125.",
+      "startSec": 3.52,
+      "endSec": 5.62
+    },
+    {
+      "id": "intermediate-125-002",
+      "text": "Partying with Foreigners",
+      "startSec": 5.76,
+      "endSec": 7.5
+    },
+    {
+      "id": "intermediate-125-003",
+      "text": "Partying is fun, but have you ever been invited to a party by a foreigner?",
+      "startSec": 8.7,
+      "endSec": 13.48
+    },
+    {
+      "id": "intermediate-125-004",
+      "text": "What should you wear?",
+      "startSec": 14.04,
+      "endSec": 15.16
+    },
+    {
+      "id": "intermediate-125-005",
+      "text": "Should you bring anything?",
+      "startSec": 15.54,
+      "endSec": 16.72
+    },
+    {
+      "id": "intermediate-125-006",
+      "text": "If so, what?",
+      "startSec": 17.08,
+      "endSec": 18.2
+    },
+    {
+      "id": "intermediate-125-007",
+      "text": "Don't worry.",
+      "startSec": 18.66,
+      "endSec": 19.6
+    },
+    {
+      "id": "intermediate-125-008",
+      "text": "Today we are going to give you some tips about partying with foreigners.",
+      "startSec": 19.98,
+      "endSec": 23.96
+    },
+    {
+      "id": "intermediate-125-009",
+      "text": "First, you should ask if it is a formal or casual party.",
+      "startSec": 24.78,
+      "endSec": 28.56
+    },
+    {
+      "id": "intermediate-125-010",
+      "text": "Then you will know what to wear.",
+      "startSec": 29.0,
+      "endSec": 30.6
+    },
+    {
+      "id": "intermediate-125-011",
+      "text": "It's as simple as that.",
+      "startSec": 30.82,
+      "endSec": 31.86
+    },
+    {
+      "id": "intermediate-125-012",
+      "text": "At a casual party, it is customary to bring a bottle of wine or some other refreshment.",
+      "startSec": 31.86,
+      "endSec": 38.12
+    },
+    {
+      "id": "intermediate-125-013",
+      "text": "It is not considered polite to bring someone along with you unless you first ask your host.",
+      "startSec": 38.6,
+      "endSec": 43.78
+    },
+    {
+      "id": "intermediate-125-014",
+      "text": "At more formal parties like birthdays, a small gift will be sufficient.",
+      "startSec": 44.6,
+      "endSec": 48.78
+    },
+    {
+      "id": "intermediate-125-015",
+      "text": "Giving money would cause some embarrassment.",
+      "startSec": 49.3,
+      "endSec": 51.52
+    },
+    {
+      "id": "intermediate-125-016",
+      "text": "Finally, never overstay your welcome.",
+      "startSec": 52.2,
+      "endSec": 54.8
+    },
+    {
+      "id": "intermediate-125-017",
+      "text": "When it's getting late, it's time to thank your host for a wonderful evening and say goodnight.",
+      "startSec": 55.04,
+      "endSec": 60.28
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "8a77f9494afc3bae5968609d5dfdbdfb954377dcd9ffe2ae76c7179ca8470fd5",
+    "automaticChecksOnly": true
+  }
+}

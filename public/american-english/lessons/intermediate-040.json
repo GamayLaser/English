@@ -1,0 +1,161 @@
+{
+  "id": "intermediate-040",
+  "title": "中级 40 · Changing Money（兑换外币）",
+  "category": "intermediate",
+  "lesson": 40,
+  "audioUrl": "/american-english/intermediate-040.mp3",
+  "duration": 60.082,
+  "content": "Lesson 40.\nChanging Money Richie Lee is at a bank in Australia.\nHe tries not to show how nervous he is about speaking English.\nExcuse me, Miss.\nI would like to change 500 US dollars into Australian dollars, please.\nAre you changing cash or traveler's checks?\nTraveler's checks.\nCan I have a look at your passport?\nSure.\nHere you are.\nBy the way, do you charge any commission?\nNot at this bank.\nPlease sign here on your checks.\nHow do you want your money?\nFour $100 bills and the rest in smaller bills, please.\nHere you are, sir.\nThanks.\nYou've been very helpful.\nThank you.\nHave a nice day.\nYou too.\nGoodbye.\nPhew!\nThat wasn't so difficult after all.",
+  "cues": [
+    {
+      "id": "intermediate-040-001",
+      "text": "Lesson 40.",
+      "startSec": 2.92,
+      "endSec": 4.34
+    },
+    {
+      "id": "intermediate-040-002",
+      "text": "Changing Money Richie Lee is at a bank in Australia.",
+      "startSec": 4.84,
+      "endSec": 9.94
+    },
+    {
+      "id": "intermediate-040-003",
+      "text": "He tries not to show how nervous he is about speaking English.",
+      "startSec": 10.22,
+      "endSec": 14.26
+    },
+    {
+      "id": "intermediate-040-004",
+      "text": "Excuse me, Miss.",
+      "startSec": 15.16,
+      "endSec": 16.26
+    },
+    {
+      "id": "intermediate-040-005",
+      "text": "I would like to change 500 US dollars into Australian dollars, please.",
+      "startSec": 16.84,
+      "endSec": 21.7
+    },
+    {
+      "id": "intermediate-040-006",
+      "text": "Are you changing cash or traveler's checks?",
+      "startSec": 22.02,
+      "endSec": 25.06
+    },
+    {
+      "id": "intermediate-040-007",
+      "text": "Traveler's checks.",
+      "startSec": 25.48,
+      "endSec": 26.54
+    },
+    {
+      "id": "intermediate-040-008",
+      "text": "Can I have a look at your passport?",
+      "startSec": 26.84,
+      "endSec": 28.94
+    },
+    {
+      "id": "intermediate-040-009",
+      "text": "Sure.",
+      "startSec": 29.56,
+      "endSec": 30.04
+    },
+    {
+      "id": "intermediate-040-010",
+      "text": "Here you are.",
+      "startSec": 30.34,
+      "endSec": 31.03
+    },
+    {
+      "id": "intermediate-040-011",
+      "text": "By the way, do you charge any commission?",
+      "startSec": 31.03,
+      "endSec": 34.2
+    },
+    {
+      "id": "intermediate-040-012",
+      "text": "Not at this bank.",
+      "startSec": 34.62,
+      "endSec": 35.72
+    },
+    {
+      "id": "intermediate-040-013",
+      "text": "Please sign here on your checks.",
+      "startSec": 36.16,
+      "endSec": 37.98
+    },
+    {
+      "id": "intermediate-040-014",
+      "text": "How do you want your money?",
+      "startSec": 38.68,
+      "endSec": 40.08
+    },
+    {
+      "id": "intermediate-040-015",
+      "text": "Four $100 bills and the rest in smaller bills, please.",
+      "startSec": 40.76,
+      "endSec": 45.06
+    },
+    {
+      "id": "intermediate-040-016",
+      "text": "Here you are, sir.",
+      "startSec": 45.44,
+      "endSec": 46.64
+    },
+    {
+      "id": "intermediate-040-017",
+      "text": "Thanks.",
+      "startSec": 47.2,
+      "endSec": 47.72
+    },
+    {
+      "id": "intermediate-040-018",
+      "text": "You've been very helpful.",
+      "startSec": 47.98,
+      "endSec": 49.3
+    },
+    {
+      "id": "intermediate-040-019",
+      "text": "Thank you.",
+      "startSec": 49.58,
+      "endSec": 50.24
+    },
+    {
+      "id": "intermediate-040-020",
+      "text": "Have a nice day.",
+      "startSec": 50.5,
+      "endSec": 51.64
+    },
+    {
+      "id": "intermediate-040-021",
+      "text": "You too.",
+      "startSec": 52.24,
+      "endSec": 52.94
+    },
+    {
+      "id": "intermediate-040-022",
+      "text": "Goodbye.",
+      "startSec": 53.16,
+      "endSec": 53.9
+    },
+    {
+      "id": "intermediate-040-023",
+      "text": "Phew!",
+      "startSec": 54.86,
+      "endSec": 55.26
+    },
+    {
+      "id": "intermediate-040-024",
+      "text": "That wasn't so difficult after all.",
+      "startSec": 55.92,
+      "endSec": 57.94
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "87306ecd16a76a2db9f1d21403b8cda646514a9419900f5da06b6ebebe4cdb07",
+    "automaticChecksOnly": true
+  }
+}

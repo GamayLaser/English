@@ -1,0 +1,29 @@
+{
+  "id": "beginner-025",
+  "title": "初级 25 · My Father（我的父亲）",
+  "category": "beginner",
+  "lesson": 25,
+  "audioUrl": "/american-english/beginner-025.mp3",
+  "duration": 32.705,
+  "content": "lesson 25 my father my father does the same thing every morning he gets up at six o'clock he washes brushes his teeth and combs his hair then he puts on his clothes and eats breakfast at 630 he listens to the news on\nthe radio at exactly seven o'clock he leaves the house my father has very regular habits.",
+  "cues": [
+    {
+      "id": "beginner-025-001",
+      "text": "lesson 25 my father my father does the same thing every morning he gets up at six o'clock he washes brushes his teeth and combs his hair then he puts on his clothes and eats breakfast at 630 he listens to the news on",
+      "startSec": 1.18,
+      "endSec": 21.81
+    },
+    {
+      "id": "beginner-025-002",
+      "text": "the radio at exactly seven o'clock he leaves the house my father has very regular habits.",
+      "startSec": 21.81,
+      "endSec": 30.04
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "51b94339313ce0d6959d7bc80a2b53a91bd313de8814fcd64b9ea57f91efc93a",
+    "automaticChecksOnly": true
+  }
+}

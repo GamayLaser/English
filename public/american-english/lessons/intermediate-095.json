@@ -1,0 +1,65 @@
+{
+  "id": "intermediate-095",
+  "title": "中级 95 · The Poor Man's Cure-all（穷人的万灵丹）",
+  "category": "intermediate",
+  "lesson": 95,
+  "audioUrl": "/american-english/intermediate-095.mp3",
+  "duration": 58.488,
+  "content": "Lesson 95, the poor man's cure-all.\nHaving one of the world's largest garlic crops, Gilroy, California, is known as the garlic capital of the world.\nOn a hot summer day, a pungent odor rises from this farming town, which can be smelled miles away.\nAll you have to do is roll down the window of your car and you know you're in Gilroy.\nBelieving that garlic helps the body fight many forms of diseases, people add garlic to their cooking in many parts of the world.\nMoreover, it's popularly used as the poor man's cure-all.\nDuring the First World War, it was used as an antiseptic, and in the Second World War, it was known as Russian penicillin.\nNowadays, thinking that it kills bacteria, some people eat raw garlic as if it were candy.",
+  "cues": [
+    {
+      "id": "intermediate-095-001",
+      "text": "Lesson 95, the poor man's cure-all.",
+      "startSec": 3.44,
+      "endSec": 6.88
+    },
+    {
+      "id": "intermediate-095-002",
+      "text": "Having one of the world's largest garlic crops, Gilroy, California, is known as the garlic capital of the world.",
+      "startSec": 8.2,
+      "endSec": 15.22
+    },
+    {
+      "id": "intermediate-095-003",
+      "text": "On a hot summer day, a pungent odor rises from this farming town, which can be smelled miles away.",
+      "startSec": 15.72,
+      "endSec": 22.5
+    },
+    {
+      "id": "intermediate-095-004",
+      "text": "All you have to do is roll down the window of your car and you know you're in Gilroy.",
+      "startSec": 22.98,
+      "endSec": 28.06
+    },
+    {
+      "id": "intermediate-095-005",
+      "text": "Believing that garlic helps the body fight many forms of diseases, people add garlic to their cooking in many parts of the world.",
+      "startSec": 28.68,
+      "endSec": 36.38
+    },
+    {
+      "id": "intermediate-095-006",
+      "text": "Moreover, it's popularly used as the poor man's cure-all.",
+      "startSec": 36.94,
+      "endSec": 41.34
+    },
+    {
+      "id": "intermediate-095-007",
+      "text": "During the First World War, it was used as an antiseptic, and in the Second World War, it was known as Russian penicillin.",
+      "startSec": 41.56,
+      "endSec": 49.32
+    },
+    {
+      "id": "intermediate-095-008",
+      "text": "Nowadays, thinking that it kills bacteria, some people eat raw garlic as if it were candy.",
+      "startSec": 49.84,
+      "endSec": 56.06
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "0737ec31145e68f3a1b3b731f2e5124181ad32f0a0a3944eaf10011fa8c7f937",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "beginner-102",
+  "title": "初级 102 · The Same First Name（同名）",
+  "category": "beginner",
+  "lesson": 102,
+  "audioUrl": "/american-english/beginner-102.mp3",
+  "duration": 17.45,
+  "content": "Lesson 102.\nThe same first name.\nHow come you have the same first name as your father?\nI was named after him.\nWhat about your sister?\nShe was named after my grandmother.",
+  "cues": [
+    {
+      "id": "beginner-102-001",
+      "text": "Lesson 102.",
+      "startSec": 0.81,
+      "endSec": 2.91
+    },
+    {
+      "id": "beginner-102-002",
+      "text": "The same first name.",
+      "startSec": 3.42,
+      "endSec": 4.98
+    },
+    {
+      "id": "beginner-102-003",
+      "text": "How come you have the same first name as your father?",
+      "startSec": 5.92,
+      "endSec": 9.08
+    },
+    {
+      "id": "beginner-102-004",
+      "text": "I was named after him.",
+      "startSec": 9.6,
+      "endSec": 10.98
+    },
+    {
+      "id": "beginner-102-005",
+      "text": "What about your sister?",
+      "startSec": 11.32,
+      "endSec": 12.6
+    },
+    {
+      "id": "beginner-102-006",
+      "text": "She was named after my grandmother.",
+      "startSec": 13.0,
+      "endSec": 15.2
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "75ee743cc28baf85ba0072c03c9c6d9dab672ca251a04a22ed35801896b42fa6",
+    "automaticChecksOnly": true
+  }
+}

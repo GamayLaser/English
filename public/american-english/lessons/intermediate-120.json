@@ -1,0 +1,143 @@
+{
+  "id": "intermediate-120",
+  "title": "中级 120 · It's Too Late（来不及了）",
+  "category": "intermediate",
+  "lesson": 120,
+  "audioUrl": "/american-english/intermediate-120.mp3",
+  "duration": 49.737,
+  "content": "Lesson 120.\nIt's too late.\nA mother and child are walking along the street.\nMom, I need to go to the washroom.\nUh-oh.\nCan't you wait?\nI can't stand it anymore.\nOkay.\nLet's go into this restaurant.\nExcuse me, but can my son use your toilet?\nOf course not.\nThis is a restaurant, not a public toilet.\nYou're so mean.\nOh, okay.\nBut it'll cost you five US dollars.\nWhat?\nThat's highway robbery!\nMom, never mind.\nIt's too late.\nHey!\nCome back here and mop the floor!",
+  "cues": [
+    {
+      "id": "intermediate-120-001",
+      "text": "Lesson 120.",
+      "startSec": 3.84,
+      "endSec": 5.58
+    },
+    {
+      "id": "intermediate-120-002",
+      "text": "It's too late.",
+      "startSec": 6.12,
+      "endSec": 7.22
+    },
+    {
+      "id": "intermediate-120-003",
+      "text": "A mother and child are walking along the street.",
+      "startSec": 8.52,
+      "endSec": 11.4
+    },
+    {
+      "id": "intermediate-120-004",
+      "text": "Mom, I need to go to the washroom.",
+      "startSec": 12.58,
+      "endSec": 15.18
+    },
+    {
+      "id": "intermediate-120-005",
+      "text": "Uh-oh.",
+      "startSec": 15.46,
+      "endSec": 16.04
+    },
+    {
+      "id": "intermediate-120-006",
+      "text": "Can't you wait?",
+      "startSec": 16.2,
+      "endSec": 17.26
+    },
+    {
+      "id": "intermediate-120-007",
+      "text": "I can't stand it anymore.",
+      "startSec": 18.08,
+      "endSec": 19.68
+    },
+    {
+      "id": "intermediate-120-008",
+      "text": "Okay.",
+      "startSec": 19.92,
+      "endSec": 20.44
+    },
+    {
+      "id": "intermediate-120-009",
+      "text": "Let's go into this restaurant.",
+      "startSec": 20.7,
+      "endSec": 22.48
+    },
+    {
+      "id": "intermediate-120-010",
+      "text": "Excuse me, but can my son use your toilet?",
+      "startSec": 23.1,
+      "endSec": 26.06
+    },
+    {
+      "id": "intermediate-120-011",
+      "text": "Of course not.",
+      "startSec": 26.64,
+      "endSec": 27.82
+    },
+    {
+      "id": "intermediate-120-012",
+      "text": "This is a restaurant, not a public toilet.",
+      "startSec": 28.16,
+      "endSec": 31.16
+    },
+    {
+      "id": "intermediate-120-013",
+      "text": "You're so mean.",
+      "startSec": 31.38,
+      "endSec": 32.58
+    },
+    {
+      "id": "intermediate-120-014",
+      "text": "Oh, okay.",
+      "startSec": 33.4,
+      "endSec": 34.68
+    },
+    {
+      "id": "intermediate-120-015",
+      "text": "But it'll cost you five US dollars.",
+      "startSec": 34.96,
+      "endSec": 37.14
+    },
+    {
+      "id": "intermediate-120-016",
+      "text": "What?",
+      "startSec": 37.36,
+      "endSec": 37.8
+    },
+    {
+      "id": "intermediate-120-017",
+      "text": "That's highway robbery!",
+      "startSec": 38.0,
+      "endSec": 39.62
+    },
+    {
+      "id": "intermediate-120-018",
+      "text": "Mom, never mind.",
+      "startSec": 40.22,
+      "endSec": 41.98
+    },
+    {
+      "id": "intermediate-120-019",
+      "text": "It's too late.",
+      "startSec": 42.36,
+      "endSec": 43.44
+    },
+    {
+      "id": "intermediate-120-020",
+      "text": "Hey!",
+      "startSec": 44.38,
+      "endSec": 44.94
+    },
+    {
+      "id": "intermediate-120-021",
+      "text": "Come back here and mop the floor!",
+      "startSec": 45.16,
+      "endSec": 47.18
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "7135f9ca0ff6bcdf77245d43aa35e0889623f768f9306f5592434b372be37afa",
+    "automaticChecksOnly": true
+  }
+}

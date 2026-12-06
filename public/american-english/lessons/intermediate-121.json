@@ -1,0 +1,101 @@
+{
+  "id": "intermediate-121",
+  "title": "中级 121 · Kick the Habit（戒除习惯）",
+  "category": "intermediate",
+  "lesson": 121,
+  "audioUrl": "/american-english/intermediate-121.mp3",
+  "duration": 49.607,
+  "content": "Lesson 121.\nKick the Habit.\nThere are millions of people all over the world who smoke.\nMost of these smokers have tried to quit smoking at least once in their lives, but in vain.\nMake no mistake, smoking is addictive.\nAnd once you are addicted, it's very difficult to stop smoking.\nMany people have tried many different ways to kick the habit.\nNone of them is easy.\nTake a tip from me.\nI smoked for 25 years.\nThen one day I decided to quit cold turkey after trying everything else.\nIt worked!\nThat was two years ago and I haven't smoked a single cigarette since then.\nGood luck!",
+  "cues": [
+    {
+      "id": "intermediate-121-001",
+      "text": "Lesson 121.",
+      "startSec": 3.88,
+      "endSec": 5.82
+    },
+    {
+      "id": "intermediate-121-002",
+      "text": "Kick the Habit.",
+      "startSec": 6.18,
+      "endSec": 7.26
+    },
+    {
+      "id": "intermediate-121-003",
+      "text": "There are millions of people all over the world who smoke.",
+      "startSec": 8.82,
+      "endSec": 12.1
+    },
+    {
+      "id": "intermediate-121-004",
+      "text": "Most of these smokers have tried to quit smoking at least once in their lives, but in vain.",
+      "startSec": 12.52,
+      "endSec": 17.84
+    },
+    {
+      "id": "intermediate-121-005",
+      "text": "Make no mistake, smoking is addictive.",
+      "startSec": 18.42,
+      "endSec": 21.1
+    },
+    {
+      "id": "intermediate-121-006",
+      "text": "And once you are addicted, it's very difficult to stop smoking.",
+      "startSec": 21.62,
+      "endSec": 25.48
+    },
+    {
+      "id": "intermediate-121-007",
+      "text": "Many people have tried many different ways to kick the habit.",
+      "startSec": 26.06,
+      "endSec": 29.38
+    },
+    {
+      "id": "intermediate-121-008",
+      "text": "None of them is easy.",
+      "startSec": 29.66,
+      "endSec": 30.86
+    },
+    {
+      "id": "intermediate-121-009",
+      "text": "Take a tip from me.",
+      "startSec": 31.44,
+      "endSec": 32.48
+    },
+    {
+      "id": "intermediate-121-010",
+      "text": "I smoked for 25 years.",
+      "startSec": 33.06,
+      "endSec": 34.94
+    },
+    {
+      "id": "intermediate-121-011",
+      "text": "Then one day I decided to quit cold turkey after trying everything else.",
+      "startSec": 35.16,
+      "endSec": 39.82
+    },
+    {
+      "id": "intermediate-121-012",
+      "text": "It worked!",
+      "startSec": 40.16,
+      "endSec": 40.8
+    },
+    {
+      "id": "intermediate-121-013",
+      "text": "That was two years ago and I haven't smoked a single cigarette since then.",
+      "startSec": 41.22,
+      "endSec": 45.4
+    },
+    {
+      "id": "intermediate-121-014",
+      "text": "Good luck!",
+      "startSec": 46.06,
+      "endSec": 46.76
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "a9816c7891ddbe5103d3b301c29dec004e2874db84c61719e7147953d17d06de",
+    "automaticChecksOnly": true
+  }
+}

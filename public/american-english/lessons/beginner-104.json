@@ -1,0 +1,65 @@
+{
+  "id": "beginner-104",
+  "title": "初级 104 · We Need Fresh Air（我们需要新鲜空气）",
+  "category": "beginner",
+  "lesson": 104,
+  "audioUrl": "/american-english/beginner-104.mp3",
+  "duration": 20.454,
+  "content": "Lesson 104.\nWe need fresh air.\nOh boy, it's really stuffy in here.\nYou're right.\nWe need some fresh air.\nLet's turn on the air con.\nWhy not just open the window?\nThat's even better.",
+  "cues": [
+    {
+      "id": "beginner-104-001",
+      "text": "Lesson 104.",
+      "startSec": 1.48,
+      "endSec": 3.28
+    },
+    {
+      "id": "beginner-104-002",
+      "text": "We need fresh air.",
+      "startSec": 3.76,
+      "endSec": 5.48
+    },
+    {
+      "id": "beginner-104-003",
+      "text": "Oh boy, it's really stuffy in here.",
+      "startSec": 6.64,
+      "endSec": 9.52
+    },
+    {
+      "id": "beginner-104-004",
+      "text": "You're right.",
+      "startSec": 9.84,
+      "endSec": 10.54
+    },
+    {
+      "id": "beginner-104-005",
+      "text": "We need some fresh air.",
+      "startSec": 10.94,
+      "endSec": 12.56
+    },
+    {
+      "id": "beginner-104-006",
+      "text": "Let's turn on the air con.",
+      "startSec": 12.92,
+      "endSec": 14.52
+    },
+    {
+      "id": "beginner-104-007",
+      "text": "Why not just open the window?",
+      "startSec": 14.98,
+      "endSec": 16.8
+    },
+    {
+      "id": "beginner-104-008",
+      "text": "That's even better.",
+      "startSec": 17.08,
+      "endSec": 18.34
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "25d31889d26b2235e17a80a75c121dcab20e7a155ebb9292f59e32ab526e9a2f",
+    "automaticChecksOnly": true
+  }
+}

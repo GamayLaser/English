@@ -1,0 +1,149 @@
+{
+  "id": "starter-017",
+  "title": "入门 17 · At the Bookstore（在书店）",
+  "category": "starter",
+  "lesson": 17,
+  "audioUrl": "/american-english/starter-017.mp3",
+  "duration": 48.588,
+  "content": "Lesson 17.\nAt the Bookstore.\nPart A.\nExcuse me.\nDo you have a tale of two cities?\nWho's the author?\nCharles Dickens.\nSorry.\nWe're sold out right now.\nPlease come back next week.\nOkay.\nThanks.\nPart B.\nDo you have a good English-Chinese dictionary?\nSure.\nHow about this one?\nIs this the latest edition?\nYes, we have both the paperback and the hardcover.\nWhat's the difference?\nThe hardcover is more expensive.\nOh, I see.\nI'll have the paperback, please.",
+  "cues": [
+    {
+      "id": "starter-017-001",
+      "text": "Lesson 17.",
+      "startSec": 1.84,
+      "endSec": 3.22
+    },
+    {
+      "id": "starter-017-002",
+      "text": "At the Bookstore.",
+      "startSec": 3.62,
+      "endSec": 4.78
+    },
+    {
+      "id": "starter-017-003",
+      "text": "Part A.",
+      "startSec": 5.2,
+      "endSec": 6.0
+    },
+    {
+      "id": "starter-017-004",
+      "text": "Excuse me.",
+      "startSec": 7.4,
+      "endSec": 8.18
+    },
+    {
+      "id": "starter-017-005",
+      "text": "Do you have a tale of two cities?",
+      "startSec": 8.58,
+      "endSec": 10.84
+    },
+    {
+      "id": "starter-017-006",
+      "text": "Who's the author?",
+      "startSec": 11.5,
+      "endSec": 12.6
+    },
+    {
+      "id": "starter-017-007",
+      "text": "Charles Dickens.",
+      "startSec": 13.04,
+      "endSec": 14.32
+    },
+    {
+      "id": "starter-017-008",
+      "text": "Sorry.",
+      "startSec": 14.84,
+      "endSec": 15.46
+    },
+    {
+      "id": "starter-017-009",
+      "text": "We're sold out right now.",
+      "startSec": 15.64,
+      "endSec": 17.14
+    },
+    {
+      "id": "starter-017-010",
+      "text": "Please come back next week.",
+      "startSec": 17.48,
+      "endSec": 19.18
+    },
+    {
+      "id": "starter-017-011",
+      "text": "Okay.",
+      "startSec": 19.66,
+      "endSec": 20.12
+    },
+    {
+      "id": "starter-017-012",
+      "text": "Thanks.",
+      "startSec": 20.22,
+      "endSec": 20.76
+    },
+    {
+      "id": "starter-017-013",
+      "text": "Part B.",
+      "startSec": 23.08,
+      "endSec": 23.74
+    },
+    {
+      "id": "starter-017-014",
+      "text": "Do you have a good English-Chinese dictionary?",
+      "startSec": 25.46,
+      "endSec": 28.64
+    },
+    {
+      "id": "starter-017-015",
+      "text": "Sure.",
+      "startSec": 28.86,
+      "endSec": 29.34
+    },
+    {
+      "id": "starter-017-016",
+      "text": "How about this one?",
+      "startSec": 29.56,
+      "endSec": 30.88
+    },
+    {
+      "id": "starter-017-017",
+      "text": "Is this the latest edition?",
+      "startSec": 31.4,
+      "endSec": 33.02
+    },
+    {
+      "id": "starter-017-018",
+      "text": "Yes, we have both the paperback and the hardcover.",
+      "startSec": 33.4,
+      "endSec": 37.64
+    },
+    {
+      "id": "starter-017-019",
+      "text": "What's the difference?",
+      "startSec": 38.34,
+      "endSec": 39.4
+    },
+    {
+      "id": "starter-017-020",
+      "text": "The hardcover is more expensive.",
+      "startSec": 39.62,
+      "endSec": 41.88
+    },
+    {
+      "id": "starter-017-021",
+      "text": "Oh, I see.",
+      "startSec": 42.58,
+      "endSec": 43.88
+    },
+    {
+      "id": "starter-017-022",
+      "text": "I'll have the paperback, please.",
+      "startSec": 44.42,
+      "endSec": 46.18
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "34f800d984e51f3ff80517e54b4302570973b819f8bdaa2882ec2901b9e8fc8c",
+    "automaticChecksOnly": true
+  }
+}

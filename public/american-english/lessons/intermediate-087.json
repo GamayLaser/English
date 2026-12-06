@@ -1,0 +1,95 @@
+{
+  "id": "intermediate-087",
+  "title": "中级 87 · Traveling by Plane（搭乘飞机旅行）",
+  "category": "intermediate",
+  "lesson": 87,
+  "audioUrl": "/american-english/intermediate-087.mp3",
+  "duration": 61.466,
+  "content": "Lesson 87,\nTraveling by plane.\nTraveling by plane is exciting, but it can also be very tiring.\nThere are so many things to be done.\nYou have to pay the airport tax, check in your bags, and then get to the departure gate.\nSo it's best to arrive at the airport at least two hours before your plane is scheduled to take off.\nWhen you check in, the attendant will ask you to show her your passport, ticket, and airport tax receipt.\nAfter you have done that, she will weigh your luggage.\nIf it's overweight, you'll have to pay an extra fee.\nThen she will give you your boarding pass.\nOn your way to the gate, don't pass up the chance to buy something at the duty-free shop.\nThings are a lot cheaper there.\nThe key is to give yourself plenty of time and everything should run as smooth as clockwork.",
+  "cues": [
+    {
+      "id": "intermediate-087-001",
+      "text": "Lesson 87,",
+      "startSec": 3.4,
+      "endSec": 4.76
+    },
+    {
+      "id": "intermediate-087-002",
+      "text": "Traveling by plane.",
+      "startSec": 5.14,
+      "endSec": 6.7
+    },
+    {
+      "id": "intermediate-087-003",
+      "text": "Traveling by plane is exciting, but it can also be very tiring.",
+      "startSec": 7.96,
+      "endSec": 12.72
+    },
+    {
+      "id": "intermediate-087-004",
+      "text": "There are so many things to be done.",
+      "startSec": 13.12,
+      "endSec": 15.26
+    },
+    {
+      "id": "intermediate-087-005",
+      "text": "You have to pay the airport tax, check in your bags, and then get to the departure gate.",
+      "startSec": 15.62,
+      "endSec": 21.22
+    },
+    {
+      "id": "intermediate-087-006",
+      "text": "So it's best to arrive at the airport at least two hours before your plane is scheduled to take off.",
+      "startSec": 21.66,
+      "endSec": 27.62
+    },
+    {
+      "id": "intermediate-087-007",
+      "text": "When you check in, the attendant will ask you to show her your passport, ticket, and airport tax receipt.",
+      "startSec": 27.62,
+      "endSec": 35.04
+    },
+    {
+      "id": "intermediate-087-008",
+      "text": "After you have done that, she will weigh your luggage.",
+      "startSec": 35.68,
+      "endSec": 38.52
+    },
+    {
+      "id": "intermediate-087-009",
+      "text": "If it's overweight, you'll have to pay an extra fee.",
+      "startSec": 39.14,
+      "endSec": 42.46
+    },
+    {
+      "id": "intermediate-087-010",
+      "text": "Then she will give you your boarding pass.",
+      "startSec": 43.08,
+      "endSec": 45.28
+    },
+    {
+      "id": "intermediate-087-011",
+      "text": "On your way to the gate, don't pass up the chance to buy something at the duty-free shop.",
+      "startSec": 45.78,
+      "endSec": 51.04
+    },
+    {
+      "id": "intermediate-087-012",
+      "text": "Things are a lot cheaper there.",
+      "startSec": 51.52,
+      "endSec": 52.97
+    },
+    {
+      "id": "intermediate-087-013",
+      "text": "The key is to give yourself plenty of time and everything should run as smooth as clockwork.",
+      "startSec": 52.97,
+      "endSec": 59.06
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "29ed5622b0127a3bb5b5fe106922f3e7e437b7b3fbead434213269e1def0c163",
+    "automaticChecksOnly": true
+  }
+}

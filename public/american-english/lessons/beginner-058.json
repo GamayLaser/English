@@ -1,0 +1,71 @@
+{
+  "id": "beginner-058",
+  "title": "初级 58 · The Smartest Teacher（最聪明的老师）",
+  "category": "beginner",
+  "lesson": 58,
+  "audioUrl": "/american-english/beginner-058.mp3",
+  "duration": 25.678,
+  "content": "Lesson 58.\nThe Smartest Teacher.\nWhich country is the biggest in the world?\nRussia.\nWhich country has the most people in the world?\nChina.\nWho is the smartest teacher in the school?\nBut you are the only teacher in the school.\nI know!",
+  "cues": [
+    {
+      "id": "beginner-058-001",
+      "text": "Lesson 58.",
+      "startSec": 1.34,
+      "endSec": 2.68
+    },
+    {
+      "id": "beginner-058-002",
+      "text": "The Smartest Teacher.",
+      "startSec": 2.96,
+      "endSec": 4.66
+    },
+    {
+      "id": "beginner-058-003",
+      "text": "Which country is the biggest in the world?",
+      "startSec": 6.36,
+      "endSec": 9.14
+    },
+    {
+      "id": "beginner-058-004",
+      "text": "Russia.",
+      "startSec": 9.42,
+      "endSec": 10.08
+    },
+    {
+      "id": "beginner-058-005",
+      "text": "Which country has the most people in the world?",
+      "startSec": 10.82,
+      "endSec": 13.92
+    },
+    {
+      "id": "beginner-058-006",
+      "text": "China.",
+      "startSec": 14.02,
+      "endSec": 14.72
+    },
+    {
+      "id": "beginner-058-007",
+      "text": "Who is the smartest teacher in the school?",
+      "startSec": 15.44,
+      "endSec": 18.46
+    },
+    {
+      "id": "beginner-058-008",
+      "text": "But you are the only teacher in the school.",
+      "startSec": 18.96,
+      "endSec": 22.32
+    },
+    {
+      "id": "beginner-058-009",
+      "text": "I know!",
+      "startSec": 22.62,
+      "endSec": 23.58
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "13f829318dca4eef2cb9cc5f9be1913eb13ec595dafda0b36226e9db8818f8f5",
+    "automaticChecksOnly": true
+  }
+}

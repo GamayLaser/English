@@ -1,0 +1,71 @@
+{
+  "id": "beginner-030",
+  "title": "初级 30 · Money Doesn't Grow on Trees（挣钱是很辛苦的）",
+  "category": "beginner",
+  "lesson": 30,
+  "audioUrl": "/american-english/beginner-030.mp3",
+  "duration": 23.824,
+  "content": "Lesson 30.\nMoney doesn't grow on trees.\nMother,\ncan you buy me a new bike?\nNo, Sam, I can't.\nBut all my friends have new bicycles.\nYou can ride their bikes.\nWhy can't I have a new bike?\nBecause money doesn't grow on trees.",
+  "cues": [
+    {
+      "id": "beginner-030-001",
+      "text": "Lesson 30.",
+      "startSec": 1.26,
+      "endSec": 2.22
+    },
+    {
+      "id": "beginner-030-002",
+      "text": "Money doesn't grow on trees.",
+      "startSec": 2.66,
+      "endSec": 4.96
+    },
+    {
+      "id": "beginner-030-003",
+      "text": "Mother,",
+      "startSec": 6.06,
+      "endSec": 6.62
+    },
+    {
+      "id": "beginner-030-004",
+      "text": "can you buy me a new bike?",
+      "startSec": 7.2,
+      "endSec": 8.96
+    },
+    {
+      "id": "beginner-030-005",
+      "text": "No, Sam, I can't.",
+      "startSec": 9.4,
+      "endSec": 11.06
+    },
+    {
+      "id": "beginner-030-006",
+      "text": "But all my friends have new bicycles.",
+      "startSec": 11.34,
+      "endSec": 13.96
+    },
+    {
+      "id": "beginner-030-007",
+      "text": "You can ride their bikes.",
+      "startSec": 14.16,
+      "endSec": 15.72
+    },
+    {
+      "id": "beginner-030-008",
+      "text": "Why can't I have a new bike?",
+      "startSec": 16.28,
+      "endSec": 18.48
+    },
+    {
+      "id": "beginner-030-009",
+      "text": "Because money doesn't grow on trees.",
+      "startSec": 18.62,
+      "endSec": 21.54
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "63e51e2fceb3557f0d0c347b639c9f273bcf22d7700660478c01bda524680b04",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "intermediate-127",
+  "title": "中级 127 · A Shocking Experience（骇人的经历）",
+  "category": "intermediate",
+  "lesson": 127,
+  "audioUrl": "/american-english/intermediate-127.mp3",
+  "duration": 72.516,
+  "content": "Lesson 127 A Shocking Experience\nTaking a taxi in a certain Eastern European country can be a shocking experience.\nIt is said that some taxi drivers have metal wires stuck into the passenger seats.\nAnd when a button is pushed, the seat will give you an electric shock.\nThese taxi drivers don't do this for fun.\nThey do it to tourists who argue about the ridiculous fares they charge.\nSome drivers charge as much as 10 times the legal fare.\nThey have a secret switch which makes the meters run faster.\nIf you refuse to pay, you are really in for a shock.\nIn one case, a German woman had no choice but to pay $120 US dollars for a $20 ride from the airport.\nShe said that she was really taken for a ride, but what could she do?\nBesides the electric shock, she was verbally abused and threatened with physical violence.\nShe has only one piece of advice to tourists, take the bus or stay at home.",
+  "cues": [
+    {
+      "id": "intermediate-127-001",
+      "text": "Lesson 127 A Shocking Experience",
+      "startSec": 3.66,
+      "endSec": 7.84
+    },
+    {
+      "id": "intermediate-127-002",
+      "text": "Taking a taxi in a certain Eastern European country can be a shocking experience.",
+      "startSec": 8.34,
+      "endSec": 13.96
+    },
+    {
+      "id": "intermediate-127-003",
+      "text": "It is said that some taxi drivers have metal wires stuck into the passenger seats.",
+      "startSec": 14.56,
+      "endSec": 19.82
+    },
+    {
+      "id": "intermediate-127-004",
+      "text": "And when a button is pushed, the seat will give you an electric shock.",
+      "startSec": 20.42,
+      "endSec": 24.74
+    },
+    {
+      "id": "intermediate-127-005",
+      "text": "These taxi drivers don't do this for fun.",
+      "startSec": 25.36,
+      "endSec": 27.98
+    },
+    {
+      "id": "intermediate-127-006",
+      "text": "They do it to tourists who argue about the ridiculous fares they charge.",
+      "startSec": 27.98,
+      "endSec": 33.06
+    },
+    {
+      "id": "intermediate-127-007",
+      "text": "Some drivers charge as much as 10 times the legal fare.",
+      "startSec": 33.74,
+      "endSec": 37.54
+    },
+    {
+      "id": "intermediate-127-008",
+      "text": "They have a secret switch which makes the meters run faster.",
+      "startSec": 38.24,
+      "endSec": 42.1
+    },
+    {
+      "id": "intermediate-127-009",
+      "text": "If you refuse to pay, you are really in for a shock.",
+      "startSec": 42.66,
+      "endSec": 46.4
+    },
+    {
+      "id": "intermediate-127-010",
+      "text": "In one case, a German woman had no choice but to pay $120 US dollars for a $20 ride from the airport.",
+      "startSec": 47.24,
+      "endSec": 55.535
+    },
+    {
+      "id": "intermediate-127-011",
+      "text": "She said that she was really taken for a ride, but what could she do?",
+      "startSec": 55.535,
+      "endSec": 60.81
+    },
+    {
+      "id": "intermediate-127-012",
+      "text": "Besides the electric shock, she was verbally abused and threatened with physical violence.",
+      "startSec": 61.24,
+      "endSec": 66.56
+    },
+    {
+      "id": "intermediate-127-013",
+      "text": "She has only one piece of advice to tourists, take the bus or stay at home.",
+      "startSec": 67.18,
+      "endSec": 72.34
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "824c19faf690cb65eac0e5635379533db494cc4667262e677dea08aab4885ee6",
+    "automaticChecksOnly": true
+  }
+}

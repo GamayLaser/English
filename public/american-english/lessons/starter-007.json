@@ -1,0 +1,131 @@
+{
+  "id": "starter-007",
+  "title": "入门 7 · Day and Date（日期）",
+  "category": "starter",
+  "lesson": 7,
+  "audioUrl": "/american-english/starter-007.mp3",
+  "duration": 40.202,
+  "content": "Lesson 7.\nDay and Date.\nPart A.\nWhat day is it today, Tom?\nIt's Sunday.\nAnd is today June 6th?\nYes.\nWhy?\nBecause it's my birthday.\nHappy birthday, May!\nThanks.\nPart B.\nWhat's today's date, Tom?\nIt's February 14th.\nWhat day is it today?\nIt's Friday.\nNo, it's not.\nIt's Valentine's Day!\nHappy Valentine's Day, May!",
+  "cues": [
+    {
+      "id": "starter-007-001",
+      "text": "Lesson 7.",
+      "startSec": 1.84,
+      "endSec": 2.9
+    },
+    {
+      "id": "starter-007-002",
+      "text": "Day and Date.",
+      "startSec": 3.24,
+      "endSec": 5.16
+    },
+    {
+      "id": "starter-007-003",
+      "text": "Part A.",
+      "startSec": 5.86,
+      "endSec": 6.64
+    },
+    {
+      "id": "starter-007-004",
+      "text": "What day is it today, Tom?",
+      "startSec": 8.46,
+      "endSec": 10.06
+    },
+    {
+      "id": "starter-007-005",
+      "text": "It's Sunday.",
+      "startSec": 10.56,
+      "endSec": 11.48
+    },
+    {
+      "id": "starter-007-006",
+      "text": "And is today June 6th?",
+      "startSec": 11.96,
+      "endSec": 13.74
+    },
+    {
+      "id": "starter-007-007",
+      "text": "Yes.",
+      "startSec": 14.0,
+      "endSec": 14.52
+    },
+    {
+      "id": "starter-007-008",
+      "text": "Why?",
+      "startSec": 14.72,
+      "endSec": 15.24
+    },
+    {
+      "id": "starter-007-009",
+      "text": "Because it's my birthday.",
+      "startSec": 15.58,
+      "endSec": 17.22
+    },
+    {
+      "id": "starter-007-010",
+      "text": "Happy birthday, May!",
+      "startSec": 17.42,
+      "endSec": 19.06
+    },
+    {
+      "id": "starter-007-011",
+      "text": "Thanks.",
+      "startSec": 19.24,
+      "endSec": 19.94
+    },
+    {
+      "id": "starter-007-012",
+      "text": "Part B.",
+      "startSec": 22.34,
+      "endSec": 22.98
+    },
+    {
+      "id": "starter-007-013",
+      "text": "What's today's date, Tom?",
+      "startSec": 25.16,
+      "endSec": 26.9
+    },
+    {
+      "id": "starter-007-014",
+      "text": "It's February 14th.",
+      "startSec": 27.5,
+      "endSec": 29.4
+    },
+    {
+      "id": "starter-007-015",
+      "text": "What day is it today?",
+      "startSec": 29.7,
+      "endSec": 31.22
+    },
+    {
+      "id": "starter-007-016",
+      "text": "It's Friday.",
+      "startSec": 31.46,
+      "endSec": 32.38
+    },
+    {
+      "id": "starter-007-017",
+      "text": "No, it's not.",
+      "startSec": 32.74,
+      "endSec": 33.82
+    },
+    {
+      "id": "starter-007-018",
+      "text": "It's Valentine's Day!",
+      "startSec": 33.82,
+      "endSec": 35.46
+    },
+    {
+      "id": "starter-007-019",
+      "text": "Happy Valentine's Day, May!",
+      "startSec": 35.68,
+      "endSec": 38.02
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "34cb38992d742b91d78ecca1d8e16e861fc30150170761a1c52f866589dce3e2",
+    "automaticChecksOnly": true
+  }
+}

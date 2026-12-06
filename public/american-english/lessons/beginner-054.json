@@ -1,0 +1,65 @@
+{
+  "id": "beginner-054",
+  "title": "初级 54 · I Like Brighter Colors（我喜欢较明亮的颜色）",
+  "category": "beginner",
+  "lesson": 54,
+  "audioUrl": "/american-english/beginner-054.mp3",
+  "duration": 21.969,
+  "content": "Lesson 54.\nI like brighter colors.\nDo you like my new dress, Mike?\nFrankly, I like brighter colors better.\nThey make you look younger.\nDo darker colors make me look older?\nWell, yes.\nThen buy me another dress.",
+  "cues": [
+    {
+      "id": "beginner-054-001",
+      "text": "Lesson 54.",
+      "startSec": 1.26,
+      "endSec": 2.58
+    },
+    {
+      "id": "beginner-054-002",
+      "text": "I like brighter colors.",
+      "startSec": 3.2,
+      "endSec": 4.82
+    },
+    {
+      "id": "beginner-054-003",
+      "text": "Do you like my new dress, Mike?",
+      "startSec": 5.9,
+      "endSec": 7.62
+    },
+    {
+      "id": "beginner-054-004",
+      "text": "Frankly, I like brighter colors better.",
+      "startSec": 8.14,
+      "endSec": 10.88
+    },
+    {
+      "id": "beginner-054-005",
+      "text": "They make you look younger.",
+      "startSec": 11.28,
+      "endSec": 12.7
+    },
+    {
+      "id": "beginner-054-006",
+      "text": "Do darker colors make me look older?",
+      "startSec": 13.08,
+      "endSec": 15.46
+    },
+    {
+      "id": "beginner-054-007",
+      "text": "Well, yes.",
+      "startSec": 15.76,
+      "endSec": 17.24
+    },
+    {
+      "id": "beginner-054-008",
+      "text": "Then buy me another dress.",
+      "startSec": 17.54,
+      "endSec": 19.36
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "2bf5c5749c2b93ad2d727cda82dd71f20517074df125a9581d136feea1235a7c",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "intermediate-042",
+  "title": "中级 42 · Roast Beef（烤牛肉）",
+  "category": "intermediate",
+  "lesson": 42,
+  "audioUrl": "/american-english/intermediate-042.mp3",
+  "duration": 46.106,
+  "content": "Lesson 42.\nRoast beef.\nMy brother, Luke, goes to see his girlfriend, Daisy.\nWhat on earth happened to you?\nOh, I just had a lazy day at the beach.\nGoodness!\nYou're really burnt.\nAre you alright?\nWell, yes, but I feel like I've been roasted.\nIn that case, let's eat in rather than go out for dinner.\nUp to you.\nWhat would you like to eat?\nUh... How about your favorite, roast beef?\nUh, not today, please.\nOkay, I understand.",
+  "cues": [
+    {
+      "id": "intermediate-042-001",
+      "text": "Lesson 42.",
+      "startSec": 3.18,
+      "endSec": 4.4
+    },
+    {
+      "id": "intermediate-042-002",
+      "text": "Roast beef.",
+      "startSec": 4.98,
+      "endSec": 5.94
+    },
+    {
+      "id": "intermediate-042-003",
+      "text": "My brother, Luke, goes to see his girlfriend, Daisy.",
+      "startSec": 6.92,
+      "endSec": 10.46
+    },
+    {
+      "id": "intermediate-042-004",
+      "text": "What on earth happened to you?",
+      "startSec": 11.58,
+      "endSec": 13.58
+    },
+    {
+      "id": "intermediate-042-005",
+      "text": "Oh, I just had a lazy day at the beach.",
+      "startSec": 14.66,
+      "endSec": 17.18
+    },
+    {
+      "id": "intermediate-042-006",
+      "text": "Goodness!",
+      "startSec": 17.88,
+      "endSec": 18.74
+    },
+    {
+      "id": "intermediate-042-007",
+      "text": "You're really burnt.",
+      "startSec": 18.92,
+      "endSec": 20.24
+    },
+    {
+      "id": "intermediate-042-008",
+      "text": "Are you alright?",
+      "startSec": 20.6,
+      "endSec": 21.68
+    },
+    {
+      "id": "intermediate-042-009",
+      "text": "Well, yes, but I feel like I've been roasted.",
+      "startSec": 22.2,
+      "endSec": 25.52
+    },
+    {
+      "id": "intermediate-042-010",
+      "text": "In that case, let's eat in rather than go out for dinner.",
+      "startSec": 25.88,
+      "endSec": 30.02
+    },
+    {
+      "id": "intermediate-042-011",
+      "text": "Up to you.",
+      "startSec": 30.52,
+      "endSec": 31.14
+    },
+    {
+      "id": "intermediate-042-012",
+      "text": "What would you like to eat?",
+      "startSec": 31.66,
+      "endSec": 33.04
+    },
+    {
+      "id": "intermediate-042-013",
+      "text": "Uh... How about your favorite, roast beef?",
+      "startSec": 34.66,
+      "endSec": 38.16
+    },
+    {
+      "id": "intermediate-042-014",
+      "text": "Uh, not today, please.",
+      "startSec": 39.22,
+      "endSec": 41.32
+    },
+    {
+      "id": "intermediate-042-015",
+      "text": "Okay, I understand.",
+      "startSec": 41.8,
+      "endSec": 43.76
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "af111e838b3cc86fb5cb651a10225d4435f46897ade603993c59bf842aad44f9",
+    "automaticChecksOnly": true
+  }
+}

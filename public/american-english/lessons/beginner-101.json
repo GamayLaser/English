@@ -1,0 +1,59 @@
+{
+  "id": "beginner-101",
+  "title": "初级 101 · Who Discovered America?（谁发现了美洲？）",
+  "category": "beginner",
+  "lesson": 101,
+  "audioUrl": "/american-english/beginner-101.mp3",
+  "duration": 38.139,
+  "content": "Lesson 101 Who Discovered America?\nDid the Italian explorer Christopher Columbus really discover America?\nIt's believed the travelers from China got there first.\nThey crossed the Pacific to Mexico in the 5th century.\nIn fact, Columbus landed in the Bahamas in 1492 and never got to North America.\nAmerica was not even named after Christopher Columbus.\nIt was named after Amerigo Vespucci, who landed in America in the late 15th century.",
+  "cues": [
+    {
+      "id": "beginner-101-001",
+      "text": "Lesson 101 Who Discovered America?",
+      "startSec": 1.3,
+      "endSec": 4.96
+    },
+    {
+      "id": "beginner-101-002",
+      "text": "Did the Italian explorer Christopher Columbus really discover America?",
+      "startSec": 5.66,
+      "endSec": 10.38
+    },
+    {
+      "id": "beginner-101-003",
+      "text": "It's believed the travelers from China got there first.",
+      "startSec": 11.2,
+      "endSec": 14.64
+    },
+    {
+      "id": "beginner-101-004",
+      "text": "They crossed the Pacific to Mexico in the 5th century.",
+      "startSec": 15.2,
+      "endSec": 18.5
+    },
+    {
+      "id": "beginner-101-005",
+      "text": "In fact, Columbus landed in the Bahamas in 1492 and never got to North America.",
+      "startSec": 18.94,
+      "endSec": 25.04
+    },
+    {
+      "id": "beginner-101-006",
+      "text": "America was not even named after Christopher Columbus.",
+      "startSec": 25.64,
+      "endSec": 29.14
+    },
+    {
+      "id": "beginner-101-007",
+      "text": "It was named after Amerigo Vespucci, who landed in America in the late 15th century.",
+      "startSec": 29.74,
+      "endSec": 36.1
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "868131aca4173213659168633331def0d880fdc7c388632a25210e47361cbd16",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "beginner-139",
+  "title": "初级 139 · Don't Be Shy（不要害羞）",
+  "category": "beginner",
+  "lesson": 139,
+  "audioUrl": "/american-english/beginner-139.mp3",
+  "duration": 32.287,
+  "content": "Lesson 139.\nDon't be shy.\nOur English teacher often says that we should not be afraid to make mistakes.\nShe also says that people can learn from their mistakes.\nTherefore, she tells us that we shouldn't be shy when we speak English.\nI believe what she says is right, but there is one thing that I don't understand.\nEvery time we speak in class, she tells us to shut up.",
+  "cues": [
+    {
+      "id": "beginner-139-001",
+      "text": "Lesson 139.",
+      "startSec": 1.76,
+      "endSec": 3.78
+    },
+    {
+      "id": "beginner-139-002",
+      "text": "Don't be shy.",
+      "startSec": 4.02,
+      "endSec": 5.1
+    },
+    {
+      "id": "beginner-139-003",
+      "text": "Our English teacher often says that we should not be afraid to make mistakes.",
+      "startSec": 6.28,
+      "endSec": 10.84
+    },
+    {
+      "id": "beginner-139-004",
+      "text": "She also says that people can learn from their mistakes.",
+      "startSec": 11.72,
+      "endSec": 14.86
+    },
+    {
+      "id": "beginner-139-005",
+      "text": "Therefore, she tells us that we shouldn't be shy when we speak English.",
+      "startSec": 15.66,
+      "endSec": 19.94
+    },
+    {
+      "id": "beginner-139-006",
+      "text": "I believe what she says is right, but there is one thing that I don't understand.",
+      "startSec": 20.82,
+      "endSec": 25.76
+    },
+    {
+      "id": "beginner-139-007",
+      "text": "Every time we speak in class, she tells us to shut up.",
+      "startSec": 26.5,
+      "endSec": 30.08
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "72907a3a1d579634cf091d31fd3dd1ddee340a31f5ba2e67664894c3dde7515a",
+    "automaticChecksOnly": true
+  }
+}

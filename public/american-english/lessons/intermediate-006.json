@@ -1,0 +1,83 @@
+{
+  "id": "intermediate-006",
+  "title": "中级 6 · Nothing Ventured, Nothing Gained（不入虎穴，焉得虎子）",
+  "category": "intermediate",
+  "lesson": 6,
+  "audioUrl": "/american-english/intermediate-006.mp3",
+  "duration": 31.112,
+  "content": "Lesson 6.\nNothing ventured, nothing gained.\nLisa and Bill are talking about their future.\nWhat's your goal in life, Bill?\nTo fly in the sky and feel as free as a bird.\nThat's easy.\nWhat do you mean?\nGo bungee jumping.\nYou must be kidding.\nIt's too dangerous.\nWell, nothing ventured, nothing gained.",
+  "cues": [
+    {
+      "id": "intermediate-006-001",
+      "text": "Lesson 6.",
+      "startSec": 3.64,
+      "endSec": 4.6
+    },
+    {
+      "id": "intermediate-006-002",
+      "text": "Nothing ventured, nothing gained.",
+      "startSec": 5.1,
+      "endSec": 7.42
+    },
+    {
+      "id": "intermediate-006-003",
+      "text": "Lisa and Bill are talking about their future.",
+      "startSec": 8.4,
+      "endSec": 11.44
+    },
+    {
+      "id": "intermediate-006-004",
+      "text": "What's your goal in life, Bill?",
+      "startSec": 12.3,
+      "endSec": 14.12
+    },
+    {
+      "id": "intermediate-006-005",
+      "text": "To fly in the sky and feel as free as a bird.",
+      "startSec": 14.76,
+      "endSec": 18.48
+    },
+    {
+      "id": "intermediate-006-006",
+      "text": "That's easy.",
+      "startSec": 18.64,
+      "endSec": 19.74
+    },
+    {
+      "id": "intermediate-006-007",
+      "text": "What do you mean?",
+      "startSec": 20.12,
+      "endSec": 20.92
+    },
+    {
+      "id": "intermediate-006-008",
+      "text": "Go bungee jumping.",
+      "startSec": 21.14,
+      "endSec": 22.48
+    },
+    {
+      "id": "intermediate-006-009",
+      "text": "You must be kidding.",
+      "startSec": 23.0,
+      "endSec": 24.24
+    },
+    {
+      "id": "intermediate-006-010",
+      "text": "It's too dangerous.",
+      "startSec": 24.46,
+      "endSec": 25.62
+    },
+    {
+      "id": "intermediate-006-011",
+      "text": "Well, nothing ventured, nothing gained.",
+      "startSec": 25.76,
+      "endSec": 28.62
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "e0acf391ba4e3afc45595b85623d2daa66bf9bb66b7916ac3653ff63f2f0c379",
+    "automaticChecksOnly": true
+  }
+}

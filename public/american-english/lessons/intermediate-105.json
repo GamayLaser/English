@@ -1,0 +1,65 @@
+{
+  "id": "intermediate-105",
+  "title": "中级 105 · Catch-22（进退维谷）",
+  "category": "intermediate",
+  "lesson": 105,
+  "audioUrl": "/american-english/intermediate-105.mp3",
+  "duration": 55.04,
+  "content": "Lesson 105 Catch-22\nNobody likes war and Joseph Heller is no exception.\nIn 1961 he published an anti-war novel entitled Catch-22.\nThe book is about a soldier who hated war and didn't want to do military service.\nTo prevent soldiers from quitting, the military has a rule which states that you can only get out of the military if you're crazy.\nHowever, they also have a rule, number 22, which says that if you hate war, you're not crazy, so you can't get out.\nIn other words, it's no use trying to leave the military because you just can't win.\nSince that novel was published, the term Catch-22 has come to be used to express a no-win situation.",
+  "cues": [
+    {
+      "id": "intermediate-105-001",
+      "text": "Lesson 105 Catch-22",
+      "startSec": 4.4,
+      "endSec": 7.26
+    },
+    {
+      "id": "intermediate-105-002",
+      "text": "Nobody likes war and Joseph Heller is no exception.",
+      "startSec": 8.02,
+      "endSec": 11.82
+    },
+    {
+      "id": "intermediate-105-003",
+      "text": "In 1961 he published an anti-war novel entitled Catch-22.",
+      "startSec": 12.08,
+      "endSec": 17.92
+    },
+    {
+      "id": "intermediate-105-004",
+      "text": "The book is about a soldier who hated war and didn't want to do military service.",
+      "startSec": 18.46,
+      "endSec": 23.96
+    },
+    {
+      "id": "intermediate-105-005",
+      "text": "To prevent soldiers from quitting, the military has a rule which states that you can only get out of the military if you're crazy.",
+      "startSec": 24.48,
+      "endSec": 32.38
+    },
+    {
+      "id": "intermediate-105-006",
+      "text": "However, they also have a rule, number 22, which says that if you hate war, you're not crazy, so you can't get out.",
+      "startSec": 32.38,
+      "endSec": 40.9
+    },
+    {
+      "id": "intermediate-105-007",
+      "text": "In other words, it's no use trying to leave the military because you just can't win.",
+      "startSec": 41.44,
+      "endSec": 46.86
+    },
+    {
+      "id": "intermediate-105-008",
+      "text": "Since that novel was published, the term Catch-22 has come to be used to express a no-win situation.",
+      "startSec": 47.52,
+      "endSec": 54.94
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "6c8db2e06c0122452681684fa2463935447f76dc404beeae98af2ce67a2f2b63",
+    "automaticChecksOnly": true
+  }
+}

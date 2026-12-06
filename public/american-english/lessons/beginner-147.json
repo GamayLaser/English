@@ -1,0 +1,65 @@
+{
+  "id": "beginner-147",
+  "title": "初级 147 · Television Addiction（电视迷）",
+  "category": "beginner",
+  "lesson": 147,
+  "audioUrl": "/american-english/beginner-147.mp3",
+  "duration": 37.747,
+  "content": "Lesson 147,\nTelevision Addiction.\nTelevision provides us with a wide range of information and entertainment.\nHowever, it's a pity that it may also have a bad influence on young minds.\nFor instance, some TV shows have too much violence and crime.\nThese programs may lead youngsters astray.\nIt is easy for students to become addicted to the excitement of these programs and neglect their homework.\nParents must, therefore, keep an eye on what their children watch.",
+  "cues": [
+    {
+      "id": "beginner-147-001",
+      "text": "Lesson 147,",
+      "startSec": 2.02,
+      "endSec": 4.06
+    },
+    {
+      "id": "beginner-147-002",
+      "text": "Television Addiction.",
+      "startSec": 4.56,
+      "endSec": 5.94
+    },
+    {
+      "id": "beginner-147-003",
+      "text": "Television provides us with a wide range of information and entertainment.",
+      "startSec": 6.62,
+      "endSec": 11.22
+    },
+    {
+      "id": "beginner-147-004",
+      "text": "However, it's a pity that it may also have a bad influence on young minds.",
+      "startSec": 11.74,
+      "endSec": 16.88
+    },
+    {
+      "id": "beginner-147-005",
+      "text": "For instance, some TV shows have too much violence and crime.",
+      "startSec": 17.38,
+      "endSec": 21.42
+    },
+    {
+      "id": "beginner-147-006",
+      "text": "These programs may lead youngsters astray.",
+      "startSec": 21.92,
+      "endSec": 24.88
+    },
+    {
+      "id": "beginner-147-007",
+      "text": "It is easy for students to become addicted to the excitement of these programs and neglect their homework.",
+      "startSec": 25.36,
+      "endSec": 31.32
+    },
+    {
+      "id": "beginner-147-008",
+      "text": "Parents must, therefore, keep an eye on what their children watch.",
+      "startSec": 31.86,
+      "endSec": 35.56
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "23648845cda9981013dd622e4ae651492cb6c18f23e286b0756eff14b2cd2bfd",
+    "automaticChecksOnly": true
+  }
+}

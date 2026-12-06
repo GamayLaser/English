@@ -1,0 +1,131 @@
+{
+  "id": "intermediate-112",
+  "title": "中级 112 · You've Got to Be Kidding!（爱说笑!）",
+  "category": "intermediate",
+  "lesson": 112,
+  "audioUrl": "/american-english/intermediate-112.mp3",
+  "duration": 52.663,
+  "content": "Lesson 112.\nYou've got to be kidding.\nWalter answers the door at his home.\nHi.\nI'm from Russia.\nMy name is Vodka.\nI want to marry your wife.\nWith a name like that, I'm not sure she'll want to marry you.\nSo, what kind of man does she like?\nYou need to be strong, handsome, and have a good sense of humor.\nNo problem.\nI guess I qualify then.\nYou've got to be kidding.\nOne look at you and my wife is bound to burst out laughing.\nWhere is she anyway?\nCan I meet her?\nI'm afraid she might kick the bucket before me if she meets you.\nGoodbye.\nWhat a jerk!",
+  "cues": [
+    {
+      "id": "intermediate-112-001",
+      "text": "Lesson 112.",
+      "startSec": 3.32,
+      "endSec": 5.08
+    },
+    {
+      "id": "intermediate-112-002",
+      "text": "You've got to be kidding.",
+      "startSec": 5.58,
+      "endSec": 7.12
+    },
+    {
+      "id": "intermediate-112-003",
+      "text": "Walter answers the door at his home.",
+      "startSec": 8.06,
+      "endSec": 10.4
+    },
+    {
+      "id": "intermediate-112-004",
+      "text": "Hi.",
+      "startSec": 11.04,
+      "endSec": 11.82
+    },
+    {
+      "id": "intermediate-112-005",
+      "text": "I'm from Russia.",
+      "startSec": 11.82,
+      "endSec": 13.18
+    },
+    {
+      "id": "intermediate-112-006",
+      "text": "My name is Vodka.",
+      "startSec": 13.4,
+      "endSec": 14.68
+    },
+    {
+      "id": "intermediate-112-007",
+      "text": "I want to marry your wife.",
+      "startSec": 15.18,
+      "endSec": 16.7
+    },
+    {
+      "id": "intermediate-112-008",
+      "text": "With a name like that, I'm not sure she'll want to marry you.",
+      "startSec": 17.72,
+      "endSec": 21.14
+    },
+    {
+      "id": "intermediate-112-009",
+      "text": "So, what kind of man does she like?",
+      "startSec": 21.9,
+      "endSec": 24.8
+    },
+    {
+      "id": "intermediate-112-010",
+      "text": "You need to be strong, handsome, and have a good sense of humor.",
+      "startSec": 25.58,
+      "endSec": 29.74
+    },
+    {
+      "id": "intermediate-112-011",
+      "text": "No problem.",
+      "startSec": 30.52,
+      "endSec": 31.6
+    },
+    {
+      "id": "intermediate-112-012",
+      "text": "I guess I qualify then.",
+      "startSec": 31.9,
+      "endSec": 33.52
+    },
+    {
+      "id": "intermediate-112-013",
+      "text": "You've got to be kidding.",
+      "startSec": 34.12,
+      "endSec": 35.46
+    },
+    {
+      "id": "intermediate-112-014",
+      "text": "One look at you and my wife is bound to burst out laughing.",
+      "startSec": 35.92,
+      "endSec": 39.62
+    },
+    {
+      "id": "intermediate-112-015",
+      "text": "Where is she anyway?",
+      "startSec": 40.28,
+      "endSec": 41.6
+    },
+    {
+      "id": "intermediate-112-016",
+      "text": "Can I meet her?",
+      "startSec": 41.82,
+      "endSec": 42.74
+    },
+    {
+      "id": "intermediate-112-017",
+      "text": "I'm afraid she might kick the bucket before me if she meets you.",
+      "startSec": 43.5,
+      "endSec": 47.06
+    },
+    {
+      "id": "intermediate-112-018",
+      "text": "Goodbye.",
+      "startSec": 47.58,
+      "endSec": 48.52
+    },
+    {
+      "id": "intermediate-112-019",
+      "text": "What a jerk!",
+      "startSec": 49.2,
+      "endSec": 50.0
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "378319aeee1906f6ea674c745010328c662111bb6cc26d1457a231c1d508886d",
+    "automaticChecksOnly": true
+  }
+}

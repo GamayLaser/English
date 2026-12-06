@@ -1,0 +1,1827 @@
+{
+  "edition": "2014新版目录为主，按本地录音核对版本；入门目录交叉核对",
+  "checkedAt": "2026-12-05",
+  "verification": "已核对代表课号及本地初级第91课录音，未宣称逐课听审。课名为书目数据，非转写正文。",
+  "lessons": {
+    "starter-001": {
+      "en": "Greetings",
+      "zh": "打招呼",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-002": {
+      "en": "Courtesy",
+      "zh": "礼貌",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-003": {
+      "en": "Name, Age and Nationality",
+      "zh": "姓名、年龄和国籍",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-004": {
+      "en": "Introductions",
+      "zh": "介绍",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-005": {
+      "en": "Occupations",
+      "zh": "职业",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-006": {
+      "en": "Time",
+      "zh": "时间",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-007": {
+      "en": "Day and Date",
+      "zh": "日期",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-008": {
+      "en": "The Weather",
+      "zh": "天气",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-009": {
+      "en": "Telephone Conversation I",
+      "zh": "电话会话（一）",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-010": {
+      "en": "Telephone Conversation II",
+      "zh": "电话会话（二）",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-011": {
+      "en": "Telephone Conversation III",
+      "zh": "电话会话（三）",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-012": {
+      "en": "Buying Things",
+      "zh": "买东西",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-013": {
+      "en": "At the Restaurant",
+      "zh": "在餐厅",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-014": {
+      "en": "At the Clothing Store",
+      "zh": "在服装店",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-015": {
+      "en": "At the Department Store",
+      "zh": "在百货商店",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-016": {
+      "en": "At the Shoe Store",
+      "zh": "在鞋店",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-017": {
+      "en": "At the Bookstore",
+      "zh": "在书店",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-018": {
+      "en": "Taking a Taxi",
+      "zh": "搭乘出租车",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-019": {
+      "en": "Booking a Room",
+      "zh": "订房间",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-020": {
+      "en": "Checking into a Hotel",
+      "zh": "办理住宿手续",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-021": {
+      "en": "Changing Money",
+      "zh": "换钱",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-022": {
+      "en": "Booking an Airline Ticket",
+      "zh": "订机票",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-023": {
+      "en": "At the Airport I",
+      "zh": "在机场（一）",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-024": {
+      "en": "At the Airport II",
+      "zh": "在机场（二）",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-025": {
+      "en": "At the Post Office",
+      "zh": "在邮局",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-026": {
+      "en": "At the Doctor's",
+      "zh": "看病",
+      "source": "https://julebu.co/course-packs/df213psy1pawijbfh0uh84t8/"
+    },
+    "starter-027": {
+      "en": "At the Zoo",
+      "zh": "在动物园",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-028": {
+      "en": "Going to the Movies",
+      "zh": "看电影",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-029": {
+      "en": "Job Interviews",
+      "zh": "求职面试",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "starter-030": {
+      "en": "Emergency Calls",
+      "zh": "紧急电话",
+      "source": "https://beijingbookstore.com/DispOne.php?itemid=9787553516189"
+    },
+    "beginner-001": {
+      "en": "Self Introduction",
+      "zh": "自我介绍",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-002": {
+      "en": "Nice to Meet You",
+      "zh": "幸会",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-003": {
+      "en": "My Family",
+      "zh": "我的家人",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-004": {
+      "en": "What Do You Do?",
+      "zh": "你是做什么的？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-005": {
+      "en": "Tony and His Family",
+      "zh": "托尼和他的家人",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-006": {
+      "en": "Is This Your Dog?",
+      "zh": "这是你的狗吗？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-007": {
+      "en": "Tony and Tina",
+      "zh": "托尼和蒂娜",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-008": {
+      "en": "Do You Speak Spanish?",
+      "zh": "你会说西班牙语吗？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-009": {
+      "en": "A Busy Family",
+      "zh": "忙碌的家庭",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-010": {
+      "en": "What Are You Doing?",
+      "zh": "你在做什么？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-011": {
+      "en": "My Foreign Classmates",
+      "zh": "我的外籍同学",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-012": {
+      "en": "Where's Chen from?",
+      "zh": "小陈是哪一国人？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-013": {
+      "en": "Nobody Is at Home",
+      "zh": "没人在家",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-014": {
+      "en": "Why Are You Smiling?",
+      "zh": "你为什么在微笑？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-015": {
+      "en": "Mrs. Lee's Kitchen",
+      "zh": "李太太的厨房",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-016": {
+      "en": "Where Are My Keys?",
+      "zh": "我的钥匙在哪里？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-017": {
+      "en": "My Hometown",
+      "zh": "我的家乡",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-018": {
+      "en": "Is It near the Post Office?",
+      "zh": "就在邮局附近吗？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-019": {
+      "en": "I Have Two Friends",
+      "zh": "我有两个朋友",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-020": {
+      "en": "She Is Beautiful",
+      "zh": "她很漂亮",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-021": {
+      "en": "I Don't Know Anyone",
+      "zh": "我谁都不认识",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-022": {
+      "en": "Do You Want to Dance?",
+      "zh": "你想跳舞吗？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-023": {
+      "en": "The Book Is Mine",
+      "zh": "这本书是我的",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-024": {
+      "en": "It's Mine",
+      "zh": "它是我的",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-025": {
+      "en": "My Father",
+      "zh": "我的父亲",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-026": {
+      "en": "He Usually Plays Tennis",
+      "zh": "他通常打网球",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-027": {
+      "en": "Jack and His Dog",
+      "zh": "杰克和他的狗",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-028": {
+      "en": "I Always Walk",
+      "zh": "我都是走路去",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-029": {
+      "en": "Poor Dick",
+      "zh": "可怜的迪克",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-030": {
+      "en": "Money Doesn't Grow on Trees",
+      "zh": "挣钱是很辛苦的",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-031": {
+      "en": "Poor Amy",
+      "zh": "可怜的艾米",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-032": {
+      "en": "Coins for the Phone",
+      "zh": "打投币电话",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-033": {
+      "en": "She Wants to Wear Something Formal",
+      "zh": "她想穿正式的衣服",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-034": {
+      "en": "Let's Go to a Disco",
+      "zh": "咱们到迪斯科舞厅去",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-035": {
+      "en": "There's Little Food",
+      "zh": "菜很少",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-036": {
+      "en": "A Lot of Bills",
+      "zh": "许多账单",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-037": {
+      "en": "A Wonderful Time",
+      "zh": "美好时光",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-038": {
+      "en": "Nobody Answered the Phone",
+      "zh": "没人接电话",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-039": {
+      "en": "Homesickness",
+      "zh": "乡愁",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-040": {
+      "en": "Everybody Spoke English",
+      "zh": "大家都说英语",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-041": {
+      "en": "Going Camping",
+      "zh": "露营",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-042": {
+      "en": "Are You Having Fun?",
+      "zh": "你玩得愉快吗？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-043": {
+      "en": "Killing Two Birds with One Stone",
+      "zh": "两全其美",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-044": {
+      "en": "She Had a Bad Cold",
+      "zh": "她患了重感冒",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-045": {
+      "en": "What a Nightmare!",
+      "zh": "真是一场噩梦啊！",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-046": {
+      "en": "A Terrible Headache",
+      "zh": "头痛得很厉害",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-047": {
+      "en": "Be Polite",
+      "zh": "要有礼貌",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-048": {
+      "en": "Don't Mention It",
+      "zh": "别客气",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-049": {
+      "en": "Never Talk to Strangers",
+      "zh": "千万别跟陌生人说话",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-050": {
+      "en": "You're Sally, Aren't You?",
+      "zh": "你是萨莉，对不对？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-051": {
+      "en": "My Girlfriend",
+      "zh": "我的女友",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-052": {
+      "en": "Sam's OK",
+      "zh": "山姆不错",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-053": {
+      "en": "Country Life",
+      "zh": "乡间生活",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-054": {
+      "en": "I Like Brighter Colors",
+      "zh": "我喜欢较明亮的颜色",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-055": {
+      "en": "More Is Not Always Better",
+      "zh": "多未必佳",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-056": {
+      "en": "I Want the Cheaper One",
+      "zh": "我要买那块便宜的手表",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-057": {
+      "en": "The Elephant and the Whale",
+      "zh": "大象与鲸鱼",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-058": {
+      "en": "The Smartest Teacher",
+      "zh": "最聪明的老师",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-059": {
+      "en": "My Best Friend",
+      "zh": "我最好的朋友",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-060": {
+      "en": "The Longest River in the World",
+      "zh": "世界上最长的河流",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-061": {
+      "en": "The Hare and the Turtle",
+      "zh": "兔子与乌龟",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-062": {
+      "en": "Practice Makes Perfect",
+      "zh": "熟能生巧",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-063": {
+      "en": "Saving a Drowning Boy",
+      "zh": "救难记",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-064": {
+      "en": "Dan's a Good Swimmer",
+      "zh": "丹很会游泳",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-065": {
+      "en": "The Fortune-teller",
+      "zh": "算命师",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-066": {
+      "en": "Will It Leave on Time?",
+      "zh": "它会准时开吗？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-067": {
+      "en": "Getting Married",
+      "zh": "结婚",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-068": {
+      "en": "Are You Going to Come?",
+      "zh": "你会来吗？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-069": {
+      "en": "Running a Bookstore",
+      "zh": "经营书店",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-070": {
+      "en": "When Will You Be Moving?",
+      "zh": "你什么时候搬家？",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-071": {
+      "en": "Working Hard",
+      "zh": "努力用功",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-072": {
+      "en": "Remember to Wash",
+      "zh": "别忘了漱洗",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-073": {
+      "en": "Joe's Restaurant",
+      "zh": "乔的餐厅",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-074": {
+      "en": "You Ought to Learn to Swim",
+      "zh": "你应当学习游泳",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-075": {
+      "en": "Michael's Dream",
+      "zh": "迈克尔的梦想",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-076": {
+      "en": "I Want to Be a Doctor",
+      "zh": "我想当医生",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-077": {
+      "en": "Rome Wasn't Built in a Day",
+      "zh": "罗马不是一天建成的",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-078": {
+      "en": "Don't Be Discouraged",
+      "zh": "不要泄气",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-079": {
+      "en": "Showing Off",
+      "zh": "炫耀",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-080": {
+      "en": "I'm Good at Cooking",
+      "zh": "我擅长烹饪",
+      "source": "https://megbook.com.tw/mall/detail.jsp?proID=2257914"
+    },
+    "beginner-081": {
+      "en": "A Heavy Price to Pay",
+      "zh": "惨重的代价",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-082": {
+      "en": "Smoking Isn't Allowed",
+      "zh": "不准吸烟",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-083": {
+      "en": "A Nice Person",
+      "zh": "大好人",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-084": {
+      "en": "What's She Like?",
+      "zh": "她是什么样的人呢？",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-085": {
+      "en": "Blood Types",
+      "zh": "血型",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-086": {
+      "en": "What's Your Blood Type?",
+      "zh": "你是什么血型？",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-087": {
+      "en": "Society Is Changing Rapidly",
+      "zh": "社会正快速地变化",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-088": {
+      "en": "You Need a Vacation",
+      "zh": "你需要度个假",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-089": {
+      "en": "Australia",
+      "zh": "澳大利亚",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-090": {
+      "en": "A Good Place to Visit",
+      "zh": "一个好玩的地方",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-091": {
+      "en": "Computers",
+      "zh": "电子计算机",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-092": {
+      "en": "Hold On, Please",
+      "zh": "请等一下",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-093": {
+      "en": "Pride Comes Before a Fall",
+      "zh": "骄兵必败",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-094": {
+      "en": "Congratulations",
+      "zh": "恭喜",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-095": {
+      "en": "A Balanced Diet",
+      "zh": "均衡的饮食",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-096": {
+      "en": "You're Looking Great!",
+      "zh": "你看起来棒极了!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-097": {
+      "en": "By Taxi",
+      "zh": "乘坐出租车",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-098": {
+      "en": "Where to, Lady?",
+      "zh": "小姐，你要到哪里去？",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-099": {
+      "en": "Asking for Directions",
+      "zh": "问路",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-100": {
+      "en": "Turn Right",
+      "zh": "向右转",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-101": {
+      "en": "Who Discovered America?",
+      "zh": "谁发现了美洲？",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-102": {
+      "en": "The Same First Name",
+      "zh": "同名",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-103": {
+      "en": "Air Pollution",
+      "zh": "空气污染",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-104": {
+      "en": "We Need Fresh Air",
+      "zh": "我们需要新鲜空气",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-105": {
+      "en": "Recycling",
+      "zh": "资源回收再利用",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-106": {
+      "en": "Litterbugs",
+      "zh": "垃圾虫",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-107": {
+      "en": "The Secret of Longevity",
+      "zh": "长寿的秘诀",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-108": {
+      "en": "Slow Down",
+      "zh": "慢下来",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-109": {
+      "en": "Discovering Africa",
+      "zh": "探索非洲",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-110": {
+      "en": "Easier Said than Done",
+      "zh": "说来容易做来难",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-111": {
+      "en": "Confucius",
+      "zh": "孔子",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-112": {
+      "en": "It's My Pleasure",
+      "zh": "不客气",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-113": {
+      "en": "Something Well Begun Is Half Done",
+      "zh": "好的开始是成功的一半",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-114": {
+      "en": "No Pain, No Gain",
+      "zh": "一分耕耘，一分收获",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-115": {
+      "en": "Wait and See",
+      "zh": "静候观望",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-116": {
+      "en": "We're Engaged",
+      "zh": "我们订婚了",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-117": {
+      "en": "Time Flies",
+      "zh": "光阴似箭",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-118": {
+      "en": "The Eiffel Tower",
+      "zh": "埃菲尔铁塔",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-119": {
+      "en": "My Name Isn't Jack",
+      "zh": "我的名字不是杰克",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-120": {
+      "en": "It's My Treat",
+      "zh": "由我做东",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-121": {
+      "en": "The Greatest Killers",
+      "zh": "最大的杀手",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-122": {
+      "en": "I Quit Smoking",
+      "zh": "我戒烟了",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-123": {
+      "en": "An Accident",
+      "zh": "一桩事故",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-124": {
+      "en": "Beautiful Shanghai",
+      "zh": "美丽的上海市",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-125": {
+      "en": "Studying Seriously",
+      "zh": "认真地学",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-126": {
+      "en": "Playing the Piano",
+      "zh": "弹钢琴",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-127": {
+      "en": "An Honest Man",
+      "zh": "诚实的人",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-128": {
+      "en": "The Job Interview",
+      "zh": "工作面试",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-129": {
+      "en": "Seven Years' Bad Luck",
+      "zh": "七年的背运",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-130": {
+      "en": "He Will Bite You",
+      "zh": "它会咬你",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-131": {
+      "en": "If I Were a Millionaire",
+      "zh": "假如我是百万富翁",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-132": {
+      "en": "A Good Citizen",
+      "zh": "好公民",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-133": {
+      "en": "Dealing with Exams",
+      "zh": "应付考试",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-134": {
+      "en": "Guess What?",
+      "zh": "你猜怎么了？",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-135": {
+      "en": "Just Do It",
+      "zh": "即说即做",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-136": {
+      "en": "Are You Free?",
+      "zh": "你有空吗？",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-137": {
+      "en": "Van Gogh",
+      "zh": "梵高",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-138": {
+      "en": "You're Beautiful",
+      "zh": "你很漂亮",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-139": {
+      "en": "Don't Be Shy",
+      "zh": "不要害羞",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-140": {
+      "en": "What's New?",
+      "zh": "近况如何？",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-141": {
+      "en": "Global Warming",
+      "zh": "全球气温上升",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-142": {
+      "en": "No Smoking",
+      "zh": "禁止吸烟",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-143": {
+      "en": "Man's Best Friend",
+      "zh": "人类最好的朋友",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-144": {
+      "en": "The Year of the Dog",
+      "zh": "狗年",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-145": {
+      "en": "Billy's Goal in Life",
+      "zh": "比利的人生目标",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-146": {
+      "en": "Being Happy",
+      "zh": "快乐",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-147": {
+      "en": "Television Addiction",
+      "zh": "电视迷",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "beginner-148": {
+      "en": "Hurry Back",
+      "zh": "快点回来",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257915"
+    },
+    "intermediate-001": {
+      "en": "Rome Wasn't Built in a Day",
+      "zh": "罗马不是一天建成的",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-002": {
+      "en": "How to Improve Your English",
+      "zh": "如何提高你的英文",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-003": {
+      "en": "The City of Song",
+      "zh": "音乐之都",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-004": {
+      "en": "He Who Hesitates Is Lost",
+      "zh": "迟疑者将丧失良机",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-005": {
+      "en": "Bungee Jumping",
+      "zh": "蹦极",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-006": {
+      "en": "Nothing Ventured, Nothing Gained",
+      "zh": "不入虎穴，焉得虎子",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-007": {
+      "en": "Doctor Death",
+      "zh": "死亡医生",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-008": {
+      "en": "No Hearts or No Brains?",
+      "zh": "铁石心肠还是没脑筋?",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-009": {
+      "en": "Be Thoughtful",
+      "zh": "为别人着想",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-010": {
+      "en": "What Are Friends For?",
+      "zh": "要不然要朋友干嘛?",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-011": {
+      "en": "Power Without Pollution",
+      "zh": "只要能源，不要污染",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-012": {
+      "en": "Stop the Noise",
+      "zh": "别吵了",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-013": {
+      "en": "Health Comes First",
+      "zh": "健康至上",
+      "source": "https://www.megbook.com.tw/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-014": {
+      "en": "Quit Cold Turkey",
+      "zh": "断然戒烟",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-015": {
+      "en": "Don't Rely on Luck!",
+      "zh": "勿心存侥幸!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-016": {
+      "en": "Study or Flunk",
+      "zh": "用功读书或考试砸锅",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-017": {
+      "en": "A Computer Car",
+      "zh": "电脑汽车",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-018": {
+      "en": "Nothing Is Perfect",
+      "zh": "天下无“完”事",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-019": {
+      "en": "Blame It on Men",
+      "zh": "都怪男人",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-020": {
+      "en": "A Weighty Problem",
+      "zh": "“沉重”的负担",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-021": {
+      "en": "Coffee Bathing",
+      "zh": "咖啡浴",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-022": {
+      "en": "Whiskey or Coffee?",
+      "zh": "威士忌还是咖啡?",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-023": {
+      "en": "Earthquake Survival Tips",
+      "zh": "地震时如何自保",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-024": {
+      "en": "Just Like a Woman",
+      "zh": "像个女人一样",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-025": {
+      "en": "Restaurant Dos and Don'ts",
+      "zh": "餐厅礼节",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-026": {
+      "en": "The Missing Tip",
+      "zh": "失踪的小费",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-027": {
+      "en": "Thank Your Lucky Stars",
+      "zh": "福星高照",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-028": {
+      "en": "Going on a Diet",
+      "zh": "节食",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-029": {
+      "en": "Just a Dream",
+      "zh": "噩梦一场",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-030": {
+      "en": "Yes, Sir",
+      "zh": "是的, 老师",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-031": {
+      "en": "Good Feng Shui in New York",
+      "zh": "纽约好风水",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-032": {
+      "en": "Goldfish, Souls and Coffee Tables",
+      "zh": "金鱼、灵魂和茶几",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-033": {
+      "en": "A Deadly Current",
+      "zh": "死亡暗流",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-034": {
+      "en": "A Lifesaving Kiss",
+      "zh": "救命的一吻",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-035": {
+      "en": "A Sense of Security",
+      "zh": "安全感",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-036": {
+      "en": "The Sex Maniac",
+      "zh": "大色狼",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-037": {
+      "en": "Garbage Could Mean Money",
+      "zh": "垃圾即黄金",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-038": {
+      "en": "That's Fashion",
+      "zh": "那才叫做时髦",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-039": {
+      "en": "At the Foreign Exchange",
+      "zh": "出国结汇",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-040": {
+      "en": "Changing Money",
+      "zh": "兑换外币",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-041": {
+      "en": "Getting a Tan",
+      "zh": "晒黑",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-042": {
+      "en": "Roast Beef",
+      "zh": "烤牛肉",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-043": {
+      "en": "Hi-tech Romance",
+      "zh": "高科技恋情",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-044": {
+      "en": "Better Off with E-mail?",
+      "zh": "电子邮件会更好?",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-045": {
+      "en": "Tough Guys Do Dance",
+      "zh": "硬汉也跳舞",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-046": {
+      "en": "Anything for a Kiss",
+      "zh": "为了吻不惜一切",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-047": {
+      "en": "Fast-food Talk",
+      "zh": "快餐趣谈",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-048": {
+      "en": "Fast Food, Slow Service",
+      "zh": "急惊风遇上慢郎中",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-049": {
+      "en": "Stop Snoring!",
+      "zh": "别打呼了!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-050": {
+      "en": "Laser Cures Snoring",
+      "zh": "激光可治打鼾",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-051": {
+      "en": "Thanksgiving",
+      "zh": "感恩节",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-052": {
+      "en": "A Thanksgiving Get-together",
+      "zh": "感恩节团聚",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-053": {
+      "en": "Monkeying Around",
+      "zh": "猴子吃大餐",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-054": {
+      "en": "Variety Is the Spice of Life",
+      "zh": "人生要多彩多姿",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-055": {
+      "en": "Life after Death",
+      "zh": "死而复生",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-056": {
+      "en": "Baby Trouble",
+      "zh": "生儿育女的烦恼",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-057": {
+      "en": "New Asian Generation",
+      "zh": "亚洲新生代",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-058": {
+      "en": "Like Father, Like Son",
+      "zh": "有其父必有其子",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-059": {
+      "en": "About Moral Values",
+      "zh": "道德价值观",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-060": {
+      "en": "How to Attract Boys",
+      "zh": "如何吸引男孩子",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-061": {
+      "en": "Touring by Taxi",
+      "zh": "出租车逍遥游",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-062": {
+      "en": "Keep the Change",
+      "zh": "不用找了",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-063": {
+      "en": "The Dying Languages",
+      "zh": "消亡的语言",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-064": {
+      "en": "Speaking the Same Language",
+      "zh": "说同样的语言",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-065": {
+      "en": "Italian Culture",
+      "zh": "意大利文化",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-066": {
+      "en": "It's Nap Time",
+      "zh": "现在是午睡时间",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-067": {
+      "en": "All That Glitters Is Not Gold",
+      "zh": "中看未必中用",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-068": {
+      "en": "Don't Judge a Book by Its Cover",
+      "zh": "勿以貌取人（谚语）",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-069": {
+      "en": "Mean What You Say",
+      "zh": "说话算话",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-070": {
+      "en": "A Promise Is a Promise",
+      "zh": "君子一言，驷马难追",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-071": {
+      "en": "Earth in Danger",
+      "zh": "地球危机",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-072": {
+      "en": "Saving the World",
+      "zh": "拯救世界",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-073": {
+      "en": "Don't Be a Fish out of Water",
+      "zh": "不要觉得别扭",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-074": {
+      "en": "Get with It, Bob",
+      "zh": "别土了，鲍勃",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257916"
+    },
+    "intermediate-075": {
+      "en": "The Amish",
+      "zh": "亚米希人",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-076": {
+      "en": "Live and Let Live",
+      "zh": "自己活也让别人活",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-077": {
+      "en": "Think Before You Speak",
+      "zh": "三思而后言",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-078": {
+      "en": "Believe It or Not",
+      "zh": "信不信由你",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-079": {
+      "en": "The Weaker Sex?",
+      "zh": "女人是弱者?",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-080": {
+      "en": "Girls Versus Boys",
+      "zh": "女孩对男孩",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-081": {
+      "en": "Stop to Smell the Flowers",
+      "zh": "驻足片刻闻花香",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-082": {
+      "en": "Being Around Nature",
+      "zh": "投入大自然的怀抱",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-083": {
+      "en": "Man's Best Friend",
+      "zh": "人类最好的朋友",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-084": {
+      "en": "Oh My God!",
+      "zh": "我的天啊!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-085": {
+      "en": "Beauty Is Only Skin-deep",
+      "zh": "美色是肤浅的",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-086": {
+      "en": "Me and My Big Mouth",
+      "zh": "都怪我多嘴",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-087": {
+      "en": "Traveling by Plane",
+      "zh": "搭乘飞机旅行",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-088": {
+      "en": "Bon Voyage!",
+      "zh": "一路顺风!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-089": {
+      "en": "AIDS",
+      "zh": "艾滋病",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-090": {
+      "en": "What an Idiot!",
+      "zh": "真是个大笨蛋!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-091": {
+      "en": "Kayaking",
+      "zh": "划独木舟",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-092": {
+      "en": "Only the Good Die Young",
+      "zh": "好人不长命",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-093": {
+      "en": "One Good Turn Deserves Another",
+      "zh": "善有善报",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-094": {
+      "en": "As Poor As a Church Mouse",
+      "zh": "一贫如洗",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-095": {
+      "en": "The Poor Man's Cure-all",
+      "zh": "穷人的万灵丹",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-096": {
+      "en": "What's the Point of Chewing Gum?",
+      "zh": "嚼口香糖有啥用?",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-097": {
+      "en": "The Bronze Age",
+      "zh": "青铜器时代",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-098": {
+      "en": "Speaking from the Grave",
+      "zh": "地府之言",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-099": {
+      "en": "Stop Swearing!",
+      "zh": "别说脏话了!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-100": {
+      "en": "Stop Bullshitting!",
+      "zh": "别瞎扯了!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-101": {
+      "en": "A Red-hot Cure",
+      "zh": "火辣辣的药物",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-102": {
+      "en": "Old Wives' Tales",
+      "zh": "无稽之谈",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-103": {
+      "en": "The Tallest Building in the World",
+      "zh": "世界最高的大楼",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-104": {
+      "en": "Who Cares Anyway?",
+      "zh": "反正谁在乎呢?",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-105": {
+      "en": "Catch-22",
+      "zh": "进退维谷",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-106": {
+      "en": "What a Dilemma!",
+      "zh": "真是左右为难!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-107": {
+      "en": "Seeing Is Believing",
+      "zh": "眼见为实",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-108": {
+      "en": "No Free Lunch",
+      "zh": "没有白吃的午餐",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-109": {
+      "en": "Adorable Koalas in Danger",
+      "zh": "可爱的考拉有危险了",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-110": {
+      "en": "Killing Is No Solution",
+      "zh": "屠杀并非解决之道",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-111": {
+      "en": "I Want to Marry Your Wife",
+      "zh": "我想娶你的老婆",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-112": {
+      "en": "You've Got to Be Kidding!",
+      "zh": "爱说笑!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-113": {
+      "en": "Heavy and Chubby",
+      "zh": "胖嘟嘟",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-114": {
+      "en": "Muscular My Foot!",
+      "zh": "强壮个什么!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-115": {
+      "en": "A Very Special Juice",
+      "zh": "琼浆玉液",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-116": {
+      "en": "I Prefer My Own Brand",
+      "zh": "我喜欢自己酿的",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-117": {
+      "en": "Cheer Up!",
+      "zh": "高兴点吧!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-118": {
+      "en": "What a Grouch!",
+      "zh": "好个抱怨鬼!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-119": {
+      "en": "Where's the Toilet?",
+      "zh": "厕所在哪儿?",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-120": {
+      "en": "It's Too Late",
+      "zh": "来不及了",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-121": {
+      "en": "Kick the Habit",
+      "zh": "戒除习惯",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-122": {
+      "en": "Candy Helps?",
+      "zh": "糖果有助戒烟吗?",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-123": {
+      "en": "Early to Bed, Early to Rise",
+      "zh": "早睡早起身体好",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-124": {
+      "en": "Don't Be a Lazybones",
+      "zh": "莫做懒骨头",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-125": {
+      "en": "Partying with Foreigners",
+      "zh": "与老外同乐",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-126": {
+      "en": "Wanna Dance?",
+      "zh": "想跳舞吗?",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-127": {
+      "en": "A Shocking Experience",
+      "zh": "骇人的经历",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-128": {
+      "en": "A Long Ride",
+      "zh": "长路漫漫",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-129": {
+      "en": "Dog Days Off",
+      "zh": "爱犬假",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-130": {
+      "en": "An Inch Given, a Mile Taken",
+      "zh": "得寸进尺",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-131": {
+      "en": "Lost and Found",
+      "zh": "失物招领",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-132": {
+      "en": "What's in the Bag?",
+      "zh": "袋子里装了什么?",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-133": {
+      "en": "Smile, Everybody!",
+      "zh": "大家一起来微笑!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-134": {
+      "en": "Konbanwa, Everybody!",
+      "zh": "各位晚上好!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-135": {
+      "en": "The Roaring Englishman",
+      "zh": "吼叫的英国人",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-136": {
+      "en": "Letting Off Steam",
+      "zh": "发泄精力",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-137": {
+      "en": "Going to the Barber's",
+      "zh": "上理发厅",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-138": {
+      "en": "Don't Catch a Cold",
+      "zh": "小心不要感冒了",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-139": {
+      "en": "The Dancing Cop",
+      "zh": "泰国“舞”警",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-140": {
+      "en": "Going Bananas in Bangkok",
+      "zh": "曼谷也疯狂",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-141": {
+      "en": "Men or Monkeys",
+      "zh": "人或猴子",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-142": {
+      "en": "Say Cheese",
+      "zh": "笑一笑",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-143": {
+      "en": "How to Improve Your Writing Skills",
+      "zh": "如何提高你的写作技巧",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-144": {
+      "en": "Go for It",
+      "zh": "事必躬亲",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-145": {
+      "en": "Breakfast Improves Mental Sharpness",
+      "zh": "早餐使头脑灵敏",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-146": {
+      "en": "Doing It in the Pants",
+      "zh": "拉在裤子里",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-147": {
+      "en": "Let Experience Be the Teacher",
+      "zh": "让经验成为自己的老师",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "intermediate-148": {
+      "en": "What a Terrible Experience",
+      "zh": "多么可怕的经历",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257917"
+    },
+    "advanced-001": {
+      "en": "Let's Visit New York!",
+      "zh": "参观纽约!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-002": {
+      "en": "The Amish",
+      "zh": "亚米希人",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-003": {
+      "en": "Indoor Pollution",
+      "zh": "室内污染",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-004": {
+      "en": "Pizza, Please!",
+      "zh": "请吃比萨吧!",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-005": {
+      "en": "Hot Animals Around the World: Chameleons",
+      "zh": "世界热门动物：变色龙",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-006": {
+      "en": "Table Manners in Anglo-America",
+      "zh": "英美餐桌礼仪",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-007": {
+      "en": "The Delights of South Island",
+      "zh": "南岛之乐",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-008": {
+      "en": "Ireland's Contribution to English",
+      "zh": "爱尔兰对英语的贡献",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-009": {
+      "en": "Why Is Basketball So Popular?",
+      "zh": "篮球热",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-010": {
+      "en": "Marlena Smalls and the Gullah: The Revival of a Unique Community",
+      "zh": "原音再现",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-011": {
+      "en": "English in the Caribbean",
+      "zh": "加勒比海英语",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-012": {
+      "en": "The Louvre: The World's Best Museum?",
+      "zh": "卢浮宫──全世界最棒的博物馆?",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-013": {
+      "en": "The Ivy League Schools: Excellence in Education",
+      "zh": "常春藤盟校──教育界的佼佼者",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-014": {
+      "en": "Alpine Treasures",
+      "zh": "乐在阿尔卑斯山",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-015": {
+      "en": "Webcams: Electronics Tool or the End of Privacy?",
+      "zh": "网络摄影机：电子工具或隐私终结者？",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-016": {
+      "en": "When Is the Best Time?",
+      "zh": "最佳时机为何？",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-017": {
+      "en": "Precious and Semi-Precious Stones",
+      "zh": "宝石和半宝石",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-018": {
+      "en": "Hot Animals Around the World: The Koala",
+      "zh": "世界热门动物：树袋熊",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-019": {
+      "en": "Asian Americans",
+      "zh": "亚裔美国人",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-020": {
+      "en": "Scourge of the Plains: Tornadoes",
+      "zh": "平原之祸──龙卷风",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-021": {
+      "en": "What's So Big about Moby Dick?",
+      "zh": "白鲸记",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-022": {
+      "en": "Boston: Hearth of American Culture",
+      "zh": "波士顿：美国文化重镇",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-023": {
+      "en": "Paper's Long March",
+      "zh": "纸张的演进",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-024": {
+      "en": "Coffee or Tea Break?",
+      "zh": "喝咖啡或喝茶？",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-025": {
+      "en": "Earthquake Precautions",
+      "zh": "地震防范措施",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-026": {
+      "en": "Berries: Nature's Natural Desserts",
+      "zh": "浆果──大自然的天然点心",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-027": {
+      "en": "The Global Proliferation of English",
+      "zh": "英语的全球化扩张",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-028": {
+      "en": "Tips on English Body Language",
+      "zh": "使用英语肢体语言要诀",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-029": {
+      "en": "The Fundamentals of Public Speaking",
+      "zh": "演讲的基本要素",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-030": {
+      "en": "New Orleans: Birthplace of Jazz",
+      "zh": "新奥尔良──爵士乐的发祥地",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-031": {
+      "en": "The Fine Art of Giving",
+      "zh": "给予的艺术",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-032": {
+      "en": "Professional Telephone Etiquette",
+      "zh": "职业电话礼貌",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-033": {
+      "en": "Did You Remember Your Tickets?",
+      "zh": "旅游行前准备",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-034": {
+      "en": "English Small Talk Topics: What Is OK and What Is Not?",
+      "zh": "慎选英语闲聊话题",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-035": {
+      "en": "Hot Animals Around the World: The Panda",
+      "zh": "世界热门动物：熊猫",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-036": {
+      "en": "Vancouver: Asia's Newest City",
+      "zh": "温哥华──亚洲的新都市",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-037": {
+      "en": "The Germanic Languages",
+      "zh": "日耳曼语系",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    },
+    "advanced-038": {
+      "en": "Learning How to Apologize",
+      "zh": "道歉之术",
+      "source": "https://search.megbook.com.hk/mall/detail.jsp?proID=2257918"
+    }
+  }
+}

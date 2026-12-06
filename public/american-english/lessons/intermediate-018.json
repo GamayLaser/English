@@ -1,0 +1,125 @@
+{
+  "id": "intermediate-018",
+  "title": "中级 18 · Nothing Is Perfect（天下无“完”事）",
+  "category": "intermediate",
+  "lesson": 18,
+  "audioUrl": "/american-english/intermediate-018.mp3",
+  "duration": 47.02,
+  "content": "Lesson 18.\nNothing is perfect.\nThe computer in Dan's car is helping him reach his hotel.\nOkay, computer.\nHow do we get there?\nGo one block and take a left.\nThat looks easy.\nLeft?\nI said left, you idiot.\nSorry.\nWow, you don't have to get so angry.\nI'm sorry.\nI guess I'm just having a bad day.\nA bad day?\nYou're a computer.\nHow can you have a bad day?\nWell, I think I've got a virus.\nOh, and I thought computers could never be wrong.",
+  "cues": [
+    {
+      "id": "intermediate-018-001",
+      "text": "Lesson 18.",
+      "startSec": 4.1,
+      "endSec": 5.46
+    },
+    {
+      "id": "intermediate-018-002",
+      "text": "Nothing is perfect.",
+      "startSec": 5.8,
+      "endSec": 7.24
+    },
+    {
+      "id": "intermediate-018-003",
+      "text": "The computer in Dan's car is helping him reach his hotel.",
+      "startSec": 8.56,
+      "endSec": 12.6
+    },
+    {
+      "id": "intermediate-018-004",
+      "text": "Okay, computer.",
+      "startSec": 13.82,
+      "endSec": 14.9
+    },
+    {
+      "id": "intermediate-018-005",
+      "text": "How do we get there?",
+      "startSec": 15.06,
+      "endSec": 16.18
+    },
+    {
+      "id": "intermediate-018-006",
+      "text": "Go one block and take a left.",
+      "startSec": 16.5,
+      "endSec": 18.78
+    },
+    {
+      "id": "intermediate-018-007",
+      "text": "That looks easy.",
+      "startSec": 19.58,
+      "endSec": 20.78
+    },
+    {
+      "id": "intermediate-018-008",
+      "text": "Left?",
+      "startSec": 21.34,
+      "endSec": 21.9
+    },
+    {
+      "id": "intermediate-018-009",
+      "text": "I said left, you idiot.",
+      "startSec": 22.12,
+      "endSec": 24.2
+    },
+    {
+      "id": "intermediate-018-010",
+      "text": "Sorry.",
+      "startSec": 24.68,
+      "endSec": 25.68
+    },
+    {
+      "id": "intermediate-018-011",
+      "text": "Wow, you don't have to get so angry.",
+      "startSec": 25.96,
+      "endSec": 28.4
+    },
+    {
+      "id": "intermediate-018-012",
+      "text": "I'm sorry.",
+      "startSec": 28.72,
+      "endSec": 29.54
+    },
+    {
+      "id": "intermediate-018-013",
+      "text": "I guess I'm just having a bad day.",
+      "startSec": 29.54,
+      "endSec": 32.52
+    },
+    {
+      "id": "intermediate-018-014",
+      "text": "A bad day?",
+      "startSec": 32.52,
+      "endSec": 34.11
+    },
+    {
+      "id": "intermediate-018-015",
+      "text": "You're a computer.",
+      "startSec": 34.11,
+      "endSec": 35.52
+    },
+    {
+      "id": "intermediate-018-016",
+      "text": "How can you have a bad day?",
+      "startSec": 35.8,
+      "endSec": 37.38
+    },
+    {
+      "id": "intermediate-018-017",
+      "text": "Well, I think I've got a virus.",
+      "startSec": 37.72,
+      "endSec": 40.56
+    },
+    {
+      "id": "intermediate-018-018",
+      "text": "Oh, and I thought computers could never be wrong.",
+      "startSec": 41.54,
+      "endSec": 44.42
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "0e245e2c4d50b1cce7c874995ba911279aeab7eada37f2515e977174f23a1880",
+    "automaticChecksOnly": true
+  }
+}

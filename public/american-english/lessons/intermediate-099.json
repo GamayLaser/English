@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-099",
+  "title": "中级 99 · Stop Swearing!（别说脏话了!）",
+  "category": "intermediate",
+  "lesson": 99,
+  "audioUrl": "/american-english/intermediate-099.mp3",
+  "duration": 54.23,
+  "content": "Lesson 99.\nStop Swearing.\nEverywhere in the world, you can hear people swearing or using foul language.\nEven when learning a second language, many people know how to swear before they can speak the language properly.\nIndeed, it is a disease.\nRecently in New Jersey, the government decided to do something about the problem.\nIt banned swearing.\nYou could face a $500 US dollar fine, including a three-month jail term for swearing.\nConsidering the trivial nature of the crime, the punishment seemed quite harsh to some.\nSome say the law infringes on their rights, but others say it is a good law because people in New Jersey have really stopped swearing so much.",
+  "cues": [
+    {
+      "id": "intermediate-099-001",
+      "text": "Lesson 99.",
+      "startSec": 4.02,
+      "endSec": 5.36
+    },
+    {
+      "id": "intermediate-099-002",
+      "text": "Stop Swearing.",
+      "startSec": 5.7,
+      "endSec": 6.84
+    },
+    {
+      "id": "intermediate-099-003",
+      "text": "Everywhere in the world, you can hear people swearing or using foul language.",
+      "startSec": 8.34,
+      "endSec": 13.36
+    },
+    {
+      "id": "intermediate-099-004",
+      "text": "Even when learning a second language, many people know how to swear before they can speak the language properly.",
+      "startSec": 13.82,
+      "endSec": 20.72
+    },
+    {
+      "id": "intermediate-099-005",
+      "text": "Indeed, it is a disease.",
+      "startSec": 21.06,
+      "endSec": 23.12
+    },
+    {
+      "id": "intermediate-099-006",
+      "text": "Recently in New Jersey, the government decided to do something about the problem.",
+      "startSec": 23.66,
+      "endSec": 28.64
+    },
+    {
+      "id": "intermediate-099-007",
+      "text": "It banned swearing.",
+      "startSec": 29.04,
+      "endSec": 30.36
+    },
+    {
+      "id": "intermediate-099-008",
+      "text": "You could face a $500 US dollar fine, including a three-month jail term for swearing.",
+      "startSec": 30.8,
+      "endSec": 36.8
+    },
+    {
+      "id": "intermediate-099-009",
+      "text": "Considering the trivial nature of the crime, the punishment seemed quite harsh to some.",
+      "startSec": 37.28,
+      "endSec": 42.44
+    },
+    {
+      "id": "intermediate-099-010",
+      "text": "Some say the law infringes on their rights, but others say it is a good law because people in New Jersey have really stopped swearing so much.",
+      "startSec": 42.96,
+      "endSec": 51.78
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "7fc657677d21af63a3cec853a9cadf1de1195fc87794ec2c68fde2bcdcbd7887",
+    "automaticChecksOnly": true
+  }
+}

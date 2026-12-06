@@ -1,0 +1,89 @@
+{
+  "id": "intermediate-037",
+  "title": "中级 37 · Garbage Could Mean Money（垃圾即黄金）",
+  "category": "intermediate",
+  "lesson": 37,
+  "audioUrl": "/american-english/intermediate-037.mp3",
+  "duration": 52.506,
+  "content": "Lesson 37.\nGarbage could mean money.\nFashion never ceases to surprise me.\nRecently, a fashion designer came up with another strange creation.\nHis idea comes straight from the garbage dump, so to speak.\nHe makes sweaters from used plastic bottles.\nWhat a weird sweater that's going to be.\nThis new kind of sweater will protect you from the rain and cold.\nThey will, therefore be especially attractive to outdoor people, such as fishermen, hunters, and mountain climbers.\nHowever, they're not cheap.\nThey sell at prices ranging from 100 US dollars to 150 US dollars.\nWhat a great idea for making money, don't you think?",
+  "cues": [
+    {
+      "id": "intermediate-037-001",
+      "text": "Lesson 37.",
+      "startSec": 3.72,
+      "endSec": 5.08
+    },
+    {
+      "id": "intermediate-037-002",
+      "text": "Garbage could mean money.",
+      "startSec": 5.52,
+      "endSec": 7.22
+    },
+    {
+      "id": "intermediate-037-003",
+      "text": "Fashion never ceases to surprise me.",
+      "startSec": 8.22,
+      "endSec": 10.62
+    },
+    {
+      "id": "intermediate-037-004",
+      "text": "Recently, a fashion designer came up with another strange creation.",
+      "startSec": 11.14,
+      "endSec": 15.3
+    },
+    {
+      "id": "intermediate-037-005",
+      "text": "His idea comes straight from the garbage dump, so to speak.",
+      "startSec": 15.76,
+      "endSec": 19.22
+    },
+    {
+      "id": "intermediate-037-006",
+      "text": "He makes sweaters from used plastic bottles.",
+      "startSec": 19.7,
+      "endSec": 22.64
+    },
+    {
+      "id": "intermediate-037-007",
+      "text": "What a weird sweater that's going to be.",
+      "startSec": 23.04,
+      "endSec": 25.36
+    },
+    {
+      "id": "intermediate-037-008",
+      "text": "This new kind of sweater will protect you from the rain and cold.",
+      "startSec": 25.9,
+      "endSec": 30.0
+    },
+    {
+      "id": "intermediate-037-009",
+      "text": "They will, therefore be especially attractive to outdoor people, such as fishermen, hunters, and mountain climbers.",
+      "startSec": 30.48,
+      "endSec": 38.06
+    },
+    {
+      "id": "intermediate-037-010",
+      "text": "However, they're not cheap.",
+      "startSec": 38.48,
+      "endSec": 40.36
+    },
+    {
+      "id": "intermediate-037-011",
+      "text": "They sell at prices ranging from 100 US dollars to 150 US dollars.",
+      "startSec": 40.6,
+      "endSec": 46.72
+    },
+    {
+      "id": "intermediate-037-012",
+      "text": "What a great idea for making money, don't you think?",
+      "startSec": 47.08,
+      "endSec": 50.2
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "1b708f30e146c5387be28bd94e54b5fe8513dac4c8c212e0e430146a8de6b972",
+    "automaticChecksOnly": true
+  }
+}

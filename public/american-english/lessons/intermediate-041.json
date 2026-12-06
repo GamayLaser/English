@@ -1,0 +1,47 @@
+{
+  "id": "intermediate-041",
+  "title": "中级 41 · Getting a Tan（晒黑）",
+  "category": "intermediate",
+  "lesson": 41,
+  "audioUrl": "/american-english/intermediate-041.mp3",
+  "duration": 56.869,
+  "content": "lesson 41 Getting a tan Both my brother and I are outgoing people He as well as I likes being in the sun It goes without saying therefore that we spend a lot of our free time at the beach We go there to relax\nas well as to keep fit to be frank though He no less than I enjoys looking at the beautiful scenery around the beach However, if you are anything like us, we have a piece of advice for you.\nDon't forget to rub a good amount of sunscreen lotion all over your body.\nNot only does it protect you from getting skin cancer, but it also helps to keep you nicely tanned.\nBoth my brother and I forgot to do that, and now we look like Afro-Americans rather than Chinese.",
+  "cues": [
+    {
+      "id": "intermediate-041-001",
+      "text": "lesson 41 Getting a tan Both my brother and I are outgoing people He as well as I likes being in the sun It goes without saying therefore that we spend a lot of our free time at the beach We go there to relax",
+      "startSec": 3.2,
+      "endSec": 21.01
+    },
+    {
+      "id": "intermediate-041-002",
+      "text": "as well as to keep fit to be frank though He no less than I enjoys looking at the beautiful scenery around the beach However, if you are anything like us, we have a piece of advice for you.",
+      "startSec": 21.01,
+      "endSec": 35.02
+    },
+    {
+      "id": "intermediate-041-003",
+      "text": "Don't forget to rub a good amount of sunscreen lotion all over your body.",
+      "startSec": 35.6,
+      "endSec": 40.18
+    },
+    {
+      "id": "intermediate-041-004",
+      "text": "Not only does it protect you from getting skin cancer, but it also helps to keep you nicely tanned.",
+      "startSec": 40.58,
+      "endSec": 46.96
+    },
+    {
+      "id": "intermediate-041-005",
+      "text": "Both my brother and I forgot to do that, and now we look like Afro-Americans rather than Chinese.",
+      "startSec": 47.4,
+      "endSec": 54.52
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "aa27361009f6fe640d538e37c969521818677ed1186aacbafaac7a6ddd8233a3",
+    "automaticChecksOnly": true
+  }
+}

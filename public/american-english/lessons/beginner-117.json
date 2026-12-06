@@ -1,0 +1,77 @@
+{
+  "id": "beginner-117",
+  "title": "初级 117 · Time Flies（光阴似箭）",
+  "category": "beginner",
+  "lesson": 117,
+  "audioUrl": "/american-english/beginner-117.mp3",
+  "duration": 32.418,
+  "content": "Lesson 117.\nTime flies.\nTime is precious.\nNobody can afford to waste time.\nOnce time has gone by, it will never return.\nYou can never turn the clock back.\nTime passes very quickly.\nIn fact, people say time flies.\nTime and tide wait for no man.\nWe should therefore make the best use of our time.",
+  "cues": [
+    {
+      "id": "beginner-117-001",
+      "text": "Lesson 117.",
+      "startSec": 1.7,
+      "endSec": 3.7
+    },
+    {
+      "id": "beginner-117-002",
+      "text": "Time flies.",
+      "startSec": 4.12,
+      "endSec": 5.52
+    },
+    {
+      "id": "beginner-117-003",
+      "text": "Time is precious.",
+      "startSec": 6.22,
+      "endSec": 7.44
+    },
+    {
+      "id": "beginner-117-004",
+      "text": "Nobody can afford to waste time.",
+      "startSec": 7.9,
+      "endSec": 10.08
+    },
+    {
+      "id": "beginner-117-005",
+      "text": "Once time has gone by, it will never return.",
+      "startSec": 10.64,
+      "endSec": 14.02
+    },
+    {
+      "id": "beginner-117-006",
+      "text": "You can never turn the clock back.",
+      "startSec": 14.62,
+      "endSec": 17.18
+    },
+    {
+      "id": "beginner-117-007",
+      "text": "Time passes very quickly.",
+      "startSec": 17.88,
+      "endSec": 19.56
+    },
+    {
+      "id": "beginner-117-008",
+      "text": "In fact, people say time flies.",
+      "startSec": 19.98,
+      "endSec": 22.98
+    },
+    {
+      "id": "beginner-117-009",
+      "text": "Time and tide wait for no man.",
+      "startSec": 23.62,
+      "endSec": 25.88
+    },
+    {
+      "id": "beginner-117-010",
+      "text": "We should therefore make the best use of our time.",
+      "startSec": 26.56,
+      "endSec": 30.08
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "b9b7b84b1638ded5621e0eb8bbfd5734acdbbf956df4c27936f27d219d4ee15d",
+    "automaticChecksOnly": true
+  }
+}

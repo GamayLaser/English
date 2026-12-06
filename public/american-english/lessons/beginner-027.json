@@ -1,0 +1,59 @@
+{
+  "id": "beginner-027",
+  "title": "初级 27 · Jack and His Dog（杰克和他的狗）",
+  "category": "beginner",
+  "lesson": 27,
+  "audioUrl": "/american-english/beginner-027.mp3",
+  "duration": 27.585,
+  "content": "Lesson 27.\nJack and his dog.\nJack seldom gets together with his friends.\nHe usually stays at home with his pet dog, Lecky.\nThey sometimes go for long walks in the park.\nAlthough Jack is often alone, he is never lonely.\nHe always tells his friends that a dog is man's best friend.",
+  "cues": [
+    {
+      "id": "beginner-027-001",
+      "text": "Lesson 27.",
+      "startSec": 1.28,
+      "endSec": 2.7
+    },
+    {
+      "id": "beginner-027-002",
+      "text": "Jack and his dog.",
+      "startSec": 3.04,
+      "endSec": 4.54
+    },
+    {
+      "id": "beginner-027-003",
+      "text": "Jack seldom gets together with his friends.",
+      "startSec": 6.88,
+      "endSec": 9.36
+    },
+    {
+      "id": "beginner-027-004",
+      "text": "He usually stays at home with his pet dog, Lecky.",
+      "startSec": 9.84,
+      "endSec": 13.32
+    },
+    {
+      "id": "beginner-027-005",
+      "text": "They sometimes go for long walks in the park.",
+      "startSec": 14.04,
+      "endSec": 16.92
+    },
+    {
+      "id": "beginner-027-006",
+      "text": "Although Jack is often alone, he is never lonely.",
+      "startSec": 17.74,
+      "endSec": 21.1
+    },
+    {
+      "id": "beginner-027-007",
+      "text": "He always tells his friends that a dog is man's best friend.",
+      "startSec": 21.48,
+      "endSec": 25.44
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "35b06ada58cf609a70c76362592160044b23b97dcb9366373e8465ed3b9769b5",
+    "automaticChecksOnly": true
+  }
+}

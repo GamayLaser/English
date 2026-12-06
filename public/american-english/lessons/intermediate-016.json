@@ -1,0 +1,131 @@
+{
+  "id": "intermediate-016",
+  "title": "中级 16 · Study or Flunk（用功读书或考试砸锅）",
+  "category": "intermediate",
+  "lesson": 16,
+  "audioUrl": "/american-english/intermediate-016.mp3",
+  "duration": 52.637,
+  "content": "Lesson 16.\nStudy or flunk.\nKim bumps into her classmate pack What's the matter pack you look depressed.\nDid someone just die or what?\nWell someone is going to soon.\nOh my god!\nReally?\nWho is it?\nMe?\nI flunked the exam and my dad's going to kill me.\nHow come you flunked?\nI thought you did everything the fortune-teller told you to do.\nI thought so too.\nI was sure of passing.\nThat's why I went to see him this morning.\nWell, what did he say?\nHe said I flunked because I did everything very well except that I forgot one thing.\nWhat's that?\nI didn't study.",
+  "cues": [
+    {
+      "id": "intermediate-016-001",
+      "text": "Lesson 16.",
+      "startSec": 3.42,
+      "endSec": 4.64
+    },
+    {
+      "id": "intermediate-016-002",
+      "text": "Study or flunk.",
+      "startSec": 5.12,
+      "endSec": 6.56
+    },
+    {
+      "id": "intermediate-016-003",
+      "text": "Kim bumps into her classmate pack What's the matter pack you look depressed.",
+      "startSec": 7.76,
+      "endSec": 14.62
+    },
+    {
+      "id": "intermediate-016-004",
+      "text": "Did someone just die or what?",
+      "startSec": 14.86,
+      "endSec": 16.88
+    },
+    {
+      "id": "intermediate-016-005",
+      "text": "Well someone is going to soon.",
+      "startSec": 17.54,
+      "endSec": 19.96
+    },
+    {
+      "id": "intermediate-016-006",
+      "text": "Oh my god!",
+      "startSec": 20.34,
+      "endSec": 21.4
+    },
+    {
+      "id": "intermediate-016-007",
+      "text": "Really?",
+      "startSec": 21.54,
+      "endSec": 22.16
+    },
+    {
+      "id": "intermediate-016-008",
+      "text": "Who is it?",
+      "startSec": 22.32,
+      "endSec": 23.18
+    },
+    {
+      "id": "intermediate-016-009",
+      "text": "Me?",
+      "startSec": 23.48,
+      "endSec": 23.88
+    },
+    {
+      "id": "intermediate-016-010",
+      "text": "I flunked the exam and my dad's going to kill me.",
+      "startSec": 24.5,
+      "endSec": 27.6
+    },
+    {
+      "id": "intermediate-016-011",
+      "text": "How come you flunked?",
+      "startSec": 27.94,
+      "endSec": 29.26
+    },
+    {
+      "id": "intermediate-016-012",
+      "text": "I thought you did everything the fortune-teller told you to do.",
+      "startSec": 29.76,
+      "endSec": 33.18
+    },
+    {
+      "id": "intermediate-016-013",
+      "text": "I thought so too.",
+      "startSec": 33.96,
+      "endSec": 35.16
+    },
+    {
+      "id": "intermediate-016-014",
+      "text": "I was sure of passing.",
+      "startSec": 35.62,
+      "endSec": 37.1
+    },
+    {
+      "id": "intermediate-016-015",
+      "text": "That's why I went to see him this morning.",
+      "startSec": 37.46,
+      "endSec": 39.66
+    },
+    {
+      "id": "intermediate-016-016",
+      "text": "Well, what did he say?",
+      "startSec": 39.82,
+      "endSec": 41.5
+    },
+    {
+      "id": "intermediate-016-017",
+      "text": "He said I flunked because I did everything very well except that I forgot one thing.",
+      "startSec": 42.14,
+      "endSec": 47.84
+    },
+    {
+      "id": "intermediate-016-018",
+      "text": "What's that?",
+      "startSec": 47.96,
+      "endSec": 48.84
+    },
+    {
+      "id": "intermediate-016-019",
+      "text": "I didn't study.",
+      "startSec": 49.42,
+      "endSec": 50.46
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "c60bb55164532cf7daec698010c30c69fb1e5a167b78ab4801b35ded13169dc9",
+    "automaticChecksOnly": true
+  }
+}

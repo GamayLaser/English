@@ -1,0 +1,125 @@
+{
+  "id": "intermediate-064",
+  "title": "中级 64 · Speaking the Same Language（说同样的语言）",
+  "category": "intermediate",
+  "lesson": 64,
+  "audioUrl": "/american-english/intermediate-064.mp3",
+  "duration": 47.073,
+  "content": "Lesson 64.\nSpeaking the same language.\nSally is talking with her friend Don.\nTell me, Don, how come you're from Spain but you can't speak Spanish very well?\nIt's not my mother tongue.\nMy father is Spanish and my mother is American.\nWe usually speak English at home.\nOh, I see.\nYour Spanish is probably better than mine.\nYes, but you speak English more fluently than I.\nHow come?\nAren't you American?\nYes, but my mother is Spanish.\nDon't tell me.\nThat's right.\nWe usually speak Spanish at home.\nIt doesn't matter as long as we can communicate.\nThat's true.",
+  "cues": [
+    {
+      "id": "intermediate-064-001",
+      "text": "Lesson 64.",
+      "startSec": 3.52,
+      "endSec": 4.9
+    },
+    {
+      "id": "intermediate-064-002",
+      "text": "Speaking the same language.",
+      "startSec": 5.32,
+      "endSec": 7.14
+    },
+    {
+      "id": "intermediate-064-003",
+      "text": "Sally is talking with her friend Don.",
+      "startSec": 8.62,
+      "endSec": 10.9
+    },
+    {
+      "id": "intermediate-064-004",
+      "text": "Tell me, Don, how come you're from Spain but you can't speak Spanish very well?",
+      "startSec": 11.8,
+      "endSec": 17.08
+    },
+    {
+      "id": "intermediate-064-005",
+      "text": "It's not my mother tongue.",
+      "startSec": 17.88,
+      "endSec": 19.38
+    },
+    {
+      "id": "intermediate-064-006",
+      "text": "My father is Spanish and my mother is American.",
+      "startSec": 19.7,
+      "endSec": 22.44
+    },
+    {
+      "id": "intermediate-064-007",
+      "text": "We usually speak English at home.",
+      "startSec": 22.72,
+      "endSec": 24.52
+    },
+    {
+      "id": "intermediate-064-008",
+      "text": "Oh, I see.",
+      "startSec": 24.9,
+      "endSec": 26.04
+    },
+    {
+      "id": "intermediate-064-009",
+      "text": "Your Spanish is probably better than mine.",
+      "startSec": 26.44,
+      "endSec": 28.82
+    },
+    {
+      "id": "intermediate-064-010",
+      "text": "Yes, but you speak English more fluently than I.",
+      "startSec": 28.98,
+      "endSec": 31.97
+    },
+    {
+      "id": "intermediate-064-011",
+      "text": "How come?",
+      "startSec": 31.97,
+      "endSec": 33.3
+    },
+    {
+      "id": "intermediate-064-012",
+      "text": "Aren't you American?",
+      "startSec": 33.56,
+      "endSec": 34.56
+    },
+    {
+      "id": "intermediate-064-013",
+      "text": "Yes, but my mother is Spanish.",
+      "startSec": 34.74,
+      "endSec": 36.98
+    },
+    {
+      "id": "intermediate-064-014",
+      "text": "Don't tell me.",
+      "startSec": 37.24,
+      "endSec": 38.32
+    },
+    {
+      "id": "intermediate-064-015",
+      "text": "That's right.",
+      "startSec": 38.32,
+      "endSec": 39.24
+    },
+    {
+      "id": "intermediate-064-016",
+      "text": "We usually speak Spanish at home.",
+      "startSec": 39.34,
+      "endSec": 41.54
+    },
+    {
+      "id": "intermediate-064-017",
+      "text": "It doesn't matter as long as we can communicate.",
+      "startSec": 41.98,
+      "endSec": 44.66
+    },
+    {
+      "id": "intermediate-064-018",
+      "text": "That's true.",
+      "startSec": 44.96,
+      "endSec": 45.9
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "d4d16d957f2cb7bbb1d9e2ff187d5950a0d29bf7fd59ceb31fe7c82f435a968f",
+    "automaticChecksOnly": true
+  }
+}

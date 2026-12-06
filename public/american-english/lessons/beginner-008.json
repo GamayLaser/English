@@ -1,0 +1,71 @@
+{
+  "id": "beginner-008",
+  "title": "初级 8 · Do You Speak Spanish?（你会说西班牙语吗？）",
+  "category": "beginner",
+  "lesson": 8,
+  "audioUrl": "/american-english/beginner-008.mp3",
+  "duration": 20.924,
+  "content": "Lesson 8.\nDo you speak Spanish?\nDo you speak Spanish?\nNo, I don't.\nDoes he speak Spanish?\nYes, he does.\nIs he from Spain?\nNo, he isn't.\nHe's from Mexico.",
+  "cues": [
+    {
+      "id": "beginner-008-001",
+      "text": "Lesson 8.",
+      "startSec": 1.13,
+      "endSec": 2.55
+    },
+    {
+      "id": "beginner-008-002",
+      "text": "Do you speak Spanish?",
+      "startSec": 2.98,
+      "endSec": 4.76
+    },
+    {
+      "id": "beginner-008-003",
+      "text": "Do you speak Spanish?",
+      "startSec": 6.06,
+      "endSec": 7.6
+    },
+    {
+      "id": "beginner-008-004",
+      "text": "No, I don't.",
+      "startSec": 8.02,
+      "endSec": 8.98
+    },
+    {
+      "id": "beginner-008-005",
+      "text": "Does he speak Spanish?",
+      "startSec": 10.02,
+      "endSec": 11.66
+    },
+    {
+      "id": "beginner-008-006",
+      "text": "Yes, he does.",
+      "startSec": 12.08,
+      "endSec": 13.16
+    },
+    {
+      "id": "beginner-008-007",
+      "text": "Is he from Spain?",
+      "startSec": 14.14,
+      "endSec": 15.38
+    },
+    {
+      "id": "beginner-008-008",
+      "text": "No, he isn't.",
+      "startSec": 15.88,
+      "endSec": 17.02
+    },
+    {
+      "id": "beginner-008-009",
+      "text": "He's from Mexico.",
+      "startSec": 17.2,
+      "endSec": 18.72
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "468644aba51fb84d94bea47f09caed89ea392f5388ed04c660f63d32d2f112bd",
+    "automaticChecksOnly": true
+  }
+}

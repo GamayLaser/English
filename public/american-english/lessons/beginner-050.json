@@ -1,0 +1,83 @@
+{
+  "id": "beginner-050",
+  "title": "初级 50 · You're Sally, Aren't You?（你是萨莉，对不对？）",
+  "category": "beginner",
+  "lesson": 50,
+  "audioUrl": "/american-english/beginner-050.mp3",
+  "duration": 22.439,
+  "content": "Lesson 50.\nYou're Sally, aren't you?\nExcuse me.\nYou're Sally, aren't you?\nYes.\nHi, I'm George.\nYou remember me, don't you?\nNo.\nWe met at Bill's party.\nNow I remember.\nNice to see you again.",
+  "cues": [
+    {
+      "id": "beginner-050-001",
+      "text": "Lesson 50.",
+      "startSec": 1.36,
+      "endSec": 2.5
+    },
+    {
+      "id": "beginner-050-002",
+      "text": "You're Sally, aren't you?",
+      "startSec": 3.24,
+      "endSec": 4.78
+    },
+    {
+      "id": "beginner-050-003",
+      "text": "Excuse me.",
+      "startSec": 5.96,
+      "endSec": 6.82
+    },
+    {
+      "id": "beginner-050-004",
+      "text": "You're Sally, aren't you?",
+      "startSec": 7.36,
+      "endSec": 8.96
+    },
+    {
+      "id": "beginner-050-005",
+      "text": "Yes.",
+      "startSec": 9.08,
+      "endSec": 9.62
+    },
+    {
+      "id": "beginner-050-006",
+      "text": "Hi, I'm George.",
+      "startSec": 10.12,
+      "endSec": 11.9
+    },
+    {
+      "id": "beginner-050-007",
+      "text": "You remember me, don't you?",
+      "startSec": 12.3,
+      "endSec": 13.74
+    },
+    {
+      "id": "beginner-050-008",
+      "text": "No.",
+      "startSec": 14.08,
+      "endSec": 14.5
+    },
+    {
+      "id": "beginner-050-009",
+      "text": "We met at Bill's party.",
+      "startSec": 15.06,
+      "endSec": 16.64
+    },
+    {
+      "id": "beginner-050-010",
+      "text": "Now I remember.",
+      "startSec": 16.9,
+      "endSec": 18.26
+    },
+    {
+      "id": "beginner-050-011",
+      "text": "Nice to see you again.",
+      "startSec": 18.54,
+      "endSec": 20.12
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "9a4731184758c112ec704d81a031fb516a204090d3ed5ccc9b3009c9a05fc45a",
+    "automaticChecksOnly": true
+  }
+}

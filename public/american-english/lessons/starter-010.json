@@ -1,0 +1,125 @@
+{
+  "id": "starter-010",
+  "title": "入门 10 · Telephone Conversation II（电话会话（二））",
+  "category": "starter",
+  "lesson": 10,
+  "audioUrl": "/american-english/starter-010.mp3",
+  "duration": 58.906,
+  "content": "Lesson 10, Telephone Conversation 2, Part A.\nHello, Dr. Chen's Clinic.\nMay I help you?\nYes, please.\nI'd like to make an appointment to see Dr. Chen.\nWhat's your name, please?\nMy name is Mickey Chen.\nIs four o'clock in the afternoon okay?\nThat's fine.\nThank you.\nPart B.\nI would like to make a long-distance call to California, please.\nPerson to person or station to station?\nStation to station.\nWhat's the number, please?\nArea code 415-789-0277.\nOne moment, please.\nThank you.",
+  "cues": [
+    {
+      "id": "starter-010-001",
+      "text": "Lesson 10, Telephone Conversation 2, Part A.",
+      "startSec": 1.29,
+      "endSec": 6.51
+    },
+    {
+      "id": "starter-010-002",
+      "text": "Hello, Dr. Chen's Clinic.",
+      "startSec": 9.46,
+      "endSec": 11.48
+    },
+    {
+      "id": "starter-010-003",
+      "text": "May I help you?",
+      "startSec": 11.68,
+      "endSec": 12.82
+    },
+    {
+      "id": "starter-010-004",
+      "text": "Yes, please.",
+      "startSec": 13.2,
+      "endSec": 13.98
+    },
+    {
+      "id": "starter-010-005",
+      "text": "I'd like to make an appointment to see Dr. Chen.",
+      "startSec": 14.3,
+      "endSec": 17.12
+    },
+    {
+      "id": "starter-010-006",
+      "text": "What's your name, please?",
+      "startSec": 17.48,
+      "endSec": 18.74
+    },
+    {
+      "id": "starter-010-007",
+      "text": "My name is Mickey Chen.",
+      "startSec": 19.08,
+      "endSec": 20.7
+    },
+    {
+      "id": "starter-010-008",
+      "text": "Is four o'clock in the afternoon okay?",
+      "startSec": 21.32,
+      "endSec": 24.14
+    },
+    {
+      "id": "starter-010-009",
+      "text": "That's fine.",
+      "startSec": 24.3,
+      "endSec": 25.16
+    },
+    {
+      "id": "starter-010-010",
+      "text": "Thank you.",
+      "startSec": 25.18,
+      "endSec": 25.74
+    },
+    {
+      "id": "starter-010-011",
+      "text": "Part B.",
+      "startSec": 28.74,
+      "endSec": 30.04
+    },
+    {
+      "id": "starter-010-012",
+      "text": "I would like to make a long-distance call to California, please.",
+      "startSec": 37.58,
+      "endSec": 41.435
+    },
+    {
+      "id": "starter-010-013",
+      "text": "Person to person or station to station?",
+      "startSec": 41.435,
+      "endSec": 44.79
+    },
+    {
+      "id": "starter-010-014",
+      "text": "Station to station.",
+      "startSec": 45.06,
+      "endSec": 46.4
+    },
+    {
+      "id": "starter-010-015",
+      "text": "What's the number, please?",
+      "startSec": 46.84,
+      "endSec": 48.28
+    },
+    {
+      "id": "starter-010-016",
+      "text": "Area code 415-789-0277.",
+      "startSec": 48.82,
+      "endSec": 54.46
+    },
+    {
+      "id": "starter-010-017",
+      "text": "One moment, please.",
+      "startSec": 54.9,
+      "endSec": 56.08
+    },
+    {
+      "id": "starter-010-018",
+      "text": "Thank you.",
+      "startSec": 56.22,
+      "endSec": 56.78
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "3c9a33d66a5e88d40dd42301f8657eb9c6be638c36aa5ad42b5972c8a73478df",
+    "automaticChecksOnly": true
+  }
+}

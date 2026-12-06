@@ -1,0 +1,83 @@
+{
+  "id": "intermediate-141",
+  "title": "中级 141 · Men or Monkeys（人或猴子）",
+  "category": "intermediate",
+  "lesson": 141,
+  "audioUrl": "/american-english/intermediate-141.mp3",
+  "duration": 68.389,
+  "content": "Lesson 141.\nMen or Monkeys No matter what anybody says, there's no telling how man came into existence.\nBut some people insist that through evolution, human beings came from apes.\nA recent incident seems to support such a suggestion.\nA three-year-old boy fell from a height of 18 feet into an area where gorillas were kept in a zoo.\nOn seeing this, a 150-pound gorilla came to his rescue.\nTo everyone's astonishment, it picked up the boy, cradled him in its arms, and brought him to the zookeepers.\nWhile zoo-goers screamed in horror, the gorilla showed maternal behavior and even protected the child from other gorillas.\nThe boy survived, and the gorilla was given an award.\nThis incident had many people asking, could it be that humans do have a special bond with apes?\nWhatever the answer may be, there's no denying the resemblance between men and monkeys.",
+  "cues": [
+    {
+      "id": "intermediate-141-001",
+      "text": "Lesson 141.",
+      "startSec": 3.64,
+      "endSec": 5.14
+    },
+    {
+      "id": "intermediate-141-002",
+      "text": "Men or Monkeys No matter what anybody says, there's no telling how man came into existence.",
+      "startSec": 5.34,
+      "endSec": 12.72
+    },
+    {
+      "id": "intermediate-141-003",
+      "text": "But some people insist that through evolution, human beings came from apes.",
+      "startSec": 13.18,
+      "endSec": 18.12
+    },
+    {
+      "id": "intermediate-141-004",
+      "text": "A recent incident seems to support such a suggestion.",
+      "startSec": 18.76,
+      "endSec": 22.18
+    },
+    {
+      "id": "intermediate-141-005",
+      "text": "A three-year-old boy fell from a height of 18 feet into an area where gorillas were kept in a zoo.",
+      "startSec": 23.42,
+      "endSec": 29.78
+    },
+    {
+      "id": "intermediate-141-006",
+      "text": "On seeing this, a 150-pound gorilla came to his rescue.",
+      "startSec": 30.62,
+      "endSec": 35.02
+    },
+    {
+      "id": "intermediate-141-007",
+      "text": "To everyone's astonishment, it picked up the boy, cradled him in its arms, and brought him to the zookeepers.",
+      "startSec": 35.6,
+      "endSec": 42.4
+    },
+    {
+      "id": "intermediate-141-008",
+      "text": "While zoo-goers screamed in horror, the gorilla showed maternal behavior and even protected the child from other gorillas.",
+      "startSec": 43.7,
+      "endSec": 51.42
+    },
+    {
+      "id": "intermediate-141-009",
+      "text": "The boy survived, and the gorilla was given an award.",
+      "startSec": 52.06,
+      "endSec": 55.4
+    },
+    {
+      "id": "intermediate-141-010",
+      "text": "This incident had many people asking, could it be that humans do have a special bond with apes?",
+      "startSec": 55.86,
+      "endSec": 62.06
+    },
+    {
+      "id": "intermediate-141-011",
+      "text": "Whatever the answer may be, there's no denying the resemblance between men and monkeys.",
+      "startSec": 62.6,
+      "endSec": 68.22
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "227f8ed4fe1ebfb6df0482c183d6d5c7d340f7865e82d510357523a702eb824e",
+    "automaticChecksOnly": true
+  }
+}

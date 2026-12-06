@@ -1,0 +1,113 @@
+{
+  "id": "intermediate-144",
+  "title": "中级 144 · Go for It（事必躬亲）",
+  "category": "intermediate",
+  "lesson": 144,
+  "audioUrl": "/american-english/intermediate-144.mp3",
+  "duration": 44.33,
+  "content": "Lesson 144.\nGo for it.\nVicki is talking to her teacher about her English.\nHow can I improve my English, sir?\nWell, the more you read, the better you'll write.\nAnd what about my spoken English?\nPractice makes perfect.\nSpeak English whenever you have the chance.\nBut I don't get many opportunities to speak English.\nRemember, you'll have to create opportunities yourself.\nWhat do you mean by that?\nYou can't sit on your behind and hope that good things will come to you.\nYou've got to go for it.\nI see what you mean.\nGood.\nNow go and put what you have learnt into practice.",
+  "cues": [
+    {
+      "id": "intermediate-144-001",
+      "text": "Lesson 144.",
+      "startSec": 3.9,
+      "endSec": 5.28
+    },
+    {
+      "id": "intermediate-144-002",
+      "text": "Go for it.",
+      "startSec": 5.54,
+      "endSec": 6.42
+    },
+    {
+      "id": "intermediate-144-003",
+      "text": "Vicki is talking to her teacher about her English.",
+      "startSec": 7.14,
+      "endSec": 10.18
+    },
+    {
+      "id": "intermediate-144-004",
+      "text": "How can I improve my English, sir?",
+      "startSec": 11.52,
+      "endSec": 13.68
+    },
+    {
+      "id": "intermediate-144-005",
+      "text": "Well, the more you read, the better you'll write.",
+      "startSec": 14.08,
+      "endSec": 16.96
+    },
+    {
+      "id": "intermediate-144-006",
+      "text": "And what about my spoken English?",
+      "startSec": 17.18,
+      "endSec": 19.22
+    },
+    {
+      "id": "intermediate-144-007",
+      "text": "Practice makes perfect.",
+      "startSec": 19.68,
+      "endSec": 21.16
+    },
+    {
+      "id": "intermediate-144-008",
+      "text": "Speak English whenever you have the chance.",
+      "startSec": 21.66,
+      "endSec": 23.88
+    },
+    {
+      "id": "intermediate-144-009",
+      "text": "But I don't get many opportunities to speak English.",
+      "startSec": 24.14,
+      "endSec": 27.44
+    },
+    {
+      "id": "intermediate-144-010",
+      "text": "Remember, you'll have to create opportunities yourself.",
+      "startSec": 27.88,
+      "endSec": 31.34
+    },
+    {
+      "id": "intermediate-144-011",
+      "text": "What do you mean by that?",
+      "startSec": 31.6,
+      "endSec": 32.91
+    },
+    {
+      "id": "intermediate-144-012",
+      "text": "You can't sit on your behind and hope that good things will come to you.",
+      "startSec": 32.91,
+      "endSec": 37.1
+    },
+    {
+      "id": "intermediate-144-013",
+      "text": "You've got to go for it.",
+      "startSec": 37.22,
+      "endSec": 38.66
+    },
+    {
+      "id": "intermediate-144-014",
+      "text": "I see what you mean.",
+      "startSec": 38.84,
+      "endSec": 40.1
+    },
+    {
+      "id": "intermediate-144-015",
+      "text": "Good.",
+      "startSec": 40.34,
+      "endSec": 40.78
+    },
+    {
+      "id": "intermediate-144-016",
+      "text": "Now go and put what you have learnt into practice.",
+      "startSec": 40.98,
+      "endSec": 44.1
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "ffa3a16e6f71208357fe613aa1376233a224d29e308e2be52a2373294fb762d2",
+    "automaticChecksOnly": true
+  }
+}

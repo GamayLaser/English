@@ -1,0 +1,65 @@
+{
+  "id": "intermediate-063",
+  "title": "中级 63 · The Dying Languages（消亡的语言）",
+  "category": "intermediate",
+  "lesson": 63,
+  "audioUrl": "/american-english/intermediate-063.mp3",
+  "duration": 50.077,
+  "content": "LESSON 63.\nTHE DYING LANGUAGES Today, more people than ever before are speaking to each other through satellite television, cellular telephones, and computers.\nThis means that people from different parts of the world need to be able to communicate in the same language.\nThat language happens to be English.\nBecause of this, experts have predicted that more than half of the world's 6,000 languages may die out in the next century.\nAlready almost all Californian Native American languages are in danger of extinction.\nThey are being swallowed up by English and other languages.\nIt is a pity, but that is one of the prices of modernization.",
+  "cues": [
+    {
+      "id": "intermediate-063-001",
+      "text": "LESSON 63.",
+      "startSec": 3.3,
+      "endSec": 4.7
+    },
+    {
+      "id": "intermediate-063-002",
+      "text": "THE DYING LANGUAGES Today, more people than ever before are speaking to each other through satellite television, cellular telephones, and computers.",
+      "startSec": 5.12,
+      "endSec": 16.06
+    },
+    {
+      "id": "intermediate-063-003",
+      "text": "This means that people from different parts of the world need to be able to communicate in the same language.",
+      "startSec": 16.66,
+      "endSec": 22.5
+    },
+    {
+      "id": "intermediate-063-004",
+      "text": "That language happens to be English.",
+      "startSec": 22.86,
+      "endSec": 24.98
+    },
+    {
+      "id": "intermediate-063-005",
+      "text": "Because of this, experts have predicted that more than half of the world's 6,000 languages may die out in the next century.",
+      "startSec": 25.8,
+      "endSec": 33.4
+    },
+    {
+      "id": "intermediate-063-006",
+      "text": "Already almost all Californian Native American languages are in danger of extinction.",
+      "startSec": 34.08,
+      "endSec": 39.1
+    },
+    {
+      "id": "intermediate-063-007",
+      "text": "They are being swallowed up by English and other languages.",
+      "startSec": 39.76,
+      "endSec": 42.82
+    },
+    {
+      "id": "intermediate-063-008",
+      "text": "It is a pity, but that is one of the prices of modernization.",
+      "startSec": 43.52,
+      "endSec": 47.38
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "066596e1366f5a281539d9d0916f2eafe2a71f10d88bf0630d377d34894437b6",
+    "automaticChecksOnly": true
+  }
+}

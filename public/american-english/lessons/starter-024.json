@@ -1,0 +1,167 @@
+{
+  "id": "starter-024",
+  "title": "入门 24 · At the Airport II（在机场（二））",
+  "category": "starter",
+  "lesson": 24,
+  "audioUrl": "/american-english/starter-024.mp3",
+  "duration": 54.387,
+  "content": "Lesson 24.\nAt the Airport II.\nPart A.\nPlease fill out these tags and attach them to your suitcases.\nThen put them on the scale.\nOkay.\nI'm afraid your luggage is overweight.\nYou'll have to pay an excess baggage charge.\nHow much will that be?\nLet me see.\nTen US dollars.\nThat's not too bad.\nPart B.\nHere are your tickets.\nThe baggage claim stubs are attached to them.\nThank you.\nAnd here is your boarding pass.\nYou board at gate 12.\nOkay.\nIs that all?\nNo.\nPlease wait here till your luggage goes through the x-ray machine.\nOkay.\nHave a nice flight.\nThank you.",
+  "cues": [
+    {
+      "id": "starter-024-001",
+      "text": "Lesson 24.",
+      "startSec": 1.48,
+      "endSec": 2.82
+    },
+    {
+      "id": "starter-024-002",
+      "text": "At the Airport II.",
+      "startSec": 3.38,
+      "endSec": 5.12
+    },
+    {
+      "id": "starter-024-003",
+      "text": "Part A.",
+      "startSec": 6.18,
+      "endSec": 6.94
+    },
+    {
+      "id": "starter-024-004",
+      "text": "Please fill out these tags and attach them to your suitcases.",
+      "startSec": 8.54,
+      "endSec": 12.68
+    },
+    {
+      "id": "starter-024-005",
+      "text": "Then put them on the scale.",
+      "startSec": 13.2,
+      "endSec": 14.82
+    },
+    {
+      "id": "starter-024-006",
+      "text": "Okay.",
+      "startSec": 15.06,
+      "endSec": 15.62
+    },
+    {
+      "id": "starter-024-007",
+      "text": "I'm afraid your luggage is overweight.",
+      "startSec": 16.66,
+      "endSec": 18.88
+    },
+    {
+      "id": "starter-024-008",
+      "text": "You'll have to pay an excess baggage charge.",
+      "startSec": 19.18,
+      "endSec": 21.96
+    },
+    {
+      "id": "starter-024-009",
+      "text": "How much will that be?",
+      "startSec": 22.76,
+      "endSec": 24.14
+    },
+    {
+      "id": "starter-024-010",
+      "text": "Let me see.",
+      "startSec": 24.86,
+      "endSec": 25.9
+    },
+    {
+      "id": "starter-024-011",
+      "text": "Ten US dollars.",
+      "startSec": 26.76,
+      "endSec": 28.06
+    },
+    {
+      "id": "starter-024-012",
+      "text": "That's not too bad.",
+      "startSec": 28.22,
+      "endSec": 29.6
+    },
+    {
+      "id": "starter-024-013",
+      "text": "Part B.",
+      "startSec": 31.16,
+      "endSec": 31.78
+    },
+    {
+      "id": "starter-024-014",
+      "text": "Here are your tickets.",
+      "startSec": 32.7,
+      "endSec": 33.8
+    },
+    {
+      "id": "starter-024-015",
+      "text": "The baggage claim stubs are attached to them.",
+      "startSec": 34.26,
+      "endSec": 36.66
+    },
+    {
+      "id": "starter-024-016",
+      "text": "Thank you.",
+      "startSec": 36.74,
+      "endSec": 37.42
+    },
+    {
+      "id": "starter-024-017",
+      "text": "And here is your boarding pass.",
+      "startSec": 37.9,
+      "endSec": 39.7
+    },
+    {
+      "id": "starter-024-018",
+      "text": "You board at gate 12.",
+      "startSec": 40.68,
+      "endSec": 42.4
+    },
+    {
+      "id": "starter-024-019",
+      "text": "Okay.",
+      "startSec": 42.74,
+      "endSec": 43.32
+    },
+    {
+      "id": "starter-024-020",
+      "text": "Is that all?",
+      "startSec": 43.66,
+      "endSec": 44.52
+    },
+    {
+      "id": "starter-024-021",
+      "text": "No.",
+      "startSec": 44.82,
+      "endSec": 45.2
+    },
+    {
+      "id": "starter-024-022",
+      "text": "Please wait here till your luggage goes through the x-ray machine.",
+      "startSec": 45.5,
+      "endSec": 48.94
+    },
+    {
+      "id": "starter-024-023",
+      "text": "Okay.",
+      "startSec": 49.3,
+      "endSec": 49.88
+    },
+    {
+      "id": "starter-024-024",
+      "text": "Have a nice flight.",
+      "startSec": 50.14,
+      "endSec": 51.16
+    },
+    {
+      "id": "starter-024-025",
+      "text": "Thank you.",
+      "startSec": 51.32,
+      "endSec": 52.04
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "0ad73d544ce7f0d82ac77a17ea4fec6cb41ac8f5863b4d7e24631d6c992e5793",
+    "automaticChecksOnly": true
+  }
+}

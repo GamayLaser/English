@@ -1,0 +1,77 @@
+{
+  "id": "beginner-009",
+  "title": "初级 9 · A Busy Family（忙碌的家庭）",
+  "category": "beginner",
+  "lesson": 9,
+  "audioUrl": "/american-english/beginner-009.mp3",
+  "duration": 26.384,
+  "content": "Lesson 9.\nA Busy Family It's a busy day at the Wongs' house.\nMr. Wong is fixing his bike.\nMrs. Wong is writing a letter.\nTina is reading a book.\nTony is exercising.\nEven the dog is busy.\nIt's chasing a cat.\nThe cat is running for its life.\nThe Wongs are busy but they're having fun.",
+  "cues": [
+    {
+      "id": "beginner-009-001",
+      "text": "Lesson 9.",
+      "startSec": 1.42,
+      "endSec": 2.48
+    },
+    {
+      "id": "beginner-009-002",
+      "text": "A Busy Family It's a busy day at the Wongs' house.",
+      "startSec": 2.76,
+      "endSec": 7.2
+    },
+    {
+      "id": "beginner-009-003",
+      "text": "Mr. Wong is fixing his bike.",
+      "startSec": 7.54,
+      "endSec": 9.62
+    },
+    {
+      "id": "beginner-009-004",
+      "text": "Mrs. Wong is writing a letter.",
+      "startSec": 10.02,
+      "endSec": 12.08
+    },
+    {
+      "id": "beginner-009-005",
+      "text": "Tina is reading a book.",
+      "startSec": 12.48,
+      "endSec": 14.06
+    },
+    {
+      "id": "beginner-009-006",
+      "text": "Tony is exercising.",
+      "startSec": 14.58,
+      "endSec": 16.44
+    },
+    {
+      "id": "beginner-009-007",
+      "text": "Even the dog is busy.",
+      "startSec": 17.12,
+      "endSec": 18.8
+    },
+    {
+      "id": "beginner-009-008",
+      "text": "It's chasing a cat.",
+      "startSec": 19.1,
+      "endSec": 20.42
+    },
+    {
+      "id": "beginner-009-009",
+      "text": "The cat is running for its life.",
+      "startSec": 20.76,
+      "endSec": 22.98
+    },
+    {
+      "id": "beginner-009-010",
+      "text": "The Wongs are busy but they're having fun.",
+      "startSec": 23.54,
+      "endSec": 26.3
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "cf49a710f7d1021a1b13c6051576c611caba25291ea73fc958d5e286b1defe19",
+    "automaticChecksOnly": true
+  }
+}

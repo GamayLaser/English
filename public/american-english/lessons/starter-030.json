@@ -1,0 +1,137 @@
+{
+  "id": "starter-030",
+  "title": "入门 30 · Emergency Calls（紧急电话）",
+  "category": "starter",
+  "lesson": 30,
+  "audioUrl": "/american-english/starter-030.mp3",
+  "duration": 43.781,
+  "content": "Lesson 30.\nEmergency calls.\nPart A.\nThis is an emergency call.\nGet an ambulance here right away.\nWhere are you calling from?\nI'm at number 10 Jung Hwa Road.\nWhat's the problem?\nA taxi ran into a truck.\nPart B.\nFire!\nThere's a fire!\nCome quick!\nWhere's the fire?\nAt number 7 Kai Fung Street.\nWhat's burning?\nMy restaurant is on fire!\nHow did it happen?\nA gas tank exploded!\nWe'll be right there!",
+  "cues": [
+    {
+      "id": "starter-030-001",
+      "text": "Lesson 30.",
+      "startSec": 1.74,
+      "endSec": 2.76
+    },
+    {
+      "id": "starter-030-002",
+      "text": "Emergency calls.",
+      "startSec": 2.98,
+      "endSec": 4.3
+    },
+    {
+      "id": "starter-030-003",
+      "text": "Part A.",
+      "startSec": 4.54,
+      "endSec": 5.26
+    },
+    {
+      "id": "starter-030-004",
+      "text": "This is an emergency call.",
+      "startSec": 8.0,
+      "endSec": 9.72
+    },
+    {
+      "id": "starter-030-005",
+      "text": "Get an ambulance here right away.",
+      "startSec": 9.96,
+      "endSec": 12.52
+    },
+    {
+      "id": "starter-030-006",
+      "text": "Where are you calling from?",
+      "startSec": 12.98,
+      "endSec": 14.4
+    },
+    {
+      "id": "starter-030-007",
+      "text": "I'm at number 10 Jung Hwa Road.",
+      "startSec": 14.76,
+      "endSec": 17.32
+    },
+    {
+      "id": "starter-030-008",
+      "text": "What's the problem?",
+      "startSec": 17.92,
+      "endSec": 19.12
+    },
+    {
+      "id": "starter-030-009",
+      "text": "A taxi ran into a truck.",
+      "startSec": 19.34,
+      "endSec": 21.36
+    },
+    {
+      "id": "starter-030-010",
+      "text": "Part B.",
+      "startSec": 24.4,
+      "endSec": 25.04
+    },
+    {
+      "id": "starter-030-011",
+      "text": "Fire!",
+      "startSec": 27.88,
+      "endSec": 28.66
+    },
+    {
+      "id": "starter-030-012",
+      "text": "There's a fire!",
+      "startSec": 28.86,
+      "endSec": 29.84
+    },
+    {
+      "id": "starter-030-013",
+      "text": "Come quick!",
+      "startSec": 29.84,
+      "endSec": 30.68
+    },
+    {
+      "id": "starter-030-014",
+      "text": "Where's the fire?",
+      "startSec": 30.84,
+      "endSec": 32.16
+    },
+    {
+      "id": "starter-030-015",
+      "text": "At number 7 Kai Fung Street.",
+      "startSec": 32.4,
+      "endSec": 34.56
+    },
+    {
+      "id": "starter-030-016",
+      "text": "What's burning?",
+      "startSec": 34.74,
+      "endSec": 35.84
+    },
+    {
+      "id": "starter-030-017",
+      "text": "My restaurant is on fire!",
+      "startSec": 35.9,
+      "endSec": 38.2
+    },
+    {
+      "id": "starter-030-018",
+      "text": "How did it happen?",
+      "startSec": 38.38,
+      "endSec": 39.64
+    },
+    {
+      "id": "starter-030-019",
+      "text": "A gas tank exploded!",
+      "startSec": 39.86,
+      "endSec": 41.66
+    },
+    {
+      "id": "starter-030-020",
+      "text": "We'll be right there!",
+      "startSec": 41.84,
+      "endSec": 43.24
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "743a0e6f6b10e94e2045cb231608a33469796017695af0352a584f235f491a4a",
+    "automaticChecksOnly": true
+  }
+}

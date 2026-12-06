@@ -1,0 +1,65 @@
+{
+  "id": "intermediate-103",
+  "title": "中级 103 · The Tallest Building in the World（世界最高的大楼）",
+  "category": "intermediate",
+  "lesson": 103,
+  "audioUrl": "/american-english/intermediate-103.mp3",
+  "duration": 73.561,
+  "content": "LESSON 103 THE TALLEST BUILDING IN THE WORLD Recently, Kuala Lumpur beat Chicago in a battle of skyscrapers when experts had the country's Petronas Twin Towers measured and declared it the world's tallest building.\nThe title was formerly held by Chicago's 110-story Sears Tower.\nIts status had been left unchallenged for 22 years.\nBuildings in the United States have held the title since 1913, but the need for space has created a skyscraper boom in Asia.\nAccording to one building expert, the ball has started rolling in Asia.\nHowever, some experts think that building super tall skyscrapers is not a matter of economics but ego.\nEvery architect wants to have the honor of having the tallest building in the world.\nWhen the planned 1,509-foot Shanghai World Financial Center is finished in a couple of years, it will be China's turn to have that honor.",
+  "cues": [
+    {
+      "id": "intermediate-103-001",
+      "text": "LESSON 103 THE TALLEST BUILDING IN THE WORLD Recently, Kuala Lumpur beat Chicago in a battle of skyscrapers when experts had the country's Petronas Twin Towers measured and declared it the world's tallest building.",
+      "startSec": 3.88,
+      "endSec": 23.34
+    },
+    {
+      "id": "intermediate-103-002",
+      "text": "The title was formerly held by Chicago's 110-story Sears Tower.",
+      "startSec": 23.62,
+      "endSec": 28.94
+    },
+    {
+      "id": "intermediate-103-003",
+      "text": "Its status had been left unchallenged for 22 years.",
+      "startSec": 29.58,
+      "endSec": 33.2
+    },
+    {
+      "id": "intermediate-103-004",
+      "text": "Buildings in the United States have held the title since 1913, but the need for space has created a skyscraper boom in Asia.",
+      "startSec": 34.0,
+      "endSec": 43.38
+    },
+    {
+      "id": "intermediate-103-005",
+      "text": "According to one building expert, the ball has started rolling in Asia.",
+      "startSec": 44.06,
+      "endSec": 48.64
+    },
+    {
+      "id": "intermediate-103-006",
+      "text": "However, some experts think that building super tall skyscrapers is not a matter of economics but ego.",
+      "startSec": 49.08,
+      "endSec": 56.72
+    },
+    {
+      "id": "intermediate-103-007",
+      "text": "Every architect wants to have the honor of having the tallest building in the world.",
+      "startSec": 57.92,
+      "endSec": 62.92
+    },
+    {
+      "id": "intermediate-103-008",
+      "text": "When the planned 1,509-foot Shanghai World Financial Center is finished in a couple of years, it will be China's turn to have that honor.",
+      "startSec": 63.66,
+      "endSec": 73.38
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "1d16cfdb7e66eef8cbb1e537e5b366ec7c2c95900e7523bedd0940cfc2ba0ba1",
+    "automaticChecksOnly": true
+  }
+}

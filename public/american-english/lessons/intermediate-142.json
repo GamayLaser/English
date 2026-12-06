@@ -1,0 +1,155 @@
+{
+  "id": "intermediate-142",
+  "title": "中级 142 · Say Cheese（笑一笑）",
+  "category": "intermediate",
+  "lesson": 142,
+  "audioUrl": "/american-english/intermediate-142.mp3",
+  "duration": 51.409,
+  "content": "Lesson 142.\nSay cheese.\nA boy and a girl are at the zoo.\nOh my goodness!\nThat kid just fell and one of the gorillas is walking toward him quickly.\nCall the zookeeper!\nIt's no use doing that.\nIt's too late.\nOne of the gorillas got him.\nOh no!\nHelp!\nHelp!\nHey, wait a minute!\nThe gorilla is carrying him to the gate.\nWow!\nThat's cool!\nHurry take a picture of this.\nThat's a good idea.\nLook the gorillas actually posing for us Isn't she cute?\nCome on gorilla.\nSay cheese cut that out.\nWill you do you think it understands English look?\nIt's smiling",
+  "cues": [
+    {
+      "id": "intermediate-142-001",
+      "text": "Lesson 142.",
+      "startSec": 3.48,
+      "endSec": 5.02
+    },
+    {
+      "id": "intermediate-142-002",
+      "text": "Say cheese.",
+      "startSec": 5.34,
+      "endSec": 6.32
+    },
+    {
+      "id": "intermediate-142-003",
+      "text": "A boy and a girl are at the zoo.",
+      "startSec": 6.8,
+      "endSec": 9.44
+    },
+    {
+      "id": "intermediate-142-004",
+      "text": "Oh my goodness!",
+      "startSec": 11.82,
+      "endSec": 13.04
+    },
+    {
+      "id": "intermediate-142-005",
+      "text": "That kid just fell and one of the gorillas is walking toward him quickly.",
+      "startSec": 13.24,
+      "endSec": 17.26
+    },
+    {
+      "id": "intermediate-142-006",
+      "text": "Call the zookeeper!",
+      "startSec": 17.56,
+      "endSec": 18.86
+    },
+    {
+      "id": "intermediate-142-007",
+      "text": "It's no use doing that.",
+      "startSec": 19.18,
+      "endSec": 20.67
+    },
+    {
+      "id": "intermediate-142-008",
+      "text": "It's too late.",
+      "startSec": 20.67,
+      "endSec": 21.74
+    },
+    {
+      "id": "intermediate-142-009",
+      "text": "One of the gorillas got him.",
+      "startSec": 22.22,
+      "endSec": 23.94
+    },
+    {
+      "id": "intermediate-142-010",
+      "text": "Oh no!",
+      "startSec": 24.36,
+      "endSec": 25.34
+    },
+    {
+      "id": "intermediate-142-011",
+      "text": "Help!",
+      "startSec": 25.7,
+      "endSec": 26.26
+    },
+    {
+      "id": "intermediate-142-012",
+      "text": "Help!",
+      "startSec": 26.42,
+      "endSec": 27.08
+    },
+    {
+      "id": "intermediate-142-013",
+      "text": "Hey, wait a minute!",
+      "startSec": 27.3,
+      "endSec": 28.42
+    },
+    {
+      "id": "intermediate-142-014",
+      "text": "The gorilla is carrying him to the gate.",
+      "startSec": 28.68,
+      "endSec": 31.3
+    },
+    {
+      "id": "intermediate-142-015",
+      "text": "Wow!",
+      "startSec": 32.08,
+      "endSec": 32.66
+    },
+    {
+      "id": "intermediate-142-016",
+      "text": "That's cool!",
+      "startSec": 33.16,
+      "endSec": 34.2
+    },
+    {
+      "id": "intermediate-142-017",
+      "text": "Hurry take a picture of this.",
+      "startSec": 34.32,
+      "endSec": 36.2
+    },
+    {
+      "id": "intermediate-142-018",
+      "text": "That's a good idea.",
+      "startSec": 36.56,
+      "endSec": 37.68
+    },
+    {
+      "id": "intermediate-142-019",
+      "text": "Look the gorillas actually posing for us Isn't she cute?",
+      "startSec": 38.2,
+      "endSec": 42.66
+    },
+    {
+      "id": "intermediate-142-020",
+      "text": "Come on gorilla.",
+      "startSec": 43.14,
+      "endSec": 44.1
+    },
+    {
+      "id": "intermediate-142-021",
+      "text": "Say cheese cut that out.",
+      "startSec": 44.2,
+      "endSec": 46.15
+    },
+    {
+      "id": "intermediate-142-022",
+      "text": "Will you do you think it understands English look?",
+      "startSec": 46.15,
+      "endSec": 49.46
+    },
+    {
+      "id": "intermediate-142-023",
+      "text": "It's smiling",
+      "startSec": 50.22,
+      "endSec": 51.18
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "8d75177c213605d1c1c582d64ced1f1250678a3415f1d45fd46b0cd553ca5a53",
+    "automaticChecksOnly": true
+  }
+}

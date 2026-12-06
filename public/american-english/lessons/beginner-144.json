@@ -1,0 +1,83 @@
+{
+  "id": "beginner-144",
+  "title": "初级 144 · The Year of the Dog（狗年）",
+  "category": "beginner",
+  "lesson": 144,
+  "audioUrl": "/american-english/beginner-144.mp3",
+  "duration": 26.462,
+  "content": "Lesson 144.\nThe year of the dog.\nWhen were you born?\nIn the year of the dog.\nWhat does that mean?\nOh, that's one of the 12 Chinese horoscope animals.\nI was born in 1970.\nThat's interesting.\nI was born in 1971.\nWhat animal am I?\nYou're a pig!",
+  "cues": [
+    {
+      "id": "beginner-144-001",
+      "text": "Lesson 144.",
+      "startSec": 2.14,
+      "endSec": 4.24
+    },
+    {
+      "id": "beginner-144-002",
+      "text": "The year of the dog.",
+      "startSec": 4.56,
+      "endSec": 5.9
+    },
+    {
+      "id": "beginner-144-003",
+      "text": "When were you born?",
+      "startSec": 6.68,
+      "endSec": 7.76
+    },
+    {
+      "id": "beginner-144-004",
+      "text": "In the year of the dog.",
+      "startSec": 8.22,
+      "endSec": 9.52
+    },
+    {
+      "id": "beginner-144-005",
+      "text": "What does that mean?",
+      "startSec": 9.88,
+      "endSec": 11.04
+    },
+    {
+      "id": "beginner-144-006",
+      "text": "Oh, that's one of the 12 Chinese horoscope animals.",
+      "startSec": 11.36,
+      "endSec": 15.32
+    },
+    {
+      "id": "beginner-144-007",
+      "text": "I was born in 1970.",
+      "startSec": 15.6,
+      "endSec": 17.56
+    },
+    {
+      "id": "beginner-144-008",
+      "text": "That's interesting.",
+      "startSec": 17.8,
+      "endSec": 18.86
+    },
+    {
+      "id": "beginner-144-009",
+      "text": "I was born in 1971.",
+      "startSec": 19.14,
+      "endSec": 21.16
+    },
+    {
+      "id": "beginner-144-010",
+      "text": "What animal am I?",
+      "startSec": 21.46,
+      "endSec": 22.78
+    },
+    {
+      "id": "beginner-144-011",
+      "text": "You're a pig!",
+      "startSec": 22.94,
+      "endSec": 23.92
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "2a785ed50c89a5c53c89f0db50c9f801522a0c08ae43802c8fc74779c310cbba",
+    "automaticChecksOnly": true
+  }
+}

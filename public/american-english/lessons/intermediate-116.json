@@ -1,0 +1,143 @@
+{
+  "id": "intermediate-116",
+  "title": "中级 116 · I Prefer My Own Brand（我喜欢自己酿的）",
+  "category": "intermediate",
+  "lesson": 116,
+  "audioUrl": "/american-english/intermediate-116.mp3",
+  "duration": 53.211,
+  "content": "Lesson one.\nHundred.\nSixteen.\nI prefer my own brand.\nJenny and Frank are at a coffee shop.\nDid you read about the special juice, Jenny?\nYeah.\nIsn't it disgusting?\nWell, what gets me is how come so many people are using it?\nIt's incredible, isn't it?\nMind you, though, there might be some truth in the matter.\nWhat?\nI can't believe what I'm hearing.\nAre you that naive?\nI'm not so sure.\nIt might really work.\nGee, don't tell me you're interested in trying it.\nWhy not?\nTell you what, I've been drinking coffee all morning.\nI'll do you a favor.\nThanks, but I prefer my own brand.",
+  "cues": [
+    {
+      "id": "intermediate-116-001",
+      "text": "Lesson one.",
+      "startSec": 3.9,
+      "endSec": 4.66
+    },
+    {
+      "id": "intermediate-116-002",
+      "text": "Hundred.",
+      "startSec": 4.66,
+      "endSec": 5.02
+    },
+    {
+      "id": "intermediate-116-003",
+      "text": "Sixteen.",
+      "startSec": 5.02,
+      "endSec": 5.74
+    },
+    {
+      "id": "intermediate-116-004",
+      "text": "I prefer my own brand.",
+      "startSec": 6.26,
+      "endSec": 8.0
+    },
+    {
+      "id": "intermediate-116-005",
+      "text": "Jenny and Frank are at a coffee shop.",
+      "startSec": 9.28,
+      "endSec": 11.7
+    },
+    {
+      "id": "intermediate-116-006",
+      "text": "Did you read about the special juice, Jenny?",
+      "startSec": 12.66,
+      "endSec": 15.44
+    },
+    {
+      "id": "intermediate-116-007",
+      "text": "Yeah.",
+      "startSec": 15.64,
+      "endSec": 16.46
+    },
+    {
+      "id": "intermediate-116-008",
+      "text": "Isn't it disgusting?",
+      "startSec": 16.64,
+      "endSec": 18.02
+    },
+    {
+      "id": "intermediate-116-009",
+      "text": "Well, what gets me is how come so many people are using it?",
+      "startSec": 18.4,
+      "endSec": 22.52
+    },
+    {
+      "id": "intermediate-116-010",
+      "text": "It's incredible, isn't it?",
+      "startSec": 22.66,
+      "endSec": 24.3
+    },
+    {
+      "id": "intermediate-116-011",
+      "text": "Mind you, though, there might be some truth in the matter.",
+      "startSec": 24.76,
+      "endSec": 27.62
+    },
+    {
+      "id": "intermediate-116-012",
+      "text": "What?",
+      "startSec": 27.82,
+      "endSec": 28.32
+    },
+    {
+      "id": "intermediate-116-013",
+      "text": "I can't believe what I'm hearing.",
+      "startSec": 28.66,
+      "endSec": 30.58
+    },
+    {
+      "id": "intermediate-116-014",
+      "text": "Are you that naive?",
+      "startSec": 30.9,
+      "endSec": 32.32
+    },
+    {
+      "id": "intermediate-116-015",
+      "text": "I'm not so sure.",
+      "startSec": 32.82,
+      "endSec": 33.88
+    },
+    {
+      "id": "intermediate-116-016",
+      "text": "It might really work.",
+      "startSec": 34.14,
+      "endSec": 35.26
+    },
+    {
+      "id": "intermediate-116-017",
+      "text": "Gee, don't tell me you're interested in trying it.",
+      "startSec": 35.76,
+      "endSec": 39.38
+    },
+    {
+      "id": "intermediate-116-018",
+      "text": "Why not?",
+      "startSec": 39.74,
+      "endSec": 40.52
+    },
+    {
+      "id": "intermediate-116-019",
+      "text": "Tell you what, I've been drinking coffee all morning.",
+      "startSec": 40.96,
+      "endSec": 44.26
+    },
+    {
+      "id": "intermediate-116-020",
+      "text": "I'll do you a favor.",
+      "startSec": 44.66,
+      "endSec": 46.36
+    },
+    {
+      "id": "intermediate-116-021",
+      "text": "Thanks, but I prefer my own brand.",
+      "startSec": 46.7,
+      "endSec": 48.96
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "df6ac1f1462935504e057ae517c004e9b6e07b77762c4675c1097811ec62d6c8",
+    "automaticChecksOnly": true
+  }
+}

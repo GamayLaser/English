@@ -1,0 +1,53 @@
+{
+  "id": "beginner-124",
+  "title": "初级 124 · Beautiful Shanghai（美丽的上海市）",
+  "category": "beginner",
+  "lesson": 124,
+  "audioUrl": "/american-english/beginner-124.mp3",
+  "duration": 14.158,
+  "content": "Lesson 124.\nBeautiful Shanghai.\nHave you ever been to Guilin?\nNo, but I've been to Shanghai.\nDid you have a good time?\nYes, Shanghai is a beautiful city.",
+  "cues": [
+    {
+      "id": "beginner-124-001",
+      "text": "Lesson 124.",
+      "startSec": 2.0,
+      "endSec": 3.5
+    },
+    {
+      "id": "beginner-124-002",
+      "text": "Beautiful Shanghai.",
+      "startSec": 3.7,
+      "endSec": 5.22
+    },
+    {
+      "id": "beginner-124-003",
+      "text": "Have you ever been to Guilin?",
+      "startSec": 5.7,
+      "endSec": 7.38
+    },
+    {
+      "id": "beginner-124-004",
+      "text": "No, but I've been to Shanghai.",
+      "startSec": 7.66,
+      "endSec": 9.7
+    },
+    {
+      "id": "beginner-124-005",
+      "text": "Did you have a good time?",
+      "startSec": 10.1,
+      "endSec": 11.4
+    },
+    {
+      "id": "beginner-124-006",
+      "text": "Yes, Shanghai is a beautiful city.",
+      "startSec": 11.44,
+      "endSec": 14.02
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "5777bbd2f0bfa133f11a3e19c514288b7297adc61a747e8516a5fbd8bd35595d",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "intermediate-004",
+  "title": "中级 4 · He Who Hesitates Is Lost（迟疑者将丧失良机）",
+  "category": "intermediate",
+  "lesson": 4,
+  "audioUrl": "/american-english/intermediate-004.mp3",
+  "duration": 38.348,
+  "content": "Lesson 4.\nHe who hesitates is lost.\nMike is in Vienna with his girlfriend, Daisy.\nAre you having a good time, Daisy?\nAre you kidding?\nI'm having the time of my life.\nI loved the concerts.\nConcert going is fantastic, but what else can we do?\nBiking along the banks of the river Danube could be fun.\nIt sounds like a great idea.\nLet's do it then.\nYou're right, as they say, he who hesitates is lost.",
+  "cues": [
+    {
+      "id": "intermediate-004-001",
+      "text": "Lesson 4.",
+      "startSec": 3.74,
+      "endSec": 4.7
+    },
+    {
+      "id": "intermediate-004-002",
+      "text": "He who hesitates is lost.",
+      "startSec": 5.22,
+      "endSec": 7.38
+    },
+    {
+      "id": "intermediate-004-003",
+      "text": "Mike is in Vienna with his girlfriend, Daisy.",
+      "startSec": 8.72,
+      "endSec": 11.86
+    },
+    {
+      "id": "intermediate-004-004",
+      "text": "Are you having a good time, Daisy?",
+      "startSec": 12.64,
+      "endSec": 14.47
+    },
+    {
+      "id": "intermediate-004-005",
+      "text": "Are you kidding?",
+      "startSec": 14.47,
+      "endSec": 15.74
+    },
+    {
+      "id": "intermediate-004-006",
+      "text": "I'm having the time of my life.",
+      "startSec": 15.74,
+      "endSec": 18.28
+    },
+    {
+      "id": "intermediate-004-007",
+      "text": "I loved the concerts.",
+      "startSec": 18.58,
+      "endSec": 20.1
+    },
+    {
+      "id": "intermediate-004-008",
+      "text": "Concert going is fantastic, but what else can we do?",
+      "startSec": 20.58,
+      "endSec": 24.38
+    },
+    {
+      "id": "intermediate-004-009",
+      "text": "Biking along the banks of the river Danube could be fun.",
+      "startSec": 24.76,
+      "endSec": 28.14
+    },
+    {
+      "id": "intermediate-004-010",
+      "text": "It sounds like a great idea.",
+      "startSec": 28.58,
+      "endSec": 30.24
+    },
+    {
+      "id": "intermediate-004-011",
+      "text": "Let's do it then.",
+      "startSec": 30.36,
+      "endSec": 31.405
+    },
+    {
+      "id": "intermediate-004-012",
+      "text": "You're right, as they say, he who hesitates is lost.",
+      "startSec": 31.405,
+      "endSec": 35.77
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "6e1bcf3c489db5c9157b5192087c93ec642013f45e125f689f644c3da739c466",
+    "automaticChecksOnly": true
+  }
+}

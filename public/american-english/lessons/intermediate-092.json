@@ -1,0 +1,161 @@
+{
+  "id": "intermediate-092",
+  "title": "中级 92 · Only the Good Die Young（好人不长命）",
+  "category": "intermediate",
+  "lesson": 92,
+  "audioUrl": "/american-english/intermediate-092.mp3",
+  "duration": 59.376,
+  "content": "Lesson 92.\nOnly the good die young.\nDiana bumps into her friend, Steve.\nHi, Steve.\nIt's awful hot today, isn't it?\nPhew, you can say that again.\nLet's go kayaking later.\nAre you kidding?\nI can't even swim.\nSo what?\nYou'll be safe with a life jacket and a helmet on.\nWhat if the kayak capsizes?\nI'll teach you to Eskimo roll.\nWhat's that?\nWell, it's a special technique we use to get the kayak upright when it overturns.\nI don't know.\nIt sounds pretty dangerous.\nCome on, don't worry.\nOnly the good die young.\nWhat do you mean by that?\nJust kidding.\nLet's go, okay?\nOkay.\nAnyway, if only the good die young, we'll both probably live to be a hundred.",
+  "cues": [
+    {
+      "id": "intermediate-092-001",
+      "text": "Lesson 92.",
+      "startSec": 3.84,
+      "endSec": 5.26
+    },
+    {
+      "id": "intermediate-092-002",
+      "text": "Only the good die young.",
+      "startSec": 5.72,
+      "endSec": 7.48
+    },
+    {
+      "id": "intermediate-092-003",
+      "text": "Diana bumps into her friend, Steve.",
+      "startSec": 8.82,
+      "endSec": 11.28
+    },
+    {
+      "id": "intermediate-092-004",
+      "text": "Hi, Steve.",
+      "startSec": 12.14,
+      "endSec": 13.1
+    },
+    {
+      "id": "intermediate-092-005",
+      "text": "It's awful hot today, isn't it?",
+      "startSec": 13.32,
+      "endSec": 15.38
+    },
+    {
+      "id": "intermediate-092-006",
+      "text": "Phew, you can say that again.",
+      "startSec": 15.62,
+      "endSec": 17.74
+    },
+    {
+      "id": "intermediate-092-007",
+      "text": "Let's go kayaking later.",
+      "startSec": 17.86,
+      "endSec": 19.72
+    },
+    {
+      "id": "intermediate-092-008",
+      "text": "Are you kidding?",
+      "startSec": 20.14,
+      "endSec": 21.06
+    },
+    {
+      "id": "intermediate-092-009",
+      "text": "I can't even swim.",
+      "startSec": 21.32,
+      "endSec": 22.46
+    },
+    {
+      "id": "intermediate-092-010",
+      "text": "So what?",
+      "startSec": 22.78,
+      "endSec": 23.7
+    },
+    {
+      "id": "intermediate-092-011",
+      "text": "You'll be safe with a life jacket and a helmet on.",
+      "startSec": 23.88,
+      "endSec": 26.84
+    },
+    {
+      "id": "intermediate-092-012",
+      "text": "What if the kayak capsizes?",
+      "startSec": 27.32,
+      "endSec": 29.7
+    },
+    {
+      "id": "intermediate-092-013",
+      "text": "I'll teach you to Eskimo roll.",
+      "startSec": 30.14,
+      "endSec": 32.36
+    },
+    {
+      "id": "intermediate-092-014",
+      "text": "What's that?",
+      "startSec": 32.56,
+      "endSec": 33.4
+    },
+    {
+      "id": "intermediate-092-015",
+      "text": "Well, it's a special technique we use to get the kayak upright when it overturns.",
+      "startSec": 33.56,
+      "endSec": 38.9
+    },
+    {
+      "id": "intermediate-092-016",
+      "text": "I don't know.",
+      "startSec": 39.4,
+      "endSec": 40.28
+    },
+    {
+      "id": "intermediate-092-017",
+      "text": "It sounds pretty dangerous.",
+      "startSec": 40.54,
+      "endSec": 41.92
+    },
+    {
+      "id": "intermediate-092-018",
+      "text": "Come on, don't worry.",
+      "startSec": 42.1,
+      "endSec": 44.28
+    },
+    {
+      "id": "intermediate-092-019",
+      "text": "Only the good die young.",
+      "startSec": 44.62,
+      "endSec": 46.26
+    },
+    {
+      "id": "intermediate-092-020",
+      "text": "What do you mean by that?",
+      "startSec": 46.8,
+      "endSec": 48.04
+    },
+    {
+      "id": "intermediate-092-021",
+      "text": "Just kidding.",
+      "startSec": 48.18,
+      "endSec": 49.1
+    },
+    {
+      "id": "intermediate-092-022",
+      "text": "Let's go, okay?",
+      "startSec": 49.36,
+      "endSec": 50.76
+    },
+    {
+      "id": "intermediate-092-023",
+      "text": "Okay.",
+      "startSec": 51.46,
+      "endSec": 52.18
+    },
+    {
+      "id": "intermediate-092-024",
+      "text": "Anyway, if only the good die young, we'll both probably live to be a hundred.",
+      "startSec": 52.52,
+      "endSec": 56.92
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "35b0088056be7ee9273fafcd7b590ace58433eb1d10e4a653d8e3b65cce5d903",
+    "automaticChecksOnly": true
+  }
+}

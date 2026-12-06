@@ -1,0 +1,53 @@
+{
+  "id": "beginner-085",
+  "title": "初级 85 · Blood Types（血型）",
+  "category": "beginner",
+  "lesson": 85,
+  "audioUrl": "/american-english/beginner-085.mp3",
+  "duration": 34.534,
+  "content": "Lesson 85, Blood Types Some people believe that one's personality is related to one's blood type.\nThere are three main blood types, A, B, and O.\nType A people are introverts, whereas type O people are extroverts.\nType B people are a mixture of both A and O.\nThey are more relaxed and don't get bothered easily.\nWhen it comes to choosing a spouse, remember some of these facts.",
+  "cues": [
+    {
+      "id": "beginner-085-001",
+      "text": "Lesson 85, Blood Types Some people believe that one's personality is related to one's blood type.",
+      "startSec": 1.36,
+      "endSec": 9.1
+    },
+    {
+      "id": "beginner-085-002",
+      "text": "There are three main blood types, A, B, and O.",
+      "startSec": 9.76,
+      "endSec": 14.04
+    },
+    {
+      "id": "beginner-085-003",
+      "text": "Type A people are introverts, whereas type O people are extroverts.",
+      "startSec": 14.92,
+      "endSec": 19.48
+    },
+    {
+      "id": "beginner-085-004",
+      "text": "Type B people are a mixture of both A and O.",
+      "startSec": 20.22,
+      "endSec": 23.82
+    },
+    {
+      "id": "beginner-085-005",
+      "text": "They are more relaxed and don't get bothered easily.",
+      "startSec": 24.74,
+      "endSec": 27.86
+    },
+    {
+      "id": "beginner-085-006",
+      "text": "When it comes to choosing a spouse, remember some of these facts.",
+      "startSec": 28.5,
+      "endSec": 32.44
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "4d806c6b3a4e4242fa9beff56d52c81b78f286fa22a4647c3bfce28529160da7",
+    "automaticChecksOnly": true
+  }
+}

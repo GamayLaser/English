@@ -1,0 +1,59 @@
+{
+  "id": "beginner-075",
+  "title": "初级 75 · Michael's Dream（迈克尔的梦想）",
+  "category": "beginner",
+  "lesson": 75,
+  "audioUrl": "/american-english/beginner-075.mp3",
+  "duration": 30.877,
+  "content": "Lesson 75.\nMichael's Dream\nMichael wanted to be a musician, but his mother wanted him to be a doctor.\nMichael didn't want to make his mother feel sad, so he decided to obey her.\nRather than play music, he studied medicine.\nUnfortunately, Michael failed to graduate from medical school.\nHowever, he isn't sad because he is now a famous musician.",
+  "cues": [
+    {
+      "id": "beginner-075-001",
+      "text": "Lesson 75.",
+      "startSec": 0.96,
+      "endSec": 2.54
+    },
+    {
+      "id": "beginner-075-002",
+      "text": "Michael's Dream",
+      "startSec": 2.78,
+      "endSec": 3.94
+    },
+    {
+      "id": "beginner-075-003",
+      "text": "Michael wanted to be a musician, but his mother wanted him to be a doctor.",
+      "startSec": 5.02,
+      "endSec": 9.6
+    },
+    {
+      "id": "beginner-075-004",
+      "text": "Michael didn't want to make his mother feel sad, so he decided to obey her.",
+      "startSec": 10.34,
+      "endSec": 15.44
+    },
+    {
+      "id": "beginner-075-005",
+      "text": "Rather than play music, he studied medicine.",
+      "startSec": 16.38,
+      "endSec": 19.3
+    },
+    {
+      "id": "beginner-075-006",
+      "text": "Unfortunately, Michael failed to graduate from medical school.",
+      "startSec": 19.9,
+      "endSec": 24.04
+    },
+    {
+      "id": "beginner-075-007",
+      "text": "However, he isn't sad because he is now a famous musician.",
+      "startSec": 24.56,
+      "endSec": 28.82
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "ebfda5a89ed47e95df2912153d4366ed2c787c1395f7d6dd534c28a02a8a3add",
+    "automaticChecksOnly": true
+  }
+}

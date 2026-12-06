@@ -1,0 +1,143 @@
+{
+  "id": "intermediate-114",
+  "title": "中级 114 · Muscular My Foot!（强壮个什么!）",
+  "category": "intermediate",
+  "lesson": 114,
+  "audioUrl": "/american-english/intermediate-114.mp3",
+  "duration": 54.727,
+  "content": "Lesson 114.\nMuscular my foot.\nJill is talking to her boyfriend, Mac.\nYou'd better watch your diet, Mac.\nYou're getting really fat.\nIt's all right.\nI'm not fat.\nI'm muscular.\nMuscular my foot.\nYou're flabby.\nDo you want to be another Michael Hebrank?\nAre you kidding?\nThat guy weighed 1,000 pounds.\nHe was a couch potato.\nWell, you're not far from that.\nCome on!\nI'm a big guy.\nWell, either you lose weight, or I'm out of here.\nGee, don't you know that the best way to a man's heart is through his stomach?\nYes, but in your case, there's so much fat around your stomach, I'll never make it to your heart.\nD'oh!",
+  "cues": [
+    {
+      "id": "intermediate-114-001",
+      "text": "Lesson 114.",
+      "startSec": 3.34,
+      "endSec": 5.12
+    },
+    {
+      "id": "intermediate-114-002",
+      "text": "Muscular my foot.",
+      "startSec": 5.54,
+      "endSec": 7.18
+    },
+    {
+      "id": "intermediate-114-003",
+      "text": "Jill is talking to her boyfriend, Mac.",
+      "startSec": 8.48,
+      "endSec": 10.82
+    },
+    {
+      "id": "intermediate-114-004",
+      "text": "You'd better watch your diet, Mac.",
+      "startSec": 11.6,
+      "endSec": 13.76
+    },
+    {
+      "id": "intermediate-114-005",
+      "text": "You're getting really fat.",
+      "startSec": 13.96,
+      "endSec": 15.6
+    },
+    {
+      "id": "intermediate-114-006",
+      "text": "It's all right.",
+      "startSec": 16.24,
+      "endSec": 17.28
+    },
+    {
+      "id": "intermediate-114-007",
+      "text": "I'm not fat.",
+      "startSec": 17.52,
+      "endSec": 18.46
+    },
+    {
+      "id": "intermediate-114-008",
+      "text": "I'm muscular.",
+      "startSec": 18.76,
+      "endSec": 19.82
+    },
+    {
+      "id": "intermediate-114-009",
+      "text": "Muscular my foot.",
+      "startSec": 20.14,
+      "endSec": 21.72
+    },
+    {
+      "id": "intermediate-114-010",
+      "text": "You're flabby.",
+      "startSec": 21.94,
+      "endSec": 23.02
+    },
+    {
+      "id": "intermediate-114-011",
+      "text": "Do you want to be another Michael Hebrank?",
+      "startSec": 23.54,
+      "endSec": 26.3
+    },
+    {
+      "id": "intermediate-114-012",
+      "text": "Are you kidding?",
+      "startSec": 26.84,
+      "endSec": 27.88
+    },
+    {
+      "id": "intermediate-114-013",
+      "text": "That guy weighed 1,000 pounds.",
+      "startSec": 28.16,
+      "endSec": 30.24
+    },
+    {
+      "id": "intermediate-114-014",
+      "text": "He was a couch potato.",
+      "startSec": 30.52,
+      "endSec": 31.78
+    },
+    {
+      "id": "intermediate-114-015",
+      "text": "Well, you're not far from that.",
+      "startSec": 31.94,
+      "endSec": 34.12
+    },
+    {
+      "id": "intermediate-114-016",
+      "text": "Come on!",
+      "startSec": 34.34,
+      "endSec": 35.24
+    },
+    {
+      "id": "intermediate-114-017",
+      "text": "I'm a big guy.",
+      "startSec": 35.5,
+      "endSec": 36.56
+    },
+    {
+      "id": "intermediate-114-018",
+      "text": "Well, either you lose weight, or I'm out of here.",
+      "startSec": 36.88,
+      "endSec": 40.42
+    },
+    {
+      "id": "intermediate-114-019",
+      "text": "Gee, don't you know that the best way to a man's heart is through his stomach?",
+      "startSec": 40.76,
+      "endSec": 45.2
+    },
+    {
+      "id": "intermediate-114-020",
+      "text": "Yes, but in your case, there's so much fat around your stomach, I'll never make it to your heart.",
+      "startSec": 45.4,
+      "endSec": 51.54
+    },
+    {
+      "id": "intermediate-114-021",
+      "text": "D'oh!",
+      "startSec": 51.96,
+      "endSec": 52.46
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "1f56ea46cc0e6b1c2907438eb920172c278fae8ecd9017b7e525f79c00729553",
+    "automaticChecksOnly": true
+  }
+}

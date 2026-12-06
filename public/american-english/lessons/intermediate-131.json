@@ -1,0 +1,95 @@
+{
+  "id": "intermediate-131",
+  "title": "中级 131 · Lost and Found（失物招领）",
+  "category": "intermediate",
+  "lesson": 131,
+  "audioUrl": "/american-english/intermediate-131.mp3",
+  "duration": 53.316,
+  "content": "Lesson 131 Lost and Found In recent years, going abroad for a holiday has almost become a national pastime.\nTraveling is indeed fun.\nBut those of you traveling for the first time, beware.\nWhat should you do if you lose your luggage?\nDon't panic.\nJust go straight to the airline you're traveling with.\nThey'll direct you to the lost and found department.\nIn most cases, they'll find your luggage.\nBut you must not forget one thing when you're at the check-in counter.\nMake sure you get a baggage check stub.\nWithout it, the airline will have great difficulty helping you.\nWorried about what to say at the lost and found?\nWell, tune in tomorrow and listen to someone who has just lost his luggage.",
+  "cues": [
+    {
+      "id": "intermediate-131-001",
+      "text": "Lesson 131 Lost and Found In recent years, going abroad for a holiday has almost become a national pastime.",
+      "startSec": 2.68,
+      "endSec": 12.92
+    },
+    {
+      "id": "intermediate-131-002",
+      "text": "Traveling is indeed fun.",
+      "startSec": 13.5,
+      "endSec": 15.5
+    },
+    {
+      "id": "intermediate-131-003",
+      "text": "But those of you traveling for the first time, beware.",
+      "startSec": 16.12,
+      "endSec": 19.46
+    },
+    {
+      "id": "intermediate-131-004",
+      "text": "What should you do if you lose your luggage?",
+      "startSec": 19.9,
+      "endSec": 22.38
+    },
+    {
+      "id": "intermediate-131-005",
+      "text": "Don't panic.",
+      "startSec": 22.8,
+      "endSec": 23.68
+    },
+    {
+      "id": "intermediate-131-006",
+      "text": "Just go straight to the airline you're traveling with.",
+      "startSec": 24.02,
+      "endSec": 26.84
+    },
+    {
+      "id": "intermediate-131-007",
+      "text": "They'll direct you to the lost and found department.",
+      "startSec": 27.18,
+      "endSec": 29.805
+    },
+    {
+      "id": "intermediate-131-008",
+      "text": "In most cases, they'll find your luggage.",
+      "startSec": 29.805,
+      "endSec": 32.79
+    },
+    {
+      "id": "intermediate-131-009",
+      "text": "But you must not forget one thing when you're at the check-in counter.",
+      "startSec": 33.36,
+      "endSec": 37.38
+    },
+    {
+      "id": "intermediate-131-010",
+      "text": "Make sure you get a baggage check stub.",
+      "startSec": 37.88,
+      "endSec": 40.38
+    },
+    {
+      "id": "intermediate-131-011",
+      "text": "Without it, the airline will have great difficulty helping you.",
+      "startSec": 40.9,
+      "endSec": 44.86
+    },
+    {
+      "id": "intermediate-131-012",
+      "text": "Worried about what to say at the lost and found?",
+      "startSec": 45.36,
+      "endSec": 48.1
+    },
+    {
+      "id": "intermediate-131-013",
+      "text": "Well, tune in tomorrow and listen to someone who has just lost his luggage.",
+      "startSec": 48.52,
+      "endSec": 53.04
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "eaef307cb1d1229f332aa7e1439c043f8accfb97526b94b529bc6c7082190040",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "intermediate-045",
+  "title": "中级 45 · Tough Guys Do Dance（硬汉也跳舞）",
+  "category": "intermediate",
+  "lesson": 45,
+  "audioUrl": "/american-english/intermediate-045.mp3",
+  "duration": 58.201,
+  "content": "LESSON 45 TOUGH GUYS DO DANCE Not only is Thai boxing violent, but it is also bloody.\nYet it involves the arts of dance and music.\nIt is both ugly and beautiful at the same time.\nThat's why it's so exciting to watch.\nThai boxing was created by soldiers over 500 years ago.\nThe fighters use every part of their bodies, especially their feet, knees, and elbows to strike their opponents.\nTheir deadly style has earned them respect from other martial artists.\nSurprisingly, the fights start off with a graceful dance.\nThe dance is in honor of the boxer's teachers.\nThere is even a small band which plays along with the dance and during the fight.\nSo who says tough guys don't dance?",
+  "cues": [
+    {
+      "id": "intermediate-045-001",
+      "text": "LESSON 45 TOUGH GUYS DO DANCE Not only is Thai boxing violent, but it is also bloody.",
+      "startSec": 3.84,
+      "endSec": 12.96
+    },
+    {
+      "id": "intermediate-045-002",
+      "text": "Yet it involves the arts of dance and music.",
+      "startSec": 13.4,
+      "endSec": 16.3
+    },
+    {
+      "id": "intermediate-045-003",
+      "text": "It is both ugly and beautiful at the same time.",
+      "startSec": 16.7,
+      "endSec": 19.9
+    },
+    {
+      "id": "intermediate-045-004",
+      "text": "That's why it's so exciting to watch.",
+      "startSec": 20.46,
+      "endSec": 22.82
+    },
+    {
+      "id": "intermediate-045-005",
+      "text": "Thai boxing was created by soldiers over 500 years ago.",
+      "startSec": 23.5,
+      "endSec": 27.57
+    },
+    {
+      "id": "intermediate-045-006",
+      "text": "The fighters use every part of their bodies, especially their feet, knees, and elbows to strike their opponents.",
+      "startSec": 27.57,
+      "endSec": 35.66
+    },
+    {
+      "id": "intermediate-045-007",
+      "text": "Their deadly style has earned them respect from other martial artists.",
+      "startSec": 36.12,
+      "endSec": 40.16
+    },
+    {
+      "id": "intermediate-045-008",
+      "text": "Surprisingly, the fights start off with a graceful dance.",
+      "startSec": 40.7,
+      "endSec": 44.26
+    },
+    {
+      "id": "intermediate-045-009",
+      "text": "The dance is in honor of the boxer's teachers.",
+      "startSec": 44.74,
+      "endSec": 47.6
+    },
+    {
+      "id": "intermediate-045-010",
+      "text": "There is even a small band which plays along with the dance and during the fight.",
+      "startSec": 48.06,
+      "endSec": 52.7
+    },
+    {
+      "id": "intermediate-045-011",
+      "text": "So who says tough guys don't dance?",
+      "startSec": 53.2,
+      "endSec": 55.5
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "da9daadff42f845bfd2c7407ee181a1b98b82a8f6528e3823904605a6c111056",
+    "automaticChecksOnly": true
+  }
+}

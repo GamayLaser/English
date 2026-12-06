@@ -1,0 +1,59 @@
+{
+  "id": "beginner-093",
+  "title": "初级 93 · Pride Comes Before a Fall（骄兵必败）",
+  "category": "beginner",
+  "lesson": 93,
+  "audioUrl": "/american-english/beginner-093.mp3",
+  "duration": 28.656,
+  "content": "Lesson 93.\nPride comes before a fall.\nThe teachings of Confucius tell us to be humble.\nPeople should not think too highly of themselves.\nNo matter how great one is, there is always someone greater.\nTherefore, we should be humble in our words and actions.\nWe should always remember the saying, pride comes before a fall.",
+  "cues": [
+    {
+      "id": "beginner-093-001",
+      "text": "Lesson 93.",
+      "startSec": 1.54,
+      "endSec": 2.84
+    },
+    {
+      "id": "beginner-093-002",
+      "text": "Pride comes before a fall.",
+      "startSec": 3.28,
+      "endSec": 5.28
+    },
+    {
+      "id": "beginner-093-003",
+      "text": "The teachings of Confucius tell us to be humble.",
+      "startSec": 6.08,
+      "endSec": 9.32
+    },
+    {
+      "id": "beginner-093-004",
+      "text": "People should not think too highly of themselves.",
+      "startSec": 9.9,
+      "endSec": 12.44
+    },
+    {
+      "id": "beginner-093-005",
+      "text": "No matter how great one is, there is always someone greater.",
+      "startSec": 13.16,
+      "endSec": 17.04
+    },
+    {
+      "id": "beginner-093-006",
+      "text": "Therefore, we should be humble in our words and actions.",
+      "startSec": 17.66,
+      "endSec": 21.04
+    },
+    {
+      "id": "beginner-093-007",
+      "text": "We should always remember the saying, pride comes before a fall.",
+      "startSec": 21.62,
+      "endSec": 26.36
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "ab9d37335443b9d0b562d6c76faa36653570888fc6479631e747d780f6853b71",
+    "automaticChecksOnly": true
+  }
+}

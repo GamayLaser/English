@@ -1,0 +1,3286 @@
+{
+  "state": "finished",
+  "total": 364,
+  "counts": {
+    "ready": 364
+  },
+  "updatedAt": "2026-12-05T16:55:54+0800",
+  "lessons": [
+    {
+      "id": "starter-001",
+      "title": "入门 1 · Greetings（打招呼）",
+      "category": "starter",
+      "lesson": 1,
+      "audioUrl": "/american-english/starter-001.mp3",
+      "status": "ready",
+      "duration": 38.008
+    },
+    {
+      "id": "starter-002",
+      "title": "入门 2 · Courtesy（礼貌）",
+      "category": "starter",
+      "lesson": 2,
+      "audioUrl": "/american-english/starter-002.mp3",
+      "status": "ready",
+      "duration": 38.2955
+    },
+    {
+      "id": "starter-003",
+      "title": "入门 3 · Name, Age and Nationality（姓名、年龄和国籍）",
+      "category": "starter",
+      "lesson": 3,
+      "audioUrl": "/american-english/starter-003.mp3",
+      "status": "ready",
+      "duration": 41.796
+    },
+    {
+      "id": "starter-004",
+      "title": "入门 4 · Introductions（介绍）",
+      "category": "starter",
+      "lesson": 4,
+      "audioUrl": "/american-english/starter-004.mp3",
+      "status": "ready",
+      "duration": 41.5085625
+    },
+    {
+      "id": "starter-005",
+      "title": "入门 5 · Occupations（职业）",
+      "category": "starter",
+      "lesson": 5,
+      "audioUrl": "/american-english/starter-005.mp3",
+      "status": "ready",
+      "duration": 44.095
+    },
+    {
+      "id": "starter-006",
+      "title": "入门 6 · Time（时间）",
+      "category": "starter",
+      "lesson": 6,
+      "audioUrl": "/american-english/starter-006.mp3",
+      "status": "ready",
+      "duration": 38.478375
+    },
+    {
+      "id": "starter-007",
+      "title": "入门 7 · Day and Date（日期）",
+      "category": "starter",
+      "lesson": 7,
+      "audioUrl": "/american-english/starter-007.mp3",
+      "status": "ready",
+      "duration": 40.202
+    },
+    {
+      "id": "starter-008",
+      "title": "入门 8 · The Weather（天气）",
+      "category": "starter",
+      "lesson": 8,
+      "audioUrl": "/american-english/starter-008.mp3",
+      "status": "ready",
+      "duration": 45.636
+    },
+    {
+      "id": "starter-009",
+      "title": "入门 9 · Telephone Conversation I（电话会话（一））",
+      "category": "starter",
+      "lesson": 9,
+      "audioUrl": "/american-english/starter-009.mp3",
+      "status": "ready",
+      "duration": 46.9420625
+    },
+    {
+      "id": "starter-010",
+      "title": "入门 10 · Telephone Conversation II（电话会话（二））",
+      "category": "starter",
+      "lesson": 10,
+      "audioUrl": "/american-english/starter-010.mp3",
+      "status": "ready",
+      "duration": 58.906125
+    },
+    {
+      "id": "starter-011",
+      "title": "入门 11 · Telephone Conversation III（电话会话（三））",
+      "category": "starter",
+      "lesson": 11,
+      "audioUrl": "/american-english/starter-011.mp3",
+      "status": "ready",
+      "duration": 47.20325
+    },
+    {
+      "id": "starter-012",
+      "title": "入门 12 · Buying Things（买东西）",
+      "category": "starter",
+      "lesson": 12,
+      "audioUrl": "/american-english/starter-012.mp3",
+      "status": "ready",
+      "duration": 41.169
+    },
+    {
+      "id": "starter-013",
+      "title": "入门 13 · At the Restaurant（在餐厅）",
+      "category": "starter",
+      "lesson": 13,
+      "audioUrl": "/american-english/starter-013.mp3",
+      "status": "ready",
+      "duration": 43.389
+    },
+    {
+      "id": "starter-014",
+      "title": "入门 14 · At the Clothing Store（在服装店）",
+      "category": "starter",
+      "lesson": 14,
+      "audioUrl": "/american-english/starter-014.mp3",
+      "status": "ready",
+      "duration": 48.3004375
+    },
+    {
+      "id": "starter-015",
+      "title": "入门 15 · At the Department Store（在百货商店）",
+      "category": "starter",
+      "lesson": 15,
+      "audioUrl": "/american-english/starter-015.mp3",
+      "status": "ready",
+      "duration": 52.0620625
+    },
+    {
+      "id": "starter-016",
+      "title": "入门 16 · At the Shoe Store（在鞋店）",
+      "category": "starter",
+      "lesson": 16,
+      "audioUrl": "/american-english/starter-016.mp3",
+      "status": "ready",
+      "duration": 50.338
+    },
+    {
+      "id": "starter-017",
+      "title": "入门 17 · At the Bookstore（在书店）",
+      "category": "starter",
+      "lesson": 17,
+      "audioUrl": "/american-english/starter-017.mp3",
+      "status": "ready",
+      "duration": 48.588
+    },
+    {
+      "id": "starter-018",
+      "title": "入门 18 · Taking a Taxi（搭乘出租车）",
+      "category": "starter",
+      "lesson": 18,
+      "audioUrl": "/american-english/starter-018.mp3",
+      "status": "ready",
+      "duration": 47.099
+    },
+    {
+      "id": "starter-019",
+      "title": "入门 19 · Booking a Room（订房间）",
+      "category": "starter",
+      "lesson": 19,
+      "audioUrl": "/american-english/starter-019.mp3",
+      "status": "ready",
+      "duration": 57.835125
+    },
+    {
+      "id": "starter-020",
+      "title": "入门 20 · Checking into a Hotel（办理住宿手续）",
+      "category": "starter",
+      "lesson": 20,
+      "audioUrl": "/american-english/starter-020.mp3",
+      "status": "ready",
+      "duration": 60.369
+    },
+    {
+      "id": "starter-021",
+      "title": "入门 21 · Changing Money（换钱）",
+      "category": "starter",
+      "lesson": 21,
+      "audioUrl": "/american-english/starter-021.mp3",
+      "status": "ready",
+      "duration": 53.838
+    },
+    {
+      "id": "starter-022",
+      "title": "入门 22 · Booking an Airline Ticket（订机票）",
+      "category": "starter",
+      "lesson": 22,
+      "audioUrl": "/american-english/starter-022.mp3",
+      "status": "ready",
+      "duration": 72.176
+    },
+    {
+      "id": "starter-023",
+      "title": "入门 23 · At the Airport I（在机场（一））",
+      "category": "starter",
+      "lesson": 23,
+      "audioUrl": "/american-english/starter-023.mp3",
+      "status": "ready",
+      "duration": 50.7559375
+    },
+    {
+      "id": "starter-024",
+      "title": "入门 24 · At the Airport II（在机场（二））",
+      "category": "starter",
+      "lesson": 24,
+      "audioUrl": "/american-english/starter-024.mp3",
+      "status": "ready",
+      "duration": 54.387
+    },
+    {
+      "id": "starter-025",
+      "title": "入门 25 · At the Post Office（在邮局）",
+      "category": "starter",
+      "lesson": 25,
+      "audioUrl": "/american-english/starter-025.mp3",
+      "status": "ready",
+      "duration": 50.887
+    },
+    {
+      "id": "starter-026",
+      "title": "入门 26 · At the Doctor's（看病）",
+      "category": "starter",
+      "lesson": 26,
+      "audioUrl": "/american-english/starter-026.mp3",
+      "status": "ready",
+      "duration": 49.528
+    },
+    {
+      "id": "starter-027",
+      "title": "入门 27 · At the Zoo（在动物园）",
+      "category": "starter",
+      "lesson": 27,
+      "audioUrl": "/american-english/starter-027.mp3",
+      "status": "ready",
+      "duration": 62.3543125
+    },
+    {
+      "id": "starter-028",
+      "title": "入门 28 · Going to the Movies（看电影）",
+      "category": "starter",
+      "lesson": 28,
+      "audioUrl": "/american-english/starter-028.mp3",
+      "status": "ready",
+      "duration": 46.053875
+    },
+    {
+      "id": "starter-029",
+      "title": "入门 29 · Job Interviews（求职面试）",
+      "category": "starter",
+      "lesson": 29,
+      "audioUrl": "/american-english/starter-029.mp3",
+      "status": "ready",
+      "duration": 53.0808125
+    },
+    {
+      "id": "starter-030",
+      "title": "入门 30 · Emergency Calls（紧急电话）",
+      "category": "starter",
+      "lesson": 30,
+      "audioUrl": "/american-english/starter-030.mp3",
+      "status": "ready",
+      "duration": 43.781
+    },
+    {
+      "id": "beginner-001",
+      "title": "初级 1 · Self Introduction（自我介绍）",
+      "category": "beginner",
+      "lesson": 1,
+      "audioUrl": "/american-english/beginner-001.mp3",
+      "status": "ready",
+      "duration": 24.555125
+    },
+    {
+      "id": "beginner-002",
+      "title": "初级 2 · Nice to Meet You（幸会）",
+      "category": "beginner",
+      "lesson": 2,
+      "audioUrl": "/american-english/beginner-002.mp3",
+      "status": "ready",
+      "duration": 17.058
+    },
+    {
+      "id": "beginner-003",
+      "title": "初级 3 · My Family（我的家人）",
+      "category": "beginner",
+      "lesson": 3,
+      "audioUrl": "/american-english/beginner-003.mp3",
+      "status": "ready",
+      "duration": 31.451
+    },
+    {
+      "id": "beginner-004",
+      "title": "初级 4 · What Do You Do?（你是做什么的？）",
+      "category": "beginner",
+      "lesson": 4,
+      "audioUrl": "/american-english/beginner-004.mp3",
+      "status": "ready",
+      "duration": 22.961625
+    },
+    {
+      "id": "beginner-005",
+      "title": "初级 5 · Tony and His Family（托尼和他的家人）",
+      "category": "beginner",
+      "lesson": 5,
+      "audioUrl": "/american-english/beginner-005.mp3",
+      "status": "ready",
+      "duration": 36.6498125
+    },
+    {
+      "id": "beginner-006",
+      "title": "初级 6 · Is This Your Dog?（这是你的狗吗？）",
+      "category": "beginner",
+      "lesson": 6,
+      "audioUrl": "/american-english/beginner-006.mp3",
+      "status": "ready",
+      "duration": 20.2449375
+    },
+    {
+      "id": "beginner-007",
+      "title": "初级 7 · Tony and Tina（托尼和蒂娜）",
+      "category": "beginner",
+      "lesson": 7,
+      "audioUrl": "/american-english/beginner-007.mp3",
+      "status": "ready",
+      "duration": 35.3959375
+    },
+    {
+      "id": "beginner-008",
+      "title": "初级 8 · Do You Speak Spanish?（你会说西班牙语吗？）",
+      "category": "beginner",
+      "lesson": 8,
+      "audioUrl": "/american-english/beginner-008.mp3",
+      "status": "ready",
+      "duration": 20.9240625
+    },
+    {
+      "id": "beginner-009",
+      "title": "初级 9 · A Busy Family（忙碌的家庭）",
+      "category": "beginner",
+      "lesson": 9,
+      "audioUrl": "/american-english/beginner-009.mp3",
+      "status": "ready",
+      "duration": 26.3836875
+    },
+    {
+      "id": "beginner-010",
+      "title": "初级 10 · What Are You Doing?（你在做什么？）",
+      "category": "beginner",
+      "lesson": 10,
+      "audioUrl": "/american-english/beginner-010.mp3",
+      "status": "ready",
+      "duration": 21.838375
+    },
+    {
+      "id": "beginner-011",
+      "title": "初级 11 · My Foreign Classmates（我的外籍同学）",
+      "category": "beginner",
+      "lesson": 11,
+      "audioUrl": "/american-english/beginner-011.mp3",
+      "status": "ready",
+      "duration": 26.3836875
+    },
+    {
+      "id": "beginner-012",
+      "title": "初级 12 · Where's Chen from?（小陈是哪一国人？）",
+      "category": "beginner",
+      "lesson": 12,
+      "audioUrl": "/american-english/beginner-012.mp3",
+      "status": "ready",
+      "duration": 22.909375
+    },
+    {
+      "id": "beginner-013",
+      "title": "初级 13 · Nobody Is at Home（没人在家）",
+      "category": "beginner",
+      "lesson": 13,
+      "audioUrl": "/american-english/beginner-013.mp3",
+      "status": "ready",
+      "duration": 38.087
+    },
+    {
+      "id": "beginner-014",
+      "title": "初级 14 · Why Are You Smiling?（你为什么在微笑？）",
+      "category": "beginner",
+      "lesson": 14,
+      "audioUrl": "/american-english/beginner-014.mp3",
+      "status": "ready",
+      "duration": 21.629375
+    },
+    {
+      "id": "beginner-015",
+      "title": "初级 15 · Mrs. Lee's Kitchen（李太太的厨房）",
+      "category": "beginner",
+      "lesson": 15,
+      "audioUrl": "/american-english/beginner-015.mp3",
+      "status": "ready",
+      "duration": 34.2988125
+    },
+    {
+      "id": "beginner-016",
+      "title": "初级 16 · Where Are My Keys?（我的钥匙在哪里？）",
+      "category": "beginner",
+      "lesson": 16,
+      "audioUrl": "/american-english/beginner-016.mp3",
+      "status": "ready",
+      "duration": 22.98775
+    },
+    {
+      "id": "beginner-017",
+      "title": "初级 17 · My Hometown（我的家乡）",
+      "category": "beginner",
+      "lesson": 17,
+      "audioUrl": "/american-english/beginner-017.mp3",
+      "status": "ready",
+      "duration": 31.269
+    },
+    {
+      "id": "beginner-018",
+      "title": "初级 18 · Is It near the Post Office?（就在邮局附近吗？）",
+      "category": "beginner",
+      "lesson": 18,
+      "audioUrl": "/american-english/beginner-018.mp3",
+      "status": "ready",
+      "duration": 24.8163125
+    },
+    {
+      "id": "beginner-019",
+      "title": "初级 19 · I Have Two Friends（我有两个朋友）",
+      "category": "beginner",
+      "lesson": 19,
+      "audioUrl": "/american-english/beginner-019.mp3",
+      "status": "ready",
+      "duration": 33.8285625
+    },
+    {
+      "id": "beginner-020",
+      "title": "初级 20 · She Is Beautiful（她很漂亮）",
+      "category": "beginner",
+      "lesson": 20,
+      "audioUrl": "/american-english/beginner-020.mp3",
+      "status": "ready",
+      "duration": 24.7640625
+    },
+    {
+      "id": "beginner-021",
+      "title": "初级 21 · I Don't Know Anyone（我谁都不认识）",
+      "category": "beginner",
+      "lesson": 21,
+      "audioUrl": "/american-english/beginner-021.mp3",
+      "status": "ready",
+      "duration": 34.795
+    },
+    {
+      "id": "beginner-022",
+      "title": "初级 22 · Do You Want to Dance?（你想跳舞吗？）",
+      "category": "beginner",
+      "lesson": 22,
+      "audioUrl": "/american-english/beginner-022.mp3",
+      "status": "ready",
+      "duration": 19.226125
+    },
+    {
+      "id": "beginner-023",
+      "title": "初级 23 · The Book Is Mine（这本书是我的）",
+      "category": "beginner",
+      "lesson": 23,
+      "audioUrl": "/american-english/beginner-023.mp3",
+      "status": "ready",
+      "duration": 32.287375
+    },
+    {
+      "id": "beginner-024",
+      "title": "初级 24 · It's Mine（它是我的）",
+      "category": "beginner",
+      "lesson": 24,
+      "audioUrl": "/american-english/beginner-024.mp3",
+      "status": "ready",
+      "duration": 23.170625
+    },
+    {
+      "id": "beginner-025",
+      "title": "初级 25 · My Father（我的父亲）",
+      "category": "beginner",
+      "lesson": 25,
+      "audioUrl": "/american-english/beginner-025.mp3",
+      "status": "ready",
+      "duration": 32.7053125
+    },
+    {
+      "id": "beginner-026",
+      "title": "初级 26 · He Usually Plays Tennis（他通常打网球）",
+      "category": "beginner",
+      "lesson": 26,
+      "audioUrl": "/american-english/beginner-026.mp3",
+      "status": "ready",
+      "duration": 22.5698125
+    },
+    {
+      "id": "beginner-027",
+      "title": "初级 27 · Jack and His Dog（杰克和他的狗）",
+      "category": "beginner",
+      "lesson": 27,
+      "audioUrl": "/american-english/beginner-027.mp3",
+      "status": "ready",
+      "duration": 27.5853125
+    },
+    {
+      "id": "beginner-028",
+      "title": "初级 28 · I Always Walk（我都是走路去）",
+      "category": "beginner",
+      "lesson": 28,
+      "audioUrl": "/american-english/beginner-028.mp3",
+      "status": "ready",
+      "duration": 20.819625
+    },
+    {
+      "id": "beginner-029",
+      "title": "初级 29 · Poor Dick（可怜的迪克）",
+      "category": "beginner",
+      "lesson": 29,
+      "audioUrl": "/american-english/beginner-029.mp3",
+      "status": "ready",
+      "duration": 32.6530625
+    },
+    {
+      "id": "beginner-030",
+      "title": "初级 30 · Money Doesn't Grow on Trees（挣钱是很辛苦的）",
+      "category": "beginner",
+      "lesson": 30,
+      "audioUrl": "/american-english/beginner-030.mp3",
+      "status": "ready",
+      "duration": 23.8236875
+    },
+    {
+      "id": "beginner-031",
+      "title": "初级 31 · Poor Amy（可怜的艾米）",
+      "category": "beginner",
+      "lesson": 31,
+      "audioUrl": "/american-english/beginner-031.mp3",
+      "status": "ready",
+      "duration": 29.831875
+    },
+    {
+      "id": "beginner-032",
+      "title": "初级 32 · Coins for the Phone（打投币电话）",
+      "category": "beginner",
+      "lesson": 32,
+      "audioUrl": "/american-english/beginner-032.mp3",
+      "status": "ready",
+      "duration": 17.86775
+    },
+    {
+      "id": "beginner-033",
+      "title": "初级 33 · She Wants to Wear Something Formal（她想穿正式的衣服）",
+      "category": "beginner",
+      "lesson": 33,
+      "audioUrl": "/american-english/beginner-033.mp3",
+      "status": "ready",
+      "duration": 35.2653125
+    },
+    {
+      "id": "beginner-034",
+      "title": "初级 34 · Let's Go to a Disco（咱们到迪斯科舞厅去）",
+      "category": "beginner",
+      "lesson": 34,
+      "audioUrl": "/american-english/beginner-034.mp3",
+      "status": "ready",
+      "duration": 22.2301875
+    },
+    {
+      "id": "beginner-035",
+      "title": "初级 35 · There's Little Food（菜很少）",
+      "category": "beginner",
+      "lesson": 35,
+      "audioUrl": "/american-english/beginner-035.mp3",
+      "status": "ready",
+      "duration": 31.3730625
+    },
+    {
+      "id": "beginner-036",
+      "title": "初级 36 · A Lot of Bills（许多账单）",
+      "category": "beginner",
+      "lesson": 36,
+      "audioUrl": "/american-english/beginner-036.mp3",
+      "status": "ready",
+      "duration": 17.789375
+    },
+    {
+      "id": "beginner-037",
+      "title": "初级 37 · A Wonderful Time（美好时光）",
+      "category": "beginner",
+      "lesson": 37,
+      "audioUrl": "/american-english/beginner-037.mp3",
+      "status": "ready",
+      "duration": 31.6343125
+    },
+    {
+      "id": "beginner-038",
+      "title": "初级 38 · Nobody Answered the Phone（没人接电话）",
+      "category": "beginner",
+      "lesson": 38,
+      "audioUrl": "/american-english/beginner-038.mp3",
+      "status": "ready",
+      "duration": 25.3126875
+    },
+    {
+      "id": "beginner-039",
+      "title": "初级 39 · Homesickness（乡愁）",
+      "category": "beginner",
+      "lesson": 39,
+      "audioUrl": "/american-english/beginner-039.mp3",
+      "status": "ready",
+      "duration": 26.4620625
+    },
+    {
+      "id": "beginner-040",
+      "title": "初级 40 · Everybody Spoke English（大家都说英语）",
+      "category": "beginner",
+      "lesson": 40,
+      "audioUrl": "/american-english/beginner-040.mp3",
+      "status": "ready",
+      "duration": 21.60325
+    },
+    {
+      "id": "beginner-041",
+      "title": "初级 41 · Going Camping（露营）",
+      "category": "beginner",
+      "lesson": 41,
+      "audioUrl": "/american-english/beginner-041.mp3",
+      "status": "ready",
+      "duration": 38.191
+    },
+    {
+      "id": "beginner-042",
+      "title": "初级 42 · Are You Having Fun?（你玩得愉快吗？）",
+      "category": "beginner",
+      "lesson": 42,
+      "audioUrl": "/american-english/beginner-042.mp3",
+      "status": "ready",
+      "duration": 17.737125
+    },
+    {
+      "id": "beginner-043",
+      "title": "初级 43 · Killing Two Birds with One Stone（两全其美）",
+      "category": "beginner",
+      "lesson": 43,
+      "audioUrl": "/american-english/beginner-043.mp3",
+      "status": "ready",
+      "duration": 28.7608125
+    },
+    {
+      "id": "beginner-044",
+      "title": "初级 44 · She Had a Bad Cold（她患了重感冒）",
+      "category": "beginner",
+      "lesson": 44,
+      "audioUrl": "/american-english/beginner-044.mp3",
+      "status": "ready",
+      "duration": 20.5845
+    },
+    {
+      "id": "beginner-045",
+      "title": "初级 45 · What a Nightmare!（真是一场噩梦啊！）",
+      "category": "beginner",
+      "lesson": 45,
+      "audioUrl": "/american-english/beginner-045.mp3",
+      "status": "ready",
+      "duration": 34.0636875
+    },
+    {
+      "id": "beginner-046",
+      "title": "初级 46 · A Terrible Headache（头痛得很厉害）",
+      "category": "beginner",
+      "lesson": 46,
+      "audioUrl": "/american-english/beginner-046.mp3",
+      "status": "ready",
+      "duration": 17.2669375
+    },
+    {
+      "id": "beginner-047",
+      "title": "初级 47 · Be Polite（要有礼貌）",
+      "category": "beginner",
+      "lesson": 47,
+      "audioUrl": "/american-english/beginner-047.mp3",
+      "status": "ready",
+      "duration": 29.179
+    },
+    {
+      "id": "beginner-048",
+      "title": "初级 48 · Don't Mention It（别客气）",
+      "category": "beginner",
+      "lesson": 48,
+      "audioUrl": "/american-english/beginner-048.mp3",
+      "status": "ready",
+      "duration": 15.9346875
+    },
+    {
+      "id": "beginner-049",
+      "title": "初级 49 · Never Talk to Strangers（千万别跟陌生人说话）",
+      "category": "beginner",
+      "lesson": 49,
+      "audioUrl": "/american-english/beginner-049.mp3",
+      "status": "ready",
+      "duration": 38.9224375
+    },
+    {
+      "id": "beginner-050",
+      "title": "初级 50 · You're Sally, Aren't You?（你是萨莉，对不对？）",
+      "category": "beginner",
+      "lesson": 50,
+      "audioUrl": "/american-english/beginner-050.mp3",
+      "status": "ready",
+      "duration": 22.4391875
+    },
+    {
+      "id": "beginner-051",
+      "title": "初级 51 · My Girlfriend（我的女友）",
+      "category": "beginner",
+      "lesson": 51,
+      "audioUrl": "/american-english/beginner-051.mp3",
+      "status": "ready",
+      "duration": 33.9330625
+    },
+    {
+      "id": "beginner-052",
+      "title": "初级 52 · Sam's OK（山姆不错）",
+      "category": "beginner",
+      "lesson": 52,
+      "audioUrl": "/american-english/beginner-052.mp3",
+      "status": "ready",
+      "duration": 23.3535
+    },
+    {
+      "id": "beginner-053",
+      "title": "初级 53 · Country Life（乡间生活）",
+      "category": "beginner",
+      "lesson": 53,
+      "audioUrl": "/american-english/beginner-053.mp3",
+      "status": "ready",
+      "duration": 26.6188125
+    },
+    {
+      "id": "beginner-054",
+      "title": "初级 54 · I Like Brighter Colors（我喜欢较明亮的颜色）",
+      "category": "beginner",
+      "lesson": 54,
+      "audioUrl": "/american-english/beginner-054.mp3",
+      "status": "ready",
+      "duration": 21.969
+    },
+    {
+      "id": "beginner-055",
+      "title": "初级 55 · More Is Not Always Better（多未必佳）",
+      "category": "beginner",
+      "lesson": 55,
+      "audioUrl": "/american-english/beginner-055.mp3",
+      "status": "ready",
+      "duration": 31.3469375
+    },
+    {
+      "id": "beginner-056",
+      "title": "初级 56 · I Want the Cheaper One（我要买那块便宜的手表）",
+      "category": "beginner",
+      "lesson": 56,
+      "audioUrl": "/american-english/beginner-056.mp3",
+      "status": "ready",
+      "duration": 20.1143125
+    },
+    {
+      "id": "beginner-057",
+      "title": "初级 57 · The Elephant and the Whale（大象与鲸鱼）",
+      "category": "beginner",
+      "lesson": 57,
+      "audioUrl": "/american-english/beginner-057.mp3",
+      "status": "ready",
+      "duration": 32.5746875
+    },
+    {
+      "id": "beginner-058",
+      "title": "初级 58 · The Smartest Teacher（最聪明的老师）",
+      "category": "beginner",
+      "lesson": 58,
+      "audioUrl": "/american-english/beginner-058.mp3",
+      "status": "ready",
+      "duration": 25.678
+    },
+    {
+      "id": "beginner-059",
+      "title": "初级 59 · My Best Friend（我最好的朋友）",
+      "category": "beginner",
+      "lesson": 59,
+      "audioUrl": "/american-english/beginner-059.mp3",
+      "status": "ready",
+      "duration": 29.127
+    },
+    {
+      "id": "beginner-060",
+      "title": "初级 60 · The Longest River in the World（世界上最长的河流）",
+      "category": "beginner",
+      "lesson": 60,
+      "audioUrl": "/american-english/beginner-060.mp3",
+      "status": "ready",
+      "duration": 25.1298125
+    },
+    {
+      "id": "beginner-061",
+      "title": "初级 61 · The Hare and the Turtle（兔子与乌龟）",
+      "category": "beginner",
+      "lesson": 61,
+      "audioUrl": "/american-english/beginner-061.mp3",
+      "status": "ready",
+      "duration": 40.6204375
+    },
+    {
+      "id": "beginner-062",
+      "title": "初级 62 · Practice Makes Perfect（熟能生巧）",
+      "category": "beginner",
+      "lesson": 62,
+      "audioUrl": "/american-english/beginner-062.mp3",
+      "status": "ready",
+      "duration": 20.689
+    },
+    {
+      "id": "beginner-063",
+      "title": "初级 63 · Saving a Drowning Boy（救难记）",
+      "category": "beginner",
+      "lesson": 63,
+      "audioUrl": "/american-english/beginner-063.mp3",
+      "status": "ready",
+      "duration": 36.598
+    },
+    {
+      "id": "beginner-064",
+      "title": "初级 64 · Dan's a Good Swimmer（丹很会游泳）",
+      "category": "beginner",
+      "lesson": 64,
+      "audioUrl": "/american-english/beginner-064.mp3",
+      "status": "ready",
+      "duration": 23.7714375
+    },
+    {
+      "id": "beginner-065",
+      "title": "初级 65 · The Fortune-teller（算命师）",
+      "category": "beginner",
+      "lesson": 65,
+      "audioUrl": "/american-english/beginner-065.mp3",
+      "status": "ready",
+      "duration": 32.758
+    },
+    {
+      "id": "beginner-066",
+      "title": "初级 66 · Will It Leave on Time?（它会准时开吗？）",
+      "category": "beginner",
+      "lesson": 66,
+      "audioUrl": "/american-english/beginner-066.mp3",
+      "status": "ready",
+      "duration": 17.4236875
+    },
+    {
+      "id": "beginner-067",
+      "title": "初级 67 · Getting Married（结婚）",
+      "category": "beginner",
+      "lesson": 67,
+      "audioUrl": "/american-english/beginner-067.mp3",
+      "status": "ready",
+      "duration": 27.167375
+    },
+    {
+      "id": "beginner-068",
+      "title": "初级 68 · Are You Going to Come?（你会来吗？）",
+      "category": "beginner",
+      "lesson": 68,
+      "audioUrl": "/american-english/beginner-068.mp3",
+      "status": "ready",
+      "duration": 21.1591875
+    },
+    {
+      "id": "beginner-069",
+      "title": "初级 69 · Running a Bookstore（经营书店）",
+      "category": "beginner",
+      "lesson": 69,
+      "audioUrl": "/american-english/beginner-069.mp3",
+      "status": "ready",
+      "duration": 25.0514375
+    },
+    {
+      "id": "beginner-070",
+      "title": "初级 70 · When Will You Be Moving?（你什么时候搬家？）",
+      "category": "beginner",
+      "lesson": 70,
+      "audioUrl": "/american-english/beginner-070.mp3",
+      "status": "ready",
+      "duration": 17.972
+    },
+    {
+      "id": "beginner-071",
+      "title": "初级 71 · Working Hard（努力用功）",
+      "category": "beginner",
+      "lesson": 71,
+      "audioUrl": "/american-english/beginner-071.mp3",
+      "status": "ready",
+      "duration": 30.563
+    },
+    {
+      "id": "beginner-072",
+      "title": "初级 72 · Remember to Wash（别忘了漱洗）",
+      "category": "beginner",
+      "lesson": 72,
+      "audioUrl": "/american-english/beginner-072.mp3",
+      "status": "ready",
+      "duration": 22.3869375
+    },
+    {
+      "id": "beginner-073",
+      "title": "初级 73 · Joe's Restaurant（乔的餐厅）",
+      "category": "beginner",
+      "lesson": 73,
+      "audioUrl": "/american-english/beginner-073.mp3",
+      "status": "ready",
+      "duration": 29.9363125
+    },
+    {
+      "id": "beginner-074",
+      "title": "初级 74 · You Ought to Learn to Swim（你应当学习游泳）",
+      "category": "beginner",
+      "lesson": 74,
+      "audioUrl": "/american-english/beginner-074.mp3",
+      "status": "ready",
+      "duration": 17.1885625
+    },
+    {
+      "id": "beginner-075",
+      "title": "初级 75 · Michael's Dream（迈克尔的梦想）",
+      "category": "beginner",
+      "lesson": 75,
+      "audioUrl": "/american-english/beginner-075.mp3",
+      "status": "ready",
+      "duration": 30.87675
+    },
+    {
+      "id": "beginner-076",
+      "title": "初级 76 · I Want to Be a Doctor（我想当医生）",
+      "category": "beginner",
+      "lesson": 76,
+      "audioUrl": "/american-english/beginner-076.mp3",
+      "status": "ready",
+      "duration": 17.2930625
+    },
+    {
+      "id": "beginner-077",
+      "title": "初级 77 · Rome Wasn't Built in a Day（罗马不是一天建成的）",
+      "category": "beginner",
+      "lesson": 77,
+      "audioUrl": "/american-english/beginner-077.mp3",
+      "status": "ready",
+      "duration": 33.28
+    },
+    {
+      "id": "beginner-078",
+      "title": "初级 78 · Don't Be Discouraged（不要泄气）",
+      "category": "beginner",
+      "lesson": 78,
+      "audioUrl": "/american-english/beginner-078.mp3",
+      "status": "ready",
+      "duration": 20.32325
+    },
+    {
+      "id": "beginner-079",
+      "title": "初级 79 · Showing Off（炫耀）",
+      "category": "beginner",
+      "lesson": 79,
+      "audioUrl": "/american-english/beginner-079.mp3",
+      "status": "ready",
+      "duration": 27.14125
+    },
+    {
+      "id": "beginner-080",
+      "title": "初级 80 · I'm Good at Cooking（我擅长烹饪）",
+      "category": "beginner",
+      "lesson": 80,
+      "audioUrl": "/american-english/beginner-080.mp3",
+      "status": "ready",
+      "duration": 14.9943125
+    },
+    {
+      "id": "beginner-081",
+      "title": "初级 81 · A Heavy Price to Pay（惨重的代价）",
+      "category": "beginner",
+      "lesson": 81,
+      "audioUrl": "/american-english/beginner-081.mp3",
+      "status": "ready",
+      "duration": 35.631
+    },
+    {
+      "id": "beginner-082",
+      "title": "初级 82 · Smoking Isn't Allowed（不准吸烟）",
+      "category": "beginner",
+      "lesson": 82,
+      "audioUrl": "/american-english/beginner-082.mp3",
+      "status": "ready",
+      "duration": 22.831
+    },
+    {
+      "id": "beginner-083",
+      "title": "初级 83 · A Nice Person（大好人）",
+      "category": "beginner",
+      "lesson": 83,
+      "audioUrl": "/american-english/beginner-083.mp3",
+      "status": "ready",
+      "duration": 28.342875
+    },
+    {
+      "id": "beginner-084",
+      "title": "初级 84 · What's She Like?（她是什么样的人呢？）",
+      "category": "beginner",
+      "lesson": 84,
+      "audioUrl": "/american-english/beginner-084.mp3",
+      "status": "ready",
+      "duration": 20.3755
+    },
+    {
+      "id": "beginner-085",
+      "title": "初级 85 · Blood Types（血型）",
+      "category": "beginner",
+      "lesson": 85,
+      "audioUrl": "/american-english/beginner-085.mp3",
+      "status": "ready",
+      "duration": 34.534
+    },
+    {
+      "id": "beginner-086",
+      "title": "初级 86 · What's Your Blood Type?（你是什么血型？）",
+      "category": "beginner",
+      "lesson": 86,
+      "audioUrl": "/american-english/beginner-086.mp3",
+      "status": "ready",
+      "duration": 20.062
+    },
+    {
+      "id": "beginner-087",
+      "title": "初级 87 · Society Is Changing Rapidly（社会正快速地变化）",
+      "category": "beginner",
+      "lesson": 87,
+      "audioUrl": "/american-english/beginner-087.mp3",
+      "status": "ready",
+      "duration": 32.7575625
+    },
+    {
+      "id": "beginner-088",
+      "title": "初级 88 · You Need a Vacation（你需要度个假）",
+      "category": "beginner",
+      "lesson": 88,
+      "audioUrl": "/american-english/beginner-088.mp3",
+      "status": "ready",
+      "duration": 18.6775625
+    },
+    {
+      "id": "beginner-089",
+      "title": "初级 89 · Australia（澳大利亚）",
+      "category": "beginner",
+      "lesson": 89,
+      "audioUrl": "/american-english/beginner-089.mp3",
+      "status": "ready",
+      "duration": 32.0
+    },
+    {
+      "id": "beginner-090",
+      "title": "初级 90 · A Good Place to Visit（一个好玩的地方）",
+      "category": "beginner",
+      "lesson": 90,
+      "audioUrl": "/american-english/beginner-090.mp3",
+      "status": "ready",
+      "duration": 20.584
+    },
+    {
+      "id": "beginner-091",
+      "title": "初级 91 · Computers（电子计算机）",
+      "category": "beginner",
+      "lesson": 91,
+      "audioUrl": "/american-english/beginner-091.mp3",
+      "status": "ready",
+      "duration": 37.6685625
+    },
+    {
+      "id": "beginner-092",
+      "title": "初级 92 · Hold On, Please（请等一下）",
+      "category": "beginner",
+      "lesson": 92,
+      "audioUrl": "/american-english/beginner-092.mp3",
+      "status": "ready",
+      "duration": 24.32
+    },
+    {
+      "id": "beginner-093",
+      "title": "初级 93 · Pride Comes Before a Fall（骄兵必败）",
+      "category": "beginner",
+      "lesson": 93,
+      "audioUrl": "/american-english/beginner-093.mp3",
+      "status": "ready",
+      "duration": 28.656
+    },
+    {
+      "id": "beginner-094",
+      "title": "初级 94 · Congratulations（恭喜）",
+      "category": "beginner",
+      "lesson": 94,
+      "audioUrl": "/american-english/beginner-094.mp3",
+      "status": "ready",
+      "duration": 17.789375
+    },
+    {
+      "id": "beginner-095",
+      "title": "初级 95 · A Balanced Diet（均衡的饮食）",
+      "category": "beginner",
+      "lesson": 95,
+      "audioUrl": "/american-english/beginner-095.mp3",
+      "status": "ready",
+      "duration": 33.64575
+    },
+    {
+      "id": "beginner-096",
+      "title": "初级 96 · You're Looking Great!（你看起来棒极了!）",
+      "category": "beginner",
+      "lesson": 96,
+      "audioUrl": "/american-english/beginner-096.mp3",
+      "status": "ready",
+      "duration": 17.6326875
+    },
+    {
+      "id": "beginner-097",
+      "title": "初级 97 · By Taxi（乘坐出租车）",
+      "category": "beginner",
+      "lesson": 97,
+      "audioUrl": "/american-english/beginner-097.mp3",
+      "status": "ready",
+      "duration": 30.72
+    },
+    {
+      "id": "beginner-098",
+      "title": "初级 98 · Where to, Lady?（小姐，你要到哪里去？）",
+      "category": "beginner",
+      "lesson": 98,
+      "audioUrl": "/american-english/beginner-098.mp3",
+      "status": "ready",
+      "duration": 11.9901875
+    },
+    {
+      "id": "beginner-099",
+      "title": "初级 99 · Asking for Directions（问路）",
+      "category": "beginner",
+      "lesson": 99,
+      "audioUrl": "/american-english/beginner-099.mp3",
+      "status": "ready",
+      "duration": 34.638375
+    },
+    {
+      "id": "beginner-100",
+      "title": "初级 100 · Turn Right（向右转）",
+      "category": "beginner",
+      "lesson": 100,
+      "audioUrl": "/american-english/beginner-100.mp3",
+      "status": "ready",
+      "duration": 28.0555
+    },
+    {
+      "id": "beginner-101",
+      "title": "初级 101 · Who Discovered America?（谁发现了美洲？）",
+      "category": "beginner",
+      "lesson": 101,
+      "audioUrl": "/american-english/beginner-101.mp3",
+      "status": "ready",
+      "duration": 38.139
+    },
+    {
+      "id": "beginner-102",
+      "title": "初级 102 · The Same First Name（同名）",
+      "category": "beginner",
+      "lesson": 102,
+      "audioUrl": "/american-english/beginner-102.mp3",
+      "status": "ready",
+      "duration": 17.4498125
+    },
+    {
+      "id": "beginner-103",
+      "title": "初级 103 · Air Pollution（空气污染）",
+      "category": "beginner",
+      "lesson": 103,
+      "audioUrl": "/american-english/beginner-103.mp3",
+      "status": "ready",
+      "duration": 34.2204375
+    },
+    {
+      "id": "beginner-104",
+      "title": "初级 104 · We Need Fresh Air（我们需要新鲜空气）",
+      "category": "beginner",
+      "lesson": 104,
+      "audioUrl": "/american-english/beginner-104.mp3",
+      "status": "ready",
+      "duration": 20.454
+    },
+    {
+      "id": "beginner-105",
+      "title": "初级 105 · Recycling（资源回收再利用）",
+      "category": "beginner",
+      "lesson": 105,
+      "audioUrl": "/american-english/beginner-105.mp3",
+      "status": "ready",
+      "duration": 33.8808125
+    },
+    {
+      "id": "beginner-106",
+      "title": "初级 106 · Litterbugs（垃圾虫）",
+      "category": "beginner",
+      "lesson": 106,
+      "audioUrl": "/american-english/beginner-106.mp3",
+      "status": "ready",
+      "duration": 19.696
+    },
+    {
+      "id": "beginner-107",
+      "title": "初级 107 · The Secret of Longevity（长寿的秘诀）",
+      "category": "beginner",
+      "lesson": 107,
+      "audioUrl": "/american-english/beginner-107.mp3",
+      "status": "ready",
+      "duration": 35.788
+    },
+    {
+      "id": "beginner-108",
+      "title": "初级 108 · Slow Down（慢下来）",
+      "category": "beginner",
+      "lesson": 108,
+      "audioUrl": "/american-english/beginner-108.mp3",
+      "status": "ready",
+      "duration": 17.4759375
+    },
+    {
+      "id": "beginner-109",
+      "title": "初级 109 · Discovering Africa（探索非洲）",
+      "category": "beginner",
+      "lesson": 109,
+      "audioUrl": "/american-english/beginner-109.mp3",
+      "status": "ready",
+      "duration": 35.0301875
+    },
+    {
+      "id": "beginner-110",
+      "title": "初级 110 · Easier Said than Done（说来容易做来难）",
+      "category": "beginner",
+      "lesson": 110,
+      "audioUrl": "/american-english/beginner-110.mp3",
+      "status": "ready",
+      "duration": 18.2335
+    },
+    {
+      "id": "beginner-111",
+      "title": "初级 111 · Confucius（孔子）",
+      "category": "beginner",
+      "lesson": 111,
+      "audioUrl": "/american-english/beginner-111.mp3",
+      "status": "ready",
+      "duration": 36.415
+    },
+    {
+      "id": "beginner-112",
+      "title": "初级 112 · It's My Pleasure（不客气）",
+      "category": "beginner",
+      "lesson": 112,
+      "audioUrl": "/american-english/beginner-112.mp3",
+      "status": "ready",
+      "duration": 20.48
+    },
+    {
+      "id": "beginner-113",
+      "title": "初级 113 · Something Well Begun Is Half Done（好的开始是成功的一半）",
+      "category": "beginner",
+      "lesson": 113,
+      "audioUrl": "/american-english/beginner-113.mp3",
+      "status": "ready",
+      "duration": 34.142
+    },
+    {
+      "id": "beginner-114",
+      "title": "初级 114 · No Pain, No Gain（一分耕耘，一分收获）",
+      "category": "beginner",
+      "lesson": 114,
+      "audioUrl": "/american-english/beginner-114.mp3",
+      "status": "ready",
+      "duration": 18.8343125
+    },
+    {
+      "id": "beginner-115",
+      "title": "初级 115 · Wait and See（静候观望）",
+      "category": "beginner",
+      "lesson": 115,
+      "audioUrl": "/american-english/beginner-115.mp3",
+      "status": "ready",
+      "duration": 36.2840625
+    },
+    {
+      "id": "beginner-116",
+      "title": "初级 116 · We're Engaged（我们订婚了）",
+      "category": "beginner",
+      "lesson": 116,
+      "audioUrl": "/american-english/beginner-116.mp3",
+      "status": "ready",
+      "duration": 18.8604375
+    },
+    {
+      "id": "beginner-117",
+      "title": "初级 117 · Time Flies（光阴似箭）",
+      "category": "beginner",
+      "lesson": 117,
+      "audioUrl": "/american-english/beginner-117.mp3",
+      "status": "ready",
+      "duration": 32.418
+    },
+    {
+      "id": "beginner-118",
+      "title": "初级 118 · The Eiffel Tower（埃菲尔铁塔）",
+      "category": "beginner",
+      "lesson": 118,
+      "audioUrl": "/american-english/beginner-118.mp3",
+      "status": "ready",
+      "duration": 17.946125
+    },
+    {
+      "id": "beginner-119",
+      "title": "初级 119 · My Name Isn't Jack（我的名字不是杰克）",
+      "category": "beginner",
+      "lesson": 119,
+      "audioUrl": "/american-english/beginner-119.mp3",
+      "status": "ready",
+      "duration": 34.2204375
+    },
+    {
+      "id": "beginner-120",
+      "title": "初级 120 · It's My Treat（由我做东）",
+      "category": "beginner",
+      "lesson": 120,
+      "audioUrl": "/american-english/beginner-120.mp3",
+      "status": "ready",
+      "duration": 20.3755
+    },
+    {
+      "id": "beginner-121",
+      "title": "初级 121 · The Greatest Killers（最大的杀手）",
+      "category": "beginner",
+      "lesson": 121,
+      "audioUrl": "/american-english/beginner-121.mp3",
+      "status": "ready",
+      "duration": 42.9191875
+    },
+    {
+      "id": "beginner-122",
+      "title": "初级 122 · I Quit Smoking（我戒烟了）",
+      "category": "beginner",
+      "lesson": 122,
+      "audioUrl": "/american-english/beginner-122.mp3",
+      "status": "ready",
+      "duration": 23.4840625
+    },
+    {
+      "id": "beginner-123",
+      "title": "初级 123 · An Accident（一桩事故）",
+      "category": "beginner",
+      "lesson": 123,
+      "audioUrl": "/american-english/beginner-123.mp3",
+      "status": "ready",
+      "duration": 39.523
+    },
+    {
+      "id": "beginner-124",
+      "title": "初级 124 · Beautiful Shanghai（美丽的上海市）",
+      "category": "beginner",
+      "lesson": 124,
+      "audioUrl": "/american-english/beginner-124.mp3",
+      "status": "ready",
+      "duration": 14.158375
+    },
+    {
+      "id": "beginner-125",
+      "title": "初级 125 · Studying Seriously（认真地学）",
+      "category": "beginner",
+      "lesson": 125,
+      "audioUrl": "/american-english/beginner-125.mp3",
+      "status": "ready",
+      "duration": 42.3445
+    },
+    {
+      "id": "beginner-126",
+      "title": "初级 126 · Playing the Piano（弹钢琴）",
+      "category": "beginner",
+      "lesson": 126,
+      "audioUrl": "/american-english/beginner-126.mp3",
+      "status": "ready",
+      "duration": 20.297125
+    },
+    {
+      "id": "beginner-127",
+      "title": "初级 127 · An Honest Man（诚实的人）",
+      "category": "beginner",
+      "lesson": 127,
+      "audioUrl": "/american-english/beginner-127.mp3",
+      "status": "ready",
+      "duration": 29.70125
+    },
+    {
+      "id": "beginner-128",
+      "title": "初级 128 · The Job Interview（工作面试）",
+      "category": "beginner",
+      "lesson": 128,
+      "audioUrl": "/american-english/beginner-128.mp3",
+      "status": "ready",
+      "duration": 22.4653125
+    },
+    {
+      "id": "beginner-129",
+      "title": "初级 129 · Seven Years' Bad Luck（七年的背运）",
+      "category": "beginner",
+      "lesson": 129,
+      "audioUrl": "/american-english/beginner-129.mp3",
+      "status": "ready",
+      "duration": 40.6204375
+    },
+    {
+      "id": "beginner-130",
+      "title": "初级 130 · He Will Bite You（它会咬你）",
+      "category": "beginner",
+      "lesson": 130,
+      "audioUrl": "/american-english/beginner-130.mp3",
+      "status": "ready",
+      "duration": 22.8049375
+    },
+    {
+      "id": "beginner-131",
+      "title": "初级 131 · If I Were a Millionaire（假如我是百万富翁）",
+      "category": "beginner",
+      "lesson": 131,
+      "audioUrl": "/american-english/beginner-131.mp3",
+      "status": "ready",
+      "duration": 35.0301875
+    },
+    {
+      "id": "beginner-132",
+      "title": "初级 132 · A Good Citizen（好公民）",
+      "category": "beginner",
+      "lesson": 132,
+      "audioUrl": "/american-english/beginner-132.mp3",
+      "status": "ready",
+      "duration": 22.4653125
+    },
+    {
+      "id": "beginner-133",
+      "title": "初级 133 · Dealing with Exams（应付考试）",
+      "category": "beginner",
+      "lesson": 133,
+      "audioUrl": "/american-english/beginner-133.mp3",
+      "status": "ready",
+      "duration": 45.3746875
+    },
+    {
+      "id": "beginner-134",
+      "title": "初级 134 · Guess What?（你猜怎么了？）",
+      "category": "beginner",
+      "lesson": 134,
+      "audioUrl": "/american-english/beginner-134.mp3",
+      "status": "ready",
+      "duration": 16.431
+    },
+    {
+      "id": "beginner-135",
+      "title": "初级 135 · Just Do It（即说即做）",
+      "category": "beginner",
+      "lesson": 135,
+      "audioUrl": "/american-english/beginner-135.mp3",
+      "status": "ready",
+      "duration": 32.8620625
+    },
+    {
+      "id": "beginner-136",
+      "title": "初级 136 · Are You Free?（你有空吗？）",
+      "category": "beginner",
+      "lesson": 136,
+      "audioUrl": "/american-english/beginner-136.mp3",
+      "status": "ready",
+      "duration": 23.745
+    },
+    {
+      "id": "beginner-137",
+      "title": "初级 137 · Van Gogh（梵高）",
+      "category": "beginner",
+      "lesson": 137,
+      "audioUrl": "/american-english/beginner-137.mp3",
+      "status": "ready",
+      "duration": 35.5526875
+    },
+    {
+      "id": "beginner-138",
+      "title": "初级 138 · You're Beautiful（你很漂亮）",
+      "category": "beginner",
+      "lesson": 138,
+      "audioUrl": "/american-english/beginner-138.mp3",
+      "status": "ready",
+      "duration": 17.1624375
+    },
+    {
+      "id": "beginner-139",
+      "title": "初级 139 · Don't Be Shy（不要害羞）",
+      "category": "beginner",
+      "lesson": 139,
+      "audioUrl": "/american-english/beginner-139.mp3",
+      "status": "ready",
+      "duration": 32.287375
+    },
+    {
+      "id": "beginner-140",
+      "title": "初级 140 · What's New?（近况如何？）",
+      "category": "beginner",
+      "lesson": 140,
+      "audioUrl": "/american-english/beginner-140.mp3",
+      "status": "ready",
+      "duration": 19.618
+    },
+    {
+      "id": "beginner-141",
+      "title": "初级 141 · Global Warming（全球气温上升）",
+      "category": "beginner",
+      "lesson": 141,
+      "audioUrl": "/american-english/beginner-141.mp3",
+      "status": "ready",
+      "duration": 40.6204375
+    },
+    {
+      "id": "beginner-142",
+      "title": "初级 142 · No Smoking（禁止吸烟）",
+      "category": "beginner",
+      "lesson": 142,
+      "audioUrl": "/american-english/beginner-142.mp3",
+      "status": "ready",
+      "duration": 17.1885625
+    },
+    {
+      "id": "beginner-143",
+      "title": "初级 143 · Man's Best Friend（人类最好的朋友）",
+      "category": "beginner",
+      "lesson": 143,
+      "audioUrl": "/american-english/beginner-143.mp3",
+      "status": "ready",
+      "duration": 45.2440625
+    },
+    {
+      "id": "beginner-144",
+      "title": "初级 144 · The Year of the Dog（狗年）",
+      "category": "beginner",
+      "lesson": 144,
+      "audioUrl": "/american-english/beginner-144.mp3",
+      "status": "ready",
+      "duration": 26.4620625
+    },
+    {
+      "id": "beginner-145",
+      "title": "初级 145 · Billy's Goal in Life（比利的人生目标）",
+      "category": "beginner",
+      "lesson": 145,
+      "audioUrl": "/american-english/beginner-145.mp3",
+      "status": "ready",
+      "duration": 38.269375
+    },
+    {
+      "id": "beginner-146",
+      "title": "初级 146 · Being Happy（快乐）",
+      "category": "beginner",
+      "lesson": 146,
+      "audioUrl": "/american-english/beginner-146.mp3",
+      "status": "ready",
+      "duration": 21.2375625
+    },
+    {
+      "id": "beginner-147",
+      "title": "初级 147 · Television Addiction（电视迷）",
+      "category": "beginner",
+      "lesson": 147,
+      "audioUrl": "/american-english/beginner-147.mp3",
+      "status": "ready",
+      "duration": 37.7469375
+    },
+    {
+      "id": "beginner-148",
+      "title": "初级 148 · Hurry Back（快点回来）",
+      "category": "beginner",
+      "lesson": 148,
+      "audioUrl": "/american-english/beginner-148.mp3",
+      "status": "ready",
+      "duration": 16.0391875
+    },
+    {
+      "id": "intermediate-001",
+      "title": "中级 1 · Rome Wasn't Built in a Day（罗马不是一天建成的）",
+      "category": "intermediate",
+      "lesson": 1,
+      "audioUrl": "/american-english/intermediate-001.mp3",
+      "status": "ready",
+      "duration": 42.971
+    },
+    {
+      "id": "intermediate-002",
+      "title": "中级 2 · How to Improve Your English（如何提高你的英文）",
+      "category": "intermediate",
+      "lesson": 2,
+      "audioUrl": "/american-english/intermediate-002.mp3",
+      "status": "ready",
+      "duration": 38.661
+    },
+    {
+      "id": "intermediate-003",
+      "title": "中级 3 · The City of Song（音乐之都）",
+      "category": "intermediate",
+      "lesson": 3,
+      "audioUrl": "/american-english/intermediate-003.mp3",
+      "status": "ready",
+      "duration": 43.938
+    },
+    {
+      "id": "intermediate-004",
+      "title": "中级 4 · He Who Hesitates Is Lost（迟疑者将丧失良机）",
+      "category": "intermediate",
+      "lesson": 4,
+      "audioUrl": "/american-english/intermediate-004.mp3",
+      "status": "ready",
+      "duration": 38.34775
+    },
+    {
+      "id": "intermediate-005",
+      "title": "中级 5 · Bungee Jumping（蹦极）",
+      "category": "intermediate",
+      "lesson": 5,
+      "audioUrl": "/american-english/intermediate-005.mp3",
+      "status": "ready",
+      "duration": 43.572
+    },
+    {
+      "id": "intermediate-006",
+      "title": "中级 6 · Nothing Ventured, Nothing Gained（不入虎穴，焉得虎子）",
+      "category": "intermediate",
+      "lesson": 6,
+      "audioUrl": "/american-english/intermediate-006.mp3",
+      "status": "ready",
+      "duration": 31.111875
+    },
+    {
+      "id": "intermediate-007",
+      "title": "中级 7 · Doctor Death（死亡医生）",
+      "category": "intermediate",
+      "lesson": 7,
+      "audioUrl": "/american-english/intermediate-007.mp3",
+      "status": "ready",
+      "duration": 46.367
+    },
+    {
+      "id": "intermediate-008",
+      "title": "中级 8 · No Hearts or No Brains?（铁石心肠还是没脑筋?）",
+      "category": "intermediate",
+      "lesson": 8,
+      "audioUrl": "/american-english/intermediate-008.mp3",
+      "status": "ready",
+      "duration": 43.598375
+    },
+    {
+      "id": "intermediate-009",
+      "title": "中级 9 · Be Thoughtful（为别人着想）",
+      "category": "intermediate",
+      "lesson": 9,
+      "audioUrl": "/american-english/intermediate-009.mp3",
+      "status": "ready",
+      "duration": 44.434
+    },
+    {
+      "id": "intermediate-010",
+      "title": "中级 10 · What Are Friends For?（要不然要朋友干嘛?）",
+      "category": "intermediate",
+      "lesson": 10,
+      "audioUrl": "/american-english/intermediate-010.mp3",
+      "status": "ready",
+      "duration": 40.281
+    },
+    {
+      "id": "intermediate-011",
+      "title": "中级 11 · Power Without Pollution（只要能源，不要污染）",
+      "category": "intermediate",
+      "lesson": 11,
+      "audioUrl": "/american-english/intermediate-011.mp3",
+      "status": "ready",
+      "duration": 52.715125
+    },
+    {
+      "id": "intermediate-012",
+      "title": "中级 12 · Stop the Noise（别吵了）",
+      "category": "intermediate",
+      "lesson": 12,
+      "audioUrl": "/american-english/intermediate-012.mp3",
+      "status": "ready",
+      "duration": 41.091
+    },
+    {
+      "id": "intermediate-013",
+      "title": "中级 13 · Health Comes First（健康至上）",
+      "category": "intermediate",
+      "lesson": 13,
+      "audioUrl": "/american-english/intermediate-013.mp3",
+      "status": "ready",
+      "duration": 46.5501875
+    },
+    {
+      "id": "intermediate-014",
+      "title": "中级 14 · Quit Cold Turkey（断然戒烟）",
+      "category": "intermediate",
+      "lesson": 14,
+      "audioUrl": "/american-english/intermediate-014.mp3",
+      "status": "ready",
+      "duration": 42.841
+    },
+    {
+      "id": "intermediate-015",
+      "title": "中级 15 · Don't Rely on Luck!（勿心存侥幸!）",
+      "category": "intermediate",
+      "lesson": 15,
+      "audioUrl": "/american-english/intermediate-015.mp3",
+      "status": "ready",
+      "duration": 52.401625
+    },
+    {
+      "id": "intermediate-016",
+      "title": "中级 16 · Study or Flunk（用功读书或考试砸锅）",
+      "category": "intermediate",
+      "lesson": 16,
+      "audioUrl": "/american-english/intermediate-016.mp3",
+      "status": "ready",
+      "duration": 52.637
+    },
+    {
+      "id": "intermediate-017",
+      "title": "中级 17 · A Computer Car（电脑汽车）",
+      "category": "intermediate",
+      "lesson": 17,
+      "audioUrl": "/american-english/intermediate-017.mp3",
+      "status": "ready",
+      "duration": 54.099625
+    },
+    {
+      "id": "intermediate-018",
+      "title": "中级 18 · Nothing Is Perfect（天下无“完”事）",
+      "category": "intermediate",
+      "lesson": 18,
+      "audioUrl": "/american-english/intermediate-018.mp3",
+      "status": "ready",
+      "duration": 47.0204375
+    },
+    {
+      "id": "intermediate-019",
+      "title": "中级 19 · Blame It on Men（都怪男人）",
+      "category": "intermediate",
+      "lesson": 19,
+      "audioUrl": "/american-english/intermediate-019.mp3",
+      "status": "ready",
+      "duration": 49.685
+    },
+    {
+      "id": "intermediate-020",
+      "title": "中级 20 · A Weighty Problem（“沉重”的负担）",
+      "category": "intermediate",
+      "lesson": 20,
+      "audioUrl": "/american-english/intermediate-020.mp3",
+      "status": "ready",
+      "duration": 42.658
+    },
+    {
+      "id": "intermediate-021",
+      "title": "中级 21 · Coffee Bathing（咖啡浴）",
+      "category": "intermediate",
+      "lesson": 21,
+      "audioUrl": "/american-english/intermediate-021.mp3",
+      "status": "ready",
+      "duration": 46.42
+    },
+    {
+      "id": "intermediate-022",
+      "title": "中级 22 · Whiskey or Coffee?（威士忌还是咖啡?）",
+      "category": "intermediate",
+      "lesson": 22,
+      "audioUrl": "/american-english/intermediate-022.mp3",
+      "status": "ready",
+      "duration": 48.0391875
+    },
+    {
+      "id": "intermediate-023",
+      "title": "中级 23 · Earthquake Survival Tips（地震时如何自保）",
+      "category": "intermediate",
+      "lesson": 23,
+      "audioUrl": "/american-english/intermediate-023.mp3",
+      "status": "ready",
+      "duration": 55.85
+    },
+    {
+      "id": "intermediate-024",
+      "title": "中级 24 · Just Like a Woman（像个女人一样）",
+      "category": "intermediate",
+      "lesson": 24,
+      "audioUrl": "/american-english/intermediate-024.mp3",
+      "status": "ready",
+      "duration": 54.23
+    },
+    {
+      "id": "intermediate-025",
+      "title": "中级 25 · Restaurant Dos and Don'ts（餐厅礼节）",
+      "category": "intermediate",
+      "lesson": 25,
+      "audioUrl": "/american-english/intermediate-025.mp3",
+      "status": "ready",
+      "duration": 50.129
+    },
+    {
+      "id": "intermediate-026",
+      "title": "中级 26 · The Missing Tip（失踪的小费）",
+      "category": "intermediate",
+      "lesson": 26,
+      "audioUrl": "/american-english/intermediate-026.mp3",
+      "status": "ready",
+      "duration": 56.8685625
+    },
+    {
+      "id": "intermediate-027",
+      "title": "中级 27 · Thank Your Lucky Stars（福星高照）",
+      "category": "intermediate",
+      "lesson": 27,
+      "audioUrl": "/american-english/intermediate-027.mp3",
+      "status": "ready",
+      "duration": 58.2008125
+    },
+    {
+      "id": "intermediate-028",
+      "title": "中级 28 · Going on a Diet（节食）",
+      "category": "intermediate",
+      "lesson": 28,
+      "audioUrl": "/american-english/intermediate-028.mp3",
+      "status": "ready",
+      "duration": 45.7404375
+    },
+    {
+      "id": "intermediate-029",
+      "title": "中级 29 · Just a Dream（噩梦一场）",
+      "category": "intermediate",
+      "lesson": 29,
+      "audioUrl": "/american-english/intermediate-029.mp3",
+      "status": "ready",
+      "duration": 51.04325
+    },
+    {
+      "id": "intermediate-030",
+      "title": "中级 30 · Yes, Sir（是的, 老师）",
+      "category": "intermediate",
+      "lesson": 30,
+      "audioUrl": "/american-english/intermediate-030.mp3",
+      "status": "ready",
+      "duration": 54.361
+    },
+    {
+      "id": "intermediate-031",
+      "title": "中级 31 · Good Feng Shui in New York（纽约好风水）",
+      "category": "intermediate",
+      "lesson": 31,
+      "audioUrl": "/american-english/intermediate-031.mp3",
+      "status": "ready",
+      "duration": 58.6449375
+    },
+    {
+      "id": "intermediate-032",
+      "title": "中级 32 · Goldfish, Souls and Coffee Tables（金鱼、灵魂和茶几）",
+      "category": "intermediate",
+      "lesson": 32,
+      "audioUrl": "/american-english/intermediate-032.mp3",
+      "status": "ready",
+      "duration": 63.033
+    },
+    {
+      "id": "intermediate-033",
+      "title": "中级 33 · A Deadly Current（死亡暗流）",
+      "category": "intermediate",
+      "lesson": 33,
+      "audioUrl": "/american-english/intermediate-033.mp3",
+      "status": "ready",
+      "duration": 61.361625
+    },
+    {
+      "id": "intermediate-034",
+      "title": "中级 34 · A Lifesaving Kiss（救命的一吻）",
+      "category": "intermediate",
+      "lesson": 34,
+      "audioUrl": "/american-english/intermediate-034.mp3",
+      "status": "ready",
+      "duration": 53.29
+    },
+    {
+      "id": "intermediate-035",
+      "title": "中级 35 · A Sense of Security（安全感）",
+      "category": "intermediate",
+      "lesson": 35,
+      "audioUrl": "/american-english/intermediate-035.mp3",
+      "status": "ready",
+      "duration": 48.196
+    },
+    {
+      "id": "intermediate-036",
+      "title": "中级 36 · The Sex Maniac（大色狼）",
+      "category": "intermediate",
+      "lesson": 36,
+      "audioUrl": "/american-english/intermediate-036.mp3",
+      "status": "ready",
+      "duration": 40.6465625
+    },
+    {
+      "id": "intermediate-037",
+      "title": "中级 37 · Garbage Could Mean Money（垃圾即黄金）",
+      "category": "intermediate",
+      "lesson": 37,
+      "audioUrl": "/american-english/intermediate-037.mp3",
+      "status": "ready",
+      "duration": 52.506125
+    },
+    {
+      "id": "intermediate-038",
+      "title": "中级 38 · That's Fashion（那才叫做时髦）",
+      "category": "intermediate",
+      "lesson": 38,
+      "audioUrl": "/american-english/intermediate-038.mp3",
+      "status": "ready",
+      "duration": 58.906125
+    },
+    {
+      "id": "intermediate-039",
+      "title": "中级 39 · At the Foreign Exchange（出国结汇）",
+      "category": "intermediate",
+      "lesson": 39,
+      "audioUrl": "/american-english/intermediate-039.mp3",
+      "status": "ready",
+      "duration": 56.947
+    },
+    {
+      "id": "intermediate-040",
+      "title": "中级 40 · Changing Money（兑换外币）",
+      "category": "intermediate",
+      "lesson": 40,
+      "audioUrl": "/american-english/intermediate-040.mp3",
+      "status": "ready",
+      "duration": 60.081625
+    },
+    {
+      "id": "intermediate-041",
+      "title": "中级 41 · Getting a Tan（晒黑）",
+      "category": "intermediate",
+      "lesson": 41,
+      "audioUrl": "/american-english/intermediate-041.mp3",
+      "status": "ready",
+      "duration": 56.8685625
+    },
+    {
+      "id": "intermediate-042",
+      "title": "中级 42 · Roast Beef（烤牛肉）",
+      "category": "intermediate",
+      "lesson": 42,
+      "audioUrl": "/american-english/intermediate-042.mp3",
+      "status": "ready",
+      "duration": 46.106
+    },
+    {
+      "id": "intermediate-043",
+      "title": "中级 43 · Hi-tech Romance（高科技恋情）",
+      "category": "intermediate",
+      "lesson": 43,
+      "audioUrl": "/american-english/intermediate-043.mp3",
+      "status": "ready",
+      "duration": 60.8391875
+    },
+    {
+      "id": "intermediate-044",
+      "title": "中级 44 · Better Off with E-mail?（电子邮件会更好?）",
+      "category": "intermediate",
+      "lesson": 44,
+      "audioUrl": "/american-english/intermediate-044.mp3",
+      "status": "ready",
+      "duration": 56.9991875
+    },
+    {
+      "id": "intermediate-045",
+      "title": "中级 45 · Tough Guys Do Dance（硬汉也跳舞）",
+      "category": "intermediate",
+      "lesson": 45,
+      "audioUrl": "/american-english/intermediate-045.mp3",
+      "status": "ready",
+      "duration": 58.2008125
+    },
+    {
+      "id": "intermediate-046",
+      "title": "中级 46 · Anything for a Kiss（为了吻不惜一切）",
+      "category": "intermediate",
+      "lesson": 46,
+      "audioUrl": "/american-english/intermediate-046.mp3",
+      "status": "ready",
+      "duration": 48.48325
+    },
+    {
+      "id": "intermediate-047",
+      "title": "中级 47 · Fast-food Talk（快餐趣谈）",
+      "category": "intermediate",
+      "lesson": 47,
+      "audioUrl": "/american-english/intermediate-047.mp3",
+      "status": "ready",
+      "duration": 50.5730625
+    },
+    {
+      "id": "intermediate-048",
+      "title": "中级 48 · Fast Food, Slow Service（急惊风遇上慢郎中）",
+      "category": "intermediate",
+      "lesson": 48,
+      "audioUrl": "/american-english/intermediate-048.mp3",
+      "status": "ready",
+      "duration": 53.3159375
+    },
+    {
+      "id": "intermediate-049",
+      "title": "中级 49 · Stop Snoring!（别打呼了!）",
+      "category": "intermediate",
+      "lesson": 49,
+      "audioUrl": "/american-english/intermediate-049.mp3",
+      "status": "ready",
+      "duration": 60.9698125
+    },
+    {
+      "id": "intermediate-050",
+      "title": "中级 50 · Laser Cures Snoring（激光可治打鼾）",
+      "category": "intermediate",
+      "lesson": 50,
+      "audioUrl": "/american-english/intermediate-050.mp3",
+      "status": "ready",
+      "duration": 57.991875
+    },
+    {
+      "id": "intermediate-051",
+      "title": "中级 51 · Thanksgiving（感恩节）",
+      "category": "intermediate",
+      "lesson": 51,
+      "audioUrl": "/american-english/intermediate-051.mp3",
+      "status": "ready",
+      "duration": 52.63675
+    },
+    {
+      "id": "intermediate-052",
+      "title": "中级 52 · A Thanksgiving Get-together（感恩节团聚）",
+      "category": "intermediate",
+      "lesson": 52,
+      "audioUrl": "/american-english/intermediate-052.mp3",
+      "status": "ready",
+      "duration": 51.069375
+    },
+    {
+      "id": "intermediate-053",
+      "title": "中级 53 · Monkeying Around（猴子吃大餐）",
+      "category": "intermediate",
+      "lesson": 53,
+      "audioUrl": "/american-english/intermediate-053.mp3",
+      "status": "ready",
+      "duration": 48.58775
+    },
+    {
+      "id": "intermediate-054",
+      "title": "中级 54 · Variety Is the Spice of Life（人生要多彩多姿）",
+      "category": "intermediate",
+      "lesson": 54,
+      "audioUrl": "/american-english/intermediate-054.mp3",
+      "status": "ready",
+      "duration": 53.2636875
+    },
+    {
+      "id": "intermediate-055",
+      "title": "中级 55 · Life after Death（死而复生）",
+      "category": "intermediate",
+      "lesson": 55,
+      "audioUrl": "/american-english/intermediate-055.mp3",
+      "status": "ready",
+      "duration": 51.096
+    },
+    {
+      "id": "intermediate-056",
+      "title": "中级 56 · Baby Trouble（生儿育女的烦恼）",
+      "category": "intermediate",
+      "lesson": 56,
+      "audioUrl": "/american-english/intermediate-056.mp3",
+      "status": "ready",
+      "duration": 49.5020625
+    },
+    {
+      "id": "intermediate-057",
+      "title": "中级 57 · New Asian Generation（亚洲新生代）",
+      "category": "intermediate",
+      "lesson": 57,
+      "audioUrl": "/american-english/intermediate-057.mp3",
+      "status": "ready",
+      "duration": 53.0285625
+    },
+    {
+      "id": "intermediate-058",
+      "title": "中级 58 · Like Father, Like Son（有其父必有其子）",
+      "category": "intermediate",
+      "lesson": 58,
+      "audioUrl": "/american-english/intermediate-058.mp3",
+      "status": "ready",
+      "duration": 48.770625
+    },
+    {
+      "id": "intermediate-059",
+      "title": "中级 59 · About Moral Values（道德价值观）",
+      "category": "intermediate",
+      "lesson": 59,
+      "audioUrl": "/american-english/intermediate-059.mp3",
+      "status": "ready",
+      "duration": 47.0204375
+    },
+    {
+      "id": "intermediate-060",
+      "title": "中级 60 · How to Attract Boys（如何吸引男孩子）",
+      "category": "intermediate",
+      "lesson": 60,
+      "audioUrl": "/american-english/intermediate-060.mp3",
+      "status": "ready",
+      "duration": 47.987
+    },
+    {
+      "id": "intermediate-061",
+      "title": "中级 61 · Touring by Taxi（出租车逍遥游）",
+      "category": "intermediate",
+      "lesson": 61,
+      "audioUrl": "/american-english/intermediate-061.mp3",
+      "status": "ready",
+      "duration": 41.195125
+    },
+    {
+      "id": "intermediate-062",
+      "title": "中级 62 · Keep the Change（不用找了）",
+      "category": "intermediate",
+      "lesson": 62,
+      "audioUrl": "/american-english/intermediate-062.mp3",
+      "status": "ready",
+      "duration": 53.133
+    },
+    {
+      "id": "intermediate-063",
+      "title": "中级 63 · The Dying Languages（消亡的语言）",
+      "category": "intermediate",
+      "lesson": 63,
+      "audioUrl": "/american-english/intermediate-063.mp3",
+      "status": "ready",
+      "duration": 50.077
+    },
+    {
+      "id": "intermediate-064",
+      "title": "中级 64 · Speaking the Same Language（说同样的语言）",
+      "category": "intermediate",
+      "lesson": 64,
+      "audioUrl": "/american-english/intermediate-064.mp3",
+      "status": "ready",
+      "duration": 47.0726875
+    },
+    {
+      "id": "intermediate-065",
+      "title": "中级 65 · Italian Culture（意大利文化）",
+      "category": "intermediate",
+      "lesson": 65,
+      "audioUrl": "/american-english/intermediate-065.mp3",
+      "status": "ready",
+      "duration": 50.6514375
+    },
+    {
+      "id": "intermediate-066",
+      "title": "中级 66 · It's Nap Time（现在是午睡时间）",
+      "category": "intermediate",
+      "lesson": 66,
+      "audioUrl": "/american-english/intermediate-066.mp3",
+      "status": "ready",
+      "duration": 64.078
+    },
+    {
+      "id": "intermediate-067",
+      "title": "中级 67 · All That Glitters Is Not Gold（中看未必中用）",
+      "category": "intermediate",
+      "lesson": 67,
+      "audioUrl": "/american-english/intermediate-067.mp3",
+      "status": "ready",
+      "duration": 57.0775625
+    },
+    {
+      "id": "intermediate-068",
+      "title": "中级 68 · Don't Judge a Book by Its Cover（勿以貌取人（谚语））",
+      "category": "intermediate",
+      "lesson": 68,
+      "audioUrl": "/american-english/intermediate-068.mp3",
+      "status": "ready",
+      "duration": 46.289
+    },
+    {
+      "id": "intermediate-069",
+      "title": "中级 69 · Mean What You Say（说话算话）",
+      "category": "intermediate",
+      "lesson": 69,
+      "audioUrl": "/american-english/intermediate-069.mp3",
+      "status": "ready",
+      "duration": 53.0546875
+    },
+    {
+      "id": "intermediate-070",
+      "title": "中级 70 · A Promise Is a Promise（君子一言，驷马难追）",
+      "category": "intermediate",
+      "lesson": 70,
+      "audioUrl": "/american-english/intermediate-070.mp3",
+      "status": "ready",
+      "duration": 47.542875
+    },
+    {
+      "id": "intermediate-071",
+      "title": "中级 71 · Earth in Danger（地球危机）",
+      "category": "intermediate",
+      "lesson": 71,
+      "audioUrl": "/american-english/intermediate-071.mp3",
+      "status": "ready",
+      "duration": 46.942
+    },
+    {
+      "id": "intermediate-072",
+      "title": "中级 72 · Saving the World（拯救世界）",
+      "category": "intermediate",
+      "lesson": 72,
+      "audioUrl": "/american-english/intermediate-072.mp3",
+      "status": "ready",
+      "duration": 50.3640625
+    },
+    {
+      "id": "intermediate-073",
+      "title": "中级 73 · Don't Be a Fish out of Water（不要觉得别扭）",
+      "category": "intermediate",
+      "lesson": 73,
+      "audioUrl": "/american-english/intermediate-073.mp3",
+      "status": "ready",
+      "duration": 58.697125
+    },
+    {
+      "id": "intermediate-074",
+      "title": "中级 74 · Get with It, Bob（别土了，鲍勃）",
+      "category": "intermediate",
+      "lesson": 74,
+      "audioUrl": "/american-english/intermediate-074.mp3",
+      "status": "ready",
+      "duration": 52.0620625
+    },
+    {
+      "id": "intermediate-075",
+      "title": "中级 75 · The Amish（亚米希人）",
+      "category": "intermediate",
+      "lesson": 75,
+      "audioUrl": "/american-english/intermediate-075.mp3",
+      "status": "ready",
+      "duration": 55.7975625
+    },
+    {
+      "id": "intermediate-076",
+      "title": "中级 76 · Live and Let Live（自己活也让别人活）",
+      "category": "intermediate",
+      "lesson": 76,
+      "audioUrl": "/american-english/intermediate-076.mp3",
+      "status": "ready",
+      "duration": 48.509
+    },
+    {
+      "id": "intermediate-077",
+      "title": "中级 77 · Think Before You Speak（三思而后言）",
+      "category": "intermediate",
+      "lesson": 77,
+      "audioUrl": "/american-english/intermediate-077.mp3",
+      "status": "ready",
+      "duration": 55.6146875
+    },
+    {
+      "id": "intermediate-078",
+      "title": "中级 78 · Believe It or Not（信不信由你）",
+      "category": "intermediate",
+      "lesson": 78,
+      "audioUrl": "/american-english/intermediate-078.mp3",
+      "status": "ready",
+      "duration": 42.39675
+    },
+    {
+      "id": "intermediate-079",
+      "title": "中级 79 · The Weaker Sex?（女人是弱者?）",
+      "category": "intermediate",
+      "lesson": 79,
+      "audioUrl": "/american-english/intermediate-079.mp3",
+      "status": "ready",
+      "duration": 49.6588125
+    },
+    {
+      "id": "intermediate-080",
+      "title": "中级 80 · Girls Versus Boys（女孩对男孩）",
+      "category": "intermediate",
+      "lesson": 80,
+      "audioUrl": "/american-english/intermediate-080.mp3",
+      "status": "ready",
+      "duration": 54.204
+    },
+    {
+      "id": "intermediate-081",
+      "title": "中级 81 · Stop to Smell the Flowers（驻足片刻闻花香）",
+      "category": "intermediate",
+      "lesson": 81,
+      "audioUrl": "/american-english/intermediate-081.mp3",
+      "status": "ready",
+      "duration": 50.26
+    },
+    {
+      "id": "intermediate-082",
+      "title": "中级 82 · Being Around Nature（投入大自然的怀抱）",
+      "category": "intermediate",
+      "lesson": 82,
+      "audioUrl": "/american-english/intermediate-082.mp3",
+      "status": "ready",
+      "duration": 56.4245
+    },
+    {
+      "id": "intermediate-083",
+      "title": "中级 83 · Man's Best Friend（人类最好的朋友）",
+      "category": "intermediate",
+      "lesson": 83,
+      "audioUrl": "/american-english/intermediate-083.mp3",
+      "status": "ready",
+      "duration": 56.7901875
+    },
+    {
+      "id": "intermediate-084",
+      "title": "中级 84 · Oh My God!（我的天啊!）",
+      "category": "intermediate",
+      "lesson": 84,
+      "audioUrl": "/american-english/intermediate-084.mp3",
+      "status": "ready",
+      "duration": 68.101
+    },
+    {
+      "id": "intermediate-085",
+      "title": "中级 85 · Beauty Is Only Skin-deep（美色是肤浅的）",
+      "category": "intermediate",
+      "lesson": 85,
+      "audioUrl": "/american-english/intermediate-085.mp3",
+      "status": "ready",
+      "duration": 45.218
+    },
+    {
+      "id": "intermediate-086",
+      "title": "中级 86 · Me and My Big Mouth（都怪我多嘴）",
+      "category": "intermediate",
+      "lesson": 86,
+      "audioUrl": "/american-english/intermediate-086.mp3",
+      "status": "ready",
+      "duration": 57.966
+    },
+    {
+      "id": "intermediate-087",
+      "title": "中级 87 · Traveling by Plane（搭乘飞机旅行）",
+      "category": "intermediate",
+      "lesson": 87,
+      "audioUrl": "/american-english/intermediate-087.mp3",
+      "status": "ready",
+      "duration": 61.466125
+    },
+    {
+      "id": "intermediate-088",
+      "title": "中级 88 · Bon Voyage!（一路顺风!）",
+      "category": "intermediate",
+      "lesson": 88,
+      "audioUrl": "/american-english/intermediate-088.mp3",
+      "status": "ready",
+      "duration": 50.495
+    },
+    {
+      "id": "intermediate-089",
+      "title": "中级 89 · AIDS（艾滋病）",
+      "category": "intermediate",
+      "lesson": 89,
+      "audioUrl": "/american-english/intermediate-089.mp3",
+      "status": "ready",
+      "duration": 51.644
+    },
+    {
+      "id": "intermediate-090",
+      "title": "中级 90 · What an Idiot!（真是个大笨蛋!）",
+      "category": "intermediate",
+      "lesson": 90,
+      "audioUrl": "/american-english/intermediate-090.mp3",
+      "status": "ready",
+      "duration": 50.364
+    },
+    {
+      "id": "intermediate-091",
+      "title": "中级 91 · Kayaking（划独木舟）",
+      "category": "intermediate",
+      "lesson": 91,
+      "audioUrl": "/american-english/intermediate-091.mp3",
+      "status": "ready",
+      "duration": 66.194
+    },
+    {
+      "id": "intermediate-092",
+      "title": "中级 92 · Only the Good Die Young（好人不长命）",
+      "category": "intermediate",
+      "lesson": 92,
+      "audioUrl": "/american-english/intermediate-092.mp3",
+      "status": "ready",
+      "duration": 59.3763125
+    },
+    {
+      "id": "intermediate-093",
+      "title": "中级 93 · One Good Turn Deserves Another（善有善报）",
+      "category": "intermediate",
+      "lesson": 93,
+      "audioUrl": "/american-english/intermediate-093.mp3",
+      "status": "ready",
+      "duration": 57.992
+    },
+    {
+      "id": "intermediate-094",
+      "title": "中级 94 · As Poor As a Church Mouse（一贫如洗）",
+      "category": "intermediate",
+      "lesson": 94,
+      "audioUrl": "/american-english/intermediate-094.mp3",
+      "status": "ready",
+      "duration": 51.905
+    },
+    {
+      "id": "intermediate-095",
+      "title": "中级 95 · The Poor Man's Cure-all（穷人的万灵丹）",
+      "category": "intermediate",
+      "lesson": 95,
+      "audioUrl": "/american-english/intermediate-095.mp3",
+      "status": "ready",
+      "duration": 58.4881875
+    },
+    {
+      "id": "intermediate-096",
+      "title": "中级 96 · What's the Point of Chewing Gum?（嚼口香糖有啥用?）",
+      "category": "intermediate",
+      "lesson": 96,
+      "audioUrl": "/american-english/intermediate-096.mp3",
+      "status": "ready",
+      "duration": 60.7608125
+    },
+    {
+      "id": "intermediate-097",
+      "title": "中级 97 · The Bronze Age（青铜器时代）",
+      "category": "intermediate",
+      "lesson": 97,
+      "audioUrl": "/american-english/intermediate-097.mp3",
+      "status": "ready",
+      "duration": 55.536
+    },
+    {
+      "id": "intermediate-098",
+      "title": "中级 98 · Speaking from the Grave（地府之言）",
+      "category": "intermediate",
+      "lesson": 98,
+      "audioUrl": "/american-english/intermediate-098.mp3",
+      "status": "ready",
+      "duration": 57.0253125
+    },
+    {
+      "id": "intermediate-099",
+      "title": "中级 99 · Stop Swearing!（别说脏话了!）",
+      "category": "intermediate",
+      "lesson": 99,
+      "audioUrl": "/american-english/intermediate-099.mp3",
+      "status": "ready",
+      "duration": 54.23
+    },
+    {
+      "id": "intermediate-100",
+      "title": "中级 100 · Stop Bullshitting!（别瞎扯了!）",
+      "category": "intermediate",
+      "lesson": 100,
+      "audioUrl": "/american-english/intermediate-100.mp3",
+      "status": "ready",
+      "duration": 53.4465625
+    },
+    {
+      "id": "intermediate-101",
+      "title": "中级 101 · A Red-hot Cure（火辣辣的药物）",
+      "category": "intermediate",
+      "lesson": 101,
+      "audioUrl": "/american-english/intermediate-101.mp3",
+      "status": "ready",
+      "duration": 62.72
+    },
+    {
+      "id": "intermediate-102",
+      "title": "中级 102 · Old Wives' Tales（无稽之谈）",
+      "category": "intermediate",
+      "lesson": 102,
+      "audioUrl": "/american-english/intermediate-102.mp3",
+      "status": "ready",
+      "duration": 66.586
+    },
+    {
+      "id": "intermediate-103",
+      "title": "中级 103 · The Tallest Building in the World（世界最高的大楼）",
+      "category": "intermediate",
+      "lesson": 103,
+      "audioUrl": "/american-english/intermediate-103.mp3",
+      "status": "ready",
+      "duration": 73.561
+    },
+    {
+      "id": "intermediate-104",
+      "title": "中级 104 · Who Cares Anyway?（反正谁在乎呢?）",
+      "category": "intermediate",
+      "lesson": 104,
+      "audioUrl": "/american-english/intermediate-104.mp3",
+      "status": "ready",
+      "duration": 52.689
+    },
+    {
+      "id": "intermediate-105",
+      "title": "中级 105 · Catch-22（进退维谷）",
+      "category": "intermediate",
+      "lesson": 105,
+      "audioUrl": "/american-english/intermediate-105.mp3",
+      "status": "ready",
+      "duration": 55.04
+    },
+    {
+      "id": "intermediate-106",
+      "title": "中级 106 · What a Dilemma!（真是左右为难!）",
+      "category": "intermediate",
+      "lesson": 106,
+      "audioUrl": "/american-english/intermediate-106.mp3",
+      "status": "ready",
+      "duration": 49.5281875
+    },
+    {
+      "id": "intermediate-107",
+      "title": "中级 107 · Seeing Is Believing（眼见为实）",
+      "category": "intermediate",
+      "lesson": 107,
+      "audioUrl": "/american-english/intermediate-107.mp3",
+      "status": "ready",
+      "duration": 61.0220625
+    },
+    {
+      "id": "intermediate-108",
+      "title": "中级 108 · No Free Lunch（没有白吃的午餐）",
+      "category": "intermediate",
+      "lesson": 108,
+      "audioUrl": "/american-english/intermediate-108.mp3",
+      "status": "ready",
+      "duration": 52.95
+    },
+    {
+      "id": "intermediate-109",
+      "title": "中级 109 · Adorable Koalas in Danger（可爱的考拉有危险了）",
+      "category": "intermediate",
+      "lesson": 109,
+      "audioUrl": "/american-english/intermediate-109.mp3",
+      "status": "ready",
+      "duration": 64.784
+    },
+    {
+      "id": "intermediate-110",
+      "title": "中级 110 · Killing Is No Solution（屠杀并非解决之道）",
+      "category": "intermediate",
+      "lesson": 110,
+      "audioUrl": "/american-english/intermediate-110.mp3",
+      "status": "ready",
+      "duration": 63.791
+    },
+    {
+      "id": "intermediate-111",
+      "title": "中级 111 · I Want to Marry Your Wife（我想娶你的老婆）",
+      "category": "intermediate",
+      "lesson": 111,
+      "audioUrl": "/american-english/intermediate-111.mp3",
+      "status": "ready",
+      "duration": 57.731
+    },
+    {
+      "id": "intermediate-112",
+      "title": "中级 112 · You've Got to Be Kidding!（爱说笑!）",
+      "category": "intermediate",
+      "lesson": 112,
+      "audioUrl": "/american-english/intermediate-112.mp3",
+      "status": "ready",
+      "duration": 52.662875
+    },
+    {
+      "id": "intermediate-113",
+      "title": "中级 113 · Heavy and Chubby（胖嘟嘟）",
+      "category": "intermediate",
+      "lesson": 113,
+      "audioUrl": "/american-english/intermediate-113.mp3",
+      "status": "ready",
+      "duration": 56.8685625
+    },
+    {
+      "id": "intermediate-114",
+      "title": "中级 114 · Muscular My Foot!（强壮个什么!）",
+      "category": "intermediate",
+      "lesson": 114,
+      "audioUrl": "/american-english/intermediate-114.mp3",
+      "status": "ready",
+      "duration": 54.727
+    },
+    {
+      "id": "intermediate-115",
+      "title": "中级 115 · A Very Special Juice（琼浆玉液）",
+      "category": "intermediate",
+      "lesson": 115,
+      "audioUrl": "/american-english/intermediate-115.mp3",
+      "status": "ready",
+      "duration": 56.346125
+    },
+    {
+      "id": "intermediate-116",
+      "title": "中级 116 · I Prefer My Own Brand（我喜欢自己酿的）",
+      "category": "intermediate",
+      "lesson": 116,
+      "audioUrl": "/american-english/intermediate-116.mp3",
+      "status": "ready",
+      "duration": 53.211
+    },
+    {
+      "id": "intermediate-117",
+      "title": "中级 117 · Cheer Up!（高兴点吧!）",
+      "category": "intermediate",
+      "lesson": 117,
+      "audioUrl": "/american-english/intermediate-117.mp3",
+      "status": "ready",
+      "duration": 49.215
+    },
+    {
+      "id": "intermediate-118",
+      "title": "中级 118 · What a Grouch!（好个抱怨鬼!）",
+      "category": "intermediate",
+      "lesson": 118,
+      "audioUrl": "/american-english/intermediate-118.mp3",
+      "status": "ready",
+      "duration": 44.2253125
+    },
+    {
+      "id": "intermediate-119",
+      "title": "中级 119 · Where's the Toilet?（厕所在哪儿?）",
+      "category": "intermediate",
+      "lesson": 119,
+      "audioUrl": "/american-english/intermediate-119.mp3",
+      "status": "ready",
+      "duration": 50.7820625
+    },
+    {
+      "id": "intermediate-120",
+      "title": "中级 120 · It's Too Late（来不及了）",
+      "category": "intermediate",
+      "lesson": 120,
+      "audioUrl": "/american-english/intermediate-120.mp3",
+      "status": "ready",
+      "duration": 49.737
+    },
+    {
+      "id": "intermediate-121",
+      "title": "中级 121 · Kick the Habit（戒除习惯）",
+      "category": "intermediate",
+      "lesson": 121,
+      "audioUrl": "/american-english/intermediate-121.mp3",
+      "status": "ready",
+      "duration": 49.607
+    },
+    {
+      "id": "intermediate-122",
+      "title": "中级 122 · Candy Helps?（糖果有助戒烟吗?）",
+      "category": "intermediate",
+      "lesson": 122,
+      "audioUrl": "/american-english/intermediate-122.mp3",
+      "status": "ready",
+      "duration": 56.633
+    },
+    {
+      "id": "intermediate-123",
+      "title": "中级 123 · Early to Bed, Early to Rise（早睡早起身体好）",
+      "category": "intermediate",
+      "lesson": 123,
+      "audioUrl": "/american-english/intermediate-123.mp3",
+      "status": "ready",
+      "duration": 64.0
+    },
+    {
+      "id": "intermediate-124",
+      "title": "中级 124 · Don't Be a Lazybones（莫做懒骨头）",
+      "category": "intermediate",
+      "lesson": 124,
+      "audioUrl": "/american-english/intermediate-124.mp3",
+      "status": "ready",
+      "duration": 41.352
+    },
+    {
+      "id": "intermediate-125",
+      "title": "中级 125 · Partying with Foreigners（与老外同乐）",
+      "category": "intermediate",
+      "lesson": 125,
+      "audioUrl": "/american-english/intermediate-125.mp3",
+      "status": "ready",
+      "duration": 62.511
+    },
+    {
+      "id": "intermediate-126",
+      "title": "中级 126 · Wanna Dance?（想跳舞吗?）",
+      "category": "intermediate",
+      "lesson": 126,
+      "audioUrl": "/american-english/intermediate-126.mp3",
+      "status": "ready",
+      "duration": 49.371
+    },
+    {
+      "id": "intermediate-127",
+      "title": "中级 127 · A Shocking Experience（骇人的经历）",
+      "category": "intermediate",
+      "lesson": 127,
+      "audioUrl": "/american-english/intermediate-127.mp3",
+      "status": "ready",
+      "duration": 72.5159375
+    },
+    {
+      "id": "intermediate-128",
+      "title": "中级 128 · A Long Ride（长路漫漫）",
+      "category": "intermediate",
+      "lesson": 128,
+      "audioUrl": "/american-english/intermediate-128.mp3",
+      "status": "ready",
+      "duration": 53.0808125
+    },
+    {
+      "id": "intermediate-129",
+      "title": "中级 129 · Dog Days Off（爱犬假）",
+      "category": "intermediate",
+      "lesson": 129,
+      "audioUrl": "/american-english/intermediate-129.mp3",
+      "status": "ready",
+      "duration": 53.029
+    },
+    {
+      "id": "intermediate-130",
+      "title": "中级 130 · An Inch Given, a Mile Taken（得寸进尺）",
+      "category": "intermediate",
+      "lesson": 130,
+      "audioUrl": "/american-english/intermediate-130.mp3",
+      "status": "ready",
+      "duration": 48.483
+    },
+    {
+      "id": "intermediate-131",
+      "title": "中级 131 · Lost and Found（失物招领）",
+      "category": "intermediate",
+      "lesson": 131,
+      "audioUrl": "/american-english/intermediate-131.mp3",
+      "status": "ready",
+      "duration": 53.3159375
+    },
+    {
+      "id": "intermediate-132",
+      "title": "中级 132 · What's in the Bag?（袋子里装了什么?）",
+      "category": "intermediate",
+      "lesson": 132,
+      "audioUrl": "/american-english/intermediate-132.mp3",
+      "status": "ready",
+      "duration": 60.421
+    },
+    {
+      "id": "intermediate-133",
+      "title": "中级 133 · Smile, Everybody!（大家一起来微笑!）",
+      "category": "intermediate",
+      "lesson": 133,
+      "audioUrl": "/american-english/intermediate-133.mp3",
+      "status": "ready",
+      "duration": 59.7159375
+    },
+    {
+      "id": "intermediate-134",
+      "title": "中级 134 · Konbanwa, Everybody!（各位晚上好!）",
+      "category": "intermediate",
+      "lesson": 134,
+      "audioUrl": "/american-english/intermediate-134.mp3",
+      "status": "ready",
+      "duration": 53.447
+    },
+    {
+      "id": "intermediate-135",
+      "title": "中级 135 · The Roaring Englishman（吼叫的英国人）",
+      "category": "intermediate",
+      "lesson": 135,
+      "audioUrl": "/american-english/intermediate-135.mp3",
+      "status": "ready",
+      "duration": 55.6930625
+    },
+    {
+      "id": "intermediate-136",
+      "title": "中级 136 · Letting Off Steam（发泄精力）",
+      "category": "intermediate",
+      "lesson": 136,
+      "audioUrl": "/american-english/intermediate-136.mp3",
+      "status": "ready",
+      "duration": 54.1
+    },
+    {
+      "id": "intermediate-137",
+      "title": "中级 137 · Going to the Barber's（上理发厅）",
+      "category": "intermediate",
+      "lesson": 137,
+      "audioUrl": "/american-english/intermediate-137.mp3",
+      "status": "ready",
+      "duration": 58.3575625
+    },
+    {
+      "id": "intermediate-138",
+      "title": "中级 138 · Don't Catch a Cold（小心不要感冒了）",
+      "category": "intermediate",
+      "lesson": 138,
+      "audioUrl": "/american-english/intermediate-138.mp3",
+      "status": "ready",
+      "duration": 50.6514375
+    },
+    {
+      "id": "intermediate-139",
+      "title": "中级 139 · The Dancing Cop（泰国“舞”警）",
+      "category": "intermediate",
+      "lesson": 139,
+      "audioUrl": "/american-english/intermediate-139.mp3",
+      "status": "ready",
+      "duration": 60.839
+    },
+    {
+      "id": "intermediate-140",
+      "title": "中级 140 · Going Bananas in Bangkok（曼谷也疯狂）",
+      "category": "intermediate",
+      "lesson": 140,
+      "audioUrl": "/american-english/intermediate-140.mp3",
+      "status": "ready",
+      "duration": 48.2743125
+    },
+    {
+      "id": "intermediate-141",
+      "title": "中级 141 · Men or Monkeys（人或猴子）",
+      "category": "intermediate",
+      "lesson": 141,
+      "audioUrl": "/american-english/intermediate-141.mp3",
+      "status": "ready",
+      "duration": 68.389
+    },
+    {
+      "id": "intermediate-142",
+      "title": "中级 142 · Say Cheese（笑一笑）",
+      "category": "intermediate",
+      "lesson": 142,
+      "audioUrl": "/american-english/intermediate-142.mp3",
+      "status": "ready",
+      "duration": 51.409
+    },
+    {
+      "id": "intermediate-143",
+      "title": "中级 143 · How to Improve Your Writing Skills（如何提高你的写作技巧）",
+      "category": "intermediate",
+      "lesson": 143,
+      "audioUrl": "/american-english/intermediate-143.mp3",
+      "status": "ready",
+      "duration": 52.715
+    },
+    {
+      "id": "intermediate-144",
+      "title": "中级 144 · Go for It（事必躬亲）",
+      "category": "intermediate",
+      "lesson": 144,
+      "audioUrl": "/american-english/intermediate-144.mp3",
+      "status": "ready",
+      "duration": 44.3298125
+    },
+    {
+      "id": "intermediate-145",
+      "title": "中级 145 · Breakfast Improves Mental Sharpness（早餐使头脑灵敏）",
+      "category": "intermediate",
+      "lesson": 145,
+      "audioUrl": "/american-english/intermediate-145.mp3",
+      "status": "ready",
+      "duration": 56.346125
+    },
+    {
+      "id": "intermediate-146",
+      "title": "中级 146 · Doing It in the Pants（拉在裤子里）",
+      "category": "intermediate",
+      "lesson": 146,
+      "audioUrl": "/american-english/intermediate-146.mp3",
+      "status": "ready",
+      "duration": 52.63675
+    },
+    {
+      "id": "intermediate-147",
+      "title": "中级 147 · Let Experience Be the Teacher（让经验成为自己的老师）",
+      "category": "intermediate",
+      "lesson": 147,
+      "audioUrl": "/american-english/intermediate-147.mp3",
+      "status": "ready",
+      "duration": 63.216
+    },
+    {
+      "id": "intermediate-148",
+      "title": "中级 148 · What a Terrible Experience（多么可怕的经历）",
+      "category": "intermediate",
+      "lesson": 148,
+      "audioUrl": "/american-english/intermediate-148.mp3",
+      "status": "ready",
+      "duration": 44.434
+    },
+    {
+      "id": "advanced-001",
+      "title": "高级 1 · Let's Visit New York!（参观纽约!）",
+      "category": "advanced",
+      "lesson": 1,
+      "audioUrl": "/american-english/advanced-001.mp3",
+      "status": "ready",
+      "duration": 279.745
+    },
+    {
+      "id": "advanced-002",
+      "title": "高级 2 · The Amish（亚米希人）",
+      "category": "advanced",
+      "lesson": 2,
+      "audioUrl": "/american-english/advanced-002.mp3",
+      "status": "ready",
+      "duration": 207.334
+    },
+    {
+      "id": "advanced-003",
+      "title": "高级 3 · Indoor Pollution（室内污染）",
+      "category": "advanced",
+      "lesson": 3,
+      "audioUrl": "/american-english/advanced-003.mp3",
+      "status": "ready",
+      "duration": 204.408
+    },
+    {
+      "id": "advanced-004",
+      "title": "高级 4 · Pizza, Please!（请吃比萨吧!）",
+      "category": "advanced",
+      "lesson": 4,
+      "audioUrl": "/american-english/advanced-004.mp3",
+      "status": "ready",
+      "duration": 273.006
+    },
+    {
+      "id": "advanced-005",
+      "title": "高级 5 · Hot Animals Around the World: Chameleons（世界热门动物：变色龙）",
+      "category": "advanced",
+      "lesson": 5,
+      "audioUrl": "/american-english/advanced-005.mp3",
+      "status": "ready",
+      "duration": 273.92
+    },
+    {
+      "id": "advanced-006",
+      "title": "高级 6 · Table Manners in Anglo-America（英美餐桌礼仪）",
+      "category": "advanced",
+      "lesson": 6,
+      "audioUrl": "/american-english/advanced-006.mp3",
+      "status": "ready",
+      "duration": 298.867
+    },
+    {
+      "id": "advanced-007",
+      "title": "高级 7 · The Delights of South Island（南岛之乐）",
+      "category": "advanced",
+      "lesson": 7,
+      "audioUrl": "/american-english/advanced-007.mp3",
+      "status": "ready",
+      "duration": 271.177
+    },
+    {
+      "id": "advanced-008",
+      "title": "高级 8 · Ireland's Contribution to English（爱尔兰对英语的贡献）",
+      "category": "advanced",
+      "lesson": 8,
+      "audioUrl": "/american-english/advanced-008.mp3",
+      "status": "ready",
+      "duration": 297.3
+    },
+    {
+      "id": "advanced-009",
+      "title": "高级 9 · Why Is Basketball So Popular?（篮球热）",
+      "category": "advanced",
+      "lesson": 9,
+      "audioUrl": "/american-english/advanced-009.mp3",
+      "status": "ready",
+      "duration": 284.8914375
+    },
+    {
+      "id": "advanced-010",
+      "title": "高级 10 · Marlena Smalls and the Gullah: The Revival of a Unique Community（原音再现）",
+      "category": "advanced",
+      "lesson": 10,
+      "audioUrl": "/american-english/advanced-010.mp3",
+      "status": "ready",
+      "duration": 274.678
+    },
+    {
+      "id": "advanced-011",
+      "title": "高级 11 · English in the Caribbean（加勒比海英语）",
+      "category": "advanced",
+      "lesson": 11,
+      "audioUrl": "/american-english/advanced-011.mp3",
+      "status": "ready",
+      "duration": 265.221
+    },
+    {
+      "id": "advanced-012",
+      "title": "高级 12 · The Louvre: The World's Best Museum?（卢浮宫──全世界最棒的博物馆?）",
+      "category": "advanced",
+      "lesson": 12,
+      "audioUrl": "/american-english/advanced-012.mp3",
+      "status": "ready",
+      "duration": 265.613
+    },
+    {
+      "id": "advanced-013",
+      "title": "高级 13 · The Ivy League Schools: Excellence in Education（常春藤盟校──教育界的佼佼者）",
+      "category": "advanced",
+      "lesson": 13,
+      "audioUrl": "/american-english/advanced-013.mp3",
+      "status": "ready",
+      "duration": 264.098
+    },
+    {
+      "id": "advanced-014",
+      "title": "高级 14 · Alpine Treasures（乐在阿尔卑斯山）",
+      "category": "advanced",
+      "lesson": 14,
+      "audioUrl": "/american-english/advanced-014.mp3",
+      "status": "ready",
+      "duration": 275.566
+    },
+    {
+      "id": "advanced-015",
+      "title": "高级 15 · Webcams: Electronics Tool or the End of Privacy?（网络摄影机：电子工具或隐私终结者？）",
+      "category": "advanced",
+      "lesson": 15,
+      "audioUrl": "/american-english/advanced-015.mp3",
+      "status": "ready",
+      "duration": 287.138
+    },
+    {
+      "id": "advanced-016",
+      "title": "高级 16 · When Is the Best Time?（最佳时机为何？）",
+      "category": "advanced",
+      "lesson": 16,
+      "audioUrl": "/american-english/advanced-016.mp3",
+      "status": "ready",
+      "duration": 284.8914375
+    },
+    {
+      "id": "advanced-017",
+      "title": "高级 17 · Precious and Semi-Precious Stones（宝石和半宝石）",
+      "category": "advanced",
+      "lesson": 17,
+      "audioUrl": "/american-english/advanced-017.mp3",
+      "status": "ready",
+      "duration": 271.935
+    },
+    {
+      "id": "advanced-018",
+      "title": "高级 18 · Hot Animals Around the World: The Koala（世界热门动物：树袋熊）",
+      "category": "advanced",
+      "lesson": 18,
+      "audioUrl": "/american-english/advanced-018.mp3",
+      "status": "ready",
+      "duration": 283.899
+    },
+    {
+      "id": "advanced-019",
+      "title": "高级 19 · Asian Americans（亚裔美国人）",
+      "category": "advanced",
+      "lesson": 19,
+      "audioUrl": "/american-english/advanced-019.mp3",
+      "status": "ready",
+      "duration": 282.514
+    },
+    {
+      "id": "advanced-020",
+      "title": "高级 20 · Scourge of the Plains: Tornadoes（平原之祸──龙卷风）",
+      "category": "advanced",
+      "lesson": 20,
+      "audioUrl": "/american-english/advanced-020.mp3",
+      "status": "ready",
+      "duration": 261.407
+    },
+    {
+      "id": "advanced-021",
+      "title": "高级 21 · What's So Big about Moby Dick?（白鲸记）",
+      "category": "advanced",
+      "lesson": 21,
+      "audioUrl": "/american-english/advanced-021.mp3",
+      "status": "ready",
+      "duration": 226.8735
+    },
+    {
+      "id": "advanced-022",
+      "title": "高级 22 · Boston: Hearth of American Culture（波士顿：美国文化重镇）",
+      "category": "advanced",
+      "lesson": 22,
+      "audioUrl": "/american-english/advanced-022.mp3",
+      "status": "ready",
+      "duration": 271.621
+    },
+    {
+      "id": "advanced-023",
+      "title": "高级 23 · Paper's Long March（纸张的演进）",
+      "category": "advanced",
+      "lesson": 23,
+      "audioUrl": "/american-english/advanced-023.mp3",
+      "status": "ready",
+      "duration": 259.892
+    },
+    {
+      "id": "advanced-024",
+      "title": "高级 24 · Coffee or Tea Break?（喝咖啡或喝茶？）",
+      "category": "advanced",
+      "lesson": 24,
+      "audioUrl": "/american-english/advanced-024.mp3",
+      "status": "ready",
+      "duration": 226.273
+    },
+    {
+      "id": "advanced-025",
+      "title": "高级 25 · Earthquake Precautions（地震防范措施）",
+      "category": "advanced",
+      "lesson": 25,
+      "audioUrl": "/american-english/advanced-025.mp3",
+      "status": "ready",
+      "duration": 222.407
+    },
+    {
+      "id": "advanced-026",
+      "title": "高级 26 · Berries: Nature's Natural Desserts（浆果──大自然的天然点心）",
+      "category": "advanced",
+      "lesson": 26,
+      "audioUrl": "/american-english/advanced-026.mp3",
+      "status": "ready",
+      "duration": 227.997
+    },
+    {
+      "id": "advanced-027",
+      "title": "高级 27 · The Global Proliferation of English（英语的全球化扩张）",
+      "category": "advanced",
+      "lesson": 27,
+      "audioUrl": "/american-english/advanced-027.mp3",
+      "status": "ready",
+      "duration": 248.26775
+    },
+    {
+      "id": "advanced-028",
+      "title": "高级 28 · Tips on English Body Language（使用英语肢体语言要诀）",
+      "category": "advanced",
+      "lesson": 28,
+      "audioUrl": "/american-english/advanced-028.mp3",
+      "status": "ready",
+      "duration": 240.718
+    },
+    {
+      "id": "advanced-029",
+      "title": "高级 29 · The Fundamentals of Public Speaking（演讲的基本要素）",
+      "category": "advanced",
+      "lesson": 29,
+      "audioUrl": "/american-english/advanced-029.mp3",
+      "status": "ready",
+      "duration": 249.287
+    },
+    {
+      "id": "advanced-030",
+      "title": "高级 30 · New Orleans: Birthplace of Jazz（新奥尔良──爵士乐的发祥地）",
+      "category": "advanced",
+      "lesson": 30,
+      "audioUrl": "/american-english/advanced-030.mp3",
+      "status": "ready",
+      "duration": 268.042
+    },
+    {
+      "id": "advanced-031",
+      "title": "高级 31 · The Fine Art of Giving（给予的艺术）",
+      "category": "advanced",
+      "lesson": 31,
+      "audioUrl": "/american-english/advanced-031.mp3",
+      "status": "ready",
+      "duration": 258.482
+    },
+    {
+      "id": "advanced-032",
+      "title": "高级 32 · Professional Telephone Etiquette（职业电话礼貌）",
+      "category": "advanced",
+      "lesson": 32,
+      "audioUrl": "/american-english/advanced-032.mp3",
+      "status": "ready",
+      "duration": 341.708
+    },
+    {
+      "id": "advanced-033",
+      "title": "高级 33 · Did You Remember Your Tickets?（旅游行前准备）",
+      "category": "advanced",
+      "lesson": 33,
+      "audioUrl": "/american-english/advanced-033.mp3",
+      "status": "ready",
+      "duration": 258.847
+    },
+    {
+      "id": "advanced-034",
+      "title": "高级 34 · English Small Talk Topics: What Is OK and What Is Not?（慎选英语闲聊话题）",
+      "category": "advanced",
+      "lesson": 34,
+      "audioUrl": "/american-english/advanced-034.mp3",
+      "status": "ready",
+      "duration": 267.938
+    },
+    {
+      "id": "advanced-035",
+      "title": "高级 35 · Hot Animals Around the World: The Panda（世界热门动物：熊猫）",
+      "category": "advanced",
+      "lesson": 35,
+      "audioUrl": "/american-english/advanced-035.mp3",
+      "status": "ready",
+      "duration": 263.837
+    },
+    {
+      "id": "advanced-036",
+      "title": "高级 36 · Vancouver: Asia's Newest City（温哥华──亚洲的新都市）",
+      "category": "advanced",
+      "lesson": 36,
+      "audioUrl": "/american-english/advanced-036.mp3",
+      "status": "ready",
+      "duration": 235.46775
+    },
+    {
+      "id": "advanced-037",
+      "title": "高级 37 · The Germanic Languages（日耳曼语系）",
+      "category": "advanced",
+      "lesson": 37,
+      "audioUrl": "/american-english/advanced-037.mp3",
+      "status": "ready",
+      "duration": 249.156
+    },
+    {
+      "id": "advanced-038",
+      "title": "高级 38 · Learning How to Apologize（道歉之术）",
+      "category": "advanced",
+      "lesson": 38,
+      "audioUrl": "/american-english/advanced-038.mp3",
+      "status": "ready",
+      "duration": 223.4253125
+    }
+  ]
+}

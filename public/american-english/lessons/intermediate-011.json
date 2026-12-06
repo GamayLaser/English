@@ -1,0 +1,89 @@
+{
+  "id": "intermediate-011",
+  "title": "中级 11 · Power Without Pollution（只要能源，不要污染）",
+  "category": "intermediate",
+  "lesson": 11,
+  "audioUrl": "/american-english/intermediate-011.mp3",
+  "duration": 52.715,
+  "content": "Lesson 11,\npower without pollution.\nPollution is a big problem in almost all the big cities of the world.\nCity people are, therefore, becoming more and more worried about how they can get rid of pollution.\nThey are also concerned about whether the government is doing enough to protect the environment.\nHowever, people in Ireland don't have these worries.\nThey are sure that they have found the answer to the problem.\nThey use windmills.\nThese windmills can create power without creating pollution.\nThis method is so successful that other countries are thinking of doing the same.\nWhy not?\nWhat works for Ireland can work for any other country.",
+  "cues": [
+    {
+      "id": "intermediate-011-001",
+      "text": "Lesson 11,",
+      "startSec": 3.42,
+      "endSec": 4.54
+    },
+    {
+      "id": "intermediate-011-002",
+      "text": "power without pollution.",
+      "startSec": 5.06,
+      "endSec": 6.86
+    },
+    {
+      "id": "intermediate-011-003",
+      "text": "Pollution is a big problem in almost all the big cities of the world.",
+      "startSec": 8.1,
+      "endSec": 12.74
+    },
+    {
+      "id": "intermediate-011-004",
+      "text": "City people are, therefore, becoming more and more worried about how they can get rid of pollution.",
+      "startSec": 13.22,
+      "endSec": 19.5
+    },
+    {
+      "id": "intermediate-011-005",
+      "text": "They are also concerned about whether the government is doing enough to protect the environment.",
+      "startSec": 19.94,
+      "endSec": 25.9
+    },
+    {
+      "id": "intermediate-011-006",
+      "text": "However, people in Ireland don't have these worries.",
+      "startSec": 26.38,
+      "endSec": 30.02
+    },
+    {
+      "id": "intermediate-011-007",
+      "text": "They are sure that they have found the answer to the problem.",
+      "startSec": 30.22,
+      "endSec": 33.38
+    },
+    {
+      "id": "intermediate-011-008",
+      "text": "They use windmills.",
+      "startSec": 33.88,
+      "endSec": 35.3
+    },
+    {
+      "id": "intermediate-011-009",
+      "text": "These windmills can create power without creating pollution.",
+      "startSec": 35.66,
+      "endSec": 39.3
+    },
+    {
+      "id": "intermediate-011-010",
+      "text": "This method is so successful that other countries are thinking of doing the same.",
+      "startSec": 39.94,
+      "endSec": 44.98
+    },
+    {
+      "id": "intermediate-011-011",
+      "text": "Why not?",
+      "startSec": 45.46,
+      "endSec": 46.3
+    },
+    {
+      "id": "intermediate-011-012",
+      "text": "What works for Ireland can work for any other country.",
+      "startSec": 46.6,
+      "endSec": 49.98
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "dcb380afaee7f5fa85923b8bb690419b7dc6813139b04d1ce64b62adb8e3e74f",
+    "automaticChecksOnly": true
+  }
+}

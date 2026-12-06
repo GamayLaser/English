@@ -1,0 +1,113 @@
+{
+  "id": "intermediate-012",
+  "title": "中级 12 · Stop the Noise（别吵了）",
+  "category": "intermediate",
+  "lesson": 12,
+  "audioUrl": "/american-english/intermediate-012.mp3",
+  "duration": 41.091,
+  "content": "Lesson 12.\nStop the noise.\nMr. Chen is talking to his neighbor, Mrs. Wang.\nMay I have a word with you?\nSure.\nWhat's the problem?\nIt's about your son.\nI'm tired of his making so much noise at all hours of the day.\nI'm sorry.\nI'm sure he's not doing it on purpose.\nI'm sure he's not.\nBut we can do without the noise pollution, you know?\nYou're absolutely right.\nBy the way, how was your party last night?\nIt sure sounded like you had a great time.\nUh...",
+  "cues": [
+    {
+      "id": "intermediate-012-001",
+      "text": "Lesson 12.",
+      "startSec": 3.3,
+      "endSec": 4.42
+    },
+    {
+      "id": "intermediate-012-002",
+      "text": "Stop the noise.",
+      "startSec": 4.82,
+      "endSec": 6.04
+    },
+    {
+      "id": "intermediate-012-003",
+      "text": "Mr. Chen is talking to his neighbor, Mrs. Wang.",
+      "startSec": 7.22,
+      "endSec": 10.5
+    },
+    {
+      "id": "intermediate-012-004",
+      "text": "May I have a word with you?",
+      "startSec": 11.18,
+      "endSec": 12.8
+    },
+    {
+      "id": "intermediate-012-005",
+      "text": "Sure.",
+      "startSec": 13.06,
+      "endSec": 13.6
+    },
+    {
+      "id": "intermediate-012-006",
+      "text": "What's the problem?",
+      "startSec": 13.78,
+      "endSec": 14.84
+    },
+    {
+      "id": "intermediate-012-007",
+      "text": "It's about your son.",
+      "startSec": 15.58,
+      "endSec": 17.06
+    },
+    {
+      "id": "intermediate-012-008",
+      "text": "I'm tired of his making so much noise at all hours of the day.",
+      "startSec": 17.68,
+      "endSec": 21.56
+    },
+    {
+      "id": "intermediate-012-009",
+      "text": "I'm sorry.",
+      "startSec": 21.96,
+      "endSec": 22.92
+    },
+    {
+      "id": "intermediate-012-010",
+      "text": "I'm sure he's not doing it on purpose.",
+      "startSec": 23.24,
+      "endSec": 25.62
+    },
+    {
+      "id": "intermediate-012-011",
+      "text": "I'm sure he's not.",
+      "startSec": 26.04,
+      "endSec": 27.22
+    },
+    {
+      "id": "intermediate-012-012",
+      "text": "But we can do without the noise pollution, you know?",
+      "startSec": 27.5,
+      "endSec": 30.36
+    },
+    {
+      "id": "intermediate-012-013",
+      "text": "You're absolutely right.",
+      "startSec": 30.5,
+      "endSec": 32.2
+    },
+    {
+      "id": "intermediate-012-014",
+      "text": "By the way, how was your party last night?",
+      "startSec": 32.48,
+      "endSec": 35.34
+    },
+    {
+      "id": "intermediate-012-015",
+      "text": "It sure sounded like you had a great time.",
+      "startSec": 35.58,
+      "endSec": 38.24
+    },
+    {
+      "id": "intermediate-012-016",
+      "text": "Uh...",
+      "startSec": 38.7,
+      "endSec": 39.0
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "573af140b8332b3deb53d3b2ac407bb5c02f79b73d82833f2a18c0c86deacb52",
+    "automaticChecksOnly": true
+  }
+}

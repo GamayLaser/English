@@ -1,0 +1,137 @@
+{
+  "id": "starter-006",
+  "title": "入门 6 · Time（时间）",
+  "category": "starter",
+  "lesson": 6,
+  "audioUrl": "/american-english/starter-006.mp3",
+  "duration": 38.478,
+  "content": "Lesson 6.\nTime.\nPart A.\nExcuse me, ma'am.\nWhat time is it, please?\nIt's 2.30.\nThanks.\nWhat time is the next train?\n2.45.\nI see.\nIs it on time?\nYes, it is.\nPart B.\nHi, Tom.\nWhat time is it, please?\nIt's a quarter to seven.\nNo, I'm late.\nIt's okay.\nWhat do you mean?\nAnd my watch is fast!",
+  "cues": [
+    {
+      "id": "starter-006-001",
+      "text": "Lesson 6.",
+      "startSec": 1.86,
+      "endSec": 2.8
+    },
+    {
+      "id": "starter-006-002",
+      "text": "Time.",
+      "startSec": 3.36,
+      "endSec": 4.1
+    },
+    {
+      "id": "starter-006-003",
+      "text": "Part A.",
+      "startSec": 4.62,
+      "endSec": 5.4
+    },
+    {
+      "id": "starter-006-004",
+      "text": "Excuse me, ma'am.",
+      "startSec": 6.46,
+      "endSec": 7.62
+    },
+    {
+      "id": "starter-006-005",
+      "text": "What time is it, please?",
+      "startSec": 7.92,
+      "endSec": 9.4
+    },
+    {
+      "id": "starter-006-006",
+      "text": "It's 2.30.",
+      "startSec": 9.78,
+      "endSec": 10.94
+    },
+    {
+      "id": "starter-006-007",
+      "text": "Thanks.",
+      "startSec": 11.46,
+      "endSec": 12.02
+    },
+    {
+      "id": "starter-006-008",
+      "text": "What time is the next train?",
+      "startSec": 12.54,
+      "endSec": 14.3
+    },
+    {
+      "id": "starter-006-009",
+      "text": "2.45.",
+      "startSec": 14.76,
+      "endSec": 16.1
+    },
+    {
+      "id": "starter-006-010",
+      "text": "I see.",
+      "startSec": 16.36,
+      "endSec": 17.02
+    },
+    {
+      "id": "starter-006-011",
+      "text": "Is it on time?",
+      "startSec": 17.46,
+      "endSec": 18.58
+    },
+    {
+      "id": "starter-006-012",
+      "text": "Yes, it is.",
+      "startSec": 18.82,
+      "endSec": 20.06
+    },
+    {
+      "id": "starter-006-013",
+      "text": "Part B.",
+      "startSec": 23.38,
+      "endSec": 24.3
+    },
+    {
+      "id": "starter-006-014",
+      "text": "Hi, Tom.",
+      "startSec": 25.3,
+      "endSec": 26.08
+    },
+    {
+      "id": "starter-006-015",
+      "text": "What time is it, please?",
+      "startSec": 26.42,
+      "endSec": 27.74
+    },
+    {
+      "id": "starter-006-016",
+      "text": "It's a quarter to seven.",
+      "startSec": 28.3,
+      "endSec": 29.72
+    },
+    {
+      "id": "starter-006-017",
+      "text": "No, I'm late.",
+      "startSec": 30.42,
+      "endSec": 32.1
+    },
+    {
+      "id": "starter-006-018",
+      "text": "It's okay.",
+      "startSec": 32.4,
+      "endSec": 33.26
+    },
+    {
+      "id": "starter-006-019",
+      "text": "What do you mean?",
+      "startSec": 33.46,
+      "endSec": 34.25
+    },
+    {
+      "id": "starter-006-020",
+      "text": "And my watch is fast!",
+      "startSec": 34.25,
+      "endSec": 36.12
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "51acd0d669005c317428fe2391b87d9f88627170f0b8dec71ea18db328132eb1",
+    "automaticChecksOnly": true
+  }
+}

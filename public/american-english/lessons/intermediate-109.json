@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-109",
+  "title": "中级 109 · Adorable Koalas in Danger（可爱的考拉有危险了）",
+  "category": "intermediate",
+  "lesson": 109,
+  "audioUrl": "/american-english/intermediate-109.mp3",
+  "duration": 64.784,
+  "content": "Lesson 109, Adorable Koalas in Danger Koalas are considered an Australian national icon.\nThese adorable tree-hugging animals feed on eucalyptus tree leaves.\nThe problem is on average a koala destroys 13 pounds of the leaves to eat 2 pounds a day.\nBecause of this, 5,000 koalas soon face starvation on Kangaroo Island in the south of Australia.\nThe authorities are now considering shooting them to control the island's koala population explosion.\nHowever, animal activists suggest growing more trees.\nThere aren't too many koalas.\nThere are too few trees, they argue.\nNeighboring provinces have even recommended relocating some of the koalas to them.\nMost Australians feel that the authorities must do all they can to avoid killing the koalas, for to do so would be a national disgrace.",
+  "cues": [
+    {
+      "id": "intermediate-109-001",
+      "text": "Lesson 109, Adorable Koalas in Danger Koalas are considered an Australian national icon.",
+      "startSec": 3.54,
+      "endSec": 12.76
+    },
+    {
+      "id": "intermediate-109-002",
+      "text": "These adorable tree-hugging animals feed on eucalyptus tree leaves.",
+      "startSec": 13.46,
+      "endSec": 17.48
+    },
+    {
+      "id": "intermediate-109-003",
+      "text": "The problem is on average a koala destroys 13 pounds of the leaves to eat 2 pounds a day.",
+      "startSec": 18.36,
+      "endSec": 24.5
+    },
+    {
+      "id": "intermediate-109-004",
+      "text": "Because of this, 5,000 koalas soon face starvation on Kangaroo Island in the south of Australia.",
+      "startSec": 25.58,
+      "endSec": 32.0
+    },
+    {
+      "id": "intermediate-109-005",
+      "text": "The authorities are now considering shooting them to control the island's koala population explosion.",
+      "startSec": 33.04,
+      "endSec": 39.02
+    },
+    {
+      "id": "intermediate-109-006",
+      "text": "However, animal activists suggest growing more trees.",
+      "startSec": 39.46,
+      "endSec": 43.1
+    },
+    {
+      "id": "intermediate-109-007",
+      "text": "There aren't too many koalas.",
+      "startSec": 43.66,
+      "endSec": 45.32
+    },
+    {
+      "id": "intermediate-109-008",
+      "text": "There are too few trees, they argue.",
+      "startSec": 45.48,
+      "endSec": 47.46
+    },
+    {
+      "id": "intermediate-109-009",
+      "text": "Neighboring provinces have even recommended relocating some of the koalas to them.",
+      "startSec": 48.34,
+      "endSec": 52.92
+    },
+    {
+      "id": "intermediate-109-010",
+      "text": "Most Australians feel that the authorities must do all they can to avoid killing the koalas, for to do so would be a national disgrace.",
+      "startSec": 53.98,
+      "endSec": 62.38
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "5048e4d53942ee557ef342579868c2f17f9cf5b52c98069201d79a9a9d0d1237",
+    "automaticChecksOnly": true
+  }
+}

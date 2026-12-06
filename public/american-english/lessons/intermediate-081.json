@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-081",
+  "title": "中级 81 · Stop to Smell the Flowers（驻足片刻闻花香）",
+  "category": "intermediate",
+  "lesson": 81,
+  "audioUrl": "/american-english/intermediate-081.mp3",
+  "duration": 50.26,
+  "content": "LESSON 81.\nSTOP TO SMELL THE FLOWERS In the hustle and bustle of modern day life, people seldom stop to enjoy the beauty of nature.\nAsk yourself how many times you have listened to the birds sing.\nAnd when was the last time you looked at the sparkling stars twinkle in the sky?\nTime flies and life is short.\nSo don't forget to stop and smell the flowers.\nIn our eagerness to make a living, we often forget about our quality of life.\nToo often you hear people say, I'm too busy, for this or that.\nWhat a shame!\nOne day, when they do find time to stop to smell the flowers, it might be too late.",
+  "cues": [
+    {
+      "id": "intermediate-081-001",
+      "text": "LESSON 81.",
+      "startSec": 3.7,
+      "endSec": 4.98
+    },
+    {
+      "id": "intermediate-081-002",
+      "text": "STOP TO SMELL THE FLOWERS In the hustle and bustle of modern day life, people seldom stop to enjoy the beauty of nature.",
+      "startSec": 5.4,
+      "endSec": 14.4
+    },
+    {
+      "id": "intermediate-081-003",
+      "text": "Ask yourself how many times you have listened to the birds sing.",
+      "startSec": 15.16,
+      "endSec": 18.52
+    },
+    {
+      "id": "intermediate-081-004",
+      "text": "And when was the last time you looked at the sparkling stars twinkle in the sky?",
+      "startSec": 19.16,
+      "endSec": 23.5
+    },
+    {
+      "id": "intermediate-081-005",
+      "text": "Time flies and life is short.",
+      "startSec": 24.16,
+      "endSec": 26.38
+    },
+    {
+      "id": "intermediate-081-006",
+      "text": "So don't forget to stop and smell the flowers.",
+      "startSec": 26.86,
+      "endSec": 29.68
+    },
+    {
+      "id": "intermediate-081-007",
+      "text": "In our eagerness to make a living, we often forget about our quality of life.",
+      "startSec": 30.82,
+      "endSec": 35.42
+    },
+    {
+      "id": "intermediate-081-008",
+      "text": "Too often you hear people say, I'm too busy, for this or that.",
+      "startSec": 35.88,
+      "endSec": 40.4
+    },
+    {
+      "id": "intermediate-081-009",
+      "text": "What a shame!",
+      "startSec": 40.98,
+      "endSec": 41.94
+    },
+    {
+      "id": "intermediate-081-010",
+      "text": "One day, when they do find time to stop to smell the flowers, it might be too late.",
+      "startSec": 42.56,
+      "endSec": 48.02
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "a5a1da70708ef2b4c322919cb24cfe1f277183dccb07ce9fae53de105db1d62b",
+    "automaticChecksOnly": true
+  }
+}

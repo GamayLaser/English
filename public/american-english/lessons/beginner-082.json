@@ -1,0 +1,59 @@
+{
+  "id": "beginner-082",
+  "title": "初级 82 · Smoking Isn't Allowed（不准吸烟）",
+  "category": "beginner",
+  "lesson": 82,
+  "audioUrl": "/american-english/beginner-082.mp3",
+  "duration": 22.831,
+  "content": "Lesson 82.\nSmoking isn't allowed.\nBetty, is that the movies?\nWould you mind putting out your cigarette?\nI'll just finish smoking this one, okay?\nSmoking isn't allowed in movie theaters.\nOh, I'm sorry.",
+  "cues": [
+    {
+      "id": "beginner-082-001",
+      "text": "Lesson 82.",
+      "startSec": 1.44,
+      "endSec": 2.74
+    },
+    {
+      "id": "beginner-082-002",
+      "text": "Smoking isn't allowed.",
+      "startSec": 3.06,
+      "endSec": 4.84
+    },
+    {
+      "id": "beginner-082-003",
+      "text": "Betty, is that the movies?",
+      "startSec": 6.26,
+      "endSec": 7.86
+    },
+    {
+      "id": "beginner-082-004",
+      "text": "Would you mind putting out your cigarette?",
+      "startSec": 9.12,
+      "endSec": 11.36
+    },
+    {
+      "id": "beginner-082-005",
+      "text": "I'll just finish smoking this one, okay?",
+      "startSec": 13.36,
+      "endSec": 15.64
+    },
+    {
+      "id": "beginner-082-006",
+      "text": "Smoking isn't allowed in movie theaters.",
+      "startSec": 16.38,
+      "endSec": 18.72
+    },
+    {
+      "id": "beginner-082-007",
+      "text": "Oh, I'm sorry.",
+      "startSec": 19.16,
+      "endSec": 20.48
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "839f8cd35c6ffaddfc6e25748891f436d8211df74eab6fbd648397c04f702d84",
+    "automaticChecksOnly": true
+  }
+}

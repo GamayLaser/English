@@ -1,0 +1,59 @@
+{
+  "id": "beginner-116",
+  "title": "初级 116 · We're Engaged（我们订婚了）",
+  "category": "beginner",
+  "lesson": 116,
+  "audioUrl": "/american-english/beginner-116.mp3",
+  "duration": 18.86,
+  "content": "Lesson 116.\nWe're engaged.\nHow long have you known each other?\nWe've known each other since we were kids.\nHas he proposed to you yet?\nYes.\nIn fact, we're engaged.",
+  "cues": [
+    {
+      "id": "beginner-116-001",
+      "text": "Lesson 116.",
+      "startSec": 1.68,
+      "endSec": 3.7
+    },
+    {
+      "id": "beginner-116-002",
+      "text": "We're engaged.",
+      "startSec": 4.04,
+      "endSec": 5.32
+    },
+    {
+      "id": "beginner-116-003",
+      "text": "How long have you known each other?",
+      "startSec": 6.2,
+      "endSec": 8.08
+    },
+    {
+      "id": "beginner-116-004",
+      "text": "We've known each other since we were kids.",
+      "startSec": 8.66,
+      "endSec": 10.94
+    },
+    {
+      "id": "beginner-116-005",
+      "text": "Has he proposed to you yet?",
+      "startSec": 11.76,
+      "endSec": 13.62
+    },
+    {
+      "id": "beginner-116-006",
+      "text": "Yes.",
+      "startSec": 13.88,
+      "endSec": 14.44
+    },
+    {
+      "id": "beginner-116-007",
+      "text": "In fact, we're engaged.",
+      "startSec": 14.76,
+      "endSec": 16.54
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "9e09ef4b837c6babaa1994d21aaa8d1b99308bcd038409cf99ace5b0cf9fdd83",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "id": "starter-025",
+  "title": "入门 25 · At the Post Office（在邮局）",
+  "category": "starter",
+  "lesson": 25,
+  "audioUrl": "/american-english/starter-025.mp3",
+  "duration": 50.887,
+  "content": "Lesson 25.\nAt the post office.\nPart A.\nI'd like to register this letter, please.\nWhere to?\nLos Angeles.\nOkay.\nLet me weigh it.\nThat'll be $3, please.\nHere you are.\nDo I have to fill out a form?\nNo.\nJust give me your name, address and telephone number.\nPart B.\nI'd like to send this by airmail, please.\nIs it a birthday card?\nYes.\nWhy do you ask?\nCards are cheaper than letters.\nOh, really?\nYou can't seal the envelope though.\nOkay.\nHow much for the stamps?\nTwo dollars.",
+  "cues": [
+    {
+      "id": "starter-025-001",
+      "text": "Lesson 25.",
+      "startSec": 1.52,
+      "endSec": 2.98
+    },
+    {
+      "id": "starter-025-002",
+      "text": "At the post office.",
+      "startSec": 3.46,
+      "endSec": 4.78
+    },
+    {
+      "id": "starter-025-003",
+      "text": "Part A.",
+      "startSec": 5.1,
+      "endSec": 5.86
+    },
+    {
+      "id": "starter-025-004",
+      "text": "I'd like to register this letter, please.",
+      "startSec": 8.0,
+      "endSec": 10.36
+    },
+    {
+      "id": "starter-025-005",
+      "text": "Where to?",
+      "startSec": 10.68,
+      "endSec": 11.38
+    },
+    {
+      "id": "starter-025-006",
+      "text": "Los Angeles.",
+      "startSec": 11.72,
+      "endSec": 12.8
+    },
+    {
+      "id": "starter-025-007",
+      "text": "Okay.",
+      "startSec": 13.48,
+      "endSec": 14.12
+    },
+    {
+      "id": "starter-025-008",
+      "text": "Let me weigh it.",
+      "startSec": 14.4,
+      "endSec": 15.34
+    },
+    {
+      "id": "starter-025-009",
+      "text": "That'll be $3, please.",
+      "startSec": 15.82,
+      "endSec": 17.64
+    },
+    {
+      "id": "starter-025-010",
+      "text": "Here you are.",
+      "startSec": 18.66,
+      "endSec": 19.56
+    },
+    {
+      "id": "starter-025-011",
+      "text": "Do I have to fill out a form?",
+      "startSec": 19.92,
+      "endSec": 21.84
+    },
+    {
+      "id": "starter-025-012",
+      "text": "No.",
+      "startSec": 22.22,
+      "endSec": 22.6
+    },
+    {
+      "id": "starter-025-013",
+      "text": "Just give me your name, address and telephone number.",
+      "startSec": 22.96,
+      "endSec": 26.16
+    },
+    {
+      "id": "starter-025-014",
+      "text": "Part B.",
+      "startSec": 27.84,
+      "endSec": 28.46
+    },
+    {
+      "id": "starter-025-015",
+      "text": "I'd like to send this by airmail, please.",
+      "startSec": 31.2,
+      "endSec": 33.54
+    },
+    {
+      "id": "starter-025-016",
+      "text": "Is it a birthday card?",
+      "startSec": 34.14,
+      "endSec": 35.56
+    },
+    {
+      "id": "starter-025-017",
+      "text": "Yes.",
+      "startSec": 35.84,
+      "endSec": 36.36
+    },
+    {
+      "id": "starter-025-018",
+      "text": "Why do you ask?",
+      "startSec": 36.5,
+      "endSec": 37.48
+    },
+    {
+      "id": "starter-025-019",
+      "text": "Cards are cheaper than letters.",
+      "startSec": 37.82,
+      "endSec": 39.58
+    },
+    {
+      "id": "starter-025-020",
+      "text": "Oh, really?",
+      "startSec": 39.98,
+      "endSec": 40.9
+    },
+    {
+      "id": "starter-025-021",
+      "text": "You can't seal the envelope though.",
+      "startSec": 42.04,
+      "endSec": 43.86
+    },
+    {
+      "id": "starter-025-022",
+      "text": "Okay.",
+      "startSec": 44.74,
+      "endSec": 45.36
+    },
+    {
+      "id": "starter-025-023",
+      "text": "How much for the stamps?",
+      "startSec": 45.82,
+      "endSec": 47.28
+    },
+    {
+      "id": "starter-025-024",
+      "text": "Two dollars.",
+      "startSec": 47.6,
+      "endSec": 48.6
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "f01a3b017921333f61be45bb7008488b7ca0d441592f9993cad06b48382e7aa3",
+    "automaticChecksOnly": true
+  }
+}

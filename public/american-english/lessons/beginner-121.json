@@ -1,0 +1,59 @@
+{
+  "id": "beginner-121",
+  "title": "初级 121 · The Greatest Killers（最大的杀手）",
+  "category": "beginner",
+  "lesson": 121,
+  "audioUrl": "/american-english/beginner-121.mp3",
+  "duration": 42.919,
+  "content": "Lesson 121,\nThe Greatest Killers Alcohol and cigarettes are the two greatest killers in the world.\nHundreds of thousands of people have died because of these two social evils.\nAs a result, some governments are trying to control the use of these drugs.\nFor example, in many countries the legal age for drinking has been raised from 18 to 21.\nSome countries have even banned smoking in public places.\nPeople can help each other live longer by simply discouraging these bad habits.",
+  "cues": [
+    {
+      "id": "beginner-121-001",
+      "text": "Lesson 121,",
+      "startSec": 1.84,
+      "endSec": 3.98
+    },
+    {
+      "id": "beginner-121-002",
+      "text": "The Greatest Killers Alcohol and cigarettes are the two greatest killers in the world.",
+      "startSec": 4.2,
+      "endSec": 10.3
+    },
+    {
+      "id": "beginner-121-003",
+      "text": "Hundreds of thousands of people have died because of these two social evils.",
+      "startSec": 10.88,
+      "endSec": 16.4
+    },
+    {
+      "id": "beginner-121-004",
+      "text": "As a result, some governments are trying to control the use of these drugs.",
+      "startSec": 17.14,
+      "endSec": 21.94
+    },
+    {
+      "id": "beginner-121-005",
+      "text": "For example, in many countries the legal age for drinking has been raised from 18 to 21.",
+      "startSec": 22.62,
+      "endSec": 29.785
+    },
+    {
+      "id": "beginner-121-006",
+      "text": "Some countries have even banned smoking in public places.",
+      "startSec": 29.785,
+      "endSec": 34.59
+    },
+    {
+      "id": "beginner-121-007",
+      "text": "People can help each other live longer by simply discouraging these bad habits.",
+      "startSec": 35.4,
+      "endSec": 40.62
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "833d59dca4dd51164a307ce43acdd5898eed968d31c99cb84ca6d80f229c6074",
+    "automaticChecksOnly": true
+  }
+}

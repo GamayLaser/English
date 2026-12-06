@@ -1,0 +1,173 @@
+{
+  "id": "advanced-003",
+  "title": "高级 3 · Indoor Pollution（室内污染）",
+  "category": "advanced",
+  "lesson": 3,
+  "audioUrl": "/american-english/advanced-003.mp3",
+  "duration": 204.408,
+  "content": "Unit 3, Indoor Pollution.\nSo, you think that by staying at home you are safe from all the terrible kinds of pollution present outdoors, such as in or near factories, roads, and garbage dumps?\nDo you think that by staying in your office you are breathing cleaner, safer air than when you go outside for lunch or are on the way back home from work?\nThink again.\nRecent research done at the University of Texas has shown that staying indoors may actually be more harmful to one's health than being outdoors, even in smoggy cities.\nApparently, we are safe neither at home nor in the business office.\nWe use water in both places, but the above-mentioned research shows that chemicals added to our local water supply to kill harmful bacteria can have unwanted side effects.\nThese chemicals can cause potential harm through drinking and in seemingly harmless activities such as cleaning one's house.\nThese additives are released from water by daily actions, like water running out of faucets, spraying from garden hoses, or splashing in dishwashers and washing machines.\nAs the water is agitated, these chemicals are released into the air and then breathed in.\nOnce inside our bodies, they start to affect our health adversely.\nDoes this mean we should stop bathing?\nNo, say the scientists, but we should put all pollution into perspective.\nActivities at home, such as the burning of propane, coal, cooking oil, or even candles and incense, release carbon monoxide and particulates, such as soot, which have been proven as harmful to health as working or living near high density traffic.\nNew rugs, bedding, and even clothing give off that new smell, which is a sure sign of chemicals.\nIn the office, newly applied paint, newly purchased telephones and other telecommunications equipment, and computers and their peripherals, release polluting chemicals, too.\nAs office and homes often have inadequate ventilation, these chemicals can build up to become health nuisances.\nTheir toxic effects are only now being slowly recognized.\nThese facts suggest that, at a minimum, proper airing of newly purchased goods with an obvious chemical smell is a wise precaution.\nHome and office windows should be open during good weather to allow a flushing of stale air.\nEven one's car needs to be ventilated as well as the garage.\nWe need further research to understand better other potential health hazards too.\nFor example, the effect of overcrowding of schools, carbon dioxide buildup, factory work environments, an endless list of potentially dangerous substances, and even home heating and cooling.\nThe furnace and air conditioner may be our enemies, not our friends.\nHave only recently started to come to light.\nUntil we understand the effects of our new technological environment better, we can only hope that there is no place like home.",
+  "cues": [
+    {
+      "id": "advanced-003-001",
+      "text": "Unit 3, Indoor Pollution.",
+      "startSec": 1.78,
+      "endSec": 4.58
+    },
+    {
+      "id": "advanced-003-002",
+      "text": "So, you think that by staying at home you are safe from all the terrible kinds of pollution present outdoors, such as in or near factories, roads, and garbage dumps?",
+      "startSec": 5.86,
+      "endSec": 16.62
+    },
+    {
+      "id": "advanced-003-003",
+      "text": "Do you think that by staying in your office you are breathing cleaner, safer air than when you go outside for lunch or are on the way back home from work?",
+      "startSec": 17.2,
+      "endSec": 26.12
+    },
+    {
+      "id": "advanced-003-004",
+      "text": "Think again.",
+      "startSec": 26.6,
+      "endSec": 27.7
+    },
+    {
+      "id": "advanced-003-005",
+      "text": "Recent research done at the University of Texas has shown that staying indoors may actually be more harmful to one's health than being outdoors, even in smoggy cities.",
+      "startSec": 28.02,
+      "endSec": 39.32
+    },
+    {
+      "id": "advanced-003-006",
+      "text": "Apparently, we are safe neither at home nor in the business office.",
+      "startSec": 40.26,
+      "endSec": 44.44
+    },
+    {
+      "id": "advanced-003-007",
+      "text": "We use water in both places, but the above-mentioned research shows that chemicals added to our local water supply to kill harmful bacteria can have unwanted side effects.",
+      "startSec": 44.84,
+      "endSec": 56.36
+    },
+    {
+      "id": "advanced-003-008",
+      "text": "These chemicals can cause potential harm through drinking and in seemingly harmless activities such as cleaning one's house.",
+      "startSec": 57.2,
+      "endSec": 64.78
+    },
+    {
+      "id": "advanced-003-009",
+      "text": "These additives are released from water by daily actions, like water running out of faucets, spraying from garden hoses, or splashing in dishwashers and washing machines.",
+      "startSec": 65.58,
+      "endSec": 76.42
+    },
+    {
+      "id": "advanced-003-010",
+      "text": "As the water is agitated, these chemicals are released into the air and then breathed in.",
+      "startSec": 76.96,
+      "endSec": 82.98
+    },
+    {
+      "id": "advanced-003-011",
+      "text": "Once inside our bodies, they start to affect our health adversely.",
+      "startSec": 83.66,
+      "endSec": 87.72
+    },
+    {
+      "id": "advanced-003-012",
+      "text": "Does this mean we should stop bathing?",
+      "startSec": 88.32,
+      "endSec": 90.5
+    },
+    {
+      "id": "advanced-003-013",
+      "text": "No, say the scientists, but we should put all pollution into perspective.",
+      "startSec": 90.84,
+      "endSec": 95.42
+    },
+    {
+      "id": "advanced-003-014",
+      "text": "Activities at home, such as the burning of propane, coal, cooking oil, or even candles and incense, release carbon monoxide and particulates, such as soot, which have been proven as harmful to health as working or living near high density traffic.",
+      "startSec": 96.08,
+      "endSec": 113.38
+    },
+    {
+      "id": "advanced-003-015",
+      "text": "New rugs, bedding, and even clothing give off that new smell, which is a sure sign of chemicals.",
+      "startSec": 115.3,
+      "endSec": 121.84
+    },
+    {
+      "id": "advanced-003-016",
+      "text": "In the office, newly applied paint, newly purchased telephones and other telecommunications equipment, and computers and their peripherals, release polluting chemicals, too.",
+      "startSec": 122.4,
+      "endSec": 133.46
+    },
+    {
+      "id": "advanced-003-017",
+      "text": "As office and homes often have inadequate ventilation, these chemicals can build up to become health nuisances.",
+      "startSec": 134.18,
+      "endSec": 142.02
+    },
+    {
+      "id": "advanced-003-018",
+      "text": "Their toxic effects are only now being slowly recognized.",
+      "startSec": 142.62,
+      "endSec": 146.96
+    },
+    {
+      "id": "advanced-003-019",
+      "text": "These facts suggest that, at a minimum, proper airing of newly purchased goods with an obvious chemical smell is a wise precaution.",
+      "startSec": 147.8,
+      "endSec": 155.94
+    },
+    {
+      "id": "advanced-003-020",
+      "text": "Home and office windows should be open during good weather to allow a flushing of stale air.",
+      "startSec": 156.42,
+      "endSec": 161.76
+    },
+    {
+      "id": "advanced-003-021",
+      "text": "Even one's car needs to be ventilated as well as the garage.",
+      "startSec": 162.5,
+      "endSec": 166.7
+    },
+    {
+      "id": "advanced-003-022",
+      "text": "We need further research to understand better other potential health hazards too.",
+      "startSec": 167.56,
+      "endSec": 171.92
+    },
+    {
+      "id": "advanced-003-023",
+      "text": "For example, the effect of overcrowding of schools, carbon dioxide buildup, factory work environments, an endless list of potentially dangerous substances, and even home heating and cooling.",
+      "startSec": 172.58,
+      "endSec": 185.56
+    },
+    {
+      "id": "advanced-003-024",
+      "text": "The furnace and air conditioner may be our enemies, not our friends.",
+      "startSec": 185.88,
+      "endSec": 189.94
+    },
+    {
+      "id": "advanced-003-025",
+      "text": "Have only recently started to come to light.",
+      "startSec": 190.58,
+      "endSec": 193.1
+    },
+    {
+      "id": "advanced-003-026",
+      "text": "Until we understand the effects of our new technological environment better, we can only hope that there is no place like home.",
+      "startSec": 193.62,
+      "endSec": 202.0
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "f5c83981361c70e92f656d2e1ee5c49aa242d76ce4a03ab8ebf3cee2ff4eeddc",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "beginner-018",
+  "title": "初级 18 · Is It near the Post Office?（就在邮局附近吗？）",
+  "category": "beginner",
+  "lesson": 18,
+  "audioUrl": "/american-english/beginner-018.mp3",
+  "duration": 24.816,
+  "content": "Lesson 18.\nIs it near the post office?\nExcuse me.\nCan you tell me the way to the train station, please?\nSure.\nIt's only three blocks down the street.\nIs it near the post office?\nNo.\nIt's next to the fire station.\nOh, I see.\nThanks.\nYou're welcome.",
+  "cues": [
+    {
+      "id": "beginner-018-001",
+      "text": "Lesson 18.",
+      "startSec": 1.54,
+      "endSec": 2.68
+    },
+    {
+      "id": "beginner-018-002",
+      "text": "Is it near the post office?",
+      "startSec": 3.46,
+      "endSec": 5.18
+    },
+    {
+      "id": "beginner-018-003",
+      "text": "Excuse me.",
+      "startSec": 6.6,
+      "endSec": 7.5
+    },
+    {
+      "id": "beginner-018-004",
+      "text": "Can you tell me the way to the train station, please?",
+      "startSec": 7.68,
+      "endSec": 10.52
+    },
+    {
+      "id": "beginner-018-005",
+      "text": "Sure.",
+      "startSec": 11.1,
+      "endSec": 11.72
+    },
+    {
+      "id": "beginner-018-006",
+      "text": "It's only three blocks down the street.",
+      "startSec": 12.12,
+      "endSec": 14.28
+    },
+    {
+      "id": "beginner-018-007",
+      "text": "Is it near the post office?",
+      "startSec": 14.86,
+      "endSec": 16.5
+    },
+    {
+      "id": "beginner-018-008",
+      "text": "No.",
+      "startSec": 16.9,
+      "endSec": 17.32
+    },
+    {
+      "id": "beginner-018-009",
+      "text": "It's next to the fire station.",
+      "startSec": 17.68,
+      "endSec": 19.58
+    },
+    {
+      "id": "beginner-018-010",
+      "text": "Oh, I see.",
+      "startSec": 19.96,
+      "endSec": 20.86
+    },
+    {
+      "id": "beginner-018-011",
+      "text": "Thanks.",
+      "startSec": 20.86,
+      "endSec": 21.5
+    },
+    {
+      "id": "beginner-018-012",
+      "text": "You're welcome.",
+      "startSec": 21.76,
+      "endSec": 22.5
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "8867923a44c9ed9efefe647b951ec98c4819563b1b4714780b3ac4fe041e017d",
+    "automaticChecksOnly": true
+  }
+}

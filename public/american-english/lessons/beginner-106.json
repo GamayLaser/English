@@ -1,0 +1,53 @@
+{
+  "id": "beginner-106",
+  "title": "初级 106 · Litterbugs（垃圾虫）",
+  "category": "beginner",
+  "lesson": 106,
+  "audioUrl": "/american-english/beginner-106.mp3",
+  "duration": 19.696,
+  "content": "Lesson 106.\nLitterbugs.\nWhy is there so much garbage in the street, Mom?\nBecause there are many litterbugs.\nWhat are litterbugs?\nThey're people who don't put their rubbish in trash cans.",
+  "cues": [
+    {
+      "id": "beginner-106-001",
+      "text": "Lesson 106.",
+      "startSec": 1.44,
+      "endSec": 3.12
+    },
+    {
+      "id": "beginner-106-002",
+      "text": "Litterbugs.",
+      "startSec": 3.58,
+      "endSec": 4.46
+    },
+    {
+      "id": "beginner-106-003",
+      "text": "Why is there so much garbage in the street, Mom?",
+      "startSec": 4.78,
+      "endSec": 7.82
+    },
+    {
+      "id": "beginner-106-004",
+      "text": "Because there are many litterbugs.",
+      "startSec": 8.52,
+      "endSec": 11.04
+    },
+    {
+      "id": "beginner-106-005",
+      "text": "What are litterbugs?",
+      "startSec": 11.8,
+      "endSec": 13.34
+    },
+    {
+      "id": "beginner-106-006",
+      "text": "They're people who don't put their rubbish in trash cans.",
+      "startSec": 13.9,
+      "endSec": 17.42
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "f50af29582e18cdd27dfcdc5d296ead7a1a9ddb38936f4911680d18747c21ef6",
+    "automaticChecksOnly": true
+  }
+}

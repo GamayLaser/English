@@ -1,0 +1,95 @@
+{
+  "id": "intermediate-091",
+  "title": "中级 91 · Kayaking（划独木舟）",
+  "category": "intermediate",
+  "lesson": 91,
+  "audioUrl": "/american-english/intermediate-091.mp3",
+  "duration": 66.194,
+  "content": "Lesson 91.\nKayaking.\nIf you are a little adventurous like watersports and enjoy being around nature, then kayaking is definitely for you.\nFloating, drifting, and speeding down rivers is all part of kayaking.\nWhat better way is there to spend a boiling hot summer day?\nAnd if you think it is dangerous, you're dead wrong.\nIt's so safe, you don't even need to know how to swim.\nEveryone wears a lifejacket while kayaking.\nSo you see it's not a sport for the brave only.\nKayaking may look difficult, but it's really very easy.\nSea kayaking can be learned in five minutes.\nHowever, it takes about two days to learn river kayaking.\nAnd for an estimated 1,500 US dollars, you'll be able to own all the proper equipment, including the kayak, is not cheap, but good things seldom are.",
+  "cues": [
+    {
+      "id": "intermediate-091-001",
+      "text": "Lesson 91.",
+      "startSec": 3.56,
+      "endSec": 4.86
+    },
+    {
+      "id": "intermediate-091-002",
+      "text": "Kayaking.",
+      "startSec": 5.38,
+      "endSec": 6.34
+    },
+    {
+      "id": "intermediate-091-003",
+      "text": "If you are a little adventurous like watersports and enjoy being around nature, then kayaking is definitely for you.",
+      "startSec": 7.72,
+      "endSec": 15.64
+    },
+    {
+      "id": "intermediate-091-004",
+      "text": "Floating, drifting, and speeding down rivers is all part of kayaking.",
+      "startSec": 16.18,
+      "endSec": 20.96
+    },
+    {
+      "id": "intermediate-091-005",
+      "text": "What better way is there to spend a boiling hot summer day?",
+      "startSec": 21.3,
+      "endSec": 24.98
+    },
+    {
+      "id": "intermediate-091-006",
+      "text": "And if you think it is dangerous, you're dead wrong.",
+      "startSec": 25.38,
+      "endSec": 28.48
+    },
+    {
+      "id": "intermediate-091-007",
+      "text": "It's so safe, you don't even need to know how to swim.",
+      "startSec": 28.78,
+      "endSec": 32.3
+    },
+    {
+      "id": "intermediate-091-008",
+      "text": "Everyone wears a lifejacket while kayaking.",
+      "startSec": 32.98,
+      "endSec": 35.72
+    },
+    {
+      "id": "intermediate-091-009",
+      "text": "So you see it's not a sport for the brave only.",
+      "startSec": 36.12,
+      "endSec": 39.54
+    },
+    {
+      "id": "intermediate-091-010",
+      "text": "Kayaking may look difficult, but it's really very easy.",
+      "startSec": 40.24,
+      "endSec": 43.86
+    },
+    {
+      "id": "intermediate-091-011",
+      "text": "Sea kayaking can be learned in five minutes.",
+      "startSec": 44.4,
+      "endSec": 47.26
+    },
+    {
+      "id": "intermediate-091-012",
+      "text": "However, it takes about two days to learn river kayaking.",
+      "startSec": 47.64,
+      "endSec": 51.64
+    },
+    {
+      "id": "intermediate-091-013",
+      "text": "And for an estimated 1,500 US dollars, you'll be able to own all the proper equipment, including the kayak, is not cheap, but good things seldom are.",
+      "startSec": 52.18,
+      "endSec": 63.88
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "d953a11d5a23d94e410b7d0fc2c58b4eaf8091d9b23d098e683fed5e7d8f9722",
+    "automaticChecksOnly": true
+  }
+}

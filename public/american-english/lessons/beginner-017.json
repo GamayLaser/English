@@ -1,0 +1,65 @@
+{
+  "id": "beginner-017",
+  "title": "初级 17 · My Hometown（我的家乡）",
+  "category": "beginner",
+  "lesson": 17,
+  "audioUrl": "/american-english/beginner-017.mp3",
+  "duration": 31.269,
+  "content": "Lesson 17.\nMy hometown My hometown is not very modern, but it's beautiful.\nThere is a big park in the center of my hometown.\nThere is also a swimming pool there.\nIt is next to the park.\nMy school is across from the swimming pool.\nThey are all near my home.\nIn fact, there is no place like my hometown.",
+  "cues": [
+    {
+      "id": "beginner-017-001",
+      "text": "Lesson 17.",
+      "startSec": 1.32,
+      "endSec": 2.58
+    },
+    {
+      "id": "beginner-017-002",
+      "text": "My hometown My hometown is not very modern, but it's beautiful.",
+      "startSec": 2.84,
+      "endSec": 9.24
+    },
+    {
+      "id": "beginner-017-003",
+      "text": "There is a big park in the center of my hometown.",
+      "startSec": 9.98,
+      "endSec": 12.96
+    },
+    {
+      "id": "beginner-017-004",
+      "text": "There is also a swimming pool there.",
+      "startSec": 13.92,
+      "endSec": 16.22
+    },
+    {
+      "id": "beginner-017-005",
+      "text": "It is next to the park.",
+      "startSec": 17.36,
+      "endSec": 18.58
+    },
+    {
+      "id": "beginner-017-006",
+      "text": "My school is across from the swimming pool.",
+      "startSec": 19.38,
+      "endSec": 21.96
+    },
+    {
+      "id": "beginner-017-007",
+      "text": "They are all near my home.",
+      "startSec": 22.8,
+      "endSec": 24.56
+    },
+    {
+      "id": "beginner-017-008",
+      "text": "In fact, there is no place like my hometown.",
+      "startSec": 25.54,
+      "endSec": 29.08
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "0dbdbb5e898277b465e06835b95366dd67ce8fcfe59d6ffad7af409b31e6c539",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "beginner-004",
+  "title": "初级 4 · What Do You Do?（你是做什么的？）",
+  "category": "beginner",
+  "lesson": 4,
+  "audioUrl": "/american-english/beginner-004.mp3",
+  "duration": 22.962,
+  "content": "Lesson four.\nWhat do you do?\nWhat do you do, Jenny?\nI'm a secretary.\nAnd you?\nI'm a construction worker.\nDo you like your work?\nYes, I do.\nHow about you?\nWell, I want to be an actress.",
+  "cues": [
+    {
+      "id": "beginner-004-001",
+      "text": "Lesson four.",
+      "startSec": 1.62,
+      "endSec": 2.66
+    },
+    {
+      "id": "beginner-004-002",
+      "text": "What do you do?",
+      "startSec": 3.44,
+      "endSec": 4.72
+    },
+    {
+      "id": "beginner-004-003",
+      "text": "What do you do, Jenny?",
+      "startSec": 5.74,
+      "endSec": 7.16
+    },
+    {
+      "id": "beginner-004-004",
+      "text": "I'm a secretary.",
+      "startSec": 7.74,
+      "endSec": 9.0
+    },
+    {
+      "id": "beginner-004-005",
+      "text": "And you?",
+      "startSec": 9.22,
+      "endSec": 9.96
+    },
+    {
+      "id": "beginner-004-006",
+      "text": "I'm a construction worker.",
+      "startSec": 10.76,
+      "endSec": 12.24
+    },
+    {
+      "id": "beginner-004-007",
+      "text": "Do you like your work?",
+      "startSec": 12.84,
+      "endSec": 14.12
+    },
+    {
+      "id": "beginner-004-008",
+      "text": "Yes, I do.",
+      "startSec": 15.08,
+      "endSec": 16.34
+    },
+    {
+      "id": "beginner-004-009",
+      "text": "How about you?",
+      "startSec": 16.9,
+      "endSec": 17.98
+    },
+    {
+      "id": "beginner-004-010",
+      "text": "Well, I want to be an actress.",
+      "startSec": 18.28,
+      "endSec": 20.6
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "d8a5b8d7fc4ae5370c33b8f3b30a2c91a65c7cbd59ea65c6cbb7e5487c21833f",
+    "automaticChecksOnly": true
+  }
+}

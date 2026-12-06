@@ -1,0 +1,59 @@
+{
+  "id": "beginner-097",
+  "title": "初级 97 · By Taxi（乘坐出租车）",
+  "category": "beginner",
+  "lesson": 97,
+  "audioUrl": "/american-english/beginner-097.mp3",
+  "duration": 30.72,
+  "content": "Lesson 97, Buy Taxi.\nOne of the most convenient ways to get around a city is buy taxi.\nHowever, it is also the most expensive way.\nIn some cases, tipping is expected too.\nOn the other hand, a taxi driver knows the city like the back of his hands.\nHe can quickly take you to any place you want to visit.\nThe taxi ride might be expensive, but it's time-saving.",
+  "cues": [
+    {
+      "id": "beginner-097-001",
+      "text": "Lesson 97, Buy Taxi.",
+      "startSec": 1.06,
+      "endSec": 3.36
+    },
+    {
+      "id": "beginner-097-002",
+      "text": "One of the most convenient ways to get around a city is buy taxi.",
+      "startSec": 4.4,
+      "endSec": 8.8
+    },
+    {
+      "id": "beginner-097-003",
+      "text": "However, it is also the most expensive way.",
+      "startSec": 9.34,
+      "endSec": 12.54
+    },
+    {
+      "id": "beginner-097-004",
+      "text": "In some cases, tipping is expected too.",
+      "startSec": 13.14,
+      "endSec": 15.8
+    },
+    {
+      "id": "beginner-097-005",
+      "text": "On the other hand, a taxi driver knows the city like the back of his hands.",
+      "startSec": 16.8,
+      "endSec": 21.54
+    },
+    {
+      "id": "beginner-097-006",
+      "text": "He can quickly take you to any place you want to visit.",
+      "startSec": 21.92,
+      "endSec": 24.68
+    },
+    {
+      "id": "beginner-097-007",
+      "text": "The taxi ride might be expensive, but it's time-saving.",
+      "startSec": 25.06,
+      "endSec": 28.56
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "56dc3876fcebfcae6bc31fd1b2efcfcd62f50b1feae7b3246627d9584eebf7ad",
+    "automaticChecksOnly": true
+  }
+}

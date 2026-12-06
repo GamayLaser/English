@@ -1,0 +1,65 @@
+{
+  "id": "beginner-063",
+  "title": "初级 63 · Saving a Drowning Boy（救难记）",
+  "category": "beginner",
+  "lesson": 63,
+  "audioUrl": "/american-english/beginner-063.mp3",
+  "duration": 36.598,
+  "content": "Lesson 63, Saving a Drowning Boy Ray was walking on the beach one summer day when he heard a little boy shout, Help!\nHelp!\nThe boy was drowning.\nWithout thinking, Ray dove into the water.\nSoon he was swimming back to shore with the boy.\nCrowds of people were watching eagerly.\nAfter a while the boy was breathing again.\nThen, the boy sat up and said to Ray, you are my hero.",
+  "cues": [
+    {
+      "id": "beginner-063-001",
+      "text": "Lesson 63, Saving a Drowning Boy Ray was walking on the beach one summer day when he heard a little boy shout, Help!",
+      "startSec": 1.12,
+      "endSec": 11.68
+    },
+    {
+      "id": "beginner-063-002",
+      "text": "Help!",
+      "startSec": 11.88,
+      "endSec": 12.44
+    },
+    {
+      "id": "beginner-063-003",
+      "text": "The boy was drowning.",
+      "startSec": 13.22,
+      "endSec": 14.52
+    },
+    {
+      "id": "beginner-063-004",
+      "text": "Without thinking, Ray dove into the water.",
+      "startSec": 15.28,
+      "endSec": 18.14
+    },
+    {
+      "id": "beginner-063-005",
+      "text": "Soon he was swimming back to shore with the boy.",
+      "startSec": 18.98,
+      "endSec": 21.98
+    },
+    {
+      "id": "beginner-063-006",
+      "text": "Crowds of people were watching eagerly.",
+      "startSec": 22.74,
+      "endSec": 25.34
+    },
+    {
+      "id": "beginner-063-007",
+      "text": "After a while the boy was breathing again.",
+      "startSec": 26.28,
+      "endSec": 28.56
+    },
+    {
+      "id": "beginner-063-008",
+      "text": "Then, the boy sat up and said to Ray, you are my hero.",
+      "startSec": 29.36,
+      "endSec": 34.18
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "b5efb11cd4dbb55887f2f441690bb4030d610b0bc49d71a23ebfaa9198b05518",
+    "automaticChecksOnly": true
+  }
+}

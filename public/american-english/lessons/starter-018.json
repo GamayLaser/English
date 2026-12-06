@@ -1,0 +1,149 @@
+{
+  "id": "starter-018",
+  "title": "入门 18 · Taking a Taxi（搭乘出租车）",
+  "category": "starter",
+  "lesson": 18,
+  "audioUrl": "/american-english/starter-018.mp3",
+  "duration": 47.099,
+  "content": "Lesson 18.\nTaking a taxi.\nPart A.\nWhere to, ma'am?\nThe train station, please.\nHere we are, ma'am.\nHow much do I owe you?\nIt's 135 NT dollars on the meter.\nHere's 150.\nNT dollars.\nKeep the change.\nThanks!\nPart B.\nTo the airport, please.\nThe international or domestic one?\nThe International Airport.\nGot it.\nCould you speed up, please?\nI don't want to miss my flight.\nWhat time is your flight?\n10:45 p.m. Don't worry.\nI'll get you there in time.",
+  "cues": [
+    {
+      "id": "starter-018-001",
+      "text": "Lesson 18.",
+      "startSec": 1.74,
+      "endSec": 2.94
+    },
+    {
+      "id": "starter-018-002",
+      "text": "Taking a taxi.",
+      "startSec": 3.22,
+      "endSec": 4.42
+    },
+    {
+      "id": "starter-018-003",
+      "text": "Part A.",
+      "startSec": 4.84,
+      "endSec": 5.56
+    },
+    {
+      "id": "starter-018-004",
+      "text": "Where to, ma'am?",
+      "startSec": 6.74,
+      "endSec": 7.88
+    },
+    {
+      "id": "starter-018-005",
+      "text": "The train station, please.",
+      "startSec": 8.22,
+      "endSec": 9.76
+    },
+    {
+      "id": "starter-018-006",
+      "text": "Here we are, ma'am.",
+      "startSec": 10.56,
+      "endSec": 11.7
+    },
+    {
+      "id": "starter-018-007",
+      "text": "How much do I owe you?",
+      "startSec": 12.1,
+      "endSec": 13.78
+    },
+    {
+      "id": "starter-018-008",
+      "text": "It's 135 NT dollars on the meter.",
+      "startSec": 14.18,
+      "endSec": 17.8
+    },
+    {
+      "id": "starter-018-009",
+      "text": "Here's 150.",
+      "startSec": 18.22,
+      "endSec": 19.8
+    },
+    {
+      "id": "starter-018-010",
+      "text": "NT dollars.",
+      "startSec": 19.8,
+      "endSec": 20.78
+    },
+    {
+      "id": "starter-018-011",
+      "text": "Keep the change.",
+      "startSec": 20.92,
+      "endSec": 22.0
+    },
+    {
+      "id": "starter-018-012",
+      "text": "Thanks!",
+      "startSec": 22.26,
+      "endSec": 23.02
+    },
+    {
+      "id": "starter-018-013",
+      "text": "Part B.",
+      "startSec": 25.78,
+      "endSec": 26.42
+    },
+    {
+      "id": "starter-018-014",
+      "text": "To the airport, please.",
+      "startSec": 27.3,
+      "endSec": 28.7
+    },
+    {
+      "id": "starter-018-015",
+      "text": "The international or domestic one?",
+      "startSec": 29.08,
+      "endSec": 31.52
+    },
+    {
+      "id": "starter-018-016",
+      "text": "The International Airport.",
+      "startSec": 31.86,
+      "endSec": 33.64
+    },
+    {
+      "id": "starter-018-017",
+      "text": "Got it.",
+      "startSec": 33.82,
+      "endSec": 34.44
+    },
+    {
+      "id": "starter-018-018",
+      "text": "Could you speed up, please?",
+      "startSec": 34.82,
+      "endSec": 36.44
+    },
+    {
+      "id": "starter-018-019",
+      "text": "I don't want to miss my flight.",
+      "startSec": 36.78,
+      "endSec": 38.52
+    },
+    {
+      "id": "starter-018-020",
+      "text": "What time is your flight?",
+      "startSec": 38.94,
+      "endSec": 40.3
+    },
+    {
+      "id": "starter-018-021",
+      "text": "10:45 p.m. Don't worry.",
+      "startSec": 40.66,
+      "endSec": 43.46
+    },
+    {
+      "id": "starter-018-022",
+      "text": "I'll get you there in time.",
+      "startSec": 43.66,
+      "endSec": 44.98
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "a5c73726f066b0191a4fe76cc3461f8805dd3ff1c00b8d8a6b1e4e7fe7410f87",
+    "automaticChecksOnly": true
+  }
+}

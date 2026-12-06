@@ -1,0 +1,59 @@
+{
+  "id": "beginner-110",
+  "title": "初级 110 · Easier Said than Done（说来容易做来难）",
+  "category": "beginner",
+  "lesson": 110,
+  "audioUrl": "/american-english/beginner-110.mp3",
+  "duration": 18.233,
+  "content": "Lesson 110.\nEasier said than done.\nDon't be a slave to work, Ralph.\nI can't help it.\nI'm always busy.\nYou must take it easy sometimes.\nEasier said than done.",
+  "cues": [
+    {
+      "id": "beginner-110-001",
+      "text": "Lesson 110.",
+      "startSec": 1.78,
+      "endSec": 3.48
+    },
+    {
+      "id": "beginner-110-002",
+      "text": "Easier said than done.",
+      "startSec": 4.24,
+      "endSec": 5.84
+    },
+    {
+      "id": "beginner-110-003",
+      "text": "Don't be a slave to work, Ralph.",
+      "startSec": 6.88,
+      "endSec": 8.92
+    },
+    {
+      "id": "beginner-110-004",
+      "text": "I can't help it.",
+      "startSec": 9.34,
+      "endSec": 10.28
+    },
+    {
+      "id": "beginner-110-005",
+      "text": "I'm always busy.",
+      "startSec": 10.46,
+      "endSec": 11.64
+    },
+    {
+      "id": "beginner-110-006",
+      "text": "You must take it easy sometimes.",
+      "startSec": 12.02,
+      "endSec": 14.14
+    },
+    {
+      "id": "beginner-110-007",
+      "text": "Easier said than done.",
+      "startSec": 14.46,
+      "endSec": 16.04
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "e82ccc5c2a0ef5d539de7a3c82dcbd24c798370c67f805f9ca62ee3907d6bc78",
+    "automaticChecksOnly": true
+  }
+}

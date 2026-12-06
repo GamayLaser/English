@@ -1,0 +1,324 @@
+{
+  "lessons": [
+    {
+      "id": "englishpod-dialogue-0001",
+      "title": "EnglishPod 001 · Difficult Customer",
+      "englishTitle": "Difficult Customer",
+      "category": "beginner",
+      "lesson": 1,
+      "audioUrl": "/englishpod/englishpod-dialogue-0001.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0002",
+      "title": "EnglishPod 002 · Calling In Sick",
+      "englishTitle": "Calling In Sick",
+      "category": "beginner",
+      "lesson": 2,
+      "audioUrl": "/englishpod/englishpod-dialogue-0002.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0003",
+      "title": "EnglishPod 003 · Hotel Upgrade",
+      "englishTitle": "Hotel Upgrade",
+      "category": "beginner",
+      "lesson": 3,
+      "audioUrl": "/englishpod/englishpod-dialogue-0003.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0004",
+      "title": "EnglishPod 004 · I need an assistant!",
+      "englishTitle": "I need an assistant!",
+      "category": "beginner",
+      "lesson": 4,
+      "audioUrl": "/englishpod/englishpod-dialogue-0004.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0005",
+      "title": "EnglishPod 005 · Cut In Line",
+      "englishTitle": "Cut In Line",
+      "category": "beginner",
+      "lesson": 5,
+      "audioUrl": "/englishpod/englishpod-dialogue-0005.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0006",
+      "title": "EnglishPod 006 · Road Trip",
+      "englishTitle": "Road Trip",
+      "category": "beginner",
+      "lesson": 6,
+      "audioUrl": "/englishpod/englishpod-dialogue-0006.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0007",
+      "title": "EnglishPod 007 · Virus!",
+      "englishTitle": "Virus!",
+      "category": "beginner",
+      "lesson": 7,
+      "audioUrl": "/englishpod/englishpod-dialogue-0007.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0008",
+      "title": "EnglishPod 008 · What’s your name again?",
+      "englishTitle": "What’s your name again?",
+      "category": "beginner",
+      "lesson": 8,
+      "audioUrl": "/englishpod/englishpod-dialogue-0008.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0009",
+      "title": "EnglishPod 009 · Silence please!",
+      "englishTitle": "Silence please!",
+      "category": "beginner",
+      "lesson": 9,
+      "audioUrl": "/englishpod/englishpod-dialogue-0009.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0010",
+      "title": "EnglishPod 010 · Driving Sales",
+      "englishTitle": "Driving Sales",
+      "category": "beginner",
+      "lesson": 10,
+      "audioUrl": "/englishpod/englishpod-dialogue-0010.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0011",
+      "title": "EnglishPod 011 · New Guy in Town",
+      "englishTitle": "New Guy in Town",
+      "category": "beginner",
+      "lesson": 11,
+      "audioUrl": "/englishpod/englishpod-dialogue-0011.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0012",
+      "title": "EnglishPod 012 · Cleaning the House",
+      "englishTitle": "Cleaning the House",
+      "category": "beginner",
+      "lesson": 12,
+      "audioUrl": "/englishpod/englishpod-dialogue-0012.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0013",
+      "title": "EnglishPod 013 · Out Of Control Spending",
+      "englishTitle": "Out Of Control Spending",
+      "category": "beginner",
+      "lesson": 13,
+      "audioUrl": "/englishpod/englishpod-dialogue-0013.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0014",
+      "title": "EnglishPod 014 · I’m in Debt",
+      "englishTitle": "I’m in Debt",
+      "category": "beginner",
+      "lesson": 14,
+      "audioUrl": "/englishpod/englishpod-dialogue-0014.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0015",
+      "title": "EnglishPod 015 · I’m sorry, I love you",
+      "englishTitle": "I’m sorry, I love you",
+      "category": "beginner",
+      "lesson": 15,
+      "audioUrl": "/englishpod/englishpod-dialogue-0015.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0016",
+      "title": "EnglishPod 016 · Turn left here!",
+      "englishTitle": "Turn left here!",
+      "category": "beginner",
+      "lesson": 16,
+      "audioUrl": "/englishpod/englishpod-dialogue-0016.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0017",
+      "title": "EnglishPod 017 · Here Comes the Bride",
+      "englishTitle": "Here Comes the Bride",
+      "category": "beginner",
+      "lesson": 17,
+      "audioUrl": "/englishpod/englishpod-dialogue-0017.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0018",
+      "title": "EnglishPod 018 · Protest!",
+      "englishTitle": "Protest!",
+      "category": "intermediate",
+      "lesson": 18,
+      "audioUrl": "/englishpod/englishpod-dialogue-0018.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0019",
+      "title": "EnglishPod 019 · Christmas Chronicles I",
+      "englishTitle": "Christmas Chronicles I",
+      "category": "beginner",
+      "lesson": 19,
+      "audioUrl": "/englishpod/englishpod-dialogue-0019.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0020",
+      "title": "EnglishPod 020 · I Can See Clearly Now",
+      "englishTitle": "I Can See Clearly Now",
+      "category": "beginner",
+      "lesson": 20,
+      "audioUrl": "/englishpod/englishpod-dialogue-0020.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0021",
+      "title": "EnglishPod 021 · What Do You Do?",
+      "englishTitle": "What Do You Do?",
+      "category": "beginner",
+      "lesson": 21,
+      "audioUrl": "/englishpod/englishpod-dialogue-0021.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0022",
+      "title": "EnglishPod 022 · Christmas Chronicles II",
+      "englishTitle": "Christmas Chronicles II",
+      "category": "beginner",
+      "lesson": 22,
+      "audioUrl": "/englishpod/englishpod-dialogue-0022.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0023",
+      "title": "EnglishPod 023 · Making an Appointment",
+      "englishTitle": "Making an Appointment",
+      "category": "beginner",
+      "lesson": 23,
+      "audioUrl": "/englishpod/englishpod-dialogue-0023.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0024",
+      "title": "EnglishPod 024 · Where should we eat?",
+      "englishTitle": "Where should we eat?",
+      "category": "beginner",
+      "lesson": 24,
+      "audioUrl": "/englishpod/englishpod-dialogue-0024.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0025",
+      "title": "EnglishPod 025 · Planning For The Worst",
+      "englishTitle": "Planning For The Worst",
+      "category": "intermediate",
+      "lesson": 25,
+      "audioUrl": "/englishpod/englishpod-dialogue-0025.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0026",
+      "title": "EnglishPod 026 · New Year Resolution",
+      "englishTitle": "New Year Resolution",
+      "category": "beginner",
+      "lesson": 26,
+      "audioUrl": "/englishpod/englishpod-dialogue-0026.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0027",
+      "title": "EnglishPod 027 · Asking for Time Off",
+      "englishTitle": "Asking for Time Off",
+      "category": "beginner",
+      "lesson": 27,
+      "audioUrl": "/englishpod/englishpod-dialogue-0027.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0028",
+      "title": "EnglishPod 028 · I’m Sorry, I Love Y ou II",
+      "englishTitle": "I’m Sorry, I Love Y ou II",
+      "category": "beginner",
+      "lesson": 28,
+      "audioUrl": "/englishpod/englishpod-dialogue-0028.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0029",
+      "title": "EnglishPod 029 · Investing in Emerging Markets",
+      "englishTitle": "Investing in Emerging Markets",
+      "category": "advanced",
+      "lesson": 29,
+      "audioUrl": "/englishpod/englishpod-dialogue-0029.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0030",
+      "title": "EnglishPod 030 · New Guy in Town II",
+      "englishTitle": "New Guy in Town II",
+      "category": "beginner",
+      "lesson": 30,
+      "audioUrl": "/englishpod/englishpod-dialogue-0030.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0031",
+      "title": "EnglishPod 031 · Canceling an Appointment",
+      "englishTitle": "Canceling an Appointment",
+      "category": "beginner",
+      "lesson": 31,
+      "audioUrl": "/englishpod/englishpod-dialogue-0031.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0032",
+      "title": "EnglishPod 032 · Opening a Bank Account",
+      "englishTitle": "Opening a Bank Account",
+      "category": "beginner",
+      "lesson": 32,
+      "audioUrl": "/englishpod/englishpod-dialogue-0032.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0033",
+      "title": "EnglishPod 033 · Foul!",
+      "englishTitle": "Foul!",
+      "category": "beginner",
+      "lesson": 33,
+      "audioUrl": "/englishpod/englishpod-dialogue-0033.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0034",
+      "title": "EnglishPod 034 · Live from Washington",
+      "englishTitle": "Live from Washington",
+      "category": "intermediate",
+      "lesson": 34,
+      "audioUrl": "/englishpod/englishpod-dialogue-0034.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0035",
+      "title": "EnglishPod 035 · He’s not a Good Fit",
+      "englishTitle": "He’s not a Good Fit",
+      "category": "beginner",
+      "lesson": 35,
+      "audioUrl": "/englishpod/englishpod-dialogue-0035.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0036",
+      "title": "EnglishPod 036 · I’m Sorry, I Love Y ou III",
+      "englishTitle": "I’m Sorry, I Love Y ou III",
+      "category": "beginner",
+      "lesson": 36,
+      "audioUrl": "/englishpod/englishpod-dialogue-0036.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0037",
+      "title": "EnglishPod 037 · Chinese New Year",
+      "englishTitle": "Chinese New Year",
+      "category": "intermediate",
+      "lesson": 37,
+      "audioUrl": "/englishpod/englishpod-dialogue-0037.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0038",
+      "title": "EnglishPod 038 · Buying a Car",
+      "englishTitle": "Buying a Car",
+      "category": "beginner",
+      "lesson": 38,
+      "audioUrl": "/englishpod/englishpod-dialogue-0038.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0039",
+      "title": "EnglishPod 039 · My New Boyfriend",
+      "englishTitle": "My New Boyfriend",
+      "category": "beginner",
+      "lesson": 39,
+      "audioUrl": "/englishpod/englishpod-dialogue-0039.mp3"
+    },
+    {
+      "id": "englishpod-dialogue-0040",
+      "title": "EnglishPod 040 · Can I ask you a favor?",
+      "englishTitle": "Can I ask you a favor?",
+      "category": "beginner",
+      "lesson": 40,
+      "audioUrl": "/englishpod/englishpod-dialogue-0040.mp3"
+    }
+  ]
+}

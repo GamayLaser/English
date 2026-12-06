@@ -1,0 +1,59 @@
+{
+  "id": "beginner-137",
+  "title": "初级 137 · Van Gogh（梵高）",
+  "category": "beginner",
+  "lesson": 137,
+  "audioUrl": "/american-english/beginner-137.mp3",
+  "duration": 35.553,
+  "content": "Lesson 137.\nVan Gogh.\nIt cannot be denied that Van Gogh was a great artist.\nHowever, he was considered an outcast by other artists of his time.\nMany of his most famous paintings were painted at a time when he was isolated by society.\nToday, these paintings are admired as masterpieces and are sold for large sums of money.\nClearly, it was Van Gogh's destiny to be a painter.",
+  "cues": [
+    {
+      "id": "beginner-137-001",
+      "text": "Lesson 137.",
+      "startSec": 1.78,
+      "endSec": 3.84
+    },
+    {
+      "id": "beginner-137-002",
+      "text": "Van Gogh.",
+      "startSec": 4.24,
+      "endSec": 5.2
+    },
+    {
+      "id": "beginner-137-003",
+      "text": "It cannot be denied that Van Gogh was a great artist.",
+      "startSec": 5.92,
+      "endSec": 9.26
+    },
+    {
+      "id": "beginner-137-004",
+      "text": "However, he was considered an outcast by other artists of his time.",
+      "startSec": 9.7,
+      "endSec": 14.7
+    },
+    {
+      "id": "beginner-137-005",
+      "text": "Many of his most famous paintings were painted at a time when he was isolated by society.",
+      "startSec": 15.36,
+      "endSec": 21.72
+    },
+    {
+      "id": "beginner-137-006",
+      "text": "Today, these paintings are admired as masterpieces and are sold for large sums of money.",
+      "startSec": 22.38,
+      "endSec": 28.75
+    },
+    {
+      "id": "beginner-137-007",
+      "text": "Clearly, it was Van Gogh's destiny to be a painter.",
+      "startSec": 28.75,
+      "endSec": 33.16
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "da360ef9e66454bd65be152c0a6b1c22f6436d117e610a3c156a30627e083648",
+    "automaticChecksOnly": true
+  }
+}

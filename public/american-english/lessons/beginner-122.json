@@ -1,0 +1,83 @@
+{
+  "id": "beginner-122",
+  "title": "初级 122 · I Quit Smoking（我戒烟了）",
+  "category": "beginner",
+  "lesson": 122,
+  "audioUrl": "/american-english/beginner-122.mp3",
+  "duration": 23.484,
+  "content": "Lesson 122.\nI quit smoking.\nHi, Susan.\nDo you have a light?\nNo, I quit smoking long ago.\nThat's good.\nCongratulations!\nWhy don't you quit as well?\nIt's really difficult.\nCome on.\nWhere there's a will, there's a way.",
+  "cues": [
+    {
+      "id": "beginner-122-001",
+      "text": "Lesson 122.",
+      "startSec": 1.66,
+      "endSec": 3.72
+    },
+    {
+      "id": "beginner-122-002",
+      "text": "I quit smoking.",
+      "startSec": 4.32,
+      "endSec": 5.6
+    },
+    {
+      "id": "beginner-122-003",
+      "text": "Hi, Susan.",
+      "startSec": 6.32,
+      "endSec": 7.2
+    },
+    {
+      "id": "beginner-122-004",
+      "text": "Do you have a light?",
+      "startSec": 7.78,
+      "endSec": 8.9
+    },
+    {
+      "id": "beginner-122-005",
+      "text": "No, I quit smoking long ago.",
+      "startSec": 9.18,
+      "endSec": 11.44
+    },
+    {
+      "id": "beginner-122-006",
+      "text": "That's good.",
+      "startSec": 11.62,
+      "endSec": 12.58
+    },
+    {
+      "id": "beginner-122-007",
+      "text": "Congratulations!",
+      "startSec": 12.66,
+      "endSec": 13.78
+    },
+    {
+      "id": "beginner-122-008",
+      "text": "Why don't you quit as well?",
+      "startSec": 14.2,
+      "endSec": 15.98
+    },
+    {
+      "id": "beginner-122-009",
+      "text": "It's really difficult.",
+      "startSec": 16.3,
+      "endSec": 17.68
+    },
+    {
+      "id": "beginner-122-010",
+      "text": "Come on.",
+      "startSec": 17.82,
+      "endSec": 18.56
+    },
+    {
+      "id": "beginner-122-011",
+      "text": "Where there's a will, there's a way.",
+      "startSec": 18.78,
+      "endSec": 21.32
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "a6b3578d3c7757fae5b9245eb7f1a24ed796a58c0d9d697623b15c61fbc30609",
+    "automaticChecksOnly": true
+  }
+}

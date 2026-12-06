@@ -1,0 +1,65 @@
+{
+  "id": "beginner-146",
+  "title": "初级 146 · Being Happy（快乐）",
+  "category": "beginner",
+  "lesson": 146,
+  "audioUrl": "/american-english/beginner-146.mp3",
+  "duration": 21.238,
+  "content": "Lesson 146.\nBeing Happy.\nWhat's your goal in life, Kathy?\nMy goal is to be rich.\nWhat about you?\nI just want to be happy.\nWhat?\nI think being happy is more important than having all the money in the world.",
+  "cues": [
+    {
+      "id": "beginner-146-001",
+      "text": "Lesson 146.",
+      "startSec": 2.16,
+      "endSec": 4.14
+    },
+    {
+      "id": "beginner-146-002",
+      "text": "Being Happy.",
+      "startSec": 4.76,
+      "endSec": 5.8
+    },
+    {
+      "id": "beginner-146-003",
+      "text": "What's your goal in life, Kathy?",
+      "startSec": 6.38,
+      "endSec": 8.24
+    },
+    {
+      "id": "beginner-146-004",
+      "text": "My goal is to be rich.",
+      "startSec": 8.68,
+      "endSec": 10.01
+    },
+    {
+      "id": "beginner-146-005",
+      "text": "What about you?",
+      "startSec": 10.01,
+      "endSec": 10.98
+    },
+    {
+      "id": "beginner-146-006",
+      "text": "I just want to be happy.",
+      "startSec": 11.66,
+      "endSec": 13.22
+    },
+    {
+      "id": "beginner-146-007",
+      "text": "What?",
+      "startSec": 13.42,
+      "endSec": 13.88
+    },
+    {
+      "id": "beginner-146-008",
+      "text": "I think being happy is more important than having all the money in the world.",
+      "startSec": 14.46,
+      "endSec": 19.02
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "25e2ad95022fa047d31a86ca2eb068b7978c463b437e546da0c5600f66387c4e",
+    "automaticChecksOnly": true
+  }
+}

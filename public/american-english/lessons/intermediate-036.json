@@ -1,0 +1,95 @@
+{
+  "id": "intermediate-036",
+  "title": "中级 36 · The Sex Maniac（大色狼）",
+  "category": "intermediate",
+  "lesson": 36,
+  "audioUrl": "/american-english/intermediate-036.mp3",
+  "duration": 40.647,
+  "content": "LESSON 36 THE SEX MANIAC\nRandy is consoling his friend Steve, whose girlfriend has just left him.\nCome on, Steve.\nNo point in crying over spilt milk.\nI shouldn't have let her go.\nForget her.\nThere are plenty of fish in the sea.\nBut there's only one that I like.\nHow do you know if you haven't tried others?\nYou know me.\nI'm a one-woman man.\nYou're a fool!\nAnd you're a sex maniac!",
+  "cues": [
+    {
+      "id": "intermediate-036-001",
+      "text": "LESSON 36 THE SEX MANIAC",
+      "startSec": 3.48,
+      "endSec": 6.48
+    },
+    {
+      "id": "intermediate-036-002",
+      "text": "Randy is consoling his friend Steve, whose girlfriend has just left him.",
+      "startSec": 7.42,
+      "endSec": 12.3
+    },
+    {
+      "id": "intermediate-036-003",
+      "text": "Come on, Steve.",
+      "startSec": 13.82,
+      "endSec": 15.04
+    },
+    {
+      "id": "intermediate-036-004",
+      "text": "No point in crying over spilt milk.",
+      "startSec": 15.26,
+      "endSec": 17.58
+    },
+    {
+      "id": "intermediate-036-005",
+      "text": "I shouldn't have let her go.",
+      "startSec": 18.56,
+      "endSec": 20.18
+    },
+    {
+      "id": "intermediate-036-006",
+      "text": "Forget her.",
+      "startSec": 21.1,
+      "endSec": 22.14
+    },
+    {
+      "id": "intermediate-036-007",
+      "text": "There are plenty of fish in the sea.",
+      "startSec": 22.68,
+      "endSec": 24.74
+    },
+    {
+      "id": "intermediate-036-008",
+      "text": "But there's only one that I like.",
+      "startSec": 25.46,
+      "endSec": 27.46
+    },
+    {
+      "id": "intermediate-036-009",
+      "text": "How do you know if you haven't tried others?",
+      "startSec": 28.3,
+      "endSec": 30.92
+    },
+    {
+      "id": "intermediate-036-010",
+      "text": "You know me.",
+      "startSec": 31.52,
+      "endSec": 32.34
+    },
+    {
+      "id": "intermediate-036-011",
+      "text": "I'm a one-woman man.",
+      "startSec": 32.78,
+      "endSec": 34.24
+    },
+    {
+      "id": "intermediate-036-012",
+      "text": "You're a fool!",
+      "startSec": 34.8,
+      "endSec": 35.78
+    },
+    {
+      "id": "intermediate-036-013",
+      "text": "And you're a sex maniac!",
+      "startSec": 36.38,
+      "endSec": 38.08
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "5f81bc513c905e4e93e02318e49751c6aec75aa975b54af7c66bc0dfdce636af",
+    "automaticChecksOnly": true
+  }
+}

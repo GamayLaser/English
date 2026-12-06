@@ -1,0 +1,77 @@
+{
+  "id": "beginner-120",
+  "title": "初级 120 · It's My Treat（由我做东）",
+  "category": "beginner",
+  "lesson": 120,
+  "audioUrl": "/american-english/beginner-120.mp3",
+  "duration": 20.375,
+  "content": "Lesson 120.\nIt's my treat.\nHave you eaten yet?\nNo.\nI haven't either.\nLet's have lunch together.\nI didn't bring enough money.\nDon't worry about it.\nIt's my treat.\nThanks.",
+  "cues": [
+    {
+      "id": "beginner-120-001",
+      "text": "Lesson 120.",
+      "startSec": 2.22,
+      "endSec": 4.04
+    },
+    {
+      "id": "beginner-120-002",
+      "text": "It's my treat.",
+      "startSec": 4.32,
+      "endSec": 5.44
+    },
+    {
+      "id": "beginner-120-003",
+      "text": "Have you eaten yet?",
+      "startSec": 7.04,
+      "endSec": 8.4
+    },
+    {
+      "id": "beginner-120-004",
+      "text": "No.",
+      "startSec": 8.66,
+      "endSec": 9.08
+    },
+    {
+      "id": "beginner-120-005",
+      "text": "I haven't either.",
+      "startSec": 9.64,
+      "endSec": 10.72
+    },
+    {
+      "id": "beginner-120-006",
+      "text": "Let's have lunch together.",
+      "startSec": 11.12,
+      "endSec": 12.56
+    },
+    {
+      "id": "beginner-120-007",
+      "text": "I didn't bring enough money.",
+      "startSec": 12.82,
+      "endSec": 14.36
+    },
+    {
+      "id": "beginner-120-008",
+      "text": "Don't worry about it.",
+      "startSec": 14.64,
+      "endSec": 15.99
+    },
+    {
+      "id": "beginner-120-009",
+      "text": "It's my treat.",
+      "startSec": 15.99,
+      "endSec": 17.0
+    },
+    {
+      "id": "beginner-120-010",
+      "text": "Thanks.",
+      "startSec": 17.2,
+      "endSec": 17.92
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "80d89ebb3d2a48a42456a829cdc52b55b69939fbf2e77cb95625f3b6ce9d2c98",
+    "automaticChecksOnly": true
+  }
+}

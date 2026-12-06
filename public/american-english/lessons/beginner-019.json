@@ -1,0 +1,65 @@
+{
+  "id": "beginner-019",
+  "title": "初级 19 · I Have Two Friends（我有两个朋友）",
+  "category": "beginner",
+  "lesson": 19,
+  "audioUrl": "/american-english/beginner-019.mp3",
+  "duration": 33.829,
+  "content": "Lesson 19.\nI have two friends.\nI have two friends.\nOne is short and the other is tall.\nMy short friend is fat, bald and ugly, but his girlfriend is beautiful.\nMy tall friend is handsome, intelligent and strong, but his girlfriend is ugly.\nOh, one more thing.\nMy short friend is rich, but my tall friend is poor.",
+  "cues": [
+    {
+      "id": "beginner-019-001",
+      "text": "Lesson 19.",
+      "startSec": 1.36,
+      "endSec": 2.64
+    },
+    {
+      "id": "beginner-019-002",
+      "text": "I have two friends.",
+      "startSec": 3.3,
+      "endSec": 4.94
+    },
+    {
+      "id": "beginner-019-003",
+      "text": "I have two friends.",
+      "startSec": 8.24,
+      "endSec": 9.56
+    },
+    {
+      "id": "beginner-019-004",
+      "text": "One is short and the other is tall.",
+      "startSec": 10.2,
+      "endSec": 12.68
+    },
+    {
+      "id": "beginner-019-005",
+      "text": "My short friend is fat, bald and ugly, but his girlfriend is beautiful.",
+      "startSec": 13.3,
+      "endSec": 18.6
+    },
+    {
+      "id": "beginner-019-006",
+      "text": "My tall friend is handsome, intelligent and strong, but his girlfriend is ugly.",
+      "startSec": 19.4,
+      "endSec": 25.38
+    },
+    {
+      "id": "beginner-019-007",
+      "text": "Oh, one more thing.",
+      "startSec": 26.0,
+      "endSec": 27.54
+    },
+    {
+      "id": "beginner-019-008",
+      "text": "My short friend is rich, but my tall friend is poor.",
+      "startSec": 27.94,
+      "endSec": 31.36
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "ca6a350660fb3798996c76cb7ddda98a8b11def74539c557a7bfa32efc58254f",
+    "automaticChecksOnly": true
+  }
+}

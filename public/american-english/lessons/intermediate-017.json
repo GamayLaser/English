@@ -1,0 +1,101 @@
+{
+  "id": "intermediate-017",
+  "title": "中级 17 · A Computer Car（电脑汽车）",
+  "category": "intermediate",
+  "lesson": 17,
+  "audioUrl": "/american-english/intermediate-017.mp3",
+  "duration": 54.1,
+  "content": "Lesson 17.\nA Computer Car\nYou are in a strange city.\nIt's late at night and you're tired, but you can't find your hotel.\nYou sigh a deep sigh.\nIt seems like you are dreaming a terrible dream.\nWhat is happening?\nThis situation often happens to people who travel by car, but it may become a thing of the past.\nNew auto computers are being designed to tell you how to reach your destination.\nA small screen in your car displays a map of the city and shows you where you are.\nJust give the computer the name of your hotel.\nYou'll see it on the map.\nTo top it off, a voice will give you directions while you drive.\nWith a car like this, what else would you expect?",
+  "cues": [
+    {
+      "id": "intermediate-017-001",
+      "text": "Lesson 17.",
+      "startSec": 3.38,
+      "endSec": 4.78
+    },
+    {
+      "id": "intermediate-017-002",
+      "text": "A Computer Car",
+      "startSec": 5.12,
+      "endSec": 6.54
+    },
+    {
+      "id": "intermediate-017-003",
+      "text": "You are in a strange city.",
+      "startSec": 7.86,
+      "endSec": 9.48
+    },
+    {
+      "id": "intermediate-017-004",
+      "text": "It's late at night and you're tired, but you can't find your hotel.",
+      "startSec": 9.86,
+      "endSec": 14.12
+    },
+    {
+      "id": "intermediate-017-005",
+      "text": "You sigh a deep sigh.",
+      "startSec": 14.76,
+      "endSec": 16.32
+    },
+    {
+      "id": "intermediate-017-006",
+      "text": "It seems like you are dreaming a terrible dream.",
+      "startSec": 16.66,
+      "endSec": 19.32
+    },
+    {
+      "id": "intermediate-017-007",
+      "text": "What is happening?",
+      "startSec": 19.78,
+      "endSec": 20.86
+    },
+    {
+      "id": "intermediate-017-008",
+      "text": "This situation often happens to people who travel by car, but it may become a thing of the past.",
+      "startSec": 21.88,
+      "endSec": 28.0
+    },
+    {
+      "id": "intermediate-017-009",
+      "text": "New auto computers are being designed to tell you how to reach your destination.",
+      "startSec": 28.0,
+      "endSec": 33.36
+    },
+    {
+      "id": "intermediate-017-010",
+      "text": "A small screen in your car displays a map of the city and shows you where you are.",
+      "startSec": 34.46,
+      "endSec": 39.4
+    },
+    {
+      "id": "intermediate-017-011",
+      "text": "Just give the computer the name of your hotel.",
+      "startSec": 40.02,
+      "endSec": 42.58
+    },
+    {
+      "id": "intermediate-017-012",
+      "text": "You'll see it on the map.",
+      "startSec": 42.92,
+      "endSec": 44.2
+    },
+    {
+      "id": "intermediate-017-013",
+      "text": "To top it off, a voice will give you directions while you drive.",
+      "startSec": 44.72,
+      "endSec": 48.52
+    },
+    {
+      "id": "intermediate-017-014",
+      "text": "With a car like this, what else would you expect?",
+      "startSec": 48.94,
+      "endSec": 51.86
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "140353a04a7110095acaa94ad2d235e41db518fd21bffd36d6607ae4c297808c",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "intermediate-146",
+  "title": "中级 146 · Doing It in the Pants（拉在裤子里）",
+  "category": "intermediate",
+  "lesson": 146,
+  "audioUrl": "/american-english/intermediate-146.mp3",
+  "duration": 52.637,
+  "content": "Lesson 146.\nDoing it in the pants.\nDonald is in class.\nHe raises his hand to get the teacher's attention again.\nYes, Donald?\nWhat do you want?\nExcuse me, sir.\nMay I go to the washroom?\nBut this is the third time in half an hour.\nI know, but my mother made me eat a big breakfast this morning.\nWhy?\nShe said that if I eat a big breakfast, I will do better in my schoolwork.\nBut if you go to the toilet every ten minutes, you won't be able to do any work.\nUh, but if I don't go now, I'll do it in my pants.\nWell, I guess if you've got to go, you've got to go.",
+  "cues": [
+    {
+      "id": "intermediate-146-001",
+      "text": "Lesson 146.",
+      "startSec": 4.32,
+      "endSec": 5.78
+    },
+    {
+      "id": "intermediate-146-002",
+      "text": "Doing it in the pants.",
+      "startSec": 6.3,
+      "endSec": 7.76
+    },
+    {
+      "id": "intermediate-146-003",
+      "text": "Donald is in class.",
+      "startSec": 8.62,
+      "endSec": 10.38
+    },
+    {
+      "id": "intermediate-146-004",
+      "text": "He raises his hand to get the teacher's attention again.",
+      "startSec": 10.66,
+      "endSec": 14.34
+    },
+    {
+      "id": "intermediate-146-005",
+      "text": "Yes, Donald?",
+      "startSec": 17.02,
+      "endSec": 17.94
+    },
+    {
+      "id": "intermediate-146-006",
+      "text": "What do you want?",
+      "startSec": 18.28,
+      "endSec": 19.16
+    },
+    {
+      "id": "intermediate-146-007",
+      "text": "Excuse me, sir.",
+      "startSec": 19.8,
+      "endSec": 20.96
+    },
+    {
+      "id": "intermediate-146-008",
+      "text": "May I go to the washroom?",
+      "startSec": 21.22,
+      "endSec": 22.72
+    },
+    {
+      "id": "intermediate-146-009",
+      "text": "But this is the third time in half an hour.",
+      "startSec": 23.92,
+      "endSec": 26.74
+    },
+    {
+      "id": "intermediate-146-010",
+      "text": "I know, but my mother made me eat a big breakfast this morning.",
+      "startSec": 28.02,
+      "endSec": 31.7
+    },
+    {
+      "id": "intermediate-146-011",
+      "text": "Why?",
+      "startSec": 32.64,
+      "endSec": 33.26
+    },
+    {
+      "id": "intermediate-146-012",
+      "text": "She said that if I eat a big breakfast, I will do better in my schoolwork.",
+      "startSec": 34.02,
+      "endSec": 37.82
+    },
+    {
+      "id": "intermediate-146-013",
+      "text": "But if you go to the toilet every ten minutes, you won't be able to do any work.",
+      "startSec": 38.96,
+      "endSec": 43.28
+    },
+    {
+      "id": "intermediate-146-014",
+      "text": "Uh, but if I don't go now, I'll do it in my pants.",
+      "startSec": 44.4,
+      "endSec": 47.98
+    },
+    {
+      "id": "intermediate-146-015",
+      "text": "Well, I guess if you've got to go, you've got to go.",
+      "startSec": 48.62,
+      "endSec": 52.58
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "3321ded4bc5816a6f8cdff147dfa64424aa332810a1b9d47f00b0bf6f1bd7558",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "beginner-134",
+  "title": "初级 134 · Guess What?（你猜怎么了？）",
+  "category": "beginner",
+  "lesson": 134,
+  "audioUrl": "/american-english/beginner-134.mp3",
+  "duration": 16.431,
+  "content": "lesson 134 guess what guess what mom what I got through the exams with flying colors well done son I'm really proud of you",
+  "cues": [
+    {
+      "id": "beginner-134-001",
+      "text": "lesson 134 guess what guess what mom what I got through the exams with flying colors well done son I'm really proud of you",
+      "startSec": 1.4,
+      "endSec": 14.12
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "0aab813282c97ff6c60fcea491f5ffb518aac4eafde0b706826812e388a23e62",
+    "automaticChecksOnly": true
+  }
+}

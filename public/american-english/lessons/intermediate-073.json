@@ -1,0 +1,107 @@
+{
+  "id": "intermediate-073",
+  "title": "中级 73 · Don't Be a Fish out of Water（不要觉得别扭）",
+  "category": "intermediate",
+  "lesson": 73,
+  "audioUrl": "/american-english/intermediate-073.mp3",
+  "duration": 58.697,
+  "content": "Lesson 73.\nDon't be a fish out of water.\nDo you sometimes have a hard time understanding what Americans are talking about among themselves?\nDo you want to know why?\nThe answer is, Americans are crazy about using slang.\nThey tend to overdo it, though.\nOtherwise, slang is fun to use.\nYou should try it.\nAnd some slang is easy to understand.\nFor example, if someone is off the hook, it means that he is no longer in trouble.\nThe hook is a fish hook.\nIf a fish is on the hook, of course, it is in trouble.\nIf it is off the hook, then it is out of danger.\nDidn't we tell you slang is fun?\nBesides, it should at least help you feel more at home and not like a fish out of water when you speak to Americans.",
+  "cues": [
+    {
+      "id": "intermediate-073-001",
+      "text": "Lesson 73.",
+      "startSec": 3.56,
+      "endSec": 5.02
+    },
+    {
+      "id": "intermediate-073-002",
+      "text": "Don't be a fish out of water.",
+      "startSec": 5.36,
+      "endSec": 7.5
+    },
+    {
+      "id": "intermediate-073-003",
+      "text": "Do you sometimes have a hard time understanding what Americans are talking about among themselves?",
+      "startSec": 8.82,
+      "endSec": 14.18
+    },
+    {
+      "id": "intermediate-073-004",
+      "text": "Do you want to know why?",
+      "startSec": 14.72,
+      "endSec": 15.96
+    },
+    {
+      "id": "intermediate-073-005",
+      "text": "The answer is, Americans are crazy about using slang.",
+      "startSec": 16.4,
+      "endSec": 20.54
+    },
+    {
+      "id": "intermediate-073-006",
+      "text": "They tend to overdo it, though.",
+      "startSec": 20.9,
+      "endSec": 22.62
+    },
+    {
+      "id": "intermediate-073-007",
+      "text": "Otherwise, slang is fun to use.",
+      "startSec": 23.62,
+      "endSec": 25.88
+    },
+    {
+      "id": "intermediate-073-008",
+      "text": "You should try it.",
+      "startSec": 26.1,
+      "endSec": 27.08
+    },
+    {
+      "id": "intermediate-073-009",
+      "text": "And some slang is easy to understand.",
+      "startSec": 27.56,
+      "endSec": 29.78
+    },
+    {
+      "id": "intermediate-073-010",
+      "text": "For example, if someone is off the hook, it means that he is no longer in trouble.",
+      "startSec": 29.78,
+      "endSec": 35.8
+    },
+    {
+      "id": "intermediate-073-011",
+      "text": "The hook is a fish hook.",
+      "startSec": 36.34,
+      "endSec": 37.92
+    },
+    {
+      "id": "intermediate-073-012",
+      "text": "If a fish is on the hook, of course, it is in trouble.",
+      "startSec": 38.52,
+      "endSec": 41.98
+    },
+    {
+      "id": "intermediate-073-013",
+      "text": "If it is off the hook, then it is out of danger.",
+      "startSec": 43.26,
+      "endSec": 46.28
+    },
+    {
+      "id": "intermediate-073-014",
+      "text": "Didn't we tell you slang is fun?",
+      "startSec": 47.38,
+      "endSec": 49.28
+    },
+    {
+      "id": "intermediate-073-015",
+      "text": "Besides, it should at least help you feel more at home and not like a fish out of water when you speak to Americans.",
+      "startSec": 49.74,
+      "endSec": 56.5
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "5ad1f34310df934b8b69f746b5fac01e9b77aa394a47b41797f51f9022190e66",
+    "automaticChecksOnly": true
+  }
+}

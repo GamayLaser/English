@@ -1,0 +1,59 @@
+{
+  "id": "beginner-105",
+  "title": "初级 105 · Recycling（资源回收再利用）",
+  "category": "beginner",
+  "lesson": 105,
+  "audioUrl": "/american-english/beginner-105.mp3",
+  "duration": 33.881,
+  "content": "Lesson 105, Recycling.\nGarbage disposal is a major problem in most cities around the world.\nFinding places for garbage is getting more and more difficult.\nRecycling is, therefore, becoming very popular.\nIn other words, more and more people are treating used material so that it can be reused.\nThere is no doubt that recycling helps save our precious natural resources.\nIt is in our own best interest to recycle.",
+  "cues": [
+    {
+      "id": "beginner-105-001",
+      "text": "Lesson 105, Recycling.",
+      "startSec": 1.22,
+      "endSec": 4.1
+    },
+    {
+      "id": "beginner-105-002",
+      "text": "Garbage disposal is a major problem in most cities around the world.",
+      "startSec": 4.78,
+      "endSec": 8.98
+    },
+    {
+      "id": "beginner-105-003",
+      "text": "Finding places for garbage is getting more and more difficult.",
+      "startSec": 9.66,
+      "endSec": 13.22
+    },
+    {
+      "id": "beginner-105-004",
+      "text": "Recycling is, therefore, becoming very popular.",
+      "startSec": 13.8,
+      "endSec": 17.0
+    },
+    {
+      "id": "beginner-105-005",
+      "text": "In other words, more and more people are treating used material so that it can be reused.",
+      "startSec": 17.54,
+      "endSec": 23.4
+    },
+    {
+      "id": "beginner-105-006",
+      "text": "There is no doubt that recycling helps save our precious natural resources.",
+      "startSec": 23.96,
+      "endSec": 28.225
+    },
+    {
+      "id": "beginner-105-007",
+      "text": "It is in our own best interest to recycle.",
+      "startSec": 28.225,
+      "endSec": 31.53
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "b131e2574b2e9e0f13609816e76192a890e48e35b21500cc522a7a82b1cf1ed9",
+    "automaticChecksOnly": true
+  }
+}

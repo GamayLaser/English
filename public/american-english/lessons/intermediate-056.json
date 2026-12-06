@@ -1,0 +1,125 @@
+{
+  "id": "intermediate-056",
+  "title": "中级 56 · Baby Trouble（生儿育女的烦恼）",
+  "category": "intermediate",
+  "lesson": 56,
+  "audioUrl": "/american-english/intermediate-056.mp3",
+  "duration": 49.502,
+  "content": "Lesson 56,\nbaby trouble.\nBetty is talking to her husband, Dan.\nDon't you think it's time that we had a baby?\nWe're much better off without children.\nThink of all the trouble raising them.\nBut it's only natural that married couples have babies.\nI don't want any brats who'll run around the house breaking things.\nThen I'll have a baby by myself.\nDon't be ridiculous.\nThat's not possible.\nYes, it is.\nI can adopt or go to the sperm bank or...\nStop!\nAre you crazy?\nI forbid it.\nThen, can we have a baby together?\nOkay, you win.",
+  "cues": [
+    {
+      "id": "intermediate-056-001",
+      "text": "Lesson 56,",
+      "startSec": 3.76,
+      "endSec": 5.1
+    },
+    {
+      "id": "intermediate-056-002",
+      "text": "baby trouble.",
+      "startSec": 5.56,
+      "endSec": 6.62
+    },
+    {
+      "id": "intermediate-056-003",
+      "text": "Betty is talking to her husband, Dan.",
+      "startSec": 7.94,
+      "endSec": 10.54
+    },
+    {
+      "id": "intermediate-056-004",
+      "text": "Don't you think it's time that we had a baby?",
+      "startSec": 11.38,
+      "endSec": 14.18
+    },
+    {
+      "id": "intermediate-056-005",
+      "text": "We're much better off without children.",
+      "startSec": 14.72,
+      "endSec": 16.94
+    },
+    {
+      "id": "intermediate-056-006",
+      "text": "Think of all the trouble raising them.",
+      "startSec": 17.22,
+      "endSec": 19.24
+    },
+    {
+      "id": "intermediate-056-007",
+      "text": "But it's only natural that married couples have babies.",
+      "startSec": 19.48,
+      "endSec": 23.34
+    },
+    {
+      "id": "intermediate-056-008",
+      "text": "I don't want any brats who'll run around the house breaking things.",
+      "startSec": 23.74,
+      "endSec": 27.58
+    },
+    {
+      "id": "intermediate-056-009",
+      "text": "Then I'll have a baby by myself.",
+      "startSec": 27.74,
+      "endSec": 30.3
+    },
+    {
+      "id": "intermediate-056-010",
+      "text": "Don't be ridiculous.",
+      "startSec": 31.88,
+      "endSec": 33.24
+    },
+    {
+      "id": "intermediate-056-011",
+      "text": "That's not possible.",
+      "startSec": 33.34,
+      "endSec": 34.66
+    },
+    {
+      "id": "intermediate-056-012",
+      "text": "Yes, it is.",
+      "startSec": 34.74,
+      "endSec": 35.74
+    },
+    {
+      "id": "intermediate-056-013",
+      "text": "I can adopt or go to the sperm bank or...",
+      "startSec": 36.12,
+      "endSec": 39.54
+    },
+    {
+      "id": "intermediate-056-014",
+      "text": "Stop!",
+      "startSec": 39.56,
+      "endSec": 40.22
+    },
+    {
+      "id": "intermediate-056-015",
+      "text": "Are you crazy?",
+      "startSec": 40.4,
+      "endSec": 41.33
+    },
+    {
+      "id": "intermediate-056-016",
+      "text": "I forbid it.",
+      "startSec": 41.33,
+      "endSec": 42.85
+    },
+    {
+      "id": "intermediate-056-017",
+      "text": "Then, can we have a baby together?",
+      "startSec": 42.85,
+      "endSec": 45.28
+    },
+    {
+      "id": "intermediate-056-018",
+      "text": "Okay, you win.",
+      "startSec": 45.78,
+      "endSec": 47.3
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "1cfe9d7a61b989842f3da021ddc1f8c376747dddc1c218cab82a11c12a15fa65",
+    "automaticChecksOnly": true
+  }
+}

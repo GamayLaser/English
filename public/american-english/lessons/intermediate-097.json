@@ -1,0 +1,59 @@
+{
+  "id": "intermediate-097",
+  "title": "中级 97 · The Bronze Age（青铜器时代）",
+  "category": "intermediate",
+  "lesson": 97,
+  "audioUrl": "/american-english/intermediate-097.mp3",
+  "duration": 55.536,
+  "content": "Lesson 97, The Bronze Age While on an expedition in western China 20 years ago, some explorers discovered the mummies of a tall, red-haired people.\nThough estimated to be nearly 4,000 years old, the corpses were quite well preserved.\nScientists are excited because these mummies are a link between the East and the West.\nWhat were redheads doing in China, and who were they?\nThough the answers to these questions may never be answered with certainty, these mummies provide new information about the Bronze Age, when men used tools and weapons made of bronze.\nThis was the period between the Stone Age and the Iron Age.\nAs the explorers continue their work, new mysteries are waiting to be discovered.",
+  "cues": [
+    {
+      "id": "intermediate-097-001",
+      "text": "Lesson 97, The Bronze Age While on an expedition in western China 20 years ago, some explorers discovered the mummies of a tall, red-haired people.",
+      "startSec": 3.68,
+      "endSec": 15.96
+    },
+    {
+      "id": "intermediate-097-002",
+      "text": "Though estimated to be nearly 4,000 years old, the corpses were quite well preserved.",
+      "startSec": 16.76,
+      "endSec": 22.4
+    },
+    {
+      "id": "intermediate-097-003",
+      "text": "Scientists are excited because these mummies are a link between the East and the West.",
+      "startSec": 22.9,
+      "endSec": 28.0
+    },
+    {
+      "id": "intermediate-097-004",
+      "text": "What were redheads doing in China, and who were they?",
+      "startSec": 28.58,
+      "endSec": 32.06
+    },
+    {
+      "id": "intermediate-097-005",
+      "text": "Though the answers to these questions may never be answered with certainty, these mummies provide new information about the Bronze Age, when men used tools and weapons made of bronze.",
+      "startSec": 33.44,
+      "endSec": 43.7
+    },
+    {
+      "id": "intermediate-097-006",
+      "text": "This was the period between the Stone Age and the Iron Age.",
+      "startSec": 44.42,
+      "endSec": 47.7
+    },
+    {
+      "id": "intermediate-097-007",
+      "text": "As the explorers continue their work, new mysteries are waiting to be discovered.",
+      "startSec": 48.4,
+      "endSec": 53.16
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "566d99ae98a1e618883647faea98f350fa5deadb066e8dee9b4870b80ef596dd",
+    "automaticChecksOnly": true
+  }
+}

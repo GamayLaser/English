@@ -1,0 +1,95 @@
+{
+  "id": "beginner-005",
+  "title": "初级 5 · Tony and His Family（托尼和他的家人）",
+  "category": "beginner",
+  "lesson": 5,
+  "audioUrl": "/american-english/beginner-005.mp3",
+  "duration": 36.65,
+  "content": "Lesson 5.\nTony and His Family\nI have a good friend.\nHis name is Tony.\nHe has an older sister.\nHer name is Tina.\nTheir parents are Mr. and Mrs. Wong.\nTony also has a dog.\nIts name is Rover.\nThe Wongs are my neighbors.\nWe live on the same street.\nThe Wongs are very nice.\nI am lucky because the Wongs are such good neighbors.",
+  "cues": [
+    {
+      "id": "beginner-005-001",
+      "text": "Lesson 5.",
+      "startSec": 1.6,
+      "endSec": 2.78
+    },
+    {
+      "id": "beginner-005-002",
+      "text": "Tony and His Family",
+      "startSec": 3.1,
+      "endSec": 4.8
+    },
+    {
+      "id": "beginner-005-003",
+      "text": "I have a good friend.",
+      "startSec": 6.18,
+      "endSec": 7.74
+    },
+    {
+      "id": "beginner-005-004",
+      "text": "His name is Tony.",
+      "startSec": 8.44,
+      "endSec": 9.62
+    },
+    {
+      "id": "beginner-005-005",
+      "text": "He has an older sister.",
+      "startSec": 10.54,
+      "endSec": 12.18
+    },
+    {
+      "id": "beginner-005-006",
+      "text": "Her name is Tina.",
+      "startSec": 12.76,
+      "endSec": 14.0
+    },
+    {
+      "id": "beginner-005-007",
+      "text": "Their parents are Mr. and Mrs. Wong.",
+      "startSec": 14.84,
+      "endSec": 17.54
+    },
+    {
+      "id": "beginner-005-008",
+      "text": "Tony also has a dog.",
+      "startSec": 18.62,
+      "endSec": 20.3
+    },
+    {
+      "id": "beginner-005-009",
+      "text": "Its name is Rover.",
+      "startSec": 20.9,
+      "endSec": 22.1
+    },
+    {
+      "id": "beginner-005-010",
+      "text": "The Wongs are my neighbors.",
+      "startSec": 23.26,
+      "endSec": 25.06
+    },
+    {
+      "id": "beginner-005-011",
+      "text": "We live on the same street.",
+      "startSec": 25.84,
+      "endSec": 27.46
+    },
+    {
+      "id": "beginner-005-012",
+      "text": "The Wongs are very nice.",
+      "startSec": 28.5,
+      "endSec": 29.97
+    },
+    {
+      "id": "beginner-005-013",
+      "text": "I am lucky because the Wongs are such good neighbors.",
+      "startSec": 29.97,
+      "endSec": 34.32
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "1e14730fbfd66be3c0178e69b6720b6049f1bea7e2b45292935e2f813935ec90",
+    "automaticChecksOnly": true
+  }
+}

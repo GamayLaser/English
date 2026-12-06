@@ -1,0 +1,95 @@
+{
+  "id": "intermediate-072",
+  "title": "中级 72 · Saving the World（拯救世界）",
+  "category": "intermediate",
+  "lesson": 72,
+  "audioUrl": "/american-english/intermediate-072.mp3",
+  "duration": 50.364,
+  "content": "Lesson 72,\nSaving the World.\nA student is talking to her teacher.\nI hear that scientists are planning to study asteroids and meteors, right?\nYes, they want to determine whether Earth is in danger of being struck by such a rock.\nWhat if they discover that a big one is coming straight for us?\nIn that case, there are two things they can do.\nThey can launch rockets to push the rock off its course.\nSo that it will miss Earth, right?\nRight.\nAnd if that fails, we can try destroying the rock with nuclear missiles.\nWow!\nI never thought that nuclear weapons could save the world instead of ending it!",
+  "cues": [
+    {
+      "id": "intermediate-072-001",
+      "text": "Lesson 72,",
+      "startSec": 3.74,
+      "endSec": 5.24
+    },
+    {
+      "id": "intermediate-072-002",
+      "text": "Saving the World.",
+      "startSec": 5.62,
+      "endSec": 6.74
+    },
+    {
+      "id": "intermediate-072-003",
+      "text": "A student is talking to her teacher.",
+      "startSec": 8.18,
+      "endSec": 10.42
+    },
+    {
+      "id": "intermediate-072-004",
+      "text": "I hear that scientists are planning to study asteroids and meteors, right?",
+      "startSec": 11.6,
+      "endSec": 16.5
+    },
+    {
+      "id": "intermediate-072-005",
+      "text": "Yes, they want to determine whether Earth is in danger of being struck by such a rock.",
+      "startSec": 16.96,
+      "endSec": 22.44
+    },
+    {
+      "id": "intermediate-072-006",
+      "text": "What if they discover that a big one is coming straight for us?",
+      "startSec": 22.74,
+      "endSec": 26.6
+    },
+    {
+      "id": "intermediate-072-007",
+      "text": "In that case, there are two things they can do.",
+      "startSec": 27.24,
+      "endSec": 29.84
+    },
+    {
+      "id": "intermediate-072-008",
+      "text": "They can launch rockets to push the rock off its course.",
+      "startSec": 30.3,
+      "endSec": 33.41
+    },
+    {
+      "id": "intermediate-072-009",
+      "text": "So that it will miss Earth, right?",
+      "startSec": 33.41,
+      "endSec": 36.14
+    },
+    {
+      "id": "intermediate-072-010",
+      "text": "Right.",
+      "startSec": 36.62,
+      "endSec": 37.12
+    },
+    {
+      "id": "intermediate-072-011",
+      "text": "And if that fails, we can try destroying the rock with nuclear missiles.",
+      "startSec": 37.56,
+      "endSec": 41.6
+    },
+    {
+      "id": "intermediate-072-012",
+      "text": "Wow!",
+      "startSec": 42.06,
+      "endSec": 42.82
+    },
+    {
+      "id": "intermediate-072-013",
+      "text": "I never thought that nuclear weapons could save the world instead of ending it!",
+      "startSec": 43.26,
+      "endSec": 48.14
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "7d023a853069eeae279b22feda44698e58d887ee8e050a29d441b34ae76e4ecd",
+    "automaticChecksOnly": true
+  }
+}

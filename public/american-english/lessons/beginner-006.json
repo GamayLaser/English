@@ -1,0 +1,71 @@
+{
+  "id": "beginner-006",
+  "title": "初级 6 · Is This Your Dog?（这是你的狗吗？）",
+  "category": "beginner",
+  "lesson": 6,
+  "audioUrl": "/american-english/beginner-006.mp3",
+  "duration": 20.245,
+  "content": "Lesson 6.\nIs this your dog?\nIs this your dog?\nYes, it is.\nWhy?\nWell, your dog chases my cat.\nOh, I'm sorry.\nPlease keep your dog on a leash.\nYes, ma'am.",
+  "cues": [
+    {
+      "id": "beginner-006-001",
+      "text": "Lesson 6.",
+      "startSec": 1.68,
+      "endSec": 2.62
+    },
+    {
+      "id": "beginner-006-002",
+      "text": "Is this your dog?",
+      "startSec": 3.1,
+      "endSec": 4.3
+    },
+    {
+      "id": "beginner-006-003",
+      "text": "Is this your dog?",
+      "startSec": 5.7,
+      "endSec": 6.82
+    },
+    {
+      "id": "beginner-006-004",
+      "text": "Yes, it is.",
+      "startSec": 7.72,
+      "endSec": 8.73
+    },
+    {
+      "id": "beginner-006-005",
+      "text": "Why?",
+      "startSec": 8.73,
+      "endSec": 9.22
+    },
+    {
+      "id": "beginner-006-006",
+      "text": "Well, your dog chases my cat.",
+      "startSec": 9.58,
+      "endSec": 12.18
+    },
+    {
+      "id": "beginner-006-007",
+      "text": "Oh, I'm sorry.",
+      "startSec": 12.62,
+      "endSec": 14.16
+    },
+    {
+      "id": "beginner-006-008",
+      "text": "Please keep your dog on a leash.",
+      "startSec": 14.48,
+      "endSec": 16.56
+    },
+    {
+      "id": "beginner-006-009",
+      "text": "Yes, ma'am.",
+      "startSec": 17.16,
+      "endSec": 17.84
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "ce73f20d3e3717fcbdb7820a22dddd8a8a6136a86648c1ffb3ab4d82d3985b89",
+    "automaticChecksOnly": true
+  }
+}

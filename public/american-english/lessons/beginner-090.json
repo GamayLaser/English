@@ -1,0 +1,77 @@
+{
+  "id": "beginner-090",
+  "title": "初级 90 · A Good Place to Visit（一个好玩的地方）",
+  "category": "beginner",
+  "lesson": 90,
+  "audioUrl": "/american-english/beginner-090.mp3",
+  "duration": 20.584,
+  "content": "Lesson 90.\nA good place to visit.\nWhere's a good place to visit, Richie?\nPhuket.\nPhu-what?\nPhuket.\nIn Thailand.\nIt's a beautiful resort island with fantastic beaches.\nWow!\nSounds great!",
+  "cues": [
+    {
+      "id": "beginner-090-001",
+      "text": "Lesson 90.",
+      "startSec": 1.66,
+      "endSec": 2.74
+    },
+    {
+      "id": "beginner-090-002",
+      "text": "A good place to visit.",
+      "startSec": 2.98,
+      "endSec": 4.58
+    },
+    {
+      "id": "beginner-090-003",
+      "text": "Where's a good place to visit, Richie?",
+      "startSec": 5.94,
+      "endSec": 7.96
+    },
+    {
+      "id": "beginner-090-004",
+      "text": "Phuket.",
+      "startSec": 8.58,
+      "endSec": 9.14
+    },
+    {
+      "id": "beginner-090-005",
+      "text": "Phu-what?",
+      "startSec": 9.46,
+      "endSec": 10.4
+    },
+    {
+      "id": "beginner-090-006",
+      "text": "Phuket.",
+      "startSec": 10.78,
+      "endSec": 11.4
+    },
+    {
+      "id": "beginner-090-007",
+      "text": "In Thailand.",
+      "startSec": 11.68,
+      "endSec": 12.62
+    },
+    {
+      "id": "beginner-090-008",
+      "text": "It's a beautiful resort island with fantastic beaches.",
+      "startSec": 13.04,
+      "endSec": 16.54
+    },
+    {
+      "id": "beginner-090-009",
+      "text": "Wow!",
+      "startSec": 16.76,
+      "endSec": 17.28
+    },
+    {
+      "id": "beginner-090-010",
+      "text": "Sounds great!",
+      "startSec": 17.32,
+      "endSec": 18.38
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "b97fffd4f66c291346353585349cce23731aa27290d6092adbb512e38bc4d3bd",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "intermediate-119",
+  "title": "中级 119 · Where's the Toilet?（厕所在哪儿?）",
+  "category": "intermediate",
+  "lesson": 119,
+  "audioUrl": "/american-english/intermediate-119.mp3",
+  "duration": 50.782,
+  "content": "Lesson 119.\nWhere's the toilet?\nYou're walking along the street.\nYou need to go to the washroom desperately.\nWhat do you do?\nIf you can't control yourself, you could be embarrassed to no end.\nDon't worry.\nSomeone in San Francisco has invented a self-cleaning public toilet.\nThe toilet cleans itself.\nThe seat goes back into the wall where it is washed and blow-dried.\nEven the floors are washed automatically.\nYou must be quick though.\nYou've only got 20 minutes to do your business.\nThen there's a two minute warning before the door opens.\nWhen it does, you'd better be ready or your face will be red.",
+  "cues": [
+    {
+      "id": "intermediate-119-001",
+      "text": "Lesson 119.",
+      "startSec": 3.42,
+      "endSec": 5.46
+    },
+    {
+      "id": "intermediate-119-002",
+      "text": "Where's the toilet?",
+      "startSec": 5.82,
+      "endSec": 6.98
+    },
+    {
+      "id": "intermediate-119-003",
+      "text": "You're walking along the street.",
+      "startSec": 8.54,
+      "endSec": 10.2
+    },
+    {
+      "id": "intermediate-119-004",
+      "text": "You need to go to the washroom desperately.",
+      "startSec": 10.8,
+      "endSec": 14.06
+    },
+    {
+      "id": "intermediate-119-005",
+      "text": "What do you do?",
+      "startSec": 14.7,
+      "endSec": 15.78
+    },
+    {
+      "id": "intermediate-119-006",
+      "text": "If you can't control yourself, you could be embarrassed to no end.",
+      "startSec": 16.1,
+      "endSec": 19.88
+    },
+    {
+      "id": "intermediate-119-007",
+      "text": "Don't worry.",
+      "startSec": 20.44,
+      "endSec": 21.24
+    },
+    {
+      "id": "intermediate-119-008",
+      "text": "Someone in San Francisco has invented a self-cleaning public toilet.",
+      "startSec": 21.62,
+      "endSec": 25.74
+    },
+    {
+      "id": "intermediate-119-009",
+      "text": "The toilet cleans itself.",
+      "startSec": 26.12,
+      "endSec": 27.68
+    },
+    {
+      "id": "intermediate-119-010",
+      "text": "The seat goes back into the wall where it is washed and blow-dried.",
+      "startSec": 28.1,
+      "endSec": 32.18
+    },
+    {
+      "id": "intermediate-119-011",
+      "text": "Even the floors are washed automatically.",
+      "startSec": 32.62,
+      "endSec": 35.02
+    },
+    {
+      "id": "intermediate-119-012",
+      "text": "You must be quick though.",
+      "startSec": 35.44,
+      "endSec": 36.76
+    },
+    {
+      "id": "intermediate-119-013",
+      "text": "You've only got 20 minutes to do your business.",
+      "startSec": 36.96,
+      "endSec": 40.04
+    },
+    {
+      "id": "intermediate-119-014",
+      "text": "Then there's a two minute warning before the door opens.",
+      "startSec": 40.42,
+      "endSec": 43.9
+    },
+    {
+      "id": "intermediate-119-015",
+      "text": "When it does, you'd better be ready or your face will be red.",
+      "startSec": 44.2,
+      "endSec": 48.4
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "a48e3d1d1961c7390c0428fe5fc9319201aa0942df404e74fa54e7e82e2fc8fd",
+    "automaticChecksOnly": true
+  }
+}

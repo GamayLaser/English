@@ -1,0 +1,95 @@
+{
+  "id": "intermediate-113",
+  "title": "中级 113 · Heavy and Chubby（胖嘟嘟）",
+  "category": "intermediate",
+  "lesson": 113,
+  "audioUrl": "/american-english/intermediate-113.mp3",
+  "duration": 56.869,
+  "content": "Lesson 113.\nHeavy and Chubby.\nWatch out all you chubby guys out there.\nIf you continue to overeat, you might be just like Michael Hebrank.\nHe's 43 years old.\nHe can't walk.\nHe can stand up for no more than 30 seconds at a time.\nHe has to use an oxygen mask to help him breathe.\nAnd he weighs 1,000 pounds, 455 kilograms.\nHe once became seriously ill and couldn't get out of the house.\nIn the end, he had to be forklifted out after the front wall of his house was torn down.\nPoor Michael says, once I start eating, I can't stop.\nSo, if you're on the heavy side, take care lest you become another Michael.",
+  "cues": [
+    {
+      "id": "intermediate-113-001",
+      "text": "Lesson 113.",
+      "startSec": 4.22,
+      "endSec": 6.2
+    },
+    {
+      "id": "intermediate-113-002",
+      "text": "Heavy and Chubby.",
+      "startSec": 6.62,
+      "endSec": 8.16
+    },
+    {
+      "id": "intermediate-113-003",
+      "text": "Watch out all you chubby guys out there.",
+      "startSec": 9.62,
+      "endSec": 12.12
+    },
+    {
+      "id": "intermediate-113-004",
+      "text": "If you continue to overeat, you might be just like Michael Hebrank.",
+      "startSec": 12.4,
+      "endSec": 16.76
+    },
+    {
+      "id": "intermediate-113-005",
+      "text": "He's 43 years old.",
+      "startSec": 17.9,
+      "endSec": 19.52
+    },
+    {
+      "id": "intermediate-113-006",
+      "text": "He can't walk.",
+      "startSec": 19.66,
+      "endSec": 20.62
+    },
+    {
+      "id": "intermediate-113-007",
+      "text": "He can stand up for no more than 30 seconds at a time.",
+      "startSec": 21.14,
+      "endSec": 24.58
+    },
+    {
+      "id": "intermediate-113-008",
+      "text": "He has to use an oxygen mask to help him breathe.",
+      "startSec": 25.1,
+      "endSec": 27.92
+    },
+    {
+      "id": "intermediate-113-009",
+      "text": "And he weighs 1,000 pounds, 455 kilograms.",
+      "startSec": 28.4,
+      "endSec": 32.94
+    },
+    {
+      "id": "intermediate-113-010",
+      "text": "He once became seriously ill and couldn't get out of the house.",
+      "startSec": 33.69,
+      "endSec": 37.53
+    },
+    {
+      "id": "intermediate-113-011",
+      "text": "In the end, he had to be forklifted out after the front wall of his house was torn down.",
+      "startSec": 38.26,
+      "endSec": 43.94
+    },
+    {
+      "id": "intermediate-113-012",
+      "text": "Poor Michael says, once I start eating, I can't stop.",
+      "startSec": 44.58,
+      "endSec": 48.5
+    },
+    {
+      "id": "intermediate-113-013",
+      "text": "So, if you're on the heavy side, take care lest you become another Michael.",
+      "startSec": 49.26,
+      "endSec": 54.5
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "dc72dbeec4f30dea8fb2b0e2e2b31f8477459bb184411a28721086eb59d039be",
+    "automaticChecksOnly": true
+  }
+}

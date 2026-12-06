@@ -1,0 +1,119 @@
+{
+  "id": "intermediate-100",
+  "title": "中级 100 · Stop Bullshitting!（别瞎扯了!）",
+  "category": "intermediate",
+  "lesson": 100,
+  "audioUrl": "/american-english/intermediate-100.mp3",
+  "duration": 53.447,
+  "content": "Lesson 100.\nStop Bullshitting.\nCandy is asking her friend, Rudy, why guys swear so much.\nWhy do guys swear so much?\nIt adds colour and emphasis to language.\nBullshit!\nPeople who swear don't have class.\nSee?\nYou just said bullshit.\nBullshit isn't swearing, it's even in the dictionary.\nSure it's swearing.\nIt simply means male cow manure.\nThen why don't you just say shit?\nIt's in the dictionary as well.\nWe're just going round in circles.\nTell you what, if you stop saying shit, I'll stop saying bullshit.\nSince they both aren't very nice things to say anyway, it's a deal.",
+  "cues": [
+    {
+      "id": "intermediate-100-001",
+      "text": "Lesson 100.",
+      "startSec": 4.04,
+      "endSec": 5.5
+    },
+    {
+      "id": "intermediate-100-002",
+      "text": "Stop Bullshitting.",
+      "startSec": 5.64,
+      "endSec": 7.0
+    },
+    {
+      "id": "intermediate-100-003",
+      "text": "Candy is asking her friend, Rudy, why guys swear so much.",
+      "startSec": 8.16,
+      "endSec": 12.46
+    },
+    {
+      "id": "intermediate-100-004",
+      "text": "Why do guys swear so much?",
+      "startSec": 13.42,
+      "endSec": 15.24
+    },
+    {
+      "id": "intermediate-100-005",
+      "text": "It adds colour and emphasis to language.",
+      "startSec": 15.96,
+      "endSec": 18.36
+    },
+    {
+      "id": "intermediate-100-006",
+      "text": "Bullshit!",
+      "startSec": 18.54,
+      "endSec": 19.36
+    },
+    {
+      "id": "intermediate-100-007",
+      "text": "People who swear don't have class.",
+      "startSec": 19.62,
+      "endSec": 21.9
+    },
+    {
+      "id": "intermediate-100-008",
+      "text": "See?",
+      "startSec": 22.42,
+      "endSec": 22.98
+    },
+    {
+      "id": "intermediate-100-009",
+      "text": "You just said bullshit.",
+      "startSec": 23.22,
+      "endSec": 24.62
+    },
+    {
+      "id": "intermediate-100-010",
+      "text": "Bullshit isn't swearing, it's even in the dictionary.",
+      "startSec": 24.74,
+      "endSec": 28.06
+    },
+    {
+      "id": "intermediate-100-011",
+      "text": "Sure it's swearing.",
+      "startSec": 28.5,
+      "endSec": 29.74
+    },
+    {
+      "id": "intermediate-100-012",
+      "text": "It simply means male cow manure.",
+      "startSec": 29.74,
+      "endSec": 32.53
+    },
+    {
+      "id": "intermediate-100-013",
+      "text": "Then why don't you just say shit?",
+      "startSec": 32.53,
+      "endSec": 35.36
+    },
+    {
+      "id": "intermediate-100-014",
+      "text": "It's in the dictionary as well.",
+      "startSec": 35.96,
+      "endSec": 37.6
+    },
+    {
+      "id": "intermediate-100-015",
+      "text": "We're just going round in circles.",
+      "startSec": 37.94,
+      "endSec": 39.94
+    },
+    {
+      "id": "intermediate-100-016",
+      "text": "Tell you what, if you stop saying shit, I'll stop saying bullshit.",
+      "startSec": 40.94,
+      "endSec": 45.8
+    },
+    {
+      "id": "intermediate-100-017",
+      "text": "Since they both aren't very nice things to say anyway, it's a deal.",
+      "startSec": 46.58,
+      "endSec": 50.76
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "33345bb3d1ed69c5a13ff132e6933ac9b859b2332b580f8ea04f4c1eb853caa1",
+    "automaticChecksOnly": true
+  }
+}

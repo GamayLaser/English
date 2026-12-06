@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-059",
+  "title": "中级 59 · About Moral Values（道德价值观）",
+  "category": "intermediate",
+  "lesson": 59,
+  "audioUrl": "/american-english/intermediate-059.mp3",
+  "duration": 47.02,
+  "content": "Lesson 59.\nAbout Moral Values.\nMore and more people are forgetting the saying, pride comes before a fall.\nI remember only a few years ago when things used to be so different.\nPeople used to be more modest and humble.\nAs I looked around at my schoolmates the other day, I realized how different things are.\nPeople are so much more pretentious nowadays.\nWith their fancy clothes and stylish hairdos, they appear too materialistic, which is not to my liking.\nI know modernization is necessary for advancement.\nHowever, I hope we don't lose our traditional moral values along the way.",
+  "cues": [
+    {
+      "id": "intermediate-059-001",
+      "text": "Lesson 59.",
+      "startSec": 3.6,
+      "endSec": 5.04
+    },
+    {
+      "id": "intermediate-059-002",
+      "text": "About Moral Values.",
+      "startSec": 5.44,
+      "endSec": 7.18
+    },
+    {
+      "id": "intermediate-059-003",
+      "text": "More and more people are forgetting the saying, pride comes before a fall.",
+      "startSec": 8.24,
+      "endSec": 12.68
+    },
+    {
+      "id": "intermediate-059-004",
+      "text": "I remember only a few years ago when things used to be so different.",
+      "startSec": 13.36,
+      "endSec": 17.28
+    },
+    {
+      "id": "intermediate-059-005",
+      "text": "People used to be more modest and humble.",
+      "startSec": 17.76,
+      "endSec": 19.98
+    },
+    {
+      "id": "intermediate-059-006",
+      "text": "As I looked around at my schoolmates the other day, I realized how different things are.",
+      "startSec": 20.92,
+      "endSec": 26.0
+    },
+    {
+      "id": "intermediate-059-007",
+      "text": "People are so much more pretentious nowadays.",
+      "startSec": 26.52,
+      "endSec": 29.12
+    },
+    {
+      "id": "intermediate-059-008",
+      "text": "With their fancy clothes and stylish hairdos, they appear too materialistic, which is not to my liking.",
+      "startSec": 29.5,
+      "endSec": 36.1
+    },
+    {
+      "id": "intermediate-059-009",
+      "text": "I know modernization is necessary for advancement.",
+      "startSec": 36.96,
+      "endSec": 39.96
+    },
+    {
+      "id": "intermediate-059-010",
+      "text": "However, I hope we don't lose our traditional moral values along the way.",
+      "startSec": 40.26,
+      "endSec": 44.82
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "007902619b8c79de57f7287f5f4db502b9d7c7db97957db4c87d2260c3312a49",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "intermediate-035",
+  "title": "中级 35 · A Sense of Security（安全感）",
+  "category": "intermediate",
+  "lesson": 35,
+  "audioUrl": "/american-english/intermediate-035.mp3",
+  "duration": 48.196,
+  "content": "LESSON 35 A SENSE OF SECURITY.\nSome people take the view that sometimes in life we have to take chances in order to make progress.\nI admire such people.\nIt certainly takes courage to take risks.\nMaybe it's due to my upbringing, but I am the type who likes to play it safe.\nPeople like me believe in the saying, A bird in the hand is worth two in the bush.\nConservative as it may be, it keeps me out of trouble.\nI must confess, however, that such a lifestyle may, at times, be boring.\nAdmittedly, my life is not half as colorful or exciting as other people's, but at least it gives me a sense of security.",
+  "cues": [
+    {
+      "id": "intermediate-035-001",
+      "text": "LESSON 35 A SENSE OF SECURITY.",
+      "startSec": 3.78,
+      "endSec": 7.08
+    },
+    {
+      "id": "intermediate-035-002",
+      "text": "Some people take the view that sometimes in life we have to take chances in order to make progress.",
+      "startSec": 8.34,
+      "endSec": 14.26
+    },
+    {
+      "id": "intermediate-035-003",
+      "text": "I admire such people.",
+      "startSec": 14.8,
+      "endSec": 16.22
+    },
+    {
+      "id": "intermediate-035-004",
+      "text": "It certainly takes courage to take risks.",
+      "startSec": 16.64,
+      "endSec": 18.98
+    },
+    {
+      "id": "intermediate-035-005",
+      "text": "Maybe it's due to my upbringing, but I am the type who likes to play it safe.",
+      "startSec": 19.46,
+      "endSec": 23.72
+    },
+    {
+      "id": "intermediate-035-006",
+      "text": "People like me believe in the saying, A bird in the hand is worth two in the bush.",
+      "startSec": 24.18,
+      "endSec": 29.1
+    },
+    {
+      "id": "intermediate-035-007",
+      "text": "Conservative as it may be, it keeps me out of trouble.",
+      "startSec": 29.8,
+      "endSec": 33.04
+    },
+    {
+      "id": "intermediate-035-008",
+      "text": "I must confess, however, that such a lifestyle may, at times, be boring.",
+      "startSec": 33.6,
+      "endSec": 38.12
+    },
+    {
+      "id": "intermediate-035-009",
+      "text": "Admittedly, my life is not half as colorful or exciting as other people's, but at least it gives me a sense of security.",
+      "startSec": 38.7,
+      "endSec": 45.9
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "a23eac2beb91033bd4831b1b83571e198cd8585d874aa1875a61499359265efc",
+    "automaticChecksOnly": true
+  }
+}

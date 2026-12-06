@@ -1,0 +1,167 @@
+{
+  "id": "intermediate-030",
+  "title": "中级 30 · Yes, Sir（是的, 老师）",
+  "category": "intermediate",
+  "lesson": 30,
+  "audioUrl": "/american-english/intermediate-030.mp3",
+  "duration": 54.361,
+  "content": "Lesson 30.\nYes, sir.\nThe teacher wakes me up from my dream.\nGet up, you lazybones!\nUh, sorry, sir.\nI must have fallen asleep.\nYou bet.\nAnd we could see you shaking like a leaf.\nReally?\nWow!\nThank goodness I was dreaming.\nWhat?\nYou were dreaming in class and you are happy about it?\nUm, yes, sir.\nWhat?\nDo you take me for a fool?\nYes, sir.\nI mean, no, sir.\nAs punishment, you are to write, I must not sleep in class one hundred times.\nNo, sir.\nWrong.\nYou should say, yes, sir.\nWhatever, sir.\nOh, I give up.\nGood, sir.",
+  "cues": [
+    {
+      "id": "intermediate-030-001",
+      "text": "Lesson 30.",
+      "startSec": 3.62,
+      "endSec": 4.64
+    },
+    {
+      "id": "intermediate-030-002",
+      "text": "Yes, sir.",
+      "startSec": 5.1,
+      "endSec": 5.94
+    },
+    {
+      "id": "intermediate-030-003",
+      "text": "The teacher wakes me up from my dream.",
+      "startSec": 7.14,
+      "endSec": 9.66
+    },
+    {
+      "id": "intermediate-030-004",
+      "text": "Get up, you lazybones!",
+      "startSec": 10.24,
+      "endSec": 12.02
+    },
+    {
+      "id": "intermediate-030-005",
+      "text": "Uh, sorry, sir.",
+      "startSec": 12.28,
+      "endSec": 13.66
+    },
+    {
+      "id": "intermediate-030-006",
+      "text": "I must have fallen asleep.",
+      "startSec": 14.0,
+      "endSec": 15.74
+    },
+    {
+      "id": "intermediate-030-007",
+      "text": "You bet.",
+      "startSec": 16.12,
+      "endSec": 17.1
+    },
+    {
+      "id": "intermediate-030-008",
+      "text": "And we could see you shaking like a leaf.",
+      "startSec": 17.46,
+      "endSec": 19.76
+    },
+    {
+      "id": "intermediate-030-009",
+      "text": "Really?",
+      "startSec": 20.12,
+      "endSec": 20.74
+    },
+    {
+      "id": "intermediate-030-010",
+      "text": "Wow!",
+      "startSec": 21.24,
+      "endSec": 22.12
+    },
+    {
+      "id": "intermediate-030-011",
+      "text": "Thank goodness I was dreaming.",
+      "startSec": 22.44,
+      "endSec": 24.44
+    },
+    {
+      "id": "intermediate-030-012",
+      "text": "What?",
+      "startSec": 25.04,
+      "endSec": 25.54
+    },
+    {
+      "id": "intermediate-030-013",
+      "text": "You were dreaming in class and you are happy about it?",
+      "startSec": 25.94,
+      "endSec": 29.24
+    },
+    {
+      "id": "intermediate-030-014",
+      "text": "Um, yes, sir.",
+      "startSec": 29.52,
+      "endSec": 30.86
+    },
+    {
+      "id": "intermediate-030-015",
+      "text": "What?",
+      "startSec": 31.42,
+      "endSec": 31.86
+    },
+    {
+      "id": "intermediate-030-016",
+      "text": "Do you take me for a fool?",
+      "startSec": 32.28,
+      "endSec": 34.02
+    },
+    {
+      "id": "intermediate-030-017",
+      "text": "Yes, sir.",
+      "startSec": 34.54,
+      "endSec": 35.26
+    },
+    {
+      "id": "intermediate-030-018",
+      "text": "I mean, no, sir.",
+      "startSec": 35.44,
+      "endSec": 36.76
+    },
+    {
+      "id": "intermediate-030-019",
+      "text": "As punishment, you are to write, I must not sleep in class one hundred times.",
+      "startSec": 37.44,
+      "endSec": 43.32
+    },
+    {
+      "id": "intermediate-030-020",
+      "text": "No, sir.",
+      "startSec": 43.6,
+      "endSec": 44.42
+    },
+    {
+      "id": "intermediate-030-021",
+      "text": "Wrong.",
+      "startSec": 44.88,
+      "endSec": 45.44
+    },
+    {
+      "id": "intermediate-030-022",
+      "text": "You should say, yes, sir.",
+      "startSec": 45.64,
+      "endSec": 47.6
+    },
+    {
+      "id": "intermediate-030-023",
+      "text": "Whatever, sir.",
+      "startSec": 48.16,
+      "endSec": 49.14
+    },
+    {
+      "id": "intermediate-030-024",
+      "text": "Oh, I give up.",
+      "startSec": 49.8,
+      "endSec": 51.0
+    },
+    {
+      "id": "intermediate-030-025",
+      "text": "Good, sir.",
+      "startSec": 51.14,
+      "endSec": 51.94
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "7fc2c829141d937d98dbf40e455ff1bd31bd2bedc0716686da235df65898ce44",
+    "automaticChecksOnly": true
+  }
+}

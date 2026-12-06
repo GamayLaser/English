@@ -1,0 +1,101 @@
+{
+  "id": "intermediate-020",
+  "title": "中级 20 · A Weighty Problem（“沉重”的负担）",
+  "category": "intermediate",
+  "lesson": 20,
+  "audioUrl": "/american-english/intermediate-020.mp3",
+  "duration": 42.658,
+  "content": "Lesson 20.\nA weighty problem.\nEve and Adam are talking.\nDo you know I've poured on five kilos since going out with you?\nWhy's that?\nYou're always taking me to fancy restaurants.\nWell, you don't have to eat so much when we eat out, you know.\nBut I can't resist all the delicious food.\nBesides, it's not cheap.\nI guess you're right.\nMaybe I should start cooking again.\nLet's just forget about your weight problem, okay?\nI don't care how fat you are.\nReally?",
+  "cues": [
+    {
+      "id": "intermediate-020-001",
+      "text": "Lesson 20.",
+      "startSec": 3.56,
+      "endSec": 4.58
+    },
+    {
+      "id": "intermediate-020-002",
+      "text": "A weighty problem.",
+      "startSec": 5.02,
+      "endSec": 6.26
+    },
+    {
+      "id": "intermediate-020-003",
+      "text": "Eve and Adam are talking.",
+      "startSec": 7.7,
+      "endSec": 9.48
+    },
+    {
+      "id": "intermediate-020-004",
+      "text": "Do you know I've poured on five kilos since going out with you?",
+      "startSec": 10.4,
+      "endSec": 14.68
+    },
+    {
+      "id": "intermediate-020-005",
+      "text": "Why's that?",
+      "startSec": 15.08,
+      "endSec": 15.92
+    },
+    {
+      "id": "intermediate-020-006",
+      "text": "You're always taking me to fancy restaurants.",
+      "startSec": 16.08,
+      "endSec": 19.08
+    },
+    {
+      "id": "intermediate-020-007",
+      "text": "Well, you don't have to eat so much when we eat out, you know.",
+      "startSec": 19.52,
+      "endSec": 23.12
+    },
+    {
+      "id": "intermediate-020-008",
+      "text": "But I can't resist all the delicious food.",
+      "startSec": 23.32,
+      "endSec": 26.54
+    },
+    {
+      "id": "intermediate-020-009",
+      "text": "Besides, it's not cheap.",
+      "startSec": 26.96,
+      "endSec": 28.8
+    },
+    {
+      "id": "intermediate-020-010",
+      "text": "I guess you're right.",
+      "startSec": 29.16,
+      "endSec": 30.34
+    },
+    {
+      "id": "intermediate-020-011",
+      "text": "Maybe I should start cooking again.",
+      "startSec": 30.74,
+      "endSec": 32.84
+    },
+    {
+      "id": "intermediate-020-012",
+      "text": "Let's just forget about your weight problem, okay?",
+      "startSec": 34.42,
+      "endSec": 37.36
+    },
+    {
+      "id": "intermediate-020-013",
+      "text": "I don't care how fat you are.",
+      "startSec": 37.72,
+      "endSec": 39.4
+    },
+    {
+      "id": "intermediate-020-014",
+      "text": "Really?",
+      "startSec": 39.66,
+      "endSec": 40.38
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "13d0ae28443808457b32b506abd9f3955f6024bf3e8e6c28f651744823100ec8",
+    "automaticChecksOnly": true
+  }
+}

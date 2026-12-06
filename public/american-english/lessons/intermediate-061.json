@@ -1,0 +1,65 @@
+{
+  "id": "intermediate-061",
+  "title": "中级 61 · Touring by Taxi（出租车逍遥游）",
+  "category": "intermediate",
+  "lesson": 61,
+  "audioUrl": "/american-english/intermediate-061.mp3",
+  "duration": 41.195,
+  "content": "Lesson 61.\nTouring by Taxi One of the most convenient but expensive ways to get around a city in any country is by taxi.\nAnd in some cases, tipping is expected.\nA taxi driver knows the city like the back of his hand.\nHe can tell you whatever you want to know.\nAt the same time, he'll be your personal tour guide.\nHe can take wherever you want to go.\nSo, however expensive the taxi ride may be, the advice you get from the driver will certainly be worth it.",
+  "cues": [
+    {
+      "id": "intermediate-061-001",
+      "text": "Lesson 61.",
+      "startSec": 3.4,
+      "endSec": 4.86
+    },
+    {
+      "id": "intermediate-061-002",
+      "text": "Touring by Taxi One of the most convenient but expensive ways to get around a city in any country is by taxi.",
+      "startSec": 5.26,
+      "endSec": 14.6
+    },
+    {
+      "id": "intermediate-061-003",
+      "text": "And in some cases, tipping is expected.",
+      "startSec": 14.94,
+      "endSec": 17.84
+    },
+    {
+      "id": "intermediate-061-004",
+      "text": "A taxi driver knows the city like the back of his hand.",
+      "startSec": 18.42,
+      "endSec": 21.82
+    },
+    {
+      "id": "intermediate-061-005",
+      "text": "He can tell you whatever you want to know.",
+      "startSec": 22.24,
+      "endSec": 24.7
+    },
+    {
+      "id": "intermediate-061-006",
+      "text": "At the same time, he'll be your personal tour guide.",
+      "startSec": 25.14,
+      "endSec": 28.48
+    },
+    {
+      "id": "intermediate-061-007",
+      "text": "He can take wherever you want to go.",
+      "startSec": 28.74,
+      "endSec": 31.2
+    },
+    {
+      "id": "intermediate-061-008",
+      "text": "So, however expensive the taxi ride may be, the advice you get from the driver will certainly be worth it.",
+      "startSec": 31.62,
+      "endSec": 38.84
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "8f6a255fb48e43230454271b5c7a5f27499bd15923141b75f3f4937db7a4beb1",
+    "automaticChecksOnly": true
+  }
+}

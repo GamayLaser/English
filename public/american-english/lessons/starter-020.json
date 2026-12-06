@@ -1,0 +1,167 @@
+{
+  "id": "starter-020",
+  "title": "入门 20 · Checking into a Hotel（办理住宿手续）",
+  "category": "starter",
+  "lesson": 20,
+  "audioUrl": "/american-english/starter-020.mp3",
+  "duration": 60.369,
+  "content": "Lesson 20.\nChecking into a hotel.\nPart A.\nGood morning.\nI'm Mr. Jack Wu.\nI have a reservation for a suite.\nOh yes, Mr. Wu.\nPlease fill out this form.\nHere you are.\nWill you pay by cash or charge?\nDo you take traveler's checks?\nCertainly.\nPart B.\nExcuse me, I'd like to check in, please.\nMy name is Jack Woo.\nOne moment, please.\nOh yes, you have a reservation for a single room, right?\nThat's right.\nMay I have a look at your passport?\nHere you go.\nOkay, you're booked in room 609.\nDo you have any luggage?\nYes, these two suitcases.\nNo problem.\nThe bell boy will take them and show you to your room.",
+  "cues": [
+    {
+      "id": "starter-020-001",
+      "text": "Lesson 20.",
+      "startSec": 1.5,
+      "endSec": 2.54
+    },
+    {
+      "id": "starter-020-002",
+      "text": "Checking into a hotel.",
+      "startSec": 2.82,
+      "endSec": 4.62
+    },
+    {
+      "id": "starter-020-003",
+      "text": "Part A.",
+      "startSec": 4.98,
+      "endSec": 5.9
+    },
+    {
+      "id": "starter-020-004",
+      "text": "Good morning.",
+      "startSec": 6.54,
+      "endSec": 7.3
+    },
+    {
+      "id": "starter-020-005",
+      "text": "I'm Mr. Jack Wu.",
+      "startSec": 7.84,
+      "endSec": 9.18
+    },
+    {
+      "id": "starter-020-006",
+      "text": "I have a reservation for a suite.",
+      "startSec": 9.8,
+      "endSec": 11.86
+    },
+    {
+      "id": "starter-020-007",
+      "text": "Oh yes, Mr. Wu.",
+      "startSec": 12.4,
+      "endSec": 13.9
+    },
+    {
+      "id": "starter-020-008",
+      "text": "Please fill out this form.",
+      "startSec": 14.3,
+      "endSec": 16.06
+    },
+    {
+      "id": "starter-020-009",
+      "text": "Here you are.",
+      "startSec": 16.6,
+      "endSec": 17.44
+    },
+    {
+      "id": "starter-020-010",
+      "text": "Will you pay by cash or charge?",
+      "startSec": 17.78,
+      "endSec": 20.26
+    },
+    {
+      "id": "starter-020-011",
+      "text": "Do you take traveler's checks?",
+      "startSec": 20.68,
+      "endSec": 22.5
+    },
+    {
+      "id": "starter-020-012",
+      "text": "Certainly.",
+      "startSec": 22.82,
+      "endSec": 23.66
+    },
+    {
+      "id": "starter-020-013",
+      "text": "Part B.",
+      "startSec": 26.4,
+      "endSec": 27.34
+    },
+    {
+      "id": "starter-020-014",
+      "text": "Excuse me, I'd like to check in, please.",
+      "startSec": 28.4,
+      "endSec": 31.14
+    },
+    {
+      "id": "starter-020-015",
+      "text": "My name is Jack Woo.",
+      "startSec": 31.58,
+      "endSec": 33.26
+    },
+    {
+      "id": "starter-020-016",
+      "text": "One moment, please.",
+      "startSec": 33.8,
+      "endSec": 34.96
+    },
+    {
+      "id": "starter-020-017",
+      "text": "Oh yes, you have a reservation for a single room, right?",
+      "startSec": 35.56,
+      "endSec": 40.08
+    },
+    {
+      "id": "starter-020-018",
+      "text": "That's right.",
+      "startSec": 40.08,
+      "endSec": 41.32
+    },
+    {
+      "id": "starter-020-019",
+      "text": "May I have a look at your passport?",
+      "startSec": 41.62,
+      "endSec": 43.8
+    },
+    {
+      "id": "starter-020-020",
+      "text": "Here you go.",
+      "startSec": 44.16,
+      "endSec": 45.08
+    },
+    {
+      "id": "starter-020-021",
+      "text": "Okay, you're booked in room 609.",
+      "startSec": 45.6,
+      "endSec": 49.04
+    },
+    {
+      "id": "starter-020-022",
+      "text": "Do you have any luggage?",
+      "startSec": 49.32,
+      "endSec": 50.68
+    },
+    {
+      "id": "starter-020-023",
+      "text": "Yes, these two suitcases.",
+      "startSec": 51.0,
+      "endSec": 53.24
+    },
+    {
+      "id": "starter-020-024",
+      "text": "No problem.",
+      "startSec": 53.48,
+      "endSec": 54.44
+    },
+    {
+      "id": "starter-020-025",
+      "text": "The bell boy will take them and show you to your room.",
+      "startSec": 54.74,
+      "endSec": 58.1
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "d9fab8d71c85c7211f292cb7f76ec05708058daf66488bfd7f3967be098d29ba",
+    "automaticChecksOnly": true
+  }
+}

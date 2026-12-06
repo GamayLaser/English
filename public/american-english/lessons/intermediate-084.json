@@ -1,0 +1,161 @@
+{
+  "id": "intermediate-084",
+  "title": "中级 84 · Oh My God!（我的天啊!）",
+  "category": "intermediate",
+  "lesson": 84,
+  "audioUrl": "/american-english/intermediate-084.mp3",
+  "duration": 68.101,
+  "content": "Lesson 84.\nOh my God!\nTwo animals, Porky the pig and Donald the duck, see something strange to them.\nWhat's that four-legged furry thing?\nBeats me.\nWhy don't you get him to tell us who he is?\nOkay, let me try.\nHey!\nHi, idiot!\nHey Porky, look at the tag hanging around his neck.\nIt says G-O-D.\nGod.\nYou're in big trouble.\nOh, please forgive me.\nI didn't mean to call you an idiot, God.\nWait a minute.\nI read the tag backwards.\nIt says D-O-G.\nDog?\nOh my god!\nWhat a relief!\nBy the way, where did you learn to read English?\nUh, I'd better not say.\nQuack, quack.",
+  "cues": [
+    {
+      "id": "intermediate-084-001",
+      "text": "Lesson 84.",
+      "startSec": 3.7,
+      "endSec": 5.04
+    },
+    {
+      "id": "intermediate-084-002",
+      "text": "Oh my God!",
+      "startSec": 5.6,
+      "endSec": 6.7
+    },
+    {
+      "id": "intermediate-084-003",
+      "text": "Two animals, Porky the pig and Donald the duck, see something strange to them.",
+      "startSec": 8.26,
+      "endSec": 13.62
+    },
+    {
+      "id": "intermediate-084-004",
+      "text": "What's that four-legged furry thing?",
+      "startSec": 15.64,
+      "endSec": 17.82
+    },
+    {
+      "id": "intermediate-084-005",
+      "text": "Beats me.",
+      "startSec": 19.12,
+      "endSec": 19.82
+    },
+    {
+      "id": "intermediate-084-006",
+      "text": "Why don't you get him to tell us who he is?",
+      "startSec": 20.18,
+      "endSec": 22.84
+    },
+    {
+      "id": "intermediate-084-007",
+      "text": "Okay, let me try.",
+      "startSec": 24.22,
+      "endSec": 25.96
+    },
+    {
+      "id": "intermediate-084-008",
+      "text": "Hey!",
+      "startSec": 27.38,
+      "endSec": 27.84
+    },
+    {
+      "id": "intermediate-084-009",
+      "text": "Hi, idiot!",
+      "startSec": 28.34,
+      "endSec": 29.3
+    },
+    {
+      "id": "intermediate-084-010",
+      "text": "Hey Porky, look at the tag hanging around his neck.",
+      "startSec": 31.2,
+      "endSec": 35.38
+    },
+    {
+      "id": "intermediate-084-011",
+      "text": "It says G-O-D.",
+      "startSec": 35.74,
+      "endSec": 37.86
+    },
+    {
+      "id": "intermediate-084-012",
+      "text": "God.",
+      "startSec": 38.5,
+      "endSec": 39.24
+    },
+    {
+      "id": "intermediate-084-013",
+      "text": "You're in big trouble.",
+      "startSec": 39.64,
+      "endSec": 41.22
+    },
+    {
+      "id": "intermediate-084-014",
+      "text": "Oh, please forgive me.",
+      "startSec": 43.14,
+      "endSec": 44.7
+    },
+    {
+      "id": "intermediate-084-015",
+      "text": "I didn't mean to call you an idiot, God.",
+      "startSec": 45.16,
+      "endSec": 47.54
+    },
+    {
+      "id": "intermediate-084-016",
+      "text": "Wait a minute.",
+      "startSec": 48.08,
+      "endSec": 49.04
+    },
+    {
+      "id": "intermediate-084-017",
+      "text": "I read the tag backwards.",
+      "startSec": 49.38,
+      "endSec": 51.46
+    },
+    {
+      "id": "intermediate-084-018",
+      "text": "It says D-O-G.",
+      "startSec": 51.8,
+      "endSec": 53.66
+    },
+    {
+      "id": "intermediate-084-019",
+      "text": "Dog?",
+      "startSec": 54.6,
+      "endSec": 55.2
+    },
+    {
+      "id": "intermediate-084-020",
+      "text": "Oh my god!",
+      "startSec": 56.9,
+      "endSec": 57.88
+    },
+    {
+      "id": "intermediate-084-021",
+      "text": "What a relief!",
+      "startSec": 58.28,
+      "endSec": 59.22
+    },
+    {
+      "id": "intermediate-084-022",
+      "text": "By the way, where did you learn to read English?",
+      "startSec": 59.62,
+      "endSec": 62.56
+    },
+    {
+      "id": "intermediate-084-023",
+      "text": "Uh, I'd better not say.",
+      "startSec": 62.92,
+      "endSec": 64.88
+    },
+    {
+      "id": "intermediate-084-024",
+      "text": "Quack, quack.",
+      "startSec": 65.06,
+      "endSec": 65.86
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "a15b6585efc23c3d13da677908d2e35018c4529056a5bb5ec342163c443939ea",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "intermediate-052",
+  "title": "中级 52 · A Thanksgiving Get-together（感恩节团聚）",
+  "category": "intermediate",
+  "lesson": 52,
+  "audioUrl": "/american-english/intermediate-052.mp3",
+  "duration": 51.069,
+  "content": "LESSON 52 A THANKSGIVING GET TOGETHER Larry, who is from Taiwan, is studying in America.\nHis classmate Sue, who is American, is having a Thanksgiving Day party at her house.\nHi Larry, are you doing anything for Thanksgiving?\nI don't have any plans.\nGood, I'm having a get together at my house.\nWould you like to come?\nSure, I'd love to.\nShould I bring anything?\nNo, there will be plenty of salad, ham, corn, potatoes, wine, and, of course, turkey.\nThat sounds great.\nDo you want me to come by early to give you a hand?\nThat's not necessary.\nJust come over at around two in the afternoon.",
+  "cues": [
+    {
+      "id": "intermediate-052-001",
+      "text": "LESSON 52 A THANKSGIVING GET TOGETHER Larry, who is from Taiwan, is studying in America.",
+      "startSec": 3.46,
+      "endSec": 12.36
+    },
+    {
+      "id": "intermediate-052-002",
+      "text": "His classmate Sue, who is American, is having a Thanksgiving Day party at her house.",
+      "startSec": 12.68,
+      "endSec": 18.54
+    },
+    {
+      "id": "intermediate-052-003",
+      "text": "Hi Larry, are you doing anything for Thanksgiving?",
+      "startSec": 19.48,
+      "endSec": 22.8
+    },
+    {
+      "id": "intermediate-052-004",
+      "text": "I don't have any plans.",
+      "startSec": 23.26,
+      "endSec": 24.6
+    },
+    {
+      "id": "intermediate-052-005",
+      "text": "Good, I'm having a get together at my house.",
+      "startSec": 24.74,
+      "endSec": 28.0
+    },
+    {
+      "id": "intermediate-052-006",
+      "text": "Would you like to come?",
+      "startSec": 28.2,
+      "endSec": 29.5
+    },
+    {
+      "id": "intermediate-052-007",
+      "text": "Sure, I'd love to.",
+      "startSec": 29.74,
+      "endSec": 31.22
+    },
+    {
+      "id": "intermediate-052-008",
+      "text": "Should I bring anything?",
+      "startSec": 31.42,
+      "endSec": 32.39
+    },
+    {
+      "id": "intermediate-052-009",
+      "text": "No, there will be plenty of salad, ham, corn, potatoes, wine, and, of course, turkey.",
+      "startSec": 32.39,
+      "endSec": 39.28
+    },
+    {
+      "id": "intermediate-052-010",
+      "text": "That sounds great.",
+      "startSec": 39.56,
+      "endSec": 40.96
+    },
+    {
+      "id": "intermediate-052-011",
+      "text": "Do you want me to come by early to give you a hand?",
+      "startSec": 41.3,
+      "endSec": 43.9
+    },
+    {
+      "id": "intermediate-052-012",
+      "text": "That's not necessary.",
+      "startSec": 44.04,
+      "endSec": 45.56
+    },
+    {
+      "id": "intermediate-052-013",
+      "text": "Just come over at around two in the afternoon.",
+      "startSec": 45.72,
+      "endSec": 48.78
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "3d402d8866ecc80f47d4aa1fe384dbd4141c30935b53f227dff553c8dae00076",
+    "automaticChecksOnly": true
+  }
+}

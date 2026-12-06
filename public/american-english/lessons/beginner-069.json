@@ -1,0 +1,53 @@
+{
+  "id": "beginner-069",
+  "title": "初级 69 · Running a Bookstore（经营书店）",
+  "category": "beginner",
+  "lesson": 69,
+  "audioUrl": "/american-english/beginner-069.mp3",
+  "duration": 25.051,
+  "content": "Lesson 69 Running a Bookstore\nTom will be retiring next year.\nHe will be opening a small bookstore.\nHis wife will be helping him run the store.\nIt will be a small family business, so they won't be needing too much money.\nHe won't be making a lot of money, but it'll be enough.",
+  "cues": [
+    {
+      "id": "beginner-069-001",
+      "text": "Lesson 69 Running a Bookstore",
+      "startSec": 1.0,
+      "endSec": 4.2
+    },
+    {
+      "id": "beginner-069-002",
+      "text": "Tom will be retiring next year.",
+      "startSec": 5.36,
+      "endSec": 7.6
+    },
+    {
+      "id": "beginner-069-003",
+      "text": "He will be opening a small bookstore.",
+      "startSec": 8.18,
+      "endSec": 10.5
+    },
+    {
+      "id": "beginner-069-004",
+      "text": "His wife will be helping him run the store.",
+      "startSec": 11.04,
+      "endSec": 13.58
+    },
+    {
+      "id": "beginner-069-005",
+      "text": "It will be a small family business, so they won't be needing too much money.",
+      "startSec": 14.28,
+      "endSec": 18.82
+    },
+    {
+      "id": "beginner-069-006",
+      "text": "He won't be making a lot of money, but it'll be enough.",
+      "startSec": 19.36,
+      "endSec": 23.0
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "8bd2601f966c88b446c886e8675f6933a2b0531f1a11102bb2bda589e22b3f07",
+    "automaticChecksOnly": true
+  }
+}

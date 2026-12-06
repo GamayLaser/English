@@ -1,0 +1,53 @@
+{
+  "id": "beginner-078",
+  "title": "初级 78 · Don't Be Discouraged（不要泄气）",
+  "category": "beginner",
+  "lesson": 78,
+  "audioUrl": "/american-english/beginner-078.mp3",
+  "duration": 20.323,
+  "content": "Lesson 78.\nDon't be discouraged.\nYour written English is fairly good, but your spoken English needs improvement.\nI know, but speaking English is difficult.\nDon't be discouraged.\nPractice makes perfect.",
+  "cues": [
+    {
+      "id": "beginner-078-001",
+      "text": "Lesson 78.",
+      "startSec": 0.88,
+      "endSec": 2.36
+    },
+    {
+      "id": "beginner-078-002",
+      "text": "Don't be discouraged.",
+      "startSec": 2.84,
+      "endSec": 4.48
+    },
+    {
+      "id": "beginner-078-003",
+      "text": "Your written English is fairly good, but your spoken English needs improvement.",
+      "startSec": 5.66,
+      "endSec": 10.66
+    },
+    {
+      "id": "beginner-078-004",
+      "text": "I know, but speaking English is difficult.",
+      "startSec": 11.42,
+      "endSec": 14.24
+    },
+    {
+      "id": "beginner-078-005",
+      "text": "Don't be discouraged.",
+      "startSec": 14.66,
+      "endSec": 16.0
+    },
+    {
+      "id": "beginner-078-006",
+      "text": "Practice makes perfect.",
+      "startSec": 16.16,
+      "endSec": 17.96
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "50dfe5dbf859e0634491a637aa6dcb4ca81b4ff5878c3b9e10df216ee94b993e",
+    "automaticChecksOnly": true
+  }
+}

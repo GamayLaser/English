@@ -1,0 +1,125 @@
+{
+  "id": "starter-008",
+  "title": "入门 8 · The Weather（天气）",
+  "category": "starter",
+  "lesson": 8,
+  "audioUrl": "/american-english/starter-008.mp3",
+  "duration": 45.636,
+  "content": "Lesson 8.\nThe Weather.\nPart A.\nI'm calling from New York.\nNew York?\nWhat are you doing there?\nI'm here on business.\nHow's the weather in New York?\nIt's terrible.\nIt's raining right now.\nWhat a shame.\nPart B.\nThere are four seasons in my hometown.\nIt's cool in spring.\nIt's sunny in summer.\nIt's chilly in fall.\nIn winter it is very cold.\nSometimes it even snows.",
+  "cues": [
+    {
+      "id": "starter-008-001",
+      "text": "Lesson 8.",
+      "startSec": 1.88,
+      "endSec": 2.82
+    },
+    {
+      "id": "starter-008-002",
+      "text": "The Weather.",
+      "startSec": 3.14,
+      "endSec": 3.88
+    },
+    {
+      "id": "starter-008-003",
+      "text": "Part A.",
+      "startSec": 4.56,
+      "endSec": 8.7
+    },
+    {
+      "id": "starter-008-004",
+      "text": "I'm calling from New York.",
+      "startSec": 9.14,
+      "endSec": 10.94
+    },
+    {
+      "id": "starter-008-005",
+      "text": "New York?",
+      "startSec": 11.24,
+      "endSec": 12.12
+    },
+    {
+      "id": "starter-008-006",
+      "text": "What are you doing there?",
+      "startSec": 12.48,
+      "endSec": 13.94
+    },
+    {
+      "id": "starter-008-007",
+      "text": "I'm here on business.",
+      "startSec": 14.3,
+      "endSec": 15.72
+    },
+    {
+      "id": "starter-008-008",
+      "text": "How's the weather in New York?",
+      "startSec": 16.02,
+      "endSec": 17.78
+    },
+    {
+      "id": "starter-008-009",
+      "text": "It's terrible.",
+      "startSec": 18.1,
+      "endSec": 19.24
+    },
+    {
+      "id": "starter-008-010",
+      "text": "It's raining right now.",
+      "startSec": 19.44,
+      "endSec": 20.72
+    },
+    {
+      "id": "starter-008-011",
+      "text": "What a shame.",
+      "startSec": 21.0,
+      "endSec": 22.1
+    },
+    {
+      "id": "starter-008-012",
+      "text": "Part B.",
+      "startSec": 26.92,
+      "endSec": 27.6
+    },
+    {
+      "id": "starter-008-013",
+      "text": "There are four seasons in my hometown.",
+      "startSec": 28.6,
+      "endSec": 31.3
+    },
+    {
+      "id": "starter-008-014",
+      "text": "It's cool in spring.",
+      "startSec": 31.96,
+      "endSec": 33.42
+    },
+    {
+      "id": "starter-008-015",
+      "text": "It's sunny in summer.",
+      "startSec": 34.1,
+      "endSec": 35.48
+    },
+    {
+      "id": "starter-008-016",
+      "text": "It's chilly in fall.",
+      "startSec": 36.2,
+      "endSec": 37.88
+    },
+    {
+      "id": "starter-008-017",
+      "text": "In winter it is very cold.",
+      "startSec": 38.54,
+      "endSec": 40.82
+    },
+    {
+      "id": "starter-008-018",
+      "text": "Sometimes it even snows.",
+      "startSec": 41.28,
+      "endSec": 43.32
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "5b6e23bb56974b9e2d2352fe91b8fc7879779f64637ebc0b94e8f120eef776dc",
+    "automaticChecksOnly": true
+  }
+}

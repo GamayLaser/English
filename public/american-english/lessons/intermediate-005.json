@@ -1,0 +1,83 @@
+{
+  "id": "intermediate-005",
+  "title": "中级 5 · Bungee Jumping（蹦极）",
+  "category": "intermediate",
+  "lesson": 5,
+  "audioUrl": "/american-english/intermediate-005.mp3",
+  "duration": 43.572,
+  "content": "Lesson 5.\nBungee Jumping Bungee jumping looks like fun.\nIt makes me nervous just to watch someone do it.\nIt certainly takes a lot of guts to jump 1,000 feet above the water with only a rope tied to your legs.\nIt scares me just to think about it.\nHowever, it is something I really want to do one day.\nSome people think I'm crazy.\nThey say to jump is foolish enough, but to have to pay for it is madness.\nI don't agree.\nFor me, to live a short and exciting life is far better than to live a long and boring one.\nWhat do you think?",
+  "cues": [
+    {
+      "id": "intermediate-005-001",
+      "text": "Lesson 5.",
+      "startSec": 3.5,
+      "endSec": 4.58
+    },
+    {
+      "id": "intermediate-005-002",
+      "text": "Bungee Jumping Bungee jumping looks like fun.",
+      "startSec": 5.02,
+      "endSec": 9.72
+    },
+    {
+      "id": "intermediate-005-003",
+      "text": "It makes me nervous just to watch someone do it.",
+      "startSec": 10.12,
+      "endSec": 12.72
+    },
+    {
+      "id": "intermediate-005-004",
+      "text": "It certainly takes a lot of guts to jump 1,000 feet above the water with only a rope tied to your legs.",
+      "startSec": 13.22,
+      "endSec": 19.44
+    },
+    {
+      "id": "intermediate-005-005",
+      "text": "It scares me just to think about it.",
+      "startSec": 19.92,
+      "endSec": 21.82
+    },
+    {
+      "id": "intermediate-005-006",
+      "text": "However, it is something I really want to do one day.",
+      "startSec": 22.26,
+      "endSec": 25.4
+    },
+    {
+      "id": "intermediate-005-007",
+      "text": "Some people think I'm crazy.",
+      "startSec": 26.06,
+      "endSec": 27.6
+    },
+    {
+      "id": "intermediate-005-008",
+      "text": "They say to jump is foolish enough, but to have to pay for it is madness.",
+      "startSec": 28.1,
+      "endSec": 32.64
+    },
+    {
+      "id": "intermediate-005-009",
+      "text": "I don't agree.",
+      "startSec": 33.2,
+      "endSec": 33.96
+    },
+    {
+      "id": "intermediate-005-010",
+      "text": "For me, to live a short and exciting life is far better than to live a long and boring one.",
+      "startSec": 34.34,
+      "endSec": 40.0
+    },
+    {
+      "id": "intermediate-005-011",
+      "text": "What do you think?",
+      "startSec": 40.38,
+      "endSec": 41.34
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "f5d8f10792a5b544531244449fa6787427ec371aa8b3f01867d9e7edab12a07d",
+    "automaticChecksOnly": true
+  }
+}

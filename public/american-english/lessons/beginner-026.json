@@ -1,0 +1,65 @@
+{
+  "id": "beginner-026",
+  "title": "初级 26 · He Usually Plays Tennis（他通常打网球）",
+  "category": "beginner",
+  "lesson": 26,
+  "audioUrl": "/american-english/beginner-026.mp3",
+  "duration": 22.57,
+  "content": "Lesson 26.\nHe usually plays tennis.\nWhat do you usually do on Sundays?\nI usually go for a walk in the mountains.\nDoes your husband go with you?\nNo, he doesn't.\nWhat does he do?\nHe usually plays tennis.",
+  "cues": [
+    {
+      "id": "beginner-026-001",
+      "text": "Lesson 26.",
+      "startSec": 1.74,
+      "endSec": 2.96
+    },
+    {
+      "id": "beginner-026-002",
+      "text": "He usually plays tennis.",
+      "startSec": 3.66,
+      "endSec": 5.84
+    },
+    {
+      "id": "beginner-026-003",
+      "text": "What do you usually do on Sundays?",
+      "startSec": 7.2,
+      "endSec": 9.86
+    },
+    {
+      "id": "beginner-026-004",
+      "text": "I usually go for a walk in the mountains.",
+      "startSec": 10.32,
+      "endSec": 12.88
+    },
+    {
+      "id": "beginner-026-005",
+      "text": "Does your husband go with you?",
+      "startSec": 13.56,
+      "endSec": 15.24
+    },
+    {
+      "id": "beginner-026-006",
+      "text": "No, he doesn't.",
+      "startSec": 15.62,
+      "endSec": 16.72
+    },
+    {
+      "id": "beginner-026-007",
+      "text": "What does he do?",
+      "startSec": 17.1,
+      "endSec": 18.06
+    },
+    {
+      "id": "beginner-026-008",
+      "text": "He usually plays tennis.",
+      "startSec": 18.36,
+      "endSec": 20.32
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "45d25271d649de134c942b7d050d17014e2e9fd3a4be559d5f305fe4364c1d24",
+    "automaticChecksOnly": true
+  }
+}

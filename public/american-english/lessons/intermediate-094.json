@@ -1,0 +1,125 @@
+{
+  "id": "intermediate-094",
+  "title": "中级 94 · As Poor As a Church Mouse（一贫如洗）",
+  "category": "intermediate",
+  "lesson": 94,
+  "audioUrl": "/american-english/intermediate-094.mp3",
+  "duration": 51.905,
+  "content": "Lesson 94.\nAs poor as a church mouse.\nAnna and Eric are talking about the previous lesson.\nWhoa!\nThose store clerks really got lucky.\nYou can say that again.\nSome people are born lucky.\nThere must be thousands of old men just like that doctor, I bet.\nThat's probably true.\nAnd they must be wanting to draw up a will to give their money away, too.\nSo the next time you meet a lonely old man, you'd better treat him right.\nCome on!\nWhat kind of person do you think I am?\nDon't get so mad.\nI'm just kidding.\nBesides you might not be so lucky and come across my old uncle Jake.\nWhat do you mean?\nHe's as poor as a church mouse.",
+  "cues": [
+    {
+      "id": "intermediate-094-001",
+      "text": "Lesson 94.",
+      "startSec": 3.92,
+      "endSec": 5.2
+    },
+    {
+      "id": "intermediate-094-002",
+      "text": "As poor as a church mouse.",
+      "startSec": 5.92,
+      "endSec": 7.86
+    },
+    {
+      "id": "intermediate-094-003",
+      "text": "Anna and Eric are talking about the previous lesson.",
+      "startSec": 9.08,
+      "endSec": 12.54
+    },
+    {
+      "id": "intermediate-094-004",
+      "text": "Whoa!",
+      "startSec": 13.42,
+      "endSec": 14.14
+    },
+    {
+      "id": "intermediate-094-005",
+      "text": "Those store clerks really got lucky.",
+      "startSec": 14.56,
+      "endSec": 16.68
+    },
+    {
+      "id": "intermediate-094-006",
+      "text": "You can say that again.",
+      "startSec": 16.84,
+      "endSec": 18.26
+    },
+    {
+      "id": "intermediate-094-007",
+      "text": "Some people are born lucky.",
+      "startSec": 18.6,
+      "endSec": 20.38
+    },
+    {
+      "id": "intermediate-094-008",
+      "text": "There must be thousands of old men just like that doctor, I bet.",
+      "startSec": 20.78,
+      "endSec": 24.54
+    },
+    {
+      "id": "intermediate-094-009",
+      "text": "That's probably true.",
+      "startSec": 24.68,
+      "endSec": 26.02
+    },
+    {
+      "id": "intermediate-094-010",
+      "text": "And they must be wanting to draw up a will to give their money away, too.",
+      "startSec": 26.28,
+      "endSec": 30.2
+    },
+    {
+      "id": "intermediate-094-011",
+      "text": "So the next time you meet a lonely old man, you'd better treat him right.",
+      "startSec": 30.72,
+      "endSec": 34.76
+    },
+    {
+      "id": "intermediate-094-012",
+      "text": "Come on!",
+      "startSec": 35.04,
+      "endSec": 35.82
+    },
+    {
+      "id": "intermediate-094-013",
+      "text": "What kind of person do you think I am?",
+      "startSec": 36.1,
+      "endSec": 38.22
+    },
+    {
+      "id": "intermediate-094-014",
+      "text": "Don't get so mad.",
+      "startSec": 38.3,
+      "endSec": 39.58
+    },
+    {
+      "id": "intermediate-094-015",
+      "text": "I'm just kidding.",
+      "startSec": 39.74,
+      "endSec": 40.86
+    },
+    {
+      "id": "intermediate-094-016",
+      "text": "Besides you might not be so lucky and come across my old uncle Jake.",
+      "startSec": 41.12,
+      "endSec": 46.04
+    },
+    {
+      "id": "intermediate-094-017",
+      "text": "What do you mean?",
+      "startSec": 46.36,
+      "endSec": 47.1
+    },
+    {
+      "id": "intermediate-094-018",
+      "text": "He's as poor as a church mouse.",
+      "startSec": 47.36,
+      "endSec": 49.34
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "d930988ab43375656ac65960e64d2f01683a7b68a8fb297dcf6e92b81f9b058c",
+    "automaticChecksOnly": true
+  }
+}

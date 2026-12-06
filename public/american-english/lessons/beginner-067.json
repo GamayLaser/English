@@ -1,0 +1,59 @@
+{
+  "id": "beginner-067",
+  "title": "初级 67 · Getting Married（结婚）",
+  "category": "beginner",
+  "lesson": 67,
+  "audioUrl": "/american-english/beginner-067.mp3",
+  "duration": 27.167,
+  "content": "Lesson 67 Getting married.\nMy girlfriend and I are going to get married this year.\nWe are going to have a big wedding party.\nAll of our friends and relatives are going to come.\nWe are going to have a traditional wedding.\nAfter the wedding, we are going to live with my parents.\nWe are going to be one big happy family.",
+  "cues": [
+    {
+      "id": "beginner-067-001",
+      "text": "Lesson 67 Getting married.",
+      "startSec": 1.08,
+      "endSec": 3.86
+    },
+    {
+      "id": "beginner-067-002",
+      "text": "My girlfriend and I are going to get married this year.",
+      "startSec": 4.84,
+      "endSec": 8.12
+    },
+    {
+      "id": "beginner-067-003",
+      "text": "We are going to have a big wedding party.",
+      "startSec": 8.9,
+      "endSec": 11.22
+    },
+    {
+      "id": "beginner-067-004",
+      "text": "All of our friends and relatives are going to come.",
+      "startSec": 11.76,
+      "endSec": 14.54
+    },
+    {
+      "id": "beginner-067-005",
+      "text": "We are going to have a traditional wedding.",
+      "startSec": 15.32,
+      "endSec": 17.6
+    },
+    {
+      "id": "beginner-067-006",
+      "text": "After the wedding, we are going to live with my parents.",
+      "startSec": 18.52,
+      "endSec": 21.44
+    },
+    {
+      "id": "beginner-067-007",
+      "text": "We are going to be one big happy family.",
+      "startSec": 21.96,
+      "endSec": 25.08
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "8eced4c2fd846911ed8d4d221a70af9a66469c4abf39c7b829cdf2cc6baf96ca",
+    "automaticChecksOnly": true
+  }
+}

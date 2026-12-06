@@ -1,0 +1,71 @@
+{
+  "id": "beginner-061",
+  "title": "初级 61 · The Hare and the Turtle（兔子与乌龟）",
+  "category": "beginner",
+  "lesson": 61,
+  "audioUrl": "/american-english/beginner-061.mp3",
+  "duration": 40.62,
+  "content": "Lesson 61,\nThe Hare and the Turtle The hare can run very fast, but the turtle can only walk slowly.\nOne day, the hare proudly challenged the turtle to a race.\nThe hare started quickly, but stopped to take a nap every now and then.\nThe turtle walked slowly but surely.\nWhile the hare was sleeping, the turtle passed him.\nFinally, the turtle won the race.\nIn the end, he was rewarded for his perseverance.\nWe can all learn a lesson from the turtle.",
+  "cues": [
+    {
+      "id": "beginner-061-001",
+      "text": "Lesson 61,",
+      "startSec": 1.0,
+      "endSec": 2.44
+    },
+    {
+      "id": "beginner-061-002",
+      "text": "The Hare and the Turtle The hare can run very fast, but the turtle can only walk slowly.",
+      "startSec": 2.72,
+      "endSec": 10.58
+    },
+    {
+      "id": "beginner-061-003",
+      "text": "One day, the hare proudly challenged the turtle to a race.",
+      "startSec": 11.2,
+      "endSec": 15.26
+    },
+    {
+      "id": "beginner-061-004",
+      "text": "The hare started quickly, but stopped to take a nap every now and then.",
+      "startSec": 15.84,
+      "endSec": 21.04
+    },
+    {
+      "id": "beginner-061-005",
+      "text": "The turtle walked slowly but surely.",
+      "startSec": 21.62,
+      "endSec": 24.22
+    },
+    {
+      "id": "beginner-061-006",
+      "text": "While the hare was sleeping, the turtle passed him.",
+      "startSec": 24.72,
+      "endSec": 27.8
+    },
+    {
+      "id": "beginner-061-007",
+      "text": "Finally, the turtle won the race.",
+      "startSec": 28.7,
+      "endSec": 31.1
+    },
+    {
+      "id": "beginner-061-008",
+      "text": "In the end, he was rewarded for his perseverance.",
+      "startSec": 31.68,
+      "endSec": 35.3
+    },
+    {
+      "id": "beginner-061-009",
+      "text": "We can all learn a lesson from the turtle.",
+      "startSec": 35.76,
+      "endSec": 38.28
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "3f54a547d225d331711faeca605eaf28f4140d961874e93f791d05073c592acb",
+    "automaticChecksOnly": true
+  }
+}

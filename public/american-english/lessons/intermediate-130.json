@@ -1,0 +1,119 @@
+{
+  "id": "intermediate-130",
+  "title": "中级 130 · An Inch Given, a Mile Taken（得寸进尺）",
+  "category": "intermediate",
+  "lesson": 130,
+  "audioUrl": "/american-english/intermediate-130.mp3",
+  "duration": 48.483,
+  "content": "Lesson one hundred and thirty an inch given a mile taken.\nKaren calls the manager for a dog day off.\nHello, mr.\nFu.\nYes.\nThis is he.\nUh, I'm calling to ask for a day off.\nWhat's the matter?\nAre you sick again?\nNo, um, actually it's my dog.\nI think it's that time of the month.\nI've got to take her to the vet.\nI guess it's okay, But I didn't know dogs had periods.\nThey sure do.\nBy the way, if she gets pregnant, do I get two months off?\nDo you want permanent leave?\nUh, what do you mean?",
+  "cues": [
+    {
+      "id": "intermediate-130-001",
+      "text": "Lesson one hundred and thirty an inch given a mile taken.",
+      "startSec": 4.02,
+      "endSec": 9.04
+    },
+    {
+      "id": "intermediate-130-002",
+      "text": "Karen calls the manager for a dog day off.",
+      "startSec": 10.22,
+      "endSec": 13.2
+    },
+    {
+      "id": "intermediate-130-003",
+      "text": "Hello, mr.",
+      "startSec": 13.94,
+      "endSec": 15.22
+    },
+    {
+      "id": "intermediate-130-004",
+      "text": "Fu.",
+      "startSec": 15.22,
+      "endSec": 15.62
+    },
+    {
+      "id": "intermediate-130-005",
+      "text": "Yes.",
+      "startSec": 16.12,
+      "endSec": 16.7
+    },
+    {
+      "id": "intermediate-130-006",
+      "text": "This is he.",
+      "startSec": 16.7,
+      "endSec": 17.44
+    },
+    {
+      "id": "intermediate-130-007",
+      "text": "Uh, I'm calling to ask for a day off.",
+      "startSec": 17.84,
+      "endSec": 20.9
+    },
+    {
+      "id": "intermediate-130-008",
+      "text": "What's the matter?",
+      "startSec": 21.42,
+      "endSec": 22.36
+    },
+    {
+      "id": "intermediate-130-009",
+      "text": "Are you sick again?",
+      "startSec": 22.46,
+      "endSec": 23.48
+    },
+    {
+      "id": "intermediate-130-010",
+      "text": "No, um, actually it's my dog.",
+      "startSec": 23.72,
+      "endSec": 26.86
+    },
+    {
+      "id": "intermediate-130-011",
+      "text": "I think it's that time of the month.",
+      "startSec": 27.22,
+      "endSec": 29.28
+    },
+    {
+      "id": "intermediate-130-012",
+      "text": "I've got to take her to the vet.",
+      "startSec": 29.6,
+      "endSec": 31.48
+    },
+    {
+      "id": "intermediate-130-013",
+      "text": "I guess it's okay, But I didn't know dogs had periods.",
+      "startSec": 32.22,
+      "endSec": 36.38
+    },
+    {
+      "id": "intermediate-130-014",
+      "text": "They sure do.",
+      "startSec": 36.48,
+      "endSec": 37.48
+    },
+    {
+      "id": "intermediate-130-015",
+      "text": "By the way, if she gets pregnant, do I get two months off?",
+      "startSec": 37.92,
+      "endSec": 42.18
+    },
+    {
+      "id": "intermediate-130-016",
+      "text": "Do you want permanent leave?",
+      "startSec": 42.62,
+      "endSec": 44.14
+    },
+    {
+      "id": "intermediate-130-017",
+      "text": "Uh, what do you mean?",
+      "startSec": 44.54,
+      "endSec": 46.14
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "67b9f2ec7969e11cc14768678cf1df57aeff1c902bde0c76e6341c3681a0726c",
+    "automaticChecksOnly": true
+  }
+}

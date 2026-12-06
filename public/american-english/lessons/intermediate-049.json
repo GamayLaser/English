@@ -1,0 +1,107 @@
+{
+  "id": "intermediate-049",
+  "title": "中级 49 · Stop Snoring!（别打呼了!）",
+  "category": "intermediate",
+  "lesson": 49,
+  "audioUrl": "/american-english/intermediate-049.mp3",
+  "duration": 60.97,
+  "content": "Lesson 49.\nStop snoring!\nMillions of families have trouble falling asleep.\nDo you know why?\nThere's someone in the family who has a snoring problem.\nThe problem can be quite serious.\nIn some cases, couples have to sleep in separate bedrooms, and in others, kids can never study or even watch TV once Dad hits the sack.\nSo how can we avoid being a snoring nuisance?\nOne way is to avoid eating a big meal before going to bed.\nDrinking alcohol near bedtime is something which also causes snoring.\nChanging the position in which the snorer sleeps also helps.\nAnother alternative is to wear earplugs.\nBut if all these ideas fail, you have only one choice.\nWake the snorer up.\nTell him it's his turn to watch you sleep.",
+  "cues": [
+    {
+      "id": "intermediate-049-001",
+      "text": "Lesson 49.",
+      "startSec": 3.62,
+      "endSec": 5.0
+    },
+    {
+      "id": "intermediate-049-002",
+      "text": "Stop snoring!",
+      "startSec": 5.36,
+      "endSec": 6.58
+    },
+    {
+      "id": "intermediate-049-003",
+      "text": "Millions of families have trouble falling asleep.",
+      "startSec": 7.74,
+      "endSec": 10.52
+    },
+    {
+      "id": "intermediate-049-004",
+      "text": "Do you know why?",
+      "startSec": 10.84,
+      "endSec": 11.86
+    },
+    {
+      "id": "intermediate-049-005",
+      "text": "There's someone in the family who has a snoring problem.",
+      "startSec": 12.22,
+      "endSec": 15.44
+    },
+    {
+      "id": "intermediate-049-006",
+      "text": "The problem can be quite serious.",
+      "startSec": 15.82,
+      "endSec": 17.9
+    },
+    {
+      "id": "intermediate-049-007",
+      "text": "In some cases, couples have to sleep in separate bedrooms, and in others, kids can never study or even watch TV once Dad hits the sack.",
+      "startSec": 18.3,
+      "endSec": 28.34
+    },
+    {
+      "id": "intermediate-049-008",
+      "text": "So how can we avoid being a snoring nuisance?",
+      "startSec": 28.88,
+      "endSec": 31.6
+    },
+    {
+      "id": "intermediate-049-009",
+      "text": "One way is to avoid eating a big meal before going to bed.",
+      "startSec": 31.6,
+      "endSec": 36.42
+    },
+    {
+      "id": "intermediate-049-010",
+      "text": "Drinking alcohol near bedtime is something which also causes snoring.",
+      "startSec": 37.0,
+      "endSec": 41.36
+    },
+    {
+      "id": "intermediate-049-011",
+      "text": "Changing the position in which the snorer sleeps also helps.",
+      "startSec": 42.06,
+      "endSec": 45.76
+    },
+    {
+      "id": "intermediate-049-012",
+      "text": "Another alternative is to wear earplugs.",
+      "startSec": 46.32,
+      "endSec": 49.12
+    },
+    {
+      "id": "intermediate-049-013",
+      "text": "But if all these ideas fail, you have only one choice.",
+      "startSec": 49.56,
+      "endSec": 53.62
+    },
+    {
+      "id": "intermediate-049-014",
+      "text": "Wake the snorer up.",
+      "startSec": 53.96,
+      "endSec": 55.44
+    },
+    {
+      "id": "intermediate-049-015",
+      "text": "Tell him it's his turn to watch you sleep.",
+      "startSec": 55.9,
+      "endSec": 58.78
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "9aa921535f1287e48cf7bfe8859d8df3a06850058c64b3d891a424e72bc2fc49",
+    "automaticChecksOnly": true
+  }
+}

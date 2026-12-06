@@ -1,0 +1,89 @@
+{
+  "id": "beginner-020",
+  "title": "初级 20 · She Is Beautiful（她很漂亮）",
+  "category": "beginner",
+  "lesson": 20,
+  "audioUrl": "/american-english/beginner-020.mp3",
+  "duration": 24.764,
+  "content": "Lesson 20.\nShe is beautiful.\nWow!\nWho is that lady next to Bob?\nShe's pretty.\nDo you really think so?\nSure.\nLook at her lovely blonde hair and blue eyes.\nYou're right.\nShe is beautiful.\nWell, who is she?\nShe's my mother.",
+  "cues": [
+    {
+      "id": "beginner-020-001",
+      "text": "Lesson 20.",
+      "startSec": 1.64,
+      "endSec": 2.64
+    },
+    {
+      "id": "beginner-020-002",
+      "text": "She is beautiful.",
+      "startSec": 3.02,
+      "endSec": 4.42
+    },
+    {
+      "id": "beginner-020-003",
+      "text": "Wow!",
+      "startSec": 5.34,
+      "endSec": 6.06
+    },
+    {
+      "id": "beginner-020-004",
+      "text": "Who is that lady next to Bob?",
+      "startSec": 6.56,
+      "endSec": 8.84
+    },
+    {
+      "id": "beginner-020-005",
+      "text": "She's pretty.",
+      "startSec": 9.36,
+      "endSec": 10.62
+    },
+    {
+      "id": "beginner-020-006",
+      "text": "Do you really think so?",
+      "startSec": 10.74,
+      "endSec": 12.04
+    },
+    {
+      "id": "beginner-020-007",
+      "text": "Sure.",
+      "startSec": 12.4,
+      "endSec": 13.18
+    },
+    {
+      "id": "beginner-020-008",
+      "text": "Look at her lovely blonde hair and blue eyes.",
+      "startSec": 13.52,
+      "endSec": 16.6
+    },
+    {
+      "id": "beginner-020-009",
+      "text": "You're right.",
+      "startSec": 16.78,
+      "endSec": 17.52
+    },
+    {
+      "id": "beginner-020-010",
+      "text": "She is beautiful.",
+      "startSec": 17.66,
+      "endSec": 18.86
+    },
+    {
+      "id": "beginner-020-011",
+      "text": "Well, who is she?",
+      "startSec": 19.2,
+      "endSec": 21.0
+    },
+    {
+      "id": "beginner-020-012",
+      "text": "She's my mother.",
+      "startSec": 21.24,
+      "endSec": 22.5
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "7764d23e1a42155d4f5dc75dfefca85bcfd7decc1a2e1e5af3f8adacbe10c2cc",
+    "automaticChecksOnly": true
+  }
+}

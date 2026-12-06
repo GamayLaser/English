@@ -1,0 +1,47 @@
+{
+  "id": "beginner-111",
+  "title": "初级 111 · Confucius（孔子）",
+  "category": "beginner",
+  "lesson": 111,
+  "audioUrl": "/american-english/beginner-111.mp3",
+  "duration": 36.415,
+  "content": "LESSON 111 CONFUCIOUS Confucius is respected by most Chinese as the greatest teacher of all time.\nPerhaps the most important word he taught us was zhen, which means benevolence.\nAccording to Confucius, benevolence means courtesy, loyalty, and unselfishness.\nIn fact, benevolence is the essence of his teachings.\nEvery teacher should, therefore, follow in his footsteps and emphasize benevolence when teaching.",
+  "cues": [
+    {
+      "id": "beginner-111-001",
+      "text": "LESSON 111 CONFUCIOUS Confucius is respected by most Chinese as the greatest teacher of all time.",
+      "startSec": 1.56,
+      "endSec": 10.68
+    },
+    {
+      "id": "beginner-111-002",
+      "text": "Perhaps the most important word he taught us was zhen, which means benevolence.",
+      "startSec": 11.3,
+      "endSec": 16.88
+    },
+    {
+      "id": "beginner-111-003",
+      "text": "According to Confucius, benevolence means courtesy, loyalty, and unselfishness.",
+      "startSec": 17.58,
+      "endSec": 23.82
+    },
+    {
+      "id": "beginner-111-004",
+      "text": "In fact, benevolence is the essence of his teachings.",
+      "startSec": 24.34,
+      "endSec": 27.84
+    },
+    {
+      "id": "beginner-111-005",
+      "text": "Every teacher should, therefore, follow in his footsteps and emphasize benevolence when teaching.",
+      "startSec": 28.58,
+      "endSec": 34.24
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "f922dabe197da73ef07637802ce0e7d914a2f19690b09680e19532311e4309ab",
+    "automaticChecksOnly": true
+  }
+}

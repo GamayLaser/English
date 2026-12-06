@@ -1,0 +1,149 @@
+{
+  "id": "intermediate-122",
+  "title": "中级 122 · Candy Helps?（糖果有助戒烟吗?）",
+  "category": "intermediate",
+  "lesson": 122,
+  "audioUrl": "/american-english/intermediate-122.mp3",
+  "duration": 56.633,
+  "content": "Lesson 122.\nCandy helps?\nCandy is trying to get her boyfriend, Benny, to stop smoking.\nBenny, your breath smells like an ashtray.\nYou've got to stop smoking.\nI know.\nI want to.\nBut it isn't easy.\nWhy don't you chew gum instead?\nI can't.\nI've got false teeth, remember?\nOh, yeah.\nIn that case.\nHow about eating candies?\nIf they're as sweet as you, no problem.\nCut it out, will you?\nI'm serious.\nJust kidding.\nDo I get a kiss if I really quit?\nI don't like the taste of ashtrays.\nMaybe tomorrow if you quit right now.\nOkay, you've got a deal.",
+  "cues": [
+    {
+      "id": "intermediate-122-001",
+      "text": "Lesson 122.",
+      "startSec": 3.76,
+      "endSec": 5.62
+    },
+    {
+      "id": "intermediate-122-002",
+      "text": "Candy helps?",
+      "startSec": 6.16,
+      "endSec": 7.46
+    },
+    {
+      "id": "intermediate-122-003",
+      "text": "Candy is trying to get her boyfriend, Benny, to stop smoking.",
+      "startSec": 8.88,
+      "endSec": 12.68
+    },
+    {
+      "id": "intermediate-122-004",
+      "text": "Benny, your breath smells like an ashtray.",
+      "startSec": 13.46,
+      "endSec": 16.66
+    },
+    {
+      "id": "intermediate-122-005",
+      "text": "You've got to stop smoking.",
+      "startSec": 16.92,
+      "endSec": 18.82
+    },
+    {
+      "id": "intermediate-122-006",
+      "text": "I know.",
+      "startSec": 21.12,
+      "endSec": 21.7
+    },
+    {
+      "id": "intermediate-122-007",
+      "text": "I want to.",
+      "startSec": 21.9,
+      "endSec": 22.7
+    },
+    {
+      "id": "intermediate-122-008",
+      "text": "But it isn't easy.",
+      "startSec": 22.88,
+      "endSec": 24.0
+    },
+    {
+      "id": "intermediate-122-009",
+      "text": "Why don't you chew gum instead?",
+      "startSec": 24.2,
+      "endSec": 26.4
+    },
+    {
+      "id": "intermediate-122-010",
+      "text": "I can't.",
+      "startSec": 26.86,
+      "endSec": 27.54
+    },
+    {
+      "id": "intermediate-122-011",
+      "text": "I've got false teeth, remember?",
+      "startSec": 27.68,
+      "endSec": 29.44
+    },
+    {
+      "id": "intermediate-122-012",
+      "text": "Oh, yeah.",
+      "startSec": 29.74,
+      "endSec": 30.54
+    },
+    {
+      "id": "intermediate-122-013",
+      "text": "In that case.",
+      "startSec": 30.98,
+      "endSec": 31.92
+    },
+    {
+      "id": "intermediate-122-014",
+      "text": "How about eating candies?",
+      "startSec": 32.02,
+      "endSec": 33.86
+    },
+    {
+      "id": "intermediate-122-015",
+      "text": "If they're as sweet as you, no problem.",
+      "startSec": 35.98,
+      "endSec": 38.52
+    },
+    {
+      "id": "intermediate-122-016",
+      "text": "Cut it out, will you?",
+      "startSec": 38.66,
+      "endSec": 40.16
+    },
+    {
+      "id": "intermediate-122-017",
+      "text": "I'm serious.",
+      "startSec": 40.36,
+      "endSec": 41.4
+    },
+    {
+      "id": "intermediate-122-018",
+      "text": "Just kidding.",
+      "startSec": 41.82,
+      "endSec": 42.72
+    },
+    {
+      "id": "intermediate-122-019",
+      "text": "Do I get a kiss if I really quit?",
+      "startSec": 43.24,
+      "endSec": 45.36
+    },
+    {
+      "id": "intermediate-122-020",
+      "text": "I don't like the taste of ashtrays.",
+      "startSec": 45.66,
+      "endSec": 47.76
+    },
+    {
+      "id": "intermediate-122-021",
+      "text": "Maybe tomorrow if you quit right now.",
+      "startSec": 48.02,
+      "endSec": 50.46
+    },
+    {
+      "id": "intermediate-122-022",
+      "text": "Okay, you've got a deal.",
+      "startSec": 52.54,
+      "endSec": 54.38
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "0ffb41035d89babeddebc74548765806b1ce93f38b1afcdfcef76f7b527500a0",
+    "automaticChecksOnly": true
+  }
+}

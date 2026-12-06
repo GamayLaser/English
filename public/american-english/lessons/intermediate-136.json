@@ -1,0 +1,131 @@
+{
+  "id": "intermediate-136",
+  "title": "中级 136 · Letting Off Steam（发泄精力）",
+  "category": "intermediate",
+  "lesson": 136,
+  "audioUrl": "/american-english/intermediate-136.mp3",
+  "duration": 54.1,
+  "content": "Lesson 136.\nLetting off steam.\nAn Englishman is at home with his girlfriend.\nHave you gone mad?\nWhy are you roaring your head off like a lion?\nHey, have you gone off your rocker or what?\nCut that out.\nI'm letting off steam.\nThe guy on TV said it's good for me.\nOh really?\nMeow?\nMeow?\nHey, what are you doing?\nThe girl on the radio said meowing like a cat helps to cure indigestion.\nCome on, that's absurd.\nYou can't believe everything people say, you know.\nLook who's talking.\nUh, okay wise guy.\nYou win.",
+  "cues": [
+    {
+      "id": "intermediate-136-001",
+      "text": "Lesson 136.",
+      "startSec": 4.22,
+      "endSec": 5.7
+    },
+    {
+      "id": "intermediate-136-002",
+      "text": "Letting off steam.",
+      "startSec": 6.02,
+      "endSec": 7.2
+    },
+    {
+      "id": "intermediate-136-003",
+      "text": "An Englishman is at home with his girlfriend.",
+      "startSec": 8.04,
+      "endSec": 10.66
+    },
+    {
+      "id": "intermediate-136-004",
+      "text": "Have you gone mad?",
+      "startSec": 12.72,
+      "endSec": 14.42
+    },
+    {
+      "id": "intermediate-136-005",
+      "text": "Why are you roaring your head off like a lion?",
+      "startSec": 14.66,
+      "endSec": 17.58
+    },
+    {
+      "id": "intermediate-136-006",
+      "text": "Hey, have you gone off your rocker or what?",
+      "startSec": 21.52,
+      "endSec": 24.64
+    },
+    {
+      "id": "intermediate-136-007",
+      "text": "Cut that out.",
+      "startSec": 24.76,
+      "endSec": 25.98
+    },
+    {
+      "id": "intermediate-136-008",
+      "text": "I'm letting off steam.",
+      "startSec": 26.8,
+      "endSec": 28.24
+    },
+    {
+      "id": "intermediate-136-009",
+      "text": "The guy on TV said it's good for me.",
+      "startSec": 28.6,
+      "endSec": 30.84
+    },
+    {
+      "id": "intermediate-136-010",
+      "text": "Oh really?",
+      "startSec": 31.28,
+      "endSec": 32.08
+    },
+    {
+      "id": "intermediate-136-011",
+      "text": "Meow?",
+      "startSec": 32.52,
+      "endSec": 33.34
+    },
+    {
+      "id": "intermediate-136-012",
+      "text": "Meow?",
+      "startSec": 33.88,
+      "endSec": 34.74
+    },
+    {
+      "id": "intermediate-136-013",
+      "text": "Hey, what are you doing?",
+      "startSec": 35.28,
+      "endSec": 37.4
+    },
+    {
+      "id": "intermediate-136-014",
+      "text": "The girl on the radio said meowing like a cat helps to cure indigestion.",
+      "startSec": 37.62,
+      "endSec": 42.12
+    },
+    {
+      "id": "intermediate-136-015",
+      "text": "Come on, that's absurd.",
+      "startSec": 42.56,
+      "endSec": 44.68
+    },
+    {
+      "id": "intermediate-136-016",
+      "text": "You can't believe everything people say, you know.",
+      "startSec": 45.2,
+      "endSec": 47.94
+    },
+    {
+      "id": "intermediate-136-017",
+      "text": "Look who's talking.",
+      "startSec": 48.22,
+      "endSec": 49.4
+    },
+    {
+      "id": "intermediate-136-018",
+      "text": "Uh, okay wise guy.",
+      "startSec": 50.66,
+      "endSec": 52.9
+    },
+    {
+      "id": "intermediate-136-019",
+      "text": "You win.",
+      "startSec": 53.22,
+      "endSec": 54.0
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "1e7d3bc82de495f8b1d1d745360e952e950297cee77b4939b1ac36ffdd7c6a95",
+    "automaticChecksOnly": true
+  }
+}

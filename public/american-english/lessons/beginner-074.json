@@ -1,0 +1,59 @@
+{
+  "id": "beginner-074",
+  "title": "初级 74 · You Ought to Learn to Swim（你应当学习游泳）",
+  "category": "beginner",
+  "lesson": 74,
+  "audioUrl": "/american-english/beginner-074.mp3",
+  "duration": 17.189,
+  "content": "Lesson 74.\nYou ought to learn to swim.\nDo you know how to swim?\nNo, I don't.\nYou ought to learn.\nWhy?\nWell, maybe you'll have to save me one day.",
+  "cues": [
+    {
+      "id": "beginner-074-001",
+      "text": "Lesson 74.",
+      "startSec": 1.46,
+      "endSec": 2.98
+    },
+    {
+      "id": "beginner-074-002",
+      "text": "You ought to learn to swim.",
+      "startSec": 3.64,
+      "endSec": 5.5
+    },
+    {
+      "id": "beginner-074-003",
+      "text": "Do you know how to swim?",
+      "startSec": 6.52,
+      "endSec": 8.1
+    },
+    {
+      "id": "beginner-074-004",
+      "text": "No, I don't.",
+      "startSec": 8.4,
+      "endSec": 9.4
+    },
+    {
+      "id": "beginner-074-005",
+      "text": "You ought to learn.",
+      "startSec": 9.86,
+      "endSec": 10.98
+    },
+    {
+      "id": "beginner-074-006",
+      "text": "Why?",
+      "startSec": 11.24,
+      "endSec": 11.92
+    },
+    {
+      "id": "beginner-074-007",
+      "text": "Well, maybe you'll have to save me one day.",
+      "startSec": 12.26,
+      "endSec": 15.16
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "300423cd166bb2960dd1528361d888283f3d47dc33f87306b02810354ba9a502",
+    "automaticChecksOnly": true
+  }
+}

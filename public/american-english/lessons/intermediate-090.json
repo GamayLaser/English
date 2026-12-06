@@ -1,0 +1,155 @@
+{
+  "id": "intermediate-090",
+  "title": "中级 90 · What an Idiot!（真是个大笨蛋!）",
+  "category": "intermediate",
+  "lesson": 90,
+  "audioUrl": "/american-english/intermediate-090.mp3",
+  "duration": 50.364,
+  "content": "Lesson 90.\nWhat an idiot!\nLucy is talking to her boyfriend, Vic, about their friend, Randy.\nDid you hear that Randy's got AIDS?\nOh my God!\nReally?\nHow come?\nHe became infected after having sex with a call girl.\nWhat an idiot!\nWhere's he now?\nHe's in a hospital.\nWhen I went to see him, I found him trembling in fear.\nWhat did he say?\nNot much.\nHe seemed tired.\nHe lay in bed with his eyes staring up at the ceiling.\nGee, poor guy.\nLet that be a lesson to you.\nYou're right.\nI'll never do that again.\nWhat?\nSo you've done it before?\nUh oh.",
+  "cues": [
+    {
+      "id": "intermediate-090-001",
+      "text": "Lesson 90.",
+      "startSec": 3.74,
+      "endSec": 4.78
+    },
+    {
+      "id": "intermediate-090-002",
+      "text": "What an idiot!",
+      "startSec": 5.26,
+      "endSec": 6.44
+    },
+    {
+      "id": "intermediate-090-003",
+      "text": "Lucy is talking to her boyfriend, Vic, about their friend, Randy.",
+      "startSec": 7.84,
+      "endSec": 12.06
+    },
+    {
+      "id": "intermediate-090-004",
+      "text": "Did you hear that Randy's got AIDS?",
+      "startSec": 12.98,
+      "endSec": 15.58
+    },
+    {
+      "id": "intermediate-090-005",
+      "text": "Oh my God!",
+      "startSec": 15.94,
+      "endSec": 16.88
+    },
+    {
+      "id": "intermediate-090-006",
+      "text": "Really?",
+      "startSec": 16.98,
+      "endSec": 17.52
+    },
+    {
+      "id": "intermediate-090-007",
+      "text": "How come?",
+      "startSec": 17.82,
+      "endSec": 18.6
+    },
+    {
+      "id": "intermediate-090-008",
+      "text": "He became infected after having sex with a call girl.",
+      "startSec": 18.76,
+      "endSec": 22.36
+    },
+    {
+      "id": "intermediate-090-009",
+      "text": "What an idiot!",
+      "startSec": 22.7,
+      "endSec": 23.94
+    },
+    {
+      "id": "intermediate-090-010",
+      "text": "Where's he now?",
+      "startSec": 24.26,
+      "endSec": 25.16
+    },
+    {
+      "id": "intermediate-090-011",
+      "text": "He's in a hospital.",
+      "startSec": 25.28,
+      "endSec": 26.56
+    },
+    {
+      "id": "intermediate-090-012",
+      "text": "When I went to see him, I found him trembling in fear.",
+      "startSec": 26.84,
+      "endSec": 30.2
+    },
+    {
+      "id": "intermediate-090-013",
+      "text": "What did he say?",
+      "startSec": 30.7,
+      "endSec": 31.72
+    },
+    {
+      "id": "intermediate-090-014",
+      "text": "Not much.",
+      "startSec": 31.98,
+      "endSec": 32.74
+    },
+    {
+      "id": "intermediate-090-015",
+      "text": "He seemed tired.",
+      "startSec": 32.88,
+      "endSec": 34.1
+    },
+    {
+      "id": "intermediate-090-016",
+      "text": "He lay in bed with his eyes staring up at the ceiling.",
+      "startSec": 34.34,
+      "endSec": 37.58
+    },
+    {
+      "id": "intermediate-090-017",
+      "text": "Gee, poor guy.",
+      "startSec": 38.12,
+      "endSec": 39.86
+    },
+    {
+      "id": "intermediate-090-018",
+      "text": "Let that be a lesson to you.",
+      "startSec": 40.12,
+      "endSec": 41.7
+    },
+    {
+      "id": "intermediate-090-019",
+      "text": "You're right.",
+      "startSec": 42.06,
+      "endSec": 42.86
+    },
+    {
+      "id": "intermediate-090-020",
+      "text": "I'll never do that again.",
+      "startSec": 43.1,
+      "endSec": 44.46
+    },
+    {
+      "id": "intermediate-090-021",
+      "text": "What?",
+      "startSec": 44.68,
+      "endSec": 45.14
+    },
+    {
+      "id": "intermediate-090-022",
+      "text": "So you've done it before?",
+      "startSec": 45.36,
+      "endSec": 46.76
+    },
+    {
+      "id": "intermediate-090-023",
+      "text": "Uh oh.",
+      "startSec": 47.46,
+      "endSec": 47.84
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "b1d00a877ba122487e0629af487c1f86b8f65a3c44d71f7aaabb2c4904db2af3",
+    "automaticChecksOnly": true
+  }
+}

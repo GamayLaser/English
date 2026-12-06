@@ -1,0 +1,83 @@
+{
+  "id": "beginner-045",
+  "title": "初级 45 · What a Nightmare!（真是一场噩梦啊！）",
+  "category": "beginner",
+  "lesson": 45,
+  "audioUrl": "/american-english/beginner-045.mp3",
+  "duration": 34.064,
+  "content": "Lesson 45.\nWhat a nightmare!\nJeff had a terrible day.\nHe missed the train to work.\nMoreover,\nhe had to wait a long time for the next train.\nAs a matter of fact, he waited for two hours.\nTo make matters worse, he left his briefcase on the train.\nAs a result, he had to go to the police station.\nPoor Jeff never got to work that day.\nWhat a nightmare!",
+  "cues": [
+    {
+      "id": "beginner-045-001",
+      "text": "Lesson 45.",
+      "startSec": 0.9,
+      "endSec": 2.38
+    },
+    {
+      "id": "beginner-045-002",
+      "text": "What a nightmare!",
+      "startSec": 2.58,
+      "endSec": 3.8
+    },
+    {
+      "id": "beginner-045-003",
+      "text": "Jeff had a terrible day.",
+      "startSec": 4.74,
+      "endSec": 6.48
+    },
+    {
+      "id": "beginner-045-004",
+      "text": "He missed the train to work.",
+      "startSec": 6.94,
+      "endSec": 8.66
+    },
+    {
+      "id": "beginner-045-005",
+      "text": "Moreover,",
+      "startSec": 9.26,
+      "endSec": 10.06
+    },
+    {
+      "id": "beginner-045-006",
+      "text": "he had to wait a long time for the next train.",
+      "startSec": 10.34,
+      "endSec": 13.44
+    },
+    {
+      "id": "beginner-045-007",
+      "text": "As a matter of fact, he waited for two hours.",
+      "startSec": 14.12,
+      "endSec": 17.68
+    },
+    {
+      "id": "beginner-045-008",
+      "text": "To make matters worse, he left his briefcase on the train.",
+      "startSec": 18.2,
+      "endSec": 22.58
+    },
+    {
+      "id": "beginner-045-009",
+      "text": "As a result, he had to go to the police station.",
+      "startSec": 23.32,
+      "endSec": 26.76
+    },
+    {
+      "id": "beginner-045-010",
+      "text": "Poor Jeff never got to work that day.",
+      "startSec": 27.3,
+      "endSec": 29.83
+    },
+    {
+      "id": "beginner-045-011",
+      "text": "What a nightmare!",
+      "startSec": 29.83,
+      "endSec": 31.8
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "7b28117ec7c9d02309b68ec07d2fe9b378d0bebf7ea7544a759891394a21b359",
+    "automaticChecksOnly": true
+  }
+}

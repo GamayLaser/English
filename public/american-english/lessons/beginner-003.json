@@ -1,0 +1,77 @@
+{
+  "id": "beginner-003",
+  "title": "初级 3 · My Family（我的家人）",
+  "category": "beginner",
+  "lesson": 3,
+  "audioUrl": "/american-english/beginner-003.mp3",
+  "duration": 31.451,
+  "content": "Lesson 3.\nMy Family My father is a teacher.\nHe works during the day.\nMy mother is a nurse.\nShe works at night.\nThey only see each other on the weekends.\nMy brothers, my sister and I don't work.\nWe are students.\nBecause my parents have to work, we do the housework.\nBut we never complain.",
+  "cues": [
+    {
+      "id": "beginner-003-001",
+      "text": "Lesson 3.",
+      "startSec": 0.98,
+      "endSec": 1.9
+    },
+    {
+      "id": "beginner-003-002",
+      "text": "My Family My father is a teacher.",
+      "startSec": 2.4,
+      "endSec": 6.26
+    },
+    {
+      "id": "beginner-003-003",
+      "text": "He works during the day.",
+      "startSec": 6.76,
+      "endSec": 8.34
+    },
+    {
+      "id": "beginner-003-004",
+      "text": "My mother is a nurse.",
+      "startSec": 9.32,
+      "endSec": 10.84
+    },
+    {
+      "id": "beginner-003-005",
+      "text": "She works at night.",
+      "startSec": 11.56,
+      "endSec": 12.74
+    },
+    {
+      "id": "beginner-003-006",
+      "text": "They only see each other on the weekends.",
+      "startSec": 13.64,
+      "endSec": 16.3
+    },
+    {
+      "id": "beginner-003-007",
+      "text": "My brothers, my sister and I don't work.",
+      "startSec": 17.26,
+      "endSec": 20.56
+    },
+    {
+      "id": "beginner-003-008",
+      "text": "We are students.",
+      "startSec": 21.2,
+      "endSec": 22.24
+    },
+    {
+      "id": "beginner-003-009",
+      "text": "Because my parents have to work, we do the housework.",
+      "startSec": 23.28,
+      "endSec": 27.0
+    },
+    {
+      "id": "beginner-003-010",
+      "text": "But we never complain.",
+      "startSec": 27.54,
+      "endSec": 29.06
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "756bee66e4392a6ead7d74fd64fa44c652c9da08b053f88963a2b24445ef8135",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "beginner-046",
+  "title": "初级 46 · A Terrible Headache（头痛得很厉害）",
+  "category": "beginner",
+  "lesson": 46,
+  "audioUrl": "/american-english/beginner-046.mp3",
+  "duration": 17.267,
+  "content": "Lesson 46.\nA terrible headache.\nDo you have any aspirins?\nIn fact, I don't.\nWhy?\nI have a terrible headache.\nWell, you should go see a doctor immediately.",
+  "cues": [
+    {
+      "id": "beginner-046-001",
+      "text": "Lesson 46.",
+      "startSec": 1.48,
+      "endSec": 2.74
+    },
+    {
+      "id": "beginner-046-002",
+      "text": "A terrible headache.",
+      "startSec": 3.24,
+      "endSec": 4.48
+    },
+    {
+      "id": "beginner-046-003",
+      "text": "Do you have any aspirins?",
+      "startSec": 5.32,
+      "endSec": 7.16
+    },
+    {
+      "id": "beginner-046-004",
+      "text": "In fact, I don't.",
+      "startSec": 7.76,
+      "endSec": 9.0
+    },
+    {
+      "id": "beginner-046-005",
+      "text": "Why?",
+      "startSec": 9.04,
+      "endSec": 9.5
+    },
+    {
+      "id": "beginner-046-006",
+      "text": "I have a terrible headache.",
+      "startSec": 10.0,
+      "endSec": 11.68
+    },
+    {
+      "id": "beginner-046-007",
+      "text": "Well, you should go see a doctor immediately.",
+      "startSec": 12.0,
+      "endSec": 15.12
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "667e5368c140fe31417a893f33bab1e99398ac63804dd51b66313dc4f7817679",
+    "automaticChecksOnly": true
+  }
+}

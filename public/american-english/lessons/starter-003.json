@@ -1,0 +1,125 @@
+{
+  "id": "starter-003",
+  "title": "入门 3 · Name, Age and Nationality（姓名、年龄和国籍）",
+  "category": "starter",
+  "lesson": 3,
+  "audioUrl": "/american-english/starter-003.mp3",
+  "duration": 41.796,
+  "content": "Lesson 3.\nName, Age and Nationality.\nPart A.\nExcuse me.\nWhat's your name?\nI'm May.\nHi, May.\nWhere are you from?\nI'm from Hong Kong.\nWhat about you?\nI'm from Japan.\nPart B.\nMay I have your name, please?\nMy name is Mei.\nHow old are you?\nI'm 25.\nWhere are you from?\nI'm from Hong Kong.",
+  "cues": [
+    {
+      "id": "starter-003-001",
+      "text": "Lesson 3.",
+      "startSec": 2.0,
+      "endSec": 3.08
+    },
+    {
+      "id": "starter-003-002",
+      "text": "Name, Age and Nationality.",
+      "startSec": 3.74,
+      "endSec": 6.86
+    },
+    {
+      "id": "starter-003-003",
+      "text": "Part A.",
+      "startSec": 7.6,
+      "endSec": 8.36
+    },
+    {
+      "id": "starter-003-004",
+      "text": "Excuse me.",
+      "startSec": 9.44,
+      "endSec": 10.28
+    },
+    {
+      "id": "starter-003-005",
+      "text": "What's your name?",
+      "startSec": 10.9,
+      "endSec": 12.1
+    },
+    {
+      "id": "starter-003-006",
+      "text": "I'm May.",
+      "startSec": 12.7,
+      "endSec": 13.66
+    },
+    {
+      "id": "starter-003-007",
+      "text": "Hi, May.",
+      "startSec": 14.2,
+      "endSec": 15.04
+    },
+    {
+      "id": "starter-003-008",
+      "text": "Where are you from?",
+      "startSec": 15.58,
+      "endSec": 16.78
+    },
+    {
+      "id": "starter-003-009",
+      "text": "I'm from Hong Kong.",
+      "startSec": 17.46,
+      "endSec": 19.04
+    },
+    {
+      "id": "starter-003-010",
+      "text": "What about you?",
+      "startSec": 19.2,
+      "endSec": 20.18
+    },
+    {
+      "id": "starter-003-011",
+      "text": "I'm from Japan.",
+      "startSec": 20.96,
+      "endSec": 22.2
+    },
+    {
+      "id": "starter-003-012",
+      "text": "Part B.",
+      "startSec": 25.04,
+      "endSec": 25.7
+    },
+    {
+      "id": "starter-003-013",
+      "text": "May I have your name, please?",
+      "startSec": 27.12,
+      "endSec": 28.94
+    },
+    {
+      "id": "starter-003-014",
+      "text": "My name is Mei.",
+      "startSec": 29.46,
+      "endSec": 30.9
+    },
+    {
+      "id": "starter-003-015",
+      "text": "How old are you?",
+      "startSec": 31.6,
+      "endSec": 32.82
+    },
+    {
+      "id": "starter-003-016",
+      "text": "I'm 25.",
+      "startSec": 33.28,
+      "endSec": 34.62
+    },
+    {
+      "id": "starter-003-017",
+      "text": "Where are you from?",
+      "startSec": 35.52,
+      "endSec": 36.74
+    },
+    {
+      "id": "starter-003-018",
+      "text": "I'm from Hong Kong.",
+      "startSec": 37.62,
+      "endSec": 39.28
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "41124b9ed72375d63402346234b84546facb0705e2a8c6b59a3f08f047751aff",
+    "automaticChecksOnly": true
+  }
+}

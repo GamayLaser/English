@@ -1,0 +1,83 @@
+{
+  "id": "intermediate-147",
+  "title": "中级 147 · Let Experience Be the Teacher（让经验成为自己的老师）",
+  "category": "intermediate",
+  "lesson": 147,
+  "audioUrl": "/american-english/intermediate-147.mp3",
+  "duration": 63.216,
+  "content": "Lesson 147.\nLet experience be the teacher.\nIt has often been said that there's no better teacher than experience.\nSo, how does a student of English learn the language through experience?\nObviously, to experience English, you'll have to use it as often as possible.\nThat is why more and more teachers use role plays, dramas, and field trips to teach English.\nWhat you see, hear, and feel will more likely stick in your mind than what you read in a book.\nShould you have the opportunity to take part in a school drama one day, you will probably try to memorize your lines to perfection.\nIf you are anything of an actor, you will probably say your lines with emotion.\nIn other words, you may experience the use of the language as it is really used in everyday life.\nSo if I were you I would let experience be the teacher.",
+  "cues": [
+    {
+      "id": "intermediate-147-001",
+      "text": "Lesson 147.",
+      "startSec": 3.74,
+      "endSec": 5.42
+    },
+    {
+      "id": "intermediate-147-002",
+      "text": "Let experience be the teacher.",
+      "startSec": 5.54,
+      "endSec": 7.5
+    },
+    {
+      "id": "intermediate-147-003",
+      "text": "It has often been said that there's no better teacher than experience.",
+      "startSec": 8.48,
+      "endSec": 12.82
+    },
+    {
+      "id": "intermediate-147-004",
+      "text": "So, how does a student of English learn the language through experience?",
+      "startSec": 13.36,
+      "endSec": 17.72
+    },
+    {
+      "id": "intermediate-147-005",
+      "text": "Obviously, to experience English, you'll have to use it as often as possible.",
+      "startSec": 18.36,
+      "endSec": 23.32
+    },
+    {
+      "id": "intermediate-147-006",
+      "text": "That is why more and more teachers use role plays, dramas, and field trips to teach English.",
+      "startSec": 23.72,
+      "endSec": 30.44
+    },
+    {
+      "id": "intermediate-147-007",
+      "text": "What you see, hear, and feel will more likely stick in your mind than what you read in a book.",
+      "startSec": 31.04,
+      "endSec": 37.24
+    },
+    {
+      "id": "intermediate-147-008",
+      "text": "Should you have the opportunity to take part in a school drama one day, you will probably try to memorize your lines to perfection.",
+      "startSec": 38.1,
+      "endSec": 46.54
+    },
+    {
+      "id": "intermediate-147-009",
+      "text": "If you are anything of an actor, you will probably say your lines with emotion.",
+      "startSec": 47.48,
+      "endSec": 52.1
+    },
+    {
+      "id": "intermediate-147-010",
+      "text": "In other words, you may experience the use of the language as it is really used in everyday life.",
+      "startSec": 52.68,
+      "endSec": 58.9
+    },
+    {
+      "id": "intermediate-147-011",
+      "text": "So if I were you I would let experience be the teacher.",
+      "startSec": 59.16,
+      "endSec": 63.1
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "1b3f03d1f252baf359e2c45dcfa5b6c1422ddd00c787230d857f6a627e03d226",
+    "automaticChecksOnly": true
+  }
+}

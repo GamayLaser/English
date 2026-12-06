@@ -1,0 +1,65 @@
+{
+  "id": "beginner-126",
+  "title": "初级 126 · Playing the Piano（弹钢琴）",
+  "category": "beginner",
+  "lesson": 126,
+  "audioUrl": "/american-english/beginner-126.mp3",
+  "duration": 20.297,
+  "content": "Lesson 126.\nPlaying the piano.\nHow long have you been playing the piano, Nancy?\nFor about ten years.\nWow!\nThat's a long time.\nCan you teach me how to play?\nNo problem.",
+  "cues": [
+    {
+      "id": "beginner-126-001",
+      "text": "Lesson 126.",
+      "startSec": 2.18,
+      "endSec": 4.18
+    },
+    {
+      "id": "beginner-126-002",
+      "text": "Playing the piano.",
+      "startSec": 4.92,
+      "endSec": 6.18
+    },
+    {
+      "id": "beginner-126-003",
+      "text": "How long have you been playing the piano, Nancy?",
+      "startSec": 7.26,
+      "endSec": 10.04
+    },
+    {
+      "id": "beginner-126-004",
+      "text": "For about ten years.",
+      "startSec": 10.3,
+      "endSec": 11.9
+    },
+    {
+      "id": "beginner-126-005",
+      "text": "Wow!",
+      "startSec": 12.24,
+      "endSec": 12.86
+    },
+    {
+      "id": "beginner-126-006",
+      "text": "That's a long time.",
+      "startSec": 13.24,
+      "endSec": 14.68
+    },
+    {
+      "id": "beginner-126-007",
+      "text": "Can you teach me how to play?",
+      "startSec": 15.02,
+      "endSec": 16.64
+    },
+    {
+      "id": "beginner-126-008",
+      "text": "No problem.",
+      "startSec": 16.86,
+      "endSec": 17.92
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "d2ff990db933b4bf49fc1b0780e91697b6f2762e99bdec3fbc30da70d5a33615",
+    "automaticChecksOnly": true
+  }
+}

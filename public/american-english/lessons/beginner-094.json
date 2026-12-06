@@ -1,0 +1,53 @@
+{
+  "id": "beginner-094",
+  "title": "初级 94 · Congratulations（恭喜）",
+  "category": "beginner",
+  "lesson": 94,
+  "audioUrl": "/american-english/beginner-094.mp3",
+  "duration": 17.789,
+  "content": "Lesson 94.\nCongratulations!\nCongratulations on your promotion, Sheila.\nThanks, but it's nothing.\nDon't be so humble.\nWell, in fact, I am a bit proud of myself.",
+  "cues": [
+    {
+      "id": "beginner-094-001",
+      "text": "Lesson 94.",
+      "startSec": 1.68,
+      "endSec": 2.98
+    },
+    {
+      "id": "beginner-094-002",
+      "text": "Congratulations!",
+      "startSec": 3.3,
+      "endSec": 4.58
+    },
+    {
+      "id": "beginner-094-003",
+      "text": "Congratulations on your promotion, Sheila.",
+      "startSec": 5.5,
+      "endSec": 8.4
+    },
+    {
+      "id": "beginner-094-004",
+      "text": "Thanks, but it's nothing.",
+      "startSec": 8.74,
+      "endSec": 10.48
+    },
+    {
+      "id": "beginner-094-005",
+      "text": "Don't be so humble.",
+      "startSec": 10.66,
+      "endSec": 12.18
+    },
+    {
+      "id": "beginner-094-006",
+      "text": "Well, in fact, I am a bit proud of myself.",
+      "startSec": 12.32,
+      "endSec": 15.28
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "544aedc43000b6a2afdf9d93036c4b4eb21638b27ecdffbc91c6b6d14557ecec",
+    "automaticChecksOnly": true
+  }
+}

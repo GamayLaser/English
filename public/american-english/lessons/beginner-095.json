@@ -1,0 +1,59 @@
+{
+  "id": "beginner-095",
+  "title": "初级 95 · A Balanced Diet（均衡的饮食）",
+  "category": "beginner",
+  "lesson": 95,
+  "audioUrl": "/american-english/beginner-095.mp3",
+  "duration": 33.646,
+  "content": "Lesson 95,\na balanced diet.\nSome people eat to live, but there are others who live to eat.\nTo live a long and healthy life, we must learn to have a balanced diet.\nA balanced diet simply means a bit of everything.\nA diet which includes meat, fish, vegetables and fruit is, of course, ideal.\nIf you watch your diet, then you won't have to suffer the pain of going on a diet.",
+  "cues": [
+    {
+      "id": "beginner-095-001",
+      "text": "Lesson 95,",
+      "startSec": 1.7,
+      "endSec": 3.08
+    },
+    {
+      "id": "beginner-095-002",
+      "text": "a balanced diet.",
+      "startSec": 3.4,
+      "endSec": 5.0
+    },
+    {
+      "id": "beginner-095-003",
+      "text": "Some people eat to live, but there are others who live to eat.",
+      "startSec": 5.8,
+      "endSec": 9.84
+    },
+    {
+      "id": "beginner-095-004",
+      "text": "To live a long and healthy life, we must learn to have a balanced diet.",
+      "startSec": 10.48,
+      "endSec": 15.14
+    },
+    {
+      "id": "beginner-095-005",
+      "text": "A balanced diet simply means a bit of everything.",
+      "startSec": 15.78,
+      "endSec": 19.14
+    },
+    {
+      "id": "beginner-095-006",
+      "text": "A diet which includes meat, fish, vegetables and fruit is, of course, ideal.",
+      "startSec": 19.8,
+      "endSec": 25.42
+    },
+    {
+      "id": "beginner-095-007",
+      "text": "If you watch your diet, then you won't have to suffer the pain of going on a diet.",
+      "startSec": 26.04,
+      "endSec": 31.38
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "92c8b3720dcfd13411c8ecca12651ae9ac6ce3dbf6764124bef4a5cbab18041c",
+    "automaticChecksOnly": true
+  }
+}

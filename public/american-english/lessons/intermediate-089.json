@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-089",
+  "title": "中级 89 · AIDS（艾滋病）",
+  "category": "intermediate",
+  "lesson": 89,
+  "audioUrl": "/american-english/intermediate-089.mp3",
+  "duration": 51.644,
+  "content": "Lesson 89, AIDS.\nEach day, more than 6,000 people around the world fall victim to HIV.\nThat's how serious the problem is.\nThe World Health Organization has estimated that about 17 million people have already been infected with this disease.\nThe news is that the virus is now spreading fastest in Asia.\nIt's high time some steps were taken.\nTwo proven methods should be followed.\nOne way is to teach people how to avoid catching the virus sexually through condom promotion.\nThe other way is to encourage people to stop having casual sex.\nA word to the wise is sufficient, so don't take this warning lightly.",
+  "cues": [
+    {
+      "id": "intermediate-089-001",
+      "text": "Lesson 89, AIDS.",
+      "startSec": 4.22,
+      "endSec": 6.64
+    },
+    {
+      "id": "intermediate-089-002",
+      "text": "Each day, more than 6,000 people around the world fall victim to HIV.",
+      "startSec": 7.96,
+      "endSec": 13.02
+    },
+    {
+      "id": "intermediate-089-003",
+      "text": "That's how serious the problem is.",
+      "startSec": 13.66,
+      "endSec": 15.52
+    },
+    {
+      "id": "intermediate-089-004",
+      "text": "The World Health Organization has estimated that about 17 million people have already been infected with this disease.",
+      "startSec": 16.28,
+      "endSec": 23.3
+    },
+    {
+      "id": "intermediate-089-005",
+      "text": "The news is that the virus is now spreading fastest in Asia.",
+      "startSec": 23.92,
+      "endSec": 27.52
+    },
+    {
+      "id": "intermediate-089-006",
+      "text": "It's high time some steps were taken.",
+      "startSec": 27.92,
+      "endSec": 30.0
+    },
+    {
+      "id": "intermediate-089-007",
+      "text": "Two proven methods should be followed.",
+      "startSec": 31.88,
+      "endSec": 33.9
+    },
+    {
+      "id": "intermediate-089-008",
+      "text": "One way is to teach people how to avoid catching the virus sexually through condom promotion.",
+      "startSec": 34.46,
+      "endSec": 39.54
+    },
+    {
+      "id": "intermediate-089-009",
+      "text": "The other way is to encourage people to stop having casual sex.",
+      "startSec": 40.28,
+      "endSec": 44.3
+    },
+    {
+      "id": "intermediate-089-010",
+      "text": "A word to the wise is sufficient, so don't take this warning lightly.",
+      "startSec": 45.0,
+      "endSec": 49.06
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "360562d530683fc0d833bd7528c037bfbf5b3e0a108c9b3803a74836f2a9185c",
+    "automaticChecksOnly": true
+  }
+}

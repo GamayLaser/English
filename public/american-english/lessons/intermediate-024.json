@@ -1,0 +1,155 @@
+{
+  "id": "intermediate-024",
+  "title": "中级 24 · Just Like a Woman（像个女人一样）",
+  "category": "intermediate",
+  "lesson": 24,
+  "audioUrl": "/american-english/intermediate-024.mp3",
+  "duration": 54.23,
+  "content": "Lesson 24.\nJust like a woman.\nJenny and Andy are having a cup of coffee at a cafe.\nHey, Andy.\nDid you feel that earthquake yesterday?\nSure.\nI was at work.\nSome of the women in the office felt dizzy and screamed.\nYou know, the ground shook so violently that I was terrified.\nThat sounds just like how a woman would feel.\nI guess we women should be brave like you, huh?\nOf course.\nAh!\nEarthquake!\nHelp!\nLook at you!\nI was just playing.\nYou're worse than a woman.\nYou even sounded worse than the women at the office.\nUh, I knew it was just a joke.\nI was only trying to scare you.\nHa!\nI bet!",
+  "cues": [
+    {
+      "id": "intermediate-024-001",
+      "text": "Lesson 24.",
+      "startSec": 3.06,
+      "endSec": 4.34
+    },
+    {
+      "id": "intermediate-024-002",
+      "text": "Just like a woman.",
+      "startSec": 4.84,
+      "endSec": 6.16
+    },
+    {
+      "id": "intermediate-024-003",
+      "text": "Jenny and Andy are having a cup of coffee at a cafe.",
+      "startSec": 7.4,
+      "endSec": 11.4
+    },
+    {
+      "id": "intermediate-024-004",
+      "text": "Hey, Andy.",
+      "startSec": 12.3,
+      "endSec": 13.18
+    },
+    {
+      "id": "intermediate-024-005",
+      "text": "Did you feel that earthquake yesterday?",
+      "startSec": 13.5,
+      "endSec": 15.64
+    },
+    {
+      "id": "intermediate-024-006",
+      "text": "Sure.",
+      "startSec": 16.16,
+      "endSec": 16.68
+    },
+    {
+      "id": "intermediate-024-007",
+      "text": "I was at work.",
+      "startSec": 17.04,
+      "endSec": 17.9
+    },
+    {
+      "id": "intermediate-024-008",
+      "text": "Some of the women in the office felt dizzy and screamed.",
+      "startSec": 18.24,
+      "endSec": 21.32
+    },
+    {
+      "id": "intermediate-024-009",
+      "text": "You know, the ground shook so violently that I was terrified.",
+      "startSec": 21.46,
+      "endSec": 25.72
+    },
+    {
+      "id": "intermediate-024-010",
+      "text": "That sounds just like how a woman would feel.",
+      "startSec": 26.26,
+      "endSec": 28.88
+    },
+    {
+      "id": "intermediate-024-011",
+      "text": "I guess we women should be brave like you, huh?",
+      "startSec": 29.14,
+      "endSec": 32.0
+    },
+    {
+      "id": "intermediate-024-012",
+      "text": "Of course.",
+      "startSec": 32.28,
+      "endSec": 33.04
+    },
+    {
+      "id": "intermediate-024-013",
+      "text": "Ah!",
+      "startSec": 34.78,
+      "endSec": 35.08
+    },
+    {
+      "id": "intermediate-024-014",
+      "text": "Earthquake!",
+      "startSec": 35.26,
+      "endSec": 36.08
+    },
+    {
+      "id": "intermediate-024-015",
+      "text": "Help!",
+      "startSec": 36.27,
+      "endSec": 36.85
+    },
+    {
+      "id": "intermediate-024-016",
+      "text": "Look at you!",
+      "startSec": 37.44,
+      "endSec": 38.62
+    },
+    {
+      "id": "intermediate-024-017",
+      "text": "I was just playing.",
+      "startSec": 39.0,
+      "endSec": 40.22
+    },
+    {
+      "id": "intermediate-024-018",
+      "text": "You're worse than a woman.",
+      "startSec": 40.36,
+      "endSec": 41.88
+    },
+    {
+      "id": "intermediate-024-019",
+      "text": "You even sounded worse than the women at the office.",
+      "startSec": 42.1,
+      "endSec": 45.14
+    },
+    {
+      "id": "intermediate-024-020",
+      "text": "Uh, I knew it was just a joke.",
+      "startSec": 45.78,
+      "endSec": 47.94
+    },
+    {
+      "id": "intermediate-024-021",
+      "text": "I was only trying to scare you.",
+      "startSec": 48.34,
+      "endSec": 50.02
+    },
+    {
+      "id": "intermediate-024-022",
+      "text": "Ha!",
+      "startSec": 50.26,
+      "endSec": 50.74
+    },
+    {
+      "id": "intermediate-024-023",
+      "text": "I bet!",
+      "startSec": 51.06,
+      "endSec": 51.92
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "f31945d9b6d24bb02be53bdeee6ea8988de919515a20da03fdfe5305e2fc9e19",
+    "automaticChecksOnly": true
+  }
+}

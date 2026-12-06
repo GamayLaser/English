@@ -1,0 +1,83 @@
+{
+  "id": "beginner-016",
+  "title": "初级 16 · Where Are My Keys?（我的钥匙在哪里？）",
+  "category": "beginner",
+  "lesson": 16,
+  "audioUrl": "/american-english/beginner-016.mp3",
+  "duration": 22.988,
+  "content": "Lesson 16.\nWhere are my keys?\nWhere are my keys?\nI don't know.\nAre they on the dresser?\nNo, they aren't.\nAre they under the bed?\nNo.\nOh, here they are.\nWhere?\nIn my pocket.",
+  "cues": [
+    {
+      "id": "beginner-016-001",
+      "text": "Lesson 16.",
+      "startSec": 1.18,
+      "endSec": 2.42
+    },
+    {
+      "id": "beginner-016-002",
+      "text": "Where are my keys?",
+      "startSec": 2.84,
+      "endSec": 4.26
+    },
+    {
+      "id": "beginner-016-003",
+      "text": "Where are my keys?",
+      "startSec": 5.46,
+      "endSec": 7.34
+    },
+    {
+      "id": "beginner-016-004",
+      "text": "I don't know.",
+      "startSec": 7.76,
+      "endSec": 8.62
+    },
+    {
+      "id": "beginner-016-005",
+      "text": "Are they on the dresser?",
+      "startSec": 9.08,
+      "endSec": 10.48
+    },
+    {
+      "id": "beginner-016-006",
+      "text": "No, they aren't.",
+      "startSec": 11.04,
+      "endSec": 12.78
+    },
+    {
+      "id": "beginner-016-007",
+      "text": "Are they under the bed?",
+      "startSec": 13.26,
+      "endSec": 14.66
+    },
+    {
+      "id": "beginner-016-008",
+      "text": "No.",
+      "startSec": 15.56,
+      "endSec": 16.04
+    },
+    {
+      "id": "beginner-016-009",
+      "text": "Oh, here they are.",
+      "startSec": 16.43,
+      "endSec": 18.61
+    },
+    {
+      "id": "beginner-016-010",
+      "text": "Where?",
+      "startSec": 18.82,
+      "endSec": 19.5
+    },
+    {
+      "id": "beginner-016-011",
+      "text": "In my pocket.",
+      "startSec": 19.78,
+      "endSec": 20.86
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "c68ac9d0debff8ceccf00ab65dc47178a58fd6590d58a92b304597550291872d",
+    "automaticChecksOnly": true
+  }
+}

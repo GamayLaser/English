@@ -1,0 +1,65 @@
+{
+  "id": "beginner-035",
+  "title": "初级 35 · There's Little Food（菜很少）",
+  "category": "beginner",
+  "lesson": 35,
+  "audioUrl": "/american-english/beginner-035.mp3",
+  "duration": 31.373,
+  "content": "Lesson 35.\nThere's little food.\nFred's having a party, but he's very embarrassed.\nThere are many people at his party, but there's very little food.\nThere's very little meat.\nThere isn't much rice either.\nThere are only a few cans of Coke and a little orange juice.\nHowever, everyone is happy at the party because there's plenty of beer.",
+  "cues": [
+    {
+      "id": "beginner-035-001",
+      "text": "Lesson 35.",
+      "startSec": 1.1,
+      "endSec": 2.52
+    },
+    {
+      "id": "beginner-035-002",
+      "text": "There's little food.",
+      "startSec": 2.78,
+      "endSec": 4.08
+    },
+    {
+      "id": "beginner-035-003",
+      "text": "Fred's having a party, but he's very embarrassed.",
+      "startSec": 6.6,
+      "endSec": 9.72
+    },
+    {
+      "id": "beginner-035-004",
+      "text": "There are many people at his party, but there's very little food.",
+      "startSec": 10.34,
+      "endSec": 14.38
+    },
+    {
+      "id": "beginner-035-005",
+      "text": "There's very little meat.",
+      "startSec": 15.06,
+      "endSec": 16.52
+    },
+    {
+      "id": "beginner-035-006",
+      "text": "There isn't much rice either.",
+      "startSec": 17.26,
+      "endSec": 19.1
+    },
+    {
+      "id": "beginner-035-007",
+      "text": "There are only a few cans of Coke and a little orange juice.",
+      "startSec": 19.84,
+      "endSec": 23.78
+    },
+    {
+      "id": "beginner-035-008",
+      "text": "However, everyone is happy at the party because there's plenty of beer.",
+      "startSec": 24.44,
+      "endSec": 29.1
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "4c5e9a95e0e692d6f2c990fc153fd338f22c07f8123fdef5c0ee2d5b7cb454c5",
+    "automaticChecksOnly": true
+  }
+}

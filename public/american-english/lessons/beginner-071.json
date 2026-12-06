@@ -1,0 +1,65 @@
+{
+  "id": "beginner-071",
+  "title": "初级 71 · Working Hard（努力用功）",
+  "category": "beginner",
+  "lesson": 71,
+  "audioUrl": "/american-english/beginner-071.mp3",
+  "duration": 30.563,
+  "content": "Lesson 71.\nWorking hard My best friend Billy and I decided to learn English last year.\nWe promised each other to work hard.\nWe never failed to attend class.\nBilly always remembered to do his homework.\nI never forgot to do mine either.\nOur English is pretty good now.\nIt only proves that there's no gain without pain.",
+  "cues": [
+    {
+      "id": "beginner-071-001",
+      "text": "Lesson 71.",
+      "startSec": 0.88,
+      "endSec": 2.24
+    },
+    {
+      "id": "beginner-071-002",
+      "text": "Working hard My best friend Billy and I decided to learn English last year.",
+      "startSec": 2.56,
+      "endSec": 9.22
+    },
+    {
+      "id": "beginner-071-003",
+      "text": "We promised each other to work hard.",
+      "startSec": 9.96,
+      "endSec": 12.14
+    },
+    {
+      "id": "beginner-071-004",
+      "text": "We never failed to attend class.",
+      "startSec": 12.84,
+      "endSec": 15.2
+    },
+    {
+      "id": "beginner-071-005",
+      "text": "Billy always remembered to do his homework.",
+      "startSec": 16.0,
+      "endSec": 18.52
+    },
+    {
+      "id": "beginner-071-006",
+      "text": "I never forgot to do mine either.",
+      "startSec": 19.42,
+      "endSec": 21.6
+    },
+    {
+      "id": "beginner-071-007",
+      "text": "Our English is pretty good now.",
+      "startSec": 22.54,
+      "endSec": 24.4
+    },
+    {
+      "id": "beginner-071-008",
+      "text": "It only proves that there's no gain without pain.",
+      "startSec": 24.92,
+      "endSec": 28.32
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "0723421f705f1d4c58d07c6629ec176b417588ffbd2e28b7668d6404178ff1d2",
+    "automaticChecksOnly": true
+  }
+}

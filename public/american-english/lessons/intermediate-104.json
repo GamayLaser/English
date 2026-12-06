@@ -1,0 +1,143 @@
+{
+  "id": "intermediate-104",
+  "title": "中级 104 · Who Cares Anyway?（反正谁在乎呢?）",
+  "category": "intermediate",
+  "lesson": 104,
+  "audioUrl": "/american-english/intermediate-104.mp3",
+  "duration": 52.689,
+  "content": "Lesson 104.\nWho Cares Anyway?\nOne student is testing another student's common knowledge.\nWhat's the tallest building in the world?\nThe Shanghai World Financial Center, of course.\nWhat's the longest river in the world?\nIn fact, there are two, the Nile and the Amazon.\nHow do you know?\nDid someone have them measured?\nWell, yes and no.\nThey measured the rivers, but it's hard to tell where they begin.\nOh, I see.\nTell me then, who's the tallest basketball player?\nI don't know.\nHa!\nIt's Michael Jordan.\nHe's the greatest.\nHe may be the greatest, but he certainly isn't the tallest.\nOkay.\nWho cares anyway?\nThen stop asking me all these stupid questions!",
+  "cues": [
+    {
+      "id": "intermediate-104-001",
+      "text": "Lesson 104.",
+      "startSec": 3.98,
+      "endSec": 5.46
+    },
+    {
+      "id": "intermediate-104-002",
+      "text": "Who Cares Anyway?",
+      "startSec": 5.76,
+      "endSec": 7.12
+    },
+    {
+      "id": "intermediate-104-003",
+      "text": "One student is testing another student's common knowledge.",
+      "startSec": 8.58,
+      "endSec": 12.02
+    },
+    {
+      "id": "intermediate-104-004",
+      "text": "What's the tallest building in the world?",
+      "startSec": 13.3,
+      "endSec": 15.68
+    },
+    {
+      "id": "intermediate-104-005",
+      "text": "The Shanghai World Financial Center, of course.",
+      "startSec": 16.1,
+      "endSec": 19.16
+    },
+    {
+      "id": "intermediate-104-006",
+      "text": "What's the longest river in the world?",
+      "startSec": 19.6,
+      "endSec": 21.62
+    },
+    {
+      "id": "intermediate-104-007",
+      "text": "In fact, there are two, the Nile and the Amazon.",
+      "startSec": 21.84,
+      "endSec": 24.68
+    },
+    {
+      "id": "intermediate-104-008",
+      "text": "How do you know?",
+      "startSec": 25.46,
+      "endSec": 26.28
+    },
+    {
+      "id": "intermediate-104-009",
+      "text": "Did someone have them measured?",
+      "startSec": 26.5,
+      "endSec": 28.12
+    },
+    {
+      "id": "intermediate-104-010",
+      "text": "Well, yes and no.",
+      "startSec": 28.26,
+      "endSec": 29.6
+    },
+    {
+      "id": "intermediate-104-011",
+      "text": "They measured the rivers, but it's hard to tell where they begin.",
+      "startSec": 29.62,
+      "endSec": 33.1
+    },
+    {
+      "id": "intermediate-104-012",
+      "text": "Oh, I see.",
+      "startSec": 33.82,
+      "endSec": 34.8
+    },
+    {
+      "id": "intermediate-104-013",
+      "text": "Tell me then, who's the tallest basketball player?",
+      "startSec": 35.28,
+      "endSec": 38.56
+    },
+    {
+      "id": "intermediate-104-014",
+      "text": "I don't know.",
+      "startSec": 38.74,
+      "endSec": 39.48
+    },
+    {
+      "id": "intermediate-104-015",
+      "text": "Ha!",
+      "startSec": 40.28,
+      "endSec": 40.62
+    },
+    {
+      "id": "intermediate-104-016",
+      "text": "It's Michael Jordan.",
+      "startSec": 40.9,
+      "endSec": 41.98
+    },
+    {
+      "id": "intermediate-104-017",
+      "text": "He's the greatest.",
+      "startSec": 42.1,
+      "endSec": 43.12
+    },
+    {
+      "id": "intermediate-104-018",
+      "text": "He may be the greatest, but he certainly isn't the tallest.",
+      "startSec": 43.36,
+      "endSec": 47.04
+    },
+    {
+      "id": "intermediate-104-019",
+      "text": "Okay.",
+      "startSec": 47.72,
+      "endSec": 48.32
+    },
+    {
+      "id": "intermediate-104-020",
+      "text": "Who cares anyway?",
+      "startSec": 48.58,
+      "endSec": 49.72
+    },
+    {
+      "id": "intermediate-104-021",
+      "text": "Then stop asking me all these stupid questions!",
+      "startSec": 49.76,
+      "endSec": 52.5
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "58b97328b4d60c9b95af5f136b7d726e5cf3841904160cbdf26543bcae189c6c",
+    "automaticChecksOnly": true
+  }
+}

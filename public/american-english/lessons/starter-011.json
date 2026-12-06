@@ -1,0 +1,137 @@
+{
+  "id": "starter-011",
+  "title": "入门 11 · Telephone Conversation III（电话会话（三））",
+  "category": "starter",
+  "lesson": 11,
+  "audioUrl": "/american-english/starter-011.mp3",
+  "duration": 47.203,
+  "content": "Lesson 11,\nTelephone Conversation 3,\nPart A.\nHello, room service.\nThis is room 369.\nI'd like to order some food, please.\nI'm sorry, but the kitchen's closed.\nWhat do you have?\nWe have only sandwiches and drinks.\nThat'll be fine.\nI'm starving.\nPart B.\nHello, front desk.\nCan I help you?\nCan you give me a morning call, please?\nSure.\nWhat time do you want to get up?\nPlease call me at 6 am.\nNo problem.\nThank you.",
+  "cues": [
+    {
+      "id": "starter-011-001",
+      "text": "Lesson 11,",
+      "startSec": 1.62,
+      "endSec": 2.7
+    },
+    {
+      "id": "starter-011-002",
+      "text": "Telephone Conversation 3,",
+      "startSec": 3.16,
+      "endSec": 5.34
+    },
+    {
+      "id": "starter-011-003",
+      "text": "Part A.",
+      "startSec": 5.78,
+      "endSec": 7.18
+    },
+    {
+      "id": "starter-011-004",
+      "text": "Hello, room service.",
+      "startSec": 9.26,
+      "endSec": 10.86
+    },
+    {
+      "id": "starter-011-005",
+      "text": "This is room 369.",
+      "startSec": 11.22,
+      "endSec": 13.02
+    },
+    {
+      "id": "starter-011-006",
+      "text": "I'd like to order some food, please.",
+      "startSec": 13.5,
+      "endSec": 15.66
+    },
+    {
+      "id": "starter-011-007",
+      "text": "I'm sorry, but the kitchen's closed.",
+      "startSec": 16.02,
+      "endSec": 18.34
+    },
+    {
+      "id": "starter-011-008",
+      "text": "What do you have?",
+      "startSec": 18.78,
+      "endSec": 19.78
+    },
+    {
+      "id": "starter-011-009",
+      "text": "We have only sandwiches and drinks.",
+      "startSec": 20.32,
+      "endSec": 23.2
+    },
+    {
+      "id": "starter-011-010",
+      "text": "That'll be fine.",
+      "startSec": 23.48,
+      "endSec": 24.42
+    },
+    {
+      "id": "starter-011-011",
+      "text": "I'm starving.",
+      "startSec": 24.6,
+      "endSec": 25.68
+    },
+    {
+      "id": "starter-011-012",
+      "text": "Part B.",
+      "startSec": 27.52,
+      "endSec": 28.84
+    },
+    {
+      "id": "starter-011-013",
+      "text": "Hello, front desk.",
+      "startSec": 31.1,
+      "endSec": 32.62
+    },
+    {
+      "id": "starter-011-014",
+      "text": "Can I help you?",
+      "startSec": 32.88,
+      "endSec": 33.705
+    },
+    {
+      "id": "starter-011-015",
+      "text": "Can you give me a morning call, please?",
+      "startSec": 33.705,
+      "endSec": 36.49
+    },
+    {
+      "id": "starter-011-016",
+      "text": "Sure.",
+      "startSec": 37.02,
+      "endSec": 37.58
+    },
+    {
+      "id": "starter-011-017",
+      "text": "What time do you want to get up?",
+      "startSec": 37.78,
+      "endSec": 39.94
+    },
+    {
+      "id": "starter-011-018",
+      "text": "Please call me at 6 am.",
+      "startSec": 40.4,
+      "endSec": 42.78
+    },
+    {
+      "id": "starter-011-019",
+      "text": "No problem.",
+      "startSec": 43.06,
+      "endSec": 44.16
+    },
+    {
+      "id": "starter-011-020",
+      "text": "Thank you.",
+      "startSec": 44.4,
+      "endSec": 45.04
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "136923fe1b96192b92d2f6fb80b5671d22c742962ce1399f0aa7aa27af0886cf",
+    "automaticChecksOnly": true
+  }
+}

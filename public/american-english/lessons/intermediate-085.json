@@ -1,0 +1,59 @@
+{
+  "id": "intermediate-085",
+  "title": "中级 85 · Beauty Is Only Skin-deep（美色是肤浅的）",
+  "category": "intermediate",
+  "lesson": 85,
+  "audioUrl": "/american-english/intermediate-085.mp3",
+  "duration": 45.218,
+  "content": "LESSON 85 BEAUTY IS ONLY SKIN DEEP It is natural for people to be attracted to beautiful things.\nIt follows, therefore, that most women desire nothing but to look beautiful.\nThat is why they cannot help but spend vast sums of money on cosmetics and fashionable clothing.\nThey are interested in nothing but their looks.\nHowever, they should be reminded that beauty is only skin deep.\nInstead,\nthey should pay more attention to their character, because when you have character, you have class, and that is what gives one inner beauty.",
+  "cues": [
+    {
+      "id": "intermediate-085-001",
+      "text": "LESSON 85 BEAUTY IS ONLY SKIN DEEP It is natural for people to be attracted to beautiful things.",
+      "startSec": 3.72,
+      "endSec": 12.42
+    },
+    {
+      "id": "intermediate-085-002",
+      "text": "It follows, therefore, that most women desire nothing but to look beautiful.",
+      "startSec": 13.02,
+      "endSec": 17.84
+    },
+    {
+      "id": "intermediate-085-003",
+      "text": "That is why they cannot help but spend vast sums of money on cosmetics and fashionable clothing.",
+      "startSec": 18.5,
+      "endSec": 24.5
+    },
+    {
+      "id": "intermediate-085-004",
+      "text": "They are interested in nothing but their looks.",
+      "startSec": 25.08,
+      "endSec": 27.38
+    },
+    {
+      "id": "intermediate-085-005",
+      "text": "However, they should be reminded that beauty is only skin deep.",
+      "startSec": 27.94,
+      "endSec": 31.99
+    },
+    {
+      "id": "intermediate-085-006",
+      "text": "Instead,",
+      "startSec": 31.99,
+      "endSec": 33.3
+    },
+    {
+      "id": "intermediate-085-007",
+      "text": "they should pay more attention to their character, because when you have character, you have class, and that is what gives one inner beauty.",
+      "startSec": 33.88,
+      "endSec": 42.58
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "fb87864782327039fd629906133fb867d8109f0ec26e9d8af95b0f14a8e3d16c",
+    "automaticChecksOnly": true
+  }
+}

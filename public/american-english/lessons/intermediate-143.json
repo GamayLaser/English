@@ -1,0 +1,83 @@
+{
+  "id": "intermediate-143",
+  "title": "中级 143 · How to Improve Your Writing Skills（如何提高你的写作技巧）",
+  "category": "intermediate",
+  "lesson": 143,
+  "audioUrl": "/american-english/intermediate-143.mp3",
+  "duration": 52.715,
+  "content": "LESSON 143 HOW TO IMPROVE YOUR WRITING SKILLS By the time you reach this page, you will have studied 142 lessons of this book.\nYou will have learned many new words, idioms, sentence structures, and quite a bit of grammar.\nYou will have come to a stage where you might be asking yourself, How much have I improved?\nIf at all?\nWhy not give yourself a simple test?\nRead a short text.\nRead it carefully.\nThen try to rewrite what you have just read in your own words.\nAfter that, compare what you have written to the text.\nThis is called paraphrasing.\nIn fact, it is a good way to improve your writing skills.",
+  "cues": [
+    {
+      "id": "intermediate-143-001",
+      "text": "LESSON 143 HOW TO IMPROVE YOUR WRITING SKILLS By the time you reach this page, you will have studied 142 lessons of this book.",
+      "startSec": 3.3,
+      "endSec": 13.94
+    },
+    {
+      "id": "intermediate-143-002",
+      "text": "You will have learned many new words, idioms, sentence structures, and quite a bit of grammar.",
+      "startSec": 14.6,
+      "endSec": 20.82
+    },
+    {
+      "id": "intermediate-143-003",
+      "text": "You will have come to a stage where you might be asking yourself, How much have I improved?",
+      "startSec": 21.62,
+      "endSec": 27.58
+    },
+    {
+      "id": "intermediate-143-004",
+      "text": "If at all?",
+      "startSec": 27.96,
+      "endSec": 28.68
+    },
+    {
+      "id": "intermediate-143-005",
+      "text": "Why not give yourself a simple test?",
+      "startSec": 29.52,
+      "endSec": 32.02
+    },
+    {
+      "id": "intermediate-143-006",
+      "text": "Read a short text.",
+      "startSec": 32.6,
+      "endSec": 33.9
+    },
+    {
+      "id": "intermediate-143-007",
+      "text": "Read it carefully.",
+      "startSec": 34.46,
+      "endSec": 35.68
+    },
+    {
+      "id": "intermediate-143-008",
+      "text": "Then try to rewrite what you have just read in your own words.",
+      "startSec": 36.2,
+      "endSec": 41.76
+    },
+    {
+      "id": "intermediate-143-009",
+      "text": "After that, compare what you have written to the text.",
+      "startSec": 42.42,
+      "endSec": 45.98
+    },
+    {
+      "id": "intermediate-143-010",
+      "text": "This is called paraphrasing.",
+      "startSec": 46.38,
+      "endSec": 48.3
+    },
+    {
+      "id": "intermediate-143-011",
+      "text": "In fact, it is a good way to improve your writing skills.",
+      "startSec": 48.72,
+      "endSec": 52.64
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "93808c1550cfa203094d617ee9707c5b7b3a4eebc3c35346066e8d5d108491cd",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "beginner-023",
+  "title": "初级 23 · The Book Is Mine（这本书是我的）",
+  "category": "beginner",
+  "lesson": 23,
+  "audioUrl": "/american-english/beginner-023.mp3",
+  "duration": 32.287,
+  "content": "Lesson 23.\nThe book is mine.\nThis is my English book.\nIt belongs to me.\nIt is mine.\nThat is your English book.\nIt belongs to you.\nIt is yours.\nThose books aren't ours.\nThey belong to those boys over there.\nThey are theirs.\nWhy do we all have different books?\nBecause we belong to different classes.",
+  "cues": [
+    {
+      "id": "beginner-023-001",
+      "text": "Lesson 23.",
+      "startSec": 0.91,
+      "endSec": 2.65
+    },
+    {
+      "id": "beginner-023-002",
+      "text": "The book is mine.",
+      "startSec": 3.18,
+      "endSec": 4.72
+    },
+    {
+      "id": "beginner-023-003",
+      "text": "This is my English book.",
+      "startSec": 5.74,
+      "endSec": 7.54
+    },
+    {
+      "id": "beginner-023-004",
+      "text": "It belongs to me.",
+      "startSec": 7.86,
+      "endSec": 9.06
+    },
+    {
+      "id": "beginner-023-005",
+      "text": "It is mine.",
+      "startSec": 9.76,
+      "endSec": 10.68
+    },
+    {
+      "id": "beginner-023-006",
+      "text": "That is your English book.",
+      "startSec": 11.42,
+      "endSec": 13.08
+    },
+    {
+      "id": "beginner-023-007",
+      "text": "It belongs to you.",
+      "startSec": 13.72,
+      "endSec": 14.92
+    },
+    {
+      "id": "beginner-023-008",
+      "text": "It is yours.",
+      "startSec": 16.08,
+      "endSec": 16.9
+    },
+    {
+      "id": "beginner-023-009",
+      "text": "Those books aren't ours.",
+      "startSec": 17.8,
+      "endSec": 19.52
+    },
+    {
+      "id": "beginner-023-010",
+      "text": "They belong to those boys over there.",
+      "startSec": 20.02,
+      "endSec": 22.26
+    },
+    {
+      "id": "beginner-023-011",
+      "text": "They are theirs.",
+      "startSec": 23.04,
+      "endSec": 24.1
+    },
+    {
+      "id": "beginner-023-012",
+      "text": "Why do we all have different books?",
+      "startSec": 25.12,
+      "endSec": 27.12
+    },
+    {
+      "id": "beginner-023-013",
+      "text": "Because we belong to different classes.",
+      "startSec": 27.66,
+      "endSec": 30.1
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "52a3a34159c1535ff107be255a0e54d322607c0fd293e90a412a90cea31c0963",
+    "automaticChecksOnly": true
+  }
+}

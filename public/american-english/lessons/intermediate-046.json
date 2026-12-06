@@ -1,0 +1,119 @@
+{
+  "id": "intermediate-046",
+  "title": "中级 46 · Anything for a Kiss（为了吻不惜一切）",
+  "category": "intermediate",
+  "lesson": 46,
+  "audioUrl": "/american-english/intermediate-046.mp3",
+  "duration": 48.483,
+  "content": "Lesson 46.\nAnything for a kiss.\nMartin and Sally have just watched Thai boxing.\nHow did you like the fight, Sally?\nI found it not only too violent, but also very brutal.\nYou're right.\nIt's amazing how the fighters can take not only the punching, but all the kicking as well.\nI wouldn't be able to handle it.\nOh, don't be so modest, Martin.\nNo, really.\nI wouldn't fight one of those tough guys for all the money in the world.\nWould you do it for a kiss?\nThat's a different story.\nSure, I will.\nBut you've got to pay in advance.\nNo, please don't.\nI was only kidding.",
+  "cues": [
+    {
+      "id": "intermediate-046-001",
+      "text": "Lesson 46.",
+      "startSec": 3.3,
+      "endSec": 4.52
+    },
+    {
+      "id": "intermediate-046-002",
+      "text": "Anything for a kiss.",
+      "startSec": 5.22,
+      "endSec": 6.68
+    },
+    {
+      "id": "intermediate-046-003",
+      "text": "Martin and Sally have just watched Thai boxing.",
+      "startSec": 7.9,
+      "endSec": 11.0
+    },
+    {
+      "id": "intermediate-046-004",
+      "text": "How did you like the fight, Sally?",
+      "startSec": 11.9,
+      "endSec": 13.51
+    },
+    {
+      "id": "intermediate-046-005",
+      "text": "I found it not only too violent, but also very brutal.",
+      "startSec": 13.51,
+      "endSec": 18.28
+    },
+    {
+      "id": "intermediate-046-006",
+      "text": "You're right.",
+      "startSec": 18.6,
+      "endSec": 19.48
+    },
+    {
+      "id": "intermediate-046-007",
+      "text": "It's amazing how the fighters can take not only the punching, but all the kicking as well.",
+      "startSec": 19.98,
+      "endSec": 24.66
+    },
+    {
+      "id": "intermediate-046-008",
+      "text": "I wouldn't be able to handle it.",
+      "startSec": 24.66,
+      "endSec": 26.62
+    },
+    {
+      "id": "intermediate-046-009",
+      "text": "Oh, don't be so modest, Martin.",
+      "startSec": 26.9,
+      "endSec": 28.65
+    },
+    {
+      "id": "intermediate-046-010",
+      "text": "No, really.",
+      "startSec": 28.65,
+      "endSec": 30.0
+    },
+    {
+      "id": "intermediate-046-011",
+      "text": "I wouldn't fight one of those tough guys for all the money in the world.",
+      "startSec": 30.26,
+      "endSec": 33.64
+    },
+    {
+      "id": "intermediate-046-012",
+      "text": "Would you do it for a kiss?",
+      "startSec": 33.92,
+      "endSec": 35.62
+    },
+    {
+      "id": "intermediate-046-013",
+      "text": "That's a different story.",
+      "startSec": 36.04,
+      "endSec": 37.26
+    },
+    {
+      "id": "intermediate-046-014",
+      "text": "Sure, I will.",
+      "startSec": 37.58,
+      "endSec": 38.46
+    },
+    {
+      "id": "intermediate-046-015",
+      "text": "But you've got to pay in advance.",
+      "startSec": 39.12,
+      "endSec": 41.54
+    },
+    {
+      "id": "intermediate-046-016",
+      "text": "No, please don't.",
+      "startSec": 43.02,
+      "endSec": 44.58
+    },
+    {
+      "id": "intermediate-046-017",
+      "text": "I was only kidding.",
+      "startSec": 44.78,
+      "endSec": 46.16
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "bc48a5f5faf88b32c77b94476afe69c7ee129d1dd74215da0a3cdc12338e5156",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "beginner-037",
+  "title": "初级 37 · A Wonderful Time（美好时光）",
+  "category": "beginner",
+  "lesson": 37,
+  "audioUrl": "/american-english/beginner-037.mp3",
+  "duration": 31.634,
+  "content": "Lesson 37.\nA Wonderful Time My girlfriend and I had a wonderful time last night.\nFirst, I took her to a cozy restaurant for dinner.\nThen, we went to a concert.\nFinally, we had some coffee at a nearby cafe.\nJust before we parted, she gave me a good night kiss.\nAt that moment, I was on top of the world, and now I'm in love.",
+  "cues": [
+    {
+      "id": "beginner-037-001",
+      "text": "Lesson 37.",
+      "startSec": 0.8,
+      "endSec": 2.14
+    },
+    {
+      "id": "beginner-037-002",
+      "text": "A Wonderful Time My girlfriend and I had a wonderful time last night.",
+      "startSec": 2.5,
+      "endSec": 8.18
+    },
+    {
+      "id": "beginner-037-003",
+      "text": "First, I took her to a cozy restaurant for dinner.",
+      "startSec": 8.92,
+      "endSec": 12.3
+    },
+    {
+      "id": "beginner-037-004",
+      "text": "Then, we went to a concert.",
+      "startSec": 13.02,
+      "endSec": 15.0
+    },
+    {
+      "id": "beginner-037-005",
+      "text": "Finally, we had some coffee at a nearby cafe.",
+      "startSec": 15.8,
+      "endSec": 19.3
+    },
+    {
+      "id": "beginner-037-006",
+      "text": "Just before we parted, she gave me a good night kiss.",
+      "startSec": 20.2,
+      "endSec": 23.68
+    },
+    {
+      "id": "beginner-037-007",
+      "text": "At that moment, I was on top of the world, and now I'm in love.",
+      "startSec": 24.44,
+      "endSec": 29.56
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "dbb3ee5479f50a70be3de447ba83995990e14ae57ba892c453985e041023cba9",
+    "automaticChecksOnly": true
+  }
+}

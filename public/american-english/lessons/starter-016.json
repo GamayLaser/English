@@ -1,0 +1,149 @@
+{
+  "id": "starter-016",
+  "title": "入门 16 · At the Shoe Store（在鞋店）",
+  "category": "starter",
+  "lesson": 16,
+  "audioUrl": "/american-english/starter-016.mp3",
+  "duration": 50.338,
+  "content": "Lesson 16.\nAt the shoe store.\nPart A.\nDo you have these shoes in size 8?\nSure.\nHere you are.\nHmm, I'm sorry, but they are too small.\nDo you have a bigger pair?\nHere, try these on.\nWow!\nThese are just right!\nPart B.\nExcuse me, can you show me some high-heeled shoes?\nSure.\nThis way, please.\nThese are too high.\nDo you have lower ones?\nHow about these?\nThey don't fit.\nDo you have smaller ones?\nI'm afraid we don't have your size.\nWhat a shame.",
+  "cues": [
+    {
+      "id": "starter-016-001",
+      "text": "Lesson 16.",
+      "startSec": 1.9,
+      "endSec": 3.16
+    },
+    {
+      "id": "starter-016-002",
+      "text": "At the shoe store.",
+      "startSec": 3.8,
+      "endSec": 5.28
+    },
+    {
+      "id": "starter-016-003",
+      "text": "Part A.",
+      "startSec": 5.74,
+      "endSec": 6.76
+    },
+    {
+      "id": "starter-016-004",
+      "text": "Do you have these shoes in size 8?",
+      "startSec": 9.2,
+      "endSec": 11.7
+    },
+    {
+      "id": "starter-016-005",
+      "text": "Sure.",
+      "startSec": 12.22,
+      "endSec": 12.82
+    },
+    {
+      "id": "starter-016-006",
+      "text": "Here you are.",
+      "startSec": 13.1,
+      "endSec": 13.98
+    },
+    {
+      "id": "starter-016-007",
+      "text": "Hmm, I'm sorry, but they are too small.",
+      "startSec": 14.36,
+      "endSec": 17.72
+    },
+    {
+      "id": "starter-016-008",
+      "text": "Do you have a bigger pair?",
+      "startSec": 17.92,
+      "endSec": 19.4
+    },
+    {
+      "id": "starter-016-009",
+      "text": "Here, try these on.",
+      "startSec": 20.16,
+      "endSec": 22.06
+    },
+    {
+      "id": "starter-016-010",
+      "text": "Wow!",
+      "startSec": 22.3,
+      "endSec": 22.86
+    },
+    {
+      "id": "starter-016-011",
+      "text": "These are just right!",
+      "startSec": 22.98,
+      "endSec": 24.72
+    },
+    {
+      "id": "starter-016-012",
+      "text": "Part B.",
+      "startSec": 27.34,
+      "endSec": 28.22
+    },
+    {
+      "id": "starter-016-013",
+      "text": "Excuse me, can you show me some high-heeled shoes?",
+      "startSec": 29.76,
+      "endSec": 33.1
+    },
+    {
+      "id": "starter-016-014",
+      "text": "Sure.",
+      "startSec": 33.5,
+      "endSec": 34.07
+    },
+    {
+      "id": "starter-016-015",
+      "text": "This way, please.",
+      "startSec": 34.07,
+      "endSec": 35.48
+    },
+    {
+      "id": "starter-016-016",
+      "text": "These are too high.",
+      "startSec": 35.72,
+      "endSec": 37.28
+    },
+    {
+      "id": "starter-016-017",
+      "text": "Do you have lower ones?",
+      "startSec": 37.44,
+      "endSec": 38.8
+    },
+    {
+      "id": "starter-016-018",
+      "text": "How about these?",
+      "startSec": 39.28,
+      "endSec": 40.48
+    },
+    {
+      "id": "starter-016-019",
+      "text": "They don't fit.",
+      "startSec": 40.8,
+      "endSec": 41.8
+    },
+    {
+      "id": "starter-016-020",
+      "text": "Do you have smaller ones?",
+      "startSec": 42.06,
+      "endSec": 43.84
+    },
+    {
+      "id": "starter-016-021",
+      "text": "I'm afraid we don't have your size.",
+      "startSec": 44.2,
+      "endSec": 46.58
+    },
+    {
+      "id": "starter-016-022",
+      "text": "What a shame.",
+      "startSec": 46.82,
+      "endSec": 47.88
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "14c4e7e513eb8992d5dde7b724187b5b4bcb82df8f74916c9e962856988089cb",
+    "automaticChecksOnly": true
+  }
+}

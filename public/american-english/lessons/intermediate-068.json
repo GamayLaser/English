@@ -1,0 +1,107 @@
+{
+  "id": "intermediate-068",
+  "title": "中级 68 · Don't Judge a Book by Its Cover（勿以貌取人（谚语））",
+  "category": "intermediate",
+  "lesson": 68,
+  "audioUrl": "/american-english/intermediate-068.mp3",
+  "duration": 46.289,
+  "content": "Lesson 68.\nDon't judge a book by its cover.\nLily is talking to her singer friend, Chad.\nChad, what a lucky guy you are.\nWhat do you mean?\nWell, you've got everything a person could ask for.\nA lovely family, money, and fame.\nNothing's as wonderful as it seems.\nBut such a successful man as you must surely be happy.\nNot really.\nI'm so busy that I don't live a normal life.\nAnyway, I wouldn't mind being in your shoes.\nAnd I would love to be able to live as simple a life as you do.\nI guess you should never judge a book by its cover.\nHow right you are.",
+  "cues": [
+    {
+      "id": "intermediate-068-001",
+      "text": "Lesson 68.",
+      "startSec": 3.66,
+      "endSec": 5.02
+    },
+    {
+      "id": "intermediate-068-002",
+      "text": "Don't judge a book by its cover.",
+      "startSec": 5.22,
+      "endSec": 7.34
+    },
+    {
+      "id": "intermediate-068-003",
+      "text": "Lily is talking to her singer friend, Chad.",
+      "startSec": 8.4,
+      "endSec": 11.38
+    },
+    {
+      "id": "intermediate-068-004",
+      "text": "Chad, what a lucky guy you are.",
+      "startSec": 12.68,
+      "endSec": 15.32
+    },
+    {
+      "id": "intermediate-068-005",
+      "text": "What do you mean?",
+      "startSec": 15.78,
+      "endSec": 16.7
+    },
+    {
+      "id": "intermediate-068-006",
+      "text": "Well, you've got everything a person could ask for.",
+      "startSec": 16.92,
+      "endSec": 19.8
+    },
+    {
+      "id": "intermediate-068-007",
+      "text": "A lovely family, money, and fame.",
+      "startSec": 19.8,
+      "endSec": 22.66
+    },
+    {
+      "id": "intermediate-068-008",
+      "text": "Nothing's as wonderful as it seems.",
+      "startSec": 23.34,
+      "endSec": 25.54
+    },
+    {
+      "id": "intermediate-068-009",
+      "text": "But such a successful man as you must surely be happy.",
+      "startSec": 25.76,
+      "endSec": 29.5
+    },
+    {
+      "id": "intermediate-068-010",
+      "text": "Not really.",
+      "startSec": 29.82,
+      "endSec": 30.53
+    },
+    {
+      "id": "intermediate-068-011",
+      "text": "I'm so busy that I don't live a normal life.",
+      "startSec": 30.53,
+      "endSec": 33.46
+    },
+    {
+      "id": "intermediate-068-012",
+      "text": "Anyway, I wouldn't mind being in your shoes.",
+      "startSec": 33.46,
+      "endSec": 36.84
+    },
+    {
+      "id": "intermediate-068-013",
+      "text": "And I would love to be able to live as simple a life as you do.",
+      "startSec": 37.6,
+      "endSec": 41.08
+    },
+    {
+      "id": "intermediate-068-014",
+      "text": "I guess you should never judge a book by its cover.",
+      "startSec": 41.48,
+      "endSec": 44.44
+    },
+    {
+      "id": "intermediate-068-015",
+      "text": "How right you are.",
+      "startSec": 44.78,
+      "endSec": 46.12
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "55ea8543d8899b33dad15c59e0cf43cc80a05118e52191db02b01829afd082f4",
+    "automaticChecksOnly": true
+  }
+}

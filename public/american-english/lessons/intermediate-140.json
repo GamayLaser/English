@@ -1,0 +1,107 @@
+{
+  "id": "intermediate-140",
+  "title": "中级 140 · Going Bananas in Bangkok（曼谷也疯狂）",
+  "category": "intermediate",
+  "lesson": 140,
+  "audioUrl": "/american-english/intermediate-140.mp3",
+  "duration": 48.274,
+  "content": "Lesson 140, going bananas in Bangkok.\nGary and Carrie are driving in the streets of Bangkok.\nHey Gary, take a look at that cop, he's gone bananas.\nNo he hasn't.\nHe's dancing and directing traffic at the same time.\nHow ridiculous, he's causing a traffic jam.\nBecause everyone's looking at him, the traffic is almost at a standstill.\nThat's not his fault.\nThe traffic almost always moves at a crawl anyway.\nIn that case, I'm going to join him.\nHey, come back Carrie.\nDon't do that.\nThis is fun.\nLook, other people are joining us.\nWhat a mess.",
+  "cues": [
+    {
+      "id": "intermediate-140-001",
+      "text": "Lesson 140, going bananas in Bangkok.",
+      "startSec": 4.26,
+      "endSec": 7.9
+    },
+    {
+      "id": "intermediate-140-002",
+      "text": "Gary and Carrie are driving in the streets of Bangkok.",
+      "startSec": 9.6,
+      "endSec": 13.16
+    },
+    {
+      "id": "intermediate-140-003",
+      "text": "Hey Gary, take a look at that cop, he's gone bananas.",
+      "startSec": 14.4,
+      "endSec": 18.14
+    },
+    {
+      "id": "intermediate-140-004",
+      "text": "No he hasn't.",
+      "startSec": 18.68,
+      "endSec": 19.78
+    },
+    {
+      "id": "intermediate-140-005",
+      "text": "He's dancing and directing traffic at the same time.",
+      "startSec": 20.14,
+      "endSec": 23.32
+    },
+    {
+      "id": "intermediate-140-006",
+      "text": "How ridiculous, he's causing a traffic jam.",
+      "startSec": 23.48,
+      "endSec": 26.48
+    },
+    {
+      "id": "intermediate-140-007",
+      "text": "Because everyone's looking at him, the traffic is almost at a standstill.",
+      "startSec": 26.78,
+      "endSec": 31.1
+    },
+    {
+      "id": "intermediate-140-008",
+      "text": "That's not his fault.",
+      "startSec": 31.1,
+      "endSec": 33.1
+    },
+    {
+      "id": "intermediate-140-009",
+      "text": "The traffic almost always moves at a crawl anyway.",
+      "startSec": 33.3,
+      "endSec": 37.1
+    },
+    {
+      "id": "intermediate-140-010",
+      "text": "In that case, I'm going to join him.",
+      "startSec": 37.48,
+      "endSec": 39.8
+    },
+    {
+      "id": "intermediate-140-011",
+      "text": "Hey, come back Carrie.",
+      "startSec": 40.5,
+      "endSec": 42.06
+    },
+    {
+      "id": "intermediate-140-012",
+      "text": "Don't do that.",
+      "startSec": 42.1,
+      "endSec": 43.08
+    },
+    {
+      "id": "intermediate-140-013",
+      "text": "This is fun.",
+      "startSec": 43.48,
+      "endSec": 44.29
+    },
+    {
+      "id": "intermediate-140-014",
+      "text": "Look, other people are joining us.",
+      "startSec": 44.29,
+      "endSec": 46.34
+    },
+    {
+      "id": "intermediate-140-015",
+      "text": "What a mess.",
+      "startSec": 46.9,
+      "endSec": 47.86
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "e7b4a6144953101de1c63994819aa64ee56d763012137720c308e81eb0620318",
+    "automaticChecksOnly": true
+  }
+}

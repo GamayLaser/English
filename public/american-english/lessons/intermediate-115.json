@@ -1,0 +1,77 @@
+{
+  "id": "intermediate-115",
+  "title": "中级 115 · A Very Special Juice（琼浆玉液）",
+  "category": "intermediate",
+  "lesson": 115,
+  "audioUrl": "/american-english/intermediate-115.mp3",
+  "duration": 56.346,
+  "content": "Lesson 115 a very special juice a\nVery special juice and the golden fountain are the titles of two books They have sold hundreds of thousands of copies.\nCan you guess what they are about?\nThey are guys to urine therapy.\nDon't laugh urine is big business these days There's an annual market of 500 million US dollars for products made from urine It's a great aftershave, says one consumer.\nIt's even used in many skin creams and perfumes.\nBesides, it is widely used as a kind of medicine.\nBelieve it or not, a lady in America says she drinks a glass of urine a day.\nAt this point, you must excuse me.\nI have to go to the restroom.",
+  "cues": [
+    {
+      "id": "intermediate-115-001",
+      "text": "Lesson 115 a very special juice a",
+      "startSec": 3.84,
+      "endSec": 7.98
+    },
+    {
+      "id": "intermediate-115-002",
+      "text": "Very special juice and the golden fountain are the titles of two books They have sold hundreds of thousands of copies.",
+      "startSec": 9.74,
+      "endSec": 17.92
+    },
+    {
+      "id": "intermediate-115-003",
+      "text": "Can you guess what they are about?",
+      "startSec": 18.32,
+      "endSec": 20.16
+    },
+    {
+      "id": "intermediate-115-004",
+      "text": "They are guys to urine therapy.",
+      "startSec": 20.66,
+      "endSec": 22.66
+    },
+    {
+      "id": "intermediate-115-005",
+      "text": "Don't laugh urine is big business these days There's an annual market of 500 million US dollars for products made from urine It's a great aftershave, says one consumer.",
+      "startSec": 23.02,
+      "endSec": 35.82
+    },
+    {
+      "id": "intermediate-115-006",
+      "text": "It's even used in many skin creams and perfumes.",
+      "startSec": 36.26,
+      "endSec": 39.4
+    },
+    {
+      "id": "intermediate-115-007",
+      "text": "Besides, it is widely used as a kind of medicine.",
+      "startSec": 39.78,
+      "endSec": 43.22
+    },
+    {
+      "id": "intermediate-115-008",
+      "text": "Believe it or not, a lady in America says she drinks a glass of urine a day.",
+      "startSec": 43.64,
+      "endSec": 48.82
+    },
+    {
+      "id": "intermediate-115-009",
+      "text": "At this point, you must excuse me.",
+      "startSec": 49.42,
+      "endSec": 51.81
+    },
+    {
+      "id": "intermediate-115-010",
+      "text": "I have to go to the restroom.",
+      "startSec": 51.81,
+      "endSec": 54.0
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "aa65296aaa38b0d658109064b08f1633f3a6c6eab4538dfa11b2ff084a27e706",
+    "automaticChecksOnly": true
+  }
+}

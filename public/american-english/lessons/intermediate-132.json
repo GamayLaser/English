@@ -1,0 +1,167 @@
+{
+  "id": "intermediate-132",
+  "title": "中级 132 · What's in the Bag?（袋子里装了什么?）",
+  "category": "intermediate",
+  "lesson": 132,
+  "audioUrl": "/american-english/intermediate-132.mp3",
+  "duration": 60.421,
+  "content": "Lesson 132.\nWhat's in the bag?\nMr. White is at the lost and found.\nHe's talking to one of the clerks there.\nExcuse me.\nI couldn't find my luggage at the carousel.\nOkay.\nCome with me please.\nSee if you can find it in this room.\nHmm.\nIt doesn't seem to be here.\nIn that case, do you have your baggage check stub with you?\nYes.\nHere you are.\nOkay.\nI'm afraid you'll have to fill out this form.\nOkay.\nHey, wait a minute.\nHow can I remember every item I have in the bag?\nWhy not?\nIt's your luggage, isn't it?\nYou should know what's in it.\nCan you tell me everything you have in your pockets right now?\nUh, um... okay, Smart Alec.\nJust write down what you can remember.",
+  "cues": [
+    {
+      "id": "intermediate-132-001",
+      "text": "Lesson 132.",
+      "startSec": 3.6,
+      "endSec": 5.78
+    },
+    {
+      "id": "intermediate-132-002",
+      "text": "What's in the bag?",
+      "startSec": 6.5,
+      "endSec": 7.68
+    },
+    {
+      "id": "intermediate-132-003",
+      "text": "Mr. White is at the lost and found.",
+      "startSec": 8.9,
+      "endSec": 11.22
+    },
+    {
+      "id": "intermediate-132-004",
+      "text": "He's talking to one of the clerks there.",
+      "startSec": 11.56,
+      "endSec": 13.68
+    },
+    {
+      "id": "intermediate-132-005",
+      "text": "Excuse me.",
+      "startSec": 14.48,
+      "endSec": 15.22
+    },
+    {
+      "id": "intermediate-132-006",
+      "text": "I couldn't find my luggage at the carousel.",
+      "startSec": 15.58,
+      "endSec": 18.12
+    },
+    {
+      "id": "intermediate-132-007",
+      "text": "Okay.",
+      "startSec": 18.4,
+      "endSec": 19.0
+    },
+    {
+      "id": "intermediate-132-008",
+      "text": "Come with me please.",
+      "startSec": 19.18,
+      "endSec": 20.3
+    },
+    {
+      "id": "intermediate-132-009",
+      "text": "See if you can find it in this room.",
+      "startSec": 20.74,
+      "endSec": 22.78
+    },
+    {
+      "id": "intermediate-132-010",
+      "text": "Hmm.",
+      "startSec": 23.02,
+      "endSec": 24.46
+    },
+    {
+      "id": "intermediate-132-011",
+      "text": "It doesn't seem to be here.",
+      "startSec": 24.66,
+      "endSec": 26.06
+    },
+    {
+      "id": "intermediate-132-012",
+      "text": "In that case, do you have your baggage check stub with you?",
+      "startSec": 26.44,
+      "endSec": 29.86
+    },
+    {
+      "id": "intermediate-132-013",
+      "text": "Yes.",
+      "startSec": 30.76,
+      "endSec": 31.3
+    },
+    {
+      "id": "intermediate-132-014",
+      "text": "Here you are.",
+      "startSec": 31.98,
+      "endSec": 32.72
+    },
+    {
+      "id": "intermediate-132-015",
+      "text": "Okay.",
+      "startSec": 33.08,
+      "endSec": 33.68
+    },
+    {
+      "id": "intermediate-132-016",
+      "text": "I'm afraid you'll have to fill out this form.",
+      "startSec": 34.26,
+      "endSec": 36.54
+    },
+    {
+      "id": "intermediate-132-017",
+      "text": "Okay.",
+      "startSec": 37.46,
+      "endSec": 38.2
+    },
+    {
+      "id": "intermediate-132-018",
+      "text": "Hey, wait a minute.",
+      "startSec": 39.44,
+      "endSec": 41.12
+    },
+    {
+      "id": "intermediate-132-019",
+      "text": "How can I remember every item I have in the bag?",
+      "startSec": 41.58,
+      "endSec": 44.38
+    },
+    {
+      "id": "intermediate-132-020",
+      "text": "Why not?",
+      "startSec": 44.7,
+      "endSec": 45.5
+    },
+    {
+      "id": "intermediate-132-021",
+      "text": "It's your luggage, isn't it?",
+      "startSec": 45.74,
+      "endSec": 47.36
+    },
+    {
+      "id": "intermediate-132-022",
+      "text": "You should know what's in it.",
+      "startSec": 47.62,
+      "endSec": 49.12
+    },
+    {
+      "id": "intermediate-132-023",
+      "text": "Can you tell me everything you have in your pockets right now?",
+      "startSec": 49.56,
+      "endSec": 52.56
+    },
+    {
+      "id": "intermediate-132-024",
+      "text": "Uh, um... okay, Smart Alec.",
+      "startSec": 53.42,
+      "endSec": 55.82
+    },
+    {
+      "id": "intermediate-132-025",
+      "text": "Just write down what you can remember.",
+      "startSec": 55.98,
+      "endSec": 57.82
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "31ec5fa9272d643060a11724ab641f53adaa63e084396aea51bdaa70518f13be",
+    "automaticChecksOnly": true
+  }
+}

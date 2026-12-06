@@ -1,0 +1,65 @@
+{
+  "id": "beginner-113",
+  "title": "初级 113 · Something Well Begun Is Half Done（好的开始是成功的一半）",
+  "category": "beginner",
+  "lesson": 113,
+  "audioUrl": "/american-english/beginner-113.mp3",
+  "duration": 34.142,
+  "content": "Lesson 113.\nSomething well begun is half done.\nWork is a very important part of life.\nPeople work in order to earn a living.\nA country can only make progress if its people work.\nIt is therefore important for us to be hard working.\nWhen we work, there is one golden rule we should always remember.\nSomething well begun is half done.",
+  "cues": [
+    {
+      "id": "beginner-113-001",
+      "text": "Lesson 113.",
+      "startSec": 1.38,
+      "endSec": 3.32
+    },
+    {
+      "id": "beginner-113-002",
+      "text": "Something well begun is half done.",
+      "startSec": 3.92,
+      "endSec": 6.68
+    },
+    {
+      "id": "beginner-113-003",
+      "text": "Work is a very important part of life.",
+      "startSec": 7.9,
+      "endSec": 10.74
+    },
+    {
+      "id": "beginner-113-004",
+      "text": "People work in order to earn a living.",
+      "startSec": 11.32,
+      "endSec": 13.66
+    },
+    {
+      "id": "beginner-113-005",
+      "text": "A country can only make progress if its people work.",
+      "startSec": 14.34,
+      "endSec": 18.34
+    },
+    {
+      "id": "beginner-113-006",
+      "text": "It is therefore important for us to be hard working.",
+      "startSec": 19.02,
+      "endSec": 22.72
+    },
+    {
+      "id": "beginner-113-007",
+      "text": "When we work, there is one golden rule we should always remember.",
+      "startSec": 23.22,
+      "endSec": 28.06
+    },
+    {
+      "id": "beginner-113-008",
+      "text": "Something well begun is half done.",
+      "startSec": 28.76,
+      "endSec": 31.6
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "89fb99de8dff88d792793e49c69bdd8605a7a7ba3d323378b40a4f9ddd016f77",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "intermediate-022",
+  "title": "中级 22 · Whiskey or Coffee?（威士忌还是咖啡?）",
+  "category": "intermediate",
+  "lesson": 22,
+  "audioUrl": "/american-english/intermediate-022.mp3",
+  "duration": 48.039,
+  "content": "Lesson 22.\nWhiskey or Coffee?\nJack and his Japanese friend, Nori, are on their way home from school.\nWhat a hard day I had at school.\nI feel like having a coffee or something.\nMe too.\nLet's go to Rick's coffee shop.\nThat sounds good.\nWhat kind of coffee do you like?\nI feel like having an Irish coffee.\nOkay, I'll have the same.\nWhy am I feeling tipsy?\nThere's whiskey in Irish coffee, you know.\nWhy didn't you tell me?\nBoy, it can be dangerous to have a simple cup of coffee with an American.",
+  "cues": [
+    {
+      "id": "intermediate-022-001",
+      "text": "Lesson 22.",
+      "startSec": 3.52,
+      "endSec": 4.88
+    },
+    {
+      "id": "intermediate-022-002",
+      "text": "Whiskey or Coffee?",
+      "startSec": 5.26,
+      "endSec": 6.88
+    },
+    {
+      "id": "intermediate-022-003",
+      "text": "Jack and his Japanese friend, Nori, are on their way home from school.",
+      "startSec": 8.12,
+      "endSec": 12.86
+    },
+    {
+      "id": "intermediate-022-004",
+      "text": "What a hard day I had at school.",
+      "startSec": 13.86,
+      "endSec": 16.32
+    },
+    {
+      "id": "intermediate-022-005",
+      "text": "I feel like having a coffee or something.",
+      "startSec": 16.82,
+      "endSec": 19.22
+    },
+    {
+      "id": "intermediate-022-006",
+      "text": "Me too.",
+      "startSec": 19.54,
+      "endSec": 20.4
+    },
+    {
+      "id": "intermediate-022-007",
+      "text": "Let's go to Rick's coffee shop.",
+      "startSec": 20.68,
+      "endSec": 22.54
+    },
+    {
+      "id": "intermediate-022-008",
+      "text": "That sounds good.",
+      "startSec": 22.94,
+      "endSec": 23.92
+    },
+    {
+      "id": "intermediate-022-009",
+      "text": "What kind of coffee do you like?",
+      "startSec": 24.66,
+      "endSec": 26.44
+    },
+    {
+      "id": "intermediate-022-010",
+      "text": "I feel like having an Irish coffee.",
+      "startSec": 27.26,
+      "endSec": 29.64
+    },
+    {
+      "id": "intermediate-022-011",
+      "text": "Okay, I'll have the same.",
+      "startSec": 30.02,
+      "endSec": 32.1
+    },
+    {
+      "id": "intermediate-022-012",
+      "text": "Why am I feeling tipsy?",
+      "startSec": 33.08,
+      "endSec": 35.1
+    },
+    {
+      "id": "intermediate-022-013",
+      "text": "There's whiskey in Irish coffee, you know.",
+      "startSec": 35.76,
+      "endSec": 38.1
+    },
+    {
+      "id": "intermediate-022-014",
+      "text": "Why didn't you tell me?",
+      "startSec": 38.48,
+      "endSec": 40.3
+    },
+    {
+      "id": "intermediate-022-015",
+      "text": "Boy, it can be dangerous to have a simple cup of coffee with an American.",
+      "startSec": 40.66,
+      "endSec": 45.58
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "4f1dfe4039852fc2caf320148e8459f5baca76d2b00385fe66fec87892f45901",
+    "automaticChecksOnly": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "intermediate-015",
+  "title": "中级 15 · Don't Rely on Luck!（勿心存侥幸!）",
+  "category": "intermediate",
+  "lesson": 15,
+  "audioUrl": "/american-english/intermediate-015.mp3",
+  "duration": 52.402,
+  "content": "Lesson 15,\ndon't rely on luck.\nPassing exams is every student's dream.\nFailing them is their nightmare.\nSo to realize their dreams, many students try anything.\nThey even go to fortune tellers, buy lucky charms, and follow old customs.\nIn Korea, many students bury something personal in the university they want to enter.\nThey believe that these things will act as magnets and pull them into the university.\nWhether it works or not, nobody really knows.\nAt least it does ease the students' minds about passing exams.\nRemember though, you can't always rely on luck.\nThere is no substitute for hard work.",
+  "cues": [
+    {
+      "id": "intermediate-015-001",
+      "text": "Lesson 15,",
+      "startSec": 3.34,
+      "endSec": 4.64
+    },
+    {
+      "id": "intermediate-015-002",
+      "text": "don't rely on luck.",
+      "startSec": 4.94,
+      "endSec": 6.56
+    },
+    {
+      "id": "intermediate-015-003",
+      "text": "Passing exams is every student's dream.",
+      "startSec": 7.58,
+      "endSec": 10.24
+    },
+    {
+      "id": "intermediate-015-004",
+      "text": "Failing them is their nightmare.",
+      "startSec": 10.68,
+      "endSec": 12.64
+    },
+    {
+      "id": "intermediate-015-005",
+      "text": "So to realize their dreams, many students try anything.",
+      "startSec": 13.02,
+      "endSec": 16.84
+    },
+    {
+      "id": "intermediate-015-006",
+      "text": "They even go to fortune tellers, buy lucky charms, and follow old customs.",
+      "startSec": 17.3,
+      "endSec": 22.64
+    },
+    {
+      "id": "intermediate-015-007",
+      "text": "In Korea, many students bury something personal in the university they want to enter.",
+      "startSec": 23.2,
+      "endSec": 29.0
+    },
+    {
+      "id": "intermediate-015-008",
+      "text": "They believe that these things will act as magnets and pull them into the university.",
+      "startSec": 29.54,
+      "endSec": 35.22
+    },
+    {
+      "id": "intermediate-015-009",
+      "text": "Whether it works or not, nobody really knows.",
+      "startSec": 35.66,
+      "endSec": 38.8
+    },
+    {
+      "id": "intermediate-015-010",
+      "text": "At least it does ease the students' minds about passing exams.",
+      "startSec": 39.26,
+      "endSec": 43.38
+    },
+    {
+      "id": "intermediate-015-011",
+      "text": "Remember though, you can't always rely on luck.",
+      "startSec": 43.82,
+      "endSec": 47.26
+    },
+    {
+      "id": "intermediate-015-012",
+      "text": "There is no substitute for hard work.",
+      "startSec": 47.52,
+      "endSec": 50.06
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "e531fc08ff530bd288f3be7743be3fd247c24ac953cd9e9b7407c2d2c1c4ca0f",
+    "automaticChecksOnly": true
+  }
+}

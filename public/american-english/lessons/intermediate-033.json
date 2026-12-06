@@ -1,0 +1,101 @@
+{
+  "id": "intermediate-033",
+  "title": "中级 33 · A Deadly Current（死亡暗流）",
+  "category": "intermediate",
+  "lesson": 33,
+  "audioUrl": "/american-english/intermediate-033.mp3",
+  "duration": 61.362,
+  "content": "Lesson 33,\na deadly current.\nIt is a pity that every summer a few people drown at the beach.\nIn some cases, these people were good swimmers.\nSo how did it happen?\nRiptide.\nRiptide is a strong underwater current.\nIt moves quickly away from shore and out to sea.\nIt appears suddenly and pulls its victim under and far offshore.\nTherefore, people should make it a rule never to swim too far out from the beach.\nIf you find yourself in a rip tide, don't panic, and by no means should you try to go against the tide and swim back to shore.\nYou'll tire yourself out and probably drown.\nInstead, swim parallel to the beach.\nA rip tide is very narrow, so just a few strokes in the right direction and you'll be out of danger.",
+  "cues": [
+    {
+      "id": "intermediate-033-001",
+      "text": "Lesson 33,",
+      "startSec": 3.42,
+      "endSec": 4.74
+    },
+    {
+      "id": "intermediate-033-002",
+      "text": "a deadly current.",
+      "startSec": 5.18,
+      "endSec": 6.46
+    },
+    {
+      "id": "intermediate-033-003",
+      "text": "It is a pity that every summer a few people drown at the beach.",
+      "startSec": 7.76,
+      "endSec": 12.18
+    },
+    {
+      "id": "intermediate-033-004",
+      "text": "In some cases, these people were good swimmers.",
+      "startSec": 12.54,
+      "endSec": 15.64
+    },
+    {
+      "id": "intermediate-033-005",
+      "text": "So how did it happen?",
+      "startSec": 16.06,
+      "endSec": 17.42
+    },
+    {
+      "id": "intermediate-033-006",
+      "text": "Riptide.",
+      "startSec": 17.98,
+      "endSec": 18.9
+    },
+    {
+      "id": "intermediate-033-007",
+      "text": "Riptide is a strong underwater current.",
+      "startSec": 19.52,
+      "endSec": 22.22
+    },
+    {
+      "id": "intermediate-033-008",
+      "text": "It moves quickly away from shore and out to sea.",
+      "startSec": 22.54,
+      "endSec": 25.62
+    },
+    {
+      "id": "intermediate-033-009",
+      "text": "It appears suddenly and pulls its victim under and far offshore.",
+      "startSec": 26.1,
+      "endSec": 30.36
+    },
+    {
+      "id": "intermediate-033-010",
+      "text": "Therefore, people should make it a rule never to swim too far out from the beach.",
+      "startSec": 31.04,
+      "endSec": 36.5
+    },
+    {
+      "id": "intermediate-033-011",
+      "text": "If you find yourself in a rip tide, don't panic, and by no means should you try to go against the tide and swim back to shore.",
+      "startSec": 37.08,
+      "endSec": 45.4
+    },
+    {
+      "id": "intermediate-033-012",
+      "text": "You'll tire yourself out and probably drown.",
+      "startSec": 45.78,
+      "endSec": 48.9
+    },
+    {
+      "id": "intermediate-033-013",
+      "text": "Instead, swim parallel to the beach.",
+      "startSec": 49.4,
+      "endSec": 52.18
+    },
+    {
+      "id": "intermediate-033-014",
+      "text": "A rip tide is very narrow, so just a few strokes in the right direction and you'll be out of danger.",
+      "startSec": 52.64,
+      "endSec": 59.12
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "2daa775796e6b880847c1c00ecb133b0fbd99e2296afa00fcbb67d4f2b2d85c2",
+    "automaticChecksOnly": true
+  }
+}

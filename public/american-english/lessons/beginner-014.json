@@ -1,0 +1,65 @@
+{
+  "id": "beginner-014",
+  "title": "初级 14 · Why Are You Smiling?（你为什么在微笑？）",
+  "category": "beginner",
+  "lesson": 14,
+  "audioUrl": "/american-english/beginner-014.mp3",
+  "duration": 21.629,
+  "content": "Lesson 14.\nWhy are you smiling?\nWhy are you smiling?\nI'm thinking about school.\nWhy does that make you smile?\nBecause there is no school tomorrow.\nOh, I see.\nNow you're smiling, too.",
+  "cues": [
+    {
+      "id": "beginner-014-001",
+      "text": "Lesson 14.",
+      "startSec": 1.44,
+      "endSec": 2.7
+    },
+    {
+      "id": "beginner-014-002",
+      "text": "Why are you smiling?",
+      "startSec": 3.28,
+      "endSec": 4.72
+    },
+    {
+      "id": "beginner-014-003",
+      "text": "Why are you smiling?",
+      "startSec": 6.28,
+      "endSec": 7.62
+    },
+    {
+      "id": "beginner-014-004",
+      "text": "I'm thinking about school.",
+      "startSec": 8.5,
+      "endSec": 10.1
+    },
+    {
+      "id": "beginner-014-005",
+      "text": "Why does that make you smile?",
+      "startSec": 10.62,
+      "endSec": 12.6
+    },
+    {
+      "id": "beginner-014-006",
+      "text": "Because there is no school tomorrow.",
+      "startSec": 12.96,
+      "endSec": 15.68
+    },
+    {
+      "id": "beginner-014-007",
+      "text": "Oh, I see.",
+      "startSec": 16.14,
+      "endSec": 17.24
+    },
+    {
+      "id": "beginner-014-008",
+      "text": "Now you're smiling, too.",
+      "startSec": 17.66,
+      "endSec": 19.38
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "b714e9b71253a54bbce55f5988bf8ef5ea82826c0f56d6a7150c02137df57e28",
+    "automaticChecksOnly": true
+  }
+}

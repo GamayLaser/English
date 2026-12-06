@@ -1,0 +1,137 @@
+{
+  "id": "starter-004",
+  "title": "入门 4 · Introductions（介绍）",
+  "category": "starter",
+  "lesson": 4,
+  "audioUrl": "/american-english/starter-004.mp3",
+  "duration": 41.509,
+  "content": "Lesson 4.\nIntroductions.\nPart A.\nHi, Tom.\nHow's it going?\nGreat.\nWho's your friend?\nOh, I'm sorry.\nThis is Kay.\nPleased to meet you, Kay.\nNice to meet you.\nPart B.\nDad, please meet my girlfriend, May.\nGlad to meet you, May.\nGlad to meet you too, Mr. Lin.\nAnd what is your family name, May?\nIt's Chen, but you may call me Mei.\nMei Chen.\nIt's a nice name.\nThank you, sir.",
+  "cues": [
+    {
+      "id": "starter-004-001",
+      "text": "Lesson 4.",
+      "startSec": 1.55,
+      "endSec": 2.91
+    },
+    {
+      "id": "starter-004-002",
+      "text": "Introductions.",
+      "startSec": 3.34,
+      "endSec": 4.42
+    },
+    {
+      "id": "starter-004-003",
+      "text": "Part A.",
+      "startSec": 4.78,
+      "endSec": 5.68
+    },
+    {
+      "id": "starter-004-004",
+      "text": "Hi, Tom.",
+      "startSec": 7.3,
+      "endSec": 8.08
+    },
+    {
+      "id": "starter-004-005",
+      "text": "How's it going?",
+      "startSec": 8.14,
+      "endSec": 9.16
+    },
+    {
+      "id": "starter-004-006",
+      "text": "Great.",
+      "startSec": 9.46,
+      "endSec": 10.1
+    },
+    {
+      "id": "starter-004-007",
+      "text": "Who's your friend?",
+      "startSec": 10.46,
+      "endSec": 11.56
+    },
+    {
+      "id": "starter-004-008",
+      "text": "Oh, I'm sorry.",
+      "startSec": 12.16,
+      "endSec": 13.15
+    },
+    {
+      "id": "starter-004-009",
+      "text": "This is Kay.",
+      "startSec": 13.15,
+      "endSec": 14.42
+    },
+    {
+      "id": "starter-004-010",
+      "text": "Pleased to meet you, Kay.",
+      "startSec": 14.58,
+      "endSec": 16.02
+    },
+    {
+      "id": "starter-004-011",
+      "text": "Nice to meet you.",
+      "startSec": 16.36,
+      "endSec": 17.54
+    },
+    {
+      "id": "starter-004-012",
+      "text": "Part B.",
+      "startSec": 18.38,
+      "endSec": 19.34
+    },
+    {
+      "id": "starter-004-013",
+      "text": "Dad, please meet my girlfriend, May.",
+      "startSec": 19.72,
+      "endSec": 22.76
+    },
+    {
+      "id": "starter-004-014",
+      "text": "Glad to meet you, May.",
+      "startSec": 23.46,
+      "endSec": 24.94
+    },
+    {
+      "id": "starter-004-015",
+      "text": "Glad to meet you too, Mr. Lin.",
+      "startSec": 25.42,
+      "endSec": 27.78
+    },
+    {
+      "id": "starter-004-016",
+      "text": "And what is your family name, May?",
+      "startSec": 28.48,
+      "endSec": 31.02
+    },
+    {
+      "id": "starter-004-017",
+      "text": "It's Chen, but you may call me Mei.",
+      "startSec": 31.58,
+      "endSec": 34.62
+    },
+    {
+      "id": "starter-004-018",
+      "text": "Mei Chen.",
+      "startSec": 35.12,
+      "endSec": 36.02
+    },
+    {
+      "id": "starter-004-019",
+      "text": "It's a nice name.",
+      "startSec": 36.62,
+      "endSec": 37.94
+    },
+    {
+      "id": "starter-004-020",
+      "text": "Thank you, sir.",
+      "startSec": 38.14,
+      "endSec": 39.12
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "cee8930d77554722786825d4ff5566e8a7d4bcf52e3d3e9f5109dad976572cd5",
+    "automaticChecksOnly": true
+  }
+}

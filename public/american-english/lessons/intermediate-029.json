@@ -1,0 +1,65 @@
+{
+  "id": "intermediate-029",
+  "title": "中级 29 · Just a Dream（噩梦一场）",
+  "category": "intermediate",
+  "lesson": 29,
+  "audioUrl": "/american-english/intermediate-029.mp3",
+  "duration": 51.043,
+  "content": "Lesson 29 just a dream\nOne day I was at home Listening to music when suddenly I felt a pain in my neck as I tried to turn my head I heard my neck crack.\nI got the fright of my life I was so scared that I could feel my legs trembling What's the matter with me?\nI thought to myself Just then I felt myself slapped by someone.\nI opened my eyes and saw my teacher standing over me with an angry look in his face.\nI realized then that I had been dreaming.\nI didn't mind getting caught dozing off in class.\nI was happy what happened was just a dream.",
+  "cues": [
+    {
+      "id": "intermediate-029-001",
+      "text": "Lesson 29 just a dream",
+      "startSec": 3.44,
+      "endSec": 6.28
+    },
+    {
+      "id": "intermediate-029-002",
+      "text": "One day I was at home Listening to music when suddenly I felt a pain in my neck as I tried to turn my head I heard my neck crack.",
+      "startSec": 7.5,
+      "endSec": 17.36
+    },
+    {
+      "id": "intermediate-029-003",
+      "text": "I got the fright of my life I was so scared that I could feel my legs trembling What's the matter with me?",
+      "startSec": 17.74,
+      "endSec": 25.81
+    },
+    {
+      "id": "intermediate-029-004",
+      "text": "I thought to myself Just then I felt myself slapped by someone.",
+      "startSec": 25.81,
+      "endSec": 31.8
+    },
+    {
+      "id": "intermediate-029-005",
+      "text": "I opened my eyes and saw my teacher standing over me with an angry look in his face.",
+      "startSec": 32.14,
+      "endSec": 38.1
+    },
+    {
+      "id": "intermediate-029-006",
+      "text": "I realized then that I had been dreaming.",
+      "startSec": 38.72,
+      "endSec": 41.74
+    },
+    {
+      "id": "intermediate-029-007",
+      "text": "I didn't mind getting caught dozing off in class.",
+      "startSec": 42.08,
+      "endSec": 45.0
+    },
+    {
+      "id": "intermediate-029-008",
+      "text": "I was happy what happened was just a dream.",
+      "startSec": 45.64,
+      "endSec": 48.3
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "medium-en-beam5-ctc-fp32-v3",
+    "audioSha256": "eb731fb17925833d4319caa69b82869bf7787178b0b2e71fb6ddea765c0f7a63",
+    "automaticChecksOnly": true
+  }
+}

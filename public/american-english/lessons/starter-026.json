@@ -1,0 +1,137 @@
+{
+  "id": "starter-026",
+  "title": "入门 26 · At the Doctor's（看病）",
+  "category": "starter",
+  "lesson": 26,
+  "audioUrl": "/american-english/starter-026.mp3",
+  "duration": 49.528,
+  "content": "Lesson 26.\nAt the doctor's Part A.\nDoctor, I think I have the flu.\nDo you have a cough too?\nNo, not really.\nDo you have a sore throat?\nA little, but I have a bit of a fever.\nOkay, let me have a look.\nPart B.\nOpen your mouth and say ah.\nAh.\nYes, it's quite serious.\nI think you need a shot.\nIs it going to hurt?\nDon't worry, it'll soon be over.\nOuch!\nOkay, it's done.\nAlso, take these pills three times a day after meals.\nOkay, thanks doctor.\nBye.",
+  "cues": [
+    {
+      "id": "starter-026-001",
+      "text": "Lesson 26.",
+      "startSec": 1.56,
+      "endSec": 2.82
+    },
+    {
+      "id": "starter-026-002",
+      "text": "At the doctor's Part A.",
+      "startSec": 3.38,
+      "endSec": 5.76
+    },
+    {
+      "id": "starter-026-003",
+      "text": "Doctor, I think I have the flu.",
+      "startSec": 6.72,
+      "endSec": 9.4
+    },
+    {
+      "id": "starter-026-004",
+      "text": "Do you have a cough too?",
+      "startSec": 10.14,
+      "endSec": 11.8
+    },
+    {
+      "id": "starter-026-005",
+      "text": "No, not really.",
+      "startSec": 12.12,
+      "endSec": 13.5
+    },
+    {
+      "id": "starter-026-006",
+      "text": "Do you have a sore throat?",
+      "startSec": 13.82,
+      "endSec": 15.44
+    },
+    {
+      "id": "starter-026-007",
+      "text": "A little, but I have a bit of a fever.",
+      "startSec": 15.74,
+      "endSec": 18.32
+    },
+    {
+      "id": "starter-026-008",
+      "text": "Okay, let me have a look.",
+      "startSec": 18.7,
+      "endSec": 20.5
+    },
+    {
+      "id": "starter-026-009",
+      "text": "Part B.",
+      "startSec": 22.68,
+      "endSec": 23.36
+    },
+    {
+      "id": "starter-026-010",
+      "text": "Open your mouth and say ah.",
+      "startSec": 25.04,
+      "endSec": 27.1
+    },
+    {
+      "id": "starter-026-011",
+      "text": "Ah.",
+      "startSec": 28.08,
+      "endSec": 28.36
+    },
+    {
+      "id": "starter-026-012",
+      "text": "Yes, it's quite serious.",
+      "startSec": 28.42,
+      "endSec": 30.8
+    },
+    {
+      "id": "starter-026-013",
+      "text": "I think you need a shot.",
+      "startSec": 31.16,
+      "endSec": 32.58
+    },
+    {
+      "id": "starter-026-014",
+      "text": "Is it going to hurt?",
+      "startSec": 32.78,
+      "endSec": 34.18
+    },
+    {
+      "id": "starter-026-015",
+      "text": "Don't worry, it'll soon be over.",
+      "startSec": 34.32,
+      "endSec": 36.82
+    },
+    {
+      "id": "starter-026-016",
+      "text": "Ouch!",
+      "startSec": 37.5,
+      "endSec": 37.94
+    },
+    {
+      "id": "starter-026-017",
+      "text": "Okay, it's done.",
+      "startSec": 38.42,
+      "endSec": 39.64
+    },
+    {
+      "id": "starter-026-018",
+      "text": "Also, take these pills three times a day after meals.",
+      "startSec": 40.12,
+      "endSec": 44.3
+    },
+    {
+      "id": "starter-026-019",
+      "text": "Okay, thanks doctor.",
+      "startSec": 44.44,
+      "endSec": 46.32
+    },
+    {
+      "id": "starter-026-020",
+      "text": "Bye.",
+      "startSec": 46.6,
+      "endSec": 47.38
+    }
+  ],
+  "quality": {
+    "status": "ready",
+    "method": "complete-sequence-ctc-clip-review-v1",
+    "audioSha256": "82e1988752bd59867b7e6506dc4b3c03db02f9ed0f89bda18f5f6deca1f9a92b",
+    "automaticChecksOnly": true
+  }
+}
