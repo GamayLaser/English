@@ -1,0 +1,86 @@
+{
+  "id": "englishpod-dialogue-0092",
+  "title": "EnglishPod 092 · 1950’s",
+  "englishTitle": "1950’s",
+  "category": "beginner",
+  "lesson": 92,
+  "audioUrl": "/englishpod/englishpod-dialogue-0092.mp3",
+  "kind": "dg",
+  "pdfSha256": "d533c8c6e677995e4ddf180761a94708b82e57e44f6eb85c447f4aa81f18aed1",
+  "duration": 39.941,
+  "content": "EnglishPod.com\nHeyya Tracy, how are you doing?\nI'm swell Sandy.\nHey listen, you wanna go to the sock hop with me this Friday?\nIt'll be a blast.\nFirst of all, it's the Sadie Hawkins dance.\nThe girl's gotta ask the guys also.\nOh right, so when are you gonna ask me?\nI've had my eye on you for a while.\nHey buddy, ease off my girl man, or do you want a knuckle sandwich?\nCool it guys.\nYour girl says who says meet Pipsqueak",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0092-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.52,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0092-002",
+      "text": "Heyya Tracy, how are you doing?",
+      "startSec": 7.66,
+      "endSec": 9.18
+    },
+    {
+      "id": "englishpod-dialogue-0092-003",
+      "text": "I'm swell Sandy.",
+      "startSec": 9.38,
+      "endSec": 10.42
+    },
+    {
+      "id": "englishpod-dialogue-0092-004",
+      "text": "Hey listen, you wanna go to the sock hop with me this Friday?",
+      "startSec": 10.98,
+      "endSec": 13.78
+    },
+    {
+      "id": "englishpod-dialogue-0092-005",
+      "text": "It'll be a blast.",
+      "startSec": 13.88,
+      "endSec": 14.58
+    },
+    {
+      "id": "englishpod-dialogue-0092-006",
+      "text": "First of all, it's the Sadie Hawkins dance.",
+      "startSec": 14.84,
+      "endSec": 16.84
+    },
+    {
+      "id": "englishpod-dialogue-0092-007",
+      "text": "The girl's gotta ask the guys also.",
+      "startSec": 17.08,
+      "endSec": 19.48
+    },
+    {
+      "id": "englishpod-dialogue-0092-008",
+      "text": "Oh right, so when are you gonna ask me?",
+      "startSec": 19.5,
+      "endSec": 21.74
+    },
+    {
+      "id": "englishpod-dialogue-0092-009",
+      "text": "I've had my eye on you for a while.",
+      "startSec": 21.84,
+      "endSec": 23.38
+    },
+    {
+      "id": "englishpod-dialogue-0092-010",
+      "text": "Hey buddy, ease off my girl man, or do you want a knuckle sandwich?",
+      "startSec": 23.7,
+      "endSec": 27.54
+    },
+    {
+      "id": "englishpod-dialogue-0092-011",
+      "text": "Cool it guys.",
+      "startSec": 27.9,
+      "endSec": 28.86
+    },
+    {
+      "id": "englishpod-dialogue-0092-012",
+      "text": "Your girl says who says meet Pipsqueak",
+      "startSec": 28.86,
+      "endSec": 33.74
+    }
+  ]
+}

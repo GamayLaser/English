@@ -1,0 +1,74 @@
+{
+  "id": "englishpod-dialogue-0190",
+  "title": "EnglishPod 190 · Lesson 190",
+  "englishTitle": "Lesson 190",
+  "category": "beginner",
+  "lesson": 190,
+  "audioUrl": "/englishpod/englishpod-dialogue-0190.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 43.572,
+  "content": "EnglishPod.com\nIs everything ready for the big family barbecue tomorrow?\nYep, the steaks and chicken are marinated and I also bought hamburger buns.\nWe should also cook a couple dozen hot dogs and kebabs.\nYeah, good idea.\nWe could put some lawn furniture outside next to the grill.\nI also set up the tent outside so we can hide from the sun if it gets too hot.\nGreat!\nI asked Grace to bring cups and sirvettes as she is also bringing two big coolers for the beers This is gonna be a great barbecue.\nOh No, it's raining",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0190-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.38,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0190-002",
+      "text": "Is everything ready for the big family barbecue tomorrow?",
+      "startSec": 5.68,
+      "endSec": 8.92
+    },
+    {
+      "id": "englishpod-dialogue-0190-003",
+      "text": "Yep, the steaks and chicken are marinated and I also bought hamburger buns.",
+      "startSec": 9.32,
+      "endSec": 13.08
+    },
+    {
+      "id": "englishpod-dialogue-0190-004",
+      "text": "We should also cook a couple dozen hot dogs and kebabs.",
+      "startSec": 13.34,
+      "endSec": 16.4
+    },
+    {
+      "id": "englishpod-dialogue-0190-005",
+      "text": "Yeah, good idea.",
+      "startSec": 16.58,
+      "endSec": 17.62
+    },
+    {
+      "id": "englishpod-dialogue-0190-006",
+      "text": "We could put some lawn furniture outside next to the grill.",
+      "startSec": 17.94,
+      "endSec": 20.56
+    },
+    {
+      "id": "englishpod-dialogue-0190-007",
+      "text": "I also set up the tent outside so we can hide from the sun if it gets too hot.",
+      "startSec": 20.82,
+      "endSec": 24.52
+    },
+    {
+      "id": "englishpod-dialogue-0190-008",
+      "text": "Great!",
+      "startSec": 24.82,
+      "endSec": 25.28
+    },
+    {
+      "id": "englishpod-dialogue-0190-009",
+      "text": "I asked Grace to bring cups and sirvettes as she is also bringing two big coolers for the beers This is gonna be a great barbecue.",
+      "startSec": 25.28,
+      "endSec": 32.84
+    },
+    {
+      "id": "englishpod-dialogue-0190-010",
+      "text": "Oh No, it's raining",
+      "startSec": 34.44,
+      "endSec": 36.04
+    }
+  ]
+}

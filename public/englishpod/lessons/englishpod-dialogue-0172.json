@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0172",
+  "title": "EnglishPod 172 · Dry Cleaners",
+  "englishTitle": "Dry Cleaners",
+  "category": "beginner",
+  "lesson": 172,
+  "audioUrl": "/englishpod/englishpod-dialogue-0172.mp3",
+  "kind": "dg",
+  "pdfSha256": "ec2915d6d0026f1b2306d696bbf12c28204b21927851911db1c05991c9d475d4",
+  "duration": 52.663,
+  "content": "EnglishPod.com Thank\nGod you were open!\nI have an emergency!\nHello Mr. Henson, what can I do for you?\nI need this dress and this suit dry cleaned ASAP.\nOkay, I can have it ready by the end of the week.\nNo, you don't understand.\nI need this tomorrow morning.\nI accidentally spilled beer all over my wife's dress and we have a wedding to attend tomorrow.\nShe's gonna kill me!\nOkay, I can have it ready tomorrow afternoon, but this suit is also very stained.\nI can't guarantee we can remove it completely.\nFine.\nCan you also iron and starch this shirt?\nCertainly.\nGreat.\nThis is our secret.\nIf you see my wife, say nothing to her about this.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0172-001",
+      "text": "EnglishPod.com Thank",
+      "startSec": 1.42,
+      "endSec": 3.58
+    },
+    {
+      "id": "englishpod-dialogue-0172-002",
+      "text": "God you were open!",
+      "startSec": 7.04,
+      "endSec": 8.48
+    },
+    {
+      "id": "englishpod-dialogue-0172-003",
+      "text": "I have an emergency!",
+      "startSec": 8.7,
+      "endSec": 9.9
+    },
+    {
+      "id": "englishpod-dialogue-0172-004",
+      "text": "Hello Mr. Henson, what can I do for you?",
+      "startSec": 10.36,
+      "endSec": 12.52
+    },
+    {
+      "id": "englishpod-dialogue-0172-005",
+      "text": "I need this dress and this suit dry cleaned ASAP.",
+      "startSec": 12.76,
+      "endSec": 16.66
+    },
+    {
+      "id": "englishpod-dialogue-0172-006",
+      "text": "Okay, I can have it ready by the end of the week.",
+      "startSec": 17.18,
+      "endSec": 19.42
+    },
+    {
+      "id": "englishpod-dialogue-0172-007",
+      "text": "No, you don't understand.",
+      "startSec": 19.74,
+      "endSec": 21.34
+    },
+    {
+      "id": "englishpod-dialogue-0172-008",
+      "text": "I need this tomorrow morning.",
+      "startSec": 21.68,
+      "endSec": 23.46
+    },
+    {
+      "id": "englishpod-dialogue-0172-009",
+      "text": "I accidentally spilled beer all over my wife's dress and we have a wedding to attend tomorrow.",
+      "startSec": 23.62,
+      "endSec": 29.06
+    },
+    {
+      "id": "englishpod-dialogue-0172-010",
+      "text": "She's gonna kill me!",
+      "startSec": 29.26,
+      "endSec": 30.36
+    },
+    {
+      "id": "englishpod-dialogue-0172-011",
+      "text": "Okay, I can have it ready tomorrow afternoon, but this suit is also very stained.",
+      "startSec": 30.51,
+      "endSec": 34.95
+    },
+    {
+      "id": "englishpod-dialogue-0172-012",
+      "text": "I can't guarantee we can remove it completely.",
+      "startSec": 35.35,
+      "endSec": 37.29
+    },
+    {
+      "id": "englishpod-dialogue-0172-013",
+      "text": "Fine.",
+      "startSec": 37.55,
+      "endSec": 38.17
+    },
+    {
+      "id": "englishpod-dialogue-0172-014",
+      "text": "Can you also iron and starch this shirt?",
+      "startSec": 38.43,
+      "endSec": 41.21
+    },
+    {
+      "id": "englishpod-dialogue-0172-015",
+      "text": "Certainly.",
+      "startSec": 41.85,
+      "endSec": 42.01
+    },
+    {
+      "id": "englishpod-dialogue-0172-016",
+      "text": "Great.",
+      "startSec": 42.39,
+      "endSec": 42.93
+    },
+    {
+      "id": "englishpod-dialogue-0172-017",
+      "text": "This is our secret.",
+      "startSec": 43.17,
+      "endSec": 44.09
+    },
+    {
+      "id": "englishpod-dialogue-0172-018",
+      "text": "If you see my wife, say nothing to her about this.",
+      "startSec": 44.25,
+      "endSec": 47.03
+    }
+  ]
+}

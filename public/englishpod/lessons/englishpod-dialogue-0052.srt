@@ -1,0 +1,55 @@
+1
+00:00:09,060 --> 00:00:10,980
+Good evening, Pizza House.
+
+2
+00:00:10,980 --> 00:00:12,350
+This is Marty speaking.
+
+3
+00:00:12,350 --> 00:00:13,620
+May I take your order?
+
+4
+00:00:14,580 --> 00:00:17,940
+Yes, I'd like a medium pizza with pepperoni, olives, and extra cheese.
+
+5
+00:00:18,340 --> 00:00:21,240
+We have a 2 for 1 special on large pizzas.
+
+6
+00:00:21,400 --> 00:00:23,440
+Would you like a large pizza instead?
+
+7
+00:00:23,720 --> 00:00:24,640
+Sure, that sounds good.
+
+8
+00:00:25,080 --> 00:00:25,880
+Great!
+
+9
+00:00:26,080 --> 00:00:29,260
+Would you like your second pizza to be the same size as the first?
+
+10
+00:00:29,480 --> 00:00:32,900
+No, make the second one with ham, pineapple, and green peppers.
+
+11
+00:00:33,040 --> 00:00:34,180
+Oh, and make it thin crust.
+
+12
+00:00:34,620 --> 00:00:40,420
+Okay, Thin Crust, your total is $21.50 and your order will arrive in 30 minutes, or it's free.
+
+13
+00:00:41,220 --> 00:00:42,820
+Perfect, thank you, bye.
+
+14
+00:00:42,840 --> 00:00:44,860
+Sir, wait, I need your address!

@@ -1,0 +1,188 @@
+{
+  "id": "englishpod-dialogue-0032",
+  "title": "EnglishPod 032 · Opening a Bank Account",
+  "englishTitle": "Opening a Bank Account",
+  "category": "beginner",
+  "lesson": 32,
+  "audioUrl": "/englishpod/englishpod-dialogue-0032.mp3",
+  "kind": "dg",
+  "pdfSha256": "1b6d5c5b2f2120222a63199e025e58702f7ce591bb25eb91e6f9f69ae610f7c5",
+  "duration": 95.451,
+  "content": "Next,\nplease.\nMay I help you, sir?\nHello, yes.\nI'd like to open a bank account.\nCertainly.\nI can help you with that.\nWhat type of account would you like to open?\nA checking or a saving account?\nWhat features do they offer?\nWell, if you just take a look here, see.\nWith our checking account, you can have unlimited daily transactions for a small monthly fee.\nAnd our savings account has a higher interest rate.\nbut you must carry a minimum balance of $10,000.\nI see.\nWell, I think I'm more interested in a checking account.\nI'd like to have easy access to my money.\nAll right, then.\nWith this checking account, you'll be issued a debit card and a checkbook.\nWill you require overdraft protection?\nThere is an extra fee for that.\nNo, that won't be necessary.\nIn that case, I'll get you to fill out this paperwork.\nI'll need your social insurance number and two pieces of government ID.\nIf\nyou could just sign here, and here, and here, we'll be all set.\nWould you like to make a deposit today?\nYes, I'd like to deposit 1 BILLION DOLLARS!\n1 BILLION DOLLARS!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0032-001",
+      "text": "Next,",
+      "startSec": 1.16,
+      "endSec": 1.98
+    },
+    {
+      "id": "englishpod-dialogue-0032-002",
+      "text": "please.",
+      "startSec": 9.34,
+      "endSec": 9.88
+    },
+    {
+      "id": "englishpod-dialogue-0032-003",
+      "text": "May I help you, sir?",
+      "startSec": 10.14,
+      "endSec": 10.94
+    },
+    {
+      "id": "englishpod-dialogue-0032-004",
+      "text": "Hello, yes.",
+      "startSec": 11.98,
+      "endSec": 13.26
+    },
+    {
+      "id": "englishpod-dialogue-0032-005",
+      "text": "I'd like to open a bank account.",
+      "startSec": 13.26,
+      "endSec": 15.18
+    },
+    {
+      "id": "englishpod-dialogue-0032-006",
+      "text": "Certainly.",
+      "startSec": 15.66,
+      "endSec": 16.32
+    },
+    {
+      "id": "englishpod-dialogue-0032-007",
+      "text": "I can help you with that.",
+      "startSec": 16.8,
+      "endSec": 17.74
+    },
+    {
+      "id": "englishpod-dialogue-0032-008",
+      "text": "What type of account would you like to open?",
+      "startSec": 18.2,
+      "endSec": 20.04
+    },
+    {
+      "id": "englishpod-dialogue-0032-009",
+      "text": "A checking or a saving account?",
+      "startSec": 20.36,
+      "endSec": 21.78
+    },
+    {
+      "id": "englishpod-dialogue-0032-010",
+      "text": "What features do they offer?",
+      "startSec": 22.16,
+      "endSec": 23.38
+    },
+    {
+      "id": "englishpod-dialogue-0032-011",
+      "text": "Well, if you just take a look here, see.",
+      "startSec": 23.7,
+      "endSec": 25.74
+    },
+    {
+      "id": "englishpod-dialogue-0032-012",
+      "text": "With our checking account, you can have unlimited daily transactions for a small monthly fee.",
+      "startSec": 26.22,
+      "endSec": 30.64
+    },
+    {
+      "id": "englishpod-dialogue-0032-013",
+      "text": "And our savings account has a higher interest rate.",
+      "startSec": 31.08,
+      "endSec": 33.58
+    },
+    {
+      "id": "englishpod-dialogue-0032-014",
+      "text": "but you must carry a minimum balance of $10,000.",
+      "startSec": 33.88,
+      "endSec": 37.0
+    },
+    {
+      "id": "englishpod-dialogue-0032-015",
+      "text": "I see.",
+      "startSec": 37.48,
+      "endSec": 38.08
+    },
+    {
+      "id": "englishpod-dialogue-0032-016",
+      "text": "Well, I think I'm more interested in a checking account.",
+      "startSec": 38.34,
+      "endSec": 41.3
+    },
+    {
+      "id": "englishpod-dialogue-0032-017",
+      "text": "I'd like to have easy access to my money.",
+      "startSec": 41.82,
+      "endSec": 43.72
+    },
+    {
+      "id": "englishpod-dialogue-0032-018",
+      "text": "All right, then.",
+      "startSec": 44.86,
+      "endSec": 45.56
+    },
+    {
+      "id": "englishpod-dialogue-0032-019",
+      "text": "With this checking account, you'll be issued a debit card and a checkbook.",
+      "startSec": 45.68,
+      "endSec": 49.4
+    },
+    {
+      "id": "englishpod-dialogue-0032-020",
+      "text": "Will you require overdraft protection?",
+      "startSec": 50.04,
+      "endSec": 52.08
+    },
+    {
+      "id": "englishpod-dialogue-0032-021",
+      "text": "There is an extra fee for that.",
+      "startSec": 52.66,
+      "endSec": 54.08
+    },
+    {
+      "id": "englishpod-dialogue-0032-022",
+      "text": "No, that won't be necessary.",
+      "startSec": 54.32,
+      "endSec": 55.76
+    },
+    {
+      "id": "englishpod-dialogue-0032-023",
+      "text": "In that case, I'll get you to fill out this paperwork.",
+      "startSec": 56.74,
+      "endSec": 59.56
+    },
+    {
+      "id": "englishpod-dialogue-0032-024",
+      "text": "I'll need your social insurance number and two pieces of government ID.",
+      "startSec": 59.82,
+      "endSec": 62.99
+    },
+    {
+      "id": "englishpod-dialogue-0032-025",
+      "text": "If",
+      "startSec": 62.99,
+      "endSec": 63.42
+    },
+    {
+      "id": "englishpod-dialogue-0032-026",
+      "text": "you could just sign here, and here, and here, we'll be all set.",
+      "startSec": 68.42,
+      "endSec": 73.24
+    },
+    {
+      "id": "englishpod-dialogue-0032-027",
+      "text": "Would you like to make a deposit today?",
+      "startSec": 73.98,
+      "endSec": 75.44
+    },
+    {
+      "id": "englishpod-dialogue-0032-028",
+      "text": "Yes, I'd like to deposit 1 BILLION DOLLARS!",
+      "startSec": 76.3,
+      "endSec": 79.36
+    },
+    {
+      "id": "englishpod-dialogue-0032-029",
+      "text": "1 BILLION DOLLARS!",
+      "startSec": 84.56,
+      "endSec": 86.06
+    }
+  ]
+}

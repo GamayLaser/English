@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0067",
+  "title": "EnglishPod 067 · Soccer",
+  "englishTitle": "Soccer",
+  "category": "beginner",
+  "lesson": 67,
+  "audioUrl": "/englishpod/englishpod-dialogue-0067.mp3",
+  "kind": "dg",
+  "pdfSha256": "8648441a6cd80a52357ff9b9f7b6b26c2365957630f75dea00b73f8d02efb041",
+  "duration": 85.133,
+  "content": "EnglishPod.com\nWelcome back soccer fans, my name is Rick Fields and as always I am joined by my commentating wingman Bob Copeland and we're in the break of soccer history today as Ecuador and Brazil are tied 1-1 as we begin the second half of\nthe 2022\nWorld Cup.\nThe ref calls the players for the kickoff and here we go.\nEcuador quickly passes the ball to the midfield but oh it's out of bounds.\nThat'll be a throw in for Brazil.\nAdreano has the ball and makes a long pass to Rubinho and the ref has called him offside.\nNo question about it he was offside by a mile.\nWe have a goal kick for Ecuador.\nEdison Mendes heads it to Valencia.\nHe shoots deflected by the defender and we have a corner kick.\nDelgado takes the corner.\nWe have a foul.\nOh no, Dita the goalkeeper has fouled the Ecuadorian player.\nHe gets a yellow card and that will be a penalty kick.\nThis is the perfect opportunity for Ecuador to get ahead in this match and become world champions.\nHe gets ready for the kick, he shoots and he...",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0067-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.22,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0067-002",
+      "text": "Welcome back soccer fans, my name is Rick Fields and as always I am joined by my commentating wingman Bob Copeland and we're in the break of soccer history today as Ecuador and Brazil are tied 1-1 as we begin the second half of",
+      "startSec": 14.3,
+      "endSec": 27.96
+    },
+    {
+      "id": "englishpod-dialogue-0067-003",
+      "text": "the 2022",
+      "startSec": 27.96,
+      "endSec": 28.86
+    },
+    {
+      "id": "englishpod-dialogue-0067-004",
+      "text": "World Cup.",
+      "startSec": 29.54,
+      "endSec": 30.5
+    },
+    {
+      "id": "englishpod-dialogue-0067-005",
+      "text": "The ref calls the players for the kickoff and here we go.",
+      "startSec": 31.64,
+      "endSec": 34.2
+    },
+    {
+      "id": "englishpod-dialogue-0067-006",
+      "text": "Ecuador quickly passes the ball to the midfield but oh it's out of bounds.",
+      "startSec": 34.44,
+      "endSec": 38.36
+    },
+    {
+      "id": "englishpod-dialogue-0067-007",
+      "text": "That'll be a throw in for Brazil.",
+      "startSec": 38.36,
+      "endSec": 39.82
+    },
+    {
+      "id": "englishpod-dialogue-0067-008",
+      "text": "Adreano has the ball and makes a long pass to Rubinho and the ref has called him offside.",
+      "startSec": 40.36,
+      "endSec": 45.34
+    },
+    {
+      "id": "englishpod-dialogue-0067-009",
+      "text": "No question about it he was offside by a mile.",
+      "startSec": 45.68,
+      "endSec": 48.04
+    },
+    {
+      "id": "englishpod-dialogue-0067-010",
+      "text": "We have a goal kick for Ecuador.",
+      "startSec": 48.54,
+      "endSec": 49.88
+    },
+    {
+      "id": "englishpod-dialogue-0067-011",
+      "text": "Edison Mendes heads it to Valencia.",
+      "startSec": 50.28,
+      "endSec": 51.86
+    },
+    {
+      "id": "englishpod-dialogue-0067-012",
+      "text": "He shoots deflected by the defender and we have a corner kick.",
+      "startSec": 52.04,
+      "endSec": 55.44
+    },
+    {
+      "id": "englishpod-dialogue-0067-013",
+      "text": "Delgado takes the corner.",
+      "startSec": 55.84,
+      "endSec": 56.94
+    },
+    {
+      "id": "englishpod-dialogue-0067-014",
+      "text": "We have a foul.",
+      "startSec": 57.32,
+      "endSec": 57.96
+    },
+    {
+      "id": "englishpod-dialogue-0067-015",
+      "text": "Oh no, Dita the goalkeeper has fouled the Ecuadorian player.",
+      "startSec": 58.9,
+      "endSec": 62.5
+    },
+    {
+      "id": "englishpod-dialogue-0067-016",
+      "text": "He gets a yellow card and that will be a penalty kick.",
+      "startSec": 62.94,
+      "endSec": 65.5
+    },
+    {
+      "id": "englishpod-dialogue-0067-017",
+      "text": "This is the perfect opportunity for Ecuador to get ahead in this match and become world champions.",
+      "startSec": 65.96,
+      "endSec": 70.08
+    },
+    {
+      "id": "englishpod-dialogue-0067-018",
+      "text": "He gets ready for the kick, he shoots and he...",
+      "startSec": 70.64,
+      "endSec": 74.1
+    }
+  ]
+}

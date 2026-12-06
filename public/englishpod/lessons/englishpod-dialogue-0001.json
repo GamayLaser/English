@@ -8,122 +8,109 @@
   "kind": "dg",
   "pdfSha256": "d5ee1f8244db9584ed54da6d776f3fc342e00d54813ca3bfe4aab7dfd1f73876",
   "duration": 61.44,
-  "content": "EnglishPod.com Good evening.\nMy name is Fabio.\nI'll be your waiter for tonight.\nMay I take your order?\nNo, I'm still working on it.\nThis menu is not even in English.\nWhat's good here?\nFor you, sir.\nI would recommend spaghetti and meatballs.\nDoes it come with coke and fries?\nIt comes with either soup or salad and a complimentary glass of wine, sir.\nI'll go with the spaghetti and meatballs, salad and the wine.\nExcellent choice.\nYour order will be ready soon.\nHow soon is soon?\n20 minutes?\nYou know what?\nI'll just go grab a burger across the street.",
+  "content": "EnglishPod.com\nGood evening, my name is Fabio.\nI'll be your waiter for tonight.\nMay I take your order?\nNo, I'm still working on it.\nThis menu is not even in English.\nWhat's good here?\nFor you, sir.\nI would recommend spaghetti and meatballs Does it come with coke and fries?\nIt comes with either soup or salad and a complimentary glass of wine, sir\nI'll go with the spaghetti and meatballs, salad and the wine.\nExcellent choice.\nYour order will be ready soon.\nHow soon is soon?\n20 minutes?\nYou know what?\nI'll just go grab a burger across the street.",
   "cues": [
     {
       "id": "englishpod-dialogue-0001-001",
-      "text": "EnglishPod.com Good evening.",
-      "startSec": 1.12,
-      "endSec": 10.74
+      "text": "EnglishPod.com",
+      "startSec": 0.68,
+      "endSec": 2.56
     },
     {
       "id": "englishpod-dialogue-0001-002",
-      "text": "My name is Fabio.",
-      "startSec": 10.96,
-      "endSec": 11.92
+      "text": "Good evening, my name is Fabio.",
+      "startSec": 9.98,
+      "endSec": 12.12
     },
     {
       "id": "englishpod-dialogue-0001-003",
       "text": "I'll be your waiter for tonight.",
-      "startSec": 11.92,
-      "endSec": 13.4
+      "startSec": 12.12,
+      "endSec": 13.46
     },
     {
       "id": "englishpod-dialogue-0001-004",
       "text": "May I take your order?",
-      "startSec": 13.4,
+      "startSec": 13.46,
       "endSec": 14.62
     },
     {
       "id": "englishpod-dialogue-0001-005",
       "text": "No, I'm still working on it.",
-      "startSec": 15.42,
-      "endSec": 16.92
+      "startSec": 15.44,
+      "endSec": 16.98
     },
     {
       "id": "englishpod-dialogue-0001-006",
       "text": "This menu is not even in English.",
-      "startSec": 17.18,
+      "startSec": 17.2,
       "endSec": 18.74
     },
     {
       "id": "englishpod-dialogue-0001-007",
       "text": "What's good here?",
-      "startSec": 19.28,
-      "endSec": 20.14
+      "startSec": 19.3,
+      "endSec": 20.2
     },
     {
       "id": "englishpod-dialogue-0001-008",
       "text": "For you, sir.",
-      "startSec": 21.3,
-      "endSec": 22.38
+      "startSec": 21.32,
+      "endSec": 22.26
     },
     {
       "id": "englishpod-dialogue-0001-009",
-      "text": "I would recommend spaghetti and meatballs.",
-      "startSec": 22.68,
-      "endSec": 25.38
+      "text": "I would recommend spaghetti and meatballs Does it come with coke and fries?",
+      "startSec": 22.26,
+      "endSec": 27.86
     },
     {
       "id": "englishpod-dialogue-0001-010",
-      "text": "Does it come with coke and fries?",
-      "startSec": 26.02,
-      "endSec": 27.78
-    },
-    {
-      "id": "englishpod-dialogue-0001-011",
-      "text": "It comes with either soup or salad and a complimentary glass of wine, sir.",
-      "startSec": 28.96,
+      "text": "It comes with either soup or salad and a complimentary glass of wine, sir",
+      "startSec": 28.98,
       "endSec": 34.66
     },
     {
-      "id": "englishpod-dialogue-0001-012",
+      "id": "englishpod-dialogue-0001-011",
       "text": "I'll go with the spaghetti and meatballs, salad and the wine.",
-      "startSec": 36.58,
+      "startSec": 36.6,
       "endSec": 40.4
     },
     {
-      "id": "englishpod-dialogue-0001-013",
+      "id": "englishpod-dialogue-0001-012",
       "text": "Excellent choice.",
-      "startSec": 40.96,
+      "startSec": 40.98,
       "endSec": 42.4
     },
     {
-      "id": "englishpod-dialogue-0001-014",
+      "id": "englishpod-dialogue-0001-013",
       "text": "Your order will be ready soon.",
-      "startSec": 42.72,
+      "startSec": 42.74,
       "endSec": 45.02
     },
     {
-      "id": "englishpod-dialogue-0001-015",
+      "id": "englishpod-dialogue-0001-014",
       "text": "How soon is soon?",
-      "startSec": 45.56,
-      "endSec": 46.92
+      "startSec": 45.58,
+      "endSec": 47.04
     },
     {
-      "id": "englishpod-dialogue-0001-016",
+      "id": "englishpod-dialogue-0001-015",
       "text": "20 minutes?",
-      "startSec": 47.88,
+      "startSec": 47.9,
       "endSec": 48.84
     },
     {
-      "id": "englishpod-dialogue-0001-017",
+      "id": "englishpod-dialogue-0001-016",
       "text": "You know what?",
-      "startSec": 49.72,
+      "startSec": 49.74,
       "endSec": 50.32
     },
     {
-      "id": "englishpod-dialogue-0001-018",
+      "id": "englishpod-dialogue-0001-017",
       "text": "I'll just go grab a burger across the street.",
-      "startSec": 50.42,
+      "startSec": 50.44,
       "endSec": 52.34
     }
-  ],
-  "quality": {
-    "status": "ready",
-    "method": "complete-sequence-ctc-clip-review-v1",
-    "audioSha256": "a646c0a3a691d955257e7be026e83afeab85fd64b107619d62bbb22ce8ff74b4",
-    "automaticChecksOnly": true,
-    "pdfSha256": "d5ee1f8244db9584ed54da6d776f3fc342e00d54813ca3bfe4aab7dfd1f73876"
-  }
+  ]
 }

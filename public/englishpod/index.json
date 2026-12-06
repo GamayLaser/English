@@ -1,12 +1,12 @@
 {
-  "state": "reviewing",
-  "total": 80,
+  "state": "ready",
+  "total": 199,
   "counts": {
-    "ready": 2,
-    "needs-review": 77,
-    "error": 1
+    "ready": 199,
+    "needs-review": 0,
+    "error": 0
   },
-  "updatedAt": "2026-12-06T08:20:35+0800",
+  "updatedAt": "2026-12-06T11:24:22+0800",
   "lessons": [
     {
       "id": "englishpod-dialogue-0001",
@@ -29,7 +29,7 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0002.mp3",
       "kind": "dg",
       "pdfSha256": "e52c162904410d1c35a6bcb05b1abe3d631ad68d719fc85d5f7d6e5e09206ee6",
-      "status": "needs-review",
+      "status": "ready",
       "duration": 47.36
     },
     {
@@ -41,8 +41,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0003.mp3",
       "kind": "dg",
       "pdfSha256": "d70a52fb2c6ff85e4839a178c3149d77e5fcc51accb60409dea1170300b7a875",
-      "status": "needs-review",
-      "duration": 61.3355625
+      "status": "ready",
+      "duration": 61.336
     },
     {
       "id": "englishpod-dialogue-0004",
@@ -53,8 +53,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0004.mp3",
       "kind": "dg",
       "pdfSha256": "8acdba898cb373a0ca3deab339f1ecfb6ee974c683fdd4452bac4241b402a5e9",
-      "status": "needs-review",
-      "duration": 67.2653125
+      "status": "ready",
+      "duration": 67.265
     },
     {
       "id": "englishpod-dialogue-0005",
@@ -66,7 +66,7 @@
       "kind": "dg",
       "pdfSha256": "305970f11ec842efbd6a3799c5d9c12e3285e5cbc9c82f8da3f7b38958223c07",
       "status": "ready",
-      "duration": 49.8416875
+      "duration": 49.842
     },
     {
       "id": "englishpod-dialogue-0006",
@@ -77,7 +77,7 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0006.mp3",
       "kind": "dg",
       "pdfSha256": "160753bc31b1eca086077f4b18ab451a79eb03af98bea5f99f28414f87c56cec",
-      "status": "needs-review",
+      "status": "ready",
       "duration": 59.507
     },
     {
@@ -89,8 +89,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0007.mp3",
       "kind": "dg",
       "pdfSha256": "3c20ea1e2348a13d2af2dda820b95a028296151a49046e66c73152bc15306167",
-      "status": "needs-review",
-      "duration": 73.247375
+      "status": "ready",
+      "duration": 73.247
     },
     {
       "id": "englishpod-dialogue-0008",
@@ -101,8 +101,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0008.mp3",
       "kind": "dg",
       "pdfSha256": "3e6b8d2e8e057f92b006899828a29c2236f4958e973fdcb330ddb42ef7f71da8",
-      "status": "needs-review",
-      "duration": 56.0849375
+      "status": "ready",
+      "duration": 56.085
     },
     {
       "id": "englishpod-dialogue-0009",
@@ -113,8 +113,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0009.mp3",
       "kind": "dg",
       "pdfSha256": "9fb94a18ff842bba01afe3ff6f7bc5a3ab1e873e3b29bea5d814ebc49f7b76a0",
-      "status": "needs-review",
-      "duration": 59.14125
+      "status": "ready",
+      "duration": 59.141
     },
     {
       "id": "englishpod-dialogue-0010",
@@ -125,8 +125,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0010.mp3",
       "kind": "dg",
       "pdfSha256": "d5b9d5897210bafcc5566b94b4252dd2d6c8848d95521ae95f5970b4d1dc9b87",
-      "status": "needs-review",
-      "duration": 86.099625
+      "status": "ready",
+      "duration": 86.1
     },
     {
       "id": "englishpod-dialogue-0011",
@@ -137,8 +137,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0011.mp3",
       "kind": "dg",
       "pdfSha256": "d3e202b6f55743e08e083eb7be1036fd68d5929e9b1b9fbf9a2a3daa66b7cda1",
-      "status": "needs-review",
-      "duration": 80.4310625
+      "status": "ready",
+      "duration": 80.431
     },
     {
       "id": "englishpod-dialogue-0012",
@@ -149,7 +149,7 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0012.mp3",
       "kind": "dg",
       "pdfSha256": "903ec1850fa83c77e33b955e4cf4bb2ada6ebfd1390c123cda3a20783b7a17e4",
-      "status": "needs-review",
+      "status": "ready",
       "duration": 84.898
     },
     {
@@ -161,8 +161,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0013.mp3",
       "kind": "dg",
       "pdfSha256": "02161a936fb8e399a2c7e6d38a10ff5c40540a83dc4c372248aac4f31793b0d2",
-      "status": "needs-review",
-      "duration": 60.8391875
+      "status": "ready",
+      "duration": 60.839
     },
     {
       "id": "englishpod-dialogue-0014",
@@ -173,8 +173,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0014.mp3",
       "kind": "dg",
       "pdfSha256": "942a39853fd35417cc1ab8e550038476c146876449ec54bbedb0bbce06d429b3",
-      "status": "needs-review",
-      "duration": 89.4694375
+      "status": "ready",
+      "duration": 89.469
     },
     {
       "id": "englishpod-dialogue-0015",
@@ -185,8 +185,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0015.mp3",
       "kind": "dg",
       "pdfSha256": "436b836bd6d320185eaba6e8c9d31afbf8aea494d218fa82a3b6e4e5a0b9aef5",
-      "status": "needs-review",
-      "duration": 118.308625
+      "status": "ready",
+      "duration": 118.309
     },
     {
       "id": "englishpod-dialogue-0016",
@@ -197,8 +197,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0016.mp3",
       "kind": "dg",
       "pdfSha256": "e65d37d25a15bc902f8b60d76a19b20a7f681452c7efff95771960b730f612e2",
-      "status": "needs-review",
-      "duration": 78.210625
+      "status": "ready",
+      "duration": 78.211
     },
     {
       "id": "englishpod-dialogue-0017",
@@ -209,8 +209,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0017.mp3",
       "kind": "dg",
       "pdfSha256": "debb7da82afd3e2e44efc03993b8b0fd80e97d67a9bf7ac37602b9068e23ffd6",
-      "status": "needs-review",
-      "duration": 53.9428125
+      "status": "ready",
+      "duration": 53.943
     },
     {
       "id": "englishpod-dialogue-0018",
@@ -221,8 +221,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0018.mp3",
       "kind": "dg",
       "pdfSha256": "804e29a063ba5c70f5865abf40ff3b4d48e0f540ba0b0183e697aa00467cec5d",
-      "status": "needs-review",
-      "duration": 97.1233125
+      "status": "ready",
+      "duration": 97.123
     },
     {
       "id": "englishpod-dialogue-0019",
@@ -233,8 +233,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0019.mp3",
       "kind": "dg",
       "pdfSha256": "5c3fc9e72c86cdee233b709c2f84781c8736622ccb842aa5f247d992c807238a",
-      "status": "needs-review",
-      "duration": 101.7991875
+      "status": "ready",
+      "duration": 101.799
     },
     {
       "id": "englishpod-dialogue-0020",
@@ -245,7 +245,7 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0020.mp3",
       "kind": "dg",
       "pdfSha256": "54b05a9807cf588b04f5e87ff80e15dd4445b5e30e2474cd1c2e8b33574fbed2",
-      "status": "needs-review",
+      "status": "ready",
       "duration": 62.067
     },
     {
@@ -257,8 +257,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0021.mp3",
       "kind": "dg",
       "pdfSha256": "02718d56b76dc8fbca4583677c548018c1a57f9d1460391cacc048d9753b0b91",
-      "status": "needs-review",
-      "duration": 94.4588125
+      "status": "ready",
+      "duration": 94.459
     },
     {
       "id": "englishpod-dialogue-0022",
@@ -269,8 +269,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0022.mp3",
       "kind": "dg",
       "pdfSha256": "67651bc88cb7f6639f7246158a284a145a2481e8beae1c650f76fe1f9fd18902",
-      "status": "needs-review",
-      "duration": 85.2375625
+      "status": "ready",
+      "duration": 85.238
     },
     {
       "id": "englishpod-dialogue-0023",
@@ -281,8 +281,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0023.mp3",
       "kind": "dg",
       "pdfSha256": "eceaf5dcea1423f0f3edb7cc0f8b8ddc0dc2f4c3770c0324ef354df1458710b4",
-      "status": "needs-review",
-      "duration": 51.278375
+      "status": "ready",
+      "duration": 51.278
     },
     {
       "id": "englishpod-dialogue-0024",
@@ -293,8 +293,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0024.mp3",
       "kind": "dg",
       "pdfSha256": "b6b716d6cc13f5b44b8d6370c5d5b38f6a858481d41084a4ff7c9af1bc9ad300",
-      "status": "needs-review",
-      "duration": 59.8204375
+      "status": "ready",
+      "duration": 59.82
     },
     {
       "id": "englishpod-dialogue-0025",
@@ -305,8 +305,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0025.mp3",
       "kind": "dg",
       "pdfSha256": "fc09dfae57517cbf83d5b1deb42c515c6d4df7e0cd511922073b3af4030ab778",
-      "status": "needs-review",
-      "duration": 109.27025
+      "status": "ready",
+      "duration": 109.27
     },
     {
       "id": "englishpod-dialogue-0026",
@@ -317,8 +317,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0026.mp3",
       "kind": "dg",
       "pdfSha256": "736ce5cb8750b8f2fbc4b01adde83c7669cc64e5809d0bc918a63103771f0c5a",
-      "status": "needs-review",
-      "duration": 68.7281875
+      "status": "ready",
+      "duration": 68.728
     },
     {
       "id": "englishpod-dialogue-0027",
@@ -329,8 +329,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0027.mp3",
       "kind": "dg",
       "pdfSha256": "fca276c6b498fc11e3c332c02df9745ec65c268cdfa9761799a6465edbf18982",
-      "status": "needs-review",
-      "duration": 54.6743125
+      "status": "ready",
+      "duration": 54.674
     },
     {
       "id": "englishpod-dialogue-0028",
@@ -341,8 +341,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0028.mp3",
       "kind": "dg",
       "pdfSha256": "f59ebfb402254917dccbdd656e264c9d401da1fb7c8f9913d3ef06c05c962bcd",
-      "status": "needs-review",
-      "duration": 77.3225
+      "status": "ready",
+      "duration": 77.323
     },
     {
       "id": "englishpod-dialogue-0029",
@@ -353,8 +353,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0029.mp3",
       "kind": "dg",
       "pdfSha256": "15f223b7d5f188b6bd93229557fbef5fd88bd694c96c760cc47ba05d09d490f8",
-      "status": "needs-review",
-      "duration": 95.007375
+      "status": "ready",
+      "duration": 95.007
     },
     {
       "id": "englishpod-dialogue-0030",
@@ -365,8 +365,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0030.mp3",
       "kind": "dg",
       "pdfSha256": "be915dc69350f265f2f43c78b0024a3f1ff96b0c95446ce3921091231c7cbc3c",
-      "status": "needs-review",
-      "duration": 98.115875
+      "status": "ready",
+      "duration": 98.116
     },
     {
       "id": "englishpod-dialogue-0031",
@@ -377,8 +377,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0031.mp3",
       "kind": "dg",
       "pdfSha256": "0e93d92d3858372eb5f742dd51ad459d817a078c5daf2369071a21a307262f4c",
-      "status": "needs-review",
-      "duration": 64.6791875
+      "status": "ready",
+      "duration": 64.679
     },
     {
       "id": "englishpod-dialogue-0032",
@@ -389,8 +389,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0032.mp3",
       "kind": "dg",
       "pdfSha256": "1b6d5c5b2f2120222a63199e025e58702f7ce591bb25eb91e6f9f69ae610f7c5",
-      "status": "needs-review",
-      "duration": 95.4514375
+      "status": "ready",
+      "duration": 95.451
     },
     {
       "id": "englishpod-dialogue-0033",
@@ -401,8 +401,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0033.mp3",
       "kind": "dg",
       "pdfSha256": "45265e66964ef5eaf11380e941b4c9417312d9983a407a159580564d8d7683a9",
-      "status": "needs-review",
-      "duration": 51.77475
+      "status": "ready",
+      "duration": 51.775
     },
     {
       "id": "englishpod-dialogue-0034",
@@ -413,8 +413,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0034.mp3",
       "kind": "dg",
       "pdfSha256": "7d357c1fda477688be8841e025a415ad6e9d9c9b2ccbc5e73ae342de5a06782a",
-      "status": "needs-review",
-      "duration": 90.07025
+      "status": "ready",
+      "duration": 90.07
     },
     {
       "id": "englishpod-dialogue-0035",
@@ -425,8 +425,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0035.mp3",
       "kind": "dg",
       "pdfSha256": "5129a126c84a065e91c6d4c66820d49440bf42f6151c6cd5678976f74ac5a359",
-      "status": "needs-review",
-      "duration": 85.5249375
+      "status": "ready",
+      "duration": 85.525
     },
     {
       "id": "englishpod-dialogue-0036",
@@ -437,8 +437,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0036.mp3",
       "kind": "dg",
       "pdfSha256": "72f6833d74d293f095b23d03d0780dc3180583ad90a1cc11281f472df79e4907",
-      "status": "needs-review",
-      "duration": 73.53475
+      "status": "ready",
+      "duration": 73.535
     },
     {
       "id": "englishpod-dialogue-0037",
@@ -449,8 +449,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0037.mp3",
       "kind": "dg",
       "pdfSha256": "4e937c2290ae180982b4f6b4786d0883e8b0071dc7027e4fc71f80bbff058e2a",
-      "status": "needs-review",
-      "duration": 87.51025
+      "status": "ready",
+      "duration": 87.51
     },
     {
       "id": "englishpod-dialogue-0038",
@@ -461,8 +461,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0038.mp3",
       "kind": "dg",
       "pdfSha256": "212ae287a2d4dc2bca09e364e0c4a82a01cfdcb450379dda6a51c9c90252a3ed",
-      "status": "needs-review",
-      "duration": 85.2636875
+      "status": "ready",
+      "duration": 85.264
     },
     {
       "id": "englishpod-dialogue-0039",
@@ -473,8 +473,8 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0039.mp3",
       "kind": "dg",
       "pdfSha256": "cea4171197b78a52a055c093b9a103e83a4b325ed61054a13b6435ea34aa3e99",
-      "status": "needs-review",
-      "duration": 59.5330625
+      "status": "ready",
+      "duration": 59.533
     },
     {
       "id": "englishpod-dialogue-0040",
@@ -485,8 +485,1916 @@
       "audioUrl": "/englishpod/englishpod-dialogue-0040.mp3",
       "kind": "dg",
       "pdfSha256": "3269e18768c55cc632d03f26a33f9386467bdacb118431964909e25103718275",
-      "status": "needs-review",
+      "status": "ready",
       "duration": 61.44
+    },
+    {
+      "id": "englishpod-dialogue-0041",
+      "title": "EnglishPod 041 · Movie Trailer",
+      "englishTitle": "Movie Trailer",
+      "category": "beginner",
+      "lesson": 41,
+      "audioUrl": "/englishpod/englishpod-dialogue-0041.mp3",
+      "kind": "dg",
+      "pdfSha256": "41cc87e6b304e8ff9b84ccc9108018a2656bfa1b8c5e5c2a556c3fd16ca03408",
+      "status": "ready",
+      "duration": 107.285
+    },
+    {
+      "id": "englishpod-dialogue-0042",
+      "title": "EnglishPod 042 · I Need More Time",
+      "englishTitle": "I Need More Time",
+      "category": "beginner",
+      "lesson": 42,
+      "audioUrl": "/englishpod/englishpod-dialogue-0042.mp3",
+      "kind": "dg",
+      "pdfSha256": "ef7cb025a18bc5434dd2fd9b6524f11416f554f30a94c94f7ae9067619c903fb",
+      "status": "ready",
+      "duration": 65.881
+    },
+    {
+      "id": "englishpod-dialogue-0043",
+      "title": "EnglishPod 043 · Applying for a Visa",
+      "englishTitle": "Applying for a Visa",
+      "category": "beginner",
+      "lesson": 43,
+      "audioUrl": "/englishpod/englishpod-dialogue-0043.mp3",
+      "kind": "dg",
+      "pdfSha256": "406ce93725cf595550136fa22e9158c44a5eb52f1b751b98d4d5e422c08e538b",
+      "status": "ready",
+      "duration": 93.022
+    },
+    {
+      "id": "englishpod-dialogue-0044",
+      "title": "EnglishPod 044 · Small Talk",
+      "englishTitle": "Small Talk",
+      "category": "beginner",
+      "lesson": 44,
+      "audioUrl": "/englishpod/englishpod-dialogue-0044.mp3",
+      "kind": "dg",
+      "pdfSha256": "112bf41300c76244a6d4fd4c4cadbb49081dad3cca1b6d6c518c5791be7a26c3",
+      "status": "ready",
+      "duration": 56.085
+    },
+    {
+      "id": "englishpod-dialogue-0045",
+      "title": "EnglishPod 045 · I’m Sorry I love Y ou IV",
+      "englishTitle": "I’m Sorry I love Y ou IV",
+      "category": "intermediate",
+      "lesson": 45,
+      "audioUrl": "/englishpod/englishpod-dialogue-0045.mp3",
+      "kind": "dg",
+      "pdfSha256": "cd0ecd2ab46b0a1b0c68217efd20ce9463f26b9cd416faf99c45de2cbc2b6502",
+      "status": "ready",
+      "duration": 123.611
+    },
+    {
+      "id": "englishpod-dialogue-0046",
+      "title": "EnglishPod 046 · Emergency Room",
+      "englishTitle": "Emergency Room",
+      "category": "intermediate",
+      "lesson": 46,
+      "audioUrl": "/englishpod/englishpod-dialogue-0046.mp3",
+      "kind": "dg",
+      "pdfSha256": "c56a1b74f6a19d0d3bcd03802674be6984edf3e6a25a94fcfd2882f735469ba0",
+      "status": "ready",
+      "duration": 101.46
+    },
+    {
+      "id": "englishpod-dialogue-0047",
+      "title": "EnglishPod 047 · Just In Time Strategy",
+      "englishTitle": "Just In Time Strategy",
+      "category": "advanced",
+      "lesson": 47,
+      "audioUrl": "/englishpod/englishpod-dialogue-0047.mp3",
+      "kind": "dg",
+      "pdfSha256": "4e7f8c274c2bc7a93ff5735fa9f17834e47e244a3c5b1e0567d8d4508734e9a6",
+      "status": "ready",
+      "duration": 119.118
+    },
+    {
+      "id": "englishpod-dialogue-0048",
+      "title": "EnglishPod 048 · Carnival in Rio!",
+      "englishTitle": "Carnival in Rio!",
+      "category": "intermediate",
+      "lesson": 48,
+      "audioUrl": "/englishpod/englishpod-dialogue-0048.mp3",
+      "kind": "dg",
+      "pdfSha256": "52827afaa3457730b30d54efa3e79d3586fbc2f68bf4eaa5adcfbf1219c91578",
+      "status": "ready",
+      "duration": 76.748
+    },
+    {
+      "id": "englishpod-dialogue-0049",
+      "title": "EnglishPod 049 · Daddy Please!",
+      "englishTitle": "Daddy Please!",
+      "category": "beginner",
+      "lesson": 49,
+      "audioUrl": "/englishpod/englishpod-dialogue-0049.mp3",
+      "kind": "dg",
+      "pdfSha256": "3202247127f0af6ae8091977b4f058c7d56e45e610d79238cc091652fc9176b8",
+      "status": "ready",
+      "duration": 52.454
+    },
+    {
+      "id": "englishpod-dialogue-0050",
+      "title": "EnglishPod 050 · New Guy In Town III",
+      "englishTitle": "New Guy In Town III",
+      "category": "beginner",
+      "lesson": 50,
+      "audioUrl": "/englishpod/englishpod-dialogue-0050.mp3",
+      "kind": "dg",
+      "pdfSha256": "cc1bc4edf6ceee33ec57a3d8786d64ca2428ca2bea6b654de9a1709e55cd1568",
+      "status": "ready",
+      "duration": 92.996
+    },
+    {
+      "id": "englishpod-dialogue-0051",
+      "title": "EnglishPod 051 · What a Bargain!",
+      "englishTitle": "What a Bargain!",
+      "category": "beginner",
+      "lesson": 51,
+      "audioUrl": "/englishpod/englishpod-dialogue-0051.mp3",
+      "kind": "dg",
+      "pdfSha256": "06fd22237272bddda8eb13f8c451deed77cb2b5e0c36428aae4e2ed3c66f7cad",
+      "status": "ready",
+      "duration": 65.358
+    },
+    {
+      "id": "englishpod-dialogue-0052",
+      "title": "EnglishPod 052 · Pizza Delivary",
+      "englishTitle": "Pizza Delivary",
+      "category": "beginner",
+      "lesson": 52,
+      "audioUrl": "/englishpod/englishpod-dialogue-0052.mp3",
+      "kind": "dg",
+      "pdfSha256": "8d7f84c6129d5d3875d0b195f2ce4e70a1085c858815c24b59f9bc0f31ae2b6a",
+      "status": "ready",
+      "duration": 50.86
+    },
+    {
+      "id": "englishpod-dialogue-0053",
+      "title": "EnglishPod 053 · Head Chef",
+      "englishTitle": "Head Chef",
+      "category": "beginner",
+      "lesson": 53,
+      "audioUrl": "/englishpod/englishpod-dialogue-0053.mp3",
+      "kind": "dg",
+      "pdfSha256": "9620e3ee6cb43410e67435d9b21ea23eccbd19126a86b96c84778afa609d1514",
+      "status": "ready",
+      "duration": 57.025
+    },
+    {
+      "id": "englishpod-dialogue-0054",
+      "title": "EnglishPod 054 · I’m Sorry I Love Y ou V",
+      "englishTitle": "I’m Sorry I Love Y ou V",
+      "category": "intermediate",
+      "lesson": 54,
+      "audioUrl": "/englishpod/englishpod-dialogue-0054.mp3",
+      "kind": "dg",
+      "pdfSha256": "49cb7596420f5245f27956d42c694f4b7e585e2031830919fe83a4b3fa365854",
+      "status": "ready",
+      "duration": 113.162
+    },
+    {
+      "id": "englishpod-dialogue-0055",
+      "title": "EnglishPod 055 · Hockey",
+      "englishTitle": "Hockey",
+      "category": "intermediate",
+      "lesson": 55,
+      "audioUrl": "/englishpod/englishpod-dialogue-0055.mp3",
+      "kind": "dg",
+      "pdfSha256": "4176cefa7e963726a4a5bc626f884fa638877a7750085e2157097817f8a0f051",
+      "status": "ready",
+      "duration": 67.997
+    },
+    {
+      "id": "englishpod-dialogue-0056",
+      "title": "EnglishPod 056 · Planning a Bank Robbery",
+      "englishTitle": "Planning a Bank Robbery",
+      "category": "beginner",
+      "lesson": 56,
+      "audioUrl": "/englishpod/englishpod-dialogue-0056.mp3",
+      "kind": "dg",
+      "pdfSha256": "6e9430a9a85637ab137051d1d1cd0fc137a3b663b8bd84c1b188aabe6f807afd",
+      "status": "ready",
+      "duration": 63.033
+    },
+    {
+      "id": "englishpod-dialogue-0057",
+      "title": "EnglishPod 057 · Malfunction",
+      "englishTitle": "Malfunction",
+      "category": "beginner",
+      "lesson": 57,
+      "audioUrl": "/englishpod/englishpod-dialogue-0057.mp3",
+      "kind": "dg",
+      "pdfSha256": "6aec0d2fcd1effe2b4177091c538125362b95f619d99c2c9e276d5ed8033a90c",
+      "status": "ready",
+      "duration": 107.807
+    },
+    {
+      "id": "englishpod-dialogue-0058",
+      "title": "EnglishPod 058 · This Is Y our Captain Speaking",
+      "englishTitle": "This Is Y our Captain Speaking",
+      "category": "beginner",
+      "lesson": 58,
+      "audioUrl": "/englishpod/englishpod-dialogue-0058.mp3",
+      "kind": "dg",
+      "pdfSha256": "68cbb38b22d5410c97d6f9e9fadf8e7ed25424bb78b3c137ba69fae8c67b9e15",
+      "status": "ready",
+      "duration": 93.649
+    },
+    {
+      "id": "englishpod-dialogue-0059",
+      "title": "EnglishPod 059 · Job Interview I",
+      "englishTitle": "Job Interview I",
+      "category": "advanced",
+      "lesson": 59,
+      "audioUrl": "/englishpod/englishpod-dialogue-0059.mp3",
+      "kind": "dg",
+      "pdfSha256": "23c563c77c832e3e149dc76a131d34fb41ee2949003faa307668efb8a43271e8",
+      "status": "ready",
+      "duration": 89.704
+    },
+    {
+      "id": "englishpod-dialogue-0060",
+      "title": "EnglishPod 060 · New Guy in Town IV",
+      "englishTitle": "New Guy in Town IV",
+      "category": "intermediate",
+      "lesson": 60,
+      "audioUrl": "/englishpod/englishpod-dialogue-0060.mp3",
+      "kind": "dg",
+      "pdfSha256": "aff2fc9309a9a3ffad04e17c1f2484d5fc8ac38b1a610f2eaa8ae0b6bf6a4833",
+      "status": "ready",
+      "duration": 83.252
+    },
+    {
+      "id": "englishpod-dialogue-0061",
+      "title": "EnglishPod 061 · Swim faster!",
+      "englishTitle": "Swim faster!",
+      "category": "beginner",
+      "lesson": 61,
+      "audioUrl": "/englishpod/englishpod-dialogue-0061.mp3",
+      "kind": "dg",
+      "pdfSha256": "44ecb73e86bdf8b01332d33f113bb71d519d2f28b752777f84203d0eccb8d272",
+      "status": "ready",
+      "duration": 62.067
+    },
+    {
+      "id": "englishpod-dialogue-0062",
+      "title": "EnglishPod 062 · Job Interview II",
+      "englishTitle": "Job Interview II",
+      "category": "beginner",
+      "lesson": 62,
+      "audioUrl": "/englishpod/englishpod-dialogue-0062.mp3",
+      "kind": "dg",
+      "pdfSha256": "6b978ad331fe80de2483b8c32f0644fe4616990c01adda5dc28e1c63dad57da6",
+      "status": "ready",
+      "duration": 106.214
+    },
+    {
+      "id": "englishpod-dialogue-0063",
+      "title": "EnglishPod 063 · Receptionist",
+      "englishTitle": "Receptionist",
+      "category": "beginner",
+      "lesson": 63,
+      "audioUrl": "/englishpod/englishpod-dialogue-0063.mp3",
+      "kind": "dg",
+      "pdfSha256": "e9c9bd7bbd3e6bf8c85930fcf633f314214b9adcbff06efee74c9f8c7a325948",
+      "status": "ready",
+      "duration": 59.899
+    },
+    {
+      "id": "englishpod-dialogue-0064",
+      "title": "EnglishPod 064 · I’m Sorry I Love Y ou VI",
+      "englishTitle": "I’m Sorry I Love Y ou VI",
+      "category": "beginner",
+      "lesson": 64,
+      "audioUrl": "/englishpod/englishpod-dialogue-0064.mp3",
+      "kind": "dg",
+      "pdfSha256": "7140980f8e120826592f746188fb0cf677d5572993a201e145e14981a5e7e1a3",
+      "status": "ready",
+      "duration": 117.551
+    },
+    {
+      "id": "englishpod-dialogue-0065",
+      "title": "EnglishPod 065 · Job Interview III",
+      "englishTitle": "Job Interview III",
+      "category": "beginner",
+      "lesson": 65,
+      "audioUrl": "/englishpod/englishpod-dialogue-0065.mp3",
+      "kind": "dg",
+      "pdfSha256": "2c0522d2fc479cb6b235b59fa90b44b462991248943f58aa83de34ee25d26e9a",
+      "status": "ready",
+      "duration": 114.73
+    },
+    {
+      "id": "englishpod-dialogue-0066",
+      "title": "EnglishPod 066 · Calling The Office",
+      "englishTitle": "Calling The Office",
+      "category": "beginner",
+      "lesson": 66,
+      "audioUrl": "/englishpod/englishpod-dialogue-0066.mp3",
+      "kind": "dg",
+      "pdfSha256": "6c58748611df1b73a23bd763c67b665c11ce8ecd9b39e68815de44c6b555a037",
+      "status": "ready",
+      "duration": 67.5
+    },
+    {
+      "id": "englishpod-dialogue-0067",
+      "title": "EnglishPod 067 · Soccer",
+      "englishTitle": "Soccer",
+      "category": "beginner",
+      "lesson": 67,
+      "audioUrl": "/englishpod/englishpod-dialogue-0067.mp3",
+      "kind": "dg",
+      "pdfSha256": "8648441a6cd80a52357ff9b9f7b6b26c2365957630f75dea00b73f8d02efb041",
+      "status": "ready",
+      "duration": 85.133
+    },
+    {
+      "id": "englishpod-dialogue-0068",
+      "title": "EnglishPod 068 · Groundbreaking Research",
+      "englishTitle": "Groundbreaking Research",
+      "category": "beginner",
+      "lesson": 68,
+      "audioUrl": "/englishpod/englishpod-dialogue-0068.mp3",
+      "kind": "dg",
+      "pdfSha256": "bd41ead7161c262f2ff1eb283b115ada24dde28abd6d2823724a51a54e4e7549",
+      "status": "ready",
+      "duration": 60.369
+    },
+    {
+      "id": "englishpod-dialogue-0069",
+      "title": "EnglishPod 069 · How Would Y ou Like Y our Eggs?",
+      "englishTitle": "How Would Y ou Like Y our Eggs?",
+      "category": "beginner",
+      "lesson": 69,
+      "audioUrl": "/englishpod/englishpod-dialogue-0069.mp3",
+      "kind": "dg",
+      "pdfSha256": "5285177791ce41a69133c63c91597da7ca801ed9d77707d8e21666a80e8a9912",
+      "status": "ready",
+      "duration": 73.195
+    },
+    {
+      "id": "englishpod-dialogue-0070",
+      "title": "EnglishPod 070 · Buying Underwear",
+      "englishTitle": "Buying Underwear",
+      "category": "advanced",
+      "lesson": 70,
+      "audioUrl": "/englishpod/englishpod-dialogue-0070.mp3",
+      "kind": "dg",
+      "pdfSha256": "7123d2dcbcba0288f3632eff9b1c187c9713538ad5859e7837ee5b97601dec86",
+      "status": "ready",
+      "duration": 82.521
+    },
+    {
+      "id": "englishpod-dialogue-0071",
+      "title": "EnglishPod 071 · Happy Hour",
+      "englishTitle": "Happy Hour",
+      "category": "beginner",
+      "lesson": 71,
+      "audioUrl": "/englishpod/englishpod-dialogue-0071.mp3",
+      "kind": "dg",
+      "pdfSha256": "6fc943dc42952ec89e80ae4d9bdcbb26552958d787704ad8cef91f260d1d5386",
+      "status": "ready",
+      "duration": 40.725
+    },
+    {
+      "id": "englishpod-dialogue-0072",
+      "title": "EnglishPod 072 · Y ou Are Fired!",
+      "englishTitle": "Y ou Are Fired!",
+      "category": "intermediate",
+      "lesson": 72,
+      "audioUrl": "/englishpod/englishpod-dialogue-0072.mp3",
+      "kind": "dg",
+      "pdfSha256": "a29eae3d1fca23a736aa37fe2bf19d60ba2a9b2c2c303019ec3d70fbb2f76af2",
+      "status": "ready",
+      "duration": 69.878
+    },
+    {
+      "id": "englishpod-dialogue-0073",
+      "title": "EnglishPod 073 · Which Finger?",
+      "englishTitle": "Which Finger?",
+      "category": "beginner",
+      "lesson": 73,
+      "audioUrl": "/englishpod/englishpod-dialogue-0073.mp3",
+      "kind": "dg",
+      "pdfSha256": "fb59c004343a191af9277a4974a6bfef4e3d42446ac18cd0bf9db2b23296d53b",
+      "status": "ready",
+      "duration": 68.31
+    },
+    {
+      "id": "englishpod-dialogue-0074",
+      "title": "EnglishPod 074 · What Am I Thinking!",
+      "englishTitle": "What Am I Thinking!",
+      "category": "beginner",
+      "lesson": 74,
+      "audioUrl": "/englishpod/englishpod-dialogue-0074.mp3",
+      "kind": "dg",
+      "pdfSha256": "8afb5531dd5be3c6fa10a323cf2e2125ab03c07879fba4481fdc30b4d8a8367b",
+      "status": "ready",
+      "duration": 93.153
+    },
+    {
+      "id": "englishpod-dialogue-0075",
+      "title": "EnglishPod 075 · Going To The Dentist",
+      "englishTitle": "Going To The Dentist",
+      "category": "beginner",
+      "lesson": 75,
+      "audioUrl": "/englishpod/englishpod-dialogue-0075.mp3",
+      "kind": "dg",
+      "pdfSha256": "8ce74dfa0608aea08523c3f431939a92288a8f9d1b5bbb39abdac4abf5b2560d",
+      "status": "ready",
+      "duration": 100.963
+    },
+    {
+      "id": "englishpod-dialogue-0076",
+      "title": "EnglishPod 076 · Learning Simple Math",
+      "englishTitle": "Learning Simple Math",
+      "category": "beginner",
+      "lesson": 76,
+      "audioUrl": "/englishpod/englishpod-dialogue-0076.mp3",
+      "kind": "dg",
+      "pdfSha256": "cd3f2bb53202a68fe79a6426394711da70bd118077a5ec2d753440ae0df8e668",
+      "status": "ready",
+      "duration": 59.011
+    },
+    {
+      "id": "englishpod-dialogue-0077",
+      "title": "EnglishPod 077 · F1 Racing",
+      "englishTitle": "F1 Racing",
+      "category": "beginner",
+      "lesson": 77,
+      "audioUrl": "/englishpod/englishpod-dialogue-0077.mp3",
+      "kind": "dg",
+      "pdfSha256": "59cf971396487122a2b86f7849d6e6085483b105c7f95a84cc86b646d6728e01",
+      "status": "ready",
+      "duration": 58.958
+    },
+    {
+      "id": "englishpod-dialogue-0078",
+      "title": "EnglishPod 078 · International Workers Day",
+      "englishTitle": "International Workers Day",
+      "category": "beginner",
+      "lesson": 78,
+      "audioUrl": "/englishpod/englishpod-dialogue-0078.mp3",
+      "kind": "dg",
+      "pdfSha256": "65d9067ff0ca02dc229c96c6e112f53345d66f0a723dd492aed842ecda5ea5fd",
+      "status": "ready",
+      "duration": 117.838
+    },
+    {
+      "id": "englishpod-dialogue-0079",
+      "title": "EnglishPod 079 · Funky Galaxy Battles",
+      "englishTitle": "Funky Galaxy Battles",
+      "category": "beginner",
+      "lesson": 79,
+      "audioUrl": "/englishpod/englishpod-dialogue-0079.mp3",
+      "kind": "dg",
+      "pdfSha256": "f11f2b6580ef1c0735e2cab4b57bc8c9d4baf81eef1737c7c8d248a6ae0611b0",
+      "status": "ready",
+      "duration": 100.153
+    },
+    {
+      "id": "englishpod-dialogue-0080",
+      "title": "EnglishPod 080 · I’m Sorry I Love Y ou VII",
+      "englishTitle": "I’m Sorry I Love Y ou VII",
+      "category": "beginner",
+      "lesson": 80,
+      "audioUrl": "/englishpod/englishpod-dialogue-0080.mp3",
+      "kind": "dg",
+      "pdfSha256": "5d2dc8a1be98e542d4bc5ded76cdf28079f0abdb8a9347b9ce6317965899ee26",
+      "status": "ready",
+      "duration": 83.67
+    },
+    {
+      "id": "englishpod-dialogue-0081",
+      "title": "EnglishPod 081 · Getting A Hair Cut",
+      "englishTitle": "Getting A Hair Cut",
+      "category": "beginner",
+      "lesson": 81,
+      "audioUrl": "/englishpod/englishpod-dialogue-0081.mp3",
+      "kind": "dg",
+      "pdfSha256": "b5a13c2be730cf1ef79c9c75184f2b3405aa1d43d4bad83ea24835c7c5b8ae9a",
+      "status": "ready",
+      "duration": 86.282
+    },
+    {
+      "id": "englishpod-dialogue-0082",
+      "title": "EnglishPod 082 · New Guy In Town V",
+      "englishTitle": "New Guy In Town V",
+      "category": "beginner",
+      "lesson": 82,
+      "audioUrl": "/englishpod/englishpod-dialogue-0082.mp3",
+      "kind": "dg",
+      "pdfSha256": "28d76a7a8c935107b2f41d4b9684973097ab59ee46d43c19cc110c5d7f17a7bf",
+      "status": "ready",
+      "duration": 145.946
+    },
+    {
+      "id": "englishpod-dialogue-0083",
+      "title": "EnglishPod 083 · Using The ATM",
+      "englishTitle": "Using The ATM",
+      "category": "beginner",
+      "lesson": 83,
+      "audioUrl": "/englishpod/englishpod-dialogue-0083.mp3",
+      "kind": "dg",
+      "pdfSha256": "b75714cfa30575c7c3be5a378a788050869edfd76d026e149f4e6ec6e08fc8e2",
+      "status": "ready",
+      "duration": 88.581
+    },
+    {
+      "id": "englishpod-dialogue-0084",
+      "title": "EnglishPod 084 · At The Pharmacy",
+      "englishTitle": "At The Pharmacy",
+      "category": "beginner",
+      "lesson": 84,
+      "audioUrl": "/englishpod/englishpod-dialogue-0084.mp3",
+      "kind": "dg",
+      "pdfSha256": "cfb16be8f09761dba4dc4d476ebfffa6e4d662c5360c9a3d0670b12632920736",
+      "status": "ready",
+      "duration": 64.549
+    },
+    {
+      "id": "englishpod-dialogue-0085",
+      "title": "EnglishPod 085 · Baseball",
+      "englishTitle": "Baseball",
+      "category": "beginner",
+      "lesson": 85,
+      "audioUrl": "/englishpod/englishpod-dialogue-0085.mp3",
+      "kind": "dg",
+      "pdfSha256": "bdf70989a494edbde835b578b601914d07b9212ae1d2b9cae799fbfb82be305e",
+      "status": "ready",
+      "duration": 79.987
+    },
+    {
+      "id": "englishpod-dialogue-0086",
+      "title": "EnglishPod 086 · Looking for an Apartment",
+      "englishTitle": "Looking for an Apartment",
+      "category": "beginner",
+      "lesson": 86,
+      "audioUrl": "/englishpod/englishpod-dialogue-0086.mp3",
+      "kind": "dg",
+      "pdfSha256": "1a26b19dc2c7d79406c22d69acca0776c419f20c2310f917c73ea3f1732614a1",
+      "status": "ready",
+      "duration": 97.541
+    },
+    {
+      "id": "englishpod-dialogue-0087",
+      "title": "EnglishPod 087 · Star Trek The Lost Generation",
+      "englishTitle": "Star Trek The Lost Generation",
+      "category": "beginner",
+      "lesson": 87,
+      "audioUrl": "/englishpod/englishpod-dialogue-0087.mp3",
+      "kind": "dg",
+      "pdfSha256": "bc777f7940537103b73d24f4f6636940a79917988cb041d99dea2d23347e2a71",
+      "status": "ready",
+      "duration": 59.272
+    },
+    {
+      "id": "englishpod-dialogue-0088",
+      "title": "EnglishPod 088 · Will Y ou Be My Girlfriend?",
+      "englishTitle": "Will Y ou Be My Girlfriend?",
+      "category": "beginner",
+      "lesson": 88,
+      "audioUrl": "/englishpod/englishpod-dialogue-0088.mp3",
+      "kind": "dg",
+      "pdfSha256": "7f3d55c2427756eb3c56d8c523cf77f591ce8d68f644dabc5261194f16844765",
+      "status": "ready",
+      "duration": 62.041
+    },
+    {
+      "id": "englishpod-dialogue-0089",
+      "title": "EnglishPod 089 · At The Airport",
+      "englishTitle": "At The Airport",
+      "category": "beginner",
+      "lesson": 89,
+      "audioUrl": "/englishpod/englishpod-dialogue-0089.mp3",
+      "kind": "dg",
+      "pdfSha256": "8c6f86872adb110c1739281a648861e76c9e6f1f714e15215e685904c96b0690",
+      "status": "ready",
+      "duration": 75.05
+    },
+    {
+      "id": "englishpod-dialogue-0090",
+      "title": "EnglishPod 090 · I’m Sorry I Love Y ou VIII",
+      "englishTitle": "I’m Sorry I Love Y ou VIII",
+      "category": "beginner",
+      "lesson": 90,
+      "audioUrl": "/englishpod/englishpod-dialogue-0090.mp3",
+      "kind": "dg",
+      "pdfSha256": "bcd529f81fa07f63e4716141fe4485e6c8676d23520ff3b1e8b7724e370dde91",
+      "status": "ready",
+      "duration": 133.643
+    },
+    {
+      "id": "englishpod-dialogue-0091",
+      "title": "EnglishPod 091 · Aliens!",
+      "englishTitle": "Aliens!",
+      "category": "beginner",
+      "lesson": 91,
+      "audioUrl": "/englishpod/englishpod-dialogue-0091.mp3",
+      "kind": "dg",
+      "pdfSha256": "c75e878ae611dacd8077888588f10f2a45cf4bcbe288b4a2c71c02dcd4c19c98",
+      "status": "ready",
+      "duration": 114.338
+    },
+    {
+      "id": "englishpod-dialogue-0092",
+      "title": "EnglishPod 092 · 1950’s",
+      "englishTitle": "1950’s",
+      "category": "beginner",
+      "lesson": 92,
+      "audioUrl": "/englishpod/englishpod-dialogue-0092.mp3",
+      "kind": "dg",
+      "pdfSha256": "d533c8c6e677995e4ddf180761a94708b82e57e44f6eb85c447f4aa81f18aed1",
+      "status": "ready",
+      "duration": 39.941
+    },
+    {
+      "id": "englishpod-dialogue-0093",
+      "title": "EnglishPod 093 · Volleyball",
+      "englishTitle": "Volleyball",
+      "category": "intermediate",
+      "lesson": 93,
+      "audioUrl": "/englishpod/englishpod-dialogue-0093.mp3",
+      "kind": "dg",
+      "pdfSha256": "96103338bf1165214e79ea438b346751b0adae3bf5ac490bfed538bdba52653a",
+      "status": "ready",
+      "duration": 73.927
+    },
+    {
+      "id": "englishpod-dialogue-0094",
+      "title": "EnglishPod 094 · Big Bang Theory",
+      "englishTitle": "Big Bang Theory",
+      "category": "beginner",
+      "lesson": 94,
+      "audioUrl": "/englishpod/englishpod-dialogue-0094.mp3",
+      "kind": "dg",
+      "pdfSha256": "ad88a867da8b944d4ebc62de9c9d924d6112319df5e3e4275788dddcfdf1d321",
+      "status": "ready",
+      "duration": 87.353
+    },
+    {
+      "id": "englishpod-dialogue-0095",
+      "title": "EnglishPod 095 · Talking About a Past Event",
+      "englishTitle": "Talking About a Past Event",
+      "category": "beginner",
+      "lesson": 95,
+      "audioUrl": "/englishpod/englishpod-dialogue-0095.mp3",
+      "kind": "dg",
+      "pdfSha256": "907c0808eb3c989d1f8346018dd6f243ac085173272064c0a68e0457e81499de",
+      "status": "ready",
+      "duration": 50.051
+    },
+    {
+      "id": "englishpod-dialogue-0096",
+      "title": "EnglishPod 096 · 1960’s English",
+      "englishTitle": "1960’s English",
+      "category": "beginner",
+      "lesson": 96,
+      "audioUrl": "/englishpod/englishpod-dialogue-0096.mp3",
+      "kind": "dg",
+      "pdfSha256": "022dbe3a1e2918422ddb9b43795550a70e83d6d7c22167580554d3fec7d663eb",
+      "status": "ready",
+      "duration": 42.397
+    },
+    {
+      "id": "englishpod-dialogue-0097",
+      "title": "EnglishPod 097 · Weather Forecast",
+      "englishTitle": "Weather Forecast",
+      "category": "beginner",
+      "lesson": 97,
+      "audioUrl": "/englishpod/englishpod-dialogue-0097.mp3",
+      "kind": "dg",
+      "pdfSha256": "44f5f19fcc8678c8367f940127c130d6611d950fdd13e5b21620768d1fbf378e",
+      "status": "ready",
+      "duration": 72.229
+    },
+    {
+      "id": "englishpod-dialogue-0098",
+      "title": "EnglishPod 098 · Flattering",
+      "englishTitle": "Flattering",
+      "category": "beginner",
+      "lesson": 98,
+      "audioUrl": "/englishpod/englishpod-dialogue-0098.mp3",
+      "kind": "dg",
+      "pdfSha256": "b341c68196ff64edbd07bf4fd2af316c21afa4dc310f0086a47cf68e6bfed61d",
+      "status": "ready",
+      "duration": 91.977
+    },
+    {
+      "id": "englishpod-dialogue-0099",
+      "title": "EnglishPod 099 · Movie Review",
+      "englishTitle": "Movie Review",
+      "category": "beginner",
+      "lesson": 99,
+      "audioUrl": "/englishpod/englishpod-dialogue-0099.mp3",
+      "kind": "dg",
+      "pdfSha256": "ca3399eed4a347b07dcebc1aa830749c794e3ffff022534346f69b35eb991039",
+      "status": "ready",
+      "duration": 109.61
+    },
+    {
+      "id": "englishpod-dialogue-0100",
+      "title": "EnglishPod 100 · Where are you from?",
+      "englishTitle": "Where are you from?",
+      "category": "beginner",
+      "lesson": 100,
+      "audioUrl": "/englishpod/englishpod-dialogue-0100.mp3",
+      "kind": "dg",
+      "pdfSha256": "f0a3d7b4674cb71c02f7b1b506d15b981ef4d1eb7036551076c9c840066c9890",
+      "status": "ready",
+      "duration": 75.363
+    },
+    {
+      "id": "englishpod-dialogue-0101",
+      "title": "EnglishPod 101 · 1970’s",
+      "englishTitle": "1970’s",
+      "category": "beginner",
+      "lesson": 101,
+      "audioUrl": "/englishpod/englishpod-dialogue-0101.mp3",
+      "kind": "dg",
+      "pdfSha256": "c5044498963169a7128243d963dabb475c6a22896045a170003d19521e1ec822",
+      "status": "ready",
+      "duration": 54.857
+    },
+    {
+      "id": "englishpod-dialogue-0102",
+      "title": "EnglishPod 102 · Global Warming",
+      "englishTitle": "Global Warming",
+      "category": "beginner",
+      "lesson": 102,
+      "audioUrl": "/englishpod/englishpod-dialogue-0102.mp3",
+      "kind": "dg",
+      "pdfSha256": "26c270c801a8dc1c75a9b1b819c326a407fce61712dd4ddf146ef51a9b21d091",
+      "status": "ready",
+      "duration": 138.527
+    },
+    {
+      "id": "englishpod-dialogue-0103",
+      "title": "EnglishPod 103 · Baby, I’m Sorry",
+      "englishTitle": "Baby, I’m Sorry",
+      "category": "beginner",
+      "lesson": 103,
+      "audioUrl": "/englishpod/englishpod-dialogue-0103.mp3",
+      "kind": "dg",
+      "pdfSha256": "a41ecd390eb1544a6a552d13d91947f106f6053e69a1b4cbc5cc97d9b26eb20c",
+      "status": "ready",
+      "duration": 65.332
+    },
+    {
+      "id": "englishpod-dialogue-0104",
+      "title": "EnglishPod 104 · Skiing",
+      "englishTitle": "Skiing",
+      "category": "beginner",
+      "lesson": 104,
+      "audioUrl": "/englishpod/englishpod-dialogue-0104.mp3",
+      "kind": "dg",
+      "pdfSha256": "fa80626bec4d544826429fccdc69f80ff8d2c57977ed94717c35f49cbc8b25fd",
+      "status": "ready",
+      "duration": 114.39
+    },
+    {
+      "id": "englishpod-dialogue-0105",
+      "title": "EnglishPod 105 · Job Well Done",
+      "englishTitle": "Job Well Done",
+      "category": "beginner",
+      "lesson": 105,
+      "audioUrl": "/englishpod/englishpod-dialogue-0105.mp3",
+      "kind": "dg",
+      "pdfSha256": "8874fd307675bf8d597cecc9b72029f4753bfee148eae7c97d67617febf742ee",
+      "status": "ready",
+      "duration": 62.407
+    },
+    {
+      "id": "englishpod-dialogue-0106",
+      "title": "EnglishPod 106 · Mobile Phone Plan",
+      "englishTitle": "Mobile Phone Plan",
+      "category": "beginner",
+      "lesson": 106,
+      "audioUrl": "/englishpod/englishpod-dialogue-0106.mp3",
+      "kind": "dg",
+      "pdfSha256": "07628a6f583807bc3795d41b64e7c5eab130cfff6868fcc7599038396bcbee95",
+      "status": "ready",
+      "duration": 76.852
+    },
+    {
+      "id": "englishpod-dialogue-0107",
+      "title": "EnglishPod 107 · Complaining at a Restaurant",
+      "englishTitle": "Complaining at a Restaurant",
+      "category": "beginner",
+      "lesson": 107,
+      "audioUrl": "/englishpod/englishpod-dialogue-0107.mp3",
+      "kind": "dg",
+      "pdfSha256": "81d365c697fb9008ef19ce5dad400ff8f1c7fb33d7d7e73fbf2882fd7f0b60c3",
+      "status": "ready",
+      "duration": 103.21
+    },
+    {
+      "id": "englishpod-dialogue-0108",
+      "title": "EnglishPod 108 · Bad news, boss.",
+      "englishTitle": "Bad news, boss.",
+      "category": "beginner",
+      "lesson": 108,
+      "audioUrl": "/englishpod/englishpod-dialogue-0108.mp3",
+      "kind": "dg",
+      "pdfSha256": "175415ca087fdb387c0e7e05f035107053c3bfac099f072c5a917e17f7689718",
+      "status": "ready",
+      "duration": 97.254
+    },
+    {
+      "id": "englishpod-dialogue-0109",
+      "title": "EnglishPod 109 · Breaking Up",
+      "englishTitle": "Breaking Up",
+      "category": "beginner",
+      "lesson": 109,
+      "audioUrl": "/englishpod/englishpod-dialogue-0109.mp3",
+      "kind": "dg",
+      "pdfSha256": "933836f2b0ca3850e144d4cb22e7ffcd5eef32b18de96c2e79b045b46e3e453e",
+      "status": "ready",
+      "duration": 133.329
+    },
+    {
+      "id": "englishpod-dialogue-0110",
+      "title": "EnglishPod 110 · Registering for University",
+      "englishTitle": "Registering for University",
+      "category": "beginner",
+      "lesson": 110,
+      "audioUrl": "/englishpod/englishpod-dialogue-0110.mp3",
+      "kind": "dg",
+      "pdfSha256": "0f9e87cbdb68748433a31d0ba3d59f91b1004cb7faafcf2fcb871c9d5fd0963c",
+      "status": "ready",
+      "duration": 70.87
+    },
+    {
+      "id": "englishpod-dialogue-0111",
+      "title": "EnglishPod 111 · Golf",
+      "englishTitle": "Golf",
+      "category": "beginner",
+      "lesson": 111,
+      "audioUrl": "/englishpod/englishpod-dialogue-0111.mp3",
+      "kind": "dg",
+      "pdfSha256": "4a925606e1a5499737e1795859059de86f9cdbb998d1cdc526a8047d5a8cf8e5",
+      "status": "ready",
+      "duration": 88.163
+    },
+    {
+      "id": "englishpod-dialogue-0112",
+      "title": "EnglishPod 112 · Dr. Plumber",
+      "englishTitle": "Dr. Plumber",
+      "category": "beginner",
+      "lesson": 112,
+      "audioUrl": "/englishpod/englishpod-dialogue-0112.mp3",
+      "kind": "dg",
+      "pdfSha256": "1c007c8119c14e178fdf0bb2345bdabcd5330328be9ce6a63440e2bb92e01809",
+      "status": "ready",
+      "duration": 89.182
+    },
+    {
+      "id": "englishpod-dialogue-0113",
+      "title": "EnglishPod 113 · Sorry I’m Late",
+      "englishTitle": "Sorry I’m Late",
+      "category": "beginner",
+      "lesson": 113,
+      "audioUrl": "/englishpod/englishpod-dialogue-0113.mp3",
+      "kind": "dg",
+      "pdfSha256": "2e115896c091983ff97b25073923ec9dfe4ba87f2c15b98542bfc37afca66ef6",
+      "status": "ready",
+      "duration": 65.228
+    },
+    {
+      "id": "englishpod-dialogue-0114",
+      "title": "EnglishPod 114 · 1980’s",
+      "englishTitle": "1980’s",
+      "category": "beginner",
+      "lesson": 114,
+      "audioUrl": "/englishpod/englishpod-dialogue-0114.mp3",
+      "kind": "dg",
+      "pdfSha256": "25e6573978de1ead1d1910e209a396dc16aefae7cfbe3fa567e63e671389ffc1",
+      "status": "ready",
+      "duration": 68.284
+    },
+    {
+      "id": "englishpod-dialogue-0115",
+      "title": "EnglishPod 115 · I Don’t Feel So Good",
+      "englishTitle": "I Don’t Feel So Good",
+      "category": "beginner",
+      "lesson": 115,
+      "audioUrl": "/englishpod/englishpod-dialogue-0115.mp3",
+      "kind": "dg",
+      "pdfSha256": "34c1ef57b19edc4a12d5e6cf44ba7fd276b67d23cd7c35311fe927399a100b71",
+      "status": "ready",
+      "duration": 68.598
+    },
+    {
+      "id": "englishpod-dialogue-0116",
+      "title": "EnglishPod 116 · You Missed The Deadline!",
+      "englishTitle": "You Missed The Deadline!",
+      "category": "beginner",
+      "lesson": 116,
+      "audioUrl": "/englishpod/englishpod-dialogue-0116.mp3",
+      "kind": "dg",
+      "pdfSha256": "6a7ea9a4f8d5dcd46f992cd39872f9db205c1e4a1425d0412601699ca06efcf9",
+      "status": "ready",
+      "duration": 106.658
+    },
+    {
+      "id": "englishpod-dialogue-0117",
+      "title": "EnglishPod 117 · I’m Sorry I Love Y ou IX",
+      "englishTitle": "I’m Sorry I Love Y ou IX",
+      "category": "beginner",
+      "lesson": 117,
+      "audioUrl": "/englishpod/englishpod-dialogue-0117.mp3",
+      "kind": "dg",
+      "pdfSha256": "805709df3847fb0153015be309a4b06e17cfe5813f87342e174e02eb070cf2c2",
+      "status": "ready",
+      "duration": 128.627
+    },
+    {
+      "id": "englishpod-dialogue-0118",
+      "title": "EnglishPod 118 · Baby Talk",
+      "englishTitle": "Baby Talk",
+      "category": "beginner",
+      "lesson": 118,
+      "audioUrl": "/englishpod/englishpod-dialogue-0118.mp3",
+      "kind": "dg",
+      "pdfSha256": "a3a1ebbfd7760cebc0fcd054b42cff4767cf6c888e88963cd0980e125f7b2c10",
+      "status": "ready",
+      "duration": 83.148
+    },
+    {
+      "id": "englishpod-dialogue-0119",
+      "title": "EnglishPod 119 · Being Scared",
+      "englishTitle": "Being Scared",
+      "category": "beginner",
+      "lesson": 119,
+      "audioUrl": "/englishpod/englishpod-dialogue-0119.mp3",
+      "kind": "dg",
+      "pdfSha256": "1eab515d59e8215370ab22f2a8fe1a42e54eb1e41eabb372fe5f2418cf699c40",
+      "status": "ready",
+      "duration": 71.523
+    },
+    {
+      "id": "englishpod-dialogue-0120",
+      "title": "EnglishPod 120 · Boxing",
+      "englishTitle": "Boxing",
+      "category": "beginner",
+      "lesson": 120,
+      "audioUrl": "/englishpod/englishpod-dialogue-0120.mp3",
+      "kind": "dg",
+      "pdfSha256": "dd589a26db069e8a25d5c660eb854519565a52dc228646891f84ef88f88e4508",
+      "status": "ready",
+      "duration": 133.303
+    },
+    {
+      "id": "englishpod-dialogue-0121",
+      "title": "EnglishPod 121 · Presidential Speech",
+      "englishTitle": "Presidential Speech",
+      "category": "beginner",
+      "lesson": 121,
+      "audioUrl": "/englishpod/englishpod-dialogue-0121.mp3",
+      "kind": "dg",
+      "pdfSha256": "0189f2e099dae5820c3788f40f7c7521656603758065e31f8df09e098ed29093",
+      "status": "ready",
+      "duration": 80.692
+    },
+    {
+      "id": "englishpod-dialogue-0122",
+      "title": "EnglishPod 122 · Supermarket Cashier",
+      "englishTitle": "Supermarket Cashier",
+      "category": "beginner",
+      "lesson": 122,
+      "audioUrl": "/englishpod/englishpod-dialogue-0122.mp3",
+      "kind": "dg",
+      "pdfSha256": "d97dd0e030c1bbf48cccb4719440b8764c0ea6e4b2c48a606da27faa9856b8b1",
+      "status": "ready",
+      "duration": 80.954
+    },
+    {
+      "id": "englishpod-dialogue-0123",
+      "title": "EnglishPod 123 · 1990’s",
+      "englishTitle": "1990’s",
+      "category": "beginner",
+      "lesson": 123,
+      "audioUrl": "/englishpod/englishpod-dialogue-0123.mp3",
+      "kind": "dg",
+      "pdfSha256": "bcbf49e51f7245919b883d845b4d5d520788b253fff43ce5247b6b64fe6126a5",
+      "status": "ready",
+      "duration": 96.444
+    },
+    {
+      "id": "englishpod-dialogue-0124",
+      "title": "EnglishPod 124 · Tools",
+      "englishTitle": "Tools",
+      "category": "beginner",
+      "lesson": 124,
+      "audioUrl": "/englishpod/englishpod-dialogue-0124.mp3",
+      "kind": "dg",
+      "pdfSha256": "54be2ce90cc54e0db28aa6dd985fac30d8c9a82b46cfdc659e684a53f0cb1f5f",
+      "status": "ready",
+      "duration": 108.878
+    },
+    {
+      "id": "englishpod-dialogue-0125",
+      "title": "EnglishPod 125 · No Smoking!",
+      "englishTitle": "No Smoking!",
+      "category": "beginner",
+      "lesson": 125,
+      "audioUrl": "/englishpod/englishpod-dialogue-0125.mp3",
+      "kind": "dg",
+      "pdfSha256": "8886e372bf21d69f403c3b53f807b3452be78a94fb55e6247e19d6452a4af925",
+      "status": "ready",
+      "duration": 61.492
+    },
+    {
+      "id": "englishpod-dialogue-0126",
+      "title": "EnglishPod 126 · That’s Funny!",
+      "englishTitle": "That’s Funny!",
+      "category": "beginner",
+      "lesson": 126,
+      "audioUrl": "/englishpod/englishpod-dialogue-0126.mp3",
+      "kind": "dg",
+      "pdfSha256": "ebe25fcf1615b24db4f25e7e998864244118a5948ed2a410cebbdf5a1c2fcd96",
+      "status": "ready",
+      "duration": 118.962
+    },
+    {
+      "id": "englishpod-dialogue-0127",
+      "title": "EnglishPod 127 · I Love That Song!",
+      "englishTitle": "I Love That Song!",
+      "category": "beginner",
+      "lesson": 127,
+      "audioUrl": "/englishpod/englishpod-dialogue-0127.mp3",
+      "kind": "dg",
+      "pdfSha256": "c3de7085c3c6a978990ee479332d2465260eccb3f6929e77a3cdd8d70dd04668",
+      "status": "ready",
+      "duration": 166.87
+    },
+    {
+      "id": "englishpod-dialogue-0128",
+      "title": "EnglishPod 128 · I’m Sorry I Love Y ou X",
+      "englishTitle": "I’m Sorry I Love Y ou X",
+      "category": "beginner",
+      "lesson": 128,
+      "audioUrl": "/englishpod/englishpod-dialogue-0128.mp3",
+      "kind": "dg",
+      "pdfSha256": "1854fbd278dc15277825bfd7352161dc022e115f50a267c89372c1fdece01fb6",
+      "status": "ready",
+      "duration": 170.083
+    },
+    {
+      "id": "englishpod-dialogue-0129",
+      "title": "EnglishPod 129 · Presidential Speech II",
+      "englishTitle": "Presidential Speech II",
+      "category": "beginner",
+      "lesson": 129,
+      "audioUrl": "/englishpod/englishpod-dialogue-0129.mp3",
+      "kind": "dg",
+      "pdfSha256": "88b5353e6c3190a2ea5fcdbfe81f0d13f1de4b0f3f67a8e75504185231ac3166",
+      "status": "ready",
+      "duration": 105.509
+    },
+    {
+      "id": "englishpod-dialogue-0130",
+      "title": "EnglishPod 130 · Going To The Gym",
+      "englishTitle": "Going To The Gym",
+      "category": "beginner",
+      "lesson": 130,
+      "audioUrl": "/englishpod/englishpod-dialogue-0130.mp3",
+      "kind": "dg",
+      "pdfSha256": "eac915386d96beb3715551d1d769ada07461d65bfeeb6821824e0403ddcff9af",
+      "status": "ready",
+      "duration": 71.079
+    },
+    {
+      "id": "englishpod-dialogue-0131",
+      "title": "EnglishPod 131 · What if? Part 1",
+      "englishTitle": "What if? Part 1",
+      "category": "beginner",
+      "lesson": 131,
+      "audioUrl": "/englishpod/englishpod-dialogue-0131.mp3",
+      "kind": "dg",
+      "pdfSha256": "d62fa2ecfbee0b4dc388c246b948bd9cb23e85ee34d7e7c6bcc66a602360d800",
+      "status": "ready",
+      "duration": 49.659
+    },
+    {
+      "id": "englishpod-dialogue-0132",
+      "title": "EnglishPod 132 · Mechanic",
+      "englishTitle": "Mechanic",
+      "category": "beginner",
+      "lesson": 132,
+      "audioUrl": "/englishpod/englishpod-dialogue-0132.mp3",
+      "kind": "dg",
+      "pdfSha256": "92510339039977a38541485eb13cd285a1c5e93ceef62b32d0e7f1baa1f50fb8",
+      "status": "ready",
+      "duration": 82.39
+    },
+    {
+      "id": "englishpod-dialogue-0133",
+      "title": "EnglishPod 133 · Doing Laundry",
+      "englishTitle": "Doing Laundry",
+      "category": "beginner",
+      "lesson": 133,
+      "audioUrl": "/englishpod/englishpod-dialogue-0133.mp3",
+      "kind": "dg",
+      "pdfSha256": "d4d92feefff9e673b8bc13071efeac49d901f39874e82f27abae8489a2be6a65",
+      "status": "ready",
+      "duration": 66.325
+    },
+    {
+      "id": "englishpod-dialogue-0134",
+      "title": "EnglishPod 134 · Buying a TV",
+      "englishTitle": "Buying a TV",
+      "category": "beginner",
+      "lesson": 134,
+      "audioUrl": "/englishpod/englishpod-dialogue-0134.mp3",
+      "kind": "dg",
+      "pdfSha256": "42b38031c79e3725702d3d627748951b69041895764a989933109d4960552c37",
+      "status": "ready",
+      "duration": 94.067
+    },
+    {
+      "id": "englishpod-dialogue-0135",
+      "title": "EnglishPod 135 · Cheer Up",
+      "englishTitle": "Cheer Up",
+      "category": "beginner",
+      "lesson": 135,
+      "audioUrl": "/englishpod/englishpod-dialogue-0135.mp3",
+      "kind": "dg",
+      "pdfSha256": "6fd74088c8e0e994c6ca8f9b08504c038eaca552e62974881f429e01b3b3b7da",
+      "status": "ready",
+      "duration": 66.064
+    },
+    {
+      "id": "englishpod-dialogue-0136",
+      "title": "EnglishPod 136 · Gambling",
+      "englishTitle": "Gambling",
+      "category": "beginner",
+      "lesson": 136,
+      "audioUrl": "/englishpod/englishpod-dialogue-0136.mp3",
+      "kind": "dg",
+      "pdfSha256": "079d3d46caced2d07ad559150b1dc5d7cb5edd485834782f528a40453d6e4da1",
+      "status": "ready",
+      "duration": 86.152
+    },
+    {
+      "id": "englishpod-dialogue-0137",
+      "title": "EnglishPod 137 · Getting Internet Service",
+      "englishTitle": "Getting Internet Service",
+      "category": "beginner",
+      "lesson": 137,
+      "audioUrl": "/englishpod/englishpod-dialogue-0137.mp3",
+      "kind": "dg",
+      "pdfSha256": "5b55c8e1f943ae3735d0329ed61c99abac3f08526b62cf823f78a5bfd007f7bb",
+      "status": "ready",
+      "duration": 72.046
+    },
+    {
+      "id": "englishpod-dialogue-0138",
+      "title": "EnglishPod 138 · Renting A Car",
+      "englishTitle": "Renting A Car",
+      "category": "beginner",
+      "lesson": 138,
+      "audioUrl": "/englishpod/englishpod-dialogue-0138.mp3",
+      "kind": "dg",
+      "pdfSha256": "1653c252a7c62403e1d6804b570a7d3fe380067456792d601c0b701141c5c650",
+      "status": "ready",
+      "duration": 72.333
+    },
+    {
+      "id": "englishpod-dialogue-0139",
+      "title": "EnglishPod 139 · Playing Chess",
+      "englishTitle": "Playing Chess",
+      "category": "beginner",
+      "lesson": 139,
+      "audioUrl": "/englishpod/englishpod-dialogue-0139.mp3",
+      "kind": "dg",
+      "pdfSha256": "039e6ac1abc20ebcb276c1f4d325bce202d75d20df1ab4dde2faa63647a2e784",
+      "status": "ready",
+      "duration": 77.662
+    },
+    {
+      "id": "englishpod-dialogue-0140",
+      "title": "EnglishPod 140 · Buying a Computer",
+      "englishTitle": "Buying a Computer",
+      "category": "beginner",
+      "lesson": 140,
+      "audioUrl": "/englishpod/englishpod-dialogue-0140.mp3",
+      "kind": "dg",
+      "pdfSha256": "5ed1ced47e8171560a2f035b235f7c3d782efcb267c09d74fd69b5e1394a9620",
+      "status": "ready",
+      "duration": 68.023
+    },
+    {
+      "id": "englishpod-dialogue-0141",
+      "title": "EnglishPod 141 · What If? Part 2",
+      "englishTitle": "What If? Part 2",
+      "category": "beginner",
+      "lesson": 141,
+      "audioUrl": "/englishpod/englishpod-dialogue-0141.mp3",
+      "kind": "dg",
+      "pdfSha256": "bf5324b0d8886681f456e4bfa9d89c3e83d4a0e228c710619cf0a66a9a614474",
+      "status": "ready",
+      "duration": 52.558
+    },
+    {
+      "id": "englishpod-dialogue-0142",
+      "title": "EnglishPod 142 · What Do I Wear?",
+      "englishTitle": "What Do I Wear?",
+      "category": "beginner",
+      "lesson": 142,
+      "audioUrl": "/englishpod/englishpod-dialogue-0142.mp3",
+      "kind": "dg",
+      "pdfSha256": "d2dc2f6b93969901e6b7b208dc5201b227c9ddd9f1349dd74aa3600a18b104cc",
+      "status": "ready",
+      "duration": 56.32
+    },
+    {
+      "id": "englishpod-dialogue-0143",
+      "title": "EnglishPod 143 · The Butcher",
+      "englishTitle": "The Butcher",
+      "category": "beginner",
+      "lesson": 143,
+      "audioUrl": "/englishpod/englishpod-dialogue-0143.mp3",
+      "kind": "dg",
+      "pdfSha256": "624a12d20793e37ae0a2180ed19bbd1866d25813f18186d5e7a24ce34438b8dd",
+      "status": "ready",
+      "duration": 85.29
+    },
+    {
+      "id": "englishpod-dialogue-0144",
+      "title": "EnglishPod 144 · Capital Punishment",
+      "englishTitle": "Capital Punishment",
+      "category": "beginner",
+      "lesson": 144,
+      "audioUrl": "/englishpod/englishpod-dialogue-0144.mp3",
+      "kind": "dg",
+      "pdfSha256": "b2d5d34d2c16d8335c9a0c0799c25b9560fed9f4f9ea8774790f8372d8c3fda5",
+      "status": "ready",
+      "duration": 115.096
+    },
+    {
+      "id": "englishpod-dialogue-0145",
+      "title": "EnglishPod 145 · Chicken Pox",
+      "englishTitle": "Chicken Pox",
+      "category": "beginner",
+      "lesson": 145,
+      "audioUrl": "/englishpod/englishpod-dialogue-0145.mp3",
+      "kind": "dg",
+      "pdfSha256": "72694cf75ee82021736d47156054ca0138a4df633b2247c90590b46cbb7615ec",
+      "status": "ready",
+      "duration": 53.943
+    },
+    {
+      "id": "englishpod-dialogue-0146",
+      "title": "EnglishPod 146 · Animal Rights",
+      "englishTitle": "Animal Rights",
+      "category": "beginner",
+      "lesson": 146,
+      "audioUrl": "/englishpod/englishpod-dialogue-0146.mp3",
+      "kind": "dg",
+      "pdfSha256": "eadd83b34882cad5a61293d9394c93f56610faa805fa813c5ef70bb7eb8aa180",
+      "status": "ready",
+      "duration": 68.624
+    },
+    {
+      "id": "englishpod-dialogue-0147",
+      "title": "EnglishPod 147 · The Argument",
+      "englishTitle": "The Argument",
+      "category": "beginner",
+      "lesson": 147,
+      "audioUrl": "/englishpod/englishpod-dialogue-0147.mp3",
+      "kind": "dg",
+      "pdfSha256": "4faf23b5b9e5a855e4dd24439df0a4d0c0b2b4cfe5a4b43cc90c2204474082c5",
+      "status": "ready",
+      "duration": 84.088
+    },
+    {
+      "id": "englishpod-dialogue-0148",
+      "title": "EnglishPod 148 · Paranoid",
+      "englishTitle": "Paranoid",
+      "category": "beginner",
+      "lesson": 148,
+      "audioUrl": "/englishpod/englishpod-dialogue-0148.mp3",
+      "kind": "dg",
+      "pdfSha256": "e0d40d82547a47e738f368d856e90d4977029fe0634f04c6e54d3ad3fb3a80b7",
+      "status": "ready",
+      "duration": 93.179
+    },
+    {
+      "id": "englishpod-dialogue-0149",
+      "title": "EnglishPod 149 · Moving",
+      "englishTitle": "Moving",
+      "category": "beginner",
+      "lesson": 149,
+      "audioUrl": "/englishpod/englishpod-dialogue-0149.mp3",
+      "kind": "dg",
+      "pdfSha256": "2c64d502ae288135984fb55460feb90017892147840236588282c273ea271327",
+      "status": "ready",
+      "duration": 58.07
+    },
+    {
+      "id": "englishpod-dialogue-0150",
+      "title": "EnglishPod 150 · Bug Spray",
+      "englishTitle": "Bug Spray",
+      "category": "beginner",
+      "lesson": 150,
+      "audioUrl": "/englishpod/englishpod-dialogue-0150.mp3",
+      "kind": "dg",
+      "pdfSha256": "1365e9a7344332fdafd8144ff250e6aae95b9fc51c75fef8fab129007c292e32",
+      "status": "ready",
+      "duration": 45.793
+    },
+    {
+      "id": "englishpod-dialogue-0151",
+      "title": "EnglishPod 151 · Darwin’s Theory Of Evolution",
+      "englishTitle": "Darwin’s Theory Of Evolution",
+      "category": "advanced",
+      "lesson": 151,
+      "audioUrl": "/englishpod/englishpod-dialogue-0151.mp3",
+      "kind": "dg",
+      "pdfSha256": "1d4316f1dfa0ba36005b467ed3e48775b30cda4421521c4cb7234ee22adab25b",
+      "status": "ready",
+      "duration": 106.893
+    },
+    {
+      "id": "englishpod-dialogue-0152",
+      "title": "EnglishPod 152 · Cut It Out",
+      "englishTitle": "Cut It Out",
+      "category": "beginner",
+      "lesson": 152,
+      "audioUrl": "/englishpod/englishpod-dialogue-0152.mp3",
+      "kind": "dg",
+      "pdfSha256": "deaf88472feaa1836765fcd15f9be4acc9883bc0212761592f495ba0f777d55b",
+      "status": "ready",
+      "duration": 69.695
+    },
+    {
+      "id": "englishpod-dialogue-0153",
+      "title": "EnglishPod 153 · Homesick",
+      "englishTitle": "Homesick",
+      "category": "beginner",
+      "lesson": 153,
+      "audioUrl": "/englishpod/englishpod-dialogue-0153.mp3",
+      "kind": "dg",
+      "pdfSha256": "e634af5a6e1e4a53e3118583bacf0ec5b7a20abb03933ba2aadb90513d4e353b",
+      "status": "ready",
+      "duration": 93.1
+    },
+    {
+      "id": "englishpod-dialogue-0154",
+      "title": "EnglishPod 154 · Rock Band",
+      "englishTitle": "Rock Band",
+      "category": "beginner",
+      "lesson": 154,
+      "audioUrl": "/englishpod/englishpod-dialogue-0154.mp3",
+      "kind": "dg",
+      "pdfSha256": "7bce4e812f478dc24bb8ba4f9c09c8f94b4f1cd44d0557407d6968ddd77aa0be",
+      "status": "ready",
+      "duration": 54.831
+    },
+    {
+      "id": "englishpod-dialogue-0155",
+      "title": "EnglishPod 155 · Bachelor Party",
+      "englishTitle": "Bachelor Party",
+      "category": "beginner",
+      "lesson": 155,
+      "audioUrl": "/englishpod/englishpod-dialogue-0155.mp3",
+      "kind": "dg",
+      "pdfSha256": "3a7fd21bb23d8f77fa555edf1247346fd3c8069c28e7bcc2bbd4b2f5817a329b",
+      "status": "ready",
+      "duration": 73.43
+    },
+    {
+      "id": "englishpod-dialogue-0156",
+      "title": "EnglishPod 156 · Scary Story",
+      "englishTitle": "Scary Story",
+      "category": "beginner",
+      "lesson": 156,
+      "audioUrl": "/englishpod/englishpod-dialogue-0156.mp3",
+      "kind": "dg",
+      "pdfSha256": "cb7d54e31d65194926926e2cb4af3a5acbaa7039bd038b3139458d732cc356c4",
+      "status": "ready",
+      "duration": 1017.626
+    },
+    {
+      "id": "englishpod-dialogue-0157",
+      "title": "EnglishPod 157 · Trick Or Treat",
+      "englishTitle": "Trick Or Treat",
+      "category": "beginner",
+      "lesson": 157,
+      "audioUrl": "/englishpod/englishpod-dialogue-0157.mp3",
+      "kind": "dg",
+      "pdfSha256": "820e5deb61a74bbe9c711cfb0f653fbfa50f4cd2ca82205d803b5c1ab838ff19",
+      "status": "ready",
+      "duration": 41.744
+    },
+    {
+      "id": "englishpod-dialogue-0158",
+      "title": "EnglishPod 158 · All Saints Day",
+      "englishTitle": "All Saints Day",
+      "category": "beginner",
+      "lesson": 158,
+      "audioUrl": "/englishpod/englishpod-dialogue-0158.mp3",
+      "kind": "dg",
+      "pdfSha256": "64c1937d33e10beae9402a24cd5ea88707eaf66be0fdb05e8244e65b14aa7788",
+      "status": "ready",
+      "duration": 70.191
+    },
+    {
+      "id": "englishpod-dialogue-0159",
+      "title": "EnglishPod 159 · Getting Flowers",
+      "englishTitle": "Getting Flowers",
+      "category": "beginner",
+      "lesson": 159,
+      "audioUrl": "/englishpod/englishpod-dialogue-0159.mp3",
+      "kind": "dg",
+      "pdfSha256": "1db9a17017c93fa1f380283363280879407b15c27ecb5200615fc16205fd1779",
+      "status": "ready",
+      "duration": 70.531
+    },
+    {
+      "id": "englishpod-dialogue-0160",
+      "title": "EnglishPod 160 · Health Insurance",
+      "englishTitle": "Health Insurance",
+      "category": "beginner",
+      "lesson": 160,
+      "audioUrl": "/englishpod/englishpod-dialogue-0160.mp3",
+      "kind": "dg",
+      "pdfSha256": "fb3977e616318913dd3e4c50222eb7751b051105e73c623342ecb4e75fdf1024",
+      "status": "ready",
+      "duration": 60.029
+    },
+    {
+      "id": "englishpod-dialogue-0161",
+      "title": "EnglishPod 161 · Computer Games",
+      "englishTitle": "Computer Games",
+      "category": "beginner",
+      "lesson": 161,
+      "audioUrl": "/englishpod/englishpod-dialogue-0161.mp3",
+      "kind": "dg",
+      "pdfSha256": "e88648f00073629f973c8df291811a413a4f247e89debfd65c8663d334235a46",
+      "status": "ready",
+      "duration": 67.736
+    },
+    {
+      "id": "englishpod-dialogue-0162",
+      "title": "EnglishPod 162 · Veteran’s Day",
+      "englishTitle": "Veteran’s Day",
+      "category": "beginner",
+      "lesson": 162,
+      "audioUrl": "/englishpod/englishpod-dialogue-0162.mp3",
+      "kind": "dg",
+      "pdfSha256": "077d1b841958e6183cdc18775f720ba1d831fb9dc2edd1d3f767f2ab0b01843e",
+      "status": "ready",
+      "duration": 46.864
+    },
+    {
+      "id": "englishpod-dialogue-0163",
+      "title": "EnglishPod 163 · Social Security",
+      "englishTitle": "Social Security",
+      "category": "beginner",
+      "lesson": 163,
+      "audioUrl": "/englishpod/englishpod-dialogue-0163.mp3",
+      "kind": "dg",
+      "pdfSha256": "26228973293893b0db48c688556523454df289119f357330abc7c5871cfab3b1",
+      "status": "ready",
+      "duration": 87.719
+    },
+    {
+      "id": "englishpod-dialogue-0165",
+      "title": "EnglishPod 165 · Asking For A Loan",
+      "englishTitle": "Asking For A Loan",
+      "category": "beginner",
+      "lesson": 165,
+      "audioUrl": "/englishpod/englishpod-dialogue-0165.mp3",
+      "kind": "dg",
+      "pdfSha256": "d5bbfdb7377db28f7b8881e19eed718ef02c53b4d9335ffbe88418fc622500f7",
+      "status": "ready",
+      "duration": 79.595
+    },
+    {
+      "id": "englishpod-dialogue-0166",
+      "title": "EnglishPod 166 · Dr. Botox",
+      "englishTitle": "Dr. Botox",
+      "category": "beginner",
+      "lesson": 166,
+      "audioUrl": "/englishpod/englishpod-dialogue-0166.mp3",
+      "kind": "dg",
+      "pdfSha256": "91ab393d932f12a791b5e3260ad2ae94662a6075a27ee2cb6db9c1caa08f447f",
+      "status": "ready",
+      "duration": 73.613
+    },
+    {
+      "id": "englishpod-dialogue-0167",
+      "title": "EnglishPod 167 · Learning How To Drive",
+      "englishTitle": "Learning How To Drive",
+      "category": "beginner",
+      "lesson": 167,
+      "audioUrl": "/englishpod/englishpod-dialogue-0167.mp3",
+      "kind": "dg",
+      "pdfSha256": "40c8be664339422bf580518645f5643edc4323c7ec7ddf910126d84642b62c2e",
+      "status": "ready",
+      "duration": 79.595
+    },
+    {
+      "id": "englishpod-dialogue-0168",
+      "title": "EnglishPod 168 · Cooking A Thanksgiving Dinner",
+      "englishTitle": "Cooking A Thanksgiving Dinner",
+      "category": "beginner",
+      "lesson": 168,
+      "audioUrl": "/englishpod/englishpod-dialogue-0168.mp3",
+      "kind": "dg",
+      "pdfSha256": "1159b621293fdda75db10dad7e222674fee8d4402d95c7dcca2d54d027c4aac8",
+      "status": "ready",
+      "duration": 185.496
+    },
+    {
+      "id": "englishpod-dialogue-0169",
+      "title": "EnglishPod 169 · Roller Coaster",
+      "englishTitle": "Roller Coaster",
+      "category": "beginner",
+      "lesson": 169,
+      "audioUrl": "/englishpod/englishpod-dialogue-0169.mp3",
+      "kind": "dg",
+      "pdfSha256": "2f74d61c0bdd17939bb8f3125d197d05114f44f4269e0dc2fbc777e5da23bba6",
+      "status": "ready",
+      "duration": 79.804
+    },
+    {
+      "id": "englishpod-dialogue-0170",
+      "title": "EnglishPod 170 · Wedding Doubts",
+      "englishTitle": "Wedding Doubts",
+      "category": "beginner",
+      "lesson": 170,
+      "audioUrl": "/englishpod/englishpod-dialogue-0170.mp3",
+      "kind": "dg",
+      "pdfSha256": "132db16d6d6d54a7d05904854b66db24053838c9fca40791119d9a9c5c45fcbc",
+      "status": "ready",
+      "duration": 78.603
+    },
+    {
+      "id": "englishpod-dialogue-0171",
+      "title": "EnglishPod 171 · Buying a Camera",
+      "englishTitle": "Buying a Camera",
+      "category": "beginner",
+      "lesson": 171,
+      "audioUrl": "/englishpod/englishpod-dialogue-0171.mp3",
+      "kind": "dg",
+      "pdfSha256": "e203355750a4a2aafdc47cbd2c98cf098f056473d82a57a7bd976efbe1bea6cc",
+      "status": "ready",
+      "duration": 99.318
+    },
+    {
+      "id": "englishpod-dialogue-0172",
+      "title": "EnglishPod 172 · Dry Cleaners",
+      "englishTitle": "Dry Cleaners",
+      "category": "beginner",
+      "lesson": 172,
+      "audioUrl": "/englishpod/englishpod-dialogue-0172.mp3",
+      "kind": "dg",
+      "pdfSha256": "ec2915d6d0026f1b2306d696bbf12c28204b21927851911db1c05991c9d475d4",
+      "status": "ready",
+      "duration": 52.663
+    },
+    {
+      "id": "englishpod-dialogue-0173",
+      "title": "EnglishPod 173 · Preparing a Budget",
+      "englishTitle": "Preparing a Budget",
+      "category": "beginner",
+      "lesson": 173,
+      "audioUrl": "/englishpod/englishpod-dialogue-0173.mp3",
+      "kind": "dg",
+      "pdfSha256": "3186bf48b862a54476a9c93013ff5de73724f1fc3e399761637b5aea32bf5d05",
+      "status": "ready",
+      "duration": 92.761
+    },
+    {
+      "id": "englishpod-dialogue-0174",
+      "title": "EnglishPod 174 · Getting a manicure",
+      "englishTitle": "Getting a manicure",
+      "category": "beginner",
+      "lesson": 174,
+      "audioUrl": "/englishpod/englishpod-dialogue-0174.mp3",
+      "kind": "dg",
+      "pdfSha256": "3a55883a45e9e2668387e1f5a14faa4e092707346b2df94d67aac9835f7fbf41",
+      "status": "ready",
+      "duration": 46.08
+    },
+    {
+      "id": "englishpod-dialogue-0175",
+      "title": "EnglishPod 175 · New Years Resolution",
+      "englishTitle": "New Years Resolution",
+      "category": "beginner",
+      "lesson": 175,
+      "audioUrl": "/englishpod/englishpod-dialogue-0175.mp3",
+      "kind": "dg",
+      "pdfSha256": "66ff3d36389485b8460e2bc95f5901aecd46bed6c695478e4040e0a36f2221c0",
+      "status": "ready",
+      "duration": 66.638
+    },
+    {
+      "id": "englishpod-dialogue-0176",
+      "title": "EnglishPod 176 · Heating",
+      "englishTitle": "Heating",
+      "category": "beginner",
+      "lesson": 176,
+      "audioUrl": "/englishpod/englishpod-dialogue-0176.mp3",
+      "kind": "dg",
+      "pdfSha256": "293d85bb87e56f9afe625a4f8c5120659c931ff8be6c77c63c94844261e32355",
+      "status": "ready",
+      "duration": 46.132
+    },
+    {
+      "id": "englishpod-dialogue-0177",
+      "title": "EnglishPod 177 · Decorating a Christmas Tree",
+      "englishTitle": "Decorating a Christmas Tree",
+      "category": "beginner",
+      "lesson": 177,
+      "audioUrl": "/englishpod/englishpod-dialogue-0177.mp3",
+      "kind": "dg",
+      "pdfSha256": "f2776c54d14f4cee06a4ec6076445e512d7ab876ef867dc9fc24add0d3222817",
+      "status": "ready",
+      "duration": 44.617
+    },
+    {
+      "id": "englishpod-dialogue-0178",
+      "title": "EnglishPod 178 · Finding the perfect present",
+      "englishTitle": "Finding the perfect present",
+      "category": "beginner",
+      "lesson": 178,
+      "audioUrl": "/englishpod/englishpod-dialogue-0178.mp3",
+      "kind": "dg",
+      "pdfSha256": "b7828e59bfe02ac77c5148e71d55cc40755b85502ab35d009cffe59326830569",
+      "status": "ready",
+      "duration": 80.405
+    },
+    {
+      "id": "englishpod-dialogue-0179",
+      "title": "EnglishPod 179 · Silent Night",
+      "englishTitle": "Silent Night",
+      "category": "intermediate",
+      "lesson": 179,
+      "audioUrl": "/englishpod/englishpod-dialogue-0179.mp3",
+      "kind": "dg",
+      "pdfSha256": "c3464ca4b03ccb59ef314a4a2f36bdf9c1bf235e0433288a59d48e7024bfd372",
+      "status": "ready",
+      "duration": 80.614
+    },
+    {
+      "id": "englishpod-dialogue-0180",
+      "title": "EnglishPod 180 · Jingle Bells",
+      "englishTitle": "Jingle Bells",
+      "category": "beginner",
+      "lesson": 180,
+      "audioUrl": "/englishpod/englishpod-dialogue-0180.mp3",
+      "kind": "dg",
+      "pdfSha256": "0f6fa3ab84109d1e6c65fa22c782f91b368ecddc84b34f46090958c897403551",
+      "status": "ready",
+      "duration": 35.553
+    },
+    {
+      "id": "englishpod-dialogue-0181",
+      "title": "EnglishPod 181 · Lesson 181",
+      "englishTitle": "Lesson 181",
+      "category": "beginner",
+      "lesson": 181,
+      "audioUrl": "/englishpod/englishpod-dialogue-0181.mp3",
+      "kind": "dg",
+      "pdfSha256": null,
+      "status": "ready",
+      "duration": 99.788
+    },
+    {
+      "id": "englishpod-dialogue-0182",
+      "title": "EnglishPod 182 · Lesson 182",
+      "englishTitle": "Lesson 182",
+      "category": "beginner",
+      "lesson": 182,
+      "audioUrl": "/englishpod/englishpod-dialogue-0182.mp3",
+      "kind": "dg",
+      "pdfSha256": null,
+      "status": "ready",
+      "duration": 68.885
+    },
+    {
+      "id": "englishpod-dialogue-0183",
+      "title": "EnglishPod 183 · Lesson 183",
+      "englishTitle": "Lesson 183",
+      "category": "beginner",
+      "lesson": 183,
+      "audioUrl": "/englishpod/englishpod-dialogue-0183.mp3",
+      "kind": "dg",
+      "pdfSha256": null,
+      "status": "ready",
+      "duration": 42.998
+    },
+    {
+      "id": "englishpod-dialogue-0184",
+      "title": "EnglishPod 184 · Lesson 184",
+      "englishTitle": "Lesson 184",
+      "category": "beginner",
+      "lesson": 184,
+      "audioUrl": "/englishpod/englishpod-dialogue-0184.mp3",
+      "kind": "dg",
+      "pdfSha256": null,
+      "status": "ready",
+      "duration": 49.685
+    },
+    {
+      "id": "englishpod-dialogue-0185",
+      "title": "EnglishPod 185 · Lesson 185",
+      "englishTitle": "Lesson 185",
+      "category": "beginner",
+      "lesson": 185,
+      "audioUrl": "/englishpod/englishpod-dialogue-0185.mp3",
+      "kind": "dg",
+      "pdfSha256": null,
+      "status": "ready",
+      "duration": 55.197
+    },
+    {
+      "id": "englishpod-dialogue-0186",
+      "title": "EnglishPod 186 · Lesson 186",
+      "englishTitle": "Lesson 186",
+      "category": "beginner",
+      "lesson": 186,
+      "audioUrl": "/englishpod/englishpod-dialogue-0186.mp3",
+      "kind": "dg",
+      "pdfSha256": null,
+      "status": "ready",
+      "duration": 107.102
+    },
+    {
+      "id": "englishpod-dialogue-0187",
+      "title": "EnglishPod 187 · Lesson 187",
+      "englishTitle": "Lesson 187",
+      "category": "beginner",
+      "lesson": 187,
+      "audioUrl": "/englishpod/englishpod-dialogue-0187.mp3",
+      "kind": "dg",
+      "pdfSha256": null,
+      "status": "ready",
+      "duration": 65.881
+    },
+    {
+      "id": "englishpod-dialogue-0188",
+      "title": "EnglishPod 188 · Lesson 188",
+      "englishTitle": "Lesson 188",
+      "category": "beginner",
+      "lesson": 188,
+      "audioUrl": "/englishpod/englishpod-dialogue-0188.mp3",
+      "kind": "dg",
+      "pdfSha256": null,
+      "status": "ready",
+      "duration": 75.207
+    },
+    {
+      "id": "englishpod-dialogue-0189",
+      "title": "EnglishPod 189 · Lesson 189",
+      "englishTitle": "Lesson 189",
+      "category": "beginner",
+      "lesson": 189,
+      "audioUrl": "/englishpod/englishpod-dialogue-0189.mp3",
+      "kind": "dg",
+      "pdfSha256": null,
+      "status": "ready",
+      "duration": 52.532
+    },
+    {
+      "id": "englishpod-dialogue-0190",
+      "title": "EnglishPod 190 · Lesson 190",
+      "englishTitle": "Lesson 190",
+      "category": "beginner",
+      "lesson": 190,
+      "audioUrl": "/englishpod/englishpod-dialogue-0190.mp3",
+      "kind": "dg",
+      "pdfSha256": null,
+      "status": "ready",
+      "duration": 43.572
+    },
+    {
+      "id": "englishpod-dialogue-0191",
+      "title": "EnglishPod 191 · Lesson 191",
+      "englishTitle": "Lesson 191",
+      "category": "beginner",
+      "lesson": 191,
+      "audioUrl": "/englishpod/englishpod-dialogue-0191.mp3",
+      "kind": "dg",
+      "pdfSha256": null,
+      "status": "ready",
+      "duration": 67.37
+    },
+    {
+      "id": "englishpod-dialogue-0192",
+      "title": "EnglishPod 192 · Lesson 192",
+      "englishTitle": "Lesson 192",
+      "category": "beginner",
+      "lesson": 192,
+      "audioUrl": "/englishpod/englishpod-dialogue-0192.mp3",
+      "kind": "dg",
+      "pdfSha256": null,
+      "status": "ready",
+      "duration": 98.821
+    },
+    {
+      "id": "englishpod-dialogue-0193",
+      "title": "EnglishPod 193 · Lesson 193",
+      "englishTitle": "Lesson 193",
+      "category": "beginner",
+      "lesson": 193,
+      "audioUrl": "/englishpod/englishpod-dialogue-0193.mp3",
+      "kind": "dg",
+      "pdfSha256": "b249749bfc139c005fe251296727a677572b7d4c55d0b9bc30c81907f8ce2b0e",
+      "status": "ready",
+      "duration": 116.349
+    },
+    {
+      "id": "englishpod-dialogue-0194",
+      "title": "EnglishPod 194 · Lesson 194",
+      "englishTitle": "Lesson 194",
+      "category": "beginner",
+      "lesson": 194,
+      "audioUrl": "/englishpod/englishpod-dialogue-0194.mp3",
+      "kind": "dg",
+      "pdfSha256": "81f7d105fbb0a6f3f40430c52624c6e427e73b2ec6105619643d95ea7097c249",
+      "status": "ready",
+      "duration": 57.208
+    },
+    {
+      "id": "englishpod-dialogue-0195",
+      "title": "EnglishPod 195 · Lesson 195",
+      "englishTitle": "Lesson 195",
+      "category": "beginner",
+      "lesson": 195,
+      "audioUrl": "/englishpod/englishpod-dialogue-0195.mp3",
+      "kind": "dg",
+      "pdfSha256": "1b1660af6cb5d0e201848236d4584b42d44fac581c02fbf98e9deda7ae48eb93",
+      "status": "ready",
+      "duration": 68.989
+    },
+    {
+      "id": "englishpod-dialogue-0196",
+      "title": "EnglishPod 196 · Lesson 196",
+      "englishTitle": "Lesson 196",
+      "category": "beginner",
+      "lesson": 196,
+      "audioUrl": "/englishpod/englishpod-dialogue-0196.mp3",
+      "kind": "dg",
+      "pdfSha256": "3821105d4825a07082ac3d1726bfceaed5c03f9a500a9eac30a443acb10f643b",
+      "status": "ready",
+      "duration": 59.768
+    },
+    {
+      "id": "englishpod-dialogue-0197",
+      "title": "EnglishPod 197 · Lesson 197",
+      "englishTitle": "Lesson 197",
+      "category": "beginner",
+      "lesson": 197,
+      "audioUrl": "/englishpod/englishpod-dialogue-0197.mp3",
+      "kind": "dg",
+      "pdfSha256": "78b289e6cbab29fee1db4735c7eab1468c77d06e17657c378f98ff0f8d9cdeb3",
+      "status": "ready",
+      "duration": 58.41
+    },
+    {
+      "id": "englishpod-dialogue-0198",
+      "title": "EnglishPod 198 · Lesson 198",
+      "englishTitle": "Lesson 198",
+      "category": "beginner",
+      "lesson": 198,
+      "audioUrl": "/englishpod/englishpod-dialogue-0198.mp3",
+      "kind": "dg",
+      "pdfSha256": "c21b43cd927ac761bbd9e7b74181492c7b687c517ac63f2413cf75e5bb77a153",
+      "status": "ready",
+      "duration": 81.058
+    },
+    {
+      "id": "englishpod-dialogue-0199",
+      "title": "EnglishPod 199 · Lesson 199",
+      "englishTitle": "Lesson 199",
+      "category": "beginner",
+      "lesson": 199,
+      "audioUrl": "/englishpod/englishpod-dialogue-0199.mp3",
+      "kind": "dg",
+      "pdfSha256": "e83918ca3f19d68eed9e244cfb49db40b924eb85d9c8ce8f9fe5aa06940163e4",
+      "status": "ready",
+      "duration": 51.252
+    },
+    {
+      "id": "englishpod-dialogue-0200",
+      "title": "EnglishPod 200 · Lesson 200",
+      "englishTitle": "Lesson 200",
+      "category": "beginner",
+      "lesson": 200,
+      "audioUrl": "/englishpod/englishpod-dialogue-0200.mp3",
+      "kind": "dg",
+      "pdfSha256": "3c03ceebabe6a402b5bc36caa847d573d6f4c2a6cf3851174f13059b8a34ae82",
+      "status": "ready",
+      "duration": 43.938
     }
   ]
 }

@@ -1,0 +1,152 @@
+{
+  "id": "englishpod-dialogue-0023",
+  "title": "EnglishPod 023 · Making an Appointment",
+  "englishTitle": "Making an Appointment",
+  "category": "beginner",
+  "lesson": 23,
+  "audioUrl": "/englishpod/englishpod-dialogue-0023.mp3",
+  "kind": "dg",
+  "pdfSha256": "eceaf5dcea1423f0f3edb7cc0f8b8ddc0dc2f4c3770c0324ef354df1458710b4",
+  "duration": 51.278,
+  "content": "EnglishPod.com\nHello?\nFairbrook Consulting.\nHow may I help you?\nYes, this is Julianne Horton.\nAnd I'm calling to arrange an appointment with Miss McNeely.\nCertainly.\nWhat day were you thinking of?\nHow's Thursday?\nDoes she have any time available then?\nUm, let me double check.\nUnfortunately, she's booked solid on Thursday.\nHow does next Monday work for you?\nActually, I've got something scheduled on Monday.\nCan't you do Tuesday?\nSure.\nTuesday's perfect.\nMay I ask where you're calling from?\nSure.\nMerton Financial Advisors.\nOh.\nActually, Tuesday's no good.\nSorry about that.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0023-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.42,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0023-002",
+      "text": "Hello?",
+      "startSec": 9.6,
+      "endSec": 10.18
+    },
+    {
+      "id": "englishpod-dialogue-0023-003",
+      "text": "Fairbrook Consulting.",
+      "startSec": 10.68,
+      "endSec": 11.8
+    },
+    {
+      "id": "englishpod-dialogue-0023-004",
+      "text": "How may I help you?",
+      "startSec": 11.96,
+      "endSec": 12.74
+    },
+    {
+      "id": "englishpod-dialogue-0023-005",
+      "text": "Yes, this is Julianne Horton.",
+      "startSec": 13.14,
+      "endSec": 14.78
+    },
+    {
+      "id": "englishpod-dialogue-0023-006",
+      "text": "And I'm calling to arrange an appointment with Miss McNeely.",
+      "startSec": 15.16,
+      "endSec": 17.68
+    },
+    {
+      "id": "englishpod-dialogue-0023-007",
+      "text": "Certainly.",
+      "startSec": 18.16,
+      "endSec": 18.74
+    },
+    {
+      "id": "englishpod-dialogue-0023-008",
+      "text": "What day were you thinking of?",
+      "startSec": 18.98,
+      "endSec": 20.04
+    },
+    {
+      "id": "englishpod-dialogue-0023-009",
+      "text": "How's Thursday?",
+      "startSec": 20.42,
+      "endSec": 21.2
+    },
+    {
+      "id": "englishpod-dialogue-0023-010",
+      "text": "Does she have any time available then?",
+      "startSec": 21.6,
+      "endSec": 23.02
+    },
+    {
+      "id": "englishpod-dialogue-0023-011",
+      "text": "Um, let me double check.",
+      "startSec": 23.4,
+      "endSec": 24.52
+    },
+    {
+      "id": "englishpod-dialogue-0023-012",
+      "text": "Unfortunately, she's booked solid on Thursday.",
+      "startSec": 25.66,
+      "endSec": 27.64
+    },
+    {
+      "id": "englishpod-dialogue-0023-013",
+      "text": "How does next Monday work for you?",
+      "startSec": 27.88,
+      "endSec": 29.14
+    },
+    {
+      "id": "englishpod-dialogue-0023-014",
+      "text": "Actually, I've got something scheduled on Monday.",
+      "startSec": 29.14,
+      "endSec": 31.48
+    },
+    {
+      "id": "englishpod-dialogue-0023-015",
+      "text": "Can't you do Tuesday?",
+      "startSec": 31.92,
+      "endSec": 32.82
+    },
+    {
+      "id": "englishpod-dialogue-0023-016",
+      "text": "Sure.",
+      "startSec": 33.66,
+      "endSec": 34.04
+    },
+    {
+      "id": "englishpod-dialogue-0023-017",
+      "text": "Tuesday's perfect.",
+      "startSec": 34.22,
+      "endSec": 34.94
+    },
+    {
+      "id": "englishpod-dialogue-0023-018",
+      "text": "May I ask where you're calling from?",
+      "startSec": 35.4,
+      "endSec": 37.32
+    },
+    {
+      "id": "englishpod-dialogue-0023-019",
+      "text": "Sure.",
+      "startSec": 37.64,
+      "endSec": 38.0
+    },
+    {
+      "id": "englishpod-dialogue-0023-020",
+      "text": "Merton Financial Advisors.",
+      "startSec": 38.34,
+      "endSec": 39.82
+    },
+    {
+      "id": "englishpod-dialogue-0023-021",
+      "text": "Oh.",
+      "startSec": 40.2,
+      "endSec": 40.72
+    },
+    {
+      "id": "englishpod-dialogue-0023-022",
+      "text": "Actually, Tuesday's no good.",
+      "startSec": 41.42,
+      "endSec": 43.08
+    },
+    {
+      "id": "englishpod-dialogue-0023-023",
+      "text": "Sorry about that.",
+      "startSec": 43.28,
+      "endSec": 44.02
+    }
+  ]
+}

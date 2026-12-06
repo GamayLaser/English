@@ -1,0 +1,212 @@
+{
+  "id": "englishpod-dialogue-0167",
+  "title": "EnglishPod 167 · Learning How To Drive",
+  "englishTitle": "Learning How To Drive",
+  "category": "beginner",
+  "lesson": 167,
+  "audioUrl": "/englishpod/englishpod-dialogue-0167.mp3",
+  "kind": "dg",
+  "pdfSha256": "40c8be664339422bf580518645f5643edc4323c7ec7ddf910126d84642b62c2e",
+  "duration": 79.595,
+  "content": "EnglishPod.com.\nOkay, I'm ready for my driving lesson.\nShould I start the car?\nHold on there, Fitty Pauldi.\nFirst, let's go over things one more time.\nNow, before you even think of starting the car, make sure your seat is at a comfortable position and you can grip the steering wheel firmly.\nNext, check your rear view mirrors to make sure you can see properly.\nWe've been through this a million times.\nLet's get going already.\nI'm ready!\nFine.\nStart the car.\nOkay, now gently step on the clutch and shift to first gear.\nGood.\nNow accelerate gently and let go of the clutch as you do it.\nThere we go.\nGood.\nI'm doing it.\nI'm driving.\nThis is awesome.\nLet's turn some music on.\nKeep your eyes on the road.\nNo music.\nWe are coming up to a red light.\nStep on the brakes.\nWhat are you doing?\nI said the brakes!\nLook out for those people!\nGet off the sidewalk!\nOh, this is just like playing video games.\nIt's the police!\nPull over!\nThey'll never take me alive!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0167-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0167-002",
+      "text": "Okay, I'm ready for my driving lesson.",
+      "startSec": 9.79,
+      "endSec": 11.65
+    },
+    {
+      "id": "englishpod-dialogue-0167-003",
+      "text": "Should I start the car?",
+      "startSec": 11.79,
+      "endSec": 12.63
+    },
+    {
+      "id": "englishpod-dialogue-0167-004",
+      "text": "Hold on there, Fitty Pauldi.",
+      "startSec": 13.11,
+      "endSec": 14.77
+    },
+    {
+      "id": "englishpod-dialogue-0167-005",
+      "text": "First, let's go over things one more time.",
+      "startSec": 14.87,
+      "endSec": 17.09
+    },
+    {
+      "id": "englishpod-dialogue-0167-006",
+      "text": "Now, before you even think of starting the car, make sure your seat is at a comfortable position and you can grip the steering wheel firmly.",
+      "startSec": 17.63,
+      "endSec": 24.37
+    },
+    {
+      "id": "englishpod-dialogue-0167-007",
+      "text": "Next, check your rear view mirrors to make sure you can see properly.",
+      "startSec": 24.79,
+      "endSec": 28.27
+    },
+    {
+      "id": "englishpod-dialogue-0167-008",
+      "text": "We've been through this a million times.",
+      "startSec": 28.73,
+      "endSec": 30.77
+    },
+    {
+      "id": "englishpod-dialogue-0167-009",
+      "text": "Let's get going already.",
+      "startSec": 30.81,
+      "endSec": 31.99
+    },
+    {
+      "id": "englishpod-dialogue-0167-010",
+      "text": "I'm ready!",
+      "startSec": 32.13,
+      "endSec": 32.67
+    },
+    {
+      "id": "englishpod-dialogue-0167-011",
+      "text": "Fine.",
+      "startSec": 33.11,
+      "endSec": 33.65
+    },
+    {
+      "id": "englishpod-dialogue-0167-012",
+      "text": "Start the car.",
+      "startSec": 33.93,
+      "endSec": 34.67
+    },
+    {
+      "id": "englishpod-dialogue-0167-013",
+      "text": "Okay, now gently step on the clutch and shift to first gear.",
+      "startSec": 36.1,
+      "endSec": 40.02
+    },
+    {
+      "id": "englishpod-dialogue-0167-014",
+      "text": "Good.",
+      "startSec": 40.5,
+      "endSec": 41.1
+    },
+    {
+      "id": "englishpod-dialogue-0167-015",
+      "text": "Now accelerate gently and let go of the clutch as you do it.",
+      "startSec": 41.76,
+      "endSec": 45.0
+    },
+    {
+      "id": "englishpod-dialogue-0167-016",
+      "text": "There we go.",
+      "startSec": 45.44,
+      "endSec": 46.1
+    },
+    {
+      "id": "englishpod-dialogue-0167-017",
+      "text": "Good.",
+      "startSec": 46.26,
+      "endSec": 46.68
+    },
+    {
+      "id": "englishpod-dialogue-0167-018",
+      "text": "I'm doing it.",
+      "startSec": 46.9,
+      "endSec": 47.71
+    },
+    {
+      "id": "englishpod-dialogue-0167-019",
+      "text": "I'm driving.",
+      "startSec": 47.71,
+      "endSec": 48.38
+    },
+    {
+      "id": "englishpod-dialogue-0167-020",
+      "text": "This is awesome.",
+      "startSec": 48.76,
+      "endSec": 49.8
+    },
+    {
+      "id": "englishpod-dialogue-0167-021",
+      "text": "Let's turn some music on.",
+      "startSec": 50.1,
+      "endSec": 51.3
+    },
+    {
+      "id": "englishpod-dialogue-0167-022",
+      "text": "Keep your eyes on the road.",
+      "startSec": 51.74,
+      "endSec": 52.86
+    },
+    {
+      "id": "englishpod-dialogue-0167-023",
+      "text": "No music.",
+      "startSec": 53.28,
+      "endSec": 53.86
+    },
+    {
+      "id": "englishpod-dialogue-0167-024",
+      "text": "We are coming up to a red light.",
+      "startSec": 54.56,
+      "endSec": 55.92
+    },
+    {
+      "id": "englishpod-dialogue-0167-025",
+      "text": "Step on the brakes.",
+      "startSec": 56.28,
+      "endSec": 57.26
+    },
+    {
+      "id": "englishpod-dialogue-0167-026",
+      "text": "What are you doing?",
+      "startSec": 57.96,
+      "endSec": 59.08
+    },
+    {
+      "id": "englishpod-dialogue-0167-027",
+      "text": "I said the brakes!",
+      "startSec": 59.18,
+      "endSec": 59.98
+    },
+    {
+      "id": "englishpod-dialogue-0167-028",
+      "text": "Look out for those people!",
+      "startSec": 60.54,
+      "endSec": 61.74
+    },
+    {
+      "id": "englishpod-dialogue-0167-029",
+      "text": "Get off the sidewalk!",
+      "startSec": 62.28,
+      "endSec": 63.66
+    },
+    {
+      "id": "englishpod-dialogue-0167-030",
+      "text": "Oh, this is just like playing video games.",
+      "startSec": 65.11,
+      "endSec": 67.77
+    },
+    {
+      "id": "englishpod-dialogue-0167-031",
+      "text": "It's the police!",
+      "startSec": 68.25,
+      "endSec": 69.15
+    },
+    {
+      "id": "englishpod-dialogue-0167-032",
+      "text": "Pull over!",
+      "startSec": 69.57,
+      "endSec": 70.11
+    },
+    {
+      "id": "englishpod-dialogue-0167-033",
+      "text": "They'll never take me alive!",
+      "startSec": 70.25,
+      "endSec": 71.75
+    }
+  ]
+}

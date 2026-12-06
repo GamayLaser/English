@@ -1,0 +1,224 @@
+{
+  "id": "englishpod-dialogue-0108",
+  "title": "EnglishPod 108 · Bad news, boss.",
+  "englishTitle": "Bad news, boss.",
+  "category": "beginner",
+  "lesson": 108,
+  "audioUrl": "/englishpod/englishpod-dialogue-0108.mp3",
+  "kind": "dg",
+  "pdfSha256": "175415ca087fdb387c0e7e05f035107053c3bfac099f072c5a917e17f7689718",
+  "duration": 97.254,
+  "content": "EnglishPod.com\nNow that we've been over the gory details of our disastrous first quarter, Ed, give us some good news.\nHow are things looking for us in terms of sales this month?\nUh, well, would you like the bad news first or the really bad news?\nWhat?\nEd, don't tell me you only have bad news!\nWell sir, our sales have dropped.\nNo plunged.\n50% in the past month alone.\nWe are currently overstocked and overstaffed and our profits are falling fast.\nThe market is in recession and we have no way of moving our inventory or getting rid of our staff.\nIf we consider redundancies, it would cost us a fortune because of the new regulations governing compensation packages.\nIt's a real mess.\nYou're crying out loud.\nHow fast are we losing money?\nHow can I put this?\nLet's just say that at this pace, we will be filing for Chapter 11 in less than three months.\nWhat?\nGeez!\nHow could this have happened?\nSo what's the bad news?\nOh, that's the really bad news.\nOur supplier suffered QC problems and well half of our production is faulty.\nWe're gonna have to recall all items sold in the last quarter and the worst part we're gonna have to shoulder this cost.\nAre you joking?\nGet the supplier on the line now.\nThey have to assume the cost of this mess.\nWe tried that sir.\nThe factory has gone under and the owner apparently has fled the country.\nOh, we're doomed.\nThere's some really good news though.\nReally?\nWhat?\nI got offered a new job!\nEnglishPod.com",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0108-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.32,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0108-002",
+      "text": "Now that we've been over the gory details of our disastrous first quarter, Ed, give us some good news.",
+      "startSec": 7.06,
+      "endSec": 13.8
+    },
+    {
+      "id": "englishpod-dialogue-0108-003",
+      "text": "How are things looking for us in terms of sales this month?",
+      "startSec": 13.98,
+      "endSec": 16.0
+    },
+    {
+      "id": "englishpod-dialogue-0108-004",
+      "text": "Uh, well, would you like the bad news first or the really bad news?",
+      "startSec": 16.4,
+      "endSec": 20.57
+    },
+    {
+      "id": "englishpod-dialogue-0108-005",
+      "text": "What?",
+      "startSec": 20.57,
+      "endSec": 20.86
+    },
+    {
+      "id": "englishpod-dialogue-0108-006",
+      "text": "Ed, don't tell me you only have bad news!",
+      "startSec": 21.34,
+      "endSec": 24.02
+    },
+    {
+      "id": "englishpod-dialogue-0108-007",
+      "text": "Well sir, our sales have dropped.",
+      "startSec": 24.52,
+      "endSec": 26.4
+    },
+    {
+      "id": "englishpod-dialogue-0108-008",
+      "text": "No plunged.",
+      "startSec": 26.58,
+      "endSec": 27.74
+    },
+    {
+      "id": "englishpod-dialogue-0108-009",
+      "text": "50% in the past month alone.",
+      "startSec": 27.88,
+      "endSec": 29.9
+    },
+    {
+      "id": "englishpod-dialogue-0108-010",
+      "text": "We are currently overstocked and overstaffed and our profits are falling fast.",
+      "startSec": 30.26,
+      "endSec": 33.76
+    },
+    {
+      "id": "englishpod-dialogue-0108-011",
+      "text": "The market is in recession and we have no way of moving our inventory or getting rid of our staff.",
+      "startSec": 33.99,
+      "endSec": 38.43
+    },
+    {
+      "id": "englishpod-dialogue-0108-012",
+      "text": "If we consider redundancies, it would cost us a fortune because of the new regulations governing compensation packages.",
+      "startSec": 38.91,
+      "endSec": 44.67
+    },
+    {
+      "id": "englishpod-dialogue-0108-013",
+      "text": "It's a real mess.",
+      "startSec": 44.91,
+      "endSec": 45.87
+    },
+    {
+      "id": "englishpod-dialogue-0108-014",
+      "text": "You're crying out loud.",
+      "startSec": 46.15,
+      "endSec": 47.05
+    },
+    {
+      "id": "englishpod-dialogue-0108-015",
+      "text": "How fast are we losing money?",
+      "startSec": 47.11,
+      "endSec": 48.21
+    },
+    {
+      "id": "englishpod-dialogue-0108-016",
+      "text": "How can I put this?",
+      "startSec": 49.33,
+      "endSec": 51.23
+    },
+    {
+      "id": "englishpod-dialogue-0108-017",
+      "text": "Let's just say that at this pace, we will be filing for Chapter 11 in less than three months.",
+      "startSec": 51.73,
+      "endSec": 56.55
+    },
+    {
+      "id": "englishpod-dialogue-0108-018",
+      "text": "What?",
+      "startSec": 56.55,
+      "endSec": 56.97
+    },
+    {
+      "id": "englishpod-dialogue-0108-019",
+      "text": "Geez!",
+      "startSec": 57.45,
+      "endSec": 57.97
+    },
+    {
+      "id": "englishpod-dialogue-0108-020",
+      "text": "How could this have happened?",
+      "startSec": 58.47,
+      "endSec": 59.53
+    },
+    {
+      "id": "englishpod-dialogue-0108-021",
+      "text": "So what's the bad news?",
+      "startSec": 60.01,
+      "endSec": 61.67
+    },
+    {
+      "id": "englishpod-dialogue-0108-022",
+      "text": "Oh, that's the really bad news.",
+      "startSec": 61.89,
+      "endSec": 63.49
+    },
+    {
+      "id": "englishpod-dialogue-0108-023",
+      "text": "Our supplier suffered QC problems and well half of our production is faulty.",
+      "startSec": 63.69,
+      "endSec": 67.93
+    },
+    {
+      "id": "englishpod-dialogue-0108-024",
+      "text": "We're gonna have to recall all items sold in the last quarter and the worst part we're gonna have to shoulder this cost.",
+      "startSec": 68.23,
+      "endSec": 74.05
+    },
+    {
+      "id": "englishpod-dialogue-0108-025",
+      "text": "Are you joking?",
+      "startSec": 74.35,
+      "endSec": 75.29
+    },
+    {
+      "id": "englishpod-dialogue-0108-026",
+      "text": "Get the supplier on the line now.",
+      "startSec": 75.75,
+      "endSec": 77.57
+    },
+    {
+      "id": "englishpod-dialogue-0108-027",
+      "text": "They have to assume the cost of this mess.",
+      "startSec": 77.73,
+      "endSec": 79.65
+    },
+    {
+      "id": "englishpod-dialogue-0108-028",
+      "text": "We tried that sir.",
+      "startSec": 79.83,
+      "endSec": 80.93
+    },
+    {
+      "id": "englishpod-dialogue-0108-029",
+      "text": "The factory has gone under and the owner apparently has fled the country.",
+      "startSec": 81.35,
+      "endSec": 84.65
+    },
+    {
+      "id": "englishpod-dialogue-0108-030",
+      "text": "Oh, we're doomed.",
+      "startSec": 84.67,
+      "endSec": 85.45
+    },
+    {
+      "id": "englishpod-dialogue-0108-031",
+      "text": "There's some really good news though.",
+      "startSec": 85.78,
+      "endSec": 87.48
+    },
+    {
+      "id": "englishpod-dialogue-0108-032",
+      "text": "Really?",
+      "startSec": 87.64,
+      "endSec": 88.08
+    },
+    {
+      "id": "englishpod-dialogue-0108-033",
+      "text": "What?",
+      "startSec": 88.38,
+      "endSec": 88.74
+    },
+    {
+      "id": "englishpod-dialogue-0108-034",
+      "text": "I got offered a new job!",
+      "startSec": 89.0,
+      "endSec": 90.26
+    },
+    {
+      "id": "englishpod-dialogue-0108-035",
+      "text": "EnglishPod.com",
+      "startSec": 93.84,
+      "endSec": 95.2
+    }
+  ]
+}

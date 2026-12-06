@@ -1,0 +1,128 @@
+{
+  "id": "englishpod-dialogue-0191",
+  "title": "EnglishPod 191 · Lesson 191",
+  "englishTitle": "Lesson 191",
+  "category": "beginner",
+  "lesson": 191,
+  "audioUrl": "/englishpod/englishpod-dialogue-0191.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 67.37,
+  "content": "EnglishPod.com.\nDid you set your clock forward for daylight savings time?\nWhat?\nWhy do we have to do that?\nWell, at the start of the spring we usually have more daylight in the mornings and less in the afternoon.\nThis is basically due to our position on the planet and the rotation of the Earth.\nIn any case, to take better advantage of the daylight available, we compensate by moving our clocks forward one hour.\nI see.\nThat's convenient.\nI never understood things like this, such as GMT.\nI never know what time zone we are in or when to change my clock.\nThat just stands for Greenwich Mean Time.\nHere in California, we're in Pacific Standard Time.\nThat is eight time zones west of Greenwich.\nRemember when we were in Beijing?\nWell then we were in China Standard Time and that's eight time zones east of Greenwich.\nThat's why it was so weird traveling from Beijing to LA because of the huge time difference.\nEven though we left Beijing at noon and flew for more than 8 hours, we still arrived in LA the same day at noon.\nIt's like we went back in time!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0191-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.54
+    },
+    {
+      "id": "englishpod-dialogue-0191-002",
+      "text": "Did you set your clock forward for daylight savings time?",
+      "startSec": 5.8,
+      "endSec": 8.24
+    },
+    {
+      "id": "englishpod-dialogue-0191-003",
+      "text": "What?",
+      "startSec": 8.5,
+      "endSec": 8.94
+    },
+    {
+      "id": "englishpod-dialogue-0191-004",
+      "text": "Why do we have to do that?",
+      "startSec": 9.2,
+      "endSec": 10.52
+    },
+    {
+      "id": "englishpod-dialogue-0191-005",
+      "text": "Well, at the start of the spring we usually have more daylight in the mornings and less in the afternoon.",
+      "startSec": 11.0,
+      "endSec": 15.68
+    },
+    {
+      "id": "englishpod-dialogue-0191-006",
+      "text": "This is basically due to our position on the planet and the rotation of the Earth.",
+      "startSec": 16.08,
+      "endSec": 19.46
+    },
+    {
+      "id": "englishpod-dialogue-0191-007",
+      "text": "In any case, to take better advantage of the daylight available, we compensate by moving our clocks forward one hour.",
+      "startSec": 19.66,
+      "endSec": 25.12
+    },
+    {
+      "id": "englishpod-dialogue-0191-008",
+      "text": "I see.",
+      "startSec": 25.32,
+      "endSec": 25.98
+    },
+    {
+      "id": "englishpod-dialogue-0191-009",
+      "text": "That's convenient.",
+      "startSec": 26.16,
+      "endSec": 26.98
+    },
+    {
+      "id": "englishpod-dialogue-0191-010",
+      "text": "I never understood things like this, such as GMT.",
+      "startSec": 27.3,
+      "endSec": 30.24
+    },
+    {
+      "id": "englishpod-dialogue-0191-011",
+      "text": "I never know what time zone we are in or when to change my clock.",
+      "startSec": 30.49,
+      "endSec": 33.91
+    },
+    {
+      "id": "englishpod-dialogue-0191-012",
+      "text": "That just stands for Greenwich Mean Time.",
+      "startSec": 34.21,
+      "endSec": 36.43
+    },
+    {
+      "id": "englishpod-dialogue-0191-013",
+      "text": "Here in California, we're in Pacific Standard Time.",
+      "startSec": 36.75,
+      "endSec": 39.23
+    },
+    {
+      "id": "englishpod-dialogue-0191-014",
+      "text": "That is eight time zones west of Greenwich.",
+      "startSec": 39.35,
+      "endSec": 41.33
+    },
+    {
+      "id": "englishpod-dialogue-0191-015",
+      "text": "Remember when we were in Beijing?",
+      "startSec": 41.63,
+      "endSec": 42.89
+    },
+    {
+      "id": "englishpod-dialogue-0191-016",
+      "text": "Well then we were in China Standard Time and that's eight time zones east of Greenwich.",
+      "startSec": 43.35,
+      "endSec": 47.43
+    },
+    {
+      "id": "englishpod-dialogue-0191-017",
+      "text": "That's why it was so weird traveling from Beijing to LA because of the huge time difference.",
+      "startSec": 47.67,
+      "endSec": 53.07
+    },
+    {
+      "id": "englishpod-dialogue-0191-018",
+      "text": "Even though we left Beijing at noon and flew for more than 8 hours, we still arrived in LA the same day at noon.",
+      "startSec": 53.51,
+      "endSec": 60.45
+    },
+    {
+      "id": "englishpod-dialogue-0191-019",
+      "text": "It's like we went back in time!",
+      "startSec": 60.81,
+      "endSec": 62.51
+    }
+  ]
+}

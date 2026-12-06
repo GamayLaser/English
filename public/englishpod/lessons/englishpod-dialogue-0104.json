@@ -1,0 +1,224 @@
+{
+  "id": "englishpod-dialogue-0104",
+  "title": "EnglishPod 104 · Skiing",
+  "englishTitle": "Skiing",
+  "category": "beginner",
+  "lesson": 104,
+  "audioUrl": "/englishpod/englishpod-dialogue-0104.mp3",
+  "kind": "dg",
+  "pdfSha256": "fa80626bec4d544826429fccdc69f80ff8d2c57977ed94717c35f49cbc8b25fd",
+  "duration": 114.39,
+  "content": "EnglishPod.com.\nThank you, Rick.\nWhat a beautiful day here in Aspen, Colorado.\nWhere the sun is shining, and we've got 12 inches of fresh powder.\nIt doesn't get much better than this.\nThat's right, Bob, but today we have a special treat for our viewers.\nWe're joined here by Ian Russey, four-time Giant Slalom Champion.\nAnd on this special edition of the show, Ian is going to teach us the basics of skiing, so let's hit the slopes.\nWell, first off, let's get those boots on.\nYou're going to want to make sure your boots fit snugly.\nThat's right.\nNow snap them into your bindings.\nAnd you're also going to want a good pair of goggles to protect your eyes.\nIt's a bright day today, so there's going to be a lot of glare out there on the slopes.\nWe don't want you hitting any of those moguls.\nBob, since you're a beginner skier and might take a few spills, it's a good idea to have a good warm pair of dry ski gloves.\nEasy there, Rick.\nWell, let's head over onto the chairlift and test your skills.\nAll right, we're up here on the bunny hill, so Bob, why don't you do a few snow plow turns?\nGnarly run, Rick!\nNice carving!\nYou've got some mad skills, that was sick!\nYou wanna see Gnarly?\nWell, see that bump over there?\nI'm gonna catch some major air!\nHa ha ha!\nButt plant!\nHa ha ha!\nHe lost his skis!\nYard sale!\nWell, thanks for joining us here today.\nI think that about does it.\nBob, Ian, time for some après-ski?\nNo way, man.\nWe're off to grab some freshies!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0104-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.0,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0104-002",
+      "text": "Thank you, Rick.",
+      "startSec": 15.64,
+      "endSec": 16.66
+    },
+    {
+      "id": "englishpod-dialogue-0104-003",
+      "text": "What a beautiful day here in Aspen, Colorado.",
+      "startSec": 16.8,
+      "endSec": 19.62
+    },
+    {
+      "id": "englishpod-dialogue-0104-004",
+      "text": "Where the sun is shining, and we've got 12 inches of fresh powder.",
+      "startSec": 19.9,
+      "endSec": 24.1
+    },
+    {
+      "id": "englishpod-dialogue-0104-005",
+      "text": "It doesn't get much better than this.",
+      "startSec": 24.26,
+      "endSec": 26.53
+    },
+    {
+      "id": "englishpod-dialogue-0104-006",
+      "text": "That's right, Bob, but today we have a special treat for our viewers.",
+      "startSec": 26.53,
+      "endSec": 29.0
+    },
+    {
+      "id": "englishpod-dialogue-0104-007",
+      "text": "We're joined here by Ian Russey, four-time Giant Slalom Champion.",
+      "startSec": 29.22,
+      "endSec": 32.34
+    },
+    {
+      "id": "englishpod-dialogue-0104-008",
+      "text": "And on this special edition of the show, Ian is going to teach us the basics of skiing, so let's hit the slopes.",
+      "startSec": 32.84,
+      "endSec": 38.5
+    },
+    {
+      "id": "englishpod-dialogue-0104-009",
+      "text": "Well, first off, let's get those boots on.",
+      "startSec": 38.88,
+      "endSec": 41.1
+    },
+    {
+      "id": "englishpod-dialogue-0104-010",
+      "text": "You're going to want to make sure your boots fit snugly.",
+      "startSec": 41.32,
+      "endSec": 43.62
+    },
+    {
+      "id": "englishpod-dialogue-0104-011",
+      "text": "That's right.",
+      "startSec": 43.74,
+      "endSec": 44.52
+    },
+    {
+      "id": "englishpod-dialogue-0104-012",
+      "text": "Now snap them into your bindings.",
+      "startSec": 44.68,
+      "endSec": 46.22
+    },
+    {
+      "id": "englishpod-dialogue-0104-013",
+      "text": "And you're also going to want a good pair of goggles to protect your eyes.",
+      "startSec": 46.54,
+      "endSec": 50.0
+    },
+    {
+      "id": "englishpod-dialogue-0104-014",
+      "text": "It's a bright day today, so there's going to be a lot of glare out there on the slopes.",
+      "startSec": 50.22,
+      "endSec": 53.68
+    },
+    {
+      "id": "englishpod-dialogue-0104-015",
+      "text": "We don't want you hitting any of those moguls.",
+      "startSec": 53.94,
+      "endSec": 55.84
+    },
+    {
+      "id": "englishpod-dialogue-0104-016",
+      "text": "Bob, since you're a beginner skier and might take a few spills, it's a good idea to have a good warm pair of dry ski gloves.",
+      "startSec": 56.34,
+      "endSec": 62.58
+    },
+    {
+      "id": "englishpod-dialogue-0104-017",
+      "text": "Easy there, Rick.",
+      "startSec": 62.76,
+      "endSec": 63.84
+    },
+    {
+      "id": "englishpod-dialogue-0104-018",
+      "text": "Well, let's head over onto the chairlift and test your skills.",
+      "startSec": 64.36,
+      "endSec": 67.26
+    },
+    {
+      "id": "englishpod-dialogue-0104-019",
+      "text": "All right, we're up here on the bunny hill, so Bob, why don't you do a few snow plow turns?",
+      "startSec": 74.49,
+      "endSec": 79.65
+    },
+    {
+      "id": "englishpod-dialogue-0104-020",
+      "text": "Gnarly run, Rick!",
+      "startSec": 80.59,
+      "endSec": 81.79
+    },
+    {
+      "id": "englishpod-dialogue-0104-021",
+      "text": "Nice carving!",
+      "startSec": 82.05,
+      "endSec": 82.85
+    },
+    {
+      "id": "englishpod-dialogue-0104-022",
+      "text": "You've got some mad skills, that was sick!",
+      "startSec": 83.27,
+      "endSec": 85.41
+    },
+    {
+      "id": "englishpod-dialogue-0104-023",
+      "text": "You wanna see Gnarly?",
+      "startSec": 85.71,
+      "endSec": 86.83
+    },
+    {
+      "id": "englishpod-dialogue-0104-024",
+      "text": "Well, see that bump over there?",
+      "startSec": 87.09,
+      "endSec": 88.37
+    },
+    {
+      "id": "englishpod-dialogue-0104-025",
+      "text": "I'm gonna catch some major air!",
+      "startSec": 88.45,
+      "endSec": 89.81
+    },
+    {
+      "id": "englishpod-dialogue-0104-026",
+      "text": "Ha ha ha!",
+      "startSec": 90.91,
+      "endSec": 92.01
+    },
+    {
+      "id": "englishpod-dialogue-0104-027",
+      "text": "Butt plant!",
+      "startSec": 92.01,
+      "endSec": 92.99
+    },
+    {
+      "id": "englishpod-dialogue-0104-028",
+      "text": "Ha ha ha!",
+      "startSec": 93.33,
+      "endSec": 94.09
+    },
+    {
+      "id": "englishpod-dialogue-0104-029",
+      "text": "He lost his skis!",
+      "startSec": 94.09,
+      "endSec": 95.25
+    },
+    {
+      "id": "englishpod-dialogue-0104-030",
+      "text": "Yard sale!",
+      "startSec": 95.53,
+      "endSec": 96.33
+    },
+    {
+      "id": "englishpod-dialogue-0104-031",
+      "text": "Well, thanks for joining us here today.",
+      "startSec": 96.59,
+      "endSec": 98.73
+    },
+    {
+      "id": "englishpod-dialogue-0104-032",
+      "text": "I think that about does it.",
+      "startSec": 99.01,
+      "endSec": 100.25
+    },
+    {
+      "id": "englishpod-dialogue-0104-033",
+      "text": "Bob, Ian, time for some après-ski?",
+      "startSec": 100.53,
+      "endSec": 102.97
+    },
+    {
+      "id": "englishpod-dialogue-0104-034",
+      "text": "No way, man.",
+      "startSec": 103.17,
+      "endSec": 104.17
+    },
+    {
+      "id": "englishpod-dialogue-0104-035",
+      "text": "We're off to grab some freshies!",
+      "startSec": 104.39,
+      "endSec": 105.79
+    }
+  ]
+}

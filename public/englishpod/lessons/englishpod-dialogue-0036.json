@@ -1,0 +1,170 @@
+{
+  "id": "englishpod-dialogue-0036",
+  "title": "EnglishPod 036 · I’m Sorry, I Love Y ou III",
+  "englishTitle": "I’m Sorry, I Love Y ou III",
+  "category": "beginner",
+  "lesson": 36,
+  "audioUrl": "/englishpod/englishpod-dialogue-0036.mp3",
+  "kind": "dg",
+  "pdfSha256": "72f6833d74d293f095b23d03d0780dc3180583ad90a1cc11281f472df79e4907",
+  "duration": 73.535,
+  "content": "EnglishPod.com\nSteven, where have you been?\nI've been trying to get a hold of you for hours.\nI...\nthere was an emergency at work, so...\nI was waiting for you in the restaurant for three hours.\nAnd you didn't even have the decency to call me.\nDo you have any idea how embarrassed I was?\nHoney, I promise this won't happen again.\nIt's just that I...\nYeah, right.\nI've heard it all before.\nI'm not going to take any more of your empty promises.\nThis is the fifth time you stood me up in two weeks.\nYou need to get your priorities straight.\nI'm tired of you putting your job first all the time.\nCome on, Veronica.\nThat's not fair.\nI do care about you a lot.\nYou know that.\nI try to...\nYou know what?\nMaybe we should just take a break.\nI need some time to think about where this relationship is heading.\nBut Veronica, would you listen to me?\nThere was a fire alarm at my office building today, and I was...",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0036-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.3,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0036-002",
+      "text": "Steven, where have you been?",
+      "startSec": 11.46,
+      "endSec": 13.52
+    },
+    {
+      "id": "englishpod-dialogue-0036-003",
+      "text": "I've been trying to get a hold of you for hours.",
+      "startSec": 14.1,
+      "endSec": 16.42
+    },
+    {
+      "id": "englishpod-dialogue-0036-004",
+      "text": "I...",
+      "startSec": 17.24,
+      "endSec": 17.84
+    },
+    {
+      "id": "englishpod-dialogue-0036-005",
+      "text": "there was an emergency at work, so...",
+      "startSec": 17.84,
+      "endSec": 20.1
+    },
+    {
+      "id": "englishpod-dialogue-0036-006",
+      "text": "I was waiting for you in the restaurant for three hours.",
+      "startSec": 20.1,
+      "endSec": 22.58
+    },
+    {
+      "id": "englishpod-dialogue-0036-007",
+      "text": "And you didn't even have the decency to call me.",
+      "startSec": 22.96,
+      "endSec": 25.92
+    },
+    {
+      "id": "englishpod-dialogue-0036-008",
+      "text": "Do you have any idea how embarrassed I was?",
+      "startSec": 26.34,
+      "endSec": 29.02
+    },
+    {
+      "id": "englishpod-dialogue-0036-009",
+      "text": "Honey, I promise this won't happen again.",
+      "startSec": 29.02,
+      "endSec": 31.92
+    },
+    {
+      "id": "englishpod-dialogue-0036-010",
+      "text": "It's just that I...",
+      "startSec": 32.26,
+      "endSec": 33.32
+    },
+    {
+      "id": "englishpod-dialogue-0036-011",
+      "text": "Yeah, right.",
+      "startSec": 33.32,
+      "endSec": 33.66
+    },
+    {
+      "id": "englishpod-dialogue-0036-012",
+      "text": "I've heard it all before.",
+      "startSec": 34.18,
+      "endSec": 35.34
+    },
+    {
+      "id": "englishpod-dialogue-0036-013",
+      "text": "I'm not going to take any more of your empty promises.",
+      "startSec": 35.92,
+      "endSec": 38.54
+    },
+    {
+      "id": "englishpod-dialogue-0036-014",
+      "text": "This is the fifth time you stood me up in two weeks.",
+      "startSec": 39.04,
+      "endSec": 42.14
+    },
+    {
+      "id": "englishpod-dialogue-0036-015",
+      "text": "You need to get your priorities straight.",
+      "startSec": 42.64,
+      "endSec": 44.4
+    },
+    {
+      "id": "englishpod-dialogue-0036-016",
+      "text": "I'm tired of you putting your job first all the time.",
+      "startSec": 44.94,
+      "endSec": 47.46
+    },
+    {
+      "id": "englishpod-dialogue-0036-017",
+      "text": "Come on, Veronica.",
+      "startSec": 48.14,
+      "endSec": 49.16
+    },
+    {
+      "id": "englishpod-dialogue-0036-018",
+      "text": "That's not fair.",
+      "startSec": 49.4,
+      "endSec": 50.16
+    },
+    {
+      "id": "englishpod-dialogue-0036-019",
+      "text": "I do care about you a lot.",
+      "startSec": 50.6,
+      "endSec": 52.18
+    },
+    {
+      "id": "englishpod-dialogue-0036-020",
+      "text": "You know that.",
+      "startSec": 52.26,
+      "endSec": 52.72
+    },
+    {
+      "id": "englishpod-dialogue-0036-021",
+      "text": "I try to...",
+      "startSec": 52.96,
+      "endSec": 54.18
+    },
+    {
+      "id": "englishpod-dialogue-0036-022",
+      "text": "You know what?",
+      "startSec": 54.18,
+      "endSec": 54.44
+    },
+    {
+      "id": "englishpod-dialogue-0036-023",
+      "text": "Maybe we should just take a break.",
+      "startSec": 54.86,
+      "endSec": 56.38
+    },
+    {
+      "id": "englishpod-dialogue-0036-024",
+      "text": "I need some time to think about where this relationship is heading.",
+      "startSec": 56.38,
+      "endSec": 59.82
+    },
+    {
+      "id": "englishpod-dialogue-0036-025",
+      "text": "But Veronica, would you listen to me?",
+      "startSec": 60.24,
+      "endSec": 62.18
+    },
+    {
+      "id": "englishpod-dialogue-0036-026",
+      "text": "There was a fire alarm at my office building today, and I was...",
+      "startSec": 62.58,
+      "endSec": 65.9
+    }
+  ]
+}

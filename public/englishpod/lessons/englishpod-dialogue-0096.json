@@ -1,0 +1,104 @@
+{
+  "id": "englishpod-dialogue-0096",
+  "title": "EnglishPod 096 · 1960’s English",
+  "englishTitle": "1960’s English",
+  "category": "beginner",
+  "lesson": 96,
+  "audioUrl": "/englishpod/englishpod-dialogue-0096.mp3",
+  "kind": "dg",
+  "pdfSha256": "022dbe3a1e2918422ddb9b43795550a70e83d6d7c22167580554d3fec7d663eb",
+  "duration": 42.397,
+  "content": "EnglishPod.com\nHey man, I really like your pad.\nThose lava lamps are far out.\nThanks for letting me crash here tonight.\nIt's no problem, brother.\nI wanted a pad where people could come, listen to music, and just hang loose.\nYou dig what I'm saying?\nI dig it, man.\nWe should throw a bash here and make it a really happening scene.\nYeah man, that would be groovy.\nHey, I gotta split for a while.\nAre you okay here by yourself?\nDon't worry about me brother,\nyou can take care of your business.\nAlright, peace out.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0096-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.48,
+      "endSec": 2.56
+    },
+    {
+      "id": "englishpod-dialogue-0096-002",
+      "text": "Hey man, I really like your pad.",
+      "startSec": 8.0,
+      "endSec": 10.22
+    },
+    {
+      "id": "englishpod-dialogue-0096-003",
+      "text": "Those lava lamps are far out.",
+      "startSec": 10.28,
+      "endSec": 12.0
+    },
+    {
+      "id": "englishpod-dialogue-0096-004",
+      "text": "Thanks for letting me crash here tonight.",
+      "startSec": 12.36,
+      "endSec": 13.96
+    },
+    {
+      "id": "englishpod-dialogue-0096-005",
+      "text": "It's no problem, brother.",
+      "startSec": 14.34,
+      "endSec": 15.76
+    },
+    {
+      "id": "englishpod-dialogue-0096-006",
+      "text": "I wanted a pad where people could come, listen to music, and just hang loose.",
+      "startSec": 16.14,
+      "endSec": 20.1
+    },
+    {
+      "id": "englishpod-dialogue-0096-007",
+      "text": "You dig what I'm saying?",
+      "startSec": 20.4,
+      "endSec": 21.4
+    },
+    {
+      "id": "englishpod-dialogue-0096-008",
+      "text": "I dig it, man.",
+      "startSec": 21.58,
+      "endSec": 22.68
+    },
+    {
+      "id": "englishpod-dialogue-0096-009",
+      "text": "We should throw a bash here and make it a really happening scene.",
+      "startSec": 22.88,
+      "endSec": 26.14
+    },
+    {
+      "id": "englishpod-dialogue-0096-010",
+      "text": "Yeah man, that would be groovy.",
+      "startSec": 26.62,
+      "endSec": 29.04
+    },
+    {
+      "id": "englishpod-dialogue-0096-011",
+      "text": "Hey, I gotta split for a while.",
+      "startSec": 29.42,
+      "endSec": 31.04
+    },
+    {
+      "id": "englishpod-dialogue-0096-012",
+      "text": "Are you okay here by yourself?",
+      "startSec": 31.04,
+      "endSec": 32.425
+    },
+    {
+      "id": "englishpod-dialogue-0096-013",
+      "text": "Don't worry about me brother,",
+      "startSec": 32.425,
+      "endSec": 34.07
+    },
+    {
+      "id": "englishpod-dialogue-0096-014",
+      "text": "you can take care of your business.",
+      "startSec": 34.66,
+      "endSec": 36.19
+    },
+    {
+      "id": "englishpod-dialogue-0096-015",
+      "text": "Alright, peace out.",
+      "startSec": 36.19,
+      "endSec": 37.26
+    }
+  ]
+}

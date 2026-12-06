@@ -1,0 +1,176 @@
+{
+  "id": "englishpod-dialogue-0090",
+  "title": "EnglishPod 090 · I’m Sorry I Love Y ou VIII",
+  "englishTitle": "I’m Sorry I Love Y ou VIII",
+  "category": "beginner",
+  "lesson": 90,
+  "audioUrl": "/englishpod/englishpod-dialogue-0090.mp3",
+  "kind": "dg",
+  "pdfSha256": "bcd529f81fa07f63e4716141fe4485e6c8676d23520ff3b1e8b7724e370dde91",
+  "duration": 133.643,
+  "content": "EnglishPod.com\nWhat's going on?\nI will come clean as soon as we get to safety, okay?\nFor now you have to trust me, please.\nI would never do anything to hurt you.\nSteven, I- Okay, run!\nI haven't been completely honest with you Veronica.\nI'm sorry.\nI'm not a fireman.\nI'm not even from the United States.\nI'm a spy for the Indian government.\nWhat?\nWhy didn't you tell me before?\nWhat are you doing here?\nWhen I was a young boy, I used to play cricket with my father back in my hometown of Hyderabad.\nIt was a peaceful town, and my father was a renowned chemist.\nOne day he was approached by members of the CIA, claiming that my father had made the discovery of the millennium in his small lab back at the university, where he taught biochemistry.\nI never saw him again.\nI vowed to discover the whereabouts of my father and consequently joined the Indian Intelligence Bureau What does that have to do with those men shooting at us?\nMost importantly Why did you lie to me?\nI'm sorry.\nI wasn't supposed to meet you I wasn't supposed to fall in love with you But you have to believe me when I tell you that what I feel for you is real.\nI can't believe this\nWhy are all these things happening to me?\nI can't take it anymore.\nLet me out of the car.\nVeronica, wait!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0090-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.0,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0090-002",
+      "text": "What's going on?",
+      "startSec": 30.18,
+      "endSec": 31.22
+    },
+    {
+      "id": "englishpod-dialogue-0090-003",
+      "text": "I will come clean as soon as we get to safety, okay?",
+      "startSec": 31.6,
+      "endSec": 33.64
+    },
+    {
+      "id": "englishpod-dialogue-0090-004",
+      "text": "For now you have to trust me, please.",
+      "startSec": 33.98,
+      "endSec": 35.44
+    },
+    {
+      "id": "englishpod-dialogue-0090-005",
+      "text": "I would never do anything to hurt you.",
+      "startSec": 35.58,
+      "endSec": 37.16
+    },
+    {
+      "id": "englishpod-dialogue-0090-006",
+      "text": "Steven, I- Okay, run!",
+      "startSec": 37.22,
+      "endSec": 39.06
+    },
+    {
+      "id": "englishpod-dialogue-0090-007",
+      "text": "I haven't been completely honest with you Veronica.",
+      "startSec": 58.38,
+      "endSec": 61.08
+    },
+    {
+      "id": "englishpod-dialogue-0090-008",
+      "text": "I'm sorry.",
+      "startSec": 61.46,
+      "endSec": 61.94
+    },
+    {
+      "id": "englishpod-dialogue-0090-009",
+      "text": "I'm not a fireman.",
+      "startSec": 62.28,
+      "endSec": 63.5
+    },
+    {
+      "id": "englishpod-dialogue-0090-010",
+      "text": "I'm not even from the United States.",
+      "startSec": 63.74,
+      "endSec": 65.54
+    },
+    {
+      "id": "englishpod-dialogue-0090-011",
+      "text": "I'm a spy for the Indian government.",
+      "startSec": 66.16,
+      "endSec": 67.96
+    },
+    {
+      "id": "englishpod-dialogue-0090-012",
+      "text": "What?",
+      "startSec": 68.28,
+      "endSec": 68.76
+    },
+    {
+      "id": "englishpod-dialogue-0090-013",
+      "text": "Why didn't you tell me before?",
+      "startSec": 70.12,
+      "endSec": 71.74
+    },
+    {
+      "id": "englishpod-dialogue-0090-014",
+      "text": "What are you doing here?",
+      "startSec": 72.04,
+      "endSec": 73.28
+    },
+    {
+      "id": "englishpod-dialogue-0090-015",
+      "text": "When I was a young boy, I used to play cricket with my father back in my hometown of Hyderabad.",
+      "startSec": 74.26,
+      "endSec": 78.64
+    },
+    {
+      "id": "englishpod-dialogue-0090-016",
+      "text": "It was a peaceful town, and my father was a renowned chemist.",
+      "startSec": 79.6,
+      "endSec": 83.06
+    },
+    {
+      "id": "englishpod-dialogue-0090-017",
+      "text": "One day he was approached by members of the CIA, claiming that my father had made the discovery of the millennium in his small lab back at the university, where he taught biochemistry.",
+      "startSec": 83.3,
+      "endSec": 93.56
+    },
+    {
+      "id": "englishpod-dialogue-0090-018",
+      "text": "I never saw him again.",
+      "startSec": 93.56,
+      "endSec": 95.16
+    },
+    {
+      "id": "englishpod-dialogue-0090-019",
+      "text": "I vowed to discover the whereabouts of my father and consequently joined the Indian Intelligence Bureau What does that have to do with those men shooting at us?",
+      "startSec": 95.5,
+      "endSec": 103.66
+    },
+    {
+      "id": "englishpod-dialogue-0090-020",
+      "text": "Most importantly Why did you lie to me?",
+      "startSec": 104.0,
+      "endSec": 106.7
+    },
+    {
+      "id": "englishpod-dialogue-0090-021",
+      "text": "I'm sorry.",
+      "startSec": 106.98,
+      "endSec": 107.82
+    },
+    {
+      "id": "englishpod-dialogue-0090-022",
+      "text": "I wasn't supposed to meet you I wasn't supposed to fall in love with you But you have to believe me when I tell you that what I feel for you is real.",
+      "startSec": 107.94,
+      "endSec": 115.9
+    },
+    {
+      "id": "englishpod-dialogue-0090-023",
+      "text": "I can't believe this",
+      "startSec": 116.18,
+      "endSec": 118.48
+    },
+    {
+      "id": "englishpod-dialogue-0090-024",
+      "text": "Why are all these things happening to me?",
+      "startSec": 119.32,
+      "endSec": 121.0
+    },
+    {
+      "id": "englishpod-dialogue-0090-025",
+      "text": "I can't take it anymore.",
+      "startSec": 121.12,
+      "endSec": 122.74
+    },
+    {
+      "id": "englishpod-dialogue-0090-026",
+      "text": "Let me out of the car.",
+      "startSec": 122.9,
+      "endSec": 123.74
+    },
+    {
+      "id": "englishpod-dialogue-0090-027",
+      "text": "Veronica, wait!",
+      "startSec": 126.18,
+      "endSec": 126.9
+    }
+  ]
+}

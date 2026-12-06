@@ -1,0 +1,146 @@
+{
+  "id": "englishpod-dialogue-0003",
+  "title": "EnglishPod 003 · Hotel Upgrade",
+  "englishTitle": "Hotel Upgrade",
+  "category": "beginner",
+  "lesson": 3,
+  "audioUrl": "/englishpod/englishpod-dialogue-0003.mp3",
+  "kind": "dg",
+  "pdfSha256": "d70a52fb2c6ff85e4839a178c3149d77e5fcc51accb60409dea1170300b7a875",
+  "duration": 61.336,
+  "content": "EnglishPod.com\nGood afternoon.\nWhat can I do for you?\nI'd like to check in, please.\nI have a reservation under the name Anthony Roberts.\nAlright, uh, Roberts.\nOh, Mr. Roberts, we've been expecting you.\nAnd here is your key card to the presidential suite.\nBut there must be some mistake.\nMy reservation was for a standard room.\nAre you sure?\nLet me double check.\nYeah, here.\nThis is my confirmation number.\nYou're right, Mr. Roberts.\nThere seems to be a mix-up.\nUnfortunately, we're overbooked at the moment.\nSo...\nNot to worry.\nWe're pleased to offer you a complimentary upgrade.\nWoohoo!\nPresidential suite, baby!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0003-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.4,
+      "endSec": 2.56
+    },
+    {
+      "id": "englishpod-dialogue-0003-002",
+      "text": "Good afternoon.",
+      "startSec": 8.72,
+      "endSec": 9.68
+    },
+    {
+      "id": "englishpod-dialogue-0003-003",
+      "text": "What can I do for you?",
+      "startSec": 10.04,
+      "endSec": 11.02
+    },
+    {
+      "id": "englishpod-dialogue-0003-004",
+      "text": "I'd like to check in, please.",
+      "startSec": 11.52,
+      "endSec": 12.72
+    },
+    {
+      "id": "englishpod-dialogue-0003-005",
+      "text": "I have a reservation under the name Anthony Roberts.",
+      "startSec": 13.08,
+      "endSec": 15.56
+    },
+    {
+      "id": "englishpod-dialogue-0003-006",
+      "text": "Alright, uh, Roberts.",
+      "startSec": 16.4,
+      "endSec": 18.74
+    },
+    {
+      "id": "englishpod-dialogue-0003-007",
+      "text": "Oh, Mr. Roberts, we've been expecting you.",
+      "startSec": 19.64,
+      "endSec": 22.2
+    },
+    {
+      "id": "englishpod-dialogue-0003-008",
+      "text": "And here is your key card to the presidential suite.",
+      "startSec": 22.54,
+      "endSec": 25.24
+    },
+    {
+      "id": "englishpod-dialogue-0003-009",
+      "text": "But there must be some mistake.",
+      "startSec": 25.24,
+      "endSec": 28.12
+    },
+    {
+      "id": "englishpod-dialogue-0003-010",
+      "text": "My reservation was for a standard room.",
+      "startSec": 28.22,
+      "endSec": 29.94
+    },
+    {
+      "id": "englishpod-dialogue-0003-011",
+      "text": "Are you sure?",
+      "startSec": 30.38,
+      "endSec": 31.36
+    },
+    {
+      "id": "englishpod-dialogue-0003-012",
+      "text": "Let me double check.",
+      "startSec": 31.8,
+      "endSec": 32.74
+    },
+    {
+      "id": "englishpod-dialogue-0003-013",
+      "text": "Yeah, here.",
+      "startSec": 33.32,
+      "endSec": 34.22
+    },
+    {
+      "id": "englishpod-dialogue-0003-014",
+      "text": "This is my confirmation number.",
+      "startSec": 34.3,
+      "endSec": 35.44
+    },
+    {
+      "id": "englishpod-dialogue-0003-015",
+      "text": "You're right, Mr. Roberts.",
+      "startSec": 36.76,
+      "endSec": 38.34
+    },
+    {
+      "id": "englishpod-dialogue-0003-016",
+      "text": "There seems to be a mix-up.",
+      "startSec": 38.6,
+      "endSec": 40.52
+    },
+    {
+      "id": "englishpod-dialogue-0003-017",
+      "text": "Unfortunately, we're overbooked at the moment.",
+      "startSec": 40.78,
+      "endSec": 42.92
+    },
+    {
+      "id": "englishpod-dialogue-0003-018",
+      "text": "So...",
+      "startSec": 45.28,
+      "endSec": 45.84
+    },
+    {
+      "id": "englishpod-dialogue-0003-019",
+      "text": "Not to worry.",
+      "startSec": 45.84,
+      "endSec": 47.02
+    },
+    {
+      "id": "englishpod-dialogue-0003-020",
+      "text": "We're pleased to offer you a complimentary upgrade.",
+      "startSec": 47.3,
+      "endSec": 49.84
+    },
+    {
+      "id": "englishpod-dialogue-0003-021",
+      "text": "Woohoo!",
+      "startSec": 50.32,
+      "endSec": 50.78
+    },
+    {
+      "id": "englishpod-dialogue-0003-022",
+      "text": "Presidential suite, baby!",
+      "startSec": 51.14,
+      "endSec": 52.9
+    }
+  ]
+}

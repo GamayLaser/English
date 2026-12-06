@@ -1,0 +1,146 @@
+{
+  "id": "englishpod-dialogue-0040",
+  "title": "EnglishPod 040 · Can I ask you a favor?",
+  "englishTitle": "Can I ask you a favor?",
+  "category": "beginner",
+  "lesson": 40,
+  "audioUrl": "/englishpod/englishpod-dialogue-0040.mp3",
+  "kind": "dg",
+  "pdfSha256": "3269e18768c55cc632d03f26a33f9386467bdacb118431964909e25103718275",
+  "duration": 61.44,
+  "content": "EnglishPod.com\nUm,\nsorry to bother you.\nMy name is Rachel.\nI'm new here.\nCan I ask you for a favor?\nHi Rachel, welcome on board.\nI'm afraid I can't help you right now.\nI'm getting ready for a very important meeting.\nExcuse me, but can I bother you for a second?\nYou know what?\nI'd love to help you, but I'm about to meet an important client.\nDo you want to ask Shawn instead?\nCan you sit right over there?\nSorry to interrupt you, Shawn.\nCould you do me a quick favor?\nActually, I'm working on a document that's due in a couple of minutes.\nI really can't talk right now.\nSorry about that.\nGeez!\nI just want to know where the bathroom is!\nWhat's wrong with you people?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0040-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.6,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0040-002",
+      "text": "Um,",
+      "startSec": 7.24,
+      "endSec": 7.72
+    },
+    {
+      "id": "englishpod-dialogue-0040-003",
+      "text": "sorry to bother you.",
+      "startSec": 9.08,
+      "endSec": 10.34
+    },
+    {
+      "id": "englishpod-dialogue-0040-004",
+      "text": "My name is Rachel.",
+      "startSec": 10.88,
+      "endSec": 12.0
+    },
+    {
+      "id": "englishpod-dialogue-0040-005",
+      "text": "I'm new here.",
+      "startSec": 12.22,
+      "endSec": 12.92
+    },
+    {
+      "id": "englishpod-dialogue-0040-006",
+      "text": "Can I ask you for a favor?",
+      "startSec": 13.36,
+      "endSec": 14.82
+    },
+    {
+      "id": "englishpod-dialogue-0040-007",
+      "text": "Hi Rachel, welcome on board.",
+      "startSec": 15.38,
+      "endSec": 16.64
+    },
+    {
+      "id": "englishpod-dialogue-0040-008",
+      "text": "I'm afraid I can't help you right now.",
+      "startSec": 16.8,
+      "endSec": 17.96
+    },
+    {
+      "id": "englishpod-dialogue-0040-009",
+      "text": "I'm getting ready for a very important meeting.",
+      "startSec": 18.02,
+      "endSec": 19.6
+    },
+    {
+      "id": "englishpod-dialogue-0040-010",
+      "text": "Excuse me, but can I bother you for a second?",
+      "startSec": 20.64,
+      "endSec": 23.04
+    },
+    {
+      "id": "englishpod-dialogue-0040-011",
+      "text": "You know what?",
+      "startSec": 23.58,
+      "endSec": 24.36
+    },
+    {
+      "id": "englishpod-dialogue-0040-012",
+      "text": "I'd love to help you, but I'm about to meet an important client.",
+      "startSec": 24.46,
+      "endSec": 27.22
+    },
+    {
+      "id": "englishpod-dialogue-0040-013",
+      "text": "Do you want to ask Shawn instead?",
+      "startSec": 27.22,
+      "endSec": 29.06
+    },
+    {
+      "id": "englishpod-dialogue-0040-014",
+      "text": "Can you sit right over there?",
+      "startSec": 29.58,
+      "endSec": 30.86
+    },
+    {
+      "id": "englishpod-dialogue-0040-015",
+      "text": "Sorry to interrupt you, Shawn.",
+      "startSec": 36.0,
+      "endSec": 37.52
+    },
+    {
+      "id": "englishpod-dialogue-0040-016",
+      "text": "Could you do me a quick favor?",
+      "startSec": 37.92,
+      "endSec": 39.32
+    },
+    {
+      "id": "englishpod-dialogue-0040-017",
+      "text": "Actually, I'm working on a document that's due in a couple of minutes.",
+      "startSec": 39.64,
+      "endSec": 41.82
+    },
+    {
+      "id": "englishpod-dialogue-0040-018",
+      "text": "I really can't talk right now.",
+      "startSec": 41.88,
+      "endSec": 42.96
+    },
+    {
+      "id": "englishpod-dialogue-0040-019",
+      "text": "Sorry about that.",
+      "startSec": 42.98,
+      "endSec": 43.44
+    },
+    {
+      "id": "englishpod-dialogue-0040-020",
+      "text": "Geez!",
+      "startSec": 44.7,
+      "endSec": 45.18
+    },
+    {
+      "id": "englishpod-dialogue-0040-021",
+      "text": "I just want to know where the bathroom is!",
+      "startSec": 45.78,
+      "endSec": 48.22
+    },
+    {
+      "id": "englishpod-dialogue-0040-022",
+      "text": "What's wrong with you people?",
+      "startSec": 48.36,
+      "endSec": 49.88
+    }
+  ]
+}

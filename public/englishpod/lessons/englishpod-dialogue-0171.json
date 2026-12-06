@@ -1,0 +1,218 @@
+{
+  "id": "englishpod-dialogue-0171",
+  "title": "EnglishPod 171 · Buying a Camera",
+  "englishTitle": "Buying a Camera",
+  "category": "beginner",
+  "lesson": 171,
+  "audioUrl": "/englishpod/englishpod-dialogue-0171.mp3",
+  "kind": "dg",
+  "pdfSha256": "e203355750a4a2aafdc47cbd2c98cf098f056473d82a57a7bd976efbe1bea6cc",
+  "duration": 99.318,
+  "content": "EnglishPod.com\nHello ma'am, can I help you find something?\nYes actually, I'm looking to buy a camera.\nWe've got a wide selection.\nDo you know if you'd like a point and shoot or something a little fancier?\nAre you shopping for yourself or for someone else?\nActually, I'm buying a camera for my husband.\nAh, well then I'd recommend a nice entry level digital SLR.\nYeah?\nCan I take a look at the SLRs you carry?\nSure thing, follow me.\nThis here is the Canon EOS.\nYeah, it's okay, but I'm looking for something that performs better in low light, has a better display panel and longer battery life.\nOh, the Nikon D60 is a nice option.\nYeah, but what kit lens does this camera come with?\nI don't want some bulky telephoto lens.\nAh, well, this one has the...\nLooks to me like an 18 to 55mm lens.\nPretty standard.\nThat'll do.\nNot like my husband will be stalking celebrities or anything.\nSo, um, can I interest you in any accessories?\nDo you carry polarizing filters?\nPolarizing filters?\nUm, we should.\nI'm sorry, ma'am.\nLooks like we're sold out.\nNo you're not.\nThere's some right here.\nOh well, would you look at that.\nPolarizing filters.\nThanks for your help,\nRalph.\nNo problem, ma'am.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0171-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.5,
+      "endSec": 2.54
+    },
+    {
+      "id": "englishpod-dialogue-0171-002",
+      "text": "Hello ma'am, can I help you find something?",
+      "startSec": 8.52,
+      "endSec": 11.56
+    },
+    {
+      "id": "englishpod-dialogue-0171-003",
+      "text": "Yes actually, I'm looking to buy a camera.",
+      "startSec": 11.96,
+      "endSec": 14.28
+    },
+    {
+      "id": "englishpod-dialogue-0171-004",
+      "text": "We've got a wide selection.",
+      "startSec": 14.6,
+      "endSec": 16.36
+    },
+    {
+      "id": "englishpod-dialogue-0171-005",
+      "text": "Do you know if you'd like a point and shoot or something a little fancier?",
+      "startSec": 16.54,
+      "endSec": 19.98
+    },
+    {
+      "id": "englishpod-dialogue-0171-006",
+      "text": "Are you shopping for yourself or for someone else?",
+      "startSec": 20.3,
+      "endSec": 22.78
+    },
+    {
+      "id": "englishpod-dialogue-0171-007",
+      "text": "Actually, I'm buying a camera for my husband.",
+      "startSec": 23.18,
+      "endSec": 25.18
+    },
+    {
+      "id": "englishpod-dialogue-0171-008",
+      "text": "Ah, well then I'd recommend a nice entry level digital SLR.",
+      "startSec": 25.6,
+      "endSec": 29.56
+    },
+    {
+      "id": "englishpod-dialogue-0171-009",
+      "text": "Yeah?",
+      "startSec": 29.92,
+      "endSec": 30.34
+    },
+    {
+      "id": "englishpod-dialogue-0171-010",
+      "text": "Can I take a look at the SLRs you carry?",
+      "startSec": 30.58,
+      "endSec": 32.7
+    },
+    {
+      "id": "englishpod-dialogue-0171-011",
+      "text": "Sure thing, follow me.",
+      "startSec": 32.96,
+      "endSec": 34.26
+    },
+    {
+      "id": "englishpod-dialogue-0171-012",
+      "text": "This here is the Canon EOS.",
+      "startSec": 34.88,
+      "endSec": 37.02
+    },
+    {
+      "id": "englishpod-dialogue-0171-013",
+      "text": "Yeah, it's okay, but I'm looking for something that performs better in low light, has a better display panel and longer battery life.",
+      "startSec": 37.12,
+      "endSec": 43.28
+    },
+    {
+      "id": "englishpod-dialogue-0171-014",
+      "text": "Oh, the Nikon D60 is a nice option.",
+      "startSec": 43.68,
+      "endSec": 47.52
+    },
+    {
+      "id": "englishpod-dialogue-0171-015",
+      "text": "Yeah, but what kit lens does this camera come with?",
+      "startSec": 47.92,
+      "endSec": 50.38
+    },
+    {
+      "id": "englishpod-dialogue-0171-016",
+      "text": "I don't want some bulky telephoto lens.",
+      "startSec": 50.6,
+      "endSec": 52.7
+    },
+    {
+      "id": "englishpod-dialogue-0171-017",
+      "text": "Ah, well, this one has the...",
+      "startSec": 53.26,
+      "endSec": 55.68
+    },
+    {
+      "id": "englishpod-dialogue-0171-018",
+      "text": "Looks to me like an 18 to 55mm lens.",
+      "startSec": 55.68,
+      "endSec": 58.54
+    },
+    {
+      "id": "englishpod-dialogue-0171-019",
+      "text": "Pretty standard.",
+      "startSec": 58.6,
+      "endSec": 59.34
+    },
+    {
+      "id": "englishpod-dialogue-0171-020",
+      "text": "That'll do.",
+      "startSec": 59.5,
+      "endSec": 60.06
+    },
+    {
+      "id": "englishpod-dialogue-0171-021",
+      "text": "Not like my husband will be stalking celebrities or anything.",
+      "startSec": 60.38,
+      "endSec": 63.14
+    },
+    {
+      "id": "englishpod-dialogue-0171-022",
+      "text": "So, um, can I interest you in any accessories?",
+      "startSec": 64.18,
+      "endSec": 68.12
+    },
+    {
+      "id": "englishpod-dialogue-0171-023",
+      "text": "Do you carry polarizing filters?",
+      "startSec": 68.96,
+      "endSec": 70.42
+    },
+    {
+      "id": "englishpod-dialogue-0171-024",
+      "text": "Polarizing filters?",
+      "startSec": 71.42,
+      "endSec": 72.62
+    },
+    {
+      "id": "englishpod-dialogue-0171-025",
+      "text": "Um, we should.",
+      "startSec": 73.28,
+      "endSec": 74.46
+    },
+    {
+      "id": "englishpod-dialogue-0171-026",
+      "text": "I'm sorry, ma'am.",
+      "startSec": 75.52,
+      "endSec": 76.43
+    },
+    {
+      "id": "englishpod-dialogue-0171-027",
+      "text": "Looks like we're sold out.",
+      "startSec": 76.43,
+      "endSec": 77.76
+    },
+    {
+      "id": "englishpod-dialogue-0171-028",
+      "text": "No you're not.",
+      "startSec": 77.98,
+      "endSec": 78.66
+    },
+    {
+      "id": "englishpod-dialogue-0171-029",
+      "text": "There's some right here.",
+      "startSec": 78.78,
+      "endSec": 80.02
+    },
+    {
+      "id": "englishpod-dialogue-0171-030",
+      "text": "Oh well, would you look at that.",
+      "startSec": 80.5,
+      "endSec": 82.92
+    },
+    {
+      "id": "englishpod-dialogue-0171-031",
+      "text": "Polarizing filters.",
+      "startSec": 84.4,
+      "endSec": 85.84
+    },
+    {
+      "id": "englishpod-dialogue-0171-032",
+      "text": "Thanks for your help,",
+      "startSec": 87.04,
+      "endSec": 88.58
+    },
+    {
+      "id": "englishpod-dialogue-0171-033",
+      "text": "Ralph.",
+      "startSec": 89.38,
+      "endSec": 89.92
+    },
+    {
+      "id": "englishpod-dialogue-0171-034",
+      "text": "No problem, ma'am.",
+      "startSec": 90.52,
+      "endSec": 92.14
+    }
+  ]
+}

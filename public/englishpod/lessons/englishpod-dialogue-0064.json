@@ -1,0 +1,188 @@
+{
+  "id": "englishpod-dialogue-0064",
+  "title": "EnglishPod 064 · I’m Sorry I Love Y ou VI",
+  "englishTitle": "I’m Sorry I Love Y ou VI",
+  "category": "beginner",
+  "lesson": 64,
+  "audioUrl": "/englishpod/englishpod-dialogue-0064.mp3",
+  "kind": "dg",
+  "pdfSha256": "7140980f8e120826592f746188fb0cf677d5572993a201e145e14981a5e7e1a3",
+  "duration": 117.551,
+  "content": "EnglishPod.com This\nis ridiculous.\nI can't believe you've been sleeping with someone else.\nHow could you do this?\nYou know what?\nI'm out of here!\nWait!\nDoctor, how is this possible?\nI haven't cheated on my boyfriend.\nI have something to confess.\nI'm sorry, Veronica.\nI lied.\nWait, what?\nWhat do you mean?\nI lied, you aren't even pregnant.\nThere's no bun in the oven.\nI was just so overwhelmed with jealousy that I couldn't help myself.\nVeronica, I love you!\nWhat are you talking about?\nWho are you?\nIt's me,\nDaniel.\nDon't you remember me from high school?\nI sat behind you in science class.\nI used to go to every football game and watch you in the cheerleading squad.\nyou're insane we never even spoke\nwhy did you lie like that to my boyfriend because Veronica it's not fair I love you I have since the first day we met everything was going fine until that jerk came into the picture and ruined everything I went to med school and\nbecame a doctor for you you always said how you wanted to marry a doctor you will be mine now one way or another I\nheard everything you lying bastard get your hands off of her",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0064-001",
+      "text": "EnglishPod.com This",
+      "startSec": 1.16,
+      "endSec": 2.62
+    },
+    {
+      "id": "englishpod-dialogue-0064-002",
+      "text": "is ridiculous.",
+      "startSec": 8.18,
+      "endSec": 9.26
+    },
+    {
+      "id": "englishpod-dialogue-0064-003",
+      "text": "I can't believe you've been sleeping with someone else.",
+      "startSec": 9.78,
+      "endSec": 11.98
+    },
+    {
+      "id": "englishpod-dialogue-0064-004",
+      "text": "How could you do this?",
+      "startSec": 12.3,
+      "endSec": 13.2
+    },
+    {
+      "id": "englishpod-dialogue-0064-005",
+      "text": "You know what?",
+      "startSec": 13.28,
+      "endSec": 13.82
+    },
+    {
+      "id": "englishpod-dialogue-0064-006",
+      "text": "I'm out of here!",
+      "startSec": 13.94,
+      "endSec": 14.66
+    },
+    {
+      "id": "englishpod-dialogue-0064-007",
+      "text": "Wait!",
+      "startSec": 15.74,
+      "endSec": 16.26
+    },
+    {
+      "id": "englishpod-dialogue-0064-008",
+      "text": "Doctor, how is this possible?",
+      "startSec": 19.76,
+      "endSec": 22.6
+    },
+    {
+      "id": "englishpod-dialogue-0064-009",
+      "text": "I haven't cheated on my boyfriend.",
+      "startSec": 23.1,
+      "endSec": 24.94
+    },
+    {
+      "id": "englishpod-dialogue-0064-010",
+      "text": "I have something to confess.",
+      "startSec": 25.86,
+      "endSec": 27.56
+    },
+    {
+      "id": "englishpod-dialogue-0064-011",
+      "text": "I'm sorry, Veronica.",
+      "startSec": 28.3,
+      "endSec": 29.72
+    },
+    {
+      "id": "englishpod-dialogue-0064-012",
+      "text": "I lied.",
+      "startSec": 30.26,
+      "endSec": 31.0
+    },
+    {
+      "id": "englishpod-dialogue-0064-013",
+      "text": "Wait, what?",
+      "startSec": 33.52,
+      "endSec": 34.66
+    },
+    {
+      "id": "englishpod-dialogue-0064-014",
+      "text": "What do you mean?",
+      "startSec": 35.46,
+      "endSec": 35.98
+    },
+    {
+      "id": "englishpod-dialogue-0064-015",
+      "text": "I lied, you aren't even pregnant.",
+      "startSec": 35.98,
+      "endSec": 38.8
+    },
+    {
+      "id": "englishpod-dialogue-0064-016",
+      "text": "There's no bun in the oven.",
+      "startSec": 39.12,
+      "endSec": 40.5
+    },
+    {
+      "id": "englishpod-dialogue-0064-017",
+      "text": "I was just so overwhelmed with jealousy that I couldn't help myself.",
+      "startSec": 41.12,
+      "endSec": 45.24
+    },
+    {
+      "id": "englishpod-dialogue-0064-018",
+      "text": "Veronica, I love you!",
+      "startSec": 45.84,
+      "endSec": 47.64
+    },
+    {
+      "id": "englishpod-dialogue-0064-019",
+      "text": "What are you talking about?",
+      "startSec": 49.84,
+      "endSec": 51.16
+    },
+    {
+      "id": "englishpod-dialogue-0064-020",
+      "text": "Who are you?",
+      "startSec": 51.73,
+      "endSec": 53.53
+    },
+    {
+      "id": "englishpod-dialogue-0064-021",
+      "text": "It's me,",
+      "startSec": 54.18,
+      "endSec": 55.04
+    },
+    {
+      "id": "englishpod-dialogue-0064-022",
+      "text": "Daniel.",
+      "startSec": 55.34,
+      "endSec": 55.91
+    },
+    {
+      "id": "englishpod-dialogue-0064-023",
+      "text": "Don't you remember me from high school?",
+      "startSec": 55.91,
+      "endSec": 58.0
+    },
+    {
+      "id": "englishpod-dialogue-0064-024",
+      "text": "I sat behind you in science class.",
+      "startSec": 58.54,
+      "endSec": 60.78
+    },
+    {
+      "id": "englishpod-dialogue-0064-025",
+      "text": "I used to go to every football game and watch you in the cheerleading squad.",
+      "startSec": 61.38,
+      "endSec": 65.68
+    },
+    {
+      "id": "englishpod-dialogue-0064-026",
+      "text": "you're insane we never even spoke",
+      "startSec": 65.95,
+      "endSec": 69.31
+    },
+    {
+      "id": "englishpod-dialogue-0064-027",
+      "text": "why did you lie like that to my boyfriend because Veronica it's not fair I love you I have since the first day we met everything was going fine until that jerk came into the picture and ruined everything I went to med school and",
+      "startSec": 71.02,
+      "endSec": 89.43
+    },
+    {
+      "id": "englishpod-dialogue-0064-028",
+      "text": "became a doctor for you you always said how you wanted to marry a doctor you will be mine now one way or another I",
+      "startSec": 89.43,
+      "endSec": 102.36
+    },
+    {
+      "id": "englishpod-dialogue-0064-029",
+      "text": "heard everything you lying bastard get your hands off of her",
+      "startSec": 103.66,
+      "endSec": 107.26
+    }
+  ]
+}

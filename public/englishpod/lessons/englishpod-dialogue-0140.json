@@ -1,0 +1,140 @@
+{
+  "id": "englishpod-dialogue-0140",
+  "title": "EnglishPod 140 · Buying a Computer",
+  "englishTitle": "Buying a Computer",
+  "category": "beginner",
+  "lesson": 140,
+  "audioUrl": "/englishpod/englishpod-dialogue-0140.mp3",
+  "kind": "dg",
+  "pdfSha256": "5ed1ced47e8171560a2f035b235f7c3d782efcb267c09d74fd69b5e1394a9620",
+  "duration": 68.023,
+  "content": "EnglishPod.com So\ncan you fix it?\nI'm sorry sir.\nThis computer is not broken or damaged.\nIt's simply just too old.\nThat's why your programs and applications are running slow.\nThere really isn't much I can do.\nWhat do you mean?\nI bought this computer just three years ago.\nYes, but technology is ever-changing and technology is becoming obsolete faster and faster.\nOkay, I know where this is going.\nHow much will it cost me to get a new computer?\nWell,\nthis desktop over here is our latest model.\nIt has a 4GHz processor with 16GB in RAM and a hard disk with 1TB.\nOf course, it includes a mouse, keyboard, and desk speakers.\nI have no idea what you are talking about.\nI just want to know if it's good.\nand if I'll be able to play solitaire without the computer crashing or freezing all the time.\nThis PC is top of the line and I guarantee it will never freeze.\nIf it does, we'll give you your money back.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0140-001",
+      "text": "EnglishPod.com So",
+      "startSec": 0.7,
+      "endSec": 3.54
+    },
+    {
+      "id": "englishpod-dialogue-0140-002",
+      "text": "can you fix it?",
+      "startSec": 7.0,
+      "endSec": 7.94
+    },
+    {
+      "id": "englishpod-dialogue-0140-003",
+      "text": "I'm sorry sir.",
+      "startSec": 8.34,
+      "endSec": 9.5
+    },
+    {
+      "id": "englishpod-dialogue-0140-004",
+      "text": "This computer is not broken or damaged.",
+      "startSec": 9.82,
+      "endSec": 11.84
+    },
+    {
+      "id": "englishpod-dialogue-0140-005",
+      "text": "It's simply just too old.",
+      "startSec": 11.98,
+      "endSec": 13.84
+    },
+    {
+      "id": "englishpod-dialogue-0140-006",
+      "text": "That's why your programs and applications are running slow.",
+      "startSec": 14.22,
+      "endSec": 17.04
+    },
+    {
+      "id": "englishpod-dialogue-0140-007",
+      "text": "There really isn't much I can do.",
+      "startSec": 17.36,
+      "endSec": 18.84
+    },
+    {
+      "id": "englishpod-dialogue-0140-008",
+      "text": "What do you mean?",
+      "startSec": 19.12,
+      "endSec": 19.96
+    },
+    {
+      "id": "englishpod-dialogue-0140-009",
+      "text": "I bought this computer just three years ago.",
+      "startSec": 20.16,
+      "endSec": 22.36
+    },
+    {
+      "id": "englishpod-dialogue-0140-010",
+      "text": "Yes, but technology is ever-changing and technology is becoming obsolete faster and faster.",
+      "startSec": 22.9,
+      "endSec": 28.92
+    },
+    {
+      "id": "englishpod-dialogue-0140-011",
+      "text": "Okay, I know where this is going.",
+      "startSec": 29.38,
+      "endSec": 31.54
+    },
+    {
+      "id": "englishpod-dialogue-0140-012",
+      "text": "How much will it cost me to get a new computer?",
+      "startSec": 31.79,
+      "endSec": 34.13
+    },
+    {
+      "id": "englishpod-dialogue-0140-013",
+      "text": "Well,",
+      "startSec": 34.67,
+      "endSec": 35.21
+    },
+    {
+      "id": "englishpod-dialogue-0140-014",
+      "text": "this desktop over here is our latest model.",
+      "startSec": 35.73,
+      "endSec": 38.19
+    },
+    {
+      "id": "englishpod-dialogue-0140-015",
+      "text": "It has a 4GHz processor with 16GB in RAM and a hard disk with 1TB.",
+      "startSec": 38.39,
+      "endSec": 43.55
+    },
+    {
+      "id": "englishpod-dialogue-0140-016",
+      "text": "Of course, it includes a mouse, keyboard, and desk speakers.",
+      "startSec": 43.93,
+      "endSec": 47.91
+    },
+    {
+      "id": "englishpod-dialogue-0140-017",
+      "text": "I have no idea what you are talking about.",
+      "startSec": 48.37,
+      "endSec": 50.69
+    },
+    {
+      "id": "englishpod-dialogue-0140-018",
+      "text": "I just want to know if it's good.",
+      "startSec": 50.99,
+      "endSec": 52.37
+    },
+    {
+      "id": "englishpod-dialogue-0140-019",
+      "text": "and if I'll be able to play solitaire without the computer crashing or freezing all the time.",
+      "startSec": 52.62,
+      "endSec": 56.88
+    },
+    {
+      "id": "englishpod-dialogue-0140-020",
+      "text": "This PC is top of the line and I guarantee it will never freeze.",
+      "startSec": 57.0,
+      "endSec": 60.72
+    },
+    {
+      "id": "englishpod-dialogue-0140-021",
+      "text": "If it does, we'll give you your money back.",
+      "startSec": 60.9,
+      "endSec": 62.88
+    }
+  ]
+}

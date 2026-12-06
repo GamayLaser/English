@@ -1,0 +1,200 @@
+{
+  "id": "englishpod-dialogue-0147",
+  "title": "EnglishPod 147 · The Argument",
+  "englishTitle": "The Argument",
+  "category": "beginner",
+  "lesson": 147,
+  "audioUrl": "/englishpod/englishpod-dialogue-0147.mp3",
+  "kind": "dg",
+  "pdfSha256": "4faf23b5b9e5a855e4dd24439df0a4d0c0b2b4cfe5a4b43cc90c2204474082c5",
+  "duration": 84.088,
+  "content": "EnglishPod.com.\nWow, that terrible movie is finally over.\nNext time I'm picking the film because I don't want to end up seeing a chick flick.\nWell, you should have picked.\nIn the end, you always complain about everything.\nNot everything.\nJust this film.\nEven the title was ridiculous.\nAnd it's so long.\nThose were the two and a half most wasted hours of my life.\nSo much so that I'm thinking about asking them to give me my money back.\nI'm thinking of taking you back home.\nI thought we could have a nice evening, but you're always so negative.\nI'm only complaining about a movie that I could have rented or bought, and then thrown in the garbage.\nYou see?\nThat's what I'm talking about.\nI can't stand your sarcastic jokes anymore.\nNext time, go with your gay friend who is more in touch with his feelings.\nWell, he's more of a man than you are.\nAt least he appreciates love stories.\nLove stories?\nMore like one night stands.\nDon't criticize Mario, or else I'll start on those fat drunk friends of yours.\nThey're no saints.\nMy friends?\nFat?\nWhat about those whales you call friends?\nYou're unbearable.\nYou can walk home.\nI'm leaving.\nFine.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0147-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0147-002",
+      "text": "Wow, that terrible movie is finally over.",
+      "startSec": 6.61,
+      "endSec": 9.39
+    },
+    {
+      "id": "englishpod-dialogue-0147-003",
+      "text": "Next time I'm picking the film because I don't want to end up seeing a chick flick.",
+      "startSec": 9.77,
+      "endSec": 13.23
+    },
+    {
+      "id": "englishpod-dialogue-0147-004",
+      "text": "Well, you should have picked.",
+      "startSec": 13.71,
+      "endSec": 15.11
+    },
+    {
+      "id": "englishpod-dialogue-0147-005",
+      "text": "In the end, you always complain about everything.",
+      "startSec": 15.15,
+      "endSec": 17.17
+    },
+    {
+      "id": "englishpod-dialogue-0147-006",
+      "text": "Not everything.",
+      "startSec": 17.71,
+      "endSec": 18.45
+    },
+    {
+      "id": "englishpod-dialogue-0147-007",
+      "text": "Just this film.",
+      "startSec": 18.73,
+      "endSec": 19.67
+    },
+    {
+      "id": "englishpod-dialogue-0147-008",
+      "text": "Even the title was ridiculous.",
+      "startSec": 20.03,
+      "endSec": 21.63
+    },
+    {
+      "id": "englishpod-dialogue-0147-009",
+      "text": "And it's so long.",
+      "startSec": 22.09,
+      "endSec": 23.47
+    },
+    {
+      "id": "englishpod-dialogue-0147-010",
+      "text": "Those were the two and a half most wasted hours of my life.",
+      "startSec": 23.79,
+      "endSec": 27.19
+    },
+    {
+      "id": "englishpod-dialogue-0147-011",
+      "text": "So much so that I'm thinking about asking them to give me my money back.",
+      "startSec": 27.45,
+      "endSec": 31.03
+    },
+    {
+      "id": "englishpod-dialogue-0147-012",
+      "text": "I'm thinking of taking you back home.",
+      "startSec": 31.51,
+      "endSec": 33.61
+    },
+    {
+      "id": "englishpod-dialogue-0147-013",
+      "text": "I thought we could have a nice evening, but you're always so negative.",
+      "startSec": 33.9,
+      "endSec": 36.78
+    },
+    {
+      "id": "englishpod-dialogue-0147-014",
+      "text": "I'm only complaining about a movie that I could have rented or bought, and then thrown in the garbage.",
+      "startSec": 37.24,
+      "endSec": 43.0
+    },
+    {
+      "id": "englishpod-dialogue-0147-015",
+      "text": "You see?",
+      "startSec": 43.38,
+      "endSec": 43.88
+    },
+    {
+      "id": "englishpod-dialogue-0147-016",
+      "text": "That's what I'm talking about.",
+      "startSec": 44.16,
+      "endSec": 45.32
+    },
+    {
+      "id": "englishpod-dialogue-0147-017",
+      "text": "I can't stand your sarcastic jokes anymore.",
+      "startSec": 45.44,
+      "endSec": 47.9
+    },
+    {
+      "id": "englishpod-dialogue-0147-018",
+      "text": "Next time, go with your gay friend who is more in touch with his feelings.",
+      "startSec": 48.3,
+      "endSec": 51.52
+    },
+    {
+      "id": "englishpod-dialogue-0147-019",
+      "text": "Well, he's more of a man than you are.",
+      "startSec": 51.92,
+      "endSec": 53.56
+    },
+    {
+      "id": "englishpod-dialogue-0147-020",
+      "text": "At least he appreciates love stories.",
+      "startSec": 53.86,
+      "endSec": 55.64
+    },
+    {
+      "id": "englishpod-dialogue-0147-021",
+      "text": "Love stories?",
+      "startSec": 56.1,
+      "endSec": 57.02
+    },
+    {
+      "id": "englishpod-dialogue-0147-022",
+      "text": "More like one night stands.",
+      "startSec": 57.34,
+      "endSec": 58.92
+    },
+    {
+      "id": "englishpod-dialogue-0147-023",
+      "text": "Don't criticize Mario, or else I'll start on those fat drunk friends of yours.",
+      "startSec": 59.21,
+      "endSec": 63.61
+    },
+    {
+      "id": "englishpod-dialogue-0147-024",
+      "text": "They're no saints.",
+      "startSec": 63.83,
+      "endSec": 64.59
+    },
+    {
+      "id": "englishpod-dialogue-0147-025",
+      "text": "My friends?",
+      "startSec": 64.89,
+      "endSec": 65.59
+    },
+    {
+      "id": "englishpod-dialogue-0147-026",
+      "text": "Fat?",
+      "startSec": 65.77,
+      "endSec": 66.23
+    },
+    {
+      "id": "englishpod-dialogue-0147-027",
+      "text": "What about those whales you call friends?",
+      "startSec": 66.65,
+      "endSec": 68.77
+    },
+    {
+      "id": "englishpod-dialogue-0147-028",
+      "text": "You're unbearable.",
+      "startSec": 69.05,
+      "endSec": 70.23
+    },
+    {
+      "id": "englishpod-dialogue-0147-029",
+      "text": "You can walk home.",
+      "startSec": 70.37,
+      "endSec": 71.19
+    },
+    {
+      "id": "englishpod-dialogue-0147-030",
+      "text": "I'm leaving.",
+      "startSec": 71.19,
+      "endSec": 71.63
+    },
+    {
+      "id": "englishpod-dialogue-0147-031",
+      "text": "Fine.",
+      "startSec": 71.91,
+      "endSec": 72.45
+    }
+  ]
+}

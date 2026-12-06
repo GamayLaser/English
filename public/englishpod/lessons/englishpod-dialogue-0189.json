@@ -1,0 +1,116 @@
+{
+  "id": "englishpod-dialogue-0189",
+  "title": "EnglishPod 189 · Lesson 189",
+  "englishTitle": "Lesson 189",
+  "category": "beginner",
+  "lesson": 189,
+  "audioUrl": "/englishpod/englishpod-dialogue-0189.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 52.532,
+  "content": "EnglishPod.com.\nYeah, I accidentally dropped my phone in the toilet.\nI see.\nWell, you've come to the right place.\nWe have over 100 models of more than 20 leading mobile phone manufacturers.\nSounds good.\nI don't want it to be too expensive.\nMaybe something mid-range.\nWe have this new HTC smartphone.\nIt comes with the Android OS so you can download applications.\nIt also has a built-in camera, MP3 player, and touchscreen.\nIt works on the 3G network, so you have fast access to the internet wherever you are.\nWhat about Wi-Fi?\nOf course!\nYou can access the internet from any hotspot, as well as from home.\nOne last thing.\nIs it waterproof?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0189-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.54
+    },
+    {
+      "id": "englishpod-dialogue-0189-002",
+      "text": "Yeah, I accidentally dropped my phone in the toilet.",
+      "startSec": 4.04,
+      "endSec": 7.64
+    },
+    {
+      "id": "englishpod-dialogue-0189-003",
+      "text": "I see.",
+      "startSec": 8.14,
+      "endSec": 8.98
+    },
+    {
+      "id": "englishpod-dialogue-0189-004",
+      "text": "Well, you've come to the right place.",
+      "startSec": 9.52,
+      "endSec": 11.38
+    },
+    {
+      "id": "englishpod-dialogue-0189-005",
+      "text": "We have over 100 models of more than 20 leading mobile phone manufacturers.",
+      "startSec": 11.76,
+      "endSec": 15.92
+    },
+    {
+      "id": "englishpod-dialogue-0189-006",
+      "text": "Sounds good.",
+      "startSec": 16.6,
+      "endSec": 17.36
+    },
+    {
+      "id": "englishpod-dialogue-0189-007",
+      "text": "I don't want it to be too expensive.",
+      "startSec": 17.64,
+      "endSec": 19.28
+    },
+    {
+      "id": "englishpod-dialogue-0189-008",
+      "text": "Maybe something mid-range.",
+      "startSec": 19.44,
+      "endSec": 20.82
+    },
+    {
+      "id": "englishpod-dialogue-0189-009",
+      "text": "We have this new HTC smartphone.",
+      "startSec": 21.28,
+      "endSec": 23.86
+    },
+    {
+      "id": "englishpod-dialogue-0189-010",
+      "text": "It comes with the Android OS so you can download applications.",
+      "startSec": 24.52,
+      "endSec": 27.78
+    },
+    {
+      "id": "englishpod-dialogue-0189-011",
+      "text": "It also has a built-in camera, MP3 player, and touchscreen.",
+      "startSec": 28.22,
+      "endSec": 31.96
+    },
+    {
+      "id": "englishpod-dialogue-0189-012",
+      "text": "It works on the 3G network, so you have fast access to the internet wherever you are.",
+      "startSec": 32.58,
+      "endSec": 36.82
+    },
+    {
+      "id": "englishpod-dialogue-0189-013",
+      "text": "What about Wi-Fi?",
+      "startSec": 36.98,
+      "endSec": 38.24
+    },
+    {
+      "id": "englishpod-dialogue-0189-014",
+      "text": "Of course!",
+      "startSec": 38.46,
+      "endSec": 38.98
+    },
+    {
+      "id": "englishpod-dialogue-0189-015",
+      "text": "You can access the internet from any hotspot, as well as from home.",
+      "startSec": 39.36,
+      "endSec": 42.88
+    },
+    {
+      "id": "englishpod-dialogue-0189-016",
+      "text": "One last thing.",
+      "startSec": 43.18,
+      "endSec": 44.06
+    },
+    {
+      "id": "englishpod-dialogue-0189-017",
+      "text": "Is it waterproof?",
+      "startSec": 44.3,
+      "endSec": 45.1
+    }
+  ]
+}

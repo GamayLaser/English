@@ -1,0 +1,194 @@
+{
+  "id": "englishpod-dialogue-0102",
+  "title": "EnglishPod 102 · Global Warming",
+  "englishTitle": "Global Warming",
+  "category": "beginner",
+  "lesson": 102,
+  "audioUrl": "/englishpod/englishpod-dialogue-0102.mp3",
+  "kind": "dg",
+  "pdfSha256": "26c270c801a8dc1c75a9b1b819c326a407fce61712dd4ddf146ef51a9b21d091",
+  "duration": 138.527,
+  "content": "EnglishPod.com.\nUh, yeah.\nIn the lecture you said, there's more evidence in the scientific record supporting global cooling.\nWell, yes.\nEssentially, the historical record supports a theory of climate cycles.\nWarming and cooling are cooperating processes in the planetary ecosystem.\nIf that's true, and the planet is getting cooler, what explains the rapid melting of the polar ice caps and the dramatic rise in the global average temperatures?\nBut...\nAre global temperatures rising?\nIf you look at the data from 1975,\nyou'll be misled.\nIf you were serious, you would look at the record starting in the 1880s, then you would see how dramatically the Earth's temperature has changed.\nYoung lady, I beg to differ.\nLook, the point of the lecture was to emphasize that there is evidence for both sides.\nAnd I'm putting forth the argument that there's greater evidence in support of the global cooling hypothesis.\nLook, it's an indisputable fact.\nthat the public is being manipulated and scared into believing that there's some kind of climate crisis.\nThis scaremongering is done quite simply for political reasons.\nBut even without the uncomfortable reality that greenhouse gases like carbon dioxide contribute to global warming, isn't the topic appropriate for politicians to discuss?\nNot if they want to use your tax dollars and mine to fund completely unnecessary initiatives.\nYeah, like conservation, protecting endangered species, and investing in renewable energy.\nAt the very least, you have to concede that this debate has the potential to end our dependence on foreign oil.\nBuying oil supports autocratic countries that use these revenues to devastating ends.\nI've never been so disrespected in all of my days.\nI'm a professor, a scientist, and a researcher of high regard.\nYeah, and a duplicitous one at that.\nEveryone knows you're in the pocket of the oil lobby.\nWhy should we trust your so-called findings more than tobacco institute studies, which say smoking doesn't harm health?\nYou're full of it.\nSome people just cannot handle civil debate.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0102-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0102-002",
+      "text": "Uh, yeah.",
+      "startSec": 16.09,
+      "endSec": 17.27
+    },
+    {
+      "id": "englishpod-dialogue-0102-003",
+      "text": "In the lecture you said, there's more evidence in the scientific record supporting global cooling.",
+      "startSec": 17.49,
+      "endSec": 22.07
+    },
+    {
+      "id": "englishpod-dialogue-0102-004",
+      "text": "Well, yes.",
+      "startSec": 22.21,
+      "endSec": 22.75
+    },
+    {
+      "id": "englishpod-dialogue-0102-005",
+      "text": "Essentially, the historical record supports a theory of climate cycles.",
+      "startSec": 23.15,
+      "endSec": 26.95
+    },
+    {
+      "id": "englishpod-dialogue-0102-006",
+      "text": "Warming and cooling are cooperating processes in the planetary ecosystem.",
+      "startSec": 27.41,
+      "endSec": 30.87
+    },
+    {
+      "id": "englishpod-dialogue-0102-007",
+      "text": "If that's true, and the planet is getting cooler, what explains the rapid melting of the polar ice caps and the dramatic rise in the global average temperatures?",
+      "startSec": 31.05,
+      "endSec": 38.97
+    },
+    {
+      "id": "englishpod-dialogue-0102-008",
+      "text": "But...",
+      "startSec": 39.31,
+      "endSec": 39.965
+    },
+    {
+      "id": "englishpod-dialogue-0102-009",
+      "text": "Are global temperatures rising?",
+      "startSec": 39.965,
+      "endSec": 41.98
+    },
+    {
+      "id": "englishpod-dialogue-0102-010",
+      "text": "If you look at the data from 1975,",
+      "startSec": 42.46,
+      "endSec": 44.18
+    },
+    {
+      "id": "englishpod-dialogue-0102-011",
+      "text": "you'll be misled.",
+      "startSec": 44.72,
+      "endSec": 46.26
+    },
+    {
+      "id": "englishpod-dialogue-0102-012",
+      "text": "If you were serious, you would look at the record starting in the 1880s, then you would see how dramatically the Earth's temperature has changed.",
+      "startSec": 46.64,
+      "endSec": 53.78
+    },
+    {
+      "id": "englishpod-dialogue-0102-013",
+      "text": "Young lady, I beg to differ.",
+      "startSec": 54.37,
+      "endSec": 56.05
+    },
+    {
+      "id": "englishpod-dialogue-0102-014",
+      "text": "Look, the point of the lecture was to emphasize that there is evidence for both sides.",
+      "startSec": 56.09,
+      "endSec": 60.31
+    },
+    {
+      "id": "englishpod-dialogue-0102-015",
+      "text": "And I'm putting forth the argument that there's greater evidence in support of the global cooling hypothesis.",
+      "startSec": 60.47,
+      "endSec": 65.19
+    },
+    {
+      "id": "englishpod-dialogue-0102-016",
+      "text": "Look, it's an indisputable fact.",
+      "startSec": 65.47,
+      "endSec": 67.71
+    },
+    {
+      "id": "englishpod-dialogue-0102-017",
+      "text": "that the public is being manipulated and scared into believing that there's some kind of climate crisis.",
+      "startSec": 67.98,
+      "endSec": 73.54
+    },
+    {
+      "id": "englishpod-dialogue-0102-018",
+      "text": "This scaremongering is done quite simply for political reasons.",
+      "startSec": 73.96,
+      "endSec": 77.26
+    },
+    {
+      "id": "englishpod-dialogue-0102-019",
+      "text": "But even without the uncomfortable reality that greenhouse gases like carbon dioxide contribute to global warming, isn't the topic appropriate for politicians to discuss?",
+      "startSec": 77.54,
+      "endSec": 85.78
+    },
+    {
+      "id": "englishpod-dialogue-0102-020",
+      "text": "Not if they want to use your tax dollars and mine to fund completely unnecessary initiatives.",
+      "startSec": 86.26,
+      "endSec": 91.74
+    },
+    {
+      "id": "englishpod-dialogue-0102-021",
+      "text": "Yeah, like conservation, protecting endangered species, and investing in renewable energy.",
+      "startSec": 91.84,
+      "endSec": 96.92
+    },
+    {
+      "id": "englishpod-dialogue-0102-022",
+      "text": "At the very least, you have to concede that this debate has the potential to end our dependence on foreign oil.",
+      "startSec": 97.2,
+      "endSec": 102.66
+    },
+    {
+      "id": "englishpod-dialogue-0102-023",
+      "text": "Buying oil supports autocratic countries that use these revenues to devastating ends.",
+      "startSec": 102.86,
+      "endSec": 107.9
+    },
+    {
+      "id": "englishpod-dialogue-0102-024",
+      "text": "I've never been so disrespected in all of my days.",
+      "startSec": 108.24,
+      "endSec": 111.82
+    },
+    {
+      "id": "englishpod-dialogue-0102-025",
+      "text": "I'm a professor, a scientist, and a researcher of high regard.",
+      "startSec": 112.22,
+      "endSec": 115.68
+    },
+    {
+      "id": "englishpod-dialogue-0102-026",
+      "text": "Yeah, and a duplicitous one at that.",
+      "startSec": 115.88,
+      "endSec": 118.04
+    },
+    {
+      "id": "englishpod-dialogue-0102-027",
+      "text": "Everyone knows you're in the pocket of the oil lobby.",
+      "startSec": 118.38,
+      "endSec": 120.92
+    },
+    {
+      "id": "englishpod-dialogue-0102-028",
+      "text": "Why should we trust your so-called findings more than tobacco institute studies, which say smoking doesn't harm health?",
+      "startSec": 121.22,
+      "endSec": 127.44
+    },
+    {
+      "id": "englishpod-dialogue-0102-029",
+      "text": "You're full of it.",
+      "startSec": 127.6,
+      "endSec": 128.5
+    },
+    {
+      "id": "englishpod-dialogue-0102-030",
+      "text": "Some people just cannot handle civil debate.",
+      "startSec": 129.1,
+      "endSec": 131.28
+    }
+  ]
+}

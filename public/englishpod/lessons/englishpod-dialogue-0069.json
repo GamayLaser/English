@@ -1,0 +1,140 @@
+{
+  "id": "englishpod-dialogue-0069",
+  "title": "EnglishPod 069 · How Would Y ou Like Y our Eggs?",
+  "englishTitle": "How Would Y ou Like Y our Eggs?",
+  "category": "beginner",
+  "lesson": 69,
+  "audioUrl": "/englishpod/englishpod-dialogue-0069.mp3",
+  "kind": "dg",
+  "pdfSha256": "5285177791ce41a69133c63c91597da7ca801ed9d77707d8e21666a80e8a9912",
+  "duration": 73.195,
+  "content": "EnglishPod.com\nWow, you're up early today.\nWhat's for breakfast?\nWell, I felt like baking, so I made some muffins.\nSmells good.\nI'll make some coffee.\nDo you want me to make you some eggs?\nSure.\nI'll take mine sunny side up.\nPhew, I don't know how you can eat your eggs like that.\nEver since I was small, I've had eggs and soldiers.\nYou know, my dad had scrambled eggs every morning for 20 years.\nIt drove my mom crazy.\nYou know what really drives me crazy?\nWhen I ask for soft boiled eggs and they overcook them so they come out hard boiled.\nHow can you dip your toast into a hard boiled egg?\nYou're so picky sometimes.\nHere you go honey, fried eggs.\nDamn it!\nI said sunny side up.\nHow many times do I have to tell you?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0069-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.44,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0069-002",
+      "text": "Wow, you're up early today.",
+      "startSec": 11.66,
+      "endSec": 13.26
+    },
+    {
+      "id": "englishpod-dialogue-0069-003",
+      "text": "What's for breakfast?",
+      "startSec": 13.48,
+      "endSec": 14.24
+    },
+    {
+      "id": "englishpod-dialogue-0069-004",
+      "text": "Well, I felt like baking, so I made some muffins.",
+      "startSec": 14.88,
+      "endSec": 17.98
+    },
+    {
+      "id": "englishpod-dialogue-0069-005",
+      "text": "Smells good.",
+      "startSec": 18.4,
+      "endSec": 19.4
+    },
+    {
+      "id": "englishpod-dialogue-0069-006",
+      "text": "I'll make some coffee.",
+      "startSec": 19.76,
+      "endSec": 20.6
+    },
+    {
+      "id": "englishpod-dialogue-0069-007",
+      "text": "Do you want me to make you some eggs?",
+      "startSec": 21.1,
+      "endSec": 22.14
+    },
+    {
+      "id": "englishpod-dialogue-0069-008",
+      "text": "Sure.",
+      "startSec": 22.54,
+      "endSec": 22.94
+    },
+    {
+      "id": "englishpod-dialogue-0069-009",
+      "text": "I'll take mine sunny side up.",
+      "startSec": 23.3,
+      "endSec": 25.26
+    },
+    {
+      "id": "englishpod-dialogue-0069-010",
+      "text": "Phew, I don't know how you can eat your eggs like that.",
+      "startSec": 25.26,
+      "endSec": 28.14
+    },
+    {
+      "id": "englishpod-dialogue-0069-011",
+      "text": "Ever since I was small, I've had eggs and soldiers.",
+      "startSec": 28.32,
+      "endSec": 30.62
+    },
+    {
+      "id": "englishpod-dialogue-0069-012",
+      "text": "You know, my dad had scrambled eggs every morning for 20 years.",
+      "startSec": 31.08,
+      "endSec": 34.9
+    },
+    {
+      "id": "englishpod-dialogue-0069-013",
+      "text": "It drove my mom crazy.",
+      "startSec": 35.24,
+      "endSec": 36.88
+    },
+    {
+      "id": "englishpod-dialogue-0069-014",
+      "text": "You know what really drives me crazy?",
+      "startSec": 37.8,
+      "endSec": 39.38
+    },
+    {
+      "id": "englishpod-dialogue-0069-015",
+      "text": "When I ask for soft boiled eggs and they overcook them so they come out hard boiled.",
+      "startSec": 39.82,
+      "endSec": 43.4
+    },
+    {
+      "id": "englishpod-dialogue-0069-016",
+      "text": "How can you dip your toast into a hard boiled egg?",
+      "startSec": 43.7,
+      "endSec": 45.76
+    },
+    {
+      "id": "englishpod-dialogue-0069-017",
+      "text": "You're so picky sometimes.",
+      "startSec": 46.46,
+      "endSec": 48.2
+    },
+    {
+      "id": "englishpod-dialogue-0069-018",
+      "text": "Here you go honey, fried eggs.",
+      "startSec": 57.88,
+      "endSec": 59.7
+    },
+    {
+      "id": "englishpod-dialogue-0069-019",
+      "text": "Damn it!",
+      "startSec": 60.06,
+      "endSec": 60.68
+    },
+    {
+      "id": "englishpod-dialogue-0069-020",
+      "text": "I said sunny side up.",
+      "startSec": 61.68,
+      "endSec": 63.28
+    },
+    {
+      "id": "englishpod-dialogue-0069-021",
+      "text": "How many times do I have to tell you?",
+      "startSec": 63.46,
+      "endSec": 65.98
+    }
+  ]
+}

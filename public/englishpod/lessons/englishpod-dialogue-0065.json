@@ -1,0 +1,134 @@
+{
+  "id": "englishpod-dialogue-0065",
+  "title": "EnglishPod 065 · Job Interview III",
+  "englishTitle": "Job Interview III",
+  "category": "beginner",
+  "lesson": 65,
+  "audioUrl": "/englishpod/englishpod-dialogue-0065.mp3",
+  "kind": "dg",
+  "pdfSha256": "2c0522d2fc479cb6b235b59fa90b44b462991248943f58aa83de34ee25d26e9a",
+  "duration": 114.73,
+  "content": "EnglishPod.com.\nVery good.\nNow I have a couple of final questions.\nI hope they're not too hard.\nWell, why should we hire you?\nI think that I would be a perfect fit in this company.\nI have a unique combination of strong technical acumen with outstanding soft skills.\nYou know, I excel at building strong long-term consumer relationships.\nFor example, when I headed the customer Support Department in my previous company, our team resolved about 70% of our customers' problems.\nI decided that we needed better information and technical preparation on our products.\nSo after I implemented a series of training sessions in coordination with our technical department, we were able to solve 90% of our customers' issues.\nGiven the opportunity, I could bring this kind of success to this company.\nImpressive,\nso what would you consider to be your greatest weakness?\nTo be honest, I struggle with organization and time management, punctuality has never been a strength of mine.\nI find it hard to organize my time effectively.\nI've actually addressed this weakness recently by attending a workshop on efficient time management.\nIt helped me a lot by providing me with great insights on how to get organized and use my time efficiently so I think I'm getting better now great\nwell let me tell you that I am very pleased with this interview we are shortlisting our candidates this week and next week we will inform our shortlisted candidates of the day and time for a second interview with our CEO great thanks a lot\nI hope to hear from you goodbye",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0065-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.68,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0065-002",
+      "text": "Very good.",
+      "startSec": 7.66,
+      "endSec": 8.34
+    },
+    {
+      "id": "englishpod-dialogue-0065-003",
+      "text": "Now I have a couple of final questions.",
+      "startSec": 8.58,
+      "endSec": 10.99
+    },
+    {
+      "id": "englishpod-dialogue-0065-004",
+      "text": "I hope they're not too hard.",
+      "startSec": 10.99,
+      "endSec": 12.24
+    },
+    {
+      "id": "englishpod-dialogue-0065-005",
+      "text": "Well, why should we hire you?",
+      "startSec": 15.04,
+      "endSec": 17.5
+    },
+    {
+      "id": "englishpod-dialogue-0065-006",
+      "text": "I think that I would be a perfect fit in this company.",
+      "startSec": 18.73,
+      "endSec": 21.11
+    },
+    {
+      "id": "englishpod-dialogue-0065-007",
+      "text": "I have a unique combination of strong technical acumen with outstanding soft skills.",
+      "startSec": 21.62,
+      "endSec": 26.45
+    },
+    {
+      "id": "englishpod-dialogue-0065-008",
+      "text": "You know, I excel at building strong long-term consumer relationships.",
+      "startSec": 26.45,
+      "endSec": 30.66
+    },
+    {
+      "id": "englishpod-dialogue-0065-009",
+      "text": "For example, when I headed the customer Support Department in my previous company, our team resolved about 70% of our customers' problems.",
+      "startSec": 31.06,
+      "endSec": 37.52
+    },
+    {
+      "id": "englishpod-dialogue-0065-010",
+      "text": "I decided that we needed better information and technical preparation on our products.",
+      "startSec": 38.2,
+      "endSec": 42.58
+    },
+    {
+      "id": "englishpod-dialogue-0065-011",
+      "text": "So after I implemented a series of training sessions in coordination with our technical department, we were able to solve 90% of our customers' issues.",
+      "startSec": 43.0,
+      "endSec": 50.76
+    },
+    {
+      "id": "englishpod-dialogue-0065-012",
+      "text": "Given the opportunity, I could bring this kind of success to this company.",
+      "startSec": 51.06,
+      "endSec": 54.9
+    },
+    {
+      "id": "englishpod-dialogue-0065-013",
+      "text": "Impressive,",
+      "startSec": 57.94,
+      "endSec": 58.66
+    },
+    {
+      "id": "englishpod-dialogue-0065-014",
+      "text": "so what would you consider to be your greatest weakness?",
+      "startSec": 59.08,
+      "endSec": 62.42
+    },
+    {
+      "id": "englishpod-dialogue-0065-015",
+      "text": "To be honest, I struggle with organization and time management, punctuality has never been a strength of mine.",
+      "startSec": 62.72,
+      "endSec": 68.94
+    },
+    {
+      "id": "englishpod-dialogue-0065-016",
+      "text": "I find it hard to organize my time effectively.",
+      "startSec": 69.28,
+      "endSec": 71.32
+    },
+    {
+      "id": "englishpod-dialogue-0065-017",
+      "text": "I've actually addressed this weakness recently by attending a workshop on efficient time management.",
+      "startSec": 71.86,
+      "endSec": 77.38
+    },
+    {
+      "id": "englishpod-dialogue-0065-018",
+      "text": "It helped me a lot by providing me with great insights on how to get organized and use my time efficiently so I think I'm getting better now great",
+      "startSec": 78.02,
+      "endSec": 89.34
+    },
+    {
+      "id": "englishpod-dialogue-0065-019",
+      "text": "well let me tell you that I am very pleased with this interview we are shortlisting our candidates this week and next week we will inform our shortlisted candidates of the day and time for a second interview with our CEO great thanks a lot",
+      "startSec": 91.42,
+      "endSec": 106.14
+    },
+    {
+      "id": "englishpod-dialogue-0065-020",
+      "text": "I hope to hear from you goodbye",
+      "startSec": 106.14,
+      "endSec": 108.32
+    }
+  ]
+}

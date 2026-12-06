@@ -1,0 +1,146 @@
+{
+  "id": "englishpod-dialogue-0152",
+  "title": "EnglishPod 152 · Cut It Out",
+  "englishTitle": "Cut It Out",
+  "category": "beginner",
+  "lesson": 152,
+  "audioUrl": "/englishpod/englishpod-dialogue-0152.mp3",
+  "kind": "dg",
+  "pdfSha256": "deaf88472feaa1836765fcd15f9be4acc9883bc0212761592f495ba0f777d55b",
+  "duration": 69.695,
+  "content": "EnglishPod.com Hey,\nMary, can you cut that out?\nCut what out?\nI'm not doing anything.\nThe tapping of your pen on your desk?\nIt's driving me crazy.\nFine.\nBy the way, would you mind not slurping your coffee every time you have a cup?\nI don't slurp my coffee.\nAnd plus, how can you hear it when you're shouting into your phone all the time?\nYou've got to be kidding me.\nYou're complaining about me talking on the phone when you go out for a cigarette break ten times a day to shoot the breeze?\nLook, we have a lot of accumulated anger from working in these conditions.\nAnd it's probably okay to let off steam once in a while.\nBut it's probably not a good idea to keep it up.\nI'm willing to forgive and forget if you are.\nFine.\nLet's call it truce.\nI'll try to be more considerate and keep the noise down.\nYeah, I'll try to do the same.\nSo, I was wondering,\ndo you want to go out to dinner Friday night?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0152-001",
+      "text": "EnglishPod.com Hey,",
+      "startSec": 0.7,
+      "endSec": 3.58
+    },
+    {
+      "id": "englishpod-dialogue-0152-002",
+      "text": "Mary, can you cut that out?",
+      "startSec": 6.54,
+      "endSec": 8.06
+    },
+    {
+      "id": "englishpod-dialogue-0152-003",
+      "text": "Cut what out?",
+      "startSec": 8.38,
+      "endSec": 9.2
+    },
+    {
+      "id": "englishpod-dialogue-0152-004",
+      "text": "I'm not doing anything.",
+      "startSec": 9.5,
+      "endSec": 10.4
+    },
+    {
+      "id": "englishpod-dialogue-0152-005",
+      "text": "The tapping of your pen on your desk?",
+      "startSec": 10.58,
+      "endSec": 13.16
+    },
+    {
+      "id": "englishpod-dialogue-0152-006",
+      "text": "It's driving me crazy.",
+      "startSec": 13.28,
+      "endSec": 14.76
+    },
+    {
+      "id": "englishpod-dialogue-0152-007",
+      "text": "Fine.",
+      "startSec": 15.36,
+      "endSec": 15.78
+    },
+    {
+      "id": "englishpod-dialogue-0152-008",
+      "text": "By the way, would you mind not slurping your coffee every time you have a cup?",
+      "startSec": 16.36,
+      "endSec": 20.54
+    },
+    {
+      "id": "englishpod-dialogue-0152-009",
+      "text": "I don't slurp my coffee.",
+      "startSec": 20.98,
+      "endSec": 22.42
+    },
+    {
+      "id": "englishpod-dialogue-0152-010",
+      "text": "And plus, how can you hear it when you're shouting into your phone all the time?",
+      "startSec": 22.98,
+      "endSec": 26.88
+    },
+    {
+      "id": "englishpod-dialogue-0152-011",
+      "text": "You've got to be kidding me.",
+      "startSec": 27.44,
+      "endSec": 29.04
+    },
+    {
+      "id": "englishpod-dialogue-0152-012",
+      "text": "You're complaining about me talking on the phone when you go out for a cigarette break ten times a day to shoot the breeze?",
+      "startSec": 29.22,
+      "endSec": 35.82
+    },
+    {
+      "id": "englishpod-dialogue-0152-013",
+      "text": "Look, we have a lot of accumulated anger from working in these conditions.",
+      "startSec": 36.44,
+      "endSec": 40.5
+    },
+    {
+      "id": "englishpod-dialogue-0152-014",
+      "text": "And it's probably okay to let off steam once in a while.",
+      "startSec": 40.86,
+      "endSec": 43.76
+    },
+    {
+      "id": "englishpod-dialogue-0152-015",
+      "text": "But it's probably not a good idea to keep it up.",
+      "startSec": 44.06,
+      "endSec": 46.28
+    },
+    {
+      "id": "englishpod-dialogue-0152-016",
+      "text": "I'm willing to forgive and forget if you are.",
+      "startSec": 46.74,
+      "endSec": 49.2
+    },
+    {
+      "id": "englishpod-dialogue-0152-017",
+      "text": "Fine.",
+      "startSec": 49.36,
+      "endSec": 49.8
+    },
+    {
+      "id": "englishpod-dialogue-0152-018",
+      "text": "Let's call it truce.",
+      "startSec": 50.26,
+      "endSec": 51.22
+    },
+    {
+      "id": "englishpod-dialogue-0152-019",
+      "text": "I'll try to be more considerate and keep the noise down.",
+      "startSec": 51.68,
+      "endSec": 54.58
+    },
+    {
+      "id": "englishpod-dialogue-0152-020",
+      "text": "Yeah, I'll try to do the same.",
+      "startSec": 54.96,
+      "endSec": 56.58
+    },
+    {
+      "id": "englishpod-dialogue-0152-021",
+      "text": "So, I was wondering,",
+      "startSec": 57.25,
+      "endSec": 58.47
+    },
+    {
+      "id": "englishpod-dialogue-0152-022",
+      "text": "do you want to go out to dinner Friday night?",
+      "startSec": 59.44,
+      "endSec": 60.96
+    }
+  ]
+}

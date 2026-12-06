@@ -1,0 +1,254 @@
+{
+  "id": "englishpod-dialogue-0107",
+  "title": "EnglishPod 107 · Complaining at a Restaurant",
+  "englishTitle": "Complaining at a Restaurant",
+  "category": "beginner",
+  "lesson": 107,
+  "audioUrl": "/englishpod/englishpod-dialogue-0107.mp3",
+  "kind": "dg",
+  "pdfSha256": "81d365c697fb9008ef19ce5dad400ff8f1c7fb33d7d7e73fbf2882fd7f0b60c3",
+  "duration": 103.21,
+  "content": "EnglishPod.com\nExcuse me, waiter.\nYes, sir?\nWhat can I do for you?\nI've been sitting here for the past twenty minutes and no one has offered me a glass of water, brought any bread to the table, and our appetizer haven't been served yet.\nYou know, in this kind of establishment, I'd expect much better service.\nI'm sorry, sir.\nI'll check on your order right away.\nRelax, honey.\nThe place is busy tonight, and I've heard the food is amazing, anyway.\nHere you are, sir.\nThe Fog Waw for the lady and a mushroom soup for you.\nWaiter!\nI heard a cream of mushroom soup with asparagus.\nThis soup is obviously too runny and it's over seasoned.\nIt's completely inedible.\nOkay, I do apologize for that.\nCan I bring you another soup or would you like to order something else?\nTake this foie gras back as well.\nIt's rubbery and completely overcooked.\nAnd look at the portion size!\nHow can you charge $25 for a sliver of duck liver?\nRight away, sir.\nHoney, come on, the foie gras was fine.\nWhy are you making such a big deal?\nAre you trying to get our meal comped again?\nWhat do you mean?\nWe are paying for this, and I'm shelling out my hard-earned bucks!\nI expect value for money!\nHere you are, sir.\nI hope it is all right now.\nThe chef has prepared it, especially for you.\nYes, fine.\nHoney, are you all right?\nAll right?\nOh.\nUgh.\nOh.\nUgh.\nUgh.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0107-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.68,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0107-002",
+      "text": "Excuse me, waiter.",
+      "startSec": 6.6,
+      "endSec": 7.52
+    },
+    {
+      "id": "englishpod-dialogue-0107-003",
+      "text": "Yes, sir?",
+      "startSec": 8.42,
+      "endSec": 8.92
+    },
+    {
+      "id": "englishpod-dialogue-0107-004",
+      "text": "What can I do for you?",
+      "startSec": 9.04,
+      "endSec": 9.9
+    },
+    {
+      "id": "englishpod-dialogue-0107-005",
+      "text": "I've been sitting here for the past twenty minutes and no one has offered me a glass of water, brought any bread to the table, and our appetizer haven't been served yet.",
+      "startSec": 10.2,
+      "endSec": 16.78
+    },
+    {
+      "id": "englishpod-dialogue-0107-006",
+      "text": "You know, in this kind of establishment, I'd expect much better service.",
+      "startSec": 16.96,
+      "endSec": 20.08
+    },
+    {
+      "id": "englishpod-dialogue-0107-007",
+      "text": "I'm sorry, sir.",
+      "startSec": 20.16,
+      "endSec": 21.12
+    },
+    {
+      "id": "englishpod-dialogue-0107-008",
+      "text": "I'll check on your order right away.",
+      "startSec": 21.22,
+      "endSec": 22.58
+    },
+    {
+      "id": "englishpod-dialogue-0107-009",
+      "text": "Relax, honey.",
+      "startSec": 23.1,
+      "endSec": 24.02
+    },
+    {
+      "id": "englishpod-dialogue-0107-010",
+      "text": "The place is busy tonight, and I've heard the food is amazing, anyway.",
+      "startSec": 24.56,
+      "endSec": 28.32
+    },
+    {
+      "id": "englishpod-dialogue-0107-011",
+      "text": "Here you are, sir.",
+      "startSec": 28.58,
+      "endSec": 29.3
+    },
+    {
+      "id": "englishpod-dialogue-0107-012",
+      "text": "The Fog Waw for the lady and a mushroom soup for you.",
+      "startSec": 29.3,
+      "endSec": 31.82
+    },
+    {
+      "id": "englishpod-dialogue-0107-013",
+      "text": "Waiter!",
+      "startSec": 34.94,
+      "endSec": 35.46
+    },
+    {
+      "id": "englishpod-dialogue-0107-014",
+      "text": "I heard a cream of mushroom soup with asparagus.",
+      "startSec": 36.4,
+      "endSec": 38.54
+    },
+    {
+      "id": "englishpod-dialogue-0107-015",
+      "text": "This soup is obviously too runny and it's over seasoned.",
+      "startSec": 38.76,
+      "endSec": 41.16
+    },
+    {
+      "id": "englishpod-dialogue-0107-016",
+      "text": "It's completely inedible.",
+      "startSec": 41.54,
+      "endSec": 42.82
+    },
+    {
+      "id": "englishpod-dialogue-0107-017",
+      "text": "Okay, I do apologize for that.",
+      "startSec": 43.12,
+      "endSec": 44.86
+    },
+    {
+      "id": "englishpod-dialogue-0107-018",
+      "text": "Can I bring you another soup or would you like to order something else?",
+      "startSec": 44.9,
+      "endSec": 47.24
+    },
+    {
+      "id": "englishpod-dialogue-0107-019",
+      "text": "Take this foie gras back as well.",
+      "startSec": 47.3,
+      "endSec": 48.8
+    },
+    {
+      "id": "englishpod-dialogue-0107-020",
+      "text": "It's rubbery and completely overcooked.",
+      "startSec": 48.86,
+      "endSec": 50.66
+    },
+    {
+      "id": "englishpod-dialogue-0107-021",
+      "text": "And look at the portion size!",
+      "startSec": 50.98,
+      "endSec": 52.14
+    },
+    {
+      "id": "englishpod-dialogue-0107-022",
+      "text": "How can you charge $25 for a sliver of duck liver?",
+      "startSec": 52.34,
+      "endSec": 54.94
+    },
+    {
+      "id": "englishpod-dialogue-0107-023",
+      "text": "Right away, sir.",
+      "startSec": 55.28,
+      "endSec": 56.58
+    },
+    {
+      "id": "englishpod-dialogue-0107-024",
+      "text": "Honey, come on, the foie gras was fine.",
+      "startSec": 57.22,
+      "endSec": 59.84
+    },
+    {
+      "id": "englishpod-dialogue-0107-025",
+      "text": "Why are you making such a big deal?",
+      "startSec": 60.04,
+      "endSec": 61.58
+    },
+    {
+      "id": "englishpod-dialogue-0107-026",
+      "text": "Are you trying to get our meal comped again?",
+      "startSec": 61.96,
+      "endSec": 64.42
+    },
+    {
+      "id": "englishpod-dialogue-0107-027",
+      "text": "What do you mean?",
+      "startSec": 64.88,
+      "endSec": 65.72
+    },
+    {
+      "id": "englishpod-dialogue-0107-028",
+      "text": "We are paying for this, and I'm shelling out my hard-earned bucks!",
+      "startSec": 65.82,
+      "endSec": 68.52
+    },
+    {
+      "id": "englishpod-dialogue-0107-029",
+      "text": "I expect value for money!",
+      "startSec": 68.92,
+      "endSec": 70.52
+    },
+    {
+      "id": "englishpod-dialogue-0107-030",
+      "text": "Here you are, sir.",
+      "startSec": 71.18,
+      "endSec": 71.96
+    },
+    {
+      "id": "englishpod-dialogue-0107-031",
+      "text": "I hope it is all right now.",
+      "startSec": 72.44,
+      "endSec": 73.68
+    },
+    {
+      "id": "englishpod-dialogue-0107-032",
+      "text": "The chef has prepared it, especially for you.",
+      "startSec": 73.86,
+      "endSec": 75.58
+    },
+    {
+      "id": "englishpod-dialogue-0107-033",
+      "text": "Yes, fine.",
+      "startSec": 75.62,
+      "endSec": 76.3
+    },
+    {
+      "id": "englishpod-dialogue-0107-034",
+      "text": "Honey, are you all right?",
+      "startSec": 82.04,
+      "endSec": 83.98
+    },
+    {
+      "id": "englishpod-dialogue-0107-035",
+      "text": "All right?",
+      "startSec": 83.98,
+      "endSec": 84.18
+    },
+    {
+      "id": "englishpod-dialogue-0107-036",
+      "text": "Oh.",
+      "startSec": 84.76,
+      "endSec": 85.28
+    },
+    {
+      "id": "englishpod-dialogue-0107-037",
+      "text": "Ugh.",
+      "startSec": 85.68,
+      "endSec": 86.3
+    },
+    {
+      "id": "englishpod-dialogue-0107-038",
+      "text": "Oh.",
+      "startSec": 87.02,
+      "endSec": 87.7
+    },
+    {
+      "id": "englishpod-dialogue-0107-039",
+      "text": "Ugh.",
+      "startSec": 90.7,
+      "endSec": 91.12
+    },
+    {
+      "id": "englishpod-dialogue-0107-040",
+      "text": "Ugh.",
+      "startSec": 94.18,
+      "endSec": 95.08
+    }
+  ]
+}

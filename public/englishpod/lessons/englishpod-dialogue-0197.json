@@ -1,0 +1,110 @@
+{
+  "id": "englishpod-dialogue-0197",
+  "title": "EnglishPod 197 · Lesson 197",
+  "englishTitle": "Lesson 197",
+  "category": "beginner",
+  "lesson": 197,
+  "audioUrl": "/englishpod/englishpod-dialogue-0197.mp3",
+  "kind": "dg",
+  "pdfSha256": "78b289e6cbab29fee1db4735c7eab1468c77d06e17657c378f98ff0f8d9cdeb3",
+  "duration": 58.41,
+  "content": "EnglishPod.com Alright,\nclass, now that we're all dressed up, let's see what professions you chose.\nI see a fireman, a police officer, a medic and a lifeguard.\nCan anyone tell me what these people have in common?\nThey save people from bad things?\nThat's right!\nNow, class, if something bad happened and you had to get help, do you know what phone number you would call?\n911.\nYes!\nYou would pick up the phone and dial 911.\nWhat are some emergency situations in which you would need to die on 9-1-1?\nIf my grandpa had a heart attack, if there was an accident,\nif a robber broke into the house,\nif the fire alarm went off.\nI wouldn't call 9-1-1 if the fire alarm went off in my house.\nThe only time that ever happens is when we're having spaghetti for supper and my mom burns the garlic bread as usual.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0197-001",
+      "text": "EnglishPod.com Alright,",
+      "startSec": 1.54,
+      "endSec": 3.42
+    },
+    {
+      "id": "englishpod-dialogue-0197-002",
+      "text": "class, now that we're all dressed up, let's see what professions you chose.",
+      "startSec": 6.72,
+      "endSec": 9.86
+    },
+    {
+      "id": "englishpod-dialogue-0197-003",
+      "text": "I see a fireman, a police officer, a medic and a lifeguard.",
+      "startSec": 10.22,
+      "endSec": 13.86
+    },
+    {
+      "id": "englishpod-dialogue-0197-004",
+      "text": "Can anyone tell me what these people have in common?",
+      "startSec": 14.12,
+      "endSec": 16.18
+    },
+    {
+      "id": "englishpod-dialogue-0197-005",
+      "text": "They save people from bad things?",
+      "startSec": 16.64,
+      "endSec": 18.7
+    },
+    {
+      "id": "englishpod-dialogue-0197-006",
+      "text": "That's right!",
+      "startSec": 18.96,
+      "endSec": 19.76
+    },
+    {
+      "id": "englishpod-dialogue-0197-007",
+      "text": "Now, class, if something bad happened and you had to get help, do you know what phone number you would call?",
+      "startSec": 20.24,
+      "endSec": 24.9
+    },
+    {
+      "id": "englishpod-dialogue-0197-008",
+      "text": "911.",
+      "startSec": 25.32,
+      "endSec": 25.92
+    },
+    {
+      "id": "englishpod-dialogue-0197-009",
+      "text": "Yes!",
+      "startSec": 26.88,
+      "endSec": 27.48
+    },
+    {
+      "id": "englishpod-dialogue-0197-010",
+      "text": "You would pick up the phone and dial 911.",
+      "startSec": 27.98,
+      "endSec": 30.02
+    },
+    {
+      "id": "englishpod-dialogue-0197-011",
+      "text": "What are some emergency situations in which you would need to die on 9-1-1?",
+      "startSec": 30.43,
+      "endSec": 34.17
+    },
+    {
+      "id": "englishpod-dialogue-0197-012",
+      "text": "If my grandpa had a heart attack, if there was an accident,",
+      "startSec": 34.27,
+      "endSec": 37.97
+    },
+    {
+      "id": "englishpod-dialogue-0197-013",
+      "text": "if a robber broke into the house,",
+      "startSec": 38.65,
+      "endSec": 40.45
+    },
+    {
+      "id": "englishpod-dialogue-0197-014",
+      "text": "if the fire alarm went off.",
+      "startSec": 40.99,
+      "endSec": 42.69
+    },
+    {
+      "id": "englishpod-dialogue-0197-015",
+      "text": "I wouldn't call 9-1-1 if the fire alarm went off in my house.",
+      "startSec": 42.93,
+      "endSec": 45.93
+    },
+    {
+      "id": "englishpod-dialogue-0197-016",
+      "text": "The only time that ever happens is when we're having spaghetti for supper and my mom burns the garlic bread as usual.",
+      "startSec": 45.97,
+      "endSec": 51.73
+    }
+  ]
+}

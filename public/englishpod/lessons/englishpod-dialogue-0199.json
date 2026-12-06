@@ -1,0 +1,104 @@
+{
+  "id": "englishpod-dialogue-0199",
+  "title": "EnglishPod 199 · Lesson 199",
+  "englishTitle": "Lesson 199",
+  "category": "beginner",
+  "lesson": 199,
+  "audioUrl": "/englishpod/englishpod-dialogue-0199.mp3",
+  "kind": "dg",
+  "pdfSha256": "e83918ca3f19d68eed9e244cfb49db40b924eb85d9c8ce8f9fe5aa06940163e4",
+  "duration": 51.252,
+  "content": "EnglishPod.com\nHey Joe, where have you been these past few days?\nI've been busy with the first aid course that I started about a week ago at the Red Cross.\nCool!\nI've always wanted to do something like that.\nHave you learnt anything useful?\nFor sure.\nI mean, we learned how to apply pressure to stop bleeding, how to check for a pulse, and even how to apply CPR.\nHave you treated any real emergencies?\nWell, they took us along with some paramedics.\nThere was this guy who fell off his motorcycle and suffered a concussion as well as a couple of compound fractures.\nHis wounds were pretty serious, so they had to rush him to the hospital.\nIt was intense.\nI can imagine.\nI tend to faint when I see blood, so I think I won't be taking up a course like that anytime soon.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0199-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.54,
+      "endSec": 2.54
+    },
+    {
+      "id": "englishpod-dialogue-0199-002",
+      "text": "Hey Joe, where have you been these past few days?",
+      "startSec": 5.39,
+      "endSec": 8.63
+    },
+    {
+      "id": "englishpod-dialogue-0199-003",
+      "text": "I've been busy with the first aid course that I started about a week ago at the Red Cross.",
+      "startSec": 8.79,
+      "endSec": 12.73
+    },
+    {
+      "id": "englishpod-dialogue-0199-004",
+      "text": "Cool!",
+      "startSec": 13.05,
+      "endSec": 13.59
+    },
+    {
+      "id": "englishpod-dialogue-0199-005",
+      "text": "I've always wanted to do something like that.",
+      "startSec": 13.77,
+      "endSec": 15.91
+    },
+    {
+      "id": "englishpod-dialogue-0199-006",
+      "text": "Have you learnt anything useful?",
+      "startSec": 16.11,
+      "endSec": 17.27
+    },
+    {
+      "id": "englishpod-dialogue-0199-007",
+      "text": "For sure.",
+      "startSec": 17.57,
+      "endSec": 18.17
+    },
+    {
+      "id": "englishpod-dialogue-0199-008",
+      "text": "I mean, we learned how to apply pressure to stop bleeding, how to check for a pulse, and even how to apply CPR.",
+      "startSec": 18.55,
+      "endSec": 24.43
+    },
+    {
+      "id": "englishpod-dialogue-0199-009",
+      "text": "Have you treated any real emergencies?",
+      "startSec": 24.91,
+      "endSec": 26.57
+    },
+    {
+      "id": "englishpod-dialogue-0199-010",
+      "text": "Well, they took us along with some paramedics.",
+      "startSec": 26.87,
+      "endSec": 29.13
+    },
+    {
+      "id": "englishpod-dialogue-0199-011",
+      "text": "There was this guy who fell off his motorcycle and suffered a concussion as well as a couple of compound fractures.",
+      "startSec": 29.28,
+      "endSec": 34.62
+    },
+    {
+      "id": "englishpod-dialogue-0199-012",
+      "text": "His wounds were pretty serious, so they had to rush him to the hospital.",
+      "startSec": 34.88,
+      "endSec": 37.7
+    },
+    {
+      "id": "englishpod-dialogue-0199-013",
+      "text": "It was intense.",
+      "startSec": 38.0,
+      "endSec": 38.76
+    },
+    {
+      "id": "englishpod-dialogue-0199-014",
+      "text": "I can imagine.",
+      "startSec": 39.06,
+      "endSec": 39.96
+    },
+    {
+      "id": "englishpod-dialogue-0199-015",
+      "text": "I tend to faint when I see blood, so I think I won't be taking up a course like that anytime soon.",
+      "startSec": 40.16,
+      "endSec": 44.72
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "englishpod-dialogue-0123",
+  "title": "EnglishPod 123 · 1990’s",
+  "englishTitle": "1990’s",
+  "category": "beginner",
+  "lesson": 123,
+  "audioUrl": "/englishpod/englishpod-dialogue-0123.mp3",
+  "kind": "dg",
+  "pdfSha256": "bcbf49e51f7245919b883d845b4d5d520788b253fff43ce5247b6b64fe6126a5",
+  "duration": 96.444,
+  "content": "EnglishPod.com\nHey, four eyes.\nWhat's up, man?\nHow have you been?\nNot bad.\nJust went to the mall and picked up some junk.\nCheck out my new Adidas.\nThose are dope.\nYou are gonna be getting mad props from the gang, man.\nAnyways, have you seen Betty lately?\nDude, don't even go there.\nThat girl started trippin' cause I went to the movies with Veronica the other day.\nI was like, look, you knew how I was before you got with me.\nThat's right.\nYou are such a player, man.\nDude, there's Mad Max.\nLet's go say hi.\nMax was a...\nAre you okay?\nYou look like you just saw a ghost.\nI got an F in English class.\nMy life is over.\nDude, you're over it.\nYou need to lay off the books for a while and have some fun.\nCome on.\nLet's bounce.\nWhere are we going?\nOh crap.\nMy dad is gonna go postal when he finds out about this.\nI'm gonna open the can of whoop ass on you if you don't come with me right now.\nOkay, okay.\nGee.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0123-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0123-002",
+      "text": "Hey, four eyes.",
+      "startSec": 13.66,
+      "endSec": 15.96
+    },
+    {
+      "id": "englishpod-dialogue-0123-003",
+      "text": "What's up, man?",
+      "startSec": 16.28,
+      "endSec": 17.4
+    },
+    {
+      "id": "englishpod-dialogue-0123-004",
+      "text": "How have you been?",
+      "startSec": 17.86,
+      "endSec": 19.02
+    },
+    {
+      "id": "englishpod-dialogue-0123-005",
+      "text": "Not bad.",
+      "startSec": 19.42,
+      "endSec": 20.44
+    },
+    {
+      "id": "englishpod-dialogue-0123-006",
+      "text": "Just went to the mall and picked up some junk.",
+      "startSec": 20.66,
+      "endSec": 23.4
+    },
+    {
+      "id": "englishpod-dialogue-0123-007",
+      "text": "Check out my new Adidas.",
+      "startSec": 23.64,
+      "endSec": 25.26
+    },
+    {
+      "id": "englishpod-dialogue-0123-008",
+      "text": "Those are dope.",
+      "startSec": 25.7,
+      "endSec": 26.94
+    },
+    {
+      "id": "englishpod-dialogue-0123-009",
+      "text": "You are gonna be getting mad props from the gang, man.",
+      "startSec": 27.46,
+      "endSec": 31.54
+    },
+    {
+      "id": "englishpod-dialogue-0123-010",
+      "text": "Anyways, have you seen Betty lately?",
+      "startSec": 31.98,
+      "endSec": 34.72
+    },
+    {
+      "id": "englishpod-dialogue-0123-011",
+      "text": "Dude, don't even go there.",
+      "startSec": 35.0,
+      "endSec": 37.32
+    },
+    {
+      "id": "englishpod-dialogue-0123-012",
+      "text": "That girl started trippin' cause I went to the movies with Veronica the other day.",
+      "startSec": 37.55,
+      "endSec": 42.19
+    },
+    {
+      "id": "englishpod-dialogue-0123-013",
+      "text": "I was like, look, you knew how I was before you got with me.",
+      "startSec": 42.51,
+      "endSec": 47.11
+    },
+    {
+      "id": "englishpod-dialogue-0123-014",
+      "text": "That's right.",
+      "startSec": 47.41,
+      "endSec": 48.31
+    },
+    {
+      "id": "englishpod-dialogue-0123-015",
+      "text": "You are such a player, man.",
+      "startSec": 48.57,
+      "endSec": 50.55
+    },
+    {
+      "id": "englishpod-dialogue-0123-016",
+      "text": "Dude, there's Mad Max.",
+      "startSec": 51.07,
+      "endSec": 52.89
+    },
+    {
+      "id": "englishpod-dialogue-0123-017",
+      "text": "Let's go say hi.",
+      "startSec": 53.21,
+      "endSec": 54.51
+    },
+    {
+      "id": "englishpod-dialogue-0123-018",
+      "text": "Max was a...",
+      "startSec": 56.3,
+      "endSec": 58.28
+    },
+    {
+      "id": "englishpod-dialogue-0123-019",
+      "text": "Are you okay?",
+      "startSec": 58.28,
+      "endSec": 59.02
+    },
+    {
+      "id": "englishpod-dialogue-0123-020",
+      "text": "You look like you just saw a ghost.",
+      "startSec": 59.34,
+      "endSec": 61.06
+    },
+    {
+      "id": "englishpod-dialogue-0123-021",
+      "text": "I got an F in English class.",
+      "startSec": 61.44,
+      "endSec": 63.36
+    },
+    {
+      "id": "englishpod-dialogue-0123-022",
+      "text": "My life is over.",
+      "startSec": 63.74,
+      "endSec": 64.94
+    },
+    {
+      "id": "englishpod-dialogue-0123-023",
+      "text": "Dude, you're over it.",
+      "startSec": 65.2,
+      "endSec": 67.26
+    },
+    {
+      "id": "englishpod-dialogue-0123-024",
+      "text": "You need to lay off the books for a while and have some fun.",
+      "startSec": 67.33,
+      "endSec": 71.29
+    },
+    {
+      "id": "englishpod-dialogue-0123-025",
+      "text": "Come on.",
+      "startSec": 71.49,
+      "endSec": 72.39
+    },
+    {
+      "id": "englishpod-dialogue-0123-026",
+      "text": "Let's bounce.",
+      "startSec": 72.57,
+      "endSec": 73.59
+    },
+    {
+      "id": "englishpod-dialogue-0123-027",
+      "text": "Where are we going?",
+      "startSec": 73.87,
+      "endSec": 74.87
+    },
+    {
+      "id": "englishpod-dialogue-0123-028",
+      "text": "Oh crap.",
+      "startSec": 75.35,
+      "endSec": 76.03
+    },
+    {
+      "id": "englishpod-dialogue-0123-029",
+      "text": "My dad is gonna go postal when he finds out about this.",
+      "startSec": 76.49,
+      "endSec": 79.49
+    },
+    {
+      "id": "englishpod-dialogue-0123-030",
+      "text": "I'm gonna open the can of whoop ass on you if you don't come with me right now.",
+      "startSec": 79.87,
+      "endSec": 85.19
+    },
+    {
+      "id": "englishpod-dialogue-0123-031",
+      "text": "Okay, okay.",
+      "startSec": 85.61,
+      "endSec": 86.59
+    },
+    {
+      "id": "englishpod-dialogue-0123-032",
+      "text": "Gee.",
+      "startSec": 86.79,
+      "endSec": 87.35
+    }
+  ]
+}

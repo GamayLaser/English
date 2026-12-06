@@ -1,0 +1,68 @@
+{
+  "id": "englishpod-dialogue-0142",
+  "title": "EnglishPod 142 · What Do I Wear?",
+  "englishTitle": "What Do I Wear?",
+  "category": "beginner",
+  "lesson": 142,
+  "audioUrl": "/englishpod/englishpod-dialogue-0142.mp3",
+  "kind": "dg",
+  "pdfSha256": "d2dc2f6b93969901e6b7b208dc5201b227c9ddd9f1349dd74aa3600a18b104cc",
+  "duration": 56.32,
+  "content": "honey come on we're going to be late honestly you take longer getting ready than I do I was drying my hair and ironing my shirt can you come here for a sec I need your help what is it why all these clothes on\nthe bed I don't know what to wear okay give me your opinion do you like the way this looks the strap short sleeve shirt with this checkered sweater my lucky sandals I like the cut and hemline of these shorts so I think I'll\nwear these as well Are you joking?\nWhat am I going to do with you?\nWe're going to a dinner party, not to the beach!\nWear this shirt with the silk tie I bought you and those corduroy pants.\nIt's chilly outside so you can wear this coat.\nThanks honey, you have such a great fashion sense.\nNow, what am I going to do with my hair?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0142-001",
+      "text": "honey come on we're going to be late honestly you take longer getting ready than I do I was drying my hair and ironing my shirt can you come here for a sec I need your help what is it why all these clothes on",
+      "startSec": 6.46,
+      "endSec": 20.01
+    },
+    {
+      "id": "englishpod-dialogue-0142-002",
+      "text": "the bed I don't know what to wear okay give me your opinion do you like the way this looks the strap short sleeve shirt with this checkered sweater my lucky sandals I like the cut and hemline of these shorts so I think I'll",
+      "startSec": 20.01,
+      "endSec": 32.65
+    },
+    {
+      "id": "englishpod-dialogue-0142-003",
+      "text": "wear these as well Are you joking?",
+      "startSec": 32.65,
+      "endSec": 34.7
+    },
+    {
+      "id": "englishpod-dialogue-0142-004",
+      "text": "What am I going to do with you?",
+      "startSec": 35.14,
+      "endSec": 36.44
+    },
+    {
+      "id": "englishpod-dialogue-0142-005",
+      "text": "We're going to a dinner party, not to the beach!",
+      "startSec": 36.86,
+      "endSec": 39.24
+    },
+    {
+      "id": "englishpod-dialogue-0142-006",
+      "text": "Wear this shirt with the silk tie I bought you and those corduroy pants.",
+      "startSec": 39.86,
+      "endSec": 43.0
+    },
+    {
+      "id": "englishpod-dialogue-0142-007",
+      "text": "It's chilly outside so you can wear this coat.",
+      "startSec": 43.24,
+      "endSec": 45.5
+    },
+    {
+      "id": "englishpod-dialogue-0142-008",
+      "text": "Thanks honey, you have such a great fashion sense.",
+      "startSec": 46.02,
+      "endSec": 48.58
+    },
+    {
+      "id": "englishpod-dialogue-0142-009",
+      "text": "Now, what am I going to do with my hair?",
+      "startSec": 48.86,
+      "endSec": 50.76
+    }
+  ]
+}

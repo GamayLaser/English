@@ -1,0 +1,116 @@
+{
+  "id": "englishpod-dialogue-0093",
+  "title": "EnglishPod 093 · Volleyball",
+  "englishTitle": "Volleyball",
+  "category": "intermediate",
+  "lesson": 93,
+  "audioUrl": "/englishpod/englishpod-dialogue-0093.mp3",
+  "kind": "dg",
+  "pdfSha256": "96103338bf1165214e79ea438b346751b0adae3bf5ac490bfed538bdba52653a",
+  "duration": 73.927,
+  "content": "It's a beautiful day here in New Zealand at the Men's Volleyball World Championship.\nMy name is Rick Fields and I'm joined by the man with the plan, Bob Copeland.\nThank you, Rick.\nWe've got a very exciting encounter ahead of us today as two powerhouse teams, Brazil and China, face off against each other and try to qualify for the next round.\nWithout a doubt, both teams are in top shape and this will prove to be a competitive match.\nThe ref signals the start of the game and here we go!\nRibert who serves and China quickly receives the ball.\nChun bumps it to the center and a very nice set by Chun.\nXu spikes it.\nWow what a great hit.\nThe Brazilian blockers anticipated the play and tried to block him but he managed to get the ball in.\nGreat play.\nIt's China's service now.\nWhat a superb jump serve by Li.\nOh oh and we have a let's serve.\nThe ball was coming in fast and almost made it over the net.\nBrazil calls for a time out and we'll be right back after a short commercial break.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0093-001",
+      "text": "It's a beautiful day here in New Zealand at the Men's Volleyball World Championship.",
+      "startSec": 9.0,
+      "endSec": 12.94
+    },
+    {
+      "id": "englishpod-dialogue-0093-002",
+      "text": "My name is Rick Fields and I'm joined by the man with the plan, Bob Copeland.",
+      "startSec": 13.22,
+      "endSec": 16.36
+    },
+    {
+      "id": "englishpod-dialogue-0093-003",
+      "text": "Thank you, Rick.",
+      "startSec": 16.6,
+      "endSec": 17.4
+    },
+    {
+      "id": "englishpod-dialogue-0093-004",
+      "text": "We've got a very exciting encounter ahead of us today as two powerhouse teams, Brazil and China, face off against each other and try to qualify for the next round.",
+      "startSec": 17.54,
+      "endSec": 26.42
+    },
+    {
+      "id": "englishpod-dialogue-0093-005",
+      "text": "Without a doubt, both teams are in top shape and this will prove to be a competitive match.",
+      "startSec": 26.78,
+      "endSec": 32.06
+    },
+    {
+      "id": "englishpod-dialogue-0093-006",
+      "text": "The ref signals the start of the game and here we go!",
+      "startSec": 33.14,
+      "endSec": 35.36
+    },
+    {
+      "id": "englishpod-dialogue-0093-007",
+      "text": "Ribert who serves and China quickly receives the ball.",
+      "startSec": 36.14,
+      "endSec": 38.92
+    },
+    {
+      "id": "englishpod-dialogue-0093-008",
+      "text": "Chun bumps it to the center and a very nice set by Chun.",
+      "startSec": 39.3,
+      "endSec": 42.84
+    },
+    {
+      "id": "englishpod-dialogue-0093-009",
+      "text": "Xu spikes it.",
+      "startSec": 43.24,
+      "endSec": 44.34
+    },
+    {
+      "id": "englishpod-dialogue-0093-010",
+      "text": "Wow what a great hit.",
+      "startSec": 44.58,
+      "endSec": 45.8
+    },
+    {
+      "id": "englishpod-dialogue-0093-011",
+      "text": "The Brazilian blockers anticipated the play and tried to block him but he managed to get the ball in.",
+      "startSec": 46.2,
+      "endSec": 51.28
+    },
+    {
+      "id": "englishpod-dialogue-0093-012",
+      "text": "Great play.",
+      "startSec": 51.5,
+      "endSec": 52.5
+    },
+    {
+      "id": "englishpod-dialogue-0093-013",
+      "text": "It's China's service now.",
+      "startSec": 52.98,
+      "endSec": 54.38
+    },
+    {
+      "id": "englishpod-dialogue-0093-014",
+      "text": "What a superb jump serve by Li.",
+      "startSec": 55.46,
+      "endSec": 57.5
+    },
+    {
+      "id": "englishpod-dialogue-0093-015",
+      "text": "Oh oh and we have a let's serve.",
+      "startSec": 57.8,
+      "endSec": 60.0
+    },
+    {
+      "id": "englishpod-dialogue-0093-016",
+      "text": "The ball was coming in fast and almost made it over the net.",
+      "startSec": 60.2,
+      "endSec": 62.54
+    },
+    {
+      "id": "englishpod-dialogue-0093-017",
+      "text": "Brazil calls for a time out and we'll be right back after a short commercial break.",
+      "startSec": 62.98,
+      "endSec": 67.02
+    }
+  ]
+}

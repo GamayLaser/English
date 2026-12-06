@@ -1,0 +1,170 @@
+{
+  "id": "englishpod-dialogue-0084",
+  "title": "EnglishPod 084 · At The Pharmacy",
+  "englishTitle": "At The Pharmacy",
+  "category": "beginner",
+  "lesson": 84,
+  "audioUrl": "/englishpod/englishpod-dialogue-0084.mp3",
+  "kind": "dg",
+  "pdfSha256": "cfb16be8f09761dba4dc4d476ebfffa6e4d662c5360c9a3d0670b12632920736",
+  "duration": 64.549,
+  "content": "EnglishPod.com\nHello, sir.\nHow can I help you?\nYes, I need this prescription, please.\nLet's see.\nOkay, so 50 milligrams of Prozac.\nWould you prefer this in capsule or tablet?\nCapsules are fine.\nOkay.\nYou should take one capsule three times a day.\nBe sure not to take it on an empty stomach and also don't ever mix it with alcohol.\nAh, yes I know.\nIt's not the first time I'm taking this.\nDon't worry, I won't overdose.\nOkay, anything else I can get you?\nOh yes, I almost forgot.\nCan I also get some eye drops and some condoms?\nSure.\nDarn condoms aren't registered in our system.\nOh well, that's okay.\nI'll get some later, thanks.\nReally, it's no problem.\nJust hang on there a sec.\nCan I get a price check on Funtimes Ribbed Connems, please.\nOh.\nWow.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0084-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.28,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0084-002",
+      "text": "Hello, sir.",
+      "startSec": 6.74,
+      "endSec": 7.72
+    },
+    {
+      "id": "englishpod-dialogue-0084-003",
+      "text": "How can I help you?",
+      "startSec": 8.02,
+      "endSec": 8.96
+    },
+    {
+      "id": "englishpod-dialogue-0084-004",
+      "text": "Yes, I need this prescription, please.",
+      "startSec": 9.32,
+      "endSec": 12.02
+    },
+    {
+      "id": "englishpod-dialogue-0084-005",
+      "text": "Let's see.",
+      "startSec": 12.42,
+      "endSec": 13.26
+    },
+    {
+      "id": "englishpod-dialogue-0084-006",
+      "text": "Okay, so 50 milligrams of Prozac.",
+      "startSec": 13.5,
+      "endSec": 16.34
+    },
+    {
+      "id": "englishpod-dialogue-0084-007",
+      "text": "Would you prefer this in capsule or tablet?",
+      "startSec": 16.58,
+      "endSec": 18.8
+    },
+    {
+      "id": "englishpod-dialogue-0084-008",
+      "text": "Capsules are fine.",
+      "startSec": 19.06,
+      "endSec": 19.8
+    },
+    {
+      "id": "englishpod-dialogue-0084-009",
+      "text": "Okay.",
+      "startSec": 20.32,
+      "endSec": 20.84
+    },
+    {
+      "id": "englishpod-dialogue-0084-010",
+      "text": "You should take one capsule three times a day.",
+      "startSec": 20.98,
+      "endSec": 23.54
+    },
+    {
+      "id": "englishpod-dialogue-0084-011",
+      "text": "Be sure not to take it on an empty stomach and also don't ever mix it with alcohol.",
+      "startSec": 23.86,
+      "endSec": 28.52
+    },
+    {
+      "id": "englishpod-dialogue-0084-012",
+      "text": "Ah, yes I know.",
+      "startSec": 28.52,
+      "endSec": 30.0
+    },
+    {
+      "id": "englishpod-dialogue-0084-013",
+      "text": "It's not the first time I'm taking this.",
+      "startSec": 30.34,
+      "endSec": 31.66
+    },
+    {
+      "id": "englishpod-dialogue-0084-014",
+      "text": "Don't worry, I won't overdose.",
+      "startSec": 31.92,
+      "endSec": 33.16
+    },
+    {
+      "id": "englishpod-dialogue-0084-015",
+      "text": "Okay, anything else I can get you?",
+      "startSec": 34.5,
+      "endSec": 36.3
+    },
+    {
+      "id": "englishpod-dialogue-0084-016",
+      "text": "Oh yes, I almost forgot.",
+      "startSec": 37.4,
+      "endSec": 39.08
+    },
+    {
+      "id": "englishpod-dialogue-0084-017",
+      "text": "Can I also get some eye drops and some condoms?",
+      "startSec": 39.34,
+      "endSec": 42.58
+    },
+    {
+      "id": "englishpod-dialogue-0084-018",
+      "text": "Sure.",
+      "startSec": 43.12,
+      "endSec": 43.5
+    },
+    {
+      "id": "englishpod-dialogue-0084-019",
+      "text": "Darn condoms aren't registered in our system.",
+      "startSec": 45.22,
+      "endSec": 47.42
+    },
+    {
+      "id": "englishpod-dialogue-0084-020",
+      "text": "Oh well, that's okay.",
+      "startSec": 47.76,
+      "endSec": 48.8
+    },
+    {
+      "id": "englishpod-dialogue-0084-021",
+      "text": "I'll get some later, thanks.",
+      "startSec": 49.0,
+      "endSec": 49.98
+    },
+    {
+      "id": "englishpod-dialogue-0084-022",
+      "text": "Really, it's no problem.",
+      "startSec": 50.24,
+      "endSec": 51.28
+    },
+    {
+      "id": "englishpod-dialogue-0084-023",
+      "text": "Just hang on there a sec.",
+      "startSec": 51.84,
+      "endSec": 53.28
+    },
+    {
+      "id": "englishpod-dialogue-0084-024",
+      "text": "Can I get a price check on Funtimes Ribbed Connems, please.",
+      "startSec": 55.02,
+      "endSec": 58.24
+    },
+    {
+      "id": "englishpod-dialogue-0084-025",
+      "text": "Oh.",
+      "startSec": 58.7,
+      "endSec": 59.02
+    },
+    {
+      "id": "englishpod-dialogue-0084-026",
+      "text": "Wow.",
+      "startSec": 59.02,
+      "endSec": 59.28
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "englishpod-dialogue-0186",
+  "title": "EnglishPod 186 · Lesson 186",
+  "englishTitle": "Lesson 186",
+  "category": "beginner",
+  "lesson": 186,
+  "audioUrl": "/englishpod/englishpod-dialogue-0186.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 107.102,
+  "content": "EnglishPod.com I've\nhad it.\nI'm done working for a company that is taking me nowhere.\nSo what are you going to do?\nJust quit?\nThat's exactly what I'm going to do.\nI've decided to create my own company.\nI'm going to write up a business plan, get some investors, and start working for myself.\nHave you ever written up a business plan before?\nWell, no.\nIt can't be that hard.\nI mean, all you have to do is explain your business.\nHow are you going to do things?\nAnd that's it, right?\nYou couldn't be more wrong.\nA well-written business plan will include an executive summary which highlights the idea of the business in two pages or less.\nThen you need to describe your company with information such as what type of legal structure it has, history, etc.\nWell, that seems easy enough.\nWait, there's more!\nThen you need to introduce and describe your goods or services, what they are and how they're different from competitors.\nThen comes the hard part, a market analysis.\nYou need to investigate and analyse hundreds of variables.\nYou need to take into consideration socio-economic factors from GDP per capita to how many children on average the population has.\nAll this information is useful so that you can move on to your strategy and implementation stage, where you will describe in detail how you will actually execute your idea.\nGeez, is that all?\nAlmost.\nThe most important piece of information for your investors will be the financial analysis.\nHere you will calculate and estimate sales, cash flow and profits.\nAfter all, people will want to know when they will begin to see a return on their investment.\nI think I'll just stick to my old job and save myself all the hassle of trying to start up a business.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0186-001",
+      "text": "EnglishPod.com I've",
+      "startSec": 1.46,
+      "endSec": 3.64
+    },
+    {
+      "id": "englishpod-dialogue-0186-002",
+      "text": "had it.",
+      "startSec": 8.38,
+      "endSec": 8.9
+    },
+    {
+      "id": "englishpod-dialogue-0186-003",
+      "text": "I'm done working for a company that is taking me nowhere.",
+      "startSec": 9.16,
+      "endSec": 11.84
+    },
+    {
+      "id": "englishpod-dialogue-0186-004",
+      "text": "So what are you going to do?",
+      "startSec": 12.06,
+      "endSec": 13.22
+    },
+    {
+      "id": "englishpod-dialogue-0186-005",
+      "text": "Just quit?",
+      "startSec": 13.26,
+      "endSec": 13.94
+    },
+    {
+      "id": "englishpod-dialogue-0186-006",
+      "text": "That's exactly what I'm going to do.",
+      "startSec": 14.22,
+      "endSec": 16.4
+    },
+    {
+      "id": "englishpod-dialogue-0186-007",
+      "text": "I've decided to create my own company.",
+      "startSec": 16.82,
+      "endSec": 18.76
+    },
+    {
+      "id": "englishpod-dialogue-0186-008",
+      "text": "I'm going to write up a business plan, get some investors, and start working for myself.",
+      "startSec": 19.02,
+      "endSec": 23.16
+    },
+    {
+      "id": "englishpod-dialogue-0186-009",
+      "text": "Have you ever written up a business plan before?",
+      "startSec": 23.54,
+      "endSec": 25.74
+    },
+    {
+      "id": "englishpod-dialogue-0186-010",
+      "text": "Well, no.",
+      "startSec": 26.04,
+      "endSec": 27.16
+    },
+    {
+      "id": "englishpod-dialogue-0186-011",
+      "text": "It can't be that hard.",
+      "startSec": 27.58,
+      "endSec": 28.62
+    },
+    {
+      "id": "englishpod-dialogue-0186-012",
+      "text": "I mean, all you have to do is explain your business.",
+      "startSec": 28.76,
+      "endSec": 31.34
+    },
+    {
+      "id": "englishpod-dialogue-0186-013",
+      "text": "How are you going to do things?",
+      "startSec": 31.8,
+      "endSec": 33.3
+    },
+    {
+      "id": "englishpod-dialogue-0186-014",
+      "text": "And that's it, right?",
+      "startSec": 33.38,
+      "endSec": 34.3
+    },
+    {
+      "id": "englishpod-dialogue-0186-015",
+      "text": "You couldn't be more wrong.",
+      "startSec": 34.5,
+      "endSec": 36.12
+    },
+    {
+      "id": "englishpod-dialogue-0186-016",
+      "text": "A well-written business plan will include an executive summary which highlights the idea of the business in two pages or less.",
+      "startSec": 36.28,
+      "endSec": 42.02
+    },
+    {
+      "id": "englishpod-dialogue-0186-017",
+      "text": "Then you need to describe your company with information such as what type of legal structure it has, history, etc.",
+      "startSec": 42.38,
+      "endSec": 47.88
+    },
+    {
+      "id": "englishpod-dialogue-0186-018",
+      "text": "Well, that seems easy enough.",
+      "startSec": 48.24,
+      "endSec": 49.9
+    },
+    {
+      "id": "englishpod-dialogue-0186-019",
+      "text": "Wait, there's more!",
+      "startSec": 50.06,
+      "endSec": 51.0
+    },
+    {
+      "id": "englishpod-dialogue-0186-020",
+      "text": "Then you need to introduce and describe your goods or services, what they are and how they're different from competitors.",
+      "startSec": 51.38,
+      "endSec": 56.54
+    },
+    {
+      "id": "englishpod-dialogue-0186-021",
+      "text": "Then comes the hard part, a market analysis.",
+      "startSec": 57.04,
+      "endSec": 59.48
+    },
+    {
+      "id": "englishpod-dialogue-0186-022",
+      "text": "You need to investigate and analyse hundreds of variables.",
+      "startSec": 59.94,
+      "endSec": 62.82
+    },
+    {
+      "id": "englishpod-dialogue-0186-023",
+      "text": "You need to take into consideration socio-economic factors from GDP per capita to how many children on average the population has.",
+      "startSec": 63.2,
+      "endSec": 70.16
+    },
+    {
+      "id": "englishpod-dialogue-0186-024",
+      "text": "All this information is useful so that you can move on to your strategy and implementation stage, where you will describe in detail how you will actually execute your idea.",
+      "startSec": 70.62,
+      "endSec": 78.82
+    },
+    {
+      "id": "englishpod-dialogue-0186-025",
+      "text": "Geez, is that all?",
+      "startSec": 79.3,
+      "endSec": 80.58
+    },
+    {
+      "id": "englishpod-dialogue-0186-026",
+      "text": "Almost.",
+      "startSec": 80.96,
+      "endSec": 81.4
+    },
+    {
+      "id": "englishpod-dialogue-0186-027",
+      "text": "The most important piece of information for your investors will be the financial analysis.",
+      "startSec": 81.84,
+      "endSec": 85.98
+    },
+    {
+      "id": "englishpod-dialogue-0186-028",
+      "text": "Here you will calculate and estimate sales, cash flow and profits.",
+      "startSec": 86.4,
+      "endSec": 89.5
+    },
+    {
+      "id": "englishpod-dialogue-0186-029",
+      "text": "After all, people will want to know when they will begin to see a return on their investment.",
+      "startSec": 89.76,
+      "endSec": 93.7
+    },
+    {
+      "id": "englishpod-dialogue-0186-030",
+      "text": "I think I'll just stick to my old job and save myself all the hassle of trying to start up a business.",
+      "startSec": 94.46,
+      "endSec": 101.0
+    }
+  ]
+}

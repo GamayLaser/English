@@ -1,0 +1,62 @@
+{
+  "id": "englishpod-dialogue-0145",
+  "title": "EnglishPod 145 · Chicken Pox",
+  "englishTitle": "Chicken Pox",
+  "category": "beginner",
+  "lesson": 145,
+  "audioUrl": "/englishpod/englishpod-dialogue-0145.mp3",
+  "kind": "dg",
+  "pdfSha256": "72694cf75ee82021736d47156054ca0138a4df633b2247c90590b46cbb7615ec",
+  "duration": 53.943,
+  "content": "EnglishPod.com\nWe can't be sure until I see a doctor!\nWell, in the meantime, you're a biohazard.\nI didn't get it when I was a kid, and I've heard that you can even die if you get it as an adult.\nAre you serious?\nYou always blow things out of proportion.\nIn any case, I think I'll go take an oatmeal bath.\nEw!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0145-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.0,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0145-002",
+      "text": "We can't be sure until I see a doctor!",
+      "startSec": 31.16,
+      "endSec": 33.48
+    },
+    {
+      "id": "englishpod-dialogue-0145-003",
+      "text": "Well, in the meantime, you're a biohazard.",
+      "startSec": 33.84,
+      "endSec": 36.34
+    },
+    {
+      "id": "englishpod-dialogue-0145-004",
+      "text": "I didn't get it when I was a kid, and I've heard that you can even die if you get it as an adult.",
+      "startSec": 36.64,
+      "endSec": 41.3
+    },
+    {
+      "id": "englishpod-dialogue-0145-005",
+      "text": "Are you serious?",
+      "startSec": 41.7,
+      "endSec": 42.42
+    },
+    {
+      "id": "englishpod-dialogue-0145-006",
+      "text": "You always blow things out of proportion.",
+      "startSec": 42.7,
+      "endSec": 44.34
+    },
+    {
+      "id": "englishpod-dialogue-0145-007",
+      "text": "In any case, I think I'll go take an oatmeal bath.",
+      "startSec": 44.82,
+      "endSec": 47.38
+    },
+    {
+      "id": "englishpod-dialogue-0145-008",
+      "text": "Ew!",
+      "startSec": 47.9,
+      "endSec": 48.38
+    }
+  ]
+}

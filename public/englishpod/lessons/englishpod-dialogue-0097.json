@@ -1,0 +1,116 @@
+{
+  "id": "englishpod-dialogue-0097",
+  "title": "EnglishPod 097 · Weather Forecast",
+  "englishTitle": "Weather Forecast",
+  "category": "beginner",
+  "lesson": 97,
+  "audioUrl": "/englishpod/englishpod-dialogue-0097.mp3",
+  "kind": "dg",
+  "pdfSha256": "44f5f19fcc8678c8367f940127c130d6611d950fdd13e5b21620768d1fbf378e",
+  "duration": 72.229,
+  "content": "EnglishPod.com\nand now let's go to Kenny Williams for today's weather forecast thank you bill and good morning Salt Lake City what's the weather looking like today Kenny?\nwell it's a bit of a mixed bag in Utah today we've got heavy cloud cover here in northern Utah and we're calling for scattered showers throughout the day with a daytime high of 45 degrees now if we move down to the south of\nthe state we can see that a cold front is moving in we can expect clear skies but it will be quite cold with temperatures hovering around a 30 degree mark It's a chilly day, folks, so don't forget your coats.\nWhat about tomorrow, Kenny?\nDo you have good news for us?\nWell, it'll be a rainy day for northern Utah.\nWe can expect some isolated downpours in the morning.\nWinds will be coming in from the northeast, with gust reaching 23 miles per hour.\nSalt Lake City can expect the rain to turn to sleet in the evening.\nThings are looking a bit better for the south.\nWe'll see cloudy skies with a chance of showers.\nLater in the day, we can expect partly cloudy skies with a forecast high of 38 degrees.\nYou heard it, folks.\nIt's going to be a cold one.\nthat's right bill\nwe'll have more later on today on the six o'clock news that's the weather forecast for this morning",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0097-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.14,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0097-002",
+      "text": "and now let's go to Kenny Williams for today's weather forecast thank you bill and good morning Salt Lake City what's the weather looking like today Kenny?",
+      "startSec": 5.5,
+      "endSec": 13.64
+    },
+    {
+      "id": "englishpod-dialogue-0097-003",
+      "text": "well it's a bit of a mixed bag in Utah today we've got heavy cloud cover here in northern Utah and we're calling for scattered showers throughout the day with a daytime high of 45 degrees now if we move down to the south of",
+      "startSec": 13.64,
+      "endSec": 23.71
+    },
+    {
+      "id": "englishpod-dialogue-0097-004",
+      "text": "the state we can see that a cold front is moving in we can expect clear skies but it will be quite cold with temperatures hovering around a 30 degree mark It's a chilly day, folks, so don't forget your coats.",
+      "startSec": 23.71,
+      "endSec": 33.94
+    },
+    {
+      "id": "englishpod-dialogue-0097-005",
+      "text": "What about tomorrow, Kenny?",
+      "startSec": 34.32,
+      "endSec": 35.72
+    },
+    {
+      "id": "englishpod-dialogue-0097-006",
+      "text": "Do you have good news for us?",
+      "startSec": 35.98,
+      "endSec": 37.2
+    },
+    {
+      "id": "englishpod-dialogue-0097-007",
+      "text": "Well, it'll be a rainy day for northern Utah.",
+      "startSec": 37.72,
+      "endSec": 39.83
+    },
+    {
+      "id": "englishpod-dialogue-0097-008",
+      "text": "We can expect some isolated downpours in the morning.",
+      "startSec": 39.83,
+      "endSec": 42.02
+    },
+    {
+      "id": "englishpod-dialogue-0097-009",
+      "text": "Winds will be coming in from the northeast, with gust reaching 23 miles per hour.",
+      "startSec": 42.28,
+      "endSec": 45.82
+    },
+    {
+      "id": "englishpod-dialogue-0097-010",
+      "text": "Salt Lake City can expect the rain to turn to sleet in the evening.",
+      "startSec": 46.1,
+      "endSec": 48.72
+    },
+    {
+      "id": "englishpod-dialogue-0097-011",
+      "text": "Things are looking a bit better for the south.",
+      "startSec": 49.04,
+      "endSec": 51.1
+    },
+    {
+      "id": "englishpod-dialogue-0097-012",
+      "text": "We'll see cloudy skies with a chance of showers.",
+      "startSec": 51.72,
+      "endSec": 53.64
+    },
+    {
+      "id": "englishpod-dialogue-0097-013",
+      "text": "Later in the day, we can expect partly cloudy skies with a forecast high of 38 degrees.",
+      "startSec": 53.76,
+      "endSec": 57.88
+    },
+    {
+      "id": "englishpod-dialogue-0097-014",
+      "text": "You heard it, folks.",
+      "startSec": 58.4,
+      "endSec": 59.34
+    },
+    {
+      "id": "englishpod-dialogue-0097-015",
+      "text": "It's going to be a cold one.",
+      "startSec": 59.34,
+      "endSec": 60.47
+    },
+    {
+      "id": "englishpod-dialogue-0097-016",
+      "text": "that's right bill",
+      "startSec": 60.47,
+      "endSec": 61.34
+    },
+    {
+      "id": "englishpod-dialogue-0097-017",
+      "text": "we'll have more later on today on the six o'clock news that's the weather forecast for this morning",
+      "startSec": 61.96,
+      "endSec": 66.46
+    }
+  ]
+}

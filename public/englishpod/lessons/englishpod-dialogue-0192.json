@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0192",
+  "title": "EnglishPod 192 · Lesson 192",
+  "englishTitle": "Lesson 192",
+  "category": "beginner",
+  "lesson": 192,
+  "audioUrl": "/englishpod/englishpod-dialogue-0192.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 98.821,
+  "content": "EnglishPod.com Those\nare the headlines for today and now for the International Weather Report with Mike Sanderson.\nThank you Bob.\nThis past week has been the beginning of Armageddon for many.\nAs a series of unprecedented meteorological events occurred around the world, in Switzerland a major avalanche was reported in the Alps.\nFortunately, no one was injured.\nDue to the extreme cold this winter, a blizzard has struck the US Midwest, causing classes in schools and universities to be temporarily cancelled.\nMoving on to Latin America, Ecuador has suffered a six-month drought that has not only affected farming, but has also forced the closure of the hydroelectric power plant that provides electricity for the entire country.\nIn Chile, a major earthquake that registered 7.5 on the Richter scale struck the southern region.\nLosses are reported to be in the billions.\nAuthorities have not yet released an official statement.\nNot a great week for the world.\nAny good news?\nI'm afraid not, Bob.\nOne of the major volcanoes in Mexico has erupted, causing major floods and landslides in the region.\nMeanwhile, Mexico's coast has been hit by Hurricane Liliana, and officials say that all the seismic activity leads them to believe that his tsunami made hit Central America, affecting Honduras, Guatemala, and Panama.\nThat's all the news we have for today, but stay tuned for updates on the 6 o'clock news.\nBack to you, Bob.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0192-001",
+      "text": "EnglishPod.com Those",
+      "startSec": 0.7,
+      "endSec": 3.56
+    },
+    {
+      "id": "englishpod-dialogue-0192-002",
+      "text": "are the headlines for today and now for the International Weather Report with Mike Sanderson.",
+      "startSec": 10.83,
+      "endSec": 15.59
+    },
+    {
+      "id": "englishpod-dialogue-0192-003",
+      "text": "Thank you Bob.",
+      "startSec": 16.19,
+      "endSec": 17.01
+    },
+    {
+      "id": "englishpod-dialogue-0192-004",
+      "text": "This past week has been the beginning of Armageddon for many.",
+      "startSec": 17.39,
+      "endSec": 20.25
+    },
+    {
+      "id": "englishpod-dialogue-0192-005",
+      "text": "As a series of unprecedented meteorological events occurred around the world, in Switzerland a major avalanche was reported in the Alps.",
+      "startSec": 20.53,
+      "endSec": 28.39
+    },
+    {
+      "id": "englishpod-dialogue-0192-006",
+      "text": "Fortunately, no one was injured.",
+      "startSec": 28.97,
+      "endSec": 30.33
+    },
+    {
+      "id": "englishpod-dialogue-0192-007",
+      "text": "Due to the extreme cold this winter, a blizzard has struck the US Midwest, causing classes in schools and universities to be temporarily cancelled.",
+      "startSec": 30.56,
+      "endSec": 38.48
+    },
+    {
+      "id": "englishpod-dialogue-0192-008",
+      "text": "Moving on to Latin America, Ecuador has suffered a six-month drought that has not only affected farming, but has also forced the closure of the hydroelectric power plant that provides electricity for the entire country.",
+      "startSec": 39.1,
+      "endSec": 50.02
+    },
+    {
+      "id": "englishpod-dialogue-0192-009",
+      "text": "In Chile, a major earthquake that registered 7.5 on the Richter scale struck the southern region.",
+      "startSec": 50.21,
+      "endSec": 56.41
+    },
+    {
+      "id": "englishpod-dialogue-0192-010",
+      "text": "Losses are reported to be in the billions.",
+      "startSec": 56.83,
+      "endSec": 58.73
+    },
+    {
+      "id": "englishpod-dialogue-0192-011",
+      "text": "Authorities have not yet released an official statement.",
+      "startSec": 58.93,
+      "endSec": 61.29
+    },
+    {
+      "id": "englishpod-dialogue-0192-012",
+      "text": "Not a great week for the world.",
+      "startSec": 61.85,
+      "endSec": 63.75
+    },
+    {
+      "id": "englishpod-dialogue-0192-013",
+      "text": "Any good news?",
+      "startSec": 64.03,
+      "endSec": 64.73
+    },
+    {
+      "id": "englishpod-dialogue-0192-014",
+      "text": "I'm afraid not, Bob.",
+      "startSec": 65.25,
+      "endSec": 66.57
+    },
+    {
+      "id": "englishpod-dialogue-0192-015",
+      "text": "One of the major volcanoes in Mexico has erupted, causing major floods and landslides in the region.",
+      "startSec": 66.93,
+      "endSec": 71.99
+    },
+    {
+      "id": "englishpod-dialogue-0192-016",
+      "text": "Meanwhile, Mexico's coast has been hit by Hurricane Liliana, and officials say that all the seismic activity leads them to believe that his tsunami made hit Central America, affecting Honduras, Guatemala, and Panama.",
+      "startSec": 72.79,
+      "endSec": 83.53
+    },
+    {
+      "id": "englishpod-dialogue-0192-017",
+      "text": "That's all the news we have for today, but stay tuned for updates on the 6 o'clock news.",
+      "startSec": 84.01,
+      "endSec": 87.75
+    },
+    {
+      "id": "englishpod-dialogue-0192-018",
+      "text": "Back to you, Bob.",
+      "startSec": 88.09,
+      "endSec": 88.89
+    }
+  ]
+}

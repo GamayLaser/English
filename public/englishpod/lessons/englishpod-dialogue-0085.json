@@ -1,0 +1,140 @@
+{
+  "id": "englishpod-dialogue-0085",
+  "title": "EnglishPod 085 · Baseball",
+  "englishTitle": "Baseball",
+  "category": "beginner",
+  "lesson": 85,
+  "audioUrl": "/englishpod/englishpod-dialogue-0085.mp3",
+  "kind": "dg",
+  "pdfSha256": "bdf70989a494edbde835b578b601914d07b9212ae1d2b9cae799fbfb82be305e",
+  "duration": 79.987,
+  "content": "EnglishPod.com\nIt's time to play ball!\nRoger Vargas is up at bat.\nPitcher winds up and strike one.\nVery nice curve ball by the pitcher.\nThe catcher gives him the sign.\nHe winds up.\nAnd Vargas gets a line drive!\nThe players are scrambling to get the ball.\nVargas gets to first base and he's still going.\nThe outfielder throws it to second.\nVargas slides.\nHe's safe.\nGreat play.\nWe have a runner-on-third and up at bat is Brian Okami.\nThere's the pitch.\nHe hits it.\nIt's going, going.\nThat ball is gone.\nHome run by Okami.\nThat puts this team ahead by two as we are at the bottom of the fifth inning here at Richie Stadium.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0085-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.0,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0085-002",
+      "text": "It's time to play ball!",
+      "startSec": 30.08,
+      "endSec": 32.26
+    },
+    {
+      "id": "englishpod-dialogue-0085-003",
+      "text": "Roger Vargas is up at bat.",
+      "startSec": 32.66,
+      "endSec": 34.72
+    },
+    {
+      "id": "englishpod-dialogue-0085-004",
+      "text": "Pitcher winds up and strike one.",
+      "startSec": 35.1,
+      "endSec": 37.4
+    },
+    {
+      "id": "englishpod-dialogue-0085-005",
+      "text": "Very nice curve ball by the pitcher.",
+      "startSec": 37.6,
+      "endSec": 39.22
+    },
+    {
+      "id": "englishpod-dialogue-0085-006",
+      "text": "The catcher gives him the sign.",
+      "startSec": 39.68,
+      "endSec": 40.84
+    },
+    {
+      "id": "englishpod-dialogue-0085-007",
+      "text": "He winds up.",
+      "startSec": 41.3,
+      "endSec": 42.0
+    },
+    {
+      "id": "englishpod-dialogue-0085-008",
+      "text": "And Vargas gets a line drive!",
+      "startSec": 43.02,
+      "endSec": 45.06
+    },
+    {
+      "id": "englishpod-dialogue-0085-009",
+      "text": "The players are scrambling to get the ball.",
+      "startSec": 45.9,
+      "endSec": 48.06
+    },
+    {
+      "id": "englishpod-dialogue-0085-010",
+      "text": "Vargas gets to first base and he's still going.",
+      "startSec": 48.5,
+      "endSec": 51.16
+    },
+    {
+      "id": "englishpod-dialogue-0085-011",
+      "text": "The outfielder throws it to second.",
+      "startSec": 51.54,
+      "endSec": 53.14
+    },
+    {
+      "id": "englishpod-dialogue-0085-012",
+      "text": "Vargas slides.",
+      "startSec": 53.58,
+      "endSec": 54.48
+    },
+    {
+      "id": "englishpod-dialogue-0085-013",
+      "text": "He's safe.",
+      "startSec": 55.0,
+      "endSec": 55.6
+    },
+    {
+      "id": "englishpod-dialogue-0085-014",
+      "text": "Great play.",
+      "startSec": 55.78,
+      "endSec": 56.62
+    },
+    {
+      "id": "englishpod-dialogue-0085-015",
+      "text": "We have a runner-on-third and up at bat is Brian Okami.",
+      "startSec": 56.62,
+      "endSec": 60.86
+    },
+    {
+      "id": "englishpod-dialogue-0085-016",
+      "text": "There's the pitch.",
+      "startSec": 61.46,
+      "endSec": 62.18
+    },
+    {
+      "id": "englishpod-dialogue-0085-017",
+      "text": "He hits it.",
+      "startSec": 62.52,
+      "endSec": 63.3
+    },
+    {
+      "id": "englishpod-dialogue-0085-018",
+      "text": "It's going, going.",
+      "startSec": 63.64,
+      "endSec": 64.7
+    },
+    {
+      "id": "englishpod-dialogue-0085-019",
+      "text": "That ball is gone.",
+      "startSec": 65.22,
+      "endSec": 66.66
+    },
+    {
+      "id": "englishpod-dialogue-0085-020",
+      "text": "Home run by Okami.",
+      "startSec": 66.98,
+      "endSec": 68.64
+    },
+    {
+      "id": "englishpod-dialogue-0085-021",
+      "text": "That puts this team ahead by two as we are at the bottom of the fifth inning here at Richie Stadium.",
+      "startSec": 69.32,
+      "endSec": 74.24
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "englishpod-dialogue-0066",
+  "title": "EnglishPod 066 · Calling The Office",
+  "englishTitle": "Calling The Office",
+  "category": "beginner",
+  "lesson": 66,
+  "audioUrl": "/englishpod/englishpod-dialogue-0066.mp3",
+  "kind": "dg",
+  "pdfSha256": "6c58748611df1b73a23bd763c67b665c11ce8ecd9b39e68815de44c6b555a037",
+  "duration": 67.5,
+  "content": "EnglishPod.com\nHello, hey, annual day eating space.\nHow are you?\nI'm good,\nhow are you?\nI'm good, how are you?\nActually,\nI'm eating feikwe elute day.\nI'm already say ute irheate.\nAt what time?\nI think I'm I'm in K.\nI'm day it a cut a Louie.\nI have a eddy hay or say hot day I mean Ray Osnay and I'm eating fea lightly say you're a shfaey.\nI say oh say or yeah I'm\nOkay, and they, I try and it gay, I'm saying I stray.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0066-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.84,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0066-002",
+      "text": "Hello, hey, annual day eating space.",
+      "startSec": 5.84,
+      "endSec": 7.5
+    },
+    {
+      "id": "englishpod-dialogue-0066-003",
+      "text": "How are you?",
+      "startSec": 7.88,
+      "endSec": 8.44
+    },
+    {
+      "id": "englishpod-dialogue-0066-004",
+      "text": "I'm good,",
+      "startSec": 9.36,
+      "endSec": 10.28
+    },
+    {
+      "id": "englishpod-dialogue-0066-005",
+      "text": "how are you?",
+      "startSec": 11.98,
+      "endSec": 13.5
+    },
+    {
+      "id": "englishpod-dialogue-0066-006",
+      "text": "I'm good, how are you?",
+      "startSec": 14.12,
+      "endSec": 16.42
+    },
+    {
+      "id": "englishpod-dialogue-0066-007",
+      "text": "Actually,",
+      "startSec": 17.1,
+      "endSec": 18.02
+    },
+    {
+      "id": "englishpod-dialogue-0066-008",
+      "text": "I'm eating feikwe elute day.",
+      "startSec": 18.66,
+      "endSec": 22.04
+    },
+    {
+      "id": "englishpod-dialogue-0066-009",
+      "text": "I'm already say ute irheate.",
+      "startSec": 23.1,
+      "endSec": 25.16
+    },
+    {
+      "id": "englishpod-dialogue-0066-010",
+      "text": "At what time?",
+      "startSec": 25.52,
+      "endSec": 26.34
+    },
+    {
+      "id": "englishpod-dialogue-0066-011",
+      "text": "I think I'm I'm in K.",
+      "startSec": 26.34,
+      "endSec": 29.8
+    },
+    {
+      "id": "englishpod-dialogue-0066-012",
+      "text": "I'm day it a cut a Louie.",
+      "startSec": 29.86,
+      "endSec": 34.0
+    },
+    {
+      "id": "englishpod-dialogue-0066-013",
+      "text": "I have a eddy hay or say hot day I mean Ray Osnay and I'm eating fea lightly say you're a shfaey.",
+      "startSec": 35.18,
+      "endSec": 46.88
+    },
+    {
+      "id": "englishpod-dialogue-0066-014",
+      "text": "I say oh say or yeah I'm",
+      "startSec": 46.88,
+      "endSec": 49.48
+    },
+    {
+      "id": "englishpod-dialogue-0066-015",
+      "text": "Okay, and they, I try and it gay, I'm saying I stray.",
+      "startSec": 58.74,
+      "endSec": 61.92
+    }
+  ]
+}

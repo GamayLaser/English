@@ -1,0 +1,92 @@
+{
+  "id": "englishpod-dialogue-0081",
+  "title": "EnglishPod 081 · Getting A Hair Cut",
+  "englishTitle": "Getting A Hair Cut",
+  "category": "beginner",
+  "lesson": 81,
+  "audioUrl": "/englishpod/englishpod-dialogue-0081.mp3",
+  "kind": "dg",
+  "pdfSha256": "b5a13c2be730cf1ef79c9c75184f2b3405aa1d43d4bad83ea24835c7c5b8ae9a",
+  "duration": 86.282,
+  "content": "EnglishPod.com\nHello there.\nCome on in.\nDon't just stand there.\nCome and take a seat.\nUm, okay.\nWell, I just want to trim nothing too fancy.\nOh my gosh your hair is amazing so silky so shiny I am gonna work my magic on your hair you hear me you are gonna look like a million box okay can you make sure my sideburns are even and you just take a\nlittle off the top don't you I love your curly hair.\nIt's so fluffy and cute.\nYou should totally let it grow out and Afro would look great on you.\nUm, no.\nOkay, but you are going to be my masterpiece.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0081-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.16,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0081-002",
+      "text": "Hello there.",
+      "startSec": 12.68,
+      "endSec": 13.76
+    },
+    {
+      "id": "englishpod-dialogue-0081-003",
+      "text": "Come on in.",
+      "startSec": 14.2,
+      "endSec": 15.0
+    },
+    {
+      "id": "englishpod-dialogue-0081-004",
+      "text": "Don't just stand there.",
+      "startSec": 15.36,
+      "endSec": 16.52
+    },
+    {
+      "id": "englishpod-dialogue-0081-005",
+      "text": "Come and take a seat.",
+      "startSec": 16.8,
+      "endSec": 17.98
+    },
+    {
+      "id": "englishpod-dialogue-0081-006",
+      "text": "Um, okay.",
+      "startSec": 18.42,
+      "endSec": 19.44
+    },
+    {
+      "id": "englishpod-dialogue-0081-007",
+      "text": "Well, I just want to trim nothing too fancy.",
+      "startSec": 19.96,
+      "endSec": 22.78
+    },
+    {
+      "id": "englishpod-dialogue-0081-008",
+      "text": "Oh my gosh your hair is amazing so silky so shiny I am gonna work my magic on your hair you hear me you are gonna look like a million box okay can you make sure my sideburns are even and you just take a",
+      "startSec": 22.78,
+      "endSec": 46.16
+    },
+    {
+      "id": "englishpod-dialogue-0081-009",
+      "text": "little off the top don't you I love your curly hair.",
+      "startSec": 46.16,
+      "endSec": 54.22
+    },
+    {
+      "id": "englishpod-dialogue-0081-010",
+      "text": "It's so fluffy and cute.",
+      "startSec": 54.58,
+      "endSec": 56.72
+    },
+    {
+      "id": "englishpod-dialogue-0081-011",
+      "text": "You should totally let it grow out and Afro would look great on you.",
+      "startSec": 57.2,
+      "endSec": 61.54
+    },
+    {
+      "id": "englishpod-dialogue-0081-012",
+      "text": "Um, no.",
+      "startSec": 61.84,
+      "endSec": 62.96
+    },
+    {
+      "id": "englishpod-dialogue-0081-013",
+      "text": "Okay, but you are going to be my masterpiece.",
+      "startSec": 63.34,
+      "endSec": 66.32
+    }
+  ]
+}

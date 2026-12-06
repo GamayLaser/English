@@ -1,0 +1,176 @@
+{
+  "id": "englishpod-dialogue-0181",
+  "title": "EnglishPod 181 · Lesson 181",
+  "englishTitle": "Lesson 181",
+  "category": "beginner",
+  "lesson": 181,
+  "audioUrl": "/englishpod/englishpod-dialogue-0181.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 99.788,
+  "content": "EnglishPod.com\nDad!\nDad!\nDad!\nWake up!\nIt's Christmas!\nTimmy, it's too early for this.\nLook, it's six in the morning.\nGo back to bed.\nNo way!\nSanta already came and left all our presents.\nCan we go open them please?\nPlease?\nOf course we can, honey.\nBill, come on, get dressed.\nFine.\nNot like Santa brought me any gifts.\nBill, honestly, you can be such a grouch sometimes.\nLook at all these presents under the Christmas tree!\nAwesome!\nAlright Timmy, knock yourself out.\nWe should get ready and head to the market to buy everything for Christmas dinner tonight.\nYeah, you're right.\nIt's the first time we're hosting Christmas dinner at our house, so everything has to be perfect.\nI've got the list right here.\nHam, turkey, mashed potatoes, ingredients for the gravy and of course, yams.\nMy dad offered to bring the eggnog, so we should be set.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0181-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.0,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0181-002",
+      "text": "Dad!",
+      "startSec": 31.34,
+      "endSec": 31.98
+    },
+    {
+      "id": "englishpod-dialogue-0181-003",
+      "text": "Dad!",
+      "startSec": 32.34,
+      "endSec": 32.44
+    },
+    {
+      "id": "englishpod-dialogue-0181-004",
+      "text": "Dad!",
+      "startSec": 32.6,
+      "endSec": 32.86
+    },
+    {
+      "id": "englishpod-dialogue-0181-005",
+      "text": "Wake up!",
+      "startSec": 33.34,
+      "endSec": 33.94
+    },
+    {
+      "id": "englishpod-dialogue-0181-006",
+      "text": "It's Christmas!",
+      "startSec": 34.12,
+      "endSec": 34.7
+    },
+    {
+      "id": "englishpod-dialogue-0181-007",
+      "text": "Timmy, it's too early for this.",
+      "startSec": 35.72,
+      "endSec": 38.1
+    },
+    {
+      "id": "englishpod-dialogue-0181-008",
+      "text": "Look, it's six in the morning.",
+      "startSec": 38.74,
+      "endSec": 41.04
+    },
+    {
+      "id": "englishpod-dialogue-0181-009",
+      "text": "Go back to bed.",
+      "startSec": 41.4,
+      "endSec": 42.4
+    },
+    {
+      "id": "englishpod-dialogue-0181-010",
+      "text": "No way!",
+      "startSec": 42.76,
+      "endSec": 43.38
+    },
+    {
+      "id": "englishpod-dialogue-0181-011",
+      "text": "Santa already came and left all our presents.",
+      "startSec": 44.08,
+      "endSec": 46.92
+    },
+    {
+      "id": "englishpod-dialogue-0181-012",
+      "text": "Can we go open them please?",
+      "startSec": 47.3,
+      "endSec": 48.74
+    },
+    {
+      "id": "englishpod-dialogue-0181-013",
+      "text": "Please?",
+      "startSec": 49.1,
+      "endSec": 49.44
+    },
+    {
+      "id": "englishpod-dialogue-0181-014",
+      "text": "Of course we can, honey.",
+      "startSec": 50.56,
+      "endSec": 52.16
+    },
+    {
+      "id": "englishpod-dialogue-0181-015",
+      "text": "Bill, come on, get dressed.",
+      "startSec": 52.6,
+      "endSec": 53.7
+    },
+    {
+      "id": "englishpod-dialogue-0181-016",
+      "text": "Fine.",
+      "startSec": 54.58,
+      "endSec": 55.22
+    },
+    {
+      "id": "englishpod-dialogue-0181-017",
+      "text": "Not like Santa brought me any gifts.",
+      "startSec": 55.84,
+      "endSec": 57.86
+    },
+    {
+      "id": "englishpod-dialogue-0181-018",
+      "text": "Bill, honestly, you can be such a grouch sometimes.",
+      "startSec": 57.86,
+      "endSec": 61.4
+    },
+    {
+      "id": "englishpod-dialogue-0181-019",
+      "text": "Look at all these presents under the Christmas tree!",
+      "startSec": 66.74,
+      "endSec": 69.8
+    },
+    {
+      "id": "englishpod-dialogue-0181-020",
+      "text": "Awesome!",
+      "startSec": 70.06,
+      "endSec": 70.6
+    },
+    {
+      "id": "englishpod-dialogue-0181-021",
+      "text": "Alright Timmy, knock yourself out.",
+      "startSec": 71.26,
+      "endSec": 73.26
+    },
+    {
+      "id": "englishpod-dialogue-0181-022",
+      "text": "We should get ready and head to the market to buy everything for Christmas dinner tonight.",
+      "startSec": 73.52,
+      "endSec": 77.04
+    },
+    {
+      "id": "englishpod-dialogue-0181-023",
+      "text": "Yeah, you're right.",
+      "startSec": 77.36,
+      "endSec": 78.16
+    },
+    {
+      "id": "englishpod-dialogue-0181-024",
+      "text": "It's the first time we're hosting Christmas dinner at our house, so everything has to be perfect.",
+      "startSec": 78.36,
+      "endSec": 82.48
+    },
+    {
+      "id": "englishpod-dialogue-0181-025",
+      "text": "I've got the list right here.",
+      "startSec": 82.48,
+      "endSec": 84.56
+    },
+    {
+      "id": "englishpod-dialogue-0181-026",
+      "text": "Ham, turkey, mashed potatoes, ingredients for the gravy and of course, yams.",
+      "startSec": 84.8,
+      "endSec": 91.02
+    },
+    {
+      "id": "englishpod-dialogue-0181-027",
+      "text": "My dad offered to bring the eggnog, so we should be set.",
+      "startSec": 91.4,
+      "endSec": 94.08
+    }
+  ]
+}

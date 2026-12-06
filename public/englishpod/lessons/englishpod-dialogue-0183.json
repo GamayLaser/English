@@ -1,0 +1,128 @@
+{
+  "id": "englishpod-dialogue-0183",
+  "title": "EnglishPod 183 · Lesson 183",
+  "englishTitle": "Lesson 183",
+  "category": "beginner",
+  "lesson": 183,
+  "audioUrl": "/englishpod/englishpod-dialogue-0183.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 42.998,
+  "content": "EnglishPod.com Bye,\nMom!\nWait, Jimmy!\nIt's cold outside.\nPut a hat on.\nOkay, bye!\nNo, wait!\nYou'll be too cold without mittens!\nAlright, see ya!\nHold on!\nWith that wind, you're gonna catch a cold.\nWear this scoff!\nOkay, see ya after school!\nOh, and ear muffs!\nPut these on!\nHere we go!\nHuh?\nYes, honey?\nUh, I can't breathe!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0183-001",
+      "text": "EnglishPod.com Bye,",
+      "startSec": 1.46,
+      "endSec": 3.54
+    },
+    {
+      "id": "englishpod-dialogue-0183-002",
+      "text": "Mom!",
+      "startSec": 5.72,
+      "endSec": 6.06
+    },
+    {
+      "id": "englishpod-dialogue-0183-003",
+      "text": "Wait, Jimmy!",
+      "startSec": 6.3,
+      "endSec": 7.1
+    },
+    {
+      "id": "englishpod-dialogue-0183-004",
+      "text": "It's cold outside.",
+      "startSec": 7.24,
+      "endSec": 8.08
+    },
+    {
+      "id": "englishpod-dialogue-0183-005",
+      "text": "Put a hat on.",
+      "startSec": 8.28,
+      "endSec": 9.02
+    },
+    {
+      "id": "englishpod-dialogue-0183-006",
+      "text": "Okay, bye!",
+      "startSec": 9.6,
+      "endSec": 10.7
+    },
+    {
+      "id": "englishpod-dialogue-0183-007",
+      "text": "No, wait!",
+      "startSec": 10.96,
+      "endSec": 11.7
+    },
+    {
+      "id": "englishpod-dialogue-0183-008",
+      "text": "You'll be too cold without mittens!",
+      "startSec": 11.78,
+      "endSec": 13.44
+    },
+    {
+      "id": "englishpod-dialogue-0183-009",
+      "text": "Alright, see ya!",
+      "startSec": 15.36,
+      "endSec": 16.48
+    },
+    {
+      "id": "englishpod-dialogue-0183-010",
+      "text": "Hold on!",
+      "startSec": 16.7,
+      "endSec": 17.46
+    },
+    {
+      "id": "englishpod-dialogue-0183-011",
+      "text": "With that wind, you're gonna catch a cold.",
+      "startSec": 17.48,
+      "endSec": 19.12
+    },
+    {
+      "id": "englishpod-dialogue-0183-012",
+      "text": "Wear this scoff!",
+      "startSec": 19.3,
+      "endSec": 20.04
+    },
+    {
+      "id": "englishpod-dialogue-0183-013",
+      "text": "Okay, see ya after school!",
+      "startSec": 26.81,
+      "endSec": 28.21
+    },
+    {
+      "id": "englishpod-dialogue-0183-014",
+      "text": "Oh, and ear muffs!",
+      "startSec": 28.21,
+      "endSec": 29.63
+    },
+    {
+      "id": "englishpod-dialogue-0183-015",
+      "text": "Put these on!",
+      "startSec": 29.63,
+      "endSec": 30.33
+    },
+    {
+      "id": "englishpod-dialogue-0183-016",
+      "text": "Here we go!",
+      "startSec": 30.53,
+      "endSec": 31.33
+    },
+    {
+      "id": "englishpod-dialogue-0183-017",
+      "text": "Huh?",
+      "startSec": 32.64,
+      "endSec": 33.16
+    },
+    {
+      "id": "englishpod-dialogue-0183-018",
+      "text": "Yes, honey?",
+      "startSec": 33.6,
+      "endSec": 34.3
+    },
+    {
+      "id": "englishpod-dialogue-0183-019",
+      "text": "Uh, I can't breathe!",
+      "startSec": 34.76,
+      "endSec": 36.52
+    }
+  ]
+}

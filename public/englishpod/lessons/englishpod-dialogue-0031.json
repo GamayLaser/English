@@ -1,0 +1,170 @@
+{
+  "id": "englishpod-dialogue-0031",
+  "title": "EnglishPod 031 · Canceling an Appointment",
+  "englishTitle": "Canceling an Appointment",
+  "category": "beginner",
+  "lesson": 31,
+  "audioUrl": "/englishpod/englishpod-dialogue-0031.mp3",
+  "kind": "dg",
+  "pdfSha256": "0e93d92d3858372eb5f742dd51ad459d817a078c5daf2369071a21a307262f4c",
+  "duration": 64.679,
+  "content": "EnglishPod.com\nHello, Samantha speaking.\nHi, Samantha.\nThis is Angela calling.\nOh, hi, Angela.\nWhat's up?\nI'm just calling about our meeting today.\nI wonder, is it possible to reschedule our appointment in the afternoon?\nI have a bit of an emergency that I need to take care of.\nLet me see.\nIt shouldn't be too much of a problem.\nI'm really sorry.\nI hope it doesn't inconvenience you too much.\nIt's just this thing came up, and...\nAngela, you know what?\nI can't make it to our meeting either.\nWhy don't we postpone it to tomorrow afternoon at the same time?\nSounds great.\nSee you tomorrow.\nAngela?\nAngela, look up.\nSee that lady over there who's trying on a red leather jacket?\nIsn't that Samantha?\nWhat?\nNo wonder she told me she couldn't make it to the meeting.\nOh no, I think she saw me.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0031-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.52,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0031-002",
+      "text": "Hello, Samantha speaking.",
+      "startSec": 10.5,
+      "endSec": 11.82
+    },
+    {
+      "id": "englishpod-dialogue-0031-003",
+      "text": "Hi, Samantha.",
+      "startSec": 12.4,
+      "endSec": 13.02
+    },
+    {
+      "id": "englishpod-dialogue-0031-004",
+      "text": "This is Angela calling.",
+      "startSec": 13.44,
+      "endSec": 14.46
+    },
+    {
+      "id": "englishpod-dialogue-0031-005",
+      "text": "Oh, hi, Angela.",
+      "startSec": 14.76,
+      "endSec": 15.5
+    },
+    {
+      "id": "englishpod-dialogue-0031-006",
+      "text": "What's up?",
+      "startSec": 15.6,
+      "endSec": 16.0
+    },
+    {
+      "id": "englishpod-dialogue-0031-007",
+      "text": "I'm just calling about our meeting today.",
+      "startSec": 16.4,
+      "endSec": 18.34
+    },
+    {
+      "id": "englishpod-dialogue-0031-008",
+      "text": "I wonder, is it possible to reschedule our appointment in the afternoon?",
+      "startSec": 19.02,
+      "endSec": 22.8
+    },
+    {
+      "id": "englishpod-dialogue-0031-009",
+      "text": "I have a bit of an emergency that I need to take care of.",
+      "startSec": 23.2,
+      "endSec": 26.16
+    },
+    {
+      "id": "englishpod-dialogue-0031-010",
+      "text": "Let me see.",
+      "startSec": 26.64,
+      "endSec": 27.54
+    },
+    {
+      "id": "englishpod-dialogue-0031-011",
+      "text": "It shouldn't be too much of a problem.",
+      "startSec": 27.98,
+      "endSec": 29.12
+    },
+    {
+      "id": "englishpod-dialogue-0031-012",
+      "text": "I'm really sorry.",
+      "startSec": 29.12,
+      "endSec": 30.72
+    },
+    {
+      "id": "englishpod-dialogue-0031-013",
+      "text": "I hope it doesn't inconvenience you too much.",
+      "startSec": 31.24,
+      "endSec": 33.6
+    },
+    {
+      "id": "englishpod-dialogue-0031-014",
+      "text": "It's just this thing came up, and...",
+      "startSec": 33.8,
+      "endSec": 36.08
+    },
+    {
+      "id": "englishpod-dialogue-0031-015",
+      "text": "Angela, you know what?",
+      "startSec": 36.08,
+      "endSec": 37.08
+    },
+    {
+      "id": "englishpod-dialogue-0031-016",
+      "text": "I can't make it to our meeting either.",
+      "startSec": 37.14,
+      "endSec": 38.46
+    },
+    {
+      "id": "englishpod-dialogue-0031-017",
+      "text": "Why don't we postpone it to tomorrow afternoon at the same time?",
+      "startSec": 38.84,
+      "endSec": 41.56
+    },
+    {
+      "id": "englishpod-dialogue-0031-018",
+      "text": "Sounds great.",
+      "startSec": 41.88,
+      "endSec": 42.56
+    },
+    {
+      "id": "englishpod-dialogue-0031-019",
+      "text": "See you tomorrow.",
+      "startSec": 42.78,
+      "endSec": 43.48
+    },
+    {
+      "id": "englishpod-dialogue-0031-020",
+      "text": "Angela?",
+      "startSec": 46.2,
+      "endSec": 46.76
+    },
+    {
+      "id": "englishpod-dialogue-0031-021",
+      "text": "Angela, look up.",
+      "startSec": 47.32,
+      "endSec": 48.26
+    },
+    {
+      "id": "englishpod-dialogue-0031-022",
+      "text": "See that lady over there who's trying on a red leather jacket?",
+      "startSec": 48.54,
+      "endSec": 51.04
+    },
+    {
+      "id": "englishpod-dialogue-0031-023",
+      "text": "Isn't that Samantha?",
+      "startSec": 51.4,
+      "endSec": 52.12
+    },
+    {
+      "id": "englishpod-dialogue-0031-024",
+      "text": "What?",
+      "startSec": 52.72,
+      "endSec": 53.08
+    },
+    {
+      "id": "englishpod-dialogue-0031-025",
+      "text": "No wonder she told me she couldn't make it to the meeting.",
+      "startSec": 53.8,
+      "endSec": 56.34
+    },
+    {
+      "id": "englishpod-dialogue-0031-026",
+      "text": "Oh no, I think she saw me.",
+      "startSec": 56.34,
+      "endSec": 58.58
+    }
+  ]
+}

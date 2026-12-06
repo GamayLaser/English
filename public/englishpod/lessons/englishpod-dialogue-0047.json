@@ -1,0 +1,134 @@
+{
+  "id": "englishpod-dialogue-0047",
+  "title": "EnglishPod 047 · Just In Time Strategy",
+  "englishTitle": "Just In Time Strategy",
+  "category": "advanced",
+  "lesson": 47,
+  "audioUrl": "/englishpod/englishpod-dialogue-0047.mp3",
+  "kind": "dg",
+  "pdfSha256": "4e7f8c274c2bc7a93ff5735fa9f17834e47e244a3c5b1e0567d8d4508734e9a6",
+  "duration": 119.118,
+  "content": "EnglishPod.com\nI called this meeting today in order to discuss our manufacturing plan as I'm sure you're all aware with the credit crunch and the global financial crisis we're obligated to look for more cost-efficient ways of producing our goods we don't want to have\nto be looking at redundancies so we've outlined a brief plan to implement the just-in-time philosophy we have two basic points that we want to focus on First of all, we want to reduce our lead time.\nWhy would we want to do that?\nI think this is not an area that really needs to be worked on.\nWell, we want to reduce production and delivery lead times for better overall efficiency.\nRight.\nProduction lead times can be reduced by moving workstations closer together, reducing queue length, like, for example, reducing the number of jobs waiting to be processed at a given machine, and improving the coordination and cooperation between successive processes.\nDelivery lead times can be reduced through close cooperation with suppliers,\npossibly by inducing suppliers to locate closer to the factory, or working with a faster shipping company.\nI see.\nThat makes sense.\nThe second point is that we want to require supplier quality assurance and implement a zero-defects quality program.\nWe currently have far too many errors that lead to defective items and therefore they must be eliminated.\nA quality control at the source program must be implemented to give workers personal responsibility for the quality of the work they do and the authority to stop production when something goes wrong.\nI'm with you on this one.\nIt's essential that we reduce these errors.\nWe've got to force our suppliers to reduce their mistakes.\nExactly.\nWell, let's look at how we're going to put this plan into action.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0047-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.68,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0047-002",
+      "text": "I called this meeting today in order to discuss our manufacturing plan as I'm sure you're all aware with the credit crunch and the global financial crisis we're obligated to look for more cost-efficient ways of producing our goods we don't want to have",
+      "startSec": 9.18,
+      "endSec": 22.68
+    },
+    {
+      "id": "englishpod-dialogue-0047-003",
+      "text": "to be looking at redundancies so we've outlined a brief plan to implement the just-in-time philosophy we have two basic points that we want to focus on First of all, we want to reduce our lead time.",
+      "startSec": 22.68,
+      "endSec": 35.32
+    },
+    {
+      "id": "englishpod-dialogue-0047-004",
+      "text": "Why would we want to do that?",
+      "startSec": 35.84,
+      "endSec": 37.22
+    },
+    {
+      "id": "englishpod-dialogue-0047-005",
+      "text": "I think this is not an area that really needs to be worked on.",
+      "startSec": 37.84,
+      "endSec": 41.14
+    },
+    {
+      "id": "englishpod-dialogue-0047-006",
+      "text": "Well, we want to reduce production and delivery lead times for better overall efficiency.",
+      "startSec": 41.8,
+      "endSec": 46.08
+    },
+    {
+      "id": "englishpod-dialogue-0047-007",
+      "text": "Right.",
+      "startSec": 46.24,
+      "endSec": 46.74
+    },
+    {
+      "id": "englishpod-dialogue-0047-008",
+      "text": "Production lead times can be reduced by moving workstations closer together, reducing queue length, like, for example, reducing the number of jobs waiting to be processed at a given machine, and improving the coordination and cooperation between successive processes.",
+      "startSec": 46.98,
+      "endSec": 62.78
+    },
+    {
+      "id": "englishpod-dialogue-0047-009",
+      "text": "Delivery lead times can be reduced through close cooperation with suppliers,",
+      "startSec": 63.38,
+      "endSec": 67.7
+    },
+    {
+      "id": "englishpod-dialogue-0047-010",
+      "text": "possibly by inducing suppliers to locate closer to the factory, or working with a faster shipping company.",
+      "startSec": 68.26,
+      "endSec": 74.52
+    },
+    {
+      "id": "englishpod-dialogue-0047-011",
+      "text": "I see.",
+      "startSec": 75.32,
+      "endSec": 75.98
+    },
+    {
+      "id": "englishpod-dialogue-0047-012",
+      "text": "That makes sense.",
+      "startSec": 76.7,
+      "endSec": 77.64
+    },
+    {
+      "id": "englishpod-dialogue-0047-013",
+      "text": "The second point is that we want to require supplier quality assurance and implement a zero-defects quality program.",
+      "startSec": 78.34,
+      "endSec": 84.1
+    },
+    {
+      "id": "englishpod-dialogue-0047-014",
+      "text": "We currently have far too many errors that lead to defective items and therefore they must be eliminated.",
+      "startSec": 84.5,
+      "endSec": 89.66
+    },
+    {
+      "id": "englishpod-dialogue-0047-015",
+      "text": "A quality control at the source program must be implemented to give workers personal responsibility for the quality of the work they do and the authority to stop production when something goes wrong.",
+      "startSec": 90.36,
+      "endSec": 99.22
+    },
+    {
+      "id": "englishpod-dialogue-0047-016",
+      "text": "I'm with you on this one.",
+      "startSec": 99.68,
+      "endSec": 100.86
+    },
+    {
+      "id": "englishpod-dialogue-0047-017",
+      "text": "It's essential that we reduce these errors.",
+      "startSec": 101.24,
+      "endSec": 103.64
+    },
+    {
+      "id": "englishpod-dialogue-0047-018",
+      "text": "We've got to force our suppliers to reduce their mistakes.",
+      "startSec": 104.18,
+      "endSec": 106.9
+    },
+    {
+      "id": "englishpod-dialogue-0047-019",
+      "text": "Exactly.",
+      "startSec": 107.34,
+      "endSec": 108.28
+    },
+    {
+      "id": "englishpod-dialogue-0047-020",
+      "text": "Well, let's look at how we're going to put this plan into action.",
+      "startSec": 108.56,
+      "endSec": 111.38
+    }
+  ]
+}

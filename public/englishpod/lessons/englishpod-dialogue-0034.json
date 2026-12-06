@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0034",
+  "title": "EnglishPod 034 · Live from Washington",
+  "englishTitle": "Live from Washington",
+  "category": "intermediate",
+  "lesson": 34,
+  "audioUrl": "/englishpod/englishpod-dialogue-0034.mp3",
+  "kind": "dg",
+  "pdfSha256": "7d357c1fda477688be8841e025a415ad6e9d9c9b2ccbc5e73ae342de5a06782a",
+  "duration": 90.07,
+  "content": "This\nis Madeline Wright for BCC News reporting live from Washington, D.C., where very shortly the new president will deliver his inaugural address.\nJust moments ago, the president was sworn into office following the United States Constitution.\nThe president sought an oath to faithfully execute the office of the presidency.\nAnd what exactly is going on now, Madeline?\nWell, Tom, true to American tradition, the band has just played Hail to the Chief and the president has been honored with a 21-gun salute.\nNow we're waiting for the President to take the stage and deliver his speech.\nTom, it's like the who's who of the political world here on Capitol Hill, with dignitaries representing several different countries.\nWhat's the mood on the ground like, Madeline?\nIn a word, the mood here is electric.\nThe excitement in the air is palpable.\nI've never seen a larger crowd here on Capitol Hill.\nThe audience is shouting, crying, and embracing each other.\nOn this, a most historic day, you can feel the hope and the excitement in the air.\nThe 20th of January will go down in history as the...\nOh Tom, it looks like the President is about to begin.\nMy fellow Americans,\nI stand before you today...",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0034-001",
+      "text": "This",
+      "startSec": 2.54,
+      "endSec": 3.22
+    },
+    {
+      "id": "englishpod-dialogue-0034-002",
+      "text": "is Madeline Wright for BCC News reporting live from Washington, D.C., where very shortly the new president will deliver his inaugural address.",
+      "startSec": 13.8,
+      "endSec": 21.56
+    },
+    {
+      "id": "englishpod-dialogue-0034-003",
+      "text": "Just moments ago, the president was sworn into office following the United States Constitution.",
+      "startSec": 22.06,
+      "endSec": 26.42
+    },
+    {
+      "id": "englishpod-dialogue-0034-004",
+      "text": "The president sought an oath to faithfully execute the office of the presidency.",
+      "startSec": 26.72,
+      "endSec": 30.62
+    },
+    {
+      "id": "englishpod-dialogue-0034-005",
+      "text": "And what exactly is going on now, Madeline?",
+      "startSec": 31.04,
+      "endSec": 33.08
+    },
+    {
+      "id": "englishpod-dialogue-0034-006",
+      "text": "Well, Tom, true to American tradition, the band has just played Hail to the Chief and the president has been honored with a 21-gun salute.",
+      "startSec": 33.84,
+      "endSec": 40.82
+    },
+    {
+      "id": "englishpod-dialogue-0034-007",
+      "text": "Now we're waiting for the President to take the stage and deliver his speech.",
+      "startSec": 41.4,
+      "endSec": 44.5
+    },
+    {
+      "id": "englishpod-dialogue-0034-008",
+      "text": "Tom, it's like the who's who of the political world here on Capitol Hill, with dignitaries representing several different countries.",
+      "startSec": 44.82,
+      "endSec": 50.94
+    },
+    {
+      "id": "englishpod-dialogue-0034-009",
+      "text": "What's the mood on the ground like, Madeline?",
+      "startSec": 51.7,
+      "endSec": 53.36
+    },
+    {
+      "id": "englishpod-dialogue-0034-010",
+      "text": "In a word, the mood here is electric.",
+      "startSec": 53.76,
+      "endSec": 55.56
+    },
+    {
+      "id": "englishpod-dialogue-0034-011",
+      "text": "The excitement in the air is palpable.",
+      "startSec": 55.92,
+      "endSec": 58.0
+    },
+    {
+      "id": "englishpod-dialogue-0034-012",
+      "text": "I've never seen a larger crowd here on Capitol Hill.",
+      "startSec": 58.3,
+      "endSec": 60.66
+    },
+    {
+      "id": "englishpod-dialogue-0034-013",
+      "text": "The audience is shouting, crying, and embracing each other.",
+      "startSec": 61.4,
+      "endSec": 64.02
+    },
+    {
+      "id": "englishpod-dialogue-0034-014",
+      "text": "On this, a most historic day, you can feel the hope and the excitement in the air.",
+      "startSec": 64.72,
+      "endSec": 69.175
+    },
+    {
+      "id": "englishpod-dialogue-0034-015",
+      "text": "The 20th of January will go down in history as the...",
+      "startSec": 69.175,
+      "endSec": 73.43
+    },
+    {
+      "id": "englishpod-dialogue-0034-016",
+      "text": "Oh Tom, it looks like the President is about to begin.",
+      "startSec": 73.54,
+      "endSec": 76.4
+    },
+    {
+      "id": "englishpod-dialogue-0034-017",
+      "text": "My fellow Americans,",
+      "startSec": 77.82,
+      "endSec": 79.56
+    },
+    {
+      "id": "englishpod-dialogue-0034-018",
+      "text": "I stand before you today...",
+      "startSec": 83.32,
+      "endSec": 85.26
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "englishpod-dialogue-0200",
+  "title": "EnglishPod 200 · Lesson 200",
+  "englishTitle": "Lesson 200",
+  "category": "beginner",
+  "lesson": 200,
+  "audioUrl": "/englishpod/englishpod-dialogue-0200.mp3",
+  "kind": "dg",
+  "pdfSha256": "3c03ceebabe6a402b5bc36caa847d573d6f4c2a6cf3851174f13059b8a34ae82",
+  "duration": 43.938,
+  "content": "EnglishPod.com I'm\nhungry.\nLet's go grab a bite to eat.\nSure.\nHow about we go home and prepare a couple of sandwiches?\nNah, let's get a burger and fries.\nWhat you ever do is have unhealthy fast food.\nPizza, fries, burgers and hot dogs.\nYou have to start eating better.\nWhat are you talking about?\nI have salad sometimes.\nYeah, right.\nI'm serious.\nYou should also cut down on your sugar intake as well.\nYou drink carbonated drinks that are high in fructose syrup.\nIt's really not healthy.\nFine, I'll start drinking water and having home cooked meals that are low in fat.\nAre you happy now?\nIt's a start, but I'll be happy when I see you stick to your promise.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0200-001",
+      "text": "EnglishPod.com I'm",
+      "startSec": 1.44,
+      "endSec": 3.52
+    },
+    {
+      "id": "englishpod-dialogue-0200-002",
+      "text": "hungry.",
+      "startSec": 5.95,
+      "endSec": 6.47
+    },
+    {
+      "id": "englishpod-dialogue-0200-003",
+      "text": "Let's go grab a bite to eat.",
+      "startSec": 6.61,
+      "endSec": 7.79
+    },
+    {
+      "id": "englishpod-dialogue-0200-004",
+      "text": "Sure.",
+      "startSec": 8.05,
+      "endSec": 8.53
+    },
+    {
+      "id": "englishpod-dialogue-0200-005",
+      "text": "How about we go home and prepare a couple of sandwiches?",
+      "startSec": 8.67,
+      "endSec": 10.65
+    },
+    {
+      "id": "englishpod-dialogue-0200-006",
+      "text": "Nah, let's get a burger and fries.",
+      "startSec": 11.09,
+      "endSec": 12.73
+    },
+    {
+      "id": "englishpod-dialogue-0200-007",
+      "text": "What you ever do is have unhealthy fast food.",
+      "startSec": 13.15,
+      "endSec": 15.53
+    },
+    {
+      "id": "englishpod-dialogue-0200-008",
+      "text": "Pizza, fries, burgers and hot dogs.",
+      "startSec": 15.79,
+      "endSec": 17.85
+    },
+    {
+      "id": "englishpod-dialogue-0200-009",
+      "text": "You have to start eating better.",
+      "startSec": 18.05,
+      "endSec": 19.61
+    },
+    {
+      "id": "englishpod-dialogue-0200-010",
+      "text": "What are you talking about?",
+      "startSec": 19.77,
+      "endSec": 20.97
+    },
+    {
+      "id": "englishpod-dialogue-0200-011",
+      "text": "I have salad sometimes.",
+      "startSec": 21.03,
+      "endSec": 22.15
+    },
+    {
+      "id": "englishpod-dialogue-0200-012",
+      "text": "Yeah, right.",
+      "startSec": 22.49,
+      "endSec": 23.27
+    },
+    {
+      "id": "englishpod-dialogue-0200-013",
+      "text": "I'm serious.",
+      "startSec": 23.53,
+      "endSec": 24.37
+    },
+    {
+      "id": "englishpod-dialogue-0200-014",
+      "text": "You should also cut down on your sugar intake as well.",
+      "startSec": 24.51,
+      "endSec": 26.89
+    },
+    {
+      "id": "englishpod-dialogue-0200-015",
+      "text": "You drink carbonated drinks that are high in fructose syrup.",
+      "startSec": 27.11,
+      "endSec": 29.95
+    },
+    {
+      "id": "englishpod-dialogue-0200-016",
+      "text": "It's really not healthy.",
+      "startSec": 30.03,
+      "endSec": 31.23
+    },
+    {
+      "id": "englishpod-dialogue-0200-017",
+      "text": "Fine, I'll start drinking water and having home cooked meals that are low in fat.",
+      "startSec": 31.69,
+      "endSec": 35.33
+    },
+    {
+      "id": "englishpod-dialogue-0200-018",
+      "text": "Are you happy now?",
+      "startSec": 35.35,
+      "endSec": 36.19
+    },
+    {
+      "id": "englishpod-dialogue-0200-019",
+      "text": "It's a start, but I'll be happy when I see you stick to your promise.",
+      "startSec": 36.31,
+      "endSec": 39.37
+    }
+  ]
+}

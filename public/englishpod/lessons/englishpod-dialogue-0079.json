@@ -1,0 +1,152 @@
+{
+  "id": "englishpod-dialogue-0079",
+  "title": "EnglishPod 079 · Funky Galaxy Battles",
+  "englishTitle": "Funky Galaxy Battles",
+  "category": "beginner",
+  "lesson": 79,
+  "audioUrl": "/englishpod/englishpod-dialogue-0079.mp3",
+  "kind": "dg",
+  "pdfSha256": "f11f2b6580ef1c0735e2cab4b57bc8c9d4baf81eef1737c7c8d248a6ae0611b0",
+  "duration": 100.153,
+  "content": "They are breaking through!\nSuch a blast!\nThere's no full power!\nExcellent job.\nSearch the ship.\nShe's gotta be in here somewhere.\nBring her to me!\nLord Hater, we have a survivor here.\nWhere is she?\nDon't make me destroy you.\nTell me where she is.\nNot so fast.\nShe will no longer be your prisoner.\nIt's time you and I settled this once and for all.\nYou are unwise to think you can defeat me.\nYou know nothing of the power of the obscure side.\nWe will stop you.\nLord Hager, we have an unidentified spacecraft taking off from the rear dock.\nThey somehow managed to escape our tractor beam.\nAfter them.\nThey're accelerating towards the speed of light.\nWe lost them, sir.\nYou",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0079-001",
+      "text": "They are breaking through!",
+      "startSec": 8.92,
+      "endSec": 10.3
+    },
+    {
+      "id": "englishpod-dialogue-0079-002",
+      "text": "Such a blast!",
+      "startSec": 10.5,
+      "endSec": 11.18
+    },
+    {
+      "id": "englishpod-dialogue-0079-003",
+      "text": "There's no full power!",
+      "startSec": 11.2,
+      "endSec": 12.06
+    },
+    {
+      "id": "englishpod-dialogue-0079-004",
+      "text": "Excellent job.",
+      "startSec": 20.22,
+      "endSec": 21.24
+    },
+    {
+      "id": "englishpod-dialogue-0079-005",
+      "text": "Search the ship.",
+      "startSec": 21.94,
+      "endSec": 22.7
+    },
+    {
+      "id": "englishpod-dialogue-0079-006",
+      "text": "She's gotta be in here somewhere.",
+      "startSec": 23.24,
+      "endSec": 24.72
+    },
+    {
+      "id": "englishpod-dialogue-0079-007",
+      "text": "Bring her to me!",
+      "startSec": 25.12,
+      "endSec": 26.1
+    },
+    {
+      "id": "englishpod-dialogue-0079-008",
+      "text": "Lord Hater, we have a survivor here.",
+      "startSec": 29.96,
+      "endSec": 31.64
+    },
+    {
+      "id": "englishpod-dialogue-0079-009",
+      "text": "Where is she?",
+      "startSec": 33.94,
+      "endSec": 35.42
+    },
+    {
+      "id": "englishpod-dialogue-0079-010",
+      "text": "Don't make me destroy you.",
+      "startSec": 36.2,
+      "endSec": 38.64
+    },
+    {
+      "id": "englishpod-dialogue-0079-011",
+      "text": "Tell me where she is.",
+      "startSec": 39.02,
+      "endSec": 40.76
+    },
+    {
+      "id": "englishpod-dialogue-0079-012",
+      "text": "Not so fast.",
+      "startSec": 41.66,
+      "endSec": 42.74
+    },
+    {
+      "id": "englishpod-dialogue-0079-013",
+      "text": "She will no longer be your prisoner.",
+      "startSec": 43.3,
+      "endSec": 44.94
+    },
+    {
+      "id": "englishpod-dialogue-0079-014",
+      "text": "It's time you and I settled this once and for all.",
+      "startSec": 45.68,
+      "endSec": 48.56
+    },
+    {
+      "id": "englishpod-dialogue-0079-015",
+      "text": "You are unwise to think you can defeat me.",
+      "startSec": 49.78,
+      "endSec": 52.24
+    },
+    {
+      "id": "englishpod-dialogue-0079-016",
+      "text": "You know nothing of the power of the obscure side.",
+      "startSec": 52.72,
+      "endSec": 56.02
+    },
+    {
+      "id": "englishpod-dialogue-0079-017",
+      "text": "We will stop you.",
+      "startSec": 70.08,
+      "endSec": 72.04
+    },
+    {
+      "id": "englishpod-dialogue-0079-018",
+      "text": "Lord Hager, we have an unidentified spacecraft taking off from the rear dock.",
+      "startSec": 75.24,
+      "endSec": 78.98
+    },
+    {
+      "id": "englishpod-dialogue-0079-019",
+      "text": "They somehow managed to escape our tractor beam.",
+      "startSec": 79.2,
+      "endSec": 81.02
+    },
+    {
+      "id": "englishpod-dialogue-0079-020",
+      "text": "After them.",
+      "startSec": 81.94,
+      "endSec": 82.76
+    },
+    {
+      "id": "englishpod-dialogue-0079-021",
+      "text": "They're accelerating towards the speed of light.",
+      "startSec": 84.28,
+      "endSec": 86.52
+    },
+    {
+      "id": "englishpod-dialogue-0079-022",
+      "text": "We lost them, sir.",
+      "startSec": 86.72,
+      "endSec": 87.6
+    },
+    {
+      "id": "englishpod-dialogue-0079-023",
+      "text": "You",
+      "startSec": 97.68,
+      "endSec": 99.16
+    }
+  ]
+}

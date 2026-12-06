@@ -1,0 +1,140 @@
+{
+  "id": "englishpod-dialogue-0165",
+  "title": "EnglishPod 165 · Asking For A Loan",
+  "englishTitle": "Asking For A Loan",
+  "category": "beginner",
+  "lesson": 165,
+  "audioUrl": "/englishpod/englishpod-dialogue-0165.mp3",
+  "kind": "dg",
+  "pdfSha256": "d5bbfdb7377db28f7b8881e19eed718ef02c53b4d9335ffbe88418fc622500f7",
+  "duration": 79.595,
+  "content": "EnglishPod.com\nHello, sir.\nMay I help you?\nYes.\nI would like some information for requesting a loan.\nVery well.\nHere are the general terms of our loan policies.\nWe pride ourselves in having the lowest interest rate in the country for personal loans.\nI see.\nSo let me get this straight.\nIf I borrow, let's say, $10,000, how much will I have to pay each month?\nIt depends on how long you take to pay it back.\nIf we lend you $10,000 at an annual interest rate of 10% for 48 months, you would have to pay each month a portion of the loan, which is called the principal, and another small portion of the annual interest rate.\nThis, of course, is considering that you don't default on a payment.\nIt sounds good, but there's just one problem.\nI have a terrible credit score.\nThat is a very serious problem, you see.\nThe bank must assess your personal information, past loans, assets, and any other relevant information such as your credit score in order to approve your loan.\nYou know what?\nI don't really need the money.\nThanks, anyways.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0165-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.26,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0165-002",
+      "text": "Hello, sir.",
+      "startSec": 7.1,
+      "endSec": 8.08
+    },
+    {
+      "id": "englishpod-dialogue-0165-003",
+      "text": "May I help you?",
+      "startSec": 8.28,
+      "endSec": 9.06
+    },
+    {
+      "id": "englishpod-dialogue-0165-004",
+      "text": "Yes.",
+      "startSec": 9.58,
+      "endSec": 10.08
+    },
+    {
+      "id": "englishpod-dialogue-0165-005",
+      "text": "I would like some information for requesting a loan.",
+      "startSec": 10.32,
+      "endSec": 12.9
+    },
+    {
+      "id": "englishpod-dialogue-0165-006",
+      "text": "Very well.",
+      "startSec": 13.46,
+      "endSec": 14.32
+    },
+    {
+      "id": "englishpod-dialogue-0165-007",
+      "text": "Here are the general terms of our loan policies.",
+      "startSec": 14.78,
+      "endSec": 17.5
+    },
+    {
+      "id": "englishpod-dialogue-0165-008",
+      "text": "We pride ourselves in having the lowest interest rate in the country for personal loans.",
+      "startSec": 18.14,
+      "endSec": 22.58
+    },
+    {
+      "id": "englishpod-dialogue-0165-009",
+      "text": "I see.",
+      "startSec": 23.16,
+      "endSec": 23.88
+    },
+    {
+      "id": "englishpod-dialogue-0165-010",
+      "text": "So let me get this straight.",
+      "startSec": 24.32,
+      "endSec": 25.84
+    },
+    {
+      "id": "englishpod-dialogue-0165-011",
+      "text": "If I borrow, let's say, $10,000, how much will I have to pay each month?",
+      "startSec": 25.84,
+      "endSec": 31.28
+    },
+    {
+      "id": "englishpod-dialogue-0165-012",
+      "text": "It depends on how long you take to pay it back.",
+      "startSec": 31.78,
+      "endSec": 34.44
+    },
+    {
+      "id": "englishpod-dialogue-0165-013",
+      "text": "If we lend you $10,000 at an annual interest rate of 10% for 48 months, you would have to pay each month a portion of the loan, which is called the principal, and another small portion of the annual interest rate.",
+      "startSec": 35.08,
+      "endSec": 48.82
+    },
+    {
+      "id": "englishpod-dialogue-0165-014",
+      "text": "This, of course, is considering that you don't default on a payment.",
+      "startSec": 49.46,
+      "endSec": 52.58
+    },
+    {
+      "id": "englishpod-dialogue-0165-015",
+      "text": "It sounds good, but there's just one problem.",
+      "startSec": 52.58,
+      "endSec": 56.44
+    },
+    {
+      "id": "englishpod-dialogue-0165-016",
+      "text": "I have a terrible credit score.",
+      "startSec": 57.04,
+      "endSec": 58.8
+    },
+    {
+      "id": "englishpod-dialogue-0165-017",
+      "text": "That is a very serious problem, you see.",
+      "startSec": 59.36,
+      "endSec": 61.4
+    },
+    {
+      "id": "englishpod-dialogue-0165-018",
+      "text": "The bank must assess your personal information, past loans, assets, and any other relevant information such as your credit score in order to approve your loan.",
+      "startSec": 61.86,
+      "endSec": 71.2
+    },
+    {
+      "id": "englishpod-dialogue-0165-019",
+      "text": "You know what?",
+      "startSec": 71.58,
+      "endSec": 72.32
+    },
+    {
+      "id": "englishpod-dialogue-0165-020",
+      "text": "I don't really need the money.",
+      "startSec": 72.82,
+      "endSec": 74.26
+    },
+    {
+      "id": "englishpod-dialogue-0165-021",
+      "text": "Thanks, anyways.",
+      "startSec": 74.64,
+      "endSec": 75.16
+    }
+  ]
+}

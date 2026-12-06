@@ -1,0 +1,194 @@
+{
+  "id": "englishpod-dialogue-0120",
+  "title": "EnglishPod 120 · Boxing",
+  "englishTitle": "Boxing",
+  "category": "beginner",
+  "lesson": 120,
+  "audioUrl": "/englishpod/englishpod-dialogue-0120.mp3",
+  "kind": "dg",
+  "pdfSha256": "dd589a26db069e8a25d5c660eb854519565a52dc228646891f84ef88f88e4508",
+  "duration": 133.303,
+  "content": "EnglishPod.com Welcome\nback boxing fans!\nMy name is Rick Fields and here with me is the man with the iron jaw, Bob Copeland.\nThank you, Rick!\nWe're coming to you live from Las Vegas.\nWe're in the beautiful MGM Grand Hotel and Casino, where the World Heavyweight Championship is about to get underway.\nThat's right, Bob.\nWe're about to witness the legendary Italian stallion himself, Rocky Balboa.\nSquare off against his lifetime rival, Apollo Creed.\nThis will be a gruesome match for sure.\nBoth fighters are in the ring, and we are about to begin.\nIn the blue corner, winging at 220 pounds,\nthe former heavyweight champion of the world, the master of disaster, the one and only Apollo Creed.\nIn the red corner.\nWeighing 218 pounds, and with a record of 47 wins and 37 knockouts, the undefeated, undisputed heavyweight champion of the world, the Italian stallion, Rocky Balboa!\nThere's the bell, and this fight is underway.\nApollo quickly attacks Rocky with quick, strong jabs.\nRocky dodges successfully, and counterattacks with a strong right hook.\nApollo is cut!\nRocky landed a strong blow to his right eyebrow and cut him.\nThis is his chance.\nRocky quickly throws a left, right, another left.\nApollo is getting pounded.\nApollo recovers with a powerful haymaker and catches Rocky off guard.\nHe's down!\nThe rep starts to count!\nOne, two,\nthree,\nfour.\nEnglishPod.com",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0120-001",
+      "text": "EnglishPod.com Welcome",
+      "startSec": 1.24,
+      "endSec": 3.62
+    },
+    {
+      "id": "englishpod-dialogue-0120-002",
+      "text": "back boxing fans!",
+      "startSec": 7.01,
+      "endSec": 8.21
+    },
+    {
+      "id": "englishpod-dialogue-0120-003",
+      "text": "My name is Rick Fields and here with me is the man with the iron jaw, Bob Copeland.",
+      "startSec": 8.29,
+      "endSec": 12.43
+    },
+    {
+      "id": "englishpod-dialogue-0120-004",
+      "text": "Thank you, Rick!",
+      "startSec": 12.87,
+      "endSec": 13.95
+    },
+    {
+      "id": "englishpod-dialogue-0120-005",
+      "text": "We're coming to you live from Las Vegas.",
+      "startSec": 14.19,
+      "endSec": 16.15
+    },
+    {
+      "id": "englishpod-dialogue-0120-006",
+      "text": "We're in the beautiful MGM Grand Hotel and Casino, where the World Heavyweight Championship is about to get underway.",
+      "startSec": 16.35,
+      "endSec": 24.59
+    },
+    {
+      "id": "englishpod-dialogue-0120-007",
+      "text": "That's right, Bob.",
+      "startSec": 24.87,
+      "endSec": 26.11
+    },
+    {
+      "id": "englishpod-dialogue-0120-008",
+      "text": "We're about to witness the legendary Italian stallion himself, Rocky Balboa.",
+      "startSec": 26.43,
+      "endSec": 31.39
+    },
+    {
+      "id": "englishpod-dialogue-0120-009",
+      "text": "Square off against his lifetime rival, Apollo Creed.",
+      "startSec": 31.51,
+      "endSec": 35.23
+    },
+    {
+      "id": "englishpod-dialogue-0120-010",
+      "text": "This will be a gruesome match for sure.",
+      "startSec": 35.61,
+      "endSec": 37.77
+    },
+    {
+      "id": "englishpod-dialogue-0120-011",
+      "text": "Both fighters are in the ring, and we are about to begin.",
+      "startSec": 38.09,
+      "endSec": 41.93
+    },
+    {
+      "id": "englishpod-dialogue-0120-012",
+      "text": "In the blue corner, winging at 220 pounds,",
+      "startSec": 43.76,
+      "endSec": 48.7
+    },
+    {
+      "id": "englishpod-dialogue-0120-013",
+      "text": "the former heavyweight champion of the world, the master of disaster, the one and only Apollo Creed.",
+      "startSec": 49.24,
+      "endSec": 58.7
+    },
+    {
+      "id": "englishpod-dialogue-0120-014",
+      "text": "In the red corner.",
+      "startSec": 61.28,
+      "endSec": 62.76
+    },
+    {
+      "id": "englishpod-dialogue-0120-015",
+      "text": "Weighing 218 pounds, and with a record of 47 wins and 37 knockouts, the undefeated, undisputed heavyweight champion of the world, the Italian stallion, Rocky Balboa!",
+      "startSec": 63.0,
+      "endSec": 80.06
+    },
+    {
+      "id": "englishpod-dialogue-0120-016",
+      "text": "There's the bell, and this fight is underway.",
+      "startSec": 84.12,
+      "endSec": 87.0
+    },
+    {
+      "id": "englishpod-dialogue-0120-017",
+      "text": "Apollo quickly attacks Rocky with quick, strong jabs.",
+      "startSec": 87.6,
+      "endSec": 90.0
+    },
+    {
+      "id": "englishpod-dialogue-0120-018",
+      "text": "Rocky dodges successfully, and counterattacks with a strong right hook.",
+      "startSec": 90.34,
+      "endSec": 94.04
+    },
+    {
+      "id": "englishpod-dialogue-0120-019",
+      "text": "Apollo is cut!",
+      "startSec": 94.32,
+      "endSec": 95.42
+    },
+    {
+      "id": "englishpod-dialogue-0120-020",
+      "text": "Rocky landed a strong blow to his right eyebrow and cut him.",
+      "startSec": 95.78,
+      "endSec": 100.02
+    },
+    {
+      "id": "englishpod-dialogue-0120-021",
+      "text": "This is his chance.",
+      "startSec": 100.72,
+      "endSec": 101.76
+    },
+    {
+      "id": "englishpod-dialogue-0120-022",
+      "text": "Rocky quickly throws a left, right, another left.",
+      "startSec": 102.18,
+      "endSec": 105.84
+    },
+    {
+      "id": "englishpod-dialogue-0120-023",
+      "text": "Apollo is getting pounded.",
+      "startSec": 106.16,
+      "endSec": 108.02
+    },
+    {
+      "id": "englishpod-dialogue-0120-024",
+      "text": "Apollo recovers with a powerful haymaker and catches Rocky off guard.",
+      "startSec": 108.44,
+      "endSec": 113.1
+    },
+    {
+      "id": "englishpod-dialogue-0120-025",
+      "text": "He's down!",
+      "startSec": 113.38,
+      "endSec": 114.12
+    },
+    {
+      "id": "englishpod-dialogue-0120-026",
+      "text": "The rep starts to count!",
+      "startSec": 114.5,
+      "endSec": 115.96
+    },
+    {
+      "id": "englishpod-dialogue-0120-027",
+      "text": "One, two,",
+      "startSec": 117.26,
+      "endSec": 119.46
+    },
+    {
+      "id": "englishpod-dialogue-0120-028",
+      "text": "three,",
+      "startSec": 120.52,
+      "endSec": 121.46
+    },
+    {
+      "id": "englishpod-dialogue-0120-029",
+      "text": "four.",
+      "startSec": 122.62,
+      "endSec": 123.18
+    },
+    {
+      "id": "englishpod-dialogue-0120-030",
+      "text": "EnglishPod.com",
+      "startSec": 129.71,
+      "endSec": 131.25
+    }
+  ]
+}

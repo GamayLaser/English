@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0146",
+  "title": "EnglishPod 146 · Animal Rights",
+  "englishTitle": "Animal Rights",
+  "category": "beginner",
+  "lesson": 146,
+  "audioUrl": "/englishpod/englishpod-dialogue-0146.mp3",
+  "kind": "dg",
+  "pdfSha256": "eadd83b34882cad5a61293d9394c93f56610faa805fa813c5ef70bb7eb8aa180",
+  "duration": 68.624,
+  "content": "EnglishPod.com.\nYou should have seen the TV show that was on last night.\nThe topic it covered was really interesting.\nAnimal rights.\nDo you really believe in that?\nIf they're gonna focus on something, they should do it on civil rights.\nYes, but we can't deny that animals are vulnerable, defenseless, and are completely at the mercy of human beings.\nI understand your point, but we continue to have transgressions against human rights.\nIf so much attention weren't devoted to the topic of animals, We would then concentrate more on saving a human being instead of protecting a koala.\nYou can't compare apples and oranges.\nI believe that both topics are important and that we can't ignore them.\nThe mistreatment of animals can cause a great environmental imbalance.\nI believe that governments should prohibit activities like poaching.\nWell, you are right on that point.\nThis is the reason that I don't buy leather and I try to buy synthetic products.\nAt least you're doing your part.\nMy contribution is to have a pet in the house that I treat like a member of the family.\nAs long as you don't treat it better than your wife, it's fine.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0146-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0146-002",
+      "text": "You should have seen the TV show that was on last night.",
+      "startSec": 6.52,
+      "endSec": 9.46
+    },
+    {
+      "id": "englishpod-dialogue-0146-003",
+      "text": "The topic it covered was really interesting.",
+      "startSec": 9.66,
+      "endSec": 11.7
+    },
+    {
+      "id": "englishpod-dialogue-0146-004",
+      "text": "Animal rights.",
+      "startSec": 12.06,
+      "endSec": 12.76
+    },
+    {
+      "id": "englishpod-dialogue-0146-005",
+      "text": "Do you really believe in that?",
+      "startSec": 13.04,
+      "endSec": 14.5
+    },
+    {
+      "id": "englishpod-dialogue-0146-006",
+      "text": "If they're gonna focus on something, they should do it on civil rights.",
+      "startSec": 15.02,
+      "endSec": 18.1
+    },
+    {
+      "id": "englishpod-dialogue-0146-007",
+      "text": "Yes, but we can't deny that animals are vulnerable, defenseless, and are completely at the mercy of human beings.",
+      "startSec": 18.6,
+      "endSec": 24.82
+    },
+    {
+      "id": "englishpod-dialogue-0146-008",
+      "text": "I understand your point, but we continue to have transgressions against human rights.",
+      "startSec": 25.02,
+      "endSec": 29.16
+    },
+    {
+      "id": "englishpod-dialogue-0146-009",
+      "text": "If so much attention weren't devoted to the topic of animals, We would then concentrate more on saving a human being instead of protecting a koala.",
+      "startSec": 29.34,
+      "endSec": 36.87
+    },
+    {
+      "id": "englishpod-dialogue-0146-010",
+      "text": "You can't compare apples and oranges.",
+      "startSec": 37.37,
+      "endSec": 39.23
+    },
+    {
+      "id": "englishpod-dialogue-0146-011",
+      "text": "I believe that both topics are important and that we can't ignore them.",
+      "startSec": 39.55,
+      "endSec": 42.69
+    },
+    {
+      "id": "englishpod-dialogue-0146-012",
+      "text": "The mistreatment of animals can cause a great environmental imbalance.",
+      "startSec": 43.11,
+      "endSec": 46.01
+    },
+    {
+      "id": "englishpod-dialogue-0146-013",
+      "text": "I believe that governments should prohibit activities like poaching.",
+      "startSec": 46.73,
+      "endSec": 49.79
+    },
+    {
+      "id": "englishpod-dialogue-0146-014",
+      "text": "Well, you are right on that point.",
+      "startSec": 50.09,
+      "endSec": 52.13
+    },
+    {
+      "id": "englishpod-dialogue-0146-015",
+      "text": "This is the reason that I don't buy leather and I try to buy synthetic products.",
+      "startSec": 52.43,
+      "endSec": 56.15
+    },
+    {
+      "id": "englishpod-dialogue-0146-016",
+      "text": "At least you're doing your part.",
+      "startSec": 56.59,
+      "endSec": 57.97
+    },
+    {
+      "id": "englishpod-dialogue-0146-017",
+      "text": "My contribution is to have a pet in the house that I treat like a member of the family.",
+      "startSec": 58.31,
+      "endSec": 62.09
+    },
+    {
+      "id": "englishpod-dialogue-0146-018",
+      "text": "As long as you don't treat it better than your wife, it's fine.",
+      "startSec": 62.25,
+      "endSec": 64.83
+    }
+  ]
+}

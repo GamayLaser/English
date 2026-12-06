@@ -1,0 +1,188 @@
+{
+  "id": "englishpod-dialogue-0139",
+  "title": "EnglishPod 139 · Playing Chess",
+  "englishTitle": "Playing Chess",
+  "category": "beginner",
+  "lesson": 139,
+  "audioUrl": "/englishpod/englishpod-dialogue-0139.mp3",
+  "kind": "dg",
+  "pdfSha256": "039e6ac1abc20ebcb276c1f4d325bce202d75d20df1ab4dde2faa63647a2e784",
+  "duration": 77.662,
+  "content": "EnglishPod.com\nBobby, come here.\nLook what I got here.\nWhat is that?\nA chess board.\nDaddy's gonna teach you how to play.\nCool!\nOkay, each player gets 16 pieces.\nYou can be the white ones and I'll play with the black pieces.\nNow in the front, you set up the pawns.\nThose are the least viable pieces, and can only move one space forward.\nWhen you're about to capture another piece, it can move one space diagonally.\nWhat about all these other pieces?\nSee this one?\nIt looks like a tower.\nIt's called the Rook.\nThe one with the tall hat is called the Bishop.\nSee this little horsey?\nThis is called the Knight.\nIt's a very important piece, so it's best not to let your opponent capture it.\nAnd these two?\nThey are husband and wife.\nThat's right.\nThat's the queen and that's the king.\nIf the other player captures your king, he will say, Checkmate, and the game is over.\nDoesn't this sound fun?\nNah.\nThis sounds boring.\nI'm gonna go play killer zombies on my PlayStation.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0139-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.14,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0139-002",
+      "text": "Bobby, come here.",
+      "startSec": 5.74,
+      "endSec": 7.32
+    },
+    {
+      "id": "englishpod-dialogue-0139-003",
+      "text": "Look what I got here.",
+      "startSec": 7.62,
+      "endSec": 8.58
+    },
+    {
+      "id": "englishpod-dialogue-0139-004",
+      "text": "What is that?",
+      "startSec": 9.34,
+      "endSec": 10.44
+    },
+    {
+      "id": "englishpod-dialogue-0139-005",
+      "text": "A chess board.",
+      "startSec": 11.04,
+      "endSec": 11.9
+    },
+    {
+      "id": "englishpod-dialogue-0139-006",
+      "text": "Daddy's gonna teach you how to play.",
+      "startSec": 12.42,
+      "endSec": 14.02
+    },
+    {
+      "id": "englishpod-dialogue-0139-007",
+      "text": "Cool!",
+      "startSec": 14.38,
+      "endSec": 14.88
+    },
+    {
+      "id": "englishpod-dialogue-0139-008",
+      "text": "Okay, each player gets 16 pieces.",
+      "startSec": 15.68,
+      "endSec": 19.3
+    },
+    {
+      "id": "englishpod-dialogue-0139-009",
+      "text": "You can be the white ones and I'll play with the black pieces.",
+      "startSec": 19.86,
+      "endSec": 22.78
+    },
+    {
+      "id": "englishpod-dialogue-0139-010",
+      "text": "Now in the front, you set up the pawns.",
+      "startSec": 23.3,
+      "endSec": 26.52
+    },
+    {
+      "id": "englishpod-dialogue-0139-011",
+      "text": "Those are the least viable pieces, and can only move one space forward.",
+      "startSec": 26.52,
+      "endSec": 31.42
+    },
+    {
+      "id": "englishpod-dialogue-0139-012",
+      "text": "When you're about to capture another piece, it can move one space diagonally.",
+      "startSec": 32.1,
+      "endSec": 36.94
+    },
+    {
+      "id": "englishpod-dialogue-0139-013",
+      "text": "What about all these other pieces?",
+      "startSec": 37.42,
+      "endSec": 38.9
+    },
+    {
+      "id": "englishpod-dialogue-0139-014",
+      "text": "See this one?",
+      "startSec": 39.8,
+      "endSec": 40.78
+    },
+    {
+      "id": "englishpod-dialogue-0139-015",
+      "text": "It looks like a tower.",
+      "startSec": 40.92,
+      "endSec": 41.84
+    },
+    {
+      "id": "englishpod-dialogue-0139-016",
+      "text": "It's called the Rook.",
+      "startSec": 42.36,
+      "endSec": 43.26
+    },
+    {
+      "id": "englishpod-dialogue-0139-017",
+      "text": "The one with the tall hat is called the Bishop.",
+      "startSec": 43.6,
+      "endSec": 46.18
+    },
+    {
+      "id": "englishpod-dialogue-0139-018",
+      "text": "See this little horsey?",
+      "startSec": 46.82,
+      "endSec": 48.36
+    },
+    {
+      "id": "englishpod-dialogue-0139-019",
+      "text": "This is called the Knight.",
+      "startSec": 48.82,
+      "endSec": 50.0
+    },
+    {
+      "id": "englishpod-dialogue-0139-020",
+      "text": "It's a very important piece, so it's best not to let your opponent capture it.",
+      "startSec": 50.54,
+      "endSec": 55.28
+    },
+    {
+      "id": "englishpod-dialogue-0139-021",
+      "text": "And these two?",
+      "startSec": 55.28,
+      "endSec": 56.46
+    },
+    {
+      "id": "englishpod-dialogue-0139-022",
+      "text": "They are husband and wife.",
+      "startSec": 56.8,
+      "endSec": 58.1
+    },
+    {
+      "id": "englishpod-dialogue-0139-023",
+      "text": "That's right.",
+      "startSec": 58.56,
+      "endSec": 59.42
+    },
+    {
+      "id": "englishpod-dialogue-0139-024",
+      "text": "That's the queen and that's the king.",
+      "startSec": 59.9,
+      "endSec": 61.72
+    },
+    {
+      "id": "englishpod-dialogue-0139-025",
+      "text": "If the other player captures your king, he will say, Checkmate, and the game is over.",
+      "startSec": 61.98,
+      "endSec": 67.0
+    },
+    {
+      "id": "englishpod-dialogue-0139-026",
+      "text": "Doesn't this sound fun?",
+      "startSec": 67.52,
+      "endSec": 68.7
+    },
+    {
+      "id": "englishpod-dialogue-0139-027",
+      "text": "Nah.",
+      "startSec": 69.36,
+      "endSec": 69.82
+    },
+    {
+      "id": "englishpod-dialogue-0139-028",
+      "text": "This sounds boring.",
+      "startSec": 70.28,
+      "endSec": 71.42
+    },
+    {
+      "id": "englishpod-dialogue-0139-029",
+      "text": "I'm gonna go play killer zombies on my PlayStation.",
+      "startSec": 72.06,
+      "endSec": 74.28
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "englishpod-dialogue-0054",
+  "title": "EnglishPod 054 · I’m Sorry I Love Y ou V",
+  "englishTitle": "I’m Sorry I Love Y ou V",
+  "category": "intermediate",
+  "lesson": 54,
+  "audioUrl": "/englishpod/englishpod-dialogue-0054.mp3",
+  "kind": "dg",
+  "pdfSha256": "49cb7596420f5245f27956d42c694f4b7e585e2031830919fe83a4b3fa365854",
+  "duration": 113.162,
+  "content": "EnglishPod.com\nIt's pretty intense.\nOh honey, I'm glad you're okay, but I have some exciting news.\nI think I'm pregnant.\nReally?\nWow, that's amazing!\nThis is great news!\nI've always wanted to be a father.\nWe'll go to the doctor first thing in the morning.\nWe have your test results back, and indeed, you are pregnant.\nLet's see here.\nEverything seems to be in order.\nYour approximate due date is October 27th, 2009, so that means the baby was conceived on February 3rd, 2009.\nAre you sure?\nAre these things accurate?\nWell, yes, sir.\nThey are.\nWhat's wrong?\nWhy are you asking these questions?\nThis baby isn't mine.\nI was away the first week of February at a training seminar.\nI...\nI...\nNo.\nIt can't be.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0054-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.0,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0054-002",
+      "text": "It's pretty intense.",
+      "startSec": 30.12,
+      "endSec": 31.12
+    },
+    {
+      "id": "englishpod-dialogue-0054-003",
+      "text": "Oh honey, I'm glad you're okay, but I have some exciting news.",
+      "startSec": 31.56,
+      "endSec": 35.9
+    },
+    {
+      "id": "englishpod-dialogue-0054-004",
+      "text": "I think I'm pregnant.",
+      "startSec": 37.78,
+      "endSec": 39.2
+    },
+    {
+      "id": "englishpod-dialogue-0054-005",
+      "text": "Really?",
+      "startSec": 39.92,
+      "endSec": 40.48
+    },
+    {
+      "id": "englishpod-dialogue-0054-006",
+      "text": "Wow, that's amazing!",
+      "startSec": 41.5,
+      "endSec": 42.72
+    },
+    {
+      "id": "englishpod-dialogue-0054-007",
+      "text": "This is great news!",
+      "startSec": 42.84,
+      "endSec": 43.76
+    },
+    {
+      "id": "englishpod-dialogue-0054-008",
+      "text": "I've always wanted to be a father.",
+      "startSec": 44.34,
+      "endSec": 45.68
+    },
+    {
+      "id": "englishpod-dialogue-0054-009",
+      "text": "We'll go to the doctor first thing in the morning.",
+      "startSec": 46.26,
+      "endSec": 47.98
+    },
+    {
+      "id": "englishpod-dialogue-0054-010",
+      "text": "We have your test results back, and indeed, you are pregnant.",
+      "startSec": 63.76,
+      "endSec": 67.62
+    },
+    {
+      "id": "englishpod-dialogue-0054-011",
+      "text": "Let's see here.",
+      "startSec": 68.06,
+      "endSec": 68.96
+    },
+    {
+      "id": "englishpod-dialogue-0054-012",
+      "text": "Everything seems to be in order.",
+      "startSec": 69.18,
+      "endSec": 70.36
+    },
+    {
+      "id": "englishpod-dialogue-0054-013",
+      "text": "Your approximate due date is October 27th, 2009, so that means the baby was conceived on February 3rd, 2009.",
+      "startSec": 70.74,
+      "endSec": 78.56
+    },
+    {
+      "id": "englishpod-dialogue-0054-014",
+      "text": "Are you sure?",
+      "startSec": 80.97,
+      "endSec": 81.8
+    },
+    {
+      "id": "englishpod-dialogue-0054-015",
+      "text": "Are these things accurate?",
+      "startSec": 82.2,
+      "endSec": 83.68
+    },
+    {
+      "id": "englishpod-dialogue-0054-016",
+      "text": "Well, yes, sir.",
+      "startSec": 84.26,
+      "endSec": 85.1
+    },
+    {
+      "id": "englishpod-dialogue-0054-017",
+      "text": "They are.",
+      "startSec": 85.22,
+      "endSec": 85.64
+    },
+    {
+      "id": "englishpod-dialogue-0054-018",
+      "text": "What's wrong?",
+      "startSec": 85.96,
+      "endSec": 86.86
+    },
+    {
+      "id": "englishpod-dialogue-0054-019",
+      "text": "Why are you asking these questions?",
+      "startSec": 86.86,
+      "endSec": 89.38
+    },
+    {
+      "id": "englishpod-dialogue-0054-020",
+      "text": "This baby isn't mine.",
+      "startSec": 92.1,
+      "endSec": 93.54
+    },
+    {
+      "id": "englishpod-dialogue-0054-021",
+      "text": "I was away the first week of February at a training seminar.",
+      "startSec": 94.0,
+      "endSec": 97.1
+    },
+    {
+      "id": "englishpod-dialogue-0054-022",
+      "text": "I...",
+      "startSec": 97.62,
+      "endSec": 98.3
+    },
+    {
+      "id": "englishpod-dialogue-0054-023",
+      "text": "I...",
+      "startSec": 98.3,
+      "endSec": 98.9
+    },
+    {
+      "id": "englishpod-dialogue-0054-024",
+      "text": "No.",
+      "startSec": 99.48,
+      "endSec": 100.1
+    },
+    {
+      "id": "englishpod-dialogue-0054-025",
+      "text": "It can't be.",
+      "startSec": 100.86,
+      "endSec": 102.26
+    }
+  ]
+}

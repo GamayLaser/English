@@ -1,71 +1,67 @@
 1
-00:00:01,120 --> 00:00:10,740
-EnglishPod.com Good evening.
+00:00:00,680 --> 00:00:02,560
+EnglishPod.com
 
 2
-00:00:10,960 --> 00:00:11,920
-My name is Fabio.
+00:00:09,980 --> 00:00:12,120
+Good evening, my name is Fabio.
 
 3
-00:00:11,920 --> 00:00:13,400
+00:00:12,120 --> 00:00:13,460
 I'll be your waiter for tonight.
 
 4
-00:00:13,400 --> 00:00:14,620
+00:00:13,460 --> 00:00:14,620
 May I take your order?
 
 5
-00:00:15,420 --> 00:00:16,920
+00:00:15,440 --> 00:00:16,980
 No, I'm still working on it.
 
 6
-00:00:17,180 --> 00:00:18,740
+00:00:17,200 --> 00:00:18,740
 This menu is not even in English.
 
 7
-00:00:19,280 --> 00:00:20,140
+00:00:19,300 --> 00:00:20,200
 What's good here?
 
 8
-00:00:21,300 --> 00:00:22,380
+00:00:21,320 --> 00:00:22,260
 For you, sir.
 
 9
-00:00:22,680 --> 00:00:25,380
-I would recommend spaghetti and meatballs.
+00:00:22,260 --> 00:00:27,860
+I would recommend spaghetti and meatballs Does it come with coke and fries?
 
 10
-00:00:26,020 --> 00:00:27,780
-Does it come with coke and fries?
+00:00:28,980 --> 00:00:34,660
+It comes with either soup or salad and a complimentary glass of wine, sir
 
 11
-00:00:28,960 --> 00:00:34,660
-It comes with either soup or salad and a complimentary glass of wine, sir.
-
-12
-00:00:36,580 --> 00:00:40,400
+00:00:36,600 --> 00:00:40,400
 I'll go with the spaghetti and meatballs, salad and the wine.
 
-13
-00:00:40,960 --> 00:00:42,400
+12
+00:00:40,980 --> 00:00:42,400
 Excellent choice.
 
-14
-00:00:42,720 --> 00:00:45,020
+13
+00:00:42,740 --> 00:00:45,020
 Your order will be ready soon.
 
-15
-00:00:45,560 --> 00:00:46,920
+14
+00:00:45,580 --> 00:00:47,040
 How soon is soon?
 
-16
-00:00:47,880 --> 00:00:48,840
+15
+00:00:47,900 --> 00:00:48,840
 20 minutes?
 
-17
-00:00:49,720 --> 00:00:50,320
+16
+00:00:49,740 --> 00:00:50,320
 You know what?
 
-18
-00:00:50,420 --> 00:00:52,340
+17
+00:00:50,440 --> 00:00:52,340
 I'll just go grab a burger across the street.

@@ -1,0 +1,206 @@
+{
+  "id": "englishpod-dialogue-0148",
+  "title": "EnglishPod 148 · Paranoid",
+  "englishTitle": "Paranoid",
+  "category": "beginner",
+  "lesson": 148,
+  "audioUrl": "/englishpod/englishpod-dialogue-0148.mp3",
+  "kind": "dg",
+  "pdfSha256": "e0d40d82547a47e738f368d856e90d4977029fe0634f04c6e54d3ad3fb3a80b7",
+  "duration": 93.179,
+  "content": "EnglishPod.com\nVan.\nVan.\nDude.\nYou have to come over to my house right now.\nIs everything okay?\nJust get over here.\nCome in.\nQuickly.\nSo, since when is your house a bank?\nWhat do you mean?\nI mean, what's up with the four locks and iron bars on your windows?\nSecurity, Dan!\nSecurity!\nYou can never be too safe, you know.\nA lot of sickos out there.\nJust the other day, they caught that heaping tom, red-handed, had a high-power telescope and binoculars by his window.\nWhat's the matter with you?\nWhy are you acting all paranoid?\nParanoid?\nI'm not paranoid!\nI'm cautious!\nYou see, Dan, we have to be on guard at all times.\nPeople just invade your privacy as if they knew you.\nTelemarketers, solicitors, even your bank.\nThey have way too much information.\nI like to keep everything on a need-to-know basis.\nOkay.\nWell, what did you want to see me about?\nYou're being watched!\nBe careful, Ben.\nBe careful.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0148-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.66
+    },
+    {
+      "id": "englishpod-dialogue-0148-002",
+      "text": "Van.",
+      "startSec": 5.74,
+      "endSec": 6.9
+    },
+    {
+      "id": "englishpod-dialogue-0148-003",
+      "text": "Van.",
+      "startSec": 7.61,
+      "endSec": 8.11
+    },
+    {
+      "id": "englishpod-dialogue-0148-004",
+      "text": "Dude.",
+      "startSec": 8.87,
+      "endSec": 9.37
+    },
+    {
+      "id": "englishpod-dialogue-0148-005",
+      "text": "You have to come over to my house right now.",
+      "startSec": 10.06,
+      "endSec": 12.58
+    },
+    {
+      "id": "englishpod-dialogue-0148-006",
+      "text": "Is everything okay?",
+      "startSec": 12.7,
+      "endSec": 14.32
+    },
+    {
+      "id": "englishpod-dialogue-0148-007",
+      "text": "Just get over here.",
+      "startSec": 14.66,
+      "endSec": 15.88
+    },
+    {
+      "id": "englishpod-dialogue-0148-008",
+      "text": "Come in.",
+      "startSec": 23.63,
+      "endSec": 24.53
+    },
+    {
+      "id": "englishpod-dialogue-0148-009",
+      "text": "Quickly.",
+      "startSec": 25.02,
+      "endSec": 25.8
+    },
+    {
+      "id": "englishpod-dialogue-0148-010",
+      "text": "So, since when is your house a bank?",
+      "startSec": 26.96,
+      "endSec": 29.92
+    },
+    {
+      "id": "englishpod-dialogue-0148-011",
+      "text": "What do you mean?",
+      "startSec": 30.28,
+      "endSec": 31.42
+    },
+    {
+      "id": "englishpod-dialogue-0148-012",
+      "text": "I mean, what's up with the four locks and iron bars on your windows?",
+      "startSec": 32.04,
+      "endSec": 35.72
+    },
+    {
+      "id": "englishpod-dialogue-0148-013",
+      "text": "Security, Dan!",
+      "startSec": 35.9,
+      "endSec": 36.92
+    },
+    {
+      "id": "englishpod-dialogue-0148-014",
+      "text": "Security!",
+      "startSec": 37.1,
+      "endSec": 37.56
+    },
+    {
+      "id": "englishpod-dialogue-0148-015",
+      "text": "You can never be too safe, you know.",
+      "startSec": 38.18,
+      "endSec": 40.08
+    },
+    {
+      "id": "englishpod-dialogue-0148-016",
+      "text": "A lot of sickos out there.",
+      "startSec": 40.28,
+      "endSec": 42.12
+    },
+    {
+      "id": "englishpod-dialogue-0148-017",
+      "text": "Just the other day, they caught that heaping tom, red-handed, had a high-power telescope and binoculars by his window.",
+      "startSec": 42.62,
+      "endSec": 50.48
+    },
+    {
+      "id": "englishpod-dialogue-0148-018",
+      "text": "What's the matter with you?",
+      "startSec": 51.2,
+      "endSec": 52.56
+    },
+    {
+      "id": "englishpod-dialogue-0148-019",
+      "text": "Why are you acting all paranoid?",
+      "startSec": 52.96,
+      "endSec": 54.44
+    },
+    {
+      "id": "englishpod-dialogue-0148-020",
+      "text": "Paranoid?",
+      "startSec": 55.21,
+      "endSec": 55.97
+    },
+    {
+      "id": "englishpod-dialogue-0148-021",
+      "text": "I'm not paranoid!",
+      "startSec": 56.33,
+      "endSec": 57.45
+    },
+    {
+      "id": "englishpod-dialogue-0148-022",
+      "text": "I'm cautious!",
+      "startSec": 57.71,
+      "endSec": 58.47
+    },
+    {
+      "id": "englishpod-dialogue-0148-023",
+      "text": "You see, Dan, we have to be on guard at all times.",
+      "startSec": 59.15,
+      "endSec": 62.33
+    },
+    {
+      "id": "englishpod-dialogue-0148-024",
+      "text": "People just invade your privacy as if they knew you.",
+      "startSec": 62.93,
+      "endSec": 66.05
+    },
+    {
+      "id": "englishpod-dialogue-0148-025",
+      "text": "Telemarketers, solicitors, even your bank.",
+      "startSec": 66.75,
+      "endSec": 69.67
+    },
+    {
+      "id": "englishpod-dialogue-0148-026",
+      "text": "They have way too much information.",
+      "startSec": 69.98,
+      "endSec": 72.62
+    },
+    {
+      "id": "englishpod-dialogue-0148-027",
+      "text": "I like to keep everything on a need-to-know basis.",
+      "startSec": 73.12,
+      "endSec": 76.8
+    },
+    {
+      "id": "englishpod-dialogue-0148-028",
+      "text": "Okay.",
+      "startSec": 77.44,
+      "endSec": 78.18
+    },
+    {
+      "id": "englishpod-dialogue-0148-029",
+      "text": "Well, what did you want to see me about?",
+      "startSec": 78.62,
+      "endSec": 80.66
+    },
+    {
+      "id": "englishpod-dialogue-0148-030",
+      "text": "You're being watched!",
+      "startSec": 80.84,
+      "endSec": 81.96
+    },
+    {
+      "id": "englishpod-dialogue-0148-031",
+      "text": "Be careful, Ben.",
+      "startSec": 82.42,
+      "endSec": 83.22
+    },
+    {
+      "id": "englishpod-dialogue-0148-032",
+      "text": "Be careful.",
+      "startSec": 83.95,
+      "endSec": 84.61
+    }
+  ]
+}

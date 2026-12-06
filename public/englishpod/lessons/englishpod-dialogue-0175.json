@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0175",
+  "title": "EnglishPod 175 · New Years Resolution",
+  "englishTitle": "New Years Resolution",
+  "category": "beginner",
+  "lesson": 175,
+  "audioUrl": "/englishpod/englishpod-dialogue-0175.mp3",
+  "kind": "dg",
+  "pdfSha256": "66ff3d36389485b8460e2bc95f5901aecd46bed6c695478e4040e0a36f2221c0",
+  "duration": 66.638,
+  "content": "EnglishPod.com\nDid you read this?\nIt says that the number one New Year resolution people make is to spend more time with friends and family.\nWhy would that be funny?\nWell, think about it.\nWe're a society that is always on the go.\nNot because we have to, but because we want to.\nWhy?\nWe work hard and spend less time at home because we're trying to provide for our family with goods and services that are usually unnecessary.\nI don't agree, but anyways, I think you should start thinking of a New Year's resolution yourself.\nWhat's the point?\nWe always make New Year's resolutions, and by February, we will have forgotten about them.\nIt's pointless.\nWell maybe then you should resolve to stick into your goals and objectives.\nWhat about you?\nYour gym bag is gathering dust, and you still have brand new running shoes that are yet to be jogged in.\nWell, I would go if you kept your promise of going to the gym with me every day.\nYeah, yeah, whatever.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0175-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.34,
+      "endSec": 2.54
+    },
+    {
+      "id": "englishpod-dialogue-0175-002",
+      "text": "Did you read this?",
+      "startSec": 6.89,
+      "endSec": 9.61
+    },
+    {
+      "id": "englishpod-dialogue-0175-003",
+      "text": "It says that the number one New Year resolution people make is to spend more time with friends and family.",
+      "startSec": 10.11,
+      "endSec": 16.27
+    },
+    {
+      "id": "englishpod-dialogue-0175-004",
+      "text": "Why would that be funny?",
+      "startSec": 16.43,
+      "endSec": 17.55
+    },
+    {
+      "id": "englishpod-dialogue-0175-005",
+      "text": "Well, think about it.",
+      "startSec": 17.85,
+      "endSec": 18.95
+    },
+    {
+      "id": "englishpod-dialogue-0175-006",
+      "text": "We're a society that is always on the go.",
+      "startSec": 19.17,
+      "endSec": 21.61
+    },
+    {
+      "id": "englishpod-dialogue-0175-007",
+      "text": "Not because we have to, but because we want to.",
+      "startSec": 21.85,
+      "endSec": 24.33
+    },
+    {
+      "id": "englishpod-dialogue-0175-008",
+      "text": "Why?",
+      "startSec": 24.47,
+      "endSec": 24.91
+    },
+    {
+      "id": "englishpod-dialogue-0175-009",
+      "text": "We work hard and spend less time at home because we're trying to provide for our family with goods and services that are usually unnecessary.",
+      "startSec": 25.39,
+      "endSec": 32.75
+    },
+    {
+      "id": "englishpod-dialogue-0175-010",
+      "text": "I don't agree, but anyways, I think you should start thinking of a New Year's resolution yourself.",
+      "startSec": 33.18,
+      "endSec": 37.72
+    },
+    {
+      "id": "englishpod-dialogue-0175-011",
+      "text": "What's the point?",
+      "startSec": 37.98,
+      "endSec": 38.88
+    },
+    {
+      "id": "englishpod-dialogue-0175-012",
+      "text": "We always make New Year's resolutions, and by February, we will have forgotten about them.",
+      "startSec": 39.22,
+      "endSec": 43.9
+    },
+    {
+      "id": "englishpod-dialogue-0175-013",
+      "text": "It's pointless.",
+      "startSec": 44.0,
+      "endSec": 44.54
+    },
+    {
+      "id": "englishpod-dialogue-0175-014",
+      "text": "Well maybe then you should resolve to stick into your goals and objectives.",
+      "startSec": 45.1,
+      "endSec": 48.06
+    },
+    {
+      "id": "englishpod-dialogue-0175-015",
+      "text": "What about you?",
+      "startSec": 48.54,
+      "endSec": 49.48
+    },
+    {
+      "id": "englishpod-dialogue-0175-016",
+      "text": "Your gym bag is gathering dust, and you still have brand new running shoes that are yet to be jogged in.",
+      "startSec": 49.9,
+      "endSec": 55.14
+    },
+    {
+      "id": "englishpod-dialogue-0175-017",
+      "text": "Well, I would go if you kept your promise of going to the gym with me every day.",
+      "startSec": 55.44,
+      "endSec": 59.08
+    },
+    {
+      "id": "englishpod-dialogue-0175-018",
+      "text": "Yeah, yeah, whatever.",
+      "startSec": 59.3,
+      "endSec": 60.62
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "englishpod-dialogue-0138",
+  "title": "EnglishPod 138 · Renting A Car",
+  "englishTitle": "Renting A Car",
+  "category": "beginner",
+  "lesson": 138,
+  "audioUrl": "/englishpod/englishpod-dialogue-0138.mp3",
+  "kind": "dg",
+  "pdfSha256": "1653c252a7c62403e1d6804b570a7d3fe380067456792d601c0b701141c5c650",
+  "duration": 72.333,
+  "content": "Hi, I made a reservation for a mid-sized vehicle.\nThe name is Jimmy Fox.\nI'm sorry, we have no mid-size available at the moment.\nI don't understand.\nI made a reservation.\nDo you have my reservation?\nYes, we do.\nUnfortunately, we ran out of cars.\nBut the reservation keeps the car here.\nThat's why you have the reservation.\nI know why we have reservations.\nI don't think you do.\nIf you did, I'd have a car.\nSee, you know how to take the reservation.\nYou just don't know how to hold the reservation, and that's really the most important part of the reservation, the holding.\nAnybody can just take them.\nBut we do have a compact or an SUV, if you'd like.\nFine.\nI'll take the compact.\nAll right.\nWe have a blue Ford Focus for you, Mr. Fox.\nWould you like insurance?\nYeah, you better give me the insurance, because I'm going to beat the hell out of this car.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0138-001",
+      "text": "Hi, I made a reservation for a mid-sized vehicle.",
+      "startSec": 4.9,
+      "endSec": 9.0
+    },
+    {
+      "id": "englishpod-dialogue-0138-002",
+      "text": "The name is Jimmy Fox.",
+      "startSec": 9.26,
+      "endSec": 10.46
+    },
+    {
+      "id": "englishpod-dialogue-0138-003",
+      "text": "I'm sorry, we have no mid-size available at the moment.",
+      "startSec": 11.12,
+      "endSec": 14.94
+    },
+    {
+      "id": "englishpod-dialogue-0138-004",
+      "text": "I don't understand.",
+      "startSec": 15.46,
+      "endSec": 16.4
+    },
+    {
+      "id": "englishpod-dialogue-0138-005",
+      "text": "I made a reservation.",
+      "startSec": 16.92,
+      "endSec": 17.92
+    },
+    {
+      "id": "englishpod-dialogue-0138-006",
+      "text": "Do you have my reservation?",
+      "startSec": 18.22,
+      "endSec": 19.44
+    },
+    {
+      "id": "englishpod-dialogue-0138-007",
+      "text": "Yes, we do.",
+      "startSec": 20.32,
+      "endSec": 22.5
+    },
+    {
+      "id": "englishpod-dialogue-0138-008",
+      "text": "Unfortunately, we ran out of cars.",
+      "startSec": 23.66,
+      "endSec": 26.22
+    },
+    {
+      "id": "englishpod-dialogue-0138-009",
+      "text": "But the reservation keeps the car here.",
+      "startSec": 26.78,
+      "endSec": 29.72
+    },
+    {
+      "id": "englishpod-dialogue-0138-010",
+      "text": "That's why you have the reservation.",
+      "startSec": 30.34,
+      "endSec": 32.1
+    },
+    {
+      "id": "englishpod-dialogue-0138-011",
+      "text": "I know why we have reservations.",
+      "startSec": 32.68,
+      "endSec": 34.82
+    },
+    {
+      "id": "englishpod-dialogue-0138-012",
+      "text": "I don't think you do.",
+      "startSec": 35.72,
+      "endSec": 36.9
+    },
+    {
+      "id": "englishpod-dialogue-0138-013",
+      "text": "If you did, I'd have a car.",
+      "startSec": 37.4,
+      "endSec": 38.92
+    },
+    {
+      "id": "englishpod-dialogue-0138-014",
+      "text": "See, you know how to take the reservation.",
+      "startSec": 39.56,
+      "endSec": 41.62
+    },
+    {
+      "id": "englishpod-dialogue-0138-015",
+      "text": "You just don't know how to hold the reservation, and that's really the most important part of the reservation, the holding.",
+      "startSec": 42.06,
+      "endSec": 47.88
+    },
+    {
+      "id": "englishpod-dialogue-0138-016",
+      "text": "Anybody can just take them.",
+      "startSec": 48.1,
+      "endSec": 49.5
+    },
+    {
+      "id": "englishpod-dialogue-0138-017",
+      "text": "But we do have a compact or an SUV, if you'd like.",
+      "startSec": 50.26,
+      "endSec": 53.88
+    },
+    {
+      "id": "englishpod-dialogue-0138-018",
+      "text": "Fine.",
+      "startSec": 54.28,
+      "endSec": 54.8
+    },
+    {
+      "id": "englishpod-dialogue-0138-019",
+      "text": "I'll take the compact.",
+      "startSec": 55.36,
+      "endSec": 56.42
+    },
+    {
+      "id": "englishpod-dialogue-0138-020",
+      "text": "All right.",
+      "startSec": 57.34,
+      "endSec": 58.16
+    },
+    {
+      "id": "englishpod-dialogue-0138-021",
+      "text": "We have a blue Ford Focus for you, Mr. Fox.",
+      "startSec": 58.62,
+      "endSec": 61.6
+    },
+    {
+      "id": "englishpod-dialogue-0138-022",
+      "text": "Would you like insurance?",
+      "startSec": 62.12,
+      "endSec": 63.04
+    },
+    {
+      "id": "englishpod-dialogue-0138-023",
+      "text": "Yeah, you better give me the insurance, because I'm going to beat the hell out of this car.",
+      "startSec": 63.86,
+      "endSec": 68.18
+    }
+  ]
+}

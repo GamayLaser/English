@@ -1,0 +1,104 @@
+{
+  "id": "englishpod-dialogue-0141",
+  "title": "EnglishPod 141 · What If? Part 2",
+  "englishTitle": "What If? Part 2",
+  "category": "beginner",
+  "lesson": 141,
+  "audioUrl": "/englishpod/englishpod-dialogue-0141.mp3",
+  "kind": "dg",
+  "pdfSha256": "bf5324b0d8886681f456e4bfa9d89c3e83d4a0e228c710619cf0a66a9a614474",
+  "duration": 52.558,
+  "content": "EnglishPod.com\nThis is the good life.\nWe have it good, don't you think?\nYeah, of course.\nAlthough, don't you ever wonder what could have been?\nWhat do you mean?\nWell, sometimes I think of how things could have turned out if I had done things a little differently.\nFor example?\nLike, for example, if I hadn't studied architecture, I would have become an artist like I wanted to.\nI see.\nYeah, now that I think of it, I wouldn't have gotten married if I hadn't moved to this town and met Sally.\nYou see, everything happens for a reason.\nWe wouldn't even have met if I hadn't been in that car accident ten years ago.\nWell, I have no regrets.\nI'll drink to that.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0141-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0141-002",
+      "text": "This is the good life.",
+      "startSec": 5.82,
+      "endSec": 8.44
+    },
+    {
+      "id": "englishpod-dialogue-0141-003",
+      "text": "We have it good, don't you think?",
+      "startSec": 8.74,
+      "endSec": 10.12
+    },
+    {
+      "id": "englishpod-dialogue-0141-004",
+      "text": "Yeah, of course.",
+      "startSec": 10.44,
+      "endSec": 11.62
+    },
+    {
+      "id": "englishpod-dialogue-0141-005",
+      "text": "Although, don't you ever wonder what could have been?",
+      "startSec": 11.92,
+      "endSec": 14.98
+    },
+    {
+      "id": "englishpod-dialogue-0141-006",
+      "text": "What do you mean?",
+      "startSec": 15.26,
+      "endSec": 16.16
+    },
+    {
+      "id": "englishpod-dialogue-0141-007",
+      "text": "Well, sometimes I think of how things could have turned out if I had done things a little differently.",
+      "startSec": 16.76,
+      "endSec": 21.96
+    },
+    {
+      "id": "englishpod-dialogue-0141-008",
+      "text": "For example?",
+      "startSec": 22.26,
+      "endSec": 23.04
+    },
+    {
+      "id": "englishpod-dialogue-0141-009",
+      "text": "Like, for example, if I hadn't studied architecture, I would have become an artist like I wanted to.",
+      "startSec": 23.54,
+      "endSec": 29.28
+    },
+    {
+      "id": "englishpod-dialogue-0141-010",
+      "text": "I see.",
+      "startSec": 29.66,
+      "endSec": 30.4
+    },
+    {
+      "id": "englishpod-dialogue-0141-011",
+      "text": "Yeah, now that I think of it, I wouldn't have gotten married if I hadn't moved to this town and met Sally.",
+      "startSec": 30.62,
+      "endSec": 35.74
+    },
+    {
+      "id": "englishpod-dialogue-0141-012",
+      "text": "You see, everything happens for a reason.",
+      "startSec": 36.12,
+      "endSec": 38.84
+    },
+    {
+      "id": "englishpod-dialogue-0141-013",
+      "text": "We wouldn't even have met if I hadn't been in that car accident ten years ago.",
+      "startSec": 39.18,
+      "endSec": 43.28
+    },
+    {
+      "id": "englishpod-dialogue-0141-014",
+      "text": "Well, I have no regrets.",
+      "startSec": 43.56,
+      "endSec": 45.24
+    },
+    {
+      "id": "englishpod-dialogue-0141-015",
+      "text": "I'll drink to that.",
+      "startSec": 45.66,
+      "endSec": 46.58
+    }
+  ]
+}

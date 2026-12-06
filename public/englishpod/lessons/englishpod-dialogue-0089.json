@@ -1,0 +1,182 @@
+{
+  "id": "englishpod-dialogue-0089",
+  "title": "EnglishPod 089 · At The Airport",
+  "englishTitle": "At The Airport",
+  "category": "beginner",
+  "lesson": 89,
+  "audioUrl": "/englishpod/englishpod-dialogue-0089.mp3",
+  "kind": "dg",
+  "pdfSha256": "8c6f86872adb110c1739281a648861e76c9e6f1f714e15215e685904c96b0690",
+  "duration": 75.05,
+  "content": "EnglishPod.com\nNext please.\nHello sir, may I see your passport please?\nYes, here you go.\nWill you be checking any bags today?\nYes, I'd like to check three pieces.\nI'm sorry sir.\nAirline policy only allows two pieces of Czech luggage at 20 kilograms each plus one piece of Kareon luggage.\nI will have to charge you extra for the additional suitcase.\nWhat?\nWhy?\nI'm taking an intercontinental flight.\nI'm flying 16,000 kilometers.\nHow am I supposed to take only two 20 kilo bags?\nThat's absurd.\nI'm sorry, sir.\nThere's nothing I can do.\nYou cannot board the flight with that large bag either.\nCarry-on bags must fit in the overhead compartment or under your seat.\nThat bag is clearly too big.\nNow I see.\nYou charge next to nothing for an international ticket.\nWhen it comes to charging for any other small thing, you charge an arm and a leg.\nSo tell me, miss,\nhow much will I have to pay for all of this?\nLet's see.\n$625.\nThat's more than my round trip ticket!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0089-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.32,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0089-002",
+      "text": "Next please.",
+      "startSec": 7.72,
+      "endSec": 8.72
+    },
+    {
+      "id": "englishpod-dialogue-0089-003",
+      "text": "Hello sir, may I see your passport please?",
+      "startSec": 9.4,
+      "endSec": 11.68
+    },
+    {
+      "id": "englishpod-dialogue-0089-004",
+      "text": "Yes, here you go.",
+      "startSec": 11.9,
+      "endSec": 13.56
+    },
+    {
+      "id": "englishpod-dialogue-0089-005",
+      "text": "Will you be checking any bags today?",
+      "startSec": 13.94,
+      "endSec": 15.66
+    },
+    {
+      "id": "englishpod-dialogue-0089-006",
+      "text": "Yes, I'd like to check three pieces.",
+      "startSec": 15.94,
+      "endSec": 17.6
+    },
+    {
+      "id": "englishpod-dialogue-0089-007",
+      "text": "I'm sorry sir.",
+      "startSec": 18.34,
+      "endSec": 19.36
+    },
+    {
+      "id": "englishpod-dialogue-0089-008",
+      "text": "Airline policy only allows two pieces of Czech luggage at 20 kilograms each plus one piece of Kareon luggage.",
+      "startSec": 19.76,
+      "endSec": 26.48
+    },
+    {
+      "id": "englishpod-dialogue-0089-009",
+      "text": "I will have to charge you extra for the additional suitcase.",
+      "startSec": 26.72,
+      "endSec": 29.22
+    },
+    {
+      "id": "englishpod-dialogue-0089-010",
+      "text": "What?",
+      "startSec": 29.22,
+      "endSec": 29.78
+    },
+    {
+      "id": "englishpod-dialogue-0089-011",
+      "text": "Why?",
+      "startSec": 30.08,
+      "endSec": 30.6
+    },
+    {
+      "id": "englishpod-dialogue-0089-012",
+      "text": "I'm taking an intercontinental flight.",
+      "startSec": 31.02,
+      "endSec": 32.64
+    },
+    {
+      "id": "englishpod-dialogue-0089-013",
+      "text": "I'm flying 16,000 kilometers.",
+      "startSec": 32.86,
+      "endSec": 35.08
+    },
+    {
+      "id": "englishpod-dialogue-0089-014",
+      "text": "How am I supposed to take only two 20 kilo bags?",
+      "startSec": 35.14,
+      "endSec": 38.04
+    },
+    {
+      "id": "englishpod-dialogue-0089-015",
+      "text": "That's absurd.",
+      "startSec": 38.24,
+      "endSec": 38.82
+    },
+    {
+      "id": "englishpod-dialogue-0089-016",
+      "text": "I'm sorry, sir.",
+      "startSec": 39.36,
+      "endSec": 40.48
+    },
+    {
+      "id": "englishpod-dialogue-0089-017",
+      "text": "There's nothing I can do.",
+      "startSec": 40.54,
+      "endSec": 41.52
+    },
+    {
+      "id": "englishpod-dialogue-0089-018",
+      "text": "You cannot board the flight with that large bag either.",
+      "startSec": 42.0,
+      "endSec": 44.74
+    },
+    {
+      "id": "englishpod-dialogue-0089-019",
+      "text": "Carry-on bags must fit in the overhead compartment or under your seat.",
+      "startSec": 44.92,
+      "endSec": 48.52
+    },
+    {
+      "id": "englishpod-dialogue-0089-020",
+      "text": "That bag is clearly too big.",
+      "startSec": 48.86,
+      "endSec": 51.08
+    },
+    {
+      "id": "englishpod-dialogue-0089-021",
+      "text": "Now I see.",
+      "startSec": 51.44,
+      "endSec": 52.1
+    },
+    {
+      "id": "englishpod-dialogue-0089-022",
+      "text": "You charge next to nothing for an international ticket.",
+      "startSec": 52.4,
+      "endSec": 54.52
+    },
+    {
+      "id": "englishpod-dialogue-0089-023",
+      "text": "When it comes to charging for any other small thing, you charge an arm and a leg.",
+      "startSec": 54.8,
+      "endSec": 58.2
+    },
+    {
+      "id": "englishpod-dialogue-0089-024",
+      "text": "So tell me, miss,",
+      "startSec": 58.2,
+      "endSec": 59.62
+    },
+    {
+      "id": "englishpod-dialogue-0089-025",
+      "text": "how much will I have to pay for all of this?",
+      "startSec": 60.24,
+      "endSec": 61.74
+    },
+    {
+      "id": "englishpod-dialogue-0089-026",
+      "text": "Let's see.",
+      "startSec": 62.64,
+      "endSec": 63.52
+    },
+    {
+      "id": "englishpod-dialogue-0089-027",
+      "text": "$625.",
+      "startSec": 65.6,
+      "endSec": 66.08
+    },
+    {
+      "id": "englishpod-dialogue-0089-028",
+      "text": "That's more than my round trip ticket!",
+      "startSec": 66.78,
+      "endSec": 68.48
+    }
+  ]
+}

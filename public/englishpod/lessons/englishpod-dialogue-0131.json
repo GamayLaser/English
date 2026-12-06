@@ -1,0 +1,98 @@
+{
+  "id": "englishpod-dialogue-0131",
+  "title": "EnglishPod 131 · What if? Part 1",
+  "englishTitle": "What if? Part 1",
+  "category": "beginner",
+  "lesson": 131,
+  "audioUrl": "/englishpod/englishpod-dialogue-0131.mp3",
+  "kind": "dg",
+  "pdfSha256": "d62fa2ecfbee0b4dc388c246b948bd9cb23e85ee34d7e7c6bcc66a602360d800",
+  "duration": 49.659,
+  "content": "EnglishPod.com.\nOkay, next question.\nIf Eric asked you out on a date, what would you say?\nDuh, I would say yes.\nEric is the most popular kid in school.\nOkay, my turn.\nWhat would you do if you won the lottery?\nLet's see.\nIf I won the lottery, I would buy two tickets for trips around the world.\nIf you buy me a ticket, I'll go with you for sure.\nMy dad would freak out if I even mentioned a trip like that.\nAlright, this is a good one.\nWhat would your mom say if you told her that you're going to get married?\nIf I told her that, she would faint and have me committed.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0131-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0131-002",
+      "text": "Okay, next question.",
+      "startSec": 6.66,
+      "endSec": 8.0
+    },
+    {
+      "id": "englishpod-dialogue-0131-003",
+      "text": "If Eric asked you out on a date, what would you say?",
+      "startSec": 8.42,
+      "endSec": 10.72
+    },
+    {
+      "id": "englishpod-dialogue-0131-004",
+      "text": "Duh, I would say yes.",
+      "startSec": 11.3,
+      "endSec": 12.76
+    },
+    {
+      "id": "englishpod-dialogue-0131-005",
+      "text": "Eric is the most popular kid in school.",
+      "startSec": 13.3,
+      "endSec": 15.1
+    },
+    {
+      "id": "englishpod-dialogue-0131-006",
+      "text": "Okay, my turn.",
+      "startSec": 15.72,
+      "endSec": 16.7
+    },
+    {
+      "id": "englishpod-dialogue-0131-007",
+      "text": "What would you do if you won the lottery?",
+      "startSec": 17.12,
+      "endSec": 19.74
+    },
+    {
+      "id": "englishpod-dialogue-0131-008",
+      "text": "Let's see.",
+      "startSec": 20.3,
+      "endSec": 21.32
+    },
+    {
+      "id": "englishpod-dialogue-0131-009",
+      "text": "If I won the lottery, I would buy two tickets for trips around the world.",
+      "startSec": 21.9,
+      "endSec": 26.12
+    },
+    {
+      "id": "englishpod-dialogue-0131-010",
+      "text": "If you buy me a ticket, I'll go with you for sure.",
+      "startSec": 26.84,
+      "endSec": 29.7
+    },
+    {
+      "id": "englishpod-dialogue-0131-011",
+      "text": "My dad would freak out if I even mentioned a trip like that.",
+      "startSec": 30.67,
+      "endSec": 34.35
+    },
+    {
+      "id": "englishpod-dialogue-0131-012",
+      "text": "Alright, this is a good one.",
+      "startSec": 34.57,
+      "endSec": 35.97
+    },
+    {
+      "id": "englishpod-dialogue-0131-013",
+      "text": "What would your mom say if you told her that you're going to get married?",
+      "startSec": 36.37,
+      "endSec": 39.67
+    },
+    {
+      "id": "englishpod-dialogue-0131-014",
+      "text": "If I told her that, she would faint and have me committed.",
+      "startSec": 40.07,
+      "endSec": 43.15
+    }
+  ]
+}

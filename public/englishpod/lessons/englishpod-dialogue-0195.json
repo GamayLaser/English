@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0195",
+  "title": "EnglishPod 195 · Lesson 195",
+  "englishTitle": "Lesson 195",
+  "category": "beginner",
+  "lesson": 195,
+  "audioUrl": "/englishpod/englishpod-dialogue-0195.mp3",
+  "kind": "dg",
+  "pdfSha256": "1b1660af6cb5d0e201848236d4584b42d44fac581c02fbf98e9deda7ae48eb93",
+  "duration": 68.989,
+  "content": "EnglishPod.com\nWoohoo!\nThis just might be the start of the rest of my life!\nWhat happened?\nI'm in the market for a job!\nI went on a website with hundreds of job listings in the area and browsed through them until I got the names of a few employers I would like to work for.\nI have the resume I wrote for English class last month and a cover letter will be a piece of cake to write.\nI've even done my research and found the names of the managers so I can address the letters personally.\nAnd you know, I can be charming in interviews.\nGoodbye, my penniless days.\nHello, salary and a career.\nBen, we're 15.\nWhat kind of job are you looking for?\nOh, just for a position as a gas station attendant, you know, starting at a simple lowly job just like all the greats before they made it big in the world.\nUh-huh.\nBut I'm just in it for the money, right?\nHow else am I going to be able to afford to keep taking Angela to the movies?\nBesides, I love the smell of gasoline, don't you?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0195-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.4,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0195-002",
+      "text": "Woohoo!",
+      "startSec": 5.53,
+      "endSec": 7.13
+    },
+    {
+      "id": "englishpod-dialogue-0195-003",
+      "text": "This just might be the start of the rest of my life!",
+      "startSec": 7.47,
+      "endSec": 10.47
+    },
+    {
+      "id": "englishpod-dialogue-0195-004",
+      "text": "What happened?",
+      "startSec": 10.73,
+      "endSec": 11.31
+    },
+    {
+      "id": "englishpod-dialogue-0195-005",
+      "text": "I'm in the market for a job!",
+      "startSec": 11.89,
+      "endSec": 13.63
+    },
+    {
+      "id": "englishpod-dialogue-0195-006",
+      "text": "I went on a website with hundreds of job listings in the area and browsed through them until I got the names of a few employers I would like to work for.",
+      "startSec": 14.19,
+      "endSec": 22.09
+    },
+    {
+      "id": "englishpod-dialogue-0195-007",
+      "text": "I have the resume I wrote for English class last month and a cover letter will be a piece of cake to write.",
+      "startSec": 22.55,
+      "endSec": 27.89
+    },
+    {
+      "id": "englishpod-dialogue-0195-008",
+      "text": "I've even done my research and found the names of the managers so I can address the letters personally.",
+      "startSec": 28.14,
+      "endSec": 33.62
+    },
+    {
+      "id": "englishpod-dialogue-0195-009",
+      "text": "And you know, I can be charming in interviews.",
+      "startSec": 34.02,
+      "endSec": 35.98
+    },
+    {
+      "id": "englishpod-dialogue-0195-010",
+      "text": "Goodbye, my penniless days.",
+      "startSec": 36.66,
+      "endSec": 38.38
+    },
+    {
+      "id": "englishpod-dialogue-0195-011",
+      "text": "Hello, salary and a career.",
+      "startSec": 38.56,
+      "endSec": 40.54
+    },
+    {
+      "id": "englishpod-dialogue-0195-012",
+      "text": "Ben, we're 15.",
+      "startSec": 41.2,
+      "endSec": 42.24
+    },
+    {
+      "id": "englishpod-dialogue-0195-013",
+      "text": "What kind of job are you looking for?",
+      "startSec": 42.54,
+      "endSec": 44.2
+    },
+    {
+      "id": "englishpod-dialogue-0195-014",
+      "text": "Oh, just for a position as a gas station attendant, you know, starting at a simple lowly job just like all the greats before they made it big in the world.",
+      "startSec": 44.64,
+      "endSec": 53.92
+    },
+    {
+      "id": "englishpod-dialogue-0195-015",
+      "text": "Uh-huh.",
+      "startSec": 54.18,
+      "endSec": 54.96
+    },
+    {
+      "id": "englishpod-dialogue-0195-016",
+      "text": "But I'm just in it for the money, right?",
+      "startSec": 55.25,
+      "endSec": 56.97
+    },
+    {
+      "id": "englishpod-dialogue-0195-017",
+      "text": "How else am I going to be able to afford to keep taking Angela to the movies?",
+      "startSec": 57.15,
+      "endSec": 60.89
+    },
+    {
+      "id": "englishpod-dialogue-0195-018",
+      "text": "Besides, I love the smell of gasoline, don't you?",
+      "startSec": 61.41,
+      "endSec": 64.69
+    }
+  ]
+}

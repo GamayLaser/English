@@ -1,0 +1,140 @@
+{
+  "id": "englishpod-dialogue-0028",
+  "title": "EnglishPod 028 · I’m Sorry, I Love Y ou II",
+  "englishTitle": "I’m Sorry, I Love Y ou II",
+  "category": "beginner",
+  "lesson": 28,
+  "audioUrl": "/englishpod/englishpod-dialogue-0028.mp3",
+  "kind": "dg",
+  "pdfSha256": "f59ebfb402254917dccbdd656e264c9d401da1fb7c8f9913d3ef06c05c962bcd",
+  "duration": 77.323,
+  "content": "EnglishPod.com\nI'm so relieved that your ankle wasn't broken.\nI feel just awful about this whole thing.\nI want to make it up to you.\nLet me take you out to dinner tonight, my treat.\nOh, that sounds great.\nI'd love to.\nHere's my address.\nPick me up at eight.\nPerfect.\nThank you for such a lovely evening.\nThe food was amazing and I had a great time.\nMe too.\nYou look so beautiful tonight.\nI wish this night would never end.\nThere's something that I have to tell you.\nBut what is it?\nI woke up today thinking that this would be just like any other day.\nWhen I was wrong.\nThe twist of fate brought us together.\nI crashed into your life and you into mine And this may sound crazy, but I'm falling in love with you Veronica",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0028-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.6,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0028-002",
+      "text": "I'm so relieved that your ankle wasn't broken.",
+      "startSec": 7.0,
+      "endSec": 9.1
+    },
+    {
+      "id": "englishpod-dialogue-0028-003",
+      "text": "I feel just awful about this whole thing.",
+      "startSec": 9.16,
+      "endSec": 11.38
+    },
+    {
+      "id": "englishpod-dialogue-0028-004",
+      "text": "I want to make it up to you.",
+      "startSec": 11.7,
+      "endSec": 12.96
+    },
+    {
+      "id": "englishpod-dialogue-0028-005",
+      "text": "Let me take you out to dinner tonight, my treat.",
+      "startSec": 13.08,
+      "endSec": 14.88
+    },
+    {
+      "id": "englishpod-dialogue-0028-006",
+      "text": "Oh, that sounds great.",
+      "startSec": 15.18,
+      "endSec": 16.6
+    },
+    {
+      "id": "englishpod-dialogue-0028-007",
+      "text": "I'd love to.",
+      "startSec": 16.78,
+      "endSec": 17.58
+    },
+    {
+      "id": "englishpod-dialogue-0028-008",
+      "text": "Here's my address.",
+      "startSec": 18.22,
+      "endSec": 19.14
+    },
+    {
+      "id": "englishpod-dialogue-0028-009",
+      "text": "Pick me up at eight.",
+      "startSec": 19.58,
+      "endSec": 20.38
+    },
+    {
+      "id": "englishpod-dialogue-0028-010",
+      "text": "Perfect.",
+      "startSec": 20.86,
+      "endSec": 21.34
+    },
+    {
+      "id": "englishpod-dialogue-0028-011",
+      "text": "Thank you for such a lovely evening.",
+      "startSec": 34.68,
+      "endSec": 36.62
+    },
+    {
+      "id": "englishpod-dialogue-0028-012",
+      "text": "The food was amazing and I had a great time.",
+      "startSec": 36.72,
+      "endSec": 39.42
+    },
+    {
+      "id": "englishpod-dialogue-0028-013",
+      "text": "Me too.",
+      "startSec": 39.48,
+      "endSec": 40.02
+    },
+    {
+      "id": "englishpod-dialogue-0028-014",
+      "text": "You look so beautiful tonight.",
+      "startSec": 40.44,
+      "endSec": 42.54
+    },
+    {
+      "id": "englishpod-dialogue-0028-015",
+      "text": "I wish this night would never end.",
+      "startSec": 42.92,
+      "endSec": 44.38
+    },
+    {
+      "id": "englishpod-dialogue-0028-016",
+      "text": "There's something that I have to tell you.",
+      "startSec": 44.96,
+      "endSec": 46.4
+    },
+    {
+      "id": "englishpod-dialogue-0028-017",
+      "text": "But what is it?",
+      "startSec": 46.74,
+      "endSec": 47.64
+    },
+    {
+      "id": "englishpod-dialogue-0028-018",
+      "text": "I woke up today thinking that this would be just like any other day.",
+      "startSec": 47.88,
+      "endSec": 51.78
+    },
+    {
+      "id": "englishpod-dialogue-0028-019",
+      "text": "When I was wrong.",
+      "startSec": 52.52,
+      "endSec": 53.34
+    },
+    {
+      "id": "englishpod-dialogue-0028-020",
+      "text": "The twist of fate brought us together.",
+      "startSec": 54.3,
+      "endSec": 55.78
+    },
+    {
+      "id": "englishpod-dialogue-0028-021",
+      "text": "I crashed into your life and you into mine And this may sound crazy, but I'm falling in love with you Veronica",
+      "startSec": 56.1,
+      "endSec": 61.62
+    }
+  ]
+}

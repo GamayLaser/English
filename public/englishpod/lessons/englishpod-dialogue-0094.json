@@ -1,0 +1,236 @@
+{
+  "id": "englishpod-dialogue-0094",
+  "title": "EnglishPod 094 · Big Bang Theory",
+  "englishTitle": "Big Bang Theory",
+  "category": "beginner",
+  "lesson": 94,
+  "audioUrl": "/englishpod/englishpod-dialogue-0094.mp3",
+  "kind": "dg",
+  "pdfSha256": "ad88a867da8b944d4ebc62de9c9d924d6112319df5e3e4275788dddcfdf1d321",
+  "duration": 87.353,
+  "content": "What's up?\nYou don't look too good.\nYeah, my head hurts, that's all.\nI've been in physics class all day.\nIt's killer.\nI liked physics.\nIt's all math, really.\nArcs, curves, velocity.\nCool stuff.\nYeah, yeah.\nBut today's lesson was all about the creation of the universe.\nA physics class about the creation of the universe?\nThat's some pretty unscientific language there.\nIt sounds more religious to me.\nIt's all religion.\nTake the theory of the Big Bang.\nHow is it possible that all of stuff in the universe comes from an explosion.\nThat's no better than Atlas carrying the globe on his back, or African myths about turtles and stuff.\nTurtles?\nWhatever.\nLook, all that's required for the creation of matter is an imbalance of particles and anti-particles.\nAt least, that's what the math says.\nMath?\nShmath?\nWhat's the evidence?\nThere is evidence.\nYou know Edwin Hubble, the guy who in the early 20th century was the first scientist to measure the drift of matter in the universe, thus advancing notions of an expanding universe.\nWhat would it be expanding from?\nWell, the Big Bang, duh.\nAnyway, it's just a theory.\nWhy do people go around touting theories?\nWhere's the rigor in that?\nDude, don't equivocate.\nA theory only becomes a theory after withstanding, rigorous testing.\nYou slept through class, didn't you?\nUgh, you're making my head hurt again.\nQuit with the questions.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0094-001",
+      "text": "What's up?",
+      "startSec": 8.38,
+      "endSec": 9.0
+    },
+    {
+      "id": "englishpod-dialogue-0094-002",
+      "text": "You don't look too good.",
+      "startSec": 9.0,
+      "endSec": 9.68
+    },
+    {
+      "id": "englishpod-dialogue-0094-003",
+      "text": "Yeah, my head hurts, that's all.",
+      "startSec": 10.42,
+      "endSec": 12.14
+    },
+    {
+      "id": "englishpod-dialogue-0094-004",
+      "text": "I've been in physics class all day.",
+      "startSec": 12.36,
+      "endSec": 13.99
+    },
+    {
+      "id": "englishpod-dialogue-0094-005",
+      "text": "It's killer.",
+      "startSec": 13.99,
+      "endSec": 14.64
+    },
+    {
+      "id": "englishpod-dialogue-0094-006",
+      "text": "I liked physics.",
+      "startSec": 15.3,
+      "endSec": 16.18
+    },
+    {
+      "id": "englishpod-dialogue-0094-007",
+      "text": "It's all math, really.",
+      "startSec": 16.18,
+      "endSec": 17.11
+    },
+    {
+      "id": "englishpod-dialogue-0094-008",
+      "text": "Arcs, curves, velocity.",
+      "startSec": 17.11,
+      "endSec": 18.3
+    },
+    {
+      "id": "englishpod-dialogue-0094-009",
+      "text": "Cool stuff.",
+      "startSec": 18.3,
+      "endSec": 18.94
+    },
+    {
+      "id": "englishpod-dialogue-0094-010",
+      "text": "Yeah, yeah.",
+      "startSec": 18.94,
+      "endSec": 19.7
+    },
+    {
+      "id": "englishpod-dialogue-0094-011",
+      "text": "But today's lesson was all about the creation of the universe.",
+      "startSec": 19.88,
+      "endSec": 23.44
+    },
+    {
+      "id": "englishpod-dialogue-0094-012",
+      "text": "A physics class about the creation of the universe?",
+      "startSec": 23.84,
+      "endSec": 26.22
+    },
+    {
+      "id": "englishpod-dialogue-0094-013",
+      "text": "That's some pretty unscientific language there.",
+      "startSec": 26.24,
+      "endSec": 28.07
+    },
+    {
+      "id": "englishpod-dialogue-0094-014",
+      "text": "It sounds more religious to me.",
+      "startSec": 28.07,
+      "endSec": 29.46
+    },
+    {
+      "id": "englishpod-dialogue-0094-015",
+      "text": "It's all religion.",
+      "startSec": 29.48,
+      "endSec": 30.62
+    },
+    {
+      "id": "englishpod-dialogue-0094-016",
+      "text": "Take the theory of the Big Bang.",
+      "startSec": 31.08,
+      "endSec": 32.67
+    },
+    {
+      "id": "englishpod-dialogue-0094-017",
+      "text": "How is it possible that all of stuff in the universe comes from an explosion.",
+      "startSec": 32.67,
+      "endSec": 36.7
+    },
+    {
+      "id": "englishpod-dialogue-0094-018",
+      "text": "That's no better than Atlas carrying the globe on his back, or African myths about turtles and stuff.",
+      "startSec": 37.12,
+      "endSec": 41.14
+    },
+    {
+      "id": "englishpod-dialogue-0094-019",
+      "text": "Turtles?",
+      "startSec": 41.38,
+      "endSec": 41.97
+    },
+    {
+      "id": "englishpod-dialogue-0094-020",
+      "text": "Whatever.",
+      "startSec": 41.97,
+      "endSec": 42.54
+    },
+    {
+      "id": "englishpod-dialogue-0094-021",
+      "text": "Look, all that's required for the creation of matter is an imbalance of particles and anti-particles.",
+      "startSec": 42.68,
+      "endSec": 47.8
+    },
+    {
+      "id": "englishpod-dialogue-0094-022",
+      "text": "At least, that's what the math says.",
+      "startSec": 47.82,
+      "endSec": 49.2
+    },
+    {
+      "id": "englishpod-dialogue-0094-023",
+      "text": "Math?",
+      "startSec": 49.3,
+      "endSec": 49.91
+    },
+    {
+      "id": "englishpod-dialogue-0094-024",
+      "text": "Shmath?",
+      "startSec": 49.91,
+      "endSec": 50.59
+    },
+    {
+      "id": "englishpod-dialogue-0094-025",
+      "text": "What's the evidence?",
+      "startSec": 50.59,
+      "endSec": 51.4
+    },
+    {
+      "id": "englishpod-dialogue-0094-026",
+      "text": "There is evidence.",
+      "startSec": 51.8,
+      "endSec": 52.86
+    },
+    {
+      "id": "englishpod-dialogue-0094-027",
+      "text": "You know Edwin Hubble, the guy who in the early 20th century was the first scientist to measure the drift of matter in the universe, thus advancing notions of an expanding universe.",
+      "startSec": 53.2,
+      "endSec": 62.58
+    },
+    {
+      "id": "englishpod-dialogue-0094-028",
+      "text": "What would it be expanding from?",
+      "startSec": 62.82,
+      "endSec": 64.62
+    },
+    {
+      "id": "englishpod-dialogue-0094-029",
+      "text": "Well, the Big Bang, duh.",
+      "startSec": 64.62,
+      "endSec": 66.28
+    },
+    {
+      "id": "englishpod-dialogue-0094-030",
+      "text": "Anyway, it's just a theory.",
+      "startSec": 67.04,
+      "endSec": 68.58
+    },
+    {
+      "id": "englishpod-dialogue-0094-031",
+      "text": "Why do people go around touting theories?",
+      "startSec": 69.0,
+      "endSec": 70.7
+    },
+    {
+      "id": "englishpod-dialogue-0094-032",
+      "text": "Where's the rigor in that?",
+      "startSec": 70.8,
+      "endSec": 72.24
+    },
+    {
+      "id": "englishpod-dialogue-0094-033",
+      "text": "Dude, don't equivocate.",
+      "startSec": 72.48,
+      "endSec": 73.84
+    },
+    {
+      "id": "englishpod-dialogue-0094-034",
+      "text": "A theory only becomes a theory after withstanding, rigorous testing.",
+      "startSec": 74.06,
+      "endSec": 77.52
+    },
+    {
+      "id": "englishpod-dialogue-0094-035",
+      "text": "You slept through class, didn't you?",
+      "startSec": 77.68,
+      "endSec": 79.15
+    },
+    {
+      "id": "englishpod-dialogue-0094-036",
+      "text": "Ugh, you're making my head hurt again.",
+      "startSec": 79.15,
+      "endSec": 81.46
+    },
+    {
+      "id": "englishpod-dialogue-0094-037",
+      "text": "Quit with the questions.",
+      "startSec": 81.46,
+      "endSec": 82.58
+    }
+  ]
+}

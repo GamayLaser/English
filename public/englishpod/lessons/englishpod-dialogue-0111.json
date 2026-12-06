@@ -1,0 +1,116 @@
+{
+  "id": "englishpod-dialogue-0111",
+  "title": "EnglishPod 111 · Golf",
+  "englishTitle": "Golf",
+  "category": "beginner",
+  "lesson": 111,
+  "audioUrl": "/englishpod/englishpod-dialogue-0111.mp3",
+  "kind": "dg",
+  "pdfSha256": "4a925606e1a5499737e1795859059de86f9cdbb998d1cdc526a8047d5a8cf8e5",
+  "duration": 88.163,
+  "content": "EnglishPod.com.\nGood morning Golfoficionados, my name is Rick Fields and you guessed it, I'm here with my main man, Bob Copeland.\nThank you, Rick.\nAs you can see, ladies and gentlemen, we are here in beautiful Pebble Beach where the top golfers in the world are vying to win the grand prize of one million dollars.\nWhoa, that's a lot of cash.\nLet's go to the course and see how Tiger Woods is doing.\nAll right, we're here at the eighth hole.\nIt's a par four.\nand has some very difficult hazards which many golfers find difficult to avoid.\nAlthough I did see Jack Nicolaus hit a hole of one on this very same hole.\nOh no,\nnot a good swing at all.\nIt's definitely not his day today.\nOn the seventh hole he got a bogey and before that he barely made par.\nHe will definitely not get a birdie on this shot.\nIt seems that his ball has flown somewhere deep into the trees.\nHe's having a hard time finding it and even his caddy has climbed a tree to try and spot it.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0111-001",
+      "text": "EnglishPod.com.",
+      "startSec": 1.56,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0111-002",
+      "text": "Good morning Golfoficionados, my name is Rick Fields and you guessed it, I'm here with my main man, Bob Copeland.",
+      "startSec": 6.98,
+      "endSec": 12.1
+    },
+    {
+      "id": "englishpod-dialogue-0111-003",
+      "text": "Thank you, Rick.",
+      "startSec": 12.48,
+      "endSec": 13.14
+    },
+    {
+      "id": "englishpod-dialogue-0111-004",
+      "text": "As you can see, ladies and gentlemen, we are here in beautiful Pebble Beach where the top golfers in the world are vying to win the grand prize of one million dollars.",
+      "startSec": 13.18,
+      "endSec": 22.22
+    },
+    {
+      "id": "englishpod-dialogue-0111-005",
+      "text": "Whoa, that's a lot of cash.",
+      "startSec": 22.62,
+      "endSec": 24.2
+    },
+    {
+      "id": "englishpod-dialogue-0111-006",
+      "text": "Let's go to the course and see how Tiger Woods is doing.",
+      "startSec": 24.62,
+      "endSec": 26.98
+    },
+    {
+      "id": "englishpod-dialogue-0111-007",
+      "text": "All right, we're here at the eighth hole.",
+      "startSec": 32.68,
+      "endSec": 34.74
+    },
+    {
+      "id": "englishpod-dialogue-0111-008",
+      "text": "It's a par four.",
+      "startSec": 34.74,
+      "endSec": 36.06
+    },
+    {
+      "id": "englishpod-dialogue-0111-009",
+      "text": "and has some very difficult hazards which many golfers find difficult to avoid.",
+      "startSec": 36.25,
+      "endSec": 41.27
+    },
+    {
+      "id": "englishpod-dialogue-0111-010",
+      "text": "Although I did see Jack Nicolaus hit a hole of one on this very same hole.",
+      "startSec": 41.77,
+      "endSec": 45.23
+    },
+    {
+      "id": "englishpod-dialogue-0111-011",
+      "text": "Oh no,",
+      "startSec": 52.0,
+      "endSec": 57.4
+    },
+    {
+      "id": "englishpod-dialogue-0111-012",
+      "text": "not a good swing at all.",
+      "startSec": 60.28,
+      "endSec": 61.8
+    },
+    {
+      "id": "englishpod-dialogue-0111-013",
+      "text": "It's definitely not his day today.",
+      "startSec": 62.16,
+      "endSec": 63.58
+    },
+    {
+      "id": "englishpod-dialogue-0111-014",
+      "text": "On the seventh hole he got a bogey and before that he barely made par.",
+      "startSec": 63.98,
+      "endSec": 67.26
+    },
+    {
+      "id": "englishpod-dialogue-0111-015",
+      "text": "He will definitely not get a birdie on this shot.",
+      "startSec": 67.54,
+      "endSec": 69.44
+    },
+    {
+      "id": "englishpod-dialogue-0111-016",
+      "text": "It seems that his ball has flown somewhere deep into the trees.",
+      "startSec": 70.44,
+      "endSec": 73.64
+    },
+    {
+      "id": "englishpod-dialogue-0111-017",
+      "text": "He's having a hard time finding it and even his caddy has climbed a tree to try and spot it.",
+      "startSec": 73.84,
+      "endSec": 77.98
+    }
+  ]
+}

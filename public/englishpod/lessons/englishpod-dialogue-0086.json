@@ -1,0 +1,188 @@
+{
+  "id": "englishpod-dialogue-0086",
+  "title": "EnglishPod 086 · Looking for an Apartment",
+  "englishTitle": "Looking for an Apartment",
+  "category": "beginner",
+  "lesson": 86,
+  "audioUrl": "/englishpod/englishpod-dialogue-0086.mp3",
+  "kind": "dg",
+  "pdfSha256": "1a26b19dc2c7d79406c22d69acca0776c419f20c2310f917c73ea3f1732614a1",
+  "duration": 97.541,
+  "content": "EnglishPod.com.\nHi, we are the Christiansons.\nWe're here to see the apartment.\nOh, hi.\nSure.\nCome on in.\nWell, as you can see, the place has just been renovated.\nThe previous tenants left a huge mess here, so the landlord has done everything.\nIt looks great.\nIt's so bright and airy.\nWhat great light.\nI really love these hardwood floors.\nWhat's the square footage of this place?\nWell, it's about 120 square meters, or 1,300 square feet, more or less.\nOh, the landlord has also installed new kitchen appliances.\nThere's a new dishwasher and a professional-grade gas range.\nReally at this price, this place is an amazing deal.\nI love it.\nBut wait, what are the payment terms?\nFirst and last month rent as deposit, and rent is due on the first of every month.\nConsidering the amount of money invested into the apartment, it's a very good deal.\nYes it is.\nToo good to be true.\nThe living room and dining room are quite spacious, as you can see.\nAnd down this hall, here's the master bedroom.\nIt has a huge walk-in closet and an en-suite bathroom.\nWe can't go in there yet as the police, uh, I mean the clean-up crew, hasn't finished yet.\nUh, what do you mean?\nWhat's in here?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0086-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.68,
+      "endSec": 2.54
+    },
+    {
+      "id": "englishpod-dialogue-0086-002",
+      "text": "Hi, we are the Christiansons.",
+      "startSec": 7.6,
+      "endSec": 9.29
+    },
+    {
+      "id": "englishpod-dialogue-0086-003",
+      "text": "We're here to see the apartment.",
+      "startSec": 9.29,
+      "endSec": 10.48
+    },
+    {
+      "id": "englishpod-dialogue-0086-004",
+      "text": "Oh, hi.",
+      "startSec": 10.6,
+      "endSec": 11.51
+    },
+    {
+      "id": "englishpod-dialogue-0086-005",
+      "text": "Sure.",
+      "startSec": 11.51,
+      "endSec": 12.02
+    },
+    {
+      "id": "englishpod-dialogue-0086-006",
+      "text": "Come on in.",
+      "startSec": 12.02,
+      "endSec": 12.6
+    },
+    {
+      "id": "englishpod-dialogue-0086-007",
+      "text": "Well, as you can see, the place has just been renovated.",
+      "startSec": 12.86,
+      "endSec": 15.62
+    },
+    {
+      "id": "englishpod-dialogue-0086-008",
+      "text": "The previous tenants left a huge mess here, so the landlord has done everything.",
+      "startSec": 15.82,
+      "endSec": 20.3
+    },
+    {
+      "id": "englishpod-dialogue-0086-009",
+      "text": "It looks great.",
+      "startSec": 20.9,
+      "endSec": 22.18
+    },
+    {
+      "id": "englishpod-dialogue-0086-010",
+      "text": "It's so bright and airy.",
+      "startSec": 22.18,
+      "endSec": 24.0
+    },
+    {
+      "id": "englishpod-dialogue-0086-011",
+      "text": "What great light.",
+      "startSec": 24.62,
+      "endSec": 25.9
+    },
+    {
+      "id": "englishpod-dialogue-0086-012",
+      "text": "I really love these hardwood floors.",
+      "startSec": 26.4,
+      "endSec": 28.48
+    },
+    {
+      "id": "englishpod-dialogue-0086-013",
+      "text": "What's the square footage of this place?",
+      "startSec": 29.04,
+      "endSec": 30.78
+    },
+    {
+      "id": "englishpod-dialogue-0086-014",
+      "text": "Well, it's about 120 square meters, or 1,300 square feet, more or less.",
+      "startSec": 31.24,
+      "endSec": 37.9
+    },
+    {
+      "id": "englishpod-dialogue-0086-015",
+      "text": "Oh, the landlord has also installed new kitchen appliances.",
+      "startSec": 38.5,
+      "endSec": 41.04
+    },
+    {
+      "id": "englishpod-dialogue-0086-016",
+      "text": "There's a new dishwasher and a professional-grade gas range.",
+      "startSec": 41.2,
+      "endSec": 44.12
+    },
+    {
+      "id": "englishpod-dialogue-0086-017",
+      "text": "Really at this price, this place is an amazing deal.",
+      "startSec": 44.48,
+      "endSec": 47.22
+    },
+    {
+      "id": "englishpod-dialogue-0086-018",
+      "text": "I love it.",
+      "startSec": 47.82,
+      "endSec": 49.08
+    },
+    {
+      "id": "englishpod-dialogue-0086-019",
+      "text": "But wait, what are the payment terms?",
+      "startSec": 49.42,
+      "endSec": 51.68
+    },
+    {
+      "id": "englishpod-dialogue-0086-020",
+      "text": "First and last month rent as deposit, and rent is due on the first of every month.",
+      "startSec": 52.76,
+      "endSec": 57.42
+    },
+    {
+      "id": "englishpod-dialogue-0086-021",
+      "text": "Considering the amount of money invested into the apartment, it's a very good deal.",
+      "startSec": 57.88,
+      "endSec": 61.9
+    },
+    {
+      "id": "englishpod-dialogue-0086-022",
+      "text": "Yes it is.",
+      "startSec": 62.28,
+      "endSec": 63.22
+    },
+    {
+      "id": "englishpod-dialogue-0086-023",
+      "text": "Too good to be true.",
+      "startSec": 63.58,
+      "endSec": 64.68
+    },
+    {
+      "id": "englishpod-dialogue-0086-024",
+      "text": "The living room and dining room are quite spacious, as you can see.",
+      "startSec": 64.96,
+      "endSec": 68.18
+    },
+    {
+      "id": "englishpod-dialogue-0086-025",
+      "text": "And down this hall, here's the master bedroom.",
+      "startSec": 68.38,
+      "endSec": 71.14
+    },
+    {
+      "id": "englishpod-dialogue-0086-026",
+      "text": "It has a huge walk-in closet and an en-suite bathroom.",
+      "startSec": 71.72,
+      "endSec": 74.74
+    },
+    {
+      "id": "englishpod-dialogue-0086-027",
+      "text": "We can't go in there yet as the police, uh, I mean the clean-up crew, hasn't finished yet.",
+      "startSec": 75.26,
+      "endSec": 80.8
+    },
+    {
+      "id": "englishpod-dialogue-0086-028",
+      "text": "Uh, what do you mean?",
+      "startSec": 81.4,
+      "endSec": 82.84
+    },
+    {
+      "id": "englishpod-dialogue-0086-029",
+      "text": "What's in here?",
+      "startSec": 83.46,
+      "endSec": 84.3
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "englishpod-dialogue-0052",
+  "title": "EnglishPod 052 · Pizza Delivary",
+  "englishTitle": "Pizza Delivary",
+  "category": "beginner",
+  "lesson": 52,
+  "audioUrl": "/englishpod/englishpod-dialogue-0052.mp3",
+  "kind": "dg",
+  "pdfSha256": "8d7f84c6129d5d3875d0b195f2ce4e70a1085c858815c24b59f9bc0f31ae2b6a",
+  "duration": 50.86,
+  "content": "Good evening, Pizza House.\nThis is Marty speaking.\nMay I take your order?\nYes, I'd like a medium pizza with pepperoni, olives, and extra cheese.\nWe have a 2 for 1 special on large pizzas.\nWould you like a large pizza instead?\nSure, that sounds good.\nGreat!\nWould you like your second pizza to be the same size as the first?\nNo, make the second one with ham, pineapple, and green peppers.\nOh, and make it thin crust.\nOkay, Thin Crust, your total is $21.50 and your order will arrive in 30 minutes, or it's free.\nPerfect, thank you, bye.\nSir, wait, I need your address!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0052-001",
+      "text": "Good evening, Pizza House.",
+      "startSec": 9.06,
+      "endSec": 10.98
+    },
+    {
+      "id": "englishpod-dialogue-0052-002",
+      "text": "This is Marty speaking.",
+      "startSec": 10.98,
+      "endSec": 12.35
+    },
+    {
+      "id": "englishpod-dialogue-0052-003",
+      "text": "May I take your order?",
+      "startSec": 12.35,
+      "endSec": 13.62
+    },
+    {
+      "id": "englishpod-dialogue-0052-004",
+      "text": "Yes, I'd like a medium pizza with pepperoni, olives, and extra cheese.",
+      "startSec": 14.58,
+      "endSec": 17.94
+    },
+    {
+      "id": "englishpod-dialogue-0052-005",
+      "text": "We have a 2 for 1 special on large pizzas.",
+      "startSec": 18.34,
+      "endSec": 21.24
+    },
+    {
+      "id": "englishpod-dialogue-0052-006",
+      "text": "Would you like a large pizza instead?",
+      "startSec": 21.4,
+      "endSec": 23.44
+    },
+    {
+      "id": "englishpod-dialogue-0052-007",
+      "text": "Sure, that sounds good.",
+      "startSec": 23.72,
+      "endSec": 24.64
+    },
+    {
+      "id": "englishpod-dialogue-0052-008",
+      "text": "Great!",
+      "startSec": 25.08,
+      "endSec": 25.88
+    },
+    {
+      "id": "englishpod-dialogue-0052-009",
+      "text": "Would you like your second pizza to be the same size as the first?",
+      "startSec": 26.08,
+      "endSec": 29.26
+    },
+    {
+      "id": "englishpod-dialogue-0052-010",
+      "text": "No, make the second one with ham, pineapple, and green peppers.",
+      "startSec": 29.48,
+      "endSec": 32.9
+    },
+    {
+      "id": "englishpod-dialogue-0052-011",
+      "text": "Oh, and make it thin crust.",
+      "startSec": 33.04,
+      "endSec": 34.18
+    },
+    {
+      "id": "englishpod-dialogue-0052-012",
+      "text": "Okay, Thin Crust, your total is $21.50 and your order will arrive in 30 minutes, or it's free.",
+      "startSec": 34.62,
+      "endSec": 40.42
+    },
+    {
+      "id": "englishpod-dialogue-0052-013",
+      "text": "Perfect, thank you, bye.",
+      "startSec": 41.22,
+      "endSec": 42.82
+    },
+    {
+      "id": "englishpod-dialogue-0052-014",
+      "text": "Sir, wait, I need your address!",
+      "startSec": 42.84,
+      "endSec": 44.86
+    }
+  ]
+}

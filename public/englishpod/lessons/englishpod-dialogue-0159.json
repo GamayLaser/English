@@ -1,0 +1,146 @@
+{
+  "id": "englishpod-dialogue-0159",
+  "title": "EnglishPod 159 · Getting Flowers",
+  "englishTitle": "Getting Flowers",
+  "category": "beginner",
+  "lesson": 159,
+  "audioUrl": "/englishpod/englishpod-dialogue-0159.mp3",
+  "kind": "dg",
+  "pdfSha256": "1db9a17017c93fa1f380283363280879407b15c27ecb5200615fc16205fd1779",
+  "duration": 70.531,
+  "content": "EnglishPod.com Hello\nsir, how may I help you?\nI would like to buy some flowers please.\nSomething really nice.\nI see.\nMay I ask what the occasion is?\nIt's not really an occasion.\nIt's more like I'm sorry.\nVery well.\nThis arrangement here is very popular among regretful husbands and boyfriends.\nIt has a dozen long stem red roses with a couple of sunflowers and a single orchid that stands out.\nIt includes a small teddy bear to achieve the effect of immediate forgiveness.\nI think I'm gonna need more than just a dozen red roses and a bear.\nWhat else do you recommend?\nHmm, well, this is our I'm sorry I cheated on you package.\nTwo dozen red roses lined with tulips, carnations and lilies.\nThe fragrance and beauty of this flower arrangement is sure to make her forgive you.\nI don't think that's gonna cut it.\nI need something bigger and better.\nI'm sorry sir, but what exactly did you do?\nWell, I may have accidentally insinuated that she is getting chubbier.\nGet out of my store, you jerk!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0159-001",
+      "text": "EnglishPod.com Hello",
+      "startSec": 0.7,
+      "endSec": 3.48
+    },
+    {
+      "id": "englishpod-dialogue-0159-002",
+      "text": "sir, how may I help you?",
+      "startSec": 10.14,
+      "endSec": 11.8
+    },
+    {
+      "id": "englishpod-dialogue-0159-003",
+      "text": "I would like to buy some flowers please.",
+      "startSec": 12.08,
+      "endSec": 13.78
+    },
+    {
+      "id": "englishpod-dialogue-0159-004",
+      "text": "Something really nice.",
+      "startSec": 13.94,
+      "endSec": 15.06
+    },
+    {
+      "id": "englishpod-dialogue-0159-005",
+      "text": "I see.",
+      "startSec": 15.54,
+      "endSec": 16.06
+    },
+    {
+      "id": "englishpod-dialogue-0159-006",
+      "text": "May I ask what the occasion is?",
+      "startSec": 16.26,
+      "endSec": 17.74
+    },
+    {
+      "id": "englishpod-dialogue-0159-007",
+      "text": "It's not really an occasion.",
+      "startSec": 17.94,
+      "endSec": 19.12
+    },
+    {
+      "id": "englishpod-dialogue-0159-008",
+      "text": "It's more like I'm sorry.",
+      "startSec": 19.38,
+      "endSec": 20.64
+    },
+    {
+      "id": "englishpod-dialogue-0159-009",
+      "text": "Very well.",
+      "startSec": 21.1,
+      "endSec": 21.68
+    },
+    {
+      "id": "englishpod-dialogue-0159-010",
+      "text": "This arrangement here is very popular among regretful husbands and boyfriends.",
+      "startSec": 21.94,
+      "endSec": 25.9
+    },
+    {
+      "id": "englishpod-dialogue-0159-011",
+      "text": "It has a dozen long stem red roses with a couple of sunflowers and a single orchid that stands out.",
+      "startSec": 26.2,
+      "endSec": 31.08
+    },
+    {
+      "id": "englishpod-dialogue-0159-012",
+      "text": "It includes a small teddy bear to achieve the effect of immediate forgiveness.",
+      "startSec": 31.16,
+      "endSec": 34.64
+    },
+    {
+      "id": "englishpod-dialogue-0159-013",
+      "text": "I think I'm gonna need more than just a dozen red roses and a bear.",
+      "startSec": 34.91,
+      "endSec": 38.39
+    },
+    {
+      "id": "englishpod-dialogue-0159-014",
+      "text": "What else do you recommend?",
+      "startSec": 38.73,
+      "endSec": 39.75
+    },
+    {
+      "id": "englishpod-dialogue-0159-015",
+      "text": "Hmm, well, this is our I'm sorry I cheated on you package.",
+      "startSec": 40.39,
+      "endSec": 43.67
+    },
+    {
+      "id": "englishpod-dialogue-0159-016",
+      "text": "Two dozen red roses lined with tulips, carnations and lilies.",
+      "startSec": 44.07,
+      "endSec": 47.29
+    },
+    {
+      "id": "englishpod-dialogue-0159-017",
+      "text": "The fragrance and beauty of this flower arrangement is sure to make her forgive you.",
+      "startSec": 47.63,
+      "endSec": 51.09
+    },
+    {
+      "id": "englishpod-dialogue-0159-018",
+      "text": "I don't think that's gonna cut it.",
+      "startSec": 51.54,
+      "endSec": 53.3
+    },
+    {
+      "id": "englishpod-dialogue-0159-019",
+      "text": "I need something bigger and better.",
+      "startSec": 53.68,
+      "endSec": 55.76
+    },
+    {
+      "id": "englishpod-dialogue-0159-020",
+      "text": "I'm sorry sir, but what exactly did you do?",
+      "startSec": 56.2,
+      "endSec": 59.0
+    },
+    {
+      "id": "englishpod-dialogue-0159-021",
+      "text": "Well, I may have accidentally insinuated that she is getting chubbier.",
+      "startSec": 59.54,
+      "endSec": 64.3
+    },
+    {
+      "id": "englishpod-dialogue-0159-022",
+      "text": "Get out of my store, you jerk!",
+      "startSec": 64.76,
+      "endSec": 66.62
+    }
+  ]
+}

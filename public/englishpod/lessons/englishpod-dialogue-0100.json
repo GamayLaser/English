@@ -1,0 +1,146 @@
+{
+  "id": "englishpod-dialogue-0100",
+  "title": "EnglishPod 100 · Where are you from?",
+  "englishTitle": "Where are you from?",
+  "category": "beginner",
+  "lesson": 100,
+  "audioUrl": "/englishpod/englishpod-dialogue-0100.mp3",
+  "kind": "dg",
+  "pdfSha256": "f0a3d7b4674cb71c02f7b1b506d15b981ef4d1eb7036551076c9c840066c9890",
+  "duration": 75.363,
+  "content": "EnglishPod.com\nWhere to miss?\nHi, Crenshaw and Hawthorne at the Holiday Inn that is on that corner.\nSure thing.\nSo, where are you flying in from?\nFrom China.\nReally?\nYou don't look very Chinese to me if you don't mind me saying so.\nIt's fine.\nI am actually from Mexico.\nI was in China on a business trip visiting some local companies that manufacture bathroom products Wow sounds interesting Excuse me if I'm being a bit nosy, but how old are you?\nDon't you know it's rude to ask a lady her age?\nDon't get me wrong.\nIt's just that you seem so young and already doing business overseas Well, thank you in that case.\nI am 26 years old and what about yourself?\nI'm 40 years old and was born and raised here in the good old us of a although I have some Colombian heritage.\nReally?\nThat's great!\nDo you speak Spanish?\nUh, yeah, of course.\n¡Qué bien!\nEntonces podemos hablar en español.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0100-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.3,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0100-002",
+      "text": "Where to miss?",
+      "startSec": 7.68,
+      "endSec": 9.12
+    },
+    {
+      "id": "englishpod-dialogue-0100-003",
+      "text": "Hi, Crenshaw and Hawthorne at the Holiday Inn that is on that corner.",
+      "startSec": 9.68,
+      "endSec": 14.22
+    },
+    {
+      "id": "englishpod-dialogue-0100-004",
+      "text": "Sure thing.",
+      "startSec": 14.88,
+      "endSec": 15.64
+    },
+    {
+      "id": "englishpod-dialogue-0100-005",
+      "text": "So, where are you flying in from?",
+      "startSec": 17.18,
+      "endSec": 19.36
+    },
+    {
+      "id": "englishpod-dialogue-0100-006",
+      "text": "From China.",
+      "startSec": 19.74,
+      "endSec": 20.44
+    },
+    {
+      "id": "englishpod-dialogue-0100-007",
+      "text": "Really?",
+      "startSec": 21.14,
+      "endSec": 21.78
+    },
+    {
+      "id": "englishpod-dialogue-0100-008",
+      "text": "You don't look very Chinese to me if you don't mind me saying so.",
+      "startSec": 22.28,
+      "endSec": 24.6
+    },
+    {
+      "id": "englishpod-dialogue-0100-009",
+      "text": "It's fine.",
+      "startSec": 25.62,
+      "endSec": 26.58
+    },
+    {
+      "id": "englishpod-dialogue-0100-010",
+      "text": "I am actually from Mexico.",
+      "startSec": 26.86,
+      "endSec": 28.06
+    },
+    {
+      "id": "englishpod-dialogue-0100-011",
+      "text": "I was in China on a business trip visiting some local companies that manufacture bathroom products Wow sounds interesting Excuse me if I'm being a bit nosy, but how old are you?",
+      "startSec": 28.06,
+      "endSec": 38.44
+    },
+    {
+      "id": "englishpod-dialogue-0100-012",
+      "text": "Don't you know it's rude to ask a lady her age?",
+      "startSec": 39.32,
+      "endSec": 42.48
+    },
+    {
+      "id": "englishpod-dialogue-0100-013",
+      "text": "Don't get me wrong.",
+      "startSec": 42.74,
+      "endSec": 43.88
+    },
+    {
+      "id": "englishpod-dialogue-0100-014",
+      "text": "It's just that you seem so young and already doing business overseas Well, thank you in that case.",
+      "startSec": 43.92,
+      "endSec": 49.66
+    },
+    {
+      "id": "englishpod-dialogue-0100-015",
+      "text": "I am 26 years old and what about yourself?",
+      "startSec": 49.76,
+      "endSec": 52.62
+    },
+    {
+      "id": "englishpod-dialogue-0100-016",
+      "text": "I'm 40 years old and was born and raised here in the good old us of a although I have some Colombian heritage.",
+      "startSec": 53.68,
+      "endSec": 59.9
+    },
+    {
+      "id": "englishpod-dialogue-0100-017",
+      "text": "Really?",
+      "startSec": 60.36,
+      "endSec": 60.84
+    },
+    {
+      "id": "englishpod-dialogue-0100-018",
+      "text": "That's great!",
+      "startSec": 61.14,
+      "endSec": 61.76
+    },
+    {
+      "id": "englishpod-dialogue-0100-019",
+      "text": "Do you speak Spanish?",
+      "startSec": 61.96,
+      "endSec": 62.82
+    },
+    {
+      "id": "englishpod-dialogue-0100-020",
+      "text": "Uh, yeah, of course.",
+      "startSec": 63.48,
+      "endSec": 64.9
+    },
+    {
+      "id": "englishpod-dialogue-0100-021",
+      "text": "¡Qué bien!",
+      "startSec": 65.62,
+      "endSec": 66.06
+    },
+    {
+      "id": "englishpod-dialogue-0100-022",
+      "text": "Entonces podemos hablar en español.",
+      "startSec": 66.12,
+      "endSec": 67.42
+    }
+  ]
+}

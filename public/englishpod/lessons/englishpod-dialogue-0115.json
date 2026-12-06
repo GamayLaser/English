@@ -1,0 +1,164 @@
+{
+  "id": "englishpod-dialogue-0115",
+  "title": "EnglishPod 115 · I Don’t Feel So Good",
+  "englishTitle": "I Don’t Feel So Good",
+  "category": "beginner",
+  "lesson": 115,
+  "audioUrl": "/englishpod/englishpod-dialogue-0115.mp3",
+  "kind": "dg",
+  "pdfSha256": "34c1ef57b19edc4a12d5e6cf44ba7fd276b67d23cd7c35311fe927399a100b71",
+  "duration": 68.598,
+  "content": "EnglishPod.com\nAre you okay, man?\nYou don't look very well.\nUgh, you feel terrible.\nI went out last night with Trevor and things got a little out of hand.\nNice.\nSo where did you guys go?\nWell, we hit up a couple of local bars and met up with some friends.\nEverything was cool until Mike came along, and it turned out that it was his birthday yesterday.\nOh no!\nMike's birthday is a drink fest for sure!\nThen tell me about it.\nWe drank everything in the bar.\nIs that why you missed work today?\nYeah, I woke up this morning feeling really nauseous.\nI threw up like five times.\nEww!\nI was so dehydrated that I drank a gallon of water, and my head has been pounding all day.\nOkay, I swear, I am never going to drink again.\nToo bad, man.\nTonight, is Tracy's going away party.\nShe asked if you were gonna go.\nOh, yeah?\nI'm there.\nThere.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0115-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.56,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0115-002",
+      "text": "Are you okay, man?",
+      "startSec": 13.46,
+      "endSec": 14.9
+    },
+    {
+      "id": "englishpod-dialogue-0115-003",
+      "text": "You don't look very well.",
+      "startSec": 15.28,
+      "endSec": 16.38
+    },
+    {
+      "id": "englishpod-dialogue-0115-004",
+      "text": "Ugh, you feel terrible.",
+      "startSec": 17.14,
+      "endSec": 18.54
+    },
+    {
+      "id": "englishpod-dialogue-0115-005",
+      "text": "I went out last night with Trevor and things got a little out of hand.",
+      "startSec": 19.26,
+      "endSec": 22.82
+    },
+    {
+      "id": "englishpod-dialogue-0115-006",
+      "text": "Nice.",
+      "startSec": 23.18,
+      "endSec": 23.56
+    },
+    {
+      "id": "englishpod-dialogue-0115-007",
+      "text": "So where did you guys go?",
+      "startSec": 23.9,
+      "endSec": 24.84
+    },
+    {
+      "id": "englishpod-dialogue-0115-008",
+      "text": "Well, we hit up a couple of local bars and met up with some friends.",
+      "startSec": 25.48,
+      "endSec": 28.72
+    },
+    {
+      "id": "englishpod-dialogue-0115-009",
+      "text": "Everything was cool until Mike came along, and it turned out that it was his birthday yesterday.",
+      "startSec": 29.16,
+      "endSec": 34.58
+    },
+    {
+      "id": "englishpod-dialogue-0115-010",
+      "text": "Oh no!",
+      "startSec": 34.84,
+      "endSec": 35.5
+    },
+    {
+      "id": "englishpod-dialogue-0115-011",
+      "text": "Mike's birthday is a drink fest for sure!",
+      "startSec": 36.12,
+      "endSec": 38.3
+    },
+    {
+      "id": "englishpod-dialogue-0115-012",
+      "text": "Then tell me about it.",
+      "startSec": 38.66,
+      "endSec": 39.66
+    },
+    {
+      "id": "englishpod-dialogue-0115-013",
+      "text": "We drank everything in the bar.",
+      "startSec": 40.04,
+      "endSec": 41.66
+    },
+    {
+      "id": "englishpod-dialogue-0115-014",
+      "text": "Is that why you missed work today?",
+      "startSec": 42.04,
+      "endSec": 43.42
+    },
+    {
+      "id": "englishpod-dialogue-0115-015",
+      "text": "Yeah, I woke up this morning feeling really nauseous.",
+      "startSec": 43.9,
+      "endSec": 46.36
+    },
+    {
+      "id": "englishpod-dialogue-0115-016",
+      "text": "I threw up like five times.",
+      "startSec": 46.96,
+      "endSec": 48.64
+    },
+    {
+      "id": "englishpod-dialogue-0115-017",
+      "text": "Eww!",
+      "startSec": 48.82,
+      "endSec": 49.38
+    },
+    {
+      "id": "englishpod-dialogue-0115-018",
+      "text": "I was so dehydrated that I drank a gallon of water, and my head has been pounding all day.",
+      "startSec": 50.0,
+      "endSec": 54.9
+    },
+    {
+      "id": "englishpod-dialogue-0115-019",
+      "text": "Okay, I swear, I am never going to drink again.",
+      "startSec": 54.9,
+      "endSec": 58.5
+    },
+    {
+      "id": "englishpod-dialogue-0115-020",
+      "text": "Too bad, man.",
+      "startSec": 58.82,
+      "endSec": 59.74
+    },
+    {
+      "id": "englishpod-dialogue-0115-021",
+      "text": "Tonight, is Tracy's going away party.",
+      "startSec": 60.26,
+      "endSec": 61.82
+    },
+    {
+      "id": "englishpod-dialogue-0115-022",
+      "text": "She asked if you were gonna go.",
+      "startSec": 61.86,
+      "endSec": 62.9
+    },
+    {
+      "id": "englishpod-dialogue-0115-023",
+      "text": "Oh, yeah?",
+      "startSec": 63.02,
+      "endSec": 63.34
+    },
+    {
+      "id": "englishpod-dialogue-0115-024",
+      "text": "I'm there.",
+      "startSec": 63.62,
+      "endSec": 64.0
+    },
+    {
+      "id": "englishpod-dialogue-0115-025",
+      "text": "There.",
+      "startSec": 64.0,
+      "endSec": 64.1
+    }
+  ]
+}

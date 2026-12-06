@@ -1,0 +1,140 @@
+{
+  "id": "englishpod-dialogue-0113",
+  "title": "EnglishPod 113 · Sorry I’m Late",
+  "englishTitle": "Sorry I’m Late",
+  "category": "beginner",
+  "lesson": 113,
+  "audioUrl": "/englishpod/englishpod-dialogue-0113.mp3",
+  "kind": "dg",
+  "pdfSha256": "2e115896c091983ff97b25073923ec9dfe4ba87f2c15b98542bfc37afca66ef6",
+  "duration": 65.228,
+  "content": "EnglishPod.com\nWhere is everyone?\nWe were supposed to start 15 minutes ago.\nJoe called and said she'd be here in a sec.\nShe said she got tied up with a client.\nSorry I'm late everyone.\nThere was a huge traffic jam on the highway this morning.\nMorning everyone.\nAre you stuck in traffic as well Jess?\nThere was a huge pile up on the highway.\nand traffic was backed up for miles.\nScotch has called and said that he's running late.\nHis last meeting ran over, but he's on his way now.\nGuys, this is not acceptable.\nIf I say the meeting starts at 10, the meeting starts at 10, not 10.01, and definitely not 10.20.\nAll right, let's get started.\nSo the first thing I wanted to talk about is our...\nI'm really sorry, everyone.\nI know I'm late, but really, it's not my fault.\nI was getting a coffee at Starbucks and the line was way, way too long.\nI was waiting for 20 minutes to get my coffee.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0113-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.6,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0113-002",
+      "text": "Where is everyone?",
+      "startSec": 10.92,
+      "endSec": 12.1
+    },
+    {
+      "id": "englishpod-dialogue-0113-003",
+      "text": "We were supposed to start 15 minutes ago.",
+      "startSec": 12.46,
+      "endSec": 14.24
+    },
+    {
+      "id": "englishpod-dialogue-0113-004",
+      "text": "Joe called and said she'd be here in a sec.",
+      "startSec": 14.76,
+      "endSec": 16.64
+    },
+    {
+      "id": "englishpod-dialogue-0113-005",
+      "text": "She said she got tied up with a client.",
+      "startSec": 16.84,
+      "endSec": 18.54
+    },
+    {
+      "id": "englishpod-dialogue-0113-006",
+      "text": "Sorry I'm late everyone.",
+      "startSec": 19.52,
+      "endSec": 20.64
+    },
+    {
+      "id": "englishpod-dialogue-0113-007",
+      "text": "There was a huge traffic jam on the highway this morning.",
+      "startSec": 20.84,
+      "endSec": 23.18
+    },
+    {
+      "id": "englishpod-dialogue-0113-008",
+      "text": "Morning everyone.",
+      "startSec": 24.36,
+      "endSec": 25.16
+    },
+    {
+      "id": "englishpod-dialogue-0113-009",
+      "text": "Are you stuck in traffic as well Jess?",
+      "startSec": 25.56,
+      "endSec": 26.96
+    },
+    {
+      "id": "englishpod-dialogue-0113-010",
+      "text": "There was a huge pile up on the highway.",
+      "startSec": 27.24,
+      "endSec": 28.6
+    },
+    {
+      "id": "englishpod-dialogue-0113-011",
+      "text": "and traffic was backed up for miles.",
+      "startSec": 28.94,
+      "endSec": 30.92
+    },
+    {
+      "id": "englishpod-dialogue-0113-012",
+      "text": "Scotch has called and said that he's running late.",
+      "startSec": 31.64,
+      "endSec": 33.6
+    },
+    {
+      "id": "englishpod-dialogue-0113-013",
+      "text": "His last meeting ran over, but he's on his way now.",
+      "startSec": 33.74,
+      "endSec": 36.1
+    },
+    {
+      "id": "englishpod-dialogue-0113-014",
+      "text": "Guys, this is not acceptable.",
+      "startSec": 38.72,
+      "endSec": 40.4
+    },
+    {
+      "id": "englishpod-dialogue-0113-015",
+      "text": "If I say the meeting starts at 10, the meeting starts at 10, not 10.01, and definitely not 10.20.",
+      "startSec": 40.88,
+      "endSec": 46.52
+    },
+    {
+      "id": "englishpod-dialogue-0113-016",
+      "text": "All right, let's get started.",
+      "startSec": 46.7,
+      "endSec": 48.26
+    },
+    {
+      "id": "englishpod-dialogue-0113-017",
+      "text": "So the first thing I wanted to talk about is our...",
+      "startSec": 48.62,
+      "endSec": 50.48
+    },
+    {
+      "id": "englishpod-dialogue-0113-018",
+      "text": "I'm really sorry, everyone.",
+      "startSec": 50.48,
+      "endSec": 51.48
+    },
+    {
+      "id": "englishpod-dialogue-0113-019",
+      "text": "I know I'm late, but really, it's not my fault.",
+      "startSec": 51.8,
+      "endSec": 53.76
+    },
+    {
+      "id": "englishpod-dialogue-0113-020",
+      "text": "I was getting a coffee at Starbucks and the line was way, way too long.",
+      "startSec": 53.84,
+      "endSec": 57.08
+    },
+    {
+      "id": "englishpod-dialogue-0113-021",
+      "text": "I was waiting for 20 minutes to get my coffee.",
+      "startSec": 57.08,
+      "endSec": 59.46
+    }
+  ]
+}

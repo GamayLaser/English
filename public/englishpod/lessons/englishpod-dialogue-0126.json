@@ -1,0 +1,188 @@
+{
+  "id": "englishpod-dialogue-0126",
+  "title": "EnglishPod 126 · That’s Funny!",
+  "englishTitle": "That’s Funny!",
+  "category": "beginner",
+  "lesson": 126,
+  "audioUrl": "/englishpod/englishpod-dialogue-0126.mp3",
+  "kind": "dg",
+  "pdfSha256": "ebe25fcf1615b24db4f25e7e998864244118a5948ed2a410cebbdf5a1c2fcd96",
+  "duration": 118.962,
+  "content": "EnglishPod.com\nHello everyone and welcome to Open Mike Night.\nYou're in for a real treat as we've got a lot of great comics here with us tonight.\nFirst up, we have a very funny man coming straight from the state of Montana, Robert Hicks.\nThank you everyone.\nWell, what a lovely crowd.\nYou know there's nothing I love better than stand-up comedy.\nYou know, I've been working on my routine for months now, and I've got some real zingers for you tonight.\nLet's start out with some short jokes.\nHow about that?\nWhere do you find a one-legged dog?\nWhere you left it?\nGet it?\nMmm, anyways.\nWhat do you call a sheep with no legs?\nA cloud!\nOh, tough crowd.\nAlright, now you're gonna love this joke.\nIt's hilarious.\nWhat do cows do for entertainment?\nThey rent movies movies Okay,\nokay, okay, we've got a okay.\nWe've got a few hecklers in the audience, but this one is good What does a fish say when it runs into a wall?\nDamn Okay,\nokay, okay last one.\nWhy do gorillas have big nostrils?\nCuz they got big fingers\nThanks\neveryone that was my time",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0126-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.54
+    },
+    {
+      "id": "englishpod-dialogue-0126-002",
+      "text": "Hello everyone and welcome to Open Mike Night.",
+      "startSec": 5.81,
+      "endSec": 9.75
+    },
+    {
+      "id": "englishpod-dialogue-0126-003",
+      "text": "You're in for a real treat as we've got a lot of great comics here with us tonight.",
+      "startSec": 9.89,
+      "endSec": 14.49
+    },
+    {
+      "id": "englishpod-dialogue-0126-004",
+      "text": "First up, we have a very funny man coming straight from the state of Montana, Robert Hicks.",
+      "startSec": 14.87,
+      "endSec": 20.89
+    },
+    {
+      "id": "englishpod-dialogue-0126-005",
+      "text": "Thank you everyone.",
+      "startSec": 22.87,
+      "endSec": 24.19
+    },
+    {
+      "id": "englishpod-dialogue-0126-006",
+      "text": "Well, what a lovely crowd.",
+      "startSec": 24.63,
+      "endSec": 26.11
+    },
+    {
+      "id": "englishpod-dialogue-0126-007",
+      "text": "You know there's nothing I love better than stand-up comedy.",
+      "startSec": 26.59,
+      "endSec": 30.31
+    },
+    {
+      "id": "englishpod-dialogue-0126-008",
+      "text": "You know, I've been working on my routine for months now, and I've got some real zingers for you tonight.",
+      "startSec": 30.62,
+      "endSec": 36.24
+    },
+    {
+      "id": "englishpod-dialogue-0126-009",
+      "text": "Let's start out with some short jokes.",
+      "startSec": 36.6,
+      "endSec": 39.18
+    },
+    {
+      "id": "englishpod-dialogue-0126-010",
+      "text": "How about that?",
+      "startSec": 39.22,
+      "endSec": 39.78
+    },
+    {
+      "id": "englishpod-dialogue-0126-011",
+      "text": "Where do you find a one-legged dog?",
+      "startSec": 40.3,
+      "endSec": 42.76
+    },
+    {
+      "id": "englishpod-dialogue-0126-012",
+      "text": "Where you left it?",
+      "startSec": 45.37,
+      "endSec": 46.73
+    },
+    {
+      "id": "englishpod-dialogue-0126-013",
+      "text": "Get it?",
+      "startSec": 50.81,
+      "endSec": 51.43
+    },
+    {
+      "id": "englishpod-dialogue-0126-014",
+      "text": "Mmm, anyways.",
+      "startSec": 52.03,
+      "endSec": 53.05
+    },
+    {
+      "id": "englishpod-dialogue-0126-015",
+      "text": "What do you call a sheep with no legs?",
+      "startSec": 53.61,
+      "endSec": 55.99
+    },
+    {
+      "id": "englishpod-dialogue-0126-016",
+      "text": "A cloud!",
+      "startSec": 57.9,
+      "endSec": 58.48
+    },
+    {
+      "id": "englishpod-dialogue-0126-017",
+      "text": "Oh, tough crowd.",
+      "startSec": 60.74,
+      "endSec": 61.64
+    },
+    {
+      "id": "englishpod-dialogue-0126-018",
+      "text": "Alright, now you're gonna love this joke.",
+      "startSec": 61.88,
+      "endSec": 63.9
+    },
+    {
+      "id": "englishpod-dialogue-0126-019",
+      "text": "It's hilarious.",
+      "startSec": 64.1,
+      "endSec": 64.76
+    },
+    {
+      "id": "englishpod-dialogue-0126-020",
+      "text": "What do cows do for entertainment?",
+      "startSec": 65.12,
+      "endSec": 67.22
+    },
+    {
+      "id": "englishpod-dialogue-0126-021",
+      "text": "They rent movies movies Okay,",
+      "startSec": 68.43,
+      "endSec": 73.93
+    },
+    {
+      "id": "englishpod-dialogue-0126-022",
+      "text": "okay, okay, we've got a okay.",
+      "startSec": 78.45,
+      "endSec": 80.37
+    },
+    {
+      "id": "englishpod-dialogue-0126-023",
+      "text": "We've got a few hecklers in the audience, but this one is good What does a fish say when it runs into a wall?",
+      "startSec": 80.37,
+      "endSec": 86.37
+    },
+    {
+      "id": "englishpod-dialogue-0126-024",
+      "text": "Damn Okay,",
+      "startSec": 87.85,
+      "endSec": 89.59
+    },
+    {
+      "id": "englishpod-dialogue-0126-025",
+      "text": "okay, okay last one.",
+      "startSec": 96.49,
+      "endSec": 97.78
+    },
+    {
+      "id": "englishpod-dialogue-0126-026",
+      "text": "Why do gorillas have big nostrils?",
+      "startSec": 97.78,
+      "endSec": 100.45
+    },
+    {
+      "id": "englishpod-dialogue-0126-027",
+      "text": "Cuz they got big fingers",
+      "startSec": 101.59,
+      "endSec": 103.41
+    },
+    {
+      "id": "englishpod-dialogue-0126-028",
+      "text": "Thanks",
+      "startSec": 106.51,
+      "endSec": 108.77
+    },
+    {
+      "id": "englishpod-dialogue-0126-029",
+      "text": "everyone that was my time",
+      "startSec": 110.98,
+      "endSec": 112.16
+    }
+  ]
+}

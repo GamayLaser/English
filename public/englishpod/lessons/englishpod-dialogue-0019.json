@@ -1,0 +1,170 @@
+{
+  "id": "englishpod-dialogue-0019",
+  "title": "EnglishPod 019 · Christmas Chronicles I",
+  "englishTitle": "Christmas Chronicles I",
+  "category": "beginner",
+  "lesson": 19,
+  "audioUrl": "/englishpod/englishpod-dialogue-0019.mp3",
+  "kind": "dg",
+  "pdfSha256": "5c3fc9e72c86cdee233b709c2f84781c8736622ccb842aa5f247d992c807238a",
+  "duration": 101.799,
+  "content": "I hate working on Christmas Eve.\nWhoa!\nGet a load of this guy.\nCome in central.\nI think we got ourselves a situation here.\nHere.\nLicense and registration please.\nHave you been drinking tonight, sir?\nI had one or two glasses of eggnog, but nothing else.\nStep out of the vehicle, please.\nSir, what do you have in the back?\nDon't take that tone with me.\nDo you have an invoice for these items?\nYou are under arrest, sir.\nYou have the right to remain silent.\nYou better not power.\nYou better not cry.\nAnything you say can and will be used against you.\nYou have the right to an attorney.\nIf you can't afford one, the state will appoint one for you.\nDo you understand these rights that have just been read to you?\nYou can't take me to jail?\nWhat about my sleigh?\nIt's Christmas Eve.\nI have presents to deliver.\nRoonhulf, Prancer, Dancer, good health!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0019-001",
+      "text": "I hate working on Christmas Eve.",
+      "startSec": 10.02,
+      "endSec": 12.0
+    },
+    {
+      "id": "englishpod-dialogue-0019-002",
+      "text": "Whoa!",
+      "startSec": 13.6,
+      "endSec": 14.12
+    },
+    {
+      "id": "englishpod-dialogue-0019-003",
+      "text": "Get a load of this guy.",
+      "startSec": 14.44,
+      "endSec": 15.44
+    },
+    {
+      "id": "englishpod-dialogue-0019-004",
+      "text": "Come in central.",
+      "startSec": 15.78,
+      "endSec": 16.56
+    },
+    {
+      "id": "englishpod-dialogue-0019-005",
+      "text": "I think we got ourselves a situation here.",
+      "startSec": 16.66,
+      "endSec": 18.22
+    },
+    {
+      "id": "englishpod-dialogue-0019-006",
+      "text": "Here.",
+      "startSec": 18.22,
+      "endSec": 18.32
+    },
+    {
+      "id": "englishpod-dialogue-0019-007",
+      "text": "License and registration please.",
+      "startSec": 33.04,
+      "endSec": 34.66
+    },
+    {
+      "id": "englishpod-dialogue-0019-008",
+      "text": "Have you been drinking tonight, sir?",
+      "startSec": 35.52,
+      "endSec": 37.14
+    },
+    {
+      "id": "englishpod-dialogue-0019-009",
+      "text": "I had one or two glasses of eggnog, but nothing else.",
+      "startSec": 38.48,
+      "endSec": 42.02
+    },
+    {
+      "id": "englishpod-dialogue-0019-010",
+      "text": "Step out of the vehicle, please.",
+      "startSec": 42.66,
+      "endSec": 44.04
+    },
+    {
+      "id": "englishpod-dialogue-0019-011",
+      "text": "Sir, what do you have in the back?",
+      "startSec": 44.48,
+      "endSec": 46.02
+    },
+    {
+      "id": "englishpod-dialogue-0019-012",
+      "text": "Don't take that tone with me.",
+      "startSec": 51.08,
+      "endSec": 52.48
+    },
+    {
+      "id": "englishpod-dialogue-0019-013",
+      "text": "Do you have an invoice for these items?",
+      "startSec": 53.0,
+      "endSec": 54.48
+    },
+    {
+      "id": "englishpod-dialogue-0019-014",
+      "text": "You are under arrest, sir.",
+      "startSec": 60.26,
+      "endSec": 62.22
+    },
+    {
+      "id": "englishpod-dialogue-0019-015",
+      "text": "You have the right to remain silent.",
+      "startSec": 62.38,
+      "endSec": 63.96
+    },
+    {
+      "id": "englishpod-dialogue-0019-016",
+      "text": "You better not power.",
+      "startSec": 64.14,
+      "endSec": 65.08
+    },
+    {
+      "id": "englishpod-dialogue-0019-017",
+      "text": "You better not cry.",
+      "startSec": 65.14,
+      "endSec": 66.06
+    },
+    {
+      "id": "englishpod-dialogue-0019-018",
+      "text": "Anything you say can and will be used against you.",
+      "startSec": 66.28,
+      "endSec": 69.12
+    },
+    {
+      "id": "englishpod-dialogue-0019-019",
+      "text": "You have the right to an attorney.",
+      "startSec": 69.28,
+      "endSec": 70.24
+    },
+    {
+      "id": "englishpod-dialogue-0019-020",
+      "text": "If you can't afford one, the state will appoint one for you.",
+      "startSec": 70.4,
+      "endSec": 73.06
+    },
+    {
+      "id": "englishpod-dialogue-0019-021",
+      "text": "Do you understand these rights that have just been read to you?",
+      "startSec": 73.08,
+      "endSec": 75.22
+    },
+    {
+      "id": "englishpod-dialogue-0019-022",
+      "text": "You can't take me to jail?",
+      "startSec": 75.22,
+      "endSec": 77.44
+    },
+    {
+      "id": "englishpod-dialogue-0019-023",
+      "text": "What about my sleigh?",
+      "startSec": 77.84,
+      "endSec": 79.28
+    },
+    {
+      "id": "englishpod-dialogue-0019-024",
+      "text": "It's Christmas Eve.",
+      "startSec": 79.5,
+      "endSec": 80.54
+    },
+    {
+      "id": "englishpod-dialogue-0019-025",
+      "text": "I have presents to deliver.",
+      "startSec": 80.88,
+      "endSec": 82.24
+    },
+    {
+      "id": "englishpod-dialogue-0019-026",
+      "text": "Roonhulf, Prancer, Dancer, good health!",
+      "startSec": 82.64,
+      "endSec": 85.66
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "englishpod-dialogue-0182",
+  "title": "EnglishPod 182 · Lesson 182",
+  "englishTitle": "Lesson 182",
+  "category": "beginner",
+  "lesson": 182,
+  "audioUrl": "/englishpod/englishpod-dialogue-0182.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 68.885,
+  "content": "EnglishPod.com\nWhat do you think of this one?\nEh, so-so.\nAnd this one?\nToo flashy?\nNah, not too flashy.\nUgh, and this sweater from my aunt, isn't it hideous?\nI guess.\nAre you even listening?\nI'm trying to have a conversation with you.\nAnd I'm trying to watch the game, but you're yapping on about your new clothes.\nWell, I have to decide which gifts to keep and which to exchange for better ones when I go to the boxing day sales this afternoon.\nWell, could you do me the favor of making this quick?\nIt's the third quarter you've been blabbering on since the first.\nOh, your precious game.\nYou watch the same game every year, and each year your beloved hometown team loses by at least three goals.\nOh, no you didn't.\nYou didn't just insult the Salisbury seals, did you?\nWhy don't you just go return all those stupid clothes and not come back until the sales are over?\nI might just enjoy your stupid game.\nAnd Merry Christmas.\nMerry Christmas!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0182-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.56,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0182-002",
+      "text": "What do you think of this one?",
+      "startSec": 5.78,
+      "endSec": 9.5
+    },
+    {
+      "id": "englishpod-dialogue-0182-003",
+      "text": "Eh, so-so.",
+      "startSec": 9.88,
+      "endSec": 11.06
+    },
+    {
+      "id": "englishpod-dialogue-0182-004",
+      "text": "And this one?",
+      "startSec": 11.32,
+      "endSec": 12.04
+    },
+    {
+      "id": "englishpod-dialogue-0182-005",
+      "text": "Too flashy?",
+      "startSec": 12.2,
+      "endSec": 12.82
+    },
+    {
+      "id": "englishpod-dialogue-0182-006",
+      "text": "Nah, not too flashy.",
+      "startSec": 13.42,
+      "endSec": 14.56
+    },
+    {
+      "id": "englishpod-dialogue-0182-007",
+      "text": "Ugh, and this sweater from my aunt, isn't it hideous?",
+      "startSec": 14.92,
+      "endSec": 17.98
+    },
+    {
+      "id": "englishpod-dialogue-0182-008",
+      "text": "I guess.",
+      "startSec": 18.1,
+      "endSec": 18.7
+    },
+    {
+      "id": "englishpod-dialogue-0182-009",
+      "text": "Are you even listening?",
+      "startSec": 19.0,
+      "endSec": 19.98
+    },
+    {
+      "id": "englishpod-dialogue-0182-010",
+      "text": "I'm trying to have a conversation with you.",
+      "startSec": 20.1,
+      "endSec": 21.74
+    },
+    {
+      "id": "englishpod-dialogue-0182-011",
+      "text": "And I'm trying to watch the game, but you're yapping on about your new clothes.",
+      "startSec": 22.06,
+      "endSec": 25.82
+    },
+    {
+      "id": "englishpod-dialogue-0182-012",
+      "text": "Well, I have to decide which gifts to keep and which to exchange for better ones when I go to the boxing day sales this afternoon.",
+      "startSec": 26.14,
+      "endSec": 31.88
+    },
+    {
+      "id": "englishpod-dialogue-0182-013",
+      "text": "Well, could you do me the favor of making this quick?",
+      "startSec": 32.33,
+      "endSec": 34.99
+    },
+    {
+      "id": "englishpod-dialogue-0182-014",
+      "text": "It's the third quarter you've been blabbering on since the first.",
+      "startSec": 35.09,
+      "endSec": 37.91
+    },
+    {
+      "id": "englishpod-dialogue-0182-015",
+      "text": "Oh, your precious game.",
+      "startSec": 38.29,
+      "endSec": 39.77
+    },
+    {
+      "id": "englishpod-dialogue-0182-016",
+      "text": "You watch the same game every year, and each year your beloved hometown team loses by at least three goals.",
+      "startSec": 40.07,
+      "endSec": 46.39
+    },
+    {
+      "id": "englishpod-dialogue-0182-017",
+      "text": "Oh, no you didn't.",
+      "startSec": 46.69,
+      "endSec": 48.21
+    },
+    {
+      "id": "englishpod-dialogue-0182-018",
+      "text": "You didn't just insult the Salisbury seals, did you?",
+      "startSec": 48.47,
+      "endSec": 51.21
+    },
+    {
+      "id": "englishpod-dialogue-0182-019",
+      "text": "Why don't you just go return all those stupid clothes and not come back until the sales are over?",
+      "startSec": 51.79,
+      "endSec": 57.17
+    },
+    {
+      "id": "englishpod-dialogue-0182-020",
+      "text": "I might just enjoy your stupid game.",
+      "startSec": 57.27,
+      "endSec": 59.69
+    },
+    {
+      "id": "englishpod-dialogue-0182-021",
+      "text": "And Merry Christmas.",
+      "startSec": 59.85,
+      "endSec": 61.03
+    },
+    {
+      "id": "englishpod-dialogue-0182-022",
+      "text": "Merry Christmas!",
+      "startSec": 61.09,
+      "endSec": 61.81
+    }
+  ]
+}

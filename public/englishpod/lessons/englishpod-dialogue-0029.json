@@ -1,0 +1,170 @@
+{
+  "id": "englishpod-dialogue-0029",
+  "title": "EnglishPod 029 · Investing in Emerging Markets",
+  "englishTitle": "Investing in Emerging Markets",
+  "category": "advanced",
+  "lesson": 29,
+  "audioUrl": "/englishpod/englishpod-dialogue-0029.mp3",
+  "kind": "dg",
+  "pdfSha256": "15f223b7d5f188b6bd93229557fbef5fd88bd694c96c760cc47ba05d09d490f8",
+  "duration": 95.007,
+  "content": "EnglishPod.com\nDad,\nI'd like to borrow some money.\nSure, Johnny.\nHow much do you need?\nFive bucks?\nCome on, Dad.\nI need 30,000.\nI want to get into the market.\nYou know, I'm tired of hearing all this news about the economic downturn, the inevitable recession, people stuffing their money in their mattresses.\nI look at this as an opportunity.\nThis is a chance for me to get a jumpstart on building my nest egg.\nI don't know about that, with all the uncertainty in the markets right now, it'll be a very unwise decision to invest.\nI don't know if you're aware, son, but there has been a lot of turmoil in the markets recently.\nThere have already been half a million layoffs in the last few months, and we have no idea how the proposed stimulus package will impact upon the economy.\nThere's just too much instability.\nI just wouldn't feel comfortable investing in this climate.\nBut look at it this way, every challenge is an opportunity.\nIn any way, I'm not talking about investing in the domestic market, there are emerging markets that promise great returns.\nLook at China for example, they have 1.4 billion people, half a billion of whom have recently entered the middle class.\nHere alone, the aggregate demand for consumer goods represents an amazing wealth generating opportunity.\nOh come on son, you're looking at this too naively.\nThe Chinese market has exhibited a great deal of instability, and their currency has been devalued by almost a whole percentage point.\nFine then, if that's the way you feel, so be it.\nBut you're losing out on a great opportunity here.\nI'm gonna hit up mom for the cash.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0029-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.68,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0029-002",
+      "text": "Dad,",
+      "startSec": 7.44,
+      "endSec": 7.88
+    },
+    {
+      "id": "englishpod-dialogue-0029-003",
+      "text": "I'd like to borrow some money.",
+      "startSec": 9.46,
+      "endSec": 10.56
+    },
+    {
+      "id": "englishpod-dialogue-0029-004",
+      "text": "Sure, Johnny.",
+      "startSec": 11.12,
+      "endSec": 11.8
+    },
+    {
+      "id": "englishpod-dialogue-0029-005",
+      "text": "How much do you need?",
+      "startSec": 11.86,
+      "endSec": 12.54
+    },
+    {
+      "id": "englishpod-dialogue-0029-006",
+      "text": "Five bucks?",
+      "startSec": 12.76,
+      "endSec": 13.36
+    },
+    {
+      "id": "englishpod-dialogue-0029-007",
+      "text": "Come on, Dad.",
+      "startSec": 14.12,
+      "endSec": 14.84
+    },
+    {
+      "id": "englishpod-dialogue-0029-008",
+      "text": "I need 30,000.",
+      "startSec": 15.04,
+      "endSec": 16.04
+    },
+    {
+      "id": "englishpod-dialogue-0029-009",
+      "text": "I want to get into the market.",
+      "startSec": 16.2,
+      "endSec": 17.22
+    },
+    {
+      "id": "englishpod-dialogue-0029-010",
+      "text": "You know, I'm tired of hearing all this news about the economic downturn, the inevitable recession, people stuffing their money in their mattresses.",
+      "startSec": 17.56,
+      "endSec": 23.9
+    },
+    {
+      "id": "englishpod-dialogue-0029-011",
+      "text": "I look at this as an opportunity.",
+      "startSec": 24.14,
+      "endSec": 25.54
+    },
+    {
+      "id": "englishpod-dialogue-0029-012",
+      "text": "This is a chance for me to get a jumpstart on building my nest egg.",
+      "startSec": 25.88,
+      "endSec": 28.46
+    },
+    {
+      "id": "englishpod-dialogue-0029-013",
+      "text": "I don't know about that, with all the uncertainty in the markets right now, it'll be a very unwise decision to invest.",
+      "startSec": 28.46,
+      "endSec": 33.7
+    },
+    {
+      "id": "englishpod-dialogue-0029-014",
+      "text": "I don't know if you're aware, son, but there has been a lot of turmoil in the markets recently.",
+      "startSec": 34.3,
+      "endSec": 38.34
+    },
+    {
+      "id": "englishpod-dialogue-0029-015",
+      "text": "There have already been half a million layoffs in the last few months, and we have no idea how the proposed stimulus package will impact upon the economy.",
+      "startSec": 39.1,
+      "endSec": 46.82
+    },
+    {
+      "id": "englishpod-dialogue-0029-016",
+      "text": "There's just too much instability.",
+      "startSec": 47.2,
+      "endSec": 48.72
+    },
+    {
+      "id": "englishpod-dialogue-0029-017",
+      "text": "I just wouldn't feel comfortable investing in this climate.",
+      "startSec": 49.4,
+      "endSec": 51.6
+    },
+    {
+      "id": "englishpod-dialogue-0029-018",
+      "text": "But look at it this way, every challenge is an opportunity.",
+      "startSec": 51.96,
+      "endSec": 54.5
+    },
+    {
+      "id": "englishpod-dialogue-0029-019",
+      "text": "In any way, I'm not talking about investing in the domestic market, there are emerging markets that promise great returns.",
+      "startSec": 54.5,
+      "endSec": 60.26
+    },
+    {
+      "id": "englishpod-dialogue-0029-020",
+      "text": "Look at China for example, they have 1.4 billion people, half a billion of whom have recently entered the middle class.",
+      "startSec": 60.62,
+      "endSec": 66.08
+    },
+    {
+      "id": "englishpod-dialogue-0029-021",
+      "text": "Here alone, the aggregate demand for consumer goods represents an amazing wealth generating opportunity.",
+      "startSec": 66.74,
+      "endSec": 71.28
+    },
+    {
+      "id": "englishpod-dialogue-0029-022",
+      "text": "Oh come on son, you're looking at this too naively.",
+      "startSec": 71.84,
+      "endSec": 74.42
+    },
+    {
+      "id": "englishpod-dialogue-0029-023",
+      "text": "The Chinese market has exhibited a great deal of instability, and their currency has been devalued by almost a whole percentage point.",
+      "startSec": 74.86,
+      "endSec": 81.06
+    },
+    {
+      "id": "englishpod-dialogue-0029-024",
+      "text": "Fine then, if that's the way you feel, so be it.",
+      "startSec": 81.54,
+      "endSec": 84.18
+    },
+    {
+      "id": "englishpod-dialogue-0029-025",
+      "text": "But you're losing out on a great opportunity here.",
+      "startSec": 84.32,
+      "endSec": 86.28
+    },
+    {
+      "id": "englishpod-dialogue-0029-026",
+      "text": "I'm gonna hit up mom for the cash.",
+      "startSec": 86.6,
+      "endSec": 87.92
+    }
+  ]
+}

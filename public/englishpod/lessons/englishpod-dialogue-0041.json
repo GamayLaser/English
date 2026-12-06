@@ -1,0 +1,140 @@
+{
+  "id": "englishpod-dialogue-0041",
+  "title": "EnglishPod 041 · Movie Trailer",
+  "englishTitle": "Movie Trailer",
+  "category": "beginner",
+  "lesson": 41,
+  "audioUrl": "/englishpod/englishpod-dialogue-0041.mp3",
+  "kind": "dg",
+  "pdfSha256": "41cc87e6b304e8ff9b84ccc9108018a2656bfa1b8c5e5c2a556c3fd16ca03408",
+  "duration": 107.285,
+  "content": "EnglishPod.com\nLook!\nIn a digital world, even the strongest must fight for survival.\nTwo people possess a secret so valuable, so powerful, They have to defend it at all costs.\nI don't care where they are.\nI don't care what it takes.\nYou find them and bring them to me.\nThey only had one chance, and their chance was to fight back.\nWith a little help from the governor.\nThis is me.\nWe have to get them off of there.\nNo matter what.\nNothing will prevent them from doing their job.\nDouble the action.\nGet down!\nTriple the excitement.\nGet down again!\nThis summer, nothing will stand in their way.\nI'm gonna make them all forget about people.\nTwo hosts, one podcast.\nEnglishPod, coming to a theater near you.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0041-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.0,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0041-002",
+      "text": "Look!",
+      "startSec": 11.62,
+      "endSec": 12.82
+    },
+    {
+      "id": "englishpod-dialogue-0041-003",
+      "text": "In a digital world, even the strongest must fight for survival.",
+      "startSec": 13.66,
+      "endSec": 18.42
+    },
+    {
+      "id": "englishpod-dialogue-0041-004",
+      "text": "Two people possess a secret so valuable, so powerful, They have to defend it at all costs.",
+      "startSec": 22.56,
+      "endSec": 31.98
+    },
+    {
+      "id": "englishpod-dialogue-0041-005",
+      "text": "I don't care where they are.",
+      "startSec": 32.46,
+      "endSec": 34.22
+    },
+    {
+      "id": "englishpod-dialogue-0041-006",
+      "text": "I don't care what it takes.",
+      "startSec": 34.44,
+      "endSec": 35.88
+    },
+    {
+      "id": "englishpod-dialogue-0041-007",
+      "text": "You find them and bring them to me.",
+      "startSec": 36.28,
+      "endSec": 39.16
+    },
+    {
+      "id": "englishpod-dialogue-0041-008",
+      "text": "They only had one chance, and their chance was to fight back.",
+      "startSec": 39.82,
+      "endSec": 45.3
+    },
+    {
+      "id": "englishpod-dialogue-0041-009",
+      "text": "With a little help from the governor.",
+      "startSec": 59.06,
+      "endSec": 61.5
+    },
+    {
+      "id": "englishpod-dialogue-0041-010",
+      "text": "This is me.",
+      "startSec": 62.8,
+      "endSec": 63.84
+    },
+    {
+      "id": "englishpod-dialogue-0041-011",
+      "text": "We have to get them off of there.",
+      "startSec": 63.98,
+      "endSec": 65.52
+    },
+    {
+      "id": "englishpod-dialogue-0041-012",
+      "text": "No matter what.",
+      "startSec": 65.74,
+      "endSec": 66.62
+    },
+    {
+      "id": "englishpod-dialogue-0041-013",
+      "text": "Nothing will prevent them from doing their job.",
+      "startSec": 67.56,
+      "endSec": 70.38
+    },
+    {
+      "id": "englishpod-dialogue-0041-014",
+      "text": "Double the action.",
+      "startSec": 71.34,
+      "endSec": 72.64
+    },
+    {
+      "id": "englishpod-dialogue-0041-015",
+      "text": "Get down!",
+      "startSec": 73.14,
+      "endSec": 73.74
+    },
+    {
+      "id": "englishpod-dialogue-0041-016",
+      "text": "Triple the excitement.",
+      "startSec": 74.7,
+      "endSec": 76.1
+    },
+    {
+      "id": "englishpod-dialogue-0041-017",
+      "text": "Get down again!",
+      "startSec": 76.96,
+      "endSec": 77.72
+    },
+    {
+      "id": "englishpod-dialogue-0041-018",
+      "text": "This summer, nothing will stand in their way.",
+      "startSec": 78.9,
+      "endSec": 82.26
+    },
+    {
+      "id": "englishpod-dialogue-0041-019",
+      "text": "I'm gonna make them all forget about people.",
+      "startSec": 84.6,
+      "endSec": 86.84
+    },
+    {
+      "id": "englishpod-dialogue-0041-020",
+      "text": "Two hosts, one podcast.",
+      "startSec": 95.62,
+      "endSec": 98.18
+    },
+    {
+      "id": "englishpod-dialogue-0041-021",
+      "text": "EnglishPod, coming to a theater near you.",
+      "startSec": 100.28,
+      "endSec": 103.28
+    }
+  ]
+}

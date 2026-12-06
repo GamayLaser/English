@@ -1,0 +1,170 @@
+{
+  "id": "englishpod-dialogue-0114",
+  "title": "EnglishPod 114 · 1980’s",
+  "englishTitle": "1980’s",
+  "category": "beginner",
+  "lesson": 114,
+  "audioUrl": "/englishpod/englishpod-dialogue-0114.mp3",
+  "kind": "dg",
+  "pdfSha256": "25e6573978de1ead1d1910e209a396dc16aefae7cfbe3fa567e63e671389ffc1",
+  "duration": 68.284,
+  "content": "EnglishPod.com.\nJim, what's up man?\nCharlie, is that your ride?\nIt's butt ugly dude.\nDon't be an airhead!\nThis is a 1969 Chevy Impala.\nI just need to fix it up a bit.\nIn a couple of months this baby is gonna be wicked.\nNot even!\nCheck it out!\nNow that's a fresh ride.\nToo bad the driver's a major dweeb.\nAnyone can have a car like that if their daddy's loaded like his.\nHe's coming this way, be cool.\nHey guys, what do you think of my automobile?\nIsn't it bad to the bone?\nWord!\nThe ladies are gonna be lining up to get with you when they see you driving around in that car.\nYou really think so?\nFor sure!\nAwesome!\nPsych!\nYou totally fell for it!\nYou're a real scumbag, Charlie.\nWhen I do the nasty with the prom queen, we'll see who has the last laugh.\nDude, don't have a cow!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0114-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.54
+    },
+    {
+      "id": "englishpod-dialogue-0114-002",
+      "text": "Jim, what's up man?",
+      "startSec": 8.84,
+      "endSec": 10.44
+    },
+    {
+      "id": "englishpod-dialogue-0114-003",
+      "text": "Charlie, is that your ride?",
+      "startSec": 10.64,
+      "endSec": 12.76
+    },
+    {
+      "id": "englishpod-dialogue-0114-004",
+      "text": "It's butt ugly dude.",
+      "startSec": 13.16,
+      "endSec": 14.72
+    },
+    {
+      "id": "englishpod-dialogue-0114-005",
+      "text": "Don't be an airhead!",
+      "startSec": 15.72,
+      "endSec": 17.16
+    },
+    {
+      "id": "englishpod-dialogue-0114-006",
+      "text": "This is a 1969 Chevy Impala.",
+      "startSec": 17.36,
+      "endSec": 19.86
+    },
+    {
+      "id": "englishpod-dialogue-0114-007",
+      "text": "I just need to fix it up a bit.",
+      "startSec": 20.16,
+      "endSec": 21.78
+    },
+    {
+      "id": "englishpod-dialogue-0114-008",
+      "text": "In a couple of months this baby is gonna be wicked.",
+      "startSec": 21.96,
+      "endSec": 24.16
+    },
+    {
+      "id": "englishpod-dialogue-0114-009",
+      "text": "Not even!",
+      "startSec": 24.64,
+      "endSec": 25.74
+    },
+    {
+      "id": "englishpod-dialogue-0114-010",
+      "text": "Check it out!",
+      "startSec": 25.98,
+      "endSec": 26.78
+    },
+    {
+      "id": "englishpod-dialogue-0114-011",
+      "text": "Now that's a fresh ride.",
+      "startSec": 26.98,
+      "endSec": 28.74
+    },
+    {
+      "id": "englishpod-dialogue-0114-012",
+      "text": "Too bad the driver's a major dweeb.",
+      "startSec": 29.06,
+      "endSec": 31.28
+    },
+    {
+      "id": "englishpod-dialogue-0114-013",
+      "text": "Anyone can have a car like that if their daddy's loaded like his.",
+      "startSec": 31.62,
+      "endSec": 34.18
+    },
+    {
+      "id": "englishpod-dialogue-0114-014",
+      "text": "He's coming this way, be cool.",
+      "startSec": 34.46,
+      "endSec": 35.92
+    },
+    {
+      "id": "englishpod-dialogue-0114-015",
+      "text": "Hey guys, what do you think of my automobile?",
+      "startSec": 40.54,
+      "endSec": 42.86
+    },
+    {
+      "id": "englishpod-dialogue-0114-016",
+      "text": "Isn't it bad to the bone?",
+      "startSec": 43.14,
+      "endSec": 44.52
+    },
+    {
+      "id": "englishpod-dialogue-0114-017",
+      "text": "Word!",
+      "startSec": 44.98,
+      "endSec": 45.14
+    },
+    {
+      "id": "englishpod-dialogue-0114-018",
+      "text": "The ladies are gonna be lining up to get with you when they see you driving around in that car.",
+      "startSec": 45.48,
+      "endSec": 50.0
+    },
+    {
+      "id": "englishpod-dialogue-0114-019",
+      "text": "You really think so?",
+      "startSec": 50.18,
+      "endSec": 51.28
+    },
+    {
+      "id": "englishpod-dialogue-0114-020",
+      "text": "For sure!",
+      "startSec": 51.3,
+      "endSec": 51.96
+    },
+    {
+      "id": "englishpod-dialogue-0114-021",
+      "text": "Awesome!",
+      "startSec": 52.38,
+      "endSec": 52.98
+    },
+    {
+      "id": "englishpod-dialogue-0114-022",
+      "text": "Psych!",
+      "startSec": 53.5,
+      "endSec": 54.1
+    },
+    {
+      "id": "englishpod-dialogue-0114-023",
+      "text": "You totally fell for it!",
+      "startSec": 54.6,
+      "endSec": 56.1
+    },
+    {
+      "id": "englishpod-dialogue-0114-024",
+      "text": "You're a real scumbag, Charlie.",
+      "startSec": 56.3,
+      "endSec": 57.8
+    },
+    {
+      "id": "englishpod-dialogue-0114-025",
+      "text": "When I do the nasty with the prom queen, we'll see who has the last laugh.",
+      "startSec": 58.1,
+      "endSec": 61.32
+    },
+    {
+      "id": "englishpod-dialogue-0114-026",
+      "text": "Dude, don't have a cow!",
+      "startSec": 61.5,
+      "endSec": 62.82
+    }
+  ]
+}

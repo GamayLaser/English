@@ -1,0 +1,188 @@
+{
+  "id": "englishpod-dialogue-0011",
+  "title": "EnglishPod 011 · New Guy in Town",
+  "englishTitle": "New Guy in Town",
+  "category": "beginner",
+  "lesson": 11,
+  "audioUrl": "/englishpod/englishpod-dialogue-0011.mp3",
+  "kind": "dg",
+  "pdfSha256": "d3e202b6f55743e08e083eb7be1036fd68d5929e9b1b9fbf9a2a3daa66b7cda1",
+  "duration": 80.431,
+  "content": "Oh,\nI don't know if you've heard, but someone moved into that old house down the road.\nYeah, I know.\nI met the owner of the house yesterday as he was moving in.\nHis name is Armand.\nReally?\nWhat's he like?\nYou have to fill me in.\nActually, he's a bit strange.\nI don't know.\nI've just got a bad feeling about him.\nReally?\nWhy?\nWell, yesterday I brought over a housewarming gift, but Armand started acting really weird and then he practically kicked me out.\nI tried to sort of peek into his house, but everything was so dark inside that I couldn't really get a good look.\nThe whole thing really creeped me out.\nWell, you'll never guess what I saw this morning.\nA delivery truck pulled into his driveway and it dropped off a long rectangular box.\nIt almost looked like a coffin.\nYou see?\nWhy would he?\nHello, ladies.\nArmand!\nYou scared the heck out of me.\nThis is my friend Doris.\nPleasure to meet you.\nIf you're not doing anything tonight, I'd like to have you both for dinner.\nI mean...\nI'd like to have you both over for dinner.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0011-001",
+      "text": "Oh,",
+      "startSec": 6.78,
+      "endSec": 7.34
+    },
+    {
+      "id": "englishpod-dialogue-0011-002",
+      "text": "I don't know if you've heard, but someone moved into that old house down the road.",
+      "startSec": 8.48,
+      "endSec": 11.7
+    },
+    {
+      "id": "englishpod-dialogue-0011-003",
+      "text": "Yeah, I know.",
+      "startSec": 12.18,
+      "endSec": 13.18
+    },
+    {
+      "id": "englishpod-dialogue-0011-004",
+      "text": "I met the owner of the house yesterday as he was moving in.",
+      "startSec": 13.36,
+      "endSec": 15.76
+    },
+    {
+      "id": "englishpod-dialogue-0011-005",
+      "text": "His name is Armand.",
+      "startSec": 16.2,
+      "endSec": 17.42
+    },
+    {
+      "id": "englishpod-dialogue-0011-006",
+      "text": "Really?",
+      "startSec": 17.8,
+      "endSec": 18.36
+    },
+    {
+      "id": "englishpod-dialogue-0011-007",
+      "text": "What's he like?",
+      "startSec": 18.66,
+      "endSec": 19.36
+    },
+    {
+      "id": "englishpod-dialogue-0011-008",
+      "text": "You have to fill me in.",
+      "startSec": 19.7,
+      "endSec": 20.78
+    },
+    {
+      "id": "englishpod-dialogue-0011-009",
+      "text": "Actually, he's a bit strange.",
+      "startSec": 21.06,
+      "endSec": 23.08
+    },
+    {
+      "id": "englishpod-dialogue-0011-010",
+      "text": "I don't know.",
+      "startSec": 23.28,
+      "endSec": 23.84
+    },
+    {
+      "id": "englishpod-dialogue-0011-011",
+      "text": "I've just got a bad feeling about him.",
+      "startSec": 24.18,
+      "endSec": 26.24
+    },
+    {
+      "id": "englishpod-dialogue-0011-012",
+      "text": "Really?",
+      "startSec": 26.48,
+      "endSec": 26.9
+    },
+    {
+      "id": "englishpod-dialogue-0011-013",
+      "text": "Why?",
+      "startSec": 27.3,
+      "endSec": 27.76
+    },
+    {
+      "id": "englishpod-dialogue-0011-014",
+      "text": "Well, yesterday I brought over a housewarming gift, but Armand started acting really weird and then he practically kicked me out.",
+      "startSec": 27.76,
+      "endSec": 35.46
+    },
+    {
+      "id": "englishpod-dialogue-0011-015",
+      "text": "I tried to sort of peek into his house, but everything was so dark inside that I couldn't really get a good look.",
+      "startSec": 35.8,
+      "endSec": 41.2
+    },
+    {
+      "id": "englishpod-dialogue-0011-016",
+      "text": "The whole thing really creeped me out.",
+      "startSec": 41.42,
+      "endSec": 43.1
+    },
+    {
+      "id": "englishpod-dialogue-0011-017",
+      "text": "Well, you'll never guess what I saw this morning.",
+      "startSec": 43.3,
+      "endSec": 45.26
+    },
+    {
+      "id": "englishpod-dialogue-0011-018",
+      "text": "A delivery truck pulled into his driveway and it dropped off a long rectangular box.",
+      "startSec": 45.54,
+      "endSec": 50.48
+    },
+    {
+      "id": "englishpod-dialogue-0011-019",
+      "text": "It almost looked like a coffin.",
+      "startSec": 51.08,
+      "endSec": 52.36
+    },
+    {
+      "id": "englishpod-dialogue-0011-020",
+      "text": "You see?",
+      "startSec": 53.24,
+      "endSec": 53.8
+    },
+    {
+      "id": "englishpod-dialogue-0011-021",
+      "text": "Why would he?",
+      "startSec": 54.3,
+      "endSec": 55.18
+    },
+    {
+      "id": "englishpod-dialogue-0011-022",
+      "text": "Hello, ladies.",
+      "startSec": 55.28,
+      "endSec": 55.76
+    },
+    {
+      "id": "englishpod-dialogue-0011-023",
+      "text": "Armand!",
+      "startSec": 56.42,
+      "endSec": 56.98
+    },
+    {
+      "id": "englishpod-dialogue-0011-024",
+      "text": "You scared the heck out of me.",
+      "startSec": 57.5,
+      "endSec": 59.16
+    },
+    {
+      "id": "englishpod-dialogue-0011-025",
+      "text": "This is my friend Doris.",
+      "startSec": 59.42,
+      "endSec": 60.84
+    },
+    {
+      "id": "englishpod-dialogue-0011-026",
+      "text": "Pleasure to meet you.",
+      "startSec": 61.08,
+      "endSec": 62.3
+    },
+    {
+      "id": "englishpod-dialogue-0011-027",
+      "text": "If you're not doing anything tonight, I'd like to have you both for dinner.",
+      "startSec": 62.76,
+      "endSec": 66.32
+    },
+    {
+      "id": "englishpod-dialogue-0011-028",
+      "text": "I mean...",
+      "startSec": 66.74,
+      "endSec": 67.12
+    },
+    {
+      "id": "englishpod-dialogue-0011-029",
+      "text": "I'd like to have you both over for dinner.",
+      "startSec": 68.56,
+      "endSec": 71.38
+    }
+  ]
+}

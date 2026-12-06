@@ -1,0 +1,224 @@
+{
+  "id": "englishpod-dialogue-0037",
+  "title": "EnglishPod 037 · Chinese New Year",
+  "englishTitle": "Chinese New Year",
+  "category": "intermediate",
+  "lesson": 37,
+  "audioUrl": "/englishpod/englishpod-dialogue-0037.mp3",
+  "kind": "dg",
+  "pdfSha256": "4e937c2290ae180982b4f6b4786d0883e8b0071dc7027e4fc71f80bbff058e2a",
+  "duration": 87.51,
+  "content": "EnglishPod.com\nI'm so excited about Chinese New Year.\nWhen do I get to visit Grandma?\nGrandma makes the best dumplings in the world.\nHa ha, right.\nSounds to me like you are more excited about dumplings than seeing your grandma.\nOf course I miss Grandma too.\nI bet she's going to teach me how to play mahjong.\nHey, Dad, are you going to buy me firecrackers this year?\nWe're going to have the best fireworks.\nI'm really looking forward to lighting them.\nSon, firecrackers aren't toys.\nThey are dangerous.\nNo, fireworks are awesome.\nWow, don't you remember?\nLast year when I set up the firecrackers, you covered both your ears and hid behind your mother.\nDad, I was scared because I saw a bug.\nThat's all.\nReally?\nOh, and I can't wait to watch the dragon dance.\nDad, can I sit on your shoulders this time?\nHey, I offered last year.\nWell, I...\nAnyways, I was just thinking of the red envelopes.\nI want to make a list of all the things I'm gonna buy with my red envelope money.\nI can't wait.\nI'm gonna have so much money.\nMom, can I get a pen and a piece of paper?\nI want a new transformer.\nNo, two transformers.\nI'm a surprise.\nWheeljack.\nI'll get a PSP game.\nHa ha ha.\nYou",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0037-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.5,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0037-002",
+      "text": "I'm so excited about Chinese New Year.",
+      "startSec": 7.82,
+      "endSec": 10.72
+    },
+    {
+      "id": "englishpod-dialogue-0037-003",
+      "text": "When do I get to visit Grandma?",
+      "startSec": 11.04,
+      "endSec": 12.4
+    },
+    {
+      "id": "englishpod-dialogue-0037-004",
+      "text": "Grandma makes the best dumplings in the world.",
+      "startSec": 12.82,
+      "endSec": 14.8
+    },
+    {
+      "id": "englishpod-dialogue-0037-005",
+      "text": "Ha ha, right.",
+      "startSec": 15.04,
+      "endSec": 16.24
+    },
+    {
+      "id": "englishpod-dialogue-0037-006",
+      "text": "Sounds to me like you are more excited about dumplings than seeing your grandma.",
+      "startSec": 16.62,
+      "endSec": 20.36
+    },
+    {
+      "id": "englishpod-dialogue-0037-007",
+      "text": "Of course I miss Grandma too.",
+      "startSec": 20.9,
+      "endSec": 22.38
+    },
+    {
+      "id": "englishpod-dialogue-0037-008",
+      "text": "I bet she's going to teach me how to play mahjong.",
+      "startSec": 22.74,
+      "endSec": 24.6
+    },
+    {
+      "id": "englishpod-dialogue-0037-009",
+      "text": "Hey, Dad, are you going to buy me firecrackers this year?",
+      "startSec": 24.96,
+      "endSec": 27.76
+    },
+    {
+      "id": "englishpod-dialogue-0037-010",
+      "text": "We're going to have the best fireworks.",
+      "startSec": 28.06,
+      "endSec": 29.26
+    },
+    {
+      "id": "englishpod-dialogue-0037-011",
+      "text": "I'm really looking forward to lighting them.",
+      "startSec": 29.26,
+      "endSec": 31.42
+    },
+    {
+      "id": "englishpod-dialogue-0037-012",
+      "text": "Son, firecrackers aren't toys.",
+      "startSec": 31.88,
+      "endSec": 34.24
+    },
+    {
+      "id": "englishpod-dialogue-0037-013",
+      "text": "They are dangerous.",
+      "startSec": 34.62,
+      "endSec": 35.38
+    },
+    {
+      "id": "englishpod-dialogue-0037-014",
+      "text": "No, fireworks are awesome.",
+      "startSec": 36.0,
+      "endSec": 37.78
+    },
+    {
+      "id": "englishpod-dialogue-0037-015",
+      "text": "Wow, don't you remember?",
+      "startSec": 38.3,
+      "endSec": 40.12
+    },
+    {
+      "id": "englishpod-dialogue-0037-016",
+      "text": "Last year when I set up the firecrackers, you covered both your ears and hid behind your mother.",
+      "startSec": 40.64,
+      "endSec": 46.12
+    },
+    {
+      "id": "englishpod-dialogue-0037-017",
+      "text": "Dad, I was scared because I saw a bug.",
+      "startSec": 46.68,
+      "endSec": 49.26
+    },
+    {
+      "id": "englishpod-dialogue-0037-018",
+      "text": "That's all.",
+      "startSec": 49.46,
+      "endSec": 49.84
+    },
+    {
+      "id": "englishpod-dialogue-0037-019",
+      "text": "Really?",
+      "startSec": 50.5,
+      "endSec": 51.1
+    },
+    {
+      "id": "englishpod-dialogue-0037-020",
+      "text": "Oh, and I can't wait to watch the dragon dance.",
+      "startSec": 51.94,
+      "endSec": 54.62
+    },
+    {
+      "id": "englishpod-dialogue-0037-021",
+      "text": "Dad, can I sit on your shoulders this time?",
+      "startSec": 55.08,
+      "endSec": 57.04
+    },
+    {
+      "id": "englishpod-dialogue-0037-022",
+      "text": "Hey, I offered last year.",
+      "startSec": 57.04,
+      "endSec": 58.82
+    },
+    {
+      "id": "englishpod-dialogue-0037-023",
+      "text": "Well, I...",
+      "startSec": 59.52,
+      "endSec": 60.28
+    },
+    {
+      "id": "englishpod-dialogue-0037-024",
+      "text": "Anyways, I was just thinking of the red envelopes.",
+      "startSec": 60.28,
+      "endSec": 62.38
+    },
+    {
+      "id": "englishpod-dialogue-0037-025",
+      "text": "I want to make a list of all the things I'm gonna buy with my red envelope money.",
+      "startSec": 62.64,
+      "endSec": 65.58
+    },
+    {
+      "id": "englishpod-dialogue-0037-026",
+      "text": "I can't wait.",
+      "startSec": 65.84,
+      "endSec": 66.5
+    },
+    {
+      "id": "englishpod-dialogue-0037-027",
+      "text": "I'm gonna have so much money.",
+      "startSec": 66.8,
+      "endSec": 68.0
+    },
+    {
+      "id": "englishpod-dialogue-0037-028",
+      "text": "Mom, can I get a pen and a piece of paper?",
+      "startSec": 68.4,
+      "endSec": 70.38
+    },
+    {
+      "id": "englishpod-dialogue-0037-029",
+      "text": "I want a new transformer.",
+      "startSec": 70.92,
+      "endSec": 71.98
+    },
+    {
+      "id": "englishpod-dialogue-0037-030",
+      "text": "No, two transformers.",
+      "startSec": 72.12,
+      "endSec": 73.16
+    },
+    {
+      "id": "englishpod-dialogue-0037-031",
+      "text": "I'm a surprise.",
+      "startSec": 73.28,
+      "endSec": 73.86
+    },
+    {
+      "id": "englishpod-dialogue-0037-032",
+      "text": "Wheeljack.",
+      "startSec": 74.3,
+      "endSec": 74.74
+    },
+    {
+      "id": "englishpod-dialogue-0037-033",
+      "text": "I'll get a PSP game.",
+      "startSec": 75.0,
+      "endSec": 75.98
+    },
+    {
+      "id": "englishpod-dialogue-0037-034",
+      "text": "Ha ha ha.",
+      "startSec": 76.2,
+      "endSec": 76.84
+    },
+    {
+      "id": "englishpod-dialogue-0037-035",
+      "text": "You",
+      "startSec": 87.0,
+      "endSec": 87.5
+    }
+  ]
+}

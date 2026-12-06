@@ -1,0 +1,158 @@
+{
+  "id": "englishpod-dialogue-0130",
+  "title": "EnglishPod 130 · Going To The Gym",
+  "englishTitle": "Going To The Gym",
+  "category": "beginner",
+  "lesson": 130,
+  "audioUrl": "/englishpod/englishpod-dialogue-0130.mp3",
+  "kind": "dg",
+  "pdfSha256": "eac915386d96beb3715551d1d769ada07461d65bfeeb6821824e0403ddcff9af",
+  "duration": 71.079,
+  "content": "EnglishPod.com\nHey there, you look a little lost.\nAre you new here?\nYeah, how did you know?\nYou can always spot the newbies.\nI can give you a few pointers if you want.\nWere you trying to use this machine here?\nYeah, I just started my training today and I'm not sure where to begin.\nIt's okay, I know how it is.\nThis machine here will work out your upper body, mainly your triceps and biceps.\nAre you looking to develop strength or muscle tone and definition?\nWell, I don't want to be ripped like you.\nI just want a good physique with weights and cardio.\nIn that case, you want to work with less weight.\nYou can start off by working 10 to 15 reps in 4 sets.\n5 kilo weight should be enough.\nNow it's very important that you stretch before pumping iron.\nYou might pull a muscle.\nGot it.\nWow, is that the weight you're lifting?\nMy goodness, that's a lot of weight.\nIt's not that much.\nJust watch.\nI'm okay.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0130-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.48,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0130-002",
+      "text": "Hey there, you look a little lost.",
+      "startSec": 6.14,
+      "endSec": 8.42
+    },
+    {
+      "id": "englishpod-dialogue-0130-003",
+      "text": "Are you new here?",
+      "startSec": 8.64,
+      "endSec": 9.48
+    },
+    {
+      "id": "englishpod-dialogue-0130-004",
+      "text": "Yeah, how did you know?",
+      "startSec": 10.1,
+      "endSec": 11.5
+    },
+    {
+      "id": "englishpod-dialogue-0130-005",
+      "text": "You can always spot the newbies.",
+      "startSec": 11.96,
+      "endSec": 13.66
+    },
+    {
+      "id": "englishpod-dialogue-0130-006",
+      "text": "I can give you a few pointers if you want.",
+      "startSec": 14.08,
+      "endSec": 15.88
+    },
+    {
+      "id": "englishpod-dialogue-0130-007",
+      "text": "Were you trying to use this machine here?",
+      "startSec": 16.24,
+      "endSec": 17.76
+    },
+    {
+      "id": "englishpod-dialogue-0130-008",
+      "text": "Yeah, I just started my training today and I'm not sure where to begin.",
+      "startSec": 18.18,
+      "endSec": 21.84
+    },
+    {
+      "id": "englishpod-dialogue-0130-009",
+      "text": "It's okay, I know how it is.",
+      "startSec": 22.52,
+      "endSec": 24.78
+    },
+    {
+      "id": "englishpod-dialogue-0130-010",
+      "text": "This machine here will work out your upper body, mainly your triceps and biceps.",
+      "startSec": 25.06,
+      "endSec": 29.22
+    },
+    {
+      "id": "englishpod-dialogue-0130-011",
+      "text": "Are you looking to develop strength or muscle tone and definition?",
+      "startSec": 29.66,
+      "endSec": 32.94
+    },
+    {
+      "id": "englishpod-dialogue-0130-012",
+      "text": "Well, I don't want to be ripped like you.",
+      "startSec": 33.56,
+      "endSec": 35.72
+    },
+    {
+      "id": "englishpod-dialogue-0130-013",
+      "text": "I just want a good physique with weights and cardio.",
+      "startSec": 36.2,
+      "endSec": 38.46
+    },
+    {
+      "id": "englishpod-dialogue-0130-014",
+      "text": "In that case, you want to work with less weight.",
+      "startSec": 38.78,
+      "endSec": 41.14
+    },
+    {
+      "id": "englishpod-dialogue-0130-015",
+      "text": "You can start off by working 10 to 15 reps in 4 sets.",
+      "startSec": 41.56,
+      "endSec": 44.66
+    },
+    {
+      "id": "englishpod-dialogue-0130-016",
+      "text": "5 kilo weight should be enough.",
+      "startSec": 45.24,
+      "endSec": 46.66
+    },
+    {
+      "id": "englishpod-dialogue-0130-017",
+      "text": "Now it's very important that you stretch before pumping iron.",
+      "startSec": 47.26,
+      "endSec": 49.58
+    },
+    {
+      "id": "englishpod-dialogue-0130-018",
+      "text": "You might pull a muscle.",
+      "startSec": 49.64,
+      "endSec": 50.52
+    },
+    {
+      "id": "englishpod-dialogue-0130-019",
+      "text": "Got it.",
+      "startSec": 51.06,
+      "endSec": 51.74
+    },
+    {
+      "id": "englishpod-dialogue-0130-020",
+      "text": "Wow, is that the weight you're lifting?",
+      "startSec": 52.24,
+      "endSec": 54.24
+    },
+    {
+      "id": "englishpod-dialogue-0130-021",
+      "text": "My goodness, that's a lot of weight.",
+      "startSec": 54.5,
+      "endSec": 55.84
+    },
+    {
+      "id": "englishpod-dialogue-0130-022",
+      "text": "It's not that much.",
+      "startSec": 56.7,
+      "endSec": 57.8
+    },
+    {
+      "id": "englishpod-dialogue-0130-023",
+      "text": "Just watch.",
+      "startSec": 57.8,
+      "endSec": 58.72
+    },
+    {
+      "id": "englishpod-dialogue-0130-024",
+      "text": "I'm okay.",
+      "startSec": 63.76,
+      "endSec": 65.16
+    }
+  ]
+}

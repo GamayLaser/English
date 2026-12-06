@@ -1,0 +1,200 @@
+{
+  "id": "englishpod-dialogue-0078",
+  "title": "EnglishPod 078 · International Workers Day",
+  "englishTitle": "International Workers Day",
+  "category": "beginner",
+  "lesson": 78,
+  "audioUrl": "/englishpod/englishpod-dialogue-0078.mp3",
+  "kind": "dg",
+  "pdfSha256": "65d9067ff0ca02dc229c96c6e112f53345d66f0a723dd492aed842ecda5ea5fd",
+  "duration": 117.838,
+  "content": "All right, everyone, settle down.\nLet's get started.\nAs you know, an important aspect of becoming a good citizen is understanding the genesis of our legal system.\nIt's not enough to simply memorize our laws.\nIt's necessary that we comprehend why and how they were formed.\nThis brings me to our topic for today.\nDoes anyone know what we celebrate on May 1st?\nCinco de Mayo?\nNo,\nthat's May 5th in Spanish, James.\nNo wonder you're failing my Spanish class.\nNo, May 1st is International Workers Day.\nDo we get a day off from school then?\nNo.\nIt is not considered to be a national holiday here in the US, but in other countries it is.\nOh, man.\nIn the 19th century, working conditions were appalling, with workers being forced to work 10, 12, and 14 hours a day.\nSupport for the 8-hour workday movement was growing rapidly, despite the indifference and hostility of many union leaders.\nAnd by April 1886,\n250,000 workers were involved in the May Day movement.\nPrevious legislative attempts to improve working conditions had failed, so labor organizers took drastic measures.\nThey passed a resolution stating that 8 hours would constitute a legal day's work.\nAnd on May 1, 1886, the resolution took effect.\nCool.\nIs that why we only work eight hours now?\nYes, but the happy ending came at a high price.\nOn May 3rd, 1886,\npolice fired into a crowd of strikers at the McCormick Reaper Works factory, killing four and wounding many.\nA mass meeting was called for the next day to protest the brutality.\nAnd then what happened?\nWell, as we say, the rest is history.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0078-001",
+      "text": "All right, everyone, settle down.",
+      "startSec": 6.34,
+      "endSec": 8.12
+    },
+    {
+      "id": "englishpod-dialogue-0078-002",
+      "text": "Let's get started.",
+      "startSec": 8.22,
+      "endSec": 9.24
+    },
+    {
+      "id": "englishpod-dialogue-0078-003",
+      "text": "As you know, an important aspect of becoming a good citizen is understanding the genesis of our legal system.",
+      "startSec": 10.0,
+      "endSec": 16.22
+    },
+    {
+      "id": "englishpod-dialogue-0078-004",
+      "text": "It's not enough to simply memorize our laws.",
+      "startSec": 17.0,
+      "endSec": 19.23
+    },
+    {
+      "id": "englishpod-dialogue-0078-005",
+      "text": "It's necessary that we comprehend why and how they were formed.",
+      "startSec": 19.23,
+      "endSec": 23.72
+    },
+    {
+      "id": "englishpod-dialogue-0078-006",
+      "text": "This brings me to our topic for today.",
+      "startSec": 24.22,
+      "endSec": 25.9
+    },
+    {
+      "id": "englishpod-dialogue-0078-007",
+      "text": "Does anyone know what we celebrate on May 1st?",
+      "startSec": 26.32,
+      "endSec": 29.1
+    },
+    {
+      "id": "englishpod-dialogue-0078-008",
+      "text": "Cinco de Mayo?",
+      "startSec": 29.48,
+      "endSec": 30.18
+    },
+    {
+      "id": "englishpod-dialogue-0078-009",
+      "text": "No,",
+      "startSec": 30.18,
+      "endSec": 30.44
+    },
+    {
+      "id": "englishpod-dialogue-0078-010",
+      "text": "that's May 5th in Spanish, James.",
+      "startSec": 36.22,
+      "endSec": 39.54
+    },
+    {
+      "id": "englishpod-dialogue-0078-011",
+      "text": "No wonder you're failing my Spanish class.",
+      "startSec": 39.56,
+      "endSec": 41.58
+    },
+    {
+      "id": "englishpod-dialogue-0078-012",
+      "text": "No, May 1st is International Workers Day.",
+      "startSec": 42.52,
+      "endSec": 45.35
+    },
+    {
+      "id": "englishpod-dialogue-0078-013",
+      "text": "Do we get a day off from school then?",
+      "startSec": 45.35,
+      "endSec": 47.08
+    },
+    {
+      "id": "englishpod-dialogue-0078-014",
+      "text": "No.",
+      "startSec": 47.5,
+      "endSec": 47.92
+    },
+    {
+      "id": "englishpod-dialogue-0078-015",
+      "text": "It is not considered to be a national holiday here in the US, but in other countries it is.",
+      "startSec": 48.56,
+      "endSec": 53.44
+    },
+    {
+      "id": "englishpod-dialogue-0078-016",
+      "text": "Oh, man.",
+      "startSec": 53.56,
+      "endSec": 54.58
+    },
+    {
+      "id": "englishpod-dialogue-0078-017",
+      "text": "In the 19th century, working conditions were appalling, with workers being forced to work 10, 12, and 14 hours a day.",
+      "startSec": 55.04,
+      "endSec": 62.49
+    },
+    {
+      "id": "englishpod-dialogue-0078-018",
+      "text": "Support for the 8-hour workday movement was growing rapidly, despite the indifference and hostility of many union leaders.",
+      "startSec": 62.49,
+      "endSec": 69.84
+    },
+    {
+      "id": "englishpod-dialogue-0078-019",
+      "text": "And by April 1886,",
+      "startSec": 70.34,
+      "endSec": 72.4
+    },
+    {
+      "id": "englishpod-dialogue-0078-020",
+      "text": "250,000 workers were involved in the May Day movement.",
+      "startSec": 72.78,
+      "endSec": 76.44
+    },
+    {
+      "id": "englishpod-dialogue-0078-021",
+      "text": "Previous legislative attempts to improve working conditions had failed, so labor organizers took drastic measures.",
+      "startSec": 76.6,
+      "endSec": 83.18
+    },
+    {
+      "id": "englishpod-dialogue-0078-022",
+      "text": "They passed a resolution stating that 8 hours would constitute a legal day's work.",
+      "startSec": 83.38,
+      "endSec": 87.74
+    },
+    {
+      "id": "englishpod-dialogue-0078-023",
+      "text": "And on May 1, 1886, the resolution took effect.",
+      "startSec": 88.06,
+      "endSec": 91.68
+    },
+    {
+      "id": "englishpod-dialogue-0078-024",
+      "text": "Cool.",
+      "startSec": 91.68,
+      "endSec": 92.8
+    },
+    {
+      "id": "englishpod-dialogue-0078-025",
+      "text": "Is that why we only work eight hours now?",
+      "startSec": 93.26,
+      "endSec": 94.98
+    },
+    {
+      "id": "englishpod-dialogue-0078-026",
+      "text": "Yes, but the happy ending came at a high price.",
+      "startSec": 95.08,
+      "endSec": 98.44
+    },
+    {
+      "id": "englishpod-dialogue-0078-027",
+      "text": "On May 3rd, 1886,",
+      "startSec": 98.96,
+      "endSec": 100.94
+    },
+    {
+      "id": "englishpod-dialogue-0078-028",
+      "text": "police fired into a crowd of strikers at the McCormick Reaper Works factory, killing four and wounding many.",
+      "startSec": 101.22,
+      "endSec": 107.06
+    },
+    {
+      "id": "englishpod-dialogue-0078-029",
+      "text": "A mass meeting was called for the next day to protest the brutality.",
+      "startSec": 107.46,
+      "endSec": 111.0
+    },
+    {
+      "id": "englishpod-dialogue-0078-030",
+      "text": "And then what happened?",
+      "startSec": 111.12,
+      "endSec": 112.5
+    },
+    {
+      "id": "englishpod-dialogue-0078-031",
+      "text": "Well, as we say, the rest is history.",
+      "startSec": 112.6,
+      "endSec": 115.38
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "englishpod-dialogue-0101",
+  "title": "EnglishPod 101 · 1970’s",
+  "englishTitle": "1970’s",
+  "category": "beginner",
+  "lesson": 101,
+  "audioUrl": "/englishpod/englishpod-dialogue-0101.mp3",
+  "kind": "dg",
+  "pdfSha256": "c5044498963169a7128243d963dabb475c6a22896045a170003d19521e1ec822",
+  "duration": 54.857,
+  "content": "EnglishPod.com\nHey man, how's it hanging?\nHey man, everything is just groovy baby.\nDid you go to the roller rink on Saturday?\nI heard it was far out man.\nI wanted to but I ran into this foxy lady that just moved to my block.\nI was chatting her up a bit and then we mellowed out at her place.\nRight on, right on.\nWell, Jim went to the rink with Sherry and he said it was done no matter what.\nHe was low on bread but Sherry paid for everything.\nGravy!\nJim is such a jive turkey man.\nHe's always hitting me up for cash.\nAnyway, you want a book and go grab some grub?\nYeah man, I'm starving.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0101-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.36,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0101-002",
+      "text": "Hey man, how's it hanging?",
+      "startSec": 7.86,
+      "endSec": 9.58
+    },
+    {
+      "id": "englishpod-dialogue-0101-003",
+      "text": "Hey man, everything is just groovy baby.",
+      "startSec": 10.28,
+      "endSec": 13.1
+    },
+    {
+      "id": "englishpod-dialogue-0101-004",
+      "text": "Did you go to the roller rink on Saturday?",
+      "startSec": 13.5,
+      "endSec": 15.32
+    },
+    {
+      "id": "englishpod-dialogue-0101-005",
+      "text": "I heard it was far out man.",
+      "startSec": 15.68,
+      "endSec": 17.42
+    },
+    {
+      "id": "englishpod-dialogue-0101-006",
+      "text": "I wanted to but I ran into this foxy lady that just moved to my block.",
+      "startSec": 18.02,
+      "endSec": 22.88
+    },
+    {
+      "id": "englishpod-dialogue-0101-007",
+      "text": "I was chatting her up a bit and then we mellowed out at her place.",
+      "startSec": 23.14,
+      "endSec": 26.92
+    },
+    {
+      "id": "englishpod-dialogue-0101-008",
+      "text": "Right on, right on.",
+      "startSec": 26.92,
+      "endSec": 28.24
+    },
+    {
+      "id": "englishpod-dialogue-0101-009",
+      "text": "Well, Jim went to the rink with Sherry and he said it was done no matter what.",
+      "startSec": 28.7,
+      "endSec": 32.9
+    },
+    {
+      "id": "englishpod-dialogue-0101-010",
+      "text": "He was low on bread but Sherry paid for everything.",
+      "startSec": 33.14,
+      "endSec": 35.58
+    },
+    {
+      "id": "englishpod-dialogue-0101-011",
+      "text": "Gravy!",
+      "startSec": 36.24,
+      "endSec": 36.82
+    },
+    {
+      "id": "englishpod-dialogue-0101-012",
+      "text": "Jim is such a jive turkey man.",
+      "startSec": 37.24,
+      "endSec": 39.48
+    },
+    {
+      "id": "englishpod-dialogue-0101-013",
+      "text": "He's always hitting me up for cash.",
+      "startSec": 39.76,
+      "endSec": 41.98
+    },
+    {
+      "id": "englishpod-dialogue-0101-014",
+      "text": "Anyway, you want a book and go grab some grub?",
+      "startSec": 42.66,
+      "endSec": 45.38
+    },
+    {
+      "id": "englishpod-dialogue-0101-015",
+      "text": "Yeah man, I'm starving.",
+      "startSec": 45.56,
+      "endSec": 47.26
+    }
+  ]
+}

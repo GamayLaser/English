@@ -1,0 +1,92 @@
+{
+  "id": "englishpod-dialogue-0077",
+  "title": "EnglishPod 077 · F1 Racing",
+  "englishTitle": "F1 Racing",
+  "category": "beginner",
+  "lesson": 77,
+  "audioUrl": "/englishpod/englishpod-dialogue-0077.mp3",
+  "kind": "dg",
+  "pdfSha256": "59cf971396487122a2b86f7849d6e6085483b105c7f95a84cc86b646d6728e01",
+  "duration": 58.958,
+  "content": "Welcome back racing fans, my name is Rick Fields and as always I'm joined by my partner in crime, Bob Copeland.\nWe're in the last stretch of this very exciting race and Kimi Raikonen is leading the pack with only 4 laps to go.\nThey're heading to turn 3 and Lewis Hamilton tries to pass Raikonen.\nIt's a close one and oh no!\nHamilton hits the wall.\nHe came in too fast, jammed on the brakes and spun out.\nWe have yellow flag and the pace car is making its way into the track.\nThe clean up crew is towing the heavily damaged car and the green flag drops.\nRayconan is still in the lead with only two laps to go.\nSmoke is coming out of his car!\nHe seems to be having engine trouble, he makes his way under the pit, and Fernando Alonso takes the lead!\nHow unlucky for Rayconan, and this race is over, ladies and gentlemen.\nAlonso takes the checkered flag.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0077-001",
+      "text": "Welcome back racing fans, my name is Rick Fields and as always I'm joined by my partner in crime, Bob Copeland.",
+      "startSec": 5.5,
+      "endSec": 10.62
+    },
+    {
+      "id": "englishpod-dialogue-0077-002",
+      "text": "We're in the last stretch of this very exciting race and Kimi Raikonen is leading the pack with only 4 laps to go.",
+      "startSec": 10.98,
+      "endSec": 16.8
+    },
+    {
+      "id": "englishpod-dialogue-0077-003",
+      "text": "They're heading to turn 3 and Lewis Hamilton tries to pass Raikonen.",
+      "startSec": 17.04,
+      "endSec": 20.48
+    },
+    {
+      "id": "englishpod-dialogue-0077-004",
+      "text": "It's a close one and oh no!",
+      "startSec": 20.88,
+      "endSec": 22.98
+    },
+    {
+      "id": "englishpod-dialogue-0077-005",
+      "text": "Hamilton hits the wall.",
+      "startSec": 23.34,
+      "endSec": 24.55
+    },
+    {
+      "id": "englishpod-dialogue-0077-006",
+      "text": "He came in too fast, jammed on the brakes and spun out.",
+      "startSec": 24.55,
+      "endSec": 27.26
+    },
+    {
+      "id": "englishpod-dialogue-0077-007",
+      "text": "We have yellow flag and the pace car is making its way into the track.",
+      "startSec": 27.42,
+      "endSec": 30.24
+    },
+    {
+      "id": "englishpod-dialogue-0077-008",
+      "text": "The clean up crew is towing the heavily damaged car and the green flag drops.",
+      "startSec": 30.62,
+      "endSec": 34.16
+    },
+    {
+      "id": "englishpod-dialogue-0077-009",
+      "text": "Rayconan is still in the lead with only two laps to go.",
+      "startSec": 34.6,
+      "endSec": 37.71
+    },
+    {
+      "id": "englishpod-dialogue-0077-010",
+      "text": "Smoke is coming out of his car!",
+      "startSec": 37.71,
+      "endSec": 39.42
+    },
+    {
+      "id": "englishpod-dialogue-0077-011",
+      "text": "He seems to be having engine trouble, he makes his way under the pit, and Fernando Alonso takes the lead!",
+      "startSec": 39.56,
+      "endSec": 44.7
+    },
+    {
+      "id": "englishpod-dialogue-0077-012",
+      "text": "How unlucky for Rayconan, and this race is over, ladies and gentlemen.",
+      "startSec": 45.3,
+      "endSec": 48.86
+    },
+    {
+      "id": "englishpod-dialogue-0077-013",
+      "text": "Alonso takes the checkered flag.",
+      "startSec": 48.86,
+      "endSec": 50.74
+    }
+  ]
+}

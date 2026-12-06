@@ -1,0 +1,134 @@
+{
+  "id": "englishpod-dialogue-0149",
+  "title": "EnglishPod 149 · Moving",
+  "englishTitle": "Moving",
+  "category": "beginner",
+  "lesson": 149,
+  "audioUrl": "/englishpod/englishpod-dialogue-0149.mp3",
+  "kind": "dg",
+  "pdfSha256": "2c64d502ae288135984fb55460feb90017892147840236588282c273ea271327",
+  "duration": 58.07,
+  "content": "EnglishPod.com\nOkay, that's fine.\nBye.\nWhat happened?\nThat's it.\nMy lease is up.\nI have to move.\nWhat?\nWhy?\nCan't you renew it?\nThe owner apparently is selling this place to make way for the construction of a parking lot.\nWell, I can help you pack.\nWe should start looking for a new place for you ASAP.\nI think I might move in with my parents for a couple of months until I can find something.\nYou know how hard it is to find a decent place around here.\nI'm gonna have to put most of my stuff in storage for a while.\nWell, let me know if there's anything I can do to help out.\nActually, would you mind looking after my pet tarantula and snake for a couple of weeks?\nUh,\nsure.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0149-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0149-002",
+      "text": "Okay, that's fine.",
+      "startSec": 5.31,
+      "endSec": 7.25
+    },
+    {
+      "id": "englishpod-dialogue-0149-003",
+      "text": "Bye.",
+      "startSec": 7.31,
+      "endSec": 7.59
+    },
+    {
+      "id": "englishpod-dialogue-0149-004",
+      "text": "What happened?",
+      "startSec": 8.26,
+      "endSec": 9.12
+    },
+    {
+      "id": "englishpod-dialogue-0149-005",
+      "text": "That's it.",
+      "startSec": 9.34,
+      "endSec": 9.94
+    },
+    {
+      "id": "englishpod-dialogue-0149-006",
+      "text": "My lease is up.",
+      "startSec": 10.18,
+      "endSec": 11.04
+    },
+    {
+      "id": "englishpod-dialogue-0149-007",
+      "text": "I have to move.",
+      "startSec": 11.16,
+      "endSec": 11.94
+    },
+    {
+      "id": "englishpod-dialogue-0149-008",
+      "text": "What?",
+      "startSec": 12.3,
+      "endSec": 12.8
+    },
+    {
+      "id": "englishpod-dialogue-0149-009",
+      "text": "Why?",
+      "startSec": 12.98,
+      "endSec": 13.6
+    },
+    {
+      "id": "englishpod-dialogue-0149-010",
+      "text": "Can't you renew it?",
+      "startSec": 13.84,
+      "endSec": 14.88
+    },
+    {
+      "id": "englishpod-dialogue-0149-011",
+      "text": "The owner apparently is selling this place to make way for the construction of a parking lot.",
+      "startSec": 15.4,
+      "endSec": 20.08
+    },
+    {
+      "id": "englishpod-dialogue-0149-012",
+      "text": "Well, I can help you pack.",
+      "startSec": 20.57,
+      "endSec": 22.19
+    },
+    {
+      "id": "englishpod-dialogue-0149-013",
+      "text": "We should start looking for a new place for you ASAP.",
+      "startSec": 22.53,
+      "endSec": 24.99
+    },
+    {
+      "id": "englishpod-dialogue-0149-014",
+      "text": "I think I might move in with my parents for a couple of months until I can find something.",
+      "startSec": 25.62,
+      "endSec": 30.3
+    },
+    {
+      "id": "englishpod-dialogue-0149-015",
+      "text": "You know how hard it is to find a decent place around here.",
+      "startSec": 30.72,
+      "endSec": 33.66
+    },
+    {
+      "id": "englishpod-dialogue-0149-016",
+      "text": "I'm gonna have to put most of my stuff in storage for a while.",
+      "startSec": 33.93,
+      "endSec": 37.05
+    },
+    {
+      "id": "englishpod-dialogue-0149-017",
+      "text": "Well, let me know if there's anything I can do to help out.",
+      "startSec": 37.55,
+      "endSec": 40.29
+    },
+    {
+      "id": "englishpod-dialogue-0149-018",
+      "text": "Actually, would you mind looking after my pet tarantula and snake for a couple of weeks?",
+      "startSec": 40.96,
+      "endSec": 45.5
+    },
+    {
+      "id": "englishpod-dialogue-0149-019",
+      "text": "Uh,",
+      "startSec": 46.29,
+      "endSec": 46.79
+    },
+    {
+      "id": "englishpod-dialogue-0149-020",
+      "text": "sure.",
+      "startSec": 51.84,
+      "endSec": 52.34
+    }
+  ]
+}

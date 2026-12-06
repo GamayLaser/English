@@ -1,0 +1,182 @@
+{
+  "id": "englishpod-dialogue-0051",
+  "title": "EnglishPod 051 · What a Bargain!",
+  "englishTitle": "What a Bargain!",
+  "category": "beginner",
+  "lesson": 51,
+  "audioUrl": "/englishpod/englishpod-dialogue-0051.mp3",
+  "kind": "dg",
+  "pdfSha256": "06fd22237272bddda8eb13f8c451deed77cb2b5e0c36428aae4e2ed3c66f7cad",
+  "duration": 65.358,
+  "content": "EnglishPod.com\nHello, may I help you?\nYeah, this dress is really nice.\nHow much is it?\nThat one is $150.\n$150?\nWhat about this other one over here?\nThat's $140.\nUm, that's a bit out of my price range.\nCan you give me a better deal?\nThis is an exclusive design by DaMarco.\nOh, it's a bargain at that price.\nWell, I don't know.\nI think I'll shop around.\nOkay, okay.\nHow about a hundred dollars?\nThat's still more than I wanted to spend.\nWhat if I take both dresses?\nOkay, I can give you a special discount just because you seem like a nice person.\nA hundred and ninety for both.\nI don't know.\nIt's still a bit pricey.\nThanks anyway.\nOkay, my final price.\nOne hundred dollars for both.\nthat's two for the price of one and that's my last offer.\nGreat!\nYou caused a deal.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0051-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.22,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0051-002",
+      "text": "Hello, may I help you?",
+      "startSec": 6.28,
+      "endSec": 7.42
+    },
+    {
+      "id": "englishpod-dialogue-0051-003",
+      "text": "Yeah, this dress is really nice.",
+      "startSec": 7.82,
+      "endSec": 9.88
+    },
+    {
+      "id": "englishpod-dialogue-0051-004",
+      "text": "How much is it?",
+      "startSec": 10.26,
+      "endSec": 10.94
+    },
+    {
+      "id": "englishpod-dialogue-0051-005",
+      "text": "That one is $150.",
+      "startSec": 11.42,
+      "endSec": 12.68
+    },
+    {
+      "id": "englishpod-dialogue-0051-006",
+      "text": "$150?",
+      "startSec": 13.54,
+      "endSec": 14.22
+    },
+    {
+      "id": "englishpod-dialogue-0051-007",
+      "text": "What about this other one over here?",
+      "startSec": 15.08,
+      "endSec": 17.36
+    },
+    {
+      "id": "englishpod-dialogue-0051-008",
+      "text": "That's $140.",
+      "startSec": 17.78,
+      "endSec": 18.84
+    },
+    {
+      "id": "englishpod-dialogue-0051-009",
+      "text": "Um, that's a bit out of my price range.",
+      "startSec": 19.3,
+      "endSec": 22.12
+    },
+    {
+      "id": "englishpod-dialogue-0051-010",
+      "text": "Can you give me a better deal?",
+      "startSec": 22.64,
+      "endSec": 24.14
+    },
+    {
+      "id": "englishpod-dialogue-0051-011",
+      "text": "This is an exclusive design by DaMarco.",
+      "startSec": 24.86,
+      "endSec": 27.5
+    },
+    {
+      "id": "englishpod-dialogue-0051-012",
+      "text": "Oh, it's a bargain at that price.",
+      "startSec": 27.5,
+      "endSec": 29.7
+    },
+    {
+      "id": "englishpod-dialogue-0051-013",
+      "text": "Well, I don't know.",
+      "startSec": 30.26,
+      "endSec": 31.52
+    },
+    {
+      "id": "englishpod-dialogue-0051-014",
+      "text": "I think I'll shop around.",
+      "startSec": 31.88,
+      "endSec": 32.98
+    },
+    {
+      "id": "englishpod-dialogue-0051-015",
+      "text": "Okay, okay.",
+      "startSec": 33.58,
+      "endSec": 34.14
+    },
+    {
+      "id": "englishpod-dialogue-0051-016",
+      "text": "How about a hundred dollars?",
+      "startSec": 34.32,
+      "endSec": 35.36
+    },
+    {
+      "id": "englishpod-dialogue-0051-017",
+      "text": "That's still more than I wanted to spend.",
+      "startSec": 35.88,
+      "endSec": 38.2
+    },
+    {
+      "id": "englishpod-dialogue-0051-018",
+      "text": "What if I take both dresses?",
+      "startSec": 39.1,
+      "endSec": 40.7
+    },
+    {
+      "id": "englishpod-dialogue-0051-019",
+      "text": "Okay, I can give you a special discount just because you seem like a nice person.",
+      "startSec": 41.96,
+      "endSec": 45.54
+    },
+    {
+      "id": "englishpod-dialogue-0051-020",
+      "text": "A hundred and ninety for both.",
+      "startSec": 46.14,
+      "endSec": 47.56
+    },
+    {
+      "id": "englishpod-dialogue-0051-021",
+      "text": "I don't know.",
+      "startSec": 48.3,
+      "endSec": 49.62
+    },
+    {
+      "id": "englishpod-dialogue-0051-022",
+      "text": "It's still a bit pricey.",
+      "startSec": 50.16,
+      "endSec": 51.84
+    },
+    {
+      "id": "englishpod-dialogue-0051-023",
+      "text": "Thanks anyway.",
+      "startSec": 52.12,
+      "endSec": 52.88
+    },
+    {
+      "id": "englishpod-dialogue-0051-024",
+      "text": "Okay, my final price.",
+      "startSec": 52.98,
+      "endSec": 54.34
+    },
+    {
+      "id": "englishpod-dialogue-0051-025",
+      "text": "One hundred dollars for both.",
+      "startSec": 54.62,
+      "endSec": 55.68
+    },
+    {
+      "id": "englishpod-dialogue-0051-026",
+      "text": "that's two for the price of one and that's my last offer.",
+      "startSec": 55.68,
+      "endSec": 57.88
+    },
+    {
+      "id": "englishpod-dialogue-0051-027",
+      "text": "Great!",
+      "startSec": 58.14,
+      "endSec": 58.58
+    },
+    {
+      "id": "englishpod-dialogue-0051-028",
+      "text": "You caused a deal.",
+      "startSec": 58.84,
+      "endSec": 59.52
+    }
+  ]
+}

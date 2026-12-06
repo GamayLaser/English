@@ -1,0 +1,56 @@
+{
+  "id": "englishpod-dialogue-0179",
+  "title": "EnglishPod 179 · Silent Night",
+  "englishTitle": "Silent Night",
+  "category": "intermediate",
+  "lesson": 179,
+  "audioUrl": "/englishpod/englishpod-dialogue-0179.mp3",
+  "kind": "dg",
+  "pdfSha256": "c3464ca4b03ccb59ef314a4a2f36bdf9c1bf235e0433288a59d48e7024bfd372",
+  "duration": 80.614,
+  "content": "Siad\nAll is calm,\nall is bright, round young Virgin,\nMother and Child.\nHoly infant, so tender and mild,\nsleeping heavenly peace.\nSleep in heavenly peace.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0179-001",
+      "text": "Siad",
+      "startSec": 11.94,
+      "endSec": 13.42
+    },
+    {
+      "id": "englishpod-dialogue-0179-002",
+      "text": "All is calm,",
+      "startSec": 21.78,
+      "endSec": 25.54
+    },
+    {
+      "id": "englishpod-dialogue-0179-003",
+      "text": "all is bright, round young Virgin,",
+      "startSec": 27.06,
+      "endSec": 36.72
+    },
+    {
+      "id": "englishpod-dialogue-0179-004",
+      "text": "Mother and Child.",
+      "startSec": 37.9,
+      "endSec": 41.16
+    },
+    {
+      "id": "englishpod-dialogue-0179-005",
+      "text": "Holy infant, so tender and mild,",
+      "startSec": 44.6,
+      "endSec": 53.1
+    },
+    {
+      "id": "englishpod-dialogue-0179-006",
+      "text": "sleeping heavenly peace.",
+      "startSec": 54.34,
+      "endSec": 62.3
+    },
+    {
+      "id": "englishpod-dialogue-0179-007",
+      "text": "Sleep in heavenly peace.",
+      "startSec": 67.32,
+      "endSec": 76.78
+    }
+  ]
+}

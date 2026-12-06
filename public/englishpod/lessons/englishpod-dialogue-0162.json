@@ -1,0 +1,86 @@
+{
+  "id": "englishpod-dialogue-0162",
+  "title": "EnglishPod 162 · Veteran’s Day",
+  "englishTitle": "Veteran’s Day",
+  "category": "beginner",
+  "lesson": 162,
+  "audioUrl": "/englishpod/englishpod-dialogue-0162.mp3",
+  "kind": "dg",
+  "pdfSha256": "077d1b841958e6183cdc18775f720ba1d831fb9dc2edd1d3f767f2ab0b01843e",
+  "duration": 46.864,
+  "content": "EnglishPod.com Do\nyou have any plans for Veterans Day?\nYou mean Armistice Day?\nWhat are you talking about?\nNovember 11th is Veterans Day.\nWhat planet are you from?\nWell, as you know, on November 11th the Allies signed a peace treaty with the Germans, also known as the Armistice Treaty.\nThis marked the end of World War I and many countries around the world commemorated this date under names such as Remembrance Day.\nIn Poland it's their Independence Day.\nThere's a lot going on around the world on this day.\nWow, I didn't know.\nProbably because I flunked history in school.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0162-001",
+      "text": "EnglishPod.com Do",
+      "startSec": 0.7,
+      "endSec": 3.5
+    },
+    {
+      "id": "englishpod-dialogue-0162-002",
+      "text": "you have any plans for Veterans Day?",
+      "startSec": 7.12,
+      "endSec": 8.92
+    },
+    {
+      "id": "englishpod-dialogue-0162-003",
+      "text": "You mean Armistice Day?",
+      "startSec": 9.28,
+      "endSec": 10.72
+    },
+    {
+      "id": "englishpod-dialogue-0162-004",
+      "text": "What are you talking about?",
+      "startSec": 11.06,
+      "endSec": 12.32
+    },
+    {
+      "id": "englishpod-dialogue-0162-005",
+      "text": "November 11th is Veterans Day.",
+      "startSec": 12.5,
+      "endSec": 14.64
+    },
+    {
+      "id": "englishpod-dialogue-0162-006",
+      "text": "What planet are you from?",
+      "startSec": 14.74,
+      "endSec": 16.56
+    },
+    {
+      "id": "englishpod-dialogue-0162-007",
+      "text": "Well, as you know, on November 11th the Allies signed a peace treaty with the Germans, also known as the Armistice Treaty.",
+      "startSec": 17.2,
+      "endSec": 23.26
+    },
+    {
+      "id": "englishpod-dialogue-0162-008",
+      "text": "This marked the end of World War I and many countries around the world commemorated this date under names such as Remembrance Day.",
+      "startSec": 23.58,
+      "endSec": 29.42
+    },
+    {
+      "id": "englishpod-dialogue-0162-009",
+      "text": "In Poland it's their Independence Day.",
+      "startSec": 29.72,
+      "endSec": 31.58
+    },
+    {
+      "id": "englishpod-dialogue-0162-010",
+      "text": "There's a lot going on around the world on this day.",
+      "startSec": 31.74,
+      "endSec": 33.8
+    },
+    {
+      "id": "englishpod-dialogue-0162-011",
+      "text": "Wow, I didn't know.",
+      "startSec": 33.96,
+      "endSec": 35.68
+    },
+    {
+      "id": "englishpod-dialogue-0162-012",
+      "text": "Probably because I flunked history in school.",
+      "startSec": 36.1,
+      "endSec": 38.66
+    }
+  ]
+}

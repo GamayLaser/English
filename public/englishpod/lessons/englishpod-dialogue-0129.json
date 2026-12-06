@@ -1,0 +1,128 @@
+{
+  "id": "englishpod-dialogue-0129",
+  "title": "EnglishPod 129 · Presidential Speech II",
+  "englishTitle": "Presidential Speech II",
+  "category": "beginner",
+  "lesson": 129,
+  "audioUrl": "/englishpod/englishpod-dialogue-0129.mp3",
+  "kind": "dg",
+  "pdfSha256": "88b5353e6c3190a2ea5fcdbfe81f0d13f1de4b0f3f67a8e75504185231ac3166",
+  "duration": 105.509,
+  "content": "EnglishPod.com We\nnow stand ten years past the midpoint of a century that has witnessed four major wars among great nations.\nThree of these involved our own country.\nDespite the carnage of these conflicts, America is today the strongest, the most influential, and the most productive nation in the world.\nWe are understandably proud of this preeminence.\nYet we realize that America's leadership and prestige depend not merely upon our unmatched material progress, riches, and military strength, but on how we use our power in the interests of world peace and human betterment.\nThroughout America's adventure in free government,\nsuch basic purposes have been to keep the peace, to foster progress in human achievement, and to enhance liberty, dignity, and integrity among peoples and among nations.\nWe pray that peoples of all faiths all races, all nations, may have their great human needs satisfied,\nthat those now denied opportunity shall come to enjoy it to the full,\nthat all who yearn for freedom may experience its spiritual blessings,\nthat those who have freedom will understand also its heavy responsibilities,\nthat all who are insensitive to the needs of others will learn charity,\nthat the scourges of poverty, disease, and ignorance will be made to disappear from the earth.\nand that in the goodness of time, all peoples will come to live together in a peace guaranteed by the binding force of mutual respect and love.\nNow, on Friday noon, I am to become a private citizen.\nI am proud to do so.\nI look forward to it.\nThank you, and good night.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0129-001",
+      "text": "EnglishPod.com We",
+      "startSec": 0.7,
+      "endSec": 3.5
+    },
+    {
+      "id": "englishpod-dialogue-0129-002",
+      "text": "now stand ten years past the midpoint of a century that has witnessed four major wars among great nations.",
+      "startSec": 5.46,
+      "endSec": 11.32
+    },
+    {
+      "id": "englishpod-dialogue-0129-003",
+      "text": "Three of these involved our own country.",
+      "startSec": 12.08,
+      "endSec": 14.18
+    },
+    {
+      "id": "englishpod-dialogue-0129-004",
+      "text": "Despite the carnage of these conflicts, America is today the strongest, the most influential, and the most productive nation in the world.",
+      "startSec": 15.17,
+      "endSec": 22.93
+    },
+    {
+      "id": "englishpod-dialogue-0129-005",
+      "text": "We are understandably proud of this preeminence.",
+      "startSec": 23.72,
+      "endSec": 26.22
+    },
+    {
+      "id": "englishpod-dialogue-0129-006",
+      "text": "Yet we realize that America's leadership and prestige depend not merely upon our unmatched material progress, riches, and military strength, but on how we use our power in the interests of world peace and human betterment.",
+      "startSec": 26.42,
+      "endSec": 40.0
+    },
+    {
+      "id": "englishpod-dialogue-0129-007",
+      "text": "Throughout America's adventure in free government,",
+      "startSec": 40.4,
+      "endSec": 42.62
+    },
+    {
+      "id": "englishpod-dialogue-0129-008",
+      "text": "such basic purposes have been to keep the peace, to foster progress in human achievement, and to enhance liberty, dignity, and integrity among peoples and among nations.",
+      "startSec": 43.16,
+      "endSec": 53.34
+    },
+    {
+      "id": "englishpod-dialogue-0129-009",
+      "text": "We pray that peoples of all faiths all races, all nations, may have their great human needs satisfied,",
+      "startSec": 54.49,
+      "endSec": 60.81
+    },
+    {
+      "id": "englishpod-dialogue-0129-010",
+      "text": "that those now denied opportunity shall come to enjoy it to the full,",
+      "startSec": 61.49,
+      "endSec": 65.43
+    },
+    {
+      "id": "englishpod-dialogue-0129-011",
+      "text": "that all who yearn for freedom may experience its spiritual blessings,",
+      "startSec": 66.07,
+      "endSec": 69.79
+    },
+    {
+      "id": "englishpod-dialogue-0129-012",
+      "text": "that those who have freedom will understand also its heavy responsibilities,",
+      "startSec": 70.51,
+      "endSec": 75.01
+    },
+    {
+      "id": "englishpod-dialogue-0129-013",
+      "text": "that all who are insensitive to the needs of others will learn charity,",
+      "startSec": 75.61,
+      "endSec": 79.07
+    },
+    {
+      "id": "englishpod-dialogue-0129-014",
+      "text": "that the scourges of poverty, disease, and ignorance will be made to disappear from the earth.",
+      "startSec": 79.67,
+      "endSec": 84.37
+    },
+    {
+      "id": "englishpod-dialogue-0129-015",
+      "text": "and that in the goodness of time, all peoples will come to live together in a peace guaranteed by the binding force of mutual respect and love.",
+      "startSec": 84.72,
+      "endSec": 93.38
+    },
+    {
+      "id": "englishpod-dialogue-0129-016",
+      "text": "Now, on Friday noon, I am to become a private citizen.",
+      "startSec": 94.02,
+      "endSec": 97.04
+    },
+    {
+      "id": "englishpod-dialogue-0129-017",
+      "text": "I am proud to do so.",
+      "startSec": 97.72,
+      "endSec": 98.9
+    },
+    {
+      "id": "englishpod-dialogue-0129-018",
+      "text": "I look forward to it.",
+      "startSec": 99.2,
+      "endSec": 100.28
+    },
+    {
+      "id": "englishpod-dialogue-0129-019",
+      "text": "Thank you, and good night.",
+      "startSec": 100.78,
+      "endSec": 102.14
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "englishpod-dialogue-0150",
+  "title": "EnglishPod 150 · Bug Spray",
+  "englishTitle": "Bug Spray",
+  "category": "beginner",
+  "lesson": 150,
+  "audioUrl": "/englishpod/englishpod-dialogue-0150.mp3",
+  "kind": "dg",
+  "pdfSha256": "1365e9a7344332fdafd8144ff250e6aae95b9fc51c75fef8fab129007c292e32",
+  "duration": 45.793,
+  "content": "The mosquitoes are biting me!\nMe too!\nI can't stop scratching!\nThey are everywhere sneaky little jerks!\nDo you have any bug spray?\nNo, I forgot to buy some.\nThen we'll have to put up with it.\nWe can cover ourselves with beer!\nThat way if they bite us, they'll get drunk and fall asleep!\nThat's without doubt the best idea you've ever had!\nLet's do it!\nRun!\nThey're thirsty for more!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0150-001",
+      "text": "The mosquitoes are biting me!",
+      "startSec": 5.97,
+      "endSec": 8.21
+    },
+    {
+      "id": "englishpod-dialogue-0150-002",
+      "text": "Me too!",
+      "startSec": 8.65,
+      "endSec": 9.37
+    },
+    {
+      "id": "englishpod-dialogue-0150-003",
+      "text": "I can't stop scratching!",
+      "startSec": 9.57,
+      "endSec": 10.91
+    },
+    {
+      "id": "englishpod-dialogue-0150-004",
+      "text": "They are everywhere sneaky little jerks!",
+      "startSec": 11.21,
+      "endSec": 13.83
+    },
+    {
+      "id": "englishpod-dialogue-0150-005",
+      "text": "Do you have any bug spray?",
+      "startSec": 14.05,
+      "endSec": 15.65
+    },
+    {
+      "id": "englishpod-dialogue-0150-006",
+      "text": "No, I forgot to buy some.",
+      "startSec": 16.05,
+      "endSec": 17.81
+    },
+    {
+      "id": "englishpod-dialogue-0150-007",
+      "text": "Then we'll have to put up with it.",
+      "startSec": 18.17,
+      "endSec": 19.93
+    },
+    {
+      "id": "englishpod-dialogue-0150-008",
+      "text": "We can cover ourselves with beer!",
+      "startSec": 20.31,
+      "endSec": 23.07
+    },
+    {
+      "id": "englishpod-dialogue-0150-009",
+      "text": "That way if they bite us, they'll get drunk and fall asleep!",
+      "startSec": 23.45,
+      "endSec": 26.53
+    },
+    {
+      "id": "englishpod-dialogue-0150-010",
+      "text": "That's without doubt the best idea you've ever had!",
+      "startSec": 27.07,
+      "endSec": 32.45
+    },
+    {
+      "id": "englishpod-dialogue-0150-011",
+      "text": "Let's do it!",
+      "startSec": 32.45,
+      "endSec": 33.29
+    },
+    {
+      "id": "englishpod-dialogue-0150-012",
+      "text": "Run!",
+      "startSec": 35.83,
+      "endSec": 36.65
+    },
+    {
+      "id": "englishpod-dialogue-0150-013",
+      "text": "They're thirsty for more!",
+      "startSec": 36.81,
+      "endSec": 37.99
+    }
+  ]
+}

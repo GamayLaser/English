@@ -1,0 +1,74 @@
+{
+  "id": "englishpod-dialogue-0157",
+  "title": "EnglishPod 157 · Trick Or Treat",
+  "englishTitle": "Trick Or Treat",
+  "category": "beginner",
+  "lesson": 157,
+  "audioUrl": "/englishpod/englishpod-dialogue-0157.mp3",
+  "kind": "dg",
+  "pdfSha256": "820e5deb61a74bbe9c711cfb0f653fbfa50f4cd2ca82205d803b5c1ab838ff19",
+  "duration": 41.744,
+  "content": "EnglishPod.com Trick\nor Treat Tom, aren't you a little too old to be trick or treating?\nWhat are you talking about?\nWhere's your Halloween spirit?\nDidn't you ever dress up in a costume and go around the neighborhood trick or treating with your friends?\nOf course I did, but when I was 10, trick or treating is for kids.\nPlus, I'm sure people think you're a kidnapper or something, running around with kids at night.\nWhatever.\nI'm going next door.\nI heard Mrs. Robinson is giving out big bags of M&Ms.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0157-001",
+      "text": "EnglishPod.com Trick",
+      "startSec": 1.5,
+      "endSec": 3.58
+    },
+    {
+      "id": "englishpod-dialogue-0157-002",
+      "text": "or Treat Tom, aren't you a little too old to be trick or treating?",
+      "startSec": 9.09,
+      "endSec": 12.71
+    },
+    {
+      "id": "englishpod-dialogue-0157-003",
+      "text": "What are you talking about?",
+      "startSec": 12.95,
+      "endSec": 14.21
+    },
+    {
+      "id": "englishpod-dialogue-0157-004",
+      "text": "Where's your Halloween spirit?",
+      "startSec": 14.55,
+      "endSec": 15.93
+    },
+    {
+      "id": "englishpod-dialogue-0157-005",
+      "text": "Didn't you ever dress up in a costume and go around the neighborhood trick or treating with your friends?",
+      "startSec": 16.33,
+      "endSec": 20.43
+    },
+    {
+      "id": "englishpod-dialogue-0157-006",
+      "text": "Of course I did, but when I was 10, trick or treating is for kids.",
+      "startSec": 20.87,
+      "endSec": 24.73
+    },
+    {
+      "id": "englishpod-dialogue-0157-007",
+      "text": "Plus, I'm sure people think you're a kidnapper or something, running around with kids at night.",
+      "startSec": 24.85,
+      "endSec": 28.87
+    },
+    {
+      "id": "englishpod-dialogue-0157-008",
+      "text": "Whatever.",
+      "startSec": 29.07,
+      "endSec": 29.53
+    },
+    {
+      "id": "englishpod-dialogue-0157-009",
+      "text": "I'm going next door.",
+      "startSec": 29.87,
+      "endSec": 30.85
+    },
+    {
+      "id": "englishpod-dialogue-0157-010",
+      "text": "I heard Mrs. Robinson is giving out big bags of M&Ms.",
+      "startSec": 31.03,
+      "endSec": 34.47
+    }
+  ]
+}

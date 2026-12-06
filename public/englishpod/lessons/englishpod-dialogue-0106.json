@@ -1,0 +1,164 @@
+{
+  "id": "englishpod-dialogue-0106",
+  "title": "EnglishPod 106 · Mobile Phone Plan",
+  "englishTitle": "Mobile Phone Plan",
+  "category": "beginner",
+  "lesson": 106,
+  "audioUrl": "/englishpod/englishpod-dialogue-0106.mp3",
+  "kind": "dg",
+  "pdfSha256": "07628a6f583807bc3795d41b64e7c5eab130cfff6868fcc7599038396bcbee95",
+  "duration": 76.852,
+  "content": "EnglishPod.com\nYeah, I just moved here and I'd like to activate my cell phone and I'm not sure if I should go with a prepaid plan or a monthly rate plan.\nI see.\nWell, can I have a look at your phone?\nUnfortunately, this phone can't be used in the US.\nIt's not compatible with our 3G network.\nWhat?\nReally?\nI don't really want to have to buy a new phone.\nWell, you're in luck.\nYou see, if you sign up for our three-year plan, we'll throw in a handset for free.\nReally?\nWhat's the catch?\nThere's no catch.\nYou just choose a plan, sign a three-year contract, and that's it.\nActually, we're running a special promotion right now, and we're giving away a BlackBerry Curve with our special mega-value, $40 plan.\nSo, what does this plan include?\nWell, you get 900 anytime minutes, and you can also enjoy free mobile-to-mobile calling to other Tell Mobile clients.\nA thousand text messages per month and unlimited evening and weekend minutes.\nOh, and we also offer a rollover option.\nWow.\nAll this for $40 per month.\nThat's right.\nPlus the activation fee and the emergency services fee, the monthly service fee, and...\nOh, and any charges for extra minutes and...",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0106-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.62,
+      "endSec": 2.54
+    },
+    {
+      "id": "englishpod-dialogue-0106-002",
+      "text": "Yeah, I just moved here and I'd like to activate my cell phone and I'm not sure if I should go with a prepaid plan or a monthly rate plan.",
+      "startSec": 5.58,
+      "endSec": 13.96
+    },
+    {
+      "id": "englishpod-dialogue-0106-003",
+      "text": "I see.",
+      "startSec": 14.4,
+      "endSec": 15.16
+    },
+    {
+      "id": "englishpod-dialogue-0106-004",
+      "text": "Well, can I have a look at your phone?",
+      "startSec": 15.62,
+      "endSec": 16.8
+    },
+    {
+      "id": "englishpod-dialogue-0106-005",
+      "text": "Unfortunately, this phone can't be used in the US.",
+      "startSec": 17.94,
+      "endSec": 20.16
+    },
+    {
+      "id": "englishpod-dialogue-0106-006",
+      "text": "It's not compatible with our 3G network.",
+      "startSec": 20.22,
+      "endSec": 22.12
+    },
+    {
+      "id": "englishpod-dialogue-0106-007",
+      "text": "What?",
+      "startSec": 22.66,
+      "endSec": 23.2
+    },
+    {
+      "id": "englishpod-dialogue-0106-008",
+      "text": "Really?",
+      "startSec": 23.54,
+      "endSec": 24.08
+    },
+    {
+      "id": "englishpod-dialogue-0106-009",
+      "text": "I don't really want to have to buy a new phone.",
+      "startSec": 24.52,
+      "endSec": 27.28
+    },
+    {
+      "id": "englishpod-dialogue-0106-010",
+      "text": "Well, you're in luck.",
+      "startSec": 27.28,
+      "endSec": 28.12
+    },
+    {
+      "id": "englishpod-dialogue-0106-011",
+      "text": "You see, if you sign up for our three-year plan, we'll throw in a handset for free.",
+      "startSec": 28.2,
+      "endSec": 31.5
+    },
+    {
+      "id": "englishpod-dialogue-0106-012",
+      "text": "Really?",
+      "startSec": 31.8,
+      "endSec": 32.26
+    },
+    {
+      "id": "englishpod-dialogue-0106-013",
+      "text": "What's the catch?",
+      "startSec": 32.42,
+      "endSec": 33.38
+    },
+    {
+      "id": "englishpod-dialogue-0106-014",
+      "text": "There's no catch.",
+      "startSec": 33.38,
+      "endSec": 34.16
+    },
+    {
+      "id": "englishpod-dialogue-0106-015",
+      "text": "You just choose a plan, sign a three-year contract, and that's it.",
+      "startSec": 34.44,
+      "endSec": 37.22
+    },
+    {
+      "id": "englishpod-dialogue-0106-016",
+      "text": "Actually, we're running a special promotion right now, and we're giving away a BlackBerry Curve with our special mega-value, $40 plan.",
+      "startSec": 37.42,
+      "endSec": 43.76
+    },
+    {
+      "id": "englishpod-dialogue-0106-017",
+      "text": "So, what does this plan include?",
+      "startSec": 44.22,
+      "endSec": 46.52
+    },
+    {
+      "id": "englishpod-dialogue-0106-018",
+      "text": "Well, you get 900 anytime minutes, and you can also enjoy free mobile-to-mobile calling to other Tell Mobile clients.",
+      "startSec": 46.96,
+      "endSec": 53.2
+    },
+    {
+      "id": "englishpod-dialogue-0106-019",
+      "text": "A thousand text messages per month and unlimited evening and weekend minutes.",
+      "startSec": 53.44,
+      "endSec": 57.08
+    },
+    {
+      "id": "englishpod-dialogue-0106-020",
+      "text": "Oh, and we also offer a rollover option.",
+      "startSec": 57.28,
+      "endSec": 59.8
+    },
+    {
+      "id": "englishpod-dialogue-0106-021",
+      "text": "Wow.",
+      "startSec": 60.06,
+      "endSec": 60.74
+    },
+    {
+      "id": "englishpod-dialogue-0106-022",
+      "text": "All this for $40 per month.",
+      "startSec": 61.06,
+      "endSec": 63.28
+    },
+    {
+      "id": "englishpod-dialogue-0106-023",
+      "text": "That's right.",
+      "startSec": 63.28,
+      "endSec": 63.8
+    },
+    {
+      "id": "englishpod-dialogue-0106-024",
+      "text": "Plus the activation fee and the emergency services fee, the monthly service fee, and...",
+      "startSec": 63.92,
+      "endSec": 68.82
+    },
+    {
+      "id": "englishpod-dialogue-0106-025",
+      "text": "Oh, and any charges for extra minutes and...",
+      "startSec": 68.82,
+      "endSec": 71.58
+    }
+  ]
+}

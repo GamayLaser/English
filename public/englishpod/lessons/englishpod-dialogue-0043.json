@@ -1,0 +1,86 @@
+{
+  "id": "englishpod-dialogue-0043",
+  "title": "EnglishPod 043 · Applying for a Visa",
+  "englishTitle": "Applying for a Visa",
+  "category": "beginner",
+  "lesson": 43,
+  "audioUrl": "/englishpod/englishpod-dialogue-0043.mp3",
+  "kind": "dg",
+  "pdfSha256": "406ce93725cf595550136fa22e9158c44a5eb52f1b751b98d4d5e422c08e538b",
+  "duration": 93.022,
+  "content": "So you're applying for a B2 visa, where's your final destination and what's the purpose of your trip to the United States?\nI'm going to visit my brother,\nhe's just had a baby,\nhe lives in Minneapolis.\nAnd how long do you plan to remain in the United States?\nI'll be here for approximately three weeks,\nso here's my return ticket for the 26th of March.\nAnd who's sponsoring your trip?\nmy brother here this is an invitation letter from him I will stay with him and his family in their home\nall right tell me about the ties you have to your home country well I own a house actually I'm leaving my dog there with my neighbors I have a car at home I know my job I'm employed by Cornell as an engineer actually\nI only have three weeks vacation so I have to go back to work at the end of March and what evidence do you have that you financially independent well I do have assets in my country like I said I own a house and\nsee here's a bank statement showing my investments and my bank balance I'm sorry sir we cannot grant you a b2 visa at this time instead you are granted a resident visa congratulations you are the millionth person to apply for visa you win congratulations",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0043-001",
+      "text": "So you're applying for a B2 visa, where's your final destination and what's the purpose of your trip to the United States?",
+      "startSec": 9.04,
+      "endSec": 14.4
+    },
+    {
+      "id": "englishpod-dialogue-0043-002",
+      "text": "I'm going to visit my brother,",
+      "startSec": 15.14,
+      "endSec": 16.46
+    },
+    {
+      "id": "englishpod-dialogue-0043-003",
+      "text": "he's just had a baby,",
+      "startSec": 17.08,
+      "endSec": 18.52
+    },
+    {
+      "id": "englishpod-dialogue-0043-004",
+      "text": "he lives in Minneapolis.",
+      "startSec": 19.18,
+      "endSec": 20.34
+    },
+    {
+      "id": "englishpod-dialogue-0043-005",
+      "text": "And how long do you plan to remain in the United States?",
+      "startSec": 21.16,
+      "endSec": 23.66
+    },
+    {
+      "id": "englishpod-dialogue-0043-006",
+      "text": "I'll be here for approximately three weeks,",
+      "startSec": 24.28,
+      "endSec": 26.74
+    },
+    {
+      "id": "englishpod-dialogue-0043-007",
+      "text": "so here's my return ticket for the 26th of March.",
+      "startSec": 27.14,
+      "endSec": 30.72
+    },
+    {
+      "id": "englishpod-dialogue-0043-008",
+      "text": "And who's sponsoring your trip?",
+      "startSec": 32.42,
+      "endSec": 33.8
+    },
+    {
+      "id": "englishpod-dialogue-0043-009",
+      "text": "my brother here this is an invitation letter from him I will stay with him and his family in their home",
+      "startSec": 34.7,
+      "endSec": 41.18
+    },
+    {
+      "id": "englishpod-dialogue-0043-010",
+      "text": "all right tell me about the ties you have to your home country well I own a house actually I'm leaving my dog there with my neighbors I have a car at home I know my job I'm employed by Cornell as an engineer actually",
+      "startSec": 42.74,
+      "endSec": 56.96
+    },
+    {
+      "id": "englishpod-dialogue-0043-011",
+      "text": "I only have three weeks vacation so I have to go back to work at the end of March and what evidence do you have that you financially independent well I do have assets in my country like I said I own a house and",
+      "startSec": 56.96,
+      "endSec": 70.32
+    },
+    {
+      "id": "englishpod-dialogue-0043-012",
+      "text": "see here's a bank statement showing my investments and my bank balance I'm sorry sir we cannot grant you a b2 visa at this time instead you are granted a resident visa congratulations you are the millionth person to apply for visa you win congratulations",
+      "startSec": 70.6,
+      "endSec": 86.96
+    }
+  ]
+}

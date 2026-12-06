@@ -1,0 +1,110 @@
+{
+  "id": "englishpod-dialogue-0006",
+  "title": "EnglishPod 006 · Road Trip",
+  "englishTitle": "Road Trip",
+  "category": "beginner",
+  "lesson": 6,
+  "audioUrl": "/englishpod/englishpod-dialogue-0006.mp3",
+  "kind": "dg",
+  "pdfSha256": "160753bc31b1eca086077f4b18ab451a79eb03af98bea5f99f28414f87c56cec",
+  "duration": 59.507,
+  "content": "EnglishPod.com\nSo, are we all ready to go?\nYep, I think so.\nThe car's packed, we have munchies and music, and the map's in the car.\nDid you get the camera?\nGot it.\nDid you fill up the tank?\nYep, it's all set.\nYou're sure we're not forgetting anything?\nI'm sure.\nWe've got all our bases covered.\nWell, let's get going then.\nI love road trips.\nMmm, do you think we can make a pit stop?\nBut we've only been on the road for ten minutes.\nI know, but I forgot to go to the bathroom before we left.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0006-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.62,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0006-002",
+      "text": "So, are we all ready to go?",
+      "startSec": 10.58,
+      "endSec": 11.98
+    },
+    {
+      "id": "englishpod-dialogue-0006-003",
+      "text": "Yep, I think so.",
+      "startSec": 12.42,
+      "endSec": 13.34
+    },
+    {
+      "id": "englishpod-dialogue-0006-004",
+      "text": "The car's packed, we have munchies and music, and the map's in the car.",
+      "startSec": 13.46,
+      "endSec": 16.52
+    },
+    {
+      "id": "englishpod-dialogue-0006-005",
+      "text": "Did you get the camera?",
+      "startSec": 16.78,
+      "endSec": 17.64
+    },
+    {
+      "id": "englishpod-dialogue-0006-006",
+      "text": "Got it.",
+      "startSec": 17.98,
+      "endSec": 18.52
+    },
+    {
+      "id": "englishpod-dialogue-0006-007",
+      "text": "Did you fill up the tank?",
+      "startSec": 18.76,
+      "endSec": 19.7
+    },
+    {
+      "id": "englishpod-dialogue-0006-008",
+      "text": "Yep, it's all set.",
+      "startSec": 20.08,
+      "endSec": 21.1
+    },
+    {
+      "id": "englishpod-dialogue-0006-009",
+      "text": "You're sure we're not forgetting anything?",
+      "startSec": 22.14,
+      "endSec": 23.92
+    },
+    {
+      "id": "englishpod-dialogue-0006-010",
+      "text": "I'm sure.",
+      "startSec": 24.54,
+      "endSec": 25.34
+    },
+    {
+      "id": "englishpod-dialogue-0006-011",
+      "text": "We've got all our bases covered.",
+      "startSec": 25.78,
+      "endSec": 27.18
+    },
+    {
+      "id": "englishpod-dialogue-0006-012",
+      "text": "Well, let's get going then.",
+      "startSec": 27.58,
+      "endSec": 29.36
+    },
+    {
+      "id": "englishpod-dialogue-0006-013",
+      "text": "I love road trips.",
+      "startSec": 29.54,
+      "endSec": 30.88
+    },
+    {
+      "id": "englishpod-dialogue-0006-014",
+      "text": "Mmm, do you think we can make a pit stop?",
+      "startSec": 45.78,
+      "endSec": 47.98
+    },
+    {
+      "id": "englishpod-dialogue-0006-015",
+      "text": "But we've only been on the road for ten minutes.",
+      "startSec": 48.38,
+      "endSec": 50.26
+    },
+    {
+      "id": "englishpod-dialogue-0006-016",
+      "text": "I know, but I forgot to go to the bathroom before we left.",
+      "startSec": 50.66,
+      "endSec": 53.78
+    }
+  ]
+}

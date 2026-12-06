@@ -1,0 +1,152 @@
+{
+  "id": "englishpod-dialogue-0025",
+  "title": "EnglishPod 025 · Planning For The Worst",
+  "englishTitle": "Planning For The Worst",
+  "category": "intermediate",
+  "lesson": 25,
+  "audioUrl": "/englishpod/englishpod-dialogue-0025.mp3",
+  "kind": "dg",
+  "pdfSha256": "fc09dfae57517cbf83d5b1deb42c515c6d4df7e0cd511922073b3af4030ab778",
+  "duration": 109.27,
+  "content": "Well, right, let's move to our next order of business.\nAs many of you are aware, in recent weeks there has been a lot of media coverage surrounding this bird flu issue.\nAnd it's come to my attention that our company lacks any sort of bird flu contingency plan.\nBasically, we need to come up with a clear plan.\nWe need to outline specific actions that our company can take to maintain critical business functions in case a pandemic strikes.\nSo what I'd like to do is first point someone to look after drafting our plan.\nRalph, I'd like you to head up this project.\nSure, no problem.\nWhat issues do you want me to consider?\nWell, let's see.\nThere are a few points we need to be thinking about.\nFirst, I'll need you to analyze our numbers and figure out what kind of financial impact an outbreak might have.\nYou will also need to think about how we can avoid any of our employees getting infected.\nThink of ways to reduce employee-customer contact, perhaps some IT solutions that will allow our people to work from home.\nI guess you'll need me to forecast employee absences as well, right?\nAnd I'll think about the impact this will have on our clients.\nHey, what about vaccines?\nShould we be thinking about getting vaccines for our employees?\nExactly right.\nSo I'll leave this to you and we'll review the draft plan in two weeks.\nOkay.\nSo anyone want to order some KFC for lunch?\nshh",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0025-001",
+      "text": "Well, right, let's move to our next order of business.",
+      "startSec": 6.94,
+      "endSec": 11.3
+    },
+    {
+      "id": "englishpod-dialogue-0025-002",
+      "text": "As many of you are aware, in recent weeks there has been a lot of media coverage surrounding this bird flu issue.",
+      "startSec": 11.84,
+      "endSec": 19.78
+    },
+    {
+      "id": "englishpod-dialogue-0025-003",
+      "text": "And it's come to my attention that our company lacks any sort of bird flu contingency plan.",
+      "startSec": 20.42,
+      "endSec": 25.86
+    },
+    {
+      "id": "englishpod-dialogue-0025-004",
+      "text": "Basically, we need to come up with a clear plan.",
+      "startSec": 26.48,
+      "endSec": 29.02
+    },
+    {
+      "id": "englishpod-dialogue-0025-005",
+      "text": "We need to outline specific actions that our company can take to maintain critical business functions in case a pandemic strikes.",
+      "startSec": 29.3,
+      "endSec": 36.04
+    },
+    {
+      "id": "englishpod-dialogue-0025-006",
+      "text": "So what I'd like to do is first point someone to look after drafting our plan.",
+      "startSec": 36.92,
+      "endSec": 42.2
+    },
+    {
+      "id": "englishpod-dialogue-0025-007",
+      "text": "Ralph, I'd like you to head up this project.",
+      "startSec": 42.78,
+      "endSec": 45.22
+    },
+    {
+      "id": "englishpod-dialogue-0025-008",
+      "text": "Sure, no problem.",
+      "startSec": 45.8,
+      "endSec": 46.78
+    },
+    {
+      "id": "englishpod-dialogue-0025-009",
+      "text": "What issues do you want me to consider?",
+      "startSec": 46.9,
+      "endSec": 48.5
+    },
+    {
+      "id": "englishpod-dialogue-0025-010",
+      "text": "Well, let's see.",
+      "startSec": 48.84,
+      "endSec": 49.72
+    },
+    {
+      "id": "englishpod-dialogue-0025-011",
+      "text": "There are a few points we need to be thinking about.",
+      "startSec": 50.06,
+      "endSec": 52.16
+    },
+    {
+      "id": "englishpod-dialogue-0025-012",
+      "text": "First, I'll need you to analyze our numbers and figure out what kind of financial impact an outbreak might have.",
+      "startSec": 52.16,
+      "endSec": 58.96
+    },
+    {
+      "id": "englishpod-dialogue-0025-013",
+      "text": "You will also need to think about how we can avoid any of our employees getting infected.",
+      "startSec": 59.22,
+      "endSec": 64.14
+    },
+    {
+      "id": "englishpod-dialogue-0025-014",
+      "text": "Think of ways to reduce employee-customer contact, perhaps some IT solutions that will allow our people to work from home.",
+      "startSec": 64.64,
+      "endSec": 72.14
+    },
+    {
+      "id": "englishpod-dialogue-0025-015",
+      "text": "I guess you'll need me to forecast employee absences as well, right?",
+      "startSec": 72.92,
+      "endSec": 76.18
+    },
+    {
+      "id": "englishpod-dialogue-0025-016",
+      "text": "And I'll think about the impact this will have on our clients.",
+      "startSec": 76.68,
+      "endSec": 79.72
+    },
+    {
+      "id": "englishpod-dialogue-0025-017",
+      "text": "Hey, what about vaccines?",
+      "startSec": 79.72,
+      "endSec": 81.2
+    },
+    {
+      "id": "englishpod-dialogue-0025-018",
+      "text": "Should we be thinking about getting vaccines for our employees?",
+      "startSec": 81.38,
+      "endSec": 83.82
+    },
+    {
+      "id": "englishpod-dialogue-0025-019",
+      "text": "Exactly right.",
+      "startSec": 84.88,
+      "endSec": 86.16
+    },
+    {
+      "id": "englishpod-dialogue-0025-020",
+      "text": "So I'll leave this to you and we'll review the draft plan in two weeks.",
+      "startSec": 88.62,
+      "endSec": 97.44
+    },
+    {
+      "id": "englishpod-dialogue-0025-021",
+      "text": "Okay.",
+      "startSec": 97.64,
+      "endSec": 98.0
+    },
+    {
+      "id": "englishpod-dialogue-0025-022",
+      "text": "So anyone want to order some KFC for lunch?",
+      "startSec": 98.32,
+      "endSec": 100.82
+    },
+    {
+      "id": "englishpod-dialogue-0025-023",
+      "text": "shh",
+      "startSec": 100.82,
+      "endSec": 101.26
+    }
+  ]
+}

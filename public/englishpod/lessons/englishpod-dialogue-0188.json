@@ -1,0 +1,152 @@
+{
+  "id": "englishpod-dialogue-0188",
+  "title": "EnglishPod 188 · Lesson 188",
+  "englishTitle": "Lesson 188",
+  "category": "beginner",
+  "lesson": 188,
+  "audioUrl": "/englishpod/englishpod-dialogue-0188.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 75.207,
+  "content": "EnglishPod.com\nExcuse me, sir.\nMay I talk to you?\nBill!\nSure, come on in.\nWhat can I do for you?\nWell, sir, as you know, I have been an employee of this prestigious firm for over 10 years.\nYes?\nI won't beat around the bush.\nSir, I would like a raise.\nI currently have three companies after me, and so I decided to talk to you first.\nA raise?\nSon, I would love to give you a raise, but this is just not the right time.\nI understand your position, and I know that the current economic downturn has had a negative impact on sales.\nBut you must also take into consideration my hard work, pro-activness, and loyalty to this company for over a decade.\nTaking into account these factors and considering I don't want to start a brain drain, I'm willing to offer you a 10% raise and an extra 5 days of vacation time.\nHow does that sound?\nGreat!\nIt's a deal.\nThank you, sir.\nBefore you go, just out of curiosity, what companies were after you?\nOh,\nthe electric company, the gas company, and the water company.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0188-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.52,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0188-002",
+      "text": "Excuse me, sir.",
+      "startSec": 5.18,
+      "endSec": 6.98
+    },
+    {
+      "id": "englishpod-dialogue-0188-003",
+      "text": "May I talk to you?",
+      "startSec": 7.08,
+      "endSec": 7.98
+    },
+    {
+      "id": "englishpod-dialogue-0188-004",
+      "text": "Bill!",
+      "startSec": 8.12,
+      "endSec": 8.44
+    },
+    {
+      "id": "englishpod-dialogue-0188-005",
+      "text": "Sure, come on in.",
+      "startSec": 8.7,
+      "endSec": 9.78
+    },
+    {
+      "id": "englishpod-dialogue-0188-006",
+      "text": "What can I do for you?",
+      "startSec": 9.92,
+      "endSec": 10.94
+    },
+    {
+      "id": "englishpod-dialogue-0188-007",
+      "text": "Well, sir, as you know, I have been an employee of this prestigious firm for over 10 years.",
+      "startSec": 11.54,
+      "endSec": 17.22
+    },
+    {
+      "id": "englishpod-dialogue-0188-008",
+      "text": "Yes?",
+      "startSec": 17.44,
+      "endSec": 18.02
+    },
+    {
+      "id": "englishpod-dialogue-0188-009",
+      "text": "I won't beat around the bush.",
+      "startSec": 18.5,
+      "endSec": 20.1
+    },
+    {
+      "id": "englishpod-dialogue-0188-010",
+      "text": "Sir, I would like a raise.",
+      "startSec": 20.26,
+      "endSec": 21.92
+    },
+    {
+      "id": "englishpod-dialogue-0188-011",
+      "text": "I currently have three companies after me, and so I decided to talk to you first.",
+      "startSec": 22.32,
+      "endSec": 26.88
+    },
+    {
+      "id": "englishpod-dialogue-0188-012",
+      "text": "A raise?",
+      "startSec": 27.5,
+      "endSec": 28.02
+    },
+    {
+      "id": "englishpod-dialogue-0188-013",
+      "text": "Son, I would love to give you a raise, but this is just not the right time.",
+      "startSec": 28.58,
+      "endSec": 32.2
+    },
+    {
+      "id": "englishpod-dialogue-0188-014",
+      "text": "I understand your position, and I know that the current economic downturn has had a negative impact on sales.",
+      "startSec": 32.5,
+      "endSec": 38.1
+    },
+    {
+      "id": "englishpod-dialogue-0188-015",
+      "text": "But you must also take into consideration my hard work, pro-activness, and loyalty to this company for over a decade.",
+      "startSec": 38.54,
+      "endSec": 44.84
+    },
+    {
+      "id": "englishpod-dialogue-0188-016",
+      "text": "Taking into account these factors and considering I don't want to start a brain drain, I'm willing to offer you a 10% raise and an extra 5 days of vacation time.",
+      "startSec": 45.47,
+      "endSec": 54.49
+    },
+    {
+      "id": "englishpod-dialogue-0188-017",
+      "text": "How does that sound?",
+      "startSec": 54.77,
+      "endSec": 55.45
+    },
+    {
+      "id": "englishpod-dialogue-0188-018",
+      "text": "Great!",
+      "startSec": 55.71,
+      "endSec": 56.17
+    },
+    {
+      "id": "englishpod-dialogue-0188-019",
+      "text": "It's a deal.",
+      "startSec": 56.37,
+      "endSec": 56.93
+    },
+    {
+      "id": "englishpod-dialogue-0188-020",
+      "text": "Thank you, sir.",
+      "startSec": 57.09,
+      "endSec": 57.87
+    },
+    {
+      "id": "englishpod-dialogue-0188-021",
+      "text": "Before you go, just out of curiosity, what companies were after you?",
+      "startSec": 58.27,
+      "endSec": 62.59
+    },
+    {
+      "id": "englishpod-dialogue-0188-022",
+      "text": "Oh,",
+      "startSec": 63.09,
+      "endSec": 63.57
+    },
+    {
+      "id": "englishpod-dialogue-0188-023",
+      "text": "the electric company, the gas company, and the water company.",
+      "startSec": 64.55,
+      "endSec": 68.43
+    }
+  ]
+}

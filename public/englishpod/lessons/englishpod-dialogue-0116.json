@@ -1,0 +1,164 @@
+{
+  "id": "englishpod-dialogue-0116",
+  "title": "EnglishPod 116 · You Missed The Deadline!",
+  "englishTitle": "You Missed The Deadline!",
+  "category": "beginner",
+  "lesson": 116,
+  "audioUrl": "/englishpod/englishpod-dialogue-0116.mp3",
+  "kind": "dg",
+  "pdfSha256": "6a7ea9a4f8d5dcd46f992cd39872f9db205c1e4a1425d0412601699ca06efcf9",
+  "duration": 106.658,
+  "content": "EnglishPod.com.\nAnd so I just wanted to check in with you and find out where we are with this project.\nAs you know, you missed a fairly significant deadline last week and this will negatively impact the team's ability to move forward with the next stages of this project.\nI know.\nI'm really sorry that I missed the deadline, but really, it wasn't my fault.\nYou see, we had all of these unexpected technical problems at the last minute.\nand I couldn't get into the database and extract the kind of information that I needed for the data analysis.\nYou know, if the tech guys would have done their job and kept the CRM stable, then I wouldn't have missed my deadline.\nOh, come on.\nAn excuse like that is tantamount to lying.\nYou're essentially blaming the tech team for your time management issues rather than accepting responsibility for the fact that you were procrastinating for the past two weeks.\nNo, I'm not trying to pass the buck here.\nI know it was me who was ultimately responsible for getting this done.\nBut the thing is, I could have finished on time if the system hadn't gone down.\nAnd you know, with everything I've got going on now, I can't afford to waste time dealing with technical problems.\nI've got a lot on my plate.\nAnd there are only 24 hours in a day.\nI'm not going to accept this excuse.\nYou're using these small technical glitches as a crutch and trying to rationalize the fact that you've missed your deadline.\nLook.\nWe have standards and I expect you to live up to those standards.\nNo more phony excuses.\nIf you're in over your head, you tell me.\nNo more misdeadlines.\nNow I want that data on my desk by 9 a.m.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0116-001",
+      "text": "EnglishPod.com.",
+      "startSec": 1.46,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0116-002",
+      "text": "And so I just wanted to check in with you and find out where we are with this project.",
+      "startSec": 7.55,
+      "endSec": 12.27
+    },
+    {
+      "id": "englishpod-dialogue-0116-003",
+      "text": "As you know, you missed a fairly significant deadline last week and this will negatively impact the team's ability to move forward with the next stages of this project.",
+      "startSec": 12.73,
+      "endSec": 22.05
+    },
+    {
+      "id": "englishpod-dialogue-0116-004",
+      "text": "I know.",
+      "startSec": 22.75,
+      "endSec": 23.37
+    },
+    {
+      "id": "englishpod-dialogue-0116-005",
+      "text": "I'm really sorry that I missed the deadline, but really, it wasn't my fault.",
+      "startSec": 23.47,
+      "endSec": 26.79
+    },
+    {
+      "id": "englishpod-dialogue-0116-006",
+      "text": "You see, we had all of these unexpected technical problems at the last minute.",
+      "startSec": 26.91,
+      "endSec": 30.79
+    },
+    {
+      "id": "englishpod-dialogue-0116-007",
+      "text": "and I couldn't get into the database and extract the kind of information that I needed for the data analysis.",
+      "startSec": 30.96,
+      "endSec": 36.54
+    },
+    {
+      "id": "englishpod-dialogue-0116-008",
+      "text": "You know, if the tech guys would have done their job and kept the CRM stable, then I wouldn't have missed my deadline.",
+      "startSec": 36.86,
+      "endSec": 43.48
+    },
+    {
+      "id": "englishpod-dialogue-0116-009",
+      "text": "Oh, come on.",
+      "startSec": 43.8,
+      "endSec": 44.94
+    },
+    {
+      "id": "englishpod-dialogue-0116-010",
+      "text": "An excuse like that is tantamount to lying.",
+      "startSec": 45.28,
+      "endSec": 47.68
+    },
+    {
+      "id": "englishpod-dialogue-0116-011",
+      "text": "You're essentially blaming the tech team for your time management issues rather than accepting responsibility for the fact that you were procrastinating for the past two weeks.",
+      "startSec": 48.08,
+      "endSec": 57.42
+    },
+    {
+      "id": "englishpod-dialogue-0116-012",
+      "text": "No, I'm not trying to pass the buck here.",
+      "startSec": 57.64,
+      "endSec": 59.7
+    },
+    {
+      "id": "englishpod-dialogue-0116-013",
+      "text": "I know it was me who was ultimately responsible for getting this done.",
+      "startSec": 59.93,
+      "endSec": 63.37
+    },
+    {
+      "id": "englishpod-dialogue-0116-014",
+      "text": "But the thing is, I could have finished on time if the system hadn't gone down.",
+      "startSec": 63.45,
+      "endSec": 68.25
+    },
+    {
+      "id": "englishpod-dialogue-0116-015",
+      "text": "And you know, with everything I've got going on now, I can't afford to waste time dealing with technical problems.",
+      "startSec": 68.67,
+      "endSec": 74.05
+    },
+    {
+      "id": "englishpod-dialogue-0116-016",
+      "text": "I've got a lot on my plate.",
+      "startSec": 74.35,
+      "endSec": 75.45
+    },
+    {
+      "id": "englishpod-dialogue-0116-017",
+      "text": "And there are only 24 hours in a day.",
+      "startSec": 75.49,
+      "endSec": 77.61
+    },
+    {
+      "id": "englishpod-dialogue-0116-018",
+      "text": "I'm not going to accept this excuse.",
+      "startSec": 77.83,
+      "endSec": 80.25
+    },
+    {
+      "id": "englishpod-dialogue-0116-019",
+      "text": "You're using these small technical glitches as a crutch and trying to rationalize the fact that you've missed your deadline.",
+      "startSec": 80.85,
+      "endSec": 86.89
+    },
+    {
+      "id": "englishpod-dialogue-0116-020",
+      "text": "Look.",
+      "startSec": 87.37,
+      "endSec": 87.85
+    },
+    {
+      "id": "englishpod-dialogue-0116-021",
+      "text": "We have standards and I expect you to live up to those standards.",
+      "startSec": 88.06,
+      "endSec": 91.62
+    },
+    {
+      "id": "englishpod-dialogue-0116-022",
+      "text": "No more phony excuses.",
+      "startSec": 92.0,
+      "endSec": 93.38
+    },
+    {
+      "id": "englishpod-dialogue-0116-023",
+      "text": "If you're in over your head, you tell me.",
+      "startSec": 93.86,
+      "endSec": 96.3
+    },
+    {
+      "id": "englishpod-dialogue-0116-024",
+      "text": "No more misdeadlines.",
+      "startSec": 96.58,
+      "endSec": 97.76
+    },
+    {
+      "id": "englishpod-dialogue-0116-025",
+      "text": "Now I want that data on my desk by 9 a.m.",
+      "startSec": 98.14,
+      "endSec": 101.52
+    }
+  ]
+}

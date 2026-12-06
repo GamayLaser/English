@@ -1,0 +1,80 @@
+{
+  "id": "englishpod-dialogue-0055",
+  "title": "EnglishPod 055 · Hockey",
+  "englishTitle": "Hockey",
+  "category": "intermediate",
+  "lesson": 55,
+  "audioUrl": "/englishpod/englishpod-dialogue-0055.mp3",
+  "kind": "dg",
+  "pdfSha256": "4176cefa7e963726a4a5bc626f884fa638877a7750085e2157097817f8a0f051",
+  "duration": 67.997,
+  "content": "EnglishPod.com\nHello everyone, I'm Rick Fields and here with me is Bob Copeland.\nHowdy folks and welcome to today's game.\nYou know, Rick, today's a key game between Russia and Canada.\nAs you know, the winner will move on to the finals.\nThat's right, and it looks like we're just about ready to start the match the ref is calling the players for the face-off and Here we go the Russians win position and immediately start up their attack Fedorov gets checked hard into the boards\nThough he's wish out has the puck now and he passes it to center.\nHe shoots wow Saved by the goalie All right, the puck is back in play now.\nPavel Bore is on a breakaway He is flying down the ice the defenders can't keep up Slep shot.\nHe scored.\nWhat an amazing goal!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0055-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.42,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0055-002",
+      "text": "Hello everyone, I'm Rick Fields and here with me is Bob Copeland.",
+      "startSec": 17.14,
+      "endSec": 21.32
+    },
+    {
+      "id": "englishpod-dialogue-0055-003",
+      "text": "Howdy folks and welcome to today's game.",
+      "startSec": 21.48,
+      "endSec": 23.26
+    },
+    {
+      "id": "englishpod-dialogue-0055-004",
+      "text": "You know, Rick, today's a key game between Russia and Canada.",
+      "startSec": 23.62,
+      "endSec": 26.36
+    },
+    {
+      "id": "englishpod-dialogue-0055-005",
+      "text": "As you know, the winner will move on to the finals.",
+      "startSec": 26.62,
+      "endSec": 28.98
+    },
+    {
+      "id": "englishpod-dialogue-0055-006",
+      "text": "That's right, and it looks like we're just about ready to start the match the ref is calling the players for the face-off and Here we go the Russians win position and immediately start up their attack Fedorov gets checked hard into the boards",
+      "startSec": 29.46,
+      "endSec": 42.68
+    },
+    {
+      "id": "englishpod-dialogue-0055-007",
+      "text": "Though he's wish out has the puck now and he passes it to center.",
+      "startSec": 43.08,
+      "endSec": 45.94
+    },
+    {
+      "id": "englishpod-dialogue-0055-008",
+      "text": "He shoots wow Saved by the goalie All right, the puck is back in play now.",
+      "startSec": 46.0,
+      "endSec": 51.54
+    },
+    {
+      "id": "englishpod-dialogue-0055-009",
+      "text": "Pavel Bore is on a breakaway He is flying down the ice the defenders can't keep up Slep shot.",
+      "startSec": 51.54,
+      "endSec": 57.72
+    },
+    {
+      "id": "englishpod-dialogue-0055-010",
+      "text": "He scored.",
+      "startSec": 57.96,
+      "endSec": 58.54
+    },
+    {
+      "id": "englishpod-dialogue-0055-011",
+      "text": "What an amazing goal!",
+      "startSec": 58.7,
+      "endSec": 60.36
+    }
+  ]
+}

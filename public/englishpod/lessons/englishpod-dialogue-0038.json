@@ -1,0 +1,176 @@
+{
+  "id": "englishpod-dialogue-0038",
+  "title": "EnglishPod 038 · Buying a Car",
+  "englishTitle": "Buying a Car",
+  "category": "beginner",
+  "lesson": 38,
+  "audioUrl": "/englishpod/englishpod-dialogue-0038.mp3",
+  "kind": "dg",
+  "pdfSha256": "212ae287a2d4dc2bca09e364e0c4a82a01cfdcb450379dda6a51c9c90252a3ed",
+  "duration": 85.264,
+  "content": "EnglishPod.com\nHi there, can I help you folks?\nI'm just browsing, seeing what's on the lot.\nMy daughter wants a car for her birthday, you know how it is.\nDad, I'm 16 already, and I'm like the only one at school who doesn't have a car.\nShe's right, you know.\nKids these days all have cars.\nLet me show you something we just got in a 1996 sedan, excellent gas mileage, it has dual airbags and anti-like brakes, a perfect vehicle for a young driver.\nDad, I love it!\nIt's awesome!\nCan we get this one, please?\nI see.\nWhat can you tell me about this one?\nOh, that's just an old World War II tank that we use for TV commercials.\nNow, about this sedan...\nWhoa, whoa, wait a minute.\nTell me more about this tank.\nWell, sir, if you are looking for quality and safety, then look no further.\nThree inches of reinforced steel protect your daughter from short-range missile attacks.\nDoes the sedan protect her from missile attacks?\nIt does not.\nWell, I don't know.\nLet me sleep on it.\nDid I mention the tank is a tank?\nI'll take it!\nDad!\nDad?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0038-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.52,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0038-002",
+      "text": "Hi there, can I help you folks?",
+      "startSec": 10.22,
+      "endSec": 11.52
+    },
+    {
+      "id": "englishpod-dialogue-0038-003",
+      "text": "I'm just browsing, seeing what's on the lot.",
+      "startSec": 13.86,
+      "endSec": 16.74
+    },
+    {
+      "id": "englishpod-dialogue-0038-004",
+      "text": "My daughter wants a car for her birthday, you know how it is.",
+      "startSec": 17.0,
+      "endSec": 19.56
+    },
+    {
+      "id": "englishpod-dialogue-0038-005",
+      "text": "Dad, I'm 16 already, and I'm like the only one at school who doesn't have a car.",
+      "startSec": 19.84,
+      "endSec": 25.54
+    },
+    {
+      "id": "englishpod-dialogue-0038-006",
+      "text": "She's right, you know.",
+      "startSec": 25.86,
+      "endSec": 26.74
+    },
+    {
+      "id": "englishpod-dialogue-0038-007",
+      "text": "Kids these days all have cars.",
+      "startSec": 26.98,
+      "endSec": 28.38
+    },
+    {
+      "id": "englishpod-dialogue-0038-008",
+      "text": "Let me show you something we just got in a 1996 sedan, excellent gas mileage, it has dual airbags and anti-like brakes, a perfect vehicle for a young driver.",
+      "startSec": 28.38,
+      "endSec": 37.4
+    },
+    {
+      "id": "englishpod-dialogue-0038-009",
+      "text": "Dad, I love it!",
+      "startSec": 37.92,
+      "endSec": 39.08
+    },
+    {
+      "id": "englishpod-dialogue-0038-010",
+      "text": "It's awesome!",
+      "startSec": 39.1,
+      "endSec": 39.9
+    },
+    {
+      "id": "englishpod-dialogue-0038-011",
+      "text": "Can we get this one, please?",
+      "startSec": 40.32,
+      "endSec": 41.76
+    },
+    {
+      "id": "englishpod-dialogue-0038-012",
+      "text": "I see.",
+      "startSec": 43.06,
+      "endSec": 43.94
+    },
+    {
+      "id": "englishpod-dialogue-0038-013",
+      "text": "What can you tell me about this one?",
+      "startSec": 44.3,
+      "endSec": 45.9
+    },
+    {
+      "id": "englishpod-dialogue-0038-014",
+      "text": "Oh, that's just an old World War II tank that we use for TV commercials.",
+      "startSec": 47.42,
+      "endSec": 51.0
+    },
+    {
+      "id": "englishpod-dialogue-0038-015",
+      "text": "Now, about this sedan...",
+      "startSec": 51.46,
+      "endSec": 52.46
+    },
+    {
+      "id": "englishpod-dialogue-0038-016",
+      "text": "Whoa, whoa, wait a minute.",
+      "startSec": 52.46,
+      "endSec": 53.7
+    },
+    {
+      "id": "englishpod-dialogue-0038-017",
+      "text": "Tell me more about this tank.",
+      "startSec": 54.06,
+      "endSec": 55.4
+    },
+    {
+      "id": "englishpod-dialogue-0038-018",
+      "text": "Well, sir, if you are looking for quality and safety, then look no further.",
+      "startSec": 57.06,
+      "endSec": 61.54
+    },
+    {
+      "id": "englishpod-dialogue-0038-019",
+      "text": "Three inches of reinforced steel protect your daughter from short-range missile attacks.",
+      "startSec": 62.0,
+      "endSec": 66.22
+    },
+    {
+      "id": "englishpod-dialogue-0038-020",
+      "text": "Does the sedan protect her from missile attacks?",
+      "startSec": 66.8,
+      "endSec": 70.06
+    },
+    {
+      "id": "englishpod-dialogue-0038-021",
+      "text": "It does not.",
+      "startSec": 70.3,
+      "endSec": 70.92
+    },
+    {
+      "id": "englishpod-dialogue-0038-022",
+      "text": "Well, I don't know.",
+      "startSec": 71.48,
+      "endSec": 72.56
+    },
+    {
+      "id": "englishpod-dialogue-0038-023",
+      "text": "Let me sleep on it.",
+      "startSec": 72.98,
+      "endSec": 73.86
+    },
+    {
+      "id": "englishpod-dialogue-0038-024",
+      "text": "Did I mention the tank is a tank?",
+      "startSec": 74.18,
+      "endSec": 76.22
+    },
+    {
+      "id": "englishpod-dialogue-0038-025",
+      "text": "I'll take it!",
+      "startSec": 76.36,
+      "endSec": 77.1
+    },
+    {
+      "id": "englishpod-dialogue-0038-026",
+      "text": "Dad!",
+      "startSec": 77.36,
+      "endSec": 77.78
+    },
+    {
+      "id": "englishpod-dialogue-0038-027",
+      "text": "Dad?",
+      "startSec": 77.78,
+      "endSec": 78.2
+    }
+  ]
+}

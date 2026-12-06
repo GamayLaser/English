@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0075",
+  "title": "EnglishPod 075 · Going To The Dentist",
+  "englishTitle": "Going To The Dentist",
+  "category": "beginner",
+  "lesson": 75,
+  "audioUrl": "/englishpod/englishpod-dialogue-0075.mp3",
+  "kind": "dg",
+  "pdfSha256": "8ce74dfa0608aea08523c3f431939a92288a8f9d1b5bbb39abdac4abf5b2560d",
+  "duration": 100.963,
+  "content": "EnglishPod.com\nHey Gary, great to see you again.\nPlease have a seat.\nSo tell me what seems to be the problem.\nThanks Doc.\nI've got a really bad tooth ache.\nI can't eat anything and look my face is all swollen.\nI think it might be my wisdom teeth.\nWell, let's have a look.\nOpen wide.\nHmm, this doesn't look good.\nWell, it looks like you have a cavity and your crown is loose.\nWe'll need to put in a filling before it gets any worse, and the crown probably needs to be refitted.\nI'm going to order some x-rays.\nIs it going to hurt?\nNo, not at all.\nJust lay back and relax.\nOkay, spit.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0075-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.0,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0075-002",
+      "text": "Hey Gary, great to see you again.",
+      "startSec": 9.9,
+      "endSec": 14.38
+    },
+    {
+      "id": "englishpod-dialogue-0075-003",
+      "text": "Please have a seat.",
+      "startSec": 15.0,
+      "endSec": 16.94
+    },
+    {
+      "id": "englishpod-dialogue-0075-004",
+      "text": "So tell me what seems to be the problem.",
+      "startSec": 17.54,
+      "endSec": 21.9
+    },
+    {
+      "id": "englishpod-dialogue-0075-005",
+      "text": "Thanks Doc.",
+      "startSec": 23.22,
+      "endSec": 24.22
+    },
+    {
+      "id": "englishpod-dialogue-0075-006",
+      "text": "I've got a really bad tooth ache.",
+      "startSec": 24.66,
+      "endSec": 25.98
+    },
+    {
+      "id": "englishpod-dialogue-0075-007",
+      "text": "I can't eat anything and look my face is all swollen.",
+      "startSec": 26.46,
+      "endSec": 29.2
+    },
+    {
+      "id": "englishpod-dialogue-0075-008",
+      "text": "I think it might be my wisdom teeth.",
+      "startSec": 29.66,
+      "endSec": 31.82
+    },
+    {
+      "id": "englishpod-dialogue-0075-009",
+      "text": "Well, let's have a look.",
+      "startSec": 33.62,
+      "endSec": 35.84
+    },
+    {
+      "id": "englishpod-dialogue-0075-010",
+      "text": "Open wide.",
+      "startSec": 36.5,
+      "endSec": 38.02
+    },
+    {
+      "id": "englishpod-dialogue-0075-011",
+      "text": "Hmm, this doesn't look good.",
+      "startSec": 46.54,
+      "endSec": 49.44
+    },
+    {
+      "id": "englishpod-dialogue-0075-012",
+      "text": "Well, it looks like you have a cavity and your crown is loose.",
+      "startSec": 50.18,
+      "endSec": 55.4
+    },
+    {
+      "id": "englishpod-dialogue-0075-013",
+      "text": "We'll need to put in a filling before it gets any worse, and the crown probably needs to be refitted.",
+      "startSec": 56.3,
+      "endSec": 63.78
+    },
+    {
+      "id": "englishpod-dialogue-0075-014",
+      "text": "I'm going to order some x-rays.",
+      "startSec": 63.78,
+      "endSec": 67.48
+    },
+    {
+      "id": "englishpod-dialogue-0075-015",
+      "text": "Is it going to hurt?",
+      "startSec": 68.24,
+      "endSec": 69.86
+    },
+    {
+      "id": "englishpod-dialogue-0075-016",
+      "text": "No, not at all.",
+      "startSec": 70.28,
+      "endSec": 72.76
+    },
+    {
+      "id": "englishpod-dialogue-0075-017",
+      "text": "Just lay back and relax.",
+      "startSec": 73.52,
+      "endSec": 76.14
+    },
+    {
+      "id": "englishpod-dialogue-0075-018",
+      "text": "Okay, spit.",
+      "startSec": 93.74,
+      "endSec": 94.92
+    }
+  ]
+}

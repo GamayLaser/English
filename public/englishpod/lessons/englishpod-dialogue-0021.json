@@ -1,0 +1,134 @@
+{
+  "id": "englishpod-dialogue-0021",
+  "title": "EnglishPod 021 · What Do You Do?",
+  "englishTitle": "What Do You Do?",
+  "category": "beginner",
+  "lesson": 21,
+  "audioUrl": "/englishpod/englishpod-dialogue-0021.mp3",
+  "kind": "dg",
+  "pdfSha256": "02718d56b76dc8fbca4583677c548018c1a57f9d1460391cacc048d9753b0b91",
+  "duration": 94.459,
+  "content": "EnglishPod.com\nOh look, there's Caroline and a boyfriend.\nShe's always going on about him at the office.\nGreat, they saw us.\nThey come in this way.\nOh man.\nJessica, Arthur, hi!\nI'd like you to meet my boyfriend Greg.\nHe's the VP of quality and safety for a top fortune 500 food company Nice to meet you\nThis is my husband Arthur Hey, how's it going?\nHello?\nCaroline talks about you all the time.\nI guess he must be pretty busy at work.\nWell, yeah VP position is not easy You know I Implement policies and procedures nationwide to various departments as well as trained junior managers in FDA and EPA regulations I also have to oversee daily operations of our quality control for the entire East Coast\nThat alone means I have 1500 employees under me\nYeah, that sounds exciting and what about you Arthur?\nWhat do you do for a living?\nOh?\nI'm a top gun pilot\nYou",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0021-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.88,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0021-002",
+      "text": "Oh look, there's Caroline and a boyfriend.",
+      "startSec": 9.56,
+      "endSec": 12.82
+    },
+    {
+      "id": "englishpod-dialogue-0021-003",
+      "text": "She's always going on about him at the office.",
+      "startSec": 13.6,
+      "endSec": 15.9
+    },
+    {
+      "id": "englishpod-dialogue-0021-004",
+      "text": "Great, they saw us.",
+      "startSec": 17.68,
+      "endSec": 19.86
+    },
+    {
+      "id": "englishpod-dialogue-0021-005",
+      "text": "They come in this way.",
+      "startSec": 20.34,
+      "endSec": 21.44
+    },
+    {
+      "id": "englishpod-dialogue-0021-006",
+      "text": "Oh man.",
+      "startSec": 22.0,
+      "endSec": 23.02
+    },
+    {
+      "id": "englishpod-dialogue-0021-007",
+      "text": "Jessica, Arthur, hi!",
+      "startSec": 23.42,
+      "endSec": 25.78
+    },
+    {
+      "id": "englishpod-dialogue-0021-008",
+      "text": "I'd like you to meet my boyfriend Greg.",
+      "startSec": 26.52,
+      "endSec": 28.76
+    },
+    {
+      "id": "englishpod-dialogue-0021-009",
+      "text": "He's the VP of quality and safety for a top fortune 500 food company Nice to meet you",
+      "startSec": 28.76,
+      "endSec": 36.7
+    },
+    {
+      "id": "englishpod-dialogue-0021-010",
+      "text": "This is my husband Arthur Hey, how's it going?",
+      "startSec": 37.34,
+      "endSec": 40.82
+    },
+    {
+      "id": "englishpod-dialogue-0021-011",
+      "text": "Hello?",
+      "startSec": 41.08,
+      "endSec": 41.44
+    },
+    {
+      "id": "englishpod-dialogue-0021-012",
+      "text": "Caroline talks about you all the time.",
+      "startSec": 41.94,
+      "endSec": 44.38
+    },
+    {
+      "id": "englishpod-dialogue-0021-013",
+      "text": "I guess he must be pretty busy at work.",
+      "startSec": 44.6,
+      "endSec": 46.42
+    },
+    {
+      "id": "englishpod-dialogue-0021-014",
+      "text": "Well, yeah VP position is not easy You know I Implement policies and procedures nationwide to various departments as well as trained junior managers in FDA and EPA regulations I also have to oversee daily operations of our quality control for the entire East Coast",
+      "startSec": 46.54,
+      "endSec": 63.68
+    },
+    {
+      "id": "englishpod-dialogue-0021-015",
+      "text": "That alone means I have 1500 employees under me",
+      "startSec": 63.68,
+      "endSec": 67.32
+    },
+    {
+      "id": "englishpod-dialogue-0021-016",
+      "text": "Yeah, that sounds exciting and what about you Arthur?",
+      "startSec": 68.7,
+      "endSec": 72.94
+    },
+    {
+      "id": "englishpod-dialogue-0021-017",
+      "text": "What do you do for a living?",
+      "startSec": 73.08,
+      "endSec": 73.98
+    },
+    {
+      "id": "englishpod-dialogue-0021-018",
+      "text": "Oh?",
+      "startSec": 74.64,
+      "endSec": 75.16
+    },
+    {
+      "id": "englishpod-dialogue-0021-019",
+      "text": "I'm a top gun pilot",
+      "startSec": 75.52,
+      "endSec": 77.88
+    },
+    {
+      "id": "englishpod-dialogue-0021-020",
+      "text": "You",
+      "startSec": 90.42,
+      "endSec": 91.2
+    }
+  ]
+}

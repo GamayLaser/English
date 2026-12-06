@@ -1,0 +1,110 @@
+{
+  "id": "englishpod-dialogue-0176",
+  "title": "EnglishPod 176 · Heating",
+  "englishTitle": "Heating",
+  "category": "beginner",
+  "lesson": 176,
+  "audioUrl": "/englishpod/englishpod-dialogue-0176.mp3",
+  "kind": "dg",
+  "pdfSha256": "293d85bb87e56f9afe625a4f8c5120659c931ff8be6c77c63c94844261e32355",
+  "duration": 46.132,
+  "content": "EnglishPod.com It's\nfreezing in here.\nCan I turn up the heat?\nDon't touch that thermostat.\nYou don't pay the bills around here.\nDad, are you serious?\nWhat's the point of having central heating if we can't use it?\nLook, I can see my breath.\nPut on a sweater.\nI'm not going to let you run up my heating bill just because it's a bit chilly.\nDad, I'm going to catch a cold.\nWhen I was your age, my parents didn't have central heating like you do.\nWe had a furnace in the center of the living room and that was it.\nWe used it to cook, heat the house and even dry our clothes.\nWe never caught a cold.\nYou should be grateful.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0176-001",
+      "text": "EnglishPod.com It's",
+      "startSec": 1.4,
+      "endSec": 3.62
+    },
+    {
+      "id": "englishpod-dialogue-0176-002",
+      "text": "freezing in here.",
+      "startSec": 6.63,
+      "endSec": 7.61
+    },
+    {
+      "id": "englishpod-dialogue-0176-003",
+      "text": "Can I turn up the heat?",
+      "startSec": 7.65,
+      "endSec": 8.65
+    },
+    {
+      "id": "englishpod-dialogue-0176-004",
+      "text": "Don't touch that thermostat.",
+      "startSec": 8.93,
+      "endSec": 10.57
+    },
+    {
+      "id": "englishpod-dialogue-0176-005",
+      "text": "You don't pay the bills around here.",
+      "startSec": 10.89,
+      "endSec": 12.67
+    },
+    {
+      "id": "englishpod-dialogue-0176-006",
+      "text": "Dad, are you serious?",
+      "startSec": 12.93,
+      "endSec": 14.27
+    },
+    {
+      "id": "englishpod-dialogue-0176-007",
+      "text": "What's the point of having central heating if we can't use it?",
+      "startSec": 14.37,
+      "endSec": 16.93
+    },
+    {
+      "id": "englishpod-dialogue-0176-008",
+      "text": "Look, I can see my breath.",
+      "startSec": 17.19,
+      "endSec": 19.99
+    },
+    {
+      "id": "englishpod-dialogue-0176-009",
+      "text": "Put on a sweater.",
+      "startSec": 20.47,
+      "endSec": 21.51
+    },
+    {
+      "id": "englishpod-dialogue-0176-010",
+      "text": "I'm not going to let you run up my heating bill just because it's a bit chilly.",
+      "startSec": 21.83,
+      "endSec": 25.47
+    },
+    {
+      "id": "englishpod-dialogue-0176-011",
+      "text": "Dad, I'm going to catch a cold.",
+      "startSec": 25.81,
+      "endSec": 27.61
+    },
+    {
+      "id": "englishpod-dialogue-0176-012",
+      "text": "When I was your age, my parents didn't have central heating like you do.",
+      "startSec": 27.91,
+      "endSec": 32.35
+    },
+    {
+      "id": "englishpod-dialogue-0176-013",
+      "text": "We had a furnace in the center of the living room and that was it.",
+      "startSec": 32.53,
+      "endSec": 35.55
+    },
+    {
+      "id": "englishpod-dialogue-0176-014",
+      "text": "We used it to cook, heat the house and even dry our clothes.",
+      "startSec": 35.83,
+      "endSec": 39.11
+    },
+    {
+      "id": "englishpod-dialogue-0176-015",
+      "text": "We never caught a cold.",
+      "startSec": 39.51,
+      "endSec": 40.63
+    },
+    {
+      "id": "englishpod-dialogue-0176-016",
+      "text": "You should be grateful.",
+      "startSec": 40.99,
+      "endSec": 42.11
+    }
+  ]
+}

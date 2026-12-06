@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0087",
+  "title": "EnglishPod 087 · Star Trek The Lost Generation",
+  "englishTitle": "Star Trek The Lost Generation",
+  "category": "beginner",
+  "lesson": 87,
+  "audioUrl": "/englishpod/englishpod-dialogue-0087.mp3",
+  "kind": "dg",
+  "pdfSha256": "bc777f7940537103b73d24f4f6636940a79917988cb041d99dea2d23347e2a71",
+  "duration": 59.272,
+  "content": "EnglishPod.com\nCaptain, we are under attack by an unidentified ship.\nDamage report.\nWe've sustained heavy damages to the engines.\nWe've lost our work drive.\nWe'll have to attempt to make contact.\nThis is Captain Jean-Luc Picard of the Starship Enterprise.\nWe don't wish to engage.\nWhat is the nature of this attack?\nI am Captain Core of the ship Kotos, your ship attack battle search party.\nNo!\nYou're not doing it right!\nCore doesn't sound like that!\nHis voice is deeper!\nI am Captain Core of the ship Kotos, your ship- No!\nIf you can't do an authentic Klingon voice, I'll have to find a more serious Star Trek fan who can actually act, okay?\nBut, but, I already bought the Klingon suit and the wig, Ben!\nyou",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0087-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.24,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0087-002",
+      "text": "Captain, we are under attack by an unidentified ship.",
+      "startSec": 7.36,
+      "endSec": 10.58
+    },
+    {
+      "id": "englishpod-dialogue-0087-003",
+      "text": "Damage report.",
+      "startSec": 10.82,
+      "endSec": 11.74
+    },
+    {
+      "id": "englishpod-dialogue-0087-004",
+      "text": "We've sustained heavy damages to the engines.",
+      "startSec": 12.36,
+      "endSec": 14.58
+    },
+    {
+      "id": "englishpod-dialogue-0087-005",
+      "text": "We've lost our work drive.",
+      "startSec": 14.82,
+      "endSec": 16.16
+    },
+    {
+      "id": "englishpod-dialogue-0087-006",
+      "text": "We'll have to attempt to make contact.",
+      "startSec": 16.54,
+      "endSec": 18.44
+    },
+    {
+      "id": "englishpod-dialogue-0087-007",
+      "text": "This is Captain Jean-Luc Picard of the Starship Enterprise.",
+      "startSec": 21.94,
+      "endSec": 24.96
+    },
+    {
+      "id": "englishpod-dialogue-0087-008",
+      "text": "We don't wish to engage.",
+      "startSec": 25.5,
+      "endSec": 26.7
+    },
+    {
+      "id": "englishpod-dialogue-0087-009",
+      "text": "What is the nature of this attack?",
+      "startSec": 27.14,
+      "endSec": 28.6
+    },
+    {
+      "id": "englishpod-dialogue-0087-010",
+      "text": "I am Captain Core of the ship Kotos, your ship attack battle search party.",
+      "startSec": 28.6,
+      "endSec": 33.14
+    },
+    {
+      "id": "englishpod-dialogue-0087-011",
+      "text": "No!",
+      "startSec": 33.38,
+      "endSec": 34.1
+    },
+    {
+      "id": "englishpod-dialogue-0087-012",
+      "text": "You're not doing it right!",
+      "startSec": 34.28,
+      "endSec": 35.62
+    },
+    {
+      "id": "englishpod-dialogue-0087-013",
+      "text": "Core doesn't sound like that!",
+      "startSec": 35.7,
+      "endSec": 37.26
+    },
+    {
+      "id": "englishpod-dialogue-0087-014",
+      "text": "His voice is deeper!",
+      "startSec": 37.44,
+      "endSec": 38.68
+    },
+    {
+      "id": "englishpod-dialogue-0087-015",
+      "text": "I am Captain Core of the ship Kotos, your ship- No!",
+      "startSec": 39.34,
+      "endSec": 43.14
+    },
+    {
+      "id": "englishpod-dialogue-0087-016",
+      "text": "If you can't do an authentic Klingon voice, I'll have to find a more serious Star Trek fan who can actually act, okay?",
+      "startSec": 43.32,
+      "endSec": 50.42
+    },
+    {
+      "id": "englishpod-dialogue-0087-017",
+      "text": "But, but, I already bought the Klingon suit and the wig, Ben!",
+      "startSec": 50.62,
+      "endSec": 54.92
+    },
+    {
+      "id": "englishpod-dialogue-0087-018",
+      "text": "you",
+      "startSec": 58.52,
+      "endSec": 59.272
+    }
+  ]
+}

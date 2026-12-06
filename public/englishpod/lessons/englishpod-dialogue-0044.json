@@ -1,0 +1,158 @@
+{
+  "id": "englishpod-dialogue-0044",
+  "title": "EnglishPod 044 · Small Talk",
+  "englishTitle": "Small Talk",
+  "category": "beginner",
+  "lesson": 44,
+  "audioUrl": "/englishpod/englishpod-dialogue-0044.mp3",
+  "kind": "dg",
+  "pdfSha256": "112bf41300c76244a6d4fd4c4cadbb49081dad3cca1b6d6c518c5791be7a26c3",
+  "duration": 56.085,
+  "content": "EnglishPod.com\nMorning.\nHi there Mr. Anderson.\nHow are you on this fine morning?\nFine, thank you.\nIt sure is cold this morning isn't it?\nI barely even got out of bed.\nYeah, it's pretty cold alright.\nDid you catch the news this morning?\nI heard that there was a fire in Byron Street.\nNo, I didn't hear about that.\nDid you happen to watch the football game last night?\nThe Patriots scored in the last minute!\nNo, I don't like football.\nOh, by the way, I saw you with your daughter at the office Christmas party.\nShe's really beautiful.\nShe's my wife.\nAh, here's my floor.\nNice talking to you.\nGoodbye!\nOh, sir, this is the 56th floor.\nWe're on the 70th.\nThat's okay.\nI'll take the stairs.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0044-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.44,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0044-002",
+      "text": "Morning.",
+      "startSec": 9.44,
+      "endSec": 10.0
+    },
+    {
+      "id": "englishpod-dialogue-0044-003",
+      "text": "Hi there Mr. Anderson.",
+      "startSec": 10.48,
+      "endSec": 11.84
+    },
+    {
+      "id": "englishpod-dialogue-0044-004",
+      "text": "How are you on this fine morning?",
+      "startSec": 12.24,
+      "endSec": 13.68
+    },
+    {
+      "id": "englishpod-dialogue-0044-005",
+      "text": "Fine, thank you.",
+      "startSec": 14.02,
+      "endSec": 15.3
+    },
+    {
+      "id": "englishpod-dialogue-0044-006",
+      "text": "It sure is cold this morning isn't it?",
+      "startSec": 15.74,
+      "endSec": 17.7
+    },
+    {
+      "id": "englishpod-dialogue-0044-007",
+      "text": "I barely even got out of bed.",
+      "startSec": 17.8,
+      "endSec": 19.36
+    },
+    {
+      "id": "englishpod-dialogue-0044-008",
+      "text": "Yeah, it's pretty cold alright.",
+      "startSec": 19.82,
+      "endSec": 21.6
+    },
+    {
+      "id": "englishpod-dialogue-0044-009",
+      "text": "Did you catch the news this morning?",
+      "startSec": 22.08,
+      "endSec": 23.64
+    },
+    {
+      "id": "englishpod-dialogue-0044-010",
+      "text": "I heard that there was a fire in Byron Street.",
+      "startSec": 23.88,
+      "endSec": 26.26
+    },
+    {
+      "id": "englishpod-dialogue-0044-011",
+      "text": "No, I didn't hear about that.",
+      "startSec": 26.78,
+      "endSec": 28.62
+    },
+    {
+      "id": "englishpod-dialogue-0044-012",
+      "text": "Did you happen to watch the football game last night?",
+      "startSec": 28.62,
+      "endSec": 31.1
+    },
+    {
+      "id": "englishpod-dialogue-0044-013",
+      "text": "The Patriots scored in the last minute!",
+      "startSec": 31.34,
+      "endSec": 33.16
+    },
+    {
+      "id": "englishpod-dialogue-0044-014",
+      "text": "No, I don't like football.",
+      "startSec": 33.58,
+      "endSec": 35.42
+    },
+    {
+      "id": "englishpod-dialogue-0044-015",
+      "text": "Oh, by the way, I saw you with your daughter at the office Christmas party.",
+      "startSec": 36.02,
+      "endSec": 39.82
+    },
+    {
+      "id": "englishpod-dialogue-0044-016",
+      "text": "She's really beautiful.",
+      "startSec": 40.06,
+      "endSec": 41.1
+    },
+    {
+      "id": "englishpod-dialogue-0044-017",
+      "text": "She's my wife.",
+      "startSec": 41.44,
+      "endSec": 42.14
+    },
+    {
+      "id": "englishpod-dialogue-0044-018",
+      "text": "Ah, here's my floor.",
+      "startSec": 42.6,
+      "endSec": 43.82
+    },
+    {
+      "id": "englishpod-dialogue-0044-019",
+      "text": "Nice talking to you.",
+      "startSec": 44.08,
+      "endSec": 45.1
+    },
+    {
+      "id": "englishpod-dialogue-0044-020",
+      "text": "Goodbye!",
+      "startSec": 45.18,
+      "endSec": 45.64
+    },
+    {
+      "id": "englishpod-dialogue-0044-021",
+      "text": "Oh, sir, this is the 56th floor.",
+      "startSec": 46.14,
+      "endSec": 47.96
+    },
+    {
+      "id": "englishpod-dialogue-0044-022",
+      "text": "We're on the 70th.",
+      "startSec": 48.22,
+      "endSec": 49.28
+    },
+    {
+      "id": "englishpod-dialogue-0044-023",
+      "text": "That's okay.",
+      "startSec": 49.42,
+      "endSec": 50.12
+    },
+    {
+      "id": "englishpod-dialogue-0044-024",
+      "text": "I'll take the stairs.",
+      "startSec": 50.28,
+      "endSec": 51.36
+    }
+  ]
+}

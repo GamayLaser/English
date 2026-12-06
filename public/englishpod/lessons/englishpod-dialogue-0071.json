@@ -1,0 +1,92 @@
+{
+  "id": "englishpod-dialogue-0071",
+  "title": "EnglishPod 071 · Happy Hour",
+  "englishTitle": "Happy Hour",
+  "category": "beginner",
+  "lesson": 71,
+  "audioUrl": "/englishpod/englishpod-dialogue-0071.mp3",
+  "kind": "dg",
+  "pdfSha256": "6fc943dc42952ec89e80ae4d9bdcbb26552958d787704ad8cef91f260d1d5386",
+  "duration": 40.725,
+  "content": "Hey man, what do you have on tap?\nHeineken and Budweiser.\nWe have a two for one happy hour special.\nCool.\nGive me a pint of Heineken and half a pint of Bud.\nOkay.\nPint of Heineken, half a pint of Bud for table six.\nWhat about some appetizers?\nSure.\nLet's have some nachos and mozzarella sticks.\nOkay.\nThat'll be 80 bucks.\nWhat?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0071-001",
+      "text": "Hey man, what do you have on tap?",
+      "startSec": 10.38,
+      "endSec": 12.12
+    },
+    {
+      "id": "englishpod-dialogue-0071-002",
+      "text": "Heineken and Budweiser.",
+      "startSec": 12.62,
+      "endSec": 14.1
+    },
+    {
+      "id": "englishpod-dialogue-0071-003",
+      "text": "We have a two for one happy hour special.",
+      "startSec": 14.3,
+      "endSec": 16.02
+    },
+    {
+      "id": "englishpod-dialogue-0071-004",
+      "text": "Cool.",
+      "startSec": 16.66,
+      "endSec": 17.02
+    },
+    {
+      "id": "englishpod-dialogue-0071-005",
+      "text": "Give me a pint of Heineken and half a pint of Bud.",
+      "startSec": 17.36,
+      "endSec": 19.6
+    },
+    {
+      "id": "englishpod-dialogue-0071-006",
+      "text": "Okay.",
+      "startSec": 20.02,
+      "endSec": 20.52
+    },
+    {
+      "id": "englishpod-dialogue-0071-007",
+      "text": "Pint of Heineken, half a pint of Bud for table six.",
+      "startSec": 21.48,
+      "endSec": 23.5
+    },
+    {
+      "id": "englishpod-dialogue-0071-008",
+      "text": "What about some appetizers?",
+      "startSec": 24.56,
+      "endSec": 25.64
+    },
+    {
+      "id": "englishpod-dialogue-0071-009",
+      "text": "Sure.",
+      "startSec": 26.9,
+      "endSec": 27.28
+    },
+    {
+      "id": "englishpod-dialogue-0071-010",
+      "text": "Let's have some nachos and mozzarella sticks.",
+      "startSec": 27.5,
+      "endSec": 31.22
+    },
+    {
+      "id": "englishpod-dialogue-0071-011",
+      "text": "Okay.",
+      "startSec": 31.72,
+      "endSec": 32.16
+    },
+    {
+      "id": "englishpod-dialogue-0071-012",
+      "text": "That'll be 80 bucks.",
+      "startSec": 32.24,
+      "endSec": 33.16
+    },
+    {
+      "id": "englishpod-dialogue-0071-013",
+      "text": "What?",
+      "startSec": 33.5,
+      "endSec": 33.88
+    }
+  ]
+}

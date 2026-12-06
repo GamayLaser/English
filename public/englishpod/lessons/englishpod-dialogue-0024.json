@@ -1,0 +1,128 @@
+{
+  "id": "englishpod-dialogue-0024",
+  "title": "EnglishPod 024 · Where should we eat?",
+  "englishTitle": "Where should we eat?",
+  "category": "beginner",
+  "lesson": 24,
+  "audioUrl": "/englishpod/englishpod-dialogue-0024.mp3",
+  "kind": "dg",
+  "pdfSha256": "b6b716d6cc13f5b44b8d6370c5d5b38f6a858481d41084a4ff7c9af1bc9ad300",
+  "duration": 59.82,
+  "content": "Do\nyou two have any plans for the evening?\nWe were thinking of checking out a restaurant in the neighborhood.\nDo you have any suggestions?\nI know this really nice Italian place.\nThe food is fantastic and the decor is beautiful.\nI'd recommend giving it a try.\nActually, I'm not all that crazy about Italian food.\nI'm in the mood for something a bit lighter.\nIn that case, I know a great little bistro.\nThey make a really tasty seafood platter.\nThe fish is outstanding.\nIt sounds fantastic, but I'm allergic to seafood, so...\nOkay, well, let me think.\nOh,\nI know this great little place.\nIt's just a hole in the wall, but they do the most amazing sandwiches.\nYou gotta give them a try.\nElla, you took me there last time I visited, and I got food poisoning, remember?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0024-001",
+      "text": "Do",
+      "startSec": 2.34,
+      "endSec": 2.64
+    },
+    {
+      "id": "englishpod-dialogue-0024-002",
+      "text": "you two have any plans for the evening?",
+      "startSec": 7.4,
+      "endSec": 9.08
+    },
+    {
+      "id": "englishpod-dialogue-0024-003",
+      "text": "We were thinking of checking out a restaurant in the neighborhood.",
+      "startSec": 9.4,
+      "endSec": 12.22
+    },
+    {
+      "id": "englishpod-dialogue-0024-004",
+      "text": "Do you have any suggestions?",
+      "startSec": 12.42,
+      "endSec": 13.82
+    },
+    {
+      "id": "englishpod-dialogue-0024-005",
+      "text": "I know this really nice Italian place.",
+      "startSec": 14.28,
+      "endSec": 16.04
+    },
+    {
+      "id": "englishpod-dialogue-0024-006",
+      "text": "The food is fantastic and the decor is beautiful.",
+      "startSec": 16.14,
+      "endSec": 19.06
+    },
+    {
+      "id": "englishpod-dialogue-0024-007",
+      "text": "I'd recommend giving it a try.",
+      "startSec": 19.4,
+      "endSec": 20.7
+    },
+    {
+      "id": "englishpod-dialogue-0024-008",
+      "text": "Actually, I'm not all that crazy about Italian food.",
+      "startSec": 21.42,
+      "endSec": 24.34
+    },
+    {
+      "id": "englishpod-dialogue-0024-009",
+      "text": "I'm in the mood for something a bit lighter.",
+      "startSec": 24.84,
+      "endSec": 26.82
+    },
+    {
+      "id": "englishpod-dialogue-0024-010",
+      "text": "In that case, I know a great little bistro.",
+      "startSec": 27.24,
+      "endSec": 29.32
+    },
+    {
+      "id": "englishpod-dialogue-0024-011",
+      "text": "They make a really tasty seafood platter.",
+      "startSec": 29.54,
+      "endSec": 31.62
+    },
+    {
+      "id": "englishpod-dialogue-0024-012",
+      "text": "The fish is outstanding.",
+      "startSec": 31.9,
+      "endSec": 33.22
+    },
+    {
+      "id": "englishpod-dialogue-0024-013",
+      "text": "It sounds fantastic, but I'm allergic to seafood, so...",
+      "startSec": 33.22,
+      "endSec": 37.58
+    },
+    {
+      "id": "englishpod-dialogue-0024-014",
+      "text": "Okay, well, let me think.",
+      "startSec": 38.12,
+      "endSec": 40.16
+    },
+    {
+      "id": "englishpod-dialogue-0024-015",
+      "text": "Oh,",
+      "startSec": 40.54,
+      "endSec": 40.78
+    },
+    {
+      "id": "englishpod-dialogue-0024-016",
+      "text": "I know this great little place.",
+      "startSec": 42.24,
+      "endSec": 43.56
+    },
+    {
+      "id": "englishpod-dialogue-0024-017",
+      "text": "It's just a hole in the wall, but they do the most amazing sandwiches.",
+      "startSec": 43.66,
+      "endSec": 47.28
+    },
+    {
+      "id": "englishpod-dialogue-0024-018",
+      "text": "You gotta give them a try.",
+      "startSec": 47.56,
+      "endSec": 48.72
+    },
+    {
+      "id": "englishpod-dialogue-0024-019",
+      "text": "Ella, you took me there last time I visited, and I got food poisoning, remember?",
+      "startSec": 49.62,
+      "endSec": 53.86
+    }
+  ]
+}

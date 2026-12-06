@@ -1,0 +1,134 @@
+{
+  "id": "englishpod-dialogue-0008",
+  "title": "EnglishPod 008 · What’s your name again?",
+  "englishTitle": "What’s your name again?",
+  "category": "beginner",
+  "lesson": 8,
+  "audioUrl": "/englishpod/englishpod-dialogue-0008.mp3",
+  "kind": "dg",
+  "pdfSha256": "3e6b8d2e8e057f92b006899828a29c2236f4958e973fdcb330ddb42ef7f71da8",
+  "duration": 56.085,
+  "content": "EnglishPod.com\nNick, how's it going?\nOh, hey!\nWhat are you doing in this neighborhood?\nDo you live around here?\nActually, my office is right around the corner.\nIt was great to meet you last week at the conference.\nI really enjoyed our conversation about foreign investment.\nYeah, yeah, it was really interesting.\nYou know, I'm in a bit of a hurry, but here's my card.\nWe should definitely meet up again and continue our discussion.\nSure, you still have my contact details, right?\nYou know what?\nThis is really embarrassing, but your name has just slipped my mind.\nCan you remind me?\nSure.\nMy name is Anna Farris.\nDon't worry about it.\nIt happens to me all the time.\nI'm terrible with names too.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0008-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.46,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0008-002",
+      "text": "Nick, how's it going?",
+      "startSec": 9.76,
+      "endSec": 11.34
+    },
+    {
+      "id": "englishpod-dialogue-0008-003",
+      "text": "Oh, hey!",
+      "startSec": 11.76,
+      "endSec": 13.12
+    },
+    {
+      "id": "englishpod-dialogue-0008-004",
+      "text": "What are you doing in this neighborhood?",
+      "startSec": 13.8,
+      "endSec": 15.42
+    },
+    {
+      "id": "englishpod-dialogue-0008-005",
+      "text": "Do you live around here?",
+      "startSec": 15.78,
+      "endSec": 16.66
+    },
+    {
+      "id": "englishpod-dialogue-0008-006",
+      "text": "Actually, my office is right around the corner.",
+      "startSec": 17.12,
+      "endSec": 19.16
+    },
+    {
+      "id": "englishpod-dialogue-0008-007",
+      "text": "It was great to meet you last week at the conference.",
+      "startSec": 19.66,
+      "endSec": 22.06
+    },
+    {
+      "id": "englishpod-dialogue-0008-008",
+      "text": "I really enjoyed our conversation about foreign investment.",
+      "startSec": 22.32,
+      "endSec": 24.56
+    },
+    {
+      "id": "englishpod-dialogue-0008-009",
+      "text": "Yeah, yeah, it was really interesting.",
+      "startSec": 25.16,
+      "endSec": 27.94
+    },
+    {
+      "id": "englishpod-dialogue-0008-010",
+      "text": "You know, I'm in a bit of a hurry, but here's my card.",
+      "startSec": 28.32,
+      "endSec": 30.7
+    },
+    {
+      "id": "englishpod-dialogue-0008-011",
+      "text": "We should definitely meet up again and continue our discussion.",
+      "startSec": 31.1,
+      "endSec": 33.28
+    },
+    {
+      "id": "englishpod-dialogue-0008-012",
+      "text": "Sure, you still have my contact details, right?",
+      "startSec": 34.0,
+      "endSec": 36.5
+    },
+    {
+      "id": "englishpod-dialogue-0008-013",
+      "text": "You know what?",
+      "startSec": 37.26,
+      "endSec": 38.5
+    },
+    {
+      "id": "englishpod-dialogue-0008-014",
+      "text": "This is really embarrassing, but your name has just slipped my mind.",
+      "startSec": 38.62,
+      "endSec": 42.24
+    },
+    {
+      "id": "englishpod-dialogue-0008-015",
+      "text": "Can you remind me?",
+      "startSec": 42.46,
+      "endSec": 43.18
+    },
+    {
+      "id": "englishpod-dialogue-0008-016",
+      "text": "Sure.",
+      "startSec": 43.58,
+      "endSec": 44.0
+    },
+    {
+      "id": "englishpod-dialogue-0008-017",
+      "text": "My name is Anna Farris.",
+      "startSec": 44.42,
+      "endSec": 45.58
+    },
+    {
+      "id": "englishpod-dialogue-0008-018",
+      "text": "Don't worry about it.",
+      "startSec": 45.76,
+      "endSec": 46.61
+    },
+    {
+      "id": "englishpod-dialogue-0008-019",
+      "text": "It happens to me all the time.",
+      "startSec": 46.61,
+      "endSec": 48.28
+    },
+    {
+      "id": "englishpod-dialogue-0008-020",
+      "text": "I'm terrible with names too.",
+      "startSec": 48.54,
+      "endSec": 49.8
+    }
+  ]
+}

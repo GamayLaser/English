@@ -1,0 +1,152 @@
+{
+  "id": "englishpod-dialogue-0155",
+  "title": "EnglishPod 155 · Bachelor Party",
+  "englishTitle": "Bachelor Party",
+  "category": "beginner",
+  "lesson": 155,
+  "audioUrl": "/englishpod/englishpod-dialogue-0155.mp3",
+  "kind": "dg",
+  "pdfSha256": "3a7fd21bb23d8f77fa555edf1247346fd3c8069c28e7bcc2bbd4b2f5817a329b",
+  "duration": 73.43,
+  "content": "EnglishPod.com.\nHi honey!\nYou'll never guess what.\nMy friends Julie and Alex are getting married!\nWow that's great news!\nThey're a great couple.\nI know.\nAnyways I just talked to Alex's best man and he is organizing the bachelor party.\nIt's gonna be so much fun!\nAll the groomsmen are thinking up all the wacky and crazy things we're gonna do that night.\nYou aren't going to a strip club are you?\nI don't want you getting a lap dance from some stripper with the excuse that it's your friend's party.\nAh, come on.\nIt's just some innocent fun.\nYou know how these things are.\nWe're gonna play drinking games, get him some gag gifts and just have a good time.\nNothing too over the top.\nWell, I don't know.\nCome on.\nIf one of your friends was getting married, I wouldn't mind you going to her bachelorette party.\nGood.\nBecause my friend Wendy's getting married and I'm organizing her party.\nWhat?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0155-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0155-002",
+      "text": "Hi honey!",
+      "startSec": 8.55,
+      "endSec": 9.51
+    },
+    {
+      "id": "englishpod-dialogue-0155-003",
+      "text": "You'll never guess what.",
+      "startSec": 9.75,
+      "endSec": 11.01
+    },
+    {
+      "id": "englishpod-dialogue-0155-004",
+      "text": "My friends Julie and Alex are getting married!",
+      "startSec": 11.35,
+      "endSec": 13.75
+    },
+    {
+      "id": "englishpod-dialogue-0155-005",
+      "text": "Wow that's great news!",
+      "startSec": 14.57,
+      "endSec": 16.11
+    },
+    {
+      "id": "englishpod-dialogue-0155-006",
+      "text": "They're a great couple.",
+      "startSec": 16.23,
+      "endSec": 17.51
+    },
+    {
+      "id": "englishpod-dialogue-0155-007",
+      "text": "I know.",
+      "startSec": 17.89,
+      "endSec": 18.45
+    },
+    {
+      "id": "englishpod-dialogue-0155-008",
+      "text": "Anyways I just talked to Alex's best man and he is organizing the bachelor party.",
+      "startSec": 18.75,
+      "endSec": 23.39
+    },
+    {
+      "id": "englishpod-dialogue-0155-009",
+      "text": "It's gonna be so much fun!",
+      "startSec": 23.75,
+      "endSec": 25.01
+    },
+    {
+      "id": "englishpod-dialogue-0155-010",
+      "text": "All the groomsmen are thinking up all the wacky and crazy things we're gonna do that night.",
+      "startSec": 25.43,
+      "endSec": 29.73
+    },
+    {
+      "id": "englishpod-dialogue-0155-011",
+      "text": "You aren't going to a strip club are you?",
+      "startSec": 30.34,
+      "endSec": 33.06
+    },
+    {
+      "id": "englishpod-dialogue-0155-012",
+      "text": "I don't want you getting a lap dance from some stripper with the excuse that it's your friend's party.",
+      "startSec": 33.45,
+      "endSec": 38.31
+    },
+    {
+      "id": "englishpod-dialogue-0155-013",
+      "text": "Ah, come on.",
+      "startSec": 38.97,
+      "endSec": 40.31
+    },
+    {
+      "id": "englishpod-dialogue-0155-014",
+      "text": "It's just some innocent fun.",
+      "startSec": 40.53,
+      "endSec": 41.95
+    },
+    {
+      "id": "englishpod-dialogue-0155-015",
+      "text": "You know how these things are.",
+      "startSec": 42.29,
+      "endSec": 43.77
+    },
+    {
+      "id": "englishpod-dialogue-0155-016",
+      "text": "We're gonna play drinking games, get him some gag gifts and just have a good time.",
+      "startSec": 44.19,
+      "endSec": 48.13
+    },
+    {
+      "id": "englishpod-dialogue-0155-017",
+      "text": "Nothing too over the top.",
+      "startSec": 48.49,
+      "endSec": 49.79
+    },
+    {
+      "id": "englishpod-dialogue-0155-018",
+      "text": "Well, I don't know.",
+      "startSec": 50.09,
+      "endSec": 52.01
+    },
+    {
+      "id": "englishpod-dialogue-0155-019",
+      "text": "Come on.",
+      "startSec": 52.33,
+      "endSec": 53.05
+    },
+    {
+      "id": "englishpod-dialogue-0155-020",
+      "text": "If one of your friends was getting married, I wouldn't mind you going to her bachelorette party.",
+      "startSec": 53.33,
+      "endSec": 57.21
+    },
+    {
+      "id": "englishpod-dialogue-0155-021",
+      "text": "Good.",
+      "startSec": 58.56,
+      "endSec": 59.2
+    },
+    {
+      "id": "englishpod-dialogue-0155-022",
+      "text": "Because my friend Wendy's getting married and I'm organizing her party.",
+      "startSec": 59.42,
+      "endSec": 62.56
+    },
+    {
+      "id": "englishpod-dialogue-0155-023",
+      "text": "What?",
+      "startSec": 62.94,
+      "endSec": 63.42
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": "englishpod-dialogue-0098",
+  "title": "EnglishPod 098 · Flattering",
+  "englishTitle": "Flattering",
+  "category": "beginner",
+  "lesson": 98,
+  "audioUrl": "/englishpod/englishpod-dialogue-0098.mp3",
+  "kind": "dg",
+  "pdfSha256": "b341c68196ff64edbd07bf4fd2af316c21afa4dc310f0086a47cf68e6bfed61d",
+  "duration": 91.977,
+  "content": "www.englishpod.com\nValerie!\nHi, wow, how have you been?\nIt's been such a long time.\nDarlene, indeed it's been a while.\nHow have you been?\nWow, you look amazing.\nI love what you've done with your hair.\nReally?\nThanks.\nI went to that hair salon you told me about, but enough about me.\nLook at you.\nGod, you haven't ate it today.\nWhat is your secret?\nOh, come on.\nWell, I've been watching what I eat and I work out three times a week.\nBy the way, I heard your son recently graduated.\nYes, my little Paul is finally a doctor.\nThey grew up so fast, you know.\nHe is such a handsome guy.\nHe gets his looks from his mother, of course.\nThank you.\nWhat about your daughter Pamela?\nI heard she passed the bar exam and married recently.\nOh, yes.\nShe had a beautiful wedding in Cozumel, Mexico, and we all attended.\nSuch a lovely girl.\nI hope my Paul is lucky enough to find a girl like that someday.\nBut of course.\nWell, it's been great talking to you, but I have to get going.\nSame here.\nWe'll catch up soon, maybe over coffee.\nThat would be great.\nGive me a call.\nSee you soon.\nBye.\nI cannot stand that woman or her obnoxious daughter.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0098-001",
+      "text": "www.englishpod.com",
+      "startSec": 0.0,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0098-002",
+      "text": "Valerie!",
+      "startSec": 7.5,
+      "endSec": 8.0
+    },
+    {
+      "id": "englishpod-dialogue-0098-003",
+      "text": "Hi, wow, how have you been?",
+      "startSec": 8.62,
+      "endSec": 10.34
+    },
+    {
+      "id": "englishpod-dialogue-0098-004",
+      "text": "It's been such a long time.",
+      "startSec": 10.4,
+      "endSec": 11.86
+    },
+    {
+      "id": "englishpod-dialogue-0098-005",
+      "text": "Darlene, indeed it's been a while.",
+      "startSec": 12.14,
+      "endSec": 14.2
+    },
+    {
+      "id": "englishpod-dialogue-0098-006",
+      "text": "How have you been?",
+      "startSec": 14.46,
+      "endSec": 15.36
+    },
+    {
+      "id": "englishpod-dialogue-0098-007",
+      "text": "Wow, you look amazing.",
+      "startSec": 15.66,
+      "endSec": 17.14
+    },
+    {
+      "id": "englishpod-dialogue-0098-008",
+      "text": "I love what you've done with your hair.",
+      "startSec": 17.56,
+      "endSec": 19.1
+    },
+    {
+      "id": "englishpod-dialogue-0098-009",
+      "text": "Really?",
+      "startSec": 19.46,
+      "endSec": 19.96
+    },
+    {
+      "id": "englishpod-dialogue-0098-010",
+      "text": "Thanks.",
+      "startSec": 20.72,
+      "endSec": 21.22
+    },
+    {
+      "id": "englishpod-dialogue-0098-011",
+      "text": "I went to that hair salon you told me about, but enough about me.",
+      "startSec": 21.48,
+      "endSec": 24.86
+    },
+    {
+      "id": "englishpod-dialogue-0098-012",
+      "text": "Look at you.",
+      "startSec": 25.16,
+      "endSec": 25.8
+    },
+    {
+      "id": "englishpod-dialogue-0098-013",
+      "text": "God, you haven't ate it today.",
+      "startSec": 25.86,
+      "endSec": 27.06
+    },
+    {
+      "id": "englishpod-dialogue-0098-014",
+      "text": "What is your secret?",
+      "startSec": 27.28,
+      "endSec": 28.52
+    },
+    {
+      "id": "englishpod-dialogue-0098-015",
+      "text": "Oh, come on.",
+      "startSec": 28.52,
+      "endSec": 30.48
+    },
+    {
+      "id": "englishpod-dialogue-0098-016",
+      "text": "Well, I've been watching what I eat and I work out three times a week.",
+      "startSec": 30.96,
+      "endSec": 34.98
+    },
+    {
+      "id": "englishpod-dialogue-0098-017",
+      "text": "By the way, I heard your son recently graduated.",
+      "startSec": 35.42,
+      "endSec": 38.02
+    },
+    {
+      "id": "englishpod-dialogue-0098-018",
+      "text": "Yes, my little Paul is finally a doctor.",
+      "startSec": 38.46,
+      "endSec": 42.08
+    },
+    {
+      "id": "englishpod-dialogue-0098-019",
+      "text": "They grew up so fast, you know.",
+      "startSec": 42.76,
+      "endSec": 44.18
+    },
+    {
+      "id": "englishpod-dialogue-0098-020",
+      "text": "He is such a handsome guy.",
+      "startSec": 44.42,
+      "endSec": 46.0
+    },
+    {
+      "id": "englishpod-dialogue-0098-021",
+      "text": "He gets his looks from his mother, of course.",
+      "startSec": 46.54,
+      "endSec": 48.22
+    },
+    {
+      "id": "englishpod-dialogue-0098-022",
+      "text": "Thank you.",
+      "startSec": 48.72,
+      "endSec": 49.46
+    },
+    {
+      "id": "englishpod-dialogue-0098-023",
+      "text": "What about your daughter Pamela?",
+      "startSec": 50.34,
+      "endSec": 52.28
+    },
+    {
+      "id": "englishpod-dialogue-0098-024",
+      "text": "I heard she passed the bar exam and married recently.",
+      "startSec": 52.54,
+      "endSec": 55.22
+    },
+    {
+      "id": "englishpod-dialogue-0098-025",
+      "text": "Oh, yes.",
+      "startSec": 55.22,
+      "endSec": 56.3
+    },
+    {
+      "id": "englishpod-dialogue-0098-026",
+      "text": "She had a beautiful wedding in Cozumel, Mexico, and we all attended.",
+      "startSec": 56.4,
+      "endSec": 59.7
+    },
+    {
+      "id": "englishpod-dialogue-0098-027",
+      "text": "Such a lovely girl.",
+      "startSec": 60.38,
+      "endSec": 62.0
+    },
+    {
+      "id": "englishpod-dialogue-0098-028",
+      "text": "I hope my Paul is lucky enough to find a girl like that someday.",
+      "startSec": 62.56,
+      "endSec": 66.12
+    },
+    {
+      "id": "englishpod-dialogue-0098-029",
+      "text": "But of course.",
+      "startSec": 66.46,
+      "endSec": 67.06
+    },
+    {
+      "id": "englishpod-dialogue-0098-030",
+      "text": "Well, it's been great talking to you, but I have to get going.",
+      "startSec": 67.36,
+      "endSec": 70.02
+    },
+    {
+      "id": "englishpod-dialogue-0098-031",
+      "text": "Same here.",
+      "startSec": 70.48,
+      "endSec": 71.16
+    },
+    {
+      "id": "englishpod-dialogue-0098-032",
+      "text": "We'll catch up soon, maybe over coffee.",
+      "startSec": 71.64,
+      "endSec": 73.74
+    },
+    {
+      "id": "englishpod-dialogue-0098-033",
+      "text": "That would be great.",
+      "startSec": 74.02,
+      "endSec": 75.02
+    },
+    {
+      "id": "englishpod-dialogue-0098-034",
+      "text": "Give me a call.",
+      "startSec": 75.3,
+      "endSec": 75.96
+    },
+    {
+      "id": "englishpod-dialogue-0098-035",
+      "text": "See you soon.",
+      "startSec": 76.2,
+      "endSec": 77.08
+    },
+    {
+      "id": "englishpod-dialogue-0098-036",
+      "text": "Bye.",
+      "startSec": 77.34,
+      "endSec": 77.64
+    },
+    {
+      "id": "englishpod-dialogue-0098-037",
+      "text": "I cannot stand that woman or her obnoxious daughter.",
+      "startSec": 80.2,
+      "endSec": 84.1
+    }
+  ]
+}

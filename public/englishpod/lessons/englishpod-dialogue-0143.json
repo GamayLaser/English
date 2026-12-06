@@ -1,0 +1,164 @@
+{
+  "id": "englishpod-dialogue-0143",
+  "title": "EnglishPod 143 · The Butcher",
+  "englishTitle": "The Butcher",
+  "category": "beginner",
+  "lesson": 143,
+  "audioUrl": "/englishpod/englishpod-dialogue-0143.mp3",
+  "kind": "dg",
+  "pdfSha256": "624a12d20793e37ae0a2180ed19bbd1866d25813f18186d5e7a24ce34438b8dd",
+  "duration": 85.29,
+  "content": "EnglishPod.com What\ncan I get for you?\nI'd like half a pound of ground beef please.\nGood choice.\nOur ground beef is extra lean if you know what I mean.\nCould I also have half a dozen pork chops and two pounds of boneless chicken breast?\nNo, no,\nno chicken breasts at the moment.\nBut we have some nice chicken thighs.\nNo, that won't do.\nI'll take this smoked ham you have here.\nOkay.\nIs there anything else?\nIs this salami and bologna you have here?\nYes.\nIt's very fine meat.\nMade it myself.\nSounds good.\nOkay, that's it.\nWait.\nWe have tibal, ribeye, and sirloin steaks.\nThey are very fresh.\nJust came from the slaughterhouse.\nOkay,\nthat'll be $34.50.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0143-001",
+      "text": "EnglishPod.com What",
+      "startSec": 0.7,
+      "endSec": 3.5
+    },
+    {
+      "id": "englishpod-dialogue-0143-002",
+      "text": "can I get for you?",
+      "startSec": 9.9,
+      "endSec": 11.42
+    },
+    {
+      "id": "englishpod-dialogue-0143-003",
+      "text": "I'd like half a pound of ground beef please.",
+      "startSec": 11.92,
+      "endSec": 14.16
+    },
+    {
+      "id": "englishpod-dialogue-0143-004",
+      "text": "Good choice.",
+      "startSec": 14.52,
+      "endSec": 15.7
+    },
+    {
+      "id": "englishpod-dialogue-0143-005",
+      "text": "Our ground beef is extra lean if you know what I mean.",
+      "startSec": 16.22,
+      "endSec": 21.18
+    },
+    {
+      "id": "englishpod-dialogue-0143-006",
+      "text": "Could I also have half a dozen pork chops and two pounds of boneless chicken breast?",
+      "startSec": 22.27,
+      "endSec": 26.63
+    },
+    {
+      "id": "englishpod-dialogue-0143-007",
+      "text": "No, no,",
+      "startSec": 27.07,
+      "endSec": 28.69
+    },
+    {
+      "id": "englishpod-dialogue-0143-008",
+      "text": "no chicken breasts at the moment.",
+      "startSec": 29.25,
+      "endSec": 32.21
+    },
+    {
+      "id": "englishpod-dialogue-0143-009",
+      "text": "But we have some nice chicken thighs.",
+      "startSec": 32.41,
+      "endSec": 36.43
+    },
+    {
+      "id": "englishpod-dialogue-0143-010",
+      "text": "No, that won't do.",
+      "startSec": 36.86,
+      "endSec": 38.5
+    },
+    {
+      "id": "englishpod-dialogue-0143-011",
+      "text": "I'll take this smoked ham you have here.",
+      "startSec": 38.78,
+      "endSec": 40.76
+    },
+    {
+      "id": "englishpod-dialogue-0143-012",
+      "text": "Okay.",
+      "startSec": 41.02,
+      "endSec": 41.58
+    },
+    {
+      "id": "englishpod-dialogue-0143-013",
+      "text": "Is there anything else?",
+      "startSec": 42.14,
+      "endSec": 43.56
+    },
+    {
+      "id": "englishpod-dialogue-0143-014",
+      "text": "Is this salami and bologna you have here?",
+      "startSec": 44.24,
+      "endSec": 46.96
+    },
+    {
+      "id": "englishpod-dialogue-0143-015",
+      "text": "Yes.",
+      "startSec": 47.62,
+      "endSec": 48.32
+    },
+    {
+      "id": "englishpod-dialogue-0143-016",
+      "text": "It's very fine meat.",
+      "startSec": 49.1,
+      "endSec": 51.38
+    },
+    {
+      "id": "englishpod-dialogue-0143-017",
+      "text": "Made it myself.",
+      "startSec": 51.76,
+      "endSec": 53.02
+    },
+    {
+      "id": "englishpod-dialogue-0143-018",
+      "text": "Sounds good.",
+      "startSec": 53.78,
+      "endSec": 54.76
+    },
+    {
+      "id": "englishpod-dialogue-0143-019",
+      "text": "Okay, that's it.",
+      "startSec": 55.02,
+      "endSec": 55.88
+    },
+    {
+      "id": "englishpod-dialogue-0143-020",
+      "text": "Wait.",
+      "startSec": 56.06,
+      "endSec": 56.5
+    },
+    {
+      "id": "englishpod-dialogue-0143-021",
+      "text": "We have tibal, ribeye, and sirloin steaks.",
+      "startSec": 57.18,
+      "endSec": 61.92
+    },
+    {
+      "id": "englishpod-dialogue-0143-022",
+      "text": "They are very fresh.",
+      "startSec": 62.27,
+      "endSec": 63.65
+    },
+    {
+      "id": "englishpod-dialogue-0143-023",
+      "text": "Just came from the slaughterhouse.",
+      "startSec": 64.17,
+      "endSec": 66.31
+    },
+    {
+      "id": "englishpod-dialogue-0143-024",
+      "text": "Okay,",
+      "startSec": 68.47,
+      "endSec": 69.75
+    },
+    {
+      "id": "englishpod-dialogue-0143-025",
+      "text": "that'll be $34.50.",
+      "startSec": 78.36,
+      "endSec": 79.72
+    }
+  ]
+}

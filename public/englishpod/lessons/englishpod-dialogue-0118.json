@@ -1,0 +1,188 @@
+{
+  "id": "englishpod-dialogue-0118",
+  "title": "EnglishPod 118 · Baby Talk",
+  "englishTitle": "Baby Talk",
+  "category": "beginner",
+  "lesson": 118,
+  "audioUrl": "/englishpod/englishpod-dialogue-0118.mp3",
+  "kind": "dg",
+  "pdfSha256": "a3a1ebbfd7760cebc0fcd054b42cff4767cf6c888e88963cd0980e125f7b2c10",
+  "duration": 83.148,
+  "content": "EnglishPod.com\nHoney,\nthe baby's up again.\nIt's your turn.\nI went last night.\nFine.\nHello, little baby.\nWhy are you crying, little baby?\nI see.\nYou made a doodoo.\nWhat's going on, hun?\nWhy is the baby crying?\nThe little baby made a doodoo.\nWhat a good boy.\nLet's get this icky diaper off you.\nLook what I have here.\nMickey Mouse jammies.\nOopsie daisy.\nDid the widow baby just tinkle all over daddy?\nYes he did.\nYes he did.\nYou just made a wee wee all over daddy.\nHold still while I change his yucky diaper.\nOh look it's Nana.\nSay hi to Nana.\nHe's so adorable.\nI could just eat him off.\nOkay, say bye to Niana.\nTime to go beddy-bye.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0118-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.82,
+      "endSec": 2.58
+    },
+    {
+      "id": "englishpod-dialogue-0118-002",
+      "text": "Honey,",
+      "startSec": 8.02,
+      "endSec": 9.12
+    },
+    {
+      "id": "englishpod-dialogue-0118-003",
+      "text": "the baby's up again.",
+      "startSec": 10.43,
+      "endSec": 11.71
+    },
+    {
+      "id": "englishpod-dialogue-0118-004",
+      "text": "It's your turn.",
+      "startSec": 12.03,
+      "endSec": 13.45
+    },
+    {
+      "id": "englishpod-dialogue-0118-005",
+      "text": "I went last night.",
+      "startSec": 13.65,
+      "endSec": 14.89
+    },
+    {
+      "id": "englishpod-dialogue-0118-006",
+      "text": "Fine.",
+      "startSec": 15.25,
+      "endSec": 16.05
+    },
+    {
+      "id": "englishpod-dialogue-0118-007",
+      "text": "Hello, little baby.",
+      "startSec": 19.78,
+      "endSec": 21.62
+    },
+    {
+      "id": "englishpod-dialogue-0118-008",
+      "text": "Why are you crying, little baby?",
+      "startSec": 22.78,
+      "endSec": 25.52
+    },
+    {
+      "id": "englishpod-dialogue-0118-009",
+      "text": "I see.",
+      "startSec": 25.92,
+      "endSec": 27.16
+    },
+    {
+      "id": "englishpod-dialogue-0118-010",
+      "text": "You made a doodoo.",
+      "startSec": 27.4,
+      "endSec": 28.54
+    },
+    {
+      "id": "englishpod-dialogue-0118-011",
+      "text": "What's going on, hun?",
+      "startSec": 29.18,
+      "endSec": 30.76
+    },
+    {
+      "id": "englishpod-dialogue-0118-012",
+      "text": "Why is the baby crying?",
+      "startSec": 31.34,
+      "endSec": 32.86
+    },
+    {
+      "id": "englishpod-dialogue-0118-013",
+      "text": "The little baby made a doodoo.",
+      "startSec": 33.4,
+      "endSec": 35.34
+    },
+    {
+      "id": "englishpod-dialogue-0118-014",
+      "text": "What a good boy.",
+      "startSec": 36.28,
+      "endSec": 37.82
+    },
+    {
+      "id": "englishpod-dialogue-0118-015",
+      "text": "Let's get this icky diaper off you.",
+      "startSec": 37.96,
+      "endSec": 40.52
+    },
+    {
+      "id": "englishpod-dialogue-0118-016",
+      "text": "Look what I have here.",
+      "startSec": 40.76,
+      "endSec": 42.26
+    },
+    {
+      "id": "englishpod-dialogue-0118-017",
+      "text": "Mickey Mouse jammies.",
+      "startSec": 42.8,
+      "endSec": 44.2
+    },
+    {
+      "id": "englishpod-dialogue-0118-018",
+      "text": "Oopsie daisy.",
+      "startSec": 45.08,
+      "endSec": 45.96
+    },
+    {
+      "id": "englishpod-dialogue-0118-019",
+      "text": "Did the widow baby just tinkle all over daddy?",
+      "startSec": 46.14,
+      "endSec": 48.96
+    },
+    {
+      "id": "englishpod-dialogue-0118-020",
+      "text": "Yes he did.",
+      "startSec": 49.46,
+      "endSec": 50.46
+    },
+    {
+      "id": "englishpod-dialogue-0118-021",
+      "text": "Yes he did.",
+      "startSec": 50.84,
+      "endSec": 51.96
+    },
+    {
+      "id": "englishpod-dialogue-0118-022",
+      "text": "You just made a wee wee all over daddy.",
+      "startSec": 52.0,
+      "endSec": 54.63
+    },
+    {
+      "id": "englishpod-dialogue-0118-023",
+      "text": "Hold still while I change his yucky diaper.",
+      "startSec": 55.11,
+      "endSec": 57.95
+    },
+    {
+      "id": "englishpod-dialogue-0118-024",
+      "text": "Oh look it's Nana.",
+      "startSec": 62.3,
+      "endSec": 63.86
+    },
+    {
+      "id": "englishpod-dialogue-0118-025",
+      "text": "Say hi to Nana.",
+      "startSec": 64.42,
+      "endSec": 65.34
+    },
+    {
+      "id": "englishpod-dialogue-0118-026",
+      "text": "He's so adorable.",
+      "startSec": 66.87,
+      "endSec": 68.37
+    },
+    {
+      "id": "englishpod-dialogue-0118-027",
+      "text": "I could just eat him off.",
+      "startSec": 68.77,
+      "endSec": 71.53
+    },
+    {
+      "id": "englishpod-dialogue-0118-028",
+      "text": "Okay, say bye to Niana.",
+      "startSec": 72.96,
+      "endSec": 75.32
+    },
+    {
+      "id": "englishpod-dialogue-0118-029",
+      "text": "Time to go beddy-bye.",
+      "startSec": 75.68,
+      "endSec": 77.38
+    }
+  ]
+}

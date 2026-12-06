@@ -1,0 +1,212 @@
+{
+  "id": "englishpod-dialogue-0083",
+  "title": "EnglishPod 083 · Using The ATM",
+  "englishTitle": "Using The ATM",
+  "category": "beginner",
+  "lesson": 83,
+  "audioUrl": "/englishpod/englishpod-dialogue-0083.mp3",
+  "kind": "dg",
+  "pdfSha256": "b75714cfa30575c7c3be5a378a788050869edfd76d026e149f4e6ec6e08fc8e2",
+  "duration": 88.581,
+  "content": "EnglishPod.com\nStupid girl making me spend so much money.\nNow I have to get it from the ATM.\nHello, welcome to Universal Bank.\nPlease insert your card into the slot.\nI know where to put my card.\nStupid machine talking to me like I'm an idiot.\nIt please input your six digit pin code followed by the pound key.\nThank you.\nPlease select an option Thank you.\nYou have selected withdraw.\nYeah.\nYeah.\nI know what I selected just give me my money Please type the amount you would like to withdraw\nThank you you want to transfer\n10,000 us dollars to the world wildlife foundation if this is correct, please press one No, no.\nStupid machine, what are you doing?\nNo!\nConfirmed.\nThank you for using our bank.\nPlease remove your card from the slot.\nGoodbye!\nNo way!\nWhat happened?\nGive me my money!\nDanger!\nDanger!\nThe exits have been sealed and the doors will remain locked until the local authorities arrive.\nThank you for using our bank.\nHave a nice day.\nNooooo!\nBye.\nBye.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0083-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.4,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0083-002",
+      "text": "Stupid girl making me spend so much money.",
+      "startSec": 13.74,
+      "endSec": 16.24
+    },
+    {
+      "id": "englishpod-dialogue-0083-003",
+      "text": "Now I have to get it from the ATM.",
+      "startSec": 16.52,
+      "endSec": 18.12
+    },
+    {
+      "id": "englishpod-dialogue-0083-004",
+      "text": "Hello, welcome to Universal Bank.",
+      "startSec": 19.64,
+      "endSec": 21.76
+    },
+    {
+      "id": "englishpod-dialogue-0083-005",
+      "text": "Please insert your card into the slot.",
+      "startSec": 22.0,
+      "endSec": 24.16
+    },
+    {
+      "id": "englishpod-dialogue-0083-006",
+      "text": "I know where to put my card.",
+      "startSec": 24.26,
+      "endSec": 25.32
+    },
+    {
+      "id": "englishpod-dialogue-0083-007",
+      "text": "Stupid machine talking to me like I'm an idiot.",
+      "startSec": 25.6,
+      "endSec": 27.54
+    },
+    {
+      "id": "englishpod-dialogue-0083-008",
+      "text": "It please input your six digit pin code followed by the pound key.",
+      "startSec": 27.54,
+      "endSec": 31.74
+    },
+    {
+      "id": "englishpod-dialogue-0083-009",
+      "text": "Thank you.",
+      "startSec": 31.88,
+      "endSec": 32.84
+    },
+    {
+      "id": "englishpod-dialogue-0083-010",
+      "text": "Please select an option Thank you.",
+      "startSec": 32.9,
+      "endSec": 35.54
+    },
+    {
+      "id": "englishpod-dialogue-0083-011",
+      "text": "You have selected withdraw.",
+      "startSec": 35.6,
+      "endSec": 37.62
+    },
+    {
+      "id": "englishpod-dialogue-0083-012",
+      "text": "Yeah.",
+      "startSec": 37.68,
+      "endSec": 38.04
+    },
+    {
+      "id": "englishpod-dialogue-0083-013",
+      "text": "Yeah.",
+      "startSec": 38.04,
+      "endSec": 38.3
+    },
+    {
+      "id": "englishpod-dialogue-0083-014",
+      "text": "I know what I selected just give me my money Please type the amount you would like to withdraw",
+      "startSec": 38.3,
+      "endSec": 43.62
+    },
+    {
+      "id": "englishpod-dialogue-0083-015",
+      "text": "Thank you you want to transfer",
+      "startSec": 46.76,
+      "endSec": 48.96
+    },
+    {
+      "id": "englishpod-dialogue-0083-016",
+      "text": "10,000 us dollars to the world wildlife foundation if this is correct, please press one No, no.",
+      "startSec": 49.8,
+      "endSec": 57.74
+    },
+    {
+      "id": "englishpod-dialogue-0083-017",
+      "text": "Stupid machine, what are you doing?",
+      "startSec": 57.92,
+      "endSec": 59.36
+    },
+    {
+      "id": "englishpod-dialogue-0083-018",
+      "text": "No!",
+      "startSec": 59.54,
+      "endSec": 59.76
+    },
+    {
+      "id": "englishpod-dialogue-0083-019",
+      "text": "Confirmed.",
+      "startSec": 60.34,
+      "endSec": 60.98
+    },
+    {
+      "id": "englishpod-dialogue-0083-020",
+      "text": "Thank you for using our bank.",
+      "startSec": 61.2,
+      "endSec": 62.76
+    },
+    {
+      "id": "englishpod-dialogue-0083-021",
+      "text": "Please remove your card from the slot.",
+      "startSec": 63.14,
+      "endSec": 64.96
+    },
+    {
+      "id": "englishpod-dialogue-0083-022",
+      "text": "Goodbye!",
+      "startSec": 65.32,
+      "endSec": 65.64
+    },
+    {
+      "id": "englishpod-dialogue-0083-023",
+      "text": "No way!",
+      "startSec": 66.02,
+      "endSec": 66.82
+    },
+    {
+      "id": "englishpod-dialogue-0083-024",
+      "text": "What happened?",
+      "startSec": 67.04,
+      "endSec": 67.54
+    },
+    {
+      "id": "englishpod-dialogue-0083-025",
+      "text": "Give me my money!",
+      "startSec": 67.82,
+      "endSec": 68.72
+    },
+    {
+      "id": "englishpod-dialogue-0083-026",
+      "text": "Danger!",
+      "startSec": 69.78,
+      "endSec": 70.42
+    },
+    {
+      "id": "englishpod-dialogue-0083-027",
+      "text": "Danger!",
+      "startSec": 70.78,
+      "endSec": 71.16
+    },
+    {
+      "id": "englishpod-dialogue-0083-028",
+      "text": "The exits have been sealed and the doors will remain locked until the local authorities arrive.",
+      "startSec": 71.68,
+      "endSec": 77.16
+    },
+    {
+      "id": "englishpod-dialogue-0083-029",
+      "text": "Thank you for using our bank.",
+      "startSec": 77.56,
+      "endSec": 78.86
+    },
+    {
+      "id": "englishpod-dialogue-0083-030",
+      "text": "Have a nice day.",
+      "startSec": 79.2,
+      "endSec": 80.02
+    },
+    {
+      "id": "englishpod-dialogue-0083-031",
+      "text": "Nooooo!",
+      "startSec": 80.86,
+      "endSec": 81.5
+    },
+    {
+      "id": "englishpod-dialogue-0083-032",
+      "text": "Bye.",
+      "startSec": 86.76,
+      "endSec": 86.86
+    },
+    {
+      "id": "englishpod-dialogue-0083-033",
+      "text": "Bye.",
+      "startSec": 88.12,
+      "endSec": 88.581
+    }
+  ]
+}

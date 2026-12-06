@@ -1,0 +1,152 @@
+{
+  "id": "englishpod-dialogue-0160",
+  "title": "EnglishPod 160 · Health Insurance",
+  "englishTitle": "Health Insurance",
+  "category": "beginner",
+  "lesson": 160,
+  "audioUrl": "/englishpod/englishpod-dialogue-0160.mp3",
+  "kind": "dg",
+  "pdfSha256": "fb3977e616318913dd3e4c50222eb7751b051105e73c623342ecb4e75fdf1024",
+  "duration": 60.029,
+  "content": "EnglishPod.com.\nHey honey, how was your day?\nIt was alright.\nI ran into Bill and we got to talking for a while.\nHe's in a bit of a jam.\nWhy?\nWhat happened?\nWell, his son had an accident.\nBill doesn't have health insurance.\nThis really got me thinking.\nAnd I wondered if we shouldn't look into a couple of different HMOs.\nYeah, you're right.\nWe aren't getting any younger and our kids are getting older.\nExactly.\nI searched on the web and found a couple of HMOs with low copays and good coverage.\nThe deductibles are low too.\nSounds good.\nAlthough, do you think we can qualify for insurance?\nThose insurance companies are real pirates when it comes to money.\nWell, we don't have any pre-existing illnesses or conditions.\nSo we should be fine.\nI wish our company or country provided us with healthcare.\nNot in a million years.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0160-001",
+      "text": "EnglishPod.com.",
+      "startSec": 1.48,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0160-002",
+      "text": "Hey honey, how was your day?",
+      "startSec": 8.6,
+      "endSec": 10.28
+    },
+    {
+      "id": "englishpod-dialogue-0160-003",
+      "text": "It was alright.",
+      "startSec": 10.8,
+      "endSec": 11.6
+    },
+    {
+      "id": "englishpod-dialogue-0160-004",
+      "text": "I ran into Bill and we got to talking for a while.",
+      "startSec": 11.82,
+      "endSec": 14.06
+    },
+    {
+      "id": "englishpod-dialogue-0160-005",
+      "text": "He's in a bit of a jam.",
+      "startSec": 14.26,
+      "endSec": 15.32
+    },
+    {
+      "id": "englishpod-dialogue-0160-006",
+      "text": "Why?",
+      "startSec": 15.6,
+      "endSec": 16.0
+    },
+    {
+      "id": "englishpod-dialogue-0160-007",
+      "text": "What happened?",
+      "startSec": 16.08,
+      "endSec": 16.66
+    },
+    {
+      "id": "englishpod-dialogue-0160-008",
+      "text": "Well, his son had an accident.",
+      "startSec": 17.22,
+      "endSec": 18.94
+    },
+    {
+      "id": "englishpod-dialogue-0160-009",
+      "text": "Bill doesn't have health insurance.",
+      "startSec": 19.14,
+      "endSec": 20.48
+    },
+    {
+      "id": "englishpod-dialogue-0160-010",
+      "text": "This really got me thinking.",
+      "startSec": 20.88,
+      "endSec": 22.16
+    },
+    {
+      "id": "englishpod-dialogue-0160-011",
+      "text": "And I wondered if we shouldn't look into a couple of different HMOs.",
+      "startSec": 22.42,
+      "endSec": 25.86
+    },
+    {
+      "id": "englishpod-dialogue-0160-012",
+      "text": "Yeah, you're right.",
+      "startSec": 26.02,
+      "endSec": 27.02
+    },
+    {
+      "id": "englishpod-dialogue-0160-013",
+      "text": "We aren't getting any younger and our kids are getting older.",
+      "startSec": 27.38,
+      "endSec": 29.84
+    },
+    {
+      "id": "englishpod-dialogue-0160-014",
+      "text": "Exactly.",
+      "startSec": 30.2,
+      "endSec": 30.8
+    },
+    {
+      "id": "englishpod-dialogue-0160-015",
+      "text": "I searched on the web and found a couple of HMOs with low copays and good coverage.",
+      "startSec": 31.18,
+      "endSec": 35.74
+    },
+    {
+      "id": "englishpod-dialogue-0160-016",
+      "text": "The deductibles are low too.",
+      "startSec": 36.06,
+      "endSec": 37.46
+    },
+    {
+      "id": "englishpod-dialogue-0160-017",
+      "text": "Sounds good.",
+      "startSec": 37.64,
+      "endSec": 38.34
+    },
+    {
+      "id": "englishpod-dialogue-0160-018",
+      "text": "Although, do you think we can qualify for insurance?",
+      "startSec": 38.72,
+      "endSec": 41.1
+    },
+    {
+      "id": "englishpod-dialogue-0160-019",
+      "text": "Those insurance companies are real pirates when it comes to money.",
+      "startSec": 41.44,
+      "endSec": 44.42
+    },
+    {
+      "id": "englishpod-dialogue-0160-020",
+      "text": "Well, we don't have any pre-existing illnesses or conditions.",
+      "startSec": 44.74,
+      "endSec": 48.3
+    },
+    {
+      "id": "englishpod-dialogue-0160-021",
+      "text": "So we should be fine.",
+      "startSec": 48.62,
+      "endSec": 49.62
+    },
+    {
+      "id": "englishpod-dialogue-0160-022",
+      "text": "I wish our company or country provided us with healthcare.",
+      "startSec": 50.04,
+      "endSec": 52.7
+    },
+    {
+      "id": "englishpod-dialogue-0160-023",
+      "text": "Not in a million years.",
+      "startSec": 53.8,
+      "endSec": 56.22
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "englishpod-dialogue-0057",
+  "title": "EnglishPod 057 · Malfunction",
+  "englishTitle": "Malfunction",
+  "category": "beginner",
+  "lesson": 57,
+  "audioUrl": "/englishpod/englishpod-dialogue-0057.mp3",
+  "kind": "dg",
+  "pdfSha256": "6aec0d2fcd1effe2b4177091c538125362b95f619d99c2c9e276d5ed8033a90c",
+  "duration": 107.807,
+  "content": "EnglishPod.com\nHey, Carl.\nCan you make a copy of this contract for me, please?\nAnd when you have it ready, send it out ASAP to our sub-branch.\nSure.\nI think I broke this thing.\nMaxine, can you help me out here?\nI'm not really a tech guy.\nYeah, sure.\nI think it's just out of toner.\nYou can go use the other one upstairs.\nOn On your way up, can you fax this while I try and fix this thing?\nSure.\nDamn it!\nEverything in this office seems to be breaking down.\nI'll send the stupid fax later.\nOh great!\nIs someone playing a practical joke on me?\nThis is ridiculous!\nThe elevator has some sort of malfunction, just take the stairs, dude.\nWhat floor are you going to?\nI have to go up 15 floors!\nNever mind.\nMade it.\nThere's a copier.\nNo!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0057-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.44,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0057-002",
+      "text": "Hey, Carl.",
+      "startSec": 5.74,
+      "endSec": 6.72
+    },
+    {
+      "id": "englishpod-dialogue-0057-003",
+      "text": "Can you make a copy of this contract for me, please?",
+      "startSec": 7.16,
+      "endSec": 9.74
+    },
+    {
+      "id": "englishpod-dialogue-0057-004",
+      "text": "And when you have it ready, send it out ASAP to our sub-branch.",
+      "startSec": 9.96,
+      "endSec": 14.66
+    },
+    {
+      "id": "englishpod-dialogue-0057-005",
+      "text": "Sure.",
+      "startSec": 15.44,
+      "endSec": 16.0
+    },
+    {
+      "id": "englishpod-dialogue-0057-006",
+      "text": "I think I broke this thing.",
+      "startSec": 28.82,
+      "endSec": 30.48
+    },
+    {
+      "id": "englishpod-dialogue-0057-007",
+      "text": "Maxine, can you help me out here?",
+      "startSec": 30.9,
+      "endSec": 32.2
+    },
+    {
+      "id": "englishpod-dialogue-0057-008",
+      "text": "I'm not really a tech guy.",
+      "startSec": 32.5,
+      "endSec": 33.58
+    },
+    {
+      "id": "englishpod-dialogue-0057-009",
+      "text": "Yeah, sure.",
+      "startSec": 34.78,
+      "endSec": 35.58
+    },
+    {
+      "id": "englishpod-dialogue-0057-010",
+      "text": "I think it's just out of toner.",
+      "startSec": 35.84,
+      "endSec": 37.22
+    },
+    {
+      "id": "englishpod-dialogue-0057-011",
+      "text": "You can go use the other one upstairs.",
+      "startSec": 37.6,
+      "endSec": 39.5
+    },
+    {
+      "id": "englishpod-dialogue-0057-012",
+      "text": "On On your way up, can you fax this while I try and fix this thing?",
+      "startSec": 39.98,
+      "endSec": 43.7
+    },
+    {
+      "id": "englishpod-dialogue-0057-013",
+      "text": "Sure.",
+      "startSec": 44.86,
+      "endSec": 45.46
+    },
+    {
+      "id": "englishpod-dialogue-0057-014",
+      "text": "Damn it!",
+      "startSec": 51.28,
+      "endSec": 52.08
+    },
+    {
+      "id": "englishpod-dialogue-0057-015",
+      "text": "Everything in this office seems to be breaking down.",
+      "startSec": 52.28,
+      "endSec": 54.44
+    },
+    {
+      "id": "englishpod-dialogue-0057-016",
+      "text": "I'll send the stupid fax later.",
+      "startSec": 55.18,
+      "endSec": 56.88
+    },
+    {
+      "id": "englishpod-dialogue-0057-017",
+      "text": "Oh great!",
+      "startSec": 62.42,
+      "endSec": 63.32
+    },
+    {
+      "id": "englishpod-dialogue-0057-018",
+      "text": "Is someone playing a practical joke on me?",
+      "startSec": 63.68,
+      "endSec": 65.39
+    },
+    {
+      "id": "englishpod-dialogue-0057-019",
+      "text": "This is ridiculous!",
+      "startSec": 65.39,
+      "endSec": 65.92
+    },
+    {
+      "id": "englishpod-dialogue-0057-020",
+      "text": "The elevator has some sort of malfunction, just take the stairs, dude.",
+      "startSec": 66.98,
+      "endSec": 70.64
+    },
+    {
+      "id": "englishpod-dialogue-0057-021",
+      "text": "What floor are you going to?",
+      "startSec": 71.08,
+      "endSec": 72.06
+    },
+    {
+      "id": "englishpod-dialogue-0057-022",
+      "text": "I have to go up 15 floors!",
+      "startSec": 72.74,
+      "endSec": 74.56
+    },
+    {
+      "id": "englishpod-dialogue-0057-023",
+      "text": "Never mind.",
+      "startSec": 75.1,
+      "endSec": 76.06
+    },
+    {
+      "id": "englishpod-dialogue-0057-024",
+      "text": "Made it.",
+      "startSec": 85.88,
+      "endSec": 86.64
+    },
+    {
+      "id": "englishpod-dialogue-0057-025",
+      "text": "There's a copier.",
+      "startSec": 87.64,
+      "endSec": 88.72
+    },
+    {
+      "id": "englishpod-dialogue-0057-026",
+      "text": "No!",
+      "startSec": 97.24,
+      "endSec": 97.98
+    }
+  ]
+}

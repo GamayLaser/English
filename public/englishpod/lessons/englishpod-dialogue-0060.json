@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0060",
+  "title": "EnglishPod 060 · New Guy in Town IV",
+  "englishTitle": "New Guy in Town IV",
+  "category": "intermediate",
+  "lesson": 60,
+  "audioUrl": "/englishpod/englishpod-dialogue-0060.mp3",
+  "kind": "dg",
+  "pdfSha256": "aff2fc9309a9a3ffad04e17c1f2484d5fc8ac38b1a610f2eaa8ae0b6bf6a4833",
+  "duration": 83.252,
+  "content": "EnglishPod.com\nAlright, drag her over here and help me tie her up.\nI can't believe she fell for it.\nShe is a lot more gullible than I thought.\nWell, you gotta admit, my acting was brilliant.\nWhatever.\nI was the one that convinced her to come.\nLook, she's waking up.\nWhat's going on, Ellen?\nWhat are you doing?\nThe cat's out of the bag, you witch!\nYou can stop pretending now.\nYeah, Lois.\nWe know who you are.\nNow we want some answers.\nWhy are you here?\nYou can't stop me!\nRun!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0060-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.46,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0060-002",
+      "text": "Alright, drag her over here and help me tie her up.",
+      "startSec": 8.86,
+      "endSec": 12.92
+    },
+    {
+      "id": "englishpod-dialogue-0060-003",
+      "text": "I can't believe she fell for it.",
+      "startSec": 14.38,
+      "endSec": 16.38
+    },
+    {
+      "id": "englishpod-dialogue-0060-004",
+      "text": "She is a lot more gullible than I thought.",
+      "startSec": 16.66,
+      "endSec": 19.12
+    },
+    {
+      "id": "englishpod-dialogue-0060-005",
+      "text": "Well, you gotta admit, my acting was brilliant.",
+      "startSec": 19.22,
+      "endSec": 22.34
+    },
+    {
+      "id": "englishpod-dialogue-0060-006",
+      "text": "Whatever.",
+      "startSec": 23.2,
+      "endSec": 23.76
+    },
+    {
+      "id": "englishpod-dialogue-0060-007",
+      "text": "I was the one that convinced her to come.",
+      "startSec": 24.5,
+      "endSec": 26.4
+    },
+    {
+      "id": "englishpod-dialogue-0060-008",
+      "text": "Look, she's waking up.",
+      "startSec": 27.14,
+      "endSec": 29.34
+    },
+    {
+      "id": "englishpod-dialogue-0060-009",
+      "text": "What's going on, Ellen?",
+      "startSec": 31.12,
+      "endSec": 33.06
+    },
+    {
+      "id": "englishpod-dialogue-0060-010",
+      "text": "What are you doing?",
+      "startSec": 33.72,
+      "endSec": 34.6
+    },
+    {
+      "id": "englishpod-dialogue-0060-011",
+      "text": "The cat's out of the bag, you witch!",
+      "startSec": 35.32,
+      "endSec": 37.48
+    },
+    {
+      "id": "englishpod-dialogue-0060-012",
+      "text": "You can stop pretending now.",
+      "startSec": 37.94,
+      "endSec": 39.26
+    },
+    {
+      "id": "englishpod-dialogue-0060-013",
+      "text": "Yeah, Lois.",
+      "startSec": 39.5,
+      "endSec": 40.42
+    },
+    {
+      "id": "englishpod-dialogue-0060-014",
+      "text": "We know who you are.",
+      "startSec": 40.66,
+      "endSec": 41.86
+    },
+    {
+      "id": "englishpod-dialogue-0060-015",
+      "text": "Now we want some answers.",
+      "startSec": 42.2,
+      "endSec": 43.72
+    },
+    {
+      "id": "englishpod-dialogue-0060-016",
+      "text": "Why are you here?",
+      "startSec": 44.24,
+      "endSec": 45.22
+    },
+    {
+      "id": "englishpod-dialogue-0060-017",
+      "text": "You can't stop me!",
+      "startSec": 62.28,
+      "endSec": 65.34
+    },
+    {
+      "id": "englishpod-dialogue-0060-018",
+      "text": "Run!",
+      "startSec": 65.86,
+      "endSec": 66.48
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "englishpod-dialogue-0158",
+  "title": "EnglishPod 158 · All Saints Day",
+  "englishTitle": "All Saints Day",
+  "category": "beginner",
+  "lesson": 158,
+  "audioUrl": "/englishpod/englishpod-dialogue-0158.mp3",
+  "kind": "dg",
+  "pdfSha256": "64c1937d33e10beae9402a24cd5ea88707eaf66be0fdb05e8244e65b14aa7788",
+  "duration": 70.191,
+  "content": "EnglishPod.com The\nday of the dead has arrived!\nAll souls day and all saints day!\nYour neighbor is crazy.\nWhy is he screaming that?\nBecause today is the first of November, the day of the dead.\nOh, that's right.\nThis is a very special day among many cultures around the world, especially in Latin America.\nSeriously?\nI thought it was just like any other day, except for the fact that people visit the cemetery and remember their loved ones.\nWell, that's just part of it.\nPeople across the world celebrate in different ways.\nIn Mexico, for example, it's common to see people building private altars honoring the deceased,\nusing sugar skulls, preparing the favorite foods and beverages of the departed, and visiting graves with these as gifts.\nIn the Philippines, the tombs are cleaned or repainted.\nCandles are lit and flowers are offered.\nEntire families camp out in cemeteries and sometimes spend a night or two near the relatives' tombs.\nWhoa, that's scary.\nI don't know if I could do that.\nWhy?\nWe should fear the living, not the dead.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0158-001",
+      "text": "EnglishPod.com The",
+      "startSec": 0.7,
+      "endSec": 3.56
+    },
+    {
+      "id": "englishpod-dialogue-0158-002",
+      "text": "day of the dead has arrived!",
+      "startSec": 6.7,
+      "endSec": 8.54
+    },
+    {
+      "id": "englishpod-dialogue-0158-003",
+      "text": "All souls day and all saints day!",
+      "startSec": 8.9,
+      "endSec": 11.34
+    },
+    {
+      "id": "englishpod-dialogue-0158-004",
+      "text": "Your neighbor is crazy.",
+      "startSec": 11.5,
+      "endSec": 13.0
+    },
+    {
+      "id": "englishpod-dialogue-0158-005",
+      "text": "Why is he screaming that?",
+      "startSec": 13.16,
+      "endSec": 14.36
+    },
+    {
+      "id": "englishpod-dialogue-0158-006",
+      "text": "Because today is the first of November, the day of the dead.",
+      "startSec": 14.88,
+      "endSec": 17.84
+    },
+    {
+      "id": "englishpod-dialogue-0158-007",
+      "text": "Oh, that's right.",
+      "startSec": 18.06,
+      "endSec": 19.22
+    },
+    {
+      "id": "englishpod-dialogue-0158-008",
+      "text": "This is a very special day among many cultures around the world, especially in Latin America.",
+      "startSec": 19.52,
+      "endSec": 24.44
+    },
+    {
+      "id": "englishpod-dialogue-0158-009",
+      "text": "Seriously?",
+      "startSec": 24.68,
+      "endSec": 25.1
+    },
+    {
+      "id": "englishpod-dialogue-0158-010",
+      "text": "I thought it was just like any other day, except for the fact that people visit the cemetery and remember their loved ones.",
+      "startSec": 25.34,
+      "endSec": 31.0
+    },
+    {
+      "id": "englishpod-dialogue-0158-011",
+      "text": "Well, that's just part of it.",
+      "startSec": 31.36,
+      "endSec": 32.98
+    },
+    {
+      "id": "englishpod-dialogue-0158-012",
+      "text": "People across the world celebrate in different ways.",
+      "startSec": 33.16,
+      "endSec": 35.6
+    },
+    {
+      "id": "englishpod-dialogue-0158-013",
+      "text": "In Mexico, for example, it's common to see people building private altars honoring the deceased,",
+      "startSec": 36.14,
+      "endSec": 40.82
+    },
+    {
+      "id": "englishpod-dialogue-0158-014",
+      "text": "using sugar skulls, preparing the favorite foods and beverages of the departed, and visiting graves with these as gifts.",
+      "startSec": 41.34,
+      "endSec": 47.76
+    },
+    {
+      "id": "englishpod-dialogue-0158-015",
+      "text": "In the Philippines, the tombs are cleaned or repainted.",
+      "startSec": 48.44,
+      "endSec": 51.62
+    },
+    {
+      "id": "englishpod-dialogue-0158-016",
+      "text": "Candles are lit and flowers are offered.",
+      "startSec": 52.06,
+      "endSec": 54.18
+    },
+    {
+      "id": "englishpod-dialogue-0158-017",
+      "text": "Entire families camp out in cemeteries and sometimes spend a night or two near the relatives' tombs.",
+      "startSec": 54.76,
+      "endSec": 59.88
+    },
+    {
+      "id": "englishpod-dialogue-0158-018",
+      "text": "Whoa, that's scary.",
+      "startSec": 60.01,
+      "endSec": 61.71
+    },
+    {
+      "id": "englishpod-dialogue-0158-019",
+      "text": "I don't know if I could do that.",
+      "startSec": 61.85,
+      "endSec": 63.23
+    },
+    {
+      "id": "englishpod-dialogue-0158-020",
+      "text": "Why?",
+      "startSec": 63.37,
+      "endSec": 63.91
+    },
+    {
+      "id": "englishpod-dialogue-0158-021",
+      "text": "We should fear the living, not the dead.",
+      "startSec": 64.05,
+      "endSec": 65.87
+    }
+  ]
+}

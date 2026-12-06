@@ -1,0 +1,146 @@
+{
+  "id": "englishpod-dialogue-0110",
+  "title": "EnglishPod 110 · Registering for University",
+  "englishTitle": "Registering for University",
+  "category": "beginner",
+  "lesson": 110,
+  "audioUrl": "/englishpod/englishpod-dialogue-0110.mp3",
+  "kind": "dg",
+  "pdfSha256": "0f9e87cbdb68748433a31d0ba3d59f91b1004cb7faafcf2fcb871c9d5fd0963c",
+  "duration": 70.87,
+  "content": "EnglishPod.com\nExcuse me.\nIs this where I register?\nI'd like to sign up for my courses for next semester.\nYes, of course.\nI need your student ID, please.\nHere you are.\nOkay, Susan.\nIt says here that you are a business major and that you're in your second year.\nIs this information correct?\nYes, I do want to take some additional credits this year to get a minor in psychology.\nSure, that's not a problem.\nDo you have a list of courses that you want to take this semester?\nYeah, here's my list.\nI'm not sure if the class schedule will allow me to take all of them, though.\nYeah, that's perfect.\nWhat about the subjects for your minor?\nOh yeah, I almost forgot.\nI need to take fundamental linguistics, consumer psychology, and neuroanatomy.\nWow, you're going to be busy this semester.\nOkay, here you go.\nYou're registered now, you have to make your first tuition payment before classes start.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0110-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.3,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0110-002",
+      "text": "Excuse me.",
+      "startSec": 8.39,
+      "endSec": 10.07
+    },
+    {
+      "id": "englishpod-dialogue-0110-003",
+      "text": "Is this where I register?",
+      "startSec": 10.19,
+      "endSec": 11.17
+    },
+    {
+      "id": "englishpod-dialogue-0110-004",
+      "text": "I'd like to sign up for my courses for next semester.",
+      "startSec": 11.35,
+      "endSec": 13.67
+    },
+    {
+      "id": "englishpod-dialogue-0110-005",
+      "text": "Yes, of course.",
+      "startSec": 14.17,
+      "endSec": 15.15
+    },
+    {
+      "id": "englishpod-dialogue-0110-006",
+      "text": "I need your student ID, please.",
+      "startSec": 15.37,
+      "endSec": 17.33
+    },
+    {
+      "id": "englishpod-dialogue-0110-007",
+      "text": "Here you are.",
+      "startSec": 17.85,
+      "endSec": 18.51
+    },
+    {
+      "id": "englishpod-dialogue-0110-008",
+      "text": "Okay, Susan.",
+      "startSec": 18.99,
+      "endSec": 20.39
+    },
+    {
+      "id": "englishpod-dialogue-0110-009",
+      "text": "It says here that you are a business major and that you're in your second year.",
+      "startSec": 21.43,
+      "endSec": 25.29
+    },
+    {
+      "id": "englishpod-dialogue-0110-010",
+      "text": "Is this information correct?",
+      "startSec": 25.35,
+      "endSec": 26.63
+    },
+    {
+      "id": "englishpod-dialogue-0110-011",
+      "text": "Yes, I do want to take some additional credits this year to get a minor in psychology.",
+      "startSec": 27.01,
+      "endSec": 31.67
+    },
+    {
+      "id": "englishpod-dialogue-0110-012",
+      "text": "Sure, that's not a problem.",
+      "startSec": 32.05,
+      "endSec": 33.31
+    },
+    {
+      "id": "englishpod-dialogue-0110-013",
+      "text": "Do you have a list of courses that you want to take this semester?",
+      "startSec": 33.59,
+      "endSec": 36.03
+    },
+    {
+      "id": "englishpod-dialogue-0110-014",
+      "text": "Yeah, here's my list.",
+      "startSec": 36.65,
+      "endSec": 38.03
+    },
+    {
+      "id": "englishpod-dialogue-0110-015",
+      "text": "I'm not sure if the class schedule will allow me to take all of them, though.",
+      "startSec": 38.75,
+      "endSec": 41.91
+    },
+    {
+      "id": "englishpod-dialogue-0110-016",
+      "text": "Yeah, that's perfect.",
+      "startSec": 42.19,
+      "endSec": 43.13
+    },
+    {
+      "id": "englishpod-dialogue-0110-017",
+      "text": "What about the subjects for your minor?",
+      "startSec": 43.43,
+      "endSec": 45.21
+    },
+    {
+      "id": "englishpod-dialogue-0110-018",
+      "text": "Oh yeah, I almost forgot.",
+      "startSec": 45.51,
+      "endSec": 47.13
+    },
+    {
+      "id": "englishpod-dialogue-0110-019",
+      "text": "I need to take fundamental linguistics, consumer psychology, and neuroanatomy.",
+      "startSec": 47.67,
+      "endSec": 52.59
+    },
+    {
+      "id": "englishpod-dialogue-0110-020",
+      "text": "Wow, you're going to be busy this semester.",
+      "startSec": 52.83,
+      "endSec": 54.65
+    },
+    {
+      "id": "englishpod-dialogue-0110-021",
+      "text": "Okay, here you go.",
+      "startSec": 58.8,
+      "endSec": 59.72
+    },
+    {
+      "id": "englishpod-dialogue-0110-022",
+      "text": "You're registered now, you have to make your first tuition payment before classes start.",
+      "startSec": 59.98,
+      "endSec": 63.98
+    }
+  ]
+}

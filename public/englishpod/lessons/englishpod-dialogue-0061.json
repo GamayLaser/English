@@ -1,0 +1,140 @@
+{
+  "id": "englishpod-dialogue-0061",
+  "title": "EnglishPod 061 · Swim faster!",
+  "englishTitle": "Swim faster!",
+  "category": "beginner",
+  "lesson": 61,
+  "audioUrl": "/englishpod/englishpod-dialogue-0061.mp3",
+  "kind": "dg",
+  "pdfSha256": "44ecb73e86bdf8b01332d33f113bb71d519d2f28b752777f84203d0eccb8d272",
+  "duration": 62.067,
+  "content": "EnglishPod.com\nThis is such a beautiful day.\nGreat day for sailing.\nIt sure is.\nThe water looks so nice.\nAnchored the boat for a little while.\nI'm going to take a dip.\nWhy are you doggie paddling?\nI thought you had a swim.\nDo your breast stroke.\nI get too tired.\nI'll just backstroke.\nIt's easier\nTry kicking your legs more\nThat's good.\nDon't go out too far.\nIt's fine jump in\nKathy get back here.\nI see a shark\nBye.\nBye.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0061-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.36,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0061-002",
+      "text": "This is such a beautiful day.",
+      "startSec": 9.46,
+      "endSec": 12.02
+    },
+    {
+      "id": "englishpod-dialogue-0061-003",
+      "text": "Great day for sailing.",
+      "startSec": 12.42,
+      "endSec": 13.24
+    },
+    {
+      "id": "englishpod-dialogue-0061-004",
+      "text": "It sure is.",
+      "startSec": 13.58,
+      "endSec": 14.9
+    },
+    {
+      "id": "englishpod-dialogue-0061-005",
+      "text": "The water looks so nice.",
+      "startSec": 15.02,
+      "endSec": 16.46
+    },
+    {
+      "id": "englishpod-dialogue-0061-006",
+      "text": "Anchored the boat for a little while.",
+      "startSec": 16.94,
+      "endSec": 18.36
+    },
+    {
+      "id": "englishpod-dialogue-0061-007",
+      "text": "I'm going to take a dip.",
+      "startSec": 18.66,
+      "endSec": 19.56
+    },
+    {
+      "id": "englishpod-dialogue-0061-008",
+      "text": "Why are you doggie paddling?",
+      "startSec": 23.88,
+      "endSec": 25.8
+    },
+    {
+      "id": "englishpod-dialogue-0061-009",
+      "text": "I thought you had a swim.",
+      "startSec": 26.0,
+      "endSec": 27.08
+    },
+    {
+      "id": "englishpod-dialogue-0061-010",
+      "text": "Do your breast stroke.",
+      "startSec": 27.48,
+      "endSec": 28.98
+    },
+    {
+      "id": "englishpod-dialogue-0061-011",
+      "text": "I get too tired.",
+      "startSec": 28.98,
+      "endSec": 30.72
+    },
+    {
+      "id": "englishpod-dialogue-0061-012",
+      "text": "I'll just backstroke.",
+      "startSec": 31.34,
+      "endSec": 32.92
+    },
+    {
+      "id": "englishpod-dialogue-0061-013",
+      "text": "It's easier",
+      "startSec": 33.0,
+      "endSec": 33.66
+    },
+    {
+      "id": "englishpod-dialogue-0061-014",
+      "text": "Try kicking your legs more",
+      "startSec": 35.02,
+      "endSec": 36.72
+    },
+    {
+      "id": "englishpod-dialogue-0061-015",
+      "text": "That's good.",
+      "startSec": 37.38,
+      "endSec": 38.22
+    },
+    {
+      "id": "englishpod-dialogue-0061-016",
+      "text": "Don't go out too far.",
+      "startSec": 38.56,
+      "endSec": 39.78
+    },
+    {
+      "id": "englishpod-dialogue-0061-017",
+      "text": "It's fine jump in",
+      "startSec": 40.1,
+      "endSec": 42.74
+    },
+    {
+      "id": "englishpod-dialogue-0061-018",
+      "text": "Kathy get back here.",
+      "startSec": 44.6,
+      "endSec": 46.28
+    },
+    {
+      "id": "englishpod-dialogue-0061-019",
+      "text": "I see a shark",
+      "startSec": 46.34,
+      "endSec": 47.12
+    },
+    {
+      "id": "englishpod-dialogue-0061-020",
+      "text": "Bye.",
+      "startSec": 58.94,
+      "endSec": 59.74
+    },
+    {
+      "id": "englishpod-dialogue-0061-021",
+      "text": "Bye.",
+      "startSec": 60.06,
+      "endSec": 60.72
+    }
+  ]
+}

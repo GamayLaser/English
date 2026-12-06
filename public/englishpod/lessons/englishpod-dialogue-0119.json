@@ -1,0 +1,110 @@
+{
+  "id": "englishpod-dialogue-0119",
+  "title": "EnglishPod 119 · Being Scared",
+  "englishTitle": "Being Scared",
+  "category": "beginner",
+  "lesson": 119,
+  "audioUrl": "/englishpod/englishpod-dialogue-0119.mp3",
+  "kind": "dg",
+  "pdfSha256": "1eab515d59e8215370ab22f2a8fe1a42e54eb1e41eabb372fe5f2418cf699c40",
+  "duration": 71.523,
+  "content": "EnglishPod.com\nEddie, why are we at this scary looking mansion?\nIt's like ultra spooky.\nI told you already, Shabby.\nThe owner of the house says there's a ghost haunting his house.\nSo we have to go in and investigate.\nI don't like this.\nCome on guys, stop being such cowards.\nIt's a mystery and an adventure.\nThis place gives me the creeps.\nSeriously guys, let's get out of here.\nI'm getting goose bumps just being here.\nShabby is a scaredy cat.\nThat lap came from this room.\nLet's go and check it out.\nLook, a ghost, run!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0119-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.28,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0119-002",
+      "text": "Eddie, why are we at this scary looking mansion?",
+      "startSec": 6.28,
+      "endSec": 9.66
+    },
+    {
+      "id": "englishpod-dialogue-0119-003",
+      "text": "It's like ultra spooky.",
+      "startSec": 9.94,
+      "endSec": 11.82
+    },
+    {
+      "id": "englishpod-dialogue-0119-004",
+      "text": "I told you already, Shabby.",
+      "startSec": 12.28,
+      "endSec": 13.84
+    },
+    {
+      "id": "englishpod-dialogue-0119-005",
+      "text": "The owner of the house says there's a ghost haunting his house.",
+      "startSec": 14.1,
+      "endSec": 16.96
+    },
+    {
+      "id": "englishpod-dialogue-0119-006",
+      "text": "So we have to go in and investigate.",
+      "startSec": 17.06,
+      "endSec": 19.06
+    },
+    {
+      "id": "englishpod-dialogue-0119-007",
+      "text": "I don't like this.",
+      "startSec": 23.28,
+      "endSec": 24.8
+    },
+    {
+      "id": "englishpod-dialogue-0119-008",
+      "text": "Come on guys, stop being such cowards.",
+      "startSec": 26.1,
+      "endSec": 29.18
+    },
+    {
+      "id": "englishpod-dialogue-0119-009",
+      "text": "It's a mystery and an adventure.",
+      "startSec": 29.28,
+      "endSec": 31.14
+    },
+    {
+      "id": "englishpod-dialogue-0119-010",
+      "text": "This place gives me the creeps.",
+      "startSec": 31.7,
+      "endSec": 33.94
+    },
+    {
+      "id": "englishpod-dialogue-0119-011",
+      "text": "Seriously guys, let's get out of here.",
+      "startSec": 34.0,
+      "endSec": 36.84
+    },
+    {
+      "id": "englishpod-dialogue-0119-012",
+      "text": "I'm getting goose bumps just being here.",
+      "startSec": 37.12,
+      "endSec": 39.9
+    },
+    {
+      "id": "englishpod-dialogue-0119-013",
+      "text": "Shabby is a scaredy cat.",
+      "startSec": 42.6,
+      "endSec": 44.18
+    },
+    {
+      "id": "englishpod-dialogue-0119-014",
+      "text": "That lap came from this room.",
+      "startSec": 48.49,
+      "endSec": 50.18
+    },
+    {
+      "id": "englishpod-dialogue-0119-015",
+      "text": "Let's go and check it out.",
+      "startSec": 50.5,
+      "endSec": 51.68
+    },
+    {
+      "id": "englishpod-dialogue-0119-016",
+      "text": "Look, a ghost, run!",
+      "startSec": 56.76,
+      "endSec": 58.9
+    }
+  ]
+}

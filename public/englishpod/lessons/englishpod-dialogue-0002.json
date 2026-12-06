@@ -1,0 +1,104 @@
+{
+  "id": "englishpod-dialogue-0002",
+  "title": "EnglishPod 002 · Calling In Sick",
+  "englishTitle": "Calling In Sick",
+  "category": "beginner",
+  "lesson": 2,
+  "audioUrl": "/englishpod/englishpod-dialogue-0002.mp3",
+  "kind": "dg",
+  "pdfSha256": "e52c162904410d1c35a6bcb05b1abe3d631ad68d719fc85d5f7d6e5e09206ee6",
+  "duration": 47.36,
+  "content": "EnglishPod.com Hello, Daniel speaking.\nHow may I help you?\nHi Daniel.\nJulie here.\nOh, hi Julie.\nHow are you?\nActually, I'm feeling quite ill today.\nOh, I'm sorry to hear that.\nWhat's wrong?\nI think I'm coming down with the flu.\nI have a headache, sore throat,\na runny nose and I'm feeling slightly feverish.\nSee, so you're calling in sick?\nYes, I was hoping to take the day off to recover.\nOkay then, try and get some rest.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0002-001",
+      "text": "EnglishPod.com Hello, Daniel speaking.",
+      "startSec": 1.32,
+      "endSec": 7.88
+    },
+    {
+      "id": "englishpod-dialogue-0002-002",
+      "text": "How may I help you?",
+      "startSec": 8.04,
+      "endSec": 8.66
+    },
+    {
+      "id": "englishpod-dialogue-0002-003",
+      "text": "Hi Daniel.",
+      "startSec": 9.5,
+      "endSec": 9.96
+    },
+    {
+      "id": "englishpod-dialogue-0002-004",
+      "text": "Julie here.",
+      "startSec": 10.42,
+      "endSec": 11.18
+    },
+    {
+      "id": "englishpod-dialogue-0002-005",
+      "text": "Oh, hi Julie.",
+      "startSec": 13.06,
+      "endSec": 14.02
+    },
+    {
+      "id": "englishpod-dialogue-0002-006",
+      "text": "How are you?",
+      "startSec": 14.36,
+      "endSec": 14.86
+    },
+    {
+      "id": "englishpod-dialogue-0002-007",
+      "text": "Actually, I'm feeling quite ill today.",
+      "startSec": 15.62,
+      "endSec": 18.4
+    },
+    {
+      "id": "englishpod-dialogue-0002-008",
+      "text": "Oh, I'm sorry to hear that.",
+      "startSec": 18.66,
+      "endSec": 20.22
+    },
+    {
+      "id": "englishpod-dialogue-0002-009",
+      "text": "What's wrong?",
+      "startSec": 20.28,
+      "endSec": 20.8
+    },
+    {
+      "id": "englishpod-dialogue-0002-010",
+      "text": "I think I'm coming down with the flu.",
+      "startSec": 21.58,
+      "endSec": 23.76
+    },
+    {
+      "id": "englishpod-dialogue-0002-011",
+      "text": "I have a headache, sore throat,",
+      "startSec": 24.1,
+      "endSec": 26.72
+    },
+    {
+      "id": "englishpod-dialogue-0002-012",
+      "text": "a runny nose and I'm feeling slightly feverish.",
+      "startSec": 27.38,
+      "endSec": 31.28
+    },
+    {
+      "id": "englishpod-dialogue-0002-013",
+      "text": "See, so you're calling in sick?",
+      "startSec": 31.36,
+      "endSec": 33.42
+    },
+    {
+      "id": "englishpod-dialogue-0002-014",
+      "text": "Yes, I was hoping to take the day off to recover.",
+      "startSec": 34.1,
+      "endSec": 38.3
+    },
+    {
+      "id": "englishpod-dialogue-0002-015",
+      "text": "Okay then, try and get some rest.",
+      "startSec": 38.46,
+      "endSec": 41.04
+    }
+  ]
+}

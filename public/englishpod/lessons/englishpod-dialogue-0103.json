@@ -1,0 +1,152 @@
+{
+  "id": "englishpod-dialogue-0103",
+  "title": "EnglishPod 103 · Baby, I’m Sorry",
+  "englishTitle": "Baby, I’m Sorry",
+  "category": "beginner",
+  "lesson": 103,
+  "audioUrl": "/englishpod/englishpod-dialogue-0103.mp3",
+  "kind": "dg",
+  "pdfSha256": "a41ecd390eb1544a6a552d13d91947f106f6053e69a1b4cbc5cc97d9b26eb20c",
+  "duration": 65.332,
+  "content": "EnglishPod.com Can\nwe talk?\nSure honey.\nWe're talking now, aren't we?\nYou know what I mean.\nYeah, I know.\nI want to know where this relationship is going.\nI'm in love with you and I need to know...\nYou know, I think you're awesome.\nI'm awesome.\nWell, I guess that's my answer, isn't it?\nHoney.\nLook, if you don't love me, it's not a thing, alright?\nWe've had our laughs, but I don't appreciate...\nWell,\nmaybe it's just time we...\nBaby, I love you so much.\nYou do?\nI love you, and I think you're awesome.\nOh, I love you too.\nCome on, put the gun down.\nOh, baby.\nI'm so sorry.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0103-001",
+      "text": "EnglishPod.com Can",
+      "startSec": 1.48,
+      "endSec": 3.48
+    },
+    {
+      "id": "englishpod-dialogue-0103-002",
+      "text": "we talk?",
+      "startSec": 17.3,
+      "endSec": 18.18
+    },
+    {
+      "id": "englishpod-dialogue-0103-003",
+      "text": "Sure honey.",
+      "startSec": 19.06,
+      "endSec": 19.8
+    },
+    {
+      "id": "englishpod-dialogue-0103-004",
+      "text": "We're talking now, aren't we?",
+      "startSec": 20.18,
+      "endSec": 21.26
+    },
+    {
+      "id": "englishpod-dialogue-0103-005",
+      "text": "You know what I mean.",
+      "startSec": 21.6,
+      "endSec": 22.9
+    },
+    {
+      "id": "englishpod-dialogue-0103-006",
+      "text": "Yeah, I know.",
+      "startSec": 23.08,
+      "endSec": 23.84
+    },
+    {
+      "id": "englishpod-dialogue-0103-007",
+      "text": "I want to know where this relationship is going.",
+      "startSec": 25.1,
+      "endSec": 28.0
+    },
+    {
+      "id": "englishpod-dialogue-0103-008",
+      "text": "I'm in love with you and I need to know...",
+      "startSec": 28.54,
+      "endSec": 32.0
+    },
+    {
+      "id": "englishpod-dialogue-0103-009",
+      "text": "You know, I think you're awesome.",
+      "startSec": 32.0,
+      "endSec": 33.52
+    },
+    {
+      "id": "englishpod-dialogue-0103-010",
+      "text": "I'm awesome.",
+      "startSec": 34.02,
+      "endSec": 35.08
+    },
+    {
+      "id": "englishpod-dialogue-0103-011",
+      "text": "Well, I guess that's my answer, isn't it?",
+      "startSec": 35.84,
+      "endSec": 37.89
+    },
+    {
+      "id": "englishpod-dialogue-0103-012",
+      "text": "Honey.",
+      "startSec": 37.89,
+      "endSec": 38.22
+    },
+    {
+      "id": "englishpod-dialogue-0103-013",
+      "text": "Look, if you don't love me, it's not a thing, alright?",
+      "startSec": 38.76,
+      "endSec": 42.68
+    },
+    {
+      "id": "englishpod-dialogue-0103-014",
+      "text": "We've had our laughs, but I don't appreciate...",
+      "startSec": 43.08,
+      "endSec": 45.26
+    },
+    {
+      "id": "englishpod-dialogue-0103-015",
+      "text": "Well,",
+      "startSec": 45.26,
+      "endSec": 45.36
+    },
+    {
+      "id": "englishpod-dialogue-0103-016",
+      "text": "maybe it's just time we...",
+      "startSec": 45.94,
+      "endSec": 47.3
+    },
+    {
+      "id": "englishpod-dialogue-0103-017",
+      "text": "Baby, I love you so much.",
+      "startSec": 47.3,
+      "endSec": 49.36
+    },
+    {
+      "id": "englishpod-dialogue-0103-018",
+      "text": "You do?",
+      "startSec": 49.36,
+      "endSec": 49.82
+    },
+    {
+      "id": "englishpod-dialogue-0103-019",
+      "text": "I love you, and I think you're awesome.",
+      "startSec": 50.0,
+      "endSec": 52.26
+    },
+    {
+      "id": "englishpod-dialogue-0103-020",
+      "text": "Oh, I love you too.",
+      "startSec": 52.6,
+      "endSec": 54.18
+    },
+    {
+      "id": "englishpod-dialogue-0103-021",
+      "text": "Come on, put the gun down.",
+      "startSec": 54.8,
+      "endSec": 56.34
+    },
+    {
+      "id": "englishpod-dialogue-0103-022",
+      "text": "Oh, baby.",
+      "startSec": 56.7,
+      "endSec": 57.3
+    },
+    {
+      "id": "englishpod-dialogue-0103-023",
+      "text": "I'm so sorry.",
+      "startSec": 57.9,
+      "endSec": 59.02
+    }
+  ]
+}

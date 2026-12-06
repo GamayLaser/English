@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0137",
+  "title": "EnglishPod 137 · Getting Internet Service",
+  "englishTitle": "Getting Internet Service",
+  "category": "beginner",
+  "lesson": 137,
+  "audioUrl": "/englishpod/englishpod-dialogue-0137.mp3",
+  "kind": "dg",
+  "pdfSha256": "5b55c8e1f943ae3735d0329ed61c99abac3f08526b62cf823f78a5bfd007f7bb",
+  "duration": 72.046,
+  "content": "EnglishPod.com\nWelcome to Gallonet.\nHow can I help you?\nHi, I would like to get an internet plan for my house.\nOf course!\nWe have three different plans with different prices you can choose from.\nThe first one is the cheapest but most basic plan which is $30 a month.\nThis is for broadband internet with a download speed of 512 kbps.\nI have no idea what kbps means I just want to be able to get online, play games, and chat with my friends.\nOh, and watch movies online as well.\nWell, this connection might be a bit too slow for your needs.\nI suggest you get the premium package for $50 a month, which includes a connection speed of two megabytes.\nThat way, you can play games online without any lag.\nThis package also includes a wireless router and a personal firewall, absolutely free.\nDo I have to pay an installation fee?\nLucky for you, this month we aren't charging our normal installation fee.\nYou are saving yourself a hundred bucks right there, and we'll throw in this pen drive.\nAwesome!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0137-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0137-002",
+      "text": "Welcome to Gallonet.",
+      "startSec": 5.37,
+      "endSec": 7.47
+    },
+    {
+      "id": "englishpod-dialogue-0137-003",
+      "text": "How can I help you?",
+      "startSec": 7.59,
+      "endSec": 8.71
+    },
+    {
+      "id": "englishpod-dialogue-0137-004",
+      "text": "Hi, I would like to get an internet plan for my house.",
+      "startSec": 9.05,
+      "endSec": 11.83
+    },
+    {
+      "id": "englishpod-dialogue-0137-005",
+      "text": "Of course!",
+      "startSec": 12.17,
+      "endSec": 12.77
+    },
+    {
+      "id": "englishpod-dialogue-0137-006",
+      "text": "We have three different plans with different prices you can choose from.",
+      "startSec": 13.77,
+      "endSec": 17.59
+    },
+    {
+      "id": "englishpod-dialogue-0137-007",
+      "text": "The first one is the cheapest but most basic plan which is $30 a month.",
+      "startSec": 17.89,
+      "endSec": 22.49
+    },
+    {
+      "id": "englishpod-dialogue-0137-008",
+      "text": "This is for broadband internet with a download speed of 512 kbps.",
+      "startSec": 22.85,
+      "endSec": 27.85
+    },
+    {
+      "id": "englishpod-dialogue-0137-009",
+      "text": "I have no idea what kbps means I just want to be able to get online, play games, and chat with my friends.",
+      "startSec": 28.43,
+      "endSec": 35.55
+    },
+    {
+      "id": "englishpod-dialogue-0137-010",
+      "text": "Oh, and watch movies online as well.",
+      "startSec": 35.85,
+      "endSec": 37.63
+    },
+    {
+      "id": "englishpod-dialogue-0137-011",
+      "text": "Well, this connection might be a bit too slow for your needs.",
+      "startSec": 38.03,
+      "endSec": 41.39
+    },
+    {
+      "id": "englishpod-dialogue-0137-012",
+      "text": "I suggest you get the premium package for $50 a month, which includes a connection speed of two megabytes.",
+      "startSec": 41.69,
+      "endSec": 47.65
+    },
+    {
+      "id": "englishpod-dialogue-0137-013",
+      "text": "That way, you can play games online without any lag.",
+      "startSec": 48.03,
+      "endSec": 50.89
+    },
+    {
+      "id": "englishpod-dialogue-0137-014",
+      "text": "This package also includes a wireless router and a personal firewall, absolutely free.",
+      "startSec": 51.15,
+      "endSec": 55.45
+    },
+    {
+      "id": "englishpod-dialogue-0137-015",
+      "text": "Do I have to pay an installation fee?",
+      "startSec": 55.83,
+      "endSec": 57.75
+    },
+    {
+      "id": "englishpod-dialogue-0137-016",
+      "text": "Lucky for you, this month we aren't charging our normal installation fee.",
+      "startSec": 58.52,
+      "endSec": 62.46
+    },
+    {
+      "id": "englishpod-dialogue-0137-017",
+      "text": "You are saving yourself a hundred bucks right there, and we'll throw in this pen drive.",
+      "startSec": 62.78,
+      "endSec": 67.02
+    },
+    {
+      "id": "englishpod-dialogue-0137-018",
+      "text": "Awesome!",
+      "startSec": 67.3,
+      "endSec": 67.88
+    }
+  ]
+}

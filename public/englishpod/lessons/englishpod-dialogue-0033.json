@@ -1,0 +1,80 @@
+{
+  "id": "englishpod-dialogue-0033",
+  "title": "EnglishPod 033 · Foul!",
+  "englishTitle": "Foul!",
+  "category": "beginner",
+  "lesson": 33,
+  "audioUrl": "/englishpod/englishpod-dialogue-0033.mp3",
+  "kind": "dg",
+  "pdfSha256": "45265e66964ef5eaf11380e941b4c9417312d9983a407a159580564d8d7683a9",
+  "duration": 51.775,
+  "content": "EnglishPod.com\nAh, that was a great shot.\nThree pointer, yeah.\nDid you see that?\nHe traveled to the ref, didn't even call it.\nThis ref needs glasses.\nHey ref, open your eyes.\nCan't believe you didn't see that.\nOkay, end of the first quarter.\nAll right, I'm gonna make a beer run.\nThe World's Fastest Laws.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0033-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.0,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0033-002",
+      "text": "Ah, that was a great shot.",
+      "startSec": 29.96,
+      "endSec": 31.58
+    },
+    {
+      "id": "englishpod-dialogue-0033-003",
+      "text": "Three pointer, yeah.",
+      "startSec": 31.68,
+      "endSec": 32.34
+    },
+    {
+      "id": "englishpod-dialogue-0033-004",
+      "text": "Did you see that?",
+      "startSec": 32.58,
+      "endSec": 33.44
+    },
+    {
+      "id": "englishpod-dialogue-0033-005",
+      "text": "He traveled to the ref, didn't even call it.",
+      "startSec": 33.86,
+      "endSec": 35.69
+    },
+    {
+      "id": "englishpod-dialogue-0033-006",
+      "text": "This ref needs glasses.",
+      "startSec": 35.69,
+      "endSec": 37.06
+    },
+    {
+      "id": "englishpod-dialogue-0033-007",
+      "text": "Hey ref, open your eyes.",
+      "startSec": 37.5,
+      "endSec": 38.88
+    },
+    {
+      "id": "englishpod-dialogue-0033-008",
+      "text": "Can't believe you didn't see that.",
+      "startSec": 40.46,
+      "endSec": 41.7
+    },
+    {
+      "id": "englishpod-dialogue-0033-009",
+      "text": "Okay, end of the first quarter.",
+      "startSec": 42.46,
+      "endSec": 44.22
+    },
+    {
+      "id": "englishpod-dialogue-0033-010",
+      "text": "All right, I'm gonna make a beer run.",
+      "startSec": 44.78,
+      "endSec": 45.96
+    },
+    {
+      "id": "englishpod-dialogue-0033-011",
+      "text": "The World's Fastest Laws.",
+      "startSec": 46.84,
+      "endSec": 48.86
+    }
+  ]
+}

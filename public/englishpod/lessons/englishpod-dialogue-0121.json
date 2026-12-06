@@ -1,0 +1,56 @@
+{
+  "id": "englishpod-dialogue-0121",
+  "title": "EnglishPod 121 · Presidential Speech",
+  "englishTitle": "Presidential Speech",
+  "category": "beginner",
+  "lesson": 121,
+  "audioUrl": "/englishpod/englishpod-dialogue-0121.mp3",
+  "kind": "dg",
+  "pdfSha256": "0189f2e099dae5820c3788f40f7c7521656603758065e31f8df09e098ed29093",
+  "duration": 80.692,
+  "content": "EnglishPod.com.\nLike every other citizen, I wish the new president and all who will labor with him Godspeed.\nI pray that the coming years will be blessed with peace and prosperity for all.\nOur people expect their president and the congress to find essential agreement on questions of great importance, the wise resolution of which will better shape the future of our great nation.\nMy own relations with congress began on a remote and tenuous basis when, long ago a member of the Senate appointed me to West Point.\nI then had the pleasure of building more intimate relationships with Congress during the war and the immediate post-war period.\nFinally we have progressed to the mutually interdependent relationship we've had during these past eight years.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0121-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.0,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0121-002",
+      "text": "Like every other citizen, I wish the new president and all who will labor with him Godspeed.",
+      "startSec": 29.96,
+      "endSec": 35.16
+    },
+    {
+      "id": "englishpod-dialogue-0121-003",
+      "text": "I pray that the coming years will be blessed with peace and prosperity for all.",
+      "startSec": 35.78,
+      "endSec": 40.1
+    },
+    {
+      "id": "englishpod-dialogue-0121-004",
+      "text": "Our people expect their president and the congress to find essential agreement on questions of great importance, the wise resolution of which will better shape the future of our great nation.",
+      "startSec": 41.98,
+      "endSec": 52.32
+    },
+    {
+      "id": "englishpod-dialogue-0121-005",
+      "text": "My own relations with congress began on a remote and tenuous basis when, long ago a member of the Senate appointed me to West Point.",
+      "startSec": 53.3,
+      "endSec": 61.78
+    },
+    {
+      "id": "englishpod-dialogue-0121-006",
+      "text": "I then had the pleasure of building more intimate relationships with Congress during the war and the immediate post-war period.",
+      "startSec": 62.78,
+      "endSec": 68.8
+    },
+    {
+      "id": "englishpod-dialogue-0121-007",
+      "text": "Finally we have progressed to the mutually interdependent relationship we've had during these past eight years.",
+      "startSec": 69.7,
+      "endSec": 75.58
+    }
+  ]
+}

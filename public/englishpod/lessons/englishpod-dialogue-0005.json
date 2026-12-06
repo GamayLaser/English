@@ -64,12 +64,5 @@
       "startSec": 30.84,
       "endSec": 41.06
     }
-  ],
-  "quality": {
-    "status": "ready",
-    "method": "englishpod-full-pdf-crosscheck-v2-medium-en-beam5-ctc-fp32-v3",
-    "audioSha256": "14eefea156ec94481a1d29a3c48d818e926da78f5c6f8db9dc684fcd64a848de",
-    "automaticChecksOnly": true,
-    "pdfSha256": "305970f11ec842efbd6a3799c5d9c12e3285e5cbc9c82f8da3f7b38958223c07"
-  }
+  ]
 }

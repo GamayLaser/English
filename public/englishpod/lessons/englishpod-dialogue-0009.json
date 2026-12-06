@@ -1,0 +1,104 @@
+{
+  "id": "englishpod-dialogue-0009",
+  "title": "EnglishPod 009 · Silence please!",
+  "englishTitle": "Silence please!",
+  "category": "beginner",
+  "lesson": 9,
+  "audioUrl": "/englishpod/englishpod-dialogue-0009.mp3",
+  "kind": "dg",
+  "pdfSha256": "9fb94a18ff842bba01afe3ff6f7bc5a3ab1e873e3b29bea5d814ebc49f7b76a0",
+  "duration": 59.141,
+  "content": "EnglishPod.com\nThose people in front of us are making so much noise.\nIt's so inconsiderate.\nDon't worry about it.\nIt's not such a big deal Oh, I can't hear a thing Excuse me.\nCan you keep it down?\nSure, sorry about that\nSomeone's phone is ringing!\nHoney, I think it's your phone.\nDid you forget to switch it off?\nOh no!\nYou're right.\nThat's so embarrassing.\nDo you mind keeping it down?\nI'm trying to watch a movie here.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0009-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.32,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0009-002",
+      "text": "Those people in front of us are making so much noise.",
+      "startSec": 16.18,
+      "endSec": 19.08
+    },
+    {
+      "id": "englishpod-dialogue-0009-003",
+      "text": "It's so inconsiderate.",
+      "startSec": 19.52,
+      "endSec": 20.84
+    },
+    {
+      "id": "englishpod-dialogue-0009-004",
+      "text": "Don't worry about it.",
+      "startSec": 21.06,
+      "endSec": 22.22
+    },
+    {
+      "id": "englishpod-dialogue-0009-005",
+      "text": "It's not such a big deal Oh, I can't hear a thing Excuse me.",
+      "startSec": 22.22,
+      "endSec": 26.94
+    },
+    {
+      "id": "englishpod-dialogue-0009-006",
+      "text": "Can you keep it down?",
+      "startSec": 26.94,
+      "endSec": 28.2
+    },
+    {
+      "id": "englishpod-dialogue-0009-007",
+      "text": "Sure, sorry about that",
+      "startSec": 28.92,
+      "endSec": 30.4
+    },
+    {
+      "id": "englishpod-dialogue-0009-008",
+      "text": "Someone's phone is ringing!",
+      "startSec": 37.12,
+      "endSec": 38.54
+    },
+    {
+      "id": "englishpod-dialogue-0009-009",
+      "text": "Honey, I think it's your phone.",
+      "startSec": 39.24,
+      "endSec": 41.29
+    },
+    {
+      "id": "englishpod-dialogue-0009-010",
+      "text": "Did you forget to switch it off?",
+      "startSec": 41.29,
+      "endSec": 42.72
+    },
+    {
+      "id": "englishpod-dialogue-0009-011",
+      "text": "Oh no!",
+      "startSec": 45.52,
+      "endSec": 46.16
+    },
+    {
+      "id": "englishpod-dialogue-0009-012",
+      "text": "You're right.",
+      "startSec": 46.72,
+      "endSec": 47.44
+    },
+    {
+      "id": "englishpod-dialogue-0009-013",
+      "text": "That's so embarrassing.",
+      "startSec": 48.2,
+      "endSec": 49.75
+    },
+    {
+      "id": "englishpod-dialogue-0009-014",
+      "text": "Do you mind keeping it down?",
+      "startSec": 49.75,
+      "endSec": 50.9
+    },
+    {
+      "id": "englishpod-dialogue-0009-015",
+      "text": "I'm trying to watch a movie here.",
+      "startSec": 51.12,
+      "endSec": 52.38
+    }
+  ]
+}

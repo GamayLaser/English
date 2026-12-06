@@ -1,0 +1,98 @@
+{
+  "id": "englishpod-dialogue-0174",
+  "title": "EnglishPod 174 · Getting a manicure",
+  "englishTitle": "Getting a manicure",
+  "category": "beginner",
+  "lesson": 174,
+  "audioUrl": "/englishpod/englishpod-dialogue-0174.mp3",
+  "kind": "dg",
+  "pdfSha256": "3a55883a45e9e2668387e1f5a14faa4e092707346b2df94d67aac9835f7fbf41",
+  "duration": 46.08,
+  "content": "Honey, I'll be right back!\nWhere are you going?\nI told you already!\nI'm going to get my nails done!\nAgain?\nYou just went last week!\nYou spend more time at the nail salon than you do here at home!\nHonestly, why do you need to manicure every week?\nWell, first of all, I like to pamper myself and my nails look great!\nYou should come with me!\nWhy?\nI don't want to have nail polish or anything like that!\nThey don't only paint my nails, the manicurist will remove my cuticles, file my nails, and apply at least four coats of nail polish.\nYeah, sounds like something I should definitely do.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0174-001",
+      "text": "Honey, I'll be right back!",
+      "startSec": 5.75,
+      "endSec": 7.07
+    },
+    {
+      "id": "englishpod-dialogue-0174-002",
+      "text": "Where are you going?",
+      "startSec": 7.31,
+      "endSec": 8.65
+    },
+    {
+      "id": "englishpod-dialogue-0174-003",
+      "text": "I told you already!",
+      "startSec": 8.75,
+      "endSec": 9.93
+    },
+    {
+      "id": "englishpod-dialogue-0174-004",
+      "text": "I'm going to get my nails done!",
+      "startSec": 9.99,
+      "endSec": 11.77
+    },
+    {
+      "id": "englishpod-dialogue-0174-005",
+      "text": "Again?",
+      "startSec": 11.89,
+      "endSec": 12.35
+    },
+    {
+      "id": "englishpod-dialogue-0174-006",
+      "text": "You just went last week!",
+      "startSec": 12.77,
+      "endSec": 14.27
+    },
+    {
+      "id": "englishpod-dialogue-0174-007",
+      "text": "You spend more time at the nail salon than you do here at home!",
+      "startSec": 14.63,
+      "endSec": 17.65
+    },
+    {
+      "id": "englishpod-dialogue-0174-008",
+      "text": "Honestly, why do you need to manicure every week?",
+      "startSec": 18.01,
+      "endSec": 20.55
+    },
+    {
+      "id": "englishpod-dialogue-0174-009",
+      "text": "Well, first of all, I like to pamper myself and my nails look great!",
+      "startSec": 20.89,
+      "endSec": 24.65
+    },
+    {
+      "id": "englishpod-dialogue-0174-010",
+      "text": "You should come with me!",
+      "startSec": 24.91,
+      "endSec": 25.91
+    },
+    {
+      "id": "englishpod-dialogue-0174-011",
+      "text": "Why?",
+      "startSec": 26.07,
+      "endSec": 26.55
+    },
+    {
+      "id": "englishpod-dialogue-0174-012",
+      "text": "I don't want to have nail polish or anything like that!",
+      "startSec": 27.09,
+      "endSec": 29.85
+    },
+    {
+      "id": "englishpod-dialogue-0174-013",
+      "text": "They don't only paint my nails, the manicurist will remove my cuticles, file my nails, and apply at least four coats of nail polish.",
+      "startSec": 29.97,
+      "endSec": 36.71
+    },
+    {
+      "id": "englishpod-dialogue-0174-014",
+      "text": "Yeah, sounds like something I should definitely do.",
+      "startSec": 36.89,
+      "endSec": 40.13
+    }
+  ]
+}

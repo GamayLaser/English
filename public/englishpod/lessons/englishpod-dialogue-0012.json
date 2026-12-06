@@ -1,0 +1,158 @@
+{
+  "id": "englishpod-dialogue-0012",
+  "title": "EnglishPod 012 · Cleaning the House",
+  "englishTitle": "Cleaning the House",
+  "category": "beginner",
+  "lesson": 12,
+  "audioUrl": "/englishpod/englishpod-dialogue-0012.mp3",
+  "kind": "dg",
+  "pdfSha256": "903ec1850fa83c77e33b955e4cf4bb2ada6ebfd1390c123cda3a20783b7a17e4",
+  "duration": 84.898,
+  "content": "EnglishPod.com\nHoney, the house is such a mess.\nI need you to help me tidy up a bit.\nMy boss and her husband are coming over for dinner and the house needs to be spotless.\nI'm in the middle of something right now.\nI'll be there in a second.\nThis can't wait.\nI need your help now.\nAll right, all right, I'm coming.\nOkay, here's a list of chores we need to get done.\nI'll do the dishes and get all the groceries for tonight.\nYou can sweep and mop the floors.\nOh, and the furniture needs to be dusted.\nYou know what?\nI have to pick something up in the mall, so why don't you clean the floors and I'll go to the supermarket and get all the groceries?\nSure, that's fine.\nHere's the list of all the things you need to get.\nDon't forget anything, and can you pick up a bottle of wine on your way home?\nHey honey, I'm back!\nWow, the house looks really good.\nGreat.\nCan you set the table?\nJust a sec, I'm just gonna vacuum this rug real fast.\nWait, don't turn it on!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0012-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.4,
+      "endSec": 2.56
+    },
+    {
+      "id": "englishpod-dialogue-0012-002",
+      "text": "Honey, the house is such a mess.",
+      "startSec": 8.64,
+      "endSec": 11.14
+    },
+    {
+      "id": "englishpod-dialogue-0012-003",
+      "text": "I need you to help me tidy up a bit.",
+      "startSec": 11.14,
+      "endSec": 13.3
+    },
+    {
+      "id": "englishpod-dialogue-0012-004",
+      "text": "My boss and her husband are coming over for dinner and the house needs to be spotless.",
+      "startSec": 13.6,
+      "endSec": 17.72
+    },
+    {
+      "id": "englishpod-dialogue-0012-005",
+      "text": "I'm in the middle of something right now.",
+      "startSec": 18.4,
+      "endSec": 20.4
+    },
+    {
+      "id": "englishpod-dialogue-0012-006",
+      "text": "I'll be there in a second.",
+      "startSec": 21.1,
+      "endSec": 22.5
+    },
+    {
+      "id": "englishpod-dialogue-0012-007",
+      "text": "This can't wait.",
+      "startSec": 23.1,
+      "endSec": 24.09
+    },
+    {
+      "id": "englishpod-dialogue-0012-008",
+      "text": "I need your help now.",
+      "startSec": 24.09,
+      "endSec": 25.62
+    },
+    {
+      "id": "englishpod-dialogue-0012-009",
+      "text": "All right, all right, I'm coming.",
+      "startSec": 25.74,
+      "endSec": 27.8
+    },
+    {
+      "id": "englishpod-dialogue-0012-010",
+      "text": "Okay, here's a list of chores we need to get done.",
+      "startSec": 28.72,
+      "endSec": 31.3
+    },
+    {
+      "id": "englishpod-dialogue-0012-011",
+      "text": "I'll do the dishes and get all the groceries for tonight.",
+      "startSec": 31.36,
+      "endSec": 33.68
+    },
+    {
+      "id": "englishpod-dialogue-0012-012",
+      "text": "You can sweep and mop the floors.",
+      "startSec": 33.82,
+      "endSec": 35.26
+    },
+    {
+      "id": "englishpod-dialogue-0012-013",
+      "text": "Oh, and the furniture needs to be dusted.",
+      "startSec": 35.6,
+      "endSec": 37.54
+    },
+    {
+      "id": "englishpod-dialogue-0012-014",
+      "text": "You know what?",
+      "startSec": 38.12,
+      "endSec": 38.61
+    },
+    {
+      "id": "englishpod-dialogue-0012-015",
+      "text": "I have to pick something up in the mall, so why don't you clean the floors and I'll go to the supermarket and get all the groceries?",
+      "startSec": 38.61,
+      "endSec": 45.92
+    },
+    {
+      "id": "englishpod-dialogue-0012-016",
+      "text": "Sure, that's fine.",
+      "startSec": 46.4,
+      "endSec": 47.12
+    },
+    {
+      "id": "englishpod-dialogue-0012-017",
+      "text": "Here's the list of all the things you need to get.",
+      "startSec": 47.34,
+      "endSec": 49.54
+    },
+    {
+      "id": "englishpod-dialogue-0012-018",
+      "text": "Don't forget anything, and can you pick up a bottle of wine on your way home?",
+      "startSec": 50.64,
+      "endSec": 54.1
+    },
+    {
+      "id": "englishpod-dialogue-0012-019",
+      "text": "Hey honey, I'm back!",
+      "startSec": 59.48,
+      "endSec": 60.92
+    },
+    {
+      "id": "englishpod-dialogue-0012-020",
+      "text": "Wow, the house looks really good.",
+      "startSec": 61.74,
+      "endSec": 63.9
+    },
+    {
+      "id": "englishpod-dialogue-0012-021",
+      "text": "Great.",
+      "startSec": 64.12,
+      "endSec": 64.62
+    },
+    {
+      "id": "englishpod-dialogue-0012-022",
+      "text": "Can you set the table?",
+      "startSec": 64.78,
+      "endSec": 65.76
+    },
+    {
+      "id": "englishpod-dialogue-0012-023",
+      "text": "Just a sec, I'm just gonna vacuum this rug real fast.",
+      "startSec": 67.36,
+      "endSec": 70.3
+    },
+    {
+      "id": "englishpod-dialogue-0012-024",
+      "text": "Wait, don't turn it on!",
+      "startSec": 71.22,
+      "endSec": 72.76
+    }
+  ]
+}

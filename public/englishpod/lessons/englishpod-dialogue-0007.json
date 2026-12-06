@@ -1,0 +1,128 @@
+{
+  "id": "englishpod-dialogue-0007",
+  "title": "EnglishPod 007 · Virus!",
+  "englishTitle": "Virus!",
+  "category": "beginner",
+  "lesson": 7,
+  "audioUrl": "/englishpod/englishpod-dialogue-0007.mp3",
+  "kind": "dg",
+  "pdfSha256": "3c20ea1e2348a13d2af2dda820b95a028296151a49046e66c73152bc15306167",
+  "duration": 73.247,
+  "content": "EnglishPod.com\nOh,\ngreat.\nThe stupid computer froze again.\nThat's the third time today.\nHey, Samuel, can you come take a look at my PC?\nIt's acting up again.\nLet's have a virus or something.\nJust give me a second.\nI'll be right up.\nI ran a virus scan on your computer and it turns out that you have a lot of infected files.\nBut I'm quite careful when I'm browsing the internet.\nI have no idea how I could have picked up a virus.\nWell, you have to make sure there are antivirus software is updated regularly.\nYours wasn't up to date.\nThat's probably what was causing your problems.\nOkay, anything else?\nYeah, try not to kick or hit the computer.\nUm, yeah, sorry about that.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0007-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.5,
+      "endSec": 2.54
+    },
+    {
+      "id": "englishpod-dialogue-0007-002",
+      "text": "Oh,",
+      "startSec": 7.54,
+      "endSec": 8.14
+    },
+    {
+      "id": "englishpod-dialogue-0007-003",
+      "text": "great.",
+      "startSec": 10.2,
+      "endSec": 10.56
+    },
+    {
+      "id": "englishpod-dialogue-0007-004",
+      "text": "The stupid computer froze again.",
+      "startSec": 10.64,
+      "endSec": 12.3
+    },
+    {
+      "id": "englishpod-dialogue-0007-005",
+      "text": "That's the third time today.",
+      "startSec": 12.54,
+      "endSec": 13.86
+    },
+    {
+      "id": "englishpod-dialogue-0007-006",
+      "text": "Hey, Samuel, can you come take a look at my PC?",
+      "startSec": 20.7,
+      "endSec": 23.02
+    },
+    {
+      "id": "englishpod-dialogue-0007-007",
+      "text": "It's acting up again.",
+      "startSec": 23.46,
+      "endSec": 24.34
+    },
+    {
+      "id": "englishpod-dialogue-0007-008",
+      "text": "Let's have a virus or something.",
+      "startSec": 24.68,
+      "endSec": 26.0
+    },
+    {
+      "id": "englishpod-dialogue-0007-009",
+      "text": "Just give me a second.",
+      "startSec": 26.44,
+      "endSec": 27.54
+    },
+    {
+      "id": "englishpod-dialogue-0007-010",
+      "text": "I'll be right up.",
+      "startSec": 27.54,
+      "endSec": 28.12
+    },
+    {
+      "id": "englishpod-dialogue-0007-011",
+      "text": "I ran a virus scan on your computer and it turns out that you have a lot of infected files.",
+      "startSec": 39.0,
+      "endSec": 43.4
+    },
+    {
+      "id": "englishpod-dialogue-0007-012",
+      "text": "But I'm quite careful when I'm browsing the internet.",
+      "startSec": 43.64,
+      "endSec": 46.14
+    },
+    {
+      "id": "englishpod-dialogue-0007-013",
+      "text": "I have no idea how I could have picked up a virus.",
+      "startSec": 46.44,
+      "endSec": 48.8
+    },
+    {
+      "id": "englishpod-dialogue-0007-014",
+      "text": "Well, you have to make sure there are antivirus software is updated regularly.",
+      "startSec": 49.62,
+      "endSec": 53.5
+    },
+    {
+      "id": "englishpod-dialogue-0007-015",
+      "text": "Yours wasn't up to date.",
+      "startSec": 53.9,
+      "endSec": 55.12
+    },
+    {
+      "id": "englishpod-dialogue-0007-016",
+      "text": "That's probably what was causing your problems.",
+      "startSec": 55.16,
+      "endSec": 57.08
+    },
+    {
+      "id": "englishpod-dialogue-0007-017",
+      "text": "Okay, anything else?",
+      "startSec": 57.42,
+      "endSec": 58.8
+    },
+    {
+      "id": "englishpod-dialogue-0007-018",
+      "text": "Yeah, try not to kick or hit the computer.",
+      "startSec": 59.32,
+      "endSec": 62.1
+    },
+    {
+      "id": "englishpod-dialogue-0007-019",
+      "text": "Um, yeah, sorry about that.",
+      "startSec": 62.44,
+      "endSec": 64.36
+    }
+  ]
+}

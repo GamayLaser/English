@@ -1,0 +1,110 @@
+{
+  "id": "englishpod-dialogue-0177",
+  "title": "EnglishPod 177 · Decorating a Christmas Tree",
+  "englishTitle": "Decorating a Christmas Tree",
+  "category": "beginner",
+  "lesson": 177,
+  "audioUrl": "/englishpod/englishpod-dialogue-0177.mp3",
+  "kind": "dg",
+  "pdfSha256": "f2776c54d14f4cee06a4ec6076445e512d7ab876ef867dc9fc24add0d3222817",
+  "duration": 44.617,
+  "content": "EnglishPod.com\nI'm home!\nEveryone come here!\nI bought a Christmas tree!\nLook at this beautiful pine tree!\nWow, it's huge!\nAre you sure it will fit in the living room?\nAwesome!\nI'll go get the Christmas lights!\nOf course it will!\nHelp me put it in the living room!\nI found the lights!\nI got the Christmas ornaments!\nWe could also place these stockings next to the chimney.\nGreat idea!\nWhile we decorate the tree we can listen to some good old Christmas songs!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0177-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.28,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0177-002",
+      "text": "I'm home!",
+      "startSec": 5.72,
+      "endSec": 7.44
+    },
+    {
+      "id": "englishpod-dialogue-0177-003",
+      "text": "Everyone come here!",
+      "startSec": 7.96,
+      "endSec": 9.44
+    },
+    {
+      "id": "englishpod-dialogue-0177-004",
+      "text": "I bought a Christmas tree!",
+      "startSec": 9.58,
+      "endSec": 10.94
+    },
+    {
+      "id": "englishpod-dialogue-0177-005",
+      "text": "Look at this beautiful pine tree!",
+      "startSec": 11.38,
+      "endSec": 13.42
+    },
+    {
+      "id": "englishpod-dialogue-0177-006",
+      "text": "Wow, it's huge!",
+      "startSec": 13.7,
+      "endSec": 15.1
+    },
+    {
+      "id": "englishpod-dialogue-0177-007",
+      "text": "Are you sure it will fit in the living room?",
+      "startSec": 15.3,
+      "endSec": 16.96
+    },
+    {
+      "id": "englishpod-dialogue-0177-008",
+      "text": "Awesome!",
+      "startSec": 17.14,
+      "endSec": 17.76
+    },
+    {
+      "id": "englishpod-dialogue-0177-009",
+      "text": "I'll go get the Christmas lights!",
+      "startSec": 17.98,
+      "endSec": 19.48
+    },
+    {
+      "id": "englishpod-dialogue-0177-010",
+      "text": "Of course it will!",
+      "startSec": 20.18,
+      "endSec": 21.56
+    },
+    {
+      "id": "englishpod-dialogue-0177-011",
+      "text": "Help me put it in the living room!",
+      "startSec": 21.7,
+      "endSec": 23.58
+    },
+    {
+      "id": "englishpod-dialogue-0177-012",
+      "text": "I found the lights!",
+      "startSec": 25.73,
+      "endSec": 27.09
+    },
+    {
+      "id": "englishpod-dialogue-0177-013",
+      "text": "I got the Christmas ornaments!",
+      "startSec": 27.27,
+      "endSec": 28.53
+    },
+    {
+      "id": "englishpod-dialogue-0177-014",
+      "text": "We could also place these stockings next to the chimney.",
+      "startSec": 28.79,
+      "endSec": 31.27
+    },
+    {
+      "id": "englishpod-dialogue-0177-015",
+      "text": "Great idea!",
+      "startSec": 31.71,
+      "endSec": 32.67
+    },
+    {
+      "id": "englishpod-dialogue-0177-016",
+      "text": "While we decorate the tree we can listen to some good old Christmas songs!",
+      "startSec": 33.01,
+      "endSec": 37.51
+    }
+  ]
+}

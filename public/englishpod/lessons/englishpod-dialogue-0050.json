@@ -1,0 +1,158 @@
+{
+  "id": "englishpod-dialogue-0050",
+  "title": "EnglishPod 050 · New Guy In Town III",
+  "englishTitle": "New Guy In Town III",
+  "category": "beginner",
+  "lesson": 50,
+  "audioUrl": "/englishpod/englishpod-dialogue-0050.mp3",
+  "kind": "dg",
+  "pdfSha256": "cc1bc4edf6ceee33ec57a3d8786d64ca2428ca2bea6b654de9a1709e55cd1568",
+  "duration": 92.996,
+  "content": "EnglishPod.com\nPlease make yourselves at home.\nLet me take your coats.\nDinner's almost ready.\nI hope you brought your appetite.\nYour house is lovely, Armand.\nVery interesting decor.\nVery gothic.\nI think it's amazing.\nOh, you have such good taste, Armand.\nI'm thinking of redecorating my house.\nMaybe you could give me a few pointers?\nIt would be my pleasure.\nPlease have a seat.\nCan I offer you a glass of wine?\nWe would love some.\nHere you are, a very special Merlot, brought directly from my home country.\nIt has a unique ingredient, which gives it a pleasant aroma and a superior flavor.\nMmm, it's delicious.\nEllen?\nEllen?\nAre you okay?\nYeah.\nYeah.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0050-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.06,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0050-002",
+      "text": "Please make yourselves at home.",
+      "startSec": 12.08,
+      "endSec": 14.06
+    },
+    {
+      "id": "englishpod-dialogue-0050-003",
+      "text": "Let me take your coats.",
+      "startSec": 14.6,
+      "endSec": 15.94
+    },
+    {
+      "id": "englishpod-dialogue-0050-004",
+      "text": "Dinner's almost ready.",
+      "startSec": 17.18,
+      "endSec": 18.46
+    },
+    {
+      "id": "englishpod-dialogue-0050-005",
+      "text": "I hope you brought your appetite.",
+      "startSec": 18.98,
+      "endSec": 20.34
+    },
+    {
+      "id": "englishpod-dialogue-0050-006",
+      "text": "Your house is lovely, Armand.",
+      "startSec": 21.2,
+      "endSec": 22.74
+    },
+    {
+      "id": "englishpod-dialogue-0050-007",
+      "text": "Very interesting decor.",
+      "startSec": 23.26,
+      "endSec": 24.78
+    },
+    {
+      "id": "englishpod-dialogue-0050-008",
+      "text": "Very gothic.",
+      "startSec": 25.3,
+      "endSec": 26.7
+    },
+    {
+      "id": "englishpod-dialogue-0050-009",
+      "text": "I think it's amazing.",
+      "startSec": 27.36,
+      "endSec": 29.04
+    },
+    {
+      "id": "englishpod-dialogue-0050-010",
+      "text": "Oh, you have such good taste, Armand.",
+      "startSec": 29.04,
+      "endSec": 31.76
+    },
+    {
+      "id": "englishpod-dialogue-0050-011",
+      "text": "I'm thinking of redecorating my house.",
+      "startSec": 32.14,
+      "endSec": 34.04
+    },
+    {
+      "id": "englishpod-dialogue-0050-012",
+      "text": "Maybe you could give me a few pointers?",
+      "startSec": 34.38,
+      "endSec": 36.7
+    },
+    {
+      "id": "englishpod-dialogue-0050-013",
+      "text": "It would be my pleasure.",
+      "startSec": 37.6,
+      "endSec": 38.88
+    },
+    {
+      "id": "englishpod-dialogue-0050-014",
+      "text": "Please have a seat.",
+      "startSec": 39.52,
+      "endSec": 40.54
+    },
+    {
+      "id": "englishpod-dialogue-0050-015",
+      "text": "Can I offer you a glass of wine?",
+      "startSec": 40.98,
+      "endSec": 42.52
+    },
+    {
+      "id": "englishpod-dialogue-0050-016",
+      "text": "We would love some.",
+      "startSec": 42.76,
+      "endSec": 43.82
+    },
+    {
+      "id": "englishpod-dialogue-0050-017",
+      "text": "Here you are, a very special Merlot, brought directly from my home country.",
+      "startSec": 47.16,
+      "endSec": 52.7
+    },
+    {
+      "id": "englishpod-dialogue-0050-018",
+      "text": "It has a unique ingredient, which gives it a pleasant aroma and a superior flavor.",
+      "startSec": 53.24,
+      "endSec": 58.5
+    },
+    {
+      "id": "englishpod-dialogue-0050-019",
+      "text": "Mmm, it's delicious.",
+      "startSec": 59.54,
+      "endSec": 61.98
+    },
+    {
+      "id": "englishpod-dialogue-0050-020",
+      "text": "Ellen?",
+      "startSec": 67.61,
+      "endSec": 68.16
+    },
+    {
+      "id": "englishpod-dialogue-0050-021",
+      "text": "Ellen?",
+      "startSec": 68.64,
+      "endSec": 68.98
+    },
+    {
+      "id": "englishpod-dialogue-0050-022",
+      "text": "Are you okay?",
+      "startSec": 69.76,
+      "endSec": 70.52
+    },
+    {
+      "id": "englishpod-dialogue-0050-023",
+      "text": "Yeah.",
+      "startSec": 72.59,
+      "endSec": 73.14
+    },
+    {
+      "id": "englishpod-dialogue-0050-024",
+      "text": "Yeah.",
+      "startSec": 84.76,
+      "endSec": 85.46
+    }
+  ]
+}

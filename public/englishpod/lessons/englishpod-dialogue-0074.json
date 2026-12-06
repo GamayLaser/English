@@ -1,0 +1,254 @@
+{
+  "id": "englishpod-dialogue-0074",
+  "title": "EnglishPod 074 · What Am I Thinking!",
+  "englishTitle": "What Am I Thinking!",
+  "category": "beginner",
+  "lesson": 74,
+  "audioUrl": "/englishpod/englishpod-dialogue-0074.mp3",
+  "kind": "dg",
+  "pdfSha256": "8afb5531dd5be3c6fa10a323cf2e2125ab03c07879fba4481fdc30b4d8a8367b",
+  "duration": 93.153,
+  "content": "EnglishPod.com\nMiss, your salad.\nMmm, looks good.\nI'm positively famished.\nAnd for you, sir.\nThank you.\nEnjoy.\nThank you.\nI can't believe she's on a date with me.\nI'm so lucky.\nOkay, I must be the luckiest guy in the world.\nI wanna scream at the top of my lungs.\nI'm the luckiest dude in the world.\nOh, shut up.\nDon't be such a dumbass.\nShe's so hot.\nWait, I can't say that.\nGood sexist.\nShe's so hot, she's making me sexist.\nOh my God, I'm such a tool.\nOkay, get it together.\nOh, she's eating salad.\nOh right, I have a salad.\nOh crap, which fork do I use?\nDamn it!\nShe's gonna think I'm a moron.\nWhat the hell are all these forks for?\nWhich one did she use?\nOkay, chill.\nBe cool.\nBe cool.\nJust take a fork.\nEat your salad.\nUm...\nHmm?\nOh, sorry.\nWhat were you saying?\nYou're eating my salad.\nOh, yes.\nIt's delicious.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0074-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.08,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0074-002",
+      "text": "Miss, your salad.",
+      "startSec": 7.6,
+      "endSec": 9.38
+    },
+    {
+      "id": "englishpod-dialogue-0074-003",
+      "text": "Mmm, looks good.",
+      "startSec": 10.34,
+      "endSec": 11.94
+    },
+    {
+      "id": "englishpod-dialogue-0074-004",
+      "text": "I'm positively famished.",
+      "startSec": 12.26,
+      "endSec": 13.7
+    },
+    {
+      "id": "englishpod-dialogue-0074-005",
+      "text": "And for you, sir.",
+      "startSec": 14.0,
+      "endSec": 15.32
+    },
+    {
+      "id": "englishpod-dialogue-0074-006",
+      "text": "Thank you.",
+      "startSec": 16.18,
+      "endSec": 16.7
+    },
+    {
+      "id": "englishpod-dialogue-0074-007",
+      "text": "Enjoy.",
+      "startSec": 17.56,
+      "endSec": 18.32
+    },
+    {
+      "id": "englishpod-dialogue-0074-008",
+      "text": "Thank you.",
+      "startSec": 18.88,
+      "endSec": 19.94
+    },
+    {
+      "id": "englishpod-dialogue-0074-009",
+      "text": "I can't believe she's on a date with me.",
+      "startSec": 23.66,
+      "endSec": 26.14
+    },
+    {
+      "id": "englishpod-dialogue-0074-010",
+      "text": "I'm so lucky.",
+      "startSec": 26.14,
+      "endSec": 26.68
+    },
+    {
+      "id": "englishpod-dialogue-0074-011",
+      "text": "Okay, I must be the luckiest guy in the world.",
+      "startSec": 26.68,
+      "endSec": 29.1
+    },
+    {
+      "id": "englishpod-dialogue-0074-012",
+      "text": "I wanna scream at the top of my lungs.",
+      "startSec": 29.14,
+      "endSec": 30.56
+    },
+    {
+      "id": "englishpod-dialogue-0074-013",
+      "text": "I'm the luckiest dude in the world.",
+      "startSec": 30.62,
+      "endSec": 32.6
+    },
+    {
+      "id": "englishpod-dialogue-0074-014",
+      "text": "Oh, shut up.",
+      "startSec": 32.94,
+      "endSec": 34.18
+    },
+    {
+      "id": "englishpod-dialogue-0074-015",
+      "text": "Don't be such a dumbass.",
+      "startSec": 34.66,
+      "endSec": 35.64
+    },
+    {
+      "id": "englishpod-dialogue-0074-016",
+      "text": "She's so hot.",
+      "startSec": 36.54,
+      "endSec": 37.64
+    },
+    {
+      "id": "englishpod-dialogue-0074-017",
+      "text": "Wait, I can't say that.",
+      "startSec": 38.02,
+      "endSec": 38.88
+    },
+    {
+      "id": "englishpod-dialogue-0074-018",
+      "text": "Good sexist.",
+      "startSec": 39.72,
+      "endSec": 40.52
+    },
+    {
+      "id": "englishpod-dialogue-0074-019",
+      "text": "She's so hot, she's making me sexist.",
+      "startSec": 41.26,
+      "endSec": 43.21
+    },
+    {
+      "id": "englishpod-dialogue-0074-020",
+      "text": "Oh my God, I'm such a tool.",
+      "startSec": 43.21,
+      "endSec": 45.32
+    },
+    {
+      "id": "englishpod-dialogue-0074-021",
+      "text": "Okay, get it together.",
+      "startSec": 45.78,
+      "endSec": 46.64
+    },
+    {
+      "id": "englishpod-dialogue-0074-022",
+      "text": "Oh, she's eating salad.",
+      "startSec": 47.6,
+      "endSec": 48.6
+    },
+    {
+      "id": "englishpod-dialogue-0074-023",
+      "text": "Oh right, I have a salad.",
+      "startSec": 49.24,
+      "endSec": 50.64
+    },
+    {
+      "id": "englishpod-dialogue-0074-024",
+      "text": "Oh crap, which fork do I use?",
+      "startSec": 51.76,
+      "endSec": 53.34
+    },
+    {
+      "id": "englishpod-dialogue-0074-025",
+      "text": "Damn it!",
+      "startSec": 53.34,
+      "endSec": 54.24
+    },
+    {
+      "id": "englishpod-dialogue-0074-026",
+      "text": "She's gonna think I'm a moron.",
+      "startSec": 54.74,
+      "endSec": 56.2
+    },
+    {
+      "id": "englishpod-dialogue-0074-027",
+      "text": "What the hell are all these forks for?",
+      "startSec": 56.54,
+      "endSec": 57.88
+    },
+    {
+      "id": "englishpod-dialogue-0074-028",
+      "text": "Which one did she use?",
+      "startSec": 58.4,
+      "endSec": 59.6
+    },
+    {
+      "id": "englishpod-dialogue-0074-029",
+      "text": "Okay, chill.",
+      "startSec": 60.04,
+      "endSec": 60.52
+    },
+    {
+      "id": "englishpod-dialogue-0074-030",
+      "text": "Be cool.",
+      "startSec": 61.14,
+      "endSec": 61.54
+    },
+    {
+      "id": "englishpod-dialogue-0074-031",
+      "text": "Be cool.",
+      "startSec": 61.78,
+      "endSec": 62.14
+    },
+    {
+      "id": "englishpod-dialogue-0074-032",
+      "text": "Just take a fork.",
+      "startSec": 62.58,
+      "endSec": 63.54
+    },
+    {
+      "id": "englishpod-dialogue-0074-033",
+      "text": "Eat your salad.",
+      "startSec": 64.52,
+      "endSec": 65.64
+    },
+    {
+      "id": "englishpod-dialogue-0074-034",
+      "text": "Um...",
+      "startSec": 70.22,
+      "endSec": 70.74
+    },
+    {
+      "id": "englishpod-dialogue-0074-035",
+      "text": "Hmm?",
+      "startSec": 70.74,
+      "endSec": 71.0
+    },
+    {
+      "id": "englishpod-dialogue-0074-036",
+      "text": "Oh, sorry.",
+      "startSec": 72.18,
+      "endSec": 73.1
+    },
+    {
+      "id": "englishpod-dialogue-0074-037",
+      "text": "What were you saying?",
+      "startSec": 73.36,
+      "endSec": 74.02
+    },
+    {
+      "id": "englishpod-dialogue-0074-038",
+      "text": "You're eating my salad.",
+      "startSec": 74.68,
+      "endSec": 75.84
+    },
+    {
+      "id": "englishpod-dialogue-0074-039",
+      "text": "Oh, yes.",
+      "startSec": 76.42,
+      "endSec": 77.38
+    },
+    {
+      "id": "englishpod-dialogue-0074-040",
+      "text": "It's delicious.",
+      "startSec": 77.74,
+      "endSec": 78.42
+    }
+  ]
+}

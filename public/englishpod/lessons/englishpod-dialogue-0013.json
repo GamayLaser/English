@@ -1,0 +1,140 @@
+{
+  "id": "englishpod-dialogue-0013",
+  "title": "EnglishPod 013 · Out Of Control Spending",
+  "englishTitle": "Out Of Control Spending",
+  "category": "beginner",
+  "lesson": 13,
+  "audioUrl": "/englishpod/englishpod-dialogue-0013.mp3",
+  "kind": "dg",
+  "pdfSha256": "02161a936fb8e399a2c7e6d38a10ff5c40540a83dc4c372248aac4f31793b0d2",
+  "duration": 60.839,
+  "content": "EnglishPod.com Okay, so now the last point on our agenda.\nJill, let's go over the profit and loss statement.\nGreat.\nWell, the main issue here, as you can see, is that our expenses are through the roof.\nLet's see.\nThese numbers are off the charts.\nWhat's going on here?\nWell, um, sir, the company expenditures on entertainment and travel are out of control.\nLook at these bills, for example.\nJust this month, we've paid over $20,000 for hotel charges.\nOkay, thank you.\nI'll look into it.\nThe list goes on and on.\nHere, this is a bill for $5,000 for spa treatments.\nThank you.\nThat will be all.\nI'll take care of it.\nLook at this one, sir.\n$8,000 were expensed in one night at a place called Wild Thing.\nOkay, I get it.\nThank you for your very thorough analysis.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0013-001",
+      "text": "EnglishPod.com Okay, so now the last point on our agenda.",
+      "startSec": 1.3,
+      "endSec": 8.24
+    },
+    {
+      "id": "englishpod-dialogue-0013-002",
+      "text": "Jill, let's go over the profit and loss statement.",
+      "startSec": 8.54,
+      "endSec": 10.58
+    },
+    {
+      "id": "englishpod-dialogue-0013-003",
+      "text": "Great.",
+      "startSec": 11.3,
+      "endSec": 11.94
+    },
+    {
+      "id": "englishpod-dialogue-0013-004",
+      "text": "Well, the main issue here, as you can see, is that our expenses are through the roof.",
+      "startSec": 12.4,
+      "endSec": 17.24
+    },
+    {
+      "id": "englishpod-dialogue-0013-005",
+      "text": "Let's see.",
+      "startSec": 17.54,
+      "endSec": 18.22
+    },
+    {
+      "id": "englishpod-dialogue-0013-006",
+      "text": "These numbers are off the charts.",
+      "startSec": 18.74,
+      "endSec": 20.4
+    },
+    {
+      "id": "englishpod-dialogue-0013-007",
+      "text": "What's going on here?",
+      "startSec": 20.44,
+      "endSec": 21.28
+    },
+    {
+      "id": "englishpod-dialogue-0013-008",
+      "text": "Well, um, sir, the company expenditures on entertainment and travel are out of control.",
+      "startSec": 21.98,
+      "endSec": 27.84
+    },
+    {
+      "id": "englishpod-dialogue-0013-009",
+      "text": "Look at these bills, for example.",
+      "startSec": 27.84,
+      "endSec": 29.68
+    },
+    {
+      "id": "englishpod-dialogue-0013-010",
+      "text": "Just this month, we've paid over $20,000 for hotel charges.",
+      "startSec": 30.06,
+      "endSec": 34.44
+    },
+    {
+      "id": "englishpod-dialogue-0013-011",
+      "text": "Okay, thank you.",
+      "startSec": 34.9,
+      "endSec": 35.92
+    },
+    {
+      "id": "englishpod-dialogue-0013-012",
+      "text": "I'll look into it.",
+      "startSec": 35.98,
+      "endSec": 36.74
+    },
+    {
+      "id": "englishpod-dialogue-0013-013",
+      "text": "The list goes on and on.",
+      "startSec": 36.88,
+      "endSec": 38.78
+    },
+    {
+      "id": "englishpod-dialogue-0013-014",
+      "text": "Here, this is a bill for $5,000 for spa treatments.",
+      "startSec": 39.18,
+      "endSec": 42.4
+    },
+    {
+      "id": "englishpod-dialogue-0013-015",
+      "text": "Thank you.",
+      "startSec": 42.54,
+      "endSec": 43.18
+    },
+    {
+      "id": "englishpod-dialogue-0013-016",
+      "text": "That will be all.",
+      "startSec": 43.44,
+      "endSec": 44.36
+    },
+    {
+      "id": "englishpod-dialogue-0013-017",
+      "text": "I'll take care of it.",
+      "startSec": 44.52,
+      "endSec": 45.54
+    },
+    {
+      "id": "englishpod-dialogue-0013-018",
+      "text": "Look at this one, sir.",
+      "startSec": 45.72,
+      "endSec": 46.68
+    },
+    {
+      "id": "englishpod-dialogue-0013-019",
+      "text": "$8,000 were expensed in one night at a place called Wild Thing.",
+      "startSec": 46.92,
+      "endSec": 51.62
+    },
+    {
+      "id": "englishpod-dialogue-0013-020",
+      "text": "Okay, I get it.",
+      "startSec": 51.72,
+      "endSec": 52.78
+    },
+    {
+      "id": "englishpod-dialogue-0013-021",
+      "text": "Thank you for your very thorough analysis.",
+      "startSec": 52.86,
+      "endSec": 55.94
+    }
+  ]
+}

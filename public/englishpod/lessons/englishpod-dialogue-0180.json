@@ -1,0 +1,38 @@
+{
+  "id": "englishpod-dialogue-0180",
+  "title": "EnglishPod 180 · Jingle Bells",
+  "englishTitle": "Jingle Bells",
+  "category": "beginner",
+  "lesson": 180,
+  "audioUrl": "/englishpod/englishpod-dialogue-0180.mp3",
+  "kind": "dg",
+  "pdfSha256": "0f6fa3ab84109d1e6c65fa22c782f91b368ecddc84b34f46090958c897403551",
+  "duration": 35.553,
+  "content": "Horses open sleigh, or the fields we go Laughing all the way, they'll talk about the wind Making spirits bright, what fun it is to ride and sing a sleigh song tonight Jingle\nbells, jingle\nbells, jingle bells,\nJingle Horses open sleigh",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0180-001",
+      "text": "Horses open sleigh, or the fields we go Laughing all the way, they'll talk about the wind Making spirits bright, what fun it is to ride and sing a sleigh song tonight Jingle",
+      "startSec": 3.7,
+      "endSec": 18.94
+    },
+    {
+      "id": "englishpod-dialogue-0180-002",
+      "text": "bells, jingle",
+      "startSec": 20.41,
+      "endSec": 21.41
+    },
+    {
+      "id": "englishpod-dialogue-0180-003",
+      "text": "bells, jingle bells,",
+      "startSec": 28.45,
+      "endSec": 29.87
+    },
+    {
+      "id": "englishpod-dialogue-0180-004",
+      "text": "Jingle Horses open sleigh",
+      "startSec": 33.93,
+      "endSec": 35.47
+    }
+  ]
+}

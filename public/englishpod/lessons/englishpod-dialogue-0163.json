@@ -1,0 +1,110 @@
+{
+  "id": "englishpod-dialogue-0163",
+  "title": "EnglishPod 163 · Social Security",
+  "englishTitle": "Social Security",
+  "category": "beginner",
+  "lesson": 163,
+  "audioUrl": "/englishpod/englishpod-dialogue-0163.mp3",
+  "kind": "dg",
+  "pdfSha256": "26228973293893b0db48c688556523454df289119f357330abc7c5871cfab3b1",
+  "duration": 87.719,
+  "content": "EnglishPod.com Well,\nthat was an interesting documentary.\nFor sure.\nI didn't really understand some of the technical jargon they used in the film when they talked about social security in the US.\nLike what?\nWell, they mentioned how people put away money in something called a 401K.\nYeah, I know it sounds weird, but a 401K is a type of retirement plan that allows employees to save and invest for their own retirement.\nThrough a 401k, you can authorize your employer to deduct a certain amount of money from your paycheck and invest it in the 401k plan.\nEveryone tries to contribute as much as possible so that when you retire, you can rest peacefully on your nest egg.\nThat's interesting and logical, I guess.\nIn my country, we also have to contribute to a government-run retirement fund, but most people don't really trust it, so they just invest in properties or things like that.\nThat seems a bit unstable, don't you think?\nYeah, but corrupt governments in the past have created distrust among banks and financial institutions.\nSo now people prefer to have money hidden in a jar or a piggy bank.\nI've been thinking of doing that lately.\nI don't want some banker to run off with my money.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0163-001",
+      "text": "EnglishPod.com Well,",
+      "startSec": 0.7,
+      "endSec": 3.62
+    },
+    {
+      "id": "englishpod-dialogue-0163-002",
+      "text": "that was an interesting documentary.",
+      "startSec": 8.66,
+      "endSec": 10.12
+    },
+    {
+      "id": "englishpod-dialogue-0163-003",
+      "text": "For sure.",
+      "startSec": 10.36,
+      "endSec": 11.02
+    },
+    {
+      "id": "englishpod-dialogue-0163-004",
+      "text": "I didn't really understand some of the technical jargon they used in the film when they talked about social security in the US.",
+      "startSec": 11.22,
+      "endSec": 17.18
+    },
+    {
+      "id": "englishpod-dialogue-0163-005",
+      "text": "Like what?",
+      "startSec": 17.76,
+      "endSec": 18.4
+    },
+    {
+      "id": "englishpod-dialogue-0163-006",
+      "text": "Well, they mentioned how people put away money in something called a 401K.",
+      "startSec": 19.02,
+      "endSec": 23.88
+    },
+    {
+      "id": "englishpod-dialogue-0163-007",
+      "text": "Yeah, I know it sounds weird, but a 401K is a type of retirement plan that allows employees to save and invest for their own retirement.",
+      "startSec": 24.55,
+      "endSec": 32.05
+    },
+    {
+      "id": "englishpod-dialogue-0163-008",
+      "text": "Through a 401k, you can authorize your employer to deduct a certain amount of money from your paycheck and invest it in the 401k plan.",
+      "startSec": 32.49,
+      "endSec": 40.15
+    },
+    {
+      "id": "englishpod-dialogue-0163-009",
+      "text": "Everyone tries to contribute as much as possible so that when you retire, you can rest peacefully on your nest egg.",
+      "startSec": 40.53,
+      "endSec": 46.61
+    },
+    {
+      "id": "englishpod-dialogue-0163-010",
+      "text": "That's interesting and logical, I guess.",
+      "startSec": 47.05,
+      "endSec": 49.61
+    },
+    {
+      "id": "englishpod-dialogue-0163-011",
+      "text": "In my country, we also have to contribute to a government-run retirement fund, but most people don't really trust it, so they just invest in properties or things like that.",
+      "startSec": 50.29,
+      "endSec": 60.11
+    },
+    {
+      "id": "englishpod-dialogue-0163-012",
+      "text": "That seems a bit unstable, don't you think?",
+      "startSec": 60.3,
+      "endSec": 62.8
+    },
+    {
+      "id": "englishpod-dialogue-0163-013",
+      "text": "Yeah, but corrupt governments in the past have created distrust among banks and financial institutions.",
+      "startSec": 63.54,
+      "endSec": 69.9
+    },
+    {
+      "id": "englishpod-dialogue-0163-014",
+      "text": "So now people prefer to have money hidden in a jar or a piggy bank.",
+      "startSec": 70.32,
+      "endSec": 73.88
+    },
+    {
+      "id": "englishpod-dialogue-0163-015",
+      "text": "I've been thinking of doing that lately.",
+      "startSec": 75.18,
+      "endSec": 77.32
+    },
+    {
+      "id": "englishpod-dialogue-0163-016",
+      "text": "I don't want some banker to run off with my money.",
+      "startSec": 77.68,
+      "endSec": 80.06
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "englishpod-dialogue-0088",
+  "title": "EnglishPod 088 · Will Y ou Be My Girlfriend?",
+  "englishTitle": "Will Y ou Be My Girlfriend?",
+  "category": "beginner",
+  "lesson": 88,
+  "audioUrl": "/englishpod/englishpod-dialogue-0088.mp3",
+  "kind": "dg",
+  "pdfSha256": "7f3d55c2427756eb3c56d8c523cf77f591ce8d68f644dabc5261194f16844765",
+  "duration": 62.041,
+  "content": "EnglishPod.com\nHey, you're early.\nWhere is everyone?\nWell, I told them not to come.\nI made a reservation just for the two of us.\nI thought we could have a quiet evening all to ourselves.\nOh, why?\nJennifer,\nthere's something I want to ask you.\nSure.\nWhat is it?\nHmm, okay, here's the thing.\nI've always seen you as more than just a friend, and I can't take it anymore.\nI know you better than anyone.\nI know the pros and cons of your personality.\nI even know what side of the bed is yours.\nI think we would be great together, don't you?\nAre you serious?\nWe've been friends for years.\nWe can't just change that overnight.\nI know.\nI never had the guts to tell you.\nUntil today.\nSo what do you say?\nAre you willing to give me a shot?\nAh.\nAh.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0088-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.6,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0088-002",
+      "text": "Hey, you're early.",
+      "startSec": 10.12,
+      "endSec": 11.32
+    },
+    {
+      "id": "englishpod-dialogue-0088-003",
+      "text": "Where is everyone?",
+      "startSec": 11.78,
+      "endSec": 12.58
+    },
+    {
+      "id": "englishpod-dialogue-0088-004",
+      "text": "Well, I told them not to come.",
+      "startSec": 12.98,
+      "endSec": 14.6
+    },
+    {
+      "id": "englishpod-dialogue-0088-005",
+      "text": "I made a reservation just for the two of us.",
+      "startSec": 14.98,
+      "endSec": 16.82
+    },
+    {
+      "id": "englishpod-dialogue-0088-006",
+      "text": "I thought we could have a quiet evening all to ourselves.",
+      "startSec": 16.96,
+      "endSec": 19.08
+    },
+    {
+      "id": "englishpod-dialogue-0088-007",
+      "text": "Oh, why?",
+      "startSec": 19.84,
+      "endSec": 20.72
+    },
+    {
+      "id": "englishpod-dialogue-0088-008",
+      "text": "Jennifer,",
+      "startSec": 22.22,
+      "endSec": 22.7
+    },
+    {
+      "id": "englishpod-dialogue-0088-009",
+      "text": "there's something I want to ask you.",
+      "startSec": 23.46,
+      "endSec": 24.88
+    },
+    {
+      "id": "englishpod-dialogue-0088-010",
+      "text": "Sure.",
+      "startSec": 25.18,
+      "endSec": 25.56
+    },
+    {
+      "id": "englishpod-dialogue-0088-011",
+      "text": "What is it?",
+      "startSec": 25.78,
+      "endSec": 26.36
+    },
+    {
+      "id": "englishpod-dialogue-0088-012",
+      "text": "Hmm, okay, here's the thing.",
+      "startSec": 26.36,
+      "endSec": 28.4
+    },
+    {
+      "id": "englishpod-dialogue-0088-013",
+      "text": "I've always seen you as more than just a friend, and I can't take it anymore.",
+      "startSec": 29.18,
+      "endSec": 32.72
+    },
+    {
+      "id": "englishpod-dialogue-0088-014",
+      "text": "I know you better than anyone.",
+      "startSec": 33.18,
+      "endSec": 34.56
+    },
+    {
+      "id": "englishpod-dialogue-0088-015",
+      "text": "I know the pros and cons of your personality.",
+      "startSec": 34.94,
+      "endSec": 36.84
+    },
+    {
+      "id": "englishpod-dialogue-0088-016",
+      "text": "I even know what side of the bed is yours.",
+      "startSec": 37.5,
+      "endSec": 39.1
+    },
+    {
+      "id": "englishpod-dialogue-0088-017",
+      "text": "I think we would be great together, don't you?",
+      "startSec": 39.66,
+      "endSec": 41.7
+    },
+    {
+      "id": "englishpod-dialogue-0088-018",
+      "text": "Are you serious?",
+      "startSec": 42.38,
+      "endSec": 43.54
+    },
+    {
+      "id": "englishpod-dialogue-0088-019",
+      "text": "We've been friends for years.",
+      "startSec": 43.92,
+      "endSec": 45.16
+    },
+    {
+      "id": "englishpod-dialogue-0088-020",
+      "text": "We can't just change that overnight.",
+      "startSec": 45.6,
+      "endSec": 47.06
+    },
+    {
+      "id": "englishpod-dialogue-0088-021",
+      "text": "I know.",
+      "startSec": 47.44,
+      "endSec": 47.84
+    },
+    {
+      "id": "englishpod-dialogue-0088-022",
+      "text": "I never had the guts to tell you.",
+      "startSec": 48.68,
+      "endSec": 50.66
+    },
+    {
+      "id": "englishpod-dialogue-0088-023",
+      "text": "Until today.",
+      "startSec": 51.02,
+      "endSec": 51.9
+    },
+    {
+      "id": "englishpod-dialogue-0088-024",
+      "text": "So what do you say?",
+      "startSec": 52.68,
+      "endSec": 53.48
+    },
+    {
+      "id": "englishpod-dialogue-0088-025",
+      "text": "Are you willing to give me a shot?",
+      "startSec": 53.84,
+      "endSec": 55.02
+    },
+    {
+      "id": "englishpod-dialogue-0088-026",
+      "text": "Ah.",
+      "startSec": 55.02,
+      "endSec": 55.72
+    },
+    {
+      "id": "englishpod-dialogue-0088-027",
+      "text": "Ah.",
+      "startSec": 56.12,
+      "endSec": 56.74
+    }
+  ]
+}

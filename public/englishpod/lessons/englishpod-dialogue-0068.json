@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0068",
+  "title": "EnglishPod 068 · Groundbreaking Research",
+  "englishTitle": "Groundbreaking Research",
+  "category": "beginner",
+  "lesson": 68,
+  "audioUrl": "/englishpod/englishpod-dialogue-0068.mp3",
+  "kind": "dg",
+  "pdfSha256": "bd41ead7161c262f2ff1eb283b115ada24dde28abd6d2823724a51a54e4e7549",
+  "duration": 60.369,
+  "content": "We've been over this a thousand times, the data is irrefutable.\nLook, we've done extensive research, built studies and read the literature, and there is conclusive evidence to support my theory.\nHorowitz, I beg to differ.\nEven in your most recent study, the investigative approach was flawed.\nYou know as well as I do, the collection of data was not systematic, and there's a large margin of error.\nTo draw a definitive conclusion based on that data would be misleading.\nThat is preposterous!\nYou are trying to single-handedly solve one of the world's greatest mysteries, and yet you're oblivious to the fact that you're wrong!\nI am not wrong!\nThe chicken came first!\nNo!\nThe egg came first!\nThe chicken!\nEgg!\nThe chicken!\nThe egg!\nThe chicken.\nThe egg!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0068-001",
+      "text": "We've been over this a thousand times, the data is irrefutable.",
+      "startSec": 6.44,
+      "endSec": 10.58
+    },
+    {
+      "id": "englishpod-dialogue-0068-002",
+      "text": "Look, we've done extensive research, built studies and read the literature, and there is conclusive evidence to support my theory.",
+      "startSec": 10.88,
+      "endSec": 18.1
+    },
+    {
+      "id": "englishpod-dialogue-0068-003",
+      "text": "Horowitz, I beg to differ.",
+      "startSec": 18.14,
+      "endSec": 21.06
+    },
+    {
+      "id": "englishpod-dialogue-0068-004",
+      "text": "Even in your most recent study, the investigative approach was flawed.",
+      "startSec": 21.62,
+      "endSec": 25.4
+    },
+    {
+      "id": "englishpod-dialogue-0068-005",
+      "text": "You know as well as I do, the collection of data was not systematic, and there's a large margin of error.",
+      "startSec": 26.1,
+      "endSec": 31.47
+    },
+    {
+      "id": "englishpod-dialogue-0068-006",
+      "text": "To draw a definitive conclusion based on that data would be misleading.",
+      "startSec": 31.47,
+      "endSec": 34.96
+    },
+    {
+      "id": "englishpod-dialogue-0068-007",
+      "text": "That is preposterous!",
+      "startSec": 35.5,
+      "endSec": 36.98
+    },
+    {
+      "id": "englishpod-dialogue-0068-008",
+      "text": "You are trying to single-handedly solve one of the world's greatest mysteries, and yet you're oblivious to the fact that you're wrong!",
+      "startSec": 37.44,
+      "endSec": 43.96
+    },
+    {
+      "id": "englishpod-dialogue-0068-009",
+      "text": "I am not wrong!",
+      "startSec": 44.26,
+      "endSec": 45.52
+    },
+    {
+      "id": "englishpod-dialogue-0068-010",
+      "text": "The chicken came first!",
+      "startSec": 45.52,
+      "endSec": 47.2
+    },
+    {
+      "id": "englishpod-dialogue-0068-011",
+      "text": "No!",
+      "startSec": 47.2,
+      "endSec": 47.56
+    },
+    {
+      "id": "englishpod-dialogue-0068-012",
+      "text": "The egg came first!",
+      "startSec": 47.7,
+      "endSec": 49.12
+    },
+    {
+      "id": "englishpod-dialogue-0068-013",
+      "text": "The chicken!",
+      "startSec": 49.54,
+      "endSec": 50.2
+    },
+    {
+      "id": "englishpod-dialogue-0068-014",
+      "text": "Egg!",
+      "startSec": 50.58,
+      "endSec": 50.9
+    },
+    {
+      "id": "englishpod-dialogue-0068-015",
+      "text": "The chicken!",
+      "startSec": 50.96,
+      "endSec": 51.43
+    },
+    {
+      "id": "englishpod-dialogue-0068-016",
+      "text": "The egg!",
+      "startSec": 51.43,
+      "endSec": 52.22
+    },
+    {
+      "id": "englishpod-dialogue-0068-017",
+      "text": "The chicken.",
+      "startSec": 52.55,
+      "endSec": 53.03
+    },
+    {
+      "id": "englishpod-dialogue-0068-018",
+      "text": "The egg!",
+      "startSec": 53.16,
+      "endSec": 54.14
+    }
+  ]
+}

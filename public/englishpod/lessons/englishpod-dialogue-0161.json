@@ -1,0 +1,164 @@
+{
+  "id": "englishpod-dialogue-0161",
+  "title": "EnglishPod 161 · Computer Games",
+  "englishTitle": "Computer Games",
+  "category": "beginner",
+  "lesson": 161,
+  "audioUrl": "/englishpod/englishpod-dialogue-0161.mp3",
+  "kind": "dg",
+  "pdfSha256": "e88648f00073629f973c8df291811a413a4f247e89debfd65c8663d334235a46",
+  "duration": 67.736,
+  "content": "EnglishPod.com\nMark, where have you been?\nI've been calling you all morning.\nI've been playing computer games.\nWhat?\nSo you blew me off yesterday and today over a stupid video game.\nWhat game is so important that you have no time for me anymore?\nWhat are you playing?\nIt's called Counter Strike.\nIt's a first-person shooter game.\nIt's awesome!\nIt's a multiplayer game where you can go online and compete against players from all over the world.\nYou've been wasting your time on this.\nI can't believe it.\nIt doesn't even look fun or challenging.\nMy laptop is on my bed.\nIf you think it's so easy then get online and try to beat me.\nFine!\nDamn it!\nHow are you killing me with a single shot?\nIt's not fair!\nI don't want to play anymore!\nLet's go get something to eat.\nCan you bring me something?\nI'm totally hooked on this game.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0161-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.58
+    },
+    {
+      "id": "englishpod-dialogue-0161-002",
+      "text": "Mark, where have you been?",
+      "startSec": 4.82,
+      "endSec": 8.74
+    },
+    {
+      "id": "englishpod-dialogue-0161-003",
+      "text": "I've been calling you all morning.",
+      "startSec": 8.74,
+      "endSec": 10.3
+    },
+    {
+      "id": "englishpod-dialogue-0161-004",
+      "text": "I've been playing computer games.",
+      "startSec": 10.62,
+      "endSec": 12.3
+    },
+    {
+      "id": "englishpod-dialogue-0161-005",
+      "text": "What?",
+      "startSec": 12.4,
+      "endSec": 12.84
+    },
+    {
+      "id": "englishpod-dialogue-0161-006",
+      "text": "So you blew me off yesterday and today over a stupid video game.",
+      "startSec": 13.0,
+      "endSec": 16.36
+    },
+    {
+      "id": "englishpod-dialogue-0161-007",
+      "text": "What game is so important that you have no time for me anymore?",
+      "startSec": 16.58,
+      "endSec": 19.4
+    },
+    {
+      "id": "englishpod-dialogue-0161-008",
+      "text": "What are you playing?",
+      "startSec": 19.56,
+      "endSec": 20.24
+    },
+    {
+      "id": "englishpod-dialogue-0161-009",
+      "text": "It's called Counter Strike.",
+      "startSec": 20.54,
+      "endSec": 21.82
+    },
+    {
+      "id": "englishpod-dialogue-0161-010",
+      "text": "It's a first-person shooter game.",
+      "startSec": 21.86,
+      "endSec": 23.3
+    },
+    {
+      "id": "englishpod-dialogue-0161-011",
+      "text": "It's awesome!",
+      "startSec": 23.3,
+      "endSec": 24.02
+    },
+    {
+      "id": "englishpod-dialogue-0161-012",
+      "text": "It's a multiplayer game where you can go online and compete against players from all over the world.",
+      "startSec": 24.46,
+      "endSec": 28.78
+    },
+    {
+      "id": "englishpod-dialogue-0161-013",
+      "text": "You've been wasting your time on this.",
+      "startSec": 29.2,
+      "endSec": 31.12
+    },
+    {
+      "id": "englishpod-dialogue-0161-014",
+      "text": "I can't believe it.",
+      "startSec": 31.18,
+      "endSec": 32.45
+    },
+    {
+      "id": "englishpod-dialogue-0161-015",
+      "text": "It doesn't even look fun or challenging.",
+      "startSec": 32.45,
+      "endSec": 34.58
+    },
+    {
+      "id": "englishpod-dialogue-0161-016",
+      "text": "My laptop is on my bed.",
+      "startSec": 34.66,
+      "endSec": 36.28
+    },
+    {
+      "id": "englishpod-dialogue-0161-017",
+      "text": "If you think it's so easy then get online and try to beat me.",
+      "startSec": 36.48,
+      "endSec": 39.2
+    },
+    {
+      "id": "englishpod-dialogue-0161-018",
+      "text": "Fine!",
+      "startSec": 39.36,
+      "endSec": 39.88
+    },
+    {
+      "id": "englishpod-dialogue-0161-019",
+      "text": "Damn it!",
+      "startSec": 53.27,
+      "endSec": 54.01
+    },
+    {
+      "id": "englishpod-dialogue-0161-020",
+      "text": "How are you killing me with a single shot?",
+      "startSec": 54.13,
+      "endSec": 56.15
+    },
+    {
+      "id": "englishpod-dialogue-0161-021",
+      "text": "It's not fair!",
+      "startSec": 56.17,
+      "endSec": 56.91
+    },
+    {
+      "id": "englishpod-dialogue-0161-022",
+      "text": "I don't want to play anymore!",
+      "startSec": 57.29,
+      "endSec": 58.47
+    },
+    {
+      "id": "englishpod-dialogue-0161-023",
+      "text": "Let's go get something to eat.",
+      "startSec": 59.2,
+      "endSec": 60.34
+    },
+    {
+      "id": "englishpod-dialogue-0161-024",
+      "text": "Can you bring me something?",
+      "startSec": 60.62,
+      "endSec": 61.8
+    },
+    {
+      "id": "englishpod-dialogue-0161-025",
+      "text": "I'm totally hooked on this game.",
+      "startSec": 62.0,
+      "endSec": 63.58
+    }
+  ]
+}

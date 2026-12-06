@@ -1,0 +1,122 @@
+{
+  "id": "englishpod-dialogue-0133",
+  "title": "EnglishPod 133 · Doing Laundry",
+  "englishTitle": "Doing Laundry",
+  "category": "beginner",
+  "lesson": 133,
+  "audioUrl": "/englishpod/englishpod-dialogue-0133.mp3",
+  "kind": "dg",
+  "pdfSha256": "d4d92feefff9e673b8bc13071efeac49d901f39874e82f27abae8489a2be6a65",
+  "duration": 66.325,
+  "content": "EnglishPod.com.\nOkay, let's go through this one more time.\nI don't want any more ruined or dyed blouses.\nI know, I know.\nOkay, so I have to separate the colors from the whites and put them in this strange looking contraption so-called washing machine.\nRight, you have to turn it on and program it depending on what type of clothes you're washing.\nFor example, for delicates you should set a shorter washing cycle.\nAlso, be sure to use fabric softener and this detergent when washing.\nSo complicated!\nOkay, what about this red wine stain?\nHow do I get it out?\nSince this is a white t-shirt, you can just pour a little bit of bleach on it and it will do the trick.\nCool.\nThen I can just throw everything in the dryer for an hour and it's all set, right?\nNo!\nSince you're washing delicates and cotton, you should set the dryer to medium heat and for 20 minutes.\nYou know what?\nI'll just have everything dry cleaned.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0133-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0133-002",
+      "text": "Okay, let's go through this one more time.",
+      "startSec": 6.43,
+      "endSec": 9.73
+    },
+    {
+      "id": "englishpod-dialogue-0133-003",
+      "text": "I don't want any more ruined or dyed blouses.",
+      "startSec": 9.97,
+      "endSec": 13.21
+    },
+    {
+      "id": "englishpod-dialogue-0133-004",
+      "text": "I know, I know.",
+      "startSec": 13.57,
+      "endSec": 14.53
+    },
+    {
+      "id": "englishpod-dialogue-0133-005",
+      "text": "Okay, so I have to separate the colors from the whites and put them in this strange looking contraption so-called washing machine.",
+      "startSec": 14.91,
+      "endSec": 22.81
+    },
+    {
+      "id": "englishpod-dialogue-0133-006",
+      "text": "Right, you have to turn it on and program it depending on what type of clothes you're washing.",
+      "startSec": 23.13,
+      "endSec": 27.55
+    },
+    {
+      "id": "englishpod-dialogue-0133-007",
+      "text": "For example, for delicates you should set a shorter washing cycle.",
+      "startSec": 27.69,
+      "endSec": 31.21
+    },
+    {
+      "id": "englishpod-dialogue-0133-008",
+      "text": "Also, be sure to use fabric softener and this detergent when washing.",
+      "startSec": 31.4,
+      "endSec": 34.72
+    },
+    {
+      "id": "englishpod-dialogue-0133-009",
+      "text": "So complicated!",
+      "startSec": 34.94,
+      "endSec": 36.18
+    },
+    {
+      "id": "englishpod-dialogue-0133-010",
+      "text": "Okay, what about this red wine stain?",
+      "startSec": 36.76,
+      "endSec": 39.02
+    },
+    {
+      "id": "englishpod-dialogue-0133-011",
+      "text": "How do I get it out?",
+      "startSec": 39.4,
+      "endSec": 40.46
+    },
+    {
+      "id": "englishpod-dialogue-0133-012",
+      "text": "Since this is a white t-shirt, you can just pour a little bit of bleach on it and it will do the trick.",
+      "startSec": 40.9,
+      "endSec": 45.74
+    },
+    {
+      "id": "englishpod-dialogue-0133-013",
+      "text": "Cool.",
+      "startSec": 46.04,
+      "endSec": 46.5
+    },
+    {
+      "id": "englishpod-dialogue-0133-014",
+      "text": "Then I can just throw everything in the dryer for an hour and it's all set, right?",
+      "startSec": 46.86,
+      "endSec": 50.04
+    },
+    {
+      "id": "englishpod-dialogue-0133-015",
+      "text": "No!",
+      "startSec": 50.36,
+      "endSec": 50.84
+    },
+    {
+      "id": "englishpod-dialogue-0133-016",
+      "text": "Since you're washing delicates and cotton, you should set the dryer to medium heat and for 20 minutes.",
+      "startSec": 51.38,
+      "endSec": 56.52
+    },
+    {
+      "id": "englishpod-dialogue-0133-017",
+      "text": "You know what?",
+      "startSec": 56.96,
+      "endSec": 57.72
+    },
+    {
+      "id": "englishpod-dialogue-0133-018",
+      "text": "I'll just have everything dry cleaned.",
+      "startSec": 58.12,
+      "endSec": 59.7
+    }
+  ]
+}

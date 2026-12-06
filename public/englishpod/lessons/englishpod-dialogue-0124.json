@@ -1,0 +1,170 @@
+{
+  "id": "englishpod-dialogue-0124",
+  "title": "EnglishPod 124 · Tools",
+  "englishTitle": "Tools",
+  "category": "beginner",
+  "lesson": 124,
+  "audioUrl": "/englishpod/englishpod-dialogue-0124.mp3",
+  "kind": "dg",
+  "pdfSha256": "54be2ce90cc54e0db28aa6dd985fac30d8c9a82b46cfdc659e684a53f0cb1f5f",
+  "duration": 108.878,
+  "content": "All right, ladies and gentlemen, we've been hired to build a deck on this here house and turn this boring and drab lawn into a backyard oasis.\nThere is one catch though, we've only got one day to finish this, so I'm going to need everyone to give 110% today.\nIt's going to be tough, but we've got a great team here and I know that together we can tackle this project.\nThat being said, let's get to work!\nThat's right.\nNow remember, we've been over the plans, but we really need to make sure that everything is up to code.\nThe home inspectors here are pretty thorough, so please make sure you follow the plans exactly.\nAnd remember, the Carpenters rule of thumb, measure twice, cut once.\nOkay guys, let's get at it!\nBob, pass me that hammer!\nThe nails won't go in.\nThe wood is too hard.\nI think I'm going to need the nail gun.\nThat did it.\nHey, do me a favor and help me cut this 2x4 will ya?\nPass me that circle saw and grab hold at the end of the board.\nNow help me drill some holes in it so we can place the bolts.\nI think you should sand the edges.\nLook at all these splinters.\nSomeone could get hurt.\nJeez, you gotta take pride in your work.\nYeah, you're right.\nPass me the sander and I'll take care of it.\nJulia, get over here with that level measuring tape and that box of screws.\nOh no!\nLook out below!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0124-001",
+      "text": "All right, ladies and gentlemen, we've been hired to build a deck on this here house and turn this boring and drab lawn into a backyard oasis.",
+      "startSec": 6.48,
+      "endSec": 14.52
+    },
+    {
+      "id": "englishpod-dialogue-0124-002",
+      "text": "There is one catch though, we've only got one day to finish this, so I'm going to need everyone to give 110% today.",
+      "startSec": 15.1,
+      "endSec": 22.06
+    },
+    {
+      "id": "englishpod-dialogue-0124-003",
+      "text": "It's going to be tough, but we've got a great team here and I know that together we can tackle this project.",
+      "startSec": 22.34,
+      "endSec": 27.6
+    },
+    {
+      "id": "englishpod-dialogue-0124-004",
+      "text": "That being said, let's get to work!",
+      "startSec": 27.6,
+      "endSec": 29.82
+    },
+    {
+      "id": "englishpod-dialogue-0124-005",
+      "text": "That's right.",
+      "startSec": 30.62,
+      "endSec": 31.02
+    },
+    {
+      "id": "englishpod-dialogue-0124-006",
+      "text": "Now remember, we've been over the plans, but we really need to make sure that everything is up to code.",
+      "startSec": 31.44,
+      "endSec": 36.36
+    },
+    {
+      "id": "englishpod-dialogue-0124-007",
+      "text": "The home inspectors here are pretty thorough, so please make sure you follow the plans exactly.",
+      "startSec": 36.76,
+      "endSec": 41.64
+    },
+    {
+      "id": "englishpod-dialogue-0124-008",
+      "text": "And remember, the Carpenters rule of thumb, measure twice, cut once.",
+      "startSec": 42.2,
+      "endSec": 45.84
+    },
+    {
+      "id": "englishpod-dialogue-0124-009",
+      "text": "Okay guys, let's get at it!",
+      "startSec": 46.64,
+      "endSec": 48.3
+    },
+    {
+      "id": "englishpod-dialogue-0124-010",
+      "text": "Bob, pass me that hammer!",
+      "startSec": 48.84,
+      "endSec": 50.0
+    },
+    {
+      "id": "englishpod-dialogue-0124-011",
+      "text": "The nails won't go in.",
+      "startSec": 54.9,
+      "endSec": 56.32
+    },
+    {
+      "id": "englishpod-dialogue-0124-012",
+      "text": "The wood is too hard.",
+      "startSec": 56.72,
+      "endSec": 57.5
+    },
+    {
+      "id": "englishpod-dialogue-0124-013",
+      "text": "I think I'm going to need the nail gun.",
+      "startSec": 58.0,
+      "endSec": 59.74
+    },
+    {
+      "id": "englishpod-dialogue-0124-014",
+      "text": "That did it.",
+      "startSec": 64.54,
+      "endSec": 65.36
+    },
+    {
+      "id": "englishpod-dialogue-0124-015",
+      "text": "Hey, do me a favor and help me cut this 2x4 will ya?",
+      "startSec": 66.3,
+      "endSec": 69.7
+    },
+    {
+      "id": "englishpod-dialogue-0124-016",
+      "text": "Pass me that circle saw and grab hold at the end of the board.",
+      "startSec": 70.28,
+      "endSec": 73.98
+    },
+    {
+      "id": "englishpod-dialogue-0124-017",
+      "text": "Now help me drill some holes in it so we can place the bolts.",
+      "startSec": 74.78,
+      "endSec": 77.82
+    },
+    {
+      "id": "englishpod-dialogue-0124-018",
+      "text": "I think you should sand the edges.",
+      "startSec": 81.3,
+      "endSec": 83.34
+    },
+    {
+      "id": "englishpod-dialogue-0124-019",
+      "text": "Look at all these splinters.",
+      "startSec": 83.76,
+      "endSec": 84.94
+    },
+    {
+      "id": "englishpod-dialogue-0124-020",
+      "text": "Someone could get hurt.",
+      "startSec": 85.48,
+      "endSec": 86.4
+    },
+    {
+      "id": "englishpod-dialogue-0124-021",
+      "text": "Jeez, you gotta take pride in your work.",
+      "startSec": 87.1,
+      "endSec": 89.84
+    },
+    {
+      "id": "englishpod-dialogue-0124-022",
+      "text": "Yeah, you're right.",
+      "startSec": 90.32,
+      "endSec": 91.1
+    },
+    {
+      "id": "englishpod-dialogue-0124-023",
+      "text": "Pass me the sander and I'll take care of it.",
+      "startSec": 91.84,
+      "endSec": 93.88
+    },
+    {
+      "id": "englishpod-dialogue-0124-024",
+      "text": "Julia, get over here with that level measuring tape and that box of screws.",
+      "startSec": 95.74,
+      "endSec": 99.36
+    },
+    {
+      "id": "englishpod-dialogue-0124-025",
+      "text": "Oh no!",
+      "startSec": 99.96,
+      "endSec": 100.7
+    },
+    {
+      "id": "englishpod-dialogue-0124-026",
+      "text": "Look out below!",
+      "startSec": 101.1,
+      "endSec": 102.02
+    }
+  ]
+}

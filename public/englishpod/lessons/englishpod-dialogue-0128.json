@@ -1,0 +1,392 @@
+{
+  "id": "englishpod-dialogue-0128",
+  "title": "EnglishPod 128 · I’m Sorry I Love Y ou X",
+  "englishTitle": "I’m Sorry I Love Y ou X",
+  "category": "beginner",
+  "lesson": 128,
+  "audioUrl": "/englishpod/englishpod-dialogue-0128.mp3",
+  "kind": "dg",
+  "pdfSha256": "1854fbd278dc15277825bfd7352161dc022e115f50a267c89372c1fdece01fb6",
+  "duration": 170.083,
+  "content": "Stephen, good to see you brother.\nHow are you?\nHow was your trip?\nIt was fine.\nI've been better, but it's great to be home.\nI've missed you all.\nHow's mom?\nShe's great.\nAll she ever does is talk about you or little boy that went to the United States.\nYou're her pride and joy.\nYou know that, right?\nCan't wait to see her.\nYou?\nWhat's new with you?\nWell, Nisha and I are expecting you'll have another nephew or niece soon.\nThat's great.\nWow!\nCongrats!\nYou two are great together, you know.\nYou have such a beautiful family.\nI hope that one day I can have that.\nOf course, man.\nCome on.\nI mean everything was said here for you to marry Shalini.\nYou know, she's still pining up to you.\nI don't think she'll ever get over you.\nWhat are you talking about?\nI hardly knew her.\nHow could she be in love with me?\nI can go through with it even though she's a great woman.\nNo, I left my heart in the United States.\nI just hope Veronica is happy.\nGet over it.\nYou're home now.\nEveryone here thinks so highly of you.\nThey'll be girls throwing themselves at you.\nYou can marry anyone you want.\nI don't want to marry anyone.\nI want to marry her.\nDon't you understand?\nAnd?\nYou are incorrigible!\nSteven!\nMy baby!\nHow are you?\nI miss you so much!\nHey mom, great to see you!\nYou look so thin!\nDidn't those Americans feed you?\nCome, come, let's have some time!\nBy the way, there is a girl here waiting for you!\nHi Steven.\nVeronica, how did you get here?\nHow do you know where I live?\nI waited for you at the airport, but you never showed.\nI also have some little secrets that I haven't told you about, but we can discuss that later.\nI realized that I was just scared, scared of how much I love you and of the commitment that marriage requires.\nI'm here now.\nNow there's something I want to ask you.\nStephen,\nwill you marry me?\nI now declare you husband and wife.\nYou may kiss the bride.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0128-001",
+      "text": "Stephen, good to see you brother.",
+      "startSec": 16.06,
+      "endSec": 17.42
+    },
+    {
+      "id": "englishpod-dialogue-0128-002",
+      "text": "How are you?",
+      "startSec": 17.66,
+      "endSec": 18.14
+    },
+    {
+      "id": "englishpod-dialogue-0128-003",
+      "text": "How was your trip?",
+      "startSec": 18.44,
+      "endSec": 19.12
+    },
+    {
+      "id": "englishpod-dialogue-0128-004",
+      "text": "It was fine.",
+      "startSec": 19.58,
+      "endSec": 20.24
+    },
+    {
+      "id": "englishpod-dialogue-0128-005",
+      "text": "I've been better, but it's great to be home.",
+      "startSec": 20.6,
+      "endSec": 22.9
+    },
+    {
+      "id": "englishpod-dialogue-0128-006",
+      "text": "I've missed you all.",
+      "startSec": 22.98,
+      "endSec": 23.82
+    },
+    {
+      "id": "englishpod-dialogue-0128-007",
+      "text": "How's mom?",
+      "startSec": 24.18,
+      "endSec": 24.68
+    },
+    {
+      "id": "englishpod-dialogue-0128-008",
+      "text": "She's great.",
+      "startSec": 25.02,
+      "endSec": 25.6
+    },
+    {
+      "id": "englishpod-dialogue-0128-009",
+      "text": "All she ever does is talk about you or little boy that went to the United States.",
+      "startSec": 25.6,
+      "endSec": 30.0
+    },
+    {
+      "id": "englishpod-dialogue-0128-010",
+      "text": "You're her pride and joy.",
+      "startSec": 30.12,
+      "endSec": 31.22
+    },
+    {
+      "id": "englishpod-dialogue-0128-011",
+      "text": "You know that, right?",
+      "startSec": 31.28,
+      "endSec": 32.04
+    },
+    {
+      "id": "englishpod-dialogue-0128-012",
+      "text": "Can't wait to see her.",
+      "startSec": 32.76,
+      "endSec": 33.98
+    },
+    {
+      "id": "englishpod-dialogue-0128-013",
+      "text": "You?",
+      "startSec": 34.36,
+      "endSec": 34.84
+    },
+    {
+      "id": "englishpod-dialogue-0128-014",
+      "text": "What's new with you?",
+      "startSec": 35.02,
+      "endSec": 35.9
+    },
+    {
+      "id": "englishpod-dialogue-0128-015",
+      "text": "Well, Nisha and I are expecting you'll have another nephew or niece soon.",
+      "startSec": 36.66,
+      "endSec": 41.14
+    },
+    {
+      "id": "englishpod-dialogue-0128-016",
+      "text": "That's great.",
+      "startSec": 41.8,
+      "endSec": 42.68
+    },
+    {
+      "id": "englishpod-dialogue-0128-017",
+      "text": "Wow!",
+      "startSec": 42.88,
+      "endSec": 43.32
+    },
+    {
+      "id": "englishpod-dialogue-0128-018",
+      "text": "Congrats!",
+      "startSec": 43.8,
+      "endSec": 44.28
+    },
+    {
+      "id": "englishpod-dialogue-0128-019",
+      "text": "You two are great together, you know.",
+      "startSec": 45.04,
+      "endSec": 46.34
+    },
+    {
+      "id": "englishpod-dialogue-0128-020",
+      "text": "You have such a beautiful family.",
+      "startSec": 46.6,
+      "endSec": 48.0
+    },
+    {
+      "id": "englishpod-dialogue-0128-021",
+      "text": "I hope that one day I can have that.",
+      "startSec": 48.4,
+      "endSec": 50.16
+    },
+    {
+      "id": "englishpod-dialogue-0128-022",
+      "text": "Of course, man.",
+      "startSec": 50.4,
+      "endSec": 51.26
+    },
+    {
+      "id": "englishpod-dialogue-0128-023",
+      "text": "Come on.",
+      "startSec": 51.34,
+      "endSec": 51.88
+    },
+    {
+      "id": "englishpod-dialogue-0128-024",
+      "text": "I mean everything was said here for you to marry Shalini.",
+      "startSec": 52.02,
+      "endSec": 54.8
+    },
+    {
+      "id": "englishpod-dialogue-0128-025",
+      "text": "You know, she's still pining up to you.",
+      "startSec": 54.8,
+      "endSec": 57.04
+    },
+    {
+      "id": "englishpod-dialogue-0128-026",
+      "text": "I don't think she'll ever get over you.",
+      "startSec": 57.28,
+      "endSec": 58.78
+    },
+    {
+      "id": "englishpod-dialogue-0128-027",
+      "text": "What are you talking about?",
+      "startSec": 59.14,
+      "endSec": 60.24
+    },
+    {
+      "id": "englishpod-dialogue-0128-028",
+      "text": "I hardly knew her.",
+      "startSec": 60.44,
+      "endSec": 61.36
+    },
+    {
+      "id": "englishpod-dialogue-0128-029",
+      "text": "How could she be in love with me?",
+      "startSec": 61.54,
+      "endSec": 62.78
+    },
+    {
+      "id": "englishpod-dialogue-0128-030",
+      "text": "I can go through with it even though she's a great woman.",
+      "startSec": 63.16,
+      "endSec": 65.4
+    },
+    {
+      "id": "englishpod-dialogue-0128-031",
+      "text": "No, I left my heart in the United States.",
+      "startSec": 65.74,
+      "endSec": 67.88
+    },
+    {
+      "id": "englishpod-dialogue-0128-032",
+      "text": "I just hope Veronica is happy.",
+      "startSec": 68.72,
+      "endSec": 71.18
+    },
+    {
+      "id": "englishpod-dialogue-0128-033",
+      "text": "Get over it.",
+      "startSec": 71.7,
+      "endSec": 72.64
+    },
+    {
+      "id": "englishpod-dialogue-0128-034",
+      "text": "You're home now.",
+      "startSec": 72.8,
+      "endSec": 73.66
+    },
+    {
+      "id": "englishpod-dialogue-0128-035",
+      "text": "Everyone here thinks so highly of you.",
+      "startSec": 74.06,
+      "endSec": 76.06
+    },
+    {
+      "id": "englishpod-dialogue-0128-036",
+      "text": "They'll be girls throwing themselves at you.",
+      "startSec": 76.48,
+      "endSec": 78.36
+    },
+    {
+      "id": "englishpod-dialogue-0128-037",
+      "text": "You can marry anyone you want.",
+      "startSec": 78.38,
+      "endSec": 79.88
+    },
+    {
+      "id": "englishpod-dialogue-0128-038",
+      "text": "I don't want to marry anyone.",
+      "startSec": 80.12,
+      "endSec": 81.66
+    },
+    {
+      "id": "englishpod-dialogue-0128-039",
+      "text": "I want to marry her.",
+      "startSec": 82.22,
+      "endSec": 83.18
+    },
+    {
+      "id": "englishpod-dialogue-0128-040",
+      "text": "Don't you understand?",
+      "startSec": 83.34,
+      "endSec": 84.22
+    },
+    {
+      "id": "englishpod-dialogue-0128-041",
+      "text": "And?",
+      "startSec": 84.22,
+      "endSec": 84.44
+    },
+    {
+      "id": "englishpod-dialogue-0128-042",
+      "text": "You are incorrigible!",
+      "startSec": 85.04,
+      "endSec": 86.46
+    },
+    {
+      "id": "englishpod-dialogue-0128-043",
+      "text": "Steven!",
+      "startSec": 98.14,
+      "endSec": 98.7
+    },
+    {
+      "id": "englishpod-dialogue-0128-044",
+      "text": "My baby!",
+      "startSec": 99.04,
+      "endSec": 99.74
+    },
+    {
+      "id": "englishpod-dialogue-0128-045",
+      "text": "How are you?",
+      "startSec": 99.9,
+      "endSec": 100.8
+    },
+    {
+      "id": "englishpod-dialogue-0128-046",
+      "text": "I miss you so much!",
+      "startSec": 100.88,
+      "endSec": 102.5
+    },
+    {
+      "id": "englishpod-dialogue-0128-047",
+      "text": "Hey mom, great to see you!",
+      "startSec": 102.5,
+      "endSec": 104.16
+    },
+    {
+      "id": "englishpod-dialogue-0128-048",
+      "text": "You look so thin!",
+      "startSec": 104.18,
+      "endSec": 105.28
+    },
+    {
+      "id": "englishpod-dialogue-0128-049",
+      "text": "Didn't those Americans feed you?",
+      "startSec": 105.66,
+      "endSec": 107.28
+    },
+    {
+      "id": "englishpod-dialogue-0128-050",
+      "text": "Come, come, let's have some time!",
+      "startSec": 107.56,
+      "endSec": 109.58
+    },
+    {
+      "id": "englishpod-dialogue-0128-051",
+      "text": "By the way, there is a girl here waiting for you!",
+      "startSec": 109.82,
+      "endSec": 113.26
+    },
+    {
+      "id": "englishpod-dialogue-0128-052",
+      "text": "Hi Steven.",
+      "startSec": 114.2,
+      "endSec": 115.12
+    },
+    {
+      "id": "englishpod-dialogue-0128-053",
+      "text": "Veronica, how did you get here?",
+      "startSec": 117.2,
+      "endSec": 118.92
+    },
+    {
+      "id": "englishpod-dialogue-0128-054",
+      "text": "How do you know where I live?",
+      "startSec": 119.52,
+      "endSec": 120.82
+    },
+    {
+      "id": "englishpod-dialogue-0128-055",
+      "text": "I waited for you at the airport, but you never showed.",
+      "startSec": 121.4,
+      "endSec": 123.94
+    },
+    {
+      "id": "englishpod-dialogue-0128-056",
+      "text": "I also have some little secrets that I haven't told you about, but we can discuss that later.",
+      "startSec": 124.84,
+      "endSec": 129.88
+    },
+    {
+      "id": "englishpod-dialogue-0128-057",
+      "text": "I realized that I was just scared, scared of how much I love you and of the commitment that marriage requires.",
+      "startSec": 130.68,
+      "endSec": 136.7
+    },
+    {
+      "id": "englishpod-dialogue-0128-058",
+      "text": "I'm here now.",
+      "startSec": 137.2,
+      "endSec": 138.18
+    },
+    {
+      "id": "englishpod-dialogue-0128-059",
+      "text": "Now there's something I want to ask you.",
+      "startSec": 138.54,
+      "endSec": 140.46
+    },
+    {
+      "id": "englishpod-dialogue-0128-060",
+      "text": "Stephen,",
+      "startSec": 140.46,
+      "endSec": 141.52
+    },
+    {
+      "id": "englishpod-dialogue-0128-061",
+      "text": "will you marry me?",
+      "startSec": 142.14,
+      "endSec": 143.32
+    },
+    {
+      "id": "englishpod-dialogue-0128-062",
+      "text": "I now declare you husband and wife.",
+      "startSec": 159.18,
+      "endSec": 162.04
+    },
+    {
+      "id": "englishpod-dialogue-0128-063",
+      "text": "You may kiss the bride.",
+      "startSec": 162.32,
+      "endSec": 163.34
+    }
+  ]
+}

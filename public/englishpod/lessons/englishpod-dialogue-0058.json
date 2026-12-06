@@ -1,0 +1,158 @@
+{
+  "id": "englishpod-dialogue-0058",
+  "title": "EnglishPod 058 · This Is Y our Captain Speaking",
+  "englishTitle": "This Is Y our Captain Speaking",
+  "category": "beginner",
+  "lesson": 58,
+  "audioUrl": "/englishpod/englishpod-dialogue-0058.mp3",
+  "kind": "dg",
+  "pdfSha256": "68cbb38b22d5410c97d6f9e9fadf8e7ed25424bb78b3c137ba69fae8c67b9e15",
+  "duration": 93.649,
+  "content": "EnglishPod.com\nAnd the next thing you know, we're running towards the...\nOh, did you feel that?\nYeah, don't worry about it.\nWe're just going through a bit of turbulence.\nLadies and gentlemen, this is your captain speaking.\nIt looks like we've hit a patch of rough air, so we're going to have a bit of a bumpy ride for the next several minutes.\nThis is why I hate flying.\nAHHHH!\nAt this time, I'd like to remind all our passengers to fasten their seat belts and remain seated until the fasten seat belt sign is turned off.\nPlease ensure that all cabin baggage is carefully stowed under the seat in front of you.\nI'll be back to update you in a minute.\nDid you hear that?\nOh my God!\nBrent!\nDon't worry about it.\nThis is totally normal.\nIt happens all the...\nBOOM!\nUh, ladies and gentlemen, this is your captain again.\nWe've got quite a large patch of rough air ahead of us and so for your safety, we will be suspending in-flight service.\nI would ask all the in-flight crew to return to their seats at this time.\nI would also ask that all our passengers refrain from using the lavatory until the seat belt sign has been switched off.\nWe can expect...",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0058-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.62,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0058-002",
+      "text": "And the next thing you know, we're running towards the...",
+      "startSec": 9.8,
+      "endSec": 13.04
+    },
+    {
+      "id": "englishpod-dialogue-0058-003",
+      "text": "Oh, did you feel that?",
+      "startSec": 14.24,
+      "endSec": 15.7
+    },
+    {
+      "id": "englishpod-dialogue-0058-004",
+      "text": "Yeah, don't worry about it.",
+      "startSec": 16.16,
+      "endSec": 17.26
+    },
+    {
+      "id": "englishpod-dialogue-0058-005",
+      "text": "We're just going through a bit of turbulence.",
+      "startSec": 17.3,
+      "endSec": 18.62
+    },
+    {
+      "id": "englishpod-dialogue-0058-006",
+      "text": "Ladies and gentlemen, this is your captain speaking.",
+      "startSec": 20.0,
+      "endSec": 21.64
+    },
+    {
+      "id": "englishpod-dialogue-0058-007",
+      "text": "It looks like we've hit a patch of rough air, so we're going to have a bit of a bumpy ride for the next several minutes.",
+      "startSec": 21.8,
+      "endSec": 26.86
+    },
+    {
+      "id": "englishpod-dialogue-0058-008",
+      "text": "This is why I hate flying.",
+      "startSec": 26.98,
+      "endSec": 28.86
+    },
+    {
+      "id": "englishpod-dialogue-0058-009",
+      "text": "AHHHH!",
+      "startSec": 28.86,
+      "endSec": 29.5
+    },
+    {
+      "id": "englishpod-dialogue-0058-010",
+      "text": "At this time, I'd like to remind all our passengers to fasten their seat belts and remain seated until the fasten seat belt sign is turned off.",
+      "startSec": 29.54,
+      "endSec": 35.5
+    },
+    {
+      "id": "englishpod-dialogue-0058-011",
+      "text": "Please ensure that all cabin baggage is carefully stowed under the seat in front of you.",
+      "startSec": 35.68,
+      "endSec": 38.66
+    },
+    {
+      "id": "englishpod-dialogue-0058-012",
+      "text": "I'll be back to update you in a minute.",
+      "startSec": 38.66,
+      "endSec": 40.18
+    },
+    {
+      "id": "englishpod-dialogue-0058-013",
+      "text": "Did you hear that?",
+      "startSec": 40.8,
+      "endSec": 42.0
+    },
+    {
+      "id": "englishpod-dialogue-0058-014",
+      "text": "Oh my God!",
+      "startSec": 42.48,
+      "endSec": 43.48
+    },
+    {
+      "id": "englishpod-dialogue-0058-015",
+      "text": "Brent!",
+      "startSec": 43.76,
+      "endSec": 44.08
+    },
+    {
+      "id": "englishpod-dialogue-0058-016",
+      "text": "Don't worry about it.",
+      "startSec": 44.52,
+      "endSec": 45.48
+    },
+    {
+      "id": "englishpod-dialogue-0058-017",
+      "text": "This is totally normal.",
+      "startSec": 45.52,
+      "endSec": 46.48
+    },
+    {
+      "id": "englishpod-dialogue-0058-018",
+      "text": "It happens all the...",
+      "startSec": 46.5,
+      "endSec": 47.54
+    },
+    {
+      "id": "englishpod-dialogue-0058-019",
+      "text": "BOOM!",
+      "startSec": 47.54,
+      "endSec": 47.7
+    },
+    {
+      "id": "englishpod-dialogue-0058-020",
+      "text": "Uh, ladies and gentlemen, this is your captain again.",
+      "startSec": 48.72,
+      "endSec": 50.96
+    },
+    {
+      "id": "englishpod-dialogue-0058-021",
+      "text": "We've got quite a large patch of rough air ahead of us and so for your safety, we will be suspending in-flight service.",
+      "startSec": 51.04,
+      "endSec": 57.02
+    },
+    {
+      "id": "englishpod-dialogue-0058-022",
+      "text": "I would ask all the in-flight crew to return to their seats at this time.",
+      "startSec": 57.02,
+      "endSec": 60.38
+    },
+    {
+      "id": "englishpod-dialogue-0058-023",
+      "text": "I would also ask that all our passengers refrain from using the lavatory until the seat belt sign has been switched off.",
+      "startSec": 60.54,
+      "endSec": 65.66
+    },
+    {
+      "id": "englishpod-dialogue-0058-024",
+      "text": "We can expect...",
+      "startSec": 66.08,
+      "endSec": 67.06
+    }
+  ]
+}

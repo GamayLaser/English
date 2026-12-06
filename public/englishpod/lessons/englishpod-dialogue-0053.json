@@ -1,0 +1,32 @@
+{
+  "id": "englishpod-dialogue-0053",
+  "title": "EnglishPod 053 · Head Chef",
+  "englishTitle": "Head Chef",
+  "category": "beginner",
+  "lesson": 53,
+  "audioUrl": "/englishpod/englishpod-dialogue-0053.mp3",
+  "kind": "dg",
+  "pdfSha256": "9620e3ee6cb43410e67435d9b21ea23eccbd19126a86b96c84778afa609d1514",
+  "duration": 57.025,
+  "content": "EnglishPod.com\ntonight we're running low on wine is there any left in the cellar sorry I'm late everyone wow we're really doing well tonight hi stop talking and get over here I need some so steered and the fish needs to be butchered and buttered okay\nI'm on it Jean Pierre table 7 has requested to see the chef I think there are food critics from cuisine magazine",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0053-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.0,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0053-002",
+      "text": "tonight we're running low on wine is there any left in the cellar sorry I'm late everyone wow we're really doing well tonight hi stop talking and get over here I need some so steered and the fish needs to be butchered and buttered okay",
+      "startSec": 29.96,
+      "endSec": 44.66
+    },
+    {
+      "id": "englishpod-dialogue-0053-003",
+      "text": "I'm on it Jean Pierre table 7 has requested to see the chef I think there are food critics from cuisine magazine",
+      "startSec": 44.66,
+      "endSec": 50.92
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "englishpod-dialogue-0154",
+  "title": "EnglishPod 154 · Rock Band",
+  "englishTitle": "Rock Band",
+  "category": "beginner",
+  "lesson": 154,
+  "audioUrl": "/englishpod/englishpod-dialogue-0154.mp3",
+  "kind": "dg",
+  "pdfSha256": "7bce4e812f478dc24bb8ba4f9c09c8f94b4f1cd44d0557407d6968ddd77aa0be",
+  "duration": 54.831,
+  "content": "EnglishPod.com I'm\nforming a music band.\nDo you already know how to play an instrument?\nUh, yeah.\nI told you a thousand times that I'm learning to play the drums.\nNow that I know how to play well, I would like to form a rock band.\nAside from yourself, who are the other members of the band?\nWe have a guy who plays guitar and another who plays bass.\nAlthough, we still haven't found anyone to be our singer.\nYou told me that you had some musical talent, right?\nYes.\nI'm a singer.\nPerfect!\nSo you can audition this weekend here at my house.\nGreat!\nWait here?\nYou don't have enough room for the amplifiers, microphones, or even your drums!\nBy the way, where do you keep them or practice?\nDude, what are you talking about?\nIt's right here!\nAll we need is my Nintendo Wii and we're set!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0154-001",
+      "text": "EnglishPod.com I'm",
+      "startSec": 1.46,
+      "endSec": 3.56
+    },
+    {
+      "id": "englishpod-dialogue-0154-002",
+      "text": "forming a music band.",
+      "startSec": 6.51,
+      "endSec": 7.81
+    },
+    {
+      "id": "englishpod-dialogue-0154-003",
+      "text": "Do you already know how to play an instrument?",
+      "startSec": 8.13,
+      "endSec": 10.31
+    },
+    {
+      "id": "englishpod-dialogue-0154-004",
+      "text": "Uh, yeah.",
+      "startSec": 10.85,
+      "endSec": 11.49
+    },
+    {
+      "id": "englishpod-dialogue-0154-005",
+      "text": "I told you a thousand times that I'm learning to play the drums.",
+      "startSec": 11.61,
+      "endSec": 13.89
+    },
+    {
+      "id": "englishpod-dialogue-0154-006",
+      "text": "Now that I know how to play well, I would like to form a rock band.",
+      "startSec": 14.29,
+      "endSec": 17.33
+    },
+    {
+      "id": "englishpod-dialogue-0154-007",
+      "text": "Aside from yourself, who are the other members of the band?",
+      "startSec": 17.86,
+      "endSec": 21.06
+    },
+    {
+      "id": "englishpod-dialogue-0154-008",
+      "text": "We have a guy who plays guitar and another who plays bass.",
+      "startSec": 21.36,
+      "endSec": 24.96
+    },
+    {
+      "id": "englishpod-dialogue-0154-009",
+      "text": "Although, we still haven't found anyone to be our singer.",
+      "startSec": 25.26,
+      "endSec": 28.04
+    },
+    {
+      "id": "englishpod-dialogue-0154-010",
+      "text": "You told me that you had some musical talent, right?",
+      "startSec": 28.5,
+      "endSec": 30.58
+    },
+    {
+      "id": "englishpod-dialogue-0154-011",
+      "text": "Yes.",
+      "startSec": 30.86,
+      "endSec": 31.34
+    },
+    {
+      "id": "englishpod-dialogue-0154-012",
+      "text": "I'm a singer.",
+      "startSec": 31.52,
+      "endSec": 32.2
+    },
+    {
+      "id": "englishpod-dialogue-0154-013",
+      "text": "Perfect!",
+      "startSec": 32.34,
+      "endSec": 32.82
+    },
+    {
+      "id": "englishpod-dialogue-0154-014",
+      "text": "So you can audition this weekend here at my house.",
+      "startSec": 33.19,
+      "endSec": 35.25
+    },
+    {
+      "id": "englishpod-dialogue-0154-015",
+      "text": "Great!",
+      "startSec": 35.69,
+      "endSec": 36.25
+    },
+    {
+      "id": "englishpod-dialogue-0154-016",
+      "text": "Wait here?",
+      "startSec": 36.81,
+      "endSec": 37.63
+    },
+    {
+      "id": "englishpod-dialogue-0154-017",
+      "text": "You don't have enough room for the amplifiers, microphones, or even your drums!",
+      "startSec": 38.19,
+      "endSec": 42.05
+    },
+    {
+      "id": "englishpod-dialogue-0154-018",
+      "text": "By the way, where do you keep them or practice?",
+      "startSec": 42.69,
+      "endSec": 45.01
+    },
+    {
+      "id": "englishpod-dialogue-0154-019",
+      "text": "Dude, what are you talking about?",
+      "startSec": 45.65,
+      "endSec": 47.53
+    },
+    {
+      "id": "englishpod-dialogue-0154-020",
+      "text": "It's right here!",
+      "startSec": 47.55,
+      "endSec": 48.41
+    },
+    {
+      "id": "englishpod-dialogue-0154-021",
+      "text": "All we need is my Nintendo Wii and we're set!",
+      "startSec": 48.79,
+      "endSec": 51.19
+    }
+  ]
+}

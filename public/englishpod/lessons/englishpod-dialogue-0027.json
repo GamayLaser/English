@@ -1,0 +1,98 @@
+{
+  "id": "englishpod-dialogue-0027",
+  "title": "EnglishPod 027 · Asking for Time Off",
+  "englishTitle": "Asking for Time Off",
+  "category": "beginner",
+  "lesson": 27,
+  "audioUrl": "/englishpod/englishpod-dialogue-0027.mp3",
+  "kind": "dg",
+  "pdfSha256": "fca276c6b498fc11e3c332c02df9745ec65c268cdfa9761799a6465edbf18982",
+  "duration": 54.674,
+  "content": "EnglishPod.com\nMr. McKenna, do you have a second?\nI need to talk to you about something.\nSure, Liv, what can I do for you?\nWell, I was just wondering, you see,\nI know I've used up all my vacation days this year, but my sister's getting married and the wedding is overseas and, well...\nYou want to take some time off, is that right?\nWell, sir, I was just hoping I might be able to take some unpaid leave this year.\nWhat dates are you planning on taking off?\nI'll need at least two months' notice so that I can plan for your absence.\nI was thinking of taking off from September 1st until the 30th.\nWould you be okay with that?\nWell,\nI guess so.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0027-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.72,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0027-002",
+      "text": "Mr. McKenna, do you have a second?",
+      "startSec": 11.7,
+      "endSec": 13.42
+    },
+    {
+      "id": "englishpod-dialogue-0027-003",
+      "text": "I need to talk to you about something.",
+      "startSec": 13.72,
+      "endSec": 15.16
+    },
+    {
+      "id": "englishpod-dialogue-0027-004",
+      "text": "Sure, Liv, what can I do for you?",
+      "startSec": 15.5,
+      "endSec": 17.26
+    },
+    {
+      "id": "englishpod-dialogue-0027-005",
+      "text": "Well, I was just wondering, you see,",
+      "startSec": 17.6,
+      "endSec": 20.04
+    },
+    {
+      "id": "englishpod-dialogue-0027-006",
+      "text": "I know I've used up all my vacation days this year, but my sister's getting married and the wedding is overseas and, well...",
+      "startSec": 20.76,
+      "endSec": 27.18
+    },
+    {
+      "id": "englishpod-dialogue-0027-007",
+      "text": "You want to take some time off, is that right?",
+      "startSec": 27.18,
+      "endSec": 28.84
+    },
+    {
+      "id": "englishpod-dialogue-0027-008",
+      "text": "Well, sir, I was just hoping I might be able to take some unpaid leave this year.",
+      "startSec": 29.32,
+      "endSec": 33.86
+    },
+    {
+      "id": "englishpod-dialogue-0027-009",
+      "text": "What dates are you planning on taking off?",
+      "startSec": 34.04,
+      "endSec": 35.6
+    },
+    {
+      "id": "englishpod-dialogue-0027-010",
+      "text": "I'll need at least two months' notice so that I can plan for your absence.",
+      "startSec": 35.84,
+      "endSec": 38.72
+    },
+    {
+      "id": "englishpod-dialogue-0027-011",
+      "text": "I was thinking of taking off from September 1st until the 30th.",
+      "startSec": 39.2,
+      "endSec": 43.6
+    },
+    {
+      "id": "englishpod-dialogue-0027-012",
+      "text": "Would you be okay with that?",
+      "startSec": 44.08,
+      "endSec": 45.22
+    },
+    {
+      "id": "englishpod-dialogue-0027-013",
+      "text": "Well,",
+      "startSec": 45.82,
+      "endSec": 46.34
+    },
+    {
+      "id": "englishpod-dialogue-0027-014",
+      "text": "I guess so.",
+      "startSec": 47.16,
+      "endSec": 48.42
+    }
+  ]
+}

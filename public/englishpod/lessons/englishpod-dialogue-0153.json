@@ -1,0 +1,188 @@
+{
+  "id": "englishpod-dialogue-0153",
+  "title": "EnglishPod 153 · Homesick",
+  "englishTitle": "Homesick",
+  "category": "beginner",
+  "lesson": 153,
+  "audioUrl": "/englishpod/englishpod-dialogue-0153.mp3",
+  "kind": "dg",
+  "pdfSha256": "e634af5a6e1e4a53e3118583bacf0ec5b7a20abb03933ba2aadb90513d4e353b",
+  "duration": 93.1,
+  "content": "EnglishPod.com\nTom, how are you?\nHey, we missed you at the party last night.\nAre you okay?\nI don't know.\nI didn't really feel like going out.\nI guess I'm feeling a little homesick.\nCome on.\nWe've been through this already.\nLook, I know the adjustment was hard when you first got here, but we agree that you were going to try and deal with it.\nI was.\nIt's just that the holidays are coming up and I won't be able to go home because I can't afford the airfare.\nI'm just longing for some of the comforts of home, like my mom's cooking and being around my family.\nYeah, it can get pretty lonely over the holidays.\nWhen I first got here, I'd get depressed and nostalgic for anything that reminded me of home.\nI almost let it get to me, but then I started going out, keeping myself busy, and before I knew it, I was used to it.\nI see what you mean, but I'm still bummed out.\nOkay, how does this sound?\nLet's get you suited up and hit the dance club tonight.\nI hear that an awesome DJ is playing and there will be a lot of pretty single girls there.\nYou know, I could really go for that.\nYou don't mind being my wingman for tonight?\nNot at all.\nIt'll be fun.\nIt will be like a boys night out.\nWell, kinda.\nGreat!\nI must warn you though, whatever happens, don't let me go on a drinking binge.\nTrust me, it's not a pretty picture.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0153-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.54,
+      "endSec": 2.58
+    },
+    {
+      "id": "englishpod-dialogue-0153-002",
+      "text": "Tom, how are you?",
+      "startSec": 6.36,
+      "endSec": 8.6
+    },
+    {
+      "id": "englishpod-dialogue-0153-003",
+      "text": "Hey, we missed you at the party last night.",
+      "startSec": 8.72,
+      "endSec": 10.45
+    },
+    {
+      "id": "englishpod-dialogue-0153-004",
+      "text": "Are you okay?",
+      "startSec": 10.45,
+      "endSec": 11.02
+    },
+    {
+      "id": "englishpod-dialogue-0153-005",
+      "text": "I don't know.",
+      "startSec": 11.6,
+      "endSec": 12.58
+    },
+    {
+      "id": "englishpod-dialogue-0153-006",
+      "text": "I didn't really feel like going out.",
+      "startSec": 12.8,
+      "endSec": 14.76
+    },
+    {
+      "id": "englishpod-dialogue-0153-007",
+      "text": "I guess I'm feeling a little homesick.",
+      "startSec": 15.1,
+      "endSec": 17.1
+    },
+    {
+      "id": "englishpod-dialogue-0153-008",
+      "text": "Come on.",
+      "startSec": 17.34,
+      "endSec": 17.98
+    },
+    {
+      "id": "englishpod-dialogue-0153-009",
+      "text": "We've been through this already.",
+      "startSec": 18.16,
+      "endSec": 19.52
+    },
+    {
+      "id": "englishpod-dialogue-0153-010",
+      "text": "Look, I know the adjustment was hard when you first got here, but we agree that you were going to try and deal with it.",
+      "startSec": 19.7,
+      "endSec": 25.26
+    },
+    {
+      "id": "englishpod-dialogue-0153-011",
+      "text": "I was.",
+      "startSec": 25.68,
+      "endSec": 26.56
+    },
+    {
+      "id": "englishpod-dialogue-0153-012",
+      "text": "It's just that the holidays are coming up and I won't be able to go home because I can't afford the airfare.",
+      "startSec": 26.92,
+      "endSec": 32.22
+    },
+    {
+      "id": "englishpod-dialogue-0153-013",
+      "text": "I'm just longing for some of the comforts of home, like my mom's cooking and being around my family.",
+      "startSec": 32.54,
+      "endSec": 38.22
+    },
+    {
+      "id": "englishpod-dialogue-0153-014",
+      "text": "Yeah, it can get pretty lonely over the holidays.",
+      "startSec": 38.76,
+      "endSec": 41.58
+    },
+    {
+      "id": "englishpod-dialogue-0153-015",
+      "text": "When I first got here, I'd get depressed and nostalgic for anything that reminded me of home.",
+      "startSec": 42.04,
+      "endSec": 46.7
+    },
+    {
+      "id": "englishpod-dialogue-0153-016",
+      "text": "I almost let it get to me, but then I started going out, keeping myself busy, and before I knew it, I was used to it.",
+      "startSec": 47.08,
+      "endSec": 52.48
+    },
+    {
+      "id": "englishpod-dialogue-0153-017",
+      "text": "I see what you mean, but I'm still bummed out.",
+      "startSec": 52.8,
+      "endSec": 56.1
+    },
+    {
+      "id": "englishpod-dialogue-0153-018",
+      "text": "Okay, how does this sound?",
+      "startSec": 56.56,
+      "endSec": 58.34
+    },
+    {
+      "id": "englishpod-dialogue-0153-019",
+      "text": "Let's get you suited up and hit the dance club tonight.",
+      "startSec": 58.72,
+      "endSec": 61.4
+    },
+    {
+      "id": "englishpod-dialogue-0153-020",
+      "text": "I hear that an awesome DJ is playing and there will be a lot of pretty single girls there.",
+      "startSec": 61.68,
+      "endSec": 66.6
+    },
+    {
+      "id": "englishpod-dialogue-0153-021",
+      "text": "You know, I could really go for that.",
+      "startSec": 66.94,
+      "endSec": 69.2
+    },
+    {
+      "id": "englishpod-dialogue-0153-022",
+      "text": "You don't mind being my wingman for tonight?",
+      "startSec": 69.78,
+      "endSec": 72.08
+    },
+    {
+      "id": "englishpod-dialogue-0153-023",
+      "text": "Not at all.",
+      "startSec": 72.44,
+      "endSec": 73.24
+    },
+    {
+      "id": "englishpod-dialogue-0153-024",
+      "text": "It'll be fun.",
+      "startSec": 73.6,
+      "endSec": 74.42
+    },
+    {
+      "id": "englishpod-dialogue-0153-025",
+      "text": "It will be like a boys night out.",
+      "startSec": 74.84,
+      "endSec": 76.5
+    },
+    {
+      "id": "englishpod-dialogue-0153-026",
+      "text": "Well, kinda.",
+      "startSec": 76.78,
+      "endSec": 77.92
+    },
+    {
+      "id": "englishpod-dialogue-0153-027",
+      "text": "Great!",
+      "startSec": 78.3,
+      "endSec": 78.78
+    },
+    {
+      "id": "englishpod-dialogue-0153-028",
+      "text": "I must warn you though, whatever happens, don't let me go on a drinking binge.",
+      "startSec": 79.2,
+      "endSec": 83.64
+    },
+    {
+      "id": "englishpod-dialogue-0153-029",
+      "text": "Trust me, it's not a pretty picture.",
+      "startSec": 83.98,
+      "endSec": 85.88
+    }
+  ]
+}

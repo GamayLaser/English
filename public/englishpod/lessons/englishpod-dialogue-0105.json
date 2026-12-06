@@ -1,0 +1,134 @@
+{
+  "id": "englishpod-dialogue-0105",
+  "title": "EnglishPod 105 · Job Well Done",
+  "englishTitle": "Job Well Done",
+  "category": "beginner",
+  "lesson": 105,
+  "audioUrl": "/englishpod/englishpod-dialogue-0105.mp3",
+  "kind": "dg",
+  "pdfSha256": "8874fd307675bf8d597cecc9b72029f4753bfee148eae7c97d67617febf742ee",
+  "duration": 62.407,
+  "content": "EnglishPod.com And\nso that concludes my outline for our marketing strategy next year.\nThank you very much for your time.\nHey, that was quite the presentation.\nHonestly, I was completely blown away by your strategy outline.\nI've got to say, Alex,\nyou really wowed me today.\nAh, come on.\nIt was nothing.\nI'm just doing my job.\nNo, I think you deserve some recognition here.\nI mean, if I look back on your previous presentations, this is a huge improvement.\nWell, Kristen did give me a hand with the slides.\nShe's a real whiz on PowerPoint.\nAnd I saw that you took on board my feedback about pricing strategies.\nI really appreciate you taking the time to think through my suggestions.\nYeah, well, that was some good advice.\nYou made some really good points.\nWell, I just wanted to say, well done.\nReally, you did a great job.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0105-001",
+      "text": "EnglishPod.com And",
+      "startSec": 0.7,
+      "endSec": 3.58
+    },
+    {
+      "id": "englishpod-dialogue-0105-002",
+      "text": "so that concludes my outline for our marketing strategy next year.",
+      "startSec": 4.7,
+      "endSec": 8.48
+    },
+    {
+      "id": "englishpod-dialogue-0105-003",
+      "text": "Thank you very much for your time.",
+      "startSec": 8.78,
+      "endSec": 10.02
+    },
+    {
+      "id": "englishpod-dialogue-0105-004",
+      "text": "Hey, that was quite the presentation.",
+      "startSec": 13.14,
+      "endSec": 16.02
+    },
+    {
+      "id": "englishpod-dialogue-0105-005",
+      "text": "Honestly, I was completely blown away by your strategy outline.",
+      "startSec": 16.36,
+      "endSec": 19.76
+    },
+    {
+      "id": "englishpod-dialogue-0105-006",
+      "text": "I've got to say, Alex,",
+      "startSec": 20.2,
+      "endSec": 21.42
+    },
+    {
+      "id": "englishpod-dialogue-0105-007",
+      "text": "you really wowed me today.",
+      "startSec": 21.94,
+      "endSec": 23.68
+    },
+    {
+      "id": "englishpod-dialogue-0105-008",
+      "text": "Ah, come on.",
+      "startSec": 23.84,
+      "endSec": 24.82
+    },
+    {
+      "id": "englishpod-dialogue-0105-009",
+      "text": "It was nothing.",
+      "startSec": 24.84,
+      "endSec": 25.4
+    },
+    {
+      "id": "englishpod-dialogue-0105-010",
+      "text": "I'm just doing my job.",
+      "startSec": 25.86,
+      "endSec": 26.8
+    },
+    {
+      "id": "englishpod-dialogue-0105-011",
+      "text": "No, I think you deserve some recognition here.",
+      "startSec": 27.18,
+      "endSec": 29.78
+    },
+    {
+      "id": "englishpod-dialogue-0105-012",
+      "text": "I mean, if I look back on your previous presentations, this is a huge improvement.",
+      "startSec": 29.92,
+      "endSec": 34.34
+    },
+    {
+      "id": "englishpod-dialogue-0105-013",
+      "text": "Well, Kristen did give me a hand with the slides.",
+      "startSec": 34.78,
+      "endSec": 36.98
+    },
+    {
+      "id": "englishpod-dialogue-0105-014",
+      "text": "She's a real whiz on PowerPoint.",
+      "startSec": 37.12,
+      "endSec": 38.52
+    },
+    {
+      "id": "englishpod-dialogue-0105-015",
+      "text": "And I saw that you took on board my feedback about pricing strategies.",
+      "startSec": 38.84,
+      "endSec": 42.24
+    },
+    {
+      "id": "englishpod-dialogue-0105-016",
+      "text": "I really appreciate you taking the time to think through my suggestions.",
+      "startSec": 42.68,
+      "endSec": 45.56
+    },
+    {
+      "id": "englishpod-dialogue-0105-017",
+      "text": "Yeah, well, that was some good advice.",
+      "startSec": 46.16,
+      "endSec": 48.86
+    },
+    {
+      "id": "englishpod-dialogue-0105-018",
+      "text": "You made some really good points.",
+      "startSec": 50.22,
+      "endSec": 51.98
+    },
+    {
+      "id": "englishpod-dialogue-0105-019",
+      "text": "Well, I just wanted to say, well done.",
+      "startSec": 52.42,
+      "endSec": 54.66
+    },
+    {
+      "id": "englishpod-dialogue-0105-020",
+      "text": "Really, you did a great job.",
+      "startSec": 54.94,
+      "endSec": 56.96
+    }
+  ]
+}
