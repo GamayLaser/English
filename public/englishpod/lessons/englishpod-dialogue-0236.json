@@ -1,0 +1,185 @@
+{
+  "id": "englishpod-dialogue-0236",
+  "title": "EnglishPod 236 · Daily Life - Trying To Sleep",
+  "englishTitle": "Daily Life - Trying To Sleep",
+  "category": "beginner",
+  "lesson": 236,
+  "audioUrl": "/englishpod/englishpod-dialogue-0236.mp3",
+  "kind": "dg",
+  "pdfSha256": "4c3331ba5332cffe6492885635ce363e9f269dcc7c69f08726a1f69e66de1bf9",
+  "duration": 87.484,
+  "content": "Alex, what's up with you?\nYou look dreadful.\nHey Jill,\nI don't know.\nI've been having trouble sleeping these past few weeks.\nI usually lie in bed for hours trying to get to sleep.\nI've tried stretching and different breathing techniques before going to bed.\nI've tried eating and not eating different foods.\nI've even tried counting sheep.\nAnd then, when I finally get to sleep, I have these really disturbing nightmares, so I usually wake up in a panic and more tired than before I went to sleep.\nWow.\nMaybe you should get that checked out.\nMaybe you're stressed?\nJust take some sedatives.\nWorks for me.\nEvery so often having some melatonin on hand helps me when I have trouble sleeping.\nIt works on all kinds of sleeping disorders.\nIt's the stuff pilots use to regulate their sleeping patterns.\nI heard of that, but does that apply to Alex's situation?\nYeah, sure.\nWhy not?\nSounds like he only has transient insomnia since it's a recent thing, so taking melatonin should do the trick.\nBut shouldn't he be looking into why it's been happening?\nWell, aren't you the little psychologist?\nOur buddy's having trouble sleeping.\nIt's easy and curable.\nIt's not something freakish like if he was a sleepwalker.\nWell, there's that too.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0236-001",
+      "text": "Alex, what's up with you?",
+      "startSec": 6.14,
+      "endSec": 8.32
+    },
+    {
+      "id": "englishpod-dialogue-0236-002",
+      "text": "You look dreadful.",
+      "startSec": 8.7,
+      "endSec": 9.92
+    },
+    {
+      "id": "englishpod-dialogue-0236-003",
+      "text": "Hey Jill,",
+      "startSec": 10.1,
+      "endSec": 10.88
+    },
+    {
+      "id": "englishpod-dialogue-0236-004",
+      "text": "I don't know.",
+      "startSec": 11.62,
+      "endSec": 12.34
+    },
+    {
+      "id": "englishpod-dialogue-0236-005",
+      "text": "I've been having trouble sleeping these past few weeks.",
+      "startSec": 12.96,
+      "endSec": 15.34
+    },
+    {
+      "id": "englishpod-dialogue-0236-006",
+      "text": "I usually lie in bed for hours trying to get to sleep.",
+      "startSec": 15.92,
+      "endSec": 18.58
+    },
+    {
+      "id": "englishpod-dialogue-0236-007",
+      "text": "I've tried stretching and different breathing techniques before going to bed.",
+      "startSec": 19.12,
+      "endSec": 22.54
+    },
+    {
+      "id": "englishpod-dialogue-0236-008",
+      "text": "I've tried eating and not eating different foods.",
+      "startSec": 23.06,
+      "endSec": 25.42
+    },
+    {
+      "id": "englishpod-dialogue-0236-009",
+      "text": "I've even tried counting sheep.",
+      "startSec": 26.16,
+      "endSec": 27.76
+    },
+    {
+      "id": "englishpod-dialogue-0236-010",
+      "text": "And then, when I finally get to sleep, I have these really disturbing nightmares, so I usually wake up in a panic and more tired than before I went to sleep.",
+      "startSec": 28.44,
+      "endSec": 36.46
+    },
+    {
+      "id": "englishpod-dialogue-0236-011",
+      "text": "Wow.",
+      "startSec": 36.74,
+      "endSec": 37.2
+    },
+    {
+      "id": "englishpod-dialogue-0236-012",
+      "text": "Maybe you should get that checked out.",
+      "startSec": 37.6,
+      "endSec": 39.52
+    },
+    {
+      "id": "englishpod-dialogue-0236-013",
+      "text": "Maybe you're stressed?",
+      "startSec": 39.78,
+      "endSec": 40.8
+    },
+    {
+      "id": "englishpod-dialogue-0236-014",
+      "text": "Just take some sedatives.",
+      "startSec": 41.44,
+      "endSec": 42.82
+    },
+    {
+      "id": "englishpod-dialogue-0236-015",
+      "text": "Works for me.",
+      "startSec": 43.06,
+      "endSec": 43.78
+    },
+    {
+      "id": "englishpod-dialogue-0236-016",
+      "text": "Every so often having some melatonin on hand helps me when I have trouble sleeping.",
+      "startSec": 44.38,
+      "endSec": 48.5
+    },
+    {
+      "id": "englishpod-dialogue-0236-017",
+      "text": "It works on all kinds of sleeping disorders.",
+      "startSec": 49.08,
+      "endSec": 50.88
+    },
+    {
+      "id": "englishpod-dialogue-0236-018",
+      "text": "It's the stuff pilots use to regulate their sleeping patterns.",
+      "startSec": 51.52,
+      "endSec": 54.54
+    },
+    {
+      "id": "englishpod-dialogue-0236-019",
+      "text": "I heard of that, but does that apply to Alex's situation?",
+      "startSec": 54.82,
+      "endSec": 58.38
+    },
+    {
+      "id": "englishpod-dialogue-0236-020",
+      "text": "Yeah, sure.",
+      "startSec": 58.58,
+      "endSec": 59.6
+    },
+    {
+      "id": "englishpod-dialogue-0236-021",
+      "text": "Why not?",
+      "startSec": 59.86,
+      "endSec": 60.36
+    },
+    {
+      "id": "englishpod-dialogue-0236-022",
+      "text": "Sounds like he only has transient insomnia since it's a recent thing, so taking melatonin should do the trick.",
+      "startSec": 60.8,
+      "endSec": 66.86
+    },
+    {
+      "id": "englishpod-dialogue-0236-023",
+      "text": "But shouldn't he be looking into why it's been happening?",
+      "startSec": 67.06,
+      "endSec": 70.24
+    },
+    {
+      "id": "englishpod-dialogue-0236-024",
+      "text": "Well, aren't you the little psychologist?",
+      "startSec": 70.5,
+      "endSec": 72.78
+    },
+    {
+      "id": "englishpod-dialogue-0236-025",
+      "text": "Our buddy's having trouble sleeping.",
+      "startSec": 73.4,
+      "endSec": 74.88
+    },
+    {
+      "id": "englishpod-dialogue-0236-026",
+      "text": "It's easy and curable.",
+      "startSec": 75.06,
+      "endSec": 76.24
+    },
+    {
+      "id": "englishpod-dialogue-0236-027",
+      "text": "It's not something freakish like if he was a sleepwalker.",
+      "startSec": 76.54,
+      "endSec": 79.36
+    },
+    {
+      "id": "englishpod-dialogue-0236-028",
+      "text": "Well, there's that too.",
+      "startSec": 79.76,
+      "endSec": 81.56
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

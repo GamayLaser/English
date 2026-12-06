@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0363",
+  "title": "EnglishPod 363 · Living With Y our Parents",
+  "englishTitle": "Living With Y our Parents",
+  "category": "beginner",
+  "lesson": 363,
+  "audioUrl": "/englishpod/englishpod-dialogue-0363.mp3",
+  "kind": "dg",
+  "pdfSha256": "8e16092deb2f9ca2c4c15a13d9b037c3d815a5e3bfd1e34e1b0b4de1b56949f5",
+  "duration": 47.883,
+  "content": "EnglishPod.com Why\ndid your girlfriend break up with you?\nI don't know.\nShe said she was tired of me not manning up and being more independent.\nWhich I think is all a bunch of crap.\nWell, you still live with your parents so she does have a point.\nWhat do you mean?\nA lot of people live with their parents.\nEspecially when rent is so expensive and the slump in the economy.\nYeah, but you're almost 40.\nPlus, you make good money so there's really no excuse.\nIt's just simply because you're a mama's boy.\nWhatever dude, I have everything I need.\nWhy would I move out?\nHave a great roof over my head, my mom does my laundry and cooks for me.\nWhat else could a guy ask for?\nLet's agree to disagree.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0363-001",
+      "text": "EnglishPod.com Why",
+      "startSec": 1.46,
+      "endSec": 3.52
+    },
+    {
+      "id": "englishpod-dialogue-0363-002",
+      "text": "did your girlfriend break up with you?",
+      "startSec": 7.14,
+      "endSec": 8.6
+    },
+    {
+      "id": "englishpod-dialogue-0363-003",
+      "text": "I don't know.",
+      "startSec": 9.06,
+      "endSec": 9.74
+    },
+    {
+      "id": "englishpod-dialogue-0363-004",
+      "text": "She said she was tired of me not manning up and being more independent.",
+      "startSec": 10.0,
+      "endSec": 13.16
+    },
+    {
+      "id": "englishpod-dialogue-0363-005",
+      "text": "Which I think is all a bunch of crap.",
+      "startSec": 13.6,
+      "endSec": 15.18
+    },
+    {
+      "id": "englishpod-dialogue-0363-006",
+      "text": "Well, you still live with your parents so she does have a point.",
+      "startSec": 15.5,
+      "endSec": 19.04
+    },
+    {
+      "id": "englishpod-dialogue-0363-007",
+      "text": "What do you mean?",
+      "startSec": 19.16,
+      "endSec": 20.04
+    },
+    {
+      "id": "englishpod-dialogue-0363-008",
+      "text": "A lot of people live with their parents.",
+      "startSec": 20.06,
+      "endSec": 21.68
+    },
+    {
+      "id": "englishpod-dialogue-0363-009",
+      "text": "Especially when rent is so expensive and the slump in the economy.",
+      "startSec": 21.72,
+      "endSec": 24.9
+    },
+    {
+      "id": "englishpod-dialogue-0363-010",
+      "text": "Yeah, but you're almost 40.",
+      "startSec": 25.34,
+      "endSec": 27.26
+    },
+    {
+      "id": "englishpod-dialogue-0363-011",
+      "text": "Plus, you make good money so there's really no excuse.",
+      "startSec": 27.5,
+      "endSec": 30.22
+    },
+    {
+      "id": "englishpod-dialogue-0363-012",
+      "text": "It's just simply because you're a mama's boy.",
+      "startSec": 30.7,
+      "endSec": 32.78
+    },
+    {
+      "id": "englishpod-dialogue-0363-013",
+      "text": "Whatever dude, I have everything I need.",
+      "startSec": 32.91,
+      "endSec": 35.25
+    },
+    {
+      "id": "englishpod-dialogue-0363-014",
+      "text": "Why would I move out?",
+      "startSec": 35.31,
+      "endSec": 36.33
+    },
+    {
+      "id": "englishpod-dialogue-0363-015",
+      "text": "Have a great roof over my head, my mom does my laundry and cooks for me.",
+      "startSec": 36.67,
+      "endSec": 40.04
+    },
+    {
+      "id": "englishpod-dialogue-0363-016",
+      "text": "What else could a guy ask for?",
+      "startSec": 40.04,
+      "endSec": 41.39
+    },
+    {
+      "id": "englishpod-dialogue-0363-017",
+      "text": "Let's agree to disagree.",
+      "startSec": 41.71,
+      "endSec": 42.91
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

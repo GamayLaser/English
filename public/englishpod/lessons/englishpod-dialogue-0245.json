@@ -1,0 +1,125 @@
+{
+  "id": "englishpod-dialogue-0245",
+  "title": "EnglishPod 245 · The Weekend - Getting A Subscription",
+  "englishTitle": "The Weekend - Getting A Subscription",
+  "category": "beginner",
+  "lesson": 245,
+  "audioUrl": "/englishpod/englishpod-dialogue-0245.mp3",
+  "kind": "dg",
+  "pdfSha256": "e098f643c6b5fe6d89bc61ca520c63f7ed143c7f172c372b238c66e2e422773d",
+  "duration": 59.272,
+  "content": "EnglishPod.com\nGood afternoon ma'am, my name is Mike and I'm selling subscriptions to all sorts of periodicals.\nNo thank you, I'm not interested.\nPlease ma'am, if you could spare five minutes of your time, I'm sure we could find something that could interest you.\nI wish I could, but I have to walk the dog and finish cooking, so if you'd excuse me.\nWe have a great variety of magazines all about cooking.\nThis one, for example, is a bimonthly publication with recipes from all over the world.\nWow, well that would be kind of useful.\nDo you have any other cooking magazines?\nSure do.\nThis one is a quarterly publication, but each tissue has over 200 color pages of recipes and also many home decorating ideas.\nWow, this is nice.\nOkay, sign me up for both publications.\nYou mentioned you have a dog.\nMost pet owners sign up for this weekly newsletter that has information on dog care, pet shops, and even pet sitters.\nThat's exactly what I needed.\nWhat else do you have?\nWell, I also have...",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0245-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.58,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0245-002",
+      "text": "Good afternoon ma'am, my name is Mike and I'm selling subscriptions to all sorts of periodicals.",
+      "startSec": 5.34,
+      "endSec": 9.94
+    },
+    {
+      "id": "englishpod-dialogue-0245-003",
+      "text": "No thank you, I'm not interested.",
+      "startSec": 9.94,
+      "endSec": 11.48
+    },
+    {
+      "id": "englishpod-dialogue-0245-004",
+      "text": "Please ma'am, if you could spare five minutes of your time, I'm sure we could find something that could interest you.",
+      "startSec": 11.8,
+      "endSec": 16.12
+    },
+    {
+      "id": "englishpod-dialogue-0245-005",
+      "text": "I wish I could, but I have to walk the dog and finish cooking, so if you'd excuse me.",
+      "startSec": 16.3,
+      "endSec": 20.44
+    },
+    {
+      "id": "englishpod-dialogue-0245-006",
+      "text": "We have a great variety of magazines all about cooking.",
+      "startSec": 20.46,
+      "endSec": 22.84
+    },
+    {
+      "id": "englishpod-dialogue-0245-007",
+      "text": "This one, for example, is a bimonthly publication with recipes from all over the world.",
+      "startSec": 23.46,
+      "endSec": 27.28
+    },
+    {
+      "id": "englishpod-dialogue-0245-008",
+      "text": "Wow, well that would be kind of useful.",
+      "startSec": 27.28,
+      "endSec": 30.06
+    },
+    {
+      "id": "englishpod-dialogue-0245-009",
+      "text": "Do you have any other cooking magazines?",
+      "startSec": 30.54,
+      "endSec": 32.36
+    },
+    {
+      "id": "englishpod-dialogue-0245-010",
+      "text": "Sure do.",
+      "startSec": 32.84,
+      "endSec": 33.4
+    },
+    {
+      "id": "englishpod-dialogue-0245-011",
+      "text": "This one is a quarterly publication, but each tissue has over 200 color pages of recipes and also many home decorating ideas.",
+      "startSec": 33.64,
+      "endSec": 39.48
+    },
+    {
+      "id": "englishpod-dialogue-0245-012",
+      "text": "Wow, this is nice.",
+      "startSec": 39.66,
+      "endSec": 41.12
+    },
+    {
+      "id": "englishpod-dialogue-0245-013",
+      "text": "Okay, sign me up for both publications.",
+      "startSec": 41.76,
+      "endSec": 43.88
+    },
+    {
+      "id": "englishpod-dialogue-0245-014",
+      "text": "You mentioned you have a dog.",
+      "startSec": 44.48,
+      "endSec": 45.5
+    },
+    {
+      "id": "englishpod-dialogue-0245-015",
+      "text": "Most pet owners sign up for this weekly newsletter that has information on dog care, pet shops, and even pet sitters.",
+      "startSec": 45.7,
+      "endSec": 50.8
+    },
+    {
+      "id": "englishpod-dialogue-0245-016",
+      "text": "That's exactly what I needed.",
+      "startSec": 50.96,
+      "endSec": 52.62
+    },
+    {
+      "id": "englishpod-dialogue-0245-017",
+      "text": "What else do you have?",
+      "startSec": 52.82,
+      "endSec": 53.96
+    },
+    {
+      "id": "englishpod-dialogue-0245-018",
+      "text": "Well, I also have...",
+      "startSec": 54.14,
+      "endSec": 55.74
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

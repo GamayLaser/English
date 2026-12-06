@@ -1,0 +1,101 @@
+{
+  "id": "englishpod-dialogue-0285",
+  "title": "EnglishPod 285 · Daily Life - Handyman",
+  "englishTitle": "Daily Life - Handyman",
+  "category": "beginner",
+  "lesson": 285,
+  "audioUrl": "/englishpod/englishpod-dialogue-0285.mp3",
+  "kind": "dg",
+  "pdfSha256": "5b1f2b7a2ace9b26d34c31c0c735a39e146ea5ff34cff251d09a4e9e1a0580d6",
+  "duration": 49.136,
+  "content": "The air conditioning is not working.\nWe need to call a handyman before we start to fry in here.\nDan is on top of that.\nI think they are also getting the handyman to fix the bathroom toilet that keeps clogging up.\nThat would be convenient.\nThey might as well ask him to fix the electrical wiring.\nThe circuit breakers keep going out all the time.\nIt's really annoying.\nYeah, you're right.\nThis office is falling apart.\nFrank told me the other day that the gutters outside were clogged and that's why the parking lot was flooded.\nI know.\nI was in ankle deep water trying to get to my car that day.\nThe handyman definitely has his work cut out for him.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0285-001",
+      "text": "The air conditioning is not working.",
+      "startSec": 6.82,
+      "endSec": 8.74
+    },
+    {
+      "id": "englishpod-dialogue-0285-002",
+      "text": "We need to call a handyman before we start to fry in here.",
+      "startSec": 9.0,
+      "endSec": 11.6
+    },
+    {
+      "id": "englishpod-dialogue-0285-003",
+      "text": "Dan is on top of that.",
+      "startSec": 11.94,
+      "endSec": 13.32
+    },
+    {
+      "id": "englishpod-dialogue-0285-004",
+      "text": "I think they are also getting the handyman to fix the bathroom toilet that keeps clogging up.",
+      "startSec": 13.48,
+      "endSec": 18.78
+    },
+    {
+      "id": "englishpod-dialogue-0285-005",
+      "text": "That would be convenient.",
+      "startSec": 18.92,
+      "endSec": 20.16
+    },
+    {
+      "id": "englishpod-dialogue-0285-006",
+      "text": "They might as well ask him to fix the electrical wiring.",
+      "startSec": 20.42,
+      "endSec": 22.84
+    },
+    {
+      "id": "englishpod-dialogue-0285-007",
+      "text": "The circuit breakers keep going out all the time.",
+      "startSec": 23.46,
+      "endSec": 25.64
+    },
+    {
+      "id": "englishpod-dialogue-0285-008",
+      "text": "It's really annoying.",
+      "startSec": 25.7,
+      "endSec": 26.54
+    },
+    {
+      "id": "englishpod-dialogue-0285-009",
+      "text": "Yeah, you're right.",
+      "startSec": 27.02,
+      "endSec": 28.18
+    },
+    {
+      "id": "englishpod-dialogue-0285-010",
+      "text": "This office is falling apart.",
+      "startSec": 28.58,
+      "endSec": 30.52
+    },
+    {
+      "id": "englishpod-dialogue-0285-011",
+      "text": "Frank told me the other day that the gutters outside were clogged and that's why the parking lot was flooded.",
+      "startSec": 30.97,
+      "endSec": 36.81
+    },
+    {
+      "id": "englishpod-dialogue-0285-012",
+      "text": "I know.",
+      "startSec": 37.11,
+      "endSec": 37.93
+    },
+    {
+      "id": "englishpod-dialogue-0285-013",
+      "text": "I was in ankle deep water trying to get to my car that day.",
+      "startSec": 38.37,
+      "endSec": 41.47
+    },
+    {
+      "id": "englishpod-dialogue-0285-014",
+      "text": "The handyman definitely has his work cut out for him.",
+      "startSec": 41.91,
+      "endSec": 44.57
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "englishpod-dialogue-0272",
+  "title": "EnglishPod 272 · Daily Life - Getting A Nanny",
+  "englishTitle": "Daily Life - Getting A Nanny",
+  "category": "beginner",
+  "lesson": 272,
+  "audioUrl": "/englishpod/englishpod-dialogue-0272.mp3",
+  "kind": "dg",
+  "pdfSha256": "8a240b04c44eef17872778a8092e5ec53e6dffc623e4a0b34cc3774314111ed0",
+  "duration": 78.942,
+  "content": "EnglishPod.com\nHey, Mal, are you up for some tennis today?\nSorry, I can't.\nI have to go to work, pick up Jake and Maddie from school, and make them an afternoon snack, then take Jake to soccer practice and Maddie to dance class.\nMmm, you sound exhausted.\nMaybe you should hire a nanny to help you out.\nShe can pick the kids up and take them to their after school activities.\nShe can also help you do some household chores and run some errands.\nOh, I don't know.\nIt's hard to find the right nanny.\nYou have to consider her previous work experience, the responsibilities you give her, and how she interacts with the kids.\nI would love to have someone to help me out though.\nI think you should definitely consider it.\nThis way you won't have to juggle such a busy schedule and you'll still get to spend time with the kids in the evenings.\nI can refer you to this great nanny, Amy.\nShe used to work for my neighbors before they moved away.\nShe's very responsible, a good cook, and great with kids.\nOh, that's great.\nThanks, Grace.\nCan you give me her number?\nI'll talk it over with Julie and give her a call tomorrow.\nMaybe this way I won't be so tired every day, and Julie and I might even get to go on a date once in a while.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0272-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.52,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0272-002",
+      "text": "Hey, Mal, are you up for some tennis today?",
+      "startSec": 6.9,
+      "endSec": 8.84
+    },
+    {
+      "id": "englishpod-dialogue-0272-003",
+      "text": "Sorry, I can't.",
+      "startSec": 9.5,
+      "endSec": 10.84
+    },
+    {
+      "id": "englishpod-dialogue-0272-004",
+      "text": "I have to go to work, pick up Jake and Maddie from school, and make them an afternoon snack, then take Jake to soccer practice and Maddie to dance class.",
+      "startSec": 11.14,
+      "endSec": 18.3
+    },
+    {
+      "id": "englishpod-dialogue-0272-005",
+      "text": "Mmm, you sound exhausted.",
+      "startSec": 18.6,
+      "endSec": 20.48
+    },
+    {
+      "id": "englishpod-dialogue-0272-006",
+      "text": "Maybe you should hire a nanny to help you out.",
+      "startSec": 21.0,
+      "endSec": 23.44
+    },
+    {
+      "id": "englishpod-dialogue-0272-007",
+      "text": "She can pick the kids up and take them to their after school activities.",
+      "startSec": 23.7,
+      "endSec": 26.96
+    },
+    {
+      "id": "englishpod-dialogue-0272-008",
+      "text": "She can also help you do some household chores and run some errands.",
+      "startSec": 26.96,
+      "endSec": 31.0
+    },
+    {
+      "id": "englishpod-dialogue-0272-009",
+      "text": "Oh, I don't know.",
+      "startSec": 31.7,
+      "endSec": 32.62
+    },
+    {
+      "id": "englishpod-dialogue-0272-010",
+      "text": "It's hard to find the right nanny.",
+      "startSec": 33.0,
+      "endSec": 34.48
+    },
+    {
+      "id": "englishpod-dialogue-0272-011",
+      "text": "You have to consider her previous work experience, the responsibilities you give her, and how she interacts with the kids.",
+      "startSec": 35.0,
+      "endSec": 40.7
+    },
+    {
+      "id": "englishpod-dialogue-0272-012",
+      "text": "I would love to have someone to help me out though.",
+      "startSec": 41.16,
+      "endSec": 43.04
+    },
+    {
+      "id": "englishpod-dialogue-0272-013",
+      "text": "I think you should definitely consider it.",
+      "startSec": 43.28,
+      "endSec": 45.22
+    },
+    {
+      "id": "englishpod-dialogue-0272-014",
+      "text": "This way you won't have to juggle such a busy schedule and you'll still get to spend time with the kids in the evenings.",
+      "startSec": 45.66,
+      "endSec": 51.38
+    },
+    {
+      "id": "englishpod-dialogue-0272-015",
+      "text": "I can refer you to this great nanny, Amy.",
+      "startSec": 52.06,
+      "endSec": 54.64
+    },
+    {
+      "id": "englishpod-dialogue-0272-016",
+      "text": "She used to work for my neighbors before they moved away.",
+      "startSec": 55.02,
+      "endSec": 57.74
+    },
+    {
+      "id": "englishpod-dialogue-0272-017",
+      "text": "She's very responsible, a good cook, and great with kids.",
+      "startSec": 58.28,
+      "endSec": 61.86
+    },
+    {
+      "id": "englishpod-dialogue-0272-018",
+      "text": "Oh, that's great.",
+      "startSec": 62.62,
+      "endSec": 63.58
+    },
+    {
+      "id": "englishpod-dialogue-0272-019",
+      "text": "Thanks, Grace.",
+      "startSec": 63.86,
+      "endSec": 64.5
+    },
+    {
+      "id": "englishpod-dialogue-0272-020",
+      "text": "Can you give me her number?",
+      "startSec": 64.74,
+      "endSec": 65.52
+    },
+    {
+      "id": "englishpod-dialogue-0272-021",
+      "text": "I'll talk it over with Julie and give her a call tomorrow.",
+      "startSec": 65.68,
+      "endSec": 67.66
+    },
+    {
+      "id": "englishpod-dialogue-0272-022",
+      "text": "Maybe this way I won't be so tired every day, and Julie and I might even get to go on a date once in a while.",
+      "startSec": 68.24,
+      "endSec": 72.96
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

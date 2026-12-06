@@ -1,0 +1,101 @@
+{
+  "id": "englishpod-dialogue-0361",
+  "title": "EnglishPod 361 · Fast Food",
+  "englishTitle": "Fast Food",
+  "category": "beginner",
+  "lesson": 361,
+  "audioUrl": "/englishpod/englishpod-dialogue-0361.mp3",
+  "kind": "dg",
+  "pdfSha256": "5a452c0442f6211266f41d1b49b2c893655df905ae42b5dfc13c827b3d2babf3",
+  "duration": 43.755,
+  "content": "EnglishPod.com I'm\nhungry.\nLet's order up something to eat.\nOkay, maybe we can order a soup and a salad from the restaurant down the street.\nI was thinking of getting a hamburger, fries, and a chocolate sundae.\nYou eat too much junk food.\nThat sort of stuff clogs up your arteries and is very high in cholesterol.\nWell, I never seem to gain weight, so I don't mind.\nIt's not only about getting fat or not.\nIt's about being healthy.\nYou could really have some health problems later on.\nHow about pizza or maybe some fried chicken?\nBetter yet, let's order some hot dogs.\nYou're a lost cause.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0361-001",
+      "text": "EnglishPod.com I'm",
+      "startSec": 1.54,
+      "endSec": 3.4
+    },
+    {
+      "id": "englishpod-dialogue-0361-002",
+      "text": "hungry.",
+      "startSec": 7.21,
+      "endSec": 7.81
+    },
+    {
+      "id": "englishpod-dialogue-0361-003",
+      "text": "Let's order up something to eat.",
+      "startSec": 7.93,
+      "endSec": 9.37
+    },
+    {
+      "id": "englishpod-dialogue-0361-004",
+      "text": "Okay, maybe we can order a soup and a salad from the restaurant down the street.",
+      "startSec": 9.71,
+      "endSec": 13.77
+    },
+    {
+      "id": "englishpod-dialogue-0361-005",
+      "text": "I was thinking of getting a hamburger, fries, and a chocolate sundae.",
+      "startSec": 13.85,
+      "endSec": 17.53
+    },
+    {
+      "id": "englishpod-dialogue-0361-006",
+      "text": "You eat too much junk food.",
+      "startSec": 17.89,
+      "endSec": 19.43
+    },
+    {
+      "id": "englishpod-dialogue-0361-007",
+      "text": "That sort of stuff clogs up your arteries and is very high in cholesterol.",
+      "startSec": 19.65,
+      "endSec": 23.03
+    },
+    {
+      "id": "englishpod-dialogue-0361-008",
+      "text": "Well, I never seem to gain weight, so I don't mind.",
+      "startSec": 23.45,
+      "endSec": 25.55
+    },
+    {
+      "id": "englishpod-dialogue-0361-009",
+      "text": "It's not only about getting fat or not.",
+      "startSec": 25.73,
+      "endSec": 27.53
+    },
+    {
+      "id": "englishpod-dialogue-0361-010",
+      "text": "It's about being healthy.",
+      "startSec": 27.53,
+      "endSec": 28.71
+    },
+    {
+      "id": "englishpod-dialogue-0361-011",
+      "text": "You could really have some health problems later on.",
+      "startSec": 29.39,
+      "endSec": 31.71
+    },
+    {
+      "id": "englishpod-dialogue-0361-012",
+      "text": "How about pizza or maybe some fried chicken?",
+      "startSec": 31.98,
+      "endSec": 34.88
+    },
+    {
+      "id": "englishpod-dialogue-0361-013",
+      "text": "Better yet, let's order some hot dogs.",
+      "startSec": 34.94,
+      "endSec": 37.02
+    },
+    {
+      "id": "englishpod-dialogue-0361-014",
+      "text": "You're a lost cause.",
+      "startSec": 37.32,
+      "endSec": 38.52
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

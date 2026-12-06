@@ -1,0 +1,131 @@
+{
+  "id": "englishpod-dialogue-0279",
+  "title": "EnglishPod 279 · Global View - Drugs",
+  "englishTitle": "Global View - Drugs",
+  "category": "beginner",
+  "lesson": 279,
+  "audioUrl": "/englishpod/englishpod-dialogue-0279.mp3",
+  "kind": "dg",
+  "pdfSha256": "33d0faedd96fc5ef4587a3ca26f944341287a66d93c0ddb6b0d607b6a677f865",
+  "duration": 55.249,
+  "content": "EnglishPod.com.\nHey man, you wanna buy some weed?\nSome what?\nWeed, you know, pot, ganja, Mary Jane, some chronic.\nOh, uh, no thanks.\nI also have blow if you prefer to do a few blinds.\nNo, I'm okay, really.\nCome on man, I even got dope and acid, try some.\nDo you really have all of these drugs?\nWhere do you get them from?\nI got my connections.\nJust tell me what you want, and I'll even give you an ounce for free.\nHmm, sounds good.\nLet's see.\nI want...\nYeah?\nI want you to put your hands behind your head.\nYou are under arrest.\nDon't!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0279-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0279-002",
+      "text": "Hey man, you wanna buy some weed?",
+      "startSec": 5.85,
+      "endSec": 8.73
+    },
+    {
+      "id": "englishpod-dialogue-0279-003",
+      "text": "Some what?",
+      "startSec": 9.13,
+      "endSec": 10.05
+    },
+    {
+      "id": "englishpod-dialogue-0279-004",
+      "text": "Weed, you know, pot, ganja, Mary Jane, some chronic.",
+      "startSec": 10.65,
+      "endSec": 16.33
+    },
+    {
+      "id": "englishpod-dialogue-0279-005",
+      "text": "Oh, uh, no thanks.",
+      "startSec": 16.91,
+      "endSec": 19.41
+    },
+    {
+      "id": "englishpod-dialogue-0279-006",
+      "text": "I also have blow if you prefer to do a few blinds.",
+      "startSec": 19.89,
+      "endSec": 23.25
+    },
+    {
+      "id": "englishpod-dialogue-0279-007",
+      "text": "No, I'm okay, really.",
+      "startSec": 23.27,
+      "endSec": 24.89
+    },
+    {
+      "id": "englishpod-dialogue-0279-008",
+      "text": "Come on man, I even got dope and acid, try some.",
+      "startSec": 25.01,
+      "endSec": 29.19
+    },
+    {
+      "id": "englishpod-dialogue-0279-009",
+      "text": "Do you really have all of these drugs?",
+      "startSec": 29.45,
+      "endSec": 31.63
+    },
+    {
+      "id": "englishpod-dialogue-0279-010",
+      "text": "Where do you get them from?",
+      "startSec": 32.05,
+      "endSec": 33.45
+    },
+    {
+      "id": "englishpod-dialogue-0279-011",
+      "text": "I got my connections.",
+      "startSec": 33.93,
+      "endSec": 35.29
+    },
+    {
+      "id": "englishpod-dialogue-0279-012",
+      "text": "Just tell me what you want, and I'll even give you an ounce for free.",
+      "startSec": 35.67,
+      "endSec": 39.23
+    },
+    {
+      "id": "englishpod-dialogue-0279-013",
+      "text": "Hmm, sounds good.",
+      "startSec": 39.71,
+      "endSec": 41.13
+    },
+    {
+      "id": "englishpod-dialogue-0279-014",
+      "text": "Let's see.",
+      "startSec": 41.67,
+      "endSec": 42.43
+    },
+    {
+      "id": "englishpod-dialogue-0279-015",
+      "text": "I want...",
+      "startSec": 42.85,
+      "endSec": 44.01
+    },
+    {
+      "id": "englishpod-dialogue-0279-016",
+      "text": "Yeah?",
+      "startSec": 44.01,
+      "endSec": 44.55
+    },
+    {
+      "id": "englishpod-dialogue-0279-017",
+      "text": "I want you to put your hands behind your head.",
+      "startSec": 44.69,
+      "endSec": 47.09
+    },
+    {
+      "id": "englishpod-dialogue-0279-018",
+      "text": "You are under arrest.",
+      "startSec": 47.25,
+      "endSec": 48.25
+    },
+    {
+      "id": "englishpod-dialogue-0279-019",
+      "text": "Don't!",
+      "startSec": 48.61,
+      "endSec": 49.09
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

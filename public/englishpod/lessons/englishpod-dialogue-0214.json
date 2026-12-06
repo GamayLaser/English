@@ -1,0 +1,149 @@
+{
+  "id": "englishpod-dialogue-0214",
+  "title": "EnglishPod 214 · Lesson 214",
+  "englishTitle": "Lesson 214",
+  "category": "beginner",
+  "lesson": 214,
+  "audioUrl": "/englishpod/englishpod-dialogue-0214.mp3",
+  "kind": "dg",
+  "pdfSha256": "f8b8162c21859bc953abefdcafb4a47fb1669e53f64ee55ce5b9f2ca90f351ba",
+  "duration": 64.914,
+  "content": "EnglishPod.com\nOkay, class, settle down.\nI have the results of your individual personality tests.\nI am going to hand them out and if you'd like, you can read them out loud to the rest of the class.\nI'll read mine!\nOkay, go ahead.\nIt says here that I am adventurous, outgoing, and easygoing.\nIt says that I'm a little superstitious and occasionally naive.\nThat's not true.\nWell, the test isn't 100% accurate.\nIs that all it says?\nNo, it also says that I'm open-minded with great ambition, but that I can also be reckless and clumsy.\nThis is stupid.\nOkay, anyone else wants to read theirs?\nI'll go.\nIt says that I'm an extroverted, well-balanced person.\nIt says I am generous, outspoken, and very diligent.\nThis is so true.\nIt also says that I am a magnanimous, eloquent, and daring.\nThis is totally me.\nWhatever.\nThese tests are baloney.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0214-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.44,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0214-002",
+      "text": "Okay, class, settle down.",
+      "startSec": 4.76,
+      "endSec": 6.98
+    },
+    {
+      "id": "englishpod-dialogue-0214-003",
+      "text": "I have the results of your individual personality tests.",
+      "startSec": 7.2,
+      "endSec": 10.46
+    },
+    {
+      "id": "englishpod-dialogue-0214-004",
+      "text": "I am going to hand them out and if you'd like, you can read them out loud to the rest of the class.",
+      "startSec": 10.66,
+      "endSec": 15.2
+    },
+    {
+      "id": "englishpod-dialogue-0214-005",
+      "text": "I'll read mine!",
+      "startSec": 15.36,
+      "endSec": 16.3
+    },
+    {
+      "id": "englishpod-dialogue-0214-006",
+      "text": "Okay, go ahead.",
+      "startSec": 16.7,
+      "endSec": 17.62
+    },
+    {
+      "id": "englishpod-dialogue-0214-007",
+      "text": "It says here that I am adventurous, outgoing, and easygoing.",
+      "startSec": 18.06,
+      "endSec": 21.76
+    },
+    {
+      "id": "englishpod-dialogue-0214-008",
+      "text": "It says that I'm a little superstitious and occasionally naive.",
+      "startSec": 21.92,
+      "endSec": 25.18
+    },
+    {
+      "id": "englishpod-dialogue-0214-009",
+      "text": "That's not true.",
+      "startSec": 25.68,
+      "endSec": 26.68
+    },
+    {
+      "id": "englishpod-dialogue-0214-010",
+      "text": "Well, the test isn't 100% accurate.",
+      "startSec": 27.0,
+      "endSec": 29.72
+    },
+    {
+      "id": "englishpod-dialogue-0214-011",
+      "text": "Is that all it says?",
+      "startSec": 30.14,
+      "endSec": 31.26
+    },
+    {
+      "id": "englishpod-dialogue-0214-012",
+      "text": "No, it also says that I'm open-minded with great ambition, but that I can also be reckless and clumsy.",
+      "startSec": 31.58,
+      "endSec": 38.28
+    },
+    {
+      "id": "englishpod-dialogue-0214-013",
+      "text": "This is stupid.",
+      "startSec": 38.66,
+      "endSec": 39.78
+    },
+    {
+      "id": "englishpod-dialogue-0214-014",
+      "text": "Okay, anyone else wants to read theirs?",
+      "startSec": 40.3,
+      "endSec": 42.68
+    },
+    {
+      "id": "englishpod-dialogue-0214-015",
+      "text": "I'll go.",
+      "startSec": 43.24,
+      "endSec": 43.76
+    },
+    {
+      "id": "englishpod-dialogue-0214-016",
+      "text": "It says that I'm an extroverted, well-balanced person.",
+      "startSec": 44.06,
+      "endSec": 46.64
+    },
+    {
+      "id": "englishpod-dialogue-0214-017",
+      "text": "It says I am generous, outspoken, and very diligent.",
+      "startSec": 46.88,
+      "endSec": 49.64
+    },
+    {
+      "id": "englishpod-dialogue-0214-018",
+      "text": "This is so true.",
+      "startSec": 49.96,
+      "endSec": 51.1
+    },
+    {
+      "id": "englishpod-dialogue-0214-019",
+      "text": "It also says that I am a magnanimous, eloquent, and daring.",
+      "startSec": 51.3,
+      "endSec": 54.66
+    },
+    {
+      "id": "englishpod-dialogue-0214-020",
+      "text": "This is totally me.",
+      "startSec": 55.08,
+      "endSec": 56.32
+    },
+    {
+      "id": "englishpod-dialogue-0214-021",
+      "text": "Whatever.",
+      "startSec": 57.02,
+      "endSec": 57.74
+    },
+    {
+      "id": "englishpod-dialogue-0214-022",
+      "text": "These tests are baloney.",
+      "startSec": 58.14,
+      "endSec": 59.58
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

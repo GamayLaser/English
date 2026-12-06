@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0352",
+  "title": "EnglishPod 352 · The 7 Wonders Of The World",
+  "englishTitle": "The 7 Wonders Of The World",
+  "category": "beginner",
+  "lesson": 352,
+  "audioUrl": "/englishpod/englishpod-dialogue-0352.mp3",
+  "kind": "dg",
+  "pdfSha256": "87b1009d050a53568b79586fe00a9fcbe15e75974bfb89574349d4e10e08cb1d",
+  "duration": 65.567,
+  "content": "Have you seen this news article?\nApparently an organization has made a list to name the new seven wonders of the world and people could vote for them online.\nWow, that's really interesting.\nSo who won?\nWell, the Great Wall of China,\nthe Taj Mahal in India.\nI've been there.\nIt really is an amazing work of architecture and art.\nThe entire complex is made of white marble and in the interior of the tomb the walls are covered with gems and emeralds.\nCool.\nAlso amongst the winners is Petra in Jordan, Machu Picchu in Peru, and the pyramid in Chichen Itza in Mexico.\nWait a minute.\nIt also says that the Christ Redeemer statue in Brazil and the Colosseum in Rome are winners.\nI would love to go to Italy and see the Colosseum.\nStay in the middle like a gladiator.\nWell, let's see if we can find some cheap airfare and we can go towards the end of the year.\nGood idea.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0352-001",
+      "text": "Have you seen this news article?",
+      "startSec": 7.71,
+      "endSec": 9.57
+    },
+    {
+      "id": "englishpod-dialogue-0352-002",
+      "text": "Apparently an organization has made a list to name the new seven wonders of the world and people could vote for them online.",
+      "startSec": 10.27,
+      "endSec": 16.83
+    },
+    {
+      "id": "englishpod-dialogue-0352-003",
+      "text": "Wow, that's really interesting.",
+      "startSec": 17.15,
+      "endSec": 18.67
+    },
+    {
+      "id": "englishpod-dialogue-0352-004",
+      "text": "So who won?",
+      "startSec": 18.85,
+      "endSec": 20.27
+    },
+    {
+      "id": "englishpod-dialogue-0352-005",
+      "text": "Well, the Great Wall of China,",
+      "startSec": 20.59,
+      "endSec": 22.39
+    },
+    {
+      "id": "englishpod-dialogue-0352-006",
+      "text": "the Taj Mahal in India.",
+      "startSec": 22.97,
+      "endSec": 24.39
+    },
+    {
+      "id": "englishpod-dialogue-0352-007",
+      "text": "I've been there.",
+      "startSec": 24.43,
+      "endSec": 25.11
+    },
+    {
+      "id": "englishpod-dialogue-0352-008",
+      "text": "It really is an amazing work of architecture and art.",
+      "startSec": 25.49,
+      "endSec": 28.21
+    },
+    {
+      "id": "englishpod-dialogue-0352-009",
+      "text": "The entire complex is made of white marble and in the interior of the tomb the walls are covered with gems and emeralds.",
+      "startSec": 28.51,
+      "endSec": 35.33
+    },
+    {
+      "id": "englishpod-dialogue-0352-010",
+      "text": "Cool.",
+      "startSec": 35.47,
+      "endSec": 36.03
+    },
+    {
+      "id": "englishpod-dialogue-0352-011",
+      "text": "Also amongst the winners is Petra in Jordan, Machu Picchu in Peru, and the pyramid in Chichen Itza in Mexico.",
+      "startSec": 36.65,
+      "endSec": 43.93
+    },
+    {
+      "id": "englishpod-dialogue-0352-012",
+      "text": "Wait a minute.",
+      "startSec": 44.43,
+      "endSec": 44.97
+    },
+    {
+      "id": "englishpod-dialogue-0352-013",
+      "text": "It also says that the Christ Redeemer statue in Brazil and the Colosseum in Rome are winners.",
+      "startSec": 45.23,
+      "endSec": 50.53
+    },
+    {
+      "id": "englishpod-dialogue-0352-014",
+      "text": "I would love to go to Italy and see the Colosseum.",
+      "startSec": 51.13,
+      "endSec": 53.77
+    },
+    {
+      "id": "englishpod-dialogue-0352-015",
+      "text": "Stay in the middle like a gladiator.",
+      "startSec": 53.89,
+      "endSec": 55.71
+    },
+    {
+      "id": "englishpod-dialogue-0352-016",
+      "text": "Well, let's see if we can find some cheap airfare and we can go towards the end of the year.",
+      "startSec": 56.13,
+      "endSec": 60.25
+    },
+    {
+      "id": "englishpod-dialogue-0352-017",
+      "text": "Good idea.",
+      "startSec": 60.41,
+      "endSec": 61.07
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

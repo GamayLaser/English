@@ -1,0 +1,101 @@
+{
+  "id": "englishpod-dialogue-0359",
+  "title": "EnglishPod 359 · E-mail Scam",
+  "englishTitle": "E-mail Scam",
+  "category": "beginner",
+  "lesson": 359,
+  "audioUrl": "/englishpod/englishpod-dialogue-0359.mp3",
+  "kind": "dg",
+  "pdfSha256": "2b3d304c652fec06dcdf2d99c0f46689efd8375dedcda827afb77e0c5720fa44",
+  "duration": 36.911,
+  "content": "EnglishPod.com I\ngot an urgent email from Tom.\nHe says he's in London and got robbed and needs us to wire him some money for his hotel.\nWhat?\nThat sounds really dodgy to me.\nNo way.\nTom is an honest person.\nHe wouldn't lie to me.\nNo, I mean it seems like someone may have hacked his email account and sent that out.\nI mean think about it.\nWhy would he email you instead of calling you?\nDo you really think someone is trying to scam people into sending money?\nFor sure.\nThere's so many con artists out there you never really know.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0359-001",
+      "text": "EnglishPod.com I",
+      "startSec": 1.48,
+      "endSec": 3.4
+    },
+    {
+      "id": "englishpod-dialogue-0359-002",
+      "text": "got an urgent email from Tom.",
+      "startSec": 6.51,
+      "endSec": 7.83
+    },
+    {
+      "id": "englishpod-dialogue-0359-003",
+      "text": "He says he's in London and got robbed and needs us to wire him some money for his hotel.",
+      "startSec": 8.09,
+      "endSec": 11.57
+    },
+    {
+      "id": "englishpod-dialogue-0359-004",
+      "text": "What?",
+      "startSec": 11.77,
+      "endSec": 12.31
+    },
+    {
+      "id": "englishpod-dialogue-0359-005",
+      "text": "That sounds really dodgy to me.",
+      "startSec": 12.69,
+      "endSec": 14.67
+    },
+    {
+      "id": "englishpod-dialogue-0359-006",
+      "text": "No way.",
+      "startSec": 14.79,
+      "endSec": 15.55
+    },
+    {
+      "id": "englishpod-dialogue-0359-007",
+      "text": "Tom is an honest person.",
+      "startSec": 15.55,
+      "endSec": 16.84
+    },
+    {
+      "id": "englishpod-dialogue-0359-008",
+      "text": "He wouldn't lie to me.",
+      "startSec": 16.84,
+      "endSec": 17.69
+    },
+    {
+      "id": "englishpod-dialogue-0359-009",
+      "text": "No, I mean it seems like someone may have hacked his email account and sent that out.",
+      "startSec": 18.01,
+      "endSec": 22.19
+    },
+    {
+      "id": "englishpod-dialogue-0359-010",
+      "text": "I mean think about it.",
+      "startSec": 22.49,
+      "endSec": 23.53
+    },
+    {
+      "id": "englishpod-dialogue-0359-011",
+      "text": "Why would he email you instead of calling you?",
+      "startSec": 23.67,
+      "endSec": 25.79
+    },
+    {
+      "id": "englishpod-dialogue-0359-012",
+      "text": "Do you really think someone is trying to scam people into sending money?",
+      "startSec": 25.97,
+      "endSec": 28.85
+    },
+    {
+      "id": "englishpod-dialogue-0359-013",
+      "text": "For sure.",
+      "startSec": 29.07,
+      "endSec": 29.67
+    },
+    {
+      "id": "englishpod-dialogue-0359-014",
+      "text": "There's so many con artists out there you never really know.",
+      "startSec": 29.91,
+      "endSec": 32.67
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

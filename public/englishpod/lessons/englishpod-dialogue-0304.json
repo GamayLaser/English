@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0304",
+  "title": "EnglishPod 304 · Daily Life - Neat Freak",
+  "englishTitle": "Daily Life - Neat Freak",
+  "category": "beginner",
+  "lesson": 304,
+  "audioUrl": "/englishpod/englishpod-dialogue-0304.mp3",
+  "kind": "dg",
+  "pdfSha256": "18c92fe8db273e81a40dba8c0ec73adc02d151cff821cf916606ddb3a4110453",
+  "duration": 51.043,
+  "content": "This bathroom is a pig's die.\nHelen, why do you keep flushing the toilet?\nWhat's wrong?\nI just can't stand it.\nIt's really gross in here.\nThere's a stain on the toilet seat and the floor was wet and slippery, so I cleaned it.\nYou did what?\nHelen, I know it's gross but I've seen many public washrooms that are much worse.\nWhy are you cleaning the countertop?\nAre you out of your mind?\nI can't help myself.\nIt's just so disgusting in here Helen.\nThis is not like your own bathroom Just leave it to the cleaners.\nOkay.\nHang on.\nI'm just gonna quickly wipe this sink and sweep the floor You're sucked a neat freak.\nI'm out here",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0304-001",
+      "text": "This bathroom is a pig's die.",
+      "startSec": 5.08,
+      "endSec": 6.96
+    },
+    {
+      "id": "englishpod-dialogue-0304-002",
+      "text": "Helen, why do you keep flushing the toilet?",
+      "startSec": 7.38,
+      "endSec": 9.88
+    },
+    {
+      "id": "englishpod-dialogue-0304-003",
+      "text": "What's wrong?",
+      "startSec": 10.2,
+      "endSec": 10.8
+    },
+    {
+      "id": "englishpod-dialogue-0304-004",
+      "text": "I just can't stand it.",
+      "startSec": 11.28,
+      "endSec": 12.36
+    },
+    {
+      "id": "englishpod-dialogue-0304-005",
+      "text": "It's really gross in here.",
+      "startSec": 12.4,
+      "endSec": 13.54
+    },
+    {
+      "id": "englishpod-dialogue-0304-006",
+      "text": "There's a stain on the toilet seat and the floor was wet and slippery, so I cleaned it.",
+      "startSec": 13.8,
+      "endSec": 17.88
+    },
+    {
+      "id": "englishpod-dialogue-0304-007",
+      "text": "You did what?",
+      "startSec": 18.24,
+      "endSec": 19.18
+    },
+    {
+      "id": "englishpod-dialogue-0304-008",
+      "text": "Helen, I know it's gross but I've seen many public washrooms that are much worse.",
+      "startSec": 19.64,
+      "endSec": 23.62
+    },
+    {
+      "id": "englishpod-dialogue-0304-009",
+      "text": "Why are you cleaning the countertop?",
+      "startSec": 24.2,
+      "endSec": 26.34
+    },
+    {
+      "id": "englishpod-dialogue-0304-010",
+      "text": "Are you out of your mind?",
+      "startSec": 26.66,
+      "endSec": 28.0
+    },
+    {
+      "id": "englishpod-dialogue-0304-011",
+      "text": "I can't help myself.",
+      "startSec": 28.0,
+      "endSec": 29.5
+    },
+    {
+      "id": "englishpod-dialogue-0304-012",
+      "text": "It's just so disgusting in here Helen.",
+      "startSec": 29.6,
+      "endSec": 31.7
+    },
+    {
+      "id": "englishpod-dialogue-0304-013",
+      "text": "This is not like your own bathroom Just leave it to the cleaners.",
+      "startSec": 31.82,
+      "endSec": 35.42
+    },
+    {
+      "id": "englishpod-dialogue-0304-014",
+      "text": "Okay.",
+      "startSec": 35.42,
+      "endSec": 35.71
+    },
+    {
+      "id": "englishpod-dialogue-0304-015",
+      "text": "Hang on.",
+      "startSec": 35.71,
+      "endSec": 36.43
+    },
+    {
+      "id": "englishpod-dialogue-0304-016",
+      "text": "I'm just gonna quickly wipe this sink and sweep the floor You're sucked a neat freak.",
+      "startSec": 36.43,
+      "endSec": 40.48
+    },
+    {
+      "id": "englishpod-dialogue-0304-017",
+      "text": "I'm out here",
+      "startSec": 40.62,
+      "endSec": 41.5
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

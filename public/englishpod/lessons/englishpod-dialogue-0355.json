@@ -1,0 +1,71 @@
+{
+  "id": "englishpod-dialogue-0355",
+  "title": "EnglishPod 355 · Lending Money",
+  "englishTitle": "Lending Money",
+  "category": "beginner",
+  "lesson": 355,
+  "audioUrl": "/englishpod/englishpod-dialogue-0355.mp3",
+  "kind": "dg",
+  "pdfSha256": "c8b57906d17709d573d59276f1f1c53a4b743741e197e084d3fee22acfd9b9ae",
+  "duration": 33.097,
+  "content": "EnglishPod.com\nCan I borrow five bucks?\nNo.\nCome on, I'll pay you back on Tuesday.\nLast time I lent you money, you never paid me back.\nI promise, if you lend me five dollars today, I will repay you in full next week.\nOkay, but I'm taking your skateboard as collateral.\nFine, can't believe you don't trust me.\nIt's nothing personal, just business.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0355-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.46,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0355-002",
+      "text": "Can I borrow five bucks?",
+      "startSec": 7.26,
+      "endSec": 9.0
+    },
+    {
+      "id": "englishpod-dialogue-0355-003",
+      "text": "No.",
+      "startSec": 9.34,
+      "endSec": 9.7
+    },
+    {
+      "id": "englishpod-dialogue-0355-004",
+      "text": "Come on, I'll pay you back on Tuesday.",
+      "startSec": 10.06,
+      "endSec": 11.96
+    },
+    {
+      "id": "englishpod-dialogue-0355-005",
+      "text": "Last time I lent you money, you never paid me back.",
+      "startSec": 12.52,
+      "endSec": 15.1
+    },
+    {
+      "id": "englishpod-dialogue-0355-006",
+      "text": "I promise, if you lend me five dollars today, I will repay you in full next week.",
+      "startSec": 15.5,
+      "endSec": 20.08
+    },
+    {
+      "id": "englishpod-dialogue-0355-007",
+      "text": "Okay, but I'm taking your skateboard as collateral.",
+      "startSec": 20.58,
+      "endSec": 23.32
+    },
+    {
+      "id": "englishpod-dialogue-0355-008",
+      "text": "Fine, can't believe you don't trust me.",
+      "startSec": 23.74,
+      "endSec": 25.92
+    },
+    {
+      "id": "englishpod-dialogue-0355-009",
+      "text": "It's nothing personal, just business.",
+      "startSec": 26.06,
+      "endSec": 28.08
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "id": "englishpod-dialogue-0204",
+  "title": "EnglishPod 204 · Lesson 204",
+  "englishTitle": "Lesson 204",
+  "category": "beginner",
+  "lesson": 204,
+  "audioUrl": "/englishpod/englishpod-dialogue-0204.mp3",
+  "kind": "dg",
+  "pdfSha256": "53e93e73ad963484940381925a7ea5fc50ef963038235c2eb41d8a6862d2f9ae",
+  "duration": 96.705,
+  "content": "Your Honor, ladies and gentlemen of the jury,\nmy client Robert Malone has been accused of a crime he did not commit.\nThe prosecution has accused my client of being a pickpocket.\nI know we have heard the testimony of many people here today.\nPeople who claimed the defendant, my client, stole their wallets.\nI feel sorry for these victims.\nI really do.\nbut my client is innocent.\nLet's look at the facts.\nNumber one,\nthese so-called witnesses did not actually see the defendant steal anything.\nNumber two, when the police stopped him he did not have any of the stolen wallets.\nThere is no evidence.\nTherefore, ladies and gentlemen of the jury, I ask you to think carefully before giving your verdict.\nLook at the facts.\nLook at the evidence.\nMy client is innocent.\nLadies and gentlemen of the jury, have you reached a verdict?\nYes, Your Honor.\nOur verdict is not guilty.\nThank you so much.\nYou were great.\nThank you for all your hard work.\nYou're welcome, Robert.\nI knew you were innocent, so my job was easy.\nTake care of yourself, okay?\nThanks once again.\nHey, where's my wallet?\nLet's do it.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0204-001",
+      "text": "Your Honor, ladies and gentlemen of the jury,",
+      "startSec": 5.22,
+      "endSec": 8.8
+    },
+    {
+      "id": "englishpod-dialogue-0204-002",
+      "text": "my client Robert Malone has been accused of a crime he did not commit.",
+      "startSec": 9.38,
+      "endSec": 13.7
+    },
+    {
+      "id": "englishpod-dialogue-0204-003",
+      "text": "The prosecution has accused my client of being a pickpocket.",
+      "startSec": 14.22,
+      "endSec": 17.3
+    },
+    {
+      "id": "englishpod-dialogue-0204-004",
+      "text": "I know we have heard the testimony of many people here today.",
+      "startSec": 17.76,
+      "endSec": 21.2
+    },
+    {
+      "id": "englishpod-dialogue-0204-005",
+      "text": "People who claimed the defendant, my client, stole their wallets.",
+      "startSec": 21.72,
+      "endSec": 25.26
+    },
+    {
+      "id": "englishpod-dialogue-0204-006",
+      "text": "I feel sorry for these victims.",
+      "startSec": 25.6,
+      "endSec": 27.52
+    },
+    {
+      "id": "englishpod-dialogue-0204-007",
+      "text": "I really do.",
+      "startSec": 27.86,
+      "endSec": 28.74
+    },
+    {
+      "id": "englishpod-dialogue-0204-008",
+      "text": "but my client is innocent.",
+      "startSec": 28.74,
+      "endSec": 31.38
+    },
+    {
+      "id": "englishpod-dialogue-0204-009",
+      "text": "Let's look at the facts.",
+      "startSec": 33.42,
+      "endSec": 34.88
+    },
+    {
+      "id": "englishpod-dialogue-0204-010",
+      "text": "Number one,",
+      "startSec": 35.58,
+      "endSec": 36.18
+    },
+    {
+      "id": "englishpod-dialogue-0204-011",
+      "text": "these so-called witnesses did not actually see the defendant steal anything.",
+      "startSec": 36.76,
+      "endSec": 43.12
+    },
+    {
+      "id": "englishpod-dialogue-0204-012",
+      "text": "Number two, when the police stopped him he did not have any of the stolen wallets.",
+      "startSec": 43.78,
+      "endSec": 48.74
+    },
+    {
+      "id": "englishpod-dialogue-0204-013",
+      "text": "There is no evidence.",
+      "startSec": 49.32,
+      "endSec": 52.0
+    },
+    {
+      "id": "englishpod-dialogue-0204-014",
+      "text": "Therefore, ladies and gentlemen of the jury, I ask you to think carefully before giving your verdict.",
+      "startSec": 52.88,
+      "endSec": 58.1
+    },
+    {
+      "id": "englishpod-dialogue-0204-015",
+      "text": "Look at the facts.",
+      "startSec": 58.56,
+      "endSec": 59.58
+    },
+    {
+      "id": "englishpod-dialogue-0204-016",
+      "text": "Look at the evidence.",
+      "startSec": 60.02,
+      "endSec": 61.36
+    },
+    {
+      "id": "englishpod-dialogue-0204-017",
+      "text": "My client is innocent.",
+      "startSec": 62.2,
+      "endSec": 64.6
+    },
+    {
+      "id": "englishpod-dialogue-0204-018",
+      "text": "Ladies and gentlemen of the jury, have you reached a verdict?",
+      "startSec": 66.72,
+      "endSec": 69.76
+    },
+    {
+      "id": "englishpod-dialogue-0204-019",
+      "text": "Yes, Your Honor.",
+      "startSec": 70.4,
+      "endSec": 71.3
+    },
+    {
+      "id": "englishpod-dialogue-0204-020",
+      "text": "Our verdict is not guilty.",
+      "startSec": 71.76,
+      "endSec": 73.64
+    },
+    {
+      "id": "englishpod-dialogue-0204-021",
+      "text": "Thank you so much.",
+      "startSec": 74.92,
+      "endSec": 76.6
+    },
+    {
+      "id": "englishpod-dialogue-0204-022",
+      "text": "You were great.",
+      "startSec": 76.82,
+      "endSec": 77.46
+    },
+    {
+      "id": "englishpod-dialogue-0204-023",
+      "text": "Thank you for all your hard work.",
+      "startSec": 77.94,
+      "endSec": 79.5
+    },
+    {
+      "id": "englishpod-dialogue-0204-024",
+      "text": "You're welcome, Robert.",
+      "startSec": 80.14,
+      "endSec": 81.18
+    },
+    {
+      "id": "englishpod-dialogue-0204-025",
+      "text": "I knew you were innocent, so my job was easy.",
+      "startSec": 81.42,
+      "endSec": 83.74
+    },
+    {
+      "id": "englishpod-dialogue-0204-026",
+      "text": "Take care of yourself, okay?",
+      "startSec": 84.06,
+      "endSec": 85.16
+    },
+    {
+      "id": "englishpod-dialogue-0204-027",
+      "text": "Thanks once again.",
+      "startSec": 85.68,
+      "endSec": 87.0
+    },
+    {
+      "id": "englishpod-dialogue-0204-028",
+      "text": "Hey, where's my wallet?",
+      "startSec": 90.36,
+      "endSec": 92.22
+    },
+    {
+      "id": "englishpod-dialogue-0204-029",
+      "text": "Let's do it.",
+      "startSec": 92.22,
+      "endSec": 92.58
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

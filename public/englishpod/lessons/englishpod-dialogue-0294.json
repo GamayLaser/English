@@ -1,0 +1,137 @@
+{
+  "id": "englishpod-dialogue-0294",
+  "title": "EnglishPod 294 · Daily Life - Picking A University",
+  "englishTitle": "Daily Life - Picking A University",
+  "category": "beginner",
+  "lesson": 294,
+  "audioUrl": "/englishpod/englishpod-dialogue-0294.mp3",
+  "kind": "dg",
+  "pdfSha256": "ace245de5641b64877337e13bfd39335730fc08f057a0e38b8f49d8560f836bd",
+  "duration": 59.977,
+  "content": "EnglishPod.com\nI've never heard of Amlion College.\nCould you?\nOf course, sir.\nLet me give you a brief overview.\nAmlion College is located in the center of New York City.\nThe school covers a wide range of academic subjects, and 80% of the courses are transferable to other state universities.\nAnd last year, Amlion College was ranked number one in terms of graduate employment.\nInteresting.\nAnd what about the tuition fees then?\nYou'll be looking at somewhere around 15,000 US dollars per semester.\nOkay, well...\nAnd did I mention our on-campus housing?\nStudents can stay in our newly renovated dorms for as little as $3,000 per month.\nSounds good!\nWell, I'll just grab one of your flyers.\nSir!\nYou got the wrong flyer!\nSir!\nSir!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0294-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0294-002",
+      "text": "I've never heard of Amlion College.",
+      "startSec": 6.28,
+      "endSec": 9.74
+    },
+    {
+      "id": "englishpod-dialogue-0294-003",
+      "text": "Could you?",
+      "startSec": 10.08,
+      "endSec": 10.76
+    },
+    {
+      "id": "englishpod-dialogue-0294-004",
+      "text": "Of course, sir.",
+      "startSec": 10.98,
+      "endSec": 11.78
+    },
+    {
+      "id": "englishpod-dialogue-0294-005",
+      "text": "Let me give you a brief overview.",
+      "startSec": 11.82,
+      "endSec": 13.12
+    },
+    {
+      "id": "englishpod-dialogue-0294-006",
+      "text": "Amlion College is located in the center of New York City.",
+      "startSec": 13.76,
+      "endSec": 16.54
+    },
+    {
+      "id": "englishpod-dialogue-0294-007",
+      "text": "The school covers a wide range of academic subjects, and 80% of the courses are transferable to other state universities.",
+      "startSec": 16.82,
+      "endSec": 23.06
+    },
+    {
+      "id": "englishpod-dialogue-0294-008",
+      "text": "And last year, Amlion College was ranked number one in terms of graduate employment.",
+      "startSec": 23.5,
+      "endSec": 26.84
+    },
+    {
+      "id": "englishpod-dialogue-0294-009",
+      "text": "Interesting.",
+      "startSec": 27.16,
+      "endSec": 27.8
+    },
+    {
+      "id": "englishpod-dialogue-0294-010",
+      "text": "And what about the tuition fees then?",
+      "startSec": 28.26,
+      "endSec": 30.84
+    },
+    {
+      "id": "englishpod-dialogue-0294-011",
+      "text": "You'll be looking at somewhere around 15,000 US dollars per semester.",
+      "startSec": 31.18,
+      "endSec": 34.24
+    },
+    {
+      "id": "englishpod-dialogue-0294-012",
+      "text": "Okay, well...",
+      "startSec": 36.3,
+      "endSec": 37.38
+    },
+    {
+      "id": "englishpod-dialogue-0294-013",
+      "text": "And did I mention our on-campus housing?",
+      "startSec": 37.38,
+      "endSec": 39.08
+    },
+    {
+      "id": "englishpod-dialogue-0294-014",
+      "text": "Students can stay in our newly renovated dorms for as little as $3,000 per month.",
+      "startSec": 39.2,
+      "endSec": 43.04
+    },
+    {
+      "id": "englishpod-dialogue-0294-015",
+      "text": "Sounds good!",
+      "startSec": 43.38,
+      "endSec": 44.58
+    },
+    {
+      "id": "englishpod-dialogue-0294-016",
+      "text": "Well, I'll just grab one of your flyers.",
+      "startSec": 45.1,
+      "endSec": 47.82
+    },
+    {
+      "id": "englishpod-dialogue-0294-017",
+      "text": "Sir!",
+      "startSec": 52.82,
+      "endSec": 53.26
+    },
+    {
+      "id": "englishpod-dialogue-0294-018",
+      "text": "You got the wrong flyer!",
+      "startSec": 53.46,
+      "endSec": 54.7
+    },
+    {
+      "id": "englishpod-dialogue-0294-019",
+      "text": "Sir!",
+      "startSec": 54.9,
+      "endSec": 55.32
+    },
+    {
+      "id": "englishpod-dialogue-0294-020",
+      "text": "Sir!",
+      "startSec": 55.78,
+      "endSec": 56.26
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

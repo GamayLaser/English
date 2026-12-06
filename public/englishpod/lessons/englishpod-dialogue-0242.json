@@ -1,0 +1,257 @@
+{
+  "id": "englishpod-dialogue-0242",
+  "title": "EnglishPod 242 · Global View - Learning The Piano",
+  "englishTitle": "Global View - Learning The Piano",
+  "category": "beginner",
+  "lesson": 242,
+  "audioUrl": "/englishpod/englishpod-dialogue-0242.mp3",
+  "kind": "dg",
+  "pdfSha256": "a8c42b264cc2020cb114c1acba0543e7d421ed89e2b1da7256c61a0e234f2d59",
+  "duration": 133.59,
+  "content": "EnglishPod.com\nHi Cody, how did practicing go this week?\nWell, I had several tests and an oral presentation this week, so I didn't get a chance to memorize the second page.\nBut I think I mastered the tricky section.\nGreat!\nWarm up with some scales and arpeggios first.\nGood, good.\nThis week, work on keeping the rhythm steady when you play the last part with the 16th notes.\nNow, let's take a look at this tricky section.\nCharlene, before I start, I was wondering if it was okay if I put a small crescendo in here and then a decrescendo back to pianissimo again over here.\nHmm.\nIt might work.\nI'll have to hear it.\nShow me what you've done.\nNot bad.\nIt was horrible.\nI played it much better at home.\nOh, it's just nerves.\nJust play the right hand for now.\nOne, two, three, four, five, six, ta, t, triple e, t.\nGood, good.\nDon't forget the accidentals.\nThe key signature says that note should be a G sharp, but now it's a G natural.\nNow add the bass clef.\nOh, you're going too fast.\nRemember the tempo for this piece is andante.\nIs that better?\nYes, much better.\nWatch where you lift your foot off the pedal.\nWhat was that?\nSorry, the stretch for that octave is always hard to make.\nThat's okay.\nKeep going.\nYou're moving ahead by leaps and bounds.\nWatch your dynamics.\nKeep your elbows lifted.\nRemember to stroke the keys.\nDon't pound.\nThat's better.\nRemember that as a pianist or any other musician your technique will be what separates you from the pack just as much or as more so as your musicianship.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0242-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.44,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0242-002",
+      "text": "Hi Cody, how did practicing go this week?",
+      "startSec": 6.0,
+      "endSec": 8.28
+    },
+    {
+      "id": "englishpod-dialogue-0242-003",
+      "text": "Well, I had several tests and an oral presentation this week, so I didn't get a chance to memorize the second page.",
+      "startSec": 8.8,
+      "endSec": 14.86
+    },
+    {
+      "id": "englishpod-dialogue-0242-004",
+      "text": "But I think I mastered the tricky section.",
+      "startSec": 15.14,
+      "endSec": 16.98
+    },
+    {
+      "id": "englishpod-dialogue-0242-005",
+      "text": "Great!",
+      "startSec": 17.26,
+      "endSec": 17.56
+    },
+    {
+      "id": "englishpod-dialogue-0242-006",
+      "text": "Warm up with some scales and arpeggios first.",
+      "startSec": 18.14,
+      "endSec": 20.36
+    },
+    {
+      "id": "englishpod-dialogue-0242-007",
+      "text": "Good, good.",
+      "startSec": 24.88,
+      "endSec": 25.92
+    },
+    {
+      "id": "englishpod-dialogue-0242-008",
+      "text": "This week, work on keeping the rhythm steady when you play the last part with the 16th notes.",
+      "startSec": 26.36,
+      "endSec": 31.82
+    },
+    {
+      "id": "englishpod-dialogue-0242-009",
+      "text": "Now, let's take a look at this tricky section.",
+      "startSec": 32.46,
+      "endSec": 34.3
+    },
+    {
+      "id": "englishpod-dialogue-0242-010",
+      "text": "Charlene, before I start, I was wondering if it was okay if I put a small crescendo in here and then a decrescendo back to pianissimo again over here.",
+      "startSec": 34.68,
+      "endSec": 43.56
+    },
+    {
+      "id": "englishpod-dialogue-0242-011",
+      "text": "Hmm.",
+      "startSec": 43.56,
+      "endSec": 44.32
+    },
+    {
+      "id": "englishpod-dialogue-0242-012",
+      "text": "It might work.",
+      "startSec": 44.54,
+      "endSec": 45.3
+    },
+    {
+      "id": "englishpod-dialogue-0242-013",
+      "text": "I'll have to hear it.",
+      "startSec": 45.76,
+      "endSec": 46.76
+    },
+    {
+      "id": "englishpod-dialogue-0242-014",
+      "text": "Show me what you've done.",
+      "startSec": 47.08,
+      "endSec": 47.98
+    },
+    {
+      "id": "englishpod-dialogue-0242-015",
+      "text": "Not bad.",
+      "startSec": 61.88,
+      "endSec": 62.74
+    },
+    {
+      "id": "englishpod-dialogue-0242-016",
+      "text": "It was horrible.",
+      "startSec": 63.2,
+      "endSec": 64.16
+    },
+    {
+      "id": "englishpod-dialogue-0242-017",
+      "text": "I played it much better at home.",
+      "startSec": 64.68,
+      "endSec": 66.2
+    },
+    {
+      "id": "englishpod-dialogue-0242-018",
+      "text": "Oh, it's just nerves.",
+      "startSec": 66.2,
+      "endSec": 67.76
+    },
+    {
+      "id": "englishpod-dialogue-0242-019",
+      "text": "Just play the right hand for now.",
+      "startSec": 68.12,
+      "endSec": 70.04
+    },
+    {
+      "id": "englishpod-dialogue-0242-020",
+      "text": "One, two, three, four, five, six, ta, t, triple e, t.",
+      "startSec": 70.66,
+      "endSec": 75.84
+    },
+    {
+      "id": "englishpod-dialogue-0242-021",
+      "text": "Good, good.",
+      "startSec": 76.18,
+      "endSec": 77.02
+    },
+    {
+      "id": "englishpod-dialogue-0242-022",
+      "text": "Don't forget the accidentals.",
+      "startSec": 77.46,
+      "endSec": 78.76
+    },
+    {
+      "id": "englishpod-dialogue-0242-023",
+      "text": "The key signature says that note should be a G sharp, but now it's a G natural.",
+      "startSec": 79.3,
+      "endSec": 83.72
+    },
+    {
+      "id": "englishpod-dialogue-0242-024",
+      "text": "Now add the bass clef.",
+      "startSec": 84.4,
+      "endSec": 86.08
+    },
+    {
+      "id": "englishpod-dialogue-0242-025",
+      "text": "Oh, you're going too fast.",
+      "startSec": 87.18,
+      "endSec": 89.04
+    },
+    {
+      "id": "englishpod-dialogue-0242-026",
+      "text": "Remember the tempo for this piece is andante.",
+      "startSec": 89.78,
+      "endSec": 92.1
+    },
+    {
+      "id": "englishpod-dialogue-0242-027",
+      "text": "Is that better?",
+      "startSec": 96.16,
+      "endSec": 97.2
+    },
+    {
+      "id": "englishpod-dialogue-0242-028",
+      "text": "Yes, much better.",
+      "startSec": 97.6,
+      "endSec": 98.82
+    },
+    {
+      "id": "englishpod-dialogue-0242-029",
+      "text": "Watch where you lift your foot off the pedal.",
+      "startSec": 99.28,
+      "endSec": 101.3
+    },
+    {
+      "id": "englishpod-dialogue-0242-030",
+      "text": "What was that?",
+      "startSec": 101.8,
+      "endSec": 102.5
+    },
+    {
+      "id": "englishpod-dialogue-0242-031",
+      "text": "Sorry, the stretch for that octave is always hard to make.",
+      "startSec": 103.16,
+      "endSec": 106.08
+    },
+    {
+      "id": "englishpod-dialogue-0242-032",
+      "text": "That's okay.",
+      "startSec": 106.36,
+      "endSec": 107.02
+    },
+    {
+      "id": "englishpod-dialogue-0242-033",
+      "text": "Keep going.",
+      "startSec": 107.18,
+      "endSec": 107.7
+    },
+    {
+      "id": "englishpod-dialogue-0242-034",
+      "text": "You're moving ahead by leaps and bounds.",
+      "startSec": 107.82,
+      "endSec": 109.92
+    },
+    {
+      "id": "englishpod-dialogue-0242-035",
+      "text": "Watch your dynamics.",
+      "startSec": 110.8,
+      "endSec": 111.84
+    },
+    {
+      "id": "englishpod-dialogue-0242-036",
+      "text": "Keep your elbows lifted.",
+      "startSec": 112.56,
+      "endSec": 113.98
+    },
+    {
+      "id": "englishpod-dialogue-0242-037",
+      "text": "Remember to stroke the keys.",
+      "startSec": 114.8,
+      "endSec": 116.44
+    },
+    {
+      "id": "englishpod-dialogue-0242-038",
+      "text": "Don't pound.",
+      "startSec": 116.64,
+      "endSec": 117.22
+    },
+    {
+      "id": "englishpod-dialogue-0242-039",
+      "text": "That's better.",
+      "startSec": 117.9,
+      "endSec": 118.76
+    },
+    {
+      "id": "englishpod-dialogue-0242-040",
+      "text": "Remember that as a pianist or any other musician your technique will be what separates you from the pack just as much or as more so as your musicianship.",
+      "startSec": 119.46,
+      "endSec": 128.6
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

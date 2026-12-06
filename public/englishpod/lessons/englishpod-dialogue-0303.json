@@ -1,0 +1,95 @@
+{
+  "id": "englishpod-dialogue-0303",
+  "title": "EnglishPod 303 · Daily Life - Mexican Food",
+  "englishTitle": "Daily Life - Mexican Food",
+  "category": "beginner",
+  "lesson": 303,
+  "audioUrl": "/englishpod/englishpod-dialogue-0303.mp3",
+  "kind": "dg",
+  "pdfSha256": "adbea78047d348e854a731edde8dd69d86857bc88710448cc5996e10cd9ab993",
+  "duration": 40.542,
+  "content": "EnglishPod.com\nHello sir, welcome to Pistol Air Restaurant.\nMay I take your order?\nYes, I would like the chicken, cheese and chiladas with a side of guacamole.\nSorry sir, but we ran out of chicken.\nMay I suggest our delicious beef burritos or cheese quesadillas?\nBoth include a side of guacamole and jalapenos.\nSure, I'll have the burrito.\nDo you have nachos?\nOf course sir, our nachos come with melted cheese and chili.\nSounds good.\nWould you like anything to drink?\nSure, I'll have a corona.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0303-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0303-002",
+      "text": "Hello sir, welcome to Pistol Air Restaurant.",
+      "startSec": 5.64,
+      "endSec": 8.86
+    },
+    {
+      "id": "englishpod-dialogue-0303-003",
+      "text": "May I take your order?",
+      "startSec": 8.86,
+      "endSec": 9.86
+    },
+    {
+      "id": "englishpod-dialogue-0303-004",
+      "text": "Yes, I would like the chicken, cheese and chiladas with a side of guacamole.",
+      "startSec": 10.48,
+      "endSec": 14.82
+    },
+    {
+      "id": "englishpod-dialogue-0303-005",
+      "text": "Sorry sir, but we ran out of chicken.",
+      "startSec": 14.98,
+      "endSec": 17.16
+    },
+    {
+      "id": "englishpod-dialogue-0303-006",
+      "text": "May I suggest our delicious beef burritos or cheese quesadillas?",
+      "startSec": 17.46,
+      "endSec": 20.78
+    },
+    {
+      "id": "englishpod-dialogue-0303-007",
+      "text": "Both include a side of guacamole and jalapenos.",
+      "startSec": 21.02,
+      "endSec": 23.76
+    },
+    {
+      "id": "englishpod-dialogue-0303-008",
+      "text": "Sure, I'll have the burrito.",
+      "startSec": 24.36,
+      "endSec": 25.9
+    },
+    {
+      "id": "englishpod-dialogue-0303-009",
+      "text": "Do you have nachos?",
+      "startSec": 26.18,
+      "endSec": 27.2
+    },
+    {
+      "id": "englishpod-dialogue-0303-010",
+      "text": "Of course sir, our nachos come with melted cheese and chili.",
+      "startSec": 27.5,
+      "endSec": 30.78
+    },
+    {
+      "id": "englishpod-dialogue-0303-011",
+      "text": "Sounds good.",
+      "startSec": 31.14,
+      "endSec": 31.98
+    },
+    {
+      "id": "englishpod-dialogue-0303-012",
+      "text": "Would you like anything to drink?",
+      "startSec": 32.3,
+      "endSec": 33.62
+    },
+    {
+      "id": "englishpod-dialogue-0303-013",
+      "text": "Sure, I'll have a corona.",
+      "startSec": 34.1,
+      "endSec": 35.52
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

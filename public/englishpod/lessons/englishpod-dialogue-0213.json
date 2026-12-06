@@ -1,0 +1,149 @@
+{
+  "id": "englishpod-dialogue-0213",
+  "title": "EnglishPod 213 · Lesson 213",
+  "englishTitle": "Lesson 213",
+  "category": "beginner",
+  "lesson": 213,
+  "audioUrl": "/englishpod/englishpod-dialogue-0213.mp3",
+  "kind": "dg",
+  "pdfSha256": "df3740d900023576dc1bbee3b88a10d55e5729bb61c77191808dd4e27d469b90",
+  "duration": 63.739,
+  "content": "EnglishPod.com Hi\nDaniel.\nHow are you holding up?\nI'm greatly sorry for your loss.\nThank you.\nI'm doing much better.\nI've begun organizing everything for the funeral.\nHow's that going?\nIt's a lot harder than I imagine.\nThere are many things that you have to arrange.\nI booked a time and date with the funeral home, but I still have a lot of things to do.\nHave you bought a burial plot and a casket?\nNo.\nWendy's being cremated.\nShe was talked about how she didn't want to be buried.\nI already chose a cremation urn and we plan to spread the ashes in the ocean.\nI see.\nThat sounds like something she would have really liked.\nI'm sure the memorial service will be tasteful.\nYou're doing a great job.\nThanks.\nIt hasn't been easy, but luckily we have life insurance and Wendy left behind a detailed will that will sort out any other legal matters.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0213-001",
+      "text": "EnglishPod.com Hi",
+      "startSec": 1.42,
+      "endSec": 3.6
+    },
+    {
+      "id": "englishpod-dialogue-0213-002",
+      "text": "Daniel.",
+      "startSec": 8.18,
+      "endSec": 8.64
+    },
+    {
+      "id": "englishpod-dialogue-0213-003",
+      "text": "How are you holding up?",
+      "startSec": 8.92,
+      "endSec": 9.98
+    },
+    {
+      "id": "englishpod-dialogue-0213-004",
+      "text": "I'm greatly sorry for your loss.",
+      "startSec": 10.36,
+      "endSec": 11.92
+    },
+    {
+      "id": "englishpod-dialogue-0213-005",
+      "text": "Thank you.",
+      "startSec": 12.16,
+      "endSec": 12.82
+    },
+    {
+      "id": "englishpod-dialogue-0213-006",
+      "text": "I'm doing much better.",
+      "startSec": 12.88,
+      "endSec": 13.76
+    },
+    {
+      "id": "englishpod-dialogue-0213-007",
+      "text": "I've begun organizing everything for the funeral.",
+      "startSec": 14.33,
+      "endSec": 16.59
+    },
+    {
+      "id": "englishpod-dialogue-0213-008",
+      "text": "How's that going?",
+      "startSec": 17.07,
+      "endSec": 18.11
+    },
+    {
+      "id": "englishpod-dialogue-0213-009",
+      "text": "It's a lot harder than I imagine.",
+      "startSec": 18.63,
+      "endSec": 20.25
+    },
+    {
+      "id": "englishpod-dialogue-0213-010",
+      "text": "There are many things that you have to arrange.",
+      "startSec": 20.81,
+      "endSec": 22.57
+    },
+    {
+      "id": "englishpod-dialogue-0213-011",
+      "text": "I booked a time and date with the funeral home, but I still have a lot of things to do.",
+      "startSec": 23.27,
+      "endSec": 27.49
+    },
+    {
+      "id": "englishpod-dialogue-0213-012",
+      "text": "Have you bought a burial plot and a casket?",
+      "startSec": 27.87,
+      "endSec": 29.95
+    },
+    {
+      "id": "englishpod-dialogue-0213-013",
+      "text": "No.",
+      "startSec": 30.57,
+      "endSec": 31.11
+    },
+    {
+      "id": "englishpod-dialogue-0213-014",
+      "text": "Wendy's being cremated.",
+      "startSec": 31.47,
+      "endSec": 32.81
+    },
+    {
+      "id": "englishpod-dialogue-0213-015",
+      "text": "She was talked about how she didn't want to be buried.",
+      "startSec": 33.36,
+      "endSec": 35.8
+    },
+    {
+      "id": "englishpod-dialogue-0213-016",
+      "text": "I already chose a cremation urn and we plan to spread the ashes in the ocean.",
+      "startSec": 36.4,
+      "endSec": 40.24
+    },
+    {
+      "id": "englishpod-dialogue-0213-017",
+      "text": "I see.",
+      "startSec": 40.92,
+      "endSec": 41.58
+    },
+    {
+      "id": "englishpod-dialogue-0213-018",
+      "text": "That sounds like something she would have really liked.",
+      "startSec": 42.04,
+      "endSec": 44.1
+    },
+    {
+      "id": "englishpod-dialogue-0213-019",
+      "text": "I'm sure the memorial service will be tasteful.",
+      "startSec": 44.46,
+      "endSec": 46.58
+    },
+    {
+      "id": "englishpod-dialogue-0213-020",
+      "text": "You're doing a great job.",
+      "startSec": 46.8,
+      "endSec": 47.9
+    },
+    {
+      "id": "englishpod-dialogue-0213-021",
+      "text": "Thanks.",
+      "startSec": 48.56,
+      "endSec": 49.18
+    },
+    {
+      "id": "englishpod-dialogue-0213-022",
+      "text": "It hasn't been easy, but luckily we have life insurance and Wendy left behind a detailed will that will sort out any other legal matters.",
+      "startSec": 49.82,
+      "endSec": 56.96
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

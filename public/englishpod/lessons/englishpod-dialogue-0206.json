@@ -1,0 +1,131 @@
+{
+  "id": "englishpod-dialogue-0206",
+  "title": "EnglishPod 206 · Lesson 206",
+  "englishTitle": "Lesson 206",
+  "category": "beginner",
+  "lesson": 206,
+  "audioUrl": "/englishpod/englishpod-dialogue-0206.mp3",
+  "kind": "dg",
+  "pdfSha256": "9d4df86bfe37e3402483b1d0f9d61fc6f5b6322909b16eccd6fd75ab1ae405a6",
+  "duration": 62.407,
+  "content": "EnglishPod.com\nCharlie, do you have a second?\nYeah, what's up?\nWell, I went and paid the bills today and you still haven't given me your half.\nYeah, I wanted to talk to you about that.\nI agreed we would go haves on all the bills, but frankly I think it's unfair.\nUnfair?\nWhy?\nWell, you have long hair and use the hairdryer every morning.\nI don't.\nYou leave your computer on all night downloading torrents.\nI don't.\nYou see what I'm getting at here?\nYou leave the air conditioner on day and night.\nYou also take 30-minute showers, which means you're using way more gas and water than me.\nWell, while we're on the subject, stop bringing your friends over for drinks every weekend.\nYou always leave a mess and keep me up all night.\nMaybe you should just move out and find another place.\nMaybe you should move out!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0206-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0206-002",
+      "text": "Charlie, do you have a second?",
+      "startSec": 6.52,
+      "endSec": 8.98
+    },
+    {
+      "id": "englishpod-dialogue-0206-003",
+      "text": "Yeah, what's up?",
+      "startSec": 9.68,
+      "endSec": 10.82
+    },
+    {
+      "id": "englishpod-dialogue-0206-004",
+      "text": "Well, I went and paid the bills today and you still haven't given me your half.",
+      "startSec": 11.22,
+      "endSec": 15.24
+    },
+    {
+      "id": "englishpod-dialogue-0206-005",
+      "text": "Yeah, I wanted to talk to you about that.",
+      "startSec": 15.78,
+      "endSec": 18.22
+    },
+    {
+      "id": "englishpod-dialogue-0206-006",
+      "text": "I agreed we would go haves on all the bills, but frankly I think it's unfair.",
+      "startSec": 18.66,
+      "endSec": 22.94
+    },
+    {
+      "id": "englishpod-dialogue-0206-007",
+      "text": "Unfair?",
+      "startSec": 23.38,
+      "endSec": 24.02
+    },
+    {
+      "id": "englishpod-dialogue-0206-008",
+      "text": "Why?",
+      "startSec": 24.26,
+      "endSec": 24.86
+    },
+    {
+      "id": "englishpod-dialogue-0206-009",
+      "text": "Well, you have long hair and use the hairdryer every morning.",
+      "startSec": 25.28,
+      "endSec": 28.94
+    },
+    {
+      "id": "englishpod-dialogue-0206-010",
+      "text": "I don't.",
+      "startSec": 28.96,
+      "endSec": 29.54
+    },
+    {
+      "id": "englishpod-dialogue-0206-011",
+      "text": "You leave your computer on all night downloading torrents.",
+      "startSec": 29.82,
+      "endSec": 32.89
+    },
+    {
+      "id": "englishpod-dialogue-0206-012",
+      "text": "I don't.",
+      "startSec": 32.89,
+      "endSec": 33.5
+    },
+    {
+      "id": "englishpod-dialogue-0206-013",
+      "text": "You see what I'm getting at here?",
+      "startSec": 33.66,
+      "endSec": 35.1
+    },
+    {
+      "id": "englishpod-dialogue-0206-014",
+      "text": "You leave the air conditioner on day and night.",
+      "startSec": 35.28,
+      "endSec": 37.64
+    },
+    {
+      "id": "englishpod-dialogue-0206-015",
+      "text": "You also take 30-minute showers, which means you're using way more gas and water than me.",
+      "startSec": 37.78,
+      "endSec": 42.3
+    },
+    {
+      "id": "englishpod-dialogue-0206-016",
+      "text": "Well, while we're on the subject, stop bringing your friends over for drinks every weekend.",
+      "startSec": 42.72,
+      "endSec": 47.54
+    },
+    {
+      "id": "englishpod-dialogue-0206-017",
+      "text": "You always leave a mess and keep me up all night.",
+      "startSec": 48.02,
+      "endSec": 50.52
+    },
+    {
+      "id": "englishpod-dialogue-0206-018",
+      "text": "Maybe you should just move out and find another place.",
+      "startSec": 51.0,
+      "endSec": 53.7
+    },
+    {
+      "id": "englishpod-dialogue-0206-019",
+      "text": "Maybe you should move out!",
+      "startSec": 54.1,
+      "endSec": 55.56
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

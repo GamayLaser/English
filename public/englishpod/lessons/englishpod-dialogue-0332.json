@@ -1,0 +1,125 @@
+{
+  "id": "englishpod-dialogue-0332",
+  "title": "EnglishPod 332 · Setting Up Y our Voice mail Message",
+  "englishTitle": "Setting Up Y our Voice mail Message",
+  "category": "beginner",
+  "lesson": 332,
+  "audioUrl": "/englishpod/englishpod-dialogue-0332.mp3",
+  "kind": "dg",
+  "pdfSha256": "c3aff7caffbe3bddc17ad075639a6c87f2e4105b27e4bb27dff822cb01e781a1",
+  "duration": 62.302,
+  "content": "EnglishPod.com\nCan you help me set up my voicemail message?\nI just got the service and I'm not really sure what I'm supposed to say.\nSure.\nYou just basically got to let the caller know who they called and ask them for their contact information so you can call them back.\nOkay so I can say, this is Abby's voicemail, I will call you later so leave me your name and number.\nThat's more or less the idea, but try something that sounds more friendly.\nOkay, so how about this?\nThis is Abby, and I'm really happy you called!\nI promise I will give you a ring as soon as I can, so please leave me your name and number.\nTalk to you soon!\nUh, a little too friendly, Abby.\nJust say this.\nHi, you've reached Abby.\nI'm unable to answer your call right now, but if you leave me your name and phone number, I will get back to you as soon as possible.\nThanks.\nThat's perfect.\nCan you say that again and record it for me?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0332-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.42,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0332-002",
+      "text": "Can you help me set up my voicemail message?",
+      "startSec": 6.62,
+      "endSec": 9.02
+    },
+    {
+      "id": "englishpod-dialogue-0332-003",
+      "text": "I just got the service and I'm not really sure what I'm supposed to say.",
+      "startSec": 9.28,
+      "endSec": 13.5
+    },
+    {
+      "id": "englishpod-dialogue-0332-004",
+      "text": "Sure.",
+      "startSec": 13.92,
+      "endSec": 14.3
+    },
+    {
+      "id": "englishpod-dialogue-0332-005",
+      "text": "You just basically got to let the caller know who they called and ask them for their contact information so you can call them back.",
+      "startSec": 14.72,
+      "endSec": 20.56
+    },
+    {
+      "id": "englishpod-dialogue-0332-006",
+      "text": "Okay so I can say, this is Abby's voicemail, I will call you later so leave me your name and number.",
+      "startSec": 20.86,
+      "endSec": 26.84
+    },
+    {
+      "id": "englishpod-dialogue-0332-007",
+      "text": "That's more or less the idea, but try something that sounds more friendly.",
+      "startSec": 26.84,
+      "endSec": 30.4
+    },
+    {
+      "id": "englishpod-dialogue-0332-008",
+      "text": "Okay, so how about this?",
+      "startSec": 31.02,
+      "endSec": 32.76
+    },
+    {
+      "id": "englishpod-dialogue-0332-009",
+      "text": "This is Abby, and I'm really happy you called!",
+      "startSec": 33.26,
+      "endSec": 35.62
+    },
+    {
+      "id": "englishpod-dialogue-0332-010",
+      "text": "I promise I will give you a ring as soon as I can, so please leave me your name and number.",
+      "startSec": 36.08,
+      "endSec": 40.66
+    },
+    {
+      "id": "englishpod-dialogue-0332-011",
+      "text": "Talk to you soon!",
+      "startSec": 40.96,
+      "endSec": 41.9
+    },
+    {
+      "id": "englishpod-dialogue-0332-012",
+      "text": "Uh, a little too friendly, Abby.",
+      "startSec": 42.42,
+      "endSec": 44.36
+    },
+    {
+      "id": "englishpod-dialogue-0332-013",
+      "text": "Just say this.",
+      "startSec": 44.68,
+      "endSec": 45.46
+    },
+    {
+      "id": "englishpod-dialogue-0332-014",
+      "text": "Hi, you've reached Abby.",
+      "startSec": 45.84,
+      "endSec": 47.16
+    },
+    {
+      "id": "englishpod-dialogue-0332-015",
+      "text": "I'm unable to answer your call right now, but if you leave me your name and phone number, I will get back to you as soon as possible.",
+      "startSec": 47.34,
+      "endSec": 52.32
+    },
+    {
+      "id": "englishpod-dialogue-0332-016",
+      "text": "Thanks.",
+      "startSec": 52.46,
+      "endSec": 52.8
+    },
+    {
+      "id": "englishpod-dialogue-0332-017",
+      "text": "That's perfect.",
+      "startSec": 53.32,
+      "endSec": 54.18
+    },
+    {
+      "id": "englishpod-dialogue-0332-018",
+      "text": "Can you say that again and record it for me?",
+      "startSec": 54.56,
+      "endSec": 56.88
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

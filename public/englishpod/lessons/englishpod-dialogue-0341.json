@@ -1,0 +1,143 @@
+{
+  "id": "englishpod-dialogue-0341",
+  "title": "EnglishPod 341 · Baking A Cake",
+  "englishTitle": "Baking A Cake",
+  "category": "beginner",
+  "lesson": 341,
+  "audioUrl": "/englishpod/englishpod-dialogue-0341.mp3",
+  "kind": "dg",
+  "pdfSha256": "b94866479b0bbd90915db6fc5449b2792df680e1af6062b7f51e8c78ccfc0c07",
+  "duration": 67.892,
+  "content": "EnglishPod.com\nOkay, so are you ready to learn how to bake a cake?\nAlmost.\nLet me just put my apron on.\nOkay, so the first thing we're going to do is preheat the oven.\nThat way we have it at the desired temperature once we finish preparing everything.\nSet it to 375 degrees Fahrenheit.\nGot it!\nNow we're gonna make the batter.\nTake some butter and sugar and mix it lightly until you have a nice consistency.\nThen add some vanilla extract and eggs and continue mixing.\nDo I have to use the whisk or can I use the electric mixer?\nGo ahead and use the mixer, but put it on medium speed.\nI'm going to sift the flour and baking powder separately and then we can mix it with milk and the rest of the ingredients.\nOkay, so now we need a baking pan, right?\nYeah, but grease and flour it first so the cake won't stick to it when it bakes.\nDone!\nSo how long do we bake it for?\nWe can leave it in there for about 25 minutes.\nThen we let it cool for 10 minutes before we remove the cake from the pan.\nWow, this is a lot easier than I thought.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0341-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.48,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0341-002",
+      "text": "Okay, so are you ready to learn how to bake a cake?",
+      "startSec": 5.53,
+      "endSec": 8.61
+    },
+    {
+      "id": "englishpod-dialogue-0341-003",
+      "text": "Almost.",
+      "startSec": 8.79,
+      "endSec": 9.29
+    },
+    {
+      "id": "englishpod-dialogue-0341-004",
+      "text": "Let me just put my apron on.",
+      "startSec": 10.01,
+      "endSec": 11.75
+    },
+    {
+      "id": "englishpod-dialogue-0341-005",
+      "text": "Okay, so the first thing we're going to do is preheat the oven.",
+      "startSec": 12.07,
+      "endSec": 14.79
+    },
+    {
+      "id": "englishpod-dialogue-0341-006",
+      "text": "That way we have it at the desired temperature once we finish preparing everything.",
+      "startSec": 14.83,
+      "endSec": 18.25
+    },
+    {
+      "id": "englishpod-dialogue-0341-007",
+      "text": "Set it to 375 degrees Fahrenheit.",
+      "startSec": 18.37,
+      "endSec": 21.13
+    },
+    {
+      "id": "englishpod-dialogue-0341-008",
+      "text": "Got it!",
+      "startSec": 21.45,
+      "endSec": 22.19
+    },
+    {
+      "id": "englishpod-dialogue-0341-009",
+      "text": "Now we're gonna make the batter.",
+      "startSec": 22.39,
+      "endSec": 24.05
+    },
+    {
+      "id": "englishpod-dialogue-0341-010",
+      "text": "Take some butter and sugar and mix it lightly until you have a nice consistency.",
+      "startSec": 24.25,
+      "endSec": 28.19
+    },
+    {
+      "id": "englishpod-dialogue-0341-011",
+      "text": "Then add some vanilla extract and eggs and continue mixing.",
+      "startSec": 28.49,
+      "endSec": 31.47
+    },
+    {
+      "id": "englishpod-dialogue-0341-012",
+      "text": "Do I have to use the whisk or can I use the electric mixer?",
+      "startSec": 31.79,
+      "endSec": 35.23
+    },
+    {
+      "id": "englishpod-dialogue-0341-013",
+      "text": "Go ahead and use the mixer, but put it on medium speed.",
+      "startSec": 35.45,
+      "endSec": 38.31
+    },
+    {
+      "id": "englishpod-dialogue-0341-014",
+      "text": "I'm going to sift the flour and baking powder separately and then we can mix it with milk and the rest of the ingredients.",
+      "startSec": 38.59,
+      "endSec": 43.81
+    },
+    {
+      "id": "englishpod-dialogue-0341-015",
+      "text": "Okay, so now we need a baking pan, right?",
+      "startSec": 44.11,
+      "endSec": 46.39
+    },
+    {
+      "id": "englishpod-dialogue-0341-016",
+      "text": "Yeah, but grease and flour it first so the cake won't stick to it when it bakes.",
+      "startSec": 46.73,
+      "endSec": 50.99
+    },
+    {
+      "id": "englishpod-dialogue-0341-017",
+      "text": "Done!",
+      "startSec": 51.21,
+      "endSec": 51.71
+    },
+    {
+      "id": "englishpod-dialogue-0341-018",
+      "text": "So how long do we bake it for?",
+      "startSec": 52.19,
+      "endSec": 53.81
+    },
+    {
+      "id": "englishpod-dialogue-0341-019",
+      "text": "We can leave it in there for about 25 minutes.",
+      "startSec": 54.07,
+      "endSec": 56.73
+    },
+    {
+      "id": "englishpod-dialogue-0341-020",
+      "text": "Then we let it cool for 10 minutes before we remove the cake from the pan.",
+      "startSec": 56.79,
+      "endSec": 60.03
+    },
+    {
+      "id": "englishpod-dialogue-0341-021",
+      "text": "Wow, this is a lot easier than I thought.",
+      "startSec": 60.17,
+      "endSec": 62.87
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

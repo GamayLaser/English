@@ -1,0 +1,131 @@
+{
+  "id": "englishpod-dialogue-0301",
+  "title": "EnglishPod 301 · Lesson 301",
+  "englishTitle": "Lesson 301",
+  "category": "beginner",
+  "lesson": 301,
+  "audioUrl": "/englishpod/englishpod-dialogue-0301.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 56.764,
+  "content": "EnglishPod.com You\nwant to go to the movies tonight?\nSure!\nWhat's playing?\nThe new Twilight movie!\nTwilight?\nAs in the vampire movies?\nNo way am I watching that.\nI don't understand why everyone is so excited about these films about vampires.\nIt doesn't make sense.\nOf course it does!\nIt's like a modern tale of Romeo and Juliet.\nYou have a couple that is in love but can't be together because they are so different.\nAdd in the fact that immortality and superhuman strength is really sexy, and there you have it.\nPlus, the cast is hip.\nYoung people that make the movie even more enticing.\nI don't buy into that.\nI think it's just a fad.\nPretty soon this will pass and everyone will be into werewolves or zombies.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0301-001",
+      "text": "EnglishPod.com You",
+      "startSec": 0.7,
+      "endSec": 3.5
+    },
+    {
+      "id": "englishpod-dialogue-0301-002",
+      "text": "want to go to the movies tonight?",
+      "startSec": 6.48,
+      "endSec": 7.72
+    },
+    {
+      "id": "englishpod-dialogue-0301-003",
+      "text": "Sure!",
+      "startSec": 7.92,
+      "endSec": 8.52
+    },
+    {
+      "id": "englishpod-dialogue-0301-004",
+      "text": "What's playing?",
+      "startSec": 8.74,
+      "endSec": 9.58
+    },
+    {
+      "id": "englishpod-dialogue-0301-005",
+      "text": "The new Twilight movie!",
+      "startSec": 9.74,
+      "endSec": 10.94
+    },
+    {
+      "id": "englishpod-dialogue-0301-006",
+      "text": "Twilight?",
+      "startSec": 11.66,
+      "endSec": 12.4
+    },
+    {
+      "id": "englishpod-dialogue-0301-007",
+      "text": "As in the vampire movies?",
+      "startSec": 13.02,
+      "endSec": 15.0
+    },
+    {
+      "id": "englishpod-dialogue-0301-008",
+      "text": "No way am I watching that.",
+      "startSec": 15.54,
+      "endSec": 17.6
+    },
+    {
+      "id": "englishpod-dialogue-0301-009",
+      "text": "I don't understand why everyone is so excited about these films about vampires.",
+      "startSec": 17.92,
+      "endSec": 22.2
+    },
+    {
+      "id": "englishpod-dialogue-0301-010",
+      "text": "It doesn't make sense.",
+      "startSec": 22.64,
+      "endSec": 24.16
+    },
+    {
+      "id": "englishpod-dialogue-0301-011",
+      "text": "Of course it does!",
+      "startSec": 24.5,
+      "endSec": 25.56
+    },
+    {
+      "id": "englishpod-dialogue-0301-012",
+      "text": "It's like a modern tale of Romeo and Juliet.",
+      "startSec": 25.76,
+      "endSec": 28.16
+    },
+    {
+      "id": "englishpod-dialogue-0301-013",
+      "text": "You have a couple that is in love but can't be together because they are so different.",
+      "startSec": 28.42,
+      "endSec": 32.78
+    },
+    {
+      "id": "englishpod-dialogue-0301-014",
+      "text": "Add in the fact that immortality and superhuman strength is really sexy, and there you have it.",
+      "startSec": 32.96,
+      "endSec": 38.3
+    },
+    {
+      "id": "englishpod-dialogue-0301-015",
+      "text": "Plus, the cast is hip.",
+      "startSec": 38.58,
+      "endSec": 39.96
+    },
+    {
+      "id": "englishpod-dialogue-0301-016",
+      "text": "Young people that make the movie even more enticing.",
+      "startSec": 40.22,
+      "endSec": 42.66
+    },
+    {
+      "id": "englishpod-dialogue-0301-017",
+      "text": "I don't buy into that.",
+      "startSec": 42.94,
+      "endSec": 44.36
+    },
+    {
+      "id": "englishpod-dialogue-0301-018",
+      "text": "I think it's just a fad.",
+      "startSec": 44.58,
+      "endSec": 46.1
+    },
+    {
+      "id": "englishpod-dialogue-0301-019",
+      "text": "Pretty soon this will pass and everyone will be into werewolves or zombies.",
+      "startSec": 46.52,
+      "endSec": 51.12
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

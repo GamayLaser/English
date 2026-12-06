@@ -1,0 +1,161 @@
+{
+  "id": "englishpod-dialogue-0240",
+  "title": "EnglishPod 240 · Daily Life - Getting A Pet",
+  "englishTitle": "Daily Life - Getting A Pet",
+  "category": "beginner",
+  "lesson": 240,
+  "audioUrl": "/englishpod/englishpod-dialogue-0240.mp3",
+  "kind": "dg",
+  "pdfSha256": "93e9f93de05ef6ddfba1cf3904f9709ffd297900899e2c7ff644d07798dcd6a5",
+  "duration": 58.828,
+  "content": "EnglishPod.com We\nhave been over this a hundred times.\nWe are not getting a pet.\nWhy not?\nCome on.\nJust a cute little puppy or a kitty.\nWho's gonna look after a dog or a cat?\nI will.\nI'll feed it, bathe it, and walk it every day.\nWe can get a Labrador or a German Shepherd.\nWhat if we want to take a vacation?\nWho will we leave it with?\nPlus, our apartment is too small for that breed of dog.\nOkay.\nHow about we get a cat?\nWe're a ferret.\nWe're planning on having children soon.\nI don't think those animals are a good idea with a baby in the house.\nFine.\nLet's get a bird then.\nWe can keep it in its cage and teach it to talk.\nThe parrot would be awesome.\nI'll tell you what, I can get you some hamsters and we'll take it from there.\nYay!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0240-001",
+      "text": "EnglishPod.com We",
+      "startSec": 1.48,
+      "endSec": 3.58
+    },
+    {
+      "id": "englishpod-dialogue-0240-002",
+      "text": "have been over this a hundred times.",
+      "startSec": 5.56,
+      "endSec": 7.39
+    },
+    {
+      "id": "englishpod-dialogue-0240-003",
+      "text": "We are not getting a pet.",
+      "startSec": 7.39,
+      "endSec": 8.9
+    },
+    {
+      "id": "englishpod-dialogue-0240-004",
+      "text": "Why not?",
+      "startSec": 9.36,
+      "endSec": 10.06
+    },
+    {
+      "id": "englishpod-dialogue-0240-005",
+      "text": "Come on.",
+      "startSec": 10.2,
+      "endSec": 10.82
+    },
+    {
+      "id": "englishpod-dialogue-0240-006",
+      "text": "Just a cute little puppy or a kitty.",
+      "startSec": 11.02,
+      "endSec": 13.06
+    },
+    {
+      "id": "englishpod-dialogue-0240-007",
+      "text": "Who's gonna look after a dog or a cat?",
+      "startSec": 13.36,
+      "endSec": 15.7
+    },
+    {
+      "id": "englishpod-dialogue-0240-008",
+      "text": "I will.",
+      "startSec": 15.88,
+      "endSec": 16.46
+    },
+    {
+      "id": "englishpod-dialogue-0240-009",
+      "text": "I'll feed it, bathe it, and walk it every day.",
+      "startSec": 16.68,
+      "endSec": 18.98
+    },
+    {
+      "id": "englishpod-dialogue-0240-010",
+      "text": "We can get a Labrador or a German Shepherd.",
+      "startSec": 19.24,
+      "endSec": 21.5
+    },
+    {
+      "id": "englishpod-dialogue-0240-011",
+      "text": "What if we want to take a vacation?",
+      "startSec": 21.86,
+      "endSec": 23.44
+    },
+    {
+      "id": "englishpod-dialogue-0240-012",
+      "text": "Who will we leave it with?",
+      "startSec": 23.84,
+      "endSec": 25.06
+    },
+    {
+      "id": "englishpod-dialogue-0240-013",
+      "text": "Plus, our apartment is too small for that breed of dog.",
+      "startSec": 25.36,
+      "endSec": 28.7
+    },
+    {
+      "id": "englishpod-dialogue-0240-014",
+      "text": "Okay.",
+      "startSec": 29.0,
+      "endSec": 29.58
+    },
+    {
+      "id": "englishpod-dialogue-0240-015",
+      "text": "How about we get a cat?",
+      "startSec": 30.06,
+      "endSec": 31.3
+    },
+    {
+      "id": "englishpod-dialogue-0240-016",
+      "text": "We're a ferret.",
+      "startSec": 31.65,
+      "endSec": 32.77
+    },
+    {
+      "id": "englishpod-dialogue-0240-017",
+      "text": "We're planning on having children soon.",
+      "startSec": 33.01,
+      "endSec": 34.95
+    },
+    {
+      "id": "englishpod-dialogue-0240-018",
+      "text": "I don't think those animals are a good idea with a baby in the house.",
+      "startSec": 35.33,
+      "endSec": 38.59
+    },
+    {
+      "id": "englishpod-dialogue-0240-019",
+      "text": "Fine.",
+      "startSec": 38.99,
+      "endSec": 39.55
+    },
+    {
+      "id": "englishpod-dialogue-0240-020",
+      "text": "Let's get a bird then.",
+      "startSec": 40.09,
+      "endSec": 41.27
+    },
+    {
+      "id": "englishpod-dialogue-0240-021",
+      "text": "We can keep it in its cage and teach it to talk.",
+      "startSec": 41.49,
+      "endSec": 43.81
+    },
+    {
+      "id": "englishpod-dialogue-0240-022",
+      "text": "The parrot would be awesome.",
+      "startSec": 44.35,
+      "endSec": 45.65
+    },
+    {
+      "id": "englishpod-dialogue-0240-023",
+      "text": "I'll tell you what, I can get you some hamsters and we'll take it from there.",
+      "startSec": 45.87,
+      "endSec": 49.43
+    },
+    {
+      "id": "englishpod-dialogue-0240-024",
+      "text": "Yay!",
+      "startSec": 49.73,
+      "endSec": 50.23
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

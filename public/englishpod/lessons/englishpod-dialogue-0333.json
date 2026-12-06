@@ -1,0 +1,155 @@
+{
+  "id": "englishpod-dialogue-0333",
+  "title": "EnglishPod 333 · Human Anatmoy",
+  "englishTitle": "Human Anatmoy",
+  "category": "beginner",
+  "lesson": 333,
+  "audioUrl": "/englishpod/englishpod-dialogue-0333.mp3",
+  "kind": "dg",
+  "pdfSha256": "92e1700ceeeee12ff21fbecbc1a166d94f8f2b7e18b771dcd24e3d5f52db2325",
+  "duration": 72.333,
+  "content": "EnglishPod.com\nOkay class, so today we're going to continue with our anatomy class.\nToday we will review everything we have learned.\nCan anyone tell me what the first major organ is?\nThe brain!\nThat's right, the brain!\nIt serves as a control center for the body, handling the processes of the central nervous system as well as cognition.\nThen what major organ is in our chest?\nThe heart!\nVery good!\nGood, it pumps blood throughout the body using the circulatory system such as blood vessels and veins.\nNow let's not forget that our lungs provide oxygen to our hardened body to keep us alive.\nNow what about the organs that help us digest food?\nThe stomach and intestines.\nVery good, let's not forget that the stomach is the one that breaks down our food and our intestines process the food and then expel the waste.\nAre we forgetting anything?\nYeah, our kidneys, liver and bladder.\nOh yes, you are right.\nVery important organs indeed.\nSo, what do these organs do, Teacher?\nWell, um, they...\nTime for a break!\nWe can talk about it when you get back.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0333-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.34,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0333-002",
+      "text": "Okay class, so today we're going to continue with our anatomy class.",
+      "startSec": 6.84,
+      "endSec": 10.6
+    },
+    {
+      "id": "englishpod-dialogue-0333-003",
+      "text": "Today we will review everything we have learned.",
+      "startSec": 11.0,
+      "endSec": 13.04
+    },
+    {
+      "id": "englishpod-dialogue-0333-004",
+      "text": "Can anyone tell me what the first major organ is?",
+      "startSec": 13.24,
+      "endSec": 15.7
+    },
+    {
+      "id": "englishpod-dialogue-0333-005",
+      "text": "The brain!",
+      "startSec": 15.86,
+      "endSec": 16.42
+    },
+    {
+      "id": "englishpod-dialogue-0333-006",
+      "text": "That's right, the brain!",
+      "startSec": 16.58,
+      "endSec": 17.76
+    },
+    {
+      "id": "englishpod-dialogue-0333-007",
+      "text": "It serves as a control center for the body, handling the processes of the central nervous system as well as cognition.",
+      "startSec": 17.98,
+      "endSec": 23.78
+    },
+    {
+      "id": "englishpod-dialogue-0333-008",
+      "text": "Then what major organ is in our chest?",
+      "startSec": 24.08,
+      "endSec": 25.9
+    },
+    {
+      "id": "englishpod-dialogue-0333-009",
+      "text": "The heart!",
+      "startSec": 26.16,
+      "endSec": 26.6
+    },
+    {
+      "id": "englishpod-dialogue-0333-010",
+      "text": "Very good!",
+      "startSec": 26.8,
+      "endSec": 27.52
+    },
+    {
+      "id": "englishpod-dialogue-0333-011",
+      "text": "Good, it pumps blood throughout the body using the circulatory system such as blood vessels and veins.",
+      "startSec": 27.52,
+      "endSec": 33.02
+    },
+    {
+      "id": "englishpod-dialogue-0333-012",
+      "text": "Now let's not forget that our lungs provide oxygen to our hardened body to keep us alive.",
+      "startSec": 33.58,
+      "endSec": 38.2
+    },
+    {
+      "id": "englishpod-dialogue-0333-013",
+      "text": "Now what about the organs that help us digest food?",
+      "startSec": 38.72,
+      "endSec": 41.32
+    },
+    {
+      "id": "englishpod-dialogue-0333-014",
+      "text": "The stomach and intestines.",
+      "startSec": 41.48,
+      "endSec": 42.9
+    },
+    {
+      "id": "englishpod-dialogue-0333-015",
+      "text": "Very good, let's not forget that the stomach is the one that breaks down our food and our intestines process the food and then expel the waste.",
+      "startSec": 43.16,
+      "endSec": 50.8
+    },
+    {
+      "id": "englishpod-dialogue-0333-016",
+      "text": "Are we forgetting anything?",
+      "startSec": 51.16,
+      "endSec": 52.22
+    },
+    {
+      "id": "englishpod-dialogue-0333-017",
+      "text": "Yeah, our kidneys, liver and bladder.",
+      "startSec": 52.5,
+      "endSec": 55.28
+    },
+    {
+      "id": "englishpod-dialogue-0333-018",
+      "text": "Oh yes, you are right.",
+      "startSec": 55.28,
+      "endSec": 57.0
+    },
+    {
+      "id": "englishpod-dialogue-0333-019",
+      "text": "Very important organs indeed.",
+      "startSec": 57.26,
+      "endSec": 58.74
+    },
+    {
+      "id": "englishpod-dialogue-0333-020",
+      "text": "So, what do these organs do, Teacher?",
+      "startSec": 59.14,
+      "endSec": 61.36
+    },
+    {
+      "id": "englishpod-dialogue-0333-021",
+      "text": "Well, um, they...",
+      "startSec": 61.82,
+      "endSec": 63.54
+    },
+    {
+      "id": "englishpod-dialogue-0333-022",
+      "text": "Time for a break!",
+      "startSec": 64.42,
+      "endSec": 65.52
+    },
+    {
+      "id": "englishpod-dialogue-0333-023",
+      "text": "We can talk about it when you get back.",
+      "startSec": 65.8,
+      "endSec": 67.36
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

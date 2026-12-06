@@ -1,0 +1,173 @@
+{
+  "id": "englishpod-dialogue-0347",
+  "title": "EnglishPod 347 · Immigration and Customs",
+  "englishTitle": "Immigration and Customs",
+  "category": "beginner",
+  "lesson": 347,
+  "audioUrl": "/englishpod/englishpod-dialogue-0347.mp3",
+  "kind": "dg",
+  "pdfSha256": "7bc55aff97a7a66eea25785bf85b27631b89b9b343b9faed8d90a66d98dfaea4",
+  "duration": 63.634,
+  "content": "EnglishPod.com Good\nafternoon.\nPassport and arrival card please.\nHere you are.\nWhere are you coming from?\nChina.\nIs this your country of birth or residence?\nI just work there.\nWhat is the purpose of your visit to the United States?\nI'm here on vacation.\nHow long do you plan to stay in the United States?\nAlmost three weeks.\nSir, you didn't fill out the information on your arrival card of where you'll be staying.\nOh, I'm sorry, but there are a couple different places I will travel to within the United States, so I wasn't sure what to put.\nYou must specify an address on the place where you will spend most of your time.\nOkay.\nHere you are.\nDo you have enough means to support yourself while you're here?\nYes, I have some travelers checks and two credit cards.\nVery good.\nDo you have anything to declare?\nNope.\nI only have my clothes and camera.\nVery well, sir.\nWelcome to the United States.\nEnjoy your visit.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0347-001",
+      "text": "EnglishPod.com Good",
+      "startSec": 1.46,
+      "endSec": 3.44
+    },
+    {
+      "id": "englishpod-dialogue-0347-002",
+      "text": "afternoon.",
+      "startSec": 7.83,
+      "endSec": 8.35
+    },
+    {
+      "id": "englishpod-dialogue-0347-003",
+      "text": "Passport and arrival card please.",
+      "startSec": 8.55,
+      "endSec": 10.05
+    },
+    {
+      "id": "englishpod-dialogue-0347-004",
+      "text": "Here you are.",
+      "startSec": 10.31,
+      "endSec": 11.05
+    },
+    {
+      "id": "englishpod-dialogue-0347-005",
+      "text": "Where are you coming from?",
+      "startSec": 11.29,
+      "endSec": 12.25
+    },
+    {
+      "id": "englishpod-dialogue-0347-006",
+      "text": "China.",
+      "startSec": 12.39,
+      "endSec": 12.77
+    },
+    {
+      "id": "englishpod-dialogue-0347-007",
+      "text": "Is this your country of birth or residence?",
+      "startSec": 13.01,
+      "endSec": 14.83
+    },
+    {
+      "id": "englishpod-dialogue-0347-008",
+      "text": "I just work there.",
+      "startSec": 15.05,
+      "endSec": 15.99
+    },
+    {
+      "id": "englishpod-dialogue-0347-009",
+      "text": "What is the purpose of your visit to the United States?",
+      "startSec": 16.29,
+      "endSec": 18.75
+    },
+    {
+      "id": "englishpod-dialogue-0347-010",
+      "text": "I'm here on vacation.",
+      "startSec": 18.91,
+      "endSec": 19.77
+    },
+    {
+      "id": "englishpod-dialogue-0347-011",
+      "text": "How long do you plan to stay in the United States?",
+      "startSec": 20.45,
+      "endSec": 22.67
+    },
+    {
+      "id": "englishpod-dialogue-0347-012",
+      "text": "Almost three weeks.",
+      "startSec": 22.93,
+      "endSec": 24.09
+    },
+    {
+      "id": "englishpod-dialogue-0347-013",
+      "text": "Sir, you didn't fill out the information on your arrival card of where you'll be staying.",
+      "startSec": 24.61,
+      "endSec": 28.73
+    },
+    {
+      "id": "englishpod-dialogue-0347-014",
+      "text": "Oh, I'm sorry, but there are a couple different places I will travel to within the United States, so I wasn't sure what to put.",
+      "startSec": 29.34,
+      "endSec": 34.74
+    },
+    {
+      "id": "englishpod-dialogue-0347-015",
+      "text": "You must specify an address on the place where you will spend most of your time.",
+      "startSec": 34.8,
+      "endSec": 38.68
+    },
+    {
+      "id": "englishpod-dialogue-0347-016",
+      "text": "Okay.",
+      "startSec": 38.78,
+      "endSec": 39.22
+    },
+    {
+      "id": "englishpod-dialogue-0347-017",
+      "text": "Here you are.",
+      "startSec": 42.41,
+      "endSec": 43.29
+    },
+    {
+      "id": "englishpod-dialogue-0347-018",
+      "text": "Do you have enough means to support yourself while you're here?",
+      "startSec": 43.75,
+      "endSec": 46.41
+    },
+    {
+      "id": "englishpod-dialogue-0347-019",
+      "text": "Yes, I have some travelers checks and two credit cards.",
+      "startSec": 46.53,
+      "endSec": 49.03
+    },
+    {
+      "id": "englishpod-dialogue-0347-020",
+      "text": "Very good.",
+      "startSec": 49.29,
+      "endSec": 49.87
+    },
+    {
+      "id": "englishpod-dialogue-0347-021",
+      "text": "Do you have anything to declare?",
+      "startSec": 50.19,
+      "endSec": 51.39
+    },
+    {
+      "id": "englishpod-dialogue-0347-022",
+      "text": "Nope.",
+      "startSec": 51.63,
+      "endSec": 52.07
+    },
+    {
+      "id": "englishpod-dialogue-0347-023",
+      "text": "I only have my clothes and camera.",
+      "startSec": 52.25,
+      "endSec": 53.85
+    },
+    {
+      "id": "englishpod-dialogue-0347-024",
+      "text": "Very well, sir.",
+      "startSec": 54.05,
+      "endSec": 54.89
+    },
+    {
+      "id": "englishpod-dialogue-0347-025",
+      "text": "Welcome to the United States.",
+      "startSec": 55.25,
+      "endSec": 56.59
+    },
+    {
+      "id": "englishpod-dialogue-0347-026",
+      "text": "Enjoy your visit.",
+      "startSec": 56.89,
+      "endSec": 57.71
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "englishpod-dialogue-0354",
+  "title": "EnglishPod 354 · Homeschooling",
+  "englishTitle": "Homeschooling",
+  "category": "beginner",
+  "lesson": 354,
+  "audioUrl": "/englishpod/englishpod-dialogue-0354.mp3",
+  "kind": "dg",
+  "pdfSha256": "5ca749cf9d96e16a3a9023b20c85f00278146cd3d1b02fe1d6100abfb254104b",
+  "duration": 49.476,
+  "content": "EnglishPod.com I\nthink we should homeschool our children when we decide to have kids.\nWhat?\nWhy?\nWell our public schools here are not very good and private schools are just too expensive.\nI have been reading up on some homeschooling and it has a lot of advantages.\nLike what?\nI think that by doing something like that, we would be isolating our children from social interaction.\nWell, first of all, I would be able to teach them everything they learn in school in a more relaxed and fun way.\nI also think that having a 101 class is much better since you can focus more on his or her strengths or weaknesses.\nI think neither your parents or mine would agree to such an idea.\nI'll bring it up over Sunday brunch.\nGood luck with that.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0354-001",
+      "text": "EnglishPod.com I",
+      "startSec": 0.7,
+      "endSec": 3.34
+    },
+    {
+      "id": "englishpod-dialogue-0354-002",
+      "text": "think we should homeschool our children when we decide to have kids.",
+      "startSec": 6.8,
+      "endSec": 9.52
+    },
+    {
+      "id": "englishpod-dialogue-0354-003",
+      "text": "What?",
+      "startSec": 9.7,
+      "endSec": 10.1
+    },
+    {
+      "id": "englishpod-dialogue-0354-004",
+      "text": "Why?",
+      "startSec": 10.66,
+      "endSec": 11.12
+    },
+    {
+      "id": "englishpod-dialogue-0354-005",
+      "text": "Well our public schools here are not very good and private schools are just too expensive.",
+      "startSec": 11.58,
+      "endSec": 15.74
+    },
+    {
+      "id": "englishpod-dialogue-0354-006",
+      "text": "I have been reading up on some homeschooling and it has a lot of advantages.",
+      "startSec": 16.18,
+      "endSec": 19.64
+    },
+    {
+      "id": "englishpod-dialogue-0354-007",
+      "text": "Like what?",
+      "startSec": 20.08,
+      "endSec": 20.86
+    },
+    {
+      "id": "englishpod-dialogue-0354-008",
+      "text": "I think that by doing something like that, we would be isolating our children from social interaction.",
+      "startSec": 21.18,
+      "endSec": 26.12
+    },
+    {
+      "id": "englishpod-dialogue-0354-009",
+      "text": "Well, first of all, I would be able to teach them everything they learn in school in a more relaxed and fun way.",
+      "startSec": 26.3,
+      "endSec": 31.28
+    },
+    {
+      "id": "englishpod-dialogue-0354-010",
+      "text": "I also think that having a 101 class is much better since you can focus more on his or her strengths or weaknesses.",
+      "startSec": 31.44,
+      "endSec": 37.18
+    },
+    {
+      "id": "englishpod-dialogue-0354-011",
+      "text": "I think neither your parents or mine would agree to such an idea.",
+      "startSec": 37.58,
+      "endSec": 40.88
+    },
+    {
+      "id": "englishpod-dialogue-0354-012",
+      "text": "I'll bring it up over Sunday brunch.",
+      "startSec": 41.24,
+      "endSec": 42.84
+    },
+    {
+      "id": "englishpod-dialogue-0354-013",
+      "text": "Good luck with that.",
+      "startSec": 43.46,
+      "endSec": 44.38
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

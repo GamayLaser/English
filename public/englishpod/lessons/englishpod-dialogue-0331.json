@@ -1,0 +1,179 @@
+{
+  "id": "englishpod-dialogue-0331",
+  "title": "EnglishPod 331 · Small Talk 9 - Talking About The Weather",
+  "englishTitle": "Small Talk 9 - Talking About The Weather",
+  "category": "beginner",
+  "lesson": 331,
+  "audioUrl": "/englishpod/englishpod-dialogue-0331.mp3",
+  "kind": "dg",
+  "pdfSha256": "52b33236890fc80b058271eaecf3a19643f275d91e9d61b6ea29bcff75a25e97",
+  "duration": 70.06,
+  "content": "EnglishPod.com Hey\nMichelle, jumping quick.\nIt's pouring out there.\nOh hi Melissa.\nAre you going to the conference too?\nI was planning to pick up Mr. Campbell.\nYes, he told me.\nWe need to pick him up at his hotel and then go to the conference.\nOh, I see.\nOkay.\nSo I heard you got married.\nCongratulations.\nOh, thank you.\nI'm very excited.\nWe were going to get married next year, but then we decided to get married on holiday instead.\nIt was wonderful.\nThat sounds so romantic.\nJack and I were hoping to get married in Europe next year, but we had to postpone our plans.\nWe just don't have the money.\nI know what you mean.\nI think Shanghai is getting more and more expensive.\nDon't you?\nI sure do.\nIn my opinion, it's actually becoming more expensive than back home.\nDefinitely.\nOh, there's Mr. Campbell.\nDriver, can you stop here, please?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0331-001",
+      "text": "EnglishPod.com Hey",
+      "startSec": 0.7,
+      "endSec": 3.46
+    },
+    {
+      "id": "englishpod-dialogue-0331-002",
+      "text": "Michelle, jumping quick.",
+      "startSec": 12.07,
+      "endSec": 13.81
+    },
+    {
+      "id": "englishpod-dialogue-0331-003",
+      "text": "It's pouring out there.",
+      "startSec": 13.93,
+      "endSec": 14.99
+    },
+    {
+      "id": "englishpod-dialogue-0331-004",
+      "text": "Oh hi Melissa.",
+      "startSec": 15.11,
+      "endSec": 16.05
+    },
+    {
+      "id": "englishpod-dialogue-0331-005",
+      "text": "Are you going to the conference too?",
+      "startSec": 18.22,
+      "endSec": 20.04
+    },
+    {
+      "id": "englishpod-dialogue-0331-006",
+      "text": "I was planning to pick up Mr. Campbell.",
+      "startSec": 20.46,
+      "endSec": 22.2
+    },
+    {
+      "id": "englishpod-dialogue-0331-007",
+      "text": "Yes, he told me.",
+      "startSec": 22.36,
+      "endSec": 23.38
+    },
+    {
+      "id": "englishpod-dialogue-0331-008",
+      "text": "We need to pick him up at his hotel and then go to the conference.",
+      "startSec": 23.38,
+      "endSec": 26.84
+    },
+    {
+      "id": "englishpod-dialogue-0331-009",
+      "text": "Oh, I see.",
+      "startSec": 27.1,
+      "endSec": 27.86
+    },
+    {
+      "id": "englishpod-dialogue-0331-010",
+      "text": "Okay.",
+      "startSec": 27.94,
+      "endSec": 28.3
+    },
+    {
+      "id": "englishpod-dialogue-0331-011",
+      "text": "So I heard you got married.",
+      "startSec": 28.56,
+      "endSec": 30.28
+    },
+    {
+      "id": "englishpod-dialogue-0331-012",
+      "text": "Congratulations.",
+      "startSec": 30.52,
+      "endSec": 30.96
+    },
+    {
+      "id": "englishpod-dialogue-0331-013",
+      "text": "Oh, thank you.",
+      "startSec": 31.66,
+      "endSec": 32.96
+    },
+    {
+      "id": "englishpod-dialogue-0331-014",
+      "text": "I'm very excited.",
+      "startSec": 33.08,
+      "endSec": 34.24
+    },
+    {
+      "id": "englishpod-dialogue-0331-015",
+      "text": "We were going to get married next year, but then we decided to get married on holiday instead.",
+      "startSec": 34.54,
+      "endSec": 39.5
+    },
+    {
+      "id": "englishpod-dialogue-0331-016",
+      "text": "It was wonderful.",
+      "startSec": 39.72,
+      "endSec": 40.56
+    },
+    {
+      "id": "englishpod-dialogue-0331-017",
+      "text": "That sounds so romantic.",
+      "startSec": 40.94,
+      "endSec": 42.54
+    },
+    {
+      "id": "englishpod-dialogue-0331-018",
+      "text": "Jack and I were hoping to get married in Europe next year, but we had to postpone our plans.",
+      "startSec": 43.18,
+      "endSec": 48.1
+    },
+    {
+      "id": "englishpod-dialogue-0331-019",
+      "text": "We just don't have the money.",
+      "startSec": 48.56,
+      "endSec": 49.78
+    },
+    {
+      "id": "englishpod-dialogue-0331-020",
+      "text": "I know what you mean.",
+      "startSec": 50.06,
+      "endSec": 51.44
+    },
+    {
+      "id": "englishpod-dialogue-0331-021",
+      "text": "I think Shanghai is getting more and more expensive.",
+      "startSec": 51.62,
+      "endSec": 54.38
+    },
+    {
+      "id": "englishpod-dialogue-0331-022",
+      "text": "Don't you?",
+      "startSec": 54.62,
+      "endSec": 55.22
+    },
+    {
+      "id": "englishpod-dialogue-0331-023",
+      "text": "I sure do.",
+      "startSec": 55.34,
+      "endSec": 56.16
+    },
+    {
+      "id": "englishpod-dialogue-0331-024",
+      "text": "In my opinion, it's actually becoming more expensive than back home.",
+      "startSec": 56.54,
+      "endSec": 60.06
+    },
+    {
+      "id": "englishpod-dialogue-0331-025",
+      "text": "Definitely.",
+      "startSec": 60.34,
+      "endSec": 60.84
+    },
+    {
+      "id": "englishpod-dialogue-0331-026",
+      "text": "Oh, there's Mr. Campbell.",
+      "startSec": 61.26,
+      "endSec": 62.66
+    },
+    {
+      "id": "englishpod-dialogue-0331-027",
+      "text": "Driver, can you stop here, please?",
+      "startSec": 62.96,
+      "endSec": 64.38
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

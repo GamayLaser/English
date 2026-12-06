@@ -1,0 +1,101 @@
+{
+  "id": "englishpod-dialogue-0326",
+  "title": "EnglishPod 326 · Daily Life - Report Card",
+  "englishTitle": "Daily Life - Report Card",
+  "category": "beginner",
+  "lesson": 326,
+  "audioUrl": "/englishpod/englishpod-dialogue-0326.mp3",
+  "kind": "dg",
+  "pdfSha256": "a6901d37806a64f0cf3acf68f5cc20194069c020b6ac1ab32e01d19b8082b9e2",
+  "duration": 49.11,
+  "content": "Look,\nJimmy's report card came today.\nLet's have a look.\nWhat is this?\nWe're all the grades.\nHe's in the third grade, Sam.\nYou see, under each subject that he's being taught in school he receives a mark from one to three.\nA one means his achievement or work is excellence.\nHere in science, for example, he got a two which means it's satisfactory.\nWhat about here in physical education?\nHe got a three here, which means it's unsatisfactory.\nWe should work on that with him.\nSo confusing.\nIn my day, we got an A or a B if we were doing well, and if we failed an exam, we would get an F.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0326-001",
+      "text": "Look,",
+      "startSec": 2.54,
+      "endSec": 3.22
+    },
+    {
+      "id": "englishpod-dialogue-0326-002",
+      "text": "Jimmy's report card came today.",
+      "startSec": 7.78,
+      "endSec": 9.28
+    },
+    {
+      "id": "englishpod-dialogue-0326-003",
+      "text": "Let's have a look.",
+      "startSec": 9.6,
+      "endSec": 10.74
+    },
+    {
+      "id": "englishpod-dialogue-0326-004",
+      "text": "What is this?",
+      "startSec": 11.22,
+      "endSec": 11.98
+    },
+    {
+      "id": "englishpod-dialogue-0326-005",
+      "text": "We're all the grades.",
+      "startSec": 12.38,
+      "endSec": 13.54
+    },
+    {
+      "id": "englishpod-dialogue-0326-006",
+      "text": "He's in the third grade, Sam.",
+      "startSec": 13.98,
+      "endSec": 15.68
+    },
+    {
+      "id": "englishpod-dialogue-0326-007",
+      "text": "You see, under each subject that he's being taught in school he receives a mark from one to three.",
+      "startSec": 16.18,
+      "endSec": 20.84
+    },
+    {
+      "id": "englishpod-dialogue-0326-008",
+      "text": "A one means his achievement or work is excellence.",
+      "startSec": 21.48,
+      "endSec": 24.34
+    },
+    {
+      "id": "englishpod-dialogue-0326-009",
+      "text": "Here in science, for example, he got a two which means it's satisfactory.",
+      "startSec": 25.06,
+      "endSec": 29.1
+    },
+    {
+      "id": "englishpod-dialogue-0326-010",
+      "text": "What about here in physical education?",
+      "startSec": 29.62,
+      "endSec": 31.64
+    },
+    {
+      "id": "englishpod-dialogue-0326-011",
+      "text": "He got a three here, which means it's unsatisfactory.",
+      "startSec": 31.82,
+      "endSec": 35.22
+    },
+    {
+      "id": "englishpod-dialogue-0326-012",
+      "text": "We should work on that with him.",
+      "startSec": 35.62,
+      "endSec": 37.34
+    },
+    {
+      "id": "englishpod-dialogue-0326-013",
+      "text": "So confusing.",
+      "startSec": 37.58,
+      "endSec": 38.68
+    },
+    {
+      "id": "englishpod-dialogue-0326-014",
+      "text": "In my day, we got an A or a B if we were doing well, and if we failed an exam, we would get an F.",
+      "startSec": 38.88,
+      "endSec": 43.98
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

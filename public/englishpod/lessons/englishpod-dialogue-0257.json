@@ -1,0 +1,209 @@
+{
+  "id": "englishpod-dialogue-0257",
+  "title": "EnglishPod 257 · Global View - The World Cup",
+  "englishTitle": "Global View - The World Cup",
+  "category": "beginner",
+  "lesson": 257,
+  "audioUrl": "/englishpod/englishpod-dialogue-0257.mp3",
+  "kind": "dg",
+  "pdfSha256": "7647069626be06cfad407ea28bb4a273295e234f4744c656a0056cfd25d2ed14",
+  "duration": 102.478,
+  "content": "EnglishPod.com What\nare you doing?\nWhat am I doing?\nWhat am I doing?\nDon't you know what day it is?\nUmm...\nNo.\nIt's only the day when the world's biggest sporting event is kicking off.\nWhat?\nThe World Cup!\nThe first match is today.\nIt's Mexico vs South Africa.\nIt's going to be a really good match.\nBoth teams have a very strong offense and have skilled players.\nI think that South Africa will probably dominate the first half since they are the host country and all.\nI have no idea what you're talking about.\nThe only sporting event we watch at home is the Super Bowl.\nThis is bigger than the Super Bowl, man.\nTeams from 32 countries compete against each other every four years and fight to win that trophy.\nThey first start in a group stage with eight groups, each group having four teams.\nThe top two teams pass on to an elimination stage before going on to the semifinals and the quarterfinals.\nSounds interesting, but soccer doesn't really appeal to me.\nAre you kidding?\nOver 700 million people watched the final match of the 2006 World Cup.\nIt's a very exciting and nerve-wracking sport.\nEach nation is cheering on their team, hoping they will become the next champion.\nSo far, Brazil is the team with the most titles under their belt.\nThey're really good.\nAll I know about soccer is that you can't use your hands and that players are always falling down trying to get a free kick or penalty kick.\nIt seems like a sissy sport to me.\nWhatever.\nI'm going to go watch the opening match.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0257-001",
+      "text": "EnglishPod.com What",
+      "startSec": 1.4,
+      "endSec": 3.56
+    },
+    {
+      "id": "englishpod-dialogue-0257-002",
+      "text": "are you doing?",
+      "startSec": 9.9,
+      "endSec": 10.64
+    },
+    {
+      "id": "englishpod-dialogue-0257-003",
+      "text": "What am I doing?",
+      "startSec": 11.06,
+      "endSec": 11.82
+    },
+    {
+      "id": "englishpod-dialogue-0257-004",
+      "text": "What am I doing?",
+      "startSec": 12.0,
+      "endSec": 12.78
+    },
+    {
+      "id": "englishpod-dialogue-0257-005",
+      "text": "Don't you know what day it is?",
+      "startSec": 12.92,
+      "endSec": 14.24
+    },
+    {
+      "id": "englishpod-dialogue-0257-006",
+      "text": "Umm...",
+      "startSec": 15.24,
+      "endSec": 15.8
+    },
+    {
+      "id": "englishpod-dialogue-0257-007",
+      "text": "No.",
+      "startSec": 15.8,
+      "endSec": 16.3
+    },
+    {
+      "id": "englishpod-dialogue-0257-008",
+      "text": "It's only the day when the world's biggest sporting event is kicking off.",
+      "startSec": 16.64,
+      "endSec": 20.44
+    },
+    {
+      "id": "englishpod-dialogue-0257-009",
+      "text": "What?",
+      "startSec": 20.58,
+      "endSec": 21.0
+    },
+    {
+      "id": "englishpod-dialogue-0257-010",
+      "text": "The World Cup!",
+      "startSec": 21.44,
+      "endSec": 22.4
+    },
+    {
+      "id": "englishpod-dialogue-0257-011",
+      "text": "The first match is today.",
+      "startSec": 22.44,
+      "endSec": 23.68
+    },
+    {
+      "id": "englishpod-dialogue-0257-012",
+      "text": "It's Mexico vs South Africa.",
+      "startSec": 23.76,
+      "endSec": 25.44
+    },
+    {
+      "id": "englishpod-dialogue-0257-013",
+      "text": "It's going to be a really good match.",
+      "startSec": 25.82,
+      "endSec": 27.52
+    },
+    {
+      "id": "englishpod-dialogue-0257-014",
+      "text": "Both teams have a very strong offense and have skilled players.",
+      "startSec": 27.78,
+      "endSec": 30.76
+    },
+    {
+      "id": "englishpod-dialogue-0257-015",
+      "text": "I think that South Africa will probably dominate the first half since they are the host country and all.",
+      "startSec": 31.14,
+      "endSec": 35.16
+    },
+    {
+      "id": "englishpod-dialogue-0257-016",
+      "text": "I have no idea what you're talking about.",
+      "startSec": 35.31,
+      "endSec": 37.87
+    },
+    {
+      "id": "englishpod-dialogue-0257-017",
+      "text": "The only sporting event we watch at home is the Super Bowl.",
+      "startSec": 38.23,
+      "endSec": 41.11
+    },
+    {
+      "id": "englishpod-dialogue-0257-018",
+      "text": "This is bigger than the Super Bowl, man.",
+      "startSec": 41.61,
+      "endSec": 43.59
+    },
+    {
+      "id": "englishpod-dialogue-0257-019",
+      "text": "Teams from 32 countries compete against each other every four years and fight to win that trophy.",
+      "startSec": 43.85,
+      "endSec": 48.41
+    },
+    {
+      "id": "englishpod-dialogue-0257-020",
+      "text": "They first start in a group stage with eight groups, each group having four teams.",
+      "startSec": 48.69,
+      "endSec": 52.69
+    },
+    {
+      "id": "englishpod-dialogue-0257-021",
+      "text": "The top two teams pass on to an elimination stage before going on to the semifinals and the quarterfinals.",
+      "startSec": 53.13,
+      "endSec": 58.41
+    },
+    {
+      "id": "englishpod-dialogue-0257-022",
+      "text": "Sounds interesting, but soccer doesn't really appeal to me.",
+      "startSec": 58.85,
+      "endSec": 62.93
+    },
+    {
+      "id": "englishpod-dialogue-0257-023",
+      "text": "Are you kidding?",
+      "startSec": 63.14,
+      "endSec": 64.08
+    },
+    {
+      "id": "englishpod-dialogue-0257-024",
+      "text": "Over 700 million people watched the final match of the 2006 World Cup.",
+      "startSec": 64.16,
+      "endSec": 68.06
+    },
+    {
+      "id": "englishpod-dialogue-0257-025",
+      "text": "It's a very exciting and nerve-wracking sport.",
+      "startSec": 68.3,
+      "endSec": 70.54
+    },
+    {
+      "id": "englishpod-dialogue-0257-026",
+      "text": "Each nation is cheering on their team, hoping they will become the next champion.",
+      "startSec": 71.16,
+      "endSec": 74.76
+    },
+    {
+      "id": "englishpod-dialogue-0257-027",
+      "text": "So far, Brazil is the team with the most titles under their belt.",
+      "startSec": 75.2,
+      "endSec": 77.92
+    },
+    {
+      "id": "englishpod-dialogue-0257-028",
+      "text": "They're really good.",
+      "startSec": 78.04,
+      "endSec": 79.02
+    },
+    {
+      "id": "englishpod-dialogue-0257-029",
+      "text": "All I know about soccer is that you can't use your hands and that players are always falling down trying to get a free kick or penalty kick.",
+      "startSec": 79.22,
+      "endSec": 87.52
+    },
+    {
+      "id": "englishpod-dialogue-0257-030",
+      "text": "It seems like a sissy sport to me.",
+      "startSec": 87.88,
+      "endSec": 90.0
+    },
+    {
+      "id": "englishpod-dialogue-0257-031",
+      "text": "Whatever.",
+      "startSec": 90.2,
+      "endSec": 90.68
+    },
+    {
+      "id": "englishpod-dialogue-0257-032",
+      "text": "I'm going to go watch the opening match.",
+      "startSec": 90.8,
+      "endSec": 92.38
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

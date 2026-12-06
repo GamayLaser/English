@@ -1,0 +1,137 @@
+{
+  "id": "englishpod-dialogue-0251",
+  "title": "EnglishPod 251 · The Weekend - Buying Makeup",
+  "englishTitle": "The Weekend - Buying Makeup",
+  "category": "beginner",
+  "lesson": 251,
+  "audioUrl": "/englishpod/englishpod-dialogue-0251.mp3",
+  "kind": "dg",
+  "pdfSha256": "166d89608d4cbff0d8c3e97d3cd6e7fb848b0c8ec08d5b95b3c930867099e6be",
+  "duration": 71.889,
+  "content": "I'm hungry, let's go grab a bite to eat.\nYeah, me too.\nOh, can we stop at the shop really fast?\nI lost my makeup bag at the airport and I want to pick up a few things.\nWill you take long?\nNo, five minutes, I promise.\nCome on, we've been here for almost an hour.\nI thought you said you were only going to get a few things.\nHow long does it take you to pick out a lipstick and some nail polish?\nAre you crazy?\nYou have no idea what you're talking about.\nJust for my eyes, I have to get eyeliner, an eyelash curler, eyeshadow, an eyebrow pencil, and mascara.\nThen I need to get foundation, liquid foundation.\nWhoa, whoa, whoa, are you nuts?\nHow much is all this going to cost?\nI'm looking at the price of each one of these little things and it's outrageous.\nThis is basically a crayon.\nWhat about you?\nYou spend as much money or more on your razors, aftershave, cologne, and gel.\nNot to mention how much you spent on clothes and fine get the stupid $30 crayon",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0251-001",
+      "text": "I'm hungry, let's go grab a bite to eat.",
+      "startSec": 5.82,
+      "endSec": 8.12
+    },
+    {
+      "id": "englishpod-dialogue-0251-002",
+      "text": "Yeah, me too.",
+      "startSec": 8.26,
+      "endSec": 9.24
+    },
+    {
+      "id": "englishpod-dialogue-0251-003",
+      "text": "Oh, can we stop at the shop really fast?",
+      "startSec": 9.64,
+      "endSec": 12.28
+    },
+    {
+      "id": "englishpod-dialogue-0251-004",
+      "text": "I lost my makeup bag at the airport and I want to pick up a few things.",
+      "startSec": 12.66,
+      "endSec": 16.38
+    },
+    {
+      "id": "englishpod-dialogue-0251-005",
+      "text": "Will you take long?",
+      "startSec": 16.64,
+      "endSec": 17.56
+    },
+    {
+      "id": "englishpod-dialogue-0251-006",
+      "text": "No, five minutes, I promise.",
+      "startSec": 17.82,
+      "endSec": 20.06
+    },
+    {
+      "id": "englishpod-dialogue-0251-007",
+      "text": "Come on, we've been here for almost an hour.",
+      "startSec": 23.87,
+      "endSec": 26.51
+    },
+    {
+      "id": "englishpod-dialogue-0251-008",
+      "text": "I thought you said you were only going to get a few things.",
+      "startSec": 26.67,
+      "endSec": 28.73
+    },
+    {
+      "id": "englishpod-dialogue-0251-009",
+      "text": "How long does it take you to pick out a lipstick and some nail polish?",
+      "startSec": 29.01,
+      "endSec": 31.99
+    },
+    {
+      "id": "englishpod-dialogue-0251-010",
+      "text": "Are you crazy?",
+      "startSec": 32.13,
+      "endSec": 32.85
+    },
+    {
+      "id": "englishpod-dialogue-0251-011",
+      "text": "You have no idea what you're talking about.",
+      "startSec": 33.39,
+      "endSec": 35.57
+    },
+    {
+      "id": "englishpod-dialogue-0251-012",
+      "text": "Just for my eyes, I have to get eyeliner, an eyelash curler, eyeshadow, an eyebrow pencil, and mascara.",
+      "startSec": 35.86,
+      "endSec": 42.4
+    },
+    {
+      "id": "englishpod-dialogue-0251-013",
+      "text": "Then I need to get foundation, liquid foundation.",
+      "startSec": 42.84,
+      "endSec": 45.54
+    },
+    {
+      "id": "englishpod-dialogue-0251-014",
+      "text": "Whoa, whoa, whoa, are you nuts?",
+      "startSec": 46.04,
+      "endSec": 48.0
+    },
+    {
+      "id": "englishpod-dialogue-0251-015",
+      "text": "How much is all this going to cost?",
+      "startSec": 48.44,
+      "endSec": 50.06
+    },
+    {
+      "id": "englishpod-dialogue-0251-016",
+      "text": "I'm looking at the price of each one of these little things and it's outrageous.",
+      "startSec": 50.38,
+      "endSec": 53.24
+    },
+    {
+      "id": "englishpod-dialogue-0251-017",
+      "text": "This is basically a crayon.",
+      "startSec": 53.68,
+      "endSec": 55.42
+    },
+    {
+      "id": "englishpod-dialogue-0251-018",
+      "text": "What about you?",
+      "startSec": 55.6,
+      "endSec": 56.59
+    },
+    {
+      "id": "englishpod-dialogue-0251-019",
+      "text": "You spend as much money or more on your razors, aftershave, cologne, and gel.",
+      "startSec": 56.99,
+      "endSec": 61.81
+    },
+    {
+      "id": "englishpod-dialogue-0251-020",
+      "text": "Not to mention how much you spent on clothes and fine get the stupid $30 crayon",
+      "startSec": 62.16,
+      "endSec": 67.14
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

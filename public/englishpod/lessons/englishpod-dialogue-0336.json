@@ -1,0 +1,149 @@
+{
+  "id": "englishpod-dialogue-0336",
+  "title": "EnglishPod 336 · Christmas Traditions",
+  "englishTitle": "Christmas Traditions",
+  "category": "beginner",
+  "lesson": 336,
+  "audioUrl": "/englishpod/englishpod-dialogue-0336.mp3",
+  "kind": "dg",
+  "pdfSha256": "ef1d10170a2961fbb56f067322f94411f47f7d60a0df75d828245b8031fb6fc0",
+  "duration": 65.202,
+  "content": "EnglishPod.com\nWhat are you doing awake?\nI can't sleep.\nBut it's almost midnight.\nExactly.\nI'm too excited for Christmas morning.\nAlso, I thought I heard Santa.\nReally?\nHow do you know it was Santa?\nWell, I heard that naughty boys and girls get coal in their stockings.\nSo I thought I'd be nice and make Santa cookies.\nI even left out some milk I heard someone in the kitchen eating the cookies, so I came downstairs\nHmm.\nWell, I know that Santa won't come down the chimney with you hiding behind the tree spying on him.\nReally?\nReally?\nLet's go back upstairs and get back to bed.\nThat way we can let Santa do his job Then when you wake up, it will be Christmas already.\nOkay\nHey honey, is that you?\nDon't eat all the cookies.\nI want some too!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0336-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.26,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0336-002",
+      "text": "What are you doing awake?",
+      "startSec": 6.92,
+      "endSec": 8.76
+    },
+    {
+      "id": "englishpod-dialogue-0336-003",
+      "text": "I can't sleep.",
+      "startSec": 9.32,
+      "endSec": 10.5
+    },
+    {
+      "id": "englishpod-dialogue-0336-004",
+      "text": "But it's almost midnight.",
+      "startSec": 10.74,
+      "endSec": 11.98
+    },
+    {
+      "id": "englishpod-dialogue-0336-005",
+      "text": "Exactly.",
+      "startSec": 12.64,
+      "endSec": 13.28
+    },
+    {
+      "id": "englishpod-dialogue-0336-006",
+      "text": "I'm too excited for Christmas morning.",
+      "startSec": 13.5,
+      "endSec": 15.38
+    },
+    {
+      "id": "englishpod-dialogue-0336-007",
+      "text": "Also, I thought I heard Santa.",
+      "startSec": 15.86,
+      "endSec": 18.1
+    },
+    {
+      "id": "englishpod-dialogue-0336-008",
+      "text": "Really?",
+      "startSec": 18.7,
+      "endSec": 19.34
+    },
+    {
+      "id": "englishpod-dialogue-0336-009",
+      "text": "How do you know it was Santa?",
+      "startSec": 19.86,
+      "endSec": 21.12
+    },
+    {
+      "id": "englishpod-dialogue-0336-010",
+      "text": "Well, I heard that naughty boys and girls get coal in their stockings.",
+      "startSec": 21.66,
+      "endSec": 25.36
+    },
+    {
+      "id": "englishpod-dialogue-0336-011",
+      "text": "So I thought I'd be nice and make Santa cookies.",
+      "startSec": 25.36,
+      "endSec": 28.1
+    },
+    {
+      "id": "englishpod-dialogue-0336-012",
+      "text": "I even left out some milk I heard someone in the kitchen eating the cookies, so I came downstairs",
+      "startSec": 28.52,
+      "endSec": 34.28
+    },
+    {
+      "id": "englishpod-dialogue-0336-013",
+      "text": "Hmm.",
+      "startSec": 35.12,
+      "endSec": 35.68
+    },
+    {
+      "id": "englishpod-dialogue-0336-014",
+      "text": "Well, I know that Santa won't come down the chimney with you hiding behind the tree spying on him.",
+      "startSec": 35.78,
+      "endSec": 40.98
+    },
+    {
+      "id": "englishpod-dialogue-0336-015",
+      "text": "Really?",
+      "startSec": 41.38,
+      "endSec": 41.94
+    },
+    {
+      "id": "englishpod-dialogue-0336-016",
+      "text": "Really?",
+      "startSec": 42.58,
+      "endSec": 43.14
+    },
+    {
+      "id": "englishpod-dialogue-0336-017",
+      "text": "Let's go back upstairs and get back to bed.",
+      "startSec": 43.48,
+      "endSec": 45.16
+    },
+    {
+      "id": "englishpod-dialogue-0336-018",
+      "text": "That way we can let Santa do his job Then when you wake up, it will be Christmas already.",
+      "startSec": 45.38,
+      "endSec": 49.74
+    },
+    {
+      "id": "englishpod-dialogue-0336-019",
+      "text": "Okay",
+      "startSec": 50.28,
+      "endSec": 50.84
+    },
+    {
+      "id": "englishpod-dialogue-0336-020",
+      "text": "Hey honey, is that you?",
+      "startSec": 55.72,
+      "endSec": 57.62
+    },
+    {
+      "id": "englishpod-dialogue-0336-021",
+      "text": "Don't eat all the cookies.",
+      "startSec": 58.06,
+      "endSec": 58.94
+    },
+    {
+      "id": "englishpod-dialogue-0336-022",
+      "text": "I want some too!",
+      "startSec": 59.48,
+      "endSec": 60.4
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

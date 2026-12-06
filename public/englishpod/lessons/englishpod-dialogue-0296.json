@@ -1,0 +1,149 @@
+{
+  "id": "englishpod-dialogue-0296",
+  "title": "EnglishPod 296 · Global View - Vegan Or Vegetarian?",
+  "englishTitle": "Global View - Vegan Or Vegetarian?",
+  "category": "beginner",
+  "lesson": 296,
+  "audioUrl": "/englishpod/englishpod-dialogue-0296.mp3",
+  "kind": "dg",
+  "pdfSha256": "f7aaa862ce61312ade49d12cc440b48b6bc5e3ad056082d1d739ad5d3ebb7da6",
+  "duration": 61.518,
+  "content": "EnglishPod.com\nHey, Julie.\nDo you want to go grab something to eat?\nSure.\nWhat do you feel like having?\nI really feel like having a big juicy steak.\nOh, okay.\nI don't eat meat, but that's fine.\nI'm sure wherever we're going, they will have other options, right?\nI didn't know you were a vegetarian.\nI'm not.\nI'm a vegan.\nA what?\nWhat?\nA vegan.\nI don't eat or use any animal-based products.\nI don't wear leather, eat eggs, drink milk or anything that comes from an animal.\nI used to be a pescatarian before, which basically means you don't eat meat, but still have fish and seafood.\nWow, that's interesting.\nIt must be tough.\nIt's a bit difficult to find vegetarian-friendly restaurants sometimes, but since more and more people are vegetarians or vegans nowadays, it's getting a bit less difficult.\nbuilt.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0296-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.34,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0296-002",
+      "text": "Hey, Julie.",
+      "startSec": 5.58,
+      "endSec": 6.62
+    },
+    {
+      "id": "englishpod-dialogue-0296-003",
+      "text": "Do you want to go grab something to eat?",
+      "startSec": 7.18,
+      "endSec": 8.8
+    },
+    {
+      "id": "englishpod-dialogue-0296-004",
+      "text": "Sure.",
+      "startSec": 9.06,
+      "endSec": 9.48
+    },
+    {
+      "id": "englishpod-dialogue-0296-005",
+      "text": "What do you feel like having?",
+      "startSec": 9.76,
+      "endSec": 10.94
+    },
+    {
+      "id": "englishpod-dialogue-0296-006",
+      "text": "I really feel like having a big juicy steak.",
+      "startSec": 11.38,
+      "endSec": 13.96
+    },
+    {
+      "id": "englishpod-dialogue-0296-007",
+      "text": "Oh, okay.",
+      "startSec": 14.24,
+      "endSec": 15.86
+    },
+    {
+      "id": "englishpod-dialogue-0296-008",
+      "text": "I don't eat meat, but that's fine.",
+      "startSec": 16.52,
+      "endSec": 19.0
+    },
+    {
+      "id": "englishpod-dialogue-0296-009",
+      "text": "I'm sure wherever we're going, they will have other options, right?",
+      "startSec": 19.12,
+      "endSec": 22.26
+    },
+    {
+      "id": "englishpod-dialogue-0296-010",
+      "text": "I didn't know you were a vegetarian.",
+      "startSec": 22.72,
+      "endSec": 24.2
+    },
+    {
+      "id": "englishpod-dialogue-0296-011",
+      "text": "I'm not.",
+      "startSec": 24.78,
+      "endSec": 25.44
+    },
+    {
+      "id": "englishpod-dialogue-0296-012",
+      "text": "I'm a vegan.",
+      "startSec": 25.76,
+      "endSec": 26.7
+    },
+    {
+      "id": "englishpod-dialogue-0296-013",
+      "text": "A what?",
+      "startSec": 27.06,
+      "endSec": 27.52
+    },
+    {
+      "id": "englishpod-dialogue-0296-014",
+      "text": "What?",
+      "startSec": 27.52,
+      "endSec": 27.62
+    },
+    {
+      "id": "englishpod-dialogue-0296-015",
+      "text": "A vegan.",
+      "startSec": 27.86,
+      "endSec": 28.42
+    },
+    {
+      "id": "englishpod-dialogue-0296-016",
+      "text": "I don't eat or use any animal-based products.",
+      "startSec": 28.92,
+      "endSec": 32.48
+    },
+    {
+      "id": "englishpod-dialogue-0296-017",
+      "text": "I don't wear leather, eat eggs, drink milk or anything that comes from an animal.",
+      "startSec": 32.9,
+      "endSec": 37.26
+    },
+    {
+      "id": "englishpod-dialogue-0296-018",
+      "text": "I used to be a pescatarian before, which basically means you don't eat meat, but still have fish and seafood.",
+      "startSec": 37.76,
+      "endSec": 43.94
+    },
+    {
+      "id": "englishpod-dialogue-0296-019",
+      "text": "Wow, that's interesting.",
+      "startSec": 44.42,
+      "endSec": 45.8
+    },
+    {
+      "id": "englishpod-dialogue-0296-020",
+      "text": "It must be tough.",
+      "startSec": 46.1,
+      "endSec": 46.9
+    },
+    {
+      "id": "englishpod-dialogue-0296-021",
+      "text": "It's a bit difficult to find vegetarian-friendly restaurants sometimes, but since more and more people are vegetarians or vegans nowadays, it's getting a bit less difficult.",
+      "startSec": 47.24,
+      "endSec": 56.26
+    },
+    {
+      "id": "englishpod-dialogue-0296-022",
+      "text": "built.",
+      "startSec": 56.26,
+      "endSec": 56.48
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

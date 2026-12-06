@@ -1,0 +1,107 @@
+{
+  "id": "englishpod-dialogue-0297",
+  "title": "EnglishPod 297 · The Weekend - Ordering At An Italian",
+  "englishTitle": "The Weekend - Ordering At An Italian",
+  "category": "beginner",
+  "lesson": 297,
+  "audioUrl": "/englishpod/englishpod-dialogue-0297.mp3",
+  "kind": "dg",
+  "pdfSha256": "6345620462d1b9bfe6e56d8bccedc94070bb1b780cb74e6a0196556b749d485d",
+  "duration": 50.129,
+  "content": "EnglishPod.com\nGood evening, ladies.\nMy name is Josh and I'll be your server tonight.\nMay I take your order?\nDo you have any recommendations?\nWell, I personally like the chicken penne with cream mushroom sauce.\nBut the prawn fit to chine is also very nice.\nI'd like to have the grilled chicken.\nBut can I have spaghetti instead of penne?\nOf course, man.\nAnd...\nfor you?\nI...\nuh...\nI'll have the horse tripe.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0297-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.56
+    },
+    {
+      "id": "englishpod-dialogue-0297-002",
+      "text": "Good evening, ladies.",
+      "startSec": 8.04,
+      "endSec": 10.2
+    },
+    {
+      "id": "englishpod-dialogue-0297-003",
+      "text": "My name is Josh and I'll be your server tonight.",
+      "startSec": 10.76,
+      "endSec": 13.98
+    },
+    {
+      "id": "englishpod-dialogue-0297-004",
+      "text": "May I take your order?",
+      "startSec": 14.54,
+      "endSec": 15.82
+    },
+    {
+      "id": "englishpod-dialogue-0297-005",
+      "text": "Do you have any recommendations?",
+      "startSec": 16.34,
+      "endSec": 18.1
+    },
+    {
+      "id": "englishpod-dialogue-0297-006",
+      "text": "Well, I personally like the chicken penne with cream mushroom sauce.",
+      "startSec": 19.62,
+      "endSec": 24.88
+    },
+    {
+      "id": "englishpod-dialogue-0297-007",
+      "text": "But the prawn fit to chine is also very nice.",
+      "startSec": 25.12,
+      "endSec": 28.32
+    },
+    {
+      "id": "englishpod-dialogue-0297-008",
+      "text": "I'd like to have the grilled chicken.",
+      "startSec": 29.5,
+      "endSec": 31.48
+    },
+    {
+      "id": "englishpod-dialogue-0297-009",
+      "text": "But can I have spaghetti instead of penne?",
+      "startSec": 31.94,
+      "endSec": 34.92
+    },
+    {
+      "id": "englishpod-dialogue-0297-010",
+      "text": "Of course, man.",
+      "startSec": 35.25,
+      "endSec": 36.71
+    },
+    {
+      "id": "englishpod-dialogue-0297-011",
+      "text": "And...",
+      "startSec": 37.39,
+      "endSec": 38.23
+    },
+    {
+      "id": "englishpod-dialogue-0297-012",
+      "text": "for you?",
+      "startSec": 38.23,
+      "endSec": 38.93
+    },
+    {
+      "id": "englishpod-dialogue-0297-013",
+      "text": "I...",
+      "startSec": 39.94,
+      "endSec": 40.78
+    },
+    {
+      "id": "englishpod-dialogue-0297-014",
+      "text": "uh...",
+      "startSec": 40.78,
+      "endSec": 41.98
+    },
+    {
+      "id": "englishpod-dialogue-0297-015",
+      "text": "I'll have the horse tripe.",
+      "startSec": 41.98,
+      "endSec": 43.16
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

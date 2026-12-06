@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0202",
+  "title": "EnglishPod 202 · Lesson 202",
+  "englishTitle": "Lesson 202",
+  "category": "beginner",
+  "lesson": 202,
+  "audioUrl": "/englishpod/englishpod-dialogue-0202.mp3",
+  "kind": "dg",
+  "pdfSha256": "4591cb68ac6bc1c395c97a3a156bdb10f6c25eadf1239dc92d64fa69757c3e25",
+  "duration": 54.57,
+  "content": "EnglishPod.com.\nWe've been going around in circles for the past hour.\nWill you just please stop?\nMeek route.\nYeah, whatever.\nI told you we should buy that GPS that was on sale.\nBut would you listen to me?\nNo, this is so typical.\nFine.\nI'll ask this guy for directions if it will shut your trap.\nExcuse me, sir.\nCan you tell me how to get to St. Mary's Church?\nSure, go down Park Road, turn left, go up as far as the set of traffic lights and turn left.\nThe place you're looking for is the second building on the right.\nThanks.\nSee, was that hard?\nIf you would only listen to me more often, you would be better off.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0202-001",
+      "text": "EnglishPod.com.",
+      "startSec": 1.48,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0202-002",
+      "text": "We've been going around in circles for the past hour.",
+      "startSec": 5.9,
+      "endSec": 8.38
+    },
+    {
+      "id": "englishpod-dialogue-0202-003",
+      "text": "Will you just please stop?",
+      "startSec": 8.46,
+      "endSec": 9.96
+    },
+    {
+      "id": "englishpod-dialogue-0202-004",
+      "text": "Meek route.",
+      "startSec": 9.96,
+      "endSec": 10.44
+    },
+    {
+      "id": "englishpod-dialogue-0202-005",
+      "text": "Yeah, whatever.",
+      "startSec": 10.58,
+      "endSec": 11.46
+    },
+    {
+      "id": "englishpod-dialogue-0202-006",
+      "text": "I told you we should buy that GPS that was on sale.",
+      "startSec": 11.76,
+      "endSec": 14.3
+    },
+    {
+      "id": "englishpod-dialogue-0202-007",
+      "text": "But would you listen to me?",
+      "startSec": 14.52,
+      "endSec": 15.6
+    },
+    {
+      "id": "englishpod-dialogue-0202-008",
+      "text": "No, this is so typical.",
+      "startSec": 15.74,
+      "endSec": 17.44
+    },
+    {
+      "id": "englishpod-dialogue-0202-009",
+      "text": "Fine.",
+      "startSec": 17.94,
+      "endSec": 18.54
+    },
+    {
+      "id": "englishpod-dialogue-0202-010",
+      "text": "I'll ask this guy for directions if it will shut your trap.",
+      "startSec": 19.02,
+      "endSec": 21.94
+    },
+    {
+      "id": "englishpod-dialogue-0202-011",
+      "text": "Excuse me, sir.",
+      "startSec": 22.48,
+      "endSec": 23.52
+    },
+    {
+      "id": "englishpod-dialogue-0202-012",
+      "text": "Can you tell me how to get to St. Mary's Church?",
+      "startSec": 23.64,
+      "endSec": 26.26
+    },
+    {
+      "id": "englishpod-dialogue-0202-013",
+      "text": "Sure, go down Park Road, turn left, go up as far as the set of traffic lights and turn left.",
+      "startSec": 26.8,
+      "endSec": 35.64
+    },
+    {
+      "id": "englishpod-dialogue-0202-014",
+      "text": "The place you're looking for is the second building on the right.",
+      "startSec": 35.84,
+      "endSec": 39.3
+    },
+    {
+      "id": "englishpod-dialogue-0202-015",
+      "text": "Thanks.",
+      "startSec": 39.68,
+      "endSec": 40.38
+    },
+    {
+      "id": "englishpod-dialogue-0202-016",
+      "text": "See, was that hard?",
+      "startSec": 41.08,
+      "endSec": 42.62
+    },
+    {
+      "id": "englishpod-dialogue-0202-017",
+      "text": "If you would only listen to me more often, you would be better off.",
+      "startSec": 42.76,
+      "endSec": 45.68
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

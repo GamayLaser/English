@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0351",
+  "title": "EnglishPod 351 · Vaccinations",
+  "englishTitle": "Vaccinations",
+  "category": "beginner",
+  "lesson": 351,
+  "audioUrl": "/englishpod/englishpod-dialogue-0351.mp3",
+  "kind": "dg",
+  "pdfSha256": "ae24f4355c40ee9d1ca7821b9f900d634276f20caa410667dae3173e7c00d23b",
+  "duration": 55.667,
+  "content": "EnglishPod.com.\nHello Mrs. Parker, how have you been?\nHello Dr. Peters.\nJust fine, thank you.\nRicky and I are here for his vaccines.\nVery well.\nLet's see.\nAccording to his vaccination record, Ricky has received his polio, tetanus, and hepatitis B shots.\nHe is 14 months old, so he is due for hepatitis A, chicken pox, and measles shots.\nWhat about rubella and mumps?\nWell, I can only give him these for now and after a couple of weeks I can administer the rest.\nOkay, great.\nDoctor, I think I also may need a tetanus booster.\nLast time I got it was maybe 15 years ago.\nWe'll check our records and I'll have the nurse administer the booster as well.\nNow please hold Ricky's arm tight.\nThis may sting a little.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0351-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0351-002",
+      "text": "Hello Mrs. Parker, how have you been?",
+      "startSec": 6.61,
+      "endSec": 8.69
+    },
+    {
+      "id": "englishpod-dialogue-0351-003",
+      "text": "Hello Dr. Peters.",
+      "startSec": 8.79,
+      "endSec": 9.73
+    },
+    {
+      "id": "englishpod-dialogue-0351-004",
+      "text": "Just fine, thank you.",
+      "startSec": 10.23,
+      "endSec": 11.41
+    },
+    {
+      "id": "englishpod-dialogue-0351-005",
+      "text": "Ricky and I are here for his vaccines.",
+      "startSec": 11.75,
+      "endSec": 13.43
+    },
+    {
+      "id": "englishpod-dialogue-0351-006",
+      "text": "Very well.",
+      "startSec": 13.87,
+      "endSec": 14.53
+    },
+    {
+      "id": "englishpod-dialogue-0351-007",
+      "text": "Let's see.",
+      "startSec": 14.73,
+      "endSec": 15.27
+    },
+    {
+      "id": "englishpod-dialogue-0351-008",
+      "text": "According to his vaccination record, Ricky has received his polio, tetanus, and hepatitis B shots.",
+      "startSec": 15.37,
+      "endSec": 21.71
+    },
+    {
+      "id": "englishpod-dialogue-0351-009",
+      "text": "He is 14 months old, so he is due for hepatitis A, chicken pox, and measles shots.",
+      "startSec": 22.23,
+      "endSec": 27.65
+    },
+    {
+      "id": "englishpod-dialogue-0351-010",
+      "text": "What about rubella and mumps?",
+      "startSec": 27.97,
+      "endSec": 29.95
+    },
+    {
+      "id": "englishpod-dialogue-0351-011",
+      "text": "Well, I can only give him these for now and after a couple of weeks I can administer the rest.",
+      "startSec": 30.19,
+      "endSec": 35.85
+    },
+    {
+      "id": "englishpod-dialogue-0351-012",
+      "text": "Okay, great.",
+      "startSec": 36.01,
+      "endSec": 36.83
+    },
+    {
+      "id": "englishpod-dialogue-0351-013",
+      "text": "Doctor, I think I also may need a tetanus booster.",
+      "startSec": 37.45,
+      "endSec": 40.49
+    },
+    {
+      "id": "englishpod-dialogue-0351-014",
+      "text": "Last time I got it was maybe 15 years ago.",
+      "startSec": 40.99,
+      "endSec": 43.59
+    },
+    {
+      "id": "englishpod-dialogue-0351-015",
+      "text": "We'll check our records and I'll have the nurse administer the booster as well.",
+      "startSec": 43.99,
+      "endSec": 47.65
+    },
+    {
+      "id": "englishpod-dialogue-0351-016",
+      "text": "Now please hold Ricky's arm tight.",
+      "startSec": 48.09,
+      "endSec": 49.93
+    },
+    {
+      "id": "englishpod-dialogue-0351-017",
+      "text": "This may sting a little.",
+      "startSec": 50.09,
+      "endSec": 51.35
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

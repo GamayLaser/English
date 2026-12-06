@@ -1,0 +1,113 @@
+{
+  "id": "englishpod-dialogue-0345",
+  "title": "EnglishPod 345 · Working Out",
+  "englishTitle": "Working Out",
+  "category": "beginner",
+  "lesson": 345,
+  "audioUrl": "/englishpod/englishpod-dialogue-0345.mp3",
+  "kind": "dg",
+  "pdfSha256": "a11249c12d7ec02784c607c0ada985990fc879db88b0e4946535f37a4998fa1c",
+  "duration": 48.536,
+  "content": "EnglishPod.com\nDo you want to go catch a movie tonight?\nI can't.\nI have to go to the gym.\nCome on, you can go tomorrow.\nJust skip it today.\nIt's not as if you're going to get in trouble.\nActually, I will.\nI'm working out with a personal trainer that gets on my case if I don't go.\nI like it because it makes me feel more obligated to go and get healthy.\nThat's cool.\nDoes your personal trainer basically teach you how to work out?\nYeah, he makes a workout plan depending on the areas I want to work on, or the muscles I want to build.\nLike, for example, in order to get better muscle tone in my abs, pecs, and biceps, he makes me work out with free weights.\nThen for my quads, calves, and hamstrings, I do leg lifts or squats.\nSounds like you're really getting into shape.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0345-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.66,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0345-002",
+      "text": "Do you want to go catch a movie tonight?",
+      "startSec": 6.42,
+      "endSec": 7.9
+    },
+    {
+      "id": "englishpod-dialogue-0345-003",
+      "text": "I can't.",
+      "startSec": 8.28,
+      "endSec": 8.92
+    },
+    {
+      "id": "englishpod-dialogue-0345-004",
+      "text": "I have to go to the gym.",
+      "startSec": 8.94,
+      "endSec": 9.76
+    },
+    {
+      "id": "englishpod-dialogue-0345-005",
+      "text": "Come on, you can go tomorrow.",
+      "startSec": 10.06,
+      "endSec": 11.38
+    },
+    {
+      "id": "englishpod-dialogue-0345-006",
+      "text": "Just skip it today.",
+      "startSec": 11.46,
+      "endSec": 12.28
+    },
+    {
+      "id": "englishpod-dialogue-0345-007",
+      "text": "It's not as if you're going to get in trouble.",
+      "startSec": 12.48,
+      "endSec": 14.06
+    },
+    {
+      "id": "englishpod-dialogue-0345-008",
+      "text": "Actually, I will.",
+      "startSec": 14.56,
+      "endSec": 15.6
+    },
+    {
+      "id": "englishpod-dialogue-0345-009",
+      "text": "I'm working out with a personal trainer that gets on my case if I don't go.",
+      "startSec": 15.86,
+      "endSec": 18.8
+    },
+    {
+      "id": "englishpod-dialogue-0345-010",
+      "text": "I like it because it makes me feel more obligated to go and get healthy.",
+      "startSec": 19.08,
+      "endSec": 22.48
+    },
+    {
+      "id": "englishpod-dialogue-0345-011",
+      "text": "That's cool.",
+      "startSec": 22.84,
+      "endSec": 23.46
+    },
+    {
+      "id": "englishpod-dialogue-0345-012",
+      "text": "Does your personal trainer basically teach you how to work out?",
+      "startSec": 23.56,
+      "endSec": 25.82
+    },
+    {
+      "id": "englishpod-dialogue-0345-013",
+      "text": "Yeah, he makes a workout plan depending on the areas I want to work on, or the muscles I want to build.",
+      "startSec": 25.82,
+      "endSec": 31.56
+    },
+    {
+      "id": "englishpod-dialogue-0345-014",
+      "text": "Like, for example, in order to get better muscle tone in my abs, pecs, and biceps, he makes me work out with free weights.",
+      "startSec": 31.84,
+      "endSec": 37.6
+    },
+    {
+      "id": "englishpod-dialogue-0345-015",
+      "text": "Then for my quads, calves, and hamstrings, I do leg lifts or squats.",
+      "startSec": 37.8,
+      "endSec": 40.94
+    },
+    {
+      "id": "englishpod-dialogue-0345-016",
+      "text": "Sounds like you're really getting into shape.",
+      "startSec": 41.26,
+      "endSec": 43.46
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

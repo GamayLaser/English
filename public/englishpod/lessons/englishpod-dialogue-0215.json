@@ -1,0 +1,155 @@
+{
+  "id": "englishpod-dialogue-0215",
+  "title": "EnglishPod 215 · Lesson 215",
+  "englishTitle": "Lesson 215",
+  "category": "beginner",
+  "lesson": 215,
+  "audioUrl": "/englishpod/englishpod-dialogue-0215.mp3",
+  "kind": "dg",
+  "pdfSha256": "6715af065717c6a9bd7e83ca3460af489a83817a3cb4e9d92d4a2add2a8bafba",
+  "duration": 61.44,
+  "content": "Honey, we're all out of wine and cheese.\nDo you mind running to the deli and picking up a few things?\nCan't wait.\nI'm watching the game right now.\nYour friends and family are coming over tonight, and we still need to get a lot of things.\nFine.\nWhat do you need?\nOkay, pick up some cured meats to go with the wine.\nMaybe a pound of Polish sausages, ham, liverwurst, salami, and any other cold cuts that are on sale.\nI think I saw a promotion for pastrami.\nAlso, get some coleslaw and a jar of olives.\nWhoa, wait a minute.\nIsn't that a bit too much?\nI mean, how much is all this going to cost?\nNever mind that.\nGet some dips as well.\nGet a jar of spinach and blue cheese dips and also some satsuki.\nIf they have bean dip, get that as well.\nLast but not least, get some pickles.\nIs that all, Your Majesty?\nVery funny.\nGet a move on.\nPeople will be here any minute.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0215-001",
+      "text": "Honey, we're all out of wine and cheese.",
+      "startSec": 6.2,
+      "endSec": 8.26
+    },
+    {
+      "id": "englishpod-dialogue-0215-002",
+      "text": "Do you mind running to the deli and picking up a few things?",
+      "startSec": 8.46,
+      "endSec": 10.94
+    },
+    {
+      "id": "englishpod-dialogue-0215-003",
+      "text": "Can't wait.",
+      "startSec": 11.34,
+      "endSec": 12.08
+    },
+    {
+      "id": "englishpod-dialogue-0215-004",
+      "text": "I'm watching the game right now.",
+      "startSec": 12.36,
+      "endSec": 13.78
+    },
+    {
+      "id": "englishpod-dialogue-0215-005",
+      "text": "Your friends and family are coming over tonight, and we still need to get a lot of things.",
+      "startSec": 14.14,
+      "endSec": 17.94
+    },
+    {
+      "id": "englishpod-dialogue-0215-006",
+      "text": "Fine.",
+      "startSec": 18.14,
+      "endSec": 18.64
+    },
+    {
+      "id": "englishpod-dialogue-0215-007",
+      "text": "What do you need?",
+      "startSec": 19.14,
+      "endSec": 19.9
+    },
+    {
+      "id": "englishpod-dialogue-0215-008",
+      "text": "Okay, pick up some cured meats to go with the wine.",
+      "startSec": 20.44,
+      "endSec": 23.2
+    },
+    {
+      "id": "englishpod-dialogue-0215-009",
+      "text": "Maybe a pound of Polish sausages, ham, liverwurst, salami, and any other cold cuts that are on sale.",
+      "startSec": 23.48,
+      "endSec": 29.3
+    },
+    {
+      "id": "englishpod-dialogue-0215-010",
+      "text": "I think I saw a promotion for pastrami.",
+      "startSec": 29.58,
+      "endSec": 31.82
+    },
+    {
+      "id": "englishpod-dialogue-0215-011",
+      "text": "Also, get some coleslaw and a jar of olives.",
+      "startSec": 31.97,
+      "endSec": 34.85
+    },
+    {
+      "id": "englishpod-dialogue-0215-012",
+      "text": "Whoa, wait a minute.",
+      "startSec": 35.15,
+      "endSec": 36.75
+    },
+    {
+      "id": "englishpod-dialogue-0215-013",
+      "text": "Isn't that a bit too much?",
+      "startSec": 36.83,
+      "endSec": 37.99
+    },
+    {
+      "id": "englishpod-dialogue-0215-014",
+      "text": "I mean, how much is all this going to cost?",
+      "startSec": 38.15,
+      "endSec": 40.21
+    },
+    {
+      "id": "englishpod-dialogue-0215-015",
+      "text": "Never mind that.",
+      "startSec": 40.59,
+      "endSec": 41.63
+    },
+    {
+      "id": "englishpod-dialogue-0215-016",
+      "text": "Get some dips as well.",
+      "startSec": 41.97,
+      "endSec": 43.07
+    },
+    {
+      "id": "englishpod-dialogue-0215-017",
+      "text": "Get a jar of spinach and blue cheese dips and also some satsuki.",
+      "startSec": 43.47,
+      "endSec": 46.73
+    },
+    {
+      "id": "englishpod-dialogue-0215-018",
+      "text": "If they have bean dip, get that as well.",
+      "startSec": 47.23,
+      "endSec": 49.21
+    },
+    {
+      "id": "englishpod-dialogue-0215-019",
+      "text": "Last but not least, get some pickles.",
+      "startSec": 49.51,
+      "endSec": 51.19
+    },
+    {
+      "id": "englishpod-dialogue-0215-020",
+      "text": "Is that all, Your Majesty?",
+      "startSec": 51.51,
+      "endSec": 52.83
+    },
+    {
+      "id": "englishpod-dialogue-0215-021",
+      "text": "Very funny.",
+      "startSec": 53.31,
+      "endSec": 54.15
+    },
+    {
+      "id": "englishpod-dialogue-0215-022",
+      "text": "Get a move on.",
+      "startSec": 54.43,
+      "endSec": 55.23
+    },
+    {
+      "id": "englishpod-dialogue-0215-023",
+      "text": "People will be here any minute.",
+      "startSec": 55.41,
+      "endSec": 56.93
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

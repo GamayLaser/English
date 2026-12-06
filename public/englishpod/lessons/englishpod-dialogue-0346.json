@@ -1,0 +1,281 @@
+{
+  "id": "englishpod-dialogue-0346",
+  "title": "EnglishPod 346 · All About Wines",
+  "englishTitle": "All About Wines",
+  "category": "beginner",
+  "lesson": 346,
+  "audioUrl": "/englishpod/englishpod-dialogue-0346.mp3",
+  "kind": "dg",
+  "pdfSha256": "f4c2e92ca908ce642b9e6f7a19c08a10d528c1c9254cd2331461c865d5f2d7d7",
+  "duration": 143.229,
+  "content": "EnglishPod.com.\nHello there, welcome to Wine World.\nLet me know if I can help you out at all.\nUm, yes, please.\nI could really use some help.\nI'm going over to my boss's house for dinner tonight and I don't know what kind of wine I should bring.\nOkay.\nUh, do you know what kind of food will be served?\nWell, his wife is Japanese.\nHe said she makes really good sushi.\nHmm,\nthat's a bit of a challenge.\nSushi is notoriously difficult to pair with wine.\nWell, let's see.\nIt'll have to be a white wine, of course.\nWhy, wouldn't a red wine go well with sushi?\nNo, I don't think so.\nSushi is a very delicately flavored food, and red wine would be a jarring contrast.\nYou need a white wine, which has more subtle flavors to complement the fish.\nI see.\nSo I should get a bottle of Chardonnay.\nThat's a white wine, right?\nYes, Chardonnay is a white wine, but I'm not sure it'd be your best bet.\nChardonnay is one of the more full-bodied whites, and tends to be a bit oaky.\nI'd suggest you go for something brighter, like this Sauvignon Blanc from New Zealand.\nOh, the Sauvignon Blanc?\nWhat's that?\nThat's another varietal, or type of grape, just like Chardonnay.\nLet's see, the label says it's got attractive citrus and grassy aromas that give way to crisp mineral flavors and a bone-dry finish.\nServe chilled.\nOh no, how long will it take to chill the wine?\nI'm on my way to dinner now.\nOh it's okay, don't worry.\nWe'll just choose a wine from the cooler.\nWe don't have quite as extensive a selection over here, but this Rhone Valley white would be lovely.\nAlright, what varietal is that?\nWell, this is a French wine, so they don't always specify the varietal on the label.\nThe French believe that the soil a grape is grown in is one of the most important factors in the final flavor of the wine.\nThis wine is probably a blend of a few different types of grapes, mostly vignette I guess.\nAnd you think this is a good wine?\nYes, this is one of our best sellers.\nIt's not quite as dry as the Sauvignon Blanc we were looking at earlier, which means it's more approachable.\nIt's light and crisp with a bit of a vanilla aroma.\nPerfect, I'll take it.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0346-001",
+      "text": "EnglishPod.com.",
+      "startSec": 1.54,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0346-002",
+      "text": "Hello there, welcome to Wine World.",
+      "startSec": 5.77,
+      "endSec": 7.75
+    },
+    {
+      "id": "englishpod-dialogue-0346-003",
+      "text": "Let me know if I can help you out at all.",
+      "startSec": 8.17,
+      "endSec": 9.97
+    },
+    {
+      "id": "englishpod-dialogue-0346-004",
+      "text": "Um, yes, please.",
+      "startSec": 10.13,
+      "endSec": 11.31
+    },
+    {
+      "id": "englishpod-dialogue-0346-005",
+      "text": "I could really use some help.",
+      "startSec": 11.45,
+      "endSec": 12.59
+    },
+    {
+      "id": "englishpod-dialogue-0346-006",
+      "text": "I'm going over to my boss's house for dinner tonight and I don't know what kind of wine I should bring.",
+      "startSec": 12.67,
+      "endSec": 16.65
+    },
+    {
+      "id": "englishpod-dialogue-0346-007",
+      "text": "Okay.",
+      "startSec": 16.77,
+      "endSec": 17.27
+    },
+    {
+      "id": "englishpod-dialogue-0346-008",
+      "text": "Uh, do you know what kind of food will be served?",
+      "startSec": 17.91,
+      "endSec": 20.59
+    },
+    {
+      "id": "englishpod-dialogue-0346-009",
+      "text": "Well, his wife is Japanese.",
+      "startSec": 20.85,
+      "endSec": 22.35
+    },
+    {
+      "id": "englishpod-dialogue-0346-010",
+      "text": "He said she makes really good sushi.",
+      "startSec": 22.77,
+      "endSec": 24.41
+    },
+    {
+      "id": "englishpod-dialogue-0346-011",
+      "text": "Hmm,",
+      "startSec": 25.01,
+      "endSec": 25.57
+    },
+    {
+      "id": "englishpod-dialogue-0346-012",
+      "text": "that's a bit of a challenge.",
+      "startSec": 26.15,
+      "endSec": 27.69
+    },
+    {
+      "id": "englishpod-dialogue-0346-013",
+      "text": "Sushi is notoriously difficult to pair with wine.",
+      "startSec": 28.23,
+      "endSec": 31.35
+    },
+    {
+      "id": "englishpod-dialogue-0346-014",
+      "text": "Well, let's see.",
+      "startSec": 31.68,
+      "endSec": 33.14
+    },
+    {
+      "id": "englishpod-dialogue-0346-015",
+      "text": "It'll have to be a white wine, of course.",
+      "startSec": 34.04,
+      "endSec": 36.7
+    },
+    {
+      "id": "englishpod-dialogue-0346-016",
+      "text": "Why, wouldn't a red wine go well with sushi?",
+      "startSec": 37.16,
+      "endSec": 39.16
+    },
+    {
+      "id": "englishpod-dialogue-0346-017",
+      "text": "No, I don't think so.",
+      "startSec": 39.66,
+      "endSec": 41.64
+    },
+    {
+      "id": "englishpod-dialogue-0346-018",
+      "text": "Sushi is a very delicately flavored food, and red wine would be a jarring contrast.",
+      "startSec": 42.08,
+      "endSec": 46.88
+    },
+    {
+      "id": "englishpod-dialogue-0346-019",
+      "text": "You need a white wine, which has more subtle flavors to complement the fish.",
+      "startSec": 47.42,
+      "endSec": 51.26
+    },
+    {
+      "id": "englishpod-dialogue-0346-020",
+      "text": "I see.",
+      "startSec": 51.9,
+      "endSec": 52.58
+    },
+    {
+      "id": "englishpod-dialogue-0346-021",
+      "text": "So I should get a bottle of Chardonnay.",
+      "startSec": 52.64,
+      "endSec": 54.38
+    },
+    {
+      "id": "englishpod-dialogue-0346-022",
+      "text": "That's a white wine, right?",
+      "startSec": 54.38,
+      "endSec": 55.38
+    },
+    {
+      "id": "englishpod-dialogue-0346-023",
+      "text": "Yes, Chardonnay is a white wine, but I'm not sure it'd be your best bet.",
+      "startSec": 55.68,
+      "endSec": 60.54
+    },
+    {
+      "id": "englishpod-dialogue-0346-024",
+      "text": "Chardonnay is one of the more full-bodied whites, and tends to be a bit oaky.",
+      "startSec": 61.17,
+      "endSec": 65.63
+    },
+    {
+      "id": "englishpod-dialogue-0346-025",
+      "text": "I'd suggest you go for something brighter, like this Sauvignon Blanc from New Zealand.",
+      "startSec": 66.15,
+      "endSec": 71.07
+    },
+    {
+      "id": "englishpod-dialogue-0346-026",
+      "text": "Oh, the Sauvignon Blanc?",
+      "startSec": 71.37,
+      "endSec": 73.61
+    },
+    {
+      "id": "englishpod-dialogue-0346-027",
+      "text": "What's that?",
+      "startSec": 73.69,
+      "endSec": 74.37
+    },
+    {
+      "id": "englishpod-dialogue-0346-028",
+      "text": "That's another varietal, or type of grape, just like Chardonnay.",
+      "startSec": 74.75,
+      "endSec": 78.45
+    },
+    {
+      "id": "englishpod-dialogue-0346-029",
+      "text": "Let's see, the label says it's got attractive citrus and grassy aromas that give way to crisp mineral flavors and a bone-dry finish.",
+      "startSec": 78.63,
+      "endSec": 86.17
+    },
+    {
+      "id": "englishpod-dialogue-0346-030",
+      "text": "Serve chilled.",
+      "startSec": 86.47,
+      "endSec": 87.43
+    },
+    {
+      "id": "englishpod-dialogue-0346-031",
+      "text": "Oh no, how long will it take to chill the wine?",
+      "startSec": 87.95,
+      "endSec": 90.21
+    },
+    {
+      "id": "englishpod-dialogue-0346-032",
+      "text": "I'm on my way to dinner now.",
+      "startSec": 90.46,
+      "endSec": 91.86
+    },
+    {
+      "id": "englishpod-dialogue-0346-033",
+      "text": "Oh it's okay, don't worry.",
+      "startSec": 91.9,
+      "endSec": 93.28
+    },
+    {
+      "id": "englishpod-dialogue-0346-034",
+      "text": "We'll just choose a wine from the cooler.",
+      "startSec": 93.48,
+      "endSec": 95.34
+    },
+    {
+      "id": "englishpod-dialogue-0346-035",
+      "text": "We don't have quite as extensive a selection over here, but this Rhone Valley white would be lovely.",
+      "startSec": 95.9,
+      "endSec": 102.76
+    },
+    {
+      "id": "englishpod-dialogue-0346-036",
+      "text": "Alright, what varietal is that?",
+      "startSec": 103.22,
+      "endSec": 104.7
+    },
+    {
+      "id": "englishpod-dialogue-0346-037",
+      "text": "Well, this is a French wine, so they don't always specify the varietal on the label.",
+      "startSec": 104.96,
+      "endSec": 110.02
+    },
+    {
+      "id": "englishpod-dialogue-0346-038",
+      "text": "The French believe that the soil a grape is grown in is one of the most important factors in the final flavor of the wine.",
+      "startSec": 110.36,
+      "endSec": 116.74
+    },
+    {
+      "id": "englishpod-dialogue-0346-039",
+      "text": "This wine is probably a blend of a few different types of grapes, mostly vignette I guess.",
+      "startSec": 117.02,
+      "endSec": 123.3
+    },
+    {
+      "id": "englishpod-dialogue-0346-040",
+      "text": "And you think this is a good wine?",
+      "startSec": 123.54,
+      "endSec": 125.04
+    },
+    {
+      "id": "englishpod-dialogue-0346-041",
+      "text": "Yes, this is one of our best sellers.",
+      "startSec": 125.16,
+      "endSec": 126.98
+    },
+    {
+      "id": "englishpod-dialogue-0346-042",
+      "text": "It's not quite as dry as the Sauvignon Blanc we were looking at earlier, which means it's more approachable.",
+      "startSec": 127.5,
+      "endSec": 133.2
+    },
+    {
+      "id": "englishpod-dialogue-0346-043",
+      "text": "It's light and crisp with a bit of a vanilla aroma.",
+      "startSec": 133.5,
+      "endSec": 136.54
+    },
+    {
+      "id": "englishpod-dialogue-0346-044",
+      "text": "Perfect, I'll take it.",
+      "startSec": 136.76,
+      "endSec": 138.02
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

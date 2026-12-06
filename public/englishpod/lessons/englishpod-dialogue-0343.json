@@ -1,0 +1,143 @@
+{
+  "id": "englishpod-dialogue-0343",
+  "title": "EnglishPod 343 · Seafood Dinner",
+  "englishTitle": "Seafood Dinner",
+  "category": "beginner",
+  "lesson": 343,
+  "audioUrl": "/englishpod/englishpod-dialogue-0343.mp3",
+  "kind": "dg",
+  "pdfSha256": "ff44cfc9497bce0bc1c2cbc936e45fa214f3e68d7f50010975a0b9bf4922842b",
+  "duration": 62.694,
+  "content": "EnglishPod.com This\nis such a nice restaurant.\nI feel so classy.\nYeah, it's a little bit pricey, but they serve the best seafood in town.\nMay I take your order?\nYes, I would like some marinated grilled shrimp for starters, and I'll also have the lobster.\nExcellent choice, sir.\nAnd for you, madam?\nI would like the baked oysters and the seafood platter.\nVery good, madam.\nThat seafood platter sounds good.\nExcuse me, what does the platter have?\nIt's a great combination of clams, scallops, mussels, calamari, and filet of salmon and tuna.\nIt comes with a side of butter sauce and french fries.\nThat sounds great!\nCancel the lobster and give me one of the same please.\nVery well, sir.\nAnything to drink?\nCan we get a bottle of your house-wiped wine, please?\nSuperb choice.\nI will be back shortly with the wine.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0343-001",
+      "text": "EnglishPod.com This",
+      "startSec": 0.7,
+      "endSec": 3.52
+    },
+    {
+      "id": "englishpod-dialogue-0343-002",
+      "text": "is such a nice restaurant.",
+      "startSec": 8.8,
+      "endSec": 10.12
+    },
+    {
+      "id": "englishpod-dialogue-0343-003",
+      "text": "I feel so classy.",
+      "startSec": 10.2,
+      "endSec": 11.46
+    },
+    {
+      "id": "englishpod-dialogue-0343-004",
+      "text": "Yeah, it's a little bit pricey, but they serve the best seafood in town.",
+      "startSec": 11.84,
+      "endSec": 15.14
+    },
+    {
+      "id": "englishpod-dialogue-0343-005",
+      "text": "May I take your order?",
+      "startSec": 15.38,
+      "endSec": 16.64
+    },
+    {
+      "id": "englishpod-dialogue-0343-006",
+      "text": "Yes, I would like some marinated grilled shrimp for starters, and I'll also have the lobster.",
+      "startSec": 17.16,
+      "endSec": 21.92
+    },
+    {
+      "id": "englishpod-dialogue-0343-007",
+      "text": "Excellent choice, sir.",
+      "startSec": 22.58,
+      "endSec": 23.84
+    },
+    {
+      "id": "englishpod-dialogue-0343-008",
+      "text": "And for you, madam?",
+      "startSec": 23.94,
+      "endSec": 25.14
+    },
+    {
+      "id": "englishpod-dialogue-0343-009",
+      "text": "I would like the baked oysters and the seafood platter.",
+      "startSec": 25.66,
+      "endSec": 28.68
+    },
+    {
+      "id": "englishpod-dialogue-0343-010",
+      "text": "Very good, madam.",
+      "startSec": 29.06,
+      "endSec": 30.12
+    },
+    {
+      "id": "englishpod-dialogue-0343-011",
+      "text": "That seafood platter sounds good.",
+      "startSec": 30.66,
+      "endSec": 32.28
+    },
+    {
+      "id": "englishpod-dialogue-0343-012",
+      "text": "Excuse me, what does the platter have?",
+      "startSec": 32.44,
+      "endSec": 34.34
+    },
+    {
+      "id": "englishpod-dialogue-0343-013",
+      "text": "It's a great combination of clams, scallops, mussels, calamari, and filet of salmon and tuna.",
+      "startSec": 34.46,
+      "endSec": 40.9
+    },
+    {
+      "id": "englishpod-dialogue-0343-014",
+      "text": "It comes with a side of butter sauce and french fries.",
+      "startSec": 41.18,
+      "endSec": 43.72
+    },
+    {
+      "id": "englishpod-dialogue-0343-015",
+      "text": "That sounds great!",
+      "startSec": 44.12,
+      "endSec": 45.26
+    },
+    {
+      "id": "englishpod-dialogue-0343-016",
+      "text": "Cancel the lobster and give me one of the same please.",
+      "startSec": 45.32,
+      "endSec": 47.32
+    },
+    {
+      "id": "englishpod-dialogue-0343-017",
+      "text": "Very well, sir.",
+      "startSec": 47.58,
+      "endSec": 48.46
+    },
+    {
+      "id": "englishpod-dialogue-0343-018",
+      "text": "Anything to drink?",
+      "startSec": 48.66,
+      "endSec": 49.44
+    },
+    {
+      "id": "englishpod-dialogue-0343-019",
+      "text": "Can we get a bottle of your house-wiped wine, please?",
+      "startSec": 49.72,
+      "endSec": 52.52
+    },
+    {
+      "id": "englishpod-dialogue-0343-020",
+      "text": "Superb choice.",
+      "startSec": 53.06,
+      "endSec": 53.92
+    },
+    {
+      "id": "englishpod-dialogue-0343-021",
+      "text": "I will be back shortly with the wine.",
+      "startSec": 54.22,
+      "endSec": 55.9
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

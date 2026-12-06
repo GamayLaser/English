@@ -1,0 +1,101 @@
+{
+  "id": "englishpod-dialogue-0248",
+  "title": "EnglishPod 248 · Daily Life - Dinnerware",
+  "englishTitle": "Daily Life - Dinnerware",
+  "category": "beginner",
+  "lesson": 248,
+  "audioUrl": "/englishpod/englishpod-dialogue-0248.mp3",
+  "kind": "dg",
+  "pdfSha256": "58be6d75d3ba9626897986fe44e63761eaff004005993b6a7a17b412212955fb",
+  "duration": 46.132,
+  "content": "Honey, can you set the table?\nWell, I'm sure.\nWhat are we having for dinner?\nDo I need to put anything out in particular?\nWell, make sure to put out the pepper and salt shakers.\nI don't know if your brother is coming tonight, so set an extra place mat just in case.\nOkay, should I use the fancy silverware?\nYeah, go ahead.\nForks, spoons, and knives.\nI roasted some meat, so be sure to put out some steak knives as well.\nI'll also set some cups and sauces for some coffee after dinner.\nHoney, have you seen our soup bowls?\nThey're in the cupboard where you keep the gravy boat and serving dishes.\nJust be careful because the wine glasses are also-",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0248-001",
+      "text": "Honey, can you set the table?",
+      "startSec": 5.16,
+      "endSec": 6.7
+    },
+    {
+      "id": "englishpod-dialogue-0248-002",
+      "text": "Well, I'm sure.",
+      "startSec": 7.1,
+      "endSec": 7.96
+    },
+    {
+      "id": "englishpod-dialogue-0248-003",
+      "text": "What are we having for dinner?",
+      "startSec": 8.06,
+      "endSec": 9.02
+    },
+    {
+      "id": "englishpod-dialogue-0248-004",
+      "text": "Do I need to put anything out in particular?",
+      "startSec": 9.62,
+      "endSec": 11.24
+    },
+    {
+      "id": "englishpod-dialogue-0248-005",
+      "text": "Well, make sure to put out the pepper and salt shakers.",
+      "startSec": 11.88,
+      "endSec": 14.3
+    },
+    {
+      "id": "englishpod-dialogue-0248-006",
+      "text": "I don't know if your brother is coming tonight, so set an extra place mat just in case.",
+      "startSec": 14.52,
+      "endSec": 18.4
+    },
+    {
+      "id": "englishpod-dialogue-0248-007",
+      "text": "Okay, should I use the fancy silverware?",
+      "startSec": 19.02,
+      "endSec": 20.88
+    },
+    {
+      "id": "englishpod-dialogue-0248-008",
+      "text": "Yeah, go ahead.",
+      "startSec": 21.02,
+      "endSec": 21.9
+    },
+    {
+      "id": "englishpod-dialogue-0248-009",
+      "text": "Forks, spoons, and knives.",
+      "startSec": 22.16,
+      "endSec": 23.4
+    },
+    {
+      "id": "englishpod-dialogue-0248-010",
+      "text": "I roasted some meat, so be sure to put out some steak knives as well.",
+      "startSec": 23.86,
+      "endSec": 27.5
+    },
+    {
+      "id": "englishpod-dialogue-0248-011",
+      "text": "I'll also set some cups and sauces for some coffee after dinner.",
+      "startSec": 27.7,
+      "endSec": 30.44
+    },
+    {
+      "id": "englishpod-dialogue-0248-012",
+      "text": "Honey, have you seen our soup bowls?",
+      "startSec": 31.15,
+      "endSec": 33.23
+    },
+    {
+      "id": "englishpod-dialogue-0248-013",
+      "text": "They're in the cupboard where you keep the gravy boat and serving dishes.",
+      "startSec": 33.59,
+      "endSec": 36.29
+    },
+    {
+      "id": "englishpod-dialogue-0248-014",
+      "text": "Just be careful because the wine glasses are also-",
+      "startSec": 36.37,
+      "endSec": 38.59
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0201",
+  "title": "EnglishPod 201 · Lesson 201",
+  "englishTitle": "Lesson 201",
+  "category": "beginner",
+  "lesson": 201,
+  "audioUrl": "/englishpod/englishpod-dialogue-0201.mp3",
+  "kind": "dg",
+  "pdfSha256": "801a28a72afe600cae09f19d1329a84110094e76f046114a08fe6e1e8f364656",
+  "duration": 48.509,
+  "content": "EnglishPod.com\nHi, I would like to send this package to China and these postcards as well.\nVery well.\nYou will need some stamps for the postcards and I need to weigh that package too.\nGreat.\nHow much is this going to cost?\nWell, it depends.\nDo you want to send it via priority, express or standard mail?\nWhat's the difference?\nWell, standard mail can take up to 15 working days.\nPriority is a bit faster and will arrive in about 5 to 8 working days.\nExpress is the fastest but it's also the most expensive.\nIt only takes three days and you can track your package online.\nI see.\nWell, there's no rush.\nPlease send it via priority mail.\nPlease be extra careful the contents of the package are fragile.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0201-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.54,
+      "endSec": 2.58
+    },
+    {
+      "id": "englishpod-dialogue-0201-002",
+      "text": "Hi, I would like to send this package to China and these postcards as well.",
+      "startSec": 6.36,
+      "endSec": 10.9
+    },
+    {
+      "id": "englishpod-dialogue-0201-003",
+      "text": "Very well.",
+      "startSec": 10.96,
+      "endSec": 11.64
+    },
+    {
+      "id": "englishpod-dialogue-0201-004",
+      "text": "You will need some stamps for the postcards and I need to weigh that package too.",
+      "startSec": 11.74,
+      "endSec": 15.06
+    },
+    {
+      "id": "englishpod-dialogue-0201-005",
+      "text": "Great.",
+      "startSec": 15.24,
+      "endSec": 15.68
+    },
+    {
+      "id": "englishpod-dialogue-0201-006",
+      "text": "How much is this going to cost?",
+      "startSec": 15.9,
+      "endSec": 17.36
+    },
+    {
+      "id": "englishpod-dialogue-0201-007",
+      "text": "Well, it depends.",
+      "startSec": 17.76,
+      "endSec": 18.6
+    },
+    {
+      "id": "englishpod-dialogue-0201-008",
+      "text": "Do you want to send it via priority, express or standard mail?",
+      "startSec": 18.82,
+      "endSec": 21.9
+    },
+    {
+      "id": "englishpod-dialogue-0201-009",
+      "text": "What's the difference?",
+      "startSec": 22.2,
+      "endSec": 23.0
+    },
+    {
+      "id": "englishpod-dialogue-0201-010",
+      "text": "Well, standard mail can take up to 15 working days.",
+      "startSec": 23.42,
+      "endSec": 25.98
+    },
+    {
+      "id": "englishpod-dialogue-0201-011",
+      "text": "Priority is a bit faster and will arrive in about 5 to 8 working days.",
+      "startSec": 26.12,
+      "endSec": 29.68
+    },
+    {
+      "id": "englishpod-dialogue-0201-012",
+      "text": "Express is the fastest but it's also the most expensive.",
+      "startSec": 29.86,
+      "endSec": 32.54
+    },
+    {
+      "id": "englishpod-dialogue-0201-013",
+      "text": "It only takes three days and you can track your package online.",
+      "startSec": 32.8,
+      "endSec": 35.66
+    },
+    {
+      "id": "englishpod-dialogue-0201-014",
+      "text": "I see.",
+      "startSec": 36.0,
+      "endSec": 36.66
+    },
+    {
+      "id": "englishpod-dialogue-0201-015",
+      "text": "Well, there's no rush.",
+      "startSec": 36.9,
+      "endSec": 37.96
+    },
+    {
+      "id": "englishpod-dialogue-0201-016",
+      "text": "Please send it via priority mail.",
+      "startSec": 38.24,
+      "endSec": 40.04
+    },
+    {
+      "id": "englishpod-dialogue-0201-017",
+      "text": "Please be extra careful the contents of the package are fragile.",
+      "startSec": 40.36,
+      "endSec": 43.2
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

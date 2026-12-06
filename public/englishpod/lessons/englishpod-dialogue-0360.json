@@ -1,0 +1,107 @@
+{
+  "id": "englishpod-dialogue-0360",
+  "title": "EnglishPod 360 · Urban Legends",
+  "englishTitle": "Urban Legends",
+  "category": "beginner",
+  "lesson": 360,
+  "audioUrl": "/englishpod/englishpod-dialogue-0360.mp3",
+  "kind": "dg",
+  "pdfSha256": "ca43087e2a4613d1f95c7ccd212025100adc091d5e58425d8d5fc93f9e39edcc",
+  "duration": 55.771,
+  "content": "EnglishPod.com.\nHave you read all these crazy things that are going on around the world?\nWhat do you mean?\nI was reading about how some people get tricked or drugged in their hotel rooms and have their organs removed.\nThen they're sold on the black market.\nDon't tell me you actually believe all that.\nDon't be so gullible.\nThey are just urban legends.\nThey are just stories people make up to scare you.\nWell, I was also reading about how some popular songs are subliminal or even satanic messages if you play them backwards.\nCan you believe that?\nYou really think an artist or songwriter is going to go through the trouble of putting subliminal or satanic messages in a song?\nDon't be so naive.\nWell, maybe you are right, but how about the story about how KFC has rows of headless chickens which are super grown in order to get bigger chickens faster?\nSounds a bit too far-fetched to be true, don't you think?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0360-001",
+      "text": "EnglishPod.com.",
+      "startSec": 1.56,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0360-002",
+      "text": "Have you read all these crazy things that are going on around the world?",
+      "startSec": 7.01,
+      "endSec": 9.89
+    },
+    {
+      "id": "englishpod-dialogue-0360-003",
+      "text": "What do you mean?",
+      "startSec": 10.17,
+      "endSec": 10.89
+    },
+    {
+      "id": "englishpod-dialogue-0360-004",
+      "text": "I was reading about how some people get tricked or drugged in their hotel rooms and have their organs removed.",
+      "startSec": 11.27,
+      "endSec": 15.83
+    },
+    {
+      "id": "englishpod-dialogue-0360-005",
+      "text": "Then they're sold on the black market.",
+      "startSec": 16.21,
+      "endSec": 17.81
+    },
+    {
+      "id": "englishpod-dialogue-0360-006",
+      "text": "Don't tell me you actually believe all that.",
+      "startSec": 18.01,
+      "endSec": 20.01
+    },
+    {
+      "id": "englishpod-dialogue-0360-007",
+      "text": "Don't be so gullible.",
+      "startSec": 20.43,
+      "endSec": 21.53
+    },
+    {
+      "id": "englishpod-dialogue-0360-008",
+      "text": "They are just urban legends.",
+      "startSec": 21.55,
+      "endSec": 22.77
+    },
+    {
+      "id": "englishpod-dialogue-0360-009",
+      "text": "They are just stories people make up to scare you.",
+      "startSec": 23.17,
+      "endSec": 25.55
+    },
+    {
+      "id": "englishpod-dialogue-0360-010",
+      "text": "Well, I was also reading about how some popular songs are subliminal or even satanic messages if you play them backwards.",
+      "startSec": 25.73,
+      "endSec": 31.51
+    },
+    {
+      "id": "englishpod-dialogue-0360-011",
+      "text": "Can you believe that?",
+      "startSec": 31.83,
+      "endSec": 32.85
+    },
+    {
+      "id": "englishpod-dialogue-0360-012",
+      "text": "You really think an artist or songwriter is going to go through the trouble of putting subliminal or satanic messages in a song?",
+      "startSec": 32.97,
+      "endSec": 38.93
+    },
+    {
+      "id": "englishpod-dialogue-0360-013",
+      "text": "Don't be so naive.",
+      "startSec": 39.27,
+      "endSec": 40.23
+    },
+    {
+      "id": "englishpod-dialogue-0360-014",
+      "text": "Well, maybe you are right, but how about the story about how KFC has rows of headless chickens which are super grown in order to get bigger chickens faster?",
+      "startSec": 40.75,
+      "endSec": 47.49
+    },
+    {
+      "id": "englishpod-dialogue-0360-015",
+      "text": "Sounds a bit too far-fetched to be true, don't you think?",
+      "startSec": 47.85,
+      "endSec": 50.43
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

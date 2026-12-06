@@ -1,0 +1,143 @@
+{
+  "id": "englishpod-dialogue-0322",
+  "title": "EnglishPod 322 · The Office - Small Talk 6 - Talking",
+  "englishTitle": "The Office - Small Talk 6 - Talking",
+  "category": "beginner",
+  "lesson": 322,
+  "audioUrl": "/englishpod/englishpod-dialogue-0322.mp3",
+  "kind": "dg",
+  "pdfSha256": "95cfa4d0f9dc2d7e37b1849f2e78d97dd8aa42a945bd77d648f029717853a04d",
+  "duration": 46.367,
+  "content": "EnglishPod.com\nExcuse me, is this seat taken?\nNo, please, feel free.\nThanks a lot.\nDo you work in Shanghai?\nYes, I do.\nHow about you?\nNo, I'm a tourist.\nThis place is amazing.\nIt's much bigger than I imagined and much more exciting.\nThere's so much to see here.\nYou can say that again.\nIt's much more modern than people imagine.\nWhere are you from?\nWell, let's see.\nI'm from Kansas originally, a much quieter and more peaceful place than here.\nThat's for sure.\nBut I'm living in Paris right now.\nOh, Paris?\nWonderful.\nI'd love to visit sometime.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0322-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.36,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0322-002",
+      "text": "Excuse me, is this seat taken?",
+      "startSec": 7.04,
+      "endSec": 9.36
+    },
+    {
+      "id": "englishpod-dialogue-0322-003",
+      "text": "No, please, feel free.",
+      "startSec": 9.74,
+      "endSec": 10.88
+    },
+    {
+      "id": "englishpod-dialogue-0322-004",
+      "text": "Thanks a lot.",
+      "startSec": 11.2,
+      "endSec": 12.14
+    },
+    {
+      "id": "englishpod-dialogue-0322-005",
+      "text": "Do you work in Shanghai?",
+      "startSec": 12.48,
+      "endSec": 13.62
+    },
+    {
+      "id": "englishpod-dialogue-0322-006",
+      "text": "Yes, I do.",
+      "startSec": 14.06,
+      "endSec": 14.96
+    },
+    {
+      "id": "englishpod-dialogue-0322-007",
+      "text": "How about you?",
+      "startSec": 15.36,
+      "endSec": 16.06
+    },
+    {
+      "id": "englishpod-dialogue-0322-008",
+      "text": "No, I'm a tourist.",
+      "startSec": 16.38,
+      "endSec": 17.26
+    },
+    {
+      "id": "englishpod-dialogue-0322-009",
+      "text": "This place is amazing.",
+      "startSec": 17.68,
+      "endSec": 18.76
+    },
+    {
+      "id": "englishpod-dialogue-0322-010",
+      "text": "It's much bigger than I imagined and much more exciting.",
+      "startSec": 19.08,
+      "endSec": 21.5
+    },
+    {
+      "id": "englishpod-dialogue-0322-011",
+      "text": "There's so much to see here.",
+      "startSec": 21.8,
+      "endSec": 23.16
+    },
+    {
+      "id": "englishpod-dialogue-0322-012",
+      "text": "You can say that again.",
+      "startSec": 23.34,
+      "endSec": 24.64
+    },
+    {
+      "id": "englishpod-dialogue-0322-013",
+      "text": "It's much more modern than people imagine.",
+      "startSec": 25.1,
+      "endSec": 27.34
+    },
+    {
+      "id": "englishpod-dialogue-0322-014",
+      "text": "Where are you from?",
+      "startSec": 27.88,
+      "endSec": 28.82
+    },
+    {
+      "id": "englishpod-dialogue-0322-015",
+      "text": "Well, let's see.",
+      "startSec": 28.82,
+      "endSec": 30.58
+    },
+    {
+      "id": "englishpod-dialogue-0322-016",
+      "text": "I'm from Kansas originally, a much quieter and more peaceful place than here.",
+      "startSec": 30.78,
+      "endSec": 34.62
+    },
+    {
+      "id": "englishpod-dialogue-0322-017",
+      "text": "That's for sure.",
+      "startSec": 34.68,
+      "endSec": 35.38
+    },
+    {
+      "id": "englishpod-dialogue-0322-018",
+      "text": "But I'm living in Paris right now.",
+      "startSec": 35.54,
+      "endSec": 37.96
+    },
+    {
+      "id": "englishpod-dialogue-0322-019",
+      "text": "Oh, Paris?",
+      "startSec": 38.06,
+      "endSec": 39.02
+    },
+    {
+      "id": "englishpod-dialogue-0322-020",
+      "text": "Wonderful.",
+      "startSec": 39.36,
+      "endSec": 39.84
+    },
+    {
+      "id": "englishpod-dialogue-0322-021",
+      "text": "I'd love to visit sometime.",
+      "startSec": 40.3,
+      "endSec": 41.62
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "englishpod-dialogue-0313",
+  "title": "EnglishPod 313 · The Office - Small talk 3",
+  "englishTitle": "The Office - Small talk 3",
+  "category": "beginner",
+  "lesson": 313,
+  "audioUrl": "/englishpod/englishpod-dialogue-0313.mp3",
+  "kind": "dg",
+  "pdfSha256": "7a49d81bff3291eeef87befeb8e1dc8532b55244df7914c453b97e7a309d8be8",
+  "duration": 48.091,
+  "content": "EnglishPod.com Hey\nMichelle, is that you?\nWow, Grace!\nLong time no see!\nWhere have you been?\nOh yeah, well, you see I got a promotion so I moved to the new Pudong office last September.\nYou did?\nCongratulations!\nThanks a lot.\nSo how are things with you, Michelle?\nWell, same old, same old, you know.\nNothing much has changed here.\nAre you still seeing Chris?\nNo, actually, we split up last month.\nOh dear, I'm sorry to hear that.\nBut I'm in a really cute guy last night at a networking party, so...\nWell, let's just wait and see.\nGood for you, Michelle!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0313-001",
+      "text": "EnglishPod.com Hey",
+      "startSec": 0.7,
+      "endSec": 3.5
+    },
+    {
+      "id": "englishpod-dialogue-0313-002",
+      "text": "Michelle, is that you?",
+      "startSec": 6.93,
+      "endSec": 8.35
+    },
+    {
+      "id": "englishpod-dialogue-0313-003",
+      "text": "Wow, Grace!",
+      "startSec": 8.51,
+      "endSec": 9.65
+    },
+    {
+      "id": "englishpod-dialogue-0313-004",
+      "text": "Long time no see!",
+      "startSec": 9.95,
+      "endSec": 11.19
+    },
+    {
+      "id": "englishpod-dialogue-0313-005",
+      "text": "Where have you been?",
+      "startSec": 11.61,
+      "endSec": 12.65
+    },
+    {
+      "id": "englishpod-dialogue-0313-006",
+      "text": "Oh yeah, well, you see I got a promotion so I moved to the new Pudong office last September.",
+      "startSec": 12.97,
+      "endSec": 18.49
+    },
+    {
+      "id": "englishpod-dialogue-0313-007",
+      "text": "You did?",
+      "startSec": 18.63,
+      "endSec": 19.31
+    },
+    {
+      "id": "englishpod-dialogue-0313-008",
+      "text": "Congratulations!",
+      "startSec": 19.55,
+      "endSec": 20.13
+    },
+    {
+      "id": "englishpod-dialogue-0313-009",
+      "text": "Thanks a lot.",
+      "startSec": 20.89,
+      "endSec": 21.73
+    },
+    {
+      "id": "englishpod-dialogue-0313-010",
+      "text": "So how are things with you, Michelle?",
+      "startSec": 21.93,
+      "endSec": 23.75
+    },
+    {
+      "id": "englishpod-dialogue-0313-011",
+      "text": "Well, same old, same old, you know.",
+      "startSec": 24.23,
+      "endSec": 26.21
+    },
+    {
+      "id": "englishpod-dialogue-0313-012",
+      "text": "Nothing much has changed here.",
+      "startSec": 26.43,
+      "endSec": 27.89
+    },
+    {
+      "id": "englishpod-dialogue-0313-013",
+      "text": "Are you still seeing Chris?",
+      "startSec": 27.97,
+      "endSec": 29.11
+    },
+    {
+      "id": "englishpod-dialogue-0313-014",
+      "text": "No, actually, we split up last month.",
+      "startSec": 29.49,
+      "endSec": 32.05
+    },
+    {
+      "id": "englishpod-dialogue-0313-015",
+      "text": "Oh dear, I'm sorry to hear that.",
+      "startSec": 32.27,
+      "endSec": 34.67
+    },
+    {
+      "id": "englishpod-dialogue-0313-016",
+      "text": "But I'm in a really cute guy last night at a networking party, so...",
+      "startSec": 35.01,
+      "endSec": 39.79
+    },
+    {
+      "id": "englishpod-dialogue-0313-017",
+      "text": "Well, let's just wait and see.",
+      "startSec": 39.79,
+      "endSec": 41.31
+    },
+    {
+      "id": "englishpod-dialogue-0313-018",
+      "text": "Good for you, Michelle!",
+      "startSec": 41.49,
+      "endSec": 42.37
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "englishpod-dialogue-0261",
+  "title": "EnglishPod 261 · Lesson 261",
+  "englishTitle": "Lesson 261",
+  "category": "beginner",
+  "lesson": 261,
+  "audioUrl": "/englishpod/englishpod-dialogue-0261.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 56.111,
+  "content": "Let's play a game.\nOkay, how about Scrabble?\nNo, no, a friend of mine taught me this really fun game.\nI'm going to describe someone's face, and you guess who it is.\nOkay.\nLet's see.\nHe has a Roman nose, bushy eyebrows, and dimples.\nOur cousin Pete, my turn.\nShe has a pointy nose, sunken eyes, and a mole on her chin.\nAunt Rose, that mole is so huge!\nOkay, my turn.\nHe has a crooked nose and full lips.\nHe has quite a few freckles and an oval face.\nOh, he's also bald.\nYour future husband.\nNot funny.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0261-001",
+      "text": "Let's play a game.",
+      "startSec": 7.64,
+      "endSec": 8.8
+    },
+    {
+      "id": "englishpod-dialogue-0261-002",
+      "text": "Okay, how about Scrabble?",
+      "startSec": 8.96,
+      "endSec": 10.44
+    },
+    {
+      "id": "englishpod-dialogue-0261-003",
+      "text": "No, no, a friend of mine taught me this really fun game.",
+      "startSec": 10.76,
+      "endSec": 14.12
+    },
+    {
+      "id": "englishpod-dialogue-0261-004",
+      "text": "I'm going to describe someone's face, and you guess who it is.",
+      "startSec": 14.4,
+      "endSec": 17.72
+    },
+    {
+      "id": "englishpod-dialogue-0261-005",
+      "text": "Okay.",
+      "startSec": 18.0,
+      "endSec": 18.44
+    },
+    {
+      "id": "englishpod-dialogue-0261-006",
+      "text": "Let's see.",
+      "startSec": 18.96,
+      "endSec": 19.82
+    },
+    {
+      "id": "englishpod-dialogue-0261-007",
+      "text": "He has a Roman nose, bushy eyebrows, and dimples.",
+      "startSec": 20.36,
+      "endSec": 25.32
+    },
+    {
+      "id": "englishpod-dialogue-0261-008",
+      "text": "Our cousin Pete, my turn.",
+      "startSec": 25.8,
+      "endSec": 27.54
+    },
+    {
+      "id": "englishpod-dialogue-0261-009",
+      "text": "She has a pointy nose, sunken eyes, and a mole on her chin.",
+      "startSec": 27.54,
+      "endSec": 31.84
+    },
+    {
+      "id": "englishpod-dialogue-0261-010",
+      "text": "Aunt Rose, that mole is so huge!",
+      "startSec": 32.06,
+      "endSec": 34.84
+    },
+    {
+      "id": "englishpod-dialogue-0261-011",
+      "text": "Okay, my turn.",
+      "startSec": 35.58,
+      "endSec": 36.58
+    },
+    {
+      "id": "englishpod-dialogue-0261-012",
+      "text": "He has a crooked nose and full lips.",
+      "startSec": 37.08,
+      "endSec": 40.22
+    },
+    {
+      "id": "englishpod-dialogue-0261-013",
+      "text": "He has quite a few freckles and an oval face.",
+      "startSec": 40.62,
+      "endSec": 43.64
+    },
+    {
+      "id": "englishpod-dialogue-0261-014",
+      "text": "Oh, he's also bald.",
+      "startSec": 44.44,
+      "endSec": 45.98
+    },
+    {
+      "id": "englishpod-dialogue-0261-015",
+      "text": "Your future husband.",
+      "startSec": 46.32,
+      "endSec": 47.4
+    },
+    {
+      "id": "englishpod-dialogue-0261-016",
+      "text": "Not funny.",
+      "startSec": 47.78,
+      "endSec": 49.22
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

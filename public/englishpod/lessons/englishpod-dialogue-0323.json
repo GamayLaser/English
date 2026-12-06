@@ -1,0 +1,113 @@
+{
+  "id": "englishpod-dialogue-0323",
+  "title": "EnglishPod 323 · Daily Life - Cancelled Flight",
+  "englishTitle": "Daily Life - Cancelled Flight",
+  "category": "beginner",
+  "lesson": 323,
+  "audioUrl": "/englishpod/englishpod-dialogue-0323.mp3",
+  "kind": "dg",
+  "pdfSha256": "99ed812100472bcc20d5151cb92bf9d6d3d270232f156c48737bcde8fd9c71af",
+  "duration": 53.29,
+  "content": "EnglishPod.com.\nGood afternoon, sir.\nMay I please see your passport and reservation?\nHere you go.\nOh, I'm sorry, sir.\nThis flight has been canceled due to some mechanical problems.\nCanceled?\nWhat am I supposed to do now?\nWe apologize for any inconveniences that may be caused by this.\nIf your flight is urgent, I could put you on a waiting list for another flight this evening, but it's on a first come first serve basis, so there's no guarantee you'll be able to take that flight.\nWhat are my other options?\nWell, if you can wait until tomorrow, we will put you up in a hotel for today, and you can take the scheduled flight for tomorrow morning.\nThat's fine.\nI'll do that then.\nThank you for your understanding, sir.\nI'll book your flight now.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0323-001",
+      "text": "EnglishPod.com.",
+      "startSec": 1.46,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0323-002",
+      "text": "Good afternoon, sir.",
+      "startSec": 5.6,
+      "endSec": 6.82
+    },
+    {
+      "id": "englishpod-dialogue-0323-003",
+      "text": "May I please see your passport and reservation?",
+      "startSec": 7.1,
+      "endSec": 9.14
+    },
+    {
+      "id": "englishpod-dialogue-0323-004",
+      "text": "Here you go.",
+      "startSec": 9.52,
+      "endSec": 10.08
+    },
+    {
+      "id": "englishpod-dialogue-0323-005",
+      "text": "Oh, I'm sorry, sir.",
+      "startSec": 11.28,
+      "endSec": 12.92
+    },
+    {
+      "id": "englishpod-dialogue-0323-006",
+      "text": "This flight has been canceled due to some mechanical problems.",
+      "startSec": 13.38,
+      "endSec": 16.48
+    },
+    {
+      "id": "englishpod-dialogue-0323-007",
+      "text": "Canceled?",
+      "startSec": 17.0,
+      "endSec": 17.56
+    },
+    {
+      "id": "englishpod-dialogue-0323-008",
+      "text": "What am I supposed to do now?",
+      "startSec": 17.56,
+      "endSec": 18.72
+    },
+    {
+      "id": "englishpod-dialogue-0323-009",
+      "text": "We apologize for any inconveniences that may be caused by this.",
+      "startSec": 19.17,
+      "endSec": 23.21
+    },
+    {
+      "id": "englishpod-dialogue-0323-010",
+      "text": "If your flight is urgent, I could put you on a waiting list for another flight this evening, but it's on a first come first serve basis, so there's no guarantee you'll be able to take that flight.",
+      "startSec": 23.59,
+      "endSec": 34.33
+    },
+    {
+      "id": "englishpod-dialogue-0323-011",
+      "text": "What are my other options?",
+      "startSec": 34.55,
+      "endSec": 35.91
+    },
+    {
+      "id": "englishpod-dialogue-0323-012",
+      "text": "Well, if you can wait until tomorrow, we will put you up in a hotel for today, and you can take the scheduled flight for tomorrow morning.",
+      "startSec": 36.57,
+      "endSec": 43.71
+    },
+    {
+      "id": "englishpod-dialogue-0323-013",
+      "text": "That's fine.",
+      "startSec": 44.03,
+      "endSec": 44.73
+    },
+    {
+      "id": "englishpod-dialogue-0323-014",
+      "text": "I'll do that then.",
+      "startSec": 44.77,
+      "endSec": 45.51
+    },
+    {
+      "id": "englishpod-dialogue-0323-015",
+      "text": "Thank you for your understanding, sir.",
+      "startSec": 45.75,
+      "endSec": 47.23
+    },
+    {
+      "id": "englishpod-dialogue-0323-016",
+      "text": "I'll book your flight now.",
+      "startSec": 47.57,
+      "endSec": 48.65
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

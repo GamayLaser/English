@@ -1,0 +1,101 @@
+{
+  "id": "englishpod-dialogue-0250",
+  "title": "EnglishPod 250 · The Office - Interview Skills 6 -",
+  "englishTitle": "The Office - Interview Skills 6 -",
+  "category": "beginner",
+  "lesson": 250,
+  "audioUrl": "/englishpod/englishpod-dialogue-0250.mp3",
+  "kind": "dg",
+  "pdfSha256": "964f89f4fdea80e1f7573590d56436037dab235aeb95ed13f897659623194e4d",
+  "duration": 56.686,
+  "content": "EnglishPod.com\nOkay, Rebecca, now you've given me a good idea of your work and academic background, but what about you as a person?\nHow would you describe your key strengths?\nWell, Mr. Parsons, as I mentioned before, and someone who needs new challenges, I'm really focused and hardworking.\nI think my academic results prove this.\nYes, true.\nBut how about other personal qualities?\nWell, I believe I'm a good team player.\nbut I can also work well independently.\nI'm very enthusiastic and, well, I hope my colleagues would agree I'm fun to work with.\nWhat would you say is your most positive quality?\nHmm, that's a tough question.\nBut I would have to say my passion.\nI'm really passionate about journalism and passionate about my career.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0250-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.32,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0250-002",
+      "text": "Okay, Rebecca, now you've given me a good idea of your work and academic background, but what about you as a person?",
+      "startSec": 5.11,
+      "endSec": 12.11
+    },
+    {
+      "id": "englishpod-dialogue-0250-003",
+      "text": "How would you describe your key strengths?",
+      "startSec": 12.33,
+      "endSec": 14.35
+    },
+    {
+      "id": "englishpod-dialogue-0250-004",
+      "text": "Well, Mr. Parsons, as I mentioned before, and someone who needs new challenges, I'm really focused and hardworking.",
+      "startSec": 15.03,
+      "endSec": 21.43
+    },
+    {
+      "id": "englishpod-dialogue-0250-005",
+      "text": "I think my academic results prove this.",
+      "startSec": 21.75,
+      "endSec": 23.83
+    },
+    {
+      "id": "englishpod-dialogue-0250-006",
+      "text": "Yes, true.",
+      "startSec": 24.29,
+      "endSec": 25.53
+    },
+    {
+      "id": "englishpod-dialogue-0250-007",
+      "text": "But how about other personal qualities?",
+      "startSec": 25.71,
+      "endSec": 27.79
+    },
+    {
+      "id": "englishpod-dialogue-0250-008",
+      "text": "Well, I believe I'm a good team player.",
+      "startSec": 28.27,
+      "endSec": 30.23
+    },
+    {
+      "id": "englishpod-dialogue-0250-009",
+      "text": "but I can also work well independently.",
+      "startSec": 30.41,
+      "endSec": 32.45
+    },
+    {
+      "id": "englishpod-dialogue-0250-010",
+      "text": "I'm very enthusiastic and, well, I hope my colleagues would agree I'm fun to work with.",
+      "startSec": 32.95,
+      "endSec": 38.17
+    },
+    {
+      "id": "englishpod-dialogue-0250-011",
+      "text": "What would you say is your most positive quality?",
+      "startSec": 38.84,
+      "endSec": 42.84
+    },
+    {
+      "id": "englishpod-dialogue-0250-012",
+      "text": "Hmm, that's a tough question.",
+      "startSec": 43.28,
+      "endSec": 45.54
+    },
+    {
+      "id": "englishpod-dialogue-0250-013",
+      "text": "But I would have to say my passion.",
+      "startSec": 45.98,
+      "endSec": 48.0
+    },
+    {
+      "id": "englishpod-dialogue-0250-014",
+      "text": "I'm really passionate about journalism and passionate about my career.",
+      "startSec": 48.36,
+      "endSec": 52.24
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

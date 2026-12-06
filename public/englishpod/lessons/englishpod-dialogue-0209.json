@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0209",
+  "title": "EnglishPod 209 · Lesson 209",
+  "englishTitle": "Lesson 209",
+  "category": "beginner",
+  "lesson": 209,
+  "audioUrl": "/englishpod/englishpod-dialogue-0209.mp3",
+  "kind": "dg",
+  "pdfSha256": "7c500e73da4c1e371c9b99476f80c967db200c57788f0356c7287caf0600ca95",
+  "duration": 55.145,
+  "content": "EnglishPod.com Have\nyou heard?\nNo.\nGo on, tell me.\nWhat's the latest office gossip?\nWell, you didn't hear this from me, but the rumor is Paula is getting a promotion.\nNo way!\nBut she's a terrible worker, and you can't trust her.\nShe's so two-faced, you can't believe anything she says.\nHey guys, what are you two whispering about?\nOh, hi Paula!\nHow are you?\nI've got some good news!\nI'm getting a promotion!\nCongratulations!\nWho can I with just saying that you were the best person for the job?\nYes, you're the best!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0209-001",
+      "text": "EnglishPod.com Have",
+      "startSec": 1.24,
+      "endSec": 3.46
+    },
+    {
+      "id": "englishpod-dialogue-0209-002",
+      "text": "you heard?",
+      "startSec": 11.56,
+      "endSec": 12.14
+    },
+    {
+      "id": "englishpod-dialogue-0209-003",
+      "text": "No.",
+      "startSec": 13.09,
+      "endSec": 13.53
+    },
+    {
+      "id": "englishpod-dialogue-0209-004",
+      "text": "Go on, tell me.",
+      "startSec": 13.75,
+      "endSec": 14.55
+    },
+    {
+      "id": "englishpod-dialogue-0209-005",
+      "text": "What's the latest office gossip?",
+      "startSec": 14.63,
+      "endSec": 15.97
+    },
+    {
+      "id": "englishpod-dialogue-0209-006",
+      "text": "Well, you didn't hear this from me, but the rumor is Paula is getting a promotion.",
+      "startSec": 16.45,
+      "endSec": 23.04
+    },
+    {
+      "id": "englishpod-dialogue-0209-007",
+      "text": "No way!",
+      "startSec": 23.68,
+      "endSec": 24.72
+    },
+    {
+      "id": "englishpod-dialogue-0209-008",
+      "text": "But she's a terrible worker, and you can't trust her.",
+      "startSec": 25.0,
+      "endSec": 28.02
+    },
+    {
+      "id": "englishpod-dialogue-0209-009",
+      "text": "She's so two-faced, you can't believe anything she says.",
+      "startSec": 28.28,
+      "endSec": 31.24
+    },
+    {
+      "id": "englishpod-dialogue-0209-010",
+      "text": "Hey guys, what are you two whispering about?",
+      "startSec": 31.24,
+      "endSec": 33.42
+    },
+    {
+      "id": "englishpod-dialogue-0209-011",
+      "text": "Oh, hi Paula!",
+      "startSec": 33.54,
+      "endSec": 35.24
+    },
+    {
+      "id": "englishpod-dialogue-0209-012",
+      "text": "How are you?",
+      "startSec": 35.78,
+      "endSec": 36.56
+    },
+    {
+      "id": "englishpod-dialogue-0209-013",
+      "text": "I've got some good news!",
+      "startSec": 36.86,
+      "endSec": 38.16
+    },
+    {
+      "id": "englishpod-dialogue-0209-014",
+      "text": "I'm getting a promotion!",
+      "startSec": 38.46,
+      "endSec": 39.7
+    },
+    {
+      "id": "englishpod-dialogue-0209-015",
+      "text": "Congratulations!",
+      "startSec": 40.02,
+      "endSec": 40.66
+    },
+    {
+      "id": "englishpod-dialogue-0209-016",
+      "text": "Who can I with just saying that you were the best person for the job?",
+      "startSec": 41.68,
+      "endSec": 44.78
+    },
+    {
+      "id": "englishpod-dialogue-0209-017",
+      "text": "Yes, you're the best!",
+      "startSec": 44.9,
+      "endSec": 46.5
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

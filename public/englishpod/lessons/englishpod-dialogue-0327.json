@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0327",
+  "title": "EnglishPod 327 · Daily Life - Buying A Pair Of Jeans",
+  "englishTitle": "Daily Life - Buying A Pair Of Jeans",
+  "category": "beginner",
+  "lesson": 327,
+  "audioUrl": "/englishpod/englishpod-dialogue-0327.mp3",
+  "kind": "dg",
+  "pdfSha256": "f04e10a78345698538fd55e98cbb2c09c42f0d8ceb5e4ca2bb1f4ab567d269e8",
+  "duration": 62.903,
+  "content": "EnglishPod.com\nExcuse me, can I try on this pair of jeans?\nSure, let me see.\nI'm afraid we don't have any size 8's left.\nWhat are you talking about?\nI'm always a size 4.\nHere, I'll try these.\nThey see you a bit too tight.\nShall I find you a larger size?\nNo, they fit fine!\nThey show off my curves perfectly.\nYeah, your love handles.\nThey sure do.\nAlthough, here, you forgot to close this button.\nYeah, right.\nI'll do it now.\nYou",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0327-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.54,
+      "endSec": 2.58
+    },
+    {
+      "id": "englishpod-dialogue-0327-002",
+      "text": "Excuse me, can I try on this pair of jeans?",
+      "startSec": 9.58,
+      "endSec": 11.92
+    },
+    {
+      "id": "englishpod-dialogue-0327-003",
+      "text": "Sure, let me see.",
+      "startSec": 12.64,
+      "endSec": 13.94
+    },
+    {
+      "id": "englishpod-dialogue-0327-004",
+      "text": "I'm afraid we don't have any size 8's left.",
+      "startSec": 15.26,
+      "endSec": 17.66
+    },
+    {
+      "id": "englishpod-dialogue-0327-005",
+      "text": "What are you talking about?",
+      "startSec": 17.98,
+      "endSec": 19.4
+    },
+    {
+      "id": "englishpod-dialogue-0327-006",
+      "text": "I'm always a size 4.",
+      "startSec": 19.88,
+      "endSec": 21.2
+    },
+    {
+      "id": "englishpod-dialogue-0327-007",
+      "text": "Here, I'll try these.",
+      "startSec": 21.64,
+      "endSec": 22.82
+    },
+    {
+      "id": "englishpod-dialogue-0327-008",
+      "text": "They see you a bit too tight.",
+      "startSec": 37.76,
+      "endSec": 39.6
+    },
+    {
+      "id": "englishpod-dialogue-0327-009",
+      "text": "Shall I find you a larger size?",
+      "startSec": 39.84,
+      "endSec": 41.72
+    },
+    {
+      "id": "englishpod-dialogue-0327-010",
+      "text": "No, they fit fine!",
+      "startSec": 43.52,
+      "endSec": 44.86
+    },
+    {
+      "id": "englishpod-dialogue-0327-011",
+      "text": "They show off my curves perfectly.",
+      "startSec": 45.3,
+      "endSec": 47.06
+    },
+    {
+      "id": "englishpod-dialogue-0327-012",
+      "text": "Yeah, your love handles.",
+      "startSec": 47.32,
+      "endSec": 48.74
+    },
+    {
+      "id": "englishpod-dialogue-0327-013",
+      "text": "They sure do.",
+      "startSec": 49.46,
+      "endSec": 50.48
+    },
+    {
+      "id": "englishpod-dialogue-0327-014",
+      "text": "Although, here, you forgot to close this button.",
+      "startSec": 50.68,
+      "endSec": 53.14
+    },
+    {
+      "id": "englishpod-dialogue-0327-015",
+      "text": "Yeah, right.",
+      "startSec": 53.86,
+      "endSec": 54.62
+    },
+    {
+      "id": "englishpod-dialogue-0327-016",
+      "text": "I'll do it now.",
+      "startSec": 54.98,
+      "endSec": 55.74
+    },
+    {
+      "id": "englishpod-dialogue-0327-017",
+      "text": "You",
+      "startSec": 59.96,
+      "endSec": 60.6
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

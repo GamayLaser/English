@@ -1,0 +1,209 @@
+{
+  "id": "englishpod-dialogue-0349",
+  "title": "EnglishPod 349 · Chinese Medicine",
+  "englishTitle": "Chinese Medicine",
+  "category": "beginner",
+  "lesson": 349,
+  "audioUrl": "/englishpod/englishpod-dialogue-0349.mp3",
+  "kind": "dg",
+  "pdfSha256": "347657cf679423a214c45e7d4ff2736cf043049e0addc850f5214a1984af50e2",
+  "duration": 99.683,
+  "content": "EnglishPod.com\nWhat's wrong?\nI have a headache.\nThese past few days I've been living off painkillers.\nMan, I feel like my head is going to explode.\nYou should get acupuncture treatment.\nMy mom was always having headache issues and it was acupuncture that cured her.\nThe results are too slow.\nOn top of that, just the thought of smoking needles poking into my flesh frightens me.\nThey don't just randomly stick you, they find your pressure points.\nThe heat allows the body to immediately respond to the treatment, restoring the body's chi.\nBut I get scared the moment I see a needle.\nHow could I stand having needles in my body for hours on end?\nThe needles are very thin, and as long as the doctor's technique is good and the patient himself is relaxed, it won't hurt.\nOn the contrary, it will actually alleviate pain.\nNow there are high-tech needles that are micro-thin, they don't hurt at all.\nHowever, if you are really scared of acupuncture, scraping or cupping are also options.\nScraping is too terrifying.\nWhen they finish scraping, your body is all red as if you were just tortured.\nCupping is the same.\nYour body ends up with red circles all over it.\nIt looks like someone beat you up.\nThis only signifies that the toxins have left the body.\nActually, there's only discomfort during the treatment process.\nOnce it's over, you'll feel very comfortable.\nChinese medicine is strange.\nThe patients are already ill, and then the doctor makes them suffer more.\nThis is the only way to get at the problem.\nAnyway, if you want to relieve the pain, you are just going to have to be tough and do it.\nForget it.\nI don't want to inflict any more pain on myself.\nIn a little while, I'll go and buy some more painkillers and take a nap.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0349-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.58,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0349-002",
+      "text": "What's wrong?",
+      "startSec": 6.64,
+      "endSec": 7.34
+    },
+    {
+      "id": "englishpod-dialogue-0349-003",
+      "text": "I have a headache.",
+      "startSec": 7.64,
+      "endSec": 8.52
+    },
+    {
+      "id": "englishpod-dialogue-0349-004",
+      "text": "These past few days I've been living off painkillers.",
+      "startSec": 9.18,
+      "endSec": 12.02
+    },
+    {
+      "id": "englishpod-dialogue-0349-005",
+      "text": "Man, I feel like my head is going to explode.",
+      "startSec": 12.36,
+      "endSec": 14.42
+    },
+    {
+      "id": "englishpod-dialogue-0349-006",
+      "text": "You should get acupuncture treatment.",
+      "startSec": 15.04,
+      "endSec": 16.44
+    },
+    {
+      "id": "englishpod-dialogue-0349-007",
+      "text": "My mom was always having headache issues and it was acupuncture that cured her.",
+      "startSec": 16.8,
+      "endSec": 19.78
+    },
+    {
+      "id": "englishpod-dialogue-0349-008",
+      "text": "The results are too slow.",
+      "startSec": 20.02,
+      "endSec": 21.38
+    },
+    {
+      "id": "englishpod-dialogue-0349-009",
+      "text": "On top of that, just the thought of smoking needles poking into my flesh frightens me.",
+      "startSec": 22.0,
+      "endSec": 26.72
+    },
+    {
+      "id": "englishpod-dialogue-0349-010",
+      "text": "They don't just randomly stick you, they find your pressure points.",
+      "startSec": 26.72,
+      "endSec": 30.18
+    },
+    {
+      "id": "englishpod-dialogue-0349-011",
+      "text": "The heat allows the body to immediately respond to the treatment, restoring the body's chi.",
+      "startSec": 30.42,
+      "endSec": 34.38
+    },
+    {
+      "id": "englishpod-dialogue-0349-012",
+      "text": "But I get scared the moment I see a needle.",
+      "startSec": 35.16,
+      "endSec": 37.7
+    },
+    {
+      "id": "englishpod-dialogue-0349-013",
+      "text": "How could I stand having needles in my body for hours on end?",
+      "startSec": 38.24,
+      "endSec": 41.32
+    },
+    {
+      "id": "englishpod-dialogue-0349-014",
+      "text": "The needles are very thin, and as long as the doctor's technique is good and the patient himself is relaxed, it won't hurt.",
+      "startSec": 41.7,
+      "endSec": 47.56
+    },
+    {
+      "id": "englishpod-dialogue-0349-015",
+      "text": "On the contrary, it will actually alleviate pain.",
+      "startSec": 47.94,
+      "endSec": 50.36
+    },
+    {
+      "id": "englishpod-dialogue-0349-016",
+      "text": "Now there are high-tech needles that are micro-thin, they don't hurt at all.",
+      "startSec": 50.82,
+      "endSec": 53.92
+    },
+    {
+      "id": "englishpod-dialogue-0349-017",
+      "text": "However, if you are really scared of acupuncture, scraping or cupping are also options.",
+      "startSec": 53.92,
+      "endSec": 58.0
+    },
+    {
+      "id": "englishpod-dialogue-0349-018",
+      "text": "Scraping is too terrifying.",
+      "startSec": 58.2,
+      "endSec": 59.68
+    },
+    {
+      "id": "englishpod-dialogue-0349-019",
+      "text": "When they finish scraping, your body is all red as if you were just tortured.",
+      "startSec": 60.36,
+      "endSec": 63.88
+    },
+    {
+      "id": "englishpod-dialogue-0349-020",
+      "text": "Cupping is the same.",
+      "startSec": 64.56,
+      "endSec": 65.62
+    },
+    {
+      "id": "englishpod-dialogue-0349-021",
+      "text": "Your body ends up with red circles all over it.",
+      "startSec": 65.66,
+      "endSec": 67.91
+    },
+    {
+      "id": "englishpod-dialogue-0349-022",
+      "text": "It looks like someone beat you up.",
+      "startSec": 67.91,
+      "endSec": 69.16
+    },
+    {
+      "id": "englishpod-dialogue-0349-023",
+      "text": "This only signifies that the toxins have left the body.",
+      "startSec": 69.72,
+      "endSec": 72.32
+    },
+    {
+      "id": "englishpod-dialogue-0349-024",
+      "text": "Actually, there's only discomfort during the treatment process.",
+      "startSec": 72.4,
+      "endSec": 74.92
+    },
+    {
+      "id": "englishpod-dialogue-0349-025",
+      "text": "Once it's over, you'll feel very comfortable.",
+      "startSec": 75.08,
+      "endSec": 76.98
+    },
+    {
+      "id": "englishpod-dialogue-0349-026",
+      "text": "Chinese medicine is strange.",
+      "startSec": 77.38,
+      "endSec": 78.82
+    },
+    {
+      "id": "englishpod-dialogue-0349-027",
+      "text": "The patients are already ill, and then the doctor makes them suffer more.",
+      "startSec": 79.36,
+      "endSec": 82.3
+    },
+    {
+      "id": "englishpod-dialogue-0349-028",
+      "text": "This is the only way to get at the problem.",
+      "startSec": 82.58,
+      "endSec": 84.56
+    },
+    {
+      "id": "englishpod-dialogue-0349-029",
+      "text": "Anyway, if you want to relieve the pain, you are just going to have to be tough and do it.",
+      "startSec": 84.8,
+      "endSec": 88.2
+    },
+    {
+      "id": "englishpod-dialogue-0349-030",
+      "text": "Forget it.",
+      "startSec": 88.38,
+      "endSec": 89.0
+    },
+    {
+      "id": "englishpod-dialogue-0349-031",
+      "text": "I don't want to inflict any more pain on myself.",
+      "startSec": 89.14,
+      "endSec": 91.56
+    },
+    {
+      "id": "englishpod-dialogue-0349-032",
+      "text": "In a little while, I'll go and buy some more painkillers and take a nap.",
+      "startSec": 92.14,
+      "endSec": 95.04
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

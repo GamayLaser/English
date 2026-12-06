@@ -1,0 +1,95 @@
+{
+  "id": "englishpod-dialogue-0358",
+  "title": "EnglishPod 358 · Text Me",
+  "englishTitle": "Text Me",
+  "category": "beginner",
+  "lesson": 358,
+  "audioUrl": "/englishpod/englishpod-dialogue-0358.mp3",
+  "kind": "dg",
+  "pdfSha256": "951420fed2a32700b534898cdeedcd0e4db2fd8fe90b2d457cc9a448bf42cdec",
+  "duration": 34.586,
+  "content": "EnglishPod.com.\nWhy didn't you text me last night?\nWhat?\nI sent you three or four messages.\nI didn't get any of them.\nI was waiting for you to text me the address of where the party was and I never got your message.\nWhy didn't you just call?\nI hate sending SMS messages.\nWell, because I didn't have any credit on my phone.\nI used it all up this month.\nI thought you had an unlimited SMS plan.\nI do, but if I don't have any credit in my phone, it won't let me call or send messages.\nNo wonder you didn't get my texts.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0358-001",
+      "text": "EnglishPod.com.",
+      "startSec": 1.62,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0358-002",
+      "text": "Why didn't you text me last night?",
+      "startSec": 5.84,
+      "endSec": 7.4
+    },
+    {
+      "id": "englishpod-dialogue-0358-003",
+      "text": "What?",
+      "startSec": 7.7,
+      "endSec": 8.1
+    },
+    {
+      "id": "englishpod-dialogue-0358-004",
+      "text": "I sent you three or four messages.",
+      "startSec": 8.32,
+      "endSec": 9.78
+    },
+    {
+      "id": "englishpod-dialogue-0358-005",
+      "text": "I didn't get any of them.",
+      "startSec": 10.24,
+      "endSec": 11.39
+    },
+    {
+      "id": "englishpod-dialogue-0358-006",
+      "text": "I was waiting for you to text me the address of where the party was and I never got your message.",
+      "startSec": 11.39,
+      "endSec": 14.8
+    },
+    {
+      "id": "englishpod-dialogue-0358-007",
+      "text": "Why didn't you just call?",
+      "startSec": 15.06,
+      "endSec": 16.3
+    },
+    {
+      "id": "englishpod-dialogue-0358-008",
+      "text": "I hate sending SMS messages.",
+      "startSec": 16.38,
+      "endSec": 18.32
+    },
+    {
+      "id": "englishpod-dialogue-0358-009",
+      "text": "Well, because I didn't have any credit on my phone.",
+      "startSec": 18.56,
+      "endSec": 20.73
+    },
+    {
+      "id": "englishpod-dialogue-0358-010",
+      "text": "I used it all up this month.",
+      "startSec": 20.73,
+      "endSec": 21.78
+    },
+    {
+      "id": "englishpod-dialogue-0358-011",
+      "text": "I thought you had an unlimited SMS plan.",
+      "startSec": 22.16,
+      "endSec": 24.54
+    },
+    {
+      "id": "englishpod-dialogue-0358-012",
+      "text": "I do, but if I don't have any credit in my phone, it won't let me call or send messages.",
+      "startSec": 24.72,
+      "endSec": 28.34
+    },
+    {
+      "id": "englishpod-dialogue-0358-013",
+      "text": "No wonder you didn't get my texts.",
+      "startSec": 28.5,
+      "endSec": 30.24
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

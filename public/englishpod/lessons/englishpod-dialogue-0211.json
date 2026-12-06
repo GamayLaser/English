@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0211",
+  "title": "EnglishPod 211 · Lesson 211",
+  "englishTitle": "Lesson 211",
+  "category": "beginner",
+  "lesson": 211,
+  "audioUrl": "/englishpod/englishpod-dialogue-0211.mp3",
+  "kind": "dg",
+  "pdfSha256": "ba583ca02271ed36a20c69e4f6205cf00f913127869e435d33f8bcaa8c79ad33",
+  "duration": 41.718,
+  "content": "EnglishPod.com Hey,\nwhy did you take that money?\nYou are such a cheater!\nI should send you to jail!\nI am not cheating!\nWhen you pass go, you collect two hundred dollars.\nEveryone knows that!\nWell, you can't just take the money.\nYou have to ask the bank for money.\nAnd I'm the banker.\nBanker?\nYes?\nCan I have my two hundred dollars, please?\nSure.\nHere you are, two hundred dollars.\nThank you, please come again.\nNow it's my turn to roll the dice.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0211-001",
+      "text": "EnglishPod.com Hey,",
+      "startSec": 1.34,
+      "endSec": 3.58
+    },
+    {
+      "id": "englishpod-dialogue-0211-002",
+      "text": "why did you take that money?",
+      "startSec": 6.25,
+      "endSec": 7.95
+    },
+    {
+      "id": "englishpod-dialogue-0211-003",
+      "text": "You are such a cheater!",
+      "startSec": 8.33,
+      "endSec": 10.09
+    },
+    {
+      "id": "englishpod-dialogue-0211-004",
+      "text": "I should send you to jail!",
+      "startSec": 10.11,
+      "endSec": 11.65
+    },
+    {
+      "id": "englishpod-dialogue-0211-005",
+      "text": "I am not cheating!",
+      "startSec": 11.95,
+      "endSec": 13.07
+    },
+    {
+      "id": "englishpod-dialogue-0211-006",
+      "text": "When you pass go, you collect two hundred dollars.",
+      "startSec": 13.35,
+      "endSec": 15.81
+    },
+    {
+      "id": "englishpod-dialogue-0211-007",
+      "text": "Everyone knows that!",
+      "startSec": 16.09,
+      "endSec": 17.47
+    },
+    {
+      "id": "englishpod-dialogue-0211-008",
+      "text": "Well, you can't just take the money.",
+      "startSec": 18.13,
+      "endSec": 20.71
+    },
+    {
+      "id": "englishpod-dialogue-0211-009",
+      "text": "You have to ask the bank for money.",
+      "startSec": 20.99,
+      "endSec": 22.93
+    },
+    {
+      "id": "englishpod-dialogue-0211-010",
+      "text": "And I'm the banker.",
+      "startSec": 23.01,
+      "endSec": 24.05
+    },
+    {
+      "id": "englishpod-dialogue-0211-011",
+      "text": "Banker?",
+      "startSec": 24.57,
+      "endSec": 25.21
+    },
+    {
+      "id": "englishpod-dialogue-0211-012",
+      "text": "Yes?",
+      "startSec": 25.57,
+      "endSec": 26.11
+    },
+    {
+      "id": "englishpod-dialogue-0211-013",
+      "text": "Can I have my two hundred dollars, please?",
+      "startSec": 26.55,
+      "endSec": 28.55
+    },
+    {
+      "id": "englishpod-dialogue-0211-014",
+      "text": "Sure.",
+      "startSec": 29.39,
+      "endSec": 29.79
+    },
+    {
+      "id": "englishpod-dialogue-0211-015",
+      "text": "Here you are, two hundred dollars.",
+      "startSec": 30.03,
+      "endSec": 31.83
+    },
+    {
+      "id": "englishpod-dialogue-0211-016",
+      "text": "Thank you, please come again.",
+      "startSec": 32.17,
+      "endSec": 33.83
+    },
+    {
+      "id": "englishpod-dialogue-0211-017",
+      "text": "Now it's my turn to roll the dice.",
+      "startSec": 34.13,
+      "endSec": 35.63
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

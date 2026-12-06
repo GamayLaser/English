@@ -1,0 +1,191 @@
+{
+  "id": "englishpod-dialogue-0243",
+  "title": "EnglishPod 243 · The Weekend - Talking to a Travel Agent",
+  "englishTitle": "The Weekend - Talking to a Travel Agent",
+  "category": "beginner",
+  "lesson": 243,
+  "audioUrl": "/englishpod/englishpod-dialogue-0243.mp3",
+  "kind": "dg",
+  "pdfSha256": "df1497c86631d455bbb8e7f9608fdf67db58ced87773fc18b6bca3716b9eef51",
+  "duration": 102.844,
+  "content": "EnglishPod.com Welcome\nto Perfect Getaway Tours.\nHow can I help you?\nI would like to plan a surprise getaway for me and my wife.\nVery well.\nWe have a couple of different options such as beaches,\nthe wilderness, the countryside,\nor even going to a spa for the weekend.\nI think something in the countryside would be nice.\nPerfect.\nThis package includes round-trip flights to New Hampshire.\nA free airport pickup is included.\nOur VIP limousine will pick you up and provide you with complimentary champagne and finger foods to soften this 30-minute ride to the countryside.\nSounds good.\nWhat is the hotel that we'll be staying at, like?\nThat is the best part.\nYour hotel is actually an old country villa that has been restored and refurbished to accommodate a maximum of 10 guests.\nYou will enjoy an intimate and private time in this very spacious and warm hotel.\nIncluded in the price is three meals a day, excluding beverages.\nYou can choose to eat at the fabulous restaurant that offers a stunning view of the lush green gardens.\nOr if you prefer, your own private butler can arrange your meal to be served in your room or outside on our terrace.\nWow, this sounds like something my wife would really enjoy.\nAre there any outdoor activities we can take part in?\nOf course.\nThe hotel has a stable with beautiful stallions for a very romantic horseback ride along the country trail.\nYou can also go fishing at the nearby lake or visit the local vineyard.\nI'm sold.\nI want to book this trip and I don't care what it costs.\nMoney is no object.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0243-001",
+      "text": "EnglishPod.com Welcome",
+      "startSec": 1.24,
+      "endSec": 3.58
+    },
+    {
+      "id": "englishpod-dialogue-0243-002",
+      "text": "to Perfect Getaway Tours.",
+      "startSec": 5.88,
+      "endSec": 7.3
+    },
+    {
+      "id": "englishpod-dialogue-0243-003",
+      "text": "How can I help you?",
+      "startSec": 7.56,
+      "endSec": 8.46
+    },
+    {
+      "id": "englishpod-dialogue-0243-004",
+      "text": "I would like to plan a surprise getaway for me and my wife.",
+      "startSec": 8.76,
+      "endSec": 12.18
+    },
+    {
+      "id": "englishpod-dialogue-0243-005",
+      "text": "Very well.",
+      "startSec": 12.34,
+      "endSec": 13.08
+    },
+    {
+      "id": "englishpod-dialogue-0243-006",
+      "text": "We have a couple of different options such as beaches,",
+      "startSec": 13.48,
+      "endSec": 16.56
+    },
+    {
+      "id": "englishpod-dialogue-0243-007",
+      "text": "the wilderness, the countryside,",
+      "startSec": 17.12,
+      "endSec": 18.9
+    },
+    {
+      "id": "englishpod-dialogue-0243-008",
+      "text": "or even going to a spa for the weekend.",
+      "startSec": 19.52,
+      "endSec": 21.8
+    },
+    {
+      "id": "englishpod-dialogue-0243-009",
+      "text": "I think something in the countryside would be nice.",
+      "startSec": 22.02,
+      "endSec": 24.3
+    },
+    {
+      "id": "englishpod-dialogue-0243-010",
+      "text": "Perfect.",
+      "startSec": 24.48,
+      "endSec": 24.98
+    },
+    {
+      "id": "englishpod-dialogue-0243-011",
+      "text": "This package includes round-trip flights to New Hampshire.",
+      "startSec": 25.61,
+      "endSec": 28.51
+    },
+    {
+      "id": "englishpod-dialogue-0243-012",
+      "text": "A free airport pickup is included.",
+      "startSec": 28.95,
+      "endSec": 31.17
+    },
+    {
+      "id": "englishpod-dialogue-0243-013",
+      "text": "Our VIP limousine will pick you up and provide you with complimentary champagne and finger foods to soften this 30-minute ride to the countryside.",
+      "startSec": 31.68,
+      "endSec": 39.68
+    },
+    {
+      "id": "englishpod-dialogue-0243-014",
+      "text": "Sounds good.",
+      "startSec": 40.33,
+      "endSec": 41.37
+    },
+    {
+      "id": "englishpod-dialogue-0243-015",
+      "text": "What is the hotel that we'll be staying at, like?",
+      "startSec": 41.91,
+      "endSec": 43.97
+    },
+    {
+      "id": "englishpod-dialogue-0243-016",
+      "text": "That is the best part.",
+      "startSec": 44.19,
+      "endSec": 45.55
+    },
+    {
+      "id": "englishpod-dialogue-0243-017",
+      "text": "Your hotel is actually an old country villa that has been restored and refurbished to accommodate a maximum of 10 guests.",
+      "startSec": 46.24,
+      "endSec": 52.98
+    },
+    {
+      "id": "englishpod-dialogue-0243-018",
+      "text": "You will enjoy an intimate and private time in this very spacious and warm hotel.",
+      "startSec": 53.72,
+      "endSec": 58.24
+    },
+    {
+      "id": "englishpod-dialogue-0243-019",
+      "text": "Included in the price is three meals a day, excluding beverages.",
+      "startSec": 58.6,
+      "endSec": 62.13
+    },
+    {
+      "id": "englishpod-dialogue-0243-020",
+      "text": "You can choose to eat at the fabulous restaurant that offers a stunning view of the lush green gardens.",
+      "startSec": 62.9,
+      "endSec": 68.22
+    },
+    {
+      "id": "englishpod-dialogue-0243-021",
+      "text": "Or if you prefer, your own private butler can arrange your meal to be served in your room or outside on our terrace.",
+      "startSec": 68.92,
+      "endSec": 75.24
+    },
+    {
+      "id": "englishpod-dialogue-0243-022",
+      "text": "Wow, this sounds like something my wife would really enjoy.",
+      "startSec": 76.2,
+      "endSec": 79.24
+    },
+    {
+      "id": "englishpod-dialogue-0243-023",
+      "text": "Are there any outdoor activities we can take part in?",
+      "startSec": 79.66,
+      "endSec": 81.98
+    },
+    {
+      "id": "englishpod-dialogue-0243-024",
+      "text": "Of course.",
+      "startSec": 82.12,
+      "endSec": 82.8
+    },
+    {
+      "id": "englishpod-dialogue-0243-025",
+      "text": "The hotel has a stable with beautiful stallions for a very romantic horseback ride along the country trail.",
+      "startSec": 83.28,
+      "endSec": 89.12
+    },
+    {
+      "id": "englishpod-dialogue-0243-026",
+      "text": "You can also go fishing at the nearby lake or visit the local vineyard.",
+      "startSec": 89.45,
+      "endSec": 93.41
+    },
+    {
+      "id": "englishpod-dialogue-0243-027",
+      "text": "I'm sold.",
+      "startSec": 93.63,
+      "endSec": 94.53
+    },
+    {
+      "id": "englishpod-dialogue-0243-028",
+      "text": "I want to book this trip and I don't care what it costs.",
+      "startSec": 94.75,
+      "endSec": 97.07
+    },
+    {
+      "id": "englishpod-dialogue-0243-029",
+      "text": "Money is no object.",
+      "startSec": 97.25,
+      "endSec": 98.73
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

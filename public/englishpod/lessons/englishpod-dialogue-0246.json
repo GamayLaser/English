@@ -1,0 +1,155 @@
+{
+  "id": "englishpod-dialogue-0246",
+  "title": "EnglishPod 246 · Daily Life - At The Train Station",
+  "englishTitle": "Daily Life - At The Train Station",
+  "category": "beginner",
+  "lesson": 246,
+  "audioUrl": "/englishpod/englishpod-dialogue-0246.mp3",
+  "kind": "dg",
+  "pdfSha256": "f6f929575682be636addedd38d448364b93ddb4c96d2adf6528f3cd5e8d274b6",
+  "duration": 61.388,
+  "content": "EnglishPod.com Hi,\nI would like to purchase a one-way ticket to Brussels, please.\nCertainly, sir.\nThis is our train schedule.\nWe have an express train departing every morning and an overnight train that departs at 9pm.\nHow long does it take to get there?\nAbout 12 hours.\nWe currently have tickets available only for first class on the express train.\nIf you'd like, you can choose a sleeper on the overnight train, which is a bit less expensive.\nYeah, I think that's the best option.\nDo you serve food on a train?\n12 hours is such a long time.\nYes, of course.\nThere is a dining car towards the end of the train where they serve meals at all times.\nWe do provide complimentary water and coffee for all of our passengers.\nGreat.\nI'll take it.\nHere you are, sir.\nYour train leaves from platform number nine at nine on the dock.\nRemember to be here at least 30 minutes before your scheduled departure time or else you might miss your train.\nI understand.\nThank you very much.\nHave a great trip.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0246-001",
+      "text": "EnglishPod.com Hi,",
+      "startSec": 1.52,
+      "endSec": 3.46
+    },
+    {
+      "id": "englishpod-dialogue-0246-002",
+      "text": "I would like to purchase a one-way ticket to Brussels, please.",
+      "startSec": 6.91,
+      "endSec": 9.27
+    },
+    {
+      "id": "englishpod-dialogue-0246-003",
+      "text": "Certainly, sir.",
+      "startSec": 9.57,
+      "endSec": 10.38
+    },
+    {
+      "id": "englishpod-dialogue-0246-004",
+      "text": "This is our train schedule.",
+      "startSec": 10.38,
+      "endSec": 11.53
+    },
+    {
+      "id": "englishpod-dialogue-0246-005",
+      "text": "We have an express train departing every morning and an overnight train that departs at 9pm.",
+      "startSec": 11.99,
+      "endSec": 16.85
+    },
+    {
+      "id": "englishpod-dialogue-0246-006",
+      "text": "How long does it take to get there?",
+      "startSec": 17.31,
+      "endSec": 18.73
+    },
+    {
+      "id": "englishpod-dialogue-0246-007",
+      "text": "About 12 hours.",
+      "startSec": 19.07,
+      "endSec": 20.09
+    },
+    {
+      "id": "englishpod-dialogue-0246-008",
+      "text": "We currently have tickets available only for first class on the express train.",
+      "startSec": 20.49,
+      "endSec": 24.51
+    },
+    {
+      "id": "englishpod-dialogue-0246-009",
+      "text": "If you'd like, you can choose a sleeper on the overnight train, which is a bit less expensive.",
+      "startSec": 24.75,
+      "endSec": 29.01
+    },
+    {
+      "id": "englishpod-dialogue-0246-010",
+      "text": "Yeah, I think that's the best option.",
+      "startSec": 29.75,
+      "endSec": 31.35
+    },
+    {
+      "id": "englishpod-dialogue-0246-011",
+      "text": "Do you serve food on a train?",
+      "startSec": 31.53,
+      "endSec": 32.81
+    },
+    {
+      "id": "englishpod-dialogue-0246-012",
+      "text": "12 hours is such a long time.",
+      "startSec": 32.91,
+      "endSec": 34.49
+    },
+    {
+      "id": "englishpod-dialogue-0246-013",
+      "text": "Yes, of course.",
+      "startSec": 34.67,
+      "endSec": 35.65
+    },
+    {
+      "id": "englishpod-dialogue-0246-014",
+      "text": "There is a dining car towards the end of the train where they serve meals at all times.",
+      "startSec": 35.69,
+      "endSec": 39.31
+    },
+    {
+      "id": "englishpod-dialogue-0246-015",
+      "text": "We do provide complimentary water and coffee for all of our passengers.",
+      "startSec": 39.69,
+      "endSec": 42.79
+    },
+    {
+      "id": "englishpod-dialogue-0246-016",
+      "text": "Great.",
+      "startSec": 43.23,
+      "endSec": 43.61
+    },
+    {
+      "id": "englishpod-dialogue-0246-017",
+      "text": "I'll take it.",
+      "startSec": 43.75,
+      "endSec": 44.35
+    },
+    {
+      "id": "englishpod-dialogue-0246-018",
+      "text": "Here you are, sir.",
+      "startSec": 44.55,
+      "endSec": 45.29
+    },
+    {
+      "id": "englishpod-dialogue-0246-019",
+      "text": "Your train leaves from platform number nine at nine on the dock.",
+      "startSec": 45.75,
+      "endSec": 48.77
+    },
+    {
+      "id": "englishpod-dialogue-0246-020",
+      "text": "Remember to be here at least 30 minutes before your scheduled departure time or else you might miss your train.",
+      "startSec": 49.09,
+      "endSec": 53.83
+    },
+    {
+      "id": "englishpod-dialogue-0246-021",
+      "text": "I understand.",
+      "startSec": 54.03,
+      "endSec": 54.69
+    },
+    {
+      "id": "englishpod-dialogue-0246-022",
+      "text": "Thank you very much.",
+      "startSec": 55.03,
+      "endSec": 56.19
+    },
+    {
+      "id": "englishpod-dialogue-0246-023",
+      "text": "Have a great trip.",
+      "startSec": 56.25,
+      "endSec": 57.03
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

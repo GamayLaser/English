@@ -1,0 +1,185 @@
+{
+  "id": "englishpod-dialogue-0273",
+  "title": "EnglishPod 273 · The Weekend - The Zodiac and",
+  "englishTitle": "The Weekend - The Zodiac and",
+  "category": "beginner",
+  "lesson": 273,
+  "audioUrl": "/englishpod/englishpod-dialogue-0273.mp3",
+  "kind": "dg",
+  "pdfSha256": "9c8087a0f9acb73dab3c198847d62cf2d95ec899bfd0cdd89f7aa919cf4331e3",
+  "duration": 85.917,
+  "content": "EnglishPod.com.\nHey Lydia, what are you reading?\nI'm looking at my horoscope for this month.\nMy outlook is very positive.\nIt says that I should take a vacation to some place exotic and that I will have a passionate summer fling.\nWhat are you talking about?\nLet me see that.\nWhat are horoscopes?\nIt's a prediction of your month based on your zodiac sign.\nYou have a different sign for the month and date you were born in.\nI was born on April 15th, so I'm in Aries.\nWhen were you born?\nJanuary 5th.\nLet's see...\nYou're a Capricorn.\nIt says that you'll be feeling stress at work, but you could see new exciting developments in your love life.\nLooks like we'll both have interesting summers.\nThat's bogus.\nI don't feel any stress at work, and my love life is practically non-existent.\nThis zodiac stuff is all a bunch of nonsense.\nNo, it's not.\nYour astrology sign can tell you a lot about your personality.\nSee, it says in an Aries is energetic and loves to socialize.\nWell, you certainly match those criteria, but they're so broad they could apply to anyone.\nWhat does it say about me?\nA Capricorn is serious-minded and practical.\nShe likes to do things in conventional ways.\nThat sounds just like you!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0273-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0273-002",
+      "text": "Hey Lydia, what are you reading?",
+      "startSec": 6.8,
+      "endSec": 8.58
+    },
+    {
+      "id": "englishpod-dialogue-0273-003",
+      "text": "I'm looking at my horoscope for this month.",
+      "startSec": 9.06,
+      "endSec": 11.12
+    },
+    {
+      "id": "englishpod-dialogue-0273-004",
+      "text": "My outlook is very positive.",
+      "startSec": 11.42,
+      "endSec": 13.48
+    },
+    {
+      "id": "englishpod-dialogue-0273-005",
+      "text": "It says that I should take a vacation to some place exotic and that I will have a passionate summer fling.",
+      "startSec": 13.86,
+      "endSec": 19.1
+    },
+    {
+      "id": "englishpod-dialogue-0273-006",
+      "text": "What are you talking about?",
+      "startSec": 19.16,
+      "endSec": 20.96
+    },
+    {
+      "id": "englishpod-dialogue-0273-007",
+      "text": "Let me see that.",
+      "startSec": 21.3,
+      "endSec": 22.26
+    },
+    {
+      "id": "englishpod-dialogue-0273-008",
+      "text": "What are horoscopes?",
+      "startSec": 22.79,
+      "endSec": 24.25
+    },
+    {
+      "id": "englishpod-dialogue-0273-009",
+      "text": "It's a prediction of your month based on your zodiac sign.",
+      "startSec": 24.87,
+      "endSec": 27.95
+    },
+    {
+      "id": "englishpod-dialogue-0273-010",
+      "text": "You have a different sign for the month and date you were born in.",
+      "startSec": 28.17,
+      "endSec": 31.05
+    },
+    {
+      "id": "englishpod-dialogue-0273-011",
+      "text": "I was born on April 15th, so I'm in Aries.",
+      "startSec": 31.1,
+      "endSec": 33.72
+    },
+    {
+      "id": "englishpod-dialogue-0273-012",
+      "text": "When were you born?",
+      "startSec": 34.02,
+      "endSec": 34.8
+    },
+    {
+      "id": "englishpod-dialogue-0273-013",
+      "text": "January 5th.",
+      "startSec": 35.06,
+      "endSec": 36.43
+    },
+    {
+      "id": "englishpod-dialogue-0273-014",
+      "text": "Let's see...",
+      "startSec": 36.43,
+      "endSec": 37.78
+    },
+    {
+      "id": "englishpod-dialogue-0273-015",
+      "text": "You're a Capricorn.",
+      "startSec": 37.78,
+      "endSec": 39.44
+    },
+    {
+      "id": "englishpod-dialogue-0273-016",
+      "text": "It says that you'll be feeling stress at work, but you could see new exciting developments in your love life.",
+      "startSec": 39.7,
+      "endSec": 44.68
+    },
+    {
+      "id": "englishpod-dialogue-0273-017",
+      "text": "Looks like we'll both have interesting summers.",
+      "startSec": 45.06,
+      "endSec": 46.94
+    },
+    {
+      "id": "englishpod-dialogue-0273-018",
+      "text": "That's bogus.",
+      "startSec": 47.36,
+      "endSec": 48.3
+    },
+    {
+      "id": "englishpod-dialogue-0273-019",
+      "text": "I don't feel any stress at work, and my love life is practically non-existent.",
+      "startSec": 48.54,
+      "endSec": 52.98
+    },
+    {
+      "id": "englishpod-dialogue-0273-020",
+      "text": "This zodiac stuff is all a bunch of nonsense.",
+      "startSec": 53.4,
+      "endSec": 56.08
+    },
+    {
+      "id": "englishpod-dialogue-0273-021",
+      "text": "No, it's not.",
+      "startSec": 56.54,
+      "endSec": 57.34
+    },
+    {
+      "id": "englishpod-dialogue-0273-022",
+      "text": "Your astrology sign can tell you a lot about your personality.",
+      "startSec": 57.66,
+      "endSec": 60.7
+    },
+    {
+      "id": "englishpod-dialogue-0273-023",
+      "text": "See, it says in an Aries is energetic and loves to socialize.",
+      "startSec": 61.07,
+      "endSec": 65.47
+    },
+    {
+      "id": "englishpod-dialogue-0273-024",
+      "text": "Well, you certainly match those criteria, but they're so broad they could apply to anyone.",
+      "startSec": 65.53,
+      "endSec": 71.15
+    },
+    {
+      "id": "englishpod-dialogue-0273-025",
+      "text": "What does it say about me?",
+      "startSec": 71.71,
+      "endSec": 73.01
+    },
+    {
+      "id": "englishpod-dialogue-0273-026",
+      "text": "A Capricorn is serious-minded and practical.",
+      "startSec": 73.49,
+      "endSec": 76.25
+    },
+    {
+      "id": "englishpod-dialogue-0273-027",
+      "text": "She likes to do things in conventional ways.",
+      "startSec": 76.65,
+      "endSec": 78.85
+    },
+    {
+      "id": "englishpod-dialogue-0273-028",
+      "text": "That sounds just like you!",
+      "startSec": 79.43,
+      "endSec": 80.81
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

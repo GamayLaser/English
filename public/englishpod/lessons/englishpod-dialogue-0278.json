@@ -1,0 +1,167 @@
+{
+  "id": "englishpod-dialogue-0278",
+  "title": "EnglishPod 278 · Global View - At The Car Dealership",
+  "englishTitle": "Global View - At The Car Dealership",
+  "category": "beginner",
+  "lesson": 278,
+  "audioUrl": "/englishpod/englishpod-dialogue-0278.mp3",
+  "kind": "dg",
+  "pdfSha256": "11d17991656ffd25d4c76829b2d5a1a309421e452475eeb892c5c9bf4a6c0960",
+  "duration": 87.38,
+  "content": "EnglishPod.com Hi\nthere!\nI am looking for a new car.\nI have this old Ford Pinto that I would like to trade in.\nI see.\nYou are in luck this month because all of our 2010 models are on sale.\nIt is a perfect time to buy a new car since it's the end of the year.\nPerfect!\nI like this one.\nThat is the Ford Focus, a very light but powerful vehicle.\nIt comes with dual-side airbags, power steering and power windows, tinted windows and your choice of either automatic or manual transmission.\nSounds like a good car.\nHow many miles to the gallon?\nIt is a very fuel efficient vehicle, giving you about 34 miles in the city and 40 on the highway.\nThat is really convenient, especially now the fuel prices are so high.\nWhat's under the hood?\nA very powerful 2.5 liter turbocharged engine.\nTrust me, this car is fast.\nNow for the most difficult question.\nWhat is the price tag for this lovely vehicle?\nVery affordable, ma'am.\nYou can take it out of this lot today with zero down payment and no interest for the first year.\nYou can test drive it now and we can sign the papers when we get back.\nGreat!\nLet's do it!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0278-001",
+      "text": "EnglishPod.com Hi",
+      "startSec": 0.7,
+      "endSec": 3.36
+    },
+    {
+      "id": "englishpod-dialogue-0278-002",
+      "text": "there!",
+      "startSec": 8.45,
+      "endSec": 8.81
+    },
+    {
+      "id": "englishpod-dialogue-0278-003",
+      "text": "I am looking for a new car.",
+      "startSec": 9.18,
+      "endSec": 11.0
+    },
+    {
+      "id": "englishpod-dialogue-0278-004",
+      "text": "I have this old Ford Pinto that I would like to trade in.",
+      "startSec": 11.32,
+      "endSec": 14.5
+    },
+    {
+      "id": "englishpod-dialogue-0278-005",
+      "text": "I see.",
+      "startSec": 14.84,
+      "endSec": 15.52
+    },
+    {
+      "id": "englishpod-dialogue-0278-006",
+      "text": "You are in luck this month because all of our 2010 models are on sale.",
+      "startSec": 16.06,
+      "endSec": 20.26
+    },
+    {
+      "id": "englishpod-dialogue-0278-007",
+      "text": "It is a perfect time to buy a new car since it's the end of the year.",
+      "startSec": 20.72,
+      "endSec": 24.6
+    },
+    {
+      "id": "englishpod-dialogue-0278-008",
+      "text": "Perfect!",
+      "startSec": 24.8,
+      "endSec": 25.3
+    },
+    {
+      "id": "englishpod-dialogue-0278-009",
+      "text": "I like this one.",
+      "startSec": 25.78,
+      "endSec": 27.66
+    },
+    {
+      "id": "englishpod-dialogue-0278-010",
+      "text": "That is the Ford Focus, a very light but powerful vehicle.",
+      "startSec": 27.92,
+      "endSec": 32.02
+    },
+    {
+      "id": "englishpod-dialogue-0278-011",
+      "text": "It comes with dual-side airbags, power steering and power windows, tinted windows and your choice of either automatic or manual transmission.",
+      "startSec": 32.36,
+      "endSec": 40.68
+    },
+    {
+      "id": "englishpod-dialogue-0278-012",
+      "text": "Sounds like a good car.",
+      "startSec": 40.88,
+      "endSec": 42.4
+    },
+    {
+      "id": "englishpod-dialogue-0278-013",
+      "text": "How many miles to the gallon?",
+      "startSec": 42.78,
+      "endSec": 44.32
+    },
+    {
+      "id": "englishpod-dialogue-0278-014",
+      "text": "It is a very fuel efficient vehicle, giving you about 34 miles in the city and 40 on the highway.",
+      "startSec": 44.68,
+      "endSec": 50.34
+    },
+    {
+      "id": "englishpod-dialogue-0278-015",
+      "text": "That is really convenient, especially now the fuel prices are so high.",
+      "startSec": 50.5,
+      "endSec": 54.7
+    },
+    {
+      "id": "englishpod-dialogue-0278-016",
+      "text": "What's under the hood?",
+      "startSec": 55.16,
+      "endSec": 56.3
+    },
+    {
+      "id": "englishpod-dialogue-0278-017",
+      "text": "A very powerful 2.5 liter turbocharged engine.",
+      "startSec": 56.54,
+      "endSec": 60.94
+    },
+    {
+      "id": "englishpod-dialogue-0278-018",
+      "text": "Trust me, this car is fast.",
+      "startSec": 61.36,
+      "endSec": 63.06
+    },
+    {
+      "id": "englishpod-dialogue-0278-019",
+      "text": "Now for the most difficult question.",
+      "startSec": 63.54,
+      "endSec": 65.42
+    },
+    {
+      "id": "englishpod-dialogue-0278-020",
+      "text": "What is the price tag for this lovely vehicle?",
+      "startSec": 65.8,
+      "endSec": 68.04
+    },
+    {
+      "id": "englishpod-dialogue-0278-021",
+      "text": "Very affordable, ma'am.",
+      "startSec": 68.6,
+      "endSec": 69.8
+    },
+    {
+      "id": "englishpod-dialogue-0278-022",
+      "text": "You can take it out of this lot today with zero down payment and no interest for the first year.",
+      "startSec": 70.06,
+      "endSec": 75.48
+    },
+    {
+      "id": "englishpod-dialogue-0278-023",
+      "text": "You can test drive it now and we can sign the papers when we get back.",
+      "startSec": 75.86,
+      "endSec": 78.86
+    },
+    {
+      "id": "englishpod-dialogue-0278-024",
+      "text": "Great!",
+      "startSec": 79.14,
+      "endSec": 79.58
+    },
+    {
+      "id": "englishpod-dialogue-0278-025",
+      "text": "Let's do it!",
+      "startSec": 79.8,
+      "endSec": 80.5
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0338",
+  "title": "EnglishPod 338 · Having Leftovers",
+  "englishTitle": "Having Leftovers",
+  "category": "beginner",
+  "lesson": 338,
+  "audioUrl": "/englishpod/englishpod-dialogue-0338.mp3",
+  "kind": "dg",
+  "pdfSha256": "7b40862f23bf40c85118b16d60f6c26b644be23822cdc95b175d992f50c240a4",
+  "duration": 55.667,
+  "content": "EnglishPod.com.\nWhat's for dinner?\nLeftovers.\nWhat?\nLeftovers of what and from when?\nFrom last night.\nI took the leftover turkey,\nmixed it with some diced peppers and onions, added a little bit of mayonnaise and made some sandwiches.\nIsn't that dangerous though?\nI mean bacteria and germs reproducing on food that was left out and reheated?\nWell, I didn't leave the turkey at a room temperature for more than an hour and I refrigerated it soon after we finished eating.\nAlso, when reheating, I put it in the oven for 15 minutes at 100 degrees Celsius.\nWell, okay.\nI'm just afraid of getting food poisoning.\nDon't worry about it.\nMaking a new meal out of leftovers is almost an art.\nNot only do you save money, but you also get to be creative and have something different to eat.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0338-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0338-002",
+      "text": "What's for dinner?",
+      "startSec": 6.79,
+      "endSec": 7.81
+    },
+    {
+      "id": "englishpod-dialogue-0338-003",
+      "text": "Leftovers.",
+      "startSec": 8.65,
+      "endSec": 9.29
+    },
+    {
+      "id": "englishpod-dialogue-0338-004",
+      "text": "What?",
+      "startSec": 9.49,
+      "endSec": 10.05
+    },
+    {
+      "id": "englishpod-dialogue-0338-005",
+      "text": "Leftovers of what and from when?",
+      "startSec": 10.27,
+      "endSec": 12.07
+    },
+    {
+      "id": "englishpod-dialogue-0338-006",
+      "text": "From last night.",
+      "startSec": 12.63,
+      "endSec": 13.53
+    },
+    {
+      "id": "englishpod-dialogue-0338-007",
+      "text": "I took the leftover turkey,",
+      "startSec": 14.29,
+      "endSec": 15.55
+    },
+    {
+      "id": "englishpod-dialogue-0338-008",
+      "text": "mixed it with some diced peppers and onions, added a little bit of mayonnaise and made some sandwiches.",
+      "startSec": 16.07,
+      "endSec": 20.35
+    },
+    {
+      "id": "englishpod-dialogue-0338-009",
+      "text": "Isn't that dangerous though?",
+      "startSec": 20.83,
+      "endSec": 22.16
+    },
+    {
+      "id": "englishpod-dialogue-0338-010",
+      "text": "I mean bacteria and germs reproducing on food that was left out and reheated?",
+      "startSec": 22.16,
+      "endSec": 26.47
+    },
+    {
+      "id": "englishpod-dialogue-0338-011",
+      "text": "Well, I didn't leave the turkey at a room temperature for more than an hour and I refrigerated it soon after we finished eating.",
+      "startSec": 26.87,
+      "endSec": 32.57
+    },
+    {
+      "id": "englishpod-dialogue-0338-012",
+      "text": "Also, when reheating, I put it in the oven for 15 minutes at 100 degrees Celsius.",
+      "startSec": 33.21,
+      "endSec": 37.73
+    },
+    {
+      "id": "englishpod-dialogue-0338-013",
+      "text": "Well, okay.",
+      "startSec": 38.55,
+      "endSec": 39.47
+    },
+    {
+      "id": "englishpod-dialogue-0338-014",
+      "text": "I'm just afraid of getting food poisoning.",
+      "startSec": 39.71,
+      "endSec": 41.49
+    },
+    {
+      "id": "englishpod-dialogue-0338-015",
+      "text": "Don't worry about it.",
+      "startSec": 41.85,
+      "endSec": 43.05
+    },
+    {
+      "id": "englishpod-dialogue-0338-016",
+      "text": "Making a new meal out of leftovers is almost an art.",
+      "startSec": 43.41,
+      "endSec": 45.57
+    },
+    {
+      "id": "englishpod-dialogue-0338-017",
+      "text": "Not only do you save money, but you also get to be creative and have something different to eat.",
+      "startSec": 46.13,
+      "endSec": 50.21
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

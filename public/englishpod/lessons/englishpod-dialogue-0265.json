@@ -1,0 +1,95 @@
+{
+  "id": "englishpod-dialogue-0265",
+  "title": "EnglishPod 265 · Lesson 265",
+  "englishTitle": "Lesson 265",
+  "category": "beginner",
+  "lesson": 265,
+  "audioUrl": "/englishpod/englishpod-dialogue-0265.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 55.902,
+  "content": "EnglishPod.com Hi,\ndid you call for an exterminator?\nYes, thank goodness you're here.\nThese bugs are driving us crazy.\nWhat sort of pests are we dealing with?\nWe just bought this house and it is infected with just about everything.\nWe have termites in the wood, cockroaches all over the place, and last night I saw a huge rat out in the backyard.\nWell, there's nothing that we can't handle.\nI'll spray the floorboards and walls to get rid of the cockroaches, but the termites will be harder to get rid of.\nWe will have to cover the entire house and fumigate it.\nUnfortunately, that means you will have to find a place to stay for the next three days.\nNo problem.\nJust get rid of the bugs.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0265-001",
+      "text": "EnglishPod.com Hi,",
+      "startSec": 0.7,
+      "endSec": 3.32
+    },
+    {
+      "id": "englishpod-dialogue-0265-002",
+      "text": "did you call for an exterminator?",
+      "startSec": 12.19,
+      "endSec": 13.85
+    },
+    {
+      "id": "englishpod-dialogue-0265-003",
+      "text": "Yes, thank goodness you're here.",
+      "startSec": 14.31,
+      "endSec": 16.47
+    },
+    {
+      "id": "englishpod-dialogue-0265-004",
+      "text": "These bugs are driving us crazy.",
+      "startSec": 16.81,
+      "endSec": 18.85
+    },
+    {
+      "id": "englishpod-dialogue-0265-005",
+      "text": "What sort of pests are we dealing with?",
+      "startSec": 19.29,
+      "endSec": 21.19
+    },
+    {
+      "id": "englishpod-dialogue-0265-006",
+      "text": "We just bought this house and it is infected with just about everything.",
+      "startSec": 21.39,
+      "endSec": 24.97
+    },
+    {
+      "id": "englishpod-dialogue-0265-007",
+      "text": "We have termites in the wood, cockroaches all over the place, and last night I saw a huge rat out in the backyard.",
+      "startSec": 25.35,
+      "endSec": 31.75
+    },
+    {
+      "id": "englishpod-dialogue-0265-008",
+      "text": "Well, there's nothing that we can't handle.",
+      "startSec": 32.63,
+      "endSec": 34.79
+    },
+    {
+      "id": "englishpod-dialogue-0265-009",
+      "text": "I'll spray the floorboards and walls to get rid of the cockroaches, but the termites will be harder to get rid of.",
+      "startSec": 34.97,
+      "endSec": 39.87
+    },
+    {
+      "id": "englishpod-dialogue-0265-010",
+      "text": "We will have to cover the entire house and fumigate it.",
+      "startSec": 40.21,
+      "endSec": 42.83
+    },
+    {
+      "id": "englishpod-dialogue-0265-011",
+      "text": "Unfortunately, that means you will have to find a place to stay for the next three days.",
+      "startSec": 43.23,
+      "endSec": 46.73
+    },
+    {
+      "id": "englishpod-dialogue-0265-012",
+      "text": "No problem.",
+      "startSec": 47.09,
+      "endSec": 47.89
+    },
+    {
+      "id": "englishpod-dialogue-0265-013",
+      "text": "Just get rid of the bugs.",
+      "startSec": 48.13,
+      "endSec": 49.47
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

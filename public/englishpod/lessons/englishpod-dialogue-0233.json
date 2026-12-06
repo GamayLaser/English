@@ -1,0 +1,197 @@
+{
+  "id": "englishpod-dialogue-0233",
+  "title": "EnglishPod 233 · Global View - Forex",
+  "englishTitle": "Global View - Forex",
+  "category": "beginner",
+  "lesson": 233,
+  "audioUrl": "/englishpod/englishpod-dialogue-0233.mp3",
+  "kind": "dg",
+  "pdfSha256": "e76f96ffe55576e04ce5fce03fcd10291c2e7ba1c2b01c36e00117ce2bb00eff",
+  "duration": 84.663,
+  "content": "EnglishPod.com Hey\nJohn, I haven't seen you in ages.\nWhat's new?\nWhat have you been up to?\nPete, nice to see you.\nWell, on top of the norm, you know, life and kids and work, I've actually gotten into doing some trading.\nTrading?\nYou big guy?\nWhat are you trading?\nCurrencies.\nCurrencies?\nAs in euros, dollars, pounds and rupees?\nIt's called Forex, foreign exchange.\nThe great thing about it is that I don't have to invest a huge amount.\nI put in a margin deposit and then I can buy and sell up to a hundred times that much.\nI don't understand.\nYou're buying and selling money?\nYou got it.\nJust last night I made 150 US dollars.\nLast night?\nYeah, it's a 24 hour market.\nI'd bought some rem and be earlier at a low asking price, but last night it appreciated drastically.\nSo I made a split second decision and sold all of my R&B at an amazing bid.\nI've also done some trading with Swiss francs and Australian dollars and Hong Kong dollars.\nI've made some good profits, but I've also suffered some losses.\nDepends on a lot of factors, just like any other market.\nIn total, I've made about 500 US dollars in the past few months.\nYou're kidding!\nI'm on.\nWhere do I sign up?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0233-001",
+      "text": "EnglishPod.com Hey",
+      "startSec": 1.24,
+      "endSec": 3.6
+    },
+    {
+      "id": "englishpod-dialogue-0233-002",
+      "text": "John, I haven't seen you in ages.",
+      "startSec": 6.13,
+      "endSec": 8.19
+    },
+    {
+      "id": "englishpod-dialogue-0233-003",
+      "text": "What's new?",
+      "startSec": 8.61,
+      "endSec": 9.39
+    },
+    {
+      "id": "englishpod-dialogue-0233-004",
+      "text": "What have you been up to?",
+      "startSec": 9.83,
+      "endSec": 10.83
+    },
+    {
+      "id": "englishpod-dialogue-0233-005",
+      "text": "Pete, nice to see you.",
+      "startSec": 11.17,
+      "endSec": 12.81
+    },
+    {
+      "id": "englishpod-dialogue-0233-006",
+      "text": "Well, on top of the norm, you know, life and kids and work, I've actually gotten into doing some trading.",
+      "startSec": 13.15,
+      "endSec": 19.37
+    },
+    {
+      "id": "englishpod-dialogue-0233-007",
+      "text": "Trading?",
+      "startSec": 19.73,
+      "endSec": 20.37
+    },
+    {
+      "id": "englishpod-dialogue-0233-008",
+      "text": "You big guy?",
+      "startSec": 20.97,
+      "endSec": 21.95
+    },
+    {
+      "id": "englishpod-dialogue-0233-009",
+      "text": "What are you trading?",
+      "startSec": 22.17,
+      "endSec": 23.17
+    },
+    {
+      "id": "englishpod-dialogue-0233-010",
+      "text": "Currencies.",
+      "startSec": 23.43,
+      "endSec": 23.99
+    },
+    {
+      "id": "englishpod-dialogue-0233-011",
+      "text": "Currencies?",
+      "startSec": 24.47,
+      "endSec": 25.19
+    },
+    {
+      "id": "englishpod-dialogue-0233-012",
+      "text": "As in euros, dollars, pounds and rupees?",
+      "startSec": 25.73,
+      "endSec": 28.67
+    },
+    {
+      "id": "englishpod-dialogue-0233-013",
+      "text": "It's called Forex, foreign exchange.",
+      "startSec": 29.09,
+      "endSec": 31.45
+    },
+    {
+      "id": "englishpod-dialogue-0233-014",
+      "text": "The great thing about it is that I don't have to invest a huge amount.",
+      "startSec": 31.87,
+      "endSec": 35.69
+    },
+    {
+      "id": "englishpod-dialogue-0233-015",
+      "text": "I put in a margin deposit and then I can buy and sell up to a hundred times that much.",
+      "startSec": 36.01,
+      "endSec": 40.51
+    },
+    {
+      "id": "englishpod-dialogue-0233-016",
+      "text": "I don't understand.",
+      "startSec": 40.99,
+      "endSec": 41.97
+    },
+    {
+      "id": "englishpod-dialogue-0233-017",
+      "text": "You're buying and selling money?",
+      "startSec": 42.35,
+      "endSec": 43.93
+    },
+    {
+      "id": "englishpod-dialogue-0233-018",
+      "text": "You got it.",
+      "startSec": 44.27,
+      "endSec": 45.09
+    },
+    {
+      "id": "englishpod-dialogue-0233-019",
+      "text": "Just last night I made 150 US dollars.",
+      "startSec": 45.37,
+      "endSec": 48.01
+    },
+    {
+      "id": "englishpod-dialogue-0233-020",
+      "text": "Last night?",
+      "startSec": 48.41,
+      "endSec": 49.27
+    },
+    {
+      "id": "englishpod-dialogue-0233-021",
+      "text": "Yeah, it's a 24 hour market.",
+      "startSec": 49.49,
+      "endSec": 51.33
+    },
+    {
+      "id": "englishpod-dialogue-0233-022",
+      "text": "I'd bought some rem and be earlier at a low asking price, but last night it appreciated drastically.",
+      "startSec": 51.66,
+      "endSec": 56.88
+    },
+    {
+      "id": "englishpod-dialogue-0233-023",
+      "text": "So I made a split second decision and sold all of my R&B at an amazing bid.",
+      "startSec": 57.32,
+      "endSec": 62.08
+    },
+    {
+      "id": "englishpod-dialogue-0233-024",
+      "text": "I've also done some trading with Swiss francs and Australian dollars and Hong Kong dollars.",
+      "startSec": 62.58,
+      "endSec": 66.96
+    },
+    {
+      "id": "englishpod-dialogue-0233-025",
+      "text": "I've made some good profits, but I've also suffered some losses.",
+      "startSec": 67.44,
+      "endSec": 70.1
+    },
+    {
+      "id": "englishpod-dialogue-0233-026",
+      "text": "Depends on a lot of factors, just like any other market.",
+      "startSec": 70.56,
+      "endSec": 73.26
+    },
+    {
+      "id": "englishpod-dialogue-0233-027",
+      "text": "In total, I've made about 500 US dollars in the past few months.",
+      "startSec": 73.74,
+      "endSec": 77.2
+    },
+    {
+      "id": "englishpod-dialogue-0233-028",
+      "text": "You're kidding!",
+      "startSec": 77.3,
+      "endSec": 78.12
+    },
+    {
+      "id": "englishpod-dialogue-0233-029",
+      "text": "I'm on.",
+      "startSec": 78.66,
+      "endSec": 79.26
+    },
+    {
+      "id": "englishpod-dialogue-0233-030",
+      "text": "Where do I sign up?",
+      "startSec": 79.34,
+      "endSec": 80.26
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

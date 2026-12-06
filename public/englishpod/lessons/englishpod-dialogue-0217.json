@@ -1,0 +1,209 @@
+{
+  "id": "englishpod-dialogue-0217",
+  "title": "EnglishPod 217 · Lesson 217",
+  "englishTitle": "Lesson 217",
+  "category": "beginner",
+  "lesson": 217,
+  "audioUrl": "/englishpod/englishpod-dialogue-0217.mp3",
+  "kind": "dg",
+  "pdfSha256": "236146551cc3f951edd8824572d89daf37b899005e56c38d4ce2e3f7cde824c0",
+  "duration": 94.772,
+  "content": "EnglishPod.com Thanks\na lot for pitching in once again Judy.\nWe really appreciate your help.\nIt seems that at this time of year there are more and more people who are struggling to make ends meet.\nThere aren't many professional chefs like you who are so generous with their time.\nDon't be silly Mark.\nI'm more than happy to debate my time to a good cause.\nVolunteering at the soup kitchen has been really rewarding for me.\nYou know, it's satisfying to provide good meals for those who are less fortunate.\nI feel like I'm really making a difference in some small way.\nWell, your skills are definitely appreciated here.\nThe people who come here have fallen on hard times, and a delicious hot meal can really bolster their spirits.\nWow, that smells great!\nThe needy are sure lucky to have you.\nThanks, Mark.\nHere you go.\nEnjoy your meal.\nThank you, my dear.\nOh, this looks lovely.\nYou're welcome.\nHello, sir.\nToday we have George.\nWhat are you doing here?\nHey, Judy.\nI'll have a little of everything.\nThanks.\nMmm smells great George seriously.\nWhat are you doing here?\nI haven't seen you since our divorce was finalized.\nYou've got no right to be here.\nYou're hardly homeless Don't be like that Judy.\nI really miss your home cooking",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0217-001",
+      "text": "EnglishPod.com Thanks",
+      "startSec": 1.32,
+      "endSec": 3.56
+    },
+    {
+      "id": "englishpod-dialogue-0217-002",
+      "text": "a lot for pitching in once again Judy.",
+      "startSec": 6.82,
+      "endSec": 8.66
+    },
+    {
+      "id": "englishpod-dialogue-0217-003",
+      "text": "We really appreciate your help.",
+      "startSec": 8.84,
+      "endSec": 10.38
+    },
+    {
+      "id": "englishpod-dialogue-0217-004",
+      "text": "It seems that at this time of year there are more and more people who are struggling to make ends meet.",
+      "startSec": 10.52,
+      "endSec": 15.58
+    },
+    {
+      "id": "englishpod-dialogue-0217-005",
+      "text": "There aren't many professional chefs like you who are so generous with their time.",
+      "startSec": 16.02,
+      "endSec": 20.1
+    },
+    {
+      "id": "englishpod-dialogue-0217-006",
+      "text": "Don't be silly Mark.",
+      "startSec": 20.44,
+      "endSec": 21.48
+    },
+    {
+      "id": "englishpod-dialogue-0217-007",
+      "text": "I'm more than happy to debate my time to a good cause.",
+      "startSec": 21.48,
+      "endSec": 24.18
+    },
+    {
+      "id": "englishpod-dialogue-0217-008",
+      "text": "Volunteering at the soup kitchen has been really rewarding for me.",
+      "startSec": 24.7,
+      "endSec": 27.78
+    },
+    {
+      "id": "englishpod-dialogue-0217-009",
+      "text": "You know, it's satisfying to provide good meals for those who are less fortunate.",
+      "startSec": 28.08,
+      "endSec": 31.66
+    },
+    {
+      "id": "englishpod-dialogue-0217-010",
+      "text": "I feel like I'm really making a difference in some small way.",
+      "startSec": 31.9,
+      "endSec": 34.98
+    },
+    {
+      "id": "englishpod-dialogue-0217-011",
+      "text": "Well, your skills are definitely appreciated here.",
+      "startSec": 35.68,
+      "endSec": 38.6
+    },
+    {
+      "id": "englishpod-dialogue-0217-012",
+      "text": "The people who come here have fallen on hard times, and a delicious hot meal can really bolster their spirits.",
+      "startSec": 39.02,
+      "endSec": 44.72
+    },
+    {
+      "id": "englishpod-dialogue-0217-013",
+      "text": "Wow, that smells great!",
+      "startSec": 46.08,
+      "endSec": 48.9
+    },
+    {
+      "id": "englishpod-dialogue-0217-014",
+      "text": "The needy are sure lucky to have you.",
+      "startSec": 49.28,
+      "endSec": 51.38
+    },
+    {
+      "id": "englishpod-dialogue-0217-015",
+      "text": "Thanks, Mark.",
+      "startSec": 51.66,
+      "endSec": 52.74
+    },
+    {
+      "id": "englishpod-dialogue-0217-016",
+      "text": "Here you go.",
+      "startSec": 55.61,
+      "endSec": 56.43
+    },
+    {
+      "id": "englishpod-dialogue-0217-017",
+      "text": "Enjoy your meal.",
+      "startSec": 56.65,
+      "endSec": 57.45
+    },
+    {
+      "id": "englishpod-dialogue-0217-018",
+      "text": "Thank you, my dear.",
+      "startSec": 58.01,
+      "endSec": 59.37
+    },
+    {
+      "id": "englishpod-dialogue-0217-019",
+      "text": "Oh, this looks lovely.",
+      "startSec": 59.75,
+      "endSec": 62.23
+    },
+    {
+      "id": "englishpod-dialogue-0217-020",
+      "text": "You're welcome.",
+      "startSec": 62.97,
+      "endSec": 63.77
+    },
+    {
+      "id": "englishpod-dialogue-0217-021",
+      "text": "Hello, sir.",
+      "startSec": 65.75,
+      "endSec": 66.67
+    },
+    {
+      "id": "englishpod-dialogue-0217-022",
+      "text": "Today we have George.",
+      "startSec": 66.99,
+      "endSec": 68.87
+    },
+    {
+      "id": "englishpod-dialogue-0217-023",
+      "text": "What are you doing here?",
+      "startSec": 69.53,
+      "endSec": 70.57
+    },
+    {
+      "id": "englishpod-dialogue-0217-024",
+      "text": "Hey, Judy.",
+      "startSec": 71.07,
+      "endSec": 72.07
+    },
+    {
+      "id": "englishpod-dialogue-0217-025",
+      "text": "I'll have a little of everything.",
+      "startSec": 72.37,
+      "endSec": 74.75
+    },
+    {
+      "id": "englishpod-dialogue-0217-026",
+      "text": "Thanks.",
+      "startSec": 74.99,
+      "endSec": 75.31
+    },
+    {
+      "id": "englishpod-dialogue-0217-027",
+      "text": "Mmm smells great George seriously.",
+      "startSec": 75.57,
+      "endSec": 79.03
+    },
+    {
+      "id": "englishpod-dialogue-0217-028",
+      "text": "What are you doing here?",
+      "startSec": 79.25,
+      "endSec": 80.51
+    },
+    {
+      "id": "englishpod-dialogue-0217-029",
+      "text": "I haven't seen you since our divorce was finalized.",
+      "startSec": 80.83,
+      "endSec": 83.11
+    },
+    {
+      "id": "englishpod-dialogue-0217-030",
+      "text": "You've got no right to be here.",
+      "startSec": 83.11,
+      "endSec": 84.82
+    },
+    {
+      "id": "englishpod-dialogue-0217-031",
+      "text": "You're hardly homeless Don't be like that Judy.",
+      "startSec": 84.82,
+      "endSec": 87.89
+    },
+    {
+      "id": "englishpod-dialogue-0217-032",
+      "text": "I really miss your home cooking",
+      "startSec": 87.99,
+      "endSec": 89.73
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

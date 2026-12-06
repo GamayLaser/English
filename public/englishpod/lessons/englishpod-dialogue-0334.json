@@ -1,0 +1,137 @@
+{
+  "id": "englishpod-dialogue-0334",
+  "title": "EnglishPod 334 · Small Talk 10 - General Talk",
+  "englishTitle": "Small Talk 10 - General Talk",
+  "category": "beginner",
+  "lesson": 334,
+  "audioUrl": "/englishpod/englishpod-dialogue-0334.mp3",
+  "kind": "dg",
+  "pdfSha256": "23026fa78346ba01bf56a24757bca551e9789ef23cf9aefdb28d5c7faae03c45",
+  "duration": 52.637,
+  "content": "EnglishPod.com Hi\nladies, thanks for picking me up.\nIt's awful weather out there.\nAbsolutely.\nIt's been raining for hours.\nHow are you Melissa?\nAre you okay?\nI'm great thanks Mr. Campbell.\nDo you have any business trips plans in Mr. Campbell?\nOf course, I'm always traveling.\nI'll leave for London next Monday and then I'll fly to Boston from there.\nIt's going to be a busy month.\nHow about you Michelle?\nDo you have any vacation plans?\nYes, Mike and I will travel to Beijing to see my experience for the Spring Festival and hopefully next year we will visit London.\nI hear it's a wonderful city.\nI couldn't agree more.\nLondon is really fantastic.\nIt's my favorite city.\nI'm sure you'll have a great time.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0334-001",
+      "text": "EnglishPod.com Hi",
+      "startSec": 1.48,
+      "endSec": 3.54
+    },
+    {
+      "id": "englishpod-dialogue-0334-002",
+      "text": "ladies, thanks for picking me up.",
+      "startSec": 9.66,
+      "endSec": 11.24
+    },
+    {
+      "id": "englishpod-dialogue-0334-003",
+      "text": "It's awful weather out there.",
+      "startSec": 11.26,
+      "endSec": 12.62
+    },
+    {
+      "id": "englishpod-dialogue-0334-004",
+      "text": "Absolutely.",
+      "startSec": 13.9,
+      "endSec": 14.5
+    },
+    {
+      "id": "englishpod-dialogue-0334-005",
+      "text": "It's been raining for hours.",
+      "startSec": 14.94,
+      "endSec": 16.42
+    },
+    {
+      "id": "englishpod-dialogue-0334-006",
+      "text": "How are you Melissa?",
+      "startSec": 16.96,
+      "endSec": 17.76
+    },
+    {
+      "id": "englishpod-dialogue-0334-007",
+      "text": "Are you okay?",
+      "startSec": 18.04,
+      "endSec": 18.6
+    },
+    {
+      "id": "englishpod-dialogue-0334-008",
+      "text": "I'm great thanks Mr. Campbell.",
+      "startSec": 19.02,
+      "endSec": 20.54
+    },
+    {
+      "id": "englishpod-dialogue-0334-009",
+      "text": "Do you have any business trips plans in Mr. Campbell?",
+      "startSec": 20.96,
+      "endSec": 23.4
+    },
+    {
+      "id": "englishpod-dialogue-0334-010",
+      "text": "Of course, I'm always traveling.",
+      "startSec": 23.74,
+      "endSec": 25.22
+    },
+    {
+      "id": "englishpod-dialogue-0334-011",
+      "text": "I'll leave for London next Monday and then I'll fly to Boston from there.",
+      "startSec": 25.5,
+      "endSec": 28.64
+    },
+    {
+      "id": "englishpod-dialogue-0334-012",
+      "text": "It's going to be a busy month.",
+      "startSec": 28.92,
+      "endSec": 30.24
+    },
+    {
+      "id": "englishpod-dialogue-0334-013",
+      "text": "How about you Michelle?",
+      "startSec": 30.62,
+      "endSec": 31.38
+    },
+    {
+      "id": "englishpod-dialogue-0334-014",
+      "text": "Do you have any vacation plans?",
+      "startSec": 32.13,
+      "endSec": 33.61
+    },
+    {
+      "id": "englishpod-dialogue-0334-015",
+      "text": "Yes, Mike and I will travel to Beijing to see my experience for the Spring Festival and hopefully next year we will visit London.",
+      "startSec": 33.87,
+      "endSec": 40.63
+    },
+    {
+      "id": "englishpod-dialogue-0334-016",
+      "text": "I hear it's a wonderful city.",
+      "startSec": 40.93,
+      "endSec": 42.27
+    },
+    {
+      "id": "englishpod-dialogue-0334-017",
+      "text": "I couldn't agree more.",
+      "startSec": 42.39,
+      "endSec": 43.61
+    },
+    {
+      "id": "englishpod-dialogue-0334-018",
+      "text": "London is really fantastic.",
+      "startSec": 43.75,
+      "endSec": 45.11
+    },
+    {
+      "id": "englishpod-dialogue-0334-019",
+      "text": "It's my favorite city.",
+      "startSec": 45.47,
+      "endSec": 46.45
+    },
+    {
+      "id": "englishpod-dialogue-0334-020",
+      "text": "I'm sure you'll have a great time.",
+      "startSec": 46.55,
+      "endSec": 47.77
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

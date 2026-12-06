@@ -1,0 +1,101 @@
+{
+  "id": "englishpod-dialogue-0264",
+  "title": "EnglishPod 264 · Daily Life - Toothache",
+  "englishTitle": "Daily Life - Toothache",
+  "category": "beginner",
+  "lesson": 264,
+  "audioUrl": "/englishpod/englishpod-dialogue-0264.mp3",
+  "kind": "dg",
+  "pdfSha256": "1828c208b196d0417cb3e5982ee03b1c084c56ef23e3964fc5294702e241a308",
+  "duration": 58.436,
+  "content": "EnglishPod.com.\nWhat seems to be the problem?\nI have a really bad toothache.\nMy cheek is swollen and I can't eat anything.\nLet's have a look.\nHmm, this doesn't look too good.\nI think we may have to pull out your wisdom tooth.\nIt's pressing against your molars and that's one of the reasons you are experiencing so much pain.\nWhen you pull my tooth, will you also have to extract the nerve and the root?\nFirst, we will take some x-rays and see what we're dealing with.\nI also noticed a small cavity up front here, so you are going to need a filling.\nI guess that's what I get for not flossing or brushing my teeth three times a day.\nIt could be that, or maybe you are eating too many sweets.\nIn any case, I'll administer an anesthetic and you won't feel a thing.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0264-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0264-002",
+      "text": "What seems to be the problem?",
+      "startSec": 7.45,
+      "endSec": 9.29
+    },
+    {
+      "id": "englishpod-dialogue-0264-003",
+      "text": "I have a really bad toothache.",
+      "startSec": 9.63,
+      "endSec": 11.79
+    },
+    {
+      "id": "englishpod-dialogue-0264-004",
+      "text": "My cheek is swollen and I can't eat anything.",
+      "startSec": 12.33,
+      "endSec": 15.27
+    },
+    {
+      "id": "englishpod-dialogue-0264-005",
+      "text": "Let's have a look.",
+      "startSec": 15.87,
+      "endSec": 16.83
+    },
+    {
+      "id": "englishpod-dialogue-0264-006",
+      "text": "Hmm, this doesn't look too good.",
+      "startSec": 18.71,
+      "endSec": 20.69
+    },
+    {
+      "id": "englishpod-dialogue-0264-007",
+      "text": "I think we may have to pull out your wisdom tooth.",
+      "startSec": 20.99,
+      "endSec": 23.35
+    },
+    {
+      "id": "englishpod-dialogue-0264-008",
+      "text": "It's pressing against your molars and that's one of the reasons you are experiencing so much pain.",
+      "startSec": 23.91,
+      "endSec": 28.25
+    },
+    {
+      "id": "englishpod-dialogue-0264-009",
+      "text": "When you pull my tooth, will you also have to extract the nerve and the root?",
+      "startSec": 28.73,
+      "endSec": 34.41
+    },
+    {
+      "id": "englishpod-dialogue-0264-010",
+      "text": "First, we will take some x-rays and see what we're dealing with.",
+      "startSec": 34.76,
+      "endSec": 37.66
+    },
+    {
+      "id": "englishpod-dialogue-0264-011",
+      "text": "I also noticed a small cavity up front here, so you are going to need a filling.",
+      "startSec": 37.96,
+      "endSec": 41.72
+    },
+    {
+      "id": "englishpod-dialogue-0264-012",
+      "text": "I guess that's what I get for not flossing or brushing my teeth three times a day.",
+      "startSec": 42.2,
+      "endSec": 46.74
+    },
+    {
+      "id": "englishpod-dialogue-0264-013",
+      "text": "It could be that, or maybe you are eating too many sweets.",
+      "startSec": 47.04,
+      "endSec": 50.04
+    },
+    {
+      "id": "englishpod-dialogue-0264-014",
+      "text": "In any case, I'll administer an anesthetic and you won't feel a thing.",
+      "startSec": 50.66,
+      "endSec": 53.82
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

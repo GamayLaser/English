@@ -1,0 +1,167 @@
+{
+  "id": "englishpod-dialogue-0249",
+  "title": "EnglishPod 249 · The Weekend - Making A Sandwich",
+  "englishTitle": "The Weekend - Making A Sandwich",
+  "category": "beginner",
+  "lesson": 249,
+  "audioUrl": "/englishpod/englishpod-dialogue-0249.mp3",
+  "kind": "dg",
+  "pdfSha256": "8372e21b148e244687b48b5decc7b8b12bd9c25f36151e81bb55af2c36992cfc",
+  "duration": 119.85,
+  "content": "EnglishPod.com Welcome\nto our show.\nToday I'm going to show you how to make the perfect mouthwatering sandwich.\nAre you ready?\nLet's get started.\nLet's start with the basics.\nBread.\nBread is an important ingredient here.\nYou need to remember one thing.\nChoose the bread according to the following criteria.\nFreshness, crumb, and color.\nIf you want a closed sandwich, I recommend you first toast your bread in a toaster or oven or grill it slightly until it gets a light brown color.\nNow that our bread is ready, let's talk about the ingredients.\nOf course, each person's palate is different, but I'm going to give you a few tips that you'll be able to use when turning any sandwich into the perfect sandwich.\nI would strongly recommend you put fresh vegetables in your sandwich.\nDo not undervalue them as they play a big role in forming the taste and will make the sandwich more refreshing and light.\nThe best choices here are evident.\nCucumbers, tomatoes, onions,\nsweet pepper or chili, lettuce and of course herbs.\nYou can't go wrong with them.\nAs for aubergines, mushrooms and asparagus, I would recommend you first grill them slightly with a little touch of olive oil.\nLast but not least, we have a wide variety of condiments that we can add to our perfect sandwich.\nWe can be subtle and add just a touch of salt and pepper, or we can combine mustard sauce, mayonnaise, ketchup, or even caviar to achieve a stronger flavor.\nIt's always a good idea to cut your sandwich in triangles or manageable pieces to avoid all your ingredients falling out and staining your shirt.\nThat's all the time we have for today, but join us next time where we'll be going over how to make the perfect lasagna till next time",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0249-001",
+      "text": "EnglishPod.com Welcome",
+      "startSec": 1.22,
+      "endSec": 3.6
+    },
+    {
+      "id": "englishpod-dialogue-0249-002",
+      "text": "to our show.",
+      "startSec": 9.23,
+      "endSec": 9.93
+    },
+    {
+      "id": "englishpod-dialogue-0249-003",
+      "text": "Today I'm going to show you how to make the perfect mouthwatering sandwich.",
+      "startSec": 10.39,
+      "endSec": 13.89
+    },
+    {
+      "id": "englishpod-dialogue-0249-004",
+      "text": "Are you ready?",
+      "startSec": 14.39,
+      "endSec": 14.95
+    },
+    {
+      "id": "englishpod-dialogue-0249-005",
+      "text": "Let's get started.",
+      "startSec": 15.51,
+      "endSec": 16.33
+    },
+    {
+      "id": "englishpod-dialogue-0249-006",
+      "text": "Let's start with the basics.",
+      "startSec": 17.04,
+      "endSec": 18.24
+    },
+    {
+      "id": "englishpod-dialogue-0249-007",
+      "text": "Bread.",
+      "startSec": 18.7,
+      "endSec": 19.0
+    },
+    {
+      "id": "englishpod-dialogue-0249-008",
+      "text": "Bread is an important ingredient here.",
+      "startSec": 19.32,
+      "endSec": 21.56
+    },
+    {
+      "id": "englishpod-dialogue-0249-009",
+      "text": "You need to remember one thing.",
+      "startSec": 22.02,
+      "endSec": 23.4
+    },
+    {
+      "id": "englishpod-dialogue-0249-010",
+      "text": "Choose the bread according to the following criteria.",
+      "startSec": 23.86,
+      "endSec": 26.12
+    },
+    {
+      "id": "englishpod-dialogue-0249-011",
+      "text": "Freshness, crumb, and color.",
+      "startSec": 26.56,
+      "endSec": 28.94
+    },
+    {
+      "id": "englishpod-dialogue-0249-012",
+      "text": "If you want a closed sandwich, I recommend you first toast your bread in a toaster or oven or grill it slightly until it gets a light brown color.",
+      "startSec": 29.79,
+      "endSec": 38.44
+    },
+    {
+      "id": "englishpod-dialogue-0249-013",
+      "text": "Now that our bread is ready, let's talk about the ingredients.",
+      "startSec": 39.56,
+      "endSec": 42.26
+    },
+    {
+      "id": "englishpod-dialogue-0249-014",
+      "text": "Of course, each person's palate is different, but I'm going to give you a few tips that you'll be able to use when turning any sandwich into the perfect sandwich.",
+      "startSec": 42.98,
+      "endSec": 51.68
+    },
+    {
+      "id": "englishpod-dialogue-0249-015",
+      "text": "I would strongly recommend you put fresh vegetables in your sandwich.",
+      "startSec": 52.36,
+      "endSec": 56.08
+    },
+    {
+      "id": "englishpod-dialogue-0249-016",
+      "text": "Do not undervalue them as they play a big role in forming the taste and will make the sandwich more refreshing and light.",
+      "startSec": 56.57,
+      "endSec": 62.43
+    },
+    {
+      "id": "englishpod-dialogue-0249-017",
+      "text": "The best choices here are evident.",
+      "startSec": 62.98,
+      "endSec": 65.18
+    },
+    {
+      "id": "englishpod-dialogue-0249-018",
+      "text": "Cucumbers, tomatoes, onions,",
+      "startSec": 65.68,
+      "endSec": 68.04
+    },
+    {
+      "id": "englishpod-dialogue-0249-019",
+      "text": "sweet pepper or chili, lettuce and of course herbs.",
+      "startSec": 68.54,
+      "endSec": 71.62
+    },
+    {
+      "id": "englishpod-dialogue-0249-020",
+      "text": "You can't go wrong with them.",
+      "startSec": 72.0,
+      "endSec": 73.18
+    },
+    {
+      "id": "englishpod-dialogue-0249-021",
+      "text": "As for aubergines, mushrooms and asparagus, I would recommend you first grill them slightly with a little touch of olive oil.",
+      "startSec": 73.9,
+      "endSec": 81.04
+    },
+    {
+      "id": "englishpod-dialogue-0249-022",
+      "text": "Last but not least, we have a wide variety of condiments that we can add to our perfect sandwich.",
+      "startSec": 81.65,
+      "endSec": 86.21
+    },
+    {
+      "id": "englishpod-dialogue-0249-023",
+      "text": "We can be subtle and add just a touch of salt and pepper, or we can combine mustard sauce, mayonnaise, ketchup, or even caviar to achieve a stronger flavor.",
+      "startSec": 86.57,
+      "endSec": 97.43
+    },
+    {
+      "id": "englishpod-dialogue-0249-024",
+      "text": "It's always a good idea to cut your sandwich in triangles or manageable pieces to avoid all your ingredients falling out and staining your shirt.",
+      "startSec": 97.89,
+      "endSec": 105.73
+    },
+    {
+      "id": "englishpod-dialogue-0249-025",
+      "text": "That's all the time we have for today, but join us next time where we'll be going over how to make the perfect lasagna till next time",
+      "startSec": 106.39,
+      "endSec": 112.97
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

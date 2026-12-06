@@ -1,0 +1,95 @@
+{
+  "id": "englishpod-dialogue-0275",
+  "title": "EnglishPod 275 · Daily Life - Kitchen Appliances",
+  "englishTitle": "Daily Life - Kitchen Appliances",
+  "category": "beginner",
+  "lesson": 275,
+  "audioUrl": "/englishpod/englishpod-dialogue-0275.mp3",
+  "kind": "dg",
+  "pdfSha256": "7ba085d2dc7afc588e4c66e895ce157859dd7182db77474e0a714bbe85c8f13f",
+  "duration": 55.171,
+  "content": "EnglishPod.com I\nhave been looking at this online catalog for over an hour and I still haven't finished getting all the kitchen appliances that we need.\nWhat are you getting?\nWell, the first thing on my list is a new blender.\nI decided to also get a juicer and a new coffee maker.\nDon't forget to also get a new mixer.\nI lent the old one to my brother and he broke it.\nYeah, I know.\nI also decided to throw away the old toaster and get a new one.\nI am also getting a rice cooker and a steamer to make some nice steamed fish or veggies.\nI'm actually thinking of completely refurnishing the kitchen and getting a new stove, oven, dishwasher, and trash compactor.\nThat's a good idea.\nThe kitchen will look amazing.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0275-001",
+      "text": "EnglishPod.com I",
+      "startSec": 0.7,
+      "endSec": 3.22
+    },
+    {
+      "id": "englishpod-dialogue-0275-002",
+      "text": "have been looking at this online catalog for over an hour and I still haven't finished getting all the kitchen appliances that we need.",
+      "startSec": 7.93,
+      "endSec": 15.29
+    },
+    {
+      "id": "englishpod-dialogue-0275-003",
+      "text": "What are you getting?",
+      "startSec": 15.45,
+      "endSec": 16.47
+    },
+    {
+      "id": "englishpod-dialogue-0275-004",
+      "text": "Well, the first thing on my list is a new blender.",
+      "startSec": 16.81,
+      "endSec": 19.67
+    },
+    {
+      "id": "englishpod-dialogue-0275-005",
+      "text": "I decided to also get a juicer and a new coffee maker.",
+      "startSec": 20.09,
+      "endSec": 23.79
+    },
+    {
+      "id": "englishpod-dialogue-0275-006",
+      "text": "Don't forget to also get a new mixer.",
+      "startSec": 24.11,
+      "endSec": 25.99
+    },
+    {
+      "id": "englishpod-dialogue-0275-007",
+      "text": "I lent the old one to my brother and he broke it.",
+      "startSec": 26.23,
+      "endSec": 28.53
+    },
+    {
+      "id": "englishpod-dialogue-0275-008",
+      "text": "Yeah, I know.",
+      "startSec": 28.59,
+      "endSec": 29.75
+    },
+    {
+      "id": "englishpod-dialogue-0275-009",
+      "text": "I also decided to throw away the old toaster and get a new one.",
+      "startSec": 30.07,
+      "endSec": 33.53
+    },
+    {
+      "id": "englishpod-dialogue-0275-010",
+      "text": "I am also getting a rice cooker and a steamer to make some nice steamed fish or veggies.",
+      "startSec": 33.71,
+      "endSec": 38.69
+    },
+    {
+      "id": "englishpod-dialogue-0275-011",
+      "text": "I'm actually thinking of completely refurnishing the kitchen and getting a new stove, oven, dishwasher, and trash compactor.",
+      "startSec": 39.09,
+      "endSec": 46.23
+    },
+    {
+      "id": "englishpod-dialogue-0275-012",
+      "text": "That's a good idea.",
+      "startSec": 46.35,
+      "endSec": 47.49
+    },
+    {
+      "id": "englishpod-dialogue-0275-013",
+      "text": "The kitchen will look amazing.",
+      "startSec": 47.93,
+      "endSec": 49.57
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

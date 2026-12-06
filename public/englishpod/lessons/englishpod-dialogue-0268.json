@@ -1,0 +1,149 @@
+{
+  "id": "englishpod-dialogue-0268",
+  "title": "EnglishPod 268 · The Office - Purchasing Manager",
+  "englishTitle": "The Office - Purchasing Manager",
+  "category": "beginner",
+  "lesson": 268,
+  "audioUrl": "/englishpod/englishpod-dialogue-0268.mp3",
+  "kind": "dg",
+  "pdfSha256": "f4c68a78f9f5cc0ac42a80960e9341b72ccaef1fef52597bf7db3bcd6056b156",
+  "duration": 74.684,
+  "content": "EnglishPod.com Good\nmorning Angela, how have you been lately?\nMorning Michael, I've been very busy lately.\nOne of our other vendors is going out of business and I've been searching for a suitable replacement.\nWell rest assured that you can count on us to be here for the long run.\nPlease sit down, coffee?\nNo thanks.\nI've been trying to cut down on the caffeine.\nI could never do that.\nI'd be a zombie if I didn't have my morning coffee fix.\nLet's get down to business then.\nYes.\nI've come to talk with you about ordering the 8 megapixel cameras for our new MiPhone.\nThe demand for phone cameras is growing and Pear has been falling behind in the market.\nThat's great!\nI'm glad to hear that Pear has finally jumped on the bandwagon.\nRight now our contract is for the 5 megapixel cameras.\nIs Pear still interested in having those?\nNo, we're changing all the cameras to 8 megapixels.\nWe were hoping that by making your company our sole supplier for cameras, we could negotiate a better deal.\nSurely.\nLet's get started by drafting a new contract.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0268-001",
+      "text": "EnglishPod.com Good",
+      "startSec": 0.7,
+      "endSec": 3.28
+    },
+    {
+      "id": "englishpod-dialogue-0268-002",
+      "text": "morning Angela, how have you been lately?",
+      "startSec": 8.53,
+      "endSec": 10.51
+    },
+    {
+      "id": "englishpod-dialogue-0268-003",
+      "text": "Morning Michael, I've been very busy lately.",
+      "startSec": 10.93,
+      "endSec": 13.81
+    },
+    {
+      "id": "englishpod-dialogue-0268-004",
+      "text": "One of our other vendors is going out of business and I've been searching for a suitable replacement.",
+      "startSec": 14.17,
+      "endSec": 18.71
+    },
+    {
+      "id": "englishpod-dialogue-0268-005",
+      "text": "Well rest assured that you can count on us to be here for the long run.",
+      "startSec": 19.21,
+      "endSec": 22.39
+    },
+    {
+      "id": "englishpod-dialogue-0268-006",
+      "text": "Please sit down, coffee?",
+      "startSec": 22.69,
+      "endSec": 23.97
+    },
+    {
+      "id": "englishpod-dialogue-0268-007",
+      "text": "No thanks.",
+      "startSec": 24.39,
+      "endSec": 25.13
+    },
+    {
+      "id": "englishpod-dialogue-0268-008",
+      "text": "I've been trying to cut down on the caffeine.",
+      "startSec": 25.59,
+      "endSec": 27.53
+    },
+    {
+      "id": "englishpod-dialogue-0268-009",
+      "text": "I could never do that.",
+      "startSec": 27.95,
+      "endSec": 29.77
+    },
+    {
+      "id": "englishpod-dialogue-0268-010",
+      "text": "I'd be a zombie if I didn't have my morning coffee fix.",
+      "startSec": 29.97,
+      "endSec": 32.63
+    },
+    {
+      "id": "englishpod-dialogue-0268-011",
+      "text": "Let's get down to business then.",
+      "startSec": 33.01,
+      "endSec": 34.43
+    },
+    {
+      "id": "englishpod-dialogue-0268-012",
+      "text": "Yes.",
+      "startSec": 34.75,
+      "endSec": 35.37
+    },
+    {
+      "id": "englishpod-dialogue-0268-013",
+      "text": "I've come to talk with you about ordering the 8 megapixel cameras for our new MiPhone.",
+      "startSec": 35.66,
+      "endSec": 40.66
+    },
+    {
+      "id": "englishpod-dialogue-0268-014",
+      "text": "The demand for phone cameras is growing and Pear has been falling behind in the market.",
+      "startSec": 41.1,
+      "endSec": 45.54
+    },
+    {
+      "id": "englishpod-dialogue-0268-015",
+      "text": "That's great!",
+      "startSec": 45.88,
+      "endSec": 46.82
+    },
+    {
+      "id": "englishpod-dialogue-0268-016",
+      "text": "I'm glad to hear that Pear has finally jumped on the bandwagon.",
+      "startSec": 46.94,
+      "endSec": 49.98
+    },
+    {
+      "id": "englishpod-dialogue-0268-017",
+      "text": "Right now our contract is for the 5 megapixel cameras.",
+      "startSec": 50.16,
+      "endSec": 52.98
+    },
+    {
+      "id": "englishpod-dialogue-0268-018",
+      "text": "Is Pear still interested in having those?",
+      "startSec": 53.32,
+      "endSec": 55.02
+    },
+    {
+      "id": "englishpod-dialogue-0268-019",
+      "text": "No, we're changing all the cameras to 8 megapixels.",
+      "startSec": 55.6,
+      "endSec": 59.2
+    },
+    {
+      "id": "englishpod-dialogue-0268-020",
+      "text": "We were hoping that by making your company our sole supplier for cameras, we could negotiate a better deal.",
+      "startSec": 59.51,
+      "endSec": 65.77
+    },
+    {
+      "id": "englishpod-dialogue-0268-021",
+      "text": "Surely.",
+      "startSec": 65.91,
+      "endSec": 66.51
+    },
+    {
+      "id": "englishpod-dialogue-0268-022",
+      "text": "Let's get started by drafting a new contract.",
+      "startSec": 66.89,
+      "endSec": 68.95
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

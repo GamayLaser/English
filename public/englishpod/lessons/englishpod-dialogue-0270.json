@@ -1,0 +1,101 @@
+{
+  "id": "englishpod-dialogue-0270",
+  "title": "EnglishPod 270 · Daily Life - Buying A Suit",
+  "englishTitle": "Daily Life - Buying A Suit",
+  "category": "beginner",
+  "lesson": 270,
+  "audioUrl": "/englishpod/englishpod-dialogue-0270.mp3",
+  "kind": "dg",
+  "pdfSha256": "ed16640013a95bdc3a540e907e3674d35f99d46dcbf51c8160ac7989747e4850",
+  "duration": 48.457,
+  "content": "EnglishPod.com.\nHello sir, what can I do for you today?\nHello, I need a new suit.\nI have an important interview next week, so I really need to look sharp.\nNo problem.\nWe have a broad selection of suits all tailor-made so it will fit perfectly.\nGreat.\nI want a three-piece suit, preferably made from Italian cashmere or wool.\nVery well sir.\nWould you like to have some shirts made also?\nSure.\nI also take some silver cufflinks and a pair of silk ties.\nVery good.\nNow if you will accompany me we can take your measurements and choose the patterns for your suit and shirts.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0270-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.56
+    },
+    {
+      "id": "englishpod-dialogue-0270-002",
+      "text": "Hello sir, what can I do for you today?",
+      "startSec": 9.74,
+      "endSec": 11.68
+    },
+    {
+      "id": "englishpod-dialogue-0270-003",
+      "text": "Hello, I need a new suit.",
+      "startSec": 11.94,
+      "endSec": 13.66
+    },
+    {
+      "id": "englishpod-dialogue-0270-004",
+      "text": "I have an important interview next week, so I really need to look sharp.",
+      "startSec": 14.08,
+      "endSec": 17.52
+    },
+    {
+      "id": "englishpod-dialogue-0270-005",
+      "text": "No problem.",
+      "startSec": 18.02,
+      "endSec": 18.9
+    },
+    {
+      "id": "englishpod-dialogue-0270-006",
+      "text": "We have a broad selection of suits all tailor-made so it will fit perfectly.",
+      "startSec": 19.1,
+      "endSec": 22.76
+    },
+    {
+      "id": "englishpod-dialogue-0270-007",
+      "text": "Great.",
+      "startSec": 23.18,
+      "endSec": 23.64
+    },
+    {
+      "id": "englishpod-dialogue-0270-008",
+      "text": "I want a three-piece suit, preferably made from Italian cashmere or wool.",
+      "startSec": 24.06,
+      "endSec": 28.38
+    },
+    {
+      "id": "englishpod-dialogue-0270-009",
+      "text": "Very well sir.",
+      "startSec": 28.78,
+      "endSec": 29.7
+    },
+    {
+      "id": "englishpod-dialogue-0270-010",
+      "text": "Would you like to have some shirts made also?",
+      "startSec": 29.98,
+      "endSec": 31.64
+    },
+    {
+      "id": "englishpod-dialogue-0270-011",
+      "text": "Sure.",
+      "startSec": 31.94,
+      "endSec": 32.34
+    },
+    {
+      "id": "englishpod-dialogue-0270-012",
+      "text": "I also take some silver cufflinks and a pair of silk ties.",
+      "startSec": 32.6,
+      "endSec": 35.92
+    },
+    {
+      "id": "englishpod-dialogue-0270-013",
+      "text": "Very good.",
+      "startSec": 36.42,
+      "endSec": 37.34
+    },
+    {
+      "id": "englishpod-dialogue-0270-014",
+      "text": "Now if you will accompany me we can take your measurements and choose the patterns for your suit and shirts.",
+      "startSec": 37.62,
+      "endSec": 41.86
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "englishpod-dialogue-0276",
+  "title": "EnglishPod 276 · Daily Life - Telephone Services",
+  "englishTitle": "Daily Life - Telephone Services",
+  "category": "beginner",
+  "lesson": 276,
+  "audioUrl": "/englishpod/englishpod-dialogue-0276.mp3",
+  "kind": "dg",
+  "pdfSha256": "084a0bdc8276f278ce55cb8bcc68603ee000724558f5259216f9032e4c6e77ff",
+  "duration": 45.061,
+  "content": "EnglishPod.com\nTellCo Mobile, how can I help you?\nYes, I'd like to activate my voicemail service, please.\nCertainly, sir.\nWe currently have a special promotion where we include voicemail services, call waiting, and also three-way calling.\nSure, that sounds great.\nAre there any other fees?\nNot at all.\nNo hidden fees or surcharges.\nIt is a flat monthly rate.\nI\nalso wanted to know if there's any call forwarding service.\nI am usually out of town and would like my calls to be forwarded to a local number.\nYes, of course.\nWe can activate all these services in about an hour.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0276-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0276-002",
+      "text": "TellCo Mobile, how can I help you?",
+      "startSec": 5.79,
+      "endSec": 8.21
+    },
+    {
+      "id": "englishpod-dialogue-0276-003",
+      "text": "Yes, I'd like to activate my voicemail service, please.",
+      "startSec": 8.49,
+      "endSec": 11.57
+    },
+    {
+      "id": "englishpod-dialogue-0276-004",
+      "text": "Certainly, sir.",
+      "startSec": 11.71,
+      "endSec": 12.63
+    },
+    {
+      "id": "englishpod-dialogue-0276-005",
+      "text": "We currently have a special promotion where we include voicemail services, call waiting, and also three-way calling.",
+      "startSec": 12.99,
+      "endSec": 18.85
+    },
+    {
+      "id": "englishpod-dialogue-0276-006",
+      "text": "Sure, that sounds great.",
+      "startSec": 19.23,
+      "endSec": 20.43
+    },
+    {
+      "id": "englishpod-dialogue-0276-007",
+      "text": "Are there any other fees?",
+      "startSec": 20.65,
+      "endSec": 21.73
+    },
+    {
+      "id": "englishpod-dialogue-0276-008",
+      "text": "Not at all.",
+      "startSec": 21.93,
+      "endSec": 22.61
+    },
+    {
+      "id": "englishpod-dialogue-0276-009",
+      "text": "No hidden fees or surcharges.",
+      "startSec": 22.89,
+      "endSec": 24.57
+    },
+    {
+      "id": "englishpod-dialogue-0276-010",
+      "text": "It is a flat monthly rate.",
+      "startSec": 24.57,
+      "endSec": 26.09
+    },
+    {
+      "id": "englishpod-dialogue-0276-011",
+      "text": "I",
+      "startSec": 26.27,
+      "endSec": 26.63
+    },
+    {
+      "id": "englishpod-dialogue-0276-012",
+      "text": "also wanted to know if there's any call forwarding service.",
+      "startSec": 27.43,
+      "endSec": 30.43
+    },
+    {
+      "id": "englishpod-dialogue-0276-013",
+      "text": "I am usually out of town and would like my calls to be forwarded to a local number.",
+      "startSec": 30.7,
+      "endSec": 35.6
+    },
+    {
+      "id": "englishpod-dialogue-0276-014",
+      "text": "Yes, of course.",
+      "startSec": 35.82,
+      "endSec": 36.62
+    },
+    {
+      "id": "englishpod-dialogue-0276-015",
+      "text": "We can activate all these services in about an hour.",
+      "startSec": 36.94,
+      "endSec": 39.8
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

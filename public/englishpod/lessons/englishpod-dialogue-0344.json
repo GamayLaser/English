@@ -1,0 +1,59 @@
+{
+  "id": "englishpod-dialogue-0344",
+  "title": "EnglishPod 344 · Booking A Hotel Room",
+  "englishTitle": "Booking A Hotel Room",
+  "category": "beginner",
+  "lesson": 344,
+  "audioUrl": "/englishpod/englishpod-dialogue-0344.mp3",
+  "kind": "dg",
+  "pdfSha256": "002ecf01d59d8a92e0499c3d3290ad9a604b16b55a00a3bff6ba7c4e4771d90c",
+  "duration": 49.816,
+  "content": "www.englishpod.com\nThe Superior Suite has a double bed and mini bar.\nOkay, I would like to reserve the Superior Suite.\nIs breakfast included?\nYes, a buffet breakfast is served every morning.\nI will need your name and your credit card details in order to complete the reservation.\nSure, my credit card number is...",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0344-001",
+      "text": "www.englishpod.com",
+      "startSec": 0.0,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0344-002",
+      "text": "The Superior Suite has a double bed and mini bar.",
+      "startSec": 29.96,
+      "endSec": 32.08
+    },
+    {
+      "id": "englishpod-dialogue-0344-003",
+      "text": "Okay, I would like to reserve the Superior Suite.",
+      "startSec": 32.26,
+      "endSec": 34.66
+    },
+    {
+      "id": "englishpod-dialogue-0344-004",
+      "text": "Is breakfast included?",
+      "startSec": 34.84,
+      "endSec": 35.98
+    },
+    {
+      "id": "englishpod-dialogue-0344-005",
+      "text": "Yes, a buffet breakfast is served every morning.",
+      "startSec": 36.36,
+      "endSec": 38.58
+    },
+    {
+      "id": "englishpod-dialogue-0344-006",
+      "text": "I will need your name and your credit card details in order to complete the reservation.",
+      "startSec": 38.74,
+      "endSec": 41.98
+    },
+    {
+      "id": "englishpod-dialogue-0344-007",
+      "text": "Sure, my credit card number is...",
+      "startSec": 42.3,
+      "endSec": 44.6
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

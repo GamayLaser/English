@@ -1,0 +1,293 @@
+{
+  "id": "englishpod-dialogue-0205",
+  "title": "EnglishPod 205 · Lesson 205",
+  "englishTitle": "Lesson 205",
+  "category": "beginner",
+  "lesson": 205,
+  "audioUrl": "/englishpod/englishpod-dialogue-0205.mp3",
+  "kind": "dg",
+  "pdfSha256": "29ac7045d54e40f9232a133032daa83b534cf4479d35efd33387a3c9e1263329",
+  "duration": 158.198,
+  "content": "EnglishPod.com.\nI'm glad you could find time to meet with me, Mr. Johnson.\nI can't think of a nicer environment for our meeting today.\nThe ambience here is lovely.\nNo problem.\nIf possible, I always combine business with pleasure.\nNow let's hear more about these chocolates you're offering.\nWell, as you know, I have recently become the sole distributor for Granger's Gourmet Bonbons here in the United States.\nThey're a new manufacturer and are looking to break into the luxury market.\nNaturally, your restaurants sprang into my mind immediately.\nI think your brand exemplifies many of the same traits as Granger's and serving these chocolates would really add to your reputation for providing elegant, luxurious, first-class dining.\nSounds interesting, gourmet chocolates.\nWhere are they produced, Belgium?\nActually, the factory is located in Scotland.\nReally?\nI didn't think they were known for their luxury chocolate production.\nThat's what makes this such a fantastic opportunity.\nThe government is 100% supportive of creating new export markets and has guaranteed a low tariff for all wholesale orders of over 1,000 units.\nThey've also reduced the red tape involved at customs as well.\nHere, I brought these especially for you.\nTry one.\nOh, thanks.\nHmm.\nHmm.\nCreamy texture?\nVery smooth.\nUnique, aren't they?\nI bet you've never tasted anything like it.\nQuality is assured as I personally visit the factory to make sure no one's cutting corners with the ingredients.\nOnly the creme de la creme make it through inspection.\nYes, very interesting flavors.\nSlightly spicy.\nHmm, very unique.\nThat's for sure.\nExactly what are the ingredients?\nI have it on highest authority that this traditional secret recipe has been handed down in the Granger family for generations.\nI'm sure you can keep a secret.\nButtermilk, cacao beans, sugar,\nand haggis.\nHaggis?\nWhat's haggis?\nIt's a traditional Scottish delicacy.\nYou take sheep's liver, heart, and lung and stuff it inside the sheep's stomach.\nI'll get back to you.\nMr. Johnson?\nMr. Johnson!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0205-001",
+      "text": "EnglishPod.com.",
+      "startSec": 1.5,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0205-002",
+      "text": "I'm glad you could find time to meet with me, Mr. Johnson.",
+      "startSec": 9.62,
+      "endSec": 12.52
+    },
+    {
+      "id": "englishpod-dialogue-0205-003",
+      "text": "I can't think of a nicer environment for our meeting today.",
+      "startSec": 13.04,
+      "endSec": 16.1
+    },
+    {
+      "id": "englishpod-dialogue-0205-004",
+      "text": "The ambience here is lovely.",
+      "startSec": 16.18,
+      "endSec": 17.52
+    },
+    {
+      "id": "englishpod-dialogue-0205-005",
+      "text": "No problem.",
+      "startSec": 17.85,
+      "endSec": 18.91
+    },
+    {
+      "id": "englishpod-dialogue-0205-006",
+      "text": "If possible, I always combine business with pleasure.",
+      "startSec": 19.19,
+      "endSec": 22.13
+    },
+    {
+      "id": "englishpod-dialogue-0205-007",
+      "text": "Now let's hear more about these chocolates you're offering.",
+      "startSec": 22.51,
+      "endSec": 24.93
+    },
+    {
+      "id": "englishpod-dialogue-0205-008",
+      "text": "Well, as you know, I have recently become the sole distributor for Granger's Gourmet Bonbons here in the United States.",
+      "startSec": 25.37,
+      "endSec": 32.65
+    },
+    {
+      "id": "englishpod-dialogue-0205-009",
+      "text": "They're a new manufacturer and are looking to break into the luxury market.",
+      "startSec": 33.01,
+      "endSec": 37.17
+    },
+    {
+      "id": "englishpod-dialogue-0205-010",
+      "text": "Naturally, your restaurants sprang into my mind immediately.",
+      "startSec": 37.35,
+      "endSec": 40.29
+    },
+    {
+      "id": "englishpod-dialogue-0205-011",
+      "text": "I think your brand exemplifies many of the same traits as Granger's and serving these chocolates would really add to your reputation for providing elegant, luxurious, first-class dining.",
+      "startSec": 40.63,
+      "endSec": 52.31
+    },
+    {
+      "id": "englishpod-dialogue-0205-012",
+      "text": "Sounds interesting, gourmet chocolates.",
+      "startSec": 53.11,
+      "endSec": 55.77
+    },
+    {
+      "id": "englishpod-dialogue-0205-013",
+      "text": "Where are they produced, Belgium?",
+      "startSec": 56.55,
+      "endSec": 57.99
+    },
+    {
+      "id": "englishpod-dialogue-0205-014",
+      "text": "Actually, the factory is located in Scotland.",
+      "startSec": 58.49,
+      "endSec": 61.19
+    },
+    {
+      "id": "englishpod-dialogue-0205-015",
+      "text": "Really?",
+      "startSec": 61.65,
+      "endSec": 62.27
+    },
+    {
+      "id": "englishpod-dialogue-0205-016",
+      "text": "I didn't think they were known for their luxury chocolate production.",
+      "startSec": 62.63,
+      "endSec": 65.73
+    },
+    {
+      "id": "englishpod-dialogue-0205-017",
+      "text": "That's what makes this such a fantastic opportunity.",
+      "startSec": 66.03,
+      "endSec": 69.35
+    },
+    {
+      "id": "englishpod-dialogue-0205-018",
+      "text": "The government is 100% supportive of creating new export markets and has guaranteed a low tariff for all wholesale orders of over 1,000 units.",
+      "startSec": 69.77,
+      "endSec": 79.99
+    },
+    {
+      "id": "englishpod-dialogue-0205-019",
+      "text": "They've also reduced the red tape involved at customs as well.",
+      "startSec": 80.37,
+      "endSec": 83.55
+    },
+    {
+      "id": "englishpod-dialogue-0205-020",
+      "text": "Here, I brought these especially for you.",
+      "startSec": 83.83,
+      "endSec": 86.05
+    },
+    {
+      "id": "englishpod-dialogue-0205-021",
+      "text": "Try one.",
+      "startSec": 86.27,
+      "endSec": 86.83
+    },
+    {
+      "id": "englishpod-dialogue-0205-022",
+      "text": "Oh, thanks.",
+      "startSec": 87.15,
+      "endSec": 88.09
+    },
+    {
+      "id": "englishpod-dialogue-0205-023",
+      "text": "Hmm.",
+      "startSec": 88.89,
+      "endSec": 89.61
+    },
+    {
+      "id": "englishpod-dialogue-0205-024",
+      "text": "Hmm.",
+      "startSec": 89.99,
+      "endSec": 90.55
+    },
+    {
+      "id": "englishpod-dialogue-0205-025",
+      "text": "Creamy texture?",
+      "startSec": 91.13,
+      "endSec": 92.23
+    },
+    {
+      "id": "englishpod-dialogue-0205-026",
+      "text": "Very smooth.",
+      "startSec": 92.65,
+      "endSec": 93.79
+    },
+    {
+      "id": "englishpod-dialogue-0205-027",
+      "text": "Unique, aren't they?",
+      "startSec": 94.01,
+      "endSec": 95.25
+    },
+    {
+      "id": "englishpod-dialogue-0205-028",
+      "text": "I bet you've never tasted anything like it.",
+      "startSec": 95.35,
+      "endSec": 97.69
+    },
+    {
+      "id": "englishpod-dialogue-0205-029",
+      "text": "Quality is assured as I personally visit the factory to make sure no one's cutting corners with the ingredients.",
+      "startSec": 97.81,
+      "endSec": 103.15
+    },
+    {
+      "id": "englishpod-dialogue-0205-030",
+      "text": "Only the creme de la creme make it through inspection.",
+      "startSec": 103.55,
+      "endSec": 106.35
+    },
+    {
+      "id": "englishpod-dialogue-0205-031",
+      "text": "Yes, very interesting flavors.",
+      "startSec": 106.61,
+      "endSec": 108.59
+    },
+    {
+      "id": "englishpod-dialogue-0205-032",
+      "text": "Slightly spicy.",
+      "startSec": 108.95,
+      "endSec": 109.99
+    },
+    {
+      "id": "englishpod-dialogue-0205-033",
+      "text": "Hmm, very unique.",
+      "startSec": 110.64,
+      "endSec": 111.94
+    },
+    {
+      "id": "englishpod-dialogue-0205-034",
+      "text": "That's for sure.",
+      "startSec": 111.98,
+      "endSec": 112.72
+    },
+    {
+      "id": "englishpod-dialogue-0205-035",
+      "text": "Exactly what are the ingredients?",
+      "startSec": 112.92,
+      "endSec": 114.9
+    },
+    {
+      "id": "englishpod-dialogue-0205-036",
+      "text": "I have it on highest authority that this traditional secret recipe has been handed down in the Granger family for generations.",
+      "startSec": 115.26,
+      "endSec": 123.04
+    },
+    {
+      "id": "englishpod-dialogue-0205-037",
+      "text": "I'm sure you can keep a secret.",
+      "startSec": 123.52,
+      "endSec": 125.02
+    },
+    {
+      "id": "englishpod-dialogue-0205-038",
+      "text": "Buttermilk, cacao beans, sugar,",
+      "startSec": 126.64,
+      "endSec": 129.52
+    },
+    {
+      "id": "englishpod-dialogue-0205-039",
+      "text": "and haggis.",
+      "startSec": 130.18,
+      "endSec": 131.24
+    },
+    {
+      "id": "englishpod-dialogue-0205-040",
+      "text": "Haggis?",
+      "startSec": 132.5,
+      "endSec": 133.36
+    },
+    {
+      "id": "englishpod-dialogue-0205-041",
+      "text": "What's haggis?",
+      "startSec": 134.15,
+      "endSec": 135.03
+    },
+    {
+      "id": "englishpod-dialogue-0205-042",
+      "text": "It's a traditional Scottish delicacy.",
+      "startSec": 135.39,
+      "endSec": 137.91
+    },
+    {
+      "id": "englishpod-dialogue-0205-043",
+      "text": "You take sheep's liver, heart, and lung and stuff it inside the sheep's stomach.",
+      "startSec": 138.13,
+      "endSec": 142.79
+    },
+    {
+      "id": "englishpod-dialogue-0205-044",
+      "text": "I'll get back to you.",
+      "startSec": 147.42,
+      "endSec": 149.1
+    },
+    {
+      "id": "englishpod-dialogue-0205-045",
+      "text": "Mr. Johnson?",
+      "startSec": 149.1,
+      "endSec": 149.88
+    },
+    {
+      "id": "englishpod-dialogue-0205-046",
+      "text": "Mr. Johnson!",
+      "startSec": 150.12,
+      "endSec": 150.94
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

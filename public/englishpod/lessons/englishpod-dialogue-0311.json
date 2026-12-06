@@ -1,0 +1,101 @@
+{
+  "id": "englishpod-dialogue-0311",
+  "title": "EnglishPod 311 · Lesson 311",
+  "englishTitle": "Lesson 311",
+  "category": "beginner",
+  "lesson": 311,
+  "audioUrl": "/englishpod/englishpod-dialogue-0311.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 55.771,
+  "content": "EnglishPod.com Okay\neveryone shall we begin?\nSorry Maggie but we're missing a few people.\nCan we hang on a sec?\nWell I did say 11 o'clock sharp and it's now five past so...\nHi everyone I'm so sorry I'm late it's raining cats and dogs outside and I had to wait ages for a taxi.\nOkay James take a seat quickly please.\nRight the subject of the meeting is the importance\nHi guys, please excuse me, I was held up in traffic.\nRight, as I was saying the subject of the meeting is...\nHi Maggie, I'm terribly sorry, the traffic is murder out there.\nSit down, Bruno!\nOkay now, as you're aware, the topic for the meeting is the importance of being punctual.\nWho would like to start?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0311-001",
+      "text": "EnglishPod.com Okay",
+      "startSec": 0.7,
+      "endSec": 3.48
+    },
+    {
+      "id": "englishpod-dialogue-0311-002",
+      "text": "everyone shall we begin?",
+      "startSec": 6.04,
+      "endSec": 7.46
+    },
+    {
+      "id": "englishpod-dialogue-0311-003",
+      "text": "Sorry Maggie but we're missing a few people.",
+      "startSec": 7.58,
+      "endSec": 9.78
+    },
+    {
+      "id": "englishpod-dialogue-0311-004",
+      "text": "Can we hang on a sec?",
+      "startSec": 9.82,
+      "endSec": 10.76
+    },
+    {
+      "id": "englishpod-dialogue-0311-005",
+      "text": "Well I did say 11 o'clock sharp and it's now five past so...",
+      "startSec": 11.0,
+      "endSec": 16.36
+    },
+    {
+      "id": "englishpod-dialogue-0311-006",
+      "text": "Hi everyone I'm so sorry I'm late it's raining cats and dogs outside and I had to wait ages for a taxi.",
+      "startSec": 16.36,
+      "endSec": 23.22
+    },
+    {
+      "id": "englishpod-dialogue-0311-007",
+      "text": "Okay James take a seat quickly please.",
+      "startSec": 23.42,
+      "endSec": 25.9
+    },
+    {
+      "id": "englishpod-dialogue-0311-008",
+      "text": "Right the subject of the meeting is the importance",
+      "startSec": 26.22,
+      "endSec": 28.68
+    },
+    {
+      "id": "englishpod-dialogue-0311-009",
+      "text": "Hi guys, please excuse me, I was held up in traffic.",
+      "startSec": 29.21,
+      "endSec": 33.03
+    },
+    {
+      "id": "englishpod-dialogue-0311-010",
+      "text": "Right, as I was saying the subject of the meeting is...",
+      "startSec": 33.67,
+      "endSec": 37.69
+    },
+    {
+      "id": "englishpod-dialogue-0311-011",
+      "text": "Hi Maggie, I'm terribly sorry, the traffic is murder out there.",
+      "startSec": 37.69,
+      "endSec": 41.03
+    },
+    {
+      "id": "englishpod-dialogue-0311-012",
+      "text": "Sit down, Bruno!",
+      "startSec": 41.03,
+      "endSec": 41.83
+    },
+    {
+      "id": "englishpod-dialogue-0311-013",
+      "text": "Okay now, as you're aware, the topic for the meeting is the importance of being punctual.",
+      "startSec": 43.42,
+      "endSec": 49.7
+    },
+    {
+      "id": "englishpod-dialogue-0311-014",
+      "text": "Who would like to start?",
+      "startSec": 50.14,
+      "endSec": 51.38
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "englishpod-dialogue-0212",
+  "title": "EnglishPod 212 · Lesson 212",
+  "englishTitle": "Lesson 212",
+  "category": "beginner",
+  "lesson": 212,
+  "audioUrl": "/englishpod/englishpod-dialogue-0212.mp3",
+  "kind": "dg",
+  "pdfSha256": null,
+  "duration": 92.5,
+  "content": "EnglishPod.com\nLast will and testament of Luke Thompson\nI, Luke Thompson, residing in California Being of sound mind, do hereby declare this instrument to be my last will and testament I hereby revoke all previous wills and codicils I direct that the disposition of my remains be as follows I am to be\ncremated and taken to the summit of Mount Everest, where my ashes will forever remain at the ceiling of the earth.\nI give all the rest and residue of my estate to my spouse, Betty Thompson, should she survive me for sixty days?\nIf my spouse, Betty Thompson, does not survive me, I give all the rest and residue of my estate to English Pod.\nIf neither Betty Thompson nor English Pod survives me, I give all the rest and residue of my estate to my heirs as determined by the laws of the state of California relating to dissent and distribution.\nI appoint Robert Porter to act as the executor of this will, to serve without bond.\nShould Robert Porter be unable or unwilling to serve, then I appoint Jason Smalls to act as the executor of this will.\nI herewith affix my signature to this will on this the 23rd of May 2010, in the presence of the following witnesses who witnessed and subscribed this will at my request and in my presence.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0212-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.08,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0212-002",
+      "text": "Last will and testament of Luke Thompson",
+      "startSec": 5.5,
+      "endSec": 8.16
+    },
+    {
+      "id": "englishpod-dialogue-0212-003",
+      "text": "I, Luke Thompson, residing in California Being of sound mind, do hereby declare this instrument to be my last will and testament I hereby revoke all previous wills and codicils I direct that the disposition of my remains be as follows I am to be",
+      "startSec": 8.96,
+      "endSec": 26.3
+    },
+    {
+      "id": "englishpod-dialogue-0212-004",
+      "text": "cremated and taken to the summit of Mount Everest, where my ashes will forever remain at the ceiling of the earth.",
+      "startSec": 26.3,
+      "endSec": 32.34
+    },
+    {
+      "id": "englishpod-dialogue-0212-005",
+      "text": "I give all the rest and residue of my estate to my spouse, Betty Thompson, should she survive me for sixty days?",
+      "startSec": 33.0,
+      "endSec": 40.4
+    },
+    {
+      "id": "englishpod-dialogue-0212-006",
+      "text": "If my spouse, Betty Thompson, does not survive me, I give all the rest and residue of my estate to English Pod.",
+      "startSec": 41.34,
+      "endSec": 48.32
+    },
+    {
+      "id": "englishpod-dialogue-0212-007",
+      "text": "If neither Betty Thompson nor English Pod survives me, I give all the rest and residue of my estate to my heirs as determined by the laws of the state of California relating to dissent and distribution.",
+      "startSec": 48.9,
+      "endSec": 60.5
+    },
+    {
+      "id": "englishpod-dialogue-0212-008",
+      "text": "I appoint Robert Porter to act as the executor of this will, to serve without bond.",
+      "startSec": 61.2,
+      "endSec": 66.46
+    },
+    {
+      "id": "englishpod-dialogue-0212-009",
+      "text": "Should Robert Porter be unable or unwilling to serve, then I appoint Jason Smalls to act as the executor of this will.",
+      "startSec": 67.06,
+      "endSec": 74.04
+    },
+    {
+      "id": "englishpod-dialogue-0212-010",
+      "text": "I herewith affix my signature to this will on this the 23rd of May 2010, in the presence of the following witnesses who witnessed and subscribed this will at my request and in my presence.",
+      "startSec": 74.72,
+      "endSec": 87.18
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

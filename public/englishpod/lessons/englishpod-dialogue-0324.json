@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0324",
+  "title": "EnglishPod 324 · Global View - Thanksgiving Dinner",
+  "englishTitle": "Global View - Thanksgiving Dinner",
+  "category": "beginner",
+  "lesson": 324,
+  "audioUrl": "/englishpod/englishpod-dialogue-0324.mp3",
+  "kind": "dg",
+  "pdfSha256": "bee96ca4873039dcff70d2d86f5fc42d28cf27137c39f09a3b33a3573404e4c7",
+  "duration": 68.676,
+  "content": "EnglishPod.com So,\nwhat are you doing for Thanksgiving?\nNot much really.\nIt's more of an American tradition.\nSo back home we don't really celebrate it.\nIn fact, I'm not even sure of what exactly is being celebrated.\nWell, you know, it's a time to get together with all your family and be thankful for everything.\nYeah, but how did this holiday come to be?\nWell, the first settlers of Massachusetts arrived there because of religious persecution from England and King James.\nOnce in the New World, they befriended a native named Squanto who taught them how to harvest food from the area such as corn.\nAnd then what happened?\nWell, they had enough harvest for the next winter, and in celebration they decided to have a big feast with the natives, giving thanks to the land and everyone for their food, health, and new lives.\nInteresting.\nI am amazed how big and delicious Thanksgiving dinners are.\nCome to my house for Thanksgiving!\nWe're having turkey, pumpkin pie, mashed potatoes with gravy, and lots of stuffing.\nCount me in!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0324-001",
+      "text": "EnglishPod.com So,",
+      "startSec": 0.7,
+      "endSec": 3.52
+    },
+    {
+      "id": "englishpod-dialogue-0324-002",
+      "text": "what are you doing for Thanksgiving?",
+      "startSec": 9.6,
+      "endSec": 10.6
+    },
+    {
+      "id": "englishpod-dialogue-0324-003",
+      "text": "Not much really.",
+      "startSec": 11.22,
+      "endSec": 12.18
+    },
+    {
+      "id": "englishpod-dialogue-0324-004",
+      "text": "It's more of an American tradition.",
+      "startSec": 12.32,
+      "endSec": 13.8
+    },
+    {
+      "id": "englishpod-dialogue-0324-005",
+      "text": "So back home we don't really celebrate it.",
+      "startSec": 14.14,
+      "endSec": 16.03
+    },
+    {
+      "id": "englishpod-dialogue-0324-006",
+      "text": "In fact, I'm not even sure of what exactly is being celebrated.",
+      "startSec": 16.03,
+      "endSec": 19.56
+    },
+    {
+      "id": "englishpod-dialogue-0324-007",
+      "text": "Well, you know, it's a time to get together with all your family and be thankful for everything.",
+      "startSec": 19.8,
+      "endSec": 24.82
+    },
+    {
+      "id": "englishpod-dialogue-0324-008",
+      "text": "Yeah, but how did this holiday come to be?",
+      "startSec": 25.28,
+      "endSec": 28.14
+    },
+    {
+      "id": "englishpod-dialogue-0324-009",
+      "text": "Well, the first settlers of Massachusetts arrived there because of religious persecution from England and King James.",
+      "startSec": 28.5,
+      "endSec": 34.32
+    },
+    {
+      "id": "englishpod-dialogue-0324-010",
+      "text": "Once in the New World, they befriended a native named Squanto who taught them how to harvest food from the area such as corn.",
+      "startSec": 34.57,
+      "endSec": 39.81
+    },
+    {
+      "id": "englishpod-dialogue-0324-011",
+      "text": "And then what happened?",
+      "startSec": 40.01,
+      "endSec": 41.37
+    },
+    {
+      "id": "englishpod-dialogue-0324-012",
+      "text": "Well, they had enough harvest for the next winter, and in celebration they decided to have a big feast with the natives, giving thanks to the land and everyone for their food, health, and new lives.",
+      "startSec": 41.65,
+      "endSec": 50.59
+    },
+    {
+      "id": "englishpod-dialogue-0324-013",
+      "text": "Interesting.",
+      "startSec": 50.79,
+      "endSec": 51.39
+    },
+    {
+      "id": "englishpod-dialogue-0324-014",
+      "text": "I am amazed how big and delicious Thanksgiving dinners are.",
+      "startSec": 52.01,
+      "endSec": 55.47
+    },
+    {
+      "id": "englishpod-dialogue-0324-015",
+      "text": "Come to my house for Thanksgiving!",
+      "startSec": 55.71,
+      "endSec": 57.15
+    },
+    {
+      "id": "englishpod-dialogue-0324-016",
+      "text": "We're having turkey, pumpkin pie, mashed potatoes with gravy, and lots of stuffing.",
+      "startSec": 57.33,
+      "endSec": 61.61
+    },
+    {
+      "id": "englishpod-dialogue-0324-017",
+      "text": "Count me in!",
+      "startSec": 61.83,
+      "endSec": 62.83
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

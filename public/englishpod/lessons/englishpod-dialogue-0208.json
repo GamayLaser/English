@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0208",
+  "title": "EnglishPod 208 · Lesson 208",
+  "englishTitle": "Lesson 208",
+  "category": "beginner",
+  "lesson": 208,
+  "audioUrl": "/englishpod/englishpod-dialogue-0208.mp3",
+  "kind": "dg",
+  "pdfSha256": "1ce98b503f481e511e34f16a37ab9e976d011b99344509801b7c98f3691f028c",
+  "duration": 70.139,
+  "content": "Sorry to bother you sir, but I have some bad news.\nWhat is it?\nWell, the stock market just took a huge plunge and we've lost a lot of money.\nWhat do you mean?\nWhat happened?\nThere are many factors that weigh in, but Nasdaq is down 200 points.\nThe Dow Jones indicator also suffered.\nOur portfolio is worth half of what it was worth one week ago.\nHow is this possible?\nYou are supposed to be talking to our stockbrokers and making sure that our securities and investments are safe and making a profitable return.\nI know, sir.\nWe didn't expect a bull market to become a bear market all of a sudden.\nOn the other hand, you still have some high-yield trash bonds and government bonds that will give us enough liquidity to cut our losses and reinvest in emerging markets.\nWe could potentially make this tragedy work for us and make us think outside the box.\nDo what you have to do.\nOne other thing, don't tell the rest of the stockholders about this.\nIf they find out, it's the end of this company.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0208-001",
+      "text": "Sorry to bother you sir, but I have some bad news.",
+      "startSec": 6.09,
+      "endSec": 9.51
+    },
+    {
+      "id": "englishpod-dialogue-0208-002",
+      "text": "What is it?",
+      "startSec": 9.67,
+      "endSec": 10.83
+    },
+    {
+      "id": "englishpod-dialogue-0208-003",
+      "text": "Well, the stock market just took a huge plunge and we've lost a lot of money.",
+      "startSec": 11.29,
+      "endSec": 15.81
+    },
+    {
+      "id": "englishpod-dialogue-0208-004",
+      "text": "What do you mean?",
+      "startSec": 16.19,
+      "endSec": 17.27
+    },
+    {
+      "id": "englishpod-dialogue-0208-005",
+      "text": "What happened?",
+      "startSec": 17.49,
+      "endSec": 18.13
+    },
+    {
+      "id": "englishpod-dialogue-0208-006",
+      "text": "There are many factors that weigh in, but Nasdaq is down 200 points.",
+      "startSec": 18.81,
+      "endSec": 23.27
+    },
+    {
+      "id": "englishpod-dialogue-0208-007",
+      "text": "The Dow Jones indicator also suffered.",
+      "startSec": 23.51,
+      "endSec": 25.73
+    },
+    {
+      "id": "englishpod-dialogue-0208-008",
+      "text": "Our portfolio is worth half of what it was worth one week ago.",
+      "startSec": 26.17,
+      "endSec": 29.53
+    },
+    {
+      "id": "englishpod-dialogue-0208-009",
+      "text": "How is this possible?",
+      "startSec": 29.75,
+      "endSec": 30.99
+    },
+    {
+      "id": "englishpod-dialogue-0208-010",
+      "text": "You are supposed to be talking to our stockbrokers and making sure that our securities and investments are safe and making a profitable return.",
+      "startSec": 31.36,
+      "endSec": 38.76
+    },
+    {
+      "id": "englishpod-dialogue-0208-011",
+      "text": "I know, sir.",
+      "startSec": 39.08,
+      "endSec": 40.1
+    },
+    {
+      "id": "englishpod-dialogue-0208-012",
+      "text": "We didn't expect a bull market to become a bear market all of a sudden.",
+      "startSec": 40.32,
+      "endSec": 43.94
+    },
+    {
+      "id": "englishpod-dialogue-0208-013",
+      "text": "On the other hand, you still have some high-yield trash bonds and government bonds that will give us enough liquidity to cut our losses and reinvest in emerging markets.",
+      "startSec": 44.32,
+      "endSec": 52.94
+    },
+    {
+      "id": "englishpod-dialogue-0208-014",
+      "text": "We could potentially make this tragedy work for us and make us think outside the box.",
+      "startSec": 53.34,
+      "endSec": 57.8
+    },
+    {
+      "id": "englishpod-dialogue-0208-015",
+      "text": "Do what you have to do.",
+      "startSec": 58.42,
+      "endSec": 59.92
+    },
+    {
+      "id": "englishpod-dialogue-0208-016",
+      "text": "One other thing, don't tell the rest of the stockholders about this.",
+      "startSec": 60.11,
+      "endSec": 63.03
+    },
+    {
+      "id": "englishpod-dialogue-0208-017",
+      "text": "If they find out, it's the end of this company.",
+      "startSec": 63.27,
+      "endSec": 65.31
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

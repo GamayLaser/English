@@ -1,0 +1,293 @@
+{
+  "id": "englishpod-dialogue-0234",
+  "title": "EnglishPod 234 · Daily Life - Going to the Doctor",
+  "englishTitle": "Daily Life - Going to the Doctor",
+  "category": "beginner",
+  "lesson": 234,
+  "audioUrl": "/englishpod/englishpod-dialogue-0234.mp3",
+  "kind": "dg",
+  "pdfSha256": "40306949ea2d6e0427090932536d5d2cd8d8012d9c3896f5702652e0a40a08de",
+  "duration": 121.522,
+  "content": "EnglishPod.com Good\nafternoon Chloe, I'm Dr. Evans.\nWhat seems to be the problem?\nHi, Dr. Evans.\nThanks for seeing me on such short notice.\nWhen I woke up this morning, I had a really sore throat and a really bad cough.\nI think I'm coming down with the flu.\nAh, I see.\nYes, you do sound rather croaky.\nWell, let's have a look, shall we?\nCould you please open your mouth and say ah?\nAh...\nGood, yes.\nYour tonsils are a little swollen and red.\nHow are your ears?\nBlocked at all?\nA little, actually.\nMy sinuses are a little blocked up as well.\nI really feel terrible.\nOkay, Chloe, can you please breathe in and out slowly for me while I listen to your chest?\nWow,\nyou really are all bunged up.\nYou don't sound too good at all.\nOkay, I'm going to set you up with a bunch of antibiotics.\nYou will need to take these orange pills twice a day and these blue pills every evening.\nYou will also have to take this cough medicine three times a day after meals.\nFinally, I am giving you an inhaler to use every time you feel breathless, just to clear up your lungs.\nWhoa, so many drugs.\nUgh, I hate swallowing pills.\nAm I able to go to work?\nAbsolutely not.\nYou are highly contagious.\nYou don't want to infect the rest of your coworkers, do you?\nI recommend staying in bed for at least three days and drinking plenty of fluids so you don't get weak and dehydrated.\nYou can catch up on all the latest TV shows and movies.\nOkay.\nWould you mind writing me a doctor's note for work?\nOtherwise, they may think I'm faking it.\nSure, no problem.\nHere you are.\nNow, off home and away to bed.\nIf you have any questions, just give me a call.\nFeel better soon and take care.\nThanks Doc.\nBye.\nBye.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0234-001",
+      "text": "EnglishPod.com Good",
+      "startSec": 1.42,
+      "endSec": 3.5
+    },
+    {
+      "id": "englishpod-dialogue-0234-002",
+      "text": "afternoon Chloe, I'm Dr. Evans.",
+      "startSec": 6.99,
+      "endSec": 8.63
+    },
+    {
+      "id": "englishpod-dialogue-0234-003",
+      "text": "What seems to be the problem?",
+      "startSec": 8.79,
+      "endSec": 10.01
+    },
+    {
+      "id": "englishpod-dialogue-0234-004",
+      "text": "Hi, Dr. Evans.",
+      "startSec": 10.29,
+      "endSec": 11.53
+    },
+    {
+      "id": "englishpod-dialogue-0234-005",
+      "text": "Thanks for seeing me on such short notice.",
+      "startSec": 11.71,
+      "endSec": 14.09
+    },
+    {
+      "id": "englishpod-dialogue-0234-006",
+      "text": "When I woke up this morning, I had a really sore throat and a really bad cough.",
+      "startSec": 14.51,
+      "endSec": 19.45
+    },
+    {
+      "id": "englishpod-dialogue-0234-007",
+      "text": "I think I'm coming down with the flu.",
+      "startSec": 19.89,
+      "endSec": 22.49
+    },
+    {
+      "id": "englishpod-dialogue-0234-008",
+      "text": "Ah, I see.",
+      "startSec": 22.95,
+      "endSec": 23.89
+    },
+    {
+      "id": "englishpod-dialogue-0234-009",
+      "text": "Yes, you do sound rather croaky.",
+      "startSec": 24.31,
+      "endSec": 26.27
+    },
+    {
+      "id": "englishpod-dialogue-0234-010",
+      "text": "Well, let's have a look, shall we?",
+      "startSec": 26.47,
+      "endSec": 28.01
+    },
+    {
+      "id": "englishpod-dialogue-0234-011",
+      "text": "Could you please open your mouth and say ah?",
+      "startSec": 28.29,
+      "endSec": 30.37
+    },
+    {
+      "id": "englishpod-dialogue-0234-012",
+      "text": "Ah...",
+      "startSec": 32.04,
+      "endSec": 32.635
+    },
+    {
+      "id": "englishpod-dialogue-0234-013",
+      "text": "Good, yes.",
+      "startSec": 32.635,
+      "endSec": 33.51
+    },
+    {
+      "id": "englishpod-dialogue-0234-014",
+      "text": "Your tonsils are a little swollen and red.",
+      "startSec": 33.67,
+      "endSec": 35.59
+    },
+    {
+      "id": "englishpod-dialogue-0234-015",
+      "text": "How are your ears?",
+      "startSec": 36.15,
+      "endSec": 36.95
+    },
+    {
+      "id": "englishpod-dialogue-0234-016",
+      "text": "Blocked at all?",
+      "startSec": 37.15,
+      "endSec": 37.81
+    },
+    {
+      "id": "englishpod-dialogue-0234-017",
+      "text": "A little, actually.",
+      "startSec": 38.53,
+      "endSec": 39.85
+    },
+    {
+      "id": "englishpod-dialogue-0234-018",
+      "text": "My sinuses are a little blocked up as well.",
+      "startSec": 40.51,
+      "endSec": 43.15
+    },
+    {
+      "id": "englishpod-dialogue-0234-019",
+      "text": "I really feel terrible.",
+      "startSec": 43.63,
+      "endSec": 45.27
+    },
+    {
+      "id": "englishpod-dialogue-0234-020",
+      "text": "Okay, Chloe, can you please breathe in and out slowly for me while I listen to your chest?",
+      "startSec": 45.83,
+      "endSec": 50.21
+    },
+    {
+      "id": "englishpod-dialogue-0234-021",
+      "text": "Wow,",
+      "startSec": 51.8,
+      "endSec": 52.38
+    },
+    {
+      "id": "englishpod-dialogue-0234-022",
+      "text": "you really are all bunged up.",
+      "startSec": 53.69,
+      "endSec": 55.11
+    },
+    {
+      "id": "englishpod-dialogue-0234-023",
+      "text": "You don't sound too good at all.",
+      "startSec": 55.35,
+      "endSec": 56.79
+    },
+    {
+      "id": "englishpod-dialogue-0234-024",
+      "text": "Okay, I'm going to set you up with a bunch of antibiotics.",
+      "startSec": 57.01,
+      "endSec": 59.79
+    },
+    {
+      "id": "englishpod-dialogue-0234-025",
+      "text": "You will need to take these orange pills twice a day and these blue pills every evening.",
+      "startSec": 60.28,
+      "endSec": 64.72
+    },
+    {
+      "id": "englishpod-dialogue-0234-026",
+      "text": "You will also have to take this cough medicine three times a day after meals.",
+      "startSec": 65.02,
+      "endSec": 68.82
+    },
+    {
+      "id": "englishpod-dialogue-0234-027",
+      "text": "Finally, I am giving you an inhaler to use every time you feel breathless, just to clear up your lungs.",
+      "startSec": 69.26,
+      "endSec": 74.82
+    },
+    {
+      "id": "englishpod-dialogue-0234-028",
+      "text": "Whoa, so many drugs.",
+      "startSec": 75.32,
+      "endSec": 77.34
+    },
+    {
+      "id": "englishpod-dialogue-0234-029",
+      "text": "Ugh, I hate swallowing pills.",
+      "startSec": 77.92,
+      "endSec": 80.2
+    },
+    {
+      "id": "englishpod-dialogue-0234-030",
+      "text": "Am I able to go to work?",
+      "startSec": 80.58,
+      "endSec": 81.96
+    },
+    {
+      "id": "englishpod-dialogue-0234-031",
+      "text": "Absolutely not.",
+      "startSec": 82.3,
+      "endSec": 83.4
+    },
+    {
+      "id": "englishpod-dialogue-0234-032",
+      "text": "You are highly contagious.",
+      "startSec": 83.52,
+      "endSec": 84.74
+    },
+    {
+      "id": "englishpod-dialogue-0234-033",
+      "text": "You don't want to infect the rest of your coworkers, do you?",
+      "startSec": 85.28,
+      "endSec": 87.92
+    },
+    {
+      "id": "englishpod-dialogue-0234-034",
+      "text": "I recommend staying in bed for at least three days and drinking plenty of fluids so you don't get weak and dehydrated.",
+      "startSec": 88.19,
+      "endSec": 94.09
+    },
+    {
+      "id": "englishpod-dialogue-0234-035",
+      "text": "You can catch up on all the latest TV shows and movies.",
+      "startSec": 94.49,
+      "endSec": 96.87
+    },
+    {
+      "id": "englishpod-dialogue-0234-036",
+      "text": "Okay.",
+      "startSec": 97.23,
+      "endSec": 97.69
+    },
+    {
+      "id": "englishpod-dialogue-0234-037",
+      "text": "Would you mind writing me a doctor's note for work?",
+      "startSec": 97.89,
+      "endSec": 100.61
+    },
+    {
+      "id": "englishpod-dialogue-0234-038",
+      "text": "Otherwise, they may think I'm faking it.",
+      "startSec": 101.11,
+      "endSec": 103.75
+    },
+    {
+      "id": "englishpod-dialogue-0234-039",
+      "text": "Sure, no problem.",
+      "startSec": 104.91,
+      "endSec": 106.23
+    },
+    {
+      "id": "englishpod-dialogue-0234-040",
+      "text": "Here you are.",
+      "startSec": 106.57,
+      "endSec": 107.29
+    },
+    {
+      "id": "englishpod-dialogue-0234-041",
+      "text": "Now, off home and away to bed.",
+      "startSec": 107.55,
+      "endSec": 109.47
+    },
+    {
+      "id": "englishpod-dialogue-0234-042",
+      "text": "If you have any questions, just give me a call.",
+      "startSec": 109.83,
+      "endSec": 111.97
+    },
+    {
+      "id": "englishpod-dialogue-0234-043",
+      "text": "Feel better soon and take care.",
+      "startSec": 112.15,
+      "endSec": 113.71
+    },
+    {
+      "id": "englishpod-dialogue-0234-044",
+      "text": "Thanks Doc.",
+      "startSec": 114.11,
+      "endSec": 115.07
+    },
+    {
+      "id": "englishpod-dialogue-0234-045",
+      "text": "Bye.",
+      "startSec": 115.51,
+      "endSec": 115.99
+    },
+    {
+      "id": "englishpod-dialogue-0234-046",
+      "text": "Bye.",
+      "startSec": 116.17,
+      "endSec": 116.65
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

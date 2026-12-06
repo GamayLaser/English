@@ -1,0 +1,107 @@
+{
+  "id": "englishpod-dialogue-0299",
+  "title": "EnglishPod 299 · Daily Life - Returning A Product",
+  "englishTitle": "Daily Life - Returning A Product",
+  "category": "beginner",
+  "lesson": 299,
+  "audioUrl": "/englishpod/englishpod-dialogue-0299.mp3",
+  "kind": "dg",
+  "pdfSha256": "fb81a4e6bd7fbc6816b7f2e7dc1fdd3b4e30b78e8d01fea2784e7f34f9c7f165",
+  "duration": 53.891,
+  "content": "EnglishPod.com Hi,\nI would like to return this TV.\nSure, do you have a receipt?\nYeah, here you go.\nActually, I also want to return this keyboard.\nOkay.\nMay I ask what the reason for returning these products is?\nThe TV flickers a lot when I am watching a movie, and at times the image is not very clear.\nI see.\nAnd what about the keyboard?\nI spilled some coffee on it and now it won't work.\nI'm sorry ma'am, but we can only exchange or refund defective products.\nWe cannot take responsibility for misuse or damages.\nFine.\nI don't know why they make these things so delicate anyways.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0299-001",
+      "text": "EnglishPod.com Hi,",
+      "startSec": 0.7,
+      "endSec": 3.26
+    },
+    {
+      "id": "englishpod-dialogue-0299-002",
+      "text": "I would like to return this TV.",
+      "startSec": 7.54,
+      "endSec": 9.3
+    },
+    {
+      "id": "englishpod-dialogue-0299-003",
+      "text": "Sure, do you have a receipt?",
+      "startSec": 9.96,
+      "endSec": 11.68
+    },
+    {
+      "id": "englishpod-dialogue-0299-004",
+      "text": "Yeah, here you go.",
+      "startSec": 12.04,
+      "endSec": 13.18
+    },
+    {
+      "id": "englishpod-dialogue-0299-005",
+      "text": "Actually, I also want to return this keyboard.",
+      "startSec": 14.2,
+      "endSec": 17.14
+    },
+    {
+      "id": "englishpod-dialogue-0299-006",
+      "text": "Okay.",
+      "startSec": 17.78,
+      "endSec": 18.24
+    },
+    {
+      "id": "englishpod-dialogue-0299-007",
+      "text": "May I ask what the reason for returning these products is?",
+      "startSec": 18.68,
+      "endSec": 22.1
+    },
+    {
+      "id": "englishpod-dialogue-0299-008",
+      "text": "The TV flickers a lot when I am watching a movie, and at times the image is not very clear.",
+      "startSec": 22.58,
+      "endSec": 28.54
+    },
+    {
+      "id": "englishpod-dialogue-0299-009",
+      "text": "I see.",
+      "startSec": 28.9,
+      "endSec": 29.56
+    },
+    {
+      "id": "englishpod-dialogue-0299-010",
+      "text": "And what about the keyboard?",
+      "startSec": 29.78,
+      "endSec": 31.3
+    },
+    {
+      "id": "englishpod-dialogue-0299-011",
+      "text": "I spilled some coffee on it and now it won't work.",
+      "startSec": 31.54,
+      "endSec": 36.06
+    },
+    {
+      "id": "englishpod-dialogue-0299-012",
+      "text": "I'm sorry ma'am, but we can only exchange or refund defective products.",
+      "startSec": 36.42,
+      "endSec": 40.82
+    },
+    {
+      "id": "englishpod-dialogue-0299-013",
+      "text": "We cannot take responsibility for misuse or damages.",
+      "startSec": 41.0,
+      "endSec": 44.26
+    },
+    {
+      "id": "englishpod-dialogue-0299-014",
+      "text": "Fine.",
+      "startSec": 44.66,
+      "endSec": 45.16
+    },
+    {
+      "id": "englishpod-dialogue-0299-015",
+      "text": "I don't know why they make these things so delicate anyways.",
+      "startSec": 45.68,
+      "endSec": 48.74
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

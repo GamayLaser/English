@@ -1,0 +1,167 @@
+{
+  "id": "englishpod-dialogue-0321",
+  "title": "EnglishPod 321 · Global View - Thai Food",
+  "englishTitle": "Global View - Thai Food",
+  "category": "beginner",
+  "lesson": 321,
+  "audioUrl": "/englishpod/englishpod-dialogue-0321.mp3",
+  "kind": "dg",
+  "pdfSha256": "f579c5683a3d8f9709ba99119f363527b02159f4bf16606edf4896f1986ce5ba",
+  "duration": 86.648,
+  "content": "EnglishPod.com\nWhat did you cook?\nWell, as you know, I was in Thailand last month and I took a cooking class.\nSo I prepared some of my favorite dishes.\nGreat idea.\nAs long as I don't get food poisoning.\nSo what is on the menu tonight?\nOkay, for starters, we have Tom Yum Soup.\nIt's a bit spicy but really good.\nThis is delicious.\nThe ginger and lemongrass really give it a nice taste.\nNow, this next dish is one of the most famous.\nForeigners call it papaya salad, but the proper name is thomsam.\nIt is a spicy salad made from a mix of fresh vegetables, including shredded unripened papaya and tomato.\nThis is delicious.\nThe combination of sour and spicy is really interesting.\nI could have this every day.\nOkay, now for the last and best dish in my opinion.\nThis is called Pad Thai.\nIt's stir-fried noodles with eggs, fish sauce, tamarind juice, red chili pepper, plus bean sprouts, shrimp and tofu, garnished with crushed peanuts and coriander.\nIt's practically Thailand's national dish.\nWow, this is great.\nI never knew Thai food was so creative and delicious.\nWant some more?\nI'm stuffed.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0321-001",
+      "text": "EnglishPod.com",
+      "startSec": 0.7,
+      "endSec": 2.54
+    },
+    {
+      "id": "englishpod-dialogue-0321-002",
+      "text": "What did you cook?",
+      "startSec": 4.82,
+      "endSec": 6.54
+    },
+    {
+      "id": "englishpod-dialogue-0321-003",
+      "text": "Well, as you know, I was in Thailand last month and I took a cooking class.",
+      "startSec": 6.8,
+      "endSec": 11.1
+    },
+    {
+      "id": "englishpod-dialogue-0321-004",
+      "text": "So I prepared some of my favorite dishes.",
+      "startSec": 11.48,
+      "endSec": 13.76
+    },
+    {
+      "id": "englishpod-dialogue-0321-005",
+      "text": "Great idea.",
+      "startSec": 14.26,
+      "endSec": 15.04
+    },
+    {
+      "id": "englishpod-dialogue-0321-006",
+      "text": "As long as I don't get food poisoning.",
+      "startSec": 15.36,
+      "endSec": 17.14
+    },
+    {
+      "id": "englishpod-dialogue-0321-007",
+      "text": "So what is on the menu tonight?",
+      "startSec": 17.48,
+      "endSec": 19.26
+    },
+    {
+      "id": "englishpod-dialogue-0321-008",
+      "text": "Okay, for starters, we have Tom Yum Soup.",
+      "startSec": 19.76,
+      "endSec": 22.24
+    },
+    {
+      "id": "englishpod-dialogue-0321-009",
+      "text": "It's a bit spicy but really good.",
+      "startSec": 22.6,
+      "endSec": 24.82
+    },
+    {
+      "id": "englishpod-dialogue-0321-010",
+      "text": "This is delicious.",
+      "startSec": 25.14,
+      "endSec": 26.18
+    },
+    {
+      "id": "englishpod-dialogue-0321-011",
+      "text": "The ginger and lemongrass really give it a nice taste.",
+      "startSec": 26.58,
+      "endSec": 29.42
+    },
+    {
+      "id": "englishpod-dialogue-0321-012",
+      "text": "Now, this next dish is one of the most famous.",
+      "startSec": 29.58,
+      "endSec": 32.86
+    },
+    {
+      "id": "englishpod-dialogue-0321-013",
+      "text": "Foreigners call it papaya salad, but the proper name is thomsam.",
+      "startSec": 33.34,
+      "endSec": 37.44
+    },
+    {
+      "id": "englishpod-dialogue-0321-014",
+      "text": "It is a spicy salad made from a mix of fresh vegetables, including shredded unripened papaya and tomato.",
+      "startSec": 38.0,
+      "endSec": 45.88
+    },
+    {
+      "id": "englishpod-dialogue-0321-015",
+      "text": "This is delicious.",
+      "startSec": 46.2,
+      "endSec": 47.34
+    },
+    {
+      "id": "englishpod-dialogue-0321-016",
+      "text": "The combination of sour and spicy is really interesting.",
+      "startSec": 47.64,
+      "endSec": 50.62
+    },
+    {
+      "id": "englishpod-dialogue-0321-017",
+      "text": "I could have this every day.",
+      "startSec": 50.94,
+      "endSec": 52.38
+    },
+    {
+      "id": "englishpod-dialogue-0321-018",
+      "text": "Okay, now for the last and best dish in my opinion.",
+      "startSec": 52.68,
+      "endSec": 57.02
+    },
+    {
+      "id": "englishpod-dialogue-0321-019",
+      "text": "This is called Pad Thai.",
+      "startSec": 57.34,
+      "endSec": 59.18
+    },
+    {
+      "id": "englishpod-dialogue-0321-020",
+      "text": "It's stir-fried noodles with eggs, fish sauce, tamarind juice, red chili pepper, plus bean sprouts, shrimp and tofu, garnished with crushed peanuts and coriander.",
+      "startSec": 59.66,
+      "endSec": 72.12
+    },
+    {
+      "id": "englishpod-dialogue-0321-021",
+      "text": "It's practically Thailand's national dish.",
+      "startSec": 72.64,
+      "endSec": 74.92
+    },
+    {
+      "id": "englishpod-dialogue-0321-022",
+      "text": "Wow, this is great.",
+      "startSec": 75.24,
+      "endSec": 76.54
+    },
+    {
+      "id": "englishpod-dialogue-0321-023",
+      "text": "I never knew Thai food was so creative and delicious.",
+      "startSec": 76.6,
+      "endSec": 79.2
+    },
+    {
+      "id": "englishpod-dialogue-0321-024",
+      "text": "Want some more?",
+      "startSec": 79.52,
+      "endSec": 80.3
+    },
+    {
+      "id": "englishpod-dialogue-0321-025",
+      "text": "I'm stuffed.",
+      "startSec": 80.44,
+      "endSec": 81.26
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

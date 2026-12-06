@@ -1,0 +1,143 @@
+{
+  "id": "englishpod-dialogue-0339",
+  "title": "EnglishPod 339 · Parent Teacher Conference",
+  "englishTitle": "Parent Teacher Conference",
+  "category": "beginner",
+  "lesson": 339,
+  "audioUrl": "/englishpod/englishpod-dialogue-0339.mp3",
+  "kind": "dg",
+  "pdfSha256": "1239a8bb54b49509113aa6d05e050ade6ad4f9fef562a4d495ddc8a634000489",
+  "duration": 69.225,
+  "content": "EnglishPod.com Thank\nyou for coming tonight Mr. Weber.\nAs a teacher it's great seeing the kids parents assist our parent teacher conference night.\nOf course!\nI am very interested to know how my child is doing and also get some insight from you as to how he can improve.\nWell, Alan is a great student.\nHe's a hard worker and very well behaved.\nHowever, he does struggle a bit with math.\nI guess he gets that from me.\nI never did well in math when I was a kid.\nWhat can I do at home to compliment what he is learning in the classroom?\nWell, it's important that you sit with him and review his homework assignments and help him with math.\nI would also recommend he stay after school twice a week for tutoring sessions.\nIt will really help a lot.\nThanks a lot.\nI will definitely do that.\nIs there anything else?\nUm, yes.\nHere's a notice from our financial department.\nSeems your child's tuition is overdue.\nOh, yes, I...",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0339-001",
+      "text": "EnglishPod.com Thank",
+      "startSec": 0.7,
+      "endSec": 3.52
+    },
+    {
+      "id": "englishpod-dialogue-0339-002",
+      "text": "you for coming tonight Mr. Weber.",
+      "startSec": 7.59,
+      "endSec": 9.21
+    },
+    {
+      "id": "englishpod-dialogue-0339-003",
+      "text": "As a teacher it's great seeing the kids parents assist our parent teacher conference night.",
+      "startSec": 9.47,
+      "endSec": 13.81
+    },
+    {
+      "id": "englishpod-dialogue-0339-004",
+      "text": "Of course!",
+      "startSec": 14.09,
+      "endSec": 14.75
+    },
+    {
+      "id": "englishpod-dialogue-0339-005",
+      "text": "I am very interested to know how my child is doing and also get some insight from you as to how he can improve.",
+      "startSec": 15.15,
+      "endSec": 21.53
+    },
+    {
+      "id": "englishpod-dialogue-0339-006",
+      "text": "Well, Alan is a great student.",
+      "startSec": 21.89,
+      "endSec": 23.99
+    },
+    {
+      "id": "englishpod-dialogue-0339-007",
+      "text": "He's a hard worker and very well behaved.",
+      "startSec": 24.45,
+      "endSec": 26.73
+    },
+    {
+      "id": "englishpod-dialogue-0339-008",
+      "text": "However, he does struggle a bit with math.",
+      "startSec": 26.95,
+      "endSec": 29.57
+    },
+    {
+      "id": "englishpod-dialogue-0339-009",
+      "text": "I guess he gets that from me.",
+      "startSec": 29.97,
+      "endSec": 32.01
+    },
+    {
+      "id": "englishpod-dialogue-0339-010",
+      "text": "I never did well in math when I was a kid.",
+      "startSec": 32.21,
+      "endSec": 34.67
+    },
+    {
+      "id": "englishpod-dialogue-0339-011",
+      "text": "What can I do at home to compliment what he is learning in the classroom?",
+      "startSec": 35.21,
+      "endSec": 38.75
+    },
+    {
+      "id": "englishpod-dialogue-0339-012",
+      "text": "Well, it's important that you sit with him and review his homework assignments and help him with math.",
+      "startSec": 39.41,
+      "endSec": 44.47
+    },
+    {
+      "id": "englishpod-dialogue-0339-013",
+      "text": "I would also recommend he stay after school twice a week for tutoring sessions.",
+      "startSec": 44.85,
+      "endSec": 48.53
+    },
+    {
+      "id": "englishpod-dialogue-0339-014",
+      "text": "It will really help a lot.",
+      "startSec": 48.95,
+      "endSec": 50.37
+    },
+    {
+      "id": "englishpod-dialogue-0339-015",
+      "text": "Thanks a lot.",
+      "startSec": 50.61,
+      "endSec": 51.95
+    },
+    {
+      "id": "englishpod-dialogue-0339-016",
+      "text": "I will definitely do that.",
+      "startSec": 52.23,
+      "endSec": 53.95
+    },
+    {
+      "id": "englishpod-dialogue-0339-017",
+      "text": "Is there anything else?",
+      "startSec": 54.37,
+      "endSec": 55.53
+    },
+    {
+      "id": "englishpod-dialogue-0339-018",
+      "text": "Um, yes.",
+      "startSec": 56.11,
+      "endSec": 57.53
+    },
+    {
+      "id": "englishpod-dialogue-0339-019",
+      "text": "Here's a notice from our financial department.",
+      "startSec": 58.23,
+      "endSec": 60.33
+    },
+    {
+      "id": "englishpod-dialogue-0339-020",
+      "text": "Seems your child's tuition is overdue.",
+      "startSec": 60.35,
+      "endSec": 62.59
+    },
+    {
+      "id": "englishpod-dialogue-0339-021",
+      "text": "Oh, yes, I...",
+      "startSec": 62.65,
+      "endSec": 64.31
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

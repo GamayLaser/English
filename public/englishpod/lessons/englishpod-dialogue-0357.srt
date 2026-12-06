@@ -1,0 +1,43 @@
+1
+00:00:01,460 --> 00:00:03,560
+EnglishPod.com Bruno
+
+2
+00:00:07,530 --> 00:00:09,150
+Obistro, how may I help you?
+
+3
+00:00:09,450 --> 00:00:10,050
+Yes, hello.
+
+4
+00:00:11,620 --> 00:00:13,720
+Certainly sir, for which day and time please?
+
+5
+00:00:14,120 --> 00:00:15,460
+Tonight at seven.
+
+6
+00:00:15,720 --> 00:00:18,640
+I'm sorry sir, but we are fully booked tonight until eight.
+
+7
+00:00:18,860 --> 00:00:20,880
+In that case, eight o'clock is fine.
+
+8
+00:00:21,300 --> 00:00:23,240
+Very well, and how many people will attend tonight?
+
+9
+00:00:23,540 --> 00:00:24,200
+Four people.
+
+10
+00:00:24,500 --> 00:00:27,620
+Lastly may I please know what name I should make the reservation under?
+
+11
+00:00:27,720 --> 00:00:28,080
+Mark.

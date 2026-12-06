@@ -1,0 +1,143 @@
+{
+  "id": "englishpod-dialogue-0300",
+  "title": "EnglishPod 300 · Daily Life - Online Dating",
+  "englishTitle": "Daily Life - Online Dating",
+  "category": "beginner",
+  "lesson": 300,
+  "audioUrl": "/englishpod/englishpod-dialogue-0300.mp3",
+  "kind": "dg",
+  "pdfSha256": "431a5d6c49a875ae8f2c3d08e427ab30590ed306e0b8ac987925875bc7255d70",
+  "duration": 61.623,
+  "content": "EnglishPod.com.\nDo you want to hang out tomorrow?\nOh, I can't.\nI have a date.\nReally?\nWow, with who?\nThis girl I've been chatting with for the past couple of months.\nShe's really cool and she's driving over here this weekend.\nWait a minute.\nYou mean you met her online?\nYeah.\nI signed up for a website called Match.com and it's great.\nYou fill in all your details and preferences, like if you are a smoker.\nOr if you have any pets, then you find people that have similar characteristics and you can email them or chat.\nThat's kind of weird.\nWhat if she's a psycho or something like that?\nIt's the same as meeting people anywhere and dating them.\nI'm just tired of going to bars or being set up for dates by my friends.\nI think this is a really cool alternative, especially if you are a bit shy.\nI guess it does seem logical.\nI'll have to check it out.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0300-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0300-002",
+      "text": "Do you want to hang out tomorrow?",
+      "startSec": 6.2,
+      "endSec": 7.8
+    },
+    {
+      "id": "englishpod-dialogue-0300-003",
+      "text": "Oh, I can't.",
+      "startSec": 8.32,
+      "endSec": 9.86
+    },
+    {
+      "id": "englishpod-dialogue-0300-004",
+      "text": "I have a date.",
+      "startSec": 9.86,
+      "endSec": 10.7
+    },
+    {
+      "id": "englishpod-dialogue-0300-005",
+      "text": "Really?",
+      "startSec": 11.1,
+      "endSec": 11.78
+    },
+    {
+      "id": "englishpod-dialogue-0300-006",
+      "text": "Wow, with who?",
+      "startSec": 12.2,
+      "endSec": 13.54
+    },
+    {
+      "id": "englishpod-dialogue-0300-007",
+      "text": "This girl I've been chatting with for the past couple of months.",
+      "startSec": 13.96,
+      "endSec": 16.88
+    },
+    {
+      "id": "englishpod-dialogue-0300-008",
+      "text": "She's really cool and she's driving over here this weekend.",
+      "startSec": 17.0,
+      "endSec": 19.62
+    },
+    {
+      "id": "englishpod-dialogue-0300-009",
+      "text": "Wait a minute.",
+      "startSec": 19.9,
+      "endSec": 20.7
+    },
+    {
+      "id": "englishpod-dialogue-0300-010",
+      "text": "You mean you met her online?",
+      "startSec": 21.32,
+      "endSec": 23.46
+    },
+    {
+      "id": "englishpod-dialogue-0300-011",
+      "text": "Yeah.",
+      "startSec": 24.16,
+      "endSec": 24.74
+    },
+    {
+      "id": "englishpod-dialogue-0300-012",
+      "text": "I signed up for a website called Match.com and it's great.",
+      "startSec": 25.16,
+      "endSec": 28.28
+    },
+    {
+      "id": "englishpod-dialogue-0300-013",
+      "text": "You fill in all your details and preferences, like if you are a smoker.",
+      "startSec": 28.74,
+      "endSec": 32.54
+    },
+    {
+      "id": "englishpod-dialogue-0300-014",
+      "text": "Or if you have any pets, then you find people that have similar characteristics and you can email them or chat.",
+      "startSec": 32.76,
+      "endSec": 38.2
+    },
+    {
+      "id": "englishpod-dialogue-0300-015",
+      "text": "That's kind of weird.",
+      "startSec": 38.52,
+      "endSec": 39.98
+    },
+    {
+      "id": "englishpod-dialogue-0300-016",
+      "text": "What if she's a psycho or something like that?",
+      "startSec": 40.4,
+      "endSec": 42.94
+    },
+    {
+      "id": "englishpod-dialogue-0300-017",
+      "text": "It's the same as meeting people anywhere and dating them.",
+      "startSec": 43.32,
+      "endSec": 45.9
+    },
+    {
+      "id": "englishpod-dialogue-0300-018",
+      "text": "I'm just tired of going to bars or being set up for dates by my friends.",
+      "startSec": 46.08,
+      "endSec": 49.5
+    },
+    {
+      "id": "englishpod-dialogue-0300-019",
+      "text": "I think this is a really cool alternative, especially if you are a bit shy.",
+      "startSec": 49.84,
+      "endSec": 52.98
+    },
+    {
+      "id": "englishpod-dialogue-0300-020",
+      "text": "I guess it does seem logical.",
+      "startSec": 53.38,
+      "endSec": 55.3
+    },
+    {
+      "id": "englishpod-dialogue-0300-021",
+      "text": "I'll have to check it out.",
+      "startSec": 55.66,
+      "endSec": 56.78
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

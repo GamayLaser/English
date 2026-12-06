@@ -1,0 +1,89 @@
+{
+  "id": "englishpod-dialogue-0362",
+  "title": "EnglishPod 362 · What Mood Are Y ou In?",
+  "englishTitle": "What Mood Are Y ou In?",
+  "category": "beginner",
+  "lesson": 362,
+  "audioUrl": "/englishpod/englishpod-dialogue-0362.mp3",
+  "kind": "dg",
+  "pdfSha256": "1d32780b706d9b483e308ba3941b33f39a0b9af998251e09ec00aacb256ed8eb",
+  "duration": 40.777,
+  "content": "EnglishPod.com Are\nyou okay?\nYou seem a bit anxious.\nYeah, I'm okay.\nI've been having a lot of mood swings lately.\nI think it has to do with the pills my doctor prescribed that are causing chaos on my hormones.\nSo you mean you feel ecstatic one minute and then blew the next?\nYeah, it's weird.\nFor example, just this morning I was feeling detached and lonely.\nEven though there was really no reason to feel that way.\nWell, maybe your mood will swing positively and you will feel confident, brave and hopeful.\nI hope you're right.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0362-001",
+      "text": "EnglishPod.com Are",
+      "startSec": 1.46,
+      "endSec": 3.48
+    },
+    {
+      "id": "englishpod-dialogue-0362-002",
+      "text": "you okay?",
+      "startSec": 7.0,
+      "endSec": 7.58
+    },
+    {
+      "id": "englishpod-dialogue-0362-003",
+      "text": "You seem a bit anxious.",
+      "startSec": 7.92,
+      "endSec": 9.04
+    },
+    {
+      "id": "englishpod-dialogue-0362-004",
+      "text": "Yeah, I'm okay.",
+      "startSec": 9.62,
+      "endSec": 10.62
+    },
+    {
+      "id": "englishpod-dialogue-0362-005",
+      "text": "I've been having a lot of mood swings lately.",
+      "startSec": 10.86,
+      "endSec": 12.8
+    },
+    {
+      "id": "englishpod-dialogue-0362-006",
+      "text": "I think it has to do with the pills my doctor prescribed that are causing chaos on my hormones.",
+      "startSec": 13.2,
+      "endSec": 17.4
+    },
+    {
+      "id": "englishpod-dialogue-0362-007",
+      "text": "So you mean you feel ecstatic one minute and then blew the next?",
+      "startSec": 17.94,
+      "endSec": 21.48
+    },
+    {
+      "id": "englishpod-dialogue-0362-008",
+      "text": "Yeah, it's weird.",
+      "startSec": 21.66,
+      "endSec": 22.58
+    },
+    {
+      "id": "englishpod-dialogue-0362-009",
+      "text": "For example, just this morning I was feeling detached and lonely.",
+      "startSec": 23.08,
+      "endSec": 26.2
+    },
+    {
+      "id": "englishpod-dialogue-0362-010",
+      "text": "Even though there was really no reason to feel that way.",
+      "startSec": 26.6,
+      "endSec": 29.0
+    },
+    {
+      "id": "englishpod-dialogue-0362-011",
+      "text": "Well, maybe your mood will swing positively and you will feel confident, brave and hopeful.",
+      "startSec": 29.22,
+      "endSec": 34.26
+    },
+    {
+      "id": "englishpod-dialogue-0362-012",
+      "text": "I hope you're right.",
+      "startSec": 34.52,
+      "endSec": 35.4
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

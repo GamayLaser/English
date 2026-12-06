@@ -1,0 +1,197 @@
+{
+  "id": "englishpod-dialogue-0318",
+  "title": "EnglishPod 318 · Global View - Allergies",
+  "englishTitle": "Global View - Allergies",
+  "category": "beginner",
+  "lesson": 318,
+  "audioUrl": "/englishpod/englishpod-dialogue-0318.mp3",
+  "kind": "dg",
+  "pdfSha256": "c0317511c0aae89f4fe2f7d7597c4b0f9e74e35606d243c2a86b772d946d06ad",
+  "duration": 80.614,
+  "content": "EnglishPod.com\nOh, I feel terrible.\nI keep sneezing and my eyes are all watery.\nWhat's wrong with me?\nWow, you're not dying, are you?\nLooks like you have a cold.\nYou should take some medicine.\nI don't think it's a cold.\nI feel fine if I move a few feet away from my desk.\nMaybe we should put you into quarantine.\nJokes aside, I think you might have an allergy.\nAn allergy?\nI never thought about that.\nI don't think I'm allergic to pollen though, and I'm desensitized to bee stings after being stung so many times.\nHmm.\nOw!\nWhy did you chuck that peanut at me?\nJust checking if you're allergic to peanuts, I guess not.\nNot funny.\nI could have gone to anaphylactic shock.\nOkay, my bad.\nHow about dust?\nThis office is full of it.\nYes, the whole office is dusty, yet I only feel affected near our desks.\nYou brought your cat into the office?\nYes, Mr. Snuffles birthday today.\nI didn't want him to be alone on his special day.\nAh, put it away!\nI guess we found the problem.\nYou're allergic to cats.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0318-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.44,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0318-002",
+      "text": "Oh, I feel terrible.",
+      "startSec": 5.74,
+      "endSec": 7.74
+    },
+    {
+      "id": "englishpod-dialogue-0318-003",
+      "text": "I keep sneezing and my eyes are all watery.",
+      "startSec": 8.0,
+      "endSec": 10.76
+    },
+    {
+      "id": "englishpod-dialogue-0318-004",
+      "text": "What's wrong with me?",
+      "startSec": 10.98,
+      "endSec": 12.3
+    },
+    {
+      "id": "englishpod-dialogue-0318-005",
+      "text": "Wow, you're not dying, are you?",
+      "startSec": 12.86,
+      "endSec": 14.66
+    },
+    {
+      "id": "englishpod-dialogue-0318-006",
+      "text": "Looks like you have a cold.",
+      "startSec": 14.92,
+      "endSec": 15.94
+    },
+    {
+      "id": "englishpod-dialogue-0318-007",
+      "text": "You should take some medicine.",
+      "startSec": 16.02,
+      "endSec": 16.84
+    },
+    {
+      "id": "englishpod-dialogue-0318-008",
+      "text": "I don't think it's a cold.",
+      "startSec": 17.34,
+      "endSec": 18.98
+    },
+    {
+      "id": "englishpod-dialogue-0318-009",
+      "text": "I feel fine if I move a few feet away from my desk.",
+      "startSec": 19.12,
+      "endSec": 22.44
+    },
+    {
+      "id": "englishpod-dialogue-0318-010",
+      "text": "Maybe we should put you into quarantine.",
+      "startSec": 22.78,
+      "endSec": 24.24
+    },
+    {
+      "id": "englishpod-dialogue-0318-011",
+      "text": "Jokes aside, I think you might have an allergy.",
+      "startSec": 25.34,
+      "endSec": 27.88
+    },
+    {
+      "id": "englishpod-dialogue-0318-012",
+      "text": "An allergy?",
+      "startSec": 28.4,
+      "endSec": 29.5
+    },
+    {
+      "id": "englishpod-dialogue-0318-013",
+      "text": "I never thought about that.",
+      "startSec": 29.88,
+      "endSec": 31.46
+    },
+    {
+      "id": "englishpod-dialogue-0318-014",
+      "text": "I don't think I'm allergic to pollen though, and I'm desensitized to bee stings after being stung so many times.",
+      "startSec": 31.66,
+      "endSec": 37.58
+    },
+    {
+      "id": "englishpod-dialogue-0318-015",
+      "text": "Hmm.",
+      "startSec": 38.12,
+      "endSec": 38.62
+    },
+    {
+      "id": "englishpod-dialogue-0318-016",
+      "text": "Ow!",
+      "startSec": 39.6,
+      "endSec": 40.2
+    },
+    {
+      "id": "englishpod-dialogue-0318-017",
+      "text": "Why did you chuck that peanut at me?",
+      "startSec": 40.72,
+      "endSec": 42.78
+    },
+    {
+      "id": "englishpod-dialogue-0318-018",
+      "text": "Just checking if you're allergic to peanuts, I guess not.",
+      "startSec": 43.48,
+      "endSec": 45.94
+    },
+    {
+      "id": "englishpod-dialogue-0318-019",
+      "text": "Not funny.",
+      "startSec": 46.34,
+      "endSec": 47.3
+    },
+    {
+      "id": "englishpod-dialogue-0318-020",
+      "text": "I could have gone to anaphylactic shock.",
+      "startSec": 47.66,
+      "endSec": 49.7
+    },
+    {
+      "id": "englishpod-dialogue-0318-021",
+      "text": "Okay, my bad.",
+      "startSec": 50.16,
+      "endSec": 51.18
+    },
+    {
+      "id": "englishpod-dialogue-0318-022",
+      "text": "How about dust?",
+      "startSec": 51.52,
+      "endSec": 52.18
+    },
+    {
+      "id": "englishpod-dialogue-0318-023",
+      "text": "This office is full of it.",
+      "startSec": 52.32,
+      "endSec": 53.4
+    },
+    {
+      "id": "englishpod-dialogue-0318-024",
+      "text": "Yes, the whole office is dusty, yet I only feel affected near our desks.",
+      "startSec": 53.84,
+      "endSec": 58.8
+    },
+    {
+      "id": "englishpod-dialogue-0318-025",
+      "text": "You brought your cat into the office?",
+      "startSec": 61.72,
+      "endSec": 63.88
+    },
+    {
+      "id": "englishpod-dialogue-0318-026",
+      "text": "Yes, Mr. Snuffles birthday today.",
+      "startSec": 64.76,
+      "endSec": 66.5
+    },
+    {
+      "id": "englishpod-dialogue-0318-027",
+      "text": "I didn't want him to be alone on his special day.",
+      "startSec": 66.9,
+      "endSec": 68.78
+    },
+    {
+      "id": "englishpod-dialogue-0318-028",
+      "text": "Ah, put it away!",
+      "startSec": 69.68,
+      "endSec": 71.1
+    },
+    {
+      "id": "englishpod-dialogue-0318-029",
+      "text": "I guess we found the problem.",
+      "startSec": 72.4,
+      "endSec": 73.9
+    },
+    {
+      "id": "englishpod-dialogue-0318-030",
+      "text": "You're allergic to cats.",
+      "startSec": 74.32,
+      "endSec": 75.5
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "englishpod-dialogue-0350",
+  "title": "EnglishPod 350 · Talking About Relatives",
+  "englishTitle": "Talking About Relatives",
+  "category": "beginner",
+  "lesson": 350,
+  "audioUrl": "/englishpod/englishpod-dialogue-0350.mp3",
+  "kind": "dg",
+  "pdfSha256": "3cffdb509ae928acd56dc1cdd7d05e103112c1f0859184b6aab8a9591133952b",
+  "duration": 37.198,
+  "content": "EnglishPod.com\nWhat are you doing this weekend?\nMy brother-in-law is having a small get together at his house and he invited me.\nIs it a family thing or just friends?\nA bit of both.\nSome cousins and some uncles will be there, but also some friends from the neighborhood.\nIs your great-uncle Rick going to be there?\nHe is really funny.\nYeah, he's going to be there with his stepson and his ex-wife.\nYou mean your sister?\nNo.\nNow, Rick is actually my great-uncle, so he's my grandmother's brother.\nYou lost me.\nI'll explain later.\nLet's go.\nI'll see you in a minute.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0350-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.5,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0350-002",
+      "text": "What are you doing this weekend?",
+      "startSec": 5.16,
+      "endSec": 6.7
+    },
+    {
+      "id": "englishpod-dialogue-0350-003",
+      "text": "My brother-in-law is having a small get together at his house and he invited me.",
+      "startSec": 6.98,
+      "endSec": 10.46
+    },
+    {
+      "id": "englishpod-dialogue-0350-004",
+      "text": "Is it a family thing or just friends?",
+      "startSec": 10.66,
+      "endSec": 12.7
+    },
+    {
+      "id": "englishpod-dialogue-0350-005",
+      "text": "A bit of both.",
+      "startSec": 13.04,
+      "endSec": 13.7
+    },
+    {
+      "id": "englishpod-dialogue-0350-006",
+      "text": "Some cousins and some uncles will be there, but also some friends from the neighborhood.",
+      "startSec": 14.18,
+      "endSec": 18.06
+    },
+    {
+      "id": "englishpod-dialogue-0350-007",
+      "text": "Is your great-uncle Rick going to be there?",
+      "startSec": 18.74,
+      "endSec": 20.52
+    },
+    {
+      "id": "englishpod-dialogue-0350-008",
+      "text": "He is really funny.",
+      "startSec": 20.72,
+      "endSec": 21.74
+    },
+    {
+      "id": "englishpod-dialogue-0350-009",
+      "text": "Yeah, he's going to be there with his stepson and his ex-wife.",
+      "startSec": 22.12,
+      "endSec": 24.96
+    },
+    {
+      "id": "englishpod-dialogue-0350-010",
+      "text": "You mean your sister?",
+      "startSec": 25.34,
+      "endSec": 26.48
+    },
+    {
+      "id": "englishpod-dialogue-0350-011",
+      "text": "No.",
+      "startSec": 26.86,
+      "endSec": 27.18
+    },
+    {
+      "id": "englishpod-dialogue-0350-012",
+      "text": "Now, Rick is actually my great-uncle, so he's my grandmother's brother.",
+      "startSec": 27.18,
+      "endSec": 30.12
+    },
+    {
+      "id": "englishpod-dialogue-0350-013",
+      "text": "You lost me.",
+      "startSec": 30.76,
+      "endSec": 31.68
+    },
+    {
+      "id": "englishpod-dialogue-0350-014",
+      "text": "I'll explain later.",
+      "startSec": 31.98,
+      "endSec": 32.68
+    },
+    {
+      "id": "englishpod-dialogue-0350-015",
+      "text": "Let's go.",
+      "startSec": 32.82,
+      "endSec": 33.2
+    },
+    {
+      "id": "englishpod-dialogue-0350-016",
+      "text": "I'll see you in a minute.",
+      "startSec": 34.66,
+      "endSec": 36.4
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

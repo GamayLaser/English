@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0329",
+  "title": "EnglishPod 329 · Daily Life - Going To The Bakery",
+  "englishTitle": "Daily Life - Going To The Bakery",
+  "category": "beginner",
+  "lesson": 329,
+  "audioUrl": "/englishpod/englishpod-dialogue-0329.mp3",
+  "kind": "dg",
+  "pdfSha256": "f33256755adbc1b2bf2faec5cb8bbd509b0e000bb1a7bb08dc1dd16329cbe2b6",
+  "duration": 41.221,
+  "content": "EnglishPod.com.\nWelcome to Owls Bakery!\nWhat can I get you?\nHi, let me get a dozen croissants, four blueberry muffins, and a loaf of sourdough bread.\nSure.\nWould you like to have the loaf sliced?\nNo, that's okay.\nDo you have any whole wheat bread?\nOh, we're out at the moment.\nMay I suggest some rye bread?\nSure, that sounds good.\nDo you have any cakes?\nWe have various birthday cakes and also some ice cream cakes.\nI'll just take a cheesecake.\nWill that be all?\nYes.\nYour total is $43.20.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0329-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0329-002",
+      "text": "Welcome to Owls Bakery!",
+      "startSec": 6.34,
+      "endSec": 7.84
+    },
+    {
+      "id": "englishpod-dialogue-0329-003",
+      "text": "What can I get you?",
+      "startSec": 8.08,
+      "endSec": 9.02
+    },
+    {
+      "id": "englishpod-dialogue-0329-004",
+      "text": "Hi, let me get a dozen croissants, four blueberry muffins, and a loaf of sourdough bread.",
+      "startSec": 9.44,
+      "endSec": 14.2
+    },
+    {
+      "id": "englishpod-dialogue-0329-005",
+      "text": "Sure.",
+      "startSec": 14.32,
+      "endSec": 14.84
+    },
+    {
+      "id": "englishpod-dialogue-0329-006",
+      "text": "Would you like to have the loaf sliced?",
+      "startSec": 15.08,
+      "endSec": 16.66
+    },
+    {
+      "id": "englishpod-dialogue-0329-007",
+      "text": "No, that's okay.",
+      "startSec": 17.08,
+      "endSec": 18.14
+    },
+    {
+      "id": "englishpod-dialogue-0329-008",
+      "text": "Do you have any whole wheat bread?",
+      "startSec": 18.32,
+      "endSec": 19.54
+    },
+    {
+      "id": "englishpod-dialogue-0329-009",
+      "text": "Oh, we're out at the moment.",
+      "startSec": 19.74,
+      "endSec": 21.28
+    },
+    {
+      "id": "englishpod-dialogue-0329-010",
+      "text": "May I suggest some rye bread?",
+      "startSec": 21.74,
+      "endSec": 23.56
+    },
+    {
+      "id": "englishpod-dialogue-0329-011",
+      "text": "Sure, that sounds good.",
+      "startSec": 23.74,
+      "endSec": 24.82
+    },
+    {
+      "id": "englishpod-dialogue-0329-012",
+      "text": "Do you have any cakes?",
+      "startSec": 25.0,
+      "endSec": 25.84
+    },
+    {
+      "id": "englishpod-dialogue-0329-013",
+      "text": "We have various birthday cakes and also some ice cream cakes.",
+      "startSec": 26.16,
+      "endSec": 29.74
+    },
+    {
+      "id": "englishpod-dialogue-0329-014",
+      "text": "I'll just take a cheesecake.",
+      "startSec": 29.96,
+      "endSec": 31.04
+    },
+    {
+      "id": "englishpod-dialogue-0329-015",
+      "text": "Will that be all?",
+      "startSec": 31.46,
+      "endSec": 32.2
+    },
+    {
+      "id": "englishpod-dialogue-0329-016",
+      "text": "Yes.",
+      "startSec": 32.38,
+      "endSec": 32.82
+    },
+    {
+      "id": "englishpod-dialogue-0329-017",
+      "text": "Your total is $43.20.",
+      "startSec": 33.1,
+      "endSec": 35.44
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

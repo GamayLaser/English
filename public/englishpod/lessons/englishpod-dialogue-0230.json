@@ -1,0 +1,131 @@
+{
+  "id": "englishpod-dialogue-0230",
+  "title": "EnglishPod 230 · The Weekend - Gardening",
+  "englishTitle": "The Weekend - Gardening",
+  "category": "beginner",
+  "lesson": 230,
+  "audioUrl": "/englishpod/englishpod-dialogue-0230.mp3",
+  "kind": "dg",
+  "pdfSha256": "8d8b354534cc32af5539c544c8313693e917db4ff0f4da392d17f32c0dff96e9",
+  "duration": 52.193,
+  "content": "EnglishPod.com I've\ndecided to grow my own garden.\nWhat?\nYou don't know the first thing about gardening.\nOn the contrary, I've been reading a lot of books about the subject.\nOh yeah?\nTell me then, smarty pants.\nHow do you go about setting up your garden?\nWell, first I need to buy some things such as fertilizer, seeds and tools.\nWhat type of tools?\nYou know, the basics.\nA rake, shovel, spade, and a hoe.\nRight.\nWell, it seems like you have all your bases covered.\nWhat's next?\nI'll till the soil and then sow the seeds.\nI'll then add some fertilizer and voila!\nGardening all done!\nWell, good luck with your garden, especially considering we're in the dry season and it won't rain for the next three months.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0230-001",
+      "text": "EnglishPod.com I've",
+      "startSec": 1.38,
+      "endSec": 3.6
+    },
+    {
+      "id": "englishpod-dialogue-0230-002",
+      "text": "decided to grow my own garden.",
+      "startSec": 5.97,
+      "endSec": 7.57
+    },
+    {
+      "id": "englishpod-dialogue-0230-003",
+      "text": "What?",
+      "startSec": 7.77,
+      "endSec": 8.21
+    },
+    {
+      "id": "englishpod-dialogue-0230-004",
+      "text": "You don't know the first thing about gardening.",
+      "startSec": 8.83,
+      "endSec": 10.75
+    },
+    {
+      "id": "englishpod-dialogue-0230-005",
+      "text": "On the contrary, I've been reading a lot of books about the subject.",
+      "startSec": 11.05,
+      "endSec": 14.07
+    },
+    {
+      "id": "englishpod-dialogue-0230-006",
+      "text": "Oh yeah?",
+      "startSec": 14.61,
+      "endSec": 15.25
+    },
+    {
+      "id": "englishpod-dialogue-0230-007",
+      "text": "Tell me then, smarty pants.",
+      "startSec": 15.41,
+      "endSec": 16.81
+    },
+    {
+      "id": "englishpod-dialogue-0230-008",
+      "text": "How do you go about setting up your garden?",
+      "startSec": 17.25,
+      "endSec": 19.67
+    },
+    {
+      "id": "englishpod-dialogue-0230-009",
+      "text": "Well, first I need to buy some things such as fertilizer, seeds and tools.",
+      "startSec": 20.13,
+      "endSec": 24.07
+    },
+    {
+      "id": "englishpod-dialogue-0230-010",
+      "text": "What type of tools?",
+      "startSec": 24.32,
+      "endSec": 25.56
+    },
+    {
+      "id": "englishpod-dialogue-0230-011",
+      "text": "You know, the basics.",
+      "startSec": 25.86,
+      "endSec": 26.86
+    },
+    {
+      "id": "englishpod-dialogue-0230-012",
+      "text": "A rake, shovel, spade, and a hoe.",
+      "startSec": 27.08,
+      "endSec": 29.04
+    },
+    {
+      "id": "englishpod-dialogue-0230-013",
+      "text": "Right.",
+      "startSec": 29.14,
+      "endSec": 29.62
+    },
+    {
+      "id": "englishpod-dialogue-0230-014",
+      "text": "Well, it seems like you have all your bases covered.",
+      "startSec": 29.74,
+      "endSec": 32.3
+    },
+    {
+      "id": "englishpod-dialogue-0230-015",
+      "text": "What's next?",
+      "startSec": 32.56,
+      "endSec": 33.32
+    },
+    {
+      "id": "englishpod-dialogue-0230-016",
+      "text": "I'll till the soil and then sow the seeds.",
+      "startSec": 33.64,
+      "endSec": 35.82
+    },
+    {
+      "id": "englishpod-dialogue-0230-017",
+      "text": "I'll then add some fertilizer and voila!",
+      "startSec": 36.04,
+      "endSec": 38.02
+    },
+    {
+      "id": "englishpod-dialogue-0230-018",
+      "text": "Gardening all done!",
+      "startSec": 38.32,
+      "endSec": 39.5
+    },
+    {
+      "id": "englishpod-dialogue-0230-019",
+      "text": "Well, good luck with your garden, especially considering we're in the dry season and it won't rain for the next three months.",
+      "startSec": 39.92,
+      "endSec": 46.14
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

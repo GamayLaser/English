@@ -1,0 +1,113 @@
+{
+  "id": "englishpod-dialogue-0330",
+  "title": "EnglishPod 330 · Fortune Telling",
+  "englishTitle": "Fortune Telling",
+  "category": "beginner",
+  "lesson": 330,
+  "audioUrl": "/englishpod/englishpod-dialogue-0330.mp3",
+  "kind": "dg",
+  "pdfSha256": "083f9e2cf3430a0a8a3ce2496f54a73f50e0b97075261181404f0e12328adf18",
+  "duration": 65.437,
+  "content": "EnglishPod.com.\nLook at this newspaper article about this famous local medium.\nIt says that she is really gifted and so popular now that she's booked solid with appointments for the next 12 months.\nYou don't really believe in all that hocus pocus mumbo jumbo do you?\nWell I have had many friends that went to a psychic and got their palms read and most of the things the psychic told them came true.\nOf course it does.\nThey tell you general and obvious things like that you'll be successful or have a big house.\nI think most of the times they're just scam artists.\nWell, historically it's a practice that many cultures share.\nReading the tarot cards.\nIn the east they would even read tea leaves.\nI even heard that there are people that make you smoke a cigar and then read your ashes.\nAll superstitious nonsense!\nI would still like to go to one and see what he or she has to say just for kicks.\nGreat.\nI'll make an appointment.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0330-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0330-002",
+      "text": "Look at this newspaper article about this famous local medium.",
+      "startSec": 8.26,
+      "endSec": 11.5
+    },
+    {
+      "id": "englishpod-dialogue-0330-003",
+      "text": "It says that she is really gifted and so popular now that she's booked solid with appointments for the next 12 months.",
+      "startSec": 11.94,
+      "endSec": 18.3
+    },
+    {
+      "id": "englishpod-dialogue-0330-004",
+      "text": "You don't really believe in all that hocus pocus mumbo jumbo do you?",
+      "startSec": 18.82,
+      "endSec": 22.96
+    },
+    {
+      "id": "englishpod-dialogue-0330-005",
+      "text": "Well I have had many friends that went to a psychic and got their palms read and most of the things the psychic told them came true.",
+      "startSec": 23.18,
+      "endSec": 30.02
+    },
+    {
+      "id": "englishpod-dialogue-0330-006",
+      "text": "Of course it does.",
+      "startSec": 30.48,
+      "endSec": 31.82
+    },
+    {
+      "id": "englishpod-dialogue-0330-007",
+      "text": "They tell you general and obvious things like that you'll be successful or have a big house.",
+      "startSec": 32.14,
+      "endSec": 36.46
+    },
+    {
+      "id": "englishpod-dialogue-0330-008",
+      "text": "I think most of the times they're just scam artists.",
+      "startSec": 36.92,
+      "endSec": 39.2
+    },
+    {
+      "id": "englishpod-dialogue-0330-009",
+      "text": "Well, historically it's a practice that many cultures share.",
+      "startSec": 39.4,
+      "endSec": 42.68
+    },
+    {
+      "id": "englishpod-dialogue-0330-010",
+      "text": "Reading the tarot cards.",
+      "startSec": 43.22,
+      "endSec": 44.76
+    },
+    {
+      "id": "englishpod-dialogue-0330-011",
+      "text": "In the east they would even read tea leaves.",
+      "startSec": 45.0,
+      "endSec": 47.06
+    },
+    {
+      "id": "englishpod-dialogue-0330-012",
+      "text": "I even heard that there are people that make you smoke a cigar and then read your ashes.",
+      "startSec": 47.82,
+      "endSec": 52.0
+    },
+    {
+      "id": "englishpod-dialogue-0330-013",
+      "text": "All superstitious nonsense!",
+      "startSec": 52.42,
+      "endSec": 54.18
+    },
+    {
+      "id": "englishpod-dialogue-0330-014",
+      "text": "I would still like to go to one and see what he or she has to say just for kicks.",
+      "startSec": 54.7,
+      "endSec": 58.2
+    },
+    {
+      "id": "englishpod-dialogue-0330-015",
+      "text": "Great.",
+      "startSec": 58.54,
+      "endSec": 58.94
+    },
+    {
+      "id": "englishpod-dialogue-0330-016",
+      "text": "I'll make an appointment.",
+      "startSec": 59.18,
+      "endSec": 59.96
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

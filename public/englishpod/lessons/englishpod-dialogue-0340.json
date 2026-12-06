@@ -1,0 +1,125 @@
+{
+  "id": "englishpod-dialogue-0340",
+  "title": "EnglishPod 340 · Happy New Year!",
+  "englishTitle": "Happy New Year!",
+  "category": "beginner",
+  "lesson": 340,
+  "audioUrl": "/englishpod/englishpod-dialogue-0340.mp3",
+  "kind": "dg",
+  "pdfSha256": "7129217cd70793edf594e39bdf03f6a1faf520b66c7e04d61d771501edf08da7",
+  "duration": 53.133,
+  "content": "EnglishPod.com\nIt's almost midnight.\nWe're about to start a brand new year.\nI know, it's so exciting.\nA new year is always like a clean slate.\nA fresh start to accomplish any dreams, objectives and goals.\nDo you have a new year's resolution?\nI was thinking about it, but I'm never able to keep my new year's resolutions.\nLast year, for example, I joined a gym and only went twice.\nYeah, I know what you mean.\nThat's why this year I am keeping things more simple.\nMaybe like getting together with friends I haven't seen in a long time, or doing some volunteering work.\nThat seems reasonable.\nWe should get together and watch the ball drop in Times Square.\nSure.\nAs long as you don't try to kiss me at midnight.\nWell we can't break tradition.\nIt's bad luck!",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0340-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.42,
+      "endSec": 2.46
+    },
+    {
+      "id": "englishpod-dialogue-0340-002",
+      "text": "It's almost midnight.",
+      "startSec": 6.84,
+      "endSec": 8.0
+    },
+    {
+      "id": "englishpod-dialogue-0340-003",
+      "text": "We're about to start a brand new year.",
+      "startSec": 8.34,
+      "endSec": 10.36
+    },
+    {
+      "id": "englishpod-dialogue-0340-004",
+      "text": "I know, it's so exciting.",
+      "startSec": 10.68,
+      "endSec": 12.3
+    },
+    {
+      "id": "englishpod-dialogue-0340-005",
+      "text": "A new year is always like a clean slate.",
+      "startSec": 12.44,
+      "endSec": 14.2
+    },
+    {
+      "id": "englishpod-dialogue-0340-006",
+      "text": "A fresh start to accomplish any dreams, objectives and goals.",
+      "startSec": 14.78,
+      "endSec": 17.96
+    },
+    {
+      "id": "englishpod-dialogue-0340-007",
+      "text": "Do you have a new year's resolution?",
+      "startSec": 18.24,
+      "endSec": 19.92
+    },
+    {
+      "id": "englishpod-dialogue-0340-008",
+      "text": "I was thinking about it, but I'm never able to keep my new year's resolutions.",
+      "startSec": 20.54,
+      "endSec": 23.7
+    },
+    {
+      "id": "englishpod-dialogue-0340-009",
+      "text": "Last year, for example, I joined a gym and only went twice.",
+      "startSec": 24.16,
+      "endSec": 27.26
+    },
+    {
+      "id": "englishpod-dialogue-0340-010",
+      "text": "Yeah, I know what you mean.",
+      "startSec": 27.66,
+      "endSec": 29.32
+    },
+    {
+      "id": "englishpod-dialogue-0340-011",
+      "text": "That's why this year I am keeping things more simple.",
+      "startSec": 29.52,
+      "endSec": 32.56
+    },
+    {
+      "id": "englishpod-dialogue-0340-012",
+      "text": "Maybe like getting together with friends I haven't seen in a long time, or doing some volunteering work.",
+      "startSec": 32.94,
+      "endSec": 37.96
+    },
+    {
+      "id": "englishpod-dialogue-0340-013",
+      "text": "That seems reasonable.",
+      "startSec": 38.22,
+      "endSec": 39.14
+    },
+    {
+      "id": "englishpod-dialogue-0340-014",
+      "text": "We should get together and watch the ball drop in Times Square.",
+      "startSec": 39.46,
+      "endSec": 41.7
+    },
+    {
+      "id": "englishpod-dialogue-0340-015",
+      "text": "Sure.",
+      "startSec": 42.04,
+      "endSec": 42.48
+    },
+    {
+      "id": "englishpod-dialogue-0340-016",
+      "text": "As long as you don't try to kiss me at midnight.",
+      "startSec": 42.8,
+      "endSec": 45.36
+    },
+    {
+      "id": "englishpod-dialogue-0340-017",
+      "text": "Well we can't break tradition.",
+      "startSec": 45.82,
+      "endSec": 47.16
+    },
+    {
+      "id": "englishpod-dialogue-0340-018",
+      "text": "It's bad luck!",
+      "startSec": 47.42,
+      "endSec": 48.2
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

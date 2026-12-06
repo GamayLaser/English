@@ -1,0 +1,107 @@
+{
+  "id": "englishpod-dialogue-0356",
+  "title": "EnglishPod 356 · Coins and Money",
+  "englishTitle": "Coins and Money",
+  "category": "beginner",
+  "lesson": 356,
+  "audioUrl": "/englishpod/englishpod-dialogue-0356.mp3",
+  "kind": "dg",
+  "pdfSha256": "582fa96f170604472a5b4e13b33e613666c4751f4bc6d38f6d84a3a99302851e",
+  "duration": 40.229,
+  "content": "EnglishPod.com\nHelp me organize these coins.\nThat's a lot of money.\nWhat'd you do?\nBreak the piggy bank?\nYeah, I'm going to go to the bank and change it for bills, but first I have to separate them into little piles.\nOkay.\nI'll find all the quarters and dimes while you sort the nickels and pennies.\nGreat.\nThen we can add everything up and take it to the bank.\nI found some coins that are not from here.\nOh yeah, those are from my trip to London.\nI have like 90 pence, but it all won't add up to one pound.\nAre you sure the bank will change these coins for you?\nHopefully.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0356-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.6,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0356-002",
+      "text": "Help me organize these coins.",
+      "startSec": 6.6,
+      "endSec": 8.02
+    },
+    {
+      "id": "englishpod-dialogue-0356-003",
+      "text": "That's a lot of money.",
+      "startSec": 8.62,
+      "endSec": 9.48
+    },
+    {
+      "id": "englishpod-dialogue-0356-004",
+      "text": "What'd you do?",
+      "startSec": 9.92,
+      "endSec": 10.54
+    },
+    {
+      "id": "englishpod-dialogue-0356-005",
+      "text": "Break the piggy bank?",
+      "startSec": 10.72,
+      "endSec": 11.56
+    },
+    {
+      "id": "englishpod-dialogue-0356-006",
+      "text": "Yeah, I'm going to go to the bank and change it for bills, but first I have to separate them into little piles.",
+      "startSec": 11.94,
+      "endSec": 16.48
+    },
+    {
+      "id": "englishpod-dialogue-0356-007",
+      "text": "Okay.",
+      "startSec": 16.88,
+      "endSec": 17.28
+    },
+    {
+      "id": "englishpod-dialogue-0356-008",
+      "text": "I'll find all the quarters and dimes while you sort the nickels and pennies.",
+      "startSec": 17.82,
+      "endSec": 21.06
+    },
+    {
+      "id": "englishpod-dialogue-0356-009",
+      "text": "Great.",
+      "startSec": 21.34,
+      "endSec": 21.7
+    },
+    {
+      "id": "englishpod-dialogue-0356-010",
+      "text": "Then we can add everything up and take it to the bank.",
+      "startSec": 21.82,
+      "endSec": 24.12
+    },
+    {
+      "id": "englishpod-dialogue-0356-011",
+      "text": "I found some coins that are not from here.",
+      "startSec": 24.44,
+      "endSec": 26.44
+    },
+    {
+      "id": "englishpod-dialogue-0356-012",
+      "text": "Oh yeah, those are from my trip to London.",
+      "startSec": 26.64,
+      "endSec": 28.28
+    },
+    {
+      "id": "englishpod-dialogue-0356-013",
+      "text": "I have like 90 pence, but it all won't add up to one pound.",
+      "startSec": 28.28,
+      "endSec": 31.88
+    },
+    {
+      "id": "englishpod-dialogue-0356-014",
+      "text": "Are you sure the bank will change these coins for you?",
+      "startSec": 32.12,
+      "endSec": 34.6
+    },
+    {
+      "id": "englishpod-dialogue-0356-015",
+      "text": "Hopefully.",
+      "startSec": 34.74,
+      "endSec": 35.08
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

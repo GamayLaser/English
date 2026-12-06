@@ -1,0 +1,149 @@
+{
+  "id": "englishpod-dialogue-0216",
+  "title": "EnglishPod 216 · Lesson 216",
+  "englishTitle": "Lesson 216",
+  "category": "beginner",
+  "lesson": 216,
+  "audioUrl": "/englishpod/englishpod-dialogue-0216.mp3",
+  "kind": "dg",
+  "pdfSha256": "fb75657ea7d36b62dab160dd4b7a57894299e6af06bac3b49da58b092633c5c3",
+  "duration": 58.697,
+  "content": "EnglishPod.com Okay\ndarling, I got some pizzas, potato chips, hot dogs and lots of cheese!\nOh John, I thought we said we'd start eating right!\nRemember?\nOur new healthy lifestyle?\nThat's all junk food!\nHuh...\nRight, so what did you get?\nWell, healthy food, of course!\nI got some whole wheat bread, skimmed milk, fresh fish and organic carrots.\nOrganic?\nWhat's organic?\nDo we need organic carrots?\nThey were grown without using any chemicals that are harmful to our health.\nAnd yes, John, we need organic carrots.\nOh, so organic vegetables are the green option, right?\nYep, better for the environment and better for us.\nWait a minute,\nwhat's that?\nDonuts!\nAre they organic donuts, Kelly?\nBut I like donuts.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0216-001",
+      "text": "EnglishPod.com Okay",
+      "startSec": 1.24,
+      "endSec": 3.54
+    },
+    {
+      "id": "englishpod-dialogue-0216-002",
+      "text": "darling, I got some pizzas, potato chips, hot dogs and lots of cheese!",
+      "startSec": 5.94,
+      "endSec": 10.52
+    },
+    {
+      "id": "englishpod-dialogue-0216-003",
+      "text": "Oh John, I thought we said we'd start eating right!",
+      "startSec": 10.88,
+      "endSec": 13.6
+    },
+    {
+      "id": "englishpod-dialogue-0216-004",
+      "text": "Remember?",
+      "startSec": 13.8,
+      "endSec": 14.24
+    },
+    {
+      "id": "englishpod-dialogue-0216-005",
+      "text": "Our new healthy lifestyle?",
+      "startSec": 14.66,
+      "endSec": 15.98
+    },
+    {
+      "id": "englishpod-dialogue-0216-006",
+      "text": "That's all junk food!",
+      "startSec": 16.42,
+      "endSec": 17.66
+    },
+    {
+      "id": "englishpod-dialogue-0216-007",
+      "text": "Huh...",
+      "startSec": 18.82,
+      "endSec": 19.46
+    },
+    {
+      "id": "englishpod-dialogue-0216-008",
+      "text": "Right, so what did you get?",
+      "startSec": 19.46,
+      "endSec": 21.0
+    },
+    {
+      "id": "englishpod-dialogue-0216-009",
+      "text": "Well, healthy food, of course!",
+      "startSec": 21.28,
+      "endSec": 22.88
+    },
+    {
+      "id": "englishpod-dialogue-0216-010",
+      "text": "I got some whole wheat bread, skimmed milk, fresh fish and organic carrots.",
+      "startSec": 23.28,
+      "endSec": 28.0
+    },
+    {
+      "id": "englishpod-dialogue-0216-011",
+      "text": "Organic?",
+      "startSec": 28.06,
+      "endSec": 28.78
+    },
+    {
+      "id": "englishpod-dialogue-0216-012",
+      "text": "What's organic?",
+      "startSec": 28.92,
+      "endSec": 29.68
+    },
+    {
+      "id": "englishpod-dialogue-0216-013",
+      "text": "Do we need organic carrots?",
+      "startSec": 30.0,
+      "endSec": 31.7
+    },
+    {
+      "id": "englishpod-dialogue-0216-014",
+      "text": "They were grown without using any chemicals that are harmful to our health.",
+      "startSec": 31.98,
+      "endSec": 35.32
+    },
+    {
+      "id": "englishpod-dialogue-0216-015",
+      "text": "And yes, John, we need organic carrots.",
+      "startSec": 35.62,
+      "endSec": 38.06
+    },
+    {
+      "id": "englishpod-dialogue-0216-016",
+      "text": "Oh, so organic vegetables are the green option, right?",
+      "startSec": 38.54,
+      "endSec": 42.32
+    },
+    {
+      "id": "englishpod-dialogue-0216-017",
+      "text": "Yep, better for the environment and better for us.",
+      "startSec": 42.68,
+      "endSec": 45.22
+    },
+    {
+      "id": "englishpod-dialogue-0216-018",
+      "text": "Wait a minute,",
+      "startSec": 45.58,
+      "endSec": 46.56
+    },
+    {
+      "id": "englishpod-dialogue-0216-019",
+      "text": "what's that?",
+      "startSec": 47.14,
+      "endSec": 47.86
+    },
+    {
+      "id": "englishpod-dialogue-0216-020",
+      "text": "Donuts!",
+      "startSec": 48.6,
+      "endSec": 49.18
+    },
+    {
+      "id": "englishpod-dialogue-0216-021",
+      "text": "Are they organic donuts, Kelly?",
+      "startSec": 49.74,
+      "endSec": 51.72
+    },
+    {
+      "id": "englishpod-dialogue-0216-022",
+      "text": "But I like donuts.",
+      "startSec": 52.6,
+      "endSec": 53.94
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

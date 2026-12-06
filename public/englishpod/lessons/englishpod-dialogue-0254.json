@@ -1,0 +1,119 @@
+{
+  "id": "englishpod-dialogue-0254",
+  "title": "EnglishPod 254 · The Weekend - Making Breakfast",
+  "englishTitle": "The Weekend - Making Breakfast",
+  "category": "beginner",
+  "lesson": 254,
+  "audioUrl": "/englishpod/englishpod-dialogue-0254.mp3",
+  "kind": "dg",
+  "pdfSha256": "b112666bd824698f05b2f755ac31a79e2e4b482dd6a897fceeb9d846b6e95721",
+  "duration": 43.964,
+  "content": "EnglishPod.com\nSmells good!\nWhat's for breakfast?\nWell, since we're getting up so late, I decided to make a big breakfast.\nNice!\nBrunch!\nKind of.\nSo I made scrambled and soft-boiled eggs, some French toast, and buttermilk pancakes.\nWow, you really went all out.\nDid you make any coffee?\nYeah, just the way you like it.\nI also put out some cereal and muesli if you feel like having something more light.\nLooks good.\nI'll squeeze us some fresh orange juice.\nGet the jam and butter while you are in there.\nOh, and don't forget the syrup.\nAlrighty.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0254-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.32,
+      "endSec": 2.56
+    },
+    {
+      "id": "englishpod-dialogue-0254-002",
+      "text": "Smells good!",
+      "startSec": 5.18,
+      "endSec": 7.2
+    },
+    {
+      "id": "englishpod-dialogue-0254-003",
+      "text": "What's for breakfast?",
+      "startSec": 7.48,
+      "endSec": 8.58
+    },
+    {
+      "id": "englishpod-dialogue-0254-004",
+      "text": "Well, since we're getting up so late, I decided to make a big breakfast.",
+      "startSec": 9.12,
+      "endSec": 12.9
+    },
+    {
+      "id": "englishpod-dialogue-0254-005",
+      "text": "Nice!",
+      "startSec": 13.18,
+      "endSec": 13.86
+    },
+    {
+      "id": "englishpod-dialogue-0254-006",
+      "text": "Brunch!",
+      "startSec": 14.04,
+      "endSec": 14.7
+    },
+    {
+      "id": "englishpod-dialogue-0254-007",
+      "text": "Kind of.",
+      "startSec": 15.02,
+      "endSec": 15.86
+    },
+    {
+      "id": "englishpod-dialogue-0254-008",
+      "text": "So I made scrambled and soft-boiled eggs, some French toast, and buttermilk pancakes.",
+      "startSec": 16.1,
+      "endSec": 21.82
+    },
+    {
+      "id": "englishpod-dialogue-0254-009",
+      "text": "Wow, you really went all out.",
+      "startSec": 22.28,
+      "endSec": 24.1
+    },
+    {
+      "id": "englishpod-dialogue-0254-010",
+      "text": "Did you make any coffee?",
+      "startSec": 24.18,
+      "endSec": 25.18
+    },
+    {
+      "id": "englishpod-dialogue-0254-011",
+      "text": "Yeah, just the way you like it.",
+      "startSec": 25.54,
+      "endSec": 27.16
+    },
+    {
+      "id": "englishpod-dialogue-0254-012",
+      "text": "I also put out some cereal and muesli if you feel like having something more light.",
+      "startSec": 27.44,
+      "endSec": 31.38
+    },
+    {
+      "id": "englishpod-dialogue-0254-013",
+      "text": "Looks good.",
+      "startSec": 31.62,
+      "endSec": 32.6
+    },
+    {
+      "id": "englishpod-dialogue-0254-014",
+      "text": "I'll squeeze us some fresh orange juice.",
+      "startSec": 32.8,
+      "endSec": 34.54
+    },
+    {
+      "id": "englishpod-dialogue-0254-015",
+      "text": "Get the jam and butter while you are in there.",
+      "startSec": 34.88,
+      "endSec": 37.02
+    },
+    {
+      "id": "englishpod-dialogue-0254-016",
+      "text": "Oh, and don't forget the syrup.",
+      "startSec": 37.06,
+      "endSec": 38.68
+    },
+    {
+      "id": "englishpod-dialogue-0254-017",
+      "text": "Alrighty.",
+      "startSec": 39.32,
+      "endSec": 39.92
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

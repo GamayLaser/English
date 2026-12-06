@@ -1,0 +1,185 @@
+{
+  "id": "englishpod-dialogue-0203",
+  "title": "EnglishPod 203 · Lesson 203",
+  "englishTitle": "Lesson 203",
+  "category": "beginner",
+  "lesson": 203,
+  "audioUrl": "/englishpod/englishpod-dialogue-0203.mp3",
+  "kind": "dg",
+  "pdfSha256": "b0f5a0328daad1078ef89b381d0f21c78aeab46fc1d698bc79523f9ba5fb75d1",
+  "duration": 58.227,
+  "content": "EnglishPod.com Hello,\nthanks for calling 123 Tech Help.\nI'm Todd.\nHow can I help you?\nHello?\nCan you help me on my computer?\nOh man.\nIt's okay sir.\nCalm down.\nWhat happened?\nI turned on my laptop and it broke.\nI mean the monitor went black.\nOkay sir.\nIt sounds like you might have a virus.\nI don't feel sick.\nWell let me check.\nNope, nope.\nNo, your computer might have a virus.\nI mean, it has a bad program on it.\nMaybe that's why it crashed.\nI recommend that you run an antivirus program in order to safely remove any unwanted spyware or trojans.\nPhew.\nWait a minute.\nCrash?\nSpyware?\nTrojans?\nWhat?\nWhere?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0203-001",
+      "text": "EnglishPod.com Hello,",
+      "startSec": 1.26,
+      "endSec": 3.6
+    },
+    {
+      "id": "englishpod-dialogue-0203-002",
+      "text": "thanks for calling 123 Tech Help.",
+      "startSec": 5.94,
+      "endSec": 7.92
+    },
+    {
+      "id": "englishpod-dialogue-0203-003",
+      "text": "I'm Todd.",
+      "startSec": 8.04,
+      "endSec": 8.58
+    },
+    {
+      "id": "englishpod-dialogue-0203-004",
+      "text": "How can I help you?",
+      "startSec": 8.68,
+      "endSec": 9.48
+    },
+    {
+      "id": "englishpod-dialogue-0203-005",
+      "text": "Hello?",
+      "startSec": 9.82,
+      "endSec": 10.2
+    },
+    {
+      "id": "englishpod-dialogue-0203-006",
+      "text": "Can you help me on my computer?",
+      "startSec": 10.86,
+      "endSec": 12.9
+    },
+    {
+      "id": "englishpod-dialogue-0203-007",
+      "text": "Oh man.",
+      "startSec": 13.4,
+      "endSec": 14.08
+    },
+    {
+      "id": "englishpod-dialogue-0203-008",
+      "text": "It's okay sir.",
+      "startSec": 14.28,
+      "endSec": 15.14
+    },
+    {
+      "id": "englishpod-dialogue-0203-009",
+      "text": "Calm down.",
+      "startSec": 15.38,
+      "endSec": 16.04
+    },
+    {
+      "id": "englishpod-dialogue-0203-010",
+      "text": "What happened?",
+      "startSec": 16.18,
+      "endSec": 16.76
+    },
+    {
+      "id": "englishpod-dialogue-0203-011",
+      "text": "I turned on my laptop and it broke.",
+      "startSec": 17.12,
+      "endSec": 18.94
+    },
+    {
+      "id": "englishpod-dialogue-0203-012",
+      "text": "I mean the monitor went black.",
+      "startSec": 19.58,
+      "endSec": 21.12
+    },
+    {
+      "id": "englishpod-dialogue-0203-013",
+      "text": "Okay sir.",
+      "startSec": 21.48,
+      "endSec": 22.28
+    },
+    {
+      "id": "englishpod-dialogue-0203-014",
+      "text": "It sounds like you might have a virus.",
+      "startSec": 22.42,
+      "endSec": 24.28
+    },
+    {
+      "id": "englishpod-dialogue-0203-015",
+      "text": "I don't feel sick.",
+      "startSec": 24.76,
+      "endSec": 26.3
+    },
+    {
+      "id": "englishpod-dialogue-0203-016",
+      "text": "Well let me check.",
+      "startSec": 26.68,
+      "endSec": 27.56
+    },
+    {
+      "id": "englishpod-dialogue-0203-017",
+      "text": "Nope, nope.",
+      "startSec": 28.22,
+      "endSec": 29.06
+    },
+    {
+      "id": "englishpod-dialogue-0203-018",
+      "text": "No, your computer might have a virus.",
+      "startSec": 29.79,
+      "endSec": 33.07
+    },
+    {
+      "id": "englishpod-dialogue-0203-019",
+      "text": "I mean, it has a bad program on it.",
+      "startSec": 33.31,
+      "endSec": 36.03
+    },
+    {
+      "id": "englishpod-dialogue-0203-020",
+      "text": "Maybe that's why it crashed.",
+      "startSec": 36.19,
+      "endSec": 37.69
+    },
+    {
+      "id": "englishpod-dialogue-0203-021",
+      "text": "I recommend that you run an antivirus program in order to safely remove any unwanted spyware or trojans.",
+      "startSec": 38.13,
+      "endSec": 44.39
+    },
+    {
+      "id": "englishpod-dialogue-0203-022",
+      "text": "Phew.",
+      "startSec": 44.91,
+      "endSec": 45.39
+    },
+    {
+      "id": "englishpod-dialogue-0203-023",
+      "text": "Wait a minute.",
+      "startSec": 46.37,
+      "endSec": 47.09
+    },
+    {
+      "id": "englishpod-dialogue-0203-024",
+      "text": "Crash?",
+      "startSec": 47.55,
+      "endSec": 48.13
+    },
+    {
+      "id": "englishpod-dialogue-0203-025",
+      "text": "Spyware?",
+      "startSec": 48.79,
+      "endSec": 49.63
+    },
+    {
+      "id": "englishpod-dialogue-0203-026",
+      "text": "Trojans?",
+      "startSec": 49.95,
+      "endSec": 50.77
+    },
+    {
+      "id": "englishpod-dialogue-0203-027",
+      "text": "What?",
+      "startSec": 51.09,
+      "endSec": 51.59
+    },
+    {
+      "id": "englishpod-dialogue-0203-028",
+      "text": "Where?",
+      "startSec": 51.87,
+      "endSec": 52.37
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

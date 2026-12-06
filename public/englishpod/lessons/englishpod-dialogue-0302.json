@@ -1,0 +1,155 @@
+{
+  "id": "englishpod-dialogue-0302",
+  "title": "EnglishPod 302 · Global View - Phobias",
+  "englishTitle": "Global View - Phobias",
+  "category": "beginner",
+  "lesson": 302,
+  "audioUrl": "/englishpod/englishpod-dialogue-0302.mp3",
+  "kind": "dg",
+  "pdfSha256": "f5978b0015b56acfdc96cc6b25ae08507b8433623f76510b264a561c0cff05ca",
+  "duration": 74.057,
+  "content": "EnglishPod.com.\nAre you excited about your trip next month?\nYes and no.\nI can't wait to go to Europe but at the same time I'm terrified.\nWhy?\nWell I have Aerophobia.\nI have a chronic fear of flying.\nOh really?\nI have an uncle who is also terrified of flying.\nIt's not that bad though.\nI mean It is pretty scary to be up in this big machine flying through the air at 700 miles per hour.\nI actually have arachnophobia.\nYou're scared of spiders?\nI actually have two more phobias.\nAcrophobia and glossophobia.\nI guess that explains why you're afraid of flying, but public speaking is not that bad.\nAre you kidding?\nWhen I get on stage, my palms start to sweat.\nI get really nervous and I can hardly speak.\nWell...\nI must confess that I am a bit claustrophobic.\nI hate being in an elevator for more than five seconds.\nWe are such weirdos, right?",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0302-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0302-002",
+      "text": "Are you excited about your trip next month?",
+      "startSec": 6.03,
+      "endSec": 8.67
+    },
+    {
+      "id": "englishpod-dialogue-0302-003",
+      "text": "Yes and no.",
+      "startSec": 9.29,
+      "endSec": 10.83
+    },
+    {
+      "id": "englishpod-dialogue-0302-004",
+      "text": "I can't wait to go to Europe but at the same time I'm terrified.",
+      "startSec": 11.29,
+      "endSec": 15.03
+    },
+    {
+      "id": "englishpod-dialogue-0302-005",
+      "text": "Why?",
+      "startSec": 15.67,
+      "endSec": 16.31
+    },
+    {
+      "id": "englishpod-dialogue-0302-006",
+      "text": "Well I have Aerophobia.",
+      "startSec": 16.71,
+      "endSec": 18.55
+    },
+    {
+      "id": "englishpod-dialogue-0302-007",
+      "text": "I have a chronic fear of flying.",
+      "startSec": 19.13,
+      "endSec": 20.83
+    },
+    {
+      "id": "englishpod-dialogue-0302-008",
+      "text": "Oh really?",
+      "startSec": 21.25,
+      "endSec": 22.43
+    },
+    {
+      "id": "englishpod-dialogue-0302-009",
+      "text": "I have an uncle who is also terrified of flying.",
+      "startSec": 22.97,
+      "endSec": 26.43
+    },
+    {
+      "id": "englishpod-dialogue-0302-010",
+      "text": "It's not that bad though.",
+      "startSec": 26.93,
+      "endSec": 28.45
+    },
+    {
+      "id": "englishpod-dialogue-0302-011",
+      "text": "I mean It is pretty scary to be up in this big machine flying through the air at 700 miles per hour.",
+      "startSec": 28.53,
+      "endSec": 36.17
+    },
+    {
+      "id": "englishpod-dialogue-0302-012",
+      "text": "I actually have arachnophobia.",
+      "startSec": 36.92,
+      "endSec": 38.7
+    },
+    {
+      "id": "englishpod-dialogue-0302-013",
+      "text": "You're scared of spiders?",
+      "startSec": 39.22,
+      "endSec": 40.94
+    },
+    {
+      "id": "englishpod-dialogue-0302-014",
+      "text": "I actually have two more phobias.",
+      "startSec": 41.54,
+      "endSec": 43.2
+    },
+    {
+      "id": "englishpod-dialogue-0302-015",
+      "text": "Acrophobia and glossophobia.",
+      "startSec": 43.64,
+      "endSec": 45.34
+    },
+    {
+      "id": "englishpod-dialogue-0302-016",
+      "text": "I guess that explains why you're afraid of flying, but public speaking is not that bad.",
+      "startSec": 45.62,
+      "endSec": 51.02
+    },
+    {
+      "id": "englishpod-dialogue-0302-017",
+      "text": "Are you kidding?",
+      "startSec": 51.36,
+      "endSec": 52.3
+    },
+    {
+      "id": "englishpod-dialogue-0302-018",
+      "text": "When I get on stage, my palms start to sweat.",
+      "startSec": 52.84,
+      "endSec": 55.34
+    },
+    {
+      "id": "englishpod-dialogue-0302-019",
+      "text": "I get really nervous and I can hardly speak.",
+      "startSec": 55.68,
+      "endSec": 58.08
+    },
+    {
+      "id": "englishpod-dialogue-0302-020",
+      "text": "Well...",
+      "startSec": 58.74,
+      "endSec": 59.365
+    },
+    {
+      "id": "englishpod-dialogue-0302-021",
+      "text": "I must confess that I am a bit claustrophobic.",
+      "startSec": 59.365,
+      "endSec": 62.57
+    },
+    {
+      "id": "englishpod-dialogue-0302-022",
+      "text": "I hate being in an elevator for more than five seconds.",
+      "startSec": 62.75,
+      "endSec": 65.99
+    },
+    {
+      "id": "englishpod-dialogue-0302-023",
+      "text": "We are such weirdos, right?",
+      "startSec": 66.35,
+      "endSec": 68.65
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

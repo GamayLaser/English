@@ -1,0 +1,107 @@
+{
+  "id": "englishpod-dialogue-0220",
+  "title": "EnglishPod 220 · Lesson 220",
+  "englishTitle": "Lesson 220",
+  "category": "beginner",
+  "lesson": 220,
+  "audioUrl": "/englishpod/englishpod-dialogue-0220.mp3",
+  "kind": "dg",
+  "pdfSha256": "f507a2920a51181d5c53ab73b11a51e9c56abc4052c28cec6fb98dd2cfaa8dea",
+  "duration": 43.285,
+  "content": "EnglishPod.com How\nabout this floor lamp?\nFine, just get it.\nWe have been shopping for furniture for five hours.\nI'm so tired.\nWe still need to find an armoire and a dresser.\nFine.\nI'm going to go home and drop off this nice, thin coffee table and love seat while you look for the rest of the things.\nGreat.\nPick me up in about an hour because I think I'll also get a bean bag and a dining set.\nWhile you're at it, Can you pick up a nice recliner?\nI really want one so I can watch TV.\nRecliner?\nIn my beautifully decorated living room?\nI don't think so.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0220-001",
+      "text": "EnglishPod.com How",
+      "startSec": 1.48,
+      "endSec": 3.52
+    },
+    {
+      "id": "englishpod-dialogue-0220-002",
+      "text": "about this floor lamp?",
+      "startSec": 6.02,
+      "endSec": 7.1
+    },
+    {
+      "id": "englishpod-dialogue-0220-003",
+      "text": "Fine, just get it.",
+      "startSec": 7.48,
+      "endSec": 8.66
+    },
+    {
+      "id": "englishpod-dialogue-0220-004",
+      "text": "We have been shopping for furniture for five hours.",
+      "startSec": 8.72,
+      "endSec": 11.02
+    },
+    {
+      "id": "englishpod-dialogue-0220-005",
+      "text": "I'm so tired.",
+      "startSec": 11.06,
+      "endSec": 12.0
+    },
+    {
+      "id": "englishpod-dialogue-0220-006",
+      "text": "We still need to find an armoire and a dresser.",
+      "startSec": 12.3,
+      "endSec": 15.0
+    },
+    {
+      "id": "englishpod-dialogue-0220-007",
+      "text": "Fine.",
+      "startSec": 15.12,
+      "endSec": 15.66
+    },
+    {
+      "id": "englishpod-dialogue-0220-008",
+      "text": "I'm going to go home and drop off this nice, thin coffee table and love seat while you look for the rest of the things.",
+      "startSec": 15.92,
+      "endSec": 21.32
+    },
+    {
+      "id": "englishpod-dialogue-0220-009",
+      "text": "Great.",
+      "startSec": 21.6,
+      "endSec": 22.18
+    },
+    {
+      "id": "englishpod-dialogue-0220-010",
+      "text": "Pick me up in about an hour because I think I'll also get a bean bag and a dining set.",
+      "startSec": 22.84,
+      "endSec": 27.94
+    },
+    {
+      "id": "englishpod-dialogue-0220-011",
+      "text": "While you're at it, Can you pick up a nice recliner?",
+      "startSec": 28.5,
+      "endSec": 31.36
+    },
+    {
+      "id": "englishpod-dialogue-0220-012",
+      "text": "I really want one so I can watch TV.",
+      "startSec": 31.58,
+      "endSec": 33.5
+    },
+    {
+      "id": "englishpod-dialogue-0220-013",
+      "text": "Recliner?",
+      "startSec": 33.76,
+      "endSec": 34.44
+    },
+    {
+      "id": "englishpod-dialogue-0220-014",
+      "text": "In my beautifully decorated living room?",
+      "startSec": 35.19,
+      "endSec": 37.45
+    },
+    {
+      "id": "englishpod-dialogue-0220-015",
+      "text": "I don't think so.",
+      "startSec": 37.75,
+      "endSec": 38.89
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

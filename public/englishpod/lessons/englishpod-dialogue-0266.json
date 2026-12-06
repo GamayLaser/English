@@ -1,0 +1,161 @@
+{
+  "id": "englishpod-dialogue-0266",
+  "title": "EnglishPod 266 · Daily Life - Weather Report",
+  "englishTitle": "Daily Life - Weather Report",
+  "category": "beginner",
+  "lesson": 266,
+  "audioUrl": "/englishpod/englishpod-dialogue-0266.mp3",
+  "kind": "dg",
+  "pdfSha256": "57f16eadc94502ea631b2155fa92884b8bf4c0906fa0c7a92861d16237deef47",
+  "duration": 90.096,
+  "content": "EnglishPod.com.\nAnd those are today's top stories.\nNow let's go to John for the weather.\nJohn, what does the forecast look like for our weekend travelers?\nI'm afraid we're in for a rough weekend, Mary.\nThere's a storm system moving through the East Coast.\nIt will be drizzling all day today and there's a 60% chance of thunderstorms this evening.\nIt will be warm and humid all weekend.\nIn the Midwest expect strong winds and a low of around 40 degrees.\nThat's pretty chilly for the summer.\nWill it rain on Saturday?\nUnfortunately, yes.\nIt will be clearly Saturday morning, but there is a high chance of showers and thunderstorms later in the day.\nThere is a severe thunderstorm warning for some parts of the southeast.\nFolks in those areas might see some hail and flooding, especially in areas that have been experiencing record high rainfalls.\nThat certainly sounds like a dreary Saturday.\nIt gets better on Sunday though.\nThe storm systems move east and the skies will clear up at night.\nIt will still be rather cool with highs in the low 50s.\nThe West Coast will be experiencing some unusually chilly weather, but at least the sun will come out.\nI advise weekend travelers to be careful, especially while driving.\nBack to you, Mary.\nThanks, John, and there you have it.\nLooks like it's a weekend to stay at home.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0266-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.5
+    },
+    {
+      "id": "englishpod-dialogue-0266-002",
+      "text": "And those are today's top stories.",
+      "startSec": 7.23,
+      "endSec": 9.33
+    },
+    {
+      "id": "englishpod-dialogue-0266-003",
+      "text": "Now let's go to John for the weather.",
+      "startSec": 9.83,
+      "endSec": 11.39
+    },
+    {
+      "id": "englishpod-dialogue-0266-004",
+      "text": "John, what does the forecast look like for our weekend travelers?",
+      "startSec": 15.56,
+      "endSec": 18.68
+    },
+    {
+      "id": "englishpod-dialogue-0266-005",
+      "text": "I'm afraid we're in for a rough weekend, Mary.",
+      "startSec": 19.26,
+      "endSec": 21.94
+    },
+    {
+      "id": "englishpod-dialogue-0266-006",
+      "text": "There's a storm system moving through the East Coast.",
+      "startSec": 22.48,
+      "endSec": 24.94
+    },
+    {
+      "id": "englishpod-dialogue-0266-007",
+      "text": "It will be drizzling all day today and there's a 60% chance of thunderstorms this evening.",
+      "startSec": 25.34,
+      "endSec": 30.16
+    },
+    {
+      "id": "englishpod-dialogue-0266-008",
+      "text": "It will be warm and humid all weekend.",
+      "startSec": 30.54,
+      "endSec": 32.58
+    },
+    {
+      "id": "englishpod-dialogue-0266-009",
+      "text": "In the Midwest expect strong winds and a low of around 40 degrees.",
+      "startSec": 32.84,
+      "endSec": 36.84
+    },
+    {
+      "id": "englishpod-dialogue-0266-010",
+      "text": "That's pretty chilly for the summer.",
+      "startSec": 37.2,
+      "endSec": 39.26
+    },
+    {
+      "id": "englishpod-dialogue-0266-011",
+      "text": "Will it rain on Saturday?",
+      "startSec": 39.6,
+      "endSec": 40.82
+    },
+    {
+      "id": "englishpod-dialogue-0266-012",
+      "text": "Unfortunately, yes.",
+      "startSec": 41.24,
+      "endSec": 42.62
+    },
+    {
+      "id": "englishpod-dialogue-0266-013",
+      "text": "It will be clearly Saturday morning, but there is a high chance of showers and thunderstorms later in the day.",
+      "startSec": 42.92,
+      "endSec": 47.96
+    },
+    {
+      "id": "englishpod-dialogue-0266-014",
+      "text": "There is a severe thunderstorm warning for some parts of the southeast.",
+      "startSec": 48.18,
+      "endSec": 51.16
+    },
+    {
+      "id": "englishpod-dialogue-0266-015",
+      "text": "Folks in those areas might see some hail and flooding, especially in areas that have been experiencing record high rainfalls.",
+      "startSec": 51.98,
+      "endSec": 58.28
+    },
+    {
+      "id": "englishpod-dialogue-0266-016",
+      "text": "That certainly sounds like a dreary Saturday.",
+      "startSec": 58.54,
+      "endSec": 60.94
+    },
+    {
+      "id": "englishpod-dialogue-0266-017",
+      "text": "It gets better on Sunday though.",
+      "startSec": 61.36,
+      "endSec": 63.12
+    },
+    {
+      "id": "englishpod-dialogue-0266-018",
+      "text": "The storm systems move east and the skies will clear up at night.",
+      "startSec": 63.12,
+      "endSec": 65.94
+    },
+    {
+      "id": "englishpod-dialogue-0266-019",
+      "text": "It will still be rather cool with highs in the low 50s.",
+      "startSec": 66.08,
+      "endSec": 68.98
+    },
+    {
+      "id": "englishpod-dialogue-0266-020",
+      "text": "The West Coast will be experiencing some unusually chilly weather, but at least the sun will come out.",
+      "startSec": 69.02,
+      "endSec": 74.2
+    },
+    {
+      "id": "englishpod-dialogue-0266-021",
+      "text": "I advise weekend travelers to be careful, especially while driving.",
+      "startSec": 74.44,
+      "endSec": 77.98
+    },
+    {
+      "id": "englishpod-dialogue-0266-022",
+      "text": "Back to you, Mary.",
+      "startSec": 78.3,
+      "endSec": 79.2
+    },
+    {
+      "id": "englishpod-dialogue-0266-023",
+      "text": "Thanks, John, and there you have it.",
+      "startSec": 79.72,
+      "endSec": 81.8
+    },
+    {
+      "id": "englishpod-dialogue-0266-024",
+      "text": "Looks like it's a weekend to stay at home.",
+      "startSec": 81.92,
+      "endSec": 84.24
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

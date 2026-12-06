@@ -1,0 +1,239 @@
+{
+  "id": "englishpod-dialogue-0317",
+  "title": "EnglishPod 317 · The Office - First Paycheck",
+  "englishTitle": "The Office - First Paycheck",
+  "category": "beginner",
+  "lesson": 317,
+  "audioUrl": "/englishpod/englishpod-dialogue-0317.mp3",
+  "kind": "dg",
+  "pdfSha256": "c4e816f4f08263a9ebfd76a5ee81e4e842401c40229498c16f1b6342ab8bc260",
+  "duration": 125.048,
+  "content": "EnglishPod.com.\nHey Susan, have you got a sec?\nI have some questions about my paycheck.\nYou bet Emily, pull up a chair.\nWell, this is my first paycheck here in the States and there are a few things I don't understand.\nFirst off, what is this FECA and SUI, SDI tax?\nAnd why are there deductions both for Medicare and for my health insurance plan?\nOkay, let's start from the top of your pay stub.\nThis number here represents your gross pay.\nYes, that's easy enough to understand.\nThen here we have a series of deductions.\nFirst off are the federal ones.\nFICA stands for Federal Insurance Contribution Act, or something like that.\nIt's your federal income tax.\nAnd then there's Social Security and Medicare, which are both federal programs to help you out after you retire or if you're unable to work.\nAlright, I see.\nSo the Medicare isn't actually a health insurance I can use now.\nThat's right.\nBelow the federal deductions are the state deductions.\nThere's the state income tax, and then this SUISDI tax you were asking about is paying into an unemployment and or disability fund that our state has set up.\nBut you can see that it's a pretty small quantity that they take.\nYeah, I don't mind giving them $1.50 for that.\nSo there are two separate income taxes, one at a state level and one at a federal level.\nThat's right.\nNot all states have an income tax.\nSome use higher property taxes or sales taxes instead.\nI see.\nAll right.\nWell, I think everything else I can figure out on my own.\nThe deductions for health insurance and my 401k are pretty self-explanatory.\nThanks for your help, Susan.\nNo problem.\nAll those deductions do add up and nobody's net pay is as high as they'd like.\nI can understand why you'd want some explanation.\nYeah, I guess it's the same in the UK.\nI just never paid much attention.\nSee you later.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0317-001",
+      "text": "EnglishPod.com.",
+      "startSec": 0.7,
+      "endSec": 2.52
+    },
+    {
+      "id": "englishpod-dialogue-0317-002",
+      "text": "Hey Susan, have you got a sec?",
+      "startSec": 8.1,
+      "endSec": 9.94
+    },
+    {
+      "id": "englishpod-dialogue-0317-003",
+      "text": "I have some questions about my paycheck.",
+      "startSec": 10.44,
+      "endSec": 12.0
+    },
+    {
+      "id": "englishpod-dialogue-0317-004",
+      "text": "You bet Emily, pull up a chair.",
+      "startSec": 12.54,
+      "endSec": 14.26
+    },
+    {
+      "id": "englishpod-dialogue-0317-005",
+      "text": "Well, this is my first paycheck here in the States and there are a few things I don't understand.",
+      "startSec": 14.64,
+      "endSec": 19.16
+    },
+    {
+      "id": "englishpod-dialogue-0317-006",
+      "text": "First off, what is this FECA and SUI, SDI tax?",
+      "startSec": 19.98,
+      "endSec": 24.34
+    },
+    {
+      "id": "englishpod-dialogue-0317-007",
+      "text": "And why are there deductions both for Medicare and for my health insurance plan?",
+      "startSec": 24.82,
+      "endSec": 28.8
+    },
+    {
+      "id": "englishpod-dialogue-0317-008",
+      "text": "Okay, let's start from the top of your pay stub.",
+      "startSec": 29.64,
+      "endSec": 32.46
+    },
+    {
+      "id": "englishpod-dialogue-0317-009",
+      "text": "This number here represents your gross pay.",
+      "startSec": 32.74,
+      "endSec": 35.76
+    },
+    {
+      "id": "englishpod-dialogue-0317-010",
+      "text": "Yes, that's easy enough to understand.",
+      "startSec": 36.04,
+      "endSec": 37.66
+    },
+    {
+      "id": "englishpod-dialogue-0317-011",
+      "text": "Then here we have a series of deductions.",
+      "startSec": 38.24,
+      "endSec": 40.48
+    },
+    {
+      "id": "englishpod-dialogue-0317-012",
+      "text": "First off are the federal ones.",
+      "startSec": 40.84,
+      "endSec": 42.64
+    },
+    {
+      "id": "englishpod-dialogue-0317-013",
+      "text": "FICA stands for Federal Insurance Contribution Act, or something like that.",
+      "startSec": 42.8,
+      "endSec": 47.58
+    },
+    {
+      "id": "englishpod-dialogue-0317-014",
+      "text": "It's your federal income tax.",
+      "startSec": 47.74,
+      "endSec": 49.2
+    },
+    {
+      "id": "englishpod-dialogue-0317-015",
+      "text": "And then there's Social Security and Medicare, which are both federal programs to help you out after you retire or if you're unable to work.",
+      "startSec": 49.44,
+      "endSec": 56.5
+    },
+    {
+      "id": "englishpod-dialogue-0317-016",
+      "text": "Alright, I see.",
+      "startSec": 56.62,
+      "endSec": 57.68
+    },
+    {
+      "id": "englishpod-dialogue-0317-017",
+      "text": "So the Medicare isn't actually a health insurance I can use now.",
+      "startSec": 58.06,
+      "endSec": 61.62
+    },
+    {
+      "id": "englishpod-dialogue-0317-018",
+      "text": "That's right.",
+      "startSec": 61.89,
+      "endSec": 63.01
+    },
+    {
+      "id": "englishpod-dialogue-0317-019",
+      "text": "Below the federal deductions are the state deductions.",
+      "startSec": 63.33,
+      "endSec": 66.07
+    },
+    {
+      "id": "englishpod-dialogue-0317-020",
+      "text": "There's the state income tax, and then this SUISDI tax you were asking about is paying into an unemployment and or disability fund that our state has set up.",
+      "startSec": 66.33,
+      "endSec": 76.71
+    },
+    {
+      "id": "englishpod-dialogue-0317-021",
+      "text": "But you can see that it's a pretty small quantity that they take.",
+      "startSec": 76.79,
+      "endSec": 79.55
+    },
+    {
+      "id": "englishpod-dialogue-0317-022",
+      "text": "Yeah, I don't mind giving them $1.50 for that.",
+      "startSec": 79.87,
+      "endSec": 82.35
+    },
+    {
+      "id": "englishpod-dialogue-0317-023",
+      "text": "So there are two separate income taxes, one at a state level and one at a federal level.",
+      "startSec": 82.79,
+      "endSec": 88.25
+    },
+    {
+      "id": "englishpod-dialogue-0317-024",
+      "text": "That's right.",
+      "startSec": 88.53,
+      "endSec": 89.43
+    },
+    {
+      "id": "englishpod-dialogue-0317-025",
+      "text": "Not all states have an income tax.",
+      "startSec": 89.62,
+      "endSec": 91.6
+    },
+    {
+      "id": "englishpod-dialogue-0317-026",
+      "text": "Some use higher property taxes or sales taxes instead.",
+      "startSec": 91.82,
+      "endSec": 95.06
+    },
+    {
+      "id": "englishpod-dialogue-0317-027",
+      "text": "I see.",
+      "startSec": 95.54,
+      "endSec": 96.42
+    },
+    {
+      "id": "englishpod-dialogue-0317-028",
+      "text": "All right.",
+      "startSec": 96.82,
+      "endSec": 97.44
+    },
+    {
+      "id": "englishpod-dialogue-0317-029",
+      "text": "Well, I think everything else I can figure out on my own.",
+      "startSec": 97.54,
+      "endSec": 100.32
+    },
+    {
+      "id": "englishpod-dialogue-0317-030",
+      "text": "The deductions for health insurance and my 401k are pretty self-explanatory.",
+      "startSec": 100.76,
+      "endSec": 105.62
+    },
+    {
+      "id": "englishpod-dialogue-0317-031",
+      "text": "Thanks for your help, Susan.",
+      "startSec": 105.96,
+      "endSec": 106.96
+    },
+    {
+      "id": "englishpod-dialogue-0317-032",
+      "text": "No problem.",
+      "startSec": 107.24,
+      "endSec": 107.92
+    },
+    {
+      "id": "englishpod-dialogue-0317-033",
+      "text": "All those deductions do add up and nobody's net pay is as high as they'd like.",
+      "startSec": 108.34,
+      "endSec": 112.8
+    },
+    {
+      "id": "englishpod-dialogue-0317-034",
+      "text": "I can understand why you'd want some explanation.",
+      "startSec": 113.06,
+      "endSec": 115.12
+    },
+    {
+      "id": "englishpod-dialogue-0317-035",
+      "text": "Yeah, I guess it's the same in the UK.",
+      "startSec": 115.44,
+      "endSec": 117.42
+    },
+    {
+      "id": "englishpod-dialogue-0317-036",
+      "text": "I just never paid much attention.",
+      "startSec": 117.7,
+      "endSec": 119.06
+    },
+    {
+      "id": "englishpod-dialogue-0317-037",
+      "text": "See you later.",
+      "startSec": 119.32,
+      "endSec": 119.9
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

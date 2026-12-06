@@ -1,0 +1,161 @@
+{
+  "id": "englishpod-dialogue-0309",
+  "title": "EnglishPod 309 · Global View - Indian Food",
+  "englishTitle": "Global View - Indian Food",
+  "category": "beginner",
+  "lesson": 309,
+  "audioUrl": "/englishpod/englishpod-dialogue-0309.mp3",
+  "kind": "dg",
+  "pdfSha256": "8b880383a0ad413d14967b81a69925b5f67ff30150acc007fa13294adaa7d991",
+  "duration": 78.158,
+  "content": "EnglishPod.com So\nwhere is this mystery restaurant that we're going to?\nIt's an Indian restaurant.\nI know you have never had Indian food, so I thought you might want to try it.\nThat sounds great!\nI am craving some type of beef dish.\nWell, Indian cuisine actually doesn't serve beef.\nYou see cows are a sacred animal, a very important element in the Hindu religion, so beef is not eaten.\nI see.\nSo what are we having?\nChicken?\nThere are many amazing dishes to choose from.\nWe can have some chicken chika masala,\nwhich is an amazing curry.\nIt's a bit spicy, but I think you can handle it.\nSounds good.\nI've always heard that Indian spices give a rich flavor to food.\nYeah.\nAlso, we can have some naan bread, which is baked in a tandoori oven.\nSince you don't use any utensils to eat, you can use this bread to scoop up the curry or rice.\nWhat about veggies?\nOh, they have a good variety of vegetable-based dishes like palak paneer, vegetable samosas, or dal.\nIt all sounds so exquisite.\nI can't wait.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0309-001",
+      "text": "EnglishPod.com So",
+      "startSec": 0.7,
+      "endSec": 3.54
+    },
+    {
+      "id": "englishpod-dialogue-0309-002",
+      "text": "where is this mystery restaurant that we're going to?",
+      "startSec": 7.29,
+      "endSec": 10.41
+    },
+    {
+      "id": "englishpod-dialogue-0309-003",
+      "text": "It's an Indian restaurant.",
+      "startSec": 10.57,
+      "endSec": 12.21
+    },
+    {
+      "id": "englishpod-dialogue-0309-004",
+      "text": "I know you have never had Indian food, so I thought you might want to try it.",
+      "startSec": 12.47,
+      "endSec": 17.47
+    },
+    {
+      "id": "englishpod-dialogue-0309-005",
+      "text": "That sounds great!",
+      "startSec": 17.75,
+      "endSec": 19.11
+    },
+    {
+      "id": "englishpod-dialogue-0309-006",
+      "text": "I am craving some type of beef dish.",
+      "startSec": 19.67,
+      "endSec": 22.09
+    },
+    {
+      "id": "englishpod-dialogue-0309-007",
+      "text": "Well, Indian cuisine actually doesn't serve beef.",
+      "startSec": 22.19,
+      "endSec": 25.67
+    },
+    {
+      "id": "englishpod-dialogue-0309-008",
+      "text": "You see cows are a sacred animal, a very important element in the Hindu religion, so beef is not eaten.",
+      "startSec": 26.11,
+      "endSec": 32.97
+    },
+    {
+      "id": "englishpod-dialogue-0309-009",
+      "text": "I see.",
+      "startSec": 33.25,
+      "endSec": 34.33
+    },
+    {
+      "id": "englishpod-dialogue-0309-010",
+      "text": "So what are we having?",
+      "startSec": 34.51,
+      "endSec": 35.61
+    },
+    {
+      "id": "englishpod-dialogue-0309-011",
+      "text": "Chicken?",
+      "startSec": 35.91,
+      "endSec": 36.29
+    },
+    {
+      "id": "englishpod-dialogue-0309-012",
+      "text": "There are many amazing dishes to choose from.",
+      "startSec": 36.65,
+      "endSec": 39.67
+    },
+    {
+      "id": "englishpod-dialogue-0309-013",
+      "text": "We can have some chicken chika masala,",
+      "startSec": 39.99,
+      "endSec": 42.23
+    },
+    {
+      "id": "englishpod-dialogue-0309-014",
+      "text": "which is an amazing curry.",
+      "startSec": 42.79,
+      "endSec": 44.65
+    },
+    {
+      "id": "englishpod-dialogue-0309-015",
+      "text": "It's a bit spicy, but I think you can handle it.",
+      "startSec": 44.89,
+      "endSec": 47.93
+    },
+    {
+      "id": "englishpod-dialogue-0309-016",
+      "text": "Sounds good.",
+      "startSec": 48.11,
+      "endSec": 48.85
+    },
+    {
+      "id": "englishpod-dialogue-0309-017",
+      "text": "I've always heard that Indian spices give a rich flavor to food.",
+      "startSec": 49.03,
+      "endSec": 52.47
+    },
+    {
+      "id": "englishpod-dialogue-0309-018",
+      "text": "Yeah.",
+      "startSec": 52.59,
+      "endSec": 53.03
+    },
+    {
+      "id": "englishpod-dialogue-0309-019",
+      "text": "Also, we can have some naan bread, which is baked in a tandoori oven.",
+      "startSec": 53.35,
+      "endSec": 56.83
+    },
+    {
+      "id": "englishpod-dialogue-0309-020",
+      "text": "Since you don't use any utensils to eat, you can use this bread to scoop up the curry or rice.",
+      "startSec": 57.09,
+      "endSec": 62.11
+    },
+    {
+      "id": "englishpod-dialogue-0309-021",
+      "text": "What about veggies?",
+      "startSec": 62.43,
+      "endSec": 63.31
+    },
+    {
+      "id": "englishpod-dialogue-0309-022",
+      "text": "Oh, they have a good variety of vegetable-based dishes like palak paneer, vegetable samosas, or dal.",
+      "startSec": 63.83,
+      "endSec": 70.09
+    },
+    {
+      "id": "englishpod-dialogue-0309-023",
+      "text": "It all sounds so exquisite.",
+      "startSec": 70.37,
+      "endSec": 71.99
+    },
+    {
+      "id": "englishpod-dialogue-0309-024",
+      "text": "I can't wait.",
+      "startSec": 72.01,
+      "endSec": 72.75
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

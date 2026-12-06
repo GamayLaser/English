@@ -1,0 +1,83 @@
+{
+  "id": "englishpod-dialogue-0357",
+  "title": "EnglishPod 357 · Making A Dinner Reservation",
+  "englishTitle": "Making A Dinner Reservation",
+  "category": "beginner",
+  "lesson": 357,
+  "audioUrl": "/englishpod/englishpod-dialogue-0357.mp3",
+  "kind": "dg",
+  "pdfSha256": "d8d57bb56109ffaa8eed58d8bb3fb391252a2f34b84e0c8f05968177886e647c",
+  "duration": 32.888,
+  "content": "EnglishPod.com Bruno\nObistro, how may I help you?\nYes, hello.\nCertainly sir, for which day and time please?\nTonight at seven.\nI'm sorry sir, but we are fully booked tonight until eight.\nIn that case, eight o'clock is fine.\nVery well, and how many people will attend tonight?\nFour people.\nLastly may I please know what name I should make the reservation under?\nMark.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0357-001",
+      "text": "EnglishPod.com Bruno",
+      "startSec": 1.46,
+      "endSec": 3.56
+    },
+    {
+      "id": "englishpod-dialogue-0357-002",
+      "text": "Obistro, how may I help you?",
+      "startSec": 7.53,
+      "endSec": 9.15
+    },
+    {
+      "id": "englishpod-dialogue-0357-003",
+      "text": "Yes, hello.",
+      "startSec": 9.45,
+      "endSec": 10.05
+    },
+    {
+      "id": "englishpod-dialogue-0357-004",
+      "text": "Certainly sir, for which day and time please?",
+      "startSec": 11.62,
+      "endSec": 13.72
+    },
+    {
+      "id": "englishpod-dialogue-0357-005",
+      "text": "Tonight at seven.",
+      "startSec": 14.12,
+      "endSec": 15.46
+    },
+    {
+      "id": "englishpod-dialogue-0357-006",
+      "text": "I'm sorry sir, but we are fully booked tonight until eight.",
+      "startSec": 15.72,
+      "endSec": 18.64
+    },
+    {
+      "id": "englishpod-dialogue-0357-007",
+      "text": "In that case, eight o'clock is fine.",
+      "startSec": 18.86,
+      "endSec": 20.88
+    },
+    {
+      "id": "englishpod-dialogue-0357-008",
+      "text": "Very well, and how many people will attend tonight?",
+      "startSec": 21.3,
+      "endSec": 23.24
+    },
+    {
+      "id": "englishpod-dialogue-0357-009",
+      "text": "Four people.",
+      "startSec": 23.54,
+      "endSec": 24.2
+    },
+    {
+      "id": "englishpod-dialogue-0357-010",
+      "text": "Lastly may I please know what name I should make the reservation under?",
+      "startSec": 24.5,
+      "endSec": 27.62
+    },
+    {
+      "id": "englishpod-dialogue-0357-011",
+      "text": "Mark.",
+      "startSec": 27.72,
+      "endSec": 28.08
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

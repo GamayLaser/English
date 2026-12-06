@@ -1,0 +1,113 @@
+{
+  "id": "englishpod-dialogue-0365",
+  "title": "EnglishPod 365 · Household Chores",
+  "englishTitle": "Household Chores",
+  "category": "beginner",
+  "lesson": 365,
+  "audioUrl": "/englishpod/englishpod-dialogue-0365.mp3",
+  "kind": "dg",
+  "pdfSha256": "edfd022459c2a7230d53b00377cc1442f93ccf83c449510a9494afc1092bb480",
+  "duration": 42.371,
+  "content": "EnglishPod.com\nKevin, what is this mess?\nIt looks like a pigsty in here.\nClean this up!\nOkay, Dad.\nI will do it in a minute.\nLet me just finish this level of this game.\nNo, I said now.\nPlus, you are grounded.\nYou're not allowed to play video games.\nI want you to make your bed, do the laundry, and then come downstairs and sweep the floors.\nThat's so unfair!\nYou have to pull your weight around here, young man.\nMy house, my rules.\nBut I already mopped the floors, dusted the furniture, and vacuumed the rugs.\nThat's great, but you still have work to do, so get to it.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0365-001",
+      "text": "EnglishPod.com",
+      "startSec": 1.56,
+      "endSec": 2.48
+    },
+    {
+      "id": "englishpod-dialogue-0365-002",
+      "text": "Kevin, what is this mess?",
+      "startSec": 6.94,
+      "endSec": 8.56
+    },
+    {
+      "id": "englishpod-dialogue-0365-003",
+      "text": "It looks like a pigsty in here.",
+      "startSec": 8.74,
+      "endSec": 10.4
+    },
+    {
+      "id": "englishpod-dialogue-0365-004",
+      "text": "Clean this up!",
+      "startSec": 10.52,
+      "endSec": 11.4
+    },
+    {
+      "id": "englishpod-dialogue-0365-005",
+      "text": "Okay, Dad.",
+      "startSec": 12.2,
+      "endSec": 12.9
+    },
+    {
+      "id": "englishpod-dialogue-0365-006",
+      "text": "I will do it in a minute.",
+      "startSec": 13.14,
+      "endSec": 14.1
+    },
+    {
+      "id": "englishpod-dialogue-0365-007",
+      "text": "Let me just finish this level of this game.",
+      "startSec": 14.22,
+      "endSec": 15.94
+    },
+    {
+      "id": "englishpod-dialogue-0365-008",
+      "text": "No, I said now.",
+      "startSec": 15.96,
+      "endSec": 17.36
+    },
+    {
+      "id": "englishpod-dialogue-0365-009",
+      "text": "Plus, you are grounded.",
+      "startSec": 17.52,
+      "endSec": 18.78
+    },
+    {
+      "id": "englishpod-dialogue-0365-010",
+      "text": "You're not allowed to play video games.",
+      "startSec": 18.9,
+      "endSec": 20.42
+    },
+    {
+      "id": "englishpod-dialogue-0365-011",
+      "text": "I want you to make your bed, do the laundry, and then come downstairs and sweep the floors.",
+      "startSec": 20.66,
+      "endSec": 24.98
+    },
+    {
+      "id": "englishpod-dialogue-0365-012",
+      "text": "That's so unfair!",
+      "startSec": 25.36,
+      "endSec": 26.52
+    },
+    {
+      "id": "englishpod-dialogue-0365-013",
+      "text": "You have to pull your weight around here, young man.",
+      "startSec": 27.0,
+      "endSec": 29.1
+    },
+    {
+      "id": "englishpod-dialogue-0365-014",
+      "text": "My house, my rules.",
+      "startSec": 29.28,
+      "endSec": 30.86
+    },
+    {
+      "id": "englishpod-dialogue-0365-015",
+      "text": "But I already mopped the floors, dusted the furniture, and vacuumed the rugs.",
+      "startSec": 31.04,
+      "endSec": 34.9
+    },
+    {
+      "id": "englishpod-dialogue-0365-016",
+      "text": "That's great, but you still have work to do, so get to it.",
+      "startSec": 35.12,
+      "endSec": 37.82
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "englishpod-dialogue-0364",
+  "title": "EnglishPod 364 · Hiring Help",
+  "englishTitle": "Hiring Help",
+  "category": "beginner",
+  "lesson": 364,
+  "audioUrl": "/englishpod/englishpod-dialogue-0364.mp3",
+  "kind": "dg",
+  "pdfSha256": "84f8102751245c474416252c0a60b70f1044d2673a7b2d7ee3867f03ff96dafc",
+  "duration": 49.633,
+  "content": "EnglishPod.com Can\nyou help me write a newspaper ad?\nSure, what are you looking to buy or sell?\nActually, I want to hire someone to help me around the house.\nOh, you want to get a maid?\nWell, I think it's better if you call her a cleaning lady or domestic help.\nOkay, so what do you want her to do?\nWell, let's see.\nI want her to come in three times a week for a couple of hours to clean the kitchen, bathroom, and maybe do some cooking.\nGot it.\nAnd how much do you offer per month?\nI would pay her hourly.\nI don't know what the going rate is though.\nI know for sure it's more than minimum wage, but maybe you should just negotiate with the person that answers the ad.\nGreat!\nThanks for your help.",
+  "cues": [
+    {
+      "id": "englishpod-dialogue-0364-001",
+      "text": "EnglishPod.com Can",
+      "startSec": 1.58,
+      "endSec": 3.44
+    },
+    {
+      "id": "englishpod-dialogue-0364-002",
+      "text": "you help me write a newspaper ad?",
+      "startSec": 7.09,
+      "endSec": 8.53
+    },
+    {
+      "id": "englishpod-dialogue-0364-003",
+      "text": "Sure, what are you looking to buy or sell?",
+      "startSec": 8.91,
+      "endSec": 11.65
+    },
+    {
+      "id": "englishpod-dialogue-0364-004",
+      "text": "Actually, I want to hire someone to help me around the house.",
+      "startSec": 11.89,
+      "endSec": 14.85
+    },
+    {
+      "id": "englishpod-dialogue-0364-005",
+      "text": "Oh, you want to get a maid?",
+      "startSec": 15.27,
+      "endSec": 17.01
+    },
+    {
+      "id": "englishpod-dialogue-0364-006",
+      "text": "Well, I think it's better if you call her a cleaning lady or domestic help.",
+      "startSec": 17.35,
+      "endSec": 21.05
+    },
+    {
+      "id": "englishpod-dialogue-0364-007",
+      "text": "Okay, so what do you want her to do?",
+      "startSec": 21.94,
+      "endSec": 24.36
+    },
+    {
+      "id": "englishpod-dialogue-0364-008",
+      "text": "Well, let's see.",
+      "startSec": 24.66,
+      "endSec": 25.66
+    },
+    {
+      "id": "englishpod-dialogue-0364-009",
+      "text": "I want her to come in three times a week for a couple of hours to clean the kitchen, bathroom, and maybe do some cooking.",
+      "startSec": 25.96,
+      "endSec": 31.0
+    },
+    {
+      "id": "englishpod-dialogue-0364-010",
+      "text": "Got it.",
+      "startSec": 31.31,
+      "endSec": 32.07
+    },
+    {
+      "id": "englishpod-dialogue-0364-011",
+      "text": "And how much do you offer per month?",
+      "startSec": 32.27,
+      "endSec": 34.49
+    },
+    {
+      "id": "englishpod-dialogue-0364-012",
+      "text": "I would pay her hourly.",
+      "startSec": 34.75,
+      "endSec": 35.89
+    },
+    {
+      "id": "englishpod-dialogue-0364-013",
+      "text": "I don't know what the going rate is though.",
+      "startSec": 35.95,
+      "endSec": 37.47
+    },
+    {
+      "id": "englishpod-dialogue-0364-014",
+      "text": "I know for sure it's more than minimum wage, but maybe you should just negotiate with the person that answers the ad.",
+      "startSec": 37.85,
+      "endSec": 43.55
+    },
+    {
+      "id": "englishpod-dialogue-0364-015",
+      "text": "Great!",
+      "startSec": 43.77,
+      "endSec": 44.29
+    },
+    {
+      "id": "englishpod-dialogue-0364-016",
+      "text": "Thanks for your help.",
+      "startSec": 44.35,
+      "endSec": 45.13
+    }
+  ],
+  "quality": {
+    "status": "ready"
+  }
+}
