@@ -8,6 +8,7 @@ import { api } from "../lib/api";
 import { buildTheme } from "../theme/palette";
 import type { Theme } from "../types";
 import AppShell from "./AppShell";
+import { setAiAuthenticated } from "../features/ai/chatRequest";
 import { setLearningUser } from "../features/learning/learningStore";
 
 const TodayPage = lazy(() => import("../pages/TodayPage"));
@@ -90,7 +91,10 @@ export default function App() {
       if (!active) return;
       if (me?.user) {
         setUser(me.user);
+        setAiAuthenticated(true);
         namespace = me.user.id;
+      } else {
+        setAiAuthenticated(false);
       }
       setMediaBaseUrl(health?.mediaCdnUrl || "");
       setCardsBaseUrl(health?.cardsCdnUrl || "");
@@ -104,6 +108,7 @@ export default function App() {
 
   async function handleAuthenticated(nextUser: UserProfile) {
     setLearningUser(undefined);
+    setAiAuthenticated(true);
     setUser(nextUser);
     setStorageMode("loading");
     const mode = await activatePrivateWorkspaceStorage(nextUser.id);
@@ -113,6 +118,7 @@ export default function App() {
 
   async function handleLogout() {
     setLearningUser(undefined);
+    setAiAuthenticated(false);
     try {
       await api.auth.logout();
     } catch {}

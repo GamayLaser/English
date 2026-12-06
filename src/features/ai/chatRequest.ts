@@ -1,12 +1,29 @@
 export type AiChatMessage = { content: string; role: "system" | "user" };
 
+let aiAuthenticated = false;
+
+export function setAiAuthenticated(authenticated: boolean) {
+  aiAuthenticated = authenticated;
+}
+
+export function isAiAuthenticated(): boolean {
+  return aiAuthenticated;
+}
+
 export async function postAiChat(body: string, request: typeof fetch = fetch, signal?: AbortSignal): Promise<string> {
+  if (request === fetch && !aiAuthenticated) {
+    throw new Error("请先登录后再使用 AI 批改与翻译功能");
+  }
   const response = await request("/api/ai/chat", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body,
     signal,
   });
+  if (response.status === 401) {
+    aiAuthenticated = false;
+    throw new Error("请先登录后再使用 AI 批改与翻译功能");
+  }
   if (!response.ok) {
     const errBody = await response.json().catch(() => null) as { error?: string } | null;
     throw new Error(errBody?.error || "模型请求失败，请检查服务器配置与网络连接后重试");
