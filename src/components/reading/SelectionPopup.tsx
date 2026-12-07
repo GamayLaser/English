@@ -32,6 +32,10 @@ export function SelectionPopup({
   if (!pending || typeof document === "undefined") return null;
   return createPortal(
     <div
+      data-selection-popup
+      onPointerDown={(event) => event.stopPropagation()}
+      onMouseDown={(event) => event.stopPropagation()}
+      onTouchStart={(event) => event.stopPropagation()}
       className={`fixed z-[60] w-80 max-w-[calc(100vw-24px)] -translate-x-1/2 rounded-2xl p-3.5 sm:p-4 shadow-xl zen-card zen-modal ${
         pending.above ? "-translate-y-full" : ""
       }`}

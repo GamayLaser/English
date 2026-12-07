@@ -1,11 +1,11 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
 import { Link, useSearchParams } from "react-router";
 import { CATEGORIES } from "../features/americanEnglish/course";
 import { useCourseLesson } from "../features/americanEnglish/useCourse";
 import CourseAudio from "../features/americanEnglish/CourseAudio";
-import { dictationWords } from "../features/listening/dictationWords";
+import { dictationWords, isNonDictationIntroCue } from "../features/listening/dictationWords";
 import { EnglishButton, EnglishEmptyState, EnglishPageHeader } from "../components/english/EnglishUi";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
@@ -99,7 +99,19 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   const articlePool = filteredArticles;
   const baseArticle = articlePool.find((item) => item.id === id) ?? articlePool[0];
   const course = useCourseLesson(baseArticle?.courseId);
-  const article = baseArticle ? { ...baseArticle, content: course.lesson?.content ?? baseArticle.content } : undefined;
+  const dictationLines = useMemo(() => {
+    if (course.lesson?.cues?.length) {
+      return course.lesson.cues
+        .map((cue) => cue.text)
+        .filter((text) => !isNonDictationIntroCue(text) && dictationWords(text).length > 0);
+    }
+    const raw = baseArticle?.content ?? "";
+    return raw
+      .split(/\r?\n/)
+      .map((line) => line.trim())
+      .filter((line) => line.length > 0 && !isNonDictationIntroCue(line) && dictationWords(line).length > 0);
+  }, [course.lesson, baseArticle?.content]);
+  const article = baseArticle ? { ...baseArticle, content: dictationLines.join("\n") } : undefined;
   const [progress, setProgress] = useState(() =>
     article ? loadListeningProgress(article.id) : { draft: "", lastOpenedAt: 0 },
   );
@@ -147,7 +159,20 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
     );
   }
 
-  const referenceWords = dictationWords(article.content);
+  const sentenceGroups = (() => {
+    let cursor = 0;
+    return dictationLines.map((line, lineIdx) => {
+      const lineWords = dictationWords(line);
+      const startIndex = cursor;
+      cursor += lineWords.length;
+      return {
+        sentenceNumber: lineIdx + 1,
+        startIndex,
+        words: lineWords,
+      };
+    });
+  })();
+  const referenceWords = sentenceGroups.flatMap((group) => group.words);
   const count = referenceWords.length;
   const words = progress.draft.includes("\u001f") ? progress.draft.split("\u001f") : (progress.draft.trim() ? progress.draft.trim().split(/\s+/) : []);
 
@@ -324,24 +349,34 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
         </div>
 
         <div className="mt-4 sm:mt-7 flex flex-wrap gap-x-2.5 gap-y-4 sm:gap-x-5 sm:gap-y-7 py-1">
-          {referenceWords.map((reference, index) => {
-            const standardWord = reference.replace(/[.,!?;:]/g, "");
-            const currentWord = showTranscript ? standardWord : words[index] ?? "";
-            const charCount = Math.max(4, standardWord.length, currentWord.length);
-            const punctuation = reference.match(/[.,!?;:]+$/)?.[0];
-            const isMatched = currentWord.trim().toLowerCase() === standardWord.toLowerCase();
-            const underlineColor = instantChecked
-              ? isMatched
-                ? c.success
-                : c.danger
-              : c.accent;
+          {sentenceGroups.map((group) =>
+            group.words.map((reference, wordIdx) => {
+              const index = group.startIndex + wordIdx;
+              const standardWord = reference.replace(/[.,!?;:]/g, "");
+              const currentWord = showTranscript ? standardWord : words[index] ?? "";
+              const charCount = Math.max(4, standardWord.length, currentWord.length);
+              const punctuation = reference.match(/[.,!?;:]+$/)?.[0];
+              const isMatched = currentWord.trim().toLowerCase() === standardWord.toLowerCase();
+              const underlineColor = instantChecked
+                ? isMatched
+                  ? c.success
+                  : c.danger
+                : c.accent;
 
-            return (
-              <span
-                key={index}
-                className="inline-flex items-end gap-1 max-w-full"
-              >
-                <input
+              return (
+                <span
+                  key={index}
+                  className="inline-flex items-end gap-1 max-w-full"
+                >
+                  {wordIdx === 0 && (
+                    <span
+                      className="text-[11px] font-medium tabular-nums select-none pb-1 opacity-55 mr-0.5"
+                      style={{ color: c.fgMuted }}
+                    >
+                      {group.sentenceNumber}
+                    </span>
+                  )}
+                  <input
                   ref={(node) => {
                     refs.current[index] = node;
                   }}
@@ -394,7 +429,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                 )}
               </span>
             );
-          })}
+          }))}
         </div>
 
         {message && (

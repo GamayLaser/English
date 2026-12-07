@@ -395,7 +395,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                     onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
                     onKeyDown={onAnswerKeyDown}
                     placeholder="在这里输入你的译文…"
-                    className="w-full resize-y rounded-xl border px-3 py-2 text-base leading-relaxed outline-none transition focus:border-[var(--accent-primary)] focus:ring-4 focus:ring-[var(--accent-primary)]/15 min-h-[96px] md:min-h-[132px]"
+                    className="w-full resize-y rounded-xl border px-3 py-2 text-xl sm:text-2xl font-medium leading-snug outline-none transition focus:border-[var(--accent-primary)] focus:ring-4 focus:ring-[var(--accent-primary)]/15 min-h-[96px] md:min-h-[132px]"
                     style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg, caretColor: c.accent }}
                   />
                   <div className="mt-3 flex items-center justify-between gap-3">

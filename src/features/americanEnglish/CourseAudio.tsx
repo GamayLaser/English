@@ -4,6 +4,7 @@ import { EnglishButton } from "../../components/english/EnglishUi";
 import type { ThemeColors } from "../../types";
 import { resolveMediaUrl } from "../media/mediaUrl";
 import { findCueIndexAtTime } from "../media/cueLookup";
+import { isNonDictationIntroCue } from "../listening/dictationWords";
 import { registerSpacebarMedia } from "../media/spacebarPlayback";
 import { useStudyActivity } from "../learning/useStudyActivity";
 import type { CourseLesson } from "./course";
@@ -19,6 +20,7 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
   const [playing, setPlaying] = useState(false);
   const [showCuePicker, setShowCuePicker] = useState(false);
   const [error, setError] = useState("");
+  const activeCues = transcript ? lesson.cues : lesson.cues.filter((cue) => !isNonDictationIntroCue(cue.text));
   useStudyActivity({ module: "listening", contentId: lesson.id, title: lesson.title, media: () => audioRef.current });
   const stop = () => { generation.current++; audioRef.current?.pause(); };
   const play = async (index?: number) => {
@@ -40,9 +42,9 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
         });
       }
       if (request !== generation.current) return;
-      if (index !== undefined) {
-        audio.currentTime = lesson.cues[index].startSec;
-        stopAt.current = lesson.cues[index].endSec;
+      if (index !== undefined && activeCues[index]) {
+        audio.currentTime = activeCues[index].startSec;
+        stopAt.current = activeCues[index].endSec;
         setActive(index);
       } else {
         stopAt.current = null;
@@ -62,7 +64,7 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
       audio.pause();
       audio.currentTime = stopAt.current;
     }
-    setActive(findCueIndexAtTime(lesson.cues, audio.currentTime, { inclusiveEnd: false }));
+    setActive(findCueIndexAtTime(activeCues, audio.currentTime, { inclusiveEnd: false }));
   };
   useEffect(() => registerSpacebarMedia(() => {
     if (latest.current.playing) latest.current.stop(); else void latest.current.play();
@@ -77,13 +79,13 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
           audio.pause();
           audio.currentTime = stopAt.current;
         }
-        setActive(findCueIndexAtTime(lesson.cues, audio.currentTime, { inclusiveEnd: false }));
+        setActive(findCueIndexAtTime(activeCues, audio.currentTime, { inclusiveEnd: false }));
       }
       frame = requestAnimationFrame(tick);
     };
     if (playing) frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
-  }, [playing, lesson]);
+  }, [playing, activeCues]);
   useEffect(() => {
     const audio = audioRef.current;
     return () => { generation.current++; audio?.pause(); };
@@ -95,7 +97,7 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
         <EnglishButton
           c={c}
           variant="secondary"
-          disabled={!lesson.cues.length}
+          disabled={!activeCues.length}
           onClick={() => void play(Math.max(0, active <= 0 ? 0 : active - 1))}
         >
           上一句
@@ -116,8 +118,8 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
         <EnglishButton
           c={c}
           variant="secondary"
-          disabled={!lesson.cues.length}
-          onClick={() => void play(active < 0 ? 0 : Math.min(lesson.cues.length - 1, active + 1))}
+          disabled={!activeCues.length}
+          onClick={() => void play(active < 0 ? 0 : Math.min(activeCues.length - 1, active + 1))}
         >
           下一句
         </EnglishButton>
@@ -145,10 +147,10 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
           className="ml-auto rounded-lg px-2.5 py-1.5 text-xs font-medium cursor-pointer"
           style={{ background: c.inputBg, color: c.fgSub }}
         >
-          {active >= 0 ? `第 ${active + 1}/${lesson.cues.length} 句` : `共 ${lesson.cues.length} 句`} {showCuePicker ? "▴" : "▾"}
+          {active >= 0 ? `第 ${active + 1}/${activeCues.length} 句` : `共 ${activeCues.length} 句`} {showCuePicker ? "▴" : "▾"}
         </button>
       ) : (
-        <span className="text-xs" style={{ color: c.fgMuted }}>{lesson.cues.length} 句 · 点击一句，仅播放该句</span>
+        <span className="text-xs" style={{ color: c.fgMuted }}>{activeCues.length} 句 · 点击一句，仅播放该句</span>
       )}
     </div>
     <audio ref={audioRef} src={resolveMediaUrl(lesson.audioUrl)} preload="metadata" controls={transcript} className={transcript ? "w-full" : "hidden"} aria-label={`${lesson.title} 原录音`}
@@ -159,7 +161,7 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
     {error && <p role="alert" className="text-sm" style={{ color: c.danger }}>{error}</p>}
     {(transcript || showCuePicker) && (
       <div className={transcript ? "space-y-1" : "flex flex-wrap gap-1.5 pt-1"} aria-label={transcript ? "英文逐句文本" : "逐句听写播放"}>
-        {lesson.cues.map((cue, i) => <button type="button" key={cue.id} aria-label={`播放第 ${i + 1} 句`} aria-current={active === i ? "true" : undefined}
+        {activeCues.map((cue, i) => <button type="button" key={cue.id} aria-label={`播放第 ${i + 1} 句`} aria-current={active === i ? "true" : undefined}
           onClick={() => void play(i)} className={transcript ? "w-full rounded-xl px-3 py-3 text-left flex gap-4 leading-relaxed transition-colors" : "rounded-lg px-2.5 py-1.5 text-xs font-medium cursor-pointer"}
           style={{ background: active === i ? c.accentDim : "transparent", color: active === i ? c.accent : c.fg, border: `1px solid ${active === i ? c.accent : c.borderSub}` }}>
           <span className="text-xs tabular-nums shrink-0 pt-0.5" style={{ color: c.fgMuted }}>{String(i + 1).padStart(2, "0")}</span>

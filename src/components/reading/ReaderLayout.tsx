@@ -1,4 +1,4 @@
-import { memo, useCallback, useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type ReactNode, type Ref, type RefObject } from "react";
+import { memo, useEffect, useRef, useState, type MouseEvent, type ReactNode, type Ref, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { VocabLinkedText } from "../english/VocabCardPopover";
@@ -402,61 +402,16 @@ export function ReaderToolDivider({ c }: { c: ThemeColors }) {
   return <div className="my-0.5 h-px w-full" style={{ background: c.borderSub }} aria-hidden="true" />;
 }
 
-const TOOL_FAB_EDGE = 10;
-
-type ToolBounds = { left: number; right: number; top: number; bottom: number };
-
-function viewportBounds(): ToolBounds {
-  const w = typeof window === "undefined" ? 1280 : window.innerWidth;
-  const h = typeof window === "undefined" ? 800 : window.innerHeight;
-  return { left: TOOL_FAB_EDGE, right: w - TOOL_FAB_EDGE, top: TOOL_FAB_EDGE, bottom: h - TOOL_FAB_EDGE };
-}
-
-/** PC 端把按钮限制在正文/书页范围内，而不是贴到窗口边缘。 */
-function measureToolBounds(element: HTMLElement | null): ToolBounds {
-  const base = viewportBounds();
-  if (!element) return base;
-  const rect = element.getBoundingClientRect();
-  if (!rect.width || !rect.height) return base;
-  return {
-    left: Math.max(base.left, rect.left),
-    right: Math.min(base.right, rect.right),
-    top: Math.max(base.top, rect.top + 16),
-    bottom: Math.min(base.bottom, rect.bottom - 16),
-  };
-}
-
-/** 两根推子（横轨 + 竖把手）的「操作台」图标，小尺寸下依然清晰。 */
-function ToolSlidersIcon() {
-  return (
-    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-      <g fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
-        <path d="M4 9h16M4 15h16" />
-      </g>
-      <circle cx="15.2" cy="9" r="2.5" fill="currentColor" />
-      <circle cx="8.8" cy="15" r="2.5" fill="currentColor" />
-    </svg>
-  );
-}
-
-function ToolCloseIcon() {
-  return (
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" aria-hidden="true">
-      <path d="M6.5 6.5l11 11M17.5 6.5l-11 11" />
-    </svg>
-  );
-}
-
 /**
- * 阅读/影视页的操作栏入口：固定位置轻量胶囊（「设置」），
- * 避免拖拽误触；点击展开分块清晰的操作面板，移动端在右下角便于单手操作。
+ * 阅读/影视页的右侧工具栏：
+ * PC 端默认右侧悬浮条（可收起）；移动端与收起态贴右边沿显示细竖条，点开弹出紧凑竖排面板。
  */
 export function ReaderToolDock({
   c,
   drawerOpen,
   onDrawerOpenChange,
   drawerRef,
-  boundsRef,
+  boundsRef: _boundsRef,
   children,
 }: {
   c: ThemeColors;
@@ -466,28 +421,15 @@ export function ReaderToolDock({
   boundsRef?: { readonly current: HTMLElement | null };
   children: ReactNode;
 }) {
-  const [bounds, setBounds] = useState<ToolBounds>(viewportBounds);
-
-  const refreshBounds = useCallback(() => {
-    setBounds(measureToolBounds(boundsRef?.current ?? null));
-  }, [boundsRef]);
-
-  useLayoutEffect(() => {
-    refreshBounds();
-    const timer = window.setTimeout(refreshBounds, 260);
-    window.addEventListener("resize", refreshBounds);
-    return () => {
-      window.clearTimeout(timer);
-      window.removeEventListener("resize", refreshBounds);
-    };
-  }, [refreshBounds]);
+  const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
 
   useEffect(() => {
     if (!drawerOpen) return;
     const onPointerDown = (event: PointerEvent) => {
-      const target = event.target as HTMLElement | null;
-      if (target?.closest("[data-tool-float]")) return;
-      onDrawerOpenChange(false);
+      const target = event.target as Node | null;
+      if (drawerRef.current && target && !drawerRef.current.contains(target)) {
+        onDrawerOpenChange(false);
+      }
     };
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") onDrawerOpenChange(false);
@@ -498,60 +440,61 @@ export function ReaderToolDock({
       document.removeEventListener("pointerdown", onPointerDown, true);
       window.removeEventListener("keydown", onKeyDown);
     };
-  }, [drawerOpen, onDrawerOpenChange]);
+  }, [drawerOpen, drawerRef, onDrawerOpenChange]);
 
   if (typeof document === "undefined") return null;
 
-  const isNarrow = typeof window !== "undefined" && window.innerWidth < 768;
-  const rightOffset = isNarrow ? 12 : Math.max(12, window.innerWidth - bounds.right + 10);
-  const triggerBottom = isNarrow ? 76 : undefined;
-  const triggerTop = isNarrow ? undefined : Math.max(68, bounds.top + 8);
-  const panelTop = isNarrow ? undefined : (triggerTop ?? 68) + 46;
-  const panelBottom = isNarrow ? 124 : undefined;
-  const panelMaxHeight = isNarrow
-    ? Math.max(200, window.innerHeight - 148)
-    : Math.max(200, bounds.bottom - (panelTop ?? 114) - 12);
-
   return createPortal(
     <>
-      <button
-        type="button"
-        data-tool-float
-        data-open={drawerOpen ? "true" : undefined}
-        aria-label={drawerOpen ? "收起阅读设置" : "打开阅读设置"}
-        aria-expanded={drawerOpen}
-        onClick={() => onDrawerOpenChange(!drawerOpen)}
-        className="zen-tool-fab fixed z-[60] inline-flex h-10 items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold shadow-lg transition-transform active:scale-95 cursor-pointer select-none"
-        style={{
-          right: rightOffset,
-          top: triggerTop,
-          bottom: triggerBottom,
-          background: drawerOpen ? c.accent : "var(--fab-bg)",
-          color: drawerOpen ? c.accentFg : "var(--fab-fg)",
-          border: `1px solid ${drawerOpen ? c.accent : "var(--fab-border)"}`,
-          boxShadow: "var(--fab-shadow)",
-        }}
-      >
-        {drawerOpen ? <ToolCloseIcon /> : <ToolSlidersIcon />}
-        <span>{drawerOpen ? "收起" : "设置"}</span>
-      </button>
-      {drawerOpen && (
-        <div
-          ref={drawerRef}
-          data-tool-float
-          role="dialog"
-          aria-label="阅读与播放设置"
-          className="zen-tool-panel zen-no-scrollbar fixed z-[61] flex w-[216px] flex-col gap-1.5 overflow-y-auto rounded-2xl p-2.5 shadow-2xl"
-          style={{
-            right: rightOffset,
-            top: panelTop,
-            bottom: panelBottom,
-            maxHeight: panelMaxHeight,
-          }}
+      {!pcDockCollapsed && (
+        <aside
+          aria-label="页面阅读与播放工具"
+          className="hidden lg:flex fixed right-3 top-1/2 -translate-y-1/2 z-[45] w-[92px] max-h-[calc(100vh-32px)] overflow-y-auto zen-no-scrollbar flex-col gap-1.5 rounded-2xl p-1.5 zen-card zen-glass"
         >
           {children}
-        </div>
+          <button
+            type="button"
+            onClick={() => setPcDockCollapsed(true)}
+            aria-label="收起右侧工具栏"
+            className="text-[11px] py-0.5 rounded-lg opacity-60 hover:opacity-100 cursor-pointer"
+            style={{ color: c.fgMuted }}
+          >
+            收起 ›
+          </button>
+        </aside>
       )}
+
+      <div
+        ref={drawerRef}
+        className={`fixed right-0 top-1/2 -translate-y-1/2 z-[45] ${pcDockCollapsed ? "" : "lg:hidden"}`}
+      >
+        {drawerOpen ? (
+          <div className="mr-2 w-[96px] max-h-[calc(100vh-32px)] overflow-y-auto zen-no-scrollbar flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass">
+            {children}
+            <button
+              type="button"
+              onClick={() => onDrawerOpenChange(false)}
+              className="text-[11px] py-0.5 rounded-lg opacity-60 hover:opacity-100 cursor-pointer"
+              style={{ color: c.fgMuted }}
+            >
+              收起 ›
+            </button>
+          </div>
+        ) : (
+          <button
+            type="button"
+            onClick={() => {
+              if (pcDockCollapsed) setPcDockCollapsed(false);
+              else onDrawerOpenChange(true);
+            }}
+            aria-label="展开工具栏"
+            className="w-2 sm:w-2.5 h-16 rounded-l-md flex items-center justify-center shadow-md cursor-pointer opacity-80 hover:opacity-100 hover:w-3 transition-all"
+            style={{ background: c.accent, color: c.accentFg }}
+          >
+            <span className="w-0.5 h-7 rounded-full bg-white/85" />
+          </button>
+        )}
+      </div>
     </>,
     document.body,
   );

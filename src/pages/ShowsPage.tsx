@@ -114,6 +114,7 @@ const TranscriptRow = memo(function TranscriptRow({
         {subMode !== "hidden" ? (
           <p
             data-cue-en
+            className="select-text"
             style={{
               color: isActive ? c.accent : c.fg,
               fontFamily: READING_FONT_FAMILY,

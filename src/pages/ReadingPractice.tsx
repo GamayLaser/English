@@ -129,6 +129,7 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
   return (
     <div
       data-reading-line={selectionScope ? undefined : paragraph.id}
+      data-reading-text={selectionScope ? undefined : paragraph.text}
       data-audio-cue={hasCue ? String(paragraphIndex) : undefined}
       onMouseUp={selectionScope ? undefined : (event) => {
         if (!(event.target instanceof HTMLElement && event.target.closest("button"))) {
@@ -801,6 +802,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     [],
   );
 
+  const lastCapturedSelectionRef = useRef("");
+
   const captureSelection = useCallback(async (lineId: string, sourceText: string) => {
     const selection = window.getSelection();
     const selectedRangeText = selection?.toString() ?? "";
@@ -813,12 +816,22 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       lineId,
     );
     if (!selectedText) {
+      lastCapturedSelectionRef.current = "";
       setPending(null);
       return;
     }
+    const sig = `${lineId}:${selectedText}`;
+    if (sig === lastCapturedSelectionRef.current) return;
+    lastCapturedSelectionRef.current = sig;
+
     const range = selection?.rangeCount ? selection.getRangeAt(0) : null;
     const startIndex = selectionStartIndex(range, selectedRangeText, selectedText, sourceText);
-    const rect = range?.getBoundingClientRect();
+    const rawRect = range?.getBoundingClientRect();
+    const clientRects = range?.getClientRects();
+    const rect =
+      rawRect && rawRect.width === 0 && rawRect.height === 0 && clientRects && clientRects.length > 0
+        ? clientRects[0]
+        : rawRect;
     const width = Math.min(320, window.innerWidth - 24);
     const half = width / 2 + 12;
     const x = rect ? Math.min(window.innerWidth - half, Math.max(half, rect.left + rect.width / 2)) : window.innerWidth / 2;
@@ -826,8 +839,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     const above = Boolean(rect && spaceBelow < 216 && rect.top > spaceBelow);
     const y = rect
       ? above
-        ? Math.max(12, rect.top - 10)
-        : Math.min(window.innerHeight - 12, rect.bottom + 12)
+        ? Math.max(12, rect.top - 12)
+        : Math.min(window.innerHeight - 12, rect.bottom + 14)
       : 120;
     setPending({ lineId, text: selectedText, startIndex, translation: "", x, y, above });
     setChunkSaved(false);
@@ -843,6 +856,70 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       setBusy(false);
     }
   }, []);
+
+  useEffect(() => {
+    let timer: number | null = null;
+    let isPointerDown = false;
+
+    const tryCaptureFromSelection = () => {
+      if (document.activeElement?.closest("[data-selection-popup]")) return;
+      const sel = window.getSelection();
+      const text = (sel?.toString() ?? "").replace(/\s+/g, " ").trim();
+      if (!text || !sel?.rangeCount) return;
+      const node = sel.anchorNode;
+      const el = node instanceof Element ? node : node?.parentElement ?? null;
+      if (el?.closest("[data-reading-zh]")) return;
+      const lineEl = el?.closest<HTMLElement>("[data-reading-line]");
+      if (!lineEl) return;
+      const lineId = lineEl.dataset.readingLine;
+      const sourceText = lineEl.dataset.readingText ?? (lineEl.textContent ?? "");
+      if (lineId && sourceText) void captureSelection(lineId, sourceText);
+    };
+
+    const scheduleCapture = (delayMs: number) => {
+      if (timer !== null) window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        timer = null;
+        tryCaptureFromSelection();
+      }, delayMs);
+    };
+
+    const onPointerDown = (event: Event) => {
+      const target = event.target as HTMLElement | null;
+      if (target?.closest("[data-selection-popup]")) return;
+      isPointerDown = true;
+      if (timer !== null) {
+        window.clearTimeout(timer);
+        timer = null;
+      }
+    };
+
+    const onPointerUp = (event: Event) => {
+      const target = event.target as HTMLElement | null;
+      if (target?.closest("[data-selection-popup]")) return;
+      isPointerDown = false;
+      scheduleCapture(24);
+    };
+
+    const onSelectionChange = () => {
+      if (isPointerDown) return;
+      scheduleCapture(180);
+    };
+
+    document.addEventListener("pointerdown", onPointerDown, true);
+    document.addEventListener("touchstart", onPointerDown, true);
+    document.addEventListener("pointerup", onPointerUp, true);
+    document.addEventListener("touchend", onPointerUp, true);
+    document.addEventListener("selectionchange", onSelectionChange);
+    return () => {
+      if (timer !== null) window.clearTimeout(timer);
+      document.removeEventListener("pointerdown", onPointerDown, true);
+      document.removeEventListener("touchstart", onPointerDown, true);
+      document.removeEventListener("pointerup", onPointerUp, true);
+      document.removeEventListener("touchend", onPointerUp, true);
+      document.removeEventListener("selectionchange", onSelectionChange);
+    };
+  }, [captureSelection]);
 
   const removeNote = useCallback((lineIds: string[], selectedText: string, startIndex: number, original?: ReadingAnnotation) => {
     const key = progressKeyRef.current;
@@ -1015,6 +1092,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         <div
           key={id}
           data-reading-line={id}
+          data-reading-text={scope.text}
           style={dualSpreadActive ? { breakInside: "avoid" } : undefined}
           onMouseUp={(event) => {
             const target = event.target as HTMLElement | null;
@@ -1319,6 +1397,10 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         typeof document !== "undefined" &&
         createPortal(
           <div
+            data-selection-popup
+            onPointerDown={(event) => event.stopPropagation()}
+            onMouseDown={(event) => event.stopPropagation()}
+            onTouchStart={(event) => event.stopPropagation()}
             className={`fixed z-[60] w-80 max-w-[calc(100vw-24px)] -translate-x-1/2 rounded-2xl p-3.5 sm:p-4 shadow-xl zen-card zen-modal ${
               pending.above ? "-translate-y-full" : ""
             }`}
@@ -1339,7 +1421,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
               <EnglishButton variant="secondary" c={c} disabled={busy || !pending.translation || chunkSaved} onClick={saveSelectionAsChunk}>
                 {chunkSaved ? "已收藏 ✓" : "加入收藏"}
               </EnglishButton>
-              <EnglishButton variant="ghost" c={c} onClick={() => setPending(null)}>
+              <EnglishButton variant="ghost" c={c} onClick={() => { lastCapturedSelectionRef.current = ""; setPending(null); }}>
                 关闭
               </EnglishButton>
             </div>

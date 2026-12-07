@@ -93,13 +93,18 @@ export function useSelectionTranslate({
     lastCapturedRef.current = sig;
 
     const range = selection.getRangeAt(0);
-    const rect = range.getBoundingClientRect();
+    const rawRect = range.getBoundingClientRect();
+    const clientRects = range.getClientRects();
+    const rect =
+      rawRect.width === 0 && rawRect.height === 0 && clientRects.length > 0
+        ? clientRects[0]
+        : rawRect;
     const width = Math.min(POPUP_WIDTH, window.innerWidth - 24);
     const half = width / 2 + 12;
     const x = Math.min(window.innerWidth - half, Math.max(half, rect.left + rect.width / 2));
     const spaceBelow = window.innerHeight - rect.bottom;
     const above = spaceBelow < POPUP_HEIGHT && rect.top > spaceBelow;
-    const y = above ? Math.max(12, rect.top - 10) : Math.min(window.innerHeight - 12, rect.bottom + 12);
+    const y = above ? Math.max(12, rect.top - 12) : Math.min(window.innerHeight - 12, rect.bottom + 14);
     const index = sourceText.toLocaleLowerCase().indexOf(selectedText.toLocaleLowerCase());
 
     setPending({ lineId, text: selectedText, startIndex: index >= 0 ? index : undefined, translation: "", x, y, above });
@@ -121,28 +126,67 @@ export function useSelectionTranslate({
     }
   }, []);
 
-  // 移动端长按选词不会触发 onMouseUp，通过 selectionchange 快速防抖自动捕获。
+  // 统一处理 PC 拖拽松手与移动端长按/拖动选词手柄：按下过程中不频繁翻译，松手后立即弹出。
   useEffect(() => {
     let timer: number | null = null;
-    const onSelectionChange = () => {
+    let isPointerDown = false;
+
+    const tryCaptureFromSelection = () => {
+      if (document.activeElement?.closest("[data-selection-popup]")) return;
+      const sel = window.getSelection();
+      const text = (sel?.toString() ?? "").replace(/\s+/g, " ").trim();
+      if (!text || !sel?.rangeCount) return;
+      const node = sel.anchorNode;
+      const el = node instanceof Element ? node : node?.parentElement ?? null;
+      const lineEl = el?.closest<HTMLElement>("[data-transcript-line]");
+      const enEl = el?.closest<HTMLElement>("[data-cue-en]");
+      if (!lineEl || !enEl) return;
+      const lineId = lineEl.dataset.transcriptLine;
+      const sourceText = (enEl.textContent ?? "").replace(/\s+/g, " ").trim();
+      if (lineId && sourceText) void capture(lineId, sourceText);
+    };
+
+    const scheduleCapture = (delayMs: number) => {
       if (timer !== null) window.clearTimeout(timer);
       timer = window.setTimeout(() => {
-        const sel = window.getSelection();
-        const text = (sel?.toString() ?? "").replace(/\s+/g, " ").trim();
-        if (!text || !sel?.rangeCount) return;
-        const node = sel.anchorNode;
-        const el = node instanceof Element ? node : node?.parentElement ?? null;
-        const lineEl = el?.closest<HTMLElement>("[data-transcript-line]");
-        const enEl = el?.closest<HTMLElement>("[data-cue-en]");
-        if (!lineEl || !enEl) return;
-        const lineId = lineEl.dataset.transcriptLine;
-        const sourceText = (enEl.textContent ?? "").replace(/\s+/g, " ").trim();
-        if (lineId && sourceText) void capture(lineId, sourceText);
-      }, 60);
+        timer = null;
+        tryCaptureFromSelection();
+      }, delayMs);
     };
+
+    const onPointerDown = (event: Event) => {
+      const target = event.target as HTMLElement | null;
+      if (target?.closest("[data-selection-popup]")) return;
+      isPointerDown = true;
+      if (timer !== null) {
+        window.clearTimeout(timer);
+        timer = null;
+      }
+    };
+
+    const onPointerUp = (event: Event) => {
+      const target = event.target as HTMLElement | null;
+      if (target?.closest("[data-selection-popup]")) return;
+      isPointerDown = false;
+      scheduleCapture(24);
+    };
+
+    const onSelectionChange = () => {
+      if (isPointerDown) return;
+      scheduleCapture(180);
+    };
+
+    document.addEventListener("pointerdown", onPointerDown, true);
+    document.addEventListener("touchstart", onPointerDown, true);
+    document.addEventListener("pointerup", onPointerUp, true);
+    document.addEventListener("touchend", onPointerUp, true);
     document.addEventListener("selectionchange", onSelectionChange);
     return () => {
       if (timer !== null) window.clearTimeout(timer);
+      document.removeEventListener("pointerdown", onPointerDown, true);
+      document.removeEventListener("touchstart", onPointerDown, true);
+      document.removeEventListener("pointerup", onPointerUp, true);
+      document.removeEventListener("touchend", onPointerUp, true);
       document.removeEventListener("selectionchange", onSelectionChange);
     };
   }, [capture]);

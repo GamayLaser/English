@@ -352,12 +352,6 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
             >
               <span className="opacity-85">{activeNav.icon}</span>
               <span>{activeNav.label}</span>
-              {stats.wrongPending > 0 && (
-                <span
-                  className="h-1.5 w-1.5 rounded-full"
-                  style={{ background: "var(--accent-secondary)" }}
-                />
-              )}
               <svg
                 width="12"
                 height="12"

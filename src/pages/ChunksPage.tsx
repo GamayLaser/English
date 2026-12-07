@@ -1,10 +1,8 @@
-import { useEffect, useMemo, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router";
 import { EnglishButton, EnglishEmptyState, EnglishFilterTabs, EnglishPageHeader } from "../components/english/EnglishUi";
 import { Card, Modal, SearchField } from "../components/ui";
-import { uiFieldClassName, uiFieldStyle } from "../components/ui/styles";
 import {
-  addUserChunk,
   getDueUserChunks,
   loadUserChunks,
   recordUserChunkReview,
@@ -22,9 +20,29 @@ type SourceFilter = "all" | "novel" | "podcast" | "shows" | "card" | "translator
 
 function SpeakerIcon() {
   return (
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
       <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+    </svg>
+  );
+}
+
+function MasteredIcon() {
+  return (
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
+  );
+}
+
+function TrashIcon() {
+  return (
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <polyline points="3 6 5 6 21 6" />
+      <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+      <path d="M10 11v6" />
+      <path d="M14 11v6" />
+      <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2" />
     </svg>
   );
 }
@@ -58,11 +76,6 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
   const [reviewQueue, setReviewQueue] = useState<UserChunk[]>([]);
   const [reviewIdx, setReviewIdx] = useState(0);
   const [revealed, setRevealed] = useState(false);
-
-  const [addOpen, setAddOpen] = useState(false);
-  const [newEn, setNewEn] = useState("");
-  const [newZh, setNewZh] = useState("");
-  const [newContext, setNewContext] = useState("");
 
   useEffect(() => {
     const refresh = () => setTick((t) => t + 1);
@@ -121,22 +134,6 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
     setReviewOpen(true);
   }
 
-  function handleAddChunk(e: FormEvent) {
-    e.preventDefault();
-    if (!newEn.trim()) return;
-    addUserChunk({
-      en: newEn.trim(),
-      zh: newZh.trim(),
-      context: newContext.trim() || undefined,
-      source: "card",
-    });
-    setNewEn("");
-    setNewZh("");
-    setNewContext("");
-    setAddOpen(false);
-    setTick((t) => t + 1);
-  }
-
   const activeReviewChunk = reviewQueue[reviewIdx] ?? null;
   const unmasteredInView = filteredChunks.filter((ch) => !ch.mastered).length;
 
@@ -148,16 +145,11 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
         title="我的收藏"
         description="集中管理你在小说、播客、影视与词卡中收藏的地道表达，支持按来源筛选与间隔重复回译复习。"
         aside={
-          <>
-            {counts.pending > 0 && (
-              <EnglishButton variant="primary" c={c} onClick={startChunkReview}>
-                开始复习 ({dueChunks.length || counts.pending})
-              </EnglishButton>
-            )}
-            <EnglishButton variant="secondary" c={c} onClick={() => setAddOpen(true)}>
-              + 新增收藏
+          counts.pending > 0 ? (
+            <EnglishButton variant="primary" c={c} onClick={startChunkReview}>
+              开始复习 ({dueChunks.length || counts.pending})
             </EnglishButton>
-          </>
+          ) : undefined
         }
       >
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">
@@ -206,14 +198,9 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
           title="还没有收藏"
           description="去「小说」划词收藏、或在「播客」「影视」「词卡」里点收藏，地道表达就会自动汇总到这里。"
           action={
-            <div className="flex flex-wrap justify-center gap-2">
-              <EnglishButton variant="primary" c={c} onClick={() => navigate("/reading")}>
-                去读小说收集
-              </EnglishButton>
-              <EnglishButton variant="secondary" c={c} onClick={() => setAddOpen(true)}>
-                手动添加一条
-              </EnglishButton>
-            </div>
+            <EnglishButton variant="primary" c={c} onClick={() => navigate("/reading")}>
+              去读小说收集
+            </EnglishButton>
           }
         />
       ) : (
@@ -289,28 +276,19 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
                       style={{ background: c.bg, border: `1px solid ${c.borderSub}` }}
                     >
                       <div>
-                        <div className="flex items-start justify-between gap-2">
-                          <p className="text-[15px] font-semibold leading-snug break-words" style={{ color: c.fg }} lang="en">
-                            {chunk.en}
-                          </p>
-                          <button
-                            type="button"
-                            onClick={() => speakVocabText(chunk.en, 0.9)}
-                            className="grid size-7 shrink-0 place-items-center rounded-full cursor-pointer"
-                            style={{ background: c.accentDim, color: c.accent }}
-                            aria-label="朗读收藏"
-                          >
-                            <SpeakerIcon />
-                          </button>
-                        </div>
+                        <p className="text-[15px] font-semibold leading-snug break-words" style={{ color: c.fg }} lang="en">
+                          {chunk.en}
+                        </p>
                         {chunk.zh && (
                           <p className="mt-1.5 text-xs leading-relaxed" style={{ color: c.fgSub }}>
                             {chunk.zh}
                           </p>
                         )}
-                        <div className="mt-2 flex flex-wrap items-center gap-1.5">
+                      </div>
+                      <div className="flex items-center justify-between gap-2 pt-2 border-t" style={{ borderColor: c.borderSub }}>
+                        <div className="flex flex-wrap items-center gap-1.5 min-w-0">
                           <span
-                            className="rounded-md px-1.5 py-0.5 text-xs font-semibold"
+                            className="rounded-md px-1.5 py-0.5 text-xs font-semibold shrink-0"
                             style={{ background: c.inputBg, color: c.fgMuted }}
                           >
                             {SOURCE_LABELS[bucket]}
@@ -321,31 +299,39 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
                             </span>
                           )}
                         </div>
-                      </div>
-                      <div className="flex items-center justify-between gap-2 pt-2 border-t" style={{ borderColor: c.borderSub }}>
-                        <button
-                          type="button"
-                          onClick={() => toggleUserChunkMastered(chunk.id)}
-                          className="rounded-lg px-2.5 py-1 text-xs font-semibold cursor-pointer"
-                          style={{
-                            background: chunk.mastered ? c.successDim : c.inputBg,
-                            color: chunk.mastered ? c.success : c.fgMuted,
-                          }}
-                        >
-                          {chunk.mastered ? "已掌握 ✓" : "标记掌握"}
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => {
-                            removeUserChunk(chunk.id);
-                            setRemovedChunk(chunk);
-                            setTick((value) => value + 1);
-                          }}
-                          className="text-xs cursor-pointer hover:opacity-80"
-                          style={{ color: c.fgMuted }}
-                        >
-                          移除
-                        </button>
+                        <div className="flex items-center gap-1.5 shrink-0">
+                          <button
+                            type="button"
+                            onClick={() => speakVocabText(chunk.en, 0.9)}
+                            className="vocab-audio-btn"
+                            aria-label="朗读收藏"
+                            title="朗读收藏"
+                          >
+                            <SpeakerIcon />
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => toggleUserChunkMastered(chunk.id)}
+                            className={`vocab-action-btn ${chunk.mastered ? "mastered" : ""}`}
+                            title={chunk.mastered ? "取消掌握" : "标记为已掌握"}
+                            aria-label={chunk.mastered ? "取消掌握" : "标记为已掌握"}
+                          >
+                            <MasteredIcon />
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => {
+                              removeUserChunk(chunk.id);
+                              setRemovedChunk(chunk);
+                              setTick((value) => value + 1);
+                            }}
+                            className="vocab-action-btn"
+                            title="移除收藏"
+                            aria-label="移除收藏"
+                          >
+                            <TrashIcon />
+                          </button>
+                        </div>
                       </div>
                     </div>
                   );
@@ -454,50 +440,6 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
             )}
           </div>
         ) : null}
-      </Modal>
-
-      {/* Quick Add Chunk Modal */}
-      <Modal c={c} open={addOpen} onClose={() => setAddOpen(false)} label="新增个人收藏" maxWidthClassName="max-w-md">
-        <form onSubmit={handleAddChunk} className="space-y-4">
-          <h3 className="text-base font-semibold" style={{ color: c.fg }}>
-            新增一条收藏
-          </h3>
-          <div className="space-y-1.5">
-            <label className="block text-xs font-medium" style={{ color: c.fgSub }}>英文表达 *</label>
-            <input
-              required
-              value={newEn}
-              onChange={(e) => setNewEn(e.target.value)}
-              placeholder="例如：get the hang of it"
-              className={uiFieldClassName()}
-              style={uiFieldStyle(c)}
-            />
-          </div>
-          <div className="space-y-1.5">
-            <label className="block text-xs font-medium" style={{ color: c.fgSub }}>中文释义</label>
-            <input
-              value={newZh}
-              onChange={(e) => setNewZh(e.target.value)}
-              placeholder="例如：摸到门道，掌握窍门"
-              className={uiFieldClassName()}
-              style={uiFieldStyle(c)}
-            />
-          </div>
-          <div className="space-y-1.5">
-            <label className="block text-xs font-medium" style={{ color: c.fgSub }}>出处备注（选填）</label>
-            <input
-              value={newContext}
-              onChange={(e) => setNewContext(e.target.value)}
-              placeholder="例如：日常口语 / 第 3 集"
-              className={uiFieldClassName()}
-              style={uiFieldStyle(c)}
-            />
-          </div>
-          <div className="flex justify-end gap-2 pt-1">
-            <EnglishButton type="button" variant="ghost" c={c} onClick={() => setAddOpen(false)}>取消</EnglishButton>
-            <EnglishButton type="submit" variant="primary" c={c}>保存收藏</EnglishButton>
-          </div>
-        </form>
       </Modal>
     </div>
   );
