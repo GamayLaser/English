@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0191-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0191-002",
       "text": "Did you set your clock forward for daylight savings time?",
       "startSec": 5.8,
-      "endSec": 8.24
+      "endSec": 8.24,
+      "zh": "你为夏令时把钟拨快了吗？"
     },
     {
       "id": "englishpod-dialogue-0191-003",
       "text": "What?",
       "startSec": 8.5,
-      "endSec": 8.94
+      "endSec": 8.94,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0191-004",
       "text": "Why do we have to do that?",
       "startSec": 9.2,
-      "endSec": 10.52
+      "endSec": 10.52,
+      "zh": "我们为什么要这么做？"
     },
     {
       "id": "englishpod-dialogue-0191-005",
       "text": "Well, at the start of the spring we usually have more daylight in the mornings and less in the afternoon.",
       "startSec": 11.0,
-      "endSec": 15.68
+      "endSec": 15.68,
+      "zh": "嗯，在春天开始的时候，我们通常上午日照更多，下午日照更少。"
     },
     {
       "id": "englishpod-dialogue-0191-006",
       "text": "This is basically due to our position on the planet and the rotation of the Earth.",
       "startSec": 16.08,
-      "endSec": 19.46
+      "endSec": 19.46,
+      "zh": "这基本上是由于我们在地球上的位置和地球的自转造成的。"
     },
     {
       "id": "englishpod-dialogue-0191-007",
       "text": "In any case, to take better advantage of the daylight available, we compensate by moving our clocks forward one hour.",
       "startSec": 19.66,
-      "endSec": 25.12
+      "endSec": 25.12,
+      "zh": "无论如何，为了更好地利用可用的日光，我们通过把时钟拨快一小时来补偿。"
     },
     {
       "id": "englishpod-dialogue-0191-008",
       "text": "I see.",
       "startSec": 25.32,
-      "endSec": 25.98
+      "endSec": 25.98,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0191-009",
       "text": "That's convenient.",
       "startSec": 26.16,
-      "endSec": 26.98
+      "endSec": 26.98,
+      "zh": "那很方便。"
     },
     {
       "id": "englishpod-dialogue-0191-010",
       "text": "I never understood things like this, such as GMT.",
       "startSec": 27.3,
-      "endSec": 30.24
+      "endSec": 30.24,
+      "zh": "我从来不明白这类事情，比如 GMT。"
     },
     {
       "id": "englishpod-dialogue-0191-011",
       "text": "I never know what time zone we are in or when to change my clock.",
       "startSec": 30.49,
-      "endSec": 33.91
+      "endSec": 33.91,
+      "zh": "我从来不知道我们在哪个时区，或者什么时候该调我的钟。"
     },
     {
       "id": "englishpod-dialogue-0191-012",
       "text": "That just stands for Greenwich Mean Time.",
       "startSec": 34.21,
-      "endSec": 36.43
+      "endSec": 36.43,
+      "zh": "那只是格林尼治标准时间的缩写。"
     },
     {
       "id": "englishpod-dialogue-0191-013",
       "text": "Here in California, we're in Pacific Standard Time.",
       "startSec": 36.75,
-      "endSec": 39.23
+      "endSec": 39.23,
+      "zh": "在加州，我们用的是太平洋标准时间。"
     },
     {
       "id": "englishpod-dialogue-0191-014",
       "text": "That is eight time zones west of Greenwich.",
       "startSec": 39.35,
-      "endSec": 41.33
+      "endSec": 41.33,
+      "zh": "那是格林尼治以西八个时区。"
     },
     {
       "id": "englishpod-dialogue-0191-015",
       "text": "Remember when we were in Beijing?",
       "startSec": 41.63,
-      "endSec": 42.89
+      "endSec": 42.89,
+      "zh": "还记得我们在北京的时候吗？"
     },
     {
       "id": "englishpod-dialogue-0191-016",
       "text": "Well then we were in China Standard Time and that's eight time zones east of Greenwich.",
       "startSec": 43.35,
-      "endSec": 47.43
+      "endSec": 47.43,
+      "zh": "那时我们用的是中国标准时间，那是格林尼治以东八个时区。"
     },
     {
       "id": "englishpod-dialogue-0191-017",
       "text": "That's why it was so weird traveling from Beijing to LA because of the huge time difference.",
       "startSec": 47.67,
-      "endSec": 53.07
+      "endSec": 53.07,
+      "zh": "这就是为什么从北京飞到洛杉矶感觉很奇怪，因为时差太大了。"
     },
     {
       "id": "englishpod-dialogue-0191-018",
       "text": "Even though we left Beijing at noon and flew for more than 8 hours, we still arrived in LA the same day at noon.",
       "startSec": 53.51,
-      "endSec": 60.45
+      "endSec": 60.45,
+      "zh": "尽管我们中午离开北京，飞了八个多小时，我们还是在同一天中午到达洛杉矶。"
     },
     {
       "id": "englishpod-dialogue-0191-019",
       "text": "It's like we went back in time!",
       "startSec": 60.81,
-      "endSec": 62.51
+      "endSec": 62.51,
+      "zh": "就像我们回到了过去！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "夏令时和时区",
+  "contentZh": "EnglishPod.com。\n你为夏令时把钟拨快了吗？\n什么？\n我们为什么要这么做？\n嗯，在春天开始的时候，我们通常上午日照更多，下午日照更少。\n这基本上是由于我们在地球上的位置和地球的自转造成的。\n无论如何，为了更好地利用可用的日光，我们通过把时钟拨快一小时来补偿。\n我明白了。\n那很方便。\n我从来不明白这类事情，比如 GMT。\n我从来不知道我们在哪个时区，或者什么时候该调我的钟。\n那只是格林尼治标准时间的缩写。\n在加州，我们用的是太平洋标准时间。\n那是格林尼治以西八个时区。\n还记得我们在北京的时候吗？\n那时我们用的是中国标准时间，那是格林尼治以东八个时区。\n这就是为什么从北京飞到洛杉矶感觉很奇怪，因为时差太大了。\n尽管我们中午离开北京，飞了八个多小时，我们还是在同一天中午到达洛杉矶。\n就像我们回到了过去！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "d76b127f8795fb7f50f61c43941ec0fac32031aae926815fa3c5f326c71a7f0d",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

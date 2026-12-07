@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0288-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0288-002",
       "text": "I have made up my mind I'm getting a tattoo.",
       "startSec": 5.65,
-      "endSec": 8.49
+      "endSec": 8.49,
+      "zh": "我下定决心了，我要去纹身。"
     },
     {
       "id": "englishpod-dialogue-0288-003",
       "text": "Really?",
       "startSec": 8.69,
-      "endSec": 9.31
+      "endSec": 9.31,
+      "zh": "真的吗？"
     },
     {
       "id": "englishpod-dialogue-0288-004",
       "text": "Are you sure?",
       "startSec": 9.39,
-      "endSec": 10.11
+      "endSec": 10.11,
+      "zh": "你确定？"
     },
     {
       "id": "englishpod-dialogue-0288-005",
       "text": "Yeah, why not?",
       "startSec": 10.39,
-      "endSec": 11.61
+      "endSec": 11.61,
+      "zh": "是啊，为什么不呢？"
     },
     {
       "id": "englishpod-dialogue-0288-006",
       "text": "They're trendy and look great.",
       "startSec": 11.91,
-      "endSec": 13.61
+      "endSec": 13.61,
+      "zh": "纹身很时髦，看起来也很棒。"
     },
     {
       "id": "englishpod-dialogue-0288-007",
       "text": "I want to get a dragon on my arm or maybe a tiger on my back.",
       "startSec": 13.87,
-      "endSec": 18.47
+      "endSec": 18.47,
+      "zh": "我想在胳膊上纹条龙，或者在后背纹只老虎。"
     },
     {
       "id": "englishpod-dialogue-0288-008",
       "text": "Yeah, but it's something that you'll have forever.",
       "startSec": 18.93,
-      "endSec": 21.61
+      "endSec": 21.61,
+      "zh": "是啊，但纹身会跟你一辈子。"
     },
     {
       "id": "englishpod-dialogue-0288-009",
       "text": "They use indelible ink that can only be removed with laser treatment.",
       "startSec": 21.79,
-      "endSec": 25.95
+      "endSec": 25.95,
+      "zh": "他们用的是不褪色的墨水，只能通过激光治疗才能去除。"
     },
     {
       "id": "englishpod-dialogue-0288-010",
       "text": "On top of all of that I've heard it hurts a lot.",
       "startSec": 26.19,
-      "endSec": 29.21
+      "endSec": 29.21,
+      "zh": "除此之外，我还听说纹身特别疼。"
     },
     {
       "id": "englishpod-dialogue-0288-011",
       "text": "Really?",
       "startSec": 29.45,
-      "endSec": 30.03
+      "endSec": 30.03,
+      "zh": "真的吗？"
     },
     {
       "id": "englishpod-dialogue-0288-012",
       "text": "Of course!",
       "startSec": 30.41,
-      "endSec": 31.27
+      "endSec": 31.27,
+      "zh": "当然！"
     },
     {
       "id": "englishpod-dialogue-0288-013",
       "text": "They use this machine with a needle that pokes your skin and inserts the ink.",
       "startSec": 31.71,
-      "endSec": 36.23
+      "endSec": 36.23,
+      "zh": "他们用带针的机器扎你的皮肤，把墨水注进去。"
     },
     {
       "id": "englishpod-dialogue-0288-014",
       "text": "Oh, I didn't know that.",
       "startSec": 36.45,
-      "endSec": 38.41
+      "endSec": 38.41,
+      "zh": "哦，我不知道是这样。"
     },
     {
       "id": "englishpod-dialogue-0288-015",
       "text": "I thought they just painted on your skin or something.",
       "startSec": 38.93,
-      "endSec": 41.71
+      "endSec": 41.71,
+      "zh": "我还以为他们只是在皮肤上画上去之类的。"
     },
     {
       "id": "englishpod-dialogue-0288-016",
       "text": "I think you should reconsider and do some more research about tattoos.",
       "startSec": 42.03,
-      "endSec": 45.41
+      "endSec": 45.41,
+      "zh": "我觉得你应该再考虑一下，多了解了解纹身。"
     },
     {
       "id": "englishpod-dialogue-0288-017",
       "text": "Also, find out where the nearest tattoo parlor is and make sure that you sterilize needles and the place is hygienic.",
       "startSec": 46.07,
-      "endSec": 52.47
+      "endSec": 52.47,
+      "zh": "还有，找找最近的纹身店，确保针头是消过毒的，店里也干净卫生。"
     },
     {
       "id": "englishpod-dialogue-0288-018",
       "text": "Maybe I should just get a tongue piercing.",
       "startSec": 53.59,
-      "endSec": 56.09
+      "endSec": 56.09,
+      "zh": "也许我该去打个舌钉。"
     },
     {
       "id": "englishpod-dialogue-0288-019",
       "text": "Eww!",
       "startSec": 56.37,
-      "endSec": 56.93
+      "endSec": 56.93,
+      "zh": "咦！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "周末——纹身",
+  "contentZh": "EnglishPod.com。\n我下定决心了，我要去纹身。\n真的吗？\n你确定？\n是啊，为什么不呢？\n纹身很时髦，看起来也很棒。\n我想在胳膊上纹条龙，或者在后背纹只老虎。\n是啊，但纹身会跟你一辈子。\n他们用的是不褪色的墨水，只能通过激光治疗才能去除。\n除此之外，我还听说纹身特别疼。\n真的吗？\n当然！\n他们用带针的机器扎你的皮肤，把墨水注进去。\n哦，我不知道是这样。\n我还以为他们只是在皮肤上画上去之类的。\n我觉得你应该再考虑一下，多了解了解纹身。\n还有，找找最近的纹身店，确保针头是消过毒的，店里也干净卫生。\n也许我该去打个舌钉。\n咦！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "388b046329cccde93fb7c50575d8bb79f37ad2bfc8cdeae5084295ce35217ff9",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,226 +14,271 @@
       "id": "englishpod-dialogue-0094-001",
       "text": "What's up?",
       "startSec": 8.38,
-      "endSec": 9.0
+      "endSec": 9.0,
+      "zh": "怎么了？"
     },
     {
       "id": "englishpod-dialogue-0094-002",
       "text": "You don't look too good.",
       "startSec": 9.0,
-      "endSec": 9.68
+      "endSec": 9.68,
+      "zh": "你看起来脸色不太好。"
     },
     {
       "id": "englishpod-dialogue-0094-003",
       "text": "Yeah, my head hurts, that's all.",
       "startSec": 10.42,
-      "endSec": 12.14
+      "endSec": 12.14,
+      "zh": "是啊，我头疼，就这样。"
     },
     {
       "id": "englishpod-dialogue-0094-004",
       "text": "I've been in physics class all day.",
       "startSec": 12.36,
-      "endSec": 13.99
+      "endSec": 13.99,
+      "zh": "我一整天都在上物理课。"
     },
     {
       "id": "englishpod-dialogue-0094-005",
       "text": "It's killer.",
       "startSec": 13.99,
-      "endSec": 14.64
+      "endSec": 14.64,
+      "zh": "累死人了。"
     },
     {
       "id": "englishpod-dialogue-0094-006",
       "text": "I liked physics.",
       "startSec": 15.3,
-      "endSec": 16.18
+      "endSec": 16.18,
+      "zh": "我以前挺喜欢物理的。"
     },
     {
       "id": "englishpod-dialogue-0094-007",
       "text": "It's all math, really.",
       "startSec": 16.18,
-      "endSec": 17.11
+      "endSec": 17.11,
+      "zh": "其实都是数学。"
     },
     {
       "id": "englishpod-dialogue-0094-008",
       "text": "Arcs, curves, velocity.",
       "startSec": 17.11,
-      "endSec": 18.3
+      "endSec": 18.3,
+      "zh": "弧线、曲线、速度。"
     },
     {
       "id": "englishpod-dialogue-0094-009",
       "text": "Cool stuff.",
       "startSec": 18.3,
-      "endSec": 18.94
+      "endSec": 18.94,
+      "zh": "挺酷的。"
     },
     {
       "id": "englishpod-dialogue-0094-010",
       "text": "Yeah, yeah.",
       "startSec": 18.94,
-      "endSec": 19.7
+      "endSec": 19.7,
+      "zh": "是啊，是啊。"
     },
     {
       "id": "englishpod-dialogue-0094-011",
       "text": "But today's lesson was all about the creation of the universe.",
       "startSec": 19.88,
-      "endSec": 23.44
+      "endSec": 23.44,
+      "zh": "但今天的课全是关于宇宙的起源。"
     },
     {
       "id": "englishpod-dialogue-0094-012",
       "text": "A physics class about the creation of the universe?",
       "startSec": 23.84,
-      "endSec": 26.22
+      "endSec": 26.22,
+      "zh": "物理课讲宇宙的起源？"
     },
     {
       "id": "englishpod-dialogue-0094-013",
       "text": "That's some pretty unscientific language there.",
       "startSec": 26.24,
-      "endSec": 28.07
+      "endSec": 28.07,
+      "zh": "这措辞可不太科学。"
     },
     {
       "id": "englishpod-dialogue-0094-014",
       "text": "It sounds more religious to me.",
       "startSec": 28.07,
-      "endSec": 29.46
+      "endSec": 29.46,
+      "zh": "我觉得听起来更像宗教。"
     },
     {
       "id": "englishpod-dialogue-0094-015",
       "text": "It's all religion.",
       "startSec": 29.48,
-      "endSec": 30.62
+      "endSec": 30.62,
+      "zh": "全都是宗教。"
     },
     {
       "id": "englishpod-dialogue-0094-016",
       "text": "Take the theory of the Big Bang.",
       "startSec": 31.08,
-      "endSec": 32.67
+      "endSec": 32.67,
+      "zh": "就拿大爆炸理论来说吧。"
     },
     {
       "id": "englishpod-dialogue-0094-017",
       "text": "How is it possible that all of stuff in the universe comes from an explosion.",
       "startSec": 32.67,
-      "endSec": 36.7
+      "endSec": 36.7,
+      "zh": "宇宙中所有的物质怎么可能来自一场爆炸呢？"
     },
     {
       "id": "englishpod-dialogue-0094-018",
       "text": "That's no better than Atlas carrying the globe on his back, or African myths about turtles and stuff.",
       "startSec": 37.12,
-      "endSec": 41.14
+      "endSec": 41.14,
+      "zh": "这跟阿特拉斯把地球扛在背上，或者非洲神话里乌龟什么的，没什么两样。"
     },
     {
       "id": "englishpod-dialogue-0094-019",
       "text": "Turtles?",
       "startSec": 41.38,
-      "endSec": 41.97
+      "endSec": 41.97,
+      "zh": "乌龟？"
     },
     {
       "id": "englishpod-dialogue-0094-020",
       "text": "Whatever.",
       "startSec": 41.97,
-      "endSec": 42.54
+      "endSec": 42.54,
+      "zh": "随便啦。"
     },
     {
       "id": "englishpod-dialogue-0094-021",
       "text": "Look, all that's required for the creation of matter is an imbalance of particles and anti-particles.",
       "startSec": 42.68,
-      "endSec": 47.8
+      "endSec": 47.8,
+      "zh": "听着，创造物质只需要粒子和反粒子的不平衡。"
     },
     {
       "id": "englishpod-dialogue-0094-022",
       "text": "At least, that's what the math says.",
       "startSec": 47.82,
-      "endSec": 49.2
+      "endSec": 49.2,
+      "zh": "至少数学是这么说的。"
     },
     {
       "id": "englishpod-dialogue-0094-023",
       "text": "Math?",
       "startSec": 49.3,
-      "endSec": 49.91
+      "endSec": 49.91,
+      "zh": "数学？"
     },
     {
       "id": "englishpod-dialogue-0094-024",
       "text": "Shmath?",
       "startSec": 49.91,
-      "endSec": 50.59
+      "endSec": 50.59,
+      "zh": "数学个鬼？"
     },
     {
       "id": "englishpod-dialogue-0094-025",
       "text": "What's the evidence?",
       "startSec": 50.59,
-      "endSec": 51.4
+      "endSec": 51.4,
+      "zh": "证据呢？"
     },
     {
       "id": "englishpod-dialogue-0094-026",
       "text": "There is evidence.",
       "startSec": 51.8,
-      "endSec": 52.86
+      "endSec": 52.86,
+      "zh": "有证据啊。"
     },
     {
       "id": "englishpod-dialogue-0094-027",
       "text": "You know Edwin Hubble, the guy who in the early 20th century was the first scientist to measure the drift of matter in the universe, thus advancing notions of an expanding universe.",
       "startSec": 53.2,
-      "endSec": 62.58
+      "endSec": 62.58,
+      "zh": "你知道埃德温·哈勃吧，就是20世纪初第一个测量宇宙中物质漂移的科学家，从而推动了宇宙膨胀的概念。"
     },
     {
       "id": "englishpod-dialogue-0094-028",
       "text": "What would it be expanding from?",
       "startSec": 62.82,
-      "endSec": 64.62
+      "endSec": 64.62,
+      "zh": "那它是从什么膨胀来的？"
     },
     {
       "id": "englishpod-dialogue-0094-029",
       "text": "Well, the Big Bang, duh.",
       "startSec": 64.62,
-      "endSec": 66.28
+      "endSec": 66.28,
+      "zh": "呃，大爆炸啊，废话。"
     },
     {
       "id": "englishpod-dialogue-0094-030",
       "text": "Anyway, it's just a theory.",
       "startSec": 67.04,
-      "endSec": 68.58
+      "endSec": 68.58,
+      "zh": "反正，它只是个理论。"
     },
     {
       "id": "englishpod-dialogue-0094-031",
       "text": "Why do people go around touting theories?",
       "startSec": 69.0,
-      "endSec": 70.7
+      "endSec": 70.7,
+      "zh": "为什么人们到处吹嘘理论？"
     },
     {
       "id": "englishpod-dialogue-0094-032",
       "text": "Where's the rigor in that?",
       "startSec": 70.8,
-      "endSec": 72.24
+      "endSec": 72.24,
+      "zh": "严谨性在哪里？"
     },
     {
       "id": "englishpod-dialogue-0094-033",
       "text": "Dude, don't equivocate.",
       "startSec": 72.48,
-      "endSec": 73.84
+      "endSec": 73.84,
+      "zh": "老兄，别含糊其辞。"
     },
     {
       "id": "englishpod-dialogue-0094-034",
       "text": "A theory only becomes a theory after withstanding, rigorous testing.",
       "startSec": 74.06,
-      "endSec": 77.52
+      "endSec": 77.52,
+      "zh": "一个理论只有在经受住严格检验之后才能成为理论。"
     },
     {
       "id": "englishpod-dialogue-0094-035",
       "text": "You slept through class, didn't you?",
       "startSec": 77.68,
-      "endSec": 79.15
+      "endSec": 79.15,
+      "zh": "你上课睡过去了，是不是？"
     },
     {
       "id": "englishpod-dialogue-0094-036",
       "text": "Ugh, you're making my head hurt again.",
       "startSec": 79.15,
-      "endSec": 81.46
+      "endSec": 81.46,
+      "zh": "呃，你又让我头疼了。"
     },
     {
       "id": "englishpod-dialogue-0094-037",
       "text": "Quit with the questions.",
       "startSec": 81.46,
-      "endSec": 82.58
+      "endSec": 82.58,
+      "zh": "别问了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "宇宙大爆炸理论",
+  "contentZh": "怎么了？\n你看起来脸色不太好。\n是啊，我头疼，就这样。\n我一整天都在上物理课。\n累死人了。\n我以前挺喜欢物理的。\n其实都是数学。\n弧线、曲线、速度。\n挺酷的。\n是啊，是啊。\n但今天的课全是关于宇宙的起源。\n物理课讲宇宙的起源？\n这措辞可不太科学。\n我觉得听起来更像宗教。\n全都是宗教。\n就拿大爆炸理论来说吧。\n宇宙中所有的物质怎么可能来自一场爆炸呢？\n这跟阿特拉斯把地球扛在背上，或者非洲神话里乌龟什么的，没什么两样。\n乌龟？\n随便啦。\n听着，创造物质只需要粒子和反粒子的不平衡。\n至少数学是这么说的。\n数学？\n数学个鬼？\n证据呢？\n有证据啊。\n你知道埃德温·哈勃吧，就是20世纪初第一个测量宇宙中物质漂移的科学家，从而推动了宇宙膨胀的概念。\n那它是从什么膨胀来的？\n呃，大爆炸啊，废话。\n反正，它只是个理论。\n为什么人们到处吹嘘理论？\n严谨性在哪里？\n老兄，别含糊其辞。\n一个理论只有在经受住严格检验之后才能成为理论。\n你上课睡过去了，是不是？\n呃，你又让我头疼了。\n别问了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "7b723e5e03df35924ab59b857334086f86d796b81de03f012d590b5b5f54a4d4",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

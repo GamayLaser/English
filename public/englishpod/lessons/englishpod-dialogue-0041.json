@@ -14,130 +14,159 @@
       "id": "englishpod-dialogue-0041-001",
       "text": "EnglishPod.com",
       "startSec": 0.0,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0041-002",
       "text": "Look!",
       "startSec": 11.62,
-      "endSec": 12.82
+      "endSec": 12.82,
+      "zh": "看！"
     },
     {
       "id": "englishpod-dialogue-0041-003",
       "text": "In a digital world, even the strongest must fight for survival.",
       "startSec": 13.66,
-      "endSec": 18.42
+      "endSec": 18.42,
+      "zh": "在一个数字世界里，即使是最强者也必须为生存而战。"
     },
     {
       "id": "englishpod-dialogue-0041-004",
       "text": "Two people possess a secret so valuable, so powerful, They have to defend it at all costs.",
       "startSec": 22.56,
-      "endSec": 31.98
+      "endSec": 31.98,
+      "zh": "两个人掌握着一个如此珍贵、如此强大的秘密，他们必须不惜一切代价保护它。"
     },
     {
       "id": "englishpod-dialogue-0041-005",
       "text": "I don't care where they are.",
       "startSec": 32.46,
-      "endSec": 34.22
+      "endSec": 34.22,
+      "zh": "我不在乎他们在哪里。"
     },
     {
       "id": "englishpod-dialogue-0041-006",
       "text": "I don't care what it takes.",
       "startSec": 34.44,
-      "endSec": 35.88
+      "endSec": 35.88,
+      "zh": "我不在乎要付出什么代价。"
     },
     {
       "id": "englishpod-dialogue-0041-007",
       "text": "You find them and bring them to me.",
       "startSec": 36.28,
-      "endSec": 39.16
+      "endSec": 39.16,
+      "zh": "你找到他们，把他们带到我这里来。"
     },
     {
       "id": "englishpod-dialogue-0041-008",
       "text": "They only had one chance, and their chance was to fight back.",
       "startSec": 39.82,
-      "endSec": 45.3
+      "endSec": 45.3,
+      "zh": "他们只有一个机会，而他们的机会就是反击。"
     },
     {
       "id": "englishpod-dialogue-0041-009",
       "text": "With a little help from the governor.",
       "startSec": 59.06,
-      "endSec": 61.5
+      "endSec": 61.5,
+      "zh": "在州长的一点帮助下。"
     },
     {
       "id": "englishpod-dialogue-0041-010",
       "text": "This is me.",
       "startSec": 62.8,
-      "endSec": 63.84
+      "endSec": 63.84,
+      "zh": "这就是我。"
     },
     {
       "id": "englishpod-dialogue-0041-011",
       "text": "We have to get them off of there.",
       "startSec": 63.98,
-      "endSec": 65.52
+      "endSec": 65.52,
+      "zh": "我们必须把他们从那里弄走。"
     },
     {
       "id": "englishpod-dialogue-0041-012",
       "text": "No matter what.",
       "startSec": 65.74,
-      "endSec": 66.62
+      "endSec": 66.62,
+      "zh": "无论如何。"
     },
     {
       "id": "englishpod-dialogue-0041-013",
       "text": "Nothing will prevent them from doing their job.",
       "startSec": 67.56,
-      "endSec": 70.38
+      "endSec": 70.38,
+      "zh": "没有什么能阻止他们完成工作。"
     },
     {
       "id": "englishpod-dialogue-0041-014",
       "text": "Double the action.",
       "startSec": 71.34,
-      "endSec": 72.64
+      "endSec": 72.64,
+      "zh": "双倍的动作场面。"
     },
     {
       "id": "englishpod-dialogue-0041-015",
       "text": "Get down!",
       "startSec": 73.14,
-      "endSec": 73.74
+      "endSec": 73.74,
+      "zh": "趴下！"
     },
     {
       "id": "englishpod-dialogue-0041-016",
       "text": "Triple the excitement.",
       "startSec": 74.7,
-      "endSec": 76.1
+      "endSec": 76.1,
+      "zh": "三倍的刺激。"
     },
     {
       "id": "englishpod-dialogue-0041-017",
       "text": "Get down again!",
       "startSec": 76.96,
-      "endSec": 77.72
+      "endSec": 77.72,
+      "zh": "再趴下！"
     },
     {
       "id": "englishpod-dialogue-0041-018",
       "text": "This summer, nothing will stand in their way.",
       "startSec": 78.9,
-      "endSec": 82.26
+      "endSec": 82.26,
+      "zh": "今年夏天，没有什么能阻挡他们。"
     },
     {
       "id": "englishpod-dialogue-0041-019",
       "text": "I'm gonna make them all forget about people.",
       "startSec": 84.6,
-      "endSec": 86.84
+      "endSec": 86.84,
+      "zh": "我要让他们都忘记人类。"
     },
     {
       "id": "englishpod-dialogue-0041-020",
       "text": "Two hosts, one podcast.",
       "startSec": 95.62,
-      "endSec": 98.18
+      "endSec": 98.18,
+      "zh": "两位主持人，一个播客。"
     },
     {
       "id": "englishpod-dialogue-0041-021",
       "text": "EnglishPod, coming to a theater near you.",
       "startSec": 100.28,
-      "endSec": 103.28
+      "endSec": 103.28,
+      "zh": "EnglishPod，即将在你附近的影院上映。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "电影预告片",
+  "contentZh": "EnglishPod.com\n看！\n在一个数字世界里，即使是最强者也必须为生存而战。\n两个人掌握着一个如此珍贵、如此强大的秘密，他们必须不惜一切代价保护它。\n我不在乎他们在哪里。\n我不在乎要付出什么代价。\n你找到他们，把他们带到我这里来。\n他们只有一个机会，而他们的机会就是反击。\n在州长的一点帮助下。\n这就是我。\n我们必须把他们从那里弄走。\n无论如何。\n没有什么能阻止他们完成工作。\n双倍的动作场面。\n趴下！\n三倍的刺激。\n再趴下！\n今年夏天，没有什么能阻挡他们。\n我要让他们都忘记人类。\n两位主持人，一个播客。\nEnglishPod，即将在你附近的影院上映。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "0287a7163b88f1d50e6f1ffba28162d1b6dcb0d7270b80cb1badddfa70a7aa0a",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

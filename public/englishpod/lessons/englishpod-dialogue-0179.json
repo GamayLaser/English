@@ -14,46 +14,61 @@
       "id": "englishpod-dialogue-0179-001",
       "text": "Siad",
       "startSec": 11.94,
-      "endSec": 13.42
+      "endSec": 13.42,
+      "zh": "【原文转写不清】"
     },
     {
       "id": "englishpod-dialogue-0179-002",
       "text": "All is calm,",
       "startSec": 21.78,
-      "endSec": 25.54
+      "endSec": 25.54,
+      "zh": "一切宁静，"
     },
     {
       "id": "englishpod-dialogue-0179-003",
       "text": "all is bright, round young Virgin,",
       "startSec": 27.06,
-      "endSec": 36.72
+      "endSec": 36.72,
+      "zh": "一切明亮，照着年轻的圣母，"
     },
     {
       "id": "englishpod-dialogue-0179-004",
       "text": "Mother and Child.",
       "startSec": 37.9,
-      "endSec": 41.16
+      "endSec": 41.16,
+      "zh": "母亲与圣婴。"
     },
     {
       "id": "englishpod-dialogue-0179-005",
       "text": "Holy infant, so tender and mild,",
       "startSec": 44.6,
-      "endSec": 53.1
+      "endSec": 53.1,
+      "zh": "圣洁的婴儿，如此温柔和顺，"
     },
     {
       "id": "englishpod-dialogue-0179-006",
       "text": "sleeping heavenly peace.",
       "startSec": 54.34,
-      "endSec": 62.3
+      "endSec": 62.3,
+      "zh": "安睡在天赐的平安里。"
     },
     {
       "id": "englishpod-dialogue-0179-007",
       "text": "Sleep in heavenly peace.",
       "startSec": 67.32,
-      "endSec": 76.78
+      "endSec": 76.78,
+      "zh": "安睡在天赐的平安里。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "平安夜",
+  "contentZh": "【原文转写不清】\n一切宁静，\n一切明亮，照着年轻的圣母，\n母亲与圣婴。\n圣洁的婴儿，如此温柔和顺，\n安睡在天赐的平安里。\n安睡在天赐的平安里。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "342da6fdcea1b6abaa65e3596008d9279973f0915ceff9be07fcd29fe5a24780",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

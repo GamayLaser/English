@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0363-001",
       "text": "EnglishPod.com Why",
       "startSec": 1.46,
-      "endSec": 3.52
+      "endSec": 3.52,
+      "zh": "EnglishPod.com 为什么"
     },
     {
       "id": "englishpod-dialogue-0363-002",
       "text": "did your girlfriend break up with you?",
       "startSec": 7.14,
-      "endSec": 8.6
+      "endSec": 8.6,
+      "zh": "你女朋友为什么和你分手？"
     },
     {
       "id": "englishpod-dialogue-0363-003",
       "text": "I don't know.",
       "startSec": 9.06,
-      "endSec": 9.74
+      "endSec": 9.74,
+      "zh": "我不知道。"
     },
     {
       "id": "englishpod-dialogue-0363-004",
       "text": "She said she was tired of me not manning up and being more independent.",
       "startSec": 10.0,
-      "endSec": 13.16
+      "endSec": 13.16,
+      "zh": "她说她受够了我没有男子气概、不够独立。"
     },
     {
       "id": "englishpod-dialogue-0363-005",
       "text": "Which I think is all a bunch of crap.",
       "startSec": 13.6,
-      "endSec": 15.18
+      "endSec": 15.18,
+      "zh": "我觉得这全是胡扯。"
     },
     {
       "id": "englishpod-dialogue-0363-006",
       "text": "Well, you still live with your parents so she does have a point.",
       "startSec": 15.5,
-      "endSec": 19.04
+      "endSec": 19.04,
+      "zh": "不过，你还和父母住在一起，所以她说的也有道理。"
     },
     {
       "id": "englishpod-dialogue-0363-007",
       "text": "What do you mean?",
       "startSec": 19.16,
-      "endSec": 20.04
+      "endSec": 20.04,
+      "zh": "你什么意思？"
     },
     {
       "id": "englishpod-dialogue-0363-008",
       "text": "A lot of people live with their parents.",
       "startSec": 20.06,
-      "endSec": 21.68
+      "endSec": 21.68,
+      "zh": "很多人和父母住在一起。"
     },
     {
       "id": "englishpod-dialogue-0363-009",
       "text": "Especially when rent is so expensive and the slump in the economy.",
       "startSec": 21.72,
-      "endSec": 24.9
+      "endSec": 24.9,
+      "zh": "尤其是房租这么贵，经济又不景气的时候。"
     },
     {
       "id": "englishpod-dialogue-0363-010",
       "text": "Yeah, but you're almost 40.",
       "startSec": 25.34,
-      "endSec": 27.26
+      "endSec": 27.26,
+      "zh": "是啊，可你快40岁了。"
     },
     {
       "id": "englishpod-dialogue-0363-011",
       "text": "Plus, you make good money so there's really no excuse.",
       "startSec": 27.5,
-      "endSec": 30.22
+      "endSec": 30.22,
+      "zh": "而且你收入不错，所以真的没有借口。"
     },
     {
       "id": "englishpod-dialogue-0363-012",
       "text": "It's just simply because you're a mama's boy.",
       "startSec": 30.7,
-      "endSec": 32.78
+      "endSec": 32.78,
+      "zh": "这完全是因为你是个妈宝男。"
     },
     {
       "id": "englishpod-dialogue-0363-013",
       "text": "Whatever dude, I have everything I need.",
       "startSec": 32.91,
-      "endSec": 35.25
+      "endSec": 35.25,
+      "zh": "随便你怎么说，老兄，我需要的都有了。"
     },
     {
       "id": "englishpod-dialogue-0363-014",
       "text": "Why would I move out?",
       "startSec": 35.31,
-      "endSec": 36.33
+      "endSec": 36.33,
+      "zh": "我为什么要搬出去？"
     },
     {
       "id": "englishpod-dialogue-0363-015",
       "text": "Have a great roof over my head, my mom does my laundry and cooks for me.",
       "startSec": 36.67,
-      "endSec": 40.04
+      "endSec": 40.04,
+      "zh": "有个很好的屋顶遮风挡雨，我妈给我洗衣服、做饭。"
     },
     {
       "id": "englishpod-dialogue-0363-016",
       "text": "What else could a guy ask for?",
       "startSec": 40.04,
-      "endSec": 41.39
+      "endSec": 41.39,
+      "zh": "一个男人还能要求什么呢？"
     },
     {
       "id": "englishpod-dialogue-0363-017",
       "text": "Let's agree to disagree.",
       "startSec": 41.71,
-      "endSec": 42.91
+      "endSec": 42.91,
+      "zh": "我们各持己见吧。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "和父母同住",
+  "contentZh": "EnglishPod.com 为什么\n你女朋友为什么和你分手？\n我不知道。\n她说她受够了我没有男子气概、不够独立。\n我觉得这全是胡扯。\n不过，你还和父母住在一起，所以她说的也有道理。\n你什么意思？\n很多人和父母住在一起。\n尤其是房租这么贵，经济又不景气的时候。\n是啊，可你快40岁了。\n而且你收入不错，所以真的没有借口。\n这完全是因为你是个妈宝男。\n随便你怎么说，老兄，我需要的都有了。\n我为什么要搬出去？\n有个很好的屋顶遮风挡雨，我妈给我洗衣服、做饭。\n一个男人还能要求什么呢？\n我们各持己见吧。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "351bd11c6292d52d5e1550ef5ad64ed9cebd4fa71a028f6c559615624d533a96",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

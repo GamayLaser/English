@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0285-001",
       "text": "The air conditioning is not working.",
       "startSec": 6.82,
-      "endSec": 8.74
+      "endSec": 8.74,
+      "zh": "空调坏了。"
     },
     {
       "id": "englishpod-dialogue-0285-002",
       "text": "We need to call a handyman before we start to fry in here.",
       "startSec": 9.0,
-      "endSec": 11.6
+      "endSec": 11.6,
+      "zh": "我们得在热得受不了之前叫个勤杂工来。"
     },
     {
       "id": "englishpod-dialogue-0285-003",
       "text": "Dan is on top of that.",
       "startSec": 11.94,
-      "endSec": 13.32
+      "endSec": 13.32,
+      "zh": "丹已经在处理这件事了。"
     },
     {
       "id": "englishpod-dialogue-0285-004",
       "text": "I think they are also getting the handyman to fix the bathroom toilet that keeps clogging up.",
       "startSec": 13.48,
-      "endSec": 18.78
+      "endSec": 18.78,
+      "zh": "我想他们也会让勤杂工来修一下老是堵住的卫生间马桶。"
     },
     {
       "id": "englishpod-dialogue-0285-005",
       "text": "That would be convenient.",
       "startSec": 18.92,
-      "endSec": 20.16
+      "endSec": 20.16,
+      "zh": "那倒挺方便的。"
     },
     {
       "id": "englishpod-dialogue-0285-006",
       "text": "They might as well ask him to fix the electrical wiring.",
       "startSec": 20.42,
-      "endSec": 22.84
+      "endSec": 22.84,
+      "zh": "他们不妨也让他修一下电线。"
     },
     {
       "id": "englishpod-dialogue-0285-007",
       "text": "The circuit breakers keep going out all the time.",
       "startSec": 23.46,
-      "endSec": 25.64
+      "endSec": 25.64,
+      "zh": "断路器老是跳闸。"
     },
     {
       "id": "englishpod-dialogue-0285-008",
       "text": "It's really annoying.",
       "startSec": 25.7,
-      "endSec": 26.54
+      "endSec": 26.54,
+      "zh": "真烦人。"
     },
     {
       "id": "englishpod-dialogue-0285-009",
       "text": "Yeah, you're right.",
       "startSec": 27.02,
-      "endSec": 28.18
+      "endSec": 28.18,
+      "zh": "是啊，你说得对。"
     },
     {
       "id": "englishpod-dialogue-0285-010",
       "text": "This office is falling apart.",
       "startSec": 28.58,
-      "endSec": 30.52
+      "endSec": 30.52,
+      "zh": "这办公室快散架了。"
     },
     {
       "id": "englishpod-dialogue-0285-011",
       "text": "Frank told me the other day that the gutters outside were clogged and that's why the parking lot was flooded.",
       "startSec": 30.97,
-      "endSec": 36.81
+      "endSec": 36.81,
+      "zh": "弗兰克前几天告诉我，外面的排水沟堵了，所以停车场被淹了。"
     },
     {
       "id": "englishpod-dialogue-0285-012",
       "text": "I know.",
       "startSec": 37.11,
-      "endSec": 37.93
+      "endSec": 37.93,
+      "zh": "我知道。"
     },
     {
       "id": "englishpod-dialogue-0285-013",
       "text": "I was in ankle deep water trying to get to my car that day.",
       "startSec": 38.37,
-      "endSec": 41.47
+      "endSec": 41.47,
+      "zh": "那天我蹚着齐脚踝深的水才走到我的车旁。"
     },
     {
       "id": "englishpod-dialogue-0285-014",
       "text": "The handyman definitely has his work cut out for him.",
       "startSec": 41.91,
-      "endSec": 44.57
+      "endSec": 44.57,
+      "zh": "这个勤杂工肯定有得忙了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "勤杂工",
+  "contentZh": "空调坏了。\n我们得在热得受不了之前叫个勤杂工来。\n丹已经在处理这件事了。\n我想他们也会让勤杂工来修一下老是堵住的卫生间马桶。\n那倒挺方便的。\n他们不妨也让他修一下电线。\n断路器老是跳闸。\n真烦人。\n是啊，你说得对。\n这办公室快散架了。\n弗兰克前几天告诉我，外面的排水沟堵了，所以停车场被淹了。\n我知道。\n那天我蹚着齐脚踝深的水才走到我的车旁。\n这个勤杂工肯定有得忙了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "f895f23193957bbca611596a215dbb02684d48e690363bf7a806b998fd14cfb0",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

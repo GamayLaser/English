@@ -14,214 +14,257 @@
       "id": "englishpod-dialogue-0109-001",
       "text": "EnglishPod.com",
       "startSec": 1.16,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0109-002",
       "text": "Honey, do you have a second?",
       "startSec": 15.58,
-      "endSec": 17.54
+      "endSec": 17.54,
+      "zh": "亲爱的，你有空吗？"
     },
     {
       "id": "englishpod-dialogue-0109-003",
       "text": "Sure.",
       "startSec": 18.04,
-      "endSec": 18.46
+      "endSec": 18.46,
+      "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0109-004",
       "text": "Are you okay?",
       "startSec": 20.66,
-      "endSec": 21.36
+      "endSec": 21.36,
+      "zh": "你还好吗？"
     },
     {
       "id": "englishpod-dialogue-0109-005",
       "text": "You seem a bit worried.",
       "startSec": 21.68,
-      "endSec": 22.6
+      "endSec": 22.6,
+      "zh": "你看起来有点担心。"
     },
     {
       "id": "englishpod-dialogue-0109-006",
       "text": "What's on your mind?",
       "startSec": 22.86,
-      "endSec": 23.48
+      "endSec": 23.48,
+      "zh": "你在想什么？"
     },
     {
       "id": "englishpod-dialogue-0109-007",
       "text": "We need to talk.",
       "startSec": 24.44,
-      "endSec": 26.04
+      "endSec": 26.04,
+      "zh": "我们需要谈谈。"
     },
     {
       "id": "englishpod-dialogue-0109-008",
       "text": "Okay.",
       "startSec": 26.44,
-      "endSec": 27.02
+      "endSec": 27.02,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0109-009",
       "text": "I've been thinking and well I think we need to start seeing other people what why I mean We've had our ups and downs and we have the occasional disagreement, but we're happy together aren't we that's just it I'm not happy anymore Tim.",
       "startSec": 28.08,
-      "endSec": 42.12
+      "endSec": 42.12,
+      "zh": "我一直在想，嗯，我觉得我们应该开始各自和别人约会了。什么？为什么？我是说，我们有过起起落落，偶尔也有分歧，但我们在一起很开心，不是吗？问题就在这，我不再开心了，蒂姆。"
     },
     {
       "id": "englishpod-dialogue-0109-010",
       "text": "It's not you.",
       "startSec": 42.42,
-      "endSec": 43.42
+      "endSec": 43.42,
+      "zh": "不是你的问题。"
     },
     {
       "id": "englishpod-dialogue-0109-011",
       "text": "It's me.",
       "startSec": 43.64,
-      "endSec": 44.06
+      "endSec": 44.06,
+      "zh": "是我的问题。"
     },
     {
       "id": "englishpod-dialogue-0109-012",
       "text": "I Know that I can be hard to deal with and you're a great guy You're the type of guy that any woman would kill for",
       "startSec": 45.02,
-      "endSec": 51.18
+      "endSec": 51.18,
+      "zh": "我知道我可能很难相处，而你是个很好的人。你是那种任何女人都愿意为之疯狂的男人。"
     },
     {
       "id": "englishpod-dialogue-0109-013",
       "text": "So what are you saying?",
       "startSec": 52.58,
-      "endSec": 54.04
+      "endSec": 54.04,
+      "zh": "那你是什么意思？"
     },
     {
       "id": "englishpod-dialogue-0109-014",
       "text": "You're breaking up with me because I'm perfect Tim, you are too good for me.",
       "startSec": 54.32,
-      "endSec": 59.38
+      "endSec": 59.38,
+      "zh": "你要和我分手，因为我太完美了？蒂姆，你对我来说太好了。"
     },
     {
       "id": "englishpod-dialogue-0109-015",
       "text": "You deserve someone who can make you smile and make you happy the way that you made me happy.",
       "startSec": 59.82,
-      "endSec": 65.14
+      "endSec": 65.14,
+      "zh": "你值得一个能让你笑、让你开心的人，就像你曾经让我开心那样。"
     },
     {
       "id": "englishpod-dialogue-0109-016",
       "text": "I could say that I'll be all you need, but that'd be a lie.",
       "startSec": 65.34,
-      "endSec": 68.54
+      "endSec": 68.54,
+      "zh": "我可以说我会成为你需要的一切，但那会是谎言。"
     },
     {
       "id": "englishpod-dialogue-0109-017",
       "text": "I know I'd only hurt you.",
       "startSec": 68.9,
-      "endSec": 70.18
+      "endSec": 70.18,
+      "zh": "我知道我只会伤害你。"
     },
     {
       "id": "englishpod-dialogue-0109-018",
       "text": "I know I'd only make you cry.",
       "startSec": 70.38,
-      "endSec": 72.14
+      "endSec": 72.14,
+      "zh": "我知道我只会让你哭泣。"
     },
     {
       "id": "englishpod-dialogue-0109-019",
       "text": "Baby, come on, don't do this to me.",
       "startSec": 73.02,
-      "endSec": 74.98
+      "endSec": 74.98,
+      "zh": "宝贝，别这样对我。"
     },
     {
       "id": "englishpod-dialogue-0109-020",
       "text": "Whatever it is, we can work it out.",
       "startSec": 75.66,
-      "endSec": 77.2
+      "endSec": 77.2,
+      "zh": "不管是什么问题，我们都可以解决。"
     },
     {
       "id": "englishpod-dialogue-0109-021",
       "text": "Just give me another chance.",
       "startSec": 77.22,
-      "endSec": 78.12
+      "endSec": 78.12,
+      "zh": "再给我一次机会。"
     },
     {
       "id": "englishpod-dialogue-0109-022",
       "text": "I know that we can get through this, but we gotta stick together.",
       "startSec": 78.64,
-      "endSec": 81.2
+      "endSec": 81.2,
+      "zh": "我知道我们能挺过去，但我们必须团结在一起。"
     },
     {
       "id": "englishpod-dialogue-0109-023",
       "text": "Don't leave me.",
       "startSec": 81.32,
-      "endSec": 82.52
+      "endSec": 82.52,
+      "zh": "别离开我。"
     },
     {
       "id": "englishpod-dialogue-0109-024",
       "text": "I can't, Tim.",
       "startSec": 82.52,
-      "endSec": 84.14
+      "endSec": 84.14,
+      "zh": "我不能，蒂姆。"
     },
     {
       "id": "englishpod-dialogue-0109-025",
       "text": "I hope some day you can find some way to understand.",
       "startSec": 84.88,
-      "endSec": 88.18
+      "endSec": 88.18,
+      "zh": "我希望有一天你能找到理解我的方式。"
     },
     {
       "id": "englishpod-dialogue-0109-026",
       "text": "I'm only doing this for you.",
       "startSec": 88.42,
-      "endSec": 89.76
+      "endSec": 89.76,
+      "zh": "我这么做都是为了你。"
     },
     {
       "id": "englishpod-dialogue-0109-027",
       "text": "I don't really want to go, but deep in my heart, I know this is the kindest thing to do.",
       "startSec": 90.6,
-      "endSec": 95.78
+      "endSec": 95.78,
+      "zh": "我真的不想走，但在我内心深处，我知道这是最仁慈的做法。"
     },
     {
       "id": "englishpod-dialogue-0109-028",
       "text": "Laura.",
       "startSec": 95.9,
-      "endSec": 96.22
+      "endSec": 96.22,
+      "zh": "劳拉。"
     },
     {
       "id": "englishpod-dialogue-0109-029",
       "text": "Here are your keys.",
       "startSec": 96.92,
-      "endSec": 97.72
+      "endSec": 97.72,
+      "zh": "这是你的钥匙。"
     },
     {
       "id": "englishpod-dialogue-0109-030",
       "text": "I'll send my sister to pick up the rest of my things next week.",
       "startSec": 98.26,
-      "endSec": 100.98
+      "endSec": 100.98,
+      "zh": "我下周让我妹妹来拿我剩下的东西。"
     },
     {
       "id": "englishpod-dialogue-0109-031",
       "text": "I'm sorry, Tim.",
       "startSec": 101.22,
-      "endSec": 102.08
+      "endSec": 102.08,
+      "zh": "对不起，蒂姆。"
     },
     {
       "id": "englishpod-dialogue-0109-032",
       "text": "I wish you all the best, and I hope that one day we can meet again.",
       "startSec": 102.54,
-      "endSec": 106.1
+      "endSec": 106.1,
+      "zh": "祝你一切顺利，希望有一天我们能再见面。"
     },
     {
       "id": "englishpod-dialogue-0109-033",
       "text": "I'll always love you.",
       "startSec": 106.84,
-      "endSec": 108.0
+      "endSec": 108.0,
+      "zh": "我会永远爱你。"
     },
     {
       "id": "englishpod-dialogue-0109-034",
       "text": "Goodbye.",
       "startSec": 108.7,
-      "endSec": 109.0
+      "endSec": 109.0,
+      "zh": "再见。"
     },
     {
       "id": "englishpod-dialogue-0109-035",
       "text": "EnglishPod.com",
       "startSec": 129.08,
-      "endSec": 131.28
+      "endSec": 131.28,
+      "zh": "EnglishPod.com"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "分手",
+  "contentZh": "EnglishPod.com\n亲爱的，你有空吗？\n当然。\n你还好吗？\n你看起来有点担心。\n你在想什么？\n我们需要谈谈。\n好的。\n我一直在想，嗯，我觉得我们应该开始各自和别人约会了。什么？为什么？我是说，我们有过起起落落，偶尔也有分歧，但我们在一起很开心，不是吗？问题就在这，我不再开心了，蒂姆。\n不是你的问题。\n是我的问题。\n我知道我可能很难相处，而你是个很好的人。你是那种任何女人都愿意为之疯狂的男人。\n那你是什么意思？\n你要和我分手，因为我太完美了？蒂姆，你对我来说太好了。\n你值得一个能让你笑、让你开心的人，就像你曾经让我开心那样。\n我可以说我会成为你需要的一切，但那会是谎言。\n我知道我只会伤害你。\n我知道我只会让你哭泣。\n宝贝，别这样对我。\n不管是什么问题，我们都可以解决。\n再给我一次机会。\n我知道我们能挺过去，但我们必须团结在一起。\n别离开我。\n我不能，蒂姆。\n我希望有一天你能找到理解我的方式。\n我这么做都是为了你。\n我真的不想走，但在我内心深处，我知道这是最仁慈的做法。\n劳拉。\n这是你的钥匙。\n我下周让我妹妹来拿我剩下的东西。\n对不起，蒂姆。\n祝你一切顺利，希望有一天我们能再见面。\n我会永远爱你。\n再见。\nEnglishPod.com",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "19b12449ebbc79b5a21b7335771051a97f9728e05e19b1ed2cb2a159b7f1dad9",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

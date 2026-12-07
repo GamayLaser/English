@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0096-001",
       "text": "EnglishPod.com",
       "startSec": 1.48,
-      "endSec": 2.56
+      "endSec": 2.56,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0096-002",
       "text": "Hey man, I really like your pad.",
       "startSec": 8.0,
-      "endSec": 10.22
+      "endSec": 10.22,
+      "zh": "嘿，哥们儿，我真的很喜欢你的住处。"
     },
     {
       "id": "englishpod-dialogue-0096-003",
       "text": "Those lava lamps are far out.",
       "startSec": 10.28,
-      "endSec": 12.0
+      "endSec": 12.0,
+      "zh": "那些熔岩灯太酷了。"
     },
     {
       "id": "englishpod-dialogue-0096-004",
       "text": "Thanks for letting me crash here tonight.",
       "startSec": 12.36,
-      "endSec": 13.96
+      "endSec": 13.96,
+      "zh": "谢谢你今晚让我在这儿过夜。"
     },
     {
       "id": "englishpod-dialogue-0096-005",
       "text": "It's no problem, brother.",
       "startSec": 14.34,
-      "endSec": 15.76
+      "endSec": 15.76,
+      "zh": "没问题，兄弟。"
     },
     {
       "id": "englishpod-dialogue-0096-006",
       "text": "I wanted a pad where people could come, listen to music, and just hang loose.",
       "startSec": 16.14,
-      "endSec": 20.1
+      "endSec": 20.1,
+      "zh": "我想要一个地方，人们可以来听听音乐，放松一下。"
     },
     {
       "id": "englishpod-dialogue-0096-007",
       "text": "You dig what I'm saying?",
       "startSec": 20.4,
-      "endSec": 21.4
+      "endSec": 21.4,
+      "zh": "你明白我的意思吗？"
     },
     {
       "id": "englishpod-dialogue-0096-008",
       "text": "I dig it, man.",
       "startSec": 21.58,
-      "endSec": 22.68
+      "endSec": 22.68,
+      "zh": "我明白，哥们儿。"
     },
     {
       "id": "englishpod-dialogue-0096-009",
       "text": "We should throw a bash here and make it a really happening scene.",
       "startSec": 22.88,
-      "endSec": 26.14
+      "endSec": 26.14,
+      "zh": "我们应该在这儿办个派对，搞个热闹的场面。"
     },
     {
       "id": "englishpod-dialogue-0096-010",
       "text": "Yeah man, that would be groovy.",
       "startSec": 26.62,
-      "endSec": 29.04
+      "endSec": 29.04,
+      "zh": "是啊，哥们儿，那太棒了。"
     },
     {
       "id": "englishpod-dialogue-0096-011",
       "text": "Hey, I gotta split for a while.",
       "startSec": 29.42,
-      "endSec": 31.04
+      "endSec": 31.04,
+      "zh": "嘿，我得离开一会儿。"
     },
     {
       "id": "englishpod-dialogue-0096-012",
       "text": "Are you okay here by yourself?",
       "startSec": 31.04,
-      "endSec": 32.425
+      "endSec": 32.425,
+      "zh": "你一个人在这儿没事吧？"
     },
     {
       "id": "englishpod-dialogue-0096-013",
       "text": "Don't worry about me brother,",
       "startSec": 32.425,
-      "endSec": 34.07
+      "endSec": 34.07,
+      "zh": "别担心我，兄弟，"
     },
     {
       "id": "englishpod-dialogue-0096-014",
       "text": "you can take care of your business.",
       "startSec": 34.66,
-      "endSec": 36.19
+      "endSec": 36.19,
+      "zh": "你去忙你的事吧。"
     },
     {
       "id": "englishpod-dialogue-0096-015",
       "text": "Alright, peace out.",
       "startSec": 36.19,
-      "endSec": 37.26
+      "endSec": 37.26,
+      "zh": "好的，再见。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "1960年代英语",
+  "contentZh": "EnglishPod.com\n嘿，哥们儿，我真的很喜欢你的住处。\n那些熔岩灯太酷了。\n谢谢你今晚让我在这儿过夜。\n没问题，兄弟。\n我想要一个地方，人们可以来听听音乐，放松一下。\n你明白我的意思吗？\n我明白，哥们儿。\n我们应该在这儿办个派对，搞个热闹的场面。\n是啊，哥们儿，那太棒了。\n嘿，我得离开一会儿。\n你一个人在这儿没事吧？\n别担心我，兄弟，\n你去忙你的事吧。\n好的，再见。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "5547036aa2f377fdc4b7fbedb7bcfce56b07b8ac863b96322375bb5e8dd5721e",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

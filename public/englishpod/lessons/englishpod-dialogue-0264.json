@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0264-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0264-002",
       "text": "What seems to be the problem?",
       "startSec": 7.45,
-      "endSec": 9.29
+      "endSec": 9.29,
+      "zh": "您哪里不舒服？"
     },
     {
       "id": "englishpod-dialogue-0264-003",
       "text": "I have a really bad toothache.",
       "startSec": 9.63,
-      "endSec": 11.79
+      "endSec": 11.79,
+      "zh": "我牙痛得厉害。"
     },
     {
       "id": "englishpod-dialogue-0264-004",
       "text": "My cheek is swollen and I can't eat anything.",
       "startSec": 12.33,
-      "endSec": 15.27
+      "endSec": 15.27,
+      "zh": "脸颊肿了，什么都吃不下。"
     },
     {
       "id": "englishpod-dialogue-0264-005",
       "text": "Let's have a look.",
       "startSec": 15.87,
-      "endSec": 16.83
+      "endSec": 16.83,
+      "zh": "让我看看。"
     },
     {
       "id": "englishpod-dialogue-0264-006",
       "text": "Hmm, this doesn't look too good.",
       "startSec": 18.71,
-      "endSec": 20.69
+      "endSec": 20.69,
+      "zh": "嗯，情况看起来不太好。"
     },
     {
       "id": "englishpod-dialogue-0264-007",
       "text": "I think we may have to pull out your wisdom tooth.",
       "startSec": 20.99,
-      "endSec": 23.35
+      "endSec": 23.35,
+      "zh": "我想我们可能得拔掉你的智齿。"
     },
     {
       "id": "englishpod-dialogue-0264-008",
       "text": "It's pressing against your molars and that's one of the reasons you are experiencing so much pain.",
       "startSec": 23.91,
-      "endSec": 28.25
+      "endSec": 28.25,
+      "zh": "它正顶着你的臼齿，这是你感到这么疼的原因之一。"
     },
     {
       "id": "englishpod-dialogue-0264-009",
       "text": "When you pull my tooth, will you also have to extract the nerve and the root?",
       "startSec": 28.73,
-      "endSec": 34.41
+      "endSec": 34.41,
+      "zh": "拔牙的时候，神经和牙根也要一起拔掉吗？"
     },
     {
       "id": "englishpod-dialogue-0264-010",
       "text": "First, we will take some x-rays and see what we're dealing with.",
       "startSec": 34.76,
-      "endSec": 37.66
+      "endSec": 37.66,
+      "zh": "我们先拍几张X光片，看看具体情况。"
     },
     {
       "id": "englishpod-dialogue-0264-011",
       "text": "I also noticed a small cavity up front here, so you are going to need a filling.",
       "startSec": 37.96,
-      "endSec": 41.72
+      "endSec": 41.72,
+      "zh": "我还注意到前面这里有个小蛀洞，所以你需要补牙。"
     },
     {
       "id": "englishpod-dialogue-0264-012",
       "text": "I guess that's what I get for not flossing or brushing my teeth three times a day.",
       "startSec": 42.2,
-      "endSec": 46.74
+      "endSec": 46.74,
+      "zh": "我想这就是我不每天用牙线、不刷三次牙的下场。"
     },
     {
       "id": "englishpod-dialogue-0264-013",
       "text": "It could be that, or maybe you are eating too many sweets.",
       "startSec": 47.04,
-      "endSec": 50.04
+      "endSec": 50.04,
+      "zh": "可能是这个原因，也可能是你甜食吃得太多了。"
     },
     {
       "id": "englishpod-dialogue-0264-014",
       "text": "In any case, I'll administer an anesthetic and you won't feel a thing.",
       "startSec": 50.66,
-      "endSec": 53.82
+      "endSec": 53.82,
+      "zh": "不管怎样，我会给你打麻药，你就什么感觉都没有了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "牙痛",
+  "contentZh": "EnglishPod.com。\n您哪里不舒服？\n我牙痛得厉害。\n脸颊肿了，什么都吃不下。\n让我看看。\n嗯，情况看起来不太好。\n我想我们可能得拔掉你的智齿。\n它正顶着你的臼齿，这是你感到这么疼的原因之一。\n拔牙的时候，神经和牙根也要一起拔掉吗？\n我们先拍几张X光片，看看具体情况。\n我还注意到前面这里有个小蛀洞，所以你需要补牙。\n我想这就是我不每天用牙线、不刷三次牙的下场。\n可能是这个原因，也可能是你甜食吃得太多了。\n不管怎样，我会给你打麻药，你就什么感觉都没有了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "1b64f16667b78b7397b65bbc0412bac371488a6feba83609e73d2a57c2193226",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

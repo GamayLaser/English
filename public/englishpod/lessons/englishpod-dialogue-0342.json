@@ -14,142 +14,173 @@
       "id": "englishpod-dialogue-0342-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0342-002",
       "text": "Wow, look at all these books!",
       "startSec": 6.95,
-      "endSec": 10.15
+      "endSec": 10.15,
+      "zh": "哇，看看这些书！"
     },
     {
       "id": "englishpod-dialogue-0342-003",
       "text": "I bet I can find a book about anything here!",
       "startSec": 10.51,
-      "endSec": 13.51
+      "endSec": 13.51,
+      "zh": "我打赌在这里什么书都能找到！"
     },
     {
       "id": "englishpod-dialogue-0342-004",
       "text": "Shh, please keep your voice down.",
       "startSec": 13.59,
-      "endSec": 16.0
+      "endSec": 16.0,
+      "zh": "嘘，请小声点。"
     },
     {
       "id": "englishpod-dialogue-0342-005",
       "text": "There are people reading and studying here.",
       "startSec": 16.0,
-      "endSec": 18.09
+      "endSec": 18.09,
+      "zh": "这里有人在阅读和学习。"
     },
     {
       "id": "englishpod-dialogue-0342-006",
       "text": "Okay, I'm sorry.",
       "startSec": 18.81,
-      "endSec": 20.63
+      "endSec": 20.63,
+      "zh": "好的，对不起。"
     },
     {
       "id": "englishpod-dialogue-0342-007",
       "text": "Are you the librarian?",
       "startSec": 20.93,
-      "endSec": 21.93
+      "endSec": 21.93,
+      "zh": "你是图书管理员吗？"
     },
     {
       "id": "englishpod-dialogue-0342-008",
       "text": "Maybe you can help me.",
       "startSec": 22.45,
-      "endSec": 23.71
+      "endSec": 23.71,
+      "zh": "也许你能帮我。"
     },
     {
       "id": "englishpod-dialogue-0342-009",
       "text": "I am looking for a book.",
       "startSec": 23.87,
-      "endSec": 25.53
+      "endSec": 25.53,
+      "zh": "我在找一本书。"
     },
     {
       "id": "englishpod-dialogue-0342-010",
       "text": "Yes, I am.",
       "startSec": 25.73,
-      "endSec": 26.91
+      "endSec": 26.91,
+      "zh": "是的，我是。"
     },
     {
       "id": "englishpod-dialogue-0342-011",
       "text": "You can check our online catalog to search for the book you want based on the genre, title, or if you know the author, I can point you towards the right direction.",
       "startSec": 27.07,
-      "endSec": 35.09
+      "endSec": 35.09,
+      "zh": "你可以查我们的在线目录，根据类型、书名来搜索你想要的书，或者如果你知道作者，我可以给你指个方向。"
     },
     {
       "id": "englishpod-dialogue-0342-012",
       "text": "I'm looking for a book that has nursery rhymes.",
       "startSec": 35.43,
-      "endSec": 38.49
+      "endSec": 38.49,
+      "zh": "我在找一本有童谣的书。"
     },
     {
       "id": "englishpod-dialogue-0342-013",
       "text": "That would be in our children's section, that bookshelf there on the right.",
       "startSec": 38.61,
-      "endSec": 42.15
+      "endSec": 42.15,
+      "zh": "那会在我们的儿童区，右边那个书架。"
     },
     {
       "id": "englishpod-dialogue-0342-014",
       "text": "Okay, I would like to check out these books.",
       "startSec": 49.72,
-      "endSec": 52.5
+      "endSec": 52.5,
+      "zh": "好的，我想借这些书。"
     },
     {
       "id": "englishpod-dialogue-0342-015",
       "text": "Do you have a library card?",
       "startSec": 52.84,
-      "endSec": 54.68
+      "endSec": 54.68,
+      "zh": "你有借书证吗？"
     },
     {
       "id": "englishpod-dialogue-0342-016",
       "text": "No, how do I get one?",
       "startSec": 55.14,
-      "endSec": 56.62
+      "endSec": 56.62,
+      "zh": "没有，怎么办理？"
     },
     {
       "id": "englishpod-dialogue-0342-017",
       "text": "I just need to see your driver's license or utility bill to prove that you are a resident of this state.",
       "startSec": 56.88,
-      "endSec": 61.98
+      "endSec": 61.98,
+      "zh": "我只需要看一下你的驾照或水电费账单，证明你是本州居民。"
     },
     {
       "id": "englishpod-dialogue-0342-018",
       "text": "Here you go.",
       "startSec": 62.3,
-      "endSec": 63.0
+      "endSec": 63.0,
+      "zh": "给你。"
     },
     {
       "id": "englishpod-dialogue-0342-019",
       "text": "So you're all set.",
       "startSec": 63.82,
-      "endSec": 65.12
+      "endSec": 65.12,
+      "zh": "好了，都办好了。"
     },
     {
       "id": "englishpod-dialogue-0342-020",
       "text": "You can have these books for two weeks.",
       "startSec": 65.16,
-      "endSec": 66.96
+      "endSec": 66.96,
+      "zh": "这些书你可以借两周。"
     },
     {
       "id": "englishpod-dialogue-0342-021",
       "text": "If you need to have them longer, you can bring them here to renew them.",
       "startSec": 67.1,
-      "endSec": 70.26
+      "endSec": 70.26,
+      "zh": "如果你需要借更久，可以把书带到这里来续借。"
     },
     {
       "id": "englishpod-dialogue-0342-022",
       "text": "If you don't, you get charged ten cents a day for each book.",
       "startSec": 70.26,
-      "endSec": 73.16
+      "endSec": 73.16,
+      "zh": "如果不续借，每本书每天收你十美分。"
     },
     {
       "id": "englishpod-dialogue-0342-023",
       "text": "Okay, thanks.",
       "startSec": 73.34,
-      "endSec": 74.28
+      "endSec": 74.28,
+      "zh": "好的，谢谢。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "在图书馆",
+  "contentZh": "EnglishPod.com\n哇，看看这些书！\n我打赌在这里什么书都能找到！\n嘘，请小声点。\n这里有人在阅读和学习。\n好的，对不起。\n你是图书管理员吗？\n也许你能帮我。\n我在找一本书。\n是的，我是。\n你可以查我们的在线目录，根据类型、书名来搜索你想要的书，或者如果你知道作者，我可以给你指个方向。\n我在找一本有童谣的书。\n那会在我们的儿童区，右边那个书架。\n好的，我想借这些书。\n你有借书证吗？\n没有，怎么办理？\n我只需要看一下你的驾照或水电费账单，证明你是本州居民。\n给你。\n好了，都办好了。\n这些书你可以借两周。\n如果你需要借更久，可以把书带到这里来续借。\n如果不续借，每本书每天收你十美分。\n好的，谢谢。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "4bb560288e2ddb631e772b219f7b1ddcebb4a52f8d9e046ad6c1fdbae71bce64",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

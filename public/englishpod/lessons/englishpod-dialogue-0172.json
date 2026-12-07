@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0172-001",
       "text": "EnglishPod.com Thank",
       "startSec": 1.42,
-      "endSec": 3.58
+      "endSec": 3.58,
+      "zh": "EnglishPod.com 感谢"
     },
     {
       "id": "englishpod-dialogue-0172-002",
       "text": "God you were open!",
       "startSec": 7.04,
-      "endSec": 8.48
+      "endSec": 8.48,
+      "zh": "天哪，你们还开着门！"
     },
     {
       "id": "englishpod-dialogue-0172-003",
       "text": "I have an emergency!",
       "startSec": 8.7,
-      "endSec": 9.9
+      "endSec": 9.9,
+      "zh": "我有急事！"
     },
     {
       "id": "englishpod-dialogue-0172-004",
       "text": "Hello Mr. Henson, what can I do for you?",
       "startSec": 10.36,
-      "endSec": 12.52
+      "endSec": 12.52,
+      "zh": "您好，亨森先生，有什么可以帮您的？"
     },
     {
       "id": "englishpod-dialogue-0172-005",
       "text": "I need this dress and this suit dry cleaned ASAP.",
       "startSec": 12.76,
-      "endSec": 16.66
+      "endSec": 16.66,
+      "zh": "我需要这条裙子和这套西装尽快干洗。"
     },
     {
       "id": "englishpod-dialogue-0172-006",
       "text": "Okay, I can have it ready by the end of the week.",
       "startSec": 17.18,
-      "endSec": 19.42
+      "endSec": 19.42,
+      "zh": "好的，我可以在周末前洗好。"
     },
     {
       "id": "englishpod-dialogue-0172-007",
       "text": "No, you don't understand.",
       "startSec": 19.74,
-      "endSec": 21.34
+      "endSec": 21.34,
+      "zh": "不，你没明白。"
     },
     {
       "id": "englishpod-dialogue-0172-008",
       "text": "I need this tomorrow morning.",
       "startSec": 21.68,
-      "endSec": 23.46
+      "endSec": 23.46,
+      "zh": "我明天早上就要。"
     },
     {
       "id": "englishpod-dialogue-0172-009",
       "text": "I accidentally spilled beer all over my wife's dress and we have a wedding to attend tomorrow.",
       "startSec": 23.62,
-      "endSec": 29.06
+      "endSec": 29.06,
+      "zh": "我不小心把啤酒洒在了我妻子的裙子上，我们明天要参加一场婚礼。"
     },
     {
       "id": "englishpod-dialogue-0172-010",
       "text": "She's gonna kill me!",
       "startSec": 29.26,
-      "endSec": 30.36
+      "endSec": 30.36,
+      "zh": "她会杀了我的！"
     },
     {
       "id": "englishpod-dialogue-0172-011",
       "text": "Okay, I can have it ready tomorrow afternoon, but this suit is also very stained.",
       "startSec": 30.51,
-      "endSec": 34.95
+      "endSec": 34.95,
+      "zh": "好的，我可以在明天下午洗好，但这套西装也有很多污渍。"
     },
     {
       "id": "englishpod-dialogue-0172-012",
       "text": "I can't guarantee we can remove it completely.",
       "startSec": 35.35,
-      "endSec": 37.29
+      "endSec": 37.29,
+      "zh": "我不能保证能完全去除。"
     },
     {
       "id": "englishpod-dialogue-0172-013",
       "text": "Fine.",
       "startSec": 37.55,
-      "endSec": 38.17
+      "endSec": 38.17,
+      "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0172-014",
       "text": "Can you also iron and starch this shirt?",
       "startSec": 38.43,
-      "endSec": 41.21
+      "endSec": 41.21,
+      "zh": "你还能把这件衬衫熨一下并上浆吗？"
     },
     {
       "id": "englishpod-dialogue-0172-015",
       "text": "Certainly.",
       "startSec": 41.85,
-      "endSec": 42.01
+      "endSec": 42.01,
+      "zh": "当然可以。"
     },
     {
       "id": "englishpod-dialogue-0172-016",
       "text": "Great.",
       "startSec": 42.39,
-      "endSec": 42.93
+      "endSec": 42.93,
+      "zh": "太好了。"
     },
     {
       "id": "englishpod-dialogue-0172-017",
       "text": "This is our secret.",
       "startSec": 43.17,
-      "endSec": 44.09
+      "endSec": 44.09,
+      "zh": "这是我们之间的秘密。"
     },
     {
       "id": "englishpod-dialogue-0172-018",
       "text": "If you see my wife, say nothing to her about this.",
       "startSec": 44.25,
-      "endSec": 47.03
+      "endSec": 47.03,
+      "zh": "如果你见到我妻子，什么都不要跟她说。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "干洗店",
+  "contentZh": "EnglishPod.com 感谢\n天哪，你们还开着门！\n我有急事！\n您好，亨森先生，有什么可以帮您的？\n我需要这条裙子和这套西装尽快干洗。\n好的，我可以在周末前洗好。\n不，你没明白。\n我明天早上就要。\n我不小心把啤酒洒在了我妻子的裙子上，我们明天要参加一场婚礼。\n她会杀了我的！\n好的，我可以在明天下午洗好，但这套西装也有很多污渍。\n我不能保证能完全去除。\n好吧。\n你还能把这件衬衫熨一下并上浆吗？\n当然可以。\n太好了。\n这是我们之间的秘密。\n如果你见到我妻子，什么都不要跟她说。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "1e9066329020ae1fee39459eed33370c3b3df79f1de3ea3f457f991d291097f4",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

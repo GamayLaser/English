@@ -14,304 +14,362 @@
       "id": "englishpod-dialogue-0224-001",
       "text": "EnglishPod.com",
       "startSec": 1.44,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0224-002",
       "text": "Alright Officer McGraw, give it to me straight.",
       "startSec": 6.26,
-      "endSec": 9.54
+      "endSec": 9.54,
+      "zh": "好了，麦格劳警官，直说吧。"
     },
     {
       "id": "englishpod-dialogue-0224-003",
       "text": "What are we looking at here?",
       "startSec": 9.98,
-      "endSec": 11.02
+      "endSec": 11.02,
+      "zh": "我们这儿是什么情况？"
     },
     {
       "id": "englishpod-dialogue-0224-004",
       "text": "Detective McGee, glad to see you.",
       "startSec": 11.66,
-      "endSec": 13.5
+      "endSec": 13.5,
+      "zh": "麦基警探，很高兴见到你。"
     },
     {
       "id": "englishpod-dialogue-0224-005",
       "text": "We could sure use your expertise on this one.",
       "startSec": 13.88,
-      "endSec": 16.28
+      "endSec": 16.28,
+      "zh": "这个案子我们肯定需要你的专业知识。"
     },
     {
       "id": "englishpod-dialogue-0224-006",
       "text": "It's a break-in, but nothing seems to have been stolen.",
       "startSec": 16.48,
-      "endSec": 19.16
+      "endSec": 19.16,
+      "zh": "是一起入室盗窃案，但好像没丢什么东西。"
     },
     {
       "id": "englishpod-dialogue-0224-007",
       "text": "We received a call from the Bear family at around 10.30 this morning.",
       "startSec": 19.4,
-      "endSec": 23.0
+      "endSec": 23.0,
+      "zh": "今天早上十点半左右，我们接到贝尔家的报警电话。"
     },
     {
       "id": "englishpod-dialogue-0224-008",
       "text": "They had gone out for a walk before breakfast and came home to this mess.",
       "startSec": 23.46,
-      "endSec": 26.96
+      "endSec": 26.96,
+      "zh": "他们早饭前出去散步，回到家就发现这一片狼藉。"
     },
     {
       "id": "englishpod-dialogue-0224-009",
       "text": "Broken chairs and porridge all over the place.",
       "startSec": 27.5,
-      "endSec": 30.36
+      "endSec": 30.36,
+      "zh": "椅子坏了，粥撒得到处都是。"
     },
     {
       "id": "englishpod-dialogue-0224-010",
       "text": "Apparently, Mama Bear had made the porch a little too hot, you see, and they were waiting for it to cool down.",
       "startSec": 30.84,
-      "endSec": 35.84
+      "endSec": 35.84,
+      "zh": "显然，熊妈妈把粥煮得太烫了，他们正等它凉下来。"
     },
     {
       "id": "englishpod-dialogue-0224-011",
       "text": "Okay then, let's start examining the evidence.",
       "startSec": 36.82,
-      "endSec": 38.98
+      "endSec": 38.98,
+      "zh": "那好，我们开始检查证据吧。"
     },
     {
       "id": "englishpod-dialogue-0224-012",
       "text": "Have the forensics team been in yet?",
       "startSec": 39.54,
-      "endSec": 41.2
+      "endSec": 41.2,
+      "zh": "法医小组来过了吗？"
     },
     {
       "id": "englishpod-dialogue-0224-013",
       "text": "Yes, sir.",
       "startSec": 42.08,
-      "endSec": 42.96
+      "endSec": 42.96,
+      "zh": "来过了，长官。"
     },
     {
       "id": "englishpod-dialogue-0224-014",
       "text": "They found some fingerprints on the bowls and are analyzing them back at the lab as we speak.",
       "startSec": 43.3,
-      "endSec": 47.96
+      "endSec": 47.96,
+      "zh": "他们在碗上发现了一些指纹，现在正在实验室里分析。"
     },
     {
       "id": "englishpod-dialogue-0224-015",
       "text": "Hopefully, they will be able to identify the burglar soon.",
       "startSec": 48.58,
-      "endSec": 51.46
+      "endSec": 51.46,
+      "zh": "希望他们很快就能确认入室者的身份。"
     },
     {
       "id": "englishpod-dialogue-0224-016",
       "text": "Hmm...",
       "startSec": 54.06,
-      "endSec": 54.58
+      "endSec": 54.58,
+      "zh": "嗯……"
     },
     {
       "id": "englishpod-dialogue-0224-017",
       "text": "Aha!",
       "startSec": 54.58,
-      "endSec": 54.98
+      "endSec": 54.98,
+      "zh": "啊哈！"
     },
     {
       "id": "englishpod-dialogue-0224-018",
       "text": "What's this?",
       "startSec": 55.62,
-      "endSec": 56.44
+      "endSec": 56.44,
+      "zh": "这是什么？"
     },
     {
       "id": "englishpod-dialogue-0224-019",
       "text": "A strand of golden hair!",
       "startSec": 56.76,
-      "endSec": 58.24
+      "endSec": 58.24,
+      "zh": "一缕金色头发！"
     },
     {
       "id": "englishpod-dialogue-0224-020",
       "text": "This is a very important piece of trace evidence, McGraw.",
       "startSec": 58.56,
-      "endSec": 61.56
+      "endSec": 61.56,
+      "zh": "麦格劳，这是非常重要的微量证据。"
     },
     {
       "id": "englishpod-dialogue-0224-021",
       "text": "It tells me the suspect has long golden hair and very few men have long golden hair.",
       "startSec": 61.82,
-      "endSec": 67.16
+      "endSec": 67.16,
+      "zh": "它告诉我嫌疑人留着金色长发，而很少有男人留金色长发。"
     },
     {
       "id": "englishpod-dialogue-0224-022",
       "text": "So our criminal could be a woman.",
       "startSec": 67.32,
-      "endSec": 69.38
+      "endSec": 69.38,
+      "zh": "所以罪犯可能是个女人。"
     },
     {
       "id": "englishpod-dialogue-0224-023",
       "text": "A woman?",
       "startSec": 70.06,
-      "endSec": 70.84
+      "endSec": 70.84,
+      "zh": "女人？"
     },
     {
       "id": "englishpod-dialogue-0224-024",
       "text": "Was she working alone?",
       "startSec": 71.26,
-      "endSec": 72.28
+      "endSec": 72.28,
+      "zh": "她是单独作案吗？"
     },
     {
       "id": "englishpod-dialogue-0224-025",
       "text": "Did she have an accomplice?",
       "startSec": 72.58,
-      "endSec": 74.34
+      "endSec": 74.34,
+      "zh": "她有同伙吗？"
     },
     {
       "id": "englishpod-dialogue-0224-026",
       "text": "An accomplice?",
       "startSec": 75.04,
-      "endSec": 75.94
+      "endSec": 75.94,
+      "zh": "同伙？"
     },
     {
       "id": "englishpod-dialogue-0224-027",
       "text": "No.",
       "startSec": 75.98,
-      "endSec": 76.36
+      "endSec": 76.36,
+      "zh": "不。"
     },
     {
       "id": "englishpod-dialogue-0224-028",
       "text": "No, McGraw.",
       "startSec": 76.5,
-      "endSec": 77.16
+      "endSec": 77.16,
+      "zh": "不，麦格劳。"
     },
     {
       "id": "englishpod-dialogue-0224-029",
       "text": "She was definitely working alone.",
       "startSec": 77.18,
-      "endSec": 78.82
+      "endSec": 78.82,
+      "zh": "她绝对是单独作案。"
     },
     {
       "id": "englishpod-dialogue-0224-030",
       "text": "See here there are footprints in the porridge.",
       "startSec": 79.24,
-      "endSec": 81.2
+      "endSec": 81.2,
+      "zh": "看这里，粥里有脚印。"
     },
     {
       "id": "englishpod-dialogue-0224-031",
       "text": "Here on the floor, small footprints.",
       "startSec": 81.44,
-      "endSec": 83.54
+      "endSec": 83.54,
+      "zh": "地板上，小脚印。"
     },
     {
       "id": "englishpod-dialogue-0224-032",
       "text": "This tells me that our suspect is small and could possibly be a child.",
       "startSec": 84.08,
-      "endSec": 88.14
+      "endSec": 88.14,
+      "zh": "这告诉我嫌疑人个子很小，可能是个孩子。"
     },
     {
       "id": "englishpod-dialogue-0224-033",
       "text": "A child?",
       "startSec": 88.9,
-      "endSec": 90.0
+      "endSec": 90.0,
+      "zh": "孩子？"
     },
     {
       "id": "englishpod-dialogue-0224-034",
       "text": "Surely not, sir.",
       "startSec": 90.43,
-      "endSec": 91.69
+      "endSec": 91.69,
+      "zh": "肯定不是，长官。"
     },
     {
       "id": "englishpod-dialogue-0224-035",
       "text": "We must follow the clues, McGraw.",
       "startSec": 92.11,
-      "endSec": 94.21
+      "endSec": 94.21,
+      "zh": "我们必须跟着线索走，麦格劳。"
     },
     {
       "id": "englishpod-dialogue-0224-036",
       "text": "The evidence doesn't lie.",
       "startSec": 94.53,
-      "endSec": 95.85
+      "endSec": 95.85,
+      "zh": "证据不会说谎。"
     },
     {
       "id": "englishpod-dialogue-0224-037",
       "text": "Now, let's reconstruct the crime.",
       "startSec": 96.11,
-      "endSec": 97.89
+      "endSec": 97.89,
+      "zh": "现在，我们来重建犯罪过程。"
     },
     {
       "id": "englishpod-dialogue-0224-038",
       "text": "The suspect came in, sat in each chair, breaking the smallest one into little pieces.",
       "startSec": 98.25,
-      "endSec": 103.23
+      "endSec": 103.23,
+      "zh": "嫌疑人进来后，坐了每把椅子，把最小的那把摔成了碎片。"
     },
     {
       "id": "englishpod-dialogue-0224-039",
       "text": "Next, the porridge.",
       "startSec": 103.79,
-      "endSec": 104.93
+      "endSec": 104.93,
+      "zh": "接下来是粥。"
     },
     {
       "id": "englishpod-dialogue-0224-040",
       "text": "She obviously tried to eat it, and because it was so hot, she dropped it on the floor.",
       "startSec": 105.63,
-      "endSec": 109.51
+      "endSec": 109.51,
+      "zh": "她显然想喝粥，但因为太烫，就把它掉在了地上。"
     },
     {
       "id": "englishpod-dialogue-0224-041",
       "text": "Making this mess...",
       "startSec": 110.23,
-      "endSec": 112.21
+      "endSec": 112.21,
+      "zh": "弄成了这一片狼藉……"
     },
     {
       "id": "englishpod-dialogue-0224-042",
       "text": "Hmm, interesting.",
       "startSec": 112.21,
-      "endSec": 113.53
+      "endSec": 113.53,
+      "zh": "嗯，有意思。"
     },
     {
       "id": "englishpod-dialogue-0224-043",
       "text": "These footprints seem to lead upstairs.",
       "startSec": 113.91,
-      "endSec": 115.43
+      "endSec": 115.43,
+      "zh": "这些脚印似乎通向楼上。"
     },
     {
       "id": "englishpod-dialogue-0224-044",
       "text": "McGraw, did your officers clear the scene?",
       "startSec": 115.97,
-      "endSec": 118.23
+      "endSec": 118.23,
+      "zh": "麦格劳，你的手下清理过现场了吗？"
     },
     {
       "id": "englishpod-dialogue-0224-045",
       "text": "Well, there was no one down here.",
       "startSec": 118.71,
-      "endSec": 121.35
+      "endSec": 121.35,
+      "zh": "嗯，楼下没有人。"
     },
     {
       "id": "englishpod-dialogue-0224-046",
       "text": "Maybe we forgot to check upstairs.",
       "startSec": 121.57,
-      "endSec": 123.63
+      "endSec": 123.63,
+      "zh": "也许我们忘了检查楼上。"
     },
     {
       "id": "englishpod-dialogue-0224-047",
       "text": "Hey, what's with all the noise?",
       "startSec": 124.09,
-      "endSec": 125.77
+      "endSec": 125.77,
+      "zh": "嘿，怎么这么吵？"
     },
     {
       "id": "englishpod-dialogue-0224-048",
       "text": "I'm trying to sleep up here.",
       "startSec": 125.89,
-      "endSec": 127.21
+      "endSec": 127.21,
+      "zh": "我正想在上面睡觉呢。"
     },
     {
       "id": "englishpod-dialogue-0224-049",
       "text": "There she is!",
       "startSec": 127.45,
-      "endSec": 128.43
+      "endSec": 128.43,
+      "zh": "她在那儿！"
     },
     {
       "id": "englishpod-dialogue-0224-050",
       "text": "Get her!",
       "startSec": 128.61,
-      "endSec": 129.21
+      "endSec": 129.21,
+      "zh": "抓住她！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "犯罪现场",
+  "contentZh": "EnglishPod.com\n好了，麦格劳警官，直说吧。\n我们这儿是什么情况？\n麦基警探，很高兴见到你。\n这个案子我们肯定需要你的专业知识。\n是一起入室盗窃案，但好像没丢什么东西。\n今天早上十点半左右，我们接到贝尔家的报警电话。\n他们早饭前出去散步，回到家就发现这一片狼藉。\n椅子坏了，粥撒得到处都是。\n显然，熊妈妈把粥煮得太烫了，他们正等它凉下来。\n那好，我们开始检查证据吧。\n法医小组来过了吗？\n来过了，长官。\n他们在碗上发现了一些指纹，现在正在实验室里分析。\n希望他们很快就能确认入室者的身份。\n嗯……\n啊哈！\n这是什么？\n一缕金色头发！\n麦格劳，这是非常重要的微量证据。\n它告诉我嫌疑人留着金色长发，而很少有男人留金色长发。\n所以罪犯可能是个女人。\n女人？\n她是单独作案吗？\n她有同伙吗？\n同伙？\n不。\n不，麦格劳。\n她绝对是单独作案。\n看这里，粥里有脚印。\n地板上，小脚印。\n这告诉我嫌疑人个子很小，可能是个孩子。\n孩子？\n肯定不是，长官。\n我们必须跟着线索走，麦格劳。\n证据不会说谎。\n现在，我们来重建犯罪过程。\n嫌疑人进来后，坐了每把椅子，把最小的那把摔成了碎片。\n接下来是粥。\n她显然想喝粥，但因为太烫，就把它掉在了地上。\n弄成了这一片狼藉……\n嗯，有意思。\n这些脚印似乎通向楼上。\n麦格劳，你的手下清理过现场了吗？\n嗯，楼下没有人。\n也许我们忘了检查楼上。\n嘿，怎么这么吵？\n我正想在上面睡觉呢。\n她在那儿！\n抓住她！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "e6280fd86bb158aca0b71dcf282f8bfef57420be97dbaca45c3a7e8f9a41a492",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

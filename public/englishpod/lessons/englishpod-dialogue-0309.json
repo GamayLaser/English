@@ -14,148 +14,180 @@
       "id": "englishpod-dialogue-0309-001",
       "text": "EnglishPod.com So",
       "startSec": 0.7,
-      "endSec": 3.54
+      "endSec": 3.54,
+      "zh": "EnglishPod.com，那么"
     },
     {
       "id": "englishpod-dialogue-0309-002",
       "text": "where is this mystery restaurant that we're going to?",
       "startSec": 7.29,
-      "endSec": 10.41
+      "endSec": 10.41,
+      "zh": "我们要去的这家神秘餐厅在哪里？"
     },
     {
       "id": "englishpod-dialogue-0309-003",
       "text": "It's an Indian restaurant.",
       "startSec": 10.57,
-      "endSec": 12.21
+      "endSec": 12.21,
+      "zh": "是一家印度餐厅。"
     },
     {
       "id": "englishpod-dialogue-0309-004",
       "text": "I know you have never had Indian food, so I thought you might want to try it.",
       "startSec": 12.47,
-      "endSec": 17.47
+      "endSec": 17.47,
+      "zh": "我知道你从没吃过印度菜，所以我想你可能会想试试。"
     },
     {
       "id": "englishpod-dialogue-0309-005",
       "text": "That sounds great!",
       "startSec": 17.75,
-      "endSec": 19.11
+      "endSec": 19.11,
+      "zh": "听起来太棒了！"
     },
     {
       "id": "englishpod-dialogue-0309-006",
       "text": "I am craving some type of beef dish.",
       "startSec": 19.67,
-      "endSec": 22.09
+      "endSec": 22.09,
+      "zh": "我特别想吃牛肉类的菜。"
     },
     {
       "id": "englishpod-dialogue-0309-007",
       "text": "Well, Indian cuisine actually doesn't serve beef.",
       "startSec": 22.19,
-      "endSec": 25.67
+      "endSec": 25.67,
+      "zh": "嗯，印度菜其实不供应牛肉。"
     },
     {
       "id": "englishpod-dialogue-0309-008",
       "text": "You see cows are a sacred animal, a very important element in the Hindu religion, so beef is not eaten.",
       "startSec": 26.11,
-      "endSec": 32.97
+      "endSec": 32.97,
+      "zh": "你看，牛是神圣的动物，在印度教中是非常重要的元素，所以人们不吃牛肉。"
     },
     {
       "id": "englishpod-dialogue-0309-009",
       "text": "I see.",
       "startSec": 33.25,
-      "endSec": 34.33
+      "endSec": 34.33,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0309-010",
       "text": "So what are we having?",
       "startSec": 34.51,
-      "endSec": 35.61
+      "endSec": 35.61,
+      "zh": "那我们吃什么呢？"
     },
     {
       "id": "englishpod-dialogue-0309-011",
       "text": "Chicken?",
       "startSec": 35.91,
-      "endSec": 36.29
+      "endSec": 36.29,
+      "zh": "鸡肉？"
     },
     {
       "id": "englishpod-dialogue-0309-012",
       "text": "There are many amazing dishes to choose from.",
       "startSec": 36.65,
-      "endSec": 39.67
+      "endSec": 39.67,
+      "zh": "有很多很棒的选择。"
     },
     {
       "id": "englishpod-dialogue-0309-013",
       "text": "We can have some chicken chika masala,",
       "startSec": 39.99,
-      "endSec": 42.23
+      "endSec": 42.23,
+      "zh": "我们可以点鸡肉咖喱鸡（chicken tikka masala），"
     },
     {
       "id": "englishpod-dialogue-0309-014",
       "text": "which is an amazing curry.",
       "startSec": 42.79,
-      "endSec": 44.65
+      "endSec": 44.65,
+      "zh": "这是一道很棒的咖喱。"
     },
     {
       "id": "englishpod-dialogue-0309-015",
       "text": "It's a bit spicy, but I think you can handle it.",
       "startSec": 44.89,
-      "endSec": 47.93
+      "endSec": 47.93,
+      "zh": "有点辣，但我觉得你能接受。"
     },
     {
       "id": "englishpod-dialogue-0309-016",
       "text": "Sounds good.",
       "startSec": 48.11,
-      "endSec": 48.85
+      "endSec": 48.85,
+      "zh": "听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0309-017",
       "text": "I've always heard that Indian spices give a rich flavor to food.",
       "startSec": 49.03,
-      "endSec": 52.47
+      "endSec": 52.47,
+      "zh": "我一直听说印度香料能给食物增添浓郁的风味。"
     },
     {
       "id": "englishpod-dialogue-0309-018",
       "text": "Yeah.",
       "startSec": 52.59,
-      "endSec": 53.03
+      "endSec": 53.03,
+      "zh": "是啊。"
     },
     {
       "id": "englishpod-dialogue-0309-019",
       "text": "Also, we can have some naan bread, which is baked in a tandoori oven.",
       "startSec": 53.35,
-      "endSec": 56.83
+      "endSec": 56.83,
+      "zh": "另外，我们还可以点馕饼（naan bread），它是在筒状泥炉（tandoori oven）里烤出来的。"
     },
     {
       "id": "englishpod-dialogue-0309-020",
       "text": "Since you don't use any utensils to eat, you can use this bread to scoop up the curry or rice.",
       "startSec": 57.09,
-      "endSec": 62.11
+      "endSec": 62.11,
+      "zh": "因为你不用任何餐具吃饭，可以用这种饼来舀咖喱或米饭。"
     },
     {
       "id": "englishpod-dialogue-0309-021",
       "text": "What about veggies?",
       "startSec": 62.43,
-      "endSec": 63.31
+      "endSec": 63.31,
+      "zh": "蔬菜呢？"
     },
     {
       "id": "englishpod-dialogue-0309-022",
       "text": "Oh, they have a good variety of vegetable-based dishes like palak paneer, vegetable samosas, or dal.",
       "startSec": 63.83,
-      "endSec": 70.09
+      "endSec": 70.09,
+      "zh": "哦，他们有很多种蔬菜类菜肴，比如菠菜奶酪（palak paneer）、蔬菜咖喱角（vegetable samosas）或豆糊（dal）。"
     },
     {
       "id": "englishpod-dialogue-0309-023",
       "text": "It all sounds so exquisite.",
       "startSec": 70.37,
-      "endSec": 71.99
+      "endSec": 71.99,
+      "zh": "听起来都好精致。"
     },
     {
       "id": "englishpod-dialogue-0309-024",
       "text": "I can't wait.",
       "startSec": 72.01,
-      "endSec": 72.75
+      "endSec": 72.75,
+      "zh": "我等不及了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "印度美食初体验",
+  "contentZh": "EnglishPod.com，那么\n我们要去的这家神秘餐厅在哪里？\n是一家印度餐厅。\n我知道你从没吃过印度菜，所以我想你可能会想试试。\n听起来太棒了！\n我特别想吃牛肉类的菜。\n嗯，印度菜其实不供应牛肉。\n你看，牛是神圣的动物，在印度教中是非常重要的元素，所以人们不吃牛肉。\n我明白了。\n那我们吃什么呢？\n鸡肉？\n有很多很棒的选择。\n我们可以点鸡肉咖喱鸡（chicken tikka masala），\n这是一道很棒的咖喱。\n有点辣，但我觉得你能接受。\n听起来不错。\n我一直听说印度香料能给食物增添浓郁的风味。\n是啊。\n另外，我们还可以点馕饼（naan bread），它是在筒状泥炉（tandoori oven）里烤出来的。\n因为你不用任何餐具吃饭，可以用这种饼来舀咖喱或米饭。\n蔬菜呢？\n哦，他们有很多种蔬菜类菜肴，比如菠菜奶酪（palak paneer）、蔬菜咖喱角（vegetable samosas）或豆糊（dal）。\n听起来都好精致。\n我等不及了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "0c118d0a65ce8d6fe948160eaeb2fc06cc0802304d504d44adb6c9f19f9c88a1",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

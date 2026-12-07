@@ -14,160 +14,194 @@
       "id": "englishpod-dialogue-0091-001",
       "text": "EnglishPod.com",
       "startSec": 0.96,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0091-002",
       "text": "Oh, honey, this is so romantic.",
       "startSec": 6.98,
-      "endSec": 10.2
+      "endSec": 10.2,
+      "zh": "哦，亲爱的，这太浪漫了。"
     },
     {
       "id": "englishpod-dialogue-0091-003",
       "text": "I have never seen like so many stars before.",
       "startSec": 10.82,
-      "endSec": 14.3
+      "endSec": 14.3,
+      "zh": "我从来没见过这么多星星。"
     },
     {
       "id": "englishpod-dialogue-0091-004",
       "text": "It's beautiful.",
       "startSec": 14.46,
-      "endSec": 15.4
+      "endSec": 15.4,
+      "zh": "真美。"
     },
     {
       "id": "englishpod-dialogue-0091-005",
       "text": "See that constellation there?",
       "startSec": 15.8,
-      "endSec": 17.26
+      "endSec": 17.26,
+      "zh": "看到那边的星座了吗？"
     },
     {
       "id": "englishpod-dialogue-0091-006",
       "text": "That's Orion.",
       "startSec": 17.74,
-      "endSec": 18.68
+      "endSec": 18.68,
+      "zh": "那是猎户座。"
     },
     {
       "id": "englishpod-dialogue-0091-007",
       "text": "And the very bright star?",
       "startSec": 19.42,
-      "endSec": 20.72
+      "endSec": 20.72,
+      "zh": "那颗非常亮的星呢？"
     },
     {
       "id": "englishpod-dialogue-0091-008",
       "text": "Well, it's not a star because it doesn't blink.",
       "startSec": 21.08,
-      "endSec": 23.34
+      "endSec": 23.34,
+      "zh": "嗯，它不是恒星，因为它不闪烁。"
     },
     {
       "id": "englishpod-dialogue-0091-009",
       "text": "That's actually Venus.",
       "startSec": 23.7,
-      "endSec": 25.16
+      "endSec": 25.16,
+      "zh": "那其实是金星。"
     },
     {
       "id": "englishpod-dialogue-0091-010",
       "text": "us.",
       "startSec": 25.16,
-      "endSec": 25.32
+      "endSec": 25.32,
+      "zh": "我们。"
     },
     {
       "id": "englishpod-dialogue-0091-011",
       "text": "What's that big, flashy one?",
       "startSec": 26.48,
-      "endSec": 30.08
+      "endSec": 30.08,
+      "zh": "那颗又大又闪的是什么？"
     },
     {
       "id": "englishpod-dialogue-0091-012",
       "text": "I don't know.",
       "startSec": 31.04,
-      "endSec": 31.68
+      "endSec": 31.68,
+      "zh": "我不知道。"
     },
     {
       "id": "englishpod-dialogue-0091-013",
       "text": "I think it's a UFO.",
       "startSec": 32.44,
-      "endSec": 33.62
+      "endSec": 33.62,
+      "zh": "我觉得是UFO。"
     },
     {
       "id": "englishpod-dialogue-0091-014",
       "text": "Greetings, Earthlings.",
       "startSec": 46.36,
-      "endSec": 47.72
+      "endSec": 47.72,
+      "zh": "地球人，你们好。"
     },
     {
       "id": "englishpod-dialogue-0091-015",
       "text": "I come from afar, from a distinct galaxy known only to a few.",
       "startSec": 48.28,
-      "endSec": 52.3
+      "endSec": 52.3,
+      "zh": "我来自远方，来自一个只有少数人知道的独特星系。"
     },
     {
       "id": "englishpod-dialogue-0091-016",
       "text": "Why Are you here?",
       "startSec": 52.78,
-      "endSec": 53.76
+      "endSec": 53.76,
+      "zh": "你为什么在这里？"
     },
     {
       "id": "englishpod-dialogue-0091-017",
       "text": "Where did you come from?",
       "startSec": 54.32,
-      "endSec": 55.88
+      "endSec": 55.88,
+      "zh": "你从哪里来？"
     },
     {
       "id": "englishpod-dialogue-0091-018",
       "text": "We have been observing you for the last 3,000 years.",
       "startSec": 57.18,
-      "endSec": 60.1
+      "endSec": 60.1,
+      "zh": "我们已经观察你们3000年了。"
     },
     {
       "id": "englishpod-dialogue-0091-019",
       "text": "We have seen the amazing capacity that humans have to create such wonders as the Taj Mahal or masterpieces such as the Half-ner Symphony.",
       "startSec": 60.46,
-      "endSec": 67.32
+      "endSec": 67.32,
+      "zh": "我们看到了人类惊人的能力，能创造出泰姬陵这样的奇迹，或者像《第九交响曲》这样的杰作。"
     },
     {
       "id": "englishpod-dialogue-0091-020",
       "text": "Unfortunately, your intelligence and creativity does not come without consequence.",
       "startSec": 68.22,
-      "endSec": 71.74
+      "endSec": 71.74,
+      "zh": "不幸的是，你们的智慧和创造力并非没有代价。"
     },
     {
       "id": "englishpod-dialogue-0091-021",
       "text": "Your ambition and desire for more will be your downfall, and we are here to save your planet from you.",
       "startSec": 72.28,
-      "endSec": 76.58
+      "endSec": 76.58,
+      "zh": "你们的野心和对更多的渴望将是你们的毁灭，我们来这里是为了从你们手中拯救你们的星球。"
     },
     {
       "id": "englishpod-dialogue-0091-022",
       "text": "You think you have us figured out?",
       "startSec": 77.74,
-      "endSec": 79.44
+      "endSec": 79.44,
+      "zh": "你以为你了解我们？"
     },
     {
       "id": "englishpod-dialogue-0091-023",
       "text": "What gives you the right to come and judge us?",
       "startSec": 79.8,
-      "endSec": 82.04
+      "endSec": 82.04,
+      "zh": "你有什么权利来评判我们？"
     },
     {
       "id": "englishpod-dialogue-0091-024",
       "text": "Who are you to play God with our fate?",
       "startSec": 82.04,
-      "endSec": 84.62
+      "endSec": 84.62,
+      "zh": "你凭什么对我们的命运指手画脚？"
     },
     {
       "id": "englishpod-dialogue-0091-025",
       "text": "Silence human, it is that belligerent attitude that has caused years of pain and anguish among yourselves.",
       "startSec": 85.78,
-      "endSec": 90.82
+      "endSec": 90.82,
+      "zh": "住口，人类，正是这种好斗的态度导致了你们自己之间多年的痛苦和折磨。"
     },
     {
       "id": "englishpod-dialogue-0091-026",
       "text": "Now you will pay the price.",
       "startSec": 91.12,
-      "endSec": 92.2
+      "endSec": 92.2,
+      "zh": "现在你们要付出代价。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "外星人！",
+  "contentZh": "EnglishPod.com\n哦，亲爱的，这太浪漫了。\n我从来没见过这么多星星。\n真美。\n看到那边的星座了吗？\n那是猎户座。\n那颗非常亮的星呢？\n嗯，它不是恒星，因为它不闪烁。\n那其实是金星。\n我们。\n那颗又大又闪的是什么？\n我不知道。\n我觉得是UFO。\n地球人，你们好。\n我来自远方，来自一个只有少数人知道的独特星系。\n你为什么在这里？\n你从哪里来？\n我们已经观察你们3000年了。\n我们看到了人类惊人的能力，能创造出泰姬陵这样的奇迹，或者像《第九交响曲》这样的杰作。\n不幸的是，你们的智慧和创造力并非没有代价。\n你们的野心和对更多的渴望将是你们的毁灭，我们来这里是为了从你们手中拯救你们的星球。\n你以为你了解我们？\n你有什么权利来评判我们？\n你凭什么对我们的命运指手画脚？\n住口，人类，正是这种好斗的态度导致了你们自己之间多年的痛苦和折磨。\n现在你们要付出代价。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "b9e3537ad34385ed4c6ed41d4c72ddf93a79c5c023d76f2984dcea4825c30180",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

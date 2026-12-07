@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0327-001",
       "text": "EnglishPod.com",
       "startSec": 1.54,
-      "endSec": 2.58
+      "endSec": 2.58,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0327-002",
       "text": "Excuse me, can I try on this pair of jeans?",
       "startSec": 9.58,
-      "endSec": 11.92
+      "endSec": 11.92,
+      "zh": "打扰一下，我能试穿这条牛仔裤吗？"
     },
     {
       "id": "englishpod-dialogue-0327-003",
       "text": "Sure, let me see.",
       "startSec": 12.64,
-      "endSec": 13.94
+      "endSec": 13.94,
+      "zh": "当然，让我看看。"
     },
     {
       "id": "englishpod-dialogue-0327-004",
       "text": "I'm afraid we don't have any size 8's left.",
       "startSec": 15.26,
-      "endSec": 17.66
+      "endSec": 17.66,
+      "zh": "恐怕8码的已经没有了。"
     },
     {
       "id": "englishpod-dialogue-0327-005",
       "text": "What are you talking about?",
       "startSec": 17.98,
-      "endSec": 19.4
+      "endSec": 19.4,
+      "zh": "你在说什么？"
     },
     {
       "id": "englishpod-dialogue-0327-006",
       "text": "I'm always a size 4.",
       "startSec": 19.88,
-      "endSec": 21.2
+      "endSec": 21.2,
+      "zh": "我一直穿4码的。"
     },
     {
       "id": "englishpod-dialogue-0327-007",
       "text": "Here, I'll try these.",
       "startSec": 21.64,
-      "endSec": 22.82
+      "endSec": 22.82,
+      "zh": "来，我试试这条。"
     },
     {
       "id": "englishpod-dialogue-0327-008",
       "text": "They see you a bit too tight.",
       "startSec": 37.76,
-      "endSec": 39.6
+      "endSec": 39.6,
+      "zh": "这条你穿有点太紧了。"
     },
     {
       "id": "englishpod-dialogue-0327-009",
       "text": "Shall I find you a larger size?",
       "startSec": 39.84,
-      "endSec": 41.72
+      "endSec": 41.72,
+      "zh": "要我帮你找条大一号的吗？"
     },
     {
       "id": "englishpod-dialogue-0327-010",
       "text": "No, they fit fine!",
       "startSec": 43.52,
-      "endSec": 44.86
+      "endSec": 44.86,
+      "zh": "不用，这条正合适！"
     },
     {
       "id": "englishpod-dialogue-0327-011",
       "text": "They show off my curves perfectly.",
       "startSec": 45.3,
-      "endSec": 47.06
+      "endSec": 47.06,
+      "zh": "它完美地展现了我的曲线。"
     },
     {
       "id": "englishpod-dialogue-0327-012",
       "text": "Yeah, your love handles.",
       "startSec": 47.32,
-      "endSec": 48.74
+      "endSec": 48.74,
+      "zh": "是啊，你的腰间赘肉。"
     },
     {
       "id": "englishpod-dialogue-0327-013",
       "text": "They sure do.",
       "startSec": 49.46,
-      "endSec": 50.48
+      "endSec": 50.48,
+      "zh": "确实如此。"
     },
     {
       "id": "englishpod-dialogue-0327-014",
       "text": "Although, here, you forgot to close this button.",
       "startSec": 50.68,
-      "endSec": 53.14
+      "endSec": 53.14,
+      "zh": "不过，这里，你忘了扣上这颗扣子。"
     },
     {
       "id": "englishpod-dialogue-0327-015",
       "text": "Yeah, right.",
       "startSec": 53.86,
-      "endSec": 54.62
+      "endSec": 54.62,
+      "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0327-016",
       "text": "I'll do it now.",
       "startSec": 54.98,
-      "endSec": 55.74
+      "endSec": 55.74,
+      "zh": "我现在就扣。"
     },
     {
       "id": "englishpod-dialogue-0327-017",
       "text": "You",
       "startSec": 59.96,
-      "endSec": 60.6
+      "endSec": 60.6,
+      "zh": "你"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "买牛仔裤",
+  "contentZh": "EnglishPod.com\n打扰一下，我能试穿这条牛仔裤吗？\n当然，让我看看。\n恐怕8码的已经没有了。\n你在说什么？\n我一直穿4码的。\n来，我试试这条。\n这条你穿有点太紧了。\n要我帮你找条大一号的吗？\n不用，这条正合适！\n它完美地展现了我的曲线。\n是啊，你的腰间赘肉。\n确实如此。\n不过，这里，你忘了扣上这颗扣子。\n好吧。\n我现在就扣。\n你",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "219634c85d880c45a2032d49153a16014d0af0b295ae988be7c13a79763937d4",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

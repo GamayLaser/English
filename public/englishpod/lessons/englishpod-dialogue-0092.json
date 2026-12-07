@@ -14,76 +14,96 @@
       "id": "englishpod-dialogue-0092-001",
       "text": "EnglishPod.com",
       "startSec": 1.52,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0092-002",
       "text": "Heyya Tracy, how are you doing?",
       "startSec": 7.66,
-      "endSec": 9.18
+      "endSec": 9.18,
+      "zh": "嘿，特蕾西，你好吗？"
     },
     {
       "id": "englishpod-dialogue-0092-003",
       "text": "I'm swell Sandy.",
       "startSec": 9.38,
-      "endSec": 10.42
+      "endSec": 10.42,
+      "zh": "我很好，桑迪。"
     },
     {
       "id": "englishpod-dialogue-0092-004",
       "text": "Hey listen, you wanna go to the sock hop with me this Friday?",
       "startSec": 10.98,
-      "endSec": 13.78
+      "endSec": 13.78,
+      "zh": "嘿，听着，这周五你想和我一起去袜子舞会吗？"
     },
     {
       "id": "englishpod-dialogue-0092-005",
       "text": "It'll be a blast.",
       "startSec": 13.88,
-      "endSec": 14.58
+      "endSec": 14.58,
+      "zh": "一定会很棒的。"
     },
     {
       "id": "englishpod-dialogue-0092-006",
       "text": "First of all, it's the Sadie Hawkins dance.",
       "startSec": 14.84,
-      "endSec": 16.84
+      "endSec": 16.84,
+      "zh": "首先，这是萨迪·霍金斯舞会。"
     },
     {
       "id": "englishpod-dialogue-0092-007",
       "text": "The girl's gotta ask the guys also.",
       "startSec": 17.08,
-      "endSec": 19.48
+      "endSec": 19.48,
+      "zh": "女生也得邀请男生。"
     },
     {
       "id": "englishpod-dialogue-0092-008",
       "text": "Oh right, so when are you gonna ask me?",
       "startSec": 19.5,
-      "endSec": 21.74
+      "endSec": 21.74,
+      "zh": "哦，对，那你什么时候邀请我？"
     },
     {
       "id": "englishpod-dialogue-0092-009",
       "text": "I've had my eye on you for a while.",
       "startSec": 21.84,
-      "endSec": 23.38
+      "endSec": 23.38,
+      "zh": "我注意你有一阵子了。"
     },
     {
       "id": "englishpod-dialogue-0092-010",
       "text": "Hey buddy, ease off my girl man, or do you want a knuckle sandwich?",
       "startSec": 23.7,
-      "endSec": 27.54
+      "endSec": 27.54,
+      "zh": "嘿，伙计，离我的女孩远点，不然你想吃拳头三明治吗？"
     },
     {
       "id": "englishpod-dialogue-0092-011",
       "text": "Cool it guys.",
       "startSec": 27.9,
-      "endSec": 28.86
+      "endSec": 28.86,
+      "zh": "冷静点，伙计们。"
     },
     {
       "id": "englishpod-dialogue-0092-012",
       "text": "Your girl says who says meet Pipsqueak",
       "startSec": 28.86,
-      "endSec": 33.74
+      "endSec": 33.74,
+      "zh": "你的女孩？谁说的，小矮子？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "1950年代",
+  "contentZh": "EnglishPod.com\n嘿，特蕾西，你好吗？\n我很好，桑迪。\n嘿，听着，这周五你想和我一起去袜子舞会吗？\n一定会很棒的。\n首先，这是萨迪·霍金斯舞会。\n女生也得邀请男生。\n哦，对，那你什么时候邀请我？\n我注意你有一阵子了。\n嘿，伙计，离我的女孩远点，不然你想吃拳头三明治吗？\n冷静点，伙计们。\n你的女孩？谁说的，小矮子？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "2fed9d23e56512adb97f3954131fde5b96583cdb2a3a73b9bb1d99c14d9d919f",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

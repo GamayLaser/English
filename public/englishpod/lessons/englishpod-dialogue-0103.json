@@ -14,142 +14,173 @@
       "id": "englishpod-dialogue-0103-001",
       "text": "EnglishPod.com Can",
       "startSec": 1.48,
-      "endSec": 3.48
+      "endSec": 3.48,
+      "zh": "EnglishPod.com 我们能"
     },
     {
       "id": "englishpod-dialogue-0103-002",
       "text": "we talk?",
       "startSec": 17.3,
-      "endSec": 18.18
+      "endSec": 18.18,
+      "zh": "谈谈吗？"
     },
     {
       "id": "englishpod-dialogue-0103-003",
       "text": "Sure honey.",
       "startSec": 19.06,
-      "endSec": 19.8
+      "endSec": 19.8,
+      "zh": "当然，亲爱的。"
     },
     {
       "id": "englishpod-dialogue-0103-004",
       "text": "We're talking now, aren't we?",
       "startSec": 20.18,
-      "endSec": 21.26
+      "endSec": 21.26,
+      "zh": "我们现在不就在谈吗？"
     },
     {
       "id": "englishpod-dialogue-0103-005",
       "text": "You know what I mean.",
       "startSec": 21.6,
-      "endSec": 22.9
+      "endSec": 22.9,
+      "zh": "你知道我什么意思。"
     },
     {
       "id": "englishpod-dialogue-0103-006",
       "text": "Yeah, I know.",
       "startSec": 23.08,
-      "endSec": 23.84
+      "endSec": 23.84,
+      "zh": "是啊，我知道。"
     },
     {
       "id": "englishpod-dialogue-0103-007",
       "text": "I want to know where this relationship is going.",
       "startSec": 25.1,
-      "endSec": 28.0
+      "endSec": 28.0,
+      "zh": "我想知道这段感情会走向何方。"
     },
     {
       "id": "englishpod-dialogue-0103-008",
       "text": "I'm in love with you and I need to know...",
       "startSec": 28.54,
-      "endSec": 32.0
+      "endSec": 32.0,
+      "zh": "我爱你，我需要知道……"
     },
     {
       "id": "englishpod-dialogue-0103-009",
       "text": "You know, I think you're awesome.",
       "startSec": 32.0,
-      "endSec": 33.52
+      "endSec": 33.52,
+      "zh": "你知道，我觉得你很棒。"
     },
     {
       "id": "englishpod-dialogue-0103-010",
       "text": "I'm awesome.",
       "startSec": 34.02,
-      "endSec": 35.08
+      "endSec": 35.08,
+      "zh": "我很棒。"
     },
     {
       "id": "englishpod-dialogue-0103-011",
       "text": "Well, I guess that's my answer, isn't it?",
       "startSec": 35.84,
-      "endSec": 37.89
+      "endSec": 37.89,
+      "zh": "好吧，我想这就是你的答案，对吧？"
     },
     {
       "id": "englishpod-dialogue-0103-012",
       "text": "Honey.",
       "startSec": 37.89,
-      "endSec": 38.22
+      "endSec": 38.22,
+      "zh": "亲爱的。"
     },
     {
       "id": "englishpod-dialogue-0103-013",
       "text": "Look, if you don't love me, it's not a thing, alright?",
       "startSec": 38.76,
-      "endSec": 42.68
+      "endSec": 42.68,
+      "zh": "听着，如果你不爱我，那也没什么，好吗？"
     },
     {
       "id": "englishpod-dialogue-0103-014",
       "text": "We've had our laughs, but I don't appreciate...",
       "startSec": 43.08,
-      "endSec": 45.26
+      "endSec": 45.26,
+      "zh": "我们有过欢笑，但我不喜欢……"
     },
     {
       "id": "englishpod-dialogue-0103-015",
       "text": "Well,",
       "startSec": 45.26,
-      "endSec": 45.36
+      "endSec": 45.36,
+      "zh": "好吧，"
     },
     {
       "id": "englishpod-dialogue-0103-016",
       "text": "maybe it's just time we...",
       "startSec": 45.94,
-      "endSec": 47.3
+      "endSec": 47.3,
+      "zh": "也许我们是时候……"
     },
     {
       "id": "englishpod-dialogue-0103-017",
       "text": "Baby, I love you so much.",
       "startSec": 47.3,
-      "endSec": 49.36
+      "endSec": 49.36,
+      "zh": "宝贝，我太爱你了。"
     },
     {
       "id": "englishpod-dialogue-0103-018",
       "text": "You do?",
       "startSec": 49.36,
-      "endSec": 49.82
+      "endSec": 49.82,
+      "zh": "真的吗？"
     },
     {
       "id": "englishpod-dialogue-0103-019",
       "text": "I love you, and I think you're awesome.",
       "startSec": 50.0,
-      "endSec": 52.26
+      "endSec": 52.26,
+      "zh": "我爱你，而且我觉得你很棒。"
     },
     {
       "id": "englishpod-dialogue-0103-020",
       "text": "Oh, I love you too.",
       "startSec": 52.6,
-      "endSec": 54.18
+      "endSec": 54.18,
+      "zh": "哦，我也爱你。"
     },
     {
       "id": "englishpod-dialogue-0103-021",
       "text": "Come on, put the gun down.",
       "startSec": 54.8,
-      "endSec": 56.34
+      "endSec": 56.34,
+      "zh": "来吧，把枪放下。"
     },
     {
       "id": "englishpod-dialogue-0103-022",
       "text": "Oh, baby.",
       "startSec": 56.7,
-      "endSec": 57.3
+      "endSec": 57.3,
+      "zh": "哦，宝贝。"
     },
     {
       "id": "englishpod-dialogue-0103-023",
       "text": "I'm so sorry.",
       "startSec": 57.9,
-      "endSec": 59.02
+      "endSec": 59.02,
+      "zh": "我真的很抱歉。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "宝贝，对不起",
+  "contentZh": "EnglishPod.com 我们能\n谈谈吗？\n当然，亲爱的。\n我们现在不就在谈吗？\n你知道我什么意思。\n是啊，我知道。\n我想知道这段感情会走向何方。\n我爱你，我需要知道……\n你知道，我觉得你很棒。\n我很棒。\n好吧，我想这就是你的答案，对吧？\n亲爱的。\n听着，如果你不爱我，那也没什么，好吗？\n我们有过欢笑，但我不喜欢……\n好吧，\n也许我们是时候……\n宝贝，我太爱你了。\n真的吗？\n我爱你，而且我觉得你很棒。\n哦，我也爱你。\n来吧，把枪放下。\n哦，宝贝。\n我真的很抱歉。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "68e2ad4678766b303deeb1a9105ad06becf17abdea6beacbff2b6328673a44e1",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

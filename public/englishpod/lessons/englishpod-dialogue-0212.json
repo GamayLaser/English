@@ -14,64 +14,82 @@
       "id": "englishpod-dialogue-0212-001",
       "text": "EnglishPod.com",
       "startSec": 1.08,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0212-002",
       "text": "Last will and testament of Luke Thompson",
       "startSec": 5.5,
-      "endSec": 8.16
+      "endSec": 8.16,
+      "zh": "卢克·汤普森的遗嘱"
     },
     {
       "id": "englishpod-dialogue-0212-003",
       "text": "I, Luke Thompson, residing in California Being of sound mind, do hereby declare this instrument to be my last will and testament I hereby revoke all previous wills and codicils I direct that the disposition of my remains be as follows I am to be",
       "startSec": 8.96,
-      "endSec": 26.3
+      "endSec": 26.3,
+      "zh": "我，卢克·汤普森，居住在加利福尼亚州，神志清醒，特此声明本文件为我的遗嘱。我特此撤销之前所有的遗嘱和遗嘱附录。我指示我的遗体按如下方式处理：我将被"
     },
     {
       "id": "englishpod-dialogue-0212-004",
       "text": "cremated and taken to the summit of Mount Everest, where my ashes will forever remain at the ceiling of the earth.",
       "startSec": 26.3,
-      "endSec": 32.34
+      "endSec": 32.34,
+      "zh": "火化，并将骨灰带到珠穆朗玛峰山顶，我的骨灰将永远留在世界之巅。"
     },
     {
       "id": "englishpod-dialogue-0212-005",
       "text": "I give all the rest and residue of my estate to my spouse, Betty Thompson, should she survive me for sixty days?",
       "startSec": 33.0,
-      "endSec": 40.4
+      "endSec": 40.4,
+      "zh": "我将我所有的剩余遗产赠予我的配偶贝蒂·汤普森，前提是她比我多活六十天。"
     },
     {
       "id": "englishpod-dialogue-0212-006",
       "text": "If my spouse, Betty Thompson, does not survive me, I give all the rest and residue of my estate to English Pod.",
       "startSec": 41.34,
-      "endSec": 48.32
+      "endSec": 48.32,
+      "zh": "如果我的配偶贝蒂·汤普森没有比我活得更久，我将所有的剩余遗产赠予 English Pod。"
     },
     {
       "id": "englishpod-dialogue-0212-007",
       "text": "If neither Betty Thompson nor English Pod survives me, I give all the rest and residue of my estate to my heirs as determined by the laws of the state of California relating to dissent and distribution.",
       "startSec": 48.9,
-      "endSec": 60.5
+      "endSec": 60.5,
+      "zh": "如果贝蒂·汤普森和 English Pod 都没有比我活得更久，我将所有的剩余遗产赠予我的继承人，由加利福尼亚州关于无遗嘱继承的法律决定。"
     },
     {
       "id": "englishpod-dialogue-0212-008",
       "text": "I appoint Robert Porter to act as the executor of this will, to serve without bond.",
       "startSec": 61.2,
-      "endSec": 66.46
+      "endSec": 66.46,
+      "zh": "我任命罗伯特·波特为本遗嘱的执行人，无需提供担保。"
     },
     {
       "id": "englishpod-dialogue-0212-009",
       "text": "Should Robert Porter be unable or unwilling to serve, then I appoint Jason Smalls to act as the executor of this will.",
       "startSec": 67.06,
-      "endSec": 74.04
+      "endSec": 74.04,
+      "zh": "如果罗伯特·波特无法或不愿担任，则我任命杰森·斯莫尔斯为本遗嘱的执行人。"
     },
     {
       "id": "englishpod-dialogue-0212-010",
       "text": "I herewith affix my signature to this will on this the 23rd of May 2010, in the presence of the following witnesses who witnessed and subscribed this will at my request and in my presence.",
       "startSec": 74.72,
-      "endSec": 87.18
+      "endSec": 87.18,
+      "zh": "我于 2010 年 5 月 23 日在本遗嘱上签名，以下见证人在我的要求下并在我面前见证并签署了本遗嘱。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "遗嘱",
+  "contentZh": "EnglishPod.com\n卢克·汤普森的遗嘱\n我，卢克·汤普森，居住在加利福尼亚州，神志清醒，特此声明本文件为我的遗嘱。我特此撤销之前所有的遗嘱和遗嘱附录。我指示我的遗体按如下方式处理：我将被\n火化，并将骨灰带到珠穆朗玛峰山顶，我的骨灰将永远留在世界之巅。\n我将我所有的剩余遗产赠予我的配偶贝蒂·汤普森，前提是她比我多活六十天。\n如果我的配偶贝蒂·汤普森没有比我活得更久，我将所有的剩余遗产赠予 English Pod。\n如果贝蒂·汤普森和 English Pod 都没有比我活得更久，我将所有的剩余遗产赠予我的继承人，由加利福尼亚州关于无遗嘱继承的法律决定。\n我任命罗伯特·波特为本遗嘱的执行人，无需提供担保。\n如果罗伯特·波特无法或不愿担任，则我任命杰森·斯莫尔斯为本遗嘱的执行人。\n我于 2010 年 5 月 23 日在本遗嘱上签名，以下见证人在我的要求下并在我面前见证并签署了本遗嘱。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "67dd5a41e2471590ef7429881032119b59701e13a2d11e8e4b7b8a0af7ed8ba0",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

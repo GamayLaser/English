@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0329-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0329-002",
       "text": "Welcome to Owls Bakery!",
       "startSec": 6.34,
-      "endSec": 7.84
+      "endSec": 7.84,
+      "zh": "欢迎光临猫头鹰面包店！"
     },
     {
       "id": "englishpod-dialogue-0329-003",
       "text": "What can I get you?",
       "startSec": 8.08,
-      "endSec": 9.02
+      "endSec": 9.02,
+      "zh": "您需要什么？"
     },
     {
       "id": "englishpod-dialogue-0329-004",
       "text": "Hi, let me get a dozen croissants, four blueberry muffins, and a loaf of sourdough bread.",
       "startSec": 9.44,
-      "endSec": 14.2
+      "endSec": 14.2,
+      "zh": "你好，我要一打可颂、四个蓝莓松饼和一条酸面包。"
     },
     {
       "id": "englishpod-dialogue-0329-005",
       "text": "Sure.",
       "startSec": 14.32,
-      "endSec": 14.84
+      "endSec": 14.84,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0329-006",
       "text": "Would you like to have the loaf sliced?",
       "startSec": 15.08,
-      "endSec": 16.66
+      "endSec": 16.66,
+      "zh": "需要把面包切片吗？"
     },
     {
       "id": "englishpod-dialogue-0329-007",
       "text": "No, that's okay.",
       "startSec": 17.08,
-      "endSec": 18.14
+      "endSec": 18.14,
+      "zh": "不用了，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0329-008",
       "text": "Do you have any whole wheat bread?",
       "startSec": 18.32,
-      "endSec": 19.54
+      "endSec": 19.54,
+      "zh": "你们有全麦面包吗？"
     },
     {
       "id": "englishpod-dialogue-0329-009",
       "text": "Oh, we're out at the moment.",
       "startSec": 19.74,
-      "endSec": 21.28
+      "endSec": 21.28,
+      "zh": "哦，现在卖完了。"
     },
     {
       "id": "englishpod-dialogue-0329-010",
       "text": "May I suggest some rye bread?",
       "startSec": 21.74,
-      "endSec": 23.56
+      "endSec": 23.56,
+      "zh": "我推荐您试试黑麦面包，可以吗？"
     },
     {
       "id": "englishpod-dialogue-0329-011",
       "text": "Sure, that sounds good.",
       "startSec": 23.74,
-      "endSec": 24.82
+      "endSec": 24.82,
+      "zh": "好的，听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0329-012",
       "text": "Do you have any cakes?",
       "startSec": 25.0,
-      "endSec": 25.84
+      "endSec": 25.84,
+      "zh": "你们有蛋糕吗？"
     },
     {
       "id": "englishpod-dialogue-0329-013",
       "text": "We have various birthday cakes and also some ice cream cakes.",
       "startSec": 26.16,
-      "endSec": 29.74
+      "endSec": 29.74,
+      "zh": "我们有各种生日蛋糕，还有一些冰淇淋蛋糕。"
     },
     {
       "id": "englishpod-dialogue-0329-014",
       "text": "I'll just take a cheesecake.",
       "startSec": 29.96,
-      "endSec": 31.04
+      "endSec": 31.04,
+      "zh": "我就要一个芝士蛋糕吧。"
     },
     {
       "id": "englishpod-dialogue-0329-015",
       "text": "Will that be all?",
       "startSec": 31.46,
-      "endSec": 32.2
+      "endSec": 32.2,
+      "zh": "就这些吗？"
     },
     {
       "id": "englishpod-dialogue-0329-016",
       "text": "Yes.",
       "startSec": 32.38,
-      "endSec": 32.82
+      "endSec": 32.82,
+      "zh": "是的。"
     },
     {
       "id": "englishpod-dialogue-0329-017",
       "text": "Your total is $43.20.",
       "startSec": 33.1,
-      "endSec": 35.44
+      "endSec": 35.44,
+      "zh": "总共43.20美元。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "去面包店",
+  "contentZh": "EnglishPod.com。\n欢迎光临猫头鹰面包店！\n您需要什么？\n你好，我要一打可颂、四个蓝莓松饼和一条酸面包。\n好的。\n需要把面包切片吗？\n不用了，谢谢。\n你们有全麦面包吗？\n哦，现在卖完了。\n我推荐您试试黑麦面包，可以吗？\n好的，听起来不错。\n你们有蛋糕吗？\n我们有各种生日蛋糕，还有一些冰淇淋蛋糕。\n我就要一个芝士蛋糕吧。\n就这些吗？\n是的。\n总共43.20美元。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "3458bc6d522b6266dbf731e090343ee347e894edad95c391d2eff83f7748d899",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

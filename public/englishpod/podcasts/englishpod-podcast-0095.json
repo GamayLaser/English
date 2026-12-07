@@ -58,1820 +58,2179 @@
       "paragraphIndex": 0,
       "startSec": 3.42,
       "endSec": 5.7,
-      "text": "Hello English learners, welcome back to EnglishPod."
+      "text": "Hello English learners, welcome back to EnglishPod.",
+      "zh": "大家好，英语学习者们，欢迎回到 EnglishPod。"
     },
     {
       "id": "englishpod-podcast-0095-1",
       "paragraphIndex": 0,
       "startSec": 5.74,
       "endSec": 6.42,
-      "text": "My name is Marco."
+      "text": "My name is Marco.",
+      "zh": "我是马可。"
     },
     {
       "id": "englishpod-podcast-0095-2",
       "paragraphIndex": 0,
       "startSec": 6.68,
       "endSec": 7.48,
-      "text": "And I'm Erika."
+      "text": "And I'm Erika.",
+      "zh": "我是埃里卡。"
     },
     {
       "id": "englishpod-podcast-0095-3",
       "paragraphIndex": 0,
       "startSec": 7.88,
       "endSec": 12.96,
-      "text": "And today we have a very special lesson because we're going to be focusing a little bit more on grammar."
+      "text": "And today we have a very special lesson because we're going to be focusing a little bit more on grammar.",
+      "zh": "今天我们有一节非常特别的课，因为我们要多关注一点语法。"
     },
     {
       "id": "englishpod-podcast-0095-4",
       "paragraphIndex": 0,
       "startSec": 13.32,
       "endSec": 13.98,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0095-5",
       "paragraphIndex": 0,
       "startSec": 14.24,
       "endSec": 22.92,
-      "text": "We're going to look today at the difference between past simple and past progressive or sometimes called past continuous."
+      "text": "We're going to look today at the difference between past simple and past progressive or sometimes called past continuous.",
+      "zh": "今天我们要看一般过去时和过去进行时（有时也叫过去进行时）的区别。"
     },
     {
       "id": "englishpod-podcast-0095-6",
       "paragraphIndex": 1,
       "startSec": 23.42,
       "endSec": 23.98,
-      "text": "Exactly."
+      "text": "Exactly.",
+      "zh": "完全正确。"
     },
     {
       "id": "englishpod-podcast-0095-7",
       "paragraphIndex": 1,
       "startSec": 24.16,
       "endSec": 31.34,
-      "text": "So we are going to take a look at these two structures, which are a little bit confusing at times, and we're going to be practicing today."
+      "text": "So we are going to take a look at these two structures, which are a little bit confusing at times, and we're going to be practicing today.",
+      "zh": "所以我们要来看看这两个结构，它们有时会让人有点困惑，今天我们要练习一下。"
     },
     {
       "id": "englishpod-podcast-0095-8",
       "paragraphIndex": 1,
       "startSec": 31.34,
       "endSec": 35.25,
-      "text": "But before we get started, Why don't we take a look at vocabulary preview?"
+      "text": "But before we get started, Why don't we take a look at vocabulary preview?",
+      "zh": "但在开始之前，我们先来看看词汇预习怎么样？"
     },
     {
       "id": "englishpod-podcast-0095-9",
       "paragraphIndex": 2,
       "startSec": 36.39,
       "endSec": 37.67,
-      "text": "Vocabulary preview."
+      "text": "Vocabulary preview.",
+      "zh": "词汇预习。"
     },
     {
       "id": "englishpod-podcast-0095-10",
       "paragraphIndex": 2,
       "startSec": 38.35,
       "endSec": 41.71,
-      "text": "Well, this dialogue is all about telling a story in the past."
+      "text": "Well, this dialogue is all about telling a story in the past.",
+      "zh": "这段对话全是关于讲一个过去的故事。"
     },
     {
       "id": "englishpod-podcast-0095-11",
       "paragraphIndex": 2,
       "startSec": 41.71,
       "endSec": 46.83,
-      "text": "And we're going to hear two words in the dialogue that we need to understand the meaning of."
+      "text": "And we're going to hear two words in the dialogue that we need to understand the meaning of.",
+      "zh": "我们会在对话里听到两个词，需要理解它们的意思。"
     },
     {
       "id": "englishpod-podcast-0095-12",
       "paragraphIndex": 2,
       "startSec": 46.91,
       "endSec": 49.23,
-      "text": "So the first one, ages."
+      "text": "So the first one, ages.",
+      "zh": "第一个，ages。"
     },
     {
       "id": "englishpod-podcast-0095-13",
       "paragraphIndex": 2,
       "startSec": 50.07,
       "endSec": 50.59,
-      "text": "Ages."
+      "text": "Ages.",
+      "zh": "Ages（很长时间；好久）"
     },
     {
       "id": "englishpod-podcast-0095-14",
       "paragraphIndex": 2,
       "startSec": 50.99,
       "endSec": 53.07,
-      "text": "I haven't seen you in ages."
+      "text": "I haven't seen you in ages.",
+      "zh": "I haven't seen you in ages.（我好久没见到你了。）"
     },
     {
       "id": "englishpod-podcast-0095-15",
       "paragraphIndex": 3,
       "startSec": 53.87,
       "endSec": 58.03,
-      "text": "Okay, so if I tell you I haven't seen you in ages."
+      "text": "Okay, so if I tell you I haven't seen you in ages.",
+      "zh": "好，如果我跟你说 I haven't seen you in ages，意思就是你真的很久没见到我了。"
     },
     {
       "id": "englishpod-podcast-0095-16",
       "paragraphIndex": 3,
       "startSec": 58.39,
       "endSec": 61.43,
-      "text": "Basically, you haven't seen me in a really long time."
+      "text": "Basically, you haven't seen me in a really long time.",
+      "zh": "基本上就是你已经很久没见到我了。"
     },
     {
       "id": "englishpod-podcast-0095-17",
       "paragraphIndex": 3,
       "startSec": 61.49,
       "endSec": 64.38,
-      "text": "Okay, so it's a way of exaggerating a little bit."
+      "text": "Okay, so it's a way of exaggerating a little bit.",
+      "zh": "好，这是一种稍微夸张一点的说法。"
     },
     {
       "id": "englishpod-podcast-0095-18",
       "paragraphIndex": 3,
       "startSec": 64.38,
       "endSec": 64.75,
-      "text": "Yes."
+      "text": "Yes.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0095-19",
       "paragraphIndex": 3,
       "startSec": 65.11,
       "endSec": 69.31,
-      "text": "And this word ages, we can use in many different ways."
+      "text": "And this word ages, we can use in many different ways.",
+      "zh": "ages 这个词我们可以在很多不同的场合用。"
     },
     {
       "id": "englishpod-podcast-0095-20",
       "paragraphIndex": 3,
       "startSec": 69.39,
       "endSec": 73.39,
-      "text": "Like, I've been studying English for ages."
+      "text": "Like, I've been studying English for ages.",
+      "zh": "比如，I've been studying English for ages.（我学英语已经很久了。）"
     },
     {
       "id": "englishpod-podcast-0095-21",
       "paragraphIndex": 4,
       "startSec": 73.97,
       "endSec": 78.21,
-      "text": "Or, for example, I can say, I haven't been to the dentist in ages."
+      "text": "Or, for example, I can say, I haven't been to the dentist in ages.",
+      "zh": "或者，举个例子，我可以说 I haven't been to the dentist in ages.（我好久没去看牙医了。）"
     },
     {
       "id": "englishpod-podcast-0095-22",
       "paragraphIndex": 4,
       "startSec": 78.53,
       "endSec": 81.27,
-      "text": "Oh, well, guess you better go, huh?"
+      "text": "Oh, well, guess you better go, huh?",
+      "zh": "哦，那你最好还是去看看吧，嗯？"
     },
     {
       "id": "englishpod-podcast-0095-23",
       "paragraphIndex": 4,
       "startSec": 81.91,
       "endSec": 84.31,
-      "text": "Right, so ages a very long time."
+      "text": "Right, so ages a very long time.",
+      "zh": "对，所以 ages 就是很长一段时间。"
     },
     {
       "id": "englishpod-podcast-0095-24",
       "paragraphIndex": 4,
       "startSec": 84.37,
       "endSec": 84.73,
-      "text": "Yes."
+      "text": "Yes.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0095-25",
       "paragraphIndex": 4,
       "startSec": 85.11,
       "endSec": 89.32,
-      "text": "Now, another phrase. to run into somebody."
+      "text": "Now, another phrase. to run into somebody.",
+      "zh": "现在另一个短语，to run into somebody（偶然遇到某人）。"
     },
     {
       "id": "englishpod-podcast-0095-26",
       "paragraphIndex": 4,
       "startSec": 89.5,
       "endSec": 91.9,
-      "text": "So to run into somebody."
+      "text": "So to run into somebody.",
+      "zh": "所以 to run into somebody。"
     },
     {
       "id": "englishpod-podcast-0095-27",
       "paragraphIndex": 5,
       "startSec": 91.98,
       "endSec": 93.58,
-      "text": "I ran into Matt."
+      "text": "I ran into Matt.",
+      "zh": "I ran into Matt.（我偶然遇到了马特。）"
     },
     {
       "id": "englishpod-podcast-0095-28",
       "paragraphIndex": 5,
       "startSec": 94.34,
       "endSec": 94.82,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0095-29",
       "paragraphIndex": 5,
       "startSec": 94.82,
       "endSec": 99.92,
-      "text": "So if you ran into Matt the other day, you met him unexpectedly."
+      "text": "So if you ran into Matt the other day, you met him unexpectedly.",
+      "zh": "所以如果你前几天 ran into Matt，意思是你意外地遇到了他。"
     },
     {
       "id": "englishpod-podcast-0095-30",
       "paragraphIndex": 5,
       "startSec": 100.36,
       "endSec": 100.84,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0095-31",
       "paragraphIndex": 5,
       "startSec": 100.9,
       "endSec": 107.22,
-      "text": "So you didn't plan to meet, you didn't have a date, just casually on the street. met."
+      "text": "So you didn't plan to meet, you didn't have a date, just casually on the street. met.",
+      "zh": "所以你们没有计划见面，没有约会，只是碰巧在街上遇到了。"
     },
     {
       "id": "englishpod-podcast-0095-32",
       "paragraphIndex": 5,
       "startSec": 107.34,
       "endSec": 107.86,
-      "text": "Exactly."
+      "text": "Exactly.",
+      "zh": "完全正确。"
     },
     {
       "id": "englishpod-podcast-0095-33",
       "paragraphIndex": 6,
       "startSec": 108.12,
       "endSec": 112.12,
-      "text": "Okay, so I ran into your friend the other day."
+      "text": "Okay, so I ran into your friend the other day.",
+      "zh": "好，所以我前几天偶然遇到了你的朋友。"
     },
     {
       "id": "englishpod-podcast-0095-34",
       "paragraphIndex": 6,
       "startSec": 112.18,
       "endSec": 114.44,
-      "text": "Okay, so two good words."
+      "text": "Okay, so two good words.",
+      "zh": "好，两个很好的词。"
     },
     {
       "id": "englishpod-podcast-0095-35",
       "paragraphIndex": 6,
       "startSec": 114.44,
       "endSec": 116.36,
-      "text": "We're gonna hear both of these in the dialogue."
+      "text": "We're gonna hear both of these in the dialogue.",
+      "zh": "我们会在对话里听到这两个词。"
     },
     {
       "id": "englishpod-podcast-0095-36",
       "paragraphIndex": 6,
       "startSec": 116.38,
       "endSec": 118.86,
-      "text": "So why don't we get started with dialogue first time?"
+      "text": "So why don't we get started with dialogue first time?",
+      "zh": "那我们先来听第一遍对话怎么样？"
     },
     {
       "id": "englishpod-podcast-0095-37",
       "paragraphIndex": 7,
       "startSec": 124.76,
       "endSec": 126.44,
-      "text": "Mike, what's going on, man?"
+      "text": "Mike, what's going on, man?",
+      "zh": "迈克，最近怎么样，兄弟？"
     },
     {
       "id": "englishpod-podcast-0095-38",
       "paragraphIndex": 7,
       "startSec": 126.6,
       "endSec": 127.6,
-      "text": "Long time no see."
+      "text": "Long time no see.",
+      "zh": "好久不见。"
     },
     {
       "id": "englishpod-podcast-0095-39",
       "paragraphIndex": 7,
       "startSec": 127.62,
       "endSec": 128.24,
-      "text": "Hey, Pat."
+      "text": "Hey, Pat.",
+      "zh": "嘿，帕特。"
     },
     {
       "id": "englishpod-podcast-0095-40",
       "paragraphIndex": 7,
       "startSec": 128.54,
       "endSec": 129.76,
-      "text": "Yeah, I haven't seen you in ages."
+      "text": "Yeah, I haven't seen you in ages.",
+      "zh": "是啊，我好久没见到你了。"
     },
     {
       "id": "englishpod-podcast-0095-41",
       "paragraphIndex": 7,
       "startSec": 129.84,
       "endSec": 130.34,
-      "text": "How's it going?"
+      "text": "How's it going?",
+      "zh": "你过得怎么样？"
     },
     {
       "id": "englishpod-podcast-0095-42",
       "paragraphIndex": 7,
       "startSec": 130.78,
       "endSec": 131.84,
-      "text": "Things are going great."
+      "text": "Things are going great.",
+      "zh": "一切都很好。"
     },
     {
       "id": "englishpod-podcast-0095-43",
       "paragraphIndex": 8,
       "startSec": 132.16,
       "endSec": 133.8,
-      "text": "It's funny running into you like this."
+      "text": "It's funny running into you like this.",
+      "zh": "这样碰到你真有意思。"
     },
     {
       "id": "englishpod-podcast-0095-44",
       "paragraphIndex": 8,
       "startSec": 133.86,
       "endSec": 134.68,
-      "text": "Small world, huh?"
+      "text": "Small world, huh?",
+      "zh": "世界真小，对吧？"
     },
     {
       "id": "englishpod-podcast-0095-45",
       "paragraphIndex": 8,
       "startSec": 135.22,
       "endSec": 137.34,
-      "text": "You know, just last week, I ran into Matt as well."
+      "text": "You know, just last week, I ran into Matt as well.",
+      "zh": "你知道吗，就在上周我也碰到了马特。"
     },
     {
       "id": "englishpod-podcast-0095-46",
       "paragraphIndex": 8,
       "startSec": 137.94,
       "endSec": 138.42,
-      "text": "Yeah?"
+      "text": "Yeah?",
+      "zh": "是吗？"
     },
     {
       "id": "englishpod-podcast-0095-47",
       "paragraphIndex": 8,
       "startSec": 138.48,
       "endSec": 139.18,
-      "text": "How's he doing?"
+      "text": "How's he doing?",
+      "zh": "他怎么样？"
     },
     {
       "id": "englishpod-podcast-0095-48",
       "paragraphIndex": 8,
       "startSec": 139.4,
       "endSec": 140.14,
-      "text": "He's doing well."
+      "text": "He's doing well.",
+      "zh": "他挺好的。"
     },
     {
       "id": "englishpod-podcast-0095-49",
       "paragraphIndex": 9,
       "startSec": 140.33,
       "endSec": 142.99,
-      "text": "We went out for a couple of beers and the funniest thing happened."
+      "text": "We went out for a couple of beers and the funniest thing happened.",
+      "zh": "我们出去喝了几杯啤酒，然后发生了最有趣的事。"
     },
     {
       "id": "englishpod-podcast-0095-50",
       "paragraphIndex": 9,
       "startSec": 142.99,
       "endSec": 143.45,
-      "text": "Oh yeah?"
+      "text": "Oh yeah?",
+      "zh": "哦，是吗？"
     },
     {
       "id": "englishpod-podcast-0095-51",
       "paragraphIndex": 9,
       "startSec": 144.03,
       "endSec": 146.73,
-      "text": "Well, we were talking and catching up on what we've been doing."
+      "text": "Well, we were talking and catching up on what we've been doing.",
+      "zh": "嗯，我们聊着天，叙叙旧，说说最近都在忙什么。"
     },
     {
       "id": "englishpod-podcast-0095-52",
       "paragraphIndex": 9,
       "startSec": 147.05,
       "endSec": 152.05,
-      "text": "Talking about work and family, when all of a sudden Matt saw a mouse run under the chair and he completely lost it."
+      "text": "Talking about work and family, when all of a sudden Matt saw a mouse run under the chair and he completely lost it.",
+      "zh": "聊着工作和家庭，突然，马特看见一只老鼠跑到椅子下面，他完全失控了。"
     },
     {
       "id": "englishpod-podcast-0095-53",
       "paragraphIndex": 9,
       "startSec": 152.07,
       "endSec": 153.55,
-      "text": "He started freaking out and screaming."
+      "text": "He started freaking out and screaming.",
+      "zh": "他开始抓狂，尖叫起来。"
     },
     {
       "id": "englishpod-podcast-0095-54",
       "paragraphIndex": 9,
       "startSec": 153.71,
       "endSec": 154.23,
-      "text": "Really?"
+      "text": "Really?",
+      "zh": "真的吗？"
     },
     {
       "id": "englishpod-podcast-0095-55",
       "paragraphIndex": 10,
       "startSec": 154.79,
       "endSec": 159.17,
-      "text": "Yeah, and the funniest thing was, then he jumped onto his chair and started shrieking like a girl."
+      "text": "Yeah, and the funniest thing was, then he jumped onto his chair and started shrieking like a girl.",
+      "zh": "是啊，最搞笑的是，然后他跳到椅子上，像女孩一样尖叫起来。"
     },
     {
       "id": "englishpod-podcast-0095-56",
       "paragraphIndex": 10,
       "startSec": 159.41,
       "endSec": 160.29,
-      "text": "He should have been there."
+      "text": "He should have been there.",
+      "zh": "你真该在场。"
     },
     {
       "id": "englishpod-podcast-0095-57",
       "paragraphIndex": 10,
       "startSec": 160.55,
       "endSec": 161.91,
-      "text": "Everyone was staring and laughing."
+      "text": "Everyone was staring and laughing.",
+      "zh": "大家都在盯着看，笑个不停。"
     },
     {
       "id": "englishpod-podcast-0095-58",
       "paragraphIndex": 10,
       "startSec": 161.95,
       "endSec": 162.89,
-      "text": "It was hilarious."
+      "text": "It was hilarious.",
+      "zh": "太搞笑了。"
     },
     {
       "id": "englishpod-podcast-0095-59",
       "paragraphIndex": 11,
       "startSec": 167.38,
       "endSec": 168.56,
-      "text": "All right, very good."
+      "text": "All right, very good.",
+      "zh": "好的，非常好。"
     },
     {
       "id": "englishpod-podcast-0095-60",
       "paragraphIndex": 11,
       "startSec": 168.58,
       "endSec": 169.59,
-      "text": "So a funny story."
+      "text": "So a funny story.",
+      "zh": "一个有趣的故事。"
     },
     {
       "id": "englishpod-podcast-0095-61",
       "paragraphIndex": 11,
       "startSec": 169.59,
       "endSec": 172.94,
-      "text": "And as we saw a lot of stuff in the past, right?"
+      "text": "And as we saw a lot of stuff in the past, right?",
+      "zh": "而且我们看到很多过去时，对吧？"
     },
     {
       "id": "englishpod-podcast-0095-62",
       "paragraphIndex": 11,
       "startSec": 173.02,
       "endSec": 173.41,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0095-63",
       "paragraphIndex": 11,
       "startSec": 173.41,
       "endSec": 175.4,
-      "text": "And we're going to look at that in a moment."
+      "text": "And we're going to look at that in a moment.",
+      "zh": "我们一会儿会看这个。"
     },
     {
       "id": "englishpod-podcast-0095-64",
       "paragraphIndex": 11,
       "startSec": 175.54,
       "endSec": 183.96,
-      "text": "But first, we've got lots of exciting language to describe when somebody gets really emotional."
+      "text": "But first, we've got lots of exciting language to describe when somebody gets really emotional.",
+      "zh": "但首先，我们有很多精彩的表达来描述某人变得非常情绪化。"
     },
     {
       "id": "englishpod-podcast-0095-65",
       "paragraphIndex": 12,
       "startSec": 184.28,
       "endSec": 187.78,
-      "text": "OK, so why don't we start now with language takeaway??"
+      "text": "OK, so why don't we start now with language takeaway??",
+      "zh": "好，那我们现在开始语言要点吧？"
     },
     {
       "id": "englishpod-podcast-0095-66",
       "paragraphIndex": 12,
       "startSec": 190.26,
       "endSec": 191.58,
-      "text": "Language takeaway."
+      "text": "Language takeaway.",
+      "zh": "语言要点。"
     },
     {
       "id": "englishpod-podcast-0095-67",
       "paragraphIndex": 12,
       "startSec": 193.24,
       "endSec": 200.64,
-      "text": "We have four words here now in the dialogue the guy in the story Lost it."
+      "text": "We have four words here now in the dialogue the guy in the story Lost it.",
+      "zh": "对话里有四个词，故事里的那个人 lost it（失控了）。"
     },
     {
       "id": "englishpod-podcast-0095-68",
       "paragraphIndex": 12,
       "startSec": 200.64,
       "endSec": 208.64,
-      "text": "So he saw a mouse and he completely lost it to lose it Okay, so when you lose some you lose it."
+      "text": "So he saw a mouse and he completely lost it to lose it Okay, so when you lose some you lose it.",
+      "zh": "他看到一只老鼠，然后 completely lost it，to lose it。好，当你 lose it 的时候，你失去了什么？"
     },
     {
       "id": "englishpod-podcast-0095-69",
       "paragraphIndex": 12,
       "startSec": 208.64,
       "endSec": 209.34,
-      "text": "What are you losing?"
+      "text": "What are you losing?",
+      "zh": "你失去了什么？"
     },
     {
       "id": "englishpod-podcast-0095-70",
       "paragraphIndex": 12,
       "startSec": 209.5,
       "endSec": 213.72,
-      "text": "You're losing control of yourself and your emotion."
+      "text": "You're losing control of yourself and your emotion.",
+      "zh": "你失去了对自己和情绪的控制。"
     },
     {
       "id": "englishpod-podcast-0095-71",
       "paragraphIndex": 13,
       "startSec": 213.86,
       "endSec": 216.08,
-      "text": "Okay, so you lose your temper maybe."
+      "text": "Okay, so you lose your temper maybe.",
+      "zh": "好，所以你可能发脾气了。"
     },
     {
       "id": "englishpod-podcast-0095-72",
       "paragraphIndex": 13,
       "startSec": 216.18,
       "endSec": 216.44,
-      "text": "Yep."
+      "text": "Yep.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0095-73",
       "paragraphIndex": 13,
       "startSec": 216.54,
       "endSec": 219.2,
-      "text": "So when I lose it, do I just get angry?"
+      "text": "So when I lose it, do I just get angry?",
+      "zh": "所以当我 lose it 的时候，我只是生气吗？"
     },
     {
       "id": "englishpod-podcast-0095-74",
       "paragraphIndex": 13,
       "startSec": 219.4,
       "endSec": 222.36,
-      "text": "Angry or upset or even sad."
+      "text": "Angry or upset or even sad.",
+      "zh": "生气、心烦，甚至难过。"
     },
     {
       "id": "englishpod-podcast-0095-75",
       "paragraphIndex": 13,
       "startSec": 222.9,
       "endSec": 225.12,
-      "text": "But it's usually a negative feeling."
+      "text": "But it's usually a negative feeling.",
+      "zh": "但通常是负面情绪。"
     },
     {
       "id": "englishpod-podcast-0095-76",
       "paragraphIndex": 13,
       "startSec": 225.24,
       "endSec": 228.2,
-      "text": "Okay, so it's not a good thing to lose it."
+      "text": "Okay, so it's not a good thing to lose it.",
+      "zh": "好，所以 lose it 不是件好事。"
     },
     {
       "id": "englishpod-podcast-0095-77",
       "paragraphIndex": 14,
       "startSec": 228.24,
       "endSec": 228.52,
-      "text": "No."
+      "text": "No.",
+      "zh": "不是。"
     },
     {
       "id": "englishpod-podcast-0095-78",
       "paragraphIndex": 14,
       "startSec": 228.72,
       "endSec": 234.36,
-      "text": "So for example, when I showed my boss the sales figures, he completely lost it."
+      "text": "So for example, when I showed my boss the sales figures, he completely lost it.",
+      "zh": "比如，当我给老板看销售数据时，他 completely lost it（完全失控了）。"
     },
     {
       "id": "englishpod-podcast-0095-79",
       "paragraphIndex": 14,
       "startSec": 234.38,
       "endSec": 235.58,
-      "text": "Okay, very good."
+      "text": "Okay, very good.",
+      "zh": "好，非常好。"
     },
     {
       "id": "englishpod-podcast-0095-80",
       "paragraphIndex": 14,
       "startSec": 235.7,
       "endSec": 237.56,
-      "text": "So that's what lose it means."
+      "text": "So that's what lose it means.",
+      "zh": "所以这就是 lose it 的意思。"
     },
     {
       "id": "englishpod-podcast-0095-81",
       "paragraphIndex": 14,
       "startSec": 237.58,
       "endSec": 241.52,
-      "text": "And now our second word is very similar but has a little bit of a difference."
+      "text": "And now our second word is very similar but has a little bit of a difference.",
+      "zh": "现在我们的第二个词很相似，但有一点不同。"
     },
     {
       "id": "englishpod-podcast-0095-82",
       "paragraphIndex": 14,
       "startSec": 241.78,
       "endSec": 242.58,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0095-83",
       "paragraphIndex": 15,
       "startSec": 242.86,
       "endSec": 245.26,
-      "text": "He started freaking out."
+      "text": "He started freaking out.",
+      "zh": "他开始 freaking out（抓狂）。"
     },
     {
       "id": "englishpod-podcast-0095-84",
       "paragraphIndex": 15,
       "startSec": 245.52,
       "endSec": 247.78,
-      "text": "Okay, so to freak out."
+      "text": "Okay, so to freak out.",
+      "zh": "好，那么 freak out。"
     },
     {
       "id": "englishpod-podcast-0095-85",
       "paragraphIndex": 15,
       "startSec": 247.9,
       "endSec": 248.94,
-      "text": "To freak out."
+      "text": "To freak out.",
+      "zh": "Freak out（惊慌失措；情绪失控）"
     },
     {
       "id": "englishpod-podcast-0095-86",
       "paragraphIndex": 15,
       "startSec": 249.3,
       "endSec": 252.3,
-      "text": "Now freak out is very similar to lose it, right?"
+      "text": "Now freak out is very similar to lose it, right?",
+      "zh": "Freak out 和 lose it 非常相似，对吧？"
     },
     {
       "id": "englishpod-podcast-0095-87",
       "paragraphIndex": 15,
       "startSec": 252.56,
       "endSec": 256.24,
-      "text": "Yeah, but why don't we hear an example now of somebody freaking out?"
+      "text": "Yeah, but why don't we hear an example now of somebody freaking out?",
+      "zh": "对，不过我们先听一个某人 freak out 的例子吧？"
     },
     {
       "id": "englishpod-podcast-0095-88",
       "paragraphIndex": 16,
       "startSec": 258.52,
       "endSec": 259.67,
-      "text": "It's just..."
+      "text": "It's just...",
+      "zh": "就是……"
     },
     {
       "id": "englishpod-podcast-0095-89",
       "paragraphIndex": 16,
       "startSec": 259.67,
       "endSec": 266.9,
-      "text": "No, no, okay forget it forget it all right just forget it I don't even wanna just just want to forget it."
+      "text": "No, no, okay forget it forget it all right just forget it I don't even wanna just just want to forget it.",
+      "zh": "不，不，算了算了，算了，我不想，我只想忘了它。"
     },
     {
       "id": "englishpod-podcast-0095-90",
       "paragraphIndex": 16,
       "startSec": 266.9,
       "endSec": 269.34,
-      "text": "I just want to forget it."
+      "text": "I just want to forget it.",
+      "zh": "我只想忘了它。"
     },
     {
       "id": "englishpod-podcast-0095-91",
       "paragraphIndex": 16,
       "startSec": 269.34,
       "endSec": 274.49,
-      "text": "I don't know, I don't know."
+      "text": "I don't know, I don't know.",
+      "zh": "我不知道，我不知道。"
     },
     {
       "id": "englishpod-podcast-0095-92",
       "paragraphIndex": 16,
       "startSec": 274.49,
       "endSec": 275.24,
-      "text": "Okay, calm down."
+      "text": "Okay, calm down.",
+      "zh": "好，冷静下来。"
     },
     {
       "id": "englishpod-podcast-0095-93",
       "paragraphIndex": 16,
       "startSec": 275.24,
       "endSec": 278.84,
-      "text": "Whoo I gotta come down."
+      "text": "Whoo I gotta come down.",
+      "zh": "呼，我得冷静下来。"
     },
     {
       "id": "englishpod-podcast-0095-94",
       "paragraphIndex": 17,
       "startSec": 278.84,
       "endSec": 279.86,
-      "text": "I'm so happy again."
+      "text": "I'm so happy again.",
+      "zh": "我又好开心。"
     },
     {
       "id": "englishpod-podcast-0095-95",
       "paragraphIndex": 17,
       "startSec": 279.98,
       "endSec": 281.76,
-      "text": "I can't even express it."
+      "text": "I can't even express it.",
+      "zh": "我简直无法表达。"
     },
     {
       "id": "englishpod-podcast-0095-96",
       "paragraphIndex": 17,
       "startSec": 281.76,
       "endSec": 284.54,
-      "text": "I'm like I haven't have I even finished one sentence."
+      "text": "I'm like I haven't have I even finished one sentence.",
+      "zh": "我好像连一句话都没说完。"
     },
     {
       "id": "englishpod-podcast-0095-97",
       "paragraphIndex": 17,
       "startSec": 284.62,
       "endSec": 288.16,
-      "text": "I'm like, Give me a high five, baby."
+      "text": "I'm like, Give me a high five, baby.",
+      "zh": "我就像，来击个掌，宝贝。"
     },
     {
       "id": "englishpod-podcast-0095-98",
       "paragraphIndex": 17,
       "startSec": 288.7,
       "endSec": 291.94,
-      "text": "All right, so we heard this person freaking out."
+      "text": "All right, so we heard this person freaking out.",
+      "zh": "好，我们听到这个人在 freak out。"
     },
     {
       "id": "englishpod-podcast-0095-99",
       "paragraphIndex": 17,
       "startSec": 291.94,
       "endSec": 298.6,
-      "text": "And basically, it could be Losing control or losing your temper, but also in a positive way, right??"
+      "text": "And basically, it could be Losing control or losing your temper, but also in a positive way, right??",
+      "zh": "基本上，它可以是失控或发脾气，但也可以是积极的意思，对吧？"
     },
     {
       "id": "englishpod-podcast-0095-100",
       "paragraphIndex": 18,
       "startSec": 298.6,
       "endSec": 302.79,
-      "text": "So maybe you're really excited about something that's going to happen."
+      "text": "So maybe you're really excited about something that's going to happen.",
+      "zh": "所以也许你对即将发生的事情非常兴奋。"
     },
     {
       "id": "englishpod-podcast-0095-101",
       "paragraphIndex": 18,
       "startSec": 302.79,
       "endSec": 307.2,
-      "text": "So you're freaking out Okay, maybe you're very nervous or you're very excited."
+      "text": "So you're freaking out Okay, maybe you're very nervous or you're very excited.",
+      "zh": "所以你在 freak out，好，也许你非常紧张或非常兴奋。"
     },
     {
       "id": "englishpod-podcast-0095-102",
       "paragraphIndex": 18,
       "startSec": 307.28,
       "endSec": 307.68,
-      "text": "Mm-hmm."
+      "text": "Mm-hmm.",
+      "zh": "嗯。"
     },
     {
       "id": "englishpod-podcast-0095-103",
       "paragraphIndex": 18,
       "startSec": 307.92,
       "endSec": 311.7,
-      "text": "All right, and now moving on to our third word."
+      "text": "All right, and now moving on to our third word.",
+      "zh": "好，现在继续看第三个词。"
     },
     {
       "id": "englishpod-podcast-0095-104",
       "paragraphIndex": 18,
       "startSec": 311.7,
       "endSec": 312.97,
-      "text": "Stare to stare."
+      "text": "Stare to stare.",
+      "zh": "Stare，盯着看。"
     },
     {
       "id": "englishpod-podcast-0095-105",
       "paragraphIndex": 18,
       "startSec": 312.97,
       "endSec": 315.8,
-      "text": "People started to stare, staring."
+      "text": "People started to stare, staring.",
+      "zh": "人们开始盯着看，staring。"
     },
     {
       "id": "englishpod-podcast-0095-106",
       "paragraphIndex": 19,
       "startSec": 315.8,
       "endSec": 316.22,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0095-107",
       "paragraphIndex": 19,
       "startSec": 316.22,
       "endSec": 324.95,
-      "text": "Now, when you stare at someone or at something, you look at and focus at something for a really long time."
+      "text": "Now, when you stare at someone or at something, you look at and focus at something for a really long time.",
+      "zh": "当你 stare 某人或某物时，你会长时间地看着并专注于某物。"
     },
     {
       "id": "englishpod-podcast-0095-108",
       "paragraphIndex": 19,
       "startSec": 324.95,
       "endSec": 328.6,
-      "text": "Okay, so you are looking at it, focusing on it."
+      "text": "Okay, so you are looking at it, focusing on it.",
+      "zh": "好，所以你在看着它，专注于它。"
     },
     {
       "id": "englishpod-podcast-0095-109",
       "paragraphIndex": 19,
       "startSec": 328.6,
       "endSec": 329.71,
-      "text": "Yeah, longer than usual."
+      "text": "Yeah, longer than usual.",
+      "zh": "对，比平时更久。"
     },
     {
       "id": "englishpod-podcast-0095-110",
       "paragraphIndex": 19,
       "startSec": 330.03,
       "endSec": 330.55,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0095-111",
       "paragraphIndex": 19,
       "startSec": 330.59,
       "endSec": 335.35,
-      "text": "Maybe when we were small, our parents taught us that it's not nice to stare at other people."
+      "text": "Maybe when we were small, our parents taught us that it's not nice to stare at other people.",
+      "zh": "也许我们小时候，父母教我们盯着别人看是不礼貌的。"
     },
     {
       "id": "englishpod-podcast-0095-112",
       "paragraphIndex": 20,
       "startSec": 335.57,
       "endSec": 335.83,
-      "text": "Exactly."
+      "text": "Exactly.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0095-113",
       "paragraphIndex": 20,
       "startSec": 336.15,
       "endSec": 336.73,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0095-114",
       "paragraphIndex": 20,
       "startSec": 336.73,
       "endSec": 337.93,
-      "text": "So to stare."
+      "text": "So to stare.",
+      "zh": "所以是 stare。"
     },
     {
       "id": "englishpod-podcast-0095-115",
       "paragraphIndex": 20,
       "startSec": 338.49,
       "endSec": 343.07,
-      "text": "And our final words, when Matt saw the mouse, he started shrieking."
+      "text": "And our final words, when Matt saw the mouse, he started shrieking.",
+      "zh": "最后几个词，当 Matt 看到老鼠时，他开始 shrieking（尖叫）。"
     },
     {
       "id": "englishpod-podcast-0095-116",
       "paragraphIndex": 20,
       "startSec": 343.41,
       "endSec": 343.95,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0095-117",
       "paragraphIndex": 20,
       "startSec": 343.97,
       "endSec": 345.61,
-      "text": "So to shriek."
+      "text": "So to shriek.",
+      "zh": "所以是 shriek。"
     },
     {
       "id": "englishpod-podcast-0095-118",
       "paragraphIndex": 21,
       "startSec": 345.91,
       "endSec": 349.21,
-      "text": "Shriek... shriek, very similar to that movie, Shrek."
+      "text": "Shriek... shriek, very similar to that movie, Shrek.",
+      "zh": "Shriek……shriek，和那部电影《怪物史莱克》（Shrek）很像。"
     },
     {
       "id": "englishpod-podcast-0095-119",
       "paragraphIndex": 21,
       "startSec": 349.67,
       "endSec": 351.29,
-      "text": "Oh yeah, sounds quite similar."
+      "text": "Oh yeah, sounds quite similar.",
+      "zh": "哦对，听起来很像。"
     },
     {
       "id": "englishpod-podcast-0095-120",
       "paragraphIndex": 21,
       "startSec": 351.41,
       "endSec": 352.61,
-      "text": "All right, but it's different."
+      "text": "All right, but it's different.",
+      "zh": "好，但不一样。"
     },
     {
       "id": "englishpod-podcast-0095-121",
       "paragraphIndex": 21,
       "startSec": 352.61,
       "endSec": 353.75,
-      "text": "What does shriek mean?"
+      "text": "What does shriek mean?",
+      "zh": "Shriek 是什么意思？"
     },
     {
       "id": "englishpod-podcast-0095-122",
       "paragraphIndex": 21,
       "startSec": 353.75,
       "endSec": 355.19,
-      "text": "Well, why don't we listen to an example?"
+      "text": "Well, why don't we listen to an example?",
+      "zh": "我们先听个例子吧？"
     },
     {
       "id": "englishpod-podcast-0095-123",
       "paragraphIndex": 22,
       "startSec": 366.99,
       "endSec": 372.88,
-      "text": "Okay, so I think shrieking is to shout in a very high pitched voice."
+      "text": "Okay, so I think shrieking is to shout in a very high pitched voice.",
+      "zh": "好，我想 shrieking 就是用很高的音调喊叫。"
     },
     {
       "id": "englishpod-podcast-0095-124",
       "paragraphIndex": 22,
       "startSec": 372.88,
       "endSec": 373.55,
-      "text": "Exactly."
+      "text": "Exactly.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0095-125",
       "paragraphIndex": 22,
       "startSec": 373.77,
       "endSec": 375.23,
-      "text": "That's to shriek."
+      "text": "That's to shriek.",
+      "zh": "那就是 shriek。"
     },
     {
       "id": "englishpod-podcast-0095-126",
       "paragraphIndex": 22,
       "startSec": 375.57,
       "endSec": 378.83,
-      "text": "Okay, so we saw four really great words in language takeaway."
+      "text": "Okay, so we saw four really great words in language takeaway.",
+      "zh": "好，我们在“语言要点”部分看到了四个非常棒的词。"
     },
     {
       "id": "englishpod-podcast-0095-127",
       "paragraphIndex": 22,
       "startSec": 378.99,
       "endSec": 383.71,
-      "text": "And why don't we listen now to the dialogue for a second time a little bit slower?"
+      "text": "And why don't we listen now to the dialogue for a second time a little bit slower?",
+      "zh": "现在再听一遍对话，这次稍微慢一点？"
     },
     {
       "id": "englishpod-podcast-0095-128",
       "paragraphIndex": 22,
       "startSec": 384.08,
       "endSec": 388.98,
-      "text": "And then we'll come back and look at the differences between simple past and past progressive."
+      "text": "And then we'll come back and look at the differences between simple past and past progressive.",
+      "zh": "然后我们回来看看一般过去时和过去进行时的区别。"
     },
     {
       "id": "englishpod-podcast-0095-129",
       "paragraphIndex": 23,
       "startSec": 419.42,
       "endSec": 420.16,
-      "text": "Oh, yeah?"
+      "text": "Oh, yeah?",
+      "zh": "哦，是吗？"
     },
     {
       "id": "englishpod-podcast-0095-130",
       "paragraphIndex": 23,
       "startSec": 420.46,
       "endSec": 425.32,
-      "text": "Well, we were talking and catching up on what we've been doing, talking about work and family."
+      "text": "Well, we were talking and catching up on what we've been doing, talking about work and family.",
+      "zh": "嗯，我们当时在聊天，叙旧，聊工作和家庭。"
     },
     {
       "id": "englishpod-podcast-0095-131",
       "paragraphIndex": 23,
       "startSec": 425.32,
       "endSec": 429.65,
-      "text": "When all of a sudden, Matt saw a mouse run under his chair and he completely lost it."
+      "text": "When all of a sudden, Matt saw a mouse run under his chair and he completely lost it.",
+      "zh": "突然，Matt 看到一只老鼠跑到他椅子下面，他完全失控了。"
     },
     {
       "id": "englishpod-podcast-0095-132",
       "paragraphIndex": 23,
       "startSec": 429.65,
       "endSec": 433.0,
-      "text": "He started freaking out and screaming Really?"
+      "text": "He started freaking out and screaming Really?",
+      "zh": "他开始抓狂，尖叫。真的吗？"
     },
     {
       "id": "englishpod-podcast-0095-133",
       "paragraphIndex": 23,
       "startSec": 433.54,
       "endSec": 438.14,
-      "text": "Yeah, and the funniest thing was then he jumped on his chair and started shrieking like a girl."
+      "text": "Yeah, and the funniest thing was then he jumped on his chair and started shrieking like a girl.",
+      "zh": "对，最搞笑的是他跳上椅子，像女孩一样尖叫起来。"
     },
     {
       "id": "englishpod-podcast-0095-134",
       "paragraphIndex": 23,
       "startSec": 438.22,
       "endSec": 439.5,
-      "text": "You should have been there."
+      "text": "You should have been there.",
+      "zh": "你真该在场。"
     },
     {
       "id": "englishpod-podcast-0095-135",
       "paragraphIndex": 24,
       "startSec": 439.7,
       "endSec": 441.24,
-      "text": "Everyone was staring and laughing."
+      "text": "Everyone was staring and laughing.",
+      "zh": "大家都在盯着看，笑个不停。"
     },
     {
       "id": "englishpod-podcast-0095-136",
       "paragraphIndex": 24,
       "startSec": 441.42,
       "endSec": 442.4,
-      "text": "It was hilarious."
+      "text": "It was hilarious.",
+      "zh": "太搞笑了。"
     },
     {
       "id": "englishpod-podcast-0095-137",
       "paragraphIndex": 24,
       "startSec": 446.36,
       "endSec": 451.3,
-      "text": "Okay, so there was a lot of different uses of past tense here in this dialogue, wasn't there??"
+      "text": "Okay, so there was a lot of different uses of past tense here in this dialogue, wasn't there??",
+      "zh": "好，这段对话里有很多过去时的不同用法，对吧？"
     },
     {
       "id": "englishpod-podcast-0095-138",
       "paragraphIndex": 24,
       "startSec": 451.58,
       "endSec": 455.66,
-      "text": "Yeah, since he was telling a story that happened, he used the past a lot."
+      "text": "Yeah, since he was telling a story that happened, he used the past a lot.",
+      "zh": "对，因为他在讲一个过去发生的故事，所以用了很多过去时。"
     },
     {
       "id": "englishpod-podcast-0095-139",
       "paragraphIndex": 24,
       "startSec": 455.96,
       "endSec": 462.04,
-      "text": "Well, let's now, as promised, look at past simple and past progressive in grammar breakdown."
+      "text": "Well, let's now, as promised, look at past simple and past progressive in grammar breakdown.",
+      "zh": "好，现在如约在“语法解析”部分看看一般过去时和过去进行时。"
     },
     {
       "id": "englishpod-podcast-0095-140",
       "paragraphIndex": 25,
       "startSec": 466.5,
       "endSec": 474.2,
-      "text": "Okay, Marco, before we start our discussion, why don't we hear one example of past simple and one example of past progressive?"
+      "text": "Okay, Marco, before we start our discussion, why don't we hear one example of past simple and one example of past progressive?",
+      "zh": "好，马可，开始讨论之前，我们先听一个一般过去时和一个过去进行时的例子吧？"
     },
     {
       "id": "englishpod-podcast-0095-141",
       "paragraphIndex": 25,
       "startSec": 477.38,
       "endSec": 480.38,
-      "text": "You know, just last week I ran into Matt as well."
+      "text": "You know, just last week I ran into Matt as well.",
+      "zh": "你知道吗，就在上周我也碰到了马特。"
     },
     {
       "id": "englishpod-podcast-0095-142",
       "paragraphIndex": 25,
       "startSec": 482.42,
       "endSec": 486.73,
-      "text": "Well, we were talking and catching up on what we've been doing."
+      "text": "Well, we were talking and catching up on what we've been doing.",
+      "zh": "嗯，我们聊着天，叙叙旧，说说最近都在忙什么。"
     },
     {
       "id": "englishpod-podcast-0095-143",
       "paragraphIndex": 25,
       "startSec": 486.73,
       "endSec": 492.93,
-      "text": "Okay, so we heard that just last week, I ran into Matt."
+      "text": "Okay, so we heard that just last week, I ran into Matt.",
+      "zh": "好，我们听到“就在上周，我偶然遇到了 Matt”。"
     },
     {
       "id": "englishpod-podcast-0095-144",
       "paragraphIndex": 25,
       "startSec": 492.93,
       "endSec": 500.91,
-      "text": "So we discussed what run into means to meet someone by surprise All right, and now this structure is the simple past, right?"
+      "text": "So we discussed what run into means to meet someone by surprise All right, and now this structure is the simple past, right?",
+      "zh": "我们讨论过 run into 的意思是意外遇见某人。好，这个结构是一般过去时，对吧？"
     },
     {
       "id": "englishpod-podcast-0095-145",
       "paragraphIndex": 25,
       "startSec": 500.91,
       "endSec": 501.46,
-      "text": "Yep, Now."
+      "text": "Yep, Now.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0095-146",
       "paragraphIndex": 26,
       "startSec": 501.46,
       "endSec": 506.64,
-      "text": "The second example that we heard was we were talking and catching up."
+      "text": "The second example that we heard was we were talking and catching up.",
+      "zh": "我们听到的第二个例子是“我们当时在聊天，叙旧”。"
     },
     {
       "id": "englishpod-podcast-0095-147",
       "paragraphIndex": 26,
       "startSec": 506.64,
       "endSec": 510.52,
-      "text": "Okay, so let's look at the difference in meaning here."
+      "text": "Okay, so let's look at the difference in meaning here.",
+      "zh": "好，我们来看看这里意思上的区别。"
     },
     {
       "id": "englishpod-podcast-0095-148",
       "paragraphIndex": 26,
       "startSec": 510.52,
       "endSec": 511.63,
-      "text": "I ran into Matt."
+      "text": "I ran into Matt.",
+      "zh": "“我偶然遇到了 Matt”。"
     },
     {
       "id": "englishpod-podcast-0095-149",
       "paragraphIndex": 26,
       "startSec": 511.69,
       "endSec": 512.89,
-      "text": "Happened in the past, right?"
+      "text": "Happened in the past, right?",
+      "zh": "发生在过去，对吧？"
     },
     {
       "id": "englishpod-podcast-0095-150",
       "paragraphIndex": 26,
       "startSec": 513.01,
       "endSec": 513.39,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0095-151",
       "paragraphIndex": 26,
       "startSec": 513.49,
       "endSec": 514.11,
-      "text": "Simple past."
+      "text": "Simple past.",
+      "zh": "一般过去时。"
     },
     {
       "id": "englishpod-podcast-0095-152",
       "paragraphIndex": 27,
       "startSec": 514.17,
       "endSec": 516.19,
-      "text": "But one moment in the past."
+      "text": "But one moment in the past.",
+      "zh": "但只是过去的一个时刻。"
     },
     {
       "id": "englishpod-podcast-0095-153",
       "paragraphIndex": 27,
       "startSec": 516.47,
       "endSec": 518.89,
-      "text": "So the action finished, concluded."
+      "text": "So the action finished, concluded.",
+      "zh": "所以动作结束了，完成了。"
     },
     {
       "id": "englishpod-podcast-0095-154",
       "paragraphIndex": 27,
       "startSec": 519.01,
       "endSec": 521.97,
-      "text": "Started and finished all around the same time."
+      "text": "Started and finished all around the same time.",
+      "zh": "开始和结束几乎在同一时间。"
     },
     {
       "id": "englishpod-podcast-0095-155",
       "paragraphIndex": 27,
       "startSec": 521.99,
       "endSec": 524.51,
-      "text": "So it's one simple moment."
+      "text": "So it's one simple moment.",
+      "zh": "所以是一个简单的时刻。"
     },
     {
       "id": "englishpod-podcast-0095-156",
       "paragraphIndex": 27,
       "startSec": 524.81,
       "endSec": 525.29,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0095-157",
       "paragraphIndex": 27,
       "startSec": 525.57,
       "endSec": 529.53,
-      "text": "Now the other example is in the past progressive."
+      "text": "Now the other example is in the past progressive.",
+      "zh": "现在另一个例子是过去进行时。"
     },
     {
       "id": "englishpod-podcast-0095-158",
       "paragraphIndex": 28,
       "startSec": 529.85,
       "endSec": 534.38,
-      "text": "So the action was happening for a longer period of time."
+      "text": "So the action was happening for a longer period of time.",
+      "zh": "所以动作持续了更长一段时间。"
     },
     {
       "id": "englishpod-podcast-0095-159",
       "paragraphIndex": 28,
       "startSec": 534.42,
       "endSec": 534.66,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0095-160",
       "paragraphIndex": 28,
       "startSec": 534.8,
       "endSec": 535.14,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0095-161",
       "paragraphIndex": 28,
       "startSec": 535.34,
       "endSec": 538.7,
-      "text": "So let's let's let's attach some times to this."
+      "text": "So let's let's let's attach some times to this.",
+      "zh": "那么，让我们给这些加上一些时间。"
     },
     {
       "id": "englishpod-podcast-0095-162",
       "paragraphIndex": 28,
       "startSec": 538.98,
       "endSec": 544.04,
-      "text": "Maybe you ran into Matt at eight oh four."
+      "text": "Maybe you ran into Matt at eight oh four.",
+      "zh": "也许你在八点零四分遇到了马特。"
     },
     {
       "id": "englishpod-podcast-0095-163",
       "paragraphIndex": 28,
       "startSec": 544.14,
       "endSec": 544.86,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0095-164",
       "paragraphIndex": 29,
       "startSec": 544.88,
       "endSec": 546.82,
-      "text": "And so the action started at eight."
+      "text": "And so the action started at eight.",
+      "zh": "所以动作从八点开始。"
     },
     {
       "id": "englishpod-podcast-0095-165",
       "paragraphIndex": 29,
       "startSec": 547.61,
       "endSec": 553.67,
-      "text": "But you were talking and catching up from 805 until 905."
+      "text": "But you were talking and catching up from 805 until 905.",
+      "zh": "但是你们从八点零五分一直聊到九点零五分，叙旧聊天。"
     },
     {
       "id": "englishpod-podcast-0095-166",
       "paragraphIndex": 29,
       "startSec": 553.67,
       "endSec": 555.69,
-      "text": "Okay, so you were talking for an hour."
+      "text": "Okay, so you were talking for an hour.",
+      "zh": "好的，所以你们聊了一个小时。"
     },
     {
       "id": "englishpod-podcast-0095-167",
       "paragraphIndex": 29,
       "startSec": 555.81,
       "endSec": 556.09,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0095-168",
       "paragraphIndex": 29,
       "startSec": 556.37,
       "endSec": 563.09,
-      "text": "So it's the past progressive you use when the action is happening for a longer period of time."
+      "text": "So it's the past progressive you use when the action is happening for a longer period of time.",
+      "zh": "所以当动作持续较长时间时，就用过去进行时。"
     },
     {
       "id": "englishpod-podcast-0095-169",
       "paragraphIndex": 29,
       "startSec": 563.27,
       "endSec": 566.67,
-      "text": "Okay, so to better understand this, let's have another example."
+      "text": "Okay, so to better understand this, let's have another example.",
+      "zh": "好的，为了更好地理解这一点，我们再举一个例子。"
     },
     {
       "id": "englishpod-podcast-0095-170",
       "paragraphIndex": 30,
       "startSec": 569.1,
       "endSec": 572.18,
-      "text": "Matt saw a mouse run under his chair and he completely lost it."
+      "text": "Matt saw a mouse run under his chair and he completely lost it.",
+      "zh": "马特看见一只老鼠跑到他椅子下面，他完全失控了。"
     },
     {
       "id": "englishpod-podcast-0095-171",
       "paragraphIndex": 30,
       "startSec": 573.67,
       "endSec": 575.25,
-      "text": "Everyone was staring and laughing."
+      "text": "Everyone was staring and laughing.",
+      "zh": "大家都在盯着看，笑个不停。"
     },
     {
       "id": "englishpod-podcast-0095-172",
       "paragraphIndex": 30,
       "startSec": 576.09,
       "endSec": 581.13,
-      "text": "So as we heard in the example, he saw a mouse run under his chair."
+      "text": "So as we heard in the example, he saw a mouse run under his chair.",
+      "zh": "正如我们在例子中听到的，他看见一只老鼠跑到他椅子下面。"
     },
     {
       "id": "englishpod-podcast-0095-173",
       "paragraphIndex": 30,
       "startSec": 581.17,
       "endSec": 584.01,
-      "text": "So a quick action that started and finished quickly."
+      "text": "So a quick action that started and finished quickly.",
+      "zh": "所以这是一个快速开始并快速结束的短暂动作。"
     },
     {
       "id": "englishpod-podcast-0095-174",
       "paragraphIndex": 30,
       "startSec": 584.13,
       "endSec": 586.38,
-      "text": "Okay, he saw the mouse and it ran under the chair."
+      "text": "Okay, he saw the mouse and it ran under the chair.",
+      "zh": "好的，他看见了老鼠，老鼠跑到了椅子下面。"
     },
     {
       "id": "englishpod-podcast-0095-175",
       "paragraphIndex": 30,
       "startSec": 586.38,
       "endSec": 586.65,
-      "text": "Yep."
+      "text": "Yep.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0095-176",
       "paragraphIndex": 31,
       "startSec": 587.03,
       "endSec": 593.03,
-      "text": "Now the second example we heard was everyone was staring and laughing."
+      "text": "Now the second example we heard was everyone was staring and laughing.",
+      "zh": "现在我们听到的第二个例子是：大家都在盯着看，哈哈大笑。"
     },
     {
       "id": "englishpod-podcast-0095-177",
       "paragraphIndex": 31,
       "startSec": 593.23,
       "endSec": 595.75,
-      "text": "So maybe this happened over four or five minutes."
+      "text": "So maybe this happened over four or five minutes.",
+      "zh": "所以也许这持续了四五分钟。"
     },
     {
       "id": "englishpod-podcast-0095-178",
       "paragraphIndex": 31,
       "startSec": 595.91,
       "endSec": 601.55,
-      "text": "Okay, so people were looking at him and laughing and talking about how he was screaming like a girl."
+      "text": "Okay, so people were looking at him and laughing and talking about how he was screaming like a girl.",
+      "zh": "好的，所以人们看着他，笑着，谈论着他如何像女孩一样尖叫。"
     },
     {
       "id": "englishpod-podcast-0095-179",
       "paragraphIndex": 31,
       "startSec": 601.59,
       "endSec": 601.99,
-      "text": "Yes."
+      "text": "Yes.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0095-180",
       "paragraphIndex": 31,
       "startSec": 602.24,
       "endSec": 607.2,
-      "text": "Okay, so that's the main difference between the simple past and the past progressive."
+      "text": "Okay, so that's the main difference between the simple past and the past progressive.",
+      "zh": "好的，这就是一般过去时和过去进行时的主要区别。"
     },
     {
       "id": "englishpod-podcast-0095-181",
       "paragraphIndex": 31,
       "startSec": 607.46,
       "endSec": 610.24,
-      "text": "The amount of time that the action happened."
+      "text": "The amount of time that the action happened.",
+      "zh": "动作发生的时间长度。"
     },
     {
       "id": "englishpod-podcast-0095-182",
       "paragraphIndex": 32,
       "startSec": 610.32,
       "endSec": 610.58,
-      "text": "Yep."
+      "text": "Yep.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0095-183",
       "paragraphIndex": 32,
       "startSec": 610.78,
       "endSec": 618.5,
-      "text": "All right, well, now that we understand a little bit more about the past tense, why don't we hear it again in context, by listening to the dialogue for a third time??"
+      "text": "All right, well, now that we understand a little bit more about the past tense, why don't we hear it again in context, by listening to the dialogue for a third time??",
+      "zh": "好的，既然我们对过去时有了更多了解，为什么不再听一遍对话，在语境中感受一下呢？这是第三遍。"
     },
     {
       "id": "englishpod-podcast-0095-184",
       "paragraphIndex": 32,
       "startSec": 627.44,
       "endSec": 629.04,
-      "text": "Mike, what's going on man?"
+      "text": "Mike, what's going on man?",
+      "zh": "迈克，最近怎么样，兄弟？"
     },
     {
       "id": "englishpod-podcast-0095-185",
       "paragraphIndex": 32,
       "startSec": 629.22,
       "endSec": 630.24,
-      "text": "Long time no see."
+      "text": "Long time no see.",
+      "zh": "好久不见。"
     },
     {
       "id": "englishpod-podcast-0095-186",
       "paragraphIndex": 32,
       "startSec": 630.24,
       "endSec": 630.9,
-      "text": "Hey, Pat."
+      "text": "Hey, Pat.",
+      "zh": "嘿，帕特。"
     },
     {
       "id": "englishpod-podcast-0095-187",
       "paragraphIndex": 32,
       "startSec": 631.18,
       "endSec": 632.38,
-      "text": "Yeah, I haven't seen you in ages."
+      "text": "Yeah, I haven't seen you in ages.",
+      "zh": "是啊，我好久没见到你了。"
     },
     {
       "id": "englishpod-podcast-0095-188",
       "paragraphIndex": 33,
       "startSec": 632.44,
       "endSec": 632.96,
-      "text": "How's it going?"
+      "text": "How's it going?",
+      "zh": "你过得怎么样？"
     },
     {
       "id": "englishpod-podcast-0095-189",
       "paragraphIndex": 33,
       "startSec": 633.32,
       "endSec": 634.46,
-      "text": "Things are going great."
+      "text": "Things are going great.",
+      "zh": "一切都很好。"
     },
     {
       "id": "englishpod-podcast-0095-190",
       "paragraphIndex": 33,
       "startSec": 634.84,
       "endSec": 636.42,
-      "text": "It's funny running into you like this."
+      "text": "It's funny running into you like this.",
+      "zh": "这样碰到你真有意思。"
     },
     {
       "id": "englishpod-podcast-0095-191",
       "paragraphIndex": 33,
       "startSec": 636.46,
       "endSec": 637.3,
-      "text": "Small world, huh?"
+      "text": "Small world, huh?",
+      "zh": "世界真小，是吧？"
     },
     {
       "id": "englishpod-podcast-0095-192",
       "paragraphIndex": 33,
       "startSec": 637.82,
       "endSec": 639.94,
-      "text": "You know, just last week I ran into Matt as well."
+      "text": "You know, just last week I ran into Matt as well.",
+      "zh": "你知道吗，就在上周我也碰到了马特。"
     },
     {
       "id": "englishpod-podcast-0095-193",
       "paragraphIndex": 33,
       "startSec": 640.51,
       "endSec": 641.03,
-      "text": "Yeah?"
+      "text": "Yeah?",
+      "zh": "是吗？"
     },
     {
       "id": "englishpod-podcast-0095-194",
       "paragraphIndex": 34,
       "startSec": 641.05,
       "endSec": 641.79,
-      "text": "How's he doing?"
+      "text": "How's he doing?",
+      "zh": "他怎么样？"
     },
     {
       "id": "englishpod-podcast-0095-195",
       "paragraphIndex": 34,
       "startSec": 642.01,
       "endSec": 642.77,
-      "text": "He's doing well."
+      "text": "He's doing well.",
+      "zh": "他挺好的。"
     },
     {
       "id": "englishpod-podcast-0095-196",
       "paragraphIndex": 34,
       "startSec": 643.05,
       "endSec": 645.62,
-      "text": "We went out for a couple of beers and the funniest thing happened."
+      "text": "We went out for a couple of beers and the funniest thing happened.",
+      "zh": "我们出去喝了几杯啤酒，然后发生了最有趣的事。"
     },
     {
       "id": "englishpod-podcast-0095-197",
       "paragraphIndex": 34,
       "startSec": 645.62,
       "endSec": 646.07,
-      "text": "Oh, yeah?"
+      "text": "Oh, yeah?",
+      "zh": "哦，是吗？"
     },
     {
       "id": "englishpod-podcast-0095-198",
       "paragraphIndex": 34,
       "startSec": 646.64,
       "endSec": 649.34,
-      "text": "Well, we were talking and catching up on what we've been doing."
+      "text": "Well, we were talking and catching up on what we've been doing.",
+      "zh": "嗯，我们聊着天，叙叙旧，说说最近都在忙什么。"
     },
     {
       "id": "englishpod-podcast-0095-199",
       "paragraphIndex": 34,
       "startSec": 649.6,
       "endSec": 651.14,
-      "text": "Talking about work and family."
+      "text": "Talking about work and family.",
+      "zh": "聊工作和家庭。"
     },
     {
       "id": "englishpod-podcast-0095-200",
       "paragraphIndex": 35,
       "startSec": 651.16,
       "endSec": 654.66,
-      "text": "When all of a sudden, Matt saw a mouse run under the chair and he completely lost it."
+      "text": "When all of a sudden, Matt saw a mouse run under the chair and he completely lost it.",
+      "zh": "突然，马特看见一只老鼠跑到椅子下面，他完全失控了。"
     },
     {
       "id": "englishpod-podcast-0095-201",
       "paragraphIndex": 35,
       "startSec": 654.68,
       "endSec": 656.12,
-      "text": "He started freaking out and screaming."
+      "text": "He started freaking out and screaming.",
+      "zh": "他开始抓狂，尖叫起来。"
     },
     {
       "id": "englishpod-podcast-0095-202",
       "paragraphIndex": 35,
       "startSec": 656.38,
       "endSec": 656.9,
-      "text": "Really?"
+      "text": "Really?",
+      "zh": "真的吗？"
     },
     {
       "id": "englishpod-podcast-0095-203",
       "paragraphIndex": 35,
       "startSec": 657.36,
       "endSec": 661.78,
-      "text": "Yeah, and the funniest thing was, then he jumped onto his chair and started shrieking like a girl."
+      "text": "Yeah, and the funniest thing was, then he jumped onto his chair and started shrieking like a girl.",
+      "zh": "是啊，最搞笑的是，然后他跳到椅子上，像女孩一样尖叫起来。"
     },
     {
       "id": "englishpod-podcast-0095-204",
       "paragraphIndex": 35,
       "startSec": 661.98,
       "endSec": 662.92,
-      "text": "He should have been there."
+      "text": "He should have been there.",
+      "zh": "你真该在场。"
     },
     {
       "id": "englishpod-podcast-0095-205",
       "paragraphIndex": 35,
       "startSec": 663.16,
       "endSec": 664.52,
-      "text": "Everyone was staring and laughing."
+      "text": "Everyone was staring and laughing.",
+      "zh": "大家都在盯着看，笑个不停。"
     },
     {
       "id": "englishpod-podcast-0095-206",
       "paragraphIndex": 36,
       "startSec": 664.56,
       "endSec": 665.5,
-      "text": "It was hilarious."
+      "text": "It was hilarious.",
+      "zh": "太搞笑了。"
     },
     {
       "id": "englishpod-podcast-0095-207",
       "paragraphIndex": 36,
       "startSec": 669.7,
       "endSec": 670.58,
-      "text": "Okay, perfect."
+      "text": "Okay, perfect.",
+      "zh": "好的，完美。"
     },
     {
       "id": "englishpod-podcast-0095-208",
       "paragraphIndex": 36,
       "startSec": 670.58,
       "endSec": 677.76,
-      "text": "So now that we understand the words and the grammar behind it, there are some interesting phrases here that you can use casually with your friends."
+      "text": "So now that we understand the words and the grammar behind it, there are some interesting phrases here that you can use casually with your friends.",
+      "zh": "既然我们理解了单词和背后的语法，这里有一些有趣的短语，你可以和朋友随意使用。"
     },
     {
       "id": "englishpod-podcast-0095-209",
       "paragraphIndex": 36,
       "startSec": 677.8,
       "endSec": 683.34,
-      "text": "Yeah, there's actually a lot of great sort of meeting and greeting and saying hello language."
+      "text": "Yeah, there's actually a lot of great sort of meeting and greeting and saying hello language.",
+      "zh": "是的，实际上有很多很棒的见面、问候和打招呼的表达。"
     },
     {
       "id": "englishpod-podcast-0095-210",
       "paragraphIndex": 36,
       "startSec": 683.64,
       "endSec": 684.0,
-      "text": "Mm-hmm."
+      "text": "Mm-hmm.",
+      "zh": "嗯嗯。"
     },
     {
       "id": "englishpod-podcast-0095-211",
       "paragraphIndex": 36,
       "startSec": 684.18,
       "endSec": 689.14,
-      "text": "So for example, when they met up since they were old friends, he said, hey Pat."
+      "text": "So for example, when they met up since they were old friends, he said, hey Pat.",
+      "zh": "例如，他们见面时，因为是老朋友，他说：“嘿，帕特。”"
     },
     {
       "id": "englishpod-podcast-0095-212",
       "paragraphIndex": 37,
       "startSec": 689.36,
       "endSec": 689.84,
-      "text": "Hey!"
+      "text": "Hey!",
+      "zh": "嘿！"
     },
     {
       "id": "englishpod-podcast-0095-213",
       "paragraphIndex": 37,
       "startSec": 690.66,
       "endSec": 693.78,
-      "text": "Okay, so this word, hey, it's kind of like high."
+      "text": "Okay, so this word, hey, it's kind of like high.",
+      "zh": "好的，这个词“嘿”，有点像“嗨”。"
     },
     {
       "id": "englishpod-podcast-0095-214",
       "paragraphIndex": 37,
       "startSec": 693.88,
       "endSec": 694.94,
-      "text": "It's high, right?"
+      "text": "It's high, right?",
+      "zh": "就是“嗨”，对吧？"
     },
     {
       "id": "englishpod-podcast-0095-215",
       "paragraphIndex": 37,
       "startSec": 695.36,
       "endSec": 697.96,
-      "text": "Normally you would use it to get somebody's attention, right?"
+      "text": "Normally you would use it to get somebody's attention, right?",
+      "zh": "通常你会用它来引起某人的注意，对吧？"
     },
     {
       "id": "englishpod-podcast-0095-216",
       "paragraphIndex": 37,
       "startSec": 697.96,
       "endSec": 698.86,
-      "text": "Like, hey, I'm over here."
+      "text": "Like, hey, I'm over here.",
+      "zh": "比如，“嘿，我在这儿。”"
     },
     {
       "id": "englishpod-podcast-0095-217",
       "paragraphIndex": 37,
       "startSec": 698.86,
       "endSec": 699.48,
-      "text": "Hey, waiter."
+      "text": "Hey, waiter.",
+      "zh": "“嘿，服务员。”"
     },
     {
       "id": "englishpod-podcast-0095-218",
       "paragraphIndex": 38,
       "startSec": 699.68,
       "endSec": 700.06,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0095-219",
       "paragraphIndex": 38,
       "startSec": 700.08,
       "endSec": 700.36,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0095-220",
       "paragraphIndex": 38,
       "startSec": 700.38,
       "endSec": 702.28,
-      "text": "But in this case, like, hey, how's it going?"
+      "text": "But in this case, like, hey, how's it going?",
+      "zh": "但在这种情况下，就像“嘿，最近怎么样？”"
     },
     {
       "id": "englishpod-podcast-0095-221",
       "paragraphIndex": 38,
       "startSec": 702.28,
       "endSec": 702.86,
-      "text": "Or hi."
+      "text": "Or hi.",
+      "zh": "或者“嗨”。"
     },
     {
       "id": "englishpod-podcast-0095-222",
       "paragraphIndex": 38,
       "startSec": 703.0,
       "endSec": 703.23,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0095-223",
       "paragraphIndex": 38,
       "startSec": 703.23,
       "endSec": 706.1,
-      "text": "So it's a really friendly and informal way of saying hi."
+      "text": "So it's a really friendly and informal way of saying hi.",
+      "zh": "所以这是一种非常友好、非正式的说“嗨”的方式。"
     },
     {
       "id": "englishpod-podcast-0095-224",
       "paragraphIndex": 39,
       "startSec": 706.16,
       "endSec": 706.66,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0095-225",
       "paragraphIndex": 39,
       "startSec": 707.12,
       "endSec": 709.78,
-      "text": "And then he asked, how's it going?"
+      "text": "And then he asked, how's it going?",
+      "zh": "然后他问：“最近怎么样？”"
     },
     {
       "id": "englishpod-podcast-0095-226",
       "paragraphIndex": 39,
       "startSec": 710.11,
       "endSec": 711.21,
-      "text": "How is it going?"
+      "text": "How is it going?",
+      "zh": "“最近怎么样？”"
     },
     {
       "id": "englishpod-podcast-0095-227",
       "paragraphIndex": 39,
       "startSec": 711.69,
       "endSec": 714.23,
-      "text": "So again, this is a way of saying, how are you?"
+      "text": "So again, this is a way of saying, how are you?",
+      "zh": "同样，这是说“你好吗？”的一种方式。"
     },
     {
       "id": "englishpod-podcast-0095-228",
       "paragraphIndex": 39,
       "startSec": 714.39,
       "endSec": 717.33,
-      "text": "Yeah, Marco, what's the correct answer to this greeting?"
+      "text": "Yeah, Marco, what's the correct answer to this greeting?",
+      "zh": "是的，马可，这个问候的正确回答是什么？"
     },
     {
       "id": "englishpod-podcast-0095-229",
       "paragraphIndex": 39,
       "startSec": 717.75,
       "endSec": 721.43,
-      "text": "Well, well, for example, he said, things are going great, right?"
+      "text": "Well, well, for example, he said, things are going great, right?",
+      "zh": "嗯，比如他说：“一切都很好”，对吧？"
     },
     {
       "id": "englishpod-podcast-0095-230",
       "paragraphIndex": 40,
       "startSec": 721.55,
       "endSec": 727.51,
-      "text": "You can say, yeah, things are great, or I'm doing well, or even great, you know, great."
+      "text": "You can say, yeah, things are great, or I'm doing well, or even great, you know, great.",
+      "zh": "你可以说：“是啊，一切都很好”，或者“我挺好的”，甚至“很好”，你知道，“很好”。"
     },
     {
       "id": "englishpod-podcast-0095-231",
       "paragraphIndex": 40,
       "startSec": 727.57,
       "endSec": 727.73,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0095-232",
       "paragraphIndex": 40,
       "startSec": 727.99,
       "endSec": 728.75,
-      "text": "So how's it going?"
+      "text": "So how's it going?",
+      "zh": "所以“最近怎么样？”"
     },
     {
       "id": "englishpod-podcast-0095-233",
       "paragraphIndex": 40,
       "startSec": 729.25,
       "endSec": 730.05,
-      "text": "Oh, it's great."
+      "text": "Oh, it's great.",
+      "zh": "“哦，很好。”"
     },
     {
       "id": "englishpod-podcast-0095-234",
       "paragraphIndex": 40,
       "startSec": 730.17,
       "endSec": 730.47,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0095-235",
       "paragraphIndex": 40,
       "startSec": 730.79,
       "endSec": 731.27,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0095-236",
       "paragraphIndex": 41,
       "startSec": 731.49,
       "endSec": 738.61,
-      "text": "Now, another one that we didn't see in the dialogue, but it's very popular is when somebody asks, Hey, what's up?"
+      "text": "Now, another one that we didn't see in the dialogue, but it's very popular is when somebody asks, Hey, what's up?",
+      "zh": "现在，另一个我们在对话中没看到但很流行的说法是，当有人问：“嘿，最近怎么样？”"
     },
     {
       "id": "englishpod-podcast-0095-237",
       "paragraphIndex": 41,
       "startSec": 738.69,
       "endSec": 739.87,
-      "text": "Yeah, what's up?"
+      "text": "Yeah, what's up?",
+      "zh": "是的，“最近怎么样？”"
     },
     {
       "id": "englishpod-podcast-0095-238",
       "paragraphIndex": 41,
       "startSec": 740.11,
       "endSec": 743.29,
-      "text": "So again, what is the right way to answer this question?"
+      "text": "So again, what is the right way to answer this question?",
+      "zh": "同样，回答这个问题的正确方式是什么？"
     },
     {
       "id": "englishpod-podcast-0095-239",
       "paragraphIndex": 41,
       "startSec": 743.33,
       "endSec": 743.91,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0095-240",
       "paragraphIndex": 41,
       "startSec": 744.01,
       "endSec": 746.2,
-      "text": "So when somebody says, what's up?"
+      "text": "So when somebody says, what's up?",
+      "zh": "所以当有人说 what's up（最近怎么样）时，"
     },
     {
       "id": "englishpod-podcast-0095-241",
       "paragraphIndex": 41,
       "startSec": 746.2,
       "endSec": 747.87,
-      "text": "You can say, well, not much."
+      "text": "You can say, well, not much.",
+      "zh": "你可以说 not much（没什么）。"
     },
     {
       "id": "englishpod-podcast-0095-242",
       "paragraphIndex": 42,
       "startSec": 747.87,
       "endSec": 754.19,
-      "text": "Or, if maybe you have news or something that you want to share, you would say, well, I just got back from the doctor's office."
+      "text": "Or, if maybe you have news or something that you want to share, you would say, well, I just got back from the doctor's office.",
+      "zh": "或者如果你有新闻或想分享的事情，你可以说 well, I just got back from the doctor's office（我刚从诊所回来）。"
     },
     {
       "id": "englishpod-podcast-0095-243",
       "paragraphIndex": 42,
       "startSec": 754.33,
       "endSec": 754.61,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0095-244",
       "paragraphIndex": 42,
       "startSec": 754.61,
       "endSec": 754.93,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0095-245",
       "paragraphIndex": 42,
       "startSec": 755.18,
       "endSec": 762.64,
-      "text": "But you wouldn't say, fine, thank you, or you wouldn't say, very good, or any of these other common answers to what's up."
+      "text": "But you wouldn't say, fine, thank you, or you wouldn't say, very good, or any of these other common answers to what's up.",
+      "zh": "但你不能说 fine, thank you（很好，谢谢），也不能说 very good（非常好），或者其他这些常见的回答来回应 what's up。"
     },
     {
       "id": "englishpod-podcast-0095-246",
       "paragraphIndex": 42,
       "startSec": 762.74,
       "endSec": 763.14,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0095-247",
       "paragraphIndex": 42,
       "startSec": 763.14,
       "endSec": 763.94,
-      "text": "It can be a little bit tricky."
+      "text": "It can be a little bit tricky.",
+      "zh": "这可能有点棘手。"
     },
     {
       "id": "englishpod-podcast-0095-248",
       "paragraphIndex": 43,
       "startSec": 764.12,
       "endSec": 770.38,
-      "text": "Yeah, so the rule is the normal thing to say when someone says, hey, what's up, is nothing much."
+      "text": "Yeah, so the rule is the normal thing to say when someone says, hey, what's up, is nothing much.",
+      "zh": "是的，所以规则是当有人说 hey, what's up 时，通常的回答是 nothing much（没什么）。"
     },
     {
       "id": "englishpod-podcast-0095-249",
       "paragraphIndex": 43,
       "startSec": 770.44,
       "endSec": 771.04,
-      "text": "Not much."
+      "text": "Not much.",
+      "zh": "Not much（没什么）。"
     },
     {
       "id": "englishpod-podcast-0095-250",
       "paragraphIndex": 43,
       "startSec": 771.08,
       "endSec": 771.3,
-      "text": "Yep."
+      "text": "Yep.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0095-251",
       "paragraphIndex": 43,
       "startSec": 771.5,
       "endSec": 774.68,
-      "text": "So interesting ways of greeting casually with people, right?"
+      "text": "So interesting ways of greeting casually with people, right?",
+      "zh": "所以这是和人们随意打招呼的有趣方式，对吧？"
     },
     {
       "id": "englishpod-podcast-0095-252",
       "paragraphIndex": 43,
       "startSec": 774.68,
       "endSec": 777.64,
-      "text": "You wouldn't use this fully with your boss, maybe, or in an office setting."
+      "text": "You wouldn't use this fully with your boss, maybe, or in an office setting.",
+      "zh": "你可能不会对老板或在办公室环境中完全使用这种说法。"
     },
     {
       "id": "englishpod-podcast-0095-253",
       "paragraphIndex": 43,
       "startSec": 777.84,
       "endSec": 779.8,
-      "text": "Yeah, more useful with your friends."
+      "text": "Yeah, more useful with your friends.",
+      "zh": "是的，更适合和朋友使用。"
     },
     {
       "id": "englishpod-podcast-0095-254",
       "paragraphIndex": 44,
       "startSec": 779.86,
       "endSec": 780.3,
-      "text": "OK."
+      "text": "OK.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0095-255",
       "paragraphIndex": 44,
       "startSec": 780.7,
       "endSec": 781.16,
-      "text": "So."
+      "text": "So.",
+      "zh": "那么。"
     },
     {
       "id": "englishpod-podcast-0095-256",
       "paragraphIndex": 44,
       "startSec": 781.52,
       "endSec": 788.72,
-      "text": "If you have any other questions or have any other informal greetings that you would like to share with us, come to EnglishPod.com."
+      "text": "If you have any other questions or have any other informal greetings that you would like to share with us, come to EnglishPod.com.",
+      "zh": "如果你有任何其他问题，或者有其他非正式问候语想和我们分享，请访问 EnglishPod.com。"
     },
     {
       "id": "englishpod-podcast-0095-257",
       "paragraphIndex": 44,
       "startSec": 789.18,
       "endSec": 794.16,
-      "text": "Yeah, Marco and I are always around to answer your questions and we look forward to hearing from you."
+      "text": "Yeah, Marco and I are always around to answer your questions and we look forward to hearing from you.",
+      "zh": "是的，马可和我随时回答你的问题，我们期待你的来信。"
     },
     {
       "id": "englishpod-podcast-0095-258",
       "paragraphIndex": 44,
       "startSec": 794.22,
       "endSec": 795.38,
-      "text": "So until next time."
+      "text": "So until next time.",
+      "zh": "那么下次再见。"
     },
     {
       "id": "englishpod-podcast-0095-259",
       "paragraphIndex": 44,
       "startSec": 795.52,
       "endSec": 795.96,
-      "text": "Bye."
+      "text": "Bye.",
+      "zh": "再见。"
     }
-  ]
+  ],
+  "titleZh": "谈论过去的事件",
+  "zhParagraphs": [
+    "大家好，英语学习者们，欢迎回到 EnglishPod。\n我是马可。\n我是埃里卡。\n今天我们有一节非常特别的课，因为我们要多关注一点语法。\n没错。\n今天我们要看一般过去时和过去进行时（有时也叫过去进行时）的区别。",
+    "完全正确。\n所以我们要来看看这两个结构，它们有时会让人有点困惑，今天我们要练习一下。\n但在开始之前，我们先来看看词汇预习怎么样？",
+    "词汇预习。\n这段对话全是关于讲一个过去的故事。\n我们会在对话里听到两个词，需要理解它们的意思。\n第一个，ages。\nAges（很长时间；好久）\nI haven't seen you in ages.（我好久没见到你了。）",
+    "好，如果我跟你说 I haven't seen you in ages，意思就是你真的很久没见到我了。\n基本上就是你已经很久没见到我了。\n好，这是一种稍微夸张一点的说法。\n是的。\nages 这个词我们可以在很多不同的场合用。\n比如，I've been studying English for ages.（我学英语已经很久了。）",
+    "或者，举个例子，我可以说 I haven't been to the dentist in ages.（我好久没去看牙医了。）\n哦，那你最好还是去看看吧，嗯？\n对，所以 ages 就是很长一段时间。\n是的。\n现在另一个短语，to run into somebody（偶然遇到某人）。\n所以 to run into somebody。",
+    "I ran into Matt.（我偶然遇到了马特。）\n好。\n所以如果你前几天 ran into Matt，意思是你意外地遇到了他。\n好。\n所以你们没有计划见面，没有约会，只是碰巧在街上遇到了。\n完全正确。",
+    "好，所以我前几天偶然遇到了你的朋友。\n好，两个很好的词。\n我们会在对话里听到这两个词。\n那我们先来听第一遍对话怎么样？",
+    "迈克，最近怎么样，兄弟？\n好久不见。\n嘿，帕特。\n是啊，我好久没见到你了。\n你过得怎么样？\n一切都很好。",
+    "这样碰到你真有意思。\n世界真小，对吧？\n你知道吗，就在上周我也碰到了马特。\n是吗？\n他怎么样？\n他挺好的。",
+    "我们出去喝了几杯啤酒，然后发生了最有趣的事。\n哦，是吗？\n嗯，我们聊着天，叙叙旧，说说最近都在忙什么。\n聊着工作和家庭，突然，马特看见一只老鼠跑到椅子下面，他完全失控了。\n他开始抓狂，尖叫起来。\n真的吗？",
+    "是啊，最搞笑的是，然后他跳到椅子上，像女孩一样尖叫起来。\n你真该在场。\n大家都在盯着看，笑个不停。\n太搞笑了。",
+    "好的，非常好。\n一个有趣的故事。\n而且我们看到很多过去时，对吧？\n没错。\n我们一会儿会看这个。\n但首先，我们有很多精彩的表达来描述某人变得非常情绪化。",
+    "好，那我们现在开始语言要点吧？\n语言要点。\n对话里有四个词，故事里的那个人 lost it（失控了）。\n他看到一只老鼠，然后 completely lost it，to lose it。好，当你 lose it 的时候，你失去了什么？\n你失去了什么？\n你失去了对自己和情绪的控制。",
+    "好，所以你可能发脾气了。\n对。\n所以当我 lose it 的时候，我只是生气吗？\n生气、心烦，甚至难过。\n但通常是负面情绪。\n好，所以 lose it 不是件好事。",
+    "不是。\n比如，当我给老板看销售数据时，他 completely lost it（完全失控了）。\n好，非常好。\n所以这就是 lose it 的意思。\n现在我们的第二个词很相似，但有一点不同。\n没错。",
+    "他开始 freaking out（抓狂）。\n好，那么 freak out。\nFreak out（惊慌失措；情绪失控）\nFreak out 和 lose it 非常相似，对吧？\n对，不过我们先听一个某人 freak out 的例子吧？",
+    "就是……\n不，不，算了算了，算了，我不想，我只想忘了它。\n我只想忘了它。\n我不知道，我不知道。\n好，冷静下来。\n呼，我得冷静下来。",
+    "我又好开心。\n我简直无法表达。\n我好像连一句话都没说完。\n我就像，来击个掌，宝贝。\n好，我们听到这个人在 freak out。\n基本上，它可以是失控或发脾气，但也可以是积极的意思，对吧？",
+    "所以也许你对即将发生的事情非常兴奋。\n所以你在 freak out，好，也许你非常紧张或非常兴奋。\n嗯。\n好，现在继续看第三个词。\nStare，盯着看。\n人们开始盯着看，staring。",
+    "好。\n当你 stare 某人或某物时，你会长时间地看着并专注于某物。\n好，所以你在看着它，专注于它。\n对，比平时更久。\n好。\n也许我们小时候，父母教我们盯着别人看是不礼貌的。",
+    "没错。\n好。\n所以是 stare。\n最后几个词，当 Matt 看到老鼠时，他开始 shrieking（尖叫）。\n好。\n所以是 shriek。",
+    "Shriek……shriek，和那部电影《怪物史莱克》（Shrek）很像。\n哦对，听起来很像。\n好，但不一样。\nShriek 是什么意思？\n我们先听个例子吧？",
+    "好，我想 shrieking 就是用很高的音调喊叫。\n没错。\n那就是 shriek。\n好，我们在“语言要点”部分看到了四个非常棒的词。\n现在再听一遍对话，这次稍微慢一点？\n然后我们回来看看一般过去时和过去进行时的区别。",
+    "哦，是吗？\n嗯，我们当时在聊天，叙旧，聊工作和家庭。\n突然，Matt 看到一只老鼠跑到他椅子下面，他完全失控了。\n他开始抓狂，尖叫。真的吗？\n对，最搞笑的是他跳上椅子，像女孩一样尖叫起来。\n你真该在场。",
+    "大家都在盯着看，笑个不停。\n太搞笑了。\n好，这段对话里有很多过去时的不同用法，对吧？\n对，因为他在讲一个过去发生的故事，所以用了很多过去时。\n好，现在如约在“语法解析”部分看看一般过去时和过去进行时。",
+    "好，马可，开始讨论之前，我们先听一个一般过去时和一个过去进行时的例子吧？\n你知道吗，就在上周我也碰到了马特。\n嗯，我们聊着天，叙叙旧，说说最近都在忙什么。\n好，我们听到“就在上周，我偶然遇到了 Matt”。\n我们讨论过 run into 的意思是意外遇见某人。好，这个结构是一般过去时，对吧？\n对。",
+    "我们听到的第二个例子是“我们当时在聊天，叙旧”。\n好，我们来看看这里意思上的区别。\n“我偶然遇到了 Matt”。\n发生在过去，对吧？\n对。\n一般过去时。",
+    "但只是过去的一个时刻。\n所以动作结束了，完成了。\n开始和结束几乎在同一时间。\n所以是一个简单的时刻。\n好。\n现在另一个例子是过去进行时。",
+    "所以动作持续了更长一段时间。\n对。\n好的。\n那么，让我们给这些加上一些时间。\n也许你在八点零四分遇到了马特。\n好的。",
+    "所以动作从八点开始。\n但是你们从八点零五分一直聊到九点零五分，叙旧聊天。\n好的，所以你们聊了一个小时。\n对。\n所以当动作持续较长时间时，就用过去进行时。\n好的，为了更好地理解这一点，我们再举一个例子。",
+    "马特看见一只老鼠跑到他椅子下面，他完全失控了。\n大家都在盯着看，笑个不停。\n正如我们在例子中听到的，他看见一只老鼠跑到他椅子下面。\n所以这是一个快速开始并快速结束的短暂动作。\n好的，他看见了老鼠，老鼠跑到了椅子下面。\n是的。",
+    "现在我们听到的第二个例子是：大家都在盯着看，哈哈大笑。\n所以也许这持续了四五分钟。\n好的，所以人们看着他，笑着，谈论着他如何像女孩一样尖叫。\n是的。\n好的，这就是一般过去时和过去进行时的主要区别。\n动作发生的时间长度。",
+    "是的。\n好的，既然我们对过去时有了更多了解，为什么不再听一遍对话，在语境中感受一下呢？这是第三遍。\n迈克，最近怎么样，兄弟？\n好久不见。\n嘿，帕特。\n是啊，我好久没见到你了。",
+    "你过得怎么样？\n一切都很好。\n这样碰到你真有意思。\n世界真小，是吧？\n你知道吗，就在上周我也碰到了马特。\n是吗？",
+    "他怎么样？\n他挺好的。\n我们出去喝了几杯啤酒，然后发生了最有趣的事。\n哦，是吗？\n嗯，我们聊着天，叙叙旧，说说最近都在忙什么。\n聊工作和家庭。",
+    "突然，马特看见一只老鼠跑到椅子下面，他完全失控了。\n他开始抓狂，尖叫起来。\n真的吗？\n是啊，最搞笑的是，然后他跳到椅子上，像女孩一样尖叫起来。\n你真该在场。\n大家都在盯着看，笑个不停。",
+    "太搞笑了。\n好的，完美。\n既然我们理解了单词和背后的语法，这里有一些有趣的短语，你可以和朋友随意使用。\n是的，实际上有很多很棒的见面、问候和打招呼的表达。\n嗯嗯。\n例如，他们见面时，因为是老朋友，他说：“嘿，帕特。”",
+    "嘿！\n好的，这个词“嘿”，有点像“嗨”。\n就是“嗨”，对吧？\n通常你会用它来引起某人的注意，对吧？\n比如，“嘿，我在这儿。”\n“嘿，服务员。”",
+    "好的。\n是的。\n但在这种情况下，就像“嘿，最近怎么样？”\n或者“嗨”。\n是的。\n所以这是一种非常友好、非正式的说“嗨”的方式。",
+    "好的。\n然后他问：“最近怎么样？”\n“最近怎么样？”\n同样，这是说“你好吗？”的一种方式。\n是的，马可，这个问候的正确回答是什么？\n嗯，比如他说：“一切都很好”，对吧？",
+    "你可以说：“是啊，一切都很好”，或者“我挺好的”，甚至“很好”，你知道，“很好”。\n是的。\n所以“最近怎么样？”\n“哦，很好。”\n是的。\n对。",
+    "现在，另一个我们在对话中没看到但很流行的说法是，当有人问：“嘿，最近怎么样？”\n是的，“最近怎么样？”\n同样，回答这个问题的正确方式是什么？\n好的。\n所以当有人说 what's up（最近怎么样）时，\n你可以说 not much（没什么）。",
+    "或者如果你有新闻或想分享的事情，你可以说 well, I just got back from the doctor's office（我刚从诊所回来）。\n对。\n没错。\n但你不能说 fine, thank you（很好，谢谢），也不能说 very good（非常好），或者其他这些常见的回答来回应 what's up。\n没错。\n这可能有点棘手。",
+    "是的，所以规则是当有人说 hey, what's up 时，通常的回答是 nothing much（没什么）。\nNot much（没什么）。\n对。\n所以这是和人们随意打招呼的有趣方式，对吧？\n你可能不会对老板或在办公室环境中完全使用这种说法。\n是的，更适合和朋友使用。",
+    "好的。\n那么。\n如果你有任何其他问题，或者有其他非正式问候语想和我们分享，请访问 EnglishPod.com。\n是的，马可和我随时回答你的问题，我们期待你的来信。\n那么下次再见。\n再见。"
+  ],
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "93ce792a3bb3c443962d48842e45783c10c2c94bad291916419c45b3b912b4d7",
+    "dialogueReusedIndices": [
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "55",
+      "56",
+      "57",
+      "58",
+      "135",
+      "136",
+      "141",
+      "142",
+      "171",
+      "184",
+      "185",
+      "186",
+      "187",
+      "188",
+      "189",
+      "190",
+      "192",
+      "193",
+      "194",
+      "195",
+      "196",
+      "197",
+      "198",
+      "201",
+      "203",
+      "204",
+      "205",
+      "206"
+    ],
+    "externalModelApiCallsDuringContinuation": 0
+  }
 }

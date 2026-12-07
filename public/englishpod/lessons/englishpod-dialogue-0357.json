@@ -14,70 +14,89 @@
       "id": "englishpod-dialogue-0357-001",
       "text": "EnglishPod.com Bruno",
       "startSec": 1.46,
-      "endSec": 3.56
+      "endSec": 3.56,
+      "zh": "EnglishPod.com 布鲁诺"
     },
     {
       "id": "englishpod-dialogue-0357-002",
       "text": "Obistro, how may I help you?",
       "startSec": 7.53,
-      "endSec": 9.15
+      "endSec": 9.15,
+      "zh": "奥小馆，有什么可以帮您的吗？"
     },
     {
       "id": "englishpod-dialogue-0357-003",
       "text": "Yes, hello.",
       "startSec": 9.45,
-      "endSec": 10.05
+      "endSec": 10.05,
+      "zh": "是的，你好。"
     },
     {
       "id": "englishpod-dialogue-0357-004",
       "text": "Certainly sir, for which day and time please?",
       "startSec": 11.62,
-      "endSec": 13.72
+      "endSec": 13.72,
+      "zh": "好的先生，请问是哪一天、几点呢？"
     },
     {
       "id": "englishpod-dialogue-0357-005",
       "text": "Tonight at seven.",
       "startSec": 14.12,
-      "endSec": 15.46
+      "endSec": 15.46,
+      "zh": "今晚七点。"
     },
     {
       "id": "englishpod-dialogue-0357-006",
       "text": "I'm sorry sir, but we are fully booked tonight until eight.",
       "startSec": 15.72,
-      "endSec": 18.64
+      "endSec": 18.64,
+      "zh": "很抱歉先生，我们今晚到八点前都订满了。"
     },
     {
       "id": "englishpod-dialogue-0357-007",
       "text": "In that case, eight o'clock is fine.",
       "startSec": 18.86,
-      "endSec": 20.88
+      "endSec": 20.88,
+      "zh": "那样的话，八点也可以。"
     },
     {
       "id": "englishpod-dialogue-0357-008",
       "text": "Very well, and how many people will attend tonight?",
       "startSec": 21.3,
-      "endSec": 23.24
+      "endSec": 23.24,
+      "zh": "好的，请问今晚一共几位用餐？"
     },
     {
       "id": "englishpod-dialogue-0357-009",
       "text": "Four people.",
       "startSec": 23.54,
-      "endSec": 24.2
+      "endSec": 24.2,
+      "zh": "四位。"
     },
     {
       "id": "englishpod-dialogue-0357-010",
       "text": "Lastly may I please know what name I should make the reservation under?",
       "startSec": 24.5,
-      "endSec": 27.62
+      "endSec": 27.62,
+      "zh": "最后请问，预订名字用什么呢？"
     },
     {
       "id": "englishpod-dialogue-0357-011",
       "text": "Mark.",
       "startSec": 27.72,
-      "endSec": 28.08
+      "endSec": 28.08,
+      "zh": "马克。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "预订晚餐",
+  "contentZh": "EnglishPod.com 布鲁诺\n奥小馆，有什么可以帮您的吗？\n是的，你好。\n好的先生，请问是哪一天、几点呢？\n今晚七点。\n很抱歉先生，我们今晚到八点前都订满了。\n那样的话，八点也可以。\n好的，请问今晚一共几位用餐？\n四位。\n最后请问，预订名字用什么呢？\n马克。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "08258e20cdcd080bbb7228e681928b90963fa48c6e7c8bf9a8dc0748f4a7e22e",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

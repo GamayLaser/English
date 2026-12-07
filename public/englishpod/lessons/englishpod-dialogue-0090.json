@@ -14,166 +14,201 @@
       "id": "englishpod-dialogue-0090-001",
       "text": "EnglishPod.com",
       "startSec": 0.0,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0090-002",
       "text": "What's going on?",
       "startSec": 30.18,
-      "endSec": 31.22
+      "endSec": 31.22,
+      "zh": "怎么回事？"
     },
     {
       "id": "englishpod-dialogue-0090-003",
       "text": "I will come clean as soon as we get to safety, okay?",
       "startSec": 31.6,
-      "endSec": 33.64
+      "endSec": 33.64,
+      "zh": "我们一到安全的地方，我就坦白一切，好吗？"
     },
     {
       "id": "englishpod-dialogue-0090-004",
       "text": "For now you have to trust me, please.",
       "startSec": 33.98,
-      "endSec": 35.44
+      "endSec": 35.44,
+      "zh": "现在你必须相信我，拜托。"
     },
     {
       "id": "englishpod-dialogue-0090-005",
       "text": "I would never do anything to hurt you.",
       "startSec": 35.58,
-      "endSec": 37.16
+      "endSec": 37.16,
+      "zh": "我绝不会做任何伤害你的事。"
     },
     {
       "id": "englishpod-dialogue-0090-006",
       "text": "Steven, I- Okay, run!",
       "startSec": 37.22,
-      "endSec": 39.06
+      "endSec": 39.06,
+      "zh": "史蒂文，我——好，快跑！"
     },
     {
       "id": "englishpod-dialogue-0090-007",
       "text": "I haven't been completely honest with you Veronica.",
       "startSec": 58.38,
-      "endSec": 61.08
+      "endSec": 61.08,
+      "zh": "维罗妮卡，我对你没有完全诚实。"
     },
     {
       "id": "englishpod-dialogue-0090-008",
       "text": "I'm sorry.",
       "startSec": 61.46,
-      "endSec": 61.94
+      "endSec": 61.94,
+      "zh": "对不起。"
     },
     {
       "id": "englishpod-dialogue-0090-009",
       "text": "I'm not a fireman.",
       "startSec": 62.28,
-      "endSec": 63.5
+      "endSec": 63.5,
+      "zh": "我不是消防员。"
     },
     {
       "id": "englishpod-dialogue-0090-010",
       "text": "I'm not even from the United States.",
       "startSec": 63.74,
-      "endSec": 65.54
+      "endSec": 65.54,
+      "zh": "我甚至不是来自美国。"
     },
     {
       "id": "englishpod-dialogue-0090-011",
       "text": "I'm a spy for the Indian government.",
       "startSec": 66.16,
-      "endSec": 67.96
+      "endSec": 67.96,
+      "zh": "我是印度政府的间谍。"
     },
     {
       "id": "englishpod-dialogue-0090-012",
       "text": "What?",
       "startSec": 68.28,
-      "endSec": 68.76
+      "endSec": 68.76,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0090-013",
       "text": "Why didn't you tell me before?",
       "startSec": 70.12,
-      "endSec": 71.74
+      "endSec": 71.74,
+      "zh": "你之前为什么不告诉我？"
     },
     {
       "id": "englishpod-dialogue-0090-014",
       "text": "What are you doing here?",
       "startSec": 72.04,
-      "endSec": 73.28
+      "endSec": 73.28,
+      "zh": "你在这里做什么？"
     },
     {
       "id": "englishpod-dialogue-0090-015",
       "text": "When I was a young boy, I used to play cricket with my father back in my hometown of Hyderabad.",
       "startSec": 74.26,
-      "endSec": 78.64
+      "endSec": 78.64,
+      "zh": "我小时候，常和父亲在家乡海得拉巴打板球。"
     },
     {
       "id": "englishpod-dialogue-0090-016",
       "text": "It was a peaceful town, and my father was a renowned chemist.",
       "startSec": 79.6,
-      "endSec": 83.06
+      "endSec": 83.06,
+      "zh": "那是个宁静的小镇，我父亲是位有名的化学家。"
     },
     {
       "id": "englishpod-dialogue-0090-017",
       "text": "One day he was approached by members of the CIA, claiming that my father had made the discovery of the millennium in his small lab back at the university, where he taught biochemistry.",
       "startSec": 83.3,
-      "endSec": 93.56
+      "endSec": 93.56,
+      "zh": "有一天，中情局的人找到他，声称我父亲在他任教生物化学的那所大学的小实验室里，做出了千禧年的重大发现。"
     },
     {
       "id": "englishpod-dialogue-0090-018",
       "text": "I never saw him again.",
       "startSec": 93.56,
-      "endSec": 95.16
+      "endSec": 95.16,
+      "zh": "我再也没见过他。"
     },
     {
       "id": "englishpod-dialogue-0090-019",
       "text": "I vowed to discover the whereabouts of my father and consequently joined the Indian Intelligence Bureau What does that have to do with those men shooting at us?",
       "startSec": 95.5,
-      "endSec": 103.66
+      "endSec": 103.66,
+      "zh": "我发誓要查明父亲的下落，于是加入了印度情报局。这跟那些朝我们开枪的人有什么关系？"
     },
     {
       "id": "englishpod-dialogue-0090-020",
       "text": "Most importantly Why did you lie to me?",
       "startSec": 104.0,
-      "endSec": 106.7
+      "endSec": 106.7,
+      "zh": "最重要的是，你为什么骗我？"
     },
     {
       "id": "englishpod-dialogue-0090-021",
       "text": "I'm sorry.",
       "startSec": 106.98,
-      "endSec": 107.82
+      "endSec": 107.82,
+      "zh": "对不起。"
     },
     {
       "id": "englishpod-dialogue-0090-022",
       "text": "I wasn't supposed to meet you I wasn't supposed to fall in love with you But you have to believe me when I tell you that what I feel for you is real.",
       "startSec": 107.94,
-      "endSec": 115.9
+      "endSec": 115.9,
+      "zh": "我本不该遇见你，本不该爱上你。但你必须相信我，我对你的感情是真的。"
     },
     {
       "id": "englishpod-dialogue-0090-023",
       "text": "I can't believe this",
       "startSec": 116.18,
-      "endSec": 118.48
+      "endSec": 118.48,
+      "zh": "我真不敢相信。"
     },
     {
       "id": "englishpod-dialogue-0090-024",
       "text": "Why are all these things happening to me?",
       "startSec": 119.32,
-      "endSec": 121.0
+      "endSec": 121.0,
+      "zh": "为什么这些事都发生在我身上？"
     },
     {
       "id": "englishpod-dialogue-0090-025",
       "text": "I can't take it anymore.",
       "startSec": 121.12,
-      "endSec": 122.74
+      "endSec": 122.74,
+      "zh": "我再也受不了了。"
     },
     {
       "id": "englishpod-dialogue-0090-026",
       "text": "Let me out of the car.",
       "startSec": 122.9,
-      "endSec": 123.74
+      "endSec": 123.74,
+      "zh": "让我下车。"
     },
     {
       "id": "englishpod-dialogue-0090-027",
       "text": "Veronica, wait!",
       "startSec": 126.18,
-      "endSec": 126.9
+      "endSec": 126.9,
+      "zh": "维罗妮卡，等等！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "对不起，我爱你（八）",
+  "contentZh": "EnglishPod.com\n怎么回事？\n我们一到安全的地方，我就坦白一切，好吗？\n现在你必须相信我，拜托。\n我绝不会做任何伤害你的事。\n史蒂文，我——好，快跑！\n维罗妮卡，我对你没有完全诚实。\n对不起。\n我不是消防员。\n我甚至不是来自美国。\n我是印度政府的间谍。\n什么？\n你之前为什么不告诉我？\n你在这里做什么？\n我小时候，常和父亲在家乡海得拉巴打板球。\n那是个宁静的小镇，我父亲是位有名的化学家。\n有一天，中情局的人找到他，声称我父亲在他任教生物化学的那所大学的小实验室里，做出了千禧年的重大发现。\n我再也没见过他。\n我发誓要查明父亲的下落，于是加入了印度情报局。这跟那些朝我们开枪的人有什么关系？\n最重要的是，你为什么骗我？\n对不起。\n我本不该遇见你，本不该爱上你。但你必须相信我，我对你的感情是真的。\n我真不敢相信。\n为什么这些事都发生在我身上？\n我再也受不了了。\n让我下车。\n维罗妮卡，等等！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "10498ecc460e43aa350a10ace14264b078677d8d6a78674ee75106d78f660557",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

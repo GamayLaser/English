@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0174-001",
       "text": "Honey, I'll be right back!",
       "startSec": 5.75,
-      "endSec": 7.07
+      "endSec": 7.07,
+      "zh": "亲爱的，我马上回来！"
     },
     {
       "id": "englishpod-dialogue-0174-002",
       "text": "Where are you going?",
       "startSec": 7.31,
-      "endSec": 8.65
+      "endSec": 8.65,
+      "zh": "你要去哪儿？"
     },
     {
       "id": "englishpod-dialogue-0174-003",
       "text": "I told you already!",
       "startSec": 8.75,
-      "endSec": 9.93
+      "endSec": 9.93,
+      "zh": "我已经告诉过你了！"
     },
     {
       "id": "englishpod-dialogue-0174-004",
       "text": "I'm going to get my nails done!",
       "startSec": 9.99,
-      "endSec": 11.77
+      "endSec": 11.77,
+      "zh": "我要去做美甲！"
     },
     {
       "id": "englishpod-dialogue-0174-005",
       "text": "Again?",
       "startSec": 11.89,
-      "endSec": 12.35
+      "endSec": 12.35,
+      "zh": "又去？"
     },
     {
       "id": "englishpod-dialogue-0174-006",
       "text": "You just went last week!",
       "startSec": 12.77,
-      "endSec": 14.27
+      "endSec": 14.27,
+      "zh": "你上周才刚去过！"
     },
     {
       "id": "englishpod-dialogue-0174-007",
       "text": "You spend more time at the nail salon than you do here at home!",
       "startSec": 14.63,
-      "endSec": 17.65
+      "endSec": 17.65,
+      "zh": "你待在美甲店的时间比待在家里的时间还多！"
     },
     {
       "id": "englishpod-dialogue-0174-008",
       "text": "Honestly, why do you need to manicure every week?",
       "startSec": 18.01,
-      "endSec": 20.55
+      "endSec": 20.55,
+      "zh": "说真的，你为什么每周都要修指甲？"
     },
     {
       "id": "englishpod-dialogue-0174-009",
       "text": "Well, first of all, I like to pamper myself and my nails look great!",
       "startSec": 20.89,
-      "endSec": 24.65
+      "endSec": 24.65,
+      "zh": "首先，我喜欢宠爱自己，而且我的指甲看起来很棒！"
     },
     {
       "id": "englishpod-dialogue-0174-010",
       "text": "You should come with me!",
       "startSec": 24.91,
-      "endSec": 25.91
+      "endSec": 25.91,
+      "zh": "你应该跟我一起去！"
     },
     {
       "id": "englishpod-dialogue-0174-011",
       "text": "Why?",
       "startSec": 26.07,
-      "endSec": 26.55
+      "endSec": 26.55,
+      "zh": "为什么？"
     },
     {
       "id": "englishpod-dialogue-0174-012",
       "text": "I don't want to have nail polish or anything like that!",
       "startSec": 27.09,
-      "endSec": 29.85
+      "endSec": 29.85,
+      "zh": "我可不想涂指甲油或类似的东西！"
     },
     {
       "id": "englishpod-dialogue-0174-013",
       "text": "They don't only paint my nails, the manicurist will remove my cuticles, file my nails, and apply at least four coats of nail polish.",
       "startSec": 29.97,
-      "endSec": 36.71
+      "endSec": 36.71,
+      "zh": "他们不只是给我涂指甲油，美甲师还会帮我修剪死皮、修整指甲形状，然后至少涂上四层指甲油。"
     },
     {
       "id": "englishpod-dialogue-0174-014",
       "text": "Yeah, sounds like something I should definitely do.",
       "startSec": 36.89,
-      "endSec": 40.13
+      "endSec": 40.13,
+      "zh": "是啊，听起来确实是我该做的事。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "做美甲",
+  "contentZh": "亲爱的，我马上回来！\n你要去哪儿？\n我已经告诉过你了！\n我要去做美甲！\n又去？\n你上周才刚去过！\n你待在美甲店的时间比待在家里的时间还多！\n说真的，你为什么每周都要修指甲？\n首先，我喜欢宠爱自己，而且我的指甲看起来很棒！\n你应该跟我一起去！\n为什么？\n我可不想涂指甲油或类似的东西！\n他们不只是给我涂指甲油，美甲师还会帮我修剪死皮、修整指甲形状，然后至少涂上四层指甲油。\n是啊，听起来确实是我该做的事。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "48b93d8580b99a15552c71df980e0aa261fd9c2940a94b7a48194092225d5785",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,172 +14,208 @@
       "id": "englishpod-dialogue-0221-001",
       "text": "EnglishPod.com How",
       "startSec": 1.4,
-      "endSec": 3.34
+      "endSec": 3.34,
+      "zh": "EnglishPod.com，您好"
     },
     {
       "id": "englishpod-dialogue-0221-002",
       "text": "may I help you?",
       "startSec": 7.4,
-      "endSec": 8.26
+      "endSec": 8.26,
+      "zh": "有什么可以帮您的吗？"
     },
     {
       "id": "englishpod-dialogue-0221-003",
       "text": "My car won't start.",
       "startSec": 8.54,
-      "endSec": 9.8
+      "endSec": 9.8,
+      "zh": "我的车发动不起来了。"
     },
     {
       "id": "englishpod-dialogue-0221-004",
       "text": "Stupid old car.",
       "startSec": 10.18,
-      "endSec": 11.44
+      "endSec": 11.44,
+      "zh": "这破车。"
     },
     {
       "id": "englishpod-dialogue-0221-005",
       "text": "Hold on.",
       "startSec": 12.12,
-      "endSec": 12.86
+      "endSec": 12.86,
+      "zh": "等一下。"
     },
     {
       "id": "englishpod-dialogue-0221-006",
       "text": "Before you kick your car, let's go through some possible problems.",
       "startSec": 13.1,
-      "endSec": 16.1
+      "endSec": 16.1,
+      "zh": "在您踢车之前，我们先来排查一下可能的问题。"
     },
     {
       "id": "englishpod-dialogue-0221-007",
       "text": "Fine.",
       "startSec": 16.38,
-      "endSec": 16.86
+      "endSec": 16.86,
+      "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0221-008",
       "text": "Okay.",
       "startSec": 17.16,
-      "endSec": 17.74
+      "endSec": 17.74,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0221-009",
       "text": "First of all, can you turn the key in the ignition?",
       "startSec": 17.94,
-      "endSec": 20.18
+      "endSec": 20.18,
+      "zh": "首先，您能把钥匙插进点火开关转动吗？"
     },
     {
       "id": "englishpod-dialogue-0221-010",
       "text": "Yeah.",
       "startSec": 20.68,
-      "endSec": 21.22
+      "endSec": 21.22,
+      "zh": "能。"
     },
     {
       "id": "englishpod-dialogue-0221-011",
       "text": "I'm here with my friend and he thinks it may be the spark plug or the starter motor.",
       "startSec": 21.54,
-      "endSec": 26.18
+      "endSec": 26.18,
+      "zh": "我和朋友在一起，他觉得可能是火花塞或者启动马达的问题。"
     },
     {
       "id": "englishpod-dialogue-0221-012",
       "text": "Those are possible problems, but tell me, when you turn the key, do you hear the starter motor crank?",
       "startSec": 26.66,
-      "endSec": 31.86
+      "endSec": 31.86,
+      "zh": "这些都有可能，不过告诉我，您转动钥匙的时候，听到启动马达转动的声音了吗？"
     },
     {
       "id": "englishpod-dialogue-0221-013",
       "text": "Yeah.",
       "startSec": 32.52,
-      "endSec": 33.16
+      "endSec": 33.16,
+      "zh": "听到了。"
     },
     {
       "id": "englishpod-dialogue-0221-014",
       "text": "It sounds like it usually does when I start the car, but nothing else happens.",
       "startSec": 33.51,
-      "endSec": 37.67
+      "endSec": 37.67,
+      "zh": "听起来和我平时启动车时一样，但别的什么都没发生。"
     },
     {
       "id": "englishpod-dialogue-0221-015",
       "text": "The engine won't start.",
       "startSec": 38.03,
-      "endSec": 39.01
+      "endSec": 39.01,
+      "zh": "发动机就是启动不了。"
     },
     {
       "id": "englishpod-dialogue-0221-016",
       "text": "Should I maybe press the accelerator?",
       "startSec": 39.59,
-      "endSec": 41.27
+      "endSec": 41.27,
+      "zh": "我是不是应该踩一下油门？"
     },
     {
       "id": "englishpod-dialogue-0221-017",
       "text": "No.",
       "startSec": 41.95,
-      "endSec": 42.41
+      "endSec": 42.41,
+      "zh": "不要。"
     },
     {
       "id": "englishpod-dialogue-0221-018",
       "text": "If you step on the accelerator pedal,",
       "startSec": 42.71,
-      "endSec": 44.59
+      "endSec": 44.59,
+      "zh": "如果您踩油门踏板，"
     },
     {
       "id": "englishpod-dialogue-0221-019",
       "text": "you can flood the carburetor and your...",
       "startSec": 45.19,
-      "endSec": 47.17
+      "endSec": 47.17,
+      "zh": "可能会让化油器进油过多，然后您的……"
     },
     {
       "id": "englishpod-dialogue-0221-020",
       "text": "So, what do you think it is?",
       "startSec": 48.57,
-      "endSec": 50.05
+      "endSec": 50.05,
+      "zh": "那您觉得是什么问题？"
     },
     {
       "id": "englishpod-dialogue-0221-021",
       "text": "I know this may seem like a silly question.",
       "startSec": 50.63,
-      "endSec": 52.79
+      "endSec": 52.79,
+      "zh": "我知道这个问题可能听起来有点傻。"
     },
     {
       "id": "englishpod-dialogue-0221-022",
       "text": "This is your car have...",
       "startSec": 53.37,
-      "endSec": 54.77
+      "endSec": 54.77,
+      "zh": "您的车有没有……"
     },
     {
       "id": "englishpod-dialogue-0221-023",
       "text": "Um...",
       "startSec": 55.51,
-      "endSec": 57.03
+      "endSec": 57.03,
+      "zh": "呃……"
     },
     {
       "id": "englishpod-dialogue-0221-024",
       "text": "Yeah.",
       "startSec": 57.03,
-      "endSec": 57.57
+      "endSec": 57.57,
+      "zh": "有。"
     },
     {
       "id": "englishpod-dialogue-0221-025",
       "text": "Right.",
       "startSec": 58.23,
-      "endSec": 58.83
+      "endSec": 58.83,
+      "zh": "对。"
     },
     {
       "id": "englishpod-dialogue-0221-026",
       "text": "I got the car started.",
       "startSec": 59.29,
-      "endSec": 60.57
+      "endSec": 60.57,
+      "zh": "我把车发动起来了。"
     },
     {
       "id": "englishpod-dialogue-0221-027",
       "text": "Thanks for your help.",
       "startSec": 60.89,
-      "endSec": 61.85
+      "endSec": 61.85,
+      "zh": "谢谢您的帮助。"
     },
     {
       "id": "englishpod-dialogue-0221-028",
       "text": "I told you to fill the tank!",
       "startSec": 62.26,
-      "endSec": 64.18
+      "endSec": 64.18,
+      "zh": "我早就让你去加油了！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "汽车无法启动",
+  "contentZh": "EnglishPod.com，您好\n有什么可以帮您的吗？\n我的车发动不起来了。\n这破车。\n等一下。\n在您踢车之前，我们先来排查一下可能的问题。\n好吧。\n好的。\n首先，您能把钥匙插进点火开关转动吗？\n能。\n我和朋友在一起，他觉得可能是火花塞或者启动马达的问题。\n这些都有可能，不过告诉我，您转动钥匙的时候，听到启动马达转动的声音了吗？\n听到了。\n听起来和我平时启动车时一样，但别的什么都没发生。\n发动机就是启动不了。\n我是不是应该踩一下油门？\n不要。\n如果您踩油门踏板，\n可能会让化油器进油过多，然后您的……\n那您觉得是什么问题？\n我知道这个问题可能听起来有点傻。\n您的车有没有……\n呃……\n有。\n对。\n我把车发动起来了。\n谢谢您的帮助。\n我早就让你去加油了！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "566e7078119c7f81b5b5aed10b7c5717dcc36d6e2ae140b1731375530de0c8b4",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

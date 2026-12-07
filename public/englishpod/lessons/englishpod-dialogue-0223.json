@@ -14,256 +14,306 @@
       "id": "englishpod-dialogue-0223-001",
       "text": "EnglishPod.com",
       "startSec": 1.32,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0223-002",
       "text": "Okay, Sally.",
       "startSec": 5.3,
-      "endSec": 6.98
+      "endSec": 6.98,
+      "zh": "好的，莎莉。"
     },
     {
       "id": "englishpod-dialogue-0223-003",
       "text": "We have an artist here to help us.",
       "startSec": 7.3,
-      "endSec": 9.06
+      "endSec": 9.06,
+      "zh": "我们这里有一位画家来帮助我们。"
     },
     {
       "id": "englishpod-dialogue-0223-004",
       "text": "We'll ask you questions about the bank robber you saw and Paul will draw a picture.",
       "startSec": 9.24,
-      "endSec": 12.8
+      "endSec": 12.8,
+      "zh": "我们会问你一些关于你看到的银行劫匪的问题，保罗会画一张画像。"
     },
     {
       "id": "englishpod-dialogue-0223-005",
       "text": "Are you ready?",
       "startSec": 13.02,
-      "endSec": 13.54
+      "endSec": 13.54,
+      "zh": "你准备好了吗？"
     },
     {
       "id": "englishpod-dialogue-0223-006",
       "text": "Yes.",
       "startSec": 13.94,
-      "endSec": 14.54
+      "endSec": 14.54,
+      "zh": "准备好了。"
     },
     {
       "id": "englishpod-dialogue-0223-007",
       "text": "Well, he had brown hair, long hair and he had some facial hair.",
       "startSec": 15.1,
-      "endSec": 20.48
+      "endSec": 20.48,
+      "zh": "嗯，他有一头棕色的长发，还有一些面部毛发。"
     },
     {
       "id": "englishpod-dialogue-0223-008",
       "text": "It was brown too.",
       "startSec": 20.74,
-      "endSec": 22.02
+      "endSec": 22.02,
+      "zh": "也是棕色的。"
     },
     {
       "id": "englishpod-dialogue-0223-009",
       "text": "Good.",
       "startSec": 22.74,
-      "endSec": 23.2
+      "endSec": 23.2,
+      "zh": "很好。"
     },
     {
       "id": "englishpod-dialogue-0223-010",
       "text": "Okay.",
       "startSec": 23.4,
-      "endSec": 23.78
+      "endSec": 23.78,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0223-011",
       "text": "The facial hair.",
       "startSec": 23.92,
-      "endSec": 24.72
+      "endSec": 24.72,
+      "zh": "面部毛发。"
     },
     {
       "id": "englishpod-dialogue-0223-012",
       "text": "Was it a beard or a mustache?",
       "startSec": 24.72,
-      "endSec": 26.24
+      "endSec": 26.24,
+      "zh": "是络腮胡还是小胡子？"
     },
     {
       "id": "englishpod-dialogue-0223-013",
       "text": "Both.",
       "startSec": 26.64,
-      "endSec": 26.98
+      "endSec": 26.98,
+      "zh": "都有。"
     },
     {
       "id": "englishpod-dialogue-0223-014",
       "text": "His mustache was very short and thin, just on the top of his lip.",
       "startSec": 27.4,
-      "endSec": 31.18
+      "endSec": 31.18,
+      "zh": "他的小胡子很短很细，只在嘴唇上方。"
     },
     {
       "id": "englishpod-dialogue-0223-015",
       "text": "Hmm, like this?",
       "startSec": 32.04,
-      "endSec": 33.6
+      "endSec": 33.6,
+      "zh": "嗯，像这样吗？"
     },
     {
       "id": "englishpod-dialogue-0223-016",
       "text": "Yes, that's the mustache.",
       "startSec": 33.92,
-      "endSec": 35.24
+      "endSec": 35.24,
+      "zh": "是的，小胡子就是这样。"
     },
     {
       "id": "englishpod-dialogue-0223-017",
       "text": "But the beard isn't right.",
       "startSec": 35.64,
-      "endSec": 36.96
+      "endSec": 36.96,
+      "zh": "但是络腮胡不对。"
     },
     {
       "id": "englishpod-dialogue-0223-018",
       "text": "I mean, it didn't cover his whole face.",
       "startSec": 37.2,
-      "endSec": 39.26
+      "endSec": 39.26,
+      "zh": "我的意思是，它没有覆盖他的整张脸。"
     },
     {
       "id": "englishpod-dialogue-0223-019",
       "text": "I think it was just on his chin.",
       "startSec": 39.5,
-      "endSec": 40.98
+      "endSec": 40.98,
+      "zh": "我想它只在下巴上。"
     },
     {
       "id": "englishpod-dialogue-0223-020",
       "text": "A goatee?",
       "startSec": 41.58,
-      "endSec": 42.3
+      "endSec": 42.3,
+      "zh": "山羊胡？"
     },
     {
       "id": "englishpod-dialogue-0223-021",
       "text": "Was it like Paul's?",
       "startSec": 42.46,
-      "endSec": 43.58
+      "endSec": 43.58,
+      "zh": "像保罗的那样吗？"
     },
     {
       "id": "englishpod-dialogue-0223-022",
       "text": "Uh, yes, that's it.",
       "startSec": 43.88,
-      "endSec": 45.7
+      "endSec": 45.7,
+      "zh": "呃，是的，就是那样。"
     },
     {
       "id": "englishpod-dialogue-0223-023",
       "text": "He had a goatee.",
       "startSec": 45.84,
-      "endSec": 46.78
+      "endSec": 46.78,
+      "zh": "他留着山羊胡。"
     },
     {
       "id": "englishpod-dialogue-0223-024",
       "text": "Okay, now what about sideburns?",
       "startSec": 47.76,
-      "endSec": 50.7
+      "endSec": 50.7,
+      "zh": "好的，那鬓角呢？"
     },
     {
       "id": "englishpod-dialogue-0223-025",
       "text": "Did he have sideburns?",
       "startSec": 50.7,
-      "endSec": 52.24
+      "endSec": 52.24,
+      "zh": "他有鬓角吗？"
     },
     {
       "id": "englishpod-dialogue-0223-026",
       "text": "Um, yes.",
       "startSec": 52.44,
-      "endSec": 53.74
+      "endSec": 53.74,
+      "zh": "嗯，有。"
     },
     {
       "id": "englishpod-dialogue-0223-027",
       "text": "They were long and thick.",
       "startSec": 54.02,
-      "endSec": 55.32
+      "endSec": 55.32,
+      "zh": "它们又长又浓密。"
     },
     {
       "id": "englishpod-dialogue-0223-028",
       "text": "Like yours.",
       "startSec": 55.48,
-      "endSec": 56.06
+      "endSec": 56.06,
+      "zh": "就像你的那样。"
     },
     {
       "id": "englishpod-dialogue-0223-029",
       "text": "Alright.",
       "startSec": 56.62,
-      "endSec": 57.28
+      "endSec": 57.28,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0223-030",
       "text": "There.",
       "startSec": 58.08,
-      "endSec": 58.62
+      "endSec": 58.62,
+      "zh": "好了。"
     },
     {
       "id": "englishpod-dialogue-0223-031",
       "text": "Was this the man you saw?",
       "startSec": 58.76,
-      "endSec": 59.98
+      "endSec": 59.98,
+      "zh": "这就是你看到的那个人吗？"
     },
     {
       "id": "englishpod-dialogue-0223-032",
       "text": "Yes, that's him.",
       "startSec": 60.5,
-      "endSec": 61.52
+      "endSec": 61.52,
+      "zh": "是的，就是他。"
     },
     {
       "id": "englishpod-dialogue-0223-033",
       "text": "Hmm.",
       "startSec": 62.01,
-      "endSec": 62.67
+      "endSec": 62.67,
+      "zh": "嗯。"
     },
     {
       "id": "englishpod-dialogue-0223-034",
       "text": "It looks a lot like you.",
       "startSec": 62.81,
-      "endSec": 64.41
+      "endSec": 64.41,
+      "zh": "他看起来很像你。"
     },
     {
       "id": "englishpod-dialogue-0223-035",
       "text": "Hmm.",
       "startSec": 64.75,
-      "endSec": 65.33
+      "endSec": 65.33,
+      "zh": "嗯。"
     },
     {
       "id": "englishpod-dialogue-0223-036",
       "text": "Why yes he does.",
       "startSec": 65.55,
-      "endSec": 66.77
+      "endSec": 66.77,
+      "zh": "哎呀，确实很像。"
     },
     {
       "id": "englishpod-dialogue-0223-037",
       "text": "Paul.",
       "startSec": 66.97,
-      "endSec": 67.37
+      "endSec": 67.37,
+      "zh": "保罗。"
     },
     {
       "id": "englishpod-dialogue-0223-038",
       "text": "Where were you on Friday afternoon?",
       "startSec": 67.95,
-      "endSec": 69.75
+      "endSec": 69.75,
+      "zh": "星期五下午你在哪里？"
     },
     {
       "id": "englishpod-dialogue-0223-039",
       "text": "What?",
       "startSec": 69.95,
-      "endSec": 70.41
+      "endSec": 70.41,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0223-040",
       "text": "That's ridiculous.",
       "startSec": 71.01,
-      "endSec": 72.45
+      "endSec": 72.45,
+      "zh": "太荒谬了。"
     },
     {
       "id": "englishpod-dialogue-0223-041",
       "text": "It wasn't me.",
       "startSec": 73.31,
-      "endSec": 74.23
+      "endSec": 74.23,
+      "zh": "不是我。"
     },
     {
       "id": "englishpod-dialogue-0223-042",
       "text": "I didn't do anything.",
       "startSec": 74.69,
-      "endSec": 75.77
+      "endSec": 75.77,
+      "zh": "我什么都没做。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "面部毛发",
+  "contentZh": "EnglishPod.com\n好的，莎莉。\n我们这里有一位画家来帮助我们。\n我们会问你一些关于你看到的银行劫匪的问题，保罗会画一张画像。\n你准备好了吗？\n准备好了。\n嗯，他有一头棕色的长发，还有一些面部毛发。\n也是棕色的。\n很好。\n好的。\n面部毛发。\n是络腮胡还是小胡子？\n都有。\n他的小胡子很短很细，只在嘴唇上方。\n嗯，像这样吗？\n是的，小胡子就是这样。\n但是络腮胡不对。\n我的意思是，它没有覆盖他的整张脸。\n我想它只在下巴上。\n山羊胡？\n像保罗的那样吗？\n呃，是的，就是那样。\n他留着山羊胡。\n好的，那鬓角呢？\n他有鬓角吗？\n嗯，有。\n它们又长又浓密。\n就像你的那样。\n好的。\n好了。\n这就是你看到的那个人吗？\n是的，就是他。\n嗯。\n他看起来很像你。\n嗯。\n哎呀，确实很像。\n保罗。\n星期五下午你在哪里？\n什么？\n太荒谬了。\n不是我。\n我什么都没做。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "c50920e9e2bf3772e68767ed3cbb21614477d76071b694681651f41b934f5bb2",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

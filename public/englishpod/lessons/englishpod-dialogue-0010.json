@@ -14,220 +14,264 @@
       "id": "englishpod-dialogue-0010-001",
       "text": "EnglishPod.com.",
       "startSec": 0.68,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0010-002",
       "text": "Alright people, we're holding this meeting today because we've got to do something about our sales and we need to do it now.",
       "startSec": 13.6,
-      "endSec": 20.52
+      "endSec": 20.52,
+      "zh": "好了各位，我们今天开这个会，是因为我们必须对销售做点什么，而且现在就得做。"
     },
     {
       "id": "englishpod-dialogue-0010-003",
       "text": "I want concrete solutions.",
       "startSec": 21.18,
-      "endSec": 22.9
+      "endSec": 22.9,
+      "zh": "我要具体的解决方案。"
     },
     {
       "id": "englishpod-dialogue-0010-004",
       "text": "How do you plan to drive sales?",
       "startSec": 23.22,
-      "endSec": 24.6
+      "endSec": 24.6,
+      "zh": "你打算怎么推动销售？"
     },
     {
       "id": "englishpod-dialogue-0010-005",
       "text": "Roger?",
       "startSec": 24.66,
-      "endSec": 25.16
+      "endSec": 25.16,
+      "zh": "罗杰？"
     },
     {
       "id": "englishpod-dialogue-0010-006",
       "text": "Well, in fact, we're the most expensive in the market so maybe we need to lower our prices to match the competitors?",
       "startSec": 26.26,
-      "endSec": 33.4
+      "endSec": 33.4,
+      "zh": "嗯，事实上，我们是市场上最贵的，所以也许我们需要降价来和竞争对手持平？"
     },
     {
       "id": "englishpod-dialogue-0010-007",
       "text": "Lower our prices.",
       "startSec": 33.74,
-      "endSec": 35.08
+      "endSec": 35.08,
+      "zh": "降价。"
     },
     {
       "id": "englishpod-dialogue-0010-008",
       "text": "Not very creative.",
       "startSec": 35.44,
-      "endSec": 36.39
+      "endSec": 36.39,
+      "zh": "没什么创意。"
     },
     {
       "id": "englishpod-dialogue-0010-009",
       "text": "It'll never fly with Swann.",
       "startSec": 36.39,
-      "endSec": 37.76
+      "endSec": 37.76,
+      "zh": "斯旺绝对不会同意的。"
     },
     {
       "id": "englishpod-dialogue-0010-010",
       "text": "What kind of thinking is that?",
       "startSec": 37.98,
-      "endSec": 39.03
+      "endSec": 39.03,
+      "zh": "这是什么想法？"
     },
     {
       "id": "englishpod-dialogue-0010-011",
       "text": "Jeez.",
       "startSec": 39.03,
-      "endSec": 39.38
+      "endSec": 39.38,
+      "zh": "天哪。"
     },
     {
       "id": "englishpod-dialogue-0010-012",
       "text": "Anyone have a better plan?",
       "startSec": 39.88,
-      "endSec": 41.12
+      "endSec": 41.12,
+      "zh": "有人有更好的计划吗？"
     },
     {
       "id": "englishpod-dialogue-0010-013",
       "text": "Natalie?",
       "startSec": 41.2,
-      "endSec": 41.76
+      "endSec": 41.76,
+      "zh": "娜塔莉？"
     },
     {
       "id": "englishpod-dialogue-0010-014",
       "text": "Um, perhaps a promotion.",
       "startSec": 42.2,
-      "endSec": 44.66
+      "endSec": 44.66,
+      "zh": "嗯，也许做个促销。"
     },
     {
       "id": "englishpod-dialogue-0010-015",
       "text": "Maybe a two-for-one offer or something like that.",
       "startSec": 45.18,
-      "endSec": 47.8
+      "endSec": 47.8,
+      "zh": "比如买一送一之类的。"
     },
     {
       "id": "englishpod-dialogue-0010-016",
       "text": "What?",
       "startSec": 48.14,
-      "endSec": 48.44
+      "endSec": 48.44,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0010-017",
       "text": "That's the same thing.",
       "startSec": 48.44,
-      "endSec": 49.46
+      "endSec": 49.46,
+      "zh": "那还不是一样。"
     },
     {
       "id": "englishpod-dialogue-0010-018",
       "text": "Bad idea.",
       "startSec": 49.9,
-      "endSec": 50.69
+      "endSec": 50.69,
+      "zh": "坏主意。"
     },
     {
       "id": "englishpod-dialogue-0010-019",
       "text": "Really bad idea.",
       "startSec": 50.69,
-      "endSec": 51.91
+      "endSec": 51.91,
+      "zh": "真的很糟糕。"
     },
     {
       "id": "englishpod-dialogue-0010-020",
       "text": "Dammit people, come on.",
       "startSec": 51.91,
-      "endSec": 53.1
+      "endSec": 53.1,
+      "zh": "见鬼，各位，拜托。"
     },
     {
       "id": "englishpod-dialogue-0010-021",
       "text": "Think!",
       "startSec": 53.28,
-      "endSec": 53.68
+      "endSec": 53.68,
+      "zh": "动动脑子！"
     },
     {
       "id": "englishpod-dialogue-0010-022",
       "text": "The CEO will be here any minute.",
       "startSec": 54.18,
-      "endSec": 56.04
+      "endSec": 56.04,
+      "zh": "CEO随时会到。"
     },
     {
       "id": "englishpod-dialogue-0010-023",
       "text": "Hello, Mr. Swann.",
       "startSec": 58.54,
-      "endSec": 59.4
+      "endSec": 59.4,
+      "zh": "你好，斯旺先生。"
     },
     {
       "id": "englishpod-dialogue-0010-024",
       "text": "Oh, Mr. Swann.",
       "startSec": 60.06,
-      "endSec": 60.64
+      "endSec": 60.64,
+      "zh": "哦，斯旺先生。"
     },
     {
       "id": "englishpod-dialogue-0010-025",
       "text": "Hello, Mr. Swann.",
       "startSec": 60.64,
-      "endSec": 61.66
+      "endSec": 61.66,
+      "zh": "你好，斯旺先生。"
     },
     {
       "id": "englishpod-dialogue-0010-026",
       "text": "Do we have any ideas yet?",
       "startSec": 61.66,
-      "endSec": 62.6
+      "endSec": 62.6,
+      "zh": "有什么想法了吗？"
     },
     {
       "id": "englishpod-dialogue-0010-027",
       "text": "Yes, Mr. Swan, we were kind of considering a two-for-one offer to get more competitive.",
       "startSec": 62.6,
-      "endSec": 67.4
+      "endSec": 67.4,
+      "zh": "有的，斯旺先生，我们刚才在考虑做一个买一送一的活动，让竞争力更强一些。"
     },
     {
       "id": "englishpod-dialogue-0010-028",
       "text": "A two-for-one promotion.",
       "startSec": 67.88,
-      "endSec": 69.96
+      "endSec": 69.96,
+      "zh": "买一送一的促销。"
     },
     {
       "id": "englishpod-dialogue-0010-029",
       "text": "Hmm.",
       "startSec": 69.97,
-      "endSec": 70.47
+      "endSec": 70.47,
+      "zh": "嗯。"
     },
     {
       "id": "englishpod-dialogue-0010-030",
       "text": "I kind of like the sound of that.",
       "startSec": 70.88,
-      "endSec": 72.4
+      "endSec": 72.4,
+      "zh": "我有点喜欢这个点子。"
     },
     {
       "id": "englishpod-dialogue-0010-031",
       "text": "It sounds like something we should consider.",
       "startSec": 72.4,
-      "endSec": 73.96
+      "endSec": 73.96,
+      "zh": "听起来值得考虑。"
     },
     {
       "id": "englishpod-dialogue-0010-032",
       "text": "Yeah, exactly!",
       "startSec": 73.96,
-      "endSec": 75.21
+      "endSec": 75.21,
+      "zh": "对，没错！"
     },
     {
       "id": "englishpod-dialogue-0010-033",
       "text": "That's just what I was thinking.",
       "startSec": 75.21,
-      "endSec": 76.62
+      "endSec": 76.62,
+      "zh": "这正是我想的。"
     },
     {
       "id": "englishpod-dialogue-0010-034",
       "text": "In fact, it's a brilliant idea.",
       "startSec": 76.62,
-      "endSec": 78.34
+      "endSec": 78.34,
+      "zh": "事实上，这是个绝妙的主意。"
     },
     {
       "id": "englishpod-dialogue-0010-035",
       "text": "I'm glad we thought of that.",
       "startSec": 78.34,
-      "endSec": 79.16
+      "endSec": 79.16,
+      "zh": "很高兴我们想到了这个。"
     },
     {
       "id": "englishpod-dialogue-0010-036",
       "text": "Very creative.",
       "startSec": 79.3,
-      "endSec": 80.12
+      "endSec": 80.12,
+      "zh": "非常有创意。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "推动销售",
+  "contentZh": "EnglishPod.com。\n好了各位，我们今天开这个会，是因为我们必须对销售做点什么，而且现在就得做。\n我要具体的解决方案。\n你打算怎么推动销售？\n罗杰？\n嗯，事实上，我们是市场上最贵的，所以也许我们需要降价来和竞争对手持平？\n降价。\n没什么创意。\n斯旺绝对不会同意的。\n这是什么想法？\n天哪。\n有人有更好的计划吗？\n娜塔莉？\n嗯，也许做个促销。\n比如买一送一之类的。\n什么？\n那还不是一样。\n坏主意。\n真的很糟糕。\n见鬼，各位，拜托。\n动动脑子！\nCEO随时会到。\n你好，斯旺先生。\n哦，斯旺先生。\n你好，斯旺先生。\n有什么想法了吗？\n有的，斯旺先生，我们刚才在考虑做一个买一送一的活动，让竞争力更强一些。\n买一送一的促销。\n嗯。\n我有点喜欢这个点子。\n听起来值得考虑。\n对，没错！\n这正是我想的。\n事实上，这是个绝妙的主意。\n很高兴我们想到了这个。\n非常有创意。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "662e78eb25307142a598a7f9c4eaf5663351612259cc191c9b465024089e9282",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

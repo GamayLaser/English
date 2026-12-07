@@ -14,136 +14,166 @@
       "id": "englishpod-dialogue-0040-001",
       "text": "EnglishPod.com",
       "startSec": 1.6,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0040-002",
       "text": "Um,",
       "startSec": 7.24,
-      "endSec": 7.72
+      "endSec": 7.72,
+      "zh": "呃，"
     },
     {
       "id": "englishpod-dialogue-0040-003",
       "text": "sorry to bother you.",
       "startSec": 9.08,
-      "endSec": 10.34
+      "endSec": 10.34,
+      "zh": "抱歉打扰你。"
     },
     {
       "id": "englishpod-dialogue-0040-004",
       "text": "My name is Rachel.",
       "startSec": 10.88,
-      "endSec": 12.0
+      "endSec": 12.0,
+      "zh": "我叫瑞秋。"
     },
     {
       "id": "englishpod-dialogue-0040-005",
       "text": "I'm new here.",
       "startSec": 12.22,
-      "endSec": 12.92
+      "endSec": 12.92,
+      "zh": "我是新来的。"
     },
     {
       "id": "englishpod-dialogue-0040-006",
       "text": "Can I ask you for a favor?",
       "startSec": 13.36,
-      "endSec": 14.82
+      "endSec": 14.82,
+      "zh": "能请你帮个忙吗？"
     },
     {
       "id": "englishpod-dialogue-0040-007",
       "text": "Hi Rachel, welcome on board.",
       "startSec": 15.38,
-      "endSec": 16.64
+      "endSec": 16.64,
+      "zh": "嗨，瑞秋，欢迎加入。"
     },
     {
       "id": "englishpod-dialogue-0040-008",
       "text": "I'm afraid I can't help you right now.",
       "startSec": 16.8,
-      "endSec": 17.96
+      "endSec": 17.96,
+      "zh": "恐怕我现在帮不了你。"
     },
     {
       "id": "englishpod-dialogue-0040-009",
       "text": "I'm getting ready for a very important meeting.",
       "startSec": 18.02,
-      "endSec": 19.6
+      "endSec": 19.6,
+      "zh": "我正在准备一个非常重要的会议。"
     },
     {
       "id": "englishpod-dialogue-0040-010",
       "text": "Excuse me, but can I bother you for a second?",
       "startSec": 20.64,
-      "endSec": 23.04
+      "endSec": 23.04,
+      "zh": "不好意思，能打扰你一下吗？"
     },
     {
       "id": "englishpod-dialogue-0040-011",
       "text": "You know what?",
       "startSec": 23.58,
-      "endSec": 24.36
+      "endSec": 24.36,
+      "zh": "这样吧，"
     },
     {
       "id": "englishpod-dialogue-0040-012",
       "text": "I'd love to help you, but I'm about to meet an important client.",
       "startSec": 24.46,
-      "endSec": 27.22
+      "endSec": 27.22,
+      "zh": "我很想帮你，但我马上要去见一位重要客户。"
     },
     {
       "id": "englishpod-dialogue-0040-013",
       "text": "Do you want to ask Shawn instead?",
       "startSec": 27.22,
-      "endSec": 29.06
+      "endSec": 29.06,
+      "zh": "你要不要改问肖恩？"
     },
     {
       "id": "englishpod-dialogue-0040-014",
       "text": "Can you sit right over there?",
       "startSec": 29.58,
-      "endSec": 30.86
+      "endSec": 30.86,
+      "zh": "你能坐在那边吗？"
     },
     {
       "id": "englishpod-dialogue-0040-015",
       "text": "Sorry to interrupt you, Shawn.",
       "startSec": 36.0,
-      "endSec": 37.52
+      "endSec": 37.52,
+      "zh": "抱歉打断你，肖恩。"
     },
     {
       "id": "englishpod-dialogue-0040-016",
       "text": "Could you do me a quick favor?",
       "startSec": 37.92,
-      "endSec": 39.32
+      "endSec": 39.32,
+      "zh": "你能帮我个小忙吗？"
     },
     {
       "id": "englishpod-dialogue-0040-017",
       "text": "Actually, I'm working on a document that's due in a couple of minutes.",
       "startSec": 39.64,
-      "endSec": 41.82
+      "endSec": 41.82,
+      "zh": "其实，我正在赶一份几分钟后就要交的文件。"
     },
     {
       "id": "englishpod-dialogue-0040-018",
       "text": "I really can't talk right now.",
       "startSec": 41.88,
-      "endSec": 42.96
+      "endSec": 42.96,
+      "zh": "我现在真的没法说话。"
     },
     {
       "id": "englishpod-dialogue-0040-019",
       "text": "Sorry about that.",
       "startSec": 42.98,
-      "endSec": 43.44
+      "endSec": 43.44,
+      "zh": "抱歉。"
     },
     {
       "id": "englishpod-dialogue-0040-020",
       "text": "Geez!",
       "startSec": 44.7,
-      "endSec": 45.18
+      "endSec": 45.18,
+      "zh": "天哪！"
     },
     {
       "id": "englishpod-dialogue-0040-021",
       "text": "I just want to know where the bathroom is!",
       "startSec": 45.78,
-      "endSec": 48.22
+      "endSec": 48.22,
+      "zh": "我只是想知道洗手间在哪里！"
     },
     {
       "id": "englishpod-dialogue-0040-022",
       "text": "What's wrong with you people?",
       "startSec": 48.36,
-      "endSec": 49.88
+      "endSec": 49.88,
+      "zh": "你们这些人怎么回事？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "能请你帮个忙吗？",
+  "contentZh": "EnglishPod.com\n呃，\n抱歉打扰你。\n我叫瑞秋。\n我是新来的。\n能请你帮个忙吗？\n嗨，瑞秋，欢迎加入。\n恐怕我现在帮不了你。\n我正在准备一个非常重要的会议。\n不好意思，能打扰你一下吗？\n这样吧，\n我很想帮你，但我马上要去见一位重要客户。\n你要不要改问肖恩？\n你能坐在那边吗？\n抱歉打断你，肖恩。\n你能帮我个小忙吗？\n其实，我正在赶一份几分钟后就要交的文件。\n我现在真的没法说话。\n抱歉。\n天哪！\n我只是想知道洗手间在哪里！\n你们这些人怎么回事？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "ae5e13dd2dcc9841651462969914526b5bfcaf8e47d20078afe01010bd08444a",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

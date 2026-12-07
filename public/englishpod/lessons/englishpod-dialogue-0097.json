@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0097-001",
       "text": "EnglishPod.com",
       "startSec": 1.14,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0097-002",
       "text": "and now let's go to Kenny Williams for today's weather forecast thank you bill and good morning Salt Lake City what's the weather looking like today Kenny?",
       "startSec": 5.5,
-      "endSec": 13.64
+      "endSec": 13.64,
+      "zh": "现在让我们连线肯尼·威廉姆斯，带来今天的天气预报。谢谢你，比尔。早上好，盐湖城！今天天气怎么样，肯尼？"
     },
     {
       "id": "englishpod-dialogue-0097-003",
       "text": "well it's a bit of a mixed bag in Utah today we've got heavy cloud cover here in northern Utah and we're calling for scattered showers throughout the day with a daytime high of 45 degrees now if we move down to the south of",
       "startSec": 13.64,
-      "endSec": 23.71
+      "endSec": 23.71,
+      "zh": "嗯，今天犹他州的天气有点复杂。犹他州北部今天云层很厚，我们预计全天会有零星阵雨，白天最高气温45华氏度。现在如果我们往州的南部看，"
     },
     {
       "id": "englishpod-dialogue-0097-004",
       "text": "the state we can see that a cold front is moving in we can expect clear skies but it will be quite cold with temperatures hovering around a 30 degree mark It's a chilly day, folks, so don't forget your coats.",
       "startSec": 23.71,
-      "endSec": 33.94
+      "endSec": 33.94,
+      "zh": "可以看到一股冷锋正在逼近。我们可以期待晴朗的天空，但会相当冷，气温徘徊在30华氏度左右。今天很冷，朋友们，别忘了穿外套。"
     },
     {
       "id": "englishpod-dialogue-0097-005",
       "text": "What about tomorrow, Kenny?",
       "startSec": 34.32,
-      "endSec": 35.72
+      "endSec": 35.72,
+      "zh": "明天呢，肯尼？"
     },
     {
       "id": "englishpod-dialogue-0097-006",
       "text": "Do you have good news for us?",
       "startSec": 35.98,
-      "endSec": 37.2
+      "endSec": 37.2,
+      "zh": "你有什么好消息给我们吗？"
     },
     {
       "id": "englishpod-dialogue-0097-007",
       "text": "Well, it'll be a rainy day for northern Utah.",
       "startSec": 37.72,
-      "endSec": 39.83
+      "endSec": 39.83,
+      "zh": "嗯，犹他州北部明天会是雨天。"
     },
     {
       "id": "englishpod-dialogue-0097-008",
       "text": "We can expect some isolated downpours in the morning.",
       "startSec": 39.83,
-      "endSec": 42.02
+      "endSec": 42.02,
+      "zh": "早上可能会有局部暴雨。"
     },
     {
       "id": "englishpod-dialogue-0097-009",
       "text": "Winds will be coming in from the northeast, with gust reaching 23 miles per hour.",
       "startSec": 42.28,
-      "endSec": 45.82
+      "endSec": 45.82,
+      "zh": "风将从东北方向吹来，阵风可达每小时23英里。"
     },
     {
       "id": "englishpod-dialogue-0097-010",
       "text": "Salt Lake City can expect the rain to turn to sleet in the evening.",
       "startSec": 46.1,
-      "endSec": 48.72
+      "endSec": 48.72,
+      "zh": "盐湖城傍晚时分雨可能会转为雨夹雪。"
     },
     {
       "id": "englishpod-dialogue-0097-011",
       "text": "Things are looking a bit better for the south.",
       "startSec": 49.04,
-      "endSec": 51.1
+      "endSec": 51.1,
+      "zh": "南部的情况看起来好一些。"
     },
     {
       "id": "englishpod-dialogue-0097-012",
       "text": "We'll see cloudy skies with a chance of showers.",
       "startSec": 51.72,
-      "endSec": 53.64
+      "endSec": 53.64,
+      "zh": "我们将看到多云天气，有阵雨的可能。"
     },
     {
       "id": "englishpod-dialogue-0097-013",
       "text": "Later in the day, we can expect partly cloudy skies with a forecast high of 38 degrees.",
       "startSec": 53.76,
-      "endSec": 57.88
+      "endSec": 57.88,
+      "zh": "当天晚些时候，预计局部多云，最高气温38华氏度。"
     },
     {
       "id": "englishpod-dialogue-0097-014",
       "text": "You heard it, folks.",
       "startSec": 58.4,
-      "endSec": 59.34
+      "endSec": 59.34,
+      "zh": "大家都听到了。"
     },
     {
       "id": "englishpod-dialogue-0097-015",
       "text": "It's going to be a cold one.",
       "startSec": 59.34,
-      "endSec": 60.47
+      "endSec": 60.47,
+      "zh": "天气会很冷。"
     },
     {
       "id": "englishpod-dialogue-0097-016",
       "text": "that's right bill",
       "startSec": 60.47,
-      "endSec": 61.34
+      "endSec": 61.34,
+      "zh": "没错，比尔。"
     },
     {
       "id": "englishpod-dialogue-0097-017",
       "text": "we'll have more later on today on the six o'clock news that's the weather forecast for this morning",
       "startSec": 61.96,
-      "endSec": 66.46
+      "endSec": 66.46,
+      "zh": "我们将在六点新闻中带来更多消息。这就是今天早上的天气预报。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "天气预报",
+  "contentZh": "EnglishPod.com\n现在让我们连线肯尼·威廉姆斯，带来今天的天气预报。谢谢你，比尔。早上好，盐湖城！今天天气怎么样，肯尼？\n嗯，今天犹他州的天气有点复杂。犹他州北部今天云层很厚，我们预计全天会有零星阵雨，白天最高气温45华氏度。现在如果我们往州的南部看，\n可以看到一股冷锋正在逼近。我们可以期待晴朗的天空，但会相当冷，气温徘徊在30华氏度左右。今天很冷，朋友们，别忘了穿外套。\n明天呢，肯尼？\n你有什么好消息给我们吗？\n嗯，犹他州北部明天会是雨天。\n早上可能会有局部暴雨。\n风将从东北方向吹来，阵风可达每小时23英里。\n盐湖城傍晚时分雨可能会转为雨夹雪。\n南部的情况看起来好一些。\n我们将看到多云天气，有阵雨的可能。\n当天晚些时候，预计局部多云，最高气温38华氏度。\n大家都听到了。\n天气会很冷。\n没错，比尔。\n我们将在六点新闻中带来更多消息。这就是今天早上的天气预报。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "3bdf701c964076e062e8874eb1f9777dd24607cde1896fbaada9bae59e5af4e9",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

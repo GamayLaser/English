@@ -14,154 +14,187 @@
       "id": "englishpod-dialogue-0115-001",
       "text": "EnglishPod.com",
       "startSec": 1.56,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0115-002",
       "text": "Are you okay, man?",
       "startSec": 13.46,
-      "endSec": 14.9
+      "endSec": 14.9,
+      "zh": "你还好吗，老兄？"
     },
     {
       "id": "englishpod-dialogue-0115-003",
       "text": "You don't look very well.",
       "startSec": 15.28,
-      "endSec": 16.38
+      "endSec": 16.38,
+      "zh": "你看起来气色不太好。"
     },
     {
       "id": "englishpod-dialogue-0115-004",
       "text": "Ugh, you feel terrible.",
       "startSec": 17.14,
-      "endSec": 18.54
+      "endSec": 18.54,
+      "zh": "呃，你感觉糟透了。"
     },
     {
       "id": "englishpod-dialogue-0115-005",
       "text": "I went out last night with Trevor and things got a little out of hand.",
       "startSec": 19.26,
-      "endSec": 22.82
+      "endSec": 22.82,
+      "zh": "我昨晚和特雷弗出去了，事情有点失控。"
     },
     {
       "id": "englishpod-dialogue-0115-006",
       "text": "Nice.",
       "startSec": 23.18,
-      "endSec": 23.56
+      "endSec": 23.56,
+      "zh": "不错嘛。"
     },
     {
       "id": "englishpod-dialogue-0115-007",
       "text": "So where did you guys go?",
       "startSec": 23.9,
-      "endSec": 24.84
+      "endSec": 24.84,
+      "zh": "那你们去了哪里？"
     },
     {
       "id": "englishpod-dialogue-0115-008",
       "text": "Well, we hit up a couple of local bars and met up with some friends.",
       "startSec": 25.48,
-      "endSec": 28.72
+      "endSec": 28.72,
+      "zh": "嗯，我们去了几家当地的酒吧，和一些朋友碰了面。"
     },
     {
       "id": "englishpod-dialogue-0115-009",
       "text": "Everything was cool until Mike came along, and it turned out that it was his birthday yesterday.",
       "startSec": 29.16,
-      "endSec": 34.58
+      "endSec": 34.58,
+      "zh": "一切都挺好的，直到迈克来了，结果发现昨天是他的生日。"
     },
     {
       "id": "englishpod-dialogue-0115-010",
       "text": "Oh no!",
       "startSec": 34.84,
-      "endSec": 35.5
+      "endSec": 35.5,
+      "zh": "哦不！"
     },
     {
       "id": "englishpod-dialogue-0115-011",
       "text": "Mike's birthday is a drink fest for sure!",
       "startSec": 36.12,
-      "endSec": 38.3
+      "endSec": 38.3,
+      "zh": "迈克的生日肯定是一场豪饮！"
     },
     {
       "id": "englishpod-dialogue-0115-012",
       "text": "Then tell me about it.",
       "startSec": 38.66,
-      "endSec": 39.66
+      "endSec": 39.66,
+      "zh": "那还用说。"
     },
     {
       "id": "englishpod-dialogue-0115-013",
       "text": "We drank everything in the bar.",
       "startSec": 40.04,
-      "endSec": 41.66
+      "endSec": 41.66,
+      "zh": "我们把酒吧里的酒都喝光了。"
     },
     {
       "id": "englishpod-dialogue-0115-014",
       "text": "Is that why you missed work today?",
       "startSec": 42.04,
-      "endSec": 43.42
+      "endSec": 43.42,
+      "zh": "这就是你今天没来上班的原因吗？"
     },
     {
       "id": "englishpod-dialogue-0115-015",
       "text": "Yeah, I woke up this morning feeling really nauseous.",
       "startSec": 43.9,
-      "endSec": 46.36
+      "endSec": 46.36,
+      "zh": "是啊，我早上醒来感觉特别恶心。"
     },
     {
       "id": "englishpod-dialogue-0115-016",
       "text": "I threw up like five times.",
       "startSec": 46.96,
-      "endSec": 48.64
+      "endSec": 48.64,
+      "zh": "我吐了大概五次。"
     },
     {
       "id": "englishpod-dialogue-0115-017",
       "text": "Eww!",
       "startSec": 48.82,
-      "endSec": 49.38
+      "endSec": 49.38,
+      "zh": "咦！"
     },
     {
       "id": "englishpod-dialogue-0115-018",
       "text": "I was so dehydrated that I drank a gallon of water, and my head has been pounding all day.",
       "startSec": 50.0,
-      "endSec": 54.9
+      "endSec": 54.9,
+      "zh": "我脱水得厉害，喝了一加仑水，头还一直疼了一整天。"
     },
     {
       "id": "englishpod-dialogue-0115-019",
       "text": "Okay, I swear, I am never going to drink again.",
       "startSec": 54.9,
-      "endSec": 58.5
+      "endSec": 58.5,
+      "zh": "好吧，我发誓，我再也不喝酒了。"
     },
     {
       "id": "englishpod-dialogue-0115-020",
       "text": "Too bad, man.",
       "startSec": 58.82,
-      "endSec": 59.74
+      "endSec": 59.74,
+      "zh": "太可惜了，老兄。"
     },
     {
       "id": "englishpod-dialogue-0115-021",
       "text": "Tonight, is Tracy's going away party.",
       "startSec": 60.26,
-      "endSec": 61.82
+      "endSec": 61.82,
+      "zh": "今晚是特蕾西的欢送会。"
     },
     {
       "id": "englishpod-dialogue-0115-022",
       "text": "She asked if you were gonna go.",
       "startSec": 61.86,
-      "endSec": 62.9
+      "endSec": 62.9,
+      "zh": "她问你会不会去。"
     },
     {
       "id": "englishpod-dialogue-0115-023",
       "text": "Oh, yeah?",
       "startSec": 63.02,
-      "endSec": 63.34
+      "endSec": 63.34,
+      "zh": "哦，是吗？"
     },
     {
       "id": "englishpod-dialogue-0115-024",
       "text": "I'm there.",
       "startSec": 63.62,
-      "endSec": 64.0
+      "endSec": 64.0,
+      "zh": "我去。"
     },
     {
       "id": "englishpod-dialogue-0115-025",
       "text": "There.",
       "startSec": 64.0,
-      "endSec": 64.1
+      "endSec": 64.1,
+      "zh": "去。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "我感觉不太舒服",
+  "contentZh": "EnglishPod.com\n你还好吗，老兄？\n你看起来气色不太好。\n呃，你感觉糟透了。\n我昨晚和特雷弗出去了，事情有点失控。\n不错嘛。\n那你们去了哪里？\n嗯，我们去了几家当地的酒吧，和一些朋友碰了面。\n一切都挺好的，直到迈克来了，结果发现昨天是他的生日。\n哦不！\n迈克的生日肯定是一场豪饮！\n那还用说。\n我们把酒吧里的酒都喝光了。\n这就是你今天没来上班的原因吗？\n是啊，我早上醒来感觉特别恶心。\n我吐了大概五次。\n咦！\n我脱水得厉害，喝了一加仑水，头还一直疼了一整天。\n好吧，我发誓，我再也不喝酒了。\n太可惜了，老兄。\n今晚是特蕾西的欢送会。\n她问你会不会去。\n哦，是吗？\n我去。\n去。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "ee58956aac78f9f63782207c5a0a399181e1e007cb8964503bdde54fafd9caf5",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

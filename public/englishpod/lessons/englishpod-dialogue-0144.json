@@ -14,154 +14,187 @@
       "id": "englishpod-dialogue-0144-001",
       "text": "EnglishPod.com",
       "startSec": 1.28,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0144-002",
       "text": "That's all for today's class.",
       "startSec": 6.4,
-      "endSec": 8.04
+      "endSec": 8.04,
+      "zh": "今天的课就到这里。"
     },
     {
       "id": "englishpod-dialogue-0144-003",
       "text": "We will continue our lecture on crime and punishment tomorrow.",
       "startSec": 8.54,
-      "endSec": 11.8
+      "endSec": 11.8,
+      "zh": "我们明天继续讲犯罪与刑罚。"
     },
     {
       "id": "englishpod-dialogue-0144-004",
       "text": "Do you think we should be tougher on crime?",
       "startSec": 16.52,
-      "endSec": 19.06
+      "endSec": 19.06,
+      "zh": "你觉得我们应该对犯罪更严厉吗？"
     },
     {
       "id": "englishpod-dialogue-0144-005",
       "text": "Well, it depends on what you mean.",
       "startSec": 19.72,
-      "endSec": 21.32
+      "endSec": 21.32,
+      "zh": "这得看你指的是什么。"
     },
     {
       "id": "englishpod-dialogue-0144-006",
       "text": "For example, we could bring back the death penalty for murder, give longer prison sentences for lesser offenses, and lock-up juvenile offenders.",
       "startSec": 21.76,
-      "endSec": 30.02
+      "endSec": 30.02,
+      "zh": "比如，我们可以对谋杀恢复死刑，对较轻的罪行判处更长的刑期，并关押少年犯。"
     },
     {
       "id": "englishpod-dialogue-0144-007",
       "text": "Those sound like really draconian measures.",
       "startSec": 30.84,
-      "endSec": 32.98
+      "endSec": 32.98,
+      "zh": "这些听起来真是严苛的措施。"
     },
     {
       "id": "englishpod-dialogue-0144-008",
       "text": "Firstly, what do you do about miscarriages of justice if you've already put innocent people to death?",
       "startSec": 33.42,
-      "endSec": 38.32
+      "endSec": 38.32,
+      "zh": "首先，如果你已经把无辜的人处死了，那出现司法误判怎么办？"
     },
     {
       "id": "englishpod-dialogue-0144-009",
       "text": "You'd only use capital punishment if you were absolutely sure that you convicted the right person.",
       "startSec": 38.94,
-      "endSec": 43.62
+      "endSec": 43.62,
+      "zh": "只有当你绝对确定判对了人，才能使用死刑。"
     },
     {
       "id": "englishpod-dialogue-0144-010",
       "text": "But there have been many cases of wrongful conviction where people have been imprisoned for many years.",
       "startSec": 44.02,
-      "endSec": 48.3
+      "endSec": 48.3,
+      "zh": "但有很多冤案，人们被关了很多年。"
     },
     {
       "id": "englishpod-dialogue-0144-011",
       "text": "The authorities were sure at the time, but later it was shown that the evidence was unreliable.",
       "startSec": 48.7,
-      "endSec": 52.96
+      "endSec": 52.96,
+      "zh": "当时当局很确定，但后来证明证据不可靠。"
     },
     {
       "id": "englishpod-dialogue-0144-012",
       "text": "In some cases, it had been fabricated by the police.",
       "startSec": 53.32,
-      "endSec": 56.24
+      "endSec": 56.24,
+      "zh": "有些案子，证据还是警方捏造的。"
     },
     {
       "id": "englishpod-dialogue-0144-013",
       "text": "Well, no system of justice can be perfect, but surely there's a good case for longer prison sentences to deter serious crime.",
       "startSec": 56.24,
-      "endSec": 64.04
+      "endSec": 64.04,
+      "zh": "没有哪种司法制度是完美的，但延长刑期以震慑严重犯罪，肯定有充分的理由。"
     },
     {
       "id": "englishpod-dialogue-0144-014",
       "text": "I doubt whether they could act as an effective deterrent while the detection rate is so low.",
       "startSec": 64.68,
-      "endSec": 68.64
+      "endSec": 68.64,
+      "zh": "在破案率这么低的情况下，我怀疑这能否起到有效的威慑作用。"
     },
     {
       "id": "englishpod-dialogue-0144-015",
       "text": "The best way to prevent crime is to convince people who commit it that they're going to be caught.",
       "startSec": 69.0,
-      "endSec": 72.96
+      "endSec": 72.96,
+      "zh": "预防犯罪的最好办法，是让犯罪的人相信他们会被抓住。"
     },
     {
       "id": "englishpod-dialogue-0144-016",
       "text": "It doesn't make sense to divert all your resources into the prison system.",
       "startSec": 73.26,
-      "endSec": 76.9
+      "endSec": 76.9,
+      "zh": "把所有的资源都投入到监狱系统里，没有道理。"
     },
     {
       "id": "englishpod-dialogue-0144-017",
       "text": "But if you detect more crimes, you'll still need prisons.",
       "startSec": 77.38,
-      "endSec": 79.72
+      "endSec": 79.72,
+      "zh": "但如果你侦破更多案件，还是需要监狱。"
     },
     {
       "id": "englishpod-dialogue-0144-018",
       "text": "In my reckoning, if we could lock up more juvenile criminals, they'd learn that they can't get away with it.",
       "startSec": 80.08,
-      "endSec": 85.16
+      "endSec": 85.16,
+      "zh": "依我看，如果我们能关押更多少年犯，他们就会明白不能逍遥法外。"
     },
     {
       "id": "englishpod-dialogue-0144-019",
       "text": "Soft sentences will merely encourage them to do it again.",
       "startSec": 85.16,
-      "endSec": 88.34
+      "endSec": 88.34,
+      "zh": "轻判只会鼓励他们再次犯罪。"
     },
     {
       "id": "englishpod-dialogue-0144-020",
       "text": "Yes, but remember that prisons are often schools for criminals.",
       "startSec": 88.76,
-      "endSec": 93.12
+      "endSec": 93.12,
+      "zh": "是的，但别忘了，监狱往往是罪犯的学校。"
     },
     {
       "id": "englishpod-dialogue-0144-021",
       "text": "To remove crime from society, you really have to tackle its causes.",
       "startSec": 93.64,
-      "endSec": 97.18
+      "endSec": 97.18,
+      "zh": "要从社会上消除犯罪，你必须真正解决犯罪的根源。"
     },
     {
       "id": "englishpod-dialogue-0144-022",
       "text": "Well, if I were president, I would impose tougher laws and punishment.",
       "startSec": 97.68,
-      "endSec": 101.1
+      "endSec": 101.1,
+      "zh": "如果我是总统，我会推行更严厉的法律和惩罚。"
     },
     {
       "id": "englishpod-dialogue-0144-023",
       "text": "I would have a peaceful society based on fear of punishment, not consciousness of doing the right thing.",
       "startSec": 101.48,
-      "endSec": 106.88
+      "endSec": 106.88,
+      "zh": "我会建立一个基于对惩罚的恐惧、而不是基于做正确事情的自觉的社会。"
     },
     {
       "id": "englishpod-dialogue-0144-024",
       "text": "You sound like a dictator!",
       "startSec": 107.22,
-      "endSec": 108.64
+      "endSec": 108.64,
+      "zh": "你听起来像个独裁者！"
     },
     {
       "id": "englishpod-dialogue-0144-025",
       "text": "Well, if it works, why not?",
       "startSec": 109.06,
-      "endSec": 110.64
+      "endSec": 110.64,
+      "zh": "如果这管用，为什么不呢？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "死刑",
+  "contentZh": "EnglishPod.com\n今天的课就到这里。\n我们明天继续讲犯罪与刑罚。\n你觉得我们应该对犯罪更严厉吗？\n这得看你指的是什么。\n比如，我们可以对谋杀恢复死刑，对较轻的罪行判处更长的刑期，并关押少年犯。\n这些听起来真是严苛的措施。\n首先，如果你已经把无辜的人处死了，那出现司法误判怎么办？\n只有当你绝对确定判对了人，才能使用死刑。\n但有很多冤案，人们被关了很多年。\n当时当局很确定，但后来证明证据不可靠。\n有些案子，证据还是警方捏造的。\n没有哪种司法制度是完美的，但延长刑期以震慑严重犯罪，肯定有充分的理由。\n在破案率这么低的情况下，我怀疑这能否起到有效的威慑作用。\n预防犯罪的最好办法，是让犯罪的人相信他们会被抓住。\n把所有的资源都投入到监狱系统里，没有道理。\n但如果你侦破更多案件，还是需要监狱。\n依我看，如果我们能关押更多少年犯，他们就会明白不能逍遥法外。\n轻判只会鼓励他们再次犯罪。\n是的，但别忘了，监狱往往是罪犯的学校。\n要从社会上消除犯罪，你必须真正解决犯罪的根源。\n如果我是总统，我会推行更严厉的法律和惩罚。\n我会建立一个基于对惩罚的恐惧、而不是基于做正确事情的自觉的社会。\n你听起来像个独裁者！\n如果这管用，为什么不呢？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "c1cd18d141711edbda514afcc407c97b588113cae46f3a267eb07eba6684724d",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

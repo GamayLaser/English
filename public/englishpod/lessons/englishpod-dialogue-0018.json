@@ -14,154 +14,187 @@
       "id": "englishpod-dialogue-0018-001",
       "text": "This is",
       "startSec": 0.56,
-      "endSec": 2.56
+      "endSec": 2.56,
+      "zh": "这里是"
     },
     {
       "id": "englishpod-dialogue-0018-002",
       "text": "Action 5 News reporter Sarah O'Connell reporting live from Washington, D.C.",
       "startSec": 11.88,
-      "endSec": 16.71
+      "endSec": 16.71,
+      "zh": "第五频道新闻记者莎拉·奥康奈尔在华盛顿特区为您现场报道。"
     },
     {
       "id": "englishpod-dialogue-0018-003",
       "text": "where a protest has broken out.",
       "startSec": 16.71,
-      "endSec": 18.66
+      "endSec": 18.66,
+      "zh": "这里爆发了一场抗议活动。"
     },
     {
       "id": "englishpod-dialogue-0018-004",
       "text": "Thousands of angry citizens are protesting against the proposed bailout of the auto manufacturing industry.",
       "startSec": 18.66,
-      "endSec": 24.02
+      "endSec": 24.02,
+      "zh": "成千上万愤怒的市民正在抗议针对汽车制造业的救助计划。"
     },
     {
       "id": "englishpod-dialogue-0018-005",
       "text": "Sir, sir, Sarah O'Connell, 10 on 5 News.",
       "startSec": 24.38,
-      "endSec": 27.15
+      "endSec": 27.15,
+      "zh": "先生，先生，我是第五频道新闻的莎拉·奥康奈尔。"
     },
     {
       "id": "englishpod-dialogue-0018-006",
       "text": "Can you tell us what's happening?",
       "startSec": 27.15,
-      "endSec": 28.98
+      "endSec": 28.98,
+      "zh": "您能告诉我们发生了什么吗？"
     },
     {
       "id": "englishpod-dialogue-0018-007",
       "text": "Yeah, yeah, we're here because we feel this is an injustice.",
       "startSec": 29.2,
-      "endSec": 33.14
+      "endSec": 33.14,
+      "zh": "是的，是的，我们在这里是因为我们觉得这是不公正的。"
     },
     {
       "id": "englishpod-dialogue-0018-008",
       "text": "The financial irresponsibility of big business has to stop.",
       "startSec": 33.42,
-      "endSec": 37.065
+      "endSec": 37.065,
+      "zh": "大企业的财务不负责任必须停止。"
     },
     {
       "id": "englishpod-dialogue-0018-009",
       "text": "We're here to show the government that we don't like the way they're spending our tax dollars.",
       "startSec": 37.065,
-      "endSec": 41.63
+      "endSec": 41.63,
+      "zh": "我们在这里是为了向政府表明，我们不喜欢他们花我们税款的方式。"
     },
     {
       "id": "englishpod-dialogue-0018-010",
       "text": "Sir, but what exactly is making everyone so angry?",
       "startSec": 42.08,
-      "endSec": 45.31
+      "endSec": 45.31,
+      "zh": "先生，但究竟是什么让大家如此愤怒？"
     },
     {
       "id": "englishpod-dialogue-0018-011",
       "text": "It's an absolute outrage, Sarah.",
       "startSec": 45.31,
-      "endSec": 47.88
+      "endSec": 47.88,
+      "zh": "这简直令人发指，莎拉。"
     },
     {
       "id": "englishpod-dialogue-0018-012",
       "text": "The U.S.",
       "startSec": 47.88,
-      "endSec": 48.25
+      "endSec": 48.25,
+      "zh": "美国"
     },
     {
       "id": "englishpod-dialogue-0018-013",
       "text": "government wants to give $25 billion of taxpayers' money to the auto industry.",
       "startSec": 48.25,
-      "endSec": 53.62
+      "endSec": 53.62,
+      "zh": "政府想给汽车行业250亿美元的纳税人资金。"
     },
     {
       "id": "englishpod-dialogue-0018-014",
       "text": "These are companies that have been mismanaged and are now nearly bankrupt.",
       "startSec": 53.84,
-      "endSec": 57.84
+      "endSec": 57.84,
+      "zh": "这些公司管理不善，现在几乎破产。"
     },
     {
       "id": "englishpod-dialogue-0018-015",
       "text": "I see.",
       "startSec": 58.12,
-      "endSec": 58.9
+      "endSec": 58.9,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0018-016",
       "text": "But many supporters of the bailout argue that it could help save the jobs of millions of hardworking Americans.",
       "startSec": 59.48,
-      "endSec": 65.26
+      "endSec": 65.26,
+      "zh": "但许多救助计划的支持者认为，这有助于保住数百万勤劳美国人的工作。"
     },
     {
       "id": "englishpod-dialogue-0018-017",
       "text": "That may be true, and I for one don't want to see anyone lose their job.",
       "startSec": 65.31,
-      "endSec": 68.71
+      "endSec": 68.71,
+      "zh": "这也许是真的，我个人也不想看到任何人失业。"
     },
     {
       "id": "englishpod-dialogue-0018-018",
       "text": "But how can these CEOs ask for a bailout when they're making millions of dollars?",
       "startSec": 68.82,
-      "endSec": 73.24
+      "endSec": 73.24,
+      "zh": "但这些首席执行官们赚着数百万美元，怎么好意思要求救助？"
     },
     {
       "id": "englishpod-dialogue-0018-019",
       "text": "And then they have the nerve to fly to Washington in private jets.",
       "startSec": 73.32,
-      "endSec": 76.44
+      "endSec": 76.44,
+      "zh": "然后他们还有脸乘坐私人飞机来华盛顿。"
     },
     {
       "id": "englishpod-dialogue-0018-020",
       "text": "This costs hundreds of thousands of dollars.",
       "startSec": 76.8,
-      "endSec": 79.74
+      "endSec": 79.74,
+      "zh": "这要花费数十万美元。"
     },
     {
       "id": "englishpod-dialogue-0018-021",
       "text": "They're asking for money.",
       "startSec": 79.9,
-      "endSec": 81.42
+      "endSec": 81.42,
+      "zh": "他们在要钱。"
     },
     {
       "id": "englishpod-dialogue-0018-022",
       "text": "That is just not right.",
       "startSec": 81.42,
-      "endSec": 82.86
+      "endSec": 82.86,
+      "zh": "这实在是不对。"
     },
     {
       "id": "englishpod-dialogue-0018-023",
       "text": "Good point.",
       "startSec": 83.1,
-      "endSec": 83.84
+      "endSec": 83.84,
+      "zh": "说得好。"
     },
     {
       "id": "englishpod-dialogue-0018-024",
       "text": "This is Sarah O'Connell reporting live from Washington, D.C.",
       "startSec": 84.22,
-      "endSec": 87.35
+      "endSec": 87.35,
+      "zh": "我是莎拉·奥康奈尔，在华盛顿特区为您现场报道。"
     },
     {
       "id": "englishpod-dialogue-0018-025",
       "text": "Back to you, Tom.",
       "startSec": 87.35,
-      "endSec": 88.38
+      "endSec": 88.38,
+      "zh": "交回给你，汤姆。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "抗议！",
+  "contentZh": "这里是\n第五频道新闻记者莎拉·奥康奈尔在华盛顿特区为您现场报道。\n这里爆发了一场抗议活动。\n成千上万愤怒的市民正在抗议针对汽车制造业的救助计划。\n先生，先生，我是第五频道新闻的莎拉·奥康奈尔。\n您能告诉我们发生了什么吗？\n是的，是的，我们在这里是因为我们觉得这是不公正的。\n大企业的财务不负责任必须停止。\n我们在这里是为了向政府表明，我们不喜欢他们花我们税款的方式。\n先生，但究竟是什么让大家如此愤怒？\n这简直令人发指，莎拉。\n美国\n政府想给汽车行业250亿美元的纳税人资金。\n这些公司管理不善，现在几乎破产。\n我明白了。\n但许多救助计划的支持者认为，这有助于保住数百万勤劳美国人的工作。\n这也许是真的，我个人也不想看到任何人失业。\n但这些首席执行官们赚着数百万美元，怎么好意思要求救助？\n然后他们还有脸乘坐私人飞机来华盛顿。\n这要花费数十万美元。\n他们在要钱。\n这实在是不对。\n说得好。\n我是莎拉·奥康奈尔，在华盛顿特区为您现场报道。\n交回给你，汤姆。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "94a0090e44d474a28b11676c67b0947a6f1f2e4564d268c93b1216035a43369e",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

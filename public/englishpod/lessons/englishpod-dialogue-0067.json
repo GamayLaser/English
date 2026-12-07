@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0067-001",
       "text": "EnglishPod.com",
       "startSec": 1.22,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0067-002",
       "text": "Welcome back soccer fans, my name is Rick Fields and as always I am joined by my commentating wingman Bob Copeland and we're in the break of soccer history today as Ecuador and Brazil are tied 1-1 as we begin the second half of",
       "startSec": 14.3,
-      "endSec": 27.96
+      "endSec": 27.96,
+      "zh": "欢迎回来，球迷朋友们，我是里克·菲尔兹，和往常一样，我的解说搭档鲍勃·科普兰也在我身边。今天我们将见证足球历史，厄瓜多尔和巴西以1比1战平，下半场即将开始，这是"
     },
     {
       "id": "englishpod-dialogue-0067-003",
       "text": "the 2022",
       "startSec": 27.96,
-      "endSec": 28.86
+      "endSec": 28.86,
+      "zh": "2022年"
     },
     {
       "id": "englishpod-dialogue-0067-004",
       "text": "World Cup.",
       "startSec": 29.54,
-      "endSec": 30.5
+      "endSec": 30.5,
+      "zh": "世界杯。"
     },
     {
       "id": "englishpod-dialogue-0067-005",
       "text": "The ref calls the players for the kickoff and here we go.",
       "startSec": 31.64,
-      "endSec": 34.2
+      "endSec": 34.2,
+      "zh": "裁判示意球员开球，比赛开始了。"
     },
     {
       "id": "englishpod-dialogue-0067-006",
       "text": "Ecuador quickly passes the ball to the midfield but oh it's out of bounds.",
       "startSec": 34.44,
-      "endSec": 38.36
+      "endSec": 38.36,
+      "zh": "厄瓜多尔迅速将球传到中场，但哦，球出界了。"
     },
     {
       "id": "englishpod-dialogue-0067-007",
       "text": "That'll be a throw in for Brazil.",
       "startSec": 38.36,
-      "endSec": 39.82
+      "endSec": 39.82,
+      "zh": "巴西队获得界外球。"
     },
     {
       "id": "englishpod-dialogue-0067-008",
       "text": "Adreano has the ball and makes a long pass to Rubinho and the ref has called him offside.",
       "startSec": 40.36,
-      "endSec": 45.34
+      "endSec": 45.34,
+      "zh": "阿德里亚诺拿球，长传给鲁比尼奥，但裁判判他越位了。"
     },
     {
       "id": "englishpod-dialogue-0067-009",
       "text": "No question about it he was offside by a mile.",
       "startSec": 45.68,
-      "endSec": 48.04
+      "endSec": 48.04,
+      "zh": "毫无疑问，他越位了很远。"
     },
     {
       "id": "englishpod-dialogue-0067-010",
       "text": "We have a goal kick for Ecuador.",
       "startSec": 48.54,
-      "endSec": 49.88
+      "endSec": 49.88,
+      "zh": "厄瓜多尔获得球门球。"
     },
     {
       "id": "englishpod-dialogue-0067-011",
       "text": "Edison Mendes heads it to Valencia.",
       "startSec": 50.28,
-      "endSec": 51.86
+      "endSec": 51.86,
+      "zh": "爱迪生·门德斯头球传给瓦伦西亚。"
     },
     {
       "id": "englishpod-dialogue-0067-012",
       "text": "He shoots deflected by the defender and we have a corner kick.",
       "startSec": 52.04,
-      "endSec": 55.44
+      "endSec": 55.44,
+      "zh": "他射门，被后卫挡出，我们获得角球。"
     },
     {
       "id": "englishpod-dialogue-0067-013",
       "text": "Delgado takes the corner.",
       "startSec": 55.84,
-      "endSec": 56.94
+      "endSec": 56.94,
+      "zh": "德尔加多主罚角球。"
     },
     {
       "id": "englishpod-dialogue-0067-014",
       "text": "We have a foul.",
       "startSec": 57.32,
-      "endSec": 57.96
+      "endSec": 57.96,
+      "zh": "有犯规。"
     },
     {
       "id": "englishpod-dialogue-0067-015",
       "text": "Oh no, Dita the goalkeeper has fouled the Ecuadorian player.",
       "startSec": 58.9,
-      "endSec": 62.5
+      "endSec": 62.5,
+      "zh": "哦不，门将迪塔对厄瓜多尔球员犯规了。"
     },
     {
       "id": "englishpod-dialogue-0067-016",
       "text": "He gets a yellow card and that will be a penalty kick.",
       "startSec": 62.94,
-      "endSec": 65.5
+      "endSec": 65.5,
+      "zh": "他得到一张黄牌，这将是一个点球。"
     },
     {
       "id": "englishpod-dialogue-0067-017",
       "text": "This is the perfect opportunity for Ecuador to get ahead in this match and become world champions.",
       "startSec": 65.96,
-      "endSec": 70.08
+      "endSec": 70.08,
+      "zh": "这是厄瓜多尔在比赛中取得领先并成为世界冠军的绝佳机会。"
     },
     {
       "id": "englishpod-dialogue-0067-018",
       "text": "He gets ready for the kick, he shoots and he...",
       "startSec": 70.64,
-      "endSec": 74.1
+      "endSec": 74.1,
+      "zh": "他准备好罚球，射门，他……"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "足球",
+  "contentZh": "EnglishPod.com\n欢迎回来，球迷朋友们，我是里克·菲尔兹，和往常一样，我的解说搭档鲍勃·科普兰也在我身边。今天我们将见证足球历史，厄瓜多尔和巴西以1比1战平，下半场即将开始，这是\n2022年\n世界杯。\n裁判示意球员开球，比赛开始了。\n厄瓜多尔迅速将球传到中场，但哦，球出界了。\n巴西队获得界外球。\n阿德里亚诺拿球，长传给鲁比尼奥，但裁判判他越位了。\n毫无疑问，他越位了很远。\n厄瓜多尔获得球门球。\n爱迪生·门德斯头球传给瓦伦西亚。\n他射门，被后卫挡出，我们获得角球。\n德尔加多主罚角球。\n有犯规。\n哦不，门将迪塔对厄瓜多尔球员犯规了。\n他得到一张黄牌，这将是一个点球。\n这是厄瓜多尔在比赛中取得领先并成为世界冠军的绝佳机会。\n他准备好罚球，射门，他……",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "d0e4df931c91dabceaa5500aba1e945e6888bc76db7e832e70389293ba6ff1c9",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

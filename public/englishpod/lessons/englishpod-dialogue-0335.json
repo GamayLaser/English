@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0335-001",
       "text": "EnglishPod.com Hey",
       "startSec": 1.54,
-      "endSec": 3.56
+      "endSec": 3.56,
+      "zh": "EnglishPod.com 嘿"
     },
     {
       "id": "englishpod-dialogue-0335-002",
       "text": "honey, where were you?",
       "startSec": 6.57,
-      "endSec": 8.07
+      "endSec": 8.07,
+      "zh": "亲爱的，你去哪儿了？"
     },
     {
       "id": "englishpod-dialogue-0335-003",
       "text": "I decided to take Kenny to the park and get some fresh air.",
       "startSec": 8.31,
-      "endSec": 11.01
+      "endSec": 11.01,
+      "zh": "我决定带肯尼去公园呼吸点新鲜空气。"
     },
     {
       "id": "englishpod-dialogue-0335-004",
       "text": "How was it?",
       "startSec": 11.27,
-      "endSec": 12.15
+      "endSec": 12.15,
+      "zh": "怎么样？"
     },
     {
       "id": "englishpod-dialogue-0335-005",
       "text": "Were there a lot of kids?",
       "startSec": 12.23,
-      "endSec": 13.21
+      "endSec": 13.21,
+      "zh": "孩子多吗？"
     },
     {
       "id": "englishpod-dialogue-0335-006",
       "text": "It wasn't too crowded, but we had a great time.",
       "startSec": 13.49,
-      "endSec": 16.01
+      "endSec": 16.01,
+      "zh": "人不太多，但我们玩得很开心。"
     },
     {
       "id": "englishpod-dialogue-0335-007",
       "text": "We got on the seesaw together, then went on a couple of different slides, and then I tried to go with him in the jungle gym, but I didn't fit.",
       "startSec": 16.33,
-      "endSec": 22.31
+      "endSec": 22.31,
+      "zh": "我们一起玩了跷跷板，又玩了几个不同的滑梯，然后我想跟他一起进攀爬架，但我进不去。"
     },
     {
       "id": "englishpod-dialogue-0335-008",
       "text": "Sounds like fun.",
       "startSec": 22.69,
-      "endSec": 23.61
+      "endSec": 23.61,
+      "zh": "听起来挺有意思的。"
     },
     {
       "id": "englishpod-dialogue-0335-009",
       "text": "When we go, he always just likes to play in the sandbox.",
       "startSec": 23.71,
-      "endSec": 26.75
+      "endSec": 26.75,
+      "zh": "我们去的时候，他总是只喜欢在沙坑里玩。"
     },
     {
       "id": "englishpod-dialogue-0335-010",
       "text": "Yeah, but today he was really hyper.",
       "startSec": 27.15,
-      "endSec": 28.89
+      "endSec": 28.89,
+      "zh": "是啊，但今天他特别兴奋。"
     },
     {
       "id": "englishpod-dialogue-0335-011",
       "text": "He even got under the monkey bars.",
       "startSec": 29.27,
-      "endSec": 30.83
+      "endSec": 30.83,
+      "zh": "他甚至爬到了单杠下面。"
     },
     {
       "id": "englishpod-dialogue-0335-012",
       "text": "And then he went on to go on the swings for half an hour.",
       "startSec": 31.11,
-      "endSec": 33.69
+      "endSec": 33.69,
+      "zh": "然后他又去荡了半小时秋千。"
     },
     {
       "id": "englishpod-dialogue-0335-013",
       "text": "I'm exhausted.",
       "startSec": 34.09,
-      "endSec": 34.95
+      "endSec": 34.95,
+      "zh": "我累坏了。"
     },
     {
       "id": "englishpod-dialogue-0335-014",
       "text": "You should go to the park more often, since you don't go to the gym anymore.",
       "startSec": 35.35,
-      "endSec": 39.05
+      "endSec": 39.05,
+      "zh": "你应该多去公园，反正你现在也不去健身房了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "去游乐场",
+  "contentZh": "EnglishPod.com 嘿\n亲爱的，你去哪儿了？\n我决定带肯尼去公园呼吸点新鲜空气。\n怎么样？\n孩子多吗？\n人不太多，但我们玩得很开心。\n我们一起玩了跷跷板，又玩了几个不同的滑梯，然后我想跟他一起进攀爬架，但我进不去。\n听起来挺有意思的。\n我们去的时候，他总是只喜欢在沙坑里玩。\n是啊，但今天他特别兴奋。\n他甚至爬到了单杠下面。\n然后他又去荡了半小时秋千。\n我累坏了。\n你应该多去公园，反正你现在也不去健身房了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "276a01ebb5c74f8c7ba7b8b64c196215ba889afcca0bcc21c42a56e635064465",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0026-001",
       "text": "EnglishPod.com",
       "startSec": 0.88,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0026-002",
       "text": "So, did I tell you about my New Year's resolution?",
       "startSec": 7.9,
-      "endSec": 12.3
+      "endSec": 12.3,
+      "zh": "对了，我跟你提过我的新年决心吗？"
     },
     {
       "id": "englishpod-dialogue-0026-003",
       "text": "I've decided to go on a diet.",
       "startSec": 12.64,
-      "endSec": 14.78
+      "endSec": 14.78,
+      "zh": "我决定要节食。"
     },
     {
       "id": "englishpod-dialogue-0026-004",
       "text": "And you're going to completely transform your eating habits, right?",
       "startSec": 15.24,
-      "endSec": 19.66
+      "endSec": 19.66,
+      "zh": "你是要彻底改变饮食习惯，对吧？"
     },
     {
       "id": "englishpod-dialogue-0026-005",
       "text": "Exactly.",
       "startSec": 20.1,
-      "endSec": 20.76
+      "endSec": 20.76,
+      "zh": "没错。"
     },
     {
       "id": "englishpod-dialogue-0026-006",
       "text": "I'm gonna cut out all the junk I eat.",
       "startSec": 21.28,
-      "endSec": 23.96
+      "endSec": 23.96,
+      "zh": "我要戒掉所有垃圾食品。"
     },
     {
       "id": "englishpod-dialogue-0026-007",
       "text": "No more chips, no more soda, no more fried food.",
       "startSec": 24.26,
-      "endSec": 28.92
+      "endSec": 28.92,
+      "zh": "不吃薯片，不喝汽水，不吃油炸食品。"
     },
     {
       "id": "englishpod-dialogue-0026-008",
       "text": "Uh-huh.",
       "startSec": 28.92,
-      "endSec": 30.26
+      "endSec": 30.26,
+      "zh": "嗯哼。"
     },
     {
       "id": "englishpod-dialogue-0026-009",
       "text": "I've heard this one before.",
       "startSec": 30.54,
-      "endSec": 31.86
+      "endSec": 31.86,
+      "zh": "这话我以前听过。"
     },
     {
       "id": "englishpod-dialogue-0026-010",
       "text": "But this time, I'm going to stick to it.",
       "startSec": 32.4,
-      "endSec": 35.04
+      "endSec": 35.04,
+      "zh": "但这次我会坚持到底。"
     },
     {
       "id": "englishpod-dialogue-0026-011",
       "text": "I really mean it.",
       "startSec": 35.32,
-      "endSec": 36.76
+      "endSec": 36.76,
+      "zh": "我是认真的。"
     },
     {
       "id": "englishpod-dialogue-0026-012",
       "text": "Trust me, Carol, I'm gonna be a new man in one year's time.",
       "startSec": 37.14,
-      "endSec": 41.54
+      "endSec": 41.54,
+      "zh": "相信我，卡罗尔，一年后我会焕然一新。"
     },
     {
       "id": "englishpod-dialogue-0026-013",
       "text": "Well, I guess we'll just have to wait and see.",
       "startSec": 42.04,
-      "endSec": 44.52
+      "endSec": 44.52,
+      "zh": "好吧，那我们就等着瞧吧。"
     },
     {
       "id": "englishpod-dialogue-0026-014",
       "text": "Thanks, honey.",
       "startSec": 52.28,
-      "endSec": 53.32
+      "endSec": 53.32,
+      "zh": "谢谢，亲爱的。"
     },
     {
       "id": "englishpod-dialogue-0026-015",
       "text": "That was a great meal.",
       "startSec": 53.74,
-      "endSec": 55.26
+      "endSec": 55.26,
+      "zh": "这顿饭真不错。"
     },
     {
       "id": "englishpod-dialogue-0026-016",
       "text": "I'm stuffed.",
       "startSec": 55.6,
-      "endSec": 56.54
+      "endSec": 56.54,
+      "zh": "我吃撑了。"
     },
     {
       "id": "englishpod-dialogue-0026-017",
       "text": "Do we have any chips left?",
       "startSec": 58.88,
-      "endSec": 60.82
+      "endSec": 60.82,
+      "zh": "我们还有薯片吗？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "新年决心",
+  "contentZh": "EnglishPod.com\n对了，我跟你提过我的新年决心吗？\n我决定要节食。\n你是要彻底改变饮食习惯，对吧？\n没错。\n我要戒掉所有垃圾食品。\n不吃薯片，不喝汽水，不吃油炸食品。\n嗯哼。\n这话我以前听过。\n但这次我会坚持到底。\n我是认真的。\n相信我，卡罗尔，一年后我会焕然一新。\n好吧，那我们就等着瞧吧。\n谢谢，亲爱的。\n这顿饭真不错。\n我吃撑了。\n我们还有薯片吗？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "4bd02fde1709a04f776c89eb6a0db100c9d33a47fdf9aa66fc5db157fa2c7ae7",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

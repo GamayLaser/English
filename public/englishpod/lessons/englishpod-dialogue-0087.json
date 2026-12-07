@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0087-001",
       "text": "EnglishPod.com",
       "startSec": 1.24,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0087-002",
       "text": "Captain, we are under attack by an unidentified ship.",
       "startSec": 7.36,
-      "endSec": 10.58
+      "endSec": 10.58,
+      "zh": "舰长，我们正遭到一艘不明飞船的攻击。"
     },
     {
       "id": "englishpod-dialogue-0087-003",
       "text": "Damage report.",
       "startSec": 10.82,
-      "endSec": 11.74
+      "endSec": 11.74,
+      "zh": "损伤报告。"
     },
     {
       "id": "englishpod-dialogue-0087-004",
       "text": "We've sustained heavy damages to the engines.",
       "startSec": 12.36,
-      "endSec": 14.58
+      "endSec": 14.58,
+      "zh": "我们的引擎受到了严重损伤。"
     },
     {
       "id": "englishpod-dialogue-0087-005",
       "text": "We've lost our work drive.",
       "startSec": 14.82,
-      "endSec": 16.16
+      "endSec": 16.16,
+      "zh": "我们失去了曲速引擎。"
     },
     {
       "id": "englishpod-dialogue-0087-006",
       "text": "We'll have to attempt to make contact.",
       "startSec": 16.54,
-      "endSec": 18.44
+      "endSec": 18.44,
+      "zh": "我们得尝试与对方取得联系。"
     },
     {
       "id": "englishpod-dialogue-0087-007",
       "text": "This is Captain Jean-Luc Picard of the Starship Enterprise.",
       "startSec": 21.94,
-      "endSec": 24.96
+      "endSec": 24.96,
+      "zh": "我是企业号星舰的让-吕克·皮卡德舰长。"
     },
     {
       "id": "englishpod-dialogue-0087-008",
       "text": "We don't wish to engage.",
       "startSec": 25.5,
-      "endSec": 26.7
+      "endSec": 26.7,
+      "zh": "我们不想交战。"
     },
     {
       "id": "englishpod-dialogue-0087-009",
       "text": "What is the nature of this attack?",
       "startSec": 27.14,
-      "endSec": 28.6
+      "endSec": 28.6,
+      "zh": "这次攻击是什么性质？"
     },
     {
       "id": "englishpod-dialogue-0087-010",
       "text": "I am Captain Core of the ship Kotos, your ship attack battle search party.",
       "startSec": 28.6,
-      "endSec": 33.14
+      "endSec": 33.14,
+      "zh": "我是科托斯号的科雷舰长，你们的飞船攻击了战斗搜索队。"
     },
     {
       "id": "englishpod-dialogue-0087-011",
       "text": "No!",
       "startSec": 33.38,
-      "endSec": 34.1
+      "endSec": 34.1,
+      "zh": "不！"
     },
     {
       "id": "englishpod-dialogue-0087-012",
       "text": "You're not doing it right!",
       "startSec": 34.28,
-      "endSec": 35.62
+      "endSec": 35.62,
+      "zh": "你演得不对！"
     },
     {
       "id": "englishpod-dialogue-0087-013",
       "text": "Core doesn't sound like that!",
       "startSec": 35.7,
-      "endSec": 37.26
+      "endSec": 37.26,
+      "zh": "科雷的声音不是那样的！"
     },
     {
       "id": "englishpod-dialogue-0087-014",
       "text": "His voice is deeper!",
       "startSec": 37.44,
-      "endSec": 38.68
+      "endSec": 38.68,
+      "zh": "他的声音更低沉！"
     },
     {
       "id": "englishpod-dialogue-0087-015",
       "text": "I am Captain Core of the ship Kotos, your ship- No!",
       "startSec": 39.34,
-      "endSec": 43.14
+      "endSec": 43.14,
+      "zh": "我是科托斯号的科雷舰长，你们的飞船——不！"
     },
     {
       "id": "englishpod-dialogue-0087-016",
       "text": "If you can't do an authentic Klingon voice, I'll have to find a more serious Star Trek fan who can actually act, okay?",
       "startSec": 43.32,
-      "endSec": 50.42
+      "endSec": 50.42,
+      "zh": "如果你不能发出地道的克林贡语声音，我就得找一个更认真的、真正会演戏的星际迷航粉丝，好吗？"
     },
     {
       "id": "englishpod-dialogue-0087-017",
       "text": "But, but, I already bought the Klingon suit and the wig, Ben!",
       "startSec": 50.62,
-      "endSec": 54.92
+      "endSec": 54.92,
+      "zh": "但是，但是，我已经买了克林贡服装和假发，本！"
     },
     {
       "id": "englishpod-dialogue-0087-018",
       "text": "you",
       "startSec": 58.52,
-      "endSec": 59.272
+      "endSec": 59.272,
+      "zh": "你"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "星际迷航：失落的一代",
+  "contentZh": "EnglishPod.com\n舰长，我们正遭到一艘不明飞船的攻击。\n损伤报告。\n我们的引擎受到了严重损伤。\n我们失去了曲速引擎。\n我们得尝试与对方取得联系。\n我是企业号星舰的让-吕克·皮卡德舰长。\n我们不想交战。\n这次攻击是什么性质？\n我是科托斯号的科雷舰长，你们的飞船攻击了战斗搜索队。\n不！\n你演得不对！\n科雷的声音不是那样的！\n他的声音更低沉！\n我是科托斯号的科雷舰长，你们的飞船——不！\n如果你不能发出地道的克林贡语声音，我就得找一个更认真的、真正会演戏的星际迷航粉丝，好吗？\n但是，但是，我已经买了克林贡服装和假发，本！\n你",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "93227a2558826e83d8c5f8d02c76490652193e6d8441e9a8ee4bd559d276af93",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

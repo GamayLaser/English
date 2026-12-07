@@ -14,58 +14,75 @@
       "id": "englishpod-dialogue-0355-001",
       "text": "EnglishPod.com",
       "startSec": 1.46,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0355-002",
       "text": "Can I borrow five bucks?",
       "startSec": 7.26,
-      "endSec": 9.0
+      "endSec": 9.0,
+      "zh": "能借我五块钱吗？"
     },
     {
       "id": "englishpod-dialogue-0355-003",
       "text": "No.",
       "startSec": 9.34,
-      "endSec": 9.7
+      "endSec": 9.7,
+      "zh": "不行。"
     },
     {
       "id": "englishpod-dialogue-0355-004",
       "text": "Come on, I'll pay you back on Tuesday.",
       "startSec": 10.06,
-      "endSec": 11.96
+      "endSec": 11.96,
+      "zh": "拜托，我周二就还你。"
     },
     {
       "id": "englishpod-dialogue-0355-005",
       "text": "Last time I lent you money, you never paid me back.",
       "startSec": 12.52,
-      "endSec": 15.1
+      "endSec": 15.1,
+      "zh": "上次我借你钱，你一直没还。"
     },
     {
       "id": "englishpod-dialogue-0355-006",
       "text": "I promise, if you lend me five dollars today, I will repay you in full next week.",
       "startSec": 15.5,
-      "endSec": 20.08
+      "endSec": 20.08,
+      "zh": "我保证，如果你今天借我五美元，我下周全额还你。"
     },
     {
       "id": "englishpod-dialogue-0355-007",
       "text": "Okay, but I'm taking your skateboard as collateral.",
       "startSec": 20.58,
-      "endSec": 23.32
+      "endSec": 23.32,
+      "zh": "好吧，但我要拿你的滑板作抵押。"
     },
     {
       "id": "englishpod-dialogue-0355-008",
       "text": "Fine, can't believe you don't trust me.",
       "startSec": 23.74,
-      "endSec": 25.92
+      "endSec": 25.92,
+      "zh": "行，真不敢相信你不信任我。"
     },
     {
       "id": "englishpod-dialogue-0355-009",
       "text": "It's nothing personal, just business.",
       "startSec": 26.06,
-      "endSec": 28.08
+      "endSec": 28.08,
+      "zh": "不是针对你，只是公事公办。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "借钱",
+  "contentZh": "EnglishPod.com\n能借我五块钱吗？\n不行。\n拜托，我周二就还你。\n上次我借你钱，你一直没还。\n我保证，如果你今天借我五美元，我下周全额还你。\n好吧，但我要拿你的滑板作抵押。\n行，真不敢相信你不信任我。\n不是针对你，只是公事公办。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "580e47e8c29cc91d36a1db4995f93787f63af0f77e38dbeba1ad16ca963a7f77",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

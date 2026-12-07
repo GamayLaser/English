@@ -14,64 +14,82 @@
       "id": "englishpod-dialogue-0157-001",
       "text": "EnglishPod.com Trick",
       "startSec": 1.5,
-      "endSec": 3.58
+      "endSec": 3.58,
+      "zh": "EnglishPod.com 不给糖就捣蛋"
     },
     {
       "id": "englishpod-dialogue-0157-002",
       "text": "or Treat Tom, aren't you a little too old to be trick or treating?",
       "startSec": 9.09,
-      "endSec": 12.71
+      "endSec": 12.71,
+      "zh": "汤姆，你难道不觉得自己年纪太大，不适合玩“不给糖就捣蛋”了吗？"
     },
     {
       "id": "englishpod-dialogue-0157-003",
       "text": "What are you talking about?",
       "startSec": 12.95,
-      "endSec": 14.21
+      "endSec": 14.21,
+      "zh": "你在说什么呀？"
     },
     {
       "id": "englishpod-dialogue-0157-004",
       "text": "Where's your Halloween spirit?",
       "startSec": 14.55,
-      "endSec": 15.93
+      "endSec": 15.93,
+      "zh": "你的万圣节精神哪儿去了？"
     },
     {
       "id": "englishpod-dialogue-0157-005",
       "text": "Didn't you ever dress up in a costume and go around the neighborhood trick or treating with your friends?",
       "startSec": 16.33,
-      "endSec": 20.43
+      "endSec": 20.43,
+      "zh": "你以前不也穿过万圣节服装，和朋友在社区里挨家挨户玩“不给糖就捣蛋”吗？"
     },
     {
       "id": "englishpod-dialogue-0157-006",
       "text": "Of course I did, but when I was 10, trick or treating is for kids.",
       "startSec": 20.87,
-      "endSec": 24.73
+      "endSec": 24.73,
+      "zh": "我当然玩过，但那时我才10岁，“不给糖就捣蛋”是小孩子的游戏。"
     },
     {
       "id": "englishpod-dialogue-0157-007",
       "text": "Plus, I'm sure people think you're a kidnapper or something, running around with kids at night.",
       "startSec": 24.85,
-      "endSec": 28.87
+      "endSec": 28.87,
+      "zh": "而且，我敢肯定人们会觉得你像个绑匪之类的，大晚上带着一群孩子到处跑。"
     },
     {
       "id": "englishpod-dialogue-0157-008",
       "text": "Whatever.",
       "startSec": 29.07,
-      "endSec": 29.53
+      "endSec": 29.53,
+      "zh": "随便吧。"
     },
     {
       "id": "englishpod-dialogue-0157-009",
       "text": "I'm going next door.",
       "startSec": 29.87,
-      "endSec": 30.85
+      "endSec": 30.85,
+      "zh": "我去隔壁了。"
     },
     {
       "id": "englishpod-dialogue-0157-010",
       "text": "I heard Mrs. Robinson is giving out big bags of M&Ms.",
       "startSec": 31.03,
-      "endSec": 34.47
+      "endSec": 34.47,
+      "zh": "我听说罗宾逊太太在发大袋的M&M巧克力豆。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "不给糖就捣蛋",
+  "contentZh": "EnglishPod.com 不给糖就捣蛋\n汤姆，你难道不觉得自己年纪太大，不适合玩“不给糖就捣蛋”了吗？\n你在说什么呀？\n你的万圣节精神哪儿去了？\n你以前不也穿过万圣节服装，和朋友在社区里挨家挨户玩“不给糖就捣蛋”吗？\n我当然玩过，但那时我才10岁，“不给糖就捣蛋”是小孩子的游戏。\n而且，我敢肯定人们会觉得你像个绑匪之类的，大晚上带着一群孩子到处跑。\n随便吧。\n我去隔壁了。\n我听说罗宾逊太太在发大袋的M&M巧克力豆。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "1df800e52924ae3549b4d3a85a07df0298d9f85310d6699f7804a823f897ab84",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

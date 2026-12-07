@@ -14,142 +14,173 @@
       "id": "englishpod-dialogue-0207-001",
       "text": "EnglishPod.com What",
       "startSec": 1.32,
-      "endSec": 3.58
+      "endSec": 3.58,
+      "zh": "EnglishPod.com 你"
     },
     {
       "id": "englishpod-dialogue-0207-002",
       "text": "are you doing?",
       "startSec": 11.07,
-      "endSec": 11.83
+      "endSec": 11.83,
+      "zh": "在做什么？"
     },
     {
       "id": "englishpod-dialogue-0207-003",
       "text": "I'm just looking for a nice pillow on eBay.",
       "startSec": 12.35,
-      "endSec": 14.71
+      "endSec": 14.71,
+      "zh": "我只是在 eBay 上找个好枕头。"
     },
     {
       "id": "englishpod-dialogue-0207-004",
       "text": "You're shopping for a pillow online?",
       "startSec": 15.21,
-      "endSec": 17.21
+      "endSec": 17.21,
+      "zh": "你在网上买枕头？"
     },
     {
       "id": "englishpod-dialogue-0207-005",
       "text": "That's absurd!",
       "startSec": 17.69,
-      "endSec": 18.67
+      "endSec": 18.67,
+      "zh": "太荒唐了！"
     },
     {
       "id": "englishpod-dialogue-0207-006",
       "text": "Why?",
       "startSec": 18.95,
-      "endSec": 19.41
+      "endSec": 19.41,
+      "zh": "为什么？"
     },
     {
       "id": "englishpod-dialogue-0207-007",
       "text": "I don't have to leave the house or browse a dozen stores to find what I'm looking for.",
       "startSec": 19.57,
-      "endSec": 23.71
+      "endSec": 23.71,
+      "zh": "我不用出门，也不用逛十几家店就能找到我想要的东西。"
     },
     {
       "id": "englishpod-dialogue-0207-008",
       "text": "This way, I just search for it online, quick and easy.",
       "startSec": 24.09,
-      "endSec": 27.37
+      "endSec": 27.37,
+      "zh": "这样我只要在网上搜一下，又快又方便。"
     },
     {
       "id": "englishpod-dialogue-0207-009",
       "text": "I see.",
       "startSec": 27.91,
-      "endSec": 28.51
+      "endSec": 28.51,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0207-010",
       "text": "But how do you pay for it?",
       "startSec": 28.81,
-      "endSec": 30.15
+      "endSec": 30.15,
+      "zh": "但你怎么付款呢？"
     },
     {
       "id": "englishpod-dialogue-0207-011",
       "text": "How do you know you aren't going to be ripped off by the seller?",
       "startSec": 30.33,
-      "endSec": 33.21
+      "endSec": 33.21,
+      "zh": "你怎么知道不会被卖家骗呢？"
     },
     {
       "id": "englishpod-dialogue-0207-012",
       "text": "Well, the website handles a point system where if the seller does something wrong, people comment negatively, and then you know that he or she may not be trustworthy.",
       "startSec": 33.67,
-      "endSec": 41.85
+      "endSec": 41.85,
+      "zh": "嗯，网站有一个积分系统，如果卖家做了错事，人们会留下负面评价，然后你就知道他或她可能不可信。"
     },
     {
       "id": "englishpod-dialogue-0207-013",
       "text": "Wow, that sounds pretty safe.",
       "startSec": 42.49,
-      "endSec": 44.27
+      "endSec": 44.27,
+      "zh": "哇，听起来挺安全的。"
     },
     {
       "id": "englishpod-dialogue-0207-014",
       "text": "So how do you pay?",
       "startSec": 44.63,
-      "endSec": 45.79
+      "endSec": 45.79,
+      "zh": "那你怎么付款？"
     },
     {
       "id": "englishpod-dialogue-0207-015",
       "text": "Do you need a credit card?",
       "startSec": 45.99,
-      "endSec": 46.95
+      "endSec": 46.95,
+      "zh": "需要信用卡吗？"
     },
     {
       "id": "englishpod-dialogue-0207-016",
       "text": "You can use a credit card or your debit card.",
       "startSec": 47.25,
-      "endSec": 49.57
+      "endSec": 49.57,
+      "zh": "你可以用信用卡或借记卡。"
     },
     {
       "id": "englishpod-dialogue-0207-017",
       "text": "They also let you use the PayPal system, which is really safe and fast.",
       "startSec": 49.89,
-      "endSec": 53.49
+      "endSec": 53.49,
+      "zh": "他们也让你用 PayPal 系统，那真的又安全又快。"
     },
     {
       "id": "englishpod-dialogue-0207-018",
       "text": "I have never had any problems with someone hacking my information or anything.",
       "startSec": 53.95,
-      "endSec": 57.93
+      "endSec": 57.93,
+      "zh": "我从来没有遇到过有人黑我的信息之类的问题。"
     },
     {
       "id": "englishpod-dialogue-0207-019",
       "text": "Do you think I can find a sweater for my dog online?",
       "startSec": 58.32,
-      "endSec": 61.44
+      "endSec": 61.44,
+      "zh": "你觉得我能在网上给我的狗找到一件毛衣吗？"
     },
     {
       "id": "englishpod-dialogue-0207-020",
       "text": "You can find anything!",
       "startSec": 61.74,
-      "endSec": 63.2
+      "endSec": 63.2,
+      "zh": "你什么都能找到！"
     },
     {
       "id": "englishpod-dialogue-0207-021",
       "text": "Are you sure you want to start shopping online though?",
       "startSec": 63.66,
-      "endSec": 66.08
+      "endSec": 66.08,
+      "zh": "不过你确定要开始网上购物吗？"
     },
     {
       "id": "englishpod-dialogue-0207-022",
       "text": "Once you step into this world, there is no turning back.",
       "startSec": 66.38,
-      "endSec": 69.26
+      "endSec": 69.26,
+      "zh": "一旦你踏入这个世界，就没有回头路了。"
     },
     {
       "id": "englishpod-dialogue-0207-023",
       "text": "Let's do it!",
       "startSec": 69.56,
-      "endSec": 70.9
+      "endSec": 70.9,
+      "zh": "我们开始吧！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "网上购物",
+  "contentZh": "EnglishPod.com 你\n在做什么？\n我只是在 eBay 上找个好枕头。\n你在网上买枕头？\n太荒唐了！\n为什么？\n我不用出门，也不用逛十几家店就能找到我想要的东西。\n这样我只要在网上搜一下，又快又方便。\n我明白了。\n但你怎么付款呢？\n你怎么知道不会被卖家骗呢？\n嗯，网站有一个积分系统，如果卖家做了错事，人们会留下负面评价，然后你就知道他或她可能不可信。\n哇，听起来挺安全的。\n那你怎么付款？\n需要信用卡吗？\n你可以用信用卡或借记卡。\n他们也让你用 PayPal 系统，那真的又安全又快。\n我从来没有遇到过有人黑我的信息之类的问题。\n你觉得我能在网上给我的狗找到一件毛衣吗？\n你什么都能找到！\n不过你确定要开始网上购物吗？\n一旦你踏入这个世界，就没有回头路了。\n我们开始吧！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "1fac7c655815d4cb1692a21a678745baf08dbddebc73952565ce2593a6a589e3",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

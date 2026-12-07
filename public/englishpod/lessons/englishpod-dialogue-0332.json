@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0332-001",
       "text": "EnglishPod.com",
       "startSec": 1.42,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0332-002",
       "text": "Can you help me set up my voicemail message?",
       "startSec": 6.62,
-      "endSec": 9.02
+      "endSec": 9.02,
+      "zh": "你能帮我设置一下我的语音信箱留言吗？"
     },
     {
       "id": "englishpod-dialogue-0332-003",
       "text": "I just got the service and I'm not really sure what I'm supposed to say.",
       "startSec": 9.28,
-      "endSec": 13.5
+      "endSec": 13.5,
+      "zh": "我刚开通这个服务，不太确定该说些什么。"
     },
     {
       "id": "englishpod-dialogue-0332-004",
       "text": "Sure.",
       "startSec": 13.92,
-      "endSec": 14.3
+      "endSec": 14.3,
+      "zh": "当然可以。"
     },
     {
       "id": "englishpod-dialogue-0332-005",
       "text": "You just basically got to let the caller know who they called and ask them for their contact information so you can call them back.",
       "startSec": 14.72,
-      "endSec": 20.56
+      "endSec": 20.56,
+      "zh": "你基本上只需要让来电者知道他们打给了谁，并请他们留下联系方式，这样你就能给他们回电话。"
     },
     {
       "id": "englishpod-dialogue-0332-006",
       "text": "Okay so I can say, this is Abby's voicemail, I will call you later so leave me your name and number.",
       "startSec": 20.86,
-      "endSec": 26.84
+      "endSec": 26.84,
+      "zh": "好的，那我可以说：这是艾比的语音信箱，我稍后会给你回电话，请留下你的姓名和电话号码。"
     },
     {
       "id": "englishpod-dialogue-0332-007",
       "text": "That's more or less the idea, but try something that sounds more friendly.",
       "startSec": 26.84,
-      "endSec": 30.4
+      "endSec": 30.4,
+      "zh": "差不多是这个意思，但试着说些听起来更友好的话。"
     },
     {
       "id": "englishpod-dialogue-0332-008",
       "text": "Okay, so how about this?",
       "startSec": 31.02,
-      "endSec": 32.76
+      "endSec": 32.76,
+      "zh": "好的，那这样如何？"
     },
     {
       "id": "englishpod-dialogue-0332-009",
       "text": "This is Abby, and I'm really happy you called!",
       "startSec": 33.26,
-      "endSec": 35.62
+      "endSec": 35.62,
+      "zh": "我是艾比，很高兴你打电话来！"
     },
     {
       "id": "englishpod-dialogue-0332-010",
       "text": "I promise I will give you a ring as soon as I can, so please leave me your name and number.",
       "startSec": 36.08,
-      "endSec": 40.66
+      "endSec": 40.66,
+      "zh": "我保证会尽快给你回电话，所以请留下你的姓名和电话号码。"
     },
     {
       "id": "englishpod-dialogue-0332-011",
       "text": "Talk to you soon!",
       "startSec": 40.96,
-      "endSec": 41.9
+      "endSec": 41.9,
+      "zh": "回头聊！"
     },
     {
       "id": "englishpod-dialogue-0332-012",
       "text": "Uh, a little too friendly, Abby.",
       "startSec": 42.42,
-      "endSec": 44.36
+      "endSec": 44.36,
+      "zh": "呃，有点太热情了，艾比。"
     },
     {
       "id": "englishpod-dialogue-0332-013",
       "text": "Just say this.",
       "startSec": 44.68,
-      "endSec": 45.46
+      "endSec": 45.46,
+      "zh": "这样说吧。"
     },
     {
       "id": "englishpod-dialogue-0332-014",
       "text": "Hi, you've reached Abby.",
       "startSec": 45.84,
-      "endSec": 47.16
+      "endSec": 47.16,
+      "zh": "你好，你打的是艾比的电话。"
     },
     {
       "id": "englishpod-dialogue-0332-015",
       "text": "I'm unable to answer your call right now, but if you leave me your name and phone number, I will get back to you as soon as possible.",
       "startSec": 47.34,
-      "endSec": 52.32
+      "endSec": 52.32,
+      "zh": "我现在无法接听你的电话，但如果你留下姓名和电话号码，我会尽快给你回电话。"
     },
     {
       "id": "englishpod-dialogue-0332-016",
       "text": "Thanks.",
       "startSec": 52.46,
-      "endSec": 52.8
+      "endSec": 52.8,
+      "zh": "谢谢。"
     },
     {
       "id": "englishpod-dialogue-0332-017",
       "text": "That's perfect.",
       "startSec": 53.32,
-      "endSec": 54.18
+      "endSec": 54.18,
+      "zh": "这样很完美。"
     },
     {
       "id": "englishpod-dialogue-0332-018",
       "text": "Can you say that again and record it for me?",
       "startSec": 54.56,
-      "endSec": 56.88
+      "endSec": 56.88,
+      "zh": "你能再说一遍并帮我录下来吗？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "设置语音信箱留言",
+  "contentZh": "EnglishPod.com\n你能帮我设置一下我的语音信箱留言吗？\n我刚开通这个服务，不太确定该说些什么。\n当然可以。\n你基本上只需要让来电者知道他们打给了谁，并请他们留下联系方式，这样你就能给他们回电话。\n好的，那我可以说：这是艾比的语音信箱，我稍后会给你回电话，请留下你的姓名和电话号码。\n差不多是这个意思，但试着说些听起来更友好的话。\n好的，那这样如何？\n我是艾比，很高兴你打电话来！\n我保证会尽快给你回电话，所以请留下你的姓名和电话号码。\n回头聊！\n呃，有点太热情了，艾比。\n这样说吧。\n你好，你打的是艾比的电话。\n我现在无法接听你的电话，但如果你留下姓名和电话号码，我会尽快给你回电话。\n谢谢。\n这样很完美。\n你能再说一遍并帮我录下来吗？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "c4d6dace1c795d4389c6c32607ac4adba287a999e1ab10e1b65f58be763c2495",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

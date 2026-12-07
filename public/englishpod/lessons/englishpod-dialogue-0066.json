@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0066-001",
       "text": "EnglishPod.com",
       "startSec": 0.84,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0066-002",
       "text": "Hello, hey, annual day eating space.",
       "startSec": 5.84,
-      "endSec": 7.5
+      "endSec": 7.5,
+      "zh": "你好，嘿，年度日饮食空间。"
     },
     {
       "id": "englishpod-dialogue-0066-003",
       "text": "How are you?",
       "startSec": 7.88,
-      "endSec": 8.44
+      "endSec": 8.44,
+      "zh": "你好吗？"
     },
     {
       "id": "englishpod-dialogue-0066-004",
       "text": "I'm good,",
       "startSec": 9.36,
-      "endSec": 10.28
+      "endSec": 10.28,
+      "zh": "我很好，"
     },
     {
       "id": "englishpod-dialogue-0066-005",
       "text": "how are you?",
       "startSec": 11.98,
-      "endSec": 13.5
+      "endSec": 13.5,
+      "zh": "你好吗？"
     },
     {
       "id": "englishpod-dialogue-0066-006",
       "text": "I'm good, how are you?",
       "startSec": 14.12,
-      "endSec": 16.42
+      "endSec": 16.42,
+      "zh": "我很好，你好吗？"
     },
     {
       "id": "englishpod-dialogue-0066-007",
       "text": "Actually,",
       "startSec": 17.1,
-      "endSec": 18.02
+      "endSec": 18.02,
+      "zh": "其实，"
     },
     {
       "id": "englishpod-dialogue-0066-008",
       "text": "I'm eating feikwe elute day.",
       "startSec": 18.66,
-      "endSec": 22.04
+      "endSec": 22.04,
+      "zh": "我在吃 feikwe elute day。"
     },
     {
       "id": "englishpod-dialogue-0066-009",
       "text": "I'm already say ute irheate.",
       "startSec": 23.1,
-      "endSec": 25.16
+      "endSec": 25.16,
+      "zh": "我已经说 ute irheate。"
     },
     {
       "id": "englishpod-dialogue-0066-010",
       "text": "At what time?",
       "startSec": 25.52,
-      "endSec": 26.34
+      "endSec": 26.34,
+      "zh": "几点？"
     },
     {
       "id": "englishpod-dialogue-0066-011",
       "text": "I think I'm I'm in K.",
       "startSec": 26.34,
-      "endSec": 29.8
+      "endSec": 29.8,
+      "zh": "我想我在 K。"
     },
     {
       "id": "englishpod-dialogue-0066-012",
       "text": "I'm day it a cut a Louie.",
       "startSec": 29.86,
-      "endSec": 34.0
+      "endSec": 34.0,
+      "zh": "我 day it a cut a Louie。"
     },
     {
       "id": "englishpod-dialogue-0066-013",
       "text": "I have a eddy hay or say hot day I mean Ray Osnay and I'm eating fea lightly say you're a shfaey.",
       "startSec": 35.18,
-      "endSec": 46.88
+      "endSec": 46.88,
+      "zh": "我有一个 eddy hay 或者说 hot day 我是说 Ray Osnay 而且我在吃 fea lightly 说你是个 shfaey。"
     },
     {
       "id": "englishpod-dialogue-0066-014",
       "text": "I say oh say or yeah I'm",
       "startSec": 46.88,
-      "endSec": 49.48
+      "endSec": 49.48,
+      "zh": "我说 oh say 或者 yeah 我"
     },
     {
       "id": "englishpod-dialogue-0066-015",
       "text": "Okay, and they, I try and it gay, I'm saying I stray.",
       "startSec": 58.74,
-      "endSec": 61.92
+      "endSec": 61.92,
+      "zh": "好的，然后他们，我试着说 gay，我在说 I stray。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "打电话到办公室",
+  "contentZh": "EnglishPod.com\n你好，嘿，年度日饮食空间。\n你好吗？\n我很好，\n你好吗？\n我很好，你好吗？\n其实，\n我在吃 feikwe elute day。\n我已经说 ute irheate。\n几点？\n我想我在 K。\n我 day it a cut a Louie。\n我有一个 eddy hay 或者说 hot day 我是说 Ray Osnay 而且我在吃 fea lightly 说你是个 shfaey。\n我说 oh say 或者 yeah 我\n好的，然后他们，我试着说 gay，我在说 I stray。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "7ffd1a86f1e4ffbc24623dd8797cbb7ee622b6637f6b3da9e3c62483e577c427",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

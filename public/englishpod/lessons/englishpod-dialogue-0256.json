@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0256-001",
       "text": "EnglishPod.com",
       "startSec": 1.4,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0256-002",
       "text": "Okay, well I'm sure you have a number of questions to ask me regarding the position.",
       "startSec": 5.37,
-      "endSec": 10.67
+      "endSec": 10.67,
+      "zh": "好的，我相信您对这个职位有很多问题想问我。"
     },
     {
       "id": "englishpod-dialogue-0256-003",
       "text": "Yes, well Ms. Childs do give me an overview of the position over the phone, but there were some details I'd like to clarify.",
       "startSec": 10.95,
-      "endSec": 17.93
+      "endSec": 17.93,
+      "zh": "是的，蔡尔兹女士在电话里确实给我介绍了职位概况，但有些细节我想再确认一下。"
     },
     {
       "id": "englishpod-dialogue-0256-004",
       "text": "Well, feel free to ask me anything, and I'll try to fill in the details.",
       "startSec": 18.63,
-      "endSec": 22.95
+      "endSec": 22.95,
+      "zh": "嗯，您尽管问，我会尽量补充细节。"
     },
     {
       "id": "englishpod-dialogue-0256-005",
       "text": "Could I first ask about the Renumeration Package?",
       "startSec": 23.41,
-      "endSec": 26.29
+      "endSec": 26.29,
+      "zh": "我能先问一下薪酬待遇吗？"
     },
     {
       "id": "englishpod-dialogue-0256-006",
       "text": "Yes, of course.",
       "startSec": 26.57,
-      "endSec": 27.47
+      "endSec": 27.47,
+      "zh": "当然可以。"
     },
     {
       "id": "englishpod-dialogue-0256-007",
       "text": "That's quite an important point, isn't it?",
       "startSec": 27.49,
-      "endSec": 29.55
+      "endSec": 29.55,
+      "zh": "这一点很重要，对吧？"
     },
     {
       "id": "englishpod-dialogue-0256-008",
       "text": "As a junior sub-editor, we offer a starting salary of 150,000 Hong Kong dollars per annum.",
       "startSec": 29.67,
-      "endSec": 36.63
+      "endSec": 36.63,
+      "zh": "作为初级副编辑，我们提供的起薪是每年15万港币。"
     },
     {
       "id": "englishpod-dialogue-0256-009",
       "text": "This doesn't include a generous housing allowance also.",
       "startSec": 37.07,
-      "endSec": 39.73
+      "endSec": 39.73,
+      "zh": "这还不包括丰厚的住房津贴。"
     },
     {
       "id": "englishpod-dialogue-0256-010",
       "text": "I understand.",
       "startSec": 40.07,
-      "endSec": 40.83
+      "endSec": 40.83,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0256-011",
       "text": "And are there other bonuses included?",
       "startSec": 41.29,
-      "endSec": 43.15
+      "endSec": 43.15,
+      "zh": "那还有其他奖金吗？"
     },
     {
       "id": "englishpod-dialogue-0256-012",
       "text": "Well, apart from full health insurance, we do offer a company's staff bonus scheme linked to readership numbers.",
       "startSec": 43.91,
-      "endSec": 50.41
+      "endSec": 50.41,
+      "zh": "嗯，除了全面的医疗保险，我们还有公司员工奖金计划，与读者人数挂钩。"
     },
     {
       "id": "englishpod-dialogue-0256-013",
       "text": "But we could go through all the details of that at a later date.",
       "startSec": 50.91,
-      "endSec": 54.07
+      "endSec": 54.07,
+      "zh": "不过这些细节我们可以以后再详谈。"
     },
     {
       "id": "englishpod-dialogue-0256-014",
       "text": "Well, Mr. Parsons, I am flexible when it comes to salary.",
       "startSec": 54.43,
-      "endSec": 57.57
+      "endSec": 57.57,
+      "zh": "嗯，帕森斯先生，在薪资方面我可以灵活处理。"
     },
     {
       "id": "englishpod-dialogue-0256-015",
       "text": "The opportunity to work in Hong Kong with your company is the most important thing for me.",
       "startSec": 57.82,
-      "endSec": 62.04
+      "endSec": 62.04,
+      "zh": "对我来说，能在贵公司香港分部工作才是最重要的。"
     },
     {
       "id": "englishpod-dialogue-0256-016",
       "text": "Excellent.",
       "startSec": 62.24,
-      "endSec": 62.76
+      "endSec": 62.76,
+      "zh": "太好了。"
     },
     {
       "id": "englishpod-dialogue-0256-017",
       "text": "Well, what other questions do you have, Rebecca?",
       "startSec": 62.96,
-      "endSec": 64.98
+      "endSec": 64.98,
+      "zh": "那么，丽贝卡，您还有其他问题吗？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "面试技巧：薪酬与福利",
+  "contentZh": "EnglishPod.com\n好的，我相信您对这个职位有很多问题想问我。\n是的，蔡尔兹女士在电话里确实给我介绍了职位概况，但有些细节我想再确认一下。\n嗯，您尽管问，我会尽量补充细节。\n我能先问一下薪酬待遇吗？\n当然可以。\n这一点很重要，对吧？\n作为初级副编辑，我们提供的起薪是每年15万港币。\n这还不包括丰厚的住房津贴。\n我明白了。\n那还有其他奖金吗？\n嗯，除了全面的医疗保险，我们还有公司员工奖金计划，与读者人数挂钩。\n不过这些细节我们可以以后再详谈。\n嗯，帕森斯先生，在薪资方面我可以灵活处理。\n对我来说，能在贵公司香港分部工作才是最重要的。\n太好了。\n那么，丽贝卡，您还有其他问题吗？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "ef544314946f17dc114bd8f7571b9f9e8ab1e5fd1f8d5caea04d46528ca11a36",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,124 +14,152 @@
       "id": "englishpod-dialogue-0008-001",
       "text": "EnglishPod.com",
       "startSec": 1.46,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0008-002",
       "text": "Nick, how's it going?",
       "startSec": 9.76,
-      "endSec": 11.34
+      "endSec": 11.34,
+      "zh": "尼克，最近怎么样？"
     },
     {
       "id": "englishpod-dialogue-0008-003",
       "text": "Oh, hey!",
       "startSec": 11.76,
-      "endSec": 13.12
+      "endSec": 13.12,
+      "zh": "哦，嘿！"
     },
     {
       "id": "englishpod-dialogue-0008-004",
       "text": "What are you doing in this neighborhood?",
       "startSec": 13.8,
-      "endSec": 15.42
+      "endSec": 15.42,
+      "zh": "你在这附近做什么？"
     },
     {
       "id": "englishpod-dialogue-0008-005",
       "text": "Do you live around here?",
       "startSec": 15.78,
-      "endSec": 16.66
+      "endSec": 16.66,
+      "zh": "你住这附近吗？"
     },
     {
       "id": "englishpod-dialogue-0008-006",
       "text": "Actually, my office is right around the corner.",
       "startSec": 17.12,
-      "endSec": 19.16
+      "endSec": 19.16,
+      "zh": "其实，我的办公室就在拐角处。"
     },
     {
       "id": "englishpod-dialogue-0008-007",
       "text": "It was great to meet you last week at the conference.",
       "startSec": 19.66,
-      "endSec": 22.06
+      "endSec": 22.06,
+      "zh": "上周在会议上认识你真是太好了。"
     },
     {
       "id": "englishpod-dialogue-0008-008",
       "text": "I really enjoyed our conversation about foreign investment.",
       "startSec": 22.32,
-      "endSec": 24.56
+      "endSec": 24.56,
+      "zh": "我真的很喜欢我们关于外国投资的谈话。"
     },
     {
       "id": "englishpod-dialogue-0008-009",
       "text": "Yeah, yeah, it was really interesting.",
       "startSec": 25.16,
-      "endSec": 27.94
+      "endSec": 27.94,
+      "zh": "是啊，是啊，真的很有意思。"
     },
     {
       "id": "englishpod-dialogue-0008-010",
       "text": "You know, I'm in a bit of a hurry, but here's my card.",
       "startSec": 28.32,
-      "endSec": 30.7
+      "endSec": 30.7,
+      "zh": "这样吧，我有点赶时间，不过这是我的名片。"
     },
     {
       "id": "englishpod-dialogue-0008-011",
       "text": "We should definitely meet up again and continue our discussion.",
       "startSec": 31.1,
-      "endSec": 33.28
+      "endSec": 33.28,
+      "zh": "我们一定要再见面，继续我们的讨论。"
     },
     {
       "id": "englishpod-dialogue-0008-012",
       "text": "Sure, you still have my contact details, right?",
       "startSec": 34.0,
-      "endSec": 36.5
+      "endSec": 36.5,
+      "zh": "当然，你还有我的联系方式，对吧？"
     },
     {
       "id": "englishpod-dialogue-0008-013",
       "text": "You know what?",
       "startSec": 37.26,
-      "endSec": 38.5
+      "endSec": 38.5,
+      "zh": "这样吧，"
     },
     {
       "id": "englishpod-dialogue-0008-014",
       "text": "This is really embarrassing, but your name has just slipped my mind.",
       "startSec": 38.62,
-      "endSec": 42.24
+      "endSec": 42.24,
+      "zh": "这真的很尴尬，但我突然想不起你的名字了。"
     },
     {
       "id": "englishpod-dialogue-0008-015",
       "text": "Can you remind me?",
       "startSec": 42.46,
-      "endSec": 43.18
+      "endSec": 43.18,
+      "zh": "你能提醒我一下吗？"
     },
     {
       "id": "englishpod-dialogue-0008-016",
       "text": "Sure.",
       "startSec": 43.58,
-      "endSec": 44.0
+      "endSec": 44.0,
+      "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0008-017",
       "text": "My name is Anna Farris.",
       "startSec": 44.42,
-      "endSec": 45.58
+      "endSec": 45.58,
+      "zh": "我叫安娜·法里斯。"
     },
     {
       "id": "englishpod-dialogue-0008-018",
       "text": "Don't worry about it.",
       "startSec": 45.76,
-      "endSec": 46.61
+      "endSec": 46.61,
+      "zh": "别担心。"
     },
     {
       "id": "englishpod-dialogue-0008-019",
       "text": "It happens to me all the time.",
       "startSec": 46.61,
-      "endSec": 48.28
+      "endSec": 48.28,
+      "zh": "我经常这样。"
     },
     {
       "id": "englishpod-dialogue-0008-020",
       "text": "I'm terrible with names too.",
       "startSec": 48.54,
-      "endSec": 49.8
+      "endSec": 49.8,
+      "zh": "我也不擅长记名字。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "你叫什么名字来着？",
+  "contentZh": "EnglishPod.com\n尼克，最近怎么样？\n哦，嘿！\n你在这附近做什么？\n你住这附近吗？\n其实，我的办公室就在拐角处。\n上周在会议上认识你真是太好了。\n我真的很喜欢我们关于外国投资的谈话。\n是啊，是啊，真的很有意思。\n这样吧，我有点赶时间，不过这是我的名片。\n我们一定要再见面，继续我们的讨论。\n当然，你还有我的联系方式，对吧？\n这样吧，\n这真的很尴尬，但我突然想不起你的名字了。\n你能提醒我一下吗？\n当然。\n我叫安娜·法里斯。\n别担心。\n我经常这样。\n我也不擅长记名字。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "53d7ae53fa52da0adc7af83471912b5a161ac3f16e4cce734f4925a3406cd250",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,142 +14,173 @@
       "id": "englishpod-dialogue-0173-001",
       "text": "EnglishPod.com",
       "startSec": 1.4,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0173-002",
       "text": "Welcome, Mr. and Mrs. Carnwell.",
       "startSec": 5.72,
-      "endSec": 8.15
+      "endSec": 8.15,
+      "zh": "欢迎，卡恩韦尔先生和夫人。"
     },
     {
       "id": "englishpod-dialogue-0173-003",
       "text": "Please take a seat.",
       "startSec": 8.15,
-      "endSec": 9.06
+      "endSec": 9.06,
+      "zh": "请坐。"
     },
     {
       "id": "englishpod-dialogue-0173-004",
       "text": "Thank you.",
       "startSec": 9.2,
-      "endSec": 9.82
+      "endSec": 9.82,
+      "zh": "谢谢。"
     },
     {
       "id": "englishpod-dialogue-0173-005",
       "text": "So I understand that your family spending has skyrocketed and you want to start budgeting.",
       "startSec": 10.6,
-      "endSec": 15.04
+      "endSec": 15.04,
+      "zh": "我了解到你们家的开支猛增，你们想开始做预算。"
     },
     {
       "id": "englishpod-dialogue-0173-006",
       "text": "Yes, that's correct.",
       "startSec": 15.26,
-      "endSec": 16.44
+      "endSec": 16.44,
+      "zh": "是的，没错。"
     },
     {
       "id": "englishpod-dialogue-0173-007",
       "text": "Frankly speaking, our household income is relatively high and we have never had any money problems.",
       "startSec": 16.52,
-      "endSec": 21.8
+      "endSec": 21.8,
+      "zh": "坦白说，我们的家庭收入相对较高，从来没有过金钱问题。"
     },
     {
       "id": "englishpod-dialogue-0173-008",
       "text": "But I think this is the main reason as to why our spending has gone out of control.",
       "startSec": 22.14,
-      "endSec": 26.46
+      "endSec": 26.46,
+      "zh": "但我认为这正是我们开支失控的主要原因。"
     },
     {
       "id": "englishpod-dialogue-0173-009",
       "text": "We have two kids and with allowances paying their credit cards, ours, and not to mention our mortgage and car payments, With the recent economic downturn, my husband's business has suffered and now we need some advice as how we can prepare a family budget.",
       "startSec": 26.8,
-      "endSec": 40.39
+      "endSec": 40.39,
+      "zh": "我们有两个孩子，要付零花钱、他们的信用卡、我们的信用卡，更不用说房贷和车贷了。最近经济不景气，我丈夫的生意受到影响，现在我们需要一些建议，看看如何制定家庭预算。"
     },
     {
       "id": "englishpod-dialogue-0173-010",
       "text": "I see.",
       "startSec": 40.69,
-      "endSec": 41.29
+      "endSec": 41.29,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0173-011",
       "text": "Well, you have come to the right place.",
       "startSec": 41.73,
-      "endSec": 43.41
+      "endSec": 43.41,
+      "zh": "你们来对地方了。"
     },
     {
       "id": "englishpod-dialogue-0173-012",
       "text": "First, what we need to do is determine your cash flow.",
       "startSec": 43.93,
-      "endSec": 47.01
+      "endSec": 47.01,
+      "zh": "首先，我们需要做的是确定你们的现金流。"
     },
     {
       "id": "englishpod-dialogue-0173-013",
       "text": "Knowing how much money is coming in will help us allocate spending to different categories such as mortgage, education, groceries, etc.",
       "startSec": 47.45,
-      "endSec": 54.83
+      "endSec": 54.83,
+      "zh": "知道有多少钱进账，有助于我们把支出分配到不同类别，比如房贷、教育、食品杂货等。"
     },
     {
       "id": "englishpod-dialogue-0173-014",
       "text": "Yes, that makes sense.",
       "startSec": 55.21,
-      "endSec": 56.27
+      "endSec": 56.27,
+      "zh": "是的，有道理。"
     },
     {
       "id": "englishpod-dialogue-0173-015",
       "text": "Secondly, I need you to bring all of your receipts for the last two to three months.",
       "startSec": 56.61,
-      "endSec": 61.11
+      "endSec": 61.11,
+      "zh": "其次，我需要你们把过去两三个月的所有收据都带来。"
     },
     {
       "id": "englishpod-dialogue-0173-016",
       "text": "That way we can determine what your average expenditures are and see which category you're spending money on the most.",
       "startSec": 61.32,
-      "endSec": 67.54
+      "endSec": 67.54,
+      "zh": "这样我们就能确定你们的平均支出是多少，看看你们在哪个类别上花钱最多。"
     },
     {
       "id": "englishpod-dialogue-0173-017",
       "text": "Usually, your fixed costs are higher and we can't do much about that.",
       "startSec": 67.84,
-      "endSec": 71.68
+      "endSec": 71.68,
+      "zh": "通常，你们的固定成本较高，我们对此无能为力。"
     },
     {
       "id": "englishpod-dialogue-0173-018",
       "text": "But we can usually trim your variable costs such as entertainment or clothing.",
       "startSec": 71.86,
-      "endSec": 76.26
+      "endSec": 76.26,
+      "zh": "但我们通常可以削减你们的可变成本，比如娱乐或服装。"
     },
     {
       "id": "englishpod-dialogue-0173-019",
       "text": "Great!",
       "startSec": 76.7,
-      "endSec": 77.2
+      "endSec": 77.2,
+      "zh": "太好了！"
     },
     {
       "id": "englishpod-dialogue-0173-020",
       "text": "We will do that then.",
       "startSec": 77.42,
-      "endSec": 78.54
+      "endSec": 78.54,
+      "zh": "那我们就这么做。"
     },
     {
       "id": "englishpod-dialogue-0173-021",
       "text": "Now how about we treat you to a nice dinner?",
       "startSec": 78.96,
-      "endSec": 81.46
+      "endSec": 81.46,
+      "zh": "现在，我们请你们吃顿丰盛的晚餐怎么样？"
     },
     {
       "id": "englishpod-dialogue-0173-022",
       "text": "That's another thing.",
       "startSec": 81.9,
-      "endSec": 83.16
+      "endSec": 83.16,
+      "zh": "还有一件事。"
     },
     {
       "id": "englishpod-dialogue-0173-023",
       "text": "If you really want to stop spending so much money, throw away at least half of your credit cards.",
       "startSec": 83.32,
-      "endSec": 88.64
+      "endSec": 88.64,
+      "zh": "如果你们真的想少花这么多钱，就扔掉至少一半的信用卡。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "准备家庭预算",
+  "contentZh": "EnglishPod.com\n欢迎，卡恩韦尔先生和夫人。\n请坐。\n谢谢。\n我了解到你们家的开支猛增，你们想开始做预算。\n是的，没错。\n坦白说，我们的家庭收入相对较高，从来没有过金钱问题。\n但我认为这正是我们开支失控的主要原因。\n我们有两个孩子，要付零花钱、他们的信用卡、我们的信用卡，更不用说房贷和车贷了。最近经济不景气，我丈夫的生意受到影响，现在我们需要一些建议，看看如何制定家庭预算。\n我明白了。\n你们来对地方了。\n首先，我们需要做的是确定你们的现金流。\n知道有多少钱进账，有助于我们把支出分配到不同类别，比如房贷、教育、食品杂货等。\n是的，有道理。\n其次，我需要你们把过去两三个月的所有收据都带来。\n这样我们就能确定你们的平均支出是多少，看看你们在哪个类别上花钱最多。\n通常，你们的固定成本较高，我们对此无能为力。\n但我们通常可以削减你们的可变成本，比如娱乐或服装。\n太好了！\n那我们就这么做。\n现在，我们请你们吃顿丰盛的晚餐怎么样？\n还有一件事。\n如果你们真的想少花这么多钱，就扔掉至少一半的信用卡。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "f9b850828f9f43eea2b3cefe337e5e9b8e47435144c7094a3047b5e639de816d",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

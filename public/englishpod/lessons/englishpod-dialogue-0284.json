@@ -14,148 +14,180 @@
       "id": "englishpod-dialogue-0284-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0284-002",
       "text": "Welcome to Al's Garage.",
       "startSec": 8.7,
-      "endSec": 10.0
+      "endSec": 10.0,
+      "zh": "欢迎来到阿尔汽车修理厂。"
     },
     {
       "id": "englishpod-dialogue-0284-003",
       "text": "What seems to be the problem?",
       "startSec": 10.42,
-      "endSec": 11.72
+      "endSec": 11.72,
+      "zh": "车子有什么问题吗？"
     },
     {
       "id": "englishpod-dialogue-0284-004",
       "text": "No problem at all.",
       "startSec": 12.16,
-      "endSec": 13.24
+      "endSec": 13.24,
+      "zh": "完全没问题。"
     },
     {
       "id": "englishpod-dialogue-0284-005",
       "text": "I am taking a long road trip and I want to make sure my car is in good mechanical condition.",
       "startSec": 13.54,
-      "endSec": 18.72
+      "endSec": 18.72,
+      "zh": "我要跑一趟长途，想确保车子机械状况良好。"
     },
     {
       "id": "englishpod-dialogue-0284-006",
       "text": "Very wise decision.",
       "startSec": 19.0,
-      "endSec": 20.22
+      "endSec": 20.22,
+      "zh": "非常明智的决定。"
     },
     {
       "id": "englishpod-dialogue-0284-007",
       "text": "When was the last time you had a tune-up?",
       "startSec": 20.78,
-      "endSec": 22.72
+      "endSec": 22.72,
+      "zh": "你上次做全面保养（tune-up）是什么时候？"
     },
     {
       "id": "englishpod-dialogue-0284-008",
       "text": "Not that long ago.",
       "startSec": 23.34,
-      "endSec": 24.96
+      "endSec": 24.96,
+      "zh": "没多久以前。"
     },
     {
       "id": "englishpod-dialogue-0284-009",
       "text": "I think it was four months ago?",
       "startSec": 25.24,
-      "endSec": 27.0
+      "endSec": 27.0,
+      "zh": "我想是四个月前吧？"
     },
     {
       "id": "englishpod-dialogue-0284-010",
       "text": "We usually recommend that you bring your car in every 5,000 kilometers.",
       "startSec": 27.38,
-      "endSec": 31.14
+      "endSec": 31.14,
+      "zh": "我们通常建议每 5,000 公里就把车开来保养一次。"
     },
     {
       "id": "englishpod-dialogue-0284-011",
       "text": "Why?",
       "startSec": 31.66,
-      "endSec": 32.1
+      "endSec": 32.1,
+      "zh": "为什么？"
     },
     {
       "id": "englishpod-dialogue-0284-012",
       "text": "I mean...",
       "startSec": 32.64,
-      "endSec": 33.43
+      "endSec": 33.43,
+      "zh": "我是说……"
     },
     {
       "id": "englishpod-dialogue-0284-013",
       "text": "What exactly do you do to a car that you need to check it so often?",
       "startSec": 33.43,
-      "endSec": 36.84
+      "endSec": 36.84,
+      "zh": "你们到底对车子做什么，需要这么频繁地检查？"
     },
     {
       "id": "englishpod-dialogue-0284-014",
       "text": "First of all, we change the motor oil and oil filter.",
       "startSec": 37.38,
-      "endSec": 40.4
+      "endSec": 40.4,
+      "zh": "首先，我们会更换机油和机油滤清器。"
     },
     {
       "id": "englishpod-dialogue-0284-015",
       "text": "If you don't do this, it can cause your engine to wear faster.",
       "startSec": 40.82,
-      "endSec": 43.7
+      "endSec": 43.7,
+      "zh": "如果不这么做，会导致发动机磨损得更快。"
     },
     {
       "id": "englishpod-dialogue-0284-016",
       "text": "And that means you would probably have to change the pistons and intake valves.",
       "startSec": 44.1,
-      "endSec": 47.74
+      "endSec": 47.74,
+      "zh": "那就意味着你可能得更换活塞和进气阀。"
     },
     {
       "id": "englishpod-dialogue-0284-017",
       "text": "I see.",
       "startSec": 48.26,
-      "endSec": 49.14
+      "endSec": 49.14,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0284-018",
       "text": "What else?",
       "startSec": 49.6,
-      "endSec": 50.22
+      "endSec": 50.22,
+      "zh": "还有什么？"
     },
     {
       "id": "englishpod-dialogue-0284-019",
       "text": "We also check your spark plugs, fuel filter, and other oil levels such as hydraulic fluid.",
       "startSec": 50.74,
-      "endSec": 56.04
+      "endSec": 56.04,
+      "zh": "我们还会检查火花塞、燃油滤清器，以及其他油液，比如液压油。"
     },
     {
       "id": "englishpod-dialogue-0284-020",
       "text": "We also check the clutch and brakes to determine when you will need new ones.",
       "startSec": 56.32,
-      "endSec": 59.92
+      "endSec": 59.92,
+      "zh": "我们也会检查离合器和刹车，判断你什么时候需要换新的。"
     },
     {
       "id": "englishpod-dialogue-0284-021",
       "text": "Okay, well...",
       "startSec": 60.28,
-      "endSec": 61.795
+      "endSec": 61.795,
+      "zh": "好吧，嗯……"
     },
     {
       "id": "englishpod-dialogue-0284-022",
       "text": "When you put it that way, it doesn't seem like a waste of time and money.",
       "startSec": 61.795,
-      "endSec": 65.25
+      "endSec": 65.25,
+      "zh": "听你这么一说，这倒不像是浪费时间和金钱了。"
     },
     {
       "id": "englishpod-dialogue-0284-023",
       "text": "Trust me.",
       "startSec": 65.51,
-      "endSec": 66.21
+      "endSec": 66.21,
+      "zh": "相信我。"
     },
     {
       "id": "englishpod-dialogue-0284-024",
       "text": "Regular tune-ups will keep your car running smoothly and avoid breakdowns.",
       "startSec": 66.61,
-      "endSec": 70.45
+      "endSec": 70.45,
+      "zh": "定期做全面保养（tune-up）能让你的车保持顺畅运行，避免抛锚。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "汽车保养",
+  "contentZh": "EnglishPod.com。\n欢迎来到阿尔汽车修理厂。\n车子有什么问题吗？\n完全没问题。\n我要跑一趟长途，想确保车子机械状况良好。\n非常明智的决定。\n你上次做全面保养（tune-up）是什么时候？\n没多久以前。\n我想是四个月前吧？\n我们通常建议每 5,000 公里就把车开来保养一次。\n为什么？\n我是说……\n你们到底对车子做什么，需要这么频繁地检查？\n首先，我们会更换机油和机油滤清器。\n如果不这么做，会导致发动机磨损得更快。\n那就意味着你可能得更换活塞和进气阀。\n我明白了。\n还有什么？\n我们还会检查火花塞、燃油滤清器，以及其他油液，比如液压油。\n我们也会检查离合器和刹车，判断你什么时候需要换新的。\n好吧，嗯……\n听你这么一说，这倒不像是浪费时间和金钱了。\n相信我。\n定期做全面保养（tune-up）能让你的车保持顺畅运行，避免抛锚。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "aba2d10b721ee018b1b2d61612051844f9d9c6a8cb70209234c7fcda635524bb",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

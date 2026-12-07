@@ -14,142 +14,173 @@
       "id": "englishpod-dialogue-0160-001",
       "text": "EnglishPod.com.",
       "startSec": 1.48,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0160-002",
       "text": "Hey honey, how was your day?",
       "startSec": 8.6,
-      "endSec": 10.28
+      "endSec": 10.28,
+      "zh": "嘿，亲爱的，今天过得怎么样？"
     },
     {
       "id": "englishpod-dialogue-0160-003",
       "text": "It was alright.",
       "startSec": 10.8,
-      "endSec": 11.6
+      "endSec": 11.6,
+      "zh": "还行。"
     },
     {
       "id": "englishpod-dialogue-0160-004",
       "text": "I ran into Bill and we got to talking for a while.",
       "startSec": 11.82,
-      "endSec": 14.06
+      "endSec": 14.06,
+      "zh": "我碰见了比尔，我们聊了一会儿。"
     },
     {
       "id": "englishpod-dialogue-0160-005",
       "text": "He's in a bit of a jam.",
       "startSec": 14.26,
-      "endSec": 15.32
+      "endSec": 15.32,
+      "zh": "他遇到点麻烦。"
     },
     {
       "id": "englishpod-dialogue-0160-006",
       "text": "Why?",
       "startSec": 15.6,
-      "endSec": 16.0
+      "endSec": 16.0,
+      "zh": "为什么？"
     },
     {
       "id": "englishpod-dialogue-0160-007",
       "text": "What happened?",
       "startSec": 16.08,
-      "endSec": 16.66
+      "endSec": 16.66,
+      "zh": "发生什么事了？"
     },
     {
       "id": "englishpod-dialogue-0160-008",
       "text": "Well, his son had an accident.",
       "startSec": 17.22,
-      "endSec": 18.94
+      "endSec": 18.94,
+      "zh": "嗯，他儿子出了意外。"
     },
     {
       "id": "englishpod-dialogue-0160-009",
       "text": "Bill doesn't have health insurance.",
       "startSec": 19.14,
-      "endSec": 20.48
+      "endSec": 20.48,
+      "zh": "比尔没有医疗保险。"
     },
     {
       "id": "englishpod-dialogue-0160-010",
       "text": "This really got me thinking.",
       "startSec": 20.88,
-      "endSec": 22.16
+      "endSec": 22.16,
+      "zh": "这真的让我开始思考。"
     },
     {
       "id": "englishpod-dialogue-0160-011",
       "text": "And I wondered if we shouldn't look into a couple of different HMOs.",
       "startSec": 22.42,
-      "endSec": 25.86
+      "endSec": 25.86,
+      "zh": "我在想我们是不是该研究一下几种不同的健康维护组织（HMO）。"
     },
     {
       "id": "englishpod-dialogue-0160-012",
       "text": "Yeah, you're right.",
       "startSec": 26.02,
-      "endSec": 27.02
+      "endSec": 27.02,
+      "zh": "是啊，你说得对。"
     },
     {
       "id": "englishpod-dialogue-0160-013",
       "text": "We aren't getting any younger and our kids are getting older.",
       "startSec": 27.38,
-      "endSec": 29.84
+      "endSec": 29.84,
+      "zh": "我们不再年轻了，孩子们也越来越大。"
     },
     {
       "id": "englishpod-dialogue-0160-014",
       "text": "Exactly.",
       "startSec": 30.2,
-      "endSec": 30.8
+      "endSec": 30.8,
+      "zh": "没错。"
     },
     {
       "id": "englishpod-dialogue-0160-015",
       "text": "I searched on the web and found a couple of HMOs with low copays and good coverage.",
       "startSec": 31.18,
-      "endSec": 35.74
+      "endSec": 35.74,
+      "zh": "我在网上搜了搜，找到几个自付额低、保障范围又好的健康维护组织（HMO）。"
     },
     {
       "id": "englishpod-dialogue-0160-016",
       "text": "The deductibles are low too.",
       "startSec": 36.06,
-      "endSec": 37.46
+      "endSec": 37.46,
+      "zh": "免赔额也很低。"
     },
     {
       "id": "englishpod-dialogue-0160-017",
       "text": "Sounds good.",
       "startSec": 37.64,
-      "endSec": 38.34
+      "endSec": 38.34,
+      "zh": "听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0160-018",
       "text": "Although, do you think we can qualify for insurance?",
       "startSec": 38.72,
-      "endSec": 41.1
+      "endSec": 41.1,
+      "zh": "不过，你觉得我们能有资格投保吗？"
     },
     {
       "id": "englishpod-dialogue-0160-019",
       "text": "Those insurance companies are real pirates when it comes to money.",
       "startSec": 41.44,
-      "endSec": 44.42
+      "endSec": 44.42,
+      "zh": "那些保险公司一谈到钱简直就是海盗。"
     },
     {
       "id": "englishpod-dialogue-0160-020",
       "text": "Well, we don't have any pre-existing illnesses or conditions.",
       "startSec": 44.74,
-      "endSec": 48.3
+      "endSec": 48.3,
+      "zh": "嗯，我们没有任何既往疾病或状况。"
     },
     {
       "id": "englishpod-dialogue-0160-021",
       "text": "So we should be fine.",
       "startSec": 48.62,
-      "endSec": 49.62
+      "endSec": 49.62,
+      "zh": "所以我们应该没问题。"
     },
     {
       "id": "englishpod-dialogue-0160-022",
       "text": "I wish our company or country provided us with healthcare.",
       "startSec": 50.04,
-      "endSec": 52.7
+      "endSec": 52.7,
+      "zh": "真希望我们的公司或国家能给我们提供医疗保健。"
     },
     {
       "id": "englishpod-dialogue-0160-023",
       "text": "Not in a million years.",
       "startSec": 53.8,
-      "endSec": 56.22
+      "endSec": 56.22,
+      "zh": "永远不可能。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "医疗保险",
+  "contentZh": "EnglishPod.com。\n嘿，亲爱的，今天过得怎么样？\n还行。\n我碰见了比尔，我们聊了一会儿。\n他遇到点麻烦。\n为什么？\n发生什么事了？\n嗯，他儿子出了意外。\n比尔没有医疗保险。\n这真的让我开始思考。\n我在想我们是不是该研究一下几种不同的健康维护组织（HMO）。\n是啊，你说得对。\n我们不再年轻了，孩子们也越来越大。\n没错。\n我在网上搜了搜，找到几个自付额低、保障范围又好的健康维护组织（HMO）。\n免赔额也很低。\n听起来不错。\n不过，你觉得我们能有资格投保吗？\n那些保险公司一谈到钱简直就是海盗。\n嗯，我们没有任何既往疾病或状况。\n所以我们应该没问题。\n真希望我们的公司或国家能给我们提供医疗保健。\n永远不可能。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "b4f0012440809674d0f60400d4c02c9dd86a5763d236b936b57369cf833367b1",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

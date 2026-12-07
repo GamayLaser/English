@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0189-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0189-002",
       "text": "Yeah, I accidentally dropped my phone in the toilet.",
       "startSec": 4.04,
-      "endSec": 7.64
+      "endSec": 7.64,
+      "zh": "是的，我不小心把手机掉进马桶里了。"
     },
     {
       "id": "englishpod-dialogue-0189-003",
       "text": "I see.",
       "startSec": 8.14,
-      "endSec": 8.98
+      "endSec": 8.98,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0189-004",
       "text": "Well, you've come to the right place.",
       "startSec": 9.52,
-      "endSec": 11.38
+      "endSec": 11.38,
+      "zh": "那你来对地方了。"
     },
     {
       "id": "englishpod-dialogue-0189-005",
       "text": "We have over 100 models of more than 20 leading mobile phone manufacturers.",
       "startSec": 11.76,
-      "endSec": 15.92
+      "endSec": 15.92,
+      "zh": "我们有20多家主流手机厂商的100多款机型。"
     },
     {
       "id": "englishpod-dialogue-0189-006",
       "text": "Sounds good.",
       "startSec": 16.6,
-      "endSec": 17.36
+      "endSec": 17.36,
+      "zh": "听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0189-007",
       "text": "I don't want it to be too expensive.",
       "startSec": 17.64,
-      "endSec": 19.28
+      "endSec": 19.28,
+      "zh": "我不想买太贵的。"
     },
     {
       "id": "englishpod-dialogue-0189-008",
       "text": "Maybe something mid-range.",
       "startSec": 19.44,
-      "endSec": 20.82
+      "endSec": 20.82,
+      "zh": "也许中档的就行。"
     },
     {
       "id": "englishpod-dialogue-0189-009",
       "text": "We have this new HTC smartphone.",
       "startSec": 21.28,
-      "endSec": 23.86
+      "endSec": 23.86,
+      "zh": "我们有这款新的HTC智能手机。"
     },
     {
       "id": "englishpod-dialogue-0189-010",
       "text": "It comes with the Android OS so you can download applications.",
       "startSec": 24.52,
-      "endSec": 27.78
+      "endSec": 27.78,
+      "zh": "它搭载安卓系统，所以你可以下载各种应用。"
     },
     {
       "id": "englishpod-dialogue-0189-011",
       "text": "It also has a built-in camera, MP3 player, and touchscreen.",
       "startSec": 28.22,
-      "endSec": 31.96
+      "endSec": 31.96,
+      "zh": "它还内置摄像头、MP3播放器和触摸屏。"
     },
     {
       "id": "englishpod-dialogue-0189-012",
       "text": "It works on the 3G network, so you have fast access to the internet wherever you are.",
       "startSec": 32.58,
-      "endSec": 36.82
+      "endSec": 36.82,
+      "zh": "它支持3G网络，所以无论你在哪里都能快速上网。"
     },
     {
       "id": "englishpod-dialogue-0189-013",
       "text": "What about Wi-Fi?",
       "startSec": 36.98,
-      "endSec": 38.24
+      "endSec": 38.24,
+      "zh": "那Wi-Fi呢？"
     },
     {
       "id": "englishpod-dialogue-0189-014",
       "text": "Of course!",
       "startSec": 38.46,
-      "endSec": 38.98
+      "endSec": 38.98,
+      "zh": "当然支持！"
     },
     {
       "id": "englishpod-dialogue-0189-015",
       "text": "You can access the internet from any hotspot, as well as from home.",
       "startSec": 39.36,
-      "endSec": 42.88
+      "endSec": 42.88,
+      "zh": "你可以在任何热点上网，也可以在家里上网。"
     },
     {
       "id": "englishpod-dialogue-0189-016",
       "text": "One last thing.",
       "startSec": 43.18,
-      "endSec": 44.06
+      "endSec": 44.06,
+      "zh": "还有最后一件事。"
     },
     {
       "id": "englishpod-dialogue-0189-017",
       "text": "Is it waterproof?",
       "startSec": 44.3,
-      "endSec": 45.1
+      "endSec": 45.1,
+      "zh": "它防水吗？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "买手机",
+  "contentZh": "EnglishPod.com。\n是的，我不小心把手机掉进马桶里了。\n我明白了。\n那你来对地方了。\n我们有20多家主流手机厂商的100多款机型。\n听起来不错。\n我不想买太贵的。\n也许中档的就行。\n我们有这款新的HTC智能手机。\n它搭载安卓系统，所以你可以下载各种应用。\n它还内置摄像头、MP3播放器和触摸屏。\n它支持3G网络，所以无论你在哪里都能快速上网。\n那Wi-Fi呢？\n当然支持！\n你可以在任何热点上网，也可以在家里上网。\n还有最后一件事。\n它防水吗？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "a24c5834ff77727caf1c305c9aef48bc7c9e771c92fbc1d4fedeea736148651e",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

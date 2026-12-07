@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0175-001",
       "text": "EnglishPod.com",
       "startSec": 1.34,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0175-002",
       "text": "Did you read this?",
       "startSec": 6.89,
-      "endSec": 9.61
+      "endSec": 9.61,
+      "zh": "你读了这个吗？"
     },
     {
       "id": "englishpod-dialogue-0175-003",
       "text": "It says that the number one New Year resolution people make is to spend more time with friends and family.",
       "startSec": 10.11,
-      "endSec": 16.27
+      "endSec": 16.27,
+      "zh": "上面说人们最常立的新年决心是多花时间陪朋友和家人。"
     },
     {
       "id": "englishpod-dialogue-0175-004",
       "text": "Why would that be funny?",
       "startSec": 16.43,
-      "endSec": 17.55
+      "endSec": 17.55,
+      "zh": "这有什么好笑的？"
     },
     {
       "id": "englishpod-dialogue-0175-005",
       "text": "Well, think about it.",
       "startSec": 17.85,
-      "endSec": 18.95
+      "endSec": 18.95,
+      "zh": "你想想看。"
     },
     {
       "id": "englishpod-dialogue-0175-006",
       "text": "We're a society that is always on the go.",
       "startSec": 19.17,
-      "endSec": 21.61
+      "endSec": 21.61,
+      "zh": "我们是一个总在忙碌的社会。"
     },
     {
       "id": "englishpod-dialogue-0175-007",
       "text": "Not because we have to, but because we want to.",
       "startSec": 21.85,
-      "endSec": 24.33
+      "endSec": 24.33,
+      "zh": "不是因为我们不得不这样，而是因为我们想这样。"
     },
     {
       "id": "englishpod-dialogue-0175-008",
       "text": "Why?",
       "startSec": 24.47,
-      "endSec": 24.91
+      "endSec": 24.91,
+      "zh": "为什么？"
     },
     {
       "id": "englishpod-dialogue-0175-009",
       "text": "We work hard and spend less time at home because we're trying to provide for our family with goods and services that are usually unnecessary.",
       "startSec": 25.39,
-      "endSec": 32.75
+      "endSec": 32.75,
+      "zh": "我们努力工作，在家时间更少，因为我们想给家人提供通常并不必要的商品和服务。"
     },
     {
       "id": "englishpod-dialogue-0175-010",
       "text": "I don't agree, but anyways, I think you should start thinking of a New Year's resolution yourself.",
       "startSec": 33.18,
-      "endSec": 37.72
+      "endSec": 37.72,
+      "zh": "我不同意，不过算了，我觉得你应该开始想想自己的新年决心了。"
     },
     {
       "id": "englishpod-dialogue-0175-011",
       "text": "What's the point?",
       "startSec": 37.98,
-      "endSec": 38.88
+      "endSec": 38.88,
+      "zh": "有什么意义呢？"
     },
     {
       "id": "englishpod-dialogue-0175-012",
       "text": "We always make New Year's resolutions, and by February, we will have forgotten about them.",
       "startSec": 39.22,
-      "endSec": 43.9
+      "endSec": 43.9,
+      "zh": "我们总是立新年决心，到了二月就全忘了。"
     },
     {
       "id": "englishpod-dialogue-0175-013",
       "text": "It's pointless.",
       "startSec": 44.0,
-      "endSec": 44.54
+      "endSec": 44.54,
+      "zh": "没意义。"
     },
     {
       "id": "englishpod-dialogue-0175-014",
       "text": "Well maybe then you should resolve to stick into your goals and objectives.",
       "startSec": 45.1,
-      "endSec": 48.06
+      "endSec": 48.06,
+      "zh": "那也许你应该下决心坚持自己的目标和计划。"
     },
     {
       "id": "englishpod-dialogue-0175-015",
       "text": "What about you?",
       "startSec": 48.54,
-      "endSec": 49.48
+      "endSec": 49.48,
+      "zh": "你呢？"
     },
     {
       "id": "englishpod-dialogue-0175-016",
       "text": "Your gym bag is gathering dust, and you still have brand new running shoes that are yet to be jogged in.",
       "startSec": 49.9,
-      "endSec": 55.14
+      "endSec": 55.14,
+      "zh": "你的健身包在积灰，还有全新的跑鞋还没穿过。"
     },
     {
       "id": "englishpod-dialogue-0175-017",
       "text": "Well, I would go if you kept your promise of going to the gym with me every day.",
       "startSec": 55.44,
-      "endSec": 59.08
+      "endSec": 59.08,
+      "zh": "如果你遵守每天和我一起去健身房的承诺，我就会去。"
     },
     {
       "id": "englishpod-dialogue-0175-018",
       "text": "Yeah, yeah, whatever.",
       "startSec": 59.3,
-      "endSec": 60.62
+      "endSec": 60.62,
+      "zh": "是是是，随便吧。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "新年决心",
+  "contentZh": "EnglishPod.com\n你读了这个吗？\n上面说人们最常立的新年决心是多花时间陪朋友和家人。\n这有什么好笑的？\n你想想看。\n我们是一个总在忙碌的社会。\n不是因为我们不得不这样，而是因为我们想这样。\n为什么？\n我们努力工作，在家时间更少，因为我们想给家人提供通常并不必要的商品和服务。\n我不同意，不过算了，我觉得你应该开始想想自己的新年决心了。\n有什么意义呢？\n我们总是立新年决心，到了二月就全忘了。\n没意义。\n那也许你应该下决心坚持自己的目标和计划。\n你呢？\n你的健身包在积灰，还有全新的跑鞋还没穿过。\n如果你遵守每天和我一起去健身房的承诺，我就会去。\n是是是，随便吧。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "94a01daddbb848e9380776ab971812ae883bebe3cb3f34844e5550fb2d2eca7c",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0093-001",
       "text": "It's a beautiful day here in New Zealand at the Men's Volleyball World Championship.",
       "startSec": 9.0,
-      "endSec": 12.94
+      "endSec": 12.94,
+      "zh": "今天在新西兰举行的男子排球世界锦标赛上，天气真好。"
     },
     {
       "id": "englishpod-dialogue-0093-002",
       "text": "My name is Rick Fields and I'm joined by the man with the plan, Bob Copeland.",
       "startSec": 13.22,
-      "endSec": 16.36
+      "endSec": 16.36,
+      "zh": "我是里克·菲尔兹，和我一起的是足智多谋的鲍勃·科普兰。"
     },
     {
       "id": "englishpod-dialogue-0093-003",
       "text": "Thank you, Rick.",
       "startSec": 16.6,
-      "endSec": 17.4
+      "endSec": 17.4,
+      "zh": "谢谢你，里克。"
     },
     {
       "id": "englishpod-dialogue-0093-004",
       "text": "We've got a very exciting encounter ahead of us today as two powerhouse teams, Brazil and China, face off against each other and try to qualify for the next round.",
       "startSec": 17.54,
-      "endSec": 26.42
+      "endSec": 26.42,
+      "zh": "今天我们有一场非常激动人心的对决，两支强队巴西和中国将正面交锋，争取晋级下一轮。"
     },
     {
       "id": "englishpod-dialogue-0093-005",
       "text": "Without a doubt, both teams are in top shape and this will prove to be a competitive match.",
       "startSec": 26.78,
-      "endSec": 32.06
+      "endSec": 32.06,
+      "zh": "毫无疑问，两支球队都处于最佳状态，这将是一场竞争激烈的比赛。"
     },
     {
       "id": "englishpod-dialogue-0093-006",
       "text": "The ref signals the start of the game and here we go!",
       "startSec": 33.14,
-      "endSec": 35.36
+      "endSec": 35.36,
+      "zh": "裁判示意比赛开始，我们开始了！"
     },
     {
       "id": "englishpod-dialogue-0093-007",
       "text": "Ribert who serves and China quickly receives the ball.",
       "startSec": 36.14,
-      "endSec": 38.92
+      "endSec": 38.92,
+      "zh": "里贝特发球，中国队迅速接球。"
     },
     {
       "id": "englishpod-dialogue-0093-008",
       "text": "Chun bumps it to the center and a very nice set by Chun.",
       "startSec": 39.3,
-      "endSec": 42.84
+      "endSec": 42.84,
+      "zh": "春把球垫到中路，春的传球非常漂亮。"
     },
     {
       "id": "englishpod-dialogue-0093-009",
       "text": "Xu spikes it.",
       "startSec": 43.24,
-      "endSec": 44.34
+      "endSec": 44.34,
+      "zh": "徐扣球。"
     },
     {
       "id": "englishpod-dialogue-0093-010",
       "text": "Wow what a great hit.",
       "startSec": 44.58,
-      "endSec": 45.8
+      "endSec": 45.8,
+      "zh": "哇，打得太棒了。"
     },
     {
       "id": "englishpod-dialogue-0093-011",
       "text": "The Brazilian blockers anticipated the play and tried to block him but he managed to get the ball in.",
       "startSec": 46.2,
-      "endSec": 51.28
+      "endSec": 51.28,
+      "zh": "巴西的拦网手预判到了这个球，试图拦住他，但他还是把球打进了界内。"
     },
     {
       "id": "englishpod-dialogue-0093-012",
       "text": "Great play.",
       "startSec": 51.5,
-      "endSec": 52.5
+      "endSec": 52.5,
+      "zh": "好球。"
     },
     {
       "id": "englishpod-dialogue-0093-013",
       "text": "It's China's service now.",
       "startSec": 52.98,
-      "endSec": 54.38
+      "endSec": 54.38,
+      "zh": "现在是中国队发球。"
     },
     {
       "id": "englishpod-dialogue-0093-014",
       "text": "What a superb jump serve by Li.",
       "startSec": 55.46,
-      "endSec": 57.5
+      "endSec": 57.5,
+      "zh": "李的跳发球太棒了。"
     },
     {
       "id": "englishpod-dialogue-0093-015",
       "text": "Oh oh and we have a let's serve.",
       "startSec": 57.8,
-      "endSec": 60.0
+      "endSec": 60.0,
+      "zh": "哦哦，我们有一个擦网球。"
     },
     {
       "id": "englishpod-dialogue-0093-016",
       "text": "The ball was coming in fast and almost made it over the net.",
       "startSec": 60.2,
-      "endSec": 62.54
+      "endSec": 62.54,
+      "zh": "球来得很快，差点就过网了。"
     },
     {
       "id": "englishpod-dialogue-0093-017",
       "text": "Brazil calls for a time out and we'll be right back after a short commercial break.",
       "startSec": 62.98,
-      "endSec": 67.02
+      "endSec": 67.02,
+      "zh": "巴西队请求暂停，我们稍作休息后马上回来。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "排球",
+  "contentZh": "今天在新西兰举行的男子排球世界锦标赛上，天气真好。\n我是里克·菲尔兹，和我一起的是足智多谋的鲍勃·科普兰。\n谢谢你，里克。\n今天我们有一场非常激动人心的对决，两支强队巴西和中国将正面交锋，争取晋级下一轮。\n毫无疑问，两支球队都处于最佳状态，这将是一场竞争激烈的比赛。\n裁判示意比赛开始，我们开始了！\n里贝特发球，中国队迅速接球。\n春把球垫到中路，春的传球非常漂亮。\n徐扣球。\n哇，打得太棒了。\n巴西的拦网手预判到了这个球，试图拦住他，但他还是把球打进了界内。\n好球。\n现在是中国队发球。\n李的跳发球太棒了。\n哦哦，我们有一个擦网球。\n球来得很快，差点就过网了。\n巴西队请求暂停，我们稍作休息后马上回来。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "ec945e54d80feadafae48fad541d396c8ae777df1125ee022bd20b6f3ceb9a3f",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0259-001",
       "text": "EnglishPod.com Could",
       "startSec": 0.7,
-      "endSec": 3.48
+      "endSec": 3.48,
+      "zh": "EnglishPod.com，能"
     },
     {
       "id": "englishpod-dialogue-0259-002",
       "text": "you tell me a little about the organization?",
       "startSec": 5.47,
-      "endSec": 7.37
+      "endSec": 7.37,
+      "zh": "您能给我介绍一下这个机构吗？"
     },
     {
       "id": "englishpod-dialogue-0259-003",
       "text": "For example, how big is your office here?",
       "startSec": 7.79,
-      "endSec": 10.15
+      "endSec": 10.15,
+      "zh": "比如，你们这里的办公室有多大？"
     },
     {
       "id": "englishpod-dialogue-0259-004",
       "text": "Well, in total we have around 150 employees based in Hong Kong, with another 400 in our head office in Beijing.",
       "startSec": 10.65,
-      "endSec": 18.05
+      "endSec": 18.05,
+      "zh": "嗯，我们在香港总共有大约150名员工，北京总部还有400名。"
     },
     {
       "id": "englishpod-dialogue-0259-005",
       "text": "The news desk staff in Hong Kong has around 80 staff.",
       "startSec": 18.63,
-      "endSec": 22.65
+      "endSec": 22.65,
+      "zh": "香港的新闻编辑部大约有80名员工。"
     },
     {
       "id": "englishpod-dialogue-0259-006",
       "text": "You see.",
       "startSec": 22.99,
-      "endSec": 23.47
+      "endSec": 23.47,
+      "zh": "原来如此。"
     },
     {
       "id": "englishpod-dialogue-0259-007",
       "text": "And how about the working hours?",
       "startSec": 23.83,
-      "endSec": 25.75
+      "endSec": 25.75,
+      "zh": "那工作时间呢？"
     },
     {
       "id": "englishpod-dialogue-0259-008",
       "text": "Well, as you know Rebecca, in journalism work hours are not exactly 9 to 5.",
       "startSec": 26.44,
-      "endSec": 31.64
+      "endSec": 31.64,
+      "zh": "嗯，丽贝卡，你也知道，新闻行业的工作时间不完全是朝九晚五。"
     },
     {
       "id": "englishpod-dialogue-0259-009",
       "text": "You could be on call at any time, but we do have to work very unsociable hours at times.",
       "startSec": 31.93,
-      "endSec": 37.71
+      "endSec": 37.71,
+      "zh": "你可能随时待命，但有时候我们确实得在很不合常规的时间工作。"
     },
     {
       "id": "englishpod-dialogue-0259-010",
       "text": "Well, I'm used to that, Mr. Parsons, so that's not really a shock for me.",
       "startSec": 37.89,
-      "endSec": 41.35
+      "endSec": 41.35,
+      "zh": "嗯，帕森斯先生，我已经习惯了，所以这对我来说并不意外。"
     },
     {
       "id": "englishpod-dialogue-0259-011",
       "text": "Good, as long as you understand that.",
       "startSec": 41.75,
-      "endSec": 43.65
+      "endSec": 43.65,
+      "zh": "好，只要你能理解这一点。"
     },
     {
       "id": "englishpod-dialogue-0259-012",
       "text": "And when do you need to fill the vacancy, Mr. Parsons?",
       "startSec": 43.93,
-      "endSec": 46.61
+      "endSec": 46.61,
+      "zh": "那您什么时候需要填补这个空缺呢，帕森斯先生？"
     },
     {
       "id": "englishpod-dialogue-0259-013",
       "text": "Yesterday, but no.",
       "startSec": 47.03,
-      "endSec": 48.75
+      "endSec": 48.75,
+      "zh": "昨天，不过不是。"
     },
     {
       "id": "englishpod-dialogue-0259-014",
       "text": "We are hoping to start from the beginning of next month.",
       "startSec": 49.11,
-      "endSec": 51.75
+      "endSec": 51.75,
+      "zh": "我们希望下个月初就能开始。"
     },
     {
       "id": "englishpod-dialogue-0259-015",
       "text": "That sounds ideal.",
       "startSec": 51.95,
-      "endSec": 52.99
+      "endSec": 52.99,
+      "zh": "听起来很理想。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "面试提问技巧",
+  "contentZh": "EnglishPod.com，能\n您能给我介绍一下这个机构吗？\n比如，你们这里的办公室有多大？\n嗯，我们在香港总共有大约150名员工，北京总部还有400名。\n香港的新闻编辑部大约有80名员工。\n原来如此。\n那工作时间呢？\n嗯，丽贝卡，你也知道，新闻行业的工作时间不完全是朝九晚五。\n你可能随时待命，但有时候我们确实得在很不合常规的时间工作。\n嗯，帕森斯先生，我已经习惯了，所以这对我来说并不意外。\n好，只要你能理解这一点。\n那您什么时候需要填补这个空缺呢，帕森斯先生？\n昨天，不过不是。\n我们希望下个月初就能开始。\n听起来很理想。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "1f980b114ff9c44be2bf202be79ad51e90544dc41b2a4b8b20d005a306fecde4",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

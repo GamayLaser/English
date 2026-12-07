@@ -14,124 +14,152 @@
       "id": "englishpod-dialogue-0319-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0319-002",
       "text": "Oh dear miss, you are soaked.",
       "startSec": 7.64,
-      "endSec": 10.6
+      "endSec": 10.6,
+      "zh": "哎呀，小姐，您全身都湿透了。"
     },
     {
       "id": "englishpod-dialogue-0319-003",
       "text": "Wow, it's really raining heavily outside.",
       "startSec": 11.18,
-      "endSec": 13.2
+      "endSec": 13.2,
+      "zh": "哇，外面雨下得真大。"
     },
     {
       "id": "englishpod-dialogue-0319-004",
       "text": "Yes, it sure is.",
       "startSec": 13.44,
-      "endSec": 14.92
+      "endSec": 14.92,
+      "zh": "是啊，确实很大。"
     },
     {
       "id": "englishpod-dialogue-0319-005",
       "text": "I had to run here from work.",
       "startSec": 15.34,
-      "endSec": 17.0
+      "endSec": 17.0,
+      "zh": "我不得不从公司跑过来。"
     },
     {
       "id": "englishpod-dialogue-0319-006",
       "text": "I need to rush as I'm on my lunch break.",
       "startSec": 17.36,
-      "endSec": 19.38
+      "endSec": 19.38,
+      "zh": "我得抓紧时间，因为现在是午休时间。"
     },
     {
       "id": "englishpod-dialogue-0319-007",
       "text": "Well, please, why don't you go ahead of me in line?",
       "startSec": 19.9,
-      "endSec": 22.36
+      "endSec": 22.36,
+      "zh": "这样吧，您排我前面吧。"
     },
     {
       "id": "englishpod-dialogue-0319-008",
       "text": "I'm in no hurry.",
       "startSec": 22.72,
-      "endSec": 23.54
+      "endSec": 23.54,
+      "zh": "我不赶时间。"
     },
     {
       "id": "englishpod-dialogue-0319-009",
       "text": "Oh that's so nice of you.",
       "startSec": 23.68,
-      "endSec": 25.22
+      "endSec": 25.22,
+      "zh": "哦，您真是太好了。"
     },
     {
       "id": "englishpod-dialogue-0319-010",
       "text": "Thank you very much.",
       "startSec": 25.28,
-      "endSec": 26.53
+      "endSec": 26.53,
+      "zh": "非常感谢。"
     },
     {
       "id": "englishpod-dialogue-0319-011",
       "text": "My pleasure miss.",
       "startSec": 26.53,
-      "endSec": 27.52
+      "endSec": 27.52,
+      "zh": "不客气，小姐。"
     },
     {
       "id": "englishpod-dialogue-0319-012",
       "text": "Actually, could you recommend what to eat here?",
       "startSec": 27.62,
-      "endSec": 30.13
+      "endSec": 30.13,
+      "zh": "其实，您能推荐一下这里有什么好吃的吗？"
     },
     {
       "id": "englishpod-dialogue-0319-013",
       "text": "I've never been here before.",
       "startSec": 30.13,
-      "endSec": 31.48
+      "endSec": 31.48,
+      "zh": "我以前从没来过这里。"
     },
     {
       "id": "englishpod-dialogue-0319-014",
       "text": "Sure.",
       "startSec": 31.72,
-      "endSec": 32.3
+      "endSec": 32.3,
+      "zh": "当然可以。"
     },
     {
       "id": "englishpod-dialogue-0319-015",
       "text": "Well, the avocado sandwich is delicious and it's the healthiest thing on the menu.",
       "startSec": 32.7,
-      "endSec": 37.06
+      "endSec": 37.06,
+      "zh": "牛油果三明治很好吃，而且是菜单上最健康的。"
     },
     {
       "id": "englishpod-dialogue-0319-016",
       "text": "Personally, I think the beef salad is the tastiest choice.",
       "startSec": 37.46,
-      "endSec": 40.66
+      "endSec": 40.66,
+      "zh": "我个人觉得牛肉沙拉是最好吃的。"
     },
     {
       "id": "englishpod-dialogue-0319-017",
       "text": "I usually get that.",
       "startSec": 40.78,
-      "endSec": 41.82
+      "endSec": 41.82,
+      "zh": "我通常点那个。"
     },
     {
       "id": "englishpod-dialogue-0319-018",
       "text": "Also, the milkshakes are the best milkshakes in town.",
       "startSec": 42.34,
-      "endSec": 45.52
+      "endSec": 45.52,
+      "zh": "还有，这里的奶昔是城里最好喝的。"
     },
     {
       "id": "englishpod-dialogue-0319-019",
       "text": "Well, thanks for the suggestions.",
       "startSec": 45.74,
-      "endSec": 47.34
+      "endSec": 47.34,
+      "zh": "谢谢你的建议。"
     },
     {
       "id": "englishpod-dialogue-0319-020",
       "text": "Yeah, don't mention it.",
       "startSec": 47.56,
-      "endSec": 48.5
+      "endSec": 48.5,
+      "zh": "不客气。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "日常寒暄 5 - 简短交谈",
+  "contentZh": "EnglishPod.com\n哎呀，小姐，您全身都湿透了。\n哇，外面雨下得真大。\n是啊，确实很大。\n我不得不从公司跑过来。\n我得抓紧时间，因为现在是午休时间。\n这样吧，您排我前面吧。\n我不赶时间。\n哦，您真是太好了。\n非常感谢。\n不客气，小姐。\n其实，您能推荐一下这里有什么好吃的吗？\n我以前从没来过这里。\n当然可以。\n牛油果三明治很好吃，而且是菜单上最健康的。\n我个人觉得牛肉沙拉是最好吃的。\n我通常点那个。\n还有，这里的奶昔是城里最好喝的。\n谢谢你的建议。\n不客气。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "c7ae6682462d41bc205a7b145241a12ca0233fb812ed45bab866d21dd0fc57e1",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

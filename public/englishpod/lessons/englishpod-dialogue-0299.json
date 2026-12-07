@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0299-001",
       "text": "EnglishPod.com Hi,",
       "startSec": 0.7,
-      "endSec": 3.26
+      "endSec": 3.26,
+      "zh": "EnglishPod.com 你好，"
     },
     {
       "id": "englishpod-dialogue-0299-002",
       "text": "I would like to return this TV.",
       "startSec": 7.54,
-      "endSec": 9.3
+      "endSec": 9.3,
+      "zh": "我想退这台电视。"
     },
     {
       "id": "englishpod-dialogue-0299-003",
       "text": "Sure, do you have a receipt?",
       "startSec": 9.96,
-      "endSec": 11.68
+      "endSec": 11.68,
+      "zh": "好的，您有收据吗？"
     },
     {
       "id": "englishpod-dialogue-0299-004",
       "text": "Yeah, here you go.",
       "startSec": 12.04,
-      "endSec": 13.18
+      "endSec": 13.18,
+      "zh": "有，给你。"
     },
     {
       "id": "englishpod-dialogue-0299-005",
       "text": "Actually, I also want to return this keyboard.",
       "startSec": 14.2,
-      "endSec": 17.14
+      "endSec": 17.14,
+      "zh": "其实，我还想退这个键盘。"
     },
     {
       "id": "englishpod-dialogue-0299-006",
       "text": "Okay.",
       "startSec": 17.78,
-      "endSec": 18.24
+      "endSec": 18.24,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0299-007",
       "text": "May I ask what the reason for returning these products is?",
       "startSec": 18.68,
-      "endSec": 22.1
+      "endSec": 22.1,
+      "zh": "请问您退这些产品的原因是什么？"
     },
     {
       "id": "englishpod-dialogue-0299-008",
       "text": "The TV flickers a lot when I am watching a movie, and at times the image is not very clear.",
       "startSec": 22.58,
-      "endSec": 28.54
+      "endSec": 28.54,
+      "zh": "这台电视看电影时经常闪烁，有时画面不太清晰。"
     },
     {
       "id": "englishpod-dialogue-0299-009",
       "text": "I see.",
       "startSec": 28.9,
-      "endSec": 29.56
+      "endSec": 29.56,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0299-010",
       "text": "And what about the keyboard?",
       "startSec": 29.78,
-      "endSec": 31.3
+      "endSec": 31.3,
+      "zh": "那键盘呢？"
     },
     {
       "id": "englishpod-dialogue-0299-011",
       "text": "I spilled some coffee on it and now it won't work.",
       "startSec": 31.54,
-      "endSec": 36.06
+      "endSec": 36.06,
+      "zh": "我不小心把咖啡洒在上面了，现在不能用了。"
     },
     {
       "id": "englishpod-dialogue-0299-012",
       "text": "I'm sorry ma'am, but we can only exchange or refund defective products.",
       "startSec": 36.42,
-      "endSec": 40.82
+      "endSec": 40.82,
+      "zh": "抱歉，女士，我们只能对有缺陷的产品进行换货或退款。"
     },
     {
       "id": "englishpod-dialogue-0299-013",
       "text": "We cannot take responsibility for misuse or damages.",
       "startSec": 41.0,
-      "endSec": 44.26
+      "endSec": 44.26,
+      "zh": "对于使用不当或损坏，我们无法承担责任。"
     },
     {
       "id": "englishpod-dialogue-0299-014",
       "text": "Fine.",
       "startSec": 44.66,
-      "endSec": 45.16
+      "endSec": 45.16,
+      "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0299-015",
       "text": "I don't know why they make these things so delicate anyways.",
       "startSec": 45.68,
-      "endSec": 48.74
+      "endSec": 48.74,
+      "zh": "真不知道他们为什么把这些东西做得这么娇贵。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "退货",
+  "contentZh": "EnglishPod.com 你好，\n我想退这台电视。\n好的，您有收据吗？\n有，给你。\n其实，我还想退这个键盘。\n好的。\n请问您退这些产品的原因是什么？\n这台电视看电影时经常闪烁，有时画面不太清晰。\n我明白了。\n那键盘呢？\n我不小心把咖啡洒在上面了，现在不能用了。\n抱歉，女士，我们只能对有缺陷的产品进行换货或退款。\n对于使用不当或损坏，我们无法承担责任。\n好吧。\n真不知道他们为什么把这些东西做得这么娇贵。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "8b3932aaaa3d3aa7f455204a37f178a58a7dad11a0b0bc1c3d1d95237ad3fbf8",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

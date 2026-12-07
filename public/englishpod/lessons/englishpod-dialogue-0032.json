@@ -14,178 +14,215 @@
       "id": "englishpod-dialogue-0032-001",
       "text": "Next,",
       "startSec": 1.16,
-      "endSec": 1.98
+      "endSec": 1.98,
+      "zh": "下一位。"
     },
     {
       "id": "englishpod-dialogue-0032-002",
       "text": "please.",
       "startSec": 9.34,
-      "endSec": 9.88
+      "endSec": 9.88,
+      "zh": "请。"
     },
     {
       "id": "englishpod-dialogue-0032-003",
       "text": "May I help you, sir?",
       "startSec": 10.14,
-      "endSec": 10.94
+      "endSec": 10.94,
+      "zh": "先生，需要帮忙吗？"
     },
     {
       "id": "englishpod-dialogue-0032-004",
       "text": "Hello, yes.",
       "startSec": 11.98,
-      "endSec": 13.26
+      "endSec": 13.26,
+      "zh": "你好，是的。"
     },
     {
       "id": "englishpod-dialogue-0032-005",
       "text": "I'd like to open a bank account.",
       "startSec": 13.26,
-      "endSec": 15.18
+      "endSec": 15.18,
+      "zh": "我想开一个银行账户。"
     },
     {
       "id": "englishpod-dialogue-0032-006",
       "text": "Certainly.",
       "startSec": 15.66,
-      "endSec": 16.32
+      "endSec": 16.32,
+      "zh": "当然可以。"
     },
     {
       "id": "englishpod-dialogue-0032-007",
       "text": "I can help you with that.",
       "startSec": 16.8,
-      "endSec": 17.74
+      "endSec": 17.74,
+      "zh": "我可以帮您办理。"
     },
     {
       "id": "englishpod-dialogue-0032-008",
       "text": "What type of account would you like to open?",
       "startSec": 18.2,
-      "endSec": 20.04
+      "endSec": 20.04,
+      "zh": "您想开哪种账户？"
     },
     {
       "id": "englishpod-dialogue-0032-009",
       "text": "A checking or a saving account?",
       "startSec": 20.36,
-      "endSec": 21.78
+      "endSec": 21.78,
+      "zh": "支票账户还是储蓄账户？"
     },
     {
       "id": "englishpod-dialogue-0032-010",
       "text": "What features do they offer?",
       "startSec": 22.16,
-      "endSec": 23.38
+      "endSec": 23.38,
+      "zh": "它们各有什么特点？"
     },
     {
       "id": "englishpod-dialogue-0032-011",
       "text": "Well, if you just take a look here, see.",
       "startSec": 23.7,
-      "endSec": 25.74
+      "endSec": 25.74,
+      "zh": "您看一下这里。"
     },
     {
       "id": "englishpod-dialogue-0032-012",
       "text": "With our checking account, you can have unlimited daily transactions for a small monthly fee.",
       "startSec": 26.22,
-      "endSec": 30.64
+      "endSec": 30.64,
+      "zh": "我们的支票账户每月只需少量费用，就可以享受不限次数的每日交易。"
     },
     {
       "id": "englishpod-dialogue-0032-013",
       "text": "And our savings account has a higher interest rate.",
       "startSec": 31.08,
-      "endSec": 33.58
+      "endSec": 33.58,
+      "zh": "而我们的储蓄账户利率更高，"
     },
     {
       "id": "englishpod-dialogue-0032-014",
       "text": "but you must carry a minimum balance of $10,000.",
       "startSec": 33.88,
-      "endSec": 37.0
+      "endSec": 37.0,
+      "zh": "但您必须保持最低余额一万美元。"
     },
     {
       "id": "englishpod-dialogue-0032-015",
       "text": "I see.",
       "startSec": 37.48,
-      "endSec": 38.08
+      "endSec": 38.08,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0032-016",
       "text": "Well, I think I'm more interested in a checking account.",
       "startSec": 38.34,
-      "endSec": 41.3
+      "endSec": 41.3,
+      "zh": "嗯，我想我对支票账户更感兴趣。"
     },
     {
       "id": "englishpod-dialogue-0032-017",
       "text": "I'd like to have easy access to my money.",
       "startSec": 41.82,
-      "endSec": 43.72
+      "endSec": 43.72,
+      "zh": "我希望可以方便地使用我的钱。"
     },
     {
       "id": "englishpod-dialogue-0032-018",
       "text": "All right, then.",
       "startSec": 44.86,
-      "endSec": 45.56
+      "endSec": 45.56,
+      "zh": "好的，那么。"
     },
     {
       "id": "englishpod-dialogue-0032-019",
       "text": "With this checking account, you'll be issued a debit card and a checkbook.",
       "startSec": 45.68,
-      "endSec": 49.4
+      "endSec": 49.4,
+      "zh": "开这个支票账户，您会得到一张借记卡和一本支票簿。"
     },
     {
       "id": "englishpod-dialogue-0032-020",
       "text": "Will you require overdraft protection?",
       "startSec": 50.04,
-      "endSec": 52.08
+      "endSec": 52.08,
+      "zh": "您需要透支保护吗？"
     },
     {
       "id": "englishpod-dialogue-0032-021",
       "text": "There is an extra fee for that.",
       "startSec": 52.66,
-      "endSec": 54.08
+      "endSec": 54.08,
+      "zh": "那需要额外收费。"
     },
     {
       "id": "englishpod-dialogue-0032-022",
       "text": "No, that won't be necessary.",
       "startSec": 54.32,
-      "endSec": 55.76
+      "endSec": 55.76,
+      "zh": "不，那就不用了。"
     },
     {
       "id": "englishpod-dialogue-0032-023",
       "text": "In that case, I'll get you to fill out this paperwork.",
       "startSec": 56.74,
-      "endSec": 59.56
+      "endSec": 59.56,
+      "zh": "这样的话，我让您填一下这些表格。"
     },
     {
       "id": "englishpod-dialogue-0032-024",
       "text": "I'll need your social insurance number and two pieces of government ID.",
       "startSec": 59.82,
-      "endSec": 62.99
+      "endSec": 62.99,
+      "zh": "我需要您的社会保险号码和两种政府签发的身份证件。"
     },
     {
       "id": "englishpod-dialogue-0032-025",
       "text": "If",
       "startSec": 62.99,
-      "endSec": 63.42
+      "endSec": 63.42,
+      "zh": "如果"
     },
     {
       "id": "englishpod-dialogue-0032-026",
       "text": "you could just sign here, and here, and here, we'll be all set.",
       "startSec": 68.42,
-      "endSec": 73.24
+      "endSec": 73.24,
+      "zh": "您能在这里、这里和这里签个名，我们就都办好了。"
     },
     {
       "id": "englishpod-dialogue-0032-027",
       "text": "Would you like to make a deposit today?",
       "startSec": 73.98,
-      "endSec": 75.44
+      "endSec": 75.44,
+      "zh": "您今天要存钱吗？"
     },
     {
       "id": "englishpod-dialogue-0032-028",
       "text": "Yes, I'd like to deposit 1 BILLION DOLLARS!",
       "startSec": 76.3,
-      "endSec": 79.36
+      "endSec": 79.36,
+      "zh": "是的，我想存十亿美元！"
     },
     {
       "id": "englishpod-dialogue-0032-029",
       "text": "1 BILLION DOLLARS!",
       "startSec": 84.56,
-      "endSec": 86.06
+      "endSec": 86.06,
+      "zh": "十亿美元！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "开设银行账户",
+  "contentZh": "下一位。\n请。\n先生，需要帮忙吗？\n你好，是的。\n我想开一个银行账户。\n当然可以。\n我可以帮您办理。\n您想开哪种账户？\n支票账户还是储蓄账户？\n它们各有什么特点？\n您看一下这里。\n我们的支票账户每月只需少量费用，就可以享受不限次数的每日交易。\n而我们的储蓄账户利率更高，\n但您必须保持最低余额一万美元。\n我明白了。\n嗯，我想我对支票账户更感兴趣。\n我希望可以方便地使用我的钱。\n好的，那么。\n开这个支票账户，您会得到一张借记卡和一本支票簿。\n您需要透支保护吗？\n那需要额外收费。\n不，那就不用了。\n这样的话，我让您填一下这些表格。\n我需要您的社会保险号码和两种政府签发的身份证件。\n如果\n您能在这里、这里和这里签个名，我们就都办好了。\n您今天要存钱吗？\n是的，我想存十亿美元！\n十亿美元！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "19bfb9760315cf17b90d9274caa45b3ae037957786bb5d2aa6d7fc4f0ddbb563",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

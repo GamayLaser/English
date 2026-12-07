@@ -14,76 +14,96 @@
       "id": "englishpod-dialogue-0162-001",
       "text": "EnglishPod.com Do",
       "startSec": 0.7,
-      "endSec": 3.5
+      "endSec": 3.5,
+      "zh": "EnglishPod.com 做"
     },
     {
       "id": "englishpod-dialogue-0162-002",
       "text": "you have any plans for Veterans Day?",
       "startSec": 7.12,
-      "endSec": 8.92
+      "endSec": 8.92,
+      "zh": "退伍军人节你有什么计划吗？"
     },
     {
       "id": "englishpod-dialogue-0162-003",
       "text": "You mean Armistice Day?",
       "startSec": 9.28,
-      "endSec": 10.72
+      "endSec": 10.72,
+      "zh": "你是说停战日？"
     },
     {
       "id": "englishpod-dialogue-0162-004",
       "text": "What are you talking about?",
       "startSec": 11.06,
-      "endSec": 12.32
+      "endSec": 12.32,
+      "zh": "你在说什么？"
     },
     {
       "id": "englishpod-dialogue-0162-005",
       "text": "November 11th is Veterans Day.",
       "startSec": 12.5,
-      "endSec": 14.64
+      "endSec": 14.64,
+      "zh": "11月11日是退伍军人节。"
     },
     {
       "id": "englishpod-dialogue-0162-006",
       "text": "What planet are you from?",
       "startSec": 14.74,
-      "endSec": 16.56
+      "endSec": 16.56,
+      "zh": "你是哪个星球来的？"
     },
     {
       "id": "englishpod-dialogue-0162-007",
       "text": "Well, as you know, on November 11th the Allies signed a peace treaty with the Germans, also known as the Armistice Treaty.",
       "startSec": 17.2,
-      "endSec": 23.26
+      "endSec": 23.26,
+      "zh": "嗯，如你所知，11月11日协约国与德国签署了和平条约，也就是《停战协定》。"
     },
     {
       "id": "englishpod-dialogue-0162-008",
       "text": "This marked the end of World War I and many countries around the world commemorated this date under names such as Remembrance Day.",
       "startSec": 23.58,
-      "endSec": 29.42
+      "endSec": 29.42,
+      "zh": "这标志着第一次世界大战的结束，世界上许多国家以“纪念日”等名称来纪念这个日子。"
     },
     {
       "id": "englishpod-dialogue-0162-009",
       "text": "In Poland it's their Independence Day.",
       "startSec": 29.72,
-      "endSec": 31.58
+      "endSec": 31.58,
+      "zh": "在波兰，这一天是他们的独立日。"
     },
     {
       "id": "englishpod-dialogue-0162-010",
       "text": "There's a lot going on around the world on this day.",
       "startSec": 31.74,
-      "endSec": 33.8
+      "endSec": 33.8,
+      "zh": "这一天世界各地有很多活动。"
     },
     {
       "id": "englishpod-dialogue-0162-011",
       "text": "Wow, I didn't know.",
       "startSec": 33.96,
-      "endSec": 35.68
+      "endSec": 35.68,
+      "zh": "哇，我不知道。"
     },
     {
       "id": "englishpod-dialogue-0162-012",
       "text": "Probably because I flunked history in school.",
       "startSec": 36.1,
-      "endSec": 38.66
+      "endSec": 38.66,
+      "zh": "可能是因为我上学时历史不及格。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "退伍军人节",
+  "contentZh": "EnglishPod.com 做\n退伍军人节你有什么计划吗？\n你是说停战日？\n你在说什么？\n11月11日是退伍军人节。\n你是哪个星球来的？\n嗯，如你所知，11月11日协约国与德国签署了和平条约，也就是《停战协定》。\n这标志着第一次世界大战的结束，世界上许多国家以“纪念日”等名称来纪念这个日子。\n在波兰，这一天是他们的独立日。\n这一天世界各地有很多活动。\n哇，我不知道。\n可能是因为我上学时历史不及格。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "c9efa53b29c56fb68e2d06137d53184966f1038f237b5307a47e3acd4ec0c956",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

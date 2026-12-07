@@ -14,172 +14,208 @@
       "id": "englishpod-dialogue-0252-001",
       "text": "EnglishPod.com Alright,",
       "startSec": 1.24,
-      "endSec": 3.3
+      "endSec": 3.3,
+      "zh": "EnglishPod.com 好了，"
     },
     {
       "id": "englishpod-dialogue-0252-002",
       "text": "settle down everyone.",
       "startSec": 8.29,
-      "endSec": 9.15
+      "endSec": 9.15,
+      "zh": "大家安静下来。"
     },
     {
       "id": "englishpod-dialogue-0252-003",
       "text": "As part of this school's curriculum, we'll be covering sex ed this week.",
       "startSec": 9.77,
-      "endSec": 13.41
+      "endSec": 13.41,
+      "zh": "作为学校课程的一部分，这周我们要上性教育课。"
     },
     {
       "id": "englishpod-dialogue-0252-004",
       "text": "Oh boy, yeah.",
       "startSec": 13.73,
-      "endSec": 15.99
+      "endSec": 15.99,
+      "zh": "哦，天哪，太好了。"
     },
     {
       "id": "englishpod-dialogue-0252-005",
       "text": "Now, I want everyone to take this class seriously.",
       "startSec": 16.51,
-      "endSec": 19.17
+      "endSec": 19.17,
+      "zh": "现在，我希望大家认真对待这门课。"
     },
     {
       "id": "englishpod-dialogue-0252-006",
       "text": "Sexual education is very important and I want you to ask as many questions as you can think of.",
       "startSec": 19.49,
-      "endSec": 24.79
+      "endSec": 24.79,
+      "zh": "性教育非常重要，我希望你们尽可能多地提问。"
     },
     {
       "id": "englishpod-dialogue-0252-007",
       "text": "Remember, there are no stupid questions here.",
       "startSec": 25.11,
-      "endSec": 28.05
+      "endSec": 28.05,
+      "zh": "记住，这里没有愚蠢的问题。"
     },
     {
       "id": "englishpod-dialogue-0252-008",
       "text": "Miss Carlton?",
       "startSec": 29.07,
-      "endSec": 30.79
+      "endSec": 30.79,
+      "zh": "卡尔顿老师？"
     },
     {
       "id": "englishpod-dialogue-0252-009",
       "text": "What exactly is sexual education?",
       "startSec": 31.21,
-      "endSec": 33.35
+      "endSec": 33.35,
+      "zh": "性教育到底是什么？"
     },
     {
       "id": "englishpod-dialogue-0252-010",
       "text": "Are you going to teach us like Kamasutra and stuff like that?",
       "startSec": 33.87,
-      "endSec": 37.11
+      "endSec": 37.11,
+      "zh": "你会教我们《爱经》之类的东西吗？"
     },
     {
       "id": "englishpod-dialogue-0252-011",
       "text": "No, Jason.",
       "startSec": 37.95,
-      "endSec": 39.09
+      "endSec": 39.09,
+      "zh": "不，杰森。"
     },
     {
       "id": "englishpod-dialogue-0252-012",
       "text": "That's not actually what sex ed is.",
       "startSec": 39.29,
-      "endSec": 41.51
+      "endSec": 41.51,
+      "zh": "那其实不是性教育的内容。"
     },
     {
       "id": "englishpod-dialogue-0252-013",
       "text": "Basically, we will talk about sexually transmitted diseases, contraceptives, and how the male and female bodies work.",
       "startSec": 41.75,
-      "endSec": 49.05
+      "endSec": 49.05,
+      "zh": "基本上，我们会讨论性传播疾病、避孕措施，以及男性和女性身体的工作原理。"
     },
     {
       "id": "englishpod-dialogue-0252-014",
       "text": "My older sister is in college, and she takes what she and her friends call the pill.",
       "startSec": 49.51,
-      "endSec": 53.35
+      "endSec": 53.35,
+      "zh": "我姐姐在上大学，她吃一种她和朋友们称为“避孕药”的东西。"
     },
     {
       "id": "englishpod-dialogue-0252-015",
       "text": "I never really understood what that is.",
       "startSec": 53.73,
-      "endSec": 55.61
+      "endSec": 55.61,
+      "zh": "我一直不太明白那是什么。"
     },
     {
       "id": "englishpod-dialogue-0252-016",
       "text": "But I know it has to do with sex or something.",
       "startSec": 56.09,
-      "endSec": 58.27
+      "endSec": 58.27,
+      "zh": "但我知道它跟性有关还是什么的。"
     },
     {
       "id": "englishpod-dialogue-0252-017",
       "text": "Good point, Jason.",
       "startSec": 58.51,
-      "endSec": 59.57
+      "endSec": 59.57,
+      "zh": "问得好，杰森。"
     },
     {
       "id": "englishpod-dialogue-0252-018",
       "text": "This will be the topic of our first class, contraceptives.",
       "startSec": 60.09,
-      "endSec": 63.31
+      "endSec": 63.31,
+      "zh": "这将是我们第一节课的主题：避孕措施。"
     },
     {
       "id": "englishpod-dialogue-0252-019",
       "text": "As you mentioned, the pill is one of the many that exist.",
       "startSec": 63.56,
-      "endSec": 66.6
+      "endSec": 66.6,
+      "zh": "正如你提到的，避孕药是众多避孕方法之一。"
     },
     {
       "id": "englishpod-dialogue-0252-020",
       "text": "The birth control pill is taken daily by a woman in order to prevent unwanted pregnancy, but it does not protect her from contracting STDs from an infected person.",
       "startSec": 66.94,
-      "endSec": 76.92
+      "endSec": 76.92,
+      "zh": "口服避孕药需要女性每天服用，以防止意外怀孕，但它不能保护她不被感染者传染性病。"
     },
     {
       "id": "englishpod-dialogue-0252-021",
       "text": "Another popular method is using condoms.",
       "startSec": 77.26,
-      "endSec": 79.56
+      "endSec": 79.56,
+      "zh": "另一种流行的方法是使用避孕套。"
     },
     {
       "id": "englishpod-dialogue-0252-022",
       "text": "This is probably the best method if you have sex, since it not only prevents a woman from getting pregnant, but also protects you from STDs.",
       "startSec": 79.98,
-      "endSec": 87.42
+      "endSec": 87.42,
+      "zh": "如果你发生性行为，这可能是最好的方法，因为它不仅能防止女性怀孕，还能保护你免受性病感染。"
     },
     {
       "id": "englishpod-dialogue-0252-023",
       "text": "Yes, Jason?",
       "startSec": 87.78,
-      "endSec": 88.76
+      "endSec": 88.76,
+      "zh": "什么事，杰森？"
     },
     {
       "id": "englishpod-dialogue-0252-024",
       "text": "What are condoms made out of?",
       "startSec": 89.18,
-      "endSec": 90.96
+      "endSec": 90.96,
+      "zh": "避孕套是用什么做的？"
     },
     {
       "id": "englishpod-dialogue-0252-025",
       "text": "How is it exactly that a woman gets...",
       "startSec": 91.38,
-      "endSec": 93.145
+      "endSec": 93.145,
+      "zh": "女性到底是怎么……"
     },
     {
       "id": "englishpod-dialogue-0252-026",
       "text": "fragment.",
       "startSec": 93.145,
-      "endSec": 93.75
+      "endSec": 93.75,
+      "zh": "【原文转写不清】"
     },
     {
       "id": "englishpod-dialogue-0252-027",
       "text": "Condoms are usually made out of an elastic material called latex.",
       "startSec": 94.33,
-      "endSec": 98.15
+      "endSec": 98.15,
+      "zh": "避孕套通常由一种叫做乳胶的弹性材料制成。"
     },
     {
       "id": "englishpod-dialogue-0252-028",
       "text": "As for your other question, that's a whole new class.",
       "startSec": 98.67,
-      "endSec": 101.17
+      "endSec": 101.17,
+      "zh": "至于你的另一个问题，那需要一整节新课来讲。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "避孕措施",
+  "contentZh": "EnglishPod.com 好了，\n大家安静下来。\n作为学校课程的一部分，这周我们要上性教育课。\n哦，天哪，太好了。\n现在，我希望大家认真对待这门课。\n性教育非常重要，我希望你们尽可能多地提问。\n记住，这里没有愚蠢的问题。\n卡尔顿老师？\n性教育到底是什么？\n你会教我们《爱经》之类的东西吗？\n不，杰森。\n那其实不是性教育的内容。\n基本上，我们会讨论性传播疾病、避孕措施，以及男性和女性身体的工作原理。\n我姐姐在上大学，她吃一种她和朋友们称为“避孕药”的东西。\n我一直不太明白那是什么。\n但我知道它跟性有关还是什么的。\n问得好，杰森。\n这将是我们第一节课的主题：避孕措施。\n正如你提到的，避孕药是众多避孕方法之一。\n口服避孕药需要女性每天服用，以防止意外怀孕，但它不能保护她不被感染者传染性病。\n另一种流行的方法是使用避孕套。\n如果你发生性行为，这可能是最好的方法，因为它不仅能防止女性怀孕，还能保护你免受性病感染。\n什么事，杰森？\n避孕套是用什么做的？\n女性到底是怎么……\n【原文转写不清】\n避孕套通常由一种叫做乳胶的弹性材料制成。\n至于你的另一个问题，那需要一整节新课来讲。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "3ee5de975a5e82c2f8f4866f45ab06abef5a9c75dbc64702bb28b4c2ee02fb22",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,82 +14,103 @@
       "id": "englishpod-dialogue-0077-001",
       "text": "Welcome back racing fans, my name is Rick Fields and as always I'm joined by my partner in crime, Bob Copeland.",
       "startSec": 5.5,
-      "endSec": 10.62
+      "endSec": 10.62,
+      "zh": "欢迎回来，赛车迷们，我是里克·菲尔兹，和往常一样，我的搭档鲍勃·科普兰也和我一起。"
     },
     {
       "id": "englishpod-dialogue-0077-002",
       "text": "We're in the last stretch of this very exciting race and Kimi Raikonen is leading the pack with only 4 laps to go.",
       "startSec": 10.98,
-      "endSec": 16.8
+      "endSec": 16.8,
+      "zh": "我们正处于这场激动人心的比赛的最后阶段，基米·莱科宁领先，只剩4圈了。"
     },
     {
       "id": "englishpod-dialogue-0077-003",
       "text": "They're heading to turn 3 and Lewis Hamilton tries to pass Raikonen.",
       "startSec": 17.04,
-      "endSec": 20.48
+      "endSec": 20.48,
+      "zh": "他们正驶向3号弯，刘易斯·汉密尔顿试图超越莱科宁。"
     },
     {
       "id": "englishpod-dialogue-0077-004",
       "text": "It's a close one and oh no!",
       "startSec": 20.88,
-      "endSec": 22.98
+      "endSec": 22.98,
+      "zh": "很接近了，哦不！"
     },
     {
       "id": "englishpod-dialogue-0077-005",
       "text": "Hamilton hits the wall.",
       "startSec": 23.34,
-      "endSec": 24.55
+      "endSec": 24.55,
+      "zh": "汉密尔顿撞上了墙。"
     },
     {
       "id": "englishpod-dialogue-0077-006",
       "text": "He came in too fast, jammed on the brakes and spun out.",
       "startSec": 24.55,
-      "endSec": 27.26
+      "endSec": 27.26,
+      "zh": "他进弯太快，猛踩刹车，然后打转失控了。"
     },
     {
       "id": "englishpod-dialogue-0077-007",
       "text": "We have yellow flag and the pace car is making its way into the track.",
       "startSec": 27.42,
-      "endSec": 30.24
+      "endSec": 30.24,
+      "zh": "现在出示黄旗，安全车正在进入赛道。"
     },
     {
       "id": "englishpod-dialogue-0077-008",
       "text": "The clean up crew is towing the heavily damaged car and the green flag drops.",
       "startSec": 30.62,
-      "endSec": 34.16
+      "endSec": 34.16,
+      "zh": "清理人员正在拖走严重受损的赛车，绿旗落下。"
     },
     {
       "id": "englishpod-dialogue-0077-009",
       "text": "Rayconan is still in the lead with only two laps to go.",
       "startSec": 34.6,
-      "endSec": 37.71
+      "endSec": 37.71,
+      "zh": "莱科宁仍然领先，只剩两圈了。"
     },
     {
       "id": "englishpod-dialogue-0077-010",
       "text": "Smoke is coming out of his car!",
       "startSec": 37.71,
-      "endSec": 39.42
+      "endSec": 39.42,
+      "zh": "他的车冒烟了！"
     },
     {
       "id": "englishpod-dialogue-0077-011",
       "text": "He seems to be having engine trouble, he makes his way under the pit, and Fernando Alonso takes the lead!",
       "startSec": 39.56,
-      "endSec": 44.7
+      "endSec": 44.7,
+      "zh": "他似乎是引擎出了问题，他驶向维修区，费尔南多·阿隆索取得领先！"
     },
     {
       "id": "englishpod-dialogue-0077-012",
       "text": "How unlucky for Rayconan, and this race is over, ladies and gentlemen.",
       "startSec": 45.3,
-      "endSec": 48.86
+      "endSec": 48.86,
+      "zh": "莱科宁真不走运，女士们先生们，比赛结束了。"
     },
     {
       "id": "englishpod-dialogue-0077-013",
       "text": "Alonso takes the checkered flag.",
       "startSec": 48.86,
-      "endSec": 50.74
+      "endSec": 50.74,
+      "zh": "阿隆索冲过终点线，挥舞着方格旗。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "F1 赛车",
+  "contentZh": "欢迎回来，赛车迷们，我是里克·菲尔兹，和往常一样，我的搭档鲍勃·科普兰也和我一起。\n我们正处于这场激动人心的比赛的最后阶段，基米·莱科宁领先，只剩4圈了。\n他们正驶向3号弯，刘易斯·汉密尔顿试图超越莱科宁。\n很接近了，哦不！\n汉密尔顿撞上了墙。\n他进弯太快，猛踩刹车，然后打转失控了。\n现在出示黄旗，安全车正在进入赛道。\n清理人员正在拖走严重受损的赛车，绿旗落下。\n莱科宁仍然领先，只剩两圈了。\n他的车冒烟了！\n他似乎是引擎出了问题，他驶向维修区，费尔南多·阿隆索取得领先！\n莱科宁真不走运，女士们先生们，比赛结束了。\n阿隆索冲过终点线，挥舞着方格旗。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "432fc8a4c670a105fe7896694b40be9cf846ef05e7a9a1f039bce70abc6210c7",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

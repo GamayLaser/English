@@ -14,142 +14,173 @@
       "id": "englishpod-dialogue-0314-001",
       "text": "EnglishPod.com.",
       "startSec": 1.48,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0314-002",
       "text": "This is the operator, how may I help you?",
       "startSec": 12.46,
-      "endSec": 14.2
+      "endSec": 14.2,
+      "zh": "我是接线员，有什么可以帮您的吗？"
     },
     {
       "id": "englishpod-dialogue-0314-003",
       "text": "Yes, I would like to make a collect call.",
       "startSec": 14.28,
-      "endSec": 16.7
+      "endSec": 16.7,
+      "zh": "是的，我想打一个对方付费电话。"
     },
     {
       "id": "englishpod-dialogue-0314-004",
       "text": "Okay sir, please dial the number.",
       "startSec": 17.0,
-      "endSec": 19.0
+      "endSec": 19.0,
+      "zh": "好的，先生，请拨号码。"
     },
     {
       "id": "englishpod-dialogue-0314-005",
       "text": "Now please state your name.",
       "startSec": 22.89,
-      "endSec": 24.57
+      "endSec": 24.57,
+      "zh": "现在请报上您的姓名。"
     },
     {
       "id": "englishpod-dialogue-0314-006",
       "text": "Tommy.",
       "startSec": 25.11,
-      "endSec": 25.55
+      "endSec": 25.55,
+      "zh": "汤米。"
     },
     {
       "id": "englishpod-dialogue-0314-007",
       "text": "Please wait a moment.",
       "startSec": 25.83,
-      "endSec": 26.81
+      "endSec": 26.81,
+      "zh": "请稍等。"
     },
     {
       "id": "englishpod-dialogue-0314-008",
       "text": "Oh, you have a collect call from Tommy.",
       "startSec": 36.63,
-      "endSec": 38.99
+      "endSec": 38.99,
+      "zh": "哦，您有一个来自汤米的对方付费电话。"
     },
     {
       "id": "englishpod-dialogue-0314-009",
       "text": "Would you like to accept the charges?",
       "startSec": 39.37,
-      "endSec": 40.97
+      "endSec": 40.97,
+      "zh": "您愿意接受对方付费吗？"
     },
     {
       "id": "englishpod-dialogue-0314-010",
       "text": "Yes, of course.",
       "startSec": 41.45,
-      "endSec": 42.23
+      "endSec": 42.23,
+      "zh": "是的，当然。"
     },
     {
       "id": "englishpod-dialogue-0314-011",
       "text": "Dad?",
       "startSec": 42.67,
-      "endSec": 43.07
+      "endSec": 43.07,
+      "zh": "爸爸？"
     },
     {
       "id": "englishpod-dialogue-0314-012",
       "text": "Yeah Tommy, what happened?",
       "startSec": 43.53,
-      "endSec": 44.75
+      "endSec": 44.75,
+      "zh": "汤米，怎么了？"
     },
     {
       "id": "englishpod-dialogue-0314-013",
       "text": "Are you okay?",
       "startSec": 44.75,
-      "endSec": 45.27
+      "endSec": 45.27,
+      "zh": "你没事吧？"
     },
     {
       "id": "englishpod-dialogue-0314-014",
       "text": "Yeah dad, everything is okay.",
       "startSec": 45.55,
-      "endSec": 47.01
+      "endSec": 47.01,
+      "zh": "没事，爸爸，一切都好。"
     },
     {
       "id": "englishpod-dialogue-0314-015",
       "text": "I'm calling you because I want to know if it's okay for me to go to my friend's house today after school.",
       "startSec": 47.03,
-      "endSec": 51.57
+      "endSec": 51.57,
+      "zh": "我打电话是想问您，今天放学后我能不能去朋友家。"
     },
     {
       "id": "englishpod-dialogue-0314-016",
       "text": "Yeah, sure.",
       "startSec": 51.58,
-      "endSec": 52.66
+      "endSec": 52.66,
+      "zh": "可以，当然。"
     },
     {
       "id": "englishpod-dialogue-0314-017",
       "text": "No problem.",
       "startSec": 52.84,
-      "endSec": 53.64
+      "endSec": 53.64,
+      "zh": "没问题。"
     },
     {
       "id": "englishpod-dialogue-0314-018",
       "text": "You scared me to death.",
       "startSec": 54.1,
-      "endSec": 55.32
+      "endSec": 55.32,
+      "zh": "你吓死我了。"
     },
     {
       "id": "englishpod-dialogue-0314-019",
       "text": "I've told you to make a collect call in case of an emergency only.",
       "startSec": 55.46,
-      "endSec": 58.94
+      "endSec": 58.94,
+      "zh": "我告诉过你，只有在紧急情况下才能打对方付费电话。"
     },
     {
       "id": "englishpod-dialogue-0314-020",
       "text": "Why didn't you call me from your mobile phone?",
       "startSec": 59.18,
-      "endSec": 60.94
+      "endSec": 60.94,
+      "zh": "你为什么不用手机打给我？"
     },
     {
       "id": "englishpod-dialogue-0314-021",
       "text": "I",
       "startSec": 61.2,
-      "endSec": 61.48
+      "endSec": 61.48,
+      "zh": "我"
     },
     {
       "id": "englishpod-dialogue-0314-022",
       "text": "also didn't have 25 cents for the payphone.",
       "startSec": 62.34,
-      "endSec": 64.52
+      "endSec": 64.52,
+      "zh": "也没有25美分打公用电话。"
     },
     {
       "id": "englishpod-dialogue-0314-023",
       "text": "Sorry, Dad.",
       "startSec": 64.62,
-      "endSec": 65.38
+      "endSec": 65.38,
+      "zh": "对不起，爸爸。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "打对方付费电话",
+  "contentZh": "EnglishPod.com。\n我是接线员，有什么可以帮您的吗？\n是的，我想打一个对方付费电话。\n好的，先生，请拨号码。\n现在请报上您的姓名。\n汤米。\n请稍等。\n哦，您有一个来自汤米的对方付费电话。\n您愿意接受对方付费吗？\n是的，当然。\n爸爸？\n汤米，怎么了？\n你没事吧？\n没事，爸爸，一切都好。\n我打电话是想问您，今天放学后我能不能去朋友家。\n可以，当然。\n没问题。\n你吓死我了。\n我告诉过你，只有在紧急情况下才能打对方付费电话。\n你为什么不用手机打给我？\n我\n也没有25美分打公用电话。\n对不起，爸爸。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "656a16d594137d750b99957f01ce40d9d2feb7d883070b43e2100dd9ce6c1845",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0133-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0133-002",
       "text": "Okay, let's go through this one more time.",
       "startSec": 6.43,
-      "endSec": 9.73
+      "endSec": 9.73,
+      "zh": "好，我们再过一遍。"
     },
     {
       "id": "englishpod-dialogue-0133-003",
       "text": "I don't want any more ruined or dyed blouses.",
       "startSec": 9.97,
-      "endSec": 13.21
+      "endSec": 13.21,
+      "zh": "我不想再有任何被洗坏或染色的衬衫了。"
     },
     {
       "id": "englishpod-dialogue-0133-004",
       "text": "I know, I know.",
       "startSec": 13.57,
-      "endSec": 14.53
+      "endSec": 14.53,
+      "zh": "我知道，我知道。"
     },
     {
       "id": "englishpod-dialogue-0133-005",
       "text": "Okay, so I have to separate the colors from the whites and put them in this strange looking contraption so-called washing machine.",
       "startSec": 14.91,
-      "endSec": 22.81
+      "endSec": 22.81,
+      "zh": "好，所以我要把彩色衣服和白色衣服分开，然后放进这个看起来很奇怪、叫做洗衣机的玩意儿里。"
     },
     {
       "id": "englishpod-dialogue-0133-006",
       "text": "Right, you have to turn it on and program it depending on what type of clothes you're washing.",
       "startSec": 23.13,
-      "endSec": 27.55
+      "endSec": 27.55,
+      "zh": "对，你得打开它，根据你洗的衣服类型来设定程序。"
     },
     {
       "id": "englishpod-dialogue-0133-007",
       "text": "For example, for delicates you should set a shorter washing cycle.",
       "startSec": 27.69,
-      "endSec": 31.21
+      "endSec": 31.21,
+      "zh": "比如，洗精细衣物时，你应该设置较短的洗涤周期。"
     },
     {
       "id": "englishpod-dialogue-0133-008",
       "text": "Also, be sure to use fabric softener and this detergent when washing.",
       "startSec": 31.4,
-      "endSec": 34.72
+      "endSec": 34.72,
+      "zh": "还有，洗的时候一定要用衣物柔顺剂和这种洗衣液。"
     },
     {
       "id": "englishpod-dialogue-0133-009",
       "text": "So complicated!",
       "startSec": 34.94,
-      "endSec": 36.18
+      "endSec": 36.18,
+      "zh": "太复杂了！"
     },
     {
       "id": "englishpod-dialogue-0133-010",
       "text": "Okay, what about this red wine stain?",
       "startSec": 36.76,
-      "endSec": 39.02
+      "endSec": 39.02,
+      "zh": "好，那这块红酒渍怎么办？"
     },
     {
       "id": "englishpod-dialogue-0133-011",
       "text": "How do I get it out?",
       "startSec": 39.4,
-      "endSec": 40.46
+      "endSec": 40.46,
+      "zh": "我怎么把它去掉？"
     },
     {
       "id": "englishpod-dialogue-0133-012",
       "text": "Since this is a white t-shirt, you can just pour a little bit of bleach on it and it will do the trick.",
       "startSec": 40.9,
-      "endSec": 45.74
+      "endSec": 45.74,
+      "zh": "因为这是件白色T恤，你只要在上面倒一点漂白剂，就能去掉了。"
     },
     {
       "id": "englishpod-dialogue-0133-013",
       "text": "Cool.",
       "startSec": 46.04,
-      "endSec": 46.5
+      "endSec": 46.5,
+      "zh": "太好了。"
     },
     {
       "id": "englishpod-dialogue-0133-014",
       "text": "Then I can just throw everything in the dryer for an hour and it's all set, right?",
       "startSec": 46.86,
-      "endSec": 50.04
+      "endSec": 50.04,
+      "zh": "然后我就可以把所有东西扔进烘干机烘一个小时，就都搞定了，对吧？"
     },
     {
       "id": "englishpod-dialogue-0133-015",
       "text": "No!",
       "startSec": 50.36,
-      "endSec": 50.84
+      "endSec": 50.84,
+      "zh": "不行！"
     },
     {
       "id": "englishpod-dialogue-0133-016",
       "text": "Since you're washing delicates and cotton, you should set the dryer to medium heat and for 20 minutes.",
       "startSec": 51.38,
-      "endSec": 56.52
+      "endSec": 56.52,
+      "zh": "因为你洗的是精细衣物和棉质衣物，你应该把烘干机调到中温，烘20分钟。"
     },
     {
       "id": "englishpod-dialogue-0133-017",
       "text": "You know what?",
       "startSec": 56.96,
-      "endSec": 57.72
+      "endSec": 57.72,
+      "zh": "这样吧，"
     },
     {
       "id": "englishpod-dialogue-0133-018",
       "text": "I'll just have everything dry cleaned.",
       "startSec": 58.12,
-      "endSec": 59.7
+      "endSec": 59.7,
+      "zh": "我干脆把所有衣服都拿去干洗算了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "洗衣服",
+  "contentZh": "EnglishPod.com。\n好，我们再过一遍。\n我不想再有任何被洗坏或染色的衬衫了。\n我知道，我知道。\n好，所以我要把彩色衣服和白色衣服分开，然后放进这个看起来很奇怪、叫做洗衣机的玩意儿里。\n对，你得打开它，根据你洗的衣服类型来设定程序。\n比如，洗精细衣物时，你应该设置较短的洗涤周期。\n还有，洗的时候一定要用衣物柔顺剂和这种洗衣液。\n太复杂了！\n好，那这块红酒渍怎么办？\n我怎么把它去掉？\n因为这是件白色T恤，你只要在上面倒一点漂白剂，就能去掉了。\n太好了。\n然后我就可以把所有东西扔进烘干机烘一个小时，就都搞定了，对吧？\n不行！\n因为你洗的是精细衣物和棉质衣物，你应该把烘干机调到中温，烘20分钟。\n这样吧，\n我干脆把所有衣服都拿去干洗算了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "2d7e41c009195a6dfee5002718c2df94d00b2da9ee7d2f6d494d050bba7b6daa",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

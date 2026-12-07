@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0137-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0137-002",
       "text": "Welcome to Gallonet.",
       "startSec": 5.37,
-      "endSec": 7.47
+      "endSec": 7.47,
+      "zh": "欢迎致电Gallonet。"
     },
     {
       "id": "englishpod-dialogue-0137-003",
       "text": "How can I help you?",
       "startSec": 7.59,
-      "endSec": 8.71
+      "endSec": 8.71,
+      "zh": "请问有什么可以帮您？"
     },
     {
       "id": "englishpod-dialogue-0137-004",
       "text": "Hi, I would like to get an internet plan for my house.",
       "startSec": 9.05,
-      "endSec": 11.83
+      "endSec": 11.83,
+      "zh": "你好，我想给家里办一个上网套餐。"
     },
     {
       "id": "englishpod-dialogue-0137-005",
       "text": "Of course!",
       "startSec": 12.17,
-      "endSec": 12.77
+      "endSec": 12.77,
+      "zh": "当然可以！"
     },
     {
       "id": "englishpod-dialogue-0137-006",
       "text": "We have three different plans with different prices you can choose from.",
       "startSec": 13.77,
-      "endSec": 17.59
+      "endSec": 17.59,
+      "zh": "我们有三种不同价位的套餐供您选择。"
     },
     {
       "id": "englishpod-dialogue-0137-007",
       "text": "The first one is the cheapest but most basic plan which is $30 a month.",
       "startSec": 17.89,
-      "endSec": 22.49
+      "endSec": 22.49,
+      "zh": "第一个是最便宜但最基础的套餐，每月30美元。"
     },
     {
       "id": "englishpod-dialogue-0137-008",
       "text": "This is for broadband internet with a download speed of 512 kbps.",
       "startSec": 22.85,
-      "endSec": 27.85
+      "endSec": 27.85,
+      "zh": "这是宽带上网，下载速度为512 kbps。"
     },
     {
       "id": "englishpod-dialogue-0137-009",
       "text": "I have no idea what kbps means I just want to be able to get online, play games, and chat with my friends.",
       "startSec": 28.43,
-      "endSec": 35.55
+      "endSec": 35.55,
+      "zh": "我不知道kbps是什么意思，我只想能上网、玩游戏、和朋友聊天。"
     },
     {
       "id": "englishpod-dialogue-0137-010",
       "text": "Oh, and watch movies online as well.",
       "startSec": 35.85,
-      "endSec": 37.63
+      "endSec": 37.63,
+      "zh": "哦，还想在线看电影。"
     },
     {
       "id": "englishpod-dialogue-0137-011",
       "text": "Well, this connection might be a bit too slow for your needs.",
       "startSec": 38.03,
-      "endSec": 41.39
+      "endSec": 41.39,
+      "zh": "嗯，这个连接对您的需求来说可能有点太慢了。"
     },
     {
       "id": "englishpod-dialogue-0137-012",
       "text": "I suggest you get the premium package for $50 a month, which includes a connection speed of two megabytes.",
       "startSec": 41.69,
-      "endSec": 47.65
+      "endSec": 47.65,
+      "zh": "我建议您选择每月50美元的高级套餐，包含2兆的连接速度。"
     },
     {
       "id": "englishpod-dialogue-0137-013",
       "text": "That way, you can play games online without any lag.",
       "startSec": 48.03,
-      "endSec": 50.89
+      "endSec": 50.89,
+      "zh": "这样您玩在线游戏就不会卡了。"
     },
     {
       "id": "englishpod-dialogue-0137-014",
       "text": "This package also includes a wireless router and a personal firewall, absolutely free.",
       "startSec": 51.15,
-      "endSec": 55.45
+      "endSec": 55.45,
+      "zh": "这个套餐还免费赠送一个无线路由器和个人防火墙。"
     },
     {
       "id": "englishpod-dialogue-0137-015",
       "text": "Do I have to pay an installation fee?",
       "startSec": 55.83,
-      "endSec": 57.75
+      "endSec": 57.75,
+      "zh": "我需要付安装费吗？"
     },
     {
       "id": "englishpod-dialogue-0137-016",
       "text": "Lucky for you, this month we aren't charging our normal installation fee.",
       "startSec": 58.52,
-      "endSec": 62.46
+      "endSec": 62.46,
+      "zh": "您运气真好，这个月我们不收平时的安装费。"
     },
     {
       "id": "englishpod-dialogue-0137-017",
       "text": "You are saving yourself a hundred bucks right there, and we'll throw in this pen drive.",
       "startSec": 62.78,
-      "endSec": 67.02
+      "endSec": 67.02,
+      "zh": "您这就省了100美元，我们还会送您一个U盘。"
     },
     {
       "id": "englishpod-dialogue-0137-018",
       "text": "Awesome!",
       "startSec": 67.3,
-      "endSec": 67.88
+      "endSec": 67.88,
+      "zh": "太棒了！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "办理上网服务",
+  "contentZh": "EnglishPod.com\n欢迎致电Gallonet。\n请问有什么可以帮您？\n你好，我想给家里办一个上网套餐。\n当然可以！\n我们有三种不同价位的套餐供您选择。\n第一个是最便宜但最基础的套餐，每月30美元。\n这是宽带上网，下载速度为512 kbps。\n我不知道kbps是什么意思，我只想能上网、玩游戏、和朋友聊天。\n哦，还想在线看电影。\n嗯，这个连接对您的需求来说可能有点太慢了。\n我建议您选择每月50美元的高级套餐，包含2兆的连接速度。\n这样您玩在线游戏就不会卡了。\n这个套餐还免费赠送一个无线路由器和个人防火墙。\n我需要付安装费吗？\n您运气真好，这个月我们不收平时的安装费。\n您这就省了100美元，我们还会送您一个U盘。\n太棒了！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "fe87d79eb369dec19133ff140e72402bf9e11f2185dbd43de111b07a774e8421",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

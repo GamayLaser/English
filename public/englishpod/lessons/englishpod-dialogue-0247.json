@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0247-001",
       "text": "EnglishPod.com",
       "startSec": 1.4,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0247-002",
       "text": "Okay, now I'd like to find out more about your last job.",
       "startSec": 5.21,
-      "endSec": 9.75
+      "endSec": 9.75,
+      "zh": "好的，现在我想多了解一下你上一份工作的情况。"
     },
     {
       "id": "englishpod-dialogue-0247-003",
       "text": "I see you spent almost four years at the London Weekly.",
       "startSec": 9.89,
-      "endSec": 12.89
+      "endSec": 12.89,
+      "zh": "我看到你在《伦敦周刊》工作了将近四年。"
     },
     {
       "id": "englishpod-dialogue-0247-004",
       "text": "Is that right?",
       "startSec": 13.05,
-      "endSec": 13.61
+      "endSec": 13.61,
+      "zh": "对吗？"
     },
     {
       "id": "englishpod-dialogue-0247-005",
       "text": "Yes, that's right.",
       "startSec": 13.81,
-      "endSec": 14.67
+      "endSec": 14.67,
+      "zh": "是的，没错。"
     },
     {
       "id": "englishpod-dialogue-0247-006",
       "text": "To be honest, the first year was quite tough for me.",
       "startSec": 15.09,
-      "endSec": 17.47
+      "endSec": 17.47,
+      "zh": "说实话，第一年对我来说挺难的。"
     },
     {
       "id": "englishpod-dialogue-0247-007",
       "text": "I was really just treated more like an intern.",
       "startSec": 17.71,
-      "endSec": 19.83
+      "endSec": 19.83,
+      "zh": "我当时真的更像是个实习生。"
     },
     {
       "id": "englishpod-dialogue-0247-008",
       "text": "I didn't have many responsibilities and I found it quite frustrating.",
       "startSec": 20.23,
-      "endSec": 23.39
+      "endSec": 23.39,
+      "zh": "我没有太多职责，觉得挺沮丧的。"
     },
     {
       "id": "englishpod-dialogue-0247-009",
       "text": "So what changed?",
       "startSec": 23.89,
-      "endSec": 25.23
+      "endSec": 25.23,
+      "zh": "那后来是什么改变了呢？"
     },
     {
       "id": "englishpod-dialogue-0247-010",
       "text": "Well slowly but surely I proved myself and the new editor liked me so he promoted me to Features Writer.",
       "startSec": 25.65,
-      "endSec": 31.35
+      "endSec": 31.35,
+      "zh": "慢慢地，我证明了自己，新来的编辑很喜欢我，就把我提拔为特稿撰稿人。"
     },
     {
       "id": "englishpod-dialogue-0247-011",
       "text": "Wow.",
       "startSec": 31.47,
-      "endSec": 31.97
+      "endSec": 31.97,
+      "zh": "哇。"
     },
     {
       "id": "englishpod-dialogue-0247-012",
       "text": "A real step up!",
       "startSec": 32.14,
-      "endSec": 33.16
+      "endSec": 33.16,
+      "zh": "真是上了一个台阶！"
     },
     {
       "id": "englishpod-dialogue-0247-013",
       "text": "Yes, I was responsible for restaurant and food reviews mostly.",
       "startSec": 33.34,
-      "endSec": 36.58
+      "endSec": 36.58,
+      "zh": "是的，我主要负责餐厅和美食评论。"
     },
     {
       "id": "englishpod-dialogue-0247-014",
       "text": "I spent three years in that position.",
       "startSec": 37.02,
-      "endSec": 38.58
+      "endSec": 38.58,
+      "zh": "我在那个职位上干了三年。"
     },
     {
       "id": "englishpod-dialogue-0247-015",
       "text": "But to be honest it wasn't an area of journalism I wanted to stay in long term.",
       "startSec": 39.04,
-      "endSec": 43.02
+      "endSec": 43.02,
+      "zh": "但说实话，那并不是我想长期从事的新闻领域。"
     },
     {
       "id": "englishpod-dialogue-0247-016",
       "text": "I see.",
       "startSec": 43.3,
-      "endSec": 44.02
+      "endSec": 44.02,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0247-017",
       "text": "So why did you decide to leave finally?",
       "startSec": 44.3,
-      "endSec": 46.28
+      "endSec": 46.28,
+      "zh": "那你最后为什么决定离开呢？"
     },
     {
       "id": "englishpod-dialogue-0247-018",
       "text": "I just felt that the paper couldn't offer me any new opportunities.",
       "startSec": 46.7,
-      "endSec": 50.02
+      "endSec": 50.02,
+      "zh": "我只是觉得那份报纸给不了我任何新的机会。"
     },
     {
       "id": "englishpod-dialogue-0247-019",
       "text": "I really needed a more challenging role to be honest.",
       "startSec": 50.36,
-      "endSec": 53.08
+      "endSec": 53.08,
+      "zh": "说实话，我真的很需要一个更有挑战性的职位。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "面试技巧5：谈论上一份工作",
+  "contentZh": "EnglishPod.com\n好的，现在我想多了解一下你上一份工作的情况。\n我看到你在《伦敦周刊》工作了将近四年。\n对吗？\n是的，没错。\n说实话，第一年对我来说挺难的。\n我当时真的更像是个实习生。\n我没有太多职责，觉得挺沮丧的。\n那后来是什么改变了呢？\n慢慢地，我证明了自己，新来的编辑很喜欢我，就把我提拔为特稿撰稿人。\n哇。\n真是上了一个台阶！\n是的，我主要负责餐厅和美食评论。\n我在那个职位上干了三年。\n但说实话，那并不是我想长期从事的新闻领域。\n我明白了。\n那你最后为什么决定离开呢？\n我只是觉得那份报纸给不了我任何新的机会。\n说实话，我真的很需要一个更有挑战性的职位。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "8d36878e324edd9666cea362218184e2c228db793a2df675a14f7c8dee453aa1",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

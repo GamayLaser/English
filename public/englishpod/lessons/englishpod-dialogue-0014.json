@@ -14,136 +14,166 @@
       "id": "englishpod-dialogue-0014-001",
       "text": "EnglishPod.com",
       "startSec": 1.52,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0014-002",
       "text": "Hello, I'm here to see Mr. Corleone.",
       "startSec": 12.42,
-      "endSec": 14.78
+      "endSec": 14.78,
+      "zh": "你好，我来见柯里昂先生。"
     },
     {
       "id": "englishpod-dialogue-0014-003",
       "text": "Right this way, sir.",
       "startSec": 15.08,
-      "endSec": 16.18
+      "endSec": 16.18,
+      "zh": "这边请，先生。"
     },
     {
       "id": "englishpod-dialogue-0014-004",
       "text": "Johnny,",
       "startSec": 25.84,
-      "endSec": 26.4
+      "endSec": 26.4,
+      "zh": "约翰尼，"
     },
     {
       "id": "englishpod-dialogue-0014-005",
       "text": "what can I do for you?",
       "startSec": 30.46,
-      "endSec": 31.66
+      "endSec": 31.66,
+      "zh": "我能为你做什么？"
     },
     {
       "id": "englishpod-dialogue-0014-006",
       "text": "Mr. Corleone, I'm really sorry to trouble you, but I need your help.",
       "startSec": 32.16,
-      "endSec": 35.82
+      "endSec": 35.82,
+      "zh": "柯里昂先生，很抱歉打扰您，但我需要您的帮助。"
     },
     {
       "id": "englishpod-dialogue-0014-007",
       "text": "Anything for you, Johnny.",
       "startSec": 36.12,
-      "endSec": 37.56
+      "endSec": 37.56,
+      "zh": "为你做什么都行，约翰尼。"
     },
     {
       "id": "englishpod-dialogue-0014-008",
       "text": "Your father was like a brother to me.",
       "startSec": 38.2,
-      "endSec": 40.08
+      "endSec": 40.08,
+      "zh": "你父亲对我来说就像亲兄弟。"
     },
     {
       "id": "englishpod-dialogue-0014-009",
       "text": "Well, sir, you see,",
       "startSec": 40.64,
-      "endSec": 42.34
+      "endSec": 42.34,
+      "zh": "嗯，先生，您看，"
     },
     {
       "id": "englishpod-dialogue-0014-010",
       "text": "this recession has hit me pretty hard.",
       "startSec": 42.92,
-      "endSec": 44.62
+      "endSec": 44.62,
+      "zh": "这次经济衰退对我打击很大。"
     },
     {
       "id": "englishpod-dialogue-0014-011",
       "text": "I lost my job and I'm in a lot of debt.",
       "startSec": 44.62,
-      "endSec": 46.86
+      "endSec": 46.86,
+      "zh": "我丢了工作，还欠了很多债。"
     },
     {
       "id": "englishpod-dialogue-0014-012",
       "text": "I see.",
       "startSec": 47.38,
-      "endSec": 48.34
+      "endSec": 48.34,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0014-013",
       "text": "Yeah, you know, I've got credit card bills, car payments, I've got to pay my mortgage.",
       "startSec": 49.24,
-      "endSec": 54.02
+      "endSec": 54.02,
+      "zh": "是啊，你知道，我有信用卡账单、车贷，还得还房贷。"
     },
     {
       "id": "englishpod-dialogue-0014-014",
       "text": "And on top of all that, I have to pay my son's college tuition.",
       "startSec": 54.38,
-      "endSec": 57.42
+      "endSec": 57.42,
+      "zh": "除此之外，我还得付我儿子的大学学费。"
     },
     {
       "id": "englishpod-dialogue-0014-015",
       "text": "So you're asking for a loan?",
       "startSec": 58.02,
-      "endSec": 59.8
+      "endSec": 59.8,
+      "zh": "所以你是想借钱？"
     },
     {
       "id": "englishpod-dialogue-0014-016",
       "text": "Well, I just thought maybe you could help me out.",
       "startSec": 60.74,
-      "endSec": 63.18
+      "endSec": 63.18,
+      "zh": "嗯，我只是想也许你能帮我一把。"
     },
     {
       "id": "englishpod-dialogue-0014-017",
       "text": "What?",
       "startSec": 63.62,
-      "endSec": 64.14
+      "endSec": 64.14,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0014-018",
       "text": "At a time like this?",
       "startSec": 64.76,
-      "endSec": 65.92
+      "endSec": 65.92,
+      "zh": "在这种时候？"
     },
     {
       "id": "englishpod-dialogue-0014-019",
       "text": "I'm broke too, you know.",
       "startSec": 66.48,
-      "endSec": 67.84
+      "endSec": 67.84,
+      "zh": "我也破产了，你知道。"
     },
     {
       "id": "englishpod-dialogue-0014-020",
       "text": "You're not the only one who's been hit by the recession.",
       "startSec": 68.28,
-      "endSec": 70.54
+      "endSec": 70.54,
+      "zh": "你不是唯一受经济衰退打击的人。"
     },
     {
       "id": "englishpod-dialogue-0014-021",
       "text": "I lost half my money in the stock market crash.",
       "startSec": 71.08,
-      "endSec": 73.38
+      "endSec": 73.38,
+      "zh": "我在股市崩盘中损失了一半的钱。"
     },
     {
       "id": "englishpod-dialogue-0014-022",
       "text": "Let's go on, get out of here.",
       "startSec": 73.38,
-      "endSec": 74.94
+      "endSec": 74.94,
+      "zh": "我们走吧，离开这里。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "我负债累累",
+  "contentZh": "EnglishPod.com\n你好，我来见柯里昂先生。\n这边请，先生。\n约翰尼，\n我能为你做什么？\n柯里昂先生，很抱歉打扰您，但我需要您的帮助。\n为你做什么都行，约翰尼。\n你父亲对我来说就像亲兄弟。\n嗯，先生，您看，\n这次经济衰退对我打击很大。\n我丢了工作，还欠了很多债。\n我明白了。\n是啊，你知道，我有信用卡账单、车贷，还得还房贷。\n除此之外，我还得付我儿子的大学学费。\n所以你是想借钱？\n嗯，我只是想也许你能帮我一把。\n什么？\n在这种时候？\n我也破产了，你知道。\n你不是唯一受经济衰退打击的人。\n我在股市崩盘中损失了一半的钱。\n我们走吧，离开这里。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "83b40467571b5670aa3daec04cfadb5d3a0f6c6959d5d07104baaa1d577f9790",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

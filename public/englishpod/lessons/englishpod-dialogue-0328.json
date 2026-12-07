@@ -14,154 +14,187 @@
       "id": "englishpod-dialogue-0328-001",
       "text": "EnglishPod.com",
       "startSec": 1.52,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0328-002",
       "text": "I'm Ushel.",
       "startSec": 7.06,
-      "endSec": 8.02
+      "endSec": 8.02,
+      "zh": "我是乌谢尔。"
     },
     {
       "id": "englishpod-dialogue-0328-003",
       "text": "Hi.",
       "startSec": 8.12,
-      "endSec": 8.46
+      "endSec": 8.46,
+      "zh": "嗨。"
     },
     {
       "id": "englishpod-dialogue-0328-004",
       "text": "I was hoping to see you.",
       "startSec": 8.7,
-      "endSec": 9.8
+      "endSec": 9.8,
+      "zh": "我正想见你呢。"
     },
     {
       "id": "englishpod-dialogue-0328-005",
       "text": "How have you been?",
       "startSec": 9.92,
-      "endSec": 10.64
+      "endSec": 10.64,
+      "zh": "你最近怎么样？"
     },
     {
       "id": "englishpod-dialogue-0328-006",
       "text": "How's the family?",
       "startSec": 10.74,
-      "endSec": 11.48
+      "endSec": 11.48,
+      "zh": "家里人都好吗？"
     },
     {
       "id": "englishpod-dialogue-0328-007",
       "text": "Oh, hello, Mr. Campbell.",
       "startSec": 11.9,
-      "endSec": 13.3
+      "endSec": 13.3,
+      "zh": "哦，你好，坎贝尔先生。"
     },
     {
       "id": "englishpod-dialogue-0328-008",
       "text": "I'm fine and Jack's doing well.",
       "startSec": 13.72,
-      "endSec": 15.5
+      "endSec": 15.5,
+      "zh": "我很好，杰克也挺好的。"
     },
     {
       "id": "englishpod-dialogue-0328-009",
       "text": "How are you?",
       "startSec": 15.92,
-      "endSec": 16.48
+      "endSec": 16.48,
+      "zh": "你呢？"
     },
     {
       "id": "englishpod-dialogue-0328-010",
       "text": "I'm fine, thanks.",
       "startSec": 16.68,
-      "endSec": 18.08
+      "endSec": 18.08,
+      "zh": "我很好，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0328-011",
       "text": "I got your report this morning.",
       "startSec": 18.3,
-      "endSec": 19.6
+      "endSec": 19.6,
+      "zh": "我今天早上收到了你的报告。"
     },
     {
       "id": "englishpod-dialogue-0328-012",
       "text": "Thanks for that.",
       "startSec": 20.0,
-      "endSec": 20.72
+      "endSec": 20.72,
+      "zh": "谢谢了。"
     },
     {
       "id": "englishpod-dialogue-0328-013",
       "text": "Are you joining the conference today?",
       "startSec": 20.88,
-      "endSec": 22.16
+      "endSec": 22.16,
+      "zh": "你今天参加会议吗？"
     },
     {
       "id": "englishpod-dialogue-0328-014",
       "text": "Yes, I'm leaving at 4 p.m.",
       "startSec": 22.46,
-      "endSec": 24.2
+      "endSec": 24.2,
+      "zh": "是的，我下午4点出发。"
     },
     {
       "id": "englishpod-dialogue-0328-015",
       "text": "Good.",
       "startSec": 24.32,
-      "endSec": 24.78
+      "endSec": 24.78,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0328-016",
       "text": "Well, we can discuss this more then.",
       "startSec": 24.92,
-      "endSec": 26.52
+      "endSec": 26.52,
+      "zh": "那我们可以到时候再详细讨论。"
     },
     {
       "id": "englishpod-dialogue-0328-017",
       "text": "But I think the figures are looking very good for this quarter.",
       "startSec": 26.9,
-      "endSec": 29.5
+      "endSec": 29.5,
+      "zh": "不过我觉得这个季度的数据看起来很不错。"
     },
     {
       "id": "englishpod-dialogue-0328-018",
       "text": "Yes, me too.",
       "startSec": 29.5,
-      "endSec": 30.58
+      "endSec": 30.58,
+      "zh": "是的，我也这么认为。"
     },
     {
       "id": "englishpod-dialogue-0328-019",
       "text": "I'm planning to discuss the advertising budget at the conference.",
       "startSec": 30.88,
-      "endSec": 33.46
+      "endSec": 33.46,
+      "zh": "我打算在会议上讨论广告预算。"
     },
     {
       "id": "englishpod-dialogue-0328-020",
       "text": "I don't think we should continue with the TV advertising.",
       "startSec": 33.78,
-      "endSec": 35.92
+      "endSec": 35.92,
+      "zh": "我觉得我们不应该继续做电视广告了。"
     },
     {
       "id": "englishpod-dialogue-0328-021",
       "text": "No, me neither.",
       "startSec": 36.22,
-      "endSec": 37.72
+      "endSec": 37.72,
+      "zh": "不，我也觉得不应该。"
     },
     {
       "id": "englishpod-dialogue-0328-022",
       "text": "It's far too expensive.",
       "startSec": 37.9,
-      "endSec": 39.02
+      "endSec": 39.02,
+      "zh": "那太贵了。"
     },
     {
       "id": "englishpod-dialogue-0328-023",
       "text": "Well, let's discuss this more at the conference.",
       "startSec": 39.56,
-      "endSec": 41.6
+      "endSec": 41.6,
+      "zh": "好吧，我们到会议上再详细讨论。"
     },
     {
       "id": "englishpod-dialogue-0328-024",
       "text": "Maybe we can share a taxi there?",
       "startSec": 41.82,
-      "endSec": 43.18
+      "endSec": 43.18,
+      "zh": "也许我们可以一起打车去？"
     },
     {
       "id": "englishpod-dialogue-0328-025",
       "text": "Yes, sure.",
       "startSec": 43.32,
-      "endSec": 44.08
+      "endSec": 44.08,
+      "zh": "好的，当然。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "办公室闲聊——交谈",
+  "contentZh": "EnglishPod.com\n我是乌谢尔。\n嗨。\n我正想见你呢。\n你最近怎么样？\n家里人都好吗？\n哦，你好，坎贝尔先生。\n我很好，杰克也挺好的。\n你呢？\n我很好，谢谢。\n我今天早上收到了你的报告。\n谢谢了。\n你今天参加会议吗？\n是的，我下午4点出发。\n好的。\n那我们可以到时候再详细讨论。\n不过我觉得这个季度的数据看起来很不错。\n是的，我也这么认为。\n我打算在会议上讨论广告预算。\n我觉得我们不应该继续做电视广告了。\n不，我也觉得不应该。\n那太贵了。\n好吧，我们到会议上再详细讨论。\n也许我们可以一起打车去？\n好的，当然。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "7f8398ec498ef3c69eabf4e73d249de010ca5d5a9d11ae7c8b00c2314374e991",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

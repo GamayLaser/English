@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0024-001",
       "text": "Do",
       "startSec": 2.34,
-      "endSec": 2.64
+      "endSec": 2.64,
+      "zh": "你们"
     },
     {
       "id": "englishpod-dialogue-0024-002",
       "text": "you two have any plans for the evening?",
       "startSec": 7.4,
-      "endSec": 9.08
+      "endSec": 9.08,
+      "zh": "两个今晚有什么计划吗？"
     },
     {
       "id": "englishpod-dialogue-0024-003",
       "text": "We were thinking of checking out a restaurant in the neighborhood.",
       "startSec": 9.4,
-      "endSec": 12.22
+      "endSec": 12.22,
+      "zh": "我们正想看看附近的一家餐厅。"
     },
     {
       "id": "englishpod-dialogue-0024-004",
       "text": "Do you have any suggestions?",
       "startSec": 12.42,
-      "endSec": 13.82
+      "endSec": 13.82,
+      "zh": "你有什么建议吗？"
     },
     {
       "id": "englishpod-dialogue-0024-005",
       "text": "I know this really nice Italian place.",
       "startSec": 14.28,
-      "endSec": 16.04
+      "endSec": 16.04,
+      "zh": "我知道一家很棒的意大利餐厅。"
     },
     {
       "id": "englishpod-dialogue-0024-006",
       "text": "The food is fantastic and the decor is beautiful.",
       "startSec": 16.14,
-      "endSec": 19.06
+      "endSec": 19.06,
+      "zh": "食物很棒，装潢也很漂亮。"
     },
     {
       "id": "englishpod-dialogue-0024-007",
       "text": "I'd recommend giving it a try.",
       "startSec": 19.4,
-      "endSec": 20.7
+      "endSec": 20.7,
+      "zh": "我建议你们去试试。"
     },
     {
       "id": "englishpod-dialogue-0024-008",
       "text": "Actually, I'm not all that crazy about Italian food.",
       "startSec": 21.42,
-      "endSec": 24.34
+      "endSec": 24.34,
+      "zh": "其实，我对意大利菜没那么感兴趣。"
     },
     {
       "id": "englishpod-dialogue-0024-009",
       "text": "I'm in the mood for something a bit lighter.",
       "startSec": 24.84,
-      "endSec": 26.82
+      "endSec": 26.82,
+      "zh": "我想吃点清淡的。"
     },
     {
       "id": "englishpod-dialogue-0024-010",
       "text": "In that case, I know a great little bistro.",
       "startSec": 27.24,
-      "endSec": 29.32
+      "endSec": 29.32,
+      "zh": "那样的话，我知道一家不错的小酒馆。"
     },
     {
       "id": "englishpod-dialogue-0024-011",
       "text": "They make a really tasty seafood platter.",
       "startSec": 29.54,
-      "endSec": 31.62
+      "endSec": 31.62,
+      "zh": "他们做的海鲜拼盘非常好吃。"
     },
     {
       "id": "englishpod-dialogue-0024-012",
       "text": "The fish is outstanding.",
       "startSec": 31.9,
-      "endSec": 33.22
+      "endSec": 33.22,
+      "zh": "鱼特别棒。"
     },
     {
       "id": "englishpod-dialogue-0024-013",
       "text": "It sounds fantastic, but I'm allergic to seafood, so...",
       "startSec": 33.22,
-      "endSec": 37.58
+      "endSec": 37.58,
+      "zh": "听起来很棒，但我对海鲜过敏，所以……"
     },
     {
       "id": "englishpod-dialogue-0024-014",
       "text": "Okay, well, let me think.",
       "startSec": 38.12,
-      "endSec": 40.16
+      "endSec": 40.16,
+      "zh": "好吧，让我想想。"
     },
     {
       "id": "englishpod-dialogue-0024-015",
       "text": "Oh,",
       "startSec": 40.54,
-      "endSec": 40.78
+      "endSec": 40.78,
+      "zh": "哦，"
     },
     {
       "id": "englishpod-dialogue-0024-016",
       "text": "I know this great little place.",
       "startSec": 42.24,
-      "endSec": 43.56
+      "endSec": 43.56,
+      "zh": "我知道一个很棒的小地方。"
     },
     {
       "id": "englishpod-dialogue-0024-017",
       "text": "It's just a hole in the wall, but they do the most amazing sandwiches.",
       "startSec": 43.66,
-      "endSec": 47.28
+      "endSec": 47.28,
+      "zh": "就是个小破店，但他们做的三明治最棒了。"
     },
     {
       "id": "englishpod-dialogue-0024-018",
       "text": "You gotta give them a try.",
       "startSec": 47.56,
-      "endSec": 48.72
+      "endSec": 48.72,
+      "zh": "你们一定要去试试。"
     },
     {
       "id": "englishpod-dialogue-0024-019",
       "text": "Ella, you took me there last time I visited, and I got food poisoning, remember?",
       "startSec": 49.62,
-      "endSec": 53.86
+      "endSec": 53.86,
+      "zh": "艾拉，上次我去的时候你带我去过那儿，结果我食物中毒了，记得吗？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "我们去哪儿吃？",
+  "contentZh": "你们\n两个今晚有什么计划吗？\n我们正想看看附近的一家餐厅。\n你有什么建议吗？\n我知道一家很棒的意大利餐厅。\n食物很棒，装潢也很漂亮。\n我建议你们去试试。\n其实，我对意大利菜没那么感兴趣。\n我想吃点清淡的。\n那样的话，我知道一家不错的小酒馆。\n他们做的海鲜拼盘非常好吃。\n鱼特别棒。\n听起来很棒，但我对海鲜过敏，所以……\n好吧，让我想想。\n哦，\n我知道一个很棒的小地方。\n就是个小破店，但他们做的三明治最棒了。\n你们一定要去试试。\n艾拉，上次我去的时候你带我去过那儿，结果我食物中毒了，记得吗？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "f9ce32c0575970aafcf43c0d7e4764560afde44244df29d643d37fafc064184a",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

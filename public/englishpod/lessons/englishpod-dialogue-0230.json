@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0230-001",
       "text": "EnglishPod.com I've",
       "startSec": 1.38,
-      "endSec": 3.6
+      "endSec": 3.6,
+      "zh": "EnglishPod.com 我"
     },
     {
       "id": "englishpod-dialogue-0230-002",
       "text": "decided to grow my own garden.",
       "startSec": 5.97,
-      "endSec": 7.57
+      "endSec": 7.57,
+      "zh": "决定自己种个花园。"
     },
     {
       "id": "englishpod-dialogue-0230-003",
       "text": "What?",
       "startSec": 7.77,
-      "endSec": 8.21
+      "endSec": 8.21,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0230-004",
       "text": "You don't know the first thing about gardening.",
       "startSec": 8.83,
-      "endSec": 10.75
+      "endSec": 10.75,
+      "zh": "你对园艺一窍不通。"
     },
     {
       "id": "englishpod-dialogue-0230-005",
       "text": "On the contrary, I've been reading a lot of books about the subject.",
       "startSec": 11.05,
-      "endSec": 14.07
+      "endSec": 14.07,
+      "zh": "恰恰相反，我读了很多关于这个主题的书。"
     },
     {
       "id": "englishpod-dialogue-0230-006",
       "text": "Oh yeah?",
       "startSec": 14.61,
-      "endSec": 15.25
+      "endSec": 15.25,
+      "zh": "哦，是吗？"
     },
     {
       "id": "englishpod-dialogue-0230-007",
       "text": "Tell me then, smarty pants.",
       "startSec": 15.41,
-      "endSec": 16.81
+      "endSec": 16.81,
+      "zh": "那你告诉我，聪明鬼。"
     },
     {
       "id": "englishpod-dialogue-0230-008",
       "text": "How do you go about setting up your garden?",
       "startSec": 17.25,
-      "endSec": 19.67
+      "endSec": 19.67,
+      "zh": "你打算怎么着手建你的花园？"
     },
     {
       "id": "englishpod-dialogue-0230-009",
       "text": "Well, first I need to buy some things such as fertilizer, seeds and tools.",
       "startSec": 20.13,
-      "endSec": 24.07
+      "endSec": 24.07,
+      "zh": "嗯，首先我需要买些东西，比如肥料、种子和工具。"
     },
     {
       "id": "englishpod-dialogue-0230-010",
       "text": "What type of tools?",
       "startSec": 24.32,
-      "endSec": 25.56
+      "endSec": 25.56,
+      "zh": "什么类型的工具？"
     },
     {
       "id": "englishpod-dialogue-0230-011",
       "text": "You know, the basics.",
       "startSec": 25.86,
-      "endSec": 26.86
+      "endSec": 26.86,
+      "zh": "你知道的，基本的那些。"
     },
     {
       "id": "englishpod-dialogue-0230-012",
       "text": "A rake, shovel, spade, and a hoe.",
       "startSec": 27.08,
-      "endSec": 29.04
+      "endSec": 29.04,
+      "zh": "耙子、铲子、铁锹和锄头。"
     },
     {
       "id": "englishpod-dialogue-0230-013",
       "text": "Right.",
       "startSec": 29.14,
-      "endSec": 29.62
+      "endSec": 29.62,
+      "zh": "对。"
     },
     {
       "id": "englishpod-dialogue-0230-014",
       "text": "Well, it seems like you have all your bases covered.",
       "startSec": 29.74,
-      "endSec": 32.3
+      "endSec": 32.3,
+      "zh": "嗯，看来你考虑得很周全。"
     },
     {
       "id": "englishpod-dialogue-0230-015",
       "text": "What's next?",
       "startSec": 32.56,
-      "endSec": 33.32
+      "endSec": 33.32,
+      "zh": "接下来呢？"
     },
     {
       "id": "englishpod-dialogue-0230-016",
       "text": "I'll till the soil and then sow the seeds.",
       "startSec": 33.64,
-      "endSec": 35.82
+      "endSec": 35.82,
+      "zh": "我会翻土，然后播种。"
     },
     {
       "id": "englishpod-dialogue-0230-017",
       "text": "I'll then add some fertilizer and voila!",
       "startSec": 36.04,
-      "endSec": 38.02
+      "endSec": 38.02,
+      "zh": "然后加些肥料，瞧！"
     },
     {
       "id": "englishpod-dialogue-0230-018",
       "text": "Gardening all done!",
       "startSec": 38.32,
-      "endSec": 39.5
+      "endSec": 39.5,
+      "zh": "园艺就全搞定了！"
     },
     {
       "id": "englishpod-dialogue-0230-019",
       "text": "Well, good luck with your garden, especially considering we're in the dry season and it won't rain for the next three months.",
       "startSec": 39.92,
-      "endSec": 46.14
+      "endSec": 46.14,
+      "zh": "嗯，祝你的花园好运，尤其是考虑到我们现在是旱季，接下来三个月都不会下雨。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "周末园艺",
+  "contentZh": "EnglishPod.com 我\n决定自己种个花园。\n什么？\n你对园艺一窍不通。\n恰恰相反，我读了很多关于这个主题的书。\n哦，是吗？\n那你告诉我，聪明鬼。\n你打算怎么着手建你的花园？\n嗯，首先我需要买些东西，比如肥料、种子和工具。\n什么类型的工具？\n你知道的，基本的那些。\n耙子、铲子、铁锹和锄头。\n对。\n嗯，看来你考虑得很周全。\n接下来呢？\n我会翻土，然后播种。\n然后加些肥料，瞧！\n园艺就全搞定了！\n嗯，祝你的花园好运，尤其是考虑到我们现在是旱季，接下来三个月都不会下雨。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "0de78f0a9e3fa8b4fa8b7bb9e73ac3d1c8c94ceefef6ee86a577a45900d40b22",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

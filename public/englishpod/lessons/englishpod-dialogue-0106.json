@@ -14,154 +14,187 @@
       "id": "englishpod-dialogue-0106-001",
       "text": "EnglishPod.com",
       "startSec": 1.62,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0106-002",
       "text": "Yeah, I just moved here and I'd like to activate my cell phone and I'm not sure if I should go with a prepaid plan or a monthly rate plan.",
       "startSec": 5.58,
-      "endSec": 13.96
+      "endSec": 13.96,
+      "zh": "对，我刚搬到这里，想开通手机，但不确定该选预付费套餐还是月租套餐。"
     },
     {
       "id": "englishpod-dialogue-0106-003",
       "text": "I see.",
       "startSec": 14.4,
-      "endSec": 15.16
+      "endSec": 15.16,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0106-004",
       "text": "Well, can I have a look at your phone?",
       "startSec": 15.62,
-      "endSec": 16.8
+      "endSec": 16.8,
+      "zh": "那，我能看一下您的手机吗？"
     },
     {
       "id": "englishpod-dialogue-0106-005",
       "text": "Unfortunately, this phone can't be used in the US.",
       "startSec": 17.94,
-      "endSec": 20.16
+      "endSec": 20.16,
+      "zh": "很遗憾，这部手机在美国不能用。"
     },
     {
       "id": "englishpod-dialogue-0106-006",
       "text": "It's not compatible with our 3G network.",
       "startSec": 20.22,
-      "endSec": 22.12
+      "endSec": 22.12,
+      "zh": "它不兼容我们的3G网络。"
     },
     {
       "id": "englishpod-dialogue-0106-007",
       "text": "What?",
       "startSec": 22.66,
-      "endSec": 23.2
+      "endSec": 23.2,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0106-008",
       "text": "Really?",
       "startSec": 23.54,
-      "endSec": 24.08
+      "endSec": 24.08,
+      "zh": "真的吗？"
     },
     {
       "id": "englishpod-dialogue-0106-009",
       "text": "I don't really want to have to buy a new phone.",
       "startSec": 24.52,
-      "endSec": 27.28
+      "endSec": 27.28,
+      "zh": "我真不想再买一部新手机。"
     },
     {
       "id": "englishpod-dialogue-0106-010",
       "text": "Well, you're in luck.",
       "startSec": 27.28,
-      "endSec": 28.12
+      "endSec": 28.12,
+      "zh": "那您运气不错。"
     },
     {
       "id": "englishpod-dialogue-0106-011",
       "text": "You see, if you sign up for our three-year plan, we'll throw in a handset for free.",
       "startSec": 28.2,
-      "endSec": 31.5
+      "endSec": 31.5,
+      "zh": "您看，如果您签约我们的三年套餐，我们会免费送您一部手机。"
     },
     {
       "id": "englishpod-dialogue-0106-012",
       "text": "Really?",
       "startSec": 31.8,
-      "endSec": 32.26
+      "endSec": 32.26,
+      "zh": "真的吗？"
     },
     {
       "id": "englishpod-dialogue-0106-013",
       "text": "What's the catch?",
       "startSec": 32.42,
-      "endSec": 33.38
+      "endSec": 33.38,
+      "zh": "有什么附加条件吗？"
     },
     {
       "id": "englishpod-dialogue-0106-014",
       "text": "There's no catch.",
       "startSec": 33.38,
-      "endSec": 34.16
+      "endSec": 34.16,
+      "zh": "没有任何附加条件。"
     },
     {
       "id": "englishpod-dialogue-0106-015",
       "text": "You just choose a plan, sign a three-year contract, and that's it.",
       "startSec": 34.44,
-      "endSec": 37.22
+      "endSec": 37.22,
+      "zh": "您只需选一个套餐，签一份三年合同，就这些。"
     },
     {
       "id": "englishpod-dialogue-0106-016",
       "text": "Actually, we're running a special promotion right now, and we're giving away a BlackBerry Curve with our special mega-value, $40 plan.",
       "startSec": 37.42,
-      "endSec": 43.76
+      "endSec": 43.76,
+      "zh": "实际上，我们现在正在做特别促销，只要选择我们超值40美元套餐，就免费赠送一部黑莓Curve手机。"
     },
     {
       "id": "englishpod-dialogue-0106-017",
       "text": "So, what does this plan include?",
       "startSec": 44.22,
-      "endSec": 46.52
+      "endSec": 46.52,
+      "zh": "那这个套餐包含什么？"
     },
     {
       "id": "englishpod-dialogue-0106-018",
       "text": "Well, you get 900 anytime minutes, and you can also enjoy free mobile-to-mobile calling to other Tell Mobile clients.",
       "startSec": 46.96,
-      "endSec": 53.2
+      "endSec": 53.2,
+      "zh": "您有900分钟任意时段通话，还可以免费与其他Tell Mobile客户进行手机对手机通话。"
     },
     {
       "id": "englishpod-dialogue-0106-019",
       "text": "A thousand text messages per month and unlimited evening and weekend minutes.",
       "startSec": 53.44,
-      "endSec": 57.08
+      "endSec": 57.08,
+      "zh": "每月一千条短信，以及晚间和周末无限通话分钟数。"
     },
     {
       "id": "englishpod-dialogue-0106-020",
       "text": "Oh, and we also offer a rollover option.",
       "startSec": 57.28,
-      "endSec": 59.8
+      "endSec": 59.8,
+      "zh": "哦，我们还提供未用分钟数累积到下月的选项。"
     },
     {
       "id": "englishpod-dialogue-0106-021",
       "text": "Wow.",
       "startSec": 60.06,
-      "endSec": 60.74
+      "endSec": 60.74,
+      "zh": "哇。"
     },
     {
       "id": "englishpod-dialogue-0106-022",
       "text": "All this for $40 per month.",
       "startSec": 61.06,
-      "endSec": 63.28
+      "endSec": 63.28,
+      "zh": "所有这些每月只要40美元。"
     },
     {
       "id": "englishpod-dialogue-0106-023",
       "text": "That's right.",
       "startSec": 63.28,
-      "endSec": 63.8
+      "endSec": 63.8,
+      "zh": "没错。"
     },
     {
       "id": "englishpod-dialogue-0106-024",
       "text": "Plus the activation fee and the emergency services fee, the monthly service fee, and...",
       "startSec": 63.92,
-      "endSec": 68.82
+      "endSec": 68.82,
+      "zh": "再加上激活费、紧急服务费、每月服务费，还有……"
     },
     {
       "id": "englishpod-dialogue-0106-025",
       "text": "Oh, and any charges for extra minutes and...",
       "startSec": 68.82,
-      "endSec": 71.58
+      "endSec": 71.58,
+      "zh": "哦，还有超出分钟数的费用，以及……"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "手机套餐",
+  "contentZh": "EnglishPod.com\n对，我刚搬到这里，想开通手机，但不确定该选预付费套餐还是月租套餐。\n我明白了。\n那，我能看一下您的手机吗？\n很遗憾，这部手机在美国不能用。\n它不兼容我们的3G网络。\n什么？\n真的吗？\n我真不想再买一部新手机。\n那您运气不错。\n您看，如果您签约我们的三年套餐，我们会免费送您一部手机。\n真的吗？\n有什么附加条件吗？\n没有任何附加条件。\n您只需选一个套餐，签一份三年合同，就这些。\n实际上，我们现在正在做特别促销，只要选择我们超值40美元套餐，就免费赠送一部黑莓Curve手机。\n那这个套餐包含什么？\n您有900分钟任意时段通话，还可以免费与其他Tell Mobile客户进行手机对手机通话。\n每月一千条短信，以及晚间和周末无限通话分钟数。\n哦，我们还提供未用分钟数累积到下月的选项。\n哇。\n所有这些每月只要40美元。\n没错。\n再加上激活费、紧急服务费、每月服务费，还有……\n哦，还有超出分钟数的费用，以及……",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "12e738264bcba1ae25933fecd7a849f7ecc849557ab74409649dec3f81fb8d8d",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

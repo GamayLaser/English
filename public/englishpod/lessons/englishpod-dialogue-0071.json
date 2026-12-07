@@ -14,82 +14,103 @@
       "id": "englishpod-dialogue-0071-001",
       "text": "Hey man, what do you have on tap?",
       "startSec": 10.38,
-      "endSec": 12.12
+      "endSec": 12.12,
+      "zh": "嘿，伙计，你们有什么生啤？"
     },
     {
       "id": "englishpod-dialogue-0071-002",
       "text": "Heineken and Budweiser.",
       "startSec": 12.62,
-      "endSec": 14.1
+      "endSec": 14.1,
+      "zh": "喜力和百威。"
     },
     {
       "id": "englishpod-dialogue-0071-003",
       "text": "We have a two for one happy hour special.",
       "startSec": 14.3,
-      "endSec": 16.02
+      "endSec": 16.02,
+      "zh": "我们有欢乐时光买一送一特惠。"
     },
     {
       "id": "englishpod-dialogue-0071-004",
       "text": "Cool.",
       "startSec": 16.66,
-      "endSec": 17.02
+      "endSec": 17.02,
+      "zh": "酷。"
     },
     {
       "id": "englishpod-dialogue-0071-005",
       "text": "Give me a pint of Heineken and half a pint of Bud.",
       "startSec": 17.36,
-      "endSec": 19.6
+      "endSec": 19.6,
+      "zh": "给我一品脱喜力和半品脱百威。"
     },
     {
       "id": "englishpod-dialogue-0071-006",
       "text": "Okay.",
       "startSec": 20.02,
-      "endSec": 20.52
+      "endSec": 20.52,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0071-007",
       "text": "Pint of Heineken, half a pint of Bud for table six.",
       "startSec": 21.48,
-      "endSec": 23.5
+      "endSec": 23.5,
+      "zh": "六号桌，一品脱喜力，半品脱百威。"
     },
     {
       "id": "englishpod-dialogue-0071-008",
       "text": "What about some appetizers?",
       "startSec": 24.56,
-      "endSec": 25.64
+      "endSec": 25.64,
+      "zh": "来点开胃菜怎么样？"
     },
     {
       "id": "englishpod-dialogue-0071-009",
       "text": "Sure.",
       "startSec": 26.9,
-      "endSec": 27.28
+      "endSec": 27.28,
+      "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0071-010",
       "text": "Let's have some nachos and mozzarella sticks.",
       "startSec": 27.5,
-      "endSec": 31.22
+      "endSec": 31.22,
+      "zh": "我们来点玉米片和马苏里拉芝士条。"
     },
     {
       "id": "englishpod-dialogue-0071-011",
       "text": "Okay.",
       "startSec": 31.72,
-      "endSec": 32.16
+      "endSec": 32.16,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0071-012",
       "text": "That'll be 80 bucks.",
       "startSec": 32.24,
-      "endSec": 33.16
+      "endSec": 33.16,
+      "zh": "一共80美元。"
     },
     {
       "id": "englishpod-dialogue-0071-013",
       "text": "What?",
       "startSec": 33.5,
-      "endSec": 33.88
+      "endSec": 33.88,
+      "zh": "什么？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "欢乐时光",
+  "contentZh": "嘿，伙计，你们有什么生啤？\n喜力和百威。\n我们有欢乐时光买一送一特惠。\n酷。\n给我一品脱喜力和半品脱百威。\n好的。\n六号桌，一品脱喜力，半品脱百威。\n来点开胃菜怎么样？\n当然。\n我们来点玉米片和马苏里拉芝士条。\n好的。\n一共80美元。\n什么？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "847eba609c5492ff611c7b474b3183e5cfe1e6f5c6d3a02f64d07d5e74a44fc3",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

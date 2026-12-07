@@ -14,280 +14,334 @@
       "id": "englishpod-dialogue-0218-001",
       "text": "EnglishPod.com",
       "startSec": 1.5,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0218-002",
       "text": "Joanne, let's not make this divorce any more acrimonious than it already is, okay?",
       "startSec": 5.13,
-      "endSec": 10.67
+      "endSec": 10.67,
+      "zh": "乔安妮，我们别让这场离婚变得比现在更剑拔弩张了，好吗？"
     },
     {
       "id": "englishpod-dialogue-0218-003",
       "text": "Let's just get down to business and start dividing this stuff up fairly so we can go our separate ways, alright?",
       "startSec": 11.05,
-      "endSec": 15.75
+      "endSec": 15.75,
+      "zh": "我们就直接谈正事，开始公平地分东西，然后各走各的路，行吗？"
     },
     {
       "id": "englishpod-dialogue-0218-004",
       "text": "Fine with me.",
       "startSec": 15.89,
-      "endSec": 16.77
+      "endSec": 16.77,
+      "zh": "我没意见。"
     },
     {
       "id": "englishpod-dialogue-0218-005",
       "text": "I just want to get this over with.",
       "startSec": 16.95,
-      "endSec": 18.47
+      "endSec": 18.47,
+      "zh": "我只想快点结束这件事。"
     },
     {
       "id": "englishpod-dialogue-0218-006",
       "text": "It's important we make a clean break.",
       "startSec": 18.69,
-      "endSec": 20.49
+      "endSec": 20.49,
+      "zh": "重要的是我们断得干干净净。"
     },
     {
       "id": "englishpod-dialogue-0218-007",
       "text": "I should have signed a prenup.",
       "startSec": 21.13,
-      "endSec": 22.91
+      "endSec": 22.91,
+      "zh": "我当初就该签婚前协议。"
     },
     {
       "id": "englishpod-dialogue-0218-008",
       "text": "What was that?",
       "startSec": 23.11,
-      "endSec": 23.73
+      "endSec": 23.73,
+      "zh": "你说什么？"
     },
     {
       "id": "englishpod-dialogue-0218-009",
       "text": "Nothing!",
       "startSec": 23.99,
-      "endSec": 24.49
+      "endSec": 24.49,
+      "zh": "没什么！"
     },
     {
       "id": "englishpod-dialogue-0218-010",
       "text": "Anyway, you're right.",
       "startSec": 25.05,
-      "endSec": 26.13
+      "endSec": 26.13,
+      "zh": "总之，你说得对。"
     },
     {
       "id": "englishpod-dialogue-0218-011",
       "text": "There's no reason this has to be nasty.",
       "startSec": 26.13,
-      "endSec": 27.71
+      "endSec": 27.71,
+      "zh": "没必要把这事搞得很不愉快。"
     },
     {
       "id": "englishpod-dialogue-0218-012",
       "text": "My lawyer tells me that you've accepted our alimony proposal and the division of property.",
       "startSec": 28.09,
-      "endSec": 32.21
+      "endSec": 32.21,
+      "zh": "我的律师告诉我，你已经接受了我们的赡养费方案和财产分割方案。"
     },
     {
       "id": "englishpod-dialogue-0218-013",
       "text": "as well as the custody agreement.",
       "startSec": 32.39,
-      "endSec": 33.99
+      "endSec": 33.99,
+      "zh": "还有监护权协议。"
     },
     {
       "id": "englishpod-dialogue-0218-014",
       "text": "I keep the cat and you get the dog, so that's done.",
       "startSec": 34.31,
-      "endSec": 37.15
+      "endSec": 37.15,
+      "zh": "我养猫，你养狗，这事就这么定了。"
     },
     {
       "id": "englishpod-dialogue-0218-015",
       "text": "Finally.",
       "startSec": 37.65,
-      "endSec": 38.29
+      "endSec": 38.29,
+      "zh": "终于。"
     },
     {
       "id": "englishpod-dialogue-0218-016",
       "text": "Well, let's not go there, Joanne.",
       "startSec": 38.91,
-      "endSec": 40.61
+      "endSec": 40.61,
+      "zh": "好了，我们别说这个了，乔安妮。"
     },
     {
       "id": "englishpod-dialogue-0218-017",
       "text": "Okay, so let's start with the record collection.",
       "startSec": 41.19,
-      "endSec": 43.61
+      "endSec": 43.61,
+      "zh": "好，那我们从唱片收藏开始吧。"
     },
     {
       "id": "englishpod-dialogue-0218-018",
       "text": "I'll take the albums I contributed, and you can have your cheesy disco albums back.",
       "startSec": 44.17,
-      "endSec": 48.57
+      "endSec": 48.57,
+      "zh": "我拿我带来的那些专辑，你可以把你的那些俗气的迪斯科专辑拿回去。"
     },
     {
       "id": "englishpod-dialogue-0218-019",
       "text": "Fine, but I'm keeping the antique gramophone as my grandfather gave it to me.",
       "startSec": 48.89,
-      "endSec": 52.85
+      "endSec": 52.85,
+      "zh": "行，但我要留着那台古董留声机，因为那是我祖父送给我的。"
     },
     {
       "id": "englishpod-dialogue-0218-020",
       "text": "I believe that was a wedding present to both of us, Joanne, and you hardly ever use it.",
       "startSec": 53.31,
-      "endSec": 58.23
+      "endSec": 58.23,
+      "zh": "我记得那是送给我们俩的结婚礼物，乔安妮，而且你几乎没用过。"
     },
     {
       "id": "englishpod-dialogue-0218-021",
       "text": "He's my grandfather, and he never really liked you anyway.",
       "startSec": 58.29,
-      "endSec": 61.75
+      "endSec": 61.75,
+      "zh": "他是我祖父，而且他本来就不怎么喜欢你。"
     },
     {
       "id": "englishpod-dialogue-0218-022",
       "text": "Whatever!",
       "startSec": 62.01,
-      "endSec": 62.69
+      "endSec": 62.69,
+      "zh": "随便！"
     },
     {
       "id": "englishpod-dialogue-0218-023",
       "text": "Alright, I'll concede the silly gramophone if you agree that I get the silver tea set.",
       "startSec": 63.37,
-      "endSec": 67.85
+      "endSec": 67.85,
+      "zh": "好吧，如果你同意我拿那套银茶具，我就让出那台可笑的留声机。"
     },
     {
       "id": "englishpod-dialogue-0218-024",
       "text": "How typical!",
       "startSec": 67.95,
-      "endSec": 68.79
+      "endSec": 68.79,
+      "zh": "真典型！"
     },
     {
       "id": "englishpod-dialogue-0218-025",
       "text": "When are you ever going to use a silver tea set?",
       "startSec": 69.15,
-      "endSec": 71.69
+      "endSec": 71.69,
+      "zh": "你什么时候会用得上一套银茶具？"
     },
     {
       "id": "englishpod-dialogue-0218-026",
       "text": "Fine, I don't want to drag this out any more than necessary.",
       "startSec": 72.07,
-      "endSec": 75.03
+      "endSec": 75.03,
+      "zh": "行，我不想再拖下去了。"
     },
     {
       "id": "englishpod-dialogue-0218-027",
       "text": "What's next?",
       "startSec": 75.75,
-      "endSec": 76.47
+      "endSec": 76.47,
+      "zh": "接下来是什么？"
     },
     {
       "id": "englishpod-dialogue-0218-028",
       "text": "What about these old photographs?",
       "startSec": 77.2,
-      "endSec": 78.54
+      "endSec": 78.54,
+      "zh": "这些旧照片怎么办？"
     },
     {
       "id": "englishpod-dialogue-0218-029",
       "text": "Which ones?",
       "startSec": 79.36,
-      "endSec": 80.06
+      "endSec": 80.06,
+      "zh": "哪些？"
     },
     {
       "id": "englishpod-dialogue-0218-030",
       "text": "Let me have a look.",
       "startSec": 80.72,
-      "endSec": 81.52
+      "endSec": 81.52,
+      "zh": "让我看看。"
     },
     {
       "id": "englishpod-dialogue-0218-031",
       "text": "Oh well, look at that.",
       "startSec": 82.51,
-      "endSec": 83.57
+      "endSec": 83.57,
+      "zh": "哦，看这个。"
     },
     {
       "id": "englishpod-dialogue-0218-032",
       "text": "That brings back memories.",
       "startSec": 84.39,
-      "endSec": 85.73
+      "endSec": 85.73,
+      "zh": "这勾起了回忆。"
     },
     {
       "id": "englishpod-dialogue-0218-033",
       "text": "Remember that?",
       "startSec": 86.51,
-      "endSec": 87.19
+      "endSec": 87.19,
+      "zh": "还记得吗？"
     },
     {
       "id": "englishpod-dialogue-0218-034",
       "text": "Our trip to Italy, I remember that day.",
       "startSec": 88.33,
-      "endSec": 91.01
+      "endSec": 91.01,
+      "zh": "我们的意大利之旅，我记得那天。"
     },
     {
       "id": "englishpod-dialogue-0218-035",
       "text": "We were going to visit the Trevi Fountain, and we got caught in the rain.",
       "startSec": 91.26,
-      "endSec": 94.78
+      "endSec": 94.78,
+      "zh": "我们本来要去参观特雷维喷泉，结果淋了雨。"
     },
     {
       "id": "englishpod-dialogue-0218-036",
       "text": "And he looked so adorable with your hair all wet.",
       "startSec": 94.84,
-      "endSec": 97.46
+      "endSec": 97.46,
+      "zh": "你头发全湿了，看起来可爱极了。"
     },
     {
       "id": "englishpod-dialogue-0218-037",
       "text": "I did take a picture of you standing there in that little alley, smiling and laughing in the rain.",
       "startSec": 98.12,
-      "endSec": 102.86
+      "endSec": 102.86,
+      "zh": "我确实拍了一张你站在那条小巷里的照片，你在雨中笑着。"
     },
     {
       "id": "englishpod-dialogue-0218-038",
       "text": "Oh, we really did have fun back then, didn't we?",
       "startSec": 103.26,
-      "endSec": 105.98
+      "endSec": 105.98,
+      "zh": "哦，我们那时候真的很开心，不是吗？"
     },
     {
       "id": "englishpod-dialogue-0218-039",
       "text": "Oh, Joanne,",
       "startSec": 106.62,
-      "endSec": 107.54
+      "endSec": 107.54,
+      "zh": "哦，乔安妮，"
     },
     {
       "id": "englishpod-dialogue-0218-040",
       "text": "are we making a big mistake?",
       "startSec": 108.12,
-      "endSec": 109.4
+      "endSec": 109.4,
+      "zh": "我们是不是犯了个大错？"
     },
     {
       "id": "englishpod-dialogue-0218-041",
       "text": "I know our relationship has been on the rocks for some time, but are you sure we can't reconcile and try again?",
       "startSec": 110.25,
-      "endSec": 115.63
+      "endSec": 115.63,
+      "zh": "我知道我们的关系已经岌岌可危一段时间了，但你确定我们不能和好再试一次吗？"
     },
     {
       "id": "englishpod-dialogue-0218-042",
       "text": "I still love you.",
       "startSec": 116.21,
-      "endSec": 117.17
+      "endSec": 117.17,
+      "zh": "我还爱着你。"
     },
     {
       "id": "englishpod-dialogue-0218-043",
       "text": "Oh, Jeff, I love you too!",
       "startSec": 117.45,
-      "endSec": 119.31
+      "endSec": 119.31,
+      "zh": "哦，杰夫，我也爱你！"
     },
     {
       "id": "englishpod-dialogue-0218-044",
       "text": "I'm so glad we didn't have to decide who keeps the motorcycle.",
       "startSec": 119.79,
-      "endSec": 123.23
+      "endSec": 123.23,
+      "zh": "我真高兴我们不用决定谁留着摩托车。"
     },
     {
       "id": "englishpod-dialogue-0218-045",
       "text": "The motorcycle?",
       "startSec": 123.71,
-      "endSec": 124.53
+      "endSec": 124.53,
+      "zh": "摩托车？"
     },
     {
       "id": "englishpod-dialogue-0218-046",
       "text": "But that's mine!",
       "startSec": 124.83,
-      "endSec": 125.57
+      "endSec": 125.57,
+      "zh": "但那是我的！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "离婚谈判",
+  "contentZh": "EnglishPod.com\n乔安妮，我们别让这场离婚变得比现在更剑拔弩张了，好吗？\n我们就直接谈正事，开始公平地分东西，然后各走各的路，行吗？\n我没意见。\n我只想快点结束这件事。\n重要的是我们断得干干净净。\n我当初就该签婚前协议。\n你说什么？\n没什么！\n总之，你说得对。\n没必要把这事搞得很不愉快。\n我的律师告诉我，你已经接受了我们的赡养费方案和财产分割方案。\n还有监护权协议。\n我养猫，你养狗，这事就这么定了。\n终于。\n好了，我们别说这个了，乔安妮。\n好，那我们从唱片收藏开始吧。\n我拿我带来的那些专辑，你可以把你的那些俗气的迪斯科专辑拿回去。\n行，但我要留着那台古董留声机，因为那是我祖父送给我的。\n我记得那是送给我们俩的结婚礼物，乔安妮，而且你几乎没用过。\n他是我祖父，而且他本来就不怎么喜欢你。\n随便！\n好吧，如果你同意我拿那套银茶具，我就让出那台可笑的留声机。\n真典型！\n你什么时候会用得上一套银茶具？\n行，我不想再拖下去了。\n接下来是什么？\n这些旧照片怎么办？\n哪些？\n让我看看。\n哦，看这个。\n这勾起了回忆。\n还记得吗？\n我们的意大利之旅，我记得那天。\n我们本来要去参观特雷维喷泉，结果淋了雨。\n你头发全湿了，看起来可爱极了。\n我确实拍了一张你站在那条小巷里的照片，你在雨中笑着。\n哦，我们那时候真的很开心，不是吗？\n哦，乔安妮，\n我们是不是犯了个大错？\n我知道我们的关系已经岌岌可危一段时间了，但你确定我们不能和好再试一次吗？\n我还爱着你。\n哦，杰夫，我也爱你！\n我真高兴我们不用决定谁留着摩托车。\n摩托车？\n但那是我的！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "04138a4f57e87a9e8f70ebde0b854ee116365abf6a33d73722037de5c2880330",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

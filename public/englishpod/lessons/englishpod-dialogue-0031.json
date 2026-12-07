@@ -14,160 +14,194 @@
       "id": "englishpod-dialogue-0031-001",
       "text": "EnglishPod.com",
       "startSec": 1.52,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0031-002",
       "text": "Hello, Samantha speaking.",
       "startSec": 10.5,
-      "endSec": 11.82
+      "endSec": 11.82,
+      "zh": "你好，我是萨曼莎。"
     },
     {
       "id": "englishpod-dialogue-0031-003",
       "text": "Hi, Samantha.",
       "startSec": 12.4,
-      "endSec": 13.02
+      "endSec": 13.02,
+      "zh": "嗨，萨曼莎。"
     },
     {
       "id": "englishpod-dialogue-0031-004",
       "text": "This is Angela calling.",
       "startSec": 13.44,
-      "endSec": 14.46
+      "endSec": 14.46,
+      "zh": "我是安吉拉。"
     },
     {
       "id": "englishpod-dialogue-0031-005",
       "text": "Oh, hi, Angela.",
       "startSec": 14.76,
-      "endSec": 15.5
+      "endSec": 15.5,
+      "zh": "哦，嗨，安吉拉。"
     },
     {
       "id": "englishpod-dialogue-0031-006",
       "text": "What's up?",
       "startSec": 15.6,
-      "endSec": 16.0
+      "endSec": 16.0,
+      "zh": "怎么了？"
     },
     {
       "id": "englishpod-dialogue-0031-007",
       "text": "I'm just calling about our meeting today.",
       "startSec": 16.4,
-      "endSec": 18.34
+      "endSec": 18.34,
+      "zh": "我打电话来是想说说我们今天开会的事。"
     },
     {
       "id": "englishpod-dialogue-0031-008",
       "text": "I wonder, is it possible to reschedule our appointment in the afternoon?",
       "startSec": 19.02,
-      "endSec": 22.8
+      "endSec": 22.8,
+      "zh": "我想知道，能不能把下午的约改个时间？"
     },
     {
       "id": "englishpod-dialogue-0031-009",
       "text": "I have a bit of an emergency that I need to take care of.",
       "startSec": 23.2,
-      "endSec": 26.16
+      "endSec": 26.16,
+      "zh": "我有点急事要处理。"
     },
     {
       "id": "englishpod-dialogue-0031-010",
       "text": "Let me see.",
       "startSec": 26.64,
-      "endSec": 27.54
+      "endSec": 27.54,
+      "zh": "让我看看。"
     },
     {
       "id": "englishpod-dialogue-0031-011",
       "text": "It shouldn't be too much of a problem.",
       "startSec": 27.98,
-      "endSec": 29.12
+      "endSec": 29.12,
+      "zh": "应该没什么大问题。"
     },
     {
       "id": "englishpod-dialogue-0031-012",
       "text": "I'm really sorry.",
       "startSec": 29.12,
-      "endSec": 30.72
+      "endSec": 30.72,
+      "zh": "真的很抱歉。"
     },
     {
       "id": "englishpod-dialogue-0031-013",
       "text": "I hope it doesn't inconvenience you too much.",
       "startSec": 31.24,
-      "endSec": 33.6
+      "endSec": 33.6,
+      "zh": "希望不会给你带来太多不便。"
     },
     {
       "id": "englishpod-dialogue-0031-014",
       "text": "It's just this thing came up, and...",
       "startSec": 33.8,
-      "endSec": 36.08
+      "endSec": 36.08,
+      "zh": "就是突然有这事，而且……"
     },
     {
       "id": "englishpod-dialogue-0031-015",
       "text": "Angela, you know what?",
       "startSec": 36.08,
-      "endSec": 37.08
+      "endSec": 37.08,
+      "zh": "安吉拉，这样吧，"
     },
     {
       "id": "englishpod-dialogue-0031-016",
       "text": "I can't make it to our meeting either.",
       "startSec": 37.14,
-      "endSec": 38.46
+      "endSec": 38.46,
+      "zh": "我也去不了我们的会面了。"
     },
     {
       "id": "englishpod-dialogue-0031-017",
       "text": "Why don't we postpone it to tomorrow afternoon at the same time?",
       "startSec": 38.84,
-      "endSec": 41.56
+      "endSec": 41.56,
+      "zh": "我们何不推迟到明天下午同一时间呢？"
     },
     {
       "id": "englishpod-dialogue-0031-018",
       "text": "Sounds great.",
       "startSec": 41.88,
-      "endSec": 42.56
+      "endSec": 42.56,
+      "zh": "听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0031-019",
       "text": "See you tomorrow.",
       "startSec": 42.78,
-      "endSec": 43.48
+      "endSec": 43.48,
+      "zh": "明天见。"
     },
     {
       "id": "englishpod-dialogue-0031-020",
       "text": "Angela?",
       "startSec": 46.2,
-      "endSec": 46.76
+      "endSec": 46.76,
+      "zh": "安吉拉？"
     },
     {
       "id": "englishpod-dialogue-0031-021",
       "text": "Angela, look up.",
       "startSec": 47.32,
-      "endSec": 48.26
+      "endSec": 48.26,
+      "zh": "安吉拉，抬头看。"
     },
     {
       "id": "englishpod-dialogue-0031-022",
       "text": "See that lady over there who's trying on a red leather jacket?",
       "startSec": 48.54,
-      "endSec": 51.04
+      "endSec": 51.04,
+      "zh": "看到那边那个在试穿红色皮夹克的女士了吗？"
     },
     {
       "id": "englishpod-dialogue-0031-023",
       "text": "Isn't that Samantha?",
       "startSec": 51.4,
-      "endSec": 52.12
+      "endSec": 52.12,
+      "zh": "那不是萨曼莎吗？"
     },
     {
       "id": "englishpod-dialogue-0031-024",
       "text": "What?",
       "startSec": 52.72,
-      "endSec": 53.08
+      "endSec": 53.08,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0031-025",
       "text": "No wonder she told me she couldn't make it to the meeting.",
       "startSec": 53.8,
-      "endSec": 56.34
+      "endSec": 56.34,
+      "zh": "难怪她跟我说她去不了会面。"
     },
     {
       "id": "englishpod-dialogue-0031-026",
       "text": "Oh no, I think she saw me.",
       "startSec": 56.34,
-      "endSec": 58.58
+      "endSec": 58.58,
+      "zh": "哦不，我想她看到我了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "取消约会",
+  "contentZh": "EnglishPod.com\n你好，我是萨曼莎。\n嗨，萨曼莎。\n我是安吉拉。\n哦，嗨，安吉拉。\n怎么了？\n我打电话来是想说说我们今天开会的事。\n我想知道，能不能把下午的约改个时间？\n我有点急事要处理。\n让我看看。\n应该没什么大问题。\n真的很抱歉。\n希望不会给你带来太多不便。\n就是突然有这事，而且……\n安吉拉，这样吧，\n我也去不了我们的会面了。\n我们何不推迟到明天下午同一时间呢？\n听起来不错。\n明天见。\n安吉拉？\n安吉拉，抬头看。\n看到那边那个在试穿红色皮夹克的女士了吗？\n那不是萨曼莎吗？\n什么？\n难怪她跟我说她去不了会面。\n哦不，我想她看到我了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "058caf164e2d82a81f1cb46f638be50381e4c78381c4ec3f8c3025cdb267cab8",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

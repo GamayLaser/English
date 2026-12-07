@@ -14,136 +14,166 @@
       "id": "englishpod-dialogue-0268-001",
       "text": "EnglishPod.com Good",
       "startSec": 0.7,
-      "endSec": 3.28
+      "endSec": 3.28,
+      "zh": "EnglishPod.com 好"
     },
     {
       "id": "englishpod-dialogue-0268-002",
       "text": "morning Angela, how have you been lately?",
       "startSec": 8.53,
-      "endSec": 10.51
+      "endSec": 10.51,
+      "zh": "早上好，安吉拉，你最近怎么样？"
     },
     {
       "id": "englishpod-dialogue-0268-003",
       "text": "Morning Michael, I've been very busy lately.",
       "startSec": 10.93,
-      "endSec": 13.81
+      "endSec": 13.81,
+      "zh": "早上好，迈克尔，我最近特别忙。"
     },
     {
       "id": "englishpod-dialogue-0268-004",
       "text": "One of our other vendors is going out of business and I've been searching for a suitable replacement.",
       "startSec": 14.17,
-      "endSec": 18.71
+      "endSec": 18.71,
+      "zh": "我们的另一家供应商要倒闭了，我一直在找合适的替代者。"
     },
     {
       "id": "englishpod-dialogue-0268-005",
       "text": "Well rest assured that you can count on us to be here for the long run.",
       "startSec": 19.21,
-      "endSec": 22.39
+      "endSec": 22.39,
+      "zh": "你放心，我们公司会长期在这里，你可以信赖我们。"
     },
     {
       "id": "englishpod-dialogue-0268-006",
       "text": "Please sit down, coffee?",
       "startSec": 22.69,
-      "endSec": 23.97
+      "endSec": 23.97,
+      "zh": "请坐，要咖啡吗？"
     },
     {
       "id": "englishpod-dialogue-0268-007",
       "text": "No thanks.",
       "startSec": 24.39,
-      "endSec": 25.13
+      "endSec": 25.13,
+      "zh": "不用了，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0268-008",
       "text": "I've been trying to cut down on the caffeine.",
       "startSec": 25.59,
-      "endSec": 27.53
+      "endSec": 27.53,
+      "zh": "我一直在努力减少咖啡因的摄入。"
     },
     {
       "id": "englishpod-dialogue-0268-009",
       "text": "I could never do that.",
       "startSec": 27.95,
-      "endSec": 29.77
+      "endSec": 29.77,
+      "zh": "我可做不到。"
     },
     {
       "id": "englishpod-dialogue-0268-010",
       "text": "I'd be a zombie if I didn't have my morning coffee fix.",
       "startSec": 29.97,
-      "endSec": 32.63
+      "endSec": 32.63,
+      "zh": "要是早上不喝咖啡，我会像个僵尸一样。"
     },
     {
       "id": "englishpod-dialogue-0268-011",
       "text": "Let's get down to business then.",
       "startSec": 33.01,
-      "endSec": 34.43
+      "endSec": 34.43,
+      "zh": "那我们开始谈正事吧。"
     },
     {
       "id": "englishpod-dialogue-0268-012",
       "text": "Yes.",
       "startSec": 34.75,
-      "endSec": 35.37
+      "endSec": 35.37,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0268-013",
       "text": "I've come to talk with you about ordering the 8 megapixel cameras for our new MiPhone.",
       "startSec": 35.66,
-      "endSec": 40.66
+      "endSec": 40.66,
+      "zh": "我来是想和你谈谈为我们新款 MiPhone 订购 800 万像素摄像头的事。"
     },
     {
       "id": "englishpod-dialogue-0268-014",
       "text": "The demand for phone cameras is growing and Pear has been falling behind in the market.",
       "startSec": 41.1,
-      "endSec": 45.54
+      "endSec": 45.54,
+      "zh": "手机摄像头的需求在增长，而 Pear 在市场上已经落后了。"
     },
     {
       "id": "englishpod-dialogue-0268-015",
       "text": "That's great!",
       "startSec": 45.88,
-      "endSec": 46.82
+      "endSec": 46.82,
+      "zh": "太好了！"
     },
     {
       "id": "englishpod-dialogue-0268-016",
       "text": "I'm glad to hear that Pear has finally jumped on the bandwagon.",
       "startSec": 46.94,
-      "endSec": 49.98
+      "endSec": 49.98,
+      "zh": "很高兴听到 Pear 终于跟上潮流了。"
     },
     {
       "id": "englishpod-dialogue-0268-017",
       "text": "Right now our contract is for the 5 megapixel cameras.",
       "startSec": 50.16,
-      "endSec": 52.98
+      "endSec": 52.98,
+      "zh": "目前我们的合同是 500 万像素的摄像头。"
     },
     {
       "id": "englishpod-dialogue-0268-018",
       "text": "Is Pear still interested in having those?",
       "startSec": 53.32,
-      "endSec": 55.02
+      "endSec": 55.02,
+      "zh": "Pear 还需要那些吗？"
     },
     {
       "id": "englishpod-dialogue-0268-019",
       "text": "No, we're changing all the cameras to 8 megapixels.",
       "startSec": 55.6,
-      "endSec": 59.2
+      "endSec": 59.2,
+      "zh": "不需要了，我们要把所有摄像头都换成 800 万像素的。"
     },
     {
       "id": "englishpod-dialogue-0268-020",
       "text": "We were hoping that by making your company our sole supplier for cameras, we could negotiate a better deal.",
       "startSec": 59.51,
-      "endSec": 65.77
+      "endSec": 65.77,
+      "zh": "我们希望让贵公司成为我们摄像头的独家供应商，这样能谈一个更好的价格。"
     },
     {
       "id": "englishpod-dialogue-0268-021",
       "text": "Surely.",
       "startSec": 65.91,
-      "endSec": 66.51
+      "endSec": 66.51,
+      "zh": "当然可以。"
     },
     {
       "id": "englishpod-dialogue-0268-022",
       "text": "Let's get started by drafting a new contract.",
       "startSec": 66.89,
-      "endSec": 68.95
+      "endSec": 68.95,
+      "zh": "那我们先起草一份新合同吧。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "采购经理",
+  "contentZh": "EnglishPod.com 好\n早上好，安吉拉，你最近怎么样？\n早上好，迈克尔，我最近特别忙。\n我们的另一家供应商要倒闭了，我一直在找合适的替代者。\n你放心，我们公司会长期在这里，你可以信赖我们。\n请坐，要咖啡吗？\n不用了，谢谢。\n我一直在努力减少咖啡因的摄入。\n我可做不到。\n要是早上不喝咖啡，我会像个僵尸一样。\n那我们开始谈正事吧。\n好的。\n我来是想和你谈谈为我们新款 MiPhone 订购 800 万像素摄像头的事。\n手机摄像头的需求在增长，而 Pear 在市场上已经落后了。\n太好了！\n很高兴听到 Pear 终于跟上潮流了。\n目前我们的合同是 500 万像素的摄像头。\nPear 还需要那些吗？\n不需要了，我们要把所有摄像头都换成 800 万像素的。\n我们希望让贵公司成为我们摄像头的独家供应商，这样能谈一个更好的价格。\n当然可以。\n那我们先起草一份新合同吧。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "1ab3b646b6b1a9e80389006d093f4528fa3ce0bfdeba2b344c3e4d9f9b3af449",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,154 +14,187 @@
       "id": "englishpod-dialogue-0143-001",
       "text": "EnglishPod.com What",
       "startSec": 0.7,
-      "endSec": 3.5
+      "endSec": 3.5,
+      "zh": "EnglishPod.com 请问"
     },
     {
       "id": "englishpod-dialogue-0143-002",
       "text": "can I get for you?",
       "startSec": 9.9,
-      "endSec": 11.42
+      "endSec": 11.42,
+      "zh": "您需要点什么？"
     },
     {
       "id": "englishpod-dialogue-0143-003",
       "text": "I'd like half a pound of ground beef please.",
       "startSec": 11.92,
-      "endSec": 14.16
+      "endSec": 14.16,
+      "zh": "请给我半磅牛绞肉。"
     },
     {
       "id": "englishpod-dialogue-0143-004",
       "text": "Good choice.",
       "startSec": 14.52,
-      "endSec": 15.7
+      "endSec": 15.7,
+      "zh": "好眼光。"
     },
     {
       "id": "englishpod-dialogue-0143-005",
       "text": "Our ground beef is extra lean if you know what I mean.",
       "startSec": 16.22,
-      "endSec": 21.18
+      "endSec": 21.18,
+      "zh": "我们的牛绞肉是超瘦的，你懂我意思吧。"
     },
     {
       "id": "englishpod-dialogue-0143-006",
       "text": "Could I also have half a dozen pork chops and two pounds of boneless chicken breast?",
       "startSec": 22.27,
-      "endSec": 26.63
+      "endSec": 26.63,
+      "zh": "我能不能再要半打猪排和两磅去骨鸡胸肉？"
     },
     {
       "id": "englishpod-dialogue-0143-007",
       "text": "No, no,",
       "startSec": 27.07,
-      "endSec": 28.69
+      "endSec": 28.69,
+      "zh": "不行，不行，"
     },
     {
       "id": "englishpod-dialogue-0143-008",
       "text": "no chicken breasts at the moment.",
       "startSec": 29.25,
-      "endSec": 32.21
+      "endSec": 32.21,
+      "zh": "现在没有鸡胸肉。"
     },
     {
       "id": "englishpod-dialogue-0143-009",
       "text": "But we have some nice chicken thighs.",
       "startSec": 32.41,
-      "endSec": 36.43
+      "endSec": 36.43,
+      "zh": "不过我们有一些不错的鸡腿肉。"
     },
     {
       "id": "englishpod-dialogue-0143-010",
       "text": "No, that won't do.",
       "startSec": 36.86,
-      "endSec": 38.5
+      "endSec": 38.5,
+      "zh": "不，那不行。"
     },
     {
       "id": "englishpod-dialogue-0143-011",
       "text": "I'll take this smoked ham you have here.",
       "startSec": 38.78,
-      "endSec": 40.76
+      "endSec": 40.76,
+      "zh": "我要这块烟熏火腿。"
     },
     {
       "id": "englishpod-dialogue-0143-012",
       "text": "Okay.",
       "startSec": 41.02,
-      "endSec": 41.58
+      "endSec": 41.58,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0143-013",
       "text": "Is there anything else?",
       "startSec": 42.14,
-      "endSec": 43.56
+      "endSec": 43.56,
+      "zh": "还需要别的吗？"
     },
     {
       "id": "englishpod-dialogue-0143-014",
       "text": "Is this salami and bologna you have here?",
       "startSec": 44.24,
-      "endSec": 46.96
+      "endSec": 46.96,
+      "zh": "这是你这里的萨拉米香肠和博洛尼亚香肠吗？"
     },
     {
       "id": "englishpod-dialogue-0143-015",
       "text": "Yes.",
       "startSec": 47.62,
-      "endSec": 48.32
+      "endSec": 48.32,
+      "zh": "是的。"
     },
     {
       "id": "englishpod-dialogue-0143-016",
       "text": "It's very fine meat.",
       "startSec": 49.1,
-      "endSec": 51.38
+      "endSec": 51.38,
+      "zh": "这是非常好的肉。"
     },
     {
       "id": "englishpod-dialogue-0143-017",
       "text": "Made it myself.",
       "startSec": 51.76,
-      "endSec": 53.02
+      "endSec": 53.02,
+      "zh": "我自己做的。"
     },
     {
       "id": "englishpod-dialogue-0143-018",
       "text": "Sounds good.",
       "startSec": 53.78,
-      "endSec": 54.76
+      "endSec": 54.76,
+      "zh": "听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0143-019",
       "text": "Okay, that's it.",
       "startSec": 55.02,
-      "endSec": 55.88
+      "endSec": 55.88,
+      "zh": "好的，就这些。"
     },
     {
       "id": "englishpod-dialogue-0143-020",
       "text": "Wait.",
       "startSec": 56.06,
-      "endSec": 56.5
+      "endSec": 56.5,
+      "zh": "等等。"
     },
     {
       "id": "englishpod-dialogue-0143-021",
       "text": "We have tibal, ribeye, and sirloin steaks.",
       "startSec": 57.18,
-      "endSec": 61.92
+      "endSec": 61.92,
+      "zh": "我们有T骨牛排、肋眼牛排和西冷牛排。"
     },
     {
       "id": "englishpod-dialogue-0143-022",
       "text": "They are very fresh.",
       "startSec": 62.27,
-      "endSec": 63.65
+      "endSec": 63.65,
+      "zh": "它们非常新鲜。"
     },
     {
       "id": "englishpod-dialogue-0143-023",
       "text": "Just came from the slaughterhouse.",
       "startSec": 64.17,
-      "endSec": 66.31
+      "endSec": 66.31,
+      "zh": "刚从屠宰场运来。"
     },
     {
       "id": "englishpod-dialogue-0143-024",
       "text": "Okay,",
       "startSec": 68.47,
-      "endSec": 69.75
+      "endSec": 69.75,
+      "zh": "好的，"
     },
     {
       "id": "englishpod-dialogue-0143-025",
       "text": "that'll be $34.50.",
       "startSec": 78.36,
-      "endSec": 79.72
+      "endSec": 79.72,
+      "zh": "总共34.5美元。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "肉店购物",
+  "contentZh": "EnglishPod.com 请问\n您需要点什么？\n请给我半磅牛绞肉。\n好眼光。\n我们的牛绞肉是超瘦的，你懂我意思吧。\n我能不能再要半打猪排和两磅去骨鸡胸肉？\n不行，不行，\n现在没有鸡胸肉。\n不过我们有一些不错的鸡腿肉。\n不，那不行。\n我要这块烟熏火腿。\n好的。\n还需要别的吗？\n这是你这里的萨拉米香肠和博洛尼亚香肠吗？\n是的。\n这是非常好的肉。\n我自己做的。\n听起来不错。\n好的，就这些。\n等等。\n我们有T骨牛排、肋眼牛排和西冷牛排。\n它们非常新鲜。\n刚从屠宰场运来。\n好的，\n总共34.5美元。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "80536b2fc8089225b9ea4ebb1d0584ff99f37521640fec0110e408e8c6000383",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

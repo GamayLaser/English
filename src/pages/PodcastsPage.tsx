@@ -23,6 +23,9 @@ import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
 import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { PLAYBACK_RATES, nextPlaybackRate } from "../features/media/playbackRates";
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
+import { SelectionPopup } from "../components/reading/SelectionPopup";
+import { loadMediaAnnotations, type MediaAnnotation } from "../features/reading/mediaAnnotations";
+import { useSelectionTranslate } from "../features/reading/useSelectionTranslate";
 import { INITIAL_SPREAD_LAYOUT, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
 import { READING_FONT_SIZES } from "../features/reading/typography";
 import { subscribePrivateWorkspaceChanges } from "../features/persistence/privateWorkspaceStore";
@@ -104,6 +107,29 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [selectedMeta, setSelectedMeta] = useState<PodcastEpisodeMeta | null>(() => initialMeta);
   const [episode, setEpisode] = useState<PodcastEpisodeContent | null>(() => initialEpisode);
   const [epLoading, setEpLoading] = useState(() => !initialEpisode);
+
+  const annotationKey = episode ? `podcast:${episode.id}` : "";
+  const [annotations, setAnnotations] = useState<MediaAnnotation[]>(() => (
+    initialEpisode ? loadMediaAnnotations(`podcast:${initialEpisode.id}`) : []
+  ));
+  useEffect(() => {
+    setAnnotations(annotationKey ? loadMediaAnnotations(annotationKey) : []);
+  }, [annotationKey]);
+  const selection = useSelectionTranslate({
+    contentKey: annotationKey,
+    chunkContext: selectedMeta ? `EP ${String(selectedMeta.number).padStart(3, "0")} · ${selectedMeta.title}` : "",
+    source: "podcast",
+    onAnnotationsChange: setAnnotations,
+  });
+  const annotationsByLine = useMemo(() => {
+    const map = new Map<string, MediaAnnotation[]>();
+    for (const item of annotations) {
+      const list = map.get(item.lineId);
+      if (list) list.push(item);
+      else map.set(item.lineId, [item]);
+    }
+    return map;
+  }, [annotations]);
 
   const [completedIds, setCompletedIds] = useState<Set<string>>(() => loadCompletedPodcastIds());
   const [speed, setSpeed] = useState(loadPodcastRate);
@@ -673,6 +699,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             <ReaderCueLine
               key={cue.id}
               cueId={cue.id}
+              lineId={cue.id}
               text={cue.text}
               zhText={showZh ? cue.zh : undefined}
               active={active}
@@ -686,9 +713,12 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               vocabMatcher={activeMatcher}
               vocabMastered={vocabMastered}
               tokens={episodeTokensByKey.get(cue.id)}
+              annotations={annotationsByLine.get(cue.id)}
               activeLineRef={active ? activeLineRef : undefined}
               onActivate={() => jumpToCue(cue)}
               onOpenVocab={openVocabCard}
+              onCaptureSelection={() => void selection.capture(cue.id, cue.text)}
+              onRemoveAnnotation={(selectedText, startIndex) => selection.removeNote(cue.id, selectedText, startIndex)}
             />
           );
         }),
@@ -700,6 +730,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         return (
           <ReaderCueLine
             key={key}
+            lineId={key}
             text={en}
             zhText={showZh && zh ? zh : undefined}
             active={false}
@@ -713,7 +744,10 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             vocabMatcher={activeMatcher}
             vocabMastered={vocabMastered}
             tokens={episodeTokensByKey.get(key)}
+            annotations={annotationsByLine.get(key)}
             onOpenVocab={openVocabCard}
+            onCaptureSelection={() => void selection.capture(key, en)}
+            onRemoveAnnotation={(selectedText, startIndex) => selection.removeNote(key, selectedText, startIndex)}
           />
         );
       }),
@@ -1117,6 +1151,18 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         </div>,
         document.body,
       )}
+
+      <SelectionPopup
+        c={c}
+        pending={selection.pending}
+        busy={selection.busy}
+        chunkSaved={selection.chunkSaved}
+        message={selection.message}
+        onChangeTranslation={selection.setTranslation}
+        onAnnotate={selection.addAnnotation}
+        onSaveChunk={selection.saveAsChunk}
+        onClose={selection.close}
+      />
 
       <VocabCardPopover
         card={activeVocabCard}

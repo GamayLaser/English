@@ -14,100 +14,124 @@
       "id": "englishpod-dialogue-0364-001",
       "text": "EnglishPod.com Can",
       "startSec": 1.58,
-      "endSec": 3.44
+      "endSec": 3.44,
+      "zh": "EnglishPod.com 能"
     },
     {
       "id": "englishpod-dialogue-0364-002",
       "text": "you help me write a newspaper ad?",
       "startSec": 7.09,
-      "endSec": 8.53
+      "endSec": 8.53,
+      "zh": "你能帮我写一则报纸广告吗？"
     },
     {
       "id": "englishpod-dialogue-0364-003",
       "text": "Sure, what are you looking to buy or sell?",
       "startSec": 8.91,
-      "endSec": 11.65
+      "endSec": 11.65,
+      "zh": "当然，你想买什么或卖什么？"
     },
     {
       "id": "englishpod-dialogue-0364-004",
       "text": "Actually, I want to hire someone to help me around the house.",
       "startSec": 11.89,
-      "endSec": 14.85
+      "endSec": 14.85,
+      "zh": "其实，我想雇个人帮我做家务。"
     },
     {
       "id": "englishpod-dialogue-0364-005",
       "text": "Oh, you want to get a maid?",
       "startSec": 15.27,
-      "endSec": 17.01
+      "endSec": 17.01,
+      "zh": "哦，你想找个女佣？"
     },
     {
       "id": "englishpod-dialogue-0364-006",
       "text": "Well, I think it's better if you call her a cleaning lady or domestic help.",
       "startSec": 17.35,
-      "endSec": 21.05
+      "endSec": 21.05,
+      "zh": "嗯，我觉得你最好称她为清洁女工或家政帮手。"
     },
     {
       "id": "englishpod-dialogue-0364-007",
       "text": "Okay, so what do you want her to do?",
       "startSec": 21.94,
-      "endSec": 24.36
+      "endSec": 24.36,
+      "zh": "好的，那你想让她做什么？"
     },
     {
       "id": "englishpod-dialogue-0364-008",
       "text": "Well, let's see.",
       "startSec": 24.66,
-      "endSec": 25.66
+      "endSec": 25.66,
+      "zh": "嗯，让我想想。"
     },
     {
       "id": "englishpod-dialogue-0364-009",
       "text": "I want her to come in three times a week for a couple of hours to clean the kitchen, bathroom, and maybe do some cooking.",
       "startSec": 25.96,
-      "endSec": 31.0
+      "endSec": 31.0,
+      "zh": "我想让她每周来三次，每次几个小时，打扫厨房、浴室，也许做点饭。"
     },
     {
       "id": "englishpod-dialogue-0364-010",
       "text": "Got it.",
       "startSec": 31.31,
-      "endSec": 32.07
+      "endSec": 32.07,
+      "zh": "明白了。"
     },
     {
       "id": "englishpod-dialogue-0364-011",
       "text": "And how much do you offer per month?",
       "startSec": 32.27,
-      "endSec": 34.49
+      "endSec": 34.49,
+      "zh": "那你每月出价多少？"
     },
     {
       "id": "englishpod-dialogue-0364-012",
       "text": "I would pay her hourly.",
       "startSec": 34.75,
-      "endSec": 35.89
+      "endSec": 35.89,
+      "zh": "我会按小时付她钱。"
     },
     {
       "id": "englishpod-dialogue-0364-013",
       "text": "I don't know what the going rate is though.",
       "startSec": 35.95,
-      "endSec": 37.47
+      "endSec": 37.47,
+      "zh": "不过我不知道现在的行情是多少。"
     },
     {
       "id": "englishpod-dialogue-0364-014",
       "text": "I know for sure it's more than minimum wage, but maybe you should just negotiate with the person that answers the ad.",
       "startSec": 37.85,
-      "endSec": 43.55
+      "endSec": 43.55,
+      "zh": "我确定肯定比最低工资高，但也许你应该直接和回复广告的人协商。"
     },
     {
       "id": "englishpod-dialogue-0364-015",
       "text": "Great!",
       "startSec": 43.77,
-      "endSec": 44.29
+      "endSec": 44.29,
+      "zh": "太好了！"
     },
     {
       "id": "englishpod-dialogue-0364-016",
       "text": "Thanks for your help.",
       "startSec": 44.35,
-      "endSec": 45.13
+      "endSec": 45.13,
+      "zh": "谢谢你的帮助。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "招聘家政帮手",
+  "contentZh": "EnglishPod.com 能\n你能帮我写一则报纸广告吗？\n当然，你想买什么或卖什么？\n其实，我想雇个人帮我做家务。\n哦，你想找个女佣？\n嗯，我觉得你最好称她为清洁女工或家政帮手。\n好的，那你想让她做什么？\n嗯，让我想想。\n我想让她每周来三次，每次几个小时，打扫厨房、浴室，也许做点饭。\n明白了。\n那你每月出价多少？\n我会按小时付她钱。\n不过我不知道现在的行情是多少。\n我确定肯定比最低工资高，但也许你应该直接和回复广告的人协商。\n太好了！\n谢谢你的帮助。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "398fce49d756402f34332cd7fe404bfbc2553110bc946c29a9bb6ecf05dd9ef1",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

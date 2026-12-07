@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0250-001",
       "text": "EnglishPod.com",
       "startSec": 1.32,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0250-002",
       "text": "Okay, Rebecca, now you've given me a good idea of your work and academic background, but what about you as a person?",
       "startSec": 5.11,
-      "endSec": 12.11
+      "endSec": 12.11,
+      "zh": "好的，丽贝卡，现在你已经让我对你的工作和学术背景有了很好的了解，但你个人方面呢？"
     },
     {
       "id": "englishpod-dialogue-0250-003",
       "text": "How would you describe your key strengths?",
       "startSec": 12.33,
-      "endSec": 14.35
+      "endSec": 14.35,
+      "zh": "你会如何描述你的主要优势？"
     },
     {
       "id": "englishpod-dialogue-0250-004",
       "text": "Well, Mr. Parsons, as I mentioned before, and someone who needs new challenges, I'm really focused and hardworking.",
       "startSec": 15.03,
-      "endSec": 21.43
+      "endSec": 21.43,
+      "zh": "嗯，帕森斯先生，正如我之前提到的，我是一个需要新挑战的人，我真的很专注、很努力。"
     },
     {
       "id": "englishpod-dialogue-0250-005",
       "text": "I think my academic results prove this.",
       "startSec": 21.75,
-      "endSec": 23.83
+      "endSec": 23.83,
+      "zh": "我认为我的学业成绩证明了这一点。"
     },
     {
       "id": "englishpod-dialogue-0250-006",
       "text": "Yes, true.",
       "startSec": 24.29,
-      "endSec": 25.53
+      "endSec": 25.53,
+      "zh": "是的，没错。"
     },
     {
       "id": "englishpod-dialogue-0250-007",
       "text": "But how about other personal qualities?",
       "startSec": 25.71,
-      "endSec": 27.79
+      "endSec": 27.79,
+      "zh": "但其他个人品质呢？"
     },
     {
       "id": "englishpod-dialogue-0250-008",
       "text": "Well, I believe I'm a good team player.",
       "startSec": 28.27,
-      "endSec": 30.23
+      "endSec": 30.23,
+      "zh": "嗯，我相信我是一个很好的团队合作者。"
     },
     {
       "id": "englishpod-dialogue-0250-009",
       "text": "but I can also work well independently.",
       "startSec": 30.41,
-      "endSec": 32.45
+      "endSec": 32.45,
+      "zh": "但我也能很好地独立工作。"
     },
     {
       "id": "englishpod-dialogue-0250-010",
       "text": "I'm very enthusiastic and, well, I hope my colleagues would agree I'm fun to work with.",
       "startSec": 32.95,
-      "endSec": 38.17
+      "endSec": 38.17,
+      "zh": "我非常热情，而且，嗯，我希望我的同事会同意和我一起工作很有趣。"
     },
     {
       "id": "englishpod-dialogue-0250-011",
       "text": "What would you say is your most positive quality?",
       "startSec": 38.84,
-      "endSec": 42.84
+      "endSec": 42.84,
+      "zh": "你认为自己最积极的品质是什么？"
     },
     {
       "id": "englishpod-dialogue-0250-012",
       "text": "Hmm, that's a tough question.",
       "startSec": 43.28,
-      "endSec": 45.54
+      "endSec": 45.54,
+      "zh": "嗯，这是个很难回答的问题。"
     },
     {
       "id": "englishpod-dialogue-0250-013",
       "text": "But I would have to say my passion.",
       "startSec": 45.98,
-      "endSec": 48.0
+      "endSec": 48.0,
+      "zh": "但我不得不说是我的热情。"
     },
     {
       "id": "englishpod-dialogue-0250-014",
       "text": "I'm really passionate about journalism and passionate about my career.",
       "startSec": 48.36,
-      "endSec": 52.24
+      "endSec": 52.24,
+      "zh": "我对新闻事业充满热情，对我的职业充满热情。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "面试技巧 6：个人优势",
+  "contentZh": "EnglishPod.com\n好的，丽贝卡，现在你已经让我对你的工作和学术背景有了很好的了解，但你个人方面呢？\n你会如何描述你的主要优势？\n嗯，帕森斯先生，正如我之前提到的，我是一个需要新挑战的人，我真的很专注、很努力。\n我认为我的学业成绩证明了这一点。\n是的，没错。\n但其他个人品质呢？\n嗯，我相信我是一个很好的团队合作者。\n但我也能很好地独立工作。\n我非常热情，而且，嗯，我希望我的同事会同意和我一起工作很有趣。\n你认为自己最积极的品质是什么？\n嗯，这是个很难回答的问题。\n但我不得不说是我的热情。\n我对新闻事业充满热情，对我的职业充满热情。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "53dc5c9578de83e191c9aac488fada0508fe9570b4f12a7e22a12061a7ddd6ba",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

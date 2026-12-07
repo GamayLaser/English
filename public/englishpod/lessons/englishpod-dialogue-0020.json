@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0020-001",
       "text": "EnglishPod.com",
       "startSec": 0.68,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0020-002",
       "text": "Hello Arthur, what seems to be the problem?",
       "startSec": 6.74,
-      "endSec": 8.56
+      "endSec": 8.56,
+      "zh": "你好，亚瑟，有什么问题吗？"
     },
     {
       "id": "englishpod-dialogue-0020-003",
       "text": "Hey Doc, well, I think I might need glasses.",
       "startSec": 9.0,
-      "endSec": 12.24
+      "endSec": 12.24,
+      "zh": "嘿，医生，嗯，我觉得我可能需要配副眼镜。"
     },
     {
       "id": "englishpod-dialogue-0020-004",
       "text": "I'm getting headaches and I really struggle to see things that are far away, but I've always had 20-20 vision.",
       "startSec": 12.44,
-      "endSec": 18.08
+      "endSec": 18.08,
+      "zh": "我一直头疼，而且看远处的东西很费劲，但我以前视力一直是 20-20。"
     },
     {
       "id": "englishpod-dialogue-0020-005",
       "text": "Sounds like you might be farsighted.",
       "startSec": 18.92,
-      "endSec": 20.62
+      "endSec": 20.62,
+      "zh": "听起来你可能是远视。"
     },
     {
       "id": "englishpod-dialogue-0020-006",
       "text": "Okay then, cover your left eye and read the I can't quite make out the other symbol, but I think it's the peace sign.",
       "startSec": 21.0,
-      "endSec": 38.6
+      "endSec": 38.6,
+      "zh": "好的，遮住你的左眼，读一下……我不太能看清另一个符号，但我觉得是和平标志。"
     },
     {
       "id": "englishpod-dialogue-0020-007",
       "text": "Well,",
       "startSec": 39.07,
-      "endSec": 39.59
+      "endSec": 39.59,
+      "zh": "嗯，"
     },
     {
       "id": "englishpod-dialogue-0020-008",
       "text": "Arthur, you're as blind as a bat!",
       "startSec": 40.26,
-      "endSec": 42.02
+      "endSec": 42.02,
+      "zh": "亚瑟，你简直跟蝙蝠一样瞎！"
     },
     {
       "id": "englishpod-dialogue-0020-009",
       "text": "Yeah, I know.",
       "startSec": 42.52,
-      "endSec": 43.66
+      "endSec": 43.66,
+      "zh": "是啊，我知道。"
     },
     {
       "id": "englishpod-dialogue-0020-010",
       "text": "My vision is really blurry at times.",
       "startSec": 43.82,
-      "endSec": 45.68
+      "endSec": 45.68,
+      "zh": "我的视力有时候真的很模糊。"
     },
     {
       "id": "englishpod-dialogue-0020-011",
       "text": "Okay then.",
       "startSec": 46.38,
-      "endSec": 47.1
+      "endSec": 47.1,
+      "zh": "那好吧。"
     },
     {
       "id": "englishpod-dialogue-0020-012",
       "text": "Head over to the other room and pick out some frames while I fill out your prescription.",
       "startSec": 47.56,
-      "endSec": 52.16
+      "endSec": 52.16,
+      "zh": "去另一个房间挑副镜框，我来给你开处方。"
     },
     {
       "id": "englishpod-dialogue-0020-013",
       "text": "Thanks, Doc.",
       "startSec": 52.36,
-      "endSec": 53.12
+      "endSec": 53.12,
+      "zh": "谢谢，医生。"
     },
     {
       "id": "englishpod-dialogue-0020-014",
       "text": "Arthur, that's the bathroom.",
       "startSec": 56.84,
-      "endSec": 58.08
+      "endSec": 58.08,
+      "zh": "亚瑟，那是卫生间。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "我现在看得清楚了",
+  "contentZh": "EnglishPod.com\n你好，亚瑟，有什么问题吗？\n嘿，医生，嗯，我觉得我可能需要配副眼镜。\n我一直头疼，而且看远处的东西很费劲，但我以前视力一直是 20-20。\n听起来你可能是远视。\n好的，遮住你的左眼，读一下……我不太能看清另一个符号，但我觉得是和平标志。\n嗯，\n亚瑟，你简直跟蝙蝠一样瞎！\n是啊，我知道。\n我的视力有时候真的很模糊。\n那好吧。\n去另一个房间挑副镜框，我来给你开处方。\n谢谢，医生。\n亚瑟，那是卫生间。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "09613810fb5dc57edc0ac77fc20812f2823f4a4ea6b1adbf31a357945d1cfcfb",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

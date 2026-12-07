@@ -14,400 +14,474 @@
       "id": "englishpod-dialogue-0225-001",
       "text": "EnglishPod.com.",
       "startSec": 1.3,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0225-002",
       "text": "Alright, let's run through this one more time from the top.",
       "startSec": 7.66,
-      "endSec": 11.06
+      "endSec": 11.06,
+      "zh": "好了，我们从头再顺一遍。"
     },
     {
       "id": "englishpod-dialogue-0225-003",
       "text": "I will be positioned here, across from the bank on this park bench.",
       "startSec": 11.52,
-      "endSec": 15.46
+      "endSec": 15.46,
+      "zh": "我会待在这里，银行对面的这张公园长椅上。"
     },
     {
       "id": "englishpod-dialogue-0225-004",
       "text": "Now according to the intel we got from Jimmy.",
       "startSec": 15.96,
-      "endSec": 18.24
+      "endSec": 18.24,
+      "zh": "根据吉米给我们的情报。"
     },
     {
       "id": "englishpod-dialogue-0225-005",
       "text": "Oh, who's Jimmy?",
       "startSec": 18.7,
-      "endSec": 19.88
+      "endSec": 19.88,
+      "zh": "哦，吉米是谁？"
     },
     {
       "id": "englishpod-dialogue-0225-006",
       "text": "Geez Ralph, pay attention will ya?",
       "startSec": 20.36,
-      "endSec": 22.8
+      "endSec": 22.8,
+      "zh": "天哪，拉尔夫，专心点行吗？"
     },
     {
       "id": "englishpod-dialogue-0225-007",
       "text": "Jimmy's our mole, you know?",
       "startSec": 23.08,
-      "endSec": 24.66
+      "endSec": 24.66,
+      "zh": "吉米是我们的内线，知道吗？"
     },
     {
       "id": "englishpod-dialogue-0225-008",
       "text": "The guy on the inside.",
       "startSec": 24.94,
-      "endSec": 26.4
+      "endSec": 26.4,
+      "zh": "就是里面的那个人。"
     },
     {
       "id": "englishpod-dialogue-0225-009",
       "text": "He's been snooping and passing on the info to us so we can pull this heist off.",
       "startSec": 26.74,
-      "endSec": 30.54
+      "endSec": 30.54,
+      "zh": "他一直在打探消息，然后把情报传给我们，这样我们才能干成这一票。"
     },
     {
       "id": "englishpod-dialogue-0225-010",
       "text": "Yeah Ralph, clean the mothballs out of your ears and listen up.",
       "startSec": 30.94,
-      "endSec": 34.18
+      "endSec": 34.18,
+      "zh": "是啊，拉尔夫，把耳朵里的樟脑丸清干净，好好听着。"
     },
     {
       "id": "englishpod-dialogue-0225-011",
       "text": "This here is important!",
       "startSec": 34.33,
-      "endSec": 35.73
+      "endSec": 35.73,
+      "zh": "这很重要！"
     },
     {
       "id": "englishpod-dialogue-0225-012",
       "text": "We don't want to end up back in the slammer, do ya?",
       "startSec": 35.97,
-      "endSec": 38.71
+      "endSec": 38.71,
+      "zh": "我们可不想再回监狱，对吧？"
     },
     {
       "id": "englishpod-dialogue-0225-013",
       "text": "Your role is pretty important here, we're dependent on you, man.",
       "startSec": 39.01,
-      "endSec": 41.99
+      "endSec": 41.99,
+      "zh": "你的角色在这里相当重要，我们可都靠你了，老兄。"
     },
     {
       "id": "englishpod-dialogue-0225-014",
       "text": "Okay, okay, I'm listening.",
       "startSec": 42.23,
-      "endSec": 44.35
+      "endSec": 44.35,
+      "zh": "好吧，好吧，我在听。"
     },
     {
       "id": "englishpod-dialogue-0225-015",
       "text": "Mark Balsam.",
       "startSec": 44.77,
-      "endSec": 46.01
+      "endSec": 46.01,
+      "zh": "马克·鲍尔萨姆。"
     },
     {
       "id": "englishpod-dialogue-0225-016",
       "text": "Alrighty then.",
       "startSec": 46.61,
-      "endSec": 47.61
+      "endSec": 47.61,
+      "zh": "好嘞。"
     },
     {
       "id": "englishpod-dialogue-0225-017",
       "text": "Where was I?",
       "startSec": 47.99,
-      "endSec": 48.73
+      "endSec": 48.73,
+      "zh": "我说到哪儿了？"
     },
     {
       "id": "englishpod-dialogue-0225-018",
       "text": "Oh yeah, okay.",
       "startSec": 48.87,
-      "endSec": 49.79
+      "endSec": 49.79,
+      "zh": "哦，对，好。"
     },
     {
       "id": "englishpod-dialogue-0225-019",
       "text": "So I'll be on the lookout, sitting here on the bench across from the bank.",
       "startSec": 50.19,
-      "endSec": 54.25
+      "endSec": 54.25,
+      "zh": "所以我会坐在银行对面的长椅上放风。"
     },
     {
       "id": "englishpod-dialogue-0225-020",
       "text": "Nobody moves until I give the go-ahead, alright?",
       "startSec": 54.61,
-      "endSec": 57.53
+      "endSec": 57.53,
+      "zh": "在我发出行动信号之前，谁都不许动，明白吗？"
     },
     {
       "id": "englishpod-dialogue-0225-021",
       "text": "And what's the go-ahead, Ralph?",
       "startSec": 58.21,
-      "endSec": 59.63
+      "endSec": 59.63,
+      "zh": "那行动信号是什么，拉尔夫？"
     },
     {
       "id": "englishpod-dialogue-0225-022",
       "text": "You, um...",
       "startSec": 60.54,
-      "endSec": 62.16
+      "endSec": 62.16,
+      "zh": "你，呃……"
     },
     {
       "id": "englishpod-dialogue-0225-023",
       "text": "you, uh...",
       "startSec": 62.16,
-      "endSec": 63.185
+      "endSec": 63.185,
+      "zh": "你，呃……"
     },
     {
       "id": "englishpod-dialogue-0225-024",
       "text": "Oh yeah, you'll take off your hat and scratch your head.",
       "startSec": 63.185,
-      "endSec": 65.87
+      "endSec": 65.87,
+      "zh": "哦，对，你会摘下帽子，挠挠头。"
     },
     {
       "id": "englishpod-dialogue-0225-025",
       "text": "Right.",
       "startSec": 66.11,
-      "endSec": 66.63
+      "endSec": 66.63,
+      "zh": "对。"
     },
     {
       "id": "englishpod-dialogue-0225-026",
       "text": "When I take my hat off and scratch my head, you do what?",
       "startSec": 66.95,
-      "endSec": 70.67
+      "endSec": 70.67,
+      "zh": "当我摘下帽子挠头时，你做什么？"
     },
     {
       "id": "englishpod-dialogue-0225-027",
       "text": "I get in the box.",
       "startSec": 70.89,
-      "endSec": 72.01
+      "endSec": 72.01,
+      "zh": "我钻进箱子里。"
     },
     {
       "id": "englishpod-dialogue-0225-028",
       "text": "Right.",
       "startSec": 72.39,
-      "endSec": 72.91
+      "endSec": 72.91,
+      "zh": "对。"
     },
     {
       "id": "englishpod-dialogue-0225-029",
       "text": "You get in the box.",
       "startSec": 72.95,
-      "endSec": 74.01
+      "endSec": 74.01,
+      "zh": "你钻进箱子里。"
     },
     {
       "id": "englishpod-dialogue-0225-030",
       "text": "I'll make sure it's all sealed and then posing as the delivery guy.",
       "startSec": 74.21,
-      "endSec": 77.43
+      "endSec": 77.43,
+      "zh": "我会确保箱子封好，然后假扮成送货员。"
     },
     {
       "id": "englishpod-dialogue-0225-031",
       "text": "I'll drop off a special package for the manager.",
       "startSec": 77.77,
-      "endSec": 80.51
+      "endSec": 80.51,
+      "zh": "我会给经理送一个特殊的包裹。"
     },
     {
       "id": "englishpod-dialogue-0225-032",
       "text": "Now, according to Jimmy, the bank manager is leaving early on Tuesday because it's his wedding anniversary.",
       "startSec": 81.11,
-      "endSec": 86.99
+      "endSec": 86.99,
+      "zh": "根据吉米的情报，银行经理周二会提前离开，因为那天是他的结婚纪念日。"
     },
     {
       "id": "englishpod-dialogue-0225-033",
       "text": "He and the wife are having a romantic rendezvous in the country, so any packages delivered will be left unopened in his office until it gets back late on Wednesday.",
       "startSec": 87.27,
-      "endSec": 96.61
+      "endSec": 96.61,
+      "zh": "他和他妻子要去乡下浪漫约会，所以任何送到的包裹都会原封不动地放在他办公室里，直到周三很晚他回来。"
     },
     {
       "id": "englishpod-dialogue-0225-034",
       "text": "Which gives us access to his office for at least 12 hours.",
       "startSec": 97.23,
-      "endSec": 100.93
+      "endSec": 100.93,
+      "zh": "这样我们至少有12个小时能进入他的办公室。"
     },
     {
       "id": "englishpod-dialogue-0225-035",
       "text": "Okay Ralph, this is where you come in.",
       "startSec": 101.41,
-      "endSec": 103.63
+      "endSec": 103.63,
+      "zh": "好了，拉尔夫，现在轮到你了。"
     },
     {
       "id": "englishpod-dialogue-0225-036",
       "text": "Where are you?",
       "startSec": 104.28,
-      "endSec": 105.1
+      "endSec": 105.1,
+      "zh": "你在哪儿？"
     },
     {
       "id": "englishpod-dialogue-0225-037",
       "text": "I'm standing right next to you Sammy.",
       "startSec": 105.5,
-      "endSec": 107.58
+      "endSec": 107.58,
+      "zh": "我就站在你旁边，萨米。"
     },
     {
       "id": "englishpod-dialogue-0225-038",
       "text": "Oh sorry Sam, I'm in the box, right here in that box.",
       "startSec": 108.52,
-      "endSec": 111.92
+      "endSec": 111.92,
+      "zh": "哦，对不起，萨姆，我在箱子里，就在这个箱子里。"
     },
     {
       "id": "englishpod-dialogue-0225-039",
       "text": "And what do you do once I deliver you to the manager's office?",
       "startSec": 112.08,
-      "endSec": 115.36
+      "endSec": 115.36,
+      "zh": "等我把你送到经理办公室后，你做什么？"
     },
     {
       "id": "englishpod-dialogue-0225-040",
       "text": "I stay in the box until the bank is closed.",
       "startSec": 115.75,
-      "endSec": 118.37
+      "endSec": 118.37,
+      "zh": "我待在箱子里，直到银行关门。"
     },
     {
       "id": "englishpod-dialogue-0225-041",
       "text": "And then I get out of the box.",
       "startSec": 118.75,
-      "endSec": 120.31
+      "endSec": 120.31,
+      "zh": "然后我从箱子里出来。"
     },
     {
       "id": "englishpod-dialogue-0225-042",
       "text": "And then...",
       "startSec": 120.65,
-      "endSec": 122.31
+      "endSec": 122.31,
+      "zh": "然后……"
     },
     {
       "id": "englishpod-dialogue-0225-043",
       "text": "What next, Ralph?",
       "startSec": 122.31,
-      "endSec": 123.31
+      "endSec": 123.31,
+      "zh": "接下来呢，拉尔夫？"
     },
     {
       "id": "englishpod-dialogue-0225-044",
       "text": "Oh, for Pete's sake, this is never going to work.",
       "startSec": 123.79,
-      "endSec": 126.23
+      "endSec": 126.23,
+      "zh": "哦，天哪，这根本行不通。"
     },
     {
       "id": "englishpod-dialogue-0225-045",
       "text": "Hey, give me a chance here, fellas.",
       "startSec": 126.53,
-      "endSec": 128.11
+      "endSec": 128.11,
+      "zh": "嘿，给我个机会嘛，伙计们。"
     },
     {
       "id": "englishpod-dialogue-0225-046",
       "text": "I crack the safe and then...",
       "startSec": 128.65,
-      "endSec": 131.15
+      "endSec": 131.15,
+      "zh": "我打开保险箱，然后……"
     },
     {
       "id": "englishpod-dialogue-0225-047",
       "text": "Then I take the money.",
       "startSec": 131.35,
-      "endSec": 132.49
+      "endSec": 132.49,
+      "zh": "然后我拿钱。"
     },
     {
       "id": "englishpod-dialogue-0225-048",
       "text": "And then I...",
       "startSec": 133.9,
-      "endSec": 135.24
+      "endSec": 135.24,
+      "zh": "然后我……"
     },
     {
       "id": "englishpod-dialogue-0225-049",
       "text": "Well,",
       "startSec": 135.24,
-      "endSec": 135.78
+      "endSec": 135.78,
+      "zh": "嗯，"
     },
     {
       "id": "englishpod-dialogue-0225-050",
       "text": "I get back in the box.",
       "startSec": 136.7,
-      "endSec": 137.88
+      "endSec": 137.88,
+      "zh": "我钻回箱子里。"
     },
     {
       "id": "englishpod-dialogue-0225-051",
       "text": "Atta boy, Ralph.",
       "startSec": 138.54,
-      "endSec": 139.6
+      "endSec": 139.6,
+      "zh": "好样的，拉尔夫。"
     },
     {
       "id": "englishpod-dialogue-0225-052",
       "text": "In the morning, I come back to the bank, say there's been a mix-up with the delivery I made and take the special package back here.",
       "startSec": 139.72,
-      "endSec": 145.94
+      "endSec": 145.94,
+      "zh": "早上，我回到银行，说我的送货搞混了，然后把那个特殊包裹拿回来。"
     },
     {
       "id": "englishpod-dialogue-0225-053",
       "text": "Alright, let's get some sleep.",
       "startSec": 146.42,
-      "endSec": 148.12
+      "endSec": 148.12,
+      "zh": "好了，我们睡会儿吧。"
     },
     {
       "id": "englishpod-dialogue-0225-054",
       "text": "It's a big day tomorrow, fellas.",
       "startSec": 148.4,
-      "endSec": 150.16
+      "endSec": 150.16,
+      "zh": "明天可是个大日子，伙计们。"
     },
     {
       "id": "englishpod-dialogue-0225-055",
       "text": "A perfect plan, Sammy!",
       "startSec": 153.21,
-      "endSec": 155.09
+      "endSec": 155.09,
+      "zh": "完美的计划，萨米！"
     },
     {
       "id": "englishpod-dialogue-0225-056",
       "text": "It went off without a hitch!",
       "startSec": 155.23,
-      "endSec": 156.67
+      "endSec": 156.67,
+      "zh": "进行得顺顺利利！"
     },
     {
       "id": "englishpod-dialogue-0225-057",
       "text": "Let's open this up and get Ralph out of here so we can start counting the money.",
       "startSec": 157.23,
-      "endSec": 161.47
+      "endSec": 161.47,
+      "zh": "我们打开这个，把拉尔夫弄出来，然后开始数钱。"
     },
     {
       "id": "englishpod-dialogue-0225-058",
       "text": "Phew, I sure am glad to see you guys.",
       "startSec": 162.78,
-      "endSec": 165.08
+      "endSec": 165.08,
+      "zh": "呼，见到你们我真是太高兴了。"
     },
     {
       "id": "englishpod-dialogue-0225-059",
       "text": "I was sure getting lonely when no one had talked.",
       "startSec": 165.42,
-      "endSec": 167.54
+      "endSec": 167.54,
+      "zh": "没人说话的时候，我确实觉得挺孤单的。"
     },
     {
       "id": "englishpod-dialogue-0225-060",
       "text": "That's nice, okay, how much?",
       "startSec": 167.8,
-      "endSec": 169.42
+      "endSec": 169.42,
+      "zh": "很好，好了，多少钱？"
     },
     {
       "id": "englishpod-dialogue-0225-061",
       "text": "Uh, really?",
       "startSec": 169.94,
-      "endSec": 170.94
+      "endSec": 170.94,
+      "zh": "呃，真的吗？"
     },
     {
       "id": "englishpod-dialogue-0225-062",
       "text": "Really, really, really glad.",
       "startSec": 171.12,
-      "endSec": 172.62
+      "endSec": 172.62,
+      "zh": "真的，真的，真的很高兴。"
     },
     {
       "id": "englishpod-dialogue-0225-063",
       "text": "Money, Ralph, money!",
       "startSec": 172.9,
-      "endSec": 174.52
+      "endSec": 174.52,
+      "zh": "钱，拉尔夫，钱！"
     },
     {
       "id": "englishpod-dialogue-0225-064",
       "text": "Oh man,",
       "startSec": 175.1,
-      "endSec": 176.04
+      "endSec": 176.04,
+      "zh": "哦，天哪，"
     },
     {
       "id": "englishpod-dialogue-0225-065",
       "text": "I knew I forgot something.",
       "startSec": 176.54,
-      "endSec": 177.98
+      "endSec": 177.98,
+      "zh": "我就知道我忘了点什么。"
     },
     {
       "id": "englishpod-dialogue-0225-066",
       "text": "Damn it.",
       "startSec": 179.32,
-      "endSec": 180.26
+      "endSec": 180.26,
+      "zh": "该死。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "周末计划犯罪",
+  "contentZh": "EnglishPod.com。\n好了，我们从头再顺一遍。\n我会待在这里，银行对面的这张公园长椅上。\n根据吉米给我们的情报。\n哦，吉米是谁？\n天哪，拉尔夫，专心点行吗？\n吉米是我们的内线，知道吗？\n就是里面的那个人。\n他一直在打探消息，然后把情报传给我们，这样我们才能干成这一票。\n是啊，拉尔夫，把耳朵里的樟脑丸清干净，好好听着。\n这很重要！\n我们可不想再回监狱，对吧？\n你的角色在这里相当重要，我们可都靠你了，老兄。\n好吧，好吧，我在听。\n马克·鲍尔萨姆。\n好嘞。\n我说到哪儿了？\n哦，对，好。\n所以我会坐在银行对面的长椅上放风。\n在我发出行动信号之前，谁都不许动，明白吗？\n那行动信号是什么，拉尔夫？\n你，呃……\n你，呃……\n哦，对，你会摘下帽子，挠挠头。\n对。\n当我摘下帽子挠头时，你做什么？\n我钻进箱子里。\n对。\n你钻进箱子里。\n我会确保箱子封好，然后假扮成送货员。\n我会给经理送一个特殊的包裹。\n根据吉米的情报，银行经理周二会提前离开，因为那天是他的结婚纪念日。\n他和他妻子要去乡下浪漫约会，所以任何送到的包裹都会原封不动地放在他办公室里，直到周三很晚他回来。\n这样我们至少有12个小时能进入他的办公室。\n好了，拉尔夫，现在轮到你了。\n你在哪儿？\n我就站在你旁边，萨米。\n哦，对不起，萨姆，我在箱子里，就在这个箱子里。\n等我把你送到经理办公室后，你做什么？\n我待在箱子里，直到银行关门。\n然后我从箱子里出来。\n然后……\n接下来呢，拉尔夫？\n哦，天哪，这根本行不通。\n嘿，给我个机会嘛，伙计们。\n我打开保险箱，然后……\n然后我拿钱。\n然后我……\n嗯，\n我钻回箱子里。\n好样的，拉尔夫。\n早上，我回到银行，说我的送货搞混了，然后把那个特殊包裹拿回来。\n好了，我们睡会儿吧。\n明天可是个大日子，伙计们。\n完美的计划，萨米！\n进行得顺顺利利！\n我们打开这个，把拉尔夫弄出来，然后开始数钱。\n呼，见到你们我真是太高兴了。\n没人说话的时候，我确实觉得挺孤单的。\n很好，好了，多少钱？\n呃，真的吗？\n真的，真的，真的很高兴。\n钱，拉尔夫，钱！\n哦，天哪，\n我就知道我忘了点什么。\n该死。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "82b05bad3a1176f37387257cfd1dccad6c80f9f1542a8aa94194770348295314",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

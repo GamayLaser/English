@@ -14,130 +14,159 @@
       "id": "englishpod-dialogue-0165-001",
       "text": "EnglishPod.com",
       "startSec": 1.26,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0165-002",
       "text": "Hello, sir.",
       "startSec": 7.1,
-      "endSec": 8.08
+      "endSec": 8.08,
+      "zh": "您好，先生。"
     },
     {
       "id": "englishpod-dialogue-0165-003",
       "text": "May I help you?",
       "startSec": 8.28,
-      "endSec": 9.06
+      "endSec": 9.06,
+      "zh": "有什么可以帮您的吗？"
     },
     {
       "id": "englishpod-dialogue-0165-004",
       "text": "Yes.",
       "startSec": 9.58,
-      "endSec": 10.08
+      "endSec": 10.08,
+      "zh": "是的。"
     },
     {
       "id": "englishpod-dialogue-0165-005",
       "text": "I would like some information for requesting a loan.",
       "startSec": 10.32,
-      "endSec": 12.9
+      "endSec": 12.9,
+      "zh": "我想了解一些申请贷款的信息。"
     },
     {
       "id": "englishpod-dialogue-0165-006",
       "text": "Very well.",
       "startSec": 13.46,
-      "endSec": 14.32
+      "endSec": 14.32,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0165-007",
       "text": "Here are the general terms of our loan policies.",
       "startSec": 14.78,
-      "endSec": 17.5
+      "endSec": 17.5,
+      "zh": "这是我们贷款政策的一般条款。"
     },
     {
       "id": "englishpod-dialogue-0165-008",
       "text": "We pride ourselves in having the lowest interest rate in the country for personal loans.",
       "startSec": 18.14,
-      "endSec": 22.58
+      "endSec": 22.58,
+      "zh": "我们引以为傲的是，我们的个人贷款利率是全国最低的。"
     },
     {
       "id": "englishpod-dialogue-0165-009",
       "text": "I see.",
       "startSec": 23.16,
-      "endSec": 23.88
+      "endSec": 23.88,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0165-010",
       "text": "So let me get this straight.",
       "startSec": 24.32,
-      "endSec": 25.84
+      "endSec": 25.84,
+      "zh": "那我确认一下。"
     },
     {
       "id": "englishpod-dialogue-0165-011",
       "text": "If I borrow, let's say, $10,000, how much will I have to pay each month?",
       "startSec": 25.84,
-      "endSec": 31.28
+      "endSec": 31.28,
+      "zh": "如果我借，比如说，一万美元，每个月要还多少？"
     },
     {
       "id": "englishpod-dialogue-0165-012",
       "text": "It depends on how long you take to pay it back.",
       "startSec": 31.78,
-      "endSec": 34.44
+      "endSec": 34.44,
+      "zh": "这取决于您多久还清。"
     },
     {
       "id": "englishpod-dialogue-0165-013",
       "text": "If we lend you $10,000 at an annual interest rate of 10% for 48 months, you would have to pay each month a portion of the loan, which is called the principal, and another small portion of the annual interest rate.",
       "startSec": 35.08,
-      "endSec": 48.82
+      "endSec": 48.82,
+      "zh": "如果我们以10%的年利率借给您一万美元，分48个月还，您每个月需要还一部分本金，也就是贷款本身，再加上一小部分年利息。"
     },
     {
       "id": "englishpod-dialogue-0165-014",
       "text": "This, of course, is considering that you don't default on a payment.",
       "startSec": 49.46,
-      "endSec": 52.58
+      "endSec": 52.58,
+      "zh": "当然，这是假设您不拖欠还款。"
     },
     {
       "id": "englishpod-dialogue-0165-015",
       "text": "It sounds good, but there's just one problem.",
       "startSec": 52.58,
-      "endSec": 56.44
+      "endSec": 56.44,
+      "zh": "听起来不错，但有一个问题。"
     },
     {
       "id": "englishpod-dialogue-0165-016",
       "text": "I have a terrible credit score.",
       "startSec": 57.04,
-      "endSec": 58.8
+      "endSec": 58.8,
+      "zh": "我的信用评分很糟糕。"
     },
     {
       "id": "englishpod-dialogue-0165-017",
       "text": "That is a very serious problem, you see.",
       "startSec": 59.36,
-      "endSec": 61.4
+      "endSec": 61.4,
+      "zh": "您看，这是一个非常严重的问题。"
     },
     {
       "id": "englishpod-dialogue-0165-018",
       "text": "The bank must assess your personal information, past loans, assets, and any other relevant information such as your credit score in order to approve your loan.",
       "startSec": 61.86,
-      "endSec": 71.2
+      "endSec": 71.2,
+      "zh": "银行必须评估您的个人信息、过去的贷款、资产，以及其他相关信息，比如信用评分，才能批准您的贷款。"
     },
     {
       "id": "englishpod-dialogue-0165-019",
       "text": "You know what?",
       "startSec": 71.58,
-      "endSec": 72.32
+      "endSec": 72.32,
+      "zh": "这样吧，"
     },
     {
       "id": "englishpod-dialogue-0165-020",
       "text": "I don't really need the money.",
       "startSec": 72.82,
-      "endSec": 74.26
+      "endSec": 74.26,
+      "zh": "我其实不需要这笔钱。"
     },
     {
       "id": "englishpod-dialogue-0165-021",
       "text": "Thanks, anyways.",
       "startSec": 74.64,
-      "endSec": 75.16
+      "endSec": 75.16,
+      "zh": "不过还是谢谢了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "申请贷款",
+  "contentZh": "EnglishPod.com\n您好，先生。\n有什么可以帮您的吗？\n是的。\n我想了解一些申请贷款的信息。\n好的。\n这是我们贷款政策的一般条款。\n我们引以为傲的是，我们的个人贷款利率是全国最低的。\n我明白了。\n那我确认一下。\n如果我借，比如说，一万美元，每个月要还多少？\n这取决于您多久还清。\n如果我们以10%的年利率借给您一万美元，分48个月还，您每个月需要还一部分本金，也就是贷款本身，再加上一小部分年利息。\n当然，这是假设您不拖欠还款。\n听起来不错，但有一个问题。\n我的信用评分很糟糕。\n您看，这是一个非常严重的问题。\n银行必须评估您的个人信息、过去的贷款、资产，以及其他相关信息，比如信用评分，才能批准您的贷款。\n这样吧，\n我其实不需要这笔钱。\n不过还是谢谢了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "95112848a4986afd750f8e2dd972204af1822dd0de21ee7f5ce90111d42393a7",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

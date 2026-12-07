@@ -14,124 +14,152 @@
       "id": "englishpod-dialogue-0149-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0149-002",
       "text": "Okay, that's fine.",
       "startSec": 5.31,
-      "endSec": 7.25
+      "endSec": 7.25,
+      "zh": "好的，没问题。"
     },
     {
       "id": "englishpod-dialogue-0149-003",
       "text": "Bye.",
       "startSec": 7.31,
-      "endSec": 7.59
+      "endSec": 7.59,
+      "zh": "再见。"
     },
     {
       "id": "englishpod-dialogue-0149-004",
       "text": "What happened?",
       "startSec": 8.26,
-      "endSec": 9.12
+      "endSec": 9.12,
+      "zh": "怎么了？"
     },
     {
       "id": "englishpod-dialogue-0149-005",
       "text": "That's it.",
       "startSec": 9.34,
-      "endSec": 9.94
+      "endSec": 9.94,
+      "zh": "就这样。"
     },
     {
       "id": "englishpod-dialogue-0149-006",
       "text": "My lease is up.",
       "startSec": 10.18,
-      "endSec": 11.04
+      "endSec": 11.04,
+      "zh": "我的租约到期了。"
     },
     {
       "id": "englishpod-dialogue-0149-007",
       "text": "I have to move.",
       "startSec": 11.16,
-      "endSec": 11.94
+      "endSec": 11.94,
+      "zh": "我得搬家。"
     },
     {
       "id": "englishpod-dialogue-0149-008",
       "text": "What?",
       "startSec": 12.3,
-      "endSec": 12.8
+      "endSec": 12.8,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0149-009",
       "text": "Why?",
       "startSec": 12.98,
-      "endSec": 13.6
+      "endSec": 13.6,
+      "zh": "为什么？"
     },
     {
       "id": "englishpod-dialogue-0149-010",
       "text": "Can't you renew it?",
       "startSec": 13.84,
-      "endSec": 14.88
+      "endSec": 14.88,
+      "zh": "你不能续租吗？"
     },
     {
       "id": "englishpod-dialogue-0149-011",
       "text": "The owner apparently is selling this place to make way for the construction of a parking lot.",
       "startSec": 15.4,
-      "endSec": 20.08
+      "endSec": 20.08,
+      "zh": "房东显然是要卖掉这个地方，好腾出地方建停车场。"
     },
     {
       "id": "englishpod-dialogue-0149-012",
       "text": "Well, I can help you pack.",
       "startSec": 20.57,
-      "endSec": 22.19
+      "endSec": 22.19,
+      "zh": "这样吧，我可以帮你打包。"
     },
     {
       "id": "englishpod-dialogue-0149-013",
       "text": "We should start looking for a new place for you ASAP.",
       "startSec": 22.53,
-      "endSec": 24.99
+      "endSec": 24.99,
+      "zh": "我们应该尽快开始帮你找新住处。"
     },
     {
       "id": "englishpod-dialogue-0149-014",
       "text": "I think I might move in with my parents for a couple of months until I can find something.",
       "startSec": 25.62,
-      "endSec": 30.3
+      "endSec": 30.3,
+      "zh": "我想我可能会搬去和父母住几个月，直到找到合适的房子。"
     },
     {
       "id": "englishpod-dialogue-0149-015",
       "text": "You know how hard it is to find a decent place around here.",
       "startSec": 30.72,
-      "endSec": 33.66
+      "endSec": 33.66,
+      "zh": "你知道在这附近找个像样的地方有多难。"
     },
     {
       "id": "englishpod-dialogue-0149-016",
       "text": "I'm gonna have to put most of my stuff in storage for a while.",
       "startSec": 33.93,
-      "endSec": 37.05
+      "endSec": 37.05,
+      "zh": "我大部分东西得先放进仓库里存一段时间。"
     },
     {
       "id": "englishpod-dialogue-0149-017",
       "text": "Well, let me know if there's anything I can do to help out.",
       "startSec": 37.55,
-      "endSec": 40.29
+      "endSec": 40.29,
+      "zh": "这样吧，有什么我能帮忙的尽管告诉我。"
     },
     {
       "id": "englishpod-dialogue-0149-018",
       "text": "Actually, would you mind looking after my pet tarantula and snake for a couple of weeks?",
       "startSec": 40.96,
-      "endSec": 45.5
+      "endSec": 45.5,
+      "zh": "其实，你介意帮我照看几周我的宠物狼蛛和蛇吗？"
     },
     {
       "id": "englishpod-dialogue-0149-019",
       "text": "Uh,",
       "startSec": 46.29,
-      "endSec": 46.79
+      "endSec": 46.79,
+      "zh": "呃，"
     },
     {
       "id": "englishpod-dialogue-0149-020",
       "text": "sure.",
       "startSec": 51.84,
-      "endSec": 52.34
+      "endSec": 52.34,
+      "zh": "当然可以。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "搬家",
+  "contentZh": "EnglishPod.com\n好的，没问题。\n再见。\n怎么了？\n就这样。\n我的租约到期了。\n我得搬家。\n什么？\n为什么？\n你不能续租吗？\n房东显然是要卖掉这个地方，好腾出地方建停车场。\n这样吧，我可以帮你打包。\n我们应该尽快开始帮你找新住处。\n我想我可能会搬去和父母住几个月，直到找到合适的房子。\n你知道在这附近找个像样的地方有多难。\n我大部分东西得先放进仓库里存一段时间。\n这样吧，有什么我能帮忙的尽管告诉我。\n其实，你介意帮我照看几周我的宠物狼蛛和蛇吗？\n呃，\n当然可以。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "8a6051af8896d313ddc5a9c6d52d22768f3602685f8f4a2e505fbb4db8b82c92",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

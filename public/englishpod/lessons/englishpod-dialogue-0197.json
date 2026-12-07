@@ -14,100 +14,124 @@
       "id": "englishpod-dialogue-0197-001",
       "text": "EnglishPod.com Alright,",
       "startSec": 1.54,
-      "endSec": 3.42
+      "endSec": 3.42,
+      "zh": "EnglishPod.com 好了，"
     },
     {
       "id": "englishpod-dialogue-0197-002",
       "text": "class, now that we're all dressed up, let's see what professions you chose.",
       "startSec": 6.72,
-      "endSec": 9.86
+      "endSec": 9.86,
+      "zh": "同学们，既然我们都穿好了服装，来看看你们选了哪些职业。"
     },
     {
       "id": "englishpod-dialogue-0197-003",
       "text": "I see a fireman, a police officer, a medic and a lifeguard.",
       "startSec": 10.22,
-      "endSec": 13.86
+      "endSec": 13.86,
+      "zh": "我看到有消防员、警察、急救员和救生员。"
     },
     {
       "id": "englishpod-dialogue-0197-004",
       "text": "Can anyone tell me what these people have in common?",
       "startSec": 14.12,
-      "endSec": 16.18
+      "endSec": 16.18,
+      "zh": "谁能告诉我这些人有什么共同点？"
     },
     {
       "id": "englishpod-dialogue-0197-005",
       "text": "They save people from bad things?",
       "startSec": 16.64,
-      "endSec": 18.7
+      "endSec": 18.7,
+      "zh": "他们从坏事中救人？"
     },
     {
       "id": "englishpod-dialogue-0197-006",
       "text": "That's right!",
       "startSec": 18.96,
-      "endSec": 19.76
+      "endSec": 19.76,
+      "zh": "没错！"
     },
     {
       "id": "englishpod-dialogue-0197-007",
       "text": "Now, class, if something bad happened and you had to get help, do you know what phone number you would call?",
       "startSec": 20.24,
-      "endSec": 24.9
+      "endSec": 24.9,
+      "zh": "现在，同学们，如果发生了不好的事情，你需要求助，你知道该拨打什么电话号码吗？"
     },
     {
       "id": "englishpod-dialogue-0197-008",
       "text": "911.",
       "startSec": 25.32,
-      "endSec": 25.92
+      "endSec": 25.92,
+      "zh": "911（911（紧急求助电话））"
     },
     {
       "id": "englishpod-dialogue-0197-009",
       "text": "Yes!",
       "startSec": 26.88,
-      "endSec": 27.48
+      "endSec": 27.48,
+      "zh": "对！"
     },
     {
       "id": "englishpod-dialogue-0197-010",
       "text": "You would pick up the phone and dial 911.",
       "startSec": 27.98,
-      "endSec": 30.02
+      "endSec": 30.02,
+      "zh": "你会拿起电话拨打911。"
     },
     {
       "id": "englishpod-dialogue-0197-011",
       "text": "What are some emergency situations in which you would need to die on 9-1-1?",
       "startSec": 30.43,
-      "endSec": 34.17
+      "endSec": 34.17,
+      "zh": "有哪些紧急情况需要拨打911？"
     },
     {
       "id": "englishpod-dialogue-0197-012",
       "text": "If my grandpa had a heart attack, if there was an accident,",
       "startSec": 34.27,
-      "endSec": 37.97
+      "endSec": 37.97,
+      "zh": "如果我爷爷心脏病发作，如果发生了事故，"
     },
     {
       "id": "englishpod-dialogue-0197-013",
       "text": "if a robber broke into the house,",
       "startSec": 38.65,
-      "endSec": 40.45
+      "endSec": 40.45,
+      "zh": "如果有强盗闯进家里，"
     },
     {
       "id": "englishpod-dialogue-0197-014",
       "text": "if the fire alarm went off.",
       "startSec": 40.99,
-      "endSec": 42.69
+      "endSec": 42.69,
+      "zh": "如果火警警报响了。"
     },
     {
       "id": "englishpod-dialogue-0197-015",
       "text": "I wouldn't call 9-1-1 if the fire alarm went off in my house.",
       "startSec": 42.93,
-      "endSec": 45.93
+      "endSec": 45.93,
+      "zh": "如果我家火警警报响了，我不会打911。"
     },
     {
       "id": "englishpod-dialogue-0197-016",
       "text": "The only time that ever happens is when we're having spaghetti for supper and my mom burns the garlic bread as usual.",
       "startSec": 45.97,
-      "endSec": 51.73
+      "endSec": 51.73,
+      "zh": "唯一会发生这种情况的时候，就是晚餐吃肉丸意面，我妈妈像往常一样把蒜香面包烤焦了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "紧急情况与911",
+  "contentZh": "EnglishPod.com 好了，\n同学们，既然我们都穿好了服装，来看看你们选了哪些职业。\n我看到有消防员、警察、急救员和救生员。\n谁能告诉我这些人有什么共同点？\n他们从坏事中救人？\n没错！\n现在，同学们，如果发生了不好的事情，你需要求助，你知道该拨打什么电话号码吗？\n911（911（紧急求助电话））\n对！\n你会拿起电话拨打911。\n有哪些紧急情况需要拨打911？\n如果我爷爷心脏病发作，如果发生了事故，\n如果有强盗闯进家里，\n如果火警警报响了。\n如果我家火警警报响了，我不会打911。\n唯一会发生这种情况的时候，就是晚餐吃肉丸意面，我妈妈像往常一样把蒜香面包烤焦了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "4fc7f8d237cfb0e756c699b4727f3c2c89d1bfc83871b4a960b2aa4e25363bdd",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

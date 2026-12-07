@@ -14,160 +14,194 @@
       "id": "englishpod-dialogue-0347-001",
       "text": "EnglishPod.com Good",
       "startSec": 1.46,
-      "endSec": 3.44
+      "endSec": 3.44,
+      "zh": "EnglishPod.com，好"
     },
     {
       "id": "englishpod-dialogue-0347-002",
       "text": "afternoon.",
       "startSec": 7.83,
-      "endSec": 8.35
+      "endSec": 8.35,
+      "zh": "下午好。"
     },
     {
       "id": "englishpod-dialogue-0347-003",
       "text": "Passport and arrival card please.",
       "startSec": 8.55,
-      "endSec": 10.05
+      "endSec": 10.05,
+      "zh": "请出示护照和入境卡。"
     },
     {
       "id": "englishpod-dialogue-0347-004",
       "text": "Here you are.",
       "startSec": 10.31,
-      "endSec": 11.05
+      "endSec": 11.05,
+      "zh": "给你。"
     },
     {
       "id": "englishpod-dialogue-0347-005",
       "text": "Where are you coming from?",
       "startSec": 11.29,
-      "endSec": 12.25
+      "endSec": 12.25,
+      "zh": "您从哪里来？"
     },
     {
       "id": "englishpod-dialogue-0347-006",
       "text": "China.",
       "startSec": 12.39,
-      "endSec": 12.77
+      "endSec": 12.77,
+      "zh": "中国。"
     },
     {
       "id": "englishpod-dialogue-0347-007",
       "text": "Is this your country of birth or residence?",
       "startSec": 13.01,
-      "endSec": 14.83
+      "endSec": 14.83,
+      "zh": "这是您的出生国还是居住国？"
     },
     {
       "id": "englishpod-dialogue-0347-008",
       "text": "I just work there.",
       "startSec": 15.05,
-      "endSec": 15.99
+      "endSec": 15.99,
+      "zh": "我只是在那里工作。"
     },
     {
       "id": "englishpod-dialogue-0347-009",
       "text": "What is the purpose of your visit to the United States?",
       "startSec": 16.29,
-      "endSec": 18.75
+      "endSec": 18.75,
+      "zh": "您来美国的目的是什么？"
     },
     {
       "id": "englishpod-dialogue-0347-010",
       "text": "I'm here on vacation.",
       "startSec": 18.91,
-      "endSec": 19.77
+      "endSec": 19.77,
+      "zh": "我来度假。"
     },
     {
       "id": "englishpod-dialogue-0347-011",
       "text": "How long do you plan to stay in the United States?",
       "startSec": 20.45,
-      "endSec": 22.67
+      "endSec": 22.67,
+      "zh": "您计划在美国待多久？"
     },
     {
       "id": "englishpod-dialogue-0347-012",
       "text": "Almost three weeks.",
       "startSec": 22.93,
-      "endSec": 24.09
+      "endSec": 24.09,
+      "zh": "差不多三周。"
     },
     {
       "id": "englishpod-dialogue-0347-013",
       "text": "Sir, you didn't fill out the information on your arrival card of where you'll be staying.",
       "startSec": 24.61,
-      "endSec": 28.73
+      "endSec": 28.73,
+      "zh": "先生，您没有在入境卡上填写您将住宿的地址。"
     },
     {
       "id": "englishpod-dialogue-0347-014",
       "text": "Oh, I'm sorry, but there are a couple different places I will travel to within the United States, so I wasn't sure what to put.",
       "startSec": 29.34,
-      "endSec": 34.74
+      "endSec": 34.74,
+      "zh": "哦，抱歉，但我在美国境内会去几个不同的地方，所以我不确定该填什么。"
     },
     {
       "id": "englishpod-dialogue-0347-015",
       "text": "You must specify an address on the place where you will spend most of your time.",
       "startSec": 34.8,
-      "endSec": 38.68
+      "endSec": 38.68,
+      "zh": "您必须填写一个您将度过大部分时间的地址。"
     },
     {
       "id": "englishpod-dialogue-0347-016",
       "text": "Okay.",
       "startSec": 38.78,
-      "endSec": 39.22
+      "endSec": 39.22,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0347-017",
       "text": "Here you are.",
       "startSec": 42.41,
-      "endSec": 43.29
+      "endSec": 43.29,
+      "zh": "给你。"
     },
     {
       "id": "englishpod-dialogue-0347-018",
       "text": "Do you have enough means to support yourself while you're here?",
       "startSec": 43.75,
-      "endSec": 46.41
+      "endSec": 46.41,
+      "zh": "您在这里期间有足够的资金支持自己吗？"
     },
     {
       "id": "englishpod-dialogue-0347-019",
       "text": "Yes, I have some travelers checks and two credit cards.",
       "startSec": 46.53,
-      "endSec": 49.03
+      "endSec": 49.03,
+      "zh": "有，我有一些旅行支票和两张信用卡。"
     },
     {
       "id": "englishpod-dialogue-0347-020",
       "text": "Very good.",
       "startSec": 49.29,
-      "endSec": 49.87
+      "endSec": 49.87,
+      "zh": "很好。"
     },
     {
       "id": "englishpod-dialogue-0347-021",
       "text": "Do you have anything to declare?",
       "startSec": 50.19,
-      "endSec": 51.39
+      "endSec": 51.39,
+      "zh": "您有什么需要申报的吗？"
     },
     {
       "id": "englishpod-dialogue-0347-022",
       "text": "Nope.",
       "startSec": 51.63,
-      "endSec": 52.07
+      "endSec": 52.07,
+      "zh": "没有。"
     },
     {
       "id": "englishpod-dialogue-0347-023",
       "text": "I only have my clothes and camera.",
       "startSec": 52.25,
-      "endSec": 53.85
+      "endSec": 53.85,
+      "zh": "我只有衣服和相机。"
     },
     {
       "id": "englishpod-dialogue-0347-024",
       "text": "Very well, sir.",
       "startSec": 54.05,
-      "endSec": 54.89
+      "endSec": 54.89,
+      "zh": "好的，先生。"
     },
     {
       "id": "englishpod-dialogue-0347-025",
       "text": "Welcome to the United States.",
       "startSec": 55.25,
-      "endSec": 56.59
+      "endSec": 56.59,
+      "zh": "欢迎来到美国。"
     },
     {
       "id": "englishpod-dialogue-0347-026",
       "text": "Enjoy your visit.",
       "startSec": 56.89,
-      "endSec": 57.71
+      "endSec": 57.71,
+      "zh": "祝您旅途愉快。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "移民与海关",
+  "contentZh": "EnglishPod.com，好\n下午好。\n请出示护照和入境卡。\n给你。\n您从哪里来？\n中国。\n这是您的出生国还是居住国？\n我只是在那里工作。\n您来美国的目的是什么？\n我来度假。\n您计划在美国待多久？\n差不多三周。\n先生，您没有在入境卡上填写您将住宿的地址。\n哦，抱歉，但我在美国境内会去几个不同的地方，所以我不确定该填什么。\n您必须填写一个您将度过大部分时间的地址。\n好的。\n给你。\n您在这里期间有足够的资金支持自己吗？\n有，我有一些旅行支票和两张信用卡。\n很好。\n您有什么需要申报的吗？\n没有。\n我只有衣服和相机。\n好的，先生。\n欢迎来到美国。\n祝您旅途愉快。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "20bfaa01833361e808285e774dab0c09633af592061fc8a66c1a2dd09f4a61ba",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0340-001",
       "text": "EnglishPod.com",
       "startSec": 1.42,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0340-002",
       "text": "It's almost midnight.",
       "startSec": 6.84,
-      "endSec": 8.0
+      "endSec": 8.0,
+      "zh": "快到午夜了。"
     },
     {
       "id": "englishpod-dialogue-0340-003",
       "text": "We're about to start a brand new year.",
       "startSec": 8.34,
-      "endSec": 10.36
+      "endSec": 10.36,
+      "zh": "我们即将迎来崭新的一年。"
     },
     {
       "id": "englishpod-dialogue-0340-004",
       "text": "I know, it's so exciting.",
       "startSec": 10.68,
-      "endSec": 12.3
+      "endSec": 12.3,
+      "zh": "我知道，太令人兴奋了。"
     },
     {
       "id": "englishpod-dialogue-0340-005",
       "text": "A new year is always like a clean slate.",
       "startSec": 12.44,
-      "endSec": 14.2
+      "endSec": 14.2,
+      "zh": "新的一年总是像一张白纸，可以重新开始。"
     },
     {
       "id": "englishpod-dialogue-0340-006",
       "text": "A fresh start to accomplish any dreams, objectives and goals.",
       "startSec": 14.78,
-      "endSec": 17.96
+      "endSec": 17.96,
+      "zh": "一个全新的开始，去实现任何梦想、目标和计划。"
     },
     {
       "id": "englishpod-dialogue-0340-007",
       "text": "Do you have a new year's resolution?",
       "startSec": 18.24,
-      "endSec": 19.92
+      "endSec": 19.92,
+      "zh": "你有新年决心吗？"
     },
     {
       "id": "englishpod-dialogue-0340-008",
       "text": "I was thinking about it, but I'm never able to keep my new year's resolutions.",
       "startSec": 20.54,
-      "endSec": 23.7
+      "endSec": 23.7,
+      "zh": "我本来在考虑，但我从来没能坚持我的新年决心。"
     },
     {
       "id": "englishpod-dialogue-0340-009",
       "text": "Last year, for example, I joined a gym and only went twice.",
       "startSec": 24.16,
-      "endSec": 27.26
+      "endSec": 27.26,
+      "zh": "比如去年，我办了张健身卡，只去了两次。"
     },
     {
       "id": "englishpod-dialogue-0340-010",
       "text": "Yeah, I know what you mean.",
       "startSec": 27.66,
-      "endSec": 29.32
+      "endSec": 29.32,
+      "zh": "是啊，我明白你的意思。"
     },
     {
       "id": "englishpod-dialogue-0340-011",
       "text": "That's why this year I am keeping things more simple.",
       "startSec": 29.52,
-      "endSec": 32.56
+      "endSec": 32.56,
+      "zh": "所以今年我要把事情弄得更简单些。"
     },
     {
       "id": "englishpod-dialogue-0340-012",
       "text": "Maybe like getting together with friends I haven't seen in a long time, or doing some volunteering work.",
       "startSec": 32.94,
-      "endSec": 37.96
+      "endSec": 37.96,
+      "zh": "比如和很久没见的朋友聚聚，或者做些志愿工作。"
     },
     {
       "id": "englishpod-dialogue-0340-013",
       "text": "That seems reasonable.",
       "startSec": 38.22,
-      "endSec": 39.14
+      "endSec": 39.14,
+      "zh": "这听起来挺合理的。"
     },
     {
       "id": "englishpod-dialogue-0340-014",
       "text": "We should get together and watch the ball drop in Times Square.",
       "startSec": 39.46,
-      "endSec": 41.7
+      "endSec": 41.7,
+      "zh": "我们应该聚在一起，看时代广场的水晶球降落。"
     },
     {
       "id": "englishpod-dialogue-0340-015",
       "text": "Sure.",
       "startSec": 42.04,
-      "endSec": 42.48
+      "endSec": 42.48,
+      "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0340-016",
       "text": "As long as you don't try to kiss me at midnight.",
       "startSec": 42.8,
-      "endSec": 45.36
+      "endSec": 45.36,
+      "zh": "只要你别在午夜时亲我就行。"
     },
     {
       "id": "englishpod-dialogue-0340-017",
       "text": "Well we can't break tradition.",
       "startSec": 45.82,
-      "endSec": 47.16
+      "endSec": 47.16,
+      "zh": "我们不能打破传统。"
     },
     {
       "id": "englishpod-dialogue-0340-018",
       "text": "It's bad luck!",
       "startSec": 47.42,
-      "endSec": 48.2
+      "endSec": 48.2,
+      "zh": "那会带来坏运气的！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "新年快乐！",
+  "contentZh": "EnglishPod.com\n快到午夜了。\n我们即将迎来崭新的一年。\n我知道，太令人兴奋了。\n新的一年总是像一张白纸，可以重新开始。\n一个全新的开始，去实现任何梦想、目标和计划。\n你有新年决心吗？\n我本来在考虑，但我从来没能坚持我的新年决心。\n比如去年，我办了张健身卡，只去了两次。\n是啊，我明白你的意思。\n所以今年我要把事情弄得更简单些。\n比如和很久没见的朋友聚聚，或者做些志愿工作。\n这听起来挺合理的。\n我们应该聚在一起，看时代广场的水晶球降落。\n当然。\n只要你别在午夜时亲我就行。\n我们不能打破传统。\n那会带来坏运气的！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "d58ce7dd97f8a3fd74d62adc599caf024e41d90fee3e5d59db2ec20074d78799",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

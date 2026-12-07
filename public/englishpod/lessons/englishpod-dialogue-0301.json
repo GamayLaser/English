@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0301-001",
       "text": "EnglishPod.com You",
       "startSec": 0.7,
-      "endSec": 3.5
+      "endSec": 3.5,
+      "zh": "EnglishPod.com 你"
     },
     {
       "id": "englishpod-dialogue-0301-002",
       "text": "want to go to the movies tonight?",
       "startSec": 6.48,
-      "endSec": 7.72
+      "endSec": 7.72,
+      "zh": "今晚想去看电影吗？"
     },
     {
       "id": "englishpod-dialogue-0301-003",
       "text": "Sure!",
       "startSec": 7.92,
-      "endSec": 8.52
+      "endSec": 8.52,
+      "zh": "当然！"
     },
     {
       "id": "englishpod-dialogue-0301-004",
       "text": "What's playing?",
       "startSec": 8.74,
-      "endSec": 9.58
+      "endSec": 9.58,
+      "zh": "在放什么？"
     },
     {
       "id": "englishpod-dialogue-0301-005",
       "text": "The new Twilight movie!",
       "startSec": 9.74,
-      "endSec": 10.94
+      "endSec": 10.94,
+      "zh": "新的《暮光之城》电影！"
     },
     {
       "id": "englishpod-dialogue-0301-006",
       "text": "Twilight?",
       "startSec": 11.66,
-      "endSec": 12.4
+      "endSec": 12.4,
+      "zh": "《暮光之城》？"
     },
     {
       "id": "englishpod-dialogue-0301-007",
       "text": "As in the vampire movies?",
       "startSec": 13.02,
-      "endSec": 15.0
+      "endSec": 15.0,
+      "zh": "就是那些吸血鬼电影？"
     },
     {
       "id": "englishpod-dialogue-0301-008",
       "text": "No way am I watching that.",
       "startSec": 15.54,
-      "endSec": 17.6
+      "endSec": 17.6,
+      "zh": "我绝对不会看那个。"
     },
     {
       "id": "englishpod-dialogue-0301-009",
       "text": "I don't understand why everyone is so excited about these films about vampires.",
       "startSec": 17.92,
-      "endSec": 22.2
+      "endSec": 22.2,
+      "zh": "我不明白为什么大家都对这些吸血鬼电影这么兴奋。"
     },
     {
       "id": "englishpod-dialogue-0301-010",
       "text": "It doesn't make sense.",
       "startSec": 22.64,
-      "endSec": 24.16
+      "endSec": 24.16,
+      "zh": "这说不通。"
     },
     {
       "id": "englishpod-dialogue-0301-011",
       "text": "Of course it does!",
       "startSec": 24.5,
-      "endSec": 25.56
+      "endSec": 25.56,
+      "zh": "当然说得通！"
     },
     {
       "id": "englishpod-dialogue-0301-012",
       "text": "It's like a modern tale of Romeo and Juliet.",
       "startSec": 25.76,
-      "endSec": 28.16
+      "endSec": 28.16,
+      "zh": "这就像现代版的《罗密欧与朱丽叶》。"
     },
     {
       "id": "englishpod-dialogue-0301-013",
       "text": "You have a couple that is in love but can't be together because they are so different.",
       "startSec": 28.42,
-      "endSec": 32.78
+      "endSec": 32.78,
+      "zh": "一对恋人相爱却不能在一起，因为他们太不同了。"
     },
     {
       "id": "englishpod-dialogue-0301-014",
       "text": "Add in the fact that immortality and superhuman strength is really sexy, and there you have it.",
       "startSec": 32.96,
-      "endSec": 38.3
+      "endSec": 38.3,
+      "zh": "再加上永生和超人的力量真的很性感，就是这样。"
     },
     {
       "id": "englishpod-dialogue-0301-015",
       "text": "Plus, the cast is hip.",
       "startSec": 38.58,
-      "endSec": 39.96
+      "endSec": 39.96,
+      "zh": "而且演员阵容很时髦。"
     },
     {
       "id": "englishpod-dialogue-0301-016",
       "text": "Young people that make the movie even more enticing.",
       "startSec": 40.22,
-      "endSec": 42.66
+      "endSec": 42.66,
+      "zh": "年轻人让这部电影更加诱人。"
     },
     {
       "id": "englishpod-dialogue-0301-017",
       "text": "I don't buy into that.",
       "startSec": 42.94,
-      "endSec": 44.36
+      "endSec": 44.36,
+      "zh": "我不信那一套。"
     },
     {
       "id": "englishpod-dialogue-0301-018",
       "text": "I think it's just a fad.",
       "startSec": 44.58,
-      "endSec": 46.1
+      "endSec": 46.1,
+      "zh": "我觉得这只是一时的狂热。"
     },
     {
       "id": "englishpod-dialogue-0301-019",
       "text": "Pretty soon this will pass and everyone will be into werewolves or zombies.",
       "startSec": 46.52,
-      "endSec": 51.12
+      "endSec": 51.12,
+      "zh": "很快这股风潮就会过去，大家就会迷上狼人或僵尸。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "今晚去看电影？",
+  "contentZh": "EnglishPod.com 你\n今晚想去看电影吗？\n当然！\n在放什么？\n新的《暮光之城》电影！\n《暮光之城》？\n就是那些吸血鬼电影？\n我绝对不会看那个。\n我不明白为什么大家都对这些吸血鬼电影这么兴奋。\n这说不通。\n当然说得通！\n这就像现代版的《罗密欧与朱丽叶》。\n一对恋人相爱却不能在一起，因为他们太不同了。\n再加上永生和超人的力量真的很性感，就是这样。\n而且演员阵容很时髦。\n年轻人让这部电影更加诱人。\n我不信那一套。\n我觉得这只是一时的狂热。\n很快这股风潮就会过去，大家就会迷上狼人或僵尸。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "afc76ec6a6ae5570d5550319806a5ad30a665497c9e06e0ed1da114b7338947d",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

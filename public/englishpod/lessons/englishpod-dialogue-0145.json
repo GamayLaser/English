@@ -14,52 +14,68 @@
       "id": "englishpod-dialogue-0145-001",
       "text": "EnglishPod.com",
       "startSec": 0.0,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0145-002",
       "text": "We can't be sure until I see a doctor!",
       "startSec": 31.16,
-      "endSec": 33.48
+      "endSec": 33.48,
+      "zh": "在见到医生之前，我们没法确定！"
     },
     {
       "id": "englishpod-dialogue-0145-003",
       "text": "Well, in the meantime, you're a biohazard.",
       "startSec": 33.84,
-      "endSec": 36.34
+      "endSec": 36.34,
+      "zh": "嗯，在那之前，你就是个行走的传染源。"
     },
     {
       "id": "englishpod-dialogue-0145-004",
       "text": "I didn't get it when I was a kid, and I've heard that you can even die if you get it as an adult.",
       "startSec": 36.64,
-      "endSec": 41.3
+      "endSec": 41.3,
+      "zh": "我小时候没得过，而且我听说成年人得了甚至可能会死。"
     },
     {
       "id": "englishpod-dialogue-0145-005",
       "text": "Are you serious?",
       "startSec": 41.7,
-      "endSec": 42.42
+      "endSec": 42.42,
+      "zh": "你是认真的吗？"
     },
     {
       "id": "englishpod-dialogue-0145-006",
       "text": "You always blow things out of proportion.",
       "startSec": 42.7,
-      "endSec": 44.34
+      "endSec": 44.34,
+      "zh": "你总是夸大其词。"
     },
     {
       "id": "englishpod-dialogue-0145-007",
       "text": "In any case, I think I'll go take an oatmeal bath.",
       "startSec": 44.82,
-      "endSec": 47.38
+      "endSec": 47.38,
+      "zh": "不管怎样，我想我要去泡个燕麦浴。"
     },
     {
       "id": "englishpod-dialogue-0145-008",
       "text": "Ew!",
       "startSec": 47.9,
-      "endSec": 48.38
+      "endSec": 48.38,
+      "zh": "咦！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "水痘",
+  "contentZh": "EnglishPod.com\n在见到医生之前，我们没法确定！\n嗯，在那之前，你就是个行走的传染源。\n我小时候没得过，而且我听说成年人得了甚至可能会死。\n你是认真的吗？\n你总是夸大其词。\n不管怎样，我想我要去泡个燕麦浴。\n咦！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "8f164080ed4983e08616f1b286e022b6900ddc7269c557457328779d5e0a96b4",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

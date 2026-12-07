@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0311-001",
       "text": "EnglishPod.com Okay",
       "startSec": 0.7,
-      "endSec": 3.48
+      "endSec": 3.48,
+      "zh": "EnglishPod.com，好的"
     },
     {
       "id": "englishpod-dialogue-0311-002",
       "text": "everyone shall we begin?",
       "startSec": 6.04,
-      "endSec": 7.46
+      "endSec": 7.46,
+      "zh": "各位，我们开始吧？"
     },
     {
       "id": "englishpod-dialogue-0311-003",
       "text": "Sorry Maggie but we're missing a few people.",
       "startSec": 7.58,
-      "endSec": 9.78
+      "endSec": 9.78,
+      "zh": "抱歉，玛吉，还缺几个人。"
     },
     {
       "id": "englishpod-dialogue-0311-004",
       "text": "Can we hang on a sec?",
       "startSec": 9.82,
-      "endSec": 10.76
+      "endSec": 10.76,
+      "zh": "我们能稍等一下吗？"
     },
     {
       "id": "englishpod-dialogue-0311-005",
       "text": "Well I did say 11 o'clock sharp and it's now five past so...",
       "startSec": 11.0,
-      "endSec": 16.36
+      "endSec": 16.36,
+      "zh": "我说过11点整，现在已经过5分了，所以……"
     },
     {
       "id": "englishpod-dialogue-0311-006",
       "text": "Hi everyone I'm so sorry I'm late it's raining cats and dogs outside and I had to wait ages for a taxi.",
       "startSec": 16.36,
-      "endSec": 23.22
+      "endSec": 23.22,
+      "zh": "大家好，很抱歉我迟到了，外面下着倾盆大雨，我等出租车等了好久。"
     },
     {
       "id": "englishpod-dialogue-0311-007",
       "text": "Okay James take a seat quickly please.",
       "startSec": 23.42,
-      "endSec": 25.9
+      "endSec": 25.9,
+      "zh": "好的，詹姆斯，请快坐下。"
     },
     {
       "id": "englishpod-dialogue-0311-008",
       "text": "Right the subject of the meeting is the importance",
       "startSec": 26.22,
-      "endSec": 28.68
+      "endSec": 28.68,
+      "zh": "好，会议的主题是……的重要性"
     },
     {
       "id": "englishpod-dialogue-0311-009",
       "text": "Hi guys, please excuse me, I was held up in traffic.",
       "startSec": 29.21,
-      "endSec": 33.03
+      "endSec": 33.03,
+      "zh": "嗨，各位，请原谅，我堵在路上了。"
     },
     {
       "id": "englishpod-dialogue-0311-010",
       "text": "Right, as I was saying the subject of the meeting is...",
       "startSec": 33.67,
-      "endSec": 37.69
+      "endSec": 37.69,
+      "zh": "好，正如我刚才说的，会议的主题是……"
     },
     {
       "id": "englishpod-dialogue-0311-011",
       "text": "Hi Maggie, I'm terribly sorry, the traffic is murder out there.",
       "startSec": 37.69,
-      "endSec": 41.03
+      "endSec": 41.03,
+      "zh": "嗨，玛吉，非常抱歉，外面交通糟透了。"
     },
     {
       "id": "englishpod-dialogue-0311-012",
       "text": "Sit down, Bruno!",
       "startSec": 41.03,
-      "endSec": 41.83
+      "endSec": 41.83,
+      "zh": "坐下，布鲁诺！"
     },
     {
       "id": "englishpod-dialogue-0311-013",
       "text": "Okay now, as you're aware, the topic for the meeting is the importance of being punctual.",
       "startSec": 43.42,
-      "endSec": 49.7
+      "endSec": 49.7,
+      "zh": "好了，大家都知道，本次会议的主题是守时的重要性。"
     },
     {
       "id": "englishpod-dialogue-0311-014",
       "text": "Who would like to start?",
       "startSec": 50.14,
-      "endSec": 51.38
+      "endSec": 51.38,
+      "zh": "谁想先发言？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "开会迟到",
+  "contentZh": "EnglishPod.com，好的\n各位，我们开始吧？\n抱歉，玛吉，还缺几个人。\n我们能稍等一下吗？\n我说过11点整，现在已经过5分了，所以……\n大家好，很抱歉我迟到了，外面下着倾盆大雨，我等出租车等了好久。\n好的，詹姆斯，请快坐下。\n好，会议的主题是……的重要性\n嗨，各位，请原谅，我堵在路上了。\n好，正如我刚才说的，会议的主题是……\n嗨，玛吉，非常抱歉，外面交通糟透了。\n坐下，布鲁诺！\n好了，大家都知道，本次会议的主题是守时的重要性。\n谁想先发言？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "ccafdd2bda3a63ed815c8961b3ec48761fa65e4e255b88b092054c25be635957",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

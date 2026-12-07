@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0146-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0146-002",
       "text": "You should have seen the TV show that was on last night.",
       "startSec": 6.52,
-      "endSec": 9.46
+      "endSec": 9.46,
+      "zh": "你真该看看昨晚播的那个电视节目。"
     },
     {
       "id": "englishpod-dialogue-0146-003",
       "text": "The topic it covered was really interesting.",
       "startSec": 9.66,
-      "endSec": 11.7
+      "endSec": 11.7,
+      "zh": "它涉及的话题真的很有意思。"
     },
     {
       "id": "englishpod-dialogue-0146-004",
       "text": "Animal rights.",
       "startSec": 12.06,
-      "endSec": 12.76
+      "endSec": 12.76,
+      "zh": "动物权利。"
     },
     {
       "id": "englishpod-dialogue-0146-005",
       "text": "Do you really believe in that?",
       "startSec": 13.04,
-      "endSec": 14.5
+      "endSec": 14.5,
+      "zh": "你真的相信那个吗？"
     },
     {
       "id": "englishpod-dialogue-0146-006",
       "text": "If they're gonna focus on something, they should do it on civil rights.",
       "startSec": 15.02,
-      "endSec": 18.1
+      "endSec": 18.1,
+      "zh": "如果他们要把重点放在某件事上，那也应该是公民权利。"
     },
     {
       "id": "englishpod-dialogue-0146-007",
       "text": "Yes, but we can't deny that animals are vulnerable, defenseless, and are completely at the mercy of human beings.",
       "startSec": 18.6,
-      "endSec": 24.82
+      "endSec": 24.82,
+      "zh": "是的，但我们不能否认动物是脆弱的、毫无防备的，完全任由人类摆布。"
     },
     {
       "id": "englishpod-dialogue-0146-008",
       "text": "I understand your point, but we continue to have transgressions against human rights.",
       "startSec": 25.02,
-      "endSec": 29.16
+      "endSec": 29.16,
+      "zh": "我明白你的意思，但侵犯人权的行为仍然存在。"
     },
     {
       "id": "englishpod-dialogue-0146-009",
       "text": "If so much attention weren't devoted to the topic of animals, We would then concentrate more on saving a human being instead of protecting a koala.",
       "startSec": 29.34,
-      "endSec": 36.87
+      "endSec": 36.87,
+      "zh": "如果不是把这么多注意力放在动物话题上，我们就能更专注于拯救人类，而不是保护考拉。"
     },
     {
       "id": "englishpod-dialogue-0146-010",
       "text": "You can't compare apples and oranges.",
       "startSec": 37.37,
-      "endSec": 39.23
+      "endSec": 39.23,
+      "zh": "你不能拿苹果和橘子比。"
     },
     {
       "id": "englishpod-dialogue-0146-011",
       "text": "I believe that both topics are important and that we can't ignore them.",
       "startSec": 39.55,
-      "endSec": 42.69
+      "endSec": 42.69,
+      "zh": "我认为这两个话题都很重要，我们不能忽视它们。"
     },
     {
       "id": "englishpod-dialogue-0146-012",
       "text": "The mistreatment of animals can cause a great environmental imbalance.",
       "startSec": 43.11,
-      "endSec": 46.01
+      "endSec": 46.01,
+      "zh": "虐待动物会造成严重的环境失衡。"
     },
     {
       "id": "englishpod-dialogue-0146-013",
       "text": "I believe that governments should prohibit activities like poaching.",
       "startSec": 46.73,
-      "endSec": 49.79
+      "endSec": 49.79,
+      "zh": "我认为政府应该禁止偷猎等活动。"
     },
     {
       "id": "englishpod-dialogue-0146-014",
       "text": "Well, you are right on that point.",
       "startSec": 50.09,
-      "endSec": 52.13
+      "endSec": 52.13,
+      "zh": "嗯，这一点你说得对。"
     },
     {
       "id": "englishpod-dialogue-0146-015",
       "text": "This is the reason that I don't buy leather and I try to buy synthetic products.",
       "startSec": 52.43,
-      "endSec": 56.15
+      "endSec": 56.15,
+      "zh": "这就是我不买皮革制品、尽量买合成产品的原因。"
     },
     {
       "id": "englishpod-dialogue-0146-016",
       "text": "At least you're doing your part.",
       "startSec": 56.59,
-      "endSec": 57.97
+      "endSec": 57.97,
+      "zh": "至少你在尽自己的一份力。"
     },
     {
       "id": "englishpod-dialogue-0146-017",
       "text": "My contribution is to have a pet in the house that I treat like a member of the family.",
       "startSec": 58.31,
-      "endSec": 62.09
+      "endSec": 62.09,
+      "zh": "我的贡献是家里养一只宠物，我把它当家庭成员一样对待。"
     },
     {
       "id": "englishpod-dialogue-0146-018",
       "text": "As long as you don't treat it better than your wife, it's fine.",
       "startSec": 62.25,
-      "endSec": 64.83
+      "endSec": 64.83,
+      "zh": "只要你对它不比对你老婆还好，那就没事。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "动物权利",
+  "contentZh": "EnglishPod.com。\n你真该看看昨晚播的那个电视节目。\n它涉及的话题真的很有意思。\n动物权利。\n你真的相信那个吗？\n如果他们要把重点放在某件事上，那也应该是公民权利。\n是的，但我们不能否认动物是脆弱的、毫无防备的，完全任由人类摆布。\n我明白你的意思，但侵犯人权的行为仍然存在。\n如果不是把这么多注意力放在动物话题上，我们就能更专注于拯救人类，而不是保护考拉。\n你不能拿苹果和橘子比。\n我认为这两个话题都很重要，我们不能忽视它们。\n虐待动物会造成严重的环境失衡。\n我认为政府应该禁止偷猎等活动。\n嗯，这一点你说得对。\n这就是我不买皮革制品、尽量买合成产品的原因。\n至少你在尽自己的一份力。\n我的贡献是家里养一只宠物，我把它当家庭成员一样对待。\n只要你对它不比对你老婆还好，那就没事。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "f6669798a246e7d4b0c673dcfd3e18eb553defbc8f94f90f82d495e2ce0f4320",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

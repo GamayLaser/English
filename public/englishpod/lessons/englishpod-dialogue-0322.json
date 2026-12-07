@@ -14,130 +14,159 @@
       "id": "englishpod-dialogue-0322-001",
       "text": "EnglishPod.com",
       "startSec": 1.36,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0322-002",
       "text": "Excuse me, is this seat taken?",
       "startSec": 7.04,
-      "endSec": 9.36
+      "endSec": 9.36,
+      "zh": "打扰一下，这个座位有人吗？"
     },
     {
       "id": "englishpod-dialogue-0322-003",
       "text": "No, please, feel free.",
       "startSec": 9.74,
-      "endSec": 10.88
+      "endSec": 10.88,
+      "zh": "没有，请随意坐。"
     },
     {
       "id": "englishpod-dialogue-0322-004",
       "text": "Thanks a lot.",
       "startSec": 11.2,
-      "endSec": 12.14
+      "endSec": 12.14,
+      "zh": "多谢。"
     },
     {
       "id": "englishpod-dialogue-0322-005",
       "text": "Do you work in Shanghai?",
       "startSec": 12.48,
-      "endSec": 13.62
+      "endSec": 13.62,
+      "zh": "你在上海工作吗？"
     },
     {
       "id": "englishpod-dialogue-0322-006",
       "text": "Yes, I do.",
       "startSec": 14.06,
-      "endSec": 14.96
+      "endSec": 14.96,
+      "zh": "是的，我在上海工作。"
     },
     {
       "id": "englishpod-dialogue-0322-007",
       "text": "How about you?",
       "startSec": 15.36,
-      "endSec": 16.06
+      "endSec": 16.06,
+      "zh": "你呢？"
     },
     {
       "id": "englishpod-dialogue-0322-008",
       "text": "No, I'm a tourist.",
       "startSec": 16.38,
-      "endSec": 17.26
+      "endSec": 17.26,
+      "zh": "不，我是来旅游的。"
     },
     {
       "id": "englishpod-dialogue-0322-009",
       "text": "This place is amazing.",
       "startSec": 17.68,
-      "endSec": 18.76
+      "endSec": 18.76,
+      "zh": "这地方太棒了。"
     },
     {
       "id": "englishpod-dialogue-0322-010",
       "text": "It's much bigger than I imagined and much more exciting.",
       "startSec": 19.08,
-      "endSec": 21.5
+      "endSec": 21.5,
+      "zh": "比我想象的大得多，也热闹得多。"
     },
     {
       "id": "englishpod-dialogue-0322-011",
       "text": "There's so much to see here.",
       "startSec": 21.8,
-      "endSec": 23.16
+      "endSec": 23.16,
+      "zh": "这里可看的东西太多了。"
     },
     {
       "id": "englishpod-dialogue-0322-012",
       "text": "You can say that again.",
       "startSec": 23.34,
-      "endSec": 24.64
+      "endSec": 24.64,
+      "zh": "你说得没错。"
     },
     {
       "id": "englishpod-dialogue-0322-013",
       "text": "It's much more modern than people imagine.",
       "startSec": 25.1,
-      "endSec": 27.34
+      "endSec": 27.34,
+      "zh": "这里比人们想象的要现代得多。"
     },
     {
       "id": "englishpod-dialogue-0322-014",
       "text": "Where are you from?",
       "startSec": 27.88,
-      "endSec": 28.82
+      "endSec": 28.82,
+      "zh": "你从哪里来？"
     },
     {
       "id": "englishpod-dialogue-0322-015",
       "text": "Well, let's see.",
       "startSec": 28.82,
-      "endSec": 30.58
+      "endSec": 30.58,
+      "zh": "嗯，让我想想。"
     },
     {
       "id": "englishpod-dialogue-0322-016",
       "text": "I'm from Kansas originally, a much quieter and more peaceful place than here.",
       "startSec": 30.78,
-      "endSec": 34.62
+      "endSec": 34.62,
+      "zh": "我老家在堪萨斯，那里比这里安静平和多了。"
     },
     {
       "id": "englishpod-dialogue-0322-017",
       "text": "That's for sure.",
       "startSec": 34.68,
-      "endSec": 35.38
+      "endSec": 35.38,
+      "zh": "那当然。"
     },
     {
       "id": "englishpod-dialogue-0322-018",
       "text": "But I'm living in Paris right now.",
       "startSec": 35.54,
-      "endSec": 37.96
+      "endSec": 37.96,
+      "zh": "不过我现在住在巴黎。"
     },
     {
       "id": "englishpod-dialogue-0322-019",
       "text": "Oh, Paris?",
       "startSec": 38.06,
-      "endSec": 39.02
+      "endSec": 39.02,
+      "zh": "哦，巴黎？"
     },
     {
       "id": "englishpod-dialogue-0322-020",
       "text": "Wonderful.",
       "startSec": 39.36,
-      "endSec": 39.84
+      "endSec": 39.84,
+      "zh": "太棒了。"
     },
     {
       "id": "englishpod-dialogue-0322-021",
       "text": "I'd love to visit sometime.",
       "startSec": 40.3,
-      "endSec": 41.62
+      "endSec": 41.62,
+      "zh": "有机会我真想去看看。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "办公室闲聊6：搭话",
+  "contentZh": "EnglishPod.com\n打扰一下，这个座位有人吗？\n没有，请随意坐。\n多谢。\n你在上海工作吗？\n是的，我在上海工作。\n你呢？\n不，我是来旅游的。\n这地方太棒了。\n比我想象的大得多，也热闹得多。\n这里可看的东西太多了。\n你说得没错。\n这里比人们想象的要现代得多。\n你从哪里来？\n嗯，让我想想。\n我老家在堪萨斯，那里比这里安静平和多了。\n那当然。\n不过我现在住在巴黎。\n哦，巴黎？\n太棒了。\n有机会我真想去看看。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "85ef6e656abb19a2396d3028d7519f1e75e902b84f0e530a8ef83501ddb56c81",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

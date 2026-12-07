@@ -14,82 +14,103 @@
       "id": "englishpod-dialogue-0354-001",
       "text": "EnglishPod.com I",
       "startSec": 0.7,
-      "endSec": 3.34
+      "endSec": 3.34,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0354-002",
       "text": "think we should homeschool our children when we decide to have kids.",
       "startSec": 6.8,
-      "endSec": 9.52
+      "endSec": 9.52,
+      "zh": "我觉得等我们决定要孩子的时候，应该让他们在家上学。"
     },
     {
       "id": "englishpod-dialogue-0354-003",
       "text": "What?",
       "startSec": 9.7,
-      "endSec": 10.1
+      "endSec": 10.1,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0354-004",
       "text": "Why?",
       "startSec": 10.66,
-      "endSec": 11.12
+      "endSec": 11.12,
+      "zh": "为什么？"
     },
     {
       "id": "englishpod-dialogue-0354-005",
       "text": "Well our public schools here are not very good and private schools are just too expensive.",
       "startSec": 11.58,
-      "endSec": 15.74
+      "endSec": 15.74,
+      "zh": "我们这里的公立学校不太好，私立学校又太贵了。"
     },
     {
       "id": "englishpod-dialogue-0354-006",
       "text": "I have been reading up on some homeschooling and it has a lot of advantages.",
       "startSec": 16.18,
-      "endSec": 19.64
+      "endSec": 19.64,
+      "zh": "我最近读了一些关于在家教育的资料，它有很多好处。"
     },
     {
       "id": "englishpod-dialogue-0354-007",
       "text": "Like what?",
       "startSec": 20.08,
-      "endSec": 20.86
+      "endSec": 20.86,
+      "zh": "比如呢？"
     },
     {
       "id": "englishpod-dialogue-0354-008",
       "text": "I think that by doing something like that, we would be isolating our children from social interaction.",
       "startSec": 21.18,
-      "endSec": 26.12
+      "endSec": 26.12,
+      "zh": "我觉得那样做的话，我们会让孩子与社会隔绝。"
     },
     {
       "id": "englishpod-dialogue-0354-009",
       "text": "Well, first of all, I would be able to teach them everything they learn in school in a more relaxed and fun way.",
       "startSec": 26.3,
-      "endSec": 31.28
+      "endSec": 31.28,
+      "zh": "首先，我可以用更轻松有趣的方式教他们学校里学的一切。"
     },
     {
       "id": "englishpod-dialogue-0354-010",
       "text": "I also think that having a 101 class is much better since you can focus more on his or her strengths or weaknesses.",
       "startSec": 31.44,
-      "endSec": 37.18
+      "endSec": 37.18,
+      "zh": "我还觉得一对一上课更好，因为你可以更关注孩子的强项和弱项。"
     },
     {
       "id": "englishpod-dialogue-0354-011",
       "text": "I think neither your parents or mine would agree to such an idea.",
       "startSec": 37.58,
-      "endSec": 40.88
+      "endSec": 40.88,
+      "zh": "我觉得你父母和我父母都不会同意这样的想法。"
     },
     {
       "id": "englishpod-dialogue-0354-012",
       "text": "I'll bring it up over Sunday brunch.",
       "startSec": 41.24,
-      "endSec": 42.84
+      "endSec": 42.84,
+      "zh": "我会在周日早午餐时提出来。"
     },
     {
       "id": "englishpod-dialogue-0354-013",
       "text": "Good luck with that.",
       "startSec": 43.46,
-      "endSec": 44.38
+      "endSec": 44.38,
+      "zh": "祝你好运。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "在家教育",
+  "contentZh": "EnglishPod.com\n我觉得等我们决定要孩子的时候，应该让他们在家上学。\n什么？\n为什么？\n我们这里的公立学校不太好，私立学校又太贵了。\n我最近读了一些关于在家教育的资料，它有很多好处。\n比如呢？\n我觉得那样做的话，我们会让孩子与社会隔绝。\n首先，我可以用更轻松有趣的方式教他们学校里学的一切。\n我还觉得一对一上课更好，因为你可以更关注孩子的强项和弱项。\n我觉得你父母和我父母都不会同意这样的想法。\n我会在周日早午餐时提出来。\n祝你好运。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "444ad1bf08dc1f69a4e8ba6840b695bb154663dadd1eaf7c9d9aba82716aa043",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,160 +14,194 @@
       "id": "englishpod-dialogue-0019-001",
       "text": "I hate working on Christmas Eve.",
       "startSec": 10.02,
-      "endSec": 12.0
+      "endSec": 12.0,
+      "zh": "我讨厌在平安夜上班。"
     },
     {
       "id": "englishpod-dialogue-0019-002",
       "text": "Whoa!",
       "startSec": 13.6,
-      "endSec": 14.12
+      "endSec": 14.12,
+      "zh": "哇！"
     },
     {
       "id": "englishpod-dialogue-0019-003",
       "text": "Get a load of this guy.",
       "startSec": 14.44,
-      "endSec": 15.44
+      "endSec": 15.44,
+      "zh": "看看这家伙。"
     },
     {
       "id": "englishpod-dialogue-0019-004",
       "text": "Come in central.",
       "startSec": 15.78,
-      "endSec": 16.56
+      "endSec": 16.56,
+      "zh": "总部，请回答。"
     },
     {
       "id": "englishpod-dialogue-0019-005",
       "text": "I think we got ourselves a situation here.",
       "startSec": 16.66,
-      "endSec": 18.22
+      "endSec": 18.22,
+      "zh": "我想我们这儿有情况了。"
     },
     {
       "id": "englishpod-dialogue-0019-006",
       "text": "Here.",
       "startSec": 18.22,
-      "endSec": 18.32
+      "endSec": 18.32,
+      "zh": "给。"
     },
     {
       "id": "englishpod-dialogue-0019-007",
       "text": "License and registration please.",
       "startSec": 33.04,
-      "endSec": 34.66
+      "endSec": 34.66,
+      "zh": "请出示驾照和行驶证。"
     },
     {
       "id": "englishpod-dialogue-0019-008",
       "text": "Have you been drinking tonight, sir?",
       "startSec": 35.52,
-      "endSec": 37.14
+      "endSec": 37.14,
+      "zh": "先生，您今晚喝酒了吗？"
     },
     {
       "id": "englishpod-dialogue-0019-009",
       "text": "I had one or two glasses of eggnog, but nothing else.",
       "startSec": 38.48,
-      "endSec": 42.02
+      "endSec": 42.02,
+      "zh": "我喝了一两杯蛋奶酒，别的没喝。"
     },
     {
       "id": "englishpod-dialogue-0019-010",
       "text": "Step out of the vehicle, please.",
       "startSec": 42.66,
-      "endSec": 44.04
+      "endSec": 44.04,
+      "zh": "请下车。"
     },
     {
       "id": "englishpod-dialogue-0019-011",
       "text": "Sir, what do you have in the back?",
       "startSec": 44.48,
-      "endSec": 46.02
+      "endSec": 46.02,
+      "zh": "先生，您后座里有什么？"
     },
     {
       "id": "englishpod-dialogue-0019-012",
       "text": "Don't take that tone with me.",
       "startSec": 51.08,
-      "endSec": 52.48
+      "endSec": 52.48,
+      "zh": "别用那种口气跟我说话。"
     },
     {
       "id": "englishpod-dialogue-0019-013",
       "text": "Do you have an invoice for these items?",
       "startSec": 53.0,
-      "endSec": 54.48
+      "endSec": 54.48,
+      "zh": "这些东西您有发票吗？"
     },
     {
       "id": "englishpod-dialogue-0019-014",
       "text": "You are under arrest, sir.",
       "startSec": 60.26,
-      "endSec": 62.22
+      "endSec": 62.22,
+      "zh": "先生，您被捕了。"
     },
     {
       "id": "englishpod-dialogue-0019-015",
       "text": "You have the right to remain silent.",
       "startSec": 62.38,
-      "endSec": 63.96
+      "endSec": 63.96,
+      "zh": "您有权保持沉默。"
     },
     {
       "id": "englishpod-dialogue-0019-016",
       "text": "You better not power.",
       "startSec": 64.14,
-      "endSec": 65.08
+      "endSec": 65.08,
+      "zh": "你最好别发火。"
     },
     {
       "id": "englishpod-dialogue-0019-017",
       "text": "You better not cry.",
       "startSec": 65.14,
-      "endSec": 66.06
+      "endSec": 66.06,
+      "zh": "你最好别哭。"
     },
     {
       "id": "englishpod-dialogue-0019-018",
       "text": "Anything you say can and will be used against you.",
       "startSec": 66.28,
-      "endSec": 69.12
+      "endSec": 69.12,
+      "zh": "您所说的一切都将作为呈堂证供。"
     },
     {
       "id": "englishpod-dialogue-0019-019",
       "text": "You have the right to an attorney.",
       "startSec": 69.28,
-      "endSec": 70.24
+      "endSec": 70.24,
+      "zh": "您有权请律师。"
     },
     {
       "id": "englishpod-dialogue-0019-020",
       "text": "If you can't afford one, the state will appoint one for you.",
       "startSec": 70.4,
-      "endSec": 73.06
+      "endSec": 73.06,
+      "zh": "如果您请不起律师，法庭将为您指派一位。"
     },
     {
       "id": "englishpod-dialogue-0019-021",
       "text": "Do you understand these rights that have just been read to you?",
       "startSec": 73.08,
-      "endSec": 75.22
+      "endSec": 75.22,
+      "zh": "您明白刚才宣读的这些权利吗？"
     },
     {
       "id": "englishpod-dialogue-0019-022",
       "text": "You can't take me to jail?",
       "startSec": 75.22,
-      "endSec": 77.44
+      "endSec": 77.44,
+      "zh": "你不能把我送进监狱！"
     },
     {
       "id": "englishpod-dialogue-0019-023",
       "text": "What about my sleigh?",
       "startSec": 77.84,
-      "endSec": 79.28
+      "endSec": 79.28,
+      "zh": "我的雪橇怎么办？"
     },
     {
       "id": "englishpod-dialogue-0019-024",
       "text": "It's Christmas Eve.",
       "startSec": 79.5,
-      "endSec": 80.54
+      "endSec": 80.54,
+      "zh": "今天是平安夜。"
     },
     {
       "id": "englishpod-dialogue-0019-025",
       "text": "I have presents to deliver.",
       "startSec": 80.88,
-      "endSec": 82.24
+      "endSec": 82.24,
+      "zh": "我还有礼物要送呢。"
     },
     {
       "id": "englishpod-dialogue-0019-026",
       "text": "Roonhulf, Prancer, Dancer, good health!",
       "startSec": 82.64,
-      "endSec": 85.66
+      "endSec": 85.66,
+      "zh": "鲁道夫、欢腾、舞者，祝你们健康！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "圣诞夜奇遇记",
+  "contentZh": "我讨厌在平安夜上班。\n哇！\n看看这家伙。\n总部，请回答。\n我想我们这儿有情况了。\n给。\n请出示驾照和行驶证。\n先生，您今晚喝酒了吗？\n我喝了一两杯蛋奶酒，别的没喝。\n请下车。\n先生，您后座里有什么？\n别用那种口气跟我说话。\n这些东西您有发票吗？\n先生，您被捕了。\n您有权保持沉默。\n你最好别发火。\n你最好别哭。\n您所说的一切都将作为呈堂证供。\n您有权请律师。\n如果您请不起律师，法庭将为您指派一位。\n您明白刚才宣读的这些权利吗？\n你不能把我送进监狱！\n我的雪橇怎么办？\n今天是平安夜。\n我还有礼物要送呢。\n鲁道夫、欢腾、舞者，祝你们健康！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "46cad65eff501152e8fc5d39be635ef18f78e44b6d5bf6c15f5e14470f8efe4a",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

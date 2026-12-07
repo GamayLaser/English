@@ -14,124 +14,152 @@
       "id": "englishpod-dialogue-0105-001",
       "text": "EnglishPod.com And",
       "startSec": 0.7,
-      "endSec": 3.58
+      "endSec": 3.58,
+      "zh": "EnglishPod.com 以及"
     },
     {
       "id": "englishpod-dialogue-0105-002",
       "text": "so that concludes my outline for our marketing strategy next year.",
       "startSec": 4.7,
-      "endSec": 8.48
+      "endSec": 8.48,
+      "zh": "那么，这就是我明年营销策略大纲的总结。"
     },
     {
       "id": "englishpod-dialogue-0105-003",
       "text": "Thank you very much for your time.",
       "startSec": 8.78,
-      "endSec": 10.02
+      "endSec": 10.02,
+      "zh": "非常感谢各位的时间。"
     },
     {
       "id": "englishpod-dialogue-0105-004",
       "text": "Hey, that was quite the presentation.",
       "startSec": 13.14,
-      "endSec": 16.02
+      "endSec": 16.02,
+      "zh": "嘿，这真是一场精彩的演示。"
     },
     {
       "id": "englishpod-dialogue-0105-005",
       "text": "Honestly, I was completely blown away by your strategy outline.",
       "startSec": 16.36,
-      "endSec": 19.76
+      "endSec": 19.76,
+      "zh": "说实话，你的策略大纲让我完全折服了。"
     },
     {
       "id": "englishpod-dialogue-0105-006",
       "text": "I've got to say, Alex,",
       "startSec": 20.2,
-      "endSec": 21.42
+      "endSec": 21.42,
+      "zh": "我得说，亚历克斯，"
     },
     {
       "id": "englishpod-dialogue-0105-007",
       "text": "you really wowed me today.",
       "startSec": 21.94,
-      "endSec": 23.68
+      "endSec": 23.68,
+      "zh": "你今天真的让我惊叹不已。"
     },
     {
       "id": "englishpod-dialogue-0105-008",
       "text": "Ah, come on.",
       "startSec": 23.84,
-      "endSec": 24.82
+      "endSec": 24.82,
+      "zh": "啊，别这么说。"
     },
     {
       "id": "englishpod-dialogue-0105-009",
       "text": "It was nothing.",
       "startSec": 24.84,
-      "endSec": 25.4
+      "endSec": 25.4,
+      "zh": "这没什么。"
     },
     {
       "id": "englishpod-dialogue-0105-010",
       "text": "I'm just doing my job.",
       "startSec": 25.86,
-      "endSec": 26.8
+      "endSec": 26.8,
+      "zh": "我只是在做我的本职工作。"
     },
     {
       "id": "englishpod-dialogue-0105-011",
       "text": "No, I think you deserve some recognition here.",
       "startSec": 27.18,
-      "endSec": 29.78
+      "endSec": 29.78,
+      "zh": "不，我觉得你应该得到一些认可。"
     },
     {
       "id": "englishpod-dialogue-0105-012",
       "text": "I mean, if I look back on your previous presentations, this is a huge improvement.",
       "startSec": 29.92,
-      "endSec": 34.34
+      "endSec": 34.34,
+      "zh": "我的意思是，如果回顾你之前的演示，这是一次巨大的进步。"
     },
     {
       "id": "englishpod-dialogue-0105-013",
       "text": "Well, Kristen did give me a hand with the slides.",
       "startSec": 34.78,
-      "endSec": 36.98
+      "endSec": 36.98,
+      "zh": "嗯，克里斯汀确实帮我做了幻灯片。"
     },
     {
       "id": "englishpod-dialogue-0105-014",
       "text": "She's a real whiz on PowerPoint.",
       "startSec": 37.12,
-      "endSec": 38.52
+      "endSec": 38.52,
+      "zh": "她可是 PowerPoint 的高手。"
     },
     {
       "id": "englishpod-dialogue-0105-015",
       "text": "And I saw that you took on board my feedback about pricing strategies.",
       "startSec": 38.84,
-      "endSec": 42.24
+      "endSec": 42.24,
+      "zh": "而且我看到你采纳了我关于定价策略的反馈。"
     },
     {
       "id": "englishpod-dialogue-0105-016",
       "text": "I really appreciate you taking the time to think through my suggestions.",
       "startSec": 42.68,
-      "endSec": 45.56
+      "endSec": 45.56,
+      "zh": "我真的很感谢你花时间仔细考虑我的建议。"
     },
     {
       "id": "englishpod-dialogue-0105-017",
       "text": "Yeah, well, that was some good advice.",
       "startSec": 46.16,
-      "endSec": 48.86
+      "endSec": 48.86,
+      "zh": "是啊，嗯，那是一些很好的建议。"
     },
     {
       "id": "englishpod-dialogue-0105-018",
       "text": "You made some really good points.",
       "startSec": 50.22,
-      "endSec": 51.98
+      "endSec": 51.98,
+      "zh": "你提出了一些非常好的观点。"
     },
     {
       "id": "englishpod-dialogue-0105-019",
       "text": "Well, I just wanted to say, well done.",
       "startSec": 52.42,
-      "endSec": 54.66
+      "endSec": 54.66,
+      "zh": "嗯，我只是想说，干得好。"
     },
     {
       "id": "englishpod-dialogue-0105-020",
       "text": "Really, you did a great job.",
       "startSec": 54.94,
-      "endSec": 56.96
+      "endSec": 56.96,
+      "zh": "真的，你做得非常棒。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "干得漂亮",
+  "contentZh": "EnglishPod.com 以及\n那么，这就是我明年营销策略大纲的总结。\n非常感谢各位的时间。\n嘿，这真是一场精彩的演示。\n说实话，你的策略大纲让我完全折服了。\n我得说，亚历克斯，\n你今天真的让我惊叹不已。\n啊，别这么说。\n这没什么。\n我只是在做我的本职工作。\n不，我觉得你应该得到一些认可。\n我的意思是，如果回顾你之前的演示，这是一次巨大的进步。\n嗯，克里斯汀确实帮我做了幻灯片。\n她可是 PowerPoint 的高手。\n而且我看到你采纳了我关于定价策略的反馈。\n我真的很感谢你花时间仔细考虑我的建议。\n是啊，嗯，那是一些很好的建议。\n你提出了一些非常好的观点。\n嗯，我只是想说，干得好。\n真的，你做得非常棒。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "11b2e2f218ee5c9861e8a5e3b99a787b33913b0b7695889b9e169427f9f77af8",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

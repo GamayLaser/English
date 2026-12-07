@@ -14,100 +14,124 @@
       "id": "englishpod-dialogue-0163-001",
       "text": "EnglishPod.com Well,",
       "startSec": 0.7,
-      "endSec": 3.62
+      "endSec": 3.62,
+      "zh": "EnglishPod.com，嗯，"
     },
     {
       "id": "englishpod-dialogue-0163-002",
       "text": "that was an interesting documentary.",
       "startSec": 8.66,
-      "endSec": 10.12
+      "endSec": 10.12,
+      "zh": "那部纪录片真有意思。"
     },
     {
       "id": "englishpod-dialogue-0163-003",
       "text": "For sure.",
       "startSec": 10.36,
-      "endSec": 11.02
+      "endSec": 11.02,
+      "zh": "确实。"
     },
     {
       "id": "englishpod-dialogue-0163-004",
       "text": "I didn't really understand some of the technical jargon they used in the film when they talked about social security in the US.",
       "startSec": 11.22,
-      "endSec": 17.18
+      "endSec": 17.18,
+      "zh": "电影里谈到美国社会保障时用的一些专业术语，我不太明白。"
     },
     {
       "id": "englishpod-dialogue-0163-005",
       "text": "Like what?",
       "startSec": 17.76,
-      "endSec": 18.4
+      "endSec": 18.4,
+      "zh": "比如什么？"
     },
     {
       "id": "englishpod-dialogue-0163-006",
       "text": "Well, they mentioned how people put away money in something called a 401K.",
       "startSec": 19.02,
-      "endSec": 23.88
+      "endSec": 23.88,
+      "zh": "嗯，他们提到人们把钱存进一个叫 401K 的东西里。"
     },
     {
       "id": "englishpod-dialogue-0163-007",
       "text": "Yeah, I know it sounds weird, but a 401K is a type of retirement plan that allows employees to save and invest for their own retirement.",
       "startSec": 24.55,
-      "endSec": 32.05
+      "endSec": 32.05,
+      "zh": "对，我知道听起来很奇怪，但 401K 是一种退休计划，允许员工为自己的退休进行储蓄和投资。"
     },
     {
       "id": "englishpod-dialogue-0163-008",
       "text": "Through a 401k, you can authorize your employer to deduct a certain amount of money from your paycheck and invest it in the 401k plan.",
       "startSec": 32.49,
-      "endSec": 40.15
+      "endSec": 40.15,
+      "zh": "通过 401K，你可以授权雇主从你的工资中扣除一定金额，并投资到 401K 计划中。"
     },
     {
       "id": "englishpod-dialogue-0163-009",
       "text": "Everyone tries to contribute as much as possible so that when you retire, you can rest peacefully on your nest egg.",
       "startSec": 40.53,
-      "endSec": 46.61
+      "endSec": 46.61,
+      "zh": "每个人都尽量多缴一些，这样退休后就能靠自己的积蓄安心养老了。"
     },
     {
       "id": "englishpod-dialogue-0163-010",
       "text": "That's interesting and logical, I guess.",
       "startSec": 47.05,
-      "endSec": 49.61
+      "endSec": 49.61,
+      "zh": "这挺有意思，也挺合理的，我觉得。"
     },
     {
       "id": "englishpod-dialogue-0163-011",
       "text": "In my country, we also have to contribute to a government-run retirement fund, but most people don't really trust it, so they just invest in properties or things like that.",
       "startSec": 50.29,
-      "endSec": 60.11
+      "endSec": 60.11,
+      "zh": "在我们国家，我们也得向政府管理的退休基金缴款，但大多数人不太信任它，所以他们就投资房产之类的。"
     },
     {
       "id": "englishpod-dialogue-0163-012",
       "text": "That seems a bit unstable, don't you think?",
       "startSec": 60.3,
-      "endSec": 62.8
+      "endSec": 62.8,
+      "zh": "那似乎有点不稳定，你不觉得吗？"
     },
     {
       "id": "englishpod-dialogue-0163-013",
       "text": "Yeah, but corrupt governments in the past have created distrust among banks and financial institutions.",
       "startSec": 63.54,
-      "endSec": 69.9
+      "endSec": 69.9,
+      "zh": "是啊，但过去腐败的政府让人们对银行和金融机构产生了不信任。"
     },
     {
       "id": "englishpod-dialogue-0163-014",
       "text": "So now people prefer to have money hidden in a jar or a piggy bank.",
       "startSec": 70.32,
-      "endSec": 73.88
+      "endSec": 73.88,
+      "zh": "所以现在人们宁愿把钱藏在罐子里或存钱罐里。"
     },
     {
       "id": "englishpod-dialogue-0163-015",
       "text": "I've been thinking of doing that lately.",
       "startSec": 75.18,
-      "endSec": 77.32
+      "endSec": 77.32,
+      "zh": "我最近也在考虑这么做。"
     },
     {
       "id": "englishpod-dialogue-0163-016",
       "text": "I don't want some banker to run off with my money.",
       "startSec": 77.68,
-      "endSec": 80.06
+      "endSec": 80.06,
+      "zh": "我可不想让哪个银行家卷走我的钱。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "社会保障",
+  "contentZh": "EnglishPod.com，嗯，\n那部纪录片真有意思。\n确实。\n电影里谈到美国社会保障时用的一些专业术语，我不太明白。\n比如什么？\n嗯，他们提到人们把钱存进一个叫 401K 的东西里。\n对，我知道听起来很奇怪，但 401K 是一种退休计划，允许员工为自己的退休进行储蓄和投资。\n通过 401K，你可以授权雇主从你的工资中扣除一定金额，并投资到 401K 计划中。\n每个人都尽量多缴一些，这样退休后就能靠自己的积蓄安心养老了。\n这挺有意思，也挺合理的，我觉得。\n在我们国家，我们也得向政府管理的退休基金缴款，但大多数人不太信任它，所以他们就投资房产之类的。\n那似乎有点不稳定，你不觉得吗？\n是啊，但过去腐败的政府让人们对银行和金融机构产生了不信任。\n所以现在人们宁愿把钱藏在罐子里或存钱罐里。\n我最近也在考虑这么做。\n我可不想让哪个银行家卷走我的钱。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "f18da61499271eec0b69867d9bc03193e31b321538645f034b9fcaadc4740b69",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

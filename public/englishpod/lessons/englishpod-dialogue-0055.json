@@ -14,70 +14,89 @@
       "id": "englishpod-dialogue-0055-001",
       "text": "EnglishPod.com",
       "startSec": 1.42,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0055-002",
       "text": "Hello everyone, I'm Rick Fields and here with me is Bob Copeland.",
       "startSec": 17.14,
-      "endSec": 21.32
+      "endSec": 21.32,
+      "zh": "大家好，我是里克·菲尔兹，和我一起的是鲍勃·科普兰。"
     },
     {
       "id": "englishpod-dialogue-0055-003",
       "text": "Howdy folks and welcome to today's game.",
       "startSec": 21.48,
-      "endSec": 23.26
+      "endSec": 23.26,
+      "zh": "各位好，欢迎收看今天的比赛。"
     },
     {
       "id": "englishpod-dialogue-0055-004",
       "text": "You know, Rick, today's a key game between Russia and Canada.",
       "startSec": 23.62,
-      "endSec": 26.36
+      "endSec": 26.36,
+      "zh": "里克，你知道，今天是俄罗斯队和加拿大队之间的一场关键比赛。"
     },
     {
       "id": "englishpod-dialogue-0055-005",
       "text": "As you know, the winner will move on to the finals.",
       "startSec": 26.62,
-      "endSec": 28.98
+      "endSec": 28.98,
+      "zh": "如你所知，胜者将晋级决赛。"
     },
     {
       "id": "englishpod-dialogue-0055-006",
       "text": "That's right, and it looks like we're just about ready to start the match the ref is calling the players for the face-off and Here we go the Russians win position and immediately start up their attack Fedorov gets checked hard into the boards",
       "startSec": 29.46,
-      "endSec": 42.68
+      "endSec": 42.68,
+      "zh": "没错，看起来我们马上就要开赛了，裁判正在召集球员进行争球。开始了！俄罗斯队赢得球权，立刻发起进攻，费多罗夫被狠狠撞到界墙上。"
     },
     {
       "id": "englishpod-dialogue-0055-007",
       "text": "Though he's wish out has the puck now and he passes it to center.",
       "startSec": 43.08,
-      "endSec": 45.94
+      "endSec": 45.94,
+      "zh": "不过他抢到了球，现在把球传到了中场。"
     },
     {
       "id": "englishpod-dialogue-0055-008",
       "text": "He shoots wow Saved by the goalie All right, the puck is back in play now.",
       "startSec": 46.0,
-      "endSec": 51.54
+      "endSec": 51.54,
+      "zh": "他射门了！哇，被守门员扑住了！好，现在球又回到比赛中了。"
     },
     {
       "id": "englishpod-dialogue-0055-009",
       "text": "Pavel Bore is on a breakaway He is flying down the ice the defenders can't keep up Slep shot.",
       "startSec": 51.54,
-      "endSec": 57.72
+      "endSec": 57.72,
+      "zh": "帕维尔·布尔单刀突破！他在冰上飞驰，防守队员根本追不上。大力击射！"
     },
     {
       "id": "englishpod-dialogue-0055-010",
       "text": "He scored.",
       "startSec": 57.96,
-      "endSec": 58.54
+      "endSec": 58.54,
+      "zh": "球进了！"
     },
     {
       "id": "englishpod-dialogue-0055-011",
       "text": "What an amazing goal!",
       "startSec": 58.7,
-      "endSec": 60.36
+      "endSec": 60.36,
+      "zh": "多么精彩的一粒进球！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "冰球比赛实况",
+  "contentZh": "EnglishPod.com\n大家好，我是里克·菲尔兹，和我一起的是鲍勃·科普兰。\n各位好，欢迎收看今天的比赛。\n里克，你知道，今天是俄罗斯队和加拿大队之间的一场关键比赛。\n如你所知，胜者将晋级决赛。\n没错，看起来我们马上就要开赛了，裁判正在召集球员进行争球。开始了！俄罗斯队赢得球权，立刻发起进攻，费多罗夫被狠狠撞到界墙上。\n不过他抢到了球，现在把球传到了中场。\n他射门了！哇，被守门员扑住了！好，现在球又回到比赛中了。\n帕维尔·布尔单刀突破！他在冰上飞驰，防守队员根本追不上。大力击射！\n球进了！\n多么精彩的一粒进球！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "292e8c2c67fbc9607eaaa2eadf733ab4c38b03e3304c4ee05ae216dfe75fce07",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

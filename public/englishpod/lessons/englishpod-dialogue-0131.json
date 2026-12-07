@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0131-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0131-002",
       "text": "Okay, next question.",
       "startSec": 6.66,
-      "endSec": 8.0
+      "endSec": 8.0,
+      "zh": "好，下一个问题。"
     },
     {
       "id": "englishpod-dialogue-0131-003",
       "text": "If Eric asked you out on a date, what would you say?",
       "startSec": 8.42,
-      "endSec": 10.72
+      "endSec": 10.72,
+      "zh": "如果埃里克约你出去约会，你会怎么说？"
     },
     {
       "id": "englishpod-dialogue-0131-004",
       "text": "Duh, I would say yes.",
       "startSec": 11.3,
-      "endSec": 12.76
+      "endSec": 12.76,
+      "zh": "废话，我当然会答应。"
     },
     {
       "id": "englishpod-dialogue-0131-005",
       "text": "Eric is the most popular kid in school.",
       "startSec": 13.3,
-      "endSec": 15.1
+      "endSec": 15.1,
+      "zh": "埃里克是学校里最受欢迎的男生。"
     },
     {
       "id": "englishpod-dialogue-0131-006",
       "text": "Okay, my turn.",
       "startSec": 15.72,
-      "endSec": 16.7
+      "endSec": 16.7,
+      "zh": "好，轮到我了。"
     },
     {
       "id": "englishpod-dialogue-0131-007",
       "text": "What would you do if you won the lottery?",
       "startSec": 17.12,
-      "endSec": 19.74
+      "endSec": 19.74,
+      "zh": "如果你中了彩票，你会做什么？"
     },
     {
       "id": "englishpod-dialogue-0131-008",
       "text": "Let's see.",
       "startSec": 20.3,
-      "endSec": 21.32
+      "endSec": 21.32,
+      "zh": "让我想想。"
     },
     {
       "id": "englishpod-dialogue-0131-009",
       "text": "If I won the lottery, I would buy two tickets for trips around the world.",
       "startSec": 21.9,
-      "endSec": 26.12
+      "endSec": 26.12,
+      "zh": "如果我中了彩票，我会买两张环球旅行的票。"
     },
     {
       "id": "englishpod-dialogue-0131-010",
       "text": "If you buy me a ticket, I'll go with you for sure.",
       "startSec": 26.84,
-      "endSec": 29.7
+      "endSec": 29.7,
+      "zh": "如果你给我买一张票，我肯定跟你一起去。"
     },
     {
       "id": "englishpod-dialogue-0131-011",
       "text": "My dad would freak out if I even mentioned a trip like that.",
       "startSec": 30.67,
-      "endSec": 34.35
+      "endSec": 34.35,
+      "zh": "我要是提一句这样的旅行，我爸准会抓狂。"
     },
     {
       "id": "englishpod-dialogue-0131-012",
       "text": "Alright, this is a good one.",
       "startSec": 34.57,
-      "endSec": 35.97
+      "endSec": 35.97,
+      "zh": "好，这个问题不错。"
     },
     {
       "id": "englishpod-dialogue-0131-013",
       "text": "What would your mom say if you told her that you're going to get married?",
       "startSec": 36.37,
-      "endSec": 39.67
+      "endSec": 39.67,
+      "zh": "如果你告诉你妈妈你要结婚了，她会怎么说？"
     },
     {
       "id": "englishpod-dialogue-0131-014",
       "text": "If I told her that, she would faint and have me committed.",
       "startSec": 40.07,
-      "endSec": 43.15
+      "endSec": 43.15,
+      "zh": "我要是告诉她，她会晕过去，然后把我关进精神病院。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "如果……会怎样？（一）",
+  "contentZh": "EnglishPod.com。\n好，下一个问题。\n如果埃里克约你出去约会，你会怎么说？\n废话，我当然会答应。\n埃里克是学校里最受欢迎的男生。\n好，轮到我了。\n如果你中了彩票，你会做什么？\n让我想想。\n如果我中了彩票，我会买两张环球旅行的票。\n如果你给我买一张票，我肯定跟你一起去。\n我要是提一句这样的旅行，我爸准会抓狂。\n好，这个问题不错。\n如果你告诉你妈妈你要结婚了，她会怎么说？\n我要是告诉她，她会晕过去，然后把我关进精神病院。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "e82835553c7bde225037e8462566d65960c072a9c17ceb3a39381635150f7183",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

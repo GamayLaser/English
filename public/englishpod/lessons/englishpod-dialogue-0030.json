@@ -14,184 +14,222 @@
       "id": "englishpod-dialogue-0030-001",
       "text": "EnglishPod.com",
       "startSec": 1.46,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0030-002",
       "text": "Oh, Arman, thank you for such a thoughtful invitation.",
       "startSec": 5.84,
-      "endSec": 9.34
+      "endSec": 9.34,
+      "zh": "哦，阿曼，谢谢你这么贴心的邀请。"
     },
     {
       "id": "englishpod-dialogue-0030-003",
       "text": "It's really very nice of you to invite us over for dinner.",
       "startSec": 9.86,
-      "endSec": 13.08
+      "endSec": 13.08,
+      "zh": "你邀请我们过来吃晚饭真是太好了。"
     },
     {
       "id": "englishpod-dialogue-0030-004",
       "text": "Don't you think so, Ellen?",
       "startSec": 13.56,
-      "endSec": 14.64
+      "endSec": 14.64,
+      "zh": "你不觉得吗，艾伦？"
     },
     {
       "id": "englishpod-dialogue-0030-005",
       "text": "Oh, yes, of course.",
       "startSec": 15.34,
-      "endSec": 16.68
+      "endSec": 16.68,
+      "zh": "哦，是的，当然。"
     },
     {
       "id": "englishpod-dialogue-0030-006",
       "text": "We'd love to come over.",
       "startSec": 17.06,
-      "endSec": 18.0
+      "endSec": 18.0,
+      "zh": "我们很乐意过来。"
     },
     {
       "id": "englishpod-dialogue-0030-007",
       "text": "Can I bring anything?",
       "startSec": 18.44,
-      "endSec": 19.4
+      "endSec": 19.4,
+      "zh": "需要我带点什么吗？"
     },
     {
       "id": "englishpod-dialogue-0030-008",
       "text": "No.",
       "startSec": 19.6,
-      "endSec": 19.92
+      "endSec": 19.92,
+      "zh": "不用。"
     },
     {
       "id": "englishpod-dialogue-0030-009",
       "text": "Don't worry about it.",
       "startSec": 20.44,
-      "endSec": 21.62
+      "endSec": 21.62,
+      "zh": "别担心。"
     },
     {
       "id": "englishpod-dialogue-0030-010",
       "text": "I'll take care of everything.",
       "startSec": 22.14,
-      "endSec": 23.3
+      "endSec": 23.3,
+      "zh": "我会安排好一切的。"
     },
     {
       "id": "englishpod-dialogue-0030-011",
       "text": "I'll see you tonight.",
       "startSec": 25.68,
-      "endSec": 26.64
+      "endSec": 26.64,
+      "zh": "今晚见。"
     },
     {
       "id": "englishpod-dialogue-0030-012",
       "text": "Come with an appetite.",
       "startSec": 26.72,
-      "endSec": 28.06
+      "endSec": 28.06,
+      "zh": "带着好胃口来吧。"
     },
     {
       "id": "englishpod-dialogue-0030-013",
       "text": "I know I will.",
       "startSec": 28.5,
-      "endSec": 29.38
+      "endSec": 29.38,
+      "zh": "我知道我会的。"
     },
     {
       "id": "englishpod-dialogue-0030-014",
       "text": "I don't want to go over to his place for dinner.",
       "startSec": 34.68,
-      "endSec": 36.7
+      "endSec": 36.7,
+      "zh": "我不想去他家吃晚饭。"
     },
     {
       "id": "englishpod-dialogue-0030-015",
       "text": "He gives me the creeps.",
       "startSec": 37.1,
-      "endSec": 38.36
+      "endSec": 38.36,
+      "zh": "他让我觉得毛骨悚然。"
     },
     {
       "id": "englishpod-dialogue-0030-016",
       "text": "Why on earth did you accept?",
       "startSec": 38.78,
-      "endSec": 40.02
+      "endSec": 40.02,
+      "zh": "你到底为什么答应了？"
     },
     {
       "id": "englishpod-dialogue-0030-017",
       "text": "Well, come on, Ellen.",
       "startSec": 40.66,
-      "endSec": 41.58
+      "endSec": 41.58,
+      "zh": "哎呀，别这样，艾伦。"
     },
     {
       "id": "englishpod-dialogue-0030-018",
       "text": "It'll be nice to get to know him.",
       "startSec": 42.18,
-      "endSec": 43.42
+      "endSec": 43.42,
+      "zh": "认识一下他也挺好的。"
     },
     {
       "id": "englishpod-dialogue-0030-019",
       "text": "Besides, he's new to the neighborhood.",
       "startSec": 43.46,
-      "endSec": 45.44
+      "endSec": 45.44,
+      "zh": "再说，他是新搬来的邻居。"
     },
     {
       "id": "englishpod-dialogue-0030-020",
       "text": "And he'll be rude to decline his invitation.",
       "startSec": 46.0,
-      "endSec": 48.28
+      "endSec": 48.28,
+      "zh": "拒绝他的邀请会不礼貌的。"
     },
     {
       "id": "englishpod-dialogue-0030-021",
       "text": "I guess so.",
       "startSec": 48.84,
-      "endSec": 49.9
+      "endSec": 49.9,
+      "zh": "我想也是。"
     },
     {
       "id": "englishpod-dialogue-0030-022",
       "text": "You always wrote me into things like this.",
       "startSec": 50.64,
-      "endSec": 52.12
+      "endSec": 52.12,
+      "zh": "你总是把我拉进这种事情里。"
     },
     {
       "id": "englishpod-dialogue-0030-023",
       "text": "Yes.",
       "startSec": 52.12,
-      "endSec": 52.22
+      "endSec": 52.22,
+      "zh": "是的。"
     },
     {
       "id": "englishpod-dialogue-0030-024",
       "text": "Ladies.",
       "startSec": 65.32,
-      "endSec": 66.12
+      "endSec": 66.12,
+      "zh": "女士们。"
     },
     {
       "id": "englishpod-dialogue-0030-025",
       "text": "Thank you for coming.",
       "startSec": 70.9,
-      "endSec": 71.92
+      "endSec": 71.92,
+      "zh": "谢谢你们能来。"
     },
     {
       "id": "englishpod-dialogue-0030-026",
       "text": "You look delicious.",
       "startSec": 72.22,
-      "endSec": 73.12
+      "endSec": 73.12,
+      "zh": "你们看起来真可口。"
     },
     {
       "id": "englishpod-dialogue-0030-027",
       "text": "I mean, beautiful.",
       "startSec": 73.74,
-      "endSec": 74.72
+      "endSec": 74.72,
+      "zh": "我是说，真漂亮。"
     },
     {
       "id": "englishpod-dialogue-0030-028",
       "text": "Please, come in.",
       "startSec": 75.2,
-      "endSec": 76.46
+      "endSec": 76.46,
+      "zh": "请进。"
     },
     {
       "id": "englishpod-dialogue-0030-029",
       "text": "Oh, Armhand, you are too kind.",
       "startSec": 79.54,
-      "endSec": 82.54
+      "endSec": 82.54,
+      "zh": "哦，阿曼，你太客气了。"
     },
     {
       "id": "englishpod-dialogue-0030-030",
       "text": "How did I get myself into this?",
       "startSec": 83.0,
-      "endSec": 84.82
+      "endSec": 84.82,
+      "zh": "我怎么把自己弄到这种地步的？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "新邻居的晚餐邀请",
+  "contentZh": "EnglishPod.com\n哦，阿曼，谢谢你这么贴心的邀请。\n你邀请我们过来吃晚饭真是太好了。\n你不觉得吗，艾伦？\n哦，是的，当然。\n我们很乐意过来。\n需要我带点什么吗？\n不用。\n别担心。\n我会安排好一切的。\n今晚见。\n带着好胃口来吧。\n我知道我会的。\n我不想去他家吃晚饭。\n他让我觉得毛骨悚然。\n你到底为什么答应了？\n哎呀，别这样，艾伦。\n认识一下他也挺好的。\n再说，他是新搬来的邻居。\n拒绝他的邀请会不礼貌的。\n我想也是。\n你总是把我拉进这种事情里。\n是的。\n女士们。\n谢谢你们能来。\n你们看起来真可口。\n我是说，真漂亮。\n请进。\n哦，阿曼，你太客气了。\n我怎么把自己弄到这种地步的？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "8ef031243f895d5babb0f25d875639675811a41d15c61e9c61df6873cd38e763",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

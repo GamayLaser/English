@@ -14,136 +14,166 @@
       "id": "englishpod-dialogue-0003-001",
       "text": "EnglishPod.com",
       "startSec": 1.4,
-      "endSec": 2.56
+      "endSec": 2.56,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0003-002",
       "text": "Good afternoon.",
       "startSec": 8.72,
-      "endSec": 9.68
+      "endSec": 9.68,
+      "zh": "下午好。"
     },
     {
       "id": "englishpod-dialogue-0003-003",
       "text": "What can I do for you?",
       "startSec": 10.04,
-      "endSec": 11.02
+      "endSec": 11.02,
+      "zh": "有什么可以帮您的吗？"
     },
     {
       "id": "englishpod-dialogue-0003-004",
       "text": "I'd like to check in, please.",
       "startSec": 11.52,
-      "endSec": 12.72
+      "endSec": 12.72,
+      "zh": "我想办理入住。"
     },
     {
       "id": "englishpod-dialogue-0003-005",
       "text": "I have a reservation under the name Anthony Roberts.",
       "startSec": 13.08,
-      "endSec": 15.56
+      "endSec": 15.56,
+      "zh": "我用安东尼·罗伯茨的名字预订了房间。"
     },
     {
       "id": "englishpod-dialogue-0003-006",
       "text": "Alright, uh, Roberts.",
       "startSec": 16.4,
-      "endSec": 18.74
+      "endSec": 18.74,
+      "zh": "好的，嗯，罗伯茨。"
     },
     {
       "id": "englishpod-dialogue-0003-007",
       "text": "Oh, Mr. Roberts, we've been expecting you.",
       "startSec": 19.64,
-      "endSec": 22.2
+      "endSec": 22.2,
+      "zh": "哦，罗伯茨先生，我们一直在等您。"
     },
     {
       "id": "englishpod-dialogue-0003-008",
       "text": "And here is your key card to the presidential suite.",
       "startSec": 22.54,
-      "endSec": 25.24
+      "endSec": 25.24,
+      "zh": "这是您总统套房的房卡。"
     },
     {
       "id": "englishpod-dialogue-0003-009",
       "text": "But there must be some mistake.",
       "startSec": 25.24,
-      "endSec": 28.12
+      "endSec": 28.12,
+      "zh": "但一定是哪里搞错了。"
     },
     {
       "id": "englishpod-dialogue-0003-010",
       "text": "My reservation was for a standard room.",
       "startSec": 28.22,
-      "endSec": 29.94
+      "endSec": 29.94,
+      "zh": "我预订的是标准间。"
     },
     {
       "id": "englishpod-dialogue-0003-011",
       "text": "Are you sure?",
       "startSec": 30.38,
-      "endSec": 31.36
+      "endSec": 31.36,
+      "zh": "您确定吗？"
     },
     {
       "id": "englishpod-dialogue-0003-012",
       "text": "Let me double check.",
       "startSec": 31.8,
-      "endSec": 32.74
+      "endSec": 32.74,
+      "zh": "让我再核对一下。"
     },
     {
       "id": "englishpod-dialogue-0003-013",
       "text": "Yeah, here.",
       "startSec": 33.32,
-      "endSec": 34.22
+      "endSec": 34.22,
+      "zh": "是的，这里。"
     },
     {
       "id": "englishpod-dialogue-0003-014",
       "text": "This is my confirmation number.",
       "startSec": 34.3,
-      "endSec": 35.44
+      "endSec": 35.44,
+      "zh": "这是我的确认号。"
     },
     {
       "id": "englishpod-dialogue-0003-015",
       "text": "You're right, Mr. Roberts.",
       "startSec": 36.76,
-      "endSec": 38.34
+      "endSec": 38.34,
+      "zh": "您说得对，罗伯茨先生。"
     },
     {
       "id": "englishpod-dialogue-0003-016",
       "text": "There seems to be a mix-up.",
       "startSec": 38.6,
-      "endSec": 40.52
+      "endSec": 40.52,
+      "zh": "好像弄混了。"
     },
     {
       "id": "englishpod-dialogue-0003-017",
       "text": "Unfortunately, we're overbooked at the moment.",
       "startSec": 40.78,
-      "endSec": 42.92
+      "endSec": 42.92,
+      "zh": "很抱歉，我们目前超订了。"
     },
     {
       "id": "englishpod-dialogue-0003-018",
       "text": "So...",
       "startSec": 45.28,
-      "endSec": 45.84
+      "endSec": 45.84,
+      "zh": "所以……"
     },
     {
       "id": "englishpod-dialogue-0003-019",
       "text": "Not to worry.",
       "startSec": 45.84,
-      "endSec": 47.02
+      "endSec": 47.02,
+      "zh": "别担心。"
     },
     {
       "id": "englishpod-dialogue-0003-020",
       "text": "We're pleased to offer you a complimentary upgrade.",
       "startSec": 47.3,
-      "endSec": 49.84
+      "endSec": 49.84,
+      "zh": "我们很高兴为您提供免费升级。"
     },
     {
       "id": "englishpod-dialogue-0003-021",
       "text": "Woohoo!",
       "startSec": 50.32,
-      "endSec": 50.78
+      "endSec": 50.78,
+      "zh": "哇哦！"
     },
     {
       "id": "englishpod-dialogue-0003-022",
       "text": "Presidential suite, baby!",
       "startSec": 51.14,
-      "endSec": 52.9
+      "endSec": 52.9,
+      "zh": "总统套房，太棒了！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "酒店升级",
+  "contentZh": "EnglishPod.com\n下午好。\n有什么可以帮您的吗？\n我想办理入住。\n我用安东尼·罗伯茨的名字预订了房间。\n好的，嗯，罗伯茨。\n哦，罗伯茨先生，我们一直在等您。\n这是您总统套房的房卡。\n但一定是哪里搞错了。\n我预订的是标准间。\n您确定吗？\n让我再核对一下。\n是的，这里。\n这是我的确认号。\n您说得对，罗伯茨先生。\n好像弄混了。\n很抱歉，我们目前超订了。\n所以……\n别担心。\n我们很高兴为您提供免费升级。\n哇哦！\n总统套房，太棒了！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "c9f9c288e5d2335d2cc81852d65ab23a10c8bb8898cc311910c37f3b1b0b5b28",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

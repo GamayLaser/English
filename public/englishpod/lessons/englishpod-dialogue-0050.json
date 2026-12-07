@@ -14,148 +14,180 @@
       "id": "englishpod-dialogue-0050-001",
       "text": "EnglishPod.com",
       "startSec": 1.06,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0050-002",
       "text": "Please make yourselves at home.",
       "startSec": 12.08,
-      "endSec": 14.06
+      "endSec": 14.06,
+      "zh": "请别客气，就像在自己家一样。"
     },
     {
       "id": "englishpod-dialogue-0050-003",
       "text": "Let me take your coats.",
       "startSec": 14.6,
-      "endSec": 15.94
+      "endSec": 15.94,
+      "zh": "我来帮你们拿外套。"
     },
     {
       "id": "englishpod-dialogue-0050-004",
       "text": "Dinner's almost ready.",
       "startSec": 17.18,
-      "endSec": 18.46
+      "endSec": 18.46,
+      "zh": "晚餐马上就好。"
     },
     {
       "id": "englishpod-dialogue-0050-005",
       "text": "I hope you brought your appetite.",
       "startSec": 18.98,
-      "endSec": 20.34
+      "endSec": 20.34,
+      "zh": "希望你们胃口不错。"
     },
     {
       "id": "englishpod-dialogue-0050-006",
       "text": "Your house is lovely, Armand.",
       "startSec": 21.2,
-      "endSec": 22.74
+      "endSec": 22.74,
+      "zh": "阿曼德，你家真漂亮。"
     },
     {
       "id": "englishpod-dialogue-0050-007",
       "text": "Very interesting decor.",
       "startSec": 23.26,
-      "endSec": 24.78
+      "endSec": 24.78,
+      "zh": "装饰很有意思。"
     },
     {
       "id": "englishpod-dialogue-0050-008",
       "text": "Very gothic.",
       "startSec": 25.3,
-      "endSec": 26.7
+      "endSec": 26.7,
+      "zh": "非常哥特风。"
     },
     {
       "id": "englishpod-dialogue-0050-009",
       "text": "I think it's amazing.",
       "startSec": 27.36,
-      "endSec": 29.04
+      "endSec": 29.04,
+      "zh": "我觉得太棒了。"
     },
     {
       "id": "englishpod-dialogue-0050-010",
       "text": "Oh, you have such good taste, Armand.",
       "startSec": 29.04,
-      "endSec": 31.76
+      "endSec": 31.76,
+      "zh": "哦，阿曼德，你品味真好。"
     },
     {
       "id": "englishpod-dialogue-0050-011",
       "text": "I'm thinking of redecorating my house.",
       "startSec": 32.14,
-      "endSec": 34.04
+      "endSec": 34.04,
+      "zh": "我正考虑重新装修我家。"
     },
     {
       "id": "englishpod-dialogue-0050-012",
       "text": "Maybe you could give me a few pointers?",
       "startSec": 34.38,
-      "endSec": 36.7
+      "endSec": 36.7,
+      "zh": "也许你能给我一些建议？"
     },
     {
       "id": "englishpod-dialogue-0050-013",
       "text": "It would be my pleasure.",
       "startSec": 37.6,
-      "endSec": 38.88
+      "endSec": 38.88,
+      "zh": "这是我的荣幸。"
     },
     {
       "id": "englishpod-dialogue-0050-014",
       "text": "Please have a seat.",
       "startSec": 39.52,
-      "endSec": 40.54
+      "endSec": 40.54,
+      "zh": "请坐。"
     },
     {
       "id": "englishpod-dialogue-0050-015",
       "text": "Can I offer you a glass of wine?",
       "startSec": 40.98,
-      "endSec": 42.52
+      "endSec": 42.52,
+      "zh": "要给你们来杯葡萄酒吗？"
     },
     {
       "id": "englishpod-dialogue-0050-016",
       "text": "We would love some.",
       "startSec": 42.76,
-      "endSec": 43.82
+      "endSec": 43.82,
+      "zh": "我们很想来点。"
     },
     {
       "id": "englishpod-dialogue-0050-017",
       "text": "Here you are, a very special Merlot, brought directly from my home country.",
       "startSec": 47.16,
-      "endSec": 52.7
+      "endSec": 52.7,
+      "zh": "给，这是一款非常特别的美乐，直接从我的祖国带来的。"
     },
     {
       "id": "englishpod-dialogue-0050-018",
       "text": "It has a unique ingredient, which gives it a pleasant aroma and a superior flavor.",
       "startSec": 53.24,
-      "endSec": 58.5
+      "endSec": 58.5,
+      "zh": "它有一种独特的成分，赋予了它宜人的香气和出众的口感。"
     },
     {
       "id": "englishpod-dialogue-0050-019",
       "text": "Mmm, it's delicious.",
       "startSec": 59.54,
-      "endSec": 61.98
+      "endSec": 61.98,
+      "zh": "嗯，真好喝。"
     },
     {
       "id": "englishpod-dialogue-0050-020",
       "text": "Ellen?",
       "startSec": 67.61,
-      "endSec": 68.16
+      "endSec": 68.16,
+      "zh": "艾伦？"
     },
     {
       "id": "englishpod-dialogue-0050-021",
       "text": "Ellen?",
       "startSec": 68.64,
-      "endSec": 68.98
+      "endSec": 68.98,
+      "zh": "艾伦？"
     },
     {
       "id": "englishpod-dialogue-0050-022",
       "text": "Are you okay?",
       "startSec": 69.76,
-      "endSec": 70.52
+      "endSec": 70.52,
+      "zh": "你还好吗？"
     },
     {
       "id": "englishpod-dialogue-0050-023",
       "text": "Yeah.",
       "startSec": 72.59,
-      "endSec": 73.14
+      "endSec": 73.14,
+      "zh": "还好。"
     },
     {
       "id": "englishpod-dialogue-0050-024",
       "text": "Yeah.",
       "startSec": 84.76,
-      "endSec": 85.46
+      "endSec": 85.46,
+      "zh": "还好。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "新来的家伙（三）",
+  "contentZh": "EnglishPod.com\n请别客气，就像在自己家一样。\n我来帮你们拿外套。\n晚餐马上就好。\n希望你们胃口不错。\n阿曼德，你家真漂亮。\n装饰很有意思。\n非常哥特风。\n我觉得太棒了。\n哦，阿曼德，你品味真好。\n我正考虑重新装修我家。\n也许你能给我一些建议？\n这是我的荣幸。\n请坐。\n要给你们来杯葡萄酒吗？\n我们很想来点。\n给，这是一款非常特别的美乐，直接从我的祖国带来的。\n它有一种独特的成分，赋予了它宜人的香气和出众的口感。\n嗯，真好喝。\n艾伦？\n艾伦？\n你还好吗？\n还好。\n还好。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "b12ebac05338590559cb57b0ea4d47646999b6508c4874f158021f6eb16defd1",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

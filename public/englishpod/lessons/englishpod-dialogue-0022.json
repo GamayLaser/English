@@ -14,136 +14,166 @@
       "id": "englishpod-dialogue-0022-001",
       "text": "EnglishPod.com",
       "startSec": 0.0,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0022-002",
       "text": "Hahahaha!",
       "startSec": 30.34,
-      "endSec": 30.94
+      "endSec": 30.94,
+      "zh": "哈哈哈！"
     },
     {
       "id": "englishpod-dialogue-0022-003",
       "text": "It's Christmas Eve and I have all these presents to deliver.",
       "startSec": 31.78,
-      "endSec": 34.78
+      "endSec": 34.78,
+      "zh": "今天是平安夜，我还有这么多礼物要送。"
     },
     {
       "id": "englishpod-dialogue-0022-004",
       "text": "Where's your Christmas spirit?",
       "startSec": 35.46,
-      "endSec": 37.04
+      "endSec": 37.04,
+      "zh": "你的圣诞精神哪儿去了？"
     },
     {
       "id": "englishpod-dialogue-0022-005",
       "text": "What'll happen when all the children wake up tomorrow and don't find any gifts in their stockings?",
       "startSec": 37.64,
-      "endSec": 42.68
+      "endSec": 42.68,
+      "zh": "明天孩子们醒来，发现袜子里没有礼物，会怎么样？"
     },
     {
       "id": "englishpod-dialogue-0022-006",
       "text": "Sorry, buddy.",
       "startSec": 43.36,
-      "endSec": 44.28
+      "endSec": 44.28,
+      "zh": "抱歉，伙计。"
     },
     {
       "id": "englishpod-dialogue-0022-007",
       "text": "You're parked in a no-parking zone.",
       "startSec": 44.38,
-      "endSec": 45.94
+      "endSec": 45.94,
+      "zh": "你停在禁停区了。"
     },
     {
       "id": "englishpod-dialogue-0022-008",
       "text": "You were speeding and you have no ID.",
       "startSec": 46.02,
-      "endSec": 48.64
+      "endSec": 48.64,
+      "zh": "你超速了，而且没有身份证。"
     },
     {
       "id": "englishpod-dialogue-0022-009",
       "text": "Besides that, even if we let you go now, your sleigh's been impounded and those reindeer were taken to the city zoo.",
       "startSec": 49.26,
-      "endSec": 54.68
+      "endSec": 54.68,
+      "zh": "再说了，就算我们现在放你走，你的雪橇也已经被扣押了，那些驯鹿也被送到市动物园了。"
     },
     {
       "id": "englishpod-dialogue-0022-010",
       "text": "What?",
       "startSec": 55.5,
-      "endSec": 56.1
+      "endSec": 56.1,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0022-011",
       "text": "This is unbelievable.",
       "startSec": 56.94,
-      "endSec": 58.2
+      "endSec": 58.2,
+      "zh": "这太不可思议了。"
     },
     {
       "id": "englishpod-dialogue-0022-012",
       "text": "What's this world coming to?",
       "startSec": 58.98,
-      "endSec": 60.92
+      "endSec": 60.92,
+      "zh": "这世界是怎么了？"
     },
     {
       "id": "englishpod-dialogue-0022-013",
       "text": "Christmas is ruined!",
       "startSec": 61.38,
-      "endSec": 62.82
+      "endSec": 62.82,
+      "zh": "圣诞节被毁了！"
     },
     {
       "id": "englishpod-dialogue-0022-014",
       "text": "What's that up ahead?",
       "startSec": 63.36,
-      "endSec": 64.28
+      "endSec": 64.28,
+      "zh": "前面那是什么？"
     },
     {
       "id": "englishpod-dialogue-0022-015",
       "text": "It looks like...",
       "startSec": 64.74,
-      "endSec": 66.2
+      "endSec": 66.2,
+      "zh": "看起来像……"
     },
     {
       "id": "englishpod-dialogue-0022-016",
       "text": "elves!",
       "startSec": 66.2,
-      "endSec": 66.96
+      "endSec": 66.96,
+      "zh": "小精灵！"
     },
     {
       "id": "englishpod-dialogue-0022-017",
       "text": "Whoa!",
       "startSec": 67.68,
-      "endSec": 68.24
+      "endSec": 68.24,
+      "zh": "哇！"
     },
     {
       "id": "englishpod-dialogue-0022-018",
       "text": "They're shooting candy canes!",
       "startSec": 68.42,
-      "endSec": 69.58
+      "endSec": 69.58,
+      "zh": "他们在发射拐杖糖！"
     },
     {
       "id": "englishpod-dialogue-0022-019",
       "text": "Mayday!",
       "startSec": 70.24,
-      "endSec": 70.64
+      "endSec": 70.64,
+      "zh": "求救！"
     },
     {
       "id": "englishpod-dialogue-0022-020",
       "text": "Mayday!",
       "startSec": 70.7,
-      "endSec": 71.1
+      "endSec": 71.1,
+      "zh": "求救！"
     },
     {
       "id": "englishpod-dialogue-0022-021",
       "text": "We're under heavy attack!",
       "startSec": 71.16,
-      "endSec": 72.04
+      "endSec": 72.04,
+      "zh": "我们遭到猛烈攻击！"
     },
     {
       "id": "englishpod-dialogue-0022-022",
       "text": "We need backup!",
       "startSec": 72.1,
-      "endSec": 72.8
+      "endSec": 72.8,
+      "zh": "我们需要支援！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "圣诞纪事 II",
+  "contentZh": "EnglishPod.com\n哈哈哈！\n今天是平安夜，我还有这么多礼物要送。\n你的圣诞精神哪儿去了？\n明天孩子们醒来，发现袜子里没有礼物，会怎么样？\n抱歉，伙计。\n你停在禁停区了。\n你超速了，而且没有身份证。\n再说了，就算我们现在放你走，你的雪橇也已经被扣押了，那些驯鹿也被送到市动物园了。\n什么？\n这太不可思议了。\n这世界是怎么了？\n圣诞节被毁了！\n前面那是什么？\n看起来像……\n小精灵！\n哇！\n他们在发射拐杖糖！\n求救！\n求救！\n我们遭到猛烈攻击！\n我们需要支援！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "6c8f6b0d142b44f4f59beb505a0fa81b1414fea9e902efccb286df8cf175cc65",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

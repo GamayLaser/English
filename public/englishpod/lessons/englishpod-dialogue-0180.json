@@ -14,28 +14,40 @@
       "id": "englishpod-dialogue-0180-001",
       "text": "Horses open sleigh, or the fields we go Laughing all the way, they'll talk about the wind Making spirits bright, what fun it is to ride and sing a sleigh song tonight Jingle",
       "startSec": 3.7,
-      "endSec": 18.94
+      "endSec": 18.94,
+      "zh": "马儿拉雪橇，我们奔向田野，一路欢笑，它们会谈论风儿，让心情明亮，今晚骑马唱歌多么有趣，叮当"
     },
     {
       "id": "englishpod-dialogue-0180-002",
       "text": "bells, jingle",
       "startSec": 20.41,
-      "endSec": 21.41
+      "endSec": 21.41,
+      "zh": "铃儿，叮当"
     },
     {
       "id": "englishpod-dialogue-0180-003",
       "text": "bells, jingle bells,",
       "startSec": 28.45,
-      "endSec": 29.87
+      "endSec": 29.87,
+      "zh": "铃儿，叮当铃儿，"
     },
     {
       "id": "englishpod-dialogue-0180-004",
       "text": "Jingle Horses open sleigh",
       "startSec": 33.93,
-      "endSec": 35.47
+      "endSec": 35.47,
+      "zh": "叮当，马儿拉雪橇"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "铃儿响叮当",
+  "contentZh": "马儿拉雪橇，我们奔向田野，一路欢笑，它们会谈论风儿，让心情明亮，今晚骑马唱歌多么有趣，叮当\n铃儿，叮当\n铃儿，叮当铃儿，\n叮当，马儿拉雪橇",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "190354c2e21e6dfe7b9138ec052f0a06a1a646204f82ac424bc963d220913dda",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

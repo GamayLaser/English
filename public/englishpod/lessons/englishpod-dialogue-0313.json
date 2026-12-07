@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0313-001",
       "text": "EnglishPod.com Hey",
       "startSec": 0.7,
-      "endSec": 3.5
+      "endSec": 3.5,
+      "zh": "EnglishPod.com 嘿"
     },
     {
       "id": "englishpod-dialogue-0313-002",
       "text": "Michelle, is that you?",
       "startSec": 6.93,
-      "endSec": 8.35
+      "endSec": 8.35,
+      "zh": "米歇尔，是你吗？"
     },
     {
       "id": "englishpod-dialogue-0313-003",
       "text": "Wow, Grace!",
       "startSec": 8.51,
-      "endSec": 9.65
+      "endSec": 9.65,
+      "zh": "哇，格蕾丝！"
     },
     {
       "id": "englishpod-dialogue-0313-004",
       "text": "Long time no see!",
       "startSec": 9.95,
-      "endSec": 11.19
+      "endSec": 11.19,
+      "zh": "好久不见！"
     },
     {
       "id": "englishpod-dialogue-0313-005",
       "text": "Where have you been?",
       "startSec": 11.61,
-      "endSec": 12.65
+      "endSec": 12.65,
+      "zh": "你去哪儿了？"
     },
     {
       "id": "englishpod-dialogue-0313-006",
       "text": "Oh yeah, well, you see I got a promotion so I moved to the new Pudong office last September.",
       "startSec": 12.97,
-      "endSec": 18.49
+      "endSec": 18.49,
+      "zh": "哦，是啊，你看，我升职了，所以去年九月搬到了新的浦东办公室。"
     },
     {
       "id": "englishpod-dialogue-0313-007",
       "text": "You did?",
       "startSec": 18.63,
-      "endSec": 19.31
+      "endSec": 19.31,
+      "zh": "真的吗？"
     },
     {
       "id": "englishpod-dialogue-0313-008",
       "text": "Congratulations!",
       "startSec": 19.55,
-      "endSec": 20.13
+      "endSec": 20.13,
+      "zh": "恭喜你！"
     },
     {
       "id": "englishpod-dialogue-0313-009",
       "text": "Thanks a lot.",
       "startSec": 20.89,
-      "endSec": 21.73
+      "endSec": 21.73,
+      "zh": "太感谢了。"
     },
     {
       "id": "englishpod-dialogue-0313-010",
       "text": "So how are things with you, Michelle?",
       "startSec": 21.93,
-      "endSec": 23.75
+      "endSec": 23.75,
+      "zh": "米歇尔，你最近怎么样？"
     },
     {
       "id": "englishpod-dialogue-0313-011",
       "text": "Well, same old, same old, you know.",
       "startSec": 24.23,
-      "endSec": 26.21
+      "endSec": 26.21,
+      "zh": "嗯，老样子，老样子，你知道的。"
     },
     {
       "id": "englishpod-dialogue-0313-012",
       "text": "Nothing much has changed here.",
       "startSec": 26.43,
-      "endSec": 27.89
+      "endSec": 27.89,
+      "zh": "这里没什么变化。"
     },
     {
       "id": "englishpod-dialogue-0313-013",
       "text": "Are you still seeing Chris?",
       "startSec": 27.97,
-      "endSec": 29.11
+      "endSec": 29.11,
+      "zh": "你还在和克里斯约会吗？"
     },
     {
       "id": "englishpod-dialogue-0313-014",
       "text": "No, actually, we split up last month.",
       "startSec": 29.49,
-      "endSec": 32.05
+      "endSec": 32.05,
+      "zh": "不，实际上，我们上个月分手了。"
     },
     {
       "id": "englishpod-dialogue-0313-015",
       "text": "Oh dear, I'm sorry to hear that.",
       "startSec": 32.27,
-      "endSec": 34.67
+      "endSec": 34.67,
+      "zh": "哦，天哪，听到这个我很难过。"
     },
     {
       "id": "englishpod-dialogue-0313-016",
       "text": "But I'm in a really cute guy last night at a networking party, so...",
       "startSec": 35.01,
-      "endSec": 39.79
+      "endSec": 39.79,
+      "zh": "不过我昨晚在一个社交派对上认识了一个很可爱的男生，所以……"
     },
     {
       "id": "englishpod-dialogue-0313-017",
       "text": "Well, let's just wait and see.",
       "startSec": 39.79,
-      "endSec": 41.31
+      "endSec": 41.31,
+      "zh": "嗯，我们就等着瞧吧。"
     },
     {
       "id": "englishpod-dialogue-0313-018",
       "text": "Good for you, Michelle!",
       "startSec": 41.49,
-      "endSec": 42.37
+      "endSec": 42.37,
+      "zh": "真有你的，米歇尔！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "办公室闲聊 3",
+  "contentZh": "EnglishPod.com 嘿\n米歇尔，是你吗？\n哇，格蕾丝！\n好久不见！\n你去哪儿了？\n哦，是啊，你看，我升职了，所以去年九月搬到了新的浦东办公室。\n真的吗？\n恭喜你！\n太感谢了。\n米歇尔，你最近怎么样？\n嗯，老样子，老样子，你知道的。\n这里没什么变化。\n你还在和克里斯约会吗？\n不，实际上，我们上个月分手了。\n哦，天哪，听到这个我很难过。\n不过我昨晚在一个社交派对上认识了一个很可爱的男生，所以……\n嗯，我们就等着瞧吧。\n真有你的，米歇尔！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "0d84c4d663507ca2d57f1025f95935f57cf55df400986d9b9d6226634df5212c",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

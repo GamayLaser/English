@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0276-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0276-002",
       "text": "TellCo Mobile, how can I help you?",
       "startSec": 5.79,
-      "endSec": 8.21
+      "endSec": 8.21,
+      "zh": "TellCo 移动，有什么可以帮您？"
     },
     {
       "id": "englishpod-dialogue-0276-003",
       "text": "Yes, I'd like to activate my voicemail service, please.",
       "startSec": 8.49,
-      "endSec": 11.57
+      "endSec": 11.57,
+      "zh": "是的，我想开通语音信箱服务。"
     },
     {
       "id": "englishpod-dialogue-0276-004",
       "text": "Certainly, sir.",
       "startSec": 11.71,
-      "endSec": 12.63
+      "endSec": 12.63,
+      "zh": "当然可以，先生。"
     },
     {
       "id": "englishpod-dialogue-0276-005",
       "text": "We currently have a special promotion where we include voicemail services, call waiting, and also three-way calling.",
       "startSec": 12.99,
-      "endSec": 18.85
+      "endSec": 18.85,
+      "zh": "我们现在有一个特别促销活动，包含语音信箱、呼叫等待和三方通话。"
     },
     {
       "id": "englishpod-dialogue-0276-006",
       "text": "Sure, that sounds great.",
       "startSec": 19.23,
-      "endSec": 20.43
+      "endSec": 20.43,
+      "zh": "好的，听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0276-007",
       "text": "Are there any other fees?",
       "startSec": 20.65,
-      "endSec": 21.73
+      "endSec": 21.73,
+      "zh": "还有其他费用吗？"
     },
     {
       "id": "englishpod-dialogue-0276-008",
       "text": "Not at all.",
       "startSec": 21.93,
-      "endSec": 22.61
+      "endSec": 22.61,
+      "zh": "完全没有。"
     },
     {
       "id": "englishpod-dialogue-0276-009",
       "text": "No hidden fees or surcharges.",
       "startSec": 22.89,
-      "endSec": 24.57
+      "endSec": 24.57,
+      "zh": "没有隐藏费用或附加费。"
     },
     {
       "id": "englishpod-dialogue-0276-010",
       "text": "It is a flat monthly rate.",
       "startSec": 24.57,
-      "endSec": 26.09
+      "endSec": 26.09,
+      "zh": "是固定的月费。"
     },
     {
       "id": "englishpod-dialogue-0276-011",
       "text": "I",
       "startSec": 26.27,
-      "endSec": 26.63
+      "endSec": 26.63,
+      "zh": "我"
     },
     {
       "id": "englishpod-dialogue-0276-012",
       "text": "also wanted to know if there's any call forwarding service.",
       "startSec": 27.43,
-      "endSec": 30.43
+      "endSec": 30.43,
+      "zh": "还想知道有没有呼叫转移服务。"
     },
     {
       "id": "englishpod-dialogue-0276-013",
       "text": "I am usually out of town and would like my calls to be forwarded to a local number.",
       "startSec": 30.7,
-      "endSec": 35.6
+      "endSec": 35.6,
+      "zh": "我经常出差，希望我的电话能转接到本地号码。"
     },
     {
       "id": "englishpod-dialogue-0276-014",
       "text": "Yes, of course.",
       "startSec": 35.82,
-      "endSec": 36.62
+      "endSec": 36.62,
+      "zh": "当然可以。"
     },
     {
       "id": "englishpod-dialogue-0276-015",
       "text": "We can activate all these services in about an hour.",
       "startSec": 36.94,
-      "endSec": 39.8
+      "endSec": 39.8,
+      "zh": "我们可以在大约一小时内开通所有这些服务。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "电话服务",
+  "contentZh": "EnglishPod.com\nTellCo 移动，有什么可以帮您？\n是的，我想开通语音信箱服务。\n当然可以，先生。\n我们现在有一个特别促销活动，包含语音信箱、呼叫等待和三方通话。\n好的，听起来不错。\n还有其他费用吗？\n完全没有。\n没有隐藏费用或附加费。\n是固定的月费。\n我\n还想知道有没有呼叫转移服务。\n我经常出差，希望我的电话能转接到本地号码。\n当然可以。\n我们可以在大约一小时内开通所有这些服务。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "f988c9539b96cfb4a8e607f3bf1f504e16d6dc323863d503242f724c76bf38dc",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

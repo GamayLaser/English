@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0324-001",
       "text": "EnglishPod.com So,",
       "startSec": 0.7,
-      "endSec": 3.52
+      "endSec": 3.52,
+      "zh": "EnglishPod.com 那么，"
     },
     {
       "id": "englishpod-dialogue-0324-002",
       "text": "what are you doing for Thanksgiving?",
       "startSec": 9.6,
-      "endSec": 10.6
+      "endSec": 10.6,
+      "zh": "你感恩节打算做什么？"
     },
     {
       "id": "englishpod-dialogue-0324-003",
       "text": "Not much really.",
       "startSec": 11.22,
-      "endSec": 12.18
+      "endSec": 12.18,
+      "zh": "其实没什么特别的。"
     },
     {
       "id": "englishpod-dialogue-0324-004",
       "text": "It's more of an American tradition.",
       "startSec": 12.32,
-      "endSec": 13.8
+      "endSec": 13.8,
+      "zh": "这更像是美国人的传统。"
     },
     {
       "id": "englishpod-dialogue-0324-005",
       "text": "So back home we don't really celebrate it.",
       "startSec": 14.14,
-      "endSec": 16.03
+      "endSec": 16.03,
+      "zh": "在我们家乡，我们并不怎么庆祝这个节日。"
     },
     {
       "id": "englishpod-dialogue-0324-006",
       "text": "In fact, I'm not even sure of what exactly is being celebrated.",
       "startSec": 16.03,
-      "endSec": 19.56
+      "endSec": 19.56,
+      "zh": "事实上，我甚至不太确定到底在庆祝什么。"
     },
     {
       "id": "englishpod-dialogue-0324-007",
       "text": "Well, you know, it's a time to get together with all your family and be thankful for everything.",
       "startSec": 19.8,
-      "endSec": 24.82
+      "endSec": 24.82,
+      "zh": "嗯，你知道的，这是一个和家人团聚、感恩一切的时刻。"
     },
     {
       "id": "englishpod-dialogue-0324-008",
       "text": "Yeah, but how did this holiday come to be?",
       "startSec": 25.28,
-      "endSec": 28.14
+      "endSec": 28.14,
+      "zh": "是啊，但这个节日是怎么来的呢？"
     },
     {
       "id": "englishpod-dialogue-0324-009",
       "text": "Well, the first settlers of Massachusetts arrived there because of religious persecution from England and King James.",
       "startSec": 28.5,
-      "endSec": 34.32
+      "endSec": 34.32,
+      "zh": "嗯，马萨诸塞州的第一批定居者是因为英国和国王詹姆斯一世的宗教迫害才来到那里的。"
     },
     {
       "id": "englishpod-dialogue-0324-010",
       "text": "Once in the New World, they befriended a native named Squanto who taught them how to harvest food from the area such as corn.",
       "startSec": 34.57,
-      "endSec": 39.81
+      "endSec": 39.81,
+      "zh": "一到新大陆，他们就结识了一个名叫斯匡托的当地人，他教他们如何从这片土地上收获食物，比如玉米。"
     },
     {
       "id": "englishpod-dialogue-0324-011",
       "text": "And then what happened?",
       "startSec": 40.01,
-      "endSec": 41.37
+      "endSec": 41.37,
+      "zh": "然后发生了什么？"
     },
     {
       "id": "englishpod-dialogue-0324-012",
       "text": "Well, they had enough harvest for the next winter, and in celebration they decided to have a big feast with the natives, giving thanks to the land and everyone for their food, health, and new lives.",
       "startSec": 41.65,
-      "endSec": 50.59
+      "endSec": 50.59,
+      "zh": "嗯，他们有了足够的收成可以过冬，为了庆祝，他们决定和当地人一起举办一场盛大的宴会，感谢这片土地和所有人赐予他们食物、健康和新生活。"
     },
     {
       "id": "englishpod-dialogue-0324-013",
       "text": "Interesting.",
       "startSec": 50.79,
-      "endSec": 51.39
+      "endSec": 51.39,
+      "zh": "真有意思。"
     },
     {
       "id": "englishpod-dialogue-0324-014",
       "text": "I am amazed how big and delicious Thanksgiving dinners are.",
       "startSec": 52.01,
-      "endSec": 55.47
+      "endSec": 55.47,
+      "zh": "我很惊讶感恩节晚餐竟然这么丰盛、这么美味。"
     },
     {
       "id": "englishpod-dialogue-0324-015",
       "text": "Come to my house for Thanksgiving!",
       "startSec": 55.71,
-      "endSec": 57.15
+      "endSec": 57.15,
+      "zh": "来我家过感恩节吧！"
     },
     {
       "id": "englishpod-dialogue-0324-016",
       "text": "We're having turkey, pumpkin pie, mashed potatoes with gravy, and lots of stuffing.",
       "startSec": 57.33,
-      "endSec": 61.61
+      "endSec": 61.61,
+      "zh": "我们会吃火鸡、南瓜派、土豆泥配肉汁，还有很多填料。"
     },
     {
       "id": "englishpod-dialogue-0324-017",
       "text": "Count me in!",
       "startSec": 61.83,
-      "endSec": 62.83
+      "endSec": 62.83,
+      "zh": "算我一个！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "感恩节晚餐",
+  "contentZh": "EnglishPod.com 那么，\n你感恩节打算做什么？\n其实没什么特别的。\n这更像是美国人的传统。\n在我们家乡，我们并不怎么庆祝这个节日。\n事实上，我甚至不太确定到底在庆祝什么。\n嗯，你知道的，这是一个和家人团聚、感恩一切的时刻。\n是啊，但这个节日是怎么来的呢？\n嗯，马萨诸塞州的第一批定居者是因为英国和国王詹姆斯一世的宗教迫害才来到那里的。\n一到新大陆，他们就结识了一个名叫斯匡托的当地人，他教他们如何从这片土地上收获食物，比如玉米。\n然后发生了什么？\n嗯，他们有了足够的收成可以过冬，为了庆祝，他们决定和当地人一起举办一场盛大的宴会，感谢这片土地和所有人赐予他们食物、健康和新生活。\n真有意思。\n我很惊讶感恩节晚餐竟然这么丰盛、这么美味。\n来我家过感恩节吧！\n我们会吃火鸡、南瓜派、土豆泥配肉汁，还有很多填料。\n算我一个！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "9c146c161109f1c478e48a2c137e275597ca66eee442393aaea7688756a9acf4",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

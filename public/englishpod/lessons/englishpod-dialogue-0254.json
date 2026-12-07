@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0254-001",
       "text": "EnglishPod.com",
       "startSec": 1.32,
-      "endSec": 2.56
+      "endSec": 2.56,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0254-002",
       "text": "Smells good!",
       "startSec": 5.18,
-      "endSec": 7.2
+      "endSec": 7.2,
+      "zh": "闻起来真香！"
     },
     {
       "id": "englishpod-dialogue-0254-003",
       "text": "What's for breakfast?",
       "startSec": 7.48,
-      "endSec": 8.58
+      "endSec": 8.58,
+      "zh": "早餐吃什么？"
     },
     {
       "id": "englishpod-dialogue-0254-004",
       "text": "Well, since we're getting up so late, I decided to make a big breakfast.",
       "startSec": 9.12,
-      "endSec": 12.9
+      "endSec": 12.9,
+      "zh": "嗯，既然我们起得这么晚，我决定做一顿丰盛的早餐。"
     },
     {
       "id": "englishpod-dialogue-0254-005",
       "text": "Nice!",
       "startSec": 13.18,
-      "endSec": 13.86
+      "endSec": 13.86,
+      "zh": "太好了！"
     },
     {
       "id": "englishpod-dialogue-0254-006",
       "text": "Brunch!",
       "startSec": 14.04,
-      "endSec": 14.7
+      "endSec": 14.7,
+      "zh": "早午餐！"
     },
     {
       "id": "englishpod-dialogue-0254-007",
       "text": "Kind of.",
       "startSec": 15.02,
-      "endSec": 15.86
+      "endSec": 15.86,
+      "zh": "差不多吧。"
     },
     {
       "id": "englishpod-dialogue-0254-008",
       "text": "So I made scrambled and soft-boiled eggs, some French toast, and buttermilk pancakes.",
       "startSec": 16.1,
-      "endSec": 21.82
+      "endSec": 21.82,
+      "zh": "所以我做了炒蛋和溏心蛋、法式吐司，还有酪乳煎饼。"
     },
     {
       "id": "englishpod-dialogue-0254-009",
       "text": "Wow, you really went all out.",
       "startSec": 22.28,
-      "endSec": 24.1
+      "endSec": 24.1,
+      "zh": "哇，你真是大显身手了。"
     },
     {
       "id": "englishpod-dialogue-0254-010",
       "text": "Did you make any coffee?",
       "startSec": 24.18,
-      "endSec": 25.18
+      "endSec": 25.18,
+      "zh": "你煮咖啡了吗？"
     },
     {
       "id": "englishpod-dialogue-0254-011",
       "text": "Yeah, just the way you like it.",
       "startSec": 25.54,
-      "endSec": 27.16
+      "endSec": 27.16,
+      "zh": "煮了，正是你喜欢的那种。"
     },
     {
       "id": "englishpod-dialogue-0254-012",
       "text": "I also put out some cereal and muesli if you feel like having something more light.",
       "startSec": 27.44,
-      "endSec": 31.38
+      "endSec": 31.38,
+      "zh": "我还准备了一些麦片和什锦早餐，如果你想吃得清淡一点的话。"
     },
     {
       "id": "englishpod-dialogue-0254-013",
       "text": "Looks good.",
       "startSec": 31.62,
-      "endSec": 32.6
+      "endSec": 32.6,
+      "zh": "看起来不错。"
     },
     {
       "id": "englishpod-dialogue-0254-014",
       "text": "I'll squeeze us some fresh orange juice.",
       "startSec": 32.8,
-      "endSec": 34.54
+      "endSec": 34.54,
+      "zh": "我来给咱们榨点新鲜橙汁。"
     },
     {
       "id": "englishpod-dialogue-0254-015",
       "text": "Get the jam and butter while you are in there.",
       "startSec": 34.88,
-      "endSec": 37.02
+      "endSec": 37.02,
+      "zh": "你在那边的时候把果酱和黄油拿来。"
     },
     {
       "id": "englishpod-dialogue-0254-016",
       "text": "Oh, and don't forget the syrup.",
       "startSec": 37.06,
-      "endSec": 38.68
+      "endSec": 38.68,
+      "zh": "哦，别忘了糖浆。"
     },
     {
       "id": "englishpod-dialogue-0254-017",
       "text": "Alrighty.",
       "startSec": 39.32,
-      "endSec": 39.92
+      "endSec": 39.92,
+      "zh": "好的。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "周末做早餐",
+  "contentZh": "EnglishPod.com\n闻起来真香！\n早餐吃什么？\n嗯，既然我们起得这么晚，我决定做一顿丰盛的早餐。\n太好了！\n早午餐！\n差不多吧。\n所以我做了炒蛋和溏心蛋、法式吐司，还有酪乳煎饼。\n哇，你真是大显身手了。\n你煮咖啡了吗？\n煮了，正是你喜欢的那种。\n我还准备了一些麦片和什锦早餐，如果你想吃得清淡一点的话。\n看起来不错。\n我来给咱们榨点新鲜橙汁。\n你在那边的时候把果酱和黄油拿来。\n哦，别忘了糖浆。\n好的。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "0f5ab557a8cfe79fc3f1cd8281c7ddd7dd755073f27509bf290dc316cf28f373",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0361-001",
       "text": "EnglishPod.com I'm",
       "startSec": 1.54,
-      "endSec": 3.4
+      "endSec": 3.4,
+      "zh": "EnglishPod.com 我"
     },
     {
       "id": "englishpod-dialogue-0361-002",
       "text": "hungry.",
       "startSec": 7.21,
-      "endSec": 7.81
+      "endSec": 7.81,
+      "zh": "饿了。"
     },
     {
       "id": "englishpod-dialogue-0361-003",
       "text": "Let's order up something to eat.",
       "startSec": 7.93,
-      "endSec": 9.37
+      "endSec": 9.37,
+      "zh": "我们点些东西吃吧。"
     },
     {
       "id": "englishpod-dialogue-0361-004",
       "text": "Okay, maybe we can order a soup and a salad from the restaurant down the street.",
       "startSec": 9.71,
-      "endSec": 13.77
+      "endSec": 13.77,
+      "zh": "好的，也许我们可以从街对面的餐厅点一份汤和一份沙拉。"
     },
     {
       "id": "englishpod-dialogue-0361-005",
       "text": "I was thinking of getting a hamburger, fries, and a chocolate sundae.",
       "startSec": 13.85,
-      "endSec": 17.53
+      "endSec": 17.53,
+      "zh": "我正想着买个汉堡、薯条和一个巧克力圣代。"
     },
     {
       "id": "englishpod-dialogue-0361-006",
       "text": "You eat too much junk food.",
       "startSec": 17.89,
-      "endSec": 19.43
+      "endSec": 19.43,
+      "zh": "你吃太多垃圾食品了。"
     },
     {
       "id": "englishpod-dialogue-0361-007",
       "text": "That sort of stuff clogs up your arteries and is very high in cholesterol.",
       "startSec": 19.65,
-      "endSec": 23.03
+      "endSec": 23.03,
+      "zh": "那类东西会堵塞你的动脉，而且胆固醇很高。"
     },
     {
       "id": "englishpod-dialogue-0361-008",
       "text": "Well, I never seem to gain weight, so I don't mind.",
       "startSec": 23.45,
-      "endSec": 25.55
+      "endSec": 25.55,
+      "zh": "嗯，我好像从来不会长胖，所以我不介意。"
     },
     {
       "id": "englishpod-dialogue-0361-009",
       "text": "It's not only about getting fat or not.",
       "startSec": 25.73,
-      "endSec": 27.53
+      "endSec": 27.53,
+      "zh": "这不仅仅是长胖的问题。"
     },
     {
       "id": "englishpod-dialogue-0361-010",
       "text": "It's about being healthy.",
       "startSec": 27.53,
-      "endSec": 28.71
+      "endSec": 28.71,
+      "zh": "而是关乎健康。"
     },
     {
       "id": "englishpod-dialogue-0361-011",
       "text": "You could really have some health problems later on.",
       "startSec": 29.39,
-      "endSec": 31.71
+      "endSec": 31.71,
+      "zh": "你以后真的可能会有一些健康问题。"
     },
     {
       "id": "englishpod-dialogue-0361-012",
       "text": "How about pizza or maybe some fried chicken?",
       "startSec": 31.98,
-      "endSec": 34.88
+      "endSec": 34.88,
+      "zh": "披萨怎么样？或者来点炸鸡？"
     },
     {
       "id": "englishpod-dialogue-0361-013",
       "text": "Better yet, let's order some hot dogs.",
       "startSec": 34.94,
-      "endSec": 37.02
+      "endSec": 37.02,
+      "zh": "更好的是，我们点些热狗吧。"
     },
     {
       "id": "englishpod-dialogue-0361-014",
       "text": "You're a lost cause.",
       "startSec": 37.32,
-      "endSec": 38.52
+      "endSec": 38.52,
+      "zh": "你真是无可救药了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "快餐",
+  "contentZh": "EnglishPod.com 我\n饿了。\n我们点些东西吃吧。\n好的，也许我们可以从街对面的餐厅点一份汤和一份沙拉。\n我正想着买个汉堡、薯条和一个巧克力圣代。\n你吃太多垃圾食品了。\n那类东西会堵塞你的动脉，而且胆固醇很高。\n嗯，我好像从来不会长胖，所以我不介意。\n这不仅仅是长胖的问题。\n而是关乎健康。\n你以后真的可能会有一些健康问题。\n披萨怎么样？或者来点炸鸡？\n更好的是，我们点些热狗吧。\n你真是无可救药了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "eeeee7abb0f2671a9b3d57129b6ea876b92eedd07ab7569ea4cc3c9c05b024b1",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

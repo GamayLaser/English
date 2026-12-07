@@ -14,82 +14,103 @@
       "id": "englishpod-dialogue-0303-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0303-002",
       "text": "Hello sir, welcome to Pistol Air Restaurant.",
       "startSec": 5.64,
-      "endSec": 8.86
+      "endSec": 8.86,
+      "zh": "您好，先生，欢迎光临手枪空气餐厅。"
     },
     {
       "id": "englishpod-dialogue-0303-003",
       "text": "May I take your order?",
       "startSec": 8.86,
-      "endSec": 9.86
+      "endSec": 9.86,
+      "zh": "可以为您点餐了吗？"
     },
     {
       "id": "englishpod-dialogue-0303-004",
       "text": "Yes, I would like the chicken, cheese and chiladas with a side of guacamole.",
       "startSec": 10.48,
-      "endSec": 14.82
+      "endSec": 14.82,
+      "zh": "好的，我想要鸡肉奶酪卷，配一份鳄梨酱。"
     },
     {
       "id": "englishpod-dialogue-0303-005",
       "text": "Sorry sir, but we ran out of chicken.",
       "startSec": 14.98,
-      "endSec": 17.16
+      "endSec": 17.16,
+      "zh": "抱歉，先生，我们的鸡肉卖完了。"
     },
     {
       "id": "englishpod-dialogue-0303-006",
       "text": "May I suggest our delicious beef burritos or cheese quesadillas?",
       "startSec": 17.46,
-      "endSec": 20.78
+      "endSec": 20.78,
+      "zh": "我向您推荐我们美味的牛肉卷饼或奶酪玉米饼，可以吗？"
     },
     {
       "id": "englishpod-dialogue-0303-007",
       "text": "Both include a side of guacamole and jalapenos.",
       "startSec": 21.02,
-      "endSec": 23.76
+      "endSec": 23.76,
+      "zh": "两者都配有鳄梨酱和墨西哥辣椒。"
     },
     {
       "id": "englishpod-dialogue-0303-008",
       "text": "Sure, I'll have the burrito.",
       "startSec": 24.36,
-      "endSec": 25.9
+      "endSec": 25.9,
+      "zh": "好的，我要牛肉卷饼。"
     },
     {
       "id": "englishpod-dialogue-0303-009",
       "text": "Do you have nachos?",
       "startSec": 26.18,
-      "endSec": 27.2
+      "endSec": 27.2,
+      "zh": "你们有烤干酪辣味玉米片吗？"
     },
     {
       "id": "englishpod-dialogue-0303-010",
       "text": "Of course sir, our nachos come with melted cheese and chili.",
       "startSec": 27.5,
-      "endSec": 30.78
+      "endSec": 30.78,
+      "zh": "当然有，先生，我们的烤干酪辣味玉米片配有融化的奶酪和辣椒。"
     },
     {
       "id": "englishpod-dialogue-0303-011",
       "text": "Sounds good.",
       "startSec": 31.14,
-      "endSec": 31.98
+      "endSec": 31.98,
+      "zh": "听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0303-012",
       "text": "Would you like anything to drink?",
       "startSec": 32.3,
-      "endSec": 33.62
+      "endSec": 33.62,
+      "zh": "您想喝点什么吗？"
     },
     {
       "id": "englishpod-dialogue-0303-013",
       "text": "Sure, I'll have a corona.",
       "startSec": 34.1,
-      "endSec": 35.52
+      "endSec": 35.52,
+      "zh": "好的，我要一瓶科罗娜啤酒。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "墨西哥美食",
+  "contentZh": "EnglishPod.com\n您好，先生，欢迎光临手枪空气餐厅。\n可以为您点餐了吗？\n好的，我想要鸡肉奶酪卷，配一份鳄梨酱。\n抱歉，先生，我们的鸡肉卖完了。\n我向您推荐我们美味的牛肉卷饼或奶酪玉米饼，可以吗？\n两者都配有鳄梨酱和墨西哥辣椒。\n好的，我要牛肉卷饼。\n你们有烤干酪辣味玉米片吗？\n当然有，先生，我们的烤干酪辣味玉米片配有融化的奶酪和辣椒。\n听起来不错。\n您想喝点什么吗？\n好的，我要一瓶科罗娜啤酒。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "7365d4a6f7f1de35ca1b2ff83c572d2a078c27809e858d12e0497fc120326f7f",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

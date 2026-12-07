@@ -14,100 +14,124 @@
       "id": "englishpod-dialogue-0350-001",
       "text": "EnglishPod.com",
       "startSec": 1.5,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0350-002",
       "text": "What are you doing this weekend?",
       "startSec": 5.16,
-      "endSec": 6.7
+      "endSec": 6.7,
+      "zh": "你这周末打算做什么？"
     },
     {
       "id": "englishpod-dialogue-0350-003",
       "text": "My brother-in-law is having a small get together at his house and he invited me.",
       "startSec": 6.98,
-      "endSec": 10.46
+      "endSec": 10.46,
+      "zh": "我姐夫在他家办了个小聚会，他邀请了我。"
     },
     {
       "id": "englishpod-dialogue-0350-004",
       "text": "Is it a family thing or just friends?",
       "startSec": 10.66,
-      "endSec": 12.7
+      "endSec": 12.7,
+      "zh": "是家庭聚会还是只是朋友聚会？"
     },
     {
       "id": "englishpod-dialogue-0350-005",
       "text": "A bit of both.",
       "startSec": 13.04,
-      "endSec": 13.7
+      "endSec": 13.7,
+      "zh": "两者都有。"
     },
     {
       "id": "englishpod-dialogue-0350-006",
       "text": "Some cousins and some uncles will be there, but also some friends from the neighborhood.",
       "startSec": 14.18,
-      "endSec": 18.06
+      "endSec": 18.06,
+      "zh": "一些堂兄弟姐妹和叔叔们会去，还有一些邻居朋友。"
     },
     {
       "id": "englishpod-dialogue-0350-007",
       "text": "Is your great-uncle Rick going to be there?",
       "startSec": 18.74,
-      "endSec": 20.52
+      "endSec": 20.52,
+      "zh": "你的叔公里克会去吗？"
     },
     {
       "id": "englishpod-dialogue-0350-008",
       "text": "He is really funny.",
       "startSec": 20.72,
-      "endSec": 21.74
+      "endSec": 21.74,
+      "zh": "他特别有趣。"
     },
     {
       "id": "englishpod-dialogue-0350-009",
       "text": "Yeah, he's going to be there with his stepson and his ex-wife.",
       "startSec": 22.12,
-      "endSec": 24.96
+      "endSec": 24.96,
+      "zh": "会啊，他会和他的继子以及前妻一起去。"
     },
     {
       "id": "englishpod-dialogue-0350-010",
       "text": "You mean your sister?",
       "startSec": 25.34,
-      "endSec": 26.48
+      "endSec": 26.48,
+      "zh": "你是说你姐姐？"
     },
     {
       "id": "englishpod-dialogue-0350-011",
       "text": "No.",
       "startSec": 26.86,
-      "endSec": 27.18
+      "endSec": 27.18,
+      "zh": "不是。"
     },
     {
       "id": "englishpod-dialogue-0350-012",
       "text": "Now, Rick is actually my great-uncle, so he's my grandmother's brother.",
       "startSec": 27.18,
-      "endSec": 30.12
+      "endSec": 30.12,
+      "zh": "现在里克其实是我的叔公，也就是我奶奶的兄弟。"
     },
     {
       "id": "englishpod-dialogue-0350-013",
       "text": "You lost me.",
       "startSec": 30.76,
-      "endSec": 31.68
+      "endSec": 31.68,
+      "zh": "你把我搞糊涂了。"
     },
     {
       "id": "englishpod-dialogue-0350-014",
       "text": "I'll explain later.",
       "startSec": 31.98,
-      "endSec": 32.68
+      "endSec": 32.68,
+      "zh": "我待会儿再解释。"
     },
     {
       "id": "englishpod-dialogue-0350-015",
       "text": "Let's go.",
       "startSec": 32.82,
-      "endSec": 33.2
+      "endSec": 33.2,
+      "zh": "我们走吧。"
     },
     {
       "id": "englishpod-dialogue-0350-016",
       "text": "I'll see you in a minute.",
       "startSec": 34.66,
-      "endSec": 36.4
+      "endSec": 36.4,
+      "zh": "一会儿见。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "谈论亲戚",
+  "contentZh": "EnglishPod.com\n你这周末打算做什么？\n我姐夫在他家办了个小聚会，他邀请了我。\n是家庭聚会还是只是朋友聚会？\n两者都有。\n一些堂兄弟姐妹和叔叔们会去，还有一些邻居朋友。\n你的叔公里克会去吗？\n他特别有趣。\n会啊，他会和他的继子以及前妻一起去。\n你是说你姐姐？\n不是。\n现在里克其实是我的叔公，也就是我奶奶的兄弟。\n你把我搞糊涂了。\n我待会儿再解释。\n我们走吧。\n一会儿见。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "7fce7b526e568950d0ee7bd428dec7933f9e28c20d96bddb7cd47684d56007a5",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

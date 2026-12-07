@@ -49,1295 +49,1578 @@
       "paragraphIndex": 0,
       "startSec": 1.0,
       "endSec": 4.64,
-      "text": "Hello English learners, welcome back to EnglishPod, my name is Marco."
+      "text": "Hello English learners, welcome back to EnglishPod, my name is Marco.",
+      "zh": "大家好，英语学习者们，欢迎回到 EnglishPod，我是马可。"
     },
     {
       "id": "englishpod-podcast-0031-1",
       "paragraphIndex": 0,
       "startSec": 4.76,
       "endSec": 5.86,
-      "text": "And I'm Erica."
+      "text": "And I'm Erica.",
+      "zh": "我是埃里卡。"
     },
     {
       "id": "englishpod-podcast-0031-2",
       "paragraphIndex": 0,
       "startSec": 6.0,
       "endSec": 9.46,
-      "text": "And today we're bringing you another great lesson about appointments."
+      "text": "And today we're bringing you another great lesson about appointments.",
+      "zh": "今天我们要给大家带来另一节关于预约的精彩课程。"
     },
     {
       "id": "englishpod-podcast-0031-3",
       "paragraphIndex": 0,
       "startSec": 9.62,
       "endSec": 14.32,
-      "text": "That's right, we've got an elementary lesson about cancelling an appointment."
+      "text": "That's right, we've got an elementary lesson about cancelling an appointment.",
+      "zh": "没错，我们有一节初级课程，讲的是取消预约。"
     },
     {
       "id": "englishpod-podcast-0031-4",
       "paragraphIndex": 0,
       "startSec": 14.92,
       "endSec": 19.81,
-      "text": "It's a really common situation sometimes, you have an appointment at the doctor's or something."
+      "text": "It's a really common situation sometimes, you have an appointment at the doctor's or something.",
+      "zh": "有时候这是很常见的情况，比如你在医生那里或别的地方有个预约。"
     },
     {
       "id": "englishpod-podcast-0031-5",
       "paragraphIndex": 0,
       "startSec": 19.81,
       "endSec": 20.58,
-      "text": "Or at work."
+      "text": "Or at work.",
+      "zh": "或者在工作上。"
     },
     {
       "id": "englishpod-podcast-0031-6",
       "paragraphIndex": 1,
       "startSec": 20.92,
       "endSec": 22.08,
-      "text": "And you have to cancel it."
+      "text": "And you have to cancel it.",
+      "zh": "然后你不得不取消它。"
     },
     {
       "id": "englishpod-podcast-0031-7",
       "paragraphIndex": 1,
       "startSec": 22.08,
       "endSec": 26.6,
-      "text": "Yes, so we're going to learn some great language to help you cancel appointments today."
+      "text": "Yes, so we're going to learn some great language to help you cancel appointments today.",
+      "zh": "是的，所以今天我们要学一些很棒的表达，帮助你取消预约。"
     },
     {
       "id": "englishpod-podcast-0031-8",
       "paragraphIndex": 1,
       "startSec": 26.74,
       "endSec": 28.58,
-      "text": "Let's go straight to the dialogue then."
+      "text": "Let's go straight to the dialogue then.",
+      "zh": "那我们直接进入对话吧。"
     },
     {
       "id": "englishpod-podcast-0031-9",
       "paragraphIndex": 1,
       "startSec": 28.6,
       "endSec": 35.98,
-      "text": "We're going to be listening as Samantha and Angela have a phone conversation, and Angela is trying to cancel an appointment."
+      "text": "We're going to be listening as Samantha and Angela have a phone conversation, and Angela is trying to cancel an appointment.",
+      "zh": "我们将听到萨曼莎和安吉拉的一段电话对话，安吉拉正试图取消一个预约。"
     },
     {
       "id": "englishpod-podcast-0031-10",
       "paragraphIndex": 1,
       "startSec": 36.12,
       "endSec": 41.84,
-      "text": "And it's going to be a little bit fast in the beginning, but when we come back, we will explain all the great vocabulary."
+      "text": "And it's going to be a little bit fast in the beginning, but when we come back, we will explain all the great vocabulary.",
+      "zh": "一开始语速会有点快，但等我们回来，会解释所有重要的词汇。"
     },
     {
       "id": "englishpod-podcast-0031-11",
       "paragraphIndex": 2,
       "startSec": 55.38,
       "endSec": 57.66,
-      "text": "Hi, Samantha, this is Angela calling."
+      "text": "Hi, Samantha, this is Angela calling.",
+      "zh": "嗨，萨曼莎。我是安吉拉。"
     },
     {
       "id": "englishpod-podcast-0031-12",
       "paragraphIndex": 2,
       "startSec": 57.76,
       "endSec": 59.08,
-      "text": "Oh, Angela, what's up?"
+      "text": "Oh, Angela, what's up?",
+      "zh": "哦，安吉拉，怎么了？"
     },
     {
       "id": "englishpod-podcast-0031-13",
       "paragraphIndex": 2,
       "startSec": 59.48,
       "endSec": 61.66,
-      "text": "I'm just calling about our meeting today."
+      "text": "I'm just calling about our meeting today.",
+      "zh": "我打电话来是想说说我们今天开会的事。"
     },
     {
       "id": "englishpod-podcast-0031-14",
       "paragraphIndex": 2,
       "startSec": 62.1,
       "endSec": 65.94,
-      "text": "I wonder, is it possible to reschedule our appointment in the afternoon?"
+      "text": "I wonder, is it possible to reschedule our appointment in the afternoon?",
+      "zh": "我想知道，能不能把下午的约改个时间？"
     },
     {
       "id": "englishpod-podcast-0031-15",
       "paragraphIndex": 2,
       "startSec": 66.26,
       "endSec": 69.04,
-      "text": "I have a bit of an emergency that I need to take care of."
+      "text": "I have a bit of an emergency that I need to take care of.",
+      "zh": "我有点急事要处理。"
     },
     {
       "id": "englishpod-podcast-0031-16",
       "paragraphIndex": 2,
       "startSec": 69.04,
       "endSec": 70.7,
-      "text": "Let me see."
+      "text": "Let me see.",
+      "zh": "让我看看。"
     },
     {
       "id": "englishpod-podcast-0031-17",
       "paragraphIndex": 3,
       "startSec": 71.0,
       "endSec": 72.44,
-      "text": "It shouldn't be too much of a problem."
+      "text": "It shouldn't be too much of a problem.",
+      "zh": "应该没什么大问题。"
     },
     {
       "id": "englishpod-podcast-0031-18",
       "paragraphIndex": 3,
       "startSec": 72.76,
       "endSec": 74.02,
-      "text": "I'm really sorry."
+      "text": "I'm really sorry.",
+      "zh": "真的很抱歉。"
     },
     {
       "id": "englishpod-podcast-0031-19",
       "paragraphIndex": 3,
       "startSec": 74.32,
       "endSec": 76.66,
-      "text": "I hope it doesn't inconvenience you too much."
+      "text": "I hope it doesn't inconvenience you too much.",
+      "zh": "希望不会给你带来太多不便。"
     },
     {
       "id": "englishpod-podcast-0031-20",
       "paragraphIndex": 3,
       "startSec": 76.92,
       "endSec": 79.3,
-      "text": "It's just this thing came up and..."
+      "text": "It's just this thing came up and...",
+      "zh": "就是突然有这事，而且……"
     },
     {
       "id": "englishpod-podcast-0031-21",
       "paragraphIndex": 3,
       "startSec": 79.3,
       "endSec": 80.17,
-      "text": "Angela, you know what?"
+      "text": "Angela, you know what?",
+      "zh": "安吉拉，这样吧，"
     },
     {
       "id": "englishpod-podcast-0031-22",
       "paragraphIndex": 3,
       "startSec": 80.17,
       "endSec": 81.6,
-      "text": "I can't make it to our meeting either."
+      "text": "I can't make it to our meeting either.",
+      "zh": "我也去不了我们的会面了。"
     },
     {
       "id": "englishpod-podcast-0031-23",
       "paragraphIndex": 4,
       "startSec": 81.86,
       "endSec": 84.66,
-      "text": "Why don't we postpone it to tomorrow afternoon at the same time?"
+      "text": "Why don't we postpone it to tomorrow afternoon at the same time?",
+      "zh": "我们何不推迟到明天下午同一时间呢？"
     },
     {
       "id": "englishpod-podcast-0031-24",
       "paragraphIndex": 4,
       "startSec": 84.94,
       "endSec": 85.7,
-      "text": "Sounds great."
+      "text": "Sounds great.",
+      "zh": "听起来不错。"
     },
     {
       "id": "englishpod-podcast-0031-25",
       "paragraphIndex": 4,
       "startSec": 85.7,
       "endSec": 86.66,
-      "text": "See you tomorrow."
+      "text": "See you tomorrow.",
+      "zh": "明天见。"
     },
     {
       "id": "englishpod-podcast-0031-26",
       "paragraphIndex": 5,
       "startSec": 89.42,
       "endSec": 90.0,
-      "text": "Angela?"
+      "text": "Angela?",
+      "zh": "安吉拉？"
     },
     {
       "id": "englishpod-podcast-0031-27",
       "paragraphIndex": 5,
       "startSec": 90.52,
       "endSec": 91.36,
-      "text": "Angela, look up!"
+      "text": "Angela, look up!",
+      "zh": "安吉拉，抬头看。"
     },
     {
       "id": "englishpod-podcast-0031-28",
       "paragraphIndex": 5,
       "startSec": 91.58,
       "endSec": 94.2,
-      "text": "See that lady over there who's trying on a red leather jacket?"
+      "text": "See that lady over there who's trying on a red leather jacket?",
+      "zh": "看到那边那个在试穿红色皮夹克的女士了吗？"
     },
     {
       "id": "englishpod-podcast-0031-29",
       "paragraphIndex": 5,
       "startSec": 94.2,
       "endSec": 95.46,
-      "text": "Isn't that Samantha?"
+      "text": "Isn't that Samantha?",
+      "zh": "那不是萨曼莎吗？"
     },
     {
       "id": "englishpod-podcast-0031-30",
       "paragraphIndex": 5,
       "startSec": 95.8,
       "endSec": 96.22,
-      "text": "What?"
+      "text": "What?",
+      "zh": "什么？"
     },
     {
       "id": "englishpod-podcast-0031-31",
       "paragraphIndex": 5,
       "startSec": 96.94,
       "endSec": 99.29,
-      "text": "No wonder she told me she couldn't make it to the meeting."
+      "text": "No wonder she told me she couldn't make it to the meeting.",
+      "zh": "难怪她跟我说她去不了会面。"
     },
     {
       "id": "englishpod-podcast-0031-32",
       "paragraphIndex": 6,
       "startSec": 99.29,
       "endSec": 101.6,
-      "text": "Oh no, I think she saw me."
+      "text": "Oh no, I think she saw me.",
+      "zh": "哦不，我想她看到我了。"
     },
     {
       "id": "englishpod-podcast-0031-33",
       "paragraphIndex": 6,
       "startSec": 106.68,
       "endSec": 112.94,
-      "text": "Okay, we have some really interesting words that you probably listened to in this dialogue, so let's start with language takeaway."
+      "text": "Okay, we have some really interesting words that you probably listened to in this dialogue, so let's start with language takeaway.",
+      "zh": "好的，这段对话里有一些你可能已经听到的很有意思的词，那我们先从“语言要点”开始吧。"
     },
     {
       "id": "englishpod-podcast-0031-34",
       "paragraphIndex": 6,
       "startSec": 114.28,
       "endSec": 115.54,
-      "text": "Language takeaway."
+      "text": "Language takeaway.",
+      "zh": "语言要点。"
     },
     {
       "id": "englishpod-podcast-0031-35",
       "paragraphIndex": 6,
       "startSec": 116.42,
       "endSec": 118.9,
-      "text": "Today on language takeaway, we're bringing you three words."
+      "text": "Today on language takeaway, we're bringing you three words.",
+      "zh": "今天在语言要点部分，我们要给大家带来三个词。"
     },
     {
       "id": "englishpod-podcast-0031-36",
       "paragraphIndex": 6,
       "startSec": 119.24,
       "endSec": 120.35,
-      "text": "Erica, what's the first one?"
+      "text": "Erica, what's the first one?",
+      "zh": "埃里卡，第一个是什么？"
     },
     {
       "id": "englishpod-podcast-0031-37",
       "paragraphIndex": 6,
       "startSec": 120.35,
       "endSec": 122.98,
-      "text": "The first word is reschedule."
+      "text": "The first word is reschedule.",
+      "zh": "第一个词是 reschedule。"
     },
     {
       "id": "englishpod-podcast-0031-38",
       "paragraphIndex": 7,
       "startSec": 123.28,
       "endSec": 124.41,
-      "text": "Reschedule."
+      "text": "Reschedule.",
+      "zh": "Reschedule（重新安排时间）"
     },
     {
       "id": "englishpod-podcast-0031-39",
       "paragraphIndex": 7,
       "startSec": 124.41,
       "endSec": 125.3,
-      "text": "Reschedule."
+      "text": "Reschedule.",
+      "zh": "Reschedule（重新安排时间）"
     },
     {
       "id": "englishpod-podcast-0031-40",
       "paragraphIndex": 7,
       "startSec": 125.74,
       "endSec": 126.82,
-      "text": "Reschedule."
+      "text": "Reschedule.",
+      "zh": "Reschedule（重新安排时间）"
     },
     {
       "id": "englishpod-podcast-0031-41",
       "paragraphIndex": 7,
       "startSec": 127.1,
       "endSec": 129.74,
-      "text": "When you reschedule an appointment, you..."
+      "text": "When you reschedule an appointment, you...",
+      "zh": "当你 reschedule 一个预约时，你……"
     },
     {
       "id": "englishpod-podcast-0031-42",
       "paragraphIndex": 7,
       "startSec": 130.06,
       "endSec": 132.04,
-      "text": "Change it for another day or time."
+      "text": "Change it for another day or time.",
+      "zh": "把它改到另一天或另一个时间。"
     },
     {
       "id": "englishpod-podcast-0031-43",
       "paragraphIndex": 7,
       "startSec": 132.04,
       "endSec": 132.74,
-      "text": "Exactly."
+      "text": "Exactly.",
+      "zh": "完全正确。"
     },
     {
       "id": "englishpod-podcast-0031-44",
       "paragraphIndex": 8,
       "startSec": 132.74,
       "endSec": 133.65,
-      "text": "Great."
+      "text": "Great.",
+      "zh": "很好。"
     },
     {
       "id": "englishpod-podcast-0031-45",
       "paragraphIndex": 8,
       "startSec": 133.65,
       "endSec": 136.54,
-      "text": "The second word that we have is inconvenience."
+      "text": "The second word that we have is inconvenience.",
+      "zh": "第二个词是 inconvenience。"
     },
     {
       "id": "englishpod-podcast-0031-46",
       "paragraphIndex": 8,
       "startSec": 136.86,
       "endSec": 137.94,
-      "text": "Inconvenience."
+      "text": "Inconvenience.",
+      "zh": "Inconvenience（不便；麻烦）"
     },
     {
       "id": "englishpod-podcast-0031-47",
       "paragraphIndex": 8,
       "startSec": 138.34,
       "endSec": 139.66,
-      "text": "Inconvenience."
+      "text": "Inconvenience.",
+      "zh": "Inconvenience（不便；麻烦）"
     },
     {
       "id": "englishpod-podcast-0031-48",
       "paragraphIndex": 8,
       "startSec": 139.66,
       "endSec": 140.74,
-      "text": "Inconvenience."
+      "text": "Inconvenience.",
+      "zh": "Inconvenience（不便；麻烦）"
     },
     {
       "id": "englishpod-podcast-0031-49",
       "paragraphIndex": 8,
       "startSec": 141.22,
       "endSec": 143.75,
-      "text": "So to inconvenience someone is to..."
+      "text": "So to inconvenience someone is to...",
+      "zh": "所以 inconvenience 某人就是……"
     },
     {
       "id": "englishpod-podcast-0031-50",
       "paragraphIndex": 9,
       "startSec": 143.75,
       "endSec": 147.16,
-      "text": "To make things not convenient for that person."
+      "text": "To make things not convenient for that person.",
+      "zh": "让那个人不方便。"
     },
     {
       "id": "englishpod-podcast-0031-51",
       "paragraphIndex": 9,
       "startSec": 147.78,
       "endSec": 151.08,
-      "text": "So to make things a little bit difficult or to make things a little bit..."
+      "text": "So to make things a little bit difficult or to make things a little bit...",
+      "zh": "也就是让事情变得有点困难，或者有点……"
     },
     {
       "id": "englishpod-podcast-0031-52",
       "paragraphIndex": 9,
       "startSec": 151.36,
       "endSec": 152.29,
-      "text": "Uncomfortable."
+      "text": "Uncomfortable.",
+      "zh": "不舒服。"
     },
     {
       "id": "englishpod-podcast-0031-53",
       "paragraphIndex": 9,
       "startSec": 152.29,
       "endSec": 153.14,
-      "text": "Uncomfortable."
+      "text": "Uncomfortable.",
+      "zh": "不舒服。"
     },
     {
       "id": "englishpod-podcast-0031-54",
       "paragraphIndex": 9,
       "startSec": 153.56,
       "endSec": 154.52,
-      "text": "Inconvenience."
+      "text": "Inconvenience.",
+      "zh": "Inconvenience（不便；麻烦）"
     },
     {
       "id": "englishpod-podcast-0031-55",
       "paragraphIndex": 9,
       "startSec": 154.82,
       "endSec": 157.08,
-      "text": "And our third word is..."
+      "text": "And our third word is...",
+      "zh": "第三个词是……"
     },
     {
       "id": "englishpod-podcast-0031-56",
       "paragraphIndex": 10,
       "startSec": 157.08,
       "endSec": 157.76,
-      "text": "Postpone."
+      "text": "Postpone.",
+      "zh": "Postpone（推迟）"
     },
     {
       "id": "englishpod-podcast-0031-57",
       "paragraphIndex": 10,
       "startSec": 157.88,
       "endSec": 159.0,
-      "text": "Postpone."
+      "text": "Postpone.",
+      "zh": "Postpone（推迟）"
     },
     {
       "id": "englishpod-podcast-0031-58",
       "paragraphIndex": 10,
       "startSec": 159.26,
       "endSec": 160.32,
-      "text": "Postpone."
+      "text": "Postpone.",
+      "zh": "Postpone（推迟）"
     },
     {
       "id": "englishpod-podcast-0031-59",
       "paragraphIndex": 10,
       "startSec": 160.48,
       "endSec": 161.38,
-      "text": "Postpone."
+      "text": "Postpone.",
+      "zh": "Postpone（推迟）"
     },
     {
       "id": "englishpod-podcast-0031-60",
       "paragraphIndex": 10,
       "startSec": 161.38,
       "endSec": 166.65,
-      "text": "We have some examples of the word postpone that will help you to understand its meaning a little bit better."
+      "text": "We have some examples of the word postpone that will help you to understand its meaning a little bit better.",
+      "zh": "我们有一些 postpone 这个词的例子，能帮助你更好地理解它的意思。"
     },
     {
       "id": "englishpod-podcast-0031-61",
       "paragraphIndex": 10,
       "startSec": 166.65,
       "endSec": 167.34,
-      "text": "Let's listen."
+      "text": "Let's listen.",
+      "zh": "我们来听一下。"
     },
     {
       "id": "englishpod-podcast-0031-62",
       "paragraphIndex": 11,
       "startSec": 168.24,
       "endSec": 169.28,
-      "text": "Example 1."
+      "text": "Example 1.",
+      "zh": "例一。"
     },
     {
       "id": "englishpod-podcast-0031-63",
       "paragraphIndex": 11,
       "startSec": 171.5,
       "endSec": 174.24,
-      "text": "Since Robert is late again, we have to postpone the meeting."
+      "text": "Since Robert is late again, we have to postpone the meeting.",
+      "zh": "既然罗伯特又迟到了，我们不得不推迟会议。"
     },
     {
       "id": "englishpod-podcast-0031-64",
       "paragraphIndex": 11,
       "startSec": 178.02,
       "endSec": 178.86,
-      "text": "Example 2."
+      "text": "Example 2.",
+      "zh": "例二。"
     },
     {
       "id": "englishpod-podcast-0031-65",
       "paragraphIndex": 12,
       "startSec": 182.28,
       "endSec": 185.64,
-      "text": "I'm sorry Simon, but your vacation has been postponed until next month."
+      "text": "I'm sorry Simon, but your vacation has been postponed until next month.",
+      "zh": "对不起，西蒙，你的假期被推迟到下个月了。"
     },
     {
       "id": "englishpod-podcast-0031-66",
       "paragraphIndex": 12,
       "startSec": 189.1,
       "endSec": 190.2,
-      "text": "Example 3."
+      "text": "Example 3.",
+      "zh": "例三。"
     },
     {
       "id": "englishpod-podcast-0031-67",
       "paragraphIndex": 12,
       "startSec": 192.86,
       "endSec": 194.96,
-      "text": "Unfortunately, the flight will be postponed."
+      "text": "Unfortunately, the flight will be postponed.",
+      "zh": "很遗憾，航班将会延误。"
     },
     {
       "id": "englishpod-podcast-0031-68",
       "paragraphIndex": 13,
       "startSec": 197.94,
       "endSec": 200.58,
-      "text": "Okay, so basically postpone is to delay."
+      "text": "Okay, so basically postpone is to delay.",
+      "zh": "好的，所以基本上 postpone 就是 delay，推迟。"
     },
     {
       "id": "englishpod-podcast-0031-69",
       "paragraphIndex": 13,
       "startSec": 200.62,
       "endSec": 201.32,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0031-70",
       "paragraphIndex": 13,
       "startSec": 201.44,
       "endSec": 202.84,
-      "text": "Make it at a later time."
+      "text": "Make it at a later time.",
+      "zh": "让它在一个更晚的时间进行。"
     },
     {
       "id": "englishpod-podcast-0031-71",
       "paragraphIndex": 13,
       "startSec": 202.84,
       "endSec": 203.47,
-      "text": "At a later time."
+      "text": "At a later time.",
+      "zh": "更晚的时间。"
     },
     {
       "id": "englishpod-podcast-0031-72",
       "paragraphIndex": 13,
       "startSec": 203.47,
       "endSec": 209.92,
-      "text": "Okay, some great words there, and we can listen to our dialogue a second time at a slower speed."
+      "text": "Okay, some great words there, and we can listen to our dialogue a second time at a slower speed.",
+      "zh": "好的，这里有一些很棒的词，我们可以用较慢的语速再听一遍对话。"
     },
     {
       "id": "englishpod-podcast-0031-73",
       "paragraphIndex": 14,
       "startSec": 218.98,
       "endSec": 220.76,
-      "text": "Hello, Samantha speaking."
+      "text": "Hello, Samantha speaking.",
+      "zh": "你好，我是萨曼莎。"
     },
     {
       "id": "englishpod-podcast-0031-74",
       "paragraphIndex": 14,
       "startSec": 221.42,
       "endSec": 224.46,
-      "text": "Hi Samantha, this is Angela calling."
+      "text": "Hi Samantha, this is Angela calling.",
+      "zh": "嗨，萨曼莎。我是安吉拉。"
     },
     {
       "id": "englishpod-podcast-0031-75",
       "paragraphIndex": 14,
       "startSec": 224.92,
       "endSec": 226.84,
-      "text": "Oh, hi Angela, what's up?"
+      "text": "Oh, hi Angela, what's up?",
+      "zh": "哦，嗨，安吉拉。怎么了？"
     },
     {
       "id": "englishpod-podcast-0031-76",
       "paragraphIndex": 14,
       "startSec": 227.44,
       "endSec": 230.14,
-      "text": "I'm just calling about our meeting today."
+      "text": "I'm just calling about our meeting today.",
+      "zh": "我打电话来是想说说我们今天开会的事。"
     },
     {
       "id": "englishpod-podcast-0031-77",
       "paragraphIndex": 14,
       "startSec": 230.6,
       "endSec": 235.7,
-      "text": "I wonder, is it possible to reschedule our appointment in the afternoon?"
+      "text": "I wonder, is it possible to reschedule our appointment in the afternoon?",
+      "zh": "我想知道，能不能把下午的约改个时间？"
     },
     {
       "id": "englishpod-podcast-0031-78",
       "paragraphIndex": 14,
       "startSec": 236.3,
       "endSec": 239.88,
-      "text": "I have a bit of an emergency that I need to take care of."
+      "text": "I have a bit of an emergency that I need to take care of.",
+      "zh": "我有点急事要处理。"
     },
     {
       "id": "englishpod-podcast-0031-79",
       "paragraphIndex": 15,
       "startSec": 239.88,
       "endSec": 242.1,
-      "text": "Let me see."
+      "text": "Let me see.",
+      "zh": "让我看看。"
     },
     {
       "id": "englishpod-podcast-0031-80",
       "paragraphIndex": 15,
       "startSec": 242.56,
       "endSec": 244.78,
-      "text": "It shouldn't be too much of a problem."
+      "text": "It shouldn't be too much of a problem.",
+      "zh": "应该没什么大问题。"
     },
     {
       "id": "englishpod-podcast-0031-81",
       "paragraphIndex": 15,
       "startSec": 245.36,
       "endSec": 246.72,
-      "text": "I'm really sorry."
+      "text": "I'm really sorry.",
+      "zh": "真的很抱歉。"
     },
     {
       "id": "englishpod-podcast-0031-82",
       "paragraphIndex": 15,
       "startSec": 247.28,
       "endSec": 250.14,
-      "text": "I hope it doesn't inconvenience you too much."
+      "text": "I hope it doesn't inconvenience you too much.",
+      "zh": "希望不会给你带来太多不便。"
     },
     {
       "id": "englishpod-podcast-0031-83",
       "paragraphIndex": 15,
       "startSec": 250.64,
       "endSec": 255.24,
-      "text": "It's just this thing came up and… Angela, you know what?"
+      "text": "It's just this thing came up and… Angela, you know what?",
+      "zh": "就是突然有这事，而且……安吉拉，这样吧，"
     },
     {
       "id": "englishpod-podcast-0031-84",
       "paragraphIndex": 15,
       "startSec": 255.46,
       "endSec": 257.58,
-      "text": "I can't make it to our meeting either."
+      "text": "I can't make it to our meeting either.",
+      "zh": "我也去不了我们的会面了。"
     },
     {
       "id": "englishpod-podcast-0031-85",
       "paragraphIndex": 16,
       "startSec": 258.06,
       "endSec": 261.86,
-      "text": "Why don't we postpone it to tomorrow afternoon at the same time?"
+      "text": "Why don't we postpone it to tomorrow afternoon at the same time?",
+      "zh": "我们何不推迟到明天下午同一时间呢？"
     },
     {
       "id": "englishpod-podcast-0031-86",
       "paragraphIndex": 16,
       "startSec": 262.2,
       "endSec": 263.4,
-      "text": "Sounds great."
+      "text": "Sounds great.",
+      "zh": "听起来不错。"
     },
     {
       "id": "englishpod-podcast-0031-87",
       "paragraphIndex": 16,
       "startSec": 263.92,
       "endSec": 265.22,
-      "text": "See you tomorrow."
+      "text": "See you tomorrow.",
+      "zh": "明天见。"
     },
     {
       "id": "englishpod-podcast-0031-88",
       "paragraphIndex": 17,
       "startSec": 266.92,
       "endSec": 276.57,
-      "text": "Angela, Angela, look up, see that lady over there who's trying on a red leather jacket, isn't that Samantha?"
+      "text": "Angela, Angela, look up, see that lady over there who's trying on a red leather jacket, isn't that Samantha?",
+      "zh": "安吉拉？安吉拉，抬头看。看到那边那个在试穿红色皮夹克的女士了吗？那不是萨曼莎吗？"
     },
     {
       "id": "englishpod-podcast-0031-89",
       "paragraphIndex": 17,
       "startSec": 276.57,
       "endSec": 277.04,
-      "text": "What?"
+      "text": "What?",
+      "zh": "什么？"
     },
     {
       "id": "englishpod-podcast-0031-90",
       "paragraphIndex": 17,
       "startSec": 277.04,
       "endSec": 282.27,
-      "text": "No wonder she told me she couldn't make it to the meeting."
+      "text": "No wonder she told me she couldn't make it to the meeting.",
+      "zh": "难怪她跟我说她去不了会面。"
     },
     {
       "id": "englishpod-podcast-0031-91",
       "paragraphIndex": 17,
       "startSec": 282.27,
       "endSec": 291.28,
-      "text": "Oh no, I think she saw me all right."
+      "text": "Oh no, I think she saw me all right.",
+      "zh": "哦不，我想她看到我了。"
     },
     {
       "id": "englishpod-podcast-0031-92",
       "paragraphIndex": 17,
       "startSec": 291.28,
       "endSec": 294.61,
-      "text": "So in this dialogue, we had some really great phrases that we should look at."
+      "text": "So in this dialogue, we had some really great phrases that we should look at.",
+      "zh": "那么在这段对话中，有一些非常棒的短语值得我们学习。"
     },
     {
       "id": "englishpod-podcast-0031-93",
       "paragraphIndex": 17,
       "startSec": 294.61,
       "endSec": 297.5,
-      "text": "In fluency builder, fluency builder."
+      "text": "In fluency builder, fluency builder.",
+      "zh": "在流利表达训练部分，流利表达训练。"
     },
     {
       "id": "englishpod-podcast-0031-94",
       "paragraphIndex": 18,
       "startSec": 297.5,
       "endSec": 301.29,
-      "text": "We have three phrases for you today in fluency builder and."
+      "text": "We have three phrases for you today in fluency builder and.",
+      "zh": "今天在流利表达训练中，我们为你们准备了三个短语。"
     },
     {
       "id": "englishpod-podcast-0031-95",
       "paragraphIndex": 18,
       "startSec": 301.29,
       "endSec": 304.37,
-      "text": "And the first one is so common, it's a great phrase."
+      "text": "And the first one is so common, it's a great phrase.",
+      "zh": "第一个非常常见，是个很棒的短语。"
     },
     {
       "id": "englishpod-podcast-0031-96",
       "paragraphIndex": 18,
       "startSec": 304.37,
       "endSec": 304.92,
-      "text": "What's up??"
+      "text": "What's up??",
+      "zh": "What's up?（最近怎么样？）"
     },
     {
       "id": "englishpod-podcast-0031-97",
       "paragraphIndex": 18,
       "startSec": 305.26,
       "endSec": 306.06,
-      "text": "What's up?"
+      "text": "What's up?",
+      "zh": "What's up?（最近怎么样？）"
     },
     {
       "id": "englishpod-podcast-0031-98",
       "paragraphIndex": 18,
       "startSec": 306.12,
       "endSec": 306.88,
-      "text": "What's up?"
+      "text": "What's up?",
+      "zh": "What's up?（最近怎么样？）"
     },
     {
       "id": "englishpod-podcast-0031-99",
       "paragraphIndex": 19,
       "startSec": 308.32,
       "endSec": 310.84,
-      "text": "So this is a very common way of saying hi."
+      "text": "So this is a very common way of saying hi.",
+      "zh": "这是一种非常常见的打招呼方式。"
     },
     {
       "id": "englishpod-podcast-0031-100",
       "paragraphIndex": 19,
       "startSec": 311.0,
       "endSec": 311.55,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0031-101",
       "paragraphIndex": 19,
       "startSec": 311.55,
       "endSec": 311.9,
-      "text": "What's up?"
+      "text": "What's up?",
+      "zh": "What's up?（最近怎么样？）"
     },
     {
       "id": "englishpod-podcast-0031-102",
       "paragraphIndex": 19,
       "startSec": 312.16,
       "endSec": 313.04,
-      "text": "How's it going?"
+      "text": "How's it going?",
+      "zh": "How's it going?（最近怎么样？）"
     },
     {
       "id": "englishpod-podcast-0031-103",
       "paragraphIndex": 19,
       "startSec": 313.04,
       "endSec": 313.9,
-      "text": "What's going on?"
+      "text": "What's going on?",
+      "zh": "What's going on?（最近怎么样？）"
     },
     {
       "id": "englishpod-podcast-0031-104",
       "paragraphIndex": 19,
       "startSec": 313.9,
       "endSec": 318.28,
-      "text": "Right, and now the interesting thing is that many people don't know how to answer this phrase."
+      "text": "Right, and now the interesting thing is that many people don't know how to answer this phrase.",
+      "zh": "对，有趣的是很多人不知道怎么回答这个短语。"
     },
     {
       "id": "englishpod-podcast-0031-105",
       "paragraphIndex": 20,
       "startSec": 318.38,
       "endSec": 320.58,
-      "text": "Yes, I see this all the time with my students."
+      "text": "Yes, I see this all the time with my students.",
+      "zh": "是的，我的学生们经常这样。"
     },
     {
       "id": "englishpod-podcast-0031-106",
       "paragraphIndex": 20,
       "startSec": 320.58,
       "endSec": 325.32,
-      "text": "So if you say what's up, you should say not much, not much, nothing, nothing."
+      "text": "So if you say what's up, you should say not much, not much, nothing, nothing.",
+      "zh": "所以如果有人说 what's up，你应该回答 not much（没什么）、not much（没什么）、nothing（没什么）、nothing（没什么）。"
     },
     {
       "id": "englishpod-podcast-0031-107",
       "paragraphIndex": 20,
       "startSec": 325.34,
       "endSec": 326.12,
-      "text": "So what's up?"
+      "text": "So what's up?",
+      "zh": "那么 what's up？（最近怎么样？）"
     },
     {
       "id": "englishpod-podcast-0031-108",
       "paragraphIndex": 20,
       "startSec": 326.18,
       "endSec": 327.01,
-      "text": "Not much."
+      "text": "Not much.",
+      "zh": "Not much.（没什么。）"
     },
     {
       "id": "englishpod-podcast-0031-109",
       "paragraphIndex": 20,
       "startSec": 327.01,
       "endSec": 327.62,
-      "text": "Not much."
+      "text": "Not much.",
+      "zh": "Not much.（没什么。）"
     },
     {
       "id": "englishpod-podcast-0031-110",
       "paragraphIndex": 21,
       "startSec": 328.78,
       "endSec": 329.32,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0031-111",
       "paragraphIndex": 21,
       "startSec": 329.48,
       "endSec": 332.46,
-      "text": "So the next time someone tells you what's up now, you know what to answer."
+      "text": "So the next time someone tells you what's up now, you know what to answer.",
+      "zh": "所以下次有人对你说 what's up，你就知道怎么回答了。"
     },
     {
       "id": "englishpod-podcast-0031-112",
       "paragraphIndex": 21,
       "startSec": 332.46,
       "endSec": 333.04,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0031-113",
       "paragraphIndex": 21,
       "startSec": 333.34,
       "endSec": 333.69,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0031-114",
       "paragraphIndex": 21,
       "startSec": 333.69,
       "endSec": 337.96,
-      "text": "Our second phrase is Can't make it can't make it."
+      "text": "Our second phrase is Can't make it can't make it.",
+      "zh": "我们的第二个短语是 can't make it（来不了），can't make it（来不了）。"
     },
     {
       "id": "englishpod-podcast-0031-115",
       "paragraphIndex": 21,
       "startSec": 338.16,
       "endSec": 343.84,
-      "text": "I can't make it We use this phrase when we want to say I cannot attend I cannot make it."
+      "text": "I can't make it We use this phrase when we want to say I cannot attend I cannot make it.",
+      "zh": "I can't make it.（我来不了。）当我们想说“我不能参加”时，就用这个短语。"
     },
     {
       "id": "englishpod-podcast-0031-116",
       "paragraphIndex": 22,
       "startSec": 343.84,
       "endSec": 348.51,
-      "text": "Yeah, I can't come right So if you're having a party today, I say, oh, I'm sorry."
+      "text": "Yeah, I can't come right So if you're having a party today, I say, oh, I'm sorry.",
+      "zh": "对，就是“我不能来”。所以如果你今天有个派对，我会说，哦，抱歉。"
     },
     {
       "id": "englishpod-podcast-0031-117",
       "paragraphIndex": 22,
       "startSec": 348.51,
       "endSec": 349.36,
-      "text": "I can't make it."
+      "text": "I can't make it.",
+      "zh": "I can't make it.（我来不了。）"
     },
     {
       "id": "englishpod-podcast-0031-118",
       "paragraphIndex": 22,
       "startSec": 349.74,
       "endSec": 352.92,
-      "text": "Mm-hmm It means I can't go exactly maybe one more example."
+      "text": "Mm-hmm It means I can't go exactly maybe one more example.",
+      "zh": "嗯哼，意思就是“我去不了”。也许再举一个例子。"
     },
     {
       "id": "englishpod-podcast-0031-119",
       "paragraphIndex": 22,
       "startSec": 353.3,
       "endSec": 353.93,
-      "text": "So Marco."
+      "text": "So Marco.",
+      "zh": "那么马可。"
     },
     {
       "id": "englishpod-podcast-0031-120",
       "paragraphIndex": 22,
       "startSec": 353.93,
       "endSec": 357.23,
-      "text": "We've got a meeting today at three o'clock I can't make it."
+      "text": "We've got a meeting today at three o'clock I can't make it.",
+      "zh": "我们今天三点有个会议。I can't make it.（我来不了。）"
     },
     {
       "id": "englishpod-podcast-0031-121",
       "paragraphIndex": 22,
       "startSec": 357.23,
       "endSec": 358.11,
-      "text": "I'm recording today."
+      "text": "I'm recording today.",
+      "zh": "我今天要录音。"
     },
     {
       "id": "englishpod-podcast-0031-122",
       "paragraphIndex": 23,
       "startSec": 358.11,
       "endSec": 359.26,
-      "text": "Oh, okay."
+      "text": "Oh, okay.",
+      "zh": "哦，好的。"
     },
     {
       "id": "englishpod-podcast-0031-123",
       "paragraphIndex": 23,
       "startSec": 360.12,
       "endSec": 361.38,
-      "text": "So, can't make it."
+      "text": "So, can't make it.",
+      "zh": "所以，can't make it（来不了）。"
     },
     {
       "id": "englishpod-podcast-0031-124",
       "paragraphIndex": 23,
       "startSec": 361.84,
       "endSec": 365.32,
-      "text": "Our last word for Fluency Builder, this thing came up."
+      "text": "Our last word for Fluency Builder, this thing came up.",
+      "zh": "我们流利表达训练的最后一个词是 this thing came up（突然有事情）。"
     },
     {
       "id": "englishpod-podcast-0031-125",
       "paragraphIndex": 23,
       "startSec": 365.44,
       "endSec": 367.04,
-      "text": "This thing came up."
+      "text": "This thing came up.",
+      "zh": "This thing came up.（突然有事情。）"
     },
     {
       "id": "englishpod-podcast-0031-126",
       "paragraphIndex": 23,
       "startSec": 367.64,
       "endSec": 368.94,
-      "text": "This thing came up."
+      "text": "This thing came up.",
+      "zh": "This thing came up.（突然有事情。）"
     },
     {
       "id": "englishpod-podcast-0031-127",
       "paragraphIndex": 23,
       "startSec": 369.44,
       "endSec": 374.0,
-      "text": "This is a great way of giving an excuse for why you can't make it to an event."
+      "text": "This is a great way of giving an excuse for why you can't make it to an event.",
+      "zh": "这是为不能参加某个活动找借口的好方法。"
     },
     {
       "id": "englishpod-podcast-0031-128",
       "paragraphIndex": 24,
       "startSec": 374.26,
       "endSec": 379.63,
-      "text": "So, I can't make it today because this thing came up, like something… Something happened."
+      "text": "So, I can't make it today because this thing came up, like something… Something happened.",
+      "zh": "所以，我今天不能来，因为 this thing came up（突然有事情），就是有事情……有事情发生了。"
     },
     {
       "id": "englishpod-podcast-0031-129",
       "paragraphIndex": 24,
       "startSec": 379.63,
       "endSec": 380.14,
-      "text": "Something happened."
+      "text": "Something happened.",
+      "zh": "有事情发生了。"
     },
     {
       "id": "englishpod-podcast-0031-130",
       "paragraphIndex": 24,
       "startSec": 380.14,
       "endSec": 380.72,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0031-131",
       "paragraphIndex": 24,
       "startSec": 380.9,
       "endSec": 385.34,
-      "text": "Let's listen to a few examples of this phrase so we can see how it's used in the wild."
+      "text": "Let's listen to a few examples of this phrase so we can see how it's used in the wild.",
+      "zh": "让我们听几个这个短语的例子，看看它在实际中是怎么用的。"
     },
     {
       "id": "englishpod-podcast-0031-132",
       "paragraphIndex": 24,
       "startSec": 385.8,
       "endSec": 386.92,
-      "text": "Example one."
+      "text": "Example one.",
+      "zh": "例子一。"
     },
     {
       "id": "englishpod-podcast-0031-133",
       "paragraphIndex": 25,
       "startSec": 388.56,
       "endSec": 389.39,
-      "text": "I'm sorry that I'm late."
+      "text": "I'm sorry that I'm late.",
+      "zh": "抱歉我迟到了。"
     },
     {
       "id": "englishpod-podcast-0031-134",
       "paragraphIndex": 25,
       "startSec": 389.39,
       "endSec": 392.36,
-      "text": "Okay, this thing came up at work and I had to stay to take care of it."
+      "text": "Okay, this thing came up at work and I had to stay to take care of it.",
+      "zh": "好的，工作上突然有事情，我必须留下来处理。"
     },
     {
       "id": "englishpod-podcast-0031-135",
       "paragraphIndex": 25,
       "startSec": 395.72,
       "endSec": 396.68,
-      "text": "Example two."
+      "text": "Example two.",
+      "zh": "例子二。"
     },
     {
       "id": "englishpod-podcast-0031-136",
       "paragraphIndex": 26,
       "startSec": 399.0,
       "endSec": 400.17,
-      "text": "I can't talk right now."
+      "text": "I can't talk right now.",
+      "zh": "我现在不能说话。"
     },
     {
       "id": "englishpod-podcast-0031-137",
       "paragraphIndex": 26,
       "startSec": 400.17,
       "endSec": 400.74,
-      "text": "Something came up."
+      "text": "Something came up.",
+      "zh": "突然有事情。"
     },
     {
       "id": "englishpod-podcast-0031-138",
       "paragraphIndex": 26,
       "startSec": 403.78,
       "endSec": 404.9,
-      "text": "Example three."
+      "text": "Example three.",
+      "zh": "例子三。"
     },
     {
       "id": "englishpod-podcast-0031-139",
       "paragraphIndex": 27,
       "startSec": 407.28,
       "endSec": 408.35,
-      "text": "Sorry I missed the meeting."
+      "text": "Sorry I missed the meeting.",
+      "zh": "抱歉我错过了会议。"
     },
     {
       "id": "englishpod-podcast-0031-140",
       "paragraphIndex": 27,
       "startSec": 408.35,
       "endSec": 409.26,
-      "text": "Something came up."
+      "text": "Something came up.",
+      "zh": "突然有事情。"
     },
     {
       "id": "englishpod-podcast-0031-141",
       "paragraphIndex": 27,
       "startSec": 412.08,
       "endSec": 414.98,
-      "text": "Okay, great example and I guess it's perfectly clear now."
+      "text": "Okay, great example and I guess it's perfectly clear now.",
+      "zh": "好的，很好的例子，我想现在完全清楚了。"
     },
     {
       "id": "englishpod-podcast-0031-142",
       "paragraphIndex": 27,
       "startSec": 415.02,
       "endSec": 415.4,
-      "text": "Yes."
+      "text": "Yes.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0031-143",
       "paragraphIndex": 27,
       "startSec": 415.98,
       "endSec": 420.06,
-      "text": "So let's listen to our dialogue a third time and now we're ready to understand everything."
+      "text": "So let's listen to our dialogue a third time and now we're ready to understand everything.",
+      "zh": "那么让我们第三次听这段对话，现在我们已经准备好理解所有内容了。"
     },
     {
       "id": "englishpod-podcast-0031-144",
       "paragraphIndex": 28,
       "startSec": 430.2,
       "endSec": 432.5,
-      "text": "Hi Samantha, this is Angela calling."
+      "text": "Hi Samantha, this is Angela calling.",
+      "zh": "嗨，萨曼莎。我是安吉拉。"
     },
     {
       "id": "englishpod-podcast-0031-145",
       "paragraphIndex": 28,
       "startSec": 433.02,
       "endSec": 436.29,
-      "text": "I'm just calling about our meeting today."
+      "text": "I'm just calling about our meeting today.",
+      "zh": "我打电话来是想说说我们今天开会的事。"
     },
     {
       "id": "englishpod-podcast-0031-146",
       "paragraphIndex": 28,
       "startSec": 436.29,
       "endSec": 440.84,
-      "text": "I wonder is it possible to reschedule our appointment in the afternoon?"
+      "text": "I wonder is it possible to reschedule our appointment in the afternoon?",
+      "zh": "我想知道，能不能把下午的约改个时间？"
     },
     {
       "id": "englishpod-podcast-0031-147",
       "paragraphIndex": 28,
       "startSec": 441.06,
       "endSec": 444.04,
-      "text": "I have a bit of an emergency that I need to take care of."
+      "text": "I have a bit of an emergency that I need to take care of.",
+      "zh": "我有点急事要处理。"
     },
     {
       "id": "englishpod-podcast-0031-148",
       "paragraphIndex": 29,
       "startSec": 446.82,
       "endSec": 448.63,
-      "text": "I'm really sorry."
+      "text": "I'm really sorry.",
+      "zh": "真的很抱歉。"
     },
     {
       "id": "englishpod-podcast-0031-149",
       "paragraphIndex": 29,
       "startSec": 448.63,
       "endSec": 451.48,
-      "text": "I hope it doesn't inconvenience you too much."
+      "text": "I hope it doesn't inconvenience you too much.",
+      "zh": "希望不会给你带来太多不便。"
     },
     {
       "id": "englishpod-podcast-0031-150",
       "paragraphIndex": 29,
       "startSec": 451.74,
       "endSec": 460.39,
-      "text": "It's just this thing came up and Sounds great."
+      "text": "It's just this thing came up and Sounds great.",
+      "zh": "只是突然有事情，而且……听起来不错。"
     },
     {
       "id": "englishpod-podcast-0031-151",
       "paragraphIndex": 29,
       "startSec": 460.39,
       "endSec": 464.82,
-      "text": "See you tomorrow, Angela?."
+      "text": "See you tomorrow, Angela?.",
+      "zh": "明天见。安吉拉？"
     },
     {
       "id": "englishpod-podcast-0031-152",
       "paragraphIndex": 29,
       "startSec": 465.32,
       "endSec": 466.18,
-      "text": "Angela, look up!"
+      "text": "Angela, look up!",
+      "zh": "安吉拉，抬头看。"
     },
     {
       "id": "englishpod-podcast-0031-153",
       "paragraphIndex": 29,
       "startSec": 466.38,
       "endSec": 469.14,
-      "text": "See that lady over there who's trying on a red leather jacket?"
+      "text": "See that lady over there who's trying on a red leather jacket?",
+      "zh": "看到那边那个在试穿红色皮夹克的女士了吗？"
     },
     {
       "id": "englishpod-podcast-0031-154",
       "paragraphIndex": 30,
       "startSec": 469.3,
       "endSec": 470.26,
-      "text": "Isn't that Samantha?"
+      "text": "Isn't that Samantha?",
+      "zh": "那不是萨曼莎吗？"
     },
     {
       "id": "englishpod-podcast-0031-155",
       "paragraphIndex": 30,
       "startSec": 470.62,
       "endSec": 471.02,
-      "text": "What?"
+      "text": "What?",
+      "zh": "什么？"
     },
     {
       "id": "englishpod-podcast-0031-156",
       "paragraphIndex": 30,
       "startSec": 471.76,
       "endSec": 474.38,
-      "text": "No wonder she told me she couldn't make it to the meeting."
+      "text": "No wonder she told me she couldn't make it to the meeting.",
+      "zh": "难怪她跟我说她去不了会面。"
     },
     {
       "id": "englishpod-podcast-0031-157",
       "paragraphIndex": 30,
       "startSec": 474.72,
       "endSec": 476.42,
-      "text": "Oh no, I think she saw me."
+      "text": "Oh no, I think she saw me.",
+      "zh": "哦不，我想她看到我了。"
     },
     {
       "id": "englishpod-podcast-0031-158",
       "paragraphIndex": 31,
       "startSec": 482.04,
       "endSec": 486.32,
-      "text": "So Erika, have you ever cancelled an appointment like this under false pretenses?"
+      "text": "So Erika, have you ever cancelled an appointment like this under false pretenses?",
+      "zh": "那么埃里卡，你有没有像这样用虚假借口取消过约会？"
     },
     {
       "id": "englishpod-podcast-0031-159",
       "paragraphIndex": 31,
       "startSec": 486.96,
       "endSec": 489.42,
-      "text": "So, for a fake reason?"
+      "text": "So, for a fake reason?",
+      "zh": "所以，为了一个假理由？"
     },
     {
       "id": "englishpod-podcast-0031-160",
       "paragraphIndex": 31,
       "startSec": 489.42,
       "endSec": 490.6,
-      "text": "For a fake reason?"
+      "text": "For a fake reason?",
+      "zh": "用一个假理由？"
     },
     {
       "id": "englishpod-podcast-0031-161",
       "paragraphIndex": 31,
       "startSec": 490.94,
       "endSec": 491.52,
-      "text": "To go shopping?"
+      "text": "To go shopping?",
+      "zh": "为了去购物？"
     },
     {
       "id": "englishpod-podcast-0031-162",
       "paragraphIndex": 31,
       "startSec": 491.52,
       "endSec": 498.2,
-      "text": "Well, I may not have told my boss so I can't make it to a meeting because this thing came up."
+      "text": "Well, I may not have told my boss so I can't make it to a meeting because this thing came up.",
+      "zh": "嗯，我可能没有告诉老板我不能参加会议，因为突然有事情。"
     },
     {
       "id": "englishpod-podcast-0031-163",
       "paragraphIndex": 31,
       "startSec": 498.2,
       "endSec": 500.47,
-      "text": "And then I really was going shopping."
+      "text": "And then I really was going shopping.",
+      "zh": "然后我真的是去购物了。"
     },
     {
       "id": "englishpod-podcast-0031-164",
       "paragraphIndex": 32,
       "startSec": 500.47,
       "endSec": 501.53,
-      "text": "I've never done that."
+      "text": "I've never done that.",
+      "zh": "我从来没那样做过。"
     },
     {
       "id": "englishpod-podcast-0031-165",
       "paragraphIndex": 32,
       "startSec": 501.53,
       "endSec": 502.76,
-      "text": "But how about you, Marco?"
+      "text": "But how about you, Marco?",
+      "zh": "那你呢，马可？"
     },
     {
       "id": "englishpod-podcast-0031-166",
       "paragraphIndex": 32,
       "startSec": 503.14,
       "endSec": 505.6,
-      "text": "Well, you know, in Ecuador, soccer is a really big thing."
+      "text": "Well, you know, in Ecuador, soccer is a really big thing.",
+      "zh": "嗯，你知道，在厄瓜多尔，足球是件大事。"
     },
     {
       "id": "englishpod-podcast-0031-167",
       "paragraphIndex": 32,
       "startSec": 506.12,
       "endSec": 513.67,
-      "text": "So when we were playing in the World Cup, Ecuador was playing and…... Not you, but…... Well, no, like the Ecuadorian soccer team."
+      "text": "So when we were playing in the World Cup, Ecuador was playing and…... Not you, but…... Well, no, like the Ecuadorian soccer team.",
+      "zh": "所以当我们参加世界杯的时候，厄瓜多尔队在比赛，然后……不是你，而是……嗯，不，是厄瓜多尔足球队。"
     },
     {
       "id": "englishpod-podcast-0031-168",
       "paragraphIndex": 32,
       "startSec": 513.67,
       "endSec": 518.08,
-      "text": "I cancelled an appointment because I was going to go watch the game."
+      "text": "I cancelled an appointment because I was going to go watch the game.",
+      "zh": "我取消了一个约会，因为我要去看比赛。"
     },
     {
       "id": "englishpod-podcast-0031-169",
       "paragraphIndex": 32,
       "startSec": 518.08,
       "endSec": 518.26,
-      "text": "Really?"
+      "text": "Really?",
+      "zh": "真的吗？"
     },
     {
       "id": "englishpod-podcast-0031-170",
       "paragraphIndex": 33,
       "startSec": 518.26,
       "endSec": 519.24,
-      "text": "A business appointment?"
+      "text": "A business appointment?",
+      "zh": "一个商务约会？"
     },
     {
       "id": "englishpod-podcast-0031-171",
       "paragraphIndex": 33,
       "startSec": 519.24,
       "endSec": 520.12,
-      "text": "A business appointment."
+      "text": "A business appointment.",
+      "zh": "一个商务约会。"
     },
     {
       "id": "englishpod-podcast-0031-172",
       "paragraphIndex": 33,
       "startSec": 520.12,
       "endSec": 521.47,
-      "text": "Well, I guess that's okay."
+      "text": "Well, I guess that's okay.",
+      "zh": "嗯，我觉得那还可以。"
     },
     {
       "id": "englishpod-podcast-0031-173",
       "paragraphIndex": 33,
       "startSec": 521.47,
       "endSec": 524.9,
-      "text": "Yeah, I mean, it was like the first time we were ever in the World Cup."
+      "text": "Yeah, I mean, it was like the first time we were ever in the World Cup.",
+      "zh": "是啊，我的意思是，那是我们第一次进入世界杯。"
     },
     {
       "id": "englishpod-podcast-0031-174",
       "paragraphIndex": 33,
       "startSec": 524.9,
       "endSec": 530.39,
-      "text": "And, you know, my boss didn't really put up much of a fight because I guess he also wanted to go watch the game."
+      "text": "And, you know, my boss didn't really put up much of a fight because I guess he also wanted to go watch the game.",
+      "zh": "而且，你知道，我的老板并没有怎么反对，因为我猜他也想去看比赛。"
     },
     {
       "id": "englishpod-podcast-0031-175",
       "paragraphIndex": 33,
       "startSec": 530.39,
       "endSec": 533.52,
-      "text": "So very similar to the events in this dialogue."
+      "text": "So very similar to the events in this dialogue.",
+      "zh": "所以和这段对话里的事件非常相似。"
     },
     {
       "id": "englishpod-podcast-0031-176",
       "paragraphIndex": 34,
       "startSec": 533.52,
       "endSec": 534.38,
-      "text": "Very similar."
+      "text": "Very similar.",
+      "zh": "非常相似。"
     },
     {
       "id": "englishpod-podcast-0031-177",
       "paragraphIndex": 34,
       "startSec": 534.64,
       "endSec": 537.43,
-      "text": "I guess that's kind of the inspiration behind it."
+      "text": "I guess that's kind of the inspiration behind it.",
+      "zh": "我想这就是它背后的灵感吧。"
     },
     {
       "id": "englishpod-podcast-0031-178",
       "paragraphIndex": 34,
       "startSec": 537.43,
       "endSec": 540.98,
-      "text": "All right, guys, I hope you found some of these phrases helpful and useful."
+      "text": "All right, guys, I hope you found some of these phrases helpful and useful.",
+      "zh": "好了，各位，希望你们觉得这些短语有帮助、有用。"
     },
     {
       "id": "englishpod-podcast-0031-179",
       "paragraphIndex": 34,
       "startSec": 541.64,
       "endSec": 548.38,
-      "text": "And remember, if you have any questions about anything you heard in today's lesson, please visit our website at EnglishPod.com."
+      "text": "And remember, if you have any questions about anything you heard in today's lesson, please visit our website at EnglishPod.com.",
+      "zh": "记住，如果你们对今天课上的任何内容有疑问，请访问我们的网站 EnglishPod.com。"
     },
     {
       "id": "englishpod-podcast-0031-180",
       "paragraphIndex": 34,
       "startSec": 548.92,
       "endSec": 549.22,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0031-181",
       "paragraphIndex": 34,
       "startSec": 549.22,
       "endSec": 554.79,
-      "text": "There you'll be able to find more resources and also a large community to interact with."
+      "text": "There you'll be able to find more resources and also a large community to interact with.",
+      "zh": "在那里你们可以找到更多资源，还有一个很大的社区可以互动。"
     },
     {
       "id": "englishpod-podcast-0031-182",
       "paragraphIndex": 35,
       "startSec": 554.79,
       "endSec": 556.5,
-      "text": "Yes, including me and Marco."
+      "text": "Yes, including me and Marco.",
+      "zh": "是的，包括我和马可。"
     },
     {
       "id": "englishpod-podcast-0031-183",
       "paragraphIndex": 35,
       "startSec": 556.5,
       "endSec": 558.16,
-      "text": "Right, so we'll see you there."
+      "text": "Right, so we'll see you there.",
+      "zh": "对，那我们那里见。"
     },
     {
       "id": "englishpod-podcast-0031-184",
       "paragraphIndex": 35,
       "startSec": 558.16,
       "endSec": 560.04,
-      "text": "Until then it's bye."
+      "text": "Until then it's bye.",
+      "zh": "在那之前，再见。"
     }
-  ]
+  ],
+  "titleZh": "取消预约",
+  "zhParagraphs": [
+    "大家好，英语学习者们，欢迎回到 EnglishPod，我是马可。\n我是埃里卡。\n今天我们要给大家带来另一节关于预约的精彩课程。\n没错，我们有一节初级课程，讲的是取消预约。\n有时候这是很常见的情况，比如你在医生那里或别的地方有个预约。\n或者在工作上。",
+    "然后你不得不取消它。\n是的，所以今天我们要学一些很棒的表达，帮助你取消预约。\n那我们直接进入对话吧。\n我们将听到萨曼莎和安吉拉的一段电话对话，安吉拉正试图取消一个预约。\n一开始语速会有点快，但等我们回来，会解释所有重要的词汇。",
+    "嗨，萨曼莎。我是安吉拉。\n哦，安吉拉，怎么了？\n我打电话来是想说说我们今天开会的事。\n我想知道，能不能把下午的约改个时间？\n我有点急事要处理。\n让我看看。",
+    "应该没什么大问题。\n真的很抱歉。\n希望不会给你带来太多不便。\n就是突然有这事，而且……\n安吉拉，这样吧，\n我也去不了我们的会面了。",
+    "我们何不推迟到明天下午同一时间呢？\n听起来不错。\n明天见。",
+    "安吉拉？\n安吉拉，抬头看。\n看到那边那个在试穿红色皮夹克的女士了吗？\n那不是萨曼莎吗？\n什么？\n难怪她跟我说她去不了会面。",
+    "哦不，我想她看到我了。\n好的，这段对话里有一些你可能已经听到的很有意思的词，那我们先从“语言要点”开始吧。\n语言要点。\n今天在语言要点部分，我们要给大家带来三个词。\n埃里卡，第一个是什么？\n第一个词是 reschedule。",
+    "Reschedule（重新安排时间）\nReschedule（重新安排时间）\nReschedule（重新安排时间）\n当你 reschedule 一个预约时，你……\n把它改到另一天或另一个时间。\n完全正确。",
+    "很好。\n第二个词是 inconvenience。\nInconvenience（不便；麻烦）\nInconvenience（不便；麻烦）\nInconvenience（不便；麻烦）\n所以 inconvenience 某人就是……",
+    "让那个人不方便。\n也就是让事情变得有点困难，或者有点……\n不舒服。\n不舒服。\nInconvenience（不便；麻烦）\n第三个词是……",
+    "Postpone（推迟）\nPostpone（推迟）\nPostpone（推迟）\nPostpone（推迟）\n我们有一些 postpone 这个词的例子，能帮助你更好地理解它的意思。\n我们来听一下。",
+    "例一。\n既然罗伯特又迟到了，我们不得不推迟会议。\n例二。",
+    "对不起，西蒙，你的假期被推迟到下个月了。\n例三。\n很遗憾，航班将会延误。",
+    "好的，所以基本上 postpone 就是 delay，推迟。\n没错。\n让它在一个更晚的时间进行。\n更晚的时间。\n好的，这里有一些很棒的词，我们可以用较慢的语速再听一遍对话。",
+    "你好，我是萨曼莎。\n嗨，萨曼莎。我是安吉拉。\n哦，嗨，安吉拉。怎么了？\n我打电话来是想说说我们今天开会的事。\n我想知道，能不能把下午的约改个时间？\n我有点急事要处理。",
+    "让我看看。\n应该没什么大问题。\n真的很抱歉。\n希望不会给你带来太多不便。\n就是突然有这事，而且……安吉拉，这样吧，\n我也去不了我们的会面了。",
+    "我们何不推迟到明天下午同一时间呢？\n听起来不错。\n明天见。",
+    "安吉拉？安吉拉，抬头看。看到那边那个在试穿红色皮夹克的女士了吗？那不是萨曼莎吗？\n什么？\n难怪她跟我说她去不了会面。\n哦不，我想她看到我了。\n那么在这段对话中，有一些非常棒的短语值得我们学习。\n在流利表达训练部分，流利表达训练。",
+    "今天在流利表达训练中，我们为你们准备了三个短语。\n第一个非常常见，是个很棒的短语。\nWhat's up?（最近怎么样？）\nWhat's up?（最近怎么样？）\nWhat's up?（最近怎么样？）",
+    "这是一种非常常见的打招呼方式。\n是的。\nWhat's up?（最近怎么样？）\nHow's it going?（最近怎么样？）\nWhat's going on?（最近怎么样？）\n对，有趣的是很多人不知道怎么回答这个短语。",
+    "是的，我的学生们经常这样。\n所以如果有人说 what's up，你应该回答 not much（没什么）、not much（没什么）、nothing（没什么）、nothing（没什么）。\n那么 what's up？（最近怎么样？）\nNot much.（没什么。）\nNot much.（没什么。）",
+    "好的。\n所以下次有人对你说 what's up，你就知道怎么回答了。\n是的。\n好的。\n我们的第二个短语是 can't make it（来不了），can't make it（来不了）。\nI can't make it.（我来不了。）当我们想说“我不能参加”时，就用这个短语。",
+    "对，就是“我不能来”。所以如果你今天有个派对，我会说，哦，抱歉。\nI can't make it.（我来不了。）\n嗯哼，意思就是“我去不了”。也许再举一个例子。\n那么马可。\n我们今天三点有个会议。I can't make it.（我来不了。）\n我今天要录音。",
+    "哦，好的。\n所以，can't make it（来不了）。\n我们流利表达训练的最后一个词是 this thing came up（突然有事情）。\nThis thing came up.（突然有事情。）\nThis thing came up.（突然有事情。）\n这是为不能参加某个活动找借口的好方法。",
+    "所以，我今天不能来，因为 this thing came up（突然有事情），就是有事情……有事情发生了。\n有事情发生了。\n是的。\n让我们听几个这个短语的例子，看看它在实际中是怎么用的。\n例子一。",
+    "抱歉我迟到了。\n好的，工作上突然有事情，我必须留下来处理。\n例子二。",
+    "我现在不能说话。\n突然有事情。\n例子三。",
+    "抱歉我错过了会议。\n突然有事情。\n好的，很好的例子，我想现在完全清楚了。\n是的。\n那么让我们第三次听这段对话，现在我们已经准备好理解所有内容了。",
+    "嗨，萨曼莎。我是安吉拉。\n我打电话来是想说说我们今天开会的事。\n我想知道，能不能把下午的约改个时间？\n我有点急事要处理。",
+    "真的很抱歉。\n希望不会给你带来太多不便。\n只是突然有事情，而且……听起来不错。\n明天见。安吉拉？\n安吉拉，抬头看。\n看到那边那个在试穿红色皮夹克的女士了吗？",
+    "那不是萨曼莎吗？\n什么？\n难怪她跟我说她去不了会面。\n哦不，我想她看到我了。",
+    "那么埃里卡，你有没有像这样用虚假借口取消过约会？\n所以，为了一个假理由？\n用一个假理由？\n为了去购物？\n嗯，我可能没有告诉老板我不能参加会议，因为突然有事情。\n然后我真的是去购物了。",
+    "我从来没那样做过。\n那你呢，马可？\n嗯，你知道，在厄瓜多尔，足球是件大事。\n所以当我们参加世界杯的时候，厄瓜多尔队在比赛，然后……不是你，而是……嗯，不，是厄瓜多尔足球队。\n我取消了一个约会，因为我要去看比赛。\n真的吗？",
+    "一个商务约会？\n一个商务约会。\n嗯，我觉得那还可以。\n是啊，我的意思是，那是我们第一次进入世界杯。\n而且，你知道，我的老板并没有怎么反对，因为我猜他也想去看比赛。\n所以和这段对话里的事件非常相似。",
+    "非常相似。\n我想这就是它背后的灵感吧。\n好了，各位，希望你们觉得这些短语有帮助、有用。\n记住，如果你们对今天课上的任何内容有疑问，请访问我们的网站 EnglishPod.com。\n对。\n在那里你们可以找到更多资源，还有一个很大的社区可以互动。",
+    "是的，包括我和马可。\n对，那我们那里见。\n在那之前，再见。"
+  ],
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "25da30b314d11698b4b7ec487429b33101c3eb7f8f62154f8cbfb35f81fb4baf",
+    "dialogueReusedIndices": [
+      "11",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "144",
+      "145",
+      "146",
+      "147",
+      "148",
+      "149",
+      "151",
+      "152",
+      "153",
+      "154",
+      "155",
+      "156",
+      "157"
+    ],
+    "externalModelApiCallsDuringContinuation": 0
+  }
 }

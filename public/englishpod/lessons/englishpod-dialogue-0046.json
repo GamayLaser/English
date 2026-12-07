@@ -14,268 +14,320 @@
       "id": "englishpod-dialogue-0046-001",
       "text": "EnglishPod.com",
       "startSec": 1.76,
-      "endSec": 2.64
+      "endSec": 2.64,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0046-002",
       "text": "Halb, are you a doctor?",
       "startSec": 8.76,
-      "endSec": 10.32
+      "endSec": 10.32,
+      "zh": "哈尔布，你是医生吗？"
     },
     {
       "id": "englishpod-dialogue-0046-003",
       "text": "My poor little Frankie, he's just stopped breathing.",
       "startSec": 10.86,
-      "endSec": 13.2
+      "endSec": 13.2,
+      "zh": "我可怜的小弗兰基，他刚刚停止呼吸了。"
     },
     {
       "id": "englishpod-dialogue-0046-004",
       "text": "Oh my gosh, help me.",
       "startSec": 13.44,
-      "endSec": 14.84
+      "endSec": 14.84,
+      "zh": "哦，天哪，帮帮我。"
     },
     {
       "id": "englishpod-dialogue-0046-005",
       "text": "I tried to perform CPR, but I just...",
       "startSec": 15.24,
-      "endSec": 17.26
+      "endSec": 17.26,
+      "zh": "我试着做心肺复苏，但我就是……"
     },
     {
       "id": "englishpod-dialogue-0046-006",
       "text": "I don't know if I could get any air into his lungs.",
       "startSec": 17.26,
-      "endSec": 19.04
+      "endSec": 19.04,
+      "zh": "我不知道能不能把空气送进他的肺里。"
     },
     {
       "id": "englishpod-dialogue-0046-007",
       "text": "Oh Frankie!",
       "startSec": 19.16,
-      "endSec": 19.98
+      "endSec": 19.98,
+      "zh": "哦，弗兰基！"
     },
     {
       "id": "englishpod-dialogue-0046-008",
       "text": "Ellen, get him hooked up to a monitor.",
       "startSec": 20.96,
-      "endSec": 22.92
+      "endSec": 22.92,
+      "zh": "埃伦，给他接上监护仪。"
     },
     {
       "id": "englishpod-dialogue-0046-009",
       "text": "Somebody page Dr. Hauser.",
       "startSec": 23.36,
-      "endSec": 24.72
+      "endSec": 24.72,
+      "zh": "有人去呼叫豪泽医生。"
     },
     {
       "id": "englishpod-dialogue-0046-010",
       "text": "Get the patient to hold still.",
       "startSec": 25.22,
-      "endSec": 26.24
+      "endSec": 26.24,
+      "zh": "让病人别动。"
     },
     {
       "id": "englishpod-dialogue-0046-011",
       "text": "I can't get a pulse.",
       "startSec": 27.12,
-      "endSec": 28.3
+      "endSec": 28.3,
+      "zh": "我摸不到脉搏。"
     },
     {
       "id": "englishpod-dialogue-0046-012",
       "text": "Okay, he's on the monitor.",
       "startSec": 30.36,
-      "endSec": 31.7
+      "endSec": 31.7,
+      "zh": "好的，他接上监护仪了。"
     },
     {
       "id": "englishpod-dialogue-0046-013",
       "text": "His BP's falling.",
       "startSec": 32.1,
-      "endSec": 33.08
+      "endSec": 33.08,
+      "zh": "他的血压在下降。"
     },
     {
       "id": "englishpod-dialogue-0046-014",
       "text": "He's flatlining.",
       "startSec": 33.46,
-      "endSec": 34.3
+      "endSec": 34.3,
+      "zh": "他心跳停止了。"
     },
     {
       "id": "englishpod-dialogue-0046-015",
       "text": "No!",
       "startSec": 34.64,
-      "endSec": 35.16
+      "endSec": 35.16,
+      "zh": "不！"
     },
     {
       "id": "englishpod-dialogue-0046-016",
       "text": "Frankie!",
       "startSec": 35.96,
-      "endSec": 36.54
+      "endSec": 36.54,
+      "zh": "弗兰基！"
     },
     {
       "id": "englishpod-dialogue-0046-017",
       "text": "Dr. Disney!",
       "startSec": 37.4,
-      "endSec": 38.5
+      "endSec": 38.5,
+      "zh": "迪士尼医生！"
     },
     {
       "id": "englishpod-dialogue-0046-018",
       "text": "Someone get her out of here!",
       "startSec": 39.72,
-      "endSec": 41.04
+      "endSec": 41.04,
+      "zh": "来人把她带出去！"
     },
     {
       "id": "englishpod-dialogue-0046-019",
       "text": "Get me the defibrillator!",
       "startSec": 41.32,
-      "endSec": 42.74
+      "endSec": 42.74,
+      "zh": "给我除颤仪！"
     },
     {
       "id": "englishpod-dialogue-0046-020",
       "text": "Okay!",
       "startSec": 43.28,
-      "endSec": 43.62
+      "endSec": 43.62,
+      "zh": "好的！"
     },
     {
       "id": "englishpod-dialogue-0046-021",
       "text": "Clear!",
       "startSec": 44.22,
-      "endSec": 44.62
+      "endSec": 44.62,
+      "zh": "让开！"
     },
     {
       "id": "englishpod-dialogue-0046-022",
       "text": "Again!",
       "startSec": 46.02,
-      "endSec": 46.6
+      "endSec": 46.6,
+      "zh": "再来！"
     },
     {
       "id": "englishpod-dialogue-0046-023",
       "text": "Clear!",
       "startSec": 46.8,
-      "endSec": 47.0
+      "endSec": 47.0,
+      "zh": "让开！"
     },
     {
       "id": "englishpod-dialogue-0046-024",
       "text": "Come on, dammit!",
       "startSec": 48.28,
-      "endSec": 49.29
+      "endSec": 49.29,
+      "zh": "加油，该死！"
     },
     {
       "id": "englishpod-dialogue-0046-025",
       "text": "I'm not letting go of you!",
       "startSec": 49.29,
-      "endSec": 50.08
+      "endSec": 50.08,
+      "zh": "我不会放开你的！"
     },
     {
       "id": "englishpod-dialogue-0046-026",
       "text": "Clear!",
       "startSec": 50.42,
-      "endSec": 50.88
+      "endSec": 50.88,
+      "zh": "让开！"
     },
     {
       "id": "englishpod-dialogue-0046-027",
       "text": "I've got a pulse.",
       "startSec": 52.36,
-      "endSec": 53.24
+      "endSec": 53.24,
+      "zh": "我摸到脉搏了。"
     },
     {
       "id": "englishpod-dialogue-0046-028",
       "text": "Okay, what's happening?",
       "startSec": 53.88,
-      "endSec": 54.9
+      "endSec": 54.9,
+      "zh": "好的，现在什么情况？"
     },
     {
       "id": "englishpod-dialogue-0046-029",
       "text": "Patient is in acute respiratory failure.",
       "startSec": 55.34,
-      "endSec": 57.32
+      "endSec": 57.32,
+      "zh": "病人急性呼吸衰竭。"
     },
     {
       "id": "englishpod-dialogue-0046-030",
       "text": "I think we're going to have to innovate.",
       "startSec": 57.32,
-      "endSec": 58.58
+      "endSec": 58.58,
+      "zh": "我想我们得插管了。"
     },
     {
       "id": "englishpod-dialogue-0046-031",
       "text": "All right, tubes in.",
       "startSec": 58.58,
-      "endSec": 60.76
+      "endSec": 60.76,
+      "zh": "好，管子插好了。"
     },
     {
       "id": "englishpod-dialogue-0046-032",
       "text": "Bag him.",
       "startSec": 60.96,
-      "endSec": 61.36
+      "endSec": 61.36,
+      "zh": "给他用球囊通气。"
     },
     {
       "id": "englishpod-dialogue-0046-033",
       "text": "Somebody give him 10 CCs, shot of adrenaline.",
       "startSec": 61.5,
-      "endSec": 63.5
+      "endSec": 63.5,
+      "zh": "有人给他注射10毫升肾上腺素。"
     },
     {
       "id": "englishpod-dialogue-0046-034",
       "text": "Let's go!",
       "startSec": 63.94,
-      "endSec": 64.42
+      "endSec": 64.42,
+      "zh": "我们走！"
     },
     {
       "id": "englishpod-dialogue-0046-035",
       "text": "People, move, move!",
       "startSec": 64.66,
-      "endSec": 65.88
+      "endSec": 65.88,
+      "zh": "大家让一让，让一让！"
     },
     {
       "id": "englishpod-dialogue-0046-036",
       "text": "Doctor, oh thank god!",
       "startSec": 72.54,
-      "endSec": 74.6
+      "endSec": 74.6,
+      "zh": "医生，哦，谢天谢地！"
     },
     {
       "id": "englishpod-dialogue-0046-037",
       "text": "How is he?",
       "startSec": 75.06,
-      "endSec": 76.02
+      "endSec": 76.02,
+      "zh": "他怎么样了？"
     },
     {
       "id": "englishpod-dialogue-0046-038",
       "text": "We've managed to stabilize Frankie, but he's not out of the woods yet.",
       "startSec": 76.58,
-      "endSec": 80.42
+      "endSec": 80.42,
+      "zh": "我们已经让弗兰基稳定下来了，但他还没脱离危险。"
     },
     {
       "id": "englishpod-dialogue-0046-039",
       "text": "He's still in critical condition.",
       "startSec": 80.94,
-      "endSec": 82.54
+      "endSec": 82.54,
+      "zh": "他仍处于危急状态。"
     },
     {
       "id": "englishpod-dialogue-0046-040",
       "text": "We're moving him to intensive care, but...",
       "startSec": 83.04,
-      "endSec": 85.4
+      "endSec": 85.4,
+      "zh": "我们要把他转到重症监护室，但是……"
     },
     {
       "id": "englishpod-dialogue-0046-041",
       "text": "Doctor, just do whatever it takes.",
       "startSec": 85.4,
-      "endSec": 88.28
+      "endSec": 88.28,
+      "zh": "医生，请不惜一切代价。"
     },
     {
       "id": "englishpod-dialogue-0046-042",
       "text": "I just want my little Frankie to be okay.",
       "startSec": 88.62,
-      "endSec": 90.48
+      "endSec": 90.48,
+      "zh": "我只希望我的小弗兰基能好起来。"
     },
     {
       "id": "englishpod-dialogue-0046-043",
       "text": "I couldn't imagine life without my little hamster.",
       "startSec": 90.92,
-      "endSec": 94.12
+      "endSec": 94.12,
+      "zh": "我无法想象没有我的小仓鼠的生活。"
     },
     {
       "id": "englishpod-dialogue-0046-044",
       "text": "Thank you.",
       "startSec": 94.12,
-      "endSec": 94.34
+      "endSec": 94.34,
+      "zh": "谢谢你。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "急诊室",
+  "contentZh": "EnglishPod.com\n哈尔布，你是医生吗？\n我可怜的小弗兰基，他刚刚停止呼吸了。\n哦，天哪，帮帮我。\n我试着做心肺复苏，但我就是……\n我不知道能不能把空气送进他的肺里。\n哦，弗兰基！\n埃伦，给他接上监护仪。\n有人去呼叫豪泽医生。\n让病人别动。\n我摸不到脉搏。\n好的，他接上监护仪了。\n他的血压在下降。\n他心跳停止了。\n不！\n弗兰基！\n迪士尼医生！\n来人把她带出去！\n给我除颤仪！\n好的！\n让开！\n再来！\n让开！\n加油，该死！\n我不会放开你的！\n让开！\n我摸到脉搏了。\n好的，现在什么情况？\n病人急性呼吸衰竭。\n我想我们得插管了。\n好，管子插好了。\n给他用球囊通气。\n有人给他注射10毫升肾上腺素。\n我们走！\n大家让一让，让一让！\n医生，哦，谢天谢地！\n他怎么样了？\n我们已经让弗兰基稳定下来了，但他还没脱离危险。\n他仍处于危急状态。\n我们要把他转到重症监护室，但是……\n医生，请不惜一切代价。\n我只希望我的小弗兰基能好起来。\n我无法想象没有我的小仓鼠的生活。\n谢谢你。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "007c12a62658601484ae7ca9da2288dd2710e8c3813c1f325dee7365f2d603ee",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

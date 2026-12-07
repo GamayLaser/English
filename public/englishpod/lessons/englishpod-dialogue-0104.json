@@ -14,214 +14,257 @@
       "id": "englishpod-dialogue-0104-001",
       "text": "EnglishPod.com.",
       "startSec": 0.0,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0104-002",
       "text": "Thank you, Rick.",
       "startSec": 15.64,
-      "endSec": 16.66
+      "endSec": 16.66,
+      "zh": "谢谢你，里克。"
     },
     {
       "id": "englishpod-dialogue-0104-003",
       "text": "What a beautiful day here in Aspen, Colorado.",
       "startSec": 16.8,
-      "endSec": 19.62
+      "endSec": 19.62,
+      "zh": "科罗拉多州阿斯彭今天天气真好。"
     },
     {
       "id": "englishpod-dialogue-0104-004",
       "text": "Where the sun is shining, and we've got 12 inches of fresh powder.",
       "startSec": 19.9,
-      "endSec": 24.1
+      "endSec": 24.1,
+      "zh": "阳光明媚，我们还有12英寸厚的新雪。"
     },
     {
       "id": "englishpod-dialogue-0104-005",
       "text": "It doesn't get much better than this.",
       "startSec": 24.26,
-      "endSec": 26.53
+      "endSec": 26.53,
+      "zh": "没有比这更好的了。"
     },
     {
       "id": "englishpod-dialogue-0104-006",
       "text": "That's right, Bob, but today we have a special treat for our viewers.",
       "startSec": 26.53,
-      "endSec": 29.0
+      "endSec": 29.0,
+      "zh": "没错，鲍勃，但今天我们为观众准备了一份特别的惊喜。"
     },
     {
       "id": "englishpod-dialogue-0104-007",
       "text": "We're joined here by Ian Russey, four-time Giant Slalom Champion.",
       "startSec": 29.22,
-      "endSec": 32.34
+      "endSec": 32.34,
+      "zh": "我们请到了伊恩·拉西，四届大回转冠军。"
     },
     {
       "id": "englishpod-dialogue-0104-008",
       "text": "And on this special edition of the show, Ian is going to teach us the basics of skiing, so let's hit the slopes.",
       "startSec": 32.84,
-      "endSec": 38.5
+      "endSec": 38.5,
+      "zh": "在这期特别节目中，伊恩将教我们滑雪的基础知识，所以让我们上雪道吧。"
     },
     {
       "id": "englishpod-dialogue-0104-009",
       "text": "Well, first off, let's get those boots on.",
       "startSec": 38.88,
-      "endSec": 41.1
+      "endSec": 41.1,
+      "zh": "首先，让我们把靴子穿上。"
     },
     {
       "id": "englishpod-dialogue-0104-010",
       "text": "You're going to want to make sure your boots fit snugly.",
       "startSec": 41.32,
-      "endSec": 43.62
+      "endSec": 43.62,
+      "zh": "你要确保靴子穿得合脚。"
     },
     {
       "id": "englishpod-dialogue-0104-011",
       "text": "That's right.",
       "startSec": 43.74,
-      "endSec": 44.52
+      "endSec": 44.52,
+      "zh": "没错。"
     },
     {
       "id": "englishpod-dialogue-0104-012",
       "text": "Now snap them into your bindings.",
       "startSec": 44.68,
-      "endSec": 46.22
+      "endSec": 46.22,
+      "zh": "现在把它们扣进固定器里。"
     },
     {
       "id": "englishpod-dialogue-0104-013",
       "text": "And you're also going to want a good pair of goggles to protect your eyes.",
       "startSec": 46.54,
-      "endSec": 50.0
+      "endSec": 50.0,
+      "zh": "你还需要一副好的护目镜来保护眼睛。"
     },
     {
       "id": "englishpod-dialogue-0104-014",
       "text": "It's a bright day today, so there's going to be a lot of glare out there on the slopes.",
       "startSec": 50.22,
-      "endSec": 53.68
+      "endSec": 53.68,
+      "zh": "今天阳光很强，雪道上会有很多反光。"
     },
     {
       "id": "englishpod-dialogue-0104-015",
       "text": "We don't want you hitting any of those moguls.",
       "startSec": 53.94,
-      "endSec": 55.84
+      "endSec": 55.84,
+      "zh": "我们可不希望你撞上那些雪包。"
     },
     {
       "id": "englishpod-dialogue-0104-016",
       "text": "Bob, since you're a beginner skier and might take a few spills, it's a good idea to have a good warm pair of dry ski gloves.",
       "startSec": 56.34,
-      "endSec": 62.58
+      "endSec": 62.58,
+      "zh": "鲍勃，因为你是初学者，可能会摔几跤，所以最好有一双暖和干燥的滑雪手套。"
     },
     {
       "id": "englishpod-dialogue-0104-017",
       "text": "Easy there, Rick.",
       "startSec": 62.76,
-      "endSec": 63.84
+      "endSec": 63.84,
+      "zh": "小心点，里克。"
     },
     {
       "id": "englishpod-dialogue-0104-018",
       "text": "Well, let's head over onto the chairlift and test your skills.",
       "startSec": 64.36,
-      "endSec": 67.26
+      "endSec": 67.26,
+      "zh": "好吧，我们坐缆车上去，试试你的技术。"
     },
     {
       "id": "englishpod-dialogue-0104-019",
       "text": "All right, we're up here on the bunny hill, so Bob, why don't you do a few snow plow turns?",
       "startSec": 74.49,
-      "endSec": 79.65
+      "endSec": 79.65,
+      "zh": "好了，我们现在在初学者坡上，鲍勃，你来做几个犁式转弯怎么样？"
     },
     {
       "id": "englishpod-dialogue-0104-020",
       "text": "Gnarly run, Rick!",
       "startSec": 80.59,
-      "endSec": 81.79
+      "endSec": 81.79,
+      "zh": "太棒了，里克！"
     },
     {
       "id": "englishpod-dialogue-0104-021",
       "text": "Nice carving!",
       "startSec": 82.05,
-      "endSec": 82.85
+      "endSec": 82.85,
+      "zh": "漂亮的转弯！"
     },
     {
       "id": "englishpod-dialogue-0104-022",
       "text": "You've got some mad skills, that was sick!",
       "startSec": 83.27,
-      "endSec": 85.41
+      "endSec": 85.41,
+      "zh": "你技术真牛，太酷了！"
     },
     {
       "id": "englishpod-dialogue-0104-023",
       "text": "You wanna see Gnarly?",
       "startSec": 85.71,
-      "endSec": 86.83
+      "endSec": 86.83,
+      "zh": "你想看更厉害的吗？"
     },
     {
       "id": "englishpod-dialogue-0104-024",
       "text": "Well, see that bump over there?",
       "startSec": 87.09,
-      "endSec": 88.37
+      "endSec": 88.37,
+      "zh": "看到那边那个雪包了吗？"
     },
     {
       "id": "englishpod-dialogue-0104-025",
       "text": "I'm gonna catch some major air!",
       "startSec": 88.45,
-      "endSec": 89.81
+      "endSec": 89.81,
+      "zh": "我要飞起来！"
     },
     {
       "id": "englishpod-dialogue-0104-026",
       "text": "Ha ha ha!",
       "startSec": 90.91,
-      "endSec": 92.01
+      "endSec": 92.01,
+      "zh": "哈哈哈！"
     },
     {
       "id": "englishpod-dialogue-0104-027",
       "text": "Butt plant!",
       "startSec": 92.01,
-      "endSec": 92.99
+      "endSec": 92.99,
+      "zh": "屁股着地！"
     },
     {
       "id": "englishpod-dialogue-0104-028",
       "text": "Ha ha ha!",
       "startSec": 93.33,
-      "endSec": 94.09
+      "endSec": 94.09,
+      "zh": "哈哈哈！"
     },
     {
       "id": "englishpod-dialogue-0104-029",
       "text": "He lost his skis!",
       "startSec": 94.09,
-      "endSec": 95.25
+      "endSec": 95.25,
+      "zh": "他的滑雪板掉了！"
     },
     {
       "id": "englishpod-dialogue-0104-030",
       "text": "Yard sale!",
       "startSec": 95.53,
-      "endSec": 96.33
+      "endSec": 96.33,
+      "zh": "摔得七零八落！"
     },
     {
       "id": "englishpod-dialogue-0104-031",
       "text": "Well, thanks for joining us here today.",
       "startSec": 96.59,
-      "endSec": 98.73
+      "endSec": 98.73,
+      "zh": "好的，感谢大家收看今天的节目。"
     },
     {
       "id": "englishpod-dialogue-0104-032",
       "text": "I think that about does it.",
       "startSec": 99.01,
-      "endSec": 100.25
+      "endSec": 100.25,
+      "zh": "我想今天就到这里吧。"
     },
     {
       "id": "englishpod-dialogue-0104-033",
       "text": "Bob, Ian, time for some après-ski?",
       "startSec": 100.53,
-      "endSec": 102.97
+      "endSec": 102.97,
+      "zh": "鲍勃，伊恩，去喝点滑雪后的饮品怎么样？"
     },
     {
       "id": "englishpod-dialogue-0104-034",
       "text": "No way, man.",
       "startSec": 103.17,
-      "endSec": 104.17
+      "endSec": 104.17,
+      "zh": "不了，伙计。"
     },
     {
       "id": "englishpod-dialogue-0104-035",
       "text": "We're off to grab some freshies!",
       "startSec": 104.39,
-      "endSec": 105.79
+      "endSec": 105.79,
+      "zh": "我们要去滑新雪！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "滑雪",
+  "contentZh": "EnglishPod.com。\n谢谢你，里克。\n科罗拉多州阿斯彭今天天气真好。\n阳光明媚，我们还有12英寸厚的新雪。\n没有比这更好的了。\n没错，鲍勃，但今天我们为观众准备了一份特别的惊喜。\n我们请到了伊恩·拉西，四届大回转冠军。\n在这期特别节目中，伊恩将教我们滑雪的基础知识，所以让我们上雪道吧。\n首先，让我们把靴子穿上。\n你要确保靴子穿得合脚。\n没错。\n现在把它们扣进固定器里。\n你还需要一副好的护目镜来保护眼睛。\n今天阳光很强，雪道上会有很多反光。\n我们可不希望你撞上那些雪包。\n鲍勃，因为你是初学者，可能会摔几跤，所以最好有一双暖和干燥的滑雪手套。\n小心点，里克。\n好吧，我们坐缆车上去，试试你的技术。\n好了，我们现在在初学者坡上，鲍勃，你来做几个犁式转弯怎么样？\n太棒了，里克！\n漂亮的转弯！\n你技术真牛，太酷了！\n你想看更厉害的吗？\n看到那边那个雪包了吗？\n我要飞起来！\n哈哈哈！\n屁股着地！\n哈哈哈！\n他的滑雪板掉了！\n摔得七零八落！\n好的，感谢大家收看今天的节目。\n我想今天就到这里吧。\n鲍勃，伊恩，去喝点滑雪后的饮品怎么样？\n不了，伙计。\n我们要去滑新雪！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "1a3e199f237fbf5e056f1250698485fb2ab3990da5b6f25e15fc556622796709",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

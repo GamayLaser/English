@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0002-001",
       "text": "EnglishPod.com Hello, Daniel speaking.",
       "startSec": 1.32,
-      "endSec": 7.88
+      "endSec": 7.88,
+      "zh": "EnglishPod.com，你好，我是丹尼尔。"
     },
     {
       "id": "englishpod-dialogue-0002-002",
       "text": "How may I help you?",
       "startSec": 8.04,
-      "endSec": 8.66
+      "endSec": 8.66,
+      "zh": "有什么可以帮您的？"
     },
     {
       "id": "englishpod-dialogue-0002-003",
       "text": "Hi Daniel.",
       "startSec": 9.5,
-      "endSec": 9.96
+      "endSec": 9.96,
+      "zh": "嗨，丹尼尔。"
     },
     {
       "id": "englishpod-dialogue-0002-004",
       "text": "Julie here.",
       "startSec": 10.42,
-      "endSec": 11.18
+      "endSec": 11.18,
+      "zh": "我是朱莉。"
     },
     {
       "id": "englishpod-dialogue-0002-005",
       "text": "Oh, hi Julie.",
       "startSec": 13.06,
-      "endSec": 14.02
+      "endSec": 14.02,
+      "zh": "哦，嗨，朱莉。"
     },
     {
       "id": "englishpod-dialogue-0002-006",
       "text": "How are you?",
       "startSec": 14.36,
-      "endSec": 14.86
+      "endSec": 14.86,
+      "zh": "你好吗？"
     },
     {
       "id": "englishpod-dialogue-0002-007",
       "text": "Actually, I'm feeling quite ill today.",
       "startSec": 15.62,
-      "endSec": 18.4
+      "endSec": 18.4,
+      "zh": "其实，我今天感觉很不舒服。"
     },
     {
       "id": "englishpod-dialogue-0002-008",
       "text": "Oh, I'm sorry to hear that.",
       "startSec": 18.66,
-      "endSec": 20.22
+      "endSec": 20.22,
+      "zh": "哦，听到这个我很难过。"
     },
     {
       "id": "englishpod-dialogue-0002-009",
       "text": "What's wrong?",
       "startSec": 20.28,
-      "endSec": 20.8
+      "endSec": 20.8,
+      "zh": "怎么了？"
     },
     {
       "id": "englishpod-dialogue-0002-010",
       "text": "I think I'm coming down with the flu.",
       "startSec": 21.58,
-      "endSec": 23.76
+      "endSec": 23.76,
+      "zh": "我想我是得了流感。"
     },
     {
       "id": "englishpod-dialogue-0002-011",
       "text": "I have a headache, sore throat,",
       "startSec": 24.1,
-      "endSec": 26.72
+      "endSec": 26.72,
+      "zh": "我头疼，嗓子疼，"
     },
     {
       "id": "englishpod-dialogue-0002-012",
       "text": "a runny nose and I'm feeling slightly feverish.",
       "startSec": 27.38,
-      "endSec": 31.28
+      "endSec": 31.28,
+      "zh": "流鼻涕，还有点发烧。"
     },
     {
       "id": "englishpod-dialogue-0002-013",
       "text": "See, so you're calling in sick?",
       "startSec": 31.36,
-      "endSec": 33.42
+      "endSec": 33.42,
+      "zh": "所以，你是打电话来请病假？"
     },
     {
       "id": "englishpod-dialogue-0002-014",
       "text": "Yes, I was hoping to take the day off to recover.",
       "startSec": 34.1,
-      "endSec": 38.3
+      "endSec": 38.3,
+      "zh": "是的，我希望今天能休息一下，恢复恢复。"
     },
     {
       "id": "englishpod-dialogue-0002-015",
       "text": "Okay then, try and get some rest.",
       "startSec": 38.46,
-      "endSec": 41.04
+      "endSec": 41.04,
+      "zh": "那好吧，尽量多休息。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "打电话请病假",
+  "contentZh": "EnglishPod.com，你好，我是丹尼尔。\n有什么可以帮您的？\n嗨，丹尼尔。\n我是朱莉。\n哦，嗨，朱莉。\n你好吗？\n其实，我今天感觉很不舒服。\n哦，听到这个我很难过。\n怎么了？\n我想我是得了流感。\n我头疼，嗓子疼，\n流鼻涕，还有点发烧。\n所以，你是打电话来请病假？\n是的，我希望今天能休息一下，恢复恢复。\n那好吧，尽量多休息。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "a8e0771fd2ee126dcb0c15e2d5e8c9b66115c9e0e2778d82960ce50b2325d417",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

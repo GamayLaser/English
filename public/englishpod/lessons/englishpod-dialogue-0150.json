@@ -14,82 +14,103 @@
       "id": "englishpod-dialogue-0150-001",
       "text": "The mosquitoes are biting me!",
       "startSec": 5.97,
-      "endSec": 8.21
+      "endSec": 8.21,
+      "zh": "蚊子一直在咬我！"
     },
     {
       "id": "englishpod-dialogue-0150-002",
       "text": "Me too!",
       "startSec": 8.65,
-      "endSec": 9.37
+      "endSec": 9.37,
+      "zh": "我也是！"
     },
     {
       "id": "englishpod-dialogue-0150-003",
       "text": "I can't stop scratching!",
       "startSec": 9.57,
-      "endSec": 10.91
+      "endSec": 10.91,
+      "zh": "我忍不住一直抓！"
     },
     {
       "id": "englishpod-dialogue-0150-004",
       "text": "They are everywhere sneaky little jerks!",
       "startSec": 11.21,
-      "endSec": 13.83
+      "endSec": 13.83,
+      "zh": "它们到处都是，鬼鬼祟祟的小混蛋！"
     },
     {
       "id": "englishpod-dialogue-0150-005",
       "text": "Do you have any bug spray?",
       "startSec": 14.05,
-      "endSec": 15.65
+      "endSec": 15.65,
+      "zh": "你有驱蚊喷雾吗？"
     },
     {
       "id": "englishpod-dialogue-0150-006",
       "text": "No, I forgot to buy some.",
       "startSec": 16.05,
-      "endSec": 17.81
+      "endSec": 17.81,
+      "zh": "没有，我忘记买了。"
     },
     {
       "id": "englishpod-dialogue-0150-007",
       "text": "Then we'll have to put up with it.",
       "startSec": 18.17,
-      "endSec": 19.93
+      "endSec": 19.93,
+      "zh": "那我们就只能忍着了。"
     },
     {
       "id": "englishpod-dialogue-0150-008",
       "text": "We can cover ourselves with beer!",
       "startSec": 20.31,
-      "endSec": 23.07
+      "endSec": 23.07,
+      "zh": "我们可以用啤酒涂满全身！"
     },
     {
       "id": "englishpod-dialogue-0150-009",
       "text": "That way if they bite us, they'll get drunk and fall asleep!",
       "startSec": 23.45,
-      "endSec": 26.53
+      "endSec": 26.53,
+      "zh": "这样如果它们咬我们，就会喝醉然后睡着！"
     },
     {
       "id": "englishpod-dialogue-0150-010",
       "text": "That's without doubt the best idea you've ever had!",
       "startSec": 27.07,
-      "endSec": 32.45
+      "endSec": 32.45,
+      "zh": "这绝对是你出过的最好的主意！"
     },
     {
       "id": "englishpod-dialogue-0150-011",
       "text": "Let's do it!",
       "startSec": 32.45,
-      "endSec": 33.29
+      "endSec": 33.29,
+      "zh": "我们开始吧！"
     },
     {
       "id": "englishpod-dialogue-0150-012",
       "text": "Run!",
       "startSec": 35.83,
-      "endSec": 36.65
+      "endSec": 36.65,
+      "zh": "快跑！"
     },
     {
       "id": "englishpod-dialogue-0150-013",
       "text": "They're thirsty for more!",
       "startSec": 36.81,
-      "endSec": 37.99
+      "endSec": 37.99,
+      "zh": "它们还想喝更多！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "驱蚊喷雾",
+  "contentZh": "蚊子一直在咬我！\n我也是！\n我忍不住一直抓！\n它们到处都是，鬼鬼祟祟的小混蛋！\n你有驱蚊喷雾吗？\n没有，我忘记买了。\n那我们就只能忍着了。\n我们可以用啤酒涂满全身！\n这样如果它们咬我们，就会喝醉然后睡着！\n这绝对是你出过的最好的主意！\n我们开始吧！\n快跑！\n它们还想喝更多！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "a2b237e211d36c4af48122f2221e5d07b0a5ff3f7b8f604e3e487b2cb9edbb7a",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

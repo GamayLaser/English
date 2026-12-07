@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0001-001",
       "text": "EnglishPod.com",
       "startSec": 0.68,
-      "endSec": 2.56
+      "endSec": 2.56,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0001-002",
       "text": "Good evening, my name is Fabio.",
       "startSec": 9.98,
-      "endSec": 12.12
+      "endSec": 12.12,
+      "zh": "晚上好，我叫法比奥。"
     },
     {
       "id": "englishpod-dialogue-0001-003",
       "text": "I'll be your waiter for tonight.",
       "startSec": 12.12,
-      "endSec": 13.46
+      "endSec": 13.46,
+      "zh": "今晚由我来为您服务。"
     },
     {
       "id": "englishpod-dialogue-0001-004",
       "text": "May I take your order?",
       "startSec": 13.46,
-      "endSec": 14.62
+      "endSec": 14.62,
+      "zh": "可以为您点餐了吗？"
     },
     {
       "id": "englishpod-dialogue-0001-005",
       "text": "No, I'm still working on it.",
       "startSec": 15.44,
-      "endSec": 16.98
+      "endSec": 16.98,
+      "zh": "不，我还没想好。"
     },
     {
       "id": "englishpod-dialogue-0001-006",
       "text": "This menu is not even in English.",
       "startSec": 17.2,
-      "endSec": 18.74
+      "endSec": 18.74,
+      "zh": "这份菜单甚至都不是英文的。"
     },
     {
       "id": "englishpod-dialogue-0001-007",
       "text": "What's good here?",
       "startSec": 19.3,
-      "endSec": 20.2
+      "endSec": 20.2,
+      "zh": "这里有什么好吃的？"
     },
     {
       "id": "englishpod-dialogue-0001-008",
       "text": "For you, sir.",
       "startSec": 21.32,
-      "endSec": 22.26
+      "endSec": 22.26,
+      "zh": "先生，为您推荐。"
     },
     {
       "id": "englishpod-dialogue-0001-009",
       "text": "I would recommend spaghetti and meatballs Does it come with coke and fries?",
       "startSec": 22.26,
-      "endSec": 27.86
+      "endSec": 27.86,
+      "zh": "我推荐肉丸意面。配可乐和薯条吗？"
     },
     {
       "id": "englishpod-dialogue-0001-010",
       "text": "It comes with either soup or salad and a complimentary glass of wine, sir",
       "startSec": 28.98,
-      "endSec": 34.66
+      "endSec": 34.66,
+      "zh": "配汤或沙拉，还有一杯赠送的葡萄酒，先生。"
     },
     {
       "id": "englishpod-dialogue-0001-011",
       "text": "I'll go with the spaghetti and meatballs, salad and the wine.",
       "startSec": 36.6,
-      "endSec": 40.4
+      "endSec": 40.4,
+      "zh": "我要意大利面和肉丸、沙拉和葡萄酒。"
     },
     {
       "id": "englishpod-dialogue-0001-012",
       "text": "Excellent choice.",
       "startSec": 40.98,
-      "endSec": 42.4
+      "endSec": 42.4,
+      "zh": "好选择。"
     },
     {
       "id": "englishpod-dialogue-0001-013",
       "text": "Your order will be ready soon.",
       "startSec": 42.74,
-      "endSec": 45.02
+      "endSec": 45.02,
+      "zh": "您的菜很快就好。"
     },
     {
       "id": "englishpod-dialogue-0001-014",
       "text": "How soon is soon?",
       "startSec": 45.58,
-      "endSec": 47.04
+      "endSec": 47.04,
+      "zh": "很快是多快？"
     },
     {
       "id": "englishpod-dialogue-0001-015",
       "text": "20 minutes?",
       "startSec": 47.9,
-      "endSec": 48.84
+      "endSec": 48.84,
+      "zh": "20分钟？"
     },
     {
       "id": "englishpod-dialogue-0001-016",
       "text": "You know what?",
       "startSec": 49.74,
-      "endSec": 50.32
+      "endSec": 50.32,
+      "zh": "这样吧？"
     },
     {
       "id": "englishpod-dialogue-0001-017",
       "text": "I'll just go grab a burger across the street.",
       "startSec": 50.44,
-      "endSec": 52.34
+      "endSec": 52.34,
+      "zh": "我还是去街对面买个汉堡吧。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "难伺候的顾客",
+  "contentZh": "EnglishPod.com\n晚上好，我叫法比奥。\n今晚由我来为您服务。\n可以为您点餐了吗？\n不，我还没想好。\n这份菜单甚至都不是英文的。\n这里有什么好吃的？\n先生，为您推荐。\n我推荐肉丸意面。配可乐和薯条吗？\n配汤或沙拉，还有一杯赠送的葡萄酒，先生。\n我要意大利面和肉丸、沙拉和葡萄酒。\n好选择。\n您的菜很快就好。\n很快是多快？\n20分钟？\n这样吧？\n我还是去街对面买个汉堡吧。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "9294cebcb561fa143fcdb9d943f30b2ee28292c53ae0c812c6ff51e6d152377a",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

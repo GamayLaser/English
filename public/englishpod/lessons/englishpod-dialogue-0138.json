@@ -14,142 +14,173 @@
       "id": "englishpod-dialogue-0138-001",
       "text": "Hi, I made a reservation for a mid-sized vehicle.",
       "startSec": 4.9,
-      "endSec": 9.0
+      "endSec": 9.0,
+      "zh": "你好，我预订了一辆中型车。"
     },
     {
       "id": "englishpod-dialogue-0138-002",
       "text": "The name is Jimmy Fox.",
       "startSec": 9.26,
-      "endSec": 10.46
+      "endSec": 10.46,
+      "zh": "名字是吉米·福克斯。"
     },
     {
       "id": "englishpod-dialogue-0138-003",
       "text": "I'm sorry, we have no mid-size available at the moment.",
       "startSec": 11.12,
-      "endSec": 14.94
+      "endSec": 14.94,
+      "zh": "很抱歉，我们目前没有中型车了。"
     },
     {
       "id": "englishpod-dialogue-0138-004",
       "text": "I don't understand.",
       "startSec": 15.46,
-      "endSec": 16.4
+      "endSec": 16.4,
+      "zh": "我不明白。"
     },
     {
       "id": "englishpod-dialogue-0138-005",
       "text": "I made a reservation.",
       "startSec": 16.92,
-      "endSec": 17.92
+      "endSec": 17.92,
+      "zh": "我预订了。"
     },
     {
       "id": "englishpod-dialogue-0138-006",
       "text": "Do you have my reservation?",
       "startSec": 18.22,
-      "endSec": 19.44
+      "endSec": 19.44,
+      "zh": "你们有我的预订吗？"
     },
     {
       "id": "englishpod-dialogue-0138-007",
       "text": "Yes, we do.",
       "startSec": 20.32,
-      "endSec": 22.5
+      "endSec": 22.5,
+      "zh": "有的。"
     },
     {
       "id": "englishpod-dialogue-0138-008",
       "text": "Unfortunately, we ran out of cars.",
       "startSec": 23.66,
-      "endSec": 26.22
+      "endSec": 26.22,
+      "zh": "很遗憾，我们的车都租完了。"
     },
     {
       "id": "englishpod-dialogue-0138-009",
       "text": "But the reservation keeps the car here.",
       "startSec": 26.78,
-      "endSec": 29.72
+      "endSec": 29.72,
+      "zh": "但预订就是要把车留在这里啊。"
     },
     {
       "id": "englishpod-dialogue-0138-010",
       "text": "That's why you have the reservation.",
       "startSec": 30.34,
-      "endSec": 32.1
+      "endSec": 32.1,
+      "zh": "所以你们才有预订制度。"
     },
     {
       "id": "englishpod-dialogue-0138-011",
       "text": "I know why we have reservations.",
       "startSec": 32.68,
-      "endSec": 34.82
+      "endSec": 34.82,
+      "zh": "我知道我们为什么有预订制度。"
     },
     {
       "id": "englishpod-dialogue-0138-012",
       "text": "I don't think you do.",
       "startSec": 35.72,
-      "endSec": 36.9
+      "endSec": 36.9,
+      "zh": "我觉得你并不明白。"
     },
     {
       "id": "englishpod-dialogue-0138-013",
       "text": "If you did, I'd have a car.",
       "startSec": 37.4,
-      "endSec": 38.92
+      "endSec": 38.92,
+      "zh": "如果你明白，我就有车了。"
     },
     {
       "id": "englishpod-dialogue-0138-014",
       "text": "See, you know how to take the reservation.",
       "startSec": 39.56,
-      "endSec": 41.62
+      "endSec": 41.62,
+      "zh": "你看，你知道怎么接受预订。"
     },
     {
       "id": "englishpod-dialogue-0138-015",
       "text": "You just don't know how to hold the reservation, and that's really the most important part of the reservation, the holding.",
       "startSec": 42.06,
-      "endSec": 47.88
+      "endSec": 47.88,
+      "zh": "你只是不知道怎么保留预订，而这才是预订中最重要的一部分——保留。"
     },
     {
       "id": "englishpod-dialogue-0138-016",
       "text": "Anybody can just take them.",
       "startSec": 48.1,
-      "endSec": 49.5
+      "endSec": 49.5,
+      "zh": "任何人都可以接受预订。"
     },
     {
       "id": "englishpod-dialogue-0138-017",
       "text": "But we do have a compact or an SUV, if you'd like.",
       "startSec": 50.26,
-      "endSec": 53.88
+      "endSec": 53.88,
+      "zh": "不过我们有一辆紧凑型车或一辆SUV，如果您想要的话。"
     },
     {
       "id": "englishpod-dialogue-0138-018",
       "text": "Fine.",
       "startSec": 54.28,
-      "endSec": 54.8
+      "endSec": 54.8,
+      "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0138-019",
       "text": "I'll take the compact.",
       "startSec": 55.36,
-      "endSec": 56.42
+      "endSec": 56.42,
+      "zh": "我要那辆紧凑型车。"
     },
     {
       "id": "englishpod-dialogue-0138-020",
       "text": "All right.",
       "startSec": 57.34,
-      "endSec": 58.16
+      "endSec": 58.16,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0138-021",
       "text": "We have a blue Ford Focus for you, Mr. Fox.",
       "startSec": 58.62,
-      "endSec": 61.6
+      "endSec": 61.6,
+      "zh": "福克斯先生，我们为您准备了一辆蓝色的福特福克斯。"
     },
     {
       "id": "englishpod-dialogue-0138-022",
       "text": "Would you like insurance?",
       "startSec": 62.12,
-      "endSec": 63.04
+      "endSec": 63.04,
+      "zh": "您需要保险吗？"
     },
     {
       "id": "englishpod-dialogue-0138-023",
       "text": "Yeah, you better give me the insurance, because I'm going to beat the hell out of this car.",
       "startSec": 63.86,
-      "endSec": 68.18
+      "endSec": 68.18,
+      "zh": "是的，你最好给我上保险，因为我要把这辆车狠狠地开个够。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "租车",
+  "contentZh": "你好，我预订了一辆中型车。\n名字是吉米·福克斯。\n很抱歉，我们目前没有中型车了。\n我不明白。\n我预订了。\n你们有我的预订吗？\n有的。\n很遗憾，我们的车都租完了。\n但预订就是要把车留在这里啊。\n所以你们才有预订制度。\n我知道我们为什么有预订制度。\n我觉得你并不明白。\n如果你明白，我就有车了。\n你看，你知道怎么接受预订。\n你只是不知道怎么保留预订，而这才是预订中最重要的一部分——保留。\n任何人都可以接受预订。\n不过我们有一辆紧凑型车或一辆SUV，如果您想要的话。\n好吧。\n我要那辆紧凑型车。\n好的。\n福克斯先生，我们为您准备了一辆蓝色的福特福克斯。\n您需要保险吗？\n是的，你最好给我上保险，因为我要把这辆车狠狠地开个够。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "bdfe6a97d025a7fc3fbf230f8c1b62129795b190868af1a43269e08458d70ae2",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

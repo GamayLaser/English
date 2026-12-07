@@ -14,148 +14,180 @@
       "id": "englishpod-dialogue-0062-001",
       "text": "EnglishPod.com",
       "startSec": 0.68,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0062-002",
       "text": "Thanks for coming in today.",
       "startSec": 9.76,
-      "endSec": 11.26
+      "endSec": 11.26,
+      "zh": "感谢你今天来参加面试。"
     },
     {
       "id": "englishpod-dialogue-0062-003",
       "text": "Did you have any trouble finding us?",
       "startSec": 11.44,
-      "endSec": 13.0
+      "endSec": 13.0,
+      "zh": "找到我们这里有没有遇到什么困难？"
     },
     {
       "id": "englishpod-dialogue-0062-004",
       "text": "Please, take a seat.",
       "startSec": 13.26,
-      "endSec": 14.44
+      "endSec": 14.44,
+      "zh": "请坐。"
     },
     {
       "id": "englishpod-dialogue-0062-005",
       "text": "Thank you.",
       "startSec": 14.7,
-      "endSec": 15.28
+      "endSec": 15.28,
+      "zh": "谢谢。"
     },
     {
       "id": "englishpod-dialogue-0062-006",
       "text": "So, let's get started.",
       "startSec": 15.84,
-      "endSec": 17.34
+      "endSec": 17.34,
+      "zh": "那我们就开始吧。"
     },
     {
       "id": "englishpod-dialogue-0062-007",
       "text": "Tell me a bit about your educational background.",
       "startSec": 17.62,
-      "endSec": 19.98
+      "endSec": 19.98,
+      "zh": "请简单介绍一下你的教育背景。"
     },
     {
       "id": "englishpod-dialogue-0062-008",
       "text": "Sure, well I graduated with honors from Chesterston University with a major in business administration with a specialization in information management and I minored in psychology.",
       "startSec": 20.68,
-      "endSec": 30.46
+      "endSec": 30.46,
+      "zh": "好的，我以优异成绩毕业于切斯特顿大学，主修工商管理，专攻信息管理，辅修心理学。"
     },
     {
       "id": "englishpod-dialogue-0062-009",
       "text": "I chose this course of study for two reasons.",
       "startSec": 30.72,
-      "endSec": 32.76
+      "endSec": 32.76,
+      "zh": "我选择这个专业有两个原因。"
     },
     {
       "id": "englishpod-dialogue-0062-010",
       "text": "I wanted to gain some practical, marketable skills which the information management track provided And I also feel that the interpersonal skills are essential for professional success, hence the minor in psychology.",
       "startSec": 32.76,
-      "endSec": 43.22
+      "endSec": 43.22,
+      "zh": "我想获得一些实用的、有市场价值的技能，信息管理方向正好提供了这些；同时我也觉得人际交往能力对职业成功至关重要，所以辅修了心理学。"
     },
     {
       "id": "englishpod-dialogue-0062-011",
       "text": "Interesting.",
       "startSec": 43.78,
-      "endSec": 44.44
+      "endSec": 44.44,
+      "zh": "有意思。"
     },
     {
       "id": "englishpod-dialogue-0062-012",
       "text": "And you're a postgraduate studies?",
       "startSec": 44.72,
-      "endSec": 46.44
+      "endSec": 46.44,
+      "zh": "那你读过研究生吗？"
     },
     {
       "id": "englishpod-dialogue-0062-013",
       "text": "Well, I am really passionate about consumer behavior, so I pursued a master's in that area.",
       "startSec": 46.86,
-      "endSec": 51.92
+      "endSec": 51.92,
+      "zh": "嗯，我对消费者行为非常感兴趣，所以攻读了那个领域的硕士学位。"
     },
     {
       "id": "englishpod-dialogue-0062-014",
       "text": "I also strive to keep my professional skills current, so I continuously attend seminars and conferences related to management and customer service.",
       "startSec": 52.42,
-      "endSec": 59.44
+      "endSec": 59.44,
+      "zh": "我也努力保持自己的专业技能与时俱进，所以经常参加与管理、客户服务相关的研讨会和会议。"
     },
     {
       "id": "englishpod-dialogue-0062-015",
       "text": "Very good.",
       "startSec": 62.94,
-      "endSec": 64.1
+      "endSec": 64.1,
+      "zh": "非常好。"
     },
     {
       "id": "englishpod-dialogue-0062-016",
       "text": "Now, tell me a little bit about your work experience.",
       "startSec": 64.78,
-      "endSec": 67.86
+      "endSec": 67.86,
+      "zh": "现在，请谈谈你的工作经历。"
     },
     {
       "id": "englishpod-dialogue-0062-017",
       "text": "I see here that you previously worked at Oracle.",
       "startSec": 68.04,
-      "endSec": 70.72
+      "endSec": 70.72,
+      "zh": "我看到你之前在甲骨文公司工作过。"
     },
     {
       "id": "englishpod-dialogue-0062-018",
       "text": "Yeah, I worked as their customer support manager, which brought me a breadth of experience in both client care and process management.",
       "startSec": 71.58,
-      "endSec": 77.66
+      "endSec": 77.66,
+      "zh": "是的，我担任过客户支持经理，这让我在客户关怀和流程管理方面积累了丰富的经验。"
     },
     {
       "id": "englishpod-dialogue-0062-019",
       "text": "I supervised and coordinated the customer support team as well as implemented new strategies to achieve better customer satisfaction.",
       "startSec": 78.12,
-      "endSec": 84.6
+      "endSec": 84.6,
+      "zh": "我负责监督和协调客户支持团队，同时推行新策略以提高客户满意度。"
     },
     {
       "id": "englishpod-dialogue-0062-020",
       "text": "Interesting.",
       "startSec": 85.84,
-      "endSec": 86.38
+      "endSec": 86.38,
+      "zh": "有意思。"
     },
     {
       "id": "englishpod-dialogue-0062-021",
       "text": "Interesting.",
       "startSec": 86.38,
-      "endSec": 86.92
+      "endSec": 86.92,
+      "zh": "有意思。"
     },
     {
       "id": "englishpod-dialogue-0062-022",
       "text": "Yes.",
       "startSec": 87.36,
-      "endSec": 87.72
+      "endSec": 87.72,
+      "zh": "是的。"
     },
     {
       "id": "englishpod-dialogue-0062-023",
       "text": "In this position, I was able to make some pretty significant contributions to the overall success of the company.",
       "startSec": 87.72,
-      "endSec": 92.58
+      "endSec": 92.58,
+      "zh": "在这个职位上，我为公司的整体成功做出了一些相当重要的贡献。"
     },
     {
       "id": "englishpod-dialogue-0062-024",
       "text": "With the different initiatives that we implemented, we lowered our churn rate to about 5%, which had a direct impact on revenue.",
       "startSec": 93.0,
-      "endSec": 100.02
+      "endSec": 100.02,
+      "zh": "通过我们实施的各种举措，我们把客户流失率降到了大约5%，这对收入产生了直接影响。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "求职面试 II",
+  "contentZh": "EnglishPod.com\n感谢你今天来参加面试。\n找到我们这里有没有遇到什么困难？\n请坐。\n谢谢。\n那我们就开始吧。\n请简单介绍一下你的教育背景。\n好的，我以优异成绩毕业于切斯特顿大学，主修工商管理，专攻信息管理，辅修心理学。\n我选择这个专业有两个原因。\n我想获得一些实用的、有市场价值的技能，信息管理方向正好提供了这些；同时我也觉得人际交往能力对职业成功至关重要，所以辅修了心理学。\n有意思。\n那你读过研究生吗？\n嗯，我对消费者行为非常感兴趣，所以攻读了那个领域的硕士学位。\n我也努力保持自己的专业技能与时俱进，所以经常参加与管理、客户服务相关的研讨会和会议。\n非常好。\n现在，请谈谈你的工作经历。\n我看到你之前在甲骨文公司工作过。\n是的，我担任过客户支持经理，这让我在客户关怀和流程管理方面积累了丰富的经验。\n我负责监督和协调客户支持团队，同时推行新策略以提高客户满意度。\n有意思。\n有意思。\n是的。\n在这个职位上，我为公司的整体成功做出了一些相当重要的贡献。\n通过我们实施的各种举措，我们把客户流失率降到了大约5%，这对收入产生了直接影响。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "24b5a8686824b79028f0e8d6ab526882ce882febee7d3af3db8560cfa87c512a",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

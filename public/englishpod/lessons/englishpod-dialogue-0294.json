@@ -14,124 +14,152 @@
       "id": "englishpod-dialogue-0294-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0294-002",
       "text": "I've never heard of Amlion College.",
       "startSec": 6.28,
-      "endSec": 9.74
+      "endSec": 9.74,
+      "zh": "我从没听说过阿姆利昂学院。"
     },
     {
       "id": "englishpod-dialogue-0294-003",
       "text": "Could you?",
       "startSec": 10.08,
-      "endSec": 10.76
+      "endSec": 10.76,
+      "zh": "能介绍一下吗？"
     },
     {
       "id": "englishpod-dialogue-0294-004",
       "text": "Of course, sir.",
       "startSec": 10.98,
-      "endSec": 11.78
+      "endSec": 11.78,
+      "zh": "当然可以，先生。"
     },
     {
       "id": "englishpod-dialogue-0294-005",
       "text": "Let me give you a brief overview.",
       "startSec": 11.82,
-      "endSec": 13.12
+      "endSec": 13.12,
+      "zh": "我给您简单介绍一下。"
     },
     {
       "id": "englishpod-dialogue-0294-006",
       "text": "Amlion College is located in the center of New York City.",
       "startSec": 13.76,
-      "endSec": 16.54
+      "endSec": 16.54,
+      "zh": "阿姆利昂学院位于纽约市中心。"
     },
     {
       "id": "englishpod-dialogue-0294-007",
       "text": "The school covers a wide range of academic subjects, and 80% of the courses are transferable to other state universities.",
       "startSec": 16.82,
-      "endSec": 23.06
+      "endSec": 23.06,
+      "zh": "学校开设的学科范围很广，80%的课程学分可以转到其他州立大学。"
     },
     {
       "id": "englishpod-dialogue-0294-008",
       "text": "And last year, Amlion College was ranked number one in terms of graduate employment.",
       "startSec": 23.5,
-      "endSec": 26.84
+      "endSec": 26.84,
+      "zh": "去年，阿姆利昂学院在毕业生就业率方面排名第一。"
     },
     {
       "id": "englishpod-dialogue-0294-009",
       "text": "Interesting.",
       "startSec": 27.16,
-      "endSec": 27.8
+      "endSec": 27.8,
+      "zh": "有意思。"
     },
     {
       "id": "englishpod-dialogue-0294-010",
       "text": "And what about the tuition fees then?",
       "startSec": 28.26,
-      "endSec": 30.84
+      "endSec": 30.84,
+      "zh": "那学费呢？"
     },
     {
       "id": "englishpod-dialogue-0294-011",
       "text": "You'll be looking at somewhere around 15,000 US dollars per semester.",
       "startSec": 31.18,
-      "endSec": 34.24
+      "endSec": 34.24,
+      "zh": "每学期大约15000美元。"
     },
     {
       "id": "englishpod-dialogue-0294-012",
       "text": "Okay, well...",
       "startSec": 36.3,
-      "endSec": 37.38
+      "endSec": 37.38,
+      "zh": "好的，嗯……"
     },
     {
       "id": "englishpod-dialogue-0294-013",
       "text": "And did I mention our on-campus housing?",
       "startSec": 37.38,
-      "endSec": 39.08
+      "endSec": 39.08,
+      "zh": "我有没有提到我们的校内住宿？"
     },
     {
       "id": "englishpod-dialogue-0294-014",
       "text": "Students can stay in our newly renovated dorms for as little as $3,000 per month.",
       "startSec": 39.2,
-      "endSec": 43.04
+      "endSec": 43.04,
+      "zh": "学生可以住进我们新装修的宿舍，每月最低只要3000美元。"
     },
     {
       "id": "englishpod-dialogue-0294-015",
       "text": "Sounds good!",
       "startSec": 43.38,
-      "endSec": 44.58
+      "endSec": 44.58,
+      "zh": "听起来不错！"
     },
     {
       "id": "englishpod-dialogue-0294-016",
       "text": "Well, I'll just grab one of your flyers.",
       "startSec": 45.1,
-      "endSec": 47.82
+      "endSec": 47.82,
+      "zh": "那我拿一张你们的宣传单。"
     },
     {
       "id": "englishpod-dialogue-0294-017",
       "text": "Sir!",
       "startSec": 52.82,
-      "endSec": 53.26
+      "endSec": 53.26,
+      "zh": "先生！"
     },
     {
       "id": "englishpod-dialogue-0294-018",
       "text": "You got the wrong flyer!",
       "startSec": 53.46,
-      "endSec": 54.7
+      "endSec": 54.7,
+      "zh": "您拿错宣传单了！"
     },
     {
       "id": "englishpod-dialogue-0294-019",
       "text": "Sir!",
       "startSec": 54.9,
-      "endSec": 55.32
+      "endSec": 55.32,
+      "zh": "先生！"
     },
     {
       "id": "englishpod-dialogue-0294-020",
       "text": "Sir!",
       "startSec": 55.78,
-      "endSec": 56.26
+      "endSec": 56.26,
+      "zh": "先生！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "挑选大学",
+  "contentZh": "EnglishPod.com\n我从没听说过阿姆利昂学院。\n能介绍一下吗？\n当然可以，先生。\n我给您简单介绍一下。\n阿姆利昂学院位于纽约市中心。\n学校开设的学科范围很广，80%的课程学分可以转到其他州立大学。\n去年，阿姆利昂学院在毕业生就业率方面排名第一。\n有意思。\n那学费呢？\n每学期大约15000美元。\n好的，嗯……\n我有没有提到我们的校内住宿？\n学生可以住进我们新装修的宿舍，每月最低只要3000美元。\n听起来不错！\n那我拿一张你们的宣传单。\n先生！\n您拿错宣传单了！\n先生！\n先生！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "d3db026dbecd9cf0135ff6335aaea503c4614435f2d4af2b9fab55070d40d9da",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

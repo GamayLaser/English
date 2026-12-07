@@ -14,172 +14,208 @@
       "id": "englishpod-dialogue-0051-001",
       "text": "EnglishPod.com",
       "startSec": 1.22,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0051-002",
       "text": "Hello, may I help you?",
       "startSec": 6.28,
-      "endSec": 7.42
+      "endSec": 7.42,
+      "zh": "您好，需要帮忙吗？"
     },
     {
       "id": "englishpod-dialogue-0051-003",
       "text": "Yeah, this dress is really nice.",
       "startSec": 7.82,
-      "endSec": 9.88
+      "endSec": 9.88,
+      "zh": "嗯，这条裙子真漂亮。"
     },
     {
       "id": "englishpod-dialogue-0051-004",
       "text": "How much is it?",
       "startSec": 10.26,
-      "endSec": 10.94
+      "endSec": 10.94,
+      "zh": "多少钱？"
     },
     {
       "id": "englishpod-dialogue-0051-005",
       "text": "That one is $150.",
       "startSec": 11.42,
-      "endSec": 12.68
+      "endSec": 12.68,
+      "zh": "那件150美元。"
     },
     {
       "id": "englishpod-dialogue-0051-006",
       "text": "$150?",
       "startSec": 13.54,
-      "endSec": 14.22
+      "endSec": 14.22,
+      "zh": "150美元？"
     },
     {
       "id": "englishpod-dialogue-0051-007",
       "text": "What about this other one over here?",
       "startSec": 15.08,
-      "endSec": 17.36
+      "endSec": 17.36,
+      "zh": "那边另一件呢？"
     },
     {
       "id": "englishpod-dialogue-0051-008",
       "text": "That's $140.",
       "startSec": 17.78,
-      "endSec": 18.84
+      "endSec": 18.84,
+      "zh": "那件140美元。"
     },
     {
       "id": "englishpod-dialogue-0051-009",
       "text": "Um, that's a bit out of my price range.",
       "startSec": 19.3,
-      "endSec": 22.12
+      "endSec": 22.12,
+      "zh": "嗯，这有点超出我的预算了。"
     },
     {
       "id": "englishpod-dialogue-0051-010",
       "text": "Can you give me a better deal?",
       "startSec": 22.64,
-      "endSec": 24.14
+      "endSec": 24.14,
+      "zh": "能给我便宜点吗？"
     },
     {
       "id": "englishpod-dialogue-0051-011",
       "text": "This is an exclusive design by DaMarco.",
       "startSec": 24.86,
-      "endSec": 27.5
+      "endSec": 27.5,
+      "zh": "这是DaMarco的独家设计。"
     },
     {
       "id": "englishpod-dialogue-0051-012",
       "text": "Oh, it's a bargain at that price.",
       "startSec": 27.5,
-      "endSec": 29.7
+      "endSec": 29.7,
+      "zh": "哦，这个价格已经很划算了。"
     },
     {
       "id": "englishpod-dialogue-0051-013",
       "text": "Well, I don't know.",
       "startSec": 30.26,
-      "endSec": 31.52
+      "endSec": 31.52,
+      "zh": "嗯，我不确定。"
     },
     {
       "id": "englishpod-dialogue-0051-014",
       "text": "I think I'll shop around.",
       "startSec": 31.88,
-      "endSec": 32.98
+      "endSec": 32.98,
+      "zh": "我想再逛逛。"
     },
     {
       "id": "englishpod-dialogue-0051-015",
       "text": "Okay, okay.",
       "startSec": 33.58,
-      "endSec": 34.14
+      "endSec": 34.14,
+      "zh": "好吧，好吧。"
     },
     {
       "id": "englishpod-dialogue-0051-016",
       "text": "How about a hundred dollars?",
       "startSec": 34.32,
-      "endSec": 35.36
+      "endSec": 35.36,
+      "zh": "100美元怎么样？"
     },
     {
       "id": "englishpod-dialogue-0051-017",
       "text": "That's still more than I wanted to spend.",
       "startSec": 35.88,
-      "endSec": 38.2
+      "endSec": 38.2,
+      "zh": "还是比我想花的钱多。"
     },
     {
       "id": "englishpod-dialogue-0051-018",
       "text": "What if I take both dresses?",
       "startSec": 39.1,
-      "endSec": 40.7
+      "endSec": 40.7,
+      "zh": "如果我两件都买呢？"
     },
     {
       "id": "englishpod-dialogue-0051-019",
       "text": "Okay, I can give you a special discount just because you seem like a nice person.",
       "startSec": 41.96,
-      "endSec": 45.54
+      "endSec": 45.54,
+      "zh": "好吧，看在你人不错的份上，我可以给你一个特别折扣。"
     },
     {
       "id": "englishpod-dialogue-0051-020",
       "text": "A hundred and ninety for both.",
       "startSec": 46.14,
-      "endSec": 47.56
+      "endSec": 47.56,
+      "zh": "两件190美元。"
     },
     {
       "id": "englishpod-dialogue-0051-021",
       "text": "I don't know.",
       "startSec": 48.3,
-      "endSec": 49.62
+      "endSec": 49.62,
+      "zh": "我不确定。"
     },
     {
       "id": "englishpod-dialogue-0051-022",
       "text": "It's still a bit pricey.",
       "startSec": 50.16,
-      "endSec": 51.84
+      "endSec": 51.84,
+      "zh": "还是有点贵。"
     },
     {
       "id": "englishpod-dialogue-0051-023",
       "text": "Thanks anyway.",
       "startSec": 52.12,
-      "endSec": 52.88
+      "endSec": 52.88,
+      "zh": "不管怎样，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0051-024",
       "text": "Okay, my final price.",
       "startSec": 52.98,
-      "endSec": 54.34
+      "endSec": 54.34,
+      "zh": "好吧，我的最终价格。"
     },
     {
       "id": "englishpod-dialogue-0051-025",
       "text": "One hundred dollars for both.",
       "startSec": 54.62,
-      "endSec": 55.68
+      "endSec": 55.68,
+      "zh": "两件100美元。"
     },
     {
       "id": "englishpod-dialogue-0051-026",
       "text": "that's two for the price of one and that's my last offer.",
       "startSec": 55.68,
-      "endSec": 57.88
+      "endSec": 57.88,
+      "zh": "这相当于买一送一，也是我的最后报价。"
     },
     {
       "id": "englishpod-dialogue-0051-027",
       "text": "Great!",
       "startSec": 58.14,
-      "endSec": 58.58
+      "endSec": 58.58,
+      "zh": "太好了！"
     },
     {
       "id": "englishpod-dialogue-0051-028",
       "text": "You caused a deal.",
       "startSec": 58.84,
-      "endSec": 59.52
+      "endSec": 59.52,
+      "zh": "成交！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "真划算！",
+  "contentZh": "EnglishPod.com\n您好，需要帮忙吗？\n嗯，这条裙子真漂亮。\n多少钱？\n那件150美元。\n150美元？\n那边另一件呢？\n那件140美元。\n嗯，这有点超出我的预算了。\n能给我便宜点吗？\n这是DaMarco的独家设计。\n哦，这个价格已经很划算了。\n嗯，我不确定。\n我想再逛逛。\n好吧，好吧。\n100美元怎么样？\n还是比我想花的钱多。\n如果我两件都买呢？\n好吧，看在你人不错的份上，我可以给你一个特别折扣。\n两件190美元。\n我不确定。\n还是有点贵。\n不管怎样，谢谢。\n好吧，我的最终价格。\n两件100美元。\n这相当于买一送一，也是我的最后报价。\n太好了！\n成交！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "a58098503fe3a065f1d3d35a62467b79dd3a8e1d224ffd2146e07db65a3f6fc5",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

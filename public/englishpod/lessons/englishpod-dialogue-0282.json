@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0282-001",
       "text": "EnglishPod.com Good",
       "startSec": 1.46,
-      "endSec": 3.48
+      "endSec": 3.48,
+      "zh": "EnglishPod.com 大家好"
     },
     {
       "id": "englishpod-dialogue-0282-002",
       "text": "morning everybody.",
       "startSec": 10.75,
-      "endSec": 11.61
+      "endSec": 11.61,
+      "zh": "大家早上好。"
     },
     {
       "id": "englishpod-dialogue-0282-003",
       "text": "Welcome to Physics 101.",
       "startSec": 11.93,
-      "endSec": 13.09
+      "endSec": 13.09,
+      "zh": "欢迎来到物理101。"
     },
     {
       "id": "englishpod-dialogue-0282-004",
       "text": "My name is Ed Brown and I will be your professor for this semester.",
       "startSec": 13.65,
-      "endSec": 16.79
+      "endSec": 16.79,
+      "zh": "我叫埃德·布朗，这学期由我担任你们的教授。"
     },
     {
       "id": "englishpod-dialogue-0282-005",
       "text": "Since the day is our first day, I wanted to give you an overview of what this course will look like, how you will be graded, and what we will cover this semester.",
       "startSec": 17.29,
-      "endSec": 24.99
+      "endSec": 24.99,
+      "zh": "因为今天是第一节课，我想先给大家介绍一下这门课的形式、评分方式，以及这学期我们会讲哪些内容。"
     },
     {
       "id": "englishpod-dialogue-0282-006",
       "text": "Will we be focusing more on theoretical physics or experimental physics professor?",
       "startSec": 25.47,
-      "endSec": 29.73
+      "endSec": 29.73,
+      "zh": "教授，我们会更侧重理论物理还是实验物理？"
     },
     {
       "id": "englishpod-dialogue-0282-007",
       "text": "This is an introductory course and my aim is to give you a broad overview of the field of physics.",
       "startSec": 30.09,
-      "endSec": 35.37
+      "endSec": 35.37,
+      "zh": "这是一门入门课程，我的目标是让大家对物理学领域有一个全面的了解。"
     },
     {
       "id": "englishpod-dialogue-0282-008",
       "text": "The term physics encompasses many different areas of research and study, and I hope this course will provide you with a conceptual understanding of physics, which will prove useful whether or not you choose to further your study in the field.",
       "startSec": 35.55,
-      "endSec": 47.41
+      "endSec": 47.41,
+      "zh": "物理学这个词涵盖了许多不同的研究和学习领域，我希望这门课能帮大家建立对物理学的概念性理解，无论你们以后是否继续在这个领域深造，这都会很有用。"
     },
     {
       "id": "englishpod-dialogue-0282-009",
       "text": "We will begin the course by looking at the fundamental concepts of physics, then by the middle of the semester we will begin exploring the more theoretical side of physics.",
       "startSec": 47.91,
-      "endSec": 55.81
+      "endSec": 55.81,
+      "zh": "课程开始时，我们会先学习物理学的基本概念，然后到学期中段，我们会开始探索物理学中更偏理论的部分。"
     },
     {
       "id": "englishpod-dialogue-0282-010",
       "text": "It is essential that you first have a firm grasp of the fundamentals, so that you can better understand the theoretical concepts when we get to them.",
       "startSec": 56.35,
-      "endSec": 63.45
+      "endSec": 63.45,
+      "zh": "你们必须先牢牢掌握基础知识，这样等我们讲到理论概念时，你们才能更好地理解。"
     },
     {
       "id": "englishpod-dialogue-0282-011",
       "text": "Will we learn about black holes, wormholes, and string theory?",
       "startSec": 63.68,
-      "endSec": 68.04
+      "endSec": 68.04,
+      "zh": "我们会学到黑洞、虫洞和弦理论吗？"
     },
     {
       "id": "englishpod-dialogue-0282-012",
       "text": "We will learn about the general theory of relativity, including black holes.",
       "startSec": 68.18,
-      "endSec": 72.28
+      "endSec": 72.28,
+      "zh": "我们会学习广义相对论，包括黑洞。"
     },
     {
       "id": "englishpod-dialogue-0282-013",
       "text": "We will also explore the developing theories in quantum mechanics, such as string theory.",
       "startSec": 72.8,
-      "endSec": 77.22
+      "endSec": 77.22,
+      "zh": "我们也会探索量子力学中正在发展的理论，比如弦理论。"
     },
     {
       "id": "englishpod-dialogue-0282-014",
       "text": "We will discuss some hypothetical features of space-time, like wormholes.",
       "startSec": 77.52,
-      "endSec": 81.52
+      "endSec": 81.52,
+      "zh": "我们会讨论时空的一些假想特征，比如虫洞。"
     },
     {
       "id": "englishpod-dialogue-0282-015",
       "text": "We will also explore some of the more influential developments in the field of thermodynamics, electromagnetism, and nuclear physics,",
       "startSec": 81.8,
-      "endSec": 88.04
+      "endSec": 88.04,
+      "zh": "我们还会探索热力学、电磁学和核物理学领域中一些更有影响力的发展，"
     },
     {
       "id": "englishpod-dialogue-0282-016",
       "text": "all of which have had significant impacts on modern life.",
       "startSec": 88.62,
-      "endSec": 91.12
+      "endSec": 91.12,
+      "zh": "这些都对现代生活产生了重大影响。"
     },
     {
       "id": "englishpod-dialogue-0282-017",
       "text": "Now I'm going to have the TAs pass out their celibates for this class, so you can see how this course will be graded.",
       "startSec": 91.28,
-      "endSec": 97.24
+      "endSec": 97.24,
+      "zh": "现在我会让助教把课程大纲发下去，这样你们就能看到这门课的评分方式。"
     },
     {
       "id": "englishpod-dialogue-0282-018",
       "text": "Oh man, looks like this isn't gonna be the easy A I thought it'd be.",
       "startSec": 97.5,
-      "endSec": 101.6
+      "endSec": 101.6,
+      "zh": "天哪，看来这门课不会像我想的那样轻松拿A了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "物理101第一课",
+  "contentZh": "EnglishPod.com 大家好\n大家早上好。\n欢迎来到物理101。\n我叫埃德·布朗，这学期由我担任你们的教授。\n因为今天是第一节课，我想先给大家介绍一下这门课的形式、评分方式，以及这学期我们会讲哪些内容。\n教授，我们会更侧重理论物理还是实验物理？\n这是一门入门课程，我的目标是让大家对物理学领域有一个全面的了解。\n物理学这个词涵盖了许多不同的研究和学习领域，我希望这门课能帮大家建立对物理学的概念性理解，无论你们以后是否继续在这个领域深造，这都会很有用。\n课程开始时，我们会先学习物理学的基本概念，然后到学期中段，我们会开始探索物理学中更偏理论的部分。\n你们必须先牢牢掌握基础知识，这样等我们讲到理论概念时，你们才能更好地理解。\n我们会学到黑洞、虫洞和弦理论吗？\n我们会学习广义相对论，包括黑洞。\n我们也会探索量子力学中正在发展的理论，比如弦理论。\n我们会讨论时空的一些假想特征，比如虫洞。\n我们还会探索热力学、电磁学和核物理学领域中一些更有影响力的发展，\n这些都对现代生活产生了重大影响。\n现在我会让助教把课程大纲发下去，这样你们就能看到这门课的评分方式。\n天哪，看来这门课不会像我想的那样轻松拿A了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "cc89ad5cb9d17992387409b5ca6a961229a23a072b759deb2bb9f0cf8a9477cd",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

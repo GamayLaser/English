@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0135-001",
       "text": "Okay,",
       "startSec": 4.34,
-      "endSec": 4.9
+      "endSec": 4.9,
+      "zh": "好的，"
     },
     {
       "id": "englishpod-dialogue-0135-002",
       "text": "I'll talk to you later.",
       "startSec": 6.0,
-      "endSec": 7.0
+      "endSec": 7.0,
+      "zh": "我回头再跟你聊。"
     },
     {
       "id": "englishpod-dialogue-0135-003",
       "text": "Bye.",
       "startSec": 7.4,
-      "endSec": 7.82
+      "endSec": 7.82,
+      "zh": "再见。"
     },
     {
       "id": "englishpod-dialogue-0135-004",
       "text": "Carrie, are you okay?",
       "startSec": 9.26,
-      "endSec": 10.56
+      "endSec": 10.56,
+      "zh": "卡丽，你还好吗？"
     },
     {
       "id": "englishpod-dialogue-0135-005",
       "text": "You seem a bit down.",
       "startSec": 10.84,
-      "endSec": 11.88
+      "endSec": 11.88,
+      "zh": "你看起来有点情绪低落。"
     },
     {
       "id": "englishpod-dialogue-0135-006",
       "text": "I just got off the phone with my boyfriend.",
       "startSec": 12.44,
-      "endSec": 13.92
+      "endSec": 13.92,
+      "zh": "我刚和男朋友打完电话。"
     },
     {
       "id": "englishpod-dialogue-0135-007",
       "text": "He's always getting upset and losing his temper over nothing.",
       "startSec": 14.78,
-      "endSec": 17.76
+      "endSec": 17.76,
+      "zh": "他总是无缘无故就生气、发脾气。"
     },
     {
       "id": "englishpod-dialogue-0135-008",
       "text": "It's so hard to talk to him at times.",
       "startSec": 18.08,
-      "endSec": 20.0
+      "endSec": 20.0,
+      "zh": "有时候跟他说话真费劲。"
     },
     {
       "id": "englishpod-dialogue-0135-009",
       "text": "Maybe it's just that he's stressed out from working or something.",
       "startSec": 21.34,
-      "endSec": 24.4
+      "endSec": 24.4,
+      "zh": "也许他只是工作压力大或者别的什么。"
     },
     {
       "id": "englishpod-dialogue-0135-010",
       "text": "He does have a pretty nerve-wracking job, you know.",
       "startSec": 24.88,
-      "endSec": 27.12
+      "endSec": 27.12,
+      "zh": "你知道，他的工作确实挺让人神经紧张的。"
     },
     {
       "id": "englishpod-dialogue-0135-011",
       "text": "Yeah, but he's always in a really foul mood.",
       "startSec": 27.12,
-      "endSec": 30.52
+      "endSec": 30.52,
+      "zh": "是啊，但他总是心情特别糟糕。"
     },
     {
       "id": "englishpod-dialogue-0135-012",
       "text": "I tried to find out what's bothering him or get him to talk about his day, but he always shuts down and brushes me off.",
       "startSec": 30.82,
-      "endSec": 37.88
+      "endSec": 37.88,
+      "zh": "我试着弄清楚他为什么烦心，或者让他聊聊他的一天，但他总是闭口不谈，把我打发走。"
     },
     {
       "id": "englishpod-dialogue-0135-013",
       "text": "Men are like that, you know.",
       "startSec": 38.48,
-      "endSec": 39.68
+      "endSec": 39.68,
+      "zh": "你知道，男人都那样。"
     },
     {
       "id": "englishpod-dialogue-0135-014",
       "text": "They can feel nervous, anxious, or on edge, and the only way they can express it is by trying to hide it through aggressiveness.",
       "startSec": 39.94,
-      "endSec": 46.72
+      "endSec": 46.72,
+      "zh": "他们会感到紧张、焦虑或不安，而他们唯一能表达的方式就是试图通过攻击性来掩饰。"
     },
     {
       "id": "englishpod-dialogue-0135-015",
       "text": "I guess you're right.",
       "startSec": 47.3,
-      "endSec": 48.14
+      "endSec": 48.14,
+      "zh": "我想你说得对。"
     },
     {
       "id": "englishpod-dialogue-0135-016",
       "text": "What do you think I should do?",
       "startSec": 48.78,
-      "endSec": 50.08
+      "endSec": 50.08,
+      "zh": "你觉得我该怎么做？"
     },
     {
       "id": "englishpod-dialogue-0135-017",
       "text": "He wasn't always as grouchy, you know.",
       "startSec": 50.44,
-      "endSec": 51.94
+      "endSec": 51.94,
+      "zh": "你知道，他以前不是总这么爱发牢骚的。"
     },
     {
       "id": "englishpod-dialogue-0135-018",
       "text": "Talk to him, try to cheer him up when he's down, and if that doesn't work, I say get rid of them and get a new one.",
       "startSec": 52.38,
-      "endSec": 58.4
+      "endSec": 58.4,
+      "zh": "跟他谈谈，在他情绪低落时试着让他开心起来，如果那不管用，我说就甩了他，再找个新的。"
     },
     {
       "id": "englishpod-dialogue-0135-019",
       "text": "You have something else, you know that.",
       "startSec": 58.52,
-      "endSec": 60.28
+      "endSec": 60.28,
+      "zh": "你真是与众不同，你知道吧。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "振作起来",
+  "contentZh": "好的，\n我回头再跟你聊。\n再见。\n卡丽，你还好吗？\n你看起来有点情绪低落。\n我刚和男朋友打完电话。\n他总是无缘无故就生气、发脾气。\n有时候跟他说话真费劲。\n也许他只是工作压力大或者别的什么。\n你知道，他的工作确实挺让人神经紧张的。\n是啊，但他总是心情特别糟糕。\n我试着弄清楚他为什么烦心，或者让他聊聊他的一天，但他总是闭口不谈，把我打发走。\n你知道，男人都那样。\n他们会感到紧张、焦虑或不安，而他们唯一能表达的方式就是试图通过攻击性来掩饰。\n我想你说得对。\n你觉得我该怎么做？\n你知道，他以前不是总这么爱发牢骚的。\n跟他谈谈，在他情绪低落时试着让他开心起来，如果那不管用，我说就甩了他，再找个新的。\n你真是与众不同，你知道吧。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "27a076ad72db74c219fc49fd8265b1a5d6681fe060bf46b9135c83ec3bb114cc",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

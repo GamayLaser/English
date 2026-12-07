@@ -14,148 +14,180 @@
       "id": "englishpod-dialogue-0267-001",
       "text": "EnglishPod.com Good",
       "startSec": 0.7,
-      "endSec": 3.48
+      "endSec": 3.48,
+      "zh": "EnglishPod.com 好"
     },
     {
       "id": "englishpod-dialogue-0267-002",
       "text": "morning.",
       "startSec": 6.78,
-      "endSec": 7.28
+      "endSec": 7.28,
+      "zh": "早上好。"
     },
     {
       "id": "englishpod-dialogue-0267-003",
       "text": "Welcome to Bank of the USA.",
       "startSec": 7.62,
-      "endSec": 9.34
+      "endSec": 9.34,
+      "zh": "欢迎来到美国银行。"
     },
     {
       "id": "englishpod-dialogue-0267-004",
       "text": "How may I help you today?",
       "startSec": 9.64,
-      "endSec": 10.78
+      "endSec": 10.78,
+      "zh": "今天有什么可以帮您的吗？"
     },
     {
       "id": "englishpod-dialogue-0267-005",
       "text": "Hi, I need to transfer some money to another account.",
       "startSec": 11.18,
-      "endSec": 13.66
+      "endSec": 13.66,
+      "zh": "你好，我需要转一些钱到另一个账户。"
     },
     {
       "id": "englishpod-dialogue-0267-006",
       "text": "It's urgent.",
       "startSec": 13.82,
-      "endSec": 14.36
+      "endSec": 14.36,
+      "zh": "很急。"
     },
     {
       "id": "englishpod-dialogue-0267-007",
       "text": "Okay.",
       "startSec": 14.9,
-      "endSec": 15.36
+      "endSec": 15.36,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0267-008",
       "text": "Have you made a wire transfer at our bank before?",
       "startSec": 15.5,
-      "endSec": 17.7
+      "endSec": 17.7,
+      "zh": "您以前在我们银行办理过电汇吗？"
     },
     {
       "id": "englishpod-dialogue-0267-009",
       "text": "No, I've never made a transfer before.",
       "startSec": 18.18,
-      "endSec": 20.22
+      "endSec": 20.22,
+      "zh": "没有，我以前从来没有转过账。"
     },
     {
       "id": "englishpod-dialogue-0267-010",
       "text": "It's alright.",
       "startSec": 20.7,
-      "endSec": 21.54
+      "endSec": 21.54,
+      "zh": "没关系。"
     },
     {
       "id": "englishpod-dialogue-0267-011",
       "text": "I will take you through the procedure.",
       "startSec": 21.88,
-      "endSec": 23.3
+      "endSec": 23.3,
+      "zh": "我会带您走一遍流程。"
     },
     {
       "id": "englishpod-dialogue-0267-012",
       "text": "Are you transferring funds to a company or an individual account?",
       "startSec": 23.66,
-      "endSec": 26.88
+      "endSec": 26.88,
+      "zh": "您是要把钱转到公司账户还是个人账户？"
     },
     {
       "id": "englishpod-dialogue-0267-013",
       "text": "A company account.",
       "startSec": 27.4,
-      "endSec": 28.58
+      "endSec": 28.58,
+      "zh": "公司账户。"
     },
     {
       "id": "englishpod-dialogue-0267-014",
       "text": "I need to pay a bill.",
       "startSec": 28.66,
-      "endSec": 29.64
+      "endSec": 29.64,
+      "zh": "我需要付一笔账单。"
     },
     {
       "id": "englishpod-dialogue-0267-015",
       "text": "Okay.",
       "startSec": 30.2,
-      "endSec": 30.76
+      "endSec": 30.76,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0267-016",
       "text": "I'll need the name of the company and their bank routing number, as well as their bank's address and phone number.",
       "startSec": 30.96,
-      "endSec": 37.08
+      "endSec": 37.08,
+      "zh": "我需要公司名称和他们的银行路由号码，以及他们银行的地址和电话号码。"
     },
     {
       "id": "englishpod-dialogue-0267-017",
       "text": "I have all the information in this folder.",
       "startSec": 37.6,
-      "endSec": 39.82
+      "endSec": 39.82,
+      "zh": "所有信息都在这个文件夹里。"
     },
     {
       "id": "englishpod-dialogue-0267-018",
       "text": "Well, you've come prepared.",
       "startSec": 40.36,
-      "endSec": 42.2
+      "endSec": 42.2,
+      "zh": "您准备得很充分啊。"
     },
     {
       "id": "englishpod-dialogue-0267-019",
       "text": "I have all the necessary materials so we can go ahead and make the transfer right now.",
       "startSec": 46.34,
-      "endSec": 51.16
+      "endSec": 51.16,
+      "zh": "所有必要的材料我都带了，所以我们现在就可以直接转账。"
     },
     {
       "id": "englishpod-dialogue-0267-020",
       "text": "It's a simple transaction and we can process it today.",
       "startSec": 51.52,
-      "endSec": 54.5
+      "endSec": 54.5,
+      "zh": "这是一笔简单的交易，我们今天就能处理。"
     },
     {
       "id": "englishpod-dialogue-0267-021",
       "text": "Oh, that's such a relief.",
       "startSec": 55.34,
-      "endSec": 56.9
+      "endSec": 56.9,
+      "zh": "哦，那我就放心了。"
     },
     {
       "id": "englishpod-dialogue-0267-022",
       "text": "I didn't want the payment to be overdue.",
       "startSec": 57.4,
-      "endSec": 59.3
+      "endSec": 59.3,
+      "zh": "我不想让付款逾期。"
     },
     {
       "id": "englishpod-dialogue-0267-023",
       "text": "Thank you so much.",
       "startSec": 59.3,
-      "endSec": 60.48
+      "endSec": 60.48,
+      "zh": "非常感谢。"
     },
     {
       "id": "englishpod-dialogue-0267-024",
       "text": "It's my pleasure.",
       "startSec": 60.7,
-      "endSec": 61.58
+      "endSec": 61.58,
+      "zh": "不客气。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "银行转账",
+  "contentZh": "EnglishPod.com 好\n早上好。\n欢迎来到美国银行。\n今天有什么可以帮您的吗？\n你好，我需要转一些钱到另一个账户。\n很急。\n好的。\n您以前在我们银行办理过电汇吗？\n没有，我以前从来没有转过账。\n没关系。\n我会带您走一遍流程。\n您是要把钱转到公司账户还是个人账户？\n公司账户。\n我需要付一笔账单。\n好的。\n我需要公司名称和他们的银行路由号码，以及他们银行的地址和电话号码。\n所有信息都在这个文件夹里。\n您准备得很充分啊。\n所有必要的材料我都带了，所以我们现在就可以直接转账。\n这是一笔简单的交易，我们今天就能处理。\n哦，那我就放心了。\n我不想让付款逾期。\n非常感谢。\n不客气。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "7e6c032e22038c613e8575c6e6f1f5de11d3906cb03934d64f5acd4e9a5fd4f6",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0248-001",
       "text": "Honey, can you set the table?",
       "startSec": 5.16,
-      "endSec": 6.7
+      "endSec": 6.7,
+      "zh": "亲爱的，你能摆一下餐桌吗？"
     },
     {
       "id": "englishpod-dialogue-0248-002",
       "text": "Well, I'm sure.",
       "startSec": 7.1,
-      "endSec": 7.96
+      "endSec": 7.96,
+      "zh": "嗯，我确定。"
     },
     {
       "id": "englishpod-dialogue-0248-003",
       "text": "What are we having for dinner?",
       "startSec": 8.06,
-      "endSec": 9.02
+      "endSec": 9.02,
+      "zh": "我们晚餐吃什么？"
     },
     {
       "id": "englishpod-dialogue-0248-004",
       "text": "Do I need to put anything out in particular?",
       "startSec": 9.62,
-      "endSec": 11.24
+      "endSec": 11.24,
+      "zh": "我需要特别摆出什么东西吗？"
     },
     {
       "id": "englishpod-dialogue-0248-005",
       "text": "Well, make sure to put out the pepper and salt shakers.",
       "startSec": 11.88,
-      "endSec": 14.3
+      "endSec": 14.3,
+      "zh": "嗯，一定要把胡椒瓶和盐瓶摆出来。"
     },
     {
       "id": "englishpod-dialogue-0248-006",
       "text": "I don't know if your brother is coming tonight, so set an extra place mat just in case.",
       "startSec": 14.52,
-      "endSec": 18.4
+      "endSec": 18.4,
+      "zh": "我不知道你哥哥今晚会不会来，所以多放一张餐垫以防万一。"
     },
     {
       "id": "englishpod-dialogue-0248-007",
       "text": "Okay, should I use the fancy silverware?",
       "startSec": 19.02,
-      "endSec": 20.88
+      "endSec": 20.88,
+      "zh": "好的，我要用那套高级的银餐具吗？"
     },
     {
       "id": "englishpod-dialogue-0248-008",
       "text": "Yeah, go ahead.",
       "startSec": 21.02,
-      "endSec": 21.9
+      "endSec": 21.9,
+      "zh": "好的，用吧。"
     },
     {
       "id": "englishpod-dialogue-0248-009",
       "text": "Forks, spoons, and knives.",
       "startSec": 22.16,
-      "endSec": 23.4
+      "endSec": 23.4,
+      "zh": "叉子、勺子和刀子。"
     },
     {
       "id": "englishpod-dialogue-0248-010",
       "text": "I roasted some meat, so be sure to put out some steak knives as well.",
       "startSec": 23.86,
-      "endSec": 27.5
+      "endSec": 27.5,
+      "zh": "我烤了一些肉，所以一定要摆出几把牛排刀。"
     },
     {
       "id": "englishpod-dialogue-0248-011",
       "text": "I'll also set some cups and sauces for some coffee after dinner.",
       "startSec": 27.7,
-      "endSec": 30.44
+      "endSec": 30.44,
+      "zh": "我还会摆一些杯子和酱汁，晚餐后喝咖啡用。"
     },
     {
       "id": "englishpod-dialogue-0248-012",
       "text": "Honey, have you seen our soup bowls?",
       "startSec": 31.15,
-      "endSec": 33.23
+      "endSec": 33.23,
+      "zh": "亲爱的，你看到我们的汤碗了吗？"
     },
     {
       "id": "englishpod-dialogue-0248-013",
       "text": "They're in the cupboard where you keep the gravy boat and serving dishes.",
       "startSec": 33.59,
-      "endSec": 36.29
+      "endSec": 36.29,
+      "zh": "它们在你放船形肉汁盘和上菜盘的橱柜里。"
     },
     {
       "id": "englishpod-dialogue-0248-014",
       "text": "Just be careful because the wine glasses are also-",
       "startSec": 36.37,
-      "endSec": 38.59
+      "endSec": 38.59,
+      "zh": "小心点，因为酒杯也在——"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "餐具",
+  "contentZh": "亲爱的，你能摆一下餐桌吗？\n嗯，我确定。\n我们晚餐吃什么？\n我需要特别摆出什么东西吗？\n嗯，一定要把胡椒瓶和盐瓶摆出来。\n我不知道你哥哥今晚会不会来，所以多放一张餐垫以防万一。\n好的，我要用那套高级的银餐具吗？\n好的，用吧。\n叉子、勺子和刀子。\n我烤了一些肉，所以一定要摆出几把牛排刀。\n我还会摆一些杯子和酱汁，晚餐后喝咖啡用。\n亲爱的，你看到我们的汤碗了吗？\n它们在你放船形肉汁盘和上菜盘的橱柜里。\n小心点，因为酒杯也在——",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "6672e3dc6c93ce8a835ddc75b09ab69e5d5b3bb4ddb60d1e37cb0531af91ca5b",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

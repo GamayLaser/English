@@ -14,166 +14,201 @@
       "id": "englishpod-dialogue-0016-001",
       "text": "EnglishPod.com",
       "startSec": 1.32,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0016-002",
       "text": "Hurry up, get in.",
       "startSec": 7.98,
-      "endSec": 9.36
+      "endSec": 9.36,
+      "zh": "快点，上车。"
     },
     {
       "id": "englishpod-dialogue-0016-003",
       "text": "I'm in, let's go.",
       "startSec": 9.54,
-      "endSec": 10.62
+      "endSec": 10.62,
+      "zh": "我上来了，我们走吧。"
     },
     {
       "id": "englishpod-dialogue-0016-004",
       "text": "Okay, make a left here.",
       "startSec": 22.06,
-      "endSec": 24.7
+      "endSec": 24.7,
+      "zh": "好，在这里左转。"
     },
     {
       "id": "englishpod-dialogue-0016-005",
       "text": "No wait, I meant make a right.",
       "startSec": 24.92,
-      "endSec": 26.46
+      "endSec": 26.46,
+      "zh": "不，等等，我是说右转。"
     },
     {
       "id": "englishpod-dialogue-0016-006",
       "text": "Come on, speed up.",
       "startSec": 27.18,
-      "endSec": 28.18
+      "endSec": 28.18,
+      "zh": "快点，加速。"
     },
     {
       "id": "englishpod-dialogue-0016-007",
       "text": "Geez, what's the rush?",
       "startSec": 28.18,
-      "endSec": 30.5
+      "endSec": 30.5,
+      "zh": "天哪，急什么？"
     },
     {
       "id": "englishpod-dialogue-0016-008",
       "text": "Don't worry about it, just drive.",
       "startSec": 30.82,
-      "endSec": 31.86
+      "endSec": 31.86,
+      "zh": "别管了，开你的车。"
     },
     {
       "id": "englishpod-dialogue-0016-009",
       "text": "Oh no, the light is about to change, step on it!",
       "startSec": 32.34,
-      "endSec": 35.06
+      "endSec": 35.06,
+      "zh": "哦不，灯要变了，踩油门！"
     },
     {
       "id": "englishpod-dialogue-0016-010",
       "text": "Are you nuts?",
       "startSec": 35.38,
-      "endSec": 36.06
+      "endSec": 36.06,
+      "zh": "你疯了吗？"
     },
     {
       "id": "englishpod-dialogue-0016-011",
       "text": "I'm not going to run a red light.",
       "startSec": 36.66,
-      "endSec": 38.0
+      "endSec": 38.0,
+      "zh": "我才不要闯红灯。"
     },
     {
       "id": "englishpod-dialogue-0016-012",
       "text": "Whatever, just turn right here.",
       "startSec": 38.9,
-      "endSec": 40.62
+      "endSec": 40.62,
+      "zh": "随便，就在这里右转。"
     },
     {
       "id": "englishpod-dialogue-0016-013",
       "text": "The freeway will be packed at this hour.",
       "startSec": 40.86,
-      "endSec": 42.36
+      "endSec": 42.36,
+      "zh": "这个时间高速路肯定堵死了。"
     },
     {
       "id": "englishpod-dialogue-0016-014",
       "text": "Let's take a side street.",
       "startSec": 42.52,
-      "endSec": 43.8
+      "endSec": 43.8,
+      "zh": "我们走小路吧。"
     },
     {
       "id": "englishpod-dialogue-0016-015",
       "text": "Go on, get out of our way!",
       "startSec": 44.42,
-      "endSec": 46.44
+      "endSec": 46.44,
+      "zh": "快走，别挡路！"
     },
     {
       "id": "englishpod-dialogue-0016-016",
       "text": "Move!",
       "startSec": 46.9,
-      "endSec": 47.5
+      "endSec": 47.5,
+      "zh": "让开！"
     },
     {
       "id": "englishpod-dialogue-0016-017",
       "text": "Move!",
       "startSec": 47.92,
-      "endSec": 48.32
+      "endSec": 48.32,
+      "zh": "让开！"
     },
     {
       "id": "englishpod-dialogue-0016-018",
       "text": "What's your problem?",
       "startSec": 49.08,
-      "endSec": 50.26
+      "endSec": 50.26,
+      "zh": "你有什么毛病？"
     },
     {
       "id": "englishpod-dialogue-0016-019",
       "text": "Geez, having a fit is not going to help.",
       "startSec": 50.72,
-      "endSec": 53.64
+      "endSec": 53.64,
+      "zh": "天哪，发脾气也没用。"
     },
     {
       "id": "englishpod-dialogue-0016-020",
       "text": "Here, I know a shortcut.",
       "startSec": 54.08,
-      "endSec": 55.34
+      "endSec": 55.34,
+      "zh": "这里，我知道一条近路。"
     },
     {
       "id": "englishpod-dialogue-0016-021",
       "text": "Okay, just go down here and we'll cut through Ashburn Heights.",
       "startSec": 55.34,
-      "endSec": 59.24
+      "endSec": 59.24,
+      "zh": "好，就从这里开下去，我们穿过阿什本高地。"
     },
     {
       "id": "englishpod-dialogue-0016-022",
       "text": "Let's go, let's go!",
       "startSec": 59.46,
-      "endSec": 60.52
+      "endSec": 60.52,
+      "zh": "快走，快走！"
     },
     {
       "id": "englishpod-dialogue-0016-023",
       "text": "Watch out for that lady.",
       "startSec": 60.98,
-      "endSec": 61.86
+      "endSec": 61.86,
+      "zh": "小心那位女士。"
     },
     {
       "id": "englishpod-dialogue-0016-024",
       "text": "I'm going as fast as I can.",
       "startSec": 62.2,
-      "endSec": 64.02
+      "endSec": 64.02,
+      "zh": "我已经尽量快了。"
     },
     {
       "id": "englishpod-dialogue-0016-025",
       "text": "Yes, we made it, 558, just before the library closes.",
       "startSec": 67.68,
-      "endSec": 70.9
+      "endSec": 70.9,
+      "zh": "太好了，我们赶到了，558，就在图书馆关门前。"
     },
     {
       "id": "englishpod-dialogue-0016-026",
       "text": "You're such a geek.",
       "startSec": 71.6,
-      "endSec": 72.8
+      "endSec": 72.8,
+      "zh": "你真是个书呆子。"
     },
     {
       "id": "englishpod-dialogue-0016-027",
       "text": "week.",
       "startSec": 72.8,
-      "endSec": 73.0
+      "endSec": 73.0,
+      "zh": "周。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "在这里左转！",
+  "contentZh": "EnglishPod.com\n快点，上车。\n我上来了，我们走吧。\n好，在这里左转。\n不，等等，我是说右转。\n快点，加速。\n天哪，急什么？\n别管了，开你的车。\n哦不，灯要变了，踩油门！\n你疯了吗？\n我才不要闯红灯。\n随便，就在这里右转。\n这个时间高速路肯定堵死了。\n我们走小路吧。\n快走，别挡路！\n让开！\n让开！\n你有什么毛病？\n天哪，发脾气也没用。\n这里，我知道一条近路。\n好，就从这里开下去，我们穿过阿什本高地。\n快走，快走！\n小心那位女士。\n我已经尽量快了。\n太好了，我们赶到了，558，就在图书馆关门前。\n你真是个书呆子。\n周。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "8abd113f8fa5db020bf9e99fca8295f33b34dad7a756b668234da29f9cd72a2e",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

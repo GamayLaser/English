@@ -33,735 +33,892 @@
       "paragraphIndex": 0,
       "startSec": 3.82,
       "endSec": 6.76,
-      "text": "Hello English learners and welcome to EnglishPod."
+      "text": "Hello English learners and welcome to EnglishPod.",
+      "zh": "大家好，英语学习者们，欢迎来到 EnglishPod。"
     },
     {
       "id": "englishpod-podcast-0001-1",
       "paragraphIndex": 0,
       "startSec": 6.76,
       "endSec": 7.82,
-      "text": "My name is Marco."
+      "text": "My name is Marco.",
+      "zh": "我是马可。"
     },
     {
       "id": "englishpod-podcast-0001-2",
       "paragraphIndex": 0,
       "startSec": 8.08,
       "endSec": 8.75,
-      "text": "I'm Amira."
+      "text": "I'm Amira.",
+      "zh": "我是阿米拉。"
     },
     {
       "id": "englishpod-podcast-0001-3",
       "paragraphIndex": 0,
       "startSec": 8.75,
       "endSec": 14.3,
-      "text": "And Amira and I are here today with a great, great lesson for you."
+      "text": "And Amira and I are here today with a great, great lesson for you.",
+      "zh": "今天我和阿米拉为大家带来一堂非常精彩的课。"
     },
     {
       "id": "englishpod-podcast-0001-4",
       "paragraphIndex": 0,
       "startSec": 14.5,
       "endSec": 15.32,
-      "text": "Yes, we are."
+      "text": "Yes, we are.",
+      "zh": "是的，没错。"
     },
     {
       "id": "englishpod-podcast-0001-5",
       "paragraphIndex": 0,
       "startSec": 15.56,
       "endSec": 18.39,
-      "text": "Today we're gonna be talking about a restaurant."
+      "text": "Today we're gonna be talking about a restaurant.",
+      "zh": "今天我们要聊一聊餐厅。"
     },
     {
       "id": "englishpod-podcast-0001-6",
       "paragraphIndex": 1,
       "startSec": 18.39,
       "endSec": 21.2,
-      "text": "Amira, why don't you give us a little bit more details?"
+      "text": "Amira, why don't you give us a little bit more details?",
+      "zh": "阿米拉，你给我们多介绍一些细节吧？"
     },
     {
       "id": "englishpod-podcast-0001-7",
       "paragraphIndex": 1,
       "startSec": 21.36,
       "endSec": 29.22,
-      "text": "Well, we're talking about a situation in a restaurant and two people are involved, the waiter and the customer."
+      "text": "Well, we're talking about a situation in a restaurant and two people are involved, the waiter and the customer.",
+      "zh": "好的，我们讲的是餐厅里的一个场景，涉及两个人：服务员和顾客。"
     },
     {
       "id": "englishpod-podcast-0001-8",
       "paragraphIndex": 1,
       "startSec": 29.46,
       "endSec": 30.82,
-      "text": "And I don't want to say any more."
+      "text": "And I don't want to say any more.",
+      "zh": "我不想再多说了。"
     },
     {
       "id": "englishpod-podcast-0001-9",
       "paragraphIndex": 1,
       "startSec": 30.82,
       "endSec": 32.46,
-      "text": "Okay, don't say any more."
+      "text": "Okay, don't say any more.",
+      "zh": "好，那就别多说了。"
     },
     {
       "id": "englishpod-podcast-0001-10",
       "paragraphIndex": 1,
       "startSec": 32.46,
       "endSec": 37.56,
-      "text": "Let's just listen to this dialogue and we'll be back later to explain it."
+      "text": "Let's just listen to this dialogue and we'll be back later to explain it.",
+      "zh": "我们先来听这段对话，稍后回来讲解。"
     },
     {
       "id": "englishpod-podcast-0001-11",
       "paragraphIndex": 2,
       "startSec": 44.52,
       "endSec": 46.66,
-      "text": "Good evening My name is Fabio."
+      "text": "Good evening My name is Fabio.",
+      "zh": "晚上好，我叫法比奥。"
     },
     {
       "id": "englishpod-podcast-0001-12",
       "paragraphIndex": 2,
       "startSec": 46.66,
       "endSec": 47.96,
-      "text": "I'll be your waiter for tonight."
+      "text": "I'll be your waiter for tonight.",
+      "zh": "今晚由我来为您服务。"
     },
     {
       "id": "englishpod-podcast-0001-13",
       "paragraphIndex": 2,
       "startSec": 47.96,
       "endSec": 49.14,
-      "text": "May I take your order?"
+      "text": "May I take your order?",
+      "zh": "可以为您点餐了吗？"
     },
     {
       "id": "englishpod-podcast-0001-14",
       "paragraphIndex": 2,
       "startSec": 50.0,
       "endSec": 51.96,
-      "text": "No, I'm still working on it."
+      "text": "No, I'm still working on it.",
+      "zh": "不，我还没想好。"
     },
     {
       "id": "englishpod-podcast-0001-15",
       "paragraphIndex": 2,
       "startSec": 51.96,
       "endSec": 53.28,
-      "text": "This menu is not even in English."
+      "text": "This menu is not even in English.",
+      "zh": "这份菜单甚至都不是英文的。"
     },
     {
       "id": "englishpod-podcast-0001-16",
       "paragraphIndex": 2,
       "startSec": 53.84,
       "endSec": 54.74,
-      "text": "What's good here?"
+      "text": "What's good here?",
+      "zh": "这里有什么好吃的？"
     },
     {
       "id": "englishpod-podcast-0001-17",
       "paragraphIndex": 3,
       "startSec": 55.86,
       "endSec": 56.76,
-      "text": "For you, sir."
+      "text": "For you, sir.",
+      "zh": "先生，为您推荐。"
     },
     {
       "id": "englishpod-podcast-0001-18",
       "paragraphIndex": 3,
       "startSec": 56.76,
       "endSec": 62.32,
-      "text": "I would recommend spaghetti and meatballs Does it come with coke and fries?"
+      "text": "I would recommend spaghetti and meatballs Does it come with coke and fries?",
+      "zh": "我推荐肉丸意面。配可乐和薯条吗？"
     },
     {
       "id": "englishpod-podcast-0001-19",
       "paragraphIndex": 3,
       "startSec": 63.52,
       "endSec": 68.91,
-      "text": "It comes with either soup or salad, and a complimentary glass of wine."
+      "text": "It comes with either soup or salad, and a complimentary glass of wine.",
+      "zh": "配汤或沙拉，还有一杯免费葡萄酒。"
     },
     {
       "id": "englishpod-podcast-0001-20",
       "paragraphIndex": 3,
       "startSec": 68.91,
       "endSec": 74.88,
-      "text": "Sir, I'll go with the spaghetti and meatballs, salad and the wine."
+      "text": "Sir, I'll go with the spaghetti and meatballs, salad and the wine.",
+      "zh": "先生，我要肉丸意面、沙拉和葡萄酒。"
     },
     {
       "id": "englishpod-podcast-0001-21",
       "paragraphIndex": 3,
       "startSec": 75.52,
       "endSec": 77.07,
-      "text": "Excellent choice."
+      "text": "Excellent choice.",
+      "zh": "好选择。"
     },
     {
       "id": "englishpod-podcast-0001-22",
       "paragraphIndex": 3,
       "startSec": 77.07,
       "endSec": 79.56,
-      "text": "Your order will be ready soon."
+      "text": "Your order will be ready soon.",
+      "zh": "您的菜很快就好。"
     },
     {
       "id": "englishpod-podcast-0001-23",
       "paragraphIndex": 4,
       "startSec": 80.14,
       "endSec": 81.56,
-      "text": "How soon is soon?"
+      "text": "How soon is soon?",
+      "zh": "很快是多快？"
     },
     {
       "id": "englishpod-podcast-0001-24",
       "paragraphIndex": 4,
       "startSec": 82.44,
       "endSec": 84.86,
-      "text": "20 minutes You know what?"
+      "text": "20 minutes You know what?",
+      "zh": "20分钟？这样吧？"
     },
     {
       "id": "englishpod-podcast-0001-25",
       "paragraphIndex": 4,
       "startSec": 84.98,
       "endSec": 86.88,
-      "text": "I'll just go grab a burger across the street."
+      "text": "I'll just go grab a burger across the street.",
+      "zh": "我还是去街对面买个汉堡吧。"
     },
     {
       "id": "englishpod-podcast-0001-26",
       "paragraphIndex": 4,
       "startSec": 87.3,
       "endSec": 91.84,
-      "text": "My bad, Bob, I think I got a car if I took this still on the encora."
+      "text": "My bad, Bob, I think I got a car if I took this still on the encora.",
+      "zh": "我的错，鲍勃，我想我开车了，如果我还在这录音的话。"
     },
     {
       "id": "englishpod-podcast-0001-27",
       "paragraphIndex": 5,
       "startSec": 95.46,
       "endSec": 97.94,
-      "text": "Oh, what a waiter, what a waiter."
+      "text": "Oh, what a waiter, what a waiter.",
+      "zh": "哦，这服务员，这服务员。"
     },
     {
       "id": "englishpod-podcast-0001-28",
       "paragraphIndex": 5,
       "startSec": 97.94,
       "endSec": 102.58,
-      "text": "He is really angry at this customer, and I can't blame him."
+      "text": "He is really angry at this customer, and I can't blame him.",
+      "zh": "他真的很生这位顾客的气，我也不能怪他。"
     },
     {
       "id": "englishpod-podcast-0001-29",
       "paragraphIndex": 5,
       "startSec": 102.58,
       "endSec": 104.08,
-      "text": "I would be angry too."
+      "text": "I would be angry too.",
+      "zh": "我也会生气的。"
     },
     {
       "id": "englishpod-podcast-0001-30",
       "paragraphIndex": 6,
       "startSec": 105.4,
       "endSec": 110.88,
-      "text": "So I think, Marco, you have chosen some interesting expressions for us here."
+      "text": "So I think, Marco, you have chosen some interesting expressions for us here.",
+      "zh": "马可，我想你为我们挑了一些有趣的表达。"
     },
     {
       "id": "englishpod-podcast-0001-31",
       "paragraphIndex": 6,
       "startSec": 111.28,
       "endSec": 112.28,
-      "text": "What is the first one?"
+      "text": "What is the first one?",
+      "zh": "第一个是什么？"
     },
     {
       "id": "englishpod-podcast-0001-32",
       "paragraphIndex": 6,
       "startSec": 112.44,
       "endSec": 116.32,
-      "text": "Well, the first one is, I'm still working on it."
+      "text": "Well, the first one is, I'm still working on it.",
+      "zh": "第一个是 I'm still working on it。"
     },
     {
       "id": "englishpod-podcast-0001-33",
       "paragraphIndex": 6,
       "startSec": 116.52,
       "endSec": 118.5,
-      "text": "I'm still working on it."
+      "text": "I'm still working on it.",
+      "zh": "I'm still working on it（我还在弄呢）"
     },
     {
       "id": "englishpod-podcast-0001-34",
       "paragraphIndex": 6,
       "startSec": 118.5,
       "endSec": 120.44,
-      "text": "I'm still working on it."
+      "text": "I'm still working on it.",
+      "zh": "I'm still working on it（我还在弄呢）"
     },
     {
       "id": "englishpod-podcast-0001-35",
       "paragraphIndex": 6,
       "startSec": 120.72,
       "endSec": 122.74,
-      "text": "I'm still working on it."
+      "text": "I'm still working on it.",
+      "zh": "I'm still working on it（我还在弄呢）"
     },
     {
       "id": "englishpod-podcast-0001-36",
       "paragraphIndex": 7,
       "startSec": 122.74,
       "endSec": 129.16,
-      "text": "Why don't we listen to some other examples on how you can use this word and then we'll come back and explain it?"
+      "text": "Why don't we listen to some other examples on how you can use this word and then we'll come back and explain it?",
+      "zh": "我们先听几个例子，看看这个词怎么用，然后再回来解释。"
     },
     {
       "id": "englishpod-podcast-0001-37",
       "paragraphIndex": 7,
       "startSec": 135.12,
       "endSec": 137.1,
-      "text": "Did you finish reading the magazine?"
+      "text": "Did you finish reading the magazine?",
+      "zh": "你读完那本杂志了吗？"
     },
     {
       "id": "englishpod-podcast-0001-38",
       "paragraphIndex": 7,
       "startSec": 137.64,
       "endSec": 138.86,
-      "text": "I'm still working on it."
+      "text": "I'm still working on it.",
+      "zh": "我还在看。"
     },
     {
       "id": "englishpod-podcast-0001-39",
       "paragraphIndex": 8,
       "startSec": 142.62,
       "endSec": 144.6,
-      "text": "Did you fix my car still working on it?"
+      "text": "Did you fix my car still working on it?",
+      "zh": "你修好我的车了吗？还在修。"
     },
     {
       "id": "englishpod-podcast-0001-40",
       "paragraphIndex": 8,
       "startSec": 152.76,
       "endSec": 161.22,
-      "text": "So you could say I'm still working on it means I still need more time Fantastic great."
+      "text": "So you could say I'm still working on it means I still need more time Fantastic great.",
+      "zh": "所以你可以说 I'm still working on it，意思是我还需要更多时间。太棒了。"
     },
     {
       "id": "englishpod-podcast-0001-41",
       "paragraphIndex": 8,
       "startSec": 161.44,
       "endSec": 161.86,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0001-42",
       "paragraphIndex": 8,
       "startSec": 161.86,
       "endSec": 162.38,
-      "text": "It's clear."
+      "text": "It's clear.",
+      "zh": "清楚了。"
     },
     {
       "id": "englishpod-podcast-0001-43",
       "paragraphIndex": 8,
       "startSec": 162.38,
       "endSec": 164.8,
-      "text": "I have another one for you guys."
+      "text": "I have another one for you guys.",
+      "zh": "我还有一个要给大家。"
     },
     {
       "id": "englishpod-podcast-0001-44",
       "paragraphIndex": 8,
       "startSec": 164.8,
       "endSec": 169.26,
-      "text": "It's a phrase commonly used, and you'll hear it all the time."
+      "text": "It's a phrase commonly used, and you'll hear it all the time.",
+      "zh": "这是一个常用短语，你会经常听到。"
     },
     {
       "id": "englishpod-podcast-0001-45",
       "paragraphIndex": 9,
       "startSec": 169.26,
       "endSec": 173.92,
-      "text": "Coke and fries, coke and fries, coke and fries, coke and fries."
+      "text": "Coke and fries, coke and fries, coke and fries, coke and fries.",
+      "zh": "Coke and fries，coke and fries，coke and fries，coke and fries（可乐和薯条，可乐和薯条，可乐和薯条，可乐和薯条）"
     },
     {
       "id": "englishpod-podcast-0001-46",
       "paragraphIndex": 9,
       "startSec": 173.92,
       "endSec": 181.79,
-      "text": "It's a short way of saying coca-cola and french fries, so that's basically america's fast food."
+      "text": "It's a short way of saying coca-cola and french fries, so that's basically america's fast food.",
+      "zh": "这是可口可乐和炸薯条的简称，基本上就是美国快餐。"
     },
     {
       "id": "englishpod-podcast-0001-47",
       "paragraphIndex": 9,
       "startSec": 181.79,
       "endSec": 184.89,
-      "text": "Yeah, burger, coke and fries."
+      "text": "Yeah, burger, coke and fries.",
+      "zh": "对，汉堡、可乐和薯条。"
     },
     {
       "id": "englishpod-podcast-0001-48",
       "paragraphIndex": 9,
       "startSec": 184.89,
       "endSec": 190.24,
-      "text": "Okay, what's next on the menu on the glass of wine?"
+      "text": "Okay, what's next on the menu on the glass of wine?",
+      "zh": "好的，菜单上还有什么？那杯葡萄酒？"
     },
     {
       "id": "englishpod-podcast-0001-49",
       "paragraphIndex": 9,
       "startSec": 190.24,
       "endSec": 194.89,
-      "text": "Complementary means that it's free, free."
+      "text": "Complementary means that it's free, free.",
+      "zh": "Complimentary 的意思是免费的，免费。"
     },
     {
       "id": "englishpod-podcast-0001-50",
       "paragraphIndex": 9,
       "startSec": 194.89,
       "endSec": 197.15,
-      "text": "Yes, we love that, huh?"
+      "text": "Yes, we love that, huh?",
+      "zh": "是的，我们都喜欢，对吧？"
     },
     {
       "id": "englishpod-podcast-0001-51",
       "paragraphIndex": 10,
       "startSec": 197.15,
       "endSec": 201.37,
-      "text": "Yeah, we definitely like free things."
+      "text": "Yeah, we definitely like free things.",
+      "zh": "对，我们当然喜欢免费的东西。"
     },
     {
       "id": "englishpod-podcast-0001-52",
       "paragraphIndex": 10,
       "startSec": 201.37,
       "endSec": 205.31,
-      "text": "Well, I have another one for us here."
+      "text": "Well, I have another one for us here.",
+      "zh": "我这里还有一个。"
     },
     {
       "id": "englishpod-podcast-0001-53",
       "paragraphIndex": 10,
       "startSec": 205.31,
       "endSec": 211.46,
-      "text": "Another interesting phrase I'll go is I'll go with, I'll go is I'll go with."
+      "text": "Another interesting phrase I'll go is I'll go with, I'll go is I'll go with.",
+      "zh": "另一个有趣的短语是 I'll go with，I'll go with。"
     },
     {
       "id": "englishpod-podcast-0001-54",
       "paragraphIndex": 10,
       "startSec": 211.46,
       "endSec": 215.88,
-      "text": "So basically it's another way of saying, I'm choosing."
+      "text": "So basically it's another way of saying, I'm choosing.",
+      "zh": "基本上就是“我选择”的另一种说法。"
     },
     {
       "id": "englishpod-podcast-0001-55",
       "paragraphIndex": 10,
       "startSec": 215.88,
       "endSec": 218.93,
-      "text": "Yeah, I'll choose, or I'll take, I'll take."
+      "text": "Yeah, I'll choose, or I'll take, I'll take.",
+      "zh": "对，我选择，或者我要，我要。"
     },
     {
       "id": "englishpod-podcast-0001-56",
       "paragraphIndex": 10,
       "startSec": 218.93,
       "endSec": 219.46,
-      "text": "Mm-hmm."
+      "text": "Mm-hmm.",
+      "zh": "嗯。"
     },
     {
       "id": "englishpod-podcast-0001-57",
       "paragraphIndex": 11,
       "startSec": 219.46,
       "endSec": 221.56,
-      "text": "Okay, very good, all right."
+      "text": "Okay, very good, all right.",
+      "zh": "好的，非常好。"
     },
     {
       "id": "englishpod-podcast-0001-58",
       "paragraphIndex": 11,
       "startSec": 221.56,
       "endSec": 226.95,
-      "text": "The next word that I want to a look at is grab, grab, grab, grab."
+      "text": "The next word that I want to a look at is grab, grab, grab, grab.",
+      "zh": "下一个我想看的词是 grab，grab，grab，grab。"
     },
     {
       "id": "englishpod-podcast-0001-59",
       "paragraphIndex": 11,
       "startSec": 226.95,
       "endSec": 240.09,
-      "text": "Okay, now, let's listen to some other examples of how we could use grab in different situations, and then we'll come back and explain it."
+      "text": "Okay, now, let's listen to some other examples of how we could use grab in different situations, and then we'll come back and explain it.",
+      "zh": "好，现在我们来听几个例子，看看 grab 在不同情境下怎么用，然后再回来解释。"
     },
     {
       "id": "englishpod-podcast-0001-60",
       "paragraphIndex": 11,
       "startSec": 240.09,
       "endSec": 252.74,
-      "text": "Wait for me, please, i need to grab my coat."
+      "text": "Wait for me, please, i need to grab my coat.",
+      "zh": "请等等我，我要去拿一下外套。"
     },
     {
       "id": "englishpod-podcast-0001-61",
       "paragraphIndex": 12,
       "startSec": 257.14,
       "endSec": 270.16,
-      "text": "Let's grab a cup of coffee, all right, well, i would understand that go grab means go get quickly to go get quickly."
+      "text": "Let's grab a cup of coffee, all right, well, i would understand that go grab means go get quickly to go get quickly.",
+      "zh": "我们去喝杯咖啡吧。好的，我明白了，go grab 就是快速去拿、快速去取。"
     },
     {
       "id": "englishpod-podcast-0001-62",
       "paragraphIndex": 12,
       "startSec": 270.16,
       "endSec": 272.29,
-      "text": "Yeah, yeah, all right, everyone."
+      "text": "Yeah, yeah, all right, everyone.",
+      "zh": "对，对，好的，各位。"
     },
     {
       "id": "englishpod-podcast-0001-63",
       "paragraphIndex": 12,
       "startSec": 272.29,
       "endSec": 277.8,
-      "text": "So now it's time to listen one more time to the dialogue and listen carefully."
+      "text": "So now it's time to listen one more time to the dialogue and listen carefully.",
+      "zh": "现在再听一遍对话，仔细听。"
     },
     {
       "id": "englishpod-podcast-0001-64",
       "paragraphIndex": 12,
       "startSec": 277.8,
       "endSec": 282.11,
-      "text": "And try to understand why the waiter doesn't like the customer."
+      "text": "And try to understand why the waiter doesn't like the customer.",
+      "zh": "试着理解为什么服务员不喜欢这位顾客。"
     },
     {
       "id": "englishpod-podcast-0001-65",
       "paragraphIndex": 12,
       "startSec": 282.11,
       "endSec": 291.66,
-      "text": "Let's listen, good evening."
+      "text": "Let's listen, good evening.",
+      "zh": "我们来听。晚上好。"
     },
     {
       "id": "englishpod-podcast-0001-66",
       "paragraphIndex": 12,
       "startSec": 291.66,
       "endSec": 292.86,
-      "text": "My name is fabio."
+      "text": "My name is fabio.",
+      "zh": "我叫法比奥。"
     },
     {
       "id": "englishpod-podcast-0001-67",
       "paragraphIndex": 13,
       "startSec": 292.86,
       "endSec": 295.18,
-      "text": "I'll be your waiter for tonight."
+      "text": "I'll be your waiter for tonight.",
+      "zh": "今晚由我来为您服务。"
     },
     {
       "id": "englishpod-podcast-0001-68",
       "paragraphIndex": 13,
       "startSec": 295.18,
       "endSec": 296.75,
-      "text": "May i take your order?"
+      "text": "May i take your order?",
+      "zh": "可以为您点餐了吗？"
     },
     {
       "id": "englishpod-podcast-0001-69",
       "paragraphIndex": 13,
       "startSec": 296.75,
       "endSec": 298.6,
-      "text": "No, i'm still working on it."
+      "text": "No, i'm still working on it.",
+      "zh": "不，我还没想好。"
     },
     {
       "id": "englishpod-podcast-0001-70",
       "paragraphIndex": 13,
       "startSec": 298.6,
       "endSec": 301.01,
-      "text": "This menu is not even in english."
+      "text": "This menu is not even in english.",
+      "zh": "这份菜单甚至都不是英文的。"
     },
     {
       "id": "englishpod-podcast-0001-71",
       "paragraphIndex": 13,
       "startSec": 301.01,
       "endSec": 303.05,
-      "text": "What's good here for you, sir?"
+      "text": "What's good here for you, sir?",
+      "zh": "这里有什么好吃的？先生，为您推荐。"
     },
     {
       "id": "englishpod-podcast-0001-72",
       "paragraphIndex": 13,
       "startSec": 303.05,
       "endSec": 306.38,
-      "text": "I would recommend spaghetti and meatballs."
+      "text": "I would recommend spaghetti and meatballs.",
+      "zh": "我推荐肉丸意面。"
     },
     {
       "id": "englishpod-podcast-0001-73",
       "paragraphIndex": 14,
       "startSec": 306.38,
       "endSec": 309.26,
-      "text": "Does it come with coke and fries?"
+      "text": "Does it come with coke and fries?",
+      "zh": "配可乐和薯条吗？"
     },
     {
       "id": "englishpod-podcast-0001-74",
       "paragraphIndex": 14,
       "startSec": 309.26,
       "endSec": 316.32,
-      "text": "It comes with either soup or salad, and the complimentary glass of wine."
+      "text": "It comes with either soup or salad, and the complimentary glass of wine.",
+      "zh": "配汤或沙拉，还有一杯免费葡萄酒。"
     },
     {
       "id": "englishpod-podcast-0001-75",
       "paragraphIndex": 14,
       "startSec": 316.32,
       "endSec": 322.54,
-      "text": "Sir, I'll go with the spaghetti and meatballs, salad and the wine."
+      "text": "Sir, I'll go with the spaghetti and meatballs, salad and the wine.",
+      "zh": "先生，我要肉丸意面、沙拉和葡萄酒。"
     },
     {
       "id": "englishpod-podcast-0001-76",
       "paragraphIndex": 14,
       "startSec": 322.54,
       "endSec": 324.36,
-      "text": "Excellent choice."
+      "text": "Excellent choice.",
+      "zh": "好选择。"
     },
     {
       "id": "englishpod-podcast-0001-77",
       "paragraphIndex": 14,
       "startSec": 324.36,
       "endSec": 327.29,
-      "text": "Your order will be ready soon."
+      "text": "Your order will be ready soon.",
+      "zh": "您的菜很快就好。"
     },
     {
       "id": "englishpod-podcast-0001-78",
       "paragraphIndex": 14,
       "startSec": 327.29,
       "endSec": 329.48,
-      "text": "How soon is 20 minutes??"
+      "text": "How soon is 20 minutes??",
+      "zh": "很快是多快？20分钟？"
     },
     {
       "id": "englishpod-podcast-0001-79",
       "paragraphIndex": 15,
       "startSec": 330.4,
       "endSec": 330.96,
-      "text": "You know what?"
+      "text": "You know what?",
+      "zh": "这样吧？"
     },
     {
       "id": "englishpod-podcast-0001-80",
       "paragraphIndex": 15,
       "startSec": 331.1,
       "endSec": 333.0,
-      "text": "I'll just go grab a burger across the street."
+      "text": "I'll just go grab a burger across the street.",
+      "zh": "我还是去街对面买个汉堡吧。"
     },
     {
       "id": "englishpod-podcast-0001-81",
       "paragraphIndex": 15,
       "startSec": 334.92,
       "endSec": 345.28,
-      "text": "Marco, why did this waiter get angry at the customer??"
+      "text": "Marco, why did this waiter get angry at the customer??",
+      "zh": "马可，为什么这个服务员对顾客生气了？"
     },
     {
       "id": "englishpod-podcast-0001-82",
       "paragraphIndex": 15,
       "startSec": 345.54,
       "endSec": 349.04,
-      "text": "Well, he basically wasted the waiter's time."
+      "text": "Well, he basically wasted the waiter's time.",
+      "zh": "他其实浪费了服务员的时间。"
     },
     {
       "id": "englishpod-podcast-0001-83",
       "paragraphIndex": 15,
       "startSec": 349.04,
       "endSec": 356.14,
-      "text": "I mean, this guy comes into the restaurant, he is not very polite, and he's asking all these questions."
+      "text": "I mean, this guy comes into the restaurant, he is not very polite, and he's asking all these questions.",
+      "zh": "我是说，这个人走进餐厅，他不太礼貌，还问了一堆问题。"
     },
     {
       "id": "englishpod-podcast-0001-84",
       "paragraphIndex": 15,
       "startSec": 356.14,
       "endSec": 361.64,
-      "text": "In the end, he just gets up and says, I'll just go grab a burger across the street."
+      "text": "In the end, he just gets up and says, I'll just go grab a burger across the street.",
+      "zh": "最后，他直接站起来说，我就去街对面买个汉堡算了。"
     },
     {
       "id": "englishpod-podcast-0001-85",
       "paragraphIndex": 16,
       "startSec": 361.64,
       "endSec": 367.74,
-      "text": "Yeah, and I also think that this guy was a lot more casual than the place he was in, right?"
+      "text": "Yeah, and I also think that this guy was a lot more casual than the place he was in, right?",
+      "zh": "对，而且我还觉得这个人比他所在的地方随意多了，对吧？"
     },
     {
       "id": "englishpod-podcast-0001-86",
       "paragraphIndex": 16,
       "startSec": 367.74,
       "endSec": 373.81,
-      "text": "Yeah, yeah, I think this was a nice, fancy restaurant, so I think he was in the wrong place."
+      "text": "Yeah, yeah, I think this was a nice, fancy restaurant, so I think he was in the wrong place.",
+      "zh": "对，对，我觉得这是一家高档餐厅，所以我觉得他去错地方了。"
     },
     {
       "id": "englishpod-podcast-0001-87",
       "paragraphIndex": 16,
       "startSec": 373.81,
       "endSec": 379.1,
-      "text": "Yeah, so how many times, Marco, tell me, do you really have fast food a week?"
+      "text": "Yeah, so how many times, Marco, tell me, do you really have fast food a week?",
+      "zh": "对，那么马可，告诉我，你一周真的吃几次快餐？"
     },
     {
       "id": "englishpod-podcast-0001-88",
       "paragraphIndex": 16,
       "startSec": 379.1,
       "endSec": 380.24,
-      "text": "Fast food?"
+      "text": "Fast food?",
+      "zh": "快餐？"
     },
     {
       "id": "englishpod-podcast-0001-89",
       "paragraphIndex": 16,
       "startSec": 380.24,
       "endSec": 384.83,
-      "text": "Let's see Monday, Tuesday, Wednesday."
+      "text": "Let's see Monday, Tuesday, Wednesday.",
+      "zh": "让我想想，周一、周二、周三。"
     },
     {
       "id": "englishpod-podcast-0001-90",
       "paragraphIndex": 16,
       "startSec": 384.83,
       "endSec": 385.63,
-      "text": "No, I'm just kidding."
+      "text": "No, I'm just kidding.",
+      "zh": "不，我开玩笑的。"
     },
     {
       "id": "englishpod-podcast-0001-91",
       "paragraphIndex": 17,
       "startSec": 385.63,
       "endSec": 386.4,
-      "text": "Oh my God."
+      "text": "Oh my God.",
+      "zh": "我的天。"
     },
     {
       "id": "englishpod-podcast-0001-92",
       "paragraphIndex": 17,
       "startSec": 386.76,
       "endSec": 387.36,
-      "text": "No, no."
+      "text": "No, no.",
+      "zh": "不，不。"
     },
     {
       "id": "englishpod-podcast-0001-93",
       "paragraphIndex": 17,
       "startSec": 388.14,
       "endSec": 392.22,
-      "text": "I think I get fast food maybe once a week, once or twice a week."
+      "text": "I think I get fast food maybe once a week, once or twice a week.",
+      "zh": "我觉得我可能一周吃一次快餐，一周一两次吧。"
     },
     {
       "id": "englishpod-podcast-0001-94",
       "paragraphIndex": 17,
       "startSec": 392.38,
       "endSec": 397.6,
-      "text": "All right, talking about fast food made me hungry, so I think I'm going to go grab something to eat myself."
+      "text": "All right, talking about fast food made me hungry, so I think I'm going to go grab something to eat myself.",
+      "zh": "好吧，说到快餐我都饿了，所以我想我自己也得去弄点吃的了。"
     },
     {
       "id": "englishpod-podcast-0001-95",
       "paragraphIndex": 17,
       "startSec": 397.74,
       "endSec": 398.69,
-      "text": "Yeah, me too."
+      "text": "Yeah, me too.",
+      "zh": "对，我也是。"
     },
     {
       "id": "englishpod-podcast-0001-96",
       "paragraphIndex": 17,
       "startSec": 398.69,
       "endSec": 399.2,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0001-97",
       "paragraphIndex": 18,
       "startSec": 399.34,
       "endSec": 406.86,
-      "text": "I hope you guys enjoyed the lesson today, and remember that all of this vocabulary is useful for your everyday needs."
+      "text": "I hope you guys enjoyed the lesson today, and remember that all of this vocabulary is useful for your everyday needs.",
+      "zh": "希望大家喜欢今天的课，记住所有这些词汇对你的日常需求都很有用。"
     },
     {
       "id": "englishpod-podcast-0001-98",
       "paragraphIndex": 18,
       "startSec": 407.06,
       "endSec": 408.25,
-      "text": "Yes, well, actually."
+      "text": "Yes, well, actually.",
+      "zh": "是的，嗯，实际上。"
     },
     {
       "id": "englishpod-podcast-0001-99",
       "paragraphIndex": 18,
       "startSec": 408.25,
       "endSec": 417.44,
-      "text": "Here in EnglishPod, we focus on phrases and words that are high frequency, and that means that you can use them every day in your practical life."
+      "text": "Here in EnglishPod, we focus on phrases and words that are high frequency, and that means that you can use them every day in your practical life.",
+      "zh": "在EnglishPod这里，我们专注于高频的短语和单词，这意味着你可以在实际生活中每天使用它们。"
     },
     {
       "id": "englishpod-podcast-0001-100",
       "paragraphIndex": 18,
       "startSec": 417.74,
       "endSec": 418.35,
-      "text": "Exactly."
+      "text": "Exactly.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0001-101",
       "paragraphIndex": 18,
       "startSec": 418.35,
       "endSec": 424.71,
-      "text": "And be sure to go to our website at EnglishPod.com, where you can find many other resources."
+      "text": "And be sure to go to our website at EnglishPod.com, where you can find many other resources.",
+      "zh": "一定要访问我们的网站 EnglishPod.com，在那里你可以找到许多其他资源。"
     },
     {
       "id": "englishpod-podcast-0001-102",
       "paragraphIndex": 18,
       "startSec": 424.71,
       "endSec": 429.68,
-      "text": "And you can leave your questions and comments at our community forum."
+      "text": "And you can leave your questions and comments at our community forum.",
+      "zh": "你可以在我们的社区论坛留下你的问题和评论。"
     },
     {
       "id": "englishpod-podcast-0001-103",
       "paragraphIndex": 19,
       "startSec": 429.96,
       "endSec": 436.14,
-      "text": "So thank you very much for listening, we'll be back tomorrow with another great lesson for you, so until then, bye!"
+      "text": "So thank you very much for listening, we'll be back tomorrow with another great lesson for you, so until then, bye!",
+      "zh": "非常感谢大家的收听，明天我们会带来另一节精彩的课，到时候见，拜拜！"
     },
     {
       "id": "englishpod-podcast-0001-104",
       "paragraphIndex": 19,
       "startSec": 436.14,
       "endSec": 436.94,
-      "text": "Bye."
+      "text": "Bye.",
+      "zh": "拜拜。"
     }
-  ]
+  ],
+  "titleZh": "难缠的顾客",
+  "zhParagraphs": [
+    "大家好，英语学习者们，欢迎来到 EnglishPod。\n我是马可。\n我是阿米拉。\n今天我和阿米拉为大家带来一堂非常精彩的课。\n是的，没错。\n今天我们要聊一聊餐厅。",
+    "阿米拉，你给我们多介绍一些细节吧？\n好的，我们讲的是餐厅里的一个场景，涉及两个人：服务员和顾客。\n我不想再多说了。\n好，那就别多说了。\n我们先来听这段对话，稍后回来讲解。",
+    "晚上好，我叫法比奥。\n今晚由我来为您服务。\n可以为您点餐了吗？\n不，我还没想好。\n这份菜单甚至都不是英文的。\n这里有什么好吃的？",
+    "先生，为您推荐。\n我推荐肉丸意面。配可乐和薯条吗？\n配汤或沙拉，还有一杯免费葡萄酒。\n先生，我要肉丸意面、沙拉和葡萄酒。\n好选择。\n您的菜很快就好。",
+    "很快是多快？\n20分钟？这样吧？\n我还是去街对面买个汉堡吧。\n我的错，鲍勃，我想我开车了，如果我还在这录音的话。",
+    "哦，这服务员，这服务员。\n他真的很生这位顾客的气，我也不能怪他。\n我也会生气的。",
+    "马可，我想你为我们挑了一些有趣的表达。\n第一个是什么？\n第一个是 I'm still working on it。\nI'm still working on it（我还在弄呢）\nI'm still working on it（我还在弄呢）\nI'm still working on it（我还在弄呢）",
+    "我们先听几个例子，看看这个词怎么用，然后再回来解释。\n你读完那本杂志了吗？\n我还在看。",
+    "你修好我的车了吗？还在修。\n所以你可以说 I'm still working on it，意思是我还需要更多时间。太棒了。\n好的。\n清楚了。\n我还有一个要给大家。\n这是一个常用短语，你会经常听到。",
+    "Coke and fries，coke and fries，coke and fries，coke and fries（可乐和薯条，可乐和薯条，可乐和薯条，可乐和薯条）\n这是可口可乐和炸薯条的简称，基本上就是美国快餐。\n对，汉堡、可乐和薯条。\n好的，菜单上还有什么？那杯葡萄酒？\nComplimentary 的意思是免费的，免费。\n是的，我们都喜欢，对吧？",
+    "对，我们当然喜欢免费的东西。\n我这里还有一个。\n另一个有趣的短语是 I'll go with，I'll go with。\n基本上就是“我选择”的另一种说法。\n对，我选择，或者我要，我要。\n嗯。",
+    "好的，非常好。\n下一个我想看的词是 grab，grab，grab，grab。\n好，现在我们来听几个例子，看看 grab 在不同情境下怎么用，然后再回来解释。\n请等等我，我要去拿一下外套。",
+    "我们去喝杯咖啡吧。好的，我明白了，go grab 就是快速去拿、快速去取。\n对，对，好的，各位。\n现在再听一遍对话，仔细听。\n试着理解为什么服务员不喜欢这位顾客。\n我们来听。晚上好。\n我叫法比奥。",
+    "今晚由我来为您服务。\n可以为您点餐了吗？\n不，我还没想好。\n这份菜单甚至都不是英文的。\n这里有什么好吃的？先生，为您推荐。\n我推荐肉丸意面。",
+    "配可乐和薯条吗？\n配汤或沙拉，还有一杯免费葡萄酒。\n先生，我要肉丸意面、沙拉和葡萄酒。\n好选择。\n您的菜很快就好。\n很快是多快？20分钟？",
+    "这样吧？\n我还是去街对面买个汉堡吧。\n马可，为什么这个服务员对顾客生气了？\n他其实浪费了服务员的时间。\n我是说，这个人走进餐厅，他不太礼貌，还问了一堆问题。\n最后，他直接站起来说，我就去街对面买个汉堡算了。",
+    "对，而且我还觉得这个人比他所在的地方随意多了，对吧？\n对，对，我觉得这是一家高档餐厅，所以我觉得他去错地方了。\n对，那么马可，告诉我，你一周真的吃几次快餐？\n快餐？\n让我想想，周一、周二、周三。\n不，我开玩笑的。",
+    "我的天。\n不，不。\n我觉得我可能一周吃一次快餐，一周一两次吧。\n好吧，说到快餐我都饿了，所以我想我自己也得去弄点吃的了。\n对，我也是。\n好的。",
+    "希望大家喜欢今天的课，记住所有这些词汇对你的日常需求都很有用。\n是的，嗯，实际上。\n在EnglishPod这里，我们专注于高频的短语和单词，这意味着你可以在实际生活中每天使用它们。\n没错。\n一定要访问我们的网站 EnglishPod.com，在那里你可以找到许多其他资源。\n你可以在我们的社区论坛留下你的问题和评论。",
+    "非常感谢大家的收听，明天我们会带来另一节精彩的课，到时候见，拜拜！\n拜拜。"
+  ],
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "4552d5ee0f4a50c07de38f625cffc72ac91fb0c5808455a2fe589c5f43532252",
+    "dialogueReusedIndices": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "76",
+      "77",
+      "79",
+      "80"
+    ],
+    "externalModelApiCallsDuringContinuation": 0
+  }
 }

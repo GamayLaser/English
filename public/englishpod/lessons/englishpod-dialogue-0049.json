@@ -14,154 +14,187 @@
       "id": "englishpod-dialogue-0049-001",
       "text": "EnglishPod.com",
       "startSec": 1.42,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0049-002",
       "text": "Hey, Daddy, you look great today.",
       "startSec": 6.06,
-      "endSec": 8.68
+      "endSec": 8.68,
+      "zh": "嘿，爸爸，你今天看起来真帅。"
     },
     {
       "id": "englishpod-dialogue-0049-003",
       "text": "I like your tie.",
       "startSec": 9.0,
-      "endSec": 9.9
+      "endSec": 9.9,
+      "zh": "我喜欢你的领带。"
     },
     {
       "id": "englishpod-dialogue-0049-004",
       "text": "By the way, I was wondering can I- No.",
       "startSec": 10.28,
-      "endSec": 12.94
+      "endSec": 12.94,
+      "zh": "顺便问一下，我在想能不能——不行。"
     },
     {
       "id": "englishpod-dialogue-0049-005",
       "text": "I haven't even told you what it is yet.",
       "startSec": 13.38,
-      "endSec": 15.54
+      "endSec": 15.54,
+      "zh": "我还没告诉你是什么事呢。"
     },
     {
       "id": "englishpod-dialogue-0049-006",
       "text": "Okay, okay.",
       "startSec": 15.98,
-      "endSec": 16.84
+      "endSec": 16.84,
+      "zh": "好吧，好吧。"
     },
     {
       "id": "englishpod-dialogue-0049-007",
       "text": "What do you want?",
       "startSec": 17.0,
-      "endSec": 17.62
+      "endSec": 17.62,
+      "zh": "你想要什么？"
     },
     {
       "id": "englishpod-dialogue-0049-008",
       "text": "Do you think I could borrow the car?",
       "startSec": 17.96,
-      "endSec": 20.08
+      "endSec": 20.08,
+      "zh": "你觉得我能借一下车吗？"
     },
     {
       "id": "englishpod-dialogue-0049-009",
       "text": "I'm going to a concert tonight.",
       "startSec": 20.54,
-      "endSec": 22.14
+      "endSec": 22.14,
+      "zh": "我今晚要去听一场音乐会。"
     },
     {
       "id": "englishpod-dialogue-0049-010",
       "text": "Um, I don't think so.",
       "startSec": 23.06,
-      "endSec": 24.62
+      "endSec": 24.62,
+      "zh": "嗯，我觉得不行。"
     },
     {
       "id": "englishpod-dialogue-0049-011",
       "text": "I need the car tonight to pick up your mother.",
       "startSec": 24.84,
-      "endSec": 26.58
+      "endSec": 26.58,
+      "zh": "我今晚需要车去接你妈妈。"
     },
     {
       "id": "englishpod-dialogue-0049-012",
       "text": "Ugh!",
       "startSec": 26.58,
-      "endSec": 27.2
+      "endSec": 27.2,
+      "zh": "唉！"
     },
     {
       "id": "englishpod-dialogue-0049-013",
       "text": "I told you about it last week!",
       "startSec": 27.6,
-      "endSec": 29.26
+      "endSec": 29.26,
+      "zh": "我上周就告诉过你了！"
     },
     {
       "id": "englishpod-dialogue-0049-014",
       "text": "Smelly Toes is playing, and Eric asked if I would go with him.",
       "startSec": 29.54,
-      "endSec": 32.8
+      "endSec": 32.8,
+      "zh": "Smelly Toes 乐队要演出，Eric 问我愿不愿意和他一起去。"
     },
     {
       "id": "englishpod-dialogue-0049-015",
       "text": "Who is this Eric guy?",
       "startSec": 33.12,
-      "endSec": 34.34
+      "endSec": 34.34,
+      "zh": "这个 Eric 是谁？"
     },
     {
       "id": "englishpod-dialogue-0049-016",
       "text": "Duh!",
       "startSec": 34.58,
-      "endSec": 34.98
+      "endSec": 34.98,
+      "zh": "废话！"
     },
     {
       "id": "englishpod-dialogue-0049-017",
       "text": "He's like the hottest and most popular guy at school.",
       "startSec": 35.3,
-      "endSec": 37.9
+      "endSec": 37.9,
+      "zh": "他可是学校里最帅、最受欢迎的男生。"
     },
     {
       "id": "englishpod-dialogue-0049-018",
       "text": "Come on, Dad, please!",
       "startSec": 38.12,
-      "endSec": 39.26
+      "endSec": 39.26,
+      "zh": "拜托了，爸爸，求你了！"
     },
     {
       "id": "englishpod-dialogue-0049-019",
       "text": "No can do.",
       "startSec": 40.08,
-      "endSec": 40.74
+      "endSec": 40.74,
+      "zh": "不行。"
     },
     {
       "id": "englishpod-dialogue-0049-020",
       "text": "Sorry.",
       "startSec": 40.84,
-      "endSec": 41.08
+      "endSec": 41.08,
+      "zh": "抱歉。"
     },
     {
       "id": "englishpod-dialogue-0049-021",
       "text": "Fine then.",
       "startSec": 41.56,
-      "endSec": 42.26
+      "endSec": 42.26,
+      "zh": "那好吧。"
     },
     {
       "id": "englishpod-dialogue-0049-022",
       "text": "Would you mind giving me 100 bucks?",
       "startSec": 42.68,
-      "endSec": 44.36
+      "endSec": 44.36,
+      "zh": "你介意给我100美元吗？"
     },
     {
       "id": "englishpod-dialogue-0049-023",
       "text": "No way.",
       "startSec": 44.72,
-      "endSec": 45.76
+      "endSec": 45.76,
+      "zh": "没门。"
     },
     {
       "id": "englishpod-dialogue-0049-024",
       "text": "Ugh!",
       "startSec": 46.02,
-      "endSec": 46.38
+      "endSec": 46.38,
+      "zh": "唉！"
     },
     {
       "id": "englishpod-dialogue-0049-025",
       "text": "That's so unfair!",
       "startSec": 46.58,
-      "endSec": 47.74
+      "endSec": 47.74,
+      "zh": "太不公平了！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "爸爸，拜托了！",
+  "contentZh": "EnglishPod.com\n嘿，爸爸，你今天看起来真帅。\n我喜欢你的领带。\n顺便问一下，我在想能不能——不行。\n我还没告诉你是什么事呢。\n好吧，好吧。\n你想要什么？\n你觉得我能借一下车吗？\n我今晚要去听一场音乐会。\n嗯，我觉得不行。\n我今晚需要车去接你妈妈。\n唉！\n我上周就告诉过你了！\nSmelly Toes 乐队要演出，Eric 问我愿不愿意和他一起去。\n这个 Eric 是谁？\n废话！\n他可是学校里最帅、最受欢迎的男生。\n拜托了，爸爸，求你了！\n不行。\n抱歉。\n那好吧。\n你介意给我100美元吗？\n没门。\n唉！\n太不公平了！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "5724e1a72bf7f16e6605f9c8cbb51c3b7c45d59db3f0d7f9ba2f29f2758e8b6a",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0206-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0206-002",
       "text": "Charlie, do you have a second?",
       "startSec": 6.52,
-      "endSec": 8.98
+      "endSec": 8.98,
+      "zh": "查理，你有空吗？"
     },
     {
       "id": "englishpod-dialogue-0206-003",
       "text": "Yeah, what's up?",
       "startSec": 9.68,
-      "endSec": 10.82
+      "endSec": 10.82,
+      "zh": "有啊，怎么了？"
     },
     {
       "id": "englishpod-dialogue-0206-004",
       "text": "Well, I went and paid the bills today and you still haven't given me your half.",
       "startSec": 11.22,
-      "endSec": 15.24
+      "endSec": 15.24,
+      "zh": "嗯，我今天去交了账单，你还没把你那一半给我。"
     },
     {
       "id": "englishpod-dialogue-0206-005",
       "text": "Yeah, I wanted to talk to you about that.",
       "startSec": 15.78,
-      "endSec": 18.22
+      "endSec": 18.22,
+      "zh": "对，我正想跟你谈谈这事。"
     },
     {
       "id": "englishpod-dialogue-0206-006",
       "text": "I agreed we would go haves on all the bills, but frankly I think it's unfair.",
       "startSec": 18.66,
-      "endSec": 22.94
+      "endSec": 22.94,
+      "zh": "我同意过所有账单我们平摊，但说实话，我觉得这不公平。"
     },
     {
       "id": "englishpod-dialogue-0206-007",
       "text": "Unfair?",
       "startSec": 23.38,
-      "endSec": 24.02
+      "endSec": 24.02,
+      "zh": "不公平？"
     },
     {
       "id": "englishpod-dialogue-0206-008",
       "text": "Why?",
       "startSec": 24.26,
-      "endSec": 24.86
+      "endSec": 24.86,
+      "zh": "为什么？"
     },
     {
       "id": "englishpod-dialogue-0206-009",
       "text": "Well, you have long hair and use the hairdryer every morning.",
       "startSec": 25.28,
-      "endSec": 28.94
+      "endSec": 28.94,
+      "zh": "嗯，你头发长，每天早上都用吹风机。"
     },
     {
       "id": "englishpod-dialogue-0206-010",
       "text": "I don't.",
       "startSec": 28.96,
-      "endSec": 29.54
+      "endSec": 29.54,
+      "zh": "我不用。"
     },
     {
       "id": "englishpod-dialogue-0206-011",
       "text": "You leave your computer on all night downloading torrents.",
       "startSec": 29.82,
-      "endSec": 32.89
+      "endSec": 32.89,
+      "zh": "你电脑整晚开着下载种子文件。"
     },
     {
       "id": "englishpod-dialogue-0206-012",
       "text": "I don't.",
       "startSec": 32.89,
-      "endSec": 33.5
+      "endSec": 33.5,
+      "zh": "我没有。"
     },
     {
       "id": "englishpod-dialogue-0206-013",
       "text": "You see what I'm getting at here?",
       "startSec": 33.66,
-      "endSec": 35.1
+      "endSec": 35.1,
+      "zh": "你明白我的意思了吧？"
     },
     {
       "id": "englishpod-dialogue-0206-014",
       "text": "You leave the air conditioner on day and night.",
       "startSec": 35.28,
-      "endSec": 37.64
+      "endSec": 37.64,
+      "zh": "你空调日夜都开着。"
     },
     {
       "id": "englishpod-dialogue-0206-015",
       "text": "You also take 30-minute showers, which means you're using way more gas and water than me.",
       "startSec": 37.78,
-      "endSec": 42.3
+      "endSec": 42.3,
+      "zh": "你还洗30分钟的澡，也就是说你用的燃气和水比我多得多。"
     },
     {
       "id": "englishpod-dialogue-0206-016",
       "text": "Well, while we're on the subject, stop bringing your friends over for drinks every weekend.",
       "startSec": 42.72,
-      "endSec": 47.54
+      "endSec": 47.54,
+      "zh": "嗯，既然说到这个，你每个周末都别带朋友回来喝酒了。"
     },
     {
       "id": "englishpod-dialogue-0206-017",
       "text": "You always leave a mess and keep me up all night.",
       "startSec": 48.02,
-      "endSec": 50.52
+      "endSec": 50.52,
+      "zh": "你总是弄得一团糟，还吵得我整晚睡不着。"
     },
     {
       "id": "englishpod-dialogue-0206-018",
       "text": "Maybe you should just move out and find another place.",
       "startSec": 51.0,
-      "endSec": 53.7
+      "endSec": 53.7,
+      "zh": "也许你应该搬出去，另找个地方。"
     },
     {
       "id": "englishpod-dialogue-0206-019",
       "text": "Maybe you should move out!",
       "startSec": 54.1,
-      "endSec": 55.56
+      "endSec": 55.56,
+      "zh": "也许你才该搬出去！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "分摊账单的争执",
+  "contentZh": "EnglishPod.com\n查理，你有空吗？\n有啊，怎么了？\n嗯，我今天去交了账单，你还没把你那一半给我。\n对，我正想跟你谈谈这事。\n我同意过所有账单我们平摊，但说实话，我觉得这不公平。\n不公平？\n为什么？\n嗯，你头发长，每天早上都用吹风机。\n我不用。\n你电脑整晚开着下载种子文件。\n我没有。\n你明白我的意思了吧？\n你空调日夜都开着。\n你还洗30分钟的澡，也就是说你用的燃气和水比我多得多。\n嗯，既然说到这个，你每个周末都别带朋友回来喝酒了。\n你总是弄得一团糟，还吵得我整晚睡不着。\n也许你应该搬出去，另找个地方。\n也许你才该搬出去！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "4dae85b785a48b53e2035c3f1b4407d16f9837b56a5d7b5a2a97848991bc5f48",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

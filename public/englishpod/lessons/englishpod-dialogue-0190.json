@@ -14,64 +14,82 @@
       "id": "englishpod-dialogue-0190-001",
       "text": "EnglishPod.com",
       "startSec": 1.38,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0190-002",
       "text": "Is everything ready for the big family barbecue tomorrow?",
       "startSec": 5.68,
-      "endSec": 8.92
+      "endSec": 8.92,
+      "zh": "明天的大型家庭烧烤一切都准备好了吗？"
     },
     {
       "id": "englishpod-dialogue-0190-003",
       "text": "Yep, the steaks and chicken are marinated and I also bought hamburger buns.",
       "startSec": 9.32,
-      "endSec": 13.08
+      "endSec": 13.08,
+      "zh": "是的，牛排和鸡肉已经腌好了，我还买了汉堡面包。"
     },
     {
       "id": "englishpod-dialogue-0190-004",
       "text": "We should also cook a couple dozen hot dogs and kebabs.",
       "startSec": 13.34,
-      "endSec": 16.4
+      "endSec": 16.4,
+      "zh": "我们还应该烤几十个热狗和烤肉串。"
     },
     {
       "id": "englishpod-dialogue-0190-005",
       "text": "Yeah, good idea.",
       "startSec": 16.58,
-      "endSec": 17.62
+      "endSec": 17.62,
+      "zh": "对，好主意。"
     },
     {
       "id": "englishpod-dialogue-0190-006",
       "text": "We could put some lawn furniture outside next to the grill.",
       "startSec": 17.94,
-      "endSec": 20.56
+      "endSec": 20.56,
+      "zh": "我们可以在烤架旁边放一些户外家具。"
     },
     {
       "id": "englishpod-dialogue-0190-007",
       "text": "I also set up the tent outside so we can hide from the sun if it gets too hot.",
       "startSec": 20.82,
-      "endSec": 24.52
+      "endSec": 24.52,
+      "zh": "我还在外面搭了帐篷，这样如果太热我们就可以躲太阳。"
     },
     {
       "id": "englishpod-dialogue-0190-008",
       "text": "Great!",
       "startSec": 24.82,
-      "endSec": 25.28
+      "endSec": 25.28,
+      "zh": "太好了！"
     },
     {
       "id": "englishpod-dialogue-0190-009",
       "text": "I asked Grace to bring cups and sirvettes as she is also bringing two big coolers for the beers This is gonna be a great barbecue.",
       "startSec": 25.28,
-      "endSec": 32.84
+      "endSec": 32.84,
+      "zh": "我让格蕾丝带杯子和餐巾纸，她还会带两个大冷藏箱来装啤酒。这将会是一场很棒的烧烤。"
     },
     {
       "id": "englishpod-dialogue-0190-010",
       "text": "Oh No, it's raining",
       "startSec": 34.44,
-      "endSec": 36.04
+      "endSec": 36.04,
+      "zh": "哦不，下雨了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "家庭烧烤准备",
+  "contentZh": "EnglishPod.com\n明天的大型家庭烧烤一切都准备好了吗？\n是的，牛排和鸡肉已经腌好了，我还买了汉堡面包。\n我们还应该烤几十个热狗和烤肉串。\n对，好主意。\n我们可以在烤架旁边放一些户外家具。\n我还在外面搭了帐篷，这样如果太热我们就可以躲太阳。\n太好了！\n我让格蕾丝带杯子和餐巾纸，她还会带两个大冷藏箱来装啤酒。这将会是一场很棒的烧烤。\n哦不，下雨了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "5a4106bbe7fa653ec133525ddd27bc2a8e611821501ccaa93408b8bcddf1e0dc",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

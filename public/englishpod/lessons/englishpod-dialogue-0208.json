@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0208-001",
       "text": "Sorry to bother you sir, but I have some bad news.",
       "startSec": 6.09,
-      "endSec": 9.51
+      "endSec": 9.51,
+      "zh": "抱歉打扰您，先生，但我有个坏消息。"
     },
     {
       "id": "englishpod-dialogue-0208-002",
       "text": "What is it?",
       "startSec": 9.67,
-      "endSec": 10.83
+      "endSec": 10.83,
+      "zh": "什么事？"
     },
     {
       "id": "englishpod-dialogue-0208-003",
       "text": "Well, the stock market just took a huge plunge and we've lost a lot of money.",
       "startSec": 11.29,
-      "endSec": 15.81
+      "endSec": 15.81,
+      "zh": "是这样，股市刚刚大幅跳水，我们损失了很多钱。"
     },
     {
       "id": "englishpod-dialogue-0208-004",
       "text": "What do you mean?",
       "startSec": 16.19,
-      "endSec": 17.27
+      "endSec": 17.27,
+      "zh": "你什么意思？"
     },
     {
       "id": "englishpod-dialogue-0208-005",
       "text": "What happened?",
       "startSec": 17.49,
-      "endSec": 18.13
+      "endSec": 18.13,
+      "zh": "发生了什么？"
     },
     {
       "id": "englishpod-dialogue-0208-006",
       "text": "There are many factors that weigh in, but Nasdaq is down 200 points.",
       "startSec": 18.81,
-      "endSec": 23.27
+      "endSec": 23.27,
+      "zh": "有很多因素在起作用，但纳斯达克指数下跌了200点。"
     },
     {
       "id": "englishpod-dialogue-0208-007",
       "text": "The Dow Jones indicator also suffered.",
       "startSec": 23.51,
-      "endSec": 25.73
+      "endSec": 25.73,
+      "zh": "道琼斯指数也受到了影响。"
     },
     {
       "id": "englishpod-dialogue-0208-008",
       "text": "Our portfolio is worth half of what it was worth one week ago.",
       "startSec": 26.17,
-      "endSec": 29.53
+      "endSec": 29.53,
+      "zh": "我们的投资组合现在只值一周前的一半。"
     },
     {
       "id": "englishpod-dialogue-0208-009",
       "text": "How is this possible?",
       "startSec": 29.75,
-      "endSec": 30.99
+      "endSec": 30.99,
+      "zh": "这怎么可能？"
     },
     {
       "id": "englishpod-dialogue-0208-010",
       "text": "You are supposed to be talking to our stockbrokers and making sure that our securities and investments are safe and making a profitable return.",
       "startSec": 31.36,
-      "endSec": 38.76
+      "endSec": 38.76,
+      "zh": "你应该和我们的股票经纪人沟通，确保我们的证券和投资安全，并获得可观的回报。"
     },
     {
       "id": "englishpod-dialogue-0208-011",
       "text": "I know, sir.",
       "startSec": 39.08,
-      "endSec": 40.1
+      "endSec": 40.1,
+      "zh": "我知道，先生。"
     },
     {
       "id": "englishpod-dialogue-0208-012",
       "text": "We didn't expect a bull market to become a bear market all of a sudden.",
       "startSec": 40.32,
-      "endSec": 43.94
+      "endSec": 43.94,
+      "zh": "我们没想到牛市会突然变成熊市。"
     },
     {
       "id": "englishpod-dialogue-0208-013",
       "text": "On the other hand, you still have some high-yield trash bonds and government bonds that will give us enough liquidity to cut our losses and reinvest in emerging markets.",
       "startSec": 44.32,
-      "endSec": 52.94
+      "endSec": 52.94,
+      "zh": "另一方面，您还有一些高收益垃圾债券和政府债券，这能给我们足够的流动性来止损，并重新投资新兴市场。"
     },
     {
       "id": "englishpod-dialogue-0208-014",
       "text": "We could potentially make this tragedy work for us and make us think outside the box.",
       "startSec": 53.34,
-      "endSec": 57.8
+      "endSec": 57.8,
+      "zh": "我们有可能让这场悲剧为我们所用，让我们跳出固有思维。"
     },
     {
       "id": "englishpod-dialogue-0208-015",
       "text": "Do what you have to do.",
       "startSec": 58.42,
-      "endSec": 59.92
+      "endSec": 59.92,
+      "zh": "做你该做的事。"
     },
     {
       "id": "englishpod-dialogue-0208-016",
       "text": "One other thing, don't tell the rest of the stockholders about this.",
       "startSec": 60.11,
-      "endSec": 63.03
+      "endSec": 63.03,
+      "zh": "还有一件事，别把这件事告诉其他股东。"
     },
     {
       "id": "englishpod-dialogue-0208-017",
       "text": "If they find out, it's the end of this company.",
       "startSec": 63.27,
-      "endSec": 65.31
+      "endSec": 65.31,
+      "zh": "如果他们发现了，公司就完了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "股市暴跌",
+  "contentZh": "抱歉打扰您，先生，但我有个坏消息。\n什么事？\n是这样，股市刚刚大幅跳水，我们损失了很多钱。\n你什么意思？\n发生了什么？\n有很多因素在起作用，但纳斯达克指数下跌了200点。\n道琼斯指数也受到了影响。\n我们的投资组合现在只值一周前的一半。\n这怎么可能？\n你应该和我们的股票经纪人沟通，确保我们的证券和投资安全，并获得可观的回报。\n我知道，先生。\n我们没想到牛市会突然变成熊市。\n另一方面，您还有一些高收益垃圾债券和政府债券，这能给我们足够的流动性来止损，并重新投资新兴市场。\n我们有可能让这场悲剧为我们所用，让我们跳出固有思维。\n做你该做的事。\n还有一件事，别把这件事告诉其他股东。\n如果他们发现了，公司就完了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "dbaafe68df799db87ecaae40e10325e9312979e28b33e359cfd64831726dccdf",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

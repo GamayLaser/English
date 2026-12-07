@@ -14,220 +14,264 @@
       "id": "englishpod-dialogue-0353-001",
       "text": "EnglishPod.com",
       "startSec": 1.42,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0353-002",
       "text": "Hey Jordan, is that you?",
       "startSec": 6.8,
-      "endSec": 8.14
+      "endSec": 8.14,
+      "zh": "嘿，乔丹，是你吗？"
     },
     {
       "id": "englishpod-dialogue-0353-003",
       "text": "Long time no see.",
       "startSec": 8.26,
-      "endSec": 9.22
+      "endSec": 9.22,
+      "zh": "好久不见。"
     },
     {
       "id": "englishpod-dialogue-0353-004",
       "text": "Oh hey, no kidding.",
       "startSec": 9.54,
-      "endSec": 10.62
+      "endSec": 10.62,
+      "zh": "哦，嘿，可不是嘛。"
     },
     {
       "id": "englishpod-dialogue-0353-005",
       "text": "I haven't seen you since orientation three months ago.",
       "startSec": 11.1,
-      "endSec": 13.68
+      "endSec": 13.68,
+      "zh": "自从三个月前的新生见面会之后就没见过你了。"
     },
     {
       "id": "englishpod-dialogue-0353-006",
       "text": "So, how you been?",
       "startSec": 14.14,
-      "endSec": 15.46
+      "endSec": 15.46,
+      "zh": "那你最近怎么样？"
     },
     {
       "id": "englishpod-dialogue-0353-007",
       "text": "Settling into college life okay?",
       "startSec": 15.94,
-      "endSec": 17.22
+      "endSec": 17.22,
+      "zh": "大学生活还适应吗？"
     },
     {
       "id": "englishpod-dialogue-0353-008",
       "text": "Yeah, I think so.",
       "startSec": 17.62,
-      "endSec": 18.68
+      "endSec": 18.68,
+      "zh": "嗯，我觉得还行。"
     },
     {
       "id": "englishpod-dialogue-0353-009",
       "text": "I pledged Phi Iota Alpha, so I'm living at the frat house now.",
       "startSec": 18.92,
-      "endSec": 22.72
+      "endSec": 22.72,
+      "zh": "我加入了 Phi Iota Alpha 兄弟会，所以现在住在兄弟会宿舍。"
     },
     {
       "id": "englishpod-dialogue-0353-010",
       "text": "Oh, so you're a frat boy now, huh?",
       "startSec": 22.92,
-      "endSec": 25.54
+      "endSec": 25.54,
+      "zh": "哦，那你现在是个兄弟会男孩了，哈？"
     },
     {
       "id": "englishpod-dialogue-0353-011",
       "text": "Yeah, yeah, I know.",
       "startSec": 25.54,
-      "endSec": 26.94
+      "endSec": 26.94,
+      "zh": "是啊，是啊，我知道。"
     },
     {
       "id": "englishpod-dialogue-0353-012",
       "text": "It's totally cliche.",
       "startSec": 27.02,
-      "endSec": 28.02
+      "endSec": 28.02,
+      "zh": "这完全就是老一套。"
     },
     {
       "id": "englishpod-dialogue-0353-013",
       "text": "But really, I think it's been a good decision.",
       "startSec": 28.2,
-      "endSec": 30.04
+      "endSec": 30.04,
+      "zh": "不过说真的，我觉得这是个不错的决定。"
     },
     {
       "id": "englishpod-dialogue-0353-014",
       "text": "I've got a lot of support and good suggestions from the guys.",
       "startSec": 30.18,
-      "endSec": 32.96
+      "endSec": 32.96,
+      "zh": "我从兄弟们那里得到了很多支持和好建议。"
     },
     {
       "id": "englishpod-dialogue-0353-015",
       "text": "What about you?",
       "startSec": 33.34,
-      "endSec": 34.12
+      "endSec": 34.12,
+      "zh": "你呢？"
     },
     {
       "id": "englishpod-dialogue-0353-016",
       "text": "What have you been up to?",
       "startSec": 34.2,
-      "endSec": 35.2
+      "endSec": 35.2,
+      "zh": "你最近在忙什么？"
     },
     {
       "id": "englishpod-dialogue-0353-017",
       "text": "Well, not much.",
       "startSec": 35.6,
-      "endSec": 36.52
+      "endSec": 36.52,
+      "zh": "嗯，没什么。"
     },
     {
       "id": "englishpod-dialogue-0353-018",
       "text": "I'm still living at home and commuting to school.",
       "startSec": 37.04,
-      "endSec": 39.74
+      "endSec": 39.74,
+      "zh": "我还住在家里，每天通勤上学。"
     },
     {
       "id": "englishpod-dialogue-0353-019",
       "text": "I ended up dropping that metalworking class I was so excited about.",
       "startSec": 40.3,
-      "endSec": 43.84
+      "endSec": 43.84,
+      "zh": "我最后退掉了那门我原本很期待的金属加工课。"
     },
     {
       "id": "englishpod-dialogue-0353-020",
       "text": "It just wasn't as interesting as I'd hoped.",
       "startSec": 44.04,
-      "endSec": 46.42
+      "endSec": 46.42,
+      "zh": "它没有我期望的那么有趣。"
     },
     {
       "id": "englishpod-dialogue-0353-021",
       "text": "The guidance counselor suggested that I focus on my prerequisite courses so that I can make sure the credits count.",
       "startSec": 47.02,
-      "endSec": 52.6
+      "endSec": 52.6,
+      "zh": "指导老师建议我专注于先修课程，这样能确保学分有效。"
     },
     {
       "id": "englishpod-dialogue-0353-022",
       "text": "That sounds smart, but kinda boring.",
       "startSec": 52.6,
-      "endSec": 55.62
+      "endSec": 55.62,
+      "zh": "听起来很明智，但有点无聊。"
     },
     {
       "id": "englishpod-dialogue-0353-023",
       "text": "Yeah, it is a little bit.",
       "startSec": 56.06,
-      "endSec": 57.68
+      "endSec": 57.68,
+      "zh": "是啊，是有点。"
     },
     {
       "id": "englishpod-dialogue-0353-024",
       "text": "I joined the Great Outdoors Club, though, which has been a lot of fun.",
       "startSec": 58.36,
-      "endSec": 61.64
+      "endSec": 61.64,
+      "zh": "不过我加入了户外俱乐部，那真的很有趣。"
     },
     {
       "id": "englishpod-dialogue-0353-025",
       "text": "We've gone on two camping trips already, and I've made some good friends.",
       "startSec": 62.18,
-      "endSec": 65.64
+      "endSec": 65.64,
+      "zh": "我们已经去了两次露营旅行，还交了一些好朋友。"
     },
     {
       "id": "englishpod-dialogue-0353-026",
       "text": "That's cool.",
       "startSec": 66.1,
-      "endSec": 66.7
+      "endSec": 66.7,
+      "zh": "那挺酷的。"
     },
     {
       "id": "englishpod-dialogue-0353-027",
       "text": "Hey, so have you decided on your major yet?",
       "startSec": 67.02,
-      "endSec": 69.16
+      "endSec": 69.16,
+      "zh": "嘿，那你决定好专业了吗？"
     },
     {
       "id": "englishpod-dialogue-0353-028",
       "text": "Definitely pre-med.",
       "startSec": 69.3,
-      "endSec": 70.3
+      "endSec": 70.3,
+      "zh": "肯定是医学预科。"
     },
     {
       "id": "englishpod-dialogue-0353-029",
       "text": "What about you?",
       "startSec": 70.6,
-      "endSec": 71.26
+      "endSec": 71.26,
+      "zh": "你呢？"
     },
     {
       "id": "englishpod-dialogue-0353-030",
       "text": "I still have no clue, but we don't have to declare a major till our sophomore year, so I've got time.",
       "startSec": 71.58,
-      "endSec": 77.64
+      "endSec": 77.64,
+      "zh": "我还完全没头绪，但我们到大二才需要定专业，所以我有时间。"
     },
     {
       "id": "englishpod-dialogue-0353-031",
       "text": "Oops!",
       "startSec": 77.94,
-      "endSec": 78.24
+      "endSec": 78.24,
+      "zh": "哎呀！"
     },
     {
       "id": "englishpod-dialogue-0353-032",
       "text": "I'm late for class.",
       "startSec": 78.48,
-      "endSec": 79.2
+      "endSec": 79.2,
+      "zh": "我上课要迟到了。"
     },
     {
       "id": "englishpod-dialogue-0353-033",
       "text": "Got to run.",
       "startSec": 79.36,
-      "endSec": 79.88
+      "endSec": 79.88,
+      "zh": "得赶紧走了。"
     },
     {
       "id": "englishpod-dialogue-0353-034",
       "text": "Okay, take care.",
       "startSec": 80.1,
-      "endSec": 80.96
+      "endSec": 80.96,
+      "zh": "好的，保重。"
     },
     {
       "id": "englishpod-dialogue-0353-035",
       "text": "Hey, nice running into you.",
       "startSec": 81.34,
-      "endSec": 82.72
+      "endSec": 82.72,
+      "zh": "嘿，很高兴碰到你。"
     },
     {
       "id": "englishpod-dialogue-0353-036",
       "text": "Yeah, you too.",
       "startSec": 82.98,
-      "endSec": 83.56
+      "endSec": 83.56,
+      "zh": "是啊，我也是。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "大学生活",
+  "contentZh": "EnglishPod.com\n嘿，乔丹，是你吗？\n好久不见。\n哦，嘿，可不是嘛。\n自从三个月前的新生见面会之后就没见过你了。\n那你最近怎么样？\n大学生活还适应吗？\n嗯，我觉得还行。\n我加入了 Phi Iota Alpha 兄弟会，所以现在住在兄弟会宿舍。\n哦，那你现在是个兄弟会男孩了，哈？\n是啊，是啊，我知道。\n这完全就是老一套。\n不过说真的，我觉得这是个不错的决定。\n我从兄弟们那里得到了很多支持和好建议。\n你呢？\n你最近在忙什么？\n嗯，没什么。\n我还住在家里，每天通勤上学。\n我最后退掉了那门我原本很期待的金属加工课。\n它没有我期望的那么有趣。\n指导老师建议我专注于先修课程，这样能确保学分有效。\n听起来很明智，但有点无聊。\n是啊，是有点。\n不过我加入了户外俱乐部，那真的很有趣。\n我们已经去了两次露营旅行，还交了一些好朋友。\n那挺酷的。\n嘿，那你决定好专业了吗？\n肯定是医学预科。\n你呢？\n我还完全没头绪，但我们到大二才需要定专业，所以我有时间。\n哎呀！\n我上课要迟到了。\n得赶紧走了。\n好的，保重。\n嘿，很高兴碰到你。\n是啊，我也是。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "2b5f4e90dc26f9cef7f4dfb065845323601f9eae66743ff62e81d8b53536d933",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

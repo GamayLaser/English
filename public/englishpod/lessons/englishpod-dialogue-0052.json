@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0052-001",
       "text": "Good evening, Pizza House.",
       "startSec": 9.06,
-      "endSec": 10.98
+      "endSec": 10.98,
+      "zh": "晚上好，这里是披萨屋。"
     },
     {
       "id": "englishpod-dialogue-0052-002",
       "text": "This is Marty speaking.",
       "startSec": 10.98,
-      "endSec": 12.35
+      "endSec": 12.35,
+      "zh": "我是马蒂。"
     },
     {
       "id": "englishpod-dialogue-0052-003",
       "text": "May I take your order?",
       "startSec": 12.35,
-      "endSec": 13.62
+      "endSec": 13.62,
+      "zh": "请问您要点什么？"
     },
     {
       "id": "englishpod-dialogue-0052-004",
       "text": "Yes, I'd like a medium pizza with pepperoni, olives, and extra cheese.",
       "startSec": 14.58,
-      "endSec": 17.94
+      "endSec": 17.94,
+      "zh": "是的，我要一个中号披萨，加意大利辣香肠、橄榄和双份奶酪。"
     },
     {
       "id": "englishpod-dialogue-0052-005",
       "text": "We have a 2 for 1 special on large pizzas.",
       "startSec": 18.34,
-      "endSec": 21.24
+      "endSec": 21.24,
+      "zh": "我们有大号披萨买一送一的活动。"
     },
     {
       "id": "englishpod-dialogue-0052-006",
       "text": "Would you like a large pizza instead?",
       "startSec": 21.4,
-      "endSec": 23.44
+      "endSec": 23.44,
+      "zh": "您要不要换成大号的？"
     },
     {
       "id": "englishpod-dialogue-0052-007",
       "text": "Sure, that sounds good.",
       "startSec": 23.72,
-      "endSec": 24.64
+      "endSec": 24.64,
+      "zh": "好的，听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0052-008",
       "text": "Great!",
       "startSec": 25.08,
-      "endSec": 25.88
+      "endSec": 25.88,
+      "zh": "太好了！"
     },
     {
       "id": "englishpod-dialogue-0052-009",
       "text": "Would you like your second pizza to be the same size as the first?",
       "startSec": 26.08,
-      "endSec": 29.26
+      "endSec": 29.26,
+      "zh": "第二个披萨也要和第一个一样大吗？"
     },
     {
       "id": "englishpod-dialogue-0052-010",
       "text": "No, make the second one with ham, pineapple, and green peppers.",
       "startSec": 29.48,
-      "endSec": 32.9
+      "endSec": 32.9,
+      "zh": "不，第二个要火腿、菠萝和青椒的。"
     },
     {
       "id": "englishpod-dialogue-0052-011",
       "text": "Oh, and make it thin crust.",
       "startSec": 33.04,
-      "endSec": 34.18
+      "endSec": 34.18,
+      "zh": "哦，还要薄底的。"
     },
     {
       "id": "englishpod-dialogue-0052-012",
       "text": "Okay, Thin Crust, your total is $21.50 and your order will arrive in 30 minutes, or it's free.",
       "startSec": 34.62,
-      "endSec": 40.42
+      "endSec": 40.42,
+      "zh": "好的，薄底，总共21.5美元，30分钟内送到，否则免费。"
     },
     {
       "id": "englishpod-dialogue-0052-013",
       "text": "Perfect, thank you, bye.",
       "startSec": 41.22,
-      "endSec": 42.82
+      "endSec": 42.82,
+      "zh": "太好了，谢谢，再见。"
     },
     {
       "id": "englishpod-dialogue-0052-014",
       "text": "Sir, wait, I need your address!",
       "startSec": 42.84,
-      "endSec": 44.86
+      "endSec": 44.86,
+      "zh": "先生，等等，我需要您的地址！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "披萨外卖",
+  "contentZh": "晚上好，这里是披萨屋。\n我是马蒂。\n请问您要点什么？\n是的，我要一个中号披萨，加意大利辣香肠、橄榄和双份奶酪。\n我们有大号披萨买一送一的活动。\n您要不要换成大号的？\n好的，听起来不错。\n太好了！\n第二个披萨也要和第一个一样大吗？\n不，第二个要火腿、菠萝和青椒的。\n哦，还要薄底的。\n好的，薄底，总共21.5美元，30分钟内送到，否则免费。\n太好了，谢谢，再见。\n先生，等等，我需要您的地址！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "6c73d29d035b4a42f689fe3844ec0179f2b4dee459bd9996bf45a51f2123304c",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

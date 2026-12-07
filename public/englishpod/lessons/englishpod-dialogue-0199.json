@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0199-001",
       "text": "EnglishPod.com",
       "startSec": 1.54,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0199-002",
       "text": "Hey Joe, where have you been these past few days?",
       "startSec": 5.39,
-      "endSec": 8.63
+      "endSec": 8.63,
+      "zh": "嘿，乔，你这几天去哪儿了？"
     },
     {
       "id": "englishpod-dialogue-0199-003",
       "text": "I've been busy with the first aid course that I started about a week ago at the Red Cross.",
       "startSec": 8.79,
-      "endSec": 12.73
+      "endSec": 12.73,
+      "zh": "我一直在忙急救课程，大约一周前在红十字会开始上的。"
     },
     {
       "id": "englishpod-dialogue-0199-004",
       "text": "Cool!",
       "startSec": 13.05,
-      "endSec": 13.59
+      "endSec": 13.59,
+      "zh": "真酷！"
     },
     {
       "id": "englishpod-dialogue-0199-005",
       "text": "I've always wanted to do something like that.",
       "startSec": 13.77,
-      "endSec": 15.91
+      "endSec": 15.91,
+      "zh": "我一直想做那样的事情。"
     },
     {
       "id": "englishpod-dialogue-0199-006",
       "text": "Have you learnt anything useful?",
       "startSec": 16.11,
-      "endSec": 17.27
+      "endSec": 17.27,
+      "zh": "你学到什么有用的东西了吗？"
     },
     {
       "id": "englishpod-dialogue-0199-007",
       "text": "For sure.",
       "startSec": 17.57,
-      "endSec": 18.17
+      "endSec": 18.17,
+      "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0199-008",
       "text": "I mean, we learned how to apply pressure to stop bleeding, how to check for a pulse, and even how to apply CPR.",
       "startSec": 18.55,
-      "endSec": 24.43
+      "endSec": 24.43,
+      "zh": "我是说，我们学会了如何按压止血、如何检查脉搏，甚至如何做心肺复苏（CPR）。"
     },
     {
       "id": "englishpod-dialogue-0199-009",
       "text": "Have you treated any real emergencies?",
       "startSec": 24.91,
-      "endSec": 26.57
+      "endSec": 26.57,
+      "zh": "你处理过真正的紧急情况吗？"
     },
     {
       "id": "englishpod-dialogue-0199-010",
       "text": "Well, they took us along with some paramedics.",
       "startSec": 26.87,
-      "endSec": 29.13
+      "endSec": 29.13,
+      "zh": "嗯，他们带我们和急救人员一起出勤。"
     },
     {
       "id": "englishpod-dialogue-0199-011",
       "text": "There was this guy who fell off his motorcycle and suffered a concussion as well as a couple of compound fractures.",
       "startSec": 29.28,
-      "endSec": 34.62
+      "endSec": 34.62,
+      "zh": "有个家伙从摩托车上摔下来，脑震荡，还有几处复合性骨折。"
     },
     {
       "id": "englishpod-dialogue-0199-012",
       "text": "His wounds were pretty serious, so they had to rush him to the hospital.",
       "startSec": 34.88,
-      "endSec": 37.7
+      "endSec": 37.7,
+      "zh": "他的伤口相当严重，所以他们不得不赶紧把他送到医院。"
     },
     {
       "id": "englishpod-dialogue-0199-013",
       "text": "It was intense.",
       "startSec": 38.0,
-      "endSec": 38.76
+      "endSec": 38.76,
+      "zh": "那场面很紧张。"
     },
     {
       "id": "englishpod-dialogue-0199-014",
       "text": "I can imagine.",
       "startSec": 39.06,
-      "endSec": 39.96
+      "endSec": 39.96,
+      "zh": "我能想象。"
     },
     {
       "id": "englishpod-dialogue-0199-015",
       "text": "I tend to faint when I see blood, so I think I won't be taking up a course like that anytime soon.",
       "startSec": 40.16,
-      "endSec": 44.72
+      "endSec": 44.72,
+      "zh": "我一看到血就容易晕倒，所以我想我短期内不会去上那样的课程。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "急救课程",
+  "contentZh": "EnglishPod.com\n嘿，乔，你这几天去哪儿了？\n我一直在忙急救课程，大约一周前在红十字会开始上的。\n真酷！\n我一直想做那样的事情。\n你学到什么有用的东西了吗？\n当然。\n我是说，我们学会了如何按压止血、如何检查脉搏，甚至如何做心肺复苏（CPR）。\n你处理过真正的紧急情况吗？\n嗯，他们带我们和急救人员一起出勤。\n有个家伙从摩托车上摔下来，脑震荡，还有几处复合性骨折。\n他的伤口相当严重，所以他们不得不赶紧把他送到医院。\n那场面很紧张。\n我能想象。\n我一看到血就容易晕倒，所以我想我短期内不会去上那样的课程。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "f75564def74904154d01716d2c76b2e30bebea62aa5b6b15ce7f034b62680f8e",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

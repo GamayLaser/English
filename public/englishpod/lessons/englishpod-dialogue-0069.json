@@ -14,130 +14,159 @@
       "id": "englishpod-dialogue-0069-001",
       "text": "EnglishPod.com",
       "startSec": 1.44,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0069-002",
       "text": "Wow, you're up early today.",
       "startSec": 11.66,
-      "endSec": 13.26
+      "endSec": 13.26,
+      "zh": "哇，你今天起得真早。"
     },
     {
       "id": "englishpod-dialogue-0069-003",
       "text": "What's for breakfast?",
       "startSec": 13.48,
-      "endSec": 14.24
+      "endSec": 14.24,
+      "zh": "早餐吃什么？"
     },
     {
       "id": "englishpod-dialogue-0069-004",
       "text": "Well, I felt like baking, so I made some muffins.",
       "startSec": 14.88,
-      "endSec": 17.98
+      "endSec": 17.98,
+      "zh": "嗯，我想烤点东西，所以做了些松饼。"
     },
     {
       "id": "englishpod-dialogue-0069-005",
       "text": "Smells good.",
       "startSec": 18.4,
-      "endSec": 19.4
+      "endSec": 19.4,
+      "zh": "闻起来很香。"
     },
     {
       "id": "englishpod-dialogue-0069-006",
       "text": "I'll make some coffee.",
       "startSec": 19.76,
-      "endSec": 20.6
+      "endSec": 20.6,
+      "zh": "我来煮点咖啡。"
     },
     {
       "id": "englishpod-dialogue-0069-007",
       "text": "Do you want me to make you some eggs?",
       "startSec": 21.1,
-      "endSec": 22.14
+      "endSec": 22.14,
+      "zh": "要我帮你做几个鸡蛋吗？"
     },
     {
       "id": "englishpod-dialogue-0069-008",
       "text": "Sure.",
       "startSec": 22.54,
-      "endSec": 22.94
+      "endSec": 22.94,
+      "zh": "好啊。"
     },
     {
       "id": "englishpod-dialogue-0069-009",
       "text": "I'll take mine sunny side up.",
       "startSec": 23.3,
-      "endSec": 25.26
+      "endSec": 25.26,
+      "zh": "我要单面煎的。"
     },
     {
       "id": "englishpod-dialogue-0069-010",
       "text": "Phew, I don't know how you can eat your eggs like that.",
       "startSec": 25.26,
-      "endSec": 28.14
+      "endSec": 28.14,
+      "zh": "哎，我真不知道你怎么能吃那样的鸡蛋。"
     },
     {
       "id": "englishpod-dialogue-0069-011",
       "text": "Ever since I was small, I've had eggs and soldiers.",
       "startSec": 28.32,
-      "endSec": 30.62
+      "endSec": 30.62,
+      "zh": "我从小就一直吃鸡蛋蘸面包条。"
     },
     {
       "id": "englishpod-dialogue-0069-012",
       "text": "You know, my dad had scrambled eggs every morning for 20 years.",
       "startSec": 31.08,
-      "endSec": 34.9
+      "endSec": 34.9,
+      "zh": "你知道吗，我爸每天早上吃炒鸡蛋，吃了20年。"
     },
     {
       "id": "englishpod-dialogue-0069-013",
       "text": "It drove my mom crazy.",
       "startSec": 35.24,
-      "endSec": 36.88
+      "endSec": 36.88,
+      "zh": "这快把我妈逼疯了。"
     },
     {
       "id": "englishpod-dialogue-0069-014",
       "text": "You know what really drives me crazy?",
       "startSec": 37.8,
-      "endSec": 39.38
+      "endSec": 39.38,
+      "zh": "你知道什么才真的让我抓狂吗？"
     },
     {
       "id": "englishpod-dialogue-0069-015",
       "text": "When I ask for soft boiled eggs and they overcook them so they come out hard boiled.",
       "startSec": 39.82,
-      "endSec": 43.4
+      "endSec": 43.4,
+      "zh": "我要溏心蛋的时候，他们总是煮过头，结果变成全熟蛋。"
     },
     {
       "id": "englishpod-dialogue-0069-016",
       "text": "How can you dip your toast into a hard boiled egg?",
       "startSec": 43.7,
-      "endSec": 45.76
+      "endSec": 45.76,
+      "zh": "全熟蛋怎么蘸吐司啊？"
     },
     {
       "id": "englishpod-dialogue-0069-017",
       "text": "You're so picky sometimes.",
       "startSec": 46.46,
-      "endSec": 48.2
+      "endSec": 48.2,
+      "zh": "你有时候真挑剔。"
     },
     {
       "id": "englishpod-dialogue-0069-018",
       "text": "Here you go honey, fried eggs.",
       "startSec": 57.88,
-      "endSec": 59.7
+      "endSec": 59.7,
+      "zh": "给你，亲爱的，煎蛋。"
     },
     {
       "id": "englishpod-dialogue-0069-019",
       "text": "Damn it!",
       "startSec": 60.06,
-      "endSec": 60.68
+      "endSec": 60.68,
+      "zh": "该死！"
     },
     {
       "id": "englishpod-dialogue-0069-020",
       "text": "I said sunny side up.",
       "startSec": 61.68,
-      "endSec": 63.28
+      "endSec": 63.28,
+      "zh": "我说了要单面煎的。"
     },
     {
       "id": "englishpod-dialogue-0069-021",
       "text": "How many times do I have to tell you?",
       "startSec": 63.46,
-      "endSec": 65.98
+      "endSec": 65.98,
+      "zh": "我得跟你说多少遍？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "你的鸡蛋要怎么做？",
+  "contentZh": "EnglishPod.com\n哇，你今天起得真早。\n早餐吃什么？\n嗯，我想烤点东西，所以做了些松饼。\n闻起来很香。\n我来煮点咖啡。\n要我帮你做几个鸡蛋吗？\n好啊。\n我要单面煎的。\n哎，我真不知道你怎么能吃那样的鸡蛋。\n我从小就一直吃鸡蛋蘸面包条。\n你知道吗，我爸每天早上吃炒鸡蛋，吃了20年。\n这快把我妈逼疯了。\n你知道什么才真的让我抓狂吗？\n我要溏心蛋的时候，他们总是煮过头，结果变成全熟蛋。\n全熟蛋怎么蘸吐司啊？\n你有时候真挑剔。\n给你，亲爱的，煎蛋。\n该死！\n我说了要单面煎的。\n我得跟你说多少遍？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "2291ea7e41be64b3193c3f8602d7c39506aac49d0dd5e506251d724334d8b49b",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

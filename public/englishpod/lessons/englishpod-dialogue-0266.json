@@ -14,148 +14,180 @@
       "id": "englishpod-dialogue-0266-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0266-002",
       "text": "And those are today's top stories.",
       "startSec": 7.23,
-      "endSec": 9.33
+      "endSec": 9.33,
+      "zh": "以上就是今天的头条新闻。"
     },
     {
       "id": "englishpod-dialogue-0266-003",
       "text": "Now let's go to John for the weather.",
       "startSec": 9.83,
-      "endSec": 11.39
+      "endSec": 11.39,
+      "zh": "现在让我们连线约翰，看看天气情况。"
     },
     {
       "id": "englishpod-dialogue-0266-004",
       "text": "John, what does the forecast look like for our weekend travelers?",
       "startSec": 15.56,
-      "endSec": 18.68
+      "endSec": 18.68,
+      "zh": "约翰，周末出行的朋友们天气怎么样？"
     },
     {
       "id": "englishpod-dialogue-0266-005",
       "text": "I'm afraid we're in for a rough weekend, Mary.",
       "startSec": 19.26,
-      "endSec": 21.94
+      "endSec": 21.94,
+      "zh": "玛丽，恐怕这个周末天气不太好。"
     },
     {
       "id": "englishpod-dialogue-0266-006",
       "text": "There's a storm system moving through the East Coast.",
       "startSec": 22.48,
-      "endSec": 24.94
+      "endSec": 24.94,
+      "zh": "有一个风暴系统正在经过东海岸。"
     },
     {
       "id": "englishpod-dialogue-0266-007",
       "text": "It will be drizzling all day today and there's a 60% chance of thunderstorms this evening.",
       "startSec": 25.34,
-      "endSec": 30.16
+      "endSec": 30.16,
+      "zh": "今天一整天都会下毛毛雨，晚上有60%的概率出现雷阵雨。"
     },
     {
       "id": "englishpod-dialogue-0266-008",
       "text": "It will be warm and humid all weekend.",
       "startSec": 30.54,
-      "endSec": 32.58
+      "endSec": 32.58,
+      "zh": "整个周末都会温暖潮湿。"
     },
     {
       "id": "englishpod-dialogue-0266-009",
       "text": "In the Midwest expect strong winds and a low of around 40 degrees.",
       "startSec": 32.84,
-      "endSec": 36.84
+      "endSec": 36.84,
+      "zh": "中西部地区预计会有强风，最低气温在40华氏度左右。"
     },
     {
       "id": "englishpod-dialogue-0266-010",
       "text": "That's pretty chilly for the summer.",
       "startSec": 37.2,
-      "endSec": 39.26
+      "endSec": 39.26,
+      "zh": "这在夏天算是相当冷了。"
     },
     {
       "id": "englishpod-dialogue-0266-011",
       "text": "Will it rain on Saturday?",
       "startSec": 39.6,
-      "endSec": 40.82
+      "endSec": 40.82,
+      "zh": "周六会下雨吗？"
     },
     {
       "id": "englishpod-dialogue-0266-012",
       "text": "Unfortunately, yes.",
       "startSec": 41.24,
-      "endSec": 42.62
+      "endSec": 42.62,
+      "zh": "很不幸，会的。"
     },
     {
       "id": "englishpod-dialogue-0266-013",
       "text": "It will be clearly Saturday morning, but there is a high chance of showers and thunderstorms later in the day.",
       "startSec": 42.92,
-      "endSec": 47.96
+      "endSec": 47.96,
+      "zh": "周六早上天气晴朗，但当天晚些时候出现阵雨和雷阵雨的可能性很高。"
     },
     {
       "id": "englishpod-dialogue-0266-014",
       "text": "There is a severe thunderstorm warning for some parts of the southeast.",
       "startSec": 48.18,
-      "endSec": 51.16
+      "endSec": 51.16,
+      "zh": "东南部部分地区发布了强雷暴警报。"
     },
     {
       "id": "englishpod-dialogue-0266-015",
       "text": "Folks in those areas might see some hail and flooding, especially in areas that have been experiencing record high rainfalls.",
       "startSec": 51.98,
-      "endSec": 58.28
+      "endSec": 58.28,
+      "zh": "那些地区的朋友们可能会遇到冰雹和洪水，尤其是在降雨量创纪录的地区。"
     },
     {
       "id": "englishpod-dialogue-0266-016",
       "text": "That certainly sounds like a dreary Saturday.",
       "startSec": 58.54,
-      "endSec": 60.94
+      "endSec": 60.94,
+      "zh": "这听起来确实是个阴沉的周六。"
     },
     {
       "id": "englishpod-dialogue-0266-017",
       "text": "It gets better on Sunday though.",
       "startSec": 61.36,
-      "endSec": 63.12
+      "endSec": 63.12,
+      "zh": "不过周日会好转。"
     },
     {
       "id": "englishpod-dialogue-0266-018",
       "text": "The storm systems move east and the skies will clear up at night.",
       "startSec": 63.12,
-      "endSec": 65.94
+      "endSec": 65.94,
+      "zh": "风暴系统向东移动，夜间天空会放晴。"
     },
     {
       "id": "englishpod-dialogue-0266-019",
       "text": "It will still be rather cool with highs in the low 50s.",
       "startSec": 66.08,
-      "endSec": 68.98
+      "endSec": 68.98,
+      "zh": "天气仍然相当凉爽，最高气温在50华氏度出头。"
     },
     {
       "id": "englishpod-dialogue-0266-020",
       "text": "The West Coast will be experiencing some unusually chilly weather, but at least the sun will come out.",
       "startSec": 69.02,
-      "endSec": 74.2
+      "endSec": 74.2,
+      "zh": "西海岸将经历异常寒冷的天气，但至少太阳会出来。"
     },
     {
       "id": "englishpod-dialogue-0266-021",
       "text": "I advise weekend travelers to be careful, especially while driving.",
       "startSec": 74.44,
-      "endSec": 77.98
+      "endSec": 77.98,
+      "zh": "我建议周末出行的朋友们要小心，尤其是开车的时候。"
     },
     {
       "id": "englishpod-dialogue-0266-022",
       "text": "Back to you, Mary.",
       "startSec": 78.3,
-      "endSec": 79.2
+      "endSec": 79.2,
+      "zh": "玛丽，交回给你。"
     },
     {
       "id": "englishpod-dialogue-0266-023",
       "text": "Thanks, John, and there you have it.",
       "startSec": 79.72,
-      "endSec": 81.8
+      "endSec": 81.8,
+      "zh": "谢谢约翰，以上就是天气情况。"
     },
     {
       "id": "englishpod-dialogue-0266-024",
       "text": "Looks like it's a weekend to stay at home.",
       "startSec": 81.92,
-      "endSec": 84.24
+      "endSec": 84.24,
+      "zh": "看来这个周末适合待在家里。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "天气预报",
+  "contentZh": "EnglishPod.com。\n以上就是今天的头条新闻。\n现在让我们连线约翰，看看天气情况。\n约翰，周末出行的朋友们天气怎么样？\n玛丽，恐怕这个周末天气不太好。\n有一个风暴系统正在经过东海岸。\n今天一整天都会下毛毛雨，晚上有60%的概率出现雷阵雨。\n整个周末都会温暖潮湿。\n中西部地区预计会有强风，最低气温在40华氏度左右。\n这在夏天算是相当冷了。\n周六会下雨吗？\n很不幸，会的。\n周六早上天气晴朗，但当天晚些时候出现阵雨和雷阵雨的可能性很高。\n东南部部分地区发布了强雷暴警报。\n那些地区的朋友们可能会遇到冰雹和洪水，尤其是在降雨量创纪录的地区。\n这听起来确实是个阴沉的周六。\n不过周日会好转。\n风暴系统向东移动，夜间天空会放晴。\n天气仍然相当凉爽，最高气温在50华氏度出头。\n西海岸将经历异常寒冷的天气，但至少太阳会出来。\n我建议周末出行的朋友们要小心，尤其是开车的时候。\n玛丽，交回给你。\n谢谢约翰，以上就是天气情况。\n看来这个周末适合待在家里。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "d891ec5f99d46e5a0faef18fdfbac3b38565fcdbfb358c6f939bbf195c1a75bc",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,136 +14,166 @@
       "id": "englishpod-dialogue-0182-001",
       "text": "EnglishPod.com",
       "startSec": 1.56,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0182-002",
       "text": "What do you think of this one?",
       "startSec": 5.78,
-      "endSec": 9.5
+      "endSec": 9.5,
+      "zh": "你觉得这件怎么样？"
     },
     {
       "id": "englishpod-dialogue-0182-003",
       "text": "Eh, so-so.",
       "startSec": 9.88,
-      "endSec": 11.06
+      "endSec": 11.06,
+      "zh": "呃，马马虎虎。"
     },
     {
       "id": "englishpod-dialogue-0182-004",
       "text": "And this one?",
       "startSec": 11.32,
-      "endSec": 12.04
+      "endSec": 12.04,
+      "zh": "那这件呢？"
     },
     {
       "id": "englishpod-dialogue-0182-005",
       "text": "Too flashy?",
       "startSec": 12.2,
-      "endSec": 12.82
+      "endSec": 12.82,
+      "zh": "太花哨了？"
     },
     {
       "id": "englishpod-dialogue-0182-006",
       "text": "Nah, not too flashy.",
       "startSec": 13.42,
-      "endSec": 14.56
+      "endSec": 14.56,
+      "zh": "不，不算太花哨。"
     },
     {
       "id": "englishpod-dialogue-0182-007",
       "text": "Ugh, and this sweater from my aunt, isn't it hideous?",
       "startSec": 14.92,
-      "endSec": 17.98
+      "endSec": 17.98,
+      "zh": "呃，还有我姑妈送的这件毛衣，是不是很难看？"
     },
     {
       "id": "englishpod-dialogue-0182-008",
       "text": "I guess.",
       "startSec": 18.1,
-      "endSec": 18.7
+      "endSec": 18.7,
+      "zh": "我想是吧。"
     },
     {
       "id": "englishpod-dialogue-0182-009",
       "text": "Are you even listening?",
       "startSec": 19.0,
-      "endSec": 19.98
+      "endSec": 19.98,
+      "zh": "你到底有没有在听？"
     },
     {
       "id": "englishpod-dialogue-0182-010",
       "text": "I'm trying to have a conversation with you.",
       "startSec": 20.1,
-      "endSec": 21.74
+      "endSec": 21.74,
+      "zh": "我想跟你好好说说话。"
     },
     {
       "id": "englishpod-dialogue-0182-011",
       "text": "And I'm trying to watch the game, but you're yapping on about your new clothes.",
       "startSec": 22.06,
-      "endSec": 25.82
+      "endSec": 25.82,
+      "zh": "我想看比赛，可你一直在唠叨你的新衣服。"
     },
     {
       "id": "englishpod-dialogue-0182-012",
       "text": "Well, I have to decide which gifts to keep and which to exchange for better ones when I go to the boxing day sales this afternoon.",
       "startSec": 26.14,
-      "endSec": 31.88
+      "endSec": 31.88,
+      "zh": "嗯，我得决定哪些礼物留下，哪些下午去节礼日大减价时换成更好的。"
     },
     {
       "id": "englishpod-dialogue-0182-013",
       "text": "Well, could you do me the favor of making this quick?",
       "startSec": 32.33,
-      "endSec": 34.99
+      "endSec": 34.99,
+      "zh": "那你能不能帮我个忙，快点说完？"
     },
     {
       "id": "englishpod-dialogue-0182-014",
       "text": "It's the third quarter you've been blabbering on since the first.",
       "startSec": 35.09,
-      "endSec": 37.91
+      "endSec": 37.91,
+      "zh": "从第一节开始你就唠叨个没完，现在都第三节了。"
     },
     {
       "id": "englishpod-dialogue-0182-015",
       "text": "Oh, your precious game.",
       "startSec": 38.29,
-      "endSec": 39.77
+      "endSec": 39.77,
+      "zh": "哦，你那宝贝比赛。"
     },
     {
       "id": "englishpod-dialogue-0182-016",
       "text": "You watch the same game every year, and each year your beloved hometown team loses by at least three goals.",
       "startSec": 40.07,
-      "endSec": 46.39
+      "endSec": 46.39,
+      "zh": "你每年都看同一场比赛，而你心爱的主队每年都至少输三个球。"
     },
     {
       "id": "englishpod-dialogue-0182-017",
       "text": "Oh, no you didn't.",
       "startSec": 46.69,
-      "endSec": 48.21
+      "endSec": 48.21,
+      "zh": "哦，你竟然敢这么说。"
     },
     {
       "id": "englishpod-dialogue-0182-018",
       "text": "You didn't just insult the Salisbury seals, did you?",
       "startSec": 48.47,
-      "endSec": 51.21
+      "endSec": 51.21,
+      "zh": "你刚才是不是在侮辱索尔兹伯里海豹队？"
     },
     {
       "id": "englishpod-dialogue-0182-019",
       "text": "Why don't you just go return all those stupid clothes and not come back until the sales are over?",
       "startSec": 51.79,
-      "endSec": 57.17
+      "endSec": 57.17,
+      "zh": "你干脆去把那些破衣服全退了，等大减价结束再回来。"
     },
     {
       "id": "englishpod-dialogue-0182-020",
       "text": "I might just enjoy your stupid game.",
       "startSec": 57.27,
-      "endSec": 59.69
+      "endSec": 59.69,
+      "zh": "我可能就好好享受你那破比赛。"
     },
     {
       "id": "englishpod-dialogue-0182-021",
       "text": "And Merry Christmas.",
       "startSec": 59.85,
-      "endSec": 61.03
+      "endSec": 61.03,
+      "zh": "还有，圣诞快乐。"
     },
     {
       "id": "englishpod-dialogue-0182-022",
       "text": "Merry Christmas!",
       "startSec": 61.09,
-      "endSec": 61.81
+      "endSec": 61.81,
+      "zh": "圣诞快乐！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "节礼日购物与球赛之争",
+  "contentZh": "EnglishPod.com\n你觉得这件怎么样？\n呃，马马虎虎。\n那这件呢？\n太花哨了？\n不，不算太花哨。\n呃，还有我姑妈送的这件毛衣，是不是很难看？\n我想是吧。\n你到底有没有在听？\n我想跟你好好说说话。\n我想看比赛，可你一直在唠叨你的新衣服。\n嗯，我得决定哪些礼物留下，哪些下午去节礼日大减价时换成更好的。\n那你能不能帮我个忙，快点说完？\n从第一节开始你就唠叨个没完，现在都第三节了。\n哦，你那宝贝比赛。\n你每年都看同一场比赛，而你心爱的主队每年都至少输三个球。\n哦，你竟然敢这么说。\n你刚才是不是在侮辱索尔兹伯里海豹队？\n你干脆去把那些破衣服全退了，等大减价结束再回来。\n我可能就好好享受你那破比赛。\n还有，圣诞快乐。\n圣诞快乐！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "b29562bf3672bcaaaa1d408560e637c264ce41249cc0861e88a6c94609319450",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

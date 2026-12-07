@@ -14,58 +14,75 @@
       "id": "englishpod-dialogue-0005-001",
       "text": "I can't believe it took us two hours to get here.",
       "startSec": 8.72,
-      "endSec": 11.26
+      "endSec": 11.26,
+      "zh": "真不敢相信我们花了两个小时才到这里。"
     },
     {
       "id": "englishpod-dialogue-0005-002",
       "text": "The traffic in New York is unbelievable.",
       "startSec": 11.5,
-      "endSec": 13.66
+      "endSec": 13.66,
+      "zh": "纽约的交通真是让人难以置信。"
     },
     {
       "id": "englishpod-dialogue-0005-003",
       "text": "Yeah, but just relax honey, we're here and we're going on vacation.",
       "startSec": 13.8,
-      "endSec": 17.02
+      "endSec": 17.02,
+      "zh": "是啊，不过放松点，亲爱的，我们到了，我们要去度假了。"
     },
     {
       "id": "englishpod-dialogue-0005-004",
       "text": "In a few hours we'll be in Hawaii and you'll be on the golf course.",
       "startSec": 17.4,
-      "endSec": 20.38
+      "endSec": 20.38,
+      "zh": "再过几个小时我们就到夏威夷了，你就能在高尔夫球场上了。"
     },
     {
       "id": "englishpod-dialogue-0005-005",
       "text": "I don't know, look at that line.",
       "startSec": 20.8,
-      "endSec": 22.24
+      "endSec": 22.24,
+      "zh": "我不知道，看看那条队。"
     },
     {
       "id": "englishpod-dialogue-0005-006",
       "text": "It must be a mile long.",
       "startSec": 22.64,
-      "endSec": 23.82
+      "endSec": 23.82,
+      "zh": "肯定有一英里长。"
     },
     {
       "id": "englishpod-dialogue-0005-007",
       "text": "There's no way I'm waiting for another two hours.",
       "startSec": 23.82,
-      "endSec": 26.76
+      "endSec": 26.76,
+      "zh": "我绝不可能再等两个小时。"
     },
     {
       "id": "englishpod-dialogue-0005-008",
       "text": "Honey, don't.",
       "startSec": 26.78,
-      "endSec": 27.92
+      "endSec": 27.92,
+      "zh": "亲爱的，别。"
     },
     {
       "id": "englishpod-dialogue-0005-009",
       "text": "hey man the end of the line is over there yeah no seriously I was here first and you can't cut in line like this says who I do so sue me all right that's it",
       "startSec": 30.84,
-      "endSec": 41.06
+      "endSec": 41.06,
+      "zh": "嘿，伙计，队伍的末尾在那边。是啊，不，说真的，我先来的，你不能这样插队。谁说的？我说的。那你去告我啊。好吧，够了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "插队",
+  "contentZh": "真不敢相信我们花了两个小时才到这里。\n纽约的交通真是让人难以置信。\n是啊，不过放松点，亲爱的，我们到了，我们要去度假了。\n再过几个小时我们就到夏威夷了，你就能在高尔夫球场上了。\n我不知道，看看那条队。\n肯定有一英里长。\n我绝不可能再等两个小时。\n亲爱的，别。\n嘿，伙计，队伍的末尾在那边。是啊，不，说真的，我先来的，你不能这样插队。谁说的？我说的。那你去告我啊。好吧，够了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "9a6efb11297eae0f011c927c1869360a0babf957f13ba5b3c7b25efefff0d800",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

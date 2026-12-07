@@ -14,184 +14,222 @@
       "id": "englishpod-dialogue-0102-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0102-002",
       "text": "Uh, yeah.",
       "startSec": 16.09,
-      "endSec": 17.27
+      "endSec": 17.27,
+      "zh": "呃，是的。"
     },
     {
       "id": "englishpod-dialogue-0102-003",
       "text": "In the lecture you said, there's more evidence in the scientific record supporting global cooling.",
       "startSec": 17.49,
-      "endSec": 22.07
+      "endSec": 22.07,
+      "zh": "您在讲座中说，科学记录中有更多证据支持全球变冷。"
     },
     {
       "id": "englishpod-dialogue-0102-004",
       "text": "Well, yes.",
       "startSec": 22.21,
-      "endSec": 22.75
+      "endSec": 22.75,
+      "zh": "嗯，是的。"
     },
     {
       "id": "englishpod-dialogue-0102-005",
       "text": "Essentially, the historical record supports a theory of climate cycles.",
       "startSec": 23.15,
-      "endSec": 26.95
+      "endSec": 26.95,
+      "zh": "本质上，历史记录支持气候循环理论。"
     },
     {
       "id": "englishpod-dialogue-0102-006",
       "text": "Warming and cooling are cooperating processes in the planetary ecosystem.",
       "startSec": 27.41,
-      "endSec": 30.87
+      "endSec": 30.87,
+      "zh": "变暖和变冷是地球生态系统中相互协作的过程。"
     },
     {
       "id": "englishpod-dialogue-0102-007",
       "text": "If that's true, and the planet is getting cooler, what explains the rapid melting of the polar ice caps and the dramatic rise in the global average temperatures?",
       "startSec": 31.05,
-      "endSec": 38.97
+      "endSec": 38.97,
+      "zh": "如果这是真的，而且地球正在变冷，那怎么解释极地冰盖的迅速融化和全球平均气温的急剧上升？"
     },
     {
       "id": "englishpod-dialogue-0102-008",
       "text": "But...",
       "startSec": 39.31,
-      "endSec": 39.965
+      "endSec": 39.965,
+      "zh": "但是……"
     },
     {
       "id": "englishpod-dialogue-0102-009",
       "text": "Are global temperatures rising?",
       "startSec": 39.965,
-      "endSec": 41.98
+      "endSec": 41.98,
+      "zh": "全球气温在上升吗？"
     },
     {
       "id": "englishpod-dialogue-0102-010",
       "text": "If you look at the data from 1975,",
       "startSec": 42.46,
-      "endSec": 44.18
+      "endSec": 44.18,
+      "zh": "如果你看1975年的数据，"
     },
     {
       "id": "englishpod-dialogue-0102-011",
       "text": "you'll be misled.",
       "startSec": 44.72,
-      "endSec": 46.26
+      "endSec": 46.26,
+      "zh": "你会被误导。"
     },
     {
       "id": "englishpod-dialogue-0102-012",
       "text": "If you were serious, you would look at the record starting in the 1880s, then you would see how dramatically the Earth's temperature has changed.",
       "startSec": 46.64,
-      "endSec": 53.78
+      "endSec": 53.78,
+      "zh": "如果你是认真的，你会从19世纪80年代开始的记录看起，然后你就会看到地球温度发生了多么剧烈的变化。"
     },
     {
       "id": "englishpod-dialogue-0102-013",
       "text": "Young lady, I beg to differ.",
       "startSec": 54.37,
-      "endSec": 56.05
+      "endSec": 56.05,
+      "zh": "年轻女士，我不敢苟同。"
     },
     {
       "id": "englishpod-dialogue-0102-014",
       "text": "Look, the point of the lecture was to emphasize that there is evidence for both sides.",
       "startSec": 56.09,
-      "endSec": 60.31
+      "endSec": 60.31,
+      "zh": "听着，讲座的重点是强调双方都有证据。"
     },
     {
       "id": "englishpod-dialogue-0102-015",
       "text": "And I'm putting forth the argument that there's greater evidence in support of the global cooling hypothesis.",
       "startSec": 60.47,
-      "endSec": 65.19
+      "endSec": 65.19,
+      "zh": "而我提出的是，有更多证据支持全球变冷假说。"
     },
     {
       "id": "englishpod-dialogue-0102-016",
       "text": "Look, it's an indisputable fact.",
       "startSec": 65.47,
-      "endSec": 67.71
+      "endSec": 67.71,
+      "zh": "听着，这是无可争辩的事实。"
     },
     {
       "id": "englishpod-dialogue-0102-017",
       "text": "that the public is being manipulated and scared into believing that there's some kind of climate crisis.",
       "startSec": 67.98,
-      "endSec": 73.54
+      "endSec": 73.54,
+      "zh": "公众正被操纵和恐吓，让他们相信存在某种气候危机。"
     },
     {
       "id": "englishpod-dialogue-0102-018",
       "text": "This scaremongering is done quite simply for political reasons.",
       "startSec": 73.96,
-      "endSec": 77.26
+      "endSec": 77.26,
+      "zh": "这种危言耸听完全是出于政治原因。"
     },
     {
       "id": "englishpod-dialogue-0102-019",
       "text": "But even without the uncomfortable reality that greenhouse gases like carbon dioxide contribute to global warming, isn't the topic appropriate for politicians to discuss?",
       "startSec": 77.54,
-      "endSec": 85.78
+      "endSec": 85.78,
+      "zh": "但即使抛开二氧化碳等温室气体导致全球变暖这一令人不安的现实，这个话题难道不适合政治家讨论吗？"
     },
     {
       "id": "englishpod-dialogue-0102-020",
       "text": "Not if they want to use your tax dollars and mine to fund completely unnecessary initiatives.",
       "startSec": 86.26,
-      "endSec": 91.74
+      "endSec": 91.74,
+      "zh": "如果他们想用你我的税款来资助完全不必要的计划，那就不适合。"
     },
     {
       "id": "englishpod-dialogue-0102-021",
       "text": "Yeah, like conservation, protecting endangered species, and investing in renewable energy.",
       "startSec": 91.84,
-      "endSec": 96.92
+      "endSec": 96.92,
+      "zh": "是啊，比如保护环境、保护濒危物种、投资可再生能源。"
     },
     {
       "id": "englishpod-dialogue-0102-022",
       "text": "At the very least, you have to concede that this debate has the potential to end our dependence on foreign oil.",
       "startSec": 97.2,
-      "endSec": 102.66
+      "endSec": 102.66,
+      "zh": "至少你得承认，这场辩论有可能结束我们对外国石油的依赖。"
     },
     {
       "id": "englishpod-dialogue-0102-023",
       "text": "Buying oil supports autocratic countries that use these revenues to devastating ends.",
       "startSec": 102.86,
-      "endSec": 107.9
+      "endSec": 107.9,
+      "zh": "购买石油支持了那些用这些收入达到毁灭性目的的专制国家。"
     },
     {
       "id": "englishpod-dialogue-0102-024",
       "text": "I've never been so disrespected in all of my days.",
       "startSec": 108.24,
-      "endSec": 111.82
+      "endSec": 111.82,
+      "zh": "我这辈子从没受过这样的不尊重。"
     },
     {
       "id": "englishpod-dialogue-0102-025",
       "text": "I'm a professor, a scientist, and a researcher of high regard.",
       "startSec": 112.22,
-      "endSec": 115.68
+      "endSec": 115.68,
+      "zh": "我是一位教授、科学家，也是一位备受尊敬的研究员。"
     },
     {
       "id": "englishpod-dialogue-0102-026",
       "text": "Yeah, and a duplicitous one at that.",
       "startSec": 115.88,
-      "endSec": 118.04
+      "endSec": 118.04,
+      "zh": "是啊，而且还是个两面派。"
     },
     {
       "id": "englishpod-dialogue-0102-027",
       "text": "Everyone knows you're in the pocket of the oil lobby.",
       "startSec": 118.38,
-      "endSec": 120.92
+      "endSec": 120.92,
+      "zh": "大家都知道你被石油游说团体收买了。"
     },
     {
       "id": "englishpod-dialogue-0102-028",
       "text": "Why should we trust your so-called findings more than tobacco institute studies, which say smoking doesn't harm health?",
       "startSec": 121.22,
-      "endSec": 127.44
+      "endSec": 127.44,
+      "zh": "我们为什么要相信你所谓的研究结果，而不是那些说吸烟无害健康的烟草研究所的研究呢？"
     },
     {
       "id": "englishpod-dialogue-0102-029",
       "text": "You're full of it.",
       "startSec": 127.6,
-      "endSec": 128.5
+      "endSec": 128.5,
+      "zh": "你满口胡言。"
     },
     {
       "id": "englishpod-dialogue-0102-030",
       "text": "Some people just cannot handle civil debate.",
       "startSec": 129.1,
-      "endSec": 131.28
+      "endSec": 131.28,
+      "zh": "有些人就是无法进行文明的辩论。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "全球变暖",
+  "contentZh": "EnglishPod.com。\n呃，是的。\n您在讲座中说，科学记录中有更多证据支持全球变冷。\n嗯，是的。\n本质上，历史记录支持气候循环理论。\n变暖和变冷是地球生态系统中相互协作的过程。\n如果这是真的，而且地球正在变冷，那怎么解释极地冰盖的迅速融化和全球平均气温的急剧上升？\n但是……\n全球气温在上升吗？\n如果你看1975年的数据，\n你会被误导。\n如果你是认真的，你会从19世纪80年代开始的记录看起，然后你就会看到地球温度发生了多么剧烈的变化。\n年轻女士，我不敢苟同。\n听着，讲座的重点是强调双方都有证据。\n而我提出的是，有更多证据支持全球变冷假说。\n听着，这是无可争辩的事实。\n公众正被操纵和恐吓，让他们相信存在某种气候危机。\n这种危言耸听完全是出于政治原因。\n但即使抛开二氧化碳等温室气体导致全球变暖这一令人不安的现实，这个话题难道不适合政治家讨论吗？\n如果他们想用你我的税款来资助完全不必要的计划，那就不适合。\n是啊，比如保护环境、保护濒危物种、投资可再生能源。\n至少你得承认，这场辩论有可能结束我们对外国石油的依赖。\n购买石油支持了那些用这些收入达到毁灭性目的的专制国家。\n我这辈子从没受过这样的不尊重。\n我是一位教授、科学家，也是一位备受尊敬的研究员。\n是啊，而且还是个两面派。\n大家都知道你被石油游说团体收买了。\n我们为什么要相信你所谓的研究结果，而不是那些说吸烟无害健康的烟草研究所的研究呢？\n你满口胡言。\n有些人就是无法进行文明的辩论。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "7c0616f1b02909a81ee5ab0164b8bdaa26378eeed4ac1849069bbc297f9818ca",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

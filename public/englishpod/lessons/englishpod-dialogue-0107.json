@@ -14,244 +14,292 @@
       "id": "englishpod-dialogue-0107-001",
       "text": "EnglishPod.com",
       "startSec": 1.68,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0107-002",
       "text": "Excuse me, waiter.",
       "startSec": 6.6,
-      "endSec": 7.52
+      "endSec": 7.52,
+      "zh": "服务员，打扰一下。"
     },
     {
       "id": "englishpod-dialogue-0107-003",
       "text": "Yes, sir?",
       "startSec": 8.42,
-      "endSec": 8.92
+      "endSec": 8.92,
+      "zh": "先生，什么事？"
     },
     {
       "id": "englishpod-dialogue-0107-004",
       "text": "What can I do for you?",
       "startSec": 9.04,
-      "endSec": 9.9
+      "endSec": 9.9,
+      "zh": "我能为您做什么？"
     },
     {
       "id": "englishpod-dialogue-0107-005",
       "text": "I've been sitting here for the past twenty minutes and no one has offered me a glass of water, brought any bread to the table, and our appetizer haven't been served yet.",
       "startSec": 10.2,
-      "endSec": 16.78
+      "endSec": 16.78,
+      "zh": "我已经在这里坐了二十分钟了，没有人给我倒杯水，也没有人送面包来，我们的开胃菜也还没上。"
     },
     {
       "id": "englishpod-dialogue-0107-006",
       "text": "You know, in this kind of establishment, I'd expect much better service.",
       "startSec": 16.96,
-      "endSec": 20.08
+      "endSec": 20.08,
+      "zh": "你知道，在这种档次的餐厅，我期望的服务应该好得多。"
     },
     {
       "id": "englishpod-dialogue-0107-007",
       "text": "I'm sorry, sir.",
       "startSec": 20.16,
-      "endSec": 21.12
+      "endSec": 21.12,
+      "zh": "对不起，先生。"
     },
     {
       "id": "englishpod-dialogue-0107-008",
       "text": "I'll check on your order right away.",
       "startSec": 21.22,
-      "endSec": 22.58
+      "endSec": 22.58,
+      "zh": "我马上帮您看看您的菜。"
     },
     {
       "id": "englishpod-dialogue-0107-009",
       "text": "Relax, honey.",
       "startSec": 23.1,
-      "endSec": 24.02
+      "endSec": 24.02,
+      "zh": "亲爱的，放松点。"
     },
     {
       "id": "englishpod-dialogue-0107-010",
       "text": "The place is busy tonight, and I've heard the food is amazing, anyway.",
       "startSec": 24.56,
-      "endSec": 28.32
+      "endSec": 28.32,
+      "zh": "今晚这里很忙，而且我听说这里的食物很棒。"
     },
     {
       "id": "englishpod-dialogue-0107-011",
       "text": "Here you are, sir.",
       "startSec": 28.58,
-      "endSec": 29.3
+      "endSec": 29.3,
+      "zh": "先生，您的菜来了。"
     },
     {
       "id": "englishpod-dialogue-0107-012",
       "text": "The Fog Waw for the lady and a mushroom soup for you.",
       "startSec": 29.3,
-      "endSec": 31.82
+      "endSec": 31.82,
+      "zh": "女士的雾哇和您的蘑菇汤。"
     },
     {
       "id": "englishpod-dialogue-0107-013",
       "text": "Waiter!",
       "startSec": 34.94,
-      "endSec": 35.46
+      "endSec": 35.46,
+      "zh": "服务员！"
     },
     {
       "id": "englishpod-dialogue-0107-014",
       "text": "I heard a cream of mushroom soup with asparagus.",
       "startSec": 36.4,
-      "endSec": 38.54
+      "endSec": 38.54,
+      "zh": "我点的是芦笋奶油蘑菇汤。"
     },
     {
       "id": "englishpod-dialogue-0107-015",
       "text": "This soup is obviously too runny and it's over seasoned.",
       "startSec": 38.76,
-      "endSec": 41.16
+      "endSec": 41.16,
+      "zh": "这汤明显太稀了，而且调味太重。"
     },
     {
       "id": "englishpod-dialogue-0107-016",
       "text": "It's completely inedible.",
       "startSec": 41.54,
-      "endSec": 42.82
+      "endSec": 42.82,
+      "zh": "完全没法吃。"
     },
     {
       "id": "englishpod-dialogue-0107-017",
       "text": "Okay, I do apologize for that.",
       "startSec": 43.12,
-      "endSec": 44.86
+      "endSec": 44.86,
+      "zh": "好的，我为此道歉。"
     },
     {
       "id": "englishpod-dialogue-0107-018",
       "text": "Can I bring you another soup or would you like to order something else?",
       "startSec": 44.9,
-      "endSec": 47.24
+      "endSec": 47.24,
+      "zh": "我可以给您换一份汤，或者您想点别的吗？"
     },
     {
       "id": "englishpod-dialogue-0107-019",
       "text": "Take this foie gras back as well.",
       "startSec": 47.3,
-      "endSec": 48.8
+      "endSec": 48.8,
+      "zh": "把这个鹅肝也拿回去。"
     },
     {
       "id": "englishpod-dialogue-0107-020",
       "text": "It's rubbery and completely overcooked.",
       "startSec": 48.86,
-      "endSec": 50.66
+      "endSec": 50.66,
+      "zh": "它像橡胶一样，完全煮过头了。"
     },
     {
       "id": "englishpod-dialogue-0107-021",
       "text": "And look at the portion size!",
       "startSec": 50.98,
-      "endSec": 52.14
+      "endSec": 52.14,
+      "zh": "看看这个分量！"
     },
     {
       "id": "englishpod-dialogue-0107-022",
       "text": "How can you charge $25 for a sliver of duck liver?",
       "startSec": 52.34,
-      "endSec": 54.94
+      "endSec": 54.94,
+      "zh": "你们怎么敢对这么一小片鸭肝收25美元？"
     },
     {
       "id": "englishpod-dialogue-0107-023",
       "text": "Right away, sir.",
       "startSec": 55.28,
-      "endSec": 56.58
+      "endSec": 56.58,
+      "zh": "马上，先生。"
     },
     {
       "id": "englishpod-dialogue-0107-024",
       "text": "Honey, come on, the foie gras was fine.",
       "startSec": 57.22,
-      "endSec": 59.84
+      "endSec": 59.84,
+      "zh": "亲爱的，别这样，鹅肝挺好的。"
     },
     {
       "id": "englishpod-dialogue-0107-025",
       "text": "Why are you making such a big deal?",
       "startSec": 60.04,
-      "endSec": 61.58
+      "endSec": 61.58,
+      "zh": "你为什么这么大惊小怪？"
     },
     {
       "id": "englishpod-dialogue-0107-026",
       "text": "Are you trying to get our meal comped again?",
       "startSec": 61.96,
-      "endSec": 64.42
+      "endSec": 64.42,
+      "zh": "你又在想办法让我们这顿饭免单吗？"
     },
     {
       "id": "englishpod-dialogue-0107-027",
       "text": "What do you mean?",
       "startSec": 64.88,
-      "endSec": 65.72
+      "endSec": 65.72,
+      "zh": "你什么意思？"
     },
     {
       "id": "englishpod-dialogue-0107-028",
       "text": "We are paying for this, and I'm shelling out my hard-earned bucks!",
       "startSec": 65.82,
-      "endSec": 68.52
+      "endSec": 68.52,
+      "zh": "我们是要付钱的，我花的是自己辛苦挣来的钱！"
     },
     {
       "id": "englishpod-dialogue-0107-029",
       "text": "I expect value for money!",
       "startSec": 68.92,
-      "endSec": 70.52
+      "endSec": 70.52,
+      "zh": "我期望物有所值！"
     },
     {
       "id": "englishpod-dialogue-0107-030",
       "text": "Here you are, sir.",
       "startSec": 71.18,
-      "endSec": 71.96
+      "endSec": 71.96,
+      "zh": "先生，给您。"
     },
     {
       "id": "englishpod-dialogue-0107-031",
       "text": "I hope it is all right now.",
       "startSec": 72.44,
-      "endSec": 73.68
+      "endSec": 73.68,
+      "zh": "希望现在没问题了。"
     },
     {
       "id": "englishpod-dialogue-0107-032",
       "text": "The chef has prepared it, especially for you.",
       "startSec": 73.86,
-      "endSec": 75.58
+      "endSec": 75.58,
+      "zh": "厨师特意为您准备的。"
     },
     {
       "id": "englishpod-dialogue-0107-033",
       "text": "Yes, fine.",
       "startSec": 75.62,
-      "endSec": 76.3
+      "endSec": 76.3,
+      "zh": "好的，行。"
     },
     {
       "id": "englishpod-dialogue-0107-034",
       "text": "Honey, are you all right?",
       "startSec": 82.04,
-      "endSec": 83.98
+      "endSec": 83.98,
+      "zh": "亲爱的，你没事吧？"
     },
     {
       "id": "englishpod-dialogue-0107-035",
       "text": "All right?",
       "startSec": 83.98,
-      "endSec": 84.18
+      "endSec": 84.18,
+      "zh": "没事？"
     },
     {
       "id": "englishpod-dialogue-0107-036",
       "text": "Oh.",
       "startSec": 84.76,
-      "endSec": 85.28
+      "endSec": 85.28,
+      "zh": "哦。"
     },
     {
       "id": "englishpod-dialogue-0107-037",
       "text": "Ugh.",
       "startSec": 85.68,
-      "endSec": 86.3
+      "endSec": 86.3,
+      "zh": "呃。"
     },
     {
       "id": "englishpod-dialogue-0107-038",
       "text": "Oh.",
       "startSec": 87.02,
-      "endSec": 87.7
+      "endSec": 87.7,
+      "zh": "哦。"
     },
     {
       "id": "englishpod-dialogue-0107-039",
       "text": "Ugh.",
       "startSec": 90.7,
-      "endSec": 91.12
+      "endSec": 91.12,
+      "zh": "呃。"
     },
     {
       "id": "englishpod-dialogue-0107-040",
       "text": "Ugh.",
       "startSec": 94.18,
-      "endSec": 95.08
+      "endSec": 95.08,
+      "zh": "呃。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "在餐厅抱怨",
+  "contentZh": "EnglishPod.com\n服务员，打扰一下。\n先生，什么事？\n我能为您做什么？\n我已经在这里坐了二十分钟了，没有人给我倒杯水，也没有人送面包来，我们的开胃菜也还没上。\n你知道，在这种档次的餐厅，我期望的服务应该好得多。\n对不起，先生。\n我马上帮您看看您的菜。\n亲爱的，放松点。\n今晚这里很忙，而且我听说这里的食物很棒。\n先生，您的菜来了。\n女士的雾哇和您的蘑菇汤。\n服务员！\n我点的是芦笋奶油蘑菇汤。\n这汤明显太稀了，而且调味太重。\n完全没法吃。\n好的，我为此道歉。\n我可以给您换一份汤，或者您想点别的吗？\n把这个鹅肝也拿回去。\n它像橡胶一样，完全煮过头了。\n看看这个分量！\n你们怎么敢对这么一小片鸭肝收25美元？\n马上，先生。\n亲爱的，别这样，鹅肝挺好的。\n你为什么这么大惊小怪？\n你又在想办法让我们这顿饭免单吗？\n你什么意思？\n我们是要付钱的，我花的是自己辛苦挣来的钱！\n我期望物有所值！\n先生，给您。\n希望现在没问题了。\n厨师特意为您准备的。\n好的，行。\n亲爱的，你没事吧？\n没事？\n哦。\n呃。\n哦。\n呃。\n呃。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "2c4827943713fdf40832d2750c3a5603acc7612f9a09c1b4027af8b74d57e827",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

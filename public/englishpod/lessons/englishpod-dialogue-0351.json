@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0351-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0351-002",
       "text": "Hello Mrs. Parker, how have you been?",
       "startSec": 6.61,
-      "endSec": 8.69
+      "endSec": 8.69,
+      "zh": "你好，帕克太太，最近怎么样？"
     },
     {
       "id": "englishpod-dialogue-0351-003",
       "text": "Hello Dr. Peters.",
       "startSec": 8.79,
-      "endSec": 9.73
+      "endSec": 9.73,
+      "zh": "你好，彼得斯医生。"
     },
     {
       "id": "englishpod-dialogue-0351-004",
       "text": "Just fine, thank you.",
       "startSec": 10.23,
-      "endSec": 11.41
+      "endSec": 11.41,
+      "zh": "挺好的，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0351-005",
       "text": "Ricky and I are here for his vaccines.",
       "startSec": 11.75,
-      "endSec": 13.43
+      "endSec": 13.43,
+      "zh": "我和里基来给他打疫苗。"
     },
     {
       "id": "englishpod-dialogue-0351-006",
       "text": "Very well.",
       "startSec": 13.87,
-      "endSec": 14.53
+      "endSec": 14.53,
+      "zh": "很好。"
     },
     {
       "id": "englishpod-dialogue-0351-007",
       "text": "Let's see.",
       "startSec": 14.73,
-      "endSec": 15.27
+      "endSec": 15.27,
+      "zh": "让我看看。"
     },
     {
       "id": "englishpod-dialogue-0351-008",
       "text": "According to his vaccination record, Ricky has received his polio, tetanus, and hepatitis B shots.",
       "startSec": 15.37,
-      "endSec": 21.71
+      "endSec": 21.71,
+      "zh": "根据他的疫苗接种记录，里基已经接种了脊髓灰质炎、破伤风和乙肝疫苗。"
     },
     {
       "id": "englishpod-dialogue-0351-009",
       "text": "He is 14 months old, so he is due for hepatitis A, chicken pox, and measles shots.",
       "startSec": 22.23,
-      "endSec": 27.65
+      "endSec": 27.65,
+      "zh": "他现在14个月大，该接种甲肝、水痘和麻疹疫苗了。"
     },
     {
       "id": "englishpod-dialogue-0351-010",
       "text": "What about rubella and mumps?",
       "startSec": 27.97,
-      "endSec": 29.95
+      "endSec": 29.95,
+      "zh": "那风疹和腮腺炎呢？"
     },
     {
       "id": "englishpod-dialogue-0351-011",
       "text": "Well, I can only give him these for now and after a couple of weeks I can administer the rest.",
       "startSec": 30.19,
-      "endSec": 35.85
+      "endSec": 35.85,
+      "zh": "嗯，我现在只能给他打这些，过几周再打剩下的。"
     },
     {
       "id": "englishpod-dialogue-0351-012",
       "text": "Okay, great.",
       "startSec": 36.01,
-      "endSec": 36.83
+      "endSec": 36.83,
+      "zh": "好的，太好了。"
     },
     {
       "id": "englishpod-dialogue-0351-013",
       "text": "Doctor, I think I also may need a tetanus booster.",
       "startSec": 37.45,
-      "endSec": 40.49
+      "endSec": 40.49,
+      "zh": "医生，我想我可能也需要打一针破伤风加强针。"
     },
     {
       "id": "englishpod-dialogue-0351-014",
       "text": "Last time I got it was maybe 15 years ago.",
       "startSec": 40.99,
-      "endSec": 43.59
+      "endSec": 43.59,
+      "zh": "我上次打大概是15年前了。"
     },
     {
       "id": "englishpod-dialogue-0351-015",
       "text": "We'll check our records and I'll have the nurse administer the booster as well.",
       "startSec": 43.99,
-      "endSec": 47.65
+      "endSec": 47.65,
+      "zh": "我们会查一下记录，然后让护士也给您打加强针。"
     },
     {
       "id": "englishpod-dialogue-0351-016",
       "text": "Now please hold Ricky's arm tight.",
       "startSec": 48.09,
-      "endSec": 49.93
+      "endSec": 49.93,
+      "zh": "现在请抱紧里基的胳膊。"
     },
     {
       "id": "englishpod-dialogue-0351-017",
       "text": "This may sting a little.",
       "startSec": 50.09,
-      "endSec": 51.35
+      "endSec": 51.35,
+      "zh": "可能会有点刺痛。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "疫苗接种",
+  "contentZh": "EnglishPod.com。\n你好，帕克太太，最近怎么样？\n你好，彼得斯医生。\n挺好的，谢谢。\n我和里基来给他打疫苗。\n很好。\n让我看看。\n根据他的疫苗接种记录，里基已经接种了脊髓灰质炎、破伤风和乙肝疫苗。\n他现在14个月大，该接种甲肝、水痘和麻疹疫苗了。\n那风疹和腮腺炎呢？\n嗯，我现在只能给他打这些，过几周再打剩下的。\n好的，太好了。\n医生，我想我可能也需要打一针破伤风加强针。\n我上次打大概是15年前了。\n我们会查一下记录，然后让护士也给您打加强针。\n现在请抱紧里基的胳膊。\n可能会有点刺痛。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "148412535d6e13c72fa74e133743da537ea49447ff66d0a5f19e88f83132cea9",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

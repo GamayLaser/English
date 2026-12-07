@@ -14,184 +14,222 @@
       "id": "englishpod-dialogue-0122-001",
       "text": "EnglishPod.com Excuse",
       "startSec": 1.54,
-      "endSec": 3.92
+      "endSec": 3.92,
+      "zh": "EnglishPod.com 打扰一下，先生。"
     },
     {
       "id": "englishpod-dialogue-0122-002",
       "text": "me, sir.",
       "startSec": 8.11,
-      "endSec": 8.83
+      "endSec": 8.83,
+      "zh": "这是快速结账通道，只限购买15件或更少商品的顾客。"
     },
     {
       "id": "englishpod-dialogue-0122-003",
       "text": "This is the express checkout lane for people that have 15 items or fewer.",
       "startSec": 9.41,
-      "endSec": 13.37
+      "endSec": 13.37,
+      "zh": "看起来您这里不止15件商品。"
     },
     {
       "id": "englishpod-dialogue-0122-004",
       "text": "It looks like you have more than 15 items there.",
       "startSec": 13.93,
-      "endSec": 16.61
+      "endSec": 16.61,
+      "zh": "哦，拜托。"
     },
     {
       "id": "englishpod-dialogue-0122-005",
       "text": "Oh, come on.",
       "startSec": 16.69,
-      "endSec": 17.59
+      "endSec": 17.59,
+      "zh": "我就16件。"
     },
     {
       "id": "englishpod-dialogue-0122-006",
       "text": "I have 16 items.",
       "startSec": 17.81,
-      "endSec": 18.99
+      "endSec": 18.99,
+      "zh": "通融一下，行吗？"
     },
     {
       "id": "englishpod-dialogue-0122-007",
       "text": "Cut me some slack, will ya?",
       "startSec": 19.17,
-      "endSec": 20.63
+      "endSec": 20.63,
+      "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0122-008",
       "text": "Fine.",
       "startSec": 20.95,
-      "endSec": 21.47
+      "endSec": 21.47,
+      "zh": "请把商品放在传送带上，然后把购物车推过去。"
     },
     {
       "id": "englishpod-dialogue-0122-009",
       "text": "Please place your items on the belt and push your shopping cart through.",
       "startSec": 21.87,
-      "endSec": 24.81
+      "endSec": 24.81,
+      "zh": "您要纸袋还是塑料袋？"
     },
     {
       "id": "englishpod-dialogue-0122-010",
       "text": "Do you prefer paper or plastic?",
       "startSec": 33.22,
-      "endSec": 35.54
+      "endSec": 35.54,
+      "zh": "塑料袋。"
     },
     {
       "id": "englishpod-dialogue-0122-011",
       "text": "Plastic.",
       "startSec": 35.96,
-      "endSec": 36.58
+      "endSec": 36.58,
+      "zh": "我还有几张优惠券。"
     },
     {
       "id": "englishpod-dialogue-0122-012",
       "text": "I also have a couple of coupons.",
       "startSec": 36.78,
-      "endSec": 38.34
+      "endSec": 38.34,
+      "zh": "没问题。"
     },
     {
       "id": "englishpod-dialogue-0122-013",
       "text": "No problem.",
       "startSec": 38.88,
-      "endSec": 39.86
+      "endSec": 39.86,
+      "zh": "我来收。"
     },
     {
       "id": "englishpod-dialogue-0122-014",
       "text": "I'll take those.",
       "startSec": 39.86,
-      "endSec": 40.46
+      "endSec": 40.46,
+      "zh": "先生。"
     },
     {
       "id": "englishpod-dialogue-0122-015",
       "text": "Sir.",
       "startSec": 46.1,
-      "endSec": 46.62
+      "endSec": 46.62,
+      "zh": "这些优惠券昨天就过期了。"
     },
     {
       "id": "englishpod-dialogue-0122-016",
       "text": "These coupons expired yesterday.",
       "startSec": 46.8,
-      "endSec": 48.6
+      "endSec": 48.6,
+      "zh": "该死！"
     },
     {
       "id": "englishpod-dialogue-0122-017",
       "text": "Darn!",
       "startSec": 49.06,
-      "endSec": 49.54
+      "endSec": 49.54,
+      "zh": "算了，看来今天真不走运。"
     },
     {
       "id": "englishpod-dialogue-0122-018",
       "text": "Oh well, I guess it's just not my day.",
       "startSec": 50.16,
-      "endSec": 52.3
+      "endSec": 52.3,
+      "zh": "还是谢谢了。"
     },
     {
       "id": "englishpod-dialogue-0122-019",
       "text": "Thanks anyway.",
       "startSec": 52.74,
-      "endSec": 53.24
+      "endSec": 53.24,
+      "zh": "您有会员卡吗，还是付现金？"
     },
     {
       "id": "englishpod-dialogue-0122-020",
       "text": "Do you have a club card or will it be cash?",
       "startSec": 53.46,
-      "endSec": 55.86
+      "endSec": 55.86,
+      "zh": "有，我有会员卡。"
     },
     {
       "id": "englishpod-dialogue-0122-021",
       "text": "Yeah, I got a club card.",
       "startSec": 56.28,
-      "endSec": 57.4
+      "endSec": 57.4,
+      "zh": "给你。"
     },
     {
       "id": "englishpod-dialogue-0122-022",
       "text": "Here you go.",
       "startSec": 57.66,
-      "endSec": 58.16
+      "endSec": 58.16,
+      "zh": "用借记卡还是信用卡？"
     },
     {
       "id": "englishpod-dialogue-0122-023",
       "text": "Will this be debit or credit?",
       "startSec": 58.66,
-      "endSec": 60.18
+      "endSec": 60.18,
+      "zh": "借记卡，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0122-024",
       "text": "Debit, please.",
       "startSec": 60.46,
-      "endSec": 61.34
+      "endSec": 61.34,
+      "zh": "另外，我能取点现金吗？"
     },
     {
       "id": "englishpod-dialogue-0122-025",
       "text": "Also, can I get cash back?",
       "startSec": 61.98,
-      "endSec": 63.54
+      "endSec": 63.54,
+      "zh": "取50美元就行。"
     },
     {
       "id": "englishpod-dialogue-0122-026",
       "text": "$50 would be great.",
       "startSec": 63.84,
-      "endSec": 65.0
+      "endSec": 65.0,
+      "zh": "好的，没问题。"
     },
     {
       "id": "englishpod-dialogue-0122-027",
       "text": "Yeah, sure.",
       "startSec": 65.28,
-      "endSec": 65.94
+      "endSec": 65.94,
+      "zh": "您一共消费78.33美元。"
     },
     {
       "id": "englishpod-dialogue-0122-028",
       "text": "Your total is $78.33.",
       "startSec": 68.55,
-      "endSec": 70.99
+      "endSec": 70.99,
+      "zh": "这是您的收据。"
     },
     {
       "id": "englishpod-dialogue-0122-029",
       "text": "Here's your receipt.",
       "startSec": 71.31,
-      "endSec": 72.17
+      "endSec": 72.17,
+      "zh": "祝您愉快。"
     },
     {
       "id": "englishpod-dialogue-0122-030",
       "text": "Have a nice day.",
       "startSec": 72.17,
-      "endSec": 72.93
+      "endSec": 72.93,
+      "zh": "祝您愉快。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "超市收银员",
+  "contentZh": "EnglishPod.com 打扰一下，先生。\n这是快速结账通道，只限购买15件或更少商品的顾客。\n看起来您这里不止15件商品。\n哦，拜托。\n我就16件。\n通融一下，行吗？\n好吧。\n请把商品放在传送带上，然后把购物车推过去。\n您要纸袋还是塑料袋？\n塑料袋。\n我还有几张优惠券。\n没问题。\n我来收。\n先生。\n这些优惠券昨天就过期了。\n该死！\n算了，看来今天真不走运。\n还是谢谢了。\n您有会员卡吗，还是付现金？\n有，我有会员卡。\n给你。\n用借记卡还是信用卡？\n借记卡，谢谢。\n另外，我能取点现金吗？\n取50美元就行。\n好的，没问题。\n您一共消费78.33美元。\n这是您的收据。\n祝您愉快。\n祝您愉快。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "4c1be05f69b3f4bd3fb89813cb9a7a37094c20006b7986cb6f9705e11d39ca21",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

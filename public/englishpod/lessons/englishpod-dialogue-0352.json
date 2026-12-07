@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0352-001",
       "text": "Have you seen this news article?",
       "startSec": 7.71,
-      "endSec": 9.57
+      "endSec": 9.57,
+      "zh": "你看过这篇新闻吗？"
     },
     {
       "id": "englishpod-dialogue-0352-002",
       "text": "Apparently an organization has made a list to name the new seven wonders of the world and people could vote for them online.",
       "startSec": 10.27,
-      "endSec": 16.83
+      "endSec": 16.83,
+      "zh": "显然有个组织列了一份名单，要评选新的世界七大奇迹，人们可以在网上投票。"
     },
     {
       "id": "englishpod-dialogue-0352-003",
       "text": "Wow, that's really interesting.",
       "startSec": 17.15,
-      "endSec": 18.67
+      "endSec": 18.67,
+      "zh": "哇，真有意思。"
     },
     {
       "id": "englishpod-dialogue-0352-004",
       "text": "So who won?",
       "startSec": 18.85,
-      "endSec": 20.27
+      "endSec": 20.27,
+      "zh": "那谁赢了？"
     },
     {
       "id": "englishpod-dialogue-0352-005",
       "text": "Well, the Great Wall of China,",
       "startSec": 20.59,
-      "endSec": 22.39
+      "endSec": 22.39,
+      "zh": "嗯，中国的长城，"
     },
     {
       "id": "englishpod-dialogue-0352-006",
       "text": "the Taj Mahal in India.",
       "startSec": 22.97,
-      "endSec": 24.39
+      "endSec": 24.39,
+      "zh": "印度的泰姬陵。"
     },
     {
       "id": "englishpod-dialogue-0352-007",
       "text": "I've been there.",
       "startSec": 24.43,
-      "endSec": 25.11
+      "endSec": 25.11,
+      "zh": "我去过那里。"
     },
     {
       "id": "englishpod-dialogue-0352-008",
       "text": "It really is an amazing work of architecture and art.",
       "startSec": 25.49,
-      "endSec": 28.21
+      "endSec": 28.21,
+      "zh": "它真是一项了不起的建筑与艺术杰作。"
     },
     {
       "id": "englishpod-dialogue-0352-009",
       "text": "The entire complex is made of white marble and in the interior of the tomb the walls are covered with gems and emeralds.",
       "startSec": 28.51,
-      "endSec": 35.33
+      "endSec": 35.33,
+      "zh": "整个建筑群都是用白色大理石建成的，墓室内部的墙上镶满了宝石和祖母绿。"
     },
     {
       "id": "englishpod-dialogue-0352-010",
       "text": "Cool.",
       "startSec": 35.47,
-      "endSec": 36.03
+      "endSec": 36.03,
+      "zh": "酷。"
     },
     {
       "id": "englishpod-dialogue-0352-011",
       "text": "Also amongst the winners is Petra in Jordan, Machu Picchu in Peru, and the pyramid in Chichen Itza in Mexico.",
       "startSec": 36.65,
-      "endSec": 43.93
+      "endSec": 43.93,
+      "zh": "入选的还有约旦的佩特拉、秘鲁的马丘比丘，以及墨西哥奇琴伊察的金字塔。"
     },
     {
       "id": "englishpod-dialogue-0352-012",
       "text": "Wait a minute.",
       "startSec": 44.43,
-      "endSec": 44.97
+      "endSec": 44.97,
+      "zh": "等一下。"
     },
     {
       "id": "englishpod-dialogue-0352-013",
       "text": "It also says that the Christ Redeemer statue in Brazil and the Colosseum in Rome are winners.",
       "startSec": 45.23,
-      "endSec": 50.53
+      "endSec": 50.53,
+      "zh": "上面还说巴西的基督救世主雕像和罗马的斗兽场也入选了。"
     },
     {
       "id": "englishpod-dialogue-0352-014",
       "text": "I would love to go to Italy and see the Colosseum.",
       "startSec": 51.13,
-      "endSec": 53.77
+      "endSec": 53.77,
+      "zh": "我很想去意大利看看斗兽场。"
     },
     {
       "id": "englishpod-dialogue-0352-015",
       "text": "Stay in the middle like a gladiator.",
       "startSec": 53.89,
-      "endSec": 55.71
+      "endSec": 55.71,
+      "zh": "像角斗士一样站在场地中央。"
     },
     {
       "id": "englishpod-dialogue-0352-016",
       "text": "Well, let's see if we can find some cheap airfare and we can go towards the end of the year.",
       "startSec": 56.13,
-      "endSec": 60.25
+      "endSec": 60.25,
+      "zh": "那我们看看能不能找到便宜的机票，年底的时候去一趟。"
     },
     {
       "id": "englishpod-dialogue-0352-017",
       "text": "Good idea.",
       "startSec": 60.41,
-      "endSec": 61.07
+      "endSec": 61.07,
+      "zh": "好主意。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "世界新七大奇迹",
+  "contentZh": "你看过这篇新闻吗？\n显然有个组织列了一份名单，要评选新的世界七大奇迹，人们可以在网上投票。\n哇，真有意思。\n那谁赢了？\n嗯，中国的长城，\n印度的泰姬陵。\n我去过那里。\n它真是一项了不起的建筑与艺术杰作。\n整个建筑群都是用白色大理石建成的，墓室内部的墙上镶满了宝石和祖母绿。\n酷。\n入选的还有约旦的佩特拉、秘鲁的马丘比丘，以及墨西哥奇琴伊察的金字塔。\n等一下。\n上面还说巴西的基督救世主雕像和罗马的斗兽场也入选了。\n我很想去意大利看看斗兽场。\n像角斗士一样站在场地中央。\n那我们看看能不能找到便宜的机票，年底的时候去一趟。\n好主意。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "a9fcc98bf7964c5b5292f43fa1aba3e29134000253730b563ae0fcfa8f737457",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

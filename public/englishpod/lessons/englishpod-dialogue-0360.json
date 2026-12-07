@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0360-001",
       "text": "EnglishPod.com.",
       "startSec": 1.56,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0360-002",
       "text": "Have you read all these crazy things that are going on around the world?",
       "startSec": 7.01,
-      "endSec": 9.89
+      "endSec": 9.89,
+      "zh": "你看到世界上正在发生的这些疯狂的事了吗？"
     },
     {
       "id": "englishpod-dialogue-0360-003",
       "text": "What do you mean?",
       "startSec": 10.17,
-      "endSec": 10.89
+      "endSec": 10.89,
+      "zh": "你指什么？"
     },
     {
       "id": "englishpod-dialogue-0360-004",
       "text": "I was reading about how some people get tricked or drugged in their hotel rooms and have their organs removed.",
       "startSec": 11.27,
-      "endSec": 15.83
+      "endSec": 15.83,
+      "zh": "我读到有人在酒店房间里被欺骗或下药，然后器官被摘除。"
     },
     {
       "id": "englishpod-dialogue-0360-005",
       "text": "Then they're sold on the black market.",
       "startSec": 16.21,
-      "endSec": 17.81
+      "endSec": 17.81,
+      "zh": "然后在黑市上出售。"
     },
     {
       "id": "englishpod-dialogue-0360-006",
       "text": "Don't tell me you actually believe all that.",
       "startSec": 18.01,
-      "endSec": 20.01
+      "endSec": 20.01,
+      "zh": "别告诉我你真的相信那些。"
     },
     {
       "id": "englishpod-dialogue-0360-007",
       "text": "Don't be so gullible.",
       "startSec": 20.43,
-      "endSec": 21.53
+      "endSec": 21.53,
+      "zh": "别那么轻信。"
     },
     {
       "id": "englishpod-dialogue-0360-008",
       "text": "They are just urban legends.",
       "startSec": 21.55,
-      "endSec": 22.77
+      "endSec": 22.77,
+      "zh": "那些只是都市传说。"
     },
     {
       "id": "englishpod-dialogue-0360-009",
       "text": "They are just stories people make up to scare you.",
       "startSec": 23.17,
-      "endSec": 25.55
+      "endSec": 25.55,
+      "zh": "那些只是人们编出来吓你的故事。"
     },
     {
       "id": "englishpod-dialogue-0360-010",
       "text": "Well, I was also reading about how some popular songs are subliminal or even satanic messages if you play them backwards.",
       "startSec": 25.73,
-      "endSec": 31.51
+      "endSec": 31.51,
+      "zh": "我还读到一些流行歌曲如果倒着放，会有潜意识信息甚至撒旦信息。"
     },
     {
       "id": "englishpod-dialogue-0360-011",
       "text": "Can you believe that?",
       "startSec": 31.83,
-      "endSec": 32.85
+      "endSec": 32.85,
+      "zh": "你信吗？"
     },
     {
       "id": "englishpod-dialogue-0360-012",
       "text": "You really think an artist or songwriter is going to go through the trouble of putting subliminal or satanic messages in a song?",
       "startSec": 32.97,
-      "endSec": 38.93
+      "endSec": 38.93,
+      "zh": "你真觉得艺人或词曲作者会费劲在歌里放潜意识或撒旦信息？"
     },
     {
       "id": "englishpod-dialogue-0360-013",
       "text": "Don't be so naive.",
       "startSec": 39.27,
-      "endSec": 40.23
+      "endSec": 40.23,
+      "zh": "别那么天真。"
     },
     {
       "id": "englishpod-dialogue-0360-014",
       "text": "Well, maybe you are right, but how about the story about how KFC has rows of headless chickens which are super grown in order to get bigger chickens faster?",
       "startSec": 40.75,
-      "endSec": 47.49
+      "endSec": 47.49,
+      "zh": "也许你说得对，但肯德基养着一排排无头鸡，这些鸡被超级催长，好更快得到更大的鸡，这个故事呢？"
     },
     {
       "id": "englishpod-dialogue-0360-015",
       "text": "Sounds a bit too far-fetched to be true, don't you think?",
       "startSec": 47.85,
-      "endSec": 50.43
+      "endSec": 50.43,
+      "zh": "听起来太牵强了，不像是真的，你不觉得吗？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "都市传说",
+  "contentZh": "EnglishPod.com。\n你看到世界上正在发生的这些疯狂的事了吗？\n你指什么？\n我读到有人在酒店房间里被欺骗或下药，然后器官被摘除。\n然后在黑市上出售。\n别告诉我你真的相信那些。\n别那么轻信。\n那些只是都市传说。\n那些只是人们编出来吓你的故事。\n我还读到一些流行歌曲如果倒着放，会有潜意识信息甚至撒旦信息。\n你信吗？\n你真觉得艺人或词曲作者会费劲在歌里放潜意识或撒旦信息？\n别那么天真。\n也许你说得对，但肯德基养着一排排无头鸡，这些鸡被超级催长，好更快得到更大的鸡，这个故事呢？\n听起来太牵强了，不像是真的，你不觉得吗？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "88324947089f526a58399ebc157b40915a291d8bbc8c99a1da9e32e5e0b5d6f7",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

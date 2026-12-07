@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0297-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.56
+      "endSec": 2.56,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0297-002",
       "text": "Good evening, ladies.",
       "startSec": 8.04,
-      "endSec": 10.2
+      "endSec": 10.2,
+      "zh": "晚上好，女士们。"
     },
     {
       "id": "englishpod-dialogue-0297-003",
       "text": "My name is Josh and I'll be your server tonight.",
       "startSec": 10.76,
-      "endSec": 13.98
+      "endSec": 13.98,
+      "zh": "我叫乔什，今晚由我来为您服务。"
     },
     {
       "id": "englishpod-dialogue-0297-004",
       "text": "May I take your order?",
       "startSec": 14.54,
-      "endSec": 15.82
+      "endSec": 15.82,
+      "zh": "可以为您点餐了吗？"
     },
     {
       "id": "englishpod-dialogue-0297-005",
       "text": "Do you have any recommendations?",
       "startSec": 16.34,
-      "endSec": 18.1
+      "endSec": 18.1,
+      "zh": "您有什么推荐吗？"
     },
     {
       "id": "englishpod-dialogue-0297-006",
       "text": "Well, I personally like the chicken penne with cream mushroom sauce.",
       "startSec": 19.62,
-      "endSec": 24.88
+      "endSec": 24.88,
+      "zh": "嗯，我个人喜欢奶油蘑菇酱鸡肉通心粉。"
     },
     {
       "id": "englishpod-dialogue-0297-007",
       "text": "But the prawn fit to chine is also very nice.",
       "startSec": 25.12,
-      "endSec": 28.32
+      "endSec": 28.32,
+      "zh": "不过大虾意面也很不错。"
     },
     {
       "id": "englishpod-dialogue-0297-008",
       "text": "I'd like to have the grilled chicken.",
       "startSec": 29.5,
-      "endSec": 31.48
+      "endSec": 31.48,
+      "zh": "我想要烤鸡。"
     },
     {
       "id": "englishpod-dialogue-0297-009",
       "text": "But can I have spaghetti instead of penne?",
       "startSec": 31.94,
-      "endSec": 34.92
+      "endSec": 34.92,
+      "zh": "但是可以把通心粉换成意大利面吗？"
     },
     {
       "id": "englishpod-dialogue-0297-010",
       "text": "Of course, man.",
       "startSec": 35.25,
-      "endSec": 36.71
+      "endSec": 36.71,
+      "zh": "当然可以，女士。"
     },
     {
       "id": "englishpod-dialogue-0297-011",
       "text": "And...",
       "startSec": 37.39,
-      "endSec": 38.23
+      "endSec": 38.23,
+      "zh": "那么……"
     },
     {
       "id": "englishpod-dialogue-0297-012",
       "text": "for you?",
       "startSec": 38.23,
-      "endSec": 38.93
+      "endSec": 38.93,
+      "zh": "您呢？"
     },
     {
       "id": "englishpod-dialogue-0297-013",
       "text": "I...",
       "startSec": 39.94,
-      "endSec": 40.78
+      "endSec": 40.78,
+      "zh": "我……"
     },
     {
       "id": "englishpod-dialogue-0297-014",
       "text": "uh...",
       "startSec": 40.78,
-      "endSec": 41.98
+      "endSec": 41.98,
+      "zh": "呃……"
     },
     {
       "id": "englishpod-dialogue-0297-015",
       "text": "I'll have the horse tripe.",
       "startSec": 41.98,
-      "endSec": 43.16
+      "endSec": 43.16,
+      "zh": "我要牛肚。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "周末·意大利餐厅点餐",
+  "contentZh": "EnglishPod.com\n晚上好，女士们。\n我叫乔什，今晚由我来为您服务。\n可以为您点餐了吗？\n您有什么推荐吗？\n嗯，我个人喜欢奶油蘑菇酱鸡肉通心粉。\n不过大虾意面也很不错。\n我想要烤鸡。\n但是可以把通心粉换成意大利面吗？\n当然可以，女士。\n那么……\n您呢？\n我……\n呃……\n我要牛肚。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "68589bdb202dcfcecc07b7120ed98aa180272e99d726ca294a2e0a039fcaf19f",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

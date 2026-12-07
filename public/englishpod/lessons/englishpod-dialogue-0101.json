@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0101-001",
       "text": "EnglishPod.com",
       "startSec": 1.36,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0101-002",
       "text": "Hey man, how's it hanging?",
       "startSec": 7.86,
-      "endSec": 9.58
+      "endSec": 9.58,
+      "zh": "嘿，哥们儿，最近怎么样？"
     },
     {
       "id": "englishpod-dialogue-0101-003",
       "text": "Hey man, everything is just groovy baby.",
       "startSec": 10.28,
-      "endSec": 13.1
+      "endSec": 13.1,
+      "zh": "嘿，哥们儿，一切都棒极了，宝贝。"
     },
     {
       "id": "englishpod-dialogue-0101-004",
       "text": "Did you go to the roller rink on Saturday?",
       "startSec": 13.5,
-      "endSec": 15.32
+      "endSec": 15.32,
+      "zh": "你周六去溜冰场了吗？"
     },
     {
       "id": "englishpod-dialogue-0101-005",
       "text": "I heard it was far out man.",
       "startSec": 15.68,
-      "endSec": 17.42
+      "endSec": 17.42,
+      "zh": "我听说那里特别棒，哥们儿。"
     },
     {
       "id": "englishpod-dialogue-0101-006",
       "text": "I wanted to but I ran into this foxy lady that just moved to my block.",
       "startSec": 18.02,
-      "endSec": 22.88
+      "endSec": 22.88,
+      "zh": "我本来想去的，但我碰到了一个刚搬到我们街区的漂亮姑娘。"
     },
     {
       "id": "englishpod-dialogue-0101-007",
       "text": "I was chatting her up a bit and then we mellowed out at her place.",
       "startSec": 23.14,
-      "endSec": 26.92
+      "endSec": 26.92,
+      "zh": "我跟她聊了一会儿，然后我们就在她家放松了一下。"
     },
     {
       "id": "englishpod-dialogue-0101-008",
       "text": "Right on, right on.",
       "startSec": 26.92,
-      "endSec": 28.24
+      "endSec": 28.24,
+      "zh": "好极了，好极了。"
     },
     {
       "id": "englishpod-dialogue-0101-009",
       "text": "Well, Jim went to the rink with Sherry and he said it was done no matter what.",
       "startSec": 28.7,
-      "endSec": 32.9
+      "endSec": 32.9,
+      "zh": "嗯，吉姆和雪莉去了溜冰场，他说那里棒极了。"
     },
     {
       "id": "englishpod-dialogue-0101-010",
       "text": "He was low on bread but Sherry paid for everything.",
       "startSec": 33.14,
-      "endSec": 35.58
+      "endSec": 35.58,
+      "zh": "他手头紧，但雪莉付了所有费用。"
     },
     {
       "id": "englishpod-dialogue-0101-011",
       "text": "Gravy!",
       "startSec": 36.24,
-      "endSec": 36.82
+      "endSec": 36.82,
+      "zh": "太棒了！"
     },
     {
       "id": "englishpod-dialogue-0101-012",
       "text": "Jim is such a jive turkey man.",
       "startSec": 37.24,
-      "endSec": 39.48
+      "endSec": 39.48,
+      "zh": "吉姆真是个滑头的家伙。"
     },
     {
       "id": "englishpod-dialogue-0101-013",
       "text": "He's always hitting me up for cash.",
       "startSec": 39.76,
-      "endSec": 41.98
+      "endSec": 41.98,
+      "zh": "他总是向我借钱。"
     },
     {
       "id": "englishpod-dialogue-0101-014",
       "text": "Anyway, you want a book and go grab some grub?",
       "startSec": 42.66,
-      "endSec": 45.38
+      "endSec": 45.38,
+      "zh": "不管怎样，你想去吃点东西吗？"
     },
     {
       "id": "englishpod-dialogue-0101-015",
       "text": "Yeah man, I'm starving.",
       "startSec": 45.56,
-      "endSec": 47.26
+      "endSec": 47.26,
+      "zh": "好啊，哥们儿，我饿死了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "1970年代",
+  "contentZh": "EnglishPod.com\n嘿，哥们儿，最近怎么样？\n嘿，哥们儿，一切都棒极了，宝贝。\n你周六去溜冰场了吗？\n我听说那里特别棒，哥们儿。\n我本来想去的，但我碰到了一个刚搬到我们街区的漂亮姑娘。\n我跟她聊了一会儿，然后我们就在她家放松了一下。\n好极了，好极了。\n嗯，吉姆和雪莉去了溜冰场，他说那里棒极了。\n他手头紧，但雪莉付了所有费用。\n太棒了！\n吉姆真是个滑头的家伙。\n他总是向我借钱。\n不管怎样，你想去吃点东西吗？\n好啊，哥们儿，我饿死了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "648669474df972fcfd5a327aa27f8481bb787407a1f6f3f5961697dde80b14f9",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

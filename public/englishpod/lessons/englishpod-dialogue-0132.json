@@ -14,160 +14,194 @@
       "id": "englishpod-dialogue-0132-001",
       "text": "EnglishPod.com",
       "startSec": 1.52,
-      "endSec": 2.56
+      "endSec": 2.56,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0132-002",
       "text": "Howdy, nice car.",
       "startSec": 11.9,
-      "endSec": 13.44
+      "endSec": 13.44,
+      "zh": "你好，车不错。"
     },
     {
       "id": "englishpod-dialogue-0132-003",
       "text": "What seems to be the problem?",
       "startSec": 13.84,
-      "endSec": 15.2
+      "endSec": 15.2,
+      "zh": "有什么问题吗？"
     },
     {
       "id": "englishpod-dialogue-0132-004",
       "text": "I don't know.",
       "startSec": 15.74,
-      "endSec": 16.46
+      "endSec": 16.46,
+      "zh": "我不知道。"
     },
     {
       "id": "englishpod-dialogue-0132-005",
       "text": "The stupid old car started being white smoke and it just died on me.",
       "startSec": 16.72,
-      "endSec": 20.42
+      "endSec": 20.42,
+      "zh": "这破车开始冒白烟，然后就熄火了。"
     },
     {
       "id": "englishpod-dialogue-0132-006",
       "text": "Luckily I managed to start it up and drive it here.",
       "startSec": 20.7,
-      "endSec": 23.18
+      "endSec": 23.18,
+      "zh": "幸好我还能重新发动，把它开到这里。"
     },
     {
       "id": "englishpod-dialogue-0132-007",
       "text": "What do you think it is?",
       "startSec": 23.62,
-      "endSec": 24.7
+      "endSec": 24.7,
+      "zh": "你觉得是什么问题？"
     },
     {
       "id": "englishpod-dialogue-0132-008",
       "text": "Not sure yet.",
       "startSec": 24.98,
-      "endSec": 25.86
+      "endSec": 25.86,
+      "zh": "还不确定。"
     },
     {
       "id": "englishpod-dialogue-0132-009",
       "text": "How about you pop the hood and we can take a look?",
       "startSec": 26.24,
-      "endSec": 28.38
+      "endSec": 28.38,
+      "zh": "要不你打开引擎盖，我们看看？"
     },
     {
       "id": "englishpod-dialogue-0132-010",
       "text": "Mmm.",
       "startSec": 32.66,
-      "endSec": 33.18
+      "endSec": 33.18,
+      "zh": "嗯。"
     },
     {
       "id": "englishpod-dialogue-0132-011",
       "text": "Doesn't look good.",
       "startSec": 33.8,
-      "endSec": 34.74
+      "endSec": 34.74,
+      "zh": "看起来不太妙。"
     },
     {
       "id": "englishpod-dialogue-0132-012",
       "text": "What do you mean?",
       "startSec": 35.12,
-      "endSec": 35.78
+      "endSec": 35.78,
+      "zh": "什么意思？"
     },
     {
       "id": "englishpod-dialogue-0132-013",
       "text": "My daddy gave me this car for my birthday last month.",
       "startSec": 36.26,
-      "endSec": 38.4
+      "endSec": 38.4,
+      "zh": "这车是我爸上个月送我的生日礼物。"
     },
     {
       "id": "englishpod-dialogue-0132-014",
       "text": "It's brand new.",
       "startSec": 38.42,
-      "endSec": 40.0
+      "endSec": 40.0,
+      "zh": "是全新的。"
     },
     {
       "id": "englishpod-dialogue-0132-015",
       "text": "Well, Missy, the white smoke that you saw has stained from the radiator.",
       "startSec": 40.36,
-      "endSec": 44.08
+      "endSec": 44.08,
+      "zh": "小姐，你看到的白烟是从散热器冒出来的。"
     },
     {
       "id": "englishpod-dialogue-0132-016",
       "text": "You overheated your engine so now the pistons are busted and so is your transmission.",
       "startSec": 44.5,
-      "endSec": 48.4
+      "endSec": 48.4,
+      "zh": "你的发动机过热了，所以现在活塞坏了，变速箱也坏了。"
     },
     {
       "id": "englishpod-dialogue-0132-017",
       "text": "You should have called us and we could have told you over here when your car died.",
       "startSec": 49.16,
-      "endSec": 52.18
+      "endSec": 52.18,
+      "zh": "你当时应该给我们打电话，我们可以在电话里告诉你怎么办。"
     },
     {
       "id": "englishpod-dialogue-0132-018",
       "text": "Ugh.",
       "startSec": 52.62,
-      "endSec": 53.14
+      "endSec": 53.14,
+      "zh": "唉。"
     },
     {
       "id": "englishpod-dialogue-0132-019",
       "text": "So, how long is this gonna take?",
       "startSec": 53.64,
-      "endSec": 55.94
+      "endSec": 55.94,
+      "zh": "那要修多久？"
     },
     {
       "id": "englishpod-dialogue-0132-020",
       "text": "An hour?",
       "startSec": 56.34,
-      "endSec": 56.86
+      "endSec": 56.86,
+      "zh": "一个小时？"
     },
     {
       "id": "englishpod-dialogue-0132-021",
       "text": "I'm afraid a bit more than that.",
       "startSec": 57.62,
-      "endSec": 59.38
+      "endSec": 59.38,
+      "zh": "恐怕不止。"
     },
     {
       "id": "englishpod-dialogue-0132-022",
       "text": "We need to order the spare parts, take apart your electrical system, fuel pump and engine, and then put it back together again.",
       "startSec": 59.68,
-      "endSec": 66.6
+      "endSec": 66.6,
+      "zh": "我们需要订购零件，拆开你的电气系统、燃油泵和发动机，然后再装回去。"
     },
     {
       "id": "englishpod-dialogue-0132-023",
       "text": "You're going to have to leave it here for at least two weeks.",
       "startSec": 67.08,
-      "endSec": 69.74
+      "endSec": 69.74,
+      "zh": "你至少得把车留在这里两周。"
     },
     {
       "id": "englishpod-dialogue-0132-024",
       "text": "What?",
       "startSec": 70.26,
-      "endSec": 70.78
+      "endSec": 70.78,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0132-025",
       "text": "How am I supposed to go to school or go shopping?",
       "startSec": 71.56,
-      "endSec": 74.1
+      "endSec": 74.1,
+      "zh": "那我怎么上学、怎么买东西？"
     },
     {
       "id": "englishpod-dialogue-0132-026",
       "text": "This is not happening.",
       "startSec": 74.56,
-      "endSec": 76.42
+      "endSec": 76.42,
+      "zh": "这不可能。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "修车",
+  "contentZh": "EnglishPod.com\n你好，车不错。\n有什么问题吗？\n我不知道。\n这破车开始冒白烟，然后就熄火了。\n幸好我还能重新发动，把它开到这里。\n你觉得是什么问题？\n还不确定。\n要不你打开引擎盖，我们看看？\n嗯。\n看起来不太妙。\n什么意思？\n这车是我爸上个月送我的生日礼物。\n是全新的。\n小姐，你看到的白烟是从散热器冒出来的。\n你的发动机过热了，所以现在活塞坏了，变速箱也坏了。\n你当时应该给我们打电话，我们可以在电话里告诉你怎么办。\n唉。\n那要修多久？\n一个小时？\n恐怕不止。\n我们需要订购零件，拆开你的电气系统、燃油泵和发动机，然后再装回去。\n你至少得把车留在这里两周。\n什么？\n那我怎么上学、怎么买东西？\n这不可能。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "4e071e772b1ae96dbf08dd8d0643ec12da4f5619b5d0ae7608b7c5b1dbb76d39",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

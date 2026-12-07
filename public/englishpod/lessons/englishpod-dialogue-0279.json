@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0279-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0279-002",
       "text": "Hey man, you wanna buy some weed?",
       "startSec": 5.85,
-      "endSec": 8.73
+      "endSec": 8.73,
+      "zh": "嘿，哥们儿，想买点大麻吗？"
     },
     {
       "id": "englishpod-dialogue-0279-003",
       "text": "Some what?",
       "startSec": 9.13,
-      "endSec": 10.05
+      "endSec": 10.05,
+      "zh": "买什么？"
     },
     {
       "id": "englishpod-dialogue-0279-004",
       "text": "Weed, you know, pot, ganja, Mary Jane, some chronic.",
       "startSec": 10.65,
-      "endSec": 16.33
+      "endSec": 16.33,
+      "zh": "大麻，你知道的，pot、ganja、Mary Jane，一些chronic。"
     },
     {
       "id": "englishpod-dialogue-0279-005",
       "text": "Oh, uh, no thanks.",
       "startSec": 16.91,
-      "endSec": 19.41
+      "endSec": 19.41,
+      "zh": "哦，呃，不了，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0279-006",
       "text": "I also have blow if you prefer to do a few blinds.",
       "startSec": 19.89,
-      "endSec": 23.25
+      "endSec": 23.25,
+      "zh": "如果你想来几口可卡因，我也有。"
     },
     {
       "id": "englishpod-dialogue-0279-007",
       "text": "No, I'm okay, really.",
       "startSec": 23.27,
-      "endSec": 24.89
+      "endSec": 24.89,
+      "zh": "不用了，我真的没事。"
     },
     {
       "id": "englishpod-dialogue-0279-008",
       "text": "Come on man, I even got dope and acid, try some.",
       "startSec": 25.01,
-      "endSec": 29.19
+      "endSec": 29.19,
+      "zh": "来吧，哥们儿，我还有海洛因和迷幻药，试试吧。"
     },
     {
       "id": "englishpod-dialogue-0279-009",
       "text": "Do you really have all of these drugs?",
       "startSec": 29.45,
-      "endSec": 31.63
+      "endSec": 31.63,
+      "zh": "你真的有所有这些毒品吗？"
     },
     {
       "id": "englishpod-dialogue-0279-010",
       "text": "Where do you get them from?",
       "startSec": 32.05,
-      "endSec": 33.45
+      "endSec": 33.45,
+      "zh": "你从哪里弄来的？"
     },
     {
       "id": "englishpod-dialogue-0279-011",
       "text": "I got my connections.",
       "startSec": 33.93,
-      "endSec": 35.29
+      "endSec": 35.29,
+      "zh": "我有我的门路。"
     },
     {
       "id": "englishpod-dialogue-0279-012",
       "text": "Just tell me what you want, and I'll even give you an ounce for free.",
       "startSec": 35.67,
-      "endSec": 39.23
+      "endSec": 39.23,
+      "zh": "告诉我你想要什么，我甚至可以免费给你一盎司。"
     },
     {
       "id": "englishpod-dialogue-0279-013",
       "text": "Hmm, sounds good.",
       "startSec": 39.71,
-      "endSec": 41.13
+      "endSec": 41.13,
+      "zh": "嗯，听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0279-014",
       "text": "Let's see.",
       "startSec": 41.67,
-      "endSec": 42.43
+      "endSec": 42.43,
+      "zh": "让我想想。"
     },
     {
       "id": "englishpod-dialogue-0279-015",
       "text": "I want...",
       "startSec": 42.85,
-      "endSec": 44.01
+      "endSec": 44.01,
+      "zh": "我想要……"
     },
     {
       "id": "englishpod-dialogue-0279-016",
       "text": "Yeah?",
       "startSec": 44.01,
-      "endSec": 44.55
+      "endSec": 44.55,
+      "zh": "嗯？"
     },
     {
       "id": "englishpod-dialogue-0279-017",
       "text": "I want you to put your hands behind your head.",
       "startSec": 44.69,
-      "endSec": 47.09
+      "endSec": 47.09,
+      "zh": "我要你把手放在脑后。"
     },
     {
       "id": "englishpod-dialogue-0279-018",
       "text": "You are under arrest.",
       "startSec": 47.25,
-      "endSec": 48.25
+      "endSec": 48.25,
+      "zh": "你被捕了。"
     },
     {
       "id": "englishpod-dialogue-0279-019",
       "text": "Don't!",
       "startSec": 48.61,
-      "endSec": 49.09
+      "endSec": 49.09,
+      "zh": "别动！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "毒品交易",
+  "contentZh": "EnglishPod.com。\n嘿，哥们儿，想买点大麻吗？\n买什么？\n大麻，你知道的，pot、ganja、Mary Jane，一些chronic。\n哦，呃，不了，谢谢。\n如果你想来几口可卡因，我也有。\n不用了，我真的没事。\n来吧，哥们儿，我还有海洛因和迷幻药，试试吧。\n你真的有所有这些毒品吗？\n你从哪里弄来的？\n我有我的门路。\n告诉我你想要什么，我甚至可以免费给你一盎司。\n嗯，听起来不错。\n让我想想。\n我想要……\n嗯？\n我要你把手放在脑后。\n你被捕了。\n别动！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "f8a839561505bbc8d638c861877513927c6b132c61849f969f3524ce3718b3d4",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

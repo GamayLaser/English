@@ -14,226 +14,271 @@
       "id": "englishpod-dialogue-0210-001",
       "text": "EnglishPod.com",
       "startSec": 1.5,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0210-002",
       "text": "Mother, father, I'd like to introduce you to my fiancé, Bob.",
       "startSec": 7.12,
-      "endSec": 11.1
+      "endSec": 11.1,
+      "zh": "妈妈，爸爸，我想向你们介绍我的未婚夫，鲍勃。"
     },
     {
       "id": "englishpod-dialogue-0210-003",
       "text": "Hello, Bob.",
       "startSec": 11.7,
-      "endSec": 12.32
+      "endSec": 12.32,
+      "zh": "你好，鲍勃。"
     },
     {
       "id": "englishpod-dialogue-0210-004",
       "text": "Welcome.",
       "startSec": 12.46,
-      "endSec": 12.88
+      "endSec": 12.88,
+      "zh": "欢迎。"
     },
     {
       "id": "englishpod-dialogue-0210-005",
       "text": "Thanks for having me.",
       "startSec": 13.2,
-      "endSec": 14.42
+      "endSec": 14.42,
+      "zh": "谢谢你们邀请我。"
     },
     {
       "id": "englishpod-dialogue-0210-006",
       "text": "Nice to meet the both of you.",
       "startSec": 14.52,
-      "endSec": 15.84
+      "endSec": 15.84,
+      "zh": "很高兴见到你们两位。"
     },
     {
       "id": "englishpod-dialogue-0210-007",
       "text": "I've heard so much.",
       "startSec": 15.86,
-      "endSec": 16.9
+      "endSec": 16.9,
+      "zh": "久仰大名。"
     },
     {
       "id": "englishpod-dialogue-0210-008",
       "text": "So, Cindy told you about bringing home her last boyfriend then.",
       "startSec": 17.48,
-      "endSec": 20.94
+      "endSec": 20.94,
+      "zh": "那么，辛迪跟你说了她上次带男朋友回家的事吧。"
     },
     {
       "id": "englishpod-dialogue-0210-009",
       "text": "Ha!",
       "startSec": 21.4,
-      "endSec": 21.7
+      "endSec": 21.7,
+      "zh": "哈！"
     },
     {
       "id": "englishpod-dialogue-0210-010",
       "text": "That idiot.",
       "startSec": 21.92,
-      "endSec": 22.5
+      "endSec": 22.5,
+      "zh": "那个白痴。"
     },
     {
       "id": "englishpod-dialogue-0210-011",
       "text": "Shhh, Thurston!",
       "startSec": 22.58,
-      "endSec": 23.44
+      "endSec": 23.44,
+      "zh": "嘘，瑟斯顿！"
     },
     {
       "id": "englishpod-dialogue-0210-012",
       "text": "You're going to scare the poor boy.",
       "startSec": 23.7,
-      "endSec": 25.24
+      "endSec": 25.24,
+      "zh": "你会吓到这个可怜的小伙子的。"
     },
     {
       "id": "englishpod-dialogue-0210-013",
       "text": "Come in and have a drink.",
       "startSec": 25.5,
-      "endSec": 26.6
+      "endSec": 26.6,
+      "zh": "进来喝一杯吧。"
     },
     {
       "id": "englishpod-dialogue-0210-014",
       "text": "Dinner will be on in just a bit.",
       "startSec": 26.94,
-      "endSec": 28.24
+      "endSec": 28.24,
+      "zh": "晚饭马上就好。"
     },
     {
       "id": "englishpod-dialogue-0210-015",
       "text": "What will you be having?",
       "startSec": 28.5,
-      "endSec": 29.46
+      "endSec": 29.46,
+      "zh": "你想喝点什么？"
     },
     {
       "id": "englishpod-dialogue-0210-016",
       "text": "Whiskey, bourbon?",
       "startSec": 29.84,
-      "endSec": 31.06
+      "endSec": 31.06,
+      "zh": "威士忌，波本？"
     },
     {
       "id": "englishpod-dialogue-0210-017",
       "text": "Pick your poison.",
       "startSec": 31.28,
-      "endSec": 31.98
+      "endSec": 31.98,
+      "zh": "随便挑一种吧。"
     },
     {
       "id": "englishpod-dialogue-0210-018",
       "text": "If you have a lemonade, that'd be great.",
       "startSec": 32.78,
-      "endSec": 34.98
+      "endSec": 34.98,
+      "zh": "如果有柠檬水的话，那就太好了。"
     },
     {
       "id": "englishpod-dialogue-0210-019",
       "text": "Lemonade?",
       "startSec": 35.58,
-      "endSec": 35.7
+      "endSec": 35.7,
+      "zh": "柠檬水？"
     },
     {
       "id": "englishpod-dialogue-0210-020",
       "text": "Why?",
       "startSec": 35.7,
-      "endSec": 35.98
+      "endSec": 35.98,
+      "zh": "为什么？"
     },
     {
       "id": "englishpod-dialogue-0210-021",
       "text": "Sure, there's some in the fridge.",
       "startSec": 36.08,
-      "endSec": 37.3
+      "endSec": 37.3,
+      "zh": "当然，冰箱里有一些。"
     },
     {
       "id": "englishpod-dialogue-0210-022",
       "text": "Mother makes her own lemonade from scratch.",
       "startSec": 37.78,
-      "endSec": 39.74
+      "endSec": 39.74,
+      "zh": "妈妈自己从头开始做柠檬水。"
     },
     {
       "id": "englishpod-dialogue-0210-023",
       "text": "It's the best.",
       "startSec": 40.04,
-      "endSec": 40.86
+      "endSec": 40.86,
+      "zh": "那是最好的。"
     },
     {
       "id": "englishpod-dialogue-0210-024",
       "text": "So, what are your hobbies, son?",
       "startSec": 41.18,
-      "endSec": 42.84
+      "endSec": 42.84,
+      "zh": "那么，你的爱好是什么，孩子？"
     },
     {
       "id": "englishpod-dialogue-0210-025",
       "text": "If you want, we can do some hunting tomorrow.",
       "startSec": 43.08,
-      "endSec": 45.0
+      "endSec": 45.0,
+      "zh": "如果你愿意，我们明天可以去打猎。"
     },
     {
       "id": "englishpod-dialogue-0210-026",
       "text": "I've just picked up a new rifle I've been meaning to try out.",
       "startSec": 45.46,
-      "endSec": 47.87
+      "endSec": 47.87,
+      "zh": "我刚买了一把新步枪，一直想试试。"
     },
     {
       "id": "englishpod-dialogue-0210-027",
       "text": "Should be a real hoot.",
       "startSec": 47.87,
-      "endSec": 48.82
+      "endSec": 48.82,
+      "zh": "应该会很有趣。"
     },
     {
       "id": "englishpod-dialogue-0210-028",
       "text": "Um, I'm not really...",
       "startSec": 48.94,
-      "endSec": 51.14
+      "endSec": 51.14,
+      "zh": "呃，我不太……"
     },
     {
       "id": "englishpod-dialogue-0210-029",
       "text": "I don't really hunt.",
       "startSec": 51.14,
-      "endSec": 52.8
+      "endSec": 52.8,
+      "zh": "我不怎么打猎。"
     },
     {
       "id": "englishpod-dialogue-0210-030",
       "text": "You don't hunt?",
       "startSec": 53.04,
-      "endSec": 54.04
+      "endSec": 54.04,
+      "zh": "你不打猎？"
     },
     {
       "id": "englishpod-dialogue-0210-031",
       "text": "Well, I'll be damned.",
       "startSec": 54.72,
-      "endSec": 55.93
+      "endSec": 55.93,
+      "zh": "好吧，我真是服了。"
     },
     {
       "id": "englishpod-dialogue-0210-032",
       "text": "Bob is an animal rights activist.",
       "startSec": 55.93,
-      "endSec": 57.88
+      "endSec": 57.88,
+      "zh": "鲍勃是一位动物权利活动家。"
     },
     {
       "id": "englishpod-dialogue-0210-033",
       "text": "He doesn't believe in harming animals.",
       "startSec": 58.06,
-      "endSec": 59.66
+      "endSec": 59.66,
+      "zh": "他不相信伤害动物。"
     },
     {
       "id": "englishpod-dialogue-0210-034",
       "text": "Dinner's ready.",
       "startSec": 60.18,
-      "endSec": 60.96
+      "endSec": 60.96,
+      "zh": "晚饭好了。"
     },
     {
       "id": "englishpod-dialogue-0210-035",
       "text": "Let's go out to the patio where the pig is roasting.",
       "startSec": 61.26,
-      "endSec": 63.34
+      "endSec": 63.34,
+      "zh": "我们到露台上去吧，猪正在那里烤着。"
     },
     {
       "id": "englishpod-dialogue-0210-036",
       "text": "Roast pig?",
       "startSec": 64.04,
-      "endSec": 64.92
+      "endSec": 64.92,
+      "zh": "烤猪？"
     },
     {
       "id": "englishpod-dialogue-0210-037",
       "text": "I'm a vegetarian.",
       "startSec": 64.96,
-      "endSec": 66.88
+      "endSec": 66.88,
+      "zh": "我是素食主义者。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "见家长",
+  "contentZh": "EnglishPod.com\n妈妈，爸爸，我想向你们介绍我的未婚夫，鲍勃。\n你好，鲍勃。\n欢迎。\n谢谢你们邀请我。\n很高兴见到你们两位。\n久仰大名。\n那么，辛迪跟你说了她上次带男朋友回家的事吧。\n哈！\n那个白痴。\n嘘，瑟斯顿！\n你会吓到这个可怜的小伙子的。\n进来喝一杯吧。\n晚饭马上就好。\n你想喝点什么？\n威士忌，波本？\n随便挑一种吧。\n如果有柠檬水的话，那就太好了。\n柠檬水？\n为什么？\n当然，冰箱里有一些。\n妈妈自己从头开始做柠檬水。\n那是最好的。\n那么，你的爱好是什么，孩子？\n如果你愿意，我们明天可以去打猎。\n我刚买了一把新步枪，一直想试试。\n应该会很有趣。\n呃，我不太……\n我不怎么打猎。\n你不打猎？\n好吧，我真是服了。\n鲍勃是一位动物权利活动家。\n他不相信伤害动物。\n晚饭好了。\n我们到露台上去吧，猪正在那里烤着。\n烤猪？\n我是素食主义者。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "99e9e50e26d3a896f2c73ec430c46bfbab3adb7bfc5a945257882d0f39b80a01",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

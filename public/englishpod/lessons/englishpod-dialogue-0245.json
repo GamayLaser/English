@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0245-001",
       "text": "EnglishPod.com",
       "startSec": 1.58,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0245-002",
       "text": "Good afternoon ma'am, my name is Mike and I'm selling subscriptions to all sorts of periodicals.",
       "startSec": 5.34,
-      "endSec": 9.94
+      "endSec": 9.94,
+      "zh": "下午好，女士，我叫迈克，我在推销各种期刊的订阅。"
     },
     {
       "id": "englishpod-dialogue-0245-003",
       "text": "No thank you, I'm not interested.",
       "startSec": 9.94,
-      "endSec": 11.48
+      "endSec": 11.48,
+      "zh": "不用了，谢谢，我不感兴趣。"
     },
     {
       "id": "englishpod-dialogue-0245-004",
       "text": "Please ma'am, if you could spare five minutes of your time, I'm sure we could find something that could interest you.",
       "startSec": 11.8,
-      "endSec": 16.12
+      "endSec": 16.12,
+      "zh": "拜托了，女士，如果您能抽出五分钟时间，我肯定我们能找到让您感兴趣的东西。"
     },
     {
       "id": "englishpod-dialogue-0245-005",
       "text": "I wish I could, but I have to walk the dog and finish cooking, so if you'd excuse me.",
       "startSec": 16.3,
-      "endSec": 20.44
+      "endSec": 20.44,
+      "zh": "我也希望可以，但我得去遛狗，还要做完饭，所以请原谅。"
     },
     {
       "id": "englishpod-dialogue-0245-006",
       "text": "We have a great variety of magazines all about cooking.",
       "startSec": 20.46,
-      "endSec": 22.84
+      "endSec": 22.84,
+      "zh": "我们有各种各样的烹饪杂志。"
     },
     {
       "id": "englishpod-dialogue-0245-007",
       "text": "This one, for example, is a bimonthly publication with recipes from all over the world.",
       "startSec": 23.46,
-      "endSec": 27.28
+      "endSec": 27.28,
+      "zh": "比如这本，是双月刊，里面有来自世界各地的食谱。"
     },
     {
       "id": "englishpod-dialogue-0245-008",
       "text": "Wow, well that would be kind of useful.",
       "startSec": 27.28,
-      "endSec": 30.06
+      "endSec": 30.06,
+      "zh": "哇，那倒是挺有用的。"
     },
     {
       "id": "englishpod-dialogue-0245-009",
       "text": "Do you have any other cooking magazines?",
       "startSec": 30.54,
-      "endSec": 32.36
+      "endSec": 32.36,
+      "zh": "你们还有别的烹饪杂志吗？"
     },
     {
       "id": "englishpod-dialogue-0245-010",
       "text": "Sure do.",
       "startSec": 32.84,
-      "endSec": 33.4
+      "endSec": 33.4,
+      "zh": "当然有。"
     },
     {
       "id": "englishpod-dialogue-0245-011",
       "text": "This one is a quarterly publication, but each tissue has over 200 color pages of recipes and also many home decorating ideas.",
       "startSec": 33.64,
-      "endSec": 39.48
+      "endSec": 39.48,
+      "zh": "这本是季刊，但每一期都有200多页彩色食谱，还有很多家居装饰的点子。"
     },
     {
       "id": "englishpod-dialogue-0245-012",
       "text": "Wow, this is nice.",
       "startSec": 39.66,
-      "endSec": 41.12
+      "endSec": 41.12,
+      "zh": "哇，这本真不错。"
     },
     {
       "id": "englishpod-dialogue-0245-013",
       "text": "Okay, sign me up for both publications.",
       "startSec": 41.76,
-      "endSec": 43.88
+      "endSec": 43.88,
+      "zh": "好的，这两种刊物都给我订上吧。"
     },
     {
       "id": "englishpod-dialogue-0245-014",
       "text": "You mentioned you have a dog.",
       "startSec": 44.48,
-      "endSec": 45.5
+      "endSec": 45.5,
+      "zh": "您提到您养了狗。"
     },
     {
       "id": "englishpod-dialogue-0245-015",
       "text": "Most pet owners sign up for this weekly newsletter that has information on dog care, pet shops, and even pet sitters.",
       "startSec": 45.7,
-      "endSec": 50.8
+      "endSec": 50.8,
+      "zh": "大多数养宠物的人都会订这份每周通讯，里面有关于狗狗护理、宠物店，甚至宠物保姆的信息。"
     },
     {
       "id": "englishpod-dialogue-0245-016",
       "text": "That's exactly what I needed.",
       "startSec": 50.96,
-      "endSec": 52.62
+      "endSec": 52.62,
+      "zh": "这正是我需要的。"
     },
     {
       "id": "englishpod-dialogue-0245-017",
       "text": "What else do you have?",
       "startSec": 52.82,
-      "endSec": 53.96
+      "endSec": 53.96,
+      "zh": "你们还有什么？"
     },
     {
       "id": "englishpod-dialogue-0245-018",
       "text": "Well, I also have...",
       "startSec": 54.14,
-      "endSec": 55.74
+      "endSec": 55.74,
+      "zh": "嗯，我还有……"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "周末——订阅杂志",
+  "contentZh": "EnglishPod.com\n下午好，女士，我叫迈克，我在推销各种期刊的订阅。\n不用了，谢谢，我不感兴趣。\n拜托了，女士，如果您能抽出五分钟时间，我肯定我们能找到让您感兴趣的东西。\n我也希望可以，但我得去遛狗，还要做完饭，所以请原谅。\n我们有各种各样的烹饪杂志。\n比如这本，是双月刊，里面有来自世界各地的食谱。\n哇，那倒是挺有用的。\n你们还有别的烹饪杂志吗？\n当然有。\n这本是季刊，但每一期都有200多页彩色食谱，还有很多家居装饰的点子。\n哇，这本真不错。\n好的，这两种刊物都给我订上吧。\n您提到您养了狗。\n大多数养宠物的人都会订这份每周通讯，里面有关于狗狗护理、宠物店，甚至宠物保姆的信息。\n这正是我需要的。\n你们还有什么？\n嗯，我还有……",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "78a92677bb54697a3f368c18490df42c50d7e2f9ecebc94fbb559cab4ae47204",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

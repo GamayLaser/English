@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0304-001",
       "text": "This bathroom is a pig's die.",
       "startSec": 5.08,
-      "endSec": 6.96
+      "endSec": 6.96,
+      "zh": "这卫生间简直是个猪窝。"
     },
     {
       "id": "englishpod-dialogue-0304-002",
       "text": "Helen, why do you keep flushing the toilet?",
       "startSec": 7.38,
-      "endSec": 9.88
+      "endSec": 9.88,
+      "zh": "海伦，你怎么一直冲马桶？"
     },
     {
       "id": "englishpod-dialogue-0304-003",
       "text": "What's wrong?",
       "startSec": 10.2,
-      "endSec": 10.8
+      "endSec": 10.8,
+      "zh": "怎么了？"
     },
     {
       "id": "englishpod-dialogue-0304-004",
       "text": "I just can't stand it.",
       "startSec": 11.28,
-      "endSec": 12.36
+      "endSec": 12.36,
+      "zh": "我就是受不了。"
     },
     {
       "id": "englishpod-dialogue-0304-005",
       "text": "It's really gross in here.",
       "startSec": 12.4,
-      "endSec": 13.54
+      "endSec": 13.54,
+      "zh": "这里太恶心了。"
     },
     {
       "id": "englishpod-dialogue-0304-006",
       "text": "There's a stain on the toilet seat and the floor was wet and slippery, so I cleaned it.",
       "startSec": 13.8,
-      "endSec": 17.88
+      "endSec": 17.88,
+      "zh": "马桶座上有污渍，地板又湿又滑，所以我就清理了一下。"
     },
     {
       "id": "englishpod-dialogue-0304-007",
       "text": "You did what?",
       "startSec": 18.24,
-      "endSec": 19.18
+      "endSec": 19.18,
+      "zh": "你干了什么？"
     },
     {
       "id": "englishpod-dialogue-0304-008",
       "text": "Helen, I know it's gross but I've seen many public washrooms that are much worse.",
       "startSec": 19.64,
-      "endSec": 23.62
+      "endSec": 23.62,
+      "zh": "海伦，我知道这很恶心，但我见过很多公共卫生间比这糟糕多了。"
     },
     {
       "id": "englishpod-dialogue-0304-009",
       "text": "Why are you cleaning the countertop?",
       "startSec": 24.2,
-      "endSec": 26.34
+      "endSec": 26.34,
+      "zh": "你为什么要擦台面？"
     },
     {
       "id": "englishpod-dialogue-0304-010",
       "text": "Are you out of your mind?",
       "startSec": 26.66,
-      "endSec": 28.0
+      "endSec": 28.0,
+      "zh": "你疯了吗？"
     },
     {
       "id": "englishpod-dialogue-0304-011",
       "text": "I can't help myself.",
       "startSec": 28.0,
-      "endSec": 29.5
+      "endSec": 29.5,
+      "zh": "我控制不住自己。"
     },
     {
       "id": "englishpod-dialogue-0304-012",
       "text": "It's just so disgusting in here Helen.",
       "startSec": 29.6,
-      "endSec": 31.7
+      "endSec": 31.7,
+      "zh": "这里实在太恶心了，海伦。"
     },
     {
       "id": "englishpod-dialogue-0304-013",
       "text": "This is not like your own bathroom Just leave it to the cleaners.",
       "startSec": 31.82,
-      "endSec": 35.42
+      "endSec": 35.42,
+      "zh": "这又不是你自己家的卫生间，就留给清洁工吧。"
     },
     {
       "id": "englishpod-dialogue-0304-014",
       "text": "Okay.",
       "startSec": 35.42,
-      "endSec": 35.71
+      "endSec": 35.71,
+      "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0304-015",
       "text": "Hang on.",
       "startSec": 35.71,
-      "endSec": 36.43
+      "endSec": 36.43,
+      "zh": "等一下。"
     },
     {
       "id": "englishpod-dialogue-0304-016",
       "text": "I'm just gonna quickly wipe this sink and sweep the floor You're sucked a neat freak.",
       "startSec": 36.43,
-      "endSec": 40.48
+      "endSec": 40.48,
+      "zh": "我很快擦一下洗手池、扫一下地。你真是个洁癖狂。"
     },
     {
       "id": "englishpod-dialogue-0304-017",
       "text": "I'm out here",
       "startSec": 40.62,
-      "endSec": 41.5
+      "endSec": 41.5,
+      "zh": "我在外面。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "洁癖狂",
+  "contentZh": "这卫生间简直是个猪窝。\n海伦，你怎么一直冲马桶？\n怎么了？\n我就是受不了。\n这里太恶心了。\n马桶座上有污渍，地板又湿又滑，所以我就清理了一下。\n你干了什么？\n海伦，我知道这很恶心，但我见过很多公共卫生间比这糟糕多了。\n你为什么要擦台面？\n你疯了吗？\n我控制不住自己。\n这里实在太恶心了，海伦。\n这又不是你自己家的卫生间，就留给清洁工吧。\n好吧。\n等一下。\n我很快擦一下洗手池、扫一下地。你真是个洁癖狂。\n我在外面。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "07a65179a39abf72073be91c8c9f68d32760fa5edf4ab1e29dfade978a82af5d",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

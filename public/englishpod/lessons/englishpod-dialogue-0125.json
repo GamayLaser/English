@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0125-001",
       "text": "EnglishPod.com",
       "startSec": 1.6,
-      "endSec": 2.64
+      "endSec": 2.64,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0125-002",
       "text": "Ah, it smells like an ashtray in here.",
       "startSec": 8.14,
-      "endSec": 10.66
+      "endSec": 10.66,
+      "zh": "啊，这里闻起来一股烟灰缸味儿。"
     },
     {
       "id": "englishpod-dialogue-0125-003",
       "text": "Hi honey, what's wrong?",
       "startSec": 12.94,
-      "endSec": 14.92
+      "endSec": 14.92,
+      "zh": "嗨，亲爱的，怎么了？"
     },
     {
       "id": "englishpod-dialogue-0125-004",
       "text": "Why do you have that look on your face?",
       "startSec": 15.38,
-      "endSec": 16.76
+      "endSec": 16.76,
+      "zh": "你怎么这副表情？"
     },
     {
       "id": "englishpod-dialogue-0125-005",
       "text": "What's wrong?",
       "startSec": 17.1,
-      "endSec": 17.86
+      "endSec": 17.86,
+      "zh": "怎么了？"
     },
     {
       "id": "englishpod-dialogue-0125-006",
       "text": "I thought we agreed you were going to quit smoking.",
       "startSec": 18.16,
-      "endSec": 19.92
+      "endSec": 19.92,
+      "zh": "我以为我们说好了你要戒烟的。"
     },
     {
       "id": "englishpod-dialogue-0125-007",
       "text": "No, I said I was going to cut down which is very different.",
       "startSec": 20.28,
-      "endSec": 23.86
+      "endSec": 23.86,
+      "zh": "不，我说的是我要少抽，这很不一样。"
     },
     {
       "id": "englishpod-dialogue-0125-008",
       "text": "You can't just expect me to go cold turkey overnight.",
       "startSec": 24.32,
-      "endSec": 26.9
+      "endSec": 26.9,
+      "zh": "你不能指望我一夜之间就彻底戒掉。"
     },
     {
       "id": "englishpod-dialogue-0125-009",
       "text": "Look, there are other ways to quit.",
       "startSec": 26.9,
-      "endSec": 29.1
+      "endSec": 29.1,
+      "zh": "听着，还有其他戒烟的方法。"
     },
     {
       "id": "englishpod-dialogue-0125-010",
       "text": "You can try the nicotine patch or nicotine chewing gum.",
       "startSec": 29.56,
-      "endSec": 32.5
+      "endSec": 32.5,
+      "zh": "你可以试试尼古丁贴片或尼古丁口香糖。"
     },
     {
       "id": "englishpod-dialogue-0125-011",
       "text": "We spend a fortune on cigarettes every month, and now laws are cracking down and not allowing smoking in any public place.",
       "startSec": 32.86,
-      "endSec": 39.2
+      "endSec": 39.2,
+      "zh": "我们每个月在香烟上花一大笔钱，而且现在法律在严加管制，不允许在任何公共场所吸烟。"
     },
     {
       "id": "englishpod-dialogue-0125-012",
       "text": "It's not like you can just light up like before.",
       "startSec": 39.64,
-      "endSec": 41.92
+      "endSec": 41.92,
+      "zh": "你不可能像以前那样随便点烟了。"
     },
     {
       "id": "englishpod-dialogue-0125-013",
       "text": "I know, I know.",
       "startSec": 42.24,
-      "endSec": 43.18
+      "endSec": 43.18,
+      "zh": "我知道，我知道。"
     },
     {
       "id": "englishpod-dialogue-0125-014",
       "text": "I really am trying, but I don't have the willpower to just quit.",
       "startSec": 43.7,
-      "endSec": 47.5
+      "endSec": 47.5,
+      "zh": "我真的在努力，但我没有意志力说戒就戒。"
     },
     {
       "id": "englishpod-dialogue-0125-015",
       "text": "I can't fight with the urge to reach for my pack of smokes in the morning with coffee or after lunch.",
       "startSec": 47.9,
-      "endSec": 52.18
+      "endSec": 52.18,
+      "zh": "我抵挡不住早上喝咖啡时或午饭后想伸手拿烟的那股冲动。"
     },
     {
       "id": "englishpod-dialogue-0125-016",
       "text": "Please understand.",
       "startSec": 52.56,
-      "endSec": 53.56
+      "endSec": 53.56,
+      "zh": "请理解我。"
     },
     {
       "id": "englishpod-dialogue-0125-017",
       "text": "Fine!",
       "startSec": 54.06,
-      "endSec": 54.52
+      "endSec": 54.52,
+      "zh": "好吧！"
     },
     {
       "id": "englishpod-dialogue-0125-018",
       "text": "I want a divorce!",
       "startSec": 54.74,
-      "endSec": 55.48
+      "endSec": 55.48,
+      "zh": "我要离婚！"
     },
     {
       "id": "englishpod-dialogue-0125-019",
       "text": "I'm going to get my balls.",
       "startSec": 55.48,
-      "endSec": 55.74
+      "endSec": 55.74,
+      "zh": "我要去拿我的球。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "禁止吸烟！",
+  "contentZh": "EnglishPod.com\n啊，这里闻起来一股烟灰缸味儿。\n嗨，亲爱的，怎么了？\n你怎么这副表情？\n怎么了？\n我以为我们说好了你要戒烟的。\n不，我说的是我要少抽，这很不一样。\n你不能指望我一夜之间就彻底戒掉。\n听着，还有其他戒烟的方法。\n你可以试试尼古丁贴片或尼古丁口香糖。\n我们每个月在香烟上花一大笔钱，而且现在法律在严加管制，不允许在任何公共场所吸烟。\n你不可能像以前那样随便点烟了。\n我知道，我知道。\n我真的在努力，但我没有意志力说戒就戒。\n我抵挡不住早上喝咖啡时或午饭后想伸手拿烟的那股冲动。\n请理解我。\n好吧！\n我要离婚！\n我要去拿我的球。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "ec1d396cb7eb42ca2148ae436dabd244b35d5b36d4d426c42b49eaeba15ec506",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

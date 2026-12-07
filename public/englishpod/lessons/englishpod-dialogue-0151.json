@@ -14,190 +14,229 @@
       "id": "englishpod-dialogue-0151-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0151-002",
       "text": "Man, it's been forever!",
       "startSec": 7.12,
-      "endSec": 9.12
+      "endSec": 9.12,
+      "zh": "天哪，好久不见！"
     },
     {
       "id": "englishpod-dialogue-0151-003",
       "text": "What have you been up to lately?",
       "startSec": 9.38,
-      "endSec": 10.52
+      "endSec": 10.52,
+      "zh": "你最近在忙什么？"
     },
     {
       "id": "englishpod-dialogue-0151-004",
       "text": "I've been busy preparing for my exams, not to mention all the term papers I've had to write.",
       "startSec": 10.88,
-      "endSec": 15.98
+      "endSec": 15.98,
+      "zh": "我一直在忙着准备考试，更别提还有那么多学期论文要写。"
     },
     {
       "id": "englishpod-dialogue-0151-005",
       "text": "Same here.",
       "startSec": 16.2,
-      "endSec": 16.86
+      "endSec": 16.86,
+      "zh": "我也一样。"
     },
     {
       "id": "englishpod-dialogue-0151-006",
       "text": "I'm up to my neck in work, but at least we've got summer holidays after finals.",
       "startSec": 17.22,
-      "endSec": 20.68
+      "endSec": 20.68,
+      "zh": "我忙得不可开交，不过好在期末考试后就是暑假了。"
     },
     {
       "id": "englishpod-dialogue-0151-007",
       "text": "Where are you headed now?",
       "startSec": 21.16,
-      "endSec": 22.24
+      "endSec": 22.24,
+      "zh": "你现在要去哪儿？"
     },
     {
       "id": "englishpod-dialogue-0151-008",
       "text": "I'm going to my anthro class.",
       "startSec": 22.6,
-      "endSec": 23.9
+      "endSec": 23.9,
+      "zh": "我要去上人类学课。"
     },
     {
       "id": "englishpod-dialogue-0151-009",
       "text": "We've been focusing on Darwin all term, since it's the 200th anniversary of his birth or whatever.",
       "startSec": 24.26,
-      "endSec": 29.28
+      "endSec": 29.28,
+      "zh": "我们整个学期都在讲达尔文，因为今年是他诞辰200周年还是什么的。"
     },
     {
       "id": "englishpod-dialogue-0151-010",
       "text": "I'm sick and tired of Darwin, Darwin, Darwin!",
       "startSec": 29.52,
-      "endSec": 32.44
+      "endSec": 32.44,
+      "zh": "我真是受够了达尔文、达尔文、达尔文！"
     },
     {
       "id": "englishpod-dialogue-0151-011",
       "text": "What?",
       "startSec": 32.74,
-      "endSec": 33.16
+      "endSec": 33.16,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0151-012",
       "text": "Why?",
       "startSec": 33.38,
-      "endSec": 33.82
+      "endSec": 33.82,
+      "zh": "为什么？"
     },
     {
       "id": "englishpod-dialogue-0151-013",
       "text": "How can you not like Darwin?",
       "startSec": 34.06,
-      "endSec": 35.44
+      "endSec": 35.44,
+      "zh": "你怎么会不喜欢达尔文？"
     },
     {
       "id": "englishpod-dialogue-0151-014",
       "text": "His work turned thousands of years of ideas about creation on their head.",
       "startSec": 35.86,
-      "endSec": 39.74
+      "endSec": 39.74,
+      "zh": "他的研究彻底颠覆了几千年来关于创世的观念。"
     },
     {
       "id": "englishpod-dialogue-0151-015",
       "text": "His theory of evolution revolutionized the fields of biology and anthropology.",
       "startSec": 40.1,
-      "endSec": 44.34
+      "endSec": 44.34,
+      "zh": "他的进化论彻底改变了生物学和人类学领域。"
     },
     {
       "id": "englishpod-dialogue-0151-016",
       "text": "I don't like him.",
       "startSec": 44.82,
-      "endSec": 45.98
+      "endSec": 45.98,
+      "zh": "我不喜欢他。"
     },
     {
       "id": "englishpod-dialogue-0151-017",
       "text": "His theory of human evolution and natural selection is full of holes.",
       "startSec": 46.24,
-      "endSec": 49.92
+      "endSec": 49.92,
+      "zh": "他的人类进化和自然选择理论漏洞百出。"
     },
     {
       "id": "englishpod-dialogue-0151-018",
       "text": "It's not as solid as you make it out to be.",
       "startSec": 50.18,
-      "endSec": 52.1
+      "endSec": 52.1,
+      "zh": "它并不像你说的那么可靠。"
     },
     {
       "id": "englishpod-dialogue-0151-019",
       "text": "Say that again and you'll make enemies with half of the Academy not to mention your professors.",
       "startSec": 52.35,
-      "endSec": 57.33
+      "endSec": 57.33,
+      "zh": "你再说一遍，就会得罪半个学术界，更别提你的教授们了。"
     },
     {
       "id": "englishpod-dialogue-0151-020",
       "text": "Furthermore, the explanation proposed by Darwin about the origin of the species and the process of natural selection constitutes a grand step towards a coherent understanding of the world and its very beginnings.",
       "startSec": 57.65,
-      "endSec": 68.23
+      "endSec": 68.23,
+      "zh": "此外，达尔文提出的关于物种起源和自然选择过程的解释，是朝着连贯理解世界及其起源迈出的一大步。"
     },
     {
       "id": "englishpod-dialogue-0151-021",
       "text": "I'm not minimizing his huge contributions to science.",
       "startSec": 68.57,
-      "endSec": 71.97
+      "endSec": 71.97,
+      "zh": "我并不是在贬低他对科学的巨大贡献。"
     },
     {
       "id": "englishpod-dialogue-0151-022",
       "text": "It's just that his theory reminds me of the conundrum of the chicken and the egg.",
       "startSec": 72.25,
-      "endSec": 76.61
+      "endSec": 76.61,
+      "zh": "只是他的理论让我想起了鸡和蛋的难题。"
     },
     {
       "id": "englishpod-dialogue-0151-023",
       "text": "What are you talking about?",
       "startSec": 76.83,
-      "endSec": 78.35
+      "endSec": 78.35,
+      "zh": "你在说什么？"
     },
     {
       "id": "englishpod-dialogue-0151-024",
       "text": "Which came first?",
       "startSec": 78.45,
-      "endSec": 79.31
+      "endSec": 79.31,
+      "zh": "先有哪个？"
     },
     {
       "id": "englishpod-dialogue-0151-025",
       "text": "The chicken or the egg?",
       "startSec": 79.53,
-      "endSec": 80.43
+      "endSec": 80.43,
+      "zh": "鸡还是蛋？"
     },
     {
       "id": "englishpod-dialogue-0151-026",
       "text": "This is a classic logical problem, and I think it applies to Darwin's theory.",
       "startSec": 80.62,
-      "endSec": 84.8
+      "endSec": 84.8,
+      "zh": "这是一个经典的逻辑问题，我认为它适用于达尔文的理论。"
     },
     {
       "id": "englishpod-dialogue-0151-027",
       "text": "How did the very first living organism come to be?",
       "startSec": 85.12,
-      "endSec": 87.68
+      "endSec": 87.68,
+      "zh": "最初的生命体是如何产生的？"
     },
     {
       "id": "englishpod-dialogue-0151-028",
       "text": "Interesting.",
       "startSec": 88.12,
-      "endSec": 88.76
+      "endSec": 88.76,
+      "zh": "有意思。"
     },
     {
       "id": "englishpod-dialogue-0151-029",
       "text": "I think that question is better suited for my philosophy class.",
       "startSec": 89.44,
-      "endSec": 92.7
+      "endSec": 92.7,
+      "zh": "我觉得这个问题更适合在我的哲学课上讨论。"
     },
     {
       "id": "englishpod-dialogue-0151-030",
       "text": "In the meantime,",
       "startSec": 93.16,
-      "endSec": 93.9
+      "endSec": 93.9,
+      "zh": "与此同时，"
     },
     {
       "id": "englishpod-dialogue-0151-031",
       "text": "how about we settle this with a duel?",
       "startSec": 94.58,
-      "endSec": 97.06
+      "endSec": 97.06,
+      "zh": "我们不如用决斗来解决这个问题吧？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "达尔文的进化论",
+  "contentZh": "EnglishPod.com\n天哪，好久不见！\n你最近在忙什么？\n我一直在忙着准备考试，更别提还有那么多学期论文要写。\n我也一样。\n我忙得不可开交，不过好在期末考试后就是暑假了。\n你现在要去哪儿？\n我要去上人类学课。\n我们整个学期都在讲达尔文，因为今年是他诞辰200周年还是什么的。\n我真是受够了达尔文、达尔文、达尔文！\n什么？\n为什么？\n你怎么会不喜欢达尔文？\n他的研究彻底颠覆了几千年来关于创世的观念。\n他的进化论彻底改变了生物学和人类学领域。\n我不喜欢他。\n他的人类进化和自然选择理论漏洞百出。\n它并不像你说的那么可靠。\n你再说一遍，就会得罪半个学术界，更别提你的教授们了。\n此外，达尔文提出的关于物种起源和自然选择过程的解释，是朝着连贯理解世界及其起源迈出的一大步。\n我并不是在贬低他对科学的巨大贡献。\n只是他的理论让我想起了鸡和蛋的难题。\n你在说什么？\n先有哪个？\n鸡还是蛋？\n这是一个经典的逻辑问题，我认为它适用于达尔文的理论。\n最初的生命体是如何产生的？\n有意思。\n我觉得这个问题更适合在我的哲学课上讨论。\n与此同时，\n我们不如用决斗来解决这个问题吧？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "81e4200dc5249a228bdf2d6e1295aa0a90e345b71ad319568e74a99620b40dfd",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0004-001",
       "text": "EnglishPod.com",
       "startSec": 1.56,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0004-002",
       "text": "Like I told you before, we just don't have the resources to hire you an assistant.",
       "startSec": 11.5,
-      "endSec": 16.02
+      "endSec": 16.02,
+      "zh": "就像我之前告诉你的，我们实在没有资源给你雇一个助手。"
     },
     {
       "id": "englishpod-dialogue-0004-003",
       "text": "I understand that, but the fact is we're understaffed.",
       "startSec": 16.44,
-      "endSec": 19.76
+      "endSec": 19.76,
+      "zh": "我明白，但事实是我们人手不足。"
     },
     {
       "id": "englishpod-dialogue-0004-004",
       "text": "The timing is just not right.",
       "startSec": 20.02,
-      "endSec": 21.6
+      "endSec": 21.6,
+      "zh": "时机就是不对。"
     },
     {
       "id": "englishpod-dialogue-0004-005",
       "text": "The economy's bad and it's too risky to take on new staff.",
       "startSec": 21.88,
-      "endSec": 24.82
+      "endSec": 24.82,
+      "zh": "经济不景气，招新人风险太大了。"
     },
     {
       "id": "englishpod-dialogue-0004-006",
       "text": "Yeah, I guess you're right.",
       "startSec": 25.54,
-      "endSec": 26.54
+      "endSec": 26.54,
+      "zh": "是啊，我想你说得对。"
     },
     {
       "id": "englishpod-dialogue-0004-007",
       "text": "Here's an idea.",
       "startSec": 27.08,
-      "endSec": 27.76
+      "endSec": 27.76,
+      "zh": "我有个主意。"
     },
     {
       "id": "englishpod-dialogue-0004-008",
       "text": "What if we hire an intern?",
       "startSec": 28.2,
-      "endSec": 29.24
+      "endSec": 29.24,
+      "zh": "我们雇个实习生怎么样？"
     },
     {
       "id": "englishpod-dialogue-0004-009",
       "text": "She would take some of the weight off my shoulders.",
       "startSec": 29.84,
-      "endSec": 31.66
+      "endSec": 31.66,
+      "zh": "她能帮我分担一些压力。"
     },
     {
       "id": "englishpod-dialogue-0004-010",
       "text": "She?",
       "startSec": 32.34,
-      "endSec": 32.8
+      "endSec": 32.8,
+      "zh": "她？"
     },
     {
       "id": "englishpod-dialogue-0004-011",
       "text": "Yeah, you know.",
       "startSec": 33.3,
-      "endSec": 34.08
+      "endSec": 34.08,
+      "zh": "是啊，你知道的。"
     },
     {
       "id": "englishpod-dialogue-0004-012",
       "text": "A recent graduate, she could give me a hand with some of these projects and we could keep our costs down.",
       "startSec": 34.34,
-      "endSec": 38.58
+      "endSec": 38.58,
+      "zh": "一个刚毕业的学生，她可以帮我处理一些项目，我们还能控制成本。"
     },
     {
       "id": "englishpod-dialogue-0004-013",
       "text": "That sounds reasonable.",
       "startSec": 39.14,
-      "endSec": 40.42
+      "endSec": 40.42,
+      "zh": "听起来挺合理的。"
     },
     {
       "id": "englishpod-dialogue-0004-014",
       "text": "Let me see what I can do.",
       "startSec": 40.78,
-      "endSec": 42.06
+      "endSec": 42.06,
+      "zh": "我看看我能做些什么。"
     },
     {
       "id": "englishpod-dialogue-0004-015",
       "text": "Tony, I'd like to introduce you to your new assistant.",
       "startSec": 49.18,
-      "endSec": 51.82
+      "endSec": 51.82,
+      "zh": "托尼，我想给你介绍一下你的新助手。"
     },
     {
       "id": "englishpod-dialogue-0004-016",
       "text": "Okay, great!",
       "startSec": 52.5,
-      "endSec": 53.36
+      "endSec": 53.36,
+      "zh": "好的，太棒了！"
     },
     {
       "id": "englishpod-dialogue-0004-017",
       "text": "Let's meet her!",
       "startSec": 53.64,
-      "endSec": 54.28
+      "endSec": 54.28,
+      "zh": "我们见见她吧！"
     },
     {
       "id": "englishpod-dialogue-0004-018",
       "text": "Hi, I'm Adam.",
       "startSec": 56.82,
-      "endSec": 57.78
+      "endSec": 57.78,
+      "zh": "嗨，我是亚当。"
     },
     {
       "id": "englishpod-dialogue-0004-019",
       "text": "Oh, hi, I'm Tony.",
       "startSec": 57.78,
-      "endSec": 60.66
+      "endSec": 60.66,
+      "zh": "哦，嗨，我是托尼。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "我需要一个助手！",
+  "contentZh": "EnglishPod.com\n就像我之前告诉你的，我们实在没有资源给你雇一个助手。\n我明白，但事实是我们人手不足。\n时机就是不对。\n经济不景气，招新人风险太大了。\n是啊，我想你说得对。\n我有个主意。\n我们雇个实习生怎么样？\n她能帮我分担一些压力。\n她？\n是啊，你知道的。\n一个刚毕业的学生，她可以帮我处理一些项目，我们还能控制成本。\n听起来挺合理的。\n我看看我能做些什么。\n托尼，我想给你介绍一下你的新助手。\n好的，太棒了！\n我们见见她吧！\n嗨，我是亚当。\n哦，嗨，我是托尼。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "e8b0f537ba78326a978020af597b6b20226ef8522f890a6b214cff9a9a56915a",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

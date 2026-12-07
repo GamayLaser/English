@@ -14,178 +14,215 @@
       "id": "englishpod-dialogue-0153-001",
       "text": "EnglishPod.com",
       "startSec": 1.54,
-      "endSec": 2.58
+      "endSec": 2.58,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0153-002",
       "text": "Tom, how are you?",
       "startSec": 6.36,
-      "endSec": 8.6
+      "endSec": 8.6,
+      "zh": "汤姆，你好吗？"
     },
     {
       "id": "englishpod-dialogue-0153-003",
       "text": "Hey, we missed you at the party last night.",
       "startSec": 8.72,
-      "endSec": 10.45
+      "endSec": 10.45,
+      "zh": "嘿，我们昨晚在聚会上没见到你。"
     },
     {
       "id": "englishpod-dialogue-0153-004",
       "text": "Are you okay?",
       "startSec": 10.45,
-      "endSec": 11.02
+      "endSec": 11.02,
+      "zh": "你没事吧？"
     },
     {
       "id": "englishpod-dialogue-0153-005",
       "text": "I don't know.",
       "startSec": 11.6,
-      "endSec": 12.58
+      "endSec": 12.58,
+      "zh": "我不知道。"
     },
     {
       "id": "englishpod-dialogue-0153-006",
       "text": "I didn't really feel like going out.",
       "startSec": 12.8,
-      "endSec": 14.76
+      "endSec": 14.76,
+      "zh": "我不太想出门。"
     },
     {
       "id": "englishpod-dialogue-0153-007",
       "text": "I guess I'm feeling a little homesick.",
       "startSec": 15.1,
-      "endSec": 17.1
+      "endSec": 17.1,
+      "zh": "我想我有点想家了。"
     },
     {
       "id": "englishpod-dialogue-0153-008",
       "text": "Come on.",
       "startSec": 17.34,
-      "endSec": 17.98
+      "endSec": 17.98,
+      "zh": "别这样。"
     },
     {
       "id": "englishpod-dialogue-0153-009",
       "text": "We've been through this already.",
       "startSec": 18.16,
-      "endSec": 19.52
+      "endSec": 19.52,
+      "zh": "我们已经经历过这个了。"
     },
     {
       "id": "englishpod-dialogue-0153-010",
       "text": "Look, I know the adjustment was hard when you first got here, but we agree that you were going to try and deal with it.",
       "startSec": 19.7,
-      "endSec": 25.26
+      "endSec": 25.26,
+      "zh": "听着，我知道你刚来的时候适应很难，但我们说好了你会试着去应对的。"
     },
     {
       "id": "englishpod-dialogue-0153-011",
       "text": "I was.",
       "startSec": 25.68,
-      "endSec": 26.56
+      "endSec": 26.56,
+      "zh": "我是试了。"
     },
     {
       "id": "englishpod-dialogue-0153-012",
       "text": "It's just that the holidays are coming up and I won't be able to go home because I can't afford the airfare.",
       "startSec": 26.92,
-      "endSec": 32.22
+      "endSec": 32.22,
+      "zh": "只是假期快到了，我回不了家，因为我买不起机票。"
     },
     {
       "id": "englishpod-dialogue-0153-013",
       "text": "I'm just longing for some of the comforts of home, like my mom's cooking and being around my family.",
       "startSec": 32.54,
-      "endSec": 38.22
+      "endSec": 38.22,
+      "zh": "我只是渴望一些家的舒适，比如我妈妈做的菜，还有和家人在一起。"
     },
     {
       "id": "englishpod-dialogue-0153-014",
       "text": "Yeah, it can get pretty lonely over the holidays.",
       "startSec": 38.76,
-      "endSec": 41.58
+      "endSec": 41.58,
+      "zh": "是啊，假期的时候确实会很孤单。"
     },
     {
       "id": "englishpod-dialogue-0153-015",
       "text": "When I first got here, I'd get depressed and nostalgic for anything that reminded me of home.",
       "startSec": 42.04,
-      "endSec": 46.7
+      "endSec": 46.7,
+      "zh": "我刚来的时候，也会感到沮丧，怀念任何让我想起家的东西。"
     },
     {
       "id": "englishpod-dialogue-0153-016",
       "text": "I almost let it get to me, but then I started going out, keeping myself busy, and before I knew it, I was used to it.",
       "startSec": 47.08,
-      "endSec": 52.48
+      "endSec": 52.48,
+      "zh": "我差点让它影响到我，但后来我开始出去走走，让自己忙起来，不知不觉就习惯了。"
     },
     {
       "id": "englishpod-dialogue-0153-017",
       "text": "I see what you mean, but I'm still bummed out.",
       "startSec": 52.8,
-      "endSec": 56.1
+      "endSec": 56.1,
+      "zh": "我明白你的意思，但我还是心情不好。"
     },
     {
       "id": "englishpod-dialogue-0153-018",
       "text": "Okay, how does this sound?",
       "startSec": 56.56,
-      "endSec": 58.34
+      "endSec": 58.34,
+      "zh": "好吧，这样怎么样？"
     },
     {
       "id": "englishpod-dialogue-0153-019",
       "text": "Let's get you suited up and hit the dance club tonight.",
       "startSec": 58.72,
-      "endSec": 61.4
+      "endSec": 61.4,
+      "zh": "我们把你打扮一下，今晚去舞厅玩。"
     },
     {
       "id": "englishpod-dialogue-0153-020",
       "text": "I hear that an awesome DJ is playing and there will be a lot of pretty single girls there.",
       "startSec": 61.68,
-      "endSec": 66.6
+      "endSec": 66.6,
+      "zh": "我听说有个很棒的DJ在打碟，而且那里会有很多漂亮的单身女孩。"
     },
     {
       "id": "englishpod-dialogue-0153-021",
       "text": "You know, I could really go for that.",
       "startSec": 66.94,
-      "endSec": 69.2
+      "endSec": 69.2,
+      "zh": "这样吧，我还真想去。"
     },
     {
       "id": "englishpod-dialogue-0153-022",
       "text": "You don't mind being my wingman for tonight?",
       "startSec": 69.78,
-      "endSec": 72.08
+      "endSec": 72.08,
+      "zh": "你不介意今晚当我的搭档吧？"
     },
     {
       "id": "englishpod-dialogue-0153-023",
       "text": "Not at all.",
       "startSec": 72.44,
-      "endSec": 73.24
+      "endSec": 73.24,
+      "zh": "一点也不。"
     },
     {
       "id": "englishpod-dialogue-0153-024",
       "text": "It'll be fun.",
       "startSec": 73.6,
-      "endSec": 74.42
+      "endSec": 74.42,
+      "zh": "会很有趣的。"
     },
     {
       "id": "englishpod-dialogue-0153-025",
       "text": "It will be like a boys night out.",
       "startSec": 74.84,
-      "endSec": 76.5
+      "endSec": 76.5,
+      "zh": "就像男生的夜晚外出。"
     },
     {
       "id": "englishpod-dialogue-0153-026",
       "text": "Well, kinda.",
       "startSec": 76.78,
-      "endSec": 77.92
+      "endSec": 77.92,
+      "zh": "嗯，差不多吧。"
     },
     {
       "id": "englishpod-dialogue-0153-027",
       "text": "Great!",
       "startSec": 78.3,
-      "endSec": 78.78
+      "endSec": 78.78,
+      "zh": "太好了！"
     },
     {
       "id": "englishpod-dialogue-0153-028",
       "text": "I must warn you though, whatever happens, don't let me go on a drinking binge.",
       "startSec": 79.2,
-      "endSec": 83.64
+      "endSec": 83.64,
+      "zh": "不过我得提醒你，不管发生什么，别让我狂饮。"
     },
     {
       "id": "englishpod-dialogue-0153-029",
       "text": "Trust me, it's not a pretty picture.",
       "startSec": 83.98,
-      "endSec": 85.88
+      "endSec": 85.88,
+      "zh": "相信我，那画面可不好看。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "想家",
+  "contentZh": "EnglishPod.com\n汤姆，你好吗？\n嘿，我们昨晚在聚会上没见到你。\n你没事吧？\n我不知道。\n我不太想出门。\n我想我有点想家了。\n别这样。\n我们已经经历过这个了。\n听着，我知道你刚来的时候适应很难，但我们说好了你会试着去应对的。\n我是试了。\n只是假期快到了，我回不了家，因为我买不起机票。\n我只是渴望一些家的舒适，比如我妈妈做的菜，还有和家人在一起。\n是啊，假期的时候确实会很孤单。\n我刚来的时候，也会感到沮丧，怀念任何让我想起家的东西。\n我差点让它影响到我，但后来我开始出去走走，让自己忙起来，不知不觉就习惯了。\n我明白你的意思，但我还是心情不好。\n好吧，这样怎么样？\n我们把你打扮一下，今晚去舞厅玩。\n我听说有个很棒的DJ在打碟，而且那里会有很多漂亮的单身女孩。\n这样吧，我还真想去。\n你不介意今晚当我的搭档吧？\n一点也不。\n会很有趣的。\n就像男生的夜晚外出。\n嗯，差不多吧。\n太好了！\n不过我得提醒你，不管发生什么，别让我狂饮。\n相信我，那画面可不好看。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "63dbb492c1323e2047b49b61096a2255f8d20cfcdd73f7eaf60be76e5d3e861b",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

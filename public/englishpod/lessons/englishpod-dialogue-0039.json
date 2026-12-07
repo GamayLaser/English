@@ -14,130 +14,159 @@
       "id": "englishpod-dialogue-0039-001",
       "text": "I",
       "startSec": 2.24,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "我"
     },
     {
       "id": "englishpod-dialogue-0039-002",
       "text": "heard you were on a date last night.",
       "startSec": 8.56,
-      "endSec": 10.22
+      "endSec": 10.22,
+      "zh": "听说你昨晚去约会了。"
     },
     {
       "id": "englishpod-dialogue-0039-003",
       "text": "So how did it go?",
       "startSec": 10.34,
-      "endSec": 11.34
+      "endSec": 11.34,
+      "zh": "那怎么样？"
     },
     {
       "id": "englishpod-dialogue-0039-004",
       "text": "I want all the juicy details.",
       "startSec": 11.34,
-      "endSec": 13.14
+      "endSec": 13.14,
+      "zh": "我想听所有劲爆细节。"
     },
     {
       "id": "englishpod-dialogue-0039-005",
       "text": "Um, well...",
       "startSec": 13.6,
-      "endSec": 14.8
+      "endSec": 14.8,
+      "zh": "呃，这个……"
     },
     {
       "id": "englishpod-dialogue-0039-006",
       "text": "Actually, we had a fantastic time last night.",
       "startSec": 15.94,
-      "endSec": 18.94
+      "endSec": 18.94,
+      "zh": "其实，我们昨晚过得特别开心。"
     },
     {
       "id": "englishpod-dialogue-0039-007",
       "text": "He was amazing.",
       "startSec": 19.34,
-      "endSec": 21.14
+      "endSec": 21.14,
+      "zh": "他太棒了。"
     },
     {
       "id": "englishpod-dialogue-0039-008",
       "text": "Okay, now you really have to fill me in.",
       "startSec": 21.52,
-      "endSec": 23.98
+      "endSec": 23.98,
+      "zh": "好吧，现在你真得跟我好好说说了。"
     },
     {
       "id": "englishpod-dialogue-0039-009",
       "text": "What's he like?",
       "startSec": 24.26,
-      "endSec": 25.06
+      "endSec": 25.06,
+      "zh": "他是什么样的人？"
     },
     {
       "id": "englishpod-dialogue-0039-010",
       "text": "He's really good looking.",
       "startSec": 25.44,
-      "endSec": 26.72
+      "endSec": 26.72,
+      "zh": "他长得特别帅。"
     },
     {
       "id": "englishpod-dialogue-0039-011",
       "text": "He's quite tall, around 6'1\".",
       "startSec": 26.92,
-      "endSec": 29.04
+      "endSec": 29.04,
+      "zh": "他挺高的，大概一米八五。"
     },
     {
       "id": "englishpod-dialogue-0039-012",
       "text": "He's in his early 30s and he's got the most beautiful dark brown eyes.",
       "startSec": 29.4,
-      "endSec": 33.8
+      "endSec": 33.8,
+      "zh": "他三十出头，有一双特别漂亮的深棕色眼睛。"
     },
     {
       "id": "englishpod-dialogue-0039-013",
       "text": "He sounds hot!",
       "startSec": 35.12,
-      "endSec": 36.46
+      "endSec": 36.46,
+      "zh": "听起来很性感！"
     },
     {
       "id": "englishpod-dialogue-0039-014",
       "text": "What does he do for a living?",
       "startSec": 36.64,
-      "endSec": 37.96
+      "endSec": 37.96,
+      "zh": "他做什么工作？"
     },
     {
       "id": "englishpod-dialogue-0039-015",
       "text": "You know what?",
       "startSec": 38.1,
-      "endSec": 38.96
+      "endSec": 38.96,
+      "zh": "这样吧，"
     },
     {
       "id": "englishpod-dialogue-0039-016",
       "text": "This is the best part.",
       "startSec": 39.28,
-      "endSec": 40.52
+      "endSec": 40.52,
+      "zh": "这是最棒的部分。"
     },
     {
       "id": "englishpod-dialogue-0039-017",
       "text": "David is a junior investment banker at Fortune Bank, so he's got a great career path ahead of him.",
       "startSec": 40.9,
-      "endSec": 46.54
+      "endSec": 46.54,
+      "zh": "大卫是财富银行的初级投资银行家，所以他的职业前景非常好。"
     },
     {
       "id": "englishpod-dialogue-0039-018",
       "text": "Hold on a sec.",
       "startSec": 47.48,
-      "endSec": 48.28
+      "endSec": 48.28,
+      "zh": "等一下。"
     },
     {
       "id": "englishpod-dialogue-0039-019",
       "text": "His name is David?",
       "startSec": 48.46,
-      "endSec": 49.54
+      "endSec": 49.54,
+      "zh": "他叫大卫？"
     },
     {
       "id": "englishpod-dialogue-0039-020",
       "text": "Yeah.",
       "startSec": 49.64,
-      "endSec": 50.26
+      "endSec": 50.26,
+      "zh": "是啊。"
     },
     {
       "id": "englishpod-dialogue-0039-021",
       "text": "That's my brother!",
       "startSec": 50.76,
-      "endSec": 52.06
+      "endSec": 52.06,
+      "zh": "那是我哥哥！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "我的新男友",
+  "contentZh": "我\n听说你昨晚去约会了。\n那怎么样？\n我想听所有劲爆细节。\n呃，这个……\n其实，我们昨晚过得特别开心。\n他太棒了。\n好吧，现在你真得跟我好好说说了。\n他是什么样的人？\n他长得特别帅。\n他挺高的，大概一米八五。\n他三十出头，有一双特别漂亮的深棕色眼睛。\n听起来很性感！\n他做什么工作？\n这样吧，\n这是最棒的部分。\n大卫是财富银行的初级投资银行家，所以他的职业前景非常好。\n等一下。\n他叫大卫？\n是啊。\n那是我哥哥！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "9b924eaf5a8f14b2ad56e39123ab40f7d67add40163e19f72de56e69d8d29355",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

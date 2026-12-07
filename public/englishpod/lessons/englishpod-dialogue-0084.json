@@ -14,160 +14,194 @@
       "id": "englishpod-dialogue-0084-001",
       "text": "EnglishPod.com",
       "startSec": 1.28,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0084-002",
       "text": "Hello, sir.",
       "startSec": 6.74,
-      "endSec": 7.72
+      "endSec": 7.72,
+      "zh": "您好，先生。"
     },
     {
       "id": "englishpod-dialogue-0084-003",
       "text": "How can I help you?",
       "startSec": 8.02,
-      "endSec": 8.96
+      "endSec": 8.96,
+      "zh": "有什么可以帮您的吗？"
     },
     {
       "id": "englishpod-dialogue-0084-004",
       "text": "Yes, I need this prescription, please.",
       "startSec": 9.32,
-      "endSec": 12.02
+      "endSec": 12.02,
+      "zh": "是的，请帮我配一下这个处方。"
     },
     {
       "id": "englishpod-dialogue-0084-005",
       "text": "Let's see.",
       "startSec": 12.42,
-      "endSec": 13.26
+      "endSec": 13.26,
+      "zh": "让我看看。"
     },
     {
       "id": "englishpod-dialogue-0084-006",
       "text": "Okay, so 50 milligrams of Prozac.",
       "startSec": 13.5,
-      "endSec": 16.34
+      "endSec": 16.34,
+      "zh": "好的，50毫克的百忧解。"
     },
     {
       "id": "englishpod-dialogue-0084-007",
       "text": "Would you prefer this in capsule or tablet?",
       "startSec": 16.58,
-      "endSec": 18.8
+      "endSec": 18.8,
+      "zh": "您想要胶囊还是片剂？"
     },
     {
       "id": "englishpod-dialogue-0084-008",
       "text": "Capsules are fine.",
       "startSec": 19.06,
-      "endSec": 19.8
+      "endSec": 19.8,
+      "zh": "胶囊就行。"
     },
     {
       "id": "englishpod-dialogue-0084-009",
       "text": "Okay.",
       "startSec": 20.32,
-      "endSec": 20.84
+      "endSec": 20.84,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0084-010",
       "text": "You should take one capsule three times a day.",
       "startSec": 20.98,
-      "endSec": 23.54
+      "endSec": 23.54,
+      "zh": "您应该每天服用三次，每次一粒胶囊。"
     },
     {
       "id": "englishpod-dialogue-0084-011",
       "text": "Be sure not to take it on an empty stomach and also don't ever mix it with alcohol.",
       "startSec": 23.86,
-      "endSec": 28.52
+      "endSec": 28.52,
+      "zh": "注意不要空腹服用，也绝对不要和酒精混用。"
     },
     {
       "id": "englishpod-dialogue-0084-012",
       "text": "Ah, yes I know.",
       "startSec": 28.52,
-      "endSec": 30.0
+      "endSec": 30.0,
+      "zh": "啊，是的，我知道。"
     },
     {
       "id": "englishpod-dialogue-0084-013",
       "text": "It's not the first time I'm taking this.",
       "startSec": 30.34,
-      "endSec": 31.66
+      "endSec": 31.66,
+      "zh": "我不是第一次吃这个药了。"
     },
     {
       "id": "englishpod-dialogue-0084-014",
       "text": "Don't worry, I won't overdose.",
       "startSec": 31.92,
-      "endSec": 33.16
+      "endSec": 33.16,
+      "zh": "别担心，我不会过量服用的。"
     },
     {
       "id": "englishpod-dialogue-0084-015",
       "text": "Okay, anything else I can get you?",
       "startSec": 34.5,
-      "endSec": 36.3
+      "endSec": 36.3,
+      "zh": "好的，还需要别的吗？"
     },
     {
       "id": "englishpod-dialogue-0084-016",
       "text": "Oh yes, I almost forgot.",
       "startSec": 37.4,
-      "endSec": 39.08
+      "endSec": 39.08,
+      "zh": "哦，对了，我差点忘了。"
     },
     {
       "id": "englishpod-dialogue-0084-017",
       "text": "Can I also get some eye drops and some condoms?",
       "startSec": 39.34,
-      "endSec": 42.58
+      "endSec": 42.58,
+      "zh": "能再给我拿点眼药水和一些避孕套吗？"
     },
     {
       "id": "englishpod-dialogue-0084-018",
       "text": "Sure.",
       "startSec": 43.12,
-      "endSec": 43.5
+      "endSec": 43.5,
+      "zh": "当然可以。"
     },
     {
       "id": "englishpod-dialogue-0084-019",
       "text": "Darn condoms aren't registered in our system.",
       "startSec": 45.22,
-      "endSec": 47.42
+      "endSec": 47.42,
+      "zh": "糟糕，避孕套在我们的系统里没有登记。"
     },
     {
       "id": "englishpod-dialogue-0084-020",
       "text": "Oh well, that's okay.",
       "startSec": 47.76,
-      "endSec": 48.8
+      "endSec": 48.8,
+      "zh": "哦，没关系。"
     },
     {
       "id": "englishpod-dialogue-0084-021",
       "text": "I'll get some later, thanks.",
       "startSec": 49.0,
-      "endSec": 49.98
+      "endSec": 49.98,
+      "zh": "我晚点再买，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0084-022",
       "text": "Really, it's no problem.",
       "startSec": 50.24,
-      "endSec": 51.28
+      "endSec": 51.28,
+      "zh": "真的，没问题的。"
     },
     {
       "id": "englishpod-dialogue-0084-023",
       "text": "Just hang on there a sec.",
       "startSec": 51.84,
-      "endSec": 53.28
+      "endSec": 53.28,
+      "zh": "您稍等一下。"
     },
     {
       "id": "englishpod-dialogue-0084-024",
       "text": "Can I get a price check on Funtimes Ribbed Connems, please.",
       "startSec": 55.02,
-      "endSec": 58.24
+      "endSec": 58.24,
+      "zh": "请帮我查一下“欢乐时光”螺纹避孕套的价格。"
     },
     {
       "id": "englishpod-dialogue-0084-025",
       "text": "Oh.",
       "startSec": 58.7,
-      "endSec": 59.02
+      "endSec": 59.02,
+      "zh": "哦。"
     },
     {
       "id": "englishpod-dialogue-0084-026",
       "text": "Wow.",
       "startSec": 59.02,
-      "endSec": 59.28
+      "endSec": 59.28,
+      "zh": "哇。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "在药店",
+  "contentZh": "EnglishPod.com\n您好，先生。\n有什么可以帮您的吗？\n是的，请帮我配一下这个处方。\n让我看看。\n好的，50毫克的百忧解。\n您想要胶囊还是片剂？\n胶囊就行。\n好的。\n您应该每天服用三次，每次一粒胶囊。\n注意不要空腹服用，也绝对不要和酒精混用。\n啊，是的，我知道。\n我不是第一次吃这个药了。\n别担心，我不会过量服用的。\n好的，还需要别的吗？\n哦，对了，我差点忘了。\n能再给我拿点眼药水和一些避孕套吗？\n当然可以。\n糟糕，避孕套在我们的系统里没有登记。\n哦，没关系。\n我晚点再买，谢谢。\n真的，没问题的。\n您稍等一下。\n请帮我查一下“欢乐时光”螺纹避孕套的价格。\n哦。\n哇。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "e03e550a4e562d625d4bddd4f81607dc3beb73f29896ef22cf1c1aeaa9c776f1",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

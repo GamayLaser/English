@@ -14,82 +14,103 @@
       "id": "englishpod-dialogue-0073-001",
       "text": "EnglishPod.com",
       "startSec": 0.0,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0073-002",
       "text": "Honey, that's my pinky.",
       "startSec": 35.0,
-      "endSec": 36.76
+      "endSec": 36.76,
+      "zh": "亲爱的，那是我的小指。"
     },
     {
       "id": "englishpod-dialogue-0073-003",
       "text": "The ring goes on the ring finger.",
       "startSec": 37.34,
-      "endSec": 39.38
+      "endSec": 39.38,
+      "zh": "戒指要戴在无名指上。"
     },
     {
       "id": "englishpod-dialogue-0073-004",
       "text": "This one?",
       "startSec": 40.34,
-      "endSec": 41.16
+      "endSec": 41.16,
+      "zh": "这根吗？"
     },
     {
       "id": "englishpod-dialogue-0073-005",
       "text": "That's my index finger.",
       "startSec": 41.96,
-      "endSec": 43.78
+      "endSec": 43.78,
+      "zh": "那是我的食指。"
     },
     {
       "id": "englishpod-dialogue-0073-006",
       "text": "No, right.",
       "startSec": 44.32,
-      "endSec": 44.8
+      "endSec": 44.8,
+      "zh": "不，是右边。"
     },
     {
       "id": "englishpod-dialogue-0073-007",
       "text": "This one, right?",
       "startSec": 45.6,
-      "endSec": 46.6
+      "endSec": 46.6,
+      "zh": "这根，对吧？"
     },
     {
       "id": "englishpod-dialogue-0073-008",
       "text": "That's the thumb, Nick.",
       "startSec": 48.26,
-      "endSec": 49.72
+      "endSec": 49.72,
+      "zh": "那是大拇指，尼克。"
     },
     {
       "id": "englishpod-dialogue-0073-009",
       "text": "Okay, I got it.",
       "startSec": 50.86,
-      "endSec": 52.08
+      "endSec": 52.08,
+      "zh": "好，我知道了。"
     },
     {
       "id": "englishpod-dialogue-0073-010",
       "text": "This is the ring finger.",
       "startSec": 52.62,
-      "endSec": 54.0
+      "endSec": 54.0,
+      "zh": "这是无名指。"
     },
     {
       "id": "englishpod-dialogue-0073-011",
       "text": "That's my middle finger, Nick.",
       "startSec": 54.38,
-      "endSec": 55.92
+      "endSec": 55.92,
+      "zh": "那是我的中指，尼克。"
     },
     {
       "id": "englishpod-dialogue-0073-012",
       "text": "This is my ring finger.",
       "startSec": 56.36,
-      "endSec": 57.76
+      "endSec": 57.76,
+      "zh": "这是我的无名指。"
     },
     {
       "id": "englishpod-dialogue-0073-013",
       "text": "Oh.",
       "startSec": 57.76,
-      "endSec": 58.42
+      "endSec": 58.42,
+      "zh": "哦。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "哪根手指？",
+  "contentZh": "EnglishPod.com\n亲爱的，那是我的小指。\n戒指要戴在无名指上。\n这根吗？\n那是我的食指。\n不，是右边。\n这根，对吧？\n那是大拇指，尼克。\n好，我知道了。\n这是无名指。\n那是我的中指，尼克。\n这是我的无名指。\n哦。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "7fe4f7126ef05a693f2453b0b7ae8a47b5f6619a8d08771ce5ccfcc542214121",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

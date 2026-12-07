@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0211-001",
       "text": "EnglishPod.com Hey,",
       "startSec": 1.34,
-      "endSec": 3.58
+      "endSec": 3.58,
+      "zh": "EnglishPod.com 嘿，"
     },
     {
       "id": "englishpod-dialogue-0211-002",
       "text": "why did you take that money?",
       "startSec": 6.25,
-      "endSec": 7.95
+      "endSec": 7.95,
+      "zh": "你为什么拿那笔钱？"
     },
     {
       "id": "englishpod-dialogue-0211-003",
       "text": "You are such a cheater!",
       "startSec": 8.33,
-      "endSec": 10.09
+      "endSec": 10.09,
+      "zh": "你真是个骗子！"
     },
     {
       "id": "englishpod-dialogue-0211-004",
       "text": "I should send you to jail!",
       "startSec": 10.11,
-      "endSec": 11.65
+      "endSec": 11.65,
+      "zh": "我应该把你送进监狱！"
     },
     {
       "id": "englishpod-dialogue-0211-005",
       "text": "I am not cheating!",
       "startSec": 11.95,
-      "endSec": 13.07
+      "endSec": 13.07,
+      "zh": "我没有作弊！"
     },
     {
       "id": "englishpod-dialogue-0211-006",
       "text": "When you pass go, you collect two hundred dollars.",
       "startSec": 13.35,
-      "endSec": 15.81
+      "endSec": 15.81,
+      "zh": "当你经过起点时，你可以收两百美元。"
     },
     {
       "id": "englishpod-dialogue-0211-007",
       "text": "Everyone knows that!",
       "startSec": 16.09,
-      "endSec": 17.47
+      "endSec": 17.47,
+      "zh": "每个人都知道！"
     },
     {
       "id": "englishpod-dialogue-0211-008",
       "text": "Well, you can't just take the money.",
       "startSec": 18.13,
-      "endSec": 20.71
+      "endSec": 20.71,
+      "zh": "嗯，你不能直接拿钱。"
     },
     {
       "id": "englishpod-dialogue-0211-009",
       "text": "You have to ask the bank for money.",
       "startSec": 20.99,
-      "endSec": 22.93
+      "endSec": 22.93,
+      "zh": "你必须向银行要钱。"
     },
     {
       "id": "englishpod-dialogue-0211-010",
       "text": "And I'm the banker.",
       "startSec": 23.01,
-      "endSec": 24.05
+      "endSec": 24.05,
+      "zh": "而我就是银行。"
     },
     {
       "id": "englishpod-dialogue-0211-011",
       "text": "Banker?",
       "startSec": 24.57,
-      "endSec": 25.21
+      "endSec": 25.21,
+      "zh": "银行？"
     },
     {
       "id": "englishpod-dialogue-0211-012",
       "text": "Yes?",
       "startSec": 25.57,
-      "endSec": 26.11
+      "endSec": 26.11,
+      "zh": "什么事？"
     },
     {
       "id": "englishpod-dialogue-0211-013",
       "text": "Can I have my two hundred dollars, please?",
       "startSec": 26.55,
-      "endSec": 28.55
+      "endSec": 28.55,
+      "zh": "请问我能拿我的两百美元吗？"
     },
     {
       "id": "englishpod-dialogue-0211-014",
       "text": "Sure.",
       "startSec": 29.39,
-      "endSec": 29.79
+      "endSec": 29.79,
+      "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0211-015",
       "text": "Here you are, two hundred dollars.",
       "startSec": 30.03,
-      "endSec": 31.83
+      "endSec": 31.83,
+      "zh": "给你，两百美元。"
     },
     {
       "id": "englishpod-dialogue-0211-016",
       "text": "Thank you, please come again.",
       "startSec": 32.17,
-      "endSec": 33.83
+      "endSec": 33.83,
+      "zh": "谢谢，欢迎再来。"
     },
     {
       "id": "englishpod-dialogue-0211-017",
       "text": "Now it's my turn to roll the dice.",
       "startSec": 34.13,
-      "endSec": 35.63
+      "endSec": 35.63,
+      "zh": "现在轮到我掷骰子了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "大富翁游戏中的争执",
+  "contentZh": "EnglishPod.com 嘿，\n你为什么拿那笔钱？\n你真是个骗子！\n我应该把你送进监狱！\n我没有作弊！\n当你经过起点时，你可以收两百美元。\n每个人都知道！\n嗯，你不能直接拿钱。\n你必须向银行要钱。\n而我就是银行。\n银行？\n什么事？\n请问我能拿我的两百美元吗？\n当然。\n给你，两百美元。\n谢谢，欢迎再来。\n现在轮到我掷骰子了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "400b87f1c7049b94a05d65a56c02aac678b951ec5206029bd958e5e7f7f1ea10",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

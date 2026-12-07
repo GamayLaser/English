@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0009-001",
       "text": "EnglishPod.com",
       "startSec": 1.32,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0009-002",
       "text": "Those people in front of us are making so much noise.",
       "startSec": 16.18,
-      "endSec": 19.08
+      "endSec": 19.08,
+      "zh": "我们前面那些人太吵了。"
     },
     {
       "id": "englishpod-dialogue-0009-003",
       "text": "It's so inconsiderate.",
       "startSec": 19.52,
-      "endSec": 20.84
+      "endSec": 20.84,
+      "zh": "真不为别人着想。"
     },
     {
       "id": "englishpod-dialogue-0009-004",
       "text": "Don't worry about it.",
       "startSec": 21.06,
-      "endSec": 22.22
+      "endSec": 22.22,
+      "zh": "别在意。"
     },
     {
       "id": "englishpod-dialogue-0009-005",
       "text": "It's not such a big deal Oh, I can't hear a thing Excuse me.",
       "startSec": 22.22,
-      "endSec": 26.94
+      "endSec": 26.94,
+      "zh": "没什么大不了的。哦，我什么都听不见了。打扰一下。"
     },
     {
       "id": "englishpod-dialogue-0009-006",
       "text": "Can you keep it down?",
       "startSec": 26.94,
-      "endSec": 28.2
+      "endSec": 28.2,
+      "zh": "你们能小声点吗？"
     },
     {
       "id": "englishpod-dialogue-0009-007",
       "text": "Sure, sorry about that",
       "startSec": 28.92,
-      "endSec": 30.4
+      "endSec": 30.4,
+      "zh": "当然，抱歉。"
     },
     {
       "id": "englishpod-dialogue-0009-008",
       "text": "Someone's phone is ringing!",
       "startSec": 37.12,
-      "endSec": 38.54
+      "endSec": 38.54,
+      "zh": "有人的手机在响！"
     },
     {
       "id": "englishpod-dialogue-0009-009",
       "text": "Honey, I think it's your phone.",
       "startSec": 39.24,
-      "endSec": 41.29
+      "endSec": 41.29,
+      "zh": "亲爱的，好像是你的手机。"
     },
     {
       "id": "englishpod-dialogue-0009-010",
       "text": "Did you forget to switch it off?",
       "startSec": 41.29,
-      "endSec": 42.72
+      "endSec": 42.72,
+      "zh": "你忘了关静音吗？"
     },
     {
       "id": "englishpod-dialogue-0009-011",
       "text": "Oh no!",
       "startSec": 45.52,
-      "endSec": 46.16
+      "endSec": 46.16,
+      "zh": "哦，不！"
     },
     {
       "id": "englishpod-dialogue-0009-012",
       "text": "You're right.",
       "startSec": 46.72,
-      "endSec": 47.44
+      "endSec": 47.44,
+      "zh": "你说得对。"
     },
     {
       "id": "englishpod-dialogue-0009-013",
       "text": "That's so embarrassing.",
       "startSec": 48.2,
-      "endSec": 49.75
+      "endSec": 49.75,
+      "zh": "太尴尬了。"
     },
     {
       "id": "englishpod-dialogue-0009-014",
       "text": "Do you mind keeping it down?",
       "startSec": 49.75,
-      "endSec": 50.9
+      "endSec": 50.9,
+      "zh": "你们介意小声点吗？"
     },
     {
       "id": "englishpod-dialogue-0009-015",
       "text": "I'm trying to watch a movie here.",
       "startSec": 51.12,
-      "endSec": 52.38
+      "endSec": 52.38,
+      "zh": "我正想看电影呢。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "请安静！",
+  "contentZh": "EnglishPod.com\n我们前面那些人太吵了。\n真不为别人着想。\n别在意。\n没什么大不了的。哦，我什么都听不见了。打扰一下。\n你们能小声点吗？\n当然，抱歉。\n有人的手机在响！\n亲爱的，好像是你的手机。\n你忘了关静音吗？\n哦，不！\n你说得对。\n太尴尬了。\n你们介意小声点吗？\n我正想看电影呢。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "1e90a7b5879c53a3ff40726134bfec6a4fb469629651d502417fbd06c3a054b7",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

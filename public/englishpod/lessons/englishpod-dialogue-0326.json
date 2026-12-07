@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0326-001",
       "text": "Look,",
       "startSec": 2.54,
-      "endSec": 3.22
+      "endSec": 3.22,
+      "zh": "哎，"
     },
     {
       "id": "englishpod-dialogue-0326-002",
       "text": "Jimmy's report card came today.",
       "startSec": 7.78,
-      "endSec": 9.28
+      "endSec": 9.28,
+      "zh": "吉米的成绩单今天寄来了。"
     },
     {
       "id": "englishpod-dialogue-0326-003",
       "text": "Let's have a look.",
       "startSec": 9.6,
-      "endSec": 10.74
+      "endSec": 10.74,
+      "zh": "我们来看看。"
     },
     {
       "id": "englishpod-dialogue-0326-004",
       "text": "What is this?",
       "startSec": 11.22,
-      "endSec": 11.98
+      "endSec": 11.98,
+      "zh": "这是什么？"
     },
     {
       "id": "englishpod-dialogue-0326-005",
       "text": "We're all the grades.",
       "startSec": 12.38,
-      "endSec": 13.54
+      "endSec": 13.54,
+      "zh": "这些是所有的成绩。"
     },
     {
       "id": "englishpod-dialogue-0326-006",
       "text": "He's in the third grade, Sam.",
       "startSec": 13.98,
-      "endSec": 15.68
+      "endSec": 15.68,
+      "zh": "他上三年级了，萨姆。"
     },
     {
       "id": "englishpod-dialogue-0326-007",
       "text": "You see, under each subject that he's being taught in school he receives a mark from one to three.",
       "startSec": 16.18,
-      "endSec": 20.84
+      "endSec": 20.84,
+      "zh": "你看，他在学校学的每门科目下面都有一个从1到3的分数。"
     },
     {
       "id": "englishpod-dialogue-0326-008",
       "text": "A one means his achievement or work is excellence.",
       "startSec": 21.48,
-      "endSec": 24.34
+      "endSec": 24.34,
+      "zh": "1表示他的成绩或表现是优秀。"
     },
     {
       "id": "englishpod-dialogue-0326-009",
       "text": "Here in science, for example, he got a two which means it's satisfactory.",
       "startSec": 25.06,
-      "endSec": 29.1
+      "endSec": 29.1,
+      "zh": "比如科学这门课，他得了2，意思是合格。"
     },
     {
       "id": "englishpod-dialogue-0326-010",
       "text": "What about here in physical education?",
       "startSec": 29.62,
-      "endSec": 31.64
+      "endSec": 31.64,
+      "zh": "那体育课怎么样？"
     },
     {
       "id": "englishpod-dialogue-0326-011",
       "text": "He got a three here, which means it's unsatisfactory.",
       "startSec": 31.82,
-      "endSec": 35.22
+      "endSec": 35.22,
+      "zh": "他体育得了3，意思是不合格。"
     },
     {
       "id": "englishpod-dialogue-0326-012",
       "text": "We should work on that with him.",
       "startSec": 35.62,
-      "endSec": 37.34
+      "endSec": 37.34,
+      "zh": "我们应该和他一起加强这方面。"
     },
     {
       "id": "englishpod-dialogue-0326-013",
       "text": "So confusing.",
       "startSec": 37.58,
-      "endSec": 38.68
+      "endSec": 38.68,
+      "zh": "真让人搞不懂。"
     },
     {
       "id": "englishpod-dialogue-0326-014",
       "text": "In my day, we got an A or a B if we were doing well, and if we failed an exam, we would get an F.",
       "startSec": 38.88,
-      "endSec": 43.98
+      "endSec": 43.98,
+      "zh": "我们那时候，学得好就是A或B，考试不及格就是F。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "成绩单",
+  "contentZh": "哎，\n吉米的成绩单今天寄来了。\n我们来看看。\n这是什么？\n这些是所有的成绩。\n他上三年级了，萨姆。\n你看，他在学校学的每门科目下面都有一个从1到3的分数。\n1表示他的成绩或表现是优秀。\n比如科学这门课，他得了2，意思是合格。\n那体育课怎么样？\n他体育得了3，意思是不合格。\n我们应该和他一起加强这方面。\n真让人搞不懂。\n我们那时候，学得好就是A或B，考试不及格就是F。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "0087e1a320de0a1a1d2aff5ee0389c725c4b4a7894aff96fef939f97d99a12af",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

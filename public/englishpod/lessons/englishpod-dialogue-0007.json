@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0007-001",
       "text": "EnglishPod.com",
       "startSec": 1.5,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0007-002",
       "text": "Oh,",
       "startSec": 7.54,
-      "endSec": 8.14
+      "endSec": 8.14,
+      "zh": "哦，"
     },
     {
       "id": "englishpod-dialogue-0007-003",
       "text": "great.",
       "startSec": 10.2,
-      "endSec": 10.56
+      "endSec": 10.56,
+      "zh": "太好了。"
     },
     {
       "id": "englishpod-dialogue-0007-004",
       "text": "The stupid computer froze again.",
       "startSec": 10.64,
-      "endSec": 12.3
+      "endSec": 12.3,
+      "zh": "这台破电脑又死机了。"
     },
     {
       "id": "englishpod-dialogue-0007-005",
       "text": "That's the third time today.",
       "startSec": 12.54,
-      "endSec": 13.86
+      "endSec": 13.86,
+      "zh": "这已经是今天第三次了。"
     },
     {
       "id": "englishpod-dialogue-0007-006",
       "text": "Hey, Samuel, can you come take a look at my PC?",
       "startSec": 20.7,
-      "endSec": 23.02
+      "endSec": 23.02,
+      "zh": "嘿，塞缪尔，你能过来看看我的电脑吗？"
     },
     {
       "id": "englishpod-dialogue-0007-007",
       "text": "It's acting up again.",
       "startSec": 23.46,
-      "endSec": 24.34
+      "endSec": 24.34,
+      "zh": "它又出问题了。"
     },
     {
       "id": "englishpod-dialogue-0007-008",
       "text": "Let's have a virus or something.",
       "startSec": 24.68,
-      "endSec": 26.0
+      "endSec": 26.0,
+      "zh": "可能中了病毒什么的。"
     },
     {
       "id": "englishpod-dialogue-0007-009",
       "text": "Just give me a second.",
       "startSec": 26.44,
-      "endSec": 27.54
+      "endSec": 27.54,
+      "zh": "稍等一下。"
     },
     {
       "id": "englishpod-dialogue-0007-010",
       "text": "I'll be right up.",
       "startSec": 27.54,
-      "endSec": 28.12
+      "endSec": 28.12,
+      "zh": "我马上上来。"
     },
     {
       "id": "englishpod-dialogue-0007-011",
       "text": "I ran a virus scan on your computer and it turns out that you have a lot of infected files.",
       "startSec": 39.0,
-      "endSec": 43.4
+      "endSec": 43.4,
+      "zh": "我在你电脑上运行了病毒扫描，结果发现你有很多受感染的文件。"
     },
     {
       "id": "englishpod-dialogue-0007-012",
       "text": "But I'm quite careful when I'm browsing the internet.",
       "startSec": 43.64,
-      "endSec": 46.14
+      "endSec": 46.14,
+      "zh": "但我上网时很小心啊。"
     },
     {
       "id": "englishpod-dialogue-0007-013",
       "text": "I have no idea how I could have picked up a virus.",
       "startSec": 46.44,
-      "endSec": 48.8
+      "endSec": 48.8,
+      "zh": "我不知道怎么会染上病毒。"
     },
     {
       "id": "englishpod-dialogue-0007-014",
       "text": "Well, you have to make sure there are antivirus software is updated regularly.",
       "startSec": 49.62,
-      "endSec": 53.5
+      "endSec": 53.5,
+      "zh": "嗯，你得确保杀毒软件定期更新。"
     },
     {
       "id": "englishpod-dialogue-0007-015",
       "text": "Yours wasn't up to date.",
       "startSec": 53.9,
-      "endSec": 55.12
+      "endSec": 55.12,
+      "zh": "你的没有更新到最新版本。"
     },
     {
       "id": "englishpod-dialogue-0007-016",
       "text": "That's probably what was causing your problems.",
       "startSec": 55.16,
-      "endSec": 57.08
+      "endSec": 57.08,
+      "zh": "那很可能就是导致你电脑出问题的原因。"
     },
     {
       "id": "englishpod-dialogue-0007-017",
       "text": "Okay, anything else?",
       "startSec": 57.42,
-      "endSec": 58.8
+      "endSec": 58.8,
+      "zh": "好的，还有别的吗？"
     },
     {
       "id": "englishpod-dialogue-0007-018",
       "text": "Yeah, try not to kick or hit the computer.",
       "startSec": 59.32,
-      "endSec": 62.1
+      "endSec": 62.1,
+      "zh": "有，尽量别踢或打电脑。"
     },
     {
       "id": "englishpod-dialogue-0007-019",
       "text": "Um, yeah, sorry about that.",
       "startSec": 62.44,
-      "endSec": 64.36
+      "endSec": 64.36,
+      "zh": "呃，好的，抱歉啊。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "病毒！",
+  "contentZh": "EnglishPod.com\n哦，\n太好了。\n这台破电脑又死机了。\n这已经是今天第三次了。\n嘿，塞缪尔，你能过来看看我的电脑吗？\n它又出问题了。\n可能中了病毒什么的。\n稍等一下。\n我马上上来。\n我在你电脑上运行了病毒扫描，结果发现你有很多受感染的文件。\n但我上网时很小心啊。\n我不知道怎么会染上病毒。\n嗯，你得确保杀毒软件定期更新。\n你的没有更新到最新版本。\n那很可能就是导致你电脑出问题的原因。\n好的，还有别的吗？\n有，尽量别踢或打电脑。\n呃，好的，抱歉啊。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "30fb484c9e14551c90d52baf2380ad275615f89e2a82a756f3ede048ddd84c5b",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

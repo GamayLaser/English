@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0244-001",
       "text": "EnglishPod.com",
       "startSec": 1.24,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0244-002",
       "text": "Right, Rebecca.",
       "startSec": 4.73,
-      "endSec": 6.31
+      "endSec": 6.31,
+      "zh": "好的，丽贝卡。"
     },
     {
       "id": "englishpod-dialogue-0244-003",
       "text": "Now I see that after graduating from university your first job was...",
       "startSec": 6.81,
-      "endSec": 11.03
+      "endSec": 11.03,
+      "zh": "我看到你大学毕业后第一份工作是在……"
     },
     {
       "id": "englishpod-dialogue-0244-004",
       "text": "For a local paper in York called the York Herald.",
       "startSec": 11.03,
-      "endSec": 13.53
+      "endSec": 13.53,
+      "zh": "在约克一家叫《约克先驱报》的地方报纸。"
     },
     {
       "id": "englishpod-dialogue-0244-005",
       "text": "Actually, I started with them as an intern.",
       "startSec": 13.97,
-      "endSec": 16.17
+      "endSec": 16.17,
+      "zh": "其实我一开始在那里是实习生。"
     },
     {
       "id": "englishpod-dialogue-0244-006",
       "text": "I was really keen on getting some experience in journalism and this seemed like a good first step.",
       "startSec": 16.53,
-      "endSec": 21.55
+      "endSec": 21.55,
+      "zh": "我当时非常渴望积累新闻工作经验，这看起来是个很好的起点。"
     },
     {
       "id": "englishpod-dialogue-0244-007",
       "text": "Certainly.",
       "startSec": 21.71,
-      "endSec": 22.37
+      "endSec": 22.37,
+      "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0244-008",
       "text": "And after your internship?",
       "startSec": 22.79,
-      "endSec": 24.73
+      "endSec": 24.73,
+      "zh": "实习结束后呢？"
     },
     {
       "id": "englishpod-dialogue-0244-009",
       "text": "They seemed impressed and offered me a position as a junior local news reporter.",
       "startSec": 25.17,
-      "endSec": 28.99
+      "endSec": 28.99,
+      "zh": "他们似乎对我印象不错，给了我一个初级地方新闻记者的职位。"
     },
     {
       "id": "englishpod-dialogue-0244-010",
       "text": "I ended up staying two years there actually.",
       "startSec": 29.41,
-      "endSec": 31.67
+      "endSec": 31.67,
+      "zh": "实际上我最后在那里待了两年。"
     },
     {
       "id": "englishpod-dialogue-0244-011",
       "text": "I was in charge of the sports news section of the newspaper.",
       "startSec": 31.92,
-      "endSec": 34.64
+      "endSec": 34.64,
+      "zh": "我负责报纸的体育新闻版块。"
     },
     {
       "id": "englishpod-dialogue-0244-012",
       "text": "I really enjoyed it there, and it really helped me build my skills.",
       "startSec": 35.02,
-      "endSec": 38.04
+      "endSec": 38.04,
+      "zh": "我在那里工作得很开心，而且它确实帮助我提升了技能。"
     },
     {
       "id": "englishpod-dialogue-0244-013",
       "text": "Yes, I see.",
       "startSec": 38.4,
-      "endSec": 39.78
+      "endSec": 39.78,
+      "zh": "好的，我明白了。"
     },
     {
       "id": "englishpod-dialogue-0244-014",
       "text": "But you decided to leave them in 2006, right?",
       "startSec": 40.08,
-      "endSec": 42.66
+      "endSec": 42.66,
+      "zh": "但你在2006年决定离开他们，对吗？"
     },
     {
       "id": "englishpod-dialogue-0244-015",
       "text": "Yes, that's right.",
       "startSec": 42.86,
-      "endSec": 43.78
+      "endSec": 43.78,
+      "zh": "是的，没错。"
     },
     {
       "id": "englishpod-dialogue-0244-016",
       "text": "My husband and I moved to London, and so I managed to find a position with a national newspaper based in London.",
       "startSec": 44.0,
-      "endSec": 49.48
+      "endSec": 49.48,
+      "zh": "我丈夫和我搬到了伦敦，所以我设法在伦敦的一家全国性报纸找到了职位。"
     },
     {
       "id": "englishpod-dialogue-0244-017",
       "text": "To London weekly, right?",
       "startSec": 49.8,
-      "endSec": 50.96
+      "endSec": 50.96,
+      "zh": "是《伦敦周报》，对吗？"
     },
     {
       "id": "englishpod-dialogue-0244-018",
       "text": "Yes!",
       "startSec": 51.18,
-      "endSec": 51.58
+      "endSec": 51.58,
+      "zh": "是的！"
     },
     {
       "id": "englishpod-dialogue-0244-019",
       "text": "In some ways it was a step down from my previous job, but it did offer me much better prospects for the future.",
       "startSec": 51.86,
-      "endSec": 57.48
+      "endSec": 57.48,
+      "zh": "从某些方面来说，这比我上一份工作算是降级了，但它确实为我提供了更好的未来发展前景。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "面试技巧4：谈论工作经历",
+  "contentZh": "EnglishPod.com\n好的，丽贝卡。\n我看到你大学毕业后第一份工作是在……\n在约克一家叫《约克先驱报》的地方报纸。\n其实我一开始在那里是实习生。\n我当时非常渴望积累新闻工作经验，这看起来是个很好的起点。\n当然。\n实习结束后呢？\n他们似乎对我印象不错，给了我一个初级地方新闻记者的职位。\n实际上我最后在那里待了两年。\n我负责报纸的体育新闻版块。\n我在那里工作得很开心，而且它确实帮助我提升了技能。\n好的，我明白了。\n但你在2006年决定离开他们，对吗？\n是的，没错。\n我丈夫和我搬到了伦敦，所以我设法在伦敦的一家全国性报纸找到了职位。\n是《伦敦周报》，对吗？\n是的！\n从某些方面来说，这比我上一份工作算是降级了，但它确实为我提供了更好的未来发展前景。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "3eedf3633f18a58be9378c6437c5cf8b281502492b535c3fc9ca0e6c75c6b76d",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

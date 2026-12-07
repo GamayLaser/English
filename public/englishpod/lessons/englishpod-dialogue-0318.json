@@ -14,184 +14,222 @@
       "id": "englishpod-dialogue-0318-001",
       "text": "EnglishPod.com",
       "startSec": 1.44,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0318-002",
       "text": "Oh, I feel terrible.",
       "startSec": 5.74,
-      "endSec": 7.74
+      "endSec": 7.74,
+      "zh": "哦，我感觉糟透了。"
     },
     {
       "id": "englishpod-dialogue-0318-003",
       "text": "I keep sneezing and my eyes are all watery.",
       "startSec": 8.0,
-      "endSec": 10.76
+      "endSec": 10.76,
+      "zh": "我一直打喷嚏，眼睛还老是流泪。"
     },
     {
       "id": "englishpod-dialogue-0318-004",
       "text": "What's wrong with me?",
       "startSec": 10.98,
-      "endSec": 12.3
+      "endSec": 12.3,
+      "zh": "我这是怎么了？"
     },
     {
       "id": "englishpod-dialogue-0318-005",
       "text": "Wow, you're not dying, are you?",
       "startSec": 12.86,
-      "endSec": 14.66
+      "endSec": 14.66,
+      "zh": "哇，你不会是要死了吧？"
     },
     {
       "id": "englishpod-dialogue-0318-006",
       "text": "Looks like you have a cold.",
       "startSec": 14.92,
-      "endSec": 15.94
+      "endSec": 15.94,
+      "zh": "看起来你像是感冒了。"
     },
     {
       "id": "englishpod-dialogue-0318-007",
       "text": "You should take some medicine.",
       "startSec": 16.02,
-      "endSec": 16.84
+      "endSec": 16.84,
+      "zh": "你应该吃点药。"
     },
     {
       "id": "englishpod-dialogue-0318-008",
       "text": "I don't think it's a cold.",
       "startSec": 17.34,
-      "endSec": 18.98
+      "endSec": 18.98,
+      "zh": "我觉得不是感冒。"
     },
     {
       "id": "englishpod-dialogue-0318-009",
       "text": "I feel fine if I move a few feet away from my desk.",
       "startSec": 19.12,
-      "endSec": 22.44
+      "endSec": 22.44,
+      "zh": "我只要离我的桌子几英尺远，就感觉没事。"
     },
     {
       "id": "englishpod-dialogue-0318-010",
       "text": "Maybe we should put you into quarantine.",
       "startSec": 22.78,
-      "endSec": 24.24
+      "endSec": 24.24,
+      "zh": "也许我们该把你隔离起来。"
     },
     {
       "id": "englishpod-dialogue-0318-011",
       "text": "Jokes aside, I think you might have an allergy.",
       "startSec": 25.34,
-      "endSec": 27.88
+      "endSec": 27.88,
+      "zh": "不开玩笑了，我觉得你可能是过敏。"
     },
     {
       "id": "englishpod-dialogue-0318-012",
       "text": "An allergy?",
       "startSec": 28.4,
-      "endSec": 29.5
+      "endSec": 29.5,
+      "zh": "过敏？"
     },
     {
       "id": "englishpod-dialogue-0318-013",
       "text": "I never thought about that.",
       "startSec": 29.88,
-      "endSec": 31.46
+      "endSec": 31.46,
+      "zh": "我从没想过这个。"
     },
     {
       "id": "englishpod-dialogue-0318-014",
       "text": "I don't think I'm allergic to pollen though, and I'm desensitized to bee stings after being stung so many times.",
       "startSec": 31.66,
-      "endSec": 37.58
+      "endSec": 37.58,
+      "zh": "不过我觉得我对花粉不过敏，而且我被蜜蜂蜇了那么多次，已经对蜂蜇脱敏了。"
     },
     {
       "id": "englishpod-dialogue-0318-015",
       "text": "Hmm.",
       "startSec": 38.12,
-      "endSec": 38.62
+      "endSec": 38.62,
+      "zh": "嗯。"
     },
     {
       "id": "englishpod-dialogue-0318-016",
       "text": "Ow!",
       "startSec": 39.6,
-      "endSec": 40.2
+      "endSec": 40.2,
+      "zh": "哎哟！"
     },
     {
       "id": "englishpod-dialogue-0318-017",
       "text": "Why did you chuck that peanut at me?",
       "startSec": 40.72,
-      "endSec": 42.78
+      "endSec": 42.78,
+      "zh": "你为什么朝我扔花生？"
     },
     {
       "id": "englishpod-dialogue-0318-018",
       "text": "Just checking if you're allergic to peanuts, I guess not.",
       "startSec": 43.48,
-      "endSec": 45.94
+      "endSec": 45.94,
+      "zh": "只是想看看你对花生过不过敏，看来不过敏。"
     },
     {
       "id": "englishpod-dialogue-0318-019",
       "text": "Not funny.",
       "startSec": 46.34,
-      "endSec": 47.3
+      "endSec": 47.3,
+      "zh": "一点都不好笑。"
     },
     {
       "id": "englishpod-dialogue-0318-020",
       "text": "I could have gone to anaphylactic shock.",
       "startSec": 47.66,
-      "endSec": 49.7
+      "endSec": 49.7,
+      "zh": "我可能会过敏性休克的。"
     },
     {
       "id": "englishpod-dialogue-0318-021",
       "text": "Okay, my bad.",
       "startSec": 50.16,
-      "endSec": 51.18
+      "endSec": 51.18,
+      "zh": "好吧，我的错。"
     },
     {
       "id": "englishpod-dialogue-0318-022",
       "text": "How about dust?",
       "startSec": 51.52,
-      "endSec": 52.18
+      "endSec": 52.18,
+      "zh": "那灰尘呢？"
     },
     {
       "id": "englishpod-dialogue-0318-023",
       "text": "This office is full of it.",
       "startSec": 52.32,
-      "endSec": 53.4
+      "endSec": 53.4,
+      "zh": "这间办公室里到处都是灰尘。"
     },
     {
       "id": "englishpod-dialogue-0318-024",
       "text": "Yes, the whole office is dusty, yet I only feel affected near our desks.",
       "startSec": 53.84,
-      "endSec": 58.8
+      "endSec": 58.8,
+      "zh": "是啊，整个办公室都是灰，可我只在我们桌子附近才会觉得不舒服。"
     },
     {
       "id": "englishpod-dialogue-0318-025",
       "text": "You brought your cat into the office?",
       "startSec": 61.72,
-      "endSec": 63.88
+      "endSec": 63.88,
+      "zh": "你把你的猫带到办公室来了？"
     },
     {
       "id": "englishpod-dialogue-0318-026",
       "text": "Yes, Mr. Snuffles birthday today.",
       "startSec": 64.76,
-      "endSec": 66.5
+      "endSec": 66.5,
+      "zh": "是啊，今天是斯纳福先生的生日。"
     },
     {
       "id": "englishpod-dialogue-0318-027",
       "text": "I didn't want him to be alone on his special day.",
       "startSec": 66.9,
-      "endSec": 68.78
+      "endSec": 68.78,
+      "zh": "我不想让他在这个特别的日子里孤零零的。"
     },
     {
       "id": "englishpod-dialogue-0318-028",
       "text": "Ah, put it away!",
       "startSec": 69.68,
-      "endSec": 71.1
+      "endSec": 71.1,
+      "zh": "啊，把它拿开！"
     },
     {
       "id": "englishpod-dialogue-0318-029",
       "text": "I guess we found the problem.",
       "startSec": 72.4,
-      "endSec": 73.9
+      "endSec": 73.9,
+      "zh": "我想我们找到问题所在了。"
     },
     {
       "id": "englishpod-dialogue-0318-030",
       "text": "You're allergic to cats.",
       "startSec": 74.32,
-      "endSec": 75.5
+      "endSec": 75.5,
+      "zh": "你对猫过敏。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "过敏",
+  "contentZh": "EnglishPod.com\n哦，我感觉糟透了。\n我一直打喷嚏，眼睛还老是流泪。\n我这是怎么了？\n哇，你不会是要死了吧？\n看起来你像是感冒了。\n你应该吃点药。\n我觉得不是感冒。\n我只要离我的桌子几英尺远，就感觉没事。\n也许我们该把你隔离起来。\n不开玩笑了，我觉得你可能是过敏。\n过敏？\n我从没想过这个。\n不过我觉得我对花粉不过敏，而且我被蜜蜂蜇了那么多次，已经对蜂蜇脱敏了。\n嗯。\n哎哟！\n你为什么朝我扔花生？\n只是想看看你对花生过不过敏，看来不过敏。\n一点都不好笑。\n我可能会过敏性休克的。\n好吧，我的错。\n那灰尘呢？\n这间办公室里到处都是灰尘。\n是啊，整个办公室都是灰，可我只在我们桌子附近才会觉得不舒服。\n你把你的猫带到办公室来了？\n是啊，今天是斯纳福先生的生日。\n我不想让他在这个特别的日子里孤零零的。\n啊，把它拿开！\n我想我们找到问题所在了。\n你对猫过敏。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "1d68f705340a31317e78610780b53767aa1890fe7b65965afc75db5d5debdd6e",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

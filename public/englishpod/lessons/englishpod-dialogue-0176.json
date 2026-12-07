@@ -14,100 +14,124 @@
       "id": "englishpod-dialogue-0176-001",
       "text": "EnglishPod.com It's",
       "startSec": 1.4,
-      "endSec": 3.62
+      "endSec": 3.62,
+      "zh": "EnglishPod.com 这里是"
     },
     {
       "id": "englishpod-dialogue-0176-002",
       "text": "freezing in here.",
       "startSec": 6.63,
-      "endSec": 7.61
+      "endSec": 7.61,
+      "zh": "这里冷死了。"
     },
     {
       "id": "englishpod-dialogue-0176-003",
       "text": "Can I turn up the heat?",
       "startSec": 7.65,
-      "endSec": 8.65
+      "endSec": 8.65,
+      "zh": "我能把暖气调高吗？"
     },
     {
       "id": "englishpod-dialogue-0176-004",
       "text": "Don't touch that thermostat.",
       "startSec": 8.93,
-      "endSec": 10.57
+      "endSec": 10.57,
+      "zh": "别碰那个温控器。"
     },
     {
       "id": "englishpod-dialogue-0176-005",
       "text": "You don't pay the bills around here.",
       "startSec": 10.89,
-      "endSec": 12.67
+      "endSec": 12.67,
+      "zh": "这儿的账单又不是你付的。"
     },
     {
       "id": "englishpod-dialogue-0176-006",
       "text": "Dad, are you serious?",
       "startSec": 12.93,
-      "endSec": 14.27
+      "endSec": 14.27,
+      "zh": "爸，你是认真的吗？"
     },
     {
       "id": "englishpod-dialogue-0176-007",
       "text": "What's the point of having central heating if we can't use it?",
       "startSec": 14.37,
-      "endSec": 16.93
+      "endSec": 16.93,
+      "zh": "要是不能用，装中央供暖还有什么意义？"
     },
     {
       "id": "englishpod-dialogue-0176-008",
       "text": "Look, I can see my breath.",
       "startSec": 17.19,
-      "endSec": 19.99
+      "endSec": 19.99,
+      "zh": "你看，我都能看见自己呼出的气了。"
     },
     {
       "id": "englishpod-dialogue-0176-009",
       "text": "Put on a sweater.",
       "startSec": 20.47,
-      "endSec": 21.51
+      "endSec": 21.51,
+      "zh": "穿上件毛衣。"
     },
     {
       "id": "englishpod-dialogue-0176-010",
       "text": "I'm not going to let you run up my heating bill just because it's a bit chilly.",
       "startSec": 21.83,
-      "endSec": 25.47
+      "endSec": 25.47,
+      "zh": "我不会只因为有点凉就让你把我的暖气费弄得老高。"
     },
     {
       "id": "englishpod-dialogue-0176-011",
       "text": "Dad, I'm going to catch a cold.",
       "startSec": 25.81,
-      "endSec": 27.61
+      "endSec": 27.61,
+      "zh": "爸，我会感冒的。"
     },
     {
       "id": "englishpod-dialogue-0176-012",
       "text": "When I was your age, my parents didn't have central heating like you do.",
       "startSec": 27.91,
-      "endSec": 32.35
+      "endSec": 32.35,
+      "zh": "我像你这么大的时候，我父母可没有你现在这样的中央供暖。"
     },
     {
       "id": "englishpod-dialogue-0176-013",
       "text": "We had a furnace in the center of the living room and that was it.",
       "startSec": 32.53,
-      "endSec": 35.55
+      "endSec": 35.55,
+      "zh": "我们客厅中间有个炉子，就那样。"
     },
     {
       "id": "englishpod-dialogue-0176-014",
       "text": "We used it to cook, heat the house and even dry our clothes.",
       "startSec": 35.83,
-      "endSec": 39.11
+      "endSec": 39.11,
+      "zh": "我们用那个炉子做饭、取暖，甚至烘干衣服。"
     },
     {
       "id": "englishpod-dialogue-0176-015",
       "text": "We never caught a cold.",
       "startSec": 39.51,
-      "endSec": 40.63
+      "endSec": 40.63,
+      "zh": "我们从来没感冒过。"
     },
     {
       "id": "englishpod-dialogue-0176-016",
       "text": "You should be grateful.",
       "startSec": 40.99,
-      "endSec": 42.11
+      "endSec": 42.11,
+      "zh": "你应该感恩。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "暖气",
+  "contentZh": "EnglishPod.com 这里是\n这里冷死了。\n我能把暖气调高吗？\n别碰那个温控器。\n这儿的账单又不是你付的。\n爸，你是认真的吗？\n要是不能用，装中央供暖还有什么意义？\n你看，我都能看见自己呼出的气了。\n穿上件毛衣。\n我不会只因为有点凉就让你把我的暖气费弄得老高。\n爸，我会感冒的。\n我像你这么大的时候，我父母可没有你现在这样的中央供暖。\n我们客厅中间有个炉子，就那样。\n我们用那个炉子做饭、取暖，甚至烘干衣服。\n我们从来没感冒过。\n你应该感恩。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "5e54a10cb1787f76f44d3943761cf03470ed27b1cb15882e2de2dc95b46c1ce3",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

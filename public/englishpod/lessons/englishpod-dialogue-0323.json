@@ -14,100 +14,124 @@
       "id": "englishpod-dialogue-0323-001",
       "text": "EnglishPod.com.",
       "startSec": 1.46,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0323-002",
       "text": "Good afternoon, sir.",
       "startSec": 5.6,
-      "endSec": 6.82
+      "endSec": 6.82,
+      "zh": "下午好，先生。"
     },
     {
       "id": "englishpod-dialogue-0323-003",
       "text": "May I please see your passport and reservation?",
       "startSec": 7.1,
-      "endSec": 9.14
+      "endSec": 9.14,
+      "zh": "请出示您的护照和预订信息。"
     },
     {
       "id": "englishpod-dialogue-0323-004",
       "text": "Here you go.",
       "startSec": 9.52,
-      "endSec": 10.08
+      "endSec": 10.08,
+      "zh": "给您。"
     },
     {
       "id": "englishpod-dialogue-0323-005",
       "text": "Oh, I'm sorry, sir.",
       "startSec": 11.28,
-      "endSec": 12.92
+      "endSec": 12.92,
+      "zh": "哦，很抱歉，先生。"
     },
     {
       "id": "englishpod-dialogue-0323-006",
       "text": "This flight has been canceled due to some mechanical problems.",
       "startSec": 13.38,
-      "endSec": 16.48
+      "endSec": 16.48,
+      "zh": "由于机械故障，这趟航班已被取消。"
     },
     {
       "id": "englishpod-dialogue-0323-007",
       "text": "Canceled?",
       "startSec": 17.0,
-      "endSec": 17.56
+      "endSec": 17.56,
+      "zh": "取消了？"
     },
     {
       "id": "englishpod-dialogue-0323-008",
       "text": "What am I supposed to do now?",
       "startSec": 17.56,
-      "endSec": 18.72
+      "endSec": 18.72,
+      "zh": "那我现在该怎么办？"
     },
     {
       "id": "englishpod-dialogue-0323-009",
       "text": "We apologize for any inconveniences that may be caused by this.",
       "startSec": 19.17,
-      "endSec": 23.21
+      "endSec": 23.21,
+      "zh": "由此给您带来的不便，我们深表歉意。"
     },
     {
       "id": "englishpod-dialogue-0323-010",
       "text": "If your flight is urgent, I could put you on a waiting list for another flight this evening, but it's on a first come first serve basis, so there's no guarantee you'll be able to take that flight.",
       "startSec": 23.59,
-      "endSec": 34.33
+      "endSec": 34.33,
+      "zh": "如果您的行程紧急，我可以把您列入今晚另一趟航班的候补名单，但这是先到先得，所以无法保证您能登上那趟航班。"
     },
     {
       "id": "englishpod-dialogue-0323-011",
       "text": "What are my other options?",
       "startSec": 34.55,
-      "endSec": 35.91
+      "endSec": 35.91,
+      "zh": "我还有其他选择吗？"
     },
     {
       "id": "englishpod-dialogue-0323-012",
       "text": "Well, if you can wait until tomorrow, we will put you up in a hotel for today, and you can take the scheduled flight for tomorrow morning.",
       "startSec": 36.57,
-      "endSec": 43.71
+      "endSec": 43.71,
+      "zh": "这样，如果您能等到明天，我们今天会安排您入住酒店，您可以乘坐明天早上的定期航班。"
     },
     {
       "id": "englishpod-dialogue-0323-013",
       "text": "That's fine.",
       "startSec": 44.03,
-      "endSec": 44.73
+      "endSec": 44.73,
+      "zh": "可以。"
     },
     {
       "id": "englishpod-dialogue-0323-014",
       "text": "I'll do that then.",
       "startSec": 44.77,
-      "endSec": 45.51
+      "endSec": 45.51,
+      "zh": "那我就这么办吧。"
     },
     {
       "id": "englishpod-dialogue-0323-015",
       "text": "Thank you for your understanding, sir.",
       "startSec": 45.75,
-      "endSec": 47.23
+      "endSec": 47.23,
+      "zh": "感谢您的理解，先生。"
     },
     {
       "id": "englishpod-dialogue-0323-016",
       "text": "I'll book your flight now.",
       "startSec": 47.57,
-      "endSec": 48.65
+      "endSec": 48.65,
+      "zh": "我现在就为您预订航班。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "航班取消",
+  "contentZh": "EnglishPod.com。\n下午好，先生。\n请出示您的护照和预订信息。\n给您。\n哦，很抱歉，先生。\n由于机械故障，这趟航班已被取消。\n取消了？\n那我现在该怎么办？\n由此给您带来的不便，我们深表歉意。\n如果您的行程紧急，我可以把您列入今晚另一趟航班的候补名单，但这是先到先得，所以无法保证您能登上那趟航班。\n我还有其他选择吗？\n这样，如果您能等到明天，我们今天会安排您入住酒店，您可以乘坐明天早上的定期航班。\n可以。\n那我就这么办吧。\n感谢您的理解，先生。\n我现在就为您预订航班。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "711428994d2ff5d610ac94ea5c0b5506b3274324884a539c37c5d5c9d2a0cdcb",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

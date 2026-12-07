@@ -14,106 +14,131 @@
       "id": "englishpod-dialogue-0348-001",
       "text": "EnglishPod.com",
       "startSec": 1.5,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0348-002",
       "text": "You want to go get a facial with me today?",
       "startSec": 5.56,
-      "endSec": 7.36
+      "endSec": 7.36,
+      "zh": "你今天想跟我一起去做面部护理吗？"
     },
     {
       "id": "englishpod-dialogue-0348-003",
       "text": "Dude, what are you talking about?",
       "startSec": 7.74,
-      "endSec": 9.18
+      "endSec": 9.18,
+      "zh": "哥们儿，你在说什么呢？"
     },
     {
       "id": "englishpod-dialogue-0348-004",
       "text": "Only girls do that.",
       "startSec": 9.32,
-      "endSec": 10.3
+      "endSec": 10.3,
+      "zh": "只有女生才做那个。"
     },
     {
       "id": "englishpod-dialogue-0348-005",
       "text": "Not at all.",
       "startSec": 10.66,
-      "endSec": 11.32
+      "endSec": 11.32,
+      "zh": "才不是呢。"
     },
     {
       "id": "englishpod-dialogue-0348-006",
       "text": "Guys also get facials, manicures and pedicures.",
       "startSec": 11.54,
-      "endSec": 14.08
+      "endSec": 14.08,
+      "zh": "男生也做面部护理、修指甲和修脚。"
     },
     {
       "id": "englishpod-dialogue-0348-007",
       "text": "There's nothing wrong with looking after your skin and looking good.",
       "startSec": 14.2,
-      "endSec": 16.86
+      "endSec": 16.86,
+      "zh": "照顾好自己的皮肤、让自己看起来好看，这没什么不对的。"
     },
     {
       "id": "englishpod-dialogue-0348-008",
       "text": "True.",
       "startSec": 17.1,
-      "endSec": 17.44
+      "endSec": 17.44,
+      "zh": "说得对。"
     },
     {
       "id": "englishpod-dialogue-0348-009",
       "text": "So what do they do to you at your beauty spa?",
       "startSec": 17.88,
-      "endSec": 20.08
+      "endSec": 20.08,
+      "zh": "那在你的美容院里，他们都对你做些什么？"
     },
     {
       "id": "englishpod-dialogue-0348-010",
       "text": "Well, first they exfoliate my face, getting rid of all the dead skin.",
       "startSec": 20.46,
-      "endSec": 23.78
+      "endSec": 23.78,
+      "zh": "嗯，他们先给我的脸去角质，去掉所有死皮。"
     },
     {
       "id": "englishpod-dialogue-0348-011",
       "text": "Then I get a face mask with nutrients that keep my skin healthy and young.",
       "startSec": 23.96,
-      "endSec": 27.08
+      "endSec": 27.08,
+      "zh": "然后我敷一个营养面膜，让皮肤保持健康和年轻。"
     },
     {
       "id": "englishpod-dialogue-0348-012",
       "text": "Afterwards, they apply some moisturizer and you leave feeling like a million bucks.",
       "startSec": 27.08,
-      "endSec": 30.88
+      "endSec": 30.88,
+      "zh": "之后，他们涂上保湿霜，你离开时感觉棒极了。"
     },
     {
       "id": "englishpod-dialogue-0348-013",
       "text": "That doesn't really sound like something I would be interested in.",
       "startSec": 31.12,
-      "endSec": 34.38
+      "endSec": 34.38,
+      "zh": "那听起来真不像我会感兴趣的事。"
     },
     {
       "id": "englishpod-dialogue-0348-014",
       "text": "In any case, I just wash my face every night and use sunscreen during the day.",
       "startSec": 34.5,
-      "endSec": 38.34
+      "endSec": 38.34,
+      "zh": "不管怎样，我只是每天晚上洗脸，白天用防晒霜。"
     },
     {
       "id": "englishpod-dialogue-0348-015",
       "text": "Well, you should come with me one day.",
       "startSec": 38.56,
-      "endSec": 40.04
+      "endSec": 40.04,
+      "zh": "嗯，你应该哪天跟我一起去。"
     },
     {
       "id": "englishpod-dialogue-0348-016",
       "text": "I'm sure you'll love it.",
       "startSec": 40.14,
-      "endSec": 41.32
+      "endSec": 41.32,
+      "zh": "我保证你会喜欢的。"
     },
     {
       "id": "englishpod-dialogue-0348-017",
       "text": "Uh, no.",
       "startSec": 41.68,
-      "endSec": 42.6
+      "endSec": 42.6,
+      "zh": "呃，不去。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "谈论护肤",
+  "contentZh": "EnglishPod.com\n你今天想跟我一起去做面部护理吗？\n哥们儿，你在说什么呢？\n只有女生才做那个。\n才不是呢。\n男生也做面部护理、修指甲和修脚。\n照顾好自己的皮肤、让自己看起来好看，这没什么不对的。\n说得对。\n那在你的美容院里，他们都对你做些什么？\n嗯，他们先给我的脸去角质，去掉所有死皮。\n然后我敷一个营养面膜，让皮肤保持健康和年轻。\n之后，他们涂上保湿霜，你离开时感觉棒极了。\n那听起来真不像我会感兴趣的事。\n不管怎样，我只是每天晚上洗脸，白天用防晒霜。\n嗯，你应该哪天跟我一起去。\n我保证你会喜欢的。\n呃，不去。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "ce6df97c0f2cc08a1d9eca8905b682b87e20398ceaa04df430eb9229debc6501",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

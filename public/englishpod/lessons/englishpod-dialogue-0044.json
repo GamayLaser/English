@@ -14,148 +14,180 @@
       "id": "englishpod-dialogue-0044-001",
       "text": "EnglishPod.com",
       "startSec": 1.44,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0044-002",
       "text": "Morning.",
       "startSec": 9.44,
-      "endSec": 10.0
+      "endSec": 10.0,
+      "zh": "早上好。"
     },
     {
       "id": "englishpod-dialogue-0044-003",
       "text": "Hi there Mr. Anderson.",
       "startSec": 10.48,
-      "endSec": 11.84
+      "endSec": 11.84,
+      "zh": "嗨，安德森先生。"
     },
     {
       "id": "englishpod-dialogue-0044-004",
       "text": "How are you on this fine morning?",
       "startSec": 12.24,
-      "endSec": 13.68
+      "endSec": 13.68,
+      "zh": "在这个美好的早晨，你好吗？"
     },
     {
       "id": "englishpod-dialogue-0044-005",
       "text": "Fine, thank you.",
       "startSec": 14.02,
-      "endSec": 15.3
+      "endSec": 15.3,
+      "zh": "很好，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0044-006",
       "text": "It sure is cold this morning isn't it?",
       "startSec": 15.74,
-      "endSec": 17.7
+      "endSec": 17.7,
+      "zh": "今天早上确实很冷，不是吗？"
     },
     {
       "id": "englishpod-dialogue-0044-007",
       "text": "I barely even got out of bed.",
       "startSec": 17.8,
-      "endSec": 19.36
+      "endSec": 19.36,
+      "zh": "我几乎起不来床。"
     },
     {
       "id": "englishpod-dialogue-0044-008",
       "text": "Yeah, it's pretty cold alright.",
       "startSec": 19.82,
-      "endSec": 21.6
+      "endSec": 21.6,
+      "zh": "是啊，确实挺冷的。"
     },
     {
       "id": "englishpod-dialogue-0044-009",
       "text": "Did you catch the news this morning?",
       "startSec": 22.08,
-      "endSec": 23.64
+      "endSec": 23.64,
+      "zh": "你今天早上看新闻了吗？"
     },
     {
       "id": "englishpod-dialogue-0044-010",
       "text": "I heard that there was a fire in Byron Street.",
       "startSec": 23.88,
-      "endSec": 26.26
+      "endSec": 26.26,
+      "zh": "我听说拜伦街发生了火灾。"
     },
     {
       "id": "englishpod-dialogue-0044-011",
       "text": "No, I didn't hear about that.",
       "startSec": 26.78,
-      "endSec": 28.62
+      "endSec": 28.62,
+      "zh": "没有，我没听说。"
     },
     {
       "id": "englishpod-dialogue-0044-012",
       "text": "Did you happen to watch the football game last night?",
       "startSec": 28.62,
-      "endSec": 31.1
+      "endSec": 31.1,
+      "zh": "你昨晚碰巧看足球赛了吗？"
     },
     {
       "id": "englishpod-dialogue-0044-013",
       "text": "The Patriots scored in the last minute!",
       "startSec": 31.34,
-      "endSec": 33.16
+      "endSec": 33.16,
+      "zh": "爱国者队在最后一分钟得分了！"
     },
     {
       "id": "englishpod-dialogue-0044-014",
       "text": "No, I don't like football.",
       "startSec": 33.58,
-      "endSec": 35.42
+      "endSec": 35.42,
+      "zh": "没有，我不喜欢足球。"
     },
     {
       "id": "englishpod-dialogue-0044-015",
       "text": "Oh, by the way, I saw you with your daughter at the office Christmas party.",
       "startSec": 36.02,
-      "endSec": 39.82
+      "endSec": 39.82,
+      "zh": "哦，顺便说一下，我在办公室圣诞派对上看到你和你女儿在一起。"
     },
     {
       "id": "englishpod-dialogue-0044-016",
       "text": "She's really beautiful.",
       "startSec": 40.06,
-      "endSec": 41.1
+      "endSec": 41.1,
+      "zh": "她真漂亮。"
     },
     {
       "id": "englishpod-dialogue-0044-017",
       "text": "She's my wife.",
       "startSec": 41.44,
-      "endSec": 42.14
+      "endSec": 42.14,
+      "zh": "她是我妻子。"
     },
     {
       "id": "englishpod-dialogue-0044-018",
       "text": "Ah, here's my floor.",
       "startSec": 42.6,
-      "endSec": 43.82
+      "endSec": 43.82,
+      "zh": "啊，我到了。"
     },
     {
       "id": "englishpod-dialogue-0044-019",
       "text": "Nice talking to you.",
       "startSec": 44.08,
-      "endSec": 45.1
+      "endSec": 45.1,
+      "zh": "很高兴和你聊天。"
     },
     {
       "id": "englishpod-dialogue-0044-020",
       "text": "Goodbye!",
       "startSec": 45.18,
-      "endSec": 45.64
+      "endSec": 45.64,
+      "zh": "再见！"
     },
     {
       "id": "englishpod-dialogue-0044-021",
       "text": "Oh, sir, this is the 56th floor.",
       "startSec": 46.14,
-      "endSec": 47.96
+      "endSec": 47.96,
+      "zh": "哦，先生，这是56层。"
     },
     {
       "id": "englishpod-dialogue-0044-022",
       "text": "We're on the 70th.",
       "startSec": 48.22,
-      "endSec": 49.28
+      "endSec": 49.28,
+      "zh": "我们在70层。"
     },
     {
       "id": "englishpod-dialogue-0044-023",
       "text": "That's okay.",
       "startSec": 49.42,
-      "endSec": 50.12
+      "endSec": 50.12,
+      "zh": "没关系。"
     },
     {
       "id": "englishpod-dialogue-0044-024",
       "text": "I'll take the stairs.",
       "startSec": 50.28,
-      "endSec": 51.36
+      "endSec": 51.36,
+      "zh": "我走楼梯。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "闲聊",
+  "contentZh": "EnglishPod.com\n早上好。\n嗨，安德森先生。\n在这个美好的早晨，你好吗？\n很好，谢谢。\n今天早上确实很冷，不是吗？\n我几乎起不来床。\n是啊，确实挺冷的。\n你今天早上看新闻了吗？\n我听说拜伦街发生了火灾。\n没有，我没听说。\n你昨晚碰巧看足球赛了吗？\n爱国者队在最后一分钟得分了！\n没有，我不喜欢足球。\n哦，顺便说一下，我在办公室圣诞派对上看到你和你女儿在一起。\n她真漂亮。\n她是我妻子。\n啊，我到了。\n很高兴和你聊天。\n再见！\n哦，先生，这是56层。\n我们在70层。\n没关系。\n我走楼梯。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "27d4841e4e6ad5fbf55fa5a436338fdc4d369b7dfe445fc88a470f8a6efcb926",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

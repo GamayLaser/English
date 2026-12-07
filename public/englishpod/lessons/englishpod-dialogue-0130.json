@@ -14,148 +14,180 @@
       "id": "englishpod-dialogue-0130-001",
       "text": "EnglishPod.com",
       "startSec": 1.48,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0130-002",
       "text": "Hey there, you look a little lost.",
       "startSec": 6.14,
-      "endSec": 8.42
+      "endSec": 8.42,
+      "zh": "嘿，你看起来有点找不到方向。"
     },
     {
       "id": "englishpod-dialogue-0130-003",
       "text": "Are you new here?",
       "startSec": 8.64,
-      "endSec": 9.48
+      "endSec": 9.48,
+      "zh": "你是新来的吗？"
     },
     {
       "id": "englishpod-dialogue-0130-004",
       "text": "Yeah, how did you know?",
       "startSec": 10.1,
-      "endSec": 11.5
+      "endSec": 11.5,
+      "zh": "是啊，你怎么知道的？"
     },
     {
       "id": "englishpod-dialogue-0130-005",
       "text": "You can always spot the newbies.",
       "startSec": 11.96,
-      "endSec": 13.66
+      "endSec": 13.66,
+      "zh": "新手总是很容易被认出来。"
     },
     {
       "id": "englishpod-dialogue-0130-006",
       "text": "I can give you a few pointers if you want.",
       "startSec": 14.08,
-      "endSec": 15.88
+      "endSec": 15.88,
+      "zh": "如果你愿意，我可以给你一些指点。"
     },
     {
       "id": "englishpod-dialogue-0130-007",
       "text": "Were you trying to use this machine here?",
       "startSec": 16.24,
-      "endSec": 17.76
+      "endSec": 17.76,
+      "zh": "你是想用这台器械吗？"
     },
     {
       "id": "englishpod-dialogue-0130-008",
       "text": "Yeah, I just started my training today and I'm not sure where to begin.",
       "startSec": 18.18,
-      "endSec": 21.84
+      "endSec": 21.84,
+      "zh": "是啊，我今天刚开始训练，不确定从哪里开始。"
     },
     {
       "id": "englishpod-dialogue-0130-009",
       "text": "It's okay, I know how it is.",
       "startSec": 22.52,
-      "endSec": 24.78
+      "endSec": 24.78,
+      "zh": "没关系，我懂你的感受。"
     },
     {
       "id": "englishpod-dialogue-0130-010",
       "text": "This machine here will work out your upper body, mainly your triceps and biceps.",
       "startSec": 25.06,
-      "endSec": 29.22
+      "endSec": 29.22,
+      "zh": "这台器械可以锻炼你的上半身，主要是三头肌和二头肌。"
     },
     {
       "id": "englishpod-dialogue-0130-011",
       "text": "Are you looking to develop strength or muscle tone and definition?",
       "startSec": 29.66,
-      "endSec": 32.94
+      "endSec": 32.94,
+      "zh": "你是想增强力量，还是想练出肌肉线条和清晰度？"
     },
     {
       "id": "englishpod-dialogue-0130-012",
       "text": "Well, I don't want to be ripped like you.",
       "startSec": 33.56,
-      "endSec": 35.72
+      "endSec": 35.72,
+      "zh": "嗯，我不想练得像你那样肌肉发达。"
     },
     {
       "id": "englishpod-dialogue-0130-013",
       "text": "I just want a good physique with weights and cardio.",
       "startSec": 36.2,
-      "endSec": 38.46
+      "endSec": 38.46,
+      "zh": "我只想通过举重和有氧运动练出好身材。"
     },
     {
       "id": "englishpod-dialogue-0130-014",
       "text": "In that case, you want to work with less weight.",
       "startSec": 38.78,
-      "endSec": 41.14
+      "endSec": 41.14,
+      "zh": "那样的话，你应该用轻一点的重量。"
     },
     {
       "id": "englishpod-dialogue-0130-015",
       "text": "You can start off by working 10 to 15 reps in 4 sets.",
       "startSec": 41.56,
-      "endSec": 44.66
+      "endSec": 44.66,
+      "zh": "你可以从每组做10到15次，一共做4组开始。"
     },
     {
       "id": "englishpod-dialogue-0130-016",
       "text": "5 kilo weight should be enough.",
       "startSec": 45.24,
-      "endSec": 46.66
+      "endSec": 46.66,
+      "zh": "5公斤的重量应该就够了。"
     },
     {
       "id": "englishpod-dialogue-0130-017",
       "text": "Now it's very important that you stretch before pumping iron.",
       "startSec": 47.26,
-      "endSec": 49.58
+      "endSec": 49.58,
+      "zh": "现在非常重要的一点是，在举铁之前一定要拉伸。"
     },
     {
       "id": "englishpod-dialogue-0130-018",
       "text": "You might pull a muscle.",
       "startSec": 49.64,
-      "endSec": 50.52
+      "endSec": 50.52,
+      "zh": "不然你可能会拉伤肌肉。"
     },
     {
       "id": "englishpod-dialogue-0130-019",
       "text": "Got it.",
       "startSec": 51.06,
-      "endSec": 51.74
+      "endSec": 51.74,
+      "zh": "明白了。"
     },
     {
       "id": "englishpod-dialogue-0130-020",
       "text": "Wow, is that the weight you're lifting?",
       "startSec": 52.24,
-      "endSec": 54.24
+      "endSec": 54.24,
+      "zh": "哇，那是你要举的重量吗？"
     },
     {
       "id": "englishpod-dialogue-0130-021",
       "text": "My goodness, that's a lot of weight.",
       "startSec": 54.5,
-      "endSec": 55.84
+      "endSec": 55.84,
+      "zh": "天哪，那重量可不轻。"
     },
     {
       "id": "englishpod-dialogue-0130-022",
       "text": "It's not that much.",
       "startSec": 56.7,
-      "endSec": 57.8
+      "endSec": 57.8,
+      "zh": "没那么重。"
     },
     {
       "id": "englishpod-dialogue-0130-023",
       "text": "Just watch.",
       "startSec": 57.8,
-      "endSec": 58.72
+      "endSec": 58.72,
+      "zh": "看好了。"
     },
     {
       "id": "englishpod-dialogue-0130-024",
       "text": "I'm okay.",
       "startSec": 63.76,
-      "endSec": 65.16
+      "endSec": 65.16,
+      "zh": "我没事。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "去健身房",
+  "contentZh": "EnglishPod.com\n嘿，你看起来有点找不到方向。\n你是新来的吗？\n是啊，你怎么知道的？\n新手总是很容易被认出来。\n如果你愿意，我可以给你一些指点。\n你是想用这台器械吗？\n是啊，我今天刚开始训练，不确定从哪里开始。\n没关系，我懂你的感受。\n这台器械可以锻炼你的上半身，主要是三头肌和二头肌。\n你是想增强力量，还是想练出肌肉线条和清晰度？\n嗯，我不想练得像你那样肌肉发达。\n我只想通过举重和有氧运动练出好身材。\n那样的话，你应该用轻一点的重量。\n你可以从每组做10到15次，一共做4组开始。\n5公斤的重量应该就够了。\n现在非常重要的一点是，在举铁之前一定要拉伸。\n不然你可能会拉伤肌肉。\n明白了。\n哇，那是你要举的重量吗？\n天哪，那重量可不轻。\n没那么重。\n看好了。\n我没事。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "7e44a3fa581f2ce2c68d716d277acea03792a30a21bba9b1a78b4ec1e09d5ba3",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

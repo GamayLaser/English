@@ -14,82 +14,103 @@
       "id": "englishpod-dialogue-0081-001",
       "text": "EnglishPod.com",
       "startSec": 1.16,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0081-002",
       "text": "Hello there.",
       "startSec": 12.68,
-      "endSec": 13.76
+      "endSec": 13.76,
+      "zh": "你好呀。"
     },
     {
       "id": "englishpod-dialogue-0081-003",
       "text": "Come on in.",
       "startSec": 14.2,
-      "endSec": 15.0
+      "endSec": 15.0,
+      "zh": "快进来。"
     },
     {
       "id": "englishpod-dialogue-0081-004",
       "text": "Don't just stand there.",
       "startSec": 15.36,
-      "endSec": 16.52
+      "endSec": 16.52,
+      "zh": "别光站在那儿。"
     },
     {
       "id": "englishpod-dialogue-0081-005",
       "text": "Come and take a seat.",
       "startSec": 16.8,
-      "endSec": 17.98
+      "endSec": 17.98,
+      "zh": "过来坐下吧。"
     },
     {
       "id": "englishpod-dialogue-0081-006",
       "text": "Um, okay.",
       "startSec": 18.42,
-      "endSec": 19.44
+      "endSec": 19.44,
+      "zh": "呃，好的。"
     },
     {
       "id": "englishpod-dialogue-0081-007",
       "text": "Well, I just want to trim nothing too fancy.",
       "startSec": 19.96,
-      "endSec": 22.78
+      "endSec": 22.78,
+      "zh": "嗯，我只想稍微修一下，不用太花哨。"
     },
     {
       "id": "englishpod-dialogue-0081-008",
       "text": "Oh my gosh your hair is amazing so silky so shiny I am gonna work my magic on your hair you hear me you are gonna look like a million box okay can you make sure my sideburns are even and you just take a",
       "startSec": 22.78,
-      "endSec": 46.16
+      "endSec": 46.16,
+      "zh": "天哪，你的头发太棒了，又顺又亮。我要在你的头发上施展我的魔法，你听到了吗？你会看起来像百万美元一样。好的，你能确保我的鬓角剪齐吗？然后你只要把头顶稍微剪掉一点。"
     },
     {
       "id": "englishpod-dialogue-0081-009",
       "text": "little off the top don't you I love your curly hair.",
       "startSec": 46.16,
-      "endSec": 54.22
+      "endSec": 54.22,
+      "zh": "你不觉得吗？我喜欢你的卷发。"
     },
     {
       "id": "englishpod-dialogue-0081-010",
       "text": "It's so fluffy and cute.",
       "startSec": 54.58,
-      "endSec": 56.72
+      "endSec": 56.72,
+      "zh": "它毛茸茸的，好可爱。"
     },
     {
       "id": "englishpod-dialogue-0081-011",
       "text": "You should totally let it grow out and Afro would look great on you.",
       "startSec": 57.2,
-      "endSec": 61.54
+      "endSec": 61.54,
+      "zh": "你真的应该让它留长，爆炸头会很适合你。"
     },
     {
       "id": "englishpod-dialogue-0081-012",
       "text": "Um, no.",
       "startSec": 61.84,
-      "endSec": 62.96
+      "endSec": 62.96,
+      "zh": "呃，不要。"
     },
     {
       "id": "englishpod-dialogue-0081-013",
       "text": "Okay, but you are going to be my masterpiece.",
       "startSec": 63.34,
-      "endSec": 66.32
+      "endSec": 66.32,
+      "zh": "好吧，但你会成为我的杰作。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "理发",
+  "contentZh": "EnglishPod.com\n你好呀。\n快进来。\n别光站在那儿。\n过来坐下吧。\n呃，好的。\n嗯，我只想稍微修一下，不用太花哨。\n天哪，你的头发太棒了，又顺又亮。我要在你的头发上施展我的魔法，你听到了吗？你会看起来像百万美元一样。好的，你能确保我的鬓角剪齐吗？然后你只要把头顶稍微剪掉一点。\n你不觉得吗？我喜欢你的卷发。\n它毛茸茸的，好可爱。\n你真的应该让它留长，爆炸头会很适合你。\n呃，不要。\n好吧，但你会成为我的杰作。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "428d86abc9d990788afe4a67722c2e4e759dcad49ba6c45e29004590019a924e",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

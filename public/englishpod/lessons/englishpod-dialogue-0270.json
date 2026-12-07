@@ -14,88 +14,110 @@
       "id": "englishpod-dialogue-0270-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.56
+      "endSec": 2.56,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0270-002",
       "text": "Hello sir, what can I do for you today?",
       "startSec": 9.74,
-      "endSec": 11.68
+      "endSec": 11.68,
+      "zh": "您好，先生，今天有什么可以帮您的？"
     },
     {
       "id": "englishpod-dialogue-0270-003",
       "text": "Hello, I need a new suit.",
       "startSec": 11.94,
-      "endSec": 13.66
+      "endSec": 13.66,
+      "zh": "你好，我需要一套新西装。"
     },
     {
       "id": "englishpod-dialogue-0270-004",
       "text": "I have an important interview next week, so I really need to look sharp.",
       "startSec": 14.08,
-      "endSec": 17.52
+      "endSec": 17.52,
+      "zh": "下周我有一个重要的面试，所以我真的需要看起来精神利落。"
     },
     {
       "id": "englishpod-dialogue-0270-005",
       "text": "No problem.",
       "startSec": 18.02,
-      "endSec": 18.9
+      "endSec": 18.9,
+      "zh": "没问题。"
     },
     {
       "id": "englishpod-dialogue-0270-006",
       "text": "We have a broad selection of suits all tailor-made so it will fit perfectly.",
       "startSec": 19.1,
-      "endSec": 22.76
+      "endSec": 22.76,
+      "zh": "我们有多种西装可供选择，全部量身定制，因此会非常合身。"
     },
     {
       "id": "englishpod-dialogue-0270-007",
       "text": "Great.",
       "startSec": 23.18,
-      "endSec": 23.64
+      "endSec": 23.64,
+      "zh": "太好了。"
     },
     {
       "id": "englishpod-dialogue-0270-008",
       "text": "I want a three-piece suit, preferably made from Italian cashmere or wool.",
       "startSec": 24.06,
-      "endSec": 28.38
+      "endSec": 28.38,
+      "zh": "我想要一套三件套西装，最好是用意大利羊绒或羊毛做的。"
     },
     {
       "id": "englishpod-dialogue-0270-009",
       "text": "Very well sir.",
       "startSec": 28.78,
-      "endSec": 29.7
+      "endSec": 29.7,
+      "zh": "好的，先生。"
     },
     {
       "id": "englishpod-dialogue-0270-010",
       "text": "Would you like to have some shirts made also?",
       "startSec": 29.98,
-      "endSec": 31.64
+      "endSec": 31.64,
+      "zh": "您还需要定制一些衬衫吗？"
     },
     {
       "id": "englishpod-dialogue-0270-011",
       "text": "Sure.",
       "startSec": 31.94,
-      "endSec": 32.34
+      "endSec": 32.34,
+      "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0270-012",
       "text": "I also take some silver cufflinks and a pair of silk ties.",
       "startSec": 32.6,
-      "endSec": 35.92
+      "endSec": 35.92,
+      "zh": "我还要一些银袖扣和两条真丝领带。"
     },
     {
       "id": "englishpod-dialogue-0270-013",
       "text": "Very good.",
       "startSec": 36.42,
-      "endSec": 37.34
+      "endSec": 37.34,
+      "zh": "非常好。"
     },
     {
       "id": "englishpod-dialogue-0270-014",
       "text": "Now if you will accompany me we can take your measurements and choose the patterns for your suit and shirts.",
       "startSec": 37.62,
-      "endSec": 41.86
+      "endSec": 41.86,
+      "zh": "现在请跟我来，我们为您量尺寸，并挑选西装和衬衫的款式。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "买西装",
+  "contentZh": "EnglishPod.com。\n您好，先生，今天有什么可以帮您的？\n你好，我需要一套新西装。\n下周我有一个重要的面试，所以我真的需要看起来精神利落。\n没问题。\n我们有多种西装可供选择，全部量身定制，因此会非常合身。\n太好了。\n我想要一套三件套西装，最好是用意大利羊绒或羊毛做的。\n好的，先生。\n您还需要定制一些衬衫吗？\n当然。\n我还要一些银袖扣和两条真丝领带。\n非常好。\n现在请跟我来，我们为您量尺寸，并挑选西装和衬衫的款式。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "283e71846949545cd997ca170d5022fa6d29ead77cb88c62386c5e9c16049049",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

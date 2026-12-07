@@ -14,124 +14,152 @@
       "id": "englishpod-dialogue-0056-001",
       "text": "EnglishPod.com",
       "startSec": 1.6,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0056-002",
       "text": "All right, so this is what we're gonna do.",
       "startSec": 11.86,
-      "endSec": 13.62
+      "endSec": 13.62,
+      "zh": "好，我们接下来要这么做。"
     },
     {
       "id": "englishpod-dialogue-0056-003",
       "text": "I've carefully mapped this out, so don't screw it up.",
       "startSec": 13.94,
-      "endSec": 16.98
+      "endSec": 16.98,
+      "zh": "我已经仔细规划好了，所以别搞砸了。"
     },
     {
       "id": "englishpod-dialogue-0056-004",
       "text": "Mr. Rabbit, you and Mr. Fox will go into the bank wearing these uniforms.",
       "startSec": 17.44,
-      "endSec": 20.52
+      "endSec": 20.52,
+      "zh": "兔子先生，你和狐狸先生穿上这些制服进银行。"
     },
     {
       "id": "englishpod-dialogue-0056-005",
       "text": "We've managed to get replicas of the one the guards wear for when they pick up the money.",
       "startSec": 20.8,
-      "endSec": 24.3
+      "endSec": 24.3,
+      "zh": "我们搞到了警卫取钱时穿的制服的仿制品。"
     },
     {
       "id": "englishpod-dialogue-0056-006",
       "text": "Got it!",
       "startSec": 24.92,
-      "endSec": 25.64
+      "endSec": 25.64,
+      "zh": "明白！"
     },
     {
       "id": "englishpod-dialogue-0056-007",
       "text": "No problem, boss.",
       "startSec": 26.12,
-      "endSec": 27.4
+      "endSec": 27.4,
+      "zh": "没问题，老大。"
     },
     {
       "id": "englishpod-dialogue-0056-008",
       "text": "When you get inside, tell them that you're filling in for Carl and Tom and say that they're on another route today.",
       "startSec": 27.4,
-      "endSec": 32.82
+      "endSec": 32.82,
+      "zh": "进去后告诉他们，你们是替卡尔和汤姆代班的，说他们今天跑另一条路线。"
     },
     {
       "id": "englishpod-dialogue-0056-009",
       "text": "Don't lose your cool.",
       "startSec": 33.16,
-      "endSec": 34.38
+      "endSec": 34.38,
+      "zh": "别慌。"
     },
     {
       "id": "englishpod-dialogue-0056-010",
       "text": "Just act natural.",
       "startSec": 34.58,
-      "endSec": 35.74
+      "endSec": 35.74,
+      "zh": "表现得自然点。"
     },
     {
       "id": "englishpod-dialogue-0056-011",
       "text": "What if they want to call and confirm?",
       "startSec": 36.2,
-      "endSec": 37.64
+      "endSec": 37.64,
+      "zh": "要是他们想打电话确认怎么办？"
     },
     {
       "id": "englishpod-dialogue-0056-012",
       "text": "You let him.",
       "startSec": 38.3,
-      "endSec": 39.0
+      "endSec": 39.0,
+      "zh": "让他们打。"
     },
     {
       "id": "englishpod-dialogue-0056-013",
       "text": "What?",
       "startSec": 39.48,
-      "endSec": 39.88
+      "endSec": 39.88,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0056-014",
       "text": "Don't worry, we have the phones tapped so the call will be patched through to me and I'll pretend to be the transport company.",
       "startSec": 40.22,
-      "endSec": 46.16
+      "endSec": 46.16,
+      "zh": "别担心，我们窃听了电话，所以电话会转接给我，我会假装是运输公司。"
     },
     {
       "id": "englishpod-dialogue-0056-015",
       "text": "Haha, you're so clever, boss.",
       "startSec": 46.72,
-      "endSec": 48.44
+      "endSec": 48.44,
+      "zh": "哈哈，你真聪明，老大。"
     },
     {
       "id": "englishpod-dialogue-0056-016",
       "text": "Okay, shut up.",
       "startSec": 49.02,
-      "endSec": 49.96
+      "endSec": 49.96,
+      "zh": "好了，闭嘴。"
     },
     {
       "id": "englishpod-dialogue-0056-017",
       "text": "Only take as much money as you can fit in these bags.",
       "startSec": 50.4,
-      "endSec": 52.46
+      "endSec": 52.46,
+      "zh": "只拿能装进这些袋子里的钱。"
     },
     {
       "id": "englishpod-dialogue-0056-018",
       "text": "Don't get greedy.",
       "startSec": 52.62,
-      "endSec": 53.84
+      "endSec": 53.84,
+      "zh": "别贪心。"
     },
     {
       "id": "englishpod-dialogue-0056-019",
       "text": "Are you ready?",
       "startSec": 54.14,
-      "endSec": 54.56
+      "endSec": 54.56,
+      "zh": "准备好了吗？"
     },
     {
       "id": "englishpod-dialogue-0056-020",
       "text": "Let's go.",
       "startSec": 54.98,
-      "endSec": 55.36
+      "endSec": 55.36,
+      "zh": "我们走。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "策划银行抢劫",
+  "contentZh": "EnglishPod.com\n好，我们接下来要这么做。\n我已经仔细规划好了，所以别搞砸了。\n兔子先生，你和狐狸先生穿上这些制服进银行。\n我们搞到了警卫取钱时穿的制服的仿制品。\n明白！\n没问题，老大。\n进去后告诉他们，你们是替卡尔和汤姆代班的，说他们今天跑另一条路线。\n别慌。\n表现得自然点。\n要是他们想打电话确认怎么办？\n让他们打。\n什么？\n别担心，我们窃听了电话，所以电话会转接给我，我会假装是运输公司。\n哈哈，你真聪明，老大。\n好了，闭嘴。\n只拿能装进这些袋子里的钱。\n别贪心。\n准备好了吗？\n我们走。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "523e696fd551f081cf5889ef8023a9d154554711f02f3bfa9f61c36721a57037",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

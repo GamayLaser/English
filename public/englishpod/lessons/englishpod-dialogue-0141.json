@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0141-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0141-002",
       "text": "This is the good life.",
       "startSec": 5.82,
-      "endSec": 8.44
+      "endSec": 8.44,
+      "zh": "我们过得很好，你不觉得吗？"
     },
     {
       "id": "englishpod-dialogue-0141-003",
       "text": "We have it good, don't you think?",
       "startSec": 8.74,
-      "endSec": 10.12
+      "endSec": 10.12,
+      "zh": "我们过得很好，你不觉得吗？"
     },
     {
       "id": "englishpod-dialogue-0141-004",
       "text": "Yeah, of course.",
       "startSec": 10.44,
-      "endSec": 11.62
+      "endSec": 11.62,
+      "zh": "是啊，当然。"
     },
     {
       "id": "englishpod-dialogue-0141-005",
       "text": "Although, don't you ever wonder what could have been?",
       "startSec": 11.92,
-      "endSec": 14.98
+      "endSec": 14.98,
+      "zh": "不过，你难道从没想过本来可能会怎样吗？"
     },
     {
       "id": "englishpod-dialogue-0141-006",
       "text": "What do you mean?",
       "startSec": 15.26,
-      "endSec": 16.16
+      "endSec": 16.16,
+      "zh": "你是什么意思？"
     },
     {
       "id": "englishpod-dialogue-0141-007",
       "text": "Well, sometimes I think of how things could have turned out if I had done things a little differently.",
       "startSec": 16.76,
-      "endSec": 21.96
+      "endSec": 21.96,
+      "zh": "嗯，有时候我会想，如果我当初做事的方式稍有不同，事情会变成什么样。"
     },
     {
       "id": "englishpod-dialogue-0141-008",
       "text": "For example?",
       "startSec": 22.26,
-      "endSec": 23.04
+      "endSec": 23.04,
+      "zh": "比如说？"
     },
     {
       "id": "englishpod-dialogue-0141-009",
       "text": "Like, for example, if I hadn't studied architecture, I would have become an artist like I wanted to.",
       "startSec": 23.54,
-      "endSec": 29.28
+      "endSec": 29.28,
+      "zh": "比如，如果我没学建筑，我就会像自己希望的那样成为一名艺术家。"
     },
     {
       "id": "englishpod-dialogue-0141-010",
       "text": "I see.",
       "startSec": 29.66,
-      "endSec": 30.4
+      "endSec": 30.4,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0141-011",
       "text": "Yeah, now that I think of it, I wouldn't have gotten married if I hadn't moved to this town and met Sally.",
       "startSec": 30.62,
-      "endSec": 35.74
+      "endSec": 35.74,
+      "zh": "是啊，现在想想，如果我没搬到这个小镇、没遇到莎莉，我就不会结婚。"
     },
     {
       "id": "englishpod-dialogue-0141-012",
       "text": "You see, everything happens for a reason.",
       "startSec": 36.12,
-      "endSec": 38.84
+      "endSec": 38.84,
+      "zh": "你看，每件事的发生都有原因。"
     },
     {
       "id": "englishpod-dialogue-0141-013",
       "text": "We wouldn't even have met if I hadn't been in that car accident ten years ago.",
       "startSec": 39.18,
-      "endSec": 43.28
+      "endSec": 43.28,
+      "zh": "如果十年前我没出那场车祸，我们甚至都不会相遇。"
     },
     {
       "id": "englishpod-dialogue-0141-014",
       "text": "Well, I have no regrets.",
       "startSec": 43.56,
-      "endSec": 45.24
+      "endSec": 45.24,
+      "zh": "嗯，我没有任何遗憾。"
     },
     {
       "id": "englishpod-dialogue-0141-015",
       "text": "I'll drink to that.",
       "startSec": 45.66,
-      "endSec": 46.58
+      "endSec": 46.58,
+      "zh": "为这个干杯。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "如果当时……会怎样？（下）",
+  "contentZh": "EnglishPod.com\n我们过得很好，你不觉得吗？\n我们过得很好，你不觉得吗？\n是啊，当然。\n不过，你难道从没想过本来可能会怎样吗？\n你是什么意思？\n嗯，有时候我会想，如果我当初做事的方式稍有不同，事情会变成什么样。\n比如说？\n比如，如果我没学建筑，我就会像自己希望的那样成为一名艺术家。\n我明白了。\n是啊，现在想想，如果我没搬到这个小镇、没遇到莎莉，我就不会结婚。\n你看，每件事的发生都有原因。\n如果十年前我没出那场车祸，我们甚至都不会相遇。\n嗯，我没有任何遗憾。\n为这个干杯。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "f327449861b48774dc3287eaaabf648da2c74729f24076b71e7ab12f1e236430",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

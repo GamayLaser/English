@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0076-001",
       "text": "EnglishPod.com.",
       "startSec": 0.68,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0076-002",
       "text": "Alright children, let's review.",
       "startSec": 9.98,
-      "endSec": 11.74
+      "endSec": 11.74,
+      "zh": "好了，孩子们，我们来复习一下。"
     },
     {
       "id": "englishpod-dialogue-0076-003",
       "text": "Tommy, pay attention.",
       "startSec": 12.22,
-      "endSec": 13.42
+      "endSec": 13.42,
+      "zh": "汤米，注意听讲。"
     },
     {
       "id": "englishpod-dialogue-0076-004",
       "text": "Sorry, Ms. Kablec.",
       "startSec": 13.82,
-      "endSec": 14.88
+      "endSec": 14.88,
+      "zh": "对不起，卡布莱克老师。"
     },
     {
       "id": "englishpod-dialogue-0076-005",
       "text": "Okay, Crystal, now tell me.",
       "startSec": 16.12,
-      "endSec": 17.44
+      "endSec": 17.44,
+      "zh": "好的，克里斯托，现在告诉我。"
     },
     {
       "id": "englishpod-dialogue-0076-006",
       "text": "What's 4 plus 11?",
       "startSec": 17.84,
-      "endSec": 20.04
+      "endSec": 20.04,
+      "zh": "4加11等于多少？"
     },
     {
       "id": "englishpod-dialogue-0076-007",
       "text": "Um, 15.",
       "startSec": 21.12,
-      "endSec": 22.16
+      "endSec": 22.16,
+      "zh": "嗯，15。"
     },
     {
       "id": "englishpod-dialogue-0076-008",
       "text": "Ms. Kablec always asks Crystal.",
       "startSec": 22.3,
-      "endSec": 24.02
+      "endSec": 24.02,
+      "zh": "卡布莱克老师总是叫克里斯托。"
     },
     {
       "id": "englishpod-dialogue-0076-009",
       "text": "She's such a teacher's pet.",
       "startSec": 24.22,
-      "endSec": 25.44
+      "endSec": 25.44,
+      "zh": "她真是个老师的宠儿。"
     },
     {
       "id": "englishpod-dialogue-0076-010",
       "text": "Okay, and what about 56 minus 60?",
       "startSec": 26.02,
-      "endSec": 29.5
+      "endSec": 29.5,
+      "zh": "好的，那56减60呢？"
     },
     {
       "id": "englishpod-dialogue-0076-011",
       "text": "Um, huh, negative 4.",
       "startSec": 30.68,
-      "endSec": 31.8
+      "endSec": 31.8,
+      "zh": "嗯，哈，负4。"
     },
     {
       "id": "englishpod-dialogue-0076-012",
       "text": "Very good.",
       "startSec": 31.8,
-      "endSec": 32.56
+      "endSec": 32.56,
+      "zh": "非常好。"
     },
     {
       "id": "englishpod-dialogue-0076-013",
       "text": "12 times 12?",
       "startSec": 32.96,
-      "endSec": 34.08
+      "endSec": 34.08,
+      "zh": "12乘以12？"
     },
     {
       "id": "englishpod-dialogue-0076-014",
       "text": "Very good.",
       "startSec": 34.16,
-      "endSec": 34.92
+      "endSec": 34.92,
+      "zh": "非常好。"
     },
     {
       "id": "englishpod-dialogue-0076-015",
       "text": "Suck up.",
       "startSec": 35.18,
-      "endSec": 35.49
+      "endSec": 35.49,
+      "zh": "马屁精。"
     },
     {
       "id": "englishpod-dialogue-0076-016",
       "text": "144 0 divided by 1 0 How did you know that?",
       "startSec": 35.49,
-      "endSec": 42.52
+      "endSec": 42.52,
+      "zh": "144除以10？你怎么知道的？"
     },
     {
       "id": "englishpod-dialogue-0076-017",
       "text": "Okay, smarty-pants the square root of 2",
       "startSec": 42.78,
-      "endSec": 45.8
+      "endSec": 45.8,
+      "zh": "好吧，聪明鬼，2的平方根是多少？"
     },
     {
       "id": "englishpod-dialogue-0076-018",
       "text": "But you're not going to get that one do it all um um 1.4 1 4 2 1 3 5",
       "startSec": 46.82,
-      "endSec": 53.52
+      "endSec": 53.52,
+      "zh": "但你不会算那个的。都算出来吧，嗯，嗯，1.4142135。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "学习简单数学",
+  "contentZh": "EnglishPod.com。\n好了，孩子们，我们来复习一下。\n汤米，注意听讲。\n对不起，卡布莱克老师。\n好的，克里斯托，现在告诉我。\n4加11等于多少？\n嗯，15。\n卡布莱克老师总是叫克里斯托。\n她真是个老师的宠儿。\n好的，那56减60呢？\n嗯，哈，负4。\n非常好。\n12乘以12？\n非常好。\n马屁精。\n144除以10？你怎么知道的？\n好吧，聪明鬼，2的平方根是多少？\n但你不会算那个的。都算出来吧，嗯，嗯，1.4142135。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "b676c2e9c34b36160e4916b92920f62da1a1269966475026e5b55450e636022a",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

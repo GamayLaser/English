@@ -14,196 +14,236 @@
       "id": "englishpod-dialogue-0229-001",
       "text": "EnglishPod.com",
       "startSec": 1.38,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0229-002",
       "text": "Hi, I'm looking for a pair of shoes for my son.",
       "startSec": 6.7,
-      "endSec": 9.9
+      "endSec": 9.9,
+      "zh": "你好，我想给我儿子买双鞋。"
     },
     {
       "id": "englishpod-dialogue-0229-003",
       "text": "Sure thing.",
       "startSec": 10.1,
-      "endSec": 10.78
+      "endSec": 10.78,
+      "zh": "没问题。"
     },
     {
       "id": "englishpod-dialogue-0229-004",
       "text": "Here we are.",
       "startSec": 11.14,
-      "endSec": 11.76
+      "endSec": 11.76,
+      "zh": "我们到了。"
     },
     {
       "id": "englishpod-dialogue-0229-005",
       "text": "If you're looking for dress shoes, we have several different styles of Oxford for boys.",
       "startSec": 12.1,
-      "endSec": 16.22
+      "endSec": 16.22,
+      "zh": "如果您想找正装鞋，我们有好几款男孩穿的牛津鞋。"
     },
     {
       "id": "englishpod-dialogue-0229-006",
       "text": "We also carry athletic shoes, hiking boots.",
       "startSec": 16.62,
-      "endSec": 18.98
+      "endSec": 18.98,
+      "zh": "我们也有运动鞋、登山靴。"
     },
     {
       "id": "englishpod-dialogue-0229-007",
       "text": "Oh, Jacob, how about these sneakers?",
       "startSec": 19.64,
-      "endSec": 21.54
+      "endSec": 21.54,
+      "zh": "哦，雅各布，这双运动鞋怎么样？"
     },
     {
       "id": "englishpod-dialogue-0229-008",
       "text": "Mom, they've got Velcro.",
       "startSec": 22.12,
-      "endSec": 24.06
+      "endSec": 24.06,
+      "zh": "妈妈，这双有魔术贴。"
     },
     {
       "id": "englishpod-dialogue-0229-009",
       "text": "Well, then how about these?",
       "startSec": 24.62,
-      "endSec": 26.16
+      "endSec": 26.16,
+      "zh": "那这双呢？"
     },
     {
       "id": "englishpod-dialogue-0229-010",
       "text": "What is this style called?",
       "startSec": 26.38,
-      "endSec": 27.54
+      "endSec": 27.54,
+      "zh": "这款叫什么？"
     },
     {
       "id": "englishpod-dialogue-0229-011",
       "text": "They're tennis shoes.",
       "startSec": 27.88,
-      "endSec": 28.92
+      "endSec": 28.92,
+      "zh": "这是网球鞋。"
     },
     {
       "id": "englishpod-dialogue-0229-012",
       "text": "They're very popular with teens and young adults.",
       "startSec": 29.22,
-      "endSec": 31.68
+      "endSec": 31.68,
+      "zh": "青少年和年轻人都很喜欢。"
     },
     {
       "id": "englishpod-dialogue-0229-013",
       "text": "Oh, Mom, can I get these?",
       "startSec": 31.98,
-      "endSec": 33.92
+      "endSec": 33.92,
+      "zh": "哦，妈妈，我能买这双吗？"
     },
     {
       "id": "englishpod-dialogue-0229-014",
       "text": "What are those?",
       "startSec": 34.19,
-      "endSec": 35.43
+      "endSec": 35.43,
+      "zh": "那是什么？"
     },
     {
       "id": "englishpod-dialogue-0229-015",
       "text": "They're Chuck Taylor's!",
       "startSec": 35.71,
-      "endSec": 37.04
+      "endSec": 37.04,
+      "zh": "是查克·泰勒的！"
     },
     {
       "id": "englishpod-dialogue-0229-016",
       "text": "Everyone has them!",
       "startSec": 37.04,
-      "endSec": 38.05
+      "endSec": 38.05,
+      "zh": "大家都穿！"
     },
     {
       "id": "englishpod-dialogue-0229-017",
       "text": "Can I please?",
       "startSec": 38.51,
-      "endSec": 39.53
+      "endSec": 39.53,
+      "zh": "求你了，行吗？"
     },
     {
       "id": "englishpod-dialogue-0229-018",
       "text": "I don't know.",
       "startSec": 40.19,
-      "endSec": 41.11
+      "endSec": 41.11,
+      "zh": "我不确定。"
     },
     {
       "id": "englishpod-dialogue-0229-019",
       "text": "Would they go with your clothes?",
       "startSec": 41.15,
-      "endSec": 42.43
+      "endSec": 42.43,
+      "zh": "这双鞋配你的衣服吗？"
     },
     {
       "id": "englishpod-dialogue-0229-020",
       "text": "The backs are really high and the way the tongue just sticks up, they're almost like a boot and the sole doesn't look like it would have a very good grip.",
       "startSec": 42.85,
-      "endSec": 49.69
+      "endSec": 49.69,
+      "zh": "鞋帮很高，鞋舌翘起来，几乎像靴子，鞋底看起来抓地力也不太好。"
     },
     {
       "id": "englishpod-dialogue-0229-021",
       "text": "They're only $45!",
       "startSec": 49.93,
-      "endSec": 51.09
+      "endSec": 51.09,
+      "zh": "只要45美元！"
     },
     {
       "id": "englishpod-dialogue-0229-022",
       "text": "And they've got cool fluorescent orange shoelaces.",
       "startSec": 51.95,
-      "endSec": 54.65
+      "endSec": 54.65,
+      "zh": "而且鞋带是很酷的荧光橙色。"
     },
     {
       "id": "englishpod-dialogue-0229-023",
       "text": "Mom!",
       "startSec": 55.31,
-      "endSec": 55.91
+      "endSec": 55.91,
+      "zh": "妈妈！"
     },
     {
       "id": "englishpod-dialogue-0229-024",
       "text": "Mom!",
       "startSec": 56.57,
-      "endSec": 57.17
+      "endSec": 57.17,
+      "zh": "妈妈！"
     },
     {
       "id": "englishpod-dialogue-0229-025",
       "text": "Okay, try them on.",
       "startSec": 57.39,
-      "endSec": 58.95
+      "endSec": 58.95,
+      "zh": "好吧，试试看。"
     },
     {
       "id": "englishpod-dialogue-0229-026",
       "text": "What size are your feet?",
       "startSec": 59.41,
-      "endSec": 60.51
+      "endSec": 60.51,
+      "zh": "你的脚多大码？"
     },
     {
       "id": "englishpod-dialogue-0229-027",
       "text": "Here's a size 9.",
       "startSec": 60.81,
-      "endSec": 61.85
+      "endSec": 61.85,
+      "zh": "这双是9码。"
     },
     {
       "id": "englishpod-dialogue-0229-028",
       "text": "We'll try a size 43 on you first and see how that fits.",
       "startSec": 62.29,
-      "endSec": 66.69
+      "endSec": 66.69,
+      "zh": "我们先给你试43码，看看合不合适。"
     },
     {
       "id": "englishpod-dialogue-0229-029",
       "text": "A what?",
       "startSec": 66.93,
-      "endSec": 67.37
+      "endSec": 67.37,
+      "zh": "什么码？"
     },
     {
       "id": "englishpod-dialogue-0229-030",
       "text": "They come in European sizes.",
       "startSec": 67.91,
-      "endSec": 69.41
+      "endSec": 69.41,
+      "zh": "这双鞋是欧洲码。"
     },
     {
       "id": "englishpod-dialogue-0229-031",
       "text": "He should be a size 43.",
       "startSec": 69.65,
-      "endSec": 71.27
+      "endSec": 71.27,
+      "zh": "他应该是43码。"
     },
     {
       "id": "englishpod-dialogue-0229-032",
       "text": "I'll be right back.",
       "startSec": 71.51,
-      "endSec": 72.59
+      "endSec": 72.59,
+      "zh": "我马上回来。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "买男鞋",
+  "contentZh": "EnglishPod.com\n你好，我想给我儿子买双鞋。\n没问题。\n我们到了。\n如果您想找正装鞋，我们有好几款男孩穿的牛津鞋。\n我们也有运动鞋、登山靴。\n哦，雅各布，这双运动鞋怎么样？\n妈妈，这双有魔术贴。\n那这双呢？\n这款叫什么？\n这是网球鞋。\n青少年和年轻人都很喜欢。\n哦，妈妈，我能买这双吗？\n那是什么？\n是查克·泰勒的！\n大家都穿！\n求你了，行吗？\n我不确定。\n这双鞋配你的衣服吗？\n鞋帮很高，鞋舌翘起来，几乎像靴子，鞋底看起来抓地力也不太好。\n只要45美元！\n而且鞋带是很酷的荧光橙色。\n妈妈！\n妈妈！\n好吧，试试看。\n你的脚多大码？\n这双是9码。\n我们先给你试43码，看看合不合适。\n什么码？\n这双鞋是欧洲码。\n他应该是43码。\n我马上回来。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "9606ac161a09ccb2d4260b2ada3fdf8231320cbb265b25d9a50f3867e8cad392",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

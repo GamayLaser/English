@@ -14,154 +14,187 @@
       "id": "englishpod-dialogue-0321-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0321-002",
       "text": "What did you cook?",
       "startSec": 4.82,
-      "endSec": 6.54
+      "endSec": 6.54,
+      "zh": "你做了什么菜？"
     },
     {
       "id": "englishpod-dialogue-0321-003",
       "text": "Well, as you know, I was in Thailand last month and I took a cooking class.",
       "startSec": 6.8,
-      "endSec": 11.1
+      "endSec": 11.1,
+      "zh": "嗯，你知道的，我上个月在泰国，还上了烹饪课。"
     },
     {
       "id": "englishpod-dialogue-0321-004",
       "text": "So I prepared some of my favorite dishes.",
       "startSec": 11.48,
-      "endSec": 13.76
+      "endSec": 13.76,
+      "zh": "所以我准备了几道我最喜欢的菜。"
     },
     {
       "id": "englishpod-dialogue-0321-005",
       "text": "Great idea.",
       "startSec": 14.26,
-      "endSec": 15.04
+      "endSec": 15.04,
+      "zh": "好主意。"
     },
     {
       "id": "englishpod-dialogue-0321-006",
       "text": "As long as I don't get food poisoning.",
       "startSec": 15.36,
-      "endSec": 17.14
+      "endSec": 17.14,
+      "zh": "只要我不会食物中毒就行。"
     },
     {
       "id": "englishpod-dialogue-0321-007",
       "text": "So what is on the menu tonight?",
       "startSec": 17.48,
-      "endSec": 19.26
+      "endSec": 19.26,
+      "zh": "那今晚的菜单上有什么？"
     },
     {
       "id": "englishpod-dialogue-0321-008",
       "text": "Okay, for starters, we have Tom Yum Soup.",
       "startSec": 19.76,
-      "endSec": 22.24
+      "endSec": 22.24,
+      "zh": "好的，前菜是冬阴功汤。"
     },
     {
       "id": "englishpod-dialogue-0321-009",
       "text": "It's a bit spicy but really good.",
       "startSec": 22.6,
-      "endSec": 24.82
+      "endSec": 24.82,
+      "zh": "有点辣，但真的很好喝。"
     },
     {
       "id": "englishpod-dialogue-0321-010",
       "text": "This is delicious.",
       "startSec": 25.14,
-      "endSec": 26.18
+      "endSec": 26.18,
+      "zh": "这太好吃了。"
     },
     {
       "id": "englishpod-dialogue-0321-011",
       "text": "The ginger and lemongrass really give it a nice taste.",
       "startSec": 26.58,
-      "endSec": 29.42
+      "endSec": 29.42,
+      "zh": "姜和柠檬草真的给它增添了很好的味道。"
     },
     {
       "id": "englishpod-dialogue-0321-012",
       "text": "Now, this next dish is one of the most famous.",
       "startSec": 29.58,
-      "endSec": 32.86
+      "endSec": 32.86,
+      "zh": "现在，下一道菜是最有名的菜之一。"
     },
     {
       "id": "englishpod-dialogue-0321-013",
       "text": "Foreigners call it papaya salad, but the proper name is thomsam.",
       "startSec": 33.34,
-      "endSec": 37.44
+      "endSec": 37.44,
+      "zh": "外国人叫它木瓜沙拉，但正式的名字是宋丹。"
     },
     {
       "id": "englishpod-dialogue-0321-014",
       "text": "It is a spicy salad made from a mix of fresh vegetables, including shredded unripened papaya and tomato.",
       "startSec": 38.0,
-      "endSec": 45.88
+      "endSec": 45.88,
+      "zh": "这是一种辣沙拉，由多种新鲜蔬菜混合制成，包括切碎的生木瓜和番茄。"
     },
     {
       "id": "englishpod-dialogue-0321-015",
       "text": "This is delicious.",
       "startSec": 46.2,
-      "endSec": 47.34
+      "endSec": 47.34,
+      "zh": "这太好吃了。"
     },
     {
       "id": "englishpod-dialogue-0321-016",
       "text": "The combination of sour and spicy is really interesting.",
       "startSec": 47.64,
-      "endSec": 50.62
+      "endSec": 50.62,
+      "zh": "酸辣结合真的很有趣。"
     },
     {
       "id": "englishpod-dialogue-0321-017",
       "text": "I could have this every day.",
       "startSec": 50.94,
-      "endSec": 52.38
+      "endSec": 52.38,
+      "zh": "我可以每天都吃这个。"
     },
     {
       "id": "englishpod-dialogue-0321-018",
       "text": "Okay, now for the last and best dish in my opinion.",
       "startSec": 52.68,
-      "endSec": 57.02
+      "endSec": 57.02,
+      "zh": "好的，现在是我认为最后也是最好的一道菜。"
     },
     {
       "id": "englishpod-dialogue-0321-019",
       "text": "This is called Pad Thai.",
       "startSec": 57.34,
-      "endSec": 59.18
+      "endSec": 59.18,
+      "zh": "这叫泰式炒河粉。"
     },
     {
       "id": "englishpod-dialogue-0321-020",
       "text": "It's stir-fried noodles with eggs, fish sauce, tamarind juice, red chili pepper, plus bean sprouts, shrimp and tofu, garnished with crushed peanuts and coriander.",
       "startSec": 59.66,
-      "endSec": 72.12
+      "endSec": 72.12,
+      "zh": "是用鸡蛋、鱼露、罗望子汁、红辣椒，加上豆芽、虾和豆腐炒的河粉，再撒上碎花生和香菜。"
     },
     {
       "id": "englishpod-dialogue-0321-021",
       "text": "It's practically Thailand's national dish.",
       "startSec": 72.64,
-      "endSec": 74.92
+      "endSec": 74.92,
+      "zh": "这几乎是泰国的国菜。"
     },
     {
       "id": "englishpod-dialogue-0321-022",
       "text": "Wow, this is great.",
       "startSec": 75.24,
-      "endSec": 76.54
+      "endSec": 76.54,
+      "zh": "哇，这太棒了。"
     },
     {
       "id": "englishpod-dialogue-0321-023",
       "text": "I never knew Thai food was so creative and delicious.",
       "startSec": 76.6,
-      "endSec": 79.2
+      "endSec": 79.2,
+      "zh": "我从来不知道泰国菜这么有创意又好吃。"
     },
     {
       "id": "englishpod-dialogue-0321-024",
       "text": "Want some more?",
       "startSec": 79.52,
-      "endSec": 80.3
+      "endSec": 80.3,
+      "zh": "还要再来点吗？"
     },
     {
       "id": "englishpod-dialogue-0321-025",
       "text": "I'm stuffed.",
       "startSec": 80.44,
-      "endSec": 81.26
+      "endSec": 81.26,
+      "zh": "我吃饱了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "泰国菜",
+  "contentZh": "EnglishPod.com\n你做了什么菜？\n嗯，你知道的，我上个月在泰国，还上了烹饪课。\n所以我准备了几道我最喜欢的菜。\n好主意。\n只要我不会食物中毒就行。\n那今晚的菜单上有什么？\n好的，前菜是冬阴功汤。\n有点辣，但真的很好喝。\n这太好吃了。\n姜和柠檬草真的给它增添了很好的味道。\n现在，下一道菜是最有名的菜之一。\n外国人叫它木瓜沙拉，但正式的名字是宋丹。\n这是一种辣沙拉，由多种新鲜蔬菜混合制成，包括切碎的生木瓜和番茄。\n这太好吃了。\n酸辣结合真的很有趣。\n我可以每天都吃这个。\n好的，现在是我认为最后也是最好的一道菜。\n这叫泰式炒河粉。\n是用鸡蛋、鱼露、罗望子汁、红辣椒，加上豆芽、虾和豆腐炒的河粉，再撒上碎花生和香菜。\n这几乎是泰国的国菜。\n哇，这太棒了。\n我从来不知道泰国菜这么有创意又好吃。\n还要再来点吗？\n我吃饱了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "eba279f1e5bcd632bcd8c685b27fa85b44847f915c2d0b1a5f05a52dd8e3d1f4",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

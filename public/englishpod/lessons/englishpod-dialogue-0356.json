@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0356-001",
       "text": "EnglishPod.com",
       "startSec": 1.6,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0356-002",
       "text": "Help me organize these coins.",
       "startSec": 6.6,
-      "endSec": 8.02
+      "endSec": 8.02,
+      "zh": "帮我整理这些硬币。"
     },
     {
       "id": "englishpod-dialogue-0356-003",
       "text": "That's a lot of money.",
       "startSec": 8.62,
-      "endSec": 9.48
+      "endSec": 9.48,
+      "zh": "好多钱啊。"
     },
     {
       "id": "englishpod-dialogue-0356-004",
       "text": "What'd you do?",
       "startSec": 9.92,
-      "endSec": 10.54
+      "endSec": 10.54,
+      "zh": "你干什么了？"
     },
     {
       "id": "englishpod-dialogue-0356-005",
       "text": "Break the piggy bank?",
       "startSec": 10.72,
-      "endSec": 11.56
+      "endSec": 11.56,
+      "zh": "把存钱罐打破了？"
     },
     {
       "id": "englishpod-dialogue-0356-006",
       "text": "Yeah, I'm going to go to the bank and change it for bills, but first I have to separate them into little piles.",
       "startSec": 11.94,
-      "endSec": 16.48
+      "endSec": 16.48,
+      "zh": "是啊，我要去银行把这些硬币换成纸币，但首先我得把它们分成小堆。"
     },
     {
       "id": "englishpod-dialogue-0356-007",
       "text": "Okay.",
       "startSec": 16.88,
-      "endSec": 17.28
+      "endSec": 17.28,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0356-008",
       "text": "I'll find all the quarters and dimes while you sort the nickels and pennies.",
       "startSec": 17.82,
-      "endSec": 21.06
+      "endSec": 21.06,
+      "zh": "我来找所有的25美分和10美分硬币，你负责分拣5美分和1美分硬币。"
     },
     {
       "id": "englishpod-dialogue-0356-009",
       "text": "Great.",
       "startSec": 21.34,
-      "endSec": 21.7
+      "endSec": 21.7,
+      "zh": "太好了。"
     },
     {
       "id": "englishpod-dialogue-0356-010",
       "text": "Then we can add everything up and take it to the bank.",
       "startSec": 21.82,
-      "endSec": 24.12
+      "endSec": 24.12,
+      "zh": "然后我们可以把所有的钱加起来，拿到银行去。"
     },
     {
       "id": "englishpod-dialogue-0356-011",
       "text": "I found some coins that are not from here.",
       "startSec": 24.44,
-      "endSec": 26.44
+      "endSec": 26.44,
+      "zh": "我找到了一些不是这里的硬币。"
     },
     {
       "id": "englishpod-dialogue-0356-012",
       "text": "Oh yeah, those are from my trip to London.",
       "startSec": 26.64,
-      "endSec": 28.28
+      "endSec": 28.28,
+      "zh": "哦对，那些是我去伦敦旅行时带回来的。"
     },
     {
       "id": "englishpod-dialogue-0356-013",
       "text": "I have like 90 pence, but it all won't add up to one pound.",
       "startSec": 28.28,
-      "endSec": 31.88
+      "endSec": 31.88,
+      "zh": "我有大概90便士，但加起来还不到一英镑。"
     },
     {
       "id": "englishpod-dialogue-0356-014",
       "text": "Are you sure the bank will change these coins for you?",
       "startSec": 32.12,
-      "endSec": 34.6
+      "endSec": 34.6,
+      "zh": "你确定银行会帮你换这些硬币吗？"
     },
     {
       "id": "englishpod-dialogue-0356-015",
       "text": "Hopefully.",
       "startSec": 34.74,
-      "endSec": 35.08
+      "endSec": 35.08,
+      "zh": "希望如此。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "硬币与钱",
+  "contentZh": "EnglishPod.com\n帮我整理这些硬币。\n好多钱啊。\n你干什么了？\n把存钱罐打破了？\n是啊，我要去银行把这些硬币换成纸币，但首先我得把它们分成小堆。\n好的。\n我来找所有的25美分和10美分硬币，你负责分拣5美分和1美分硬币。\n太好了。\n然后我们可以把所有的钱加起来，拿到银行去。\n我找到了一些不是这里的硬币。\n哦对，那些是我去伦敦旅行时带回来的。\n我有大概90便士，但加起来还不到一英镑。\n你确定银行会帮你换这些硬币吗？\n希望如此。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "365eed6b11ce88ad5c505dc43131b8493efb85cb7bcd44d99e1e7cb5548f5741",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

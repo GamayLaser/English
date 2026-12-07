@@ -14,82 +14,103 @@
       "id": "englishpod-dialogue-0275-001",
       "text": "EnglishPod.com I",
       "startSec": 0.7,
-      "endSec": 3.22
+      "endSec": 3.22,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0275-002",
       "text": "have been looking at this online catalog for over an hour and I still haven't finished getting all the kitchen appliances that we need.",
       "startSec": 7.93,
-      "endSec": 15.29
+      "endSec": 15.29,
+      "zh": "我盯着这个网上目录看了一个多小时了，还没把需要的厨房电器都选完。"
     },
     {
       "id": "englishpod-dialogue-0275-003",
       "text": "What are you getting?",
       "startSec": 15.45,
-      "endSec": 16.47
+      "endSec": 16.47,
+      "zh": "你在买什么？"
     },
     {
       "id": "englishpod-dialogue-0275-004",
       "text": "Well, the first thing on my list is a new blender.",
       "startSec": 16.81,
-      "endSec": 19.67
+      "endSec": 19.67,
+      "zh": "嗯，我清单上的第一件是一台新的搅拌机。"
     },
     {
       "id": "englishpod-dialogue-0275-005",
       "text": "I decided to also get a juicer and a new coffee maker.",
       "startSec": 20.09,
-      "endSec": 23.79
+      "endSec": 23.79,
+      "zh": "我还决定买一台榨汁机和一台新的咖啡机。"
     },
     {
       "id": "englishpod-dialogue-0275-006",
       "text": "Don't forget to also get a new mixer.",
       "startSec": 24.11,
-      "endSec": 25.99
+      "endSec": 25.99,
+      "zh": "别忘了再买一台新的搅拌器。"
     },
     {
       "id": "englishpod-dialogue-0275-007",
       "text": "I lent the old one to my brother and he broke it.",
       "startSec": 26.23,
-      "endSec": 28.53
+      "endSec": 28.53,
+      "zh": "我把旧的借给我弟弟，他给弄坏了。"
     },
     {
       "id": "englishpod-dialogue-0275-008",
       "text": "Yeah, I know.",
       "startSec": 28.59,
-      "endSec": 29.75
+      "endSec": 29.75,
+      "zh": "是啊，我知道。"
     },
     {
       "id": "englishpod-dialogue-0275-009",
       "text": "I also decided to throw away the old toaster and get a new one.",
       "startSec": 30.07,
-      "endSec": 33.53
+      "endSec": 33.53,
+      "zh": "我还决定把旧烤面包机扔掉，买台新的。"
     },
     {
       "id": "englishpod-dialogue-0275-010",
       "text": "I am also getting a rice cooker and a steamer to make some nice steamed fish or veggies.",
       "startSec": 33.71,
-      "endSec": 38.69
+      "endSec": 38.69,
+      "zh": "我还要买一个电饭煲和一个蒸锅，可以做些美味的蒸鱼或蔬菜。"
     },
     {
       "id": "englishpod-dialogue-0275-011",
       "text": "I'm actually thinking of completely refurnishing the kitchen and getting a new stove, oven, dishwasher, and trash compactor.",
       "startSec": 39.09,
-      "endSec": 46.23
+      "endSec": 46.23,
+      "zh": "我其实在考虑把厨房彻底翻新一下，买新的炉灶、烤箱、洗碗机和垃圾压缩机。"
     },
     {
       "id": "englishpod-dialogue-0275-012",
       "text": "That's a good idea.",
       "startSec": 46.35,
-      "endSec": 47.49
+      "endSec": 47.49,
+      "zh": "好主意。"
     },
     {
       "id": "englishpod-dialogue-0275-013",
       "text": "The kitchen will look amazing.",
       "startSec": 47.93,
-      "endSec": 49.57
+      "endSec": 49.57,
+      "zh": "厨房会看起来棒极了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "厨房电器",
+  "contentZh": "EnglishPod.com\n我盯着这个网上目录看了一个多小时了，还没把需要的厨房电器都选完。\n你在买什么？\n嗯，我清单上的第一件是一台新的搅拌机。\n我还决定买一台榨汁机和一台新的咖啡机。\n别忘了再买一台新的搅拌器。\n我把旧的借给我弟弟，他给弄坏了。\n是啊，我知道。\n我还决定把旧烤面包机扔掉，买台新的。\n我还要买一个电饭煲和一个蒸锅，可以做些美味的蒸鱼或蔬菜。\n我其实在考虑把厨房彻底翻新一下，买新的炉灶、烤箱、洗碗机和垃圾压缩机。\n好主意。\n厨房会看起来棒极了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "df7e2864f3c6d23680f93d1bc339966dba67fd14a7e46ba4ffb504f5b7999097",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

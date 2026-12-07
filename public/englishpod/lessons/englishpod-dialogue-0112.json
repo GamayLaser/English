@@ -14,202 +14,243 @@
       "id": "englishpod-dialogue-0112-001",
       "text": "EnglishPod.com",
       "startSec": 1.52,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0112-002",
       "text": "Good afternoon.",
       "startSec": 10.14,
-      "endSec": 11.1
+      "endSec": 11.1,
+      "zh": "下午好。"
     },
     {
       "id": "englishpod-dialogue-0112-003",
       "text": "Did you call for a plumber?",
       "startSec": 11.24,
-      "endSec": 12.26
+      "endSec": 12.26,
+      "zh": "您叫了水管工吗？"
     },
     {
       "id": "englishpod-dialogue-0112-004",
       "text": "Yes, yes, I did.",
       "startSec": 12.56,
-      "endSec": 13.54
+      "endSec": 13.54,
+      "zh": "是的，是的，我叫了。"
     },
     {
       "id": "englishpod-dialogue-0112-005",
       "text": "Please come in.",
       "startSec": 13.82,
-      "endSec": 14.42
+      "endSec": 14.42,
+      "zh": "请进。"
     },
     {
       "id": "englishpod-dialogue-0112-006",
       "text": "I'm so glad you came.",
       "startSec": 15.7,
-      "endSec": 17.1
+      "endSec": 17.1,
+      "zh": "真高兴您来了。"
     },
     {
       "id": "englishpod-dialogue-0112-007",
       "text": "This old house is falling apart.",
       "startSec": 17.3,
-      "endSec": 18.88
+      "endSec": 18.88,
+      "zh": "这老房子快散架了。"
     },
     {
       "id": "englishpod-dialogue-0112-008",
       "text": "Come into the bathroom.",
       "startSec": 19.36,
-      "endSec": 20.36
+      "endSec": 20.36,
+      "zh": "请到浴室来。"
     },
     {
       "id": "englishpod-dialogue-0112-009",
       "text": "See, here.",
       "startSec": 22.72,
-      "endSec": 23.62
+      "endSec": 23.62,
+      "zh": "看，这里。"
     },
     {
       "id": "englishpod-dialogue-0112-010",
       "text": "There's water leaking everywhere.",
       "startSec": 24.1,
-      "endSec": 25.38
+      "endSec": 25.38,
+      "zh": "到处都在漏水。"
     },
     {
       "id": "englishpod-dialogue-0112-011",
       "text": "I see.",
       "startSec": 26.08,
-      "endSec": 26.62
+      "endSec": 26.62,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0112-012",
       "text": "Let me have a look.",
       "startSec": 26.98,
-      "endSec": 27.74
+      "endSec": 27.74,
+      "zh": "让我看看。"
     },
     {
       "id": "englishpod-dialogue-0112-013",
       "text": "It seems that your toilet is clogged and that's why it won't flush.",
       "startSec": 28.92,
-      "endSec": 32.22
+      "endSec": 32.22,
+      "zh": "看来您的马桶堵了，所以冲不了水。"
     },
     {
       "id": "englishpod-dialogue-0112-014",
       "text": "Let me just get my plunger.",
       "startSec": 32.8,
-      "endSec": 34.34
+      "endSec": 34.34,
+      "zh": "我去拿我的皮搋子。"
     },
     {
       "id": "englishpod-dialogue-0112-015",
       "text": "No, that's not working either.",
       "startSec": 41.06,
-      "endSec": 42.38
+      "endSec": 42.38,
+      "zh": "不行，那也不管用。"
     },
     {
       "id": "englishpod-dialogue-0112-016",
       "text": "I suspect that there's some sort of foreign object in the pipe that's causing a blockage.",
       "startSec": 43.04,
-      "endSec": 46.96
+      "endSec": 46.96,
+      "zh": "我怀疑管道里有什么异物造成了堵塞。"
     },
     {
       "id": "englishpod-dialogue-0112-017",
       "text": "That's what's making your toilet overflow.",
       "startSec": 47.5,
-      "endSec": 49.06
+      "endSec": 49.06,
+      "zh": "所以您的马桶才会溢水。"
     },
     {
       "id": "englishpod-dialogue-0112-018",
       "text": "Oh, that must be because of my four-year-old daughter.",
       "startSec": 49.7,
-      "endSec": 52.46
+      "endSec": 52.46,
+      "zh": "哦，那肯定是因为我四岁的女儿。"
     },
     {
       "id": "englishpod-dialogue-0112-019",
       "text": "She is always flushing things down in the toilet.",
       "startSec": 52.74,
-      "endSec": 54.68
+      "endSec": 54.68,
+      "zh": "她老往马桶里冲东西。"
     },
     {
       "id": "englishpod-dialogue-0112-020",
       "text": "You know how kids are.",
       "startSec": 55.18,
-      "endSec": 56.14
+      "endSec": 56.14,
+      "zh": "您知道小孩子都这样。"
     },
     {
       "id": "englishpod-dialogue-0112-021",
       "text": "Yeah.",
       "startSec": 56.36,
-      "endSec": 56.68
+      "endSec": 56.68,
+      "zh": "是啊。"
     },
     {
       "id": "englishpod-dialogue-0112-022",
       "text": "I have a little one myself.",
       "startSec": 56.68,
-      "endSec": 58.2
+      "endSec": 58.2,
+      "zh": "我自己也有个小孩。"
     },
     {
       "id": "englishpod-dialogue-0112-023",
       "text": "Anyway, these water pipes are really rusty, so they also should be changed.",
       "startSec": 58.68,
-      "endSec": 63.7
+      "endSec": 63.7,
+      "zh": "总之，这些水管锈得很厉害，也该换了。"
     },
     {
       "id": "englishpod-dialogue-0112-024",
       "text": "That could be causing water to not drain completely.",
       "startSec": 64.1,
-      "endSec": 66.64
+      "endSec": 66.64,
+      "zh": "这可能导致水排不干净。"
     },
     {
       "id": "englishpod-dialogue-0112-025",
       "text": "That might lead to more problems in the future.",
       "startSec": 67.04,
-      "endSec": 68.9
+      "endSec": 68.9,
+      "zh": "以后可能会引起更多问题。"
     },
     {
       "id": "englishpod-dialogue-0112-026",
       "text": "I would suggest fixing this faucet that isn't shutting off properly.",
       "startSec": 69.32,
-      "endSec": 72.14
+      "endSec": 72.14,
+      "zh": "我建议把这个关不紧的水龙头修好。"
     },
     {
       "id": "englishpod-dialogue-0112-027",
       "text": "I could have it all finished by today if it's urgent.",
       "startSec": 72.52,
-      "endSec": 74.42
+      "endSec": 74.42,
+      "zh": "如果着急的话，我今天就能全部弄完。"
     },
     {
       "id": "englishpod-dialogue-0112-028",
       "text": "That would be great.",
       "startSec": 74.68,
-      "endSec": 75.68
+      "endSec": 75.68,
+      "zh": "那太好了。"
     },
     {
       "id": "englishpod-dialogue-0112-029",
       "text": "Is it expensive?",
       "startSec": 76.1,
-      "endSec": 76.76
+      "endSec": 76.76,
+      "zh": "贵吗？"
     },
     {
       "id": "englishpod-dialogue-0112-030",
       "text": "Let's see.",
       "startSec": 77.32,
-      "endSec": 78.02
+      "endSec": 78.02,
+      "zh": "我看看。"
     },
     {
       "id": "englishpod-dialogue-0112-031",
       "text": "I would say about $800.",
       "startSec": 78.68,
-      "endSec": 79.96
+      "endSec": 79.96,
+      "zh": "大概800美元。"
     },
     {
       "id": "englishpod-dialogue-0112-032",
       "text": "What?",
       "startSec": 80.48,
-      "endSec": 80.82
+      "endSec": 80.82,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0112-033",
       "text": "That's more than I'm making a day and I'm a heart surgeon.",
       "startSec": 81.26,
-      "endSec": 83.72
+      "endSec": 83.72,
+      "zh": "这比我一天挣的还多，我可是心脏外科医生。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "水管工医生",
+  "contentZh": "EnglishPod.com\n下午好。\n您叫了水管工吗？\n是的，是的，我叫了。\n请进。\n真高兴您来了。\n这老房子快散架了。\n请到浴室来。\n看，这里。\n到处都在漏水。\n我明白了。\n让我看看。\n看来您的马桶堵了，所以冲不了水。\n我去拿我的皮搋子。\n不行，那也不管用。\n我怀疑管道里有什么异物造成了堵塞。\n所以您的马桶才会溢水。\n哦，那肯定是因为我四岁的女儿。\n她老往马桶里冲东西。\n您知道小孩子都这样。\n是啊。\n我自己也有个小孩。\n总之，这些水管锈得很厉害，也该换了。\n这可能导致水排不干净。\n以后可能会引起更多问题。\n我建议把这个关不紧的水龙头修好。\n如果着急的话，我今天就能全部弄完。\n那太好了。\n贵吗？\n我看看。\n大概800美元。\n什么？\n这比我一天挣的还多，我可是心脏外科医生。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "92780e45d4d4c40db3de297365dfc7fa9b906da6da54feac91082c061f7d3245",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,136 +14,166 @@
       "id": "englishpod-dialogue-0296-001",
       "text": "EnglishPod.com",
       "startSec": 1.34,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0296-002",
       "text": "Hey, Julie.",
       "startSec": 5.58,
-      "endSec": 6.62
+      "endSec": 6.62,
+      "zh": "嘿，朱莉。"
     },
     {
       "id": "englishpod-dialogue-0296-003",
       "text": "Do you want to go grab something to eat?",
       "startSec": 7.18,
-      "endSec": 8.8
+      "endSec": 8.8,
+      "zh": "你想去吃点东西吗？"
     },
     {
       "id": "englishpod-dialogue-0296-004",
       "text": "Sure.",
       "startSec": 9.06,
-      "endSec": 9.48
+      "endSec": 9.48,
+      "zh": "好啊。"
     },
     {
       "id": "englishpod-dialogue-0296-005",
       "text": "What do you feel like having?",
       "startSec": 9.76,
-      "endSec": 10.94
+      "endSec": 10.94,
+      "zh": "你想吃什么？"
     },
     {
       "id": "englishpod-dialogue-0296-006",
       "text": "I really feel like having a big juicy steak.",
       "startSec": 11.38,
-      "endSec": 13.96
+      "endSec": 13.96,
+      "zh": "我特别想吃一大块多汁的牛排。"
     },
     {
       "id": "englishpod-dialogue-0296-007",
       "text": "Oh, okay.",
       "startSec": 14.24,
-      "endSec": 15.86
+      "endSec": 15.86,
+      "zh": "哦，好吧。"
     },
     {
       "id": "englishpod-dialogue-0296-008",
       "text": "I don't eat meat, but that's fine.",
       "startSec": 16.52,
-      "endSec": 19.0
+      "endSec": 19.0,
+      "zh": "我不吃肉，不过没关系。"
     },
     {
       "id": "englishpod-dialogue-0296-009",
       "text": "I'm sure wherever we're going, they will have other options, right?",
       "startSec": 19.12,
-      "endSec": 22.26
+      "endSec": 22.26,
+      "zh": "我确定不管我们去哪儿，都会有其他选择的，对吧？"
     },
     {
       "id": "englishpod-dialogue-0296-010",
       "text": "I didn't know you were a vegetarian.",
       "startSec": 22.72,
-      "endSec": 24.2
+      "endSec": 24.2,
+      "zh": "我不知道你是素食主义者。"
     },
     {
       "id": "englishpod-dialogue-0296-011",
       "text": "I'm not.",
       "startSec": 24.78,
-      "endSec": 25.44
+      "endSec": 25.44,
+      "zh": "我不是。"
     },
     {
       "id": "englishpod-dialogue-0296-012",
       "text": "I'm a vegan.",
       "startSec": 25.76,
-      "endSec": 26.7
+      "endSec": 26.7,
+      "zh": "我是纯素主义者。"
     },
     {
       "id": "englishpod-dialogue-0296-013",
       "text": "A what?",
       "startSec": 27.06,
-      "endSec": 27.52
+      "endSec": 27.52,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0296-014",
       "text": "What?",
       "startSec": 27.52,
-      "endSec": 27.62
+      "endSec": 27.62,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0296-015",
       "text": "A vegan.",
       "startSec": 27.86,
-      "endSec": 28.42
+      "endSec": 28.42,
+      "zh": "纯素主义者。"
     },
     {
       "id": "englishpod-dialogue-0296-016",
       "text": "I don't eat or use any animal-based products.",
       "startSec": 28.92,
-      "endSec": 32.48
+      "endSec": 32.48,
+      "zh": "我不吃也不使用任何动物制品。"
     },
     {
       "id": "englishpod-dialogue-0296-017",
       "text": "I don't wear leather, eat eggs, drink milk or anything that comes from an animal.",
       "startSec": 32.9,
-      "endSec": 37.26
+      "endSec": 37.26,
+      "zh": "我不穿皮革，不吃鸡蛋，不喝牛奶，任何来自动物的东西都不用。"
     },
     {
       "id": "englishpod-dialogue-0296-018",
       "text": "I used to be a pescatarian before, which basically means you don't eat meat, but still have fish and seafood.",
       "startSec": 37.76,
-      "endSec": 43.94
+      "endSec": 43.94,
+      "zh": "我以前是鱼素者，意思就是不吃肉，但还是吃鱼和海鲜。"
     },
     {
       "id": "englishpod-dialogue-0296-019",
       "text": "Wow, that's interesting.",
       "startSec": 44.42,
-      "endSec": 45.8
+      "endSec": 45.8,
+      "zh": "哇，真有意思。"
     },
     {
       "id": "englishpod-dialogue-0296-020",
       "text": "It must be tough.",
       "startSec": 46.1,
-      "endSec": 46.9
+      "endSec": 46.9,
+      "zh": "一定很不容易吧。"
     },
     {
       "id": "englishpod-dialogue-0296-021",
       "text": "It's a bit difficult to find vegetarian-friendly restaurants sometimes, but since more and more people are vegetarians or vegans nowadays, it's getting a bit less difficult.",
       "startSec": 47.24,
-      "endSec": 56.26
+      "endSec": 56.26,
+      "zh": "有时候找素食友好的餐厅确实有点难，不过现在越来越多的人成为素食者或纯素者，所以也没那么难了。"
     },
     {
       "id": "englishpod-dialogue-0296-022",
       "text": "built.",
       "startSec": 56.26,
-      "endSec": 56.48
+      "endSec": 56.48,
+      "zh": "【原文转写不清】"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "纯素还是素食？",
+  "contentZh": "EnglishPod.com\n嘿，朱莉。\n你想去吃点东西吗？\n好啊。\n你想吃什么？\n我特别想吃一大块多汁的牛排。\n哦，好吧。\n我不吃肉，不过没关系。\n我确定不管我们去哪儿，都会有其他选择的，对吧？\n我不知道你是素食主义者。\n我不是。\n我是纯素主义者。\n什么？\n什么？\n纯素主义者。\n我不吃也不使用任何动物制品。\n我不穿皮革，不吃鸡蛋，不喝牛奶，任何来自动物的东西都不用。\n我以前是鱼素者，意思就是不吃肉，但还是吃鱼和海鲜。\n哇，真有意思。\n一定很不容易吧。\n有时候找素食友好的餐厅确实有点难，不过现在越来越多的人成为素食者或纯素者，所以也没那么难了。\n【原文转写不清】",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "0a99fa892e235196e94de3b255c078042d23504041cdcdbc1673fba7ded683af",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

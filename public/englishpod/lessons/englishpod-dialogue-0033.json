@@ -14,70 +14,89 @@
       "id": "englishpod-dialogue-0033-001",
       "text": "EnglishPod.com",
       "startSec": 0.0,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0033-002",
       "text": "Ah, that was a great shot.",
       "startSec": 29.96,
-      "endSec": 31.58
+      "endSec": 31.58,
+      "zh": "啊，刚才那个球投得真漂亮。"
     },
     {
       "id": "englishpod-dialogue-0033-003",
       "text": "Three pointer, yeah.",
       "startSec": 31.68,
-      "endSec": 32.34
+      "endSec": 32.34,
+      "zh": "三分球，没错。"
     },
     {
       "id": "englishpod-dialogue-0033-004",
       "text": "Did you see that?",
       "startSec": 32.58,
-      "endSec": 33.44
+      "endSec": 33.44,
+      "zh": "你看到了吗？"
     },
     {
       "id": "englishpod-dialogue-0033-005",
       "text": "He traveled to the ref, didn't even call it.",
       "startSec": 33.86,
-      "endSec": 35.69
+      "endSec": 35.69,
+      "zh": "他走步了，裁判居然没吹。"
     },
     {
       "id": "englishpod-dialogue-0033-006",
       "text": "This ref needs glasses.",
       "startSec": 35.69,
-      "endSec": 37.06
+      "endSec": 37.06,
+      "zh": "这裁判该配副眼镜了。"
     },
     {
       "id": "englishpod-dialogue-0033-007",
       "text": "Hey ref, open your eyes.",
       "startSec": 37.5,
-      "endSec": 38.88
+      "endSec": 38.88,
+      "zh": "嘿，裁判，睁大你的眼睛。"
     },
     {
       "id": "englishpod-dialogue-0033-008",
       "text": "Can't believe you didn't see that.",
       "startSec": 40.46,
-      "endSec": 41.7
+      "endSec": 41.7,
+      "zh": "真不敢相信你居然没看见。"
     },
     {
       "id": "englishpod-dialogue-0033-009",
       "text": "Okay, end of the first quarter.",
       "startSec": 42.46,
-      "endSec": 44.22
+      "endSec": 44.22,
+      "zh": "好了，第一节结束。"
     },
     {
       "id": "englishpod-dialogue-0033-010",
       "text": "All right, I'm gonna make a beer run.",
       "startSec": 44.78,
-      "endSec": 45.96
+      "endSec": 45.96,
+      "zh": "行，我去买点啤酒。"
     },
     {
       "id": "englishpod-dialogue-0033-011",
       "text": "The World's Fastest Laws.",
       "startSec": 46.84,
-      "endSec": 48.86
+      "endSec": 48.86,
+      "zh": "世界最快法律。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "犯规！",
+  "contentZh": "EnglishPod.com\n啊，刚才那个球投得真漂亮。\n三分球，没错。\n你看到了吗？\n他走步了，裁判居然没吹。\n这裁判该配副眼镜了。\n嘿，裁判，睁大你的眼睛。\n真不敢相信你居然没看见。\n好了，第一节结束。\n行，我去买点啤酒。\n世界最快法律。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "c275e9bcefe10913797f720e89e26d2bc21d675fb005a61ad148f9ece190560f",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

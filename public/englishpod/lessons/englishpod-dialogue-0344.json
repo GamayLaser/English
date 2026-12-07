@@ -14,46 +14,61 @@
       "id": "englishpod-dialogue-0344-001",
       "text": "www.englishpod.com",
       "startSec": 0.0,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "www.englishpod.com"
     },
     {
       "id": "englishpod-dialogue-0344-002",
       "text": "The Superior Suite has a double bed and mini bar.",
       "startSec": 29.96,
-      "endSec": 32.08
+      "endSec": 32.08,
+      "zh": "高级套房有一张双人床和迷你吧。"
     },
     {
       "id": "englishpod-dialogue-0344-003",
       "text": "Okay, I would like to reserve the Superior Suite.",
       "startSec": 32.26,
-      "endSec": 34.66
+      "endSec": 34.66,
+      "zh": "好的，我想预订高级套房。"
     },
     {
       "id": "englishpod-dialogue-0344-004",
       "text": "Is breakfast included?",
       "startSec": 34.84,
-      "endSec": 35.98
+      "endSec": 35.98,
+      "zh": "包含早餐吗？"
     },
     {
       "id": "englishpod-dialogue-0344-005",
       "text": "Yes, a buffet breakfast is served every morning.",
       "startSec": 36.36,
-      "endSec": 38.58
+      "endSec": 38.58,
+      "zh": "是的，每天早晨供应自助早餐。"
     },
     {
       "id": "englishpod-dialogue-0344-006",
       "text": "I will need your name and your credit card details in order to complete the reservation.",
       "startSec": 38.74,
-      "endSec": 41.98
+      "endSec": 41.98,
+      "zh": "为了完成预订，我需要您的姓名和信用卡信息。"
     },
     {
       "id": "englishpod-dialogue-0344-007",
       "text": "Sure, my credit card number is...",
       "startSec": 42.3,
-      "endSec": 44.6
+      "endSec": 44.6,
+      "zh": "好的，我的信用卡号是……"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "预订酒店房间",
+  "contentZh": "www.englishpod.com\n高级套房有一张双人床和迷你吧。\n好的，我想预订高级套房。\n包含早餐吗？\n是的，每天早晨供应自助早餐。\n为了完成预订，我需要您的姓名和信用卡信息。\n好的，我的信用卡号是……",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "617ef2d2287118da8d14674ae53a8bddb1422775cc05db156d563e8c896d3236",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

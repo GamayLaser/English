@@ -14,250 +14,299 @@
       "id": "englishpod-dialogue-0227-001",
       "text": "EnglishPod.com",
       "startSec": 1.56,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0227-002",
       "text": "Trina, will you marry me?",
       "startSec": 6.01,
-      "endSec": 8.99
+      "endSec": 8.99,
+      "zh": "特瑞娜，你愿意嫁给我吗？"
     },
     {
       "id": "englishpod-dialogue-0227-003",
       "text": "Yeah!",
       "startSec": 9.23,
-      "endSec": 9.59
+      "endSec": 9.59,
+      "zh": "愿意！"
     },
     {
       "id": "englishpod-dialogue-0227-004",
       "text": "Jared, I've got to marry you!",
       "startSec": 11.36,
-      "endSec": 12.69
+      "endSec": 12.69,
+      "zh": "杰瑞德，我一定要嫁给你！"
     },
     {
       "id": "englishpod-dialogue-0227-005",
       "text": "Oh babe, I can't wait to spend the rest of my life with you.",
       "startSec": 13.07,
-      "endSec": 16.43
+      "endSec": 16.43,
+      "zh": "哦，宝贝，我迫不及待想和你共度余生。"
     },
     {
       "id": "englishpod-dialogue-0227-006",
       "text": "I can't wait for all the adventures we're going to have, for all the fights and the laughter.",
       "startSec": 16.49,
-      "endSec": 21.01
+      "endSec": 21.01,
+      "zh": "我迫不及待想经历我们将要一起的所有冒险，所有的争吵和欢笑。"
     },
     {
       "id": "englishpod-dialogue-0227-007",
       "text": "I can't wait to grow old and wrinkly with you.",
       "startSec": 21.43,
-      "endSec": 24.03
+      "endSec": 24.03,
+      "zh": "我迫不及待想和你一起慢慢变老，满脸皱纹。"
     },
     {
       "id": "englishpod-dialogue-0227-008",
       "text": "Oh Jared, I can't wait for our wedding.",
       "startSec": 24.09,
-      "endSec": 26.25
+      "endSec": 26.25,
+      "zh": "哦，杰瑞德，我迫不及待想办我们的婚礼了。"
     },
     {
       "id": "englishpod-dialogue-0227-009",
       "text": "I hope you don't mind, but I've already chosen a date.",
       "startSec": 26.41,
-      "endSec": 28.91
+      "endSec": 28.91,
+      "zh": "希望你别介意，但我已经选好日子了。"
     },
     {
       "id": "englishpod-dialogue-0227-010",
       "text": "Six months from now in the summer.",
       "startSec": 29.17,
-      "endSec": 30.63
+      "endSec": 30.63,
+      "zh": "六个月后的夏天。"
     },
     {
       "id": "englishpod-dialogue-0227-011",
       "text": "Melissa saw you buying the ring last month, so I had plenty of time to start planning.",
       "startSec": 30.93,
-      "endSec": 35.15
+      "endSec": 35.15,
+      "zh": "梅丽莎上个月看到你买戒指了，所以我有充足的时间开始筹备。"
     },
     {
       "id": "englishpod-dialogue-0227-012",
       "text": "She what?",
       "startSec": 35.65,
-      "endSec": 36.31
+      "endSec": 36.31,
+      "zh": "她什么？"
     },
     {
       "id": "englishpod-dialogue-0227-013",
       "text": "Oh well don't worry sweetie, I didn't know when you were going to propose.",
       "startSec": 36.95,
-      "endSec": 40.11
+      "endSec": 40.11,
+      "zh": "哦，别担心，亲爱的，我不知道你什么时候会求婚。"
     },
     {
       "id": "englishpod-dialogue-0227-014",
       "text": "It was still a nice surprise.",
       "startSec": 40.37,
-      "endSec": 41.85
+      "endSec": 41.85,
+      "zh": "这仍然是个惊喜。"
     },
     {
       "id": "englishpod-dialogue-0227-015",
       "text": "As I was saying, I got it all planned out.",
       "startSec": 42.37,
-      "endSec": 44.73
+      "endSec": 44.73,
+      "zh": "就像我刚才说的，我全都计划好了。"
     },
     {
       "id": "englishpod-dialogue-0227-016",
       "text": "There's almost nothing left to do.",
       "startSec": 44.83,
-      "endSec": 46.27
+      "endSec": 46.27,
+      "zh": "几乎没什么要做的了。"
     },
     {
       "id": "englishpod-dialogue-0227-017",
       "text": "I wrote up our guest list and we will have roughly 400 guests attending.",
       "startSec": 46.51,
-      "endSec": 50.43
+      "endSec": 50.43,
+      "zh": "我写好了宾客名单，大概会有400位客人出席。"
     },
     {
       "id": "englishpod-dialogue-0227-018",
       "text": "400?",
       "startSec": 51.41,
-      "endSec": 51.99
+      "endSec": 51.99,
+      "zh": "400位？"
     },
     {
       "id": "englishpod-dialogue-0227-019",
       "text": "No need to sweat it.",
       "startSec": 53.11,
-      "endSec": 54.45
+      "endSec": 54.45,
+      "zh": "不用紧张。"
     },
     {
       "id": "englishpod-dialogue-0227-020",
       "text": "My parents agreed to pay for most of the wedding, which is going to be a low budget anyway.",
       "startSec": 54.69,
-      "endSec": 58.41
+      "endSec": 58.41,
+      "zh": "我父母同意承担婚礼的大部分费用，反正预算也不高。"
     },
     {
       "id": "englishpod-dialogue-0227-021",
       "text": "So roughly 400 people, which means that the hall at Northwood Heights will be our reception venue.",
       "startSec": 58.61,
-      "endSec": 63.17
+      "endSec": 63.17,
+      "zh": "所以大概400人，这意味着诺斯伍德高地的宴会厅将是我们的婚宴场地。"
     },
     {
       "id": "englishpod-dialogue-0227-022",
       "text": "I thought it would be nice if we had the wedding at your parents' church, and my uncle of course would be officiating.",
       "startSec": 63.41,
-      "endSec": 68.13
+      "endSec": 68.13,
+      "zh": "我想婚礼在你父母的教堂举行会很好，当然由我叔叔主持。"
     },
     {
       "id": "englishpod-dialogue-0227-023",
       "text": "We'll meet with him soon for some pre-wedding counselling.",
       "startSec": 68.57,
-      "endSec": 71.01
+      "endSec": 71.01,
+      "zh": "我们很快会和他见面，做一些婚前辅导。"
     },
     {
       "id": "englishpod-dialogue-0227-024",
       "text": "The music for the wedding ceremony was a no-brainer.",
       "startSec": 71.35,
-      "endSec": 73.63
+      "endSec": 73.63,
+      "zh": "婚礼的音乐根本不用想。"
     },
     {
       "id": "englishpod-dialogue-0227-025",
       "text": "My stepsister and her string quartet will take care of that.",
       "startSec": 73.99,
-      "endSec": 76.77
+      "endSec": 76.77,
+      "zh": "我继妹和她的弦乐四重奏会负责。"
     },
     {
       "id": "englishpod-dialogue-0227-026",
       "text": "My cousin will be the official photographer.",
       "startSec": 77.21,
-      "endSec": 78.97
+      "endSec": 78.97,
+      "zh": "我表哥会当官方摄影师。"
     },
     {
       "id": "englishpod-dialogue-0227-027",
       "text": "I thought it would also be nice if his daughter could sing a solo.",
       "startSec": 79.41,
-      "endSec": 82.05
+      "endSec": 82.05,
+      "zh": "我想他女儿能独唱一曲也不错。"
     },
     {
       "id": "englishpod-dialogue-0227-028",
       "text": "Did you know that she's going to be a professional opera singer?",
       "startSec": 82.43,
-      "endSec": 84.83
+      "endSec": 84.83,
+      "zh": "你知道她要成为职业歌剧演员了吗？"
     },
     {
       "id": "englishpod-dialogue-0227-029",
       "text": "And then of course the ladies at the church would love to be our caterers for the banquet and will get the youth group to serve us.",
       "startSec": 85.73,
-      "endSec": 91.83
+      "endSec": 91.83,
+      "zh": "然后当然教堂的女士们很乐意为我们承办宴会，还会让青年团来服务。"
     },
     {
       "id": "englishpod-dialogue-0227-030",
       "text": "I was thinking that your friend's band could be our entertainment for the night, though they might have to turn it down a bit.",
       "startSec": 92.19,
-      "endSec": 97.33
+      "endSec": 97.33,
+      "zh": "我在想你朋友的乐队可以当我们晚上的娱乐，不过他们可能得把音量调低一点。"
     },
     {
       "id": "englishpod-dialogue-0227-031",
       "text": "Or we could hire a DJ.",
       "startSec": 97.73,
-      "endSec": 99.05
+      "endSec": 99.05,
+      "zh": "或者我们可以请个DJ。"
     },
     {
       "id": "englishpod-dialogue-0227-032",
       "text": "Your sister's husband could get us a discount with that company that does the decor at weddings.",
       "startSec": 99.35,
-      "endSec": 103.23
+      "endSec": 103.23,
+      "zh": "你姐姐的丈夫可以帮我们从那家做婚礼布置的公司拿到折扣。"
     },
     {
       "id": "englishpod-dialogue-0227-033",
       "text": "What's their name again?",
       "startSec": 103.61,
-      "endSec": 104.49
+      "endSec": 104.49,
+      "zh": "他们叫什么来着？"
     },
     {
       "id": "englishpod-dialogue-0227-034",
       "text": "I was thinking that we could have an island paradise theme wedding and our theme colour would be a soothing blue like aquamarine and there would be a huge seashell on the wall behind the podium where we'll make our toasts.",
       "startSec": 104.77,
-      "endSec": 115.73
+      "endSec": 115.73,
+      "zh": "我在想我们可以办一个海岛天堂主题婚礼，主题色用海蓝宝石那样舒缓的蓝色，讲台后面的墙上会有一个巨大的贝壳，我们就在那里敬酒。"
     },
     {
       "id": "englishpod-dialogue-0227-035",
       "text": "What do you think of small packages of drink mixes for our wedding favours?",
       "startSec": 115.73,
-      "endSec": 119.11
+      "endSec": 119.11,
+      "zh": "你觉得用小包装的饮料冲剂当婚礼回礼怎么样？"
     },
     {
       "id": "englishpod-dialogue-0227-036",
       "text": "Who else am I missing?",
       "startSec": 119.53,
-      "endSec": 120.43
+      "endSec": 120.43,
+      "zh": "我还漏了谁？"
     },
     {
       "id": "englishpod-dialogue-0227-037",
       "text": "Oh, your uncle could be our florist and his wife could make our wedding cake!",
       "startSec": 120.99,
-      "endSec": 124.45
+      "endSec": 124.45,
+      "zh": "哦，你叔叔可以当我们的花艺师，他妻子可以给我们做婚礼蛋糕！"
     },
     {
       "id": "englishpod-dialogue-0227-038",
       "text": "Oh wow!",
       "startSec": 124.81,
-      "endSec": 125.79
+      "endSec": 125.79,
+      "zh": "哦，哇！"
     },
     {
       "id": "englishpod-dialogue-0227-039",
       "text": "See, it's going to be wonderful!",
       "startSec": 126.23,
-      "endSec": 127.91
+      "endSec": 127.91,
+      "zh": "看，一切都会很棒的！"
     },
     {
       "id": "englishpod-dialogue-0227-040",
       "text": "Oh, this wedding is going to be everything I ever dreamed of.",
       "startSec": 128.49,
-      "endSec": 131.81
+      "endSec": 131.81,
+      "zh": "哦，这场婚礼将是我梦寐以求的一切。"
     },
     {
       "id": "englishpod-dialogue-0227-041",
       "text": "If I survive the next six months...",
       "startSec": 132.01,
-      "endSec": 134.65
+      "endSec": 134.65,
+      "zh": "如果我能熬过接下来的六个月……"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "婚礼筹备",
+  "contentZh": "EnglishPod.com\n特瑞娜，你愿意嫁给我吗？\n愿意！\n杰瑞德，我一定要嫁给你！\n哦，宝贝，我迫不及待想和你共度余生。\n我迫不及待想经历我们将要一起的所有冒险，所有的争吵和欢笑。\n我迫不及待想和你一起慢慢变老，满脸皱纹。\n哦，杰瑞德，我迫不及待想办我们的婚礼了。\n希望你别介意，但我已经选好日子了。\n六个月后的夏天。\n梅丽莎上个月看到你买戒指了，所以我有充足的时间开始筹备。\n她什么？\n哦，别担心，亲爱的，我不知道你什么时候会求婚。\n这仍然是个惊喜。\n就像我刚才说的，我全都计划好了。\n几乎没什么要做的了。\n我写好了宾客名单，大概会有400位客人出席。\n400位？\n不用紧张。\n我父母同意承担婚礼的大部分费用，反正预算也不高。\n所以大概400人，这意味着诺斯伍德高地的宴会厅将是我们的婚宴场地。\n我想婚礼在你父母的教堂举行会很好，当然由我叔叔主持。\n我们很快会和他见面，做一些婚前辅导。\n婚礼的音乐根本不用想。\n我继妹和她的弦乐四重奏会负责。\n我表哥会当官方摄影师。\n我想他女儿能独唱一曲也不错。\n你知道她要成为职业歌剧演员了吗？\n然后当然教堂的女士们很乐意为我们承办宴会，还会让青年团来服务。\n我在想你朋友的乐队可以当我们晚上的娱乐，不过他们可能得把音量调低一点。\n或者我们可以请个DJ。\n你姐姐的丈夫可以帮我们从那家做婚礼布置的公司拿到折扣。\n他们叫什么来着？\n我在想我们可以办一个海岛天堂主题婚礼，主题色用海蓝宝石那样舒缓的蓝色，讲台后面的墙上会有一个巨大的贝壳，我们就在那里敬酒。\n你觉得用小包装的饮料冲剂当婚礼回礼怎么样？\n我还漏了谁？\n哦，你叔叔可以当我们的花艺师，他妻子可以给我们做婚礼蛋糕！\n哦，哇！\n看，一切都会很棒的！\n哦，这场婚礼将是我梦寐以求的一切。\n如果我能熬过接下来的六个月……",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "e6cb5a793bd94f68675569c5e8662ec6c0483e5c9f79e61c594a4f1c82377087",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

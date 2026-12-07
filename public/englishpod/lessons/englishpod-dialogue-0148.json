@@ -14,196 +14,236 @@
       "id": "englishpod-dialogue-0148-001",
       "text": "EnglishPod.com",
       "startSec": 0.7,
-      "endSec": 2.66
+      "endSec": 2.66,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0148-002",
       "text": "Van.",
       "startSec": 5.74,
-      "endSec": 6.9
+      "endSec": 6.9,
+      "zh": "范。"
     },
     {
       "id": "englishpod-dialogue-0148-003",
       "text": "Van.",
       "startSec": 7.61,
-      "endSec": 8.11
+      "endSec": 8.11,
+      "zh": "范。"
     },
     {
       "id": "englishpod-dialogue-0148-004",
       "text": "Dude.",
       "startSec": 8.87,
-      "endSec": 9.37
+      "endSec": 9.37,
+      "zh": "哥们儿。"
     },
     {
       "id": "englishpod-dialogue-0148-005",
       "text": "You have to come over to my house right now.",
       "startSec": 10.06,
-      "endSec": 12.58
+      "endSec": 12.58,
+      "zh": "你现在马上来我家一趟。"
     },
     {
       "id": "englishpod-dialogue-0148-006",
       "text": "Is everything okay?",
       "startSec": 12.7,
-      "endSec": 14.32
+      "endSec": 14.32,
+      "zh": "一切都还好吗？"
     },
     {
       "id": "englishpod-dialogue-0148-007",
       "text": "Just get over here.",
       "startSec": 14.66,
-      "endSec": 15.88
+      "endSec": 15.88,
+      "zh": "赶紧过来吧。"
     },
     {
       "id": "englishpod-dialogue-0148-008",
       "text": "Come in.",
       "startSec": 23.63,
-      "endSec": 24.53
+      "endSec": 24.53,
+      "zh": "进来。"
     },
     {
       "id": "englishpod-dialogue-0148-009",
       "text": "Quickly.",
       "startSec": 25.02,
-      "endSec": 25.8
+      "endSec": 25.8,
+      "zh": "快点。"
     },
     {
       "id": "englishpod-dialogue-0148-010",
       "text": "So, since when is your house a bank?",
       "startSec": 26.96,
-      "endSec": 29.92
+      "endSec": 29.92,
+      "zh": "我说，你家什么时候变成银行了？"
     },
     {
       "id": "englishpod-dialogue-0148-011",
       "text": "What do you mean?",
       "startSec": 30.28,
-      "endSec": 31.42
+      "endSec": 31.42,
+      "zh": "你什么意思？"
     },
     {
       "id": "englishpod-dialogue-0148-012",
       "text": "I mean, what's up with the four locks and iron bars on your windows?",
       "startSec": 32.04,
-      "endSec": 35.72
+      "endSec": 35.72,
+      "zh": "我是说，你窗户上那四把锁和铁栅栏是怎么回事？"
     },
     {
       "id": "englishpod-dialogue-0148-013",
       "text": "Security, Dan!",
       "startSec": 35.9,
-      "endSec": 36.92
+      "endSec": 36.92,
+      "zh": "安全第一，丹！"
     },
     {
       "id": "englishpod-dialogue-0148-014",
       "text": "Security!",
       "startSec": 37.1,
-      "endSec": 37.56
+      "endSec": 37.56,
+      "zh": "安全第一！"
     },
     {
       "id": "englishpod-dialogue-0148-015",
       "text": "You can never be too safe, you know.",
       "startSec": 38.18,
-      "endSec": 40.08
+      "endSec": 40.08,
+      "zh": "你知道，再怎么小心也不为过。"
     },
     {
       "id": "englishpod-dialogue-0148-016",
       "text": "A lot of sickos out there.",
       "startSec": 40.28,
-      "endSec": 42.12
+      "endSec": 42.12,
+      "zh": "外面变态可多了。"
     },
     {
       "id": "englishpod-dialogue-0148-017",
       "text": "Just the other day, they caught that heaping tom, red-handed, had a high-power telescope and binoculars by his window.",
       "startSec": 42.62,
-      "endSec": 50.48
+      "endSec": 50.48,
+      "zh": "就在前几天，他们抓到了那个偷窥狂，人赃俱获，他窗户边还放着高倍望远镜和双筒望远镜。"
     },
     {
       "id": "englishpod-dialogue-0148-018",
       "text": "What's the matter with you?",
       "startSec": 51.2,
-      "endSec": 52.56
+      "endSec": 52.56,
+      "zh": "你怎么回事？"
     },
     {
       "id": "englishpod-dialogue-0148-019",
       "text": "Why are you acting all paranoid?",
       "startSec": 52.96,
-      "endSec": 54.44
+      "endSec": 54.44,
+      "zh": "你怎么变得这么疑神疑鬼的？"
     },
     {
       "id": "englishpod-dialogue-0148-020",
       "text": "Paranoid?",
       "startSec": 55.21,
-      "endSec": 55.97
+      "endSec": 55.97,
+      "zh": "疑神疑鬼？"
     },
     {
       "id": "englishpod-dialogue-0148-021",
       "text": "I'm not paranoid!",
       "startSec": 56.33,
-      "endSec": 57.45
+      "endSec": 57.45,
+      "zh": "我才没有疑神疑鬼！"
     },
     {
       "id": "englishpod-dialogue-0148-022",
       "text": "I'm cautious!",
       "startSec": 57.71,
-      "endSec": 58.47
+      "endSec": 58.47,
+      "zh": "我这是谨慎！"
     },
     {
       "id": "englishpod-dialogue-0148-023",
       "text": "You see, Dan, we have to be on guard at all times.",
       "startSec": 59.15,
-      "endSec": 62.33
+      "endSec": 62.33,
+      "zh": "你看，丹，我们得时刻保持警惕。"
     },
     {
       "id": "englishpod-dialogue-0148-024",
       "text": "People just invade your privacy as if they knew you.",
       "startSec": 62.93,
-      "endSec": 66.05
+      "endSec": 66.05,
+      "zh": "有些人就像跟你很熟似的，随便侵犯你的隐私。"
     },
     {
       "id": "englishpod-dialogue-0148-025",
       "text": "Telemarketers, solicitors, even your bank.",
       "startSec": 66.75,
-      "endSec": 69.67
+      "endSec": 69.67,
+      "zh": "电话推销员、上门推销的，甚至连你的银行都是。"
     },
     {
       "id": "englishpod-dialogue-0148-026",
       "text": "They have way too much information.",
       "startSec": 69.98,
-      "endSec": 72.62
+      "endSec": 72.62,
+      "zh": "他们掌握的信息也太多了。"
     },
     {
       "id": "englishpod-dialogue-0148-027",
       "text": "I like to keep everything on a need-to-know basis.",
       "startSec": 73.12,
-      "endSec": 76.8
+      "endSec": 76.8,
+      "zh": "我喜欢凡事都按需知密。"
     },
     {
       "id": "englishpod-dialogue-0148-028",
       "text": "Okay.",
       "startSec": 77.44,
-      "endSec": 78.18
+      "endSec": 78.18,
+      "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0148-029",
       "text": "Well, what did you want to see me about?",
       "startSec": 78.62,
-      "endSec": 80.66
+      "endSec": 80.66,
+      "zh": "那你找我来有什么事？"
     },
     {
       "id": "englishpod-dialogue-0148-030",
       "text": "You're being watched!",
       "startSec": 80.84,
-      "endSec": 81.96
+      "endSec": 81.96,
+      "zh": "你被人盯上了！"
     },
     {
       "id": "englishpod-dialogue-0148-031",
       "text": "Be careful, Ben.",
       "startSec": 82.42,
-      "endSec": 83.22
+      "endSec": 83.22,
+      "zh": "小心点，本。"
     },
     {
       "id": "englishpod-dialogue-0148-032",
       "text": "Be careful.",
       "startSec": 83.95,
-      "endSec": 84.61
+      "endSec": 84.61,
+      "zh": "小心点。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "偏执狂",
+  "contentZh": "EnglishPod.com\n范。\n范。\n哥们儿。\n你现在马上来我家一趟。\n一切都还好吗？\n赶紧过来吧。\n进来。\n快点。\n我说，你家什么时候变成银行了？\n你什么意思？\n我是说，你窗户上那四把锁和铁栅栏是怎么回事？\n安全第一，丹！\n安全第一！\n你知道，再怎么小心也不为过。\n外面变态可多了。\n就在前几天，他们抓到了那个偷窥狂，人赃俱获，他窗户边还放着高倍望远镜和双筒望远镜。\n你怎么回事？\n你怎么变得这么疑神疑鬼的？\n疑神疑鬼？\n我才没有疑神疑鬼！\n我这是谨慎！\n你看，丹，我们得时刻保持警惕。\n有些人就像跟你很熟似的，随便侵犯你的隐私。\n电话推销员、上门推销的，甚至连你的银行都是。\n他们掌握的信息也太多了。\n我喜欢凡事都按需知密。\n好吧。\n那你找我来有什么事？\n你被人盯上了！\n小心点，本。\n小心点。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "11ce7ad15a6a60e6ce4f58801efcd2b237f5ac7d5c2e1564cfb57b8e4288f2c9",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

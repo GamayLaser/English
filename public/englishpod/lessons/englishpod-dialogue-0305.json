@@ -14,100 +14,124 @@
       "id": "englishpod-dialogue-0305-001",
       "text": "EnglishPod.com",
       "startSec": 1.6,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0305-002",
       "text": "Alright, so the first thing you need to know about bowling is that you should never cross that line where the lane begins.",
       "startSec": 7.54,
-      "endSec": 13.56
+      "endSec": 13.56,
+      "zh": "好了，打保龄球你要知道的第一件事就是，绝对不能越过球道开始的那条线。"
     },
     {
       "id": "englishpod-dialogue-0305-003",
       "text": "Why not?",
       "startSec": 13.8,
-      "endSec": 14.34
+      "endSec": 14.34,
+      "zh": "为什么不行？"
     },
     {
       "id": "englishpod-dialogue-0305-004",
       "text": "Because they polish and oil it to make the ball slide down.",
       "startSec": 14.58,
-      "endSec": 17.18
+      "endSec": 17.18,
+      "zh": "因为他们给球道抛了光、上了油，好让球能滑下去。"
     },
     {
       "id": "englishpod-dialogue-0305-005",
       "text": "If you step there, you'll slip and fall.",
       "startSec": 17.18,
-      "endSec": 18.56
+      "endSec": 18.56,
+      "zh": "你要是踩上去，就会滑倒。"
     },
     {
       "id": "englishpod-dialogue-0305-006",
       "text": "Okay, so I got my bowling shoes, my ball, our names on the scorecard, so now how the heck do I play this?",
       "startSec": 19.0,
-      "endSec": 25.68
+      "endSec": 25.68,
+      "zh": "好，我穿上了保龄球鞋，拿好了球，记分牌上也写上了我们的名字，那这玩意儿到底怎么打？"
     },
     {
       "id": "englishpod-dialogue-0305-007",
       "text": "You throw the ball down the lane and try to knock down all the pins.",
       "startSec": 25.92,
-      "endSec": 29.38
+      "endSec": 29.38,
+      "zh": "你把球沿着球道扔出去，尽量把所有球瓶都撞倒。"
     },
     {
       "id": "englishpod-dialogue-0305-008",
       "text": "If you do, that is called a strike.",
       "startSec": 29.72,
-      "endSec": 31.58
+      "endSec": 31.58,
+      "zh": "如果你做到了，那就叫全中（strike）。"
     },
     {
       "id": "englishpod-dialogue-0305-009",
       "text": "If you don't knock them all down in the first try, Then you get a chance to get the spare.",
       "startSec": 31.92,
-      "endSec": 35.86
+      "endSec": 35.86,
+      "zh": "如果第一次没有全倒，那你还有机会打个补中（spare）。"
     },
     {
       "id": "englishpod-dialogue-0305-010",
       "text": "After 10 frames, we add up the points and see who has the most.",
       "startSec": 36.26,
-      "endSec": 39.68
+      "endSec": 39.68,
+      "zh": "打完10局后，我们把分数加起来，看谁得分最高。"
     },
     {
       "id": "englishpod-dialogue-0305-011",
       "text": "300 is a perfect score, but very hard to get.",
       "startSec": 40.0,
-      "endSec": 43.44
+      "endSec": 43.44,
+      "zh": "300分是满分，但很难拿到。"
     },
     {
       "id": "englishpod-dialogue-0305-012",
       "text": "Got it.",
       "startSec": 43.5,
-      "endSec": 44.0
+      "endSec": 44.0,
+      "zh": "明白了。"
     },
     {
       "id": "englishpod-dialogue-0305-013",
       "text": "Okay, I'm going to give it a go.",
       "startSec": 44.0,
-      "endSec": 45.16
+      "endSec": 45.16,
+      "zh": "好，我来试试。"
     },
     {
       "id": "englishpod-dialogue-0305-014",
       "text": "Oh no, my ball went in the gutter.",
       "startSec": 48.04,
-      "endSec": 50.22
+      "endSec": 50.22,
+      "zh": "哎呀，我的球滚进沟里了。"
     },
     {
       "id": "englishpod-dialogue-0305-015",
       "text": "I told you, it's harder than you think.",
       "startSec": 50.64,
-      "endSec": 52.36
+      "endSec": 52.36,
+      "zh": "我早说了，这比你想的要难。"
     },
     {
       "id": "englishpod-dialogue-0305-016",
       "text": "Now let a pro show you how it's done.",
       "startSec": 52.88,
-      "endSec": 54.88
+      "endSec": 54.88,
+      "zh": "现在让高手给你示范一下怎么打。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "保龄球入门",
+  "contentZh": "EnglishPod.com\n好了，打保龄球你要知道的第一件事就是，绝对不能越过球道开始的那条线。\n为什么不行？\n因为他们给球道抛了光、上了油，好让球能滑下去。\n你要是踩上去，就会滑倒。\n好，我穿上了保龄球鞋，拿好了球，记分牌上也写上了我们的名字，那这玩意儿到底怎么打？\n你把球沿着球道扔出去，尽量把所有球瓶都撞倒。\n如果你做到了，那就叫全中（strike）。\n如果第一次没有全倒，那你还有机会打个补中（spare）。\n打完10局后，我们把分数加起来，看谁得分最高。\n300分是满分，但很难拿到。\n明白了。\n好，我来试试。\n哎呀，我的球滚进沟里了。\n我早说了，这比你想的要难。\n现在让高手给你示范一下怎么打。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "f09a4d0f441242768e70b82bc5e1ca45b14d499456570f91787ba97960c0ba06",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,136 +14,166 @@
       "id": "englishpod-dialogue-0159-001",
       "text": "EnglishPod.com Hello",
       "startSec": 0.7,
-      "endSec": 3.48
+      "endSec": 3.48,
+      "zh": "EnglishPod.com 你好"
     },
     {
       "id": "englishpod-dialogue-0159-002",
       "text": "sir, how may I help you?",
       "startSec": 10.14,
-      "endSec": 11.8
+      "endSec": 11.8,
+      "zh": "先生，有什么可以帮您的吗？"
     },
     {
       "id": "englishpod-dialogue-0159-003",
       "text": "I would like to buy some flowers please.",
       "startSec": 12.08,
-      "endSec": 13.78
+      "endSec": 13.78,
+      "zh": "我想买一些花。"
     },
     {
       "id": "englishpod-dialogue-0159-004",
       "text": "Something really nice.",
       "startSec": 13.94,
-      "endSec": 15.06
+      "endSec": 15.06,
+      "zh": "要特别漂亮的。"
     },
     {
       "id": "englishpod-dialogue-0159-005",
       "text": "I see.",
       "startSec": 15.54,
-      "endSec": 16.06
+      "endSec": 16.06,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0159-006",
       "text": "May I ask what the occasion is?",
       "startSec": 16.26,
-      "endSec": 17.74
+      "endSec": 17.74,
+      "zh": "请问是什么场合呢？"
     },
     {
       "id": "englishpod-dialogue-0159-007",
       "text": "It's not really an occasion.",
       "startSec": 17.94,
-      "endSec": 19.12
+      "endSec": 19.12,
+      "zh": "其实不是什么场合。"
     },
     {
       "id": "englishpod-dialogue-0159-008",
       "text": "It's more like I'm sorry.",
       "startSec": 19.38,
-      "endSec": 20.64
+      "endSec": 20.64,
+      "zh": "更像是道歉用的。"
     },
     {
       "id": "englishpod-dialogue-0159-009",
       "text": "Very well.",
       "startSec": 21.1,
-      "endSec": 21.68
+      "endSec": 21.68,
+      "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0159-010",
       "text": "This arrangement here is very popular among regretful husbands and boyfriends.",
       "startSec": 21.94,
-      "endSec": 25.9
+      "endSec": 25.9,
+      "zh": "这款花束在后悔的丈夫和男朋友中很受欢迎。"
     },
     {
       "id": "englishpod-dialogue-0159-011",
       "text": "It has a dozen long stem red roses with a couple of sunflowers and a single orchid that stands out.",
       "startSec": 26.2,
-      "endSec": 31.08
+      "endSec": 31.08,
+      "zh": "它有一打长茎红玫瑰，配上几朵向日葵和一朵突出的兰花。"
     },
     {
       "id": "englishpod-dialogue-0159-012",
       "text": "It includes a small teddy bear to achieve the effect of immediate forgiveness.",
       "startSec": 31.16,
-      "endSec": 34.64
+      "endSec": 34.64,
+      "zh": "还配有一个小泰迪熊，以达到立即获得原谅的效果。"
     },
     {
       "id": "englishpod-dialogue-0159-013",
       "text": "I think I'm gonna need more than just a dozen red roses and a bear.",
       "startSec": 34.91,
-      "endSec": 38.39
+      "endSec": 38.39,
+      "zh": "我觉得我需要的不仅仅是一打红玫瑰和一只熊。"
     },
     {
       "id": "englishpod-dialogue-0159-014",
       "text": "What else do you recommend?",
       "startSec": 38.73,
-      "endSec": 39.75
+      "endSec": 39.75,
+      "zh": "你还有什么推荐的吗？"
     },
     {
       "id": "englishpod-dialogue-0159-015",
       "text": "Hmm, well, this is our I'm sorry I cheated on you package.",
       "startSec": 40.39,
-      "endSec": 43.67
+      "endSec": 43.67,
+      "zh": "嗯，这是我们“对不起我出轨了”套餐。"
     },
     {
       "id": "englishpod-dialogue-0159-016",
       "text": "Two dozen red roses lined with tulips, carnations and lilies.",
       "startSec": 44.07,
-      "endSec": 47.29
+      "endSec": 47.29,
+      "zh": "两打红玫瑰，配以郁金香、康乃馨和百合。"
     },
     {
       "id": "englishpod-dialogue-0159-017",
       "text": "The fragrance and beauty of this flower arrangement is sure to make her forgive you.",
       "startSec": 47.63,
-      "endSec": 51.09
+      "endSec": 51.09,
+      "zh": "这款花束的芬芳和美丽一定会让她原谅你的。"
     },
     {
       "id": "englishpod-dialogue-0159-018",
       "text": "I don't think that's gonna cut it.",
       "startSec": 51.54,
-      "endSec": 53.3
+      "endSec": 53.3,
+      "zh": "我觉得那还不够。"
     },
     {
       "id": "englishpod-dialogue-0159-019",
       "text": "I need something bigger and better.",
       "startSec": 53.68,
-      "endSec": 55.76
+      "endSec": 55.76,
+      "zh": "我需要更大更好的。"
     },
     {
       "id": "englishpod-dialogue-0159-020",
       "text": "I'm sorry sir, but what exactly did you do?",
       "startSec": 56.2,
-      "endSec": 59.0
+      "endSec": 59.0,
+      "zh": "对不起先生，您到底做了什么？"
     },
     {
       "id": "englishpod-dialogue-0159-021",
       "text": "Well, I may have accidentally insinuated that she is getting chubbier.",
       "startSec": 59.54,
-      "endSec": 64.3
+      "endSec": 64.3,
+      "zh": "嗯，我可能不小心暗示她变胖了。"
     },
     {
       "id": "englishpod-dialogue-0159-022",
       "text": "Get out of my store, you jerk!",
       "startSec": 64.76,
-      "endSec": 66.62
+      "endSec": 66.62,
+      "zh": "滚出我的店，你这个混蛋！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "买花道歉",
+  "contentZh": "EnglishPod.com 你好\n先生，有什么可以帮您的吗？\n我想买一些花。\n要特别漂亮的。\n我明白了。\n请问是什么场合呢？\n其实不是什么场合。\n更像是道歉用的。\n好的。\n这款花束在后悔的丈夫和男朋友中很受欢迎。\n它有一打长茎红玫瑰，配上几朵向日葵和一朵突出的兰花。\n还配有一个小泰迪熊，以达到立即获得原谅的效果。\n我觉得我需要的不仅仅是一打红玫瑰和一只熊。\n你还有什么推荐的吗？\n嗯，这是我们“对不起我出轨了”套餐。\n两打红玫瑰，配以郁金香、康乃馨和百合。\n这款花束的芬芳和美丽一定会让她原谅你的。\n我觉得那还不够。\n我需要更大更好的。\n对不起先生，您到底做了什么？\n嗯，我可能不小心暗示她变胖了。\n滚出我的店，你这个混蛋！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "c6949fd17c4ef63059ad93a97f500eb3094fe524e459147805e166f4baf3be3a",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

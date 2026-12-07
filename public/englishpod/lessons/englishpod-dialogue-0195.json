@@ -14,112 +14,138 @@
       "id": "englishpod-dialogue-0195-001",
       "text": "EnglishPod.com",
       "startSec": 1.4,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0195-002",
       "text": "Woohoo!",
       "startSec": 5.53,
-      "endSec": 7.13
+      "endSec": 7.13,
+      "zh": "哇哦！"
     },
     {
       "id": "englishpod-dialogue-0195-003",
       "text": "This just might be the start of the rest of my life!",
       "startSec": 7.47,
-      "endSec": 10.47
+      "endSec": 10.47,
+      "zh": "这可能就是我人生新篇章的开始！"
     },
     {
       "id": "englishpod-dialogue-0195-004",
       "text": "What happened?",
       "startSec": 10.73,
-      "endSec": 11.31
+      "endSec": 11.31,
+      "zh": "发生什么事了？"
     },
     {
       "id": "englishpod-dialogue-0195-005",
       "text": "I'm in the market for a job!",
       "startSec": 11.89,
-      "endSec": 13.63
+      "endSec": 13.63,
+      "zh": "我要找工作！"
     },
     {
       "id": "englishpod-dialogue-0195-006",
       "text": "I went on a website with hundreds of job listings in the area and browsed through them until I got the names of a few employers I would like to work for.",
       "startSec": 14.19,
-      "endSec": 22.09
+      "endSec": 22.09,
+      "zh": "我上了一个网站，上面有本地区几百条招聘信息，我浏览了一遍，找到了几家我想去的公司名字。"
     },
     {
       "id": "englishpod-dialogue-0195-007",
       "text": "I have the resume I wrote for English class last month and a cover letter will be a piece of cake to write.",
       "startSec": 22.55,
-      "endSec": 27.89
+      "endSec": 27.89,
+      "zh": "我上个月英语课写的简历还在，写封求职信也是小菜一碟。"
     },
     {
       "id": "englishpod-dialogue-0195-008",
       "text": "I've even done my research and found the names of the managers so I can address the letters personally.",
       "startSec": 28.14,
-      "endSec": 33.62
+      "endSec": 33.62,
+      "zh": "我甚至做了功课，找到了经理的名字，这样我就能在信里直接写对方的名字。"
     },
     {
       "id": "englishpod-dialogue-0195-009",
       "text": "And you know, I can be charming in interviews.",
       "startSec": 34.02,
-      "endSec": 35.98
+      "endSec": 35.98,
+      "zh": "而且你知道，我面试时还挺有魅力的。"
     },
     {
       "id": "englishpod-dialogue-0195-010",
       "text": "Goodbye, my penniless days.",
       "startSec": 36.66,
-      "endSec": 38.38
+      "endSec": 38.38,
+      "zh": "再见了，我身无分文的日子。"
     },
     {
       "id": "englishpod-dialogue-0195-011",
       "text": "Hello, salary and a career.",
       "startSec": 38.56,
-      "endSec": 40.54
+      "endSec": 40.54,
+      "zh": "你好，薪水和事业。"
     },
     {
       "id": "englishpod-dialogue-0195-012",
       "text": "Ben, we're 15.",
       "startSec": 41.2,
-      "endSec": 42.24
+      "endSec": 42.24,
+      "zh": "本，我们才15岁。"
     },
     {
       "id": "englishpod-dialogue-0195-013",
       "text": "What kind of job are you looking for?",
       "startSec": 42.54,
-      "endSec": 44.2
+      "endSec": 44.2,
+      "zh": "你想找什么样的工作？"
     },
     {
       "id": "englishpod-dialogue-0195-014",
       "text": "Oh, just for a position as a gas station attendant, you know, starting at a simple lowly job just like all the greats before they made it big in the world.",
       "startSec": 44.64,
-      "endSec": 53.92
+      "endSec": 53.92,
+      "zh": "哦，就是想找个加油站服务员的工作，你知道，从简单低微的工作做起，就像所有大人物成名前一样。"
     },
     {
       "id": "englishpod-dialogue-0195-015",
       "text": "Uh-huh.",
       "startSec": 54.18,
-      "endSec": 54.96
+      "endSec": 54.96,
+      "zh": "嗯哼。"
     },
     {
       "id": "englishpod-dialogue-0195-016",
       "text": "But I'm just in it for the money, right?",
       "startSec": 55.25,
-      "endSec": 56.97
+      "endSec": 56.97,
+      "zh": "但我只是为了钱，对吧？"
     },
     {
       "id": "englishpod-dialogue-0195-017",
       "text": "How else am I going to be able to afford to keep taking Angela to the movies?",
       "startSec": 57.15,
-      "endSec": 60.89
+      "endSec": 60.89,
+      "zh": "不然我怎么付得起继续带安吉拉去看电影的钱？"
     },
     {
       "id": "englishpod-dialogue-0195-018",
       "text": "Besides, I love the smell of gasoline, don't you?",
       "startSec": 61.41,
-      "endSec": 64.69
+      "endSec": 64.69,
+      "zh": "再说了，我喜欢汽油味，你不喜欢吗？"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "找工作",
+  "contentZh": "EnglishPod.com\n哇哦！\n这可能就是我人生新篇章的开始！\n发生什么事了？\n我要找工作！\n我上了一个网站，上面有本地区几百条招聘信息，我浏览了一遍，找到了几家我想去的公司名字。\n我上个月英语课写的简历还在，写封求职信也是小菜一碟。\n我甚至做了功课，找到了经理的名字，这样我就能在信里直接写对方的名字。\n而且你知道，我面试时还挺有魅力的。\n再见了，我身无分文的日子。\n你好，薪水和事业。\n本，我们才15岁。\n你想找什么样的工作？\n哦，就是想找个加油站服务员的工作，你知道，从简单低微的工作做起，就像所有大人物成名前一样。\n嗯哼。\n但我只是为了钱，对吧？\n不然我怎么付得起继续带安吉拉去看电影的钱？\n再说了，我喜欢汽油味，你不喜欢吗？",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "9cd192af8e781bee7c1e473b29d35b8a5a7c11097e7da8aa93f1774a0add7be3",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

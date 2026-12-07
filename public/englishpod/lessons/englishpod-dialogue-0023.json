@@ -14,142 +14,173 @@
       "id": "englishpod-dialogue-0023-001",
       "text": "EnglishPod.com",
       "startSec": 1.42,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0023-002",
       "text": "Hello?",
       "startSec": 9.6,
-      "endSec": 10.18
+      "endSec": 10.18,
+      "zh": "喂？"
     },
     {
       "id": "englishpod-dialogue-0023-003",
       "text": "Fairbrook Consulting.",
       "startSec": 10.68,
-      "endSec": 11.8
+      "endSec": 11.8,
+      "zh": "费尔布鲁克咨询公司。"
     },
     {
       "id": "englishpod-dialogue-0023-004",
       "text": "How may I help you?",
       "startSec": 11.96,
-      "endSec": 12.74
+      "endSec": 12.74,
+      "zh": "请问有什么可以帮您？"
     },
     {
       "id": "englishpod-dialogue-0023-005",
       "text": "Yes, this is Julianne Horton.",
       "startSec": 13.14,
-      "endSec": 14.78
+      "endSec": 14.78,
+      "zh": "是的，我是朱莉安·霍顿。"
     },
     {
       "id": "englishpod-dialogue-0023-006",
       "text": "And I'm calling to arrange an appointment with Miss McNeely.",
       "startSec": 15.16,
-      "endSec": 17.68
+      "endSec": 17.68,
+      "zh": "我打电话来是想和麦克尼利小姐约个时间见面。"
     },
     {
       "id": "englishpod-dialogue-0023-007",
       "text": "Certainly.",
       "startSec": 18.16,
-      "endSec": 18.74
+      "endSec": 18.74,
+      "zh": "当然可以。"
     },
     {
       "id": "englishpod-dialogue-0023-008",
       "text": "What day were you thinking of?",
       "startSec": 18.98,
-      "endSec": 20.04
+      "endSec": 20.04,
+      "zh": "您想约在哪一天？"
     },
     {
       "id": "englishpod-dialogue-0023-009",
       "text": "How's Thursday?",
       "startSec": 20.42,
-      "endSec": 21.2
+      "endSec": 21.2,
+      "zh": "星期四怎么样？"
     },
     {
       "id": "englishpod-dialogue-0023-010",
       "text": "Does she have any time available then?",
       "startSec": 21.6,
-      "endSec": 23.02
+      "endSec": 23.02,
+      "zh": "她那天有空吗？"
     },
     {
       "id": "englishpod-dialogue-0023-011",
       "text": "Um, let me double check.",
       "startSec": 23.4,
-      "endSec": 24.52
+      "endSec": 24.52,
+      "zh": "嗯，让我再确认一下。"
     },
     {
       "id": "englishpod-dialogue-0023-012",
       "text": "Unfortunately, she's booked solid on Thursday.",
       "startSec": 25.66,
-      "endSec": 27.64
+      "endSec": 27.64,
+      "zh": "很遗憾，她星期四的日程已经排满了。"
     },
     {
       "id": "englishpod-dialogue-0023-013",
       "text": "How does next Monday work for you?",
       "startSec": 27.88,
-      "endSec": 29.14
+      "endSec": 29.14,
+      "zh": "下周一您方便吗？"
     },
     {
       "id": "englishpod-dialogue-0023-014",
       "text": "Actually, I've got something scheduled on Monday.",
       "startSec": 29.14,
-      "endSec": 31.48
+      "endSec": 31.48,
+      "zh": "其实我周一已经有安排了。"
     },
     {
       "id": "englishpod-dialogue-0023-015",
       "text": "Can't you do Tuesday?",
       "startSec": 31.92,
-      "endSec": 32.82
+      "endSec": 32.82,
+      "zh": "周二不行吗？"
     },
     {
       "id": "englishpod-dialogue-0023-016",
       "text": "Sure.",
       "startSec": 33.66,
-      "endSec": 34.04
+      "endSec": 34.04,
+      "zh": "可以。"
     },
     {
       "id": "englishpod-dialogue-0023-017",
       "text": "Tuesday's perfect.",
       "startSec": 34.22,
-      "endSec": 34.94
+      "endSec": 34.94,
+      "zh": "周二很合适。"
     },
     {
       "id": "englishpod-dialogue-0023-018",
       "text": "May I ask where you're calling from?",
       "startSec": 35.4,
-      "endSec": 37.32
+      "endSec": 37.32,
+      "zh": "请问您是从哪里打来的？"
     },
     {
       "id": "englishpod-dialogue-0023-019",
       "text": "Sure.",
       "startSec": 37.64,
-      "endSec": 38.0
+      "endSec": 38.0,
+      "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0023-020",
       "text": "Merton Financial Advisors.",
       "startSec": 38.34,
-      "endSec": 39.82
+      "endSec": 39.82,
+      "zh": "默顿财务顾问公司。"
     },
     {
       "id": "englishpod-dialogue-0023-021",
       "text": "Oh.",
       "startSec": 40.2,
-      "endSec": 40.72
+      "endSec": 40.72,
+      "zh": "哦。"
     },
     {
       "id": "englishpod-dialogue-0023-022",
       "text": "Actually, Tuesday's no good.",
       "startSec": 41.42,
-      "endSec": 43.08
+      "endSec": 43.08,
+      "zh": "其实周二不行。"
     },
     {
       "id": "englishpod-dialogue-0023-023",
       "text": "Sorry about that.",
       "startSec": 43.28,
-      "endSec": 44.02
+      "endSec": 44.02,
+      "zh": "抱歉。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "预约会面",
+  "contentZh": "EnglishPod.com\n喂？\n费尔布鲁克咨询公司。\n请问有什么可以帮您？\n是的，我是朱莉安·霍顿。\n我打电话来是想和麦克尼利小姐约个时间见面。\n当然可以。\n您想约在哪一天？\n星期四怎么样？\n她那天有空吗？\n嗯，让我再确认一下。\n很遗憾，她星期四的日程已经排满了。\n下周一您方便吗？\n其实我周一已经有安排了。\n周二不行吗？\n可以。\n周二很合适。\n请问您是从哪里打来的？\n当然。\n默顿财务顾问公司。\n哦。\n其实周二不行。\n抱歉。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "406a6ee9e1843d8eeabe65e642fafaf5c7ea04b7384456a69c0c3a6e3399ac51",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

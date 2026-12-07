@@ -14,124 +14,152 @@
       "id": "englishpod-dialogue-0325-001",
       "text": "EnglishPod.com",
       "startSec": 1.48,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0325-002",
       "text": "Hey, Michelle!",
       "startSec": 9.6,
-      "endSec": 10.84
+      "endSec": 10.84,
+      "zh": "嘿，米歇尔！"
     },
     {
       "id": "englishpod-dialogue-0325-003",
       "text": "Good to see ya!",
       "startSec": 11.08,
-      "endSec": 11.88
+      "endSec": 11.88,
+      "zh": "见到你真高兴！"
     },
     {
       "id": "englishpod-dialogue-0325-004",
       "text": "Are you at lunch?",
       "startSec": 11.94,
-      "endSec": 12.66
+      "endSec": 12.66,
+      "zh": "你在吃午饭吗？"
     },
     {
       "id": "englishpod-dialogue-0325-005",
       "text": "Oh, hi, Jim.",
       "startSec": 12.94,
-      "endSec": 13.92
+      "endSec": 13.92,
+      "zh": "哦，嗨，吉姆。"
     },
     {
       "id": "englishpod-dialogue-0325-006",
       "text": "No, I just got back.",
       "startSec": 14.34,
-      "endSec": 15.44
+      "endSec": 15.44,
+      "zh": "没有，我刚回来。"
     },
     {
       "id": "englishpod-dialogue-0325-007",
       "text": "I thought you were on vacation now.",
       "startSec": 15.82,
-      "endSec": 17.42
+      "endSec": 17.42,
+      "zh": "我以为你现在在度假呢。"
     },
     {
       "id": "englishpod-dialogue-0325-008",
       "text": "No, I wish I was.",
       "startSec": 17.62,
-      "endSec": 19.06
+      "endSec": 19.06,
+      "zh": "没有，我倒希望是。"
     },
     {
       "id": "englishpod-dialogue-0325-009",
       "text": "I just got back from Spain, actually.",
       "startSec": 19.46,
-      "endSec": 21.24
+      "endSec": 21.24,
+      "zh": "其实我刚从西班牙回来。"
     },
     {
       "id": "englishpod-dialogue-0325-010",
       "text": "Oh, wonderful.",
       "startSec": 21.48,
-      "endSec": 22.38
+      "endSec": 22.38,
+      "zh": "哦，太棒了。"
     },
     {
       "id": "englishpod-dialogue-0325-011",
       "text": "Have you been there before, or was it your first time?",
       "startSec": 23.16,
-      "endSec": 25.84
+      "endSec": 25.84,
+      "zh": "你以前去过那里吗，还是第一次去？"
     },
     {
       "id": "englishpod-dialogue-0325-012",
       "text": "My first time.",
       "startSec": 26.02,
-      "endSec": 26.7
+      "endSec": 26.7,
+      "zh": "第一次去。"
     },
     {
       "id": "englishpod-dialogue-0325-013",
       "text": "I've traveled around Europe a lot, but this is my first time to Spain.",
       "startSec": 26.7,
-      "endSec": 29.76
+      "endSec": 29.76,
+      "zh": "我在欧洲旅行过很多地方，但这是我第一次去西班牙。"
     },
     {
       "id": "englishpod-dialogue-0325-014",
       "text": "It was amazing and the weather was just beautiful No rain and just sun sun sun I'm so jealous of you.",
       "startSec": 29.98,
-      "endSec": 36.94
+      "endSec": 36.94,
+      "zh": "那里太棒了，天气也特别好，没有下雨，全是阳光、阳光、阳光。我真羡慕你。"
     },
     {
       "id": "englishpod-dialogue-0325-015",
       "text": "I've never been anywhere in Europe I've always dreamed of traveling around and seeing the sights.",
       "startSec": 37.16,
-      "endSec": 42.82
+      "endSec": 42.82,
+      "zh": "我从来没去过欧洲任何地方，我一直梦想着到处旅行，看看那些风景。"
     },
     {
       "id": "englishpod-dialogue-0325-016",
       "text": "Well, I really recommend Spain.",
       "startSec": 42.98,
-      "endSec": 44.46
+      "endSec": 44.46,
+      "zh": "嗯，我真的很推荐西班牙。"
     },
     {
       "id": "englishpod-dialogue-0325-017",
       "text": "You really should go",
       "startSec": 44.74,
-      "endSec": 45.98
+      "endSec": 45.98,
+      "zh": "你真的应该去。"
     },
     {
       "id": "englishpod-dialogue-0325-018",
       "text": "Anyway, it's been great to catch up, but I must be going.",
       "startSec": 46.92,
-      "endSec": 49.74
+      "endSec": 49.74,
+      "zh": "不管怎样，能和你聊聊近况真好，但我得走了。"
     },
     {
       "id": "englishpod-dialogue-0325-019",
       "text": "This is my floor speak again soon.",
       "startSec": 49.96,
-      "endSec": 51.86
+      "endSec": 51.86,
+      "zh": "我到了，回头再聊。"
     },
     {
       "id": "englishpod-dialogue-0325-020",
       "text": "I hope for sure take care",
       "startSec": 51.92,
-      "endSec": 53.74
+      "endSec": 53.74,
+      "zh": "希望如此，一定，保重。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "办公室闲聊：旅行话题",
+  "contentZh": "EnglishPod.com\n嘿，米歇尔！\n见到你真高兴！\n你在吃午饭吗？\n哦，嗨，吉姆。\n没有，我刚回来。\n我以为你现在在度假呢。\n没有，我倒希望是。\n其实我刚从西班牙回来。\n哦，太棒了。\n你以前去过那里吗，还是第一次去？\n第一次去。\n我在欧洲旅行过很多地方，但这是我第一次去西班牙。\n那里太棒了，天气也特别好，没有下雨，全是阳光、阳光、阳光。我真羡慕你。\n我从来没去过欧洲任何地方，我一直梦想着到处旅行，看看那些风景。\n嗯，我真的很推荐西班牙。\n你真的应该去。\n不管怎样，能和你聊聊近况真好，但我得走了。\n我到了，回头再聊。\n希望如此，一定，保重。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "ffd649cb381074e65c08a14ad5e647a7657a1aa11ea4c5c7088c857552d0cb72",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

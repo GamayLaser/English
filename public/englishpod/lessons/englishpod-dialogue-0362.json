@@ -14,76 +14,96 @@
       "id": "englishpod-dialogue-0362-001",
       "text": "EnglishPod.com Are",
       "startSec": 1.46,
-      "endSec": 3.48
+      "endSec": 3.48,
+      "zh": "EnglishPod.com 你"
     },
     {
       "id": "englishpod-dialogue-0362-002",
       "text": "you okay?",
       "startSec": 7.0,
-      "endSec": 7.58
+      "endSec": 7.58,
+      "zh": "还好吗？"
     },
     {
       "id": "englishpod-dialogue-0362-003",
       "text": "You seem a bit anxious.",
       "startSec": 7.92,
-      "endSec": 9.04
+      "endSec": 9.04,
+      "zh": "你看起来有点焦虑。"
     },
     {
       "id": "englishpod-dialogue-0362-004",
       "text": "Yeah, I'm okay.",
       "startSec": 9.62,
-      "endSec": 10.62
+      "endSec": 10.62,
+      "zh": "嗯，我没事。"
     },
     {
       "id": "englishpod-dialogue-0362-005",
       "text": "I've been having a lot of mood swings lately.",
       "startSec": 10.86,
-      "endSec": 12.8
+      "endSec": 12.8,
+      "zh": "我最近情绪波动很大。"
     },
     {
       "id": "englishpod-dialogue-0362-006",
       "text": "I think it has to do with the pills my doctor prescribed that are causing chaos on my hormones.",
       "startSec": 13.2,
-      "endSec": 17.4
+      "endSec": 17.4,
+      "zh": "我觉得这跟我医生开的药有关，那些药让我的荷尔蒙乱了套。"
     },
     {
       "id": "englishpod-dialogue-0362-007",
       "text": "So you mean you feel ecstatic one minute and then blew the next?",
       "startSec": 17.94,
-      "endSec": 21.48
+      "endSec": 21.48,
+      "zh": "所以你是说你一会儿欣喜若狂，一会儿又情绪低落？"
     },
     {
       "id": "englishpod-dialogue-0362-008",
       "text": "Yeah, it's weird.",
       "startSec": 21.66,
-      "endSec": 22.58
+      "endSec": 22.58,
+      "zh": "是啊，很奇怪。"
     },
     {
       "id": "englishpod-dialogue-0362-009",
       "text": "For example, just this morning I was feeling detached and lonely.",
       "startSec": 23.08,
-      "endSec": 26.2
+      "endSec": 26.2,
+      "zh": "比如，就在今天早上，我还觉得疏离又孤独。"
     },
     {
       "id": "englishpod-dialogue-0362-010",
       "text": "Even though there was really no reason to feel that way.",
       "startSec": 26.6,
-      "endSec": 29.0
+      "endSec": 29.0,
+      "zh": "尽管真的没有理由有那种感觉。"
     },
     {
       "id": "englishpod-dialogue-0362-011",
       "text": "Well, maybe your mood will swing positively and you will feel confident, brave and hopeful.",
       "startSec": 29.22,
-      "endSec": 34.26
+      "endSec": 34.26,
+      "zh": "嗯，也许你的情绪会往好的方向转变，你会感到自信、勇敢、充满希望。"
     },
     {
       "id": "englishpod-dialogue-0362-012",
       "text": "I hope you're right.",
       "startSec": 34.52,
-      "endSec": 35.4
+      "endSec": 35.4,
+      "zh": "希望你说得对。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "你心情如何？",
+  "contentZh": "EnglishPod.com 你\n还好吗？\n你看起来有点焦虑。\n嗯，我没事。\n我最近情绪波动很大。\n我觉得这跟我医生开的药有关，那些药让我的荷尔蒙乱了套。\n所以你是说你一会儿欣喜若狂，一会儿又情绪低落？\n是啊，很奇怪。\n比如，就在今天早上，我还觉得疏离又孤独。\n尽管真的没有理由有那种感觉。\n嗯，也许你的情绪会往好的方向转变，你会感到自信、勇敢、充满希望。\n希望你说得对。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "60ea27c16c128af30bd975d05b4c6487f289aea30295e8666a636fadaf705445",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,100 +14,124 @@
       "id": "englishpod-dialogue-0006-001",
       "text": "EnglishPod.com",
       "startSec": 1.62,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0006-002",
       "text": "So, are we all ready to go?",
       "startSec": 10.58,
-      "endSec": 11.98
+      "endSec": 11.98,
+      "zh": "那么，我们都准备好出发了吗？"
     },
     {
       "id": "englishpod-dialogue-0006-003",
       "text": "Yep, I think so.",
       "startSec": 12.42,
-      "endSec": 13.34
+      "endSec": 13.34,
+      "zh": "是的，我想是的。"
     },
     {
       "id": "englishpod-dialogue-0006-004",
       "text": "The car's packed, we have munchies and music, and the map's in the car.",
       "startSec": 13.46,
-      "endSec": 16.52
+      "endSec": 16.52,
+      "zh": "车已经装好了，我们有零食和音乐，地图也在车里。"
     },
     {
       "id": "englishpod-dialogue-0006-005",
       "text": "Did you get the camera?",
       "startSec": 16.78,
-      "endSec": 17.64
+      "endSec": 17.64,
+      "zh": "你带相机了吗？"
     },
     {
       "id": "englishpod-dialogue-0006-006",
       "text": "Got it.",
       "startSec": 17.98,
-      "endSec": 18.52
+      "endSec": 18.52,
+      "zh": "带了。"
     },
     {
       "id": "englishpod-dialogue-0006-007",
       "text": "Did you fill up the tank?",
       "startSec": 18.76,
-      "endSec": 19.7
+      "endSec": 19.7,
+      "zh": "你给车加满油了吗？"
     },
     {
       "id": "englishpod-dialogue-0006-008",
       "text": "Yep, it's all set.",
       "startSec": 20.08,
-      "endSec": 21.1
+      "endSec": 21.1,
+      "zh": "加了，都准备好了。"
     },
     {
       "id": "englishpod-dialogue-0006-009",
       "text": "You're sure we're not forgetting anything?",
       "startSec": 22.14,
-      "endSec": 23.92
+      "endSec": 23.92,
+      "zh": "你确定我们没有忘记什么吗？"
     },
     {
       "id": "englishpod-dialogue-0006-010",
       "text": "I'm sure.",
       "startSec": 24.54,
-      "endSec": 25.34
+      "endSec": 25.34,
+      "zh": "我确定。"
     },
     {
       "id": "englishpod-dialogue-0006-011",
       "text": "We've got all our bases covered.",
       "startSec": 25.78,
-      "endSec": 27.18
+      "endSec": 27.18,
+      "zh": "我们一切都考虑周全了。"
     },
     {
       "id": "englishpod-dialogue-0006-012",
       "text": "Well, let's get going then.",
       "startSec": 27.58,
-      "endSec": 29.36
+      "endSec": 29.36,
+      "zh": "那我们就出发吧。"
     },
     {
       "id": "englishpod-dialogue-0006-013",
       "text": "I love road trips.",
       "startSec": 29.54,
-      "endSec": 30.88
+      "endSec": 30.88,
+      "zh": "我喜欢公路旅行。"
     },
     {
       "id": "englishpod-dialogue-0006-014",
       "text": "Mmm, do you think we can make a pit stop?",
       "startSec": 45.78,
-      "endSec": 47.98
+      "endSec": 47.98,
+      "zh": "嗯，你觉得我们可以停一下车吗？"
     },
     {
       "id": "englishpod-dialogue-0006-015",
       "text": "But we've only been on the road for ten minutes.",
       "startSec": 48.38,
-      "endSec": 50.26
+      "endSec": 50.26,
+      "zh": "可是我们才上路十分钟。"
     },
     {
       "id": "englishpod-dialogue-0006-016",
       "text": "I know, but I forgot to go to the bathroom before we left.",
       "startSec": 50.66,
-      "endSec": 53.78
+      "endSec": 53.78,
+      "zh": "我知道，但我出发前忘记上厕所了。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "公路旅行",
+  "contentZh": "EnglishPod.com\n那么，我们都准备好出发了吗？\n是的，我想是的。\n车已经装好了，我们有零食和音乐，地图也在车里。\n你带相机了吗？\n带了。\n你给车加满油了吗？\n加了，都准备好了。\n你确定我们没有忘记什么吗？\n我确定。\n我们一切都考虑周全了。\n那我们就出发吧。\n我喜欢公路旅行。\n嗯，你觉得我们可以停一下车吗？\n可是我们才上路十分钟。\n我知道，但我出发前忘记上厕所了。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "0bde69ffd038bea85215cfd82a50d9b58191224e1fc0ff4010324abab5b079ca",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

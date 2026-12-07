@@ -14,130 +14,159 @@
       "id": "englishpod-dialogue-0061-001",
       "text": "EnglishPod.com",
       "startSec": 1.36,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0061-002",
       "text": "This is such a beautiful day.",
       "startSec": 9.46,
-      "endSec": 12.02
+      "endSec": 12.02,
+      "zh": "今天天气真好。"
     },
     {
       "id": "englishpod-dialogue-0061-003",
       "text": "Great day for sailing.",
       "startSec": 12.42,
-      "endSec": 13.24
+      "endSec": 13.24,
+      "zh": "适合出海的好天气。"
     },
     {
       "id": "englishpod-dialogue-0061-004",
       "text": "It sure is.",
       "startSec": 13.58,
-      "endSec": 14.9
+      "endSec": 14.9,
+      "zh": "确实是的。"
     },
     {
       "id": "englishpod-dialogue-0061-005",
       "text": "The water looks so nice.",
       "startSec": 15.02,
-      "endSec": 16.46
+      "endSec": 16.46,
+      "zh": "水面看起来真美。"
     },
     {
       "id": "englishpod-dialogue-0061-006",
       "text": "Anchored the boat for a little while.",
       "startSec": 16.94,
-      "endSec": 18.36
+      "endSec": 18.36,
+      "zh": "把船停了一会儿。"
     },
     {
       "id": "englishpod-dialogue-0061-007",
       "text": "I'm going to take a dip.",
       "startSec": 18.66,
-      "endSec": 19.56
+      "endSec": 19.56,
+      "zh": "我要下水游一下。"
     },
     {
       "id": "englishpod-dialogue-0061-008",
       "text": "Why are you doggie paddling?",
       "startSec": 23.88,
-      "endSec": 25.8
+      "endSec": 25.8,
+      "zh": "你怎么在狗刨？"
     },
     {
       "id": "englishpod-dialogue-0061-009",
       "text": "I thought you had a swim.",
       "startSec": 26.0,
-      "endSec": 27.08
+      "endSec": 27.08,
+      "zh": "我以为你会游泳。"
     },
     {
       "id": "englishpod-dialogue-0061-010",
       "text": "Do your breast stroke.",
       "startSec": 27.48,
-      "endSec": 28.98
+      "endSec": 28.98,
+      "zh": "游你的蛙泳。"
     },
     {
       "id": "englishpod-dialogue-0061-011",
       "text": "I get too tired.",
       "startSec": 28.98,
-      "endSec": 30.72
+      "endSec": 30.72,
+      "zh": "我太累了。"
     },
     {
       "id": "englishpod-dialogue-0061-012",
       "text": "I'll just backstroke.",
       "startSec": 31.34,
-      "endSec": 32.92
+      "endSec": 32.92,
+      "zh": "我就仰泳吧。"
     },
     {
       "id": "englishpod-dialogue-0061-013",
       "text": "It's easier",
       "startSec": 33.0,
-      "endSec": 33.66
+      "endSec": 33.66,
+      "zh": "这样更轻松。"
     },
     {
       "id": "englishpod-dialogue-0061-014",
       "text": "Try kicking your legs more",
       "startSec": 35.02,
-      "endSec": 36.72
+      "endSec": 36.72,
+      "zh": "试着多踢踢腿。"
     },
     {
       "id": "englishpod-dialogue-0061-015",
       "text": "That's good.",
       "startSec": 37.38,
-      "endSec": 38.22
+      "endSec": 38.22,
+      "zh": "很好。"
     },
     {
       "id": "englishpod-dialogue-0061-016",
       "text": "Don't go out too far.",
       "startSec": 38.56,
-      "endSec": 39.78
+      "endSec": 39.78,
+      "zh": "别游太远。"
     },
     {
       "id": "englishpod-dialogue-0061-017",
       "text": "It's fine jump in",
       "startSec": 40.1,
-      "endSec": 42.74
+      "endSec": 42.74,
+      "zh": "没事，跳下来吧。"
     },
     {
       "id": "englishpod-dialogue-0061-018",
       "text": "Kathy get back here.",
       "startSec": 44.6,
-      "endSec": 46.28
+      "endSec": 46.28,
+      "zh": "凯西，回来！"
     },
     {
       "id": "englishpod-dialogue-0061-019",
       "text": "I see a shark",
       "startSec": 46.34,
-      "endSec": 47.12
+      "endSec": 47.12,
+      "zh": "我看到鲨鱼了。"
     },
     {
       "id": "englishpod-dialogue-0061-020",
       "text": "Bye.",
       "startSec": 58.94,
-      "endSec": 59.74
+      "endSec": 59.74,
+      "zh": "再见。"
     },
     {
       "id": "englishpod-dialogue-0061-021",
       "text": "Bye.",
       "startSec": 60.06,
-      "endSec": 60.72
+      "endSec": 60.72,
+      "zh": "再见。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "游快点！",
+  "contentZh": "EnglishPod.com\n今天天气真好。\n适合出海的好天气。\n确实是的。\n水面看起来真美。\n把船停了一会儿。\n我要下水游一下。\n你怎么在狗刨？\n我以为你会游泳。\n游你的蛙泳。\n我太累了。\n我就仰泳吧。\n这样更轻松。\n试着多踢踢腿。\n很好。\n别游太远。\n没事，跳下来吧。\n凯西，回来！\n我看到鲨鱼了。\n再见。\n再见。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "1402b8b041ae7ecde76df6b34db38c45e511bcba35796f6b10c8eafc503565de",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

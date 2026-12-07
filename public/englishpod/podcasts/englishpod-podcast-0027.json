@@ -44,1141 +44,1367 @@
       "paragraphIndex": 0,
       "startSec": 0.78,
       "endSec": 3.64,
-      "text": "Hello everyone, welcome to EnglishPod."
+      "text": "Hello everyone, welcome to EnglishPod.",
+      "zh": "大家好，欢迎收听 EnglishPod。"
     },
     {
       "id": "englishpod-podcast-0027-1",
       "paragraphIndex": 0,
       "startSec": 3.64,
       "endSec": 4.8,
-      "text": "Today I'm here with Erika."
+      "text": "Today I'm here with Erika.",
+      "zh": "今天我和埃里卡一起主持。"
     },
     {
       "id": "englishpod-podcast-0027-2",
       "paragraphIndex": 0,
       "startSec": 4.8,
       "endSec": 5.55,
-      "text": "Hi Marco."
+      "text": "Hi Marco.",
+      "zh": "嗨，马可。"
     },
     {
       "id": "englishpod-podcast-0027-3",
       "paragraphIndex": 0,
       "startSec": 5.55,
       "endSec": 6.58,
-      "text": "And I'm Marco."
+      "text": "And I'm Marco.",
+      "zh": "我是马可。"
     },
     {
       "id": "englishpod-podcast-0027-4",
       "paragraphIndex": 0,
       "startSec": 7.56,
       "endSec": 11.2,
-      "text": "And we're bringing you a great elementary lesson about a situation at an office."
+      "text": "And we're bringing you a great elementary lesson about a situation at an office.",
+      "zh": "我们为大家带来一节很棒的初级课，场景发生在办公室。"
     },
     {
       "id": "englishpod-podcast-0027-5",
       "paragraphIndex": 0,
       "startSec": 11.2,
       "endSec": 11.91,
-      "text": "That's true."
+      "text": "That's true.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0027-6",
       "paragraphIndex": 1,
       "startSec": 11.91,
       "endSec": 16.22,
-      "text": "Today we're going to learn some phrases for asking for time off."
+      "text": "Today we're going to learn some phrases for asking for time off.",
+      "zh": "今天我们要学一些请假的表达。"
     },
     {
       "id": "englishpod-podcast-0027-7",
       "paragraphIndex": 1,
       "startSec": 16.72,
       "endSec": 18.13,
-      "text": "Right, asking for time off."
+      "text": "Right, asking for time off.",
+      "zh": "对，请假。"
     },
     {
       "id": "englishpod-podcast-0027-8",
       "paragraphIndex": 1,
       "startSec": 18.13,
       "endSec": 19.5,
-      "text": "Or asking for leave."
+      "text": "Or asking for leave.",
+      "zh": "或者说 ask for leave（请假）。"
     },
     {
       "id": "englishpod-podcast-0027-9",
       "paragraphIndex": 1,
       "startSec": 19.5,
       "endSec": 20.9,
-      "text": "Asking for leave, right."
+      "text": "Asking for leave, right.",
+      "zh": "ask for leave，对。"
     },
     {
       "id": "englishpod-podcast-0027-10",
       "paragraphIndex": 1,
       "startSec": 21.28,
       "endSec": 26.34,
-      "text": "So we're going to give you some great phrases and vocabulary for when you want to ask for leave."
+      "text": "So we're going to give you some great phrases and vocabulary for when you want to ask for leave.",
+      "zh": "所以我们会教大家一些很棒的表达和词汇，用在你想请假的时候。"
     },
     {
       "id": "englishpod-podcast-0027-11",
       "paragraphIndex": 1,
       "startSec": 26.88,
       "endSec": 29.34,
-      "text": "So let's just listen to our dialogue today."
+      "text": "So let's just listen to our dialogue today.",
+      "zh": "那我们先来听今天的对话吧。"
     },
     {
       "id": "englishpod-podcast-0027-12",
       "paragraphIndex": 2,
       "startSec": 29.34,
       "endSec": 33.46,
-      "text": "We're at an office where Liv wants some time off."
+      "text": "We're at an office where Liv wants some time off.",
+      "zh": "场景是在办公室，Liv 想请几天假。"
     },
     {
       "id": "englishpod-podcast-0027-13",
       "paragraphIndex": 2,
       "startSec": 42.62,
       "endSec": 44.22,
-      "text": "Mr. McKenna, do you have a second?"
+      "text": "Mr. McKenna, do you have a second?",
+      "zh": "麦肯纳先生，您有空吗？"
     },
     {
       "id": "englishpod-podcast-0027-14",
       "paragraphIndex": 2,
       "startSec": 44.22,
       "endSec": 46.08,
-      "text": "I need to talk to you about something."
+      "text": "I need to talk to you about something.",
+      "zh": "我需要和您谈点事。"
     },
     {
       "id": "englishpod-podcast-0027-15",
       "paragraphIndex": 2,
       "startSec": 46.3,
       "endSec": 48.12,
-      "text": "Sure, Liv, what can I do for you?"
+      "text": "Sure, Liv, what can I do for you?",
+      "zh": "当然，丽芙，我能为你做什么？"
     },
     {
       "id": "englishpod-podcast-0027-16",
       "paragraphIndex": 2,
       "startSec": 48.42,
       "endSec": 57.11,
-      "text": "Well, I was just wondering, you see, I know I've used up all my vacation days this year, but my sister's getting married and the wedding is overseas."
+      "text": "Well, I was just wondering, you see, I know I've used up all my vacation days this year, but my sister's getting married and the wedding is overseas.",
+      "zh": "嗯，我就是在想，您看，我知道我今年的年假都用完了，但我妹妹要结婚，婚礼在国外。"
     },
     {
       "id": "englishpod-podcast-0027-17",
       "paragraphIndex": 2,
       "startSec": 57.11,
       "endSec": 57.64,
-      "text": "And, well."
+      "text": "And, well.",
+      "zh": "然后，嗯……"
     },
     {
       "id": "englishpod-podcast-0027-18",
       "paragraphIndex": 3,
       "startSec": 57.98,
       "endSec": 59.82,
-      "text": "You wanna take some time off, is that right?"
+      "text": "You wanna take some time off, is that right?",
+      "zh": "你想请几天假，对吗？"
     },
     {
       "id": "englishpod-podcast-0027-19",
       "paragraphIndex": 3,
       "startSec": 60.26,
       "endSec": 64.68,
-      "text": "Well, sir, I was just hoping I might be able to take some unpaid leave this year."
+      "text": "Well, sir, I was just hoping I might be able to take some unpaid leave this year.",
+      "zh": "嗯，先生，我只是希望今年能请几天无薪假。"
     },
     {
       "id": "englishpod-podcast-0027-20",
       "paragraphIndex": 3,
       "startSec": 64.84,
       "endSec": 66.48,
-      "text": "What dates are you planning on taking off?"
+      "text": "What dates are you planning on taking off?",
+      "zh": "你打算从哪天开始请假？"
     },
     {
       "id": "englishpod-podcast-0027-21",
       "paragraphIndex": 3,
       "startSec": 66.64,
       "endSec": 69.72,
-      "text": "I'll need at least two months notice so that I can plan for your absence."
+      "text": "I'll need at least two months notice so that I can plan for your absence.",
+      "zh": "我需要至少提前两个月得到通知，这样我才能为你的缺席做好安排。"
     },
     {
       "id": "englishpod-podcast-0027-22",
       "paragraphIndex": 3,
       "startSec": 70.12,
       "endSec": 74.4,
-      "text": "I was thinking of taking off from September 1st until the 30th."
+      "text": "I was thinking of taking off from September 1st until the 30th.",
+      "zh": "我想从九月一号休到三十号。"
     },
     {
       "id": "englishpod-podcast-0027-23",
       "paragraphIndex": 3,
       "startSec": 74.96,
       "endSec": 76.16,
-      "text": "Would you be okay with that?"
+      "text": "Would you be okay with that?",
+      "zh": "您看这样可以吗？"
     },
     {
       "id": "englishpod-podcast-0027-24",
       "paragraphIndex": 4,
       "startSec": 77.04,
       "endSec": 79.14,
-      "text": "Well, I guess so."
+      "text": "Well, I guess so.",
+      "zh": "嗯，我想可以吧。"
     },
     {
       "id": "englishpod-podcast-0027-25",
       "paragraphIndex": 4,
       "startSec": 83.9,
       "endSec": 88.9,
-      "text": "Well, it sounds like the boss wasn't too happy about Liv's request."
+      "text": "Well, it sounds like the boss wasn't too happy about Liv's request.",
+      "zh": "嗯，听起来老板对 Liv 的请求不太高兴。"
     },
     {
       "id": "englishpod-podcast-0027-26",
       "paragraphIndex": 4,
       "startSec": 89.24,
       "endSec": 92.74,
-      "text": "Well, she wanted to take off for 30 days, so."
+      "text": "Well, she wanted to take off for 30 days, so.",
+      "zh": "嗯，她想休 30 天，所以……"
     },
     {
       "id": "englishpod-podcast-0027-27",
       "paragraphIndex": 4,
       "startSec": 92.74,
       "endSec": 94.24,
-      "text": "I guess that is a long time."
+      "text": "I guess that is a long time.",
+      "zh": "我想那确实挺长的。"
     },
     {
       "id": "englishpod-podcast-0027-28",
       "paragraphIndex": 4,
       "startSec": 94.24,
       "endSec": 95.54,
-      "text": "That is a long time."
+      "text": "That is a long time.",
+      "zh": "确实很长。"
     },
     {
       "id": "englishpod-podcast-0027-29",
       "paragraphIndex": 4,
       "startSec": 95.54,
       "endSec": 96.2,
-      "text": "I wish I could do that."
+      "text": "I wish I could do that.",
+      "zh": "真希望我也能那样。"
     },
     {
       "id": "englishpod-podcast-0027-30",
       "paragraphIndex": 5,
       "startSec": 96.2,
       "endSec": 108.54,
-      "text": "Yeah, okay, we have some great words for you today, so let's start with our language takeaway, language takeaway, four words on our language takeaway today."
+      "text": "Yeah, okay, we have some great words for you today, so let's start with our language takeaway, language takeaway, four words on our language takeaway today.",
+      "zh": "是啊，好的，今天给大家准备了一些很棒的词汇，我们先来看“语言要点”，语言要点，今天语言要点有四个词。"
     },
     {
       "id": "englishpod-podcast-0027-31",
       "paragraphIndex": 5,
       "startSec": 108.54,
       "endSec": 111.46,
-      "text": "Erica, why don't you tell us the first one?"
+      "text": "Erica, why don't you tell us the first one?",
+      "zh": "埃里卡，你来告诉大家第一个吧？"
     },
     {
       "id": "englishpod-podcast-0027-32",
       "paragraphIndex": 5,
       "startSec": 111.46,
       "endSec": 116.03,
-      "text": "The first word is vacation days, vacation days, vacation days."
+      "text": "The first word is vacation days, vacation days, vacation days.",
+      "zh": "第一个词是 vacation days（年假天数），vacation days，vacation days。"
     },
     {
       "id": "englishpod-podcast-0027-33",
       "paragraphIndex": 5,
       "startSec": 116.03,
       "endSec": 117.95,
-      "text": "So what are vacation days?"
+      "text": "So what are vacation days?",
+      "zh": "那 vacation days 是什么意思？"
     },
     {
       "id": "englishpod-podcast-0027-34",
       "paragraphIndex": 5,
       "startSec": 117.95,
       "endSec": 118.78,
-      "text": "Basically?"
+      "text": "Basically?",
+      "zh": "简单来说？"
     },
     {
       "id": "englishpod-podcast-0027-35",
       "paragraphIndex": 5,
       "startSec": 118.78,
       "endSec": 119.23,
-      "text": "You're?"
+      "text": "You're?",
+      "zh": "就是？"
     },
     {
       "id": "englishpod-podcast-0027-36",
       "paragraphIndex": 6,
       "startSec": 119.23,
       "endSec": 125.8,
-      "text": "It's the number of personal leave days, so the number of days that you can take to go on vacation."
+      "text": "It's the number of personal leave days, so the number of days that you can take to go on vacation.",
+      "zh": "就是个人带薪休假的天数，也就是你可以去度假的天数。"
     },
     {
       "id": "englishpod-podcast-0027-37",
       "paragraphIndex": 6,
       "startSec": 126.7,
       "endSec": 128.64,
-      "text": "How many vacation days do you have?"
+      "text": "How many vacation days do you have?",
+      "zh": "你有多少天年假？"
     },
     {
       "id": "englishpod-podcast-0027-38",
       "paragraphIndex": 6,
       "startSec": 128.86,
       "endSec": 130.55,
-      "text": "Yeah, I think I have not so many."
+      "text": "Yeah, I think I have not so many.",
+      "zh": "是啊，我想我的不多。"
     },
     {
       "id": "englishpod-podcast-0027-39",
       "paragraphIndex": 6,
       "startSec": 130.55,
       "endSec": 132.62,
-      "text": "I only have 10 vacation days."
+      "text": "I only have 10 vacation days.",
+      "zh": "我只有 10 天年假。"
     },
     {
       "id": "englishpod-podcast-0027-40",
       "paragraphIndex": 6,
       "startSec": 132.62,
       "endSec": 133.56,
-      "text": "10 vacation."
+      "text": "10 vacation.",
+      "zh": "10 天年假。"
     },
     {
       "id": "englishpod-podcast-0027-41",
       "paragraphIndex": 6,
       "startSec": 133.64,
       "endSec": 137.52,
-      "text": "Well, in some countries, 10 vacation days is normal."
+      "text": "Well, in some countries, 10 vacation days is normal.",
+      "zh": "嗯，在一些国家，10 天年假很正常。"
     },
     {
       "id": "englishpod-podcast-0027-42",
       "paragraphIndex": 7,
       "startSec": 137.52,
       "endSec": 141.19,
-      "text": "In other, I guess, it's 10, 15, even 20, I've heard."
+      "text": "In other, I guess, it's 10, 15, even 20, I've heard.",
+      "zh": "在其他地方，我猜有 10 天、15 天，甚至 20 天，我听说过。"
     },
     {
       "id": "englishpod-podcast-0027-43",
       "paragraphIndex": 7,
       "startSec": 141.19,
       "endSec": 142.4,
-      "text": "Yeah, yeah, well."
+      "text": "Yeah, yeah, well.",
+      "zh": "是啊，是啊，嗯。"
     },
     {
       "id": "englishpod-podcast-0027-44",
       "paragraphIndex": 7,
       "startSec": 142.62,
       "endSec": 143.37,
-      "text": "Vacation days."
+      "text": "Vacation days.",
+      "zh": "vacation days（年假天数）。"
     },
     {
       "id": "englishpod-podcast-0027-45",
       "paragraphIndex": 7,
       "startSec": 143.37,
       "endSec": 146.56,
-      "text": "We can't take too many vacation days or else we won't make any more podcasts."
+      "text": "We can't take too many vacation days or else we won't make any more podcasts.",
+      "zh": "我们不能休太多年假，不然就没法继续做播客了。"
     },
     {
       "id": "englishpod-podcast-0027-46",
       "paragraphIndex": 7,
       "startSec": 146.56,
       "endSec": 147.1,
-      "text": "I know."
+      "text": "I know.",
+      "zh": "我知道。"
     },
     {
       "id": "englishpod-podcast-0027-47",
       "paragraphIndex": 8,
       "startSec": 148.22,
       "endSec": 150.06,
-      "text": "Why don't we look at our second word?"
+      "text": "Why don't we look at our second word?",
+      "zh": "我们来看第二个词吧？"
     },
     {
       "id": "englishpod-podcast-0027-48",
       "paragraphIndex": 8,
       "startSec": 150.6,
       "endSec": 151.5,
-      "text": "Overseas."
+      "text": "Overseas.",
+      "zh": "Overseas（海外）。"
     },
     {
       "id": "englishpod-podcast-0027-49",
       "paragraphIndex": 8,
       "startSec": 152.44,
       "endSec": 154.74,
-      "text": "Overseas. overseas."
+      "text": "Overseas. overseas.",
+      "zh": "Overseas，overseas（在海外；到海外）"
     },
     {
       "id": "englishpod-podcast-0027-50",
       "paragraphIndex": 8,
       "startSec": 155.16,
       "endSec": 158.64,
-      "text": "When you travel overseas, you travel over the ocean."
+      "text": "When you travel overseas, you travel over the ocean.",
+      "zh": "当你 travel overseas（去海外旅行），就是跨越大洋去旅行。"
     },
     {
       "id": "englishpod-podcast-0027-51",
       "paragraphIndex": 8,
       "startSec": 158.8,
       "endSec": 160.28,
-      "text": "Over the ocean to another country."
+      "text": "Over the ocean to another country.",
+      "zh": "跨越大洋去另一个国家。"
     },
     {
       "id": "englishpod-podcast-0027-52",
       "paragraphIndex": 8,
       "startSec": 160.28,
       "endSec": 160.8,
-      "text": "Exactly."
+      "text": "Exactly.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0027-53",
       "paragraphIndex": 9,
       "startSec": 160.8,
       "endSec": 162.06,
-      "text": "Okay, overseas."
+      "text": "Okay, overseas.",
+      "zh": "好的，overseas（海外）。"
     },
     {
       "id": "englishpod-podcast-0027-54",
       "paragraphIndex": 9,
       "startSec": 162.6,
       "endSec": 167.2,
-      "text": "Okay, and our third word for language takeaway, unpaid leave."
+      "text": "Okay, and our third word for language takeaway, unpaid leave.",
+      "zh": "好的，语言要点的第三个词，unpaid leave（无薪假）。"
     },
     {
       "id": "englishpod-podcast-0027-55",
       "paragraphIndex": 9,
       "startSec": 167.54,
       "endSec": 169.48,
-      "text": "Unpaid leave."
+      "text": "Unpaid leave.",
+      "zh": "Unpaid leave（无薪假）"
     },
     {
       "id": "englishpod-podcast-0027-56",
       "paragraphIndex": 9,
       "startSec": 169.56,
       "endSec": 170.66,
-      "text": "Unpaid leave."
+      "text": "Unpaid leave.",
+      "zh": "Unpaid leave（无薪假）"
     },
     {
       "id": "englishpod-podcast-0027-57",
       "paragraphIndex": 9,
       "startSec": 170.86,
       "endSec": 173.6,
-      "text": "So this is time off without pay."
+      "text": "So this is time off without pay.",
+      "zh": "所以这是没有薪水的休假。"
     },
     {
       "id": "englishpod-podcast-0027-58",
       "paragraphIndex": 9,
       "startSec": 173.6,
       "endSec": 174.49,
-      "text": "Without pay."
+      "text": "Without pay.",
+      "zh": "没有薪水。"
     },
     {
       "id": "englishpod-podcast-0027-59",
       "paragraphIndex": 10,
       "startSec": 174.49,
       "endSec": 174.88,
-      "text": "Simple."
+      "text": "Simple.",
+      "zh": "简单明了。"
     },
     {
       "id": "englishpod-podcast-0027-60",
       "paragraphIndex": 10,
       "startSec": 174.96,
       "endSec": 176.34,
-      "text": "Right, unpaid leave."
+      "text": "Right, unpaid leave.",
+      "zh": "对，unpaid leave（无薪假）。"
     },
     {
       "id": "englishpod-podcast-0027-61",
       "paragraphIndex": 10,
       "startSec": 177.26,
       "endSec": 179.66,
-      "text": "And our last word, notice."
+      "text": "And our last word, notice.",
+      "zh": "最后一个词，notice（提前通知）。"
     },
     {
       "id": "englishpod-podcast-0027-62",
       "paragraphIndex": 10,
       "startSec": 180.08,
       "endSec": 180.82,
-      "text": "Notice."
+      "text": "Notice.",
+      "zh": "Notice（提前通知；辞职通知）"
     },
     {
       "id": "englishpod-podcast-0027-63",
       "paragraphIndex": 10,
       "startSec": 181.2,
       "endSec": 181.9,
-      "text": "Notice."
+      "text": "Notice.",
+      "zh": "Notice（提前通知；辞职通知）"
     },
     {
       "id": "englishpod-podcast-0027-64",
       "paragraphIndex": 11,
       "startSec": 183.22,
       "endSec": 190.28,
-      "text": "So we have some great examples on how we use notice, and from these examples, I'm sure you'll be able to understand exactly what they mean."
+      "text": "So we have some great examples on how we use notice, and from these examples, I'm sure you'll be able to understand exactly what they mean.",
+      "zh": "我们有一些关于 notice 用法的很棒的例子，从这些例子中，我相信大家能完全理解它的意思。"
     },
     {
       "id": "englishpod-podcast-0027-65",
       "paragraphIndex": 11,
       "startSec": 191.48,
       "endSec": 192.62,
-      "text": "Example one."
+      "text": "Example one.",
+      "zh": "例一。"
     },
     {
       "id": "englishpod-podcast-0027-66",
       "paragraphIndex": 11,
       "startSec": 196.82,
       "endSec": 200.7,
-      "text": "If you want to quit your job, make sure you give enough notice."
+      "text": "If you want to quit your job, make sure you give enough notice.",
+      "zh": "如果你想辞职，一定要提前足够的时间通知。"
     },
     {
       "id": "englishpod-podcast-0027-67",
       "paragraphIndex": 11,
       "startSec": 200.88,
       "endSec": 203.52,
-      "text": "You'll need to tell us four weeks in advance."
+      "text": "You'll need to tell us four weeks in advance.",
+      "zh": "你需要提前四周告诉我们。"
     },
     {
       "id": "englishpod-podcast-0027-68",
       "paragraphIndex": 12,
       "startSec": 208.76,
       "endSec": 209.64,
-      "text": "Example two."
+      "text": "Example two.",
+      "zh": "例二。"
     },
     {
       "id": "englishpod-podcast-0027-69",
       "paragraphIndex": 12,
       "startSec": 214.6,
       "endSec": 217.34,
-      "text": "You didn't give me enough notice about this project."
+      "text": "You didn't give me enough notice about this project.",
+      "zh": "这个项目你没有提前给我足够的通知。"
     },
     {
       "id": "englishpod-podcast-0027-70",
       "paragraphIndex": 12,
       "startSec": 217.56,
       "endSec": 219.2,
-      "text": "I didn't have enough time to finish it."
+      "text": "I didn't have enough time to finish it.",
+      "zh": "我没有足够的时间来完成它。"
     },
     {
       "id": "englishpod-podcast-0027-71",
       "paragraphIndex": 13,
       "startSec": 223.8,
       "endSec": 228.08,
-      "text": "So when you give someone notice, you give them information in advance."
+      "text": "So when you give someone notice, you give them information in advance.",
+      "zh": "所以当你 give someone notice（提前通知某人），就是提前给他们信息。"
     },
     {
       "id": "englishpod-podcast-0027-72",
       "paragraphIndex": 13,
       "startSec": 228.16,
       "endSec": 229.13,
-      "text": "In advance, right."
+      "text": "In advance, right.",
+      "zh": "提前，对。"
     },
     {
       "id": "englishpod-podcast-0027-73",
       "paragraphIndex": 13,
       "startSec": 229.13,
       "endSec": 234.46,
-      "text": "So if I want to take time off, I need to give my boss notice, advance information."
+      "text": "So if I want to take time off, I need to give my boss notice, advance information.",
+      "zh": "所以如果我想请假，我需要提前通知老板，也就是提前告知信息。"
     },
     {
       "id": "englishpod-podcast-0027-74",
       "paragraphIndex": 13,
       "startSec": 234.46,
       "endSec": 237.74,
-      "text": "Right, 15-day notice or a 20-day notice, etc."
+      "text": "Right, 15-day notice or a 20-day notice, etc.",
+      "zh": "对，提前 15 天通知或提前 20 天通知等等。"
     },
     {
       "id": "englishpod-podcast-0027-75",
       "paragraphIndex": 13,
       "startSec": 238.28,
       "endSec": 240.65,
-      "text": "Great, so that's our language takeaway for today."
+      "text": "Great, so that's our language takeaway for today.",
+      "zh": "很好，这就是今天的语言要点。"
     },
     {
       "id": "englishpod-podcast-0027-76",
       "paragraphIndex": 13,
       "startSec": 240.65,
       "endSec": 246.56,
-      "text": "Now we are ready to listen to our dialogue a second time, and this time it's going to be really slow."
+      "text": "Now we are ready to listen to our dialogue a second time, and this time it's going to be really slow.",
+      "zh": "现在我们准备再听一遍对话，这次语速会很慢。"
     },
     {
       "id": "englishpod-podcast-0027-77",
       "paragraphIndex": 14,
       "startSec": 253.22,
       "endSec": 256.12,
-      "text": "Mr. McKenna, do you have a second??"
+      "text": "Mr. McKenna, do you have a second??",
+      "zh": "麦肯纳先生，您有空吗？"
     },
     {
       "id": "englishpod-podcast-0027-78",
       "paragraphIndex": 14,
       "startSec": 256.56,
       "endSec": 258.57,
-      "text": "I need to talk to you about something."
+      "text": "I need to talk to you about something.",
+      "zh": "我需要和您谈点事。"
     },
     {
       "id": "englishpod-podcast-0027-79",
       "paragraphIndex": 14,
       "startSec": 258.57,
       "endSec": 259.71,
-      "text": "Sure."
+      "text": "Sure.",
+      "zh": "当然。"
     },
     {
       "id": "englishpod-podcast-0027-80",
       "paragraphIndex": 14,
       "startSec": 260.14,
       "endSec": 262.32,
-      "text": "Liv, what can I do for you?"
+      "text": "Liv, what can I do for you?",
+      "zh": "丽芙，我能为你做什么？"
     },
     {
       "id": "englishpod-podcast-0027-81",
       "paragraphIndex": 14,
       "startSec": 262.86,
       "endSec": 265.12,
-      "text": "Well, I was just wondering."
+      "text": "Well, I was just wondering.",
+      "zh": "嗯，我只是在想……"
     },
     {
       "id": "englishpod-podcast-0027-82",
       "paragraphIndex": 14,
       "startSec": 265.54,
       "endSec": 274.86,
-      "text": "You see, I know I've used up all my vacation days this year, but my sister is getting married, and the wedding is overseas."
+      "text": "You see, I know I've used up all my vacation days this year, but my sister is getting married, and the wedding is overseas.",
+      "zh": "你看，我知道我今年的年假都用完了，但我妹妹要结婚了，婚礼在国外。"
     },
     {
       "id": "englishpod-podcast-0027-83",
       "paragraphIndex": 15,
       "startSec": 274.86,
       "endSec": 275.48,
-      "text": "And, well...."
+      "text": "And, well....",
+      "zh": "而且，嗯……"
     },
     {
       "id": "englishpod-podcast-0027-84",
       "paragraphIndex": 15,
       "startSec": 275.92,
       "endSec": 279.4,
-      "text": "You want to take some time off, is that right?"
+      "text": "You want to take some time off, is that right?",
+      "zh": "你想请几天假，对吗？"
     },
     {
       "id": "englishpod-podcast-0027-85",
       "paragraphIndex": 15,
       "startSec": 279.82,
       "endSec": 286.37,
-      "text": "Well, sir, I was just hoping that I might be able to take some unpaid leave this year."
+      "text": "Well, sir, I was just hoping that I might be able to take some unpaid leave this year.",
+      "zh": "嗯，先生，我只是希望今年能请几天无薪假。"
     },
     {
       "id": "englishpod-podcast-0027-86",
       "paragraphIndex": 15,
       "startSec": 286.37,
       "endSec": 289.29,
-      "text": "What dates are you planning on taking off?"
+      "text": "What dates are you planning on taking off?",
+      "zh": "你打算从哪天开始请假？"
     },
     {
       "id": "englishpod-podcast-0027-87",
       "paragraphIndex": 15,
       "startSec": 289.76,
       "endSec": 293.88,
-      "text": "I'll need at least two months notice so that I can plan for your absence."
+      "text": "I'll need at least two months notice so that I can plan for your absence.",
+      "zh": "我需要至少提前两个月得到通知，这样我才能为你的缺席做好安排。"
     },
     {
       "id": "englishpod-podcast-0027-88",
       "paragraphIndex": 15,
       "startSec": 294.6,
       "endSec": 299.7,
-      "text": "I was thinking of taking off from September 1st until the 30th."
+      "text": "I was thinking of taking off from September 1st until the 30th.",
+      "zh": "我想从九月一号休到三十号。"
     },
     {
       "id": "englishpod-podcast-0027-89",
       "paragraphIndex": 16,
       "startSec": 300.1,
       "endSec": 301.86,
-      "text": "Would you be okay with that?"
+      "text": "Would you be okay with that?",
+      "zh": "您看这样可以吗？"
     },
     {
       "id": "englishpod-podcast-0027-90",
       "paragraphIndex": 16,
       "startSec": 302.28,
       "endSec": 303.26,
-      "text": "I guess so."
+      "text": "I guess so.",
+      "zh": "我想可以吧。"
     },
     {
       "id": "englishpod-podcast-0027-91",
       "paragraphIndex": 16,
       "startSec": 308.06,
       "endSec": 315.5,
-      "text": "A lot of non-native English speakers sometimes feel quite nervous about asking their boss for time off, hey?"
+      "text": "A lot of non-native English speakers sometimes feel quite nervous about asking their boss for time off, hey?",
+      "zh": "很多非英语母语者向老板请假时有时会感到很紧张，对吧？"
     },
     {
       "id": "englishpod-podcast-0027-92",
       "paragraphIndex": 16,
       "startSec": 316.04,
       "endSec": 318.91,
-      "text": "Yeah, I guess it's kind of a difficult subject."
+      "text": "Yeah, I guess it's kind of a difficult subject.",
+      "zh": "是啊，我觉得这算是个比较难开口的话题。"
     },
     {
       "id": "englishpod-podcast-0027-93",
       "paragraphIndex": 16,
       "startSec": 318.91,
       "endSec": 324.9,
-      "text": "Yeah, but today we're going to teach you some great phrases that you can use next time you need to ask for some time off."
+      "text": "Yeah, but today we're going to teach you some great phrases that you can use next time you need to ask for some time off.",
+      "zh": "对，但今天我们要教大家一些很棒的短语，下次你需要请假时就能用上。"
     },
     {
       "id": "englishpod-podcast-0027-94",
       "paragraphIndex": 16,
       "startSec": 325.2,
       "endSec": 328.6,
-      "text": "Great, so why don't we take a look at putting it together."
+      "text": "Great, so why don't we take a look at putting it together.",
+      "zh": "太好了，那我们来看看“putting it together”部分。"
     },
     {
       "id": "englishpod-podcast-0027-95",
       "paragraphIndex": 17,
       "startSec": 330.62,
       "endSec": 331.76,
-      "text": "Putting it together."
+      "text": "Putting it together.",
+      "zh": "“Putting it together”（表达搭配）"
     },
     {
       "id": "englishpod-podcast-0027-96",
       "paragraphIndex": 17,
       "startSec": 333.08,
       "endSec": 334.97,
-      "text": "Okay, so I'm putting it together today."
+      "text": "Okay, so I'm putting it together today.",
+      "zh": "好的，今天我来讲解“putting it together”。"
     },
     {
       "id": "englishpod-podcast-0027-97",
       "paragraphIndex": 17,
       "startSec": 334.97,
       "endSec": 339.68,
-      "text": "We're going to talk about some great phrases that you can use when approaching your boss."
+      "text": "We're going to talk about some great phrases that you can use when approaching your boss.",
+      "zh": "我们要讲一些你在找老板谈话时可以用到的很棒的表达。"
     },
     {
       "id": "englishpod-podcast-0027-98",
       "paragraphIndex": 17,
       "startSec": 339.68,
       "endSec": 340.08,
-      "text": "Yes."
+      "text": "Yes.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0027-99",
       "paragraphIndex": 17,
       "startSec": 340.54,
       "endSec": 342.48,
-      "text": "We heard Liv say this."
+      "text": "We heard Liv say this.",
+      "zh": "我们听到丽芙这样说。"
     },
     {
       "id": "englishpod-podcast-0027-100",
       "paragraphIndex": 18,
       "startSec": 343.94,
       "endSec": 345.48,
-      "text": "Do you have a second?"
+      "text": "Do you have a second?",
+      "zh": "Do you have a second?（你有时间吗？）"
     },
     {
       "id": "englishpod-podcast-0027-101",
       "paragraphIndex": 18,
       "startSec": 347.16,
       "endSec": 348.46,
-      "text": "Do you have a second?"
+      "text": "Do you have a second?",
+      "zh": "Do you have a second?（你有时间吗？）"
     },
     {
       "id": "englishpod-podcast-0027-102",
       "paragraphIndex": 18,
       "startSec": 348.46,
       "endSec": 354.46,
-      "text": "And, this is a nice way to make sure your boss isn't busy when you want to ask him something."
+      "text": "And, this is a nice way to make sure your boss isn't busy when you want to ask him something.",
+      "zh": "这是一个很好的方式，可以确保你想问老板事情时他不忙。"
     },
     {
       "id": "englishpod-podcast-0027-103",
       "paragraphIndex": 18,
       "startSec": 354.46,
       "endSec": 355.28,
-      "text": "Right, right."
+      "text": "Right, right.",
+      "zh": "对，对。"
     },
     {
       "id": "englishpod-podcast-0027-104",
       "paragraphIndex": 18,
       "startSec": 355.46,
       "endSec": 358.04,
-      "text": "Right, but we could also say this in two different ways."
+      "text": "Right, but we could also say this in two different ways.",
+      "zh": "对，但我们还可以用另外两种方式来表达。"
     },
     {
       "id": "englishpod-podcast-0027-105",
       "paragraphIndex": 18,
       "startSec": 358.2,
       "endSec": 358.94,
-      "text": "Let's listen."
+      "text": "Let's listen.",
+      "zh": "我们来听一下。"
     },
     {
       "id": "englishpod-podcast-0027-106",
       "paragraphIndex": 19,
       "startSec": 359.8,
       "endSec": 360.78,
-      "text": "Do you have a minute?"
+      "text": "Do you have a minute?",
+      "zh": "Do you have a minute?（你有时间吗？）"
     },
     {
       "id": "englishpod-podcast-0027-107",
       "paragraphIndex": 19,
       "startSec": 360.78,
       "endSec": 362.36,
-      "text": "I want to ask you something."
+      "text": "I want to ask you something.",
+      "zh": "我想问你点事。"
     },
     {
       "id": "englishpod-podcast-0027-108",
       "paragraphIndex": 19,
       "startSec": 364.34,
       "endSec": 365.18,
-      "text": "Do you have a sec?"
+      "text": "Do you have a sec?",
+      "zh": "Do you have a sec?（你有空吗？）"
     },
     {
       "id": "englishpod-podcast-0027-109",
       "paragraphIndex": 19,
       "startSec": 365.38,
       "endSec": 366.44,
-      "text": "I need to talk to you."
+      "text": "I need to talk to you.",
+      "zh": "我需要和你谈谈。"
     },
     {
       "id": "englishpod-podcast-0027-110",
       "paragraphIndex": 19,
       "startSec": 367.42,
       "endSec": 368.93,
-      "text": "A great way to approach your boss."
+      "text": "A great way to approach your boss.",
+      "zh": "这是找老板谈话的绝佳方式。"
     },
     {
       "id": "englishpod-podcast-0027-111",
       "paragraphIndex": 19,
       "startSec": 368.93,
       "endSec": 371.8,
-      "text": "Yeah, I love this phrase, do you have a sec?"
+      "text": "Yeah, I love this phrase, do you have a sec?",
+      "zh": "是啊，我很喜欢这个短语，do you have a sec?（你有空吗？）"
     },
     {
       "id": "englishpod-podcast-0027-112",
       "paragraphIndex": 20,
       "startSec": 372.46,
       "endSec": 373.4,
-      "text": "Yeah, do you have a sec?"
+      "text": "Yeah, do you have a sec?",
+      "zh": "对，do you have a sec?（你有空吗？）"
     },
     {
       "id": "englishpod-podcast-0027-113",
       "paragraphIndex": 20,
       "startSec": 373.4,
       "endSec": 374.94,
-      "text": "It's really natural."
+      "text": "It's really natural.",
+      "zh": "非常自然。"
     },
     {
       "id": "englishpod-podcast-0027-114",
       "paragraphIndex": 20,
       "startSec": 375.08,
       "endSec": 379.29,
-      "text": "Okay, so you've asked your boss for leave, and you want to make sure that he agrees with you."
+      "text": "Okay, so you've asked your boss for leave, and you want to make sure that he agrees with you.",
+      "zh": "好的，你已经向老板请了假，想确认他同意。"
     },
     {
       "id": "englishpod-podcast-0027-115",
       "paragraphIndex": 20,
       "startSec": 379.29,
       "endSec": 381.48,
-      "text": "Yes, and this is how Liv did it."
+      "text": "Yes, and this is how Liv did it.",
+      "zh": "是的，丽芙就是这样做的。"
     },
     {
       "id": "englishpod-podcast-0027-116",
       "paragraphIndex": 20,
       "startSec": 382.46,
       "endSec": 384.22,
-      "text": "Would you be okay with that?"
+      "text": "Would you be okay with that?",
+      "zh": "您看这样可以吗？"
     },
     {
       "id": "englishpod-podcast-0027-117",
       "paragraphIndex": 21,
       "startSec": 386.08,
       "endSec": 387.84,
-      "text": "Would you be okay with that?"
+      "text": "Would you be okay with that?",
+      "zh": "您看这样可以吗？"
     },
     {
       "id": "englishpod-podcast-0027-118",
       "paragraphIndex": 21,
       "startSec": 388.98,
       "endSec": 393.66,
-      "text": "This is a great pattern, and we've got two other examples of how you can use it."
+      "text": "This is a great pattern, and we've got two other examples of how you can use it.",
+      "zh": "这是一个很好的句型，我们还有另外两个例子来说明怎么用。"
     },
     {
       "id": "englishpod-podcast-0027-119",
       "paragraphIndex": 21,
       "startSec": 394.22,
       "endSec": 395.36,
-      "text": "Example one."
+      "text": "Example one.",
+      "zh": "例子一。"
     },
     {
       "id": "englishpod-podcast-0027-120",
       "paragraphIndex": 22,
       "startSec": 396.86,
       "endSec": 398.1,
-      "text": "Are you alright with that?"
+      "text": "Are you alright with that?",
+      "zh": "Are you alright with that?（你觉得那样可以吗？）"
     },
     {
       "id": "englishpod-podcast-0027-121",
       "paragraphIndex": 22,
       "startSec": 400.0,
       "endSec": 400.98,
-      "text": "Example two."
+      "text": "Example two.",
+      "zh": "例子二。"
     },
     {
       "id": "englishpod-podcast-0027-122",
       "paragraphIndex": 22,
       "startSec": 402.84,
       "endSec": 404.12,
-      "text": "Will you be okay with this?"
+      "text": "Will you be okay with this?",
+      "zh": "Will you be okay with this?（你觉得这样可以吗？）"
     },
     {
       "id": "englishpod-podcast-0027-123",
       "paragraphIndex": 23,
       "startSec": 405.72,
       "endSec": 406.88,
-      "text": "Example three."
+      "text": "Example three.",
+      "zh": "例子三。"
     },
     {
       "id": "englishpod-podcast-0027-124",
       "paragraphIndex": 23,
       "startSec": 408.44,
       "endSec": 409.54,
-      "text": "I'm fine with that."
+      "text": "I'm fine with that.",
+      "zh": "I'm fine with that.（我没问题。）"
     },
     {
       "id": "englishpod-podcast-0027-125",
       "paragraphIndex": 23,
       "startSec": 410.44,
       "endSec": 414.41,
-      "text": "Okay, great examples, great patterns, really useful language."
+      "text": "Okay, great examples, great patterns, really useful language.",
+      "zh": "好的，很棒的例子，很棒的句型，非常实用的语言。"
     },
     {
       "id": "englishpod-podcast-0027-126",
       "paragraphIndex": 23,
       "startSec": 414.41,
       "endSec": 414.74,
-      "text": "Yes."
+      "text": "Yes.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0027-127",
       "paragraphIndex": 23,
       "startSec": 414.84,
       "endSec": 417.68,
-      "text": "Okay, so now let's listen to her dialogue a third time."
+      "text": "Okay, so now let's listen to her dialogue a third time.",
+      "zh": "好的，现在我们来听第三遍对话。"
     },
     {
       "id": "englishpod-podcast-0027-128",
       "paragraphIndex": 24,
       "startSec": 453.08,
       "endSec": 453.96,
-      "text": "For your absence."
+      "text": "For your absence.",
+      "zh": "为你的缺席。"
     },
     {
       "id": "englishpod-podcast-0027-129",
       "paragraphIndex": 24,
       "startSec": 454.36,
       "endSec": 458.64,
-      "text": "I was thinking of taking off from September 1st until the 30th."
+      "text": "I was thinking of taking off from September 1st until the 30th.",
+      "zh": "我想从九月一号休到三十号。"
     },
     {
       "id": "englishpod-podcast-0027-130",
       "paragraphIndex": 24,
       "startSec": 459.2,
       "endSec": 460.4,
-      "text": "Would you be okay with that?"
+      "text": "Would you be okay with that?",
+      "zh": "您看这样可以吗？"
     },
     {
       "id": "englishpod-podcast-0027-131",
       "paragraphIndex": 24,
       "startSec": 460.9,
       "endSec": 463.38,
-      "text": "Well, I guess so."
+      "text": "Well, I guess so.",
+      "zh": "嗯，我想可以吧。"
     },
     {
       "id": "englishpod-podcast-0027-132",
       "paragraphIndex": 25,
       "startSec": 468.32,
       "endSec": 473.64,
-      "text": "I really noticed how Liv in this dialogue used a lot of really polite language, hey?"
+      "text": "I really noticed how Liv in this dialogue used a lot of really polite language, hey?",
+      "zh": "我真的注意到丽芙在对话中用了很多非常礼貌的语言，对吧？"
     },
     {
       "id": "englishpod-podcast-0027-133",
       "paragraphIndex": 25,
       "startSec": 474.1,
       "endSec": 479.68,
-      "text": "Yeah, I guess when you're talking to your boss, you really have to be respectful and you have to use really polite language."
+      "text": "Yeah, I guess when you're talking to your boss, you really have to be respectful and you have to use really polite language.",
+      "zh": "是啊，我觉得和老板说话时，你真的必须尊重对方，用非常礼貌的语言。"
     },
     {
       "id": "englishpod-podcast-0027-134",
       "paragraphIndex": 25,
       "startSec": 479.68,
       "endSec": 483.0,
-      "text": "What sort of things did she do to make herself seem more polite?"
+      "text": "What sort of things did she do to make herself seem more polite?",
+      "zh": "她做了哪些事情让自己显得更礼貌？"
     },
     {
       "id": "englishpod-podcast-0027-135",
       "paragraphIndex": 25,
       "startSec": 483.1,
       "endSec": 485.58,
-      "text": "Well, she said a couple of interesting phrases."
+      "text": "Well, she said a couple of interesting phrases.",
+      "zh": "嗯，她说了几个有趣的短语。"
     },
     {
       "id": "englishpod-podcast-0027-136",
       "paragraphIndex": 25,
       "startSec": 485.64,
       "endSec": 489.24,
-      "text": "For example, well, I was just wondering."
+      "text": "For example, well, I was just wondering.",
+      "zh": "比如，well, I was just wondering.（嗯，我只是在想……）"
     },
     {
       "id": "englishpod-podcast-0027-137",
       "paragraphIndex": 25,
       "startSec": 489.42,
       "endSec": 491.42,
-      "text": "Yeah, I was just wondering."
+      "text": "Yeah, I was just wondering.",
+      "zh": "对，I was just wondering.（我只是在想……）"
     },
     {
       "id": "englishpod-podcast-0027-138",
       "paragraphIndex": 26,
       "startSec": 491.66,
       "endSec": 497.18,
-      "text": "Right, I was like, well, she's kind of setting up to ask for a favor or something."
+      "text": "Right, I was like, well, she's kind of setting up to ask for a favor or something.",
+      "zh": "对，我当时就觉得，她是在为请求帮忙之类的事情做铺垫。"
     },
     {
       "id": "englishpod-podcast-0027-139",
       "paragraphIndex": 26,
       "startSec": 497.5,
       "endSec": 500.4,
-      "text": "And she also used another phrase that I thought was interesting."
+      "text": "And she also used another phrase that I thought was interesting.",
+      "zh": "她还用了另一个我觉得很有意思的短语。"
     },
     {
       "id": "englishpod-podcast-0027-140",
       "paragraphIndex": 26,
       "startSec": 500.42,
       "endSec": 505.1,
-      "text": "Yeah, she also said, I was just hoping that, right?"
+      "text": "Yeah, she also said, I was just hoping that, right?",
+      "zh": "对，她还说了，I was just hoping that（我只是希望……），对吧？"
     },
     {
       "id": "englishpod-podcast-0027-141",
       "paragraphIndex": 26,
       "startSec": 505.1,
       "endSec": 508.7,
-      "text": "I was just hoping that maybe I could take some time off."
+      "text": "I was just hoping that maybe I could take some time off.",
+      "zh": "I was just hoping that maybe I could take some time off.（我只是希望也许我能请几天假。）"
     },
     {
       "id": "englishpod-podcast-0027-142",
       "paragraphIndex": 26,
       "startSec": 508.72,
       "endSec": 513.85,
-      "text": "Yeah, again, that sort of doesn't sound too strong, so it seems a bit more polite."
+      "text": "Yeah, again, that sort of doesn't sound too strong, so it seems a bit more polite.",
+      "zh": "对，同样，这种说法听起来不那么强硬，所以显得更礼貌一些。"
     },
     {
       "id": "englishpod-podcast-0027-143",
       "paragraphIndex": 26,
       "startSec": 513.85,
       "endSec": 518.47,
-      "text": "Yeah, because if she said, well, I want to take some time off, that's too strong."
+      "text": "Yeah, because if she said, well, I want to take some time off, that's too strong.",
+      "zh": "对，因为如果她说，well, I want to take some time off（嗯，我想请假），那就太强硬了。"
     },
     {
       "id": "englishpod-podcast-0027-144",
       "paragraphIndex": 27,
       "startSec": 518.47,
       "endSec": 518.82,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0027-145",
       "paragraphIndex": 27,
       "startSec": 519.06,
       "endSec": 520.98,
-      "text": "So I was just hoping."
+      "text": "So I was just hoping.",
+      "zh": "所以用 I was just hoping（我只是希望）。"
     },
     {
       "id": "englishpod-podcast-0027-146",
       "paragraphIndex": 27,
       "startSec": 521.16,
       "endSec": 523.93,
-      "text": "And then, well, the boss says, okay, well, when do you want to leave?"
+      "text": "And then, well, the boss says, okay, well, when do you want to leave?",
+      "zh": "然后，老板说，好的，那你什么时候想走？"
     },
     {
       "id": "englishpod-podcast-0027-147",
       "paragraphIndex": 27,
       "startSec": 523.93,
       "endSec": 528.14,
-      "text": "And she says, well, I was thinking of, uh, right."
+      "text": "And she says, well, I was thinking of, uh, right.",
+      "zh": "她说，well, I was thinking of（嗯，我在想……），对吧。"
     },
     {
       "id": "englishpod-podcast-0027-148",
       "paragraphIndex": 27,
       "startSec": 528.14,
       "endSec": 529.8,
-      "text": "I was thinking of, yeah."
+      "text": "I was thinking of, yeah.",
+      "zh": "I was thinking of（我在想……），对。"
     },
     {
       "id": "englishpod-podcast-0027-149",
       "paragraphIndex": 27,
       "startSec": 530.3,
       "endSec": 534.1,
-      "text": "Again, if she would have said, I want to, yes, too strong."
+      "text": "Again, if she would have said, I want to, yes, too strong.",
+      "zh": "同样，如果她说 I want to（我想……），对，就太强硬了。"
     },
     {
       "id": "englishpod-podcast-0027-150",
       "paragraphIndex": 28,
       "startSec": 534.1,
       "endSec": 534.52,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0027-151",
       "paragraphIndex": 28,
       "startSec": 534.78,
       "endSec": 541.48,
-      "text": "In English, sometimes we are careful to not be too direct when we're asking for some something."
+      "text": "In English, sometimes we are careful to not be too direct when we're asking for some something.",
+      "zh": "在英语中，有时候我们在请求某件事时会注意不要过于直接。"
     },
     {
       "id": "englishpod-podcast-0027-152",
       "paragraphIndex": 28,
       "startSec": 541.48,
       "endSec": 542.0,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0027-153",
       "paragraphIndex": 28,
       "startSec": 542.52,
       "endSec": 542.97,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0027-154",
       "paragraphIndex": 28,
       "startSec": 542.97,
       "endSec": 543.55,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0027-155",
       "paragraphIndex": 28,
       "startSec": 543.55,
       "endSec": 547.73,
-      "text": "Because if you're too direct, you sound a little bit impolite."
+      "text": "Because if you're too direct, you sound a little bit impolite.",
+      "zh": "因为如果你太直接，听起来就有点不礼貌。"
     },
     {
       "id": "englishpod-podcast-0027-156",
       "paragraphIndex": 29,
       "startSec": 547.73,
       "endSec": 548.78,
-      "text": "Yeah, you sound rude."
+      "text": "Yeah, you sound rude.",
+      "zh": "对，听起来很粗鲁。"
     },
     {
       "id": "englishpod-podcast-0027-157",
       "paragraphIndex": 29,
       "startSec": 548.78,
       "endSec": 549.42,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "是的。"
     },
     {
       "id": "englishpod-podcast-0027-158",
       "paragraphIndex": 29,
       "startSec": 549.8,
       "endSec": 555.62,
-      "text": "Okay, so great tips and great things to take into consideration the next time you're talking into your boss."
+      "text": "Okay, so great tips and great things to take into consideration the next time you're talking into your boss.",
+      "zh": "好的，这些都是很好的建议，下次和老板谈话时值得考虑。"
     },
     {
       "id": "englishpod-podcast-0027-159",
       "paragraphIndex": 29,
       "startSec": 555.62,
       "endSec": 558.82,
-      "text": "All right, guys, we're out of time, but thanks for listening."
+      "text": "All right, guys, we're out of time, but thanks for listening.",
+      "zh": "好了，各位，时间到了，感谢收听。"
     },
     {
       "id": "englishpod-podcast-0027-160",
       "paragraphIndex": 29,
       "startSec": 558.82,
       "endSec": 561.86,
-      "text": "And be sure to check out our website, EnglishPod.com."
+      "text": "And be sure to check out our website, EnglishPod.com.",
+      "zh": "记得访问我们的网站 EnglishPod.com。"
     },
     {
       "id": "englishpod-podcast-0027-161",
       "paragraphIndex": 29,
       "startSec": 562.06,
       "endSec": 565.6,
-      "text": "Right, where you can leave all your questions and comments and we'll be there to answer them."
+      "text": "Right, where you can leave all your questions and comments and we'll be there to answer them.",
+      "zh": "对，你可以在那里留下所有问题和评论，我们会去回复。"
     },
     {
       "id": "englishpod-podcast-0027-162",
       "paragraphIndex": 30,
       "startSec": 565.6,
       "endSec": 567.58,
-      "text": "But I guess until then, it's Goodbye."
+      "text": "But I guess until then, it's Goodbye.",
+      "zh": "那我想，到那时，再见了。"
     }
-  ]
+  ],
+  "titleZh": "请假",
+  "zhParagraphs": [
+    "大家好，欢迎收听 EnglishPod。\n今天我和埃里卡一起主持。\n嗨，马可。\n我是马可。\n我们为大家带来一节很棒的初级课，场景发生在办公室。\n没错。",
+    "今天我们要学一些请假的表达。\n对，请假。\n或者说 ask for leave（请假）。\nask for leave，对。\n所以我们会教大家一些很棒的表达和词汇，用在你想请假的时候。\n那我们先来听今天的对话吧。",
+    "场景是在办公室，Liv 想请几天假。\n麦肯纳先生，您有空吗？\n我需要和您谈点事。\n当然，丽芙，我能为你做什么？\n嗯，我就是在想，您看，我知道我今年的年假都用完了，但我妹妹要结婚，婚礼在国外。\n然后，嗯……",
+    "你想请几天假，对吗？\n嗯，先生，我只是希望今年能请几天无薪假。\n你打算从哪天开始请假？\n我需要至少提前两个月得到通知，这样我才能为你的缺席做好安排。\n我想从九月一号休到三十号。\n您看这样可以吗？",
+    "嗯，我想可以吧。\n嗯，听起来老板对 Liv 的请求不太高兴。\n嗯，她想休 30 天，所以……\n我想那确实挺长的。\n确实很长。\n真希望我也能那样。",
+    "是啊，好的，今天给大家准备了一些很棒的词汇，我们先来看“语言要点”，语言要点，今天语言要点有四个词。\n埃里卡，你来告诉大家第一个吧？\n第一个词是 vacation days（年假天数），vacation days，vacation days。\n那 vacation days 是什么意思？\n简单来说？\n就是？",
+    "就是个人带薪休假的天数，也就是你可以去度假的天数。\n你有多少天年假？\n是啊，我想我的不多。\n我只有 10 天年假。\n10 天年假。\n嗯，在一些国家，10 天年假很正常。",
+    "在其他地方，我猜有 10 天、15 天，甚至 20 天，我听说过。\n是啊，是啊，嗯。\nvacation days（年假天数）。\n我们不能休太多年假，不然就没法继续做播客了。\n我知道。",
+    "我们来看第二个词吧？\nOverseas（海外）。\nOverseas，overseas（在海外；到海外）\n当你 travel overseas（去海外旅行），就是跨越大洋去旅行。\n跨越大洋去另一个国家。\n没错。",
+    "好的，overseas（海外）。\n好的，语言要点的第三个词，unpaid leave（无薪假）。\nUnpaid leave（无薪假）\nUnpaid leave（无薪假）\n所以这是没有薪水的休假。\n没有薪水。",
+    "简单明了。\n对，unpaid leave（无薪假）。\n最后一个词，notice（提前通知）。\nNotice（提前通知；辞职通知）\nNotice（提前通知；辞职通知）",
+    "我们有一些关于 notice 用法的很棒的例子，从这些例子中，我相信大家能完全理解它的意思。\n例一。\n如果你想辞职，一定要提前足够的时间通知。\n你需要提前四周告诉我们。",
+    "例二。\n这个项目你没有提前给我足够的通知。\n我没有足够的时间来完成它。",
+    "所以当你 give someone notice（提前通知某人），就是提前给他们信息。\n提前，对。\n所以如果我想请假，我需要提前通知老板，也就是提前告知信息。\n对，提前 15 天通知或提前 20 天通知等等。\n很好，这就是今天的语言要点。\n现在我们准备再听一遍对话，这次语速会很慢。",
+    "麦肯纳先生，您有空吗？\n我需要和您谈点事。\n当然。\n丽芙，我能为你做什么？\n嗯，我只是在想……\n你看，我知道我今年的年假都用完了，但我妹妹要结婚了，婚礼在国外。",
+    "而且，嗯……\n你想请几天假，对吗？\n嗯，先生，我只是希望今年能请几天无薪假。\n你打算从哪天开始请假？\n我需要至少提前两个月得到通知，这样我才能为你的缺席做好安排。\n我想从九月一号休到三十号。",
+    "您看这样可以吗？\n我想可以吧。\n很多非英语母语者向老板请假时有时会感到很紧张，对吧？\n是啊，我觉得这算是个比较难开口的话题。\n对，但今天我们要教大家一些很棒的短语，下次你需要请假时就能用上。\n太好了，那我们来看看“putting it together”部分。",
+    "“Putting it together”（表达搭配）\n好的，今天我来讲解“putting it together”。\n我们要讲一些你在找老板谈话时可以用到的很棒的表达。\n是的。\n我们听到丽芙这样说。",
+    "Do you have a second?（你有时间吗？）\nDo you have a second?（你有时间吗？）\n这是一个很好的方式，可以确保你想问老板事情时他不忙。\n对，对。\n对，但我们还可以用另外两种方式来表达。\n我们来听一下。",
+    "Do you have a minute?（你有时间吗？）\n我想问你点事。\nDo you have a sec?（你有空吗？）\n我需要和你谈谈。\n这是找老板谈话的绝佳方式。\n是啊，我很喜欢这个短语，do you have a sec?（你有空吗？）",
+    "对，do you have a sec?（你有空吗？）\n非常自然。\n好的，你已经向老板请了假，想确认他同意。\n是的，丽芙就是这样做的。\n您看这样可以吗？",
+    "您看这样可以吗？\n这是一个很好的句型，我们还有另外两个例子来说明怎么用。\n例子一。",
+    "Are you alright with that?（你觉得那样可以吗？）\n例子二。\nWill you be okay with this?（你觉得这样可以吗？）",
+    "例子三。\nI'm fine with that.（我没问题。）\n好的，很棒的例子，很棒的句型，非常实用的语言。\n是的。\n好的，现在我们来听第三遍对话。",
+    "为你的缺席。\n我想从九月一号休到三十号。\n您看这样可以吗？\n嗯，我想可以吧。",
+    "我真的注意到丽芙在对话中用了很多非常礼貌的语言，对吧？\n是啊，我觉得和老板说话时，你真的必须尊重对方，用非常礼貌的语言。\n她做了哪些事情让自己显得更礼貌？\n嗯，她说了几个有趣的短语。\n比如，well, I was just wondering.（嗯，我只是在想……）\n对，I was just wondering.（我只是在想……）",
+    "对，我当时就觉得，她是在为请求帮忙之类的事情做铺垫。\n她还用了另一个我觉得很有意思的短语。\n对，她还说了，I was just hoping that（我只是希望……），对吧？\nI was just hoping that maybe I could take some time off.（我只是希望也许我能请几天假。）\n对，同样，这种说法听起来不那么强硬，所以显得更礼貌一些。\n对，因为如果她说，well, I want to take some time off（嗯，我想请假），那就太强硬了。",
+    "是的。\n所以用 I was just hoping（我只是希望）。\n然后，老板说，好的，那你什么时候想走？\n她说，well, I was thinking of（嗯，我在想……），对吧。\nI was thinking of（我在想……），对。\n同样，如果她说 I want to（我想……），对，就太强硬了。",
+    "对。\n在英语中，有时候我们在请求某件事时会注意不要过于直接。\n对。\n对。\n是的。\n因为如果你太直接，听起来就有点不礼貌。",
+    "对，听起来很粗鲁。\n是的。\n好的，这些都是很好的建议，下次和老板谈话时值得考虑。\n好了，各位，时间到了，感谢收听。\n记得访问我们的网站 EnglishPod.com。\n对，你可以在那里留下所有问题和评论，我们会去回复。",
+    "那我想，到那时，再见了。"
+  ],
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "962e6aae14c212dc4598eb2cc9cb80faeb2339d3dd721428734f705be24c8249",
+    "dialogueReusedIndices": [
+      "13",
+      "14",
+      "15",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "77",
+      "78",
+      "84",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "116",
+      "117",
+      "129",
+      "130",
+      "131"
+    ],
+    "externalModelApiCallsDuringContinuation": 0
+  }
 }

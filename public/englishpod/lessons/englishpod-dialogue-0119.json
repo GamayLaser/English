@@ -14,100 +14,124 @@
       "id": "englishpod-dialogue-0119-001",
       "text": "EnglishPod.com",
       "startSec": 1.28,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0119-002",
       "text": "Eddie, why are we at this scary looking mansion?",
       "startSec": 6.28,
-      "endSec": 9.66
+      "endSec": 9.66,
+      "zh": "埃迪，我们为什么在这个看起来很吓人的大宅子前？"
     },
     {
       "id": "englishpod-dialogue-0119-003",
       "text": "It's like ultra spooky.",
       "startSec": 9.94,
-      "endSec": 11.82
+      "endSec": 11.82,
+      "zh": "这里超级阴森。"
     },
     {
       "id": "englishpod-dialogue-0119-004",
       "text": "I told you already, Shabby.",
       "startSec": 12.28,
-      "endSec": 13.84
+      "endSec": 13.84,
+      "zh": "我已经告诉过你了，沙比。"
     },
     {
       "id": "englishpod-dialogue-0119-005",
       "text": "The owner of the house says there's a ghost haunting his house.",
       "startSec": 14.1,
-      "endSec": 16.96
+      "endSec": 16.96,
+      "zh": "房子的主人说有个鬼魂在他的房子里出没。"
     },
     {
       "id": "englishpod-dialogue-0119-006",
       "text": "So we have to go in and investigate.",
       "startSec": 17.06,
-      "endSec": 19.06
+      "endSec": 19.06,
+      "zh": "所以我们必须进去调查。"
     },
     {
       "id": "englishpod-dialogue-0119-007",
       "text": "I don't like this.",
       "startSec": 23.28,
-      "endSec": 24.8
+      "endSec": 24.8,
+      "zh": "我不喜欢这样。"
     },
     {
       "id": "englishpod-dialogue-0119-008",
       "text": "Come on guys, stop being such cowards.",
       "startSec": 26.1,
-      "endSec": 29.18
+      "endSec": 29.18,
+      "zh": "拜托，伙计们，别这么胆小。"
     },
     {
       "id": "englishpod-dialogue-0119-009",
       "text": "It's a mystery and an adventure.",
       "startSec": 29.28,
-      "endSec": 31.14
+      "endSec": 31.14,
+      "zh": "这是个谜团，也是一场冒险。"
     },
     {
       "id": "englishpod-dialogue-0119-010",
       "text": "This place gives me the creeps.",
       "startSec": 31.7,
-      "endSec": 33.94
+      "endSec": 33.94,
+      "zh": "这地方让我毛骨悚然。"
     },
     {
       "id": "englishpod-dialogue-0119-011",
       "text": "Seriously guys, let's get out of here.",
       "startSec": 34.0,
-      "endSec": 36.84
+      "endSec": 36.84,
+      "zh": "说真的，伙计们，我们离开这里吧。"
     },
     {
       "id": "englishpod-dialogue-0119-012",
       "text": "I'm getting goose bumps just being here.",
       "startSec": 37.12,
-      "endSec": 39.9
+      "endSec": 39.9,
+      "zh": "光待在这里我就起鸡皮疙瘩了。"
     },
     {
       "id": "englishpod-dialogue-0119-013",
       "text": "Shabby is a scaredy cat.",
       "startSec": 42.6,
-      "endSec": 44.18
+      "endSec": 44.18,
+      "zh": "沙比是个胆小鬼。"
     },
     {
       "id": "englishpod-dialogue-0119-014",
       "text": "That lap came from this room.",
       "startSec": 48.49,
-      "endSec": 50.18
+      "endSec": 50.18,
+      "zh": "那声音是从这个房间传来的。"
     },
     {
       "id": "englishpod-dialogue-0119-015",
       "text": "Let's go and check it out.",
       "startSec": 50.5,
-      "endSec": 51.68
+      "endSec": 51.68,
+      "zh": "我们去看看吧。"
     },
     {
       "id": "englishpod-dialogue-0119-016",
       "text": "Look, a ghost, run!",
       "startSec": 56.76,
-      "endSec": 58.9
+      "endSec": 58.9,
+      "zh": "看，有鬼，快跑！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "害怕",
+  "contentZh": "EnglishPod.com\n埃迪，我们为什么在这个看起来很吓人的大宅子前？\n这里超级阴森。\n我已经告诉过你了，沙比。\n房子的主人说有个鬼魂在他的房子里出没。\n所以我们必须进去调查。\n我不喜欢这样。\n拜托，伙计们，别这么胆小。\n这是个谜团，也是一场冒险。\n这地方让我毛骨悚然。\n说真的，伙计们，我们离开这里吧。\n光待在这里我就起鸡皮疙瘩了。\n沙比是个胆小鬼。\n那声音是从这个房间传来的。\n我们去看看吧。\n看，有鬼，快跑！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "92e443c9431cc1a5004deb86966d2116aa155adabea7102fa958d4ef4fae75cf",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,142 +14,173 @@
       "id": "englishpod-dialogue-0246-001",
       "text": "EnglishPod.com Hi,",
       "startSec": 1.52,
-      "endSec": 3.46
+      "endSec": 3.46,
+      "zh": "EnglishPod.com 你好，"
     },
     {
       "id": "englishpod-dialogue-0246-002",
       "text": "I would like to purchase a one-way ticket to Brussels, please.",
       "startSec": 6.91,
-      "endSec": 9.27
+      "endSec": 9.27,
+      "zh": "我想买一张去布鲁塞尔的单程票。"
     },
     {
       "id": "englishpod-dialogue-0246-003",
       "text": "Certainly, sir.",
       "startSec": 9.57,
-      "endSec": 10.38
+      "endSec": 10.38,
+      "zh": "好的，先生。"
     },
     {
       "id": "englishpod-dialogue-0246-004",
       "text": "This is our train schedule.",
       "startSec": 10.38,
-      "endSec": 11.53
+      "endSec": 11.53,
+      "zh": "这是我们的列车时刻表。"
     },
     {
       "id": "englishpod-dialogue-0246-005",
       "text": "We have an express train departing every morning and an overnight train that departs at 9pm.",
       "startSec": 11.99,
-      "endSec": 16.85
+      "endSec": 16.85,
+      "zh": "我们每天早上有一趟特快列车，晚上9点有一趟夜班列车。"
     },
     {
       "id": "englishpod-dialogue-0246-006",
       "text": "How long does it take to get there?",
       "startSec": 17.31,
-      "endSec": 18.73
+      "endSec": 18.73,
+      "zh": "到那里需要多长时间？"
     },
     {
       "id": "englishpod-dialogue-0246-007",
       "text": "About 12 hours.",
       "startSec": 19.07,
-      "endSec": 20.09
+      "endSec": 20.09,
+      "zh": "大约12个小时。"
     },
     {
       "id": "englishpod-dialogue-0246-008",
       "text": "We currently have tickets available only for first class on the express train.",
       "startSec": 20.49,
-      "endSec": 24.51
+      "endSec": 24.51,
+      "zh": "目前特快列车只有头等座票。"
     },
     {
       "id": "englishpod-dialogue-0246-009",
       "text": "If you'd like, you can choose a sleeper on the overnight train, which is a bit less expensive.",
       "startSec": 24.75,
-      "endSec": 29.01
+      "endSec": 29.01,
+      "zh": "如果您愿意，可以选择夜班列车的卧铺，价格稍微便宜一些。"
     },
     {
       "id": "englishpod-dialogue-0246-010",
       "text": "Yeah, I think that's the best option.",
       "startSec": 29.75,
-      "endSec": 31.35
+      "endSec": 31.35,
+      "zh": "好的，我觉得那是最好的选择。"
     },
     {
       "id": "englishpod-dialogue-0246-011",
       "text": "Do you serve food on a train?",
       "startSec": 31.53,
-      "endSec": 32.81
+      "endSec": 32.81,
+      "zh": "火车上提供食物吗？"
     },
     {
       "id": "englishpod-dialogue-0246-012",
       "text": "12 hours is such a long time.",
       "startSec": 32.91,
-      "endSec": 34.49
+      "endSec": 34.49,
+      "zh": "12个小时太长了。"
     },
     {
       "id": "englishpod-dialogue-0246-013",
       "text": "Yes, of course.",
       "startSec": 34.67,
-      "endSec": 35.65
+      "endSec": 35.65,
+      "zh": "当然提供。"
     },
     {
       "id": "englishpod-dialogue-0246-014",
       "text": "There is a dining car towards the end of the train where they serve meals at all times.",
       "startSec": 35.69,
-      "endSec": 39.31
+      "endSec": 39.31,
+      "zh": "火车尾部有一节餐车，全天供应餐食。"
     },
     {
       "id": "englishpod-dialogue-0246-015",
       "text": "We do provide complimentary water and coffee for all of our passengers.",
       "startSec": 39.69,
-      "endSec": 42.79
+      "endSec": 42.79,
+      "zh": "我们为所有乘客免费提供水和咖啡。"
     },
     {
       "id": "englishpod-dialogue-0246-016",
       "text": "Great.",
       "startSec": 43.23,
-      "endSec": 43.61
+      "endSec": 43.61,
+      "zh": "太好了。"
     },
     {
       "id": "englishpod-dialogue-0246-017",
       "text": "I'll take it.",
       "startSec": 43.75,
-      "endSec": 44.35
+      "endSec": 44.35,
+      "zh": "我就买这个了。"
     },
     {
       "id": "englishpod-dialogue-0246-018",
       "text": "Here you are, sir.",
       "startSec": 44.55,
-      "endSec": 45.29
+      "endSec": 45.29,
+      "zh": "给您，先生。"
     },
     {
       "id": "englishpod-dialogue-0246-019",
       "text": "Your train leaves from platform number nine at nine on the dock.",
       "startSec": 45.75,
-      "endSec": 48.77
+      "endSec": 48.77,
+      "zh": "您的火车从九号站台出发，九点整。"
     },
     {
       "id": "englishpod-dialogue-0246-020",
       "text": "Remember to be here at least 30 minutes before your scheduled departure time or else you might miss your train.",
       "startSec": 49.09,
-      "endSec": 53.83
+      "endSec": 53.83,
+      "zh": "请记得至少提前30分钟到达，否则可能会错过火车。"
     },
     {
       "id": "englishpod-dialogue-0246-021",
       "text": "I understand.",
       "startSec": 54.03,
-      "endSec": 54.69
+      "endSec": 54.69,
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0246-022",
       "text": "Thank you very much.",
       "startSec": 55.03,
-      "endSec": 56.19
+      "endSec": 56.19,
+      "zh": "非常感谢。"
     },
     {
       "id": "englishpod-dialogue-0246-023",
       "text": "Have a great trip.",
       "startSec": 56.25,
-      "endSec": 57.03
+      "endSec": 57.03,
+      "zh": "祝您旅途愉快。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "在火车站",
+  "contentZh": "EnglishPod.com 你好，\n我想买一张去布鲁塞尔的单程票。\n好的，先生。\n这是我们的列车时刻表。\n我们每天早上有一趟特快列车，晚上9点有一趟夜班列车。\n到那里需要多长时间？\n大约12个小时。\n目前特快列车只有头等座票。\n如果您愿意，可以选择夜班列车的卧铺，价格稍微便宜一些。\n好的，我觉得那是最好的选择。\n火车上提供食物吗？\n12个小时太长了。\n当然提供。\n火车尾部有一节餐车，全天供应餐食。\n我们为所有乘客免费提供水和咖啡。\n太好了。\n我就买这个了。\n给您，先生。\n您的火车从九号站台出发，九点整。\n请记得至少提前30分钟到达，否则可能会错过火车。\n我明白了。\n非常感谢。\n祝您旅途愉快。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "ab171f49a77534fd6869369434b950cb259ec142b66e792f1eacc72243c3baf6",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0316-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0316-002",
       "text": "Hi Michelle, do you need to use the photocopier?",
       "startSec": 6.39,
-      "endSec": 8.63
+      "endSec": 8.63,
+      "zh": "嗨，米歇尔，你要用复印机吗？"
     },
     {
       "id": "englishpod-dialogue-0316-003",
       "text": "Oh, hi Jeremy.",
       "startSec": 8.81,
-      "endSec": 10.21
+      "endSec": 10.21,
+      "zh": "哦，嗨，杰里米。"
     },
     {
       "id": "englishpod-dialogue-0316-004",
       "text": "No please, go ahead.",
       "startSec": 10.63,
-      "endSec": 11.99
+      "endSec": 11.99,
+      "zh": "不用，请用吧。"
     },
     {
       "id": "englishpod-dialogue-0316-005",
       "text": "So, how are you Jeremy?",
       "startSec": 12.63,
-      "endSec": 14.15
+      "endSec": 14.15,
+      "zh": "那么，杰里米，你最近怎么样？"
     },
     {
       "id": "englishpod-dialogue-0316-006",
       "text": "I was talking to Linda about you only last week.",
       "startSec": 14.65,
-      "endSec": 17.07
+      "endSec": 17.07,
+      "zh": "我上周还跟琳达说起你呢。"
     },
     {
       "id": "englishpod-dialogue-0316-007",
       "text": "Oh I'm fine, thanks.",
       "startSec": 17.33,
-      "endSec": 18.39
+      "endSec": 18.39,
+      "zh": "哦，我挺好的，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0316-008",
       "text": "I'm super busy with work actually.",
       "startSec": 18.63,
-      "endSec": 20.29
+      "endSec": 20.29,
+      "zh": "其实我工作特别忙。"
     },
     {
       "id": "englishpod-dialogue-0316-009",
       "text": "Did you hear about the Lawson contract?",
       "startSec": 20.81,
-      "endSec": 22.47
+      "endSec": 22.47,
+      "zh": "你听说劳森合同的事了吗？"
     },
     {
       "id": "englishpod-dialogue-0316-010",
       "text": "No, tell me more.",
       "startSec": 22.75,
-      "endSec": 24.11
+      "endSec": 24.11,
+      "zh": "没有，跟我说说。"
     },
     {
       "id": "englishpod-dialogue-0316-011",
       "text": "Well, I was discussing the contract with Bill and he said that they met the head of Lawson's last week.",
       "startSec": 24.33,
-      "endSec": 29.13
+      "endSec": 29.13,
+      "zh": "嗯，我正跟比尔讨论合同，他说他们上周见了劳森公司的负责人。"
     },
     {
       "id": "englishpod-dialogue-0316-012",
       "text": "And?",
       "startSec": 29.21,
-      "endSec": 29.75
+      "endSec": 29.75,
+      "zh": "然后呢？"
     },
     {
       "id": "englishpod-dialogue-0316-013",
       "text": "And hopefully they're going to confirm the deal on Wednesday.",
       "startSec": 30.03,
-      "endSec": 32.83
+      "endSec": 32.83,
+      "zh": "然后希望他们周三能确认这笔交易。"
     },
     {
       "id": "englishpod-dialogue-0316-014",
       "text": "Fingers crossed.",
       "startSec": 32.99,
-      "endSec": 33.71
+      "endSec": 33.71,
+      "zh": "祝好运。"
     },
     {
       "id": "englishpod-dialogue-0316-015",
       "text": "That's great news, Jeremy.",
       "startSec": 34.05,
-      "endSec": 35.49
+      "endSec": 35.49,
+      "zh": "杰里米，这真是好消息。"
     },
     {
       "id": "englishpod-dialogue-0316-016",
       "text": "Congratulations!",
       "startSec": 35.95,
-      "endSec": 36.41
+      "endSec": 36.41,
+      "zh": "恭喜！"
     },
     {
       "id": "englishpod-dialogue-0316-017",
       "text": "Anyway, I must get back, but give my regards to your wife, Monica.",
       "startSec": 37.51,
-      "endSec": 41.21
+      "endSec": 41.21,
+      "zh": "好了，我得回去了，代我向你妻子莫妮卡问好。"
     },
     {
       "id": "englishpod-dialogue-0316-018",
       "text": "I will, Michelle.",
       "startSec": 41.65,
-      "endSec": 42.31
+      "endSec": 42.31,
+      "zh": "我会的，米歇尔。"
     },
     {
       "id": "englishpod-dialogue-0316-019",
       "text": "Speak to you soon.",
       "startSec": 42.67,
-      "endSec": 43.45
+      "endSec": 43.45,
+      "zh": "回头聊。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "日常寒暄系列4",
+  "contentZh": "EnglishPod.com。\n嗨，米歇尔，你要用复印机吗？\n哦，嗨，杰里米。\n不用，请用吧。\n那么，杰里米，你最近怎么样？\n我上周还跟琳达说起你呢。\n哦，我挺好的，谢谢。\n其实我工作特别忙。\n你听说劳森合同的事了吗？\n没有，跟我说说。\n嗯，我正跟比尔讨论合同，他说他们上周见了劳森公司的负责人。\n然后呢？\n然后希望他们周三能确认这笔交易。\n祝好运。\n杰里米，这真是好消息。\n恭喜！\n好了，我得回去了，代我向你妻子莫妮卡问好。\n我会的，米歇尔。\n回头聊。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "71dfe9b7af15c05fb9125c8f1a6448e8e893a71e9599556694af9402d00c27c3",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

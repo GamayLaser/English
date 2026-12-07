@@ -14,100 +14,124 @@
       "id": "englishpod-dialogue-0177-001",
       "text": "EnglishPod.com",
       "startSec": 1.28,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0177-002",
       "text": "I'm home!",
       "startSec": 5.72,
-      "endSec": 7.44
+      "endSec": 7.44,
+      "zh": "我回来啦！"
     },
     {
       "id": "englishpod-dialogue-0177-003",
       "text": "Everyone come here!",
       "startSec": 7.96,
-      "endSec": 9.44
+      "endSec": 9.44,
+      "zh": "大家都过来！"
     },
     {
       "id": "englishpod-dialogue-0177-004",
       "text": "I bought a Christmas tree!",
       "startSec": 9.58,
-      "endSec": 10.94
+      "endSec": 10.94,
+      "zh": "我买了一棵圣诞树！"
     },
     {
       "id": "englishpod-dialogue-0177-005",
       "text": "Look at this beautiful pine tree!",
       "startSec": 11.38,
-      "endSec": 13.42
+      "endSec": 13.42,
+      "zh": "看看这棵漂亮的松树！"
     },
     {
       "id": "englishpod-dialogue-0177-006",
       "text": "Wow, it's huge!",
       "startSec": 13.7,
-      "endSec": 15.1
+      "endSec": 15.1,
+      "zh": "哇，好大啊！"
     },
     {
       "id": "englishpod-dialogue-0177-007",
       "text": "Are you sure it will fit in the living room?",
       "startSec": 15.3,
-      "endSec": 16.96
+      "endSec": 16.96,
+      "zh": "你确定客厅放得下吗？"
     },
     {
       "id": "englishpod-dialogue-0177-008",
       "text": "Awesome!",
       "startSec": 17.14,
-      "endSec": 17.76
+      "endSec": 17.76,
+      "zh": "太棒了！"
     },
     {
       "id": "englishpod-dialogue-0177-009",
       "text": "I'll go get the Christmas lights!",
       "startSec": 17.98,
-      "endSec": 19.48
+      "endSec": 19.48,
+      "zh": "我去拿圣诞彩灯！"
     },
     {
       "id": "englishpod-dialogue-0177-010",
       "text": "Of course it will!",
       "startSec": 20.18,
-      "endSec": 21.56
+      "endSec": 21.56,
+      "zh": "当然放得下！"
     },
     {
       "id": "englishpod-dialogue-0177-011",
       "text": "Help me put it in the living room!",
       "startSec": 21.7,
-      "endSec": 23.58
+      "endSec": 23.58,
+      "zh": "帮我把它搬到客厅！"
     },
     {
       "id": "englishpod-dialogue-0177-012",
       "text": "I found the lights!",
       "startSec": 25.73,
-      "endSec": 27.09
+      "endSec": 27.09,
+      "zh": "我找到彩灯了！"
     },
     {
       "id": "englishpod-dialogue-0177-013",
       "text": "I got the Christmas ornaments!",
       "startSec": 27.27,
-      "endSec": 28.53
+      "endSec": 28.53,
+      "zh": "我拿到圣诞装饰品了！"
     },
     {
       "id": "englishpod-dialogue-0177-014",
       "text": "We could also place these stockings next to the chimney.",
       "startSec": 28.79,
-      "endSec": 31.27
+      "endSec": 31.27,
+      "zh": "我们还可以把这些长袜挂在烟囱旁边。"
     },
     {
       "id": "englishpod-dialogue-0177-015",
       "text": "Great idea!",
       "startSec": 31.71,
-      "endSec": 32.67
+      "endSec": 32.67,
+      "zh": "好主意！"
     },
     {
       "id": "englishpod-dialogue-0177-016",
       "text": "While we decorate the tree we can listen to some good old Christmas songs!",
       "startSec": 33.01,
-      "endSec": 37.51
+      "endSec": 37.51,
+      "zh": "我们装饰圣诞树的时候，可以听一些经典圣诞歌曲！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "装饰圣诞树",
+  "contentZh": "EnglishPod.com\n我回来啦！\n大家都过来！\n我买了一棵圣诞树！\n看看这棵漂亮的松树！\n哇，好大啊！\n你确定客厅放得下吗？\n太棒了！\n我去拿圣诞彩灯！\n当然放得下！\n帮我把它搬到客厅！\n我找到彩灯了！\n我拿到圣诞装饰品了！\n我们还可以把这些长袜挂在烟囱旁边。\n好主意！\n我们装饰圣诞树的时候，可以听一些经典圣诞歌曲！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "f2958b3f014760bc3a6bedbc6e6a039d8d9134b96123a0e5e6ac9a73479d559a",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

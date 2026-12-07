@@ -14,76 +14,96 @@
       "id": "englishpod-dialogue-0308-001",
       "text": "EnglishPod.com",
       "startSec": 1.46,
-      "endSec": 2.58
+      "endSec": 2.58,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0308-002",
       "text": "Lily, I found a pair of men's boxers in the laundry machine this morning.",
       "startSec": 7.62,
-      "endSec": 11.18
+      "endSec": 11.18,
+      "zh": "莉莉，今天早上我在洗衣机里发现了一条男士平角内裤。"
     },
     {
       "id": "englishpod-dialogue-0308-003",
       "text": "What?",
       "startSec": 11.62,
-      "endSec": 12.14
+      "endSec": 12.14,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0308-004",
       "text": "That's weird.",
       "startSec": 12.32,
-      "endSec": 13.04
+      "endSec": 13.04,
+      "zh": "真奇怪。"
     },
     {
       "id": "englishpod-dialogue-0308-005",
       "text": "Are they your boyfriends?",
       "startSec": 13.46,
-      "endSec": 14.34
+      "endSec": 14.34,
+      "zh": "是你男朋友的吗？"
     },
     {
       "id": "englishpod-dialogue-0308-006",
       "text": "Nah, Kevin only wears briefs.",
       "startSec": 14.54,
-      "endSec": 16.48
+      "endSec": 16.48,
+      "zh": "不是，凯文只穿三角内裤。"
     },
     {
       "id": "englishpod-dialogue-0308-007",
       "text": "Plus, this pair is extra small.",
       "startSec": 16.6,
-      "endSec": 18.46
+      "endSec": 18.46,
+      "zh": "而且这条是特小号的。"
     },
     {
       "id": "englishpod-dialogue-0308-008",
       "text": "What do they look like?",
       "startSec": 18.82,
-      "endSec": 19.98
+      "endSec": 19.98,
+      "zh": "它长什么样？"
     },
     {
       "id": "englishpod-dialogue-0308-009",
       "text": "They're light blue with thin pink stripes.",
       "startSec": 20.36,
-      "endSec": 22.26
+      "endSec": 22.26,
+      "zh": "浅蓝色，带粉色细条纹。"
     },
     {
       "id": "englishpod-dialogue-0308-010",
       "text": "Oh, and there's a Snoopy on it, which is hilarious.",
       "startSec": 22.56,
-      "endSec": 25.06
+      "endSec": 25.06,
+      "zh": "哦，上面还有史努比，太搞笑了。"
     },
     {
       "id": "englishpod-dialogue-0308-011",
       "text": "Those are my undies.",
       "startSec": 25.7,
-      "endSec": 27.18
+      "endSec": 27.18,
+      "zh": "那是我的内裤。"
     },
     {
       "id": "englishpod-dialogue-0308-012",
       "text": "you",
       "startSec": 29.96,
-      "endSec": 30.06
+      "endSec": 30.06,
+      "zh": "你"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "平角裤和三角裤",
+  "contentZh": "EnglishPod.com\n莉莉，今天早上我在洗衣机里发现了一条男士平角内裤。\n什么？\n真奇怪。\n是你男朋友的吗？\n不是，凯文只穿三角内裤。\n而且这条是特小号的。\n它长什么样？\n浅蓝色，带粉色细条纹。\n哦，上面还有史努比，太搞笑了。\n那是我的内裤。\n你",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "8ddedf71d7ab7bda1252a665a8fe8f3cb530c7463c1a2fea969b1512df72feee",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

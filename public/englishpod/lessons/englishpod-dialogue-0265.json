@@ -14,82 +14,103 @@
       "id": "englishpod-dialogue-0265-001",
       "text": "EnglishPod.com Hi,",
       "startSec": 0.7,
-      "endSec": 3.32
+      "endSec": 3.32,
+      "zh": "EnglishPod.com 你好，"
     },
     {
       "id": "englishpod-dialogue-0265-002",
       "text": "did you call for an exterminator?",
       "startSec": 12.19,
-      "endSec": 13.85
+      "endSec": 13.85,
+      "zh": "你叫了除虫服务吗？"
     },
     {
       "id": "englishpod-dialogue-0265-003",
       "text": "Yes, thank goodness you're here.",
       "startSec": 14.31,
-      "endSec": 16.47
+      "endSec": 16.47,
+      "zh": "是的，谢天谢地你来了。"
     },
     {
       "id": "englishpod-dialogue-0265-004",
       "text": "These bugs are driving us crazy.",
       "startSec": 16.81,
-      "endSec": 18.85
+      "endSec": 18.85,
+      "zh": "这些虫子快把我们逼疯了。"
     },
     {
       "id": "englishpod-dialogue-0265-005",
       "text": "What sort of pests are we dealing with?",
       "startSec": 19.29,
-      "endSec": 21.19
+      "endSec": 21.19,
+      "zh": "我们面对的是哪种害虫？"
     },
     {
       "id": "englishpod-dialogue-0265-006",
       "text": "We just bought this house and it is infected with just about everything.",
       "startSec": 21.39,
-      "endSec": 24.97
+      "endSec": 24.97,
+      "zh": "我们刚买了这栋房子，几乎什么虫害都有。"
     },
     {
       "id": "englishpod-dialogue-0265-007",
       "text": "We have termites in the wood, cockroaches all over the place, and last night I saw a huge rat out in the backyard.",
       "startSec": 25.35,
-      "endSec": 31.75
+      "endSec": 31.75,
+      "zh": "木头里有白蚁，到处都是蟑螂，昨晚还在后院看到一只大老鼠。"
     },
     {
       "id": "englishpod-dialogue-0265-008",
       "text": "Well, there's nothing that we can't handle.",
       "startSec": 32.63,
-      "endSec": 34.79
+      "endSec": 34.79,
+      "zh": "嗯，没有我们处理不了的。"
     },
     {
       "id": "englishpod-dialogue-0265-009",
       "text": "I'll spray the floorboards and walls to get rid of the cockroaches, but the termites will be harder to get rid of.",
       "startSec": 34.97,
-      "endSec": 39.87
+      "endSec": 39.87,
+      "zh": "我会在地板和墙上喷药来消灭蟑螂，但白蚁会更难清除。"
     },
     {
       "id": "englishpod-dialogue-0265-010",
       "text": "We will have to cover the entire house and fumigate it.",
       "startSec": 40.21,
-      "endSec": 42.83
+      "endSec": 42.83,
+      "zh": "我们必须把整栋房子罩起来进行熏蒸。"
     },
     {
       "id": "englishpod-dialogue-0265-011",
       "text": "Unfortunately, that means you will have to find a place to stay for the next three days.",
       "startSec": 43.23,
-      "endSec": 46.73
+      "endSec": 46.73,
+      "zh": "不幸的是，这意味着接下来三天你们得找个地方住。"
     },
     {
       "id": "englishpod-dialogue-0265-012",
       "text": "No problem.",
       "startSec": 47.09,
-      "endSec": 47.89
+      "endSec": 47.89,
+      "zh": "没问题。"
     },
     {
       "id": "englishpod-dialogue-0265-013",
       "text": "Just get rid of the bugs.",
       "startSec": 48.13,
-      "endSec": 49.47
+      "endSec": 49.47,
+      "zh": "只要把虫子除掉就行。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "除虫服务",
+  "contentZh": "EnglishPod.com 你好，\n你叫了除虫服务吗？\n是的，谢天谢地你来了。\n这些虫子快把我们逼疯了。\n我们面对的是哪种害虫？\n我们刚买了这栋房子，几乎什么虫害都有。\n木头里有白蚁，到处都是蟑螂，昨晚还在后院看到一只大老鼠。\n嗯，没有我们处理不了的。\n我会在地板和墙上喷药来消灭蟑螂，但白蚁会更难清除。\n我们必须把整栋房子罩起来进行熏蒸。\n不幸的是，这意味着接下来三天你们得找个地方住。\n没问题。\n只要把虫子除掉就行。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "eb72731ec089a2aa571afbeb7fa017d14d9eceec604044886e1a98707c632125",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

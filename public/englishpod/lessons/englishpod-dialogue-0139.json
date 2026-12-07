@@ -14,178 +14,215 @@
       "id": "englishpod-dialogue-0139-001",
       "text": "EnglishPod.com",
       "startSec": 1.14,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0139-002",
       "text": "Bobby, come here.",
       "startSec": 5.74,
-      "endSec": 7.32
+      "endSec": 7.32,
+      "zh": "博比，过来。"
     },
     {
       "id": "englishpod-dialogue-0139-003",
       "text": "Look what I got here.",
       "startSec": 7.62,
-      "endSec": 8.58
+      "endSec": 8.58,
+      "zh": "看看我这儿有什么。"
     },
     {
       "id": "englishpod-dialogue-0139-004",
       "text": "What is that?",
       "startSec": 9.34,
-      "endSec": 10.44
+      "endSec": 10.44,
+      "zh": "那是什么？"
     },
     {
       "id": "englishpod-dialogue-0139-005",
       "text": "A chess board.",
       "startSec": 11.04,
-      "endSec": 11.9
+      "endSec": 11.9,
+      "zh": "一个棋盘。"
     },
     {
       "id": "englishpod-dialogue-0139-006",
       "text": "Daddy's gonna teach you how to play.",
       "startSec": 12.42,
-      "endSec": 14.02
+      "endSec": 14.02,
+      "zh": "爸爸要教你下棋。"
     },
     {
       "id": "englishpod-dialogue-0139-007",
       "text": "Cool!",
       "startSec": 14.38,
-      "endSec": 14.88
+      "endSec": 14.88,
+      "zh": "太酷了！"
     },
     {
       "id": "englishpod-dialogue-0139-008",
       "text": "Okay, each player gets 16 pieces.",
       "startSec": 15.68,
-      "endSec": 19.3
+      "endSec": 19.3,
+      "zh": "好，每个玩家有16个棋子。"
     },
     {
       "id": "englishpod-dialogue-0139-009",
       "text": "You can be the white ones and I'll play with the black pieces.",
       "startSec": 19.86,
-      "endSec": 22.78
+      "endSec": 22.78,
+      "zh": "你用白棋，我用黑棋。"
     },
     {
       "id": "englishpod-dialogue-0139-010",
       "text": "Now in the front, you set up the pawns.",
       "startSec": 23.3,
-      "endSec": 26.52
+      "endSec": 26.52,
+      "zh": "现在在前面，你摆上兵。"
     },
     {
       "id": "englishpod-dialogue-0139-011",
       "text": "Those are the least viable pieces, and can only move one space forward.",
       "startSec": 26.52,
-      "endSec": 31.42
+      "endSec": 31.42,
+      "zh": "这些是最弱的棋子，只能向前走一格。"
     },
     {
       "id": "englishpod-dialogue-0139-012",
       "text": "When you're about to capture another piece, it can move one space diagonally.",
       "startSec": 32.1,
-      "endSec": 36.94
+      "endSec": 36.94,
+      "zh": "当你要吃子时，它可以斜着走一格。"
     },
     {
       "id": "englishpod-dialogue-0139-013",
       "text": "What about all these other pieces?",
       "startSec": 37.42,
-      "endSec": 38.9
+      "endSec": 38.9,
+      "zh": "那其他这些棋子呢？"
     },
     {
       "id": "englishpod-dialogue-0139-014",
       "text": "See this one?",
       "startSec": 39.8,
-      "endSec": 40.78
+      "endSec": 40.78,
+      "zh": "看到这个了吗？"
     },
     {
       "id": "englishpod-dialogue-0139-015",
       "text": "It looks like a tower.",
       "startSec": 40.92,
-      "endSec": 41.84
+      "endSec": 41.84,
+      "zh": "它看起来像一座塔。"
     },
     {
       "id": "englishpod-dialogue-0139-016",
       "text": "It's called the Rook.",
       "startSec": 42.36,
-      "endSec": 43.26
+      "endSec": 43.26,
+      "zh": "它叫车。"
     },
     {
       "id": "englishpod-dialogue-0139-017",
       "text": "The one with the tall hat is called the Bishop.",
       "startSec": 43.6,
-      "endSec": 46.18
+      "endSec": 46.18,
+      "zh": "戴着高帽子的那个叫象。"
     },
     {
       "id": "englishpod-dialogue-0139-018",
       "text": "See this little horsey?",
       "startSec": 46.82,
-      "endSec": 48.36
+      "endSec": 48.36,
+      "zh": "看到这匹小马了吗？"
     },
     {
       "id": "englishpod-dialogue-0139-019",
       "text": "This is called the Knight.",
       "startSec": 48.82,
-      "endSec": 50.0
+      "endSec": 50.0,
+      "zh": "这叫马。"
     },
     {
       "id": "englishpod-dialogue-0139-020",
       "text": "It's a very important piece, so it's best not to let your opponent capture it.",
       "startSec": 50.54,
-      "endSec": 55.28
+      "endSec": 55.28,
+      "zh": "它是非常重要的棋子，所以最好不要让你的对手吃掉它。"
     },
     {
       "id": "englishpod-dialogue-0139-021",
       "text": "And these two?",
       "startSec": 55.28,
-      "endSec": 56.46
+      "endSec": 56.46,
+      "zh": "那这两个呢？"
     },
     {
       "id": "englishpod-dialogue-0139-022",
       "text": "They are husband and wife.",
       "startSec": 56.8,
-      "endSec": 58.1
+      "endSec": 58.1,
+      "zh": "他们是夫妻。"
     },
     {
       "id": "englishpod-dialogue-0139-023",
       "text": "That's right.",
       "startSec": 58.56,
-      "endSec": 59.42
+      "endSec": 59.42,
+      "zh": "没错。"
     },
     {
       "id": "englishpod-dialogue-0139-024",
       "text": "That's the queen and that's the king.",
       "startSec": 59.9,
-      "endSec": 61.72
+      "endSec": 61.72,
+      "zh": "那是后，那是王。"
     },
     {
       "id": "englishpod-dialogue-0139-025",
       "text": "If the other player captures your king, he will say, Checkmate, and the game is over.",
       "startSec": 61.98,
-      "endSec": 67.0
+      "endSec": 67.0,
+      "zh": "如果对方吃了你的王，他会说“将死”，游戏就结束了。"
     },
     {
       "id": "englishpod-dialogue-0139-026",
       "text": "Doesn't this sound fun?",
       "startSec": 67.52,
-      "endSec": 68.7
+      "endSec": 68.7,
+      "zh": "这听起来不好玩吗？"
     },
     {
       "id": "englishpod-dialogue-0139-027",
       "text": "Nah.",
       "startSec": 69.36,
-      "endSec": 69.82
+      "endSec": 69.82,
+      "zh": "不。"
     },
     {
       "id": "englishpod-dialogue-0139-028",
       "text": "This sounds boring.",
       "startSec": 70.28,
-      "endSec": 71.42
+      "endSec": 71.42,
+      "zh": "这听起来很无聊。"
     },
     {
       "id": "englishpod-dialogue-0139-029",
       "text": "I'm gonna go play killer zombies on my PlayStation.",
       "startSec": 72.06,
-      "endSec": 74.28
+      "endSec": 74.28,
+      "zh": "我要去玩我的PlayStation上的杀僵尸游戏。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "下棋",
+  "contentZh": "EnglishPod.com\n博比，过来。\n看看我这儿有什么。\n那是什么？\n一个棋盘。\n爸爸要教你下棋。\n太酷了！\n好，每个玩家有16个棋子。\n你用白棋，我用黑棋。\n现在在前面，你摆上兵。\n这些是最弱的棋子，只能向前走一格。\n当你要吃子时，它可以斜着走一格。\n那其他这些棋子呢？\n看到这个了吗？\n它看起来像一座塔。\n它叫车。\n戴着高帽子的那个叫象。\n看到这匹小马了吗？\n这叫马。\n它是非常重要的棋子，所以最好不要让你的对手吃掉它。\n那这两个呢？\n他们是夫妻。\n没错。\n那是后，那是王。\n如果对方吃了你的王，他会说“将死”，游戏就结束了。\n这听起来不好玩吗？\n不。\n这听起来很无聊。\n我要去玩我的PlayStation上的杀僵尸游戏。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "758a80d6942acd313f4e090d83a2bedc508b75b70a04090a8c853e1c61a4e313",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

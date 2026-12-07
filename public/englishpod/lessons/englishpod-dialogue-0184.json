@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0184-001",
       "text": "EnglishPod.com Now",
       "startSec": 1.46,
-      "endSec": 3.64
+      "endSec": 3.64,
+      "zh": "EnglishPod.com 现在"
     },
     {
       "id": "englishpod-dialogue-0184-002",
       "text": "that it's the new year, I've decided to turn over a new leaf.",
       "startSec": 7.38,
-      "endSec": 10.88
+      "endSec": 10.88,
+      "zh": "新的一年到了，我决定翻开新的一页。"
     },
     {
       "id": "englishpod-dialogue-0184-003",
       "text": "Yeah?",
       "startSec": 11.62,
-      "endSec": 12.1
+      "endSec": 12.1,
+      "zh": "是吗？"
     },
     {
       "id": "englishpod-dialogue-0184-004",
       "text": "You finally decided to wipe the slate clean?",
       "startSec": 12.3,
-      "endSec": 14.58
+      "endSec": 14.58,
+      "zh": "你终于决定把过去一笔勾销了？"
     },
     {
       "id": "englishpod-dialogue-0184-005",
       "text": "You got it.",
       "startSec": 15.24,
-      "endSec": 16.26
+      "endSec": 16.26,
+      "zh": "你说对了。"
     },
     {
       "id": "englishpod-dialogue-0184-006",
       "text": "I have a new job.",
       "startSec": 16.44,
-      "endSec": 17.54
+      "endSec": 17.54,
+      "zh": "我有了新工作。"
     },
     {
       "id": "englishpod-dialogue-0184-007",
       "text": "I'm living in a new city with new friends.",
       "startSec": 17.74,
-      "endSec": 19.62
+      "endSec": 19.62,
+      "zh": "我住在新城市，交了新朋友。"
     },
     {
       "id": "englishpod-dialogue-0184-008",
       "text": "This is my opportunity to make some small changes in the way I live my life.",
       "startSec": 20.0,
-      "endSec": 23.74
+      "endSec": 23.74,
+      "zh": "这是我改变生活方式的好机会。"
     },
     {
       "id": "englishpod-dialogue-0184-009",
       "text": "So what are you going to do?",
       "startSec": 24.12,
-      "endSec": 25.22
+      "endSec": 25.22,
+      "zh": "那你打算做什么？"
     },
     {
       "id": "englishpod-dialogue-0184-010",
       "text": "Take up an art class or something?",
       "startSec": 25.44,
-      "endSec": 26.98
+      "endSec": 26.98,
+      "zh": "报个艺术班什么的？"
     },
     {
       "id": "englishpod-dialogue-0184-011",
       "text": "Well, first of all, I've decided to stop smoking.",
       "startSec": 27.68,
-      "endSec": 30.42
+      "endSec": 30.42,
+      "zh": "首先，我决定戒烟。"
     },
     {
       "id": "englishpod-dialogue-0184-012",
       "text": "It's not that I'm pinching pennies or anything.",
       "startSec": 30.73,
-      "endSec": 32.71
+      "endSec": 32.71,
+      "zh": "倒不是因为我手头紧。"
     },
     {
       "id": "englishpod-dialogue-0184-013",
       "text": "It's just that I've been smoking since I was 16.",
       "startSec": 32.87,
-      "endSec": 35.23
+      "endSec": 35.23,
+      "zh": "只是我从16岁就开始抽烟了。"
     },
     {
       "id": "englishpod-dialogue-0184-014",
       "text": "And I think it's time to stop.",
       "startSec": 35.65,
-      "endSec": 36.79
+      "endSec": 36.79,
+      "zh": "我觉得是时候戒了。"
     },
     {
       "id": "englishpod-dialogue-0184-015",
       "text": "I'm with you on that one.",
       "startSec": 37.05,
-      "endSec": 38.37
+      "endSec": 38.37,
+      "zh": "这点我支持你。"
     },
     {
       "id": "englishpod-dialogue-0184-016",
       "text": "Anything else you're planning on doing?",
       "startSec": 38.77,
-      "endSec": 40.27
+      "endSec": 40.27,
+      "zh": "你还打算做什么？"
     },
     {
       "id": "englishpod-dialogue-0184-017",
       "text": "One last thing.",
       "startSec": 40.71,
-      "endSec": 41.61
+      "endSec": 41.61,
+      "zh": "还有最后一件事。"
     },
     {
       "id": "englishpod-dialogue-0184-018",
       "text": "I've decided to come out of the closet!",
       "startSec": 42.13,
-      "endSec": 43.71
+      "endSec": 43.71,
+      "zh": "我决定出柜了！"
     },
     {
       "id": "englishpod-dialogue-0184-019",
       "text": "It's about time!",
       "startSec": 43.95,
-      "endSec": 45.03
+      "endSec": 45.03,
+      "zh": "早该这样了！"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "新年新开始",
+  "contentZh": "EnglishPod.com 现在\n新的一年到了，我决定翻开新的一页。\n是吗？\n你终于决定把过去一笔勾销了？\n你说对了。\n我有了新工作。\n我住在新城市，交了新朋友。\n这是我改变生活方式的好机会。\n那你打算做什么？\n报个艺术班什么的？\n首先，我决定戒烟。\n倒不是因为我手头紧。\n只是我从16岁就开始抽烟了。\n我觉得是时候戒了。\n这点我支持你。\n你还打算做什么？\n还有最后一件事。\n我决定出柜了！\n早该这样了！",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "ade98651ddbb49c0742008b774bf66d35006f90a0b9e4285994f13695bcc18a2",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

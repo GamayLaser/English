@@ -14,160 +14,194 @@
       "id": "englishpod-dialogue-0289-001",
       "text": "EnglishPod.com.",
       "startSec": 1.5,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0289-002",
       "text": "Okay, so if we could dim the lights, Jonathan, we can kick off with the first TV advert.",
       "startSec": 6.32,
-      "endSec": 10.9
+      "endSec": 10.9,
+      "zh": "好的，乔纳森，如果我们能把灯光调暗，就可以开始播放第一支电视广告了。"
     },
     {
       "id": "englishpod-dialogue-0289-003",
       "text": "Please note that we're still in the early days with this advert, so it might seem a bit rough around the edges.",
       "startSec": 11.22,
-      "endSec": 15.92
+      "endSec": 15.92,
+      "zh": "请注意，这支广告还处于早期阶段，所以可能看起来有点粗糙。"
     },
     {
       "id": "englishpod-dialogue-0289-004",
       "text": "Okay, so I just need to click this and the advert should pop up on the screen.",
       "startSec": 16.34,
-      "endSec": 20.88
+      "endSec": 20.88,
+      "zh": "好的，我只需要点击这里，广告就会出现在屏幕上。"
     },
     {
       "id": "englishpod-dialogue-0289-005",
       "text": "Hmm, sorry about this.",
       "startSec": 22.24,
-      "endSec": 24.08
+      "endSec": 24.08,
+      "zh": "嗯，抱歉。"
     },
     {
       "id": "englishpod-dialogue-0289-006",
       "text": "Spare with me a second.",
       "startSec": 24.12,
-      "endSec": 25.38
+      "endSec": 25.38,
+      "zh": "请稍等我一下。"
     },
     {
       "id": "englishpod-dialogue-0289-007",
       "text": "There seems to be a problem with the projector.",
       "startSec": 25.86,
-      "endSec": 27.6
+      "endSec": 27.6,
+      "zh": "投影仪好像出了点问题。"
     },
     {
       "id": "englishpod-dialogue-0289-008",
       "text": "Let me see.",
       "startSec": 28.22,
-      "endSec": 29.12
+      "endSec": 29.12,
+      "zh": "让我看看。"
     },
     {
       "id": "englishpod-dialogue-0289-009",
       "text": "Jonathan, could you lend a hand a second?",
       "startSec": 29.52,
-      "endSec": 31.42
+      "endSec": 31.42,
+      "zh": "乔纳森，你能来帮一下忙吗？"
     },
     {
       "id": "englishpod-dialogue-0289-010",
       "text": "It looks like the projector is not recognizing the computer.",
       "startSec": 37.44,
-      "endSec": 40.48
+      "endSec": 40.48,
+      "zh": "看起来投影仪识别不到电脑。"
     },
     {
       "id": "englishpod-dialogue-0289-011",
       "text": "Let me check the connection a second.",
       "startSec": 40.88,
-      "endSec": 42.7
+      "endSec": 42.7,
+      "zh": "让我检查一下连接。"
     },
     {
       "id": "englishpod-dialogue-0289-012",
       "text": "Well, the connection seems okay and the computer is running normally.",
       "startSec": 43.6,
-      "endSec": 47.52
+      "endSec": 47.52,
+      "zh": "嗯，连接看起来没问题，电脑也运行正常。"
     },
     {
       "id": "englishpod-dialogue-0289-013",
       "text": "Hmm.",
       "startSec": 48.12,
-      "endSec": 48.54
+      "endSec": 48.54,
+      "zh": "嗯。"
     },
     {
       "id": "englishpod-dialogue-0289-014",
       "text": "Okay, sorry guys.",
       "startSec": 49.4,
-      "endSec": 50.72
+      "endSec": 50.72,
+      "zh": "好的，抱歉各位。"
     },
     {
       "id": "englishpod-dialogue-0289-015",
       "text": "Obviously a problem with the system.",
       "startSec": 50.8,
-      "endSec": 52.42
+      "endSec": 52.42,
+      "zh": "显然是系统出了问题。"
     },
     {
       "id": "englishpod-dialogue-0289-016",
       "text": "Let's just reboot and start over.",
       "startSec": 52.8,
-      "endSec": 54.66
+      "endSec": 54.66,
+      "zh": "我们重启一下，重新开始吧。"
     },
     {
       "id": "englishpod-dialogue-0289-017",
       "text": "Let's see if this resolves the issue.",
       "startSec": 54.76,
-      "endSec": 56.56
+      "endSec": 56.56,
+      "zh": "看看这样能不能解决问题。"
     },
     {
       "id": "englishpod-dialogue-0289-018",
       "text": "Right, let's try again.",
       "startSec": 59.66,
-      "endSec": 61.06
+      "endSec": 61.06,
+      "zh": "好，我们再试一次。"
     },
     {
       "id": "englishpod-dialogue-0289-019",
       "text": "No, still nothing, Michael.",
       "startSec": 61.5,
-      "endSec": 63.24
+      "endSec": 63.24,
+      "zh": "不行，迈克尔，还是没反应。"
     },
     {
       "id": "englishpod-dialogue-0289-020",
       "text": "There might be a technical issue with the projector.",
       "startSec": 63.62,
-      "endSec": 65.8
+      "endSec": 65.8,
+      "zh": "投影仪可能有技术故障。"
     },
     {
       "id": "englishpod-dialogue-0289-021",
       "text": "I think maybe the projector has overheated.",
       "startSec": 66.12,
-      "endSec": 68.28
+      "endSec": 68.28,
+      "zh": "我觉得可能是投影仪过热了。"
     },
     {
       "id": "englishpod-dialogue-0289-022",
       "text": "We might need to cool it down for 10 minutes and start again.",
       "startSec": 68.52,
-      "endSec": 71.5
+      "endSec": 71.5,
+      "zh": "我们可能需要让它冷却10分钟再重新开始。"
     },
     {
       "id": "englishpod-dialogue-0289-023",
       "text": "I'll call IT support to come over right now.",
       "startSec": 71.78,
-      "endSec": 73.66
+      "endSec": 73.66,
+      "zh": "我马上叫IT支持过来。"
     },
     {
       "id": "englishpod-dialogue-0289-024",
       "text": "Okay guys, unfortunately technical problems do crop up from time to time, don't they?",
       "startSec": 74.42,
-      "endSec": 79.4
+      "endSec": 79.4,
+      "zh": "好的各位，不幸的是技术问题确实会时不时出现，对吧？"
     },
     {
       "id": "englishpod-dialogue-0289-025",
       "text": "But it's not a huge problem.",
       "startSec": 79.84,
-      "endSec": 81.26
+      "endSec": 81.26,
+      "zh": "但这不是什么大问题。"
     },
     {
       "id": "englishpod-dialogue-0289-026",
       "text": "In the meantime, while the IT guys get to work on that, I can talk a little bit more about the advertising concept and what we are looking to achieve overall with this campaign.",
       "startSec": 81.36,
-      "endSec": 89.5
+      "endSec": 89.5,
+      "zh": "与此同时，趁IT人员处理这个问题，我可以多谈谈广告概念，以及我们希望通过这次活动整体实现什么目标。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "演示中的技术故障",
+  "contentZh": "EnglishPod.com。\n好的，乔纳森，如果我们能把灯光调暗，就可以开始播放第一支电视广告了。\n请注意，这支广告还处于早期阶段，所以可能看起来有点粗糙。\n好的，我只需要点击这里，广告就会出现在屏幕上。\n嗯，抱歉。\n请稍等我一下。\n投影仪好像出了点问题。\n让我看看。\n乔纳森，你能来帮一下忙吗？\n看起来投影仪识别不到电脑。\n让我检查一下连接。\n嗯，连接看起来没问题，电脑也运行正常。\n嗯。\n好的，抱歉各位。\n显然是系统出了问题。\n我们重启一下，重新开始吧。\n看看这样能不能解决问题。\n好，我们再试一次。\n不行，迈克尔，还是没反应。\n投影仪可能有技术故障。\n我觉得可能是投影仪过热了。\n我们可能需要让它冷却10分钟再重新开始。\n我马上叫IT支持过来。\n好的各位，不幸的是技术问题确实会时不时出现，对吧？\n但这不是什么大问题。\n与此同时，趁IT人员处理这个问题，我可以多谈谈广告概念，以及我们希望通过这次活动整体实现什么目标。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "eefcb673714baa2c4a4260d7160799fb29a7460a6111b860ef45acfec86bfcab",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

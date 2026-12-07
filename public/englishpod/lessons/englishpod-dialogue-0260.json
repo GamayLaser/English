@@ -14,148 +14,180 @@
       "id": "englishpod-dialogue-0260-001",
       "text": "EnglishPod.com.",
       "startSec": 1.5,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0260-002",
       "text": "Hey, Nick.",
       "startSec": 8.65,
-      "endSec": 9.51
+      "endSec": 9.51,
+      "zh": "嘿，尼克。"
     },
     {
       "id": "englishpod-dialogue-0260-003",
       "text": "What are you up to?",
       "startSec": 10.78,
-      "endSec": 11.74
+      "endSec": 11.74,
+      "zh": "你在忙什么？"
     },
     {
       "id": "englishpod-dialogue-0260-004",
       "text": "Not much.",
       "startSec": 12.04,
-      "endSec": 12.7
+      "endSec": 12.7,
+      "zh": "没什么。"
     },
     {
       "id": "englishpod-dialogue-0260-005",
       "text": "Just heading over to the shooting range.",
       "startSec": 12.8,
-      "endSec": 14.35
+      "endSec": 14.35,
+      "zh": "正要去射击场。"
     },
     {
       "id": "englishpod-dialogue-0260-006",
       "text": "You want to come?",
       "startSec": 14.35,
-      "endSec": 15.0
+      "endSec": 15.0,
+      "zh": "你想来吗？"
     },
     {
       "id": "englishpod-dialogue-0260-007",
       "text": "Seriously?",
       "startSec": 15.6,
-      "endSec": 16.2
+      "endSec": 16.2,
+      "zh": "真的吗？"
     },
     {
       "id": "englishpod-dialogue-0260-008",
       "text": "You mean to fire a real weapon?",
       "startSec": 16.9,
-      "endSec": 19.2
+      "endSec": 19.2,
+      "zh": "你是说用真枪射击？"
     },
     {
       "id": "englishpod-dialogue-0260-009",
       "text": "I don't know, man.",
       "startSec": 19.72,
-      "endSec": 20.68
+      "endSec": 20.68,
+      "zh": "我不知道，兄弟。"
     },
     {
       "id": "englishpod-dialogue-0260-010",
       "text": "Yeah, it will be fun.",
       "startSec": 21.0,
-      "endSec": 22.16
+      "endSec": 22.16,
+      "zh": "是啊，会很好玩的。"
     },
     {
       "id": "englishpod-dialogue-0260-011",
       "text": "I have a 9mm pistol that's really easy to shoot.",
       "startSec": 22.32,
-      "endSec": 25.1
+      "endSec": 25.1,
+      "zh": "我有一把9毫米手枪，很容易上手。"
     },
     {
       "id": "englishpod-dialogue-0260-012",
       "text": "I also have a revolver that's really fun, too.",
       "startSec": 25.44,
-      "endSec": 27.66
+      "endSec": 27.66,
+      "zh": "我还有一把左轮手枪，也特别好玩。"
     },
     {
       "id": "englishpod-dialogue-0260-013",
       "text": "They have big targets at the range that we could use to practice and improve your aim.",
       "startSec": 28.0,
-      "endSec": 31.46
+      "endSec": 31.46,
+      "zh": "射击场里有大靶子，我们可以用来练习，提高你的准头。"
     },
     {
       "id": "englishpod-dialogue-0260-014",
       "text": "Yeah, that would be cool.",
       "startSec": 32.02,
-      "endSec": 33.64
+      "endSec": 33.64,
+      "zh": "好啊，那挺酷的。"
     },
     {
       "id": "englishpod-dialogue-0260-015",
       "text": "Maybe I can also have a try at other weapons like a machine gun, or a shotgun, maybe even a rocket launcher, or an anti-tank missile,",
       "startSec": 33.88,
-      "endSec": 41.84
+      "endSec": 41.84,
+      "zh": "也许我还能试试其他武器，比如机关枪、霰弹枪，甚至火箭筒或反坦克导弹，"
     },
     {
       "id": "englishpod-dialogue-0260-016",
       "text": "or what about a flamethrower?",
       "startSec": 42.36,
-      "endSec": 44.38
+      "endSec": 44.38,
+      "zh": "或者火焰喷射器怎么样？"
     },
     {
       "id": "englishpod-dialogue-0260-017",
       "text": "Whoa, take it easy there, Rambo.",
       "startSec": 44.7,
-      "endSec": 46.92
+      "endSec": 46.92,
+      "zh": "哇，冷静点，兰博。"
     },
     {
       "id": "englishpod-dialogue-0260-018",
       "text": "Don't get carried away.",
       "startSec": 47.18,
-      "endSec": 48.2
+      "endSec": 48.2,
+      "zh": "别太兴奋了。"
     },
     {
       "id": "englishpod-dialogue-0260-019",
       "text": "These weapons are not toys, and you must first learn how to handle them properly.",
       "startSec": 48.48,
-      "endSec": 52.0
+      "endSec": 52.0,
+      "zh": "这些武器不是玩具，你必须先学会如何正确使用它们。"
     },
     {
       "id": "englishpod-dialogue-0260-020",
       "text": "There are basic rules that you must abide by in order to be safe.",
       "startSec": 52.58,
-      "endSec": 55.54
+      "endSec": 55.54,
+      "zh": "为了安全，你必须遵守一些基本规则。"
     },
     {
       "id": "englishpod-dialogue-0260-021",
       "text": "For example, never handle a weapon that you haven't inspected yourself.",
       "startSec": 56.22,
-      "endSec": 59.46
+      "endSec": 59.46,
+      "zh": "比如，永远不要碰自己没有检查过的武器。"
     },
     {
       "id": "englishpod-dialogue-0260-022",
       "text": "Always make sure there isn't anything in the chamber and never put your finger to the trigger unless you are ready to shoot Wow, I didn't know it always looks so cool and easy in the movies The reality is different, you know running and",
       "startSec": 59.67,
-      "endSec": 72.65
+      "endSec": 72.65,
+      "zh": "一定要确保枪膛里没有子弹，而且除非准备射击，否则手指绝不能放在扳机上。哇，我不知道，电影里看起来总是那么酷、那么容易。现实可不一样，你知道吗，奔跑中射击比电影里难多了。"
     },
     {
       "id": "englishpod-dialogue-0260-023",
       "text": "firing a weapon is a lot harder than in the movies So are you ready?",
       "startSec": 72.65,
-      "endSec": 76.33
+      "endSec": 76.33,
+      "zh": "那你准备好了吗？"
     },
     {
       "id": "englishpod-dialogue-0260-024",
       "text": "Let's do it",
       "startSec": 76.41,
-      "endSec": 77.31
+      "endSec": 77.31,
+      "zh": "我们开始吧。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "周末去射击场",
+  "contentZh": "EnglishPod.com。\n嘿，尼克。\n你在忙什么？\n没什么。\n正要去射击场。\n你想来吗？\n真的吗？\n你是说用真枪射击？\n我不知道，兄弟。\n是啊，会很好玩的。\n我有一把9毫米手枪，很容易上手。\n我还有一把左轮手枪，也特别好玩。\n射击场里有大靶子，我们可以用来练习，提高你的准头。\n好啊，那挺酷的。\n也许我还能试试其他武器，比如机关枪、霰弹枪，甚至火箭筒或反坦克导弹，\n或者火焰喷射器怎么样？\n哇，冷静点，兰博。\n别太兴奋了。\n这些武器不是玩具，你必须先学会如何正确使用它们。\n为了安全，你必须遵守一些基本规则。\n比如，永远不要碰自己没有检查过的武器。\n一定要确保枪膛里没有子弹，而且除非准备射击，否则手指绝不能放在扳机上。哇，我不知道，电影里看起来总是那么酷、那么容易。现实可不一样，你知道吗，奔跑中射击比电影里难多了。\n那你准备好了吗？\n我们开始吧。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "a2444c8c419e85fa9b7406b437bc88167cecea097c77ced12528ce113de649f1",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

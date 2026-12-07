@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0200-001",
       "text": "EnglishPod.com I'm",
       "startSec": 1.44,
-      "endSec": 3.52
+      "endSec": 3.52,
+      "zh": "EnglishPod.com 我"
     },
     {
       "id": "englishpod-dialogue-0200-002",
       "text": "hungry.",
       "startSec": 5.95,
-      "endSec": 6.47
+      "endSec": 6.47,
+      "zh": "饿了。"
     },
     {
       "id": "englishpod-dialogue-0200-003",
       "text": "Let's go grab a bite to eat.",
       "startSec": 6.61,
-      "endSec": 7.79
+      "endSec": 7.79,
+      "zh": "我们去吃点东西吧。"
     },
     {
       "id": "englishpod-dialogue-0200-004",
       "text": "Sure.",
       "startSec": 8.05,
-      "endSec": 8.53
+      "endSec": 8.53,
+      "zh": "好啊。"
     },
     {
       "id": "englishpod-dialogue-0200-005",
       "text": "How about we go home and prepare a couple of sandwiches?",
       "startSec": 8.67,
-      "endSec": 10.65
+      "endSec": 10.65,
+      "zh": "要不我们回家做几个三明治？"
     },
     {
       "id": "englishpod-dialogue-0200-006",
       "text": "Nah, let's get a burger and fries.",
       "startSec": 11.09,
-      "endSec": 12.73
+      "endSec": 12.73,
+      "zh": "不，我们去吃汉堡和薯条吧。"
     },
     {
       "id": "englishpod-dialogue-0200-007",
       "text": "What you ever do is have unhealthy fast food.",
       "startSec": 13.15,
-      "endSec": 15.53
+      "endSec": 15.53,
+      "zh": "你总是吃不健康的快餐。"
     },
     {
       "id": "englishpod-dialogue-0200-008",
       "text": "Pizza, fries, burgers and hot dogs.",
       "startSec": 15.79,
-      "endSec": 17.85
+      "endSec": 17.85,
+      "zh": "披萨、薯条、汉堡和热狗。"
     },
     {
       "id": "englishpod-dialogue-0200-009",
       "text": "You have to start eating better.",
       "startSec": 18.05,
-      "endSec": 19.61
+      "endSec": 19.61,
+      "zh": "你得开始吃得更健康了。"
     },
     {
       "id": "englishpod-dialogue-0200-010",
       "text": "What are you talking about?",
       "startSec": 19.77,
-      "endSec": 20.97
+      "endSec": 20.97,
+      "zh": "你在说什么呢？"
     },
     {
       "id": "englishpod-dialogue-0200-011",
       "text": "I have salad sometimes.",
       "startSec": 21.03,
-      "endSec": 22.15
+      "endSec": 22.15,
+      "zh": "我有时候也吃沙拉。"
     },
     {
       "id": "englishpod-dialogue-0200-012",
       "text": "Yeah, right.",
       "startSec": 22.49,
-      "endSec": 23.27
+      "endSec": 23.27,
+      "zh": "得了吧。"
     },
     {
       "id": "englishpod-dialogue-0200-013",
       "text": "I'm serious.",
       "startSec": 23.53,
-      "endSec": 24.37
+      "endSec": 24.37,
+      "zh": "我是认真的。"
     },
     {
       "id": "englishpod-dialogue-0200-014",
       "text": "You should also cut down on your sugar intake as well.",
       "startSec": 24.51,
-      "endSec": 26.89
+      "endSec": 26.89,
+      "zh": "你还应该减少糖的摄入量。"
     },
     {
       "id": "englishpod-dialogue-0200-015",
       "text": "You drink carbonated drinks that are high in fructose syrup.",
       "startSec": 27.11,
-      "endSec": 29.95
+      "endSec": 29.95,
+      "zh": "你喝的那些碳酸饮料含有大量果葡糖浆。"
     },
     {
       "id": "englishpod-dialogue-0200-016",
       "text": "It's really not healthy.",
       "startSec": 30.03,
-      "endSec": 31.23
+      "endSec": 31.23,
+      "zh": "真的很不健康。"
     },
     {
       "id": "englishpod-dialogue-0200-017",
       "text": "Fine, I'll start drinking water and having home cooked meals that are low in fat.",
       "startSec": 31.69,
-      "endSec": 35.33
+      "endSec": 35.33,
+      "zh": "好吧，我开始喝水，吃低脂肪的家常菜。"
     },
     {
       "id": "englishpod-dialogue-0200-018",
       "text": "Are you happy now?",
       "startSec": 35.35,
-      "endSec": 36.19
+      "endSec": 36.19,
+      "zh": "现在你满意了吧？"
     },
     {
       "id": "englishpod-dialogue-0200-019",
       "text": "It's a start, but I'll be happy when I see you stick to your promise.",
       "startSec": 36.31,
-      "endSec": 39.37
+      "endSec": 39.37,
+      "zh": "这是个开始，但我要看到你信守承诺才会满意。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "健康饮食的争论",
+  "contentZh": "EnglishPod.com 我\n饿了。\n我们去吃点东西吧。\n好啊。\n要不我们回家做几个三明治？\n不，我们去吃汉堡和薯条吧。\n你总是吃不健康的快餐。\n披萨、薯条、汉堡和热狗。\n你得开始吃得更健康了。\n你在说什么呢？\n我有时候也吃沙拉。\n得了吧。\n我是认真的。\n你还应该减少糖的摄入量。\n你喝的那些碳酸饮料含有大量果葡糖浆。\n真的很不健康。\n好吧，我开始喝水，吃低脂肪的家常菜。\n现在你满意了吧？\n这是个开始，但我要看到你信守承诺才会满意。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "626968333fdd2d5c16d0e6901770bbb7e8751a5a59d3d1fd75d797374fc9ca13",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

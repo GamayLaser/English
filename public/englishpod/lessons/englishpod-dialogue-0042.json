@@ -14,94 +14,117 @@
       "id": "englishpod-dialogue-0042-001",
       "text": "So,",
       "startSec": 2.28,
-      "endSec": 2.64
+      "endSec": 2.64,
+      "zh": "那么，"
     },
     {
       "id": "englishpod-dialogue-0042-002",
       "text": "Casey,",
       "startSec": 7.8,
-      "endSec": 8.78
+      "endSec": 8.78,
+      "zh": "凯西，"
     },
     {
       "id": "englishpod-dialogue-0042-003",
       "text": "how are things going with the photos for the press kit?",
       "startSec": 9.2,
-      "endSec": 12.9
+      "endSec": 12.9,
+      "zh": "新闻资料包的照片进展如何？"
     },
     {
       "id": "englishpod-dialogue-0042-004",
       "text": "Yeah, I've been meaning to talk to you about that.",
       "startSec": 13.5,
-      "endSec": 16.86
+      "endSec": 16.86,
+      "zh": "是的，我一直想跟你谈谈这件事。"
     },
     {
       "id": "englishpod-dialogue-0042-005",
       "text": "I might need to ask for an extension on that deadline.",
       "startSec": 17.46,
-      "endSec": 20.6
+      "endSec": 20.6,
+      "zh": "我可能需要申请延期这个截止日期。"
     },
     {
       "id": "englishpod-dialogue-0042-006",
       "text": "You've had over a month to get this finalized.",
       "startSec": 21.2,
-      "endSec": 24.16
+      "endSec": 24.16,
+      "zh": "你已经有一个多月的时间来完成这件事了。"
     },
     {
       "id": "englishpod-dialogue-0042-007",
       "text": "Why are things delayed?",
       "startSec": 24.48,
-      "endSec": 26.28
+      "endSec": 26.28,
+      "zh": "为什么事情延误了？"
     },
     {
       "id": "englishpod-dialogue-0042-008",
       "text": "Well, the thing is, we ran into a lot of problems.",
       "startSec": 26.84,
-      "endSec": 31.42
+      "endSec": 31.42,
+      "zh": "嗯，问题是，我们遇到了很多问题。"
     },
     {
       "id": "englishpod-dialogue-0042-009",
       "text": "I'm not looking for excuses here.",
       "startSec": 31.7,
-      "endSec": 33.385
+      "endSec": 33.385,
+      "zh": "我在这里不想听借口。"
     },
     {
       "id": "englishpod-dialogue-0042-010",
       "text": "I just want to get this finished on time.",
       "startSec": 33.385,
-      "endSec": 36.09
+      "endSec": 36.09,
+      "zh": "我只想按时完成这件事。"
     },
     {
       "id": "englishpod-dialogue-0042-011",
       "text": "I know, and I apologize for the delay, but some things were just beyond my control.",
       "startSec": 36.6,
-      "endSec": 41.9
+      "endSec": 41.9,
+      "zh": "我知道，我为延误道歉，但有些事情真的超出了我的控制。"
     },
     {
       "id": "englishpod-dialogue-0042-012",
       "text": "I had trouble booking the photographer, and then Michael was sick for three weeks, so I couldn't include him in the photos.",
       "startSec": 42.36,
-      "endSec": 48.88
+      "endSec": 48.88,
+      "zh": "我预订摄影师遇到了麻烦，然后迈克尔病了三周，所以我没法把他拍进照片里。"
     },
     {
       "id": "englishpod-dialogue-0042-013",
       "text": "And the design team lost all the files, so I had to redo the pictures.",
       "startSec": 49.62,
-      "endSec": 54.42
+      "endSec": 54.42,
+      "zh": "而且设计团队丢失了所有文件，所以我不得不重做图片。"
     },
     {
       "id": "englishpod-dialogue-0042-014",
       "text": "I'm not going to put this off any longer, Casey.",
       "startSec": 54.84,
-      "endSec": 57.42
+      "endSec": 57.42,
+      "zh": "凯西，我不会再拖延这件事了。"
     },
     {
       "id": "englishpod-dialogue-0042-015",
       "text": "I want those photos ASAP.",
       "startSec": 57.72,
-      "endSec": 60.02
+      "endSec": 60.02,
+      "zh": "我要那些照片 ASAP（尽快）。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "我需要更多时间",
+  "contentZh": "那么，\n凯西，\n新闻资料包的照片进展如何？\n是的，我一直想跟你谈谈这件事。\n我可能需要申请延期这个截止日期。\n你已经有一个多月的时间来完成这件事了。\n为什么事情延误了？\n嗯，问题是，我们遇到了很多问题。\n我在这里不想听借口。\n我只想按时完成这件事。\n我知道，我为延误道歉，但有些事情真的超出了我的控制。\n我预订摄影师遇到了麻烦，然后迈克尔病了三周，所以我没法把他拍进照片里。\n而且设计团队丢失了所有文件，所以我不得不重做图片。\n凯西，我不会再拖延这件事了。\n我要那些照片 ASAP（尽快）。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "3d3f922f9a4e1de65d0ef38100ece125ec7584ca91fbf8e72bf66d3505b2fa95",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

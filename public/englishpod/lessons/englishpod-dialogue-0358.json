@@ -14,82 +14,103 @@
       "id": "englishpod-dialogue-0358-001",
       "text": "EnglishPod.com.",
       "startSec": 1.62,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0358-002",
       "text": "Why didn't you text me last night?",
       "startSec": 5.84,
-      "endSec": 7.4
+      "endSec": 7.4,
+      "zh": "你昨晚为什么不给我发短信？"
     },
     {
       "id": "englishpod-dialogue-0358-003",
       "text": "What?",
       "startSec": 7.7,
-      "endSec": 8.1
+      "endSec": 8.1,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0358-004",
       "text": "I sent you three or four messages.",
       "startSec": 8.32,
-      "endSec": 9.78
+      "endSec": 9.78,
+      "zh": "我给你发了三四条消息。"
     },
     {
       "id": "englishpod-dialogue-0358-005",
       "text": "I didn't get any of them.",
       "startSec": 10.24,
-      "endSec": 11.39
+      "endSec": 11.39,
+      "zh": "我一条都没收到。"
     },
     {
       "id": "englishpod-dialogue-0358-006",
       "text": "I was waiting for you to text me the address of where the party was and I never got your message.",
       "startSec": 11.39,
-      "endSec": 14.8
+      "endSec": 14.8,
+      "zh": "我一直在等你发短信告诉我聚会的地址，但我一直没收到你的消息。"
     },
     {
       "id": "englishpod-dialogue-0358-007",
       "text": "Why didn't you just call?",
       "startSec": 15.06,
-      "endSec": 16.3
+      "endSec": 16.3,
+      "zh": "你为什么不直接打电话？"
     },
     {
       "id": "englishpod-dialogue-0358-008",
       "text": "I hate sending SMS messages.",
       "startSec": 16.38,
-      "endSec": 18.32
+      "endSec": 18.32,
+      "zh": "我讨厌发短信。"
     },
     {
       "id": "englishpod-dialogue-0358-009",
       "text": "Well, because I didn't have any credit on my phone.",
       "startSec": 18.56,
-      "endSec": 20.73
+      "endSec": 20.73,
+      "zh": "嗯，因为我手机里没有话费了。"
     },
     {
       "id": "englishpod-dialogue-0358-010",
       "text": "I used it all up this month.",
       "startSec": 20.73,
-      "endSec": 21.78
+      "endSec": 21.78,
+      "zh": "这个月我都用光了。"
     },
     {
       "id": "englishpod-dialogue-0358-011",
       "text": "I thought you had an unlimited SMS plan.",
       "startSec": 22.16,
-      "endSec": 24.54
+      "endSec": 24.54,
+      "zh": "我以为你有无限短信套餐。"
     },
     {
       "id": "englishpod-dialogue-0358-012",
       "text": "I do, but if I don't have any credit in my phone, it won't let me call or send messages.",
       "startSec": 24.72,
-      "endSec": 28.34
+      "endSec": 28.34,
+      "zh": "我有，但如果手机里没有话费，就不能打电话或发短信。"
     },
     {
       "id": "englishpod-dialogue-0358-013",
       "text": "No wonder you didn't get my texts.",
       "startSec": 28.5,
-      "endSec": 30.24
+      "endSec": 30.24,
+      "zh": "难怪你没收到我的短信。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "发短信",
+  "contentZh": "EnglishPod.com。\n你昨晚为什么不给我发短信？\n什么？\n我给你发了三四条消息。\n我一条都没收到。\n我一直在等你发短信告诉我聚会的地址，但我一直没收到你的消息。\n你为什么不直接打电话？\n我讨厌发短信。\n嗯，因为我手机里没有话费了。\n这个月我都用光了。\n我以为你有无限短信套餐。\n我有，但如果手机里没有话费，就不能打电话或发短信。\n难怪你没收到我的短信。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "0ba4c158039edbf0db23b02467159c733816cf45abe895a1f76aa2e1e0490b7c",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

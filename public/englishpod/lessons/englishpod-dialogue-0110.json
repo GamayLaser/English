@@ -14,136 +14,166 @@
       "id": "englishpod-dialogue-0110-001",
       "text": "EnglishPod.com",
       "startSec": 1.3,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0110-002",
       "text": "Excuse me.",
       "startSec": 8.39,
-      "endSec": 10.07
+      "endSec": 10.07,
+      "zh": "打扰一下。"
     },
     {
       "id": "englishpod-dialogue-0110-003",
       "text": "Is this where I register?",
       "startSec": 10.19,
-      "endSec": 11.17
+      "endSec": 11.17,
+      "zh": "我是在这里注册吗？"
     },
     {
       "id": "englishpod-dialogue-0110-004",
       "text": "I'd like to sign up for my courses for next semester.",
       "startSec": 11.35,
-      "endSec": 13.67
+      "endSec": 13.67,
+      "zh": "我想注册下学期的课程。"
     },
     {
       "id": "englishpod-dialogue-0110-005",
       "text": "Yes, of course.",
       "startSec": 14.17,
-      "endSec": 15.15
+      "endSec": 15.15,
+      "zh": "是的，当然可以。"
     },
     {
       "id": "englishpod-dialogue-0110-006",
       "text": "I need your student ID, please.",
       "startSec": 15.37,
-      "endSec": 17.33
+      "endSec": 17.33,
+      "zh": "请给我你的学生证。"
     },
     {
       "id": "englishpod-dialogue-0110-007",
       "text": "Here you are.",
       "startSec": 17.85,
-      "endSec": 18.51
+      "endSec": 18.51,
+      "zh": "给你。"
     },
     {
       "id": "englishpod-dialogue-0110-008",
       "text": "Okay, Susan.",
       "startSec": 18.99,
-      "endSec": 20.39
+      "endSec": 20.39,
+      "zh": "好的，苏珊。"
     },
     {
       "id": "englishpod-dialogue-0110-009",
       "text": "It says here that you are a business major and that you're in your second year.",
       "startSec": 21.43,
-      "endSec": 25.29
+      "endSec": 25.29,
+      "zh": "这里显示你是商科专业，现在是二年级。"
     },
     {
       "id": "englishpod-dialogue-0110-010",
       "text": "Is this information correct?",
       "startSec": 25.35,
-      "endSec": 26.63
+      "endSec": 26.63,
+      "zh": "这个信息对吗？"
     },
     {
       "id": "englishpod-dialogue-0110-011",
       "text": "Yes, I do want to take some additional credits this year to get a minor in psychology.",
       "startSec": 27.01,
-      "endSec": 31.67
+      "endSec": 31.67,
+      "zh": "是的，我今年想多修一些学分，辅修心理学。"
     },
     {
       "id": "englishpod-dialogue-0110-012",
       "text": "Sure, that's not a problem.",
       "startSec": 32.05,
-      "endSec": 33.31
+      "endSec": 33.31,
+      "zh": "当然，没问题。"
     },
     {
       "id": "englishpod-dialogue-0110-013",
       "text": "Do you have a list of courses that you want to take this semester?",
       "startSec": 33.59,
-      "endSec": 36.03
+      "endSec": 36.03,
+      "zh": "你有这学期想选的课程清单吗？"
     },
     {
       "id": "englishpod-dialogue-0110-014",
       "text": "Yeah, here's my list.",
       "startSec": 36.65,
-      "endSec": 38.03
+      "endSec": 38.03,
+      "zh": "有，这是我的清单。"
     },
     {
       "id": "englishpod-dialogue-0110-015",
       "text": "I'm not sure if the class schedule will allow me to take all of them, though.",
       "startSec": 38.75,
-      "endSec": 41.91
+      "endSec": 41.91,
+      "zh": "不过我不确定课程表能不能让我全选上。"
     },
     {
       "id": "englishpod-dialogue-0110-016",
       "text": "Yeah, that's perfect.",
       "startSec": 42.19,
-      "endSec": 43.13
+      "endSec": 43.13,
+      "zh": "好的，这样很好。"
     },
     {
       "id": "englishpod-dialogue-0110-017",
       "text": "What about the subjects for your minor?",
       "startSec": 43.43,
-      "endSec": 45.21
+      "endSec": 45.21,
+      "zh": "你辅修的科目呢？"
     },
     {
       "id": "englishpod-dialogue-0110-018",
       "text": "Oh yeah, I almost forgot.",
       "startSec": 45.51,
-      "endSec": 47.13
+      "endSec": 47.13,
+      "zh": "哦对，我差点忘了。"
     },
     {
       "id": "englishpod-dialogue-0110-019",
       "text": "I need to take fundamental linguistics, consumer psychology, and neuroanatomy.",
       "startSec": 47.67,
-      "endSec": 52.59
+      "endSec": 52.59,
+      "zh": "我需要修基础语言学、消费者心理学和神经解剖学。"
     },
     {
       "id": "englishpod-dialogue-0110-020",
       "text": "Wow, you're going to be busy this semester.",
       "startSec": 52.83,
-      "endSec": 54.65
+      "endSec": 54.65,
+      "zh": "哇，你这学期会很忙。"
     },
     {
       "id": "englishpod-dialogue-0110-021",
       "text": "Okay, here you go.",
       "startSec": 58.8,
-      "endSec": 59.72
+      "endSec": 59.72,
+      "zh": "好的，给你。"
     },
     {
       "id": "englishpod-dialogue-0110-022",
       "text": "You're registered now, you have to make your first tuition payment before classes start.",
       "startSec": 59.98,
-      "endSec": 63.98
+      "endSec": 63.98,
+      "zh": "你现在已经注册好了，必须在开课前支付第一笔学费。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "大学注册",
+  "contentZh": "EnglishPod.com\n打扰一下。\n我是在这里注册吗？\n我想注册下学期的课程。\n是的，当然可以。\n请给我你的学生证。\n给你。\n好的，苏珊。\n这里显示你是商科专业，现在是二年级。\n这个信息对吗？\n是的，我今年想多修一些学分，辅修心理学。\n当然，没问题。\n你有这学期想选的课程清单吗？\n有，这是我的清单。\n不过我不确定课程表能不能让我全选上。\n好的，这样很好。\n你辅修的科目呢？\n哦对，我差点忘了。\n我需要修基础语言学、消费者心理学和神经解剖学。\n哇，你这学期会很忙。\n好的，给你。\n你现在已经注册好了，必须在开课前支付第一笔学费。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "9c5abff64c99f60418b5762158194c8ce17229b3e6c792be2401c834ef0064c0",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

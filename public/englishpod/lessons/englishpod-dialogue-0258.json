@@ -14,118 +14,145 @@
       "id": "englishpod-dialogue-0258-001",
       "text": "EnglishPod.com.",
       "startSec": 0.7,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "EnglishPod.com。"
     },
     {
       "id": "englishpod-dialogue-0258-002",
       "text": "Do you know what time it is?",
       "startSec": 12.13,
-      "endSec": 14.15
+      "endSec": 14.15,
+      "zh": "你知道现在几点了吗？"
     },
     {
       "id": "englishpod-dialogue-0258-003",
       "text": "Um, ten.",
       "startSec": 14.84,
-      "endSec": 16.14
+      "endSec": 16.14,
+      "zh": "呃，十点。"
     },
     {
       "id": "englishpod-dialogue-0258-004",
       "text": "Get in this door young man.",
       "startSec": 16.5,
-      "endSec": 18.06
+      "endSec": 18.06,
+      "zh": "给我进这个门，年轻人。"
     },
     {
       "id": "englishpod-dialogue-0258-005",
       "text": "It's midnight.",
       "startSec": 18.24,
-      "endSec": 19.02
+      "endSec": 19.02,
+      "zh": "现在都半夜了。"
     },
     {
       "id": "englishpod-dialogue-0258-006",
       "text": "You are two hours past curfew.",
       "startSec": 19.42,
-      "endSec": 21.44
+      "endSec": 21.44,
+      "zh": "你比宵禁时间晚了两个小时。"
     },
     {
       "id": "englishpod-dialogue-0258-007",
       "text": "I know, but it wasn't my fault.",
       "startSec": 21.64,
-      "endSec": 23.42
+      "endSec": 23.42,
+      "zh": "我知道，但这不能怪我。"
     },
     {
       "id": "englishpod-dialogue-0258-008",
       "text": "I told Jennifer she had to drop me off before ten, but she wouldn't leave the party.",
       "startSec": 23.56,
-      "endSec": 27.48
+      "endSec": 27.48,
+      "zh": "我跟詹妮弗说了她得在十点前送我回来，可她就是不肯离开派对。"
     },
     {
       "id": "englishpod-dialogue-0258-009",
       "text": "I don't care.",
       "startSec": 27.64,
-      "endSec": 28.54
+      "endSec": 28.54,
+      "zh": "我不管。"
     },
     {
       "id": "englishpod-dialogue-0258-010",
       "text": "You are grounded for life, mister.",
       "startSec": 28.9,
-      "endSec": 30.92
+      "endSec": 30.92,
+      "zh": "你这辈子都别想出门了，小子。"
     },
     {
       "id": "englishpod-dialogue-0258-011",
       "text": "Mom, that is so unfair.",
       "startSec": 31.38,
-      "endSec": 33.28
+      "endSec": 33.28,
+      "zh": "妈，这也太不公平了。"
     },
     {
       "id": "englishpod-dialogue-0258-012",
       "text": "You know the rules and you broke them.",
       "startSec": 33.82,
-      "endSec": 36.22
+      "endSec": 36.22,
+      "zh": "规矩你是知道的，可你违反了。"
     },
     {
       "id": "englishpod-dialogue-0258-013",
       "text": "No allowance and no TV for a week.",
       "startSec": 36.62,
-      "endSec": 39.0
+      "endSec": 39.0,
+      "zh": "一个星期没有零花钱，也不准看电视。"
     },
     {
       "id": "englishpod-dialogue-0258-014",
       "text": "I usually never ground you, but this time I have to put my foot down.",
       "startSec": 39.28,
-      "endSec": 43.68
+      "endSec": 43.68,
+      "zh": "我一般从不罚你禁足，但这次我必须坚持到底。"
     },
     {
       "id": "englishpod-dialogue-0258-015",
       "text": "What?",
       "startSec": 43.86,
-      "endSec": 44.44
+      "endSec": 44.44,
+      "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0258-016",
       "text": "For being a couple of hours late?",
       "startSec": 44.8,
-      "endSec": 46.64
+      "endSec": 46.64,
+      "zh": "就因为晚回来几个小时？"
     },
     {
       "id": "englishpod-dialogue-0258-017",
       "text": "You have to be kidding.",
       "startSec": 47.04,
-      "endSec": 48.36
+      "endSec": 48.36,
+      "zh": "你肯定是在开玩笑。"
     },
     {
       "id": "englishpod-dialogue-0258-018",
       "text": "I don't want to hear it.",
       "startSec": 48.76,
-      "endSec": 49.92
+      "endSec": 49.92,
+      "zh": "我不想听。"
     },
     {
       "id": "englishpod-dialogue-0258-019",
       "text": "Now go to your room.",
       "startSec": 50.1,
-      "endSec": 51.12
+      "endSec": 51.12,
+      "zh": "现在回你房间去。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "你被禁足了！",
+  "contentZh": "EnglishPod.com。\n你知道现在几点了吗？\n呃，十点。\n给我进这个门，年轻人。\n现在都半夜了。\n你比宵禁时间晚了两个小时。\n我知道，但这不能怪我。\n我跟詹妮弗说了她得在十点前送我回来，可她就是不肯离开派对。\n我不管。\n你这辈子都别想出门了，小子。\n妈，这也太不公平了。\n规矩你是知道的，可你违反了。\n一个星期没有零花钱，也不准看电视。\n我一般从不罚你禁足，但这次我必须坚持到底。\n什么？\n就因为晚回来几个小时？\n你肯定是在开玩笑。\n我不想听。\n现在回你房间去。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "9b909e3ca3c47b560c9b60e2ef2f53f7f94688ccb011dd2e566f2650288919ab",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

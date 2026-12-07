@@ -14,100 +14,124 @@
       "id": "englishpod-dialogue-0365-001",
       "text": "EnglishPod.com",
       "startSec": 1.56,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0365-002",
       "text": "Kevin, what is this mess?",
       "startSec": 6.94,
-      "endSec": 8.56
+      "endSec": 8.56,
+      "zh": "凯文，这里怎么这么乱？"
     },
     {
       "id": "englishpod-dialogue-0365-003",
       "text": "It looks like a pigsty in here.",
       "startSec": 8.74,
-      "endSec": 10.4
+      "endSec": 10.4,
+      "zh": "这里看起来像个猪圈。"
     },
     {
       "id": "englishpod-dialogue-0365-004",
       "text": "Clean this up!",
       "startSec": 10.52,
-      "endSec": 11.4
+      "endSec": 11.4,
+      "zh": "快收拾干净！"
     },
     {
       "id": "englishpod-dialogue-0365-005",
       "text": "Okay, Dad.",
       "startSec": 12.2,
-      "endSec": 12.9
+      "endSec": 12.9,
+      "zh": "好的，爸爸。"
     },
     {
       "id": "englishpod-dialogue-0365-006",
       "text": "I will do it in a minute.",
       "startSec": 13.14,
-      "endSec": 14.1
+      "endSec": 14.1,
+      "zh": "我一会儿就做。"
     },
     {
       "id": "englishpod-dialogue-0365-007",
       "text": "Let me just finish this level of this game.",
       "startSec": 14.22,
-      "endSec": 15.94
+      "endSec": 15.94,
+      "zh": "让我先打完这一关游戏。"
     },
     {
       "id": "englishpod-dialogue-0365-008",
       "text": "No, I said now.",
       "startSec": 15.96,
-      "endSec": 17.36
+      "endSec": 17.36,
+      "zh": "不行，我说的是现在。"
     },
     {
       "id": "englishpod-dialogue-0365-009",
       "text": "Plus, you are grounded.",
       "startSec": 17.52,
-      "endSec": 18.78
+      "endSec": 18.78,
+      "zh": "而且，你被禁足了。"
     },
     {
       "id": "englishpod-dialogue-0365-010",
       "text": "You're not allowed to play video games.",
       "startSec": 18.9,
-      "endSec": 20.42
+      "endSec": 20.42,
+      "zh": "你不准玩电子游戏。"
     },
     {
       "id": "englishpod-dialogue-0365-011",
       "text": "I want you to make your bed, do the laundry, and then come downstairs and sweep the floors.",
       "startSec": 20.66,
-      "endSec": 24.98
+      "endSec": 24.98,
+      "zh": "我要你整理床铺、洗衣服，然后下楼扫地。"
     },
     {
       "id": "englishpod-dialogue-0365-012",
       "text": "That's so unfair!",
       "startSec": 25.36,
-      "endSec": 26.52
+      "endSec": 26.52,
+      "zh": "太不公平了！"
     },
     {
       "id": "englishpod-dialogue-0365-013",
       "text": "You have to pull your weight around here, young man.",
       "startSec": 27.0,
-      "endSec": 29.1
+      "endSec": 29.1,
+      "zh": "你得在这里尽自己的一份力，年轻人。"
     },
     {
       "id": "englishpod-dialogue-0365-014",
       "text": "My house, my rules.",
       "startSec": 29.28,
-      "endSec": 30.86
+      "endSec": 30.86,
+      "zh": "我的家，我的规矩。"
     },
     {
       "id": "englishpod-dialogue-0365-015",
       "text": "But I already mopped the floors, dusted the furniture, and vacuumed the rugs.",
       "startSec": 31.04,
-      "endSec": 34.9
+      "endSec": 34.9,
+      "zh": "但我已经拖过地、擦过家具、用吸尘器吸过地毯了。"
     },
     {
       "id": "englishpod-dialogue-0365-016",
       "text": "That's great, but you still have work to do, so get to it.",
       "startSec": 35.12,
-      "endSec": 37.82
+      "endSec": 37.82,
+      "zh": "那很好，但你还有活要干，快去做吧。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "家务活",
+  "contentZh": "EnglishPod.com\n凯文，这里怎么这么乱？\n这里看起来像个猪圈。\n快收拾干净！\n好的，爸爸。\n我一会儿就做。\n让我先打完这一关游戏。\n不行，我说的是现在。\n而且，你被禁足了。\n你不准玩电子游戏。\n我要你整理床铺、洗衣服，然后下楼扫地。\n太不公平了！\n你得在这里尽自己的一份力，年轻人。\n我的家，我的规矩。\n但我已经拖过地、擦过家具、用吸尘器吸过地毯了。\n那很好，但你还有活要干，快去做吧。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "f7969d43c74fb54fd48019a4eb75c831ec23e62eaaa116c4c60c933e297e95b6",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

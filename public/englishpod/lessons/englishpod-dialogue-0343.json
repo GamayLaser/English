@@ -14,130 +14,159 @@
       "id": "englishpod-dialogue-0343-001",
       "text": "EnglishPod.com This",
       "startSec": 0.7,
-      "endSec": 3.52
+      "endSec": 3.52,
+      "zh": "EnglishPod.com"
     },
     {
       "id": "englishpod-dialogue-0343-002",
       "text": "is such a nice restaurant.",
       "startSec": 8.8,
-      "endSec": 10.12
+      "endSec": 10.12,
+      "zh": "这家餐厅真不错。"
     },
     {
       "id": "englishpod-dialogue-0343-003",
       "text": "I feel so classy.",
       "startSec": 10.2,
-      "endSec": 11.46
+      "endSec": 11.46,
+      "zh": "我感觉自己好有格调。"
     },
     {
       "id": "englishpod-dialogue-0343-004",
       "text": "Yeah, it's a little bit pricey, but they serve the best seafood in town.",
       "startSec": 11.84,
-      "endSec": 15.14
+      "endSec": 15.14,
+      "zh": "是啊，虽然有点贵，但这里的海鲜是城里最好的。"
     },
     {
       "id": "englishpod-dialogue-0343-005",
       "text": "May I take your order?",
       "startSec": 15.38,
-      "endSec": 16.64
+      "endSec": 16.64,
+      "zh": "可以为您点餐了吗？"
     },
     {
       "id": "englishpod-dialogue-0343-006",
       "text": "Yes, I would like some marinated grilled shrimp for starters, and I'll also have the lobster.",
       "startSec": 17.16,
-      "endSec": 21.92
+      "endSec": 21.92,
+      "zh": "好的，前菜我要腌烤虾，再来一份龙虾。"
     },
     {
       "id": "englishpod-dialogue-0343-007",
       "text": "Excellent choice, sir.",
       "startSec": 22.58,
-      "endSec": 23.84
+      "endSec": 23.84,
+      "zh": "先生，您选得真好。"
     },
     {
       "id": "englishpod-dialogue-0343-008",
       "text": "And for you, madam?",
       "startSec": 23.94,
-      "endSec": 25.14
+      "endSec": 25.14,
+      "zh": "女士，您呢？"
     },
     {
       "id": "englishpod-dialogue-0343-009",
       "text": "I would like the baked oysters and the seafood platter.",
       "startSec": 25.66,
-      "endSec": 28.68
+      "endSec": 28.68,
+      "zh": "我要烤牡蛎和海鲜拼盘。"
     },
     {
       "id": "englishpod-dialogue-0343-010",
       "text": "Very good, madam.",
       "startSec": 29.06,
-      "endSec": 30.12
+      "endSec": 30.12,
+      "zh": "好的，女士。"
     },
     {
       "id": "englishpod-dialogue-0343-011",
       "text": "That seafood platter sounds good.",
       "startSec": 30.66,
-      "endSec": 32.28
+      "endSec": 32.28,
+      "zh": "那个海鲜拼盘听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0343-012",
       "text": "Excuse me, what does the platter have?",
       "startSec": 32.44,
-      "endSec": 34.34
+      "endSec": 34.34,
+      "zh": "请问，拼盘里有什么？"
     },
     {
       "id": "englishpod-dialogue-0343-013",
       "text": "It's a great combination of clams, scallops, mussels, calamari, and filet of salmon and tuna.",
       "startSec": 34.46,
-      "endSec": 40.9
+      "endSec": 40.9,
+      "zh": "里面有蛤蜊、扇贝、贻贝、鱿鱼，还有三文鱼和金枪鱼片，搭配得很棒。"
     },
     {
       "id": "englishpod-dialogue-0343-014",
       "text": "It comes with a side of butter sauce and french fries.",
       "startSec": 41.18,
-      "endSec": 43.72
+      "endSec": 43.72,
+      "zh": "还配黄油酱和薯条。"
     },
     {
       "id": "englishpod-dialogue-0343-015",
       "text": "That sounds great!",
       "startSec": 44.12,
-      "endSec": 45.26
+      "endSec": 45.26,
+      "zh": "听起来太棒了！"
     },
     {
       "id": "englishpod-dialogue-0343-016",
       "text": "Cancel the lobster and give me one of the same please.",
       "startSec": 45.32,
-      "endSec": 47.32
+      "endSec": 47.32,
+      "zh": "龙虾不要了，给我来一份一样的。"
     },
     {
       "id": "englishpod-dialogue-0343-017",
       "text": "Very well, sir.",
       "startSec": 47.58,
-      "endSec": 48.46
+      "endSec": 48.46,
+      "zh": "好的，先生。"
     },
     {
       "id": "englishpod-dialogue-0343-018",
       "text": "Anything to drink?",
       "startSec": 48.66,
-      "endSec": 49.44
+      "endSec": 49.44,
+      "zh": "要喝点什么吗？"
     },
     {
       "id": "englishpod-dialogue-0343-019",
       "text": "Can we get a bottle of your house-wiped wine, please?",
       "startSec": 49.72,
-      "endSec": 52.52
+      "endSec": 52.52,
+      "zh": "能给我们来一瓶你们店里的招牌葡萄酒吗？"
     },
     {
       "id": "englishpod-dialogue-0343-020",
       "text": "Superb choice.",
       "startSec": 53.06,
-      "endSec": 53.92
+      "endSec": 53.92,
+      "zh": "选得真好。"
     },
     {
       "id": "englishpod-dialogue-0343-021",
       "text": "I will be back shortly with the wine.",
       "startSec": 54.22,
-      "endSec": 55.9
+      "endSec": 55.9,
+      "zh": "我马上把酒拿来。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "海鲜晚餐",
+  "contentZh": "EnglishPod.com\n这家餐厅真不错。\n我感觉自己好有格调。\n是啊，虽然有点贵，但这里的海鲜是城里最好的。\n可以为您点餐了吗？\n好的，前菜我要腌烤虾，再来一份龙虾。\n先生，您选得真好。\n女士，您呢？\n我要烤牡蛎和海鲜拼盘。\n好的，女士。\n那个海鲜拼盘听起来不错。\n请问，拼盘里有什么？\n里面有蛤蜊、扇贝、贻贝、鱿鱼，还有三文鱼和金枪鱼片，搭配得很棒。\n还配黄油酱和薯条。\n听起来太棒了！\n龙虾不要了，给我来一份一样的。\n好的，先生。\n要喝点什么吗？\n能给我们来一瓶你们店里的招牌葡萄酒吗？\n选得真好。\n我马上把酒拿来。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "78d08ccd2cf9b888d8bdc524f3cb45970fe42f62a934cf20520b2b303e4d6a65",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }

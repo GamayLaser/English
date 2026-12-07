@@ -14,124 +14,152 @@
       "id": "englishpod-dialogue-0334-001",
       "text": "EnglishPod.com Hi",
       "startSec": 1.48,
-      "endSec": 3.54
+      "endSec": 3.54,
+      "zh": "EnglishPod.com 嗨"
     },
     {
       "id": "englishpod-dialogue-0334-002",
       "text": "ladies, thanks for picking me up.",
       "startSec": 9.66,
-      "endSec": 11.24
+      "endSec": 11.24,
+      "zh": "女士们，谢谢你们来接我。"
     },
     {
       "id": "englishpod-dialogue-0334-003",
       "text": "It's awful weather out there.",
       "startSec": 11.26,
-      "endSec": 12.62
+      "endSec": 12.62,
+      "zh": "外面天气真糟糕。"
     },
     {
       "id": "englishpod-dialogue-0334-004",
       "text": "Absolutely.",
       "startSec": 13.9,
-      "endSec": 14.5
+      "endSec": 14.5,
+      "zh": "可不是嘛。"
     },
     {
       "id": "englishpod-dialogue-0334-005",
       "text": "It's been raining for hours.",
       "startSec": 14.94,
-      "endSec": 16.42
+      "endSec": 16.42,
+      "zh": "雨已经下了好几个小时了。"
     },
     {
       "id": "englishpod-dialogue-0334-006",
       "text": "How are you Melissa?",
       "startSec": 16.96,
-      "endSec": 17.76
+      "endSec": 17.76,
+      "zh": "你好吗，梅丽莎？"
     },
     {
       "id": "englishpod-dialogue-0334-007",
       "text": "Are you okay?",
       "startSec": 18.04,
-      "endSec": 18.6
+      "endSec": 18.6,
+      "zh": "你还好吗？"
     },
     {
       "id": "englishpod-dialogue-0334-008",
       "text": "I'm great thanks Mr. Campbell.",
       "startSec": 19.02,
-      "endSec": 20.54
+      "endSec": 20.54,
+      "zh": "我很好，谢谢，坎贝尔先生。"
     },
     {
       "id": "englishpod-dialogue-0334-009",
       "text": "Do you have any business trips plans in Mr. Campbell?",
       "startSec": 20.96,
-      "endSec": 23.4
+      "endSec": 23.4,
+      "zh": "坎贝尔先生，您有出差计划吗？"
     },
     {
       "id": "englishpod-dialogue-0334-010",
       "text": "Of course, I'm always traveling.",
       "startSec": 23.74,
-      "endSec": 25.22
+      "endSec": 25.22,
+      "zh": "当然，我总是在出差。"
     },
     {
       "id": "englishpod-dialogue-0334-011",
       "text": "I'll leave for London next Monday and then I'll fly to Boston from there.",
       "startSec": 25.5,
-      "endSec": 28.64
+      "endSec": 28.64,
+      "zh": "我下周一去伦敦，然后从那里飞波士顿。"
     },
     {
       "id": "englishpod-dialogue-0334-012",
       "text": "It's going to be a busy month.",
       "startSec": 28.92,
-      "endSec": 30.24
+      "endSec": 30.24,
+      "zh": "这个月会很忙。"
     },
     {
       "id": "englishpod-dialogue-0334-013",
       "text": "How about you Michelle?",
       "startSec": 30.62,
-      "endSec": 31.38
+      "endSec": 31.38,
+      "zh": "你呢，米歇尔？"
     },
     {
       "id": "englishpod-dialogue-0334-014",
       "text": "Do you have any vacation plans?",
       "startSec": 32.13,
-      "endSec": 33.61
+      "endSec": 33.61,
+      "zh": "你有什么度假计划吗？"
     },
     {
       "id": "englishpod-dialogue-0334-015",
       "text": "Yes, Mike and I will travel to Beijing to see my experience for the Spring Festival and hopefully next year we will visit London.",
       "startSec": 33.87,
-      "endSec": 40.63
+      "endSec": 40.63,
+      "zh": "有的，迈克和我打算去北京过春节，希望明年我们能去伦敦。"
     },
     {
       "id": "englishpod-dialogue-0334-016",
       "text": "I hear it's a wonderful city.",
       "startSec": 40.93,
-      "endSec": 42.27
+      "endSec": 42.27,
+      "zh": "我听说那是个很棒的城市。"
     },
     {
       "id": "englishpod-dialogue-0334-017",
       "text": "I couldn't agree more.",
       "startSec": 42.39,
-      "endSec": 43.61
+      "endSec": 43.61,
+      "zh": "我完全同意。"
     },
     {
       "id": "englishpod-dialogue-0334-018",
       "text": "London is really fantastic.",
       "startSec": 43.75,
-      "endSec": 45.11
+      "endSec": 45.11,
+      "zh": "伦敦真的很棒。"
     },
     {
       "id": "englishpod-dialogue-0334-019",
       "text": "It's my favorite city.",
       "startSec": 45.47,
-      "endSec": 46.45
+      "endSec": 46.45,
+      "zh": "它是我最喜欢的城市。"
     },
     {
       "id": "englishpod-dialogue-0334-020",
       "text": "I'm sure you'll have a great time.",
       "startSec": 46.55,
-      "endSec": 47.77
+      "endSec": 47.77,
+      "zh": "我相信你们会玩得很开心。"
     }
   ],
   "quality": {
     "status": "ready"
+  },
+  "titleZh": "闲聊10：日常寒暄",
+  "contentZh": "EnglishPod.com 嗨\n女士们，谢谢你们来接我。\n外面天气真糟糕。\n可不是嘛。\n雨已经下了好几个小时了。\n你好吗，梅丽莎？\n你还好吗？\n我很好，谢谢，坎贝尔先生。\n坎贝尔先生，您有出差计划吗？\n当然，我总是在出差。\n我下周一去伦敦，然后从那里飞波士顿。\n这个月会很忙。\n你呢，米歇尔？\n你有什么度假计划吗？\n有的，迈克和我打算去北京过春节，希望明年我们能去伦敦。\n我听说那是个很棒的城市。\n我完全同意。\n伦敦真的很棒。\n它是我最喜欢的城市。\n我相信你们会玩得很开心。",
+  "translation": {
+    "method": "existing-translations-and-codex-session",
+    "sourceSha256": "a2f64e1088040245a807dc4625072712924f32e928a0ddbd3938872ff7e7accd",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
   }
 }
