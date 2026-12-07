@@ -176,6 +176,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
 
   const videoStageRef = useRef<HTMLDivElement | null>(null);
+  const playerBoundsRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
   useStudyActivity({ module: "shows", contentId: activeShowIdRef.current || videoSrc, title: activeTitle, enabled: Boolean(videoSrc), background: audioOnlyMode, media: () => videoRef.current });
   const transcriptScrollRef = useRef<HTMLDivElement | null>(null);
@@ -602,7 +603,10 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
       {videoSrc ? (
         /* Main Player + Transcript Studio (with Novel-style collapsible dock) */
-        <div className="relative flex-1 min-h-0 w-full max-w-[1680px] mx-auto flex flex-col gap-1.5 lg:grid lg:gap-4 lg:grid-cols-[1.45fr_1fr] lg:items-stretch">
+        <div
+          ref={playerBoundsRef}
+          className="relative flex-1 min-h-0 w-full max-w-[1680px] mx-auto flex flex-col gap-1.5 lg:grid lg:gap-4 lg:grid-cols-[1.45fr_1fr] lg:items-stretch"
+        >
         {/* Top (Mobile) / Left (Desktop): Pinned Video Player */}
         <div className="shrink-0 flex flex-col gap-2 min-w-0">
           {/* Ultra-slim 1-line episode title strip (no bulky card chrome) */}
@@ -906,6 +910,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           drawerOpen={toolsDrawerOpen}
           onDrawerOpenChange={setToolsDrawerOpen}
           drawerRef={toolsDrawerRef}
+          boundsRef={playerBoundsRef}
         >
           {renderShowsTools()}
         </ReaderToolDock>

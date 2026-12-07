@@ -996,6 +996,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               drawerOpen={toolsDrawerOpen}
               onDrawerOpenChange={setToolsDrawerOpen}
               drawerRef={toolsDrawerRef}
+              boundsRef={spreadCardRef}
             >
               {renderReadingTools()}
             </ReaderToolDock>

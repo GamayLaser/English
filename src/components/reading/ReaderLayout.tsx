@@ -1,4 +1,4 @@
-import { memo, useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode, type Ref, type RefObject } from "react";
+import { memo, useCallback, useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode, type Ref, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { VocabLinkedText } from "../english/VocabCardPopover";
@@ -332,7 +332,7 @@ export function ReaderToolButton({
       disabled={disabled}
       onClick={onClick}
       title={label.includes("×") ? MEDIA_SHORTCUT_HINT : undefined}
-      className="w-full shrink-0 whitespace-nowrap min-h-9 rounded-xl px-2.5 text-xs font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40"
+      className="zen-tool-chip w-full shrink-0 whitespace-nowrap min-h-8 rounded-[10px] px-2.5 text-[12px] font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40"
       style={active ? { background: c.accentDim, color: c.accent } : { background: c.inputBg, color: c.fgSub }}
     >
       {label}
@@ -345,16 +345,47 @@ export function ReaderToolDivider({ c }: { c: ThemeColors }) {
 }
 
 /** 阅读器、影视工具栏共用的浮动按钮尺寸与拖拽边界。 */
-const TOOL_FAB_SIZE = 44;
+const TOOL_FAB_SIZE = 40;
 const TOOL_FAB_EDGE = 10;
-const TOOL_PANEL_WIDTH = 138;
+const TOOL_PANEL_WIDTH = 150;
+const TOOL_PANEL_GAP = 10;
 const TOOL_FAB_POS_KEY = "workspace:tool-fab-pos-v1";
+
+type ToolBounds = { left: number; right: number; top: number; bottom: number };
+type ToolPosition = { x: number; y: number };
 
 function clampNumber(value: number, min: number, max: number) {
   return Math.min(Math.max(value, min), Math.max(min, max));
 }
 
-function readStoredFabPosition(): { x: number; y: number } | null {
+function viewportBounds(): ToolBounds {
+  const w = typeof window === "undefined" ? 1280 : window.innerWidth;
+  const h = typeof window === "undefined" ? 800 : window.innerHeight;
+  return { left: TOOL_FAB_EDGE, right: w - TOOL_FAB_EDGE, top: TOOL_FAB_EDGE, bottom: h - TOOL_FAB_EDGE };
+}
+
+/** PC 端把按钮限制在正文/书页范围内，而不是贴到窗口边缘。 */
+function measureToolBounds(element: HTMLElement | null): ToolBounds {
+  const base = viewportBounds();
+  if (!element) return base;
+  const rect = element.getBoundingClientRect();
+  if (!rect.width || !rect.height) return base;
+  return {
+    left: Math.max(base.left, rect.left + 16),
+    right: Math.min(base.right, rect.right - 16),
+    top: Math.max(base.top, rect.top + 16),
+    bottom: Math.min(base.bottom, rect.bottom - 16),
+  };
+}
+
+function clampToolPosition(position: ToolPosition, bounds: ToolBounds): ToolPosition {
+  return {
+    x: clampNumber(position.x, bounds.left, bounds.right - TOOL_FAB_SIZE),
+    y: clampNumber(position.y, bounds.top, bounds.bottom - TOOL_FAB_SIZE),
+  };
+}
+
+function readStoredFabPosition(): ToolPosition | null {
   try {
     const raw = localStorage.getItem(TOOL_FAB_POS_KEY);
     if (!raw) return null;
@@ -367,56 +398,59 @@ function readStoredFabPosition(): { x: number; y: number } | null {
   }
 }
 
+/** 两根推子（横轨 + 竖把手）的「操作台」图标，小尺寸下依然清晰。 */
 function ToolSlidersIcon() {
   return (
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M4 7h16M4 12h16M4 17h16" />
-      <circle cx="9" cy="7" r="2.1" fill="currentColor" stroke="none" />
-      <circle cx="15.5" cy="12" r="2.1" fill="currentColor" stroke="none" />
-      <circle cx="8" cy="17" r="2.1" fill="currentColor" stroke="none" />
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+      <g fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
+        <path d="M4 9h16M4 15h16" />
+      </g>
+      <circle cx="15.2" cy="9" r="2.5" fill="currentColor" />
+      <circle cx="8.8" cy="15" r="2.5" fill="currentColor" />
     </svg>
   );
 }
 
 function ToolCloseIcon() {
   return (
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
-      <path d="M6 6l12 12M18 6 6 18" />
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" aria-hidden="true">
+      <path d="M6.5 6.5l11 11M17.5 6.5l-11 11" />
     </svg>
   );
 }
 
 /**
- * 阅读/影视页的操作栏入口。收起后是一枚可拖动的小圆钮（纯图标，不带文字），
- * 可以拖到屏幕任意位置，位置会记住；点一下在圆钮旁浮出操作面板，再点一下收起。
+ * 阅读/影视页的操作栏入口：收起态是一枚可拖动的小圆钮（纯图标、不带文字），
+ * 位置会记住且始终限制在正文（书页）范围内；点一下在圆钮旁浮出操作面板。
  */
 export function ReaderToolDock({
   c,
   drawerOpen,
   onDrawerOpenChange,
   drawerRef,
+  boundsRef,
   children,
 }: {
   c: ThemeColors;
   drawerOpen: boolean;
   onDrawerOpenChange: (open: boolean) => void;
   drawerRef: RefObject<HTMLDivElement | null>;
+  boundsRef?: { readonly current: HTMLElement | null };
   children: ReactNode;
 }) {
-  const [viewport, setViewport] = useState(() => ({
-    w: typeof window === "undefined" ? 1280 : window.innerWidth,
-    h: typeof window === "undefined" ? 800 : window.innerHeight,
-  }));
-  const [pos, setPosState] = useState(() => {
-    const w = typeof window === "undefined" ? 1280 : window.innerWidth;
-    const h = typeof window === "undefined" ? 800 : window.innerHeight;
-    const stored = readStoredFabPosition() ?? { x: w - TOOL_FAB_SIZE - TOOL_FAB_EDGE, y: Math.round(h * 0.4) };
-    return {
-      x: clampNumber(stored.x, TOOL_FAB_EDGE, w - TOOL_FAB_SIZE - TOOL_FAB_EDGE),
-      y: clampNumber(stored.y, TOOL_FAB_EDGE, h - TOOL_FAB_SIZE - TOOL_FAB_EDGE),
+  const [bounds, setBounds] = useState<ToolBounds>(viewportBounds);
+  const [pos, setPosState] = useState<ToolPosition>(() => {
+    const base = viewportBounds();
+    const narrow = typeof window !== "undefined" && window.innerWidth < 1024;
+    // 手机屏上正文铺满纸面，默认落到右下角（翻页条上方），避免压在句子中间。
+    const fallback = {
+      x: base.right - TOOL_FAB_SIZE,
+      y: narrow ? base.bottom - TOOL_FAB_SIZE - 64 : base.top + (base.bottom - base.top) * 0.32,
     };
+    return clampToolPosition(readStoredFabPosition() ?? fallback, base);
   });
   const posRef = useRef(pos);
+  const boundsRefState = useRef(bounds);
   const [dragging, setDragging] = useState(false);
   const [panelHeight, setPanelHeight] = useState(0);
   const dragRef = useRef<{
@@ -428,24 +462,28 @@ export function ReaderToolDock({
     moved: boolean;
   } | null>(null);
 
-  const setPos = (next: { x: number; y: number }) => {
+  const setPos = (next: ToolPosition) => {
     posRef.current = next;
     setPosState(next);
   };
 
-  useEffect(() => {
-    const onResize = () => {
-      const w = window.innerWidth;
-      const h = window.innerHeight;
-      setViewport({ w, h });
-      setPos({
-        x: clampNumber(posRef.current.x, TOOL_FAB_EDGE, w - TOOL_FAB_SIZE - TOOL_FAB_EDGE),
-        y: clampNumber(posRef.current.y, TOOL_FAB_EDGE, h - TOOL_FAB_SIZE - TOOL_FAB_EDGE),
-      });
+  const refreshBounds = useCallback(() => {
+    const next = measureToolBounds(boundsRef?.current ?? null);
+    boundsRefState.current = next;
+    setBounds(next);
+    setPos(clampToolPosition(posRef.current, next));
+  }, [boundsRef]);
+
+  useLayoutEffect(() => {
+    refreshBounds();
+    // 书页布局（双页/单页切换）会在首帧后才稳定，补一次测量。
+    const timer = window.setTimeout(refreshBounds, 260);
+    window.addEventListener("resize", refreshBounds);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("resize", refreshBounds);
     };
-    window.addEventListener("resize", onResize);
-    return () => window.removeEventListener("resize", onResize);
-  }, []);
+  }, [refreshBounds]);
 
   useLayoutEffect(() => {
     if (!drawerOpen) return;
@@ -497,10 +535,7 @@ export function ReaderToolDock({
     const dy = event.clientY - drag.startY;
     if (!drag.moved && Math.hypot(dx, dy) < 4) return;
     drag.moved = true;
-    setPos({
-      x: clampNumber(drag.originX + dx, TOOL_FAB_EDGE, viewport.w - TOOL_FAB_SIZE - TOOL_FAB_EDGE),
-      y: clampNumber(drag.originY + dy, TOOL_FAB_EDGE, viewport.h - TOOL_FAB_SIZE - TOOL_FAB_EDGE),
-    });
+    setPos(clampToolPosition({ x: drag.originX + dx, y: drag.originY + dy }, boundsRefState.current));
   };
 
   const finishDrag = (event: ReactPointerEvent<HTMLButtonElement>, cancelled = false) => {
@@ -518,14 +553,25 @@ export function ReaderToolDock({
     } catch {}
   };
 
-  const openSideways =
-    pos.x + TOOL_FAB_SIZE + 10 + TOOL_PANEL_WIDTH <= viewport.w - TOOL_FAB_EDGE;
-  const panelLeft = openSideways
-    ? pos.x + TOOL_FAB_SIZE + 10
-    : clampNumber(pos.x - TOOL_PANEL_WIDTH - 10, TOOL_FAB_EDGE, viewport.w - TOOL_PANEL_WIDTH - TOOL_FAB_EDGE);
-  const panelTop = panelHeight
-    ? clampNumber(pos.y + TOOL_FAB_SIZE / 2 - panelHeight / 2, TOOL_FAB_EDGE, viewport.h - panelHeight - TOOL_FAB_EDGE)
-    : clampNumber(pos.y, TOOL_FAB_EDGE, viewport.h - 260);
+  const panelSpan = bounds.right - bounds.left;
+  const effectivePanelWidth = Math.min(TOOL_PANEL_WIDTH, Math.max(120, panelSpan));
+  const panelFitsRight =
+    pos.x + TOOL_FAB_SIZE + TOOL_PANEL_GAP + effectivePanelWidth <= bounds.right;
+  const panelLeftPreferred = panelFitsRight
+    ? pos.x + TOOL_FAB_SIZE + TOOL_PANEL_GAP
+    : pos.x - TOOL_PANEL_GAP - effectivePanelWidth;
+  const panelLeft = clampNumber(
+    panelLeftPreferred,
+    bounds.left,
+    Math.max(bounds.left, bounds.right - effectivePanelWidth),
+  );
+  const estimatedPanelHeight = panelHeight || 280;
+  const panelTop = clampNumber(
+    pos.y + TOOL_FAB_SIZE / 2 - estimatedPanelHeight / 2,
+    bounds.top,
+    Math.max(bounds.top, bounds.bottom - estimatedPanelHeight),
+  );
+  const panelMaxHeight = Math.max(160, bounds.bottom - panelTop);
 
   if (typeof document === "undefined") return null;
 
@@ -534,6 +580,8 @@ export function ReaderToolDock({
       <button
         type="button"
         data-tool-float
+        data-open={drawerOpen ? "true" : undefined}
+        data-dragging={dragging ? "true" : undefined}
         aria-label={drawerOpen ? "收起操作栏" : "打开操作栏"}
         aria-expanded={drawerOpen}
         title={drawerOpen ? "收起操作栏" : "打开操作栏（可拖动到任意位置）"}
@@ -541,20 +589,19 @@ export function ReaderToolDock({
         onPointerMove={onFabPointerMove}
         onPointerUp={(event) => finishDrag(event)}
         onPointerCancel={(event) => finishDrag(event, true)}
-        className="fixed z-[60] grid touch-none select-none place-items-center rounded-full transition-shadow duration-150"
+        className="zen-tool-fab fixed z-[60] grid touch-none select-none place-items-center rounded-full"
         style={{
           left: pos.x,
           top: pos.y,
           width: TOOL_FAB_SIZE,
           height: TOOL_FAB_SIZE,
-          background: drawerOpen ? c.accent : c.card,
-          color: drawerOpen ? c.accentFg : c.fgSub,
-          border: `1px solid ${drawerOpen ? c.accent : c.border}`,
-          boxShadow: dragging
-            ? "0 16px 32px -12px rgba(0,0,0,0.5), 0 0 0 6px var(--accent-soft)"
-            : "0 8px 20px -10px rgba(0,0,0,0.42)",
           cursor: dragging ? "grabbing" : "grab",
-          transform: dragging ? "scale(1.06)" : undefined,
+          background: "var(--fab-bg)",
+          color: "var(--fab-fg)",
+          border: "1px solid var(--fab-border)",
+          boxShadow: dragging
+            ? "0 0 0 6px var(--accent-soft), 0 18px 34px -14px rgba(0, 0, 0, 0.5)"
+            : "var(--fab-shadow)",
         }}
       >
         {drawerOpen ? <ToolCloseIcon /> : <ToolSlidersIcon />}
@@ -565,13 +612,12 @@ export function ReaderToolDock({
           data-tool-float
           role="dialog"
           aria-label="操作栏"
-          className="zen-no-scrollbar fixed z-[61] flex flex-col gap-1 overflow-y-auto rounded-2xl p-1.5 zen-card zen-glass shadow-2xl"
+          className="zen-tool-panel zen-no-scrollbar fixed z-[61] flex flex-col gap-1 overflow-y-auto rounded-2xl p-1.5"
           style={{
             left: panelLeft,
             top: panelTop,
-            width: TOOL_PANEL_WIDTH,
-            maxHeight: viewport.h - TOOL_FAB_EDGE * 2,
-            borderColor: c.border,
+            width: effectivePanelWidth,
+            maxHeight: panelMaxHeight,
           }}
         >
           {children}

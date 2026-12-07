@@ -580,6 +580,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
               drawerOpen={toolsDrawerOpen}
               onDrawerOpenChange={setToolsDrawerOpen}
               drawerRef={toolsDrawerRef}
+              boundsRef={spreadCardRef}
             >
               {renderReadingTools()}
             </ReaderToolDock>

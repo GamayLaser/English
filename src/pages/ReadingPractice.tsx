@@ -1271,6 +1271,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
             drawerOpen={toolsDrawerOpen}
             onDrawerOpenChange={setToolsDrawerOpen}
             drawerRef={toolsDrawerRef}
+            boundsRef={spreadCardRef}
           >
             {renderReadingTools()}
           </ReaderToolDock>
