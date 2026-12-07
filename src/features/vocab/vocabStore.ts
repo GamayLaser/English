@@ -298,12 +298,32 @@ export function stopVocabClipAudio(): void {
   }
 }
 
+export function preloadVocabEntryAudio(
+  item: Pick<VocabEntry, "audioUrl">,
+): void {
+  if (!item.audioUrl || typeof window === "undefined") return;
+  const resolved = resolveMediaUrl(item.audioUrl);
+  const targetHref = new URL(resolved, window.location.origin).href;
+  if (!vocabClipAudio) {
+    vocabClipAudio = new Audio();
+    vocabClipAudio.preload = "auto";
+  }
+  if (vocabClipAudio.src !== targetHref) {
+    vocabClipAudio.src = resolved;
+    vocabClipAudio.load();
+  }
+}
+
 export function playVocabEntryAudio(
-  item: Pick<VocabEntry, "audioText" | "exampleAudio" | "sentence" | "word" | "audioUrl" | "audioStartSec" | "audioEndSec">,
+  item: Pick<VocabEntry, "audioText" | "exampleAudio" | "sentence" | "word" | "audioUrl" | "audioStartSec" | "audioEndSec" | "entryType">,
   rate = 1.0,
   fallbackText?: string,
 ): void {
-  const textFallback = fallbackText || item.exampleAudio || item.sentence || item.audioText || item.word;
+  const textFallback =
+    fallbackText ||
+    (item.entryType === "sentence"
+      ? item.word
+      : item.exampleAudio || item.sentence || item.audioText || item.word);
   if (!item.audioUrl || typeof window === "undefined") {
     speakVocabText(textFallback, rate);
     return;
@@ -345,11 +365,9 @@ export function playVocabEntryAudio(
       () => {
         if (token !== vocabClipPlayToken) return;
         if (startSec > 0.05) {
-          audio.addEventListener("seeked", startMonitoring, { once: true });
           audio.currentTime = startSec;
-        } else {
-          startMonitoring();
         }
+        startMonitoring();
       },
       { once: true },
     );
@@ -364,18 +382,14 @@ export function playVocabEntryAudio(
       { once: true },
     );
     audio.load();
-    // Unlock audio element synchronously inside user click without leaking 0s intro
     void audio.play().catch(() => undefined);
   } else if (audio.readyState >= 1) {
     audio.muted = false;
     audio.playbackRate = rate;
     if (Math.abs(audio.currentTime - startSec) > 0.08) {
-      audio.addEventListener("seeked", startMonitoring, { once: true });
       audio.currentTime = startSec;
-      void audio.play().catch(() => undefined);
-    } else {
-      startMonitoring();
     }
+    startMonitoring();
   } else {
     audio.addEventListener(
       "loadedmetadata",

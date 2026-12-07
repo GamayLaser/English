@@ -64,6 +64,8 @@ export const VocabLinkedText = memo(function VocabLinkedText({
           <span
             key={index}
             className={hitClassName ?? "novel-vocab-hit"}
+            onMouseUp={(event) => event.stopPropagation()}
+            onTouchEnd={(event) => event.stopPropagation()}
             onClick={(event) => onOpen(activeEntry, event, text)}
           >
             {token.text}
@@ -152,7 +154,7 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
         </div>
 
         {imgOk && card.entry.entryType !== "sentence" && (
-          <div className="w-full aspect-[4/3] overflow-hidden rounded-xl flex items-center justify-center">
+          <div className="w-full aspect-[4/3] overflow-hidden rounded-xl flex items-center justify-center" style={{ background: "var(--bg-subtle)" }}>
             <img
               src={getCardImageUrl(card.entry, cdnBaseUrl)}
               alt={card.entry.definition || card.entry.word}

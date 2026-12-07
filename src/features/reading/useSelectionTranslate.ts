@@ -11,6 +11,7 @@ export interface PendingSelection {
   translation: string;
   x: number;
   y: number;
+  above?: boolean;
 }
 
 const POPUP_WIDTH = 320;
@@ -46,7 +47,10 @@ export function useSelectionTranslate({
     setMessage("");
   }, [contentKey]);
 
+  const lastCapturedRef = useRef("");
+
   const close = useCallback(() => {
+    lastCapturedRef.current = "";
     setPending(null);
     setChunkSaved(false);
     setMessage("");
@@ -60,8 +64,6 @@ export function useSelectionTranslate({
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [pending, close]);
-
-  const lastCapturedRef = useRef("");
 
   const capture = useCallback(async (lineId: string, sourceText: string) => {
     const selection = window.getSelection();
@@ -82,7 +84,6 @@ export function useSelectionTranslate({
     };
     const start = anchor(selection.anchorNode);
     const end = anchor(selection.focusNode);
-    // 只在同一行英文里取词，中文译文行不触发。
     if (start.lineId !== lineId || end.lineId !== lineId || !start.inEnglish || !end.inEnglish) {
       return;
     }
@@ -93,12 +94,15 @@ export function useSelectionTranslate({
 
     const range = selection.getRangeAt(0);
     const rect = range.getBoundingClientRect();
-    const half = POPUP_WIDTH / 2 + 12;
+    const width = Math.min(POPUP_WIDTH, window.innerWidth - 24);
+    const half = width / 2 + 12;
     const x = Math.min(window.innerWidth - half, Math.max(half, rect.left + rect.width / 2));
-    const y = Math.min(window.innerHeight - POPUP_HEIGHT, rect.bottom + 12);
+    const spaceBelow = window.innerHeight - rect.bottom;
+    const above = spaceBelow < POPUP_HEIGHT && rect.top > spaceBelow;
+    const y = above ? Math.max(12, rect.top - 10) : Math.min(window.innerHeight - 12, rect.bottom + 12);
     const index = sourceText.toLocaleLowerCase().indexOf(selectedText.toLocaleLowerCase());
 
-    setPending({ lineId, text: selectedText, startIndex: index >= 0 ? index : undefined, translation: "", x, y });
+    setPending({ lineId, text: selectedText, startIndex: index >= 0 ? index : undefined, translation: "", x, y, above });
     setChunkSaved(false);
     setMessage("");
     setBusy(true);
@@ -117,7 +121,7 @@ export function useSelectionTranslate({
     }
   }, []);
 
-  // 移动端长按选词不会触发 onMouseUp，通过 selectionchange 防抖自动捕获。
+  // 移动端长按选词不会触发 onMouseUp，通过 selectionchange 快速防抖自动捕获。
   useEffect(() => {
     let timer: number | null = null;
     const onSelectionChange = () => {
@@ -134,7 +138,7 @@ export function useSelectionTranslate({
         const lineId = lineEl.dataset.transcriptLine;
         const sourceText = (enEl.textContent ?? "").replace(/\s+/g, " ").trim();
         if (lineId && sourceText) void capture(lineId, sourceText);
-      }, 280);
+      }, 60);
     };
     document.addEventListener("selectionchange", onSelectionChange);
     return () => {
@@ -157,6 +161,7 @@ export function useSelectionTranslate({
       translation: current.translation,
     });
     latest.current.onAnnotationsChange(annotations);
+    lastCapturedRef.current = "";
     setPending(null);
     setChunkSaved(false);
     window.getSelection()?.removeAllRanges();

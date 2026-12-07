@@ -30,19 +30,12 @@ export function SelectionPopup({
   onClose: () => void;
 }) {
   if (!pending || typeof document === "undefined") return null;
-  const isMobile = typeof window !== "undefined" && window.innerWidth < 640;
   return createPortal(
     <div
-      className={
-        isMobile
-          ? "fixed inset-x-3 bottom-3 z-[60] rounded-2xl p-4 shadow-2xl zen-card zen-modal"
-          : "fixed z-[60] w-80 -translate-x-1/2 rounded-2xl p-4 shadow-xl zen-card zen-modal"
-      }
-      style={
-        isMobile
-          ? { paddingBottom: "max(1rem, env(safe-area-inset-bottom))" }
-          : { left: pending.x, top: pending.y }
-      }
+      className={`fixed z-[60] w-80 max-w-[calc(100vw-24px)] -translate-x-1/2 rounded-2xl p-3.5 sm:p-4 shadow-xl zen-card zen-modal ${
+        pending.above ? "-translate-y-full" : ""
+      }`}
+      style={{ left: pending.x, top: pending.y }}
     >
       <div className="flex items-start justify-between gap-2">
         <p className="text-xs font-medium leading-snug line-clamp-2" style={{ color: c.fgMuted }}>

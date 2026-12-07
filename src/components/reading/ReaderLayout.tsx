@@ -333,12 +333,17 @@ export const ReaderCueLine = memo(function ReaderCueLine({
                   {onRemoveAnnotation && (
                     <button
                       type="button"
-                      onClick={() => onRemoveAnnotation(segment.text, segment.startIndex)}
-                      className="absolute -top-2 -right-1 grid size-3.5 cursor-pointer place-items-center rounded-full text-[10px] leading-none opacity-0 transition-opacity group-hover/ann:opacity-100 focus:opacity-100"
-                      style={{ background: c.card, border: `1px solid ${c.accent}`, color: c.accent }}
+                      onPointerDown={(e) => e.stopPropagation()}
+                      onMouseUp={(e) => e.stopPropagation()}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        onRemoveAnnotation(segment.text, segment.startIndex);
+                      }}
+                      className="ml-1 inline-flex items-center justify-center px-1 py-0.5 text-[11px] leading-none opacity-75 hover:opacity-100 cursor-pointer"
+                      style={{ color: c.accent }}
                       aria-label={`删除 ${segment.text} 的释义`}
                     >
-                      ×
+                      ✕
                     </button>
                   )}
                 </span>

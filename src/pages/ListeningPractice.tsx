@@ -306,7 +306,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
       {article.courseId && <Card c={c} className="sticky top-14 z-20 p-3 sm:p-4 shadow-sm" style={{ background: c.card }}>
         {course.loading && <p className="text-sm" style={{ color: c.fgMuted }}>正在加载课程原音与文本…</p>}
         {course.error && <div className="space-y-3"><p role="status" className="text-sm" style={{ color: c.fgMuted }}>{course.error}</p><EnglishButton c={c} variant="secondary" onClick={course.retry}>重试加载</EnglishButton><Link to={article.courseId.startsWith("englishpod-") ? "/englishpod" : "/american-english"} className="ml-3 text-sm underline">查看课程制作状态</Link></div>}
-        {course.lesson && <CourseAudio key={course.lesson.id} c={c} lesson={course.lesson} transcript={showTranscript} onPlayingChange={setPlaying} />}
+        {course.lesson && <CourseAudio key={course.lesson.id} c={c} lesson={course.lesson} transcript={false} onPlayingChange={setPlaying} />}
       </Card>}
       {(!article.courseId || course.lesson) && <Card c={c} className="p-3.5 sm:p-5 md:p-8">
         <div className="flex items-start justify-between gap-3">

@@ -1088,8 +1088,14 @@ html.dark .vocab-example-en mark {
 
 .sentence-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: 1fr;
   gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .sentence-list {
+    grid-template-columns: repeat(auto-fill, minmax(460px, 1fr));
+  }
 }
 
 .sentence-card {

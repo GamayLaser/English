@@ -6,7 +6,6 @@ import { markTodayModule } from "../features/persistence/todayActivity";
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
 import {
-  dialogueLines,
   getCardImageUrl,
   getEntryMode,
   loadAllVocabEntries,
@@ -14,6 +13,7 @@ import {
   loadVocabIndex,
   loadVocabProgress,
   playVocabEntryAudio,
+  preloadVocabEntryAudio,
   prefetchCardImage,
   saveVocabBookmarks,
   saveVocabMastered,
@@ -458,6 +458,9 @@ const SentenceCardItem = memo(function SentenceCardItem({
           <button
             type="button"
             className="vocab-audio-btn relative"
+            onPointerDown={() => {
+              if (item.audioUrl) preloadVocabEntryAudio(item);
+            }}
             onClick={() => playVocabEntryAudio(item, 1)}
             aria-label={item.audioUrl ? "朗读句子（真人原声）" : "朗读句子（浏览器语音）"}
             title={item.audioUrl ? "真人原声朗读" : "浏览器语音朗读"}
@@ -488,28 +491,6 @@ const SentenceCardItem = memo(function SentenceCardItem({
           </button>
         </div>
       </div>
-      {item.definition && item.definition !== item.topic && (
-        <p className="sentence-definition">{item.definition}</p>
-      )}
-      {(() => {
-        const lines = dialogueLines(item);
-        const showDialogue =
-          lines.length > 1 || (lines.length === 1 && lines[0].trim().toLowerCase() !== item.word.trim().toLowerCase());
-        if (!showDialogue) return null;
-        return (
-          <div className="dialogue-box" lang="en">
-            {lines.map((line, i) => {
-              const match = line.match(/^([AB]):\s*(.*)$/);
-              return (
-                <p key={i} className="dialogue-line">
-                  {match && <span className="dialogue-speaker">{match[1]}</span>}
-                  <span className="dialogue-text">{match ? match[2] : line}</span>
-                </p>
-              );
-            })}
-          </div>
-        );
-      })()}
     </article>
   );
 });

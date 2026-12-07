@@ -339,7 +339,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         }
       />
 
-      <div className="mx-auto flex w-full max-w-3xl flex-col gap-3 sm:gap-4">
+      <div className="flex w-full flex-col gap-3 sm:gap-4">
         {/* 题面 */}
         <Card c={c} data-testid="translation-prompt">
           <div className="flex min-h-[168px] flex-col justify-center px-4 py-8 text-center sm:px-8 sm:py-10">

@@ -76,6 +76,7 @@ interface PendingSelection {
   translation: string;
   x: number;
   y: number;
+  above?: boolean;
 }
 
 type RenderedSegment = {
@@ -176,12 +177,17 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
                 <span>{segment.translation}</span>
                 <button
                   type="button"
-                  onClick={() => onRemoveNote(matchingLineIds, segment.text, startIndex, segment.originalAnnotation)}
-                  className="ml-1 grid size-3.5 place-items-center rounded-full text-xs opacity-0 transition-opacity group-hover:opacity-100 focus:opacity-100"
-                  style={{ background: c.card, border: `1px solid ${c.accent}`, color: c.accent }}
+                  onPointerDown={(e) => e.stopPropagation()}
+                  onMouseUp={(e) => e.stopPropagation()}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    onRemoveNote(matchingLineIds, segment.text, startIndex, segment.originalAnnotation);
+                  }}
+                  className="ml-1 inline-flex items-center justify-center px-1 py-0.5 text-[11px] leading-none opacity-75 hover:opacity-100 cursor-pointer"
+                  style={{ color: c.accent }}
                   aria-label={`删除 ${segment.text} 的释义`}
                 >
-                  ×
+                  ✕
                 </button>
               </span>
             </span>
@@ -813,9 +819,17 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     const range = selection?.rangeCount ? selection.getRangeAt(0) : null;
     const startIndex = selectionStartIndex(range, selectedRangeText, selectedText, sourceText);
     const rect = range?.getBoundingClientRect();
-    const x = rect ? Math.min(window.innerWidth - 170, Math.max(170, rect.left + rect.width / 2)) : window.innerWidth / 2;
-    const y = rect ? rect.bottom + 12 : 120;
-    setPending({ lineId, text: selectedText, startIndex, translation: "", x, y });
+    const width = Math.min(320, window.innerWidth - 24);
+    const half = width / 2 + 12;
+    const x = rect ? Math.min(window.innerWidth - half, Math.max(half, rect.left + rect.width / 2)) : window.innerWidth / 2;
+    const spaceBelow = rect ? window.innerHeight - rect.bottom : 300;
+    const above = Boolean(rect && spaceBelow < 216 && rect.top > spaceBelow);
+    const y = rect
+      ? above
+        ? Math.max(12, rect.top - 10)
+        : Math.min(window.innerHeight - 12, rect.bottom + 12)
+      : 120;
+    setPending({ lineId, text: selectedText, startIndex, translation: "", x, y, above });
     setChunkSaved(false);
     setMessage("");
     const settings = loadAiSettings();
@@ -1305,7 +1319,9 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         typeof document !== "undefined" &&
         createPortal(
           <div
-            className="fixed z-[60] w-80 -translate-x-1/2 rounded-2xl p-4 zen-card zen-modal"
+            className={`fixed z-[60] w-80 max-w-[calc(100vw-24px)] -translate-x-1/2 rounded-2xl p-3.5 sm:p-4 shadow-xl zen-card zen-modal ${
+              pending.above ? "-translate-y-full" : ""
+            }`}
             style={{ left: pending.x, top: pending.y }}
           >
             <p className="text-xs" style={{ color: c.fgMuted }}>“{pending.text}”</p>
