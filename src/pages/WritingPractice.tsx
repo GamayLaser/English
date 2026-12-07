@@ -116,7 +116,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
     if (nextTopicId) setTopicId(nextTopicId);
   }
 
-  return <div className="container-focus flex flex-col gap-3.5 sm:gap-5 pb-8 zen-page-enter">
+  return <div className="container-page flex flex-col gap-3.5 sm:gap-5 pb-8 zen-page-enter">
     <EnglishPageHeader
       c={c}
       eyebrow="WRITING PRACTICE"

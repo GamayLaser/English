@@ -114,7 +114,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [spreadLayout, setSpreadLayout] = useState(INITIAL_SPREAD_LAYOUT);
   const [immersive, setImmersive] = useState(false);
   const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
-  const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
   const [showVocabHints, setShowVocabHints] = useState(true);
   const [showZh, setShowZh] = useState(loadPodcastShowZh);
   const [bookFlip, setBookFlip] = useState<{ dir: "next" | "prev"; key: number } | null>(null);
@@ -770,7 +769,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       },
     ];
     return (
-      <div className="container-focus space-y-6 pb-8 zen-page-enter">
+      <div className="container-page space-y-6 pb-8 zen-page-enter">
         <EnglishPageHeader
           c={c}
           eyebrow="PODCAST LIBRARY"
@@ -911,7 +910,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const seriesLabel = `${selectedMeta.id.startsWith("englishpod-") ? "ENGLISHPOD PODCAST" : "DAILY ENGLISH TALK"} · ${activeVolume?.name ?? ""}`;
   return (
     <>
-      <ReaderStage immersive={immersive} dockOpen={!pcDockCollapsed}>
+      <ReaderStage immersive={immersive}>
         <ReaderBook
           c={c}
           cardRef={spreadCardRef}
@@ -994,8 +993,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
           dock={
             <ReaderToolDock
               c={c}
-              collapsed={pcDockCollapsed}
-              onCollapsedChange={setPcDockCollapsed}
               drawerOpen={toolsDrawerOpen}
               onDrawerOpenChange={setToolsDrawerOpen}
               drawerRef={toolsDrawerRef}

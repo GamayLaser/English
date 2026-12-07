@@ -164,7 +164,7 @@ export default function ReportsPage({ c }: { c: ThemeColors }) {
   const chunksCount = loadUserChunks().length;
 
   return (
-    <div className="container-focus space-y-3.5 sm:space-y-5 pb-8 zen-page-enter">
+    <div className="container-page space-y-3.5 sm:space-y-5 pb-8 zen-page-enter">
       <EnglishPageHeader
         c={c}
         eyebrow="LEARNING REPORTS"

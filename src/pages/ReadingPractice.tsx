@@ -231,7 +231,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const [spreadLayout, setSpreadLayout] = useState({ cardWidth: 0, width: 0, height: 0, numCols: 2, totalSpreads: 1 });
   const [immersive, setImmersive] = useState(false);
   const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
-  const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
   const [openVolumes, setOpenVolumes] = useState<Set<string>>(() => new Set(["vol-1"]));
   const [mobileTocOpen, setMobileTocOpen] = useState(false);
   const pcLayout = usePcLayout();
@@ -1235,7 +1234,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   return (
     <>
-    <ReaderStage immersive={immersive} dockOpen={!pcDockCollapsed}>
+    <ReaderStage immersive={immersive}>
       <ReaderBook
         c={c}
         cardRef={spreadCardRef}
@@ -1269,8 +1268,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         dock={
           <ReaderToolDock
             c={c}
-            collapsed={pcDockCollapsed}
-            onCollapsedChange={setPcDockCollapsed}
             drawerOpen={toolsDrawerOpen}
             onDrawerOpenChange={setToolsDrawerOpen}
             drawerRef={toolsDrawerRef}

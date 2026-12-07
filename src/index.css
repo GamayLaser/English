@@ -259,15 +259,10 @@ html.light .zen-card {
   box-shadow: var(--shadow-card);
 }
 
-.container-wide {
+/* 全站统一的正文内容宽度：除词汇卡（刻意全宽便于大屏铺排）与阅读器外，所有页面共用这一列宽度。 */
+.container-page {
   width: 100%;
-  max-width: 1360px;
-  margin-inline: auto;
-}
-
-.container-focus {
-  width: 100%;
-  max-width: 840px;
+  max-width: 1120px;
   margin-inline: auto;
 }
 

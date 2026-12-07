@@ -1,4 +1,4 @@
-import { memo, useEffect, type MouseEvent, type ReactNode, type Ref, type RefObject } from "react";
+import { memo, useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode, type Ref, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { VocabLinkedText } from "../english/VocabCardPopover";
@@ -23,20 +23,17 @@ export function dualPageLabel(dualPage: boolean, cardWidth: number) {
 
 export function ReaderStage({
   immersive,
-  dockOpen,
   children,
 }: {
   immersive: boolean;
-  dockOpen: boolean;
   children: ReactNode;
 }) {
-  const dockSpace = dockOpen ? "lg:pr-[8rem] lg:pl-1.5" : "lg:pl-2 lg:pr-10";
   return (
     <div
       className={
         immersive
-          ? `fixed inset-0 z-40 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 py-1.5 sm:px-2 sm:py-2.5 lg:py-3 ${dockSpace}`
-          : `zen-page-enter -mx-3 -my-3 sm:-mx-4 sm:-my-4 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 sm:px-2 md:-mx-7 md:-my-6 md:px-2.5 h-[calc(100dvh-3.5rem)] py-1.5 sm:py-2.5 ${dockSpace}`
+          ? "fixed inset-0 z-40 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 py-1.5 sm:px-2 sm:py-2.5 lg:px-2 lg:py-3"
+          : `zen-page-enter -mx-3 -my-3 sm:-mx-4 sm:-my-4 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 sm:px-2 md:-mx-7 md:-my-6 md:px-2.5 h-[calc(100dvh-3.5rem)] py-1.5 sm:py-2.5`
       }
       style={immersive ? { background: "var(--bg-canvas)" } : undefined}
     >
@@ -89,7 +86,7 @@ export function ReaderBook({
     <div
       ref={cardRef}
       className={`relative min-h-0 w-full self-stretch ${
-        dualPage ? "max-w-5xl lg:max-w-[1720px]" : immersive ? "max-w-5xl lg:max-w-[min(74rem,calc(100%-8rem))]" : "max-w-5xl"
+        dualPage ? "max-w-5xl lg:max-w-[1720px]" : immersive ? "max-w-5xl lg:max-w-[min(74rem,100%)]" : "max-w-5xl"
       }`}
     >
       {before}
@@ -347,31 +344,126 @@ export function ReaderToolDivider({ c }: { c: ThemeColors }) {
   return <div className="my-0.5 h-px w-full" style={{ background: c.borderSub }} aria-hidden="true" />;
 }
 
+/** 阅读器、影视工具栏共用的浮动按钮尺寸与拖拽边界。 */
+const TOOL_FAB_SIZE = 44;
+const TOOL_FAB_EDGE = 10;
+const TOOL_PANEL_WIDTH = 138;
+const TOOL_FAB_POS_KEY = "workspace:tool-fab-pos-v1";
+
+function clampNumber(value: number, min: number, max: number) {
+  return Math.min(Math.max(value, min), Math.max(min, max));
+}
+
+function readStoredFabPosition(): { x: number; y: number } | null {
+  try {
+    const raw = localStorage.getItem(TOOL_FAB_POS_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as { x?: unknown; y?: unknown };
+    if (typeof parsed.x !== "number" || typeof parsed.y !== "number") return null;
+    if (!Number.isFinite(parsed.x) || !Number.isFinite(parsed.y)) return null;
+    return { x: parsed.x, y: parsed.y };
+  } catch {
+    return null;
+  }
+}
+
+function ToolSlidersIcon() {
+  return (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M4 7h16M4 12h16M4 17h16" />
+      <circle cx="9" cy="7" r="2.1" fill="currentColor" stroke="none" />
+      <circle cx="15.5" cy="12" r="2.1" fill="currentColor" stroke="none" />
+      <circle cx="8" cy="17" r="2.1" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+function ToolCloseIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
+      <path d="M6 6l12 12M18 6 6 18" />
+    </svg>
+  );
+}
+
 /**
- * Wide screens keep a docked panel beside the book. Collapsing it (or any narrow screen)
- * leaves a labelled "工具" tab on the right edge that opens the same panel as a drawer.
+ * 阅读/影视页的操作栏入口。收起后是一枚可拖动的小圆钮（纯图标，不带文字），
+ * 可以拖到屏幕任意位置，位置会记住；点一下在圆钮旁浮出操作面板，再点一下收起。
  */
 export function ReaderToolDock({
   c,
-  collapsed,
-  onCollapsedChange,
   drawerOpen,
   onDrawerOpenChange,
   drawerRef,
   children,
 }: {
   c: ThemeColors;
-  collapsed: boolean;
-  onCollapsedChange: (collapsed: boolean) => void;
   drawerOpen: boolean;
   onDrawerOpenChange: (open: boolean) => void;
   drawerRef: RefObject<HTMLDivElement | null>;
   children: ReactNode;
 }) {
+  const [viewport, setViewport] = useState(() => ({
+    w: typeof window === "undefined" ? 1280 : window.innerWidth,
+    h: typeof window === "undefined" ? 800 : window.innerHeight,
+  }));
+  const [pos, setPosState] = useState(() => {
+    const w = typeof window === "undefined" ? 1280 : window.innerWidth;
+    const h = typeof window === "undefined" ? 800 : window.innerHeight;
+    const stored = readStoredFabPosition() ?? { x: w - TOOL_FAB_SIZE - TOOL_FAB_EDGE, y: Math.round(h * 0.4) };
+    return {
+      x: clampNumber(stored.x, TOOL_FAB_EDGE, w - TOOL_FAB_SIZE - TOOL_FAB_EDGE),
+      y: clampNumber(stored.y, TOOL_FAB_EDGE, h - TOOL_FAB_SIZE - TOOL_FAB_EDGE),
+    };
+  });
+  const posRef = useRef(pos);
+  const [dragging, setDragging] = useState(false);
+  const [panelHeight, setPanelHeight] = useState(0);
+  const dragRef = useRef<{
+    pointerId: number;
+    startX: number;
+    startY: number;
+    originX: number;
+    originY: number;
+    moved: boolean;
+  } | null>(null);
+
+  const setPos = (next: { x: number; y: number }) => {
+    posRef.current = next;
+    setPosState(next);
+  };
+
+  useEffect(() => {
+    const onResize = () => {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      setViewport({ w, h });
+      setPos({
+        x: clampNumber(posRef.current.x, TOOL_FAB_EDGE, w - TOOL_FAB_SIZE - TOOL_FAB_EDGE),
+        y: clampNumber(posRef.current.y, TOOL_FAB_EDGE, h - TOOL_FAB_SIZE - TOOL_FAB_EDGE),
+      });
+    };
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
+
+  useLayoutEffect(() => {
+    if (!drawerOpen) return;
+    const el = drawerRef.current;
+    if (!el) return;
+    const measure = () => setPanelHeight(el.offsetHeight);
+    measure();
+    const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(measure);
+    observer?.observe(el);
+    return () => observer?.disconnect();
+  }, [drawerOpen, drawerRef]);
+
   useEffect(() => {
     if (!drawerOpen) return;
     const onPointerDown = (event: PointerEvent) => {
-      if (drawerRef.current && !drawerRef.current.contains(event.target as Node)) onDrawerOpenChange(false);
+      const target = event.target as HTMLElement | null;
+      if (target?.closest("[data-tool-float]")) return;
+      onDrawerOpenChange(false);
     };
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") onDrawerOpenChange(false);
@@ -382,66 +474,110 @@ export function ReaderToolDock({
       document.removeEventListener("pointerdown", onPointerDown, true);
       window.removeEventListener("keydown", onKeyDown);
     };
-  }, [drawerOpen, drawerRef, onDrawerOpenChange]);
+  }, [drawerOpen, onDrawerOpenChange]);
 
-  const panelClass = "w-[112px] flex-col gap-1.5 rounded-2xl p-2 zen-card zen-glass";
+  const onFabPointerDown = (event: ReactPointerEvent<HTMLButtonElement>) => {
+    if (event.pointerType === "mouse" && event.button !== 0) return;
+    event.currentTarget.setPointerCapture?.(event.pointerId);
+    dragRef.current = {
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      startY: event.clientY,
+      originX: posRef.current.x,
+      originY: posRef.current.y,
+      moved: false,
+    };
+    setDragging(true);
+  };
 
-  return (
+  const onFabPointerMove = (event: ReactPointerEvent<HTMLButtonElement>) => {
+    const drag = dragRef.current;
+    if (!drag || drag.pointerId !== event.pointerId) return;
+    const dx = event.clientX - drag.startX;
+    const dy = event.clientY - drag.startY;
+    if (!drag.moved && Math.hypot(dx, dy) < 4) return;
+    drag.moved = true;
+    setPos({
+      x: clampNumber(drag.originX + dx, TOOL_FAB_EDGE, viewport.w - TOOL_FAB_SIZE - TOOL_FAB_EDGE),
+      y: clampNumber(drag.originY + dy, TOOL_FAB_EDGE, viewport.h - TOOL_FAB_SIZE - TOOL_FAB_EDGE),
+    });
+  };
+
+  const finishDrag = (event: ReactPointerEvent<HTMLButtonElement>, cancelled = false) => {
+    const drag = dragRef.current;
+    if (!drag || drag.pointerId !== event.pointerId) return;
+    dragRef.current = null;
+    setDragging(false);
+    if (cancelled) return;
+    if (!drag.moved) {
+      onDrawerOpenChange(!drawerOpen);
+      return;
+    }
+    try {
+      localStorage.setItem(TOOL_FAB_POS_KEY, JSON.stringify(posRef.current));
+    } catch {}
+  };
+
+  const openSideways =
+    pos.x + TOOL_FAB_SIZE + 10 + TOOL_PANEL_WIDTH <= viewport.w - TOOL_FAB_EDGE;
+  const panelLeft = openSideways
+    ? pos.x + TOOL_FAB_SIZE + 10
+    : clampNumber(pos.x - TOOL_PANEL_WIDTH - 10, TOOL_FAB_EDGE, viewport.w - TOOL_PANEL_WIDTH - TOOL_FAB_EDGE);
+  const panelTop = panelHeight
+    ? clampNumber(pos.y + TOOL_FAB_SIZE / 2 - panelHeight / 2, TOOL_FAB_EDGE, viewport.h - panelHeight - TOOL_FAB_EDGE)
+    : clampNumber(pos.y, TOOL_FAB_EDGE, viewport.h - 260);
+
+  if (typeof document === "undefined") return null;
+
+  return createPortal(
     <>
-      {!collapsed && (
+      <button
+        type="button"
+        data-tool-float
+        aria-label={drawerOpen ? "收起操作栏" : "打开操作栏"}
+        aria-expanded={drawerOpen}
+        title={drawerOpen ? "收起操作栏" : "打开操作栏（可拖动到任意位置）"}
+        onPointerDown={onFabPointerDown}
+        onPointerMove={onFabPointerMove}
+        onPointerUp={(event) => finishDrag(event)}
+        onPointerCancel={(event) => finishDrag(event, true)}
+        className="fixed z-[60] grid touch-none select-none place-items-center rounded-full transition-shadow duration-150"
+        style={{
+          left: pos.x,
+          top: pos.y,
+          width: TOOL_FAB_SIZE,
+          height: TOOL_FAB_SIZE,
+          background: drawerOpen ? c.accent : c.card,
+          color: drawerOpen ? c.accentFg : c.fgSub,
+          border: `1px solid ${drawerOpen ? c.accent : c.border}`,
+          boxShadow: dragging
+            ? "0 16px 32px -12px rgba(0,0,0,0.5), 0 0 0 6px var(--accent-soft)"
+            : "0 8px 20px -10px rgba(0,0,0,0.42)",
+          cursor: dragging ? "grabbing" : "grab",
+          transform: dragging ? "scale(1.06)" : undefined,
+        }}
+      >
+        {drawerOpen ? <ToolCloseIcon /> : <ToolSlidersIcon />}
+      </button>
+      {drawerOpen && (
         <div
-          className={`hidden lg:flex absolute left-full top-1/2 -translate-y-1/2 ml-3 z-40 ${panelClass}`}
-          style={{ borderColor: c.border }}
+          ref={drawerRef}
+          data-tool-float
+          role="dialog"
+          aria-label="操作栏"
+          className="zen-no-scrollbar fixed z-[61] flex flex-col gap-1 overflow-y-auto rounded-2xl p-1.5 zen-card zen-glass shadow-2xl"
+          style={{
+            left: panelLeft,
+            top: panelTop,
+            width: TOOL_PANEL_WIDTH,
+            maxHeight: viewport.h - TOOL_FAB_EDGE * 2,
+            borderColor: c.border,
+          }}
         >
           {children}
-          <button
-            type="button"
-            onClick={() => {
-              onDrawerOpenChange(false);
-              onCollapsedChange(true);
-            }}
-            title="收起操作栏"
-            className="mt-0.5 w-full rounded-lg py-1 text-xs opacity-65 hover:opacity-100 cursor-pointer"
-            style={{ color: c.fgMuted }}
-          >
-            收起 ›
-          </button>
         </div>
       )}
-      {typeof document !== "undefined" &&
-        createPortal(
-          <div className={`fixed right-0 top-1/2 -translate-y-1/2 z-[45] ${!collapsed ? "lg:hidden" : ""}`}>
-            {drawerOpen ? (
-              <div ref={drawerRef} className={`relative z-50 mr-2 flex shadow-xl ${panelClass}`} style={{ borderColor: c.border }}>
-                {children}
-                <button
-                  type="button"
-                  onClick={() => onDrawerOpenChange(false)}
-                  className="mt-0.5 w-full rounded-lg py-1 text-xs opacity-65 hover:opacity-100 cursor-pointer"
-                  style={{ color: c.fgMuted }}
-                >
-                  收起 ›
-                </button>
-              </div>
-            ) : (
-              <button
-                type="button"
-                onClick={() => {
-                  if (collapsed && window.innerWidth >= 1024) onCollapsedChange(false);
-                  else onDrawerOpenChange(true);
-                }}
-                aria-label="展开操作栏"
-                title="展开操作栏"
-                className="flex w-8 flex-col items-center gap-1 rounded-l-xl py-3 text-xs font-medium shadow-md cursor-pointer opacity-90 hover:opacity-100 transition-opacity"
-                style={{ background: c.accent, color: c.accentFg }}
-              >
-                <span aria-hidden="true">‹</span>
-                <span className="leading-tight [writing-mode:vertical-rl]">工具</span>
-              </button>
-            )}
-          </div>,
-          document.body,
-        )}
-    </>
+    </>,
+    document.body,
   );
 }

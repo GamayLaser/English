@@ -3,8 +3,9 @@ import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router";
 import { AutoAdvance, DiffFeedbackCard } from "../components/english/DiffFeedbackCard";
+import { EnglishPageHeader, EnglishSegmentedTabs } from "../components/english/EnglishUi";
 import { ERROR_LABELS } from "../components/english/RadarScoreCard";
-import { Button, SelectDropdown } from "../components/ui";
+import { Button, Card, SelectDropdown } from "../components/ui";
 import { loadUserChunks } from "../features/chunks/chunksStore";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { evaluateTranslation } from "../features/english/deepseekEvaluator";
@@ -206,158 +207,150 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const prompt = current.direction === "en2zh" ? current.sentence.en : current.sentence.zh;
 
   return (
-    <div className="container-focus space-y-2.5 sm:space-y-4 pb-8 zen-page-enter">
-      {/* Slim Top Control Bar */}
-      <div
-        className="mx-auto flex w-full max-w-[720px] flex-col gap-2 sm:flex-row sm:items-center sm:justify-between rounded-2xl border p-2 sm:px-3.5 sm:py-2"
-        style={{ background: "var(--bg-surface)", borderColor: "var(--border-subtle)" }}
-      >
-        <div
-          role="tablist"
-          aria-label="翻译方向模式"
-          className="grid grid-cols-3 sm:flex items-center gap-1 rounded-xl p-0.5 w-full sm:w-auto"
-          style={{ background: c.inputBg }}
-        >
-          {(
-            [
-              ["zh2en", "汉译英"],
-              ["en2zh", "英译汉"],
-              ["mixed", "混合"],
-            ] as const
-          ).map(([id, label]) => {
-            const active = directionMode === id;
-            return (
-              <button
-                key={id}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => {
-                  if (id === directionMode) return;
-                  setDirectionMode(id);
-                  switchSettings(id, sourceFilter);
-                }}
-                className="rounded-lg px-2.5 py-1.5 sm:py-1 text-xs font-medium text-center whitespace-nowrap cursor-pointer transition-colors"
-                style={{
-                  background: active ? c.card : "transparent",
-                  color: active ? c.fg : c.fgMuted,
-                  border: `1px solid ${active ? c.border : "transparent"}`,
-                }}
-              >
-                {label}
-              </button>
-            );
-          })}
-        </div>
-
-        <div className="flex items-center gap-2 w-full sm:w-auto sm:ml-auto">
-          <SelectDropdown
-            c={c}
-            value={sourceFilter}
-            ariaLabel="选择语料来源"
-            align="right"
-            className="flex-1 min-w-0 sm:flex-none sm:w-[132px]"
-            buttonClassName="!h-8 !rounded-lg !text-xs"
-            options={[
-              { value: "smart", label: "智能调度" },
-              { value: "chunks", label: "语块本优先" },
-              { value: "builtin", label: "内置句库" },
-            ]}
-            onChange={(next) => {
-              const s = next as PracticeSourceFilter;
-              if (s === sourceFilter) return;
-              setSourceFilter(s);
-              switchSettings(directionMode, s);
-            }}
-          />
-          <span
-            className="inline-flex h-8 items-center rounded-lg px-2.5 text-xs font-semibold zen-tnum shrink-0"
-            style={{ background: c.inputBg, color: c.accent }}
-          >
-            已答 {attempts.length} 题
-          </span>
-        </div>
-      </div>
-
-      <div className="mx-auto flex w-full max-w-[720px] flex-col gap-2.5 sm:gap-3.5">
-        <div
-          data-testid="translation-prompt"
-          className="relative overflow-hidden rounded-2xl border px-3.5 py-3.5 sm:px-6 sm:py-5 text-center"
-          style={{ background: "var(--bg-surface)", borderColor: "var(--border-subtle)" }}
-        >
-          <div className="mb-1.5 flex items-center justify-center gap-2">
-            <span className="text-xs font-semibold tracking-[0.14em]" style={{ color: c.accent }}>
-              {current.direction === "en2zh" ? "EN → ZH" : "ZH → EN"}
+    <div className="container-page flex flex-col gap-3 pb-8 zen-page-enter sm:gap-4">
+      <EnglishPageHeader
+        c={c}
+        eyebrow="TRANSLATION DRILL"
+        title="翻译训练"
+        description="一次一句，先想清楚再落笔；提交后由模型给出逐句对照反馈。"
+        aside={
+          <>
+            <EnglishSegmentedTabs
+              c={c}
+              ariaLabel="翻译方向模式"
+              value={directionMode}
+              onChange={(next) => {
+                const id = next as PracticeDirectionMode;
+                if (id === directionMode) return;
+                setDirectionMode(id);
+                switchSettings(id, sourceFilter);
+              }}
+              tabs={[
+                { id: "zh2en", label: "汉译英" },
+                { id: "en2zh", label: "英译汉" },
+                { id: "mixed", label: "混合" },
+              ]}
+            />
+            <SelectDropdown
+              c={c}
+              value={sourceFilter}
+              ariaLabel="选择语料来源"
+              align="right"
+              className="shrink-0"
+              buttonClassName="!h-9 !rounded-xl !text-xs"
+              options={[
+                { value: "smart", label: "智能调度" },
+                { value: "chunks", label: "语块本优先" },
+                { value: "builtin", label: "内置句库" },
+              ]}
+              onChange={(next) => {
+                const s = next as PracticeSourceFilter;
+                if (s === sourceFilter) return;
+                setSourceFilter(s);
+                switchSettings(directionMode, s);
+              }}
+            />
+            <span
+              className="inline-flex h-9 shrink-0 items-center rounded-xl px-3 text-xs font-semibold zen-tnum"
+              style={{ background: c.inputBg, color: c.accent }}
+            >
+              已答 {attempts.length} 题
             </span>
-            {current.kind === "review" && (
-              <span className="rounded-md px-1.5 py-0.5 text-xs font-medium" style={{ background: c.accentDim, color: c.accent }}>
-                错题复习
-              </span>
-            )}
-            {current.kind === "review" && current.previousIssues.length > 0 && (
-              <span className="text-xs truncate" style={{ color: c.fgMuted }}>
-                · {current.previousIssues.map((item) => ERROR_LABELS[item.category]).join("、")}
-              </span>
-            )}
-          </div>
-          <p
-            data-testid="translation-prompt-text"
-            className="mx-auto w-full break-words text-2xl sm:text-3xl md:text-[34px] font-bold leading-snug tracking-tight"
-            style={{ color: c.fg }}
-          >
-            {prompt}
-          </p>
-        </div>
+          </>
+        }
+      />
 
-        {!evaluation ? (
-          <>
-            <div className="w-full rounded-2xl border p-3 sm:p-4 md:p-5 zen-card" style={{ borderColor: "var(--border-subtle)" }}>
-              <div className="mb-2 flex items-center justify-between gap-2">
-                <label htmlFor="translation-answer" className="text-xs sm:text-sm font-semibold" style={{ color: c.fg }}>
-                  你的译文
-                </label>
-              </div>
-              <textarea
-                id="translation-answer"
-                data-testid="translation-answer"
-                aria-label="你的翻译"
-                rows={2}
-                ref={answerInputRef}
-                value={answer}
-                onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
-                onKeyDown={onAnswerKeyDown}
-                placeholder="在这里输入你的译文…"
-                className="w-full resize-y rounded-xl border px-3 py-2 text-base leading-relaxed outline-none transition focus:border-[var(--accent-primary)] focus:ring-4 focus:ring-[var(--accent-primary)]/15 min-h-[84px] md:min-h-[112px]"
-                style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg, caretColor: c.accent }}
-              />
-              <div className="mt-3">
-                <Button
-                  type="button"
-                  variant="primary"
-                  c={c}
-                  aria-label="提交翻译"
-                  disabled={busy || !answer.trim()}
-                  onClick={() => void submit()}
-                  className="w-full sm:w-auto sm:min-w-[140px] font-semibold"
-                >
-                  {busy ? "提交中…" : "提交译文"}
-                </Button>
-              </div>
+      <div className="grid gap-3 sm:gap-4 lg:grid-cols-2 lg:items-start">
+        {/* 题面 */}
+        <Card c={c} data-testid="translation-prompt">
+          <div className="flex min-h-[168px] flex-col justify-center px-4 py-8 text-center sm:px-8 sm:py-10">
+            <div className="mb-2 flex flex-wrap items-center justify-center gap-2">
+              <span className="text-xs font-semibold tracking-[0.14em]" style={{ color: c.accent }}>
+                {current.direction === "en2zh" ? "EN → ZH" : "ZH → EN"}
+              </span>
+              {current.kind === "review" && (
+                <span className="rounded-md px-1.5 py-0.5 text-xs font-medium" style={{ background: c.accentDim, color: c.accent }}>
+                  错题复习
+                </span>
+              )}
+              {current.kind === "review" && current.previousIssues.length > 0 && (
+                <span className="truncate text-xs" style={{ color: c.fgMuted }}>
+                  · {current.previousIssues.map((item) => ERROR_LABELS[item.category]).join("、")}
+                </span>
+              )}
             </div>
-            {message && <p className="text-xs sm:text-sm" style={{ color: c.danger }}>{message}</p>}
-          </>
-        ) : (
-          <>
-            <DiffFeedbackCard c={c} answer={answer} evaluation={evaluation} />
-            {shouldAutoAdvance(evaluation.verdict) && !holdAdvance ? (
-              <AutoAdvance c={c} onStay={() => setHoldAdvance(true)} />
-            ) : (
-              <Button type="button" variant="primary" c={c} className="self-center" onClick={next}>
-                下一题
-              </Button>
-            )}
-          </>
-        )}
+            <p
+              data-testid="translation-prompt-text"
+              className="mx-auto w-full break-words text-2xl font-bold leading-snug tracking-tight sm:text-3xl"
+              style={{ color: c.fg }}
+            >
+              {prompt}
+            </p>
+            <p className="mt-4 text-xs" style={{ color: c.fgMuted }}>
+              {current.direction === "en2zh" ? "用中文复述这句话的意思" : "用英文把这句话写出来"}
+            </p>
+          </div>
+        </Card>
+
+        {/* 作答与反馈 */}
+        <div className="flex flex-col gap-3 sm:gap-4">
+          {!evaluation ? (
+            <>
+              <Card c={c}>
+                <div className="p-3.5 sm:p-4 md:p-5">
+                  <div className="mb-2 flex items-center justify-between gap-2">
+                    <label htmlFor="translation-answer" className="text-xs font-semibold sm:text-sm" style={{ color: c.fg }}>
+                      你的译文
+                    </label>
+                    <span className="text-xs zen-tnum" style={{ color: c.fgMuted }}>
+                      Enter 提交 · Shift+Enter 换行
+                    </span>
+                  </div>
+                  <textarea
+                    id="translation-answer"
+                    data-testid="translation-answer"
+                    aria-label="你的翻译"
+                    rows={4}
+                    ref={answerInputRef}
+                    value={answer}
+                    onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
+                    onKeyDown={onAnswerKeyDown}
+                    placeholder="在这里输入你的译文…"
+                    className="w-full resize-y rounded-xl border px-3 py-2 text-base leading-relaxed outline-none transition focus:border-[var(--accent-primary)] focus:ring-4 focus:ring-[var(--accent-primary)]/15 min-h-[96px] md:min-h-[132px]"
+                    style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg, caretColor: c.accent }}
+                  />
+                  <div className="mt-3 flex items-center justify-between gap-3">
+                    <p className="text-xs" style={{ color: message ? c.danger : c.fgMuted }}>
+                      {message || "不必追求一次完美，先写出你的版本。"}
+                    </p>
+                    <Button
+                      type="button"
+                      variant="primary"
+                      c={c}
+                      aria-label="提交翻译"
+                      disabled={busy || !answer.trim()}
+                      onClick={() => void submit()}
+                      className="shrink-0 font-semibold"
+                    >
+                      {busy ? "提交中…" : "提交译文"}
+                    </Button>
+                  </div>
+                </div>
+              </Card>
+            </>
+          ) : (
+            <>
+              <DiffFeedbackCard c={c} answer={answer} evaluation={evaluation} />
+              {shouldAutoAdvance(evaluation.verdict) && !holdAdvance ? (
+                <AutoAdvance c={c} onStay={() => setHoldAdvance(true)} />
+              ) : (
+                <Button type="button" variant="primary" c={c} className="self-center" onClick={next}>
+                  下一题
+                </Button>
+              )}
+            </>
+          )}
+        </div>
       </div>
     </div>
   );

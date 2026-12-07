@@ -1,9 +1,9 @@
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
-import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
+import { ReaderToolDock } from "../components/reading/ReaderLayout";
 import { Card } from "../components/ui";
 import { filterChipClassName, filterChipStyle } from "../components/ui/styles";
 import { addUserChunk } from "../features/chunks/chunksStore";
@@ -174,7 +174,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [vocabMastered, setVocabMastered] = useState<Set<string>>(() => loadVocabProgress().mastered);
   const [activeVocabCard, setActiveVocabCard] = useState<VocabCardAnchor | null>(null);
   const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
-  const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
 
   const videoStageRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -185,17 +184,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const controlsTimerRef = useRef<number | null>(null);
   const pendingSeekSecRef = useRef<number | null>(null);
   const skipNextAutoScrollRef = useRef(false);
-
-  useEffect(() => {
-    if (!toolsDrawerOpen) return;
-    const onPointerDown = (event: PointerEvent) => {
-      if (toolsDrawerRef.current && !toolsDrawerRef.current.contains(event.target as Node)) {
-        setToolsDrawerOpen(false);
-      }
-    };
-    document.addEventListener("pointerdown", onPointerDown, true);
-    return () => document.removeEventListener("pointerdown", onPointerDown, true);
-  }, [toolsDrawerOpen]);
 
   useEffect(() => {
     const updateOrientation = () => setPortraitViewport(window.innerHeight > window.innerWidth);
@@ -588,19 +576,19 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     <div
       className={
         videoSrc
-          ? `${cssLandscapeFs ? "" : "zen-page-enter "}-mx-3 -my-3 sm:-mx-4 sm:-my-4 px-1 pt-1.5 pb-1.5 sm:px-2 h-[calc(100dvh-3.5rem)] flex flex-col gap-1.5 overflow-hidden md:-mx-7 md:-my-6 md:px-2.5 md:pt-2 md:pb-2 ${
-              !pcDockCollapsed ? "lg:pr-[6.75rem] lg:pl-1.5" : "lg:px-2"
-            }`
+          ? `${cssLandscapeFs ? "" : "zen-page-enter "}-mx-3 -my-3 sm:-mx-4 sm:-my-4 px-1 pt-1.5 pb-1.5 sm:px-2 h-[calc(100dvh-3.5rem)] flex flex-col gap-1.5 overflow-hidden md:-mx-7 md:-my-6 md:px-2.5 md:pt-2 md:pb-2 lg:px-2`
           : "space-y-4 pb-8 zen-page-enter"
       }
     >
       {!videoSrc ? (
-        <EnglishPageHeader
-          c={c}
-          eyebrow="CINEMA & SERIES STUDIO"
-          title="影视精听"
-          description="选择美剧或电影，点击字幕开始精听。"
-        />
+        <div className="container-page">
+          <EnglishPageHeader
+            c={c}
+            eyebrow="CINEMA & SERIES STUDIO"
+            title="影视精听"
+            description="选择美剧或电影，点击字幕开始精听。"
+          />
+        </div>
       ) : null}
 
       {statusMessage && (
@@ -913,23 +901,14 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           </div>
         </Card>
 
-        {!pcDockCollapsed && (
-          <div
-            className="hidden lg:flex absolute left-full top-1/2 -translate-y-1/2 ml-3 z-40 w-[92px] flex-col gap-1.5 rounded-2xl p-1.5 zen-card zen-glass"
-            style={{ borderColor: c.border }}
-          >
-            {renderShowsTools()}
-            <button
-              type="button"
-              onClick={() => setPcDockCollapsed(true)}
-              title="收起右侧工具栏"
-              className="w-full rounded-lg py-0.5 text-xs opacity-65 hover:opacity-100 cursor-pointer"
-              style={{ color: c.fgMuted }}
-            >
-              收起 ›
-            </button>
-          </div>
-        )}
+        <ReaderToolDock
+          c={c}
+          drawerOpen={toolsDrawerOpen}
+          onDrawerOpenChange={setToolsDrawerOpen}
+          drawerRef={toolsDrawerRef}
+        >
+          {renderShowsTools()}
+        </ReaderToolDock>
       </div>
       ) : (() => {
         /* Cinema Poster Show Library (2-layer: Canvas -> Poster Cards) */
@@ -994,12 +973,12 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                     />
 
                     {/* Top Badges */}
-                    <div className="absolute top-2.5 inset-x-2.5 flex items-center justify-between gap-2">
-                      <span className="rounded-md bg-black/55 px-2 py-0.5 font-mono text-xs font-semibold text-white backdrop-blur-sm">
+                    <div className="absolute top-2 inset-x-2 flex items-center justify-between gap-1.5">
+                      <span className="rounded-md bg-black/55 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-white backdrop-blur-sm sm:text-[11px]">
                         {isSeries ? `美剧 · ${String(idx + 1).padStart(2, "0")}` : "电影"}
                       </span>
                       <span
-                        className="rounded-md px-2 py-0.5 text-xs font-medium backdrop-blur-sm"
+                        className="rounded-md px-1.5 py-0.5 text-[10px] font-medium backdrop-blur-sm sm:text-[11px]"
                         style={{
                           background: item.subtitleUrl ? "rgba(29, 35, 31, 0.78)" : "rgba(0, 0, 0, 0.55)",
                           color: "#fff",
@@ -1011,7 +990,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
                     {/* Center Hover Play Button */}
                     <div className="absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-200 group-hover:opacity-100">
-                      <span className="grid size-11 place-items-center rounded-full bg-white/90 text-[#14171F] shadow-lg backdrop-blur-sm">
+                      <span className="grid size-9 place-items-center rounded-full bg-white/90 text-[#14171F] shadow-lg backdrop-blur-sm">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="ml-0.5">
                           <polygon points="6 4 20 12 6 20 6 4" />
                         </svg>
@@ -1020,21 +999,21 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   </div>
 
                   {/* Clean Card Footer */}
-                  <div className="px-4 py-3.5 flex items-center justify-between gap-3">
+                  <div className="flex items-center justify-between gap-2 px-2.5 py-2">
                     <div className="min-w-0">
-                      <p className="text-[15px] font-semibold truncate" style={{ color: c.fg }}>
+                      <p className="truncate text-[13px] font-semibold leading-snug sm:text-sm" style={{ color: c.fg }}>
                         {item.title}
                       </p>
-                      <p className="mt-0.5 text-xs" style={{ color: c.fgMuted }}>
+                      <p className="mt-0.5 truncate text-[11px] sm:text-xs" style={{ color: c.fgMuted }}>
                         {isSeries ? "美剧剧集" : "完整电影"} · {item.subtitleUrl ? "点击进入精听" : "无外挂字幕"}
                       </p>
                     </div>
                     <span
-                      className="grid size-8 shrink-0 place-items-center rounded-full transition-colors"
+                      className="hidden size-6 shrink-0 place-items-center rounded-full transition-colors sm:grid"
                       style={{ background: c.accentDim, color: c.accent }}
                       aria-hidden="true"
                     >
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M5 12h14M13 5l7 7-7 7" />
                       </svg>
                     </span>
@@ -1055,7 +1034,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 : [{ key: "series", title: "美剧", subtitle: `${seriesCount} 集剧集`, items: seriesItems }];
 
           return (
-        <section className="space-y-6">
+        <section className="container-page space-y-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>
               MEDIA LIBRARY · {filteredCount} 部作品
@@ -1099,14 +1078,14 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
               {sections.map((sec) => (
                 <div key={sec.key} className="space-y-3.5">
                   <div className="flex items-baseline justify-between gap-2 border-b pb-2" style={{ borderColor: c.borderSub }}>
-                    <h2 className="text-base font-semibold tracking-tight" style={{ color: c.fg }}>
+                    <h2 className="text-[15px] font-semibold tracking-tight" style={{ color: c.fg }}>
                       {sec.title}
                     </h2>
                     <span className="text-xs font-medium" style={{ color: c.fgMuted }}>
                       {sec.subtitle}
                     </span>
                   </div>
-                  <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                  <div className="grid grid-cols-2 gap-2.5 sm:gap-3 md:grid-cols-3 lg:grid-cols-4">
                     {sec.items.map((item, idx) => renderShowCard(item, idx))}
                   </div>
                 </div>
@@ -1116,34 +1095,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         </section>
           );
         })()}
-      {videoSrc && typeof document !== "undefined" && createPortal(
-        <div className={`fixed right-0 top-1/2 -translate-y-1/2 z-[45] ${!pcDockCollapsed ? "lg:hidden" : ""}`}>
-          {toolsDrawerOpen ? (
-            <div
-              ref={toolsDrawerRef}
-              className="relative z-50 mr-2 w-[96px] flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass"
-              style={{ borderColor: c.border }}
-            >
-              {renderShowsTools()}
-            </div>
-          ) : (
-            <button
-              type="button"
-              onClick={() => {
-                if (pcDockCollapsed && window.innerWidth >= 1024) setPcDockCollapsed(false);
-                else setToolsDrawerOpen(true);
-              }}
-              aria-label="展开操作栏"
-              title="展开操作栏"
-              className="w-2 sm:w-2.5 h-16 rounded-l-md flex items-center justify-center shadow-md cursor-pointer opacity-80 hover:opacity-100 hover:w-3 transition-all"
-              style={{ background: c.accent, color: c.accentFg }}
-            >
-              <span className="w-0.5 h-7 rounded-full bg-white/85" />
-            </button>
-          )}
-        </div>,
-        document.body,
-      )}
       <VocabCardPopover
         c={c}
         card={activeVocabCard}

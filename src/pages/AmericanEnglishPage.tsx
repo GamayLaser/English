@@ -94,7 +94,6 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const [spreadLayout, setSpreadLayout] = useState(INITIAL_SPREAD_LAYOUT);
   const [immersive, setImmersive] = useState(false);
   const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
-  const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
   const [showVocabHints, setShowVocabHints] = useState(true);
   const [showZh, setShowZh] = useState(() => workspaceStorage.getItem(SHOW_ZH_KEY) === "1");
   const [bookFlip, setBookFlip] = useState<{ dir: "next" | "prev"; key: number } | null>(null);
@@ -509,7 +508,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
 
   return (
     <>
-      <ReaderStage immersive={immersive} dockOpen={!pcDockCollapsed}>
+      <ReaderStage immersive={immersive}>
         <ReaderBook
           c={c}
           cardRef={spreadCardRef}
@@ -578,8 +577,6 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
           dock={
             <ReaderToolDock
               c={c}
-              collapsed={pcDockCollapsed}
-              onCollapsedChange={setPcDockCollapsed}
               drawerOpen={toolsDrawerOpen}
               onDrawerOpenChange={setToolsDrawerOpen}
               drawerRef={toolsDrawerRef}

@@ -202,7 +202,7 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
   }
 
   return (
-    <div className="max-w-6xl mx-auto space-y-4 pb-8 zen-page-enter">
+    <div className="container-page space-y-4 pb-8 zen-page-enter">
       <EnglishPageHeader
         c={c}
         eyebrow="ADMIN CONSOLE"

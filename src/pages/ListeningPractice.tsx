@@ -208,7 +208,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   }
 
   return (
-    <div className="container-focus flex flex-col gap-3 sm:gap-5 pb-8 zen-page-enter">
+    <div className="container-page flex flex-col gap-3 sm:gap-5 pb-8 zen-page-enter">
       <EnglishPageHeader
         c={c}
         eyebrow="LISTENING DICTATION"

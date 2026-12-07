@@ -141,7 +141,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
   const unmasteredInView = filteredChunks.filter((ch) => !ch.mastered).length;
 
   return (
-    <div className="max-w-6xl mx-auto space-y-4 pb-8 zen-page-enter">
+    <div className="container-page space-y-4 pb-8 zen-page-enter">
       <EnglishPageHeader
         c={c}
         eyebrow="MY CHUNKS · 个人语块本"
