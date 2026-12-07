@@ -347,11 +347,10 @@ export function ReaderToolDivider({ c }: { c: ThemeColors }) {
 /** 阅读器、影视工具栏共用的浮动按钮尺寸与拖拽边界。 */
 const TOOL_FAB_SIZE = 40;
 const TOOL_FAB_EDGE = 10;
-/** 贴边停留后收起的竖条尺寸（别太窄，保证好点）。 */
+/** 贴边收起的竖条尺寸（别太窄，保证好点）。 */
 const TOOL_DOCK_WIDTH = 20;
 const TOOL_DOCK_HEIGHT = 64;
-const TOOL_DOCK_DELAY_MS = 3000;
-const TOOL_EDGE_LOCK = 48;
+const TOOL_EDGE_LOCK = 56;
 const TOOL_PANEL_WIDTH = 150;
 const TOOL_PANEL_GAP = 10;
 const TOOL_FAB_POS_KEY = "workspace:tool-fab-pos-v1";
@@ -369,15 +368,15 @@ function viewportBounds(): ToolBounds {
   return { left: TOOL_FAB_EDGE, right: w - TOOL_FAB_EDGE, top: TOOL_FAB_EDGE, bottom: h - TOOL_FAB_EDGE };
 }
 
-/** PC 端把按钮限制在正文/书页范围内，而不是贴到窗口边缘。 */
+/** PC 端把按钮限制在正文/书页范围内，而不是贴到窗口边缘；左右不留内缩，收起时才能真正贴到最边上。 */
 function measureToolBounds(element: HTMLElement | null): ToolBounds {
   const base = viewportBounds();
   if (!element) return base;
   const rect = element.getBoundingClientRect();
   if (!rect.width || !rect.height) return base;
   return {
-    left: Math.max(base.left, rect.left + 16),
-    right: Math.min(base.right, rect.right - 16),
+    left: Math.max(base.left, rect.left),
+    right: Math.min(base.right, rect.right),
     top: Math.max(base.top, rect.top + 16),
     bottom: Math.min(base.bottom, rect.bottom - 16),
   };
@@ -468,7 +467,6 @@ export function ReaderToolDock({
   const [dragging, setDragging] = useState(false);
   const [docked, setDocked] = useState<"left" | "right" | null>(null);
   const [panelHeight, setPanelHeight] = useState(0);
-  const dockTimerRef = useRef<number | null>(null);
   const dragRef = useRef<{
     pointerId: number;
     startX: number;
@@ -476,6 +474,7 @@ export function ReaderToolDock({
     originX: number;
     originY: number;
     moved: boolean;
+    fromDock: boolean;
   } | null>(null);
 
   const setPos = (next: ToolPosition) => {
@@ -483,32 +482,10 @@ export function ReaderToolDock({
     setPosState(next);
   };
 
-  const cancelDockTimer = useCallback(() => {
-    if (dockTimerRef.current !== null) {
-      window.clearTimeout(dockTimerRef.current);
-      dockTimerRef.current = null;
-    }
-  }, []);
-
-  /** 贴边停留三秒后收成竖条。 */
-  const scheduleDock = useCallback(
-    (side: "left" | "right") => {
-      cancelDockTimer();
-      dockTimerRef.current = window.setTimeout(() => {
-        dockTimerRef.current = null;
-        setDocked(side);
-      }, TOOL_DOCK_DELAY_MS);
-    },
-    [cancelDockTimer],
-  );
-
-  useEffect(() => cancelDockTimer, [cancelDockTimer]);
-
-  // 面板打开期间不收成竖条；关闭后若仍贴着边，再重新计时。
+  // 面板打开期间不收成竖条。
   useEffect(() => {
-    cancelDockTimer();
     if (drawerOpen) setDocked(null);
-  }, [drawerOpen, cancelDockTimer]);
+  }, [drawerOpen]);
 
   const refreshBounds = useCallback(() => {
     const next = measureToolBounds(boundsRef?.current ?? null);
@@ -559,16 +536,16 @@ export function ReaderToolDock({
 
   const onFabPointerDown = (event: ReactPointerEvent<HTMLButtonElement>) => {
     if (event.pointerType === "mouse" && event.button !== 0) return;
-    cancelDockTimer();
-    if (docked) return;
     event.currentTarget.setPointerCapture?.(event.pointerId);
+    const rect = event.currentTarget.getBoundingClientRect();
     dragRef.current = {
       pointerId: event.pointerId,
       startX: event.clientX,
       startY: event.clientY,
-      originX: posRef.current.x,
-      originY: posRef.current.y,
+      originX: rect.left,
+      originY: rect.top,
       moved: false,
+      fromDock: docked !== null,
     };
     setDragging(true);
   };
@@ -580,6 +557,8 @@ export function ReaderToolDock({
     const dy = event.clientY - drag.startY;
     if (!drag.moved && Math.hypot(dx, dy) < 4) return;
     drag.moved = true;
+    // 从竖条往外拖就还原成圆钮，避免吸上去之后动不了。
+    if (drag.fromDock) setDocked(null);
     setPos(clampToolPosition({ x: drag.originX + dx, y: drag.originY + dy }, boundsRefState.current));
   };
 
@@ -590,7 +569,12 @@ export function ReaderToolDock({
     setDragging(false);
     if (cancelled) return;
     if (!drag.moved) {
-      onDrawerOpenChange(!drawerOpen);
+      if (drag.fromDock) {
+        setDocked(null);
+        onDrawerOpenChange(true);
+      } else {
+        onDrawerOpenChange(!drawerOpen);
+      }
       return;
     }
     const area = boundsRefState.current;
@@ -599,13 +583,14 @@ export function ReaderToolDock({
     const nearRight = area.right - (current.x + TOOL_FAB_SIZE) <= TOOL_EDGE_LOCK;
     const side = nearLeft ? "left" : nearRight ? "right" : null;
     if (side) {
+      // 松手立即贴到最边上，并收成竖条。
       setPos({
         x: side === "left" ? area.left : area.right - TOOL_FAB_SIZE,
         y: current.y,
       });
-      scheduleDock(side);
+      setDocked(side);
     } else {
-      cancelDockTimer();
+      setDocked(null);
     }
     try {
       localStorage.setItem(TOOL_FAB_POS_KEY, JSON.stringify(posRef.current));
@@ -645,11 +630,6 @@ export function ReaderToolDock({
   );
   const panelMaxHeight = Math.max(160, bounds.bottom - panelTop);
 
-  const expandFromDock = () => {
-    setDocked(null);
-    onDrawerOpenChange(true);
-  };
-
   if (typeof document === "undefined") return null;
 
   return createPortal(
@@ -664,16 +644,15 @@ export function ReaderToolDock({
         aria-expanded={drawerOpen}
         title={
           isDocked
-            ? "展开操作栏"
+            ? "点击展开操作栏，往外拖可拿开"
             : drawerOpen
               ? "收起操作栏"
-              : "打开操作栏（拖动到边缘停留三秒会自动贴边收起）"
+              : "打开操作栏（拖到左右边缘松手会自动贴边收起）"
         }
-        onPointerDown={isDocked ? undefined : onFabPointerDown}
-        onPointerMove={isDocked ? undefined : onFabPointerMove}
-        onPointerUp={isDocked ? undefined : (event) => finishDrag(event)}
-        onPointerCancel={isDocked ? undefined : (event) => finishDrag(event, true)}
-        onClick={isDocked ? expandFromDock : undefined}
+        onPointerDown={onFabPointerDown}
+        onPointerMove={onFabPointerMove}
+        onPointerUp={(event) => finishDrag(event)}
+        onPointerCancel={(event) => finishDrag(event, true)}
         className="zen-tool-fab fixed z-[60] grid touch-none select-none place-items-center"
         style={{
           left: fabLeft,
