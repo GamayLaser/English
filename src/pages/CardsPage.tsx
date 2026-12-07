@@ -512,7 +512,9 @@ const SentenceCardItem = memo(function SentenceCardItem({
           </button>
         </div>
       </div>
-      <p className="sentence-definition">{item.definition}</p>
+      {item.definition && item.definition !== item.topic && (
+        <p className="sentence-definition">{item.definition}</p>
+      )}
       {(() => {
         const lines = dialogueLines(item);
         const showDialogue =
