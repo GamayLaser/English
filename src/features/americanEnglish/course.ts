@@ -16,9 +16,9 @@ export interface CourseEntry {
   englishTitle?: string; chineseTitle?: string;
   status?: CourseStatus; duration?: number;
 }
-export interface CourseCue { id: string; text: string; startSec: number; endSec: number }
+export interface CourseCue { id: string; text: string; zh?: string; startSec: number; endSec: number }
 export interface CourseLesson extends CourseEntry {
-  duration: number; content: string; cues: CourseCue[];
+  duration: number; content: string; contentZh?: string; titleZh?: string; cues: CourseCue[];
   quality: { status: "ready"; method?: string; automaticChecksOnly?: boolean };
 }
 export const COURSE_CATALOGUE: CourseEntry[] = CATEGORIES.flatMap(category =>

@@ -62,7 +62,7 @@ export type PodcastEpisodeContent = {
 };
 
 export const DEFAULT_PODCAST_ID = "ep-001";
-export const PODCAST_DATA_REVISION = "20261206-englishpod-punct-v2";
+export const PODCAST_DATA_REVISION = "20261207-englishpod-zh-v1";
 
 const LAST_PODCAST_KEY = "english:last-podcast-ep-v1";
 const COMPLETED_PODCASTS_KEY = "english:completed-podcasts-v1";
@@ -70,7 +70,7 @@ const PODCAST_FONT_IDX_KEY = "english:podcast-font-idx-v1";
 const PODCAST_RATE_KEY = "english:podcast-rate-v1";
 const PODCAST_SHOW_ZH_KEY = "english:podcast-show-zh-v1";
 const PODCAST_INDEX_CACHE_KEY = "podcast:index-cache-v4";
-const PODCAST_LAST_EP_CACHE_KEY = "podcast:last-ep-cache-v3";
+const PODCAST_LAST_EP_CACHE_KEY = "podcast:last-ep-cache-v4";
 const EPISODE_CACHE = new Map<string, PodcastEpisodeContent>();
 const EPISODE_PROMISES = new Map<string, Promise<PodcastEpisodeContent>>();
 let indexCache: PodcastIndex | null = null;

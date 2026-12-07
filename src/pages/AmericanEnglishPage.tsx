@@ -68,6 +68,7 @@ function loadCourseFontIdx(): number {
 type CourseCueRowProps = {
   id: string;
   text: string;
+  zh?: string;
   active: boolean;
   fontSize: number;
   lineHeight: number;
@@ -84,6 +85,7 @@ type CourseCueRowProps = {
 
 const CourseCueRow = memo(function CourseCueRow({
   text,
+  zh,
   active,
   fontSize,
   lineHeight,
@@ -135,6 +137,7 @@ const CourseCueRow = memo(function CourseCueRow({
           onOpen={(entry, event) => onOpenVocab(entry, event, text)}
         />
       </p>
+      {zh && <p lang="zh-CN" className="mt-1 pr-7 select-text" style={{ color: c.fgMuted, fontSize: `${Math.max(14, fontSize - 3)}px`, lineHeight: 1.8 }}>{zh}</p>}
       <button
         type="button"
         onClick={(e) => {
@@ -181,6 +184,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
   const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
   const [showVocabHints, setShowVocabHints] = useState(true);
+  const [showZh, setShowZh] = useState(() => workspaceStorage.getItem("english:englishpod-show-zh-v1") === "1");
   const [bookFlip, setBookFlip] = useState<{ dir: "next" | "prev"; key: number } | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [seekArmed, setSeekArmed] = useState(false);
@@ -282,7 +286,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
     spreadTrackRef,
     setSpreadLayout,
     setSpreadPage,
-    `${lesson?.id ?? ""}:${fontIdx}:${immersive}:${showVocabHints}:${cues.length}:${dualSpreadActive}`,
+    `${lesson?.id ?? ""}:${fontIdx}:${immersive}:${showVocabHints}:${showZh}:${cues.length}:${dualSpreadActive}`,
   );
 
   const turnSpread = useCallback(
@@ -516,10 +520,10 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   }, []);
 
   const saveCue = useCallback(
-    (text: string) => {
+    (text: string, zh = "") => {
       addUserChunk({
         en: text,
-        zh: "",
+        zh,
         context: selected.title,
         source: "podcast",
         sourceRef: selected.title,
@@ -559,6 +563,12 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
       <>
         {chip("目录", () => { setTocOpen((o) => !o); setToolsDrawerOpen(false); }, tocOpen)}
         {chip("波浪线", () => setShowVocabHints((v) => !v), showVocabHints)}
+        {englishPod && cues.some((cue) => cue.zh) && chip(showZh ? "隐藏中文" : "显示中文", () => {
+          setShowZh((value) => {
+            workspaceStorage.setItem("english:englishpod-show-zh-v1", value ? "0" : "1");
+            return !value;
+          });
+        }, showZh)}
         {chip(`字号 ${fontStyle.label}`, () => {
           setFontIdx((idx) => {
             const next = (idx + 1) % READING_FONT_SIZES.length;
@@ -608,6 +618,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
       >
         {selected.title}
       </h1>
+      {englishPod && showZh && lesson?.titleZh && <p lang="zh-CN" className="mt-1.5 text-sm" style={{ color: c.fgMuted }}>{lesson.titleZh}</p>}
       {!immersive && (
         <p className="mt-1.5 text-xs zen-tnum" style={{ color: c.fgMuted }}>
           {cues.length} 句 · {activeIdx + 1}/{entries.length}
@@ -756,6 +767,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
                           key={cue.id}
                           id={cue.id}
                           text={cue.text}
+                          zh={englishPod && showZh ? cue.zh : undefined}
                           active={(isPlaying || seekArmed) && idx === activeCueIndex}
                           fontSize={fontStyle.size}
                           lineHeight={fontStyle.lineHeight}
@@ -766,7 +778,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
                           tokens={episodeTokensByKey.get(cue.id)}
                           activeLineRef={idx === activeCueIndex ? activeLineRef : undefined}
                           onJump={() => jumpToCue(idx)}
-                          onSave={() => saveCue(cue.text)}
+                          onSave={() => saveCue(cue.text, cue.zh)}
                           onOpenVocab={openVocabCard}
                         />
                       ))}
