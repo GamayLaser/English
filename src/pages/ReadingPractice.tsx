@@ -172,7 +172,7 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
                 {segment.text}
               </span>
               <span
-                className="group absolute left-1/2 top-[calc(100%+0.15rem)] inline-flex -translate-x-1/2 items-center whitespace-nowrap font-sans text-xs font-medium leading-none"
+                className="group absolute left-1/2 top-[calc(100%+0.15rem)] z-10 inline-flex -translate-x-1/2 items-center whitespace-nowrap font-sans text-xs font-medium leading-none"
                 style={{ color: c.accent }}
               >
                 <span>{segment.translation}</span>
@@ -180,11 +180,12 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
                   type="button"
                   onPointerDown={(e) => e.stopPropagation()}
                   onMouseUp={(e) => e.stopPropagation()}
+                  onTouchEnd={(e) => e.stopPropagation()}
                   onClick={(e) => {
                     e.stopPropagation();
                     onRemoveNote(matchingLineIds, segment.text, startIndex, segment.originalAnnotation);
                   }}
-                  className="ml-1 inline-flex items-center justify-center px-1 py-0.5 text-[11px] leading-none opacity-75 hover:opacity-100 cursor-pointer"
+                  className="ml-1 inline-flex items-center justify-center px-1.5 py-1 text-[11px] leading-none opacity-80 hover:opacity-100 cursor-pointer"
                   style={{ color: c.accent }}
                   aria-label={`删除 ${segment.text} 的释义`}
                 >

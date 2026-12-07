@@ -123,7 +123,16 @@ export function upsertAnnotation(input: Omit<ReadingAnnotation, "createdAt">): R
 export function removeAnnotation(articleId: string, lineId: string, selectedText: string, startIndex?: number): ReadingProgress {
   const progress = loadReadingProgress(articleId);
   const target = normalizeAnnotation(selectedText);
-  const next = { ...progress, annotations: progress.annotations.filter((item) => item.lineId !== lineId || normalizeAnnotation(item.selectedText) !== target || (startIndex !== undefined && item.startIndex !== startIndex)), lastOpenedAt: Date.now() };
+  const next = {
+    ...progress,
+    annotations: progress.annotations.filter(
+      (item) =>
+        item.lineId !== lineId ||
+        normalizeAnnotation(item.selectedText) !== target ||
+        (startIndex !== undefined && item.startIndex !== undefined && item.startIndex !== startIndex),
+    ),
+    lastOpenedAt: Date.now(),
+  };
   saveProgress(articleId, next);
   return next;
 }
