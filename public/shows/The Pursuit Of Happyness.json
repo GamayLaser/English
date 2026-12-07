@@ -1,7 +1,8 @@
 {
   "title": "The Pursuit Of Happyness",
   "subtitleLanguages": [
-    "en"
+    "en",
+    "zh"
   ],
   "cueGranularity": "aligned"
 }

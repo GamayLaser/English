@@ -1,1835 +1,2294 @@
 1
 00:00:03,240 --> 00:00:05,520
 Now we're looking for two binomials
+现在我们要找两个二项式，
 
 2
 00:00:05,520 --> 00:00:08,520
 that multiply to get the given trinomial.
+使它们的乘积等于给定的三项式。
 
 3
 00:00:08,600 --> 00:00:09,680
 Whenever I wasn't being
+每当我的大脑在智力上
 
 4
 00:00:09,680 --> 00:00:11,240
 challenged intellectually,
+没有受到足够挑战时，
 
 5
 00:00:11,400 --> 00:00:14,540
 my brain was more than happy to step up and accommodate.
+它就会非常乐意主动出击、自娱自乐。
 
 6
 00:00:14,820 --> 00:00:17,340
 It was like having the perfect playmate in my skull.
+就好像我的颅骨里住着一位完美的玩伴。
 
 7
 00:00:18,144 --> 00:00:20,062
 N n
+嗯嗯。
 
 8
 00:00:21,720 --> 00:00:25,020
 sir, the cobe satellite is going into an uncontrolled spin.
+长官，COBE卫星正在进入失控自旋状态。
 
 9
 00:00:25,240 --> 00:00:26,120
 So fix it!
+那就修好它！
 
 10
 00:00:26,240 --> 00:00:28,500
 We can't. Our computer programs weren't designed
+我们做不到，我们的计算机程序并不是
 
 11
 00:00:28,500 --> 00:00:29,860
 to handle a chaotic system.
+为处理混沌系统而设计的。
 
 12
 00:00:29,940 --> 00:00:32,460
 Darn it! If only someone could calculate the maneuver
+该死！要是有人能算出变轨参数
 
 13
 00:00:32,460 --> 00:00:33,500
 and make it stable again!
+让它重新稳定下来就好了！
 
 14
 00:00:33,780 --> 00:00:35,240
 There is someone.
+确实有这么一个人。
 
 15
 00:00:36,360 --> 00:00:37,420
 And it's me.
+那就是我。
 
 16
 00:00:38,150 --> 00:00:39,320
 You're just a kid.
+你只是个孩子。
 
 17
 00:00:39,770 --> 00:00:41,709
 A kid who knows to add an x-cubed term
+一个知道在简谐振子方程里
 
 18
 00:00:41,870 --> 00:00:43,700
 to a simple harmonic oscillator.
+加上一个x立方项的孩子。
 
 19
 00:00:43,810 --> 00:00:46,100
 If you extend the solar panel by one meter,
+只要你们把太阳能电池板伸长一米，
 
 20
 00:00:46,230 --> 00:00:47,420
 you'll save your satellite.
+就能拯救你们的卫星。
 
 21
 00:00:48,510 --> 00:00:50,330
 You heard him. Do it!
+听到他说的了，照做！
 
 22
 00:00:51,594 --> 00:00:53,596
 Right away. Sheldon?
+马上执行。谢尔顿？
 
 23
 00:00:53,600 --> 00:00:54,280
 Sheldon?
+谢尔顿？
 
 24
 00:00:56,160 --> 00:00:58,100
 Were you paying attention to anything I said?
+我刚才讲的内容你听进去哪怕一点了吗？
 
 25
 00:00:58,360 --> 00:00:58,820
 Yes.
+听进去了。
 
 26
 00:00:59,200 --> 00:01:00,228
 Then what'd I say?
+那我刚才说了什么？
 
 27
 00:01:00,400 --> 00:01:02,000
 When factoring a trinomial
+在对三项式进行因式分解时，
 
 28
 00:01:02,000 --> 00:01:03,980
 where the leading coefficient isn't one,
+如果首项系数不为1，
 
 29
 00:01:04,180 --> 00:01:06,060
 it must be written in descending order
+就必须按照降幂排列，
 
 30
 00:01:06,060 --> 00:01:08,040
 from highest power to lowest power.
+从最高次幂排到最低次幂。
 
 31
 00:01:08,400 --> 00:01:10,696
 Well... yeah.
+呃……没错。
 
 32
 00:01:12,710 --> 00:01:14,460
 You'll save your satellite.
+就能拯救你们的卫星。
 
 33
 00:01:14,770 --> 00:01:16,710
 You heard him. Do it!
+听到他说的了，照做！
 
 34
 00:01:22,420 --> 00:01:24,760
 It worked. The satellite is stable!
+奏效了！卫星稳定下来了！
 
 35
 00:01:24,835 --> 00:01:25,962
 Yes!
+太棒了！
 
 36
 00:01:29,757 --> 00:01:30,758
 Thanks, kid.
+谢谢你，孩子。
 
 37
 00:01:30,910 --> 00:01:32,500
 You really saved my bottom.
+你真是救了我的屁股一命。
 
 38
 00:01:33,320 --> 00:01:35,638
 Tell your bottom, "it's welcome.“
+替我跟你的屁股说一句：“不客气。”
 
 39
 00:01:38,724 --> 00:01:41,477
 ♪ nobody else is stronger than I am
+♪ 没有人比我更强大
 
 40
 00:01:41,686 --> 00:01:44,313
 ♪ yesterday I moved a mountain
+♪ 昨天我移走了一座山
 
 41
 00:01:44,522 --> 00:01:46,899
 ♪ I bet I could be your hero
+♪ 我敢说我能成为你的英雄
 
 42
 00:01:47,108 --> 00:01:49,777
 ♪ I am a mighty little man
+♪ 我是个了不起的小男子汉
 
 43
 00:01:49,986 --> 00:01:53,489
 ♪ I am a mighty little man.
+♪ 我是个了不起的小男子汉。
 
 44
 00:01:58,920 --> 00:02:02,020
 And bless our appetites, both physical and spiritual,
+也请赐福我们的胃口，无论是身体还是心灵，
 
 45
 00:02:02,140 --> 00:02:04,260
 to honor you in all we do.
+让我们在所行的一切事上荣耀您。
 
 46
 00:02:04,480 --> 00:02:05,660
 In Jesus' name.
+奉耶稣之名。
 
 47
 00:02:05,680 --> 00:02:07,560
 What happened to "bless the hands that prepared it“?
+怎么不念“也请赐福准备这顿饭的双手”了？
 
 48
 00:02:07,760 --> 00:02:08,960
 I thought I'd mix it up.
+我想换换花样。
 
 49
 00:02:09,620 --> 00:02:10,680
 I miss the old one.
+我还是怀念以前那句。
 
 50
 00:02:10,800 --> 00:02:11,400
 Me, too.
+我也是。
 
 51
 00:02:11,841 --> 00:02:13,330
 Yeah, what I like about the other one...
+是啊，我喜欢以前那句是因为……
 
 52
 00:02:13,384 --> 00:02:14,653
 And bless the hands that prepared it.
+也请赐福准备这顿饭的双手。
 
 53
 00:02:14,677 --> 00:02:16,345
 Amen. Amen.
+阿门。阿门。
 
 54
 00:02:17,570 --> 00:02:19,650
 So, how was everybody's day?
+大家都过得怎么样啊？
 
 55
 00:02:20,170 --> 00:02:21,680
 I'm done with high school.
+我不打算再上高中了。
 
 56
 00:02:22,170 --> 00:02:23,070
 What does that mean?
+这是什么意思？
 
 57
 00:02:23,350 --> 00:02:24,885
 Well, I don't learn anything there,
+嗯，我在那儿什么也学不到，
 
 58
 00:02:24,885 --> 00:02:26,080
 and I don't want to go anymore.
+而且我也不想再去了。
 
 59
 00:02:26,570 --> 00:02:28,770
 Well, where do you think you're gonna go?
+那你觉得你还能去哪儿？
 
 60
 00:02:28,830 --> 00:02:30,030
 Who cares? Let him go.
+谁在乎呢？让他去吧。
 
 61
 00:02:30,234 --> 00:02:31,760
 Shh. Well?
+嘘。说吧？
 
 62
 00:02:32,330 --> 00:02:34,630
 I've been corresponding with Dr. John sturgis
+我一直在跟东得克萨斯理工学院的
 
 63
 00:02:34,630 --> 00:02:35,910
 at east Texas tech.
+约翰·斯特吉斯博士通信。
 
 64
 00:02:36,070 --> 00:02:37,820
 He said I could audit his course.
+他说我可以去旁听他的课。
 
 65
 00:02:38,360 --> 00:02:40,703
 You're pen pals with a stranger? Is this okay?
+你在跟一个陌生人当笔友？这合适吗？
 
 66
 00:02:40,770 --> 00:02:43,980
 He's not a stranger. He's a famous scientist.
+他不是陌生人，他是一位著名的科学家。
 
 67
 00:02:44,140 --> 00:02:46,560
 He carbon-dated the oldest human feces.
+他曾用碳定年法测定过最古老的人类粪便。
 
 68
 00:02:47,040 --> 00:02:48,500
 That ain't strange.
+这确实一点也不奇怪。
 
 69
 00:02:49,230 --> 00:02:51,290
 Now, Shelly, I appreciate that you want
+听着，小谢利，我很高兴你想
 
 70
 00:02:51,297 --> 00:02:53,674
 to expand your horizons, but how would you even get there?
+拓宽自己的视野，可你怎么去那儿呢？
 
 71
 00:02:53,883 --> 00:02:54,923
 The school's an hour away.
+学校离这儿有一小时车程呢。
 
 72
 00:02:55,190 --> 00:02:56,770
 I'm working, your dad's working.
+我要上班，你爸也要上班。
 
 73
 00:02:57,040 --> 00:02:59,100
 Again, who cares? Let him go.
+再说一次，谁在乎呢？让他去吧。
 
 74
 00:02:59,400 --> 00:03:00,555
 He could hitchhike.
+他可以搭便车去啊。
 
 75
 00:03:00,558 --> 00:03:01,220
 Perfect.
+完美。
 
 76
 00:03:01,480 --> 00:03:02,920
 It's only one day a week,
+每周只有一天课，
 
 77
 00:03:03,060 --> 00:03:04,820
 and I was hoping meemaw could take me.
+我本来希望外婆能开车送我去。
 
 78
 00:03:08,230 --> 00:03:10,100
 I'm gonna start eating dinner at my house.
+我以后还是回自己家吃晚饭吧。
 
 79
 00:03:15,860 --> 00:03:17,640
 You better make a whole lot of money
+你最好以后挣大钱，
 
 80
 00:03:17,640 --> 00:03:19,460
 and take care of me when I'm old.
+等我老了好好养老送终。
 
 81
 00:03:19,880 --> 00:03:21,360
 I'm not interested in money.
+我对钱不感兴趣。
 
 82
 00:03:21,420 --> 00:03:23,320
 I'm interested in the pursuit of knowledge.
+我感兴趣的是追求知识。
 
 83
 00:03:23,780 --> 00:03:26,340
 That is the wrong thing to say to someone
+对一个牺牲周五晚上给你当专职司机的人说这种话，
 
 84
 00:03:26,340 --> 00:03:28,680
 who is spending her Friday night as your chauffeur.
+可真够不会说话的。
 
 85
 00:03:29,190 --> 00:03:32,140
 Did you know the word chauffeur is French for "stoker,"
+你知道“司机（chauffeur）”在法语里是“司炉工”的意思吗？
 
 86
 00:03:32,210 --> 00:03:34,760
 because the first automobiles were steam-powered,
+因为最早的汽车是蒸汽驱动的，
 
 87
 00:03:35,120 --> 00:03:37,040
 and the driver had to stoke the engine?
+驾驶员必须往引擎里添煤生火。
 
 88
 00:03:37,055 --> 00:03:40,110
 Right there. Why am I driving you to college
+就冲这一句，既然你什么都知道了，
 
 89
 00:03:40,110 --> 00:03:42,120
 when you already know everything?
+我干嘛还要开车送你去上大学？
 
 90
 00:03:42,630 --> 00:03:44,640
 I didn't know everything,
+我并不是什么都知道，
 
 91
 00:03:44,730 --> 00:03:46,936
 but compared to her friends at water aerobics,
+但跟她水中健身课上的那些朋友比起来，
 
 92
 00:03:47,210 --> 00:03:48,660
 I could see how it felt that way.
+我能理解她为什么会有这种错觉。
 
 93
 00:03:51,460 --> 00:03:52,920
 Okay, this is you.
+好啦，到站了。
 
 94
 00:03:54,590 --> 00:03:55,110
 Good luck.
+祝你好运。
 
 95
 00:03:56,480 --> 00:03:58,640
 Aren't you going to walk me in and get me situated?
+你不打算送我进去安顿好吗？
 
 96
 00:03:59,200 --> 00:04:00,980
 Oh, yes, of course.
+哦，是的，当然要送。
 
 97
 00:04:01,280 --> 00:04:03,240
 Right this way, my prince.
+这边请，我的小王子殿下。
 
 98
 00:04:11,530 --> 00:04:13,220
 Why are they all looking at us?
+他们干嘛都在看我们？
 
 99
 00:04:14,040 --> 00:04:15,900
 I think they're looking at you.
+我想他们是在看你。
 
 100
 00:04:16,674 --> 00:04:18,430
 Oh. Hello.
+哦，你好。
 
 101
 00:04:20,678 --> 00:04:21,918
 There you go.
+到了，就是这儿。
 
 102
 00:04:23,764 --> 00:04:25,470
 Okay, you all situated?
+好了，都安顿好了吗？
 
 103
 00:04:25,870 --> 00:04:27,220
 I believe so, yes.
+我想是的，没错。
 
 104
 00:04:27,390 --> 00:04:29,630
 I'll be right outside. Are you sure
+我就在外面等着。你确定
 
 105
 00:04:29,630 --> 00:04:32,340
 you don't want to stay and learn about quantum chromodynamics?
+不留下来一起学习量子色动力学吗？
 
 106
 00:04:32,710 --> 00:04:34,608
 And spoil the fun of you telling me all about it
+那岂不是破坏了你在回家的路上
 
 107
 00:04:34,817 --> 00:04:36,010
 on the ride home?
+滔滔不绝给我讲个没完的乐趣？
 
 108
 00:04:36,230 --> 00:04:37,040
 No way.
+绝不留下。
 
 109
 00:04:37,550 --> 00:04:38,200
 Smart.
+真聪明。
 
 110
 00:04:41,800 --> 00:04:43,284
 That's my meemaw.
+不愧是我外婆。
 
 111
 00:04:46,720 --> 00:04:48,330
 He's really ours? Thank you.
+他真的属于我们了？谢谢您。
 
 112
 00:04:48,539 --> 00:04:50,400
 Oh, come on, you done all the work.
+哦，别客气，这都是你自己的功劳。
 
 113
 00:04:50,458 --> 00:04:52,720
 Adrian, I can't believe you done this.
+艾德里安，真不敢相信你做到了。
 
 114
 00:04:53,080 --> 00:04:54,180
 Can you help me?
+你能帮帮我吗？
 
 115
 00:04:54,980 --> 00:04:55,680
 With what?
+帮什么？
 
 116
 00:04:55,920 --> 00:04:57,480
 I don't understand my homework.
+我看不懂我的作业。
 
 117
 00:04:57,680 --> 00:04:58,840
 You're asking me?
+你问我？
 
 118
 00:04:59,180 --> 00:05:00,680
 I don't understand my own homework.
+我连自己的作业都看不懂。
 
 119
 00:05:00,980 --> 00:05:02,640
 I know, but you're all I got.
+我知道，但我只能指望你了。
 
 120
 00:05:04,400 --> 00:05:05,800
 What kind of homework is it?
+是什么作业？
 
 121
 00:05:06,850 --> 00:05:07,500
 Grammar.
+语法。
 
 122
 00:05:08,320 --> 00:05:09,840
 I ain't great with grammar.
+我语法可不咋地。
 
 123
 00:05:10,380 --> 00:05:12,640
 Well, grammar's just talking, and we both talk good.
+哎呀，语法不就是说话嘛，咱俩说话都挺溜的。
 
 124
 00:05:13,600 --> 00:05:15,640
 I guess. Gimme.
+大概吧，拿来我看看。
 
 125
 00:05:19,240 --> 00:05:21,920
 There's a list of sentences, and you're supposed to say
+这里有一串句子，让你判断
 
 126
 00:05:21,920 --> 00:05:23,840
 if each one's a complete sentence or not.
+每一句是不是一个完整的句子。
 
 127
 00:05:24,440 --> 00:05:25,580
 The first one is,
+第一句是：
 
 128
 00:05:25,820 --> 00:05:27,200
 "most people in the country."
+“乡下的大多数人。”
 
 129
 00:05:28,280 --> 00:05:29,760
 That doesn't sound like a sentence.
+这听起来不像个完整的句子。
 
 130
 00:05:29,980 --> 00:05:31,700
 But ask me who drives pickup trucks.
+但你问我谁开皮卡车试试。
 
 131
 00:05:32,410 --> 00:05:34,220
 Who drives pickup trucks?
+谁开皮卡车？
 
 132
 00:05:34,630 --> 00:05:35,880
 Most people in the country.
+乡下的大多数人。
 
 133
 00:05:36,390 --> 00:05:38,090
 Well, now it does sound like one.
+嗯，这么一说听起来倒像个句子了。
 
 134
 00:05:38,350 --> 00:05:40,080
 I told you, it's confusing.
+我跟你说过，这玩意儿很绕的。
 
 135
 00:05:40,760 --> 00:05:41,880
 I can't help you.
+我帮不了你。
 
 136
 00:05:45,888 --> 00:05:48,088
 If you don't want me mixing with creed no more...
+如果你不想让我再跟克里德混在一起……
 
 137
 00:05:48,750 --> 00:05:50,400
 Do you think we're stupid?
+你觉得我们俩很蠢吗？
 
 138
 00:05:52,010 --> 00:05:53,450
 Sheldon's in college right now,
+谢尔顿现在都在上大学了，
 
 139
 00:05:53,450 --> 00:05:55,000
 and we can't figure out your homework.
+而我们连你的作业都搞不明白。
 
 140
 00:05:55,370 --> 00:05:56,270
 What do you think?
+你觉得呢？
 
 141
 00:05:57,120 --> 00:05:59,600
 Sometimes I tell myself I only look stupid
+有时候我安慰自己，我显得蠢
 
 142
 00:05:59,600 --> 00:06:00,860
 because he's so smart.
+只是因为他太聪明了。
 
 143
 00:06:03,531 --> 00:06:04,531
 Win.
+算你有理。
 
 144
 00:06:07,960 --> 00:06:08,780
 Give me the book.
+把书拿来。
 
 145
 00:06:14,640 --> 00:06:16,480
 Don't just sit there, make me a sandwich.
+别光坐着，去给我做个三明治。
 
 146
 00:06:16,877 --> 00:06:18,045
 Coming up.
+马上就来。
 
 147
 00:06:26,600 --> 00:06:28,556
 Hello. Hello.
+你好。你好。
 
 148
 00:06:29,400 --> 00:06:33,320
 Forgive me, but is that pattern a double basket weave?
+请恕我冒昧，您这织的是双层篮编花纹吗？
 
 149
 00:06:33,519 --> 00:06:35,500
 Um, I suppose so.
+嗯，我想是的吧。
 
 150
 00:06:35,840 --> 00:06:38,899
 I've always just called it a "loop-loop whoopsie-do."
+我平时都管它叫“绕一绕哎呀圈”。
 
 151
 00:06:41,360 --> 00:06:43,000
 Well, it's very impressive.
+哇，这手艺真是令人赞叹。
 
 152
 00:06:43,660 --> 00:06:44,280
 Do you knit?
+您也会织毛衣吗？
 
 153
 00:06:44,560 --> 00:06:47,420
 No, but it's always intrigued me.
+不会，但我一直对此很着迷。
 
 154
 00:06:48,070 --> 00:06:49,400
 Believe it or not,
+信不信由你，
 
 155
 00:06:49,620 --> 00:06:52,340
 the first computer was a loom.
+世界上第一台计算机其实是一台织布机。
 
 156
 00:06:53,414 --> 00:06:54,320
 Is that so?
+真的吗？
 
 157
 00:06:54,360 --> 00:06:55,060
 It is.
+千真万确。
 
 158
 00:06:56,110 --> 00:06:57,010
 Well, okay.
+好吧，那真是太好了。
 
 159
 00:06:57,470 --> 00:06:58,170
 Okay.
+是啊。
 
 160
 00:07:00,300 --> 00:07:03,465
 Well, if you'll excuse me, uh,
+好了，请失陪一下，呃，
 
 161
 00:07:03,990 --> 00:07:05,370
 I have a class to teach.
+我还有一堂课要教。
 
 162
 00:07:05,610 --> 00:07:08,320
 Oh, you must be my grandson's pen pal.
+哦，那您一定就是我外孙的笔友了。
 
 163
 00:07:08,570 --> 00:07:09,305
 I'm 5 o rry 7
+不好意思？
 
 164
 00:07:09,470 --> 00:07:10,660
 Sheldon Cooper.
+谢尔顿·库珀。
 
 165
 00:07:10,790 --> 00:07:14,055
 The nine-year-old with the flawless penmanship.
+那个字迹工整得无可挑剔的九岁男孩。
 
 166
 00:07:14,055 --> 00:07:15,769
 I look forward to meeting him.
+我一直很期待见到他。
 
 167
 00:07:16,070 --> 00:07:17,860
 Well, he's right in there. You can't miss him.
+哦，他就在里面呢，您一眼就能认出来。
 
 168
 00:07:17,950 --> 00:07:19,148
 He's about yea big. Oh.
+他大概就这么高。哦。
 
 169
 00:07:20,280 --> 00:07:22,160
 An-an-and will you be joining us?
+那、那、那您要一起来听课吗？
 
 170
 00:07:22,430 --> 00:07:26,060
 Will you be discussing quantum chromodynamics?
+您要讲的是量子色动力学吗？
 
 171
 00:07:26,250 --> 00:07:27,530
 I certainly hope so.
+我当然希望能讲到。
 
 172
 00:07:27,530 --> 00:07:29,840
 Then I don't think so. Are you sure?
+那我还是算了。您确定吗？
 
 173
 00:07:30,230 --> 00:07:33,200
 Every day is a chance to learn something new.
+每一天都是学习新知识的好机会。
 
 174
 00:07:34,550 --> 00:07:36,060
 Can I ask questions?
+我能提问吗？
 
 175
 00:07:36,332 --> 00:07:38,050
 Well, how else can you learn?
+不然还能怎么学习呢？
 
 176
 00:07:38,590 --> 00:07:40,070
 Well, let's do it, then.
+好吧，那咱们就去听听。
 
 177
 00:07:43,360 --> 00:07:44,320
 My name's John.
+我叫约翰。
 
 178
 00:07:44,690 --> 00:07:45,570
 And I'm Connie.
+我是康妮。
 
 179
 00:07:46,150 --> 00:07:47,330
 My middle name's Whitney.
+我的中间名是惠特尼。
 
 180
 00:07:47,960 --> 00:07:49,420
 And now I know that.
+现在我也记住了。
 
 181
 00:07:52,860 --> 00:07:54,820
 Well, I'm so glad you enjoyed it.
+太好了，很高兴您能喜欢。
 
 182
 00:07:55,540 --> 00:07:57,360
 So, Sheldon, what did you think
+那么，谢尔顿，你对自己的第一堂
 
 183
 00:07:57,360 --> 00:07:59,560
 of your first theoretical physics class?
+理论物理课有什么感想？
 
 184
 00:08:00,690 --> 00:08:02,940
 I think I'm gonna do this for the rest of my life.
+我觉得我这辈子都要干这一行了。
 
 185
 00:08:03,330 --> 00:08:04,280
 Good choice.
+明智的选择。
 
 186
 00:08:05,440 --> 00:08:07,460
 Connie, I would like to see you again.
+康妮，我很希望能再见到你。
 
 187
 00:08:07,480 --> 00:08:09,500
 Perhaps we could have dinner sometime.
+也许我们哪天可以一起吃顿晚饭。
 
 188
 00:08:09,780 --> 00:08:11,360
 Yes, we would love that.
+好啊，我们非常乐意。
 
 189
 00:08:12,090 --> 00:08:12,860
 We would?
+我们乐意吗？
 
 190
 00:08:13,150 --> 00:08:13,910
 We wouldn't?
+我们不乐意吗？
 
 191
 00:08:14,170 --> 00:08:14,910
 You wouldn't?
+你不乐意吗？
 
 192
 00:08:15,410 --> 00:08:16,600
 We would.
+我们乐意。
 
 193
 00:08:16,830 --> 00:08:18,207
 Excehent
+太棒了！
 
 194
 00:08:18,360 --> 00:08:20,340
 excehent so, where are we eating?
+太棒了！那我们去哪儿吃？
 
 195
 00:08:22,127 --> 00:08:24,260
 Okay, this says, "a complete sentence
+好，这上面写着：“一个完整的句子
 
 196
 00:08:24,260 --> 00:08:25,700
 always contains a verb."
+总是包含一个动词。”
 
 197
 00:08:26,100 --> 00:08:27,120
 Which one's a verb?
+哪个词是动词？
 
 198
 00:08:27,620 --> 00:08:30,080
 "A verb is a word that describes an action.
+“动词是描述动作的词。
 
 199
 00:08:30,360 --> 00:08:32,920
 I play checkers. You eat spaghetti."
+我玩跳棋。你吃意大利面。”
 
 200
 00:08:33,620 --> 00:08:35,180
 We suck at homework.
+我们做作业烂透了。
 
 201
 00:08:35,680 --> 00:08:36,780
 The action is sucking.
+里面的动作就是“烂透了”。
 
 202
 00:08:37,180 --> 00:08:38,820
 So, the first one on your homework is,
+所以，你作业上的第一题是：
 
 203
 00:08:38,820 --> 00:08:40,220
 "most people in the country."
+“乡下的大多数人。”
 
 204
 00:08:41,120 --> 00:08:42,600
 I don't see an action word.
+我没看见里面有表示动作的词。
 
 205
 00:08:42,840 --> 00:08:43,680
 Neither do I.
+我也没看见。
 
 206
 00:08:44,780 --> 00:08:47,180
 Georgie, I don't think this is a sentence.
+小乔治，我觉得这不算一个句子。
 
 207
 00:08:47,660 --> 00:08:48,780
 I think you're right.
+我觉得你说得对。
 
 208
 00:08:49,040 --> 00:08:50,360
 Now I just have to fix it.
+现在我只要把它改对就行了。
 
 209
 00:08:50,540 --> 00:08:51,860
 Put a verb in there, girl.
+往里加个动词吧，妹妹。
 
 210
 00:08:56,440 --> 00:08:58,740
 I think you might be getting a little ahead of yourself.
+我觉得你是不是有点想得太远了。
 
 211
 00:08:59,360 --> 00:09:01,500
 I don't think so. They're in love.
+我可不这么认为，他们俩坠入爱河了。
 
 212
 00:09:01,870 --> 00:09:03,370
 They were looking into each other's eyes
+他们当时深情对望，
 
 213
 00:09:03,370 --> 00:09:04,610
 like there was something in there
+就好像对方眼睛里除了角膜和虹膜之外，
 
 214
 00:09:04,610 --> 00:09:06,480
 other than corneas and irises.
+还藏着什么别的东西一样。
 
 215
 00:09:06,850 --> 00:09:09,320
 Well, if that's the case, that'd be wonderful.
+好吧，如果真是那样，那可太美好了。
 
 216
 00:09:09,570 --> 00:09:10,940
 It'd be more than wonderful.
+何止是美好啊。
 
 217
 00:09:11,370 --> 00:09:13,590
 If they get married, we immediately double
+如果他们结婚了，我们家的聪明人数量
 
 218
 00:09:13,590 --> 00:09:15,520
 the number of smart people in our family.
+立刻就能翻倍。
 
 219
 00:09:16,910 --> 00:09:18,840
 That means we go from one to two.
+也就是说，从一个人变成两个人。
 
 220
 00:09:18,855 --> 00:09:19,540
 I got that.
+这句我听懂了。
 
 221
 00:09:21,060 --> 00:09:22,830
 So, did you understand any of it?
+所以，您听懂了哪怕一点吗？
 
 222
 00:09:22,830 --> 00:09:23,660
 Not a word.
+一个字都没听懂。
 
 223
 00:09:24,356 --> 00:09:27,526
 But he had on a tweed jacket with the elbow patches,
+但他穿着一件带护肘补丁的粗花呢夹克，
 
 224
 00:09:27,735 --> 00:09:30,112
 so he must know what he's talking about.
+所以他讲的肯定特别有道理。
 
 225
 00:09:30,320 --> 00:09:32,360
 Boy, Sheldon's fired up.
+哇，谢尔顿真是兴奋坏了。
 
 226
 00:09:32,560 --> 00:09:34,120
 Oh, he loved it.
+哦，他爱死那堂课了。
 
 227
 00:09:34,160 --> 00:09:36,320
 He sat there for an hour and a half
+他在那儿坐了一个半小时，
 
 228
 00:09:36,320 --> 00:09:38,280
 just as happy as a pig in poop.
+开心得就像泥坑里打滚的小猪一样。
 
 229
 00:09:38,620 --> 00:09:40,080
 He mentioned you were pretty happy
+他说您对这次体验
 
 230
 00:09:40,080 --> 00:09:41,540
 about the whole experience, too.
+也挺开心的嘛。
 
 231
 00:09:41,940 --> 00:09:44,376
 Well, I guess Mr. Wizard did take
+嗯，我猜那位魔法师先生
 
 232
 00:09:44,420 --> 00:09:45,860
 a bit of a shine to me.
+确实对我有那么点意思。
 
 233
 00:09:45,960 --> 00:09:46,860
 What's that mean?
+什么意思？
 
 234
 00:09:47,300 --> 00:09:49,160
 It means he asked me out to dinner.
+意思就是他约我出去吃晚饭了。
 
 235
 00:09:49,560 --> 00:09:50,460
 No big deal.
+小事一桩。
 
 236
 00:09:50,640 --> 00:09:51,840
 So, you going?
+那您去吗？
 
 237
 00:09:52,040 --> 00:09:54,640
 When have you known me to turn down a free meal?
+你什么时候见我拒绝过免费大餐？
 
 238
 00:09:54,980 --> 00:09:55,900
 Ain't that the truth.
+这倒是大实话。
 
 239
 00:09:56,620 --> 00:09:58,640
 Says the pillsbury doughboy.
+白胖面团小子也好意思说我。
 
 240
 00:09:59,030 --> 00:10:00,392
 Ain't that the truth.
+这倒也是大实话。
 
 241
 00:10:03,460 --> 00:10:04,980
 I do have feelings, y'all.
+我也是有自尊心的好不好，各位。
 
 242
 00:10:12,140 --> 00:10:13,440
 Don't put on too much of that.
+香水别喷太多。
 
 243
 00:10:13,445 --> 00:10:15,185
 We want him to like you for your mind.
+我们希望他喜欢的是您的内在头脑。
 
 244
 00:10:15,185 --> 00:10:17,500
 I think I know what I'm doing when it comes to men.
+在应付男人这件事上，我觉得自己很有分寸。
 
 245
 00:10:18,010 --> 00:10:20,180
 If that's true, then why do you live alone?
+既然如此，那您怎么一个人住？
 
 246
 00:10:20,570 --> 00:10:23,240
 Because my husband died. Any other questions?
+因为我老公去世了，还有别的问题吗？
 
 247
 00:10:25,510 --> 00:10:26,070
 He's here!
+他来了！
 
 248
 00:10:26,251 --> 00:10:27,251
 I'll get it.
+我去开门。
 
 249
 00:10:29,088 --> 00:10:30,400
 Maybe that is a bit much.
+也许确实喷得有点多了。
 
 250
 00:10:33,520 --> 00:10:36,040
 Hello, Dr. Sturgis. Hello, Sheldon.
+你好，斯特吉斯博士。你好，谢尔顿。
 
 251
 00:10:36,300 --> 00:10:39,220
 Come in. Meemaw's upstairs getting ready for your date.
+请进。外婆正在楼上为你们的约会做准备。
 
 252
 00:10:39,540 --> 00:10:40,440
 Wonderful.
+太棒了。
 
 253
 00:10:41,934 --> 00:10:44,850
 Oh, my, this is a lovely house.
+哦，天哪，这房子真漂亮。
 
 254
 00:10:45,830 --> 00:10:48,500
 Isn't it? Can you see yourself living here?
+是吧？您能想象自己住在这里吗？
 
 255
 00:10:48,710 --> 00:10:49,330
 I can.
+我可以。
 
 256
 00:10:52,030 --> 00:10:54,571
 Here are some things you might find helpful about meemaw.
+这里有一些关于外婆的情报，您可能会觉得有用。
 
 257
 00:10:54,830 --> 00:10:56,260
 Her favorite color is purple,
+她最喜欢的颜色是紫色，
 
 258
 00:10:56,430 --> 00:10:58,220
 her favorite ice cream: Mint chip,
+最喜欢的冰淇淋是薄荷巧克力碎，
 
 259
 00:10:58,530 --> 00:11:00,080
 and her favorite food is Mexican.
+最喜欢的菜系是墨西哥菜。
 
 260
 00:11:00,360 --> 00:11:01,940
 Excellent. Good to know.
+太好了，记下了。
 
 261
 00:11:02,030 --> 00:11:04,560
 She loves gambling, bowling, and especially me.
+她喜欢赌博、打保龄球，尤其喜欢我。
 
 262
 00:11:04,910 --> 00:11:06,260
 You can't talk enough about me.
+关于我的事您怎么聊都聊不够的。
 
 263
 00:11:06,610 --> 00:11:07,980
 Tell me more about you.
+再多跟我说说你吧。
 
 264
 00:11:08,150 --> 00:11:10,480
 My favorite color is blue. Mine, too.
+我最喜欢的颜色是蓝色。我也是。
 
 265
 00:11:10,610 --> 00:11:13,130
 My favorite ice cream: Vanilla. Good man.
+我最喜欢的冰淇淋是香草味。好小子。
 
 266
 00:11:13,370 --> 00:11:15,960
 My favorite food: Spaghetti with hot dogs cut up in it.
+我最喜欢的食物是加了热狗肠切片的意大利面。
 
 267
 00:11:16,170 --> 00:11:17,200
 I've never had that.
+我还没吃过那种搭配呢。
 
 268
 00:11:17,230 --> 00:11:19,560
 What's your favorite food? Grilled cheese.
+您最喜欢的食物是什么？烤奶酪三明治。
 
 269
 00:11:19,690 --> 00:11:21,240
 What about the risk of mouth burn?
+那岂不是有烫伤口腔的风险？
 
 270
 00:11:21,450 --> 00:11:25,120
 It's a perfect excuse for vanilla ice cream.
+这正好是吃香草冰淇淋的绝佳借口。
 
 271
 00:11:25,850 --> 00:11:28,620
 If you want to propose tonight, you have my blessing.
+如果您今晚想求婚，我完全赞成。
 
 272
 00:11:29,260 --> 00:11:30,360
 Hello, boys.
+你们好，小伙子们。
 
 273
 00:11:31,720 --> 00:11:34,027
 Hello, Connie.
+你好，康妮。
 
 274
 00:11:34,540 --> 00:11:35,880
 These are for you.
+这是送给你的。
 
 275
 00:11:36,196 --> 00:11:38,300
 Aw, thank you. They're beautiful.
+啊，谢谢，真漂亮。
 
 276
 00:11:38,590 --> 00:11:40,220
 Some of them are purple.
+其中有几朵还是紫色的呢。
 
 277
 00:11:41,970 --> 00:11:42,900
 So they are.
+确实是呢。
 
 278
 00:11:43,520 --> 00:11:45,500
 I should probably get 'em into some water.
+我最好先找个花瓶把它们插进水里。
 
 279
 00:11:45,720 --> 00:11:46,600
 I can do that.
+我可以代劳。
 
 280
 00:11:46,740 --> 00:11:48,080
 You two begin your courtship.
+你们俩开始求偶吧。
 
 281
 00:11:48,208 --> 00:11:49,360
 Moonpie. Yes?
+小月饼。怎么了？
 
 282
 00:11:49,820 --> 00:11:50,540
 Go home.
+回家去。
 
 283
 00:11:51,200 --> 00:11:53,360
 So you can begin the courtship, got it.
+好让你们开始求偶，明白。
 
 284
 00:11:53,800 --> 00:11:54,380
 Go!
+快走！
 
 285
 00:11:54,960 --> 00:11:56,200
 Dr. Sturgis,
+斯特吉斯博士，
 
 286
 00:11:56,280 --> 00:11:58,580
 I just want you to know I couldn't be more pleased.
+我只想让您知道，我真是再满意不过了。
 
 287
 00:12:03,380 --> 00:12:04,766
 Well, let me take care of these,
+好，等我把花插好，
 
 288
 00:12:04,813 --> 00:12:05,800
 and then we'll head out.
+咱们就出发。
 
 289
 00:12:06,180 --> 00:12:07,450
 I just need to
+我只需要借用一下
 
 290
 00:12:07,450 --> 00:12:09,897
 borrow your phone to call a cab.
+你的电话叫辆出租车。
 
 291
 00:12:10,130 --> 00:12:10,700
 Why?
+为什么？
 
 292
 00:12:11,230 --> 00:12:12,320
 I don't drive.
+我不会开车。
 
 293
 00:12:13,400 --> 00:12:14,870
 Well, how did you get here?
+那你是怎么到这儿来的？
 
 294
 00:12:15,170 --> 00:12:16,640
 I rode my bicycle.
+我骑自行车来的。
 
 295
 00:12:17,800 --> 00:12:19,180
 You rode your bicycle?
+你骑自行车来的？
 
 296
 00:12:19,400 --> 00:12:21,700
 I have a schwinn speedster.
+我有一辆施文极速者自行车。
 
 297
 00:12:22,080 --> 00:12:25,800
 It's got three gears. I only use one.
+它有三个档位，但我只用一个档。
 
 298
 00:12:27,300 --> 00:12:29,300
 I tell you what, how about we take my car?
+这样吧，咱们开我的车去怎么样？
 
 299
 00:12:29,850 --> 00:12:30,800
 Excellent.
+太好了。
 
 300
 00:12:31,070 --> 00:12:32,950
 so, would you be opposed
+那个，你介意我
 
 301
 00:12:32,950 --> 00:12:35,160
 to me sitting in the back seat?
+坐在后排吗？
 
 302
 00:12:35,490 --> 00:12:38,200
 It's statistically the safest part of the car.
+据统计，那是车里最安全的位置。
 
 303
 00:12:39,470 --> 00:12:40,900
 Actually, I would.
+说实话，我介意。
 
 304
 00:12:41,820 --> 00:12:43,240
 Asked and answered.
+问过了，也答过了。
 
 305
 00:13:03,533 --> 00:13:05,000
 Did you cry when you saw it?
+你看到它的时候哭了吗？
 
 306
 00:13:05,100 --> 00:13:05,540
 No.
+没哭。
 
 307
 00:13:06,060 --> 00:13:06,780
 Why not?
+干嘛没哭？
 
 308
 00:13:07,412 --> 00:13:08,500
 'Cause it ain't that big a deal.
+因为这根本不算什么大事。
 
 309
 00:13:09,206 --> 00:13:10,207
 Okay.
+好吧。
 
 310
 00:13:15,295 --> 00:13:16,730
 Did you hang it on your wall?
+你把它挂在墙上了吗？
 
 311
 00:13:16,730 --> 00:13:17,630
 Get out of here!
+少来这套！
 
 312
 00:13:18,430 --> 00:13:20,330
 I'm telling people you cried.
+我要到处跟别人说你哭了。
 
 313
 00:13:20,910 --> 00:13:22,310
 Do you like guacamole?
+你喜欢吃牛油果酱吗？
 
 314
 00:13:22,770 --> 00:13:23,790
 I don't know.
+我不知道。
 
 315
 00:13:24,140 --> 00:13:27,040
 Being from Maine, we didn't have much Mexican food.
+我在缅因州长大，那儿没什么墨西哥菜。
 
 316
 00:13:27,760 --> 00:13:30,920
 Or Mexican people. Or people.
+也没有什么墨西哥人，甚至连人都没几个。
 
 317
 00:13:31,110 --> 00:13:33,590
 It's just mashed up avocados. I think you'd like it.
+其实就是捣碎的牛油果，我觉得你会喜欢的。
 
 318
 00:13:33,590 --> 00:13:35,020
 And they do it right here at the table.
+而且他们就在桌边现做。
 
 319
 00:13:35,880 --> 00:13:37,720
 Did they run out of room in the kitchen?
+他们厨房里没地方了吗？
 
 320
 00:13:38,340 --> 00:13:40,720
 No, it's-it's like, you know, a show.
+不是，这就像是一场表演。
 
 321
 00:13:41,100 --> 00:13:43,580
 Like benihana. Exactly.
+就像红花铁板烧那样。没错。
 
 322
 00:13:43,660 --> 00:13:45,200
 I don't like benihana.
+我不喜欢红花铁板烧。
 
 323
 00:13:45,300 --> 00:13:47,520
 Let's skip the guacamole. No, no.
+那咱们别点牛油果酱了。不，不。
 
 324
 00:13:47,960 --> 00:13:50,122
 You like it, and I want this date
+你喜欢吃，我希望这次约会
 
 325
 00:13:50,180 --> 00:13:52,640
 to be appealing to you, so let's order it.
+能让你开心，所以咱们还是点吧。
 
 326
 00:13:53,420 --> 00:13:54,000
 Okay.
+好吧。
 
 327
 00:13:54,330 --> 00:13:57,100
 I might enjoy it. I might not.
+我可能会喜欢，也可能不会。
 
 328
 00:13:57,390 --> 00:14:00,500
 But, uh, I'm willing to take that gamble.
+不过，呃，我愿意赌这一把。
 
 329
 00:14:01,240 --> 00:14:03,260
 Which, uh, I'm given to understand
+话说，呃，我听说
 
 330
 00:14:03,670 --> 00:14:05,360
 you also like.
+你也挺喜欢赌一把的。
 
 331
 00:14:06,660 --> 00:14:09,760
 Oh, that little rat just told you everything, didn't he?
+哦，那个小叛徒什么都告诉你了，对吧？
 
 332
 00:14:10,650 --> 00:14:14,270
 Don't feel bad, I enjoy a little gambling now and then.
+别不好意思，我偶尔也喜欢赌点小钱。
 
 333
 00:14:14,790 --> 00:14:15,680
 Do you?
+是吗？
 
 334
 00:14:15,850 --> 00:14:18,080
 I sat in your front seat, didn't I?
+我这不是坐进你的前排副驾了嘛？
 
 335
 00:14:20,480 --> 00:14:21,980
 Good, I made you laugh.
+太好了，我把你逗笑了。
 
 336
 00:14:22,650 --> 00:14:25,420
 Full disclosure, I wasn't trying to be funny.
+坦白说，我其实没打算搞笑。
 
 337
 00:14:28,740 --> 00:14:29,745
 Still not trying.
+现在依然没打算。
 
 338
 00:14:36,460 --> 00:14:38,240
 They're not gonna be back for a while.
+他们一时半会儿回不来的。
 
 339
 00:14:38,460 --> 00:14:39,080
 Go to bed.
+上床睡觉去。
 
 340
 00:14:40,240 --> 00:14:41,940
 I won't be able to sleep.
+我睡不着的。
 
 341
 00:14:42,340 --> 00:14:43,550
 I'm not telling you to go to sleep,
+我不是叫你现在就睡着，
 
 342
 00:14:43,550 --> 00:14:44,600
 I'm telling you to go to bed.
+我是叫你回床上躺着。
 
 343
 00:14:45,600 --> 00:14:46,200
 You don't think
+你觉得他们今晚
 
 344
 00:14:46,200 --> 00:14:48,280
 they'll have relations tonight, do you?
+不会发生男女关系吧？
 
 345
 00:14:48,388 --> 00:14:49,820
 Now I'm telling you to go to sleep.
+现在我是命令你立刻闭眼睡觉。
 
 346
 00:14:51,050 --> 00:14:52,640
 So, John, you ever been married?
+话说，约翰，你结过婚吗？
 
 347
 00:14:52,934 --> 00:14:54,269
 Hmm.
+嗯。
 
 348
 00:14:54,630 --> 00:14:55,740
 Ever been in love?
+爱过别人吗？
 
 349
 00:14:56,640 --> 00:14:57,800
 Seven times.
+七次。
 
 350
 00:14:57,880 --> 00:14:59,340
 Seven times?
+七次？
 
 351
 00:14:59,590 --> 00:15:01,040
 How come you never settled down?
+那怎么一直没安定下来？
 
 352
 00:15:01,318 --> 00:15:04,320
 Well, my feelings were not reciprocated.
+嗯，我的感情都没有得到回应。
 
 353
 00:15:04,620 --> 00:15:06,060
 Well, that's so sad.
+哎呀，那太令人难过了。
 
 354
 00:15:06,560 --> 00:15:07,380
 Not for them.
+对她们来说可不难过。
 
 355
 00:15:07,740 --> 00:15:10,000
 They all seemed pleased with the outcome.
+她们看起来都对这个结果挺满意的。
 
 356
 00:15:10,240 --> 00:15:12,160
 Especially number four.
+尤其是第四位。
 
 357
 00:15:12,180 --> 00:15:14,340
 She said she dodged a bullet.
+她说她真是躲过了一劫。
 
 358
 00:15:14,880 --> 00:15:18,260
 That is a very brave thing to say on a first date.
+第一次约会就说这种话，你可真够勇敢的。
 
 359
 00:15:18,520 --> 00:15:19,100
 Why?
+为什么？
 
 360
 00:15:19,500 --> 00:15:21,420
 If there's a second date, I'll tell you.
+如果有第二次约会，我再告诉你。
 
 361
 00:15:22,450 --> 00:15:24,360
 I have a chance at a second date?
+我还有机会拥有第二次约会吗？
 
 362
 00:15:25,010 --> 00:15:27,320
 This is going very well.
+咱们这约会进展得很顺利呢。
 
 363
 00:15:28,760 --> 00:15:30,040
 Try the guacamole.
+尝尝这牛油果酱。
 
 364
 00:15:31,620 --> 00:15:33,780
 No, no, no. With a chip.
+不不不，要用玉米片蘸着吃。
 
 365
 00:15:34,559 --> 00:15:35,559
 Oh.
+哦。
 
 366
 00:15:35,894 --> 00:15:37,896
 Okay.
+好吧。
 
 367
 00:15:38,920 --> 00:15:39,840
 Like this.
+像这样。
 
 368
 00:15:41,950 --> 00:15:42,720
 There you go.
+这就对了。
 
 369
 00:15:44,152 --> 00:15:45,320
 Mmm!
+嗯！真香！
 
 370
 00:15:46,880 --> 00:15:49,825
 Now, how do chimichangas work?
+那这个墨西哥炸卷饼该怎么吃？
 
 371
 00:15:50,270 --> 00:15:51,500
 I have no idea.
+我也完全不知道。
 
 372
 00:15:51,950 --> 00:15:54,704
 Well, I think we should try and find out.
+那我觉得我们应该一起研究研究。
 
 373
 00:15:58,520 --> 00:15:59,360
 How'd it go?
+约会怎么样？
 
 374
 00:15:59,709 --> 00:16:01,520
 Oh! What the hell?
+啊！搞什么鬼？！
 
 375
 00:16:02,080 --> 00:16:03,910
 I wanted to know how your date went,
+我想知道你们的约会怎么样了，
 
 376
 00:16:03,910 --> 00:16:05,500
 and I got bored watching you sleep.
+而且看你睡觉看腻了。
 
 377
 00:16:05,800 --> 00:16:07,640
 How long have you been there?
+你在这儿待了多久了？
 
 378
 00:16:08,360 --> 00:16:09,500
 67 minutes.
+67分钟。
 
 379
 00:16:09,840 --> 00:16:11,140
 Now, tell me everything.
+好了，快把所有细节都告诉我。
 
 380
 00:16:11,580 --> 00:16:13,560
 Go away. Let me sleep.
+走开，让我睡觉。
 
 381
 00:16:14,099 --> 00:16:14,724
 Okay.
+好吧。
 
 382
 00:16:14,933 --> 00:16:16,285
 But before I go, should I be worried
+不过在我走之前，他没在你的床上，
 
 383
 00:16:16,460 --> 00:16:17,380
 he's not in your bed?
+我该为此感到担心吗？
 
 384
 00:16:17,620 --> 00:16:18,700
 Get out!
+给我出去！
 
 385
 00:16:19,370 --> 00:16:21,590
 I certainly hope you were nicer to him.
+我真心希望你对他态度比对我好点。
 
 386
 00:16:22,190 --> 00:16:22,850
 Out!
+出去！
 
 387
 00:16:24,270 --> 00:16:25,950
 So, are you gonna see him again?
+所以，你还会再见他吗？
 
 388
 00:16:26,230 --> 00:16:27,020
 I don't know.
+我不知道。
 
 389
 00:16:27,950 --> 00:16:30,380
 He showed up at my house on a bike.
+他骑着一辆自行车来我家接我。
 
 390
 00:16:31,010 --> 00:16:31,770
 Like a Harley?
+哈雷摩托那种？
 
 391
 00:16:32,210 --> 00:16:33,450
 Like a schwinn.
+施文牌那种。
 
 392
 00:16:33,890 --> 00:16:35,120
 You mean a bike bike?
+你是说真正的脚踏自行车？
 
 393
 00:16:35,320 --> 00:16:37,960
 With a jingle bell on the handlebar and everything.
+车把上还带个叮当响的小铃铛呢。
 
 394
 00:16:38,620 --> 00:16:40,208
 Well, that's kind of charming.
+嗯，听起来还挺可爱的嘛。
 
 395
 00:16:40,340 --> 00:16:42,340
 He doesn't know how to drive a car.
+他不会开车。
 
 396
 00:16:42,360 --> 00:16:43,320
 Doesn't want to know.
+而且也不想学。
 
 397
 00:16:43,520 --> 00:16:45,120
 Okay, a little less charming.
+好吧，可爱程度减了一点。
 
 398
 00:16:45,540 --> 00:16:46,780
 There's something about him.
+他身上有种说不出的魅力。
 
 399
 00:16:47,260 --> 00:16:51,300
 I mean, he's smart as hell, and gentle and funny.
+我是说，他聪明绝顶，又温柔又风趣。
 
 400
 00:16:51,300 --> 00:16:54,120
 Not always on purpose, but he's funny.
+虽然不总是故意的，但确实挺好笑的。
 
 401
 00:16:54,750 --> 00:16:57,070
 I never met anybody like him.
+我从来没见过像他这样的人。
 
 402
 00:16:57,910 --> 00:16:59,102
 Sounds like Sheldon.
+听起来简直像谢尔顿。
 
 403
 00:16:59,330 --> 00:17:00,830
 Now, why would you go
+好端端的，你干嘛往我脑子里
 
 404
 00:17:00,830 --> 00:17:03,350
 and put that thought in my mind?
+灌输这种可怕的想法？
 
 405
 00:17:04,080 --> 00:17:05,580
 Well, I think you should
+好吧，我觉得你应该
 
 406
 00:17:05,580 --> 00:17:06,560
 give him another try.
+再给他一次机会。
 
 407
 00:17:06,960 --> 00:17:08,140
 I agree with mom.
+我同意妈妈的看法。
 
 408
 00:17:08,700 --> 00:17:09,380
 Sheldon!
+谢尔顿！
 
 409
 00:17:16,500 --> 00:17:17,780
 Oh, no.
+哦，不。
 
 410
 00:17:31,384 --> 00:17:32,511
 Aw.
+啊哦。
 
 411
 00:17:35,480 --> 00:17:36,840
 So, now we can discuss
+好了，现在我们可以讨论一下
 
 412
 00:17:36,840 --> 00:17:41,040
 what the perturbative qcd corrections to r-bar look like.
+微扰量子色动力学对R-bar的修正是什么样的。
 
 413
 00:17:41,340 --> 00:17:44,100
 So, you can also write it as "r“
+所以，你也可以把它写成“r”
 
 414
 00:17:44,100 --> 00:17:45,860
 divided by the length of "r."
+除以“r”的模长。
 
 415
 00:17:46,710 --> 00:17:48,800
 That would be a vector
+那将是一个
 
 416
 00:17:50,120 --> 00:17:51,700
 of unit length...
+单位长度的矢量……
 
 417
 00:17:53,420 --> 00:17:54,220
 Parallel...
+平行……
 
 418
 00:17:56,160 --> 00:17:56,840
 To "r."
+于“r”。
 
 419
 00:18:00,350 --> 00:18:01,960
 I'm sorry, where was I?
+抱歉，我刚才讲到哪儿了？
 
 420
 00:18:02,260 --> 00:18:03,655
 "R" divided by the length of “r."
+“r”除以“r”的模长。
 
 421
 00:18:03,655 --> 00:18:04,630
 That would be a vector
+这就得到一个平行于“r”的
 
 422
 00:18:04,630 --> 00:18:06,540
 of unit length parallel to 'r.“
+单位长度矢量。
 
 423
 00:18:06,650 --> 00:18:08,160
 oh, yes. Thank you.
+哦，对，谢谢。
 
 424
 00:18:09,170 --> 00:18:13,240
 So, if you divide "r" by the length of "r,"
+所以，如果你用“r”除以“r”的模长，
 
 425
 00:18:13,580 --> 00:18:15,840
 that would be a vector...
+那将是一个矢量……
 
 426
 00:18:17,639 --> 00:18:19,490
 Of unit length parallel...
+单位长度，平行……
 
 427
 00:18:21,518 --> 00:18:22,769
 To...
+于……
 
 428
 00:18:24,100 --> 00:18:26,106
 I think you need to leave.
+我觉得你该走了。
 
 429
 00:18:32,920 --> 00:18:33,420
 So...
+所以……
 
 430
 00:18:33,822 --> 00:18:35,280
 When we divide "r"
+当我们用“r”
 
 431
 00:18:35,280 --> 00:18:36,710
 by the length of "r,"
+除以“r”的模长时，
 
 432
 00:18:36,710 --> 00:18:39,670
 that would be a vector of unit length
+那将是一个单位长度的矢量，
 
 433
 00:18:39,670 --> 00:18:42,860
 parallel to "r."
+平行于“r”。
 
 434
 00:18:50,360 --> 00:18:51,680
 Sir, bad news.
+长官，坏消息。
 
 435
 00:18:51,680 --> 00:18:53,600
 Don't tell me. There's another problem
+别告诉我，又出现了一个
 
 436
 00:18:53,600 --> 00:18:55,220
 we're not smart enough to solve?
+我们蠢到解决不了的问题？
 
 437
 00:18:55,220 --> 00:18:57,800
 It's the satellite... the liquid helium is boiling off.
+是卫星……里面的液氦正在沸腾蒸发。
 
 438
 00:18:57,800 --> 00:18:59,300
 Well, why the heck would that happen?
+这见鬼的怎么会发生？
 
 439
 00:18:59,740 --> 00:19:01,020
 I'll tell you why.
+我来告诉你们为什么。
 
 440
 00:19:02,060 --> 00:19:04,100
 The sun must be glinting off the solar panel
+一定是太阳光从太阳能电池板反射，
 
 441
 00:19:04,100 --> 00:19:05,080
 and hitting the Dewar.
+直射到了杜瓦瓶上。
 
 442
 00:19:05,380 --> 00:19:06,460
 Why didn't you know that?
+你们怎么连这都不知道？
 
 443
 00:19:06,800 --> 00:19:07,980
 I'm a disappointment, sir.
+我真让您失望，长官。
 
 444
 00:19:08,140 --> 00:19:10,220
 We need to calculate all the euler angles
+我们需要计算出所有会导致太阳光
 
 445
 00:19:10,220 --> 00:19:12,420
 that would cause the sun to hit the liquid helium.
+照射到液氦的欧拉角。
 
 446
 00:19:12,420 --> 00:19:13,420
 Can you do it in time?
+你来得及算出来吗？
 
 447
 00:19:13,440 --> 00:19:16,281
 I can with my new friend, Dr. John sturgis.
+有我的新朋友约翰·斯特吉斯博士帮忙，我可以。
 
 448
 00:19:16,440 --> 00:19:16,880
 Hello.
+你好。
 
 449
 00:19:19,650 --> 00:19:20,270
 Hi.
+嗨。
 
 450
 00:19:20,650 --> 00:19:22,579
 He's gonna marry my meemaw.
+他以后要娶我外婆了。
 
 451
 00:19:23,705 --> 00:19:24,890
 I bought her a bicycle.
+我给她买了一辆自行车。
 
 452
 00:19:25,290 --> 00:19:27,060
 A purple bicycle.
+一辆紫色的自行车。
 
 453
 00:19:27,292 --> 00:19:29,870
 Purple? Sounds like love to me.
+紫色？听起来像真爱啊。
 
 454
 00:19:34,440 --> 00:19:35,260
 Mr. Cooper?!
+库珀先生？！
 
 455
 00:19:35,592 --> 00:19:36,592
 Huh?
+啊？
 
 456
 00:19:37,140 --> 00:19:38,380
 Are you paying attention?
+你在听课吗？
 
 457
 00:19:39,100 --> 00:19:40,240
 I already know this.
+这些我都已经知道了。
 
 458
 00:19:41,310 --> 00:19:42,480
 You know this?
+你已经知道了？
 
 459
 00:19:43,030 --> 00:19:45,480
 But they don't, so by all means, continue.
+但他们还不知道，所以请您务必继续讲。

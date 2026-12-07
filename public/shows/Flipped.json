@@ -1,7 +1,8 @@
 {
   "title": "Flipped",
   "subtitleLanguages": [
-    "en"
+    "en",
+    "zh"
   ],
   "cueGranularity": "aligned"
 }

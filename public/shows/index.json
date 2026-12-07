@@ -9,10 +9,11 @@
       "size": 1039280702,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "73c7fe6b04fa5e55"
+      "subtitleRevision": "5b0d347386219ca8"
     },
     {
       "id": "Flipped",
@@ -23,10 +24,11 @@
       "size": 651308581,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "fcaed47176a6d1d5"
+      "subtitleRevision": "95e8ed2c998aad0c"
     },
     {
       "id": "Forrest Gump",
@@ -37,10 +39,11 @@
       "size": 1134439906,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "e84c92ae06ebc26c"
+      "subtitleRevision": "4dacade197bb4861"
     },
     {
       "id": "I Am Sam",
@@ -51,10 +54,11 @@
       "size": 1054625848,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "ee7983c6a3ae5351"
+      "subtitleRevision": "6da8d123bc520562"
     },
     {
       "id": "S01E01 - Pilot",
@@ -165,10 +169,11 @@
       "size": 129068430,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "c6fc9cf9fd7f0432"
+      "subtitleRevision": "1e6dcb4d152e0524"
     },
     {
       "id": "S01E12 - Young Sheldon",
@@ -179,10 +184,11 @@
       "size": 141014669,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "802382b72cf17d5f"
+      "subtitleRevision": "ccde6f7181ea6eae"
     },
     {
       "id": "S01E13 - Young Sheldon",
@@ -193,10 +199,11 @@
       "size": 158693753,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "3b0c289c4d903b47"
+      "subtitleRevision": "020a5a6f8033fa2b"
     },
     {
       "id": "S01E14 - Young Sheldon",
@@ -207,10 +214,11 @@
       "size": 161459365,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "d5e6a93110f6db0d"
+      "subtitleRevision": "38558e925790979d"
     },
     {
       "id": "S01E15 - Young Sheldon",
@@ -221,10 +229,11 @@
       "size": 196399910,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "4186abef5c5de584"
+      "subtitleRevision": "5d01035bf8fb13e1"
     },
     {
       "id": "S01E16 - Young Sheldon",
@@ -235,10 +244,11 @@
       "size": 151524828,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "8552a054a0927d6a"
+      "subtitleRevision": "3c3ab91619744844"
     },
     {
       "id": "S01E17 - Young Sheldon",
@@ -249,10 +259,11 @@
       "size": 167043424,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "923c94f8ffb9a186"
+      "subtitleRevision": "a11578df2d8ffd68"
     },
     {
       "id": "S01E18 - Young Sheldon",
@@ -263,10 +274,11 @@
       "size": 147896737,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "1186b304724580c1"
+      "subtitleRevision": "cf93e4e188fb1ca5"
     },
     {
       "id": "S01E19 - Young Sheldon",
@@ -277,10 +289,11 @@
       "size": 146520279,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "c8ddb62d41f891b5"
+      "subtitleRevision": "46cddbfe117343ed"
     },
     {
       "id": "S01E20 - Young Sheldon",
@@ -291,10 +304,11 @@
       "size": 154866284,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "9fa06b73332fc26e"
+      "subtitleRevision": "3571042d80e90111"
     },
     {
       "id": "S01E21 - Young Sheldon",
@@ -305,10 +319,11 @@
       "size": 142032379,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "981df1080e5cea6d"
+      "subtitleRevision": "36300cd05ab77700"
     },
     {
       "id": "S01E22 - Young Sheldon",
@@ -319,10 +334,11 @@
       "size": 130259051,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "fb209edc68c9293b"
+      "subtitleRevision": "97adc78875a8e2c7"
     },
     {
       "id": "The Pursuit Of Happyness",
@@ -333,10 +349,11 @@
       "size": 795613315,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "de5af62a760c68f1"
+      "subtitleRevision": "5bf809f129e12c31"
     },
     {
       "id": "The Terminal",
@@ -347,10 +364,11 @@
       "size": 1125397885,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "c57353ee813457d6"
+      "subtitleRevision": "e419de031102082f"
     },
     {
       "id": "The Truman Show",
@@ -361,10 +379,11 @@
       "size": 898084514,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "21d81db5bc188dd4"
+      "subtitleRevision": "2cfdae0857cec2bf"
     }
   ]
 }

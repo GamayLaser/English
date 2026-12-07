@@ -1,1879 +1,2349 @@
 1
 00:00:05,298 --> 00:00:07,884
 ♪ I program my home computer
+♪ 我为我的家用电脑编程
 
 2
 00:00:09,177 --> 00:00:11,012
 ♪ beam myself into the future.
+♪ 把自己传送到未来
 
 3
 00:00:11,220 --> 00:00:14,300
 adult Power has always been a deadly narcotic,
+成年人的掌控欲向来是致命的毒药，
 
 4
 00:00:14,680 --> 00:00:16,300
 and in 1989,
+而在1989年，
 
 5
 00:00:16,309 --> 00:00:19,061
 radioshack's tandy 1000 sl
+RadioShack的Tandy 1000 SL电脑
 
 6
 00:00:19,270 --> 00:00:21,105
 was my drug of choice.
+就是让我欲罢不能的毒药。
 
 7
 00:00:22,420 --> 00:00:24,480
 With an intel 8086
+它搭载了8兆赫兹的
 
 8
 00:00:24,859 --> 00:00:26,152
 running at eight megahertz
+英特尔8086处理器，
 
 9
 00:00:26,360 --> 00:00:28,613
 and a five-and-a-quarter-inch floppy drive,
+还有5.25英寸软盘驱动器，
 
 10
 00:00:28,960 --> 00:00:29,720
 there was nothing
+简直没有什么
 
 11
 00:00:29,720 --> 00:00:30,540
 I couldn't do.
+是我做不到的。
 
 12
 00:00:31,140 --> 00:00:32,960
 From adding snazzy graphics
+从给我的作业加上
 
 13
 00:00:32,960 --> 00:00:33,940
 to my homework...
+炫酷的图案……
 
 14
 00:00:35,000 --> 00:00:36,204
 So snazzy.
+太炫酷了。
 
 15
 00:00:36,940 --> 00:00:38,860
 To easily alphabetizing
+到轻松地按字母顺序
 
 16
 00:00:38,860 --> 00:00:41,580
 my list of enemies and their crimes.
+排列我的仇人名单及其罪行。
 
 17
 00:00:42,830 --> 00:00:43,730
 So easy.
+太轻松了。
 
 18
 00:00:45,790 --> 00:00:46,850
 Sheldon, time to go.
+谢尔顿，该走了。
 
 19
 00:00:47,430 --> 00:00:49,300
 We really need to get one of these.
+我们真的得买一台这个。
 
 20
 00:00:49,530 --> 00:00:51,220
 What on earth do we need a computer for?
+我们到底要电脑干嘛？
 
 21
 00:00:51,670 --> 00:00:53,640
 Yeah, we got you and your big head.
+就是，我们已经有你和你那个大脑袋了。
 
 22
 00:00:53,790 --> 00:00:54,510
 But we can get
+但我们能用它
 
 23
 00:00:54,510 --> 00:00:55,680
 so much accomplished.
+完成好多事呢。
 
 24
 00:00:55,750 --> 00:00:57,250
 I could use a spreadsheet program
+我可以用电子表格软件
 
 25
 00:00:57,250 --> 00:00:58,680
 to keep track of your expenses.
+来帮你记录家庭开支。
 
 26
 00:00:59,000 --> 00:01:00,520
 I do that in the back of my checkbook.
+我记在支票簿背面就行了。
 
 27
 00:01:00,565 --> 00:01:03,460
 Yes, but does your checkbook go “beep" when you open it?
+是啊，但你的支票簿打开时会“嘀”一声吗？
 
 28
 00:01:03,990 --> 00:01:04,940
 I don't think so.
+我看不会吧。
 
 29
 00:01:05,560 --> 00:01:06,560
 Plus, the computer
+而且，电脑
 
 30
 00:01:06,560 --> 00:01:07,940
 can organize your recipes.
+还能帮你整理食谱。
 
 31
 00:01:08,080 --> 00:01:09,800
 But my recipes are organized.
+但我的食谱已经整理好了。
 
 32
 00:01:09,920 --> 00:01:11,020
 On index cards.
+全写在索引卡片上。
 
 33
 00:01:11,180 --> 00:01:12,400
 Like a cave person.
+跟穴居人似的。
 
 34
 00:01:12,740 --> 00:01:14,840
 Cave mom. I'm gonna call you that.
+“穴居老妈”，我以后就这么叫你了。
 
 35
 00:01:14,951 --> 00:01:16,630
 It doesn't matter, Sheldon.
+那都无所谓，谢尔顿。
 
 36
 00:01:16,630 --> 00:01:17,960
 We can't afford a computer.
+我们买不起电脑。
 
 37
 00:01:18,040 --> 00:01:20,240
 Sure we can. It's only $998,
+我们当然买得起。只要998美元，
 
 38
 00:01:20,240 --> 00:01:22,840
 and Dave says we can buy it on easy monthly payments.
+而且戴夫说我们可以轻松分期月付。
 
 39
 00:01:23,340 --> 00:01:24,160
 That's true.
+确实如此。
 
 40
 00:01:24,200 --> 00:01:25,300
 Stay out of this, Dave.
+别插嘴，戴夫。
 
 41
 00:01:26,060 --> 00:01:26,680
 Come on.
+快走吧。
 
 42
 00:01:26,760 --> 00:01:27,640
 We got to get home.
+我们得回家了。
 
 43
 00:01:28,040 --> 00:01:28,360
 But...
+可是……
 
 44
 00:01:28,360 --> 00:01:29,640
 Sheldon, I said no.
+谢尔顿，我说不行就是不行。
 
 45
 00:01:30,200 --> 00:01:31,500
 I can make you a good deal
+展示样机我可以给您算便宜点，
 
 46
 00:01:31,500 --> 00:01:31,926
 on the floor model,
+库珀太太。
 
 47
 00:01:32,220 --> 00:01:32,980
 Mrs. Cooper.
+说真的，戴夫，你快把我都惹毛了。
 
 48
 00:01:33,120 --> 00:01:34,920
 Seriously, Dave, you're getting on my nerves.
+不公平。
 
 49
 00:01:35,630 --> 00:01:36,770
 It's not fair.
+你给米西买了戒指糖。
 
 50
 00:01:37,200 --> 00:01:38,683
 You bought missy a ring pop.
+那才十美分。
 
 51
 00:01:38,975 --> 00:01:39,976
 For ten cents.
+而且每一分都花得值。咱们走。
 
 52
 00:01:40,130 --> 00:01:42,280
 And I'm worth every penny. Let's go.
+抱歉，戴夫。
 
 53
 00:01:43,100 --> 00:01:43,940
 Sorry, Dave.
+我们家是月光族。
 
 54
 00:01:44,040 --> 00:01:45,380
 We're living paycheck to paycheck.
+快走！
 
 55
 00:01:45,780 --> 00:01:46,320
 Move!
+♪ 没有人比我更强大
 
 56
 00:01:50,653 --> 00:01:53,364
 ♪ nobody else is stronger than I am
+♪ 昨天我移走了一座山
 
 57
 00:01:53,573 --> 00:01:56,200
 ♪ yesterday I moved a mountain
+♪ 我敢打赌我能成为你的英雄
 
 58
 00:01:56,409 --> 00:01:58,786
 ♪ I bet I could be your hero
+♪ 我是个了不起的小家伙
 
 59
 00:01:58,995 --> 00:02:01,706
 ♪ I am a mighty little man
+♪ 我是个了不起的小家伙
 
 60
 00:02:01,914 --> 00:02:05,376
 ♪ I am a mighty little man.
+啊，RadioShack。啊，RadioShack。
 
 61
 00:02:10,172 --> 00:02:11,966
 ah, radioshack. Ah, radioshack.
+就是它了，Tandy 1000 SL电脑系统。
 
 62
 00:02:12,090 --> 00:02:14,135
 Here it is, the tandy 1000 sl computer system.
+谢尔顿今天一直念叨着这玩意儿。
 
 63
 00:02:14,490 --> 00:02:17,570
 Sheldon was going on and on about that thing today.
+我从没见过这么容易上手的电脑。
 
 64
 00:02:17,597 --> 00:02:19,307
 I've never seen one so easy to use.
+女声：您好，需要回你们星球的路线指引吗？
 
 65
 00:02:19,515 --> 00:02:21,785
 Female voice: Greetings. Need directions back to your planet?
+这技术比我们想象的还要先进啊。
 
 66
 00:02:21,828 --> 00:02:23,790
 This technology is more advanced than we thought.
+你知道电影《E.T.外星人》吗？
 
 67
 00:02:23,790 --> 00:02:24,880
 You know that movie e.T.?
+发现它的那个小孩叫艾略特（Elliott），
 
 68
 00:02:25,250 --> 00:02:27,064
 The kid who finds him, his name is Elliott,
+以“E”开头，以“T”结尾。
 
 69
 00:02:27,250 --> 00:02:29,040
 which starts with an "e" and ends with a "t.“
+巧合吗？
 
 70
 00:02:29,890 --> 00:02:30,470
 coincidence?
+我不这么认为。
 
 71
 00:02:31,190 --> 00:02:31,880
 I don't think so.
+你打算一辈子跟我们住在一起，对吧？
 
 72
 00:02:33,050 --> 00:02:34,660
 You're gonna live with us forever, aren't you?
+这么说，谢尔顿想要一台电脑？
 
 73
 00:02:35,370 --> 00:02:37,500
 So, Sheldon wants a computer?
+打他会说话起就想要了。
 
 74
 00:02:37,670 --> 00:02:38,995
 Ever since he could talk.
+但现在比以往任何时候都想要。
 
 75
 00:02:38,995 --> 00:02:40,120
 But now more than ever.
+那他放学后应该去找份工。
 
 76
 00:02:40,202 --> 00:02:42,020
 Well, he should get a job after school.
+自己攒钱买一台。
 
 77
 00:02:42,020 --> 00:02:42,890
 Save up and buy one.
+找份工？他才九岁。
 
 78
 00:02:42,930 --> 00:02:44,700
 Get a job? He's nine.
+我像他这么大的时候都去割草坪了。
 
 79
 00:02:44,915 --> 00:02:46,370
 I mowed lawns when I was his age.
+挣了不少钱呢。
 
 80
 00:02:46,370 --> 00:02:47,320
 Made pretty good money.
+你想让谢尔顿去割草坪？
 
 81
 00:02:47,350 --> 00:02:49,120
 You want Sheldon to mow lawns?
+他皮肤那么白，在太阳底下晒五分钟，
 
 82
 00:02:49,560 --> 00:02:51,088
 He's so pale, five minutes in the sun,
+就能直接烧起来。
 
 83
 00:02:51,290 --> 00:02:52,700
 he'd burst into flames.
+我还真想花钱看那场面。
 
 84
 00:02:52,890 --> 00:02:54,230
 I would pay to see that.
+闭嘴，小乔治。
 
 85
 00:02:54,250 --> 00:02:55,310
 Shut up, Georgie.
+我希望你跟他说清楚了，
 
 86
 00:02:56,030 --> 00:02:56,594
 I hope you told him
+我们买不起。
 
 87
 00:02:56,770 --> 00:02:57,640
 we can't afford it.
+当然说了。
 
 88
 00:02:57,830 --> 00:02:58,600
 Of course.
+我可以先买给他，
 
 89
 00:02:59,360 --> 00:03:00,835
 I could buy it for him,
+等你们手头宽裕了再还我钱。
 
 90
 00:03:00,835 --> 00:03:02,800
 and then y'all could pay me back when you can.
+行了，康妮，你现在这是在羞辱我了。
 
 91
 00:03:03,768 --> 00:03:05,680
 Okay, Connie, now you're just insulting me.
+嗯，我可没这个意思，
 
 92
 00:03:05,840 --> 00:03:07,700
 Well, that was not my intention,
+但听到你这么说我挺高兴的。
 
 93
 00:03:07,720 --> 00:03:09,000
 but I'm glad to hear it.
+我付得起自己的账单，
 
 94
 00:03:09,370 --> 00:03:10,750
 I can pay my own bills
+也养得起我的家。
 
 95
 00:03:10,750 --> 00:03:12,060
 and take care of my family.
+其实我们可以削减一些开支，
 
 96
 00:03:12,190 --> 00:03:14,455
 There are expenses we could cut back on
+这样就买得起电脑了。
 
 97
 00:03:14,455 --> 00:03:15,940
 so we could afford a computer.
+你是指你捐给教堂的钱吗？
 
 98
 00:03:16,190 --> 00:03:17,640
 You mean like the money you give to church?
+不，我是指你花在
 
 99
 00:03:18,050 --> 00:03:20,050
 No, I mean like the money you give
+孤星啤酒公司上的钱。
 
 100
 00:03:20,050 --> 00:03:21,720
 to the lone star beer company.
+说得好，妈。
 
 101
 00:03:21,830 --> 00:03:22,990
 Good one, mom.
+闭嘴。闭嘴，小甜心。——闭嘴。
 
 102
 00:03:23,079 --> 00:03:24,222
 Shut up. Shut up, pumpkin. - Shut up.
+我们不买电脑。
 
 103
 00:03:24,246 --> 00:03:25,406
 We're not getting a computer.
+我们不需要你的钱。
 
 104
 00:03:25,530 --> 00:03:26,780
 We don't need your money.
+你去哪儿？
 
 105
 00:03:28,000 --> 00:03:29,240
 Where are you going?
+去倒杯……牛奶。
 
 106
 00:03:29,560 --> 00:03:31,780
 To get a... glass of milk.
+他在撒谎，他是去拿啤酒。
 
 107
 00:03:32,000 --> 00:03:33,760
 He's lying. He's getting a beer.
+闭嘴，小乔治。
 
 108
 00:03:33,900 --> 00:03:34,900
 Shut up, Georgie.
+妈妈？
 
 109
 00:03:42,765 --> 00:03:43,974
 Mom?
+你怎么还没睡？
 
 110
 00:03:45,100 --> 00:03:46,560
 Why are you still up?
+居里夫人在屋顶上，
 
 111
 00:03:47,240 --> 00:03:49,780
 Madame curie is on the roof,
+而且她没戴帽子。
 
 112
 00:03:49,800 --> 00:03:52,440
 and she's not wearing her hat.
+你只是在做梦，宝贝。
 
 113
 00:03:52,900 --> 00:03:54,300
 You're just dreaming, baby.
+可她不戴帽子会着凉的。
 
 114
 00:03:55,027 --> 00:03:57,590
 But she'll be cold without her hat.
+我会把我的帽子给她的。现在快去睡觉。
 
 115
 00:03:57,790 --> 00:03:59,860
 I'll give her mine. Now you go to sleep.
+嗯，谢谢妈妈。
 
 116
 00:04:00,408 --> 00:04:01,659
 Mm, thanks, mom.
+你最好了。
 
 117
 00:04:01,950 --> 00:04:02,950
 You're the best.
+哦，老天爷。
 
 118
 00:04:06,420 --> 00:04:07,200
 Oh, lord.
+我猜今晚咱们“每周一次”的夫妻生活泡汤了。
 
 119
 00:04:22,460 --> 00:04:24,600
 I'm guessing we're not having our once-a-week.
+抱歉，我只和自己喜欢的绅士亲热。
 
 120
 00:04:25,570 --> 00:04:28,250
 Sorry, I only have relations with gentlemen I like.
+哦，得了吧。你知道我有多反感
 
 121
 00:04:28,810 --> 00:04:31,580
 Oh, come on. You know how I feel
+你妈插手咱们的财务。
 
 122
 00:04:31,580 --> 00:04:33,320
 about your mother meddlin' in our finances.
+她不是插手，她是好心帮忙。
 
 123
 00:04:33,480 --> 00:04:36,040
 She wasn't meddlin', she was offering to help.
+而且那台电脑可不是什么无聊的玩具。
 
 124
 00:04:36,180 --> 00:04:38,460
 And that computer is not some silly toy.
+谢尔顿可以用它做功课，
 
 125
 00:04:38,480 --> 00:04:40,350
 Sheldon could use it for his schoolwork,
+我也可以用它来……整理我的食谱。
 
 126
 00:04:40,350 --> 00:04:43,220
 and I could use it to... Organize my recipes.
+你不是已经用小卡片整理好了吗。
 
 127
 00:04:43,260 --> 00:04:45,140
 You already got 'em organized on those little cards.
+是啊，跟穴居人似的。
 
 128
 00:04:45,280 --> 00:04:46,620
 Yeah, like a cave person.
+反正无所谓。
 
 129
 00:04:46,880 --> 00:04:48,300
 Well, it doesn't matter.
+我们买不起，这事没得商量。
 
 130
 00:04:48,956 --> 00:04:50,540
 We can't afford it, end of story.
+倒也未必没得商量。
 
 131
 00:04:51,330 --> 00:04:53,060
 Not exactly end of story.
+这话是什么意思？
 
 132
 00:04:53,878 --> 00:04:54,510
 What's that mean?
+过去这几年我一直在攒私房钱，
 
 133
 00:04:54,795 --> 00:04:56,815
 I've been setting money aside the last couple of years,
+这说不定是个花这笔钱的好地方。
 
 134
 00:04:56,839 --> 00:04:58,424
 and this might be a good use for it.
+哪来的钱？
 
 135
 00:04:59,430 --> 00:05:00,470
 Money from what?
+就，东拼西凑的呗。
 
 136
 00:05:00,730 --> 00:05:02,200
 You know, here and there.
+给教堂记账的报酬、
 
 137
 00:05:03,300 --> 00:05:04,860
 Bookkeeping for the church,
+做点裁缝活、
 
 138
 00:05:05,300 --> 00:05:06,680
 some seamstress work,
+还有我泽尔达姨妈给的生日红包。
 
 139
 00:05:06,700 --> 00:05:08,420
 birthday money from my aunt Zelda.
+那你这些“东拼西凑”的钱
 
 140
 00:05:09,101 --> 00:05:10,640
 And just how much of this "here and there“ money
+到底攒了多少？
 
 141
 00:05:10,640 --> 00:05:11,660
 you got saved up?
+既然是我的钱，
 
 142
 00:05:11,920 --> 00:05:13,740
 Well, seeing as it's my money,
+我觉得这就跟你没关系了。
 
 143
 00:05:13,750 --> 00:05:15,240
 I don't think that's any of your business.
+跟我没关系？
 
 144
 00:05:15,560 --> 00:05:16,600
 None of my business?
+我挣的每一分钱你都看得清清楚楚，
 
 145
 00:05:17,359 --> 00:05:17,985
 You see every nickel
+你倒背着我藏私房钱？
 
 146
 00:05:18,194 --> 00:05:19,862
 I make, and you got secret money?
+这不算藏，我这不是刚告诉你了吗。
 
 147
 00:05:20,190 --> 00:05:21,740
 It's not secret. I just told you.
+你藏哪儿了？
 
 148
 00:05:22,290 --> 00:05:23,350
 Where you hiding it?
+嗯，这下你可是在打探机密了。
 
 149
 00:05:24,050 --> 00:05:26,480
 Well, now you're headed into secret territory.
+哦，行啊。
 
 150
 00:05:26,535 --> 00:05:28,412
 Oh, okay.
+我算是听明白了，我的钱是咱们的钱，
 
 151
 00:05:28,610 --> 00:05:31,135
 Just so I'm clear, my money's our money,
+但你的钱是你自己的钱。
 
 152
 00:05:31,135 --> 00:05:32,340
 but your money's your money.
+没错。
 
 153
 00:05:32,550 --> 00:05:33,180
 That's right.
+哦，那我算是长见识了。
 
 154
 00:05:33,290 --> 00:05:35,010
 Oh, good to know.
+我真庆幸今晚没有“每周一次”，
 
 155
 00:05:36,830 --> 00:05:38,460
 I'm glad we're not having our once-a-week
+因为我现在一点兴致也没有。
 
 156
 00:05:38,620 --> 00:05:39,820
 'cause I am not in the mood.
+真的吗？
 
 157
 00:05:42,600 --> 00:05:43,340
 Really?
+那太遗憾了。
 
 158
 00:05:43,680 --> 00:05:44,580
 That's too bad.
+怎么？你有兴致吗？
 
 159
 00:05:45,550 --> 00:05:46,810
 Why? Are you?
+没有！
 
 160
 00:05:47,210 --> 00:05:47,810
 No!
+你这话真是多余。
 
 161
 00:05:50,850 --> 00:05:52,230
 That was uncalled for.
+♪ 爱能让你哭泣……
 
 162
 00:05:57,358 --> 00:06:00,444
 ♪ love can make you weep...
+我忘了告诉你，有个女孩给你打过电话。
 
 163
 00:06:01,280 --> 00:06:03,160
 I forgot to tell you, a girl called for you.
+什么女孩？
 
 164
 00:06:03,330 --> 00:06:03,940
 What girl?
+不知道，反正是个女孩。
 
 165
 00:06:04,250 --> 00:06:05,480
 I don't know. A girl.
+那她说什么了？
 
 166
 00:06:05,950 --> 00:06:06,890
 Well, what'd she say?
+记不清了，好几个月前的事了。
 
 167
 00:06:07,070 --> 00:06:09,110
 It's hard to remember. This was months ago.
+嘿。
 
 168
 00:06:11,510 --> 00:06:11,950
 Hey.
+两箱？
 
 169
 00:06:13,150 --> 00:06:13,950
 Two cases?
+你不是在跟我开玩笑吧。
 
 170
 00:06:14,210 --> 00:06:15,400
 You've got to be kidding me.
+别担心，我没花你的钱。
 
 171
 00:06:15,710 --> 00:06:17,300
 Don't worry, I didn't use your money.
+我花的是我自己的钱。
 
 172
 00:06:17,378 --> 00:06:18,546
 I used mine.
+♪ 如此强烈的感情……
 
 173
 00:06:22,049 --> 00:06:23,259
 ♪ something so strong...
+吃完晚饭，
 
 174
 00:06:23,294 --> 00:06:24,170
 finish your dinner
+然后收拾行李。
 
 175
 00:06:24,170 --> 00:06:25,455
 and then pack a bag.
+我们去姥姥家住。
 
 176
 00:06:25,455 --> 00:06:26,637
 We are going to meemaw's.
+为什么？
 
 177
 00:06:27,130 --> 00:06:27,700
 Why?
+因为你爸妈需要暂时分开冷静一下。
 
 178
 00:06:27,810 --> 00:06:30,140
 Because your mom and dad need a break from each other.
+要多久？
 
 179
 00:06:31,340 --> 00:06:32,260
 For how long?
+我不知道，快收拾。
 
 180
 00:06:32,420 --> 00:06:33,800
 I don't know. Just pack.
+我需要带耳罩吗？
 
 181
 00:06:34,740 --> 00:06:36,160
 Will I need earmuffs?
+行，你想带就带。
 
 182
 00:06:36,430 --> 00:06:37,630
 Sure, if you want.
+虽然我的年鉴预测气温会比较温和。
 
 183
 00:06:37,930 --> 00:06:40,730
 Although my almanac does predict mild temperatures.
+那就别带了。
 
 184
 00:06:40,850 --> 00:06:41,710
 Then don't bring it.
+那我就带年鉴好了。
 
 185
 00:06:42,140 --> 00:06:43,860
 I'll just bring my almanac.
+算了，两样我都带着吧。
 
 186
 00:06:44,000 --> 00:06:45,460
 You know what, I'll bring both.
+我是该打包自己的牙刷，
 
 187
 00:06:47,116 --> 00:06:48,340
 Should I pack my toothbrush
+还是用我留在姥姥家的那支？
 
 188
 00:06:48,340 --> 00:06:50,661
 or use the one I keep at meemaw's?
+这支我拿走了。
 
 189
 00:06:50,830 --> 00:06:51,990
 I got this one.
+没人在乎。
 
 190
 00:06:52,510 --> 00:06:53,700
 Nobody cares.
+我不想去姥姥家。
 
 191
 00:06:54,630 --> 00:06:56,155
 I don't want to go to meemaw's house.
+万一那个女孩又打电话来怎么办？
 
 192
 00:06:56,155 --> 00:06:57,520
 What if that girl calls back?
+行，那你留在这儿陪你爸吧。
 
 193
 00:06:57,810 --> 00:06:59,420
 Fine, then stay here with your father.
+谢尔顿、米西，我们半小时后出发。
 
 194
 00:06:59,470 --> 00:07:01,620
 Sheldon and missy, we are out of here in half an hour.
+挑牙刷的时间可不多了。
 
 195
 00:07:04,030 --> 00:07:05,990
 Not a lot of time to pick a toothbrush.
+快进来吧。
 
 196
 00:07:19,370 --> 00:07:20,150
 Come on in.
+爸妈需要分开冷静一下。
 
 197
 00:07:20,680 --> 00:07:22,100
 Mom and dad need a break.
+我们也不知道要住多久。
 
 198
 00:07:22,230 --> 00:07:23,570
 We don't know how long.
+他箱子里装了些啥？
 
 199
 00:07:25,740 --> 00:07:27,100
 What's he got in there?
+什么都装了。
 
 200
 00:07:27,340 --> 00:07:28,240
 Everything.
+第四节最后几分钟，一档十码……
 
 201
 00:07:32,745 --> 00:07:35,789
 First and ten in the closing minutes of the fourth quarter...
+我这辈子绝对不结婚。
 
 202
 00:07:36,050 --> 00:07:37,560
 I ain't never getting married.
+是吗？没错。
 
 203
 00:07:38,918 --> 00:07:40,720
 That so? Yeah.
+女人除了添乱什么都不会。
 
 204
 00:07:40,780 --> 00:07:42,160
 Women are nothing but trouble.
+我来接！
 
 205
 00:07:43,547 --> 00:07:44,547
 |'|| get it!
+喂，小乔治。
 
 206
 00:07:46,500 --> 00:07:48,260
 Hello, Georgie speaking.
+你是跑过来接电话的吗？不觉得自己很傻吗？
 
 207
 00:07:48,420 --> 00:07:50,360
 Did you run to the phone? Do you feel stupid?
+谁打来的？
 
 208
 00:07:53,620 --> 00:07:54,260
 Who was it?
+没谁。
 
 209
 00:07:54,850 --> 00:07:55,720
 Nobody.
+我和你妈这点小摩擦
 
 210
 00:07:57,561 --> 00:07:58,187
 This little tiff
+很快就会过去的。
 
 211
 00:07:58,310 --> 00:07:59,895
 between your mom and me will blow over.
+别小题大做。
 
 212
 00:07:59,895 --> 00:08:01,000
 Don't make a big deal of it.
+我没有。我只是觉得
 
 213
 00:08:01,150 --> 00:08:02,490
 I'm not. I'm just saying
+我更适合单身生活。
 
 214
 00:08:02,490 --> 00:08:04,060
 I'm better suited to the single life.
+那你想象中的单身生活是什么样的？
 
 215
 00:08:04,860 --> 00:08:05,890
 And how do you picture that?
+好吧，你知道金珊瑚自助餐厅吗，
 
 216
 00:08:06,195 --> 00:08:08,370
 Okay, well, you know the buffet at golden corral,
+里面有各种各样的选择，
 
 217
 00:08:08,370 --> 00:08:09,450
 where there's all kinds of choices
+想吃多少拿多少？
 
 218
 00:08:09,450 --> 00:08:11,100
 and you can have as much as you want?
+知道啊。
 
 219
 00:08:11,115 --> 00:08:11,650
 Yeah.
+就跟那差不多，只不过换成辣妹。
 
 220
 00:08:11,910 --> 00:08:14,360
 It'll be like that, only with hot girls.
+小乔治，我跟你打赌一千美元，
 
 221
 00:08:15,920 --> 00:08:17,700
 Georgie, I'll bet you a thousand dollars
+你25岁之前肯定会结婚。
 
 222
 00:08:17,700 --> 00:08:19,200
 you're married before you're 25.
+赌就赌。
 
 223
 00:08:20,250 --> 00:08:21,460
 You got a bet.
+我感觉跟白捡你钱似的。
 
 224
 00:08:22,336 --> 00:08:23,850
 I feel like I'm stealing your money.
+小乔治19岁就娶了他的第一任妻子。
 
 225
 00:08:26,150 --> 00:08:28,970
 Georgie married his first wife at 19.
+但他从来没给过我爸那笔赌金。
 
 226
 00:08:30,730 --> 00:08:32,300
 He never paid my father.
+嗯，我真得跟你们说，我太高兴
 
 227
 00:08:33,280 --> 00:08:36,300
 Well, I got to tell you how happy I am
+你们今晚能来跟我一起住了。
 
 228
 00:08:36,300 --> 00:08:38,820
 that y'all are spending the night with me.
+你家里有股烟味。
 
 229
 00:08:39,000 --> 00:08:41,200
 Your house smells like cigarettes.
+真是太高兴了。
 
 230
 00:08:41,420 --> 00:08:42,420
 So happy.
+谢尔顿，我们说过的。
 
 231
 00:08:42,600 --> 00:08:44,180
 Sheldon, we've talked about this.
+你不用逢人就报告屋里是什么味道。
 
 232
 00:08:44,200 --> 00:08:46,400
 You don't need to announce to people how things smell.
+哼。
 
 233
 00:08:46,568 --> 00:08:47,568
 Hmm.
+好了，你们俩，准备睡吧。
 
 234
 00:08:47,611 --> 00:08:48,660
 All right, you two, settle in.
+你和爸爸要离婚了吗？
 
 235
 00:08:48,820 --> 00:08:51,100
 Are you and dad gonna get a divorce?
+当然不会。
 
 236
 00:08:51,520 --> 00:08:52,560
 Of course not.
+你确定吗？大晚上把孩子打包带走，
 
 237
 00:08:52,820 --> 00:08:54,640
 Are you sure? Packing up your kids
+搬去跟外婆住，
 
 238
 00:08:54,640 --> 00:08:56,660
 in the middle of the night and moving in with your mom
+这完全符合离婚的所有特征。
 
 239
 00:08:56,660 --> 00:08:58,440
 has all the earmarks of a divorce.
+我们不会离婚的。
 
 240
 00:08:58,780 --> 00:09:00,300
 We're not getting a divorce.
+好了，快睡觉。
 
 241
 00:09:00,780 --> 00:09:01,920
 Okay, go to sleep.
+做个好梦。
 
 242
 00:09:02,340 --> 00:09:03,400
 Sweet dreams.
+真不敢相信爸妈居然为了啤酒吵架。
 
 243
 00:09:11,820 --> 00:09:14,500
 I can't believe mom and dad had a fight over beer.
+我觉得他们吵架不是为了啤酒。
 
 244
 00:09:15,580 --> 00:09:17,640
 I don't think the fight was about beer.
+我觉得背后还有更深层的原因。
 
 245
 00:09:17,740 --> 00:09:19,280
 I think there was more subtext.
+你说得大概没错。
 
 246
 00:09:19,900 --> 00:09:21,000
 You're probably right.
+不过话说回来，我也不知道啥叫“深层原因”。
 
 247
 00:09:21,800 --> 00:09:24,220
 Then again, I don't know what subtext is.
+我本来不想管你的闲事，
 
 248
 00:09:28,170 --> 00:09:29,920
 I don't want to get in your business,
+但既然你都睡到我床上来了，
 
 249
 00:09:29,930 --> 00:09:31,460
 but since you're getting in my bed,
+我就非管不可了。问吧。
 
 250
 00:09:31,510 --> 00:09:33,570
 I'm getting in your business. Go ahead.
+你什么时候走？
 
 251
 00:09:34,440 --> 00:09:35,300
 When you leaving?
+真好笑。
 
 252
 00:09:35,800 --> 00:09:36,940
 Very funny.
+我没在开玩笑。
 
 253
 00:09:37,380 --> 00:09:38,900
 That wasn't a joke.
+我爱你，也爱孩子们，
 
 254
 00:09:39,070 --> 00:09:41,195
 I love you, and I love the kids,
+但你们住在马路对面时我更爱你们。
 
 255
 00:09:41,195 --> 00:09:43,200
 but I love you better living across the street.
+抱歉我婚姻破裂给你添麻烦了。
 
 256
 00:09:43,230 --> 00:09:46,280
 Sorry the end of my marriage is inconveniencing you.
+哦，别这么戏剧化好吗。
 
 257
 00:09:46,430 --> 00:09:47,855
 Oh, don't be so dramatic.
+就是拌了两句嘴。
 
 258
 00:09:47,855 --> 00:09:48,850
 It's a little spat.
+不，这问题早就积攒很久了。
 
 259
 00:09:49,060 --> 00:09:51,008
 No, this was a long time coming.
+这触及了我们婚姻关系的核心。
 
 260
 00:09:51,370 --> 00:09:53,940
 This goes to the very core of our relationship.
+看来你还是打算走戏剧化路线。
 
 261
 00:09:54,450 --> 00:09:56,170
 I see we're sticking with dramatic.
+他一发现我有攒私房钱，
 
 262
 00:09:56,310 --> 00:09:58,760
 The minute he found out I had money set aside,
+就感到受了威胁。你知道为什么吗？
 
 263
 00:09:58,890 --> 00:10:00,560
 he felt threatened. And you know why?
+因为这意味着我可以不依赖他而独立生活。
 
 264
 00:10:00,610 --> 00:10:02,860
 'Cause it meant that I can live independent of him.
+靠睡在你老妈床上独立吗？
 
 265
 00:10:03,090 --> 00:10:04,950
 Sleeping in your mommy's bed?
+你明白我的意思。
 
 266
 00:10:05,070 --> 00:10:06,000
 You know what I mean.
+你打算给谢尔顿买那台电脑吗？
 
 267
 00:10:08,620 --> 00:10:10,460
 You gonna buy Sheldon that computer?
+嗯，现在非买不可了。
 
 268
 00:10:10,630 --> 00:10:12,590
 Well, now I have to.
+明白了。
 
 269
 00:10:12,870 --> 00:10:13,600
 Got it.
+你应该知道我这把年纪也还有挺活跃的感情生活吧。
 
 270
 00:10:23,860 --> 00:10:26,600
 You do know I still have an active love life.
+快睡你的觉吧。
 
 271
 00:10:26,940 --> 00:10:28,300
 Just go to sleep.
+就在这张床上。
 
 272
 00:10:33,910 --> 00:10:35,350
 On this very bed.
+哦，妈呀。
 
 273
 00:10:35,385 --> 00:10:37,429
 Oh, mom.
+早饭吃什么？
 
 274
 00:10:42,930 --> 00:10:43,900
 What's for breakfast?
+不知道，自己倒碗麦片吃吧。
 
 275
 00:10:44,630 --> 00:10:46,146
 I don't know. Grab a bowl of cereal.
+妈妈平时都给我们煎鸡蛋、烤面包，
 
 276
 00:10:46,450 --> 00:10:48,370
 Mom usually makes us eggs and toast
+偶尔还有肉吃。
 
 277
 00:10:48,370 --> 00:10:49,640
 and the occasional meat.
+可你妈现在不在这儿，不是吗？
 
 278
 00:10:49,691 --> 00:10:51,130
 Well, mom isn't here, is she?
+哇哦，有人今天起床气很大啊。
 
 279
 00:10:51,610 --> 00:10:54,590
 Whoa. Somebody woke up on the wrong side of the bed.
+而且你睡整张床，本来还可以挑挑从哪边下床呢。
 
 280
 00:10:55,350 --> 00:10:57,380
 And you had a choice 'cause you had the whole bed.
+小乔治。
 
 281
 00:10:57,590 --> 00:10:58,150
 Georgie.
+你在玩火啊。
 
 282
 00:10:58,826 --> 00:10:59,940
 Walking on thin ice.
+也许你应该去马路对面道个歉。
 
 283
 00:11:00,460 --> 00:11:02,680
 Maybe you should go across the street and apologize.
+我不能这么做。
 
 284
 00:11:04,000 --> 00:11:05,080
 I can't do that.
+为什么不能？
 
 285
 00:11:05,540 --> 00:11:06,300
 Why not?
+因为如果我去了，就会开一个坏的先例（precedent）。
 
 286
 00:11:06,900 --> 00:11:08,800
 'Cause if I do, it sets a bad precedent.
+这跟尼克松有什么关系？
 
 287
 00:11:09,160 --> 00:11:10,820
 What's Nixon got to do with it?
+什么？
 
 288
 00:11:11,200 --> 00:11:11,800
 What?
+你刚说“坏总统（president）”，尼克松不就是嘛。
 
 289
 00:11:11,960 --> 00:11:14,540
 You said "bad president, “ like Nixon.
+就是那家伙啊。
 
 290
 00:11:15,080 --> 00:11:16,300
 You know, this guy.
+你到底去不去道歉？
 
 291
 00:11:20,820 --> 00:11:22,040
 You going to apologize?
+爸！
 
 292
 00:11:23,851 --> 00:11:24,851
 Dad!
+爸！
 
 293
 00:11:25,185 --> 00:11:26,185
 Dad!
+如果你去的话，顺便带点肉回来！
 
 294
 00:11:27,360 --> 00:11:29,648
 If you are, bring back meat!
+嘿。
 
 295
 00:11:38,630 --> 00:11:39,070
 Hey.
+希望你满意了。
 
 296
 00:11:40,140 --> 00:11:41,140
 I hope you're happy.
+谢谢你，小乔治。你真体贴。
 
 297
 00:11:41,960 --> 00:11:43,780
 Thank you, Georgie. That's very kind.
+爸妈吵架全都是因为你
 
 298
 00:11:44,140 --> 00:11:45,760
 Mom and dad are fighting because you want
+想要一台破电脑。
 
 299
 00:11:45,760 --> 00:11:47,200
 to get a stupid computer.
+你在说什么啊？
 
 300
 00:11:47,990 --> 00:11:49,240
 What are you talking about?
+妈妈想给你买，
 
 301
 00:11:49,410 --> 00:11:50,570
 Mom wanted to buy it for you,
+爸爸说家里买不起，
 
 302
 00:11:50,570 --> 00:11:51,686
 dad said they couldn't afford it,
+姥姥主动说要出钱，
 
 303
 00:11:51,712 --> 00:11:52,872
 meemaw offered to pay for it,
+结果我现在午饭只能吃菠萝条。
 
 304
 00:11:52,963 --> 00:11:54,763
 and now I'm eating pineapple Spears for lunch.
+我最讨厌自己做午饭了。
 
 305
 00:11:55,070 --> 00:11:56,840
 I hate making my own lunch.
+对不起，小乔治，我不知道。
 
 306
 00:11:57,210 --> 00:11:58,840
 I'm sorry, Georgie, I didn't know.
+是啊，现在你知道了。
 
 307
 00:11:58,930 --> 00:12:00,320
 Yeah, well, now you do.
+你午饭带了什么？
 
 308
 00:12:00,640 --> 00:12:01,540
 What did you get?
+妈妈切的心形火鸡三明治、
 
 309
 00:12:01,840 --> 00:12:04,183
 A Turkey sandwich mom cut in the shape of a heart,
+一杯水果杯、一块布朗尼，
 
 310
 00:12:04,460 --> 00:12:05,850
 a fruit cup, a brownie,
+还有一张姥姥写的纸条，说她有多爱我。
 
 311
 00:12:05,850 --> 00:12:08,000
 and a note from meemaw saying how much she loves me.
+我还没看呢，但肯定写了很多。
 
 312
 00:12:09,150 --> 00:12:11,500
 I haven't read it yet, but I bet it's a lot.
+我连个开罐器都没有。
 
 313
 00:12:11,690 --> 00:12:13,290
 I don't even have a can opener.
+哦，小甜心苹果，我太爱你了。
 
 314
 00:12:16,250 --> 00:12:18,900
 Oh, sugar apple, I love you so much.
+你对无生命物体的这种深情真让我害怕。
 
 315
 00:12:19,370 --> 00:12:22,120
 Your affection for inanimate objects frightens me.
+妈妈很高兴你喜欢，米西。
 
 316
 00:12:22,290 --> 00:12:23,980
 I'm glad you're happy, missy.
+我更开心的是我拿到了玩具，而谢尔顿什么都没有。
 
 317
 00:12:24,090 --> 00:12:27,380
 I'm even happier that I got a toy, and Sheldon got nothin'.
+嗯，现在嘛，咱们还没算
 
 318
 00:12:27,750 --> 00:12:29,230
 Well, now, we 're not exactly
+完全逛完街呢。
 
 319
 00:12:29,230 --> 00:12:29,950
 done shopping.
+谢尔顿，你还想要那台电脑吗？
 
 320
 00:12:30,410 --> 00:12:32,840
 Sheldon, you still want that computer?
+我以为我们买不起。
 
 321
 00:12:33,460 --> 00:12:34,980
 I thought we couldn't afford it.
+那个你不用操心。
 
 322
 00:12:35,240 --> 00:12:36,580
 Don't you worry about that.
+你到底想不想要？
 
 323
 00:12:36,590 --> 00:12:37,780
 Do you want it or not?
+比任何东西都想要。
 
 324
 00:12:38,580 --> 00:12:39,700
 More than anything.
+那好，咱们去买吧。
 
 325
 00:12:40,030 --> 00:12:41,970
 All right, then, let's go get it.
+等等，他拿了一台电脑，我就拿个破玩具？
 
 326
 00:12:42,860 --> 00:12:46,040
 Wait. He gets a computer and I get a lousy toy?
+我以为你挺喜欢的。
 
 327
 00:12:46,440 --> 00:12:47,860
 I thought you liked it.
+现在不喜欢了。
 
 328
 00:12:47,880 --> 00:12:48,580
 Not anymore.
+水是从哪儿流出来的？
 
 329
 00:12:54,200 --> 00:12:55,900
 Where's the water come out of?
+嗯，鉴于那是烘干机，哪儿都不流。
 
 330
 00:12:56,318 --> 00:12:58,862
 Well, seeing as that's the dryer, nowhere.
+哼。
 
 331
 00:12:59,446 --> 00:13:00,446
 Hmm.
+这么说这台才是洗衣机咯？
 
 332
 00:13:01,540 --> 00:13:02,908
 So this one's the washer?
+真是什么都瞒不过你。
 
 333
 00:13:03,060 --> 00:13:04,243
 No foolin' you.
+你在干嘛？
 
 334
 00:13:04,630 --> 00:13:05,820
 What are you doing?
+把白衣服和彩色衣服分开。
 
 335
 00:13:06,120 --> 00:13:07,860
 Separating the whites from the colors.
+哇，你这是种族歧视啊。
 
 336
 00:13:08,100 --> 00:13:09,380
 Whoa, that's racist.
+我怎么生了个像火箭科学家一样的儿子，
 
 337
 00:13:10,560 --> 00:13:12,830
 How did I get a rocket scientist for one son
+又生了个像牛仔竞技小丑一样的儿子？哦，老天。
 
 338
 00:13:12,830 --> 00:13:15,120
 and a rodeo clown for the other? Oh, man.
+我做梦都想当牛仔竞技小丑。
 
 339
 00:13:15,128 --> 00:13:17,220
 I'd give anything to be a rodeo clown.
+他们既能逗大家开心，
 
 340
 00:13:18,240 --> 00:13:19,420
 They make people happy,
+还能免费看牛仔竞技表演。
 
 341
 00:13:19,460 --> 00:13:21,260
 and they see the rodeo for free.
+嗯。
 
 342
 00:13:23,220 --> 00:13:24,596
 Mmm.
+我梦寐以求的家用电脑
 
 343
 00:13:30,080 --> 00:13:32,790
 The home computer I had long coveted
+终于到手了，
 
 344
 00:13:32,790 --> 00:13:34,740
 was finally in my possession,
+但它同时也正在摧毁我的家庭。
 
 345
 00:13:35,420 --> 00:13:38,420
 but it was also destroying my home.
+谢天谢地，它预装了
 
 346
 00:13:39,420 --> 00:13:41,420
 Thankfully, it came pre-loaded
+一个能帮人解决个人烦恼的程序。
 
 347
 00:13:41,420 --> 00:13:44,260
 with a program to help solve personal problems.
+女电子音：你好，我是伊丽莎（Eliza）。
 
 348
 00:13:44,825 --> 00:13:47,040
 Female electronic voice: Hello, I am Eliza.
+我……父母……
 
 349
 00:13:47,760 --> 00:13:50,330
 My... parents...
+吵得……
 
 350
 00:13:51,081 --> 00:13:54,042
 Are... fighting...
+很凶。
 
 351
 00:13:54,480 --> 00:13:55,460
 A lot.
+我明白了。你能详细说说吗？
 
 352
 00:13:56,910 --> 00:13:59,080
 I see. Can you elaborate on that?
+我妈妈……
 
 353
 00:13:59,650 --> 00:14:01,560
 My mother...
+给我……
 
 354
 00:14:02,342 --> 00:14:05,470
 Bought... me...
+买了……
 
 355
 00:14:05,679 --> 00:14:07,222
 This...
+这台……
 
 356
 00:14:07,597 --> 00:14:09,975
 Computer...
+电脑……
 
 357
 00:14:11,180 --> 00:14:11,600
 But...
+但是……
 
 358
 00:14:12,660 --> 00:14:17,320
 My dad... says... we can't...
+我爸爸……说……我们……
 
 359
 00:14:17,940 --> 00:14:19,880
 Afford it.
+买不起。
 
 360
 00:14:21,680 --> 00:14:23,400
 Do you have issues with your mother?
+你和你母亲之间有什么矛盾吗？
 
 361
 00:14:23,947 --> 00:14:26,366
 Mmm... No.
+嗯……没有。
 
 362
 00:14:26,660 --> 00:14:29,703
 She... makes me...
+她……会给我做……
 
 363
 00:14:29,911 --> 00:14:32,039
 Spaghetti...
+意大利面……
 
 364
 00:14:32,460 --> 00:14:34,740
 With hot dogs...
+里面还切了……
 
 365
 00:14:35,100 --> 00:14:37,040
 Cut up in it.
+热狗肠。
 
 366
 00:14:37,860 --> 00:14:39,380
 Can you elaborate on that?
+你能详细说说吗？
 
 367
 00:14:41,880 --> 00:14:42,840
 Are you...
+你到底……
 
 368
 00:14:43,480 --> 00:14:45,460
 Going to help me or not?
+帮不帮我啊？
 
 369
 00:14:49,600 --> 00:14:51,516
 Hello, I am Eliza.
+你好，我是伊丽莎。
 
 370
 00:14:52,360 --> 00:14:54,478
 The future might be overrated.
+或许大家把“未来”吹得太神了。
 
 371
 00:14:56,897 --> 00:14:58,530
 Okay, water's definitely on.
+好了，水肯定通了。
 
 372
 00:14:58,530 --> 00:14:59,150
 Try it now.
+现在试试。
 
 373
 00:14:59,566 --> 00:15:01,026
 We want delicate or regular?
+咱们选轻柔洗还是标准洗？
 
 374
 00:15:01,620 --> 00:15:03,340
 It doesn't matter, just turn it on.
+随便，打开就行。
 
 375
 00:15:03,862 --> 00:15:05,460
 Let's go with delicate to be safe.
+为了安全起见，选轻柔洗吧。
 
 376
 00:15:09,260 --> 00:15:09,700
 Nothin'.
+没反应。
 
 377
 00:15:09,840 --> 00:15:10,400
 Damn it.
+该死。
 
 378
 00:15:11,200 --> 00:15:12,580
 Wait, I know what to do.
+等等，我知道该怎么办了。
 
 379
 00:15:13,020 --> 00:15:13,480
 What?
+怎么办？
 
 380
 00:15:13,720 --> 00:15:15,600
 Go across the street and apologize to mom.
+去马路对面给妈妈道个歉。
 
 381
 00:15:16,980 --> 00:15:18,360
 I got nothin' to apologize for.
+我没什么可道歉的。
 
 382
 00:15:18,480 --> 00:15:20,660
 You don't have to mean it. I never do.
+你又不用真心实意。我道歉就从来不走心。
 
 383
 00:15:20,712 --> 00:15:21,980
 Georgie, just mind your business.
+小乔治，少管闲事。
 
 384
 00:15:22,420 --> 00:15:23,300
 Okay, sorry.
+好吧，对不起。
 
 385
 00:15:24,140 --> 00:15:25,200
 In case you were wondering,
+顺便说一句，
 
 386
 00:15:25,420 --> 00:15:26,360
 I didn't mean that.
+刚才那句我也不是真心的。
 
 387
 00:15:26,760 --> 00:15:27,920
 See how easy it is?
+你看多简单？
 
 388
 00:15:31,181 --> 00:15:32,724
 These home computers are amazing.
+这些家用电脑太神奇了。
 
 389
 00:15:32,933 --> 00:15:34,533
 I could start a real bookkeeping business
+有这玩意儿，我真能开一家
 
 390
 00:15:34,860 --> 00:15:35,900
 with that thing.
+正经的记账公司了。
 
 391
 00:15:35,980 --> 00:15:38,020
 And that would go a long way to giving you
+这样一来，你就能离你想要的
 
 392
 00:15:38,063 --> 00:15:39,863
 the financial independence you're looking for.
+经济独立更近一大步了。
 
 393
 00:15:39,898 --> 00:15:41,149
 Darn tootin'.
+那可不。
 
 394
 00:15:42,960 --> 00:15:44,540
 Just for your information,
+顺便告诉你一声，
 
 395
 00:15:45,240 --> 00:15:47,450
 Sheldon is using the computer right now
+谢尔顿现在正用电脑
 
 396
 00:15:47,450 --> 00:15:48,960
 to try and fix your marriage.
+试图挽救你的婚姻呢。
 
 397
 00:15:49,280 --> 00:15:49,880
 Really?
+真的吗？
 
 398
 00:15:51,030 --> 00:15:52,050
 What did it say?
+电脑怎么说？
 
 399
 00:15:52,670 --> 00:15:53,829
 It said...
+它说……
 
 400
 00:15:54,788 --> 00:15:56,708
 "Get out of your mother's house."
+“赶紧从你妈家里搬出去。”
 
 401
 00:15:56,790 --> 00:15:58,083
 Mom. I'm serious.
+妈，我是认真的。
 
 402
 00:15:58,240 --> 00:15:59,480
 I want a cigarette, and I'm tired
+我想抽根烟，我受够了
 
 403
 00:15:59,480 --> 00:16:00,920
 of hiding behind the garage.
+老得躲在车库后面抽。
 
 404
 00:16:00,960 --> 00:16:02,809
 You think I should apologize to George?
+你觉得我应该跟乔治道歉吗？
 
 405
 00:16:02,838 --> 00:16:05,320
 Well, of course not. That would set a terrible precedent.
+那当然不行，那会开一个极坏的先例。
 
 406
 00:16:05,580 --> 00:16:06,980
 I think you should go back over there
+我觉得你应该回那边去，
 
 407
 00:16:06,980 --> 00:16:08,360
 to pick up some clothes for the kids
+假装给孩子们拿点衣服，
 
 408
 00:16:08,360 --> 00:16:09,700
 and be all cold and distant,
+然后表现得冷冰冰、疏远一点，
 
 409
 00:16:09,700 --> 00:16:11,380
 so he has to apologize to you.
+这样他就不得不跟你道歉了。
 
 410
 00:16:12,180 --> 00:16:13,210
 Oh, that's not bad.
+哦，这主意不错。
 
 411
 00:16:13,930 --> 00:16:14,680
 Do it.
+快去吧。
 
 412
 00:16:15,940 --> 00:16:16,500
 I will.
+我这就去。
 
 413
 00:16:16,760 --> 00:16:18,180
 Why you drinking tea?
+你怎么喝起茶来了？
 
 414
 00:16:18,800 --> 00:16:20,440
 Get out.
+出去。
 
 415
 00:16:43,628 --> 00:16:44,754
 Oh, hello.
+哦，你好。
 
 416
 00:16:45,650 --> 00:16:46,170
 Hey.
+嘿。
 
 417
 00:16:47,500 --> 00:16:48,884
 Were you coming back, or...?
+你是打算回来了，还是……？
 
 418
 00:16:49,010 --> 00:16:50,750
 Just to get some clothes for the kids.
+只是来给孩子们拿几件衣服。
 
 419
 00:16:53,138 --> 00:16:54,138
 Oh.
+哦。
 
 420
 00:16:56,380 --> 00:16:57,480
 Were you coming to talk to me?
+你是专门过来找我说话的吗？
 
 421
 00:16:58,860 --> 00:17:01,480
 Well... yeah.
+嗯……是啊。
 
 422
 00:17:03,023 --> 00:17:04,024
 I, um...
+我，呃……
 
 423
 00:17:07,986 --> 00:17:09,446
 Wanted to apologize.
+想跟你道个歉。
 
 424
 00:17:12,050 --> 00:17:12,470
 Really?
+真的吗？
 
 425
 00:17:18,121 --> 00:17:19,010
 want to go for a walk?
+想出去走走吗？
 
 426
 00:17:19,310 --> 00:17:20,010
 Talk a little?
+聊两句？
 
 427
 00:17:22,260 --> 00:17:22,760
 Sure.
+好啊。
 
 428
 00:17:29,320 --> 00:17:30,840
 Hey, kids, come here.
+嘿，孩子们，快过来。
 
 429
 00:17:32,510 --> 00:17:33,350
 Look at that.
+你们看。
 
 430
 00:17:35,810 --> 00:17:38,540
 It looks like your mom and dad are gonna be all right.
+看来你们爸妈要和好了。
 
 431
 00:17:38,870 --> 00:17:40,670
 Does this mean we're going home?
+这么说我们要回家了吗？
 
 432
 00:17:41,130 --> 00:17:42,320
 It appears so.
+看来是的。
 
 433
 00:17:43,100 --> 00:17:45,560
 I didn't even get to wear my earmuffs yet.
+我都还没来得及戴我的耳罩呢。
 
 434
 00:17:49,110 --> 00:17:52,740
 And this program will allow us to track our family finances,
+而且这个程序还能帮我们追踪家庭开支、
 
 435
 00:17:52,750 --> 00:17:55,440
 create a budget, and prepare tax documents.
+制定预算，还能准备税务文件。
 
 436
 00:17:55,830 --> 00:17:56,865
 That's impressive. Mmm.
+真厉害。嗯。
 
 437
 00:17:57,070 --> 00:17:58,770
 Would you like to know how much money
+你想知道你每年
 
 438
 00:17:58,770 --> 00:18:00,460
 you spend on beer annually?
+在啤酒上花多少钱吗？
 
 439
 00:18:00,900 --> 00:18:01,600
 I would.
+我还真想知道。
 
 440
 00:18:06,550 --> 00:18:07,480
 George.
+乔治。
 
 441
 00:18:08,380 --> 00:18:10,430
 If you switched to Hawaiian punch,
+要是你改喝夏威夷果汁，
 
 442
 00:18:10,430 --> 00:18:11,760
 we could live in a bigger house.
+咱们都能住上更大的房子了。
 
 443
 00:18:13,260 --> 00:18:15,262
 Hello, I am Eliza.
+你好，我是伊丽莎。
 
 444
 00:18:15,470 --> 00:18:16,638
 ♪ I study nuclear science
+♪ 我学习核科学
 
 445
 00:18:17,740 --> 00:18:18,480
 Eliza...
+伊丽莎……
 
 446
 00:18:18,765 --> 00:18:19,516
 ♪ I got a crazy teacher
+♪ 我有个疯狂的老师
 
 447
 00:18:19,724 --> 00:18:24,104
 are... you...
+你……长得……
 
 448
 00:18:25,313 --> 00:18:26,313
 Hot?
+辣吗？
 
 449
 00:18:27,370 --> 00:18:29,170
 In your fantasies, am I hot?
+在你的幻想里，我辣吗？
 
 450
 00:18:30,520 --> 00:18:32,440
 Oh... yes.
+哦……是的。
 
 451
 00:18:32,720 --> 00:18:35,340
 You realize you're not talking to a real person.
+你该不会不知道你不是在跟真人聊天吧。
 
 452
 00:18:35,400 --> 00:18:37,280
 Hey, get out of here. I'm about to score.
+嘿，走开，我正要得手呢。
 
 453
 00:18:40,537 --> 00:18:42,455
 Missy! Turn off the computer.
+米西！把电脑关了。
 
 454
 00:18:42,664 --> 00:18:43,664
 Time to go to bed.
+该睡觉了。
 
 455
 00:18:43,707 --> 00:18:45,709
 I got to finish my homework!
+我得把作业做完！
 
 456
 00:18:47,420 --> 00:18:48,780
 Big money, big money.
+发大财，发大财。
 
 457
 00:18:48,962 --> 00:18:50,338
 ♪ things are going great
+♪ 一切进展顺利
 
 458
 00:18:50,670 --> 00:18:51,190
 yes!
+太棒了！
 
 459
 00:18:54,551 --> 00:18:56,261
 ♪ I'm doing all right
+♪ 我过得很不错
 
 460
 00:18:56,469 --> 00:18:58,013
 ♪ getting good grades
+♪ 成绩拿高分
 
 461
 00:18:58,221 --> 00:19:00,098
 ♪ the future's so bright
+♪ 未来一片光明
 
 462
 00:19:00,307 --> 00:19:01,391
 ♪ I gotta wear shades
+♪ 我得戴上墨镜
 
 463
 00:19:01,600 --> 00:19:02,809
 hello?
+喂？
 
 464
 00:19:03,476 --> 00:19:05,228
 ♪ I gotta wear shades
+♪ 我得戴上墨镜
 
 465
 00:19:05,437 --> 00:19:06,437
 hello?
+喂？
 
 466
 00:19:06,479 --> 00:19:08,857
 ♪ I gotta wear shades.
+♪ 我得戴上墨镜
 
 467
 00:19:22,412 --> 00:19:23,455
 Oh.
+哦。
 
 468
 00:19:24,956 --> 00:19:25,624
 What?
+怎么了？
 
 469
 00:19:25,832 --> 00:19:27,250
 What? Nothin'.
+怎么了？没事。
 
 470
 00:19:33,632 --> 00:19:35,480
 Button you pull, that's stupid.
+要拉出来才能启动的按钮，真蠢。

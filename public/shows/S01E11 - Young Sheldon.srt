@@ -1,1767 +1,2209 @@
 1
 00:00:06,280 --> 00:00:08,700
 You walk down a hallway and come to a wooden chest.
+你沿着走廊走，来到一个木箱前。
 
 2
 00:00:09,380 --> 00:00:11,160
 Lord gray matter, what do you do?
+灰质领主，你打算怎么做？
 
 3
 00:00:11,600 --> 00:00:14,540
 I poke it with my dagger to see if there are any traps.
+我用匕首戳一下，看看有没有陷阱。
 
 4
 00:00:15,680 --> 00:00:16,680
 There are no traps.
+没有陷阱。
 
 5
 00:00:17,500 --> 00:00:19,060
 Fire beak, what do you do?
+火喙，你打算怎么做？
 
 6
 00:00:20,660 --> 00:00:21,860
 Billy? What?
+比利？怎么了？
 
 7
 00:00:22,230 --> 00:00:23,500
 You are fire beak.
+你是火喙。
 
 8
 00:00:24,620 --> 00:00:25,860
 Okay.
+好吧。
 
 9
 00:00:26,760 --> 00:00:27,980
 So what do you do?
+那你打算怎么做？
 
 10
 00:00:30,540 --> 00:00:31,616
 I'm fire beak.
+我是火喙。
 
 11
 00:00:32,570 --> 00:00:33,450
 Hey, guys,
+嘿，孩子们，
 
 12
 00:00:33,490 --> 00:00:34,250
 I brought snacks.
+我带了点心来。
 
 13
 00:00:35,600 --> 00:00:36,495
 Thanks, mom.
+谢谢妈妈。
 
 14
 00:00:36,520 --> 00:00:38,500
 What are y'all playing, chutes and ladders?
+你们在玩什么呢，蛇梯棋吗？
 
 15
 00:00:38,581 --> 00:00:40,660
 Tam is teaching us dungeons & dragons.
+塔姆在教我们玩《龙与地下城》。
 
 16
 00:00:41,540 --> 00:00:42,120
 Oh.
+哦。
 
 17
 00:00:42,540 --> 00:00:43,920
 We're on a quest to find
+我们在执行一个任务，去寻找
 
 18
 00:00:43,920 --> 00:00:46,297
 the pitchfork of a devil named baalzebul.
+一个叫巴力西卜的恶魔的三叉戟。
 
 19
 00:00:46,631 --> 00:00:47,798
 I'm fire beak.
+我是火喙。
 
 20
 00:00:48,750 --> 00:00:49,980
 And is this the devil?
+这就是那个恶魔吗？
 
 21
 00:00:50,210 --> 00:00:52,553
 No, he's just a monster who doesn't wear pants.
+不是，它只是个不穿裤子的怪物。
 
 22
 00:00:52,910 --> 00:00:53,750
 Oh, I see.
+哦，我明白了。
 
 23
 00:00:54,500 --> 00:00:56,840
 Yes, oh, he's just hanging right out there, isn't he?
+是啊，哦，它就那么光溜溜地露在外面，对吧？
 
 24
 00:00:57,558 --> 00:00:59,143
 Okay, well...
+好吧，那……
 
 25
 00:01:00,650 --> 00:01:02,160
 You kids have fun.
+你们玩得开心点。
 
 26
 00:01:03,070 --> 00:01:05,500
 My mother didn't believe in elves,
+我母亲不相信精灵、
 
 27
 00:01:05,550 --> 00:01:07,180
 fairies, or dragons.
+仙女或巨龙。
 
 28
 00:01:07,235 --> 00:01:07,985
 George!
+乔治！
 
 29
 00:01:08,194 --> 00:01:09,505
 But she did believe
+但她确实相信
 
 30
 00:01:09,529 --> 00:01:10,571
 in the devil.
+恶魔的存在。
 
 31
 00:01:10,900 --> 00:01:12,156
 And she did not view him
+而且她认为恶魔
 
 32
 00:01:12,170 --> 00:01:14,220
 as an appropriate playmate for her son.
+不适合当她儿子的玩伴。
 
 33
 00:01:14,909 --> 00:01:15,909
 George!
+乔治！
 
 34
 00:01:15,952 --> 00:01:18,704
 ♪ nobody else is stronger than I am
+♪ 没有人比我更强大
 
 35
 00:01:18,913 --> 00:01:21,415
 ♪ yesterday I moved a mountain
+♪ 昨天我移走了一座山
 
 36
 00:01:21,624 --> 00:01:24,210
 ♪ I bet I could be your hero
+♪ 我敢打赌我能成为你的英雄
 
 37
 00:01:24,418 --> 00:01:26,963
 ♪ I am a mighty little man
+♪ 我是个了不起的小家伙
 
 38
 00:01:27,171 --> 00:01:30,550
 ♪ I am a mighty little man.
+♪ 我是个了不起的小家伙
 
 39
 00:01:39,120 --> 00:01:39,980
 I'm worried.
+我很担心。
 
 40
 00:01:39,980 --> 00:01:43,140
 There are incantations in this book to summon actual demons.
+那本书里有召唤真正恶魔的咒语。
 
 41
 00:01:43,790 --> 00:01:45,410
 Is that how we wound up with you?
+我们就是这么把你招来的吗？
 
 42
 00:01:46,550 --> 00:01:48,180
 That's a good one. I'm gonna give you that.
+这句挺逗的。算你厉害。
 
 43
 00:01:48,250 --> 00:01:49,395
 This is not a joke.
+我没在开玩笑。
 
 44
 00:01:49,395 --> 00:01:50,930
 This is one of the children's games
+这就是我们在教堂被警告过的
 
 45
 00:01:50,930 --> 00:01:52,580
 we were warned about in church.
+那种儿童游戏之一。
 
 46
 00:01:52,590 --> 00:01:54,090
 Then tell him to stop playing.
+那叫他别玩了呗。
 
 47
 00:01:54,290 --> 00:01:55,500
 It's not that easy.
+哪有那么容易。
 
 48
 00:01:55,530 --> 00:01:57,295
 He's finally got a couple of friends.
+他好不容易才交了几个朋友。
 
 49
 00:01:57,295 --> 00:01:58,680
 I don't want to scare them off.
+我不想把他们吓跑。
 
 50
 00:01:58,860 --> 00:02:01,020
 Well, when you're ready to scare kids,
+行吧，等你想吓唬小孩的时候，
 
 51
 00:02:01,220 --> 00:02:02,860
 you got this face locked and loaded.
+你这张脸随时都能派上用场。
 
 52
 00:02:03,460 --> 00:02:05,100
 All right, the other one was funny,
+好吧，上一句还挺好笑，
 
 53
 00:02:05,200 --> 00:02:06,460
 now you're just being a jackass.
+现在你就是纯粹在犯浑了。
 
 54
 00:02:08,130 --> 00:02:09,790
 I'm glad you're both amused,
+我很高兴你们俩都觉得挺乐呵，
 
 55
 00:02:10,390 --> 00:02:12,620
 but our little boy's soul may be at stake.
+但我们小儿子的灵魂可能正处于危险之中。
 
 56
 00:02:12,625 --> 00:02:13,350
 Come on.
+得了吧。
 
 57
 00:02:13,676 --> 00:02:15,775
 When I was a kid, we were listening to black sabbath,
+我小时候，我们都听黑色安息日乐队，
 
 58
 00:02:15,775 --> 00:02:17,080
 all that devil music.
+全是那种魔鬼音乐。
 
 59
 00:02:17,630 --> 00:02:18,460
 Didn't hurt me.
+我也没出什么事啊。
 
 60
 00:02:18,550 --> 00:02:19,800
 Satan didn't get my soul.
+撒旦也没收走我的灵魂。
 
 61
 00:02:20,090 --> 00:02:22,740
 What happened to it? You trade it for some donuts?
+那你的灵魂去哪儿了？拿去换甜甜圈了吗？
 
 62
 00:02:24,260 --> 00:02:25,320
 You had that one coming.
+这句是你自找的。
 
 63
 00:02:37,220 --> 00:02:38,360
 Hello? Mr. Sparks?
+有人吗？斯帕克斯先生？
 
 64
 00:02:38,534 --> 00:02:40,270
 Oh, hello, Mary. Got a minute?
+哦，你好，玛丽。有空聊两句吗？
 
 65
 00:02:40,390 --> 00:02:41,250
 Sure, what's up?
+当然，怎么了？
 
 66
 00:02:41,746 --> 00:02:45,460
 Um, I was just concerned about a game that the boys were playing
+嗯，我有点担心男孩们玩的那个游戏，
 
 67
 00:02:45,460 --> 00:02:46,880
 and was wondering if you and your wife
+不知道你和你太太
 
 68
 00:02:46,880 --> 00:02:47,660
 knew about it.
+知不知道这件事。
 
 69
 00:02:47,960 --> 00:02:48,540
 A game?
+游戏？
 
 70
 00:02:48,780 --> 00:02:51,200
 Yes, a very disturbing one.
+对，一个非常令人不安的游戏。
 
 71
 00:02:51,922 --> 00:02:52,548
 Well, what're we talking about?
+嗯，你指的是什么？
 
 72
 00:02:52,757 --> 00:02:54,397
 Did you catch those boys playing grab ass?
+你撞见那几个小子互相乱摸了吗？
 
 73
 00:02:54,680 --> 00:02:58,560
 No. Dungeons & dragons.
+不是。是《龙与地下城》。
 
 74
 00:02:58,596 --> 00:03:00,380
 So everybody's got their trousers up?
+这么说大家都还穿着裤子咯？
 
 75
 00:03:00,680 --> 00:03:02,266
 Yes. What's the problem?
+是的。那有什么问题？
 
 76
 00:03:02,850 --> 00:03:05,055
 The game contains demonology,
+这个游戏包含恶魔学的内容，
 
 77
 00:03:05,055 --> 00:03:07,160
 which goes against the teachings of the church.
+这违背了教会的教义。
 
 78
 00:03:07,350 --> 00:03:08,980
 But nobody's touching nothing, right?
+但谁也没乱摸谁，对吧？
 
 79
 00:03:09,660 --> 00:03:10,120
 No.
+没有。
 
 80
 00:03:10,720 --> 00:03:12,480
 Well, then I don't quite know what you're worried about.
+那我就不太明白你在担心什么了。
 
 81
 00:03:12,500 --> 00:03:13,700
 You don't? Nope.
+你不明白？不明白。
 
 82
 00:03:13,820 --> 00:03:15,600
 I'm just thankful Billy found some friends
+我只庆幸比利终于交到了朋友，
 
 83
 00:03:15,600 --> 00:03:17,600
 and he ain't eating dirt and crabgrass any more.
+而且不再吃土和马唐草了。
 
 84
 00:03:18,720 --> 00:03:20,500
 Some point, he just got a taste for it.
+有一阵子，他简直吃上瘾了。
 
 85
 00:03:21,970 --> 00:03:23,537
 On an unrelated note, uh,
+顺便提一句，呃，
 
 86
 00:03:23,780 --> 00:03:25,183
 you doing something new with your hair?
+你是不是换新发型了？
 
 87
 00:03:25,206 --> 00:03:26,930
 It looks, uh, real pretty.
+看起来，呃，真漂亮。
 
 88
 00:03:28,400 --> 00:03:29,700
 No, but thank you.
+没有，不过谢谢你。
 
 89
 00:03:30,836 --> 00:03:32,460
 Okay, well, I'm gonna leave you to it.
+好吧，那我不打扰你了。
 
 90
 00:03:32,600 --> 00:03:34,507
 Smells good, too. All right. Bye-bye.
+闻起来也很香。好吧。再见。
 
 91
 00:03:34,715 --> 00:03:36,217
 Hey, you want chicken for dinner?
+嘿，晚饭想吃鸡吗？
 
 92
 00:03:36,280 --> 00:03:38,290
 I'll slaughter a big one for you right now.
+我现在就给你宰一只大的。
 
 93
 00:03:38,290 --> 00:03:38,800
 I'm good.
+不用了。
 
 94
 00:03:39,220 --> 00:03:41,305
 I'll kill one in case you change your mind.
+我还是杀一只吧，万一你改主意了呢。
 
 95
 00:03:43,391 --> 00:03:45,390
 Now which one of you's tired of this life?
+现在你们几个谁活腻了？
 
 96
 00:03:47,720 --> 00:03:48,080
 You.
+就你了。
 
 97
 00:03:56,140 --> 00:03:57,960
 Excuse me, Mr. Nguyen?
+打扰一下，阮先生？
 
 98
 00:03:58,100 --> 00:03:58,540
 Yes?
+什么事？
 
 99
 00:03:58,780 --> 00:04:01,260
 Hi, you don't know me. I'm Sheldon's mother.
+你好，你不认识我。我是谢尔顿的妈妈。
 
 100
 00:04:01,340 --> 00:04:02,620
 Ah, the smart boy.
+啊，那个聪明的男孩。
 
 101
 00:04:02,630 --> 00:04:04,060
 Yes, the smart boy.
+是的，那个聪明的男孩。
 
 102
 00:04:04,260 --> 00:04:05,260
 You are lucky.
+你真幸运。
 
 103
 00:04:05,660 --> 00:04:07,640
 To have a smart son is a great joy.
+有个聪明的儿子是莫大的福气。
 
 104
 00:04:08,980 --> 00:04:10,240
 I do not have that joy.
+我就没有这种福气。
 
 105
 00:04:10,710 --> 00:04:12,780
 Oh, I'm sure that's not true.
+哦，我相信不会的。
 
 106
 00:04:13,630 --> 00:04:15,850
 Listen, are you aware that tam and Sheldon
+听着，你知道塔姆和谢尔顿
 
 107
 00:04:15,850 --> 00:04:17,680
 are playing dungeons & dragons?
+在玩《龙与地下城》吗？
 
 108
 00:04:17,830 --> 00:04:19,240
 Dungeons & dragons?
+《龙与地下城》？
 
 109
 00:04:19,410 --> 00:04:22,880
 Yes, and it's filled with demons and satanic images.
+是的，里面充斥着恶魔和撒旦的意象。
 
 110
 00:04:33,820 --> 00:04:35,560
 So what is the problem with this game?
+那这游戏有什么问题？
 
 111
 00:04:35,860 --> 00:04:36,780
 The problem is,
+问题是，
 
 112
 00:04:36,780 --> 00:04:38,780
 it goes against the teachings of the church.
+这违背了教会的教义。
 
 113
 00:04:39,210 --> 00:04:41,150
 All right. Listen to me.
+行了，听我说。
 
 114
 00:04:41,880 --> 00:04:44,900
 A problem is starving to death in a communist reeducation camp.
+在劳改营里活活饿死才叫问题。
 
 115
 00:04:45,080 --> 00:04:46,560
 A problem is not seeing your family
+在胡志明小道上排雷，
 
 116
 00:04:46,560 --> 00:04:48,247
 for many years while you remove land mines
+好多年见不到家人
 
 117
 00:04:48,400 --> 00:04:49,620
 from the ho chi minh trail.
+才叫问题。
 
 118
 00:04:50,300 --> 00:04:52,640
 A game boys play with make-believe demons,
+几个男孩玩个虚构恶魔的游戏，
 
 119
 00:04:53,040 --> 00:04:53,840
 not a problem.
+不算问题。
 
 120
 00:04:56,040 --> 00:04:58,480
 Well... I think they can all be problems.
+嗯……我觉得这些都可以算问题。
 
 121
 00:05:02,400 --> 00:05:04,060
 I'm sorry, I agree with you.
+抱歉，我同意你的看法。
 
 122
 00:05:04,420 --> 00:05:05,472
 I will talk to tam.
+我会跟塔姆谈谈的。
 
 123
 00:05:05,680 --> 00:05:07,480
 Oh, good. Thank you.
+哦，太好了。谢谢你。
 
 124
 00:05:08,100 --> 00:05:10,460
 Well, bye. Nice meeting you.
+那再见，很高兴认识你。
 
 125
 00:05:12,820 --> 00:05:13,720
 Five dollars.
+五美元。
 
 126
 00:05:24,240 --> 00:05:25,300
 So, pastor...
+那么，牧师……
 
 127
 00:05:26,860 --> 00:05:28,160
 How's things going at the church?
+教堂那边最近怎么样？
 
 128
 00:05:28,500 --> 00:05:29,920
 Please, call me Jeff.
+请叫我杰夫就好。
 
 129
 00:05:30,400 --> 00:05:33,820
 And everything's going great 'cause I have the coolest boss.
+一切都好极了，因为我有全世界最酷的老板。
 
 130
 00:05:34,520 --> 00:05:37,470
 I'm sorry, but I'm kind of having a hard time
+抱歉，但我总觉得叫你杰夫，
 
 131
 00:05:37,470 --> 00:05:41,040
 feeling the holy spirit calling you Jeff.
+心里感受不到圣灵的感召。
 
 132
 00:05:41,330 --> 00:05:42,960
 I'm-I'm gonna stick with pastor.
+我还是继续叫你牧师吧。
 
 133
 00:05:43,660 --> 00:05:44,180
 Sure.
+行。
 
 134
 00:05:44,840 --> 00:05:46,320
 Thank you, pastor.
+谢谢你，牧师。
 
 135
 00:05:47,348 --> 00:05:48,760
 Yeah, that feels better.
+嗯，这样顺耳多了。
 
 136
 00:05:49,420 --> 00:05:52,440
 So nice of you to come over, pastor Jeff.
+真是太感谢你过来了，杰夫牧师。
 
 137
 00:05:53,040 --> 00:05:54,230
 He prefers Jeff.
+他更喜欢别人叫他杰夫。
 
 138
 00:05:54,550 --> 00:05:56,020
 I'm sticking with pastor.
+我还是叫牧师。
 
 139
 00:05:56,270 --> 00:05:58,940
 Wait, I changed my mind. I'm going with pj.
+等等，我改主意了。我叫他PJ。
 
 140
 00:05:59,680 --> 00:06:02,610
 Brings to mind pajamas, but that's fine, too.
+听起来像睡衣的缩写，不过也行。
 
 141
 00:06:03,580 --> 00:06:06,615
 Anyway, I'm sorry to drag you into this,
+总之，很抱歉把你卷进这事里，
 
 142
 00:06:06,615 --> 00:06:08,880
 but it is demons, so it's in your purview.
+但既然涉及恶魔，就归你管了。
 
 143
 00:06:09,070 --> 00:06:09,900
 It is indeed.
+确实如此。
 
 144
 00:06:10,050 --> 00:06:12,485
 In fact, at a recent young baptist leaders conference,
+事实上，在最近的青年浸信会领袖大会上，
 
 145
 00:06:12,485 --> 00:06:15,340
 I attended a seminar on satanic leisure activities.
+我参加了一个关于撒旦休闲活动的研讨会。
 
 146
 00:06:15,570 --> 00:06:16,120
 And?
+然后呢？
 
 147
 00:06:16,490 --> 00:06:18,510
 And the important lesson is,
+重要的是，会议给我们的启示是，
 
 148
 00:06:18,510 --> 00:06:20,870
 rather than have a parent or authority figure
+与其让家长或权威人士
 
 149
 00:06:20,870 --> 00:06:22,700
 take the offending game away,
+强行没收有问题的游戏，
 
 150
 00:06:23,010 --> 00:06:25,800
 let god remove it, root and stem.
+不如让上帝把它连根拔除。
 
 151
 00:06:25,890 --> 00:06:29,760
 Question, pj. Uh, how's the big guy do that?
+有个问题，PJ。呃，上帝他老人家怎么做到呢？
 
 152
 00:06:30,360 --> 00:06:33,100
 Simple, Sheldon needs to start attending Sunday school.
+很简单，谢尔顿得开始去上主日学了。
 
 153
 00:06:33,350 --> 00:06:35,400
 If he likes books with demons and devils,
+如果他喜欢看有恶魔和魔鬼的书，
 
 154
 00:06:35,690 --> 00:06:38,320
 I've got one that will blow his mind.
+我这儿有一本绝对能让他大开眼界。
 
 155
 00:06:38,900 --> 00:06:39,880
 What book is that?
+什么书啊？
 
 156
 00:06:40,140 --> 00:06:41,400
 The Bible, George.
+《圣经》，乔治。
 
 157
 00:06:41,680 --> 00:06:42,500
 Sure, yeah.
+哦，对，没错。
 
 158
 00:06:43,020 --> 00:06:45,500
 I think that's a wonderful idea.
+我觉得这主意太棒了。
 
 159
 00:06:45,540 --> 00:06:47,140
 Although, I am concerned
+不过，我有点担心
 
 160
 00:06:47,140 --> 00:06:49,540
 that we may get a little pushback from Sheldon.
+谢尔顿可能会有点抵触。
 
 161
 00:06:50,620 --> 00:06:51,420
 A little?
+只是一点吗？
 
 162
 00:06:51,990 --> 00:06:53,460
 No, I won't go.
+不，我不去。
 
 163
 00:06:53,590 --> 00:06:54,940
 I don't believe in god.
+我不信上帝。
 
 164
 00:06:55,410 --> 00:06:58,140
 Well, now, what you believe in is not the point.
+嗯，现在重点不在于你信不信。
 
 165
 00:06:58,510 --> 00:07:00,180
 Mary, if I may...
+玛丽，请容我说一句……
 
 166
 00:07:00,530 --> 00:07:03,260
 Sheldon, I understand you hope to be a scientist someday.
+谢尔顿，我知道你以后想成为一名科学家。
 
 167
 00:07:03,550 --> 00:07:04,280
 Yes, sir.
+是的，先生。
 
 168
 00:07:04,630 --> 00:07:05,800
 Well, let me ask you a question.
+那我问你一个问题。
 
 169
 00:07:05,970 --> 00:07:07,460
 You say you don't believe in god,
+你说你不信上帝，
 
 170
 00:07:07,490 --> 00:07:09,570
 but what kind of scientist comes to a conclusion
+可哪有科学家还没做过研究
 
 171
 00:07:09,570 --> 00:07:11,020
 without first doing the research?
+就下结论的？
 
 172
 00:07:12,290 --> 00:07:13,510
 A bad scientist.
+糟糕的科学家。
 
 173
 00:07:13,830 --> 00:07:14,620
 That's right.
+说得对。
 
 174
 00:07:14,830 --> 00:07:17,354
 So I'll see you Sunday morning at 8:00.
+那咱们周日早上8点见。
 
 175
 00:07:17,600 --> 00:07:18,520
 No, you won't.
+不，你见不到我的。
 
 176
 00:07:18,760 --> 00:07:22,140
 I cast a second level spell of invisibility on myself.
+我给自己施了一个二环隐形法术。
 
 177
 00:07:26,020 --> 00:07:28,160
 Well, that game isn't making him any smarter.
+看来那游戏可没让他变聪明多少。
 
 178
 00:07:43,464 --> 00:07:45,200
 Shelly, why aren't you asleep?
+小谢利，怎么还不睡？
 
 179
 00:07:45,850 --> 00:07:48,040
 I'm studying for Sunday school.
+我在为主日学做预习。
 
 180
 00:07:48,430 --> 00:07:49,790
 You're reading the Bible?
+你在读《圣经》？
 
 181
 00:07:50,090 --> 00:07:51,889
 That's wonderful.
+太棒了。
 
 182
 00:07:52,220 --> 00:07:53,720
 I do have a question.
+我确实有个问题。
 
 183
 00:07:53,780 --> 00:07:54,840
 Sure, what?
+当然，问吧？
 
 184
 00:07:55,180 --> 00:07:58,220
 Is there anyone in our town from the amalek tribe?
+我们镇上有亚玛力人吗？
 
 185
 00:07:58,780 --> 00:07:59,900
 I don't know, why?
+我不知道，怎么了？
 
 186
 00:08:00,320 --> 00:08:04,220
 If there is, we're supposed to kill them and their cows.
+如果有的话，我们得把他们连人带牛全杀光。
 
 187
 00:08:04,820 --> 00:08:07,200
 Well, no. There's no amaleks.
+嗯，没有。没有亚玛力人。
 
 188
 00:08:07,750 --> 00:08:09,323
 Told you.
+就跟你说吧。
 
 189
 00:08:13,744 --> 00:08:15,810
 Pastor Jeff and children: And lead us not
+杰夫牧师与孩子们：不叫我们
 
 190
 00:08:15,810 --> 00:08:17,360
 into temptation,
+遇见试探，
 
 191
 00:08:17,550 --> 00:08:20,140
 but deliver us from evil.
+救我们脱离凶恶。
 
 192
 00:08:20,320 --> 00:08:22,460
 For thine is the kingdom
+因为国度、
 
 193
 00:08:22,670 --> 00:08:25,050
 and the power and the glory
+权柄、荣耀，
 
 194
 00:08:25,089 --> 00:08:27,130
 forever and forever.
+全是你的，直到永远。
 
 195
 00:08:27,130 --> 00:08:28,216
 And ever. Amen.
+永远。阿门。
 
 196
 00:08:28,300 --> 00:08:30,350
 Amen! Very good.
+阿门！非常好。
 
 197
 00:08:30,810 --> 00:08:32,495
 Now before we get started this morning,
+今天正式开始前，
 
 198
 00:08:32,495 --> 00:08:34,730
 I want to introduce two new students,
+我想介绍两位新同学，
 
 199
 00:08:35,030 --> 00:08:36,555
 Sheldon and missy Cooper.
+谢尔顿和米西·库珀。
 
 200
 00:08:36,555 --> 00:08:38,100
 Let's give them a warm welcome.
+让我们热烈欢迎他们。
 
 201
 00:08:42,540 --> 00:08:43,160
 Yes, Billy?
+怎么了，比利？
 
 202
 00:08:43,550 --> 00:08:44,320
 I know them.
+我认识他们。
 
 203
 00:08:45,690 --> 00:08:46,580
 Thank you, Billy.
+谢谢你，比利。
 
 204
 00:08:46,770 --> 00:08:48,220
 You're welcome, pastor Jeff.
+不客气，杰夫牧师。
 
 205
 00:08:49,590 --> 00:08:51,560
 Now, uh, last week,
+好了，呃，上星期，
 
 206
 00:08:51,560 --> 00:08:54,480
 we started talking about the gospel of John.
+我们开始讲《约翰福音》。
 
 207
 00:08:54,600 --> 00:08:56,080
 Does anybody have a notion
+有谁知道
 
 208
 00:08:56,080 --> 00:08:58,560
 as to what god's getting at in that passage?
+上帝在那段经文里想表达什么吗？
 
 209
 00:08:59,310 --> 00:09:00,290
 Yes, Sheldon?
+请说，谢尔顿？
 
 210
 00:09:00,670 --> 00:09:02,700
 Chapter one, verse one states,
+第一章第一节写道，
 
 211
 00:09:02,720 --> 00:09:03,960
 "in the beginning was the word,
+“太初有道，
 
 212
 00:09:04,500 --> 00:09:07,200
 and the word was with god and the word was god."
+道与神同在，道就是神。”
 
 213
 00:09:08,610 --> 00:09:09,370
 Well done.
+答得好。
 
 214
 00:09:09,810 --> 00:09:12,060
 Thank you. I read the gospels last night.
+谢谢。我昨晚把四福音书都看完了。
 
 215
 00:09:12,530 --> 00:09:13,160
 Suck up.
+马屁精。
 
 216
 00:09:13,810 --> 00:09:15,840
 Did you know when the Bible says "the word, “
+你们知道《圣经》里说“道”的时候，
 
 217
 00:09:15,845 --> 00:09:18,130
 they're translating the Greek expression "logos,"
+翻译自希腊语词“logos”吗，
 
 218
 00:09:18,130 --> 00:09:19,940
 and logos means knowledge.
+而“logos”的意思就是知识。
 
 219
 00:09:20,310 --> 00:09:22,960
 Sounds like someone has a noggin full of "logos."
+看来有人满脑子都是“logos”呢。
 
 220
 00:09:23,680 --> 00:09:24,740
 Yes, Billy?
+怎么了，比利？
 
 221
 00:09:25,020 --> 00:09:26,220
 They live on my block.
+他们就住在我那条街上。
 
 222
 00:09:27,370 --> 00:09:28,120
 Terrific.
+太棒了。
 
 223
 00:09:29,695 --> 00:09:31,780
 Sports announcer: As Ellis will come in to punt.
+体育解说员：埃利斯准备上场弃踢。
 
 224
 00:09:32,614 --> 00:09:34,241
 Five kicks, 38-yard average
+五次踢球，平均38码
 
 225
 00:09:35,451 --> 00:09:36,886
 I can't believe he's reading the Bible.
+真不敢相信他居然在读《圣经》。
 
 226
 00:09:36,910 --> 00:09:38,328
 I know.
+是啊。
 
 227
 00:09:38,537 --> 00:09:40,956
 I'm actually grateful to that dungeons & dragons game.
+我其实还挺感激那个《龙与地下城》游戏的。
 
 228
 00:09:41,210 --> 00:09:42,780
 It helped lead him to god.
+是它帮他走近了上帝。
 
 229
 00:09:44,043 --> 00:09:45,961
 Ixnay on the odsgay.
+别提那个“帝”字了。
 
 230
 00:09:49,570 --> 00:09:50,230
 I'm done.
+我看完了。
 
 231
 00:09:51,070 --> 00:09:52,160
 You finished it?
+你全看完了？
 
 232
 00:09:52,570 --> 00:09:55,370
 All of it. Ask me which birds are kosher.
+全部看完了。考考我哪些鸟类符合犹太洁食规定。
 
 233
 00:09:56,250 --> 00:09:57,970
 I'll bite. Which birds are kosher?
+我接招。哪些鸟符合犹太洁食规定？
 
 234
 00:09:58,470 --> 00:10:01,020
 Chickens, yes. Quail, yes.
+鸡，符合。鹌鹑，符合。
 
 235
 00:10:01,310 --> 00:10:02,800
 Owls, surprisingly no.
+猫头鹰，出人意料地不符合。
 
 236
 00:10:03,930 --> 00:10:05,760
 Well, there ain't a lot of meat on them anyway.
+反正它们身上也没多少肉。
 
 237
 00:10:05,981 --> 00:10:06,607
 Shelly,
+小谢利，
 
 238
 00:10:06,680 --> 00:10:09,700
 I'm so happy you're taking an interest in religion.
+妈妈真高兴你对宗教产生了兴趣。
 
 239
 00:10:09,840 --> 00:10:10,480
 I am.
+我是挺感兴趣的。
 
 240
 00:10:10,760 --> 00:10:13,600
 And I've decided to explore other religions, too.
+而且我决定也去探索一下其他宗教。
 
 241
 00:10:14,420 --> 00:10:15,340
 What's this, now?
+这又是唱的哪一出？
 
 242
 00:10:16,040 --> 00:10:17,560
 Pastor Jeff encouraged me
+杰夫牧师鼓励我
 
 243
 00:10:17,560 --> 00:10:19,280
 to approach religion scientifically,
+用科学的方法来研究宗教，
 
 244
 00:10:19,480 --> 00:10:21,872
 so it only makes sense to enlarge my database.
+所以扩大我的数据库才合情合理。
 
 245
 00:10:22,220 --> 00:10:23,373
 No, your database
+不行，你的数据库
 
 246
 00:10:23,520 --> 00:10:26,040
 is baptist. That's all the data you need.
+就是浸信会。这就是你需要的全部数据。
 
 247
 00:10:26,050 --> 00:10:26,920
 Baptist data.
+浸信会数据。
 
 248
 00:10:28,110 --> 00:10:29,670
 What other religions you considering?
+你都在考虑哪些其他宗教？
 
 249
 00:10:30,840 --> 00:10:32,340
 Buddhist, Jewish,
+佛教、犹太教、
 
 250
 00:10:32,560 --> 00:10:34,160
 hindu, catholic, all of them.
+印度教、天主教，全都要研究。
 
 251
 00:10:34,160 --> 00:10:34,960
 Nope. Nope.
+不行，不行。
 
 252
 00:10:35,040 --> 00:10:35,980
 That's not happening.
+想都别想。
 
 253
 00:10:36,553 --> 00:10:39,980
 Well, why? As an American, don't I have freedom of religion?
+为什么？作为一个美国人，我难道没有宗教自由吗？
 
 254
 00:10:42,010 --> 00:10:42,230
 Um...
+嗯……
 
 255
 00:10:43,500 --> 00:10:45,163
 Those dungeons and dragons are looking pretty good
+现在觉得《龙与地下城》看起来还挺不错的，
 
 256
 00:10:45,380 --> 00:10:46,400
 right now, aren't they?
+对吧？
 
 257
 00:10:47,300 --> 00:10:48,960
 I'm also looking into voodoo.
+我还在研究巫毒教呢。
 
 258
 00:10:55,400 --> 00:10:57,032
 Tam, you're catholic, right?
+塔姆，你是天主教徒，对吧？
 
 259
 00:10:57,380 --> 00:10:57,700
 Yes.
+是的。
 
 260
 00:10:58,090 --> 00:10:59,120
 Explain it to me.
+给我讲讲。
 
 261
 00:11:00,790 --> 00:11:01,580
 Explain what?
+讲什么？
 
 262
 00:11:01,787 --> 00:11:03,350
 Well, for starters, who do you pray to?
+嗯，首先，你们向谁祷告？
 
 263
 00:11:04,290 --> 00:11:07,100
 I guess, Jesus, god, and Mary.
+我猜是耶稣、上帝，还有圣母玛利亚。
 
 264
 00:11:07,830 --> 00:11:09,200
 Jesus isn't god?
+耶稣不是上帝吗？
 
 265
 00:11:09,350 --> 00:11:10,540
 No, he's his son.
+不是，他是上帝的儿子。
 
 266
 00:11:11,110 --> 00:11:12,960
 But you do eat him, and drink his blood.
+但你们确实会吃他的肉、喝他的血。
 
 267
 00:11:13,860 --> 00:11:15,660
 Oh, there's also a ghost,
+哦，还有一个鬼魂（圣灵），
 
 268
 00:11:15,980 --> 00:11:17,120
 but not the scary kind.
+但不是吓人的那种。
 
 269
 00:11:17,540 --> 00:11:18,600
 Like Casper?
+像鬼马小精灵那样的？
 
 270
 00:11:19,000 --> 00:11:19,800
 Exactly.
+没错。
 
 271
 00:11:21,220 --> 00:11:22,360
 And how does the pope work?
+那教皇是怎么回事？
 
 272
 00:11:22,940 --> 00:11:23,480
 Well,
+嗯，
 
 273
 00:11:23,480 --> 00:11:25,020
 the pope lives in Italy.
+教皇住在意大利。
 
 274
 00:11:25,340 --> 00:11:28,280
 He has a special car, and a big pointy hat.
+他有一辆专车，还戴着一顶又大又尖的帽子。
 
 275
 00:11:29,190 --> 00:11:30,360
 It's a wonderful hat.
+那帽子可真气派。
 
 276
 00:11:31,040 --> 00:11:32,960
 And is there anything else I should know about?
+还有什么我应该知道的吗？
 
 277
 00:11:33,260 --> 00:11:34,300
 Every once in a while,
+每隔一段时间，
 
 278
 00:11:34,400 --> 00:11:36,200
 you have to confess your sins to a priest.
+你得向神父忏悔你的罪过。
 
 279
 00:11:36,360 --> 00:11:37,860
 Not me, I don't have any sins.
+我不用，我没有任何罪过。
 
 280
 00:11:38,240 --> 00:11:39,800
 Then you have the sin of pride.
+那你就犯了傲慢之罪。
 
 281
 00:11:41,440 --> 00:11:43,840
 Your religion is making me feel bad.
+你们的宗教让我感觉很不爽。
 
 282
 00:11:44,140 --> 00:11:45,480
 That's how you know it's working.
+这就说明它起作用了。
 
 283
 00:11:48,160 --> 00:11:49,780
 Ms. Hutchins, what's your religion?
+哈钦斯老师，您信什么教？
 
 284
 00:11:50,250 --> 00:11:51,500
 I'm a mormon, why?
+我是摩门教徒，怎么了？
 
 285
 00:11:51,670 --> 00:11:53,780
 I'm conducting a research project.
+我在做一个研究项目。
 
 286
 00:11:54,010 --> 00:11:55,640
 Can you tell me about being a mormon?
+您能给我讲讲当摩门教徒是什么样的吗？
 
 287
 00:11:56,660 --> 00:11:58,560
 Well, it started in New York,
+嗯，这要从纽约说起，
 
 288
 00:11:58,560 --> 00:12:01,560
 when a man found gold plates buried underground.
+当时有个人在地下挖出了金页片。
 
 289
 00:12:01,880 --> 00:12:02,960
 The plates said that,
+页片上说，
 
 290
 00:12:02,960 --> 00:12:05,560
 when we die, we get to go to our own planet.
+我们死后，都能去属于自己的星球。
 
 291
 00:12:06,040 --> 00:12:07,340
 Unless you're a woman,
+除非你是女性，
 
 292
 00:12:07,540 --> 00:12:09,360
 then you have to go to your husband's planet.
+那你就得去你丈夫的星球。
 
 293
 00:12:09,700 --> 00:12:11,300
 But that won't be
+不过这对我来说
 
 294
 00:12:11,300 --> 00:12:12,240
 a problem for me.
+不是问题。
 
 295
 00:12:12,880 --> 00:12:14,220
 I don't have a husband.
+我没有丈夫。
 
 296
 00:12:14,580 --> 00:12:16,120
 All I have is a cat.
+我只有一只猫。
 
 297
 00:12:16,820 --> 00:12:18,460
 A big, mean cat.
+一只又大又凶的猫。
 
 298
 00:12:19,198 --> 00:12:19,823
 Oh...
+哦……
 
 299
 00:12:19,980 --> 00:12:21,720
 Maybe I'll get to go to his planet.
+说不定我能去它的星球。
 
 300
 00:12:24,340 --> 00:12:26,705
 Lonely Cheryl on planet cat.
+孤独的谢丽尔在猫咪星球。
 
 301
 00:12:28,530 --> 00:12:29,940
 I like her. She's funny.
+我喜欢她。她挺幽默的。
 
 302
 00:12:33,050 --> 00:12:34,485
 You're gonna love ira.
+你会喜欢艾拉的。
 
 303
 00:12:34,485 --> 00:12:35,530
 He's a great guy.
+他是个很棒的人。
 
 304
 00:12:35,870 --> 00:12:37,030
 Is he your boyfriend?
+他是你男朋友吗？
 
 305
 00:12:37,430 --> 00:12:39,720
 Well, he's one of them, so let's not bring that up.
+嗯，他是其中之一，所以咱们还是别提这茬了。
 
 306
 00:12:42,460 --> 00:12:43,855
 Hey. Is this a good time?
+嘿，现在方便吗？
 
 307
 00:12:43,855 --> 00:12:45,480
 Absolutely. Come in, come in.
+当然方便。快请进，快请进。
 
 308
 00:12:45,910 --> 00:12:48,110
 Ira, this is my grandson Sheldon.
+艾拉，这是我外孙谢尔顿。
 
 309
 00:12:48,110 --> 00:12:49,960
 Sheldon, this is my friend ira.
+谢尔顿，这是我的朋友艾拉。
 
 310
 00:12:50,110 --> 00:12:51,310
 Hello. Howdy.
+你好。你好呀。
 
 311
 00:12:52,290 --> 00:12:54,160
 So meemaw tells me you're Jewish.
+姥姥告诉我你是犹太人。
 
 312
 00:12:55,320 --> 00:12:56,400
 Right to it, huh?
+真是开门见山啊，嗯？
 
 313
 00:12:56,880 --> 00:12:58,600
 All right, let's do this.
+好吧，咱们开始吧。
 
 314
 00:12:58,640 --> 00:12:59,238
 Please, sit down.
+请坐，请坐。
 
 315
 00:12:59,320 --> 00:13:01,230
 Thank you so much for helping out.
+太谢谢你肯帮忙了。
 
 316
 00:13:01,240 --> 00:13:03,180
 Aw, Connie, you know, anything for you.
+哦，康妮，你知道的，为你做什么都行。
 
 317
 00:13:04,030 --> 00:13:05,050
 So, Sheldon,
+那么，谢尔顿，
 
 318
 00:13:05,590 --> 00:13:06,240
 you hungry?
+你饿了吗？
 
 319
 00:13:06,470 --> 00:13:07,300
 You want a nosh?
+想吃点“nosh”（零食）吗？
 
 320
 00:13:07,730 --> 00:13:09,780
 I don't know, I've never eaten a nosh.
+我不知道，我从没吃过“nosh”。
 
 321
 00:13:10,082 --> 00:13:12,330
 Uh, no, a nosh isn't a thing,
+呃，不，“nosh”不是指某样东西，
 
 322
 00:13:12,340 --> 00:13:13,210
 it's a... never mind.
+它是个……算了，没事。
 
 323
 00:13:13,630 --> 00:13:15,510
 Um, would you care for some hard candy?
+嗯，你想吃点硬糖吗？
 
 324
 00:13:16,540 --> 00:13:17,540
 Are they kosher?
+它们符合犹太洁食规定吗？
 
 325
 00:13:18,000 --> 00:13:18,920
 Who are you, my mother?
+你是我妈吗？
 
 326
 00:13:20,425 --> 00:13:21,650
 All right, so what can I do for you?
+好吧，那我能为你做点什么？
 
 327
 00:13:22,880 --> 00:13:24,660
 What's it like to be Jewish?
+当犹太人是什么感觉？
 
 328
 00:13:25,020 --> 00:13:26,720
 Oh, it's terrible. I don't recommend it.
+哦，糟透了。我不推荐。
 
 329
 00:13:27,380 --> 00:13:29,250
 Why? Well, for starters,
+为什么？嗯，首先，
 
 330
 00:13:29,250 --> 00:13:31,980
 your life is hemmed in by ancient, pointless rules.
+你的生活会被各种古老又毫无意义的规矩框死。
 
 331
 00:13:32,229 --> 00:13:34,481
 There's a lot of yelling, and, uh,
+家里整天吵吵嚷嚷，而且，呃，
 
 332
 00:13:34,850 --> 00:13:37,060
 you're probably not gonna get into a good country club.
+你可能进不了一家像样的乡村俱乐部。
 
 333
 00:13:37,860 --> 00:13:39,040
 What about god?
+那上帝呢？
 
 334
 00:13:39,440 --> 00:13:40,120
 What about him?
+他怎么了？
 
 335
 00:13:40,660 --> 00:13:42,400
 Does he play a part in your life?
+他在你的生活中扮演什么角色？
 
 336
 00:13:42,780 --> 00:13:45,620
 Well, historically, he's gotten a kick out of punishing us.
+嗯，从历史上看，他一直挺喜欢惩罚我们的。
 
 337
 00:13:46,490 --> 00:13:47,800
 What about Jesus?
+那耶稣呢？
 
 338
 00:13:48,210 --> 00:13:49,220
 He was Jewish.
+他也是犹太人。
 
 339
 00:13:49,579 --> 00:13:51,050
 Oh, we've got a lot of celebrities.
+哦，我们出了好多名人呢。
 
 340
 00:13:51,415 --> 00:13:53,810
 Uh, we've got, uh, we got William shatner,
+呃，我们有，呃，我们有威廉·夏特纳，
 
 341
 00:13:54,042 --> 00:13:55,450
 and Leonard nimoy...
+还有伦纳德·尼莫伊……
 
 342
 00:13:55,710 --> 00:13:57,546
 Kirk and Spock?
+柯克舰长和史波克？
 
 343
 00:13:57,690 --> 00:13:58,730
 I want to be Jewish.
+我想当犹太人。
 
 344
 00:13:59,006 --> 00:14:00,610
 Hold on a second.
+等一下。
 
 345
 00:14:00,882 --> 00:14:02,830
 Hold... I got a question for you, Sheldon.
+等等……我有个问题想问你，谢尔顿。
 
 346
 00:14:02,870 --> 00:14:05,780
 When you grow up, are you planning on living in Texas?
+你长大后，打算继续住在得克萨斯吗？
 
 347
 00:14:07,280 --> 00:14:08,000
 Probably.
+大概吧。
 
 348
 00:14:08,160 --> 00:14:10,640
 Then I strongly advise you to stay baptist.
+那我强烈建议你还是继续信浸信会吧。
 
 349
 00:14:10,960 --> 00:14:12,800
 Maybe even wear a cross.
+甚至最好戴个十字架。
 
 350
 00:14:13,660 --> 00:14:15,360
 Why did you move to Texas?
+那你为什么搬来得克萨斯？
 
 351
 00:14:15,740 --> 00:14:16,540
 Well, that's simple.
+嗯，很简单。
 
 352
 00:14:17,380 --> 00:14:19,980
 Medford had no Jews, so there was an opening for one.
+梅德福没有犹太人，所以这儿刚好有个空缺。
 
 353
 00:14:20,820 --> 00:14:22,880
 And you got it? Good for you.
+然后你补上了？干得漂亮。
 
 354
 00:14:24,940 --> 00:14:25,991
 I love this kid.
+我太喜欢这孩子了。
 
 355
 00:14:26,240 --> 00:14:27,100
 Me, too.
+我也是。
 
 356
 00:14:28,910 --> 00:14:29,995
 Mwah.
+啵。
 
 357
 00:14:38,003 --> 00:14:39,003
 Hey.
+嘿。
 
 358
 00:14:39,022 --> 00:14:39,820
 How's it going?
+进展得怎么样？
 
 359
 00:14:40,560 --> 00:14:44,400
 Good. Did you know that zoroaster believed in two gods?
+不错。你知道琐罗亚斯德相信有两个神吗？
 
 360
 00:14:44,630 --> 00:14:47,010
 No, I did not. And the taoists
+不，我不知道。而且道教徒
 
 361
 00:14:47,010 --> 00:14:48,160
 don't believe in god at all.
+根本不信神。
 
 362
 00:14:48,210 --> 00:14:49,840
 They believe in a principle of Harmony.
+他们信奉的是“和谐”的原理。
 
 363
 00:14:50,190 --> 00:14:51,460
 How very nice for them.
+对他们来说挺不错的嘛。
 
 364
 00:14:51,630 --> 00:14:54,180
 Shelly, I understand you enjoy researching things.
+小谢利，我知道你喜欢研究各种事物。
 
 365
 00:14:54,270 --> 00:14:54,820
 Love it.
+超喜欢的。
 
 366
 00:14:56,050 --> 00:14:57,950
 But it's important to keep in mind
+但你一定要记住，
 
 367
 00:14:57,950 --> 00:15:00,040
 that there is only one true god.
+世上只有一位真神。
 
 368
 00:15:00,300 --> 00:15:01,900
 That's called monotheism.
+这叫作一神论。
 
 369
 00:15:03,020 --> 00:15:04,780
 I have a book about it if you're interested.
+如果你有兴趣，我有一本关于它的书。
 
 370
 00:15:06,020 --> 00:15:09,040
 That's okay, I have the book about it.
+不用了，我已经有讲这个的书了。
 
 371
 00:15:11,150 --> 00:15:13,970
 Would you be angry with me if I don't pick your religion?
+如果我不选择你的宗教，你会生我的气吗？
 
 372
 00:15:16,000 --> 00:15:17,820
 I could never be angry with you.
+我永远不会生你的气。
 
 373
 00:15:19,660 --> 00:15:22,060
 You be a seeker of your own truth.
+你尽管去追寻属于自己的真理吧。
 
 374
 00:15:24,450 --> 00:15:25,230
 Thanks, mom.
+谢谢妈妈。
 
 375
 00:15:29,430 --> 00:15:31,560
 And if the truth turns out to be Satan,
+但如果那真理最后变成了撒旦，
 
 376
 00:15:32,070 --> 00:15:33,350
 I will do battle with him.
+我就跟他拼了。
 
 377
 00:15:55,747 --> 00:15:57,457
 Male voice: Welcome, Sheldon.
+男声：欢迎，谢尔顿。
 
 378
 00:15:58,792 --> 00:16:00,490
 Female voice: We've been waiting for you.
+女声：我们已经等你很久了。
 
 379
 00:16:00,860 --> 00:16:03,040
 Are you the ten commandments?
+你们是十诫吗？
 
 380
 00:16:03,480 --> 00:16:04,060
 No.
+不是。
 
 381
 00:16:04,640 --> 00:16:05,740
 We are one.
+我是“1”。
 
 382
 00:16:06,160 --> 00:16:07,080
 And zero.
+我是“0”。
 
 383
 00:16:07,660 --> 00:16:09,420
 We are the binary code
+我们是构成宇宙基础的
 
 384
 00:16:09,420 --> 00:16:11,180
 that underlies the universe.
+二进制代码。
 
 385
 00:16:11,640 --> 00:16:14,520
 The ten thing is a common mistake.
+大家经常把我们误认成“10”。
 
 386
 00:16:15,210 --> 00:16:17,380
 I want to understand god.
+我想了解上帝。
 
 387
 00:16:17,750 --> 00:16:18,620
 Can you help me?
+你们能帮我吗？
 
 388
 00:16:18,890 --> 00:16:20,690
 Did you not hear what we just said?
+你没听见我们刚才说的话吗？
 
 389
 00:16:20,930 --> 00:16:23,280
 It's a binary universe.
+这是一个二进制的宇宙。
 
 390
 00:16:23,630 --> 00:16:24,930
 God is yes and no.
+上帝就是“是”与“否”。
 
 391
 00:16:25,150 --> 00:16:26,320
 Left and right.
+左与右。
 
 392
 00:16:26,610 --> 00:16:27,450
 On and off.
+开与关。
 
 393
 00:16:27,810 --> 00:16:29,160
 Something and nothing.
+有与无。
 
 394
 00:16:29,220 --> 00:16:30,520
 Positive and negative.
+正与负。
 
 395
 00:16:30,720 --> 00:16:32,080
 Male and female.
+男与女。
 
 396
 00:16:32,160 --> 00:16:33,120
 Light and dark.
+光与暗。
 
 397
 00:16:33,480 --> 00:16:36,060
 But why is there evil and suffering?
+可为什么会有邪恶与苦难呢？
 
 398
 00:16:36,538 --> 00:16:38,300
 Well, without evil and suffering,
+嗯，没有邪恶与苦难，
 
 399
 00:16:38,400 --> 00:16:40,060
 there is no good and happiness.
+就没有善良与幸福。
 
 400
 00:16:40,540 --> 00:16:42,440
 Oh, sure. Binary.
+哦，当然了。二进制嘛。
 
 401
 00:16:43,140 --> 00:16:46,280
 Shall we give him the final piece of information
+我们要不要把解开宇宙奥秘的
 
 402
 00:16:46,280 --> 00:16:48,720
 that unlocks the secret of the universe?
+最后一块拼图告诉他？
 
 403
 00:16:49,500 --> 00:16:50,200
 Why not?
+有何不可呢？
 
 404
 00:16:50,640 --> 00:16:53,020
 At least one human being should know the reason for everything.
+至少该有一个人类知道万事万物的缘由。
 
 405
 00:16:53,810 --> 00:16:54,590
 Sheldon,
+谢尔顿，
 
 406
 00:16:56,190 --> 00:16:58,030
 before the universe began...
+在宇宙诞生之前……
 
 407
 00:17:00,340 --> 00:17:01,313
 Hey, dummy.
+喂，傻瓜。
 
 408
 00:17:01,350 --> 00:17:03,160
 You're drooling all over your books.
+你口水流得书上到处都是了。
 
 409
 00:17:03,315 --> 00:17:05,620
 Huh? No.
+啊？不！
 
 410
 00:17:06,150 --> 00:17:08,940
 Zero was about to tell me the secret and you ruined it.
+“0”刚才正要告诉我宇宙的秘密，全被你毁了。
 
 411
 00:17:10,190 --> 00:17:13,080
 I never heard from one and zero again.
+我再也没有收到过“1”和“0”的造访。
 
 412
 00:17:13,430 --> 00:17:17,180
 Although, I was once visited by nine when I had chickenpox.
+不过，有一次我出水痘的时候，“9”来看过我。
 
 413
 00:17:17,630 --> 00:17:20,240
 He was a lot less funny than he thought he was.
+他远没有自己以为的那么风趣。
 
 414
 00:17:22,110 --> 00:17:25,800
 Okay, "what god means to me."
+好了，“上帝对我意味着什么”。
 
 415
 00:17:26,500 --> 00:17:27,800
 Who'd like to go first?
+谁想第一个发言？
 
 416
 00:17:28,490 --> 00:17:28,960
 Billy.
+比利。
 
 417
 00:17:29,490 --> 00:17:30,540
 I'd like to go third.
+我想第三个发言。
 
 418
 00:17:32,080 --> 00:17:32,660
 All righty.
+好吧。
 
 419
 00:17:33,080 --> 00:17:34,400
 Who's feeling brave?
+谁比较勇敢？
 
 420
 00:17:35,380 --> 00:17:35,940
 Missy.
+米西。
 
 421
 00:17:36,220 --> 00:17:37,200
 I'll go second.
+我第二个。
 
 422
 00:17:37,880 --> 00:17:40,280
 Great. Does anybody want to go first?
+太好了。有谁想第一个吗？
 
 423
 00:17:40,560 --> 00:17:41,100
 I'll go.
+我来。
 
 424
 00:17:41,730 --> 00:17:43,430
 Okay. Come on up here, Sheldon.
+好的，上来吧，谢尔顿。
 
 425
 00:17:43,430 --> 00:17:44,220
 Let's hear what you got.
+让我们听听你准备了什么。
 
 426
 00:17:46,740 --> 00:17:48,260
 I've spent the last week
+过去这一周，我一直在
 
 427
 00:17:48,260 --> 00:17:49,980
 studying what people believe,
+研究人们的信仰，
 
 428
 00:17:50,100 --> 00:17:51,720
 and I've come to a conclusion.
+而且我得出了一个结论。
 
 429
 00:17:52,060 --> 00:17:52,800
 And what's that?
+什么结论？
 
 430
 00:17:53,280 --> 00:17:55,000
 I'm starting my own religion.
+我要创立自己的宗教。
 
 431
 00:17:55,000 --> 00:17:55,740
 I'm sorry, what?
+不好意思，你说什么？
 
 432
 00:17:56,160 --> 00:17:58,140
 I'm calling it mathology.
+我称之为“数学教”。
 
 433
 00:17:58,320 --> 00:18:00,560
 It's based on a universal binary system.
+它建立在普遍的二进制系统之上。
 
 434
 00:18:00,900 --> 00:18:03,520
 That's terrific, Sheldon, but this is a baptist Sunday school.
+太棒了，谢尔顿，但这里是浸信会主日学。
 
 435
 00:18:03,620 --> 00:18:06,060
 I know, I'm here to convert everybody.
+我知道，我是来感化大家入教的。
 
 436
 00:18:06,340 --> 00:18:07,680
 Any takers? Okay.
+有人愿意吗？好吧。
 
 437
 00:18:08,020 --> 00:18:09,300
 Let's go have a talk with your mom.
+咱们还是去跟你妈妈谈谈吧。
 
 438
 00:18:09,880 --> 00:18:12,600
 The only sin in mathology is being stupid.
+数学教唯一的罪过就是愚蠢。
 
 439
 00:18:21,190 --> 00:18:23,580
 Welcome to the church of mathology.
+欢迎来到数学教会。
 
 440
 00:18:24,090 --> 00:18:26,170
 Today, I'd like to talk about prime numbers,
+今天，我想聊聊质数，
 
 441
 00:18:26,170 --> 00:18:27,450
 and why they bring us joy.
+以及为什么它们能带给我们快乐。
 
 442
 00:18:27,899 --> 00:18:29,734
 Hallelujah!
+哈利路亚！

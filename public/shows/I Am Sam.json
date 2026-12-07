@@ -1,7 +1,8 @@
 {
   "title": "I Am Sam",
   "subtitleLanguages": [
-    "en"
+    "en",
+    "zh"
   ],
   "cueGranularity": "aligned"
 }

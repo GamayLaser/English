@@ -1,7 +1,8 @@
 {
   "title": "AI.Artificial Intelligence",
   "subtitleLanguages": [
-    "en"
+    "en",
+    "zh"
   ],
   "cueGranularity": "aligned"
 }

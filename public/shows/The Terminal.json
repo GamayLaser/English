@@ -1,7 +1,8 @@
 {
   "title": "The Terminal",
   "subtitleLanguages": [
-    "en"
+    "en",
+    "zh"
   ],
   "cueGranularity": "aligned"
 }
