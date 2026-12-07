@@ -11,55 +11,64 @@
       "id": "beginner-060-001",
       "text": "Lesson 60.",
       "startSec": 0.59,
-      "endSec": 2.25
+      "endSec": 2.25,
+      "zh": "第六十课。"
     },
     {
       "id": "beginner-060-002",
       "text": "The longest river in the world.",
       "startSec": 2.72,
-      "endSec": 4.74
+      "endSec": 4.74,
+      "zh": "世界上最长的河流。"
     },
     {
       "id": "beginner-060-003",
       "text": "Which is the longest river in the world?",
       "startSec": 5.9,
-      "endSec": 8.52
+      "endSec": 8.52,
+      "zh": "世界上最长的河流是哪条？"
     },
     {
       "id": "beginner-060-004",
       "text": "The Nile.",
       "startSec": 8.8,
-      "endSec": 9.86
+      "endSec": 9.86,
+      "zh": "尼罗河。"
     },
     {
       "id": "beginner-060-005",
       "text": "Which is the biggest ocean in the world?",
       "startSec": 10.42,
-      "endSec": 12.74
+      "endSec": 12.74,
+      "zh": "世界上最大的海洋是哪个？"
     },
     {
       "id": "beginner-060-006",
       "text": "The Pacific Ocean.",
       "startSec": 12.9,
-      "endSec": 14.4
+      "endSec": 14.4,
+      "zh": "太平洋。"
     },
     {
       "id": "beginner-060-007",
       "text": "Which is the best school in the village?",
       "startSec": 14.82,
-      "endSec": 17.58
+      "endSec": 17.58,
+      "zh": "村里最好的学校是哪所？"
     },
     {
       "id": "beginner-060-008",
       "text": "But this is the only school in the village, sir.",
       "startSec": 17.84,
-      "endSec": 21.44
+      "endSec": 21.44,
+      "zh": "可这是村里唯一的一所学校啊，老师。"
     },
     {
       "id": "beginner-060-009",
       "text": "I know!",
       "startSec": 21.86,
-      "endSec": 22.88
+      "endSec": 22.88,
+      "zh": "我知道！"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "e891e514251fb8d8fe55d813f9ebb2560ae34879ca153e28d90e3fc2597f0c58",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十课。\n世界上最长的河流。\n世界上最长的河流是哪条？\n尼罗河。\n世界上最大的海洋是哪个？\n太平洋。\n村里最好的学校是哪所？\n可这是村里唯一的一所学校啊，老师。\n我知道！",
+  "titleZh": "世界上最长的河流"
 }

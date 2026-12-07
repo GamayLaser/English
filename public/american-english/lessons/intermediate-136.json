@@ -11,115 +11,134 @@
       "id": "intermediate-136-001",
       "text": "Lesson 136.",
       "startSec": 4.22,
-      "endSec": 5.7
+      "endSec": 5.7,
+      "zh": "第一百三十六课。"
     },
     {
       "id": "intermediate-136-002",
       "text": "Letting off steam.",
       "startSec": 6.02,
-      "endSec": 7.2
+      "endSec": 7.2,
+      "zh": "发泄精力。"
     },
     {
       "id": "intermediate-136-003",
       "text": "An Englishman is at home with his girlfriend.",
       "startSec": 8.04,
-      "endSec": 10.66
+      "endSec": 10.66,
+      "zh": "一个英国人在家跟女朋友在一起。"
     },
     {
       "id": "intermediate-136-004",
       "text": "Have you gone mad?",
       "startSec": 12.72,
-      "endSec": 14.42
+      "endSec": 14.42,
+      "zh": "你疯了吗？"
     },
     {
       "id": "intermediate-136-005",
       "text": "Why are you roaring your head off like a lion?",
       "startSec": 14.66,
-      "endSec": 17.58
+      "endSec": 17.58,
+      "zh": "你干吗像狮子一样吼个没完？"
     },
     {
       "id": "intermediate-136-006",
       "text": "Hey, have you gone off your rocker or what?",
       "startSec": 21.52,
-      "endSec": 24.64
+      "endSec": 24.64,
+      "zh": "嘿，你是不是脑子出问题了？"
     },
     {
       "id": "intermediate-136-007",
       "text": "Cut that out.",
       "startSec": 24.76,
-      "endSec": 25.98
+      "endSec": 25.98,
+      "zh": "别叫了。"
     },
     {
       "id": "intermediate-136-008",
       "text": "I'm letting off steam.",
       "startSec": 26.8,
-      "endSec": 28.24
+      "endSec": 28.24,
+      "zh": "我在发泄精力。"
     },
     {
       "id": "intermediate-136-009",
       "text": "The guy on TV said it's good for me.",
       "startSec": 28.6,
-      "endSec": 30.84
+      "endSec": 30.84,
+      "zh": "电视上那人说这对身体有好处。"
     },
     {
       "id": "intermediate-136-010",
       "text": "Oh really?",
       "startSec": 31.28,
-      "endSec": 32.08
+      "endSec": 32.08,
+      "zh": "哦，是吗？"
     },
     {
       "id": "intermediate-136-011",
       "text": "Meow?",
       "startSec": 32.52,
-      "endSec": 33.34
+      "endSec": 33.34,
+      "zh": "喵？"
     },
     {
       "id": "intermediate-136-012",
       "text": "Meow?",
       "startSec": 33.88,
-      "endSec": 34.74
+      "endSec": 34.74,
+      "zh": "喵？"
     },
     {
       "id": "intermediate-136-013",
       "text": "Hey, what are you doing?",
       "startSec": 35.28,
-      "endSec": 37.4
+      "endSec": 37.4,
+      "zh": "嘿，你干什么？"
     },
     {
       "id": "intermediate-136-014",
       "text": "The girl on the radio said meowing like a cat helps to cure indigestion.",
       "startSec": 37.62,
-      "endSec": 42.12
+      "endSec": 42.12,
+      "zh": "电台里那女的说，学猫叫能治消化不良。"
     },
     {
       "id": "intermediate-136-015",
       "text": "Come on, that's absurd.",
       "startSec": 42.56,
-      "endSec": 44.68
+      "endSec": 44.68,
+      "zh": "得了吧，太荒唐了。"
     },
     {
       "id": "intermediate-136-016",
       "text": "You can't believe everything people say, you know.",
       "startSec": 45.2,
-      "endSec": 47.94
+      "endSec": 47.94,
+      "zh": "你不能别人说什么都信，你知道吧。"
     },
     {
       "id": "intermediate-136-017",
       "text": "Look who's talking.",
       "startSec": 48.22,
-      "endSec": 49.4
+      "endSec": 49.4,
+      "zh": "看看是谁在说话。"
     },
     {
       "id": "intermediate-136-018",
       "text": "Uh, okay wise guy.",
       "startSec": 50.66,
-      "endSec": 52.9
+      "endSec": 52.9,
+      "zh": "呃，好吧，你这机灵鬼。"
     },
     {
       "id": "intermediate-136-019",
       "text": "You win.",
       "startSec": 53.22,
-      "endSec": 54.0
+      "endSec": 54.0,
+      "zh": "你赢了。"
     }
   ],
   "quality": {
@@ -127,5 +146,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "1e7d3bc82de495f8b1d1d745360e952e950297cee77b4939b1ac36ffdd7c6a95",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十六课。\n发泄精力。\n一个英国人在家跟女朋友在一起。\n你疯了吗？\n你干吗像狮子一样吼个没完？\n嘿，你是不是脑子出问题了？\n别叫了。\n我在发泄精力。\n电视上那人说这对身体有好处。\n哦，是吗？\n喵？\n喵？\n嘿，你干什么？\n电台里那女的说，学猫叫能治消化不良。\n得了吧，太荒唐了。\n你不能别人说什么都信，你知道吧。\n看看是谁在说话。\n呃，好吧，你这机灵鬼。\n你赢了。",
+  "titleZh": "发泄精力"
 }

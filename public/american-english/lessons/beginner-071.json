@@ -11,49 +11,57 @@
       "id": "beginner-071-001",
       "text": "Lesson 71.",
       "startSec": 0.88,
-      "endSec": 2.24
+      "endSec": 2.24,
+      "zh": "第七十一课。"
     },
     {
       "id": "beginner-071-002",
       "text": "Working hard My best friend Billy and I decided to learn English last year.",
       "startSec": 2.56,
-      "endSec": 9.22
+      "endSec": 9.22,
+      "zh": "努力用功 去年，我和最好的朋友比利决定学英语。"
     },
     {
       "id": "beginner-071-003",
       "text": "We promised each other to work hard.",
       "startSec": 9.96,
-      "endSec": 12.14
+      "endSec": 12.14,
+      "zh": "我们互相保证要努力。"
     },
     {
       "id": "beginner-071-004",
       "text": "We never failed to attend class.",
       "startSec": 12.84,
-      "endSec": 15.2
+      "endSec": 15.2,
+      "zh": "我们一节课都没缺过。"
     },
     {
       "id": "beginner-071-005",
       "text": "Billy always remembered to do his homework.",
       "startSec": 16.0,
-      "endSec": 18.52
+      "endSec": 18.52,
+      "zh": "比利总是记得做作业。"
     },
     {
       "id": "beginner-071-006",
       "text": "I never forgot to do mine either.",
       "startSec": 19.42,
-      "endSec": 21.6
+      "endSec": 21.6,
+      "zh": "我也从没忘记做。"
     },
     {
       "id": "beginner-071-007",
       "text": "Our English is pretty good now.",
       "startSec": 22.54,
-      "endSec": 24.4
+      "endSec": 24.4,
+      "zh": "现在我们的英语已经很不错了。"
     },
     {
       "id": "beginner-071-008",
       "text": "It only proves that there's no gain without pain.",
       "startSec": 24.92,
-      "endSec": 28.32
+      "endSec": 28.32,
+      "zh": "这只能证明：不付出就没有收获。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "0723421f705f1d4c58d07c6629ec176b417588ffbd2e28b7668d6404178ff1d2",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十一课。\n努力用功 去年，我和最好的朋友比利决定学英语。\n我们互相保证要努力。\n我们一节课都没缺过。\n比利总是记得做作业。\n我也从没忘记做。\n现在我们的英语已经很不错了。\n这只能证明：不付出就没有收获。",
+  "titleZh": "努力用功"
 }

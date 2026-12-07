@@ -11,103 +11,120 @@
       "id": "intermediate-130-001",
       "text": "Lesson one hundred and thirty an inch given a mile taken.",
       "startSec": 4.02,
-      "endSec": 9.04
+      "endSec": 9.04,
+      "zh": "第一百三十课 得寸进尺。"
     },
     {
       "id": "intermediate-130-002",
       "text": "Karen calls the manager for a dog day off.",
       "startSec": 10.22,
-      "endSec": 13.2
+      "endSec": 13.2,
+      "zh": "卡伦打电话给经理请“爱犬假”。"
     },
     {
       "id": "intermediate-130-003",
       "text": "Hello, mr.",
       "startSec": 13.94,
-      "endSec": 15.22
+      "endSec": 15.22,
+      "zh": "喂，"
     },
     {
       "id": "intermediate-130-004",
       "text": "Fu.",
       "startSec": 15.22,
-      "endSec": 15.62
+      "endSec": 15.62,
+      "zh": "傅先生。"
     },
     {
       "id": "intermediate-130-005",
       "text": "Yes.",
       "startSec": 16.12,
-      "endSec": 16.7
+      "endSec": 16.7,
+      "zh": "是。"
     },
     {
       "id": "intermediate-130-006",
       "text": "This is he.",
       "startSec": 16.7,
-      "endSec": 17.44
+      "endSec": 17.44,
+      "zh": "我就是。"
     },
     {
       "id": "intermediate-130-007",
       "text": "Uh, I'm calling to ask for a day off.",
       "startSec": 17.84,
-      "endSec": 20.9
+      "endSec": 20.9,
+      "zh": "呃，我打电话是想请一天假。"
     },
     {
       "id": "intermediate-130-008",
       "text": "What's the matter?",
       "startSec": 21.42,
-      "endSec": 22.36
+      "endSec": 22.36,
+      "zh": "怎么了？"
     },
     {
       "id": "intermediate-130-009",
       "text": "Are you sick again?",
       "startSec": 22.46,
-      "endSec": 23.48
+      "endSec": 23.48,
+      "zh": "又生病了？"
     },
     {
       "id": "intermediate-130-010",
       "text": "No, um, actually it's my dog.",
       "startSec": 23.72,
-      "endSec": 26.86
+      "endSec": 26.86,
+      "zh": "不是，呃，其实是我的狗。"
     },
     {
       "id": "intermediate-130-011",
       "text": "I think it's that time of the month.",
       "startSec": 27.22,
-      "endSec": 29.28
+      "endSec": 29.28,
+      "zh": "我想它是到日子了。"
     },
     {
       "id": "intermediate-130-012",
       "text": "I've got to take her to the vet.",
       "startSec": 29.6,
-      "endSec": 31.48
+      "endSec": 31.48,
+      "zh": "我得带它去看兽医。"
     },
     {
       "id": "intermediate-130-013",
       "text": "I guess it's okay, But I didn't know dogs had periods.",
       "startSec": 32.22,
-      "endSec": 36.38
+      "endSec": 36.38,
+      "zh": "我想可以吧，不过我不知道狗也有生理期。"
     },
     {
       "id": "intermediate-130-014",
       "text": "They sure do.",
       "startSec": 36.48,
-      "endSec": 37.48
+      "endSec": 37.48,
+      "zh": "当然有。"
     },
     {
       "id": "intermediate-130-015",
       "text": "By the way, if she gets pregnant, do I get two months off?",
       "startSec": 37.92,
-      "endSec": 42.18
+      "endSec": 42.18,
+      "zh": "顺便问一下，要是它怀孕了，我能请两个月假吗？"
     },
     {
       "id": "intermediate-130-016",
       "text": "Do you want permanent leave?",
       "startSec": 42.62,
-      "endSec": 44.14
+      "endSec": 44.14,
+      "zh": "你想永久休假吗？"
     },
     {
       "id": "intermediate-130-017",
       "text": "Uh, what do you mean?",
       "startSec": 44.54,
-      "endSec": 46.14
+      "endSec": 46.14,
+      "zh": "呃，你什么意思？"
     }
   ],
   "quality": {
@@ -115,5 +132,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "67b9f2ec7969e11cc14768678cf1df57aeff1c902bde0c76e6341c3681a0726c",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十课 得寸进尺。\n卡伦打电话给经理请“爱犬假”。\n喂，\n傅先生。\n是。\n我就是。\n呃，我打电话是想请一天假。\n怎么了？\n又生病了？\n不是，呃，其实是我的狗。\n我想它是到日子了。\n我得带它去看兽医。\n我想可以吧，不过我不知道狗也有生理期。\n当然有。\n顺便问一下，要是它怀孕了，我能请两个月假吗？\n你想永久休假吗？\n呃，你什么意思？",
+  "titleZh": "得寸进尺"
 }

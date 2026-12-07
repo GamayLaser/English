@@ -11,43 +11,50 @@
       "id": "beginner-037-001",
       "text": "Lesson 37.",
       "startSec": 0.8,
-      "endSec": 2.14
+      "endSec": 2.14,
+      "zh": "第三十七课。"
     },
     {
       "id": "beginner-037-002",
       "text": "A Wonderful Time My girlfriend and I had a wonderful time last night.",
       "startSec": 2.5,
-      "endSec": 8.18
+      "endSec": 8.18,
+      "zh": "美好时光 昨晚我和女朋友过得很愉快。"
     },
     {
       "id": "beginner-037-003",
       "text": "First, I took her to a cozy restaurant for dinner.",
       "startSec": 8.92,
-      "endSec": 12.3
+      "endSec": 12.3,
+      "zh": "我先带她去一家温馨的餐厅吃晚饭。"
     },
     {
       "id": "beginner-037-004",
       "text": "Then, we went to a concert.",
       "startSec": 13.02,
-      "endSec": 15.0
+      "endSec": 15.0,
+      "zh": "然后我们去听了音乐会。"
     },
     {
       "id": "beginner-037-005",
       "text": "Finally, we had some coffee at a nearby cafe.",
       "startSec": 15.8,
-      "endSec": 19.3
+      "endSec": 19.3,
+      "zh": "最后在附近一家咖啡馆喝了咖啡。"
     },
     {
       "id": "beginner-037-006",
       "text": "Just before we parted, she gave me a good night kiss.",
       "startSec": 20.2,
-      "endSec": 23.68
+      "endSec": 23.68,
+      "zh": "就在分别之前，她给了我一个晚安吻。"
     },
     {
       "id": "beginner-037-007",
       "text": "At that moment, I was on top of the world, and now I'm in love.",
       "startSec": 24.44,
-      "endSec": 29.56
+      "endSec": 29.56,
+      "zh": "那一刻，我觉得自己是世界上最幸福的人，现在我已经坠入爱河。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "dbb3ee5479f50a70be3de447ba83995990e14ae57ba892c453985e041023cba9",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十七课。\n美好时光 昨晚我和女朋友过得很愉快。\n我先带她去一家温馨的餐厅吃晚饭。\n然后我们去听了音乐会。\n最后在附近一家咖啡馆喝了咖啡。\n就在分别之前，她给了我一个晚安吻。\n那一刻，我觉得自己是世界上最幸福的人，现在我已经坠入爱河。",
+  "titleZh": "美好时光"
 }

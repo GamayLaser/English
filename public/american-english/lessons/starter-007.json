@@ -11,115 +11,134 @@
       "id": "starter-007-001",
       "text": "Lesson 7.",
       "startSec": 1.84,
-      "endSec": 2.9
+      "endSec": 2.9,
+      "zh": "第七课。"
     },
     {
       "id": "starter-007-002",
       "text": "Day and Date.",
       "startSec": 3.24,
-      "endSec": 5.16
+      "endSec": 5.16,
+      "zh": "星期和日期。"
     },
     {
       "id": "starter-007-003",
       "text": "Part A.",
       "startSec": 5.86,
-      "endSec": 6.64
+      "endSec": 6.64,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-007-004",
       "text": "What day is it today, Tom?",
       "startSec": 8.46,
-      "endSec": 10.06
+      "endSec": 10.06,
+      "zh": "汤姆，今天星期几？"
     },
     {
       "id": "starter-007-005",
       "text": "It's Sunday.",
       "startSec": 10.56,
-      "endSec": 11.48
+      "endSec": 11.48,
+      "zh": "星期天。"
     },
     {
       "id": "starter-007-006",
       "text": "And is today June 6th?",
       "startSec": 11.96,
-      "endSec": 13.74
+      "endSec": 13.74,
+      "zh": "那今天是六月六号吗？"
     },
     {
       "id": "starter-007-007",
       "text": "Yes.",
       "startSec": 14.0,
-      "endSec": 14.52
+      "endSec": 14.52,
+      "zh": "是的。"
     },
     {
       "id": "starter-007-008",
       "text": "Why?",
       "startSec": 14.72,
-      "endSec": 15.24
+      "endSec": 15.24,
+      "zh": "怎么了？"
     },
     {
       "id": "starter-007-009",
       "text": "Because it's my birthday.",
       "startSec": 15.58,
-      "endSec": 17.22
+      "endSec": 17.22,
+      "zh": "因为今天是我的生日。"
     },
     {
       "id": "starter-007-010",
       "text": "Happy birthday, May!",
       "startSec": 17.42,
-      "endSec": 19.06
+      "endSec": 19.06,
+      "zh": "生日快乐，梅！"
     },
     {
       "id": "starter-007-011",
       "text": "Thanks.",
       "startSec": 19.24,
-      "endSec": 19.94
+      "endSec": 19.94,
+      "zh": "谢谢。"
     },
     {
       "id": "starter-007-012",
       "text": "Part B.",
       "startSec": 22.34,
-      "endSec": 22.98
+      "endSec": 22.98,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-007-013",
       "text": "What's today's date, Tom?",
       "startSec": 25.16,
-      "endSec": 26.9
+      "endSec": 26.9,
+      "zh": "汤姆，今天几号？"
     },
     {
       "id": "starter-007-014",
       "text": "It's February 14th.",
       "startSec": 27.5,
-      "endSec": 29.4
+      "endSec": 29.4,
+      "zh": "二月十四号。"
     },
     {
       "id": "starter-007-015",
       "text": "What day is it today?",
       "startSec": 29.7,
-      "endSec": 31.22
+      "endSec": 31.22,
+      "zh": "今天星期几？"
     },
     {
       "id": "starter-007-016",
       "text": "It's Friday.",
       "startSec": 31.46,
-      "endSec": 32.38
+      "endSec": 32.38,
+      "zh": "星期五。"
     },
     {
       "id": "starter-007-017",
       "text": "No, it's not.",
       "startSec": 32.74,
-      "endSec": 33.82
+      "endSec": 33.82,
+      "zh": "不对，不是星期五。"
     },
     {
       "id": "starter-007-018",
       "text": "It's Valentine's Day!",
       "startSec": 33.82,
-      "endSec": 35.46
+      "endSec": 35.46,
+      "zh": "今天是情人节！"
     },
     {
       "id": "starter-007-019",
       "text": "Happy Valentine's Day, May!",
       "startSec": 35.68,
-      "endSec": 38.02
+      "endSec": 38.02,
+      "zh": "情人节快乐，梅！"
     }
   ],
   "quality": {
@@ -127,5 +146,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "34cb38992d742b91d78ecca1d8e16e861fc30150170761a1c52f866589dce3e2",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七课。\n星期和日期。\nA 部分。\n汤姆，今天星期几？\n星期天。\n那今天是六月六号吗？\n是的。\n怎么了？\n因为今天是我的生日。\n生日快乐，梅！\n谢谢。\nB 部分。\n汤姆，今天几号？\n二月十四号。\n今天星期几？\n星期五。\n不对，不是星期五。\n今天是情人节！\n情人节快乐，梅！",
+  "titleZh": "日期"
 }

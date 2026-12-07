@@ -11,61 +11,71 @@
       "id": "intermediate-137-001",
       "text": "Lesson 1 37 going to the barbers in",
       "startSec": 4.22,
-      "endSec": 7.6
+      "endSec": 7.6,
+      "zh": "第一百三十七课 上理发厅"
     },
     {
       "id": "intermediate-137-002",
       "text": "The old days going to the barbers was as simple as ABC you sit down the barber cuts your hair you pay you leave And that's it",
       "startSec": 8.5,
-      "endSec": 17.2
+      "endSec": 17.2,
+      "zh": "从前上理发厅简单得很：你坐下，理发师剪头发，你付钱，走人。就这么回事。"
     },
     {
       "id": "intermediate-137-003",
       "text": "Nowadays the hairstylist will ask you how you would like your hair done How on earth do I know I'm no barber, so what do I do?",
       "startSec": 18.06,
-      "endSec": 26.64
+      "endSec": 26.64,
+      "zh": "如今，发型师会问你想怎么剪。我哪知道？我又不是理发师，那我怎么办？"
     },
     {
       "id": "intermediate-137-004",
       "text": "I go to the same guy all the time as soon as he sees me.",
       "startSec": 26.84,
-      "endSec": 30.8
+      "endSec": 30.8,
+      "zh": "我一直找同一个人剪，他一看见我，"
     },
     {
       "id": "intermediate-137-005",
       "text": "He says same as before I I reply with a smile, yes please.",
       "startSec": 30.8,
-      "endSec": 35.66
+      "endSec": 35.66,
+      "zh": "就说“跟上次一样？”我笑着回答：“是的，麻烦你。”"
     },
     {
       "id": "intermediate-137-006",
       "text": "In 20 minutes the job is done.",
       "startSec": 36.18,
-      "endSec": 38.14
+      "endSec": 38.14,
+      "zh": "二十分钟就剪好了。"
     },
     {
       "id": "intermediate-137-007",
       "text": "For those of you who don't know what to say to the barber, just remember the two S's, short and simple.",
       "startSec": 38.72,
-      "endSec": 45.1
+      "endSec": 45.1,
+      "zh": "那些不知道跟理发师怎么说的人，记住两个 S 就行：short and simple（短而简单）。"
     },
     {
       "id": "intermediate-137-008",
       "text": "When I was abroad it always worked.",
       "startSec": 45.56,
-      "endSec": 47.72
+      "endSec": 47.72,
+      "zh": "我在国外时，这招一直管用。"
     },
     {
       "id": "intermediate-137-009",
       "text": "Don't forget to give the barber a tip before you leave though, it's their custom.",
       "startSec": 48.26,
-      "endSec": 52.74
+      "endSec": 52.74,
+      "zh": "不过走之前别忘了给理发师小费，这是他们的规矩。"
     },
     {
       "id": "intermediate-137-010",
       "text": "If you don't, make sure you don't go back or you might get something else curd as well.",
       "startSec": 53.22,
-      "endSec": 58.32
+      "endSec": 58.32,
+      "zh": "要是不给，下次就别再去了，不然可能被剪成别的样子。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "658e50de4bfa1df73df0ab64d48373c8b583f67cf388d69f126f19939f8bbec8",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十七课 上理发厅\n从前上理发厅简单得很：你坐下，理发师剪头发，你付钱，走人。就这么回事。\n如今，发型师会问你想怎么剪。我哪知道？我又不是理发师，那我怎么办？\n我一直找同一个人剪，他一看见我，\n就说“跟上次一样？”我笑着回答：“是的，麻烦你。”\n二十分钟就剪好了。\n那些不知道跟理发师怎么说的人，记住两个 S 就行：short and simple（短而简单）。\n我在国外时，这招一直管用。\n不过走之前别忘了给理发师小费，这是他们的规矩。\n要是不给，下次就别再去了，不然可能被剪成别的样子。",
+  "titleZh": "上理发厅"
 }

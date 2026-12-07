@@ -11,115 +11,134 @@
       "id": "starter-009-001",
       "text": "Lesson 9, Telephone Conversation 1, Part A.",
       "startSec": 1.1,
-      "endSec": 6.7
+      "endSec": 6.7,
+      "zh": "第九课，电话会话（一），A 部分。"
     },
     {
       "id": "starter-009-002",
       "text": "Hello.",
       "startSec": 9.28,
-      "endSec": 9.96
+      "endSec": 9.96,
+      "zh": "喂。"
     },
     {
       "id": "starter-009-003",
       "text": "May I speak to Bob, please?",
       "startSec": 10.42,
-      "endSec": 12.12
+      "endSec": 12.12,
+      "zh": "请问鲍勃在吗？"
     },
     {
       "id": "starter-009-004",
       "text": "He's not in.",
       "startSec": 12.4,
-      "endSec": 13.54
+      "endSec": 13.54,
+      "zh": "他不在。"
     },
     {
       "id": "starter-009-005",
       "text": "May I leave a message?",
       "startSec": 13.88,
-      "endSec": 15.18
+      "endSec": 15.18,
+      "zh": "我可以留言吗？"
     },
     {
       "id": "starter-009-006",
       "text": "Sure, go ahead.",
       "startSec": 15.46,
-      "endSec": 16.66
+      "endSec": 16.66,
+      "zh": "当然，请讲。"
     },
     {
       "id": "starter-009-007",
       "text": "This is Tom.",
       "startSec": 17.08,
-      "endSec": 18.02
+      "endSec": 18.02,
+      "zh": "我是汤姆。"
     },
     {
       "id": "starter-009-008",
       "text": "Please ask him to call me back as soon as possible.",
       "startSec": 18.36,
-      "endSec": 21.72
+      "endSec": 21.72,
+      "zh": "请让他尽快给我回电话。"
     },
     {
       "id": "starter-009-009",
       "text": "Okay, bye.",
       "startSec": 22.14,
-      "endSec": 23.46
+      "endSec": 23.46,
+      "zh": "好的，再见。"
     },
     {
       "id": "starter-009-010",
       "text": "Part B.",
       "startSec": 25.1,
-      "endSec": 26.38
+      "endSec": 26.38,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-009-011",
       "text": "May I speak to Mr. Wong, please?",
       "startSec": 28.72,
-      "endSec": 30.98
+      "endSec": 30.98,
+      "zh": "请问王先生在吗？"
     },
     {
       "id": "starter-009-012",
       "text": "Who's calling, please?",
       "startSec": 31.4,
-      "endSec": 32.69
+      "endSec": 32.69,
+      "zh": "请问您是哪位？"
     },
     {
       "id": "starter-009-013",
       "text": "This is Tom Lin.",
       "startSec": 32.69,
-      "endSec": 34.2
+      "endSec": 34.2,
+      "zh": "我是林汤姆。"
     },
     {
       "id": "starter-009-014",
       "text": "Hold on, please.",
       "startSec": 34.2,
-      "endSec": 35.78
+      "endSec": 35.78,
+      "zh": "请稍等。"
     },
     {
       "id": "starter-009-015",
       "text": "He's out at the moment.",
       "startSec": 37.52,
-      "endSec": 38.78
+      "endSec": 38.78,
+      "zh": "他现在出去了。"
     },
     {
       "id": "starter-009-016",
       "text": "When will he be back?",
       "startSec": 39.28,
-      "endSec": 40.6
+      "endSec": 40.6,
+      "zh": "他什么时候回来？"
     },
     {
       "id": "starter-009-017",
       "text": "I don't know.",
       "startSec": 40.88,
-      "endSec": 41.86
+      "endSec": 41.86,
+      "zh": "我不知道。"
     },
     {
       "id": "starter-009-018",
       "text": "Okay, I'll call back later.",
       "startSec": 42.18,
-      "endSec": 44.14
+      "endSec": 44.14,
+      "zh": "好的，我晚点再打。"
     },
     {
       "id": "starter-009-019",
       "text": "Bye!",
       "startSec": 44.22,
-      "endSec": 44.76
+      "endSec": 44.76,
+      "zh": "再见！"
     }
   ],
   "quality": {
@@ -127,5 +146,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "c975533d9c9f103ef1eaf17216dd395ff854e7bb8768e39fc5e3c235cfaec2fc",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九课，电话会话（一），A 部分。\n喂。\n请问鲍勃在吗？\n他不在。\n我可以留言吗？\n当然，请讲。\n我是汤姆。\n请让他尽快给我回电话。\n好的，再见。\nB 部分。\n请问王先生在吗？\n请问您是哪位？\n我是林汤姆。\n请稍等。\n他现在出去了。\n他什么时候回来？\n我不知道。\n好的，我晚点再打。\n再见！",
+  "titleZh": "电话会话（一）"
 }

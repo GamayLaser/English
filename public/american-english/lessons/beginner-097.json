@@ -11,43 +11,50 @@
       "id": "beginner-097-001",
       "text": "Lesson 97, Buy Taxi.",
       "startSec": 1.06,
-      "endSec": 3.36
+      "endSec": 3.36,
+      "zh": "第九十七课，乘坐出租车。"
     },
     {
       "id": "beginner-097-002",
       "text": "One of the most convenient ways to get around a city is buy taxi.",
       "startSec": 4.4,
-      "endSec": 8.8
+      "endSec": 8.8,
+      "zh": "在城里出行，最方便的方式之一是坐出租车。"
     },
     {
       "id": "beginner-097-003",
       "text": "However, it is also the most expensive way.",
       "startSec": 9.34,
-      "endSec": 12.54
+      "endSec": 12.54,
+      "zh": "不过，这也是最贵的方式。"
     },
     {
       "id": "beginner-097-004",
       "text": "In some cases, tipping is expected too.",
       "startSec": 13.14,
-      "endSec": 15.8
+      "endSec": 15.8,
+      "zh": "有些情况下还得给小费。"
     },
     {
       "id": "beginner-097-005",
       "text": "On the other hand, a taxi driver knows the city like the back of his hands.",
       "startSec": 16.8,
-      "endSec": 21.54
+      "endSec": 21.54,
+      "zh": "另一方面，出租车司机对城里的大街小巷了如指掌。"
     },
     {
       "id": "beginner-097-006",
       "text": "He can quickly take you to any place you want to visit.",
       "startSec": 21.92,
-      "endSec": 24.68
+      "endSec": 24.68,
+      "zh": "他能很快把你送到任何想去的地方。"
     },
     {
       "id": "beginner-097-007",
       "text": "The taxi ride might be expensive, but it's time-saving.",
       "startSec": 25.06,
-      "endSec": 28.56
+      "endSec": 28.56,
+      "zh": "打车也许贵，但省时间。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "56dc3876fcebfcae6bc31fd1b2efcfcd62f50b1feae7b3246627d9584eebf7ad",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十七课，乘坐出租车。\n在城里出行，最方便的方式之一是坐出租车。\n不过，这也是最贵的方式。\n有些情况下还得给小费。\n另一方面，出租车司机对城里的大街小巷了如指掌。\n他能很快把你送到任何想去的地方。\n打车也许贵，但省时间。",
+  "titleZh": "乘坐出租车"
 }

@@ -11,43 +11,50 @@
       "id": "beginner-093-001",
       "text": "Lesson 93.",
       "startSec": 1.54,
-      "endSec": 2.84
+      "endSec": 2.84,
+      "zh": "第九十三课。"
     },
     {
       "id": "beginner-093-002",
       "text": "Pride comes before a fall.",
       "startSec": 3.28,
-      "endSec": 5.28
+      "endSec": 5.28,
+      "zh": "骄兵必败。"
     },
     {
       "id": "beginner-093-003",
       "text": "The teachings of Confucius tell us to be humble.",
       "startSec": 6.08,
-      "endSec": 9.32
+      "endSec": 9.32,
+      "zh": "孔子的教诲告诉我们要谦虚。"
     },
     {
       "id": "beginner-093-004",
       "text": "People should not think too highly of themselves.",
       "startSec": 9.9,
-      "endSec": 12.44
+      "endSec": 12.44,
+      "zh": "人不应把自己看得太高。"
     },
     {
       "id": "beginner-093-005",
       "text": "No matter how great one is, there is always someone greater.",
       "startSec": 13.16,
-      "endSec": 17.04
+      "endSec": 17.04,
+      "zh": "一个人再了不起，也总有比他更了不起的人。"
     },
     {
       "id": "beginner-093-006",
       "text": "Therefore, we should be humble in our words and actions.",
       "startSec": 17.66,
-      "endSec": 21.04
+      "endSec": 21.04,
+      "zh": "所以，我们说话做事都应谦虚。"
     },
     {
       "id": "beginner-093-007",
       "text": "We should always remember the saying, pride comes before a fall.",
       "startSec": 21.62,
-      "endSec": 26.36
+      "endSec": 26.36,
+      "zh": "我们应牢记这句话：骄兵必败。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "ab9d37335443b9d0b562d6c76faa36653570888fc6479631e747d780f6853b71",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十三课。\n骄兵必败。\n孔子的教诲告诉我们要谦虚。\n人不应把自己看得太高。\n一个人再了不起，也总有比他更了不起的人。\n所以，我们说话做事都应谦虚。\n我们应牢记这句话：骄兵必败。",
+  "titleZh": "骄兵必败"
 }

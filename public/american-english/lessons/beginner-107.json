@@ -11,49 +11,57 @@
       "id": "beginner-107-001",
       "text": "Lesson 107.",
       "startSec": 1.32,
-      "endSec": 3.06
+      "endSec": 3.06,
+      "zh": "第一百零七课。"
     },
     {
       "id": "beginner-107-002",
       "text": "The Secret of Longevity Hong Ying, who comes from Guangdong, is known as the oldest person in China.",
       "startSec": 3.68,
-      "endSec": 12.4
+      "endSec": 12.4,
+      "zh": "长寿的秘诀 来自广东的洪英被称为中国最长寿的人。"
     },
     {
       "id": "beginner-107-003",
       "text": "She is 122 years old.",
       "startSec": 12.88,
-      "endSec": 15.34
+      "endSec": 15.34,
+      "zh": "她一百二十二岁。"
     },
     {
       "id": "beginner-107-004",
       "text": "Although she can hardly hear, her voice is loud and clear.",
       "startSec": 16.12,
-      "endSec": 20.06
+      "endSec": 20.06,
+      "zh": "虽然她几乎听不见，声音却洪亮清楚。"
     },
     {
       "id": "beginner-107-005",
       "text": "In fact, she is still full of life.",
       "startSec": 20.62,
-      "endSec": 23.18
+      "endSec": 23.18,
+      "zh": "事实上，她依然充满活力。"
     },
     {
       "id": "beginner-107-006",
       "text": "What's the secret of her longevity?",
       "startSec": 23.88,
-      "endSec": 25.9
+      "endSec": 25.9,
+      "zh": "她长寿的秘诀是什么？"
     },
     {
       "id": "beginner-107-007",
       "text": "Maybe it's her personality.",
       "startSec": 26.52,
-      "endSec": 28.0
+      "endSec": 28.0,
+      "zh": "也许是她的性格。"
     },
     {
       "id": "beginner-107-008",
       "text": "According to her family and friends, she is humorous and easy to get along with.",
       "startSec": 28.38,
-      "endSec": 33.22
+      "endSec": 33.22,
+      "zh": "据她的家人和朋友说，她幽默又好相处。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "acef664c077af7ef0a241f3631924aadac8c92cf366b16f7a5f1040f494669e6",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零七课。\n长寿的秘诀 来自广东的洪英被称为中国最长寿的人。\n她一百二十二岁。\n虽然她几乎听不见，声音却洪亮清楚。\n事实上，她依然充满活力。\n她长寿的秘诀是什么？\n也许是她的性格。\n据她的家人和朋友说，她幽默又好相处。",
+  "titleZh": "长寿的秘诀"
 }

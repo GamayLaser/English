@@ -11,37 +11,43 @@
       "id": "beginner-114-001",
       "text": "Lesson 114.",
       "startSec": 1.84,
-      "endSec": 3.74
+      "endSec": 3.74,
+      "zh": "第一百一十四课。"
     },
     {
       "id": "beginner-114-002",
       "text": "No pain, no gain.",
       "startSec": 3.96,
-      "endSec": 6.08
+      "endSec": 6.08,
+      "zh": "一分耕耘，一分收获。"
     },
     {
       "id": "beginner-114-003",
       "text": "What does John do for a living?",
       "startSec": 7.24,
-      "endSec": 9.26
+      "endSec": 9.26,
+      "zh": "约翰靠什么谋生？"
     },
     {
       "id": "beginner-114-004",
       "text": "He's a salesman.",
       "startSec": 9.68,
-      "endSec": 10.88
+      "endSec": 10.88,
+      "zh": "他是推销员。"
     },
     {
       "id": "beginner-114-005",
       "text": "That's a difficult way to make a living.",
       "startSec": 11.36,
-      "endSec": 13.66
+      "endSec": 13.66,
+      "zh": "那可不好干。"
     },
     {
       "id": "beginner-114-006",
       "text": "Well, remember, no pain, no gain.",
       "startSec": 14.0,
-      "endSec": 16.64
+      "endSec": 16.64,
+      "zh": "记住，一分耕耘，一分收获。"
     }
   ],
   "quality": {
@@ -49,5 +55,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "039bc8521eb76e5f961df44e984ecb03e3ef07dd437cc3e559d7e9e4a3038f0d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十四课。\n一分耕耘，一分收获。\n约翰靠什么谋生？\n他是推销员。\n那可不好干。\n记住，一分耕耘，一分收获。",
+  "titleZh": "一分耕耘，一分收获"
 }

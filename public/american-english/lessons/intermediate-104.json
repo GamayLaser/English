@@ -11,127 +11,148 @@
       "id": "intermediate-104-001",
       "text": "Lesson 104.",
       "startSec": 3.98,
-      "endSec": 5.46
+      "endSec": 5.46,
+      "zh": "第一百零四课。"
     },
     {
       "id": "intermediate-104-002",
       "text": "Who Cares Anyway?",
       "startSec": 5.76,
-      "endSec": 7.12
+      "endSec": 7.12,
+      "zh": "反正谁在乎呢？"
     },
     {
       "id": "intermediate-104-003",
       "text": "One student is testing another student's common knowledge.",
       "startSec": 8.58,
-      "endSec": 12.02
+      "endSec": 12.02,
+      "zh": "一个学生在考另一个学生的常识。"
     },
     {
       "id": "intermediate-104-004",
       "text": "What's the tallest building in the world?",
       "startSec": 13.3,
-      "endSec": 15.68
+      "endSec": 15.68,
+      "zh": "世界上最高的建筑是什么？"
     },
     {
       "id": "intermediate-104-005",
       "text": "The Shanghai World Financial Center, of course.",
       "startSec": 16.1,
-      "endSec": 19.16
+      "endSec": 19.16,
+      "zh": "当然是上海环球金融中心。"
     },
     {
       "id": "intermediate-104-006",
       "text": "What's the longest river in the world?",
       "startSec": 19.6,
-      "endSec": 21.62
+      "endSec": 21.62,
+      "zh": "世界上最长的河流是哪条？"
     },
     {
       "id": "intermediate-104-007",
       "text": "In fact, there are two, the Nile and the Amazon.",
       "startSec": 21.84,
-      "endSec": 24.68
+      "endSec": 24.68,
+      "zh": "其实有两条：尼罗河和亚马逊河。"
     },
     {
       "id": "intermediate-104-008",
       "text": "How do you know?",
       "startSec": 25.46,
-      "endSec": 26.28
+      "endSec": 26.28,
+      "zh": "你怎么知道？"
     },
     {
       "id": "intermediate-104-009",
       "text": "Did someone have them measured?",
       "startSec": 26.5,
-      "endSec": 28.12
+      "endSec": 28.12,
+      "zh": "有人量过吗？"
     },
     {
       "id": "intermediate-104-010",
       "text": "Well, yes and no.",
       "startSec": 28.26,
-      "endSec": 29.6
+      "endSec": 29.6,
+      "zh": "嗯，可以说是，也可以说不是。"
     },
     {
       "id": "intermediate-104-011",
       "text": "They measured the rivers, but it's hard to tell where they begin.",
       "startSec": 29.62,
-      "endSec": 33.1
+      "endSec": 33.1,
+      "zh": "他们量过河，可很难说河从哪里开始。"
     },
     {
       "id": "intermediate-104-012",
       "text": "Oh, I see.",
       "startSec": 33.82,
-      "endSec": 34.8
+      "endSec": 34.8,
+      "zh": "哦，我明白了。"
     },
     {
       "id": "intermediate-104-013",
       "text": "Tell me then, who's the tallest basketball player?",
       "startSec": 35.28,
-      "endSec": 38.56
+      "endSec": 38.56,
+      "zh": "那你说，最高的篮球运动员是谁？"
     },
     {
       "id": "intermediate-104-014",
       "text": "I don't know.",
       "startSec": 38.74,
-      "endSec": 39.48
+      "endSec": 39.48,
+      "zh": "不知道。"
     },
     {
       "id": "intermediate-104-015",
       "text": "Ha!",
       "startSec": 40.28,
-      "endSec": 40.62
+      "endSec": 40.62,
+      "zh": "哈！"
     },
     {
       "id": "intermediate-104-016",
       "text": "It's Michael Jordan.",
       "startSec": 40.9,
-      "endSec": 41.98
+      "endSec": 41.98,
+      "zh": "是迈克尔·乔丹。"
     },
     {
       "id": "intermediate-104-017",
       "text": "He's the greatest.",
       "startSec": 42.1,
-      "endSec": 43.12
+      "endSec": 43.12,
+      "zh": "他最伟大。"
     },
     {
       "id": "intermediate-104-018",
       "text": "He may be the greatest, but he certainly isn't the tallest.",
       "startSec": 43.36,
-      "endSec": 47.04
+      "endSec": 47.04,
+      "zh": "他也许最伟大，但肯定不是最高的。"
     },
     {
       "id": "intermediate-104-019",
       "text": "Okay.",
       "startSec": 47.72,
-      "endSec": 48.32
+      "endSec": 48.32,
+      "zh": "好吧。"
     },
     {
       "id": "intermediate-104-020",
       "text": "Who cares anyway?",
       "startSec": 48.58,
-      "endSec": 49.72
+      "endSec": 49.72,
+      "zh": "反正谁在乎呢？"
     },
     {
       "id": "intermediate-104-021",
       "text": "Then stop asking me all these stupid questions!",
       "startSec": 49.76,
-      "endSec": 52.5
+      "endSec": 52.5,
+      "zh": "那就别再问我这些傻问题了！"
     }
   ],
   "quality": {
@@ -139,5 +160,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "58b97328b4d60c9b95af5f136b7d726e5cf3841904160cbdf26543bcae189c6c",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零四课。\n反正谁在乎呢？\n一个学生在考另一个学生的常识。\n世界上最高的建筑是什么？\n当然是上海环球金融中心。\n世界上最长的河流是哪条？\n其实有两条：尼罗河和亚马逊河。\n你怎么知道？\n有人量过吗？\n嗯，可以说是，也可以说不是。\n他们量过河，可很难说河从哪里开始。\n哦，我明白了。\n那你说，最高的篮球运动员是谁？\n不知道。\n哈！\n是迈克尔·乔丹。\n他最伟大。\n他也许最伟大，但肯定不是最高的。\n好吧。\n反正谁在乎呢？\n那就别再问我这些傻问题了！",
+  "titleZh": "反正谁在乎呢?"
 }

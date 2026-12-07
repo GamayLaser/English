@@ -11,85 +11,99 @@
       "id": "intermediate-121-001",
       "text": "Lesson 121.",
       "startSec": 3.88,
-      "endSec": 5.82
+      "endSec": 5.82,
+      "zh": "第一百二十一课。"
     },
     {
       "id": "intermediate-121-002",
       "text": "Kick the Habit.",
       "startSec": 6.18,
-      "endSec": 7.26
+      "endSec": 7.26,
+      "zh": "戒除习惯。"
     },
     {
       "id": "intermediate-121-003",
       "text": "There are millions of people all over the world who smoke.",
       "startSec": 8.82,
-      "endSec": 12.1
+      "endSec": 12.1,
+      "zh": "全世界有千百万人在吸烟。"
     },
     {
       "id": "intermediate-121-004",
       "text": "Most of these smokers have tried to quit smoking at least once in their lives, but in vain.",
       "startSec": 12.52,
-      "endSec": 17.84
+      "endSec": 17.84,
+      "zh": "这些烟民大多至少尝试戒过一次烟，却都白费力气。"
     },
     {
       "id": "intermediate-121-005",
       "text": "Make no mistake, smoking is addictive.",
       "startSec": 18.42,
-      "endSec": 21.1
+      "endSec": 21.1,
+      "zh": "别搞错了，吸烟是会上瘾的。"
     },
     {
       "id": "intermediate-121-006",
       "text": "And once you are addicted, it's very difficult to stop smoking.",
       "startSec": 21.62,
-      "endSec": 25.48
+      "endSec": 25.48,
+      "zh": "一旦上瘾，就很难戒掉。"
     },
     {
       "id": "intermediate-121-007",
       "text": "Many people have tried many different ways to kick the habit.",
       "startSec": 26.06,
-      "endSec": 29.38
+      "endSec": 29.38,
+      "zh": "许多人试过各种不同的办法来改掉这个习惯。"
     },
     {
       "id": "intermediate-121-008",
       "text": "None of them is easy.",
       "startSec": 29.66,
-      "endSec": 30.86
+      "endSec": 30.86,
+      "zh": "没有一种容易。"
     },
     {
       "id": "intermediate-121-009",
       "text": "Take a tip from me.",
       "startSec": 31.44,
-      "endSec": 32.48
+      "endSec": 32.48,
+      "zh": "听听我的经验吧。"
     },
     {
       "id": "intermediate-121-010",
       "text": "I smoked for 25 years.",
       "startSec": 33.06,
-      "endSec": 34.94
+      "endSec": 34.94,
+      "zh": "我抽了二十五年烟。"
     },
     {
       "id": "intermediate-121-011",
       "text": "Then one day I decided to quit cold turkey after trying everything else.",
       "startSec": 35.16,
-      "endSec": 39.82
+      "endSec": 39.82,
+      "zh": "后来有一天，别的办法都试过之后，我决定一下子彻底戒掉。"
     },
     {
       "id": "intermediate-121-012",
       "text": "It worked!",
       "startSec": 40.16,
-      "endSec": 40.8
+      "endSec": 40.8,
+      "zh": "居然成了！"
     },
     {
       "id": "intermediate-121-013",
       "text": "That was two years ago and I haven't smoked a single cigarette since then.",
       "startSec": 41.22,
-      "endSec": 45.4
+      "endSec": 45.4,
+      "zh": "那是两年前的事，从那以后我一根烟都没抽过。"
     },
     {
       "id": "intermediate-121-014",
       "text": "Good luck!",
       "startSec": 46.06,
-      "endSec": 46.76
+      "endSec": 46.76,
+      "zh": "祝你好运！"
     }
   ],
   "quality": {
@@ -97,5 +111,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "a9816c7891ddbe5103d3b301c29dec004e2874db84c61719e7147953d17d06de",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十一课。\n戒除习惯。\n全世界有千百万人在吸烟。\n这些烟民大多至少尝试戒过一次烟，却都白费力气。\n别搞错了，吸烟是会上瘾的。\n一旦上瘾，就很难戒掉。\n许多人试过各种不同的办法来改掉这个习惯。\n没有一种容易。\n听听我的经验吧。\n我抽了二十五年烟。\n后来有一天，别的办法都试过之后，我决定一下子彻底戒掉。\n居然成了！\n那是两年前的事，从那以后我一根烟都没抽过。\n祝你好运！",
+  "titleZh": "戒除习惯"
 }

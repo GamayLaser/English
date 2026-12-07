@@ -11,103 +11,120 @@
       "id": "intermediate-133-001",
       "text": "Lesson 133.",
       "startSec": 3.32,
-      "endSec": 5.48
+      "endSec": 5.48,
+      "zh": "第一百三十三课。"
     },
     {
       "id": "intermediate-133-002",
       "text": "Smile, everybody!",
       "startSec": 5.98,
-      "endSec": 7.24
+      "endSec": 7.24,
+      "zh": "大家一起来微笑！"
     },
     {
       "id": "intermediate-133-003",
       "text": "When you're smiling, the whole world smiles with you.",
       "startSec": 8.46,
-      "endSec": 11.4
+      "endSec": 11.4,
+      "zh": "你微笑时，全世界都跟着你微笑。"
     },
     {
       "id": "intermediate-133-004",
       "text": "These are the words taken from an old song.",
       "startSec": 12.1,
-      "endSec": 14.5
+      "endSec": 14.5,
+      "zh": "这是一首老歌里的歌词。"
     },
     {
       "id": "intermediate-133-005",
       "text": "These words must have given Tomoji Kondo a bright idea.",
       "startSec": 15.02,
-      "endSec": 18.82
+      "endSec": 18.82,
+      "zh": "这句话一定给了近藤友二一个绝妙的主意。"
     },
     {
       "id": "intermediate-133-006",
       "text": "He started smiling classes.",
       "startSec": 19.36,
-      "endSec": 21.04
+      "endSec": 21.04,
+      "zh": "他开办了微笑课。"
     },
     {
       "id": "intermediate-133-007",
       "text": "Now, they're all over Japan.",
       "startSec": 21.44,
-      "endSec": 23.64
+      "endSec": 23.64,
+      "zh": "如今，这类课程遍布日本。"
     },
     {
       "id": "intermediate-133-008",
       "text": "People from all walks of life, aged 20 to 83, attend these classes.",
       "startSec": 24.42,
-      "endSec": 29.48
+      "endSec": 29.48,
+      "zh": "各行各业、二十岁到八十三岁的人都来上这种课。"
     },
     {
       "id": "intermediate-133-009",
       "text": "As you enter the class, you must shout out, Conbalois!",
       "startSec": 29.48,
-      "endSec": 34.64
+      "endSec": 34.64,
+      "zh": "一进教室，你得大声喊出“Conbalois”（晚上好）！"
     },
     {
       "id": "intermediate-133-010",
       "text": "Good evening, as loudly and cheerfully as possible.",
       "startSec": 35.3,
-      "endSec": 38.68
+      "endSec": 38.68,
+      "zh": "要尽量大声、尽量欢快地说“晚上好”。"
     },
     {
       "id": "intermediate-133-011",
       "text": "Then, you're supposed to make direct eye contact and smile as you shake hands with your classmates.",
       "startSec": 39.5,
-      "endSec": 45.02
+      "endSec": 45.02,
+      "zh": "然后，你要跟同学握手，同时直视对方并微笑。"
     },
     {
       "id": "intermediate-133-012",
       "text": "No bowing is necessary.",
       "startSec": 45.42,
-      "endSec": 46.92
+      "endSec": 46.92,
+      "zh": "不用鞠躬。"
     },
     {
       "id": "intermediate-133-013",
       "text": "Laughing is not allowed either.",
       "startSec": 47.44,
-      "endSec": 49.06
+      "endSec": 49.06,
+      "zh": "也不许大笑。"
     },
     {
       "id": "intermediate-133-014",
       "text": "According to Kondo,",
       "startSec": 49.68,
-      "endSec": 50.74
+      "endSec": 50.74,
+      "zh": "据近藤说，"
     },
     {
       "id": "intermediate-133-015",
       "text": "smiling immediately makes you feel better.",
       "startSec": 51.32,
-      "endSec": 53.7
+      "endSec": 53.7,
+      "zh": "微笑能立刻让人心情变好。"
     },
     {
       "id": "intermediate-133-016",
       "text": "Sound like a good idea?",
       "startSec": 54.2,
-      "endSec": 55.44
+      "endSec": 55.44,
+      "zh": "听起来是个好主意吧？"
     },
     {
       "id": "intermediate-133-017",
       "text": "Why not give it a try?",
       "startSec": 55.94,
-      "endSec": 57.14
+      "endSec": 57.14,
+      "zh": "何不试一试？"
     }
   ],
   "quality": {
@@ -115,5 +132,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "896a49d398db70e1e755d8578e55d79c511f2feb17ea86f6635c2a8852963cd7",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十三课。\n大家一起来微笑！\n你微笑时，全世界都跟着你微笑。\n这是一首老歌里的歌词。\n这句话一定给了近藤友二一个绝妙的主意。\n他开办了微笑课。\n如今，这类课程遍布日本。\n各行各业、二十岁到八十三岁的人都来上这种课。\n一进教室，你得大声喊出“Conbalois”（晚上好）！\n要尽量大声、尽量欢快地说“晚上好”。\n然后，你要跟同学握手，同时直视对方并微笑。\n不用鞠躬。\n也不许大笑。\n据近藤说，\n微笑能立刻让人心情变好。\n听起来是个好主意吧？\n何不试一试？",
+  "titleZh": "大家一起来微笑!"
 }

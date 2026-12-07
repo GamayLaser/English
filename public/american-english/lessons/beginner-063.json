@@ -11,49 +11,57 @@
       "id": "beginner-063-001",
       "text": "Lesson 63, Saving a Drowning Boy Ray was walking on the beach one summer day when he heard a little boy shout, Help!",
       "startSec": 1.12,
-      "endSec": 11.68
+      "endSec": 11.68,
+      "zh": "第六十三课，救难记 一个夏日，雷正在海滩上散步，忽然听到一个小男孩喊：救命！"
     },
     {
       "id": "beginner-063-002",
       "text": "Help!",
       "startSec": 11.88,
-      "endSec": 12.44
+      "endSec": 12.44,
+      "zh": "救命！"
     },
     {
       "id": "beginner-063-003",
       "text": "The boy was drowning.",
       "startSec": 13.22,
-      "endSec": 14.52
+      "endSec": 14.52,
+      "zh": "那男孩快淹死了。"
     },
     {
       "id": "beginner-063-004",
       "text": "Without thinking, Ray dove into the water.",
       "startSec": 15.28,
-      "endSec": 18.14
+      "endSec": 18.14,
+      "zh": "雷想都没想就跳进水里。"
     },
     {
       "id": "beginner-063-005",
       "text": "Soon he was swimming back to shore with the boy.",
       "startSec": 18.98,
-      "endSec": 21.98
+      "endSec": 21.98,
+      "zh": "很快，他带着男孩游回了岸边。"
     },
     {
       "id": "beginner-063-006",
       "text": "Crowds of people were watching eagerly.",
       "startSec": 22.74,
-      "endSec": 25.34
+      "endSec": 25.34,
+      "zh": "一大群人焦急地看着。"
     },
     {
       "id": "beginner-063-007",
       "text": "After a while the boy was breathing again.",
       "startSec": 26.28,
-      "endSec": 28.56
+      "endSec": 28.56,
+      "zh": "过了一会儿，男孩又能呼吸了。"
     },
     {
       "id": "beginner-063-008",
       "text": "Then, the boy sat up and said to Ray, you are my hero.",
       "startSec": 29.36,
-      "endSec": 34.18
+      "endSec": 34.18,
+      "zh": "然后，男孩坐起来对雷说：你是我的英雄。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "b5efb11cd4dbb55887f2f441690bb4030d610b0bc49d71a23ebfaa9198b05518",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十三课，救难记 一个夏日，雷正在海滩上散步，忽然听到一个小男孩喊：救命！\n救命！\n那男孩快淹死了。\n雷想都没想就跳进水里。\n很快，他带着男孩游回了岸边。\n一大群人焦急地看着。\n过了一会儿，男孩又能呼吸了。\n然后，男孩坐起来对雷说：你是我的英雄。",
+  "titleZh": "救难记"
 }

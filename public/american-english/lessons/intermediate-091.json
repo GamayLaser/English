@@ -11,79 +11,92 @@
       "id": "intermediate-091-001",
       "text": "Lesson 91.",
       "startSec": 3.56,
-      "endSec": 4.86
+      "endSec": 4.86,
+      "zh": "第九十一课。"
     },
     {
       "id": "intermediate-091-002",
       "text": "Kayaking.",
       "startSec": 5.38,
-      "endSec": 6.34
+      "endSec": 6.34,
+      "zh": "划独木舟。"
     },
     {
       "id": "intermediate-091-003",
       "text": "If you are a little adventurous like watersports and enjoy being around nature, then kayaking is definitely for you.",
       "startSec": 7.72,
-      "endSec": 15.64
+      "endSec": 15.64,
+      "zh": "如果你有点爱冒险，喜欢水上运动，又喜欢亲近大自然，那独木舟肯定适合你。"
     },
     {
       "id": "intermediate-091-004",
       "text": "Floating, drifting, and speeding down rivers is all part of kayaking.",
       "startSec": 16.18,
-      "endSec": 20.96
+      "endSec": 20.96,
+      "zh": "漂浮、顺流而下、在河上疾行，都是划独木舟的乐趣。"
     },
     {
       "id": "intermediate-091-005",
       "text": "What better way is there to spend a boiling hot summer day?",
       "startSec": 21.3,
-      "endSec": 24.98
+      "endSec": 24.98,
+      "zh": "还有什么更好的方式度过酷热的夏日？"
     },
     {
       "id": "intermediate-091-006",
       "text": "And if you think it is dangerous, you're dead wrong.",
       "startSec": 25.38,
-      "endSec": 28.48
+      "endSec": 28.48,
+      "zh": "如果你觉得这很危险，那你就大错特错了。"
     },
     {
       "id": "intermediate-091-007",
       "text": "It's so safe, you don't even need to know how to swim.",
       "startSec": 28.78,
-      "endSec": 32.3
+      "endSec": 32.3,
+      "zh": "它非常安全，你甚至不需要会游泳。"
     },
     {
       "id": "intermediate-091-008",
       "text": "Everyone wears a lifejacket while kayaking.",
       "startSec": 32.98,
-      "endSec": 35.72
+      "endSec": 35.72,
+      "zh": "划独木舟时每个人都要穿救生衣。"
     },
     {
       "id": "intermediate-091-009",
       "text": "So you see it's not a sport for the brave only.",
       "startSec": 36.12,
-      "endSec": 39.54
+      "endSec": 39.54,
+      "zh": "所以你看，这可不是只有勇士才玩得起的运动。"
     },
     {
       "id": "intermediate-091-010",
       "text": "Kayaking may look difficult, but it's really very easy.",
       "startSec": 40.24,
-      "endSec": 43.86
+      "endSec": 43.86,
+      "zh": "划独木舟看起来很难，其实很容易。"
     },
     {
       "id": "intermediate-091-011",
       "text": "Sea kayaking can be learned in five minutes.",
       "startSec": 44.4,
-      "endSec": 47.26
+      "endSec": 47.26,
+      "zh": "海上划艇五分钟就能学会。"
     },
     {
       "id": "intermediate-091-012",
       "text": "However, it takes about two days to learn river kayaking.",
       "startSec": 47.64,
-      "endSec": 51.64
+      "endSec": 51.64,
+      "zh": "不过，河上划艇大约要学两天。"
     },
     {
       "id": "intermediate-091-013",
       "text": "And for an estimated 1,500 US dollars, you'll be able to own all the proper equipment, including the kayak, is not cheap, but good things seldom are.",
       "startSec": 52.18,
-      "endSec": 63.88
+      "endSec": 63.88,
+      "zh": "花大约一千五百美元，你就能置齐全部装备，包括独木舟。它不便宜，可好东西通常都不便宜。"
     }
   ],
   "quality": {
@@ -91,5 +104,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "d953a11d5a23d94e410b7d0fc2c58b4eaf8091d9b23d098e683fed5e7d8f9722",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十一课。\n划独木舟。\n如果你有点爱冒险，喜欢水上运动，又喜欢亲近大自然，那独木舟肯定适合你。\n漂浮、顺流而下、在河上疾行，都是划独木舟的乐趣。\n还有什么更好的方式度过酷热的夏日？\n如果你觉得这很危险，那你就大错特错了。\n它非常安全，你甚至不需要会游泳。\n划独木舟时每个人都要穿救生衣。\n所以你看，这可不是只有勇士才玩得起的运动。\n划独木舟看起来很难，其实很容易。\n海上划艇五分钟就能学会。\n不过，河上划艇大约要学两天。\n花大约一千五百美元，你就能置齐全部装备，包括独木舟。它不便宜，可好东西通常都不便宜。",
+  "titleZh": "划独木舟"
 }

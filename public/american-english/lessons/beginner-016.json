@@ -11,67 +11,78 @@
       "id": "beginner-016-001",
       "text": "Lesson 16.",
       "startSec": 1.18,
-      "endSec": 2.42
+      "endSec": 2.42,
+      "zh": "第十六课。"
     },
     {
       "id": "beginner-016-002",
       "text": "Where are my keys?",
       "startSec": 2.84,
-      "endSec": 4.26
+      "endSec": 4.26,
+      "zh": "我的钥匙在哪里？"
     },
     {
       "id": "beginner-016-003",
       "text": "Where are my keys?",
       "startSec": 5.46,
-      "endSec": 7.34
+      "endSec": 7.34,
+      "zh": "我的钥匙在哪里？"
     },
     {
       "id": "beginner-016-004",
       "text": "I don't know.",
       "startSec": 7.76,
-      "endSec": 8.62
+      "endSec": 8.62,
+      "zh": "我不知道。"
     },
     {
       "id": "beginner-016-005",
       "text": "Are they on the dresser?",
       "startSec": 9.08,
-      "endSec": 10.48
+      "endSec": 10.48,
+      "zh": "在梳妆台上吗？"
     },
     {
       "id": "beginner-016-006",
       "text": "No, they aren't.",
       "startSec": 11.04,
-      "endSec": 12.78
+      "endSec": 12.78,
+      "zh": "没有。"
     },
     {
       "id": "beginner-016-007",
       "text": "Are they under the bed?",
       "startSec": 13.26,
-      "endSec": 14.66
+      "endSec": 14.66,
+      "zh": "在床底下吗？"
     },
     {
       "id": "beginner-016-008",
       "text": "No.",
       "startSec": 15.56,
-      "endSec": 16.04
+      "endSec": 16.04,
+      "zh": "不在。"
     },
     {
       "id": "beginner-016-009",
       "text": "Oh, here they are.",
       "startSec": 16.43,
-      "endSec": 18.61
+      "endSec": 18.61,
+      "zh": "哦，在这儿。"
     },
     {
       "id": "beginner-016-010",
       "text": "Where?",
       "startSec": 18.82,
-      "endSec": 19.5
+      "endSec": 19.5,
+      "zh": "哪儿？"
     },
     {
       "id": "beginner-016-011",
       "text": "In my pocket.",
       "startSec": 19.78,
-      "endSec": 20.86
+      "endSec": 20.86,
+      "zh": "在我口袋里。"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "c68ac9d0debff8ceccf00ab65dc47178a58fd6590d58a92b304597550291872d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十六课。\n我的钥匙在哪里？\n我的钥匙在哪里？\n我不知道。\n在梳妆台上吗？\n没有。\n在床底下吗？\n不在。\n哦，在这儿。\n哪儿？\n在我口袋里。",
+  "titleZh": "我的钥匙在哪里？"
 }

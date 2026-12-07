@@ -11,61 +11,71 @@
       "id": "beginner-051-001",
       "text": "Lesson 51 My Girlfriend",
       "startSec": 1.34,
-      "endSec": 3.92
+      "endSec": 3.92,
+      "zh": "第五十一课 我的女友"
     },
     {
       "id": "beginner-051-002",
       "text": "My girlfriend always complains.",
       "startSec": 4.82,
-      "endSec": 7.36
+      "endSec": 7.36,
+      "zh": "我女朋友总是抱怨。"
     },
     {
       "id": "beginner-051-003",
       "text": "According to her, I should be more ambitious.",
       "startSec": 7.86,
-      "endSec": 10.88
+      "endSec": 10.88,
+      "zh": "她说我应该更有抱负。"
     },
     {
       "id": "beginner-051-004",
       "text": "I should work harder and earn more money.",
       "startSec": 11.52,
-      "endSec": 14.12
+      "endSec": 14.12,
+      "zh": "我应该更努力工作，多挣点钱。"
     },
     {
       "id": "beginner-051-005",
       "text": "She also thinks I should live in a bigger and nicer apartment.",
       "startSec": 14.6,
-      "endSec": 18.22
+      "endSec": 18.22,
+      "zh": "她还觉得我应该住更大更好的房子。"
     },
     {
       "id": "beginner-051-006",
       "text": "In a way, she's right.",
       "startSec": 19.06,
-      "endSec": 20.86
+      "endSec": 20.86,
+      "zh": "从某种意义上说，她是对的。"
     },
     {
       "id": "beginner-051-007",
       "text": "However, she should be more considerate and less critical.",
       "startSec": 21.54,
-      "endSec": 25.44
+      "endSec": 25.44,
+      "zh": "不过，她也应该多体谅人，少挑毛病。"
     },
     {
       "id": "beginner-051-008",
       "text": "After all, I am trying my best.",
       "startSec": 26.1,
-      "endSec": 28.62
+      "endSec": 28.62,
+      "zh": "毕竟我已经尽力了。"
     },
     {
       "id": "beginner-051-009",
       "text": "Besides,",
       "startSec": 28.62,
-      "endSec": 29.92
+      "endSec": 29.92,
+      "zh": "再说，"
     },
     {
       "id": "beginner-051-010",
       "text": "money isn't everything.",
       "startSec": 30.3,
-      "endSec": 31.58
+      "endSec": 31.58,
+      "zh": "钱并不是一切。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "d894ed68412f40cda84ef439e64f88bf60007f47a3c6d1d8eacffa44b035688c",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十一课 我的女友\n我女朋友总是抱怨。\n她说我应该更有抱负。\n我应该更努力工作，多挣点钱。\n她还觉得我应该住更大更好的房子。\n从某种意义上说，她是对的。\n不过，她也应该多体谅人，少挑毛病。\n毕竟我已经尽力了。\n再说，\n钱并不是一切。",
+  "titleZh": "我的女友"
 }

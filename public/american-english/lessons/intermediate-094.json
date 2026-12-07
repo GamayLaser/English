@@ -11,109 +11,127 @@
       "id": "intermediate-094-001",
       "text": "Lesson 94.",
       "startSec": 3.92,
-      "endSec": 5.2
+      "endSec": 5.2,
+      "zh": "第九十四课。"
     },
     {
       "id": "intermediate-094-002",
       "text": "As poor as a church mouse.",
       "startSec": 5.92,
-      "endSec": 7.86
+      "endSec": 7.86,
+      "zh": "一贫如洗。"
     },
     {
       "id": "intermediate-094-003",
       "text": "Anna and Eric are talking about the previous lesson.",
       "startSec": 9.08,
-      "endSec": 12.54
+      "endSec": 12.54,
+      "zh": "安娜和埃里克在聊上一课的事。"
     },
     {
       "id": "intermediate-094-004",
       "text": "Whoa!",
       "startSec": 13.42,
-      "endSec": 14.14
+      "endSec": 14.14,
+      "zh": "哇！"
     },
     {
       "id": "intermediate-094-005",
       "text": "Those store clerks really got lucky.",
       "startSec": 14.56,
-      "endSec": 16.68
+      "endSec": 16.68,
+      "zh": "那些店员真是走了运。"
     },
     {
       "id": "intermediate-094-006",
       "text": "You can say that again.",
       "startSec": 16.84,
-      "endSec": 18.26
+      "endSec": 18.26,
+      "zh": "可不是嘛。"
     },
     {
       "id": "intermediate-094-007",
       "text": "Some people are born lucky.",
       "startSec": 18.6,
-      "endSec": 20.38
+      "endSec": 20.38,
+      "zh": "有些人天生运气好。"
     },
     {
       "id": "intermediate-094-008",
       "text": "There must be thousands of old men just like that doctor, I bet.",
       "startSec": 20.78,
-      "endSec": 24.54
+      "endSec": 24.54,
+      "zh": "我敢说，像那位医生一样的老人肯定有好几千。"
     },
     {
       "id": "intermediate-094-009",
       "text": "That's probably true.",
       "startSec": 24.68,
-      "endSec": 26.02
+      "endSec": 26.02,
+      "zh": "大概是真的。"
     },
     {
       "id": "intermediate-094-010",
       "text": "And they must be wanting to draw up a will to give their money away, too.",
       "startSec": 26.28,
-      "endSec": 30.2
+      "endSec": 30.2,
+      "zh": "他们大概也正想立遗嘱，把钱送出去。"
     },
     {
       "id": "intermediate-094-011",
       "text": "So the next time you meet a lonely old man, you'd better treat him right.",
       "startSec": 30.72,
-      "endSec": 34.76
+      "endSec": 34.76,
+      "zh": "所以下次你遇到孤独的老人，最好善待他。"
     },
     {
       "id": "intermediate-094-012",
       "text": "Come on!",
       "startSec": 35.04,
-      "endSec": 35.82
+      "endSec": 35.82,
+      "zh": "得了吧！"
     },
     {
       "id": "intermediate-094-013",
       "text": "What kind of person do you think I am?",
       "startSec": 36.1,
-      "endSec": 38.22
+      "endSec": 38.22,
+      "zh": "你把我当成什么人了？"
     },
     {
       "id": "intermediate-094-014",
       "text": "Don't get so mad.",
       "startSec": 38.3,
-      "endSec": 39.58
+      "endSec": 39.58,
+      "zh": "别这么生气。"
     },
     {
       "id": "intermediate-094-015",
       "text": "I'm just kidding.",
       "startSec": 39.74,
-      "endSec": 40.86
+      "endSec": 40.86,
+      "zh": "我开玩笑的。"
     },
     {
       "id": "intermediate-094-016",
       "text": "Besides you might not be so lucky and come across my old uncle Jake.",
       "startSec": 41.12,
-      "endSec": 46.04
+      "endSec": 46.04,
+      "zh": "再说，你也不一定那么走运，说不定碰上我叔叔杰克。"
     },
     {
       "id": "intermediate-094-017",
       "text": "What do you mean?",
       "startSec": 46.36,
-      "endSec": 47.1
+      "endSec": 47.1,
+      "zh": "什么意思？"
     },
     {
       "id": "intermediate-094-018",
       "text": "He's as poor as a church mouse.",
       "startSec": 47.36,
-      "endSec": 49.34
+      "endSec": 49.34,
+      "zh": "他穷得叮当响。"
     }
   ],
   "quality": {
@@ -121,5 +139,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "d930988ab43375656ac65960e64d2f01683a7b68a8fb297dcf6e92b81f9b058c",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十四课。\n一贫如洗。\n安娜和埃里克在聊上一课的事。\n哇！\n那些店员真是走了运。\n可不是嘛。\n有些人天生运气好。\n我敢说，像那位医生一样的老人肯定有好几千。\n大概是真的。\n他们大概也正想立遗嘱，把钱送出去。\n所以下次你遇到孤独的老人，最好善待他。\n得了吧！\n你把我当成什么人了？\n别这么生气。\n我开玩笑的。\n再说，你也不一定那么走运，说不定碰上我叔叔杰克。\n什么意思？\n他穷得叮当响。",
+  "titleZh": "一贫如洗"
 }

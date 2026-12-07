@@ -11,37 +11,43 @@
       "id": "beginner-102-001",
       "text": "Lesson 102.",
       "startSec": 0.81,
-      "endSec": 2.91
+      "endSec": 2.91,
+      "zh": "第一百零二课。"
     },
     {
       "id": "beginner-102-002",
       "text": "The same first name.",
       "startSec": 3.42,
-      "endSec": 4.98
+      "endSec": 4.98,
+      "zh": "同名。"
     },
     {
       "id": "beginner-102-003",
       "text": "How come you have the same first name as your father?",
       "startSec": 5.92,
-      "endSec": 9.08
+      "endSec": 9.08,
+      "zh": "你怎么会跟你父亲同名？"
     },
     {
       "id": "beginner-102-004",
       "text": "I was named after him.",
       "startSec": 9.6,
-      "endSec": 10.98
+      "endSec": 10.98,
+      "zh": "我是照他的名字取的名。"
     },
     {
       "id": "beginner-102-005",
       "text": "What about your sister?",
       "startSec": 11.32,
-      "endSec": 12.6
+      "endSec": 12.6,
+      "zh": "你妹妹呢？"
     },
     {
       "id": "beginner-102-006",
       "text": "She was named after my grandmother.",
       "startSec": 13.0,
-      "endSec": 15.2
+      "endSec": 15.2,
+      "zh": "她是照我祖母的名字取的名。"
     }
   ],
   "quality": {
@@ -49,5 +55,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "75ee743cc28baf85ba0072c03c9c6d9dab672ca251a04a22ed35801896b42fa6",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零二课。\n同名。\n你怎么会跟你父亲同名？\n我是照他的名字取的名。\n你妹妹呢？\n她是照我祖母的名字取的名。",
+  "titleZh": "同名"
 }

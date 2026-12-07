@@ -11,109 +11,127 @@
       "id": "intermediate-110-001",
       "text": "Lesson 110.",
       "startSec": 4.12,
-      "endSec": 5.68
+      "endSec": 5.68,
+      "zh": "第一百一十课。"
     },
     {
       "id": "intermediate-110-002",
       "text": "Killing is no solution.",
       "startSec": 6.16,
-      "endSec": 8.02
+      "endSec": 8.02,
+      "zh": "屠杀并非解决之道。"
     },
     {
       "id": "intermediate-110-003",
       "text": "Two Australians, Mac and Jill, are camping on Kangaroo Island.",
       "startSec": 9.4,
-      "endSec": 14.24
+      "endSec": 14.24,
+      "zh": "两个澳大利亚人麦克和吉尔在袋鼠岛露营。"
     },
     {
       "id": "intermediate-110-004",
       "text": "Look, there's a koala hugging a tree.",
       "startSec": 15.02,
-      "endSec": 17.68
+      "endSec": 17.68,
+      "zh": "看，有只考拉抱着树。"
     },
     {
       "id": "intermediate-110-005",
       "text": "They're really so cute.",
       "startSec": 18.1,
-      "endSec": 19.74
+      "endSec": 19.74,
+      "zh": "它们真可爱。"
     },
     {
       "id": "intermediate-110-006",
       "text": "Jill, why are you crying?",
       "startSec": 20.28,
-      "endSec": 22.22
+      "endSec": 22.22,
+      "zh": "吉尔，你哭什么？"
     },
     {
       "id": "intermediate-110-007",
       "text": "The government's planning on killing them because they may starve to death soon.",
       "startSec": 22.36,
-      "endSec": 27.84
+      "endSec": 27.84,
+      "zh": "政府打算杀掉它们，因为它们可能很快会饿死。"
     },
     {
       "id": "intermediate-110-008",
       "text": "What a stupid idea.",
       "startSec": 28.6,
-      "endSec": 30.16
+      "endSec": 30.16,
+      "zh": "多蠢的主意。"
     },
     {
       "id": "intermediate-110-009",
       "text": "They should try saving them instead.",
       "startSec": 30.64,
-      "endSec": 32.47
+      "endSec": 32.47,
+      "zh": "他们应该想办法救它们才对。"
     },
     {
       "id": "intermediate-110-010",
       "text": "I agree.",
       "startSec": 32.47,
-      "endSec": 33.98
+      "endSec": 33.98,
+      "zh": "我同意。"
     },
     {
       "id": "intermediate-110-011",
       "text": "Let's start a campaign to save them.",
       "startSec": 34.34,
-      "endSec": 36.58
+      "endSec": 36.58,
+      "zh": "咱们发起一场拯救它们的运动吧。"
     },
     {
       "id": "intermediate-110-012",
       "text": "If we can find 5000 people to each take one home, the problem will be solved.",
       "startSec": 36.9,
-      "endSec": 42.64
+      "endSec": 42.64,
+      "zh": "只要能找到五千人各领一只回家，问题就解决了。"
     },
     {
       "id": "intermediate-110-013",
       "text": "That's a good idea.",
       "startSec": 43.1,
-      "endSec": 44.32
+      "endSec": 44.32,
+      "zh": "好主意。"
     },
     {
       "id": "intermediate-110-014",
       "text": "You know, there are about 18 million people in Australia.",
       "startSec": 44.64,
-      "endSec": 48.06
+      "endSec": 48.06,
+      "zh": "你知道，澳大利亚大约有一千八百万人。"
     },
     {
       "id": "intermediate-110-015",
       "text": "5000 is only 0.027% of the population.",
       "startSec": 48.58,
-      "endSec": 53.96
+      "endSec": 53.96,
+      "zh": "五千人只占总人口的百分之零点零二七。"
     },
     {
       "id": "intermediate-110-016",
       "text": "Let's do it then.",
       "startSec": 54.18,
-      "endSec": 55.44
+      "endSec": 55.44,
+      "zh": "那就干吧。"
     },
     {
       "id": "intermediate-110-017",
       "text": "Killing as a solution to a problem is just not right.",
       "startSec": 56.08,
-      "endSec": 59.46
+      "endSec": 59.46,
+      "zh": "用屠杀来解决问题就是不对。"
     },
     {
       "id": "intermediate-110-018",
       "text": "You can say that again.",
       "startSec": 59.66,
-      "endSec": 61.1
+      "endSec": 61.1,
+      "zh": "说得太对了。"
     }
   ],
   "quality": {
@@ -121,5 +139,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "1c87cefc882b3247a56c94d81c012df7aafb0fdc6c785ba7367bafa8548eced4",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十课。\n屠杀并非解决之道。\n两个澳大利亚人麦克和吉尔在袋鼠岛露营。\n看，有只考拉抱着树。\n它们真可爱。\n吉尔，你哭什么？\n政府打算杀掉它们，因为它们可能很快会饿死。\n多蠢的主意。\n他们应该想办法救它们才对。\n我同意。\n咱们发起一场拯救它们的运动吧。\n只要能找到五千人各领一只回家，问题就解决了。\n好主意。\n你知道，澳大利亚大约有一千八百万人。\n五千人只占总人口的百分之零点零二七。\n那就干吧。\n用屠杀来解决问题就是不对。\n说得太对了。",
+  "titleZh": "屠杀并非解决之道"
 }

@@ -11,139 +11,162 @@
       "id": "intermediate-126-001",
       "text": "Lesson 126.",
       "startSec": 3.94,
-      "endSec": 5.86
+      "endSec": 5.86,
+      "zh": "第一百二十六课。"
     },
     {
       "id": "intermediate-126-002",
       "text": "Want to dance?",
       "startSec": 6.2,
-      "endSec": 7.1
+      "endSec": 7.1,
+      "zh": "想跳舞吗？"
     },
     {
       "id": "intermediate-126-003",
       "text": "Candy goes to Dan's casual party.",
       "startSec": 8.38,
-      "endSec": 10.96
+      "endSec": 10.96,
+      "zh": "坎迪去参加丹的随意派对。"
     },
     {
       "id": "intermediate-126-004",
       "text": "Dan's her American friend.",
       "startSec": 11.34,
-      "endSec": 13.16
+      "endSec": 13.16,
+      "zh": "丹是她的美国朋友。"
     },
     {
       "id": "intermediate-126-005",
       "text": "Hi, Dan.",
       "startSec": 13.88,
-      "endSec": 14.68
+      "endSec": 14.68,
+      "zh": "嗨，丹。"
     },
     {
       "id": "intermediate-126-006",
       "text": "Hi, Candy.",
       "startSec": 15.04,
-      "endSec": 15.9
+      "endSec": 15.9,
+      "zh": "嗨，坎迪。"
     },
     {
       "id": "intermediate-126-007",
       "text": "Glad you could make it.",
       "startSec": 16.02,
-      "endSec": 17.12
+      "endSec": 17.12,
+      "zh": "很高兴你能来。"
     },
     {
       "id": "intermediate-126-008",
       "text": "I wouldn't miss your party for the world.",
       "startSec": 17.34,
-      "endSec": 19.7
+      "endSec": 19.7,
+      "zh": "你的派对我说什么也不会错过。"
     },
     {
       "id": "intermediate-126-009",
       "text": "Thanks for the compliment.",
       "startSec": 19.96,
-      "endSec": 21.38
+      "endSec": 21.38,
+      "zh": "谢谢夸奖。"
     },
     {
       "id": "intermediate-126-010",
       "text": "Here.",
       "startSec": 21.5,
-      "endSec": 22.02
+      "endSec": 22.02,
+      "zh": "来。"
     },
     {
       "id": "intermediate-126-011",
       "text": "I brought some beer and a bottle of wine.",
       "startSec": 22.28,
-      "endSec": 24.66
+      "endSec": 24.66,
+      "zh": "我带了些啤酒和一瓶葡萄酒。"
     },
     {
       "id": "intermediate-126-012",
       "text": "That's great.",
       "startSec": 25.02,
-      "endSec": 26.46
+      "endSec": 26.46,
+      "zh": "太好了。"
     },
     {
       "id": "intermediate-126-013",
       "text": "Come on in.",
       "startSec": 26.62,
-      "endSec": 27.48
+      "endSec": 27.48,
+      "zh": "快进来。"
     },
     {
       "id": "intermediate-126-014",
       "text": "I want you to meet some of my friends.",
       "startSec": 27.78,
-      "endSec": 29.76
+      "endSec": 29.76,
+      "zh": "我想让你认识几个朋友。"
     },
     {
       "id": "intermediate-126-015",
       "text": "Okay.",
       "startSec": 29.92,
-      "endSec": 30.56
+      "endSec": 30.56,
+      "zh": "好。"
     },
     {
       "id": "intermediate-126-016",
       "text": "Hey, everybody.",
       "startSec": 31.3,
-      "endSec": 32.2
+      "endSec": 32.2,
+      "zh": "嘿，各位。"
     },
     {
       "id": "intermediate-126-017",
       "text": "This is Candy.",
       "startSec": 32.54,
-      "endSec": 33.46
+      "endSec": 33.46,
+      "zh": "这位是坎迪。"
     },
     {
       "id": "intermediate-126-018",
       "text": "Candy, this is everybody.",
       "startSec": 33.9,
-      "endSec": 36.88
+      "endSec": 36.88,
+      "zh": "坎迪，这就是大家。"
     },
     {
       "id": "intermediate-126-019",
       "text": "Hey, don't let me interrupt.",
       "startSec": 37.46,
-      "endSec": 39.48
+      "endSec": 39.48,
+      "zh": "嘿，别让我打断你们。"
     },
     {
       "id": "intermediate-126-020",
       "text": "Wanna dance?",
       "startSec": 40.4,
-      "endSec": 41.16
+      "endSec": 41.16,
+      "zh": "想跳舞吗？"
     },
     {
       "id": "intermediate-126-021",
       "text": "Uh, How about some wine first?",
       "startSec": 41.92,
-      "endSec": 44.04
+      "endSec": 44.04,
+      "zh": "呃，先来点酒怎么样？"
     },
     {
       "id": "intermediate-126-022",
       "text": "I need to get in the mood.",
       "startSec": 44.36,
-      "endSec": 45.8
+      "endSec": 45.8,
+      "zh": "我得先找找感觉。"
     },
     {
       "id": "intermediate-126-023",
       "text": "Sure thing.",
       "startSec": 46.16,
-      "endSec": 47.1
+      "endSec": 47.1,
+      "zh": "没问题。"
     }
   ],
   "quality": {
@@ -151,5 +174,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "eb3b0d7130c7041ea2cd9ad7d6615b7e2e90c9d5833d1eb1637cf8566eec2f3c",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十六课。\n想跳舞吗？\n坎迪去参加丹的随意派对。\n丹是她的美国朋友。\n嗨，丹。\n嗨，坎迪。\n很高兴你能来。\n你的派对我说什么也不会错过。\n谢谢夸奖。\n来。\n我带了些啤酒和一瓶葡萄酒。\n太好了。\n快进来。\n我想让你认识几个朋友。\n好。\n嘿，各位。\n这位是坎迪。\n坎迪，这就是大家。\n嘿，别让我打断你们。\n想跳舞吗？\n呃，先来点酒怎么样？\n我得先找找感觉。\n没问题。",
+  "titleZh": "想跳舞吗?"
 }

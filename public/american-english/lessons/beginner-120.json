@@ -11,61 +11,71 @@
       "id": "beginner-120-001",
       "text": "Lesson 120.",
       "startSec": 2.22,
-      "endSec": 4.04
+      "endSec": 4.04,
+      "zh": "第一百二十课。"
     },
     {
       "id": "beginner-120-002",
       "text": "It's my treat.",
       "startSec": 4.32,
-      "endSec": 5.44
+      "endSec": 5.44,
+      "zh": "由我做东。"
     },
     {
       "id": "beginner-120-003",
       "text": "Have you eaten yet?",
       "startSec": 7.04,
-      "endSec": 8.4
+      "endSec": 8.4,
+      "zh": "你吃饭了吗？"
     },
     {
       "id": "beginner-120-004",
       "text": "No.",
       "startSec": 8.66,
-      "endSec": 9.08
+      "endSec": 9.08,
+      "zh": "还没。"
     },
     {
       "id": "beginner-120-005",
       "text": "I haven't either.",
       "startSec": 9.64,
-      "endSec": 10.72
+      "endSec": 10.72,
+      "zh": "我也没吃。"
     },
     {
       "id": "beginner-120-006",
       "text": "Let's have lunch together.",
       "startSec": 11.12,
-      "endSec": 12.56
+      "endSec": 12.56,
+      "zh": "一起吃午饭吧。"
     },
     {
       "id": "beginner-120-007",
       "text": "I didn't bring enough money.",
       "startSec": 12.82,
-      "endSec": 14.36
+      "endSec": 14.36,
+      "zh": "我带的钱不够。"
     },
     {
       "id": "beginner-120-008",
       "text": "Don't worry about it.",
       "startSec": 14.64,
-      "endSec": 15.99
+      "endSec": 15.99,
+      "zh": "别担心。"
     },
     {
       "id": "beginner-120-009",
       "text": "It's my treat.",
       "startSec": 15.99,
-      "endSec": 17.0
+      "endSec": 17.0,
+      "zh": "我请客。"
     },
     {
       "id": "beginner-120-010",
       "text": "Thanks.",
       "startSec": 17.2,
-      "endSec": 17.92
+      "endSec": 17.92,
+      "zh": "谢谢。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "80d89ebb3d2a48a42456a829cdc52b55b69939fbf2e77cb95625f3b6ce9d2c98",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十课。\n由我做东。\n你吃饭了吗？\n还没。\n我也没吃。\n一起吃午饭吧。\n我带的钱不够。\n别担心。\n我请客。\n谢谢。",
+  "titleZh": "由我做东"
 }

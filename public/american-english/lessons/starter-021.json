@@ -11,109 +11,127 @@
       "id": "starter-021-001",
       "text": "Lesson 21.",
       "startSec": 1.68,
-      "endSec": 3.1
+      "endSec": 3.1,
+      "zh": "第二十一课。"
     },
     {
       "id": "starter-021-002",
       "text": "Changing money.",
       "startSec": 3.42,
-      "endSec": 4.46
+      "endSec": 4.46,
+      "zh": "换钱。"
     },
     {
       "id": "starter-021-003",
       "text": "Part a.",
       "startSec": 4.98,
-      "endSec": 5.78
+      "endSec": 5.78,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-021-004",
       "text": "I would like to cash these travelers checks please.",
       "startSec": 8.14,
-      "endSec": 11.0
+      "endSec": 11.0,
+      "zh": "我想把这些旅行支票兑成现金。"
     },
     {
       "id": "starter-021-005",
       "text": "How much do you have?",
       "startSec": 11.46,
-      "endSec": 12.84
+      "endSec": 12.84,
+      "zh": "您有多少？"
     },
     {
       "id": "starter-021-006",
       "text": "500 US dollars.",
       "startSec": 13.1,
-      "endSec": 14.98
+      "endSec": 14.98,
+      "zh": "五百美元。"
     },
     {
       "id": "starter-021-007",
       "text": "Do you have any identification?",
       "startSec": 15.36,
-      "endSec": 17.58
+      "endSec": 17.58,
+      "zh": "您有证件吗？"
     },
     {
       "id": "starter-021-008",
       "text": "Will my passport do?",
       "startSec": 17.9,
-      "endSec": 19.36
+      "endSec": 19.36,
+      "zh": "护照可以吗？"
     },
     {
       "id": "starter-021-009",
       "text": "That'll be fine.",
       "startSec": 19.8,
-      "endSec": 20.9
+      "endSec": 20.9,
+      "zh": "可以。"
     },
     {
       "id": "starter-021-010",
       "text": "Part B.",
       "startSec": 23.18,
-      "endSec": 23.84
+      "endSec": 23.84,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-021-011",
       "text": "What's the exchange rate for US dollars please?",
       "startSec": 25.94,
-      "endSec": 28.96
+      "endSec": 28.96,
+      "zh": "请问美元兑港币的汇率是多少？"
     },
     {
       "id": "starter-021-012",
       "text": "Which currency do you want to change your money into?",
       "startSec": 29.64,
-      "endSec": 32.78
+      "endSec": 32.78,
+      "zh": "您想换成哪种货币？"
     },
     {
       "id": "starter-021-013",
       "text": "Hong Kong dollars please.",
       "startSec": 33.28,
-      "endSec": 35.04
+      "endSec": 35.04,
+      "zh": "港币。"
     },
     {
       "id": "starter-021-014",
       "text": "It's seven point eight nine Hong Kong dollars to one US dollar.",
       "startSec": 35.62,
-      "endSec": 40.52
+      "endSec": 40.52,
+      "zh": "一美元兑七点八九港币。"
     },
     {
       "id": "starter-021-015",
       "text": "Can you change 100 US dollars?",
       "startSec": 40.92,
-      "endSec": 43.62
+      "endSec": 43.62,
+      "zh": "能换一百美元吗？"
     },
     {
       "id": "starter-021-016",
       "text": "How do you want your money?",
       "startSec": 44.18,
-      "endSec": 45.44
+      "endSec": 45.44,
+      "zh": "您想要什么面额的？"
     },
     {
       "id": "starter-021-017",
       "text": "Seven hundreds, eight tens, and the rest in change, please.",
       "startSec": 46.0,
-      "endSec": 50.16
+      "endSec": 50.16,
+      "zh": "七张一百的、八张十块的，其余给零钱。"
     },
     {
       "id": "starter-021-018",
       "text": "No problem.",
       "startSec": 50.4,
-      "endSec": 51.52
+      "endSec": 51.52,
+      "zh": "没问题。"
     }
   ],
   "quality": {
@@ -121,5 +139,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "795d1e208fa908a8039e1b472e2745c7d0031e54eabbcc33b7430bc07120ed5d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十一课。\n换钱。\nA 部分。\n我想把这些旅行支票兑成现金。\n您有多少？\n五百美元。\n您有证件吗？\n护照可以吗？\n可以。\nB 部分。\n请问美元兑港币的汇率是多少？\n您想换成哪种货币？\n港币。\n一美元兑七点八九港币。\n能换一百美元吗？\n您想要什么面额的？\n七张一百的、八张十块的，其余给零钱。\n没问题。",
+  "titleZh": "换钱"
 }

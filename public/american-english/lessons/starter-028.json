@@ -11,91 +11,106 @@
       "id": "starter-028-001",
       "text": "Lesson 28 going to the movies part a Can I have two tickets for Titanic please for what time the 930 p.m.",
       "startSec": 1.6,
-      "endSec": 12.35
+      "endSec": 12.35,
+      "zh": "第二十八课，看电影，A 部分。请给我两张《泰坦尼克号》的票。要几点的？晚上九点半的。"
     },
     {
       "id": "starter-028-002",
       "text": "Show, please?",
       "startSec": 12.35,
-      "endSec": 13.2
+      "endSec": 13.2,
+      "zh": "晚上九点半那场，谢谢。"
     },
     {
       "id": "starter-028-003",
       "text": "I'm afraid it's full.",
       "startSec": 13.54,
-      "endSec": 14.78
+      "endSec": 14.78,
+      "zh": "恐怕已经满了。"
     },
     {
       "id": "starter-028-004",
       "text": "How about the midnight show?",
       "startSec": 14.98,
-      "endSec": 16.5
+      "endSec": 16.5,
+      "zh": "午夜那场怎么样？"
     },
     {
       "id": "starter-028-005",
       "text": "That'll be fine Can I have our seats up front, please?",
       "startSec": 16.72,
-      "endSec": 20.68
+      "endSec": 20.68,
+      "zh": "那就午夜场。可以给我们前排的座位吗？"
     },
     {
       "id": "starter-028-006",
       "text": "Sure.",
       "startSec": 21.02,
-      "endSec": 21.7
+      "endSec": 21.7,
+      "zh": "可以。"
     },
     {
       "id": "starter-028-007",
       "text": "That'll be $20, please",
       "startSec": 22.0,
-      "endSec": 23.88
+      "endSec": 23.88,
+      "zh": "一共二十美元。"
     },
     {
       "id": "starter-028-008",
       "text": "part B",
       "startSec": 24.59,
-      "endSec": 25.77
+      "endSec": 25.77,
+      "zh": "B 部分"
     },
     {
       "id": "starter-028-009",
       "text": "Where were you last night?",
       "startSec": 27.42,
-      "endSec": 28.94
+      "endSec": 28.94,
+      "zh": "你昨晚去哪儿了？"
     },
     {
       "id": "starter-028-010",
       "text": "I was at the movies.",
       "startSec": 29.34,
-      "endSec": 30.58
+      "endSec": 30.58,
+      "zh": "我去看电影了。"
     },
     {
       "id": "starter-028-011",
       "text": "I went to see Titanic How was it?",
       "startSec": 30.9,
-      "endSec": 33.88
+      "endSec": 33.88,
+      "zh": "我去看了《泰坦尼克号》。怎么样？"
     },
     {
       "id": "starter-028-012",
       "text": "It was fantastic.",
       "startSec": 34.24,
-      "endSec": 35.8
+      "endSec": 35.8,
+      "zh": "太棒了。"
     },
     {
       "id": "starter-028-013",
       "text": "The main actor and actress really did a good job.",
       "startSec": 36.16,
-      "endSec": 39.56
+      "endSec": 39.56,
+      "zh": "男女主角演得真好。"
     },
     {
       "id": "starter-028-014",
       "text": "Sounds like it was a very good movie.",
       "startSec": 40.0,
-      "endSec": 42.14
+      "endSec": 42.14,
+      "zh": "听起来是部很好的电影。"
     },
     {
       "id": "starter-028-015",
       "text": "You can say that again!",
       "startSec": 42.28,
-      "endSec": 43.8
+      "endSec": 43.8,
+      "zh": "说得太对了！"
     }
   ],
   "quality": {
@@ -103,5 +118,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "5645a3371a196f647262f8343a70e2097efd457606f5831828e8ac0d909bf5c8",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十八课，看电影，A 部分。请给我两张《泰坦尼克号》的票。要几点的？晚上九点半的。\n晚上九点半那场，谢谢。\n恐怕已经满了。\n午夜那场怎么样？\n那就午夜场。可以给我们前排的座位吗？\n可以。\n一共二十美元。\nB 部分\n你昨晚去哪儿了？\n我去看电影了。\n我去看了《泰坦尼克号》。怎么样？\n太棒了。\n男女主角演得真好。\n听起来是部很好的电影。\n说得太对了！",
+  "titleZh": "看电影"
 }

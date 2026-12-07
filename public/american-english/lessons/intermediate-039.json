@@ -11,79 +11,92 @@
       "id": "intermediate-039-001",
       "text": "LESSON 39.",
       "startSec": 3.32,
-      "endSec": 4.64
+      "endSec": 4.64,
+      "zh": "第三十九课。"
     },
     {
       "id": "intermediate-039-002",
       "text": "AT THE FOREIGN EXCHANGE.",
       "startSec": 5.04,
-      "endSec": 6.62
+      "endSec": 6.62,
+      "zh": "出国结汇。"
     },
     {
       "id": "intermediate-039-003",
       "text": "When you go abroad, what's the thing you need most?",
       "startSec": 7.8,
-      "endSec": 11.12
+      "endSec": 11.12,
+      "zh": "出国时，你最需要的是什么？"
     },
     {
       "id": "intermediate-039-004",
       "text": "Money, of course!",
       "startSec": 11.58,
-      "endSec": 12.72
+      "endSec": 12.72,
+      "zh": "当然是钱！"
     },
     {
       "id": "intermediate-039-005",
       "text": "You'll need to go to the bank to buy some traveler's checks.",
       "startSec": 13.28,
-      "endSec": 16.22
+      "endSec": 16.22,
+      "zh": "你得去银行买旅行支票。"
     },
     {
       "id": "intermediate-039-006",
       "text": "Then when you arrive at your destination, you'll have to go to a bank to cash the checks.",
       "startSec": 16.74,
-      "endSec": 21.62
+      "endSec": 21.62,
+      "zh": "到了目的地，还得去银行把支票兑成现金。"
     },
     {
       "id": "intermediate-039-007",
       "text": "Every bank has a foreign exchange department.",
       "startSec": 22.14,
-      "endSec": 24.72
+      "endSec": 24.72,
+      "zh": "每家银行都有外汇部。"
     },
     {
       "id": "intermediate-039-008",
       "text": "However, you'll have to speak with the teller in English because he or she will probably not understand Chinese.",
       "startSec": 25.08,
-      "endSec": 31.46
+      "endSec": 31.46,
+      "zh": "不过，你得用英语跟柜员说，因为他或她很可能听不懂中文。"
     },
     {
       "id": "intermediate-039-009",
       "text": "You should, therefore, brush up on some of the words and phrases that are commonly used when changing money at a bank.",
       "startSec": 32.26,
-      "endSec": 38.8
+      "endSec": 38.8,
+      "zh": "所以，你应先温习一下在银行换钱常用的词句。"
     },
     {
       "id": "intermediate-039-010",
       "text": "For example, you might want to know what the day's exchange rate is, or if there are any handling charges, etc.",
       "startSec": 39.4,
-      "endSec": 46.26
+      "endSec": 46.26,
+      "zh": "比如，你可能想知道当天的汇率，或者有没有手续费等等。"
     },
     {
       "id": "intermediate-039-011",
       "text": "Worried?",
       "startSec": 47.04,
-      "endSec": 47.56
+      "endSec": 47.56,
+      "zh": "担心吗？"
     },
     {
       "id": "intermediate-039-012",
       "text": "Don't be.",
       "startSec": 47.9,
-      "endSec": 48.52
+      "endSec": 48.52,
+      "zh": "别担心。"
     },
     {
       "id": "intermediate-039-013",
       "text": "Our next lesson will give you a good idea of what you need to say and how to say it.",
       "startSec": 49.28,
-      "endSec": 54.68
+      "endSec": 54.68,
+      "zh": "下一课会教你该说什么、怎么说。"
     }
   ],
   "quality": {
@@ -91,5 +104,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "e14ddd9452e5b78e82bd1914d119007e7baa5a64fd70db7ede3974e785052136",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十九课。\n出国结汇。\n出国时，你最需要的是什么？\n当然是钱！\n你得去银行买旅行支票。\n到了目的地，还得去银行把支票兑成现金。\n每家银行都有外汇部。\n不过，你得用英语跟柜员说，因为他或她很可能听不懂中文。\n所以，你应先温习一下在银行换钱常用的词句。\n比如，你可能想知道当天的汇率，或者有没有手续费等等。\n担心吗？\n别担心。\n下一课会教你该说什么、怎么说。",
+  "titleZh": "出国结汇"
 }

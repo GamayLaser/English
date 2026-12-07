@@ -11,67 +11,78 @@
       "id": "beginner-143-001",
       "text": "Lesson 143.",
       "startSec": 2.2,
-      "endSec": 4.4
+      "endSec": 4.4,
+      "zh": "第一百四十三课。"
     },
     {
       "id": "beginner-143-002",
       "text": "Man's Best Friend The dog is man's best friend.",
       "startSec": 4.64,
-      "endSec": 8.68
+      "endSec": 8.68,
+      "zh": "人类最好的朋友 狗是人类最好的朋友。"
     },
     {
       "id": "beginner-143-003",
       "text": "He can do many things for us.",
       "startSec": 9.08,
-      "endSec": 10.72
+      "endSec": 10.72,
+      "zh": "它能为我们做很多事。"
     },
     {
       "id": "beginner-143-004",
       "text": "He can protect our homes.",
       "startSec": 11.24,
-      "endSec": 12.66
+      "endSec": 12.66,
+      "zh": "它能看家护院。"
     },
     {
       "id": "beginner-143-005",
       "text": "He can guide the blind.",
       "startSec": 13.06,
-      "endSec": 14.34
+      "endSec": 14.34,
+      "zh": "它能给盲人引路。"
     },
     {
       "id": "beginner-143-006",
       "text": "He is loyal to his master and never asks for a pay raise.",
       "startSec": 14.84,
-      "endSec": 18.98
+      "endSec": 18.98,
+      "zh": "它对主人忠心耿耿，从不要求加薪。"
     },
     {
       "id": "beginner-143-007",
       "text": "The dog has also made many contributions to English.",
       "startSec": 20.08,
-      "endSec": 23.68
+      "endSec": 23.68,
+      "zh": "狗对英语也贡献良多。"
     },
     {
       "id": "beginner-143-008",
       "text": "For example, if there were no dogs, how could a husband tell his wife her cooking tastes like dog food?",
       "startSec": 24.26,
-      "endSec": 30.47
+      "endSec": 30.47,
+      "zh": "比如，要是没有狗，丈夫怎么能告诉妻子她做的菜吃起来像狗粮？"
     },
     {
       "id": "beginner-143-009",
       "text": "How could the weathermen say it's raining cats and dogs?",
       "startSec": 30.47,
-      "endSec": 34.5
+      "endSec": 34.5,
+      "zh": "气象员又怎么能说“下着倾盆大雨”呢？"
     },
     {
       "id": "beginner-143-010",
       "text": "So, the next time a dog lifts a leg to your bicycle, don't kick him.",
       "startSec": 35.26,
-      "endSec": 39.76
+      "endSec": 39.76,
+      "zh": "所以，下次有狗抬腿对着你的自行车，别踢它。"
     },
     {
       "id": "beginner-143-011",
       "text": "Bend down and say, take your time.",
       "startSec": 40.36,
-      "endSec": 43.1
+      "endSec": 43.1,
+      "zh": "弯下腰说：慢慢来。"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "f28f37a06a62b1d902d6512d6716ababd148e5e4aa4fc884d6348e7d427ed0cc",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百四十三课。\n人类最好的朋友 狗是人类最好的朋友。\n它能为我们做很多事。\n它能看家护院。\n它能给盲人引路。\n它对主人忠心耿耿，从不要求加薪。\n狗对英语也贡献良多。\n比如，要是没有狗，丈夫怎么能告诉妻子她做的菜吃起来像狗粮？\n气象员又怎么能说“下着倾盆大雨”呢？\n所以，下次有狗抬腿对着你的自行车，别踢它。\n弯下腰说：慢慢来。",
+  "titleZh": "人类最好的朋友"
 }

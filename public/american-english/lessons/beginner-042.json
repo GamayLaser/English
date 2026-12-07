@@ -11,43 +11,50 @@
       "id": "beginner-042-001",
       "text": "Lesson 42.",
       "startSec": 1.2,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "第四十二课。"
     },
     {
       "id": "beginner-042-002",
       "text": "Are you having fun?",
       "startSec": 3.04,
-      "endSec": 4.62
+      "endSec": 4.62,
+      "zh": "你玩得开心吗？"
     },
     {
       "id": "beginner-042-003",
       "text": "How often do you go camping?",
       "startSec": 6.3,
-      "endSec": 8.12
+      "endSec": 8.12,
+      "zh": "你多久露营一次？"
     },
     {
       "id": "beginner-042-004",
       "text": "This is my first time.",
       "startSec": 9.04,
-      "endSec": 10.56
+      "endSec": 10.56,
+      "zh": "这是我第一次。"
     },
     {
       "id": "beginner-042-005",
       "text": "Really?",
       "startSec": 10.62,
-      "endSec": 11.28
+      "endSec": 11.28,
+      "zh": "真的吗？"
     },
     {
       "id": "beginner-042-006",
       "text": "Are you having fun?",
       "startSec": 11.58,
-      "endSec": 12.78
+      "endSec": 12.78,
+      "zh": "你玩得开心吗？"
     },
     {
       "id": "beginner-042-007",
       "text": "Yes, I'm having a wonderful time.",
       "startSec": 13.04,
-      "endSec": 15.64
+      "endSec": 15.64,
+      "zh": "开心，我玩得非常愉快。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "2e1f811bfe25bb13aaa871cb2af014778fcdbdfb159ed922a2a24b32e692a755",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十二课。\n你玩得开心吗？\n你多久露营一次？\n这是我第一次。\n真的吗？\n你玩得开心吗？\n开心，我玩得非常愉快。",
+  "titleZh": "你玩得愉快吗？"
 }

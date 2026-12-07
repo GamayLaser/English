@@ -11,85 +11,99 @@
       "id": "intermediate-139-001",
       "text": "LESSON 139.",
       "startSec": 3.98,
-      "endSec": 5.56
+      "endSec": 5.56,
+      "zh": "第一百三十九课。"
     },
     {
       "id": "intermediate-139-002",
       "text": "THE DANCING COP Do you want to be a traffic cop in Thailand?",
       "startSec": 5.74,
-      "endSec": 10.98
+      "endSec": 10.98,
+      "zh": "泰国“舞”警 你想当泰国的交警吗？"
     },
     {
       "id": "intermediate-139-003",
       "text": "Are you a good dancer?",
       "startSec": 11.52,
-      "endSec": 12.7
+      "endSec": 12.7,
+      "zh": "你舞跳得好吗？"
     },
     {
       "id": "intermediate-139-004",
       "text": "If you aren't, you won't stand a chance.",
       "startSec": 13.06,
-      "endSec": 15.68
+      "endSec": 15.68,
+      "zh": "要是跳不好，你就没戏。"
     },
     {
       "id": "intermediate-139-005",
       "text": "Traffic cops in Thailand dance as they direct traffic.",
       "startSec": 16.5,
-      "endSec": 20.54
+      "endSec": 20.54,
+      "zh": "泰国的交警指挥交通时是跳着舞的。"
     },
     {
       "id": "intermediate-139-006",
       "text": "These cops are good entertainers.",
       "startSec": 21.22,
-      "endSec": 23.18
+      "endSec": 23.18,
+      "zh": "这些警察很会逗人开心。"
     },
     {
       "id": "intermediate-139-007",
       "text": "They twist and turn and make fancy movements with their white gloved hands.",
       "startSec": 23.54,
-      "endSec": 28.16
+      "endSec": 28.16,
+      "zh": "他们扭来扭去，戴着白手套的手做出花哨的动作。"
     },
     {
       "id": "intermediate-139-008",
       "text": "Everyone agrees they help ease tension on the roads.",
       "startSec": 28.84,
-      "endSec": 32.26
+      "endSec": 32.26,
+      "zh": "大家都认为他们有助于缓解路上的紧张气氛。"
     },
     {
       "id": "intermediate-139-009",
       "text": "And, because they make people smile and feel happy, the image of Bangkok policemen has improved by leaps and bounds.",
       "startSec": 32.92,
-      "endSec": 41.54
+      "endSec": 41.54,
+      "zh": "而且，因为他们让人微笑、让人开心，曼谷警察的形象大大提升了。"
     },
     {
       "id": "intermediate-139-010",
       "text": "As a result, motorists have become more cooperative and understanding.",
       "startSec": 42.12,
-      "endSec": 46.7
+      "endSec": 46.7,
+      "zh": "结果，司机们变得更配合、更理解。"
     },
     {
       "id": "intermediate-139-011",
       "text": "Odd as it may be, it seems to work.",
       "startSec": 47.46,
-      "endSec": 50.3
+      "endSec": 50.3,
+      "zh": "这也许有点怪，但似乎很管用。"
     },
     {
       "id": "intermediate-139-012",
       "text": "Don't forget to also keep your eye on the road, though.",
       "startSec": 50.96,
-      "endSec": 53.82
+      "endSec": 53.82,
+      "zh": "不过，别忘了也要看着路。"
     },
     {
       "id": "intermediate-139-013",
       "text": "If you don't, you might cause an accident.",
       "startSec": 54.22,
-      "endSec": 56.92
+      "endSec": 56.92,
+      "zh": "不看的话，你可能引发事故。"
     },
     {
       "id": "intermediate-139-014",
       "text": "You can be sure the cops won't be dancing then.",
       "startSec": 57.44,
-      "endSec": 60.7
+      "endSec": 60.7,
+      "zh": "到那时，警察肯定不会跳舞了。"
     }
   ],
   "quality": {
@@ -97,5 +111,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "46afda69394c2aa109e60baf28190234e85873a16d0d0f45c261468d605b0991",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十九课。\n泰国“舞”警 你想当泰国的交警吗？\n你舞跳得好吗？\n要是跳不好，你就没戏。\n泰国的交警指挥交通时是跳着舞的。\n这些警察很会逗人开心。\n他们扭来扭去，戴着白手套的手做出花哨的动作。\n大家都认为他们有助于缓解路上的紧张气氛。\n而且，因为他们让人微笑、让人开心，曼谷警察的形象大大提升了。\n结果，司机们变得更配合、更理解。\n这也许有点怪，但似乎很管用。\n不过，别忘了也要看着路。\n不看的话，你可能引发事故。\n到那时，警察肯定不会跳舞了。",
+  "titleZh": "泰国“舞”警"
 }

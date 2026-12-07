@@ -11,85 +11,99 @@
       "id": "intermediate-028-001",
       "text": "Lesson 28,",
       "startSec": 3.62,
-      "endSec": 4.96
+      "endSec": 4.96,
+      "zh": "第二十八课，"
     },
     {
       "id": "intermediate-028-002",
       "text": "going on a diet.",
       "startSec": 5.32,
-      "endSec": 6.74
+      "endSec": 6.74,
+      "zh": "节食。"
     },
     {
       "id": "intermediate-028-003",
       "text": "Little Johnny is talking to his mother.",
       "startSec": 7.92,
-      "endSec": 10.42
+      "endSec": 10.42,
+      "zh": "小约翰尼在跟妈妈说话。"
     },
     {
       "id": "intermediate-028-004",
       "text": "How come you always make me do things I don't want to?",
       "startSec": 11.38,
-      "endSec": 15.22
+      "endSec": 15.22,
+      "zh": "你怎么老逼我做我不想做的事？"
     },
     {
       "id": "intermediate-028-005",
       "text": "What do you mean?",
       "startSec": 15.22,
-      "endSec": 16.3
+      "endSec": 16.3,
+      "zh": "你什么意思？"
     },
     {
       "id": "intermediate-028-006",
       "text": "Well, for instance, you always force me to eat steaks, pork chops and chicken, day in and day out.",
       "startSec": 16.8,
-      "endSec": 24.68
+      "endSec": 24.68,
+      "zh": "比如，你天天逼我吃牛排、猪排和鸡肉。"
     },
     {
       "id": "intermediate-028-007",
       "text": "Okay, what do you want?",
       "startSec": 24.98,
-      "endSec": 26.88
+      "endSec": 26.88,
+      "zh": "好，那你想吃什么？"
     },
     {
       "id": "intermediate-028-008",
       "text": "All I want is vegetables and fruit from now on.",
       "startSec": 27.5,
-      "endSec": 30.52
+      "endSec": 30.52,
+      "zh": "从现在起，我只想吃蔬菜和水果。"
     },
     {
       "id": "intermediate-028-009",
       "text": "What's wrong with you?",
       "startSec": 30.94,
-      "endSec": 32.34
+      "endSec": 32.34,
+      "zh": "你怎么了？"
     },
     {
       "id": "intermediate-028-010",
       "text": "Are you sick?",
       "startSec": 32.66,
-      "endSec": 33.56
+      "endSec": 33.56,
+      "zh": "生病了吗？"
     },
     {
       "id": "intermediate-028-011",
       "text": "No, but I want to go on a diet.",
       "startSec": 34.02,
-      "endSec": 36.62
+      "endSec": 36.62,
+      "zh": "没有，但我想节食。"
     },
     {
       "id": "intermediate-028-012",
       "text": "Why?",
       "startSec": 36.94,
-      "endSec": 37.68
+      "endSec": 37.68,
+      "zh": "为什么？"
     },
     {
       "id": "intermediate-028-013",
       "text": "Everyone's calling me fatty at school.",
       "startSec": 38.28,
-      "endSec": 40.52
+      "endSec": 40.52,
+      "zh": "学校的人都叫我胖子。"
     },
     {
       "id": "intermediate-028-014",
       "text": "Oh, I get it now.",
       "startSec": 41.32,
-      "endSec": 43.14
+      "endSec": 43.14,
+      "zh": "哦，我明白了。"
     }
   ],
   "quality": {
@@ -97,5 +111,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "c93cb29e07cf29706e0be3417dc65f22d2032e244f76c0878b9098ed1e842382",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十八课，\n节食。\n小约翰尼在跟妈妈说话。\n你怎么老逼我做我不想做的事？\n你什么意思？\n比如，你天天逼我吃牛排、猪排和鸡肉。\n好，那你想吃什么？\n从现在起，我只想吃蔬菜和水果。\n你怎么了？\n生病了吗？\n没有，但我想节食。\n为什么？\n学校的人都叫我胖子。\n哦，我明白了。",
+  "titleZh": "节食"
 }

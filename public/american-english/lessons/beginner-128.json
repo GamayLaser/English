@@ -11,49 +11,57 @@
       "id": "beginner-128-001",
       "text": "Lesson 128.",
       "startSec": 2.3,
-      "endSec": 4.42
+      "endSec": 4.42,
+      "zh": "第一百二十八课。"
     },
     {
       "id": "beginner-128-002",
       "text": "The job interview.",
       "startSec": 4.7,
-      "endSec": 5.9
+      "endSec": 5.9,
+      "zh": "工作面试。"
     },
     {
       "id": "beginner-128-003",
       "text": "How did the job interview go?",
       "startSec": 6.9,
-      "endSec": 8.7
+      "endSec": 8.7,
+      "zh": "面试怎么样？"
     },
     {
       "id": "beginner-128-004",
       "text": "It went very well, thanks.",
       "startSec": 9.02,
-      "endSec": 10.84
+      "endSec": 10.84,
+      "zh": "很顺利，谢谢。"
     },
     {
       "id": "beginner-128-005",
       "text": "What's the name of the company?",
       "startSec": 11.22,
-      "endSec": 12.68
+      "endSec": 12.68,
+      "zh": "那家公司叫什么？"
     },
     {
       "id": "beginner-128-006",
       "text": "Zhonghua Computers.",
       "startSec": 13.42,
-      "endSec": 14.8
+      "endSec": 14.8,
+      "zh": "中华电脑。"
     },
     {
       "id": "beginner-128-007",
       "text": "I've heard it has a good reputation.",
       "startSec": 15.26,
-      "endSec": 17.52
+      "endSec": 17.52,
+      "zh": "听说它口碑很好。"
     },
     {
       "id": "beginner-128-008",
       "text": "That's why I applied for a job there.",
       "startSec": 17.84,
-      "endSec": 20.3
+      "endSec": 20.3,
+      "zh": "所以我才去那儿应聘。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "3cdccbc2533442fe186556eb43bea5ec7578d5452ee691f2096e653bff20d1aa",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十八课。\n工作面试。\n面试怎么样？\n很顺利，谢谢。\n那家公司叫什么？\n中华电脑。\n听说它口碑很好。\n所以我才去那儿应聘。",
+  "titleZh": "工作面试"
 }

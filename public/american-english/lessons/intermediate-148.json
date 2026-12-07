@@ -11,109 +11,127 @@
       "id": "intermediate-148-001",
       "text": "Lesson 148.",
       "startSec": 3.44,
-      "endSec": 4.94
+      "endSec": 4.94,
+      "zh": "第一百四十八课。"
     },
     {
       "id": "intermediate-148-002",
       "text": "What a terrible experience.",
       "startSec": 5.06,
-      "endSec": 6.88
+      "endSec": 6.88,
+      "zh": "多么可怕的经历。"
     },
     {
       "id": "intermediate-148-003",
       "text": "Jeff is in a school play with his classmates.",
       "startSec": 7.62,
-      "endSec": 10.46
+      "endSec": 10.46,
+      "zh": "杰夫和同学在演校园剧。"
     },
     {
       "id": "intermediate-148-004",
       "text": "Hey Jeff, what's the matter?",
       "startSec": 11.86,
-      "endSec": 14.34
+      "endSec": 14.34,
+      "zh": "嘿，杰夫，怎么了？"
     },
     {
       "id": "intermediate-148-005",
       "text": "I forgot my lines.",
       "startSec": 14.84,
-      "endSec": 16.54
+      "endSec": 16.54,
+      "zh": "我忘词了。"
     },
     {
       "id": "intermediate-148-006",
       "text": "If you forgot your lines, you should make something up.",
       "startSec": 16.76,
-      "endSec": 20.08
+      "endSec": 20.08,
+      "zh": "忘词了就自己编点什么。"
     },
     {
       "id": "intermediate-148-007",
       "text": "What should I say?",
       "startSec": 20.54,
-      "endSec": 21.68
+      "endSec": 21.68,
+      "zh": "我该说什么？"
     },
     {
       "id": "intermediate-148-008",
       "text": "Anything.",
       "startSec": 22.14,
-      "endSec": 23.04
+      "endSec": 23.04,
+      "zh": "什么都行。"
     },
     {
       "id": "intermediate-148-009",
       "text": "If you don't say anything soon, you'll ruin the whole play.",
       "startSec": 23.24,
-      "endSec": 27.02
+      "endSec": 27.02,
+      "zh": "你要是不赶紧说点什么，整出戏就砸了。"
     },
     {
       "id": "intermediate-148-010",
       "text": "Okay, okay.",
       "startSec": 27.76,
-      "endSec": 28.72
+      "endSec": 28.72,
+      "zh": "好，好。"
     },
     {
       "id": "intermediate-148-011",
       "text": "I love you!",
       "startSec": 29.76,
-      "endSec": 30.54
+      "endSec": 30.54,
+      "zh": "我爱你！"
     },
     {
       "id": "intermediate-148-012",
       "text": "You're an idiot.",
       "startSec": 32.0,
-      "endSec": 33.2
+      "endSec": 33.2,
+      "zh": "你这个白痴。"
     },
     {
       "id": "intermediate-148-013",
       "text": "What was that about?",
       "startSec": 33.52,
-      "endSec": 35.46
+      "endSec": 35.46,
+      "zh": "那是怎么回事？"
     },
     {
       "id": "intermediate-148-014",
       "text": "I think I'm gonna faint.",
       "startSec": 36.04,
-      "endSec": 37.54
+      "endSec": 37.54,
+      "zh": "我想我要晕倒了。"
     },
     {
       "id": "intermediate-148-015",
       "text": "Don't.",
       "startSec": 37.76,
-      "endSec": 38.42
+      "endSec": 38.42,
+      "zh": "别晕。"
     },
     {
       "id": "intermediate-148-016",
       "text": "If you do that will be the end of the play.",
       "startSec": 38.58,
-      "endSec": 41.42
+      "endSec": 41.42,
+      "zh": "你要是晕了，这戏就完了。"
     },
     {
       "id": "intermediate-148-017",
       "text": "Good.",
       "startSec": 41.98,
-      "endSec": 42.52
+      "endSec": 42.52,
+      "zh": "好。"
     },
     {
       "id": "intermediate-148-018",
       "text": "Goodbye!",
       "startSec": 43.4,
-      "endSec": 44.38
+      "endSec": 44.38,
+      "zh": "再见！"
     }
   ],
   "quality": {
@@ -121,5 +139,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "dc86013902a4d23bcdbc6b96f99f35bfc83ad78012590a08240839c0eeb0b08f",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百四十八课。\n多么可怕的经历。\n杰夫和同学在演校园剧。\n嘿，杰夫，怎么了？\n我忘词了。\n忘词了就自己编点什么。\n我该说什么？\n什么都行。\n你要是不赶紧说点什么，整出戏就砸了。\n好，好。\n我爱你！\n你这个白痴。\n那是怎么回事？\n我想我要晕倒了。\n别晕。\n你要是晕了，这戏就完了。\n好。\n再见！",
+  "titleZh": "多么可怕的经历"
 }

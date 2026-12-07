@@ -11,145 +11,169 @@
       "id": "starter-025-001",
       "text": "Lesson 25.",
       "startSec": 1.52,
-      "endSec": 2.98
+      "endSec": 2.98,
+      "zh": "第二十五课。"
     },
     {
       "id": "starter-025-002",
       "text": "At the post office.",
       "startSec": 3.46,
-      "endSec": 4.78
+      "endSec": 4.78,
+      "zh": "在邮局。"
     },
     {
       "id": "starter-025-003",
       "text": "Part A.",
       "startSec": 5.1,
-      "endSec": 5.86
+      "endSec": 5.86,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-025-004",
       "text": "I'd like to register this letter, please.",
       "startSec": 8.0,
-      "endSec": 10.36
+      "endSec": 10.36,
+      "zh": "我想把这封信挂号寄出。"
     },
     {
       "id": "starter-025-005",
       "text": "Where to?",
       "startSec": 10.68,
-      "endSec": 11.38
+      "endSec": 11.38,
+      "zh": "寄到哪儿？"
     },
     {
       "id": "starter-025-006",
       "text": "Los Angeles.",
       "startSec": 11.72,
-      "endSec": 12.8
+      "endSec": 12.8,
+      "zh": "洛杉矶。"
     },
     {
       "id": "starter-025-007",
       "text": "Okay.",
       "startSec": 13.48,
-      "endSec": 14.12
+      "endSec": 14.12,
+      "zh": "好的。"
     },
     {
       "id": "starter-025-008",
       "text": "Let me weigh it.",
       "startSec": 14.4,
-      "endSec": 15.34
+      "endSec": 15.34,
+      "zh": "我称一下。"
     },
     {
       "id": "starter-025-009",
       "text": "That'll be $3, please.",
       "startSec": 15.82,
-      "endSec": 17.64
+      "endSec": 17.64,
+      "zh": "请付三美元。"
     },
     {
       "id": "starter-025-010",
       "text": "Here you are.",
       "startSec": 18.66,
-      "endSec": 19.56
+      "endSec": 19.56,
+      "zh": "给您。"
     },
     {
       "id": "starter-025-011",
       "text": "Do I have to fill out a form?",
       "startSec": 19.92,
-      "endSec": 21.84
+      "endSec": 21.84,
+      "zh": "要填表吗？"
     },
     {
       "id": "starter-025-012",
       "text": "No.",
       "startSec": 22.22,
-      "endSec": 22.6
+      "endSec": 22.6,
+      "zh": "不用。"
     },
     {
       "id": "starter-025-013",
       "text": "Just give me your name, address and telephone number.",
       "startSec": 22.96,
-      "endSec": 26.16
+      "endSec": 26.16,
+      "zh": "只要把您的姓名、地址和电话告诉我就行。"
     },
     {
       "id": "starter-025-014",
       "text": "Part B.",
       "startSec": 27.84,
-      "endSec": 28.46
+      "endSec": 28.46,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-025-015",
       "text": "I'd like to send this by airmail, please.",
       "startSec": 31.2,
-      "endSec": 33.54
+      "endSec": 33.54,
+      "zh": "我想把这件寄航空邮件。"
     },
     {
       "id": "starter-025-016",
       "text": "Is it a birthday card?",
       "startSec": 34.14,
-      "endSec": 35.56
+      "endSec": 35.56,
+      "zh": "是生日贺卡吗？"
     },
     {
       "id": "starter-025-017",
       "text": "Yes.",
       "startSec": 35.84,
-      "endSec": 36.36
+      "endSec": 36.36,
+      "zh": "是的。"
     },
     {
       "id": "starter-025-018",
       "text": "Why do you ask?",
       "startSec": 36.5,
-      "endSec": 37.48
+      "endSec": 37.48,
+      "zh": "为什么这么问？"
     },
     {
       "id": "starter-025-019",
       "text": "Cards are cheaper than letters.",
       "startSec": 37.82,
-      "endSec": 39.58
+      "endSec": 39.58,
+      "zh": "贺卡比信件便宜。"
     },
     {
       "id": "starter-025-020",
       "text": "Oh, really?",
       "startSec": 39.98,
-      "endSec": 40.9
+      "endSec": 40.9,
+      "zh": "哦，真的吗？"
     },
     {
       "id": "starter-025-021",
       "text": "You can't seal the envelope though.",
       "startSec": 42.04,
-      "endSec": 43.86
+      "endSec": 43.86,
+      "zh": "不过信封不能封口。"
     },
     {
       "id": "starter-025-022",
       "text": "Okay.",
       "startSec": 44.74,
-      "endSec": 45.36
+      "endSec": 45.36,
+      "zh": "好。"
     },
     {
       "id": "starter-025-023",
       "text": "How much for the stamps?",
       "startSec": 45.82,
-      "endSec": 47.28
+      "endSec": 47.28,
+      "zh": "邮票多少钱？"
     },
     {
       "id": "starter-025-024",
       "text": "Two dollars.",
       "startSec": 47.6,
-      "endSec": 48.6
+      "endSec": 48.6,
+      "zh": "两美元。"
     }
   ],
   "quality": {
@@ -157,5 +181,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "f01a3b017921333f61be45bb7008488b7ca0d441592f9993cad06b48382e7aa3",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十五课。\n在邮局。\nA 部分。\n我想把这封信挂号寄出。\n寄到哪儿？\n洛杉矶。\n好的。\n我称一下。\n请付三美元。\n给您。\n要填表吗？\n不用。\n只要把您的姓名、地址和电话告诉我就行。\nB 部分。\n我想把这件寄航空邮件。\n是生日贺卡吗？\n是的。\n为什么这么问？\n贺卡比信件便宜。\n哦，真的吗？\n不过信封不能封口。\n好。\n邮票多少钱？\n两美元。",
+  "titleZh": "在邮局"
 }

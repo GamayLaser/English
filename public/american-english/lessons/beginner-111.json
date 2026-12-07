@@ -11,31 +11,36 @@
       "id": "beginner-111-001",
       "text": "LESSON 111 CONFUCIOUS Confucius is respected by most Chinese as the greatest teacher of all time.",
       "startSec": 1.56,
-      "endSec": 10.68
+      "endSec": 10.68,
+      "zh": "第一百一十一课 孔子 孔子被大多数中国人尊为古往今来最伟大的老师。"
     },
     {
       "id": "beginner-111-002",
       "text": "Perhaps the most important word he taught us was zhen, which means benevolence.",
       "startSec": 11.3,
-      "endSec": 16.88
+      "endSec": 16.88,
+      "zh": "他教给我们最重要的一个字也许是“仁”，意思是仁爱。"
     },
     {
       "id": "beginner-111-003",
       "text": "According to Confucius, benevolence means courtesy, loyalty, and unselfishness.",
       "startSec": 17.58,
-      "endSec": 23.82
+      "endSec": 23.82,
+      "zh": "在孔子看来，仁意味着谦恭、忠诚和无私。"
     },
     {
       "id": "beginner-111-004",
       "text": "In fact, benevolence is the essence of his teachings.",
       "startSec": 24.34,
-      "endSec": 27.84
+      "endSec": 27.84,
+      "zh": "事实上，仁是他学说的核心。"
     },
     {
       "id": "beginner-111-005",
       "text": "Every teacher should, therefore, follow in his footsteps and emphasize benevolence when teaching.",
       "startSec": 28.58,
-      "endSec": 34.24
+      "endSec": 34.24,
+      "zh": "因此，每位老师都应效法他，在教学中强调仁。"
     }
   ],
   "quality": {
@@ -43,5 +48,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "f922dabe197da73ef07637802ce0e7d914a2f19690b09680e19532311e4309ab",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十一课 孔子 孔子被大多数中国人尊为古往今来最伟大的老师。\n他教给我们最重要的一个字也许是“仁”，意思是仁爱。\n在孔子看来，仁意味着谦恭、忠诚和无私。\n事实上，仁是他学说的核心。\n因此，每位老师都应效法他，在教学中强调仁。",
+  "titleZh": "孔子"
 }

@@ -11,133 +11,155 @@
       "id": "intermediate-088-001",
       "text": "Lesson 88.",
       "startSec": 3.76,
-      "endSec": 4.98
+      "endSec": 4.98,
+      "zh": "第八十八课。"
     },
     {
       "id": "intermediate-088-002",
       "text": "Bon voyage!",
       "startSec": 5.4,
-      "endSec": 6.44
+      "endSec": 6.44,
+      "zh": "一路顺风！"
     },
     {
       "id": "intermediate-088-003",
       "text": "Joe is standing in the check-in line at the airport.",
       "startSec": 7.62,
-      "endSec": 10.62
+      "endSec": 10.62,
+      "zh": "乔在机场排队办登机手续。"
     },
     {
       "id": "intermediate-088-004",
       "text": "He has two bags to check in and one carry-on.",
       "startSec": 10.9,
-      "endSec": 13.94
+      "endSec": 13.94,
+      "zh": "他有两件行李要托运，还有一件手提。"
     },
     {
       "id": "intermediate-088-005",
       "text": "Hello, sir.",
       "startSec": 15.08,
-      "endSec": 15.96
+      "endSec": 15.96,
+      "zh": "您好，先生。"
     },
     {
       "id": "intermediate-088-006",
       "text": "May I have your passport and ticket, please?",
       "startSec": 16.24,
-      "endSec": 18.72
+      "endSec": 18.72,
+      "zh": "请出示您的护照和机票。"
     },
     {
       "id": "intermediate-088-007",
       "text": "Here you are.",
       "startSec": 19.26,
-      "endSec": 20.22
+      "endSec": 20.22,
+      "zh": "给您。"
     },
     {
       "id": "intermediate-088-008",
       "text": "I'd like to have an aisle seat in the smoking section, please.",
       "startSec": 20.84,
-      "endSec": 23.82
+      "endSec": 23.82,
+      "zh": "我想要一个吸烟区靠过道的座位。"
     },
     {
       "id": "intermediate-088-009",
       "text": "I'll see what I can do.",
       "startSec": 24.08,
-      "endSec": 25.42
+      "endSec": 25.42,
+      "zh": "我看看能不能安排。"
     },
     {
       "id": "intermediate-088-010",
       "text": "I'm sorry.",
       "startSec": 26.32,
-      "endSec": 27.14
+      "endSec": 27.14,
+      "zh": "抱歉。"
     },
     {
       "id": "intermediate-088-011",
       "text": "They've all been taken.",
       "startSec": 27.36,
-      "endSec": 28.64
+      "endSec": 28.64,
+      "zh": "都被人订了。"
     },
     {
       "id": "intermediate-088-012",
       "text": "How about a window seat?",
       "startSec": 29.04,
-      "endSec": 30.56
+      "endSec": 30.56,
+      "zh": "靠窗的座位怎么样？"
     },
     {
       "id": "intermediate-088-013",
       "text": "Sure.",
       "startSec": 31.14,
-      "endSec": 31.6
+      "endSec": 31.6,
+      "zh": "可以。"
     },
     {
       "id": "intermediate-088-014",
       "text": "It doesn't really matter.",
       "startSec": 31.82,
-      "endSec": 33.0
+      "endSec": 33.0,
+      "zh": "其实无所谓。"
     },
     {
       "id": "intermediate-088-015",
       "text": "What gate does my flight depart from?",
       "startSec": 33.6,
-      "endSec": 35.62
+      "endSec": 35.62,
+      "zh": "我的航班在几号登机口？"
     },
     {
       "id": "intermediate-088-016",
       "text": "Gate 2.",
       "startSec": 35.82,
-      "endSec": 36.64
+      "endSec": 36.64,
+      "zh": "二号。"
     },
     {
       "id": "intermediate-088-017",
       "text": "Here's your boarding pass.",
       "startSec": 37.52,
-      "endSec": 38.96
+      "endSec": 38.96,
+      "zh": "这是您的登机牌。"
     },
     {
       "id": "intermediate-088-018",
       "text": "We'll begin boarding in about an hour.",
       "startSec": 39.2,
-      "endSec": 41.42
+      "endSec": 41.42,
+      "zh": "大约一小时后开始登机。"
     },
     {
       "id": "intermediate-088-019",
       "text": "Good.",
       "startSec": 41.94,
-      "endSec": 42.46
+      "endSec": 42.46,
+      "zh": "好。"
     },
     {
       "id": "intermediate-088-020",
       "text": "That will give me time to take advantage of the duty-free shop.",
       "startSec": 42.82,
-      "endSec": 46.14
+      "endSec": 46.14,
+      "zh": "这样我还有时间去免税店逛逛。"
     },
     {
       "id": "intermediate-088-021",
       "text": "Bon voyage!",
       "startSec": 46.38,
-      "endSec": 47.4
+      "endSec": 47.4,
+      "zh": "一路顺风！"
     },
     {
       "id": "intermediate-088-022",
       "text": "Thank you.",
       "startSec": 47.64,
-      "endSec": 48.24
+      "endSec": 48.24,
+      "zh": "谢谢。"
     }
   ],
   "quality": {
@@ -145,5 +167,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "9899d72981eae8b520159195f361ff91eb7afb125c28168b004bf636b7091585",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八十八课。\n一路顺风！\n乔在机场排队办登机手续。\n他有两件行李要托运，还有一件手提。\n您好，先生。\n请出示您的护照和机票。\n给您。\n我想要一个吸烟区靠过道的座位。\n我看看能不能安排。\n抱歉。\n都被人订了。\n靠窗的座位怎么样？\n可以。\n其实无所谓。\n我的航班在几号登机口？\n二号。\n这是您的登机牌。\n大约一小时后开始登机。\n好。\n这样我还有时间去免税店逛逛。\n一路顺风！\n谢谢。",
+  "titleZh": "一路顺风!"
 }

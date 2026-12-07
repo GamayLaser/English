@@ -11,157 +11,183 @@
       "id": "starter-022-001",
       "text": "Lesson 22.",
       "startSec": 1.7,
-      "endSec": 2.98
+      "endSec": 2.98,
+      "zh": "第二十二课。"
     },
     {
       "id": "starter-022-002",
       "text": "Booking an Airline Ticket.",
       "startSec": 3.48,
-      "endSec": 5.3
+      "endSec": 5.3,
+      "zh": "订机票。"
     },
     {
       "id": "starter-022-003",
       "text": "Part A.",
       "startSec": 5.7,
-      "endSec": 6.44
+      "endSec": 6.44,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-022-004",
       "text": "Hi.",
       "startSec": 7.14,
-      "endSec": 7.62
+      "endSec": 7.62,
+      "zh": "你好。"
     },
     {
       "id": "starter-022-005",
       "text": "My name is John Lynn.",
       "startSec": 8.1,
-      "endSec": 9.7
+      "endSec": 9.7,
+      "zh": "我叫林约翰。"
     },
     {
       "id": "starter-022-006",
       "text": "I'd like to book a flight to Rome, please.",
       "startSec": 10.18,
-      "endSec": 12.68
+      "endSec": 12.68,
+      "zh": "我想订一张飞罗马的机票。"
     },
     {
       "id": "starter-022-007",
       "text": "Do you wish to fly first class, business or economy?",
       "startSec": 13.06,
-      "endSec": 16.8
+      "endSec": 16.8,
+      "zh": "您要头等舱、商务舱还是经济舱？"
     },
     {
       "id": "starter-022-008",
       "text": "Economy.",
       "startSec": 17.18,
-      "endSec": 17.9
+      "endSec": 17.9,
+      "zh": "经济舱。"
     },
     {
       "id": "starter-022-009",
       "text": "Date of departure?",
       "startSec": 18.32,
-      "endSec": 19.52
+      "endSec": 19.52,
+      "zh": "出发日期？"
     },
     {
       "id": "starter-022-010",
       "text": "July 4th.",
       "startSec": 19.94,
-      "endSec": 21.04
+      "endSec": 21.04,
+      "zh": "七月四号。"
     },
     {
       "id": "starter-022-011",
       "text": "Okay.",
       "startSec": 22.0,
-      "endSec": 22.6
+      "endSec": 22.6,
+      "zh": "好的。"
     },
     {
       "id": "starter-022-012",
       "text": "You're booked on flight number CX.",
       "startSec": 22.78,
-      "endSec": 24.68
+      "endSec": 24.68,
+      "zh": "您订的是 CX 航空"
     },
     {
       "id": "starter-022-013",
       "text": "167.",
       "startSec": 24.68,
-      "endSec": 26.2
+      "endSec": 26.2,
+      "zh": "167 号航班。"
     },
     {
       "id": "starter-022-014",
       "text": "It departs at 11.15 a.m. Part B.",
       "startSec": 26.48,
-      "endSec": 33.26
+      "endSec": 33.26,
+      "zh": "上午十一点十五分起飞。B 部分。"
     },
     {
       "id": "starter-022-015",
       "text": "Japan Airlines, can I help you?",
       "startSec": 35.68,
-      "endSec": 37.66
+      "endSec": 37.66,
+      "zh": "这里是日航，有什么可以帮您？"
     },
     {
       "id": "starter-022-016",
       "text": "Yes, I'm Mr. Peter Lye.",
       "startSec": 38.12,
-      "endSec": 40.42
+      "endSec": 40.42,
+      "zh": "是的，我是彼得·赖先生。"
     },
     {
       "id": "starter-022-017",
       "text": "I'd like to reserve a round-trip ticket to Paris, please.",
       "startSec": 40.66,
-      "endSec": 44.26
+      "endSec": 44.26,
+      "zh": "我想订一张去巴黎的往返机票。"
     },
     {
       "id": "starter-022-018",
       "text": "Which class and for when?",
       "startSec": 44.48,
-      "endSec": 46.38
+      "endSec": 46.38,
+      "zh": "什么舱位，哪天走？"
     },
     {
       "id": "starter-022-019",
       "text": "Business class for this Sunday.",
       "startSec": 46.94,
-      "endSec": 49.06
+      "endSec": 49.06,
+      "zh": "这个星期天的商务舱。"
     },
     {
       "id": "starter-022-020",
       "text": "One moment, please.",
       "startSec": 49.48,
-      "endSec": 50.64
+      "endSec": 50.64,
+      "zh": "请稍等。"
     },
     {
       "id": "starter-022-021",
       "text": "Okay, I've booked you on flight number 007.",
       "startSec": 51.74,
-      "endSec": 56.2
+      "endSec": 56.2,
+      "zh": "好，我给您订了 007 号航班。"
     },
     {
       "id": "starter-022-022",
       "text": "It departs at 5.30.",
       "startSec": 56.56,
-      "endSec": 58.02
+      "endSec": 58.02,
+      "zh": "五点半起飞。"
     },
     {
       "id": "starter-022-023",
       "text": "P.m. Please call back on Friday to reconfirm.",
       "startSec": 58.02,
-      "endSec": 62.02
+      "endSec": 62.02,
+      "zh": "下午。请在星期五再打电话确认。"
     },
     {
       "id": "starter-022-024",
       "text": "Okay.",
       "startSec": 62.4,
-      "endSec": 62.98
+      "endSec": 62.98,
+      "zh": "好的。"
     },
     {
       "id": "starter-022-025",
       "text": "Your confirmation code number is XE3849.",
       "startSec": 63.18,
-      "endSec": 68.7
+      "endSec": 68.7,
+      "zh": "您的确认编号是 XE3849。"
     },
     {
       "id": "starter-022-026",
       "text": "Thank you.",
       "startSec": 69.14,
-      "endSec": 69.82
+      "endSec": 69.82,
+      "zh": "谢谢。"
     }
   ],
   "quality": {
@@ -169,5 +195,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "2a4bdb90a3b25b902c394fec7e66d68b86d796407230497b3e45d9ff32a445db",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十二课。\n订机票。\nA 部分。\n你好。\n我叫林约翰。\n我想订一张飞罗马的机票。\n您要头等舱、商务舱还是经济舱？\n经济舱。\n出发日期？\n七月四号。\n好的。\n您订的是 CX 航空\n167 号航班。\n上午十一点十五分起飞。B 部分。\n这里是日航，有什么可以帮您？\n是的，我是彼得·赖先生。\n我想订一张去巴黎的往返机票。\n什么舱位，哪天走？\n这个星期天的商务舱。\n请稍等。\n好，我给您订了 007 号航班。\n五点半起飞。\n下午。请在星期五再打电话确认。\n好的。\n您的确认编号是 XE3849。\n谢谢。",
+  "titleZh": "订机票"
 }

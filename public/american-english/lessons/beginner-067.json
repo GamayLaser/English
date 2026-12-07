@@ -11,43 +11,50 @@
       "id": "beginner-067-001",
       "text": "Lesson 67 Getting married.",
       "startSec": 1.08,
-      "endSec": 3.86
+      "endSec": 3.86,
+      "zh": "第六十七课 结婚。"
     },
     {
       "id": "beginner-067-002",
       "text": "My girlfriend and I are going to get married this year.",
       "startSec": 4.84,
-      "endSec": 8.12
+      "endSec": 8.12,
+      "zh": "我和女朋友今年要结婚了。"
     },
     {
       "id": "beginner-067-003",
       "text": "We are going to have a big wedding party.",
       "startSec": 8.9,
-      "endSec": 11.22
+      "endSec": 11.22,
+      "zh": "我们要办一场盛大的婚礼。"
     },
     {
       "id": "beginner-067-004",
       "text": "All of our friends and relatives are going to come.",
       "startSec": 11.76,
-      "endSec": 14.54
+      "endSec": 14.54,
+      "zh": "亲朋好友都会来。"
     },
     {
       "id": "beginner-067-005",
       "text": "We are going to have a traditional wedding.",
       "startSec": 15.32,
-      "endSec": 17.6
+      "endSec": 17.6,
+      "zh": "我们要举行传统婚礼。"
     },
     {
       "id": "beginner-067-006",
       "text": "After the wedding, we are going to live with my parents.",
       "startSec": 18.52,
-      "endSec": 21.44
+      "endSec": 21.44,
+      "zh": "婚礼后，我们会和我父母住在一起。"
     },
     {
       "id": "beginner-067-007",
       "text": "We are going to be one big happy family.",
       "startSec": 21.96,
-      "endSec": 25.08
+      "endSec": 25.08,
+      "zh": "我们会成为一个幸福的大家庭。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "8eced4c2fd846911ed8d4d221a70af9a66469c4abf39c7b829cdf2cc6baf96ca",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十七课 结婚。\n我和女朋友今年要结婚了。\n我们要办一场盛大的婚礼。\n亲朋好友都会来。\n我们要举行传统婚礼。\n婚礼后，我们会和我父母住在一起。\n我们会成为一个幸福的大家庭。",
+  "titleZh": "结婚"
 }

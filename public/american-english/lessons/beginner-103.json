@@ -11,49 +11,57 @@
       "id": "beginner-103-001",
       "text": "Lesson 103,",
       "startSec": 1.48,
-      "endSec": 3.36
+      "endSec": 3.36,
+      "zh": "第一百零三课，"
     },
     {
       "id": "beginner-103-002",
       "text": "Air Pollution Why do people get headaches in a crowded stuffy room?",
       "startSec": 3.86,
-      "endSec": 9.08
+      "endSec": 9.08,
+      "zh": "空气污染 为什么人在拥挤闷热的房间里会头痛？"
     },
     {
       "id": "beginner-103-003",
       "text": "Because they are breathing bad air.",
       "startSec": 9.6,
-      "endSec": 12.5
+      "endSec": 12.5,
+      "zh": "因为他们呼吸的是污浊的空气。"
     },
     {
       "id": "beginner-103-004",
       "text": "People who breathe bad air for a long time can get really sick.",
       "startSec": 13.16,
-      "endSec": 17.42
+      "endSec": 17.42,
+      "zh": "长期呼吸污浊空气的人会病得很重。"
     },
     {
       "id": "beginner-103-005",
       "text": "They may even get lung cancer and die.",
       "startSec": 17.94,
-      "endSec": 20.98
+      "endSec": 20.98,
+      "zh": "他们甚至可能得肺癌而死。"
     },
     {
       "id": "beginner-103-006",
       "text": "People need fresh air.",
       "startSec": 21.5,
-      "endSec": 23.12
+      "endSec": 23.12,
+      "zh": "人需要新鲜空气。"
     },
     {
       "id": "beginner-103-007",
       "text": "Fresh air cleans the blood.",
       "startSec": 23.76,
-      "endSec": 25.35
+      "endSec": 25.35,
+      "zh": "新鲜空气能净化血液。"
     },
     {
       "id": "beginner-103-008",
       "text": "For our health's sake, we should all, therefore, do our part to fight against air pollution.",
       "startSec": 25.35,
-      "endSec": 31.94
+      "endSec": 31.94,
+      "zh": "所以，为了健康，我们都应该尽自己的一份力，对抗空气污染。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "e6c6eacc83737f364d49859592e3f292d54c55a181ce13f544fe68463ae895ab",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零三课，\n空气污染 为什么人在拥挤闷热的房间里会头痛？\n因为他们呼吸的是污浊的空气。\n长期呼吸污浊空气的人会病得很重。\n他们甚至可能得肺癌而死。\n人需要新鲜空气。\n新鲜空气能净化血液。\n所以，为了健康，我们都应该尽自己的一份力，对抗空气污染。",
+  "titleZh": "空气污染"
 }

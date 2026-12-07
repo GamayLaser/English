@@ -11,43 +11,50 @@
       "id": "beginner-046-001",
       "text": "Lesson 46.",
       "startSec": 1.48,
-      "endSec": 2.74
+      "endSec": 2.74,
+      "zh": "第四十六课。"
     },
     {
       "id": "beginner-046-002",
       "text": "A terrible headache.",
       "startSec": 3.24,
-      "endSec": 4.48
+      "endSec": 4.48,
+      "zh": "头痛得很厉害。"
     },
     {
       "id": "beginner-046-003",
       "text": "Do you have any aspirins?",
       "startSec": 5.32,
-      "endSec": 7.16
+      "endSec": 7.16,
+      "zh": "你有阿司匹林吗？"
     },
     {
       "id": "beginner-046-004",
       "text": "In fact, I don't.",
       "startSec": 7.76,
-      "endSec": 9.0
+      "endSec": 9.0,
+      "zh": "其实我没有。"
     },
     {
       "id": "beginner-046-005",
       "text": "Why?",
       "startSec": 9.04,
-      "endSec": 9.5
+      "endSec": 9.5,
+      "zh": "怎么了？"
     },
     {
       "id": "beginner-046-006",
       "text": "I have a terrible headache.",
       "startSec": 10.0,
-      "endSec": 11.68
+      "endSec": 11.68,
+      "zh": "我头痛得很厉害。"
     },
     {
       "id": "beginner-046-007",
       "text": "Well, you should go see a doctor immediately.",
       "startSec": 12.0,
-      "endSec": 15.12
+      "endSec": 15.12,
+      "zh": "那你应该马上去看医生。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "667e5368c140fe31417a893f33bab1e99398ac63804dd51b66313dc4f7817679",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十六课。\n头痛得很厉害。\n你有阿司匹林吗？\n其实我没有。\n怎么了？\n我头痛得很厉害。\n那你应该马上去看医生。",
+  "titleZh": "头痛得很厉害"
 }

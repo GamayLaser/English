@@ -11,121 +11,141 @@
       "id": "intermediate-128-001",
       "text": "Lesson 128,",
       "startSec": 3.66,
-      "endSec": 5.6
+      "endSec": 5.6,
+      "zh": "第一百二十八课，"
     },
     {
       "id": "intermediate-128-002",
       "text": "a long ride.",
       "startSec": 5.98,
-      "endSec": 7.06
+      "endSec": 7.06,
+      "zh": "长路漫漫。"
     },
     {
       "id": "intermediate-128-003",
       "text": "Florine is in a taxi.",
       "startSec": 8.26,
-      "endSec": 10.08
+      "endSec": 10.08,
+      "zh": "弗洛琳在出租车上。"
     },
     {
       "id": "intermediate-128-004",
       "text": "Hey, driver, are we going the right way?",
       "startSec": 10.88,
-      "endSec": 13.7
+      "endSec": 13.7,
+      "zh": "嘿，司机，我们走的路对吗？"
     },
     {
       "id": "intermediate-128-005",
       "text": "Of course!",
       "startSec": 14.16,
-      "endSec": 14.98
+      "endSec": 14.98,
+      "zh": "当然对！"
     },
     {
       "id": "intermediate-128-006",
       "text": "You think I'm cheating you?",
       "startSec": 15.18,
-      "endSec": 16.58
+      "endSec": 16.58,
+      "zh": "你以为我绕路骗你？"
     },
     {
       "id": "intermediate-128-007",
       "text": "Well, it seems like an awfully long ride.",
       "startSec": 16.8,
-      "endSec": 19.76
+      "endSec": 19.76,
+      "zh": "嗯，这路好像长得离谱。"
     },
     {
       "id": "intermediate-128-008",
       "text": "Driver, how come your meter is running so fast?",
       "startSec": 20.9,
-      "endSec": 24.04
+      "endSec": 24.04,
+      "zh": "司机，你的计价器怎么跑得这么快？"
     },
     {
       "id": "intermediate-128-009",
       "text": "Is it out of order?",
       "startSec": 24.32,
-      "endSec": 25.4
+      "endSec": 25.4,
+      "zh": "是坏了吗？"
     },
     {
       "id": "intermediate-128-010",
       "text": "Hey, lady, if you think I'm cheating you, you can get out.",
       "startSec": 26.06,
-      "endSec": 29.78
+      "endSec": 29.78,
+      "zh": "嘿，小姐，你要是觉得我骗你，可以下车。"
     },
     {
       "id": "intermediate-128-011",
       "text": "Okay, I think I'll do just that.",
       "startSec": 30.0,
-      "endSec": 32.28
+      "endSec": 32.28,
+      "zh": "好，那我就下车。"
     },
     {
       "id": "intermediate-128-012",
       "text": "Stop the taxi.",
       "startSec": 32.5,
-      "endSec": 33.72
+      "endSec": 33.72,
+      "zh": "停车。"
     },
     {
       "id": "intermediate-128-013",
       "text": "Sorry, I can't.",
       "startSec": 34.54,
-      "endSec": 35.74
+      "endSec": 35.74,
+      "zh": "抱歉，停不了。"
     },
     {
       "id": "intermediate-128-014",
       "text": "We're on the highway.",
       "startSec": 35.9,
-      "endSec": 37.14
+      "endSec": 37.14,
+      "zh": "我们在高速上。"
     },
     {
       "id": "intermediate-128-015",
       "text": "You can get out if you like, but I can't stop.",
       "startSec": 37.54,
-      "endSec": 40.22
+      "endSec": 40.22,
+      "zh": "你想下就下，可我不能停。"
     },
     {
       "id": "intermediate-128-016",
       "text": "I'm going to report you to the police.",
       "startSec": 40.54,
-      "endSec": 42.74
+      "endSec": 42.74,
+      "zh": "我要去警察局告你。"
     },
     {
       "id": "intermediate-128-017",
       "text": "Hahaha, that's what they all say.",
       "startSec": 43.0,
-      "endSec": 45.22
+      "endSec": 45.22,
+      "zh": "哈哈哈，他们都这么说。"
     },
     {
       "id": "intermediate-128-018",
       "text": "See you.",
       "startSec": 46.24,
-      "endSec": 46.86
+      "endSec": 46.86,
+      "zh": "再见。"
     },
     {
       "id": "intermediate-128-019",
       "text": "I don't ever want to see you again.",
       "startSec": 47.4,
-      "endSec": 49.5
+      "endSec": 49.5,
+      "zh": "我再也不想见到你。"
     },
     {
       "id": "intermediate-128-020",
       "text": "Same here.",
       "startSec": 49.98,
-      "endSec": 50.84
+      "endSec": 50.84,
+      "zh": "我也一样。"
     }
   ],
   "quality": {
@@ -133,5 +153,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "f1e5b9cc8bbf46ebab9f4e5de8fe9a46b3b117a951802d4b2934386be93e1aa5",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十八课，\n长路漫漫。\n弗洛琳在出租车上。\n嘿，司机，我们走的路对吗？\n当然对！\n你以为我绕路骗你？\n嗯，这路好像长得离谱。\n司机，你的计价器怎么跑得这么快？\n是坏了吗？\n嘿，小姐，你要是觉得我骗你，可以下车。\n好，那我就下车。\n停车。\n抱歉，停不了。\n我们在高速上。\n你想下就下，可我不能停。\n我要去警察局告你。\n哈哈哈，他们都这么说。\n再见。\n我再也不想见到你。\n我也一样。",
+  "titleZh": "长路漫漫"
 }

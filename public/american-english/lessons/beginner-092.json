@@ -11,67 +11,78 @@
       "id": "beginner-092-001",
       "text": "Lesson 92.",
       "startSec": 1.62,
-      "endSec": 2.84
+      "endSec": 2.84,
+      "zh": "第九十二课。"
     },
     {
       "id": "beginner-092-002",
       "text": "Hold on, please.",
       "startSec": 3.36,
-      "endSec": 4.66
+      "endSec": 4.66,
+      "zh": "请稍等。"
     },
     {
       "id": "beginner-092-003",
       "text": "This is the operator.",
       "startSec": 6.74,
-      "endSec": 7.96
+      "endSec": 7.96,
+      "zh": "这里是接线员。"
     },
     {
       "id": "beginner-092-004",
       "text": "Is Mr. Ken Wong there, please?",
       "startSec": 8.2,
-      "endSec": 10.2
+      "endSec": 10.2,
+      "zh": "请问王肯先生在吗？"
     },
     {
       "id": "beginner-092-005",
       "text": "Yes, this is he.",
       "startSec": 10.62,
-      "endSec": 12.2
+      "endSec": 12.2,
+      "zh": "在，我就是。"
     },
     {
       "id": "beginner-092-006",
       "text": "I have a collect call from England.",
       "startSec": 12.7,
-      "endSec": 14.64
+      "endSec": 14.64,
+      "zh": "有一个英国打来的对方付费电话。"
     },
     {
       "id": "beginner-092-007",
       "text": "Who's calling?",
       "startSec": 15.1,
-      "endSec": 16.08
+      "endSec": 16.08,
+      "zh": "是谁打来的？"
     },
     {
       "id": "beginner-092-008",
       "text": "It's a Mr. John Smith.",
       "startSec": 16.42,
-      "endSec": 18.18
+      "endSec": 18.18,
+      "zh": "一位约翰·史密斯先生。"
     },
     {
       "id": "beginner-092-009",
       "text": "Do you accept the charges?",
       "startSec": 18.26,
-      "endSec": 19.86
+      "endSec": 19.86,
+      "zh": "您接受这笔费用吗？"
     },
     {
       "id": "beginner-092-010",
       "text": "Sure.",
       "startSec": 20.08,
-      "endSec": 20.54
+      "endSec": 20.54,
+      "zh": "接受。"
     },
     {
       "id": "beginner-092-011",
       "text": "Hold on, please.",
       "startSec": 20.82,
-      "endSec": 21.88
+      "endSec": 21.88,
+      "zh": "请稍等。"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "550774b88b611ae6a8b2d02871ffbae4af25aad02e31829b71119ab6dd21f5a9",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十二课。\n请稍等。\n这里是接线员。\n请问王肯先生在吗？\n在，我就是。\n有一个英国打来的对方付费电话。\n是谁打来的？\n一位约翰·史密斯先生。\n您接受这笔费用吗？\n接受。\n请稍等。",
+  "titleZh": "请等一下"
 }

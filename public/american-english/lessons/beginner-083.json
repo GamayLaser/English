@@ -11,43 +11,50 @@
       "id": "beginner-083-001",
       "text": "Lesson 83.",
       "startSec": 1.56,
-      "endSec": 2.8
+      "endSec": 2.8,
+      "zh": "第八十三课。"
     },
     {
       "id": "beginner-083-002",
       "text": "A nice person.",
       "startSec": 3.12,
-      "endSec": 4.26
+      "endSec": 4.26,
+      "zh": "大好人。"
     },
     {
       "id": "beginner-083-003",
       "text": "Shelly doesn't like people who are unreliable.",
       "startSec": 5.22,
-      "endSec": 7.9
+      "endSec": 7.9,
+      "zh": "谢莉不喜欢不靠谱的人。"
     },
     {
       "id": "beginner-083-004",
       "text": "She especially doesn't like people who tell lies.",
       "startSec": 8.48,
-      "endSec": 11.28
+      "endSec": 11.28,
+      "zh": "她尤其不喜欢说谎的人。"
     },
     {
       "id": "beginner-083-005",
       "text": "On the other hand, she likes people who are humorous and honest.",
       "startSec": 11.96,
-      "endSec": 16.06
+      "endSec": 16.06,
+      "zh": "反过来，她喜欢幽默又诚实的人。"
     },
     {
       "id": "beginner-083-006",
       "text": "She really likes people that are easy going and sincere.",
       "startSec": 16.74,
-      "endSec": 20.26
+      "endSec": 20.26,
+      "zh": "她真心喜欢随和又真诚的人。"
     },
     {
       "id": "beginner-083-007",
       "text": "However, regardless of whom she likes or dislikes, she is nice to everyone.",
       "startSec": 20.9,
-      "endSec": 26.32
+      "endSec": 26.32,
+      "zh": "不过，不管喜不喜欢，她对每个人都很友善。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "5cf9cc9a09ee50c10a44ffa66ab4f537fea8a934a21b22df6ad0386faedfad8d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八十三课。\n大好人。\n谢莉不喜欢不靠谱的人。\n她尤其不喜欢说谎的人。\n反过来，她喜欢幽默又诚实的人。\n她真心喜欢随和又真诚的人。\n不过，不管喜不喜欢，她对每个人都很友善。",
+  "titleZh": "大好人"
 }

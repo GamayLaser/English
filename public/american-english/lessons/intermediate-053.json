@@ -11,55 +11,64 @@
       "id": "intermediate-053-001",
       "text": "Lesson 53,",
       "startSec": 3.68,
-      "endSec": 5.16
+      "endSec": 5.16,
+      "zh": "第五十三课，"
     },
     {
       "id": "intermediate-053-002",
       "text": "Monkeying Around.",
       "startSec": 5.54,
-      "endSec": 7.06
+      "endSec": 7.06,
+      "zh": "猴子吃大餐。"
     },
     {
       "id": "intermediate-053-003",
       "text": "Thai people believe that keeping monkeys happy brings good luck, so every year there's a day on which they have a special treat for monkeys called the annual monkey feast.",
       "startSec": 8.24,
-      "endSec": 19.2
+      "endSec": 19.2,
+      "zh": "泰国人相信，让猴子开心能带来好运，所以每年都有一天专门款待猴子，叫“年度猴子宴”。"
     },
     {
       "id": "intermediate-053-004",
       "text": "Hundreds of monkeys come from the mountains to sit at long buffet tables, which are piled high with bananas, peanuts, watermelons, and cabbage.",
       "startSec": 19.72,
-      "endSec": 29.2
+      "endSec": 29.2,
+      "zh": "成百上千只猴子从山里下来，坐在长长的自助餐桌旁，桌上堆满了香蕉、花生、西瓜和卷心菜。"
     },
     {
       "id": "intermediate-053-005",
       "text": "Monkeys will be monkeys.",
       "startSec": 29.72,
-      "endSec": 31.36
+      "endSec": 31.36,
+      "zh": "猴子毕竟是猴子。"
     },
     {
       "id": "intermediate-053-006",
       "text": "So they fool around and fights break out, but nobody seems to care.",
       "startSec": 31.66,
-      "endSec": 36.24
+      "endSec": 36.24,
+      "zh": "它们胡闹、打架，可好像没人在意。"
     },
     {
       "id": "intermediate-053-007",
       "text": "Neither do the monkeys.",
       "startSec": 36.6,
-      "endSec": 38.0
+      "endSec": 38.0,
+      "zh": "猴子也不在意。"
     },
     {
       "id": "intermediate-053-008",
       "text": "They just stare back at the crowds of people who turn out to watch them.",
       "startSec": 38.34,
-      "endSec": 42.2
+      "endSec": 42.2,
+      "zh": "它们只是回头盯着成群结队来看热闹的人。"
     },
     {
       "id": "intermediate-053-009",
       "text": "Then they continue to monkey around and have a good time.",
       "startSec": 42.68,
-      "endSec": 46.3
+      "endSec": 46.3,
+      "zh": "然后继续嬉闹，玩得开心。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "41a8bf9683687441490f6a14863110299cd556bc04e04d55764c4628e20f59bc",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十三课，\n猴子吃大餐。\n泰国人相信，让猴子开心能带来好运，所以每年都有一天专门款待猴子，叫“年度猴子宴”。\n成百上千只猴子从山里下来，坐在长长的自助餐桌旁，桌上堆满了香蕉、花生、西瓜和卷心菜。\n猴子毕竟是猴子。\n它们胡闹、打架，可好像没人在意。\n猴子也不在意。\n它们只是回头盯着成群结队来看热闹的人。\n然后继续嬉闹，玩得开心。",
+  "titleZh": "猴子吃大餐"
 }

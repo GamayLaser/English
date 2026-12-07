@@ -11,55 +11,64 @@
       "id": "beginner-091-001",
       "text": "Lesson 91, Computers.",
       "startSec": 1.58,
-      "endSec": 3.92
+      "endSec": 3.92,
+      "zh": "第九十一课，电脑。"
     },
     {
       "id": "beginner-091-002",
       "text": "Computers are becoming a part of our everyday life.",
       "startSec": 4.66,
-      "endSec": 7.82
+      "endSec": 7.82,
+      "zh": "电脑正成为我们日常生活的一部分。"
     },
     {
       "id": "beginner-091-003",
       "text": "In fact, they are almost everywhere.",
       "startSec": 8.44,
-      "endSec": 10.86
+      "endSec": 10.86,
+      "zh": "事实上，它们几乎无处不在。"
     },
     {
       "id": "beginner-091-004",
       "text": "In many countries, more and more companies are replacing people with computers.",
       "startSec": 11.42,
-      "endSec": 16.26
+      "endSec": 16.26,
+      "zh": "在许多国家，越来越多的公司用电脑取代人力。"
     },
     {
       "id": "beginner-091-005",
       "text": "Telephone companies are no exception.",
       "startSec": 17.06,
-      "endSec": 19.4
+      "endSec": 19.4,
+      "zh": "电话公司也不例外。"
     },
     {
       "id": "beginner-091-006",
       "text": "When making a long-distance call on a pay phone in America, you will no longer talk to an operator.",
       "startSec": 20.06,
-      "endSec": 26.34
+      "endSec": 26.34,
+      "zh": "在美国用投币电话打长途，你不再跟接线员说话。"
     },
     {
       "id": "beginner-091-007",
       "text": "Instead, a computer will answer.",
       "startSec": 26.8,
-      "endSec": 28.89
+      "endSec": 28.89,
+      "zh": "取而代之的是电脑应答。"
     },
     {
       "id": "beginner-091-008",
       "text": "It will tell you what to do.",
       "startSec": 28.89,
-      "endSec": 31.2
+      "endSec": 31.2,
+      "zh": "它会告诉你怎么操作。"
     },
     {
       "id": "beginner-091-009",
       "text": "No wonder people say that computers are taking over the world.",
       "startSec": 31.74,
-      "endSec": 35.34
+      "endSec": 35.34,
+      "zh": "难怪人们说电脑正在接管世界。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "950ed8f9d540d81e119eea52457fe1db56328847b695a4534ea1a65d6aa94a9f",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十一课，电脑。\n电脑正成为我们日常生活的一部分。\n事实上，它们几乎无处不在。\n在许多国家，越来越多的公司用电脑取代人力。\n电话公司也不例外。\n在美国用投币电话打长途，你不再跟接线员说话。\n取而代之的是电脑应答。\n它会告诉你怎么操作。\n难怪人们说电脑正在接管世界。",
+  "titleZh": "电子计算机"
 }

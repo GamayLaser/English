@@ -11,139 +11,162 @@
       "id": "intermediate-142-001",
       "text": "Lesson 142.",
       "startSec": 3.48,
-      "endSec": 5.02
+      "endSec": 5.02,
+      "zh": "第一百四十二课。"
     },
     {
       "id": "intermediate-142-002",
       "text": "Say cheese.",
       "startSec": 5.34,
-      "endSec": 6.32
+      "endSec": 6.32,
+      "zh": "笑一笑。"
     },
     {
       "id": "intermediate-142-003",
       "text": "A boy and a girl are at the zoo.",
       "startSec": 6.8,
-      "endSec": 9.44
+      "endSec": 9.44,
+      "zh": "一个男孩和一个女孩在动物园。"
     },
     {
       "id": "intermediate-142-004",
       "text": "Oh my goodness!",
       "startSec": 11.82,
-      "endSec": 13.04
+      "endSec": 13.04,
+      "zh": "我的天！"
     },
     {
       "id": "intermediate-142-005",
       "text": "That kid just fell and one of the gorillas is walking toward him quickly.",
       "startSec": 13.24,
-      "endSec": 17.26
+      "endSec": 17.26,
+      "zh": "那个小孩刚摔下去了，有一只大猩猩正飞快地朝他走去。"
     },
     {
       "id": "intermediate-142-006",
       "text": "Call the zookeeper!",
       "startSec": 17.56,
-      "endSec": 18.86
+      "endSec": 18.86,
+      "zh": "快叫饲养员！"
     },
     {
       "id": "intermediate-142-007",
       "text": "It's no use doing that.",
       "startSec": 19.18,
-      "endSec": 20.67
+      "endSec": 20.67,
+      "zh": "叫也没用。"
     },
     {
       "id": "intermediate-142-008",
       "text": "It's too late.",
       "startSec": 20.67,
-      "endSec": 21.74
+      "endSec": 21.74,
+      "zh": "太晚了。"
     },
     {
       "id": "intermediate-142-009",
       "text": "One of the gorillas got him.",
       "startSec": 22.22,
-      "endSec": 23.94
+      "endSec": 23.94,
+      "zh": "一只大猩猩把他抓住了。"
     },
     {
       "id": "intermediate-142-010",
       "text": "Oh no!",
       "startSec": 24.36,
-      "endSec": 25.34
+      "endSec": 25.34,
+      "zh": "糟了！"
     },
     {
       "id": "intermediate-142-011",
       "text": "Help!",
       "startSec": 25.7,
-      "endSec": 26.26
+      "endSec": 26.26,
+      "zh": "救命！"
     },
     {
       "id": "intermediate-142-012",
       "text": "Help!",
       "startSec": 26.42,
-      "endSec": 27.08
+      "endSec": 27.08,
+      "zh": "救命！"
     },
     {
       "id": "intermediate-142-013",
       "text": "Hey, wait a minute!",
       "startSec": 27.3,
-      "endSec": 28.42
+      "endSec": 28.42,
+      "zh": "嘿，等一下！"
     },
     {
       "id": "intermediate-142-014",
       "text": "The gorilla is carrying him to the gate.",
       "startSec": 28.68,
-      "endSec": 31.3
+      "endSec": 31.3,
+      "zh": "那只大猩猩正把他抱到门口。"
     },
     {
       "id": "intermediate-142-015",
       "text": "Wow!",
       "startSec": 32.08,
-      "endSec": 32.66
+      "endSec": 32.66,
+      "zh": "哇！"
     },
     {
       "id": "intermediate-142-016",
       "text": "That's cool!",
       "startSec": 33.16,
-      "endSec": 34.2
+      "endSec": 34.2,
+      "zh": "太酷了！"
     },
     {
       "id": "intermediate-142-017",
       "text": "Hurry take a picture of this.",
       "startSec": 34.32,
-      "endSec": 36.2
+      "endSec": 36.2,
+      "zh": "快，把这拍下来。"
     },
     {
       "id": "intermediate-142-018",
       "text": "That's a good idea.",
       "startSec": 36.56,
-      "endSec": 37.68
+      "endSec": 37.68,
+      "zh": "好主意。"
     },
     {
       "id": "intermediate-142-019",
       "text": "Look the gorillas actually posing for us Isn't she cute?",
       "startSec": 38.2,
-      "endSec": 42.66
+      "endSec": 42.66,
+      "zh": "看，大猩猩还真在给我们摆姿势。它真可爱，对吧？"
     },
     {
       "id": "intermediate-142-020",
       "text": "Come on gorilla.",
       "startSec": 43.14,
-      "endSec": 44.1
+      "endSec": 44.1,
+      "zh": "来，大猩猩。"
     },
     {
       "id": "intermediate-142-021",
       "text": "Say cheese cut that out.",
       "startSec": 44.2,
-      "endSec": 46.15
+      "endSec": 46.15,
+      "zh": "说“茄子”。别这样。"
     },
     {
       "id": "intermediate-142-022",
       "text": "Will you do you think it understands English look?",
       "startSec": 46.15,
-      "endSec": 49.46
+      "endSec": 49.46,
+      "zh": "你说它听得懂英语吗？看，"
     },
     {
       "id": "intermediate-142-023",
       "text": "It's smiling",
       "startSec": 50.22,
-      "endSec": 51.18
+      "endSec": 51.18,
+      "zh": "它在笑。"
     }
   ],
   "quality": {
@@ -151,5 +174,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "8d75177c213605d1c1c582d64ced1f1250678a3415f1d45fd46b0cd553ca5a53",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百四十二课。\n笑一笑。\n一个男孩和一个女孩在动物园。\n我的天！\n那个小孩刚摔下去了，有一只大猩猩正飞快地朝他走去。\n快叫饲养员！\n叫也没用。\n太晚了。\n一只大猩猩把他抓住了。\n糟了！\n救命！\n救命！\n嘿，等一下！\n那只大猩猩正把他抱到门口。\n哇！\n太酷了！\n快，把这拍下来。\n好主意。\n看，大猩猩还真在给我们摆姿势。它真可爱，对吧？\n来，大猩猩。\n说“茄子”。别这样。\n你说它听得懂英语吗？看，\n它在笑。",
+  "titleZh": "笑一笑"
 }

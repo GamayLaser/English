@@ -11,43 +11,50 @@
       "id": "beginner-140-001",
       "text": "Lesson one hundred and forty, what's new?",
       "startSec": 1.82,
-      "endSec": 4.64
+      "endSec": 4.64,
+      "zh": "第一百四十课，近况如何？"
     },
     {
       "id": "beginner-140-002",
       "text": "Hi, Kelly.",
       "startSec": 5.7,
-      "endSec": 6.44
+      "endSec": 6.44,
+      "zh": "嗨，凯莉。"
     },
     {
       "id": "beginner-140-003",
       "text": "What's new?",
       "startSec": 6.76,
-      "endSec": 7.42
+      "endSec": 7.42,
+      "zh": "有什么新鲜事？"
     },
     {
       "id": "beginner-140-004",
       "text": "My father told us that we'll soon be moving.",
       "startSec": 7.66,
-      "endSec": 10.62
+      "endSec": 10.62,
+      "zh": "我爸告诉我们，我们很快就要搬家了。"
     },
     {
       "id": "beginner-140-005",
       "text": "That's awful.",
       "startSec": 11.14,
-      "endSec": 12.12
+      "endSec": 12.12,
+      "zh": "太糟了。"
     },
     {
       "id": "beginner-140-006",
       "text": "Uh, why?",
       "startSec": 13.7,
-      "endSec": 14.38
+      "endSec": 14.38,
+      "zh": "呃，为什么？"
     },
     {
       "id": "beginner-140-007",
       "text": "I won't have anyone to make fun of anymore.",
       "startSec": 14.8,
-      "endSec": 17.46
+      "endSec": 17.46,
+      "zh": "以后就没人让我取笑了。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "fe86995c0f767bf85499c229ffb614b09da9d83387cfea3249b9f8ef1d495537",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百四十课，近况如何？\n嗨，凯莉。\n有什么新鲜事？\n我爸告诉我们，我们很快就要搬家了。\n太糟了。\n呃，为什么？\n以后就没人让我取笑了。",
+  "titleZh": "近况如何？"
 }

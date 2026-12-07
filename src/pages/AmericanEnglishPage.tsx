@@ -4,6 +4,7 @@ import { useNavigate, useSearchParams } from "react-router";
 import type { VocabEntry } from "@shared/schemas";
 import { placeVocabCard, VocabCardPopover, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
+import { SelectionPopup } from "../components/reading/SelectionPopup";
 import {
   dualPageLabel,
   ReaderBody,
@@ -35,6 +36,8 @@ import { nextPlaybackRate, PLAYBACK_RATES } from "../features/media/playbackRate
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { workspaceStorage } from "../features/persistence/privateWorkspaceStore";
 import { INITIAL_SPREAD_LAYOUT, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
+import { loadMediaAnnotations, type MediaAnnotation } from "../features/reading/mediaAnnotations";
+import { useSelectionTranslate } from "../features/reading/useSelectionTranslate";
 import { READING_FONT_SIZES } from "../features/reading/typography";
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../features/vocab/vocabMatcher";
 import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered } from "../features/vocab/vocabStore";
@@ -104,6 +107,29 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const [lockedCueId, setLockedCueId] = useState<string | null>(null);
   const [savedNotice, setSavedNotice] = useState("");
 
+  const annotationKey = selected.id ? `course:${storageScope}:${selected.id}` : "";
+  const [annotations, setAnnotations] = useState<MediaAnnotation[]>(() => (
+    selected.id ? loadMediaAnnotations(`course:${storageScope}:${selected.id}`) : []
+  ));
+  useEffect(() => {
+    setAnnotations(annotationKey ? loadMediaAnnotations(annotationKey) : []);
+  }, [annotationKey]);
+  const selection = useSelectionTranslate({
+    contentKey: annotationKey,
+    chunkContext: selected.title,
+    source: "podcast",
+    onAnnotationsChange: setAnnotations,
+  });
+  const annotationsByLine = useMemo(() => {
+    const map = new Map<string, MediaAnnotation[]>();
+    for (const item of annotations) {
+      const list = map.get(item.lineId);
+      if (list) list.push(item);
+      else map.set(item.lineId, [item]);
+    }
+    return map;
+  }, [annotations]);
+
   const [vocabMatcher, setVocabMatcher] = useState<VocabMatcher | null>(null);
   const [cdnBaseUrl, setCdnBaseUrl] = useState("");
   const [vocabBookmarks, setVocabBookmarks] = useState<Set<string>>(() => loadVocabProgress().bookmarked);
@@ -158,7 +184,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const activeIdx = entries.findIndex((item) => item.id === selected.id);
   const nextEntry = activeIdx >= 0 && activeIdx < entries.length - 1 ? entries[activeIdx + 1] : null;
   const audioSrc = lesson ? resolveMediaUrl(lesson.audioUrl) : "";
-  const hasZh = englishPod && cues.some((cue) => cue.zh);
+  const hasZh = cues.some((cue) => cue.zh);
 
   const categoryGroups = useMemo(() => {
     const q = tocQuery.trim().toLowerCase();
@@ -623,6 +649,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
                     <ReaderCueLine
                       key={cue.id}
                       cueId={cue.id}
+                      lineId={cue.id}
                       text={cue.text}
                       zhText={hasZh && showZh ? cue.zh : undefined}
                       active={active}
@@ -636,10 +663,13 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
                       vocabMatcher={activeMatcher}
                       vocabMastered={vocabMastered}
                       tokens={episodeTokensByKey.get(cue.id)}
+                      annotations={annotationsByLine.get(cue.id)}
                       activeLineRef={active ? activeLineRef : undefined}
                       onActivate={() => jumpToCue(idx)}
                       onDoubleClick={() => saveCue(cue.text, cue.zh)}
                       onOpenVocab={openVocabCard}
+                      onCaptureSelection={() => void selection.capture(cue.id, cue.text)}
+                      onRemoveAnnotation={(selectedText, startIndex) => selection.removeNote(cue.id, selectedText, startIndex)}
                     />
                   );
                 })}
@@ -759,6 +789,18 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
           </div>,
           document.body,
         )}
+
+      <SelectionPopup
+        c={c}
+        pending={selection.pending}
+        busy={selection.busy}
+        chunkSaved={selection.chunkSaved}
+        message={selection.message}
+        onChangeTranslation={selection.setTranslation}
+        onAnnotate={selection.addAnnotation}
+        onSaveChunk={selection.saveAsChunk}
+        onClose={selection.close}
+      />
 
       <VocabCardPopover
         c={c}

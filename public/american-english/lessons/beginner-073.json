@@ -11,49 +11,57 @@
       "id": "beginner-073-001",
       "text": "Lesson 73,",
       "startSec": 1.24,
-      "endSec": 2.84
+      "endSec": 2.84,
+      "zh": "第七十三课，"
     },
     {
       "id": "beginner-073-002",
       "text": "Joe's Restaurant",
       "startSec": 3.36,
-      "endSec": 4.7
+      "endSec": 4.7,
+      "zh": "乔的餐厅"
     },
     {
       "id": "beginner-073-003",
       "text": "Joe is learning how to cook.",
       "startSec": 6.18,
-      "endSec": 8.14
+      "endSec": 8.14,
+      "zh": "乔在学做菜。"
     },
     {
       "id": "beginner-073-004",
       "text": "He has to learn because he wants to start a small restaurant.",
       "startSec": 8.78,
-      "endSec": 12.76
+      "endSec": 12.76,
+      "zh": "他非学不可，因为他想开一家小餐厅。"
     },
     {
       "id": "beginner-073-005",
       "text": "His mother is teaching him.",
       "startSec": 13.52,
-      "endSec": 15.1
+      "endSec": 15.1,
+      "zh": "他妈妈在教他。"
     },
     {
       "id": "beginner-073-006",
       "text": "She used to be a chef at a big restaurant.",
       "startSec": 15.9,
-      "endSec": 18.78
+      "endSec": 18.78,
+      "zh": "她以前是一家大餐厅的厨师。"
     },
     {
       "id": "beginner-073-007",
       "text": "With her help, he ought to have no problem.",
       "startSec": 19.36,
-      "endSec": 22.44
+      "endSec": 22.44,
+      "zh": "有她帮忙，他应该没问题。"
     },
     {
       "id": "beginner-073-008",
       "text": "I'm sure Joe's Restaurant is going to be the best restaurant in town.",
       "startSec": 23.2,
-      "endSec": 27.72
+      "endSec": 27.72,
+      "zh": "我相信乔的餐厅会成为城里最好的餐厅。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "e7de1dcf12a25df94b451f03fa2c8d42028ae593788ae281e09d2cdf12ffde24",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十三课，\n乔的餐厅\n乔在学做菜。\n他非学不可，因为他想开一家小餐厅。\n他妈妈在教他。\n她以前是一家大餐厅的厨师。\n有她帮忙，他应该没问题。\n我相信乔的餐厅会成为城里最好的餐厅。",
+  "titleZh": "乔的餐厅"
 }

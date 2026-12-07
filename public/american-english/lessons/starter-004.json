@@ -11,121 +11,141 @@
       "id": "starter-004-001",
       "text": "Lesson 4.",
       "startSec": 1.55,
-      "endSec": 2.91
+      "endSec": 2.91,
+      "zh": "第四课。"
     },
     {
       "id": "starter-004-002",
       "text": "Introductions.",
       "startSec": 3.34,
-      "endSec": 4.42
+      "endSec": 4.42,
+      "zh": "介绍。"
     },
     {
       "id": "starter-004-003",
       "text": "Part A.",
       "startSec": 4.78,
-      "endSec": 5.68
+      "endSec": 5.68,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-004-004",
       "text": "Hi, Tom.",
       "startSec": 7.3,
-      "endSec": 8.08
+      "endSec": 8.08,
+      "zh": "嗨，汤姆。"
     },
     {
       "id": "starter-004-005",
       "text": "How's it going?",
       "startSec": 8.14,
-      "endSec": 9.16
+      "endSec": 9.16,
+      "zh": "最近怎么样？"
     },
     {
       "id": "starter-004-006",
       "text": "Great.",
       "startSec": 9.46,
-      "endSec": 10.1
+      "endSec": 10.1,
+      "zh": "挺好的。"
     },
     {
       "id": "starter-004-007",
       "text": "Who's your friend?",
       "startSec": 10.46,
-      "endSec": 11.56
+      "endSec": 11.56,
+      "zh": "你朋友是谁？"
     },
     {
       "id": "starter-004-008",
       "text": "Oh, I'm sorry.",
       "startSec": 12.16,
-      "endSec": 13.15
+      "endSec": 13.15,
+      "zh": "哦，抱歉。"
     },
     {
       "id": "starter-004-009",
       "text": "This is Kay.",
       "startSec": 13.15,
-      "endSec": 14.42
+      "endSec": 14.42,
+      "zh": "这位是凯。"
     },
     {
       "id": "starter-004-010",
       "text": "Pleased to meet you, Kay.",
       "startSec": 14.58,
-      "endSec": 16.02
+      "endSec": 16.02,
+      "zh": "很高兴认识你，凯。"
     },
     {
       "id": "starter-004-011",
       "text": "Nice to meet you.",
       "startSec": 16.36,
-      "endSec": 17.54
+      "endSec": 17.54,
+      "zh": "很高兴认识你。"
     },
     {
       "id": "starter-004-012",
       "text": "Part B.",
       "startSec": 18.38,
-      "endSec": 19.34
+      "endSec": 19.34,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-004-013",
       "text": "Dad, please meet my girlfriend, May.",
       "startSec": 19.72,
-      "endSec": 22.76
+      "endSec": 22.76,
+      "zh": "爸，请见见我的女朋友，梅。"
     },
     {
       "id": "starter-004-014",
       "text": "Glad to meet you, May.",
       "startSec": 23.46,
-      "endSec": 24.94
+      "endSec": 24.94,
+      "zh": "很高兴认识你，梅。"
     },
     {
       "id": "starter-004-015",
       "text": "Glad to meet you too, Mr. Lin.",
       "startSec": 25.42,
-      "endSec": 27.78
+      "endSec": 27.78,
+      "zh": "我也很高兴认识您，林先生。"
     },
     {
       "id": "starter-004-016",
       "text": "And what is your family name, May?",
       "startSec": 28.48,
-      "endSec": 31.02
+      "endSec": 31.02,
+      "zh": "对了，梅，你姓什么？"
     },
     {
       "id": "starter-004-017",
       "text": "It's Chen, but you may call me Mei.",
       "startSec": 31.58,
-      "endSec": 34.62
+      "endSec": 34.62,
+      "zh": "我姓陈，不过您可以叫我美。"
     },
     {
       "id": "starter-004-018",
       "text": "Mei Chen.",
       "startSec": 35.12,
-      "endSec": 36.02
+      "endSec": 36.02,
+      "zh": "陈美。"
     },
     {
       "id": "starter-004-019",
       "text": "It's a nice name.",
       "startSec": 36.62,
-      "endSec": 37.94
+      "endSec": 37.94,
+      "zh": "这名字真好听。"
     },
     {
       "id": "starter-004-020",
       "text": "Thank you, sir.",
       "startSec": 38.14,
-      "endSec": 39.12
+      "endSec": 39.12,
+      "zh": "谢谢您，先生。"
     }
   ],
   "quality": {
@@ -133,5 +153,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "cee8930d77554722786825d4ff5566e8a7d4bcf52e3d3e9f5109dad976572cd5",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四课。\n介绍。\nA 部分。\n嗨，汤姆。\n最近怎么样？\n挺好的。\n你朋友是谁？\n哦，抱歉。\n这位是凯。\n很高兴认识你，凯。\n很高兴认识你。\nB 部分。\n爸，请见见我的女朋友，梅。\n很高兴认识你，梅。\n我也很高兴认识您，林先生。\n对了，梅，你姓什么？\n我姓陈，不过您可以叫我美。\n陈美。\n这名字真好听。\n谢谢您，先生。",
+  "titleZh": "介绍"
 }

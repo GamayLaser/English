@@ -11,79 +11,92 @@
       "id": "intermediate-067-001",
       "text": "LESSON 67 All that glitters is not gold.",
       "startSec": 3.48,
-      "endSec": 7.2
+      "endSec": 7.2,
+      "zh": "第六十七课 中看未必中用。"
     },
     {
       "id": "intermediate-067-002",
       "text": "Many people seek fame and wealth.",
       "startSec": 8.08,
-      "endSec": 10.78
+      "endSec": 10.78,
+      "zh": "许多人追求名和利。"
     },
     {
       "id": "intermediate-067-003",
       "text": "Gol Muhammad sought neither.",
       "startSec": 11.5,
-      "endSec": 13.5
+      "endSec": 13.5,
+      "zh": "戈尔·穆罕默德两样都不求。"
     },
     {
       "id": "intermediate-067-004",
       "text": "However,",
       "startSec": 14.0,
-      "endSec": 14.68
+      "endSec": 14.68,
+      "zh": "然而，"
     },
     {
       "id": "intermediate-067-005",
       "text": "through fate he is famous.",
       "startSec": 15.1,
-      "endSec": 17.18
+      "endSec": 17.18,
+      "zh": "命运让他出了名。"
     },
     {
       "id": "intermediate-067-006",
       "text": "He is so short that he is recorded in the Guinness Book of Records as the shortest man in the world.",
       "startSec": 17.72,
-      "endSec": 23.64
+      "endSec": 23.64,
+      "zh": "他个子太矮，被《吉尼斯世界纪录》列为世界最矮的男人。"
     },
     {
       "id": "intermediate-067-007",
       "text": "He measures only 57 centimeters.",
       "startSec": 24.14,
-      "endSec": 27.3
+      "endSec": 27.3,
+      "zh": "他身高只有五十七厘米。"
     },
     {
       "id": "intermediate-067-008",
       "text": "Though he has fame, he is not rich.",
       "startSec": 27.98,
-      "endSec": 30.26
+      "endSec": 30.26,
+      "zh": "他虽有名，却不富有。"
     },
     {
       "id": "intermediate-067-009",
       "text": "In fact, he's too poor to pay his own medical bills.",
       "startSec": 30.26,
-      "endSec": 34.24
+      "endSec": 34.24,
+      "zh": "事实上，他穷得连自己的医药费都付不起。"
     },
     {
       "id": "intermediate-067-010",
       "text": "Recently, when Gull became so ill that he had to be brought to the hospital, he didn't have enough money for the medicine.",
       "startSec": 35.02,
-      "endSec": 42.78
+      "endSec": 42.78,
+      "zh": "最近，戈尔病重不得不住院，却没钱买药。"
     },
     {
       "id": "intermediate-067-011",
       "text": "What a pitiful man he is.",
       "startSec": 43.5,
-      "endSec": 45.04
+      "endSec": 45.04,
+      "zh": "他真是个可怜人。"
     },
     {
       "id": "intermediate-067-012",
       "text": "His story tells us that fame and wealth do not always go hand in hand.",
       "startSec": 46.06,
-      "endSec": 50.36
+      "endSec": 50.36,
+      "zh": "他的故事告诉我们：名和利并不总是相伴而来。"
     },
     {
       "id": "intermediate-067-013",
       "text": "Indeed, Gull is a living example of the saying, all that glitters is not gold.",
       "startSec": 50.96,
-      "endSec": 56.98
+      "endSec": 56.98,
+      "zh": "戈尔确实是“中看未必中用”这句话的活例子。"
     }
   ],
   "quality": {
@@ -91,5 +104,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "16ea05ffba2a11a096dae1458b2400d2c29bec8cb0d650d8ced082031df30a35",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十七课 中看未必中用。\n许多人追求名和利。\n戈尔·穆罕默德两样都不求。\n然而，\n命运让他出了名。\n他个子太矮，被《吉尼斯世界纪录》列为世界最矮的男人。\n他身高只有五十七厘米。\n他虽有名，却不富有。\n事实上，他穷得连自己的医药费都付不起。\n最近，戈尔病重不得不住院，却没钱买药。\n他真是个可怜人。\n他的故事告诉我们：名和利并不总是相伴而来。\n戈尔确实是“中看未必中用”这句话的活例子。",
+  "titleZh": "中看未必中用"
 }

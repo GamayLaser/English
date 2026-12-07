@@ -11,55 +11,64 @@
       "id": "beginner-133-001",
       "text": "Lesson 133,",
       "startSec": 1.32,
-      "endSec": 3.48
+      "endSec": 3.48,
+      "zh": "第一百三十三课，"
     },
     {
       "id": "beginner-133-002",
       "text": "Dealing with Exams",
       "startSec": 3.9,
-      "endSec": 5.4
+      "endSec": 5.4,
+      "zh": "应付考试"
     },
     {
       "id": "beginner-133-003",
       "text": "Examinations are an important part of every student's life.",
       "startSec": 6.32,
-      "endSec": 10.24
+      "endSec": 10.24,
+      "zh": "考试是每个学生生活中重要的一部分。"
     },
     {
       "id": "beginner-133-004",
       "text": "Students must, therefore, know how to deal with them.",
       "startSec": 10.84,
-      "endSec": 14.38
+      "endSec": 14.38,
+      "zh": "因此，学生必须懂得如何应付考试。"
     },
     {
       "id": "beginner-133-005",
       "text": "There are three important things a student must do to get ready for an exam.",
       "startSec": 15.08,
-      "endSec": 19.96
+      "endSec": 19.96,
+      "zh": "学生备考必须做好三件重要的事。"
     },
     {
       "id": "beginner-133-006",
       "text": "First, he must work out a study plan.",
       "startSec": 20.72,
-      "endSec": 23.5
+      "endSec": 23.5,
+      "zh": "第一，他要制订学习计划。"
     },
     {
       "id": "beginner-133-007",
       "text": "Second, he must always keep his mind fresh by setting aside some time for exercise.",
       "startSec": 23.5,
-      "endSec": 30.64
+      "endSec": 30.64,
+      "zh": "第二，他要留出时间锻炼，让头脑保持清醒。"
     },
     {
       "id": "beginner-133-008",
       "text": "And last but not least, he must review what he has studied at least three times.",
       "startSec": 31.62,
-      "endSec": 37.96
+      "endSec": 37.96,
+      "zh": "最后但同样重要的是，他至少要把学过的内容复习三遍。"
     },
     {
       "id": "beginner-133-009",
       "text": "After all, success can only be achieved through hard work.",
       "startSec": 38.6,
-      "endSec": 43.06
+      "endSec": 43.06,
+      "zh": "毕竟，只有努力才能取得成功。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "f44e56688331bef2becf9d7c4d49d53a1f1e9d9f6434bbbad691a2717f66737d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十三课，\n应付考试\n考试是每个学生生活中重要的一部分。\n因此，学生必须懂得如何应付考试。\n学生备考必须做好三件重要的事。\n第一，他要制订学习计划。\n第二，他要留出时间锻炼，让头脑保持清醒。\n最后但同样重要的是，他至少要把学过的内容复习三遍。\n毕竟，只有努力才能取得成功。",
+  "titleZh": "应付考试"
 }

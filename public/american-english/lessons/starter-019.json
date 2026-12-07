@@ -11,127 +11,148 @@
       "id": "starter-019-001",
       "text": "Lesson 19.",
       "startSec": 1.72,
-      "endSec": 2.92
+      "endSec": 2.92,
+      "zh": "第十九课。"
     },
     {
       "id": "starter-019-002",
       "text": "Booking a room.",
       "startSec": 3.3,
-      "endSec": 4.5
+      "endSec": 4.5,
+      "zh": "订房间。"
     },
     {
       "id": "starter-019-003",
       "text": "Part A.",
       "startSec": 5.26,
-      "endSec": 6.22
+      "endSec": 6.22,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-019-004",
       "text": "Excuse me, do you have a single room?",
       "startSec": 6.88,
-      "endSec": 9.72
+      "endSec": 9.72,
+      "zh": "打扰一下，有单人间吗？"
     },
     {
       "id": "starter-019-005",
       "text": "Sorry, we're fully booked.",
       "startSec": 10.1,
-      "endSec": 11.82
+      "endSec": 11.82,
+      "zh": "抱歉，我们客满了。"
     },
     {
       "id": "starter-019-006",
       "text": "The only room available at the moment is a twin room.",
       "startSec": 12.22,
-      "endSec": 15.78
+      "endSec": 15.78,
+      "zh": "目前只剩一间双床房。"
     },
     {
       "id": "starter-019-007",
       "text": "Okay, I'll take it.",
       "startSec": 16.34,
-      "endSec": 17.78
+      "endSec": 17.78,
+      "zh": "好，那我要了。"
     },
     {
       "id": "starter-019-008",
       "text": "May I have your name please?",
       "startSec": 18.02,
-      "endSec": 19.68
+      "endSec": 19.68,
+      "zh": "请问您贵姓？"
     },
     {
       "id": "starter-019-009",
       "text": "I'm John Lee.",
       "startSec": 20.12,
-      "endSec": 21.26
+      "endSec": 21.26,
+      "zh": "我叫李约翰。"
     },
     {
       "id": "starter-019-010",
       "text": "How many days do you want to stay?",
       "startSec": 21.8,
-      "endSec": 24.1
+      "endSec": 24.1,
+      "zh": "您要住几天？"
     },
     {
       "id": "starter-019-011",
       "text": "Five days.",
       "startSec": 24.38,
-      "endSec": 25.4
+      "endSec": 25.4,
+      "zh": "五天。"
     },
     {
       "id": "starter-019-012",
       "text": "Part B.",
       "startSec": 27.86,
-      "endSec": 28.82
+      "endSec": 28.82,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-019-013",
       "text": "Excuse me, my name is Jack Wu.",
       "startSec": 30.14,
-      "endSec": 32.895
+      "endSec": 32.895,
+      "zh": "打扰一下，我叫吴杰克。"
     },
     {
       "id": "starter-019-014",
       "text": "I'd like to book a room.",
       "startSec": 32.895,
-      "endSec": 34.87
+      "endSec": 34.87,
+      "zh": "我想订一间房。"
     },
     {
       "id": "starter-019-015",
       "text": "Single or double?",
       "startSec": 35.34,
-      "endSec": 36.74
+      "endSec": 36.74,
+      "zh": "单人间还是双人间？"
     },
     {
       "id": "starter-019-016",
       "text": "What are the rates?",
       "startSec": 37.36,
-      "endSec": 38.4
+      "endSec": 38.4,
+      "zh": "房价是多少？"
     },
     {
       "id": "starter-019-017",
       "text": "It's 100 US for a single and 150 US for a double.",
       "startSec": 38.96,
-      "endSec": 44.8
+      "endSec": 44.8,
+      "zh": "单人间一百美元，双人间一百五十美元。"
     },
     {
       "id": "starter-019-018",
       "text": "I'll take a single for three days.",
       "startSec": 45.4,
-      "endSec": 47.54
+      "endSec": 47.54,
+      "zh": "我要单人间，住三天。"
     },
     {
       "id": "starter-019-019",
       "text": "Okay, just come to the front desk at the lobby.",
       "startSec": 48.28,
-      "endSec": 51.84
+      "endSec": 51.84,
+      "zh": "好的，到时候到大厅前台来就行。"
     },
     {
       "id": "starter-019-020",
       "text": "Okay, I'll arrive tomorrow.",
       "startSec": 52.34,
-      "endSec": 54.32
+      "endSec": 54.32,
+      "zh": "好，我明天到。"
     },
     {
       "id": "starter-019-021",
       "text": "See you then!",
       "startSec": 54.8,
-      "endSec": 55.78
+      "endSec": 55.78,
+      "zh": "到时候见！"
     }
   ],
   "quality": {
@@ -139,5 +160,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "5ae32068ec6fa9bf9386c95c4595ed92b2423c6eb51694fac7ff4ce10ffea415",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十九课。\n订房间。\nA 部分。\n打扰一下，有单人间吗？\n抱歉，我们客满了。\n目前只剩一间双床房。\n好，那我要了。\n请问您贵姓？\n我叫李约翰。\n您要住几天？\n五天。\nB 部分。\n打扰一下，我叫吴杰克。\n我想订一间房。\n单人间还是双人间？\n房价是多少？\n单人间一百美元，双人间一百五十美元。\n我要单人间，住三天。\n好的，到时候到大厅前台来就行。\n好，我明天到。\n到时候见！",
+  "titleZh": "订房间"
 }

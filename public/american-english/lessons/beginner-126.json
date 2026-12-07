@@ -11,49 +11,57 @@
       "id": "beginner-126-001",
       "text": "Lesson 126.",
       "startSec": 2.18,
-      "endSec": 4.18
+      "endSec": 4.18,
+      "zh": "第一百二十六课。"
     },
     {
       "id": "beginner-126-002",
       "text": "Playing the piano.",
       "startSec": 4.92,
-      "endSec": 6.18
+      "endSec": 6.18,
+      "zh": "弹钢琴。"
     },
     {
       "id": "beginner-126-003",
       "text": "How long have you been playing the piano, Nancy?",
       "startSec": 7.26,
-      "endSec": 10.04
+      "endSec": 10.04,
+      "zh": "南希，你弹钢琴多久了？"
     },
     {
       "id": "beginner-126-004",
       "text": "For about ten years.",
       "startSec": 10.3,
-      "endSec": 11.9
+      "endSec": 11.9,
+      "zh": "大约十年了。"
     },
     {
       "id": "beginner-126-005",
       "text": "Wow!",
       "startSec": 12.24,
-      "endSec": 12.86
+      "endSec": 12.86,
+      "zh": "哇！"
     },
     {
       "id": "beginner-126-006",
       "text": "That's a long time.",
       "startSec": 13.24,
-      "endSec": 14.68
+      "endSec": 14.68,
+      "zh": "那可真久。"
     },
     {
       "id": "beginner-126-007",
       "text": "Can you teach me how to play?",
       "startSec": 15.02,
-      "endSec": 16.64
+      "endSec": 16.64,
+      "zh": "你能教我怎么弹吗？"
     },
     {
       "id": "beginner-126-008",
       "text": "No problem.",
       "startSec": 16.86,
-      "endSec": 17.92
+      "endSec": 17.92,
+      "zh": "没问题。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "d2ff990db933b4bf49fc1b0780e91697b6f2762e99bdec3fbc30da70d5a33615",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十六课。\n弹钢琴。\n南希，你弹钢琴多久了？\n大约十年了。\n哇！\n那可真久。\n你能教我怎么弹吗？\n没问题。",
+  "titleZh": "弹钢琴"
 }

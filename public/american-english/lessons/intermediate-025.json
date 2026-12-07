@@ -11,55 +11,64 @@
       "id": "intermediate-025-001",
       "text": "Lesson 25.",
       "startSec": 3.36,
-      "endSec": 4.82
+      "endSec": 4.82,
+      "zh": "第二十五课。"
     },
     {
       "id": "intermediate-025-002",
       "text": "Restaurant Do's and Don'ts When you want to eat at a Western restaurant, you should first consider making a reservation.",
       "startSec": 5.2,
-      "endSec": 14.0
+      "endSec": 14.0,
+      "zh": "餐厅礼节 想去西餐厅吃饭，最好先订位。"
     },
     {
       "id": "intermediate-025-003",
       "text": "If not, you risk having to wait for a long time for a table.",
       "startSec": 14.38,
-      "endSec": 18.46
+      "endSec": 18.46,
+      "zh": "否则，你可能要等很久才有桌子。"
     },
     {
       "id": "intermediate-025-004",
       "text": "When eating, the Japanese and some Chinese are in the habit of slurping their food.",
       "startSec": 19.36,
-      "endSec": 24.58
+      "endSec": 24.58,
+      "zh": "吃饭时，日本人和一些中国人有出声喝汤的习惯。"
     },
     {
       "id": "intermediate-025-005",
       "text": "By doing so, they show their host how much they like the food.",
       "startSec": 25.12,
-      "endSec": 28.88
+      "endSec": 28.88,
+      "zh": "他们这样做，是表示喜欢主人招待的食物。"
     },
     {
       "id": "intermediate-025-006",
       "text": "Westerners find eating soup this way most unpleasant.",
       "startSec": 29.6,
-      "endSec": 32.99
+      "endSec": 32.99,
+      "zh": "西方人却觉得这样喝汤很不雅。"
     },
     {
       "id": "intermediate-025-007",
       "text": "They also consider picking one's teeth and putting on makeup at the table, no-nos.",
       "startSec": 32.99,
-      "endSec": 38.58
+      "endSec": 38.58,
+      "zh": "他们还认为在餐桌上剔牙和化妆是忌讳。"
     },
     {
       "id": "intermediate-025-008",
       "text": "And when it comes to tipping, they just leave some money on the table.",
       "startSec": 39.22,
-      "endSec": 42.88
+      "endSec": 42.88,
+      "zh": "至于小费，他们就在桌上留点钱。"
     },
     {
       "id": "intermediate-025-009",
       "text": "The amount is up to you, but it's usually 15 to 20 percent of the check.",
       "startSec": 43.26,
-      "endSec": 47.84
+      "endSec": 47.84,
+      "zh": "给多少由你决定，通常是账单的百分之十五到二十。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "8f4f0352b508c861137600e37ba92e230c3b3b2e54e8ae9a38f189a2a4ccb085",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十五课。\n餐厅礼节 想去西餐厅吃饭，最好先订位。\n否则，你可能要等很久才有桌子。\n吃饭时，日本人和一些中国人有出声喝汤的习惯。\n他们这样做，是表示喜欢主人招待的食物。\n西方人却觉得这样喝汤很不雅。\n他们还认为在餐桌上剔牙和化妆是忌讳。\n至于小费，他们就在桌上留点钱。\n给多少由你决定，通常是账单的百分之十五到二十。",
+  "titleZh": "餐厅礼节"
 }

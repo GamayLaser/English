@@ -11,43 +11,50 @@
       "id": "beginner-148-001",
       "text": "Lesson 148.",
       "startSec": 1.8,
-      "endSec": 3.78
+      "endSec": 3.78,
+      "zh": "第一百四十八课。"
     },
     {
       "id": "beginner-148-002",
       "text": "Hurry back.",
       "startSec": 4.1,
-      "endSec": 5.04
+      "endSec": 5.04,
+      "zh": "快点回来。"
     },
     {
       "id": "beginner-148-003",
       "text": "Hey Stan, can you do me a favor?",
       "startSec": 5.78,
-      "endSec": 8.06
+      "endSec": 8.06,
+      "zh": "嘿，斯坦，能帮我个忙吗？"
     },
     {
       "id": "beginner-148-004",
       "text": "Sure.",
       "startSec": 8.24,
-      "endSec": 8.86
+      "endSec": 8.86,
+      "zh": "当然。"
     },
     {
       "id": "beginner-148-005",
       "text": "What is it?",
       "startSec": 9.14,
-      "endSec": 9.96
+      "endSec": 9.96,
+      "zh": "什么事？"
     },
     {
       "id": "beginner-148-006",
       "text": "Can you keep an eye on the kids while I go to the doctor's?",
       "startSec": 10.24,
-      "endSec": 13.7
+      "endSec": 13.7,
+      "zh": "我去看医生的时候，你能帮我看一下孩子吗？"
     },
     {
       "id": "beginner-148-007",
       "text": "Okay, but hurry back.",
       "startSec": 13.9,
-      "endSec": 15.7
+      "endSec": 15.7,
+      "zh": "可以，不过要快点回来。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "9d744e5e99739e0122e12e8d885704768992d8de82a547fd14b96e37125cc506",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百四十八课。\n快点回来。\n嘿，斯坦，能帮我个忙吗？\n当然。\n什么事？\n我去看医生的时候，你能帮我看一下孩子吗？\n可以，不过要快点回来。",
+  "titleZh": "快点回来"
 }

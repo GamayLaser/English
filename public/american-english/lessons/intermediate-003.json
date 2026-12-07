@@ -11,55 +11,64 @@
       "id": "intermediate-003-001",
       "text": "Lesson 3.",
       "startSec": 3.48,
-      "endSec": 4.44
+      "endSec": 4.44,
+      "zh": "第三课。"
     },
     {
       "id": "intermediate-003-002",
       "text": "The City of Song.",
       "startSec": 4.8,
-      "endSec": 6.26
+      "endSec": 6.26,
+      "zh": "音乐之都。"
     },
     {
       "id": "intermediate-003-003",
       "text": "Listening to music is the favorite pastime of many people all over the world.",
       "startSec": 7.18,
-      "endSec": 12.32
+      "endSec": 12.32,
+      "zh": "听音乐是全世界许多人最喜爱的消遣。"
     },
     {
       "id": "intermediate-003-004",
       "text": "This is especially true for people living in Vienna, the city of song.",
       "startSec": 12.8,
-      "endSec": 17.42
+      "endSec": 17.42,
+      "zh": "对住在“音乐之都”维也纳的人来说尤其如此。"
     },
     {
       "id": "intermediate-003-005",
       "text": "Being the home of Mozart, this city is the birthplace of classical music and the waltz.",
       "startSec": 17.94,
-      "endSec": 23.94
+      "endSec": 23.94,
+      "zh": "这座城市是莫扎特的故乡，也是古典音乐和华尔兹的发源地。"
     },
     {
       "id": "intermediate-003-006",
       "text": "Music fills the air in Vienna.",
       "startSec": 24.62,
-      "endSec": 26.7
+      "endSec": 26.7,
+      "zh": "维也纳处处弥漫着音乐。"
     },
     {
       "id": "intermediate-003-007",
       "text": "Going to public concerts is often free of charge.",
       "startSec": 27.2,
-      "endSec": 30.44
+      "endSec": 30.44,
+      "zh": "去听公开音乐会常常是免费的。"
     },
     {
       "id": "intermediate-003-008",
       "text": "And don't forget, Vienna is also home to the world-famous Vienna Boys' Choir.",
       "startSec": 30.98,
-      "endSec": 36.34
+      "endSec": 36.34,
+      "zh": "还有，别忘了，维也纳也是世界闻名的维也纳童声合唱团的所在地。"
     },
     {
       "id": "intermediate-003-009",
       "text": "No wonder people say Austria is always alive with the sound of music.",
       "startSec": 36.72,
-      "endSec": 41.62
+      "endSec": 41.62,
+      "zh": "难怪人们说奥地利总是回荡着音乐之声。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "e767773ffdce73261a1bc5df195197891855d947356e4d3e57a273092d146ed8",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三课。\n音乐之都。\n听音乐是全世界许多人最喜爱的消遣。\n对住在“音乐之都”维也纳的人来说尤其如此。\n这座城市是莫扎特的故乡，也是古典音乐和华尔兹的发源地。\n维也纳处处弥漫着音乐。\n去听公开音乐会常常是免费的。\n还有，别忘了，维也纳也是世界闻名的维也纳童声合唱团的所在地。\n难怪人们说奥地利总是回荡着音乐之声。",
+  "titleZh": "音乐之都"
 }

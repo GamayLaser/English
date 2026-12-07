@@ -11,55 +11,64 @@
       "id": "beginner-081-001",
       "text": "Lesson 81, a heavy price to pay.",
       "startSec": 1.88,
-      "endSec": 5.12
+      "endSec": 5.12,
+      "zh": "第八十一课，惨重的代价。"
     },
     {
       "id": "beginner-081-002",
       "text": "Tom's father died of lung cancer.",
       "startSec": 6.44,
-      "endSec": 8.66
+      "endSec": 8.66,
+      "zh": "汤姆的父亲死于肺癌。"
     },
     {
       "id": "beginner-081-003",
       "text": "He couldn't stop smoking.",
       "startSec": 9.08,
-      "endSec": 10.8
+      "endSec": 10.8,
+      "zh": "他戒不掉烟。"
     },
     {
       "id": "beginner-081-004",
       "text": "He tried quitting several times.",
       "startSec": 11.42,
-      "endSec": 13.46
+      "endSec": 13.46,
+      "zh": "他试过好几次戒烟。"
     },
     {
       "id": "beginner-081-005",
       "text": "However, whenever he saw someone smoking, he couldn't resist lighting up.",
       "startSec": 13.82,
-      "endSec": 19.64
+      "endSec": 19.64,
+      "zh": "可是每当看到别人抽烟，他就忍不住点上。"
     },
     {
       "id": "beginner-081-006",
       "text": "In the end, he gave up trying.",
       "startSec": 20.38,
-      "endSec": 22.84
+      "endSec": 22.84,
+      "zh": "最后，他放弃了。"
     },
     {
       "id": "beginner-081-007",
       "text": "It was no use stopping, one day and starting again the next.",
       "startSec": 23.42,
-      "endSec": 27.72
+      "endSec": 27.72,
+      "zh": "今天戒、明天又抽，根本没用。"
     },
     {
       "id": "beginner-081-008",
       "text": "He enjoyed smoking too much.",
       "startSec": 28.4,
-      "endSec": 30.44
+      "endSec": 30.44,
+      "zh": "他太爱抽烟了。"
     },
     {
       "id": "beginner-081-009",
       "text": "He certainly paid a heavy price though.",
       "startSec": 31.0,
-      "endSec": 33.48
+      "endSec": 33.48,
+      "zh": "不过，他确实付出了惨重的代价。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "54bca30b64fb9d7b7e8625d82bf2802acd95becf02c1faae57f9175ba3917a70",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八十一课，惨重的代价。\n汤姆的父亲死于肺癌。\n他戒不掉烟。\n他试过好几次戒烟。\n可是每当看到别人抽烟，他就忍不住点上。\n最后，他放弃了。\n今天戒、明天又抽，根本没用。\n他太爱抽烟了。\n不过，他确实付出了惨重的代价。",
+  "titleZh": "惨重的代价"
 }

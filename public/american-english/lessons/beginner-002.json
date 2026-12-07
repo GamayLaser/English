@@ -11,73 +11,85 @@
       "id": "beginner-002-001",
       "text": "Lesson 2.",
       "startSec": 1.46,
-      "endSec": 2.44
+      "endSec": 2.44,
+      "zh": "第二课。"
     },
     {
       "id": "beginner-002-002",
       "text": "Nice to meet you.",
       "startSec": 3.0,
-      "endSec": 4.2
+      "endSec": 4.2,
+      "zh": "幸会。"
     },
     {
       "id": "beginner-002-003",
       "text": "Hi.",
       "startSec": 4.74,
-      "endSec": 5.26
+      "endSec": 5.26,
+      "zh": "嗨。"
     },
     {
       "id": "beginner-002-004",
       "text": "My name is Mike.",
       "startSec": 5.66,
-      "endSec": 6.76
+      "endSec": 6.76,
+      "zh": "我叫迈克。"
     },
     {
       "id": "beginner-002-005",
       "text": "Hi.",
       "startSec": 7.1,
-      "endSec": 7.83
+      "endSec": 7.83,
+      "zh": "嗨。"
     },
     {
       "id": "beginner-002-006",
       "text": "I'm Nancy.",
       "startSec": 7.83,
-      "endSec": 8.56
+      "endSec": 8.56,
+      "zh": "我是南希。"
     },
     {
       "id": "beginner-002-007",
       "text": "Nice to meet you.",
       "startSec": 8.72,
-      "endSec": 9.7
+      "endSec": 9.7,
+      "zh": "很高兴认识你。"
     },
     {
       "id": "beginner-002-008",
       "text": "Nice to meet you, too.",
       "startSec": 10.08,
-      "endSec": 11.56
+      "endSec": 11.56,
+      "zh": "我也很高兴认识你。"
     },
     {
       "id": "beginner-002-009",
       "text": "Where are you from?",
       "startSec": 11.84,
-      "endSec": 12.92
+      "endSec": 12.92,
+      "zh": "你是哪里人？"
     },
     {
       "id": "beginner-002-010",
       "text": "I'm from Shanghai.",
       "startSec": 13.62,
-      "endSec": 14.68
+      "endSec": 14.68,
+      "zh": "我是上海人。"
     },
     {
       "id": "beginner-002-011",
       "text": "And you?",
       "startSec": 14.92,
-      "endSec": 15.38
+      "endSec": 15.38,
+      "zh": "你呢？"
     },
     {
       "id": "beginner-002-012",
       "text": "I'm from Chicago.",
       "startSec": 15.74,
-      "endSec": 17.0
+      "endSec": 17.0,
+      "zh": "我是芝加哥人。"
     }
   ],
   "quality": {
@@ -85,5 +97,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "04fed59a35a6c4d24305c3c59bfd527edfc91477e0c1b55540193b1ecbc24c33",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二课。\n幸会。\n嗨。\n我叫迈克。\n嗨。\n我是南希。\n很高兴认识你。\n我也很高兴认识你。\n你是哪里人？\n我是上海人。\n你呢？\n我是芝加哥人。",
+  "titleZh": "幸会"
 }

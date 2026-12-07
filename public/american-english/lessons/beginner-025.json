@@ -11,13 +11,15 @@
       "id": "beginner-025-001",
       "text": "lesson 25 my father my father does the same thing every morning he gets up at six o'clock he washes brushes his teeth and combs his hair then he puts on his clothes and eats breakfast at 630 he listens to the news on",
       "startSec": 1.18,
-      "endSec": 21.81
+      "endSec": 21.81,
+      "zh": "第二十五课 我的父亲 我父亲每天早上都做同样的事。他六点起床，洗脸、刷牙、梳头，然后穿好衣服，六点半吃早饭。他听收音机里的新闻，"
     },
     {
       "id": "beginner-025-002",
       "text": "the radio at exactly seven o'clock he leaves the house my father has very regular habits.",
       "startSec": 21.81,
-      "endSec": 30.04
+      "endSec": 30.04,
+      "zh": "正好七点时出门。我父亲的作息非常规律。"
     }
   ],
   "quality": {
@@ -25,5 +27,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "51b94339313ce0d6959d7bc80a2b53a91bd313de8814fcd64b9ea57f91efc93a",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十五课 我的父亲 我父亲每天早上都做同样的事。他六点起床，洗脸、刷牙、梳头，然后穿好衣服，六点半吃早饭。他听收音机里的新闻，\n正好七点时出门。我父亲的作息非常规律。",
+  "titleZh": "我的父亲"
 }

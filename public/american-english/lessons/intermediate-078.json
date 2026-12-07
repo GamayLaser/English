@@ -11,91 +11,106 @@
       "id": "intermediate-078-001",
       "text": "Lesson 78.",
       "startSec": 3.68,
-      "endSec": 5.02
+      "endSec": 5.02,
+      "zh": "第七十八课。"
     },
     {
       "id": "intermediate-078-002",
       "text": "Believe it or not.",
       "startSec": 5.32,
-      "endSec": 6.74
+      "endSec": 6.74,
+      "zh": "信不信由你。"
     },
     {
       "id": "intermediate-078-003",
       "text": "My friend Andy is talking to his girlfriend Jenny about what I said in the previous lesson.",
       "startSec": 8.04,
-      "endSec": 13.4
+      "endSec": 13.4,
+      "zh": "我朋友安迪在跟女朋友珍妮聊上一课我说的那件事。"
     },
     {
       "id": "intermediate-078-004",
       "text": "So, who did you go to the movies with?",
       "startSec": 14.1,
-      "endSec": 16.8
+      "endSec": 16.8,
+      "zh": "那你说，你跟谁去看电影了？"
     },
     {
       "id": "intermediate-078-005",
       "text": "Nobody.",
       "startSec": 17.02,
-      "endSec": 17.88
+      "endSec": 17.88,
+      "zh": "没跟谁。"
     },
     {
       "id": "intermediate-078-006",
       "text": "What do you mean nobody?",
       "startSec": 18.46,
-      "endSec": 20.07
+      "endSec": 20.07,
+      "zh": "什么叫没跟谁？"
     },
     {
       "id": "intermediate-078-007",
       "text": "Don't shout at me.",
       "startSec": 20.07,
-      "endSec": 21.62
+      "endSec": 21.62,
+      "zh": "别冲我吼。"
     },
     {
       "id": "intermediate-078-008",
       "text": "Allow me to explain.",
       "startSec": 21.88,
-      "endSec": 23.38
+      "endSec": 23.38,
+      "zh": "让我解释。"
     },
     {
       "id": "intermediate-078-009",
       "text": "I'm waiting.",
       "startSec": 23.92,
-      "endSec": 24.72
+      "endSec": 24.72,
+      "zh": "我等着。"
     },
     {
       "id": "intermediate-078-010",
       "text": "Uh, that was my, uh, brother.",
       "startSec": 25.22,
-      "endSec": 28.04
+      "endSec": 28.04,
+      "zh": "呃，那是我，呃，我弟弟。"
     },
     {
       "id": "intermediate-078-011",
       "text": "Do you expect me to believe that?",
       "startSec": 28.42,
-      "endSec": 30.28
+      "endSec": 30.28,
+      "zh": "你指望我相信吗？"
     },
     {
       "id": "intermediate-078-012",
       "text": "You can believe what you want.",
       "startSec": 30.48,
-      "endSec": 32.22
+      "endSec": 32.22,
+      "zh": "你爱信不信。"
     },
     {
       "id": "intermediate-078-013",
       "text": "I'll never get you to tell me the truth, I guess.",
       "startSec": 32.5,
-      "endSec": 35.42
+      "endSec": 35.42,
+      "zh": "我看你永远不会跟我说实话。"
     },
     {
       "id": "intermediate-078-014",
       "text": "Why don't you believe me?",
       "startSec": 35.66,
-      "endSec": 37.26
+      "endSec": 37.26,
+      "zh": "你怎么不信我？"
     },
     {
       "id": "intermediate-078-015",
       "text": "Because I had dinner with your brother last night.",
       "startSec": 37.64,
-      "endSec": 40.18
+      "endSec": 40.18,
+      "zh": "因为我昨晚跟你弟弟一起吃的晚饭。"
     }
   ],
   "quality": {
@@ -103,5 +118,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "4ca0ce3a6466d30f9f93eb4243bff33e0cbdcd80dc79662591849ae0c4d30354",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十八课。\n信不信由你。\n我朋友安迪在跟女朋友珍妮聊上一课我说的那件事。\n那你说，你跟谁去看电影了？\n没跟谁。\n什么叫没跟谁？\n别冲我吼。\n让我解释。\n我等着。\n呃，那是我，呃，我弟弟。\n你指望我相信吗？\n你爱信不信。\n我看你永远不会跟我说实话。\n你怎么不信我？\n因为我昨晚跟你弟弟一起吃的晚饭。",
+  "titleZh": "信不信由你"
 }

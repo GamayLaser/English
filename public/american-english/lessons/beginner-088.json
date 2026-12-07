@@ -11,43 +11,50 @@
       "id": "beginner-088-001",
       "text": "Lesson 88.",
       "startSec": 1.48,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "第八十八课。"
     },
     {
       "id": "beginner-088-002",
       "text": "You need a vacation.",
       "startSec": 2.82,
-      "endSec": 4.24
+      "endSec": 4.24,
+      "zh": "你需要度个假。"
     },
     {
       "id": "beginner-088-003",
       "text": "What's the matter, Luke?",
       "startSec": 5.24,
-      "endSec": 6.56
+      "endSec": 6.56,
+      "zh": "怎么了，卢克？"
     },
     {
       "id": "beginner-088-004",
       "text": "You look stressed out.",
       "startSec": 6.64,
-      "endSec": 8.14
+      "endSec": 8.14,
+      "zh": "你看起来压力很大。"
     },
     {
       "id": "beginner-088-005",
       "text": "I'm under a lot of pressure at work.",
       "startSec": 8.82,
-      "endSec": 10.94
+      "endSec": 10.94,
+      "zh": "我工作压力很大。"
     },
     {
       "id": "beginner-088-006",
       "text": "You need a long vacation.",
       "startSec": 11.46,
-      "endSec": 13.22
+      "endSec": 13.22,
+      "zh": "你需要休个长假。"
     },
     {
       "id": "beginner-088-007",
       "text": "I know, but I really don't have the time.",
       "startSec": 13.7,
-      "endSec": 16.38
+      "endSec": 16.38,
+      "zh": "我知道，可我真的没时间。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "f2f69815dd2bd55d8eb70c846063dab9ccd4e87ea204ac945056b60ca22eab69",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八十八课。\n你需要度个假。\n怎么了，卢克？\n你看起来压力很大。\n我工作压力很大。\n你需要休个长假。\n我知道，可我真的没时间。",
+  "titleZh": "你需要度个假"
 }

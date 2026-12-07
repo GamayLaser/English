@@ -11,43 +11,50 @@
       "id": "beginner-053-001",
       "text": "Lesson 53,",
       "startSec": 1.1,
-      "endSec": 2.56
+      "endSec": 2.56,
+      "zh": "第五十三课，乡间生活。"
     },
     {
       "id": "beginner-053-002",
       "text": "Country Life My parents prefer to live in the country.",
       "startSec": 2.82,
-      "endSec": 7.0
+      "endSec": 7.0,
+      "zh": "我父母更喜欢住在乡下。"
     },
     {
       "id": "beginner-053-003",
       "text": "The streets there are cleaner,",
       "startSec": 7.32,
-      "endSec": 9.08
+      "endSec": 9.08,
+      "zh": "那里的街道更干净，"
     },
     {
       "id": "beginner-053-004",
       "text": "the air is fresher, and the people are nicer and friendlier.",
       "startSec": 9.46,
-      "endSec": 13.08
+      "endSec": 13.08,
+      "zh": "空气更新鲜，人也更善良、更友好。"
     },
     {
       "id": "beginner-053-005",
       "text": "Besides, it is busier and noisier in the city.",
       "startSec": 13.62,
-      "endSec": 16.82
+      "endSec": 16.82,
+      "zh": "再说，城市里更忙碌，也更吵。"
     },
     {
       "id": "beginner-053-006",
       "text": "But above all, it is safer to live in the country.",
       "startSec": 17.34,
-      "endSec": 20.54
+      "endSec": 20.54,
+      "zh": "但最重要的是，住在乡下更安全。"
     },
     {
       "id": "beginner-053-007",
       "text": "My parents believe in saying, safety first.",
       "startSec": 21.12,
-      "endSec": 24.06
+      "endSec": 24.06,
+      "zh": "我父母信奉一句话：安全第一。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "197493802ae11a2a0113c39dcda04090b3b17763074acd45f350f98f170aed91",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十三课，乡间生活。\n我父母更喜欢住在乡下。\n那里的街道更干净，\n空气更新鲜，人也更善良、更友好。\n再说，城市里更忙碌，也更吵。\n但最重要的是，住在乡下更安全。\n我父母信奉一句话：安全第一。",
+  "titleZh": "乡间生活"
 }

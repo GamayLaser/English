@@ -11,67 +11,78 @@
       "id": "beginner-033-001",
       "text": "Lesson 33.",
       "startSec": 1.18,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "第三十三课。"
     },
     {
       "id": "beginner-033-002",
       "text": "She wants to wear something formal.",
       "startSec": 2.9,
-      "endSec": 5.36
+      "endSec": 5.36,
+      "zh": "她想穿正式一点的衣服。"
     },
     {
       "id": "beginner-033-003",
       "text": "Judy is looking for something nice to wear for a job interview.",
       "startSec": 6.6,
-      "endSec": 10.7
+      "endSec": 10.7,
+      "zh": "朱迪在找一身得体的衣服去面试。"
     },
     {
       "id": "beginner-033-004",
       "text": "She wants to wear something formal.",
       "startSec": 11.48,
-      "endSec": 13.84
+      "endSec": 13.84,
+      "zh": "她想穿得正式一些。"
     },
     {
       "id": "beginner-033-005",
       "text": "Unfortunately, she doesn't have anything except casual clothes.",
       "startSec": 14.58,
-      "endSec": 19.14
+      "endSec": 19.14,
+      "zh": "可惜她除了休闲装，什么也没有。"
     },
     {
       "id": "beginner-033-006",
       "text": "Judy is worried.",
       "startSec": 19.84,
-      "endSec": 20.94
+      "endSec": 20.94,
+      "zh": "朱迪很着急。"
     },
     {
       "id": "beginner-033-007",
       "text": "She has nothing suitable to wear.",
       "startSec": 21.6,
-      "endSec": 24.04
+      "endSec": 24.04,
+      "zh": "她没有合适的衣服可穿。"
     },
     {
       "id": "beginner-033-008",
       "text": "So, she puts on her best casual clothes.",
       "startSec": 24.58,
-      "endSec": 27.5
+      "endSec": 27.5,
+      "zh": "于是，她穿上了自己最好的一套休闲装。"
     },
     {
       "id": "beginner-033-009",
       "text": "She goes to the interview.",
       "startSec": 28.02,
-      "endSec": 29.29
+      "endSec": 29.29,
+      "zh": "她去参加面试了。"
     },
     {
       "id": "beginner-033-010",
       "text": "Guess what?",
       "startSec": 29.29,
-      "endSec": 30.82
+      "endSec": 30.82,
+      "zh": "你猜怎么样？"
     },
     {
       "id": "beginner-033-011",
       "text": "Judy gets the job!",
       "startSec": 31.32,
-      "endSec": 33.02
+      "endSec": 33.02,
+      "zh": "朱迪被录用了！"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "78fe1fd94f6b85d20d9af9c19fdf8220128c97e98b66145a1514cf7763fbcbba",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十三课。\n她想穿正式一点的衣服。\n朱迪在找一身得体的衣服去面试。\n她想穿得正式一些。\n可惜她除了休闲装，什么也没有。\n朱迪很着急。\n她没有合适的衣服可穿。\n于是，她穿上了自己最好的一套休闲装。\n她去参加面试了。\n你猜怎么样？\n朱迪被录用了！",
+  "titleZh": "她想穿正式的衣服"
 }

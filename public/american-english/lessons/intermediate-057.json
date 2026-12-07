@@ -11,61 +11,71 @@
       "id": "intermediate-057-001",
       "text": "Lesson 57,",
       "startSec": 3.78,
-      "endSec": 5.26
+      "endSec": 5.26,
+      "zh": "第五十七课，"
     },
     {
       "id": "intermediate-057-002",
       "text": "New Asian Generation.",
       "startSec": 5.64,
-      "endSec": 7.68
+      "endSec": 7.68,
+      "zh": "亚洲新生代。"
     },
     {
       "id": "intermediate-057-003",
       "text": "In the past, the children of Asia had very few choices.",
       "startSec": 8.94,
-      "endSec": 13.02
+      "endSec": 13.02,
+      "zh": "过去，亚洲的孩子没什么选择。"
     },
     {
       "id": "intermediate-057-004",
       "text": "A son would usually follow in his father's footsteps and do the same kind of job as his father.",
       "startSec": 13.44,
-      "endSec": 19.58
+      "endSec": 19.58,
+      "zh": "儿子通常子承父业，干跟父亲一样的活。"
     },
     {
       "id": "intermediate-057-005",
       "text": "But now, young people have higher education, which opens doors to new kinds of jobs.",
       "startSec": 20.02,
-      "endSec": 25.94
+      "endSec": 25.94,
+      "zh": "可现在，年轻人受过高等教育，新工作的大门向他们敞开。"
     },
     {
       "id": "intermediate-057-006",
       "text": "TV exposes kids to new ideas from other countries.",
       "startSec": 26.4,
-      "endSec": 30.02
+      "endSec": 30.02,
+      "zh": "电视让孩子接触到来自其他国家的新观念。"
     },
     {
       "id": "intermediate-057-007",
       "text": "So, the younger generation of Asians are doing things their parents never dreamed of.",
       "startSec": 30.02,
-      "endSec": 36.16
+      "endSec": 36.16,
+      "zh": "于是，年轻一代的亚洲人做着父母做梦都想不到的事。"
     },
     {
       "id": "intermediate-057-008",
       "text": "They're investing in stocks or dyeing their hair purple.",
       "startSec": 36.58,
-      "endSec": 40.02
+      "endSec": 40.02,
+      "zh": "他们炒股，把头发染成紫色。"
     },
     {
       "id": "intermediate-057-009",
       "text": "Unfortunately, some are also getting into trouble with sex and drugs.",
       "startSec": 40.52,
-      "endSec": 45.38
+      "endSec": 45.38,
+      "zh": "不幸的是，有些人还沾上了性乱和毒品。"
     },
     {
       "id": "intermediate-057-010",
       "text": "Asian parents whose children are doing all this do have a reason to be worried.",
       "startSec": 45.82,
-      "endSec": 50.7
+      "endSec": 50.7,
+      "zh": "孩子在做这些事的亚洲父母，确实有理由担心。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "18dffff145386d0d4f965c330fba99d5d6dd76bb8ca8c2417cc198daeaf6db30",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十七课，\n亚洲新生代。\n过去，亚洲的孩子没什么选择。\n儿子通常子承父业，干跟父亲一样的活。\n可现在，年轻人受过高等教育，新工作的大门向他们敞开。\n电视让孩子接触到来自其他国家的新观念。\n于是，年轻一代的亚洲人做着父母做梦都想不到的事。\n他们炒股，把头发染成紫色。\n不幸的是，有些人还沾上了性乱和毒品。\n孩子在做这些事的亚洲父母，确实有理由担心。",
+  "titleZh": "亚洲新生代"
 }

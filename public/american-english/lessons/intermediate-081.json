@@ -11,61 +11,71 @@
       "id": "intermediate-081-001",
       "text": "LESSON 81.",
       "startSec": 3.7,
-      "endSec": 4.98
+      "endSec": 4.98,
+      "zh": "第八十一课。"
     },
     {
       "id": "intermediate-081-002",
       "text": "STOP TO SMELL THE FLOWERS In the hustle and bustle of modern day life, people seldom stop to enjoy the beauty of nature.",
       "startSec": 5.4,
-      "endSec": 14.4
+      "endSec": 14.4,
+      "zh": "驻足片刻闻花香 在忙碌喧嚣的现代生活中，人们很少停下来欣赏大自然的美。"
     },
     {
       "id": "intermediate-081-003",
       "text": "Ask yourself how many times you have listened to the birds sing.",
       "startSec": 15.16,
-      "endSec": 18.52
+      "endSec": 18.52,
+      "zh": "问问自己，你听过多少次鸟鸣？"
     },
     {
       "id": "intermediate-081-004",
       "text": "And when was the last time you looked at the sparkling stars twinkle in the sky?",
       "startSec": 19.16,
-      "endSec": 23.5
+      "endSec": 23.5,
+      "zh": "上一次抬头看天上闪烁的星星是什么时候？"
     },
     {
       "id": "intermediate-081-005",
       "text": "Time flies and life is short.",
       "startSec": 24.16,
-      "endSec": 26.38
+      "endSec": 26.38,
+      "zh": "时光飞逝，人生短暂。"
     },
     {
       "id": "intermediate-081-006",
       "text": "So don't forget to stop and smell the flowers.",
       "startSec": 26.86,
-      "endSec": 29.68
+      "endSec": 29.68,
+      "zh": "所以，别忘了停下来闻闻花香。"
     },
     {
       "id": "intermediate-081-007",
       "text": "In our eagerness to make a living, we often forget about our quality of life.",
       "startSec": 30.82,
-      "endSec": 35.42
+      "endSec": 35.42,
+      "zh": "我们一心忙着谋生，常常忘了生活的品质。"
     },
     {
       "id": "intermediate-081-008",
       "text": "Too often you hear people say, I'm too busy, for this or that.",
       "startSec": 35.88,
-      "endSec": 40.4
+      "endSec": 40.4,
+      "zh": "你常听人说：我太忙了，没空做这做那。"
     },
     {
       "id": "intermediate-081-009",
       "text": "What a shame!",
       "startSec": 40.98,
-      "endSec": 41.94
+      "endSec": 41.94,
+      "zh": "真可惜！"
     },
     {
       "id": "intermediate-081-010",
       "text": "One day, when they do find time to stop to smell the flowers, it might be too late.",
       "startSec": 42.56,
-      "endSec": 48.02
+      "endSec": 48.02,
+      "zh": "等到有一天他们真有空停下来闻花香时，也许已经太晚了。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "a5a1da70708ef2b4c322919cb24cfe1f277183dccb07ce9fae53de105db1d62b",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八十一课。\n驻足片刻闻花香 在忙碌喧嚣的现代生活中，人们很少停下来欣赏大自然的美。\n问问自己，你听过多少次鸟鸣？\n上一次抬头看天上闪烁的星星是什么时候？\n时光飞逝，人生短暂。\n所以，别忘了停下来闻闻花香。\n我们一心忙着谋生，常常忘了生活的品质。\n你常听人说：我太忙了，没空做这做那。\n真可惜！\n等到有一天他们真有空停下来闻花香时，也许已经太晚了。",
+  "titleZh": "驻足片刻闻花香"
 }

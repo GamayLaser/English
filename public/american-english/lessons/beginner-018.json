@@ -11,73 +11,85 @@
       "id": "beginner-018-001",
       "text": "Lesson 18.",
       "startSec": 1.54,
-      "endSec": 2.68
+      "endSec": 2.68,
+      "zh": "第十八课。"
     },
     {
       "id": "beginner-018-002",
       "text": "Is it near the post office?",
       "startSec": 3.46,
-      "endSec": 5.18
+      "endSec": 5.18,
+      "zh": "就在邮局附近吗？"
     },
     {
       "id": "beginner-018-003",
       "text": "Excuse me.",
       "startSec": 6.6,
-      "endSec": 7.5
+      "endSec": 7.5,
+      "zh": "打扰一下。"
     },
     {
       "id": "beginner-018-004",
       "text": "Can you tell me the way to the train station, please?",
       "startSec": 7.68,
-      "endSec": 10.52
+      "endSec": 10.52,
+      "zh": "请问去火车站怎么走？"
     },
     {
       "id": "beginner-018-005",
       "text": "Sure.",
       "startSec": 11.1,
-      "endSec": 11.72
+      "endSec": 11.72,
+      "zh": "没问题。"
     },
     {
       "id": "beginner-018-006",
       "text": "It's only three blocks down the street.",
       "startSec": 12.12,
-      "endSec": 14.28
+      "endSec": 14.28,
+      "zh": "沿这条街走三个街区就到了。"
     },
     {
       "id": "beginner-018-007",
       "text": "Is it near the post office?",
       "startSec": 14.86,
-      "endSec": 16.5
+      "endSec": 16.5,
+      "zh": "在邮局附近吗？"
     },
     {
       "id": "beginner-018-008",
       "text": "No.",
       "startSec": 16.9,
-      "endSec": 17.32
+      "endSec": 17.32,
+      "zh": "不在。"
     },
     {
       "id": "beginner-018-009",
       "text": "It's next to the fire station.",
       "startSec": 17.68,
-      "endSec": 19.58
+      "endSec": 19.58,
+      "zh": "在消防站旁边。"
     },
     {
       "id": "beginner-018-010",
       "text": "Oh, I see.",
       "startSec": 19.96,
-      "endSec": 20.86
+      "endSec": 20.86,
+      "zh": "哦，我知道了。"
     },
     {
       "id": "beginner-018-011",
       "text": "Thanks.",
       "startSec": 20.86,
-      "endSec": 21.5
+      "endSec": 21.5,
+      "zh": "谢谢。"
     },
     {
       "id": "beginner-018-012",
       "text": "You're welcome.",
       "startSec": 21.76,
-      "endSec": 22.5
+      "endSec": 22.5,
+      "zh": "不客气。"
     }
   ],
   "quality": {
@@ -85,5 +97,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "8867923a44c9ed9efefe647b951ec98c4819563b1b4714780b3ac4fe041e017d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十八课。\n就在邮局附近吗？\n打扰一下。\n请问去火车站怎么走？\n没问题。\n沿这条街走三个街区就到了。\n在邮局附近吗？\n不在。\n在消防站旁边。\n哦，我知道了。\n谢谢。\n不客气。",
+  "titleZh": "就在邮局附近吗？"
 }

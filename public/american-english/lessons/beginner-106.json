@@ -11,37 +11,43 @@
       "id": "beginner-106-001",
       "text": "Lesson 106.",
       "startSec": 1.44,
-      "endSec": 3.12
+      "endSec": 3.12,
+      "zh": "第一百零六课。"
     },
     {
       "id": "beginner-106-002",
       "text": "Litterbugs.",
       "startSec": 3.58,
-      "endSec": 4.46
+      "endSec": 4.46,
+      "zh": "垃圾虫。"
     },
     {
       "id": "beginner-106-003",
       "text": "Why is there so much garbage in the street, Mom?",
       "startSec": 4.78,
-      "endSec": 7.82
+      "endSec": 7.82,
+      "zh": "妈，街上怎么这么多垃圾？"
     },
     {
       "id": "beginner-106-004",
       "text": "Because there are many litterbugs.",
       "startSec": 8.52,
-      "endSec": 11.04
+      "endSec": 11.04,
+      "zh": "因为有很多乱丢垃圾的人。"
     },
     {
       "id": "beginner-106-005",
       "text": "What are litterbugs?",
       "startSec": 11.8,
-      "endSec": 13.34
+      "endSec": 13.34,
+      "zh": "什么叫乱丢垃圾的人？"
     },
     {
       "id": "beginner-106-006",
       "text": "They're people who don't put their rubbish in trash cans.",
       "startSec": 13.9,
-      "endSec": 17.42
+      "endSec": 17.42,
+      "zh": "就是那些不把垃圾扔进垃圾桶的人。"
     }
   ],
   "quality": {
@@ -49,5 +55,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "f50af29582e18cdd27dfcdc5d296ead7a1a9ddb38936f4911680d18747c21ef6",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零六课。\n垃圾虫。\n妈，街上怎么这么多垃圾？\n因为有很多乱丢垃圾的人。\n什么叫乱丢垃圾的人？\n就是那些不把垃圾扔进垃圾桶的人。",
+  "titleZh": "垃圾虫"
 }

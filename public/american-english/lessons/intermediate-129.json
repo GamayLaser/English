@@ -11,79 +11,92 @@
       "id": "intermediate-129-001",
       "text": "Lesson 129.",
       "startSec": 4.06,
-      "endSec": 6.14
+      "endSec": 6.14,
+      "zh": "第一百二十九课。"
     },
     {
       "id": "intermediate-129-002",
       "text": "Dog Days Off Have you ever made an excuse for not going to work?",
       "startSec": 6.52,
-      "endSec": 11.9
+      "endSec": 11.9,
+      "zh": "爱犬假 你请过假不去上班吗？"
     },
     {
       "id": "intermediate-129-003",
       "text": "I guess most people have.",
       "startSec": 12.68,
-      "endSec": 14.28
+      "endSec": 14.28,
+      "zh": "我猜大多数人都请过。"
     },
     {
       "id": "intermediate-129-004",
       "text": "But have you ever called in for a day off because your dog is sick?",
       "startSec": 14.74,
-      "endSec": 18.3
+      "endSec": 18.3,
+      "zh": "可你请过假说自家狗病了吗？"
     },
     {
       "id": "intermediate-129-005",
       "text": "I bet you haven't.",
       "startSec": 18.78,
-      "endSec": 19.84
+      "endSec": 19.84,
+      "zh": "我敢说没有。"
     },
     {
       "id": "intermediate-129-006",
       "text": "Most people wouldn't have the guts.",
       "startSec": 20.3,
-      "endSec": 22.08
+      "endSec": 22.08,
+      "zh": "大多数人没这个胆。"
     },
     {
       "id": "intermediate-129-007",
       "text": "However, some companies in New Zealand find this as an acceptable reason for taking a day off.",
       "startSec": 22.94,
-      "endSec": 28.62
+      "endSec": 28.62,
+      "zh": "不过，新西兰有些公司认为这是可以接受的请假理由。"
     },
     {
       "id": "intermediate-129-008",
       "text": "It is counted as paid sick leave.",
       "startSec": 29.14,
-      "endSec": 31.16
+      "endSec": 31.16,
+      "zh": "它算作带薪病假。"
     },
     {
       "id": "intermediate-129-009",
       "text": "The reason, they say, is simple.",
       "startSec": 31.74,
-      "endSec": 33.44
+      "endSec": 33.44,
+      "zh": "他们说，理由很简单。"
     },
     {
       "id": "intermediate-129-010",
       "text": "A sick dog is as much a dependent as a sick child.",
       "startSec": 33.94,
-      "endSec": 37.44
+      "endSec": 37.44,
+      "zh": "生病的狗跟生病的孩子一样，都是要照顾的。"
     },
     {
       "id": "intermediate-129-011",
       "text": "That makes plenty of sense, doesn't it?",
       "startSec": 38.04,
-      "endSec": 40.04
+      "endSec": 40.04,
+      "zh": "这话很有道理，对吧？"
     },
     {
       "id": "intermediate-129-012",
       "text": "This is now known in New Zealand as Dog Days Off.",
       "startSec": 41.08,
-      "endSec": 44.42
+      "endSec": 44.42,
+      "zh": "在新西兰，这现在叫“爱犬假”。"
     },
     {
       "id": "intermediate-129-013",
       "text": "I wonder what the bosses in Taiwan will say if someone calls in for a Dog Day Off.",
       "startSec": 45.22,
-      "endSec": 50.56
+      "endSec": 50.56,
+      "zh": "不知道在台湾，要是有人请“爱犬假”，老板会怎么说。"
     }
   ],
   "quality": {
@@ -91,5 +104,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "a26a4c4265b1ec16fca9a308a447bd25e31e4b417e42da771aad01c8bc06fc9e",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十九课。\n爱犬假 你请过假不去上班吗？\n我猜大多数人都请过。\n可你请过假说自家狗病了吗？\n我敢说没有。\n大多数人没这个胆。\n不过，新西兰有些公司认为这是可以接受的请假理由。\n它算作带薪病假。\n他们说，理由很简单。\n生病的狗跟生病的孩子一样，都是要照顾的。\n这话很有道理，对吧？\n在新西兰，这现在叫“爱犬假”。\n不知道在台湾，要是有人请“爱犬假”，老板会怎么说。",
+  "titleZh": "爱犬假"
 }

@@ -11,67 +11,78 @@
       "id": "intermediate-055-001",
       "text": "Lesson 55.",
       "startSec": 3.82,
-      "endSec": 5.22
+      "endSec": 5.22,
+      "zh": "第五十五课。"
     },
     {
       "id": "intermediate-055-002",
       "text": "Life after death.",
       "startSec": 5.62,
-      "endSec": 7.1
+      "endSec": 7.1,
+      "zh": "死而复生。"
     },
     {
       "id": "intermediate-055-003",
       "text": "A 34-year-old married man who died recently had no children.",
       "startSec": 8.3,
-      "endSec": 12.86
+      "endSec": 12.86,
+      "zh": "一个三十四岁的已婚男子最近去世了，没有孩子。"
     },
     {
       "id": "intermediate-055-004",
       "text": "When he died, his wife was not pregnant either.",
       "startSec": 13.26,
-      "endSec": 16.3
+      "endSec": 16.3,
+      "zh": "他死的时候，妻子也没有怀孕。"
     },
     {
       "id": "intermediate-055-005",
       "text": "But now that he's dead, he has a chance of becoming a father.",
       "startSec": 16.88,
-      "endSec": 20.66
+      "endSec": 20.66,
+      "zh": "可现在他死了，反倒有机会当爸爸。"
     },
     {
       "id": "intermediate-055-006",
       "text": "How's that possible?",
       "startSec": 21.44,
-      "endSec": 22.7
+      "endSec": 22.7,
+      "zh": "这怎么可能？"
     },
     {
       "id": "intermediate-055-007",
       "text": "After a man dies, his sperm remains alive for some time.",
       "startSec": 23.68,
-      "endSec": 27.6
+      "endSec": 27.6,
+      "zh": "人死后，精子还能存活一段时间。"
     },
     {
       "id": "intermediate-055-008",
       "text": "In this case, the woman asked doctors to remove the sperm from her husband's body and store it in a sperm bank.",
       "startSec": 28.34,
-      "endSec": 34.92
+      "endSec": 34.92,
+      "zh": "在这件事里，那位妻子请医生从丈夫体内取出精子，存入精子库。"
     },
     {
       "id": "intermediate-055-009",
       "text": "Now, she can have the baby that she has wanted for a long time.",
       "startSec": 35.52,
-      "endSec": 39.3
+      "endSec": 39.3,
+      "zh": "现在，她可以生下自己盼望已久的孩子。"
     },
     {
       "id": "intermediate-055-010",
       "text": "She says it's as if her husband would come back to life again when the child is born.",
       "startSec": 39.82,
-      "endSec": 44.3
+      "endSec": 44.3,
+      "zh": "她说，孩子出生时，就像丈夫又活过来一样。"
     },
     {
       "id": "intermediate-055-011",
       "text": "If that is so, wouldn't that make her husband her son?",
       "startSec": 45.0,
-      "endSec": 48.7
+      "endSec": 48.7,
+      "zh": "要是这样，那她丈夫不就成了她儿子吗？"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "3eb985232ca331c81b0ddbc50398fad6557d7366b7c16a3d0a0d78de4913ec21",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十五课。\n死而复生。\n一个三十四岁的已婚男子最近去世了，没有孩子。\n他死的时候，妻子也没有怀孕。\n可现在他死了，反倒有机会当爸爸。\n这怎么可能？\n人死后，精子还能存活一段时间。\n在这件事里，那位妻子请医生从丈夫体内取出精子，存入精子库。\n现在，她可以生下自己盼望已久的孩子。\n她说，孩子出生时，就像丈夫又活过来一样。\n要是这样，那她丈夫不就成了她儿子吗？",
+  "titleZh": "死而复生"
 }

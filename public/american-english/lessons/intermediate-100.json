@@ -11,103 +11,120 @@
       "id": "intermediate-100-001",
       "text": "Lesson 100.",
       "startSec": 4.04,
-      "endSec": 5.5
+      "endSec": 5.5,
+      "zh": "第一百课。"
     },
     {
       "id": "intermediate-100-002",
       "text": "Stop Bullshitting.",
       "startSec": 5.64,
-      "endSec": 7.0
+      "endSec": 7.0,
+      "zh": "别瞎扯了。"
     },
     {
       "id": "intermediate-100-003",
       "text": "Candy is asking her friend, Rudy, why guys swear so much.",
       "startSec": 8.16,
-      "endSec": 12.46
+      "endSec": 12.46,
+      "zh": "坎迪在问朋友鲁迪，为什么男人这么爱说脏话。"
     },
     {
       "id": "intermediate-100-004",
       "text": "Why do guys swear so much?",
       "startSec": 13.42,
-      "endSec": 15.24
+      "endSec": 15.24,
+      "zh": "为什么男人这么爱说脏话？"
     },
     {
       "id": "intermediate-100-005",
       "text": "It adds colour and emphasis to language.",
       "startSec": 15.96,
-      "endSec": 18.36
+      "endSec": 18.36,
+      "zh": "脏话能让语言更有色彩、更有力度。"
     },
     {
       "id": "intermediate-100-006",
       "text": "Bullshit!",
       "startSec": 18.54,
-      "endSec": 19.36
+      "endSec": 19.36,
+      "zh": "瞎扯！"
     },
     {
       "id": "intermediate-100-007",
       "text": "People who swear don't have class.",
       "startSec": 19.62,
-      "endSec": 21.9
+      "endSec": 21.9,
+      "zh": "说脏话的人没品。"
     },
     {
       "id": "intermediate-100-008",
       "text": "See?",
       "startSec": 22.42,
-      "endSec": 22.98
+      "endSec": 22.98,
+      "zh": "看见没？"
     },
     {
       "id": "intermediate-100-009",
       "text": "You just said bullshit.",
       "startSec": 23.22,
-      "endSec": 24.62
+      "endSec": 24.62,
+      "zh": "你刚说了“瞎扯”。"
     },
     {
       "id": "intermediate-100-010",
       "text": "Bullshit isn't swearing, it's even in the dictionary.",
       "startSec": 24.74,
-      "endSec": 28.06
+      "endSec": 28.06,
+      "zh": "“瞎扯”不算脏话，词典里都收了呢。"
     },
     {
       "id": "intermediate-100-011",
       "text": "Sure it's swearing.",
       "startSec": 28.5,
-      "endSec": 29.74
+      "endSec": 29.74,
+      "zh": "当然算脏话。"
     },
     {
       "id": "intermediate-100-012",
       "text": "It simply means male cow manure.",
       "startSec": 29.74,
-      "endSec": 32.53
+      "endSec": 32.53,
+      "zh": "它不就是牛粪的意思吗？"
     },
     {
       "id": "intermediate-100-013",
       "text": "Then why don't you just say shit?",
       "startSec": 32.53,
-      "endSec": 35.36
+      "endSec": 35.36,
+      "zh": "那你怎么不干脆说“屎”？"
     },
     {
       "id": "intermediate-100-014",
       "text": "It's in the dictionary as well.",
       "startSec": 35.96,
-      "endSec": 37.6
+      "endSec": 37.6,
+      "zh": "那词典里也有啊。"
     },
     {
       "id": "intermediate-100-015",
       "text": "We're just going round in circles.",
       "startSec": 37.94,
-      "endSec": 39.94
+      "endSec": 39.94,
+      "zh": "我们这是在原地打转。"
     },
     {
       "id": "intermediate-100-016",
       "text": "Tell you what, if you stop saying shit, I'll stop saying bullshit.",
       "startSec": 40.94,
-      "endSec": 45.8
+      "endSec": 45.8,
+      "zh": "这样吧，你要是不说“屎”，我就不说“瞎扯”。"
     },
     {
       "id": "intermediate-100-017",
       "text": "Since they both aren't very nice things to say anyway, it's a deal.",
       "startSec": 46.58,
-      "endSec": 50.76
+      "endSec": 50.76,
+      "zh": "反正这两句话都不怎么好听，就这么说定了。"
     }
   ],
   "quality": {
@@ -115,5 +132,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "33345bb3d1ed69c5a13ff132e6933ac9b859b2332b580f8ea04f4c1eb853caa1",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百课。\n别瞎扯了。\n坎迪在问朋友鲁迪，为什么男人这么爱说脏话。\n为什么男人这么爱说脏话？\n脏话能让语言更有色彩、更有力度。\n瞎扯！\n说脏话的人没品。\n看见没？\n你刚说了“瞎扯”。\n“瞎扯”不算脏话，词典里都收了呢。\n当然算脏话。\n它不就是牛粪的意思吗？\n那你怎么不干脆说“屎”？\n那词典里也有啊。\n我们这是在原地打转。\n这样吧，你要是不说“屎”，我就不说“瞎扯”。\n反正这两句话都不怎么好听，就这么说定了。",
+  "titleZh": "别瞎扯了!"
 }

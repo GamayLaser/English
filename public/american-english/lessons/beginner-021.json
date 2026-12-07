@@ -11,85 +11,99 @@
       "id": "beginner-021-001",
       "text": "Lesson 21.",
       "startSec": 1.24,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "第二十一课。"
     },
     {
       "id": "beginner-021-002",
       "text": "I don't know anyone.",
       "startSec": 3.1,
-      "endSec": 4.56
+      "endSec": 4.56,
+      "zh": "我谁都不认识。"
     },
     {
       "id": "beginner-021-003",
       "text": "I don't know anyone at this party.",
       "startSec": 5.64,
-      "endSec": 7.76
+      "endSec": 7.76,
+      "zh": "这个聚会上我谁都不认识。"
     },
     {
       "id": "beginner-021-004",
       "text": "There's a strange man.",
       "startSec": 8.58,
-      "endSec": 9.82
+      "endSec": 9.82,
+      "zh": "有个陌生的男人。"
     },
     {
       "id": "beginner-021-005",
       "text": "He has a big nose and small ears.",
       "startSec": 10.52,
-      "endSec": 12.94
+      "endSec": 12.94,
+      "zh": "他鼻子很大，耳朵很小。"
     },
     {
       "id": "beginner-021-006",
       "text": "I don't know him.",
       "startSec": 13.72,
-      "endSec": 14.64
+      "endSec": 14.64,
+      "zh": "我不认识他。"
     },
     {
       "id": "beginner-021-007",
       "text": "There are two women.",
       "startSec": 15.38,
-      "endSec": 16.6
+      "endSec": 16.6,
+      "zh": "有两个女人。"
     },
     {
       "id": "beginner-021-008",
       "text": "They're wearing glasses.",
       "startSec": 17.38,
-      "endSec": 18.82
+      "endSec": 18.82,
+      "zh": "她们戴着眼镜。"
     },
     {
       "id": "beginner-021-009",
       "text": "I don't know them either.",
       "startSec": 19.62,
-      "endSec": 20.98
+      "endSec": 20.98,
+      "zh": "我也不认识她们。"
     },
     {
       "id": "beginner-021-010",
       "text": "There is a cute young girl.",
       "startSec": 21.86,
-      "endSec": 23.44
+      "endSec": 23.44,
+      "zh": "有个可爱的年轻女孩。"
     },
     {
       "id": "beginner-021-011",
       "text": "She has long hair and fair skin.",
       "startSec": 23.98,
-      "endSec": 26.24
+      "endSec": 26.24,
+      "zh": "她长发，皮肤白皙。"
     },
     {
       "id": "beginner-021-012",
       "text": "She's dancing with someone.",
       "startSec": 26.86,
-      "endSec": 28.36
+      "endSec": 28.36,
+      "zh": "她正跟人跳舞。"
     },
     {
       "id": "beginner-021-013",
       "text": "I like her.",
       "startSec": 29.16,
-      "endSec": 29.96
+      "endSec": 29.96,
+      "zh": "我喜欢她。"
     },
     {
       "id": "beginner-021-014",
       "text": "But everyone else does too.",
       "startSec": 30.52,
-      "endSec": 32.62
+      "endSec": 32.62,
+      "zh": "可是别人也都喜欢她。"
     }
   ],
   "quality": {
@@ -97,5 +111,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "316c0b6b56647f8f64c803ab7f09a7bc1b40bc2d8e8e92653e8fed855ecbbda0",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十一课。\n我谁都不认识。\n这个聚会上我谁都不认识。\n有个陌生的男人。\n他鼻子很大，耳朵很小。\n我不认识他。\n有两个女人。\n她们戴着眼镜。\n我也不认识她们。\n有个可爱的年轻女孩。\n她长发，皮肤白皙。\n她正跟人跳舞。\n我喜欢她。\n可是别人也都喜欢她。",
+  "titleZh": "我谁都不认识"
 }

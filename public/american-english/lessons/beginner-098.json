@@ -11,37 +11,43 @@
       "id": "beginner-098-001",
       "text": "Lesson 98.",
       "startSec": 0.75,
-      "endSec": 2.43
+      "endSec": 2.43,
+      "zh": "第九十八课。"
     },
     {
       "id": "beginner-098-002",
       "text": "Where to, lady?",
       "startSec": 2.94,
-      "endSec": 4.06
+      "endSec": 4.06,
+      "zh": "小姐，你要到哪里去？"
     },
     {
       "id": "beginner-098-003",
       "text": "Where to, lady?",
       "startSec": 4.86,
-      "endSec": 5.86
+      "endSec": 5.86,
+      "zh": "小姐，你要到哪里去？"
     },
     {
       "id": "beginner-098-004",
       "text": "The train station, and make it fast.",
       "startSec": 6.12,
-      "endSec": 8.24
+      "endSec": 8.24,
+      "zh": "火车站，请快点。"
     },
     {
       "id": "beginner-098-005",
       "text": "What's the hurry?",
       "startSec": 8.46,
-      "endSec": 9.23
+      "endSec": 9.23,
+      "zh": "这么急？"
     },
     {
       "id": "beginner-098-006",
       "text": "I must catch the first train to Shanghai.",
       "startSec": 9.23,
-      "endSec": 11.84
+      "endSec": 11.84,
+      "zh": "我必须赶上第一班去上海的火车。"
     }
   ],
   "quality": {
@@ -49,5 +55,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "d572524bcc98194f0c5cd34d16a88c3c937bcb53d13ffae6090004d298fb1103",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十八课。\n小姐，你要到哪里去？\n小姐，你要到哪里去？\n火车站，请快点。\n这么急？\n我必须赶上第一班去上海的火车。",
+  "titleZh": "小姐，你要到哪里去？"
 }

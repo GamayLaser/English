@@ -11,61 +11,71 @@
       "id": "intermediate-059-001",
       "text": "Lesson 59.",
       "startSec": 3.6,
-      "endSec": 5.04
+      "endSec": 5.04,
+      "zh": "第五十九课。"
     },
     {
       "id": "intermediate-059-002",
       "text": "About Moral Values.",
       "startSec": 5.44,
-      "endSec": 7.18
+      "endSec": 7.18,
+      "zh": "道德价值观。"
     },
     {
       "id": "intermediate-059-003",
       "text": "More and more people are forgetting the saying, pride comes before a fall.",
       "startSec": 8.24,
-      "endSec": 12.68
+      "endSec": 12.68,
+      "zh": "越来越多的人忘了这句话：骄兵必败。"
     },
     {
       "id": "intermediate-059-004",
       "text": "I remember only a few years ago when things used to be so different.",
       "startSec": 13.36,
-      "endSec": 17.28
+      "endSec": 17.28,
+      "zh": "我记得就在几年前，情况还大不一样。"
     },
     {
       "id": "intermediate-059-005",
       "text": "People used to be more modest and humble.",
       "startSec": 17.76,
-      "endSec": 19.98
+      "endSec": 19.98,
+      "zh": "那时人们更谦逊、更低调。"
     },
     {
       "id": "intermediate-059-006",
       "text": "As I looked around at my schoolmates the other day, I realized how different things are.",
       "startSec": 20.92,
-      "endSec": 26.0
+      "endSec": 26.0,
+      "zh": "前几天我环顾四周的同学，才发现变化有多大。"
     },
     {
       "id": "intermediate-059-007",
       "text": "People are so much more pretentious nowadays.",
       "startSec": 26.52,
-      "endSec": 29.12
+      "endSec": 29.12,
+      "zh": "如今的人虚荣多了。"
     },
     {
       "id": "intermediate-059-008",
       "text": "With their fancy clothes and stylish hairdos, they appear too materialistic, which is not to my liking.",
       "startSec": 29.5,
-      "endSec": 36.1
+      "endSec": 36.1,
+      "zh": "他们穿着花哨的衣服，梳着时髦的发型，显得太物质，我不喜欢。"
     },
     {
       "id": "intermediate-059-009",
       "text": "I know modernization is necessary for advancement.",
       "startSec": 36.96,
-      "endSec": 39.96
+      "endSec": 39.96,
+      "zh": "我知道要进步就得现代化。"
     },
     {
       "id": "intermediate-059-010",
       "text": "However, I hope we don't lose our traditional moral values along the way.",
       "startSec": 40.26,
-      "endSec": 44.82
+      "endSec": 44.82,
+      "zh": "不过，我希望我们不要在前进的路上丢掉传统的道德价值观。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "007902619b8c79de57f7287f5f4db502b9d7c7db97957db4c87d2260c3312a49",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十九课。\n道德价值观。\n越来越多的人忘了这句话：骄兵必败。\n我记得就在几年前，情况还大不一样。\n那时人们更谦逊、更低调。\n前几天我环顾四周的同学，才发现变化有多大。\n如今的人虚荣多了。\n他们穿着花哨的衣服，梳着时髦的发型，显得太物质，我不喜欢。\n我知道要进步就得现代化。\n不过，我希望我们不要在前进的路上丢掉传统的道德价值观。",
+  "titleZh": "道德价值观"
 }

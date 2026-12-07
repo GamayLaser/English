@@ -11,55 +11,64 @@
       "id": "beginner-062-001",
       "text": "Lesson 62.",
       "startSec": 0.52,
-      "endSec": 2.24
+      "endSec": 2.24,
+      "zh": "第六十二课。"
     },
     {
       "id": "beginner-062-002",
       "text": "Practice makes perfect.",
       "startSec": 2.8,
-      "endSec": 4.7
+      "endSec": 4.7,
+      "zh": "熟能生巧。"
     },
     {
       "id": "beginner-062-003",
       "text": "Can you help me gift wrap this, please?",
       "startSec": 5.58,
-      "endSec": 8.0
+      "endSec": 8.0,
+      "zh": "能帮我把这个包装成礼物吗？"
     },
     {
       "id": "beginner-062-004",
       "text": "Sure.",
       "startSec": 8.62,
-      "endSec": 9.26
+      "endSec": 9.26,
+      "zh": "当然。"
     },
     {
       "id": "beginner-062-005",
       "text": "Wow!",
       "startSec": 10.36,
-      "endSec": 11.1
+      "endSec": 11.1,
+      "zh": "哇！"
     },
     {
       "id": "beginner-062-006",
       "text": "You did that beautifully.",
       "startSec": 11.38,
-      "endSec": 13.04
+      "endSec": 13.04,
+      "zh": "你包得真漂亮。"
     },
     {
       "id": "beginner-062-007",
       "text": "Well, I practice daily.",
       "startSec": 13.28,
-      "endSec": 15.1
+      "endSec": 15.1,
+      "zh": "我每天都练。"
     },
     {
       "id": "beginner-062-008",
       "text": "Practice makes perfect, right?",
       "startSec": 15.6,
-      "endSec": 17.44
+      "endSec": 17.44,
+      "zh": "熟能生巧，对吧？"
     },
     {
       "id": "beginner-062-009",
       "text": "Certainly.",
       "startSec": 17.58,
-      "endSec": 18.46
+      "endSec": 18.46,
+      "zh": "那当然。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "137ba67858c6b0eed571d039d36233c13ed3ff04ea3c333e0ad4eca1c1251bf4",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十二课。\n熟能生巧。\n能帮我把这个包装成礼物吗？\n当然。\n哇！\n你包得真漂亮。\n我每天都练。\n熟能生巧，对吧？\n那当然。",
+  "titleZh": "熟能生巧"
 }

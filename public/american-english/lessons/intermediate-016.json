@@ -11,115 +11,134 @@
       "id": "intermediate-016-001",
       "text": "Lesson 16.",
       "startSec": 3.42,
-      "endSec": 4.64
+      "endSec": 4.64,
+      "zh": "第十六课。"
     },
     {
       "id": "intermediate-016-002",
       "text": "Study or flunk.",
       "startSec": 5.12,
-      "endSec": 6.56
+      "endSec": 6.56,
+      "zh": "用功读书或考试砸锅。"
     },
     {
       "id": "intermediate-016-003",
       "text": "Kim bumps into her classmate pack What's the matter pack you look depressed.",
       "startSec": 7.76,
-      "endSec": 14.62
+      "endSec": 14.62,
+      "zh": "金撞见了同学帕克。怎么了，帕克？你看起来很沮丧。"
     },
     {
       "id": "intermediate-016-004",
       "text": "Did someone just die or what?",
       "startSec": 14.86,
-      "endSec": 16.88
+      "endSec": 16.88,
+      "zh": "是有人刚去世了还是怎么回事？"
     },
     {
       "id": "intermediate-016-005",
       "text": "Well someone is going to soon.",
       "startSec": 17.54,
-      "endSec": 19.96
+      "endSec": 19.96,
+      "zh": "嗯，很快就有人要死了。"
     },
     {
       "id": "intermediate-016-006",
       "text": "Oh my god!",
       "startSec": 20.34,
-      "endSec": 21.4
+      "endSec": 21.4,
+      "zh": "我的天！"
     },
     {
       "id": "intermediate-016-007",
       "text": "Really?",
       "startSec": 21.54,
-      "endSec": 22.16
+      "endSec": 22.16,
+      "zh": "真的吗？"
     },
     {
       "id": "intermediate-016-008",
       "text": "Who is it?",
       "startSec": 22.32,
-      "endSec": 23.18
+      "endSec": 23.18,
+      "zh": "是谁？"
     },
     {
       "id": "intermediate-016-009",
       "text": "Me?",
       "startSec": 23.48,
-      "endSec": 23.88
+      "endSec": 23.88,
+      "zh": "我？"
     },
     {
       "id": "intermediate-016-010",
       "text": "I flunked the exam and my dad's going to kill me.",
       "startSec": 24.5,
-      "endSec": 27.6
+      "endSec": 27.6,
+      "zh": "我考试不及格，我爸会杀了我的。"
     },
     {
       "id": "intermediate-016-011",
       "text": "How come you flunked?",
       "startSec": 27.94,
-      "endSec": 29.26
+      "endSec": 29.26,
+      "zh": "你怎么会不及格？"
     },
     {
       "id": "intermediate-016-012",
       "text": "I thought you did everything the fortune-teller told you to do.",
       "startSec": 29.76,
-      "endSec": 33.18
+      "endSec": 33.18,
+      "zh": "我以为算命先生让你做的你都做了。"
     },
     {
       "id": "intermediate-016-013",
       "text": "I thought so too.",
       "startSec": 33.96,
-      "endSec": 35.16
+      "endSec": 35.16,
+      "zh": "我也这么以为。"
     },
     {
       "id": "intermediate-016-014",
       "text": "I was sure of passing.",
       "startSec": 35.62,
-      "endSec": 37.1
+      "endSec": 37.1,
+      "zh": "我本来确信能及格。"
     },
     {
       "id": "intermediate-016-015",
       "text": "That's why I went to see him this morning.",
       "startSec": 37.46,
-      "endSec": 39.66
+      "endSec": 39.66,
+      "zh": "所以今天早上我才去找他。"
     },
     {
       "id": "intermediate-016-016",
       "text": "Well, what did he say?",
       "startSec": 39.82,
-      "endSec": 41.5
+      "endSec": 41.5,
+      "zh": "那他怎么说？"
     },
     {
       "id": "intermediate-016-017",
       "text": "He said I flunked because I did everything very well except that I forgot one thing.",
       "startSec": 42.14,
-      "endSec": 47.84
+      "endSec": 47.84,
+      "zh": "他说我之所以不及格，是因为我每件事都做得很好，只忘了一件事。"
     },
     {
       "id": "intermediate-016-018",
       "text": "What's that?",
       "startSec": 47.96,
-      "endSec": 48.84
+      "endSec": 48.84,
+      "zh": "什么事？"
     },
     {
       "id": "intermediate-016-019",
       "text": "I didn't study.",
       "startSec": 49.42,
-      "endSec": 50.46
+      "endSec": 50.46,
+      "zh": "我没念书。"
     }
   ],
   "quality": {
@@ -127,5 +146,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "c60bb55164532cf7daec698010c30c69fb1e5a167b78ab4801b35ded13169dc9",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十六课。\n用功读书或考试砸锅。\n金撞见了同学帕克。怎么了，帕克？你看起来很沮丧。\n是有人刚去世了还是怎么回事？\n嗯，很快就有人要死了。\n我的天！\n真的吗？\n是谁？\n我？\n我考试不及格，我爸会杀了我的。\n你怎么会不及格？\n我以为算命先生让你做的你都做了。\n我也这么以为。\n我本来确信能及格。\n所以今天早上我才去找他。\n那他怎么说？\n他说我之所以不及格，是因为我每件事都做得很好，只忘了一件事。\n什么事？\n我没念书。",
+  "titleZh": "用功读书或考试砸锅"
 }

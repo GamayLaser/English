@@ -11,67 +11,78 @@
       "id": "intermediate-101-001",
       "text": "LESSON 101.",
       "startSec": 3.66,
-      "endSec": 5.36
+      "endSec": 5.36,
+      "zh": "第一百零一课。"
     },
     {
       "id": "intermediate-101-002",
       "text": "A RED HOT CURE Have you ever had an operation?",
       "startSec": 5.76,
-      "endSec": 10.52
+      "endSec": 10.52,
+      "zh": "火辣辣的药物 你做过手术吗？"
     },
     {
       "id": "intermediate-101-003",
       "text": "If you have, you'll know that surgical scars can leave you with a burning pain for months and sometimes even years.",
       "startSec": 11.04,
-      "endSec": 18.1
+      "endSec": 18.1,
+      "zh": "做过的话你就知道，手术疤痕会带来灼痛，持续几个月，有时甚至几年。"
     },
     {
       "id": "intermediate-101-004",
       "text": "Frankly speaking, the pain is sometimes so unbearable it's hard to even stand the weight of your own clothes on the scars.",
       "startSec": 18.64,
-      "endSec": 25.66
+      "endSec": 25.66,
+      "zh": "说实话，那种痛有时候让人受不了，连衣服压在疤痕上都难以忍受。"
     },
     {
       "id": "intermediate-101-005",
       "text": "Generally speaking, most ordinary painkillers won't work.",
       "startSec": 26.28,
-      "endSec": 30.0
+      "endSec": 30.0,
+      "zh": "一般来说，大多数普通止痛药都不管用。"
     },
     {
       "id": "intermediate-101-006",
       "text": "Besides, they are so powerful that they may cause side effects.",
       "startSec": 30.62,
-      "endSec": 35.0
+      "endSec": 35.0,
+      "zh": "而且它们药性太强，可能有副作用。"
     },
     {
       "id": "intermediate-101-007",
       "text": "Fortunately, according to a recent study, doctors say there is a red-hot cure, chili peppers.",
       "startSec": 36.1,
-      "endSec": 42.4
+      "endSec": 42.4,
+      "zh": "幸运的是，据最近一项研究，医生说有一种火辣辣的疗法：辣椒。"
     },
     {
       "id": "intermediate-101-008",
       "text": "Ointment is made from the ingredient that makes chili peppers hot.",
       "startSec": 42.76,
-      "endSec": 46.24
+      "endSec": 46.24,
+      "zh": "药膏是用让辣椒发辣的那种成分制成的。"
     },
     {
       "id": "intermediate-101-009",
       "text": "It kind of short-circuits the pain.",
       "startSec": 47.2,
-      "endSec": 49.22
+      "endSec": 49.22,
+      "zh": "它有点像把疼痛的线路短路了。"
     },
     {
       "id": "intermediate-101-010",
       "text": "The ointment is sold in a tube that lasts a month and costs only $16.",
       "startSec": 49.74,
-      "endSec": 54.84
+      "endSec": 54.84,
+      "zh": "这种药膏装在一支管里，一支能用一个月，只要十六美元。"
     },
     {
       "id": "intermediate-101-011",
       "text": "It's considered the newest, most creative, and inexpensive way of dealing with the problem.",
       "startSec": 55.42,
-      "endSec": 60.4
+      "endSec": 60.4,
+      "zh": "它被认为是应对这个问题最新、最有创意也最便宜的办法。"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "b6afedf4dd71702b65487e7a7e9c068fe69dd5e30c9c1dbc5168fbe4f28a177d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零一课。\n火辣辣的药物 你做过手术吗？\n做过的话你就知道，手术疤痕会带来灼痛，持续几个月，有时甚至几年。\n说实话，那种痛有时候让人受不了，连衣服压在疤痕上都难以忍受。\n一般来说，大多数普通止痛药都不管用。\n而且它们药性太强，可能有副作用。\n幸运的是，据最近一项研究，医生说有一种火辣辣的疗法：辣椒。\n药膏是用让辣椒发辣的那种成分制成的。\n它有点像把疼痛的线路短路了。\n这种药膏装在一支管里，一支能用一个月，只要十六美元。\n它被认为是应对这个问题最新、最有创意也最便宜的办法。",
+  "titleZh": "火辣辣的药物"
 }

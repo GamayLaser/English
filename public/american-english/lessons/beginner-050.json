@@ -11,67 +11,78 @@
       "id": "beginner-050-001",
       "text": "Lesson 50.",
       "startSec": 1.36,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "第五十课。"
     },
     {
       "id": "beginner-050-002",
       "text": "You're Sally, aren't you?",
       "startSec": 3.24,
-      "endSec": 4.78
+      "endSec": 4.78,
+      "zh": "你是萨莉，对不对？"
     },
     {
       "id": "beginner-050-003",
       "text": "Excuse me.",
       "startSec": 5.96,
-      "endSec": 6.82
+      "endSec": 6.82,
+      "zh": "打扰一下。"
     },
     {
       "id": "beginner-050-004",
       "text": "You're Sally, aren't you?",
       "startSec": 7.36,
-      "endSec": 8.96
+      "endSec": 8.96,
+      "zh": "你是萨莉，对不对？"
     },
     {
       "id": "beginner-050-005",
       "text": "Yes.",
       "startSec": 9.08,
-      "endSec": 9.62
+      "endSec": 9.62,
+      "zh": "是的。"
     },
     {
       "id": "beginner-050-006",
       "text": "Hi, I'm George.",
       "startSec": 10.12,
-      "endSec": 11.9
+      "endSec": 11.9,
+      "zh": "嗨，我是乔治。"
     },
     {
       "id": "beginner-050-007",
       "text": "You remember me, don't you?",
       "startSec": 12.3,
-      "endSec": 13.74
+      "endSec": 13.74,
+      "zh": "你还记得我，对吧？"
     },
     {
       "id": "beginner-050-008",
       "text": "No.",
       "startSec": 14.08,
-      "endSec": 14.5
+      "endSec": 14.5,
+      "zh": "不记得。"
     },
     {
       "id": "beginner-050-009",
       "text": "We met at Bill's party.",
       "startSec": 15.06,
-      "endSec": 16.64
+      "endSec": 16.64,
+      "zh": "我们在比尔的派对上见过。"
     },
     {
       "id": "beginner-050-010",
       "text": "Now I remember.",
       "startSec": 16.9,
-      "endSec": 18.26
+      "endSec": 18.26,
+      "zh": "哦，我想起来了。"
     },
     {
       "id": "beginner-050-011",
       "text": "Nice to see you again.",
       "startSec": 18.54,
-      "endSec": 20.12
+      "endSec": 20.12,
+      "zh": "很高兴又见到你。"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "9a4731184758c112ec704d81a031fb516a204090d3ed5ccc9b3009c9a05fc45a",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十课。\n你是萨莉，对不对？\n打扰一下。\n你是萨莉，对不对？\n是的。\n嗨，我是乔治。\n你还记得我，对吧？\n不记得。\n我们在比尔的派对上见过。\n哦，我想起来了。\n很高兴又见到你。",
+  "titleZh": "你是萨莉，对不对？"
 }

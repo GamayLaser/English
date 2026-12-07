@@ -11,49 +11,57 @@
       "id": "beginner-131-001",
       "text": "Lesson 131.",
       "startSec": 1.56,
-      "endSec": 3.76
+      "endSec": 3.76,
+      "zh": "第一百三十一课。"
     },
     {
       "id": "beginner-131-002",
       "text": "If I were a millionaire.",
       "startSec": 4.28,
-      "endSec": 5.94
+      "endSec": 5.94,
+      "zh": "假如我是百万富翁。"
     },
     {
       "id": "beginner-131-003",
       "text": "What would you do if you were a millionaire?",
       "startSec": 6.44,
-      "endSec": 9.3
+      "endSec": 9.3,
+      "zh": "如果你是百万富翁，你会做什么？"
     },
     {
       "id": "beginner-131-004",
       "text": "Many people would buy a house or travel the world.",
       "startSec": 9.88,
-      "endSec": 12.92
+      "endSec": 12.92,
+      "zh": "很多人会买房子或者环游世界。"
     },
     {
       "id": "beginner-131-005",
       "text": "As for me, I would start a school.",
       "startSec": 13.5,
-      "endSec": 15.74
+      "endSec": 15.74,
+      "zh": "至于我，我会办一所学校。"
     },
     {
       "id": "beginner-131-006",
       "text": "If I had a school, I would be able to educate many children and teach them right from wrong.",
       "startSec": 16.26,
-      "endSec": 22.0
+      "endSec": 22.0,
+      "zh": "如果我有一所学校，我就能教育很多孩子，教他们分辨是非。"
     },
     {
       "id": "beginner-131-007",
       "text": "Anyone will tell you that children are a country's future.",
       "startSec": 22.64,
-      "endSec": 25.825
+      "endSec": 25.825,
+      "zh": "谁都会说，孩子是国家的未来。"
     },
     {
       "id": "beginner-131-008",
       "text": "If my dream comes true, I will be very happy because I will be doing my country a good service.",
       "startSec": 25.825,
-      "endSec": 32.73
+      "endSec": 32.73,
+      "zh": "如果我的梦想实现，我会非常开心，因为我是在为国家做贡献。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "a01bf9981ccea564119317bbb3476a5c03425da9591a4b1c49535f615228cbe9",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十一课。\n假如我是百万富翁。\n如果你是百万富翁，你会做什么？\n很多人会买房子或者环游世界。\n至于我，我会办一所学校。\n如果我有一所学校，我就能教育很多孩子，教他们分辨是非。\n谁都会说，孩子是国家的未来。\n如果我的梦想实现，我会非常开心，因为我是在为国家做贡献。",
+  "titleZh": "假如我是百万富翁"
 }

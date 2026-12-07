@@ -11,55 +11,64 @@
       "id": "beginner-119-001",
       "text": "Lesson 119.",
       "startSec": 1.42,
-      "endSec": 3.32
+      "endSec": 3.32,
+      "zh": "第一百一十九课。"
     },
     {
       "id": "beginner-119-002",
       "text": "My name isn't Jack.",
       "startSec": 3.8,
-      "endSec": 5.44
+      "endSec": 5.44,
+      "zh": "我的名字不是杰克。"
     },
     {
       "id": "beginner-119-003",
       "text": "My father has never done anything exciting in his life.",
       "startSec": 6.34,
-      "endSec": 9.66
+      "endSec": 9.66,
+      "zh": "我父亲这辈子从没做过什么刺激的事。"
     },
     {
       "id": "beginner-119-004",
       "text": "He has never traveled abroad.",
       "startSec": 10.4,
-      "endSec": 12.12
+      "endSec": 12.12,
+      "zh": "他从没出过国。"
     },
     {
       "id": "beginner-119-005",
       "text": "He has never smoked,",
       "startSec": 12.78,
-      "endSec": 14.06
+      "endSec": 14.06,
+      "zh": "他从没抽过烟、"
     },
     {
       "id": "beginner-119-006",
       "text": "drunk wine, or gone dancing.",
       "startSec": 14.58,
-      "endSec": 16.86
+      "endSec": 16.86,
+      "zh": "喝过酒，也没跳过舞。"
     },
     {
       "id": "beginner-119-007",
       "text": "He has never even gone to a movie.",
       "startSec": 17.56,
-      "endSec": 20.02
+      "endSec": 20.02,
+      "zh": "他甚至连电影都没看过。"
     },
     {
       "id": "beginner-119-008",
       "text": "One day I asked him, Don't you know that all work and no play makes Jack a dull boy?",
       "startSec": 21.14,
-      "endSec": 26.64
+      "endSec": 26.64,
+      "zh": "有一天我问他：您不知道只工作不玩耍，聪明孩子也变傻吗？"
     },
     {
       "id": "beginner-119-009",
       "text": "He said, Well, son, it's a good thing that my name isn't Jack.",
       "startSec": 26.64,
-      "endSec": 32.06
+      "endSec": 32.06,
+      "zh": "他说：嗯，儿子，幸好我不叫杰克。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "209b56855fe51b78dc2ac56c4f869280b0ec2d76fe525ab03d9f5cfde89d1cd2",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十九课。\n我的名字不是杰克。\n我父亲这辈子从没做过什么刺激的事。\n他从没出过国。\n他从没抽过烟、\n喝过酒，也没跳过舞。\n他甚至连电影都没看过。\n有一天我问他：您不知道只工作不玩耍，聪明孩子也变傻吗？\n他说：嗯，儿子，幸好我不叫杰克。",
+  "titleZh": "我的名字不是杰克"
 }

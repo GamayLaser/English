@@ -11,49 +11,57 @@
       "id": "beginner-130-001",
       "text": "Lesson 130.",
       "startSec": 1.98,
-      "endSec": 3.82
+      "endSec": 3.82,
+      "zh": "第一百三十课。"
     },
     {
       "id": "beginner-130-002",
       "text": "He will bite you.",
       "startSec": 4.98,
-      "endSec": 6.32
+      "endSec": 6.32,
+      "zh": "它会咬你。"
     },
     {
       "id": "beginner-130-003",
       "text": "Don't pull the dog's tail.",
       "startSec": 7.02,
-      "endSec": 8.98
+      "endSec": 8.98,
+      "zh": "别拉狗的尾巴。"
     },
     {
       "id": "beginner-130-004",
       "text": "Why?",
       "startSec": 9.62,
-      "endSec": 10.12
+      "endSec": 10.12,
+      "zh": "为什么？"
     },
     {
       "id": "beginner-130-005",
       "text": "What will happen if I do?",
       "startSec": 10.36,
-      "endSec": 12.22
+      "endSec": 12.22,
+      "zh": "拉了会怎么样？"
     },
     {
       "id": "beginner-130-006",
       "text": "If you pull his tail, he will bite you.",
       "startSec": 12.9,
-      "endSec": 15.4
+      "endSec": 15.4,
+      "zh": "你要是拉它的尾巴，它就会咬你。"
     },
     {
       "id": "beginner-130-007",
       "text": "No he won't.",
       "startSec": 16.0,
-      "endSec": 17.0
+      "endSec": 17.0,
+      "zh": "它才不会呢。"
     },
     {
       "id": "beginner-130-008",
       "text": "I pulled out all his teeth this morning.",
       "startSec": 17.36,
-      "endSec": 20.24
+      "endSec": 20.24,
+      "zh": "今天早上我把它牙全拔了。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "4aa1f1d1ed2407243d5aec44862aebfb806c79151416eb50145c6f392c545d23",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十课。\n它会咬你。\n别拉狗的尾巴。\n为什么？\n拉了会怎么样？\n你要是拉它的尾巴，它就会咬你。\n它才不会呢。\n今天早上我把它牙全拔了。",
+  "titleZh": "它会咬你"
 }

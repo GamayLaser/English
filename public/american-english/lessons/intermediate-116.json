@@ -11,127 +11,148 @@
       "id": "intermediate-116-001",
       "text": "Lesson one.",
       "startSec": 3.9,
-      "endSec": 4.66
+      "endSec": 4.66,
+      "zh": "第一百"
     },
     {
       "id": "intermediate-116-002",
       "text": "Hundred.",
       "startSec": 4.66,
-      "endSec": 5.02
+      "endSec": 5.02,
+      "zh": "一十六"
     },
     {
       "id": "intermediate-116-003",
       "text": "Sixteen.",
       "startSec": 5.02,
-      "endSec": 5.74
+      "endSec": 5.74,
+      "zh": "课。"
     },
     {
       "id": "intermediate-116-004",
       "text": "I prefer my own brand.",
       "startSec": 6.26,
-      "endSec": 8.0
+      "endSec": 8.0,
+      "zh": "我喜欢自己酿的。"
     },
     {
       "id": "intermediate-116-005",
       "text": "Jenny and Frank are at a coffee shop.",
       "startSec": 9.28,
-      "endSec": 11.7
+      "endSec": 11.7,
+      "zh": "珍妮和弗兰克在咖啡馆。"
     },
     {
       "id": "intermediate-116-006",
       "text": "Did you read about the special juice, Jenny?",
       "startSec": 12.66,
-      "endSec": 15.44
+      "endSec": 15.44,
+      "zh": "珍妮，你看到那篇关于那种特殊饮料的文章了吗？"
     },
     {
       "id": "intermediate-116-007",
       "text": "Yeah.",
       "startSec": 15.64,
-      "endSec": 16.46
+      "endSec": 16.46,
+      "zh": "看了。"
     },
     {
       "id": "intermediate-116-008",
       "text": "Isn't it disgusting?",
       "startSec": 16.64,
-      "endSec": 18.02
+      "endSec": 18.02,
+      "zh": "不恶心吗？"
     },
     {
       "id": "intermediate-116-009",
       "text": "Well, what gets me is how come so many people are using it?",
       "startSec": 18.4,
-      "endSec": 22.52
+      "endSec": 22.52,
+      "zh": "让我想不通的是，怎么那么多人都在用？"
     },
     {
       "id": "intermediate-116-010",
       "text": "It's incredible, isn't it?",
       "startSec": 22.66,
-      "endSec": 24.3
+      "endSec": 24.3,
+      "zh": "真不可思议，对吧？"
     },
     {
       "id": "intermediate-116-011",
       "text": "Mind you, though, there might be some truth in the matter.",
       "startSec": 24.76,
-      "endSec": 27.62
+      "endSec": 27.62,
+      "zh": "不过你注意，这事也许有点道理。"
     },
     {
       "id": "intermediate-116-012",
       "text": "What?",
       "startSec": 27.82,
-      "endSec": 28.32
+      "endSec": 28.32,
+      "zh": "什么？"
     },
     {
       "id": "intermediate-116-013",
       "text": "I can't believe what I'm hearing.",
       "startSec": 28.66,
-      "endSec": 30.58
+      "endSec": 30.58,
+      "zh": "我不敢相信我听到的。"
     },
     {
       "id": "intermediate-116-014",
       "text": "Are you that naive?",
       "startSec": 30.9,
-      "endSec": 32.32
+      "endSec": 32.32,
+      "zh": "你有那么天真吗？"
     },
     {
       "id": "intermediate-116-015",
       "text": "I'm not so sure.",
       "startSec": 32.82,
-      "endSec": 33.88
+      "endSec": 33.88,
+      "zh": "我不太确定。"
     },
     {
       "id": "intermediate-116-016",
       "text": "It might really work.",
       "startSec": 34.14,
-      "endSec": 35.26
+      "endSec": 35.26,
+      "zh": "也许真管用。"
     },
     {
       "id": "intermediate-116-017",
       "text": "Gee, don't tell me you're interested in trying it.",
       "startSec": 35.76,
-      "endSec": 39.38
+      "endSec": 39.38,
+      "zh": "天哪，别告诉我你想试试。"
     },
     {
       "id": "intermediate-116-018",
       "text": "Why not?",
       "startSec": 39.74,
-      "endSec": 40.52
+      "endSec": 40.52,
+      "zh": "为什么不行？"
     },
     {
       "id": "intermediate-116-019",
       "text": "Tell you what, I've been drinking coffee all morning.",
       "startSec": 40.96,
-      "endSec": 44.26
+      "endSec": 44.26,
+      "zh": "这样吧，我喝了一上午咖啡。"
     },
     {
       "id": "intermediate-116-020",
       "text": "I'll do you a favor.",
       "startSec": 44.66,
-      "endSec": 46.36
+      "endSec": 46.36,
+      "zh": "我帮你个忙。"
     },
     {
       "id": "intermediate-116-021",
       "text": "Thanks, but I prefer my own brand.",
       "startSec": 46.7,
-      "endSec": 48.96
+      "endSec": 48.96,
+      "zh": "谢谢，不过我还是喜欢自己那个牌子。"
     }
   ],
   "quality": {
@@ -139,5 +160,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "df6ac1f1462935504e057ae517c004e9b6e07b77762c4675c1097811ec62d6c8",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百\n一十六\n课。\n我喜欢自己酿的。\n珍妮和弗兰克在咖啡馆。\n珍妮，你看到那篇关于那种特殊饮料的文章了吗？\n看了。\n不恶心吗？\n让我想不通的是，怎么那么多人都在用？\n真不可思议，对吧？\n不过你注意，这事也许有点道理。\n什么？\n我不敢相信我听到的。\n你有那么天真吗？\n我不太确定。\n也许真管用。\n天哪，别告诉我你想试试。\n为什么不行？\n这样吧，我喝了一上午咖啡。\n我帮你个忙。\n谢谢，不过我还是喜欢自己那个牌子。",
+  "titleZh": "我喜欢自己酿的"
 }

@@ -11,127 +11,148 @@
       "id": "intermediate-054-001",
       "text": "Lesson 54.",
       "startSec": 3.36,
-      "endSec": 4.66
+      "endSec": 4.66,
+      "zh": "第五十四课。"
     },
     {
       "id": "intermediate-054-002",
       "text": "Variety is the spice of life.",
       "startSec": 5.06,
-      "endSec": 7.34
+      "endSec": 7.34,
+      "zh": "人生要多彩多姿。"
     },
     {
       "id": "intermediate-054-003",
       "text": "Barney and Debbie are on vacation in Bangkok.",
       "startSec": 8.68,
-      "endSec": 11.78
+      "endSec": 11.78,
+      "zh": "巴尼和黛比在曼谷度假。"
     },
     {
       "id": "intermediate-054-004",
       "text": "So where are you taking me out to dinner tonight, Barney?",
       "startSec": 12.74,
-      "endSec": 15.88
+      "endSec": 15.88,
+      "zh": "巴尼，今晚你带我上哪儿吃饭？"
     },
     {
       "id": "intermediate-054-005",
       "text": "Let's go to Phuket.",
       "startSec": 16.64,
-      "endSec": 17.88
+      "endSec": 17.88,
+      "zh": "咱们去普吉岛吧。"
     },
     {
       "id": "intermediate-054-006",
       "text": "It has the most beautiful sunsets that you will ever see.",
       "startSec": 18.28,
-      "endSec": 21.98
+      "endSec": 21.98,
+      "zh": "那儿的日落是你见过最美的。"
     },
     {
       "id": "intermediate-054-007",
       "text": "That's also where you can get a wide range of exotic foods.",
       "startSec": 22.48,
-      "endSec": 25.96
+      "endSec": 25.96,
+      "zh": "那里还能吃到各式各样的异国菜。"
     },
     {
       "id": "intermediate-054-008",
       "text": "Sounds good.",
       "startSec": 26.22,
-      "endSec": 27.28
+      "endSec": 27.28,
+      "zh": "听起来不错。"
     },
     {
       "id": "intermediate-054-009",
       "text": "What have you got in mind?",
       "startSec": 27.56,
-      "endSec": 29.12
+      "endSec": 29.12,
+      "zh": "你有什么打算？"
     },
     {
       "id": "intermediate-054-010",
       "text": "I've been dying to try monkey brains again.",
       "startSec": 29.56,
-      "endSec": 32.4
+      "endSec": 32.4,
+      "zh": "我一直想再尝尝猴脑。"
     },
     {
       "id": "intermediate-054-011",
       "text": "What?",
       "startSec": 32.56,
-      "endSec": 33.04
+      "endSec": 33.04,
+      "zh": "什么？"
     },
     {
       "id": "intermediate-054-012",
       "text": "You've got to be kidding!",
       "startSec": 33.42,
-      "endSec": 35.18
+      "endSec": 35.18,
+      "zh": "你一定是在开玩笑！"
     },
     {
       "id": "intermediate-054-013",
       "text": "No way!",
       "startSec": 35.24,
-      "endSec": 36.36
+      "endSec": 36.36,
+      "zh": "不行！"
     },
     {
       "id": "intermediate-054-014",
       "text": "Come on!",
       "startSec": 36.7,
-      "endSec": 37.56
+      "endSec": 37.56,
+      "zh": "来吧！"
     },
     {
       "id": "intermediate-054-015",
       "text": "Haven't you learned that variety is the spice of life?",
       "startSec": 37.84,
-      "endSec": 40.76
+      "endSec": 40.76,
+      "zh": "你不是知道吗，人生要多彩多姿。"
     },
     {
       "id": "intermediate-054-016",
       "text": "You just said again!",
       "startSec": 41.06,
-      "endSec": 42.82
+      "endSec": 42.82,
+      "zh": "你刚才说“再”尝！"
     },
     {
       "id": "intermediate-054-017",
       "text": "Have you tried it before?",
       "startSec": 43.08,
-      "endSec": 44.72
+      "endSec": 44.72,
+      "zh": "你以前吃过？"
     },
     {
       "id": "intermediate-054-018",
       "text": "Sure!",
       "startSec": 45.08,
-      "endSec": 45.57
+      "endSec": 45.57,
+      "zh": "当然！"
     },
     {
       "id": "intermediate-054-019",
       "text": "It's delicious!",
       "startSec": 45.57,
-      "endSec": 46.74
+      "endSec": 46.74,
+      "zh": "很好吃！"
     },
     {
       "id": "intermediate-054-020",
       "text": "No wonder!",
       "startSec": 47.1,
-      "endSec": 48.3
+      "endSec": 48.3,
+      "zh": "怪不得！"
     },
     {
       "id": "intermediate-054-021",
       "text": "Sometimes you act like a monkey!",
       "startSec": 48.7,
-      "endSec": 51.1
+      "endSec": 51.1,
+      "zh": "有时候你做事真像只猴子！"
     }
   ],
   "quality": {
@@ -139,5 +160,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "7b7e4b2a852584407c08c532bef9d088a10862eb19d911144a53af22762024a1",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十四课。\n人生要多彩多姿。\n巴尼和黛比在曼谷度假。\n巴尼，今晚你带我上哪儿吃饭？\n咱们去普吉岛吧。\n那儿的日落是你见过最美的。\n那里还能吃到各式各样的异国菜。\n听起来不错。\n你有什么打算？\n我一直想再尝尝猴脑。\n什么？\n你一定是在开玩笑！\n不行！\n来吧！\n你不是知道吗，人生要多彩多姿。\n你刚才说“再”尝！\n你以前吃过？\n当然！\n很好吃！\n怪不得！\n有时候你做事真像只猴子！",
+  "titleZh": "人生要多彩多姿"
 }

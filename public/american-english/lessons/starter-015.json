@@ -11,121 +11,141 @@
       "id": "starter-015-001",
       "text": "Lesson fifteen.",
       "startSec": 1.8,
-      "endSec": 3.02
+      "endSec": 3.02,
+      "zh": "第十五课。"
     },
     {
       "id": "starter-015-002",
       "text": "At the department store.",
       "startSec": 3.62,
-      "endSec": 5.34
+      "endSec": 5.34,
+      "zh": "在百货商店。"
     },
     {
       "id": "starter-015-003",
       "text": "Part A.",
       "startSec": 6.08,
-      "endSec": 7.06
+      "endSec": 7.06,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-015-004",
       "text": "Can you help me, please?",
       "startSec": 9.28,
-      "endSec": 10.7
+      "endSec": 10.7,
+      "zh": "能帮我个忙吗？"
     },
     {
       "id": "starter-015-005",
       "text": "Sure.",
       "startSec": 11.16,
-      "endSec": 11.8
+      "endSec": 11.8,
+      "zh": "当然。"
     },
     {
       "id": "starter-015-006",
       "text": "What can I do for you?",
       "startSec": 12.08,
-      "endSec": 13.38
+      "endSec": 13.38,
+      "zh": "您需要什么？"
     },
     {
       "id": "starter-015-007",
       "text": "I'm looking for a gift for my son's birthday.",
       "startSec": 13.68,
-      "endSec": 16.7
+      "endSec": 16.7,
+      "zh": "我在找我儿子生日要送的礼物。"
     },
     {
       "id": "starter-015-008",
       "text": "How about this video game?",
       "startSec": 17.38,
-      "endSec": 19.14
+      "endSec": 19.14,
+      "zh": "这个电子游戏怎么样？"
     },
     {
       "id": "starter-015-009",
       "text": "That's a good idea.",
       "startSec": 19.34,
-      "endSec": 20.68
+      "endSec": 20.68,
+      "zh": "好主意。"
     },
     {
       "id": "starter-015-010",
       "text": "Can you gift wrap it, please?",
       "startSec": 20.96,
-      "endSec": 22.64
+      "endSec": 22.64,
+      "zh": "能帮我包装一下吗？"
     },
     {
       "id": "starter-015-011",
       "text": "Sure.",
       "startSec": 22.88,
-      "endSec": 23.4
+      "endSec": 23.4,
+      "zh": "当然。"
     },
     {
       "id": "starter-015-012",
       "text": "No problem.",
       "startSec": 23.4,
-      "endSec": 24.6
+      "endSec": 24.6,
+      "zh": "没问题。"
     },
     {
       "id": "starter-015-013",
       "text": "Part B.",
       "startSec": 27.74,
-      "endSec": 28.84
+      "endSec": 28.84,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-015-014",
       "text": "Excuse me, do you have a blue dress my size?",
       "startSec": 30.96,
-      "endSec": 33.87
+      "endSec": 33.87,
+      "zh": "打扰一下，你们有我这个尺码的蓝色连衣裙吗？"
     },
     {
       "id": "starter-015-015",
       "text": "I think so.",
       "startSec": 33.87,
-      "endSec": 36.1
+      "endSec": 36.1,
+      "zh": "应该有的。"
     },
     {
       "id": "starter-015-016",
       "text": "Let me take your measurements.",
       "startSec": 36.3,
-      "endSec": 38.0
+      "endSec": 38.0,
+      "zh": "我帮您量一下尺寸。"
     },
     {
       "id": "starter-015-017",
       "text": "Okay, how about this dress over here?",
       "startSec": 38.46,
-      "endSec": 41.52
+      "endSec": 41.52,
+      "zh": "好，那这边这条怎么样？"
     },
     {
       "id": "starter-015-018",
       "text": "Do you have a fitting room?",
       "startSec": 42.32,
-      "endSec": 44.0
+      "endSec": 44.0,
+      "zh": "你们有试衣间吗？"
     },
     {
       "id": "starter-015-019",
       "text": "It's in the corner over there.",
       "startSec": 45.02,
-      "endSec": 46.94
+      "endSec": 46.94,
+      "zh": "在那边角落里。"
     },
     {
       "id": "starter-015-020",
       "text": "Thank you.",
       "startSec": 47.6,
-      "endSec": 48.48
+      "endSec": 48.48,
+      "zh": "谢谢。"
     }
   ],
   "quality": {
@@ -133,5 +153,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "5fbd4d62ee35ca7d33eafef5e82513fef243379f637a6b6efbc2ac511d8df381",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十五课。\n在百货商店。\nA 部分。\n能帮我个忙吗？\n当然。\n您需要什么？\n我在找我儿子生日要送的礼物。\n这个电子游戏怎么样？\n好主意。\n能帮我包装一下吗？\n当然。\n没问题。\nB 部分。\n打扰一下，你们有我这个尺码的蓝色连衣裙吗？\n应该有的。\n我帮您量一下尺寸。\n好，那这边这条怎么样？\n你们有试衣间吗？\n在那边角落里。\n谢谢。",
+  "titleZh": "在百货商店"
 }

@@ -11,43 +11,50 @@
       "id": "beginner-059-001",
       "text": "Lesson 59 my best friend My best friend is the most thoughtful person in the world.",
       "startSec": 1.04,
-      "endSec": 8.34
+      "endSec": 8.34,
+      "zh": "第五十九课 我最好的朋友 我最好的朋友是世上最体贴的人。"
     },
     {
       "id": "beginner-059-002",
       "text": "When I'm sad, he is the most sympathetic.",
       "startSec": 8.82,
-      "endSec": 11.78
+      "endSec": 11.78,
+      "zh": "我难过时，他最懂安慰人。"
     },
     {
       "id": "beginner-059-003",
       "text": "When I'm sick, he is the most concerned.",
       "startSec": 12.52,
-      "endSec": 15.26
+      "endSec": 15.26,
+      "zh": "我生病时，他最关心我。"
     },
     {
       "id": "beginner-059-004",
       "text": "When I'm in trouble, he is the most helpful.",
       "startSec": 15.98,
-      "endSec": 18.92
+      "endSec": 18.92,
+      "zh": "我遇到麻烦时，他最肯帮忙。"
     },
     {
       "id": "beginner-059-005",
       "text": "In fact, he is the most dependable person in the world.",
       "startSec": 19.48,
-      "endSec": 22.9
+      "endSec": 22.9,
+      "zh": "事实上，他是世上最可靠的人。"
     },
     {
       "id": "beginner-059-006",
       "text": "He is the closest person to me.",
       "startSec": 23.42,
-      "endSec": 25.36
+      "endSec": 25.36,
+      "zh": "他是我最亲近的人。"
     },
     {
       "id": "beginner-059-007",
       "text": "He is my father.",
       "startSec": 25.82,
-      "endSec": 27.0
+      "endSec": 27.0,
+      "zh": "他是我父亲。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "d164355bfe74929bb1735e69f057f844eee79f5b68cb5911ed2c6fe20707ac0a",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十九课 我最好的朋友 我最好的朋友是世上最体贴的人。\n我难过时，他最懂安慰人。\n我生病时，他最关心我。\n我遇到麻烦时，他最肯帮忙。\n事实上，他是世上最可靠的人。\n他是我最亲近的人。\n他是我父亲。",
+  "titleZh": "我最好的朋友"
 }

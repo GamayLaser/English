@@ -11,37 +11,43 @@
       "id": "beginner-078-001",
       "text": "Lesson 78.",
       "startSec": 0.88,
-      "endSec": 2.36
+      "endSec": 2.36,
+      "zh": "第七十八课。"
     },
     {
       "id": "beginner-078-002",
       "text": "Don't be discouraged.",
       "startSec": 2.84,
-      "endSec": 4.48
+      "endSec": 4.48,
+      "zh": "不要泄气。"
     },
     {
       "id": "beginner-078-003",
       "text": "Your written English is fairly good, but your spoken English needs improvement.",
       "startSec": 5.66,
-      "endSec": 10.66
+      "endSec": 10.66,
+      "zh": "你的书面英语相当不错，但口语还需要提高。"
     },
     {
       "id": "beginner-078-004",
       "text": "I know, but speaking English is difficult.",
       "startSec": 11.42,
-      "endSec": 14.24
+      "endSec": 14.24,
+      "zh": "我知道，可说英语很难。"
     },
     {
       "id": "beginner-078-005",
       "text": "Don't be discouraged.",
       "startSec": 14.66,
-      "endSec": 16.0
+      "endSec": 16.0,
+      "zh": "别泄气。"
     },
     {
       "id": "beginner-078-006",
       "text": "Practice makes perfect.",
       "startSec": 16.16,
-      "endSec": 17.96
+      "endSec": 17.96,
+      "zh": "熟能生巧。"
     }
   ],
   "quality": {
@@ -49,5 +55,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "50dfe5dbf859e0634491a637aa6dcb4ca81b4ff5878c3b9e10df216ee94b993e",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十八课。\n不要泄气。\n你的书面英语相当不错，但口语还需要提高。\n我知道，可说英语很难。\n别泄气。\n熟能生巧。",
+  "titleZh": "不要泄气"
 }

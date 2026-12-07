@@ -11,61 +11,71 @@
       "id": "beginner-031-001",
       "text": "Lesson 31.",
       "startSec": 0.84,
-      "endSec": 2.5
+      "endSec": 2.5,
+      "zh": "第三十一课。"
     },
     {
       "id": "beginner-031-002",
       "text": "Poor Amy.",
       "startSec": 3.18,
-      "endSec": 4.32
+      "endSec": 4.32,
+      "zh": "可怜的艾米。"
     },
     {
       "id": "beginner-031-003",
       "text": "Amy can't pay this month's rent.",
       "startSec": 5.34,
-      "endSec": 7.48
+      "endSec": 7.48,
+      "zh": "艾米付不起这个月的房租。"
     },
     {
       "id": "beginner-031-004",
       "text": "She needs some help.",
       "startSec": 8.1,
-      "endSec": 9.26
+      "endSec": 9.26,
+      "zh": "她需要有人帮忙。"
     },
     {
       "id": "beginner-031-005",
       "text": "Unfortunately, none of her friends can help her.",
       "startSec": 10.12,
-      "endSec": 13.16
+      "endSec": 13.16,
+      "zh": "可惜她的朋友都帮不上忙。"
     },
     {
       "id": "beginner-031-006",
       "text": "They don't have any money either.",
       "startSec": 13.74,
-      "endSec": 15.7
+      "endSec": 15.7,
+      "zh": "他们也都没钱。"
     },
     {
       "id": "beginner-031-007",
       "text": "Poor Amy is really depressed.",
       "startSec": 16.3,
-      "endSec": 18.26
+      "endSec": 18.26,
+      "zh": "可怜的艾米真的很沮丧。"
     },
     {
       "id": "beginner-031-008",
       "text": "She has no money and the landlord is knocking at the door.",
       "startSec": 18.62,
-      "endSec": 22.48
+      "endSec": 22.48,
+      "zh": "她没钱，房东又在敲门。"
     },
     {
       "id": "beginner-031-009",
       "text": "Amy is very nervous.",
       "startSec": 23.42,
-      "endSec": 24.7
+      "endSec": 24.7,
+      "zh": "艾米紧张极了。"
     },
     {
       "id": "beginner-031-010",
       "text": "She shouts, No one is home!",
       "startSec": 25.18,
-      "endSec": 27.64
+      "endSec": 27.64,
+      "zh": "她喊道：没人在家！"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "dfac46a7bf7f0be9361634fc7f242366bb603526dd460b5458fea25686afb7d1",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十一课。\n可怜的艾米。\n艾米付不起这个月的房租。\n她需要有人帮忙。\n可惜她的朋友都帮不上忙。\n他们也都没钱。\n可怜的艾米真的很沮丧。\n她没钱，房东又在敲门。\n艾米紧张极了。\n她喊道：没人在家！",
+  "titleZh": "可怜的艾米"
 }

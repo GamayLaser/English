@@ -11,43 +11,50 @@
       "id": "beginner-075-001",
       "text": "Lesson 75.",
       "startSec": 0.96,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "第七十五课。"
     },
     {
       "id": "beginner-075-002",
       "text": "Michael's Dream",
       "startSec": 2.78,
-      "endSec": 3.94
+      "endSec": 3.94,
+      "zh": "迈克尔的梦想"
     },
     {
       "id": "beginner-075-003",
       "text": "Michael wanted to be a musician, but his mother wanted him to be a doctor.",
       "startSec": 5.02,
-      "endSec": 9.6
+      "endSec": 9.6,
+      "zh": "迈克尔想当音乐家，可他妈妈想让他当医生。"
     },
     {
       "id": "beginner-075-004",
       "text": "Michael didn't want to make his mother feel sad, so he decided to obey her.",
       "startSec": 10.34,
-      "endSec": 15.44
+      "endSec": 15.44,
+      "zh": "迈克尔不想让妈妈伤心，就决定听她的话。"
     },
     {
       "id": "beginner-075-005",
       "text": "Rather than play music, he studied medicine.",
       "startSec": 16.38,
-      "endSec": 19.3
+      "endSec": 19.3,
+      "zh": "他没有去搞音乐，而是去学医。"
     },
     {
       "id": "beginner-075-006",
       "text": "Unfortunately, Michael failed to graduate from medical school.",
       "startSec": 19.9,
-      "endSec": 24.04
+      "endSec": 24.04,
+      "zh": "不幸的是，迈克尔没能从医学院毕业。"
     },
     {
       "id": "beginner-075-007",
       "text": "However, he isn't sad because he is now a famous musician.",
       "startSec": 24.56,
-      "endSec": 28.82
+      "endSec": 28.82,
+      "zh": "不过他并不难过，因为他现在是有名的音乐家。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "ebfda5a89ed47e95df2912153d4366ed2c787c1395f7d6dd534c28a02a8a3add",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十五课。\n迈克尔的梦想\n迈克尔想当音乐家，可他妈妈想让他当医生。\n迈克尔不想让妈妈伤心，就决定听她的话。\n他没有去搞音乐，而是去学医。\n不幸的是，迈克尔没能从医学院毕业。\n不过他并不难过，因为他现在是有名的音乐家。",
+  "titleZh": "迈克尔的梦想"
 }

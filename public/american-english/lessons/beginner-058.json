@@ -11,55 +11,64 @@
       "id": "beginner-058-001",
       "text": "Lesson 58.",
       "startSec": 1.34,
-      "endSec": 2.68
+      "endSec": 2.68,
+      "zh": "第五十八课。"
     },
     {
       "id": "beginner-058-002",
       "text": "The Smartest Teacher.",
       "startSec": 2.96,
-      "endSec": 4.66
+      "endSec": 4.66,
+      "zh": "最聪明的老师。"
     },
     {
       "id": "beginner-058-003",
       "text": "Which country is the biggest in the world?",
       "startSec": 6.36,
-      "endSec": 9.14
+      "endSec": 9.14,
+      "zh": "世界上哪个国家最大？"
     },
     {
       "id": "beginner-058-004",
       "text": "Russia.",
       "startSec": 9.42,
-      "endSec": 10.08
+      "endSec": 10.08,
+      "zh": "俄罗斯。"
     },
     {
       "id": "beginner-058-005",
       "text": "Which country has the most people in the world?",
       "startSec": 10.82,
-      "endSec": 13.92
+      "endSec": 13.92,
+      "zh": "世界上哪个国家人口最多？"
     },
     {
       "id": "beginner-058-006",
       "text": "China.",
       "startSec": 14.02,
-      "endSec": 14.72
+      "endSec": 14.72,
+      "zh": "中国。"
     },
     {
       "id": "beginner-058-007",
       "text": "Who is the smartest teacher in the school?",
       "startSec": 15.44,
-      "endSec": 18.46
+      "endSec": 18.46,
+      "zh": "学校里哪位老师最聪明？"
     },
     {
       "id": "beginner-058-008",
       "text": "But you are the only teacher in the school.",
       "startSec": 18.96,
-      "endSec": 22.32
+      "endSec": 22.32,
+      "zh": "可学校里只有您一位老师啊。"
     },
     {
       "id": "beginner-058-009",
       "text": "I know!",
       "startSec": 22.62,
-      "endSec": 23.58
+      "endSec": 23.58,
+      "zh": "我知道！"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "13f829318dca4eef2cb9cc5f9be1913eb13ec595dafda0b36226e9db8818f8f5",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十八课。\n最聪明的老师。\n世界上哪个国家最大？\n俄罗斯。\n世界上哪个国家人口最多？\n中国。\n学校里哪位老师最聪明？\n可学校里只有您一位老师啊。\n我知道！",
+  "titleZh": "最聪明的老师"
 }

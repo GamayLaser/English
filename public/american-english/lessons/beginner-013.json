@@ -11,73 +11,85 @@
       "id": "beginner-013-001",
       "text": "Lesson 13.",
       "startSec": 1.58,
-      "endSec": 2.78
+      "endSec": 2.78,
+      "zh": "第十三课。"
     },
     {
       "id": "beginner-013-002",
       "text": "Nobody is at home.",
       "startSec": 3.1,
-      "endSec": 4.64
+      "endSec": 4.64,
+      "zh": "没人在家。"
     },
     {
       "id": "beginner-013-003",
       "text": "Nobody is at home at the Wong's house.",
       "startSec": 5.74,
-      "endSec": 8.64
+      "endSec": 8.64,
+      "zh": "王家一个人都没有。"
     },
     {
       "id": "beginner-013-004",
       "text": "Mr. Wong is working in his office.",
       "startSec": 9.26,
-      "endSec": 11.88
+      "endSec": 11.88,
+      "zh": "王先生在办公室上班。"
     },
     {
       "id": "beginner-013-005",
       "text": "Mrs. Wong is shopping at the supermarket.",
       "startSec": 12.56,
-      "endSec": 15.8
+      "endSec": 15.8,
+      "zh": "王太太在超市购物。"
     },
     {
       "id": "beginner-013-006",
       "text": "Tony is sitting on the bus.",
       "startSec": 16.58,
-      "endSec": 18.66
+      "endSec": 18.66,
+      "zh": "托尼坐在公交车上。"
     },
     {
       "id": "beginner-013-007",
       "text": "He's on his way to the gym.",
       "startSec": 19.34,
-      "endSec": 21.12
+      "endSec": 21.12,
+      "zh": "他正在去健身房的路上。"
     },
     {
       "id": "beginner-013-008",
       "text": "Tina is studying at the library.",
       "startSec": 22.1,
-      "endSec": 24.68
+      "endSec": 24.68,
+      "zh": "蒂娜在图书馆念书。"
     },
     {
       "id": "beginner-013-009",
       "text": "Rover is not at home either.",
       "startSec": 25.84,
-      "endSec": 27.96
+      "endSec": 27.96,
+      "zh": "罗弗也不在家。"
     },
     {
       "id": "beginner-013-010",
       "text": "It's running around the neighborhood.",
       "startSec": 28.68,
-      "endSec": 30.64
+      "endSec": 30.64,
+      "zh": "它正在附近到处乱跑。"
     },
     {
       "id": "beginner-013-011",
       "text": "It's not chasing Mrs. Lee's cat.",
       "startSec": 31.36,
-      "endSec": 33.62
+      "endSec": 33.62,
+      "zh": "它没在追李太太的猫。"
     },
     {
       "id": "beginner-013-012",
       "text": "It's chasing Mrs. Lee!",
       "startSec": 34.04,
-      "endSec": 35.72
+      "endSec": 35.72,
+      "zh": "它在追李太太！"
     }
   ],
   "quality": {
@@ -85,5 +97,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "89dac49164111a25c6a7294c78001fb822539076e46167474fd43300fef385f1",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十三课。\n没人在家。\n王家一个人都没有。\n王先生在办公室上班。\n王太太在超市购物。\n托尼坐在公交车上。\n他正在去健身房的路上。\n蒂娜在图书馆念书。\n罗弗也不在家。\n它正在附近到处乱跑。\n它没在追李太太的猫。\n它在追李太太！",
+  "titleZh": "没人在家"
 }

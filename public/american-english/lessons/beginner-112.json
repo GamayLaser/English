@@ -11,55 +11,64 @@
       "id": "beginner-112-001",
       "text": "Lesson 112.",
       "startSec": 1.66,
-      "endSec": 3.38
+      "endSec": 3.38,
+      "zh": "第一百一十二课。"
     },
     {
       "id": "beginner-112-002",
       "text": "It's my pleasure.",
       "startSec": 3.86,
-      "endSec": 5.14
+      "endSec": 5.14,
+      "zh": "不客气。"
     },
     {
       "id": "beginner-112-003",
       "text": "Excuse me.",
       "startSec": 6.1,
-      "endSec": 6.9
+      "endSec": 6.9,
+      "zh": "打扰一下。"
     },
     {
       "id": "beginner-112-004",
       "text": "Would you like to sit down?",
       "startSec": 7.08,
-      "endSec": 8.58
+      "endSec": 8.58,
+      "zh": "您要坐下吗？"
     },
     {
       "id": "beginner-112-005",
       "text": "That's very nice of you.",
       "startSec": 9.04,
-      "endSec": 11.26
+      "endSec": 11.26,
+      "zh": "您真好。"
     },
     {
       "id": "beginner-112-006",
       "text": "Thank you.",
       "startSec": 11.46,
-      "endSec": 12.5
+      "endSec": 12.5,
+      "zh": "谢谢。"
     },
     {
       "id": "beginner-112-007",
       "text": "It's my pleasure.",
       "startSec": 12.5,
-      "endSec": 13.96
+      "endSec": 13.96,
+      "zh": "不客气。"
     },
     {
       "id": "beginner-112-008",
       "text": "You're a very courteous gentleman.",
       "startSec": 14.04,
-      "endSec": 17.3
+      "endSec": 17.3,
+      "zh": "您真是位彬彬有礼的先生。"
     },
     {
       "id": "beginner-112-009",
       "text": "Thank you.",
       "startSec": 17.66,
-      "endSec": 18.32
+      "endSec": 18.32,
+      "zh": "谢谢。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "463228a51f50980460b5131ea90373c1543b47749f15839d7fab21df59294c74",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十二课。\n不客气。\n打扰一下。\n您要坐下吗？\n您真好。\n谢谢。\n不客气。\n您真是位彬彬有礼的先生。\n谢谢。",
+  "titleZh": "不客气"
 }

@@ -11,55 +11,64 @@
       "id": "beginner-044-001",
       "text": "Lesson 44.",
       "startSec": 0.56,
-      "endSec": 2.18
+      "endSec": 2.18,
+      "zh": "第四十四课。"
     },
     {
       "id": "beginner-044-002",
       "text": "She had a bad cold.",
       "startSec": 2.78,
-      "endSec": 4.4
+      "endSec": 4.4,
+      "zh": "她得了重感冒。"
     },
     {
       "id": "beginner-044-003",
       "text": "Where were you yesterday?",
       "startSec": 5.26,
-      "endSec": 6.82
+      "endSec": 6.82,
+      "zh": "你昨天去哪儿了？"
     },
     {
       "id": "beginner-044-004",
       "text": "I was at home.",
       "startSec": 7.58,
-      "endSec": 8.5
+      "endSec": 8.5,
+      "zh": "我在家。"
     },
     {
       "id": "beginner-044-005",
       "text": "In fact, I was taking care of Sally.",
       "startSec": 9.0,
-      "endSec": 11.66
+      "endSec": 11.66,
+      "zh": "其实我是在照顾萨莉。"
     },
     {
       "id": "beginner-044-006",
       "text": "What's wrong with her?",
       "startSec": 12.1,
-      "endSec": 13.36
+      "endSec": 13.36,
+      "zh": "她怎么了？"
     },
     {
       "id": "beginner-044-007",
       "text": "She had a bad cold.",
       "startSec": 13.8,
-      "endSec": 15.28
+      "endSec": 15.28,
+      "zh": "她得了重感冒。"
     },
     {
       "id": "beginner-044-008",
       "text": "Is she getting better?",
       "startSec": 15.64,
-      "endSec": 16.9
+      "endSec": 16.9,
+      "zh": "她好点了吗？"
     },
     {
       "id": "beginner-044-009",
       "text": "Yes, thanks!",
       "startSec": 17.22,
-      "endSec": 18.46
+      "endSec": 18.46,
+      "zh": "好多了，谢谢！"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "eeac0d97e2ceee7173a768bbecf51d870518ab537a8e69c61699ff9ddcf8b1dc",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十四课。\n她得了重感冒。\n你昨天去哪儿了？\n我在家。\n其实我是在照顾萨莉。\n她怎么了？\n她得了重感冒。\n她好点了吗？\n好多了，谢谢！",
+  "titleZh": "她患了重感冒"
 }

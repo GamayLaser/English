@@ -11,49 +11,57 @@
       "id": "beginner-048-001",
       "text": "Lesson 48.",
       "startSec": 1.04,
-      "endSec": 2.38
+      "endSec": 2.38,
+      "zh": "第四十八课。"
     },
     {
       "id": "beginner-048-002",
       "text": "Don't mention it.",
       "startSec": 2.64,
-      "endSec": 3.82
+      "endSec": 3.82,
+      "zh": "别客气。"
     },
     {
       "id": "beginner-048-003",
       "text": "Excuse me, Chris.",
       "startSec": 6.18,
-      "endSec": 7.32
+      "endSec": 7.32,
+      "zh": "打扰一下，克里斯。"
     },
     {
       "id": "beginner-048-004",
       "text": "Could you pass me the sugar, please?",
       "startSec": 7.62,
-      "endSec": 9.8
+      "endSec": 9.8,
+      "zh": "请把糖递给我好吗？"
     },
     {
       "id": "beginner-048-005",
       "text": "Sure.",
       "startSec": 10.12,
-      "endSec": 10.6
+      "endSec": 10.6,
+      "zh": "好的。"
     },
     {
       "id": "beginner-048-006",
       "text": "Here you are.",
       "startSec": 10.6,
-      "endSec": 11.6
+      "endSec": 11.6,
+      "zh": "给你。"
     },
     {
       "id": "beginner-048-007",
       "text": "Thanks.",
       "startSec": 11.98,
-      "endSec": 12.64
+      "endSec": 12.64,
+      "zh": "谢谢。"
     },
     {
       "id": "beginner-048-008",
       "text": "Don't mention it.",
       "startSec": 12.82,
-      "endSec": 13.88
+      "endSec": 13.88,
+      "zh": "别客气。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "1c34cc8d91eac39a4ac40a70ef49f7ea97998665a0ce5b35c3118a85a74e4739",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十八课。\n别客气。\n打扰一下，克里斯。\n请把糖递给我好吗？\n好的。\n给你。\n谢谢。\n别客气。",
+  "titleZh": "别客气"
 }

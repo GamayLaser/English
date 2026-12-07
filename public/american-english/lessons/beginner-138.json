@@ -11,43 +11,50 @@
       "id": "beginner-138-001",
       "text": "Lesson 138.",
       "startSec": 1.72,
-      "endSec": 3.68
+      "endSec": 3.68,
+      "zh": "第一百三十八课。"
     },
     {
       "id": "beginner-138-002",
       "text": "You're beautiful.",
       "startSec": 4.02,
-      "endSec": 5.28
+      "endSec": 5.28,
+      "zh": "你很漂亮。"
     },
     {
       "id": "beginner-138-003",
       "text": "May I take your photograph, Jane?",
       "startSec": 6.06,
-      "endSec": 8.06
+      "endSec": 8.06,
+      "zh": "简，可以给你拍张照吗？"
     },
     {
       "id": "beginner-138-004",
       "text": "Please don't.",
       "startSec": 8.2,
-      "endSec": 9.18
+      "endSec": 9.18,
+      "zh": "请别拍。"
     },
     {
       "id": "beginner-138-005",
       "text": "Why not?",
       "startSec": 9.56,
-      "endSec": 10.34
+      "endSec": 10.34,
+      "zh": "为什么？"
     },
     {
       "id": "beginner-138-006",
       "text": "You're beautiful.",
       "startSec": 10.58,
-      "endSec": 11.5
+      "endSec": 11.5,
+      "zh": "你很漂亮啊。"
     },
     {
       "id": "beginner-138-007",
       "text": "Well, I do not consider myself photogenic.",
       "startSec": 11.74,
-      "endSec": 14.8
+      "endSec": 14.8,
+      "zh": "可我不觉得自己上相。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "4c2197d1fd56f5cbf10cb557430d7230b25676e1bef4b74f2f0b212ee3ada8d8",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十八课。\n你很漂亮。\n简，可以给你拍张照吗？\n请别拍。\n为什么？\n你很漂亮啊。\n可我不觉得自己上相。",
+  "titleZh": "你很漂亮"
 }

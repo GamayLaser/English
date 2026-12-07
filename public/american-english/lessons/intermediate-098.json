@@ -11,103 +11,120 @@
       "id": "intermediate-098-001",
       "text": "Lesson 98.",
       "startSec": 3.68,
-      "endSec": 4.98
+      "endSec": 4.98,
+      "zh": "第九十八课。"
     },
     {
       "id": "intermediate-098-002",
       "text": "Speaking from the grave.",
       "startSec": 5.5,
-      "endSec": 7.16
+      "endSec": 7.16,
+      "zh": "地府之言。"
     },
     {
       "id": "intermediate-098-003",
       "text": "Two students, Beth and Carl, are talking about the red-haired mummies.",
       "startSec": 8.32,
-      "endSec": 13.28
+      "endSec": 13.28,
+      "zh": "两个学生贝丝和卡尔在聊那些红发木乃伊。"
     },
     {
       "id": "intermediate-098-004",
       "text": "Can you imagine what it was like 4,000 years ago?",
       "startSec": 14.1,
-      "endSec": 17.8
+      "endSec": 17.8,
+      "zh": "你能想象四千年前是什么样子吗？"
     },
     {
       "id": "intermediate-098-005",
       "text": "That's hard to imagine.",
       "startSec": 18.32,
-      "endSec": 19.62
+      "endSec": 19.62,
+      "zh": "很难想象。"
     },
     {
       "id": "intermediate-098-006",
       "text": "But if the mummies could speak, they could certainly tell us a great deal.",
       "startSec": 19.94,
-      "endSec": 23.56
+      "endSec": 23.56,
+      "zh": "可要是木乃伊能说话，它们肯定能告诉我们很多事。"
     },
     {
       "id": "intermediate-098-007",
       "text": "Well, that, of course, is impossible.",
       "startSec": 23.82,
-      "endSec": 26.12
+      "endSec": 26.12,
+      "zh": "嗯，那当然不可能。"
     },
     {
       "id": "intermediate-098-008",
       "text": "But scientists can tell a lot from the things the explorers found.",
       "startSec": 26.32,
-      "endSec": 30.14
+      "endSec": 30.14,
+      "zh": "但科学家能从探险家发现的东西里看出很多门道。"
     },
     {
       "id": "intermediate-098-009",
       "text": "I know!",
       "startSec": 30.14,
-      "endSec": 31.5
+      "endSec": 31.5,
+      "zh": "我知道！"
     },
     {
       "id": "intermediate-098-010",
       "text": "For example, they think the 4,000-year-old mummies were Celts.",
       "startSec": 32.0,
-      "endSec": 35.7
+      "endSec": 35.7,
+      "zh": "比如，他们认为这些四千年前的木乃伊是凯尔特人。"
     },
     {
       "id": "intermediate-098-011",
       "text": "Who were the Celts?",
       "startSec": 36.0,
-      "endSec": 37.2
+      "endSec": 37.2,
+      "zh": "凯尔特人是谁？"
     },
     {
       "id": "intermediate-098-012",
       "text": "They were an ancient European people who settled in Britain even before the Romans existed.",
       "startSec": 38.06,
-      "endSec": 43.34
+      "endSec": 43.34,
+      "zh": "他们是古老的欧洲民族，早在罗马人出现之前就定居在不列颠。"
     },
     {
       "id": "intermediate-098-013",
       "text": "Wow!",
       "startSec": 43.84,
-      "endSec": 44.42
+      "endSec": 44.42,
+      "zh": "哇！"
     },
     {
       "id": "intermediate-098-014",
       "text": "That's amazing!",
       "startSec": 44.52,
-      "endSec": 45.72
+      "endSec": 45.72,
+      "zh": "太惊人了！"
     },
     {
       "id": "intermediate-098-015",
       "text": "So, you see, although mummies don't really speak, they are speaking from their graves.",
       "startSec": 46.32,
-      "endSec": 51.8
+      "endSec": 51.8,
+      "zh": "所以你看，木乃伊虽然不真的开口，却在从坟墓里跟我们说话。"
     },
     {
       "id": "intermediate-098-016",
       "text": "Stop it!",
       "startSec": 52.06,
-      "endSec": 52.88
+      "endSec": 52.88,
+      "zh": "别说了！"
     },
     {
       "id": "intermediate-098-017",
       "text": "You're giving me the creeps!",
       "startSec": 53.0,
-      "endSec": 54.68
+      "endSec": 54.68,
+      "zh": "你吓得我毛骨悚然！"
     }
   ],
   "quality": {
@@ -115,5 +132,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "c1d68689f386a2b54be8e025b2a1e028b21e12652f1fc24bdcde7024b2be2eb8",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十八课。\n地府之言。\n两个学生贝丝和卡尔在聊那些红发木乃伊。\n你能想象四千年前是什么样子吗？\n很难想象。\n可要是木乃伊能说话，它们肯定能告诉我们很多事。\n嗯，那当然不可能。\n但科学家能从探险家发现的东西里看出很多门道。\n我知道！\n比如，他们认为这些四千年前的木乃伊是凯尔特人。\n凯尔特人是谁？\n他们是古老的欧洲民族，早在罗马人出现之前就定居在不列颠。\n哇！\n太惊人了！\n所以你看，木乃伊虽然不真的开口，却在从坟墓里跟我们说话。\n别说了！\n你吓得我毛骨悚然！",
+  "titleZh": "地府之言"
 }

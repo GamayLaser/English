@@ -11,37 +11,43 @@
       "id": "beginner-094-001",
       "text": "Lesson 94.",
       "startSec": 1.68,
-      "endSec": 2.98
+      "endSec": 2.98,
+      "zh": "第九十四课。"
     },
     {
       "id": "beginner-094-002",
       "text": "Congratulations!",
       "startSec": 3.3,
-      "endSec": 4.58
+      "endSec": 4.58,
+      "zh": "恭喜！"
     },
     {
       "id": "beginner-094-003",
       "text": "Congratulations on your promotion, Sheila.",
       "startSec": 5.5,
-      "endSec": 8.4
+      "endSec": 8.4,
+      "zh": "希拉，恭喜你升职。"
     },
     {
       "id": "beginner-094-004",
       "text": "Thanks, but it's nothing.",
       "startSec": 8.74,
-      "endSec": 10.48
+      "endSec": 10.48,
+      "zh": "谢谢，这没什么。"
     },
     {
       "id": "beginner-094-005",
       "text": "Don't be so humble.",
       "startSec": 10.66,
-      "endSec": 12.18
+      "endSec": 12.18,
+      "zh": "别这么谦虚。"
     },
     {
       "id": "beginner-094-006",
       "text": "Well, in fact, I am a bit proud of myself.",
       "startSec": 12.32,
-      "endSec": 15.28
+      "endSec": 15.28,
+      "zh": "其实，我有点为自己骄傲。"
     }
   ],
   "quality": {
@@ -49,5 +55,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "544aedc43000b6a2afdf9d93036c4b4eb21638b27ecdffbc91c6b6d14557ecec",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十四课。\n恭喜！\n希拉，恭喜你升职。\n谢谢，这没什么。\n别这么谦虚。\n其实，我有点为自己骄傲。",
+  "titleZh": "恭喜"
 }

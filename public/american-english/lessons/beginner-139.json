@@ -11,43 +11,50 @@
       "id": "beginner-139-001",
       "text": "Lesson 139.",
       "startSec": 1.76,
-      "endSec": 3.78
+      "endSec": 3.78,
+      "zh": "第一百三十九课。"
     },
     {
       "id": "beginner-139-002",
       "text": "Don't be shy.",
       "startSec": 4.02,
-      "endSec": 5.1
+      "endSec": 5.1,
+      "zh": "不要害羞。"
     },
     {
       "id": "beginner-139-003",
       "text": "Our English teacher often says that we should not be afraid to make mistakes.",
       "startSec": 6.28,
-      "endSec": 10.84
+      "endSec": 10.84,
+      "zh": "我们英语老师常说，不要怕犯错。"
     },
     {
       "id": "beginner-139-004",
       "text": "She also says that people can learn from their mistakes.",
       "startSec": 11.72,
-      "endSec": 14.86
+      "endSec": 14.86,
+      "zh": "她还说，人可以从错误中学习。"
     },
     {
       "id": "beginner-139-005",
       "text": "Therefore, she tells us that we shouldn't be shy when we speak English.",
       "startSec": 15.66,
-      "endSec": 19.94
+      "endSec": 19.94,
+      "zh": "所以她告诉我们，说英语时不要害羞。"
     },
     {
       "id": "beginner-139-006",
       "text": "I believe what she says is right, but there is one thing that I don't understand.",
       "startSec": 20.82,
-      "endSec": 25.76
+      "endSec": 25.76,
+      "zh": "我相信她说得对，可有一点我不明白。"
     },
     {
       "id": "beginner-139-007",
       "text": "Every time we speak in class, she tells us to shut up.",
       "startSec": 26.5,
-      "endSec": 30.08
+      "endSec": 30.08,
+      "zh": "每次我们在课上开口，她都叫我们闭嘴。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "72907a3a1d579634cf091d31fd3dd1ddee340a31f5ba2e67664894c3dde7515a",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十九课。\n不要害羞。\n我们英语老师常说，不要怕犯错。\n她还说，人可以从错误中学习。\n所以她告诉我们，说英语时不要害羞。\n我相信她说得对，可有一点我不明白。\n每次我们在课上开口，她都叫我们闭嘴。",
+  "titleZh": "不要害羞"
 }

@@ -11,79 +11,92 @@
       "id": "intermediate-131-001",
       "text": "Lesson 131 Lost and Found In recent years, going abroad for a holiday has almost become a national pastime.",
       "startSec": 2.68,
-      "endSec": 12.92
+      "endSec": 12.92,
+      "zh": "第一百三十一课 失物招领 近年来，出国度假几乎成了全民的消遣。"
     },
     {
       "id": "intermediate-131-002",
       "text": "Traveling is indeed fun.",
       "startSec": 13.5,
-      "endSec": 15.5
+      "endSec": 15.5,
+      "zh": "旅行确实好玩。"
     },
     {
       "id": "intermediate-131-003",
       "text": "But those of you traveling for the first time, beware.",
       "startSec": 16.12,
-      "endSec": 19.46
+      "endSec": 19.46,
+      "zh": "不过第一次出门的人可要当心。"
     },
     {
       "id": "intermediate-131-004",
       "text": "What should you do if you lose your luggage?",
       "startSec": 19.9,
-      "endSec": 22.38
+      "endSec": 22.38,
+      "zh": "行李丢了怎么办？"
     },
     {
       "id": "intermediate-131-005",
       "text": "Don't panic.",
       "startSec": 22.8,
-      "endSec": 23.68
+      "endSec": 23.68,
+      "zh": "别慌。"
     },
     {
       "id": "intermediate-131-006",
       "text": "Just go straight to the airline you're traveling with.",
       "startSec": 24.02,
-      "endSec": 26.84
+      "endSec": 26.84,
+      "zh": "直接去找你乘坐的航空公司。"
     },
     {
       "id": "intermediate-131-007",
       "text": "They'll direct you to the lost and found department.",
       "startSec": 27.18,
-      "endSec": 29.805
+      "endSec": 29.805,
+      "zh": "他们会告诉你去失物招领处。"
     },
     {
       "id": "intermediate-131-008",
       "text": "In most cases, they'll find your luggage.",
       "startSec": 29.805,
-      "endSec": 32.79
+      "endSec": 32.79,
+      "zh": "大多数情况下，他们能找到你的行李。"
     },
     {
       "id": "intermediate-131-009",
       "text": "But you must not forget one thing when you're at the check-in counter.",
       "startSec": 33.36,
-      "endSec": 37.38
+      "endSec": 37.38,
+      "zh": "但在值机柜台时，有件事千万别忘。"
     },
     {
       "id": "intermediate-131-010",
       "text": "Make sure you get a baggage check stub.",
       "startSec": 37.88,
-      "endSec": 40.38
+      "endSec": 40.38,
+      "zh": "一定要拿到行李托运存根。"
     },
     {
       "id": "intermediate-131-011",
       "text": "Without it, the airline will have great difficulty helping you.",
       "startSec": 40.9,
-      "endSec": 44.86
+      "endSec": 44.86,
+      "zh": "没有它，航空公司很难帮你。"
     },
     {
       "id": "intermediate-131-012",
       "text": "Worried about what to say at the lost and found?",
       "startSec": 45.36,
-      "endSec": 48.1
+      "endSec": 48.1,
+      "zh": "担心在失物招领处不知道怎么说？"
     },
     {
       "id": "intermediate-131-013",
       "text": "Well, tune in tomorrow and listen to someone who has just lost his luggage.",
       "startSec": 48.52,
-      "endSec": 53.04
+      "endSec": 53.04,
+      "zh": "那就明天收听节目，听听一位刚丢行李的人是怎么说的。"
     }
   ],
   "quality": {
@@ -91,5 +104,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "eaef307cb1d1229f332aa7e1439c043f8accfb97526b94b529bc6c7082190040",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十一课 失物招领 近年来，出国度假几乎成了全民的消遣。\n旅行确实好玩。\n不过第一次出门的人可要当心。\n行李丢了怎么办？\n别慌。\n直接去找你乘坐的航空公司。\n他们会告诉你去失物招领处。\n大多数情况下，他们能找到你的行李。\n但在值机柜台时，有件事千万别忘。\n一定要拿到行李托运存根。\n没有它，航空公司很难帮你。\n担心在失物招领处不知道怎么说？\n那就明天收听节目，听听一位刚丢行李的人是怎么说的。",
+  "titleZh": "失物招领"
 }

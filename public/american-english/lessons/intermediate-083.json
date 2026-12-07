@@ -11,103 +11,120 @@
       "id": "intermediate-083-001",
       "text": "Lesson 83,",
       "startSec": 3.58,
-      "endSec": 4.92
+      "endSec": 4.92,
+      "zh": "第八十三课，"
     },
     {
       "id": "intermediate-083-002",
       "text": "Man's Best Friend",
       "startSec": 5.28,
-      "endSec": 6.62
+      "endSec": 6.62,
+      "zh": "人类最好的朋友"
     },
     {
       "id": "intermediate-083-003",
       "text": "Of all the animals of the Chinese horoscope, the dog really stands out.",
       "startSec": 8.16,
-      "endSec": 12.86
+      "endSec": 12.86,
+      "zh": "在中国十二生肖的动物里，狗特别出众。"
     },
     {
       "id": "intermediate-083-004",
       "text": "Which other animal can compare to the dog?",
       "startSec": 13.4,
-      "endSec": 16.02
+      "endSec": 16.02,
+      "zh": "还有哪种动物能跟狗相比？"
     },
     {
       "id": "intermediate-083-005",
       "text": "The horse?",
       "startSec": 16.36,
-      "endSec": 17.08
+      "endSec": 17.08,
+      "zh": "马？"
     },
     {
       "id": "intermediate-083-006",
       "text": "No, he's always horsing around.",
       "startSec": 17.48,
-      "endSec": 19.68
+      "endSec": 19.68,
+      "zh": "不行，它总是闹腾。"
     },
     {
       "id": "intermediate-083-007",
       "text": "The monkey?",
       "startSec": 19.92,
-      "endSec": 20.7
+      "endSec": 20.7,
+      "zh": "猴子？"
     },
     {
       "id": "intermediate-083-008",
       "text": "No, he's always monkeying around.",
       "startSec": 20.98,
-      "endSec": 23.56
+      "endSec": 23.56,
+      "zh": "不行，它总是调皮捣蛋。"
     },
     {
       "id": "intermediate-083-009",
       "text": "The dog is a loyal companion.",
       "startSec": 24.1,
-      "endSec": 26.02
+      "endSec": 26.02,
+      "zh": "狗是忠实的伙伴。"
     },
     {
       "id": "intermediate-083-010",
       "text": "He makes us feel safe.",
       "startSec": 26.28,
-      "endSec": 27.88
+      "endSec": 27.88,
+      "zh": "它让我们有安全感。"
     },
     {
       "id": "intermediate-083-011",
       "text": "He helps us keep thieves out of our homes.",
       "startSec": 28.24,
-      "endSec": 30.88
+      "endSec": 30.88,
+      "zh": "它帮我们防贼。"
     },
     {
       "id": "intermediate-083-012",
       "text": "The dog has also helped us with our English.",
       "startSec": 31.09,
-      "endSec": 33.55
+      "endSec": 33.55,
+      "zh": "狗对英语也有贡献。"
     },
     {
       "id": "intermediate-083-013",
       "text": "For example, if there were no dogs, how could people complain about leading a dog's life?",
       "startSec": 34.12,
-      "endSec": 40.08
+      "endSec": 40.08,
+      "zh": "比如，要是没有狗，人们怎么能抱怨自己过着猪狗不如的日子？"
     },
     {
       "id": "intermediate-083-014",
       "text": "And how could the weatherman say, it's raining cats and dogs?",
       "startSec": 40.48,
-      "endSec": 44.1
+      "endSec": 44.1,
+      "zh": "气象员又怎么能说“下着倾盆大雨”？"
     },
     {
       "id": "intermediate-083-015",
       "text": "The dog is truly man's best friend.",
       "startSec": 44.9,
-      "endSec": 47.16
+      "endSec": 47.16,
+      "zh": "狗确实是人类最好的朋友。"
     },
     {
       "id": "intermediate-083-016",
       "text": "So the next time a dog lifts a leg to your car, don't get angry.",
       "startSec": 47.62,
-      "endSec": 51.62
+      "endSec": 51.62,
+      "zh": "所以，下次有狗抬腿对着你的车，别生气。"
     },
     {
       "id": "intermediate-083-017",
       "text": "Just let it obey the call of nature.",
       "startSec": 51.88,
-      "endSec": 54.2
+      "endSec": 54.2,
+      "zh": "就让它方便一下吧。"
     }
   ],
   "quality": {
@@ -115,5 +132,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "aedaee94490d068f8562f268139a948099dc9477de0eef137a96bb28372a7dc9",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八十三课，\n人类最好的朋友\n在中国十二生肖的动物里，狗特别出众。\n还有哪种动物能跟狗相比？\n马？\n不行，它总是闹腾。\n猴子？\n不行，它总是调皮捣蛋。\n狗是忠实的伙伴。\n它让我们有安全感。\n它帮我们防贼。\n狗对英语也有贡献。\n比如，要是没有狗，人们怎么能抱怨自己过着猪狗不如的日子？\n气象员又怎么能说“下着倾盆大雨”？\n狗确实是人类最好的朋友。\n所以，下次有狗抬腿对着你的车，别生气。\n就让它方便一下吧。",
+  "titleZh": "人类最好的朋友"
 }

@@ -11,133 +11,155 @@
       "id": "starter-016-001",
       "text": "Lesson 16.",
       "startSec": 1.9,
-      "endSec": 3.16
+      "endSec": 3.16,
+      "zh": "第十六课。"
     },
     {
       "id": "starter-016-002",
       "text": "At the shoe store.",
       "startSec": 3.8,
-      "endSec": 5.28
+      "endSec": 5.28,
+      "zh": "在鞋店。"
     },
     {
       "id": "starter-016-003",
       "text": "Part A.",
       "startSec": 5.74,
-      "endSec": 6.76
+      "endSec": 6.76,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-016-004",
       "text": "Do you have these shoes in size 8?",
       "startSec": 9.2,
-      "endSec": 11.7
+      "endSec": 11.7,
+      "zh": "这双鞋有八号的吗？"
     },
     {
       "id": "starter-016-005",
       "text": "Sure.",
       "startSec": 12.22,
-      "endSec": 12.82
+      "endSec": 12.82,
+      "zh": "有。"
     },
     {
       "id": "starter-016-006",
       "text": "Here you are.",
       "startSec": 13.1,
-      "endSec": 13.98
+      "endSec": 13.98,
+      "zh": "给您。"
     },
     {
       "id": "starter-016-007",
       "text": "Hmm, I'm sorry, but they are too small.",
       "startSec": 14.36,
-      "endSec": 17.72
+      "endSec": 17.72,
+      "zh": "嗯，不好意思，这双太小了。"
     },
     {
       "id": "starter-016-008",
       "text": "Do you have a bigger pair?",
       "startSec": 17.92,
-      "endSec": 19.4
+      "endSec": 19.4,
+      "zh": "有大一点的么？"
     },
     {
       "id": "starter-016-009",
       "text": "Here, try these on.",
       "startSec": 20.16,
-      "endSec": 22.06
+      "endSec": 22.06,
+      "zh": "来，试试这双。"
     },
     {
       "id": "starter-016-010",
       "text": "Wow!",
       "startSec": 22.3,
-      "endSec": 22.86
+      "endSec": 22.86,
+      "zh": "哇！"
     },
     {
       "id": "starter-016-011",
       "text": "These are just right!",
       "startSec": 22.98,
-      "endSec": 24.72
+      "endSec": 24.72,
+      "zh": "这双正合适！"
     },
     {
       "id": "starter-016-012",
       "text": "Part B.",
       "startSec": 27.34,
-      "endSec": 28.22
+      "endSec": 28.22,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-016-013",
       "text": "Excuse me, can you show me some high-heeled shoes?",
       "startSec": 29.76,
-      "endSec": 33.1
+      "endSec": 33.1,
+      "zh": "打扰一下，能给我看看高跟鞋吗？"
     },
     {
       "id": "starter-016-014",
       "text": "Sure.",
       "startSec": 33.5,
-      "endSec": 34.07
+      "endSec": 34.07,
+      "zh": "好的。"
     },
     {
       "id": "starter-016-015",
       "text": "This way, please.",
       "startSec": 34.07,
-      "endSec": 35.48
+      "endSec": 35.48,
+      "zh": "这边请。"
     },
     {
       "id": "starter-016-016",
       "text": "These are too high.",
       "startSec": 35.72,
-      "endSec": 37.28
+      "endSec": 37.28,
+      "zh": "这双太高了。"
     },
     {
       "id": "starter-016-017",
       "text": "Do you have lower ones?",
       "startSec": 37.44,
-      "endSec": 38.8
+      "endSec": 38.8,
+      "zh": "有低一点的吗？"
     },
     {
       "id": "starter-016-018",
       "text": "How about these?",
       "startSec": 39.28,
-      "endSec": 40.48
+      "endSec": 40.48,
+      "zh": "这双怎么样？"
     },
     {
       "id": "starter-016-019",
       "text": "They don't fit.",
       "startSec": 40.8,
-      "endSec": 41.8
+      "endSec": 41.8,
+      "zh": "不合脚。"
     },
     {
       "id": "starter-016-020",
       "text": "Do you have smaller ones?",
       "startSec": 42.06,
-      "endSec": 43.84
+      "endSec": 43.84,
+      "zh": "有小一点的吗？"
     },
     {
       "id": "starter-016-021",
       "text": "I'm afraid we don't have your size.",
       "startSec": 44.2,
-      "endSec": 46.58
+      "endSec": 46.58,
+      "zh": "恐怕没有您穿的尺码。"
     },
     {
       "id": "starter-016-022",
       "text": "What a shame.",
       "startSec": 46.82,
-      "endSec": 47.88
+      "endSec": 47.88,
+      "zh": "真可惜。"
     }
   ],
   "quality": {
@@ -145,5 +167,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "14c4e7e513eb8992d5dde7b724187b5b4bcb82df8f74916c9e962856988089cb",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十六课。\n在鞋店。\nA 部分。\n这双鞋有八号的吗？\n有。\n给您。\n嗯，不好意思，这双太小了。\n有大一点的么？\n来，试试这双。\n哇！\n这双正合适！\nB 部分。\n打扰一下，能给我看看高跟鞋吗？\n好的。\n这边请。\n这双太高了。\n有低一点的吗？\n这双怎么样？\n不合脚。\n有小一点的吗？\n恐怕没有您穿的尺码。\n真可惜。",
+  "titleZh": "在鞋店"
 }

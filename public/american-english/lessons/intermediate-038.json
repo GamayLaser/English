@@ -11,121 +11,141 @@
       "id": "intermediate-038-001",
       "text": "Lesson 38.",
       "startSec": 3.48,
-      "endSec": 4.7
+      "endSec": 4.7,
+      "zh": "第三十八课。"
     },
     {
       "id": "intermediate-038-002",
       "text": "That's fashion.",
       "startSec": 5.14,
-      "endSec": 6.14
+      "endSec": 6.14,
+      "zh": "那才叫做时髦。"
     },
     {
       "id": "intermediate-038-003",
       "text": "Andy and Jess are at a fashion designer's party.",
       "startSec": 7.58,
-      "endSec": 10.58
+      "endSec": 10.58,
+      "zh": "安迪和杰斯在一个时装设计师的派对上。"
     },
     {
       "id": "intermediate-038-004",
       "text": "My God, Jess.",
       "startSec": 11.9,
-      "endSec": 13.32
+      "endSec": 13.32,
+      "zh": "我的天，杰斯。"
     },
     {
       "id": "intermediate-038-005",
       "text": "What's that on Betty's head?",
       "startSec": 13.64,
-      "endSec": 15.5
+      "endSec": 15.5,
+      "zh": "贝蒂头上那是什么？"
     },
     {
       "id": "intermediate-038-006",
       "text": "Beats me.",
       "startSec": 15.68,
-      "endSec": 16.5
+      "endSec": 16.5,
+      "zh": "我也不知道。"
     },
     {
       "id": "intermediate-038-007",
       "text": "How weird.",
       "startSec": 16.82,
-      "endSec": 17.68
+      "endSec": 17.68,
+      "zh": "真怪。"
     },
     {
       "id": "intermediate-038-008",
       "text": "I think it's a new kind of hat.",
       "startSec": 17.68,
-      "endSec": 20.08
+      "endSec": 20.08,
+      "zh": "我觉得是一种新式帽子。"
     },
     {
       "id": "intermediate-038-009",
       "text": "Oh, really?",
       "startSec": 20.6,
-      "endSec": 21.28
+      "endSec": 21.28,
+      "zh": "哦，真的吗？"
     },
     {
       "id": "intermediate-038-010",
       "text": "If you ask me, it's more like a bird's nest.",
       "startSec": 21.28,
-      "endSec": 24.32
+      "endSec": 24.32,
+      "zh": "要我说，那更像鸟窝。"
     },
     {
       "id": "intermediate-038-011",
       "text": "How stupid it looks!",
       "startSec": 24.62,
-      "endSec": 26.06
+      "endSec": 26.06,
+      "zh": "瞧那样子多蠢！"
     },
     {
       "id": "intermediate-038-012",
       "text": "You think so?",
       "startSec": 26.22,
-      "endSec": 27.34
+      "endSec": 27.34,
+      "zh": "你这么觉得？"
     },
     {
       "id": "intermediate-038-013",
       "text": "Hey, wait a minute.",
       "startSec": 27.72,
-      "endSec": 29.44
+      "endSec": 29.44,
+      "zh": "嘿，等一下。"
     },
     {
       "id": "intermediate-038-014",
       "text": "You might be right.",
       "startSec": 29.54,
-      "endSec": 30.8
+      "endSec": 30.8,
+      "zh": "你也许说得对。"
     },
     {
       "id": "intermediate-038-015",
       "text": "There's something moving in the nest.",
       "startSec": 31.02,
-      "endSec": 32.94
+      "endSec": 32.94,
+      "zh": "那窝里有东西在动。"
     },
     {
       "id": "intermediate-038-016",
       "text": "I mean hat Gee whiz it's a bird.",
       "startSec": 33.06,
-      "endSec": 37.06
+      "endSec": 37.06,
+      "zh": "我是说那顶“帽子”——天哪，是只鸟！"
     },
     {
       "id": "intermediate-038-017",
       "text": "Holy cow.",
       "startSec": 37.28,
-      "endSec": 38.66
+      "endSec": 38.66,
+      "zh": "我的天。"
     },
     {
       "id": "intermediate-038-018",
       "text": "How does she keep it from flying away?",
       "startSec": 39.0,
-      "endSec": 41.4
+      "endSec": 41.4,
+      "zh": "她怎么防止它飞走？"
     },
     {
       "id": "intermediate-038-019",
       "text": "Don't you see she's got it fastened to a gold chain around her neck If the bird were strong enough it could fly her to the moon so to speak",
       "startSec": 42.1,
-      "endSec": 51.26
+      "endSec": 51.26,
+      "zh": "你没看见吗？它被拴在她脖子上的金链子上。要是那鸟够壮，可以说都能把她带上月球。"
     },
     {
       "id": "intermediate-038-020",
       "text": "That would really be funny well, that's fashion",
       "startSec": 53.04,
-      "endSec": 56.46
+      "endSec": 56.46,
+      "zh": "那可真够好笑的。唉，这就叫时髦。"
     }
   ],
   "quality": {
@@ -133,5 +153,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "55f504ca59e69abc86d29bf1fada524b2dd8c5c5d8a87d50d5737314c772df8b",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十八课。\n那才叫做时髦。\n安迪和杰斯在一个时装设计师的派对上。\n我的天，杰斯。\n贝蒂头上那是什么？\n我也不知道。\n真怪。\n我觉得是一种新式帽子。\n哦，真的吗？\n要我说，那更像鸟窝。\n瞧那样子多蠢！\n你这么觉得？\n嘿，等一下。\n你也许说得对。\n那窝里有东西在动。\n我是说那顶“帽子”——天哪，是只鸟！\n我的天。\n她怎么防止它飞走？\n你没看见吗？它被拴在她脖子上的金链子上。要是那鸟够壮，可以说都能把她带上月球。\n那可真够好笑的。唉，这就叫时髦。",
+  "titleZh": "那才叫做时髦"
 }

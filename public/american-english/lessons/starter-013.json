@@ -11,133 +11,155 @@
       "id": "starter-013-001",
       "text": "Lesson 13.",
       "startSec": 1.68,
-      "endSec": 2.92
+      "endSec": 2.92,
+      "zh": "第十三课。"
     },
     {
       "id": "starter-013-002",
       "text": "At the restaurant.",
       "startSec": 3.46,
-      "endSec": 4.66
+      "endSec": 4.66,
+      "zh": "在餐厅。"
     },
     {
       "id": "starter-013-003",
       "text": "Part A.",
       "startSec": 5.0,
-      "endSec": 5.8
+      "endSec": 5.8,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-013-004",
       "text": "Do you have a table for two?",
       "startSec": 7.98,
-      "endSec": 9.66
+      "endSec": 9.66,
+      "zh": "有两人桌吗？"
     },
     {
       "id": "starter-013-005",
       "text": "Yes.",
       "startSec": 10.36,
-      "endSec": 10.88
+      "endSec": 10.88,
+      "zh": "有。"
     },
     {
       "id": "starter-013-006",
       "text": "In the smoking or non-smoking section.",
       "startSec": 11.2,
-      "endSec": 13.7
+      "endSec": 13.7,
+      "zh": "您要吸烟区还是非吸烟区？"
     },
     {
       "id": "starter-013-007",
       "text": "Non-smoking, please.",
       "startSec": 14.18,
-      "endSec": 15.62
+      "endSec": 15.62,
+      "zh": "非吸烟区。"
     },
     {
       "id": "starter-013-008",
       "text": "Okay.",
       "startSec": 16.04,
-      "endSec": 16.58
+      "endSec": 16.58,
+      "zh": "好的。"
     },
     {
       "id": "starter-013-009",
       "text": "This way, please.",
       "startSec": 16.9,
-      "endSec": 17.98
+      "endSec": 17.98,
+      "zh": "这边请。"
     },
     {
       "id": "starter-013-010",
       "text": "May I have the menu?",
       "startSec": 18.36,
-      "endSec": 19.7
+      "endSec": 19.7,
+      "zh": "可以给我菜单吗？"
     },
     {
       "id": "starter-013-011",
       "text": "Sure.",
       "startSec": 20.14,
-      "endSec": 20.74
+      "endSec": 20.74,
+      "zh": "当然。"
     },
     {
       "id": "starter-013-012",
       "text": "Here you are.",
       "startSec": 20.94,
-      "endSec": 21.76
+      "endSec": 21.76,
+      "zh": "给您。"
     },
     {
       "id": "starter-013-013",
       "text": "Part B.",
       "startSec": 23.98,
-      "endSec": 24.68
+      "endSec": 24.68,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-013-014",
       "text": "May I take your order now?",
       "startSec": 26.44,
-      "endSec": 28.08
+      "endSec": 28.08,
+      "zh": "现在可以点菜了吗？"
     },
     {
       "id": "starter-013-015",
       "text": "Yes, please.",
       "startSec": 28.38,
-      "endSec": 29.26
+      "endSec": 29.26,
+      "zh": "可以。"
     },
     {
       "id": "starter-013-016",
       "text": "I'll have the steak.",
       "startSec": 29.46,
-      "endSec": 30.68
+      "endSec": 30.68,
+      "zh": "我要牛排。"
     },
     {
       "id": "starter-013-017",
       "text": "How would you like it?",
       "startSec": 31.22,
-      "endSec": 32.34
+      "endSec": 32.34,
+      "zh": "牛排要几分熟？"
     },
     {
       "id": "starter-013-018",
       "text": "Well done, please.",
       "startSec": 32.62,
-      "endSec": 33.82
+      "endSec": 33.82,
+      "zh": "全熟。"
     },
     {
       "id": "starter-013-019",
       "text": "Would you like some dessert?",
       "startSec": 34.26,
-      "endSec": 35.88
+      "endSec": 35.88,
+      "zh": "要甜点吗？"
     },
     {
       "id": "starter-013-020",
       "text": "No, thank you.",
       "startSec": 36.2,
-      "endSec": 37.16
+      "endSec": 37.16,
+      "zh": "不用了，谢谢。"
     },
     {
       "id": "starter-013-021",
       "text": "How about something to drink?",
       "startSec": 37.4,
-      "endSec": 39.06
+      "endSec": 39.06,
+      "zh": "喝点什么？"
     },
     {
       "id": "starter-013-022",
       "text": "Hot coffee, please.",
       "startSec": 39.4,
-      "endSec": 41.02
+      "endSec": 41.02,
+      "zh": "热咖啡，谢谢。"
     }
   ],
   "quality": {
@@ -145,5 +167,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "653574bc85fabe2146dff4f886a1e406522628b673c885037948a0a2f8f3cfe4",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十三课。\n在餐厅。\nA 部分。\n有两人桌吗？\n有。\n您要吸烟区还是非吸烟区？\n非吸烟区。\n好的。\n这边请。\n可以给我菜单吗？\n当然。\n给您。\nB 部分。\n现在可以点菜了吗？\n可以。\n我要牛排。\n牛排要几分熟？\n全熟。\n要甜点吗？\n不用了，谢谢。\n喝点什么？\n热咖啡，谢谢。",
+  "titleZh": "在餐厅"
 }

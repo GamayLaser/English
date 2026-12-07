@@ -11,49 +11,57 @@
       "id": "beginner-026-001",
       "text": "Lesson 26.",
       "startSec": 1.74,
-      "endSec": 2.96
+      "endSec": 2.96,
+      "zh": "第二十六课。"
     },
     {
       "id": "beginner-026-002",
       "text": "He usually plays tennis.",
       "startSec": 3.66,
-      "endSec": 5.84
+      "endSec": 5.84,
+      "zh": "他通常打网球。"
     },
     {
       "id": "beginner-026-003",
       "text": "What do you usually do on Sundays?",
       "startSec": 7.2,
-      "endSec": 9.86
+      "endSec": 9.86,
+      "zh": "你星期天通常做什么？"
     },
     {
       "id": "beginner-026-004",
       "text": "I usually go for a walk in the mountains.",
       "startSec": 10.32,
-      "endSec": 12.88
+      "endSec": 12.88,
+      "zh": "我通常去山里散步。"
     },
     {
       "id": "beginner-026-005",
       "text": "Does your husband go with you?",
       "startSec": 13.56,
-      "endSec": 15.24
+      "endSec": 15.24,
+      "zh": "你先生跟你一起去吗？"
     },
     {
       "id": "beginner-026-006",
       "text": "No, he doesn't.",
       "startSec": 15.62,
-      "endSec": 16.72
+      "endSec": 16.72,
+      "zh": "不，他不去。"
     },
     {
       "id": "beginner-026-007",
       "text": "What does he do?",
       "startSec": 17.1,
-      "endSec": 18.06
+      "endSec": 18.06,
+      "zh": "那他做什么？"
     },
     {
       "id": "beginner-026-008",
       "text": "He usually plays tennis.",
       "startSec": 18.36,
-      "endSec": 20.32
+      "endSec": 20.32,
+      "zh": "他通常打网球。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "45d25271d649de134c942b7d050d17014e2e9fd3a4be559d5f305fe4364c1d24",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十六课。\n他通常打网球。\n你星期天通常做什么？\n我通常去山里散步。\n你先生跟你一起去吗？\n不，他不去。\n那他做什么？\n他通常打网球。",
+  "titleZh": "他通常打网球"
 }

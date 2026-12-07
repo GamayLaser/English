@@ -11,49 +11,57 @@
       "id": "beginner-096-001",
       "text": "Lesson ninety-six.",
       "startSec": 1.62,
-      "endSec": 2.88
+      "endSec": 2.88,
+      "zh": "第九十六课。"
     },
     {
       "id": "beginner-096-002",
       "text": "You're looking great!",
       "startSec": 3.34,
-      "endSec": 4.72
+      "endSec": 4.72,
+      "zh": "你看起来棒极了！"
     },
     {
       "id": "beginner-096-003",
       "text": "Wow!",
       "startSec": 5.58,
-      "endSec": 6.18
+      "endSec": 6.18,
+      "zh": "哇！"
     },
     {
       "id": "beginner-096-004",
       "text": "Candy, you're looking great!",
       "startSec": 6.62,
-      "endSec": 8.98
+      "endSec": 8.98,
+      "zh": "坎迪，你看起来棒极了！"
     },
     {
       "id": "beginner-096-005",
       "text": "Really?",
       "startSec": 9.24,
-      "endSec": 9.86
+      "endSec": 9.86,
+      "zh": "真的吗？"
     },
     {
       "id": "beginner-096-006",
       "text": "You look so slim.",
       "startSec": 10.16,
-      "endSec": 11.46
+      "endSec": 11.46,
+      "zh": "你看起来好苗条。"
     },
     {
       "id": "beginner-096-007",
       "text": "How did you do it?",
       "startSec": 11.86,
-      "endSec": 13.1
+      "endSec": 13.1,
+      "zh": "你是怎么做到的？"
     },
     {
       "id": "beginner-096-008",
       "text": "I went on a balanced diet.",
       "startSec": 13.52,
-      "endSec": 15.34
+      "endSec": 15.34,
+      "zh": "我坚持均衡饮食。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "b40c2076bab48b090ed86435a750d451e7b7c5c4edf8e49759705212ff7ecb50",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十六课。\n你看起来棒极了！\n哇！\n坎迪，你看起来棒极了！\n真的吗？\n你看起来好苗条。\n你是怎么做到的？\n我坚持均衡饮食。",
+  "titleZh": "你看起来棒极了!"
 }

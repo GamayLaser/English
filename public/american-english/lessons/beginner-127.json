@@ -11,43 +11,50 @@
       "id": "beginner-127-001",
       "text": "Lesson 127.",
       "startSec": 1.92,
-      "endSec": 3.96
+      "endSec": 3.96,
+      "zh": "第一百二十七课。"
     },
     {
       "id": "beginner-127-002",
       "text": "An Honest Man If you are honest, people will trust you.",
       "startSec": 4.46,
-      "endSec": 8.86
+      "endSec": 8.86,
+      "zh": "诚实的人 如果你诚实，人们就会信任你。"
     },
     {
       "id": "beginner-127-003",
       "text": "It is important for a person to have a reputation for being honest.",
       "startSec": 9.42,
-      "endSec": 13.26
+      "endSec": 13.26,
+      "zh": "一个人有诚实的名声很重要。"
     },
     {
       "id": "beginner-127-004",
       "text": "If a person is dishonest, no one will want to be his friend.",
       "startSec": 13.92,
-      "endSec": 17.66
+      "endSec": 17.66,
+      "zh": "如果一个人不诚实，就没人愿意跟他做朋友。"
     },
     {
       "id": "beginner-127-005",
       "text": "He will soon become an outcast.",
       "startSec": 18.3,
-      "endSec": 20.1
+      "endSec": 20.1,
+      "zh": "他很快就会被人排斥。"
     },
     {
       "id": "beginner-127-006",
       "text": "On the other hand, an honest man wins the respect of others.",
       "startSec": 20.72,
-      "endSec": 24.4
+      "endSec": 24.4,
+      "zh": "相反，诚实的人能赢得别人的尊重。"
     },
     {
       "id": "beginner-127-007",
       "text": "Honesty is indeed the best policy.",
       "startSec": 24.8,
-      "endSec": 27.6
+      "endSec": 27.6,
+      "zh": "诚实确实是最好的处世之道。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "e2c25a6f6f79600e01c052fd903a4bb9efa37ae19c24a8c4349fef09929b04a9",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十七课。\n诚实的人 如果你诚实，人们就会信任你。\n一个人有诚实的名声很重要。\n如果一个人不诚实，就没人愿意跟他做朋友。\n他很快就会被人排斥。\n相反，诚实的人能赢得别人的尊重。\n诚实确实是最好的处世之道。",
+  "titleZh": "诚实的人"
 }

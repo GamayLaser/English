@@ -11,43 +11,50 @@
       "id": "beginner-055-001",
       "text": "Lesson 55.",
       "startSec": 1.3,
-      "endSec": 2.82
+      "endSec": 2.82,
+      "zh": "第五十五课。"
     },
     {
       "id": "beginner-055-002",
       "text": "More is not always better.",
       "startSec": 3.18,
-      "endSec": 5.46
+      "endSec": 5.46,
+      "zh": "多未必好。"
     },
     {
       "id": "beginner-055-003",
       "text": "Some people have more money than others.",
       "startSec": 6.38,
-      "endSec": 8.66
+      "endSec": 8.66,
+      "zh": "有些人比别人有钱。"
     },
     {
       "id": "beginner-055-004",
       "text": "However, they are not necessarily happier.",
       "startSec": 9.2,
-      "endSec": 12.22
+      "endSec": 12.22,
+      "zh": "但他们未必更快乐。"
     },
     {
       "id": "beginner-055-005",
       "text": "On the other hand, some people are as poor as church mice, but they are happy.",
       "startSec": 13.02,
-      "endSec": 18.28
+      "endSec": 18.28,
+      "zh": "反过来，有些人穷得叮当响，却很快乐。"
     },
     {
       "id": "beginner-055-006",
       "text": "In a way, these poor people are as rich as kings.",
       "startSec": 18.92,
-      "endSec": 22.7
+      "endSec": 22.7,
+      "zh": "从某种意义上说，这些穷人像国王一样富有。"
     },
     {
       "id": "beginner-055-007",
       "text": "Therefore, I always remember my Father's words, More is not always better.",
       "startSec": 23.32,
-      "endSec": 29.18
+      "endSec": 29.18,
+      "zh": "所以，我一直记着父亲的话：多未必好。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "dd3e58e35af4ba7aabc568224fc4c9e7862255b255ae8251387cc1b91961f2a5",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十五课。\n多未必好。\n有些人比别人有钱。\n但他们未必更快乐。\n反过来，有些人穷得叮当响，却很快乐。\n从某种意义上说，这些穷人像国王一样富有。\n所以，我一直记着父亲的话：多未必好。",
+  "titleZh": "多未必佳"
 }

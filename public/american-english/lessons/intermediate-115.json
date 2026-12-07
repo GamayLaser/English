@@ -11,61 +11,71 @@
       "id": "intermediate-115-001",
       "text": "Lesson 115 a very special juice a",
       "startSec": 3.84,
-      "endSec": 7.98
+      "endSec": 7.98,
+      "zh": "第一百一十五课 琼浆玉液"
     },
     {
       "id": "intermediate-115-002",
       "text": "Very special juice and the golden fountain are the titles of two books They have sold hundreds of thousands of copies.",
       "startSec": 9.74,
-      "endSec": 17.92
+      "endSec": 17.92,
+      "zh": "《琼浆玉液》和《金色喷泉》是两本书的书名，它们卖出了几十万册。"
     },
     {
       "id": "intermediate-115-003",
       "text": "Can you guess what they are about?",
       "startSec": 18.32,
-      "endSec": 20.16
+      "endSec": 20.16,
+      "zh": "你猜它们写的是什么？"
     },
     {
       "id": "intermediate-115-004",
       "text": "They are guys to urine therapy.",
       "startSec": 20.66,
-      "endSec": 22.66
+      "endSec": 22.66,
+      "zh": "它们是尿液疗法的指南。"
     },
     {
       "id": "intermediate-115-005",
       "text": "Don't laugh urine is big business these days There's an annual market of 500 million US dollars for products made from urine It's a great aftershave, says one consumer.",
       "startSec": 23.02,
-      "endSec": 35.82
+      "endSec": 35.82,
+      "zh": "别笑，如今尿液可是大生意。尿液制成的产品一年有 five 亿美元的市场。一位消费者说：它是极好的须后水。"
     },
     {
       "id": "intermediate-115-006",
       "text": "It's even used in many skin creams and perfumes.",
       "startSec": 36.26,
-      "endSec": 39.4
+      "endSec": 39.4,
+      "zh": "它甚至被用在许多护肤霜和香水中。"
     },
     {
       "id": "intermediate-115-007",
       "text": "Besides, it is widely used as a kind of medicine.",
       "startSec": 39.78,
-      "endSec": 43.22
+      "endSec": 43.22,
+      "zh": "此外，它还被广泛用作药物。"
     },
     {
       "id": "intermediate-115-008",
       "text": "Believe it or not, a lady in America says she drinks a glass of urine a day.",
       "startSec": 43.64,
-      "endSec": 48.82
+      "endSec": 48.82,
+      "zh": "信不信由你，美国有位女士说她每天喝一杯尿。"
     },
     {
       "id": "intermediate-115-009",
       "text": "At this point, you must excuse me.",
       "startSec": 49.42,
-      "endSec": 51.81
+      "endSec": 51.81,
+      "zh": "说到这里，恕我失陪。"
     },
     {
       "id": "intermediate-115-010",
       "text": "I have to go to the restroom.",
       "startSec": 51.81,
-      "endSec": 54.0
+      "endSec": 54.0,
+      "zh": "我得去趟洗手间。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "aa65296aaa38b0d658109064b08f1633f3a6c6eab4538dfa11b2ff084a27e706",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十五课 琼浆玉液\n《琼浆玉液》和《金色喷泉》是两本书的书名，它们卖出了几十万册。\n你猜它们写的是什么？\n它们是尿液疗法的指南。\n别笑，如今尿液可是大生意。尿液制成的产品一年有 five 亿美元的市场。一位消费者说：它是极好的须后水。\n它甚至被用在许多护肤霜和香水中。\n此外，它还被广泛用作药物。\n信不信由你，美国有位女士说她每天喝一杯尿。\n说到这里，恕我失陪。\n我得去趟洗手间。",
+  "titleZh": "琼浆玉液"
 }

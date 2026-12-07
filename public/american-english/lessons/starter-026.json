@@ -11,121 +11,141 @@
       "id": "starter-026-001",
       "text": "Lesson 26.",
       "startSec": 1.56,
-      "endSec": 2.82
+      "endSec": 2.82,
+      "zh": "第二十六课。"
     },
     {
       "id": "starter-026-002",
       "text": "At the doctor's Part A.",
       "startSec": 3.38,
-      "endSec": 5.76
+      "endSec": 5.76,
+      "zh": "看病，A 部分。"
     },
     {
       "id": "starter-026-003",
       "text": "Doctor, I think I have the flu.",
       "startSec": 6.72,
-      "endSec": 9.4
+      "endSec": 9.4,
+      "zh": "医生，我好像得了流感。"
     },
     {
       "id": "starter-026-004",
       "text": "Do you have a cough too?",
       "startSec": 10.14,
-      "endSec": 11.8
+      "endSec": 11.8,
+      "zh": "也咳嗽吗？"
     },
     {
       "id": "starter-026-005",
       "text": "No, not really.",
       "startSec": 12.12,
-      "endSec": 13.5
+      "endSec": 13.5,
+      "zh": "不，倒没有。"
     },
     {
       "id": "starter-026-006",
       "text": "Do you have a sore throat?",
       "startSec": 13.82,
-      "endSec": 15.44
+      "endSec": 15.44,
+      "zh": "喉咙痛吗？"
     },
     {
       "id": "starter-026-007",
       "text": "A little, but I have a bit of a fever.",
       "startSec": 15.74,
-      "endSec": 18.32
+      "endSec": 18.32,
+      "zh": "有一点，而且还有点发烧。"
     },
     {
       "id": "starter-026-008",
       "text": "Okay, let me have a look.",
       "startSec": 18.7,
-      "endSec": 20.5
+      "endSec": 20.5,
+      "zh": "好，我看看。"
     },
     {
       "id": "starter-026-009",
       "text": "Part B.",
       "startSec": 22.68,
-      "endSec": 23.36
+      "endSec": 23.36,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-026-010",
       "text": "Open your mouth and say ah.",
       "startSec": 25.04,
-      "endSec": 27.1
+      "endSec": 27.1,
+      "zh": "张开嘴，说“啊”。"
     },
     {
       "id": "starter-026-011",
       "text": "Ah.",
       "startSec": 28.08,
-      "endSec": 28.36
+      "endSec": 28.36,
+      "zh": "啊——"
     },
     {
       "id": "starter-026-012",
       "text": "Yes, it's quite serious.",
       "startSec": 28.42,
-      "endSec": 30.8
+      "endSec": 30.8,
+      "zh": "嗯，还挺严重的。"
     },
     {
       "id": "starter-026-013",
       "text": "I think you need a shot.",
       "startSec": 31.16,
-      "endSec": 32.58
+      "endSec": 32.58,
+      "zh": "我看您需要打一针。"
     },
     {
       "id": "starter-026-014",
       "text": "Is it going to hurt?",
       "startSec": 32.78,
-      "endSec": 34.18
+      "endSec": 34.18,
+      "zh": "会疼吗？"
     },
     {
       "id": "starter-026-015",
       "text": "Don't worry, it'll soon be over.",
       "startSec": 34.32,
-      "endSec": 36.82
+      "endSec": 36.82,
+      "zh": "别担心，很快就好了。"
     },
     {
       "id": "starter-026-016",
       "text": "Ouch!",
       "startSec": 37.5,
-      "endSec": 37.94
+      "endSec": 37.94,
+      "zh": "哎哟！"
     },
     {
       "id": "starter-026-017",
       "text": "Okay, it's done.",
       "startSec": 38.42,
-      "endSec": 39.64
+      "endSec": 39.64,
+      "zh": "好了，打完了。"
     },
     {
       "id": "starter-026-018",
       "text": "Also, take these pills three times a day after meals.",
       "startSec": 40.12,
-      "endSec": 44.3
+      "endSec": 44.3,
+      "zh": "还有，这些药一天三次，饭后吃。"
     },
     {
       "id": "starter-026-019",
       "text": "Okay, thanks doctor.",
       "startSec": 44.44,
-      "endSec": 46.32
+      "endSec": 46.32,
+      "zh": "好的，谢谢医生。"
     },
     {
       "id": "starter-026-020",
       "text": "Bye.",
       "startSec": 46.6,
-      "endSec": 47.38
+      "endSec": 47.38,
+      "zh": "再见。"
     }
   ],
   "quality": {
@@ -133,5 +153,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "82e1988752bd59867b7e6506dc4b3c03db02f9ed0f89bda18f5f6deca1f9a92b",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十六课。\n看病，A 部分。\n医生，我好像得了流感。\n也咳嗽吗？\n不，倒没有。\n喉咙痛吗？\n有一点，而且还有点发烧。\n好，我看看。\nB 部分。\n张开嘴，说“啊”。\n啊——\n嗯，还挺严重的。\n我看您需要打一针。\n会疼吗？\n别担心，很快就好了。\n哎哟！\n好了，打完了。\n还有，这些药一天三次，饭后吃。\n好的，谢谢医生。\n再见。",
+  "titleZh": "看病"
 }

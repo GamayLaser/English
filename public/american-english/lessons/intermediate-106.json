@@ -11,97 +11,113 @@
       "id": "intermediate-106-001",
       "text": "Lesson 106.",
       "startSec": 3.92,
-      "endSec": 5.26
+      "endSec": 5.26,
+      "zh": "第一百零六课。"
     },
     {
       "id": "intermediate-106-002",
       "text": "What a dilemma.",
       "startSec": 5.7,
-      "endSec": 7.02
+      "endSec": 7.02,
+      "zh": "真是左右为难！"
     },
     {
       "id": "intermediate-106-003",
       "text": "Hoping to persuade her boyfriend to quit smoking,",
       "startSec": 8.16,
-      "endSec": 11.06
+      "endSec": 11.06,
+      "zh": "为了让男朋友戒烟，"
     },
     {
       "id": "intermediate-106-004",
       "text": "Jenny makes him an offer.",
       "startSec": 11.32,
-      "endSec": 12.94
+      "endSec": 12.94,
+      "zh": "珍妮向他提了个条件。"
     },
     {
       "id": "intermediate-106-005",
       "text": "If you quit smoking, I'll marry you.",
       "startSec": 15.62,
-      "endSec": 17.8
+      "endSec": 17.8,
+      "zh": "你要是戒烟，我就嫁给你。"
     },
     {
       "id": "intermediate-106-006",
       "text": "I don't want to make a promise I can't keep.",
       "startSec": 18.58,
-      "endSec": 21.02
+      "endSec": 21.02,
+      "zh": "我不想许下做不到的承诺。"
     },
     {
       "id": "intermediate-106-007",
       "text": "Is it that hard to quit smoking?",
       "startSec": 21.2,
-      "endSec": 23.44
+      "endSec": 23.44,
+      "zh": "戒烟有那么难吗？"
     },
     {
       "id": "intermediate-106-008",
       "text": "Well, you know, I've tried many times already.",
       "startSec": 23.58,
-      "endSec": 26.53
+      "endSec": 26.53,
+      "zh": "你知道，我已经试过好多次了。"
     },
     {
       "id": "intermediate-106-009",
       "text": "But this time you've got a big incentive to do it.",
       "startSec": 26.53,
-      "endSec": 29.68
+      "endSec": 29.68,
+      "zh": "可这次你有很大的动力。"
     },
     {
       "id": "intermediate-106-010",
       "text": "I'm not sure.",
       "startSec": 30.74,
-      "endSec": 31.82
+      "endSec": 31.82,
+      "zh": "我不确定。"
     },
     {
       "id": "intermediate-106-011",
       "text": "What aren't you sure about?",
       "startSec": 32.12,
-      "endSec": 33.87
+      "endSec": 33.87,
+      "zh": "你不确定什么？"
     },
     {
       "id": "intermediate-106-012",
       "text": "I do want to stop smoking, but if I do, I'll have to get married.",
       "startSec": 33.87,
-      "endSec": 39.48
+      "endSec": 39.48,
+      "zh": "我确实想戒烟，可要是戒了，就得结婚。"
     },
     {
       "id": "intermediate-106-013",
       "text": "So?",
       "startSec": 40.0,
-      "endSec": 40.62
+      "endSec": 40.62,
+      "zh": "所以呢？"
     },
     {
       "id": "intermediate-106-014",
       "text": "I'm not so sure if I want to get married.",
       "startSec": 41.5,
-      "endSec": 43.62
+      "endSec": 43.62,
+      "zh": "我不太确定自己想不想结婚。"
     },
     {
       "id": "intermediate-106-015",
       "text": "Well, you can't eat your cake and have it too.",
       "startSec": 44.22,
-      "endSec": 46.96
+      "endSec": 46.96,
+      "zh": "你不能既想留着蛋糕又想吃掉它。"
     },
     {
       "id": "intermediate-106-016",
       "text": "What a dilemma.",
       "startSec": 48.34,
-      "endSec": 49.5
+      "endSec": 49.5,
+      "zh": "真是左右为难。"
     }
   ],
   "quality": {
@@ -109,5 +125,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "9ff685a4b65db83e289a8e7a1b7beb154aa0885da0530ba1505df949455f3478",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零六课。\n真是左右为难！\n为了让男朋友戒烟，\n珍妮向他提了个条件。\n你要是戒烟，我就嫁给你。\n我不想许下做不到的承诺。\n戒烟有那么难吗？\n你知道，我已经试过好多次了。\n可这次你有很大的动力。\n我不确定。\n你不确定什么？\n我确实想戒烟，可要是戒了，就得结婚。\n所以呢？\n我不太确定自己想不想结婚。\n你不能既想留着蛋糕又想吃掉它。\n真是左右为难。",
+  "titleZh": "真是左右为难!"
 }

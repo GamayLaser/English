@@ -11,61 +11,71 @@
       "id": "beginner-038-001",
       "text": "Lesson 38.",
       "startSec": 0.4,
-      "endSec": 1.98
+      "endSec": 1.98,
+      "zh": "第三十八课。"
     },
     {
       "id": "beginner-038-002",
       "text": "Nobody answered the phone.",
       "startSec": 2.48,
-      "endSec": 4.34
+      "endSec": 4.34,
+      "zh": "没人接电话。"
     },
     {
       "id": "beginner-038-003",
       "text": "Jay and Rita are brother and sister.",
       "startSec": 6.1,
-      "endSec": 8.46
+      "endSec": 8.46,
+      "zh": "杰伊和丽塔是兄妹。"
     },
     {
       "id": "beginner-038-004",
       "text": "Hi Jay.",
       "startSec": 8.98,
-      "endSec": 9.92
+      "endSec": 9.92,
+      "zh": "嗨，杰伊。"
     },
     {
       "id": "beginner-038-005",
       "text": "Where did you go last night?",
       "startSec": 10.1,
-      "endSec": 11.74
+      "endSec": 11.74,
+      "zh": "你昨晚去哪儿了？"
     },
     {
       "id": "beginner-038-006",
       "text": "I stayed home.",
       "startSec": 12.2,
-      "endSec": 13.08
+      "endSec": 13.08,
+      "zh": "我待在家里。"
     },
     {
       "id": "beginner-038-007",
       "text": "But I called you many times.",
       "startSec": 13.4,
-      "endSec": 15.34
+      "endSec": 15.34,
+      "zh": "可我打了好多次电话。"
     },
     {
       "id": "beginner-038-008",
       "text": "Nobody answered the phone.",
       "startSec": 15.62,
-      "endSec": 17.2
+      "endSec": 17.2,
+      "zh": "没人接。"
     },
     {
       "id": "beginner-038-009",
       "text": "That's impossible.",
       "startSec": 17.74,
-      "endSec": 18.94
+      "endSec": 18.94,
+      "zh": "不可能。"
     },
     {
       "id": "beginner-038-010",
       "text": "Oh, mom probably forgot to pay the phone bill again.",
       "startSec": 19.5,
-      "endSec": 23.08
+      "endSec": 23.08,
+      "zh": "哦，妈大概又忘了交电话费。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "3d224f64ca7327c7adaf67fcda280c0f0f35b8e0972b6f2f799fd0cadc383c6d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十八课。\n没人接电话。\n杰伊和丽塔是兄妹。\n嗨，杰伊。\n你昨晚去哪儿了？\n我待在家里。\n可我打了好多次电话。\n没人接。\n不可能。\n哦，妈大概又忘了交电话费。",
+  "titleZh": "没人接电话"
 }

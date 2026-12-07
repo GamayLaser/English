@@ -11,85 +11,99 @@
       "id": "intermediate-033-001",
       "text": "Lesson 33,",
       "startSec": 3.42,
-      "endSec": 4.74
+      "endSec": 4.74,
+      "zh": "第三十三课，"
     },
     {
       "id": "intermediate-033-002",
       "text": "a deadly current.",
       "startSec": 5.18,
-      "endSec": 6.46
+      "endSec": 6.46,
+      "zh": "死亡暗流。"
     },
     {
       "id": "intermediate-033-003",
       "text": "It is a pity that every summer a few people drown at the beach.",
       "startSec": 7.76,
-      "endSec": 12.18
+      "endSec": 12.18,
+      "zh": "可惜每年夏天都有人在海滩溺亡。"
     },
     {
       "id": "intermediate-033-004",
       "text": "In some cases, these people were good swimmers.",
       "startSec": 12.54,
-      "endSec": 15.64
+      "endSec": 15.64,
+      "zh": "有些溺亡者还是游泳好手。"
     },
     {
       "id": "intermediate-033-005",
       "text": "So how did it happen?",
       "startSec": 16.06,
-      "endSec": 17.42
+      "endSec": 17.42,
+      "zh": "那是怎么回事？"
     },
     {
       "id": "intermediate-033-006",
       "text": "Riptide.",
       "startSec": 17.98,
-      "endSec": 18.9
+      "endSec": 18.9,
+      "zh": "离岸流。"
     },
     {
       "id": "intermediate-033-007",
       "text": "Riptide is a strong underwater current.",
       "startSec": 19.52,
-      "endSec": 22.22
+      "endSec": 22.22,
+      "zh": "离岸流是一股强劲的水下暗流。"
     },
     {
       "id": "intermediate-033-008",
       "text": "It moves quickly away from shore and out to sea.",
       "startSec": 22.54,
-      "endSec": 25.62
+      "endSec": 25.62,
+      "zh": "它会迅速离开岸边，流向大海。"
     },
     {
       "id": "intermediate-033-009",
       "text": "It appears suddenly and pulls its victim under and far offshore.",
       "startSec": 26.1,
-      "endSec": 30.36
+      "endSec": 30.36,
+      "zh": "它出现得很突然，把落水者拖到水下，带向远海。"
     },
     {
       "id": "intermediate-033-010",
       "text": "Therefore, people should make it a rule never to swim too far out from the beach.",
       "startSec": 31.04,
-      "endSec": 36.5
+      "endSec": 36.5,
+      "zh": "因此，人们应定下一条规矩：绝不要游得离岸太远。"
     },
     {
       "id": "intermediate-033-011",
       "text": "If you find yourself in a rip tide, don't panic, and by no means should you try to go against the tide and swim back to shore.",
       "startSec": 37.08,
-      "endSec": 45.4
+      "endSec": 45.4,
+      "zh": "如果碰上离岸流，不要慌张，更不要逆流游回岸边。"
     },
     {
       "id": "intermediate-033-012",
       "text": "You'll tire yourself out and probably drown.",
       "startSec": 45.78,
-      "endSec": 48.9
+      "endSec": 48.9,
+      "zh": "那样你会耗尽体力，很可能溺死。"
     },
     {
       "id": "intermediate-033-013",
       "text": "Instead, swim parallel to the beach.",
       "startSec": 49.4,
-      "endSec": 52.18
+      "endSec": 52.18,
+      "zh": "你应该平行于海岸游。"
     },
     {
       "id": "intermediate-033-014",
       "text": "A rip tide is very narrow, so just a few strokes in the right direction and you'll be out of danger.",
       "startSec": 52.64,
-      "endSec": 59.12
+      "endSec": 59.12,
+      "zh": "离岸流很窄，只要朝正确的方向划几下，就能脱离危险。"
     }
   ],
   "quality": {
@@ -97,5 +111,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "2daa775796e6b880847c1c00ecb133b0fbd99e2296afa00fcbb67d4f2b2d85c2",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十三课，\n死亡暗流。\n可惜每年夏天都有人在海滩溺亡。\n有些溺亡者还是游泳好手。\n那是怎么回事？\n离岸流。\n离岸流是一股强劲的水下暗流。\n它会迅速离开岸边，流向大海。\n它出现得很突然，把落水者拖到水下，带向远海。\n因此，人们应定下一条规矩：绝不要游得离岸太远。\n如果碰上离岸流，不要慌张，更不要逆流游回岸边。\n那样你会耗尽体力，很可能溺死。\n你应该平行于海岸游。\n离岸流很窄，只要朝正确的方向划几下，就能脱离危险。",
+  "titleZh": "死亡暗流"
 }

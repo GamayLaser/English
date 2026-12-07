@@ -11,61 +11,71 @@
       "id": "intermediate-051-001",
       "text": "LESSON 51,",
       "startSec": 3.2,
-      "endSec": 4.56
+      "endSec": 4.56,
+      "zh": "第五十一课，"
     },
     {
       "id": "intermediate-051-002",
       "text": "THANKSGIVING",
       "startSec": 4.94,
-      "endSec": 5.98
+      "endSec": 5.98,
+      "zh": "感恩节"
     },
     {
       "id": "intermediate-051-003",
       "text": "Thanksgiving, which falls on the fourth Thursday of November, is one of the biggest American holidays.",
       "startSec": 7.24,
-      "endSec": 13.4
+      "endSec": 13.4,
+      "zh": "感恩节在十一月的第四个星期四，是美国最重要的节日之一。"
     },
     {
       "id": "intermediate-051-004",
       "text": "This holiday started in the early 1600s after settlers arrived in America.",
       "startSec": 13.86,
-      "endSec": 18.72
+      "endSec": 18.72,
+      "zh": "这个节日始于十七世纪初，拓荒者抵达美洲之后。"
     },
     {
       "id": "intermediate-051-005",
       "text": "These people who came from Europe didn't know how to survive in the wild new country.",
       "startSec": 19.56,
-      "endSec": 24.52
+      "endSec": 24.52,
+      "zh": "这些来自欧洲的人不懂怎样在这片荒凉的新土地上生存。"
     },
     {
       "id": "intermediate-051-006",
       "text": "Luckily, they met some friendly American Indians, who showed them how to hunt turkeys and grow corn.",
       "startSec": 25.14,
-      "endSec": 30.9
+      "endSec": 30.9,
+      "zh": "幸好他们遇到了一些友善的印第安人，教他们猎火鸡、种玉米。"
     },
     {
       "id": "intermediate-051-007",
       "text": "In the fall, after the harvest, the settlers had a great feast.",
       "startSec": 30.9,
-      "endSec": 35.7
+      "endSec": 35.7,
+      "zh": "秋天收获之后，拓荒者办了一场盛大的宴席。"
     },
     {
       "id": "intermediate-051-008",
       "text": "They invited the Indians to thank them for their help.",
       "startSec": 36.76,
-      "endSec": 39.9
+      "endSec": 39.9,
+      "zh": "他们邀请印第安人，感谢他们的帮助。"
     },
     {
       "id": "intermediate-051-009",
       "text": "Today, the tradition continues.",
       "startSec": 40.82,
-      "endSec": 43.08
+      "endSec": 43.08,
+      "zh": "如今，这一传统延续了下来。"
     },
     {
       "id": "intermediate-051-010",
       "text": "On Thanksgiving Day, Americans invite their friends over for a turkey dinner and give thanks for what they have.",
       "startSec": 43.54,
-      "endSec": 50.3
+      "endSec": 50.3,
+      "zh": "感恩节这天，美国人邀请朋友来家里吃火鸡大餐，感谢自己所拥有的一切。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "09a1a4ec47b339f751b9c01b6f7990b60d64f5e577e028d15a382db3fbe3ef7d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十一课，\n感恩节\n感恩节在十一月的第四个星期四，是美国最重要的节日之一。\n这个节日始于十七世纪初，拓荒者抵达美洲之后。\n这些来自欧洲的人不懂怎样在这片荒凉的新土地上生存。\n幸好他们遇到了一些友善的印第安人，教他们猎火鸡、种玉米。\n秋天收获之后，拓荒者办了一场盛大的宴席。\n他们邀请印第安人，感谢他们的帮助。\n如今，这一传统延续了下来。\n感恩节这天，美国人邀请朋友来家里吃火鸡大餐，感谢自己所拥有的一切。",
+  "titleZh": "感恩节"
 }

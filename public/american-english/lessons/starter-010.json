@@ -11,109 +11,127 @@
       "id": "starter-010-001",
       "text": "Lesson 10, Telephone Conversation 2, Part A.",
       "startSec": 1.29,
-      "endSec": 6.51
+      "endSec": 6.51,
+      "zh": "第十课，电话会话（二），A 部分。"
     },
     {
       "id": "starter-010-002",
       "text": "Hello, Dr. Chen's Clinic.",
       "startSec": 9.46,
-      "endSec": 11.48
+      "endSec": 11.48,
+      "zh": "喂，这里是陈医生诊所。"
     },
     {
       "id": "starter-010-003",
       "text": "May I help you?",
       "startSec": 11.68,
-      "endSec": 12.82
+      "endSec": 12.82,
+      "zh": "有什么可以帮您？"
     },
     {
       "id": "starter-010-004",
       "text": "Yes, please.",
       "startSec": 13.2,
-      "endSec": 13.98
+      "endSec": 13.98,
+      "zh": "是的，麻烦你。"
     },
     {
       "id": "starter-010-005",
       "text": "I'd like to make an appointment to see Dr. Chen.",
       "startSec": 14.3,
-      "endSec": 17.12
+      "endSec": 17.12,
+      "zh": "我想预约看陈医生。"
     },
     {
       "id": "starter-010-006",
       "text": "What's your name, please?",
       "startSec": 17.48,
-      "endSec": 18.74
+      "endSec": 18.74,
+      "zh": "请问您叫什么名字？"
     },
     {
       "id": "starter-010-007",
       "text": "My name is Mickey Chen.",
       "startSec": 19.08,
-      "endSec": 20.7
+      "endSec": 20.7,
+      "zh": "我叫陈米奇。"
     },
     {
       "id": "starter-010-008",
       "text": "Is four o'clock in the afternoon okay?",
       "startSec": 21.32,
-      "endSec": 24.14
+      "endSec": 24.14,
+      "zh": "下午四点可以吗？"
     },
     {
       "id": "starter-010-009",
       "text": "That's fine.",
       "startSec": 24.3,
-      "endSec": 25.16
+      "endSec": 25.16,
+      "zh": "可以。"
     },
     {
       "id": "starter-010-010",
       "text": "Thank you.",
       "startSec": 25.18,
-      "endSec": 25.74
+      "endSec": 25.74,
+      "zh": "谢谢。"
     },
     {
       "id": "starter-010-011",
       "text": "Part B.",
       "startSec": 28.74,
-      "endSec": 30.04
+      "endSec": 30.04,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-010-012",
       "text": "I would like to make a long-distance call to California, please.",
       "startSec": 37.58,
-      "endSec": 41.435
+      "endSec": 41.435,
+      "zh": "我想打一个长途电话到加州。"
     },
     {
       "id": "starter-010-013",
       "text": "Person to person or station to station?",
       "startSec": 41.435,
-      "endSec": 44.79
+      "endSec": 44.79,
+      "zh": "叫人电话还是叫号电话？"
     },
     {
       "id": "starter-010-014",
       "text": "Station to station.",
       "startSec": 45.06,
-      "endSec": 46.4
+      "endSec": 46.4,
+      "zh": "叫号电话。"
     },
     {
       "id": "starter-010-015",
       "text": "What's the number, please?",
       "startSec": 46.84,
-      "endSec": 48.28
+      "endSec": 48.28,
+      "zh": "请问号码是多少？"
     },
     {
       "id": "starter-010-016",
       "text": "Area code 415-789-0277.",
       "startSec": 48.82,
-      "endSec": 54.46
+      "endSec": 54.46,
+      "zh": "区号 415-789-0277。"
     },
     {
       "id": "starter-010-017",
       "text": "One moment, please.",
       "startSec": 54.9,
-      "endSec": 56.08
+      "endSec": 56.08,
+      "zh": "请稍等。"
     },
     {
       "id": "starter-010-018",
       "text": "Thank you.",
       "startSec": 56.22,
-      "endSec": 56.78
+      "endSec": 56.78,
+      "zh": "谢谢。"
     }
   ],
   "quality": {
@@ -121,5 +139,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "3c9a33d66a5e88d40dd42301f8657eb9c6be638c36aa5ad42b5972c8a73478df",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十课，电话会话（二），A 部分。\n喂，这里是陈医生诊所。\n有什么可以帮您？\n是的，麻烦你。\n我想预约看陈医生。\n请问您叫什么名字？\n我叫陈米奇。\n下午四点可以吗？\n可以。\n谢谢。\nB 部分。\n我想打一个长途电话到加州。\n叫人电话还是叫号电话？\n叫号电话。\n请问号码是多少？\n区号 415-789-0277。\n请稍等。\n谢谢。",
+  "titleZh": "电话会话（二）"
 }

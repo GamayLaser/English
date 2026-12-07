@@ -11,67 +11,78 @@
       "id": "intermediate-007-001",
       "text": "Lesson 7.",
       "startSec": 3.46,
-      "endSec": 4.5
+      "endSec": 4.5,
+      "zh": "第七课。"
     },
     {
       "id": "intermediate-007-002",
       "text": "Dr. Death Whether very sick people should be helped to end their own lives is a question many people cannot answer.",
       "startSec": 4.94,
-      "endSec": 13.72
+      "endSec": 13.72,
+      "zh": "死亡医生 病重的人该不该被帮助结束自己的生命，这是许多人回答不了的问题。"
     },
     {
       "id": "intermediate-007-003",
       "text": "However, Dr. Kevorkian is an exception.",
       "startSec": 14.16,
-      "endSec": 17.34
+      "endSec": 17.34,
+      "zh": "不过，凯沃基安医生是个例外。"
     },
     {
       "id": "intermediate-007-004",
       "text": "That he has done this more than 20 times is known to everyone.",
       "startSec": 17.74,
-      "endSec": 21.96
+      "endSec": 21.96,
+      "zh": "他这样做过二十多次，这是人人都知道的。"
     },
     {
       "id": "intermediate-007-005",
       "text": "Some say what he is doing is immoral.",
       "startSec": 22.54,
-      "endSec": 25.04
+      "endSec": 25.04,
+      "zh": "有人说他做的事不道德。"
     },
     {
       "id": "intermediate-007-006",
       "text": "They call him Dr. Death.",
       "startSec": 25.28,
-      "endSec": 26.96
+      "endSec": 26.96,
+      "zh": "他们叫他“死亡医生”。"
     },
     {
       "id": "intermediate-007-007",
       "text": "Others say what he is doing is merciful.",
       "startSec": 27.48,
-      "endSec": 30.04
+      "endSec": 30.04,
+      "zh": "也有人说他做的事是仁慈的。"
     },
     {
       "id": "intermediate-007-008",
       "text": "They call it mercy killing.",
       "startSec": 30.4,
-      "endSec": 32.16
+      "endSec": 32.16,
+      "zh": "他们称之为安乐死。"
     },
     {
       "id": "intermediate-007-009",
       "text": "Whether Dr. Kevorkian should be allowed to continue doing this is a real problem for the government.",
       "startSec": 32.72,
-      "endSec": 38.8
+      "endSec": 38.8,
+      "zh": "该不该允许凯沃基安医生继续这样做，对政府来说是个实实在在的难题。"
     },
     {
       "id": "intermediate-007-010",
       "text": "There seem to be two sides to the argument.",
       "startSec": 39.14,
-      "endSec": 41.74
+      "endSec": 41.74,
+      "zh": "这场争论似乎有两面。"
     },
     {
       "id": "intermediate-007-011",
       "text": "Which side are you on?",
       "startSec": 42.1,
-      "endSec": 43.64
+      "endSec": 43.64,
+      "zh": "你站在哪一边？"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "342a14259d87da253e58cfd2d95f665e6811928bc0f4ee79cd3452a09412df89",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七课。\n死亡医生 病重的人该不该被帮助结束自己的生命，这是许多人回答不了的问题。\n不过，凯沃基安医生是个例外。\n他这样做过二十多次，这是人人都知道的。\n有人说他做的事不道德。\n他们叫他“死亡医生”。\n也有人说他做的事是仁慈的。\n他们称之为安乐死。\n该不该允许凯沃基安医生继续这样做，对政府来说是个实实在在的难题。\n这场争论似乎有两面。\n你站在哪一边？",
+  "titleZh": "死亡医生"
 }

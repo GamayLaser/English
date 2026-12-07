@@ -11,49 +11,57 @@
       "id": "intermediate-063-001",
       "text": "LESSON 63.",
       "startSec": 3.3,
-      "endSec": 4.7
+      "endSec": 4.7,
+      "zh": "第六十三课。"
     },
     {
       "id": "intermediate-063-002",
       "text": "THE DYING LANGUAGES Today, more people than ever before are speaking to each other through satellite television, cellular telephones, and computers.",
       "startSec": 5.12,
-      "endSec": 16.06
+      "endSec": 16.06,
+      "zh": "消亡的语言 如今，通过卫星电视、手机和电脑互相交流的人比以往任何时候都多。"
     },
     {
       "id": "intermediate-063-003",
       "text": "This means that people from different parts of the world need to be able to communicate in the same language.",
       "startSec": 16.66,
-      "endSec": 22.5
+      "endSec": 22.5,
+      "zh": "这意味着，世界各地的人需要用同一种语言交流。"
     },
     {
       "id": "intermediate-063-004",
       "text": "That language happens to be English.",
       "startSec": 22.86,
-      "endSec": 24.98
+      "endSec": 24.98,
+      "zh": "这种语言恰好就是英语。"
     },
     {
       "id": "intermediate-063-005",
       "text": "Because of this, experts have predicted that more than half of the world's 6,000 languages may die out in the next century.",
       "startSec": 25.8,
-      "endSec": 33.4
+      "endSec": 33.4,
+      "zh": "因此，专家预测，世界上六千种语言中有一半以上可能在下个世纪消失。"
     },
     {
       "id": "intermediate-063-006",
       "text": "Already almost all Californian Native American languages are in danger of extinction.",
       "startSec": 34.08,
-      "endSec": 39.1
+      "endSec": 39.1,
+      "zh": "加州几乎所有的印第安语言都已濒临灭绝。"
     },
     {
       "id": "intermediate-063-007",
       "text": "They are being swallowed up by English and other languages.",
       "startSec": 39.76,
-      "endSec": 42.82
+      "endSec": 42.82,
+      "zh": "它们正被英语和其他语言吞没。"
     },
     {
       "id": "intermediate-063-008",
       "text": "It is a pity, but that is one of the prices of modernization.",
       "startSec": 43.52,
-      "endSec": 47.38
+      "endSec": 47.38,
+      "zh": "很可惜，但这就是现代化的代价之一。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "066596e1366f5a281539d9d0916f2eafe2a71f10d88bf0630d377d34894437b6",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十三课。\n消亡的语言 如今，通过卫星电视、手机和电脑互相交流的人比以往任何时候都多。\n这意味着，世界各地的人需要用同一种语言交流。\n这种语言恰好就是英语。\n因此，专家预测，世界上六千种语言中有一半以上可能在下个世纪消失。\n加州几乎所有的印第安语言都已濒临灭绝。\n它们正被英语和其他语言吞没。\n很可惜，但这就是现代化的代价之一。",
+  "titleZh": "消亡的语言"
 }

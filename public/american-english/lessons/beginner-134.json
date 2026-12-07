@@ -11,7 +11,8 @@
       "id": "beginner-134-001",
       "text": "lesson 134 guess what guess what mom what I got through the exams with flying colors well done son I'm really proud of you",
       "startSec": 1.4,
-      "endSec": 14.12
+      "endSec": 14.12,
+      "zh": "第一百三十四课 你猜怎么了 妈，你猜怎么了？我考试考得特别好！干得好，儿子，我真为你骄傲。"
     }
   ],
   "quality": {
@@ -19,5 +20,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "0aab813282c97ff6c60fcea491f5ffb518aac4eafde0b706826812e388a23e62",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十四课 你猜怎么了 妈，你猜怎么了？我考试考得特别好！干得好，儿子，我真为你骄傲。",
+  "titleZh": "你猜怎么了？"
 }

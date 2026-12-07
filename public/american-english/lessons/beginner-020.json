@@ -11,73 +11,85 @@
       "id": "beginner-020-001",
       "text": "Lesson 20.",
       "startSec": 1.64,
-      "endSec": 2.64
+      "endSec": 2.64,
+      "zh": "第二十课。"
     },
     {
       "id": "beginner-020-002",
       "text": "She is beautiful.",
       "startSec": 3.02,
-      "endSec": 4.42
+      "endSec": 4.42,
+      "zh": "她很漂亮。"
     },
     {
       "id": "beginner-020-003",
       "text": "Wow!",
       "startSec": 5.34,
-      "endSec": 6.06
+      "endSec": 6.06,
+      "zh": "哇！"
     },
     {
       "id": "beginner-020-004",
       "text": "Who is that lady next to Bob?",
       "startSec": 6.56,
-      "endSec": 8.84
+      "endSec": 8.84,
+      "zh": "鲍勃旁边那位女士是谁？"
     },
     {
       "id": "beginner-020-005",
       "text": "She's pretty.",
       "startSec": 9.36,
-      "endSec": 10.62
+      "endSec": 10.62,
+      "zh": "她真漂亮。"
     },
     {
       "id": "beginner-020-006",
       "text": "Do you really think so?",
       "startSec": 10.74,
-      "endSec": 12.04
+      "endSec": 12.04,
+      "zh": "你真这么觉得？"
     },
     {
       "id": "beginner-020-007",
       "text": "Sure.",
       "startSec": 12.4,
-      "endSec": 13.18
+      "endSec": 13.18,
+      "zh": "当然。"
     },
     {
       "id": "beginner-020-008",
       "text": "Look at her lovely blonde hair and blue eyes.",
       "startSec": 13.52,
-      "endSec": 16.6
+      "endSec": 16.6,
+      "zh": "你看她那头可爱的金发和蓝眼睛。"
     },
     {
       "id": "beginner-020-009",
       "text": "You're right.",
       "startSec": 16.78,
-      "endSec": 17.52
+      "endSec": 17.52,
+      "zh": "你说得对。"
     },
     {
       "id": "beginner-020-010",
       "text": "She is beautiful.",
       "startSec": 17.66,
-      "endSec": 18.86
+      "endSec": 18.86,
+      "zh": "她确实很美。"
     },
     {
       "id": "beginner-020-011",
       "text": "Well, who is she?",
       "startSec": 19.2,
-      "endSec": 21.0
+      "endSec": 21.0,
+      "zh": "那她是谁？"
     },
     {
       "id": "beginner-020-012",
       "text": "She's my mother.",
       "startSec": 21.24,
-      "endSec": 22.5
+      "endSec": 22.5,
+      "zh": "她是我妈妈。"
     }
   ],
   "quality": {
@@ -85,5 +97,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "7764d23e1a42155d4f5dc75dfefca85bcfd7decc1a2e1e5af3f8adacbe10c2cc",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十课。\n她很漂亮。\n哇！\n鲍勃旁边那位女士是谁？\n她真漂亮。\n你真这么觉得？\n当然。\n你看她那头可爱的金发和蓝眼睛。\n你说得对。\n她确实很美。\n那她是谁？\n她是我妈妈。",
+  "titleZh": "她很漂亮"
 }

@@ -11,55 +11,64 @@
       "id": "beginner-099-001",
       "text": "Lesson 99.",
       "startSec": 1.5,
-      "endSec": 2.74
+      "endSec": 2.74,
+      "zh": "第九十九课。"
     },
     {
       "id": "beginner-099-002",
       "text": "Asking for directions.",
       "startSec": 3.12,
-      "endSec": 4.72
+      "endSec": 4.72,
+      "zh": "问路。"
     },
     {
       "id": "beginner-099-003",
       "text": "Being in an unfamiliar city can be frightening.",
       "startSec": 6.02,
-      "endSec": 9.28
+      "endSec": 9.28,
+      "zh": "身处陌生的城市会让人不安。"
     },
     {
       "id": "beginner-099-004",
       "text": "And finding an address can be like looking for a needle in a haystack.",
       "startSec": 10.1,
-      "endSec": 14.4
+      "endSec": 14.4,
+      "zh": "找一个地址可能像大海捞针。"
     },
     {
       "id": "beginner-099-005",
       "text": "Don't get angry.",
       "startSec": 15.0,
-      "endSec": 16.06
+      "endSec": 16.06,
+      "zh": "别生气。"
     },
     {
       "id": "beginner-099-006",
       "text": "Just ask someone for directions.",
       "startSec": 16.32,
-      "endSec": 18.28
+      "endSec": 18.28,
+      "zh": "问问路就好了。"
     },
     {
       "id": "beginner-099-007",
       "text": "However, city people usually give directions very quickly.",
       "startSec": 18.88,
-      "endSec": 22.92
+      "endSec": 22.92,
+      "zh": "不过，城里人指路通常说得很快。"
     },
     {
       "id": "beginner-099-008",
       "text": "You may find it difficult to follow what they're saying.",
       "startSec": 23.28,
-      "endSec": 26.28
+      "endSec": 26.28,
+      "zh": "你可能会觉得跟不上。"
     },
     {
       "id": "beginner-099-009",
       "text": "Therefore, you'd better draw the route on a map as you're listening to the directions.",
       "startSec": 26.76,
-      "endSec": 32.0
+      "endSec": 32.0,
+      "zh": "所以，听他们指路时，最好在地图上把路线画下来。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "415ad6417e97dfc0f41dce89b7053302f2054ed7d6bc893221d0bed661d68171",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十九课。\n问路。\n身处陌生的城市会让人不安。\n找一个地址可能像大海捞针。\n别生气。\n问问路就好了。\n不过，城里人指路通常说得很快。\n你可能会觉得跟不上。\n所以，听他们指路时，最好在地图上把路线画下来。",
+  "titleZh": "问路"
 }

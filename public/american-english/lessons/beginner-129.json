@@ -11,49 +11,57 @@
       "id": "beginner-129-001",
       "text": "Lesson 129,",
       "startSec": 2.48,
-      "endSec": 4.64
+      "endSec": 4.64,
+      "zh": "第一百二十九课，"
     },
     {
       "id": "beginner-129-002",
       "text": "7 years bad luck.",
       "startSec": 5.02,
-      "endSec": 6.62
+      "endSec": 6.62,
+      "zh": "七年的背运。"
     },
     {
       "id": "beginner-129-003",
       "text": "I have a very superstitious friend called Mac.",
       "startSec": 8.12,
-      "endSec": 11.26
+      "endSec": 11.26,
+      "zh": "我有个很迷信的朋友，叫麦克。"
     },
     {
       "id": "beginner-129-004",
       "text": "He thinks that if he breaks a mirror, he will have 7 years bad luck.",
       "startSec": 11.88,
-      "endSec": 16.5
+      "endSec": 16.5,
+      "zh": "他认为打破镜子会带来七年的霉运。"
     },
     {
       "id": "beginner-129-005",
       "text": "As a result, Mac doesn't have any mirrors in his house.",
       "startSec": 17.1,
-      "endSec": 21.22
+      "endSec": 21.22,
+      "zh": "所以，麦克家里一面镜子都没有。"
     },
     {
       "id": "beginner-129-006",
       "text": "But, not all superstitions are about bad luck.",
       "startSec": 21.98,
-      "endSec": 25.42
+      "endSec": 25.42,
+      "zh": "不过，也不是所有迷信都跟霉运有关。"
     },
     {
       "id": "beginner-129-007",
       "text": "For instance, Mac also believes that if he drops his chopsticks, someone will invite him to dinner.",
       "startSec": 25.86,
-      "endSec": 32.48
+      "endSec": 32.48,
+      "zh": "比如，麦克还相信，如果筷子掉了，就会有人请他吃饭。"
     },
     {
       "id": "beginner-129-008",
       "text": "So Mac is always dropping his chopsticks and waiting for an invitation.",
       "startSec": 32.98,
-      "endSec": 37.84
+      "endSec": 37.84,
+      "zh": "所以麦克总把筷子弄掉，等着别人请客。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "9a6b48f153fc5d725e6f8d79a68ce8dbef07ccaccf8a2ea3ceed3b24441bc4af",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十九课，\n七年的背运。\n我有个很迷信的朋友，叫麦克。\n他认为打破镜子会带来七年的霉运。\n所以，麦克家里一面镜子都没有。\n不过，也不是所有迷信都跟霉运有关。\n比如，麦克还相信，如果筷子掉了，就会有人请他吃饭。\n所以麦克总把筷子弄掉，等着别人请客。",
+  "titleZh": "七年的背运"
 }

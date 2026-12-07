@@ -11,61 +11,71 @@
       "id": "beginner-090-001",
       "text": "Lesson 90.",
       "startSec": 1.66,
-      "endSec": 2.74
+      "endSec": 2.74,
+      "zh": "第九十课。"
     },
     {
       "id": "beginner-090-002",
       "text": "A good place to visit.",
       "startSec": 2.98,
-      "endSec": 4.58
+      "endSec": 4.58,
+      "zh": "一个好玩的地方。"
     },
     {
       "id": "beginner-090-003",
       "text": "Where's a good place to visit, Richie?",
       "startSec": 5.94,
-      "endSec": 7.96
+      "endSec": 7.96,
+      "zh": "里奇，哪里好玩？"
     },
     {
       "id": "beginner-090-004",
       "text": "Phuket.",
       "startSec": 8.58,
-      "endSec": 9.14
+      "endSec": 9.14,
+      "zh": "普吉岛。"
     },
     {
       "id": "beginner-090-005",
       "text": "Phu-what?",
       "startSec": 9.46,
-      "endSec": 10.4
+      "endSec": 10.4,
+      "zh": "普吉什么？"
     },
     {
       "id": "beginner-090-006",
       "text": "Phuket.",
       "startSec": 10.78,
-      "endSec": 11.4
+      "endSec": 11.4,
+      "zh": "普吉岛。"
     },
     {
       "id": "beginner-090-007",
       "text": "In Thailand.",
       "startSec": 11.68,
-      "endSec": 12.62
+      "endSec": 12.62,
+      "zh": "在泰国。"
     },
     {
       "id": "beginner-090-008",
       "text": "It's a beautiful resort island with fantastic beaches.",
       "startSec": 13.04,
-      "endSec": 16.54
+      "endSec": 16.54,
+      "zh": "那是个美丽的度假岛，海滩棒极了。"
     },
     {
       "id": "beginner-090-009",
       "text": "Wow!",
       "startSec": 16.76,
-      "endSec": 17.28
+      "endSec": 17.28,
+      "zh": "哇！"
     },
     {
       "id": "beginner-090-010",
       "text": "Sounds great!",
       "startSec": 17.32,
-      "endSec": 18.38
+      "endSec": 18.38,
+      "zh": "听起来真不错！"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "b97fffd4f66c291346353585349cce23731aa27290d6092adbb512e38bc4d3bd",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十课。\n一个好玩的地方。\n里奇，哪里好玩？\n普吉岛。\n普吉什么？\n普吉岛。\n在泰国。\n那是个美丽的度假岛，海滩棒极了。\n哇！\n听起来真不错！",
+  "titleZh": "一个好玩的地方"
 }

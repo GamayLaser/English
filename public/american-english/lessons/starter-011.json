@@ -11,121 +11,141 @@
       "id": "starter-011-001",
       "text": "Lesson 11,",
       "startSec": 1.62,
-      "endSec": 2.7
+      "endSec": 2.7,
+      "zh": "第十一课，"
     },
     {
       "id": "starter-011-002",
       "text": "Telephone Conversation 3,",
       "startSec": 3.16,
-      "endSec": 5.34
+      "endSec": 5.34,
+      "zh": "电话会话（三），"
     },
     {
       "id": "starter-011-003",
       "text": "Part A.",
       "startSec": 5.78,
-      "endSec": 7.18
+      "endSec": 7.18,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-011-004",
       "text": "Hello, room service.",
       "startSec": 9.26,
-      "endSec": 10.86
+      "endSec": 10.86,
+      "zh": "您好，这里是客房服务。"
     },
     {
       "id": "starter-011-005",
       "text": "This is room 369.",
       "startSec": 11.22,
-      "endSec": 13.02
+      "endSec": 13.02,
+      "zh": "这里是 369 号房。"
     },
     {
       "id": "starter-011-006",
       "text": "I'd like to order some food, please.",
       "startSec": 13.5,
-      "endSec": 15.66
+      "endSec": 15.66,
+      "zh": "我想点些吃的。"
     },
     {
       "id": "starter-011-007",
       "text": "I'm sorry, but the kitchen's closed.",
       "startSec": 16.02,
-      "endSec": 18.34
+      "endSec": 18.34,
+      "zh": "抱歉，厨房已经关门了。"
     },
     {
       "id": "starter-011-008",
       "text": "What do you have?",
       "startSec": 18.78,
-      "endSec": 19.78
+      "endSec": 19.78,
+      "zh": "你们有什么？"
     },
     {
       "id": "starter-011-009",
       "text": "We have only sandwiches and drinks.",
       "startSec": 20.32,
-      "endSec": 23.2
+      "endSec": 23.2,
+      "zh": "我们只有三明治和饮料。"
     },
     {
       "id": "starter-011-010",
       "text": "That'll be fine.",
       "startSec": 23.48,
-      "endSec": 24.42
+      "endSec": 24.42,
+      "zh": "那也行。"
     },
     {
       "id": "starter-011-011",
       "text": "I'm starving.",
       "startSec": 24.6,
-      "endSec": 25.68
+      "endSec": 25.68,
+      "zh": "我饿坏了。"
     },
     {
       "id": "starter-011-012",
       "text": "Part B.",
       "startSec": 27.52,
-      "endSec": 28.84
+      "endSec": 28.84,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-011-013",
       "text": "Hello, front desk.",
       "startSec": 31.1,
-      "endSec": 32.62
+      "endSec": 32.62,
+      "zh": "您好，这里是前台。"
     },
     {
       "id": "starter-011-014",
       "text": "Can I help you?",
       "startSec": 32.88,
-      "endSec": 33.705
+      "endSec": 33.705,
+      "zh": "有什么可以帮您？"
     },
     {
       "id": "starter-011-015",
       "text": "Can you give me a morning call, please?",
       "startSec": 33.705,
-      "endSec": 36.49
+      "endSec": 36.49,
+      "zh": "请帮我设一个叫醒服务好吗？"
     },
     {
       "id": "starter-011-016",
       "text": "Sure.",
       "startSec": 37.02,
-      "endSec": 37.58
+      "endSec": 37.58,
+      "zh": "好的。"
     },
     {
       "id": "starter-011-017",
       "text": "What time do you want to get up?",
       "startSec": 37.78,
-      "endSec": 39.94
+      "endSec": 39.94,
+      "zh": "您想几点起床？"
     },
     {
       "id": "starter-011-018",
       "text": "Please call me at 6 am.",
       "startSec": 40.4,
-      "endSec": 42.78
+      "endSec": 42.78,
+      "zh": "请在早上六点叫醒我。"
     },
     {
       "id": "starter-011-019",
       "text": "No problem.",
       "startSec": 43.06,
-      "endSec": 44.16
+      "endSec": 44.16,
+      "zh": "没问题。"
     },
     {
       "id": "starter-011-020",
       "text": "Thank you.",
       "startSec": 44.4,
-      "endSec": 45.04
+      "endSec": 45.04,
+      "zh": "谢谢。"
     }
   ],
   "quality": {
@@ -133,5 +153,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "136923fe1b96192b92d2f6fb80b5671d22c742962ce1399f0aa7aa27af0886cf",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十一课，\n电话会话（三），\nA 部分。\n您好，这里是客房服务。\n这里是 369 号房。\n我想点些吃的。\n抱歉，厨房已经关门了。\n你们有什么？\n我们只有三明治和饮料。\n那也行。\n我饿坏了。\nB 部分。\n您好，这里是前台。\n有什么可以帮您？\n请帮我设一个叫醒服务好吗？\n好的。\n您想几点起床？\n请在早上六点叫醒我。\n没问题。\n谢谢。",
+  "titleZh": "电话会话（三）"
 }

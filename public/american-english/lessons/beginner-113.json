@@ -11,49 +11,57 @@
       "id": "beginner-113-001",
       "text": "Lesson 113.",
       "startSec": 1.38,
-      "endSec": 3.32
+      "endSec": 3.32,
+      "zh": "第一百一十三课。"
     },
     {
       "id": "beginner-113-002",
       "text": "Something well begun is half done.",
       "startSec": 3.92,
-      "endSec": 6.68
+      "endSec": 6.68,
+      "zh": "好的开始是成功的一半。"
     },
     {
       "id": "beginner-113-003",
       "text": "Work is a very important part of life.",
       "startSec": 7.9,
-      "endSec": 10.74
+      "endSec": 10.74,
+      "zh": "工作是人生中很重要的一部分。"
     },
     {
       "id": "beginner-113-004",
       "text": "People work in order to earn a living.",
       "startSec": 11.32,
-      "endSec": 13.66
+      "endSec": 13.66,
+      "zh": "人们工作是为了谋生。"
     },
     {
       "id": "beginner-113-005",
       "text": "A country can only make progress if its people work.",
       "startSec": 14.34,
-      "endSec": 18.34
+      "endSec": 18.34,
+      "zh": "一个国家只有人民努力工作才能进步。"
     },
     {
       "id": "beginner-113-006",
       "text": "It is therefore important for us to be hard working.",
       "startSec": 19.02,
-      "endSec": 22.72
+      "endSec": 22.72,
+      "zh": "因此，勤奋对我们很重要。"
     },
     {
       "id": "beginner-113-007",
       "text": "When we work, there is one golden rule we should always remember.",
       "startSec": 23.22,
-      "endSec": 28.06
+      "endSec": 28.06,
+      "zh": "工作时，有一条黄金法则我们应始终牢记。"
     },
     {
       "id": "beginner-113-008",
       "text": "Something well begun is half done.",
       "startSec": 28.76,
-      "endSec": 31.6
+      "endSec": 31.6,
+      "zh": "好的开始是成功的一半。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "89fb99de8dff88d792793e49c69bdd8605a7a7ba3d323378b40a4f9ddd016f77",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十三课。\n好的开始是成功的一半。\n工作是人生中很重要的一部分。\n人们工作是为了谋生。\n一个国家只有人民努力工作才能进步。\n因此，勤奋对我们很重要。\n工作时，有一条黄金法则我们应始终牢记。\n好的开始是成功的一半。",
+  "titleZh": "好的开始是成功的一半"
 }

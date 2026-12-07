@@ -11,55 +11,64 @@
       "id": "intermediate-107-001",
       "text": "Lesson 107.",
       "startSec": 3.9,
-      "endSec": 5.58
+      "endSec": 5.58,
+      "zh": "第一百零七课。"
     },
     {
       "id": "intermediate-107-002",
       "text": "Seeing is believing.",
       "startSec": 5.98,
-      "endSec": 7.56
+      "endSec": 7.56,
+      "zh": "眼见为实。"
     },
     {
       "id": "intermediate-107-003",
       "text": "Wearing glasses can be a real day-to-day hassle, not to mention using contact lenses, which have to be cleaned, rinsed, and disinfected every so often.",
       "startSec": 8.74,
-      "endSec": 19.18
+      "endSec": 19.18,
+      "zh": "戴眼镜在日常生活中确实很麻烦，更别说戴隐形眼镜了——得经常清洗、冲洗、消毒。"
     },
     {
       "id": "intermediate-107-004",
       "text": "Fortunately, however, for those millions of contact lens users, there's a new product out, the One Day AccuView.",
       "startSec": 19.7,
-      "endSec": 27.04
+      "endSec": 27.04,
+      "zh": "不过，对千百万隐形眼镜使用者来说，幸运的是有一种新产品上市了：One Day AccuView。"
     },
     {
       "id": "intermediate-107-005",
       "text": "These new disposable contact lenses are designed to be convenient and rather inexpensive because the idea is to throw them away after use at the end of each day.",
       "startSec": 27.54,
-      "endSec": 38.14
+      "endSec": 38.14,
+      "zh": "这种新型一次性隐形眼镜设计得既方便又相当便宜，因为它的理念就是每天用完就扔。"
     },
     {
       "id": "intermediate-107-006",
       "text": "What's even better is, if you are planning to give them a try for the first time, the manufacturers will give you your first five pairs for free.",
       "startSec": 38.6,
-      "endSec": 47.68
+      "endSec": 47.68,
+      "zh": "更好的是，如果你打算第一次试用，厂商会免费送你前五副。"
     },
     {
       "id": "intermediate-107-007",
       "text": "If you don't think that's possible, why not go down to your local optician and check it out?",
       "startSec": 48.14,
-      "endSec": 53.52
+      "endSec": 53.52,
+      "zh": "你要是不信，何不去附近的眼镜店看看？"
     },
     {
       "id": "intermediate-107-008",
       "text": "No one will blame you for doing that.",
       "startSec": 53.96,
-      "endSec": 55.96
+      "endSec": 55.96,
+      "zh": "没人会怪你这么做。"
     },
     {
       "id": "intermediate-107-009",
       "text": "After all, seeing is believing.",
       "startSec": 56.3,
-      "endSec": 58.76
+      "endSec": 58.76,
+      "zh": "毕竟，眼见为实。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "aad5fa58075e2498b67479c06c376f8987fdcfd29898481306cf13c12137985d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零七课。\n眼见为实。\n戴眼镜在日常生活中确实很麻烦，更别说戴隐形眼镜了——得经常清洗、冲洗、消毒。\n不过，对千百万隐形眼镜使用者来说，幸运的是有一种新产品上市了：One Day AccuView。\n这种新型一次性隐形眼镜设计得既方便又相当便宜，因为它的理念就是每天用完就扔。\n更好的是，如果你打算第一次试用，厂商会免费送你前五副。\n你要是不信，何不去附近的眼镜店看看？\n没人会怪你这么做。\n毕竟，眼见为实。",
+  "titleZh": "眼见为实"
 }

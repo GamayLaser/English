@@ -11,109 +11,127 @@
       "id": "starter-023-001",
       "text": "Lesson 23 At the airport, 1, part A This is the arrival lounge.",
       "startSec": 1.72,
-      "endSec": 9.42
+      "endSec": 9.42,
+      "zh": "第二十三课，在机场（一），A 部分。这里是到达大厅。"
     },
     {
       "id": "starter-023-002",
       "text": "I know.",
       "startSec": 9.94,
-      "endSec": 10.62
+      "endSec": 10.62,
+      "zh": "我知道。"
     },
     {
       "id": "starter-023-003",
       "text": "Where is the departure lounge?",
       "startSec": 11.0,
-      "endSec": 12.98
+      "endSec": 12.98,
+      "zh": "出发大厅在哪儿？"
     },
     {
       "id": "starter-023-004",
       "text": "Come follow me.",
       "startSec": 13.22,
-      "endSec": 14.5
+      "endSec": 14.5,
+      "zh": "跟我来。"
     },
     {
       "id": "starter-023-005",
       "text": "There!",
       "startSec": 14.96,
-      "endSec": 15.66
+      "endSec": 15.66,
+      "zh": "在那儿！"
     },
     {
       "id": "starter-023-006",
       "text": "The check-in counters are over there.",
       "startSec": 15.92,
-      "endSec": 18.1
+      "endSec": 18.1,
+      "zh": "值机柜台在那边。"
     },
     {
       "id": "starter-023-007",
       "text": "Don't we have to go pay the airport tax first?",
       "startSec": 18.58,
-      "endSec": 21.86
+      "endSec": 21.86,
+      "zh": "我们不是得先去交机场税吗？"
     },
     {
       "id": "starter-023-008",
       "text": "No, we pay it after we check in.",
       "startSec": 22.38,
-      "endSec": 24.96
+      "endSec": 24.96,
+      "zh": "不用，办完登机手续再交。"
     },
     {
       "id": "starter-023-009",
       "text": "Part B",
       "startSec": 26.46,
-      "endSec": 27.46
+      "endSec": 27.46,
+      "zh": "B 部分"
     },
     {
       "id": "starter-023-010",
       "text": "Good morning.",
       "startSec": 28.64,
-      "endSec": 29.34
+      "endSec": 29.34,
+      "zh": "早上好。"
     },
     {
       "id": "starter-023-011",
       "text": "May I have your passport please?",
       "startSec": 29.64,
-      "endSec": 31.56
+      "endSec": 31.56,
+      "zh": "请出示您的护照。"
     },
     {
       "id": "starter-023-012",
       "text": "Here you are.",
       "startSec": 31.73,
-      "endSec": 32.71
+      "endSec": 32.71,
+      "zh": "给您。"
     },
     {
       "id": "starter-023-013",
       "text": "Smoking or non-smoking?",
       "startSec": 33.18,
-      "endSec": 34.8
+      "endSec": 34.8,
+      "zh": "吸烟区还是非吸烟区？"
     },
     {
       "id": "starter-023-014",
       "text": "Non-smoking.",
       "startSec": 35.1,
-      "endSec": 36.2
+      "endSec": 36.2,
+      "zh": "非吸烟区。"
     },
     {
       "id": "starter-023-015",
       "text": "Aisle or window seat?",
       "startSec": 36.8,
-      "endSec": 38.36
+      "endSec": 38.36,
+      "zh": "靠过道还是靠窗？"
     },
     {
       "id": "starter-023-016",
       "text": "Window seat, please.",
       "startSec": 38.74,
-      "endSec": 40.06
+      "endSec": 40.06,
+      "zh": "靠窗。"
     },
     {
       "id": "starter-023-017",
       "text": "Do you have any luggage to check in?",
       "startSec": 40.52,
-      "endSec": 42.82
+      "endSec": 42.82,
+      "zh": "有行李要托运吗？"
     },
     {
       "id": "starter-023-018",
       "text": "Yes, this is my carry-on luggage and I'll check in these two suitcases.",
       "startSec": 43.2,
-      "endSec": 48.52
+      "endSec": 48.52,
+      "zh": "有，这是我的手提行李，这两个行李箱要托运。"
     }
   ],
   "quality": {
@@ -121,5 +139,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "1c78ab8ca1f002b2df0e542d497cb9b90cdabfaa6f23f3861184ededf381f739",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十三课，在机场（一），A 部分。这里是到达大厅。\n我知道。\n出发大厅在哪儿？\n跟我来。\n在那儿！\n值机柜台在那边。\n我们不是得先去交机场税吗？\n不用，办完登机手续再交。\nB 部分\n早上好。\n请出示您的护照。\n给您。\n吸烟区还是非吸烟区？\n非吸烟区。\n靠过道还是靠窗？\n靠窗。\n有行李要托运吗？\n有，这是我的手提行李，这两个行李箱要托运。",
+  "titleZh": "在机场（一）"
 }

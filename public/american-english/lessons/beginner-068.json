@@ -11,55 +11,64 @@
       "id": "beginner-068-001",
       "text": "Lesson 68.",
       "startSec": 0.4,
-      "endSec": 2.12
+      "endSec": 2.12,
+      "zh": "第六十八课。"
     },
     {
       "id": "beginner-068-002",
       "text": "Are you going to come?",
       "startSec": 2.8,
-      "endSec": 4.22
+      "endSec": 4.22,
+      "zh": "你会来吗？"
     },
     {
       "id": "beginner-068-003",
       "text": "Are you going to come to my wedding?",
       "startSec": 5.44,
-      "endSec": 7.14
+      "endSec": 7.14,
+      "zh": "你会来参加我的婚礼吗？"
     },
     {
       "id": "beginner-068-004",
       "text": "Of course.",
       "startSec": 7.7,
-      "endSec": 8.58
+      "endSec": 8.58,
+      "zh": "当然。"
     },
     {
       "id": "beginner-068-005",
       "text": "Good.",
       "startSec": 8.7,
-      "endSec": 9.38
+      "endSec": 9.38,
+      "zh": "太好了。"
     },
     {
       "id": "beginner-068-006",
       "text": "Are you going to bring your girlfriend?",
       "startSec": 9.7,
-      "endSec": 11.8
+      "endSec": 11.8,
+      "zh": "你会带女朋友来吗？"
     },
     {
       "id": "beginner-068-007",
       "text": "Yes, she likes weddings.",
       "startSec": 12.2,
-      "endSec": 14.16
+      "endSec": 14.16,
+      "zh": "会，她喜欢婚礼。"
     },
     {
       "id": "beginner-068-008",
       "text": "So, when are you going to get married?",
       "startSec": 14.42,
-      "endSec": 16.98
+      "endSec": 16.98,
+      "zh": "那你们什么时候结婚？"
     },
     {
       "id": "beginner-068-009",
       "text": "We haven't decided yet.",
       "startSec": 17.34,
-      "endSec": 19.04
+      "endSec": 19.04,
+      "zh": "我们还没决定。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "cfa07867ec04b358c66a6982bd01f8c44d07a4788effe0d56949eb5c55667412",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十八课。\n你会来吗？\n你会来参加我的婚礼吗？\n当然。\n太好了。\n你会带女朋友来吗？\n会，她喜欢婚礼。\n那你们什么时候结婚？\n我们还没决定。",
+  "titleZh": "你会来吗？"
 }

@@ -11,49 +11,57 @@
       "id": "beginner-066-001",
       "text": "Lesson 66.",
       "startSec": 0.94,
-      "endSec": 2.24
+      "endSec": 2.24,
+      "zh": "第六十六课。"
     },
     {
       "id": "beginner-066-002",
       "text": "Will it leave on time?",
       "startSec": 2.92,
-      "endSec": 4.5
+      "endSec": 4.5,
+      "zh": "它会准时开吗？"
     },
     {
       "id": "beginner-066-003",
       "text": "Excuse me.",
       "startSec": 5.68,
-      "endSec": 6.7
+      "endSec": 6.7,
+      "zh": "打扰一下。"
     },
     {
       "id": "beginner-066-004",
       "text": "When will the next train leave?",
       "startSec": 6.98,
-      "endSec": 8.9
+      "endSec": 8.9,
+      "zh": "下一班火车什么时候开？"
     },
     {
       "id": "beginner-066-005",
       "text": "In ten minutes.",
       "startSec": 9.38,
-      "endSec": 10.44
+      "endSec": 10.44,
+      "zh": "十分钟后。"
     },
     {
       "id": "beginner-066-006",
       "text": "Will it leave on time?",
       "startSec": 10.78,
-      "endSec": 12.4
+      "endSec": 12.4,
+      "zh": "它会准时开吗？"
     },
     {
       "id": "beginner-066-007",
       "text": "It always does.",
       "startSec": 12.64,
-      "endSec": 14.18
+      "endSec": 14.18,
+      "zh": "从来都很准时。"
     },
     {
       "id": "beginner-066-008",
       "text": "Thank you.",
       "startSec": 14.44,
-      "endSec": 15.14
+      "endSec": 15.14,
+      "zh": "谢谢。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "0cac2ac6493f676b5a816229a83f4c89dec74cdf03c5f322812263c2c7eb5997",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十六课。\n它会准时开吗？\n打扰一下。\n下一班火车什么时候开？\n十分钟后。\n它会准时开吗？\n从来都很准时。\n谢谢。",
+  "titleZh": "它会准时开吗？"
 }

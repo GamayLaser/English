@@ -11,139 +11,162 @@
       "id": "starter-001-001",
       "text": "Lesson one.",
       "startSec": 1.68,
-      "endSec": 2.72
+      "endSec": 2.72,
+      "zh": "第一课。"
     },
     {
       "id": "starter-001-002",
       "text": "Greetings.",
       "startSec": 3.2,
-      "endSec": 4.06
+      "endSec": 4.06,
+      "zh": "打招呼。"
     },
     {
       "id": "starter-001-003",
       "text": "Part A.",
       "startSec": 4.82,
-      "endSec": 5.7
+      "endSec": 5.7,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-001-004",
       "text": "Good morning, May.",
       "startSec": 6.76,
-      "endSec": 7.96
+      "endSec": 7.96,
+      "zh": "早上好，梅。"
     },
     {
       "id": "starter-001-005",
       "text": "How are you?",
       "startSec": 8.2,
-      "endSec": 9.06
+      "endSec": 9.06,
+      "zh": "你好吗？"
     },
     {
       "id": "starter-001-006",
       "text": "Hi, Tom.",
       "startSec": 9.62,
-      "endSec": 10.54
+      "endSec": 10.54,
+      "zh": "嗨，汤姆。"
     },
     {
       "id": "starter-001-007",
       "text": "I'm fine.",
       "startSec": 10.74,
-      "endSec": 11.64
+      "endSec": 11.64,
+      "zh": "我很好。"
     },
     {
       "id": "starter-001-008",
       "text": "And you?",
       "startSec": 11.78,
-      "endSec": 12.44
+      "endSec": 12.44,
+      "zh": "你呢？"
     },
     {
       "id": "starter-001-009",
       "text": "Not bad.",
       "startSec": 13.14,
-      "endSec": 14.0
+      "endSec": 14.0,
+      "zh": "还不错。"
     },
     {
       "id": "starter-001-010",
       "text": "Thanks.",
       "startSec": 14.06,
-      "endSec": 14.64
+      "endSec": 14.64,
+      "zh": "谢谢。"
     },
     {
       "id": "starter-001-011",
       "text": "Good.",
       "startSec": 15.08,
-      "endSec": 15.6
+      "endSec": 15.6,
+      "zh": "好。"
     },
     {
       "id": "starter-001-012",
       "text": "See you.",
       "startSec": 15.78,
-      "endSec": 16.42
+      "endSec": 16.42,
+      "zh": "再见。"
     },
     {
       "id": "starter-001-013",
       "text": "Bye.",
       "startSec": 16.72,
-      "endSec": 17.36
+      "endSec": 17.36,
+      "zh": "拜拜。"
     },
     {
       "id": "starter-001-014",
       "text": "Part B.",
       "startSec": 21.6,
-      "endSec": 22.24
+      "endSec": 22.24,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-001-015",
       "text": "Hi, May.",
       "startSec": 23.72,
-      "endSec": 24.44
+      "endSec": 24.44,
+      "zh": "嗨，梅。"
     },
     {
       "id": "starter-001-016",
       "text": "How's it going?",
       "startSec": 24.88,
-      "endSec": 26.02
+      "endSec": 26.02,
+      "zh": "最近怎么样？"
     },
     {
       "id": "starter-001-017",
       "text": "Great.",
       "startSec": 26.56,
-      "endSec": 27.22
+      "endSec": 27.22,
+      "zh": "挺好的。"
     },
     {
       "id": "starter-001-018",
       "text": "And how are you doing?",
       "startSec": 27.66,
-      "endSec": 29.34
+      "endSec": 29.34,
+      "zh": "你近来怎么样？"
     },
     {
       "id": "starter-001-019",
       "text": "Not bad.",
       "startSec": 30.0,
-      "endSec": 30.88
+      "endSec": 30.88,
+      "zh": "还不错。"
     },
     {
       "id": "starter-001-020",
       "text": "Okay.",
       "startSec": 31.3,
-      "endSec": 31.92
+      "endSec": 31.92,
+      "zh": "好。"
     },
     {
       "id": "starter-001-021",
       "text": "See you later.",
       "startSec": 32.06,
-      "endSec": 33.0
+      "endSec": 33.0,
+      "zh": "回头见。"
     },
     {
       "id": "starter-001-022",
       "text": "Take care.",
       "startSec": 33.4,
-      "endSec": 34.18
+      "endSec": 34.18,
+      "zh": "保重。"
     },
     {
       "id": "starter-001-023",
       "text": "You too!",
       "startSec": 34.4,
-      "endSec": 35.38
+      "endSec": 35.38,
+      "zh": "你也是！"
     }
   ],
   "quality": {
@@ -151,5 +174,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "f8cff85a5d59729f21b7d416698b99957302e220aebaba756a52d4c6dc151dbf",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一课。\n打招呼。\nA 部分。\n早上好，梅。\n你好吗？\n嗨，汤姆。\n我很好。\n你呢？\n还不错。\n谢谢。\n好。\n再见。\n拜拜。\nB 部分。\n嗨，梅。\n最近怎么样？\n挺好的。\n你近来怎么样？\n还不错。\n好。\n回头见。\n保重。\n你也是！",
+  "titleZh": "打招呼"
 }

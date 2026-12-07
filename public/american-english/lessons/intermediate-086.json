@@ -11,127 +11,148 @@
       "id": "intermediate-086-001",
       "text": "Lesson 86.",
       "startSec": 3.88,
-      "endSec": 4.98
+      "endSec": 4.98,
+      "zh": "第八十六课。"
     },
     {
       "id": "intermediate-086-002",
       "text": "Me and my big mouth.",
       "startSec": 5.4,
-      "endSec": 7.1
+      "endSec": 7.1,
+      "zh": "都怪我多嘴。"
     },
     {
       "id": "intermediate-086-003",
       "text": "Duke is out shopping with his wife, Angel.",
       "startSec": 8.3,
-      "endSec": 11.26
+      "endSec": 11.26,
+      "zh": "杜克和妻子安吉尔在外面逛街。"
     },
     {
       "id": "intermediate-086-004",
       "text": "How come every time I'm out shopping with you, you buy nothing but cosmetics?",
       "startSec": 12.14,
-      "endSec": 17.18
+      "endSec": 17.18,
+      "zh": "怎么每次跟你出来逛街，你除了化妆品什么都不买？"
     },
     {
       "id": "intermediate-086-005",
       "text": "Don't you want me to look pretty?",
       "startSec": 17.42,
-      "endSec": 19.4
+      "endSec": 19.4,
+      "zh": "你不想让我漂亮吗？"
     },
     {
       "id": "intermediate-086-006",
       "text": "Yes, but do you really need that much?",
       "startSec": 19.88,
-      "endSec": 23.14
+      "endSec": 23.14,
+      "zh": "想，可你真需要那么多吗？"
     },
     {
       "id": "intermediate-086-007",
       "text": "Well, since you put it that way, I guess I don't.",
       "startSec": 23.4,
-      "endSec": 26.92
+      "endSec": 26.92,
+      "zh": "你这么一说，我想我是不需要。"
     },
     {
       "id": "intermediate-086-008",
       "text": "Do I?",
       "startSec": 27.24,
-      "endSec": 27.92
+      "endSec": 27.92,
+      "zh": "对吧？"
     },
     {
       "id": "intermediate-086-009",
       "text": "Of course you don't.",
       "startSec": 28.48,
-      "endSec": 29.84
+      "endSec": 29.84,
+      "zh": "当然不需要。"
     },
     {
       "id": "intermediate-086-010",
       "text": "Do you really think I look pretty enough without cosmetics?",
       "startSec": 30.08,
-      "endSec": 34.2
+      "endSec": 34.2,
+      "zh": "你真的觉得我不化妆也够漂亮吗？"
     },
     {
       "id": "intermediate-086-011",
       "text": "Uh, sure.",
       "startSec": 34.92,
-      "endSec": 36.1
+      "endSec": 36.1,
+      "zh": "呃，当然。"
     },
     {
       "id": "intermediate-086-012",
       "text": "Besides, you're spending a fortune.",
       "startSec": 36.48,
-      "endSec": 38.68
+      "endSec": 38.68,
+      "zh": "再说，你花得太多了。"
     },
     {
       "id": "intermediate-086-013",
       "text": "Oh, I see.",
       "startSec": 39.04,
-      "endSec": 40.34
+      "endSec": 40.34,
+      "zh": "哦，我明白了。"
     },
     {
       "id": "intermediate-086-014",
       "text": "You're interested in nothing but money.",
       "startSec": 40.54,
-      "endSec": 43.08
+      "endSec": 43.08,
+      "zh": "你只关心钱。"
     },
     {
       "id": "intermediate-086-015",
       "text": "You don't really care how I look.",
       "startSec": 43.34,
-      "endSec": 45.72
+      "endSec": 45.72,
+      "zh": "你根本不在乎我长什么样。"
     },
     {
       "id": "intermediate-086-016",
       "text": "Come on.",
       "startSec": 46.16,
-      "endSec": 46.9
+      "endSec": 46.9,
+      "zh": "别这样。"
     },
     {
       "id": "intermediate-086-017",
       "text": "Be reasonable.",
       "startSec": 47.22,
-      "endSec": 48.14
+      "endSec": 48.14,
+      "zh": "讲点道理。"
     },
     {
       "id": "intermediate-086-018",
       "text": "You're married.",
       "startSec": 48.4,
-      "endSec": 49.2
+      "endSec": 49.2,
+      "zh": "你已经结婚了。"
     },
     {
       "id": "intermediate-086-019",
       "text": "Who's going to look at you anyway?",
       "startSec": 49.38,
-      "endSec": 51.36
+      "endSec": 51.36,
+      "zh": "还有谁会看你？"
     },
     {
       "id": "intermediate-086-020",
       "text": "Make your own dinner tonight.",
       "startSec": 51.88,
-      "endSec": 53.76
+      "endSec": 53.76,
+      "zh": "今晚你自己做晚饭吧。"
     },
     {
       "id": "intermediate-086-021",
       "text": "Me and my big mouth.",
       "startSec": 54.14,
-      "endSec": 55.6
+      "endSec": 55.6,
+      "zh": "都怪我多嘴。"
     }
   ],
   "quality": {
@@ -139,5 +160,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "e64f986592313c95088a71719856c3135a0629c86f2b13789f945db109300f44",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八十六课。\n都怪我多嘴。\n杜克和妻子安吉尔在外面逛街。\n怎么每次跟你出来逛街，你除了化妆品什么都不买？\n你不想让我漂亮吗？\n想，可你真需要那么多吗？\n你这么一说，我想我是不需要。\n对吧？\n当然不需要。\n你真的觉得我不化妆也够漂亮吗？\n呃，当然。\n再说，你花得太多了。\n哦，我明白了。\n你只关心钱。\n你根本不在乎我长什么样。\n别这样。\n讲点道理。\n你已经结婚了。\n还有谁会看你？\n今晚你自己做晚饭吧。\n都怪我多嘴。",
+  "titleZh": "都怪我多嘴"
 }

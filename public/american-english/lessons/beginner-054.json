@@ -11,49 +11,57 @@
       "id": "beginner-054-001",
       "text": "Lesson 54.",
       "startSec": 1.26,
-      "endSec": 2.58
+      "endSec": 2.58,
+      "zh": "第五十四课。"
     },
     {
       "id": "beginner-054-002",
       "text": "I like brighter colors.",
       "startSec": 3.2,
-      "endSec": 4.82
+      "endSec": 4.82,
+      "zh": "我喜欢鲜亮一点的颜色。"
     },
     {
       "id": "beginner-054-003",
       "text": "Do you like my new dress, Mike?",
       "startSec": 5.9,
-      "endSec": 7.62
+      "endSec": 7.62,
+      "zh": "迈克，你喜欢我的新裙子吗？"
     },
     {
       "id": "beginner-054-004",
       "text": "Frankly, I like brighter colors better.",
       "startSec": 8.14,
-      "endSec": 10.88
+      "endSec": 10.88,
+      "zh": "老实说，我更喜欢鲜亮一点的颜色。"
     },
     {
       "id": "beginner-054-005",
       "text": "They make you look younger.",
       "startSec": 11.28,
-      "endSec": 12.7
+      "endSec": 12.7,
+      "zh": "那会让你显得更年轻。"
     },
     {
       "id": "beginner-054-006",
       "text": "Do darker colors make me look older?",
       "startSec": 13.08,
-      "endSec": 15.46
+      "endSec": 15.46,
+      "zh": "深色会让我显老吗？"
     },
     {
       "id": "beginner-054-007",
       "text": "Well, yes.",
       "startSec": 15.76,
-      "endSec": 17.24
+      "endSec": 17.24,
+      "zh": "嗯，是的。"
     },
     {
       "id": "beginner-054-008",
       "text": "Then buy me another dress.",
       "startSec": 17.54,
-      "endSec": 19.36
+      "endSec": 19.36,
+      "zh": "那就再给我买一条裙子。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "2bf5c5749c2b93ad2d727cda82dd71f20517074df125a9581d136feea1235a7c",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十四课。\n我喜欢鲜亮一点的颜色。\n迈克，你喜欢我的新裙子吗？\n老实说，我更喜欢鲜亮一点的颜色。\n那会让你显得更年轻。\n深色会让我显老吗？\n嗯，是的。\n那就再给我买一条裙子。",
+  "titleZh": "我喜欢较明亮的颜色"
 }

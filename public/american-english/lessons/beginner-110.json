@@ -11,43 +11,50 @@
       "id": "beginner-110-001",
       "text": "Lesson 110.",
       "startSec": 1.78,
-      "endSec": 3.48
+      "endSec": 3.48,
+      "zh": "第一百一十课。"
     },
     {
       "id": "beginner-110-002",
       "text": "Easier said than done.",
       "startSec": 4.24,
-      "endSec": 5.84
+      "endSec": 5.84,
+      "zh": "说来容易做来难。"
     },
     {
       "id": "beginner-110-003",
       "text": "Don't be a slave to work, Ralph.",
       "startSec": 6.88,
-      "endSec": 8.92
+      "endSec": 8.92,
+      "zh": "拉尔夫，别做工作的奴隶。"
     },
     {
       "id": "beginner-110-004",
       "text": "I can't help it.",
       "startSec": 9.34,
-      "endSec": 10.28
+      "endSec": 10.28,
+      "zh": "我没办法。"
     },
     {
       "id": "beginner-110-005",
       "text": "I'm always busy.",
       "startSec": 10.46,
-      "endSec": 11.64
+      "endSec": 11.64,
+      "zh": "我总是很忙。"
     },
     {
       "id": "beginner-110-006",
       "text": "You must take it easy sometimes.",
       "startSec": 12.02,
-      "endSec": 14.14
+      "endSec": 14.14,
+      "zh": "你有时得放松一下。"
     },
     {
       "id": "beginner-110-007",
       "text": "Easier said than done.",
       "startSec": 14.46,
-      "endSec": 16.04
+      "endSec": 16.04,
+      "zh": "说来容易做来难。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "e82ccc5c2a0ef5d539de7a3c82dcbd24c798370c67f805f9ca62ee3907d6bc78",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十课。\n说来容易做来难。\n拉尔夫，别做工作的奴隶。\n我没办法。\n我总是很忙。\n你有时得放松一下。\n说来容易做来难。",
+  "titleZh": "说来容易做来难"
 }

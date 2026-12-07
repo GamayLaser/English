@@ -11,67 +11,78 @@
       "id": "intermediate-045-001",
       "text": "LESSON 45 TOUGH GUYS DO DANCE Not only is Thai boxing violent, but it is also bloody.",
       "startSec": 3.84,
-      "endSec": 12.96
+      "endSec": 12.96,
+      "zh": "第四十五课 硬汉也跳舞 泰拳不仅凶猛，而且血腥。"
     },
     {
       "id": "intermediate-045-002",
       "text": "Yet it involves the arts of dance and music.",
       "startSec": 13.4,
-      "endSec": 16.3
+      "endSec": 16.3,
+      "zh": "可它却离不开舞蹈和音乐。"
     },
     {
       "id": "intermediate-045-003",
       "text": "It is both ugly and beautiful at the same time.",
       "startSec": 16.7,
-      "endSec": 19.9
+      "endSec": 19.9,
+      "zh": "它同时兼具丑陋与优美。"
     },
     {
       "id": "intermediate-045-004",
       "text": "That's why it's so exciting to watch.",
       "startSec": 20.46,
-      "endSec": 22.82
+      "endSec": 22.82,
+      "zh": "所以看起来才那么刺激。"
     },
     {
       "id": "intermediate-045-005",
       "text": "Thai boxing was created by soldiers over 500 years ago.",
       "startSec": 23.5,
-      "endSec": 27.57
+      "endSec": 27.57,
+      "zh": "泰拳是五百多年前由士兵创出来的。"
     },
     {
       "id": "intermediate-045-006",
       "text": "The fighters use every part of their bodies, especially their feet, knees, and elbows to strike their opponents.",
       "startSec": 27.57,
-      "endSec": 35.66
+      "endSec": 35.66,
+      "zh": "拳手用身体的每个部位攻击对手，尤其是脚、膝和肘。"
     },
     {
       "id": "intermediate-045-007",
       "text": "Their deadly style has earned them respect from other martial artists.",
       "startSec": 36.12,
-      "endSec": 40.16
+      "endSec": 40.16,
+      "zh": "他们致命的打法赢得了其他武术家的敬重。"
     },
     {
       "id": "intermediate-045-008",
       "text": "Surprisingly, the fights start off with a graceful dance.",
       "startSec": 40.7,
-      "endSec": 44.26
+      "endSec": 44.26,
+      "zh": "令人意外的是，比赛开场时先跳一段优美的舞。"
     },
     {
       "id": "intermediate-045-009",
       "text": "The dance is in honor of the boxer's teachers.",
       "startSec": 44.74,
-      "endSec": 47.6
+      "endSec": 47.6,
+      "zh": "这支舞是向拳师的师父致敬。"
     },
     {
       "id": "intermediate-045-010",
       "text": "There is even a small band which plays along with the dance and during the fight.",
       "startSec": 48.06,
-      "endSec": 52.7
+      "endSec": 52.7,
+      "zh": "甚至还有一支小乐队，在跳舞和比赛时伴奏。"
     },
     {
       "id": "intermediate-045-011",
       "text": "So who says tough guys don't dance?",
       "startSec": 53.2,
-      "endSec": 55.5
+      "endSec": 55.5,
+      "zh": "那么，谁说硬汉不跳舞？"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "da9daadff42f845bfd2c7407ee181a1b98b82a8f6528e3823904605a6c111056",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十五课 硬汉也跳舞 泰拳不仅凶猛，而且血腥。\n可它却离不开舞蹈和音乐。\n它同时兼具丑陋与优美。\n所以看起来才那么刺激。\n泰拳是五百多年前由士兵创出来的。\n拳手用身体的每个部位攻击对手，尤其是脚、膝和肘。\n他们致命的打法赢得了其他武术家的敬重。\n令人意外的是，比赛开场时先跳一段优美的舞。\n这支舞是向拳师的师父致敬。\n甚至还有一支小乐队，在跳舞和比赛时伴奏。\n那么，谁说硬汉不跳舞？",
+  "titleZh": "硬汉也跳舞"
 }

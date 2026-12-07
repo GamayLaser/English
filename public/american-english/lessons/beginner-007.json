@@ -11,73 +11,85 @@
       "id": "beginner-007-001",
       "text": "Lesson 7.",
       "startSec": 1.48,
-      "endSec": 2.52
+      "endSec": 2.52,
+      "zh": "第七课。"
     },
     {
       "id": "beginner-007-002",
       "text": "Tony and Tina.",
       "startSec": 3.0,
-      "endSec": 4.4
+      "endSec": 4.4,
+      "zh": "托尼和蒂娜。"
     },
     {
       "id": "beginner-007-003",
       "text": "Tony and Tina are very different.",
       "startSec": 5.74,
-      "endSec": 8.06
+      "endSec": 8.06,
+      "zh": "托尼和蒂娜很不一样。"
     },
     {
       "id": "beginner-007-004",
       "text": "Tony likes music.",
       "startSec": 8.64,
-      "endSec": 10.02
+      "endSec": 10.02,
+      "zh": "托尼喜欢音乐。"
     },
     {
       "id": "beginner-007-005",
       "text": "Tina doesn't.",
       "startSec": 10.4,
-      "endSec": 11.4
+      "endSec": 11.4,
+      "zh": "蒂娜不喜欢。"
     },
     {
       "id": "beginner-007-006",
       "text": "Tony is an athlete.",
       "startSec": 12.06,
-      "endSec": 13.76
+      "endSec": 13.76,
+      "zh": "托尼是运动员。"
     },
     {
       "id": "beginner-007-007",
       "text": "Tina isn't.",
       "startSec": 14.28,
-      "endSec": 15.3
+      "endSec": 15.3,
+      "zh": "蒂娜不是。"
     },
     {
       "id": "beginner-007-008",
       "text": "On the other hand, Tina likes movies but Tony doesn't.",
       "startSec": 16.08,
-      "endSec": 19.82
+      "endSec": 19.82,
+      "zh": "另一方面，蒂娜喜欢看电影，托尼却不喜欢。"
     },
     {
       "id": "beginner-007-009",
       "text": "She is a good student, but he isn't.",
       "startSec": 20.4,
-      "endSec": 23.34
+      "endSec": 23.34,
+      "zh": "她是个好学生，他却不怎么样。"
     },
     {
       "id": "beginner-007-010",
       "text": "Tony and Tina are brother and sister, but are they alike?",
       "startSec": 24.26,
-      "endSec": 28.4
+      "endSec": 28.4,
+      "zh": "托尼和蒂娜是兄妹，可他们像吗？"
     },
     {
       "id": "beginner-007-011",
       "text": "No, they aren't.",
       "startSec": 29.02,
-      "endSec": 30.44
+      "endSec": 30.44,
+      "zh": "不像。"
     },
     {
       "id": "beginner-007-012",
       "text": "They're very different.",
       "startSec": 30.44,
-      "endSec": 32.94
+      "endSec": 32.94,
+      "zh": "他们差别很大。"
     }
   ],
   "quality": {
@@ -85,5 +97,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "50a9d3088d277efa04b92f072f654db9b0fea955d074db58943563fc5706e2c1",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七课。\n托尼和蒂娜。\n托尼和蒂娜很不一样。\n托尼喜欢音乐。\n蒂娜不喜欢。\n托尼是运动员。\n蒂娜不是。\n另一方面，蒂娜喜欢看电影，托尼却不喜欢。\n她是个好学生，他却不怎么样。\n托尼和蒂娜是兄妹，可他们像吗？\n不像。\n他们差别很大。",
+  "titleZh": "托尼和蒂娜"
 }

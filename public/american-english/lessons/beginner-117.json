@@ -11,61 +11,71 @@
       "id": "beginner-117-001",
       "text": "Lesson 117.",
       "startSec": 1.7,
-      "endSec": 3.7
+      "endSec": 3.7,
+      "zh": "第一百一十七课。"
     },
     {
       "id": "beginner-117-002",
       "text": "Time flies.",
       "startSec": 4.12,
-      "endSec": 5.52
+      "endSec": 5.52,
+      "zh": "光阴似箭。"
     },
     {
       "id": "beginner-117-003",
       "text": "Time is precious.",
       "startSec": 6.22,
-      "endSec": 7.44
+      "endSec": 7.44,
+      "zh": "时间很宝贵。"
     },
     {
       "id": "beginner-117-004",
       "text": "Nobody can afford to waste time.",
       "startSec": 7.9,
-      "endSec": 10.08
+      "endSec": 10.08,
+      "zh": "谁都浪费不起时间。"
     },
     {
       "id": "beginner-117-005",
       "text": "Once time has gone by, it will never return.",
       "startSec": 10.64,
-      "endSec": 14.02
+      "endSec": 14.02,
+      "zh": "时间一旦过去，就再也回不来。"
     },
     {
       "id": "beginner-117-006",
       "text": "You can never turn the clock back.",
       "startSec": 14.62,
-      "endSec": 17.18
+      "endSec": 17.18,
+      "zh": "你永远无法让时钟倒转。"
     },
     {
       "id": "beginner-117-007",
       "text": "Time passes very quickly.",
       "startSec": 17.88,
-      "endSec": 19.56
+      "endSec": 19.56,
+      "zh": "时间过得飞快。"
     },
     {
       "id": "beginner-117-008",
       "text": "In fact, people say time flies.",
       "startSec": 19.98,
-      "endSec": 22.98
+      "endSec": 22.98,
+      "zh": "事实上，人们说光阴似箭。"
     },
     {
       "id": "beginner-117-009",
       "text": "Time and tide wait for no man.",
       "startSec": 23.62,
-      "endSec": 25.88
+      "endSec": 25.88,
+      "zh": "岁月不等人。"
     },
     {
       "id": "beginner-117-010",
       "text": "We should therefore make the best use of our time.",
       "startSec": 26.56,
-      "endSec": 30.08
+      "endSec": 30.08,
+      "zh": "因此，我们应该充分利用时间。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "b9b7b84b1638ded5621e0eb8bbfd5734acdbbf956df4c27936f27d219d4ee15d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十七课。\n光阴似箭。\n时间很宝贵。\n谁都浪费不起时间。\n时间一旦过去，就再也回不来。\n你永远无法让时钟倒转。\n时间过得飞快。\n事实上，人们说光阴似箭。\n岁月不等人。\n因此，我们应该充分利用时间。",
+  "titleZh": "光阴似箭"
 }

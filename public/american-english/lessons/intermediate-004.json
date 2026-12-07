@@ -11,73 +11,85 @@
       "id": "intermediate-004-001",
       "text": "Lesson 4.",
       "startSec": 3.74,
-      "endSec": 4.7
+      "endSec": 4.7,
+      "zh": "第四课。"
     },
     {
       "id": "intermediate-004-002",
       "text": "He who hesitates is lost.",
       "startSec": 5.22,
-      "endSec": 7.38
+      "endSec": 7.38,
+      "zh": "迟疑者将丧失良机。"
     },
     {
       "id": "intermediate-004-003",
       "text": "Mike is in Vienna with his girlfriend, Daisy.",
       "startSec": 8.72,
-      "endSec": 11.86
+      "endSec": 11.86,
+      "zh": "迈克和女朋友黛西在维也纳。"
     },
     {
       "id": "intermediate-004-004",
       "text": "Are you having a good time, Daisy?",
       "startSec": 12.64,
-      "endSec": 14.47
+      "endSec": 14.47,
+      "zh": "黛西，你玩得开心吗？"
     },
     {
       "id": "intermediate-004-005",
       "text": "Are you kidding?",
       "startSec": 14.47,
-      "endSec": 15.74
+      "endSec": 15.74,
+      "zh": "你开玩笑吧？"
     },
     {
       "id": "intermediate-004-006",
       "text": "I'm having the time of my life.",
       "startSec": 15.74,
-      "endSec": 18.28
+      "endSec": 18.28,
+      "zh": "我玩得开心极了。"
     },
     {
       "id": "intermediate-004-007",
       "text": "I loved the concerts.",
       "startSec": 18.58,
-      "endSec": 20.1
+      "endSec": 20.1,
+      "zh": "我很喜欢那些音乐会。"
     },
     {
       "id": "intermediate-004-008",
       "text": "Concert going is fantastic, but what else can we do?",
       "startSec": 20.58,
-      "endSec": 24.38
+      "endSec": 24.38,
+      "zh": "听音乐会是很棒，可我们还能做点什么？"
     },
     {
       "id": "intermediate-004-009",
       "text": "Biking along the banks of the river Danube could be fun.",
       "startSec": 24.76,
-      "endSec": 28.14
+      "endSec": 28.14,
+      "zh": "沿着多瑙河岸骑自行车应该挺有意思。"
     },
     {
       "id": "intermediate-004-010",
       "text": "It sounds like a great idea.",
       "startSec": 28.58,
-      "endSec": 30.24
+      "endSec": 30.24,
+      "zh": "听起来是个好主意。"
     },
     {
       "id": "intermediate-004-011",
       "text": "Let's do it then.",
       "startSec": 30.36,
-      "endSec": 31.405
+      "endSec": 31.405,
+      "zh": "那就去吧。"
     },
     {
       "id": "intermediate-004-012",
       "text": "You're right, as they say, he who hesitates is lost.",
       "startSec": 31.405,
-      "endSec": 35.77
+      "endSec": 35.77,
+      "zh": "你说得对，正如俗话说的：迟疑者将丧失良机。"
     }
   ],
   "quality": {
@@ -85,5 +97,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "6e1bcf3c489db5c9157b5192087c93ec642013f45e125f689f644c3da739c466",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四课。\n迟疑者将丧失良机。\n迈克和女朋友黛西在维也纳。\n黛西，你玩得开心吗？\n你开玩笑吧？\n我玩得开心极了。\n我很喜欢那些音乐会。\n听音乐会是很棒，可我们还能做点什么？\n沿着多瑙河岸骑自行车应该挺有意思。\n听起来是个好主意。\n那就去吧。\n你说得对，正如俗话说的：迟疑者将丧失良机。",
+  "titleZh": "迟疑者将丧失良机"
 }

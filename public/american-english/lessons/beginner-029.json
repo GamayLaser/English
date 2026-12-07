@@ -11,67 +11,78 @@
       "id": "beginner-029-001",
       "text": "Lesson 29.",
       "startSec": 1.26,
-      "endSec": 2.6
+      "endSec": 2.6,
+      "zh": "第二十九课。"
     },
     {
       "id": "beginner-029-002",
       "text": "Poor Dick.",
       "startSec": 2.96,
-      "endSec": 4.1
+      "endSec": 4.1,
+      "zh": "可怜的迪克。"
     },
     {
       "id": "beginner-029-003",
       "text": "There are holes in Dick's shoes.",
       "startSec": 4.86,
-      "endSec": 6.96
+      "endSec": 6.96,
+      "zh": "迪克的鞋破了洞。"
     },
     {
       "id": "beginner-029-004",
       "text": "He needs new shoes.",
       "startSec": 7.4,
-      "endSec": 8.94
+      "endSec": 8.94,
+      "zh": "他需要一双新鞋。"
     },
     {
       "id": "beginner-029-005",
       "text": "Dick doesn't want cheap shoes.",
       "startSec": 9.52,
-      "endSec": 11.66
+      "endSec": 11.66,
+      "zh": "迪克不想买便宜的鞋。"
     },
     {
       "id": "beginner-029-006",
       "text": "He wants expensive shoes.",
       "startSec": 12.16,
-      "endSec": 14.08
+      "endSec": 14.08,
+      "zh": "他想要贵的。"
     },
     {
       "id": "beginner-029-007",
       "text": "But he doesn't have any money.",
       "startSec": 14.64,
-      "endSec": 17.24
+      "endSec": 17.24,
+      "zh": "可他没钱。"
     },
     {
       "id": "beginner-029-008",
       "text": "He needs a job.",
       "startSec": 17.78,
-      "endSec": 19.02
+      "endSec": 19.02,
+      "zh": "他需要一份工作。"
     },
     {
       "id": "beginner-029-009",
       "text": "He is looking for one, but he isn't having any luck.",
       "startSec": 19.6,
-      "endSec": 23.32
+      "endSec": 23.32,
+      "zh": "他一直在找，可就是没有运气。"
     },
     {
       "id": "beginner-029-010",
       "text": "No one wants to give him a job because his shoes have holes in them.",
       "startSec": 24.16,
-      "endSec": 28.7
+      "endSec": 28.7,
+      "zh": "没人愿意雇他，因为他的鞋上有洞。"
     },
     {
       "id": "beginner-029-011",
       "text": "Poor Dick.",
       "startSec": 29.28,
-      "endSec": 30.4
+      "endSec": 30.4,
+      "zh": "可怜的迪克。"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "d5394e831d39649ff74f44fc579072c0dd373cac90a08384d3825753a4ae39bd",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十九课。\n可怜的迪克。\n迪克的鞋破了洞。\n他需要一双新鞋。\n迪克不想买便宜的鞋。\n他想要贵的。\n可他没钱。\n他需要一份工作。\n他一直在找，可就是没有运气。\n没人愿意雇他，因为他的鞋上有洞。\n可怜的迪克。",
+  "titleZh": "可怜的迪克"
 }

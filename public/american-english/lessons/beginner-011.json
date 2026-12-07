@@ -11,55 +11,64 @@
       "id": "beginner-011-001",
       "text": "Lesson 11, My Foreign Classmates There are several foreign students in my class.",
       "startSec": 1.22,
-      "endSec": 7.56
+      "endSec": 7.56,
+      "zh": "第十一课，我的外籍同学 我们班上有几个外国同学。"
     },
     {
       "id": "beginner-011-002",
       "text": "John is American.",
       "startSec": 8.04,
-      "endSec": 9.36
+      "endSec": 9.36,
+      "zh": "约翰是美国人。"
     },
     {
       "id": "beginner-011-003",
       "text": "He's from the United States.",
       "startSec": 9.64,
-      "endSec": 11.1
+      "endSec": 11.1,
+      "zh": "他来自美国。"
     },
     {
       "id": "beginner-011-004",
       "text": "Laura is Spanish.",
       "startSec": 11.82,
-      "endSec": 12.96
+      "endSec": 12.96,
+      "zh": "劳拉是西班牙人。"
     },
     {
       "id": "beginner-011-005",
       "text": "She's from Spain.",
       "startSec": 13.3,
-      "endSec": 14.26
+      "endSec": 14.26,
+      "zh": "她来自西班牙。"
     },
     {
       "id": "beginner-011-006",
       "text": "Chun and Huang are Chinese, but they are not from China.",
       "startSec": 15.14,
-      "endSec": 18.7
+      "endSec": 18.7,
+      "zh": "小春和小黄是华人，但不是来自中国。"
     },
     {
       "id": "beginner-011-007",
       "text": "They're from Malaysia.",
       "startSec": 18.92,
-      "endSec": 20.06
+      "endSec": 20.06,
+      "zh": "他们来自马来西亚。"
     },
     {
       "id": "beginner-011-008",
       "text": "They're overseas Chinese.",
       "startSec": 20.46,
-      "endSec": 22.06
+      "endSec": 22.06,
+      "zh": "他们是海外华侨。"
     },
     {
       "id": "beginner-011-009",
       "text": "We're from different countries, but we all get along well.",
       "startSec": 22.66,
-      "endSec": 26.2
+      "endSec": 26.2,
+      "zh": "我们来自不同国家，但相处得很好。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "ca42f51000201a9c112ccab3223ace273e5ecf09066f873f9252490529cd14cc",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十一课，我的外籍同学 我们班上有几个外国同学。\n约翰是美国人。\n他来自美国。\n劳拉是西班牙人。\n她来自西班牙。\n小春和小黄是华人，但不是来自中国。\n他们来自马来西亚。\n他们是海外华侨。\n我们来自不同国家，但相处得很好。",
+  "titleZh": "我的外籍同学"
 }

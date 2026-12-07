@@ -11,121 +11,141 @@
       "id": "intermediate-062-001",
       "text": "LESSON 62.",
       "startSec": 3.62,
-      "endSec": 4.92
+      "endSec": 4.92,
+      "zh": "第六十二课。"
     },
     {
       "id": "intermediate-062-002",
       "text": "KEEP THE CHANGE.",
       "startSec": 5.42,
-      "endSec": 6.58
+      "endSec": 6.58,
+      "zh": "不用找了。"
     },
     {
       "id": "intermediate-062-003",
       "text": "Jimmy is at the Boston airport.",
       "startSec": 7.64,
-      "endSec": 10.04
+      "endSec": 10.04,
+      "zh": "吉米在波士顿机场。"
     },
     {
       "id": "intermediate-062-004",
       "text": "He hails a taxi.",
       "startSec": 10.42,
-      "endSec": 11.74
+      "endSec": 11.74,
+      "zh": "他拦了一辆出租车。"
     },
     {
       "id": "intermediate-062-005",
       "text": "Where to, buddy?",
       "startSec": 13.16,
-      "endSec": 14.16
+      "endSec": 14.16,
+      "zh": "老兄，去哪儿？"
     },
     {
       "id": "intermediate-062-006",
       "text": "The Sheraton Hotel, please.",
       "startSec": 15.14,
-      "endSec": 16.74
+      "endSec": 16.74,
+      "zh": "去喜来登酒店。"
     },
     {
       "id": "intermediate-062-007",
       "text": "Okay.",
       "startSec": 17.86,
-      "endSec": 18.44
+      "endSec": 18.44,
+      "zh": "好。"
     },
     {
       "id": "intermediate-062-008",
       "text": "Is this your first time in Boston?",
       "startSec": 18.82,
-      "endSec": 20.62
+      "endSec": 20.62,
+      "zh": "这是你第一次来波士顿吗？"
     },
     {
       "id": "intermediate-062-009",
       "text": "Yes.",
       "startSec": 21.78,
-      "endSec": 22.28
+      "endSec": 22.28,
+      "zh": "是的。"
     },
     {
       "id": "intermediate-062-010",
       "text": "What's a good place for sightseeing?",
       "startSec": 22.72,
-      "endSec": 24.48
+      "endSec": 24.48,
+      "zh": "有什么观光的好地方？"
     },
     {
       "id": "intermediate-062-011",
       "text": "If you have a lot of time on your hands, you can walk the Freedom Trail.",
       "startSec": 25.38,
-      "endSec": 29.16
+      "endSec": 29.16,
+      "zh": "如果你时间充裕，可以走一走自由之路。"
     },
     {
       "id": "intermediate-062-012",
       "text": "I'm kind of strapped for time.",
       "startSec": 30.16,
-      "endSec": 32.06
+      "endSec": 32.06,
+      "zh": "我时间有点紧。"
     },
     {
       "id": "intermediate-062-013",
       "text": "In that case, whatever else you do, you must check out the observatory on the 63rd floor of the John Hancock Building.",
       "startSec": 32.84,
-      "endSec": 39.8
+      "endSec": 39.8,
+      "zh": "这样的话，不管你还想做什么，一定要去看看约翰·汉考克大厦六十三层的观景台。"
     },
     {
       "id": "intermediate-062-014",
       "text": "Isn't the building all glass?",
       "startSec": 40.96,
-      "endSec": 43.04
+      "endSec": 43.04,
+      "zh": "那栋楼不全是玻璃的吗？"
     },
     {
       "id": "intermediate-062-015",
       "text": "That's right.",
       "startSec": 43.52,
-      "endSec": 44.28
+      "endSec": 44.28,
+      "zh": "没错。"
     },
     {
       "id": "intermediate-062-016",
       "text": "You can't miss it.",
       "startSec": 44.46,
-      "endSec": 45.48
+      "endSec": 45.48,
+      "zh": "你不会错过的。"
     },
     {
       "id": "intermediate-062-017",
       "text": "Here's your hotel.",
       "startSec": 45.94,
-      "endSec": 46.96
+      "endSec": 46.96,
+      "zh": "酒店到了。"
     },
     {
       "id": "intermediate-062-018",
       "text": "That'll be $17.50, please.",
       "startSec": 47.3,
-      "endSec": 49.46
+      "endSec": 49.46,
+      "zh": "一共十七块五。"
     },
     {
       "id": "intermediate-062-019",
       "text": "Here's $20.",
       "startSec": 50.64,
-      "endSec": 51.82
+      "endSec": 51.82,
+      "zh": "这是二十。"
     },
     {
       "id": "intermediate-062-020",
       "text": "Keep the change.",
       "startSec": 51.98,
-      "endSec": 52.9
+      "endSec": 52.9,
+      "zh": "不用找了。"
     }
   ],
   "quality": {
@@ -133,5 +153,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "25e6fa10bbf0c4051c2c6270002eb1c7defb336874145a447ea48b3065c6d3f6",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十二课。\n不用找了。\n吉米在波士顿机场。\n他拦了一辆出租车。\n老兄，去哪儿？\n去喜来登酒店。\n好。\n这是你第一次来波士顿吗？\n是的。\n有什么观光的好地方？\n如果你时间充裕，可以走一走自由之路。\n我时间有点紧。\n这样的话，不管你还想做什么，一定要去看看约翰·汉考克大厦六十三层的观景台。\n那栋楼不全是玻璃的吗？\n没错。\n你不会错过的。\n酒店到了。\n一共十七块五。\n这是二十。\n不用找了。",
+  "titleZh": "不用找了"
 }

@@ -11,31 +11,36 @@
       "id": "beginner-109-001",
       "text": "Lesson 109 Discovering Africa David Livingstone was a doctor and explorer from Scotland.",
       "startSec": 1.36,
-      "endSec": 9.58
+      "endSec": 9.58,
+      "zh": "第一百零九课 探索非洲 大卫·利文斯通是来自苏格兰的医生和探险家。"
     },
     {
       "id": "beginner-109-002",
       "text": "He is famous for traveling 29,000 miles in Africa during the 19th century.",
       "startSec": 10.06,
-      "endSec": 16.24
+      "endSec": 16.24,
+      "zh": "他因十九世纪在非洲旅行两万九千英里而闻名。"
     },
     {
       "id": "beginner-109-003",
       "text": "He discovered many rivers, lakes and mountains, including the Victoria Falls,",
       "startSec": 16.88,
-      "endSec": 22.56
+      "endSec": 22.56,
+      "zh": "他发现了许多河流、湖泊和山脉，包括维多利亚瀑布，"
     },
     {
       "id": "beginner-109-004",
       "text": "the biggest waterfall in the world.",
       "startSec": 23.0,
-      "endSec": 25.4
+      "endSec": 25.4,
+      "zh": "那是世界上最大的瀑布。"
     },
     {
       "id": "beginner-109-005",
       "text": "Most of all, he is highly respected because he helped to abolish slave trade in Africa.",
       "startSec": 26.14,
-      "endSec": 32.72
+      "endSec": 32.72,
+      "zh": "最重要的是，他备受敬重，因为他推动了非洲奴隶贸易的废除。"
     }
   ],
   "quality": {
@@ -43,5 +48,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "66e7892005bd7c1cb9167d5317754cbcf8d8a86dfb626984fa50be4b21c11c9c",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零九课 探索非洲 大卫·利文斯通是来自苏格兰的医生和探险家。\n他因十九世纪在非洲旅行两万九千英里而闻名。\n他发现了许多河流、湖泊和山脉，包括维多利亚瀑布，\n那是世界上最大的瀑布。\n最重要的是，他备受敬重，因为他推动了非洲奴隶贸易的废除。",
+  "titleZh": "探索非洲"
 }

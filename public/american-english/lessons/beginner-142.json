@@ -11,43 +11,50 @@
       "id": "beginner-142-001",
       "text": "Lesson 142.",
       "startSec": 2.26,
-      "endSec": 4.3
+      "endSec": 4.3,
+      "zh": "第一百四十二课。"
     },
     {
       "id": "beginner-142-002",
       "text": "No smoking.",
       "startSec": 4.66,
-      "endSec": 5.8
+      "endSec": 5.8,
+      "zh": "禁止吸烟。"
     },
     {
       "id": "beginner-142-003",
       "text": "Can I have an ashtray, please?",
       "startSec": 6.52,
-      "endSec": 8.4
+      "endSec": 8.4,
+      "zh": "请给我一个烟灰缸好吗？"
     },
     {
       "id": "beginner-142-004",
       "text": "I'm sorry, sir.",
       "startSec": 8.66,
-      "endSec": 9.61
+      "endSec": 9.61,
+      "zh": "抱歉，先生。"
     },
     {
       "id": "beginner-142-005",
       "text": "This is a non-smoking section.",
       "startSec": 9.61,
-      "endSec": 11.68
+      "endSec": 11.68,
+      "zh": "这里是禁烟区。"
     },
     {
       "id": "beginner-142-006",
       "text": "Where's the smoking section?",
       "startSec": 12.06,
-      "endSec": 13.58
+      "endSec": 13.58,
+      "zh": "吸烟区在哪儿？"
     },
     {
       "id": "beginner-142-007",
       "text": "Over there.",
       "startSec": 13.98,
-      "endSec": 14.84
+      "endSec": 14.84,
+      "zh": "在那边。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "24215beb5698680120b81577577f3a8fdb64f59523619c1bf1f723347647d35e",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百四十二课。\n禁止吸烟。\n请给我一个烟灰缸好吗？\n抱歉，先生。\n这里是禁烟区。\n吸烟区在哪儿？\n在那边。",
+  "titleZh": "禁止吸烟"
 }

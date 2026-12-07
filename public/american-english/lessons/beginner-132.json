@@ -11,37 +11,43 @@
       "id": "beginner-132-001",
       "text": "Lesson 132.",
       "startSec": 1.7,
-      "endSec": 3.86
+      "endSec": 3.86,
+      "zh": "第一百三十二课。"
     },
     {
       "id": "beginner-132-002",
       "text": "A good citizen.",
       "startSec": 4.54,
-      "endSec": 5.78
+      "endSec": 5.78,
+      "zh": "好公民。"
     },
     {
       "id": "beginner-132-003",
       "text": "How can I be a good citizen?",
       "startSec": 7.64,
-      "endSec": 10.0
+      "endSec": 10.0,
+      "zh": "我怎样才能做个好公民？"
     },
     {
       "id": "beginner-132-004",
       "text": "Well, always ask yourself what you can do for your country and not what your country can do for you.",
       "startSec": 10.36,
-      "endSec": 17.36
+      "endSec": 17.36,
+      "zh": "这么说吧，常问自己能为国家做什么，而不是国家能为你做什么。"
     },
     {
       "id": "beginner-132-005",
       "text": "Wow!",
       "startSec": 17.7,
-      "endSec": 18.34
+      "endSec": 18.34,
+      "zh": "哇！"
     },
     {
       "id": "beginner-132-006",
       "text": "That was very well said.",
       "startSec": 18.78,
-      "endSec": 20.46
+      "endSec": 20.46,
+      "zh": "这话说得太好了。"
     }
   ],
   "quality": {
@@ -49,5 +55,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "694a4f2340868e8fbd39cd49869f0fe3537437679f840a142a3d7f80a11aae42",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十二课。\n好公民。\n我怎样才能做个好公民？\n这么说吧，常问自己能为国家做什么，而不是国家能为你做什么。\n哇！\n这话说得太好了。",
+  "titleZh": "好公民"
 }

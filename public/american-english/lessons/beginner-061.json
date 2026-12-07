@@ -11,55 +11,64 @@
       "id": "beginner-061-001",
       "text": "Lesson 61,",
       "startSec": 1.0,
-      "endSec": 2.44
+      "endSec": 2.44,
+      "zh": "第六十一课，"
     },
     {
       "id": "beginner-061-002",
       "text": "The Hare and the Turtle The hare can run very fast, but the turtle can only walk slowly.",
       "startSec": 2.72,
-      "endSec": 10.58
+      "endSec": 10.58,
+      "zh": "兔子与乌龟 兔子跑得很快，乌龟却只能慢慢爬。"
     },
     {
       "id": "beginner-061-003",
       "text": "One day, the hare proudly challenged the turtle to a race.",
       "startSec": 11.2,
-      "endSec": 15.26
+      "endSec": 15.26,
+      "zh": "有一天，兔子得意地向乌龟挑战赛跑。"
     },
     {
       "id": "beginner-061-004",
       "text": "The hare started quickly, but stopped to take a nap every now and then.",
       "startSec": 15.84,
-      "endSec": 21.04
+      "endSec": 21.04,
+      "zh": "兔子一开始跑得飞快，却时不时停下来打盹。"
     },
     {
       "id": "beginner-061-005",
       "text": "The turtle walked slowly but surely.",
       "startSec": 21.62,
-      "endSec": 24.22
+      "endSec": 24.22,
+      "zh": "乌龟走得慢，但一步一个脚印。"
     },
     {
       "id": "beginner-061-006",
       "text": "While the hare was sleeping, the turtle passed him.",
       "startSec": 24.72,
-      "endSec": 27.8
+      "endSec": 27.8,
+      "zh": "兔子睡觉的时候，乌龟超过了它。"
     },
     {
       "id": "beginner-061-007",
       "text": "Finally, the turtle won the race.",
       "startSec": 28.7,
-      "endSec": 31.1
+      "endSec": 31.1,
+      "zh": "最后，乌龟赢了比赛。"
     },
     {
       "id": "beginner-061-008",
       "text": "In the end, he was rewarded for his perseverance.",
       "startSec": 31.68,
-      "endSec": 35.3
+      "endSec": 35.3,
+      "zh": "它凭坚持得到了回报。"
     },
     {
       "id": "beginner-061-009",
       "text": "We can all learn a lesson from the turtle.",
       "startSec": 35.76,
-      "endSec": 38.28
+      "endSec": 38.28,
+      "zh": "我们都能从乌龟身上学到一课。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "3f54a547d225d331711faeca605eaf28f4140d961874e93f791d05073c592acb",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十一课，\n兔子与乌龟 兔子跑得很快，乌龟却只能慢慢爬。\n有一天，兔子得意地向乌龟挑战赛跑。\n兔子一开始跑得飞快，却时不时停下来打盹。\n乌龟走得慢，但一步一个脚印。\n兔子睡觉的时候，乌龟超过了它。\n最后，乌龟赢了比赛。\n它凭坚持得到了回报。\n我们都能从乌龟身上学到一课。",
+  "titleZh": "兔子与乌龟"
 }

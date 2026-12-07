@@ -11,55 +11,64 @@
       "id": "beginner-015-001",
       "text": "Lesson 15.",
       "startSec": 0.75,
-      "endSec": 2.31
+      "endSec": 2.31,
+      "zh": "第十五课。"
     },
     {
       "id": "beginner-015-002",
       "text": "Mrs. Lee's Kitchen.",
       "startSec": 2.82,
-      "endSec": 4.3
+      "endSec": 4.3,
+      "zh": "李太太的厨房。"
     },
     {
       "id": "beginner-015-003",
       "text": "There are mice in Mrs. Lee's kitchen.",
       "startSec": 4.88,
-      "endSec": 7.2
+      "endSec": 7.2,
+      "zh": "李太太的厨房里有老鼠。"
     },
     {
       "id": "beginner-015-004",
       "text": "There's a mouse on the kitchen table.",
       "startSec": 7.74,
-      "endSec": 10.06
+      "endSec": 10.06,
+      "zh": "餐桌上有一只老鼠。"
     },
     {
       "id": "beginner-015-005",
       "text": "There's a mouse behind the stove.",
       "startSec": 10.6,
-      "endSec": 12.82
+      "endSec": 12.82,
+      "zh": "炉子后面有一只老鼠。"
     },
     {
       "id": "beginner-015-006",
       "text": "There are mice next to the refrigerator, under the sink and inside the cupboard.",
       "startSec": 13.52,
-      "endSec": 19.46
+      "endSec": 19.46,
+      "zh": "冰箱旁边、水槽下面和橱柜里都有老鼠。"
     },
     {
       "id": "beginner-015-007",
       "text": "Why isn't Mrs. Lee's cat catching the mice?",
       "startSec": 20.48,
-      "endSec": 23.74
+      "endSec": 23.74,
+      "zh": "李太太的猫为什么不去抓老鼠？"
     },
     {
       "id": "beginner-015-008",
       "text": "Because it's in a tree.",
       "startSec": 24.38,
-      "endSec": 26.46
+      "endSec": 26.46,
+      "zh": "因为它在树上。"
     },
     {
       "id": "beginner-015-009",
       "text": "It's staring at Rover with fear and shaking like a leaf.",
       "startSec": 27.16,
-      "endSec": 31.6
+      "endSec": 31.6,
+      "zh": "它正惊恐地盯着罗弗，抖得像片叶子。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "bd13a3741aa097fb9e85d48ac8f0452f0bcc28ff59558495e6edcddcd8c1ad57",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十五课。\n李太太的厨房。\n李太太的厨房里有老鼠。\n餐桌上有一只老鼠。\n炉子后面有一只老鼠。\n冰箱旁边、水槽下面和橱柜里都有老鼠。\n李太太的猫为什么不去抓老鼠？\n因为它在树上。\n它正惊恐地盯着罗弗，抖得像片叶子。",
+  "titleZh": "李太太的厨房"
 }

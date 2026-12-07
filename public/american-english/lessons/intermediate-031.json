@@ -11,61 +11,71 @@
       "id": "intermediate-031-001",
       "text": "Lesson 31 Good Feng Shui in New York Feng shui, or geomancy in English, is becoming more and more popular in America.",
       "startSec": 3.4,
-      "endSec": 13.86
+      "endSec": 13.86,
+      "zh": "第三十一课 纽约好风水 风水，英文叫 geomancy，在美国越来越流行。"
     },
     {
       "id": "intermediate-031-002",
       "text": "The Chinese consider feng shui old news, but to Americans it's something brand new.",
       "startSec": 14.56,
-      "endSec": 20.28
+      "endSec": 20.28,
+      "zh": "中国人觉得风水是老一套，对美国人来说却新鲜得很。"
     },
     {
       "id": "intermediate-031-003",
       "text": "Store and homeowners are consulting feng shui masters for advice.",
       "startSec": 20.96,
-      "endSec": 24.86
+      "endSec": 24.86,
+      "zh": "店主和房主纷纷向风水师请教。"
     },
     {
       "id": "intermediate-031-004",
       "text": "How did this ancient Chinese tradition make its way across the seas?",
       "startSec": 25.9,
-      "endSec": 29.74
+      "endSec": 29.74,
+      "zh": "这一古老的中国传统是怎么漂洋过海的呢？"
     },
     {
       "id": "intermediate-031-005",
       "text": "The answer is quite simple.",
       "startSec": 30.3,
-      "endSec": 31.79
+      "endSec": 31.79,
+      "zh": "答案很简单。"
     },
     {
       "id": "intermediate-031-006",
       "text": "Chinese businessmen have been building high-rises in America.",
       "startSec": 31.79,
-      "endSec": 35.62
+      "endSec": 35.62,
+      "zh": "中国商人一直在美国盖高楼。"
     },
     {
       "id": "intermediate-031-007",
       "text": "They deem it necessary to rely on feng shui experts, just as they would at home.",
       "startSec": 36.3,
-      "endSec": 41.02
+      "endSec": 41.02,
+      "zh": "他们认为有必要像在国内一样依靠风水师。"
     },
     {
       "id": "intermediate-031-008",
       "text": "More and more wealthy Americans are beginning to believe in geomancy.",
       "startSec": 41.58,
-      "endSec": 45.38
+      "endSec": 45.38,
+      "zh": "越来越多富有的美国人开始相信风水。"
     },
     {
       "id": "intermediate-031-009",
       "text": "They say that geomancers in New York make 250 US dollars an hour.",
       "startSec": 45.94,
-      "endSec": 50.78
+      "endSec": 50.78,
+      "zh": "据说纽约的风水师一小时能挣二百五十美元。"
     },
     {
       "id": "intermediate-031-010",
       "text": "In view of this, we can foresee a bright future for geomancy in America.",
       "startSec": 51.36,
-      "endSec": 56.28
+      "endSec": 56.28,
+      "zh": "由此看来，风水在美国的前景一片光明。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "7652f48d5eafcabd9824d636e778886a2fcb9231770bb2dac39aa5cb79186b3b",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十一课 纽约好风水 风水，英文叫 geomancy，在美国越来越流行。\n中国人觉得风水是老一套，对美国人来说却新鲜得很。\n店主和房主纷纷向风水师请教。\n这一古老的中国传统是怎么漂洋过海的呢？\n答案很简单。\n中国商人一直在美国盖高楼。\n他们认为有必要像在国内一样依靠风水师。\n越来越多富有的美国人开始相信风水。\n据说纽约的风水师一小时能挣二百五十美元。\n由此看来，风水在美国的前景一片光明。",
+  "titleZh": "纽约好风水"
 }

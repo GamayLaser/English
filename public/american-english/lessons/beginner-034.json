@@ -11,55 +11,64 @@
       "id": "beginner-034-001",
       "text": "Lesson 34 Let's go to a disco.",
       "startSec": 1.4,
-      "endSec": 5.14
+      "endSec": 5.14,
+      "zh": "第三十四课 咱们去迪斯科舞厅吧。"
     },
     {
       "id": "beginner-034-002",
       "text": "Hi, Paula.",
       "startSec": 6.14,
-      "endSec": 7.26
+      "endSec": 7.26,
+      "zh": "嗨，宝拉。"
     },
     {
       "id": "beginner-034-003",
       "text": "What are you doing?",
       "startSec": 7.64,
-      "endSec": 8.94
+      "endSec": 8.94,
+      "zh": "你在做什么？"
     },
     {
       "id": "beginner-034-004",
       "text": "Nothing special.",
       "startSec": 9.44,
-      "endSec": 10.48
+      "endSec": 10.48,
+      "zh": "没什么特别的事。"
     },
     {
       "id": "beginner-034-005",
       "text": "Let's do something together.",
       "startSec": 10.98,
-      "endSec": 12.64
+      "endSec": 12.64,
+      "zh": "咱们一起做点什么吧。"
     },
     {
       "id": "beginner-034-006",
       "text": "Do you have anything in mind?",
       "startSec": 13.08,
-      "endSec": 14.68
+      "endSec": 14.68,
+      "zh": "你有什么想法吗？"
     },
     {
       "id": "beginner-034-007",
       "text": "Let's go to a disco.",
       "startSec": 15.24,
-      "endSec": 16.66
+      "endSec": 16.66,
+      "zh": "咱们去迪斯科舞厅吧。"
     },
     {
       "id": "beginner-034-008",
       "text": "Great!",
       "startSec": 16.98,
-      "endSec": 17.6
+      "endSec": 17.6,
+      "zh": "太好了！"
     },
     {
       "id": "beginner-034-009",
       "text": "Can your handsome brother come too?",
       "startSec": 17.86,
-      "endSec": 20.04
+      "endSec": 20.04,
+      "zh": "你那个帅气的哥哥也能一起来吗？"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "768c710117d472cbe47be0ab2d50dbea761206598525c74031762928f52f6e95",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十四课 咱们去迪斯科舞厅吧。\n嗨，宝拉。\n你在做什么？\n没什么特别的事。\n咱们一起做点什么吧。\n你有什么想法吗？\n咱们去迪斯科舞厅吧。\n太好了！\n你那个帅气的哥哥也能一起来吗？",
+  "titleZh": "咱们到迪斯科舞厅去"
 }

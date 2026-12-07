@@ -11,109 +11,127 @@
       "id": "intermediate-026-001",
       "text": "Lesson 26.",
       "startSec": 3.46,
-      "endSec": 4.78
+      "endSec": 4.78,
+      "zh": "第二十六课。"
     },
     {
       "id": "intermediate-026-002",
       "text": "The Missing Tip.",
       "startSec": 5.2,
-      "endSec": 6.38
+      "endSec": 6.38,
+      "zh": "失踪的小费。"
     },
     {
       "id": "intermediate-026-003",
       "text": "Chen is in America.",
       "startSec": 7.52,
-      "endSec": 8.96
+      "endSec": 8.96,
+      "zh": "小陈在美国。"
     },
     {
       "id": "intermediate-026-004",
       "text": "His American friend, Daisy,",
       "startSec": 9.32,
-      "endSec": 11.3
+      "endSec": 11.3,
+      "zh": "他的美国朋友黛西"
     },
     {
       "id": "intermediate-026-005",
       "text": "suggested having lunch with him at a restaurant.",
       "startSec": 11.6,
-      "endSec": 14.52
+      "endSec": 14.52,
+      "zh": "约他一起去餐厅吃午饭。"
     },
     {
       "id": "intermediate-026-006",
       "text": "Why is that waiter so angry?",
       "startSec": 15.52,
-      "endSec": 17.44
+      "endSec": 17.44,
+      "zh": "那个服务员为什么那么生气？"
     },
     {
       "id": "intermediate-026-007",
       "text": "Those people who just left didn't seem to give him any tip, which made him angry.",
       "startSec": 17.64,
-      "endSec": 23.2
+      "endSec": 23.2,
+      "zh": "刚走的那几个人好像没给他小费，把他气坏了。"
     },
     {
       "id": "intermediate-026-008",
       "text": "Is that absolutely necessary here?",
       "startSec": 23.8,
-      "endSec": 26.16
+      "endSec": 26.16,
+      "zh": "这里非得给小费吗？"
     },
     {
       "id": "intermediate-026-009",
       "text": "Kind of.",
       "startSec": 26.4,
-      "endSec": 27.36
+      "endSec": 27.36,
+      "zh": "差不多吧。"
     },
     {
       "id": "intermediate-026-010",
       "text": "It's the custom.",
       "startSec": 27.5,
-      "endSec": 28.52
+      "endSec": 28.52,
+      "zh": "这是习俗。"
     },
     {
       "id": "intermediate-026-011",
       "text": "You can't really avoid leaving at least a small tip.",
       "startSec": 28.84,
-      "endSec": 32.29
+      "endSec": 32.29,
+      "zh": "多少总得留一点，躲不掉的。"
     },
     {
       "id": "intermediate-026-012",
       "text": "But suppose the service is bad.",
       "startSec": 32.29,
-      "endSec": 35.24
+      "endSec": 35.24,
+      "zh": "可要是服务不好呢？"
     },
     {
       "id": "intermediate-026-013",
       "text": "In that case, of course, we don't leave one.",
       "startSec": 35.58,
-      "endSec": 38.3
+      "endSec": 38.3,
+      "zh": "那种情况当然不给。"
     },
     {
       "id": "intermediate-026-014",
       "text": "And does the waiter know that's why you didn't give him a tip?",
       "startSec": 39.0,
-      "endSec": 42.54
+      "endSec": 42.54,
+      "zh": "那服务员知道你是因此才不给的吗？"
     },
     {
       "id": "intermediate-026-015",
       "text": "Exactly.",
       "startSec": 42.78,
-      "endSec": 43.62
+      "endSec": 43.62,
+      "zh": "正是。"
     },
     {
       "id": "intermediate-026-016",
       "text": "It's just like telling him off.",
       "startSec": 43.62,
-      "endSec": 45.92
+      "endSec": 45.92,
+      "zh": "那就等于当面骂他。"
     },
     {
       "id": "intermediate-026-017",
       "text": "No wonder he's so angry.",
       "startSec": 46.36,
-      "endSec": 48.02
+      "endSec": 48.02,
+      "zh": "难怪他那么生气。"
     },
     {
       "id": "intermediate-026-018",
       "text": "Well, in fact, the people did leave him a tip, but that kid over there took it.",
       "startSec": 48.3,
-      "endSec": 53.84
+      "endSec": 53.84,
+      "zh": "其实，那几个人是留了小费的，只是被那边那个小子拿走了。"
     }
   ],
   "quality": {
@@ -121,5 +139,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "02d7612eb91813c60849ad3003dd755e37e627e0238ddd50d7c3a38d64a24707",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十六课。\n失踪的小费。\n小陈在美国。\n他的美国朋友黛西\n约他一起去餐厅吃午饭。\n那个服务员为什么那么生气？\n刚走的那几个人好像没给他小费，把他气坏了。\n这里非得给小费吗？\n差不多吧。\n这是习俗。\n多少总得留一点，躲不掉的。\n可要是服务不好呢？\n那种情况当然不给。\n那服务员知道你是因此才不给的吗？\n正是。\n那就等于当面骂他。\n难怪他那么生气。\n其实，那几个人是留了小费的，只是被那边那个小子拿走了。",
+  "titleZh": "失踪的小费"
 }

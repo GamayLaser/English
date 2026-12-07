@@ -11,55 +11,64 @@
       "id": "beginner-100-001",
       "text": "Lesson 100.",
       "startSec": 1.46,
-      "endSec": 2.9
+      "endSec": 2.9,
+      "zh": "第一百课。"
     },
     {
       "id": "beginner-100-002",
       "text": "Turn right.",
       "startSec": 3.2,
-      "endSec": 4.16
+      "endSec": 4.16,
+      "zh": "向右转。"
     },
     {
       "id": "beginner-100-003",
       "text": "Excuse me.",
       "startSec": 7.3,
-      "endSec": 8.2
+      "endSec": 8.2,
+      "zh": "打扰一下。"
     },
     {
       "id": "beginner-100-004",
       "text": "Could you tell me the way to the post office, please?",
       "startSec": 8.34,
-      "endSec": 11.1
+      "endSec": 11.1,
+      "zh": "请问去邮局怎么走？"
     },
     {
       "id": "beginner-100-005",
       "text": "Sure.",
       "startSec": 11.5,
-      "endSec": 12.1
+      "endSec": 12.1,
+      "zh": "没问题。"
     },
     {
       "id": "beginner-100-006",
       "text": "Just walk down the street until you get to the police station.",
       "startSec": 12.48,
-      "endSec": 16.2
+      "endSec": 16.2,
+      "zh": "沿这条街一直走到警察局。"
     },
     {
       "id": "beginner-100-007",
       "text": "Then turn right and keep going for about two blocks.",
       "startSec": 16.68,
-      "endSec": 20.34
+      "endSec": 20.34,
+      "zh": "然后向右转，再走大约两个街区。"
     },
     {
       "id": "beginner-100-008",
       "text": "The post office is just across from the bank.",
       "startSec": 20.74,
-      "endSec": 23.42
+      "endSec": 23.42,
+      "zh": "邮局就在银行对面。"
     },
     {
       "id": "beginner-100-009",
       "text": "Thanks a lot.",
       "startSec": 24.84,
-      "endSec": 25.82
+      "endSec": 25.82,
+      "zh": "多谢。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "7c8185c4646fbc4f09f3d41d613254905d8a52ef065601194fe1fa6995edae2d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百课。\n向右转。\n打扰一下。\n请问去邮局怎么走？\n没问题。\n沿这条街一直走到警察局。\n然后向右转，再走大约两个街区。\n邮局就在银行对面。\n多谢。",
+  "titleZh": "向右转"
 }

@@ -11,67 +11,78 @@
       "id": "intermediate-141-001",
       "text": "Lesson 141.",
       "startSec": 3.64,
-      "endSec": 5.14
+      "endSec": 5.14,
+      "zh": "第一百四十一课。"
     },
     {
       "id": "intermediate-141-002",
       "text": "Men or Monkeys No matter what anybody says, there's no telling how man came into existence.",
       "startSec": 5.34,
-      "endSec": 12.72
+      "endSec": 12.72,
+      "zh": "人或猴子 不管别人怎么说，人类究竟是怎么来的，谁也说不清。"
     },
     {
       "id": "intermediate-141-003",
       "text": "But some people insist that through evolution, human beings came from apes.",
       "startSec": 13.18,
-      "endSec": 18.12
+      "endSec": 18.12,
+      "zh": "但有些人坚持认为，人类是通过进化从猿类来的。"
     },
     {
       "id": "intermediate-141-004",
       "text": "A recent incident seems to support such a suggestion.",
       "startSec": 18.76,
-      "endSec": 22.18
+      "endSec": 22.18,
+      "zh": "最近的一件事似乎支持这种说法。"
     },
     {
       "id": "intermediate-141-005",
       "text": "A three-year-old boy fell from a height of 18 feet into an area where gorillas were kept in a zoo.",
       "startSec": 23.42,
-      "endSec": 29.78
+      "endSec": 29.78,
+      "zh": "一个三岁男孩从十八英尺高处掉进动物园关大猩猩的区域。"
     },
     {
       "id": "intermediate-141-006",
       "text": "On seeing this, a 150-pound gorilla came to his rescue.",
       "startSec": 30.62,
-      "endSec": 35.02
+      "endSec": 35.02,
+      "zh": "看到这一幕，一只一百五十磅重的大猩猩赶去救他。"
     },
     {
       "id": "intermediate-141-007",
       "text": "To everyone's astonishment, it picked up the boy, cradled him in its arms, and brought him to the zookeepers.",
       "startSec": 35.6,
-      "endSec": 42.4
+      "endSec": 42.4,
+      "zh": "令所有人惊讶的是，它把孩子抱起来，搂在怀里，送到饲养员那儿。"
     },
     {
       "id": "intermediate-141-008",
       "text": "While zoo-goers screamed in horror, the gorilla showed maternal behavior and even protected the child from other gorillas.",
       "startSec": 43.7,
-      "endSec": 51.42
+      "endSec": 51.42,
+      "zh": "游客们吓得尖叫，大猩猩却表现出母性，甚至保护孩子不让其他大猩猩靠近。"
     },
     {
       "id": "intermediate-141-009",
       "text": "The boy survived, and the gorilla was given an award.",
       "startSec": 52.06,
-      "endSec": 55.4
+      "endSec": 55.4,
+      "zh": "男孩活了下来，那只大猩猩还获了奖。"
     },
     {
       "id": "intermediate-141-010",
       "text": "This incident had many people asking, could it be that humans do have a special bond with apes?",
       "startSec": 55.86,
-      "endSec": 62.06
+      "endSec": 62.06,
+      "zh": "这件事让许多人问：人类跟猿类之间是不是真有特殊的纽带？"
     },
     {
       "id": "intermediate-141-011",
       "text": "Whatever the answer may be, there's no denying the resemblance between men and monkeys.",
       "startSec": 62.6,
-      "endSec": 68.22
+      "endSec": 68.22,
+      "zh": "不管答案是什么，人与猴子相像这一点是无法否认的。"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "227f8ed4fe1ebfb6df0482c183d6d5c7d340f7865e82d510357523a702eb824e",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百四十一课。\n人或猴子 不管别人怎么说，人类究竟是怎么来的，谁也说不清。\n但有些人坚持认为，人类是通过进化从猿类来的。\n最近的一件事似乎支持这种说法。\n一个三岁男孩从十八英尺高处掉进动物园关大猩猩的区域。\n看到这一幕，一只一百五十磅重的大猩猩赶去救他。\n令所有人惊讶的是，它把孩子抱起来，搂在怀里，送到饲养员那儿。\n游客们吓得尖叫，大猩猩却表现出母性，甚至保护孩子不让其他大猩猩靠近。\n男孩活了下来，那只大猩猩还获了奖。\n这件事让许多人问：人类跟猿类之间是不是真有特殊的纽带？\n不管答案是什么，人与猴子相像这一点是无法否认的。",
+  "titleZh": "人或猴子"
 }

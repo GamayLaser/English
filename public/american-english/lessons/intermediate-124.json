@@ -11,85 +11,99 @@
       "id": "intermediate-124-001",
       "text": "Lesson 124.",
       "startSec": 3.94,
-      "endSec": 6.0
+      "endSec": 6.0,
+      "zh": "第一百二十四课。"
     },
     {
       "id": "intermediate-124-002",
       "text": "Don't be a Lazybones.",
       "startSec": 6.56,
-      "endSec": 8.26
+      "endSec": 8.26,
+      "zh": "莫做懒骨头。"
     },
     {
       "id": "intermediate-124-003",
       "text": "Daisy and Herbie are chatting.",
       "startSec": 9.44,
-      "endSec": 11.4
+      "endSec": 11.4,
+      "zh": "黛西和赫比在聊天。"
     },
     {
       "id": "intermediate-124-004",
       "text": "How come you were late for school again this morning, Herbie?",
       "startSec": 12.26,
-      "endSec": 15.52
+      "endSec": 15.52,
+      "zh": "赫比，你今天早上怎么又迟到了？"
     },
     {
       "id": "intermediate-124-005",
       "text": "Didn't you just buy a Lazybones alarm clock?",
       "startSec": 15.92,
-      "endSec": 18.96
+      "endSec": 18.96,
+      "zh": "你不是刚买了个“懒骨头”闹钟吗？"
     },
     {
       "id": "intermediate-124-006",
       "text": "Yes, I did.",
       "startSec": 19.6,
-      "endSec": 20.66
+      "endSec": 20.66,
+      "zh": "是买了。"
     },
     {
       "id": "intermediate-124-007",
       "text": "Did you forget to set it?",
       "startSec": 20.96,
-      "endSec": 22.62
+      "endSec": 22.62,
+      "zh": "你忘了设闹钟？"
     },
     {
       "id": "intermediate-124-008",
       "text": "No, I didn't.",
       "startSec": 23.16,
-      "endSec": 24.18
+      "endSec": 24.18,
+      "zh": "没忘。"
     },
     {
       "id": "intermediate-124-009",
       "text": "Didn't it wake you up?",
       "startSec": 24.42,
-      "endSec": 25.76
+      "endSec": 25.76,
+      "zh": "它没把你叫醒？"
     },
     {
       "id": "intermediate-124-010",
       "text": "It sure did.",
       "startSec": 26.26,
-      "endSec": 27.22
+      "endSec": 27.22,
+      "zh": "叫醒了。"
     },
     {
       "id": "intermediate-124-011",
       "text": "So what happened?",
       "startSec": 27.64,
-      "endSec": 28.94
+      "endSec": 28.94,
+      "zh": "那怎么回事？"
     },
     {
       "id": "intermediate-124-012",
       "text": "I had a hard time switching the alarm off, so I gave up.",
       "startSec": 29.6,
-      "endSec": 33.18
+      "endSec": 33.18,
+      "zh": "我关闹铃关得太费劲，就放弃了。"
     },
     {
       "id": "intermediate-124-013",
       "text": "What do you mean you gave up?",
       "startSec": 33.48,
-      "endSec": 35.46
+      "endSec": 35.46,
+      "zh": "什么叫你放弃了？"
     },
     {
       "id": "intermediate-124-014",
       "text": "I threw it out the window and went back to sleep.",
       "startSec": 35.92,
-      "endSec": 38.8
+      "endSec": 38.8,
+      "zh": "我把它扔出窗外，接着睡了。"
     }
   ],
   "quality": {
@@ -97,5 +111,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "cfa4c6a9e32fd618fb32d025ee5869f567899cca8e2538989ab18b1fc46093ec",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十四课。\n莫做懒骨头。\n黛西和赫比在聊天。\n赫比，你今天早上怎么又迟到了？\n你不是刚买了个“懒骨头”闹钟吗？\n是买了。\n你忘了设闹钟？\n没忘。\n它没把你叫醒？\n叫醒了。\n那怎么回事？\n我关闹铃关得太费劲，就放弃了。\n什么叫你放弃了？\n我把它扔出窗外，接着睡了。",
+  "titleZh": "莫做懒骨头"
 }

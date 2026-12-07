@@ -11,67 +11,78 @@
       "id": "beginner-049-001",
       "text": "Lesson 49, Never Talk to Strangers",
       "startSec": 1.16,
-      "endSec": 4.76
+      "endSec": 4.76,
+      "zh": "第四十九课，千万别跟陌生人说话"
     },
     {
       "id": "beginner-049-002",
       "text": "Something strange happened to me yesterday.",
       "startSec": 6.1,
-      "endSec": 8.72
+      "endSec": 8.72,
+      "zh": "昨天我遇到一件怪事。"
     },
     {
       "id": "beginner-049-003",
       "text": "On my way to school, I met a stranger.",
       "startSec": 9.38,
-      "endSec": 11.84
+      "endSec": 11.84,
+      "zh": "去学校的路上，我碰到一个陌生人。"
     },
     {
       "id": "beginner-049-004",
       "text": "He stopped me and said, You are Betty, aren't you?",
       "startSec": 12.46,
-      "endSec": 15.88
+      "endSec": 15.88,
+      "zh": "他拦住我说：你是贝蒂，对吧？"
     },
     {
       "id": "beginner-049-005",
       "text": "No, I replied.",
       "startSec": 16.58,
-      "endSec": 18.16
+      "endSec": 18.16,
+      "zh": "不是，我回答。"
     },
     {
       "id": "beginner-049-006",
       "text": "He asked me, You know me, don't you?",
       "startSec": 18.62,
-      "endSec": 21.64
+      "endSec": 21.64,
+      "zh": "他又问：你认识我，对吧？"
     },
     {
       "id": "beginner-049-007",
       "text": "I don't, I answered.",
       "startSec": 22.24,
-      "endSec": 24.02
+      "endSec": 24.02,
+      "zh": "不认识，我答道。"
     },
     {
       "id": "beginner-049-008",
       "text": "Then he said, You owe me a hundred dollars, don't you?",
       "startSec": 24.72,
-      "endSec": 28.67
+      "endSec": 28.67,
+      "zh": "接着他说：你欠我一百美元，对吧？"
     },
     {
       "id": "beginner-049-009",
       "text": "I ran away.",
       "startSec": 28.67,
-      "endSec": 30.58
+      "endSec": 30.58,
+      "zh": "我拔腿就跑。"
     },
     {
       "id": "beginner-049-010",
       "text": "At that moment, I remembered my mother's words.",
       "startSec": 30.96,
-      "endSec": 34.06
+      "endSec": 34.06,
+      "zh": "那一刻，我想起了妈妈的话。"
     },
     {
       "id": "beginner-049-011",
       "text": "Never talk to strangers.",
       "startSec": 34.68,
-      "endSec": 36.42
+      "endSec": 36.42,
+      "zh": "千万别跟陌生人说话。"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "28a4fa9abb99547d494e27e38133130df3f8dc1c8996276fcef66a24999d8502",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十九课，千万别跟陌生人说话\n昨天我遇到一件怪事。\n去学校的路上，我碰到一个陌生人。\n他拦住我说：你是贝蒂，对吧？\n不是，我回答。\n他又问：你认识我，对吧？\n不认识，我答道。\n接着他说：你欠我一百美元，对吧？\n我拔腿就跑。\n那一刻，我想起了妈妈的话。\n千万别跟陌生人说话。",
+  "titleZh": "千万别跟陌生人说话"
 }

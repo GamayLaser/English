@@ -11,85 +11,99 @@
       "id": "intermediate-020-001",
       "text": "Lesson 20.",
       "startSec": 3.56,
-      "endSec": 4.58
+      "endSec": 4.58,
+      "zh": "第二十课。"
     },
     {
       "id": "intermediate-020-002",
       "text": "A weighty problem.",
       "startSec": 5.02,
-      "endSec": 6.26
+      "endSec": 6.26,
+      "zh": "“沉重”的负担。"
     },
     {
       "id": "intermediate-020-003",
       "text": "Eve and Adam are talking.",
       "startSec": 7.7,
-      "endSec": 9.48
+      "endSec": 9.48,
+      "zh": "伊芙和亚当在聊天。"
     },
     {
       "id": "intermediate-020-004",
       "text": "Do you know I've poured on five kilos since going out with you?",
       "startSec": 10.4,
-      "endSec": 14.68
+      "endSec": 14.68,
+      "zh": "你知道我跟你交往以后胖了五公斤吗？"
     },
     {
       "id": "intermediate-020-005",
       "text": "Why's that?",
       "startSec": 15.08,
-      "endSec": 15.92
+      "endSec": 15.92,
+      "zh": "怎么会呢？"
     },
     {
       "id": "intermediate-020-006",
       "text": "You're always taking me to fancy restaurants.",
       "startSec": 16.08,
-      "endSec": 19.08
+      "endSec": 19.08,
+      "zh": "你总带我去高档餐厅。"
     },
     {
       "id": "intermediate-020-007",
       "text": "Well, you don't have to eat so much when we eat out, you know.",
       "startSec": 19.52,
-      "endSec": 23.12
+      "endSec": 23.12,
+      "zh": "那我们在外面吃饭时，你也不用吃那么多呀。"
     },
     {
       "id": "intermediate-020-008",
       "text": "But I can't resist all the delicious food.",
       "startSec": 23.32,
-      "endSec": 26.54
+      "endSec": 26.54,
+      "zh": "可那些好吃的我实在抵挡不住。"
     },
     {
       "id": "intermediate-020-009",
       "text": "Besides, it's not cheap.",
       "startSec": 26.96,
-      "endSec": 28.8
+      "endSec": 28.8,
+      "zh": "再说，也不便宜。"
     },
     {
       "id": "intermediate-020-010",
       "text": "I guess you're right.",
       "startSec": 29.16,
-      "endSec": 30.34
+      "endSec": 30.34,
+      "zh": "你说得对。"
     },
     {
       "id": "intermediate-020-011",
       "text": "Maybe I should start cooking again.",
       "startSec": 30.74,
-      "endSec": 32.84
+      "endSec": 32.84,
+      "zh": "也许我该重新自己下厨了。"
     },
     {
       "id": "intermediate-020-012",
       "text": "Let's just forget about your weight problem, okay?",
       "startSec": 34.42,
-      "endSec": 37.36
+      "endSec": 37.36,
+      "zh": "咱们就别提你体重的事了，好吗？"
     },
     {
       "id": "intermediate-020-013",
       "text": "I don't care how fat you are.",
       "startSec": 37.72,
-      "endSec": 39.4
+      "endSec": 39.4,
+      "zh": "你多胖我都不在乎。"
     },
     {
       "id": "intermediate-020-014",
       "text": "Really?",
       "startSec": 39.66,
-      "endSec": 40.38
+      "endSec": 40.38,
+      "zh": "真的吗？"
     }
   ],
   "quality": {
@@ -97,5 +111,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "13d0ae28443808457b32b506abd9f3955f6024bf3e8e6c28f651744823100ec8",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十课。\n“沉重”的负担。\n伊芙和亚当在聊天。\n你知道我跟你交往以后胖了五公斤吗？\n怎么会呢？\n你总带我去高档餐厅。\n那我们在外面吃饭时，你也不用吃那么多呀。\n可那些好吃的我实在抵挡不住。\n再说，也不便宜。\n你说得对。\n也许我该重新自己下厨了。\n咱们就别提你体重的事了，好吗？\n你多胖我都不在乎。\n真的吗？",
+  "titleZh": "“沉重”的负担"
 }

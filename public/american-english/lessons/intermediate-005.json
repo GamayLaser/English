@@ -11,67 +11,78 @@
       "id": "intermediate-005-001",
       "text": "Lesson 5.",
       "startSec": 3.5,
-      "endSec": 4.58
+      "endSec": 4.58,
+      "zh": "第五课。"
     },
     {
       "id": "intermediate-005-002",
       "text": "Bungee Jumping Bungee jumping looks like fun.",
       "startSec": 5.02,
-      "endSec": 9.72
+      "endSec": 9.72,
+      "zh": "蹦极 蹦极看起来挺好玩。"
     },
     {
       "id": "intermediate-005-003",
       "text": "It makes me nervous just to watch someone do it.",
       "startSec": 10.12,
-      "endSec": 12.72
+      "endSec": 12.72,
+      "zh": "可光是看别人跳，我就紧张。"
     },
     {
       "id": "intermediate-005-004",
       "text": "It certainly takes a lot of guts to jump 1,000 feet above the water with only a rope tied to your legs.",
       "startSec": 13.22,
-      "endSec": 19.44
+      "endSec": 19.44,
+      "zh": "腿上只拴一根绳子，从一千英尺高处往水面跳，确实需要很大的胆量。"
     },
     {
       "id": "intermediate-005-005",
       "text": "It scares me just to think about it.",
       "startSec": 19.92,
-      "endSec": 21.82
+      "endSec": 21.82,
+      "zh": "光想想我就害怕。"
     },
     {
       "id": "intermediate-005-006",
       "text": "However, it is something I really want to do one day.",
       "startSec": 22.26,
-      "endSec": 25.4
+      "endSec": 25.4,
+      "zh": "不过，这是我真心想有一天去尝试的事。"
     },
     {
       "id": "intermediate-005-007",
       "text": "Some people think I'm crazy.",
       "startSec": 26.06,
-      "endSec": 27.6
+      "endSec": 27.6,
+      "zh": "有人觉得我疯了。"
     },
     {
       "id": "intermediate-005-008",
       "text": "They say to jump is foolish enough, but to have to pay for it is madness.",
       "startSec": 28.1,
-      "endSec": 32.64
+      "endSec": 32.64,
+      "zh": "他们说，敢跳已经够蠢了，还要花钱去跳，简直是发疯。"
     },
     {
       "id": "intermediate-005-009",
       "text": "I don't agree.",
       "startSec": 33.2,
-      "endSec": 33.96
+      "endSec": 33.96,
+      "zh": "我不同意。"
     },
     {
       "id": "intermediate-005-010",
       "text": "For me, to live a short and exciting life is far better than to live a long and boring one.",
       "startSec": 34.34,
-      "endSec": 40.0
+      "endSec": 40.0,
+      "zh": "对我来说，短暂而精彩的一生，远胜漫长而无聊的一生。"
     },
     {
       "id": "intermediate-005-011",
       "text": "What do you think?",
       "startSec": 40.38,
-      "endSec": 41.34
+      "endSec": 41.34,
+      "zh": "你觉得呢？"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "f5d8f10792a5b544531244449fa6787427ec371aa8b3f01867d9e7edab12a07d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五课。\n蹦极 蹦极看起来挺好玩。\n可光是看别人跳，我就紧张。\n腿上只拴一根绳子，从一千英尺高处往水面跳，确实需要很大的胆量。\n光想想我就害怕。\n不过，这是我真心想有一天去尝试的事。\n有人觉得我疯了。\n他们说，敢跳已经够蠢了，还要花钱去跳，简直是发疯。\n我不同意。\n对我来说，短暂而精彩的一生，远胜漫长而无聊的一生。\n你觉得呢？",
+  "titleZh": "蹦极"
 }

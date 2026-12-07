@@ -11,85 +11,99 @@
       "id": "intermediate-014-001",
       "text": "Lesson 14.",
       "startSec": 4.04,
-      "endSec": 5.22
+      "endSec": 5.22,
+      "zh": "第十四课。"
     },
     {
       "id": "intermediate-014-002",
       "text": "Quit cold turkey.",
       "startSec": 5.7,
-      "endSec": 7.04
+      "endSec": 7.04,
+      "zh": "断然戒烟。"
     },
     {
       "id": "intermediate-014-003",
       "text": "Jane is talking to her boyfriend.",
       "startSec": 8.12,
-      "endSec": 10.18
+      "endSec": 10.18,
+      "zh": "简正在跟男朋友说话。"
     },
     {
       "id": "intermediate-014-004",
       "text": "You promised me that you were going to give up smoking.",
       "startSec": 10.96,
-      "endSec": 14.34
+      "endSec": 14.34,
+      "zh": "你答应过我要戒烟的。"
     },
     {
       "id": "intermediate-014-005",
       "text": "What's that in your hand?",
       "startSec": 14.6,
-      "endSec": 16.34
+      "endSec": 16.34,
+      "zh": "你手里那是什么？"
     },
     {
       "id": "intermediate-014-006",
       "text": "I'm sorry.",
       "startSec": 17.48,
-      "endSec": 18.4
+      "endSec": 18.4,
+      "zh": "对不起。"
     },
     {
       "id": "intermediate-014-007",
       "text": "I really want to, except that every time I get nervous, I can't help smoking.",
       "startSec": 18.74,
-      "endSec": 23.96
+      "endSec": 23.96,
+      "zh": "我真的很想戒，可每次一紧张，就忍不住抽。"
     },
     {
       "id": "intermediate-014-008",
       "text": "That's just an excuse.",
       "startSec": 24.16,
-      "endSec": 25.98
+      "endSec": 25.98,
+      "zh": "那只是借口。"
     },
     {
       "id": "intermediate-014-009",
       "text": "No, it's true.",
       "startSec": 26.26,
-      "endSec": 27.48
+      "endSec": 27.48,
+      "zh": "不，是真的。"
     },
     {
       "id": "intermediate-014-010",
       "text": "I've tried everything.",
       "startSec": 27.72,
-      "endSec": 28.82
+      "endSec": 28.82,
+      "zh": "我什么都试过了。"
     },
     {
       "id": "intermediate-014-011",
       "text": "Chewing gum, biting my fingernails, and even meditation.",
       "startSec": 28.96,
-      "endSec": 32.78
+      "endSec": 32.78,
+      "zh": "嚼口香糖、咬指甲，甚至冥想。"
     },
     {
       "id": "intermediate-014-012",
       "text": "But nothing works.",
       "startSec": 32.94,
-      "endSec": 34.32
+      "endSec": 34.32,
+      "zh": "可都不管用。"
     },
     {
       "id": "intermediate-014-013",
       "text": "Well, if you want to be with me, you'll just have to quit cold turkey.",
       "startSec": 34.54,
-      "endSec": 38.94
+      "endSec": 38.94,
+      "zh": "那好，你要想跟我在一起，就得一下子彻底戒掉。"
     },
     {
       "id": "intermediate-014-014",
       "text": "That will work.",
       "startSec": 39.48,
-      "endSec": 40.4
+      "endSec": 40.4,
+      "zh": "那样才管用。"
     }
   ],
   "quality": {
@@ -97,5 +111,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "0e3c32044e53dc66ff9f8297ed8a640024e22746ddf582de837b40e53a4de36f",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十四课。\n断然戒烟。\n简正在跟男朋友说话。\n你答应过我要戒烟的。\n你手里那是什么？\n对不起。\n我真的很想戒，可每次一紧张，就忍不住抽。\n那只是借口。\n不，是真的。\n我什么都试过了。\n嚼口香糖、咬指甲，甚至冥想。\n可都不管用。\n那好，你要想跟我在一起，就得一下子彻底戒掉。\n那样才管用。",
+  "titleZh": "断然戒烟"
 }

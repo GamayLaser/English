@@ -11,37 +11,43 @@
       "id": "beginner-124-001",
       "text": "Lesson 124.",
       "startSec": 2.0,
-      "endSec": 3.5
+      "endSec": 3.5,
+      "zh": "第一百二十四课。"
     },
     {
       "id": "beginner-124-002",
       "text": "Beautiful Shanghai.",
       "startSec": 3.7,
-      "endSec": 5.22
+      "endSec": 5.22,
+      "zh": "美丽的上海市。"
     },
     {
       "id": "beginner-124-003",
       "text": "Have you ever been to Guilin?",
       "startSec": 5.7,
-      "endSec": 7.38
+      "endSec": 7.38,
+      "zh": "你去过桂林吗？"
     },
     {
       "id": "beginner-124-004",
       "text": "No, but I've been to Shanghai.",
       "startSec": 7.66,
-      "endSec": 9.7
+      "endSec": 9.7,
+      "zh": "没去过，但我去过上海。"
     },
     {
       "id": "beginner-124-005",
       "text": "Did you have a good time?",
       "startSec": 10.1,
-      "endSec": 11.4
+      "endSec": 11.4,
+      "zh": "玩得开心吗？"
     },
     {
       "id": "beginner-124-006",
       "text": "Yes, Shanghai is a beautiful city.",
       "startSec": 11.44,
-      "endSec": 14.02
+      "endSec": 14.02,
+      "zh": "开心，上海是座美丽的城市。"
     }
   ],
   "quality": {
@@ -49,5 +55,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "5777bbd2f0bfa133f11a3e19c514288b7297adc61a747e8516a5fbd8bd35595d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十四课。\n美丽的上海市。\n你去过桂林吗？\n没去过，但我去过上海。\n玩得开心吗？\n开心，上海是座美丽的城市。",
+  "titleZh": "美丽的上海市"
 }

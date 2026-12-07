@@ -11,61 +11,71 @@
       "id": "beginner-123-001",
       "text": "Lesson one hundred and twenty-three.",
       "startSec": 1.98,
-      "endSec": 4.06
+      "endSec": 4.06,
+      "zh": "第一百二十三课。"
     },
     {
       "id": "beginner-123-002",
       "text": "An accident.",
       "startSec": 4.34,
-      "endSec": 5.3
+      "endSec": 5.3,
+      "zh": "一桩事故。"
     },
     {
       "id": "beginner-123-003",
       "text": "Sally and her husband Jack have both been driving for three years.",
       "startSec": 5.88,
-      "endSec": 10.28
+      "endSec": 10.28,
+      "zh": "萨莉和她丈夫杰克都开了三年车。"
     },
     {
       "id": "beginner-123-004",
       "text": "Jack has always driven very carefully.",
       "startSec": 10.98,
-      "endSec": 13.36
+      "endSec": 13.36,
+      "zh": "杰克开车一向很小心。"
     },
     {
       "id": "beginner-123-005",
       "text": "He has never been in an accident.",
       "startSec": 13.74,
-      "endSec": 15.48
+      "endSec": 15.48,
+      "zh": "他从没出过事故。"
     },
     {
       "id": "beginner-123-006",
       "text": "Sally, however, has never been a good driver.",
       "startSec": 15.92,
-      "endSec": 18.84
+      "endSec": 18.84,
+      "zh": "萨莉却从来不是个好司机。"
     },
     {
       "id": "beginner-123-007",
       "text": "She has already gotten into four accidents this year.",
       "startSec": 19.32,
-      "endSec": 22.76
+      "endSec": 22.76,
+      "zh": "今年她已经出了四次事故。"
     },
     {
       "id": "beginner-123-008",
       "text": "Each time she has an accident, she claims that it was not her fault.",
       "startSec": 23.36,
-      "endSec": 27.42
+      "endSec": 27.42,
+      "zh": "每次出事，她都说是别人的错。"
     },
     {
       "id": "beginner-123-009",
       "text": "Yesterday Sally drove into a tree.",
       "startSec": 28.12,
-      "endSec": 30.74
+      "endSec": 30.74,
+      "zh": "昨天，萨莉开车撞上了一棵树。"
     },
     {
       "id": "beginner-123-010",
       "text": "She blamed it on the tree, saying that she honked the horn but the tree didn't get out of the way.",
       "startSec": 31.28,
-      "endSec": 37.18
+      "endSec": 37.18,
+      "zh": "她把责任推给那棵树，说她按了喇叭，可树不让路。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "0795d6982f79feca61e038f36f270a7189a3cb204c045905fa0a095b24b6fa0f",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十三课。\n一桩事故。\n萨莉和她丈夫杰克都开了三年车。\n杰克开车一向很小心。\n他从没出过事故。\n萨莉却从来不是个好司机。\n今年她已经出了四次事故。\n每次出事，她都说是别人的错。\n昨天，萨莉开车撞上了一棵树。\n她把责任推给那棵树，说她按了喇叭，可树不让路。",
+  "titleZh": "一桩事故"
 }

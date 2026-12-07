@@ -11,55 +11,64 @@
       "id": "intermediate-065-001",
       "text": "Lesson 65.",
       "startSec": 3.64,
-      "endSec": 5.2
+      "endSec": 5.2,
+      "zh": "第六十五课。"
     },
     {
       "id": "intermediate-065-002",
       "text": "Italian Culture",
       "startSec": 5.44,
-      "endSec": 6.8
+      "endSec": 6.8,
+      "zh": "意大利文化"
     },
     {
       "id": "intermediate-065-003",
       "text": "Italy is a land of history and culture, and as we all know, the ancient architecture there is breathtaking.",
       "startSec": 7.94,
-      "endSec": 14.92
+      "endSec": 14.92,
+      "zh": "意大利是一片充满历史与文化的土地，众所周知，那里的古建筑令人叹为观止。"
     },
     {
       "id": "intermediate-065-004",
       "text": "Just as we Chinese are proud of our history and culture, so are the Italians.",
       "startSec": 15.54,
-      "endSec": 20.62
+      "endSec": 20.62,
+      "zh": "就像我们中国人以自己的历史文化为荣，意大利人也是如此。"
     },
     {
       "id": "intermediate-065-005",
       "text": "One of their traditions is to enjoy a long midday meal.",
       "startSec": 21.24,
-      "endSec": 24.56
+      "endSec": 24.56,
+      "zh": "他们的传统之一是享受一顿漫长的午餐。"
     },
     {
       "id": "intermediate-065-006",
       "text": "This lengthy lunch can last up to four hours.",
       "startSec": 25.2,
-      "endSec": 28.36
+      "endSec": 28.36,
+      "zh": "这顿午饭能长达四个小时。"
     },
     {
       "id": "intermediate-065-007",
       "text": "As you can imagine, after all the eating, drinking, and chatting, they need to take a nap.",
       "startSec": 28.76,
-      "endSec": 34.18
+      "endSec": 34.18,
+      "zh": "你可以想象，吃饱喝足聊够了，他们就得睡个午觉。"
     },
     {
       "id": "intermediate-065-008",
       "text": "Well, this custom may be great for the stomach, but it's not so great for getting things done.",
       "startSec": 34.78,
-      "endSec": 40.36
+      "endSec": 40.36,
+      "zh": "这个习俗对胃口也许很好，对办事可就不太妙了。"
     },
     {
       "id": "intermediate-065-009",
       "text": "If you happen to be in Italy, don't be surprised if you have to wait for a long time for the banks and post offices to open.",
       "startSec": 40.88,
-      "endSec": 48.46
+      "endSec": 48.46,
+      "zh": "如果你正好在意大利，等银行和邮局开门等很久，可别惊讶。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "1244b15d85e466ed4ab063e7eb6e2d5710cba850e5c63f70cceb55132e3641cf",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十五课。\n意大利文化\n意大利是一片充满历史与文化的土地，众所周知，那里的古建筑令人叹为观止。\n就像我们中国人以自己的历史文化为荣，意大利人也是如此。\n他们的传统之一是享受一顿漫长的午餐。\n这顿午饭能长达四个小时。\n你可以想象，吃饱喝足聊够了，他们就得睡个午觉。\n这个习俗对胃口也许很好，对办事可就不太妙了。\n如果你正好在意大利，等银行和邮局开门等很久，可别惊讶。",
+  "titleZh": "意大利文化"
 }

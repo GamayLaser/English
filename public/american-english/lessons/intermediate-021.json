@@ -11,85 +11,99 @@
       "id": "intermediate-021-001",
       "text": "Lesson 21.",
       "startSec": 3.52,
-      "endSec": 4.82
+      "endSec": 4.82,
+      "zh": "第二十一课。"
     },
     {
       "id": "intermediate-021-002",
       "text": "Coffee Bathing.",
       "startSec": 5.32,
-      "endSec": 6.44
+      "endSec": 6.44,
+      "zh": "咖啡浴。"
     },
     {
       "id": "intermediate-021-003",
       "text": "When the Japanese ask you, Would you like some coffee?",
       "startSec": 7.5,
-      "endSec": 10.8
+      "endSec": 10.8,
+      "zh": "当日本人问你：要不要来点咖啡？"
     },
     {
       "id": "intermediate-021-004",
       "text": "Think twice before you answer.",
       "startSec": 11.28,
-      "endSec": 13.14
+      "endSec": 13.14,
+      "zh": "回答之前可得想清楚。"
     },
     {
       "id": "intermediate-021-005",
       "text": "In Japan, it is quite popular to have a coffee bath.",
       "startSec": 13.84,
-      "endSec": 17.54
+      "endSec": 17.54,
+      "zh": "在日本，洗咖啡浴相当流行。"
     },
     {
       "id": "intermediate-021-006",
       "text": "For about 20 US dollars, you can get a ground coffee bath.",
       "startSec": 18.2,
-      "endSec": 22.36
+      "endSec": 22.36,
+      "zh": "大约二十美元，你就能泡一次咖啡粉浴。"
     },
     {
       "id": "intermediate-021-007",
       "text": "That is, they boil you in coffee.",
       "startSec": 22.62,
-      "endSec": 24.98
+      "endSec": 24.98,
+      "zh": "也就是说，他们把你放在咖啡里煮。"
     },
     {
       "id": "intermediate-021-008",
       "text": "The coffee smells good, but you'll probably feel the heat.",
       "startSec": 25.48,
-      "endSec": 28.94
+      "endSec": 28.94,
+      "zh": "咖啡闻起来很香，但你大概会觉得烫。"
     },
     {
       "id": "intermediate-021-009",
       "text": "It sounds like fun, doesn't it?",
       "startSec": 29.88,
-      "endSec": 31.66
+      "endSec": 31.66,
+      "zh": "听起来挺好玩，是吧？"
     },
     {
       "id": "intermediate-021-010",
       "text": "Well, the Japanese don't do it for fun.",
       "startSec": 32.16,
-      "endSec": 34.6
+      "endSec": 34.6,
+      "zh": "可日本人不是为了好玩。"
     },
     {
       "id": "intermediate-021-011",
       "text": "They believe it helps cure diseases.",
       "startSec": 35.08,
-      "endSec": 37.14
+      "endSec": 37.14,
+      "zh": "他们相信这有助于治病。"
     },
     {
       "id": "intermediate-021-012",
       "text": "Who knows?",
       "startSec": 37.56,
-      "endSec": 38.3
+      "endSec": 38.3,
+      "zh": "谁知道呢？"
     },
     {
       "id": "intermediate-021-013",
       "text": "Maybe it's true.",
       "startSec": 38.44,
-      "endSec": 39.36
+      "endSec": 39.36,
+      "zh": "也许是真的。"
     },
     {
       "id": "intermediate-021-014",
       "text": "But in spite of what they say, I'll just take my coffee and a cup, thank you.",
       "startSec": 39.78,
-      "endSec": 44.08
+      "endSec": 44.08,
+      "zh": "但不管他们怎么说，我还是只要一杯咖啡和一个杯子，谢谢。"
     }
   ],
   "quality": {
@@ -97,5 +111,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "1dede4534cd861d3f797013c311e7aca5eba72613499087bb62a4d0167a946df",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十一课。\n咖啡浴。\n当日本人问你：要不要来点咖啡？\n回答之前可得想清楚。\n在日本，洗咖啡浴相当流行。\n大约二十美元，你就能泡一次咖啡粉浴。\n也就是说，他们把你放在咖啡里煮。\n咖啡闻起来很香，但你大概会觉得烫。\n听起来挺好玩，是吧？\n可日本人不是为了好玩。\n他们相信这有助于治病。\n谁知道呢？\n也许是真的。\n但不管他们怎么说，我还是只要一杯咖啡和一个杯子，谢谢。",
+  "titleZh": "咖啡浴"
 }

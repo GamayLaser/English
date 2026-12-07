@@ -11,49 +11,57 @@
       "id": "beginner-087-001",
       "text": "Lesson 87.",
       "startSec": 1.92,
-      "endSec": 3.0
+      "endSec": 3.0,
+      "zh": "第八十七课。"
     },
     {
       "id": "beginner-087-002",
       "text": "Society is changing rapidly.",
       "startSec": 3.66,
-      "endSec": 5.78
+      "endSec": 5.78,
+      "zh": "社会正快速地变化。"
     },
     {
       "id": "beginner-087-003",
       "text": "Society is changing rapidly.",
       "startSec": 6.8,
-      "endSec": 8.86
+      "endSec": 8.86,
+      "zh": "社会正快速地变化。"
     },
     {
       "id": "beginner-087-004",
       "text": "As a result, more and more people are suffering from stress.",
       "startSec": 9.46,
-      "endSec": 13.54
+      "endSec": 13.54,
+      "zh": "结果，越来越多的人饱受压力之苦。"
     },
     {
       "id": "beginner-087-005",
       "text": "Those who are stressed out are often nervous, angry or ill.",
       "startSec": 14.2,
-      "endSec": 18.56
+      "endSec": 18.56,
+      "zh": "压力过大的人常常紧张、易怒，甚至生病。"
     },
     {
       "id": "beginner-087-006",
       "text": "People must, therefore, learn to deal with this new kind of problem.",
       "startSec": 19.26,
-      "endSec": 23.68
+      "endSec": 23.68,
+      "zh": "因此，人们必须学会应对这种新问题。"
     },
     {
       "id": "beginner-087-007",
       "text": "Regular exercise is one way.",
       "startSec": 24.34,
-      "endSec": 26.28
+      "endSec": 26.28,
+      "zh": "经常锻炼是一种办法。"
     },
     {
       "id": "beginner-087-008",
       "text": "The best way, however, is to keep a good sense of humor.",
       "startSec": 26.8,
-      "endSec": 30.36
+      "endSec": 30.36,
+      "zh": "不过，最好的办法是保持幽默感。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "ef0d4b0bbb3d2f035319bbb9c5e4bf93eac2d110968846df7365f5610bd83e7e",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八十七课。\n社会正快速地变化。\n社会正快速地变化。\n结果，越来越多的人饱受压力之苦。\n压力过大的人常常紧张、易怒，甚至生病。\n因此，人们必须学会应对这种新问题。\n经常锻炼是一种办法。\n不过，最好的办法是保持幽默感。",
+  "titleZh": "社会正快速地变化"
 }

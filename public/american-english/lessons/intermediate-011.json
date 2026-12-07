@@ -11,73 +11,85 @@
       "id": "intermediate-011-001",
       "text": "Lesson 11,",
       "startSec": 3.42,
-      "endSec": 4.54
+      "endSec": 4.54,
+      "zh": "第十一课，"
     },
     {
       "id": "intermediate-011-002",
       "text": "power without pollution.",
       "startSec": 5.06,
-      "endSec": 6.86
+      "endSec": 6.86,
+      "zh": "只要能源，不要污染。"
     },
     {
       "id": "intermediate-011-003",
       "text": "Pollution is a big problem in almost all the big cities of the world.",
       "startSec": 8.1,
-      "endSec": 12.74
+      "endSec": 12.74,
+      "zh": "污染是世界上几乎所有大城市的重大问题。"
     },
     {
       "id": "intermediate-011-004",
       "text": "City people are, therefore, becoming more and more worried about how they can get rid of pollution.",
       "startSec": 13.22,
-      "endSec": 19.5
+      "endSec": 19.5,
+      "zh": "因此，城市居民越来越担心怎样才能摆脱污染。"
     },
     {
       "id": "intermediate-011-005",
       "text": "They are also concerned about whether the government is doing enough to protect the environment.",
       "startSec": 19.94,
-      "endSec": 25.9
+      "endSec": 25.9,
+      "zh": "他们也很关心政府是否在保护环境方面做得足够。"
     },
     {
       "id": "intermediate-011-006",
       "text": "However, people in Ireland don't have these worries.",
       "startSec": 26.38,
-      "endSec": 30.02
+      "endSec": 30.02,
+      "zh": "不过，爱尔兰人没有这些烦恼。"
     },
     {
       "id": "intermediate-011-007",
       "text": "They are sure that they have found the answer to the problem.",
       "startSec": 30.22,
-      "endSec": 33.38
+      "endSec": 33.38,
+      "zh": "他们确信自己已经找到了解决问题的办法。"
     },
     {
       "id": "intermediate-011-008",
       "text": "They use windmills.",
       "startSec": 33.88,
-      "endSec": 35.3
+      "endSec": 35.3,
+      "zh": "他们用风车。"
     },
     {
       "id": "intermediate-011-009",
       "text": "These windmills can create power without creating pollution.",
       "startSec": 35.66,
-      "endSec": 39.3
+      "endSec": 39.3,
+      "zh": "这些风车能产生能源，却不造成污染。"
     },
     {
       "id": "intermediate-011-010",
       "text": "This method is so successful that other countries are thinking of doing the same.",
       "startSec": 39.94,
-      "endSec": 44.98
+      "endSec": 44.98,
+      "zh": "这个办法非常成功，其他国家也在考虑效仿。"
     },
     {
       "id": "intermediate-011-011",
       "text": "Why not?",
       "startSec": 45.46,
-      "endSec": 46.3
+      "endSec": 46.3,
+      "zh": "为什么不呢？"
     },
     {
       "id": "intermediate-011-012",
       "text": "What works for Ireland can work for any other country.",
       "startSec": 46.6,
-      "endSec": 49.98
+      "endSec": 49.98,
+      "zh": "对爱尔兰管用的办法，对任何国家都能管用。"
     }
   ],
   "quality": {
@@ -85,5 +97,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "dcb380afaee7f5fa85923b8bb690419b7dc6813139b04d1ce64b62adb8e3e74f",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十一课，\n只要能源，不要污染。\n污染是世界上几乎所有大城市的重大问题。\n因此，城市居民越来越担心怎样才能摆脱污染。\n他们也很关心政府是否在保护环境方面做得足够。\n不过，爱尔兰人没有这些烦恼。\n他们确信自己已经找到了解决问题的办法。\n他们用风车。\n这些风车能产生能源，却不造成污染。\n这个办法非常成功，其他国家也在考虑效仿。\n为什么不呢？\n对爱尔兰管用的办法，对任何国家都能管用。",
+  "titleZh": "只要能源，不要污染"
 }

@@ -11,91 +11,106 @@
       "id": "intermediate-042-001",
       "text": "Lesson 42.",
       "startSec": 3.18,
-      "endSec": 4.4
+      "endSec": 4.4,
+      "zh": "第四十二课。"
     },
     {
       "id": "intermediate-042-002",
       "text": "Roast beef.",
       "startSec": 4.98,
-      "endSec": 5.94
+      "endSec": 5.94,
+      "zh": "烤牛肉。"
     },
     {
       "id": "intermediate-042-003",
       "text": "My brother, Luke, goes to see his girlfriend, Daisy.",
       "startSec": 6.92,
-      "endSec": 10.46
+      "endSec": 10.46,
+      "zh": "我弟弟卢克去看女朋友黛西。"
     },
     {
       "id": "intermediate-042-004",
       "text": "What on earth happened to you?",
       "startSec": 11.58,
-      "endSec": 13.58
+      "endSec": 13.58,
+      "zh": "你到底怎么了？"
     },
     {
       "id": "intermediate-042-005",
       "text": "Oh, I just had a lazy day at the beach.",
       "startSec": 14.66,
-      "endSec": 17.18
+      "endSec": 17.18,
+      "zh": "哦，我就是在海滩上懒散了一天。"
     },
     {
       "id": "intermediate-042-006",
       "text": "Goodness!",
       "startSec": 17.88,
-      "endSec": 18.74
+      "endSec": 18.74,
+      "zh": "天哪！"
     },
     {
       "id": "intermediate-042-007",
       "text": "You're really burnt.",
       "startSec": 18.92,
-      "endSec": 20.24
+      "endSec": 20.24,
+      "zh": "你晒得真厉害。"
     },
     {
       "id": "intermediate-042-008",
       "text": "Are you alright?",
       "startSec": 20.6,
-      "endSec": 21.68
+      "endSec": 21.68,
+      "zh": "你没事吧？"
     },
     {
       "id": "intermediate-042-009",
       "text": "Well, yes, but I feel like I've been roasted.",
       "startSec": 22.2,
-      "endSec": 25.52
+      "endSec": 25.52,
+      "zh": "嗯，没事，不过我觉得自己像被烤过一样。"
     },
     {
       "id": "intermediate-042-010",
       "text": "In that case, let's eat in rather than go out for dinner.",
       "startSec": 25.88,
-      "endSec": 30.02
+      "endSec": 30.02,
+      "zh": "既然如此，咱们在家吃，别出去吃了。"
     },
     {
       "id": "intermediate-042-011",
       "text": "Up to you.",
       "startSec": 30.52,
-      "endSec": 31.14
+      "endSec": 31.14,
+      "zh": "随你。"
     },
     {
       "id": "intermediate-042-012",
       "text": "What would you like to eat?",
       "startSec": 31.66,
-      "endSec": 33.04
+      "endSec": 33.04,
+      "zh": "你想吃什么？"
     },
     {
       "id": "intermediate-042-013",
       "text": "Uh... How about your favorite, roast beef?",
       "startSec": 34.66,
-      "endSec": 38.16
+      "endSec": 38.16,
+      "zh": "呃……来你最喜欢的烤牛肉怎么样？"
     },
     {
       "id": "intermediate-042-014",
       "text": "Uh, not today, please.",
       "startSec": 39.22,
-      "endSec": 41.32
+      "endSec": 41.32,
+      "zh": "呃，今天还是别了。"
     },
     {
       "id": "intermediate-042-015",
       "text": "Okay, I understand.",
       "startSec": 41.8,
-      "endSec": 43.76
+      "endSec": 43.76,
+      "zh": "好，我明白。"
     }
   ],
   "quality": {
@@ -103,5 +118,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "af111e838b3cc86fb5cb651a10225d4435f46897ade603993c59bf842aad44f9",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十二课。\n烤牛肉。\n我弟弟卢克去看女朋友黛西。\n你到底怎么了？\n哦，我就是在海滩上懒散了一天。\n天哪！\n你晒得真厉害。\n你没事吧？\n嗯，没事，不过我觉得自己像被烤过一样。\n既然如此，咱们在家吃，别出去吃了。\n随你。\n你想吃什么？\n呃……来你最喜欢的烤牛肉怎么样？\n呃，今天还是别了。\n好，我明白。",
+  "titleZh": "烤牛肉"
 }

@@ -11,109 +11,127 @@
       "id": "intermediate-056-001",
       "text": "Lesson 56,",
       "startSec": 3.76,
-      "endSec": 5.1
+      "endSec": 5.1,
+      "zh": "第五十六课，"
     },
     {
       "id": "intermediate-056-002",
       "text": "baby trouble.",
       "startSec": 5.56,
-      "endSec": 6.62
+      "endSec": 6.62,
+      "zh": "生儿育女的烦恼。"
     },
     {
       "id": "intermediate-056-003",
       "text": "Betty is talking to her husband, Dan.",
       "startSec": 7.94,
-      "endSec": 10.54
+      "endSec": 10.54,
+      "zh": "贝蒂在跟丈夫丹说话。"
     },
     {
       "id": "intermediate-056-004",
       "text": "Don't you think it's time that we had a baby?",
       "startSec": 11.38,
-      "endSec": 14.18
+      "endSec": 14.18,
+      "zh": "你不觉得我们该要个孩子了吗？"
     },
     {
       "id": "intermediate-056-005",
       "text": "We're much better off without children.",
       "startSec": 14.72,
-      "endSec": 16.94
+      "endSec": 16.94,
+      "zh": "没孩子我们过得好得多。"
     },
     {
       "id": "intermediate-056-006",
       "text": "Think of all the trouble raising them.",
       "startSec": 17.22,
-      "endSec": 19.24
+      "endSec": 19.24,
+      "zh": "想想养孩子多麻烦。"
     },
     {
       "id": "intermediate-056-007",
       "text": "But it's only natural that married couples have babies.",
       "startSec": 19.48,
-      "endSec": 23.34
+      "endSec": 23.34,
+      "zh": "可夫妻生孩子是天经地义的事。"
     },
     {
       "id": "intermediate-056-008",
       "text": "I don't want any brats who'll run around the house breaking things.",
       "startSec": 23.74,
-      "endSec": 27.58
+      "endSec": 27.58,
+      "zh": "我不想要小崽子在家里到处乱跑、打碎东西。"
     },
     {
       "id": "intermediate-056-009",
       "text": "Then I'll have a baby by myself.",
       "startSec": 27.74,
-      "endSec": 30.3
+      "endSec": 30.3,
+      "zh": "那我就自己生一个。"
     },
     {
       "id": "intermediate-056-010",
       "text": "Don't be ridiculous.",
       "startSec": 31.88,
-      "endSec": 33.24
+      "endSec": 33.24,
+      "zh": "别胡说。"
     },
     {
       "id": "intermediate-056-011",
       "text": "That's not possible.",
       "startSec": 33.34,
-      "endSec": 34.66
+      "endSec": 34.66,
+      "zh": "那不可能。"
     },
     {
       "id": "intermediate-056-012",
       "text": "Yes, it is.",
       "startSec": 34.74,
-      "endSec": 35.74
+      "endSec": 35.74,
+      "zh": "可能。"
     },
     {
       "id": "intermediate-056-013",
       "text": "I can adopt or go to the sperm bank or...",
       "startSec": 36.12,
-      "endSec": 39.54
+      "endSec": 39.54,
+      "zh": "我可以领养，或者去精子库，或者……"
     },
     {
       "id": "intermediate-056-014",
       "text": "Stop!",
       "startSec": 39.56,
-      "endSec": 40.22
+      "endSec": 40.22,
+      "zh": "别说了！"
     },
     {
       "id": "intermediate-056-015",
       "text": "Are you crazy?",
       "startSec": 40.4,
-      "endSec": 41.33
+      "endSec": 41.33,
+      "zh": "你疯了吗？"
     },
     {
       "id": "intermediate-056-016",
       "text": "I forbid it.",
       "startSec": 41.33,
-      "endSec": 42.85
+      "endSec": 42.85,
+      "zh": "我不准。"
     },
     {
       "id": "intermediate-056-017",
       "text": "Then, can we have a baby together?",
       "startSec": 42.85,
-      "endSec": 45.28
+      "endSec": 45.28,
+      "zh": "那我们一起生一个，行吗？"
     },
     {
       "id": "intermediate-056-018",
       "text": "Okay, you win.",
       "startSec": 45.78,
-      "endSec": 47.3
+      "endSec": 47.3,
+      "zh": "好，你赢了。"
     }
   ],
   "quality": {
@@ -121,5 +139,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "1cfe9d7a61b989842f3da021ddc1f8c376747dddc1c218cab82a11c12a15fa65",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十六课，\n生儿育女的烦恼。\n贝蒂在跟丈夫丹说话。\n你不觉得我们该要个孩子了吗？\n没孩子我们过得好得多。\n想想养孩子多麻烦。\n可夫妻生孩子是天经地义的事。\n我不想要小崽子在家里到处乱跑、打碎东西。\n那我就自己生一个。\n别胡说。\n那不可能。\n可能。\n我可以领养，或者去精子库，或者……\n别说了！\n你疯了吗？\n我不准。\n那我们一起生一个，行吗？\n好，你赢了。",
+  "titleZh": "生儿育女的烦恼"
 }

@@ -11,55 +11,64 @@
       "id": "beginner-070-001",
       "text": "Lesson 70.",
       "startSec": 0.82,
-      "endSec": 2.02
+      "endSec": 2.02,
+      "zh": "第七十课。"
     },
     {
       "id": "beginner-070-002",
       "text": "When will you be moving?",
       "startSec": 2.46,
-      "endSec": 4.1
+      "endSec": 4.1,
+      "zh": "你什么时候搬家？"
     },
     {
       "id": "beginner-070-003",
       "text": "When will you be moving?",
       "startSec": 5.26,
-      "endSec": 6.68
+      "endSec": 6.68,
+      "zh": "你什么时候搬家？"
     },
     {
       "id": "beginner-070-004",
       "text": "Next week.",
       "startSec": 7.1,
-      "endSec": 7.9
+      "endSec": 7.9,
+      "zh": "下星期。"
     },
     {
       "id": "beginner-070-005",
       "text": "When will we be seeing you again?",
       "startSec": 8.3,
-      "endSec": 10.22
+      "endSec": 10.22,
+      "zh": "我们什么时候能再见到你？"
     },
     {
       "id": "beginner-070-006",
       "text": "Maybe next year.",
       "startSec": 10.72,
-      "endSec": 11.86
+      "endSec": 11.86,
+      "zh": "也许明年吧。"
     },
     {
       "id": "beginner-070-007",
       "text": "Don't forget to write.",
       "startSec": 12.04,
-      "endSec": 13.46
+      "endSec": 13.46,
+      "zh": "别忘了写信。"
     },
     {
       "id": "beginner-070-008",
       "text": "I won't.",
       "startSec": 13.98,
-      "endSec": 14.52
+      "endSec": 14.52,
+      "zh": "不会忘的。"
     },
     {
       "id": "beginner-070-009",
       "text": "Goodbye, Tina.",
       "startSec": 14.76,
-      "endSec": 15.74
+      "endSec": 15.74,
+      "zh": "再见，蒂娜。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "9325cfd2c10d3cd345590af843ade0d593fc69af7f9d4b4659d3f46f3dff4e37",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十课。\n你什么时候搬家？\n你什么时候搬家？\n下星期。\n我们什么时候能再见到你？\n也许明年吧。\n别忘了写信。\n不会忘的。\n再见，蒂娜。",
+  "titleZh": "你什么时候搬家？"
 }

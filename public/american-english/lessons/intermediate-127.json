@@ -11,79 +11,92 @@
       "id": "intermediate-127-001",
       "text": "Lesson 127 A Shocking Experience",
       "startSec": 3.66,
-      "endSec": 7.84
+      "endSec": 7.84,
+      "zh": "第一百二十七课 骇人的经历"
     },
     {
       "id": "intermediate-127-002",
       "text": "Taking a taxi in a certain Eastern European country can be a shocking experience.",
       "startSec": 8.34,
-      "endSec": 13.96
+      "endSec": 13.96,
+      "zh": "在某个东欧国家打车，可能是段吓人的经历。"
     },
     {
       "id": "intermediate-127-003",
       "text": "It is said that some taxi drivers have metal wires stuck into the passenger seats.",
       "startSec": 14.56,
-      "endSec": 19.82
+      "endSec": 19.82,
+      "zh": "据说有些出租车司机在乘客座位上装了金属丝。"
     },
     {
       "id": "intermediate-127-004",
       "text": "And when a button is pushed, the seat will give you an electric shock.",
       "startSec": 20.42,
-      "endSec": 24.74
+      "endSec": 24.74,
+      "zh": "一按按钮，座位就会电你一下。"
     },
     {
       "id": "intermediate-127-005",
       "text": "These taxi drivers don't do this for fun.",
       "startSec": 25.36,
-      "endSec": 27.98
+      "endSec": 27.98,
+      "zh": "这些司机不是为了好玩。"
     },
     {
       "id": "intermediate-127-006",
       "text": "They do it to tourists who argue about the ridiculous fares they charge.",
       "startSec": 27.98,
-      "endSec": 33.06
+      "endSec": 33.06,
+      "zh": "他们是电那些嫌车费离谱、跟他们理论的游客。"
     },
     {
       "id": "intermediate-127-007",
       "text": "Some drivers charge as much as 10 times the legal fare.",
       "startSec": 33.74,
-      "endSec": 37.54
+      "endSec": 37.54,
+      "zh": "有些司机收的钱高达法定车费的十倍。"
     },
     {
       "id": "intermediate-127-008",
       "text": "They have a secret switch which makes the meters run faster.",
       "startSec": 38.24,
-      "endSec": 42.1
+      "endSec": 42.1,
+      "zh": "他们有个秘密开关，能让计价器跑得更快。"
     },
     {
       "id": "intermediate-127-009",
       "text": "If you refuse to pay, you are really in for a shock.",
       "startSec": 42.66,
-      "endSec": 46.4
+      "endSec": 46.4,
+      "zh": "你要是不肯付，就等着挨电吧。"
     },
     {
       "id": "intermediate-127-010",
       "text": "In one case, a German woman had no choice but to pay $120 US dollars for a $20 ride from the airport.",
       "startSec": 47.24,
-      "endSec": 55.535
+      "endSec": 55.535,
+      "zh": "有一次，一位德国女士从机场进城，二十美元的路程只好付了一百二十美元。"
     },
     {
       "id": "intermediate-127-011",
       "text": "She said that she was really taken for a ride, but what could she do?",
       "startSec": 55.535,
-      "endSec": 60.81
+      "endSec": 60.81,
+      "zh": "她说自己真是被狠狠宰了一刀，可又有什么办法？"
     },
     {
       "id": "intermediate-127-012",
       "text": "Besides the electric shock, she was verbally abused and threatened with physical violence.",
       "startSec": 61.24,
-      "endSec": 66.56
+      "endSec": 66.56,
+      "zh": "除了电击，她还遭到辱骂和人身威胁。"
     },
     {
       "id": "intermediate-127-013",
       "text": "She has only one piece of advice to tourists, take the bus or stay at home.",
       "startSec": 67.18,
-      "endSec": 72.34
+      "endSec": 72.34,
+      "zh": "她给游客的唯一建议是：坐公交，或者待在家里。"
     }
   ],
   "quality": {
@@ -91,5 +104,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "824c19faf690cb65eac0e5635379533db494cc4667262e677dea08aab4885ee6",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十七课 骇人的经历\n在某个东欧国家打车，可能是段吓人的经历。\n据说有些出租车司机在乘客座位上装了金属丝。\n一按按钮，座位就会电你一下。\n这些司机不是为了好玩。\n他们是电那些嫌车费离谱、跟他们理论的游客。\n有些司机收的钱高达法定车费的十倍。\n他们有个秘密开关，能让计价器跑得更快。\n你要是不肯付，就等着挨电吧。\n有一次，一位德国女士从机场进城，二十美元的路程只好付了一百二十美元。\n她说自己真是被狠狠宰了一刀，可又有什么办法？\n除了电击，她还遭到辱骂和人身威胁。\n她给游客的唯一建议是：坐公交，或者待在家里。",
+  "titleZh": "骇人的经历"
 }

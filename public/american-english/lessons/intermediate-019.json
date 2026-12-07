@@ -11,85 +11,99 @@
       "id": "intermediate-019-001",
       "text": "Lesson 19.",
       "startSec": 3.54,
-      "endSec": 4.74
+      "endSec": 4.74,
+      "zh": "第十九课。"
     },
     {
       "id": "intermediate-019-002",
       "text": "Blame it on men.",
       "startSec": 5.24,
-      "endSec": 6.54
+      "endSec": 6.54,
+      "zh": "都怪男人。"
     },
     {
       "id": "intermediate-019-003",
       "text": "What's the real reason women get fat?",
       "startSec": 7.82,
-      "endSec": 10.32
+      "endSec": 10.32,
+      "zh": "女人发胖的真正原因是什么？"
     },
     {
       "id": "intermediate-019-004",
       "text": "It's not chocolate or ice cream.",
       "startSec": 10.64,
-      "endSec": 12.8
+      "endSec": 12.8,
+      "zh": "不是巧克力，也不是冰淇淋。"
     },
     {
       "id": "intermediate-019-005",
       "text": "According to a recent report which was published in London, it's men.",
       "startSec": 13.26,
-      "endSec": 17.76
+      "endSec": 17.76,
+      "zh": "据最近在伦敦发表的一份报告，是男人。"
     },
     {
       "id": "intermediate-019-006",
       "text": "A magazine suggested men have a special warning written on their foreheads.",
       "startSec": 18.28,
-      "endSec": 23.12
+      "endSec": 23.12,
+      "zh": "一本杂志建议在男人额头上写一条特别警告："
     },
     {
       "id": "intermediate-019-007",
       "text": "I can make you fat.",
       "startSec": 23.58,
-      "endSec": 25.02
+      "endSec": 25.02,
+      "zh": "我会让你变胖。"
     },
     {
       "id": "intermediate-019-008",
       "text": "What do you think of that idea?",
       "startSec": 25.5,
-      "endSec": 27.36
+      "endSec": 27.36,
+      "zh": "你觉得这个主意怎么样？"
     },
     {
       "id": "intermediate-019-009",
       "text": "The report claims that when women fall in love, they tend to eat more.",
       "startSec": 27.96,
-      "endSec": 32.6
+      "endSec": 32.6,
+      "zh": "报告称，女人恋爱时往往吃得更多。"
     },
     {
       "id": "intermediate-019-010",
       "text": "When they get married, they cook more.",
       "startSec": 32.96,
-      "endSec": 35.26
+      "endSec": 35.26,
+      "zh": "结婚后，她们做的饭更多。"
     },
     {
       "id": "intermediate-019-011",
       "text": "And when they get pregnant, of course, they gain weight.",
       "startSec": 35.56,
-      "endSec": 38.6
+      "endSec": 38.6,
+      "zh": "怀孕时，体重当然会增加。"
     },
     {
       "id": "intermediate-019-012",
       "text": "They blame it on men.",
       "startSec": 38.9,
-      "endSec": 40.22
+      "endSec": 40.22,
+      "zh": "她们把这一切都怪在男人头上。"
     },
     {
       "id": "intermediate-019-013",
       "text": "So girls, if you want to lose weight, you don't have to go on a diet.",
       "startSec": 40.84,
-      "endSec": 45.46
+      "endSec": 45.46,
+      "zh": "所以姑娘们，想减肥不必节食。"
     },
     {
       "id": "intermediate-019-014",
       "text": "Just dump your boyfriends.",
       "startSec": 45.74,
-      "endSec": 47.36
+      "endSec": 47.36,
+      "zh": "把男朋友甩了就行。"
     }
   ],
   "quality": {
@@ -97,5 +111,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "d60349294e84d6e7b51cff47cbf200731c27ca90089672dab24201b3b9c0f2be",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十九课。\n都怪男人。\n女人发胖的真正原因是什么？\n不是巧克力，也不是冰淇淋。\n据最近在伦敦发表的一份报告，是男人。\n一本杂志建议在男人额头上写一条特别警告：\n我会让你变胖。\n你觉得这个主意怎么样？\n报告称，女人恋爱时往往吃得更多。\n结婚后，她们做的饭更多。\n怀孕时，体重当然会增加。\n她们把这一切都怪在男人头上。\n所以姑娘们，想减肥不必节食。\n把男朋友甩了就行。",
+  "titleZh": "都怪男人"
 }

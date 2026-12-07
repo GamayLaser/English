@@ -11,67 +11,78 @@
       "id": "intermediate-147-001",
       "text": "Lesson 147.",
       "startSec": 3.74,
-      "endSec": 5.42
+      "endSec": 5.42,
+      "zh": "第一百四十七课。"
     },
     {
       "id": "intermediate-147-002",
       "text": "Let experience be the teacher.",
       "startSec": 5.54,
-      "endSec": 7.5
+      "endSec": 7.5,
+      "zh": "让经验成为自己的老师。"
     },
     {
       "id": "intermediate-147-003",
       "text": "It has often been said that there's no better teacher than experience.",
       "startSec": 8.48,
-      "endSec": 12.82
+      "endSec": 12.82,
+      "zh": "常言道，没有比经验更好的老师。"
     },
     {
       "id": "intermediate-147-004",
       "text": "So, how does a student of English learn the language through experience?",
       "startSec": 13.36,
-      "endSec": 17.72
+      "endSec": 17.72,
+      "zh": "那么，学英语的学生怎样通过经验来学这门语言？"
     },
     {
       "id": "intermediate-147-005",
       "text": "Obviously, to experience English, you'll have to use it as often as possible.",
       "startSec": 18.36,
-      "endSec": 23.32
+      "endSec": 23.32,
+      "zh": "显然，要体验英语，你就得尽可能多地使用它。"
     },
     {
       "id": "intermediate-147-006",
       "text": "That is why more and more teachers use role plays, dramas, and field trips to teach English.",
       "startSec": 23.72,
-      "endSec": 30.44
+      "endSec": 30.44,
+      "zh": "所以，越来越多的老师用角色扮演、戏剧和实地活动来教英语。"
     },
     {
       "id": "intermediate-147-007",
       "text": "What you see, hear, and feel will more likely stick in your mind than what you read in a book.",
       "startSec": 31.04,
-      "endSec": 37.24
+      "endSec": 37.24,
+      "zh": "你看到、听到和感受到的东西，比书里读到的更容易记在脑子里。"
     },
     {
       "id": "intermediate-147-008",
       "text": "Should you have the opportunity to take part in a school drama one day, you will probably try to memorize your lines to perfection.",
       "startSec": 38.1,
-      "endSec": 46.54
+      "endSec": 46.54,
+      "zh": "哪天你要是有机会参加学校的戏剧演出，你大概会努力把台词背得一字不差。"
     },
     {
       "id": "intermediate-147-009",
       "text": "If you are anything of an actor, you will probably say your lines with emotion.",
       "startSec": 47.48,
-      "endSec": 52.1
+      "endSec": 52.1,
+      "zh": "你要是有点演员的天分，大概还会带着感情说台词。"
     },
     {
       "id": "intermediate-147-010",
       "text": "In other words, you may experience the use of the language as it is really used in everyday life.",
       "startSec": 52.68,
-      "endSec": 58.9
+      "endSec": 58.9,
+      "zh": "换句话说，你可能体验到语言在日常生活中的真实用法。"
     },
     {
       "id": "intermediate-147-011",
       "text": "So if I were you I would let experience be the teacher.",
       "startSec": 59.16,
-      "endSec": 63.1
+      "endSec": 63.1,
+      "zh": "所以，我要是你，就会让经验当老师。"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "1b3f03d1f252baf359e2c45dcfa5b6c1422ddd00c787230d857f6a627e03d226",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百四十七课。\n让经验成为自己的老师。\n常言道，没有比经验更好的老师。\n那么，学英语的学生怎样通过经验来学这门语言？\n显然，要体验英语，你就得尽可能多地使用它。\n所以，越来越多的老师用角色扮演、戏剧和实地活动来教英语。\n你看到、听到和感受到的东西，比书里读到的更容易记在脑子里。\n哪天你要是有机会参加学校的戏剧演出，你大概会努力把台词背得一字不差。\n你要是有点演员的天分，大概还会带着感情说台词。\n换句话说，你可能体验到语言在日常生活中的真实用法。\n所以，我要是你，就会让经验当老师。",
+  "titleZh": "让经验成为自己的老师"
 }

@@ -11,115 +11,134 @@
       "id": "starter-005-001",
       "text": "Lesson 5.",
       "startSec": 2.22,
-      "endSec": 3.34
+      "endSec": 3.34,
+      "zh": "第五课。"
     },
     {
       "id": "starter-005-002",
       "text": "Occupations.",
       "startSec": 3.68,
-      "endSec": 4.8
+      "endSec": 4.8,
+      "zh": "职业。"
     },
     {
       "id": "starter-005-003",
       "text": "Part A.",
       "startSec": 5.28,
-      "endSec": 6.08
+      "endSec": 6.08,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-005-004",
       "text": "Excuse me, Mr. Lee.",
       "startSec": 8.66,
-      "endSec": 10.14
+      "endSec": 10.14,
+      "zh": "打扰一下，李先生。"
     },
     {
       "id": "starter-005-005",
       "text": "This is Ms. Lin.",
       "startSec": 10.24,
-      "endSec": 11.42
+      "endSec": 11.42,
+      "zh": "这位是林女士。"
     },
     {
       "id": "starter-005-006",
       "text": "How do you do, Ms. Lin?",
       "startSec": 12.04,
-      "endSec": 13.56
+      "endSec": 13.56,
+      "zh": "您好，林女士。"
     },
     {
       "id": "starter-005-007",
       "text": "How do you do?",
       "startSec": 14.0,
-      "endSec": 14.86
+      "endSec": 14.86,
+      "zh": "您好。"
     },
     {
       "id": "starter-005-008",
       "text": "Ms. Lin works for IBM.",
       "startSec": 16.02,
-      "endSec": 17.92
+      "endSec": 17.92,
+      "zh": "林女士在 IBM 工作。"
     },
     {
       "id": "starter-005-009",
       "text": "What a coincidence.",
       "startSec": 18.42,
-      "endSec": 19.64
+      "endSec": 19.64,
+      "zh": "真巧。"
     },
     {
       "id": "starter-005-010",
       "text": "I work in a computer company, too.",
       "startSec": 20.04,
-      "endSec": 22.08
+      "endSec": 22.08,
+      "zh": "我也在一家电脑公司工作。"
     },
     {
       "id": "starter-005-011",
       "text": "Part B.",
       "startSec": 23.88,
-      "endSec": 24.52
+      "endSec": 24.52,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-005-012",
       "text": "Hi, Tom.",
       "startSec": 26.62,
-      "endSec": 27.4
+      "endSec": 27.4,
+      "zh": "嗨，汤姆。"
     },
     {
       "id": "starter-005-013",
       "text": "I'd like you to meet my friend, Sal.",
       "startSec": 28.14,
-      "endSec": 30.24
+      "endSec": 30.24,
+      "zh": "我想让你认识一下我的朋友萨尔。"
     },
     {
       "id": "starter-005-014",
       "text": "Pleased to meet you, Sal.",
       "startSec": 30.96,
-      "endSec": 32.56
+      "endSec": 32.56,
+      "zh": "很高兴认识你，萨尔。"
     },
     {
       "id": "starter-005-015",
       "text": "Same here.",
       "startSec": 32.88,
-      "endSec": 33.76
+      "endSec": 33.76,
+      "zh": "我也很高兴认识你。"
     },
     {
       "id": "starter-005-016",
       "text": "So, what do you do, Sal?",
       "startSec": 35.14,
-      "endSec": 37.24
+      "endSec": 37.24,
+      "zh": "那你是做什么工作的，萨尔？"
     },
     {
       "id": "starter-005-017",
       "text": "I'm a secretary.",
       "startSec": 37.72,
-      "endSec": 39.0
+      "endSec": 39.0,
+      "zh": "我是秘书。"
     },
     {
       "id": "starter-005-018",
       "text": "What about you?",
       "startSec": 39.24,
-      "endSec": 40.24
+      "endSec": 40.24,
+      "zh": "你呢？"
     },
     {
       "id": "starter-005-019",
       "text": "I'm a pilot.",
       "startSec": 40.96,
-      "endSec": 41.94
+      "endSec": 41.94,
+      "zh": "我是飞行员。"
     }
   ],
   "quality": {
@@ -127,5 +146,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "2a389cb8fb1418738a073f356219abac2cc9e6efc74aec1822a924e547305475",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五课。\n职业。\nA 部分。\n打扰一下，李先生。\n这位是林女士。\n您好，林女士。\n您好。\n林女士在 IBM 工作。\n真巧。\n我也在一家电脑公司工作。\nB 部分。\n嗨，汤姆。\n我想让你认识一下我的朋友萨尔。\n很高兴认识你，萨尔。\n我也很高兴认识你。\n那你是做什么工作的，萨尔？\n我是秘书。\n你呢？\n我是飞行员。",
+  "titleZh": "职业"
 }

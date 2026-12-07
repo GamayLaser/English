@@ -11,61 +11,71 @@
       "id": "intermediate-089-001",
       "text": "Lesson 89, AIDS.",
       "startSec": 4.22,
-      "endSec": 6.64
+      "endSec": 6.64,
+      "zh": "第八十九课，艾滋病。"
     },
     {
       "id": "intermediate-089-002",
       "text": "Each day, more than 6,000 people around the world fall victim to HIV.",
       "startSec": 7.96,
-      "endSec": 13.02
+      "endSec": 13.02,
+      "zh": "每天，全世界有六千多人感染艾滋病病毒。"
     },
     {
       "id": "intermediate-089-003",
       "text": "That's how serious the problem is.",
       "startSec": 13.66,
-      "endSec": 15.52
+      "endSec": 15.52,
+      "zh": "问题就是这么严重。"
     },
     {
       "id": "intermediate-089-004",
       "text": "The World Health Organization has estimated that about 17 million people have already been infected with this disease.",
       "startSec": 16.28,
-      "endSec": 23.3
+      "endSec": 23.3,
+      "zh": "世界卫生组织估计，已有约一千七百万人感染了这种病。"
     },
     {
       "id": "intermediate-089-005",
       "text": "The news is that the virus is now spreading fastest in Asia.",
       "startSec": 23.92,
-      "endSec": 27.52
+      "endSec": 27.52,
+      "zh": "最新消息是，病毒目前在亚洲传播得最快。"
     },
     {
       "id": "intermediate-089-006",
       "text": "It's high time some steps were taken.",
       "startSec": 27.92,
-      "endSec": 30.0
+      "endSec": 30.0,
+      "zh": "现在该采取行动了。"
     },
     {
       "id": "intermediate-089-007",
       "text": "Two proven methods should be followed.",
       "startSec": 31.88,
-      "endSec": 33.9
+      "endSec": 33.9,
+      "zh": "有两种经过验证的办法值得采用。"
     },
     {
       "id": "intermediate-089-008",
       "text": "One way is to teach people how to avoid catching the virus sexually through condom promotion.",
       "startSec": 34.46,
-      "endSec": 39.54
+      "endSec": 39.54,
+      "zh": "一是推广安全套，教人如何避免通过性接触感染病毒。"
     },
     {
       "id": "intermediate-089-009",
       "text": "The other way is to encourage people to stop having casual sex.",
       "startSec": 40.28,
-      "endSec": 44.3
+      "endSec": 44.3,
+      "zh": "二是鼓励人们停止随意的性行为。"
     },
     {
       "id": "intermediate-089-010",
       "text": "A word to the wise is sufficient, so don't take this warning lightly.",
       "startSec": 45.0,
-      "endSec": 49.06
+      "endSec": 49.06,
+      "zh": "对聪明人只需提个醒，所以别把这个警告当耳旁风。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "360562d530683fc0d833bd7528c037bfbf5b3e0a108c9b3803a74836f2a9185c",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八十九课，艾滋病。\n每天，全世界有六千多人感染艾滋病病毒。\n问题就是这么严重。\n世界卫生组织估计，已有约一千七百万人感染了这种病。\n最新消息是，病毒目前在亚洲传播得最快。\n现在该采取行动了。\n有两种经过验证的办法值得采用。\n一是推广安全套，教人如何避免通过性接触感染病毒。\n二是鼓励人们停止随意的性行为。\n对聪明人只需提个醒，所以别把这个警告当耳旁风。",
+  "titleZh": "艾滋病"
 }

@@ -11,61 +11,71 @@
       "id": "intermediate-079-001",
       "text": "Lesson 79.",
       "startSec": 3.28,
-      "endSec": 4.7
+      "endSec": 4.7,
+      "zh": "第七十九课。"
     },
     {
       "id": "intermediate-079-002",
       "text": "The weaker sex?",
       "startSec": 5.12,
-      "endSec": 6.16
+      "endSec": 6.16,
+      "zh": "女人是弱者？"
     },
     {
       "id": "intermediate-079-003",
       "text": "Who says that women are the weaker sex?",
       "startSec": 7.58,
-      "endSec": 10.1
+      "endSec": 10.1,
+      "zh": "谁说女人是弱者？"
     },
     {
       "id": "intermediate-079-004",
       "text": "16-year-old Kelly Williams from St. Petersburg, Florida is the first female wrestler to fight against boys and beat them.",
       "startSec": 10.64,
-      "endSec": 18.64
+      "endSec": 18.64,
+      "zh": "佛罗里达州圣彼得堡十六岁的凯莉·威廉姆斯，是第一个跟男生摔跤并把他们摔倒的女选手。"
     },
     {
       "id": "intermediate-079-005",
       "text": "Who would have thought that possible not so very long ago?",
       "startSec": 19.08,
-      "endSec": 22.66
+      "endSec": 22.66,
+      "zh": "不久以前，谁能想到会有这种事？"
     },
     {
       "id": "intermediate-079-006",
       "text": "Her success, though, has angered some people.",
       "startSec": 22.98,
-      "endSec": 25.84
+      "endSec": 25.84,
+      "zh": "不过，她的成功惹恼了一些人。"
     },
     {
       "id": "intermediate-079-007",
       "text": "They say she should have been banned from wrestling because it will cause the boys to think impure thoughts.",
       "startSec": 26.3,
-      "endSec": 33.36
+      "endSec": 33.36,
+      "zh": "他们说应该禁止她参加摔跤，因为那会让男生起邪念。"
     },
     {
       "id": "intermediate-079-008",
       "text": "When asked about this, Kelly said, people live in their own worlds and nobody has the right to force their values on others.",
       "startSec": 33.78,
-      "endSec": 42.12
+      "endSec": 42.12,
+      "zh": "被问及此事时，凯莉说：人各有自己的世界，谁也无权把自己的价值观强加于人。"
     },
     {
       "id": "intermediate-079-009",
       "text": "Should women be allowed to wrestle with men in competition?",
       "startSec": 42.62,
-      "endSec": 46.02
+      "endSec": 46.02,
+      "zh": "该不该允许女性在比赛中跟男性摔跤？"
     },
     {
       "id": "intermediate-079-010",
       "text": "What do you think?",
       "startSec": 46.34,
-      "endSec": 47.3
+      "endSec": 47.3,
+      "zh": "你怎么看？"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "5db4b9d338ceef8a90a9cbae2eae577ef264c2951793ef43735cd56e6703806d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十九课。\n女人是弱者？\n谁说女人是弱者？\n佛罗里达州圣彼得堡十六岁的凯莉·威廉姆斯，是第一个跟男生摔跤并把他们摔倒的女选手。\n不久以前，谁能想到会有这种事？\n不过，她的成功惹恼了一些人。\n他们说应该禁止她参加摔跤，因为那会让男生起邪念。\n被问及此事时，凯莉说：人各有自己的世界，谁也无权把自己的价值观强加于人。\n该不该允许女性在比赛中跟男性摔跤？\n你怎么看？",
+  "titleZh": "女人是弱者?"
 }

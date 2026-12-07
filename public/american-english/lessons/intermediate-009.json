@@ -11,61 +11,71 @@
       "id": "intermediate-009-001",
       "text": "Lesson 9.",
       "startSec": 3.36,
-      "endSec": 4.38
+      "endSec": 4.38,
+      "zh": "第九课。"
     },
     {
       "id": "intermediate-009-002",
       "text": "Be Thoughtful.",
       "startSec": 4.74,
-      "endSec": 5.82
+      "endSec": 5.82,
+      "zh": "为别人着想。"
     },
     {
       "id": "intermediate-009-003",
       "text": "Being thoughtful simply means thinking of others before yourself.",
       "startSec": 7.1,
-      "endSec": 11.06
+      "endSec": 11.06,
+      "zh": "为别人着想，说白了就是先想到别人，再想到自己。"
     },
     {
       "id": "intermediate-009-004",
       "text": "What you say or do will have an effect on others, so it is important that you think before you say or do anything.",
       "startSec": 11.6,
-      "endSec": 19.1
+      "endSec": 19.1,
+      "zh": "你的一言一行都会影响别人，所以说话做事之前先想一想，这很重要。"
     },
     {
       "id": "intermediate-009-005",
       "text": "In this way, you can avoid hurting others' feelings.",
       "startSec": 19.68,
-      "endSec": 22.78
+      "endSec": 22.78,
+      "zh": "这样，你就能避免伤害别人的感情。"
     },
     {
       "id": "intermediate-009-006",
       "text": "Moreover, a thoughtless act or remark can spoil a perfect relationship.",
       "startSec": 23.18,
-      "endSec": 28.24
+      "endSec": 28.24,
+      "zh": "而且，一个轻率的举动或一句话，就可能毁掉一段完美的关系。"
     },
     {
       "id": "intermediate-009-007",
       "text": "Remember these rules.",
       "startSec": 28.92,
-      "endSec": 30.28
+      "endSec": 30.28,
+      "zh": "记住这些准则。"
     },
     {
       "id": "intermediate-009-008",
       "text": "If you don't have anything nice to say, don't say anything.",
       "startSec": 30.78,
-      "endSec": 34.24
+      "endSec": 34.24,
+      "zh": "如果没什么好话可说，就什么也别说。"
     },
     {
       "id": "intermediate-009-009",
       "text": "Likewise, if you think what you do will hurt others, don't do it.",
       "startSec": 34.66,
-      "endSec": 39.1
+      "endSec": 39.1,
+      "zh": "同样，如果你觉得自己的做法会伤害别人，就别做。"
     },
     {
       "id": "intermediate-009-010",
       "text": "After all, what goes around comes around.",
       "startSec": 39.54,
-      "endSec": 42.12
+      "endSec": 42.12,
+      "zh": "毕竟，善有善报，恶有恶报。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "9c719b6d34b03c54147419a1bd59af475c352e79e709cb1cc01283281bd40575",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九课。\n为别人着想。\n为别人着想，说白了就是先想到别人，再想到自己。\n你的一言一行都会影响别人，所以说话做事之前先想一想，这很重要。\n这样，你就能避免伤害别人的感情。\n而且，一个轻率的举动或一句话，就可能毁掉一段完美的关系。\n记住这些准则。\n如果没什么好话可说，就什么也别说。\n同样，如果你觉得自己的做法会伤害别人，就别做。\n毕竟，善有善报，恶有恶报。",
+  "titleZh": "为别人着想"
 }

@@ -11,61 +11,71 @@
       "id": "intermediate-069-001",
       "text": "Lesson 69,",
       "startSec": 3.62,
-      "endSec": 5.14
+      "endSec": 5.14,
+      "zh": "第六十九课，"
     },
     {
       "id": "intermediate-069-002",
       "text": "mean what you say.",
       "startSec": 5.48,
-      "endSec": 6.96
+      "endSec": 6.96,
+      "zh": "说话算话。"
     },
     {
       "id": "intermediate-069-003",
       "text": "Some people say that promises are made to be broken.",
       "startSec": 7.94,
-      "endSec": 11.38
+      "endSec": 11.38,
+      "zh": "有人说，承诺就是为了被打破而存在的。"
     },
     {
       "id": "intermediate-069-004",
       "text": "That certainly seems to be true in this cutthroat society that we live in.",
       "startSec": 11.86,
-      "endSec": 16.52
+      "endSec": 16.52,
+      "zh": "在我们这个竞争残酷的社会里，这话似乎确实不假。"
     },
     {
       "id": "intermediate-069-005",
       "text": "But if you break your promise, you will ruin your reputation, and no one will trust you anymore.",
       "startSec": 16.98,
-      "endSec": 23.4
+      "endSec": 23.4,
+      "zh": "可你要是食言，就会毁了自己的名声，再也没人信任你。"
     },
     {
       "id": "intermediate-069-006",
       "text": "So whenever we say, I give you my word, we should mean it.",
       "startSec": 23.92,
-      "endSec": 28.08
+      "endSec": 28.08,
+      "zh": "所以，每当我说“我向你保证”，就该说到做到。"
     },
     {
       "id": "intermediate-069-007",
       "text": "There is nothing worse than to be let down by others because they have not kept their promises.",
       "startSec": 28.44,
-      "endSec": 34.3
+      "endSec": 34.3,
+      "zh": "没有比被人辜负更糟的事了，因为他们没有守约。"
     },
     {
       "id": "intermediate-069-008",
       "text": "In fact, it isn't so difficult to keep promises.",
       "startSec": 34.8,
-      "endSec": 38.22
+      "endSec": 38.22,
+      "zh": "其实，守承诺并不那么难。"
     },
     {
       "id": "intermediate-069-009",
       "text": "Just remember never to promise anything we are not sure we can live up to.",
       "startSec": 38.64,
-      "endSec": 43.72
+      "endSec": 43.72,
+      "zh": "只要记住：没把握做到的事，绝不轻易许诺。"
     },
     {
       "id": "intermediate-069-010",
       "text": "In short, therefore, to be trustworthy, we should always say what we mean and mean what we say.",
       "startSec": 44.12,
-      "endSec": 50.84
+      "endSec": 50.84,
+      "zh": "总之，要想值得信赖，就该言出必行、言行一致。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "ce6e8ccf44eb55244d06e25d0eeefbecf646d8e6ae29fd26684d6472d792a289",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十九课，\n说话算话。\n有人说，承诺就是为了被打破而存在的。\n在我们这个竞争残酷的社会里，这话似乎确实不假。\n可你要是食言，就会毁了自己的名声，再也没人信任你。\n所以，每当我说“我向你保证”，就该说到做到。\n没有比被人辜负更糟的事了，因为他们没有守约。\n其实，守承诺并不那么难。\n只要记住：没把握做到的事，绝不轻易许诺。\n总之，要想值得信赖，就该言出必行、言行一致。",
+  "titleZh": "说话算话"
 }

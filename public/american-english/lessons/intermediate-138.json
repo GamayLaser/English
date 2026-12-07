@@ -11,109 +11,127 @@
       "id": "intermediate-138-001",
       "text": "Lesson 138.",
       "startSec": 4.28,
-      "endSec": 5.8
+      "endSec": 5.8,
+      "zh": "第一百三十八课。"
     },
     {
       "id": "intermediate-138-002",
       "text": "Don't catch a cold.",
       "startSec": 6.1,
-      "endSec": 7.38
+      "endSec": 7.38,
+      "zh": "小心不要感冒了。"
     },
     {
       "id": "intermediate-138-003",
       "text": "Angela bumps into her old friend Ben on the street.",
       "startSec": 8.5,
-      "endSec": 11.88
+      "endSec": 11.88,
+      "zh": "安吉拉在街上碰见老朋友本。"
     },
     {
       "id": "intermediate-138-004",
       "text": "Hey, Ben, you look as if you need a haircut.",
       "startSec": 13.44,
-      "endSec": 16.14
+      "endSec": 16.14,
+      "zh": "嘿，本，你看起来该理发了。"
     },
     {
       "id": "intermediate-138-005",
       "text": "Yeah, I will be wearing pigtails soon if I don't get my haircut.",
       "startSec": 17.6,
-      "endSec": 21.26
+      "endSec": 21.26,
+      "zh": "是啊，再不理，我快扎起辫子了。"
     },
     {
       "id": "intermediate-138-006",
       "text": "But I hate going to the barbers.",
       "startSec": 21.7,
-      "endSec": 23.94
+      "endSec": 23.94,
+      "zh": "可我讨厌上理发厅。"
     },
     {
       "id": "intermediate-138-007",
       "text": "Why don't you get a crew cut?",
       "startSec": 24.36,
-      "endSec": 25.87
+      "endSec": 25.87,
+      "zh": "你怎么不剪个平头？"
     },
     {
       "id": "intermediate-138-008",
       "text": "That way you won't need to go to the barbers so often.",
       "startSec": 25.87,
-      "endSec": 29.16
+      "endSec": 29.16,
+      "zh": "那样就不用常去理发厅了。"
     },
     {
       "id": "intermediate-138-009",
       "text": "Better still, maybe I should go around bald, right?",
       "startSec": 29.52,
-      "endSec": 32.63
+      "endSec": 32.63,
+      "zh": "更好的是，我干脆剃个光头，对吧？"
     },
     {
       "id": "intermediate-138-010",
       "text": "Hey, that's cool.",
       "startSec": 32.63,
-      "endSec": 33.87
+      "endSec": 33.87,
+      "zh": "嘿，那挺酷。"
     },
     {
       "id": "intermediate-138-011",
       "text": "You bet.",
       "startSec": 33.87,
-      "endSec": 34.94
+      "endSec": 34.94,
+      "zh": "那当然。"
     },
     {
       "id": "intermediate-138-012",
       "text": "That'll be so cool.",
       "startSec": 35.2,
-      "endSec": 36.5
+      "endSec": 36.5,
+      "zh": "那会很酷。"
     },
     {
       "id": "intermediate-138-013",
       "text": "I might catch a cold.",
       "startSec": 36.9,
-      "endSec": 38.08
+      "endSec": 38.08,
+      "zh": "我可能会感冒。"
     },
     {
       "id": "intermediate-138-014",
       "text": "No problem.",
       "startSec": 38.26,
-      "endSec": 39.05
+      "endSec": 39.05,
+      "zh": "没问题。"
     },
     {
       "id": "intermediate-138-015",
       "text": "Just wear a wig.",
       "startSec": 39.05,
-      "endSec": 40.08
+      "endSec": 40.08,
+      "zh": "戴个假发就行。"
     },
     {
       "id": "intermediate-138-016",
       "text": "You know, Angela, you do actually have a sense of humor.",
       "startSec": 40.8,
-      "endSec": 44.52
+      "endSec": 44.52,
+      "zh": "安吉拉，你还真有幽默感。"
     },
     {
       "id": "intermediate-138-017",
       "text": "Well, when it comes to talking about your hair, what could be funnier?",
       "startSec": 44.84,
-      "endSec": 48.64
+      "endSec": 48.64,
+      "zh": "聊到你的头发，还有比这更好笑的吗？"
     },
     {
       "id": "intermediate-138-018",
       "text": "Get out of here, you clown.",
       "startSec": 49.0,
-      "endSec": 50.651
+      "endSec": 50.651,
+      "zh": "滚开，你这小丑。"
     }
   ],
   "quality": {
@@ -121,5 +139,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "16e498238a3a8314f23afa8487c3aaa675b03081cb293b6ce8ee8d1b676fcc1d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十八课。\n小心不要感冒了。\n安吉拉在街上碰见老朋友本。\n嘿，本，你看起来该理发了。\n是啊，再不理，我快扎起辫子了。\n可我讨厌上理发厅。\n你怎么不剪个平头？\n那样就不用常去理发厅了。\n更好的是，我干脆剃个光头，对吧？\n嘿，那挺酷。\n那当然。\n那会很酷。\n我可能会感冒。\n没问题。\n戴个假发就行。\n安吉拉，你还真有幽默感。\n聊到你的头发，还有比这更好笑的吗？\n滚开，你这小丑。",
+  "titleZh": "小心不要感冒了"
 }

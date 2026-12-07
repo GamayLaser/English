@@ -11,97 +11,113 @@
       "id": "intermediate-117-001",
       "text": "Lesson 117.",
       "startSec": 4.08,
-      "endSec": 6.06
+      "endSec": 6.06,
+      "zh": "第一百一十七课。"
     },
     {
       "id": "intermediate-117-002",
       "text": "Cheer up!",
       "startSec": 6.98,
-      "endSec": 7.84
+      "endSec": 7.84,
+      "zh": "高兴点吧！"
     },
     {
       "id": "intermediate-117-003",
       "text": "Grouchy people are always complaining for no reason.",
       "startSec": 9.14,
-      "endSec": 12.34
+      "endSec": 12.34,
+      "zh": "爱发牢骚的人总是无缘无故地抱怨。"
     },
     {
       "id": "intermediate-117-004",
       "text": "Do you have a husband or boyfriend like that?",
       "startSec": 12.9,
-      "endSec": 15.08
+      "endSec": 15.08,
+      "zh": "你有没有这样的丈夫或男朋友？"
     },
     {
       "id": "intermediate-117-005",
       "text": "Is he driving you crazy with his complaints?",
       "startSec": 15.52,
-      "endSec": 17.84
+      "endSec": 17.84,
+      "zh": "他的抱怨是不是快把你逼疯了？"
     },
     {
       "id": "intermediate-117-006",
       "text": "Don't worry.",
       "startSec": 18.36,
-      "endSec": 19.12
+      "endSec": 19.12,
+      "zh": "别担心。"
     },
     {
       "id": "intermediate-117-007",
       "text": "Cheer up!",
       "startSec": 19.32,
-      "endSec": 20.02
+      "endSec": 20.02,
+      "zh": "高兴点！"
     },
     {
       "id": "intermediate-117-008",
       "text": "There's still some hope.",
       "startSec": 20.32,
-      "endSec": 21.6
+      "endSec": 21.6,
+      "zh": "还有希望。"
     },
     {
       "id": "intermediate-117-009",
       "text": "A recent medical report says that doctors have found a cure.",
       "startSec": 22.14,
-      "endSec": 26.06
+      "endSec": 26.06,
+      "zh": "最近一份医学报告说，医生找到了疗法。"
     },
     {
       "id": "intermediate-117-010",
       "text": "They say that some men are grouchy because they have a physical problem.",
       "startSec": 26.62,
-      "endSec": 30.34
+      "endSec": 30.34,
+      "zh": "他们说，有些男人爱发牢骚是因为身体有毛病。"
     },
     {
       "id": "intermediate-117-011",
       "text": "In other words, they are sick.",
       "startSec": 30.76,
-      "endSec": 32.44
+      "endSec": 32.44,
+      "zh": "换句话说，他们病了。"
     },
     {
       "id": "intermediate-117-012",
       "text": "They need medical help.",
       "startSec": 32.74,
-      "endSec": 34.06
+      "endSec": 34.06,
+      "zh": "他们需要治疗。"
     },
     {
       "id": "intermediate-117-013",
       "text": "So the next time your better half is grouchy, don't just sit there.",
       "startSec": 34.9,
-      "endSec": 38.86
+      "endSec": 38.86,
+      "zh": "所以下次你另一半又发牢骚，别只是坐在那儿。"
     },
     {
       "id": "intermediate-117-014",
       "text": "Take him to the doctors.",
       "startSec": 39.14,
-      "endSec": 40.4
+      "endSec": 40.4,
+      "zh": "带他去看医生。"
     },
     {
       "id": "intermediate-117-015",
       "text": "There's one strange thing about the report, though.",
       "startSec": 40.84,
-      "endSec": 43.22
+      "endSec": 43.22,
+      "zh": "不过报告里有一件怪事。"
     },
     {
       "id": "intermediate-117-016",
       "text": "It doesn't say anything about grouchy girlfriends or wives.",
       "startSec": 43.58,
-      "endSec": 46.86
+      "endSec": 46.86,
+      "zh": "它对爱发牢骚的女朋友或妻子只字未提。"
     }
   ],
   "quality": {
@@ -109,5 +125,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "daebaa695fe14061c8ac67404713b7e957183f5a65eef04e93e5f213a181815c",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十七课。\n高兴点吧！\n爱发牢骚的人总是无缘无故地抱怨。\n你有没有这样的丈夫或男朋友？\n他的抱怨是不是快把你逼疯了？\n别担心。\n高兴点！\n还有希望。\n最近一份医学报告说，医生找到了疗法。\n他们说，有些男人爱发牢骚是因为身体有毛病。\n换句话说，他们病了。\n他们需要治疗。\n所以下次你另一半又发牢骚，别只是坐在那儿。\n带他去看医生。\n不过报告里有一件怪事。\n它对爱发牢骚的女朋友或妻子只字未提。",
+  "titleZh": "高兴点吧!"
 }

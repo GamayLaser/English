@@ -11,97 +11,113 @@
       "id": "starter-002-001",
       "text": "Lesson 2, courtesy,",
       "startSec": 1.84,
-      "endSec": 4.08
+      "endSec": 4.08,
+      "zh": "第二课，礼貌。"
     },
     {
       "id": "starter-002-002",
       "text": "part A.",
       "startSec": 4.64,
-      "endSec": 5.42
+      "endSec": 5.42,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-002-003",
       "text": "Excuse me, are you Anne?",
       "startSec": 6.52,
-      "endSec": 9.08
+      "endSec": 9.08,
+      "zh": "打扰一下，请问你是安妮吗？"
     },
     {
       "id": "starter-002-004",
       "text": "No, I'm not.",
       "startSec": 9.46,
-      "endSec": 10.86
+      "endSec": 10.86,
+      "zh": "不，我不是。"
     },
     {
       "id": "starter-002-005",
       "text": "Oh, I'm sorry.",
       "startSec": 11.58,
-      "endSec": 12.64
+      "endSec": 12.64,
+      "zh": "哦，抱歉。"
     },
     {
       "id": "starter-002-006",
       "text": "Who's Anne?",
       "startSec": 12.98,
-      "endSec": 14.04
+      "endSec": 14.04,
+      "zh": "安妮是谁？"
     },
     {
       "id": "starter-002-007",
       "text": "She is.",
       "startSec": 14.34,
-      "endSec": 15.22
+      "endSec": 15.22,
+      "zh": "她是安妮。"
     },
     {
       "id": "starter-002-008",
       "text": "Thank you.",
       "startSec": 15.52,
-      "endSec": 16.22
+      "endSec": 16.22,
+      "zh": "谢谢。"
     },
     {
       "id": "starter-002-009",
       "text": "You're welcome.",
       "startSec": 16.5,
-      "endSec": 17.46
+      "endSec": 17.46,
+      "zh": "不客气。"
     },
     {
       "id": "starter-002-010",
       "text": "Part B.",
       "startSec": 21.12,
-      "endSec": 22.12
+      "endSec": 22.12,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-002-011",
       "text": "Hi, I'm Tom.",
       "startSec": 24.14,
-      "endSec": 25.98
+      "endSec": 25.98,
+      "zh": "嗨，我是汤姆。"
     },
     {
       "id": "starter-002-012",
       "text": "I beg your pardon?",
       "startSec": 26.48,
-      "endSec": 27.72
+      "endSec": 27.72,
+      "zh": "请再说一遍好吗？"
     },
     {
       "id": "starter-002-013",
       "text": "I'm Tom.",
       "startSec": 28.38,
-      "endSec": 29.2
+      "endSec": 29.2,
+      "zh": "我是汤姆。"
     },
     {
       "id": "starter-002-014",
       "text": "Oh, hi Tom, I'm May.",
       "startSec": 29.7,
-      "endSec": 32.1
+      "endSec": 32.1,
+      "zh": "哦，嗨，汤姆，我是梅。"
     },
     {
       "id": "starter-002-015",
       "text": "Nice to meet you May.",
       "startSec": 32.76,
-      "endSec": 33.885
+      "endSec": 33.885,
+      "zh": "很高兴认识你，梅。"
     },
     {
       "id": "starter-002-016",
       "text": "Pleased to meet you!",
       "startSec": 33.885,
-      "endSec": 35.61
+      "endSec": 35.61,
+      "zh": "很高兴认识你！"
     }
   ],
   "quality": {
@@ -109,5 +125,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "bdd75166f33aa09e797f5b63c1516574919b08bc4fb15d047be2faa7b8a2add6",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二课，礼貌。\nA 部分。\n打扰一下，请问你是安妮吗？\n不，我不是。\n哦，抱歉。\n安妮是谁？\n她是安妮。\n谢谢。\n不客气。\nB 部分。\n嗨，我是汤姆。\n请再说一遍好吗？\n我是汤姆。\n哦，嗨，汤姆，我是梅。\n很高兴认识你，梅。\n很高兴认识你！",
+  "titleZh": "礼貌"
 }

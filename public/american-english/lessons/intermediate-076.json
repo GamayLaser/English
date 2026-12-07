@@ -11,103 +11,120 @@
       "id": "intermediate-076-001",
       "text": "Lesson 76.",
       "startSec": 3.58,
-      "endSec": 5.0
+      "endSec": 5.0,
+      "zh": "第七十六课。"
     },
     {
       "id": "intermediate-076-002",
       "text": "Live and Let Live.",
       "startSec": 5.42,
-      "endSec": 6.96
+      "endSec": 6.96,
+      "zh": "自己活也让别人活。"
     },
     {
       "id": "intermediate-076-003",
       "text": "Paul and Wendy are talking about the Amish.",
       "startSec": 8.38,
-      "endSec": 11.14
+      "endSec": 11.14,
+      "zh": "保罗和温迪在聊亚米希人。"
     },
     {
       "id": "intermediate-076-004",
       "text": "What do you plan to do in the summer, Wendy?",
       "startSec": 12.2,
-      "endSec": 14.44
+      "endSec": 14.44,
+      "zh": "温迪，你暑假打算做什么？"
     },
     {
       "id": "intermediate-076-005",
       "text": "To be frank, I haven't made any plans.",
       "startSec": 14.74,
-      "endSec": 17.42
+      "endSec": 17.42,
+      "zh": "老实说，我还没什么计划。"
     },
     {
       "id": "intermediate-076-006",
       "text": "What about you?",
       "startSec": 17.64,
-      "endSec": 18.5
+      "endSec": 18.5,
+      "zh": "你呢？"
     },
     {
       "id": "intermediate-076-007",
       "text": "I'm thinking of going to Indiana.",
       "startSec": 19.14,
-      "endSec": 21.02
+      "endSec": 21.02,
+      "zh": "我想去印第安纳。"
     },
     {
       "id": "intermediate-076-008",
       "text": "What on earth for?",
       "startSec": 21.32,
-      "endSec": 22.62
+      "endSec": 22.62,
+      "zh": "到底为什么？"
     },
     {
       "id": "intermediate-076-009",
       "text": "To tell the truth, I want to see how the Amish people live.",
       "startSec": 23.22,
-      "endSec": 27.24
+      "endSec": 27.24,
+      "zh": "说实话，我想看看亚米希人怎么生活。"
     },
     {
       "id": "intermediate-076-010",
       "text": "What for?",
       "startSec": 27.54,
-      "endSec": 28.42
+      "endSec": 28.42,
+      "zh": "图什么？"
     },
     {
       "id": "intermediate-076-011",
       "text": "From what I hear, they're boring people.",
       "startSec": 28.76,
-      "endSec": 31.3
+      "endSec": 31.3,
+      "zh": "我听说他们很无趣。"
     },
     {
       "id": "intermediate-076-012",
       "text": "To be honest, I think they're kind of weird.",
       "startSec": 31.64,
-      "endSec": 34.38
+      "endSec": 34.38,
+      "zh": "老实说，我觉得他们有点怪。"
     },
     {
       "id": "intermediate-076-013",
       "text": "Nonsense!",
       "startSec": 34.74,
-      "endSec": 35.58
+      "endSec": 35.58,
+      "zh": "胡说！"
     },
     {
       "id": "intermediate-076-014",
       "text": "In fact, their simple way of life is quite appealing to me.",
       "startSec": 36.06,
-      "endSec": 39.54
+      "endSec": 39.54,
+      "zh": "其实，他们简单的生活方式对我挺有吸引力。"
     },
     {
       "id": "intermediate-076-015",
       "text": "Well, to each their own, I guess.",
       "startSec": 39.78,
-      "endSec": 42.02
+      "endSec": 42.02,
+      "zh": "人各有志吧。"
     },
     {
       "id": "intermediate-076-016",
       "text": "Exactly.",
       "startSec": 42.5,
-      "endSec": 43.22
+      "endSec": 43.22,
+      "zh": "正是。"
     },
     {
       "id": "intermediate-076-017",
       "text": "I wish more people would just live and let live.",
       "startSec": 43.6,
-      "endSec": 46.26
+      "endSec": 46.26,
+      "zh": "但愿更多人能自己活也让别人活。"
     }
   ],
   "quality": {
@@ -115,5 +132,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "a1192e50def4e13ed1f04ba7da7d2430444b911989bafb587d51ab25839fb6d3",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十六课。\n自己活也让别人活。\n保罗和温迪在聊亚米希人。\n温迪，你暑假打算做什么？\n老实说，我还没什么计划。\n你呢？\n我想去印第安纳。\n到底为什么？\n说实话，我想看看亚米希人怎么生活。\n图什么？\n我听说他们很无趣。\n老实说，我觉得他们有点怪。\n胡说！\n其实，他们简单的生活方式对我挺有吸引力。\n人各有志吧。\n正是。\n但愿更多人能自己活也让别人活。",
+  "titleZh": "自己活也让别人活"
 }

@@ -11,43 +11,50 @@
       "id": "beginner-056-001",
       "text": "Lesson 56.",
       "startSec": 1.06,
-      "endSec": 2.38
+      "endSec": 2.38,
+      "zh": "第五十六课。"
     },
     {
       "id": "beginner-056-002",
       "text": "I want the cheaper one.",
       "startSec": 3.04,
-      "endSec": 4.62
+      "endSec": 4.62,
+      "zh": "我要买便宜的那块。"
     },
     {
       "id": "beginner-056-003",
       "text": "Why is this watch more expensive than that one?",
       "startSec": 6.36,
-      "endSec": 9.42
+      "endSec": 9.42,
+      "zh": "为什么这块表比那块贵？"
     },
     {
       "id": "beginner-056-004",
       "text": "Because its brand name is more famous.",
       "startSec": 9.82,
-      "endSec": 12.16
+      "endSec": 12.16,
+      "zh": "因为它的牌子更有名。"
     },
     {
       "id": "beginner-056-005",
       "text": "Is it more reliable?",
       "startSec": 12.82,
-      "endSec": 14.1
+      "endSec": 14.1,
+      "zh": "它更耐用吗？"
     },
     {
       "id": "beginner-056-006",
       "text": "No, not really.",
       "startSec": 14.34,
-      "endSec": 15.68
+      "endSec": 15.68,
+      "zh": "不，也不见得。"
     },
     {
       "id": "beginner-056-007",
       "text": "Then I want the cheaper one.",
       "startSec": 16.08,
-      "endSec": 17.98
+      "endSec": 17.98,
+      "zh": "那我要便宜的那块。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "b9f1dea732614d85e6f0015664d38eaa615957ddce553d4eaf0577d1ef5a9a78",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十六课。\n我要买便宜的那块。\n为什么这块表比那块贵？\n因为它的牌子更有名。\n它更耐用吗？\n不，也不见得。\n那我要便宜的那块。",
+  "titleZh": "我要买那块便宜的手表"
 }

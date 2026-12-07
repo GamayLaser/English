@@ -11,49 +11,57 @@
       "id": "beginner-019-001",
       "text": "Lesson 19.",
       "startSec": 1.36,
-      "endSec": 2.64
+      "endSec": 2.64,
+      "zh": "第十九课。"
     },
     {
       "id": "beginner-019-002",
       "text": "I have two friends.",
       "startSec": 3.3,
-      "endSec": 4.94
+      "endSec": 4.94,
+      "zh": "我有两个朋友。"
     },
     {
       "id": "beginner-019-003",
       "text": "I have two friends.",
       "startSec": 8.24,
-      "endSec": 9.56
+      "endSec": 9.56,
+      "zh": "我有两个朋友。"
     },
     {
       "id": "beginner-019-004",
       "text": "One is short and the other is tall.",
       "startSec": 10.2,
-      "endSec": 12.68
+      "endSec": 12.68,
+      "zh": "一个矮，一个高。"
     },
     {
       "id": "beginner-019-005",
       "text": "My short friend is fat, bald and ugly, but his girlfriend is beautiful.",
       "startSec": 13.3,
-      "endSec": 18.6
+      "endSec": 18.6,
+      "zh": "我那个矮个子朋友又胖又秃又丑，可他女朋友很漂亮。"
     },
     {
       "id": "beginner-019-006",
       "text": "My tall friend is handsome, intelligent and strong, but his girlfriend is ugly.",
       "startSec": 19.4,
-      "endSec": 25.38
+      "endSec": 25.38,
+      "zh": "我那个高个子朋友又帅又聪明又强壮，可他女朋友很丑。"
     },
     {
       "id": "beginner-019-007",
       "text": "Oh, one more thing.",
       "startSec": 26.0,
-      "endSec": 27.54
+      "endSec": 27.54,
+      "zh": "哦，还有一点。"
     },
     {
       "id": "beginner-019-008",
       "text": "My short friend is rich, but my tall friend is poor.",
       "startSec": 27.94,
-      "endSec": 31.36
+      "endSec": 31.36,
+      "zh": "我那个矮个子朋友很有钱，高个子朋友却很穷。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "ca6a350660fb3798996c76cb7ddda98a8b11def74539c557a7bfa32efc58254f",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十九课。\n我有两个朋友。\n我有两个朋友。\n一个矮，一个高。\n我那个矮个子朋友又胖又秃又丑，可他女朋友很漂亮。\n我那个高个子朋友又帅又聪明又强壮，可他女朋友很丑。\n哦，还有一点。\n我那个矮个子朋友很有钱，高个子朋友却很穷。",
+  "titleZh": "我有两个朋友"
 }

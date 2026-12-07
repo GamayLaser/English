@@ -11,91 +11,106 @@
       "id": "starter-027-001",
       "text": "lesson 27 at the Zoo part a Can I take a picture with the lion dad?",
       "startSec": 1.52,
-      "endSec": 9.54
+      "endSec": 9.54,
+      "zh": "第二十七课，在动物园，A 部分。爸爸，我可以和狮子拍张照吗？"
     },
     {
       "id": "starter-027-002",
       "text": "Sure, but don't go too near the cage.",
       "startSec": 9.96,
-      "endSec": 12.92
+      "endSec": 12.92,
+      "zh": "可以，但别靠笼子太近。"
     },
     {
       "id": "starter-027-003",
       "text": "I'll stand behind the railing Okay, are you ready say cheese cheese?",
       "startSec": 13.26,
-      "endSec": 20.04
+      "endSec": 20.04,
+      "zh": "我站在栏杆后面。好，准备好了吗？说“茄子”。茄子！"
     },
     {
       "id": "starter-027-004",
       "text": "That's a good one Lions are beautiful aren't they they sure are after all the lion is king of the beasts Part",
       "startSec": 20.72,
-      "endSec": 31.06
+      "endSec": 31.06,
+      "zh": "这张拍得真好。狮子很漂亮，对吧？那当然。毕竟狮子是万兽之王。"
     },
     {
       "id": "starter-027-005",
       "text": "B.",
       "startSec": 32.5,
-      "endSec": 33.12
+      "endSec": 33.12,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-027-006",
       "text": "Wow, look at that elephant.",
       "startSec": 35.06,
-      "endSec": 36.84
+      "endSec": 36.84,
+      "zh": "哇，你看那头大象。"
     },
     {
       "id": "starter-027-007",
       "text": "It's gigantic.",
       "startSec": 37.16,
-      "endSec": 38.54
+      "endSec": 38.54,
+      "zh": "真大啊。"
     },
     {
       "id": "starter-027-008",
       "text": "It sure is.",
       "startSec": 38.9,
-      "endSec": 39.96
+      "endSec": 39.96,
+      "zh": "可不是嘛。"
     },
     {
       "id": "starter-027-009",
       "text": "Can I feed it?",
       "startSec": 40.26,
-      "endSec": 41.48
+      "endSec": 41.48,
+      "zh": "我可以喂它吗？"
     },
     {
       "id": "starter-027-010",
       "text": "No, there's a no feeding sign over there.",
       "startSec": 42.08,
-      "endSec": 45.12
+      "endSec": 45.12,
+      "zh": "不行，那边写着“禁止投喂”。"
     },
     {
       "id": "starter-027-011",
       "text": "Poor elephant.",
       "startSec": 45.52,
-      "endSec": 47.22
+      "endSec": 47.22,
+      "zh": "可怜的大象。"
     },
     {
       "id": "starter-027-012",
       "text": "There aren't many elephants left in the world, are there?",
       "startSec": 47.78,
-      "endSec": 51.1
+      "endSec": 51.1,
+      "zh": "世界上大象不多了吧？"
     },
     {
       "id": "starter-027-013",
       "text": "People kill them for their tusks.",
       "startSec": 51.42,
-      "endSec": 53.48
+      "endSec": 53.48,
+      "zh": "人们为了象牙捕杀它们。"
     },
     {
       "id": "starter-027-014",
       "text": "Now they are an endangered species.",
       "startSec": 53.9,
-      "endSec": 56.3
+      "endSec": 56.3,
+      "zh": "现在它们已经成了濒危物种。"
     },
     {
       "id": "starter-027-015",
       "text": "Man sometimes behaves worse than animals.",
       "startSec": 56.88,
-      "endSec": 60.18
+      "endSec": 60.18,
+      "zh": "有时候人比动物还不如。"
     }
   ],
   "quality": {
@@ -103,5 +118,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "110ab631dce9635a920bc7f65fb7fbee023628f58481a974567c54128139c20b",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十七课，在动物园，A 部分。爸爸，我可以和狮子拍张照吗？\n可以，但别靠笼子太近。\n我站在栏杆后面。好，准备好了吗？说“茄子”。茄子！\n这张拍得真好。狮子很漂亮，对吧？那当然。毕竟狮子是万兽之王。\nB 部分。\n哇，你看那头大象。\n真大啊。\n可不是嘛。\n我可以喂它吗？\n不行，那边写着“禁止投喂”。\n可怜的大象。\n世界上大象不多了吧？\n人们为了象牙捕杀它们。\n现在它们已经成了濒危物种。\n有时候人比动物还不如。",
+  "titleZh": "在动物园"
 }

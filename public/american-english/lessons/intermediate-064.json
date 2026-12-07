@@ -11,109 +11,127 @@
       "id": "intermediate-064-001",
       "text": "Lesson 64.",
       "startSec": 3.52,
-      "endSec": 4.9
+      "endSec": 4.9,
+      "zh": "第六十四课。"
     },
     {
       "id": "intermediate-064-002",
       "text": "Speaking the same language.",
       "startSec": 5.32,
-      "endSec": 7.14
+      "endSec": 7.14,
+      "zh": "说同样的语言。"
     },
     {
       "id": "intermediate-064-003",
       "text": "Sally is talking with her friend Don.",
       "startSec": 8.62,
-      "endSec": 10.9
+      "endSec": 10.9,
+      "zh": "萨莉在跟朋友唐聊天。"
     },
     {
       "id": "intermediate-064-004",
       "text": "Tell me, Don, how come you're from Spain but you can't speak Spanish very well?",
       "startSec": 11.8,
-      "endSec": 17.08
+      "endSec": 17.08,
+      "zh": "唐，跟我说说，你来自西班牙，怎么西班牙语说得不太好？"
     },
     {
       "id": "intermediate-064-005",
       "text": "It's not my mother tongue.",
       "startSec": 17.88,
-      "endSec": 19.38
+      "endSec": 19.38,
+      "zh": "那不是我的母语。"
     },
     {
       "id": "intermediate-064-006",
       "text": "My father is Spanish and my mother is American.",
       "startSec": 19.7,
-      "endSec": 22.44
+      "endSec": 22.44,
+      "zh": "我爸是西班牙人，我妈是美国人。"
     },
     {
       "id": "intermediate-064-007",
       "text": "We usually speak English at home.",
       "startSec": 22.72,
-      "endSec": 24.52
+      "endSec": 24.52,
+      "zh": "我们在家一般说英语。"
     },
     {
       "id": "intermediate-064-008",
       "text": "Oh, I see.",
       "startSec": 24.9,
-      "endSec": 26.04
+      "endSec": 26.04,
+      "zh": "哦，我明白了。"
     },
     {
       "id": "intermediate-064-009",
       "text": "Your Spanish is probably better than mine.",
       "startSec": 26.44,
-      "endSec": 28.82
+      "endSec": 28.82,
+      "zh": "你的西班牙语大概比我的好。"
     },
     {
       "id": "intermediate-064-010",
       "text": "Yes, but you speak English more fluently than I.",
       "startSec": 28.98,
-      "endSec": 31.97
+      "endSec": 31.97,
+      "zh": "是，可你的英语说得比我流利。"
     },
     {
       "id": "intermediate-064-011",
       "text": "How come?",
       "startSec": 31.97,
-      "endSec": 33.3
+      "endSec": 33.3,
+      "zh": "怎么会？"
     },
     {
       "id": "intermediate-064-012",
       "text": "Aren't you American?",
       "startSec": 33.56,
-      "endSec": 34.56
+      "endSec": 34.56,
+      "zh": "你不是美国人吗？"
     },
     {
       "id": "intermediate-064-013",
       "text": "Yes, but my mother is Spanish.",
       "startSec": 34.74,
-      "endSec": 36.98
+      "endSec": 36.98,
+      "zh": "是，可我妈是西班牙人。"
     },
     {
       "id": "intermediate-064-014",
       "text": "Don't tell me.",
       "startSec": 37.24,
-      "endSec": 38.32
+      "endSec": 38.32,
+      "zh": "别说了。"
     },
     {
       "id": "intermediate-064-015",
       "text": "That's right.",
       "startSec": 38.32,
-      "endSec": 39.24
+      "endSec": 39.24,
+      "zh": "没错。"
     },
     {
       "id": "intermediate-064-016",
       "text": "We usually speak Spanish at home.",
       "startSec": 39.34,
-      "endSec": 41.54
+      "endSec": 41.54,
+      "zh": "我们在家一般说西班牙语。"
     },
     {
       "id": "intermediate-064-017",
       "text": "It doesn't matter as long as we can communicate.",
       "startSec": 41.98,
-      "endSec": 44.66
+      "endSec": 44.66,
+      "zh": "只要能交流就没关系。"
     },
     {
       "id": "intermediate-064-018",
       "text": "That's true.",
       "startSec": 44.96,
-      "endSec": 45.9
+      "endSec": 45.9,
+      "zh": "说得对。"
     }
   ],
   "quality": {
@@ -121,5 +139,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "d4d16d957f2cb7bbb1d9e2ff187d5950a0d29bf7fd59ceb31fe7c82f435a968f",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十四课。\n说同样的语言。\n萨莉在跟朋友唐聊天。\n唐，跟我说说，你来自西班牙，怎么西班牙语说得不太好？\n那不是我的母语。\n我爸是西班牙人，我妈是美国人。\n我们在家一般说英语。\n哦，我明白了。\n你的西班牙语大概比我的好。\n是，可你的英语说得比我流利。\n怎么会？\n你不是美国人吗？\n是，可我妈是西班牙人。\n别说了。\n没错。\n我们在家一般说西班牙语。\n只要能交流就没关系。\n说得对。",
+  "titleZh": "说同样的语言"
 }

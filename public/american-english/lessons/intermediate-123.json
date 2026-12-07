@@ -11,97 +11,113 @@
       "id": "intermediate-123-001",
       "text": "Lesson 123.",
       "startSec": 3.96,
-      "endSec": 5.9
+      "endSec": 5.9,
+      "zh": "第一百二十三课。"
     },
     {
       "id": "intermediate-123-002",
       "text": "Early to bed, early to rise.",
       "startSec": 6.5,
-      "endSec": 9.0
+      "endSec": 9.0,
+      "zh": "早睡早起身体好。"
     },
     {
       "id": "intermediate-123-003",
       "text": "Early to bed, early to rise, so goes an old saying.",
       "startSec": 10.42,
-      "endSec": 14.58
+      "endSec": 14.58,
+      "zh": "早睡早起，俗话说得好。"
     },
     {
       "id": "intermediate-123-004",
       "text": "But how many of us are in the habit of doing that?",
       "startSec": 14.96,
-      "endSec": 18.06
+      "endSec": 18.06,
+      "zh": "可我们有多少人真养成了这个习惯？"
     },
     {
       "id": "intermediate-123-005",
       "text": "Not many, I bet.",
       "startSec": 18.4,
-      "endSec": 19.66
+      "endSec": 19.66,
+      "zh": "我敢说不多。"
     },
     {
       "id": "intermediate-123-006",
       "text": "Most of us need an alarm clock to wake us up.",
       "startSec": 20.1,
-      "endSec": 22.86
+      "endSec": 22.86,
+      "zh": "我们大多得靠闹钟叫醒。"
     },
     {
       "id": "intermediate-123-007",
       "text": "But even that doesn't always work.",
       "startSec": 23.28,
-      "endSec": 25.28
+      "endSec": 25.28,
+      "zh": "可连闹钟也不总管用。"
     },
     {
       "id": "intermediate-123-008",
       "text": "It's too easy to punch the off button and fall asleep again.",
       "startSec": 25.68,
-      "endSec": 29.46
+      "endSec": 29.46,
+      "zh": "按掉开关接着睡，太容易了。"
     },
     {
       "id": "intermediate-123-009",
       "text": "The Lazybones alarm clock may be the solution to our problem.",
       "startSec": 30.14,
-      "endSec": 33.88
+      "endSec": 33.88,
+      "zh": "“懒骨头”闹钟也许能解决这个问题。"
     },
     {
       "id": "intermediate-123-010",
       "text": "It's specially designed so that it cannot be switched off with a simple push of a button.",
       "startSec": 34.34,
-      "endSec": 39.52
+      "endSec": 39.52,
+      "zh": "它设计得特别巧妙，没法一按按钮就关掉。"
     },
     {
       "id": "intermediate-123-011",
       "text": "The clock has several protective shelves.",
       "startSec": 40.02,
-      "endSec": 42.3
+      "endSec": 42.3,
+      "zh": "这个闹钟有几个保护隔板。"
     },
     {
       "id": "intermediate-123-012",
       "text": "You must open these shelves one by one before you can turn off the alarm.",
       "startSec": 42.7,
-      "endSec": 47.56
+      "endSec": 47.56,
+      "zh": "你得一层层打开这些隔板，才能关掉闹铃。"
     },
     {
       "id": "intermediate-123-013",
       "text": "If you don't, it'll keep on saying, good morning!",
       "startSec": 48.1,
-      "endSec": 51.64
+      "endSec": 51.64,
+      "zh": "不打开的话，它就会一直说：早上好！"
     },
     {
       "id": "intermediate-123-014",
       "text": "Good morning.",
       "startSec": 51.88,
-      "endSec": 52.86
+      "endSec": 52.86,
+      "zh": "早上好。"
     },
     {
       "id": "intermediate-123-015",
       "text": "So if any of you Lazybones need a morning call that really gets you out of bed.",
       "startSec": 53.42,
-      "endSec": 58.4
+      "endSec": 58.4,
+      "zh": "所以，你们哪位懒骨头需要真正能把人叫起床的闹钟，"
     },
     {
       "id": "intermediate-123-016",
       "text": "This clock might be just the thing for you.",
       "startSec": 58.74,
-      "endSec": 61.2
+      "endSec": 61.2,
+      "zh": "这个可能正合适。"
     }
   ],
   "quality": {
@@ -109,5 +125,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "6ee767147fcb83afd57d9ad16a4b13e55f3bdfb48c81c4d8cd6ae935ceeaa58e",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十三课。\n早睡早起身体好。\n早睡早起，俗话说得好。\n可我们有多少人真养成了这个习惯？\n我敢说不多。\n我们大多得靠闹钟叫醒。\n可连闹钟也不总管用。\n按掉开关接着睡，太容易了。\n“懒骨头”闹钟也许能解决这个问题。\n它设计得特别巧妙，没法一按按钮就关掉。\n这个闹钟有几个保护隔板。\n你得一层层打开这些隔板，才能关掉闹铃。\n不打开的话，它就会一直说：早上好！\n早上好。\n所以，你们哪位懒骨头需要真正能把人叫起床的闹钟，\n这个可能正合适。",
+  "titleZh": "早睡早起身体好"
 }

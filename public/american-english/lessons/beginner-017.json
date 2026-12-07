@@ -11,49 +11,57 @@
       "id": "beginner-017-001",
       "text": "Lesson 17.",
       "startSec": 1.32,
-      "endSec": 2.58
+      "endSec": 2.58,
+      "zh": "第十七课。"
     },
     {
       "id": "beginner-017-002",
       "text": "My hometown My hometown is not very modern, but it's beautiful.",
       "startSec": 2.84,
-      "endSec": 9.24
+      "endSec": 9.24,
+      "zh": "我的家乡 我的家乡不算很现代，但很美。"
     },
     {
       "id": "beginner-017-003",
       "text": "There is a big park in the center of my hometown.",
       "startSec": 9.98,
-      "endSec": 12.96
+      "endSec": 12.96,
+      "zh": "家乡中心有个大公园。"
     },
     {
       "id": "beginner-017-004",
       "text": "There is also a swimming pool there.",
       "startSec": 13.92,
-      "endSec": 16.22
+      "endSec": 16.22,
+      "zh": "那里还有一个游泳池。"
     },
     {
       "id": "beginner-017-005",
       "text": "It is next to the park.",
       "startSec": 17.36,
-      "endSec": 18.58
+      "endSec": 18.58,
+      "zh": "游泳池就在公园旁边。"
     },
     {
       "id": "beginner-017-006",
       "text": "My school is across from the swimming pool.",
       "startSec": 19.38,
-      "endSec": 21.96
+      "endSec": 21.96,
+      "zh": "我的学校在游泳池对面。"
     },
     {
       "id": "beginner-017-007",
       "text": "They are all near my home.",
       "startSec": 22.8,
-      "endSec": 24.56
+      "endSec": 24.56,
+      "zh": "这些地方都离我家很近。"
     },
     {
       "id": "beginner-017-008",
       "text": "In fact, there is no place like my hometown.",
       "startSec": 25.54,
-      "endSec": 29.08
+      "endSec": 29.08,
+      "zh": "事实上，哪儿都比不上我的家乡。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "0dbdbb5e898277b465e06835b95366dd67ce8fcfe59d6ffad7af409b31e6c539",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十七课。\n我的家乡 我的家乡不算很现代，但很美。\n家乡中心有个大公园。\n那里还有一个游泳池。\n游泳池就在公园旁边。\n我的学校在游泳池对面。\n这些地方都离我家很近。\n事实上，哪儿都比不上我的家乡。",
+  "titleZh": "我的家乡"
 }

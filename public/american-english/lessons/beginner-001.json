@@ -11,49 +11,57 @@
       "id": "beginner-001-001",
       "text": "LESSON 1 SELF-INTRODUCTION My name is Robert.",
       "startSec": 1.77,
-      "endSec": 7.2
+      "endSec": 7.2,
+      "zh": "第一课 自我介绍 我叫罗伯特。"
     },
     {
       "id": "beginner-001-002",
       "text": "My friends call me Bob.",
       "startSec": 7.78,
-      "endSec": 9.2
+      "endSec": 9.2,
+      "zh": "朋友们都叫我鲍勃。"
     },
     {
       "id": "beginner-001-003",
       "text": "I am 20 years old.",
       "startSec": 9.82,
-      "endSec": 11.26
+      "endSec": 11.26,
+      "zh": "我二十岁。"
     },
     {
       "id": "beginner-001-004",
       "text": "I am Chinese.",
       "startSec": 11.5,
-      "endSec": 12.42
+      "endSec": 12.42,
+      "zh": "我是中国人。"
     },
     {
       "id": "beginner-001-005",
       "text": "I come from Beijing.",
       "startSec": 12.66,
-      "endSec": 13.88
+      "endSec": 13.88,
+      "zh": "我来自北京。"
     },
     {
       "id": "beginner-001-006",
       "text": "There are six people in my family.",
       "startSec": 14.68,
-      "endSec": 16.66
+      "endSec": 16.66,
+      "zh": "我家有六口人。"
     },
     {
       "id": "beginner-001-007",
       "text": "I have one younger sister and two older brothers.",
       "startSec": 17.02,
-      "endSec": 20.86
+      "endSec": 20.86,
+      "zh": "我有一个妹妹和两个哥哥。"
     },
     {
       "id": "beginner-001-008",
       "text": "We are not rich, but we are a happy family.",
       "startSec": 21.48,
-      "endSec": 24.48
+      "endSec": 24.48,
+      "zh": "我们家不富裕，但很幸福。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "891aeb3d63b920b332e2f836914f87ef2811dc8e5a826cab6ae9e596fffd7dfa",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一课 自我介绍 我叫罗伯特。\n朋友们都叫我鲍勃。\n我二十岁。\n我是中国人。\n我来自北京。\n我家有六口人。\n我有一个妹妹和两个哥哥。\n我们家不富裕，但很幸福。",
+  "titleZh": "自我介绍"
 }

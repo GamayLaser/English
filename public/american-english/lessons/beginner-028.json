@@ -11,43 +11,50 @@
       "id": "beginner-028-001",
       "text": "Lesson 28.",
       "startSec": 1.2,
-      "endSec": 2.48
+      "endSec": 2.48,
+      "zh": "第二十八课。"
     },
     {
       "id": "beginner-028-002",
       "text": "I always walk.",
       "startSec": 2.88,
-      "endSec": 4.08
+      "endSec": 4.08,
+      "zh": "我都是走路去。"
     },
     {
       "id": "beginner-028-003",
       "text": "How do you go to school, Judy?",
       "startSec": 5.34,
-      "endSec": 7.22
+      "endSec": 7.22,
+      "zh": "朱迪，你平时怎么去学校？"
     },
     {
       "id": "beginner-028-004",
       "text": "I usually take a bus, but sometimes I ride my bicycle.",
       "startSec": 7.58,
-      "endSec": 11.68
+      "endSec": 11.68,
+      "zh": "我通常坐公交，有时骑自行车。"
     },
     {
       "id": "beginner-028-005",
       "text": "What about you?",
       "startSec": 12.1,
-      "endSec": 13.14
+      "endSec": 13.14,
+      "zh": "你呢？"
     },
     {
       "id": "beginner-028-006",
       "text": "I live near our school, so I always walk.",
       "startSec": 13.94,
-      "endSec": 17.22
+      "endSec": 17.22,
+      "zh": "我住得离学校近，所以总是走路。"
     },
     {
       "id": "beginner-028-007",
       "text": "You're lucky.",
       "startSec": 17.54,
-      "endSec": 18.64
+      "endSec": 18.64,
+      "zh": "你真幸运。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "6803bec72bd01a7b15da64ec9c4670657500d1ae66cf446259e305e001488da7",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十八课。\n我都是走路去。\n朱迪，你平时怎么去学校？\n我通常坐公交，有时骑自行车。\n你呢？\n我住得离学校近，所以总是走路。\n你真幸运。",
+  "titleZh": "我都是走路去"
 }

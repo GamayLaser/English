@@ -11,61 +11,71 @@
       "id": "beginner-003-001",
       "text": "Lesson 3.",
       "startSec": 0.98,
-      "endSec": 1.9
+      "endSec": 1.9,
+      "zh": "第三课。"
     },
     {
       "id": "beginner-003-002",
       "text": "My Family My father is a teacher.",
       "startSec": 2.4,
-      "endSec": 6.26
+      "endSec": 6.26,
+      "zh": "我的家人 我爸爸是老师。"
     },
     {
       "id": "beginner-003-003",
       "text": "He works during the day.",
       "startSec": 6.76,
-      "endSec": 8.34
+      "endSec": 8.34,
+      "zh": "他白天上班。"
     },
     {
       "id": "beginner-003-004",
       "text": "My mother is a nurse.",
       "startSec": 9.32,
-      "endSec": 10.84
+      "endSec": 10.84,
+      "zh": "我妈妈是护士。"
     },
     {
       "id": "beginner-003-005",
       "text": "She works at night.",
       "startSec": 11.56,
-      "endSec": 12.74
+      "endSec": 12.74,
+      "zh": "她上夜班。"
     },
     {
       "id": "beginner-003-006",
       "text": "They only see each other on the weekends.",
       "startSec": 13.64,
-      "endSec": 16.3
+      "endSec": 16.3,
+      "zh": "他们只有在周末才能见到彼此。"
     },
     {
       "id": "beginner-003-007",
       "text": "My brothers, my sister and I don't work.",
       "startSec": 17.26,
-      "endSec": 20.56
+      "endSec": 20.56,
+      "zh": "我哥哥、姐姐和我都不上班。"
     },
     {
       "id": "beginner-003-008",
       "text": "We are students.",
       "startSec": 21.2,
-      "endSec": 22.24
+      "endSec": 22.24,
+      "zh": "我们是学生。"
     },
     {
       "id": "beginner-003-009",
       "text": "Because my parents have to work, we do the housework.",
       "startSec": 23.28,
-      "endSec": 27.0
+      "endSec": 27.0,
+      "zh": "因为爸妈要工作，家务就由我们来做。"
     },
     {
       "id": "beginner-003-010",
       "text": "But we never complain.",
       "startSec": 27.54,
-      "endSec": 29.06
+      "endSec": 29.06,
+      "zh": "但我们从不抱怨。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "756bee66e4392a6ead7d74fd64fa44c652c9da08b053f88963a2b24445ef8135",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三课。\n我的家人 我爸爸是老师。\n他白天上班。\n我妈妈是护士。\n她上夜班。\n他们只有在周末才能见到彼此。\n我哥哥、姐姐和我都不上班。\n我们是学生。\n因为爸妈要工作，家务就由我们来做。\n但我们从不抱怨。",
+  "titleZh": "我的家人"
 }

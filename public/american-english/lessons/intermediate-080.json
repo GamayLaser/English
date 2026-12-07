@@ -11,97 +11,113 @@
       "id": "intermediate-080-001",
       "text": "Lesson 80.",
       "startSec": 3.48,
-      "endSec": 4.54
+      "endSec": 4.54,
+      "zh": "第八十课。"
     },
     {
       "id": "intermediate-080-002",
       "text": "Girls versus boys.",
       "startSec": 4.9,
-      "endSec": 6.5
+      "endSec": 6.5,
+      "zh": "女孩对男孩。"
     },
     {
       "id": "intermediate-080-003",
       "text": "Daisy is talking with Samson about Kelly Williams, the female wrestler.",
       "startSec": 7.94,
-      "endSec": 12.6
+      "endSec": 12.6,
+      "zh": "黛西在跟萨姆森聊女摔跤手凯莉·威廉姆斯。"
     },
     {
       "id": "intermediate-080-004",
       "text": "What do you think, Samson?",
       "startSec": 13.4,
-      "endSec": 14.9
+      "endSec": 14.9,
+      "zh": "萨姆森，你怎么看？"
     },
     {
       "id": "intermediate-080-005",
       "text": "Should girls be allowed to wrestle with boys?",
       "startSec": 15.18,
-      "endSec": 17.6
+      "endSec": 17.6,
+      "zh": "该不该允许女孩跟男孩摔跤？"
     },
     {
       "id": "intermediate-080-006",
       "text": "I don't see anything wrong with that.",
       "startSec": 18.24,
-      "endSec": 20.38
+      "endSec": 20.38,
+      "zh": "我觉得没什么问题。"
     },
     {
       "id": "intermediate-080-007",
       "text": "Well, wrestling is a contact sport.",
       "startSec": 20.7,
-      "endSec": 23.16
+      "endSec": 23.16,
+      "zh": "可摔跤是身体接触的运动。"
     },
     {
       "id": "intermediate-080-008",
       "text": "It's very physical.",
       "startSec": 23.32,
-      "endSec": 24.64
+      "endSec": 24.64,
+      "zh": "肢体接触很多。"
     },
     {
       "id": "intermediate-080-009",
       "text": "So, I thought you women always wanted to be equal to men.",
       "startSec": 25.32,
-      "endSec": 29.82
+      "endSec": 29.82,
+      "zh": "所以啊，我以为你们女人一直想跟男人平等。"
     },
     {
       "id": "intermediate-080-010",
       "text": "Yes, but this is different.",
       "startSec": 30.06,
-      "endSec": 32.2
+      "endSec": 32.2,
+      "zh": "是想，但这不一样。"
     },
     {
       "id": "intermediate-080-011",
       "text": "They'll be grabbing each other, and to win, one wrestler has to lie on top of his or her opponent.",
       "startSec": 32.42,
-      "endSec": 39.46
+      "endSec": 39.46,
+      "zh": "他们会互相抓抱，而且为了赢，一方得压在对方身上。"
     },
     {
       "id": "intermediate-080-012",
       "text": "So what?",
       "startSec": 39.82,
-      "endSec": 40.66
+      "endSec": 40.66,
+      "zh": "那又怎样？"
     },
     {
       "id": "intermediate-080-013",
       "text": "It's disgusting!",
       "startSec": 40.9,
-      "endSec": 42.3
+      "endSec": 42.3,
+      "zh": "太恶心了！"
     },
     {
       "id": "intermediate-080-014",
       "text": "Girls just shouldn't wrestle with boys.",
       "startSec": 42.64,
-      "endSec": 44.96
+      "endSec": 44.96,
+      "zh": "女孩就是不该跟男孩摔跤。"
     },
     {
       "id": "intermediate-080-015",
       "text": "Gee, Daisy, maybe you ought to be a nun.",
       "startSec": 45.32,
-      "endSec": 48.12
+      "endSec": 48.12,
+      "zh": "哎呀，黛西，也许你该去当修女。"
     },
     {
       "id": "intermediate-080-016",
       "text": "That's not funny, you sex maniac.",
       "startSec": 48.74,
-      "endSec": 51.7
+      "endSec": 51.7,
+      "zh": "一点也不好笑，你这个色狼。"
     }
   ],
   "quality": {
@@ -109,5 +125,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "7523327c760dc8de5299aee1c6061589c29d21c10be4e7ae41c5f12edf6c5b4a",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八十课。\n女孩对男孩。\n黛西在跟萨姆森聊女摔跤手凯莉·威廉姆斯。\n萨姆森，你怎么看？\n该不该允许女孩跟男孩摔跤？\n我觉得没什么问题。\n可摔跤是身体接触的运动。\n肢体接触很多。\n所以啊，我以为你们女人一直想跟男人平等。\n是想，但这不一样。\n他们会互相抓抱，而且为了赢，一方得压在对方身上。\n那又怎样？\n太恶心了！\n女孩就是不该跟男孩摔跤。\n哎呀，黛西，也许你该去当修女。\n一点也不好笑，你这个色狼。",
+  "titleZh": "女孩对男孩"
 }

@@ -11,55 +11,64 @@
       "id": "beginner-008-001",
       "text": "Lesson 8.",
       "startSec": 1.13,
-      "endSec": 2.55
+      "endSec": 2.55,
+      "zh": "第八课。"
     },
     {
       "id": "beginner-008-002",
       "text": "Do you speak Spanish?",
       "startSec": 2.98,
-      "endSec": 4.76
+      "endSec": 4.76,
+      "zh": "你会说西班牙语吗？"
     },
     {
       "id": "beginner-008-003",
       "text": "Do you speak Spanish?",
       "startSec": 6.06,
-      "endSec": 7.6
+      "endSec": 7.6,
+      "zh": "你会说西班牙语吗？"
     },
     {
       "id": "beginner-008-004",
       "text": "No, I don't.",
       "startSec": 8.02,
-      "endSec": 8.98
+      "endSec": 8.98,
+      "zh": "不会。"
     },
     {
       "id": "beginner-008-005",
       "text": "Does he speak Spanish?",
       "startSec": 10.02,
-      "endSec": 11.66
+      "endSec": 11.66,
+      "zh": "他会说西班牙语吗？"
     },
     {
       "id": "beginner-008-006",
       "text": "Yes, he does.",
       "startSec": 12.08,
-      "endSec": 13.16
+      "endSec": 13.16,
+      "zh": "会。"
     },
     {
       "id": "beginner-008-007",
       "text": "Is he from Spain?",
       "startSec": 14.14,
-      "endSec": 15.38
+      "endSec": 15.38,
+      "zh": "他是西班牙人吗？"
     },
     {
       "id": "beginner-008-008",
       "text": "No, he isn't.",
       "startSec": 15.88,
-      "endSec": 17.02
+      "endSec": 17.02,
+      "zh": "不是。"
     },
     {
       "id": "beginner-008-009",
       "text": "He's from Mexico.",
       "startSec": 17.2,
-      "endSec": 18.72
+      "endSec": 18.72,
+      "zh": "他是墨西哥人。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "468644aba51fb84d94bea47f09caed89ea392f5388ed04c660f63d32d2f112bd",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八课。\n你会说西班牙语吗？\n你会说西班牙语吗？\n不会。\n他会说西班牙语吗？\n会。\n他是西班牙人吗？\n不是。\n他是墨西哥人。",
+  "titleZh": "你会说西班牙语吗？"
 }

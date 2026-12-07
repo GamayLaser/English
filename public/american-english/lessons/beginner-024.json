@@ -11,49 +11,57 @@
       "id": "beginner-024-001",
       "text": "Lesson 24.",
       "startSec": 0.91,
-      "endSec": 2.69
+      "endSec": 2.69,
+      "zh": "第二十四课。"
     },
     {
       "id": "beginner-024-002",
       "text": "It's mine.",
       "startSec": 3.32,
-      "endSec": 4.24
+      "endSec": 4.24,
+      "zh": "它是我的。"
     },
     {
       "id": "beginner-024-003",
       "text": "Whose test paper is this?",
       "startSec": 5.12,
-      "endSec": 6.82
+      "endSec": 6.82,
+      "zh": "这是谁的试卷？"
     },
     {
       "id": "beginner-024-004",
       "text": "It's mine, ma'am.",
       "startSec": 7.42,
-      "endSec": 8.44
+      "endSec": 8.44,
+      "zh": "是我的，老师。"
     },
     {
       "id": "beginner-024-005",
       "text": "And whose test paper is this?",
       "startSec": 8.86,
-      "endSec": 11.12
+      "endSec": 11.12,
+      "zh": "那这张试卷又是谁的？"
     },
     {
       "id": "beginner-024-006",
       "text": "It's Tony's, ma'am.",
       "startSec": 11.56,
-      "endSec": 12.74
+      "endSec": 12.74,
+      "zh": "是托尼的，老师。"
     },
     {
       "id": "beginner-024-007",
       "text": "And why are your answers exactly the same as his?",
       "startSec": 13.04,
-      "endSec": 17.44
+      "endSec": 17.44,
+      "zh": "那为什么你的答案跟他一模一样？"
     },
     {
       "id": "beginner-024-008",
       "text": "Because Tony has eyes in the back of his head.",
       "startSec": 17.82,
-      "endSec": 20.96
+      "endSec": 20.96,
+      "zh": "因为托尼后脑勺上长着眼睛。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "43d11602309ef092d3bece3c56e4fcadc47dff8d9d3887dc3466bab49b415ee0",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十四课。\n它是我的。\n这是谁的试卷？\n是我的，老师。\n那这张试卷又是谁的？\n是托尼的，老师。\n那为什么你的答案跟他一模一样？\n因为托尼后脑勺上长着眼睛。",
+  "titleZh": "它是我的"
 }

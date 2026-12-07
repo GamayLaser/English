@@ -3,6 +3,9 @@ import englishPodData from "../../../public/englishpod/catalogue.json";
 
 const LESSON_TITLES: Record<string, { en: string; zh: string; source: string }> = titleData.lessons;
 
+// Bump when American English lesson JSON changes so cached copies refresh.
+export const COURSE_DATA_REVISION = "20261207-zh-all-364";
+
 export const CATEGORIES = [
   { value: "starter", label: "入门", count: 30 },
   { value: "beginner", label: "初级", count: 148 },
@@ -70,7 +73,8 @@ export async function loadCourseIndex(signal?: AbortSignal, englishPod = false):
 export async function loadCourseLesson(id: string, signal?: AbortSignal): Promise<CourseLesson> {
   if (!ALL_COURSES.some(entry => entry.id === id)) throw new Error("没有这节课程。");
   const root = id.startsWith("englishpod-") ? "englishpod" : "american-english";
-  const response = await fetch(`/${root}/lessons/${id}.json`, { signal });
+  const suffix = id.startsWith("englishpod-") ? "" : `?v=${COURSE_DATA_REVISION}`;
+  const response = await fetch(`/${root}/lessons/${id}.json${suffix}`, { signal });
   if (!response.ok || !response.headers.get("content-type")?.includes("json")) throw new Error("这课尚未完成转写与质量检查，请稍后重试。");
   return validateLesson(await response.json(), id);
 }

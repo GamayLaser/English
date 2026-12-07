@@ -11,31 +11,36 @@
       "id": "beginner-039-001",
       "text": "Lesson 39, Homesickness After my graduation, I went to Beijing to further my studies.",
       "startSec": 1.38,
-      "endSec": 9.0
+      "endSec": 9.0,
+      "zh": "第三十九课，乡愁 毕业后，我去了北京深造。"
     },
     {
       "id": "beginner-039-002",
       "text": "I lived there for three years.",
       "startSec": 9.52,
-      "endSec": 11.2
+      "endSec": 11.2,
+      "zh": "我在那儿住了三年。"
     },
     {
       "id": "beginner-039-003",
       "text": "At first I was happy, but later I was frustrated and depressed.",
       "startSec": 11.78,
-      "endSec": 16.56
+      "endSec": 16.56,
+      "zh": "起初我很开心，后来却变得失意又消沉。"
     },
     {
       "id": "beginner-039-004",
       "text": "I was homesick all the time.",
       "startSec": 17.1,
-      "endSec": 19.12
+      "endSec": 19.12,
+      "zh": "我一直想家。"
     },
     {
       "id": "beginner-039-005",
       "text": "Although the people were friendly, I missed my family, my friends, and the lifestyle in my hometown.",
       "startSec": 19.6,
-      "endSec": 26.42
+      "endSec": 26.42,
+      "zh": "虽然那里的人很友善，我还是想念我的家人、朋友，还有家乡的生活方式。"
     }
   ],
   "quality": {
@@ -43,5 +48,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "282d4154a2964dda4986bbae2fe80e1003a1bf5aa0d4611b4500f64af2bb65fd",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十九课，乡愁 毕业后，我去了北京深造。\n我在那儿住了三年。\n起初我很开心，后来却变得失意又消沉。\n我一直想家。\n虽然那里的人很友善，我还是想念我的家人、朋友，还有家乡的生活方式。",
+  "titleZh": "乡愁"
 }

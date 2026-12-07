@@ -11,43 +11,50 @@
       "id": "beginner-032-001",
       "text": "Lesson 32, coins for the phone.",
       "startSec": 0.68,
-      "endSec": 3.86
+      "endSec": 3.86,
+      "zh": "第三十二课，打投币电话用的硬币。"
     },
     {
       "id": "beginner-032-002",
       "text": "Hi Connie, do you have any change?",
       "startSec": 5.4,
-      "endSec": 8.2
+      "endSec": 8.2,
+      "zh": "嗨，康妮，你有零钱吗？"
     },
     {
       "id": "beginner-032-003",
       "text": "What for?",
       "startSec": 8.38,
-      "endSec": 9.14
+      "endSec": 9.14,
+      "zh": "要零钱做什么？"
     },
     {
       "id": "beginner-032-004",
       "text": "I want some coins for the pay phone.",
       "startSec": 9.8,
-      "endSec": 11.94
+      "endSec": 11.94,
+      "zh": "我想换些硬币打投币电话。"
     },
     {
       "id": "beginner-032-005",
       "text": "I see, here you are.",
       "startSec": 12.18,
-      "endSec": 13.78
+      "endSec": 13.78,
+      "zh": "我知道了，给你。"
     },
     {
       "id": "beginner-032-006",
       "text": "Thank you.",
       "startSec": 13.9,
-      "endSec": 14.6
+      "endSec": 14.6,
+      "zh": "谢谢。"
     },
     {
       "id": "beginner-032-007",
       "text": "You're welcome.",
       "startSec": 14.74,
-      "endSec": 15.6
+      "endSec": 15.6,
+      "zh": "不客气。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "332fe06a5cfc01d6c21fe60f354fc6a323d90b86676364196d1031997fc1ebdb",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十二课，打投币电话用的硬币。\n嗨，康妮，你有零钱吗？\n要零钱做什么？\n我想换些硬币打投币电话。\n我知道了，给你。\n谢谢。\n不客气。",
+  "titleZh": "打投币电话"
 }

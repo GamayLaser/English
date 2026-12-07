@@ -11,97 +11,113 @@
       "id": "intermediate-012-001",
       "text": "Lesson 12.",
       "startSec": 3.3,
-      "endSec": 4.42
+      "endSec": 4.42,
+      "zh": "第十二课。"
     },
     {
       "id": "intermediate-012-002",
       "text": "Stop the noise.",
       "startSec": 4.82,
-      "endSec": 6.04
+      "endSec": 6.04,
+      "zh": "别吵了。"
     },
     {
       "id": "intermediate-012-003",
       "text": "Mr. Chen is talking to his neighbor, Mrs. Wang.",
       "startSec": 7.22,
-      "endSec": 10.5
+      "endSec": 10.5,
+      "zh": "陈先生在跟邻居王太太说话。"
     },
     {
       "id": "intermediate-012-004",
       "text": "May I have a word with you?",
       "startSec": 11.18,
-      "endSec": 12.8
+      "endSec": 12.8,
+      "zh": "可以跟您说句话吗？"
     },
     {
       "id": "intermediate-012-005",
       "text": "Sure.",
       "startSec": 13.06,
-      "endSec": 13.6
+      "endSec": 13.6,
+      "zh": "当然。"
     },
     {
       "id": "intermediate-012-006",
       "text": "What's the problem?",
       "startSec": 13.78,
-      "endSec": 14.84
+      "endSec": 14.84,
+      "zh": "有什么事？"
     },
     {
       "id": "intermediate-012-007",
       "text": "It's about your son.",
       "startSec": 15.58,
-      "endSec": 17.06
+      "endSec": 17.06,
+      "zh": "是关于您儿子。"
     },
     {
       "id": "intermediate-012-008",
       "text": "I'm tired of his making so much noise at all hours of the day.",
       "startSec": 17.68,
-      "endSec": 21.56
+      "endSec": 21.56,
+      "zh": "他一天到晚弄出那么大的动静，我实在受不了了。"
     },
     {
       "id": "intermediate-012-009",
       "text": "I'm sorry.",
       "startSec": 21.96,
-      "endSec": 22.92
+      "endSec": 22.92,
+      "zh": "对不起。"
     },
     {
       "id": "intermediate-012-010",
       "text": "I'm sure he's not doing it on purpose.",
       "startSec": 23.24,
-      "endSec": 25.62
+      "endSec": 25.62,
+      "zh": "我肯定他不是故意的。"
     },
     {
       "id": "intermediate-012-011",
       "text": "I'm sure he's not.",
       "startSec": 26.04,
-      "endSec": 27.22
+      "endSec": 27.22,
+      "zh": "我知道他不是。"
     },
     {
       "id": "intermediate-012-012",
       "text": "But we can do without the noise pollution, you know?",
       "startSec": 27.5,
-      "endSec": 30.36
+      "endSec": 30.36,
+      "zh": "可我们实在受不了这种噪音污染，您明白吗？"
     },
     {
       "id": "intermediate-012-013",
       "text": "You're absolutely right.",
       "startSec": 30.5,
-      "endSec": 32.2
+      "endSec": 32.2,
+      "zh": "您说得完全对。"
     },
     {
       "id": "intermediate-012-014",
       "text": "By the way, how was your party last night?",
       "startSec": 32.48,
-      "endSec": 35.34
+      "endSec": 35.34,
+      "zh": "顺便问一下，您昨晚的派对怎么样？"
     },
     {
       "id": "intermediate-012-015",
       "text": "It sure sounded like you had a great time.",
       "startSec": 35.58,
-      "endSec": 38.24
+      "endSec": 38.24,
+      "zh": "听起来您玩得很开心啊。"
     },
     {
       "id": "intermediate-012-016",
       "text": "Uh...",
       "startSec": 38.7,
-      "endSec": 39.0
+      "endSec": 39.0,
+      "zh": "呃……"
     }
   ],
   "quality": {
@@ -109,5 +125,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "573af140b8332b3deb53d3b2ac407bb5c02f79b73d82833f2a18c0c86deacb52",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十二课。\n别吵了。\n陈先生在跟邻居王太太说话。\n可以跟您说句话吗？\n当然。\n有什么事？\n是关于您儿子。\n他一天到晚弄出那么大的动静，我实在受不了了。\n对不起。\n我肯定他不是故意的。\n我知道他不是。\n可我们实在受不了这种噪音污染，您明白吗？\n您说得完全对。\n顺便问一下，您昨晚的派对怎么样？\n听起来您玩得很开心啊。\n呃……",
+  "titleZh": "别吵了"
 }

@@ -11,97 +11,113 @@
       "id": "intermediate-010-001",
       "text": "Lesson 10.",
       "startSec": 3.28,
-      "endSec": 4.22
+      "endSec": 4.22,
+      "zh": "第十课。"
     },
     {
       "id": "intermediate-010-002",
       "text": "What are friends for?",
       "startSec": 4.62,
-      "endSec": 5.92
+      "endSec": 5.92,
+      "zh": "要不然要朋友干嘛？"
     },
     {
       "id": "intermediate-010-003",
       "text": "Jane meets her old friend, Fred.",
       "startSec": 7.16,
-      "endSec": 9.46
+      "endSec": 9.46,
+      "zh": "简遇到了老朋友弗雷德。"
     },
     {
       "id": "intermediate-010-004",
       "text": "Hi, Fred.",
       "startSec": 10.22,
-      "endSec": 11.0
+      "endSec": 11.0,
+      "zh": "嗨，弗雷德。"
     },
     {
       "id": "intermediate-010-005",
       "text": "How's everything?",
       "startSec": 11.12,
-      "endSec": 12.12
+      "endSec": 12.12,
+      "zh": "一切都好吗？"
     },
     {
       "id": "intermediate-010-006",
       "text": "Not so good, I'm afraid.",
       "startSec": 12.64,
-      "endSec": 14.32
+      "endSec": 14.32,
+      "zh": "恐怕不太好。"
     },
     {
       "id": "intermediate-010-007",
       "text": "Supporting a family is becoming more and more difficult these days.",
       "startSec": 14.68,
-      "endSec": 18.58
+      "endSec": 18.58,
+      "zh": "如今养家越来越难了。"
     },
     {
       "id": "intermediate-010-008",
       "text": "What you say can't be more true.",
       "startSec": 18.82,
-      "endSec": 20.98
+      "endSec": 20.98,
+      "zh": "你说得太对了。"
     },
     {
       "id": "intermediate-010-009",
       "text": "Everything is so expensive.",
       "startSec": 21.34,
-      "endSec": 23.3
+      "endSec": 23.3,
+      "zh": "什么都贵。"
     },
     {
       "id": "intermediate-010-010",
       "text": "I can hardly make ends meet myself.",
       "startSec": 23.66,
-      "endSec": 26.06
+      "endSec": 26.06,
+      "zh": "我自己都快入不敷出了。"
     },
     {
       "id": "intermediate-010-011",
       "text": "Oh, really?",
       "startSec": 26.64,
-      "endSec": 27.56
+      "endSec": 27.56,
+      "zh": "哦，真的吗？"
     },
     {
       "id": "intermediate-010-012",
       "text": "Do you need any money?",
       "startSec": 27.94,
-      "endSec": 29.18
+      "endSec": 29.18,
+      "zh": "你需要钱吗？"
     },
     {
       "id": "intermediate-010-013",
       "text": "What I have is not much, but I can loan you some.",
       "startSec": 29.58,
-      "endSec": 32.64
+      "endSec": 32.64,
+      "zh": "我手头的不多，但可以借你一些。"
     },
     {
       "id": "intermediate-010-014",
       "text": "I'm okay.",
       "startSec": 32.88,
-      "endSec": 33.68
+      "endSec": 33.68,
+      "zh": "我还行。"
     },
     {
       "id": "intermediate-010-015",
       "text": "Thanks for being so thoughtful anyway.",
       "startSec": 33.94,
-      "endSec": 36.22
+      "endSec": 36.22,
+      "zh": "不过还是谢谢你这么体贴。"
     },
     {
       "id": "intermediate-010-016",
       "text": "What are friends for?",
       "startSec": 36.74,
-      "endSec": 37.78
+      "endSec": 37.78,
+      "zh": "要不然要朋友干嘛？"
     }
   ],
   "quality": {
@@ -109,5 +125,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "6803db04fd5f13a3308a91aab8d5fd50ea11bc0e95f1c8ae241b368e3ba0bea7",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十课。\n要不然要朋友干嘛？\n简遇到了老朋友弗雷德。\n嗨，弗雷德。\n一切都好吗？\n恐怕不太好。\n如今养家越来越难了。\n你说得太对了。\n什么都贵。\n我自己都快入不敷出了。\n哦，真的吗？\n你需要钱吗？\n我手头的不多，但可以借你一些。\n我还行。\n不过还是谢谢你这么体贴。\n要不然要朋友干嘛？",
+  "titleZh": "要不然要朋友干嘛?"
 }

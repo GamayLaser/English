@@ -11,127 +11,148 @@
       "id": "intermediate-066-001",
       "text": "Lesson 66.",
       "startSec": 3.7,
-      "endSec": 5.08
+      "endSec": 5.08,
+      "zh": "第六十六课。"
     },
     {
       "id": "intermediate-066-002",
       "text": "It's nap time.",
       "startSec": 5.48,
-      "endSec": 6.56
+      "endSec": 6.56,
+      "zh": "现在是午睡时间。"
     },
     {
       "id": "intermediate-066-003",
       "text": "Mr. Mishima, a Japanese tourist, enters a bank in Milan, Italy.",
       "startSec": 7.98,
-      "endSec": 13.02
+      "endSec": 13.02,
+      "zh": "日本游客三岛先生走进意大利米兰的一家银行。"
     },
     {
       "id": "intermediate-066-004",
       "text": "Uh, excuse me.",
       "startSec": 14.86,
-      "endSec": 16.18
+      "endSec": 16.18,
+      "zh": "呃，打扰一下。"
     },
     {
       "id": "intermediate-066-005",
       "text": "Excuse me!",
       "startSec": 21.38,
-      "endSec": 22.44
+      "endSec": 22.44,
+      "zh": "打扰一下！"
     },
     {
       "id": "intermediate-066-006",
       "text": "Ah!",
       "startSec": 22.94,
-      "endSec": 23.26
+      "endSec": 23.26,
+      "zh": "啊！"
     },
     {
       "id": "intermediate-066-007",
       "text": "What do you want?",
       "startSec": 23.6,
-      "endSec": 24.72
+      "endSec": 24.72,
+      "zh": "你要干什么？"
     },
     {
       "id": "intermediate-066-008",
       "text": "You scared the life out of me!",
       "startSec": 24.9,
-      "endSec": 26.76
+      "endSec": 26.76,
+      "zh": "你把我魂都吓掉了！"
     },
     {
       "id": "intermediate-066-009",
       "text": "I'd like to cash a traveler's check, please.",
       "startSec": 27.74,
-      "endSec": 30.48
+      "endSec": 30.48,
+      "zh": "我想兑一张旅行支票。"
     },
     {
       "id": "intermediate-066-010",
       "text": "At this hour?",
       "startSec": 30.7,
-      "endSec": 31.7
+      "endSec": 31.7,
+      "zh": "这个点儿？"
     },
     {
       "id": "intermediate-066-011",
       "text": "You must be kidding.",
       "startSec": 31.92,
-      "endSec": 33.24
+      "endSec": 33.24,
+      "zh": "你开玩笑吧。"
     },
     {
       "id": "intermediate-066-012",
       "text": "But it's two in the afternoon.",
       "startSec": 33.54,
-      "endSec": 35.4
+      "endSec": 35.4,
+      "zh": "可现在是下午两点啊。"
     },
     {
       "id": "intermediate-066-013",
       "text": "That's right!",
       "startSec": 35.58,
-      "endSec": 36.5
+      "endSec": 36.5,
+      "zh": "没错！"
     },
     {
       "id": "intermediate-066-014",
       "text": "And as usual, it's nap time.",
       "startSec": 36.7,
-      "endSec": 39.04
+      "endSec": 39.04,
+      "zh": "跟平时一样，现在是午睡时间。"
     },
     {
       "id": "intermediate-066-015",
       "text": "Come back at 3 or 4.",
       "startSec": 39.46,
-      "endSec": 41.62
+      "endSec": 41.62,
+      "zh": "三点或四点再来。"
     },
     {
       "id": "intermediate-066-016",
       "text": "We don't work the same hours as you do in your country.",
       "startSec": 41.96,
-      "endSec": 45.24
+      "endSec": 45.24,
+      "zh": "我们的营业时间跟你们国家不一样。"
     },
     {
       "id": "intermediate-066-017",
       "text": "But I have to cash this check.",
       "startSec": 45.76,
-      "endSec": 47.68
+      "endSec": 47.68,
+      "zh": "可我得把这张支票兑现。"
     },
     {
       "id": "intermediate-066-018",
       "text": "I have no cash.",
       "startSec": 48.26,
-      "endSec": 49.54
+      "endSec": 49.54,
+      "zh": "我身上没现金了。"
     },
     {
       "id": "intermediate-066-019",
       "text": "Don't worry.",
       "startSec": 49.82,
-      "endSec": 50.8
+      "endSec": 50.8,
+      "zh": "别担心。"
     },
     {
       "id": "intermediate-066-020",
       "text": "You won't need any cash.",
       "startSec": 51.04,
-      "endSec": 52.92
+      "endSec": 52.92,
+      "zh": "你不需要现金。"
     },
     {
       "id": "intermediate-066-021",
       "text": "All of Italy is asleep at this moment.",
       "startSec": 53.28,
-      "endSec": 56.12
+      "endSec": 56.12,
+      "zh": "这会儿全意大利都在睡觉。"
     }
   ],
   "quality": {
@@ -139,5 +160,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "e0fa43e7c818cd85d1f47335eff291b2870cd50c0fb29f65f2255397faf5a2d2",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十六课。\n现在是午睡时间。\n日本游客三岛先生走进意大利米兰的一家银行。\n呃，打扰一下。\n打扰一下！\n啊！\n你要干什么？\n你把我魂都吓掉了！\n我想兑一张旅行支票。\n这个点儿？\n你开玩笑吧。\n可现在是下午两点啊。\n没错！\n跟平时一样，现在是午睡时间。\n三点或四点再来。\n我们的营业时间跟你们国家不一样。\n可我得把这张支票兑现。\n我身上没现金了。\n别担心。\n你不需要现金。\n这会儿全意大利都在睡觉。",
+  "titleZh": "现在是午睡时间"
 }

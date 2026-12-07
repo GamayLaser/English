@@ -11,37 +11,43 @@
       "id": "beginner-089-001",
       "text": "Lesson 89, Australia.",
       "startSec": 1.56,
-      "endSec": 3.74
+      "endSec": 3.74,
+      "zh": "第八十九课，澳大利亚。"
     },
     {
       "id": "beginner-089-002",
       "text": "Australia is a unique country.",
       "startSec": 4.38,
-      "endSec": 6.76
+      "endSec": 6.76,
+      "zh": "澳大利亚是个独特的国家。"
     },
     {
       "id": "beginner-089-003",
       "text": "It's the world's largest island, but it's also the world's smallest continent.",
       "startSec": 7.56,
-      "endSec": 12.86
+      "endSec": 12.86,
+      "zh": "它是世界上最大的岛，也是世界上最小的大陆。"
     },
     {
       "id": "beginner-089-004",
       "text": "In fact, Australia is the only country that is also a continent.",
       "startSec": 13.38,
-      "endSec": 18.06
+      "endSec": 18.06,
+      "zh": "事实上，澳大利亚是唯一既是国家又是大陆的地方。"
     },
     {
       "id": "beginner-089-005",
       "text": "It's about the size of the United States, but it has a population of only 16.5 million.",
       "startSec": 18.86,
-      "endSec": 25.38
+      "endSec": 25.38,
+      "zh": "它的面积跟美国差不多，人口却只有一千六百五十万。"
     },
     {
       "id": "beginner-089-006",
       "text": "If it sounds like an interesting place to visit, that's because it is.",
       "startSec": 26.0,
-      "endSec": 29.82
+      "endSec": 29.82,
+      "zh": "如果听起来像个好玩的地方，那确实如此。"
     }
   ],
   "quality": {
@@ -49,5 +55,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "9a5c4f52530278691b4dfaa4bbc3eb48856a76e3473501e9c72a56e0bb0642cf",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八十九课，澳大利亚。\n澳大利亚是个独特的国家。\n它是世界上最大的岛，也是世界上最小的大陆。\n事实上，澳大利亚是唯一既是国家又是大陆的地方。\n它的面积跟美国差不多，人口却只有一千六百五十万。\n如果听起来像个好玩的地方，那确实如此。",
+  "titleZh": "澳大利亚"
 }

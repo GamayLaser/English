@@ -11,97 +11,113 @@
       "id": "intermediate-034-001",
       "text": "Lesson 34.",
       "startSec": 3.38,
-      "endSec": 4.7
+      "endSec": 4.7,
+      "zh": "第三十四课。"
     },
     {
       "id": "intermediate-034-002",
       "text": "A Life-Saving Kiss.",
       "startSec": 5.1,
-      "endSec": 6.62
+      "endSec": 6.62,
+      "zh": "救命的一吻。"
     },
     {
       "id": "intermediate-034-003",
       "text": "Tonya is a beautiful lifeguard.",
       "startSec": 7.78,
-      "endSec": 10.22
+      "endSec": 10.22,
+      "zh": "托妮娅是位漂亮的救生员。"
     },
     {
       "id": "intermediate-034-004",
       "text": "She has just saved Marvin from drowning in the ocean.",
       "startSec": 10.58,
-      "endSec": 13.8
+      "endSec": 13.8,
+      "zh": "她刚把马文从海里救上来。"
     },
     {
       "id": "intermediate-034-005",
       "text": "I feel a little groggy.",
       "startSec": 16.68,
-      "endSec": 18.5
+      "endSec": 18.5,
+      "zh": "我有点头晕。"
     },
     {
       "id": "intermediate-034-006",
       "text": "That's natural.",
       "startSec": 18.84,
-      "endSec": 20.0
+      "endSec": 20.0,
+      "zh": "这很正常。"
     },
     {
       "id": "intermediate-034-007",
       "text": "You nearly drowned a minute ago.",
       "startSec": 20.24,
-      "endSec": 22.42
+      "endSec": 22.42,
+      "zh": "一分钟前你差点淹死。"
     },
     {
       "id": "intermediate-034-008",
       "text": "You saved my life.",
       "startSec": 23.84,
-      "endSec": 25.2
+      "endSec": 25.2,
+      "zh": "你救了我的命。"
     },
     {
       "id": "intermediate-034-009",
       "text": "You're my savior.",
       "startSec": 25.5,
-      "endSec": 26.66
+      "endSec": 26.66,
+      "zh": "你是我的救命恩人。"
     },
     {
       "id": "intermediate-034-010",
       "text": "Don't get too excited.",
       "startSec": 26.94,
-      "endSec": 28.48
+      "endSec": 28.48,
+      "zh": "别太激动。"
     },
     {
       "id": "intermediate-034-011",
       "text": "A minute ago you weren't breathing, and I had to give you CPR.",
       "startSec": 28.8,
-      "endSec": 33.16
+      "endSec": 33.16,
+      "zh": "一分钟前你都没呼吸了，我只好给你做心肺复苏。"
     },
     {
       "id": "intermediate-034-012",
       "text": "Oh, I wish I could remember that mouth-to-mouth resuscitation with such a beautiful woman as you.",
       "startSec": 34.04,
-      "endSec": 41.26
+      "endSec": 41.26,
+      "zh": "哦，真希望我能记得跟像你这么漂亮的女人做人工呼吸的情形。"
     },
     {
       "id": "intermediate-034-013",
       "text": "Take it easy, okay?",
       "startSec": 41.68,
-      "endSec": 43.68
+      "endSec": 43.68,
+      "zh": "放轻松点，好吗？"
     },
     {
       "id": "intermediate-034-014",
       "text": "Oh wait.",
       "startSec": 44.52,
-      "endSec": 45.24
+      "endSec": 45.24,
+      "zh": "哦，等等。"
     },
     {
       "id": "intermediate-034-015",
       "text": "I feel faint again.",
       "startSec": 45.9,
-      "endSec": 47.34
+      "endSec": 47.34,
+      "zh": "我又觉得头晕了。"
     },
     {
       "id": "intermediate-034-016",
       "text": "Nice try, buddy, but don't even dream about it.",
       "startSec": 47.68,
-      "endSec": 51.02
+      "endSec": 51.02,
+      "zh": "想得美，老兄，做梦都别想。"
     }
   ],
   "quality": {
@@ -109,5 +125,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "4ed666e330ca39205e77c51141ea3fbd37079a02fef887885af3a8066a9833a0",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十四课。\n救命的一吻。\n托妮娅是位漂亮的救生员。\n她刚把马文从海里救上来。\n我有点头晕。\n这很正常。\n一分钟前你差点淹死。\n你救了我的命。\n你是我的救命恩人。\n别太激动。\n一分钟前你都没呼吸了，我只好给你做心肺复苏。\n哦，真希望我能记得跟像你这么漂亮的女人做人工呼吸的情形。\n放轻松点，好吗？\n哦，等等。\n我又觉得头晕了。\n想得美，老兄，做梦都别想。",
+  "titleZh": "救命的一吻"
 }

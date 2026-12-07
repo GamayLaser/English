@@ -11,79 +11,92 @@
       "id": "intermediate-052-001",
       "text": "LESSON 52 A THANKSGIVING GET TOGETHER Larry, who is from Taiwan, is studying in America.",
       "startSec": 3.46,
-      "endSec": 12.36
+      "endSec": 12.36,
+      "zh": "第五十二课 感恩节团聚 来自台湾的拉里在美国读书。"
     },
     {
       "id": "intermediate-052-002",
       "text": "His classmate Sue, who is American, is having a Thanksgiving Day party at her house.",
       "startSec": 12.68,
-      "endSec": 18.54
+      "endSec": 18.54,
+      "zh": "他的美国同学苏要在家里办感恩节派对。"
     },
     {
       "id": "intermediate-052-003",
       "text": "Hi Larry, are you doing anything for Thanksgiving?",
       "startSec": 19.48,
-      "endSec": 22.8
+      "endSec": 22.8,
+      "zh": "嗨，拉里，感恩节你有什么安排吗？"
     },
     {
       "id": "intermediate-052-004",
       "text": "I don't have any plans.",
       "startSec": 23.26,
-      "endSec": 24.6
+      "endSec": 24.6,
+      "zh": "我没什么计划。"
     },
     {
       "id": "intermediate-052-005",
       "text": "Good, I'm having a get together at my house.",
       "startSec": 24.74,
-      "endSec": 28.0
+      "endSec": 28.0,
+      "zh": "那好，我在家办个聚会。"
     },
     {
       "id": "intermediate-052-006",
       "text": "Would you like to come?",
       "startSec": 28.2,
-      "endSec": 29.5
+      "endSec": 29.5,
+      "zh": "你来吗？"
     },
     {
       "id": "intermediate-052-007",
       "text": "Sure, I'd love to.",
       "startSec": 29.74,
-      "endSec": 31.22
+      "endSec": 31.22,
+      "zh": "好啊，我很愿意。"
     },
     {
       "id": "intermediate-052-008",
       "text": "Should I bring anything?",
       "startSec": 31.42,
-      "endSec": 32.39
+      "endSec": 32.39,
+      "zh": "要带点什么吗？"
     },
     {
       "id": "intermediate-052-009",
       "text": "No, there will be plenty of salad, ham, corn, potatoes, wine, and, of course, turkey.",
       "startSec": 32.39,
-      "endSec": 39.28
+      "endSec": 39.28,
+      "zh": "不用，会有很多沙拉、火腿、玉米、土豆、葡萄酒，当然还有火鸡。"
     },
     {
       "id": "intermediate-052-010",
       "text": "That sounds great.",
       "startSec": 39.56,
-      "endSec": 40.96
+      "endSec": 40.96,
+      "zh": "听起来太棒了。"
     },
     {
       "id": "intermediate-052-011",
       "text": "Do you want me to come by early to give you a hand?",
       "startSec": 41.3,
-      "endSec": 43.9
+      "endSec": 43.9,
+      "zh": "要不要我早点过来帮忙？"
     },
     {
       "id": "intermediate-052-012",
       "text": "That's not necessary.",
       "startSec": 44.04,
-      "endSec": 45.56
+      "endSec": 45.56,
+      "zh": "不用。"
     },
     {
       "id": "intermediate-052-013",
       "text": "Just come over at around two in the afternoon.",
       "startSec": 45.72,
-      "endSec": 48.78
+      "endSec": 48.78,
+      "zh": "下午两点左右过来就行。"
     }
   ],
   "quality": {
@@ -91,5 +104,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "3d402d8866ecc80f47d4aa1fe384dbd4141c30935b53f227dff553c8dae00076",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十二课 感恩节团聚 来自台湾的拉里在美国读书。\n他的美国同学苏要在家里办感恩节派对。\n嗨，拉里，感恩节你有什么安排吗？\n我没什么计划。\n那好，我在家办个聚会。\n你来吗？\n好啊，我很愿意。\n要带点什么吗？\n不用，会有很多沙拉、火腿、玉米、土豆、葡萄酒，当然还有火鸡。\n听起来太棒了。\n要不要我早点过来帮忙？\n不用。\n下午两点左右过来就行。",
+  "titleZh": "感恩节团聚"
 }

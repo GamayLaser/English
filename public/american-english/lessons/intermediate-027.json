@@ -11,73 +11,85 @@
       "id": "intermediate-027-001",
       "text": "LESSON 27 THANK YOUR LUCKY STARS I remember when I was a young boy, life was tough.",
       "startSec": 3.34,
-      "endSec": 11.16
+      "endSec": 11.16,
+      "zh": "第二十七课 福星高照 我记得小时候日子很苦。"
     },
     {
       "id": "intermediate-027-002",
       "text": "My parents made me do many things for them.",
       "startSec": 11.78,
-      "endSec": 14.36
+      "endSec": 14.36,
+      "zh": "父母让我替他们做很多事。"
     },
     {
       "id": "intermediate-027-003",
       "text": "For example, they had me do the laundry, the dishes, and the house cleaning.",
       "startSec": 14.72,
-      "endSec": 19.2
+      "endSec": 19.2,
+      "zh": "比如，他们让我洗衣服、洗碗、打扫屋子。"
     },
     {
       "id": "intermediate-027-004",
       "text": "They even got me to work part-time to help with the family expenses.",
       "startSec": 19.74,
-      "endSec": 23.68
+      "endSec": 23.68,
+      "zh": "他们甚至让我去打零工，补贴家用。"
     },
     {
       "id": "intermediate-027-005",
       "text": "If I was naughty, they would spank me.",
       "startSec": 24.44,
-      "endSec": 26.72
+      "endSec": 26.72,
+      "zh": "我要是淘气，他们就打我屁股。"
     },
     {
       "id": "intermediate-027-006",
       "text": "They would not let me go outside the house for days.",
       "startSec": 27.26,
-      "endSec": 30.22
+      "endSec": 30.22,
+      "zh": "还会好几天不让我出门。"
     },
     {
       "id": "intermediate-027-007",
       "text": "Nowadays, life is quite different for kids.",
       "startSec": 31.04,
-      "endSec": 33.72
+      "endSec": 33.72,
+      "zh": "如今，孩子们的日子大不一样了。"
     },
     {
       "id": "intermediate-027-008",
       "text": "Parents can't force them to do anything.",
       "startSec": 34.18,
-      "endSec": 36.38
+      "endSec": 36.38,
+      "zh": "父母不能强迫他们做任何事。"
     },
     {
       "id": "intermediate-027-009",
       "text": "On the contrary, it seems as if children can get their parents to do anything for them.",
       "startSec": 37.14,
-      "endSec": 42.18
+      "endSec": 42.18,
+      "zh": "恰恰相反，孩子似乎能让父母为他们做任何事。"
     },
     {
       "id": "intermediate-027-010",
       "text": "Parents and teachers are even afraid to spank children for fear of being sued.",
       "startSec": 43.22,
-      "endSec": 47.8
+      "endSec": 47.8,
+      "zh": "父母和老师甚至因为怕被起诉而不敢打孩子。"
     },
     {
       "id": "intermediate-027-011",
       "text": "It amazes me, therefore, whenever I hear youngsters complain.",
       "startSec": 48.44,
-      "endSec": 52.32
+      "endSec": 52.32,
+      "zh": "所以，每当我听到年轻人抱怨，我都觉得惊讶。"
     },
     {
       "id": "intermediate-027-012",
       "text": "Instead, they should be thanking their lucky stars.",
       "startSec": 52.76,
-      "endSec": 55.88
+      "endSec": 55.88,
+      "zh": "他们真该感谢自己的福星。"
     }
   ],
   "quality": {
@@ -85,5 +97,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "03eb7effb1d098e89117331efb03178ad91ee052d0f40c6e6bf752b6021bc2dc",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十七课 福星高照 我记得小时候日子很苦。\n父母让我替他们做很多事。\n比如，他们让我洗衣服、洗碗、打扫屋子。\n他们甚至让我去打零工，补贴家用。\n我要是淘气，他们就打我屁股。\n还会好几天不让我出门。\n如今，孩子们的日子大不一样了。\n父母不能强迫他们做任何事。\n恰恰相反，孩子似乎能让父母为他们做任何事。\n父母和老师甚至因为怕被起诉而不敢打孩子。\n所以，每当我听到年轻人抱怨，我都觉得惊讶。\n他们真该感谢自己的福星。",
+  "titleZh": "福星高照"
 }

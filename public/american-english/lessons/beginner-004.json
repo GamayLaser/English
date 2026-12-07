@@ -11,61 +11,71 @@
       "id": "beginner-004-001",
       "text": "Lesson four.",
       "startSec": 1.62,
-      "endSec": 2.66
+      "endSec": 2.66,
+      "zh": "第四课。"
     },
     {
       "id": "beginner-004-002",
       "text": "What do you do?",
       "startSec": 3.44,
-      "endSec": 4.72
+      "endSec": 4.72,
+      "zh": "你是做什么的？"
     },
     {
       "id": "beginner-004-003",
       "text": "What do you do, Jenny?",
       "startSec": 5.74,
-      "endSec": 7.16
+      "endSec": 7.16,
+      "zh": "珍妮，你是做什么的？"
     },
     {
       "id": "beginner-004-004",
       "text": "I'm a secretary.",
       "startSec": 7.74,
-      "endSec": 9.0
+      "endSec": 9.0,
+      "zh": "我是秘书。"
     },
     {
       "id": "beginner-004-005",
       "text": "And you?",
       "startSec": 9.22,
-      "endSec": 9.96
+      "endSec": 9.96,
+      "zh": "你呢？"
     },
     {
       "id": "beginner-004-006",
       "text": "I'm a construction worker.",
       "startSec": 10.76,
-      "endSec": 12.24
+      "endSec": 12.24,
+      "zh": "我是建筑工人。"
     },
     {
       "id": "beginner-004-007",
       "text": "Do you like your work?",
       "startSec": 12.84,
-      "endSec": 14.12
+      "endSec": 14.12,
+      "zh": "你喜欢你的工作吗？"
     },
     {
       "id": "beginner-004-008",
       "text": "Yes, I do.",
       "startSec": 15.08,
-      "endSec": 16.34
+      "endSec": 16.34,
+      "zh": "喜欢。"
     },
     {
       "id": "beginner-004-009",
       "text": "How about you?",
       "startSec": 16.9,
-      "endSec": 17.98
+      "endSec": 17.98,
+      "zh": "你呢？"
     },
     {
       "id": "beginner-004-010",
       "text": "Well, I want to be an actress.",
       "startSec": 18.28,
-      "endSec": 20.6
+      "endSec": 20.6,
+      "zh": "我嘛，我想当演员。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "d8a5b8d7fc4ae5370c33b8f3b30a2c91a65c7cbd59ea65c6cbb7e5487c21833f",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四课。\n你是做什么的？\n珍妮，你是做什么的？\n我是秘书。\n你呢？\n我是建筑工人。\n你喜欢你的工作吗？\n喜欢。\n你呢？\n我嘛，我想当演员。",
+  "titleZh": "你是做什么的？"
 }

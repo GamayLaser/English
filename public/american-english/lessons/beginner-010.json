@@ -11,55 +11,64 @@
       "id": "beginner-010-001",
       "text": "Lesson 10.",
       "startSec": 1.6,
-      "endSec": 2.58
+      "endSec": 2.58,
+      "zh": "第十课。"
     },
     {
       "id": "beginner-010-002",
       "text": "What are you doing?",
       "startSec": 3.2,
-      "endSec": 4.68
+      "endSec": 4.68,
+      "zh": "你在做什么？"
     },
     {
       "id": "beginner-010-003",
       "text": "Betty and Bob are talking on the telephone.",
       "startSec": 5.64,
-      "endSec": 8.68
+      "endSec": 8.68,
+      "zh": "贝蒂和鲍勃在打电话。"
     },
     {
       "id": "beginner-010-004",
       "text": "Hi, Bob.",
       "startSec": 9.26,
-      "endSec": 10.1
+      "endSec": 10.1,
+      "zh": "嗨，鲍勃。"
     },
     {
       "id": "beginner-010-005",
       "text": "What are you doing?",
       "startSec": 10.32,
-      "endSec": 11.54
+      "endSec": 11.54,
+      "zh": "你在做什么？"
     },
     {
       "id": "beginner-010-006",
       "text": "I'm watching TV.",
       "startSec": 12.34,
-      "endSec": 13.66
+      "endSec": 13.66,
+      "zh": "我在看电视。"
     },
     {
       "id": "beginner-010-007",
       "text": "How about you?",
       "startSec": 14.16,
-      "endSec": 15.08
+      "endSec": 15.08,
+      "zh": "你呢？"
     },
     {
       "id": "beginner-010-008",
       "text": "I'm doing my homework.",
       "startSec": 15.62,
-      "endSec": 17.14
+      "endSec": 17.14,
+      "zh": "我在做作业。"
     },
     {
       "id": "beginner-010-009",
       "text": "You are a good student, Betty.",
       "startSec": 17.72,
-      "endSec": 19.66
+      "endSec": 19.66,
+      "zh": "贝蒂，你真是个好学生。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "233c3c9c235abdd5240a460dcb94f9200c7f47528e7be210cbd3350ff2aea06a",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十课。\n你在做什么？\n贝蒂和鲍勃在打电话。\n嗨，鲍勃。\n你在做什么？\n我在看电视。\n你呢？\n我在做作业。\n贝蒂，你真是个好学生。",
+  "titleZh": "你在做什么？"
 }

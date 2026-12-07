@@ -11,49 +11,57 @@
       "id": "beginner-135-001",
       "text": "Lesson 135.",
       "startSec": 1.7,
-      "endSec": 3.9
+      "endSec": 3.9,
+      "zh": "第一百三十五课。"
     },
     {
       "id": "beginner-135-002",
       "text": "Just do it!",
       "startSec": 4.08,
-      "endSec": 5.02
+      "endSec": 5.02,
+      "zh": "即说即做！"
     },
     {
       "id": "beginner-135-003",
       "text": "Many people put off until tomorrow what they can do today.",
       "startSec": 5.72,
-      "endSec": 9.56
+      "endSec": 9.56,
+      "zh": "很多人把今天能做的事拖到明天。"
     },
     {
       "id": "beginner-135-004",
       "text": "They always look for excuses to postpone doing something.",
       "startSec": 10.04,
-      "endSec": 13.44
+      "endSec": 13.44,
+      "zh": "他们总找借口拖延。"
     },
     {
       "id": "beginner-135-005",
       "text": "In the end, it never gets done.",
       "startSec": 13.96,
-      "endSec": 15.98
+      "endSec": 15.98,
+      "zh": "结果，事情永远做不完。"
     },
     {
       "id": "beginner-135-006",
       "text": "If we leave things undone, we will eventually worry.",
       "startSec": 16.6,
-      "endSec": 19.88
+      "endSec": 19.88,
+      "zh": "事情搁着不做，我们最终会担心。"
     },
     {
       "id": "beginner-135-007",
       "text": "This will then cause unnecessary stress.",
       "startSec": 20.6,
-      "endSec": 23.42
+      "endSec": 23.42,
+      "zh": "这会带来不必要的压力。"
     },
     {
       "id": "beginner-135-008",
       "text": "Therefore, if you have this bad habit, it's best to get rid of it and do things as soon as possible.",
       "startSec": 24.06,
-      "endSec": 30.78
+      "endSec": 30.78,
+      "zh": "所以，如果你有这个坏习惯，最好改掉它，尽快把事情做完。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "a55228ae76822e4df0a1b4868228beaad2c1b2b11528a325d877b5a0e93ae7d6",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十五课。\n即说即做！\n很多人把今天能做的事拖到明天。\n他们总找借口拖延。\n结果，事情永远做不完。\n事情搁着不做，我们最终会担心。\n这会带来不必要的压力。\n所以，如果你有这个坏习惯，最好改掉它，尽快把事情做完。",
+  "titleZh": "即说即做"
 }

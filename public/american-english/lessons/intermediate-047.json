@@ -11,61 +11,71 @@
       "id": "intermediate-047-001",
       "text": "Lesson 47,",
       "startSec": 3.66,
-      "endSec": 5.08
+      "endSec": 5.08,
+      "zh": "第四十七课，"
     },
     {
       "id": "intermediate-047-002",
       "text": "Fast Food Talk Though it is generally accepted that junk food is not healthful, American fast food restaurants are popping up all over the world.",
       "startSec": 5.42,
-      "endSec": 15.64
+      "endSec": 15.64,
+      "zh": "快餐趣谈 人们普遍认为垃圾食品不健康，可美国快餐店却在世界各地遍地开花。"
     },
     {
       "id": "intermediate-047-003",
       "text": "These restaurants are for people who are always in a rush.",
       "startSec": 16.02,
-      "endSec": 19.16
+      "endSec": 19.16,
+      "zh": "这些店是给总是赶时间的人开的。"
     },
     {
       "id": "intermediate-047-004",
       "text": "If they don't have time to sit down to a regular meal, they race over to the nearest McDonald's.",
       "startSec": 19.66,
-      "endSec": 25.04
+      "endSec": 25.04,
+      "zh": "如果没时间坐下来好好吃顿饭，他们就跑到最近的麦当劳。"
     },
     {
       "id": "intermediate-047-005",
       "text": "There they can quickly satisfy their hunger.",
       "startSec": 25.4,
-      "endSec": 27.94
+      "endSec": 27.94,
+      "zh": "在那儿能很快填饱肚子。"
     },
     {
       "id": "intermediate-047-006",
       "text": "Because Americans like things done immediately, they often order their food quickly at fast food restaurants.",
       "startSec": 28.86,
-      "endSec": 35.24
+      "endSec": 35.24,
+      "zh": "美国人喜欢事情马上办妥，所以在快餐店点餐也很快。"
     },
     {
       "id": "intermediate-047-007",
       "text": "They say, a burger fries in a Coke.",
       "startSec": 35.64,
-      "endSec": 38.08
+      "endSec": 38.08,
+      "zh": "他们说：一个汉堡、一份薯条、一杯可乐。"
     },
     {
       "id": "intermediate-047-008",
       "text": "Though it's not polite, it's efficient.",
       "startSec": 38.7,
-      "endSec": 40.88
+      "endSec": 40.88,
+      "zh": "这虽然不太礼貌，却很有效率。"
     },
     {
       "id": "intermediate-047-009",
       "text": "So, when you are in the States, try to order this way.",
       "startSec": 41.42,
-      "endSec": 44.58
+      "endSec": 44.58,
+      "zh": "所以，你在美国时也不妨这样点。"
     },
     {
       "id": "intermediate-047-010",
       "text": "After all, in America, do as the Americans do.",
       "startSec": 45.08,
-      "endSec": 48.34
+      "endSec": 48.34,
+      "zh": "毕竟，在美国就入乡随俗吧。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "04e18c4496ae06be8a37125b8c3be657c02209e92d8fdca4a23b8d8bb4481306",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十七课，\n快餐趣谈 人们普遍认为垃圾食品不健康，可美国快餐店却在世界各地遍地开花。\n这些店是给总是赶时间的人开的。\n如果没时间坐下来好好吃顿饭，他们就跑到最近的麦当劳。\n在那儿能很快填饱肚子。\n美国人喜欢事情马上办妥，所以在快餐店点餐也很快。\n他们说：一个汉堡、一份薯条、一杯可乐。\n这虽然不太礼貌，却很有效率。\n所以，你在美国时也不妨这样点。\n毕竟，在美国就入乡随俗吧。",
+  "titleZh": "快餐趣谈"
 }

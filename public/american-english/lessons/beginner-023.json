@@ -11,79 +11,92 @@
       "id": "beginner-023-001",
       "text": "Lesson 23.",
       "startSec": 0.91,
-      "endSec": 2.65
+      "endSec": 2.65,
+      "zh": "第二十三课。"
     },
     {
       "id": "beginner-023-002",
       "text": "The book is mine.",
       "startSec": 3.18,
-      "endSec": 4.72
+      "endSec": 4.72,
+      "zh": "这本书是我的。"
     },
     {
       "id": "beginner-023-003",
       "text": "This is my English book.",
       "startSec": 5.74,
-      "endSec": 7.54
+      "endSec": 7.54,
+      "zh": "这是我的英语书。"
     },
     {
       "id": "beginner-023-004",
       "text": "It belongs to me.",
       "startSec": 7.86,
-      "endSec": 9.06
+      "endSec": 9.06,
+      "zh": "它属于我。"
     },
     {
       "id": "beginner-023-005",
       "text": "It is mine.",
       "startSec": 9.76,
-      "endSec": 10.68
+      "endSec": 10.68,
+      "zh": "它是我的。"
     },
     {
       "id": "beginner-023-006",
       "text": "That is your English book.",
       "startSec": 11.42,
-      "endSec": 13.08
+      "endSec": 13.08,
+      "zh": "那是你的英语书。"
     },
     {
       "id": "beginner-023-007",
       "text": "It belongs to you.",
       "startSec": 13.72,
-      "endSec": 14.92
+      "endSec": 14.92,
+      "zh": "它属于你。"
     },
     {
       "id": "beginner-023-008",
       "text": "It is yours.",
       "startSec": 16.08,
-      "endSec": 16.9
+      "endSec": 16.9,
+      "zh": "它是你的。"
     },
     {
       "id": "beginner-023-009",
       "text": "Those books aren't ours.",
       "startSec": 17.8,
-      "endSec": 19.52
+      "endSec": 19.52,
+      "zh": "那些书不是我们的。"
     },
     {
       "id": "beginner-023-010",
       "text": "They belong to those boys over there.",
       "startSec": 20.02,
-      "endSec": 22.26
+      "endSec": 22.26,
+      "zh": "它们属于那边那几个男孩。"
     },
     {
       "id": "beginner-023-011",
       "text": "They are theirs.",
       "startSec": 23.04,
-      "endSec": 24.1
+      "endSec": 24.1,
+      "zh": "是他们的。"
     },
     {
       "id": "beginner-023-012",
       "text": "Why do we all have different books?",
       "startSec": 25.12,
-      "endSec": 27.12
+      "endSec": 27.12,
+      "zh": "为什么我们的书都不一样？"
     },
     {
       "id": "beginner-023-013",
       "text": "Because we belong to different classes.",
       "startSec": 27.66,
-      "endSec": 30.1
+      "endSec": 30.1,
+      "zh": "因为我们属于不同的班级。"
     }
   ],
   "quality": {
@@ -91,5 +104,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "52a3a34159c1535ff107be255a0e54d322607c0fd293e90a412a90cea31c0963",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十三课。\n这本书是我的。\n这是我的英语书。\n它属于我。\n它是我的。\n那是你的英语书。\n它属于你。\n它是你的。\n那些书不是我们的。\n它们属于那边那几个男孩。\n是他们的。\n为什么我们的书都不一样？\n因为我们属于不同的班级。",
+  "titleZh": "这本书是我的"
 }

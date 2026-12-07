@@ -11,49 +11,57 @@
       "id": "intermediate-061-001",
       "text": "Lesson 61.",
       "startSec": 3.4,
-      "endSec": 4.86
+      "endSec": 4.86,
+      "zh": "第六十一课。"
     },
     {
       "id": "intermediate-061-002",
       "text": "Touring by Taxi One of the most convenient but expensive ways to get around a city in any country is by taxi.",
       "startSec": 5.26,
-      "endSec": 14.6
+      "endSec": 14.6,
+      "zh": "出租车逍遥游 在任何国家，坐出租车逛城市都是最方便、也最昂贵的方式之一。"
     },
     {
       "id": "intermediate-061-003",
       "text": "And in some cases, tipping is expected.",
       "startSec": 14.94,
-      "endSec": 17.84
+      "endSec": 17.84,
+      "zh": "有些情况下，还得给小费。"
     },
     {
       "id": "intermediate-061-004",
       "text": "A taxi driver knows the city like the back of his hand.",
       "startSec": 18.42,
-      "endSec": 21.82
+      "endSec": 21.82,
+      "zh": "出租车司机对城里的大街小巷了如指掌。"
     },
     {
       "id": "intermediate-061-005",
       "text": "He can tell you whatever you want to know.",
       "startSec": 22.24,
-      "endSec": 24.7
+      "endSec": 24.7,
+      "zh": "你想知道什么，他都能告诉你。"
     },
     {
       "id": "intermediate-061-006",
       "text": "At the same time, he'll be your personal tour guide.",
       "startSec": 25.14,
-      "endSec": 28.48
+      "endSec": 28.48,
+      "zh": "同时，他就是你的私人导游。"
     },
     {
       "id": "intermediate-061-007",
       "text": "He can take wherever you want to go.",
       "startSec": 28.74,
-      "endSec": 31.2
+      "endSec": 31.2,
+      "zh": "你想去哪儿，他都能送你去。"
     },
     {
       "id": "intermediate-061-008",
       "text": "So, however expensive the taxi ride may be, the advice you get from the driver will certainly be worth it.",
       "startSec": 31.62,
-      "endSec": 38.84
+      "endSec": 38.84,
+      "zh": "所以，不管打车多贵，司机给的建议肯定值这个价。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "8f6a255fb48e43230454271b5c7a5f27499bd15923141b75f3f4937db7a4beb1",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十一课。\n出租车逍遥游 在任何国家，坐出租车逛城市都是最方便、也最昂贵的方式之一。\n有些情况下，还得给小费。\n出租车司机对城里的大街小巷了如指掌。\n你想知道什么，他都能告诉你。\n同时，他就是你的私人导游。\n你想去哪儿，他都能送你去。\n所以，不管打车多贵，司机给的建议肯定值这个价。",
+  "titleZh": "出租车逍遥游"
 }

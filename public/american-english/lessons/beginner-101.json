@@ -11,43 +11,50 @@
       "id": "beginner-101-001",
       "text": "Lesson 101 Who Discovered America?",
       "startSec": 1.3,
-      "endSec": 4.96
+      "endSec": 4.96,
+      "zh": "第一百零一课 谁发现了美洲？"
     },
     {
       "id": "beginner-101-002",
       "text": "Did the Italian explorer Christopher Columbus really discover America?",
       "startSec": 5.66,
-      "endSec": 10.38
+      "endSec": 10.38,
+      "zh": "真的是意大利探险家克里斯托弗·哥伦布发现美洲的吗？"
     },
     {
       "id": "beginner-101-003",
       "text": "It's believed the travelers from China got there first.",
       "startSec": 11.2,
-      "endSec": 14.64
+      "endSec": 14.64,
+      "zh": "据信，来自中国的旅行者先到了那里。"
     },
     {
       "id": "beginner-101-004",
       "text": "They crossed the Pacific to Mexico in the 5th century.",
       "startSec": 15.2,
-      "endSec": 18.5
+      "endSec": 18.5,
+      "zh": "他们在五世纪横渡太平洋到达墨西哥。"
     },
     {
       "id": "beginner-101-005",
       "text": "In fact, Columbus landed in the Bahamas in 1492 and never got to North America.",
       "startSec": 18.94,
-      "endSec": 25.04
+      "endSec": 25.04,
+      "zh": "事实上，哥伦布 1492 年登上的是巴哈马群岛，从未到过北美大陆。"
     },
     {
       "id": "beginner-101-006",
       "text": "America was not even named after Christopher Columbus.",
       "startSec": 25.64,
-      "endSec": 29.14
+      "endSec": 29.14,
+      "zh": "美洲甚至不是以哥伦布的名字命名的。"
     },
     {
       "id": "beginner-101-007",
       "text": "It was named after Amerigo Vespucci, who landed in America in the late 15th century.",
       "startSec": 29.74,
-      "endSec": 36.1
+      "endSec": 36.1,
+      "zh": "它是以阿美利哥·韦斯普奇命名的，此人在十五世纪末登上了美洲。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "868131aca4173213659168633331def0d880fdc7c388632a25210e47361cbd16",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零一课 谁发现了美洲？\n真的是意大利探险家克里斯托弗·哥伦布发现美洲的吗？\n据信，来自中国的旅行者先到了那里。\n他们在五世纪横渡太平洋到达墨西哥。\n事实上，哥伦布 1492 年登上的是巴哈马群岛，从未到过北美大陆。\n美洲甚至不是以哥伦布的名字命名的。\n它是以阿美利哥·韦斯普奇命名的，此人在十五世纪末登上了美洲。",
+  "titleZh": "谁发现了美洲？"
 }

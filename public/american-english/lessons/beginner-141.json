@@ -11,55 +11,64 @@
       "id": "beginner-141-001",
       "text": "Lesson 141,",
       "startSec": 2.1,
-      "endSec": 4.2
+      "endSec": 4.2,
+      "zh": "第一百四十一课，"
     },
     {
       "id": "beginner-141-002",
       "text": "Global Warming.",
       "startSec": 4.5,
-      "endSec": 5.7
+      "endSec": 5.7,
+      "zh": "全球变暖。"
     },
     {
       "id": "beginner-141-003",
       "text": "Have you noticed that it's getting warmer and warmer every year?",
       "startSec": 6.7,
-      "endSec": 10.2
+      "endSec": 10.2,
+      "zh": "你注意到没有，一年比一年热了？"
     },
     {
       "id": "beginner-141-004",
       "text": "To put it simply, that's because of air pollution.",
       "startSec": 10.74,
-      "endSec": 13.98
+      "endSec": 13.98,
+      "zh": "简单说，这是空气污染造成的。"
     },
     {
       "id": "beginner-141-005",
       "text": "Scientists tell us that because of air pollution, the Earth's heat cannot escape.",
       "startSec": 14.74,
-      "endSec": 19.7
+      "endSec": 19.7,
+      "zh": "科学家告诉我们，由于空气污染，地球的热量散不出去。"
     },
     {
       "id": "beginner-141-006",
       "text": "This is known as global warming.",
       "startSec": 20.18,
-      "endSec": 22.14
+      "endSec": 22.14,
+      "zh": "这就是所谓的全球变暖。"
     },
     {
       "id": "beginner-141-007",
       "text": "If this situation is allowed to continue, it will just keep getting hotter and hotter.",
       "startSec": 22.68,
-      "endSec": 28.42
+      "endSec": 28.42,
+      "zh": "如果任由这种情况继续下去，只会越来越热。"
     },
     {
       "id": "beginner-141-008",
       "text": "Then, can you imagine what will happen?",
       "startSec": 29.0,
-      "endSec": 31.04
+      "endSec": 31.04,
+      "zh": "那么，你能想象会发生什么吗？"
     },
     {
       "id": "beginner-141-009",
       "text": "We should all therefore do our part to stop polluting the air and help save the world.",
       "startSec": 31.04,
-      "endSec": 38.04
+      "endSec": 38.04,
+      "zh": "因此，我们都应尽自己的一份力，停止污染空气，帮助拯救世界。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "6e8fa98b3d7a4298fe24ecde0c882cbf489815ce55e8264e39b0e3bf8a226d35",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百四十一课，\n全球变暖。\n你注意到没有，一年比一年热了？\n简单说，这是空气污染造成的。\n科学家告诉我们，由于空气污染，地球的热量散不出去。\n这就是所谓的全球变暖。\n如果任由这种情况继续下去，只会越来越热。\n那么，你能想象会发生什么吗？\n因此，我们都应尽自己的一份力，停止污染空气，帮助拯救世界。",
+  "titleZh": "全球气温上升"
 }

@@ -11,49 +11,57 @@
       "id": "beginner-043-001",
       "text": "Lesson 43 Killing Two Birds With One Stone",
       "startSec": 1.16,
-      "endSec": 5.18
+      "endSec": 5.18,
+      "zh": "第四十三课 一石二鸟"
     },
     {
       "id": "beginner-043-002",
       "text": "Dan must take a day off tomorrow.",
       "startSec": 6.7,
-      "endSec": 8.84
+      "endSec": 8.84,
+      "zh": "丹明天必须请一天假。"
     },
     {
       "id": "beginner-043-003",
       "text": "He has to take care of his sick mother.",
       "startSec": 9.36,
-      "endSec": 11.72
+      "endSec": 11.72,
+      "zh": "他得照顾生病的母亲。"
     },
     {
       "id": "beginner-043-004",
       "text": "He ought to talk to his boss, but he's afraid.",
       "startSec": 12.58,
-      "endSec": 15.62
+      "endSec": 15.62,
+      "zh": "他应该跟老板说一声，可他不敢。"
     },
     {
       "id": "beginner-043-005",
       "text": "His boss might get angry with him.",
       "startSec": 16.4,
-      "endSec": 18.5
+      "endSec": 18.5,
+      "zh": "老板可能会生他的气。"
     },
     {
       "id": "beginner-043-006",
       "text": "What should Dan do?",
       "startSec": 19.36,
-      "endSec": 20.76
+      "endSec": 20.76,
+      "zh": "丹该怎么办？"
     },
     {
       "id": "beginner-043-007",
       "text": "He can take the work home.",
       "startSec": 21.56,
-      "endSec": 23.06
+      "endSec": 23.06,
+      "zh": "他可以把工作带回家做。"
     },
     {
       "id": "beginner-043-008",
       "text": "This way he can kill two birds with one stone.",
       "startSec": 23.54,
-      "endSec": 26.64
+      "endSec": 26.64,
+      "zh": "这样他就能一石二鸟了。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "e4a9340cc04298fc2d441d6e4df9558f29e1b7077a410bbaa93fcb162daaf1bd",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十三课 一石二鸟\n丹明天必须请一天假。\n他得照顾生病的母亲。\n他应该跟老板说一声，可他不敢。\n老板可能会生他的气。\n丹该怎么办？\n他可以把工作带回家做。\n这样他就能一石二鸟了。",
+  "titleZh": "两全其美"
 }

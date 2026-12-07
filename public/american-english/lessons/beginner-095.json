@@ -11,43 +11,50 @@
       "id": "beginner-095-001",
       "text": "Lesson 95,",
       "startSec": 1.7,
-      "endSec": 3.08
+      "endSec": 3.08,
+      "zh": "第九十五课，"
     },
     {
       "id": "beginner-095-002",
       "text": "a balanced diet.",
       "startSec": 3.4,
-      "endSec": 5.0
+      "endSec": 5.0,
+      "zh": "均衡的饮食。"
     },
     {
       "id": "beginner-095-003",
       "text": "Some people eat to live, but there are others who live to eat.",
       "startSec": 5.8,
-      "endSec": 9.84
+      "endSec": 9.84,
+      "zh": "有人吃饭是为了活着，也有人活着是为了吃饭。"
     },
     {
       "id": "beginner-095-004",
       "text": "To live a long and healthy life, we must learn to have a balanced diet.",
       "startSec": 10.48,
-      "endSec": 15.14
+      "endSec": 15.14,
+      "zh": "要想健康长寿，我们必须学会均衡饮食。"
     },
     {
       "id": "beginner-095-005",
       "text": "A balanced diet simply means a bit of everything.",
       "startSec": 15.78,
-      "endSec": 19.14
+      "endSec": 19.14,
+      "zh": "均衡饮食说白了就是什么都吃一点。"
     },
     {
       "id": "beginner-095-006",
       "text": "A diet which includes meat, fish, vegetables and fruit is, of course, ideal.",
       "startSec": 19.8,
-      "endSec": 25.42
+      "endSec": 25.42,
+      "zh": "当然，包含肉、鱼、蔬菜和水果的饮食最理想。"
     },
     {
       "id": "beginner-095-007",
       "text": "If you watch your diet, then you won't have to suffer the pain of going on a diet.",
       "startSec": 26.04,
-      "endSec": 31.38
+      "endSec": 31.38,
+      "zh": "只要平时注意饮食，就不必受节食之苦了。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "92c8b3720dcfd13411c8ecca12651ae9ac6ce3dbf6764124bef4a5cbab18041c",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十五课，\n均衡的饮食。\n有人吃饭是为了活着，也有人活着是为了吃饭。\n要想健康长寿，我们必须学会均衡饮食。\n均衡饮食说白了就是什么都吃一点。\n当然，包含肉、鱼、蔬菜和水果的饮食最理想。\n只要平时注意饮食，就不必受节食之苦了。",
+  "titleZh": "均衡的饮食"
 }

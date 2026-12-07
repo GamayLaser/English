@@ -11,91 +11,106 @@
       "id": "intermediate-119-001",
       "text": "Lesson 119.",
       "startSec": 3.42,
-      "endSec": 5.46
+      "endSec": 5.46,
+      "zh": "第一百一十九课。"
     },
     {
       "id": "intermediate-119-002",
       "text": "Where's the toilet?",
       "startSec": 5.82,
-      "endSec": 6.98
+      "endSec": 6.98,
+      "zh": "厕所在哪儿？"
     },
     {
       "id": "intermediate-119-003",
       "text": "You're walking along the street.",
       "startSec": 8.54,
-      "endSec": 10.2
+      "endSec": 10.2,
+      "zh": "你正走在街上。"
     },
     {
       "id": "intermediate-119-004",
       "text": "You need to go to the washroom desperately.",
       "startSec": 10.8,
-      "endSec": 14.06
+      "endSec": 14.06,
+      "zh": "你急得非要上洗手间。"
     },
     {
       "id": "intermediate-119-005",
       "text": "What do you do?",
       "startSec": 14.7,
-      "endSec": 15.78
+      "endSec": 15.78,
+      "zh": "你怎么办？"
     },
     {
       "id": "intermediate-119-006",
       "text": "If you can't control yourself, you could be embarrassed to no end.",
       "startSec": 16.1,
-      "endSec": 19.88
+      "endSec": 19.88,
+      "zh": "要是憋不住，你会尴尬得无地自容。"
     },
     {
       "id": "intermediate-119-007",
       "text": "Don't worry.",
       "startSec": 20.44,
-      "endSec": 21.24
+      "endSec": 21.24,
+      "zh": "别担心。"
     },
     {
       "id": "intermediate-119-008",
       "text": "Someone in San Francisco has invented a self-cleaning public toilet.",
       "startSec": 21.62,
-      "endSec": 25.74
+      "endSec": 25.74,
+      "zh": "旧金山有人发明了一种自洁式公共厕所。"
     },
     {
       "id": "intermediate-119-009",
       "text": "The toilet cleans itself.",
       "startSec": 26.12,
-      "endSec": 27.68
+      "endSec": 27.68,
+      "zh": "厕所会自己清洗。"
     },
     {
       "id": "intermediate-119-010",
       "text": "The seat goes back into the wall where it is washed and blow-dried.",
       "startSec": 28.1,
-      "endSec": 32.18
+      "endSec": 32.18,
+      "zh": "马桶圈会缩回墙里冲洗、吹干。"
     },
     {
       "id": "intermediate-119-011",
       "text": "Even the floors are washed automatically.",
       "startSec": 32.62,
-      "endSec": 35.02
+      "endSec": 35.02,
+      "zh": "连地板都会自动清洗。"
     },
     {
       "id": "intermediate-119-012",
       "text": "You must be quick though.",
       "startSec": 35.44,
-      "endSec": 36.76
+      "endSec": 36.76,
+      "zh": "不过你得抓紧。"
     },
     {
       "id": "intermediate-119-013",
       "text": "You've only got 20 minutes to do your business.",
       "startSec": 36.96,
-      "endSec": 40.04
+      "endSec": 40.04,
+      "zh": "你只有二十分钟解决问题。"
     },
     {
       "id": "intermediate-119-014",
       "text": "Then there's a two minute warning before the door opens.",
       "startSec": 40.42,
-      "endSec": 43.9
+      "endSec": 43.9,
+      "zh": "然后会有两分钟警告，之后门就开了。"
     },
     {
       "id": "intermediate-119-015",
       "text": "When it does, you'd better be ready or your face will be red.",
       "startSec": 44.2,
-      "endSec": 48.4
+      "endSec": 48.4,
+      "zh": "门开的时候，你最好已经准备好，不然脸就丢大了。"
     }
   ],
   "quality": {
@@ -103,5 +118,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "a48e3d1d1961c7390c0428fe5fc9319201aa0942df404e74fa54e7e82e2fc8fd",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十九课。\n厕所在哪儿？\n你正走在街上。\n你急得非要上洗手间。\n你怎么办？\n要是憋不住，你会尴尬得无地自容。\n别担心。\n旧金山有人发明了一种自洁式公共厕所。\n厕所会自己清洗。\n马桶圈会缩回墙里冲洗、吹干。\n连地板都会自动清洗。\n不过你得抓紧。\n你只有二十分钟解决问题。\n然后会有两分钟警告，之后门就开了。\n门开的时候，你最好已经准备好，不然脸就丢大了。",
+  "titleZh": "厕所在哪儿?"
 }

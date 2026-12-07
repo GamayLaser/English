@@ -11,139 +11,162 @@
       "id": "intermediate-024-001",
       "text": "Lesson 24.",
       "startSec": 3.06,
-      "endSec": 4.34
+      "endSec": 4.34,
+      "zh": "第二十四课。"
     },
     {
       "id": "intermediate-024-002",
       "text": "Just like a woman.",
       "startSec": 4.84,
-      "endSec": 6.16
+      "endSec": 6.16,
+      "zh": "像个女人一样。"
     },
     {
       "id": "intermediate-024-003",
       "text": "Jenny and Andy are having a cup of coffee at a cafe.",
       "startSec": 7.4,
-      "endSec": 11.4
+      "endSec": 11.4,
+      "zh": "珍妮和安迪在咖啡馆喝咖啡。"
     },
     {
       "id": "intermediate-024-004",
       "text": "Hey, Andy.",
       "startSec": 12.3,
-      "endSec": 13.18
+      "endSec": 13.18,
+      "zh": "嘿，安迪。"
     },
     {
       "id": "intermediate-024-005",
       "text": "Did you feel that earthquake yesterday?",
       "startSec": 13.5,
-      "endSec": 15.64
+      "endSec": 15.64,
+      "zh": "昨天你感觉到地震了吗？"
     },
     {
       "id": "intermediate-024-006",
       "text": "Sure.",
       "startSec": 16.16,
-      "endSec": 16.68
+      "endSec": 16.68,
+      "zh": "感觉到了。"
     },
     {
       "id": "intermediate-024-007",
       "text": "I was at work.",
       "startSec": 17.04,
-      "endSec": 17.9
+      "endSec": 17.9,
+      "zh": "我当时在上班。"
     },
     {
       "id": "intermediate-024-008",
       "text": "Some of the women in the office felt dizzy and screamed.",
       "startSec": 18.24,
-      "endSec": 21.32
+      "endSec": 21.32,
+      "zh": "办公室里有几个女同事头晕，还尖叫起来。"
     },
     {
       "id": "intermediate-024-009",
       "text": "You know, the ground shook so violently that I was terrified.",
       "startSec": 21.46,
-      "endSec": 25.72
+      "endSec": 25.72,
+      "zh": "你是知道的，地面晃得那么厉害，我都吓坏了。"
     },
     {
       "id": "intermediate-024-010",
       "text": "That sounds just like how a woman would feel.",
       "startSec": 26.26,
-      "endSec": 28.88
+      "endSec": 28.88,
+      "zh": "听起来就跟女人会有的反应一样。"
     },
     {
       "id": "intermediate-024-011",
       "text": "I guess we women should be brave like you, huh?",
       "startSec": 29.14,
-      "endSec": 32.0
+      "endSec": 32.0,
+      "zh": "看来我们女人应该像你一样勇敢，是吧？"
     },
     {
       "id": "intermediate-024-012",
       "text": "Of course.",
       "startSec": 32.28,
-      "endSec": 33.04
+      "endSec": 33.04,
+      "zh": "那当然。"
     },
     {
       "id": "intermediate-024-013",
       "text": "Ah!",
       "startSec": 34.78,
-      "endSec": 35.08
+      "endSec": 35.08,
+      "zh": "啊！"
     },
     {
       "id": "intermediate-024-014",
       "text": "Earthquake!",
       "startSec": 35.26,
-      "endSec": 36.08
+      "endSec": 36.08,
+      "zh": "地震！"
     },
     {
       "id": "intermediate-024-015",
       "text": "Help!",
       "startSec": 36.27,
-      "endSec": 36.85
+      "endSec": 36.85,
+      "zh": "救命！"
     },
     {
       "id": "intermediate-024-016",
       "text": "Look at you!",
       "startSec": 37.44,
-      "endSec": 38.62
+      "endSec": 38.62,
+      "zh": "看看你！"
     },
     {
       "id": "intermediate-024-017",
       "text": "I was just playing.",
       "startSec": 39.0,
-      "endSec": 40.22
+      "endSec": 40.22,
+      "zh": "我只是闹着玩。"
     },
     {
       "id": "intermediate-024-018",
       "text": "You're worse than a woman.",
       "startSec": 40.36,
-      "endSec": 41.88
+      "endSec": 41.88,
+      "zh": "你还不如女人。"
     },
     {
       "id": "intermediate-024-019",
       "text": "You even sounded worse than the women at the office.",
       "startSec": 42.1,
-      "endSec": 45.14
+      "endSec": 45.14,
+      "zh": "你叫得比办公室那些女同事还惨。"
     },
     {
       "id": "intermediate-024-020",
       "text": "Uh, I knew it was just a joke.",
       "startSec": 45.78,
-      "endSec": 47.94
+      "endSec": 47.94,
+      "zh": "呃，我早知道是开玩笑的。"
     },
     {
       "id": "intermediate-024-021",
       "text": "I was only trying to scare you.",
       "startSec": 48.34,
-      "endSec": 50.02
+      "endSec": 50.02,
+      "zh": "我只是想吓吓你。"
     },
     {
       "id": "intermediate-024-022",
       "text": "Ha!",
       "startSec": 50.26,
-      "endSec": 50.74
+      "endSec": 50.74,
+      "zh": "哈！"
     },
     {
       "id": "intermediate-024-023",
       "text": "I bet!",
       "startSec": 51.06,
-      "endSec": 51.92
+      "endSec": 51.92,
+      "zh": "我才不信！"
     }
   ],
   "quality": {
@@ -151,5 +174,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "f31945d9b6d24bb02be53bdeee6ea8988de919515a20da03fdfe5305e2fc9e19",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十四课。\n像个女人一样。\n珍妮和安迪在咖啡馆喝咖啡。\n嘿，安迪。\n昨天你感觉到地震了吗？\n感觉到了。\n我当时在上班。\n办公室里有几个女同事头晕，还尖叫起来。\n你是知道的，地面晃得那么厉害，我都吓坏了。\n听起来就跟女人会有的反应一样。\n看来我们女人应该像你一样勇敢，是吧？\n那当然。\n啊！\n地震！\n救命！\n看看你！\n我只是闹着玩。\n你还不如女人。\n你叫得比办公室那些女同事还惨。\n呃，我早知道是开玩笑的。\n我只是想吓吓你。\n哈！\n我才不信！",
+  "titleZh": "像个女人一样"
 }

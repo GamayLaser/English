@@ -11,55 +11,64 @@
       "id": "beginner-040-001",
       "text": "Lesson 40.",
       "startSec": 0.49,
-      "endSec": 1.93
+      "endSec": 1.93,
+      "zh": "第四十课。"
     },
     {
       "id": "beginner-040-002",
       "text": "Everybody spoke English.",
       "startSec": 2.46,
-      "endSec": 4.26
+      "endSec": 4.26,
+      "zh": "大家都说英语。"
     },
     {
       "id": "beginner-040-003",
       "text": "Welcome back.",
       "startSec": 5.24,
-      "endSec": 6.18
+      "endSec": 6.18,
+      "zh": "你回来啦。"
     },
     {
       "id": "beginner-040-004",
       "text": "What was America like?",
       "startSec": 6.44,
-      "endSec": 7.96
+      "endSec": 7.96,
+      "zh": "美国怎么样？"
     },
     {
       "id": "beginner-040-005",
       "text": "Okay, I guess.",
       "startSec": 8.6,
-      "endSec": 9.8
+      "endSec": 9.8,
+      "zh": "还行吧，我想。"
     },
     {
       "id": "beginner-040-006",
       "text": "What do you mean by, I guess?",
       "startSec": 10.12,
-      "endSec": 12.58
+      "endSec": 12.58,
+      "zh": "你说“还行”是什么意思？"
     },
     {
       "id": "beginner-040-007",
       "text": "Well, frankly speaking, it was terrible.",
       "startSec": 13.04,
-      "endSec": 15.94
+      "endSec": 15.94,
+      "zh": "老实说，糟透了。"
     },
     {
       "id": "beginner-040-008",
       "text": "Why?",
       "startSec": 16.16,
-      "endSec": 16.84
+      "endSec": 16.84,
+      "zh": "为什么？"
     },
     {
       "id": "beginner-040-009",
       "text": "Everybody only spoke English.",
       "startSec": 17.44,
-      "endSec": 19.42
+      "endSec": 19.42,
+      "zh": "因为大家只说英语。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "bf2b9ff68ab627f25821b5a30ba698cbc82be4a7e92b445f02a9a1c5f0fd1ede",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十课。\n大家都说英语。\n你回来啦。\n美国怎么样？\n还行吧，我想。\n你说“还行”是什么意思？\n老实说，糟透了。\n为什么？\n因为大家只说英语。",
+  "titleZh": "大家都说英语"
 }

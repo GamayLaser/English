@@ -11,49 +11,57 @@
       "id": "intermediate-095-001",
       "text": "Lesson 95, the poor man's cure-all.",
       "startSec": 3.44,
-      "endSec": 6.88
+      "endSec": 6.88,
+      "zh": "第九十五课，穷人的万灵丹。"
     },
     {
       "id": "intermediate-095-002",
       "text": "Having one of the world's largest garlic crops, Gilroy, California, is known as the garlic capital of the world.",
       "startSec": 8.2,
-      "endSec": 15.22
+      "endSec": 15.22,
+      "zh": "加州吉尔罗伊拥有世界上最大的大蒜种植面积之一，被称为世界大蒜之都。"
     },
     {
       "id": "intermediate-095-003",
       "text": "On a hot summer day, a pungent odor rises from this farming town, which can be smelled miles away.",
       "startSec": 15.72,
-      "endSec": 22.5
+      "endSec": 22.5,
+      "zh": "炎热的夏日，这座农业小镇会升起一股刺鼻的气味，几英里外都能闻到。"
     },
     {
       "id": "intermediate-095-004",
       "text": "All you have to do is roll down the window of your car and you know you're in Gilroy.",
       "startSec": 22.98,
-      "endSec": 28.06
+      "endSec": 28.06,
+      "zh": "你只要摇下车窗，就知道自己到吉尔罗伊了。"
     },
     {
       "id": "intermediate-095-005",
       "text": "Believing that garlic helps the body fight many forms of diseases, people add garlic to their cooking in many parts of the world.",
       "startSec": 28.68,
-      "endSec": 36.38
+      "endSec": 36.38,
+      "zh": "人们相信大蒜能帮身体抵抗多种疾病，所以世界许多地方做菜都放蒜。"
     },
     {
       "id": "intermediate-095-006",
       "text": "Moreover, it's popularly used as the poor man's cure-all.",
       "startSec": 36.94,
-      "endSec": 41.34
+      "endSec": 41.34,
+      "zh": "此外，它还被普遍当作穷人的万灵丹。"
     },
     {
       "id": "intermediate-095-007",
       "text": "During the First World War, it was used as an antiseptic, and in the Second World War, it was known as Russian penicillin.",
       "startSec": 41.56,
-      "endSec": 49.32
+      "endSec": 49.32,
+      "zh": "第一次世界大战期间，它被用作消毒剂；第二次世界大战期间，它被称为“俄国青霉素”。"
     },
     {
       "id": "intermediate-095-008",
       "text": "Nowadays, thinking that it kills bacteria, some people eat raw garlic as if it were candy.",
       "startSec": 49.84,
-      "endSec": 56.06
+      "endSec": 56.06,
+      "zh": "如今，有些人认为大蒜能杀菌，吃生蒜就像吃糖一样。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "0737ec31145e68f3a1b3b731f2e5124181ad32f0a0a3944eaf10011fa8c7f937",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十五课，穷人的万灵丹。\n加州吉尔罗伊拥有世界上最大的大蒜种植面积之一，被称为世界大蒜之都。\n炎热的夏日，这座农业小镇会升起一股刺鼻的气味，几英里外都能闻到。\n你只要摇下车窗，就知道自己到吉尔罗伊了。\n人们相信大蒜能帮身体抵抗多种疾病，所以世界许多地方做菜都放蒜。\n此外，它还被普遍当作穷人的万灵丹。\n第一次世界大战期间，它被用作消毒剂；第二次世界大战期间，它被称为“俄国青霉素”。\n如今，有些人认为大蒜能杀菌，吃生蒜就像吃糖一样。",
+  "titleZh": "穷人的万灵丹"
 }

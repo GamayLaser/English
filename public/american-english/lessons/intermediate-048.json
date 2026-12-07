@@ -11,133 +11,155 @@
       "id": "intermediate-048-001",
       "text": "Lesson 48.",
       "startSec": 3.2,
-      "endSec": 4.52
+      "endSec": 4.52,
+      "zh": "第四十八课。"
     },
     {
       "id": "intermediate-048-002",
       "text": "Fast food, slow service.",
       "startSec": 4.86,
-      "endSec": 7.1
+      "endSec": 7.1,
+      "zh": "急惊风遇上慢郎中。"
     },
     {
       "id": "intermediate-048-003",
       "text": "Tess is a cashier at a fast food restaurant.",
       "startSec": 8.2,
-      "endSec": 11.36
+      "endSec": 11.36,
+      "zh": "泰丝是快餐店的收银员。"
     },
     {
       "id": "intermediate-048-004",
       "text": "Michael is a customer in a hurry.",
       "startSec": 11.66,
-      "endSec": 13.92
+      "endSec": 13.92,
+      "zh": "迈克尔是个赶时间的顾客。"
     },
     {
       "id": "intermediate-048-005",
       "text": "Good afternoon, sir.",
       "startSec": 14.76,
-      "endSec": 16.04
+      "endSec": 16.04,
+      "zh": "下午好，先生。"
     },
     {
       "id": "intermediate-048-006",
       "text": "How are you today?",
       "startSec": 16.22,
-      "endSec": 17.4
+      "endSec": 17.4,
+      "zh": "您今天怎么样？"
     },
     {
       "id": "intermediate-048-007",
       "text": "Save it, lady.",
       "startSec": 17.84,
-      "endSec": 18.66
+      "endSec": 18.66,
+      "zh": "省省吧，小姐。"
     },
     {
       "id": "intermediate-048-008",
       "text": "Just get me a burger and fries.",
       "startSec": 18.86,
-      "endSec": 20.56
+      "endSec": 20.56,
+      "zh": "给我来个汉堡和薯条就行。"
     },
     {
       "id": "intermediate-048-009",
       "text": "Would you care for a drink or anything else?",
       "startSec": 20.7,
-      "endSec": 23.16
+      "endSec": 23.16,
+      "zh": "您要不要来杯饮料或者别的？"
     },
     {
       "id": "intermediate-048-010",
       "text": "Listen, though I know you're trying to be nice, I don't have all day.",
       "startSec": 23.52,
-      "endSec": 26.94
+      "endSec": 26.94,
+      "zh": "听着，我知道你是好意，可我没一整天工夫。"
     },
     {
       "id": "intermediate-048-011",
       "text": "If I want anything else, I'll mention it, okay?",
       "startSec": 27.16,
-      "endSec": 29.74
+      "endSec": 29.74,
+      "zh": "我要别的会说的，行吗？"
     },
     {
       "id": "intermediate-048-012",
       "text": "Are you sure you don't want a dessert?",
       "startSec": 29.94,
-      "endSec": 31.84
+      "endSec": 31.84,
+      "zh": "您真的不要甜点吗？"
     },
     {
       "id": "intermediate-048-013",
       "text": "A milkshake, maybe?",
       "startSec": 31.84,
-      "endSec": 33.32
+      "endSec": 33.32,
+      "zh": "要不来杯奶昔？"
     },
     {
       "id": "intermediate-048-014",
       "text": "No.",
       "startSec": 33.84,
-      "endSec": 34.28
+      "endSec": 34.28,
+      "zh": "不要。"
     },
     {
       "id": "intermediate-048-015",
       "text": "Just go and bring me my order, will you?",
       "startSec": 34.54,
-      "endSec": 36.62
+      "endSec": 36.62,
+      "zh": "把我要的拿来就行了，好吗？"
     },
     {
       "id": "intermediate-048-016",
       "text": "Wait a minute.",
       "startSec": 36.92,
-      "endSec": 37.86
+      "endSec": 37.86,
+      "zh": "等一下。"
     },
     {
       "id": "intermediate-048-017",
       "text": "You look familiar.",
       "startSec": 38.1,
-      "endSec": 39.56
+      "endSec": 39.56,
+      "zh": "你看起来很面熟。"
     },
     {
       "id": "intermediate-048-018",
       "text": "You're Michael Jordan, aren't you?",
       "startSec": 39.88,
-      "endSec": 41.9
+      "endSec": 41.9,
+      "zh": "你是迈克尔·乔丹，对吧？"
     },
     {
       "id": "intermediate-048-019",
       "text": "Tell me, how does it feel to be such a famous basketball player?",
       "startSec": 42.22,
-      "endSec": 46.3
+      "endSec": 46.3,
+      "zh": "说说看，当这么有名的篮球运动员是什么感觉？"
     },
     {
       "id": "intermediate-048-020",
       "text": "That's it.",
       "startSec": 47.24,
-      "endSec": 47.82
+      "endSec": 47.82,
+      "zh": "够了。"
     },
     {
       "id": "intermediate-048-021",
       "text": "I've had enough.",
       "startSec": 47.92,
-      "endSec": 48.72
+      "endSec": 48.72,
+      "zh": "我受够了。"
     },
     {
       "id": "intermediate-048-022",
       "text": "I'm going to a real fast food restaurant.",
       "startSec": 48.96,
-      "endSec": 51.16
+      "endSec": 51.16,
+      "zh": "我要去一家真正的快餐店。"
     }
   ],
   "quality": {
@@ -145,5 +167,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "6ae0c3fa0a815c896b4d3317836907ddf1fce4d050cc9cbd166d798f19db595d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十八课。\n急惊风遇上慢郎中。\n泰丝是快餐店的收银员。\n迈克尔是个赶时间的顾客。\n下午好，先生。\n您今天怎么样？\n省省吧，小姐。\n给我来个汉堡和薯条就行。\n您要不要来杯饮料或者别的？\n听着，我知道你是好意，可我没一整天工夫。\n我要别的会说的，行吗？\n您真的不要甜点吗？\n要不来杯奶昔？\n不要。\n把我要的拿来就行了，好吗？\n等一下。\n你看起来很面熟。\n你是迈克尔·乔丹，对吧？\n说说看，当这么有名的篮球运动员是什么感觉？\n够了。\n我受够了。\n我要去一家真正的快餐店。",
+  "titleZh": "急惊风遇上慢郎中"
 }

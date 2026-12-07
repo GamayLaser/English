@@ -11,91 +11,106 @@
       "id": "intermediate-049-001",
       "text": "Lesson 49.",
       "startSec": 3.62,
-      "endSec": 5.0
+      "endSec": 5.0,
+      "zh": "第四十九课。"
     },
     {
       "id": "intermediate-049-002",
       "text": "Stop snoring!",
       "startSec": 5.36,
-      "endSec": 6.58
+      "endSec": 6.58,
+      "zh": "别打呼了！"
     },
     {
       "id": "intermediate-049-003",
       "text": "Millions of families have trouble falling asleep.",
       "startSec": 7.74,
-      "endSec": 10.52
+      "endSec": 10.52,
+      "zh": "千百万个家庭都睡不好觉。"
     },
     {
       "id": "intermediate-049-004",
       "text": "Do you know why?",
       "startSec": 10.84,
-      "endSec": 11.86
+      "endSec": 11.86,
+      "zh": "你知道为什么吗？"
     },
     {
       "id": "intermediate-049-005",
       "text": "There's someone in the family who has a snoring problem.",
       "startSec": 12.22,
-      "endSec": 15.44
+      "endSec": 15.44,
+      "zh": "因为家里有人打鼾。"
     },
     {
       "id": "intermediate-049-006",
       "text": "The problem can be quite serious.",
       "startSec": 15.82,
-      "endSec": 17.9
+      "endSec": 17.9,
+      "zh": "这个问题可能相当严重。"
     },
     {
       "id": "intermediate-049-007",
       "text": "In some cases, couples have to sleep in separate bedrooms, and in others, kids can never study or even watch TV once Dad hits the sack.",
       "startSec": 18.3,
-      "endSec": 28.34
+      "endSec": 28.34,
+      "zh": "有些夫妻只能分房睡；还有些家庭，爸爸一上床，孩子就甭想学习，连电视都看不成。"
     },
     {
       "id": "intermediate-049-008",
       "text": "So how can we avoid being a snoring nuisance?",
       "startSec": 28.88,
-      "endSec": 31.6
+      "endSec": 31.6,
+      "zh": "那么，怎样才能不让自己打鼾讨人嫌呢？"
     },
     {
       "id": "intermediate-049-009",
       "text": "One way is to avoid eating a big meal before going to bed.",
       "startSec": 31.6,
-      "endSec": 36.42
+      "endSec": 36.42,
+      "zh": "一个办法是睡前不要吃得太饱。"
     },
     {
       "id": "intermediate-049-010",
       "text": "Drinking alcohol near bedtime is something which also causes snoring.",
       "startSec": 37.0,
-      "endSec": 41.36
+      "endSec": 41.36,
+      "zh": "临睡前喝酒也会引起打鼾。"
     },
     {
       "id": "intermediate-049-011",
       "text": "Changing the position in which the snorer sleeps also helps.",
       "startSec": 42.06,
-      "endSec": 45.76
+      "endSec": 45.76,
+      "zh": "换个睡觉姿势也有帮助。"
     },
     {
       "id": "intermediate-049-012",
       "text": "Another alternative is to wear earplugs.",
       "startSec": 46.32,
-      "endSec": 49.12
+      "endSec": 49.12,
+      "zh": "另一个办法是戴耳塞。"
     },
     {
       "id": "intermediate-049-013",
       "text": "But if all these ideas fail, you have only one choice.",
       "startSec": 49.56,
-      "endSec": 53.62
+      "endSec": 53.62,
+      "zh": "但这些办法都不管用的话，你就只有一个选择了。"
     },
     {
       "id": "intermediate-049-014",
       "text": "Wake the snorer up.",
       "startSec": 53.96,
-      "endSec": 55.44
+      "endSec": 55.44,
+      "zh": "把打鼾的人叫醒。"
     },
     {
       "id": "intermediate-049-015",
       "text": "Tell him it's his turn to watch you sleep.",
       "startSec": 55.9,
-      "endSec": 58.78
+      "endSec": 58.78,
+      "zh": "告诉他：轮到他看着你睡了。"
     }
   ],
   "quality": {
@@ -103,5 +118,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "9aa921535f1287e48cf7bfe8859d8df3a06850058c64b3d891a424e72bc2fc49",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十九课。\n别打呼了！\n千百万个家庭都睡不好觉。\n你知道为什么吗？\n因为家里有人打鼾。\n这个问题可能相当严重。\n有些夫妻只能分房睡；还有些家庭，爸爸一上床，孩子就甭想学习，连电视都看不成。\n那么，怎样才能不让自己打鼾讨人嫌呢？\n一个办法是睡前不要吃得太饱。\n临睡前喝酒也会引起打鼾。\n换个睡觉姿势也有帮助。\n另一个办法是戴耳塞。\n但这些办法都不管用的话，你就只有一个选择了。\n把打鼾的人叫醒。\n告诉他：轮到他看着你睡了。",
+  "titleZh": "别打呼了!"
 }

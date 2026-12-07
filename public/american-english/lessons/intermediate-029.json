@@ -11,49 +11,57 @@
       "id": "intermediate-029-001",
       "text": "Lesson 29 just a dream",
       "startSec": 3.44,
-      "endSec": 6.28
+      "endSec": 6.28,
+      "zh": "第二十九课 噩梦一场"
     },
     {
       "id": "intermediate-029-002",
       "text": "One day I was at home Listening to music when suddenly I felt a pain in my neck as I tried to turn my head I heard my neck crack.",
       "startSec": 7.5,
-      "endSec": 17.36
+      "endSec": 17.36,
+      "zh": "一天，我在家听音乐，突然想转头时脖子一阵剧痛，还听到“咔”的一声。"
     },
     {
       "id": "intermediate-029-003",
       "text": "I got the fright of my life I was so scared that I could feel my legs trembling What's the matter with me?",
       "startSec": 17.74,
-      "endSec": 25.81
+      "endSec": 25.81,
+      "zh": "我吓了个半死，腿都在发抖。我这是怎么了？"
     },
     {
       "id": "intermediate-029-004",
       "text": "I thought to myself Just then I felt myself slapped by someone.",
       "startSec": 25.81,
-      "endSec": 31.8
+      "endSec": 31.8,
+      "zh": "我正这么想着，忽然感觉有人打了我一巴掌。"
     },
     {
       "id": "intermediate-029-005",
       "text": "I opened my eyes and saw my teacher standing over me with an angry look in his face.",
       "startSec": 32.14,
-      "endSec": 38.1
+      "endSec": 38.1,
+      "zh": "我睁开眼，看见老师站在我面前，一脸怒气。"
     },
     {
       "id": "intermediate-029-006",
       "text": "I realized then that I had been dreaming.",
       "startSec": 38.72,
-      "endSec": 41.74
+      "endSec": 41.74,
+      "zh": "我这才明白，我是在做梦。"
     },
     {
       "id": "intermediate-029-007",
       "text": "I didn't mind getting caught dozing off in class.",
       "startSec": 42.08,
-      "endSec": 45.0
+      "endSec": 45.0,
+      "zh": "上课打瞌睡被抓，我倒不在乎。"
     },
     {
       "id": "intermediate-029-008",
       "text": "I was happy what happened was just a dream.",
       "startSec": 45.64,
-      "endSec": 48.3
+      "endSec": 48.3,
+      "zh": "我很高兴，刚才的一切只是个梦。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "eb731fb17925833d4319caa69b82869bf7787178b0b2e71fb6ddea765c0f7a63",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十九课 噩梦一场\n一天，我在家听音乐，突然想转头时脖子一阵剧痛，还听到“咔”的一声。\n我吓了个半死，腿都在发抖。我这是怎么了？\n我正这么想着，忽然感觉有人打了我一巴掌。\n我睁开眼，看见老师站在我面前，一脸怒气。\n我这才明白，我是在做梦。\n上课打瞌睡被抓，我倒不在乎。\n我很高兴，刚才的一切只是个梦。",
+  "titleZh": "噩梦一场"
 }

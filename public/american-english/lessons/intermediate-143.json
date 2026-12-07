@@ -11,67 +11,78 @@
       "id": "intermediate-143-001",
       "text": "LESSON 143 HOW TO IMPROVE YOUR WRITING SKILLS By the time you reach this page, you will have studied 142 lessons of this book.",
       "startSec": 3.3,
-      "endSec": 13.94
+      "endSec": 13.94,
+      "zh": "第一百四十三课 如何提高你的写作技巧 读到这一页时，你已经学完这本书的一百四十二课了。"
     },
     {
       "id": "intermediate-143-002",
       "text": "You will have learned many new words, idioms, sentence structures, and quite a bit of grammar.",
       "startSec": 14.6,
-      "endSec": 20.82
+      "endSec": 20.82,
+      "zh": "你学会了许多生词、习语、句型，还有不少语法。"
     },
     {
       "id": "intermediate-143-003",
       "text": "You will have come to a stage where you might be asking yourself, How much have I improved?",
       "startSec": 21.62,
-      "endSec": 27.58
+      "endSec": 27.58,
+      "zh": "这时你也许开始问自己：我进步了多少？"
     },
     {
       "id": "intermediate-143-004",
       "text": "If at all?",
       "startSec": 27.96,
-      "endSec": 28.68
+      "endSec": 28.68,
+      "zh": "到底有没有进步？"
     },
     {
       "id": "intermediate-143-005",
       "text": "Why not give yourself a simple test?",
       "startSec": 29.52,
-      "endSec": 32.02
+      "endSec": 32.02,
+      "zh": "何不给自己做个小测验？"
     },
     {
       "id": "intermediate-143-006",
       "text": "Read a short text.",
       "startSec": 32.6,
-      "endSec": 33.9
+      "endSec": 33.9,
+      "zh": "读一篇短文。"
     },
     {
       "id": "intermediate-143-007",
       "text": "Read it carefully.",
       "startSec": 34.46,
-      "endSec": 35.68
+      "endSec": 35.68,
+      "zh": "仔细地读。"
     },
     {
       "id": "intermediate-143-008",
       "text": "Then try to rewrite what you have just read in your own words.",
       "startSec": 36.2,
-      "endSec": 41.76
+      "endSec": 41.76,
+      "zh": "然后试着用你自己的话把刚读过的内容重写一遍。"
     },
     {
       "id": "intermediate-143-009",
       "text": "After that, compare what you have written to the text.",
       "startSec": 42.42,
-      "endSec": 45.98
+      "endSec": 45.98,
+      "zh": "写完以后，把你写的跟原文对照。"
     },
     {
       "id": "intermediate-143-010",
       "text": "This is called paraphrasing.",
       "startSec": 46.38,
-      "endSec": 48.3
+      "endSec": 48.3,
+      "zh": "这就叫改写。"
     },
     {
       "id": "intermediate-143-011",
       "text": "In fact, it is a good way to improve your writing skills.",
       "startSec": 48.72,
-      "endSec": 52.64
+      "endSec": 52.64,
+      "zh": "其实，这是提高写作技巧的好办法。"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "93808c1550cfa203094d617ee9707c5b7b3a4eebc3c35346066e8d5d108491cd",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百四十三课 如何提高你的写作技巧 读到这一页时，你已经学完这本书的一百四十二课了。\n你学会了许多生词、习语、句型，还有不少语法。\n这时你也许开始问自己：我进步了多少？\n到底有没有进步？\n何不给自己做个小测验？\n读一篇短文。\n仔细地读。\n然后试着用你自己的话把刚读过的内容重写一遍。\n写完以后，把你写的跟原文对照。\n这就叫改写。\n其实，这是提高写作技巧的好办法。",
+  "titleZh": "如何提高你的写作技巧"
 }

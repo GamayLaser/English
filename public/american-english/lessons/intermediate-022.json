@@ -11,91 +11,106 @@
       "id": "intermediate-022-001",
       "text": "Lesson 22.",
       "startSec": 3.52,
-      "endSec": 4.88
+      "endSec": 4.88,
+      "zh": "第二十二课。"
     },
     {
       "id": "intermediate-022-002",
       "text": "Whiskey or Coffee?",
       "startSec": 5.26,
-      "endSec": 6.88
+      "endSec": 6.88,
+      "zh": "威士忌还是咖啡？"
     },
     {
       "id": "intermediate-022-003",
       "text": "Jack and his Japanese friend, Nori, are on their way home from school.",
       "startSec": 8.12,
-      "endSec": 12.86
+      "endSec": 12.86,
+      "zh": "杰克和日本朋友诺里正从学校回家。"
     },
     {
       "id": "intermediate-022-004",
       "text": "What a hard day I had at school.",
       "startSec": 13.86,
-      "endSec": 16.32
+      "endSec": 16.32,
+      "zh": "今天在学校可真累。"
     },
     {
       "id": "intermediate-022-005",
       "text": "I feel like having a coffee or something.",
       "startSec": 16.82,
-      "endSec": 19.22
+      "endSec": 19.22,
+      "zh": "我想来杯咖啡什么的。"
     },
     {
       "id": "intermediate-022-006",
       "text": "Me too.",
       "startSec": 19.54,
-      "endSec": 20.4
+      "endSec": 20.4,
+      "zh": "我也是。"
     },
     {
       "id": "intermediate-022-007",
       "text": "Let's go to Rick's coffee shop.",
       "startSec": 20.68,
-      "endSec": 22.54
+      "endSec": 22.54,
+      "zh": "去瑞克咖啡店吧。"
     },
     {
       "id": "intermediate-022-008",
       "text": "That sounds good.",
       "startSec": 22.94,
-      "endSec": 23.92
+      "endSec": 23.92,
+      "zh": "听起来不错。"
     },
     {
       "id": "intermediate-022-009",
       "text": "What kind of coffee do you like?",
       "startSec": 24.66,
-      "endSec": 26.44
+      "endSec": 26.44,
+      "zh": "你喜欢哪种咖啡？"
     },
     {
       "id": "intermediate-022-010",
       "text": "I feel like having an Irish coffee.",
       "startSec": 27.26,
-      "endSec": 29.64
+      "endSec": 29.64,
+      "zh": "我想来杯爱尔兰咖啡。"
     },
     {
       "id": "intermediate-022-011",
       "text": "Okay, I'll have the same.",
       "startSec": 30.02,
-      "endSec": 32.1
+      "endSec": 32.1,
+      "zh": "好，我也一样。"
     },
     {
       "id": "intermediate-022-012",
       "text": "Why am I feeling tipsy?",
       "startSec": 33.08,
-      "endSec": 35.1
+      "endSec": 35.1,
+      "zh": "我怎么有点晕乎乎的？"
     },
     {
       "id": "intermediate-022-013",
       "text": "There's whiskey in Irish coffee, you know.",
       "startSec": 35.76,
-      "endSec": 38.1
+      "endSec": 38.1,
+      "zh": "爱尔兰咖啡里有威士忌，你不知道吗？"
     },
     {
       "id": "intermediate-022-014",
       "text": "Why didn't you tell me?",
       "startSec": 38.48,
-      "endSec": 40.3
+      "endSec": 40.3,
+      "zh": "你怎么不早说？"
     },
     {
       "id": "intermediate-022-015",
       "text": "Boy, it can be dangerous to have a simple cup of coffee with an American.",
       "startSec": 40.66,
-      "endSec": 45.58
+      "endSec": 45.58,
+      "zh": "天哪，跟美国人喝杯普通的咖啡都可能出危险。"
     }
   ],
   "quality": {
@@ -103,5 +118,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "4f1dfe4039852fc2caf320148e8459f5baca76d2b00385fe66fec87892f45901",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十二课。\n威士忌还是咖啡？\n杰克和日本朋友诺里正从学校回家。\n今天在学校可真累。\n我想来杯咖啡什么的。\n我也是。\n去瑞克咖啡店吧。\n听起来不错。\n你喜欢哪种咖啡？\n我想来杯爱尔兰咖啡。\n好，我也一样。\n我怎么有点晕乎乎的？\n爱尔兰咖啡里有威士忌，你不知道吗？\n你怎么不早说？\n天哪，跟美国人喝杯普通的咖啡都可能出危险。",
+  "titleZh": "威士忌还是咖啡?"
 }

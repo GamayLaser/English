@@ -11,49 +11,57 @@
       "id": "beginner-147-001",
       "text": "Lesson 147,",
       "startSec": 2.02,
-      "endSec": 4.06
+      "endSec": 4.06,
+      "zh": "第一百四十七课，"
     },
     {
       "id": "beginner-147-002",
       "text": "Television Addiction.",
       "startSec": 4.56,
-      "endSec": 5.94
+      "endSec": 5.94,
+      "zh": "电视迷。"
     },
     {
       "id": "beginner-147-003",
       "text": "Television provides us with a wide range of information and entertainment.",
       "startSec": 6.62,
-      "endSec": 11.22
+      "endSec": 11.22,
+      "zh": "电视为我们提供大量信息和娱乐。"
     },
     {
       "id": "beginner-147-004",
       "text": "However, it's a pity that it may also have a bad influence on young minds.",
       "startSec": 11.74,
-      "endSec": 16.88
+      "endSec": 16.88,
+      "zh": "可惜它也可能对年轻人的头脑产生不良影响。"
     },
     {
       "id": "beginner-147-005",
       "text": "For instance, some TV shows have too much violence and crime.",
       "startSec": 17.38,
-      "endSec": 21.42
+      "endSec": 21.42,
+      "zh": "比如，有些电视节目充斥暴力和犯罪。"
     },
     {
       "id": "beginner-147-006",
       "text": "These programs may lead youngsters astray.",
       "startSec": 21.92,
-      "endSec": 24.88
+      "endSec": 24.88,
+      "zh": "这些节目可能把年轻人引入歧途。"
     },
     {
       "id": "beginner-147-007",
       "text": "It is easy for students to become addicted to the excitement of these programs and neglect their homework.",
       "startSec": 25.36,
-      "endSec": 31.32
+      "endSec": 31.32,
+      "zh": "学生很容易沉迷于这些节目的刺激而荒废功课。"
     },
     {
       "id": "beginner-147-008",
       "text": "Parents must, therefore, keep an eye on what their children watch.",
       "startSec": 31.86,
-      "endSec": 35.56
+      "endSec": 35.56,
+      "zh": "因此，家长必须留意孩子在看什么。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "23648845cda9981013dd622e4ae651492cb6c18f23e286b0756eff14b2cd2bfd",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百四十七课，\n电视迷。\n电视为我们提供大量信息和娱乐。\n可惜它也可能对年轻人的头脑产生不良影响。\n比如，有些电视节目充斥暴力和犯罪。\n这些节目可能把年轻人引入歧途。\n学生很容易沉迷于这些节目的刺激而荒废功课。\n因此，家长必须留意孩子在看什么。",
+  "titleZh": "电视迷"
 }

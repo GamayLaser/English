@@ -11,73 +11,85 @@
       "id": "intermediate-135-001",
       "text": "LESSON 135 THE ROARING ENGLISHMAN A strange thing happened in London recently.",
       "startSec": 4.0,
-      "endSec": 11.86
+      "endSec": 11.86,
+      "zh": "第一百三十五课 吼叫的英国人 最近伦敦出了一件怪事。"
     },
     {
       "id": "intermediate-135-002",
       "text": "A large number of Englishmen started roaring and eating food off the floor.",
       "startSec": 12.46,
-      "endSec": 16.84
+      "endSec": 16.84,
+      "zh": "一大批英国人开始吼叫，还从地上捡东西吃。"
     },
     {
       "id": "intermediate-135-003",
       "text": "They were behaving like a pack of lions.",
       "startSec": 17.58,
-      "endSec": 20.12
+      "endSec": 20.12,
+      "zh": "他们的举止像一群狮子。"
     },
     {
       "id": "intermediate-135-004",
       "text": "No, they weren't going bananas.",
       "startSec": 20.7,
-      "endSec": 22.78
+      "endSec": 22.78,
+      "zh": "不，他们不是疯了。"
     },
     {
       "id": "intermediate-135-005",
       "text": "They were normal people like you and me.",
       "startSec": 23.16,
-      "endSec": 25.42
+      "endSec": 25.42,
+      "zh": "他们跟你我一样，都是正常人。"
     },
     {
       "id": "intermediate-135-006",
       "text": "But they watched a therapist on a daytime TV show.",
       "startSec": 25.88,
-      "endSec": 29.45
+      "endSec": 29.45,
+      "zh": "只是他们看了一档白天的电视节目，里面有位治疗师。"
     },
     {
       "id": "intermediate-135-007",
       "text": "They were convinced by him that roaring is good for you.",
       "startSec": 29.45,
-      "endSec": 34.0
+      "endSec": 34.0,
+      "zh": "他说服了他们，吼叫对身体有好处。"
     },
     {
       "id": "intermediate-135-008",
       "text": "Roaring helps people who are uptight to relax, he said.",
       "startSec": 34.84,
-      "endSec": 39.0
+      "endSec": 39.0,
+      "zh": "他说，吼叫能帮紧张的人放松。"
     },
     {
       "id": "intermediate-135-009",
       "text": "The therapist turned out to be a hoaxer.",
       "startSec": 39.88,
-      "endSec": 42.42
+      "endSec": 42.42,
+      "zh": "结果那位治疗师是个骗子。"
     },
     {
       "id": "intermediate-135-010",
       "text": "He goes around the world playing tricks on people.",
       "startSec": 42.94,
-      "endSec": 45.74
+      "endSec": 45.74,
+      "zh": "他满世界跑，专拿人开玩笑。"
     },
     {
       "id": "intermediate-135-011",
       "text": "It's all for fun, so if you don't want to feel like a fool, watch out.",
       "startSec": 46.24,
-      "endSec": 50.58
+      "endSec": 50.58,
+      "zh": "这都是为了好玩，所以你要是不想当傻瓜，就得当心。"
     },
     {
       "id": "intermediate-135-012",
       "text": "You can't always believe what you see, read, or hear.",
       "startSec": 50.76,
-      "endSec": 55.66
+      "endSec": 55.66,
+      "zh": "你不能总相信自己看到的、读到的或听到的。"
     }
   ],
   "quality": {
@@ -85,5 +97,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "2fe1ee09c1870ffb641bd8040a527c3c61b7c4b01b6d51dd87b33f2325f73c99",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百三十五课 吼叫的英国人 最近伦敦出了一件怪事。\n一大批英国人开始吼叫，还从地上捡东西吃。\n他们的举止像一群狮子。\n不，他们不是疯了。\n他们跟你我一样，都是正常人。\n只是他们看了一档白天的电视节目，里面有位治疗师。\n他说服了他们，吼叫对身体有好处。\n他说，吼叫能帮紧张的人放松。\n结果那位治疗师是个骗子。\n他满世界跑，专拿人开玩笑。\n这都是为了好玩，所以你要是不想当傻瓜，就得当心。\n你不能总相信自己看到的、读到的或听到的。",
+  "titleZh": "吼叫的英国人"
 }

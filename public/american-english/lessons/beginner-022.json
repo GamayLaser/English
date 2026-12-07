@@ -11,55 +11,64 @@
       "id": "beginner-022-001",
       "text": "Lesson 22.",
       "startSec": 1.22,
-      "endSec": 2.54
+      "endSec": 2.54,
+      "zh": "第二十二课。"
     },
     {
       "id": "beginner-022-002",
       "text": "Do you want to dance?",
       "startSec": 2.92,
-      "endSec": 4.28
+      "endSec": 4.28,
+      "zh": "你想跳舞吗？"
     },
     {
       "id": "beginner-022-003",
       "text": "Hello.",
       "startSec": 5.82,
-      "endSec": 6.46
+      "endSec": 6.46,
+      "zh": "你好。"
     },
     {
       "id": "beginner-022-004",
       "text": "Do you want to dance?",
       "startSec": 7.14,
-      "endSec": 8.34
+      "endSec": 8.34,
+      "zh": "你想跳舞吗？"
     },
     {
       "id": "beginner-022-005",
       "text": "No, thanks.",
       "startSec": 8.68,
-      "endSec": 9.66
+      "endSec": 9.66,
+      "zh": "不想，谢谢。"
     },
     {
       "id": "beginner-022-006",
       "text": "Do you want a drink?",
       "startSec": 10.28,
-      "endSec": 11.46
+      "endSec": 11.46,
+      "zh": "要喝点什么吗？"
     },
     {
       "id": "beginner-022-007",
       "text": "No, thank you.",
       "startSec": 11.82,
-      "endSec": 12.78
+      "endSec": 12.78,
+      "zh": "不用，谢谢。"
     },
     {
       "id": "beginner-022-008",
       "text": "What do you want?",
       "startSec": 13.5,
-      "endSec": 14.58
+      "endSec": 14.58,
+      "zh": "那你到底想干什么？"
     },
     {
       "id": "beginner-022-009",
       "text": "I just want you to go away.",
       "startSec": 14.86,
-      "endSec": 16.94
+      "endSec": 16.94,
+      "zh": "我只想让你走开。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "7e0ac0eb1c8c474beeaa8e8f4fdcc4b8ef3c33b75fa7b520f01048711f2ddb0d",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十二课。\n你想跳舞吗？\n你好。\n你想跳舞吗？\n不想，谢谢。\n要喝点什么吗？\n不用，谢谢。\n那你到底想干什么？\n我只想让你走开。",
+  "titleZh": "你想跳舞吗？"
 }

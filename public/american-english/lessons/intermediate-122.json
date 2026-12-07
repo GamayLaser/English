@@ -11,133 +11,155 @@
       "id": "intermediate-122-001",
       "text": "Lesson 122.",
       "startSec": 3.76,
-      "endSec": 5.62
+      "endSec": 5.62,
+      "zh": "第一百二十二课。"
     },
     {
       "id": "intermediate-122-002",
       "text": "Candy helps?",
       "startSec": 6.16,
-      "endSec": 7.46
+      "endSec": 7.46,
+      "zh": "糖果有助戒烟吗？"
     },
     {
       "id": "intermediate-122-003",
       "text": "Candy is trying to get her boyfriend, Benny, to stop smoking.",
       "startSec": 8.88,
-      "endSec": 12.68
+      "endSec": 12.68,
+      "zh": "坎迪想劝男朋友本尼戒烟。"
     },
     {
       "id": "intermediate-122-004",
       "text": "Benny, your breath smells like an ashtray.",
       "startSec": 13.46,
-      "endSec": 16.66
+      "endSec": 16.66,
+      "zh": "本尼，你呼出的气跟烟灰缸一个味。"
     },
     {
       "id": "intermediate-122-005",
       "text": "You've got to stop smoking.",
       "startSec": 16.92,
-      "endSec": 18.82
+      "endSec": 18.82,
+      "zh": "你得戒烟了。"
     },
     {
       "id": "intermediate-122-006",
       "text": "I know.",
       "startSec": 21.12,
-      "endSec": 21.7
+      "endSec": 21.7,
+      "zh": "我知道。"
     },
     {
       "id": "intermediate-122-007",
       "text": "I want to.",
       "startSec": 21.9,
-      "endSec": 22.7
+      "endSec": 22.7,
+      "zh": "我也想戒。"
     },
     {
       "id": "intermediate-122-008",
       "text": "But it isn't easy.",
       "startSec": 22.88,
-      "endSec": 24.0
+      "endSec": 24.0,
+      "zh": "可不容易。"
     },
     {
       "id": "intermediate-122-009",
       "text": "Why don't you chew gum instead?",
       "startSec": 24.2,
-      "endSec": 26.4
+      "endSec": 26.4,
+      "zh": "你怎么不改嚼口香糖？"
     },
     {
       "id": "intermediate-122-010",
       "text": "I can't.",
       "startSec": 26.86,
-      "endSec": 27.54
+      "endSec": 27.54,
+      "zh": "不行。"
     },
     {
       "id": "intermediate-122-011",
       "text": "I've got false teeth, remember?",
       "startSec": 27.68,
-      "endSec": 29.44
+      "endSec": 29.44,
+      "zh": "我戴的是假牙，记得吗？"
     },
     {
       "id": "intermediate-122-012",
       "text": "Oh, yeah.",
       "startSec": 29.74,
-      "endSec": 30.54
+      "endSec": 30.54,
+      "zh": "哦，对。"
     },
     {
       "id": "intermediate-122-013",
       "text": "In that case.",
       "startSec": 30.98,
-      "endSec": 31.92
+      "endSec": 31.92,
+      "zh": "那这样吧。"
     },
     {
       "id": "intermediate-122-014",
       "text": "How about eating candies?",
       "startSec": 32.02,
-      "endSec": 33.86
+      "endSec": 33.86,
+      "zh": "吃糖怎么样？"
     },
     {
       "id": "intermediate-122-015",
       "text": "If they're as sweet as you, no problem.",
       "startSec": 35.98,
-      "endSec": 38.52
+      "endSec": 38.52,
+      "zh": "要是跟你一样甜，没问题。"
     },
     {
       "id": "intermediate-122-016",
       "text": "Cut it out, will you?",
       "startSec": 38.66,
-      "endSec": 40.16
+      "endSec": 40.16,
+      "zh": "别闹了，行吗？"
     },
     {
       "id": "intermediate-122-017",
       "text": "I'm serious.",
       "startSec": 40.36,
-      "endSec": 41.4
+      "endSec": 41.4,
+      "zh": "我说正经的。"
     },
     {
       "id": "intermediate-122-018",
       "text": "Just kidding.",
       "startSec": 41.82,
-      "endSec": 42.72
+      "endSec": 42.72,
+      "zh": "开玩笑的。"
     },
     {
       "id": "intermediate-122-019",
       "text": "Do I get a kiss if I really quit?",
       "startSec": 43.24,
-      "endSec": 45.36
+      "endSec": 45.36,
+      "zh": "我真戒了，能得一个吻吗？"
     },
     {
       "id": "intermediate-122-020",
       "text": "I don't like the taste of ashtrays.",
       "startSec": 45.66,
-      "endSec": 47.76
+      "endSec": 47.76,
+      "zh": "我不喜欢烟灰缸的味道。"
     },
     {
       "id": "intermediate-122-021",
       "text": "Maybe tomorrow if you quit right now.",
       "startSec": 48.02,
-      "endSec": 50.46
+      "endSec": 50.46,
+      "zh": "你要是现在就戒，也许明天可以。"
     },
     {
       "id": "intermediate-122-022",
       "text": "Okay, you've got a deal.",
       "startSec": 52.54,
-      "endSec": 54.38
+      "endSec": 54.38,
+      "zh": "好，就这么说定了。"
     }
   ],
   "quality": {
@@ -145,5 +167,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "0ffb41035d89babeddebc74548765806b1ce93f38b1afcdfcef76f7b527500a0",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十二课。\n糖果有助戒烟吗？\n坎迪想劝男朋友本尼戒烟。\n本尼，你呼出的气跟烟灰缸一个味。\n你得戒烟了。\n我知道。\n我也想戒。\n可不容易。\n你怎么不改嚼口香糖？\n不行。\n我戴的是假牙，记得吗？\n哦，对。\n那这样吧。\n吃糖怎么样？\n要是跟你一样甜，没问题。\n别闹了，行吗？\n我说正经的。\n开玩笑的。\n我真戒了，能得一个吻吗？\n我不喜欢烟灰缸的味道。\n你要是现在就戒，也许明天可以。\n好，就这么说定了。",
+  "titleZh": "糖果有助戒烟吗?"
 }

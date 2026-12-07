@@ -11,37 +11,43 @@
       "id": "beginner-057-001",
       "text": "Lesson 57 The Elephant and the Whale The biggest and strongest animal on land is the elephant.",
       "startSec": 0.88,
-      "endSec": 9.28
+      "endSec": 9.28,
+      "zh": "第五十七课 大象与鲸鱼 陆地上最大、最强壮的动物是大象。"
     },
     {
       "id": "beginner-057-002",
       "text": "The largest and heaviest animal in the sea is the whale.",
       "startSec": 9.8,
-      "endSec": 13.32
+      "endSec": 13.32,
+      "zh": "海里最大、最重的动物是鲸鱼。"
     },
     {
       "id": "beginner-057-003",
       "text": "It's also the biggest eater in the world.",
       "startSec": 13.94,
-      "endSec": 16.56
+      "endSec": 16.56,
+      "zh": "它也是世界上食量最大的动物。"
     },
     {
       "id": "beginner-057-004",
       "text": "It eats a ton of food a day.",
       "startSec": 17.22,
-      "endSec": 19.04
+      "endSec": 19.04,
+      "zh": "它一天要吃一吨食物。"
     },
     {
       "id": "beginner-057-005",
       "text": "It looks like a fish, but it is really a mammal.",
       "startSec": 19.58,
-      "endSec": 23.28
+      "endSec": 23.28,
+      "zh": "它看起来像鱼，其实是哺乳动物。"
     },
     {
       "id": "beginner-057-006",
       "text": "Although the elephant and the whale are both mammals, they are indeed very different.",
       "startSec": 23.94,
-      "endSec": 30.16
+      "endSec": 30.16,
+      "zh": "大象和鲸鱼虽然都是哺乳动物，但确实大不相同。"
     }
   ],
   "quality": {
@@ -49,5 +55,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "7a04689ff6de99275755ce2525c5748ccab411ebed444e3cedefb367be105f22",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十七课 大象与鲸鱼 陆地上最大、最强壮的动物是大象。\n海里最大、最重的动物是鲸鱼。\n它也是世界上食量最大的动物。\n它一天要吃一吨食物。\n它看起来像鱼，其实是哺乳动物。\n大象和鲸鱼虽然都是哺乳动物，但确实大不相同。",
+  "titleZh": "大象与鲸鱼"
 }

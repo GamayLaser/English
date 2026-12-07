@@ -11,139 +11,162 @@
       "id": "intermediate-090-001",
       "text": "Lesson 90.",
       "startSec": 3.74,
-      "endSec": 4.78
+      "endSec": 4.78,
+      "zh": "第九十课。"
     },
     {
       "id": "intermediate-090-002",
       "text": "What an idiot!",
       "startSec": 5.26,
-      "endSec": 6.44
+      "endSec": 6.44,
+      "zh": "真是个大笨蛋！"
     },
     {
       "id": "intermediate-090-003",
       "text": "Lucy is talking to her boyfriend, Vic, about their friend, Randy.",
       "startSec": 7.84,
-      "endSec": 12.06
+      "endSec": 12.06,
+      "zh": "露西在跟男朋友维克聊他们的朋友兰迪。"
     },
     {
       "id": "intermediate-090-004",
       "text": "Did you hear that Randy's got AIDS?",
       "startSec": 12.98,
-      "endSec": 15.58
+      "endSec": 15.58,
+      "zh": "你听说兰迪得了艾滋病吗？"
     },
     {
       "id": "intermediate-090-005",
       "text": "Oh my God!",
       "startSec": 15.94,
-      "endSec": 16.88
+      "endSec": 16.88,
+      "zh": "我的天！"
     },
     {
       "id": "intermediate-090-006",
       "text": "Really?",
       "startSec": 16.98,
-      "endSec": 17.52
+      "endSec": 17.52,
+      "zh": "真的吗？"
     },
     {
       "id": "intermediate-090-007",
       "text": "How come?",
       "startSec": 17.82,
-      "endSec": 18.6
+      "endSec": 18.6,
+      "zh": "怎么会？"
     },
     {
       "id": "intermediate-090-008",
       "text": "He became infected after having sex with a call girl.",
       "startSec": 18.76,
-      "endSec": 22.36
+      "endSec": 22.36,
+      "zh": "他跟一个应召女郎发生关系后感染的。"
     },
     {
       "id": "intermediate-090-009",
       "text": "What an idiot!",
       "startSec": 22.7,
-      "endSec": 23.94
+      "endSec": 23.94,
+      "zh": "真是个大笨蛋！"
     },
     {
       "id": "intermediate-090-010",
       "text": "Where's he now?",
       "startSec": 24.26,
-      "endSec": 25.16
+      "endSec": 25.16,
+      "zh": "他现在在哪儿？"
     },
     {
       "id": "intermediate-090-011",
       "text": "He's in a hospital.",
       "startSec": 25.28,
-      "endSec": 26.56
+      "endSec": 26.56,
+      "zh": "在医院。"
     },
     {
       "id": "intermediate-090-012",
       "text": "When I went to see him, I found him trembling in fear.",
       "startSec": 26.84,
-      "endSec": 30.2
+      "endSec": 30.2,
+      "zh": "我去看他时，发现他吓得直发抖。"
     },
     {
       "id": "intermediate-090-013",
       "text": "What did he say?",
       "startSec": 30.7,
-      "endSec": 31.72
+      "endSec": 31.72,
+      "zh": "他说了什么？"
     },
     {
       "id": "intermediate-090-014",
       "text": "Not much.",
       "startSec": 31.98,
-      "endSec": 32.74
+      "endSec": 32.74,
+      "zh": "没说什么。"
     },
     {
       "id": "intermediate-090-015",
       "text": "He seemed tired.",
       "startSec": 32.88,
-      "endSec": 34.1
+      "endSec": 34.1,
+      "zh": "他看起来很累。"
     },
     {
       "id": "intermediate-090-016",
       "text": "He lay in bed with his eyes staring up at the ceiling.",
       "startSec": 34.34,
-      "endSec": 37.58
+      "endSec": 37.58,
+      "zh": "他躺在床上，眼睛直直地盯着天花板。"
     },
     {
       "id": "intermediate-090-017",
       "text": "Gee, poor guy.",
       "startSec": 38.12,
-      "endSec": 39.86
+      "endSec": 39.86,
+      "zh": "唉，可怜的家伙。"
     },
     {
       "id": "intermediate-090-018",
       "text": "Let that be a lesson to you.",
       "startSec": 40.12,
-      "endSec": 41.7
+      "endSec": 41.7,
+      "zh": "你就引以为戒吧。"
     },
     {
       "id": "intermediate-090-019",
       "text": "You're right.",
       "startSec": 42.06,
-      "endSec": 42.86
+      "endSec": 42.86,
+      "zh": "你说得对。"
     },
     {
       "id": "intermediate-090-020",
       "text": "I'll never do that again.",
       "startSec": 43.1,
-      "endSec": 44.46
+      "endSec": 44.46,
+      "zh": "我再也不干那种事了。"
     },
     {
       "id": "intermediate-090-021",
       "text": "What?",
       "startSec": 44.68,
-      "endSec": 45.14
+      "endSec": 45.14,
+      "zh": "什么？"
     },
     {
       "id": "intermediate-090-022",
       "text": "So you've done it before?",
       "startSec": 45.36,
-      "endSec": 46.76
+      "endSec": 46.76,
+      "zh": "这么说你以前干过？"
     },
     {
       "id": "intermediate-090-023",
       "text": "Uh oh.",
       "startSec": 47.46,
-      "endSec": 47.84
+      "endSec": 47.84,
+      "zh": "糟了。"
     }
   ],
   "quality": {
@@ -151,5 +174,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "b1d00a877ba122487e0629af487c1f86b8f65a3c44d71f7aaabb2c4904db2af3",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十课。\n真是个大笨蛋！\n露西在跟男朋友维克聊他们的朋友兰迪。\n你听说兰迪得了艾滋病吗？\n我的天！\n真的吗？\n怎么会？\n他跟一个应召女郎发生关系后感染的。\n真是个大笨蛋！\n他现在在哪儿？\n在医院。\n我去看他时，发现他吓得直发抖。\n他说了什么？\n没说什么。\n他看起来很累。\n他躺在床上，眼睛直直地盯着天花板。\n唉，可怜的家伙。\n你就引以为戒吧。\n你说得对。\n我再也不干那种事了。\n什么？\n这么说你以前干过？\n糟了。",
+  "titleZh": "真是个大笨蛋!"
 }

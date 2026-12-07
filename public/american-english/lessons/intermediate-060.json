@@ -11,79 +11,92 @@
       "id": "intermediate-060-001",
       "text": "Lesson 60.",
       "startSec": 3.56,
-      "endSec": 4.72
+      "endSec": 4.72,
+      "zh": "第六十课。"
     },
     {
       "id": "intermediate-060-002",
       "text": "How to Attract Boys?",
       "startSec": 5.18,
-      "endSec": 6.82
+      "endSec": 6.82,
+      "zh": "如何吸引男孩子？"
     },
     {
       "id": "intermediate-060-003",
       "text": "Jason is talking to Kate, a classmate he likes very much.",
       "startSec": 8.28,
-      "endSec": 12.6
+      "endSec": 12.6,
+      "zh": "杰森在跟他很喜欢的同学凯特说话。"
     },
     {
       "id": "intermediate-060-004",
       "text": "I don't understand why you dye your hair and wear all kinds of weird clothes, Kate.",
       "startSec": 13.62,
-      "endSec": 18.72
+      "endSec": 18.72,
+      "zh": "凯特，我不明白你为什么把头发染了，还穿各种怪衣服。"
     },
     {
       "id": "intermediate-060-005",
       "text": "I guess that's how I attract boys.",
       "startSec": 19.04,
-      "endSec": 21.42
+      "endSec": 21.42,
+      "zh": "我猜这样能吸引男孩子。"
     },
     {
       "id": "intermediate-060-006",
       "text": "Yes, but the wrong kind of boys.",
       "startSec": 21.98,
-      "endSec": 24.64
+      "endSec": 24.64,
+      "zh": "是能，不过是吸引错了人。"
     },
     {
       "id": "intermediate-060-007",
       "text": "What do you mean?",
       "startSec": 24.86,
-      "endSec": 25.96
+      "endSec": 25.96,
+      "zh": "什么意思？"
     },
     {
       "id": "intermediate-060-008",
       "text": "The type of guys who go out with you wear earrings and have tattoos on their arms.",
       "startSec": 26.68,
-      "endSec": 31.66
+      "endSec": 31.66,
+      "zh": "跟你出去的那种男生，戴着耳环，胳膊上还有刺青。"
     },
     {
       "id": "intermediate-060-009",
       "text": "What kind of guys do you think I should go out with, then?",
       "startSec": 31.86,
-      "endSec": 35.16
+      "endSec": 35.16,
+      "zh": "那你觉得我该跟什么样的男生出去？"
     },
     {
       "id": "intermediate-060-010",
       "text": "Uh, somebody like me, for instance?",
       "startSec": 35.84,
-      "endSec": 38.9
+      "endSec": 38.9,
+      "zh": "呃，比如说，像我这样的？"
     },
     {
       "id": "intermediate-060-011",
       "text": "Oh, is that so?",
       "startSec": 39.44,
-      "endSec": 41.1
+      "endSec": 41.1,
+      "zh": "哦，是这样吗？"
     },
     {
       "id": "intermediate-060-012",
       "text": "The day will come when you know I'm right.",
       "startSec": 41.94,
-      "endSec": 44.3
+      "endSec": 44.3,
+      "zh": "总有一天你会知道我说得对。"
     },
     {
       "id": "intermediate-060-013",
       "text": "We'll see.",
       "startSec": 44.56,
-      "endSec": 45.46
+      "endSec": 45.46,
+      "zh": "咱们走着瞧。"
     }
   ],
   "quality": {
@@ -91,5 +104,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "e9b36994bef5db094ab12f2a879b21423b7e8e5f49fbc6c4b65ddcb2ef0e7022",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十课。\n如何吸引男孩子？\n杰森在跟他很喜欢的同学凯特说话。\n凯特，我不明白你为什么把头发染了，还穿各种怪衣服。\n我猜这样能吸引男孩子。\n是能，不过是吸引错了人。\n什么意思？\n跟你出去的那种男生，戴着耳环，胳膊上还有刺青。\n那你觉得我该跟什么样的男生出去？\n呃，比如说，像我这样的？\n哦，是这样吗？\n总有一天你会知道我说得对。\n咱们走着瞧。",
+  "titleZh": "如何吸引男孩子"
 }

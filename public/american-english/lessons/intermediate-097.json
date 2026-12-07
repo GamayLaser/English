@@ -11,43 +11,50 @@
       "id": "intermediate-097-001",
       "text": "Lesson 97, The Bronze Age While on an expedition in western China 20 years ago, some explorers discovered the mummies of a tall, red-haired people.",
       "startSec": 3.68,
-      "endSec": 15.96
+      "endSec": 15.96,
+      "zh": "第九十七课，青铜器时代 二十年前，一些探险家在中国西部考察时，发现了一群高个子、红头发人的木乃伊。"
     },
     {
       "id": "intermediate-097-002",
       "text": "Though estimated to be nearly 4,000 years old, the corpses were quite well preserved.",
       "startSec": 16.76,
-      "endSec": 22.4
+      "endSec": 22.4,
+      "zh": "据估计这些尸体已有近四千年历史，却保存得相当完好。"
     },
     {
       "id": "intermediate-097-003",
       "text": "Scientists are excited because these mummies are a link between the East and the West.",
       "startSec": 22.9,
-      "endSec": 28.0
+      "endSec": 28.0,
+      "zh": "科学家很兴奋，因为这些木乃伊是东西方之间的纽带。"
     },
     {
       "id": "intermediate-097-004",
       "text": "What were redheads doing in China, and who were they?",
       "startSec": 28.58,
-      "endSec": 32.06
+      "endSec": 32.06,
+      "zh": "红头发的人在中国的土地上做什么？他们又是谁？"
     },
     {
       "id": "intermediate-097-005",
       "text": "Though the answers to these questions may never be answered with certainty, these mummies provide new information about the Bronze Age, when men used tools and weapons made of bronze.",
       "startSec": 33.44,
-      "endSec": 43.7
+      "endSec": 43.7,
+      "zh": "这些问题也许永远得不到确切答案，但这些木乃伊为青铜器时代提供了新信息——那时人们用青铜制造工具和武器。"
     },
     {
       "id": "intermediate-097-006",
       "text": "This was the period between the Stone Age and the Iron Age.",
       "startSec": 44.42,
-      "endSec": 47.7
+      "endSec": 47.7,
+      "zh": "这一时期介于石器时代和铁器时代之间。"
     },
     {
       "id": "intermediate-097-007",
       "text": "As the explorers continue their work, new mysteries are waiting to be discovered.",
       "startSec": 48.4,
-      "endSec": 53.16
+      "endSec": 53.16,
+      "zh": "随着探险家继续工作，新的谜团正等着被解开。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "566d99ae98a1e618883647faea98f350fa5deadb066e8dee9b4870b80ef596dd",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第九十七课，青铜器时代 二十年前，一些探险家在中国西部考察时，发现了一群高个子、红头发人的木乃伊。\n据估计这些尸体已有近四千年历史，却保存得相当完好。\n科学家很兴奋，因为这些木乃伊是东西方之间的纽带。\n红头发的人在中国的土地上做什么？他们又是谁？\n这些问题也许永远得不到确切答案，但这些木乃伊为青铜器时代提供了新信息——那时人们用青铜制造工具和武器。\n这一时期介于石器时代和铁器时代之间。\n随着探险家继续工作，新的谜团正等着被解开。",
+  "titleZh": "青铜器时代"
 }

@@ -11,49 +11,57 @@
       "id": "beginner-041-001",
       "text": "Lesson 41 Going Camping Last weekend my classmates and I went camping.",
       "startSec": 1.16,
-      "endSec": 8.74
+      "endSec": 8.74,
+      "zh": "第四十一课 露营 上周末我和同学去露营。"
     },
     {
       "id": "beginner-041-002",
       "text": "We found a grassy spot beside a river.",
       "startSec": 9.24,
-      "endSec": 11.94
+      "endSec": 11.94,
+      "zh": "我们在河边找了块草地。"
     },
     {
       "id": "beginner-041-003",
       "text": "We put up our tents and made a campfire.",
       "startSec": 12.58,
-      "endSec": 15.26
+      "endSec": 15.26,
+      "zh": "我们搭起帐篷，生了篝火。"
     },
     {
       "id": "beginner-041-004",
       "text": "Then we fished at the river.",
       "startSec": 16.14,
-      "endSec": 18.0
+      "endSec": 18.0,
+      "zh": "然后到河边钓鱼。"
     },
     {
       "id": "beginner-041-005",
       "text": "We had only one fishing rod, so we took turns.",
       "startSec": 18.84,
-      "endSec": 22.7
+      "endSec": 22.7,
+      "zh": "我们只有一根鱼竿，只好轮流钓。"
     },
     {
       "id": "beginner-041-006",
       "text": "After a while, we caught a big trout.",
       "startSec": 23.52,
-      "endSec": 26.52
+      "endSec": 26.52,
+      "zh": "过了一会儿，我们钓到一条大鳟鱼。"
     },
     {
       "id": "beginner-041-007",
       "text": "Finally, we sat around the fire, roasted the fish, and sang songs.",
       "startSec": 27.32,
-      "endSec": 33.08
+      "endSec": 33.08,
+      "zh": "最后，我们围坐在火边烤鱼、唱歌。"
     },
     {
       "id": "beginner-041-008",
       "text": "Camping is really fun!",
       "startSec": 33.58,
-      "endSec": 35.46
+      "endSec": 35.46,
+      "zh": "露营真好玩！"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "ae16d3214c08d48192ff9f03d265dfa11b8e11dce08ff125fa1d1133fcc2afa5",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十一课 露营 上周末我和同学去露营。\n我们在河边找了块草地。\n我们搭起帐篷，生了篝火。\n然后到河边钓鱼。\n我们只有一根鱼竿，只好轮流钓。\n过了一会儿，我们钓到一条大鳟鱼。\n最后，我们围坐在火边烤鱼、唱歌。\n露营真好玩！",
+  "titleZh": "露营"
 }

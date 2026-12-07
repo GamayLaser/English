@@ -11,127 +11,148 @@
       "id": "intermediate-114-001",
       "text": "Lesson 114.",
       "startSec": 3.34,
-      "endSec": 5.12
+      "endSec": 5.12,
+      "zh": "第一百一十四课。"
     },
     {
       "id": "intermediate-114-002",
       "text": "Muscular my foot.",
       "startSec": 5.54,
-      "endSec": 7.18
+      "endSec": 7.18,
+      "zh": "强壮个什么！"
     },
     {
       "id": "intermediate-114-003",
       "text": "Jill is talking to her boyfriend, Mac.",
       "startSec": 8.48,
-      "endSec": 10.82
+      "endSec": 10.82,
+      "zh": "吉尔在跟男朋友麦克说话。"
     },
     {
       "id": "intermediate-114-004",
       "text": "You'd better watch your diet, Mac.",
       "startSec": 11.6,
-      "endSec": 13.76
+      "endSec": 13.76,
+      "zh": "麦克，你最好注意饮食。"
     },
     {
       "id": "intermediate-114-005",
       "text": "You're getting really fat.",
       "startSec": 13.96,
-      "endSec": 15.6
+      "endSec": 15.6,
+      "zh": "你真的胖了。"
     },
     {
       "id": "intermediate-114-006",
       "text": "It's all right.",
       "startSec": 16.24,
-      "endSec": 17.28
+      "endSec": 17.28,
+      "zh": "没关系。"
     },
     {
       "id": "intermediate-114-007",
       "text": "I'm not fat.",
       "startSec": 17.52,
-      "endSec": 18.46
+      "endSec": 18.46,
+      "zh": "我不胖。"
     },
     {
       "id": "intermediate-114-008",
       "text": "I'm muscular.",
       "startSec": 18.76,
-      "endSec": 19.82
+      "endSec": 19.82,
+      "zh": "我是肌肉发达。"
     },
     {
       "id": "intermediate-114-009",
       "text": "Muscular my foot.",
       "startSec": 20.14,
-      "endSec": 21.72
+      "endSec": 21.72,
+      "zh": "强壮个什么。"
     },
     {
       "id": "intermediate-114-010",
       "text": "You're flabby.",
       "startSec": 21.94,
-      "endSec": 23.02
+      "endSec": 23.02,
+      "zh": "你一身赘肉。"
     },
     {
       "id": "intermediate-114-011",
       "text": "Do you want to be another Michael Hebrank?",
       "startSec": 23.54,
-      "endSec": 26.3
+      "endSec": 26.3,
+      "zh": "你想变成另一个迈克尔·赫布兰克吗？"
     },
     {
       "id": "intermediate-114-012",
       "text": "Are you kidding?",
       "startSec": 26.84,
-      "endSec": 27.88
+      "endSec": 27.88,
+      "zh": "你开玩笑吧？"
     },
     {
       "id": "intermediate-114-013",
       "text": "That guy weighed 1,000 pounds.",
       "startSec": 28.16,
-      "endSec": 30.24
+      "endSec": 30.24,
+      "zh": "那家伙一千磅重。"
     },
     {
       "id": "intermediate-114-014",
       "text": "He was a couch potato.",
       "startSec": 30.52,
-      "endSec": 31.78
+      "endSec": 31.78,
+      "zh": "他是个整天窝在沙发上的懒人。"
     },
     {
       "id": "intermediate-114-015",
       "text": "Well, you're not far from that.",
       "startSec": 31.94,
-      "endSec": 34.12
+      "endSec": 34.12,
+      "zh": "你也快差不多了。"
     },
     {
       "id": "intermediate-114-016",
       "text": "Come on!",
       "startSec": 34.34,
-      "endSec": 35.24
+      "endSec": 35.24,
+      "zh": "得了吧！"
     },
     {
       "id": "intermediate-114-017",
       "text": "I'm a big guy.",
       "startSec": 35.5,
-      "endSec": 36.56
+      "endSec": 36.56,
+      "zh": "我是大块头。"
     },
     {
       "id": "intermediate-114-018",
       "text": "Well, either you lose weight, or I'm out of here.",
       "startSec": 36.88,
-      "endSec": 40.42
+      "endSec": 40.42,
+      "zh": "要么你减肥，要么我走人。"
     },
     {
       "id": "intermediate-114-019",
       "text": "Gee, don't you know that the best way to a man's heart is through his stomach?",
       "startSec": 40.76,
-      "endSec": 45.2
+      "endSec": 45.2,
+      "zh": "唉，你不知道抓住男人的心最好的办法是抓住他的胃吗？"
     },
     {
       "id": "intermediate-114-020",
       "text": "Yes, but in your case, there's so much fat around your stomach, I'll never make it to your heart.",
       "startSec": 45.4,
-      "endSec": 51.54
+      "endSec": 51.54,
+      "zh": "知道，可你的胃周围脂肪太多，我根本到不了你的心。"
     },
     {
       "id": "intermediate-114-021",
       "text": "D'oh!",
       "startSec": 51.96,
-      "endSec": 52.46
+      "endSec": 52.46,
+      "zh": "唉！"
     }
   ],
   "quality": {
@@ -139,5 +160,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "1f56ea46cc0e6b1c2907438eb920172c278fae8ecd9017b7e525f79c00729553",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十四课。\n强壮个什么！\n吉尔在跟男朋友麦克说话。\n麦克，你最好注意饮食。\n你真的胖了。\n没关系。\n我不胖。\n我是肌肉发达。\n强壮个什么。\n你一身赘肉。\n你想变成另一个迈克尔·赫布兰克吗？\n你开玩笑吧？\n那家伙一千磅重。\n他是个整天窝在沙发上的懒人。\n你也快差不多了。\n得了吧！\n我是大块头。\n要么你减肥，要么我走人。\n唉，你不知道抓住男人的心最好的办法是抓住他的胃吗？\n知道，可你的胃周围脂肪太多，我根本到不了你的心。\n唉！",
+  "titleZh": "强壮个什么!"
 }

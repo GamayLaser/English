@@ -11,103 +11,120 @@
       "id": "intermediate-046-001",
       "text": "Lesson 46.",
       "startSec": 3.3,
-      "endSec": 4.52
+      "endSec": 4.52,
+      "zh": "第四十六课。"
     },
     {
       "id": "intermediate-046-002",
       "text": "Anything for a kiss.",
       "startSec": 5.22,
-      "endSec": 6.68
+      "endSec": 6.68,
+      "zh": "为了吻不惜一切。"
     },
     {
       "id": "intermediate-046-003",
       "text": "Martin and Sally have just watched Thai boxing.",
       "startSec": 7.9,
-      "endSec": 11.0
+      "endSec": 11.0,
+      "zh": "马丁和萨莉刚看完泰拳比赛。"
     },
     {
       "id": "intermediate-046-004",
       "text": "How did you like the fight, Sally?",
       "startSec": 11.9,
-      "endSec": 13.51
+      "endSec": 13.51,
+      "zh": "萨莉，你觉得这场比赛怎么样？"
     },
     {
       "id": "intermediate-046-005",
       "text": "I found it not only too violent, but also very brutal.",
       "startSec": 13.51,
-      "endSec": 18.28
+      "endSec": 18.28,
+      "zh": "我觉得不仅太凶，而且非常残忍。"
     },
     {
       "id": "intermediate-046-006",
       "text": "You're right.",
       "startSec": 18.6,
-      "endSec": 19.48
+      "endSec": 19.48,
+      "zh": "你说得对。"
     },
     {
       "id": "intermediate-046-007",
       "text": "It's amazing how the fighters can take not only the punching, but all the kicking as well.",
       "startSec": 19.98,
-      "endSec": 24.66
+      "endSec": 24.66,
+      "zh": "那些拳手不光能挨拳，还能挨踢，真让人吃惊。"
     },
     {
       "id": "intermediate-046-008",
       "text": "I wouldn't be able to handle it.",
       "startSec": 24.66,
-      "endSec": 26.62
+      "endSec": 26.62,
+      "zh": "我可受不了。"
     },
     {
       "id": "intermediate-046-009",
       "text": "Oh, don't be so modest, Martin.",
       "startSec": 26.9,
-      "endSec": 28.65
+      "endSec": 28.65,
+      "zh": "哦，别这么谦虚，马丁。"
     },
     {
       "id": "intermediate-046-010",
       "text": "No, really.",
       "startSec": 28.65,
-      "endSec": 30.0
+      "endSec": 30.0,
+      "zh": "不，真的。"
     },
     {
       "id": "intermediate-046-011",
       "text": "I wouldn't fight one of those tough guys for all the money in the world.",
       "startSec": 30.26,
-      "endSec": 33.64
+      "endSec": 33.64,
+      "zh": "就算把全世界的钱都给我，我也不会去跟那种硬汉打。"
     },
     {
       "id": "intermediate-046-012",
       "text": "Would you do it for a kiss?",
       "startSec": 33.92,
-      "endSec": 35.62
+      "endSec": 35.62,
+      "zh": "为了一个吻呢？"
     },
     {
       "id": "intermediate-046-013",
       "text": "That's a different story.",
       "startSec": 36.04,
-      "endSec": 37.26
+      "endSec": 37.26,
+      "zh": "那就不一样了。"
     },
     {
       "id": "intermediate-046-014",
       "text": "Sure, I will.",
       "startSec": 37.58,
-      "endSec": 38.46
+      "endSec": 38.46,
+      "zh": "当然愿意。"
     },
     {
       "id": "intermediate-046-015",
       "text": "But you've got to pay in advance.",
       "startSec": 39.12,
-      "endSec": 41.54
+      "endSec": 41.54,
+      "zh": "不过你得先付钱。"
     },
     {
       "id": "intermediate-046-016",
       "text": "No, please don't.",
       "startSec": 43.02,
-      "endSec": 44.58
+      "endSec": 44.58,
+      "zh": "别，求你别说了。"
     },
     {
       "id": "intermediate-046-017",
       "text": "I was only kidding.",
       "startSec": 44.78,
-      "endSec": 46.16
+      "endSec": 46.16,
+      "zh": "我只是开玩笑。"
     }
   ],
   "quality": {
@@ -115,5 +132,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "bc48a5f5faf88b32c77b94476afe69c7ee129d1dd74215da0a3cdc12338e5156",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十六课。\n为了吻不惜一切。\n马丁和萨莉刚看完泰拳比赛。\n萨莉，你觉得这场比赛怎么样？\n我觉得不仅太凶，而且非常残忍。\n你说得对。\n那些拳手不光能挨拳，还能挨踢，真让人吃惊。\n我可受不了。\n哦，别这么谦虚，马丁。\n不，真的。\n就算把全世界的钱都给我，我也不会去跟那种硬汉打。\n为了一个吻呢？\n那就不一样了。\n当然愿意。\n不过你得先付钱。\n别，求你别说了。\n我只是开玩笑。",
+  "titleZh": "为了吻不惜一切"
 }

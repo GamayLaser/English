@@ -11,73 +11,85 @@
       "id": "intermediate-008-001",
       "text": "Lesson 8.",
       "startSec": 2.89,
-      "endSec": 4.23
+      "endSec": 4.23,
+      "zh": "第八课。"
     },
     {
       "id": "intermediate-008-002",
       "text": "No hearts or no brains.",
       "startSec": 4.72,
-      "endSec": 6.8
+      "endSec": 6.8,
+      "zh": "铁石心肠还是没脑筋？"
     },
     {
       "id": "intermediate-008-003",
       "text": "Helen and Dick are talking about the previous article.",
       "startSec": 7.98,
-      "endSec": 11.4
+      "endSec": 11.4,
+      "zh": "海伦和迪克在谈论上一篇课文。"
     },
     {
       "id": "intermediate-008-004",
       "text": "I don't understand how people can think Dr. Kevorkian is doing the right thing.",
       "startSec": 12.46,
-      "endSec": 17.4
+      "endSec": 17.4,
+      "zh": "我不明白人们怎么会认为凯沃基安医生做得对。"
     },
     {
       "id": "intermediate-008-005",
       "text": "Well, helping people die with dignity is not that bad, is it?",
       "startSec": 18.1,
-      "endSec": 22.66
+      "endSec": 22.66,
+      "zh": "帮人有尊严地死去，也不算太坏吧？"
     },
     {
       "id": "intermediate-008-006",
       "text": "Don't you know?",
       "startSec": 22.86,
-      "endSec": 23.84
+      "endSec": 23.84,
+      "zh": "你不知道吗？"
     },
     {
       "id": "intermediate-008-007",
       "text": "Where there is life, there is hope.",
       "startSec": 24.02,
-      "endSec": 26.36
+      "endSec": 26.36,
+      "zh": "有生命，就有希望。"
     },
     {
       "id": "intermediate-008-008",
       "text": "Come on, be realistic.",
       "startSec": 26.64,
-      "endSec": 28.68
+      "endSec": 28.68,
+      "zh": "得了吧，现实一点。"
     },
     {
       "id": "intermediate-008-009",
       "text": "Those people who want to die are suffering.",
       "startSec": 29.02,
-      "endSec": 31.56
+      "endSec": 31.56,
+      "zh": "那些想死的人正在受苦。"
     },
     {
       "id": "intermediate-008-010",
       "text": "It's better that they go quickly and painlessly.",
       "startSec": 31.8,
-      "endSec": 35.9
+      "endSec": 35.9,
+      "zh": "让他们快速、无痛地走，反而更好。"
     },
     {
       "id": "intermediate-008-011",
       "text": "All you men have no hearts.",
       "startSec": 36.36,
-      "endSec": 38.64
+      "endSec": 38.64,
+      "zh": "你们男人都是铁石心肠。"
     },
     {
       "id": "intermediate-008-012",
       "text": "And all you women have no brains.",
       "startSec": 39.08,
-      "endSec": 41.24
+      "endSec": 41.24,
+      "zh": "你们女人才都没脑筋。"
     }
   ],
   "quality": {
@@ -85,5 +97,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "022d6e540db4e78a578375b5f8c297f697fa48f596323d2e236b77c697c405c8",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第八课。\n铁石心肠还是没脑筋？\n海伦和迪克在谈论上一篇课文。\n我不明白人们怎么会认为凯沃基安医生做得对。\n帮人有尊严地死去，也不算太坏吧？\n你不知道吗？\n有生命，就有希望。\n得了吧，现实一点。\n那些想死的人正在受苦。\n让他们快速、无痛地走，反而更好。\n你们男人都是铁石心肠。\n你们女人才都没脑筋。",
+  "titleZh": "铁石心肠还是没脑筋?"
 }

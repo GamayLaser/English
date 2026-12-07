@@ -11,109 +11,127 @@
       "id": "intermediate-018-001",
       "text": "Lesson 18.",
       "startSec": 4.1,
-      "endSec": 5.46
+      "endSec": 5.46,
+      "zh": "第十八课。"
     },
     {
       "id": "intermediate-018-002",
       "text": "Nothing is perfect.",
       "startSec": 5.8,
-      "endSec": 7.24
+      "endSec": 7.24,
+      "zh": "天下无“完”事。"
     },
     {
       "id": "intermediate-018-003",
       "text": "The computer in Dan's car is helping him reach his hotel.",
       "startSec": 8.56,
-      "endSec": 12.6
+      "endSec": 12.6,
+      "zh": "丹车里的电脑正帮他找到酒店。"
     },
     {
       "id": "intermediate-018-004",
       "text": "Okay, computer.",
       "startSec": 13.82,
-      "endSec": 14.9
+      "endSec": 14.9,
+      "zh": "好了，电脑。"
     },
     {
       "id": "intermediate-018-005",
       "text": "How do we get there?",
       "startSec": 15.06,
-      "endSec": 16.18
+      "endSec": 16.18,
+      "zh": "我们怎么走？"
     },
     {
       "id": "intermediate-018-006",
       "text": "Go one block and take a left.",
       "startSec": 16.5,
-      "endSec": 18.78
+      "endSec": 18.78,
+      "zh": "走过一个街区，然后左转。"
     },
     {
       "id": "intermediate-018-007",
       "text": "That looks easy.",
       "startSec": 19.58,
-      "endSec": 20.78
+      "endSec": 20.78,
+      "zh": "看起来挺简单。"
     },
     {
       "id": "intermediate-018-008",
       "text": "Left?",
       "startSec": 21.34,
-      "endSec": 21.9
+      "endSec": 21.9,
+      "zh": "左转？"
     },
     {
       "id": "intermediate-018-009",
       "text": "I said left, you idiot.",
       "startSec": 22.12,
-      "endSec": 24.2
+      "endSec": 24.2,
+      "zh": "我说左转，你这个白痴。"
     },
     {
       "id": "intermediate-018-010",
       "text": "Sorry.",
       "startSec": 24.68,
-      "endSec": 25.68
+      "endSec": 25.68,
+      "zh": "对不起。"
     },
     {
       "id": "intermediate-018-011",
       "text": "Wow, you don't have to get so angry.",
       "startSec": 25.96,
-      "endSec": 28.4
+      "endSec": 28.4,
+      "zh": "哇，你没必要发这么大脾气。"
     },
     {
       "id": "intermediate-018-012",
       "text": "I'm sorry.",
       "startSec": 28.72,
-      "endSec": 29.54
+      "endSec": 29.54,
+      "zh": "抱歉。"
     },
     {
       "id": "intermediate-018-013",
       "text": "I guess I'm just having a bad day.",
       "startSec": 29.54,
-      "endSec": 32.52
+      "endSec": 32.52,
+      "zh": "我大概是今天不顺。"
     },
     {
       "id": "intermediate-018-014",
       "text": "A bad day?",
       "startSec": 32.52,
-      "endSec": 34.11
+      "endSec": 34.11,
+      "zh": "不顺？"
     },
     {
       "id": "intermediate-018-015",
       "text": "You're a computer.",
       "startSec": 34.11,
-      "endSec": 35.52
+      "endSec": 35.52,
+      "zh": "你是一台电脑。"
     },
     {
       "id": "intermediate-018-016",
       "text": "How can you have a bad day?",
       "startSec": 35.8,
-      "endSec": 37.38
+      "endSec": 37.38,
+      "zh": "你怎么会不顺？"
     },
     {
       "id": "intermediate-018-017",
       "text": "Well, I think I've got a virus.",
       "startSec": 37.72,
-      "endSec": 40.56
+      "endSec": 40.56,
+      "zh": "嗯，我想我是中毒了。"
     },
     {
       "id": "intermediate-018-018",
       "text": "Oh, and I thought computers could never be wrong.",
       "startSec": 41.54,
-      "endSec": 44.42
+      "endSec": 44.42,
+      "zh": "哦，我还以为电脑永远不会出错呢。"
     }
   ],
   "quality": {
@@ -121,5 +139,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "0e245e2c4d50b1cce7c874995ba911279aeab7eada37f2515e977174f23a1880",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十八课。\n天下无“完”事。\n丹车里的电脑正帮他找到酒店。\n好了，电脑。\n我们怎么走？\n走过一个街区，然后左转。\n看起来挺简单。\n左转？\n我说左转，你这个白痴。\n对不起。\n哇，你没必要发这么大脾气。\n抱歉。\n我大概是今天不顺。\n不顺？\n你是一台电脑。\n你怎么会不顺？\n嗯，我想我是中毒了。\n哦，我还以为电脑永远不会出错呢。",
+  "titleZh": "天下无“完”事"
 }

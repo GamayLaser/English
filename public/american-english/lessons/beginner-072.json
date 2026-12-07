@@ -11,55 +11,64 @@
       "id": "beginner-072-001",
       "text": "Lesson 72.",
       "startSec": 0.86,
-      "endSec": 2.32
+      "endSec": 2.32,
+      "zh": "第七十二课。"
     },
     {
       "id": "beginner-072-002",
       "text": "Remember to wash.",
       "startSec": 2.68,
-      "endSec": 4.1
+      "endSec": 4.1,
+      "zh": "别忘了漱洗。"
     },
     {
       "id": "beginner-072-003",
       "text": "Don't forget to brush your teeth before you go to bed.",
       "startSec": 5.12,
-      "endSec": 8.82
+      "endSec": 8.82,
+      "zh": "睡前别忘了刷牙。"
     },
     {
       "id": "beginner-072-004",
       "text": "Yes, Mom.",
       "startSec": 9.04,
-      "endSec": 9.92
+      "endSec": 9.92,
+      "zh": "好的，妈。"
     },
     {
       "id": "beginner-072-005",
       "text": "And remember to wash your hands before meals.",
       "startSec": 10.38,
-      "endSec": 13.58
+      "endSec": 13.58,
+      "zh": "还要记得饭前洗手。"
     },
     {
       "id": "beginner-072-006",
       "text": "Yes, Mom.",
       "startSec": 14.0,
-      "endSec": 14.82
+      "endSec": 14.82,
+      "zh": "好的，妈。"
     },
     {
       "id": "beginner-072-007",
       "text": "Anything else?",
       "startSec": 15.18,
-      "endSec": 16.1
+      "endSec": 16.1,
+      "zh": "还有别的吗？"
     },
     {
       "id": "beginner-072-008",
       "text": "Yes.",
       "startSec": 16.4,
-      "endSec": 16.92
+      "endSec": 16.92,
+      "zh": "有。"
     },
     {
       "id": "beginner-072-009",
       "text": "Remind me to tell your sister the same thing.",
       "startSec": 17.2,
-      "endSec": 20.18
+      "endSec": 20.18,
+      "zh": "提醒我把这些也告诉你姐姐。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "5d9de2ee08c9abeb9fdb252015860a7709186123287a908e4d269f30fbe07dc2",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十二课。\n别忘了漱洗。\n睡前别忘了刷牙。\n好的，妈。\n还要记得饭前洗手。\n好的，妈。\n还有别的吗？\n有。\n提醒我把这些也告诉你姐姐。",
+  "titleZh": "别忘了漱洗"
 }

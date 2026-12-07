@@ -11,49 +11,57 @@
       "id": "intermediate-103-001",
       "text": "LESSON 103 THE TALLEST BUILDING IN THE WORLD Recently, Kuala Lumpur beat Chicago in a battle of skyscrapers when experts had the country's Petronas Twin Towers measured and declared it the world's tallest building.",
       "startSec": 3.88,
-      "endSec": 23.34
+      "endSec": 23.34,
+      "zh": "第一百零三课 世界最高的大楼 最近，在一场摩天大楼之争中，吉隆坡击败了芝加哥——专家测量了该国的双子塔，宣布它是世界最高建筑。"
     },
     {
       "id": "intermediate-103-002",
       "text": "The title was formerly held by Chicago's 110-story Sears Tower.",
       "startSec": 23.62,
-      "endSec": 28.94
+      "endSec": 28.94,
+      "zh": "这个头衔原属芝加哥一百一十层的西尔斯大厦。"
     },
     {
       "id": "intermediate-103-003",
       "text": "Its status had been left unchallenged for 22 years.",
       "startSec": 29.58,
-      "endSec": 33.2
+      "endSec": 33.2,
+      "zh": "它的地位二十二年来无人挑战。"
     },
     {
       "id": "intermediate-103-004",
       "text": "Buildings in the United States have held the title since 1913, but the need for space has created a skyscraper boom in Asia.",
       "startSec": 34.0,
-      "endSec": 43.38
+      "endSec": 43.38,
+      "zh": "自 1913 年起，这一头衔一直由美国建筑保持，但空间的需求在亚洲掀起了摩天大楼热。"
     },
     {
       "id": "intermediate-103-005",
       "text": "According to one building expert, the ball has started rolling in Asia.",
       "startSec": 44.06,
-      "endSec": 48.64
+      "endSec": 48.64,
+      "zh": "据一位建筑专家说，这股风潮已经在亚洲滚动起来。"
     },
     {
       "id": "intermediate-103-006",
       "text": "However, some experts think that building super tall skyscrapers is not a matter of economics but ego.",
       "startSec": 49.08,
-      "endSec": 56.72
+      "endSec": 56.72,
+      "zh": "不过，有些专家认为，建造超高摩天大楼不是经济问题，而是面子问题。"
     },
     {
       "id": "intermediate-103-007",
       "text": "Every architect wants to have the honor of having the tallest building in the world.",
       "startSec": 57.92,
-      "endSec": 62.92
+      "endSec": 62.92,
+      "zh": "每位建筑师都想拥有世界最高楼的荣誉。"
     },
     {
       "id": "intermediate-103-008",
       "text": "When the planned 1,509-foot Shanghai World Financial Center is finished in a couple of years, it will be China's turn to have that honor.",
       "startSec": 63.66,
-      "endSec": 73.38
+      "endSec": 73.38,
+      "zh": "等计划中一千五百零九英尺高的上海环球金融中心几年后落成，就轮到中国拥有这份荣誉了。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "1d16cfdb7e66eef8cbb1e537e5b366ec7c2c95900e7523bedd0940cfc2ba0ba1",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零三课 世界最高的大楼 最近，在一场摩天大楼之争中，吉隆坡击败了芝加哥——专家测量了该国的双子塔，宣布它是世界最高建筑。\n这个头衔原属芝加哥一百一十层的西尔斯大厦。\n它的地位二十二年来无人挑战。\n自 1913 年起，这一头衔一直由美国建筑保持，但空间的需求在亚洲掀起了摩天大楼热。\n据一位建筑专家说，这股风潮已经在亚洲滚动起来。\n不过，有些专家认为，建造超高摩天大楼不是经济问题，而是面子问题。\n每位建筑师都想拥有世界最高楼的荣誉。\n等计划中一千五百零九英尺高的上海环球金融中心几年后落成，就轮到中国拥有这份荣誉了。",
+  "titleZh": "世界最高的大楼"
 }

@@ -11,37 +11,43 @@
       "id": "beginner-069-001",
       "text": "Lesson 69 Running a Bookstore",
       "startSec": 1.0,
-      "endSec": 4.2
+      "endSec": 4.2,
+      "zh": "第六十九课 经营书店"
     },
     {
       "id": "beginner-069-002",
       "text": "Tom will be retiring next year.",
       "startSec": 5.36,
-      "endSec": 7.6
+      "endSec": 7.6,
+      "zh": "汤姆明年就要退休了。"
     },
     {
       "id": "beginner-069-003",
       "text": "He will be opening a small bookstore.",
       "startSec": 8.18,
-      "endSec": 10.5
+      "endSec": 10.5,
+      "zh": "他要开一家小书店。"
     },
     {
       "id": "beginner-069-004",
       "text": "His wife will be helping him run the store.",
       "startSec": 11.04,
-      "endSec": 13.58
+      "endSec": 13.58,
+      "zh": "他妻子会帮他打理。"
     },
     {
       "id": "beginner-069-005",
       "text": "It will be a small family business, so they won't be needing too much money.",
       "startSec": 14.28,
-      "endSec": 18.82
+      "endSec": 18.82,
+      "zh": "这是个小本家庭生意，所以他们不需要太多钱。"
     },
     {
       "id": "beginner-069-006",
       "text": "He won't be making a lot of money, but it'll be enough.",
       "startSec": 19.36,
-      "endSec": 23.0
+      "endSec": 23.0,
+      "zh": "他不会赚很多钱，但够用了。"
     }
   ],
   "quality": {
@@ -49,5 +55,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "8bd2601f966c88b446c886e8675f6933a2b0531f1a11102bb2bda589e22b3f07",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十九课 经营书店\n汤姆明年就要退休了。\n他要开一家小书店。\n他妻子会帮他打理。\n这是个小本家庭生意，所以他们不需要太多钱。\n他不会赚很多钱，但够用了。",
+  "titleZh": "经营书店"
 }

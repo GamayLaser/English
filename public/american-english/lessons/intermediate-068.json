@@ -11,91 +11,106 @@
       "id": "intermediate-068-001",
       "text": "Lesson 68.",
       "startSec": 3.66,
-      "endSec": 5.02
+      "endSec": 5.02,
+      "zh": "第六十八课。"
     },
     {
       "id": "intermediate-068-002",
       "text": "Don't judge a book by its cover.",
       "startSec": 5.22,
-      "endSec": 7.34
+      "endSec": 7.34,
+      "zh": "勿以貌取人。"
     },
     {
       "id": "intermediate-068-003",
       "text": "Lily is talking to her singer friend, Chad.",
       "startSec": 8.4,
-      "endSec": 11.38
+      "endSec": 11.38,
+      "zh": "莉莉在跟她的歌手朋友查德说话。"
     },
     {
       "id": "intermediate-068-004",
       "text": "Chad, what a lucky guy you are.",
       "startSec": 12.68,
-      "endSec": 15.32
+      "endSec": 15.32,
+      "zh": "查德，你真是个幸运的家伙。"
     },
     {
       "id": "intermediate-068-005",
       "text": "What do you mean?",
       "startSec": 15.78,
-      "endSec": 16.7
+      "endSec": 16.7,
+      "zh": "什么意思？"
     },
     {
       "id": "intermediate-068-006",
       "text": "Well, you've got everything a person could ask for.",
       "startSec": 16.92,
-      "endSec": 19.8
+      "endSec": 19.8,
+      "zh": "你看，一个人想要的东西你都有了。"
     },
     {
       "id": "intermediate-068-007",
       "text": "A lovely family, money, and fame.",
       "startSec": 19.8,
-      "endSec": 22.66
+      "endSec": 22.66,
+      "zh": "美满的家庭、金钱，还有名气。"
     },
     {
       "id": "intermediate-068-008",
       "text": "Nothing's as wonderful as it seems.",
       "startSec": 23.34,
-      "endSec": 25.54
+      "endSec": 25.54,
+      "zh": "事情并不都像看起来那么美好。"
     },
     {
       "id": "intermediate-068-009",
       "text": "But such a successful man as you must surely be happy.",
       "startSec": 25.76,
-      "endSec": 29.5
+      "endSec": 29.5,
+      "zh": "可像你这么成功的人，一定很幸福吧。"
     },
     {
       "id": "intermediate-068-010",
       "text": "Not really.",
       "startSec": 29.82,
-      "endSec": 30.53
+      "endSec": 30.53,
+      "zh": "也不见得。"
     },
     {
       "id": "intermediate-068-011",
       "text": "I'm so busy that I don't live a normal life.",
       "startSec": 30.53,
-      "endSec": 33.46
+      "endSec": 33.46,
+      "zh": "我忙得连正常生活都过不上。"
     },
     {
       "id": "intermediate-068-012",
       "text": "Anyway, I wouldn't mind being in your shoes.",
       "startSec": 33.46,
-      "endSec": 36.84
+      "endSec": 36.84,
+      "zh": "不管怎么说，我倒是愿意处在你的位置。"
     },
     {
       "id": "intermediate-068-013",
       "text": "And I would love to be able to live as simple a life as you do.",
       "startSec": 37.6,
-      "endSec": 41.08
+      "endSec": 41.08,
+      "zh": "而我倒希望能过上像你一样简单的生活。"
     },
     {
       "id": "intermediate-068-014",
       "text": "I guess you should never judge a book by its cover.",
       "startSec": 41.48,
-      "endSec": 44.44
+      "endSec": 44.44,
+      "zh": "看来真不该以貌取人。"
     },
     {
       "id": "intermediate-068-015",
       "text": "How right you are.",
       "startSec": 44.78,
-      "endSec": 46.12
+      "endSec": 46.12,
+      "zh": "你说得太对了。"
     }
   ],
   "quality": {
@@ -103,5 +118,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "55ea8543d8899b33dad15c59e0cf43cc80a05118e52191db02b01829afd082f4",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十八课。\n勿以貌取人。\n莉莉在跟她的歌手朋友查德说话。\n查德，你真是个幸运的家伙。\n什么意思？\n你看，一个人想要的东西你都有了。\n美满的家庭、金钱，还有名气。\n事情并不都像看起来那么美好。\n可像你这么成功的人，一定很幸福吧。\n也不见得。\n我忙得连正常生活都过不上。\n不管怎么说，我倒是愿意处在你的位置。\n而我倒希望能过上像你一样简单的生活。\n看来真不该以貌取人。\n你说得太对了。",
+  "titleZh": "勿以貌取人（谚语）"
 }

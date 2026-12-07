@@ -11,43 +11,50 @@
       "id": "beginner-145-001",
       "text": "Lesson 145 Billy's Goal in Life",
       "startSec": 1.9,
-      "endSec": 6.04
+      "endSec": 6.04,
+      "zh": "第一百四十五课 比利的人生目标"
     },
     {
       "id": "beginner-145-002",
       "text": "Some people have goals in life.",
       "startSec": 7.24,
-      "endSec": 9.24
+      "endSec": 9.24,
+      "zh": "有些人的人生有目标。"
     },
     {
       "id": "beginner-145-003",
       "text": "For these people, it is important to achieve their goals.",
       "startSec": 9.64,
-      "endSec": 13.24
+      "endSec": 13.24,
+      "zh": "对这些人来说，实现目标很重要。"
     },
     {
       "id": "beginner-145-004",
       "text": "As for my brother Billy, his goal in life is to make people happy.",
       "startSec": 14.06,
-      "endSec": 18.6
+      "endSec": 18.6,
+      "zh": "至于我弟弟比利，他的人生目标是让人开心。"
     },
     {
       "id": "beginner-145-005",
       "text": "He tries to accomplish this by being a good student and an obedient son.",
       "startSec": 19.12,
-      "endSec": 24.46
+      "endSec": 24.46,
+      "zh": "他努力做个好学生、听话的儿子来实现这个目标。"
     },
     {
       "id": "beginner-145-006",
       "text": "In this way, he is able to give joy to those who are dearest to him, his teachers and his family.",
       "startSec": 24.46,
-      "endSec": 31.92
+      "endSec": 31.92,
+      "zh": "这样，他就能把快乐带给他最亲的人——他的老师和家人。"
     },
     {
       "id": "beginner-145-007",
       "text": "It's too bad we don't all have goals like Billy.",
       "startSec": 32.46,
-      "endSec": 35.82
+      "endSec": 35.82,
+      "zh": "可惜我们不是人人都有比利那样的目标。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "4b55e6453a9b31cc53a195af7136f71e1e3667c5d9527f97ced6d6b55f740477",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百四十五课 比利的人生目标\n有些人的人生有目标。\n对这些人来说，实现目标很重要。\n至于我弟弟比利，他的人生目标是让人开心。\n他努力做个好学生、听话的儿子来实现这个目标。\n这样，他就能把快乐带给他最亲的人——他的老师和家人。\n可惜我们不是人人都有比利那样的目标。",
+  "titleZh": "比利的人生目标"
 }

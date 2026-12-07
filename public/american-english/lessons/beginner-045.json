@@ -11,67 +11,78 @@
       "id": "beginner-045-001",
       "text": "Lesson 45.",
       "startSec": 0.9,
-      "endSec": 2.38
+      "endSec": 2.38,
+      "zh": "第四十五课。"
     },
     {
       "id": "beginner-045-002",
       "text": "What a nightmare!",
       "startSec": 2.58,
-      "endSec": 3.8
+      "endSec": 3.8,
+      "zh": "真是一场噩梦！"
     },
     {
       "id": "beginner-045-003",
       "text": "Jeff had a terrible day.",
       "startSec": 4.74,
-      "endSec": 6.48
+      "endSec": 6.48,
+      "zh": "杰夫这天倒霉透了。"
     },
     {
       "id": "beginner-045-004",
       "text": "He missed the train to work.",
       "startSec": 6.94,
-      "endSec": 8.66
+      "endSec": 8.66,
+      "zh": "他错过了上班的火车。"
     },
     {
       "id": "beginner-045-005",
       "text": "Moreover,",
       "startSec": 9.26,
-      "endSec": 10.06
+      "endSec": 10.06,
+      "zh": "而且，"
     },
     {
       "id": "beginner-045-006",
       "text": "he had to wait a long time for the next train.",
       "startSec": 10.34,
-      "endSec": 13.44
+      "endSec": 13.44,
+      "zh": "下一班车他等了很久。"
     },
     {
       "id": "beginner-045-007",
       "text": "As a matter of fact, he waited for two hours.",
       "startSec": 14.12,
-      "endSec": 17.68
+      "endSec": 17.68,
+      "zh": "事实上，他等了两个小时。"
     },
     {
       "id": "beginner-045-008",
       "text": "To make matters worse, he left his briefcase on the train.",
       "startSec": 18.2,
-      "endSec": 22.58
+      "endSec": 22.58,
+      "zh": "更糟的是，他把公文包落在了车上。"
     },
     {
       "id": "beginner-045-009",
       "text": "As a result, he had to go to the police station.",
       "startSec": 23.32,
-      "endSec": 26.76
+      "endSec": 26.76,
+      "zh": "结果，他不得不去警察局。"
     },
     {
       "id": "beginner-045-010",
       "text": "Poor Jeff never got to work that day.",
       "startSec": 27.3,
-      "endSec": 29.83
+      "endSec": 29.83,
+      "zh": "可怜的杰夫那天根本没上成班。"
     },
     {
       "id": "beginner-045-011",
       "text": "What a nightmare!",
       "startSec": 29.83,
-      "endSec": 31.8
+      "endSec": 31.8,
+      "zh": "真是一场噩梦！"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "7b28117ec7c9d02309b68ec07d2fe9b378d0bebf7ea7544a759891394a21b359",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十五课。\n真是一场噩梦！\n杰夫这天倒霉透了。\n他错过了上班的火车。\n而且，\n下一班车他等了很久。\n事实上，他等了两个小时。\n更糟的是，他把公文包落在了车上。\n结果，他不得不去警察局。\n可怜的杰夫那天根本没上成班。\n真是一场噩梦！",
+  "titleZh": "真是一场噩梦啊！"
 }

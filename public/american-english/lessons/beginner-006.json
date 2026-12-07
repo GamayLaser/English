@@ -11,55 +11,64 @@
       "id": "beginner-006-001",
       "text": "Lesson 6.",
       "startSec": 1.68,
-      "endSec": 2.62
+      "endSec": 2.62,
+      "zh": "第六课。"
     },
     {
       "id": "beginner-006-002",
       "text": "Is this your dog?",
       "startSec": 3.1,
-      "endSec": 4.3
+      "endSec": 4.3,
+      "zh": "这是你的狗吗？"
     },
     {
       "id": "beginner-006-003",
       "text": "Is this your dog?",
       "startSec": 5.7,
-      "endSec": 6.82
+      "endSec": 6.82,
+      "zh": "这是你的狗吗？"
     },
     {
       "id": "beginner-006-004",
       "text": "Yes, it is.",
       "startSec": 7.72,
-      "endSec": 8.73
+      "endSec": 8.73,
+      "zh": "是的。"
     },
     {
       "id": "beginner-006-005",
       "text": "Why?",
       "startSec": 8.73,
-      "endSec": 9.22
+      "endSec": 9.22,
+      "zh": "怎么了？"
     },
     {
       "id": "beginner-006-006",
       "text": "Well, your dog chases my cat.",
       "startSec": 9.58,
-      "endSec": 12.18
+      "endSec": 12.18,
+      "zh": "你的狗在追我的猫。"
     },
     {
       "id": "beginner-006-007",
       "text": "Oh, I'm sorry.",
       "startSec": 12.62,
-      "endSec": 14.16
+      "endSec": 14.16,
+      "zh": "哦，对不起。"
     },
     {
       "id": "beginner-006-008",
       "text": "Please keep your dog on a leash.",
       "startSec": 14.48,
-      "endSec": 16.56
+      "endSec": 16.56,
+      "zh": "请把狗拴好。"
     },
     {
       "id": "beginner-006-009",
       "text": "Yes, ma'am.",
       "startSec": 17.16,
-      "endSec": 17.84
+      "endSec": 17.84,
+      "zh": "好的，女士。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "ce73f20d3e3717fcbdb7820a22dddd8a8a6136a86648c1ffb3ab4d82d3985b89",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六课。\n这是你的狗吗？\n这是你的狗吗？\n是的。\n怎么了？\n你的狗在追我的猫。\n哦，对不起。\n请把狗拴好。\n好的，女士。",
+  "titleZh": "这是你的狗吗？"
 }

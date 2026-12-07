@@ -11,91 +11,106 @@
       "id": "intermediate-002-001",
       "text": "Lesson 2.",
       "startSec": 3.22,
-      "endSec": 4.12
+      "endSec": 4.12,
+      "zh": "第二课。"
     },
     {
       "id": "intermediate-002-002",
       "text": "How to improve your English.",
       "startSec": 4.64,
-      "endSec": 6.52
+      "endSec": 6.52,
+      "zh": "如何提高你的英文。"
     },
     {
       "id": "intermediate-002-003",
       "text": "Mac is talking to his friend Don.",
       "startSec": 7.84,
-      "endSec": 10.22
+      "endSec": 10.22,
+      "zh": "麦克正在跟朋友唐聊天。"
     },
     {
       "id": "intermediate-002-004",
       "text": "Hey, Don.",
       "startSec": 11.28,
-      "endSec": 12.18
+      "endSec": 12.18,
+      "zh": "嘿，唐。"
     },
     {
       "id": "intermediate-002-005",
       "text": "How are you doing in your English class?",
       "startSec": 12.4,
-      "endSec": 14.54
+      "endSec": 14.54,
+      "zh": "你英语课学得怎么样？"
     },
     {
       "id": "intermediate-002-006",
       "text": "Not so well, I'm afraid.",
       "startSec": 15.24,
-      "endSec": 16.96
+      "endSec": 16.96,
+      "zh": "恐怕不太好。"
     },
     {
       "id": "intermediate-002-007",
       "text": "What's the problem?",
       "startSec": 17.54,
-      "endSec": 18.62
+      "endSec": 18.62,
+      "zh": "什么问题？"
     },
     {
       "id": "intermediate-002-008",
       "text": "I'm not improving.",
       "startSec": 19.48,
-      "endSec": 20.72
+      "endSec": 20.72,
+      "zh": "我一直没进步。"
     },
     {
       "id": "intermediate-002-009",
       "text": "Tell me, how come your English is so good?",
       "startSec": 21.06,
-      "endSec": 23.96
+      "endSec": 23.96,
+      "zh": "说说看，你的英语怎么这么好？"
     },
     {
       "id": "intermediate-002-010",
       "text": "Well, uh, I have an American girlfriend.",
       "startSec": 24.68,
-      "endSec": 28.4
+      "endSec": 28.4,
+      "zh": "这个嘛，呃，我有个美国女朋友。"
     },
     {
       "id": "intermediate-002-011",
       "text": "Aha!",
       "startSec": 29.1,
-      "endSec": 30.04
+      "endSec": 30.04,
+      "zh": "啊哈！"
     },
     {
       "id": "intermediate-002-012",
       "text": "That's it.",
       "startSec": 30.14,
-      "endSec": 30.88
+      "endSec": 30.88,
+      "zh": "原来如此。"
     },
     {
       "id": "intermediate-002-013",
       "text": "Now I know what to do.",
       "startSec": 31.3,
-      "endSec": 32.76
+      "endSec": 32.76,
+      "zh": "现在我知道该怎么办了。"
     },
     {
       "id": "intermediate-002-014",
       "text": "Hey, come back!",
       "startSec": 33.76,
-      "endSec": 35.08
+      "endSec": 35.08,
+      "zh": "嘿，回来！"
     },
     {
       "id": "intermediate-002-015",
       "text": "I was just kidding!",
       "startSec": 35.3,
-      "endSec": 36.36
+      "endSec": 36.36,
+      "zh": "我开玩笑的！"
     }
   ],
   "quality": {
@@ -103,5 +118,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "b482c75a3f607fc0348424bab8b53e0d5b698038d8bf77df77f3bb9590213163",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二课。\n如何提高你的英文。\n麦克正在跟朋友唐聊天。\n嘿，唐。\n你英语课学得怎么样？\n恐怕不太好。\n什么问题？\n我一直没进步。\n说说看，你的英语怎么这么好？\n这个嘛，呃，我有个美国女朋友。\n啊哈！\n原来如此。\n现在我知道该怎么办了。\n嘿，回来！\n我开玩笑的！",
+  "titleZh": "如何提高你的英文"
 }

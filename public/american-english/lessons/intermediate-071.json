@@ -11,49 +11,57 @@
       "id": "intermediate-071-001",
       "text": "Lesson 71, Earth in Danger.",
       "startSec": 3.58,
-      "endSec": 6.7
+      "endSec": 6.7,
+      "zh": "第七十一课，地球危机。"
     },
     {
       "id": "intermediate-071-002",
       "text": "Seeing is believing, but seeing a huge rock half the size of Earth smash into Jupiter in July 1996 was incredible.",
       "startSec": 8.04,
-      "endSec": 16.84
+      "endSec": 16.84,
+      "zh": "眼见为实，但亲眼看到一块地球一半大小的巨石在 1996 年 7 月撞上木星，实在令人难以置信。"
     },
     {
       "id": "intermediate-071-003",
       "text": "Can you imagine what would happen if Earth collided with a huge space rock?",
       "startSec": 17.4,
-      "endSec": 21.62
+      "endSec": 21.62,
+      "zh": "你能想象地球撞上一块巨大的太空岩石会怎样吗？"
     },
     {
       "id": "intermediate-071-004",
       "text": "It would be disastrous.",
       "startSec": 22.06,
-      "endSec": 23.56
+      "endSec": 23.56,
+      "zh": "那将是场灾难。"
     },
     {
       "id": "intermediate-071-005",
       "text": "In fact, it is thought that a meteor killed the dinosaurs millions of years ago.",
       "startSec": 24.02,
-      "endSec": 28.66
+      "endSec": 28.66,
+      "zh": "事实上，人们认为几百万年前是一颗流星杀死了恐龙。"
     },
     {
       "id": "intermediate-071-006",
       "text": "A rock like the one that hit Jupiter could split Earth in two.",
       "startSec": 29.42,
-      "endSec": 33.0
+      "endSec": 33.0,
+      "zh": "像撞上木星那样的岩石，足以把地球劈成两半。"
     },
     {
       "id": "intermediate-071-007",
       "text": "Doing nothing about it is like waiting for the end of the world.",
       "startSec": 33.86,
-      "endSec": 37.64
+      "endSec": 37.64,
+      "zh": "对此无所作为，就等于坐等世界末日。"
     },
     {
       "id": "intermediate-071-008",
       "text": "So, scientists plan to start a project to identify all space rocks that could hit Earth.",
       "startSec": 38.2,
-      "endSec": 44.62
+      "endSec": 44.62,
+      "zh": "所以，科学家计划启动一个项目，查明所有可能撞上地球的太空岩石。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "d74ebc894682ece3ed3c42a12cdb08f3232c51983a81c42617a251e767c9162b",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十一课，地球危机。\n眼见为实，但亲眼看到一块地球一半大小的巨石在 1996 年 7 月撞上木星，实在令人难以置信。\n你能想象地球撞上一块巨大的太空岩石会怎样吗？\n那将是场灾难。\n事实上，人们认为几百万年前是一颗流星杀死了恐龙。\n像撞上木星那样的岩石，足以把地球劈成两半。\n对此无所作为，就等于坐等世界末日。\n所以，科学家计划启动一个项目，查明所有可能撞上地球的太空岩石。",
+  "titleZh": "地球危机"
 }

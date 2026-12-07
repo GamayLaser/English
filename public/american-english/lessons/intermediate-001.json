@@ -11,85 +11,99 @@
       "id": "intermediate-001-001",
       "text": "Lesson 1.",
       "startSec": 3.76,
-      "endSec": 4.74
+      "endSec": 4.74,
+      "zh": "第一课。"
     },
     {
       "id": "intermediate-001-002",
       "text": "Rome wasn't built in a day.",
       "startSec": 5.2,
-      "endSec": 7.24
+      "endSec": 7.24,
+      "zh": "罗马不是一天建成的。"
     },
     {
       "id": "intermediate-001-003",
       "text": "English is an international language.",
       "startSec": 8.64,
-      "endSec": 10.82
+      "endSec": 10.82,
+      "zh": "英语是一门国际语言。"
     },
     {
       "id": "intermediate-001-004",
       "text": "Therefore, it is necessary for us to learn it.",
       "startSec": 11.2,
-      "endSec": 14.0
+      "endSec": 14.0,
+      "zh": "因此，我们有必要学它。"
     },
     {
       "id": "intermediate-001-005",
       "text": "It can be rewarding or just a waste of time.",
       "startSec": 14.66,
-      "endSec": 17.42
+      "endSec": 17.42,
+      "zh": "学英语可能很有收获，也可能只是浪费时间。"
     },
     {
       "id": "intermediate-001-006",
       "text": "It's up to you.",
       "startSec": 17.78,
-      "endSec": 18.64
+      "endSec": 18.64,
+      "zh": "这取决于你自己。"
     },
     {
       "id": "intermediate-001-007",
       "text": "It depends on how you study it.",
       "startSec": 19.28,
-      "endSec": 21.04
+      "endSec": 21.04,
+      "zh": "取决于你怎么学。"
     },
     {
       "id": "intermediate-001-008",
       "text": "Here are some tips about learning English.",
       "startSec": 21.58,
-      "endSec": 23.88
+      "endSec": 23.88,
+      "zh": "这里有几条学英语的建议。"
     },
     {
       "id": "intermediate-001-009",
       "text": "First, don't be afraid to make mistakes.",
       "startSec": 24.82,
-      "endSec": 27.54
+      "endSec": 27.54,
+      "zh": "第一，不要怕犯错。"
     },
     {
       "id": "intermediate-001-010",
       "text": "You will learn from them.",
       "startSec": 27.94,
-      "endSec": 29.08
+      "endSec": 29.08,
+      "zh": "你会从错误中学到东西。"
     },
     {
       "id": "intermediate-001-011",
       "text": "Second, you must not be shy.",
       "startSec": 29.8,
-      "endSec": 32.02
+      "endSec": 32.02,
+      "zh": "第二，不能害羞。"
     },
     {
       "id": "intermediate-001-012",
       "text": "Be thick-skinned and speak up.",
       "startSec": 32.44,
-      "endSec": 34.86
+      "endSec": 34.86,
+      "zh": "脸皮要厚，大胆开口。"
     },
     {
       "id": "intermediate-001-013",
       "text": "Finally, you must be patient.",
       "startSec": 35.36,
-      "endSec": 37.44
+      "endSec": 37.44,
+      "zh": "最后，必须有耐心。"
     },
     {
       "id": "intermediate-001-014",
       "text": "Remember, Rome wasn't built in a day.",
       "startSec": 37.74,
-      "endSec": 40.72
+      "endSec": 40.72,
+      "zh": "记住，罗马不是一天建成的。"
     }
   ],
   "quality": {
@@ -97,5 +111,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "b3af1e8e3e52bbc2852ffcafbdc11578dea7f54bed647ed7db1658619313216a",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一课。\n罗马不是一天建成的。\n英语是一门国际语言。\n因此，我们有必要学它。\n学英语可能很有收获，也可能只是浪费时间。\n这取决于你自己。\n取决于你怎么学。\n这里有几条学英语的建议。\n第一，不要怕犯错。\n你会从错误中学到东西。\n第二，不能害羞。\n脸皮要厚，大胆开口。\n最后，必须有耐心。\n记住，罗马不是一天建成的。",
+  "titleZh": "罗马不是一天建成的"
 }

@@ -11,133 +11,155 @@
       "id": "starter-017-001",
       "text": "Lesson 17.",
       "startSec": 1.84,
-      "endSec": 3.22
+      "endSec": 3.22,
+      "zh": "第十七课。"
     },
     {
       "id": "starter-017-002",
       "text": "At the Bookstore.",
       "startSec": 3.62,
-      "endSec": 4.78
+      "endSec": 4.78,
+      "zh": "在书店。"
     },
     {
       "id": "starter-017-003",
       "text": "Part A.",
       "startSec": 5.2,
-      "endSec": 6.0
+      "endSec": 6.0,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-017-004",
       "text": "Excuse me.",
       "startSec": 7.4,
-      "endSec": 8.18
+      "endSec": 8.18,
+      "zh": "打扰一下。"
     },
     {
       "id": "starter-017-005",
       "text": "Do you have a tale of two cities?",
       "startSec": 8.58,
-      "endSec": 10.84
+      "endSec": 10.84,
+      "zh": "你们有《双城记》吗？"
     },
     {
       "id": "starter-017-006",
       "text": "Who's the author?",
       "startSec": 11.5,
-      "endSec": 12.6
+      "endSec": 12.6,
+      "zh": "作者是谁？"
     },
     {
       "id": "starter-017-007",
       "text": "Charles Dickens.",
       "startSec": 13.04,
-      "endSec": 14.32
+      "endSec": 14.32,
+      "zh": "查尔斯·狄更斯。"
     },
     {
       "id": "starter-017-008",
       "text": "Sorry.",
       "startSec": 14.84,
-      "endSec": 15.46
+      "endSec": 15.46,
+      "zh": "抱歉。"
     },
     {
       "id": "starter-017-009",
       "text": "We're sold out right now.",
       "startSec": 15.64,
-      "endSec": 17.14
+      "endSec": 17.14,
+      "zh": "刚卖完了。"
     },
     {
       "id": "starter-017-010",
       "text": "Please come back next week.",
       "startSec": 17.48,
-      "endSec": 19.18
+      "endSec": 19.18,
+      "zh": "请下周再来看看。"
     },
     {
       "id": "starter-017-011",
       "text": "Okay.",
       "startSec": 19.66,
-      "endSec": 20.12
+      "endSec": 20.12,
+      "zh": "好的。"
     },
     {
       "id": "starter-017-012",
       "text": "Thanks.",
       "startSec": 20.22,
-      "endSec": 20.76
+      "endSec": 20.76,
+      "zh": "谢谢。"
     },
     {
       "id": "starter-017-013",
       "text": "Part B.",
       "startSec": 23.08,
-      "endSec": 23.74
+      "endSec": 23.74,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-017-014",
       "text": "Do you have a good English-Chinese dictionary?",
       "startSec": 25.46,
-      "endSec": 28.64
+      "endSec": 28.64,
+      "zh": "你们有好的英汉词典吗？"
     },
     {
       "id": "starter-017-015",
       "text": "Sure.",
       "startSec": 28.86,
-      "endSec": 29.34
+      "endSec": 29.34,
+      "zh": "有。"
     },
     {
       "id": "starter-017-016",
       "text": "How about this one?",
       "startSec": 29.56,
-      "endSec": 30.88
+      "endSec": 30.88,
+      "zh": "这本怎么样？"
     },
     {
       "id": "starter-017-017",
       "text": "Is this the latest edition?",
       "startSec": 31.4,
-      "endSec": 33.02
+      "endSec": 33.02,
+      "zh": "这是最新版吗？"
     },
     {
       "id": "starter-017-018",
       "text": "Yes, we have both the paperback and the hardcover.",
       "startSec": 33.4,
-      "endSec": 37.64
+      "endSec": 37.64,
+      "zh": "是的，平装本和精装本我们都有。"
     },
     {
       "id": "starter-017-019",
       "text": "What's the difference?",
       "startSec": 38.34,
-      "endSec": 39.4
+      "endSec": 39.4,
+      "zh": "有什么区别？"
     },
     {
       "id": "starter-017-020",
       "text": "The hardcover is more expensive.",
       "startSec": 39.62,
-      "endSec": 41.88
+      "endSec": 41.88,
+      "zh": "精装本贵一些。"
     },
     {
       "id": "starter-017-021",
       "text": "Oh, I see.",
       "startSec": 42.58,
-      "endSec": 43.88
+      "endSec": 43.88,
+      "zh": "哦，我明白了。"
     },
     {
       "id": "starter-017-022",
       "text": "I'll have the paperback, please.",
       "startSec": 44.42,
-      "endSec": 46.18
+      "endSec": 46.18,
+      "zh": "那我要平装本吧。"
     }
   ],
   "quality": {
@@ -145,5 +167,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "34f800d984e51f3ff80517e54b4302570973b819f8bdaa2882ec2901b9e8fc8c",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十七课。\n在书店。\nA 部分。\n打扰一下。\n你们有《双城记》吗？\n作者是谁？\n查尔斯·狄更斯。\n抱歉。\n刚卖完了。\n请下周再来看看。\n好的。\n谢谢。\nB 部分。\n你们有好的英汉词典吗？\n有。\n这本怎么样？\n这是最新版吗？\n是的，平装本和精装本我们都有。\n有什么区别？\n精装本贵一些。\n哦，我明白了。\n那我要平装本吧。",
+  "titleZh": "在书店"
 }

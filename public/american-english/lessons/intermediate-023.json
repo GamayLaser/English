@@ -11,73 +11,85 @@
       "id": "intermediate-023-001",
       "text": "Lesson 23.",
       "startSec": 3.44,
-      "endSec": 4.76
+      "endSec": 4.76,
+      "zh": "第二十三课。"
     },
     {
       "id": "intermediate-023-002",
       "text": "Earthquake Survival Tips Would you know what to do during a really big earthquake?",
       "startSec": 5.3,
-      "endSec": 11.88
+      "endSec": 11.88,
+      "zh": "地震时如何自保 你知道大地震来临时该怎么做吗？"
     },
     {
       "id": "intermediate-023-003",
       "text": "Experts have looked into the matter carefully.",
       "startSec": 12.38,
-      "endSec": 14.86
+      "endSec": 14.86,
+      "zh": "专家们仔细研究过这个问题。"
     },
     {
       "id": "intermediate-023-004",
       "text": "It may be worth your while to look over the following tips they have for us.",
       "startSec": 15.3,
-      "endSec": 19.8
+      "endSec": 19.8,
+      "zh": "花点时间看看他们给我们的下列建议，也许很值得。"
     },
     {
       "id": "intermediate-023-005",
       "text": "If the ground begins shaking while you are driving, pull over and stay in your car.",
       "startSec": 20.48,
-      "endSec": 25.9
+      "endSec": 25.9,
+      "zh": "如果你开车时地面开始晃动，靠边停车，待在车里。"
     },
     {
       "id": "intermediate-023-006",
       "text": "If you are in a building, try to get near a strong wall.",
       "startSec": 26.62,
-      "endSec": 30.32
+      "endSec": 30.32,
+      "zh": "如果你在建筑物里，尽量靠近结实的墙。"
     },
     {
       "id": "intermediate-023-007",
       "text": "The corner of a room or the space under a doorway is the safest.",
       "startSec": 30.86,
-      "endSec": 35.22
+      "endSec": 35.22,
+      "zh": "房间的角落或门框下方最安全。"
     },
     {
       "id": "intermediate-023-008",
       "text": "As soon as the quake is over, check the gas pipe in the building.",
       "startSec": 35.8,
-      "endSec": 39.8
+      "endSec": 39.8,
+      "zh": "地震一停，马上检查楼里的煤气管道。"
     },
     {
       "id": "intermediate-023-009",
       "text": "Gas fires often result from earthquakes.",
       "startSec": 40.3,
-      "endSec": 43.08
+      "endSec": 43.08,
+      "zh": "煤气起火常常是地震引起的。"
     },
     {
       "id": "intermediate-023-010",
       "text": "These tips may prove to be lifesavers.",
       "startSec": 43.76,
-      "endSec": 46.38
+      "endSec": 46.38,
+      "zh": "这些建议可能是救命的。"
     },
     {
       "id": "intermediate-023-011",
       "text": "We should therefore keep them in mind.",
       "startSec": 46.72,
-      "endSec": 48.78
+      "endSec": 48.78,
+      "zh": "因此，我们应牢记在心。"
     },
     {
       "id": "intermediate-023-012",
       "text": "Remember to always hope for the best, but prepare for the worst.",
       "startSec": 49.18,
-      "endSec": 53.66
+      "endSec": 53.66,
+      "zh": "记住：永远抱最好的希望，做最坏的准备。"
     }
   ],
   "quality": {
@@ -85,5 +97,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "ec2acb54d95fccc43f606c9ddee28f2d5852f392ff15b81b801382d17c732a07",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第二十三课。\n地震时如何自保 你知道大地震来临时该怎么做吗？\n专家们仔细研究过这个问题。\n花点时间看看他们给我们的下列建议，也许很值得。\n如果你开车时地面开始晃动，靠边停车，待在车里。\n如果你在建筑物里，尽量靠近结实的墙。\n房间的角落或门框下方最安全。\n地震一停，马上检查楼里的煤气管道。\n煤气起火常常是地震引起的。\n这些建议可能是救命的。\n因此，我们应牢记在心。\n记住：永远抱最好的希望，做最坏的准备。",
+  "titleZh": "地震时如何自保"
 }

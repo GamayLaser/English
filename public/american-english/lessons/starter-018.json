@@ -11,133 +11,155 @@
       "id": "starter-018-001",
       "text": "Lesson 18.",
       "startSec": 1.74,
-      "endSec": 2.94
+      "endSec": 2.94,
+      "zh": "第十八课。"
     },
     {
       "id": "starter-018-002",
       "text": "Taking a taxi.",
       "startSec": 3.22,
-      "endSec": 4.42
+      "endSec": 4.42,
+      "zh": "搭乘出租车。"
     },
     {
       "id": "starter-018-003",
       "text": "Part A.",
       "startSec": 4.84,
-      "endSec": 5.56
+      "endSec": 5.56,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-018-004",
       "text": "Where to, ma'am?",
       "startSec": 6.74,
-      "endSec": 7.88
+      "endSec": 7.88,
+      "zh": "女士，您去哪儿？"
     },
     {
       "id": "starter-018-005",
       "text": "The train station, please.",
       "startSec": 8.22,
-      "endSec": 9.76
+      "endSec": 9.76,
+      "zh": "火车站。"
     },
     {
       "id": "starter-018-006",
       "text": "Here we are, ma'am.",
       "startSec": 10.56,
-      "endSec": 11.7
+      "endSec": 11.7,
+      "zh": "女士，到了。"
     },
     {
       "id": "starter-018-007",
       "text": "How much do I owe you?",
       "startSec": 12.1,
-      "endSec": 13.78
+      "endSec": 13.78,
+      "zh": "我该付您多少钱？"
     },
     {
       "id": "starter-018-008",
       "text": "It's 135 NT dollars on the meter.",
       "startSec": 14.18,
-      "endSec": 17.8
+      "endSec": 17.8,
+      "zh": "计价器显示一百三十五元新台币。"
     },
     {
       "id": "starter-018-009",
       "text": "Here's 150.",
       "startSec": 18.22,
-      "endSec": 19.8
+      "endSec": 19.8,
+      "zh": "这是一百五十。"
     },
     {
       "id": "starter-018-010",
       "text": "NT dollars.",
       "startSec": 19.8,
-      "endSec": 20.78
+      "endSec": 20.78,
+      "zh": "新台币。"
     },
     {
       "id": "starter-018-011",
       "text": "Keep the change.",
       "startSec": 20.92,
-      "endSec": 22.0
+      "endSec": 22.0,
+      "zh": "不用找了。"
     },
     {
       "id": "starter-018-012",
       "text": "Thanks!",
       "startSec": 22.26,
-      "endSec": 23.02
+      "endSec": 23.02,
+      "zh": "谢谢！"
     },
     {
       "id": "starter-018-013",
       "text": "Part B.",
       "startSec": 25.78,
-      "endSec": 26.42
+      "endSec": 26.42,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-018-014",
       "text": "To the airport, please.",
       "startSec": 27.3,
-      "endSec": 28.7
+      "endSec": 28.7,
+      "zh": "去机场。"
     },
     {
       "id": "starter-018-015",
       "text": "The international or domestic one?",
       "startSec": 29.08,
-      "endSec": 31.52
+      "endSec": 31.52,
+      "zh": "国际机场还是国内机场？"
     },
     {
       "id": "starter-018-016",
       "text": "The International Airport.",
       "startSec": 31.86,
-      "endSec": 33.64
+      "endSec": 33.64,
+      "zh": "国际机场。"
     },
     {
       "id": "starter-018-017",
       "text": "Got it.",
       "startSec": 33.82,
-      "endSec": 34.44
+      "endSec": 34.44,
+      "zh": "知道了。"
     },
     {
       "id": "starter-018-018",
       "text": "Could you speed up, please?",
       "startSec": 34.82,
-      "endSec": 36.44
+      "endSec": 36.44,
+      "zh": "能开快点吗？"
     },
     {
       "id": "starter-018-019",
       "text": "I don't want to miss my flight.",
       "startSec": 36.78,
-      "endSec": 38.52
+      "endSec": 38.52,
+      "zh": "我不想错过航班。"
     },
     {
       "id": "starter-018-020",
       "text": "What time is your flight?",
       "startSec": 38.94,
-      "endSec": 40.3
+      "endSec": 40.3,
+      "zh": "您的航班几点？"
     },
     {
       "id": "starter-018-021",
       "text": "10:45 p.m. Don't worry.",
       "startSec": 40.66,
-      "endSec": 43.46
+      "endSec": 43.46,
+      "zh": "晚上十点四十五。别担心。"
     },
     {
       "id": "starter-018-022",
       "text": "I'll get you there in time.",
       "startSec": 43.66,
-      "endSec": 44.98
+      "endSec": 44.98,
+      "zh": "我会准时送您到。"
     }
   ],
   "quality": {
@@ -145,5 +167,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "a5c73726f066b0191a4fe76cc3461f8805dd3ff1c00b8d8a6b1e4e7fe7410f87",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十八课。\n搭乘出租车。\nA 部分。\n女士，您去哪儿？\n火车站。\n女士，到了。\n我该付您多少钱？\n计价器显示一百三十五元新台币。\n这是一百五十。\n新台币。\n不用找了。\n谢谢！\nB 部分。\n去机场。\n国际机场还是国内机场？\n国际机场。\n知道了。\n能开快点吗？\n我不想错过航班。\n您的航班几点？\n晚上十点四十五。别担心。\n我会准时送您到。",
+  "titleZh": "搭乘出租车"
 }

@@ -11,43 +11,50 @@
       "id": "beginner-118-001",
       "text": "Lesson 118.",
       "startSec": 1.78,
-      "endSec": 3.56
+      "endSec": 3.56,
+      "zh": "第一百一十八课。"
     },
     {
       "id": "beginner-118-002",
       "text": "The Eiffel Tower.",
       "startSec": 3.82,
-      "endSec": 4.94
+      "endSec": 4.94,
+      "zh": "埃菲尔铁塔。"
     },
     {
       "id": "beginner-118-003",
       "text": "Have you ever been to Paris?",
       "startSec": 6.3,
-      "endSec": 8.06
+      "endSec": 8.06,
+      "zh": "你去过巴黎吗？"
     },
     {
       "id": "beginner-118-004",
       "text": "No, I haven't.",
       "startSec": 8.38,
-      "endSec": 9.88
+      "endSec": 9.88,
+      "zh": "没去过。"
     },
     {
       "id": "beginner-118-005",
       "text": "Then you have never seen the Eiffel Tower?",
       "startSec": 10.18,
-      "endSec": 12.57
+      "endSec": 12.57,
+      "zh": "那你从没见过埃菲尔铁塔？"
     },
     {
       "id": "beginner-118-006",
       "text": "No, I haven't.",
       "startSec": 12.57,
-      "endSec": 14.26
+      "endSec": 14.26,
+      "zh": "没见过。"
     },
     {
       "id": "beginner-118-007",
       "text": "What a pity.",
       "startSec": 14.34,
-      "endSec": 15.34
+      "endSec": 15.34,
+      "zh": "真可惜。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "80d84c711d8e99c386b29b5b7da427dd2ba86bb285250473353160d360826d61",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百一十八课。\n埃菲尔铁塔。\n你去过巴黎吗？\n没去过。\n那你从没见过埃菲尔铁塔？\n没见过。\n真可惜。",
+  "titleZh": "埃菲尔铁塔"
 }

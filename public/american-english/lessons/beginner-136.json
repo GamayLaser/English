@@ -11,91 +11,106 @@
       "id": "beginner-136-001",
       "text": "Lesson one.",
       "startSec": 1.94,
-      "endSec": 2.72
+      "endSec": 2.72,
+      "zh": "第一百"
     },
     {
       "id": "beginner-136-002",
       "text": "Hundred.",
       "startSec": 2.72,
-      "endSec": 3.12
+      "endSec": 3.12,
+      "zh": "三十六"
     },
     {
       "id": "beginner-136-003",
       "text": "And thirty.-six.",
       "startSec": 3.12,
-      "endSec": 4.0
+      "endSec": 4.0,
+      "zh": "课。"
     },
     {
       "id": "beginner-136-004",
       "text": "Are you free?",
       "startSec": 4.5,
-      "endSec": 5.48
+      "endSec": 5.48,
+      "zh": "你有空吗？"
     },
     {
       "id": "beginner-136-005",
       "text": "Hi, Lisa.",
       "startSec": 6.74,
-      "endSec": 7.68
+      "endSec": 7.68,
+      "zh": "嗨，丽莎。"
     },
     {
       "id": "beginner-136-006",
       "text": "Are you free this Saturday?",
       "startSec": 8.14,
-      "endSec": 9.76
+      "endSec": 9.76,
+      "zh": "这个星期六你有空吗？"
     },
     {
       "id": "beginner-136-007",
       "text": "Yes.",
       "startSec": 9.9,
-      "endSec": 10.4
+      "endSec": 10.4,
+      "zh": "有空。"
     },
     {
       "id": "beginner-136-008",
       "text": "Why?",
       "startSec": 10.4,
-      "endSec": 10.92
+      "endSec": 10.92,
+      "zh": "怎么了？"
     },
     {
       "id": "beginner-136-009",
       "text": "Would you like to go to a party with me?",
       "startSec": 11.26,
-      "endSec": 13.44
+      "endSec": 13.44,
+      "zh": "想跟我一起去参加派对吗？"
     },
     {
       "id": "beginner-136-010",
       "text": "Okay.",
       "startSec": 13.9,
-      "endSec": 14.5
+      "endSec": 14.5,
+      "zh": "好啊。"
     },
     {
       "id": "beginner-136-011",
       "text": "Will you pick me up at my place?",
       "startSec": 14.7,
-      "endSec": 16.82
+      "endSec": 16.82,
+      "zh": "你能来我家接我吗？"
     },
     {
       "id": "beginner-136-012",
       "text": "Sure.",
       "startSec": 17.06,
-      "endSec": 17.6
+      "endSec": 17.6,
+      "zh": "当然。"
     },
     {
       "id": "beginner-136-013",
       "text": "Is eight o'clock all right?",
       "startSec": 17.88,
-      "endSec": 19.34
+      "endSec": 19.34,
+      "zh": "八点行吗？"
     },
     {
       "id": "beginner-136-014",
       "text": "That'll be fine.",
       "startSec": 19.54,
-      "endSec": 20.64
+      "endSec": 20.64,
+      "zh": "可以。"
     },
     {
       "id": "beginner-136-015",
       "text": "See you then.",
       "startSec": 20.88,
-      "endSec": 21.64
+      "endSec": 21.64,
+      "zh": "到时候见。"
     }
   ],
   "quality": {
@@ -103,5 +118,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "e3398c014704c2fa874e0ba563ca4475dda20e5351180191e7a3c65b16abbf87",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百\n三十六\n课。\n你有空吗？\n嗨，丽莎。\n这个星期六你有空吗？\n有空。\n怎么了？\n想跟我一起去参加派对吗？\n好啊。\n你能来我家接我吗？\n当然。\n八点行吗？\n可以。\n到时候见。",
+  "titleZh": "你有空吗？"
 }

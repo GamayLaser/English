@@ -11,61 +11,71 @@
       "id": "beginner-064-001",
       "text": "Lesson 64.",
       "startSec": 1.06,
-      "endSec": 2.46
+      "endSec": 2.46,
+      "zh": "第六十四课。"
     },
     {
       "id": "beginner-064-002",
       "text": "Dan's a good swimmer.",
       "startSec": 2.86,
-      "endSec": 4.66
+      "endSec": 4.66,
+      "zh": "丹很会游泳。"
     },
     {
       "id": "beginner-064-003",
       "text": "Dan's a good swimmer, isn't he?",
       "startSec": 5.82,
-      "endSec": 7.96
+      "endSec": 7.96,
+      "zh": "丹很会游泳，对吧？"
     },
     {
       "id": "beginner-064-004",
       "text": "Yes.",
       "startSec": 8.38,
-      "endSec": 8.9
+      "endSec": 8.9,
+      "zh": "对。"
     },
     {
       "id": "beginner-064-005",
       "text": "In fact, he's a lifeguard.",
       "startSec": 9.22,
-      "endSec": 11.02
+      "endSec": 11.02,
+      "zh": "其实他是救生员。"
     },
     {
       "id": "beginner-064-006",
       "text": "Wow!",
       "startSec": 11.2,
-      "endSec": 11.72
+      "endSec": 11.72,
+      "zh": "哇！"
     },
     {
       "id": "beginner-064-007",
       "text": "Can he teach me the butterfly and the backstroke?",
       "startSec": 12.1,
-      "endSec": 15.22
+      "endSec": 15.22,
+      "zh": "他能教我蝶泳和仰泳吗？"
     },
     {
       "id": "beginner-064-008",
       "text": "Yes.",
       "startSec": 15.84,
-      "endSec": 16.44
+      "endSec": 16.44,
+      "zh": "能。"
     },
     {
       "id": "beginner-064-009",
       "text": "He can also teach you the freestyle and the breaststroke.",
       "startSec": 16.76,
-      "endSec": 20.4
+      "endSec": 20.4,
+      "zh": "他还能教你自由泳和蛙泳。"
     },
     {
       "id": "beginner-064-010",
       "text": "Great!",
       "startSec": 20.7,
-      "endSec": 21.34
+      "endSec": 21.34,
+      "zh": "太好了！"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "c65062413d48b70872f5e3712b73ea483e730865b968382100cbcf0e090d54b3",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六十四课。\n丹很会游泳。\n丹很会游泳，对吧？\n对。\n其实他是救生员。\n哇！\n他能教我蝶泳和仰泳吗？\n能。\n他还能教你自由泳和蛙泳。\n太好了！",
+  "titleZh": "丹很会游泳"
 }

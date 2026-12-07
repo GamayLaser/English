@@ -11,115 +11,134 @@
       "id": "starter-012-001",
       "text": "Lesson 12.",
       "startSec": 1.29,
-      "endSec": 2.65
+      "endSec": 2.65,
+      "zh": "第十二课。"
     },
     {
       "id": "starter-012-002",
       "text": "Buying things.",
       "startSec": 3.08,
-      "endSec": 4.2
+      "endSec": 4.2,
+      "zh": "买东西。"
     },
     {
       "id": "starter-012-003",
       "text": "Part A.",
       "startSec": 4.48,
-      "endSec": 5.46
+      "endSec": 5.46,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-012-004",
       "text": "How much does that pen cost?",
       "startSec": 7.16,
-      "endSec": 9.16
+      "endSec": 9.16,
+      "zh": "那支笔多少钱？"
     },
     {
       "id": "starter-012-005",
       "text": "It costs ten dollars.",
       "startSec": 9.72,
-      "endSec": 11.64
+      "endSec": 11.64,
+      "zh": "十美元。"
     },
     {
       "id": "starter-012-006",
       "text": "That's very expensive.",
       "startSec": 12.08,
-      "endSec": 13.8
+      "endSec": 13.8,
+      "zh": "太贵了。"
     },
     {
       "id": "starter-012-007",
       "text": "Do you have anything cheaper?",
       "startSec": 14.04,
-      "endSec": 15.8
+      "endSec": 15.8,
+      "zh": "有便宜一点的吗？"
     },
     {
       "id": "starter-012-008",
       "text": "Sure.",
       "startSec": 16.08,
-      "endSec": 16.63
+      "endSec": 16.63,
+      "zh": "当然有。"
     },
     {
       "id": "starter-012-009",
       "text": "This pen is only two dollars.",
       "startSec": 16.63,
-      "endSec": 19.22
+      "endSec": 19.22,
+      "zh": "这支笔只要两美元。"
     },
     {
       "id": "starter-012-010",
       "text": "Good.",
       "startSec": 19.46,
-      "endSec": 19.94
+      "endSec": 19.94,
+      "zh": "好。"
     },
     {
       "id": "starter-012-011",
       "text": "I'll take it.",
       "startSec": 19.94,
-      "endSec": 21.2
+      "endSec": 21.2,
+      "zh": "我买了。"
     },
     {
       "id": "starter-012-012",
       "text": "Part B.",
       "startSec": 23.98,
-      "endSec": 24.88
+      "endSec": 24.88,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-012-013",
       "text": "How much is this book?",
       "startSec": 25.6,
-      "endSec": 26.88
+      "endSec": 26.88,
+      "zh": "这本书多少钱？"
     },
     {
       "id": "starter-012-014",
       "text": "It's seven dollars.",
       "startSec": 27.74,
-      "endSec": 29.24
+      "endSec": 29.24,
+      "zh": "七美元。"
     },
     {
       "id": "starter-012-015",
       "text": "Do you have change for a hundred?",
       "startSec": 29.66,
-      "endSec": 31.64
+      "endSec": 31.64,
+      "zh": "一百美元你能找开吗？"
     },
     {
       "id": "starter-012-016",
       "text": "No problem.",
       "startSec": 32.0,
-      "endSec": 32.87
+      "endSec": 32.87,
+      "zh": "没问题。"
     },
     {
       "id": "starter-012-017",
       "text": "Okay, here's the money.",
       "startSec": 32.87,
-      "endSec": 35.6
+      "endSec": 35.6,
+      "zh": "好，钱给你。"
     },
     {
       "id": "starter-012-018",
       "text": "Thank you.",
       "startSec": 35.9,
-      "endSec": 36.5
+      "endSec": 36.5,
+      "zh": "谢谢。"
     },
     {
       "id": "starter-012-019",
       "text": "Here's the book and your change.",
       "startSec": 36.8,
-      "endSec": 38.88
+      "endSec": 38.88,
+      "zh": "这是书和找您的零钱。"
     }
   ],
   "quality": {
@@ -127,5 +146,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "bb36a95ac1d88197d56904855033a52deee9b4edf4f8f46943415a5f95a93c12",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十二课。\n买东西。\nA 部分。\n那支笔多少钱？\n十美元。\n太贵了。\n有便宜一点的吗？\n当然有。\n这支笔只要两美元。\n好。\n我买了。\nB 部分。\n这本书多少钱？\n七美元。\n一百美元你能找开吗？\n没问题。\n好，钱给你。\n谢谢。\n这是书和找您的零钱。",
+  "titleZh": "买东西"
 }

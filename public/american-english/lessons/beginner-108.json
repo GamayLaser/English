@@ -11,43 +11,50 @@
       "id": "beginner-108-001",
       "text": "Lesson 108.",
       "startSec": 1.82,
-      "endSec": 3.4
+      "endSec": 3.4,
+      "zh": "第一百零八课。"
     },
     {
       "id": "beginner-108-002",
       "text": "Slow down.",
       "startSec": 3.7,
-      "endSec": 4.92
+      "endSec": 4.92,
+      "zh": "慢下来。"
     },
     {
       "id": "beginner-108-003",
       "text": "Slow down, Carl.",
       "startSec": 5.34,
-      "endSec": 6.6
+      "endSec": 6.6,
+      "zh": "慢点，卡尔。"
     },
     {
       "id": "beginner-108-004",
       "text": "I can't keep up with you.",
       "startSec": 6.62,
-      "endSec": 8.14
+      "endSec": 8.14,
+      "zh": "我跟不上你了。"
     },
     {
       "id": "beginner-108-005",
       "text": "You walk as slow as a snail.",
       "startSec": 8.54,
-      "endSec": 10.76
+      "endSec": 10.76,
+      "zh": "你走路慢得像蜗牛。"
     },
     {
       "id": "beginner-108-006",
       "text": "How do you keep so fit?",
       "startSec": 11.16,
-      "endSec": 12.82
+      "endSec": 12.82,
+      "zh": "你怎么保持得这么健康？"
     },
     {
       "id": "beginner-108-007",
       "text": "I work out as often as I can.",
       "startSec": 13.14,
-      "endSec": 15.18
+      "endSec": 15.18,
+      "zh": "我尽可能多锻炼。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "d90e26d0ef28a1642cf8cdcf37dd510261c3a7d8f6205121367dbb59a10313ad",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零八课。\n慢下来。\n慢点，卡尔。\n我跟不上你了。\n你走路慢得像蜗牛。\n你怎么保持得这么健康？\n我尽可能多锻炼。",
+  "titleZh": "慢下来"
 }

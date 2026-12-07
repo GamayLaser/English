@@ -11,85 +11,99 @@
       "id": "intermediate-017-001",
       "text": "Lesson 17.",
       "startSec": 3.38,
-      "endSec": 4.78
+      "endSec": 4.78,
+      "zh": "第十七课。"
     },
     {
       "id": "intermediate-017-002",
       "text": "A Computer Car",
       "startSec": 5.12,
-      "endSec": 6.54
+      "endSec": 6.54,
+      "zh": "电脑汽车"
     },
     {
       "id": "intermediate-017-003",
       "text": "You are in a strange city.",
       "startSec": 7.86,
-      "endSec": 9.48
+      "endSec": 9.48,
+      "zh": "你身处一座陌生的城市。"
     },
     {
       "id": "intermediate-017-004",
       "text": "It's late at night and you're tired, but you can't find your hotel.",
       "startSec": 9.86,
-      "endSec": 14.12
+      "endSec": 14.12,
+      "zh": "夜深了，你很累，却找不到住的酒店。"
     },
     {
       "id": "intermediate-017-005",
       "text": "You sigh a deep sigh.",
       "startSec": 14.76,
-      "endSec": 16.32
+      "endSec": 16.32,
+      "zh": "你深深叹了口气。"
     },
     {
       "id": "intermediate-017-006",
       "text": "It seems like you are dreaming a terrible dream.",
       "startSec": 16.66,
-      "endSec": 19.32
+      "endSec": 19.32,
+      "zh": "感觉像在做一场可怕的梦。"
     },
     {
       "id": "intermediate-017-007",
       "text": "What is happening?",
       "startSec": 19.78,
-      "endSec": 20.86
+      "endSec": 20.86,
+      "zh": "到底怎么回事？"
     },
     {
       "id": "intermediate-017-008",
       "text": "This situation often happens to people who travel by car, but it may become a thing of the past.",
       "startSec": 21.88,
-      "endSec": 28.0
+      "endSec": 28.0,
+      "zh": "这种情况常发生在开车出行的人身上，不过这也许会成为过去。"
     },
     {
       "id": "intermediate-017-009",
       "text": "New auto computers are being designed to tell you how to reach your destination.",
       "startSec": 28.0,
-      "endSec": 33.36
+      "endSec": 33.36,
+      "zh": "新型车载电脑正在设计之中，能告诉你怎么到达目的地。"
     },
     {
       "id": "intermediate-017-010",
       "text": "A small screen in your car displays a map of the city and shows you where you are.",
       "startSec": 34.46,
-      "endSec": 39.4
+      "endSec": 39.4,
+      "zh": "车里的一块小屏幕会显示城市地图，并标出你所在的位置。"
     },
     {
       "id": "intermediate-017-011",
       "text": "Just give the computer the name of your hotel.",
       "startSec": 40.02,
-      "endSec": 42.58
+      "endSec": 42.58,
+      "zh": "只要把酒店名字输入电脑。"
     },
     {
       "id": "intermediate-017-012",
       "text": "You'll see it on the map.",
       "startSec": 42.92,
-      "endSec": 44.2
+      "endSec": 44.2,
+      "zh": "你就能在地图上看到它。"
     },
     {
       "id": "intermediate-017-013",
       "text": "To top it off, a voice will give you directions while you drive.",
       "startSec": 44.72,
-      "endSec": 48.52
+      "endSec": 48.52,
+      "zh": "最妙的是，开车时还会有语音为你指路。"
     },
     {
       "id": "intermediate-017-014",
       "text": "With a car like this, what else would you expect?",
       "startSec": 48.94,
-      "endSec": 51.86
+      "endSec": 51.86,
+      "zh": "有这样一辆车，你还能指望什么？"
     }
   ],
   "quality": {
@@ -97,5 +111,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "140353a04a7110095acaa94ad2d235e41db518fd21bffd36d6607ae4c297808c",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十七课。\n电脑汽车\n你身处一座陌生的城市。\n夜深了，你很累，却找不到住的酒店。\n你深深叹了口气。\n感觉像在做一场可怕的梦。\n到底怎么回事？\n这种情况常发生在开车出行的人身上，不过这也许会成为过去。\n新型车载电脑正在设计之中，能告诉你怎么到达目的地。\n车里的一块小屏幕会显示城市地图，并标出你所在的位置。\n只要把酒店名字输入电脑。\n你就能在地图上看到它。\n最妙的是，开车时还会有语音为你指路。\n有这样一辆车，你还能指望什么？",
+  "titleZh": "电脑汽车"
 }

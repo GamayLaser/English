@@ -11,55 +11,64 @@
       "id": "beginner-012-001",
       "text": "Lesson 12.",
       "startSec": 1.28,
-      "endSec": 2.34
+      "endSec": 2.34,
+      "zh": "第十二课。"
     },
     {
       "id": "beginner-012-002",
       "text": "Where's Chen from?",
       "startSec": 2.82,
-      "endSec": 4.58
+      "endSec": 4.58,
+      "zh": "小陈是哪一国人？"
     },
     {
       "id": "beginner-012-003",
       "text": "Where's Chen from?",
       "startSec": 6.48,
-      "endSec": 7.76
+      "endSec": 7.76,
+      "zh": "小陈是哪一国人？"
     },
     {
       "id": "beginner-012-004",
       "text": "He's from Malaysia.",
       "startSec": 8.22,
-      "endSec": 9.6
+      "endSec": 9.6,
+      "zh": "他是马来西亚人。"
     },
     {
       "id": "beginner-012-005",
       "text": "Really?",
       "startSec": 10.2,
-      "endSec": 10.8
+      "endSec": 10.8,
+      "zh": "真的吗？"
     },
     {
       "id": "beginner-012-006",
       "text": "He looks Chinese.",
       "startSec": 11.1,
-      "endSec": 12.44
+      "endSec": 12.44,
+      "zh": "他看起来像中国人。"
     },
     {
       "id": "beginner-012-007",
       "text": "As a matter of fact, he is Chinese.",
       "startSec": 13.32,
-      "endSec": 15.78
+      "endSec": 15.78,
+      "zh": "其实他确实是华人。"
     },
     {
       "id": "beginner-012-008",
       "text": "But he really is from Malaysia.",
       "startSec": 16.12,
-      "endSec": 18.58
+      "endSec": 18.58,
+      "zh": "但他真的是马来西亚人。"
     },
     {
       "id": "beginner-012-009",
       "text": "That's very interesting.",
       "startSec": 19.16,
-      "endSec": 20.78
+      "endSec": 20.78,
+      "zh": "真有意思。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "86e71c2fe6f747e851749ed19cf7365f43ea9c9a8860d3aed9e958c4fc5f5c98",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第十二课。\n小陈是哪一国人？\n小陈是哪一国人？\n他是马来西亚人。\n真的吗？\n他看起来像中国人。\n其实他确实是华人。\n但他真的是马来西亚人。\n真有意思。",
+  "titleZh": "小陈是哪一国人？"
 }

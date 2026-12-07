@@ -11,121 +11,141 @@
       "id": "starter-006-001",
       "text": "Lesson 6.",
       "startSec": 1.86,
-      "endSec": 2.8
+      "endSec": 2.8,
+      "zh": "第六课。"
     },
     {
       "id": "starter-006-002",
       "text": "Time.",
       "startSec": 3.36,
-      "endSec": 4.1
+      "endSec": 4.1,
+      "zh": "时间。"
     },
     {
       "id": "starter-006-003",
       "text": "Part A.",
       "startSec": 4.62,
-      "endSec": 5.4
+      "endSec": 5.4,
+      "zh": "A 部分。"
     },
     {
       "id": "starter-006-004",
       "text": "Excuse me, ma'am.",
       "startSec": 6.46,
-      "endSec": 7.62
+      "endSec": 7.62,
+      "zh": "打扰一下，女士。"
     },
     {
       "id": "starter-006-005",
       "text": "What time is it, please?",
       "startSec": 7.92,
-      "endSec": 9.4
+      "endSec": 9.4,
+      "zh": "请问现在几点了？"
     },
     {
       "id": "starter-006-006",
       "text": "It's 2.30.",
       "startSec": 9.78,
-      "endSec": 10.94
+      "endSec": 10.94,
+      "zh": "两点半。"
     },
     {
       "id": "starter-006-007",
       "text": "Thanks.",
       "startSec": 11.46,
-      "endSec": 12.02
+      "endSec": 12.02,
+      "zh": "谢谢。"
     },
     {
       "id": "starter-006-008",
       "text": "What time is the next train?",
       "startSec": 12.54,
-      "endSec": 14.3
+      "endSec": 14.3,
+      "zh": "下一班火车几点开？"
     },
     {
       "id": "starter-006-009",
       "text": "2.45.",
       "startSec": 14.76,
-      "endSec": 16.1
+      "endSec": 16.1,
+      "zh": "两点四十五。"
     },
     {
       "id": "starter-006-010",
       "text": "I see.",
       "startSec": 16.36,
-      "endSec": 17.02
+      "endSec": 17.02,
+      "zh": "我知道了。"
     },
     {
       "id": "starter-006-011",
       "text": "Is it on time?",
       "startSec": 17.46,
-      "endSec": 18.58
+      "endSec": 18.58,
+      "zh": "它准点吗？"
     },
     {
       "id": "starter-006-012",
       "text": "Yes, it is.",
       "startSec": 18.82,
-      "endSec": 20.06
+      "endSec": 20.06,
+      "zh": "是的，准点。"
     },
     {
       "id": "starter-006-013",
       "text": "Part B.",
       "startSec": 23.38,
-      "endSec": 24.3
+      "endSec": 24.3,
+      "zh": "B 部分。"
     },
     {
       "id": "starter-006-014",
       "text": "Hi, Tom.",
       "startSec": 25.3,
-      "endSec": 26.08
+      "endSec": 26.08,
+      "zh": "嗨，汤姆。"
     },
     {
       "id": "starter-006-015",
       "text": "What time is it, please?",
       "startSec": 26.42,
-      "endSec": 27.74
+      "endSec": 27.74,
+      "zh": "请问现在几点了？"
     },
     {
       "id": "starter-006-016",
       "text": "It's a quarter to seven.",
       "startSec": 28.3,
-      "endSec": 29.72
+      "endSec": 29.72,
+      "zh": "差一刻七点。"
     },
     {
       "id": "starter-006-017",
       "text": "No, I'm late.",
       "startSec": 30.42,
-      "endSec": 32.1
+      "endSec": 32.1,
+      "zh": "糟了，我要迟到了。"
     },
     {
       "id": "starter-006-018",
       "text": "It's okay.",
       "startSec": 32.4,
-      "endSec": 33.26
+      "endSec": 33.26,
+      "zh": "没事的。"
     },
     {
       "id": "starter-006-019",
       "text": "What do you mean?",
       "startSec": 33.46,
-      "endSec": 34.25
+      "endSec": 34.25,
+      "zh": "你这话什么意思？"
     },
     {
       "id": "starter-006-020",
       "text": "And my watch is fast!",
       "startSec": 34.25,
-      "endSec": 36.12
+      "endSec": 36.12,
+      "zh": "而且我的表还快了呢！"
     }
   ],
   "quality": {
@@ -133,5 +153,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "51acd0d669005c317428fe2391b87d9f88627170f0b8dec71ea18db328132eb1",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第六课。\n时间。\nA 部分。\n打扰一下，女士。\n请问现在几点了？\n两点半。\n谢谢。\n下一班火车几点开？\n两点四十五。\n我知道了。\n它准点吗？\n是的，准点。\nB 部分。\n嗨，汤姆。\n请问现在几点了？\n差一刻七点。\n糟了，我要迟到了。\n没事的。\n你这话什么意思？\n而且我的表还快了呢！",
+  "titleZh": "时间"
 }

@@ -11,127 +11,148 @@
       "id": "intermediate-120-001",
       "text": "Lesson 120.",
       "startSec": 3.84,
-      "endSec": 5.58
+      "endSec": 5.58,
+      "zh": "第一百二十课。"
     },
     {
       "id": "intermediate-120-002",
       "text": "It's too late.",
       "startSec": 6.12,
-      "endSec": 7.22
+      "endSec": 7.22,
+      "zh": "来不及了。"
     },
     {
       "id": "intermediate-120-003",
       "text": "A mother and child are walking along the street.",
       "startSec": 8.52,
-      "endSec": 11.4
+      "endSec": 11.4,
+      "zh": "一对母子走在街上。"
     },
     {
       "id": "intermediate-120-004",
       "text": "Mom, I need to go to the washroom.",
       "startSec": 12.58,
-      "endSec": 15.18
+      "endSec": 15.18,
+      "zh": "妈，我要上厕所。"
     },
     {
       "id": "intermediate-120-005",
       "text": "Uh-oh.",
       "startSec": 15.46,
-      "endSec": 16.04
+      "endSec": 16.04,
+      "zh": "哎呀。"
     },
     {
       "id": "intermediate-120-006",
       "text": "Can't you wait?",
       "startSec": 16.2,
-      "endSec": 17.26
+      "endSec": 17.26,
+      "zh": "你就不能忍一忍吗？"
     },
     {
       "id": "intermediate-120-007",
       "text": "I can't stand it anymore.",
       "startSec": 18.08,
-      "endSec": 19.68
+      "endSec": 19.68,
+      "zh": "我忍不住了。"
     },
     {
       "id": "intermediate-120-008",
       "text": "Okay.",
       "startSec": 19.92,
-      "endSec": 20.44
+      "endSec": 20.44,
+      "zh": "好吧。"
     },
     {
       "id": "intermediate-120-009",
       "text": "Let's go into this restaurant.",
       "startSec": 20.7,
-      "endSec": 22.48
+      "endSec": 22.48,
+      "zh": "咱们进这家餐厅。"
     },
     {
       "id": "intermediate-120-010",
       "text": "Excuse me, but can my son use your toilet?",
       "startSec": 23.1,
-      "endSec": 26.06
+      "endSec": 26.06,
+      "zh": "打扰一下，我儿子能用一下你们的厕所吗？"
     },
     {
       "id": "intermediate-120-011",
       "text": "Of course not.",
       "startSec": 26.64,
-      "endSec": 27.82
+      "endSec": 27.82,
+      "zh": "当然不行。"
     },
     {
       "id": "intermediate-120-012",
       "text": "This is a restaurant, not a public toilet.",
       "startSec": 28.16,
-      "endSec": 31.16
+      "endSec": 31.16,
+      "zh": "这是餐厅，不是公共厕所。"
     },
     {
       "id": "intermediate-120-013",
       "text": "You're so mean.",
       "startSec": 31.38,
-      "endSec": 32.58
+      "endSec": 32.58,
+      "zh": "你真小气。"
     },
     {
       "id": "intermediate-120-014",
       "text": "Oh, okay.",
       "startSec": 33.4,
-      "endSec": 34.68
+      "endSec": 34.68,
+      "zh": "哦，好吧。"
     },
     {
       "id": "intermediate-120-015",
       "text": "But it'll cost you five US dollars.",
       "startSec": 34.96,
-      "endSec": 37.14
+      "endSec": 37.14,
+      "zh": "不过要收五美元。"
     },
     {
       "id": "intermediate-120-016",
       "text": "What?",
       "startSec": 37.36,
-      "endSec": 37.8
+      "endSec": 37.8,
+      "zh": "什么？"
     },
     {
       "id": "intermediate-120-017",
       "text": "That's highway robbery!",
       "startSec": 38.0,
-      "endSec": 39.62
+      "endSec": 39.62,
+      "zh": "这简直是明抢！"
     },
     {
       "id": "intermediate-120-018",
       "text": "Mom, never mind.",
       "startSec": 40.22,
-      "endSec": 41.98
+      "endSec": 41.98,
+      "zh": "妈，算了。"
     },
     {
       "id": "intermediate-120-019",
       "text": "It's too late.",
       "startSec": 42.36,
-      "endSec": 43.44
+      "endSec": 43.44,
+      "zh": "来不及了。"
     },
     {
       "id": "intermediate-120-020",
       "text": "Hey!",
       "startSec": 44.38,
-      "endSec": 44.94
+      "endSec": 44.94,
+      "zh": "喂！"
     },
     {
       "id": "intermediate-120-021",
       "text": "Come back here and mop the floor!",
       "startSec": 45.16,
-      "endSec": 47.18
+      "endSec": 47.18,
+      "zh": "回来把地拖干净！"
     }
   ],
   "quality": {
@@ -139,5 +160,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "7135f9ca0ff6bcdf77245d43aa35e0889623f768f9306f5592434b372be37afa",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百二十课。\n来不及了。\n一对母子走在街上。\n妈，我要上厕所。\n哎呀。\n你就不能忍一忍吗？\n我忍不住了。\n好吧。\n咱们进这家餐厅。\n打扰一下，我儿子能用一下你们的厕所吗？\n当然不行。\n这是餐厅，不是公共厕所。\n你真小气。\n哦，好吧。\n不过要收五美元。\n什么？\n这简直是明抢！\n妈，算了。\n来不及了。\n喂！\n回来把地拖干净！",
+  "titleZh": "来不及了"
 }

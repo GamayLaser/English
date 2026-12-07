@@ -11,67 +11,78 @@
       "id": "beginner-052-001",
       "text": "Lesson 52.",
       "startSec": 1.3,
-      "endSec": 2.68
+      "endSec": 2.68,
+      "zh": "第五十二课。"
     },
     {
       "id": "beginner-052-002",
       "text": "Sam's okay.",
       "startSec": 3.04,
-      "endSec": 4.32
+      "endSec": 4.32,
+      "zh": "山姆也不错。"
     },
     {
       "id": "beginner-052-003",
       "text": "Do you like Ray or Sam?",
       "startSec": 4.94,
-      "endSec": 7.08
+      "endSec": 7.08,
+      "zh": "你喜欢雷还是山姆？"
     },
     {
       "id": "beginner-052-004",
       "text": "I like Ray.",
       "startSec": 7.46,
-      "endSec": 8.36
+      "endSec": 8.36,
+      "zh": "我喜欢雷。"
     },
     {
       "id": "beginner-052-005",
       "text": "Why?",
       "startSec": 8.96,
-      "endSec": 9.62
+      "endSec": 9.62,
+      "zh": "为什么？"
     },
     {
       "id": "beginner-052-006",
       "text": "Sam's okay, but Ray's taller, cuter, and more interesting.",
       "startSec": 9.92,
-      "endSec": 13.9
+      "endSec": 13.9,
+      "zh": "山姆是不错，可雷更高、更可爱，也更有意思。"
     },
     {
       "id": "beginner-052-007",
       "text": "What about you?",
       "startSec": 14.14,
-      "endSec": 15.0
+      "endSec": 15.0,
+      "zh": "你呢？"
     },
     {
       "id": "beginner-052-008",
       "text": "I like Sam better.",
       "startSec": 15.6,
-      "endSec": 16.8
+      "endSec": 16.8,
+      "zh": "我更喜欢山姆。"
     },
     {
       "id": "beginner-052-009",
       "text": "Why?",
       "startSec": 16.94,
-      "endSec": 17.52
+      "endSec": 17.52,
+      "zh": "为什么？"
     },
     {
       "id": "beginner-052-010",
       "text": "He's less proud.",
       "startSec": 18.06,
-      "endSec": 19.2
+      "endSec": 19.2,
+      "zh": "他没那么自大。"
     },
     {
       "id": "beginner-052-011",
       "text": "Besides, he's richer.",
       "startSec": 19.5,
-      "endSec": 21.24
+      "endSec": 21.24,
+      "zh": "再说，他更有钱。"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "35b3ad2c75ea6e98a4f95ad87cf6ec08a9d1f5045f8c0a4cb58eb3b916988836",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五十二课。\n山姆也不错。\n你喜欢雷还是山姆？\n我喜欢雷。\n为什么？\n山姆是不错，可雷更高、更可爱，也更有意思。\n你呢？\n我更喜欢山姆。\n为什么？\n他没那么自大。\n再说，他更有钱。",
+  "titleZh": "山姆不错"
 }

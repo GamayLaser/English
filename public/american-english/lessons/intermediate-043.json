@@ -11,91 +11,106 @@
       "id": "intermediate-043-001",
       "text": "Lesson 43.",
       "startSec": 3.7,
-      "endSec": 5.06
+      "endSec": 5.06,
+      "zh": "第四十三课。"
     },
     {
       "id": "intermediate-043-002",
       "text": "High-Tech Romance Both Charlene and Robert are librarians.",
       "startSec": 5.52,
-      "endSec": 10.5
+      "endSec": 10.5,
+      "zh": "高科技恋情 夏琳和罗伯特都是图书管理员。"
     },
     {
       "id": "intermediate-043-003",
       "text": "Charlene is from America and Robert is from Australia.",
       "startSec": 11.0,
-      "endSec": 14.48
+      "endSec": 14.48,
+      "zh": "夏琳来自美国，罗伯特来自澳大利亚。"
     },
     {
       "id": "intermediate-043-004",
       "text": "Four days after they met face to face for the first time, they got married.",
       "startSec": 15.3,
-      "endSec": 19.86
+      "endSec": 19.86,
+      "zh": "他们第一次见面四天后就结婚了。"
     },
     {
       "id": "intermediate-043-005",
       "text": "That was quick, you might think.",
       "startSec": 20.5,
-      "endSec": 22.26
+      "endSec": 22.26,
+      "zh": "你也许觉得太快了。"
     },
     {
       "id": "intermediate-043-006",
       "text": "Actually, they had known each other for nine months before they met.",
       "startSec": 22.86,
-      "endSec": 26.68
+      "endSec": 26.68,
+      "zh": "其实，见面之前他们已经认识九个月了。"
     },
     {
       "id": "intermediate-043-007",
       "text": "Thanks to email, electronic mail, they had been corresponding with each other through their computers.",
       "startSec": 27.26,
-      "endSec": 33.08
+      "endSec": 33.08,
+      "zh": "借助电子邮件，他们一直通过电脑通信。"
     },
     {
       "id": "intermediate-043-008",
       "text": "It all started when Charlene came across Robert's note in her computer.",
       "startSec": 33.08,
-      "endSec": 38.02
+      "endSec": 38.02,
+      "zh": "一切都始于夏琳在电脑里看到罗伯特的一条留言。"
     },
     {
       "id": "intermediate-043-009",
       "text": "She replied to it.",
       "startSec": 38.62,
-      "endSec": 39.76
+      "endSec": 39.76,
+      "zh": "她回了那条留言。"
     },
     {
       "id": "intermediate-043-010",
       "text": "From then on, they would not only get in touch, but flirt with each other.",
       "startSec": 40.1,
-      "endSec": 44.34
+      "endSec": 44.34,
+      "zh": "从那以后，他们不仅保持联系，还互相调情。"
     },
     {
       "id": "intermediate-043-011",
       "text": "That was how this high-tech romance began.",
       "startSec": 44.94,
-      "endSec": 48.0
+      "endSec": 48.0,
+      "zh": "这段高科技恋情就是这样开始的。"
     },
     {
       "id": "intermediate-043-012",
       "text": "Sound interesting?",
       "startSec": 48.52,
-      "endSec": 49.48
+      "endSec": 49.48,
+      "zh": "听起来有意思吗？"
     },
     {
       "id": "intermediate-043-013",
       "text": "Well, if you're looking for a spouse, why not give it a try?",
       "startSec": 49.86,
-      "endSec": 53.42
+      "endSec": 53.42,
+      "zh": "如果你正在找对象，何不试一试？"
     },
     {
       "id": "intermediate-043-014",
       "text": "Who knows?",
       "startSec": 53.76,
-      "endSec": 54.48
+      "endSec": 54.48,
+      "zh": "谁知道呢？"
     },
     {
       "id": "intermediate-043-015",
       "text": "You might be just as lucky as Charlene and Robert.",
       "startSec": 55.08,
-      "endSec": 58.32
+      "endSec": 58.32,
+      "zh": "你也许能像夏琳和罗伯特一样幸运。"
     }
   ],
   "quality": {
@@ -103,5 +118,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "c8a173f3db4b5b3c7b76aab89503b5b61930ee597966b6448c2ed5a1d319964f",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十三课。\n高科技恋情 夏琳和罗伯特都是图书管理员。\n夏琳来自美国，罗伯特来自澳大利亚。\n他们第一次见面四天后就结婚了。\n你也许觉得太快了。\n其实，见面之前他们已经认识九个月了。\n借助电子邮件，他们一直通过电脑通信。\n一切都始于夏琳在电脑里看到罗伯特的一条留言。\n她回了那条留言。\n从那以后，他们不仅保持联系，还互相调情。\n这段高科技恋情就是这样开始的。\n听起来有意思吗？\n如果你正在找对象，何不试一试？\n谁知道呢？\n你也许能像夏琳和罗伯特一样幸运。",
+  "titleZh": "高科技恋情"
 }

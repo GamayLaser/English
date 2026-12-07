@@ -11,79 +11,92 @@
       "id": "beginner-005-001",
       "text": "Lesson 5.",
       "startSec": 1.6,
-      "endSec": 2.78
+      "endSec": 2.78,
+      "zh": "第五课。"
     },
     {
       "id": "beginner-005-002",
       "text": "Tony and His Family",
       "startSec": 3.1,
-      "endSec": 4.8
+      "endSec": 4.8,
+      "zh": "托尼和他的家人"
     },
     {
       "id": "beginner-005-003",
       "text": "I have a good friend.",
       "startSec": 6.18,
-      "endSec": 7.74
+      "endSec": 7.74,
+      "zh": "我有一个好朋友。"
     },
     {
       "id": "beginner-005-004",
       "text": "His name is Tony.",
       "startSec": 8.44,
-      "endSec": 9.62
+      "endSec": 9.62,
+      "zh": "他叫托尼。"
     },
     {
       "id": "beginner-005-005",
       "text": "He has an older sister.",
       "startSec": 10.54,
-      "endSec": 12.18
+      "endSec": 12.18,
+      "zh": "他有个姐姐。"
     },
     {
       "id": "beginner-005-006",
       "text": "Her name is Tina.",
       "startSec": 12.76,
-      "endSec": 14.0
+      "endSec": 14.0,
+      "zh": "她叫蒂娜。"
     },
     {
       "id": "beginner-005-007",
       "text": "Their parents are Mr. and Mrs. Wong.",
       "startSec": 14.84,
-      "endSec": 17.54
+      "endSec": 17.54,
+      "zh": "他们的父母是王先生和王太太。"
     },
     {
       "id": "beginner-005-008",
       "text": "Tony also has a dog.",
       "startSec": 18.62,
-      "endSec": 20.3
+      "endSec": 20.3,
+      "zh": "托尼还养了一条狗。"
     },
     {
       "id": "beginner-005-009",
       "text": "Its name is Rover.",
       "startSec": 20.9,
-      "endSec": 22.1
+      "endSec": 22.1,
+      "zh": "它叫罗弗。"
     },
     {
       "id": "beginner-005-010",
       "text": "The Wongs are my neighbors.",
       "startSec": 23.26,
-      "endSec": 25.06
+      "endSec": 25.06,
+      "zh": "王家是我们的邻居。"
     },
     {
       "id": "beginner-005-011",
       "text": "We live on the same street.",
       "startSec": 25.84,
-      "endSec": 27.46
+      "endSec": 27.46,
+      "zh": "我们住在同一条街上。"
     },
     {
       "id": "beginner-005-012",
       "text": "The Wongs are very nice.",
       "startSec": 28.5,
-      "endSec": 29.97
+      "endSec": 29.97,
+      "zh": "王家人很好。"
     },
     {
       "id": "beginner-005-013",
       "text": "I am lucky because the Wongs are such good neighbors.",
       "startSec": 29.97,
-      "endSec": 34.32
+      "endSec": 34.32,
+      "zh": "我很幸运，因为王家是很棒的邻居。"
     }
   ],
   "quality": {
@@ -91,5 +104,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "1e14730fbfd66be3c0178e69b6720b6049f1bea7e2b45292935e2f813935ec90",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第五课。\n托尼和他的家人\n我有一个好朋友。\n他叫托尼。\n他有个姐姐。\n她叫蒂娜。\n他们的父母是王先生和王太太。\n托尼还养了一条狗。\n它叫罗弗。\n王家是我们的邻居。\n我们住在同一条街上。\n王家人很好。\n我很幸运，因为王家是很棒的邻居。",
+  "titleZh": "托尼和他的家人"
 }

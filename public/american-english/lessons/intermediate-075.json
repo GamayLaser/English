@@ -11,67 +11,78 @@
       "id": "intermediate-075-001",
       "text": "Lesson 75,",
       "startSec": 3.48,
-      "endSec": 5.08
+      "endSec": 5.08,
+      "zh": "第七十五课，"
     },
     {
       "id": "intermediate-075-002",
       "text": "the Amish.",
       "startSec": 5.48,
-      "endSec": 6.34
+      "endSec": 6.34,
+      "zh": "亚米希人。"
     },
     {
       "id": "intermediate-075-003",
       "text": "In the heart of America, in the states of Pennsylvania, Ohio, and Indiana, live some people who are not your typical Americans.",
       "startSec": 7.68,
-      "endSec": 16.38
+      "endSec": 16.38,
+      "zh": "在美国腹地——宾夕法尼亚、俄亥俄和印第安纳三个州，住着一些不太典型的美国人。"
     },
     {
       "id": "intermediate-075-004",
       "text": "In order to lead simple lives, they don't use cars.",
       "startSec": 16.84,
-      "endSec": 20.26
+      "endSec": 20.26,
+      "zh": "为了过简单的生活，他们不用汽车。"
     },
     {
       "id": "intermediate-075-005",
       "text": "Instead, they drive horse-drawn buggies.",
       "startSec": 20.64,
-      "endSec": 23.28
+      "endSec": 23.28,
+      "zh": "他们赶马车。"
     },
     {
       "id": "intermediate-075-006",
       "text": "They don't use electric lights either, not to mention telephones.",
       "startSec": 23.64,
-      "endSec": 27.58
+      "endSec": 27.58,
+      "zh": "他们也不用电灯，更别提电话了。"
     },
     {
       "id": "intermediate-075-007",
       "text": "They make their own clothing which looks ancient, and to make matters worse, they don't speak English but German among themselves.",
       "startSec": 27.96,
-      "endSec": 36.08
+      "endSec": 36.08,
+      "zh": "他们自己做衣服，样式看起来古老得很；更麻烦的是，他们彼此之间不说英语，而说德语。"
     },
     {
       "id": "intermediate-075-008",
       "text": "These people are the Amish.",
       "startSec": 36.52,
-      "endSec": 38.22
+      "endSec": 38.22,
+      "zh": "这些人就是亚米希人。"
     },
     {
       "id": "intermediate-075-009",
       "text": "They settled in America almost 300 years ago.",
       "startSec": 38.44,
-      "endSec": 41.84
+      "endSec": 41.84,
+      "zh": "他们大约三百年前定居美国。"
     },
     {
       "id": "intermediate-075-010",
       "text": "Most of them are farmers who stay away from the temptations of the city.",
       "startSec": 42.32,
-      "endSec": 46.6
+      "endSec": 46.6,
+      "zh": "他们大多是农民，远离城市的诱惑。"
     },
     {
       "id": "intermediate-075-011",
       "text": "As modern life becomes more and more complicated, the Amish way of life seems to make more and more sense.",
       "startSec": 47.14,
-      "endSec": 53.28
+      "endSec": 53.28,
+      "zh": "现代生活越来越复杂，亚米希人的生活方式似乎越来越有道理。"
     }
   ],
   "quality": {
@@ -79,5 +90,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "6a5bf26684ce8ef76de152bd40e3a7b1cb746f4ed5d406a130402c846291dbc9",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十五课，\n亚米希人。\n在美国腹地——宾夕法尼亚、俄亥俄和印第安纳三个州，住着一些不太典型的美国人。\n为了过简单的生活，他们不用汽车。\n他们赶马车。\n他们也不用电灯，更别提电话了。\n他们自己做衣服，样式看起来古老得很；更麻烦的是，他们彼此之间不说英语，而说德语。\n这些人就是亚米希人。\n他们大约三百年前定居美国。\n他们大多是农民，远离城市的诱惑。\n现代生活越来越复杂，亚米希人的生活方式似乎越来越有道理。",
+  "titleZh": "亚米希人"
 }

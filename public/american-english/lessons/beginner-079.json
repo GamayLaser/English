@@ -11,49 +11,57 @@
       "id": "beginner-079-001",
       "text": "Lesson 79.",
       "startSec": 0.75,
-      "endSec": 2.53
+      "endSec": 2.53,
+      "zh": "第七十九课。"
     },
     {
       "id": "beginner-079-002",
       "text": "Showing off.",
       "startSec": 2.98,
-      "endSec": 3.92
+      "endSec": 3.92,
+      "zh": "炫耀。"
     },
     {
       "id": "beginner-079-003",
       "text": "Many people are fond of showing off.",
       "startSec": 5.36,
-      "endSec": 7.7
+      "endSec": 7.7,
+      "zh": "很多人都喜欢炫耀。"
     },
     {
       "id": "beginner-079-004",
       "text": "They always insist on footing the bill when they are out with friends.",
       "startSec": 8.22,
-      "endSec": 11.92
+      "endSec": 11.92,
+      "zh": "跟朋友出去时，他们总抢着买单。"
     },
     {
       "id": "beginner-079-005",
       "text": "They always think of impressing people with their wealth.",
       "startSec": 12.4,
-      "endSec": 15.26
+      "endSec": 15.26,
+      "zh": "他们总想用自己的财富给人留下深刻印象。"
     },
     {
       "id": "beginner-079-006",
       "text": "They seem to think that money can buy friends.",
       "startSec": 16.02,
-      "endSec": 18.58
+      "endSec": 18.58,
+      "zh": "他们似乎以为钱能买来朋友。"
     },
     {
       "id": "beginner-079-007",
       "text": "In fact, it can't.",
       "startSec": 19.16,
-      "endSec": 20.4
+      "endSec": 20.4,
+      "zh": "其实买不到。"
     },
     {
       "id": "beginner-079-008",
       "text": "Instead of trying to show off, they should be themselves.",
       "startSec": 21.08,
-      "endSec": 24.7
+      "endSec": 24.7,
+      "zh": "与其想着炫耀，不如做真实的自己。"
     }
   ],
   "quality": {
@@ -61,5 +69,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "7412790ee212d4d2b778d2d93c2376a9c2766cb9de2eb007a4db6d8d05e60dcc",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十九课。\n炫耀。\n很多人都喜欢炫耀。\n跟朋友出去时，他们总抢着买单。\n他们总想用自己的财富给人留下深刻印象。\n他们似乎以为钱能买来朋友。\n其实买不到。\n与其想着炫耀，不如做真实的自己。",
+  "titleZh": "炫耀"
 }

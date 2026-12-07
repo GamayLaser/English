@@ -11,43 +11,50 @@
       "id": "beginner-074-001",
       "text": "Lesson 74.",
       "startSec": 1.46,
-      "endSec": 2.98
+      "endSec": 2.98,
+      "zh": "第七十四课。"
     },
     {
       "id": "beginner-074-002",
       "text": "You ought to learn to swim.",
       "startSec": 3.64,
-      "endSec": 5.5
+      "endSec": 5.5,
+      "zh": "你应当学会游泳。"
     },
     {
       "id": "beginner-074-003",
       "text": "Do you know how to swim?",
       "startSec": 6.52,
-      "endSec": 8.1
+      "endSec": 8.1,
+      "zh": "你会游泳吗？"
     },
     {
       "id": "beginner-074-004",
       "text": "No, I don't.",
       "startSec": 8.4,
-      "endSec": 9.4
+      "endSec": 9.4,
+      "zh": "不会。"
     },
     {
       "id": "beginner-074-005",
       "text": "You ought to learn.",
       "startSec": 9.86,
-      "endSec": 10.98
+      "endSec": 10.98,
+      "zh": "你应该学。"
     },
     {
       "id": "beginner-074-006",
       "text": "Why?",
       "startSec": 11.24,
-      "endSec": 11.92
+      "endSec": 11.92,
+      "zh": "为什么？"
     },
     {
       "id": "beginner-074-007",
       "text": "Well, maybe you'll have to save me one day.",
       "startSec": 12.26,
-      "endSec": 15.16
+      "endSec": 15.16,
+      "zh": "说不定哪天你得救我一命呢。"
     }
   ],
   "quality": {
@@ -55,5 +62,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "300423cd166bb2960dd1528361d888283f3d47dc33f87306b02810354ba9a502",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十四课。\n你应当学会游泳。\n你会游泳吗？\n不会。\n你应该学。\n为什么？\n说不定哪天你得救我一命呢。",
+  "titleZh": "你应当学习游泳"
 }

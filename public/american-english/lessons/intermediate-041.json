@@ -11,31 +11,36 @@
       "id": "intermediate-041-001",
       "text": "lesson 41 Getting a tan Both my brother and I are outgoing people He as well as I likes being in the sun It goes without saying therefore that we spend a lot of our free time at the beach We go there to relax",
       "startSec": 3.2,
-      "endSec": 21.01
+      "endSec": 21.01,
+      "zh": "第四十一课 晒黑 我和我弟弟都是性格外向的人。他和我一样喜欢晒太阳。所以不用说，我们很多空闲时间都待在海滩上。我们去那儿放松，"
     },
     {
       "id": "intermediate-041-002",
       "text": "as well as to keep fit to be frank though He no less than I enjoys looking at the beautiful scenery around the beach However, if you are anything like us, we have a piece of advice for you.",
       "startSec": 21.01,
-      "endSec": 35.02
+      "endSec": 35.02,
+      "zh": "也是为了健身。不过说实话，他和我一样喜欢欣赏海滩四周的美景。不过，你要是跟我们差不多，我们倒有一条建议。"
     },
     {
       "id": "intermediate-041-003",
       "text": "Don't forget to rub a good amount of sunscreen lotion all over your body.",
       "startSec": 35.6,
-      "endSec": 40.18
+      "endSec": 40.18,
+      "zh": "别忘了在身上涂够防晒乳液。"
     },
     {
       "id": "intermediate-041-004",
       "text": "Not only does it protect you from getting skin cancer, but it also helps to keep you nicely tanned.",
       "startSec": 40.58,
-      "endSec": 46.96
+      "endSec": 46.96,
+      "zh": "它不仅能防止你得皮肤癌，还能帮你晒出漂亮的肤色。"
     },
     {
       "id": "intermediate-041-005",
       "text": "Both my brother and I forgot to do that, and now we look like Afro-Americans rather than Chinese.",
       "startSec": 47.4,
-      "endSec": 54.52
+      "endSec": 54.52,
+      "zh": "我和弟弟都忘了涂，现在看起来不像中国人，倒像非裔美国人。"
     }
   ],
   "quality": {
@@ -43,5 +48,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "aa27361009f6fe640d538e37c969521818677ed1186aacbafaac7a6ddd8233a3",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第四十一课 晒黑 我和我弟弟都是性格外向的人。他和我一样喜欢晒太阳。所以不用说，我们很多空闲时间都待在海滩上。我们去那儿放松，\n也是为了健身。不过说实话，他和我一样喜欢欣赏海滩四周的美景。不过，你要是跟我们差不多，我们倒有一条建议。\n别忘了在身上涂够防晒乳液。\n它不仅能防止你得皮肤癌，还能帮你晒出漂亮的肤色。\n我和弟弟都忘了涂，现在看起来不像中国人，倒像非裔美国人。",
+  "titleZh": "晒黑"
 }

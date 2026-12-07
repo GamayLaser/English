@@ -11,61 +11,71 @@
       "id": "intermediate-109-001",
       "text": "Lesson 109, Adorable Koalas in Danger Koalas are considered an Australian national icon.",
       "startSec": 3.54,
-      "endSec": 12.76
+      "endSec": 12.76,
+      "zh": "第一百零九课，可爱的考拉有危险了 考拉被视为澳大利亚的国家象征。"
     },
     {
       "id": "intermediate-109-002",
       "text": "These adorable tree-hugging animals feed on eucalyptus tree leaves.",
       "startSec": 13.46,
-      "endSec": 17.48
+      "endSec": 17.48,
+      "zh": "这些可爱的抱树动物以桉树叶为食。"
     },
     {
       "id": "intermediate-109-003",
       "text": "The problem is on average a koala destroys 13 pounds of the leaves to eat 2 pounds a day.",
       "startSec": 18.36,
-      "endSec": 24.5
+      "endSec": 24.5,
+      "zh": "问题在于，一只考拉平均每天要毁掉十三磅叶子，才吃下两磅。"
     },
     {
       "id": "intermediate-109-004",
       "text": "Because of this, 5,000 koalas soon face starvation on Kangaroo Island in the south of Australia.",
       "startSec": 25.58,
-      "endSec": 32.0
+      "endSec": 32.0,
+      "zh": "因此，澳大利亚南部袋鼠岛上的五千只考拉很快将面临饥饿。"
     },
     {
       "id": "intermediate-109-005",
       "text": "The authorities are now considering shooting them to control the island's koala population explosion.",
       "startSec": 33.04,
-      "endSec": 39.02
+      "endSec": 39.02,
+      "zh": "当局正考虑射杀它们，以控制岛上考拉数量的激增。"
     },
     {
       "id": "intermediate-109-006",
       "text": "However, animal activists suggest growing more trees.",
       "startSec": 39.46,
-      "endSec": 43.1
+      "endSec": 43.1,
+      "zh": "不过，动物保护人士建议多种树。"
     },
     {
       "id": "intermediate-109-007",
       "text": "There aren't too many koalas.",
       "startSec": 43.66,
-      "endSec": 45.32
+      "endSec": 45.32,
+      "zh": "他们说，考拉并不多，"
     },
     {
       "id": "intermediate-109-008",
       "text": "There are too few trees, they argue.",
       "startSec": 45.48,
-      "endSec": 47.46
+      "endSec": 47.46,
+      "zh": "是树太少了。"
     },
     {
       "id": "intermediate-109-009",
       "text": "Neighboring provinces have even recommended relocating some of the koalas to them.",
       "startSec": 48.34,
-      "endSec": 52.92
+      "endSec": 52.92,
+      "zh": "邻近的州甚至建议把一些考拉迁过去。"
     },
     {
       "id": "intermediate-109-010",
       "text": "Most Australians feel that the authorities must do all they can to avoid killing the koalas, for to do so would be a national disgrace.",
       "startSec": 53.98,
-      "endSec": 62.38
+      "endSec": 62.38,
+      "zh": "多数澳大利亚人认为，当局必须尽一切努力避免杀死考拉，因为那样做将是国家的耻辱。"
     }
   ],
   "quality": {
@@ -73,5 +83,7 @@
     "method": "complete-sequence-ctc-clip-review-v1",
     "audioSha256": "5048e4d53942ee557ef342579868c2f17f9cf5b52c98069201d79a9a9d0d1237",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第一百零九课，可爱的考拉有危险了 考拉被视为澳大利亚的国家象征。\n这些可爱的抱树动物以桉树叶为食。\n问题在于，一只考拉平均每天要毁掉十三磅叶子，才吃下两磅。\n因此，澳大利亚南部袋鼠岛上的五千只考拉很快将面临饥饿。\n当局正考虑射杀它们，以控制岛上考拉数量的激增。\n不过，动物保护人士建议多种树。\n他们说，考拉并不多，\n是树太少了。\n邻近的州甚至建议把一些考拉迁过去。\n多数澳大利亚人认为，当局必须尽一切努力避免杀死考拉，因为那样做将是国家的耻辱。",
+  "titleZh": "可爱的考拉有危险了"
 }

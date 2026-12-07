@@ -11,55 +11,64 @@
       "id": "beginner-077-001",
       "text": "Lesson 77 Rome wasn't built in a day.",
       "startSec": 1.0,
-      "endSec": 5.48
+      "endSec": 5.48,
+      "zh": "第七十七课 罗马不是一天建成的。"
     },
     {
       "id": "beginner-077-002",
       "text": "Learning English is like building a house.",
       "startSec": 6.48,
-      "endSec": 8.66
+      "endSec": 8.66,
+      "zh": "学英语就像盖房子。"
     },
     {
       "id": "beginner-077-003",
       "text": "Laying a strong foundation is the first and most important step.",
       "startSec": 9.4,
-      "endSec": 13.82
+      "endSec": 13.82,
+      "zh": "打牢地基是第一步，也是最重要的一步。"
     },
     {
       "id": "beginner-077-004",
       "text": "In other words, you should read and speak English every day.",
       "startSec": 14.42,
-      "endSec": 17.76
+      "endSec": 17.76,
+      "zh": "换句话说，你应该每天读英语、说英语。"
     },
     {
       "id": "beginner-077-005",
       "text": "Memorizing new words and phrases is also helpful.",
       "startSec": 18.56,
-      "endSec": 21.88
+      "endSec": 21.88,
+      "zh": "背生词和短语也很有帮助。"
     },
     {
       "id": "beginner-077-006",
       "text": "Like building a house, learning English takes some time.",
       "startSec": 22.56,
-      "endSec": 25.84
+      "endSec": 25.84,
+      "zh": "和盖房子一样，学英语需要时间。"
     },
     {
       "id": "beginner-077-007",
       "text": "So don't be impatient.",
       "startSec": 26.32,
-      "endSec": 27.94
+      "endSec": 27.94,
+      "zh": "所以别心急。"
     },
     {
       "id": "beginner-077-008",
       "text": "Remember,",
       "startSec": 28.48,
-      "endSec": 29.04
+      "endSec": 29.04,
+      "zh": "记住，"
     },
     {
       "id": "beginner-077-009",
       "text": "Rome wasn't built in a day.",
       "startSec": 29.46,
-      "endSec": 31.12
+      "endSec": 31.12,
+      "zh": "罗马不是一天建成的。"
     }
   ],
   "quality": {
@@ -67,5 +76,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "8a5a4636bfbe9917496d26d5e4c66512e3a9b75dbfc906acfd0741467ee0a2b4",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第七十七课 罗马不是一天建成的。\n学英语就像盖房子。\n打牢地基是第一步，也是最重要的一步。\n换句话说，你应该每天读英语、说英语。\n背生词和短语也很有帮助。\n和盖房子一样，学英语需要时间。\n所以别心急。\n记住，\n罗马不是一天建成的。",
+  "titleZh": "罗马不是一天建成的"
 }

@@ -11,73 +11,85 @@
       "id": "intermediate-037-001",
       "text": "Lesson 37.",
       "startSec": 3.72,
-      "endSec": 5.08
+      "endSec": 5.08,
+      "zh": "第三十七课。"
     },
     {
       "id": "intermediate-037-002",
       "text": "Garbage could mean money.",
       "startSec": 5.52,
-      "endSec": 7.22
+      "endSec": 7.22,
+      "zh": "垃圾也能变黄金。"
     },
     {
       "id": "intermediate-037-003",
       "text": "Fashion never ceases to surprise me.",
       "startSec": 8.22,
-      "endSec": 10.62
+      "endSec": 10.62,
+      "zh": "时尚总让我吃惊。"
     },
     {
       "id": "intermediate-037-004",
       "text": "Recently, a fashion designer came up with another strange creation.",
       "startSec": 11.14,
-      "endSec": 15.3
+      "endSec": 15.3,
+      "zh": "最近，一位时装设计师又搞出一个古怪的创意。"
     },
     {
       "id": "intermediate-037-005",
       "text": "His idea comes straight from the garbage dump, so to speak.",
       "startSec": 15.76,
-      "endSec": 19.22
+      "endSec": 19.22,
+      "zh": "可以说，他的点子直接来自垃圾堆。"
     },
     {
       "id": "intermediate-037-006",
       "text": "He makes sweaters from used plastic bottles.",
       "startSec": 19.7,
-      "endSec": 22.64
+      "endSec": 22.64,
+      "zh": "他用废塑料瓶做毛衣。"
     },
     {
       "id": "intermediate-037-007",
       "text": "What a weird sweater that's going to be.",
       "startSec": 23.04,
-      "endSec": 25.36
+      "endSec": 25.36,
+      "zh": "那会是件多怪的毛衣啊。"
     },
     {
       "id": "intermediate-037-008",
       "text": "This new kind of sweater will protect you from the rain and cold.",
       "startSec": 25.9,
-      "endSec": 30.0
+      "endSec": 30.0,
+      "zh": "这种新式毛衣能防雨防寒。"
     },
     {
       "id": "intermediate-037-009",
       "text": "They will, therefore be especially attractive to outdoor people, such as fishermen, hunters, and mountain climbers.",
       "startSec": 30.48,
-      "endSec": 38.06
+      "endSec": 38.06,
+      "zh": "因此，它对户外活动的人特别有吸引力，比如渔民、猎人和登山者。"
     },
     {
       "id": "intermediate-037-010",
       "text": "However, they're not cheap.",
       "startSec": 38.48,
-      "endSec": 40.36
+      "endSec": 40.36,
+      "zh": "不过，它们可不便宜。"
     },
     {
       "id": "intermediate-037-011",
       "text": "They sell at prices ranging from 100 US dollars to 150 US dollars.",
       "startSec": 40.6,
-      "endSec": 46.72
+      "endSec": 46.72,
+      "zh": "售价从一百美元到一百五十美元不等。"
     },
     {
       "id": "intermediate-037-012",
       "text": "What a great idea for making money, don't you think?",
       "startSec": 47.08,
-      "endSec": 50.2
+      "endSec": 50.2,
+      "zh": "这赚钱的主意真妙，你不觉得吗？"
     }
   ],
   "quality": {
@@ -85,5 +97,7 @@
     "method": "medium-en-beam5-ctc-fp32-v3",
     "audioSha256": "1b708f30e146c5387be28bd94e54b5fe8513dac4c8c212e0e430146a8de6b972",
     "automaticChecksOnly": true
-  }
+  },
+  "contentZh": "第三十七课。\n垃圾也能变黄金。\n时尚总让我吃惊。\n最近，一位时装设计师又搞出一个古怪的创意。\n可以说，他的点子直接来自垃圾堆。\n他用废塑料瓶做毛衣。\n那会是件多怪的毛衣啊。\n这种新式毛衣能防雨防寒。\n因此，它对户外活动的人特别有吸引力，比如渔民、猎人和登山者。\n不过，它们可不便宜。\n售价从一百美元到一百五十美元不等。\n这赚钱的主意真妙，你不觉得吗？",
+  "titleZh": "垃圾即黄金"
 }
