@@ -112,6 +112,32 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
       </div>
     </section>
 
+    <section aria-labelledby="home-topic-entries">
+      <div className="mb-2.5 flex items-baseline justify-between gap-3 px-0.5">
+        <h2 id="home-topic-entries" className="text-sm font-semibold" style={{color:c.fg}}>词汇与专题课程</h2>
+        <p className="text-[11px]" style={{color:c.fgMuted}}>图文词卡 · 情境例句 · 经典教材</p>
+      </div>
+      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4 sm:gap-4">
+        {[
+          {to:"/words",en:"VOCAB",title:"单词词卡",hint:"图解词卡与核心例句",icon:navigationIcons.word},
+          {to:"/sentences",en:"SENTENCES",title:"常用句子",hint:"日常与家庭高频口语",icon:navigationIcons.sentence},
+          {to:"/american-english",en:"COURSE",title:"赖世雄",hint:"从入门到高级系统美语",icon:navigationIcons.listening},
+          {to:"/englishpod",en:"DIALOGUE",title:"EnglishPod",hint:"365 期情景对话精听",icon:navigationIcons.podcasts},
+        ].map(item=><Card key={item.to} c={c} hover className="overflow-hidden">
+          <Link to={item.to} className="group flex items-center gap-3 p-3.5 sm:p-4 rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-[-2px]" style={{outlineColor:c.accent}}>
+            <span aria-hidden="true" className="grid size-9 shrink-0 place-items-center rounded-xl transition-transform duration-200 group-hover:scale-105" style={{background:c.accentDim,color:c.accent}}>{item.icon}</span>
+            <div className="min-w-0 flex-1">
+              <div className="flex items-center justify-between gap-1">
+                <h3 className="text-sm font-semibold truncate" style={{color:c.fg}}>{item.title}</h3>
+                <span className="text-[10px] font-semibold tracking-[.1em]" style={{color:c.accent}}>→</span>
+              </div>
+              <p className="mt-0.5 text-[11px] truncate" style={{color:c.fgMuted}}>{item.hint}</p>
+            </div>
+          </Link>
+        </Card>)}
+      </div>
+    </section>
+
     <Card c={c} className="p-4 sm:p-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div><p className="text-[10px] font-semibold tracking-[.16em]" style={{color:c.accent}}>YOUR LEARNING, OVER TIME</p><h2 className="mt-1 text-[17px] font-semibold" style={{color:c.fg,fontFamily:"var(--font-serif)"}}>每一点，都在积累</h2></div>

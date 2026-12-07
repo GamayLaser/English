@@ -894,9 +894,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                   <EnglishButton c={c} variant="primary" onClick={() => enterSeries(item.id, false)}>
                     进入收听 →
                   </EnglishButton>
-                  <EnglishButton c={c} variant="secondary" onClick={() => enterSeries(item.id, true)}>
-                    浏览目录
-                  </EnglishButton>
                 </div>
               </Card>
             ))}

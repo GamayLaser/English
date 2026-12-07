@@ -113,12 +113,16 @@ const SENTENCE_TOPIC_THEMES: Array<{ label: string; pattern: RegExp }> = [
   { label: "行业场景（外贸 / 美容）", pattern: /customer|quote|order|shipping|trade|after-sales|beauty|equipment|installation|troubleshoot/i },
 ];
 
+function cleanTopicLabel(topic: string): string {
+  return topic.replace(/^Ch\d+-\d+\s*/i, "").trim() || topic;
+}
+
 function groupSentenceTopics(topics: string[]): CategoryOptionGroup[] {
   const buckets = SENTENCE_TOPIC_THEMES.map((theme) => ({ label: theme.label, options: [] as CategoryOption[] }));
   const chapterMap = new Map<string, CategoryOption[]>();
   const rest: CategoryOption[] = [];
   for (const topic of topics) {
-    const option = { value: topic, label: topic };
+    const option = { value: topic, label: cleanTopicLabel(topic) };
     const chMatch = /^(Ch\d+)/i.exec(topic);
     if (chMatch) {
       const chKey = chMatch[1].toUpperCase();
@@ -133,7 +137,7 @@ function groupSentenceTopics(topics: string[]): CategoryOptionGroup[] {
   }
   const result = buckets.filter((bucket) => bucket.options.length > 0);
   for (const [chKey, options] of [...chapterMap.entries()].sort()) {
-    result.push({ label: `亲子英文 · ${chKey}`, options });
+    result.push({ label: `美国家庭场景 · ${chKey}`, options });
   }
   if (rest.length) result.push({ label: "其他情境", options: rest });
   return result;
@@ -509,17 +513,25 @@ const SentenceCardItem = memo(function SentenceCardItem({
         </div>
       </div>
       <p className="sentence-definition">{item.definition}</p>
-      <div className="dialogue-box" lang="en">
-        {dialogueLines(item).map((line, i) => {
-          const match = line.match(/^([AB]):\s*(.*)$/);
-          return (
-            <p key={i} className="dialogue-line">
-              {match && <span className="dialogue-speaker">{match[1]}</span>}
-              <span className="dialogue-text">{match ? match[2] : line}</span>
-            </p>
-          );
-        })}
-      </div>
+      {(() => {
+        const lines = dialogueLines(item);
+        const showDialogue =
+          lines.length > 1 || (lines.length === 1 && lines[0].trim().toLowerCase() !== item.word.trim().toLowerCase());
+        if (!showDialogue) return null;
+        return (
+          <div className="dialogue-box" lang="en">
+            {lines.map((line, i) => {
+              const match = line.match(/^([AB]):\s*(.*)$/);
+              return (
+                <p key={i} className="dialogue-line">
+                  {match && <span className="dialogue-speaker">{match[1]}</span>}
+                  <span className="dialogue-text">{match ? match[2] : line}</span>
+                </p>
+              );
+            })}
+          </div>
+        );
+      })()}
     </article>
   );
 });
@@ -916,7 +928,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
             {sentenceGroups.map(([topic, items]) => (
               <section key={topic}>
                 <h3 className="sentence-group-title">
-                  {topic}
+                  {cleanTopicLabel(topic)}
                   <span>{items.length}</span>
                 </h3>
                 <div className="sentence-list">

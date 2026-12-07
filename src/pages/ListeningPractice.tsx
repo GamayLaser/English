@@ -120,8 +120,8 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
       <EnglishEmptyState
         c={c}
         title="还没有听写材料"
-        description="题库里的听力原文会显示在这里。"
-        action={<Link to="/library" className="text-sm font-medium underline">去题库添加</Link>}
+        description="请选择赖世雄或 EnglishPod 课程进行听写练习。"
+        action={<Link to="/american-english" className="text-sm font-medium underline">去选择课程</Link>}
       />
     );
   }

@@ -18,7 +18,6 @@ const MINE_BASE_ITEMS: NavItem[] = [
   { to: "/chunks", label: "语块", icon: ICONS.chunks },
   { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
   { to: "/reports", label: "报告", icon: ICONS.reports },
-  { to: "/library", label: "题库", icon: ICONS.library },
 ];
 
 const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = [
@@ -26,6 +25,15 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
     title: "今日",
     icon: ICONS.today,
     items: [{ to: "/today", label: "今日", icon: ICONS.today }],
+  },
+  {
+    title: "词汇",
+    icon: ICONS.word,
+    items: [
+      { to: "/words", label: "单词", icon: ICONS.word },
+      { to: "/phrases", label: "词组", icon: ICONS.phrase },
+      { to: "/sentences", label: "句子", icon: ICONS.sentence },
+    ],
   },
   {
     title: "小说",
@@ -43,23 +51,14 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
     items: [{ to: "/podcasts", label: "播客", icon: ICONS.podcasts }],
   },
   {
-    title: "美语从头学",
+    title: "赖世雄",
     icon: ICONS.listening,
-    items: [{ to: "/american-english", label: "美语从头学", icon: ICONS.listening }],
+    items: [{ to: "/american-english", label: "赖世雄", icon: ICONS.listening }],
   },
   {
     title: "EnglishPod",
     icon: ICONS.listening,
-    items: [{ to: "/englishpod", label: "EnglishPod 对话", icon: ICONS.listening }],
-  },
-  {
-    title: "词汇",
-    icon: ICONS.word,
-    items: [
-      { to: "/words", label: "单词", icon: ICONS.word },
-      { to: "/phrases", label: "词组", icon: ICONS.phrase },
-      { to: "/sentences", label: "句子", icon: ICONS.sentence },
-    ],
+    items: [{ to: "/englishpod", label: "EnglishPod", icon: ICONS.listening }],
   },
   {
     title: "训练",
@@ -83,21 +82,21 @@ const MOBILE_NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
     items: [{ to: "/today", label: "今日", icon: ICONS.today }],
   },
   {
-    title: "精读与视听",
-    items: [
-      { to: "/reading", label: "小说", icon: ICONS.reading },
-      { to: "/shows", label: "影视", icon: ICONS.shows },
-      { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
-      { to: "/american-english", label: "美语从头学", icon: ICONS.listening },
-      { to: "/englishpod", label: "EnglishPod 对话", icon: ICONS.listening },
-    ],
-  },
-  {
     title: "词汇",
     items: [
       { to: "/words", label: "单词", icon: ICONS.word },
       { to: "/phrases", label: "词组", icon: ICONS.phrase },
       { to: "/sentences", label: "句子", icon: ICONS.sentence },
+    ],
+  },
+  {
+    title: "精读与视听",
+    items: [
+      { to: "/reading", label: "小说", icon: ICONS.reading },
+      { to: "/shows", label: "影视", icon: ICONS.shows },
+      { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
+      { to: "/american-english", label: "赖世雄", icon: ICONS.listening },
+      { to: "/englishpod", label: "EnglishPod", icon: ICONS.listening },
     ],
   },
   {

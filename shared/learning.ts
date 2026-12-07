@@ -13,7 +13,7 @@ export type LearningEvent = {
   verdict?: "acceptable" | "needs_improvement";
   details?: { prompt?: string; answer?: string; feedback?: string; kind?: "fresh" | "review" };
 };
-export const MODULE_LABELS: Record<LearningModule, string> = { novel: "小说", shows: "美剧", podcasts: "播客", translation: "翻译练习", writing: "写作练习", listening: "听力练习" };
+export const MODULE_LABELS: Record<LearningModule, string> = { novel: "小说", shows: "影视", podcasts: "播客", translation: "翻译练习", writing: "写作练习", listening: "听力练习" };
 export const MODULE_PATHS: Record<LearningModule, string> = { novel: "/reading", shows: "/shows", podcasts: "/podcasts", translation: "/practice", writing: "/writing", listening: "/listening" };
 // Stable migration identity, shared by reports and their still-open drafts.
 export function legacyLearningId(module: LearningModule, contentId: string, at: number) {
