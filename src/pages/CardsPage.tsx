@@ -2,6 +2,7 @@ import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useSta
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { Button, Card, EmptyState, FilterChip, Modal, SearchField } from "../components/ui";
 import { addUserChunk } from "../features/chunks/chunksStore";
+import { loadSentenceLearningStats } from "../features/english/learningStats";
 import { markTodayModule } from "../features/persistence/todayActivity";
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
@@ -437,12 +438,14 @@ const VocabCardItem = memo(function VocabCardItem({
 
 const SentenceCardItem = memo(function SentenceCardItem({
   item,
+  attemptCount,
   isBookmarked,
   isMastered,
   onToggleBookmark,
   onToggleMastered,
 }: {
   item: VocabEntry;
+  attemptCount: number;
   isBookmarked: boolean;
   isMastered: boolean;
   onToggleBookmark: (id: string) => void;
@@ -455,6 +458,16 @@ const SentenceCardItem = memo(function SentenceCardItem({
           {item.word}
         </h3>
         <div className="sentence-tools">
+          <span
+            className="rounded-md px-1.5 py-0.5 text-[11px] font-medium tabular-nums shrink-0"
+            style={{
+              background: attemptCount > 0 ? "var(--accent-dim)" : "var(--input-bg, rgba(128,128,128,0.12))",
+              color: attemptCount > 0 ? "var(--accent-primary)" : "var(--fg-muted)",
+            }}
+            title={`翻译训练已练习 ${attemptCount} 次`}
+          >
+            练 {attemptCount} 次
+          </span>
           <button
             type="button"
             className="vocab-audio-btn relative"
@@ -503,6 +516,17 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const [cdnBaseUrl, setCdnBaseUrl] = useState("");
 
   const [currentCategory, setCurrentCategory] = useState<string>("all");
+  const [sentenceStats, setSentenceStats] = useState(() =>
+    mode === "sentence" ? loadSentenceLearningStats() : {},
+  );
+
+  useEffect(() => {
+    if (mode !== "sentence") return;
+    const refresh = () => setSentenceStats(loadSentenceLearningStats());
+    refresh();
+    window.addEventListener("workspace:stats-updated", refresh);
+    return () => window.removeEventListener("workspace:stats-updated", refresh);
+  }, [mode]);
   const [searchQuery, setSearchQuery] = useState("");
   const deferredSearchQuery = useDeferredValue(searchQuery);
   const [sentenceTopic, setSentenceTopic] = useState("");
@@ -895,6 +919,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                     <SentenceCardItem
                       key={item.id}
                       item={item}
+                      attemptCount={sentenceStats[item.id]?.attemptCount ?? 0}
                       isBookmarked={bookmarked.has(item.id)}
                       isMastered={mastered.has(item.id)}
                       onToggleBookmark={toggleBookmark}

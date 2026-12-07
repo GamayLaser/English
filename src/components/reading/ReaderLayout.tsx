@@ -488,7 +488,7 @@ export function ReaderToolDock({
               else onDrawerOpenChange(true);
             }}
             aria-label="展开工具栏"
-            className="w-2 sm:w-2.5 h-16 rounded-l-md flex items-center justify-center shadow-md cursor-pointer opacity-80 hover:opacity-100 hover:w-3 transition-all"
+            className="w-3 sm:w-3.5 h-16 rounded-l-md flex items-center justify-center shadow-md cursor-pointer opacity-90 hover:opacity-100 transition-opacity"
             style={{ background: c.accent, color: c.accentFg }}
           >
             <span className="w-0.5 h-7 rounded-full bg-white/85" />

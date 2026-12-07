@@ -23,7 +23,7 @@ import {
   upsertWrongBookItem,
   type TranslationPracticeSession,
 } from "../features/english/storage";
-import { loadCategoryEntries } from "../features/vocab/vocabStore";
+import { loadCategoryEntries, loadVocabProgress, saveVocabMastered } from "../features/vocab/vocabStore";
 import { workspaceStorage } from "../features/persistence/privateWorkspaceStore";
 import type { Evaluation, PracticeQuestion, Sentence } from "../features/english/types";
 import type { ThemeColors } from "../types";
@@ -227,6 +227,14 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
       recordSentenceAttempt(current.sentence.id, result.score, attempt.completedAt);
       recordSeenSentenceId(current.sentence.id);
       const isChunkItem = current.sentence.id.startsWith("chunk:");
+      if (result.score >= 100 && !isChunkItem) {
+        const vocabProgress = loadVocabProgress();
+        if (!vocabProgress.mastered.has(current.sentence.id)) {
+          const nextMastered = new Set(vocabProgress.mastered);
+          nextMastered.add(current.sentence.id);
+          saveVocabMastered(nextMastered);
+        }
+      }
       if (result.verdict === "needs_improvement" || (current.kind === "review" && !isChunkItem)) {
         upsertWrongBookItem(attempt);
       }

@@ -5,7 +5,7 @@ import { Link, useSearchParams } from "react-router";
 import { CATEGORIES } from "../features/americanEnglish/course";
 import { useCourseLesson } from "../features/americanEnglish/useCourse";
 import CourseAudio from "../features/americanEnglish/CourseAudio";
-import { dictationWords, isNonDictationIntroCue } from "../features/listening/dictationWords";
+import { dictationWords, stripDictationIntroText } from "../features/listening/dictationWords";
 import { EnglishButton, EnglishEmptyState, EnglishPageHeader } from "../components/english/EnglishUi";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
@@ -102,14 +102,14 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   const dictationLines = useMemo(() => {
     if (course.lesson?.cues?.length) {
       return course.lesson.cues
-        .map((cue) => cue.text)
-        .filter((text) => !isNonDictationIntroCue(text) && dictationWords(text).length > 0);
+        .map((cue) => stripDictationIntroText(cue.text))
+        .filter((text) => text.length > 0 && dictationWords(text).length > 0);
     }
     const raw = baseArticle?.content ?? "";
     return raw
       .split(/\r?\n/)
-      .map((line) => line.trim())
-      .filter((line) => line.length > 0 && !isNonDictationIntroCue(line) && dictationWords(line).length > 0);
+      .map((line) => stripDictationIntroText(line))
+      .filter((line) => line.length > 0 && dictationWords(line).length > 0);
   }, [course.lesson, baseArticle?.content]);
   const article = baseArticle ? { ...baseArticle, content: dictationLines.join("\n") } : undefined;
   const [progress, setProgress] = useState(() =>
@@ -258,8 +258,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
       <EnglishPageHeader
         c={c}
         eyebrow="LISTENING DICTATION"
-        title={article.title}
-        description="听原录音逐词默写，可按句反复播放；空格跳到下一格。"
+        title="听写训练"
         aside={
           <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2 w-full sm:w-auto">
             {articles.length > 1 && (
@@ -299,7 +298,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                   className="min-w-0 flex-1 sm:w-[216px]"
                   options={articlePool.map((item) => ({
                     value: item.id,
-                    label: item.title,
+                    label: item.title.replace(/[（(][^（）()]*[\u4e00-\u9fff][^（）()]*[）)]/g, "").trim(),
                     hint: loadListeningProgress(item.id).evaluation ? "已评分" : LEVEL_HINTS[listeningCategory(item)],
                   }))}
                   onChange={(nextId) => setId(nextId)}
