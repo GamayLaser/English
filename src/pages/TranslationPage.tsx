@@ -277,6 +277,13 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     return () => window.cancelAnimationFrame(frame);
   }, [index, evaluation]);
 
+  useEffect(() => {
+    const el = answerInputRef.current;
+    if (!el) return;
+    el.style.height = "auto";
+    el.style.height = `${el.scrollHeight}px`;
+  }, [answer, index, evaluation]);
+
   function onAnswerKeyDown(event: React.KeyboardEvent<HTMLTextAreaElement>) {
     if (event.key !== "Enter" || event.shiftKey || event.nativeEvent.isComposing || busy || evaluation || !answer.trim()) return;
     event.preventDefault();
@@ -385,19 +392,25 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                       Enter 提交 · Shift+Enter 换行
                     </span>
                   </div>
-                  <textarea
-                    id="translation-answer"
-                    data-testid="translation-answer"
-                    aria-label="你的翻译"
-                    rows={4}
-                    ref={answerInputRef}
-                    value={answer}
-                    onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
-                    onKeyDown={onAnswerKeyDown}
-                    placeholder="在这里输入你的译文…"
-                    className="w-full resize-y rounded-xl border px-3 py-2 text-xl sm:text-2xl font-medium leading-snug outline-none transition focus:border-[var(--accent-primary)] focus:ring-4 focus:ring-[var(--accent-primary)]/15 min-h-[96px] md:min-h-[132px]"
-                    style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg, caretColor: c.accent }}
-                  />
+                  <div
+                    onClick={() => answerInputRef.current?.focus()}
+                    className="flex min-h-[120px] md:min-h-[144px] w-full cursor-text items-center justify-center rounded-xl border px-4 py-3 transition focus-within:border-[var(--accent-primary)] focus-within:ring-4 focus-within:ring-[var(--accent-primary)]/15"
+                    style={{ background: c.inputBg, borderColor: c.inputBorder }}
+                  >
+                    <textarea
+                      id="translation-answer"
+                      data-testid="translation-answer"
+                      aria-label="你的翻译"
+                      rows={1}
+                      ref={answerInputRef}
+                      value={answer}
+                      onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
+                      onKeyDown={onAnswerKeyDown}
+                      placeholder="在这里输入你的译文…"
+                      className="w-full resize-none overflow-hidden bg-transparent text-center text-2xl font-bold leading-snug tracking-tight sm:text-3xl outline-none"
+                      style={{ color: c.fg, caretColor: c.accent }}
+                    />
+                  </div>
                   <div className="mt-3 flex items-center justify-between gap-3">
                     <p className="text-xs" style={{ color: message ? c.danger : c.fgMuted }}>
                       {message || "不必追求一次完美，先写出你的版本。"}
