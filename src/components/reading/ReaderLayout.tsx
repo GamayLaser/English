@@ -5,6 +5,7 @@ import { VocabLinkedText } from "../english/VocabCardPopover";
 import { MEDIA_SHORTCUT_HINT } from "../../features/media/mediaKeys";
 import { DUAL_GAP_TARGET, type SpreadLayoutState } from "../../features/reading/dualPageSpread";
 import { BILINGUAL_ZH_CLASS, READING_FONT_FAMILY } from "../../features/reading/typography";
+import { buildAnnotatedSegments, type MediaAnnotation } from "../../features/reading/mediaAnnotations";
 import type { VocabMatcher, VocabToken } from "../../features/vocab/vocabMatcher";
 import type { ThemeColors } from "../../types";
 
@@ -244,6 +245,7 @@ export function ReaderEnd({
 
 export const ReaderCueLine = memo(function ReaderCueLine({
   cueId,
+  lineId,
   text,
   zhText,
   active,
@@ -257,12 +259,16 @@ export const ReaderCueLine = memo(function ReaderCueLine({
   vocabMatcher,
   vocabMastered,
   tokens,
+  annotations,
   activeLineRef,
   onActivate,
   onDoubleClick,
   onOpenVocab,
+  onCaptureSelection,
+  onRemoveAnnotation,
 }: {
   cueId?: string;
+  lineId?: string;
   text: string;
   zhText?: string;
   active: boolean;
@@ -276,20 +282,30 @@ export const ReaderCueLine = memo(function ReaderCueLine({
   vocabMatcher: VocabMatcher | null;
   vocabMastered: Set<string>;
   tokens?: VocabToken[];
+  annotations?: MediaAnnotation[];
   activeLineRef?: RefObject<HTMLParagraphElement | null>;
   onActivate?: () => void;
   onDoubleClick?: () => void;
   onOpenVocab: (entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => void;
+  onCaptureSelection?: () => void;
+  onRemoveAnnotation?: (selectedText: string, startIndex?: number) => void;
 }) {
+  const annotated = annotations && annotations.length > 0 ? annotations : null;
   return (
     <div
       data-audio-cue={cueId}
+      data-transcript-line={lineId ?? cueId}
       className={`select-text group relative ${active ? "novel-cue-active" : ""}`}
       style={breakInside ? { breakInside: "avoid" } : undefined}
+      onMouseUp={onCaptureSelection ? (event) => {
+        if (event.target instanceof HTMLElement && event.target.closest("button")) return;
+        onCaptureSelection();
+      } : undefined}
     >
       <p
         ref={activeLineRef}
         lang="en"
+        data-cue-en
         onClick={clickable && onActivate ? (event) => {
           if (event.target instanceof HTMLElement && event.target.closest("button")) return;
           const selection = window.getSelection();
@@ -301,7 +317,44 @@ export const ReaderCueLine = memo(function ReaderCueLine({
         style={{ color: c.fg, fontFamily: READING_FONT_FAMILY, fontSize: `${fontSize}px`, lineHeight }}
       >
         <span className="zen-cue-text" style={active ? { background: c.accentDim } : undefined}>
-          <VocabLinkedText text={text} matcher={vocabMatcher} excludedIds={vocabMastered} tokens={tokens} onOpen={onOpenVocab} />
+          {annotated ? (
+            buildAnnotatedSegments(text, annotated).map((segment, index) => (
+              segment.translation ? (
+                <span key={index} className="group/ann relative inline">
+                  <span
+                    className="underline decoration-dotted underline-offset-4"
+                    style={{ textDecorationColor: c.accent }}
+                  >
+                    {segment.text}
+                  </span>
+                  <span className="ml-1 align-baseline font-sans text-[0.72em] font-medium" style={{ color: c.accent }}>
+                    {segment.translation}
+                  </span>
+                  {onRemoveAnnotation && (
+                    <button
+                      type="button"
+                      onClick={() => onRemoveAnnotation(segment.text, segment.startIndex)}
+                      className="absolute -top-2 -right-1 grid size-3.5 cursor-pointer place-items-center rounded-full text-[10px] leading-none opacity-0 transition-opacity group-hover/ann:opacity-100 focus:opacity-100"
+                      style={{ background: c.card, border: `1px solid ${c.accent}`, color: c.accent }}
+                      aria-label={`删除 ${segment.text} 的释义`}
+                    >
+                      ×
+                    </button>
+                  )}
+                </span>
+              ) : (
+                <VocabLinkedText
+                  key={index}
+                  text={segment.text}
+                  matcher={vocabMatcher}
+                  excludedIds={vocabMastered}
+                  onOpen={onOpenVocab}
+                />
+              )
+            ))
+          ) : (
+            <VocabLinkedText text={text} matcher={vocabMatcher} excludedIds={vocabMastered} tokens={tokens} onOpen={onOpenVocab} />
+          )}
         </span>
       </p>
       {zhText ? (

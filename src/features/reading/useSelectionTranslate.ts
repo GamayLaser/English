@@ -1,0 +1,153 @@
+import { useCallback, useEffect, useRef, useState } from "react";
+import { addUserChunk, type ChunkSource } from "../chunks/chunksStore";
+import { loadAiSettings } from "../english/aiSettings";
+import { quickTranslate } from "../translator/quickTranslate";
+import { removeMediaAnnotation, upsertMediaAnnotation, type MediaAnnotation } from "./mediaAnnotations";
+
+export interface PendingSelection {
+  lineId: string;
+  text: string;
+  startIndex?: number;
+  translation: string;
+  x: number;
+  y: number;
+}
+
+const POPUP_WIDTH = 320;
+const POPUP_HEIGHT = 216;
+
+/**
+ * 播客/课程正文的「选中即翻译」：选中英文短语后弹卡，译文可改，
+ * 支持写入行内标注（标注在文中）与收藏语块。
+ */
+export function useSelectionTranslate({
+  contentKey,
+  chunkContext,
+  source = "podcast",
+  onAnnotationsChange,
+}: {
+  contentKey: string;
+  chunkContext: string;
+  source?: ChunkSource;
+  onAnnotationsChange: (annotations: MediaAnnotation[]) => void;
+}) {
+  const [pending, setPending] = useState<PendingSelection | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [chunkSaved, setChunkSaved] = useState(false);
+  const [message, setMessage] = useState("");
+
+  const latest = useRef({ contentKey, chunkContext, source, onAnnotationsChange });
+  latest.current = { contentKey, chunkContext, source, onAnnotationsChange };
+
+  useEffect(() => {
+    setPending(null);
+    setBusy(false);
+    setChunkSaved(false);
+    setMessage("");
+  }, [contentKey]);
+
+  const close = useCallback(() => {
+    setPending(null);
+    setChunkSaved(false);
+    setMessage("");
+  }, []);
+
+  useEffect(() => {
+    if (!pending) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") close();
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [pending, close]);
+
+  const capture = useCallback(async (lineId: string, sourceText: string) => {
+    const selection = window.getSelection();
+    const selectedText = (selection?.toString() ?? "").replace(/\s+/g, " ").trim();
+    if (!selectedText || !selection?.rangeCount) {
+      setPending(null);
+      setMessage("");
+      return;
+    }
+
+    const anchor = (node: Node | null) => {
+      const element = node instanceof Element ? node : node?.parentElement ?? null;
+      return {
+        lineId: element?.closest<HTMLElement>("[data-transcript-line]")?.dataset.transcriptLine ?? null,
+        inEnglish: Boolean(element?.closest("[data-cue-en]")),
+      };
+    };
+    const start = anchor(selection.anchorNode);
+    const end = anchor(selection.focusNode);
+    // 只在同一行英文里取词，中文译文行不触发。
+    if (start.lineId !== lineId || end.lineId !== lineId || !start.inEnglish || !end.inEnglish) {
+      setPending(null);
+      setMessage("");
+      return;
+    }
+
+    const range = selection.getRangeAt(0);
+    const rect = range.getBoundingClientRect();
+    const half = POPUP_WIDTH / 2 + 12;
+    const x = Math.min(window.innerWidth - half, Math.max(half, rect.left + rect.width / 2));
+    const y = Math.min(window.innerHeight - POPUP_HEIGHT, rect.bottom + 12);
+    const index = sourceText.toLocaleLowerCase().indexOf(selectedText.toLocaleLowerCase());
+
+    setPending({ lineId, text: selectedText, startIndex: index >= 0 ? index : undefined, translation: "", x, y });
+    setChunkSaved(false);
+    setMessage("");
+    setBusy(true);
+    try {
+      const settings = loadAiSettings();
+      const translation = await quickTranslate({ settings, text: selectedText, mode: "en2zh" });
+      setPending((current) => (
+        current && current.lineId === lineId && current.text === selectedText
+          ? { ...current, translation }
+          : current
+      ));
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : "翻译失败，请重试。");
+    } finally {
+      setBusy(false);
+    }
+  }, []);
+
+  const setTranslation = useCallback((value: string) => {
+    setPending((current) => (current ? { ...current, translation: value } : current));
+  }, []);
+
+  const addAnnotation = useCallback(() => {
+    const current = pending;
+    if (!current || !current.translation.trim()) return;
+    const annotations = upsertMediaAnnotation(latest.current.contentKey, {
+      lineId: current.lineId,
+      selectedText: current.text,
+      startIndex: current.startIndex,
+      translation: current.translation,
+    });
+    latest.current.onAnnotationsChange(annotations);
+    setPending(null);
+    setChunkSaved(false);
+    window.getSelection()?.removeAllRanges();
+  }, [pending]);
+
+  const saveAsChunk = useCallback(() => {
+    const current = pending;
+    if (!current || !current.translation.trim()) return;
+    addUserChunk({
+      en: current.text,
+      zh: current.translation,
+      context: latest.current.chunkContext,
+      source: latest.current.source,
+      sourceRef: latest.current.chunkContext,
+    });
+    setChunkSaved(true);
+  }, [pending]);
+
+  const removeNote = useCallback((lineId: string, selectedText: string, startIndex?: number) => {
+    const annotations = removeMediaAnnotation(latest.current.contentKey, lineId, selectedText, startIndex);
+    latest.current.onAnnotationsChange(annotations);
+  }, []);
+
+  return { pending, busy, chunkSaved, message, capture, setTranslation, addAnnotation, saveAsChunk, removeNote, close };
+}
