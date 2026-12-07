@@ -348,7 +348,7 @@ export function ReaderToolDivider({ c }: { c: ThemeColors }) {
 const TOOL_FAB_SIZE = 40;
 const TOOL_FAB_EDGE = 10;
 /** 贴边停留后收起的竖条尺寸（别太窄，保证好点）。 */
-const TOOL_DOCK_WIDTH = 24;
+const TOOL_DOCK_WIDTH = 20;
 const TOOL_DOCK_HEIGHT = 64;
 const TOOL_DOCK_DELAY_MS = 3000;
 const TOOL_EDGE_LOCK = 48;
@@ -412,6 +412,15 @@ function ToolSlidersIcon() {
       </g>
       <circle cx="15.2" cy="9" r="2.5" fill="currentColor" />
       <circle cx="8.8" cy="15" r="2.5" fill="currentColor" />
+    </svg>
+  );
+}
+
+/** 贴边竖条上的方向箭头：朝内容一侧，提示「拉出来」。 */
+function ToolPullIcon({ side }: { side: "left" | "right" }) {
+  return (
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <polyline points={side === "right" ? "14.5 6 9 12 14.5 18" : "9.5 6 15 12 9.5 18"} />
     </svg>
   );
 }
@@ -614,7 +623,7 @@ export function ReaderToolDock({
   const fabHeight = isDocked ? dockHeight : TOOL_FAB_SIZE;
   const fabLeft = isDocked ? (docked === "right" ? bounds.right - TOOL_DOCK_WIDTH : bounds.left) : pos.x;
   const fabTop = isDocked ? dockTop : pos.y;
-  const fabRadius = isDocked ? (docked === "right" ? "13px 0 0 13px" : "0 13px 13px 0") : "9999px";
+  const fabRadius = isDocked ? (docked === "right" ? "10px 0 0 10px" : "0 10px 10px 0") : "9999px";
 
   const panelSpan = bounds.right - bounds.left;
   const effectivePanelWidth = Math.min(TOOL_PANEL_WIDTH, Math.max(120, panelSpan));
@@ -685,7 +694,7 @@ export function ReaderToolDock({
             : "var(--fab-shadow)",
         }}
       >
-        {drawerOpen ? <ToolCloseIcon /> : <ToolSlidersIcon />}
+        {isDocked ? <ToolPullIcon side={docked ?? "right"} /> : drawerOpen ? <ToolCloseIcon /> : <ToolSlidersIcon />}
       </button>
       {drawerOpen && (
         <div

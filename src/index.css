@@ -594,7 +594,21 @@ html.dark .zen-tool-fab {
     0 0 0 4px var(--accent-soft);
 }
 
-.zen-tool-fab:not([data-open="true"]):hover {
+/* 贴边收成竖条：主色实心，朝向内容一侧留圆角。 */
+.zen-tool-fab[data-docked] {
+  padding: 0;
+  --fab-bg: linear-gradient(180deg, var(--accent-primary), var(--accent-hover));
+  --fab-fg: var(--accent-on-primary);
+  --fab-border: transparent;
+  --fab-shadow: 0 6px 16px -8px color-mix(in srgb, var(--accent-primary) 70%, transparent);
+}
+
+.zen-tool-fab[data-docked]:hover {
+  --fab-bg: linear-gradient(180deg, var(--accent-hover), var(--accent-hover));
+  filter: brightness(1.06);
+}
+
+.zen-tool-fab:not([data-open="true"]):not([data-docked]):hover {
   transform: translateY(-1px);
   --fab-border: var(--accent-primary);
   --fab-fg: var(--accent-primary);
@@ -604,16 +618,6 @@ html.dark .zen-tool-fab {
   transform: scale(1.08);
   cursor: grabbing;
   transition: transform 0.18s ease, box-shadow 0.18s ease;
-}
-
-/* 贴边收成竖条后，图标稍微缩一点、悬停时透出强调色。 */
-.zen-tool-fab[data-docked] {
-  padding: 0;
-}
-
-.zen-tool-fab[data-docked]:hover {
-  --fab-fg: var(--accent-primary);
-  --fab-border: var(--accent-primary);
 }
 
 .zen-tool-fab:focus-visible {
