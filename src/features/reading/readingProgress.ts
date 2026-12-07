@@ -51,6 +51,7 @@ export interface CompleteReadingGroupInput {
 export interface AnnotatedReadingSegment {
   text: string;
   translation?: string;
+  originalAnnotation?: ReadingAnnotation;
 }
 
 export function splitReadingLines(content: string): ReadingLine[] {
@@ -86,7 +87,7 @@ export function buildAnnotatedSegments(text: string, annotations: ReadingAnnotat
     const end = index + annotation.selectedText.length;
     if (index < cursor) return;
     if (index > cursor) segments.push({ text: text.slice(cursor, index) });
-    segments.push({ text: text.slice(index, end), translation: annotation.translation });
+    segments.push({ text: text.slice(index, end), translation: annotation.translation, originalAnnotation: annotation });
     cursor = end;
   });
   if (cursor < text.length) segments.push({ text: text.slice(cursor) });
