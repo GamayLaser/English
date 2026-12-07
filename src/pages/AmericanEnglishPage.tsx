@@ -81,7 +81,9 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const [indexError, setIndexError] = useState("");
   const [tocOpen, setTocOpen] = useState(false);
   const [tocQuery, setTocQuery] = useState("");
-  const [openCategories, setOpenCategories] = useState<Set<string>>(() => new Set(["starter", "beginner", "intermediate", "advanced"]));
+  const [openCategories, setOpenCategories] = useState<Set<string>>(() =>
+    new Set(englishPod ? ["ep-1"] : ["starter", "beginner", "intermediate", "advanced"]),
+  );
 
   const selected = useMemo(
     () => entries.find((item) => item.id === params.get("lesson")) ?? entries[0],
@@ -188,15 +190,39 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
 
   const categoryGroups = useMemo(() => {
     const q = tocQuery.trim().toLowerCase();
+    if (englishPod) {
+      const groups: Array<{ value: string; label: string; items: CourseEntry[] }> = [];
+      for (let start = 1; start <= entries.length; start += 20) {
+        const end = Math.min(entries.length, start + 19);
+        const slice = entries.slice(start - 1, end);
+        const filtered = q ? slice.filter((item) => item.title.toLowerCase().includes(q)) : slice;
+        if (filtered.length > 0) {
+          groups.push({
+            value: `ep-${start}`,
+            label: `第 ${String(start).padStart(3, "0")}–${String(end).padStart(3, "0")} 课`,
+            items: filtered,
+          });
+        }
+      }
+      return groups;
+    }
     return CATEGORIES.map((cat) => ({
       ...cat,
       items: entries.filter(
         (item) => item.category === cat.value && (!q || item.title.toLowerCase().includes(q)),
       ),
     })).filter((g) => g.items.length > 0);
-  }, [entries, tocQuery]);
+  }, [entries, tocQuery, englishPod]);
 
-  const activeCategoryLabel = CATEGORIES.find((cat) => cat.value === selected.category)?.label ?? "";
+  const activeCategoryLabel = useMemo(() => {
+    if (englishPod) {
+      const n = selected.lesson;
+      const start = Math.floor((n - 1) / 20) * 20 + 1;
+      const end = Math.min(entries.length || 365, start + 19);
+      return `第 ${String(start).padStart(3, "0")}–${String(end).padStart(3, "0")} 课`;
+    }
+    return CATEGORIES.find((cat) => cat.value === selected.category)?.label ?? "";
+  }, [englishPod, selected.lesson, selected.category, entries.length]);
 
   useDualPageSpread(
     dualPage && Boolean(lesson),

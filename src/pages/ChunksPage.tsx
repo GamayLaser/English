@@ -155,7 +155,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
               </EnglishButton>
             )}
             <EnglishButton variant="secondary" c={c} onClick={() => setAddOpen(true)}>
-              + 新增语块
+              + 新增收藏
             </EnglishButton>
           </>
         }
@@ -222,7 +222,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <EnglishFilterTabs
                 c={c}
-                ariaLabel="语块掌握状态"
+                ariaLabel="收藏掌握状态"
                 value={statusFilter}
                 onChange={(v) => setStatusFilter(v as StatusFilter)}
                 tabs={[
@@ -235,7 +235,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
                 c={c}
                 value={query}
                 onChange={setQuery}
-                label="搜索语块"
+                label="搜索收藏"
                 placeholder="搜索英文、中文或出处…"
                 className="sm:max-w-[260px]"
               />
@@ -276,7 +276,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
 
             {filteredChunks.length === 0 ? (
               <p className="py-10 text-center text-sm" style={{ color: c.fgMuted }}>
-                没有符合筛选条件的语块
+                没有符合筛选条件的收藏
               </p>
             ) : (
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -298,7 +298,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
                             onClick={() => speakVocabText(chunk.en, 0.9)}
                             className="grid size-7 shrink-0 place-items-center rounded-full cursor-pointer"
                             style={{ background: c.accentDim, color: c.accent }}
-                            aria-label="朗读语块"
+                            aria-label="朗读收藏"
                           >
                             <SpeakerIcon />
                           </button>
@@ -361,7 +361,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
         {reviewIdx >= reviewQueue.length ? (
           <div className="py-6 text-center space-y-4">
             <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>REVIEW DONE</p>
-            <h3 className="type-page" style={{ color: c.fg }}>本轮语块复习完成</h3>
+            <h3 className="type-page" style={{ color: c.fg }}>本轮收藏复习完成</h3>
             <p className="type-secondary" style={{ color: c.fgMuted }}>已按记忆曲线自动安排下次复习时间。</p>
             <EnglishButton c={c} variant="primary" onClick={() => setReviewOpen(false)}>返回我的收藏</EnglishButton>
           </div>
@@ -457,10 +457,10 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
       </Modal>
 
       {/* Quick Add Chunk Modal */}
-      <Modal c={c} open={addOpen} onClose={() => setAddOpen(false)} label="新增个人语块" maxWidthClassName="max-w-md">
+      <Modal c={c} open={addOpen} onClose={() => setAddOpen(false)} label="新增个人收藏" maxWidthClassName="max-w-md">
         <form onSubmit={handleAddChunk} className="space-y-4">
           <h3 className="text-base font-semibold" style={{ color: c.fg }}>
-            新增一条语块
+            新增一条收藏
           </h3>
           <div className="space-y-1.5">
             <label className="block text-xs font-medium" style={{ color: c.fgSub }}>英文表达 *</label>
@@ -495,7 +495,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
           </div>
           <div className="flex justify-end gap-2 pt-1">
             <EnglishButton type="button" variant="ghost" c={c} onClick={() => setAddOpen(false)}>取消</EnglishButton>
-            <EnglishButton type="submit" variant="primary" c={c}>保存语块</EnglishButton>
+            <EnglishButton type="submit" variant="primary" c={c}>保存收藏</EnglishButton>
           </div>
         </form>
       </Modal>

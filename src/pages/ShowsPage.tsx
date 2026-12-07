@@ -4,6 +4,9 @@ import type { VocabEntry } from "@shared/schemas";
 import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import { ReaderToolDock } from "../components/reading/ReaderLayout";
+import { SelectionPopup } from "../components/reading/SelectionPopup";
+import { buildAnnotatedSegments, loadMediaAnnotations, type MediaAnnotation } from "../features/reading/mediaAnnotations";
+import { useSelectionTranslate } from "../features/reading/useSelectionTranslate";
 import { Card } from "../components/ui";
 import { filterChipClassName, filterChipStyle } from "../components/ui/styles";
 import { addUserChunk } from "../features/chunks/chunksStore";
@@ -55,8 +58,11 @@ type TranscriptRowProps = {
   vocabMatcher: VocabMatcher | null;
   vocabMastered: Set<string>;
   tokens?: VocabToken[];
+  annotations?: MediaAnnotation[];
   onJump: (cue: SubtitleCue) => void;
   onOpenVocab: (entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => void;
+  onCaptureSelection?: () => void;
+  onRemoveAnnotation?: (selectedText: string, startIndex?: number) => void;
 };
 
 const TranscriptRow = memo(function TranscriptRow({
@@ -72,12 +78,18 @@ const TranscriptRow = memo(function TranscriptRow({
   vocabMatcher,
   vocabMastered,
   tokens,
+  annotations,
   onJump,
   onOpenVocab,
+  onCaptureSelection,
+  onRemoveAnnotation,
 }: TranscriptRowProps) {
+  const segments = annotations?.length ? buildAnnotatedSegments(cue.en, annotations) : null;
   return (
     <div
       ref={isActive ? activeLineRef : undefined}
+      data-transcript-line={cue.id}
+      onMouseUp={onCaptureSelection}
       className="rounded-xl px-1.5 py-1.5 sm:px-2.5 sm:py-2 transition-colors"
       style={{
         background: isActive ? c.accentDim : "transparent",
@@ -87,7 +99,10 @@ const TranscriptRow = memo(function TranscriptRow({
       <div
         role="button"
         tabIndex={0}
-        onClick={() => onJump(cue)}
+        onClick={() => {
+          if ((window.getSelection()?.toString() ?? "").trim()) return;
+          onJump(cue);
+        }}
         onKeyDown={(e) => {
           if (e.key === "Enter" || e.key === " ") {
             e.preventDefault();
@@ -98,6 +113,7 @@ const TranscriptRow = memo(function TranscriptRow({
       >
         {subMode !== "hidden" ? (
           <p
+            data-cue-en
             style={{
               color: isActive ? c.accent : c.fg,
               fontFamily: READING_FONT_FAMILY,
@@ -106,13 +122,46 @@ const TranscriptRow = memo(function TranscriptRow({
             }}
             lang="en"
           >
-            <VocabLinkedText
-              text={cue.en}
-              matcher={vocabMatcher}
-              excludedIds={vocabMastered}
-              tokens={tokens}
-              onOpen={onOpenVocab}
-            />
+            {segments ? (
+              segments.map((seg, i) =>
+                seg.translation ? (
+                  <span
+                    key={i}
+                    className="group/ann relative inline rounded px-0.5"
+                    style={{ background: c.accentDim }}
+                  >
+                    <VocabLinkedText text={seg.text} matcher={vocabMatcher} excludedIds={vocabMastered} onOpen={onOpenVocab} />
+                    <span className="ml-1 align-baseline font-sans text-[0.72em] font-medium" style={{ color: c.accent }}>
+                      {seg.translation}
+                    </span>
+                    {onRemoveAnnotation && (
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onRemoveAnnotation(seg.text, seg.startIndex);
+                        }}
+                        className="absolute -top-2 -right-1 grid size-3.5 cursor-pointer place-items-center rounded-full text-[10px] leading-none opacity-0 transition-opacity group-hover/ann:opacity-100 focus:opacity-100"
+                        style={{ background: c.card, border: `1px solid ${c.accent}`, color: c.accent }}
+                        aria-label={`删除 ${seg.text} 的释义`}
+                      >
+                        ×
+                      </button>
+                    )}
+                  </span>
+                ) : (
+                  <VocabLinkedText key={i} text={seg.text} matcher={vocabMatcher} excludedIds={vocabMastered} onOpen={onOpenVocab} />
+                ),
+              )
+            ) : (
+              <VocabLinkedText
+                text={cue.en}
+                matcher={vocabMatcher}
+                excludedIds={vocabMastered}
+                tokens={tokens}
+                onOpen={onOpenVocab}
+              />
+            )}
           </p>
         ) : (
           <p className="text-[13px] italic" style={{ color: c.fgMuted }}>
@@ -174,6 +223,14 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [vocabMastered, setVocabMastered] = useState<Set<string>>(() => loadVocabProgress().mastered);
   const [activeVocabCard, setActiveVocabCard] = useState<VocabCardAnchor | null>(null);
   const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
+  const [activeShowId, setActiveShowId] = useState("");
+  const [annotations, setAnnotations] = useState<MediaAnnotation[]>([]);
+  const selection = useSelectionTranslate({
+    contentKey: `shows:${activeShowId}`,
+    chunkContext: activeTitle,
+    source: "shows",
+    onAnnotationsChange: setAnnotations,
+  });
 
   const videoStageRef = useRef<HTMLDivElement | null>(null);
   const playerBoundsRef = useRef<HTMLDivElement | null>(null);
@@ -236,6 +293,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape" && cssLandscapeFs) {
         setCssLandscapeFs(false);
+    setActiveShowId("");
+    setAnnotations([]);
         return;
       }
       if (activeVocabCard || isTypingTarget(event.target) || event.metaKey || event.ctrlKey || event.altKey) return;
@@ -288,6 +347,16 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   const activeCue = activeCueIndex >= 0 ? cues[activeCueIndex] : null;
   const anyFullscreen = isFullscreen || cssLandscapeFs;
+
+  const annotationsByLine = useMemo(() => {
+    const map = new Map<string, MediaAnnotation[]>();
+    for (const ann of annotations) {
+      const bucket = map.get(ann.lineId) ?? [];
+      bucket.push(ann);
+      map.set(ann.lineId, bucket);
+    }
+    return map;
+  }, [annotations]);
 
   const cueTokensById = useMemo(() => {
     const map = new Map<string, VocabToken[]>();
@@ -392,6 +461,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   async function toggleStageFullscreen() {
     if (cssLandscapeFs) {
       setCssLandscapeFs(false);
+    setActiveShowId("");
+    setAnnotations([]);
       return;
     }
     const fsDoc = document as Document & {
@@ -468,6 +539,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     flushPlaybackPosition();
     pendingSeekSecRef.current = null;
     activeShowIdRef.current = item.id;
+    setActiveShowId(item.id);
+    setAnnotations(loadMediaAnnotations(`shows:${item.id}`));
     setStatusMessage("");
     setVideoSrc(resolveMediaUrl(item.videoUrl));
     setCropBottom(item.cropBottom || 0);
@@ -496,6 +569,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       el.load();
     }
     setCssLandscapeFs(false);
+    setActiveShowId("");
+    setAnnotations([]);
     setVideoSrc("");
     setActiveTitle("未选择视频");
     setCropBottom(0);
@@ -897,8 +972,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   vocabMatcher={vocabMatcher}
                   vocabMastered={vocabMastered}
                   tokens={cueTokensById.get(cue.id)}
+                  annotations={annotationsByLine.get(cue.id)}
                   onJump={jumpToCue}
                   onOpenVocab={openVocabCard}
+                  onCaptureSelection={() => void selection.capture(cue.id, cue.en)}
+                  onRemoveAnnotation={(selectedText, startIndex) => selection.removeNote(cue.id, selectedText, startIndex)}
                 />
               ))
             )}
@@ -1109,6 +1187,17 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         onClose={() => setActiveVocabCard(null)}
         onToggleBookmark={toggleVocabCardBookmark}
         onToggleMastered={toggleVocabCardMastered}
+      />
+      <SelectionPopup
+        c={c}
+        pending={selection.pending}
+        busy={selection.busy}
+        chunkSaved={selection.chunkSaved}
+        message={selection.message}
+        onChangeTranslation={selection.setTranslation}
+        onAnnotate={selection.addAnnotation}
+        onSaveChunk={selection.saveAsChunk}
+        onClose={selection.close}
       />
     </div>
   );

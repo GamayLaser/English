@@ -1321,7 +1321,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                 标注在文中
               </EnglishButton>
               <EnglishButton variant="secondary" c={c} disabled={busy || !pending.translation || chunkSaved} onClick={saveSelectionAsChunk}>
-                {chunkSaved ? "已存语块 ✓" : "收藏语块"}
+                {chunkSaved ? "已收藏 ✓" : "加入收藏"}
               </EnglishButton>
               <EnglishButton variant="ghost" c={c} onClick={() => setPending(null)}>
                 关闭

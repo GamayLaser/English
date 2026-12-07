@@ -1,4 +1,4 @@
-import { memo, useCallback, useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode, type Ref, type RefObject } from "react";
+import { memo, useCallback, useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type ReactNode, type Ref, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { VocabLinkedText } from "../english/VocabCardPopover";
@@ -397,23 +397,9 @@ export function ReaderToolDivider({ c }: { c: ThemeColors }) {
   return <div className="my-0.5 h-px w-full" style={{ background: c.borderSub }} aria-hidden="true" />;
 }
 
-/** 阅读器、影视工具栏共用的浮动按钮尺寸与拖拽边界。 */
-const TOOL_FAB_SIZE = 40;
 const TOOL_FAB_EDGE = 10;
-/** 贴边收起的竖条尺寸（别太窄，保证好点）。 */
-const TOOL_DOCK_WIDTH = 20;
-const TOOL_DOCK_HEIGHT = 64;
-const TOOL_EDGE_LOCK = 56;
-const TOOL_PANEL_WIDTH = 150;
-const TOOL_PANEL_GAP = 10;
-const TOOL_FAB_POS_KEY = "workspace:tool-fab-pos-v1";
 
 type ToolBounds = { left: number; right: number; top: number; bottom: number };
-type ToolPosition = { x: number; y: number };
-
-function clampNumber(value: number, min: number, max: number) {
-  return Math.min(Math.max(value, min), Math.max(min, max));
-}
 
 function viewportBounds(): ToolBounds {
   const w = typeof window === "undefined" ? 1280 : window.innerWidth;
@@ -421,7 +407,7 @@ function viewportBounds(): ToolBounds {
   return { left: TOOL_FAB_EDGE, right: w - TOOL_FAB_EDGE, top: TOOL_FAB_EDGE, bottom: h - TOOL_FAB_EDGE };
 }
 
-/** PC 端把按钮限制在正文/书页范围内，而不是贴到窗口边缘；左右不留内缩，收起时才能真正贴到最边上。 */
+/** PC 端把按钮限制在正文/书页范围内，而不是贴到窗口边缘。 */
 function measureToolBounds(element: HTMLElement | null): ToolBounds {
   const base = viewportBounds();
   if (!element) return base;
@@ -433,26 +419,6 @@ function measureToolBounds(element: HTMLElement | null): ToolBounds {
     top: Math.max(base.top, rect.top + 16),
     bottom: Math.min(base.bottom, rect.bottom - 16),
   };
-}
-
-function clampToolPosition(position: ToolPosition, bounds: ToolBounds): ToolPosition {
-  return {
-    x: clampNumber(position.x, bounds.left, bounds.right - TOOL_FAB_SIZE),
-    y: clampNumber(position.y, bounds.top, bounds.bottom - TOOL_FAB_SIZE),
-  };
-}
-
-function readStoredFabPosition(): ToolPosition | null {
-  try {
-    const raw = localStorage.getItem(TOOL_FAB_POS_KEY);
-    if (!raw) return null;
-    const parsed = JSON.parse(raw) as { x?: unknown; y?: unknown };
-    if (typeof parsed.x !== "number" || typeof parsed.y !== "number") return null;
-    if (!Number.isFinite(parsed.x) || !Number.isFinite(parsed.y)) return null;
-    return { x: parsed.x, y: parsed.y };
-  } catch {
-    return null;
-  }
 }
 
 /** 两根推子（横轨 + 竖把手）的「操作台」图标，小尺寸下依然清晰。 */
@@ -468,15 +434,6 @@ function ToolSlidersIcon() {
   );
 }
 
-/** 贴边竖条上的方向箭头：朝内容一侧，提示「拉出来」。 */
-function ToolPullIcon({ side }: { side: "left" | "right" }) {
-  return (
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <polyline points={side === "right" ? "14.5 6 9 12 14.5 18" : "9.5 6 15 12 9.5 18"} />
-    </svg>
-  );
-}
-
 function ToolCloseIcon() {
   return (
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" aria-hidden="true">
@@ -486,8 +443,8 @@ function ToolCloseIcon() {
 }
 
 /**
- * 阅读/影视页的操作栏入口：收起态是一枚可拖动的小圆钮（纯图标、不带文字），
- * 位置会记住且始终限制在正文（书页）范围内；点一下在圆钮旁浮出操作面板。
+ * 阅读/影视页的操作栏入口：固定位置轻量胶囊（「设置」），
+ * 避免拖拽误触；点击展开分块清晰的操作面板，移动端在右下角便于单手操作。
  */
 export function ReaderToolDock({
   c,
@@ -505,51 +462,13 @@ export function ReaderToolDock({
   children: ReactNode;
 }) {
   const [bounds, setBounds] = useState<ToolBounds>(viewportBounds);
-  const [pos, setPosState] = useState<ToolPosition>(() => {
-    const base = viewportBounds();
-    const narrow = typeof window !== "undefined" && window.innerWidth < 1024;
-    // 手机屏上正文铺满纸面，默认落到右下角（翻页条上方），避免压在句子中间。
-    const fallback = {
-      x: base.right - TOOL_FAB_SIZE,
-      y: narrow ? base.bottom - TOOL_FAB_SIZE - 64 : base.top + (base.bottom - base.top) * 0.32,
-    };
-    return clampToolPosition(readStoredFabPosition() ?? fallback, base);
-  });
-  const posRef = useRef(pos);
-  const boundsRefState = useRef(bounds);
-  const [dragging, setDragging] = useState(false);
-  const [docked, setDocked] = useState<"left" | "right" | null>(null);
-  const [panelHeight, setPanelHeight] = useState(0);
-  const dragRef = useRef<{
-    pointerId: number;
-    startX: number;
-    startY: number;
-    originX: number;
-    originY: number;
-    moved: boolean;
-    fromDock: boolean;
-  } | null>(null);
-
-  const setPos = (next: ToolPosition) => {
-    posRef.current = next;
-    setPosState(next);
-  };
-
-  // 面板打开期间不收成竖条。
-  useEffect(() => {
-    if (drawerOpen) setDocked(null);
-  }, [drawerOpen]);
 
   const refreshBounds = useCallback(() => {
-    const next = measureToolBounds(boundsRef?.current ?? null);
-    boundsRefState.current = next;
-    setBounds(next);
-    setPos(clampToolPosition(posRef.current, next));
+    setBounds(measureToolBounds(boundsRef?.current ?? null));
   }, [boundsRef]);
 
   useLayoutEffect(() => {
     refreshBounds();
-    // 书页布局（双页/单页切换）会在首帧后才稳定，补一次测量。
     const timer = window.setTimeout(refreshBounds, 260);
     window.addEventListener("resize", refreshBounds);
     return () => {
@@ -557,17 +476,6 @@ export function ReaderToolDock({
       window.removeEventListener("resize", refreshBounds);
     };
   }, [refreshBounds]);
-
-  useLayoutEffect(() => {
-    if (!drawerOpen) return;
-    const el = drawerRef.current;
-    if (!el) return;
-    const measure = () => setPanelHeight(el.offsetHeight);
-    measure();
-    const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(measure);
-    observer?.observe(el);
-    return () => observer?.disconnect();
-  }, [drawerOpen, drawerRef]);
 
   useEffect(() => {
     if (!drawerOpen) return;
@@ -587,103 +495,17 @@ export function ReaderToolDock({
     };
   }, [drawerOpen, onDrawerOpenChange]);
 
-  const onFabPointerDown = (event: ReactPointerEvent<HTMLButtonElement>) => {
-    if (event.pointerType === "mouse" && event.button !== 0) return;
-    event.currentTarget.setPointerCapture?.(event.pointerId);
-    const rect = event.currentTarget.getBoundingClientRect();
-    dragRef.current = {
-      pointerId: event.pointerId,
-      startX: event.clientX,
-      startY: event.clientY,
-      originX: rect.left,
-      originY: rect.top,
-      moved: false,
-      fromDock: docked !== null,
-    };
-    setDragging(true);
-  };
-
-  const onFabPointerMove = (event: ReactPointerEvent<HTMLButtonElement>) => {
-    const drag = dragRef.current;
-    if (!drag || drag.pointerId !== event.pointerId) return;
-    const dx = event.clientX - drag.startX;
-    const dy = event.clientY - drag.startY;
-    if (!drag.moved && Math.hypot(dx, dy) < 4) return;
-    drag.moved = true;
-    // 从竖条往外拖就还原成圆钮，避免吸上去之后动不了。
-    if (drag.fromDock) setDocked(null);
-    setPos(clampToolPosition({ x: drag.originX + dx, y: drag.originY + dy }, boundsRefState.current));
-  };
-
-  const finishDrag = (event: ReactPointerEvent<HTMLButtonElement>, cancelled = false) => {
-    const drag = dragRef.current;
-    if (!drag || drag.pointerId !== event.pointerId) return;
-    dragRef.current = null;
-    setDragging(false);
-    if (cancelled) return;
-    if (!drag.moved) {
-      if (drag.fromDock) {
-        setDocked(null);
-        onDrawerOpenChange(true);
-      } else {
-        onDrawerOpenChange(!drawerOpen);
-      }
-      return;
-    }
-    const area = boundsRefState.current;
-    const current = posRef.current;
-    const nearLeft = current.x - area.left <= TOOL_EDGE_LOCK;
-    const nearRight = area.right - (current.x + TOOL_FAB_SIZE) <= TOOL_EDGE_LOCK;
-    const side = nearLeft ? "left" : nearRight ? "right" : null;
-    if (side) {
-      // 松手立即贴到最边上，并收成竖条。
-      setPos({
-        x: side === "left" ? area.left : area.right - TOOL_FAB_SIZE,
-        y: current.y,
-      });
-      setDocked(side);
-    } else {
-      setDocked(null);
-    }
-    try {
-      localStorage.setItem(TOOL_FAB_POS_KEY, JSON.stringify(posRef.current));
-    } catch {}
-  };
-
-  const isDocked = docked !== null;
-  const dockHeight = Math.min(TOOL_DOCK_HEIGHT, Math.max(TOOL_FAB_SIZE, bounds.bottom - bounds.top));
-  const dockTop = clampNumber(
-    pos.y - (dockHeight - TOOL_FAB_SIZE) / 2,
-    bounds.top,
-    Math.max(bounds.top, bounds.bottom - dockHeight),
-  );
-  const fabWidth = isDocked ? TOOL_DOCK_WIDTH : TOOL_FAB_SIZE;
-  const fabHeight = isDocked ? dockHeight : TOOL_FAB_SIZE;
-  const fabLeft = isDocked ? (docked === "right" ? bounds.right - TOOL_DOCK_WIDTH : bounds.left) : pos.x;
-  const fabTop = isDocked ? dockTop : pos.y;
-  const fabRadius = isDocked ? (docked === "right" ? "10px 0 0 10px" : "0 10px 10px 0") : "9999px";
-
-  const panelSpan = bounds.right - bounds.left;
-  const effectivePanelWidth = Math.min(TOOL_PANEL_WIDTH, Math.max(120, panelSpan));
-  const panelFitsRight =
-    fabLeft + fabWidth + TOOL_PANEL_GAP + effectivePanelWidth <= bounds.right;
-  const panelLeftPreferred = panelFitsRight
-    ? fabLeft + fabWidth + TOOL_PANEL_GAP
-    : fabLeft - TOOL_PANEL_GAP - effectivePanelWidth;
-  const panelLeft = clampNumber(
-    panelLeftPreferred,
-    bounds.left,
-    Math.max(bounds.left, bounds.right - effectivePanelWidth),
-  );
-  const estimatedPanelHeight = panelHeight || 280;
-  const panelTop = clampNumber(
-    fabTop + fabHeight / 2 - estimatedPanelHeight / 2,
-    bounds.top,
-    Math.max(bounds.top, bounds.bottom - estimatedPanelHeight),
-  );
-  const panelMaxHeight = Math.max(160, bounds.bottom - panelTop);
-
   if (typeof document === "undefined") return null;
+
+  const isNarrow = typeof window !== "undefined" && window.innerWidth < 768;
+  const rightOffset = isNarrow ? 12 : Math.max(12, window.innerWidth - bounds.right + 10);
+  const triggerBottom = isNarrow ? 76 : undefined;
+  const triggerTop = isNarrow ? undefined : Math.max(68, bounds.top + 8);
+  const panelTop = isNarrow ? undefined : (triggerTop ?? 68) + 46;
+  const panelBottom = isNarrow ? 124 : undefined;
+  const panelMaxHeight = isNarrow
+    ? Math.max(200, window.innerHeight - 148)
+    : Math.max(200, bounds.bottom - (panelTop ?? 114) - 12);
 
   return createPortal(
     <>
@@ -691,54 +513,34 @@ export function ReaderToolDock({
         type="button"
         data-tool-float
         data-open={drawerOpen ? "true" : undefined}
-        data-dragging={dragging ? "true" : undefined}
-        data-docked={isDocked ? docked ?? undefined : undefined}
-        aria-label={isDocked ? "展开操作栏" : drawerOpen ? "收起操作栏" : "打开操作栏"}
+        aria-label={drawerOpen ? "收起阅读设置" : "打开阅读设置"}
         aria-expanded={drawerOpen}
-        title={
-          isDocked
-            ? "点击展开操作栏，往外拖可拿开"
-            : drawerOpen
-              ? "收起操作栏"
-              : "打开操作栏（拖到左右边缘松手会自动贴边收起）"
-        }
-        onPointerDown={onFabPointerDown}
-        onPointerMove={onFabPointerMove}
-        onPointerUp={(event) => finishDrag(event)}
-        onPointerCancel={(event) => finishDrag(event, true)}
-        className="zen-tool-fab fixed z-[60] grid touch-none select-none place-items-center"
+        onClick={() => onDrawerOpenChange(!drawerOpen)}
+        className="zen-tool-fab fixed z-[60] inline-flex h-10 items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold shadow-lg transition-transform active:scale-95 cursor-pointer select-none"
         style={{
-          left: fabLeft,
-          top: fabTop,
-          width: fabWidth,
-          height: fabHeight,
-          borderRadius: fabRadius,
-          cursor: isDocked ? "pointer" : dragging ? "grabbing" : "grab",
-          background: "var(--fab-bg)",
-          color: "var(--fab-fg)",
-          // 贴边那一条不描边，和纸页边缘融为一体。
-          borderTop: "1px solid var(--fab-border)",
-          borderBottom: "1px solid var(--fab-border)",
-          borderLeft: isDocked && docked === "left" ? "none" : "1px solid var(--fab-border)",
-          borderRight: isDocked && docked === "right" ? "none" : "1px solid var(--fab-border)",
-          boxShadow: dragging
-            ? "0 0 0 6px var(--accent-soft), 0 18px 34px -14px rgba(0, 0, 0, 0.5)"
-            : "var(--fab-shadow)",
+          right: rightOffset,
+          top: triggerTop,
+          bottom: triggerBottom,
+          background: drawerOpen ? c.accent : "var(--fab-bg)",
+          color: drawerOpen ? c.accentFg : "var(--fab-fg)",
+          border: `1px solid ${drawerOpen ? c.accent : "var(--fab-border)"}`,
+          boxShadow: "var(--fab-shadow)",
         }}
       >
-        {isDocked ? <ToolPullIcon side={docked ?? "right"} /> : drawerOpen ? <ToolCloseIcon /> : <ToolSlidersIcon />}
+        {drawerOpen ? <ToolCloseIcon /> : <ToolSlidersIcon />}
+        <span>{drawerOpen ? "收起" : "设置"}</span>
       </button>
       {drawerOpen && (
         <div
           ref={drawerRef}
           data-tool-float
           role="dialog"
-          aria-label="操作栏"
-          className="zen-tool-panel zen-no-scrollbar fixed z-[61] flex flex-col gap-1 overflow-y-auto rounded-2xl p-1.5"
+          aria-label="阅读与播放设置"
+          className="zen-tool-panel zen-no-scrollbar fixed z-[61] flex w-[216px] flex-col gap-1.5 overflow-y-auto rounded-2xl p-2.5 shadow-2xl"
           style={{
-            left: panelLeft,
+            right: rightOffset,
             top: panelTop,
-            width: effectivePanelWidth,
+            bottom: panelBottom,
             maxHeight: panelMaxHeight,
           }}
         >

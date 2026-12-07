@@ -31,34 +31,20 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
     icon: ICONS.word,
     items: [
       { to: "/words", label: "单词", icon: ICONS.word },
-      { to: "/phrases", label: "词组", icon: ICONS.phrase },
+      { to: "/phrases", label: "短语", icon: ICONS.phrase },
       { to: "/sentences", label: "句子", icon: ICONS.sentence },
     ],
   },
   {
-    title: "小说",
+    title: "视听",
     icon: ICONS.reading,
-    items: [{ to: "/reading", label: "小说", icon: ICONS.reading }],
-  },
-  {
-    title: "影视",
-    icon: ICONS.shows,
-    items: [{ to: "/shows", label: "影视", icon: ICONS.shows }],
-  },
-  {
-    title: "播客",
-    icon: ICONS.podcasts,
-    items: [{ to: "/podcasts", label: "播客", icon: ICONS.podcasts }],
-  },
-  {
-    title: "赖世雄",
-    icon: ICONS.listening,
-    items: [{ to: "/american-english", label: "赖世雄", icon: ICONS.listening }],
-  },
-  {
-    title: "EnglishPod",
-    icon: ICONS.listening,
-    items: [{ to: "/englishpod", label: "EnglishPod", icon: ICONS.listening }],
+    items: [
+      { to: "/reading", label: "小说", icon: ICONS.reading },
+      { to: "/shows", label: "影视", icon: ICONS.shows },
+      { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
+      { to: "/american-english", label: "赖世雄", icon: ICONS.listening },
+      { to: "/englishpod", label: "EnglishPod", icon: ICONS.listening },
+    ],
   },
   {
     title: "训练",
@@ -85,12 +71,12 @@ const MOBILE_NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
     title: "词汇",
     items: [
       { to: "/words", label: "单词", icon: ICONS.word },
-      { to: "/phrases", label: "词组", icon: ICONS.phrase },
+      { to: "/phrases", label: "短语", icon: ICONS.phrase },
       { to: "/sentences", label: "句子", icon: ICONS.sentence },
     ],
   },
   {
-    title: "精读与视听",
+    title: "视听",
     items: [
       { to: "/reading", label: "小说", icon: ICONS.reading },
       { to: "/shows", label: "影视", icon: ICONS.shows },

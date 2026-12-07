@@ -23,24 +23,66 @@ import {
   upsertWrongBookItem,
   type TranslationPracticeSession,
 } from "../features/english/storage";
-import type { Evaluation, PracticeQuestion } from "../features/english/types";
+import { loadCategoryEntries } from "../features/vocab/vocabStore";
+import { workspaceStorage } from "../features/persistence/privateWorkspaceStore";
+import type { Evaluation, PracticeQuestion, Sentence } from "../features/english/types";
 import type { ThemeColors } from "../types";
 
-type PracticeSourceFilter = "smart" | "chunks" | "builtin";
+type PracticeSourceFilter = "smart" | "chunks" | "random";
 
-function buildQuestionBatch(directionMode: PracticeDirectionMode = "zh2en", sourceFilter: PracticeSourceFilter = "smart") {
+const TRANSLATION_RESET_FLAG = "english:translation-reset-v3";
+const SEEN_SENTENCES_KEY = "english:translation-seen-ids-v3";
+
+function loadSeenSentenceIds(): Set<string> {
+  try {
+    const raw = JSON.parse(workspaceStorage.getItem(SEEN_SENTENCES_KEY) ?? "[]") as unknown;
+    return new Set(Array.isArray(raw) ? raw.filter((x): x is string => typeof x === "string") : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function recordSeenSentenceId(id: string) {
+  const seen = loadSeenSentenceIds();
+  seen.add(id);
+  const arr = [...seen];
+  if (arr.length > 9500) arr.splice(0, arr.length - 9500);
+  workspaceStorage.setItem(SEEN_SENTENCES_KEY, JSON.stringify(arr));
+}
+
+function resetLegacyTranslationStateOnce() {
+  if (typeof window === "undefined") return;
+  if (workspaceStorage.getItem(TRANSLATION_RESET_FLAG)) return;
+  clearTranslationPracticeSession();
+  saveSchedulerHistory({ groupsCreated: 0, reviewsAssigned: 0 });
+  workspaceStorage.removeItem(SEEN_SENTENCES_KEY);
+  workspaceStorage.setItem(TRANSLATION_RESET_FLAG, "1");
+}
+
+function buildQuestionBatch(
+  directionMode: PracticeDirectionMode = "en2zh",
+  sourceFilter: PracticeSourceFilter = "smart",
+  sentencePool: Sentence[] = loadSentenceLibrary(),
+) {
+  const seen = loadSeenSentenceIds();
+  const hasZhPool = sentencePool.filter((s) => Boolean(s.zh?.trim()));
+  const basePool = directionMode === "en2zh" ? sentencePool : hasZhPool.length > 0 ? hasZhPool : loadSentenceLibrary();
+  const unseenPool = basePool.filter((s) => !seen.has(s.id));
+  const activePool = unseenPool.length >= 20 ? unseenPool : basePool;
+
   const history = loadSchedulerHistory();
   const baseQuestions = createPracticeSet({
-    library: loadSentenceLibrary(),
-    wrongBook: loadWrongBook(),
+    library: activePool,
+    wrongBook: sourceFilter === "random" ? [] : loadWrongBook(),
     ...history,
     directionMode,
   });
+
   const chunkQuestions: PracticeQuestion[] = loadUserChunks()
-    .filter((ch) => !ch.mastered && ch.en.trim() && ch.zh.trim())
+    .filter((ch) => !ch.mastered && ch.en.trim() && (directionMode === "en2zh" || ch.zh.trim()))
     .slice(0, sourceFilter === "chunks" ? 20 : 3)
     .map((ch, idx) => ({
-      sentence: { id: `chunk:${ch.id}`, en: ch.en, zh: ch.zh, source: "imported" },
+      sentence: { id: `chunk:${ch.id}`, en: ch.en, zh: ch.zh || ch.en, source: "imported" },
       direction: directionMode === "en2zh" ? "en2zh" : directionMode === "mixed" && idx % 2 === 1 ? "en2zh" : "zh2en",
       kind: "review" as const,
       previousIssues: [],
@@ -52,6 +94,7 @@ function buildQuestionBatch(directionMode: PracticeDirectionMode = "zh2en", sour
       : sourceFilter === "smart" && chunkQuestions.length > 0
         ? [...chunkQuestions, ...baseQuestions.slice(0, Math.max(1, baseQuestions.length - chunkQuestions.length))]
         : baseQuestions;
+
   saveSchedulerHistory({
     groupsCreated: history.groupsCreated + 1,
     reviewsAssigned: history.reviewsAssigned + questions.filter((item) => item.kind === "review").length,
@@ -59,15 +102,20 @@ function buildQuestionBatch(directionMode: PracticeDirectionMode = "zh2en", sour
   return questions;
 }
 
-function createSession(directionMode: PracticeDirectionMode = "zh2en", sourceFilter: PracticeSourceFilter = "smart"): TranslationPracticeSession {
-  return { questions: buildQuestionBatch(directionMode, sourceFilter), index: 0, answer: "", attempts: [], evaluation: null };
+function createSession(
+  directionMode: PracticeDirectionMode = "en2zh",
+  sourceFilter: PracticeSourceFilter = "smart",
+  sentencePool?: Sentence[],
+): TranslationPracticeSession {
+  return { questions: buildQuestionBatch(directionMode, sourceFilter, sentencePool), index: 0, answer: "", attempts: [], evaluation: null };
 }
 
 function loadOrCreateSession(): TranslationPracticeSession {
+  resetLegacyTranslationStateOnce();
   const session = loadTranslationPracticeSession();
   if (session && session.questions.length > 0 && session.index < session.questions.length) return session;
   clearTranslationPracticeSession();
-  return createSession();
+  return createSession("en2zh", "smart");
 }
 
 export default function TranslationPage({ c }: { c: ThemeColors }) {
@@ -79,11 +127,41 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [holdAdvance, setHoldAdvance] = useState(false);
-  const [directionMode, setDirectionMode] = useState<PracticeDirectionMode>("zh2en");
+  const [directionMode, setDirectionMode] = useState<PracticeDirectionMode>("en2zh");
   const [sourceFilter, setSourceFilter] = useState<PracticeSourceFilter>("smart");
+  const [sentencePool, setSentencePool] = useState<Sentence[]>(() => loadSentenceLibrary());
   const answerInputRef = useRef<HTMLTextAreaElement>(null);
   const current = questions[index];
   useStudyActivity({ module: "translation", contentId: current?.sentence.id ?? "", title: current?.sentence.en ?? "", enabled: Boolean(answer.trim()) });
+
+  useEffect(() => {
+    let active = true;
+    loadCategoryEntries("sentences")
+      .then((entries) => {
+        if (!active || !entries.length) return;
+        const mapped: Sentence[] = entries
+          .filter((item) => item.word?.trim())
+          .map((item) => ({
+            id: item.id,
+            en: item.word.trim(),
+            zh: /[\u4e00-\u9fff]/.test(item.definition || "") ? item.definition.trim() : "",
+            source: "imported",
+          }));
+        if (!mapped.length) return;
+        setSentencePool(mapped);
+        setPractice((prev) => {
+          const isInitialBuiltIn = prev.questions.every((q) => q.sentence.id.startsWith("greetings-"));
+          if (!isInitialBuiltIn || prev.attempts.length > 0) return prev;
+          const fresh = createSession(directionMode, sourceFilter, mapped);
+          saveTranslationPracticeSession(fresh);
+          return fresh;
+        });
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useEffect(() => {
     if (!wrongIdParam) return;
@@ -147,6 +225,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         occurredAt: attempt.completedAt, score: result.score, verdict: result.verdict, details: { prompt: current.direction === "en2zh" ? current.sentence.en : current.sentence.zh, answer, feedback: result.feedback, kind: current.kind } }, owner);
       replacePractice({ ...practice, attempts: [...attempts, attempt].slice(-50), evaluation: result });
       recordSentenceAttempt(current.sentence.id, result.score, attempt.completedAt);
+      recordSeenSentenceId(current.sentence.id);
       const isChunkItem = current.sentence.id.startsWith("chunk:");
       if (result.verdict === "needs_improvement" || (current.kind === "review" && !isChunkItem)) {
         upsertWrongBookItem(attempt);
@@ -160,7 +239,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
 
   function next() {
     if (index + 1 >= questions.length) {
-      const nextBatch = buildQuestionBatch(directionMode, sourceFilter);
+      const nextBatch = buildQuestionBatch(directionMode, sourceFilter, sentencePool);
       replacePractice({
         ...practice,
         questions: nextBatch,
@@ -176,7 +255,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
 
   function switchSettings(nextDir = directionMode, nextSource = sourceFilter) {
     replacePractice({
-      ...createSession(nextDir, nextSource),
+      ...createSession(nextDir, nextSource, sentencePool),
       attempts,
     });
     setMessage("");
@@ -239,9 +318,9 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               className="shrink-0"
               buttonClassName="!h-9 !rounded-xl !text-xs"
               options={[
-                { value: "smart", label: "智能调度" },
-                { value: "chunks", label: "收藏优先" },
-                { value: "builtin", label: "内置句库" },
+                { value: "smart", label: "每日推荐" },
+                { value: "chunks", label: "专练收藏" },
+                { value: "random", label: "随机刷句" },
               ]}
               onChange={(next) => {
                 const s = next as PracticeSourceFilter;
@@ -260,7 +339,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         }
       />
 
-      <div className="grid gap-3 sm:gap-4 lg:grid-cols-2 lg:items-start">
+      <div className="mx-auto flex w-full max-w-3xl flex-col gap-3 sm:gap-4">
         {/* 题面 */}
         <Card c={c} data-testid="translation-prompt">
           <div className="flex min-h-[168px] flex-col justify-center px-4 py-8 text-center sm:px-8 sm:py-10">

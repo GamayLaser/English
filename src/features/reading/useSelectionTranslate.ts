@@ -61,10 +61,13 @@ export function useSelectionTranslate({
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [pending, close]);
 
+  const lastCapturedRef = useRef("");
+
   const capture = useCallback(async (lineId: string, sourceText: string) => {
     const selection = window.getSelection();
     const selectedText = (selection?.toString() ?? "").replace(/\s+/g, " ").trim();
     if (!selectedText || !selection?.rangeCount) {
+      lastCapturedRef.current = "";
       setPending(null);
       setMessage("");
       return;
@@ -81,10 +84,12 @@ export function useSelectionTranslate({
     const end = anchor(selection.focusNode);
     // 只在同一行英文里取词，中文译文行不触发。
     if (start.lineId !== lineId || end.lineId !== lineId || !start.inEnglish || !end.inEnglish) {
-      setPending(null);
-      setMessage("");
       return;
     }
+
+    const sig = `${lineId}:${selectedText}`;
+    if (sig === lastCapturedRef.current) return;
+    lastCapturedRef.current = sig;
 
     const range = selection.getRangeAt(0);
     const rect = range.getBoundingClientRect();
@@ -111,6 +116,32 @@ export function useSelectionTranslate({
       setBusy(false);
     }
   }, []);
+
+  // 移动端长按选词不会触发 onMouseUp，通过 selectionchange 防抖自动捕获。
+  useEffect(() => {
+    let timer: number | null = null;
+    const onSelectionChange = () => {
+      if (timer !== null) window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        const sel = window.getSelection();
+        const text = (sel?.toString() ?? "").replace(/\s+/g, " ").trim();
+        if (!text || !sel?.rangeCount) return;
+        const node = sel.anchorNode;
+        const el = node instanceof Element ? node : node?.parentElement ?? null;
+        const lineEl = el?.closest<HTMLElement>("[data-transcript-line]");
+        const enEl = el?.closest<HTMLElement>("[data-cue-en]");
+        if (!lineEl || !enEl) return;
+        const lineId = lineEl.dataset.transcriptLine;
+        const sourceText = (enEl.textContent ?? "").replace(/\s+/g, " ").trim();
+        if (lineId && sourceText) void capture(lineId, sourceText);
+      }, 280);
+    };
+    document.addEventListener("selectionchange", onSelectionChange);
+    return () => {
+      if (timer !== null) window.clearTimeout(timer);
+      document.removeEventListener("selectionchange", onSelectionChange);
+    };
+  }, [capture]);
 
   const setTranslation = useCallback((value: string) => {
     setPending((current) => (current ? { ...current, translation: value } : current));

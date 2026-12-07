@@ -62,7 +62,7 @@ const NOVEL_LAST_CHAPTER_CACHE_KEY = "novel:last-chapter-cache-v4";
 const CHAPTER_CACHE = new Map<string, NovelChapterContent>();
 const CHAPTER_PROMISES = new Map<string, Promise<NovelChapterContent>>();
 // Bust HTTP caches together with the revised text and matching audio timelines.
-const NOVEL_DATA_REVISION = "20261203-bilingual-1";
+const NOVEL_DATA_REVISION = "20261207-title-zh-v2";
 let indexCache: NovelIndex | null = null;
 let indexPromise: Promise<NovelIndex> | null = null;
 const BOOK_CHAPTER_PREFIX = /^Book (?:One|Two|Three|Four|Five|Six) · Chapter \d+:\s*/i;

@@ -103,44 +103,14 @@ const CATEGORY_THEME_IDS: Array<{ label: string; ids: string[] }> = [
   },
 ];
 
-/** 句子情境：按交际场景重新划分为 6 组。 */
-const SENTENCE_TOPIC_THEMES: Array<{ label: string; pattern: RegExp }> = [
-  { label: "沟通与交际", pattern: /greeting|introduction|chat|help|request|reply|refus|opinion|discussion|phone|message/i },
-  { label: "日常生活与消费", pattern: /home|daily|food|dining|shopping|service|money|bank|time|plan|delivery/i },
-  { label: "出行与安全", pattern: /travel|direction|hotel|airport|flight|weather|outdoor|public places|safety|emergenc/i },
-  { label: "工作与学习", pattern: /work|collaborat|learning|understanding|professional|training/i },
-  { label: "健康与情绪", pattern: /health|appointment|feeling|support/i },
-  { label: "行业场景（外贸 / 美容）", pattern: /customer|quote|order|shipping|trade|after-sales|beauty|equipment|installation|troubleshoot/i },
-];
-
 function cleanTopicLabel(topic: string): string {
   return topic.replace(/^Ch\d+-\d+\s*/i, "").trim() || topic;
 }
 
 function groupSentenceTopics(topics: string[]): CategoryOptionGroup[] {
-  const buckets = SENTENCE_TOPIC_THEMES.map((theme) => ({ label: theme.label, options: [] as CategoryOption[] }));
-  const chapterMap = new Map<string, CategoryOption[]>();
-  const rest: CategoryOption[] = [];
-  for (const topic of topics) {
-    const option = { value: topic, label: cleanTopicLabel(topic) };
-    const chMatch = /^(Ch\d+)/i.exec(topic);
-    if (chMatch) {
-      const chKey = chMatch[1].toUpperCase();
-      const arr = chapterMap.get(chKey) ?? [];
-      arr.push(option);
-      chapterMap.set(chKey, arr);
-      continue;
-    }
-    const idx = SENTENCE_TOPIC_THEMES.findIndex((theme) => theme.pattern.test(topic));
-    if (idx >= 0) buckets[idx].options.push(option);
-    else rest.push(option);
-  }
-  const result = buckets.filter((bucket) => bucket.options.length > 0);
-  for (const [chKey, options] of [...chapterMap.entries()].sort()) {
-    result.push({ label: `美国家庭场景 · ${chKey}`, options });
-  }
-  if (rest.length) result.push({ label: "其他情境", options: rest });
-  return result;
+  if (!topics.length) return [];
+  const sorted = [...topics].sort((a, b) => a.localeCompare(b, "zh-CN"));
+  return [{ label: "生活场景", options: sorted.map((topic) => ({ value: topic, label: cleanTopicLabel(topic) })) }];
 }
 
 /** 主题下拉卡片：分组、可搜索、点击外部/Esc 关闭。 */
@@ -487,12 +457,18 @@ const SentenceCardItem = memo(function SentenceCardItem({
         <div className="sentence-tools">
           <button
             type="button"
-            className="vocab-audio-btn"
+            className="vocab-audio-btn relative"
             onClick={() => playVocabEntryAudio(item, 1)}
-            aria-label="朗读句子"
-            title="朗读句子"
+            aria-label={item.audioUrl ? "朗读句子（真人原声）" : "朗读句子（浏览器语音）"}
+            title={item.audioUrl ? "真人原声朗读" : "浏览器语音朗读"}
           >
             <SpeakerSvg size={15} />
+            {!item.audioUrl && (
+              <span
+                className="absolute -top-0.5 -right-0.5 size-2 rounded-full bg-emerald-500 ring-1 ring-white/80"
+                aria-hidden="true"
+              />
+            )}
           </button>
           <button
             type="button"

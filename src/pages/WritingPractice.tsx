@@ -90,8 +90,8 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
           ...topic,
           minWords: 60,
           recommendedWords: 80,
-          prompt: `${topic.prompt}\n必须自然用上这些英文语块：${targetChunks.map((chunk) => chunk.en).join("；")}。全文控制在 60 到 80 词。`,
-          requiredPoints: [...topic.requiredPoints, ...targetChunks.map((chunk) => `使用语块：${chunk.en}`)],
+          prompt: `${topic.prompt}\n必须自然用上这些英文收藏表达：${targetChunks.map((chunk) => chunk.en).join("；")}。全文控制在 60 到 80 词。`,
+          requiredPoints: [...topic.requiredPoints, ...targetChunks.map((chunk) => `使用收藏表达：${chunk.en}`)],
         }
       : topic;
     try {
@@ -131,7 +131,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
               onClick={() => setChunkMode((v) => !v)}
               className="text-xs sm:text-sm"
             >
-              {chunkMode ? "语块造句模式 ✓" : "从收藏出题"}
+              {chunkMode ? "收藏造句模式 ✓" : "从收藏出题"}
             </EnglishButton>
           )}
           {topics.length > 1 && (
@@ -151,7 +151,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
           </p>
           <h3 className="mt-1 text-base sm:text-lg font-semibold leading-snug" style={{ color: c.fg }}>
             {chunkMode
-              ? `用下方 ${targetChunks.length} 个你收藏的语块，写一段 60–80 词的真实生活或工作记录`
+              ? `用下方 ${targetChunks.length} 个你收藏的表达，写一段 60–80 词的真实生活或工作记录`
               : topic.prompt}
           </h3>
         </div>
@@ -163,7 +163,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
         {targetChunks.length > 0 && (
           <div className="mt-3 sm:mt-4 rounded-xl p-2.5 sm:p-3.5 space-y-2" style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}>
             <p className="text-xs font-semibold" style={{ color: c.fgMuted }}>
-              点选插入收藏语块（用上后自动变绿）：
+              点选插入收藏表达（用上后自动变绿）：
             </p>
             <div className="flex flex-wrap gap-1.5 sm:gap-2">
               {targetChunks.map((ch) => {

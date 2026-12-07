@@ -60,6 +60,23 @@ const LEVEL_HINTS: Record<string, string> = {
   advanced: "高级",
 };
 
+function englishPodGroupOf(id: string): string {
+  const m = /(\d{4})$/.exec(id);
+  if (!m) return "all";
+  const n = Number(m[1]);
+  const start = Math.floor((n - 1) / 20) * 20 + 1;
+  return `ep-${start}`;
+}
+
+const ENGLISHPOD_GROUP_OPTIONS = Array.from({ length: 19 }, (_, idx) => {
+  const start = idx * 20 + 1;
+  const end = Math.min(365, start + 19);
+  return {
+    value: `ep-${start}`,
+    label: `${String(start).padStart(3, "0")}–${String(end).padStart(3, "0")}`,
+  };
+});
+
 export default function ListeningPractice({ c }: { c: ThemeColors }) {
   const [params] = useSearchParams();
   const [articles] = useState(loadListeningLibrary);
@@ -74,7 +91,11 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   const [levelFilter, setLevelFilter] = useState("all");
   const [originFilter, setOriginFilter] = useState(() => listeningOrigin(articles.find(item => item.id === id) ?? articles[0]));
   const originArticles = articles.filter(item => originFilter === "all" || listeningOrigin(item) === originFilter);
-  const filteredArticles = originArticles.filter((item) => levelFilter === "all" || listeningCategory(item) === levelFilter);
+  const filteredArticles = originArticles.filter((item) => {
+    if (levelFilter === "all") return true;
+    if (originFilter === "englishpod") return englishPodGroupOf(item.id) === levelFilter;
+    return listeningCategory(item) === levelFilter;
+  });
   const articlePool = filteredArticles;
   const baseArticle = articlePool.find((item) => item.id === id) ?? articlePool[0];
   const course = useCourseLesson(baseArticle?.courseId);
@@ -85,7 +106,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   const [busy, setBusy] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [showTranscript, setShowTranscript] = useState(false);
-  const [instantChecked, setInstantChecked] = useState(false);
+  const [instantChecked, setInstantChecked] = useState(true);
   const [message, setMessage] = useState("");
   const speechPlayingRef = useRef(false);
   useStudyActivity({ module: "listening", contentId: article?.id ?? "", title: article?.title ?? "", enabled: playing || Boolean(progress.draft.trim()) });
@@ -219,18 +240,24 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
             {articles.length > 1 && (
               <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 min-w-0">
                 <SelectDropdown c={c} value={originFilter} ariaLabel="筛选听写来源" className="w-full sm:w-[130px] shrink-0"
-                  options={[{ value: "all", label: "全部来源" }, { value: "american-english", label: "美语从头学" }, { value: "englishpod", label: "EnglishPod 对话" }, ...(articles.some(item => item.source === "imported") ? [{ value: "imported", label: "导入材料" }] : [])]}
+                  options={[{ value: "all", label: "全部来源" }, { value: "american-english", label: "赖世雄" }, { value: "englishpod", label: "EnglishPod" }, ...(articles.some(item => item.source === "imported") ? [{ value: "imported", label: "导入材料" }] : [])]}
                   onChange={value => { setOriginFilter(value); setLevelFilter("all"); const next = articles.find(item => value === "all" || listeningOrigin(item) === value); if (next) setId(next.id); }} />
                 <SelectDropdown
                   c={c}
                   value={levelFilter}
                   ariaLabel="筛选听写类别"
-                  options={LEVEL_OPTIONS.filter(option => option.value === "all" || originArticles.some(item => listeningCategory(item) === option.value))}
-                  className="shrink-0 w-[112px] sm:w-[118px]"
+                  options={
+                    originFilter === "englishpod"
+                      ? [{ value: "all", label: "全部 1-365" }, ...ENGLISHPOD_GROUP_OPTIONS]
+                      : LEVEL_OPTIONS.filter(option => option.value === "all" || originArticles.some(item => listeningCategory(item) === option.value))
+                  }
+                  className="shrink-0 w-[112px] sm:w-[126px]"
                   onChange={(nextLevel) => {
                     const typed = nextLevel as typeof levelFilter;
                     setLevelFilter(typed);
-                    const matching = originArticles.filter((item) => typed === "all" || listeningCategory(item) === typed);
+                    const matching = originArticles.filter((item) =>
+                      typed === "all" || (originFilter === "englishpod" ? englishPodGroupOf(item.id) === typed : listeningCategory(item) === typed),
+                    );
                     if (matching.length && !matching.some((item) => item.id === article.id)) {
                       const nextPending = matching.find((item) => !loadListeningProgress(item.id).evaluation);
                       setId((nextPending ?? matching[0]).id);
@@ -276,7 +303,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
         }
       />
 
-      {article.courseId && <Card c={c} className="p-3.5 sm:p-5">
+      {article.courseId && <Card c={c} className="sticky top-14 z-20 p-3 sm:p-4 shadow-sm" style={{ background: c.card }}>
         {course.loading && <p className="text-sm" style={{ color: c.fgMuted }}>正在加载课程原音与文本…</p>}
         {course.error && <div className="space-y-3"><p role="status" className="text-sm" style={{ color: c.fgMuted }}>{course.error}</p><EnglishButton c={c} variant="secondary" onClick={course.retry}>重试加载</EnglishButton><Link to={article.courseId.startsWith("englishpod-") ? "/englishpod" : "/american-english"} className="ml-3 text-sm underline">查看课程制作状态</Link></div>}
         {course.lesson && <CourseAudio key={course.lesson.id} c={c} lesson={course.lesson} transcript={showTranscript} onPlayingChange={setPlaying} />}
@@ -325,7 +352,6 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                   spellCheck={false}
                   enterKeyHint={index === count - 1 ? "done" : "next"}
                   onChange={(event) => {
-                    setInstantChecked(false);
                     change(index, event.target.value);
                   }}
                   onKeyDown={(event) => {

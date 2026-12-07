@@ -30,7 +30,7 @@ export function getCardsBaseUrl(): string {
   return cardsCdnBase;
 }
 
-const VOCAB_DATA_REVISION = "20261207-oxford-1236";
+const VOCAB_DATA_REVISION = "20261207-unified-sentences";
 
 export async function loadVocabIndex(): Promise<VocabCategoryMeta[]> {
   if (indexCache) return indexCache;
