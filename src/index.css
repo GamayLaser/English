@@ -567,7 +567,12 @@ body::-webkit-scrollbar,
     box-shadow 0.18s ease,
     border-color 0.18s ease,
     color 0.18s ease,
-    background 0.18s ease;
+    background 0.18s ease,
+    left 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    top 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    width 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    height 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    border-radius 0.24s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 html.dark .zen-tool-fab {
@@ -598,6 +603,17 @@ html.dark .zen-tool-fab {
 .zen-tool-fab[data-dragging="true"] {
   transform: scale(1.08);
   cursor: grabbing;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+/* 贴边收成竖条后，图标稍微缩一点、悬停时透出强调色。 */
+.zen-tool-fab[data-docked] {
+  padding: 0;
+}
+
+.zen-tool-fab[data-docked]:hover {
+  --fab-fg: var(--accent-primary);
+  --fab-border: var(--accent-primary);
 }
 
 .zen-tool-fab:focus-visible {

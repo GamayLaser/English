@@ -61,7 +61,7 @@ export default function LoginPage({
             </div>
           </div>
           <p className="type-secondary" style={{ color: c.fgMuted }}>
-            登录后可跨设备同步词卡进度、语块本与练习记录。
+            登录后可跨设备同步词卡进度、收藏与练习记录。
           </p>
 
           {error && (

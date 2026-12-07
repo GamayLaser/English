@@ -144,14 +144,14 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
     <div className="container-page space-y-4 pb-8 zen-page-enter">
       <EnglishPageHeader
         c={c}
-        eyebrow="MY CHUNKS · 个人语块本"
-        title="我的语块本"
+        eyebrow="MY COLLECTION · 我的收藏"
+        title="我的收藏"
         description="集中管理你在小说、播客、影视与词卡中收藏的地道表达，支持按来源筛选与间隔重复回译复习。"
         aside={
           <>
             {counts.pending > 0 && (
               <EnglishButton variant="primary" c={c} onClick={startChunkReview}>
-                开始语块复习 ({dueChunks.length || counts.pending})
+                开始复习 ({dueChunks.length || counts.pending})
               </EnglishButton>
             )}
             <EnglishButton variant="secondary" c={c} onClick={() => setAddOpen(true)}>
@@ -203,7 +203,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
       {chunks.length === 0 ? (
         <EnglishEmptyState
           c={c}
-          title="还没有收藏语块"
+          title="还没有收藏"
           description="去「小说」划词收藏、或在「播客」「影视」「词卡」里点收藏，地道表达就会自动汇总到这里。"
           action={
             <div className="flex flex-wrap justify-center gap-2">
@@ -357,13 +357,13 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
       )}
 
       {/* Recall Review Modal */}
-      <Modal c={c} open={reviewOpen} onClose={() => setReviewOpen(false)} label="个人语块回译复习" maxWidthClassName="max-w-lg">
+      <Modal c={c} open={reviewOpen} onClose={() => setReviewOpen(false)} label="个人收藏回译复习" maxWidthClassName="max-w-lg">
         {reviewIdx >= reviewQueue.length ? (
           <div className="py-6 text-center space-y-4">
             <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>REVIEW DONE</p>
             <h3 className="type-page" style={{ color: c.fg }}>本轮语块复习完成</h3>
             <p className="type-secondary" style={{ color: c.fgMuted }}>已按记忆曲线自动安排下次复习时间。</p>
-            <EnglishButton c={c} variant="primary" onClick={() => setReviewOpen(false)}>返回语块本</EnglishButton>
+            <EnglishButton c={c} variant="primary" onClick={() => setReviewOpen(false)}>返回我的收藏</EnglishButton>
           </div>
         ) : activeReviewChunk ? (
           <div className="space-y-5">

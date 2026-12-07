@@ -240,7 +240,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               buttonClassName="!h-9 !rounded-xl !text-xs"
               options={[
                 { value: "smart", label: "智能调度" },
-                { value: "chunks", label: "语块本优先" },
+                { value: "chunks", label: "收藏优先" },
                 { value: "builtin", label: "内置句库" },
               ]}
               onChange={(next) => {

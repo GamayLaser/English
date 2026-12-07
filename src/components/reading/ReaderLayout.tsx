@@ -347,6 +347,11 @@ export function ReaderToolDivider({ c }: { c: ThemeColors }) {
 /** 阅读器、影视工具栏共用的浮动按钮尺寸与拖拽边界。 */
 const TOOL_FAB_SIZE = 40;
 const TOOL_FAB_EDGE = 10;
+/** 贴边停留后收起的竖条尺寸（别太窄，保证好点）。 */
+const TOOL_DOCK_WIDTH = 24;
+const TOOL_DOCK_HEIGHT = 64;
+const TOOL_DOCK_DELAY_MS = 3000;
+const TOOL_EDGE_LOCK = 48;
 const TOOL_PANEL_WIDTH = 150;
 const TOOL_PANEL_GAP = 10;
 const TOOL_FAB_POS_KEY = "workspace:tool-fab-pos-v1";
@@ -452,7 +457,9 @@ export function ReaderToolDock({
   const posRef = useRef(pos);
   const boundsRefState = useRef(bounds);
   const [dragging, setDragging] = useState(false);
+  const [docked, setDocked] = useState<"left" | "right" | null>(null);
   const [panelHeight, setPanelHeight] = useState(0);
+  const dockTimerRef = useRef<number | null>(null);
   const dragRef = useRef<{
     pointerId: number;
     startX: number;
@@ -466,6 +473,33 @@ export function ReaderToolDock({
     posRef.current = next;
     setPosState(next);
   };
+
+  const cancelDockTimer = useCallback(() => {
+    if (dockTimerRef.current !== null) {
+      window.clearTimeout(dockTimerRef.current);
+      dockTimerRef.current = null;
+    }
+  }, []);
+
+  /** 贴边停留三秒后收成竖条。 */
+  const scheduleDock = useCallback(
+    (side: "left" | "right") => {
+      cancelDockTimer();
+      dockTimerRef.current = window.setTimeout(() => {
+        dockTimerRef.current = null;
+        setDocked(side);
+      }, TOOL_DOCK_DELAY_MS);
+    },
+    [cancelDockTimer],
+  );
+
+  useEffect(() => cancelDockTimer, [cancelDockTimer]);
+
+  // 面板打开期间不收成竖条；关闭后若仍贴着边，再重新计时。
+  useEffect(() => {
+    cancelDockTimer();
+    if (drawerOpen) setDocked(null);
+  }, [drawerOpen, cancelDockTimer]);
 
   const refreshBounds = useCallback(() => {
     const next = measureToolBounds(boundsRef?.current ?? null);
@@ -516,6 +550,8 @@ export function ReaderToolDock({
 
   const onFabPointerDown = (event: ReactPointerEvent<HTMLButtonElement>) => {
     if (event.pointerType === "mouse" && event.button !== 0) return;
+    cancelDockTimer();
+    if (docked) return;
     event.currentTarget.setPointerCapture?.(event.pointerId);
     dragRef.current = {
       pointerId: event.pointerId,
@@ -548,18 +584,45 @@ export function ReaderToolDock({
       onDrawerOpenChange(!drawerOpen);
       return;
     }
+    const area = boundsRefState.current;
+    const current = posRef.current;
+    const nearLeft = current.x - area.left <= TOOL_EDGE_LOCK;
+    const nearRight = area.right - (current.x + TOOL_FAB_SIZE) <= TOOL_EDGE_LOCK;
+    const side = nearLeft ? "left" : nearRight ? "right" : null;
+    if (side) {
+      setPos({
+        x: side === "left" ? area.left : area.right - TOOL_FAB_SIZE,
+        y: current.y,
+      });
+      scheduleDock(side);
+    } else {
+      cancelDockTimer();
+    }
     try {
       localStorage.setItem(TOOL_FAB_POS_KEY, JSON.stringify(posRef.current));
     } catch {}
   };
 
+  const isDocked = docked !== null;
+  const dockHeight = Math.min(TOOL_DOCK_HEIGHT, Math.max(TOOL_FAB_SIZE, bounds.bottom - bounds.top));
+  const dockTop = clampNumber(
+    pos.y - (dockHeight - TOOL_FAB_SIZE) / 2,
+    bounds.top,
+    Math.max(bounds.top, bounds.bottom - dockHeight),
+  );
+  const fabWidth = isDocked ? TOOL_DOCK_WIDTH : TOOL_FAB_SIZE;
+  const fabHeight = isDocked ? dockHeight : TOOL_FAB_SIZE;
+  const fabLeft = isDocked ? (docked === "right" ? bounds.right - TOOL_DOCK_WIDTH : bounds.left) : pos.x;
+  const fabTop = isDocked ? dockTop : pos.y;
+  const fabRadius = isDocked ? (docked === "right" ? "13px 0 0 13px" : "0 13px 13px 0") : "9999px";
+
   const panelSpan = bounds.right - bounds.left;
   const effectivePanelWidth = Math.min(TOOL_PANEL_WIDTH, Math.max(120, panelSpan));
   const panelFitsRight =
-    pos.x + TOOL_FAB_SIZE + TOOL_PANEL_GAP + effectivePanelWidth <= bounds.right;
+    fabLeft + fabWidth + TOOL_PANEL_GAP + effectivePanelWidth <= bounds.right;
   const panelLeftPreferred = panelFitsRight
-    ? pos.x + TOOL_FAB_SIZE + TOOL_PANEL_GAP
-    : pos.x - TOOL_PANEL_GAP - effectivePanelWidth;
+    ? fabLeft + fabWidth + TOOL_PANEL_GAP
+    : fabLeft - TOOL_PANEL_GAP - effectivePanelWidth;
   const panelLeft = clampNumber(
     panelLeftPreferred,
     bounds.left,
@@ -567,11 +630,16 @@ export function ReaderToolDock({
   );
   const estimatedPanelHeight = panelHeight || 280;
   const panelTop = clampNumber(
-    pos.y + TOOL_FAB_SIZE / 2 - estimatedPanelHeight / 2,
+    fabTop + fabHeight / 2 - estimatedPanelHeight / 2,
     bounds.top,
     Math.max(bounds.top, bounds.bottom - estimatedPanelHeight),
   );
   const panelMaxHeight = Math.max(160, bounds.bottom - panelTop);
+
+  const expandFromDock = () => {
+    setDocked(null);
+    onDrawerOpenChange(true);
+  };
 
   if (typeof document === "undefined") return null;
 
@@ -582,23 +650,36 @@ export function ReaderToolDock({
         data-tool-float
         data-open={drawerOpen ? "true" : undefined}
         data-dragging={dragging ? "true" : undefined}
-        aria-label={drawerOpen ? "收起操作栏" : "打开操作栏"}
+        data-docked={isDocked ? docked ?? undefined : undefined}
+        aria-label={isDocked ? "展开操作栏" : drawerOpen ? "收起操作栏" : "打开操作栏"}
         aria-expanded={drawerOpen}
-        title={drawerOpen ? "收起操作栏" : "打开操作栏（可拖动到任意位置）"}
-        onPointerDown={onFabPointerDown}
-        onPointerMove={onFabPointerMove}
-        onPointerUp={(event) => finishDrag(event)}
-        onPointerCancel={(event) => finishDrag(event, true)}
-        className="zen-tool-fab fixed z-[60] grid touch-none select-none place-items-center rounded-full"
+        title={
+          isDocked
+            ? "展开操作栏"
+            : drawerOpen
+              ? "收起操作栏"
+              : "打开操作栏（拖动到边缘停留三秒会自动贴边收起）"
+        }
+        onPointerDown={isDocked ? undefined : onFabPointerDown}
+        onPointerMove={isDocked ? undefined : onFabPointerMove}
+        onPointerUp={isDocked ? undefined : (event) => finishDrag(event)}
+        onPointerCancel={isDocked ? undefined : (event) => finishDrag(event, true)}
+        onClick={isDocked ? expandFromDock : undefined}
+        className="zen-tool-fab fixed z-[60] grid touch-none select-none place-items-center"
         style={{
-          left: pos.x,
-          top: pos.y,
-          width: TOOL_FAB_SIZE,
-          height: TOOL_FAB_SIZE,
-          cursor: dragging ? "grabbing" : "grab",
+          left: fabLeft,
+          top: fabTop,
+          width: fabWidth,
+          height: fabHeight,
+          borderRadius: fabRadius,
+          cursor: isDocked ? "pointer" : dragging ? "grabbing" : "grab",
           background: "var(--fab-bg)",
           color: "var(--fab-fg)",
-          border: "1px solid var(--fab-border)",
+          // 贴边那一条不描边，和纸页边缘融为一体。
+          borderTop: "1px solid var(--fab-border)",
+          borderBottom: "1px solid var(--fab-border)",
+          borderLeft: isDocked && docked === "left" ? "none" : "1px solid var(--fab-border)",
+          borderRight: isDocked && docked === "right" ? "none" : "1px solid var(--fab-border)",
           boxShadow: dragging
             ? "0 0 0 6px var(--accent-soft), 0 18px 34px -14px rgba(0, 0, 0, 0.5)"
             : "var(--fab-shadow)",

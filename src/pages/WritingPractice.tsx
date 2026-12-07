@@ -131,7 +131,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
               onClick={() => setChunkMode((v) => !v)}
               className="text-xs sm:text-sm"
             >
-              {chunkMode ? "语块造句模式 ✓" : "从语块本出题"}
+              {chunkMode ? "语块造句模式 ✓" : "从收藏出题"}
             </EnglishButton>
           )}
           {topics.length > 1 && (

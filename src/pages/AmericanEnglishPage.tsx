@@ -424,7 +424,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
         source: "podcast",
         sourceRef: selected.title,
       });
-      setSavedNotice("已保存到语块本");
+      setSavedNotice("已保存到我的收藏");
       window.setTimeout(() => setSavedNotice(""), 1800);
     },
     [selected.title],
