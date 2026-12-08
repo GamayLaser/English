@@ -36,6 +36,7 @@ import { resolveMediaUrl } from "../features/media/mediaUrl";
 import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { nextPlaybackRate, PLAYBACK_RATES } from "../features/media/playbackRates";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
+import { useCadenceBackStep } from "../features/navigation/cadenceBackStack";
 import { workspaceStorage } from "../features/persistence/privateWorkspaceStore";
 import { INITIAL_SPREAD_LAYOUT, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
 import { loadMediaAnnotations, type MediaAnnotation } from "../features/reading/mediaAnnotations";
@@ -482,6 +483,23 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
       window.setTimeout(() => setSavedNotice(""), 1800);
     },
     [selected.title],
+  );
+
+  const courseOverlayOpen = tocOpen || toolsDrawerOpen || immersive;
+  useCadenceBackStep(
+    courseOverlayOpen,
+    () => {
+      if (tocOpen) {
+        setTocOpen(false);
+        return;
+      }
+      if (toolsDrawerOpen) {
+        setToolsDrawerOpen(false);
+        return;
+      }
+      if (immersive) setImmersive(false);
+    },
+    `${tocOpen}:${toolsDrawerOpen}:${immersive}`,
   );
 
   function markCompleted(id: string) {

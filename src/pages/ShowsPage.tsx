@@ -21,6 +21,7 @@ import { BILINGUAL_ZH_CLASS, READING_FONT_FAMILY, READING_FONT_SIZES } from "../
 import { formatTime, parseSubtitles, type SubtitleCue } from "../features/video/srtParser";
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../features/vocab/vocabMatcher";
 import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered } from "../features/vocab/vocabStore";
+import { useCadenceBackStep } from "../features/navigation/cadenceBackStack";
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
 
@@ -352,6 +353,10 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   const activeCue = activeCueIndex >= 0 ? cues[activeCueIndex] : null;
   const anyFullscreen = isFullscreen || cssLandscapeFs;
+  const audioFollowPlayback = viewMode === "audio" && mediaPlaying;
+  const videoFollowPlayback = viewMode === "video" && mediaPlaying;
+  const transcriptCueActive = (idx: number) =>
+    (audioFollowPlayback || videoFollowPlayback) && idx === activeCueIndex;
 
   const annotationsByLine = useMemo(() => {
     const map = new Map<string, MediaAnnotation[]>();
@@ -400,9 +405,10 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     autoScrollResumeTimerRef.current = window.setTimeout(() => {
       autoScrollPausedRef.current = false;
       autoScrollResumeTimerRef.current = null;
+      if (!mediaPlaying) return;
       scrollActiveCueToCenter("smooth");
     }, 4000);
-  }, [scrollActiveCueToCenter]);
+  }, [mediaPlaying, scrollActiveCueToCenter]);
 
   useEffect(() => {
     return () => {
@@ -411,7 +417,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }, []);
 
   useEffect(() => {
-    if (autoScrollPausedRef.current || activeCueIndex < 0) return;
+    if (!mediaPlaying || autoScrollPausedRef.current || activeCueIndex < 0) return;
     if (skipNextAutoScrollRef.current) {
       skipNextAutoScrollRef.current = false;
       return;
@@ -420,7 +426,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       scrollActiveCueToCenter("smooth");
     });
     return () => window.cancelAnimationFrame(frame);
-  }, [activeCueIndex, scrollActiveCueToCenter]);
+  }, [activeCueIndex, mediaPlaying, scrollActiveCueToCenter]);
 
   useEffect(() => {
     if (!mediaPlaying) return;
@@ -453,6 +459,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     setMediaTime(t);
     if (Number.isFinite(el.duration) && el.duration > 0) setMediaDuration(el.duration);
     if (activeShowIdRef.current) rememberPlaybackPosition(`show:${activeShowIdRef.current}`, t);
+    if (viewMode === "audio" && el.paused) return;
     const idx = findCueIndexAtTime(cues, t);
     if (idx !== activeCueIndexRef.current) {
       activeCueIndexRef.current = idx;
@@ -635,6 +642,18 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     setMediaDuration(0);
   }
 
+  useCadenceBackStep(
+    Boolean(activeShowId),
+    () => {
+      if (toolsDrawerOpen) {
+        setToolsDrawerOpen(false);
+        return;
+      }
+      backToLibrary();
+    },
+    toolsDrawerOpen,
+  );
+
   const cycleSubMode = () => {
     setSubMode((curr) => cues.some(cue => cue.zh)
       ? (curr === "bilingual" ? "en" : curr === "en" ? "hidden" : "bilingual")
@@ -688,7 +707,14 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           </button>
           <button
             type="button"
-            onClick={() => { setViewMode("audio"); setToolsDrawerOpen(false); }}
+            onClick={() => {
+              setViewMode("audio");
+              setToolsDrawerOpen(false);
+              if (!mediaPlaying) {
+                activeCueIndexRef.current = -1;
+                setActiveCueIndex(-1);
+              }
+            }}
             className="rounded-lg py-1.5 text-[11px] font-semibold cursor-pointer transition-colors"
             style={viewMode === "audio" ? { background: c.accent, color: c.accentFg } : { color: c.fgSub }}
           >
@@ -821,7 +847,13 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 playsInline
                 src={videoSrc}
                 onPlay={() => { setMediaPlaying(true); setAudioArmed(true); }}
-                onPause={() => setMediaPlaying(false)}
+                onPause={() => {
+                  setMediaPlaying(false);
+                  if (viewMode === "audio") {
+                    activeCueIndexRef.current = -1;
+                    setActiveCueIndex(-1);
+                  }
+                }}
                 onEnded={() => setMediaPlaying(false)}
                 onLoadedMetadata={(e) => {
                   const { videoWidth, videoHeight, duration } = e.currentTarget;
@@ -1015,7 +1047,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   <TranscriptRow
                     key={cue.id}
                     cue={cue}
-                    isActive={idx === activeCueIndex}
+                    isActive={transcriptCueActive(idx)}
                     subMode={subMode}
                     fontSize={fontStyle.size}
                     lineHeight={fontStyle.lineHeight}

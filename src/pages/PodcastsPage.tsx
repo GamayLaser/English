@@ -58,6 +58,7 @@ import {
 import { groupPodcastCues, mergePodcastParagraphIndices } from "../features/podcast/podcastParagraphs";
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../features/vocab/vocabMatcher";
 import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered } from "../features/vocab/vocabStore";
+import { useCadenceBackStep } from "../features/navigation/cadenceBackStack";
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
 
@@ -502,6 +503,24 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     setActiveCueIndex(-1);
     setLockedCue(null);
   }
+
+  useCadenceBackStep(
+    viewMode === "player",
+    () => {
+      if (toolsDrawerOpen) {
+        setToolsDrawerOpen(false);
+        return;
+      }
+      if (immersive) {
+        setImmersive(false);
+        return;
+      }
+      closeAudioPlayback();
+      setToolsDrawerOpen(false);
+      setViewMode("hub");
+    },
+    `${toolsDrawerOpen}:${immersive}`,
+  );
 
   const jumpToCue = useCallback(
     (cue: PodcastCue) => {

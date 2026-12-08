@@ -46,6 +46,7 @@ import {
   type NovelChapterContent,
   type NovelIndex,
 } from "../features/novel/novelStore";
+import { useCadenceBackStep } from "../features/navigation/cadenceBackStack";
 import { subscribePrivateWorkspaceChanges } from "../features/persistence/privateWorkspaceStore";
 import { placeVocabCard, VocabCardPopover } from "../components/english/VocabCardPopover";
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher } from "../features/vocab/vocabMatcher";
@@ -602,6 +603,23 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     setPlayingAudio(false);
     setActiveCueIndex(-1);
   }, []);
+
+  const readerOverlayOpen = mobileTocOpen || toolsDrawerOpen || immersive;
+  useCadenceBackStep(
+    readerOverlayOpen,
+    () => {
+      if (mobileTocOpen) {
+        setMobileTocOpen(false);
+        return;
+      }
+      if (toolsDrawerOpen) {
+        setToolsDrawerOpen(false);
+        return;
+      }
+      if (immersive) setImmersive(false);
+    },
+    `${mobileTocOpen}:${toolsDrawerOpen}:${immersive}`,
+  );
 
   useEffect(() => {
     return registerSpacebarMedia(() => {
