@@ -465,9 +465,9 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   const jumpToCue = useCallback(
     (cue: SubtitleCue) => {
+      if (viewMode === "audio" && !audioArmed) return;
       const el = videoRef.current;
       if (!el) return;
-      setAudioArmed(true);
       autoScrollPausedRef.current = false;
       if (autoScrollResumeTimerRef.current !== null) {
         window.clearTimeout(autoScrollResumeTimerRef.current);
@@ -490,7 +490,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       }
       void el.play().catch(() => {});
     },
-    [cues],
+    [cues, viewMode, audioArmed],
   );
 
   function closeAudio() {
@@ -704,7 +704,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
               },
               mediaPlaying || audioArmed,
             )}
-            {(mediaPlaying || audioArmed) && toolChip("关闭音频", closeAudio)}
+            {(mediaPlaying || audioArmed) && toolChip("关闭音频", () => { closeAudio(); setToolsDrawerOpen(false); })}
           </>
         )}
         {toolChip(`字幕 ${subModeLabel}`, cycleSubMode, subMode !== "bilingual")}
