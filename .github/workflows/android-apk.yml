@@ -6,7 +6,7 @@ on:
       api_origin:
         description: "线上后端域名（如 https://your-domain.com，用于接口和音视频下载）"
         required: false
-        default: ""
+        default: "https://riverains.top"
 
 jobs:
   build-apk:
@@ -29,9 +29,12 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Regression tests
+        run: node --test scripts/test-*.mjs
+
       - name: Build web bundle & sync Capacitor
         env:
-          VITE_API_ORIGIN: ${{ inputs.api_origin }}
+          VITE_API_ORIGIN: ${{ inputs.api_origin || 'https://riverains.top' }}
         run: |
           npm run build
           npx cap sync android
@@ -42,8 +45,32 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug
 
+      - name: Verify APK identity and bundled configuration
+        run: |
+          for tool in "$ANDROID_HOME"/build-tools/*/aapt; do
+            if [ -x "$tool" ]; then AAPT_BIN="$tool"; fi
+          done
+          "$AAPT_BIN" dump badging android/app/build/outputs/apk/debug/app-debug.apk > /tmp/cadence-apk-badging.txt
+          python3 - <<'PY'
+          import json, zipfile
+          from pathlib import Path
+          badging = Path('/tmp/cadence-apk-badging.txt').read_text()
+          assert "name='com.gamay.english'" in badging
+          assert "versionName='1.1.0'" in badging
+          assert "application-label:'Cadence'" in badging
+          assert "android.permission.INTERNET" in badging
+          with zipfile.ZipFile('android/app/build/outputs/apk/debug/app-debug.apk') as apk:
+              config = json.loads(apk.read('assets/capacitor.config.json'))
+              assert config['appName'] == 'Cadence'
+              assert 'res/drawable/cadence_icon_foreground.xml' in apk.namelist()
+              scripts = [name for name in apk.namelist() if name.startswith('assets/public/assets/') and name.endswith('.js')]
+              assert any(b'https://riverains.top' in apk.read(name) for name in scripts)
+              assert 'assets/public/offline/catalog.json' in apk.namelist()
+          print('Verified: Cadence 1.1.0, website icon, Internet permission, production origin and offline catalog.')
+          PY
+
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: english-studio-debug-apk
+          name: cadence-android-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk

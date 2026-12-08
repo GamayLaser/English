@@ -23,14 +23,16 @@ export function getApiOrigin(): string {
   const envOrigin = (
     (import.meta as { env?: Record<string, string | undefined> }).env?.VITE_API_ORIGIN ?? ""
   ).trim();
-  return envOrigin ? envOrigin.replace(/\/$/, "") : "";
+  return envOrigin ? envOrigin.replace(/\/$/, "") : isNativeApp() ? "https://riverains.top" : "";
 }
 
 export function setApiOrigin(origin: string) {
   if (typeof window === "undefined") return;
+  const previous = getApiOrigin();
   const cleaned = origin.trim().replace(/\/$/, "");
   if (!cleaned) window.localStorage.removeItem(API_ORIGIN_KEY);
   else window.localStorage.setItem(API_ORIGIN_KEY, cleaned);
+  if (getApiOrigin() !== previous) setNativeAuthToken(null);
 }
 
 export function getNativeAuthToken(): string {

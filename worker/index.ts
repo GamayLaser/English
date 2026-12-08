@@ -6,8 +6,11 @@ import { authRoutes } from "./routes/auth";
 import { handleMedia } from "./routes/media";
 import { recordRoutes } from "./routes/records";
 import { learningRoutes } from "./routes/learning";
+import { nativeCors } from "./middleware/nativeCors";
 
 const app = new Hono<{ Bindings: Env }>();
+
+app.use("*", nativeCors);
 
 app.get("/api/health", (c) =>
   c.json({

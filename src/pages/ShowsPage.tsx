@@ -1022,7 +1022,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             onTouchStart={pauseAutoScroll}
             className={
               viewMode === "audio"
-                ? "flex-1 min-h-0 overflow-y-auto px-5 py-6 sm:px-10 sm:py-9"
+                ? "flex-1 min-h-0 overflow-y-auto px-1.5 py-6 sm:px-2.5 sm:py-9"
                 : "flex-1 min-h-0 overflow-y-auto px-1.5 py-2 sm:p-2.5 space-y-1"
             }
           >

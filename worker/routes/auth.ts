@@ -7,6 +7,7 @@ import { sessions, users } from "../db/schema";
 import type { Env } from "../env";
 import { resolveSessionUser, SESSION_COOKIE_NAME } from "../middleware/auth";
 import { generateSessionToken, hashPassword, sha256Hex, verifyPassword } from "../services/crypto";
+import { isNativeOrigin } from "../middleware/nativeCors";
 
 const SESSION_TTL_MS = 30 * 24 * 60 * 60 * 1000;
 const LOGIN_WINDOW_MS = 15 * 60 * 1000;
@@ -130,6 +131,7 @@ authRoutes.post("/register", async (c) => {
   setSessionCookie(c, token);
   return c.json(
     {
+      ...(isNativeOrigin(c.req.header("Origin")) ? { token } : {}),
       user: {
         id: userId,
         username: parsed.data.username,
@@ -213,7 +215,7 @@ authRoutes.post("/login", async (c) => {
   loginHits.delete(rateKey);
   await cleanupExpiredSessionsIfDue(db, now);
   setSessionCookie(c, token);
-  return c.json({ user: result.user });
+  return c.json({ user: result.user, ...(isNativeOrigin(c.req.header("Origin")) ? { token } : {}) });
 });
 
 authRoutes.post("/logout", async (c) => {

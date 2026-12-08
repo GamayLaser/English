@@ -17,7 +17,10 @@ export type AuthVariables = {
 export async function resolveSessionUser<T extends { Bindings: Env }>(
   c: Context<T>,
 ): Promise<{ user: UserProfile; sessionId: string } | null> {
-  const token = getCookie(c, SESSION_COOKIE_NAME);
+  const authorization = c.req.header("Authorization");
+  const token = authorization
+    ? /^Bearer\s+(\S+)$/i.exec(authorization)?.[1]
+    : getCookie(c, SESSION_COOKIE_NAME);
   if (!token) return null;
 
   const db = getDb();
