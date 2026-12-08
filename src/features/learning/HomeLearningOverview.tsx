@@ -63,8 +63,8 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
             </div>
             <p className="mt-2 text-[13px] leading-relaxed" style={{color:c.fgMuted}}>{today.done?"想继续的话，选一个感兴趣的内容，按自己的节奏来。":"任选一种方式，学满 1 分钟，或完成一次批改，就算今天的学习。"}</p>
           </div>
-          <Link to={last?MODULE_PATHS[last.module]:"/reading"} className="shrink-0 inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-[13px] font-semibold shadow-sm transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4" style={{background:c.accent,color:c.accentFg}}>
-            {last?"继续上次学习":"从小说开始"}<span aria-hidden="true">→</span>
+          <Link to={last?MODULE_PATHS[last.module]:"/american-english"} className="shrink-0 inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-[13px] font-semibold shadow-sm transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4" style={{background:c.accent,color:c.accentFg}}>
+            {last?"继续上次学习":"从赖世雄开始"}<span aria-hidden="true">→</span>
           </Link>
         </div>
         <div className="mt-5 flex flex-col gap-3.5 border-t pt-4 sm:flex-row sm:items-center sm:justify-between" style={{borderColor:c.borderSub}}>
@@ -81,6 +81,30 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
               })}
             </div>
           </div>
+        </div>
+      </div>
+    </Card>
+
+    <Card c={c} hover className="overflow-hidden border" style={{borderColor:`${c.accent}55`}}>
+      <div className="p-4 sm:p-5 flex flex-col gap-3.5 sm:flex-row sm:items-center sm:justify-between" style={{background:`linear-gradient(120deg, ${c.accentDim} 0%, ${c.card} 65%)`}}>
+        <div className="flex items-start gap-3 min-w-0">
+          <span aria-hidden="true" className="grid size-10 shrink-0 place-items-center rounded-xl" style={{background:c.accent,color:c.accentFg}}>{navigationIcons.listening}</span>
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="rounded-full px-2 py-0.5 text-[10px] font-semibold" style={{background:c.accent,color:c.accentFg}}>核心主课</span>
+              <span className="text-[10px] font-semibold tracking-[.14em]" style={{color:c.accent}}>AMERICAN ENGLISH</span>
+            </div>
+            <h2 className="mt-1 text-base sm:text-lg font-semibold" style={{color:c.fg}}>赖世雄美语（初级 · 中级 · 高级）</h2>
+            <p className="mt-0.5 text-xs leading-relaxed" style={{color:c.fgMuted}}>系统打底的核心课程：原声精听、逐句跟读与配套听写。</p>
+          </div>
+        </div>
+        <div className="flex flex-wrap items-center gap-2 shrink-0">
+          <Link to="/american-english" className="inline-flex items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-xs font-semibold transition-opacity hover:opacity-90" style={{background:c.accent,color:c.accentFg}}>
+            进入赖世雄课程 <span aria-hidden="true">→</span>
+          </Link>
+          <Link to="/listening" className="inline-flex items-center justify-center rounded-xl border px-3.5 py-2 text-xs font-semibold transition-colors hover:opacity-85" style={{background:c.card,borderColor:c.border,color:c.fg}}>
+            配套听写
+          </Link>
         </div>
       </div>
     </Card>
@@ -117,11 +141,10 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
         <h2 id="home-topic-entries" className="text-sm font-semibold" style={{color:c.fg}}>词汇与专题课程</h2>
         <p className="text-[11px]" style={{color:c.fgMuted}}>图文词卡 · 情境例句 · 经典教材</p>
       </div>
-      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4 sm:gap-4">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-4">
         {[
           {to:"/words",en:"VOCAB",title:"单词词卡",hint:"图解词卡与核心例句",icon:navigationIcons.word},
           {to:"/sentences",en:"SENTENCES",title:"常用句子",hint:"日常与家庭高频口语",icon:navigationIcons.sentence},
-          {to:"/american-english",en:"COURSE",title:"赖世雄",hint:"从入门到高级系统美语",icon:navigationIcons.listening},
           {to:"/englishpod",en:"DIALOGUE",title:"EnglishPod",hint:"365 期情景对话精听",icon:navigationIcons.podcasts},
         ].map(item=><Card key={item.to} c={c} hover className="overflow-hidden">
           <Link to={item.to} className="group flex items-center gap-3 p-3.5 sm:p-4 rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-[-2px]" style={{outlineColor:c.accent}}>

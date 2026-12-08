@@ -3,7 +3,7 @@ import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEven
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
-import { ReaderToolDock } from "../components/reading/ReaderLayout";
+import { ReaderBody, ReaderHeader, ReaderToolDock } from "../components/reading/ReaderLayout";
 import { SelectionPopup } from "../components/reading/SelectionPopup";
 import { buildAnnotatedSegments, loadMediaAnnotations, type MediaAnnotation } from "../features/reading/mediaAnnotations";
 import { useSelectionTranslate } from "../features/reading/useSelectionTranslate";
@@ -208,7 +208,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
   const [loopSentence, setLoopSentence] = useState(false);
   const [lockedCue, setLockedCue] = useState<SubtitleCue | null>(null);
-  const [audioOnlyMode, setAudioOnlyMode] = useState(false);
+  const [viewMode, setViewMode] = useState<"video" | "audio" | "text">("video");
   const [mediaPlaying, setMediaPlaying] = useState(false);
   const [mediaTime, setMediaTime] = useState(0);
   const [mediaDuration, setMediaDuration] = useState(0);
@@ -236,13 +236,15 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const videoStageRef = useRef<HTMLDivElement | null>(null);
   const playerBoundsRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  useStudyActivity({ module: "shows", contentId: activeShowIdRef.current || videoSrc, title: activeTitle, enabled: Boolean(videoSrc), background: audioOnlyMode, media: () => videoRef.current });
+  useStudyActivity({ module: "shows", contentId: activeShowIdRef.current || videoSrc, title: activeTitle, enabled: Boolean(videoSrc), background: viewMode !== "video", media: () => videoRef.current });
   const transcriptScrollRef = useRef<HTMLDivElement | null>(null);
   const activeLineRef = useRef<HTMLDivElement | null>(null);
   const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
   const controlsTimerRef = useRef<number | null>(null);
   const pendingSeekSecRef = useRef<number | null>(null);
   const skipNextAutoScrollRef = useRef(false);
+  const autoScrollPausedRef = useRef(false);
+  const autoScrollResumeTimerRef = useRef<number | null>(null);
 
   useEffect(() => {
     const updateOrientation = () => setPortraitViewport(window.innerHeight > window.innerWidth);
@@ -375,23 +377,48 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     }
   }, [speed, videoSrc]);
 
+  const scrollActiveCueToCenter = useCallback((behavior: ScrollBehavior = "smooth") => {
+    const container = transcriptScrollRef.current;
+    const el = activeLineRef.current;
+    if (!container || !el) return;
+    const cRect = container.getBoundingClientRect();
+    const eRect = el.getBoundingClientRect();
+    const targetTop = container.scrollTop + (eRect.top - cRect.top) - (cRect.height - eRect.height) / 2;
+    container.scrollTo({
+      top: Math.max(0, targetTop),
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : behavior,
+    });
+  }, []);
+
+  const pauseAutoScroll = useCallback(() => {
+    autoScrollPausedRef.current = true;
+    if (autoScrollResumeTimerRef.current !== null) {
+      window.clearTimeout(autoScrollResumeTimerRef.current);
+    }
+    autoScrollResumeTimerRef.current = window.setTimeout(() => {
+      autoScrollPausedRef.current = false;
+      autoScrollResumeTimerRef.current = null;
+      scrollActiveCueToCenter("smooth");
+    }, 4000);
+  }, [scrollActiveCueToCenter]);
+
   useEffect(() => {
+    return () => {
+      if (autoScrollResumeTimerRef.current !== null) window.clearTimeout(autoScrollResumeTimerRef.current);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (autoScrollPausedRef.current || activeCueIndex < 0) return;
     if (skipNextAutoScrollRef.current) {
       skipNextAutoScrollRef.current = false;
       return;
     }
-    const container = transcriptScrollRef.current;
-    const el = activeLineRef.current;
-    if (activeCueIndex < 0 || !container || !el) return;
-    // Scroll only inside the transcript container so ancestor <main> never pushes the mobile video out of view.
-    const cRect = container.getBoundingClientRect();
-    const eRect = el.getBoundingClientRect();
-    if (eRect.top < cRect.top + 8) {
-      container.scrollBy({ top: eRect.top - cRect.top - 12, behavior: "smooth" });
-    } else if (eRect.bottom > cRect.bottom - 8) {
-      container.scrollBy({ top: eRect.bottom - cRect.bottom + 12, behavior: "smooth" });
-    }
-  }, [activeCueIndex]);
+    const frame = window.requestAnimationFrame(() => {
+      scrollActiveCueToCenter("smooth");
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [activeCueIndex, scrollActiveCueToCenter]);
 
   useEffect(() => {
     if (!mediaPlaying) return;
@@ -439,6 +466,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     (cue: SubtitleCue) => {
       const el = videoRef.current;
       if (!el) return;
+      autoScrollPausedRef.current = false;
+      if (autoScrollResumeTimerRef.current !== null) {
+        window.clearTimeout(autoScrollResumeTimerRef.current);
+        autoScrollResumeTimerRef.current = null;
+      }
       skipNextAutoScrollRef.current = true;
       setLockedCue(cue);
       const idx = findCueIndexAtTime(cues, cue.startSec + 0.001);
@@ -581,7 +613,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     activeCueIndexRef.current = -1;
     setActiveCueIndex(-1);
     setActiveVocabCard(null);
-    setAudioOnlyMode(false);
+    setViewMode("video");
     setMediaPlaying(false);
     setMediaTime(0);
     setMediaDuration(0);
@@ -624,14 +656,9 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     return (
       <>
         {toolChip("返回片库", () => { setToolsDrawerOpen(false); backToLibrary(); })}
-        {toolChip(
-          audioOnlyMode ? "视频模式" : "语音模式",
-          () => {
-            setAudioOnlyMode((prev) => !prev);
-            setToolsDrawerOpen(false);
-          },
-          audioOnlyMode,
-        )}
+        {toolChip("视频模式", () => { setViewMode("video"); setToolsDrawerOpen(false); }, viewMode === "video")}
+        {toolChip("语音模式", () => { setViewMode("audio"); setToolsDrawerOpen(false); }, viewMode === "audio")}
+        {toolChip("纯文本", () => { setViewMode("text"); setToolsDrawerOpen(false); }, viewMode === "text")}
         {toolChip(`字幕 ${subModeLabel}`, cycleSubMode, subMode !== "bilingual")}
         {toolChip(`字号 ${fontStyle.label}`, () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
         {toolChip(`${speed}×`, () => setSpeed((s) => SPEEDS[(SPEEDS.indexOf(s) + 1) % SPEEDS.length]), speed !== 1)}
@@ -681,45 +708,50 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         /* Main Player + Transcript Studio (with Novel-style collapsible dock) */
         <div
           ref={playerBoundsRef}
-          className="relative flex-1 min-h-0 w-full max-w-[1680px] mx-auto flex flex-col gap-1.5 lg:grid lg:gap-4 lg:grid-cols-[1.45fr_1fr] lg:items-stretch"
+          className={
+            viewMode === "text" && !anyFullscreen
+              ? "relative flex-1 min-h-0 w-full max-w-5xl mx-auto flex flex-col gap-2"
+              : "relative flex-1 min-h-0 w-full max-w-[1680px] mx-auto flex flex-col gap-1.5 lg:grid lg:gap-4 lg:grid-cols-[1.45fr_1fr] lg:items-stretch"
+          }
         >
         {/* Top (Mobile) / Left (Desktop): Pinned Video Player */}
-        <div className="shrink-0 flex flex-col gap-2 min-w-0">
-          {/* Ultra-slim 1-line episode title strip (no bulky card chrome) */}
-          <div className="flex items-center justify-between gap-2 px-1">
-            <div className="flex items-center gap-1.5 min-w-0">
-              <button
-                type="button"
-                onClick={backToLibrary}
-                className="shrink-0 rounded-lg px-2 py-0.5 text-xs font-medium cursor-pointer"
-                style={{ background: c.inputBg, color: c.fgSub }}
-              >
-                ← 片库
-              </button>
-              <h1 className="text-xs sm:text-sm font-semibold truncate min-w-0" style={{ color: c.fg }}>
-                {activeTitle}
-              </h1>
+        <div className={viewMode === "text" && !anyFullscreen ? "shrink-0 flex flex-col gap-2 min-w-0" : "shrink-0 flex flex-col gap-2 min-w-0"}>
+          {viewMode !== "text" && (
+            <div className="flex items-center justify-between gap-2 px-1">
+              <div className="flex items-center gap-1.5 min-w-0">
+                <button
+                  type="button"
+                  onClick={backToLibrary}
+                  className="shrink-0 rounded-lg px-2 py-0.5 text-xs font-medium cursor-pointer"
+                  style={{ background: c.inputBg, color: c.fgSub }}
+                >
+                  ← 片库
+                </button>
+                <h1 className="text-xs sm:text-sm font-semibold truncate min-w-0" style={{ color: c.fg }}>
+                  {activeTitle}
+                </h1>
+              </div>
+              {cues.length > 0 && (
+                <span className="shrink-0 text-xs font-medium zen-tnum" style={{ color: c.fgMuted }}>
+                  {activeCueIndex >= 0 ? `${activeCueIndex + 1}/${cues.length}` : `${cues.length} 句`}
+                </span>
+              )}
             </div>
-            {cues.length > 0 && (
-              <span className="shrink-0 text-xs font-medium zen-tnum" style={{ color: c.fgMuted }}>
-                {activeCueIndex >= 0 ? `${activeCueIndex + 1}/${cues.length}` : `${cues.length} 句`}
-              </span>
-            )}
-          </div>
+          )}
 
-          <Card c={c} className={audioOnlyMode && !anyFullscreen ? "overflow-hidden p-2.5 sm:p-3" : "overflow-hidden"}>
+          <Card c={c} className={viewMode !== "video" && !anyFullscreen ? "overflow-hidden p-2.5 sm:p-3" : "overflow-hidden"}>
             <div
               ref={videoStageRef}
               onMouseMove={bumpControls}
-              onClick={togglePlayPause}
+              onClick={bumpControls}
               className={
-                audioOnlyMode && !anyFullscreen
+                viewMode !== "video" && !anyFullscreen
                   ? "sr-only w-px h-px overflow-hidden pointer-events-none"
                   : cssLandscapeFs
                     ? "fixed z-[90] overflow-hidden flex items-center justify-center bg-black"
                     : isFullscreen
                       ? "relative w-full h-full overflow-hidden flex items-center justify-center bg-black"
-                      : "relative w-full overflow-hidden flex items-center justify-center bg-black max-h-[32dvh] sm:max-h-[38dvh] lg:max-h-none cursor-pointer"
+                      : "relative w-full overflow-hidden flex items-center justify-center bg-black max-h-[32dvh] sm:max-h-[38dvh] lg:max-h-none"
               }
               style={
                 cssLandscapeFs
@@ -732,7 +764,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                         transform: "translate(-50%, -50%) rotate(90deg)",
                       }
                     : { inset: 0, width: "100dvw", height: "100dvh" }
-                  : !audioOnlyMode && !isFullscreen
+                  : viewMode === "video" && !isFullscreen
                     ? { aspectRatio: videoAspect }
                     : undefined
               }
@@ -864,8 +896,18 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
               </div>
             </div>
 
-            {audioOnlyMode && !anyFullscreen && (
+            {viewMode !== "video" && !anyFullscreen && (
               <div className="flex items-center gap-2.5">
+                {viewMode === "text" && (
+                  <button
+                    type="button"
+                    onClick={backToLibrary}
+                    className="shrink-0 rounded-lg px-2 py-1 text-xs font-medium cursor-pointer"
+                    style={{ background: c.inputBg, color: c.fgSub }}
+                  >
+                    ← 片库
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={togglePlayPause}
@@ -904,7 +946,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 />
                 <button
                   type="button"
-                  onClick={() => setAudioOnlyMode(false)}
+                  onClick={() => setViewMode("video")}
                   className="shrink-0 rounded-lg px-2 py-1 text-xs font-medium cursor-pointer"
                   style={{ background: c.inputBg, color: c.fgSub }}
                 >
@@ -915,7 +957,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           </Card>
 
           {/* Desktop Current Sentence Spotlight (compact, actions moved to collapsible dock) */}
-          {cues.length > 0 && (
+          {viewMode !== "text" && cues.length > 0 && (
             <Card c={c} className="hidden lg:block p-3.5">
               <div className="min-w-0">
                 <p className="text-xs font-medium" style={{ color: c.fgMuted }}>
@@ -949,8 +991,30 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         </div>
 
         {/* Bottom (Mobile) / Right (Desktop): Full-Width Independent Scrolling Transcript */}
-        <Card c={c} className="flex flex-col flex-1 min-h-0 overflow-hidden">
-          <div ref={transcriptScrollRef} className="flex-1 min-h-0 overflow-y-auto px-1.5 py-2 sm:p-2.5 space-y-1">
+        <div
+          className="flex flex-col flex-1 min-h-0 overflow-hidden rounded-2xl zen-paper"
+          style={{ boxShadow: "var(--shadow-book)", background: c.card, border: `1px solid ${c.border}` }}
+        >
+          <div
+            ref={transcriptScrollRef}
+            onWheel={pauseAutoScroll}
+            onTouchStart={pauseAutoScroll}
+            className={
+              viewMode === "text"
+                ? "flex-1 min-h-0 overflow-y-auto px-5 py-6 sm:px-10 sm:py-9"
+                : "flex-1 min-h-0 overflow-y-auto px-1.5 py-2 sm:p-2.5 space-y-1"
+            }
+          >
+            {viewMode === "text" && (
+              <ReaderHeader
+                c={c}
+                compact={false}
+                immersive={false}
+                eyebrow="CINEMA SCRIPT"
+                title={activeTitle}
+                meta={cues.length > 0 ? `${cues.length} 句` : undefined}
+              />
+            )}
             {cues.length === 0 ? (
               <div className="h-full grid place-items-center text-center px-4">
                 <p className="text-sm" style={{ color: c.fgMuted }}>
@@ -958,31 +1022,33 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 </p>
               </div>
             ) : (
-              cues.map((cue, idx) => (
-                <TranscriptRow
-                  key={cue.id}
-                  cue={cue}
-                  isActive={idx === activeCueIndex}
-                  subMode={subMode}
-                  fontSize={fontStyle.size}
-                  lineHeight={fontStyle.lineHeight}
-                  zhFontSize={fontStyle.zhSize}
-                  zhLineHeight={fontStyle.zhLineHeight}
-                  c={c}
-                  activeLineRef={activeLineRef}
-                  vocabMatcher={vocabMatcher}
-                  vocabMastered={vocabMastered}
-                  tokens={cueTokensById.get(cue.id)}
-                  annotations={annotationsByLine.get(cue.id)}
-                  onJump={jumpToCue}
-                  onOpenVocab={openVocabCard}
-                  onCaptureSelection={() => void selection.capture(cue.id, cue.en)}
-                  onRemoveAnnotation={(selectedText, startIndex) => selection.removeNote(cue.id, selectedText, startIndex)}
-                />
-              ))
+              <ReaderBody immersive={false}>
+                {cues.map((cue, idx) => (
+                  <TranscriptRow
+                    key={cue.id}
+                    cue={cue}
+                    isActive={idx === activeCueIndex}
+                    subMode={subMode}
+                    fontSize={fontStyle.size}
+                    lineHeight={fontStyle.lineHeight}
+                    zhFontSize={fontStyle.zhSize}
+                    zhLineHeight={fontStyle.zhLineHeight}
+                    c={c}
+                    activeLineRef={activeLineRef}
+                    vocabMatcher={vocabMatcher}
+                    vocabMastered={vocabMastered}
+                    tokens={cueTokensById.get(cue.id)}
+                    annotations={annotationsByLine.get(cue.id)}
+                    onJump={jumpToCue}
+                    onOpenVocab={openVocabCard}
+                    onCaptureSelection={() => void selection.capture(cue.id, cue.en)}
+                    onRemoveAnnotation={(selectedText, startIndex) => selection.removeNote(cue.id, selectedText, startIndex)}
+                  />
+                ))}
+              </ReaderBody>
             )}
           </div>
-        </Card>
+        </div>
 
         <ReaderToolDock
           c={c}

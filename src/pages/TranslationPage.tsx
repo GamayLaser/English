@@ -390,20 +390,24 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         <div className="flex flex-col gap-3 sm:gap-4">
           {!evaluation ? (
             <>
-              <Card c={c}>
-                <div className="p-3.5 sm:p-4 md:p-5">
-                  <div className="mb-2 flex items-center justify-between gap-2">
-                    <label htmlFor="translation-answer" className="text-xs font-semibold sm:text-sm" style={{ color: c.fg }}>
+              <Card c={c} className="overflow-hidden">
+                <div className="p-4 sm:p-6">
+                  <div className="mb-3 flex items-center justify-between gap-2">
+                    <label htmlFor="translation-answer" className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>
                       你的译文
                     </label>
-                    <span className="text-xs zen-tnum" style={{ color: c.fgMuted }}>
+                    <span className="text-[11px] zen-tnum" style={{ color: c.fgMuted }}>
                       Enter 提交 · Shift+Enter 换行
                     </span>
                   </div>
                   <div
                     onClick={() => answerInputRef.current?.focus()}
-                    className="flex min-h-[120px] md:min-h-[144px] w-full cursor-text items-center justify-center rounded-xl border px-4 py-3 transition focus-within:border-[var(--accent-primary)] focus-within:ring-4 focus-within:ring-[var(--accent-primary)]/15"
-                    style={{ background: c.inputBg, borderColor: c.inputBorder }}
+                    className="flex min-h-[124px] md:min-h-[148px] w-full cursor-text items-center justify-center rounded-2xl border px-5 py-4 transition-all focus-within:border-[var(--accent-primary)] focus-within:ring-2 focus-within:ring-[var(--accent-primary)]/20"
+                    style={{
+                      background: c.bg,
+                      borderColor: c.borderSub,
+                      boxShadow: "inset 0 1px 2px rgba(0, 0, 0, 0.04)",
+                    }}
                   >
                     <textarea
                       id="translation-answer"
@@ -415,11 +419,11 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                       onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
                       onKeyDown={onAnswerKeyDown}
                       placeholder="在这里输入你的译文…"
-                      className="w-full resize-none overflow-hidden bg-transparent text-center text-2xl font-bold leading-snug tracking-tight sm:text-3xl outline-none"
+                      className="w-full resize-none overflow-hidden bg-transparent text-center text-2xl font-bold leading-snug tracking-tight sm:text-3xl outline-none placeholder:font-normal placeholder:opacity-45"
                       style={{ color: c.fg, caretColor: c.accent }}
                     />
                   </div>
-                  <div className="mt-3 flex items-center justify-between gap-3">
+                  <div className="mt-4 flex items-center justify-between gap-3">
                     <p className="text-xs" style={{ color: message ? c.danger : c.fgMuted }}>
                       {message || "不必追求一次完美，先写出你的版本。"}
                     </p>
@@ -430,7 +434,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                       aria-label="提交翻译"
                       disabled={busy || !answer.trim()}
                       onClick={() => void submit()}
-                      className="shrink-0 font-semibold"
+                      className="shrink-0 font-semibold px-5"
                     >
                       {busy ? "提交中…" : "提交译文"}
                     </Button>

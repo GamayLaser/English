@@ -92,11 +92,11 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
   }, []);
   useEffect(() => { onPlayingChange?.(playing); }, [playing, onPlayingChange]);
   return <section className="space-y-3" aria-label="课程原录音与逐句播放">
-    <div className="flex flex-wrap items-center gap-2">
+    <div className="flex items-center gap-2">
       <EnglishButton
         c={c}
         variant="primary"
-        className={!transcript ? "flex-1 sm:flex-none justify-center" : undefined}
+        className={!transcript ? "min-w-[116px] flex-1 sm:flex-none justify-center tabular-nums" : undefined}
         onClick={() => {
           if (playing) stop();
           else if (!transcript && active >= 0) void play(active);
@@ -109,7 +109,7 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
         c={c}
         value={playbackRate}
         ariaLabel="播放速度"
-        className="w-[76px] shrink-0"
+        className="w-[72px] shrink-0"
         buttonClassName="!h-9 !rounded-xl !text-xs"
         options={[0.75, 1, 1.25, 1.5].map((rate) => ({
           value: String(rate),
@@ -124,15 +124,15 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
         <button
           type="button"
           onClick={() => setShowCuePicker((v) => !v)}
-          className="sm:ml-auto h-9 inline-flex items-center gap-1 rounded-xl border px-3 text-xs font-semibold cursor-pointer transition-colors shrink-0"
+          className="sm:ml-auto w-[108px] h-9 inline-flex items-center justify-between rounded-xl border px-2.5 text-xs font-semibold tabular-nums cursor-pointer transition-colors shrink-0"
           style={{
             background: showCuePicker ? c.accentDim : c.inputBg,
             borderColor: showCuePicker ? c.accent : c.border,
             color: showCuePicker ? c.accent : c.fg,
           }}
         >
-          <span>{active >= 0 ? `第 ${active + 1}/${activeCues.length} 句` : `选句 · 共 ${activeCues.length} 句`}</span>
-          <span aria-hidden="true">{showCuePicker ? "▴" : "▾"}</span>
+          <span className="truncate">{active >= 0 ? `第 ${active + 1}/${activeCues.length} 句` : `选句 (${activeCues.length})`}</span>
+          <span aria-hidden="true" className="shrink-0">{showCuePicker ? "▴" : "▾"}</span>
         </button>
       ) : (
         <span className="text-xs" style={{ color: c.fgMuted }}>{activeCues.length} 句 · 点击一句，仅播放该句</span>
@@ -146,7 +146,7 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
     {error && <p role="alert" className="text-sm" style={{ color: c.danger }}>{error}</p>}
     {(transcript || showCuePicker) && (
       <div
-        className={transcript ? "space-y-1" : "flex flex-wrap gap-1.5 pt-2.5 border-t"}
+        className={transcript ? "space-y-1" : "grid grid-cols-7 sm:grid-cols-10 md:grid-cols-12 gap-1 pt-2 border-t"}
         style={!transcript ? { borderColor: c.borderSub } : undefined}
         aria-label={transcript ? "英文逐句文本" : "逐句听写播放"}
       >
@@ -160,7 +160,7 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
             className={
               transcript
                 ? "w-full rounded-xl px-3 py-3 text-left flex gap-4 leading-relaxed transition-colors"
-                : "min-w-[36px] h-8 px-2.5 rounded-lg text-xs font-semibold tabular-nums inline-flex items-center justify-center cursor-pointer transition-all"
+                : "w-full h-7 rounded-md text-[11px] font-semibold tabular-nums inline-flex items-center justify-center cursor-pointer transition-colors"
             }
             style={
               transcript
@@ -168,7 +168,7 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
                 : {
                     background: active === i ? c.accent : c.inputBg,
                     color: active === i ? c.accentFg : c.fg,
-                    border: `1px solid ${active === i ? c.accent : c.border}`,
+                    border: `1px solid ${active === i ? c.accent : c.borderSub}`,
                   }
             }
           >

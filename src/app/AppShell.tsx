@@ -27,6 +27,11 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
     items: [{ to: "/today", label: "今日", icon: ICONS.today }],
   },
   {
+    title: "赖世雄",
+    icon: ICONS.listening,
+    items: [{ to: "/american-english", label: "赖世雄", icon: ICONS.listening }],
+  },
+  {
     title: "词汇",
     icon: ICONS.word,
     items: [
@@ -42,7 +47,6 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
       { to: "/reading", label: "小说", icon: ICONS.reading },
       { to: "/shows", label: "影视", icon: ICONS.shows },
       { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
-      { to: "/american-english", label: "赖世雄", icon: ICONS.listening },
       { to: "/englishpod", label: "EnglishPod", icon: ICONS.listening },
     ],
   },
@@ -64,8 +68,11 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
 
 const MOBILE_NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
   {
-    title: "今日",
-    items: [{ to: "/today", label: "今日", icon: ICONS.today }],
+    title: "核心入口",
+    items: [
+      { to: "/today", label: "今日", icon: ICONS.today },
+      { to: "/american-english", label: "赖世雄", icon: ICONS.listening },
+    ],
   },
   {
     title: "词汇",
@@ -81,7 +88,6 @@ const MOBILE_NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
       { to: "/reading", label: "小说", icon: ICONS.reading },
       { to: "/shows", label: "影视", icon: ICONS.shows },
       { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
-      { to: "/american-english", label: "赖世雄", icon: ICONS.listening },
       { to: "/englishpod", label: "EnglishPod", icon: ICONS.listening },
     ],
   },
@@ -344,7 +350,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
               onClick={() => setMobileMenuOpen((v) => !v)}
               aria-expanded={mobileMenuOpen}
               aria-label={mobileMenuOpen ? "关闭导航菜单" : "打开导航菜单"}
-              className="lg:hidden inline-flex items-center justify-center gap-1.5 min-h-11 rounded-xl px-3 text-xs font-semibold cursor-pointer transition-colors"
+              className="lg:hidden inline-flex items-center justify-center gap-1 h-8 rounded-lg px-2.5 text-xs font-semibold cursor-pointer transition-colors"
               style={{
                 background: mobileMenuOpen ? "var(--accent-soft)" : "var(--bg-subtle)",
                 color: mobileMenuOpen ? "var(--accent-primary)" : "var(--text-primary)",
@@ -376,7 +382,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
             <button
               type="button"
               onClick={onToggleTheme}
-              className="inline-flex items-center justify-center gap-1.5 rounded-xl size-11 lg:h-9 lg:w-auto lg:px-2.5 text-xs font-medium transition-colors hover:opacity-85 cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 rounded-lg lg:rounded-xl size-8 lg:h-9 lg:w-auto lg:px-2.5 text-xs font-medium transition-colors hover:opacity-85 cursor-pointer"
               style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
               title={theme === "dark" ? "切换到白昼英伦书房" : "切换到暗夜影院模式"}
               aria-label="切换主题"
@@ -393,7 +399,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
                     onLogout?.();
                   }
                 }}
-                className="inline-flex items-center justify-center min-h-11 lg:min-h-9 rounded-xl px-3 text-xs font-medium cursor-pointer"
+                className="inline-flex items-center justify-center h-8 lg:h-9 rounded-lg lg:rounded-xl px-2.5 lg:px-3 text-xs font-medium cursor-pointer"
                 style={{ background: "var(--bg-subtle)", color: "var(--text-muted)" }}
                 title={`当前账号：${user.username}`}
               >
@@ -402,7 +408,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
             ) : (
               <NavLink
                 to="/login"
-                className="inline-flex items-center justify-center min-h-11 lg:min-h-9 rounded-xl px-3 text-xs font-semibold whitespace-nowrap"
+                className="inline-flex items-center justify-center h-8 lg:h-9 rounded-lg lg:rounded-xl px-2.5 lg:px-3 text-xs font-semibold whitespace-nowrap"
                 style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}
               >
                 登录
