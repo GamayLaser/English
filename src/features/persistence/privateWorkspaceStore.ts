@@ -1,3 +1,5 @@
+import { nativeAuthHeaders, resolveApiUrl } from "../native/nativeApp";
+
 const namespace = "workspace";
 const legacySnapshotKey = "state-v1";
 const prefixes = ["workspace:", "todo:", "diary:", "ledger:", "fitness:", "english:", "reading:", "listening:", "writing:", "knowledge:", "expressions:", "dedao:", "intel:", "inspiration:", "mywork:"];
@@ -225,7 +227,11 @@ async function fetchWithTimeout(url: string, request: RequestInit, timeoutMs = 1
   const controller = new AbortController();
   const timer = window.setTimeout(() => controller.abort(), timeoutMs);
   try {
-    return await fetch(url, { ...request, signal: controller.signal });
+    return await fetch(resolveApiUrl(url), {
+      ...request,
+      headers: { ...nativeAuthHeaders(), ...request.headers },
+      signal: controller.signal,
+    });
   } catch (error) {
     if (controller.signal.aborted) throw new Error("连接云端数据超时，请刷新后重试。");
     throw error;

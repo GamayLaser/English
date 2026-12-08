@@ -1,12 +1,14 @@
 import type { AdminUserSummary, UserProfile } from "@shared/schemas";
 import { postAiChat } from "../features/ai/chatRequest";
-import { resolveApiUrl } from "../features/native/nativeApp";
+import { nativeAuthHeaders, resolveApiUrl, setNativeAuthToken } from "../features/native/nativeApp";
 
 async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
   const res = await fetch(resolveApiUrl(url), {
+    credentials: "include",
     ...init,
     headers: {
       "Content-Type": "application/json",
+      ...nativeAuthHeaders(),
       ...init?.headers,
     },
   });
@@ -25,17 +27,29 @@ let healthPromise: Promise<HealthInfo> | null = null;
 export const api = {
   auth: {
     me: () => requestJson<{ user: UserProfile | null }>("/api/auth/me"),
-    login: (username: string, password: string) =>
-      requestJson<{ user: UserProfile }>("/api/auth/login", {
+    login: async (username: string, password: string) => {
+      const res = await requestJson<{ user: UserProfile; token?: string }>("/api/auth/login", {
         method: "POST",
         body: JSON.stringify({ username, password }),
-      }),
-    register: (username: string, password: string) =>
-      requestJson<{ user: UserProfile }>("/api/auth/register", {
+      });
+      if (res.token) setNativeAuthToken(res.token);
+      return { user: res.user };
+    },
+    register: async (username: string, password: string) => {
+      const res = await requestJson<{ user: UserProfile; token?: string }>("/api/auth/register", {
         method: "POST",
         body: JSON.stringify({ username, password }),
-      }),
-    logout: () => requestJson<{ ok: boolean }>("/api/auth/logout", { method: "POST" }),
+      });
+      if (res.token) setNativeAuthToken(res.token);
+      return { user: res.user };
+    },
+    logout: async () => {
+      try {
+        return await requestJson<{ ok: boolean }>("/api/auth/logout", { method: "POST" });
+      } finally {
+        setNativeAuthToken(null);
+      }
+    },
   },
   health: () => {
     if (cachedHealth) return Promise.resolve(cachedHealth);

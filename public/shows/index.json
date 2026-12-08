@@ -61,6 +61,20 @@
       "subtitleRevision": "6da8d123bc520562"
     },
     {
+      "id": "L1E01 - Welcome",
+      "title": "Let's Learn English L1E01 - Welcome",
+      "videoUrl": "/shows/L1E01%20-%20Welcome.mp4",
+      "subtitleUrl": "/shows/L1E01%20-%20Welcome.srt",
+      "posterUrl": "/shows/L1E01%20-%20Welcome.webp",
+      "size": 47994419,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "daec7dd1e784a234"
+    },
+    {
       "id": "S01E01 - Pilot",
       "title": "S01E01 · Pilot",
       "videoUrl": "/shows/S01E01%20-%20Pilot.mp4",

@@ -1,5 +1,6 @@
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { resolveMediaUrl } from "../media/mediaUrl";
+import { resolveApiUrl } from "../native/nativeApp";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 
 export type VocabMode = "word" | "phrase" | "sentence";
@@ -126,7 +127,7 @@ export function getCardImageUrl(item: VocabEntry, cdnBaseUrl = cardsCdnBase): st
   const imageId = item.imageId || item.id;
   const base = (cdnBaseUrl || cardsCdnBase).replace(/\/$/, "");
   if (base) return `${base}/${encodeURIComponent(imageId)}.webp`;
-  return `/api/media/cards/${encodeURIComponent(imageId)}.webp`;
+  return resolveApiUrl(`/api/media/cards/${encodeURIComponent(imageId)}.webp`);
 }
 
 const prefetchedImageUrls = new Set<string>();

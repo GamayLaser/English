@@ -6,6 +6,7 @@ import type { UserProfile } from "@shared/schemas";
 import BrandLogo from "../components/ui/BrandLogo";
 import { loadWrongBook } from "../features/english/storage";
 import { installGlobalSpacebarPlayback } from "../features/media/spacebarPlayback";
+import { getApiOrigin, isNativeApp, setApiOrigin } from "../features/native/nativeApp";
 import { replaceFailedPrivateWorkspaceWithCloud, retryFailedPrivateWorkspaceSaves, subscribePrivateWorkspaceSyncErrors, type WorkspaceStorageMode } from "../features/persistence/privateWorkspaceStore";
 import { loadVocabProgress } from "../features/vocab/vocabStore";
 import type { Theme, ThemeColors } from "../types";
@@ -440,13 +441,33 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
                 style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
               >
                 <span className="zen-tnum">已掌握词卡 <strong style={{ color: "var(--accent-primary)" }}>{stats.mastered}</strong></span>
-                {stats.wrongPending > 0 ? (
-                  <span className="zen-tnum" style={{ color: "var(--accent-secondary)" }}>
-                    待复习错题 {stats.wrongPending} 道
-                  </span>
-                ) : (
-                  <span>今日学习节奏良好</span>
-                )}
+                <div className="flex items-center gap-2">
+                  {stats.wrongPending > 0 ? (
+                    <span className="zen-tnum" style={{ color: "var(--accent-secondary)" }}>
+                      待复习错题 {stats.wrongPending} 道
+                    </span>
+                  ) : (
+                    <span>今日学习节奏良好</span>
+                  )}
+                  {isNativeApp() && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setMobileMenuOpen(false);
+                        const current = getApiOrigin();
+                        const next = window.prompt("请输入后端服务器地址（如 https://your-domain.com）", current);
+                        if (next !== null) {
+                          setApiOrigin(next);
+                          window.location.reload();
+                        }
+                      }}
+                      className="rounded-lg px-2 py-0.5 font-semibold cursor-pointer"
+                      style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}
+                    >
+                      服务器
+                    </button>
+                  )}
+                </div>
               </div>
 
               {mobileNavGroups.map((group) => (
@@ -493,6 +514,28 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           </div>,
           document.body,
         )}
+
+      {isNativeApp() && !getApiOrigin() && (
+        <div
+          className="no-print shrink-0 px-4 py-2 text-center text-xs flex flex-wrap items-center justify-center gap-2"
+          style={{ background: "var(--accent-secondary-soft)", color: "var(--accent-secondary)" }}
+        >
+          <span>安卓端尚未配置服务器地址，登录、词卡图片与音视频暂时无法连接</span>
+          <button
+            type="button"
+            onClick={() => {
+              const next = window.prompt("请输入后端服务器地址（如 https://your-domain.com）", "");
+              if (next && next.trim()) {
+                setApiOrigin(next);
+                window.location.reload();
+              }
+            }}
+            className="rounded-lg px-2.5 py-0.5 font-semibold underline cursor-pointer"
+          >
+            立即设置
+          </button>
+        </div>
+      )}
 
       {syncNotice && storageMode === "remote" && (
         <div

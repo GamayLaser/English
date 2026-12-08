@@ -13,6 +13,7 @@ import { filterChipClassName, filterChipStyle } from "../components/ui/styles";
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { resolveMediaUrl } from "../features/media/mediaUrl";
+import { resolveApiUrl } from "../features/native/nativeApp";
 import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
@@ -187,7 +188,7 @@ const TranscriptRow = memo(function TranscriptRow({
 type ShowCategory = "all" | "series" | "movie";
 
 function isSeriesItem(item: ShowItem): boolean {
-  return /\bS\d{1,2}E\d{1,2}\b/i.test(item.title) || /\bS\d{1,2}E\d{1,2}\b/i.test(item.id);
+  return /\b(?:S\d{1,2}E\d{1,2}|L[12]E\d{2})\b/i.test(item.title) || /\b(?:S\d{1,2}E\d{1,2}|L[12]E\d{2})\b/i.test(item.id);
 }
 
 export default function ShowsPage({ c }: { c: ThemeColors }) {
@@ -335,7 +336,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   useEffect(() => {
     let active = true;
     fetch("/shows/index.json?v=20261207-bilingual-all")
-      .then((res) => (res.ok ? res.json() : fetch("/api/shows").then((live) => (live.ok ? live.json() : Promise.reject(new Error("无法读取片库"))))))
+      .then((res) => (res.ok ? res.json() : fetch(resolveApiUrl("/api/shows")).then((live) => (live.ok ? live.json() : Promise.reject(new Error("无法读取片库"))))))
       .then((data: { videos?: ShowItem[] }) => {
         if (!active) return;
         setShows((data.videos ?? []).map((item) => ({ ...item, videoUrl: resolveMediaUrl(item.videoUrl) })));

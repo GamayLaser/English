@@ -1,3 +1,4 @@
+import { nativeAuthHeaders, resolveApiUrl } from "../native/nativeApp";
 import { deduplicateEvents, LEARNING_MODULES, legacyLearningId, periodBounds, type LearningEvent, type LearningModule } from "@shared/learning";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 
@@ -171,8 +172,13 @@ export function flushLearningEvents(keepalive = false): Promise<void> {
           if (keepalive && bytes > 58_000) return;
           batch.push(event);
         }
-        const response = await fetch("/api/learning/events", { method: "POST", credentials: "include", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ actorId, events: batch }), signal, keepalive,
+        const response = await fetch(resolveApiUrl("/api/learning/events"), {
+          method: "POST",
+          credentials: "include",
+          headers: { "Content-Type": "application/json", ...nativeAuthHeaders() },
+          body: JSON.stringify({ actorId, events: batch }),
+          signal,
+          keepalive,
         });
         if (!response.ok) throw new Error(response.status === 409 ? "账号已切换，记录仍保留在原账号，请刷新页面。" : response.status === 401 ? "登录已过期，学习记录已暂存本机。" : "学习记录已暂存本机，联网后会自动同步。");
         if (!isLearningOwnerCurrent(owner)) return;
@@ -210,7 +216,11 @@ export function refreshLearningEvents(): Promise<void> {
       do {
         const query = new URLSearchParams({ from: String(from), until: String(now + 300_000) });
         if (cursor) query.set("cursor",cursor);
-        const response = await fetch(`/api/learning/events?${query}`, { credentials: "include", headers: { "X-Learning-User": actorId }, signal });
+        const response = await fetch(resolveApiUrl(`/api/learning/events?${query}`), {
+          credentials: "include",
+          headers: { "X-Learning-User": actorId, ...nativeAuthHeaders() },
+          signal,
+        });
         if (!response.ok) throw new Error("云端统计暂未同步，当前显示本机已保存的记录。");
         const result = await response.json() as { events: LearningEvent[]; nextCursor: string | null };
         if (!isLearningOwnerCurrent(owner)) return;

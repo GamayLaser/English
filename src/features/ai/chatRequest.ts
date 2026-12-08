@@ -1,3 +1,5 @@
+import { nativeAuthHeaders, resolveApiUrl } from "../native/nativeApp";
+
 export type AiChatMessage = { content: string; role: "system" | "user" };
 
 let aiAuthenticated = false;
@@ -14,9 +16,10 @@ export async function postAiChat(body: string, request: typeof fetch = fetch, si
   if (request === fetch && !aiAuthenticated) {
     throw new Error("请先登录后再使用 AI 批改与翻译功能");
   }
-  const response = await request("/api/ai/chat", {
+  const response = await request(resolveApiUrl("/api/ai/chat"), {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    credentials: "include",
+    headers: { "Content-Type": "application/json", ...nativeAuthHeaders() },
     body,
     signal,
   });
