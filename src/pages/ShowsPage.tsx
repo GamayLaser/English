@@ -236,7 +236,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const videoStageRef = useRef<HTMLDivElement | null>(null);
   const playerBoundsRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  useStudyActivity({ module: "shows", contentId: activeShowIdRef.current || videoSrc, title: activeTitle, enabled: Boolean(videoSrc), background: viewMode !== "video", media: () => videoRef.current });
+  useStudyActivity({ module: "shows", contentId: activeShowIdRef.current || videoSrc, title: activeTitle, enabled: Boolean(videoSrc), background: viewMode === "audio", media: () => (viewMode === "text" ? null : videoRef.current) });
   const transcriptScrollRef = useRef<HTMLDivElement | null>(null);
   const activeLineRef = useRef<HTMLDivElement | null>(null);
   const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
@@ -464,6 +464,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   const jumpToCue = useCallback(
     (cue: SubtitleCue) => {
+      if (viewMode === "text") return;
       const el = videoRef.current;
       if (!el) return;
       autoScrollPausedRef.current = false;
@@ -488,7 +489,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       }
       void el.play().catch(() => {});
     },
-    [cues],
+    [cues, viewMode],
   );
 
   async function toggleStageFullscreen() {
@@ -653,16 +654,26 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }
 
   function renderShowsTools() {
+    const viewModeLabel = viewMode === "video" ? "视频模式" : viewMode === "audio" ? "语音模式" : "纯文本";
+    const cycleViewMode = () => {
+      const next = viewMode === "video" ? "audio" : viewMode === "audio" ? "text" : "video";
+      if (next === "text") {
+        videoRef.current?.pause();
+        setLoopSentence(false);
+        setLockedCue(null);
+      }
+      setViewMode(next);
+      setToolsDrawerOpen(false);
+    };
+
     return (
       <>
         {toolChip("返回片库", () => { setToolsDrawerOpen(false); backToLibrary(); })}
-        {toolChip("视频模式", () => { setViewMode("video"); setToolsDrawerOpen(false); }, viewMode === "video")}
-        {toolChip("语音模式", () => { setViewMode("audio"); setToolsDrawerOpen(false); }, viewMode === "audio")}
-        {toolChip("纯文本", () => { setViewMode("text"); setToolsDrawerOpen(false); }, viewMode === "text")}
+        {toolChip(viewModeLabel, cycleViewMode, viewMode !== "video")}
         {toolChip(`字幕 ${subModeLabel}`, cycleSubMode, subMode !== "bilingual")}
         {toolChip(`字号 ${fontStyle.label}`, () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
-        {toolChip(`${speed}×`, () => setSpeed((s) => SPEEDS[(SPEEDS.indexOf(s) + 1) % SPEEDS.length]), speed !== 1)}
-        {toolChip(
+        {viewMode !== "text" && toolChip(`${speed}×`, () => setSpeed((s) => SPEEDS[(SPEEDS.indexOf(s) + 1) % SPEEDS.length]), speed !== 1)}
+        {viewMode !== "text" && toolChip(
           "单句循环",
           () => {
             const next = !loopSentence;
@@ -739,7 +750,25 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             </div>
           )}
 
-          <Card c={c} className={viewMode !== "video" && !anyFullscreen ? "overflow-hidden p-2.5 sm:p-3" : "overflow-hidden"}>
+          {viewMode === "text" && !anyFullscreen && (
+            <div className="flex items-center justify-between gap-2 px-1">
+              <button
+                type="button"
+                onClick={backToLibrary}
+                className="shrink-0 rounded-lg px-2 py-0.5 text-xs font-medium cursor-pointer"
+                style={{ background: c.inputBg, color: c.fgSub }}
+              >
+                ← 片库
+              </button>
+              {cues.length > 0 && (
+                <span className="shrink-0 text-xs font-medium zen-tnum" style={{ color: c.fgMuted }}>
+                  {cues.length} 句
+                </span>
+              )}
+            </div>
+          )}
+
+          <Card c={c} className={viewMode === "text" && !anyFullscreen ? "sr-only w-px h-px overflow-hidden pointer-events-none" : viewMode === "audio" && !anyFullscreen ? "overflow-hidden p-2.5 sm:p-3" : "overflow-hidden"}>
             <div
               ref={videoStageRef}
               onMouseMove={bumpControls}
@@ -896,18 +925,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
               </div>
             </div>
 
-            {viewMode !== "video" && !anyFullscreen && (
+            {viewMode === "audio" && !anyFullscreen && (
               <div className="flex items-center gap-2.5">
-                {viewMode === "text" && (
-                  <button
-                    type="button"
-                    onClick={backToLibrary}
-                    className="shrink-0 rounded-lg px-2 py-1 text-xs font-medium cursor-pointer"
-                    style={{ background: c.inputBg, color: c.fgSub }}
-                  >
-                    ← 片库
-                  </button>
-                )}
                 <button
                   type="button"
                   onClick={togglePlayPause}
