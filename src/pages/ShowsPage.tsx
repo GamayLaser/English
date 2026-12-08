@@ -3,7 +3,7 @@ import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEven
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishPageHeader } from "../components/english/EnglishUi";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
-import { ReaderBody, ReaderHeader, ReaderToolDock } from "../components/reading/ReaderLayout";
+import { ReaderHeader, ReaderToolDock } from "../components/reading/ReaderLayout";
 import { SelectionPopup } from "../components/reading/SelectionPopup";
 import { buildAnnotatedSegments, loadMediaAnnotations, type MediaAnnotation } from "../features/reading/mediaAnnotations";
 import { useSelectionTranslate } from "../features/reading/useSelectionTranslate";
@@ -1041,7 +1041,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 </p>
               </div>
             ) : (
-              <ReaderBody immersive={false}>
+              <div className={viewMode === "text" ? "space-y-1.5" : "space-y-1"}>
                 {cues.map((cue, idx) => (
                   <TranscriptRow
                     key={cue.id}
@@ -1064,7 +1064,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                     onRemoveAnnotation={(selectedText, startIndex) => selection.removeNote(cue.id, selectedText, startIndex)}
                   />
                 ))}
-              </ReaderBody>
+              </div>
             )}
           </div>
         </div>
