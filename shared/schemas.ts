@@ -101,6 +101,10 @@ export type VocabEntry = {
   word: string;
   pos?: string;
   definition: string;
+  sentenceZh?: string;
+  aliases?: string[];
+  legacyIds?: string[];
+  legacyDefinitions?: string[];
   sentence?: string;
   topic?: string;
   context?: string[];

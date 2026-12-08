@@ -6,6 +6,7 @@ export interface Sentence {
   en: string;
   zh: string;
   source?: "built-in" | "imported";
+  legacyIds?: string[];
 }
 
 export interface ImportResult {

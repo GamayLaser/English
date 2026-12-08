@@ -5,6 +5,7 @@ import { CheckIcon } from "../components/ui/navigationIcons";
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { loadSentenceLearningStats } from "../features/english/learningStats";
 import { markTodayModule } from "../features/persistence/todayActivity";
+import { getBookmarkTranslation, getSentenceTranslation } from "../features/vocab/sentenceTranslations";
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
 import {
@@ -37,7 +38,7 @@ const MODE_META: Record<
   },
   sentence: {
     title: "情景句子",
-    searchPlaceholder: "搜索英文句子、对话或情境…",
+    searchPlaceholder: "搜索英文句子、中文翻译或情境…",
   },
 };
 
@@ -452,6 +453,8 @@ const SentenceCardItem = memo(function SentenceCardItem({
   onToggleBookmark: (id: string) => void;
   onToggleMastered: (id: string) => void;
 }) {
+  const [showZh, setShowZh] = useState(false);
+  const translation = getSentenceTranslation(item);
   return (
     <article className="sentence-card">
       <div className="sentence-headline">
@@ -505,6 +508,21 @@ const SentenceCardItem = memo(function SentenceCardItem({
           </button>
         </div>
       </div>
+      {translation && (
+        <div>
+          <button
+            type="button"
+            className="text-xs font-medium cursor-pointer"
+            style={{ color: "var(--accent-primary)" }}
+            aria-expanded={showZh}
+            aria-controls={`sentence-zh-${item.id}`}
+            onClick={() => setShowZh((value) => !value)}
+          >
+            {showZh ? "收起中文" : "显示中文"}
+          </button>
+          {showZh && <p id={`sentence-zh-${item.id}`} className="sentence-definition mt-2" lang="zh-CN">{translation}</p>}
+        </div>
+      )}
     </article>
   );
 });
@@ -650,6 +668,8 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
       return (
         item.word.toLowerCase().includes(q) ||
         item.definition.toLowerCase().includes(q) ||
+        getSentenceTranslation(item).toLowerCase().includes(q) ||
+        (item.topic || "").toLowerCase().includes(q) ||
         (item.sentence || "").toLowerCase().includes(q) ||
         (item.pattern || "").toLowerCase().includes(q)
       );
@@ -693,36 +713,32 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   }, [mode, visibleCards]);
 
   const toggleBookmark = useCallback((id: string) => {
-    setBookmarked((prev) => {
-      const next = new Set(prev);
-      const adding = !next.has(id);
-      if (adding) next.add(id);
-      else next.delete(id);
-      saveVocabBookmarks(next);
-      if (adding) {
-        const found = entries.find((e) => e.id === id);
-        if (found) {
-          addUserChunk({
-            en: found.word,
-            zh: found.definition,
-            context: found.sentence || undefined,
-            source: "card",
-          });
-        }
+    const next = new Set(loadVocabProgress().bookmarked);
+    const adding = !next.has(id);
+    if (adding) next.add(id);
+    else next.delete(id);
+    setBookmarked(next);
+    saveVocabBookmarks(next);
+    if (adding) {
+      const found = entries.find((e) => e.id === id);
+      if (found) {
+        addUserChunk({
+          en: found.word,
+          zh: getBookmarkTranslation(found),
+          context: found.sentence || undefined,
+          source: "card",
+        });
       }
-      return next;
-    });
+    }
   }, [entries]);
 
   const toggleMastered = useCallback((id: string) => {
     markTodayModule("vocab");
-    setMastered((prev) => {
-      const next = new Set(prev);
-      if (next.has(id)) next.delete(id);
-      else next.add(id);
-      saveVocabMastered(next);
-      return next;
-    });
+    const next = new Set(loadVocabProgress().mastered);
+    if (next.has(id)) next.delete(id);
+    else next.add(id);
+    setMastered(next);
+    saveVocabMastered(next);
   }, []);
 
   const flashcardList = shuffledOrder ?? filteredCards;
@@ -1038,7 +1054,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                     </span>
                   )}
                   <p className="text-xl font-semibold mb-4" style={{ color: c.fg }}>
-                    {activeFlashcard.definition}
+                    {activeFlashcard.entryType === "sentence" ? getSentenceTranslation(activeFlashcard) : activeFlashcard.definition}
                   </p>
                   {activeFlashcard.sentence && (
                     <p

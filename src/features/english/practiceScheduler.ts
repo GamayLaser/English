@@ -43,8 +43,11 @@ export function createPracticeSet({
   directionMode = "zh2en",
 }: SchedulerInput): PracticeQuestion[] {
   const now = Date.now();
-  const libraryIds = new Set(library.map((sentence) => sentence.id));
-  const reviewCandidates = wrongBook.filter((item) => item.lastVerdict !== "acceptable" && libraryIds.has(item.sentence.id));
+  const currentSentences = new Map(library.map((sentence) => [sentence.id, sentence]));
+  for (const sentence of library) for (const id of sentence.legacyIds || []) {
+    if (!currentSentences.has(id)) currentSentences.set(id, sentence);
+  }
+  const reviewCandidates = wrongBook.filter((item) => item.lastVerdict !== "acceptable" && currentSentences.has(item.sentence.id));
   const reviewCount = Math.max(
     0,
     Math.min(MAX_REVIEWS_PER_GROUP, targetReviewsAfterGroup(groupsCreated) - reviewsAssigned, reviewCandidates.length),
@@ -54,12 +57,12 @@ export function createPracticeSet({
     .sort((a, b) => reviewPriority(b, now) - reviewPriority(a, now))
     .slice(0, reviewCount)
     .map((item) => ({
-      sentence: item.sentence,
+      sentence: { ...(currentSentences.get(item.sentence.id) ?? item.sentence), id: item.sentence.id },
       kind: "review" as const,
       previousIssues: item.latestAttempt?.evaluation.issues ?? [],
     }));
 
-  const usedIds = new Set(reviews.map((item) => item.sentence.id));
+  const usedIds = new Set(reviews.map((item) => currentSentences.get(item.sentence.id)?.id ?? item.sentence.id));
   const fresh = shuffled(library.filter((sentence) => !usedIds.has(sentence.id)))
     .slice(0, PRACTICE_GROUP_SIZE - reviews.length)
     .map((sentence) => ({ sentence, kind: "fresh" as const, previousIssues: [] }));

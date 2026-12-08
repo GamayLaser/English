@@ -12,7 +12,9 @@ import {
   type ChunkSource,
   type UserChunk,
 } from "../features/chunks/chunksStore";
-import { speakVocabText } from "../features/vocab/vocabStore";
+import { loadCategoryEntries, speakVocabText } from "../features/vocab/vocabStore";
+import { hydrateLegacySentenceChunks } from "../features/vocab/sentenceTranslations";
+import type { VocabEntry } from "@shared/schemas";
 import type { ThemeColors } from "../types";
 
 type StatusFilter = "all" | "pending" | "mastered";
@@ -67,6 +69,7 @@ const SOURCE_LABELS: Record<SourceFilter, string> = {
 export default function ChunksPage({ c }: { c: ThemeColors }) {
   const navigate = useNavigate();
   const [tick, setTick] = useState(0);
+  const [sentenceEntries, setSentenceEntries] = useState<VocabEntry[]>([]);
   const [statusFilter, setStatusFilter] = useState<StatusFilter>("all");
   const [sourceFilter, setSourceFilter] = useState<SourceFilter>("all");
   const [query, setQuery] = useState("");
@@ -78,13 +81,19 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
   const [revealed, setRevealed] = useState(false);
 
   useEffect(() => {
+    let active = true;
+    loadCategoryEntries("sentences").then((entries) => { if (active) setSentenceEntries(entries); }).catch(() => {});
+    return () => { active = false; };
+  }, []);
+
+  useEffect(() => {
     const refresh = () => setTick((t) => t + 1);
     window.addEventListener("workspace:stats-updated", refresh);
     return () => window.removeEventListener("workspace:stats-updated", refresh);
   }, []);
 
   void tick;
-  const chunks = loadUserChunks();
+  const chunks = hydrateLegacySentenceChunks(loadUserChunks(), sentenceEntries);
   const dueChunks = getDueUserChunks();
 
   const counts = useMemo(() => {

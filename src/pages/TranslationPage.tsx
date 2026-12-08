@@ -2,6 +2,7 @@ import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment 
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router";
+import type { VocabEntry } from "@shared/schemas";
 import { AutoAdvance, DiffFeedbackCard } from "../components/english/DiffFeedbackCard";
 import { EnglishPageHeader, EnglishSegmentedTabs } from "../components/english/EnglishUi";
 import { ERROR_LABELS } from "../components/english/RadarScoreCard";
@@ -25,6 +26,7 @@ import {
 } from "../features/english/storage";
 import { loadCategoryEntries, loadVocabProgress, saveVocabMastered } from "../features/vocab/vocabStore";
 import { workspaceStorage } from "../features/persistence/privateWorkspaceStore";
+import { hydrateLegacySentenceChunks, hydrateSentenceQuestions, toPracticeSentence } from "../features/vocab/sentenceTranslations";
 import type { Evaluation, PracticeQuestion, Sentence } from "../features/english/types";
 import type { ThemeColors } from "../types";
 
@@ -63,6 +65,7 @@ function buildQuestionBatch(
   directionMode: PracticeDirectionMode = "en2zh",
   sourceFilter: PracticeSourceFilter = "smart",
   sentencePool: Sentence[] = loadSentenceLibrary(),
+  sentenceEntries: VocabEntry[] = [],
 ) {
   const seen = loadSeenSentenceIds();
   const hasZhPool = sentencePool.filter((s) => Boolean(s.zh?.trim()));
@@ -78,7 +81,7 @@ function buildQuestionBatch(
     directionMode,
   });
 
-  const chunkQuestions: PracticeQuestion[] = loadUserChunks()
+  const chunkQuestions: PracticeQuestion[] = hydrateLegacySentenceChunks(loadUserChunks(), sentenceEntries)
     .filter((ch) => !ch.mastered && ch.en.trim() && (directionMode === "en2zh" || ch.zh.trim()))
     .slice(0, sourceFilter === "chunks" ? 20 : 3)
     .map((ch, idx) => ({
@@ -106,8 +109,9 @@ function createSession(
   directionMode: PracticeDirectionMode = "en2zh",
   sourceFilter: PracticeSourceFilter = "smart",
   sentencePool?: Sentence[],
+  sentenceEntries: VocabEntry[] = [],
 ): TranslationPracticeSession {
-  return { questions: buildQuestionBatch(directionMode, sourceFilter, sentencePool), index: 0, answer: "", attempts: [], evaluation: null };
+  return { questions: buildQuestionBatch(directionMode, sourceFilter, sentencePool, sentenceEntries), index: 0, answer: "", attempts: [], evaluation: null };
 }
 
 function loadOrCreateSession(): TranslationPracticeSession {
@@ -130,6 +134,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const [directionMode, setDirectionMode] = useState<PracticeDirectionMode>("en2zh");
   const [sourceFilter, setSourceFilter] = useState<PracticeSourceFilter>("smart");
   const [sentencePool, setSentencePool] = useState<Sentence[]>(() => loadSentenceLibrary());
+  const [sentenceEntries, setSentenceEntries] = useState<VocabEntry[]>([]);
   const answerInputRef = useRef<HTMLTextAreaElement>(null);
   const current = questions[index];
   useStudyActivity({ module: "translation", contentId: current?.sentence.id ?? "", title: current?.sentence.en ?? "", enabled: Boolean(answer.trim()) });
@@ -139,20 +144,25 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     loadCategoryEntries("sentences")
       .then((entries) => {
         if (!active || !entries.length) return;
-        const mapped: Sentence[] = entries
-          .filter((item) => item.word?.trim())
-          .map((item) => ({
-            id: item.id,
-            en: item.word.trim(),
-            zh: /[\u4e00-\u9fff]/.test(item.definition || "") ? item.definition.trim() : "",
-            source: "imported",
-          }));
+        const mapped = entries.map(toPracticeSentence).filter((item): item is Sentence => item !== null);
         if (!mapped.length) return;
+        setSentenceEntries(entries);
         setSentencePool(mapped);
         setPractice((prev) => {
           const isInitialBuiltIn = prev.questions.every((q) => q.sentence.id.startsWith("greetings-"));
-          if (!isInitialBuiltIn || prev.attempts.length > 0) return prev;
-          const fresh = createSession(directionMode, sourceFilter, mapped);
+          if (!isInitialBuiltIn || prev.attempts.length > 0) {
+            const before = hydrateSentenceQuestions(prev.questions.slice(0, prev.index), entries, loadUserChunks());
+            const pending = hydrateSentenceQuestions(prev.questions.slice(prev.index), entries, loadUserChunks());
+            if (!pending.length) return { ...createSession(directionMode, sourceFilter, mapped, entries), attempts: prev.attempts };
+            const changed = pending[0].sentence.id !== prev.questions[prev.index]?.sentence.id || pending[0].sentence.en !== prev.questions[prev.index]?.sentence.en;
+            return {
+              ...prev,
+              questions: [...before, ...pending],
+              index: before.length,
+              ...(changed ? { answer: "", evaluation: null } : {}),
+            };
+          }
+          const fresh = createSession(directionMode, sourceFilter, mapped, entries);
           saveTranslationPracticeSession(fresh);
           return fresh;
         });
@@ -168,7 +178,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     const wrongItem = loadWrongBook().find((item) => item.sentence.id === wrongIdParam);
     if (wrongItem) {
       const targetQuestion: PracticeQuestion = {
-        sentence: wrongItem.sentence,
+        sentence: sentencePool.find((item) => item.id === wrongItem.sentence.id) ?? wrongItem.sentence,
         kind: "review",
         direction: "zh2en",
         previousIssues: wrongItem.latestAttempt?.evaluation.issues ?? [],
@@ -181,7 +191,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         directionMode: "zh2en",
       }).filter((q) => q.sentence.id !== wrongIdParam);
       replacePractice({
-        questions: [targetQuestion, ...base],
+        questions: hydrateSentenceQuestions([targetQuestion, ...base], sentenceEntries, loadUserChunks()),
         index: 0,
         answer: "",
         attempts: [],
@@ -194,7 +204,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     if (sourceParam !== "wrongbook") return;
-    const wrongQuestions = createWrongBookSet(loadWrongBook(), "zh2en");
+    const wrongQuestions = hydrateSentenceQuestions(createWrongBookSet(loadWrongBook(), "zh2en"), sentenceEntries, loadUserChunks());
     if (wrongQuestions.length > 0) {
       replacePractice({ questions: wrongQuestions, index: 0, answer: "", attempts: [], evaluation: null });
       setMessage(`优先安排错题本中的 ${wrongQuestions.length} 道待复习题。`);
@@ -247,7 +257,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
 
   function next() {
     if (index + 1 >= questions.length) {
-      const nextBatch = buildQuestionBatch(directionMode, sourceFilter, sentencePool);
+      const nextBatch = buildQuestionBatch(directionMode, sourceFilter, sentencePool, sentenceEntries);
       replacePractice({
         ...practice,
         questions: nextBatch,
@@ -263,7 +273,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
 
   function switchSettings(nextDir = directionMode, nextSource = sourceFilter) {
     replacePractice({
-      ...createSession(nextDir, nextSource, sentencePool),
+      ...createSession(nextDir, nextSource, sentencePool, sentenceEntries),
       attempts,
     });
     setMessage("");
