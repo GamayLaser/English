@@ -1,9 +1,9 @@
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
-import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishButton, EnglishPageHeader } from "../components/english/EnglishUi";
-import { Card } from "../components/ui";
+import { Card, SearchField, SelectDropdown } from "../components/ui";
+import { filterChipClassName, filterChipStyle } from "../components/ui/styles";
 import { placeVocabCard, VocabCardPopover, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import {
   dualPageLabel,
@@ -36,7 +36,6 @@ import {
   loadPodcastEpisode,
   loadPodcastFontIdx,
   loadPodcastIndex,
-  podcastVolumeId,
   groupPodcastVolumes,
   loadPodcastRate,
   loadPodcastShowZh,
@@ -98,11 +97,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [loading, setLoading] = useState(() => !initialIndex?.episodes.length);
   const [error, setError] = useState("");
   const [viewMode, setViewMode] = useState<"hub" | "player">("hub");
-  const [activeSeries, setActiveSeries] = useState<"daily" | "englishpod">(() =>
-    initialEpId.startsWith("englishpod-") ? "englishpod" : "daily",
-  );
-  const [tocOpen, setTocOpen] = useState(false);
-  const [openVolumes, setOpenVolumes] = useState<Set<string>>(() => new Set());
+  const [hubSeries, setHubSeries] = useState<"all" | "daily" | "englishpod">("all");
+  const [hubStatus, setHubStatus] = useState<"all" | "pending" | "done">("all");
+  const [hubGroup, setHubGroup] = useState("all");
+  const [hubQuery, setHubQuery] = useState("");
+  const [hubLimit, setHubLimit] = useState(60);
 
   const [selectedMeta, setSelectedMeta] = useState<PodcastEpisodeMeta | null>(() => initialMeta);
   const [episode, setEpisode] = useState<PodcastEpisodeContent | null>(() => initialEpisode);
@@ -184,7 +183,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const activeLineRef = useRef<HTMLParagraphElement | null>(null);
   const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
   const spreadCardRef = useRef<HTMLDivElement | null>(null);
-  const tocDrawerRef = useRef<HTMLElement | null>(null);
   const openedOnceRef = useRef(false);
   const autoPlayNextRef = useRef(false);
   const spreadViewportRef = useRef<HTMLDivElement | null>(null);
@@ -294,11 +292,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape" && immersive && !activeVocabCard && !tocOpen) {
+      if (e.key === "Escape" && immersive && !activeVocabCard) {
         setImmersive(false);
         return;
       }
-      if (activeVocabCard || tocOpen || isTypingTarget(e.target) || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (activeVocabCard || isTypingTarget(e.target) || e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
         if (dualSpreadActive) {
           e.preventDefault();
@@ -323,7 +321,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [dualSpreadActive, spreadPage, spreadLayout.totalSpreads, activeVocabCard, tocOpen, immersive, selectedMeta, cues]);
+  }, [dualSpreadActive, spreadPage, spreadLayout.totalSpreads, activeVocabCard, immersive, selectedMeta, cues]);
 
   const dualStride = dualSpreadActive ? spreadGeometry(spreadLayout.width).stride : 0;
 
@@ -457,34 +455,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     }
     void openEpisode(start, false);
   }, [loading, episodes, openEpisode, episode]);
-
-  useEffect(() => {
-    if (!selectedMeta) return;
-    const id = podcastVolumeId(selectedMeta);
-    setOpenVolumes((prev) => (prev.has(id) ? prev : new Set(prev).add(id)));
-  }, [selectedMeta]);
-
-  useEffect(() => {
-    if (!tocOpen) return;
-    const frame = requestAnimationFrame(() => {
-      const root = tocDrawerRef.current;
-      const el = root?.querySelector<HTMLElement>("[data-podcast-current='true']");
-      if (!root || !el) return;
-      const rootRect = root.getBoundingClientRect();
-      const elRect = el.getBoundingClientRect();
-      root.scrollTop += elRect.top - rootRect.top - root.clientHeight / 2 + elRect.height / 2;
-    });
-    return () => cancelAnimationFrame(frame);
-  }, [tocOpen, selectedMeta?.id]);
-
-  useEffect(() => {
-    if (!tocOpen) return;
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setTocOpen(false);
-    };
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [tocOpen]);
 
   function toggleCompleted(id: string) {
     const next = new Set(completedIds);
@@ -638,12 +608,13 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     saveVocabMastered(next);
   }
 
+  const currentSeriesIsEp = Boolean(selectedMeta?.id.startsWith("englishpod-"));
   const seriesEpisodes = useMemo(
     () =>
       episodes.filter((ep) =>
-        activeSeries === "englishpod" ? ep.id.startsWith("englishpod-") : !ep.id.startsWith("englishpod-"),
+        currentSeriesIsEp ? ep.id.startsWith("englishpod-") : !ep.id.startsWith("englishpod-"),
       ),
-    [episodes, activeSeries],
+    [episodes, currentSeriesIsEp],
   );
   const activeIdx = selectedMeta ? seriesEpisodes.findIndex((e) => e.id === selectedMeta.id) : -1;
   const nextEp = activeIdx >= 0 && activeIdx < seriesEpisodes.length - 1 ? seriesEpisodes[activeIdx + 1] : null;
@@ -754,93 +725,230 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     );
   }
 
-  function toggleVolume(volumeId: string) {
-    setOpenVolumes((prev) => {
-      const next = new Set(prev);
-      if (next.has(volumeId)) next.delete(volumeId);
-      else next.add(volumeId);
-      return next;
-    });
-  }
-
-  function enterSeries(series: "daily" | "englishpod", openToc = false) {
-    setActiveSeries(series);
-    setViewMode("player");
-    setTocOpen(openToc);
-    const pool = episodes.filter((ep) =>
-      series === "englishpod" ? ep.id.startsWith("englishpod-") : !ep.id.startsWith("englishpod-"),
-    );
-    if (!pool.length) return;
-    const currentInPool = selectedMeta && pool.some((ep) => ep.id === selectedMeta.id) ? selectedMeta : pool[0];
-    if (!selectedMeta || selectedMeta.id !== currentInPool.id || !episode || episode.id !== currentInPool.id) {
-      void openEpisode(currentInPool);
-    }
-  }
-
   if (viewMode === "hub") {
     const dailyPool = episodes.filter((ep) => !ep.id.startsWith("englishpod-"));
     const epPool = episodes.filter((ep) => ep.id.startsWith("englishpod-"));
-    const dailyDone = dailyPool.filter((ep) => completedIds.has(ep.id)).length;
-    const epDone = epPool.filter((ep) => completedIds.has(ep.id)).length;
-    const seriesCards = [
-      {
-        id: "daily" as const,
-        eyebrow: "DAILY ENGLISH TALK",
-        title: "日常英语播客",
-        desc: "120 期双语精讲，涵盖生活会话、地道表达与文化背景，支持中英对照与逐句精听。",
-        count: dailyPool.length || 120,
-        done: dailyDone,
-        preview: dailyPool[0]?.title ?? "EP 001",
-      },
-      {
-        id: "englishpod" as const,
-        eyebrow: "ENGLISHPOD PODCASTS",
-        title: "EnglishPod 讲解",
-        desc: "365 期经典情景播客，外教深入拆解核心词汇、实用句型与地道用法。",
-        count: epPool.length || 365,
-        done: epDone,
-        preview: epPool[0]?.title ?? "EnglishPod 001",
-      },
-    ];
+    const seriesPool =
+      hubSeries === "daily" ? dailyPool : hubSeries === "englishpod" ? epPool : episodes;
+    const seriesVolumes = groupPodcastVolumes(seriesPool);
+    const q = hubQuery.trim().toLowerCase();
+    const filteredEpisodes = seriesPool.filter((ep) => {
+      if (hubStatus === "done" && !completedIds.has(ep.id)) return false;
+      if (hubStatus === "pending" && completedIds.has(ep.id)) return false;
+      if (hubGroup !== "all") {
+        const vol = seriesVolumes.find((v) => v.id === hubGroup);
+        if (vol && !vol.chapters.some((ch) => ch.id === ep.id)) return false;
+      }
+      if (q) {
+        const hay = `${String(ep.number).padStart(3, "0")} ${ep.title}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+    const visibleEpisodes = filteredEpisodes.slice(0, hubLimit);
+
     return (
-      <div className="container-page space-y-6 pb-8 zen-page-enter">
+      <div className="container-page space-y-5 pb-8 zen-page-enter">
         <EnglishPageHeader
           c={c}
           eyebrow="PODCAST LIBRARY"
           title="英语播客"
-          description="选择你要收听的播客系列，支持逐句点读、倍速精听与生词收藏。"
+          description="选择一期播客开始双语精听、划词翻译与生词收藏。"
         />
+
+        {selectedMeta && (
+          <Card c={c} hover className="p-3.5 sm:p-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div className="min-w-0">
+                <div className="flex items-center gap-2 text-xs font-semibold" style={{ color: c.accent }}>
+                  <span>上次收听</span>
+                  <span className="zen-tnum opacity-80">
+                    {selectedMeta.id.startsWith("englishpod-") ? "EnglishPod" : "日常英语"} · #{String(selectedMeta.number).padStart(3, "0")}
+                  </span>
+                </div>
+                <p className="mt-0.5 text-sm sm:text-base font-semibold truncate" style={{ color: c.fg }} lang="en">
+                  {selectedMeta.title}
+                </p>
+              </div>
+              <EnglishButton
+                c={c}
+                variant="primary"
+                className="shrink-0"
+                onClick={() => setViewMode("player")}
+              >
+                继续收听 →
+              </EnglishButton>
+            </div>
+          </Card>
+        )}
+
         {loading && !episodes.length ? (
           <div className="py-16 text-center text-sm" style={{ color: c.fgMuted }}>
-            {error || "正在加载播客目录…"}
+            {error || "正在加载播客集库…"}
           </div>
         ) : (
-          <div className="grid gap-5 md:grid-cols-2">
-            {seriesCards.map((item) => (
-              <Card key={item.id} c={c} hover className="p-6 flex flex-col justify-between gap-5">
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-xs font-semibold tracking-[0.16em] uppercase" style={{ color: c.accent }}>
-                      {item.eyebrow}
-                    </span>
-                    <span className="rounded-full px-2.5 py-0.5 text-xs font-medium zen-tnum" style={{ background: c.accentDim, color: c.accent }}>
-                      已完成 {item.done} / {item.count} 期
-                    </span>
-                  </div>
-                  <h2 className="text-xl font-bold tracking-tight" style={{ color: c.fg }}>
-                    {item.title}
-                  </h2>
-                  <p className="text-sm leading-relaxed" style={{ color: c.fgMuted }}>
-                    {item.desc}
-                  </p>
+          <div className="space-y-4">
+            <div className="flex flex-col gap-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="播客系列">
+                  {(
+                    [
+                      { id: "all", label: `全部 (${episodes.length})` },
+                      { id: "daily", label: `日常英语 (${dailyPool.length})` },
+                      { id: "englishpod", label: `EnglishPod (${epPool.length})` },
+                    ] as const
+                  ).map((tab) => {
+                    const active = hubSeries === tab.id;
+                    return (
+                      <button
+                        key={tab.id}
+                        type="button"
+                        role="tab"
+                        aria-selected={active}
+                        onClick={() => {
+                          setHubSeries(tab.id);
+                          setHubGroup("all");
+                          setHubLimit(60);
+                        }}
+                        className={filterChipClassName(true)}
+                        style={filterChipStyle(active, c)}
+                      >
+                        {tab.label}
+                      </button>
+                    );
+                  })}
                 </div>
-                <div className="flex flex-wrap items-center gap-2.5 pt-2">
-                  <EnglishButton c={c} variant="primary" onClick={() => enterSeries(item.id, false)}>
-                    进入收听 →
-                  </EnglishButton>
+                <div className="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="收听进度">
+                  {(
+                    [
+                      { id: "all", label: "全部状态" },
+                      { id: "pending", label: "未完成" },
+                      { id: "done", label: "已完成" },
+                    ] as const
+                  ).map((tab) => {
+                    const active = hubStatus === tab.id;
+                    return (
+                      <button
+                        key={tab.id}
+                        type="button"
+                        role="tab"
+                        aria-selected={active}
+                        onClick={() => {
+                          setHubStatus(tab.id);
+                          setHubLimit(60);
+                        }}
+                        className={filterChipClassName(true)}
+                        style={filterChipStyle(active, c)}
+                      >
+                        {tab.label}
+                      </button>
+                    );
+                  })}
                 </div>
+              </div>
+
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+                <SelectDropdown
+                  c={c}
+                  value={hubGroup}
+                  ariaLabel="选择分卷集数"
+                  className="sm:w-[220px] shrink-0"
+                  options={[
+                    { value: "all", label: `全部分组 (${seriesPool.length} 期)` },
+                    ...seriesVolumes.map((vol) => ({
+                      value: vol.id,
+                      label: vol.name,
+                      hint: `${vol.chapters.length} 期`,
+                    })),
+                  ]}
+                  onChange={(nextGroup) => {
+                    setHubGroup(nextGroup);
+                    setHubLimit(60);
+                  }}
+                />
+                <SearchField
+                  c={c}
+                  value={hubQuery}
+                  onChange={(val) => {
+                    setHubQuery(val);
+                    setHubLimit(60);
+                  }}
+                  placeholder="搜索期号或英文标题…"
+                  label="搜索播客"
+                  className="flex-1 min-w-0"
+                />
+              </div>
+            </div>
+
+            {filteredEpisodes.length === 0 ? (
+              <Card c={c} className="py-14 text-center">
+                <p className="text-sm" style={{ color: c.fgMuted }}>
+                  没有找到匹配的播客，换个关键词或筛选条件试试。
+                </p>
               </Card>
-            ))}
+            ) : (
+              <>
+                <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+                  {visibleEpisodes.map((ep) => {
+                    const isEp = ep.id.startsWith("englishpod-");
+                    const isDone = completedIds.has(ep.id);
+                    const isCurrent = selectedMeta?.id === ep.id;
+                    return (
+                      <Card
+                        key={ep.id}
+                        c={c}
+                        hover
+                        onClick={() => {
+                          setViewMode("player");
+                          void openEpisode(ep);
+                        }}
+                        className="p-3.5 cursor-pointer flex flex-col justify-between gap-2.5"
+                        style={isCurrent ? { borderColor: c.accent } : undefined}
+                      >
+                        <div className="space-y-1.5 min-w-0">
+                          <div className="flex items-center justify-between gap-2">
+                            <span
+                              className="rounded-md px-1.5 py-0.5 text-[11px] font-semibold zen-tnum"
+                              style={{ background: c.accentDim, color: c.accent }}
+                            >
+                              {isEp ? "EnglishPod" : "日常英语"} · #{String(ep.number).padStart(3, "0")}
+                            </span>
+                            {isDone && (
+                              <span
+                                className="rounded-full px-2 py-0.5 text-[11px] font-semibold"
+                                style={{ background: c.successDim, color: c.success }}
+                              >
+                                ✓ 已完成
+                              </span>
+                            )}
+                          </div>
+                          <h3 className="text-sm font-semibold leading-snug line-clamp-2" style={{ color: c.fg }} lang="en">
+                            {ep.title}
+                          </h3>
+                        </div>
+                        <div className="flex items-center justify-between gap-2 pt-1.5 border-t text-xs" style={{ borderColor: c.borderSub, color: c.fgMuted }}>
+                          <span className="zen-tnum">
+                            约 {ep.estimatedMinutes} 分钟 · {ep.wordCount} 词
+                          </span>
+                          <span className="font-semibold" style={{ color: c.accent }} aria-hidden="true">→</span>
+                        </div>
+                      </Card>
+                    );
+                  })}
+                </div>
+                {hubLimit < filteredEpisodes.length && (
+                  <div className="pt-2 text-center">
+                    <EnglishButton
+                      c={c}
+                      variant="secondary"
+                      onClick={() => setHubLimit((prev) => prev + 60)}
+                    >
+                      加载更多（还有 {filteredEpisodes.length - hubLimit} 期）
+                    </EnglishButton>
+                  </div>
+                )}
+              </>
+            )}
           </div>
         )}
       </div>
@@ -860,15 +968,13 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       <>
         <ReaderToolButton
           c={c}
-          label="切换播客"
+          label="返回集库"
           onClick={() => {
             closeAudioPlayback();
-            setTocOpen(false);
             setToolsDrawerOpen(false);
             setViewMode("hub");
           }}
         />
-        <ReaderToolButton c={c} label="目录" active={tocOpen} onClick={() => { setTocOpen((open) => !open); setToolsDrawerOpen(false); }} />
         <ReaderToolButton c={c} label="波浪线" active={showVocabHints} onClick={() => setShowVocabHints((value) => !value)} />
         {hasBilingual && (
           <ReaderToolButton
@@ -932,7 +1038,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
           active={immersive}
           onClick={() => {
             setImmersive((value) => !value);
-            setTocOpen(false);
             setToolsDrawerOpen(false);
           }}
         />
@@ -1063,94 +1168,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
           )}
         </ReaderBook>
       </ReaderStage>
-
-      {tocOpen && typeof document !== "undefined" && createPortal(
-        <div className="fixed inset-0 z-50">
-          <button type="button" className="absolute inset-0 cursor-pointer" style={{ background: "rgba(0,0,0,0.45)" }} aria-label="关闭目录" onClick={() => setTocOpen(false)} />
-          <aside
-            ref={tocDrawerRef}
-            className="absolute inset-y-0 left-0 w-[min(86vw,340px)] overflow-y-auto p-4"
-            style={{ background: c.card, borderRight: `1px solid ${c.border}` }}
-          >
-            <div className="mb-3 flex items-center justify-between">
-              <span className="text-sm font-semibold" style={{ color: c.fg }}>章节目录</span>
-              <button type="button" className="rounded-lg px-2 py-1 text-xs cursor-pointer" style={{ color: c.fgMuted }} onClick={() => setTocOpen(false)}>关闭</button>
-            </div>
-            <nav aria-label="播客章节目录">
-              <div className="mb-3 flex items-center justify-between gap-2 px-1">
-                <p className="text-xs font-semibold tracking-[0.16em] uppercase" style={{ color: c.accent }}>
-                  {activeSeries === "englishpod" ? "EnglishPod 讲解" : "日常英语播客"}
-                </p>
-                <button
-                  type="button"
-                  onClick={() => {
-                    closeAudioPlayback();
-                    setTocOpen(false);
-                    setViewMode("hub");
-                  }}
-                  className="rounded-lg px-2 py-1 text-xs font-medium cursor-pointer"
-                  style={{ background: c.inputBg, color: c.fgSub }}
-                >
-                  切换播客
-                </button>
-              </div>
-              <div className="space-y-1">
-                {volumes.map((volume) => {
-                  const open = openVolumes.has(volume.id);
-                  const containsCurrent = volume.chapters.some((chapter) => chapter.id === selectedMeta.id);
-                  return (
-                    <div key={volume.id}>
-                      <button
-                        type="button"
-                        aria-expanded={open}
-                        onClick={() => toggleVolume(volume.id)}
-                        className="flex w-full items-center gap-2 rounded-lg px-2 py-2 text-left text-sm font-semibold cursor-pointer"
-                        style={{ color: containsCurrent ? c.accent : c.fg }}
-                      >
-                        <span className="w-3 shrink-0 text-xs" style={{ color: c.fgMuted }}>{open ? "▾" : "▸"}</span>
-                        <span className="min-w-0 flex-1 truncate">{volume.name}</span>
-                        <span className="shrink-0 text-xs zen-tnum" style={{ color: c.fgMuted }}>{volume.chapters.length}</span>
-                      </button>
-                      {open && (
-                        <ul className="ml-3 border-l py-1" style={{ borderColor: c.borderSub }}>
-                          {volume.chapters.map((chapter) => {
-                            const isCurrent = chapter.id === selectedMeta.id;
-                            const isDone = completedIds.has(chapter.id);
-                            return (
-                              <li key={chapter.id}>
-                                <button
-                                  type="button"
-                                  data-podcast-current={isCurrent ? "true" : undefined}
-                                  title={chapter.title}
-                                  onClick={() => {
-                                    void openEpisode(chapter);
-                                    setTocOpen(false);
-                                  }}
-                                  className="flex w-full items-center gap-2 rounded-md px-2.5 py-1.5 text-left text-xs cursor-pointer"
-                                  style={{
-                                    color: isCurrent ? c.accent : c.fgSub,
-                                    background: isCurrent ? c.accentDim : "transparent",
-                                    fontWeight: isCurrent ? 600 : 400,
-                                  }}
-                                >
-                                  <span className="w-7 shrink-0 zen-tnum">{String(chapter.number).padStart(3, "0")}</span>
-                                  <span className="min-w-0 flex-1 truncate" lang="en">{chapter.title}</span>
-                                  {isDone && <span className="shrink-0" style={{ color: c.success }}>✓</span>}
-                                </button>
-                              </li>
-                            );
-                          })}
-                        </ul>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
-            </nav>
-          </aside>
-        </div>,
-        document.body,
-      )}
 
       <SelectionPopup
         c={c}
