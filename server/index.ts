@@ -50,6 +50,10 @@ if (serveStaticFiles) {
     await next();
     const requestPath = new URL(c.req.url).pathname;
     if (c.res.headers.has("Cache-Control")) return;
+    if (requestPath === "/shows/index.json") {
+      c.res.headers.set("Cache-Control", "no-store");
+      return;
+    }
     if (requestPath === "/media-cache-sw.js") {
       c.res.headers.set("Cache-Control", "no-cache");
       return;

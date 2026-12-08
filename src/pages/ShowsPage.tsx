@@ -335,7 +335,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     let active = true;
-    fetch("/shows/index.json?v=20261207-bilingual-all")
+    fetch(resolveApiUrl("/shows/index.json?v=20261208-voa"), { cache: "no-store" })
       .then((res) => (res.ok ? res.json() : fetch(resolveApiUrl("/api/shows")).then((live) => (live.ok ? live.json() : Promise.reject(new Error("无法读取片库"))))))
       .then((data: { videos?: ShowItem[] }) => {
         if (!active) return;
