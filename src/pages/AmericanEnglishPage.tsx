@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate, useSearchParams } from "react-router";
+import { CheckIcon } from "../components/ui/navigationIcons";
 import type { VocabEntry } from "@shared/schemas";
 import { placeVocabCard, VocabCardPopover, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
@@ -799,7 +800,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
                                   {item.status && item.status !== "ready" ? (
                                     <span className="shrink-0 text-[10px] opacity-60">{STATUS_LABELS[item.status]}</span>
                                   ) : isDone ? (
-                                    <span className="shrink-0 text-[11px]" style={{ color: c.success }}>✓</span>
+                                    <span className="shrink-0 inline-flex" style={{ color: c.success }}><CheckIcon size={12} /></span>
                                   ) : null}
                                 </button>
                               </li>

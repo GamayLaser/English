@@ -1,6 +1,7 @@
 import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { Button, Card, EmptyState, FilterChip, Modal, SearchField } from "../components/ui";
+import { CheckIcon } from "../components/ui/navigationIcons";
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { loadSentenceLearningStats } from "../features/english/learningStats";
 import { markTodayModule } from "../features/persistence/todayActivity";
@@ -238,7 +239,7 @@ function CategoryDropdown({
               style={{ background: value === allValue ? c.accentDim : "transparent", color: value === allValue ? c.accent : c.fg }}
             >
               <span>{allLabel}</span>
-              {value === allValue && <span className="text-xs">✓</span>}
+              {value === allValue && <CheckIcon size={13} />}
             </button>
             {shownGroups.map((group) => (
               <div key={group.label} className="px-1 pb-1.5">

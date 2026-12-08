@@ -3,6 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } fr
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishButton, EnglishPageHeader } from "../components/english/EnglishUi";
 import { Card, SearchField } from "../components/ui";
+import { CheckIcon } from "../components/ui/navigationIcons";
 import { filterChipClassName, filterChipStyle } from "../components/ui/styles";
 import { placeVocabCard, VocabCardPopover, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import {
@@ -888,10 +889,10 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                             </span>
                             {isDone && (
                               <span
-                                className="rounded-full px-2 py-0.5 text-[11px] font-semibold"
+                                className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold"
                                 style={{ background: c.successDim, color: c.success }}
                               >
-                                ✓ 已完成
+                                <CheckIcon size={11} />已完成
                               </span>
                             )}
                           </div>

@@ -1,5 +1,6 @@
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject, type ReactNode } from "react";
 import { createPortal } from "react-dom";
+import { CloseIcon } from "../components/ui/navigationIcons";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishButton, EnglishEmptyState } from "../components/english/EnglishUi";
@@ -189,7 +190,7 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
                   style={{ color: c.accent }}
                   aria-label={`删除 ${segment.text} 的释义`}
                 >
-                  ✕
+                  <CloseIcon size={11} />
                 </button>
               </span>
             </span>

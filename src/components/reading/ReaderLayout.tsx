@@ -1,5 +1,6 @@
 import { memo, useEffect, useRef, useState, type MouseEvent, type ReactNode, type Ref, type RefObject } from "react";
 import { createPortal } from "react-dom";
+import { CloseIcon } from "../ui/navigationIcons";
 import type { VocabEntry } from "@shared/schemas";
 import { VocabLinkedText } from "../english/VocabCardPopover";
 import { MEDIA_SHORTCUT_HINT } from "../../features/media/mediaKeys";
@@ -343,7 +344,7 @@ export const ReaderCueLine = memo(function ReaderCueLine({
                       style={{ color: c.accent }}
                       aria-label={`删除 ${segment.text} 的释义`}
                     >
-                      ✕
+                      <CloseIcon size={11} />
                     </button>
                   )}
                 </span>

@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { LEARNING_MODULES, MODULE_LABELS, MODULE_PATHS, dayKey, periodBounds, startOfLearningDay, summarizeLearning, type LearningEvent, type LearningModule, type LearningPeriod } from "@shared/learning";
 import { Card, Modal } from "../../components/ui";
 import { EnglishButton } from "../../components/english/EnglishUi";
-import { navigationIcons } from "../../components/ui/navigationIcons";
+import { CheckIcon, navigationIcons } from "../../components/ui/navigationIcons";
 import { refreshLearningEvents } from "./learningStore";
 import { useLearningSnapshot } from "./useStudyActivity";
 import type { ThemeColors } from "../../types";
@@ -59,7 +59,7 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
             <p className="type-caption font-semibold tracking-[.18em]" style={{color:c.accent}}>A LITTLE, EVERY DAY</p>
             <div className="mt-2 flex flex-wrap items-center gap-2.5">
               <h1 className="text-[24px] sm:text-[30px] font-semibold tracking-tight leading-tight" style={{color:c.fg,fontFamily:"var(--font-serif)"}}>{snapshot.ready && today.done?"今天，已经学过了。":"今天，学一点就好。"}</h1>
-              {snapshot.ready && today.done && <span role="status" className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-semibold" style={{background:c.successDim,color:c.success}}>✓ 今日已完成</span>}
+              {snapshot.ready && today.done && <span role="status" className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-semibold" style={{background:c.successDim,color:c.success}}><CheckIcon size={11} />今日已完成</span>}
             </div>
             <p className="mt-2 text-[13px] leading-relaxed" style={{color:c.fgMuted}}>{today.done?"想继续的话，选一个感兴趣的内容，按自己的节奏来。":"任选一种方式，学满 1 分钟，或完成一次批改，就算今天的学习。"}</p>
           </div>
@@ -77,7 +77,7 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
             <div className="flex gap-1.5" aria-label="本周学习记录，周一至周日">
               {Array.from({length:7},(_,index)=>{
                 const date=periodBounds(now,"week").start+index*86400000,key=dayKey(date),done=week.daily[key]?.done,isToday=key===dayKey(now);
-                return <span key={key} title={`${key}${done?" 已学过":""}`} aria-label={`${key}${done?" 已完成学习":""}`} className="grid size-7 place-items-center rounded-full text-[10px] font-semibold transition-colors" style={{background:done?c.accent:c.card,color:done?c.accentFg:isToday?c.accent:c.fgMuted,border:`1.5px solid ${isToday?c.accent:done?c.accent:c.borderSub}`}}>{done?"✓":["一","二","三","四","五","六","日"][index]}</span>;
+                return <span key={key} title={`${key}${done?" 已学过":""}`} aria-label={`${key}${done?" 已完成学习":""}`} className="grid size-7 place-items-center rounded-full text-[10px] font-semibold transition-colors" style={{background:done?c.accent:c.card,color:done?c.accentFg:isToday?c.accent:c.fgMuted,border:`1.5px solid ${isToday?c.accent:done?c.accent:c.borderSub}`}}>{done?<CheckIcon size={13} />:["一","二","三","四","五","六","日"][index]}</span>;
               })}
             </div>
           </div>
@@ -119,7 +119,7 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
               <div className="flex items-center justify-between gap-1.5">
                 <span aria-hidden="true" className="grid size-8 sm:size-9 place-items-center rounded-xl transition-transform duration-200 group-hover:scale-105" style={{background:c.accentDim,color:c.accent}}>{navigationIcons[ICON_KEYS[module]]}</span>
                 {done ? (
-                  <span className="rounded-full px-2 py-0.5 text-[10px] font-semibold" style={{background:c.successDim,color:c.success}}>✓ 今日已学</span>
+                  <span className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold" style={{background:c.successDim,color:c.success}}><CheckIcon size={10} />今日已学</span>
                 ) : (
                   <span className="text-[9px] sm:text-[10px] font-semibold tracking-[.14em]" style={{color:c.fgMuted}}>{copy.en}</span>
                 )}

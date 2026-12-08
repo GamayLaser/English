@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import type { ThemeColors } from "../../types";
+import { CheckIcon } from "./navigationIcons";
 
 export type SelectDropdownOption = {
   value: string;
@@ -156,7 +157,7 @@ export default function SelectDropdown({
                           {option.hint}
                         </span>
                       )}
-                      {active && <span className="text-xs">✓</span>}
+                      {active && <CheckIcon size={13} />}
                     </span>
                   </button>
                 );
