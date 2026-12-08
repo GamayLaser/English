@@ -764,44 +764,18 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         >
         {/* Top (Mobile) / Left (Desktop): Pinned Video Player */}
         <div className="shrink-0 flex flex-col gap-2 min-w-0">
-          {viewMode === "video" ? (
+          {viewMode === "video" && (
             <div className="flex items-center justify-between gap-2 px-1">
-              <div className="flex items-center gap-1.5 min-w-0">
-                <button
-                  type="button"
-                  onClick={backToLibrary}
-                  className="shrink-0 rounded-lg px-2 py-0.5 text-xs font-medium cursor-pointer"
-                  style={{ background: c.inputBg, color: c.fgSub }}
-                >
-                  ← 片库
-                </button>
-                <h1 className="text-xs sm:text-sm font-semibold truncate min-w-0" style={{ color: c.fg }}>
-                  {activeTitle}
-                </h1>
-              </div>
+              <h1 className="text-xs sm:text-sm font-semibold truncate min-w-0" style={{ color: c.fg }}>
+                {activeTitle}
+              </h1>
               {cues.length > 0 && (
                 <span className="shrink-0 text-xs font-medium zen-tnum" style={{ color: c.fgMuted }}>
                   {activeCueIndex >= 0 ? `${activeCueIndex + 1}/${cues.length}` : `${cues.length} 句`}
                 </span>
               )}
             </div>
-          ) : !anyFullscreen ? (
-            <div className="flex items-center justify-between gap-2 px-1">
-              <button
-                type="button"
-                onClick={backToLibrary}
-                className="shrink-0 rounded-lg px-2 py-0.5 text-xs font-medium cursor-pointer"
-                style={{ background: c.inputBg, color: c.fgSub }}
-              >
-                ← 片库
-              </button>
-              {cues.length > 0 && (
-                <span className="shrink-0 text-xs font-medium zen-tnum" style={{ color: c.fgMuted }}>
-                  {activeCueIndex >= 0 ? `${activeCueIndex + 1}/${cues.length}` : `${cues.length} 句`}
-                </span>
-              )}
-            </div>
-          ) : null}
+          )}
 
           <Card c={c} className={viewMode === "audio" && !anyFullscreen ? "sr-only w-px h-px overflow-hidden pointer-events-none" : "overflow-hidden"}>
             <div
