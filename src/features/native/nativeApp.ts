@@ -1,0 +1,45 @@
+import { Capacitor } from "@capacitor/core";
+
+const API_ORIGIN_KEY = "english:native-api-origin-v1";
+
+export function isNativeApp(): boolean {
+  try {
+    return Capacitor.isNativePlatform();
+  } catch {
+    return false;
+  }
+}
+
+export function getApiOrigin(): string {
+  if (typeof window !== "undefined") {
+    try {
+      const saved = window.localStorage.getItem(API_ORIGIN_KEY)?.trim();
+      if (saved) return saved.replace(/\/$/, "");
+    } catch {
+      /* ignore */
+    }
+  }
+  const envOrigin = (
+    (import.meta as { env?: Record<string, string | undefined> }).env?.VITE_API_ORIGIN ?? ""
+  ).trim();
+  return envOrigin ? envOrigin.replace(/\/$/, "") : "";
+}
+
+export function setApiOrigin(origin: string) {
+  if (typeof window === "undefined") return;
+  const cleaned = origin.trim().replace(/\/$/, "");
+  if (!cleaned) window.localStorage.removeItem(API_ORIGIN_KEY);
+  else window.localStorage.setItem(API_ORIGIN_KEY, cleaned);
+}
+
+/**
+ * Resolve an API or asset path. On the web, relative paths stay same-origin;
+ * in native Capacitor builds, prepend the configured backend origin when set.
+ */
+export function resolveApiUrl(path: string): string {
+  if (/^https?:\/\//i.test(path)) return path;
+  const normalized = path.startsWith("/") ? path : `/${path}`;
+  if (!isNativeApp()) return normalized;
+  const origin = getApiOrigin();
+  return origin ? `${origin}${normalized}` : normalized;
+}

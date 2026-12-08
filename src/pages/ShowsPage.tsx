@@ -2,6 +2,7 @@ import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishPageHeader } from "../components/english/EnglishUi";
+import { OfflineDownloadButton } from "../components/english/OfflineDownloadButton";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import { ReaderHeader, ReaderToolDock } from "../components/reading/ReaderLayout";
 import { SelectionPopup } from "../components/reading/SelectionPopup";
@@ -720,6 +721,13 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           loopSentence,
           !cues.length,
         )}
+        <OfflineDownloadButton
+          c={c}
+          id={activeShowId || activeTitle}
+          title={activeTitle}
+          module="shows"
+          remoteUrl={videoSrc}
+        />
       </>
     );
   }

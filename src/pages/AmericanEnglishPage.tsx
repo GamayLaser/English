@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate, useSearchParams } from "react-router";
+import { OfflineDownloadButton } from "../components/english/OfflineDownloadButton";
 import { CheckIcon } from "../components/ui/navigationIcons";
 import type { VocabEntry } from "@shared/schemas";
 import { placeVocabCard, VocabCardPopover, type VocabCardAnchor } from "../components/english/VocabCardPopover";
@@ -555,6 +556,15 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
             setToolsDrawerOpen(false);
           }}
         />
+        {audioSrc && (
+          <OfflineDownloadButton
+            c={c}
+            id={selected.id}
+            title={selected.title}
+            module="courses"
+            remoteUrl={audioSrc}
+          />
+        )}
       </>
     );
   }

@@ -1,8 +1,9 @@
 import type { AdminUserSummary, UserProfile } from "@shared/schemas";
 import { postAiChat } from "../features/ai/chatRequest";
+import { resolveApiUrl } from "../features/native/nativeApp";
 
 async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(url, {
+  const res = await fetch(resolveApiUrl(url), {
     ...init,
     headers: {
       "Content-Type": "application/json",

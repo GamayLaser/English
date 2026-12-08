@@ -2,6 +2,7 @@ import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishButton, EnglishPageHeader } from "../components/english/EnglishUi";
+import { OfflineDownloadButton } from "../components/english/OfflineDownloadButton";
 import { Card, SearchField } from "../components/ui";
 import { CheckIcon } from "../components/ui/navigationIcons";
 import { filterChipClassName, filterChipStyle } from "../components/ui/styles";
@@ -1015,6 +1016,15 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             setToolsDrawerOpen(false);
           }}
         />
+        {episode?.audioUrl && (
+          <OfflineDownloadButton
+            c={c}
+            id={episode.id}
+            title={episode.title}
+            module="podcasts"
+            remoteUrl={episode.audioUrl}
+          />
+        )}
       </>
     );
   }

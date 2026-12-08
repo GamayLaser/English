@@ -1,3 +1,6 @@
+import { resolveApiUrl } from "../native/nativeApp";
+import { getOfflineMediaUri } from "./offlineMediaStore";
+
 let mediaBase = "";
 
 /** Optional CDN origin, such as https://media.example.com. Empty means same-origin /api/media. */
@@ -20,10 +23,12 @@ const STREAMED = [
  */
 export function resolveMediaUrl(url: string | null | undefined): string {
   if (!url) return "";
+  const offlineUri = getOfflineMediaUri(url);
+  if (offlineUri) return offlineUri;
   if (/^https?:\/\//i.test(url)) return url;
   const path = url.startsWith("/") ? url : `/${url}`;
   const clean = path.split("?")[0];
-  if (!STREAMED.some((pattern) => pattern.test(clean))) return path;
+  if (!STREAMED.some((pattern) => pattern.test(clean))) return resolveApiUrl(path);
   if (mediaBase) return `${mediaBase}${clean}`;
-  return `/api/media${clean}`;
+  return resolveApiUrl(`/api/media${clean}`);
 }

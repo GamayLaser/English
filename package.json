@@ -24,9 +24,13 @@
     "podcasts:align": "python scripts/pipeline/align-podcasts.py --all --workers 2 --threads 6",
     "novel:split": "node scripts/split-novel-index.mjs",
     "vocab:catalog": "node scripts/build-vocab-catalog.mjs",
-    "podcasts:split-cues": "node scripts/split-podcast-cues.mjs"
+    "podcasts:split-cues": "node scripts/split-podcast-cues.mjs",
+    "cap:sync": "npm run build && npx cap sync android",
+    "cap:open": "npx cap open android"
   },
   "dependencies": {
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/filesystem": "^9.0.0",
     "@hono/node-server": "^2.1.11",
     "drizzle-orm": "^0.41.0",
     "hono": "^4.7.0",
@@ -39,6 +43,8 @@
   },
   "devDependencies": {
     "@aws-sdk/client-s3": "^3.780.0",
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/cli": "^9.1.1",
     "@cloudflare/vite-plugin": "^1.0.10",
     "@cloudflare/workers-types": "^5.20261123.1",
     "@tailwindcss/vite": "^4.1.0",
