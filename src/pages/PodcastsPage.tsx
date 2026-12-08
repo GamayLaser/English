@@ -2,7 +2,7 @@ import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishButton, EnglishPageHeader } from "../components/english/EnglishUi";
-import { Card, SearchField, SelectDropdown } from "../components/ui";
+import { Card, SearchField } from "../components/ui";
 import { filterChipClassName, filterChipStyle } from "../components/ui/styles";
 import { placeVocabCard, VocabCardPopover, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import {
@@ -99,7 +99,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [viewMode, setViewMode] = useState<"hub" | "player">("hub");
   const [hubSeries, setHubSeries] = useState<"all" | "daily" | "englishpod">("all");
   const [hubStatus, setHubStatus] = useState<"all" | "pending" | "done">("all");
-  const [hubGroup, setHubGroup] = useState("all");
   const [hubQuery, setHubQuery] = useState("");
   const [hubLimit, setHubLimit] = useState(60);
 
@@ -730,15 +729,10 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     const epPool = episodes.filter((ep) => ep.id.startsWith("englishpod-"));
     const seriesPool =
       hubSeries === "daily" ? dailyPool : hubSeries === "englishpod" ? epPool : episodes;
-    const seriesVolumes = groupPodcastVolumes(seriesPool);
     const q = hubQuery.trim().toLowerCase();
     const filteredEpisodes = seriesPool.filter((ep) => {
       if (hubStatus === "done" && !completedIds.has(ep.id)) return false;
       if (hubStatus === "pending" && completedIds.has(ep.id)) return false;
-      if (hubGroup !== "all") {
-        const vol = seriesVolumes.find((v) => v.id === hubGroup);
-        if (vol && !vol.chapters.some((ch) => ch.id === ep.id)) return false;
-      }
       if (q) {
         const hay = `${String(ep.number).padStart(3, "0")} ${ep.title}`.toLowerCase();
         if (!hay.includes(q)) return false;
@@ -807,7 +801,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                         aria-selected={active}
                         onClick={() => {
                           setHubSeries(tab.id);
-                          setHubGroup("all");
                           setHubLimit(60);
                         }}
                         className={filterChipClassName(true)}
@@ -847,37 +840,17 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                 </div>
               </div>
 
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
-                <SelectDropdown
-                  c={c}
-                  value={hubGroup}
-                  ariaLabel="选择分卷集数"
-                  className="sm:w-[220px] shrink-0"
-                  options={[
-                    { value: "all", label: `全部分组 (${seriesPool.length} 期)` },
-                    ...seriesVolumes.map((vol) => ({
-                      value: vol.id,
-                      label: vol.name,
-                      hint: `${vol.chapters.length} 期`,
-                    })),
-                  ]}
-                  onChange={(nextGroup) => {
-                    setHubGroup(nextGroup);
-                    setHubLimit(60);
-                  }}
-                />
-                <SearchField
-                  c={c}
-                  value={hubQuery}
-                  onChange={(val) => {
-                    setHubQuery(val);
-                    setHubLimit(60);
-                  }}
-                  placeholder="搜索期号或英文标题…"
-                  label="搜索播客"
-                  className="flex-1 min-w-0"
-                />
-              </div>
+              <SearchField
+                c={c}
+                value={hubQuery}
+                onChange={(val) => {
+                  setHubQuery(val);
+                  setHubLimit(60);
+                }}
+                placeholder="搜索期号或英文标题…"
+                label="搜索播客"
+                className="w-full"
+              />
             </div>
 
             {filteredEpisodes.length === 0 ? (
