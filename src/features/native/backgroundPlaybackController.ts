@@ -21,9 +21,9 @@ export class PlaybackController {
  /** Android：第一次播放即建立原生会话，网页不再出声。 */
  async startSession(input:SessionStartInput,media:PlaybackMedia|null=null){
   const generation=++this.generation;const previous=this.state.sessionId;const old=this.media;this.media=null;old?.pause();
-  if(media){this.media=media;media.pause();}
   const sessionId=`web-${Date.now()}-${generation}-${Math.random().toString(36).slice(2)}`;
   this.state={...idlePlayback(),sessionId,owner:'web',...input,items:input.items,index:input.index,position:input.position,duration:input.duration??0,rate:input.rate,playing:input.playing};
+  if(media){this.media=media;media.paused=!input.playing;}
   const state=this.state;this.onSession(state);const enterNative=input.enterNative===true;
   return this.serial(async()=>{if(previous){const stopped=await this.bridge.stop({sessionId:previous});if(stopped&&typeof stopped==='object')this.onSnapshot(stopped as PlaybackState);}if(generation!==this.generation)return;this.accept(await this.bridge.setState(state));if(enterNative&&state.sessionId){const native=await this.bridge.enterBackground({sessionId:state.sessionId});if(generation===this.generation)this.accept(native);}});
  }
@@ -37,8 +37,8 @@ export class PlaybackController {
  async mirror(media:PlaybackMedia,options:Pick<PlaybackState,'loop'|'autoAdvance'>={}){
   if(this.media!==media||this.state.owner!=='web')return;
   const generation=this.generation;
-  this.state={...this.state,position:media.currentTime,duration:Number.isFinite(media.duration)?media.duration:0,rate:media.playbackRate,playing:!media.paused,...options};const state=this.state;
-  return this.serial(async()=>{if(generation!==this.generation||this.state.owner!=='web')return;this.accept(await this.bridge.setState(state));});
+  const next={...this.state,position:media.currentTime,duration:Number.isFinite(media.duration)?media.duration:0,rate:media.playbackRate,playing:!media.paused,...options};
+  return this.serial(async()=>{if(generation!==this.generation||this.state.owner!=='web')return;this.state=next;this.accept(await this.bridge.setState(this.state));});
  }
  async detach(media:PlaybackMedia,logical=false){
   if(this.media!==media||this.state.owner==='native'||!this.state.sessionId)return this.state;
