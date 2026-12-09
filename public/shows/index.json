@@ -69,10 +69,11 @@
       "size": 47994419,
       "cropBottom": 0,
       "subtitleLanguages": [
-        "en"
+        "en",
+        "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "daec7dd1e784a234"
+      "subtitleRevision": "066a41eac2b932a5"
     },
     {
       "id": "S01E01 - Pilot",
