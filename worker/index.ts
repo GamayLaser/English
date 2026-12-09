@@ -4,6 +4,7 @@ import { aiRoutes } from "./routes/ai";
 import { adminRoutes } from "./routes/admin";
 import { authRoutes } from "./routes/auth";
 import { handleMedia } from "./routes/media";
+import { handleAppUpdateApk, handleLatestAppUpdate } from "./routes/appUpdates";
 import { recordRoutes } from "./routes/records";
 import { learningRoutes } from "./routes/learning";
 import { nativeCors } from "./middleware/nativeCors";
@@ -22,6 +23,8 @@ app.get("/api/health", (c) =>
 );
 
 app.on(["GET", "HEAD"], "/api/media/*", handleMedia);
+app.on(["GET", "HEAD"], "/api/app-updates/latest", handleLatestAppUpdate);
+app.on(["GET", "HEAD"], "/api/app-updates/releases/*", handleAppUpdateApk);
 
 app.route("/api/auth", authRoutes);
 app.route("/api/admin", adminRoutes);

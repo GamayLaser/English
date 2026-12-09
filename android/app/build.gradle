@@ -6,6 +6,14 @@ def coreSplashScreenVersion = rootProject.ext.coreSplashScreenVersion
 def junitVersion = rootProject.ext.junitVersion
 def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
+def cadenceVersion = new Properties()
+file('version.properties').withInputStream { cadenceVersion.load(it) }
+def cadenceSigningFile = System.getenv('CADENCE_ANDROID_KEYSTORE_FILE')
+def cadenceSigningPassword = System.getenv('CADENCE_ANDROID_KEYSTORE_PASSWORD')
+
+if (gradle.startParameter.taskNames.any { it.toLowerCase().contains('release') } && (!cadenceSigningFile || !cadenceSigningPassword)) {
+    throw new GradleException('A release requires the persistent Cadence signing identity. Unsigned/temporary-signed releases are not allowed.')
+}
 
 android {
     namespace = "com.gamay.english"
@@ -13,8 +21,8 @@ android {
     defaultConfig {
         applicationId "com.gamay.english"
         minSdkVersion rootProject.ext.minSdkVersion
-        versionCode 2
-        versionName "1.1.0"
+        versionCode (project.findProperty('cadenceVersionCode') ?: cadenceVersion.getProperty('VERSION_CODE')).toInteger()
+        versionName (project.findProperty('cadenceVersionName') ?: cadenceVersion.getProperty('VERSION_NAME'))
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -22,8 +30,23 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    signingConfigs {
+        cadence {
+            if (cadenceSigningFile && cadenceSigningPassword) {
+                storeFile file(cadenceSigningFile)
+                storeType 'PKCS12'
+                storePassword cadenceSigningPassword
+                keyAlias 'cadence'
+                keyPassword cadenceSigningPassword
+            }
+        }
+    }
     buildTypes {
+        debug {
+            if (cadenceSigningFile && cadenceSigningPassword) signingConfig signingConfigs.cadence
+        }
         release {
+            signingConfig signingConfigs.cadence
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }

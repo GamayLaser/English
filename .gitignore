@@ -21,3 +21,7 @@ local-media/novels/
 *.tsbuildinfo
 __pycache__/
 *.py[cod]
+*.p12
+*.jks
+*.keystore
+artifacts/

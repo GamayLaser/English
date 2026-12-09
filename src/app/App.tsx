@@ -26,6 +26,7 @@ const ChunksPage = lazy(() => import("../pages/ChunksPage"));
 const AdminUsersPage = lazy(() => import("../pages/AdminUsersPage"));
 const LoginPage = lazy(() => import("../pages/LoginPage"));
 const DownloadsPage = lazy(() => import("../pages/DownloadsPage"));
+const UpdatesPage = lazy(() => import("../pages/UpdatesPage"));
 
 function PageLoader() {
   return <div className="py-16 text-center text-sm opacity-60">正在加载页面…</div>;
@@ -204,6 +205,7 @@ function AppRouter({
           <Route path="/wrongbook" element={<WrongbookPage c={colors} />} />
           <Route path="/reports" element={<ReportsPage c={colors} />} />
           <Route path="/downloads" element={<DownloadsPage c={colors} />} />
+          <Route path="/updates" element={<UpdatesPage c={colors} />} />
           <Route path="/chunks" element={<ChunksPage c={colors} />} />
           <Route path="/admin" element={<AdminUsersPage c={colors} user={user} onSessionEnded={handleLogoutAndRedirect} />} />
           <Route path="*" element={<NotFoundPage />} />
