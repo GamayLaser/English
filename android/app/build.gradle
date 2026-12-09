@@ -8,6 +8,8 @@ def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 def cadenceVersion = new Properties()
 file('version.properties').withInputStream { cadenceVersion.load(it) }
+def cadenceVersionCode = (project.findProperty('cadenceVersionCode') ?: cadenceVersion.getProperty('VERSION_CODE')).toInteger()
+def cadenceVersionName = project.findProperty('cadenceVersionName') ?: cadenceVersion.getProperty('VERSION_NAME')
 def cadenceSigningFile = System.getenv('CADENCE_ANDROID_KEYSTORE_FILE')
 def cadenceSigningPassword = System.getenv('CADENCE_ANDROID_KEYSTORE_PASSWORD')
 
@@ -21,8 +23,8 @@ android {
     defaultConfig {
         applicationId "com.gamay.english"
         minSdkVersion rootProject.ext.minSdkVersion
-        versionCode (project.findProperty('cadenceVersionCode') ?: cadenceVersion.getProperty('VERSION_CODE')).toInteger()
-        versionName (project.findProperty('cadenceVersionName') ?: cadenceVersion.getProperty('VERSION_NAME'))
+        versionCode = cadenceVersionCode
+        versionName = cadenceVersionName
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
