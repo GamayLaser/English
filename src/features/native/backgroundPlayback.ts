@@ -82,7 +82,8 @@ export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
  function reclaim(){void BackgroundPlayback.getState().then(s=>{playbackController.hydrate(s);playbackController.accept(s);saveProgress(s);const route=s.items[s.index]?.route;if(route&&s.owner==='native'&&location.pathname===route.split('?')[0])open(route);window.dispatchEvent(new CustomEvent('background-playback-state',{detail:s}));}).catch(reportPlaybackError);}
  void listen().catch(reportPlaybackError);
  const visibility=()=>{
-  if(document.visibilityState==='hidden'){const m=playbackController.media;if(m)void playbackController.detach(m).catch(reportPlaybackError);}
+  // Activity onPause already hands off on Android; a second detach races with native audio focus.
+  if(document.visibilityState==='hidden'){if(!isAndroidApp()){const m=playbackController.media;if(m)void playbackController.detach(m).catch(reportPlaybackError);}}
   else reclaim();
  };
  document.addEventListener('visibilitychange',visibility);

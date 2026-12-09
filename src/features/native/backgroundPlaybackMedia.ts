@@ -51,8 +51,17 @@ export function useBackgroundMedia(options:BackgroundMediaOptions){
   };
   // Novel audio is created imperatively; the interval also finds a player prepared after metadata arrives.
   bind();const timer=window.setInterval(bind,100);
-  const state=()=>{bind();void restored().catch(reportPlaybackError);};window.addEventListener('background-playback-state',state);window.addEventListener('background-media-created',bind);
-  return ()=>{disposed=true;++ticket;clearInterval(timer);window.removeEventListener('background-playback-state',state);window.removeEventListener('background-media-created',bind);remove();if(bound)void controller.detach(bound,true).catch(reportPlaybackError);};
+  const syncNative=(event:Event)=>{
+    const s=(event as CustomEvent<PlaybackState>).detail;
+    if(s.owner!=='native')return;
+    const m=latest.current.media();if(!m)return;
+    m.pause();
+    if(Number.isFinite(s.position)&&Math.abs(m.currentTime-s.position)>.25)m.currentTime=s.position;
+  };
+  const state=()=>{bind();void restored().catch(reportPlaybackError);};
+  window.addEventListener('background-playback-state',syncNative);
+  window.addEventListener('background-playback-state',state);window.addEventListener('background-media-created',bind);
+  return ()=>{disposed=true;++ticket;clearInterval(timer);window.removeEventListener('background-playback-state',syncNative);window.removeEventListener('background-playback-state',state);window.removeEventListener('background-media-created',bind);remove();if(bound)void controller.detach(bound,true).catch(reportPlaybackError);};
  },[options.source]);
  useEffect(()=>{const m=options.media();if(m)void controller.mirror(m,{loop:options.loop,autoAdvance:options.autoAdvance??false}).catch(reportPlaybackError);},[options.loop?.start,options.loop?.end]);
 }

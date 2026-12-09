@@ -16,6 +16,7 @@ public class BackgroundPlaybackPlugin extends Plugin {
     private final ArrayList<Runnable> waiting = new ArrayList<>();
     private BackgroundPlaybackService service;
     private boolean bound, paused;
+    private String activeHandoff;
     private boolean muteWeb(boolean mute) {
         if (!WebViewFeature.isFeatureSupported(WebViewFeature.MUTE_AUDIO)) return false;
         WebViewCompat.setAudioMuted(getBridge().getWebView(), mute); return true;
@@ -52,22 +53,43 @@ public class BackgroundPlaybackPlugin extends Plugin {
         invoke(call, () -> { JSONObject state = service.mirror(call.getData()); if ("web".equals(state.optString("owner"))) muteWeb(false); return state; });
     }
     /**
-     * Web media is muted and paused before ExoPlayer requests audio focus, so the two players never
-     * contend for focus. A muted WebView may skip the pause callback while backgrounded, hence the timeout.
+     * Native playback must not start until WebView media is actually paused; starting early leaves
+     * ExoPlayer silent while play intent stays true (progress moves, no sound).
      */
     private void handOff(String id, java.util.function.Consumer<JSONObject> done) {
-        service.prepareHandoff(id);
-        boolean guarded = muteWeb(true);
-        boolean[] started = {false};
-        Runnable start = () -> {
-            if (started[0]) return; started[0] = true;
-            if (service == null) return;
-            JSONObject state = service.enter(id);
-            if (!"native".equals(state.optString("owner"))) muteWeb(false);
-            done.accept(state);
-        };
-        getBridge().getWebView().evaluateJavascript(PAUSE_MEDIA, ignored -> start.run());
-        if (guarded) main.postDelayed(start, 600);
+        main.post(() -> ready(() -> {
+            JSONObject snap = service.snapshot();
+            if (!id.equals(snap.optString("sessionId"))) { done.accept(snap); return; }
+            if ("native".equals(snap.optString("owner"))) { done.accept(snap); return; }
+            if (id.equals(activeHandoff)) { main.postDelayed(() -> handOff(id, done), 80); return; }
+            activeHandoff = id;
+            service.prepareHandoff(id);
+            muteWeb(true);
+            final boolean[] started = {false};
+            final Runnable finish = () -> {
+                if (started[0]) return;
+                started[0] = true;
+                activeHandoff = null;
+                JSONObject state = service.enter(id);
+                if (!"native".equals(state.optString("owner"))) muteWeb(false);
+                done.accept(state);
+            };
+            final int[] attempts = {0};
+            final Runnable verifyPaused = new Runnable() {
+                @Override public void run() {
+                    if (started[0]) return;
+                    getBridge().getWebView().evaluateJavascript(
+                        "(function(){var m=[].slice.call(document.querySelectorAll('audio,video'));for(var i=0;i<m.length;i++){try{if(!m[i].paused)m[i].pause();}catch(e){}}return m.length===0||m.every(function(x){return x.paused});})()",
+                        result -> {
+                            if ("true".equals(result)) finish.run();
+                            else if (++attempts[0] >= 40) finish.run();
+                            else main.postDelayed(this, 50);
+                        });
+                }
+            };
+            verifyPaused.run();
+            main.postDelayed(() -> { if (!started[0]) finish.run(); }, 2500);
+        }));
     }
     @PluginMethod public void enterBackground(PluginCall call) {
         main.post(() -> ready(() -> {

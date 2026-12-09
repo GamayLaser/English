@@ -31,6 +31,8 @@ public class BackgroundPlaybackService extends Service {
     private boolean changing, foreground;
     private long sequence;
     private String pendingHandoff;
+    private PowerManager.WakeLock wakeLock;
+    private int ensureGeneration;
     private final java.util.ArrayList<JSONObject> activityIntervals = new java.util.ArrayList<>();
     private JSONObject interval;
     private void checkpointActivity(boolean close) {
@@ -146,15 +148,22 @@ public class BackgroundPlaybackService extends Service {
             player.setHandleAudioBecomingNoisy(true); player.setWakeMode(C.WAKE_MODE_NETWORK);
             player.addListener(new Player.Listener() {
                 @Override public void onEvents(Player p, Player.Events events) { if (player == ownedPlayer && !changing && nativeOwner()) { snapshotPlayer(); publish(); } }
+                @Override public void onIsPlayingChanged(boolean isPlaying) {
+                    if (player != ownedPlayer || changing || !nativeOwner()) return;
+                    snapshotPlayer(); publish();
+                    if (!isPlaying && state.optBoolean("playing") && player.getPlayerError() == null) scheduleEnsurePlaying();
+                }
                 @Override public void onPlaybackStateChanged(int status) {
-                    if (player != ownedPlayer || changing || !nativeOwner() || status != Player.STATE_ENDED) return;
+                    if (player != ownedPlayer || changing || !nativeOwner()) return;
+                    if (status == Player.STATE_READY && state.optBoolean("playing")) scheduleEnsurePlaying();
+                    if (status != Player.STATE_ENDED) return;
                     if (state.optJSONObject("loop") != null) { player.seekTo((long)(state.optJSONObject("loop").optDouble("start") * 1000)); player.play(); }
                     else if (state.optBoolean("autoAdvance", false) && state.optInt("index") + 1 < state.optJSONArray("items").length()) { put(state, "playing", true); move(1); }
                     else { put(state, "playing", false); publish(); }
                 }
                 @Override public void onPlayerError(PlaybackException error) { if (player != ownedPlayer) return; put(state, "error", "无法播放此媒体（" + error.errorCode + "）"); put(state, "playing", false); publish(); }
             });
-            loadCurrent(); snapshotPlayer(); updateCard(true);
+            loadCurrent(); snapshotPlayer(); updateCard(true); scheduleEnsurePlaying();
         } catch (Exception error) { releasePlayer(); put(state, "owner", "web"); state.remove("buffering"); put(state, "error", "无法启动后台播放"); put(state, "playing", false); }
         publish(); return snapshot();
     }
@@ -223,9 +232,32 @@ public class BackgroundPlaybackService extends Service {
         String endedSessionId = state.optString("sessionId");
         releasePlayer(); state = idle(); put(state, "endedSessionId", endedSessionId); publish(); stopSelf(); return snapshot();
     }
-    private void releasePlayer() { checkpointActivity(true); changing = true; if (player != null) { player.release(); player = null; } changing = false; pendingHandoff = null; }
+    private void scheduleEnsurePlaying() {
+        if (!nativeOwner() || player == null || !state.optBoolean("playing") || player.isPlaying()) return;
+        final int gen = ++ensureGeneration;
+        handler.postDelayed(() -> {
+            if (gen != ensureGeneration || !nativeOwner() || player == null || player.isPlaying()) return;
+            if (!state.optBoolean("playing") || player.getPlayerError() != null || player.getPlaybackState() == Player.STATE_IDLE) return;
+            player.play();
+        }, 750);
+    }
+    private void syncWakeLock() {
+        boolean need = nativeOwner() && state.optBoolean("playing");
+        if (need) {
+            if (wakeLock == null) {
+                wakeLock = ((PowerManager) getSystemService(POWER_SERVICE)).newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "Cadence:playback");
+                wakeLock.setReferenceCounted(false);
+            }
+            if (!wakeLock.isHeld()) wakeLock.acquire(12 * 60 * 60 * 1000L);
+        } else if (wakeLock != null && wakeLock.isHeld()) wakeLock.release();
+    }
+    private void releasePlayer() {
+        checkpointActivity(true); ensureGeneration++; changing = true;
+        if (player != null) { player.release(); player = null; }
+        changing = false; pendingHandoff = null; syncWakeLock();
+    }
     private void publish() {
-        put(state, "sequence", ++sequence); updateCard(false);
+        put(state, "sequence", ++sequence); syncWakeLock(); updateCard(false);
         BackgroundPlaybackPlugin plugin = bridge.get(); if (plugin != null) plugin.emit("playbackState", snapshot());
     }
     MediaSession.Token mediaToken() { return session.getSessionToken(); }
@@ -244,12 +276,13 @@ public class BackgroundPlaybackService extends Service {
         session.setSessionActivity(tap); session.setActive(true);
         long actions = PlaybackState.ACTION_PLAY | PlaybackState.ACTION_PAUSE | PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO
             | PlaybackState.ACTION_SKIP_TO_NEXT | PlaybackState.ACTION_SKIP_TO_PREVIOUS | PlaybackState.ACTION_STOP | PlaybackState.ACTION_SET_PLAYBACK_SPEED;
+        boolean audible = nativeOwner() && player != null && player.isPlaying();
         boolean buffering = nativeOwner() && state.optBoolean("buffering");
         // System UI extrapolates progress from STATE_PLAYING, so silence must never be reported as playing.
-        int status = state.has("error") ? PlaybackState.STATE_ERROR : buffering ? PlaybackState.STATE_BUFFERING
-            : state.optBoolean("playing") ? PlaybackState.STATE_PLAYING : PlaybackState.STATE_PAUSED;
+        int status = state.has("error") ? PlaybackState.STATE_ERROR : audible ? PlaybackState.STATE_PLAYING
+            : buffering ? PlaybackState.STATE_BUFFERING : PlaybackState.STATE_PAUSED;
         session.setPlaybackState(new PlaybackState.Builder().setActions(actions).setState(status,
-            (long)(state.optDouble("position") * 1000), status == PlaybackState.STATE_PLAYING ? (float)state.optDouble("rate", 1) : 0f).build());
+            (long)(state.optDouble("position") * 1000), audible ? (float)state.optDouble("rate", 1) : 0f).build());
         String art = track.optString("artworkUri");
         if (!art.equals(artworkKey)) { artworkKey = art; artwork = null; fetchArtwork(art); }
         MediaMetadata.Builder metadata = new MediaMetadata.Builder().putString(MediaMetadata.METADATA_KEY_TITLE, track.optString("title"))
@@ -289,7 +322,8 @@ public class BackgroundPlaybackService extends Service {
         });
     }
     @Override public void onDestroy() {
-        handler.removeCallbacksAndMessages(null); releasePlayer(); session.release(); unregisterReceiver(noisy); artExecutor.shutdownNow();
+        handler.removeCallbacksAndMessages(null); releasePlayer(); if (wakeLock != null && wakeLock.isHeld()) wakeLock.release();
+        session.release(); unregisterReceiver(noisy); artExecutor.shutdownNow();
         if (current == this) current = null; super.onDestroy();
     }
 }
