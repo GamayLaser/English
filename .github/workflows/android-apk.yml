@@ -77,6 +77,7 @@ jobs:
           mkdir -p artifacts/android
           "$AAPT_BIN" dump badging android/app/build/outputs/apk/release/app-release.apk > artifacts/android/apk-badging.txt
           "$APKSIGNER_BIN" verify --verbose --print-certs android/app/build/outputs/apk/release/app-release.apk > artifacts/android/signature.txt
+          cat artifacts/android/signature.txt
           node scripts/generate-android-release.mjs --apk android/app/build/outputs/apk/release/app-release.apk --badging artifacts/android/apk-badging.txt --signatures artifacts/android/signature.txt --output artifacts/android
           python3 - <<'PY'
           import json, zipfile
@@ -117,4 +118,5 @@ jobs:
           name: cadence-android-update-test-evidence
           path: |
             artifacts/android-qa/
+            artifacts/android/*.txt
             android/app/build/reports/tests/
