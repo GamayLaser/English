@@ -5,15 +5,15 @@ import android.view.Gravity;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import androidx.media3.ui.PlayerView;
-import com.getcapacitor.BridgeActivity;
+import android.app.Activity;
 
 /** Full-screen WebView with a positioned ExoPlayer surface for show video mode. */
 public class NativeVideoPresenter {
-    private final BridgeActivity activity;
+    private final Activity activity;
     private FrameLayout host;
     private PlayerView playerView;
 
-    NativeVideoPresenter(BridgeActivity activity) {
+    NativeVideoPresenter(Activity activity) {
         this.activity = activity;
     }
 

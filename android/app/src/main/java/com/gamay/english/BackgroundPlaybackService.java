@@ -36,6 +36,7 @@ public class BackgroundPlaybackService extends Service {
     private int ensureGeneration;
     private boolean webSilenced;
     private boolean videoWanted;
+    private java.lang.ref.WeakReference<androidx.media3.ui.PlayerView> videoView = new java.lang.ref.WeakReference<>(null);
     private final java.util.ArrayList<JSONObject> activityIntervals = new java.util.ArrayList<>();
     private JSONObject interval;
     private void checkpointActivity(boolean close) {
@@ -179,9 +180,15 @@ public class BackgroundPlaybackService extends Service {
     boolean videoWanted() { return videoWanted; }
     void attachVideoSurface(androidx.media3.ui.PlayerView view) {
         if (player == null || view == null) return;
-        player.setVideoSurfaceView(view);
+        androidx.media3.ui.PlayerView previous = videoView.get();
+        if (previous != null && previous != view) previous.setPlayer(null);
+        videoView = new java.lang.ref.WeakReference<>(view);
+        view.setPlayer(player);
     }
     void clearVideoSurface() {
+        androidx.media3.ui.PlayerView view = videoView.get();
+        if (view != null) view.setPlayer(null);
+        videoView = new java.lang.ref.WeakReference<>(null);
         if (player != null) player.clearVideoSurface();
     }
     JSONObject enter(String id) {
@@ -196,7 +203,7 @@ public class BackgroundPlaybackService extends Service {
                 .setAllowCrossProtocolRedirects(true);
             DefaultExtractorsFactory extractors = new DefaultExtractorsFactory().setConstantBitrateSeekingEnabled(true);
             // CBR seeking lets index-less MP3s resume at the web position instead of restarting or stalling.
-            player = new ExoPlayer.Builder(this, new DefaultMediaSourceFactory(this, http).setExtractorsFactory(extractors)).build();
+            player = new ExoPlayer.Builder(this, new DefaultMediaSourceFactory(http).setExtractorsFactory(extractors)).build();
             final ExoPlayer ownedPlayer = player;
             player.setAudioAttributes(new AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_SPEECH).build(), true);
             // Network wake mode holds a Wi-Fi lock; screen-off streaming otherwise stalls in buffering.
