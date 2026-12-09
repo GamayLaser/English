@@ -36,7 +36,30 @@ public class BackgroundPlaybackServiceTest {
     private void await(Task<Boolean> condition) throws Exception {
         long deadline = SystemClock.elapsedRealtime() + 15000;
         while (SystemClock.elapsedRealtime() < deadline) { if (condition.run()) return; Thread.sleep(100); }
-        fail("Timed out waiting for playback condition; " + snapshot());
+        fail("Timed out waiting for playback condition; " + diagnostic());
+    }
+    private String diagnostic() throws Exception {
+        return main(() -> BackgroundPlaybackService.current == null ? "service absent" : BackgroundPlaybackService.current.snapshot().toString());
+    }
+    private void readyContent(MainActivity activity) throws Exception {
+        await(() -> "true".equals(js(activity, "document.readyState==='complete' && !!window.Capacitor && !!document.querySelector('a[href=\"/today\"]')")));
+        js(activity, "document.querySelector('a[href=\"/today\"]').click()");
+        // StorageGate unmounts only after the initial account/workspace activation.
+        // document.readyState alone allows a synthetic session to precede that activation.
+        await(() -> "true".equals(js(activity, "location.pathname==='/today' && !!document.querySelector('main h1') && !document.querySelector('main').textContent.includes('正在打开学习记录')")));
+    }
+    private void awaitProgress(String id, double before, double delta) throws Exception {
+        long deadline = SystemClock.elapsedRealtime() + 15000;
+        JSONObject last = snapshot();
+        while (SystemClock.elapsedRealtime() < deadline) {
+            last = snapshot();
+            assertEquals("Playback session changed while waiting for background progress: " + last, id, last.optString("sessionId"));
+            assertEquals("Playback owner changed while waiting for background progress: " + last, "native", last.optString("owner"));
+            assertFalse("Native playback failed: " + last, last.has("error"));
+            if (last.optDouble("position") > before + delta) return;
+            Thread.sleep(100);
+        }
+        fail("Audio did not advance in background by " + delta + " seconds from " + before + "; " + last);
     }
     private File wav() throws Exception {
         File f = new File(context.getFilesDir(), "offline-media/ci-playback/fixture.wav");
@@ -61,7 +84,7 @@ public class BackgroundPlaybackServiceTest {
         File f = wav(); byte[] bytes = Files.readAllBytes(f.toPath());
         MainActivity activity = (MainActivity)instrumentation.startActivitySync(new Intent(context, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
         try {
-            await(() -> "true".equals(js(activity, "document.readyState==='complete' && !!window.Capacitor")));
+            readyContent(activity);
             main(() -> { activity.getBridge().getWebView().getSettings().setMediaPlaybackRequiresUserGesture(false); return null; });
             String local = "https://localhost/_capacitor_file_" + f.getAbsolutePath();
             js(activity, "window._ciAudio=document.createElement('audio');_ciAudio.src=" + JSONObject.quote(local) + ";document.body.appendChild(_ciAudio);_ciAudio.play().then(()=>window._ciPlaying=true).catch(e=>window._ciError=String(e));");
@@ -72,8 +95,8 @@ public class BackgroundPlaybackServiceTest {
             assertEquals("web", snapshot().getString("owner"));
             context.startActivity(new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
             await(() -> "native".equals(snapshot().getString("owner")));
-            double position = snapshot().getDouble("position"); Thread.sleep(1300);
-            assertTrue("lifecycle fallback plays in background", snapshot().getDouble("position") > position + .7);
+            double position = snapshot().getDouble("position");
+            awaitProgress("ci-lifecycle", position, .7);
             assertTrue("actual native playing interval journal", snapshot().getJSONArray("activityIntervals").length() > 0);
             // Warm notification launches the Activity, but native retains sound until ready-page claim.
             MediaController controller = main(() -> new MediaController(context, BackgroundPlaybackService.current.mediaToken()));
@@ -86,7 +109,7 @@ public class BackgroundPlaybackServiceTest {
             assertArrayEquals(bytes, Files.readAllBytes(f.toPath()));
         } finally {
             js(activity, "if(window._ciAudio){_ciAudio.pause();_ciAudio.remove()}");
-            main(() -> { if (BackgroundPlaybackService.current != null) BackgroundPlaybackService.current.stopSession(null); activity.finish(); return null; });
+            main(() -> { if (BackgroundPlaybackService.current != null) BackgroundPlaybackService.current.stopSession(null); BackgroundPlaybackService.openRoute = null; activity.finish(); return null; });
         }
     }
     @Test public void backgroundPlaybackAndSystemTransportsPreserveCache() throws Exception {
@@ -100,12 +123,13 @@ public class BackgroundPlaybackServiceTest {
         assertTrue(context.bindService(new Intent(context, BackgroundPlaybackService.class), connection, Context.BIND_AUTO_CREATE));
         assertTrue(connected.await(10, TimeUnit.SECONDS));
         try {
+            readyContent(activity);
             JSONObject initial = state(f, "ci-first");
             main(() -> { BackgroundPlaybackService.current.mirror(initial); BackgroundPlaybackService.current.enter("ci-first"); return null; });
             await(() -> snapshot().optDouble("position") > 1.4);
             context.startActivity(new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
-            double before = snapshot().getDouble("position"); Thread.sleep(1600);
-            assertTrue("audio advances on Home", snapshot().getDouble("position") > before + .8);
+            double before = snapshot().getDouble("position");
+            awaitProgress("ci-first", before, .8);
             assertEquals("native", snapshot().getString("owner"));
             main(() -> { activity.recreate(); return null; });
             Thread.sleep(500);
