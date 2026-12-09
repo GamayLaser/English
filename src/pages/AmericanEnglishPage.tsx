@@ -1,3 +1,5 @@
+import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
+import { stopPlayback } from "../features/native/backgroundPlayback";
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate, useSearchParams } from "react-router";
@@ -190,6 +192,11 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const nextEntry = activeIdx >= 0 && activeIdx < entries.length - 1 ? entries[activeIdx + 1] : null;
   const audioSrc = lesson ? resolveMediaUrl(lesson.audioUrl) : "";
   const hasZh = cues.some((cue) => cue.zh);
+  const backgroundLockedCue = loopSentence ? cues.find(cue => cue.id === lockedCueId) : undefined;
+  useBackgroundMedia({ autoAdvance: true, source: audioSrc, media: () => audioRef.current,
+    loop: backgroundLockedCue ? {start: backgroundLockedCue.startSec, end: backgroundLockedCue.endSec} : undefined,
+    onRestore: state => { setSpeed(state.rate); seekArmedRef.current = true; setSeekArmed(true); setIsPlaying(state.playing); } });
+
 
   const categoryGroups = useMemo(() => {
     const q = tocQuery.trim().toLowerCase();
@@ -317,6 +324,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   }, [audioSrc, speed]);
 
   const closeAudio = useCallback(() => {
+    void stopPlayback();
     flushPlaybackPosition();
     audioRef.current?.pause();
     resetPlayback();

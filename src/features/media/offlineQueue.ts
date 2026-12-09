@@ -97,7 +97,13 @@ export class OfflineQueue {
           await this.deps.download(next, (percent) => this.update(next.remoteUrl, { progress: Math.min(100, Math.max(0, Math.round(percent))) }, false));
           this.update(next.remoteUrl, { status: "done", progress: 100 });
         } catch (error) {
-          this.update(next.remoteUrl, { status: "failed", error: error instanceof Error ? error.message : "下载失败，请重试" });
+          const nativeError = error && typeof error === "object" ? error as { message?: unknown; code?: unknown } : undefined;
+          const message = typeof nativeError?.message === "string" ? nativeError.message : typeof error === "string" ? error : "下载失败，请重试";
+          this.update(next.remoteUrl, { status: "failed", error: message });
+          const detail = `${nativeError?.code ?? ""} ${message}`;
+          if (!this.deps.isOnline() || /ENOSPC|no space|disk full|空间不足|存储空间|network|网络|connection (?:lost|reset|refused)|unable to resolve host|failed to connect/i.test(detail)) {
+            this.pause();
+          }
         }
       }
     } finally { this.running = false; this.publish(this.snapshot.items, true); }

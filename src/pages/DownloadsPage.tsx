@@ -1,198 +1,189 @@
-import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
-import { EnglishButton, EnglishPageHeader, EnglishSegmentedTabs } from "../components/english/EnglishUi";
-import { loadOfflineCatalog, type OfflineCatalog, type OfflineCatalogItem } from "../features/media/offlineCatalog";
-import { offlineDownloadQueue } from "../features/media/offlineDownloadQueue";
-import { formatBytes, isOfflineMediaSupported, listOfflineMedia, normalizeRemoteKey, OFFLINE_MEDIA_UPDATED_EVENT, removeOfflineMedia, type OfflineMediaModule } from "../features/media/offlineMediaStore";
-import type { OfflineQueueStatus } from "../features/media/offlineQueue";
-import type { ThemeColors } from "../types";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { Link } from 'react-router';
+import { Directory, Filesystem } from '@capacitor/filesystem';
+import { EnglishButton, EnglishPageHeader, EnglishSegmentedTabs } from '../components/english/EnglishUi';
+import Card from '../components/ui/Card';
+import SelectDropdown from '../components/ui/SelectDropdown';
+import SearchField from '../components/ui/SearchField';
+import { loadOfflineCatalog, type OfflineCatalog } from '../features/media/offlineCatalog';
+import { offlineDownloadQueue } from '../features/media/offlineDownloadQueue';
+import { formatBytes, isOfflineMediaSupported, listOfflineMedia, normalizeRemoteKey, OFFLINE_MEDIA_UPDATED_EVENT, removeOfflineMedia, type OfflineMediaModule, type OfflineMediaRecord } from '../features/media/offlineMediaStore';
+import { cacheHealthFromSize, cacheHealthFromStatError, eligibleDownloads, selectedDownloads, toggleDownloadSelection, type CacheHealth } from '../features/media/offlineView';
+import { getActivePlaybackRemoteUrl, stopPlayback } from '../features/native/backgroundPlayback';
+import type { ThemeColors } from '../types';
 
 const PAGE_SIZE = 30;
-const MODULES = [{ id: "novels", label: "小说" }, { id: "podcasts", label: "播客" }, { id: "shows", label: "影视" }, { id: "courses", label: "课程" }];
-const STATUS: Record<OfflineQueueStatus, string> = { pending: "等待下载", downloading: "正在下载", done: "已完成", skipped: "已缓存 · 跳过", failed: "下载失败" };
-
-function Pagination({ page, count, onChange, c }: { page: number; count: number; onChange: (page: number) => void; c: ThemeColors }) {
-  const pages = Math.max(1, Math.ceil(count / PAGE_SIZE));
-  if (pages <= 1) return null;
-  return <div className="flex items-center justify-between gap-3 pt-3 text-xs" style={{ color: c.fgMuted }}>
-    <EnglishButton c={c} variant="secondary" disabled={page <= 0} onClick={() => onChange(page - 1)}>上一页</EnglishButton>
-    <span>{page + 1} / {pages} 页 · {count} 项</span>
-    <EnglishButton c={c} variant="secondary" disabled={page >= pages - 1} onClick={() => onChange(page + 1)}>下一页</EnglishButton>
-  </div>;
-}
-
-function selectionSize(items: readonly OfflineCatalogItem[]) {
-  const known = items.reduce((sum, item) => sum + (item.size ?? 0), 0);
-  const unknown = items.filter((item) => !item.size).length;
-  return [known ? `约 ${formatBytes(known)}` : "", unknown ? `${unknown} 项大小待确认` : ""].filter(Boolean).join(" · ");
-}
+const TAB_KEY = 'english:offline-view-v1';
+const TABS = [{ id: 'add', label: '添加下载' }, { id: 'queue', label: '下载中' }, { id: 'library', label: '已下载' }];
+const MODULES = [{ value: 'novels', label: '小说' }, { value: 'podcasts', label: '播客' }, { value: 'shows', label: '影视' }, { value: 'courses', label: '课程' }];
+const HEALTH_LABEL: Record<CacheHealth, string> = { valid: '可离线播放', missing: '文件已丢失，请移除记录后重新下载', corrupt: '文件不完整，请删除后重新下载', unverified: '暂时无法确认文件，请重新检查' };
 
 export default function DownloadsPage({ c }: { c: ThemeColors }) {
   const supported = isOfflineMediaSupported();
+  const [tab, setTab] = useState(() => { try { const saved = localStorage.getItem(TAB_KEY); return TABS.some(x => x.id === saved) ? saved! : 'add'; } catch { return 'add'; } });
   const [catalog, setCatalog] = useState<OfflineCatalog | null>(null);
-  const [catalogError, setCatalogError] = useState("");
-  const [loadAttempt, setLoadAttempt] = useState(0);
-  const [module, setModule] = useState<OfflineMediaModule>("novels");
-  const [groupId, setGroupId] = useState("");
-  const [search, setSearch] = useState("");
-  const [page, setPage] = useState(0);
-  const [queuePage, setQueuePage] = useState(0);
-  const [selected, setSelected] = useState<ReadonlyMap<string, OfflineCatalogItem>>(() => new Map());
+  const [catalogError, setCatalogError] = useState('');
+  const [attempt, setAttempt] = useState(0);
+  const [module, setModule] = useState<OfflineMediaModule>('novels');
+  const [groupId, setGroupId] = useState('');
+  const [search, setSearch] = useState('');
+  const [limit, setLimit] = useState(PAGE_SIZE);
+  const [selected, setSelected] = useState<ReadonlySet<string>>(new Set());
   const [cached, setCached] = useState(listOfflineMedia);
-  const [notice, setNotice] = useState("");
+  const [health, setHealth] = useState<Record<string, CacheHealth>>({});
+  const [probeAttempt, setProbeAttempt] = useState(0);
+  const [managing, setManaging] = useState(false);
+  const [deleting, setDeleting] = useState(false);
+  const [confirmation, setConfirmation] = useState<OfflineMediaRecord[] | null>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const [notice, setNotice] = useState('');
   const [online, setOnline] = useState(() => navigator.onLine !== false);
   const queue = useSyncExternalStore(offlineDownloadQueue.subscribe, offlineDownloadQueue.getSnapshot);
 
   useEffect(() => {
-    let active = true;
-    setCatalogError("");
-    void loadOfflineCatalog().then((value) => { if (active) setCatalog(value); }).catch((error: unknown) => {
-      if (active) setCatalogError(error instanceof Error ? error.message : "目录加载失败");
-    });
-    return () => { active = false; };
-  }, [loadAttempt]);
+    if (!confirmation) return;
+    const previousFocus = document.activeElement as HTMLElement | null;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape' && !deleting) setConfirmation(null);
+      if (event.key !== 'Tab') return;
+      const buttons = dialogRef.current?.querySelectorAll<HTMLButtonElement>('button:not(:disabled)');
+      if (!buttons?.length) { event.preventDefault(); return; }
+      const first = buttons[0], last = buttons[buttons.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    };
+    document.addEventListener('keydown', onKey);
+    return () => { document.removeEventListener('keydown', onKey); previousFocus?.focus(); };
+  }, [confirmation, deleting]);
 
+  useEffect(() => {
+    let active = true; setCatalogError('');
+    void loadOfflineCatalog().then(value => { if (active) setCatalog(value); }).catch((error: unknown) => { if (active) setCatalogError(error instanceof Error ? error.message : '目录加载失败'); });
+    return () => { active = false; };
+  }, [attempt]);
   useEffect(() => {
     const refresh = () => setCached(listOfflineMedia());
     const connectivity = () => { setOnline(navigator.onLine !== false); if (navigator.onLine === false) offlineDownloadQueue.pause(); };
     window.addEventListener(OFFLINE_MEDIA_UPDATED_EVENT, refresh);
-    window.addEventListener("online", connectivity);
-    window.addEventListener("offline", connectivity);
-    return () => {
-      window.removeEventListener(OFFLINE_MEDIA_UPDATED_EVENT, refresh);
-      window.removeEventListener("online", connectivity);
-      window.removeEventListener("offline", connectivity);
-    };
+    window.addEventListener('online', connectivity); window.addEventListener('offline', connectivity);
+    return () => { window.removeEventListener(OFFLINE_MEDIA_UPDATED_EVENT, refresh); window.removeEventListener('online', connectivity); window.removeEventListener('offline', connectivity); };
   }, []);
+  useEffect(() => {
+    let active = true; if (!supported) return;
+    void (async () => {
+      const next: Record<string, CacheHealth> = {};
+      for (const item of cached) {
+        if (!active) return;
+        try { const stat = await Filesystem.stat({ path: item.localPath, directory: Directory.Data }); next[item.localPath] = cacheHealthFromSize(stat.size, item.bytes); }
+        catch (error) { next[item.localPath] = cacheHealthFromStatError(error); }
+      }
+      if (active) setHealth(next);
+    })();
+    return () => { active = false; };
+  }, [cached, probeAttempt, supported]);
 
-  const cachedByKey = useMemo(() => new Map(cached.map((item) => [normalizeRemoteKey(item.remotePath), item])), [cached]);
-  const queueByKey = useMemo(() => new Map(queue.items.map((item) => [normalizeRemoteKey(item.remoteUrl), item])), [queue.items]);
-  const groups = useMemo(() => catalog?.groups.filter((group) => group.module === module) ?? [], [catalog, module]);
-  const group = groups.find((value) => value.id === groupId) ?? groups[0];
-  const filtered = useMemo(() => {
-    const query = search.trim().toLocaleLowerCase();
-    return group?.items.filter((item) => !query || item.title.toLocaleLowerCase().includes(query)) ?? [];
-  }, [group, search]);
-  const available = useMemo(() => filtered.filter((item) => {
-    const key = normalizeRemoteKey(item.remoteUrl);
-    const state = queueByKey.get(key)?.status;
-    return !cachedByKey.has(key) && state !== "pending" && state !== "downloading";
-  }), [filtered, cachedByKey, queueByKey]);
-  const chosen = [...selected.values()].filter((item) => {
-    const key = normalizeRemoteKey(item.remoteUrl);
-    const status = queueByKey.get(key)?.status;
-    return !cachedByKey.has(key) && status !== "pending" && status !== "downloading";
-  });
-  const allSelected = available.length > 0 && available.every((item) => selected.has(item.id));
-  const currentPage = Math.min(page, Math.max(0, Math.ceil(filtered.length / PAGE_SIZE) - 1));
-  const currentQueuePage = Math.min(queuePage, Math.max(0, Math.ceil(queue.items.length / PAGE_SIZE) - 1));
-  const pending = queue.items.filter((item) => item.status === "pending").length;
-  const failed = queue.items.filter((item) => item.status === "failed").length;
-  const finished = queue.items.filter((item) => item.status === "done" || item.status === "skipped").length;
-  const active = queue.items.find((item) => item.status === "downloading");
+  const catalogItems = useMemo(() => catalog?.groups.flatMap(group => group.items.map(item => ({ ...item, groupId: group.id, groupTitle: group.title }))) ?? [], [catalog]);
+  const byKey = useMemo(() => new Map(catalogItems.map(item => [normalizeRemoteKey(item.remoteUrl), item])), [catalogItems]);
+  const cachedKeys = useMemo(() => new Set(cached.map(item => normalizeRemoteKey(item.remotePath))), [cached]);
+  const queueByKey = useMemo(() => new Map(queue.items.map(item => [normalizeRemoteKey(item.remoteUrl), item])), [queue.items]);
+  const groups = catalog?.groups.filter(group => group.module === module) ?? [];
+  const currentGroupId = groupId || (tab === 'add' ? groups[0]?.id ?? '' : '');
+  const query = search.trim().toLocaleLowerCase();
+  const filtered = catalogItems.filter(item => item.module === module && (!currentGroupId || item.groupId === currentGroupId) && (!query || item.title.toLocaleLowerCase().includes(query)));
+  const eligible = eligibleDownloads(filtered, cachedKeys, queue.items);
+  const chosen = selectedDownloads(eligible, selected);
+  const library = cached.filter(item => item.module === module && (!currentGroupId || byKey.get(normalizeRemoteKey(item.remotePath))?.groupId === currentGroupId) && (!query || item.title.toLocaleLowerCase().includes(query)));
+  const selectedCache = library.filter(item => selected.has(item.localPath));
+  const work = queue.items.filter(item => item.status !== 'done' && item.status !== 'skipped');
+  const pending = work.filter(item => item.status === 'pending').length;
+  const failures = work.filter(item => item.status === 'failed');
+  const active = work.find(item => item.status === 'downloading');
+  const completed = queue.items.length - work.length;
+  const allSelected = tab === 'library' ? library.length > 0 && library.every(item => selected.has(item.localPath)) : eligible.length > 0 && eligible.every(item => selected.has(item.id));
 
-  function toggle(item: OfflineCatalogItem) {
-    setSelected((previous) => {
-      const next = new Map(previous);
-      if (next.has(item.id)) next.delete(item.id); else next.set(item.id, item);
-      return next;
-    });
-  }
-  function toggleAll() {
-    setSelected((previous) => {
-      const next = new Map(previous);
-      for (const item of available) { if (allSelected) next.delete(item.id); else next.set(item.id, item); }
-      return next;
-    });
-  }
-  function addSelected() {
+  function resetSelection() { setSelected(new Set()); setLimit(PAGE_SIZE); }
+  function changeTab(value: string) { setTab(value); try { localStorage.setItem(TAB_KEY, value); } catch { /* In-memory navigation remains available. */ } resetSelection(); setGroupId(''); setSearch(''); setManaging(false); }
+  function toggle(id: string) { setSelected(previous => { const next = new Set(previous); if (next.has(id)) next.delete(id); else next.add(id); return next; }); }
+  function downloadSelected() {
     offlineDownloadQueue.enqueue(chosen);
     for (const item of chosen) offlineDownloadQueue.retryFailed(item.remoteUrl);
-    setNotice(`已将 ${chosen.length} 项加入队列；点击“开始下载”后下载。`);
-    setSelected(new Map());
+    offlineDownloadQueue.start(); changeTab('queue'); setNotice('');
   }
-  async function removeCache(item: OfflineCatalogItem) {
+  async function deleteConfirmed() {
+    if (!confirmation || deleting) return; setDeleting(true); let removed = 0;
     try {
-      await removeOfflineMedia(item.remoteUrl);
-      offlineDownloadQueue.remove(item.remoteUrl);
-      setNotice(`已删除「${item.title}」的本地音视频。`);
-    } catch { setNotice("本地缓存删除失败，请重试。"); }
+      const playing = getActivePlaybackRemoteUrl();
+      if (playing && confirmation.some(item => normalizeRemoteKey(item.remotePath) === normalizeRemoteKey(playing))) await stopPlayback();
+      for (const item of confirmation) {
+        try { await removeOfflineMedia(item.remotePath); offlineDownloadQueue.remove(item.remotePath); removed++; } catch { /* Failed files and records remain visible. */ }
+      }
+      setNotice(removed === confirmation.length ? `已删除 ${removed} 项本地文件，学习进度和笔记已保留。` : `已删除 ${removed} 项，其余文件删除失败，请重试。`);
+      setConfirmation(null); setSelected(new Set());
+    } catch { setNotice('无法停止当前播放，尚未删除文件，请重试。'); }
+    finally { setDeleting(false); }
   }
-  const panel = { background: c.card, border: `1px solid ${c.border}` };
-  const field = { background: c.inputBg, border: `1px solid ${c.inputBorder}`, color: c.fg };
+  const filters = <div className="grid gap-3 sm:grid-cols-3">
+    <SelectDropdown c={c} ariaLabel="内容类型" value={module} options={MODULES} onChange={value => { setModule(value as OfflineMediaModule); setGroupId(''); setSearch(''); resetSelection(); }} />
+    <SelectDropdown c={c} ariaLabel="内容分组" value={currentGroupId} options={[...(tab === 'library' ? [{ value: '', label: '全部分组' }] : []), ...groups.map(group => ({ value: group.id, label: group.title }))]} onChange={value => { setGroupId(value); resetSelection(); }} searchable />
+    <SearchField c={c} label="搜索下载内容" placeholder="搜索标题" value={search} onChange={value => { setSearch(value); resetSelection(); }} />
+  </div>;
+  const more = (count: number) => count > limit && <EnglishButton c={c} variant="secondary" onClick={() => setLimit(value => value + PAGE_SIZE)}>加载更多（已显示 {limit} / {count}）</EnglishButton>;
 
-  return <div className="mx-auto max-w-5xl space-y-4">
-    <EnglishPageHeader c={c} eyebrow="OFFLINE LIBRARY" title="离线下载" description="先选择想带走的内容，再按顺序下载。已缓存文件会自动跳过。"
-      aside={<span className="text-xs" style={{ color: c.fgMuted }}>本机已缓存 {cached.length} 项{cached.length > 0 ? ` · ${formatBytes(cached.reduce((sum, item) => sum + item.bytes, 0))}` : ""}</span>}>
-      <p className="text-xs leading-relaxed" style={{ color: c.fgMuted }}>小说、字幕和课程文字随安卓 App 提供；这里只列出已有音视频的内容。仅安卓 App 支持下载，请保持 App 在前台，建议使用 Wi-Fi。文件大小以实际下载为准。</p>
-      {!supported && <p className="rounded-xl p-3 text-sm" style={{ background: c.infoDim, color: c.info }}>网页端可查看目录和本机状态。请在安卓 App 的“我的 → 离线下载”中下载。</p>}
-    </EnglishPageHeader>
-
-    <section aria-label="下载队列" className="rounded-2xl p-4 sm:p-5 space-y-3" style={panel}>
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <h3 className="font-semibold">下载队列 <span className="ml-1 text-xs font-normal" style={{ color: c.fgMuted }}>{finished} 已完成 · {pending} 等待{failed > 0 ? ` · ${failed} 失败` : ""}</span></h3>
-        <div className="flex flex-wrap gap-2">
-          {queue.paused ? <EnglishButton c={c} variant="primary" disabled={!supported || !online || pending === 0} onClick={() => { offlineDownloadQueue.start(); setNotice(""); }}>{active ? "继续后续下载" : finished || failed ? "继续下载" : "开始下载"}</EnglishButton>
-            : <EnglishButton c={c} variant="secondary" onClick={() => offlineDownloadQueue.pause()}>暂停后续</EnglishButton>}
-          {failed > 0 && <EnglishButton c={c} variant="secondary" disabled={!supported || Boolean(active)} onClick={() => { offlineDownloadQueue.retryFailed(); setNotice("失败项目已重新排队，点击继续下载。"); }}>失败重试</EnglishButton>}
+  return <div className="mx-auto max-w-5xl space-y-4" style={{ color: c.fg }}>
+    <EnglishPageHeader c={c} title="离线下载" />
+    <EnglishSegmentedTabs c={c} tabs={TABS} value={tab} onChange={changeTab} ariaLabel="离线下载视图" />
+    {!supported && <p className="text-sm" style={{ color: c.fgMuted }}>请在安卓 App 中下载音视频。</p>}
+    {tab !== 'queue' && <Card c={c} className="p-4 sm:p-5 space-y-4">
+      {filters}
+      {catalogError && <div role="alert" className="flex gap-3 items-center text-sm"><span style={{ color: c.danger }}>{catalogError}</span><EnglishButton c={c} variant="secondary" onClick={() => setAttempt(value => value + 1)}>重试目录</EnglishButton></div>}
+      {tab === 'add' ? <>
+        {!catalog && !catalogError && <p className="text-sm" style={{ color: c.fgMuted }}>正在加载目录…</p>}
+        <div className="flex flex-wrap gap-3 items-center justify-between">
+          <label className="flex min-h-11 items-center gap-2 text-sm"><input type="checkbox" checked={allSelected} disabled={!supported || !eligible.length} onChange={() => setSelected(previous => toggleDownloadSelection(previous, eligible))} style={{ accentColor: c.accent }} />全选当前结果（{eligible.length} 项可下载）</label>
+          <EnglishButton c={c} variant="primary" disabled={!supported || !online || !chosen.length} onClick={downloadSelected}>下载 {chosen.length} 项</EnglishButton>
+          {chosen.length > 0 && <p className="w-full text-xs" style={{ color: c.fgMuted }}>已选 {chosen.length} 项 · {formatBytes(chosen.reduce((sum, item) => sum + (item.size ?? 0), 0))}{chosen.some(item => !item.size) ? ' · 部分大小待确认' : ''}</p>}
         </div>
-      </div>
-      <p className="text-xs" style={{ color: c.fgMuted }}>暂停会让当前文件下载完成，再停止后续文件。关闭后重开 App，队列保持暂停，需手动继续。</p>
-      {!online && <p className="text-sm" style={{ color: c.warning }}>当前无网络，后续下载已暂停。联网后请手动继续。</p>}
+        <div className="divide-y" style={{ borderColor: c.borderSub }}>{filtered.slice(0, limit).map(item => {
+          const key = normalizeRemoteKey(item.remoteUrl); const record = cachedKeys.has(key); const state = queueByKey.get(key)?.status; const waiting = state === 'pending' || state === 'downloading';
+          return <label key={item.id} className="flex gap-3 items-start py-3 text-sm"><input type="checkbox" className="mt-1 size-4 shrink-0" checked={!record && !waiting && selected.has(item.id)} disabled={!supported || record || waiting} onChange={() => toggle(item.id)} style={{ accentColor: c.accent }} /><span className="min-w-0"><span className="block break-words">{item.title}</span><span className="block mt-1 text-xs" style={{ color: record ? c.success : c.fgMuted }}>{record ? '已下载' : waiting ? state === 'downloading' ? '正在下载' : '等待下载' : state === 'failed' ? '下载失败 · 可重新选择' : formatBytes(item.size ?? 0)}</span></span></label>;
+        })}</div>
+        {catalog && !filtered.length && <p className="py-6 text-center text-sm" style={{ color: c.fgMuted }}>没有匹配的下载内容。</p>}{more(filtered.length)}
+      </> : <>
+        <div className="flex flex-wrap items-center justify-between gap-2"><p className="text-sm" style={{ color: c.fgMuted }}>{cached.length} 项已下载 · {formatBytes(cached.reduce((sum, item) => sum + item.bytes, 0))}</p><div className="flex gap-2"><EnglishButton c={c} variant="ghost" onClick={() => setProbeAttempt(value => value + 1)}>检查文件</EnglishButton><EnglishButton c={c} variant="secondary" disabled={!cached.length} onClick={() => { setManaging(value => !value); resetSelection(); }}>{managing ? '完成管理' : '管理'}</EnglishButton></div></div>
+        {managing && <div className="flex flex-wrap items-center justify-between gap-2"><label className="flex gap-2 items-center min-h-11 text-sm"><input type="checkbox" checked={allSelected} onChange={() => setSelected(allSelected ? new Set() : new Set(library.map(item => item.localPath)))} style={{ accentColor: c.accent }} />全选当前结果（{library.length} 项）</label><EnglishButton c={c} variant="danger" disabled={!selectedCache.length} onClick={() => setConfirmation(selectedCache)}>删除 {selectedCache.length} 项</EnglishButton></div>}
+        <div className="divide-y" style={{ borderColor: c.borderSub }}>{library.slice(0, limit).map(item => {
+          const metadata = byKey.get(normalizeRemoteKey(item.remotePath)); const status = health[item.localPath]; const route = (metadata as { route?: string } | undefined)?.route;
+          return <div key={item.localPath} className="flex gap-3 items-center py-3">
+            {managing && <input type="checkbox" aria-label={`选择${item.title}`} checked={selected.has(item.localPath)} onChange={() => toggle(item.localPath)} style={{ accentColor: c.accent }} />}
+            <div className="min-w-0 flex-1"><p className="text-sm break-words">{item.title}</p><p className="text-xs mt-1" style={{ color: status === 'missing' || status === 'corrupt' ? c.warning : c.fgMuted }}>{metadata?.groupTitle ? `${metadata.groupTitle} · ` : ''}{formatBytes(item.bytes)} · {status ? HEALTH_LABEL[status] : '正在检查文件…'}</p></div>
+            {!managing && route && status === 'valid' && <Link to={route} className="min-h-11 inline-flex items-center rounded-xl px-3 text-sm" style={{ color: c.accent }} aria-label={`播放${item.title}`}>播放</Link>}
+            {!managing && <EnglishButton c={c} variant="ghost" onClick={() => setConfirmation([item])} aria-label={`删除${item.title}`}>删除</EnglishButton>}
+          </div>;
+        })}</div>
+        {!library.length && <p className="py-6 text-center text-sm" style={{ color: c.fgMuted }}>{cached.length ? '没有匹配的已下载文件。' : '还没有下载文件。'}</p>}{more(library.length)}
+      </>}
+    </Card>}
+    {tab === 'queue' && <Card c={c} className="p-4 sm:p-5 space-y-4">
+      {!work.length ? <p className="py-6 text-center text-sm" style={{ color: c.fgMuted }}>{completed ? '下载已完成，可在“已下载”中播放。' : '暂无下载任务。'}</p> : <>
+        <div className="flex flex-wrap justify-between items-center gap-3"><p className="text-sm">{active ? '正在下载 1 项 · ' : ''}{pending} 项等待{failures.length ? ` · ${failures.length} 项失败` : ''}{completed ? ` · ${completed} 项完成` : ''}</p><div className="flex gap-2">{queue.paused ? <EnglishButton c={c} variant="primary" disabled={!supported || !online || !pending} onClick={() => offlineDownloadQueue.start()}>继续下载</EnglishButton> : <EnglishButton c={c} variant="secondary" onClick={() => offlineDownloadQueue.pause()}>暂停下载</EnglishButton>}{failures.length > 1 && <EnglishButton c={c} variant="secondary" disabled={!supported || !online} onClick={() => { offlineDownloadQueue.retryFailed(); offlineDownloadQueue.start(); }}>重试失败项</EnglishButton>}</div></div>
+        {queue.paused && <p className="text-xs" role="status" style={{ color: c.fgMuted }}>{active ? '正在暂停：当前文件下载完成后停止后续下载。' : '队列已暂停。下载需要保持 App 在前台。'}</p>}
+        {active && <div className="space-y-2 rounded-xl p-3" style={{ background: c.accentDim }}><p className="text-sm break-words">{active.title}</p><progress className="h-2 w-full" value={active.progress || undefined} max={100} aria-label="当前文件下载进度" style={{ accentColor: c.accent }} /><p className="text-xs" style={{ color: c.fgMuted }}>{active.progress > 0 ? `${active.progress}%` : '正在确认进度…'}</p></div>}
+        <div className="divide-y" style={{ borderColor: c.borderSub }}>{work.slice(0, limit).map(item => <div key={item.remoteUrl} className="flex gap-3 items-center py-3"><div className="min-w-0 flex-1"><p className="text-sm break-words">{item.title}</p><p className="mt-1 text-xs break-words" style={{ color: item.status === 'failed' ? c.danger : c.fgMuted }}>{item.status === 'failed' ? item.error || '下载失败，请重试' : item.status === 'downloading' ? '正在下载' : '等待下载'}</p></div>{item.status === 'failed' && <EnglishButton c={c} variant="secondary" disabled={!supported || !online} onClick={() => { offlineDownloadQueue.retryFailed(item.remoteUrl); offlineDownloadQueue.start(); }}>重试</EnglishButton>}{item.status !== 'downloading' && <EnglishButton c={c} variant="ghost" aria-label={`移除${item.title}`} onClick={() => offlineDownloadQueue.remove(item.remoteUrl)}>移除</EnglishButton>}</div>)}</div>{more(work.length)}
+      </>}
       {queue.storageError && <p className="text-sm" role="alert" style={{ color: c.warning }}>{queue.storageError}</p>}
-      {active && <div className="rounded-xl p-3 space-y-2" style={{ background: c.accentDim }}>
-        <p className="text-sm break-words" style={{ color: c.accent }}>{active.title}</p>
-        <div className="flex gap-3 items-center"><progress className="h-2 w-full" value={active.progress || undefined} max={100} aria-label="当前文件下载进度" style={{ accentColor: c.accent }} /><span className="shrink-0 text-xs" style={{ color: c.fgMuted }}>{active.progress > 0 ? `${active.progress}%` : "进度待确认"}</span></div>
-        {queue.paused && <p className="text-xs" style={{ color: c.fgMuted }}>当前文件完成后暂停。</p>}
-      </div>}
-      {queue.items.length === 0 ? <p className="text-sm py-2" style={{ color: c.fgMuted }}>队列为空。在下方选择内容，加入后再开始下载。</p>
-        : <details>
-          <summary className="text-sm cursor-pointer py-1" style={{ color: c.fgMuted }}>查看队列（{queue.items.length} 项）</summary>
-          <div className="mt-2 divide-y" style={{ borderColor: c.borderSub }}>
-            {queue.items.slice(currentQueuePage * PAGE_SIZE, (currentQueuePage + 1) * PAGE_SIZE).map((item) => <div key={item.remoteUrl} className="flex items-center gap-3 py-3 text-xs">
-              <div className="min-w-0 flex-1"><p className="break-words text-sm">{item.title}</p><p className="mt-1" style={{ color: item.status === "failed" ? c.danger : c.fgMuted }}>{STATUS[item.status]}{item.status === "downloading" && item.progress > 0 ? ` ${item.progress}%` : ""}{item.error ? ` · ${item.error}` : ""}</p></div>
-              {item.status !== "downloading" && <EnglishButton c={c} variant="ghost" onClick={() => offlineDownloadQueue.remove(item.remoteUrl)} aria-label={`从队列移除${item.title}`}>移除</EnglishButton>}
-            </div>)}
-          </div>
-          <Pagination c={c} page={currentQueuePage} count={queue.items.length} onChange={setQueuePage} />
-          {finished > 0 && <EnglishButton c={c} variant="ghost" onClick={() => offlineDownloadQueue.clearFinished()}>清理已完成记录（保留缓存）</EnglishButton>}
-        </details>}
-    </section>
-
-    <section aria-label="选择下载内容" className="rounded-2xl p-4 sm:p-5 space-y-4" style={panel}>
-      <EnglishSegmentedTabs c={c} tabs={MODULES} value={module} ariaLabel="音视频类型" onChange={(value) => { setModule(value as OfflineMediaModule); setGroupId(""); setPage(0); setSearch(""); }} />
-      {catalogError ? <div role="alert" className="flex flex-wrap items-center gap-3 text-sm"><span style={{ color: c.danger }}>{catalogError}</span><EnglishButton c={c} variant="secondary" onClick={() => setLoadAttempt((value) => value + 1)}>重试</EnglishButton></div>
-        : !catalog ? <p className="text-sm" style={{ color: c.fgMuted }}>正在加载目录…</p> : <>
-          <div className="grid sm:grid-cols-2 gap-3">
-            <label className="space-y-1 text-xs" style={{ color: c.fgMuted }}><span>选择卷 / 栏目 / 课程</span><select value={group?.id ?? ""} onChange={(event) => { setGroupId(event.target.value); setPage(0); }} className="block min-h-11 w-full rounded-xl px-3 text-sm" style={field}>{groups.map((value) => <option value={value.id} key={value.id}>{value.title} · {value.items.length} 项</option>)}</select></label>
-            <label className="space-y-1 text-xs" style={{ color: c.fgMuted }}><span>搜索当前分组</span><input type="search" value={search} onChange={(event) => { setSearch(event.target.value); setPage(0); }} placeholder="输入标题" className="block min-h-11 w-full rounded-xl px-3 text-sm" style={field} /></label>
-          </div>
-          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl p-3" style={{ background: c.inputBg }}>
-            <label className="flex min-h-9 items-center gap-2 text-sm"><input type="checkbox" checked={allSelected} disabled={!supported || available.length === 0} onChange={toggleAll} style={{ accentColor: c.accent }} /><span>全选当前分组{search ? "匹配项" : ""}（{available.length} 项可下载）</span></label>
-            <div className="flex flex-wrap items-center gap-2">
-              {selected.size > 0 && <EnglishButton c={c} variant="ghost" onClick={() => setSelected(new Map())}>取消选择</EnglishButton>}
-              <EnglishButton c={c} variant="primary" disabled={!supported || chosen.length === 0} onClick={addSelected}>加入队列{chosen.length > 0 ? `（${chosen.length}）` : ""}</EnglishButton>
-            </div>
-            {chosen.length > 0 && <p className="w-full text-xs" style={{ color: c.fgMuted }}>已选 {chosen.length} 项 · {selectionSize(chosen)}{module === "shows" ? "；视频可能占用较多空间。" : ""}</p>}
-          </div>
-          <div className="divide-y" style={{ borderColor: c.borderSub }}>
-            {filtered.slice(currentPage * PAGE_SIZE, (currentPage + 1) * PAGE_SIZE).map((item) => {
-              const key = normalizeRemoteKey(item.remoteUrl);
-              const record = cachedByKey.get(key);
-              const state = queueByKey.get(key)?.status;
-              const queued = state === "pending" || state === "downloading";
-              return <div key={item.id} className="flex items-center gap-3 py-3">
-                <label className="flex flex-1 min-w-0 cursor-pointer items-start gap-3 py-1">
-                  <input type="checkbox" className="mt-1 size-4 shrink-0" checked={!record && selected.has(item.id)} disabled={!supported || Boolean(record) || queued} onChange={() => toggle(item)} style={{ accentColor: c.accent }} />
-                  <span className="min-w-0"><span className="block text-sm leading-relaxed break-words">{item.title}</span><span className="block mt-1 text-xs" style={{ color: record ? c.success : c.fgMuted }}>{record ? `已缓存 · ${formatBytes(record.bytes)}` : `${formatBytes(item.size ?? 0)}${queued ? ` · ${STATUS[state]}` : ""}`}</span></span>
-                </label>
-                {record && supported && !queued && <EnglishButton c={c} variant="ghost" onClick={() => void removeCache(item)} aria-label={`删除${item.title}的本地缓存`}>删除缓存</EnglishButton>}
-              </div>;
-            })}
-            {filtered.length === 0 && <p className="py-7 text-center text-sm" style={{ color: c.fgMuted }}>{group?.items.length === 0 ? "本组尚无可下载音视频，文字内容随 App 提供。" : "没有匹配的内容。"}</p>}
-          </div>
-          <Pagination c={c} page={currentPage} count={filtered.length} onChange={setPage} />
-        </>}
-    </section>
-    <p role="status" aria-live="polite" className="text-sm min-h-5 px-1" style={{ color: c.fgMuted }}>{notice}</p>
+    </Card>}
+    {!online && <p className="text-sm" role="status" style={{ color: c.warning }}>当前无网络，联网后可手动继续下载。</p>}
+    {notice && <p role="status" aria-live="polite" className="text-sm" style={{ color: c.fgMuted }}>{notice}</p>}
+    {confirmation && <div ref={dialogRef} className="fixed inset-0 z-[100] grid place-items-center bg-black/40 p-4">
+      <Card c={c} role="dialog" aria-modal="true" aria-labelledby="delete-cache-title" className="w-full max-w-sm p-5 space-y-4">
+        <h3 id="delete-cache-title" className="font-semibold">删除 {confirmation.length} 项本地文件？</h3>
+        <p className="text-sm break-words">{confirmation.slice(0, 3).map(item => item.title).join('、')}{confirmation.length > 3 ? '…' : ''}</p>
+        <p className="text-sm" style={{ color: c.fgMuted }}>学习进度和笔记会保留。删除正在播放的文件会先停止播放，之后可重新下载。</p>
+        <div className="flex justify-end gap-2">
+          <EnglishButton c={c} variant="secondary" disabled={deleting} onClick={() => setConfirmation(null)} autoFocus>取消</EnglishButton>
+          <EnglishButton c={c} variant="danger" disabled={deleting} onClick={() => void deleteConfirmed()}>{deleting ? '正在删除…' : '确认删除'}</EnglishButton>
+        </div>
+      </Card>
+    </div>}
   </div>;
 }

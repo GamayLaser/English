@@ -1,3 +1,7 @@
+import { PlaybackRouteRequest } from "../features/native/playbackRouteRequest";
+import { useSearchParams } from "react-router";
+import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
+import { stopPlayback } from "../features/native/backgroundPlayback";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import type { VocabEntry } from "@shared/schemas";
@@ -77,6 +81,9 @@ function formatAudioClock(sec: number): string {
 }
 
 export default function PodcastsPage({ c }: { c: ThemeColors }) {
+  const [playbackParams] = useSearchParams();
+  const routeRequestRef = useRef(new PlaybackRouteRequest());
+  const routeQuery = playbackParams.toString();
   const initialIndex = readCachedPodcastIndex();
   const initialEpId = loadLastPodcastId() || DEFAULT_PODCAST_ID;
   const initialEpisode = readCachedLastEpisode(initialEpId);
@@ -458,6 +465,14 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     void openEpisode(start, false);
   }, [loading, episodes, openEpisode, episode]);
 
+  useEffect(() => {
+    const meta = routeRequestRef.current.take(routeQuery, episodes);
+    if (meta) { setViewMode("player"); void openEpisode(meta, false); }
+  }, [routeQuery, episodes, openEpisode]);
+  useBackgroundMedia({ autoAdvance: true, source: episode?.audioUrl ?? "", media: () => audioRef.current,
+    loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
+    onRestore: state => { setSpeed(state.rate); seekArmedRef.current = true; setSeekArmed(true); setIsPlaying(state.playing); } });
+
   function toggleCompleted(id: string) {
     const next = new Set(completedIds);
     if (next.has(id)) next.delete(id);
@@ -489,6 +504,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }
 
   function closeAudioPlayback() {
+    void stopPlayback();
     const el = audioRef.current;
     if (el && selectedMeta && el.currentTime > 1) {
       rememberPlaybackPosition(`podcast:${selectedMeta.id}`, el.currentTime);

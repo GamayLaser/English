@@ -200,6 +200,24 @@ test('filesystem deletion failure preserves the existing cache record', async (t
   assert.deepEqual(media.listOfflineMedia().map(item => item.id), ['kept']);
 });
 
+test('confirmed missing cache removes only target metadata and preserves concurrent arrivals', async (t) => {
+  seedCache(['missing', 'kept']); let failDelete;
+  t.mock.method(__offlineFiles, 'deleteFile', () => new Promise((_, reject) => { failDelete = reject; }));
+  const removal = media.removeOfflineMedia('/novels/vol-1/missing.mp3');
+  const records = media.listOfflineMedia();
+  storage.set('english:offline-media-v1', JSON.stringify([...records, { ...records[1], id: 'new', localPath: 'offline-media/novels/new.mp3', remotePath: '/novels/vol-1/new.mp3' }]));
+  failDelete(new Error('File does not exist'));
+  await removal;
+  assert.deepEqual(media.listOfflineMedia().map(x => x.id), ['kept', 'new']);
+});
+
+test('unknown filesystem code does not clear cache metadata', async (t) => {
+  seedCache(['unknown', 'kept']);
+  t.mock.method(__offlineFiles, 'deleteFile', async () => { throw { code: 'OS-PLUG-FILE-0008', message: 'Permission denied' }; });
+  await assert.rejects(media.removeOfflineMedia('/novels/vol-1/unknown.mp3'));
+  assert.deepEqual(media.listOfflineMedia().map(x => x.id), ['unknown', 'kept']);
+});
+
 test('clear all preserves newly completed downloads and records whose deletion failed', async (t) => {
   seedCache(['deleted', 'kept']); let finishDelete;
   t.mock.method(__offlineFiles, 'deleteFile', async ({ path }) => {

@@ -1,3 +1,4 @@
+import { bootstrapBackgroundPlayback } from "../features/native/backgroundPlayback";
 import { lazy, Suspense, useEffect, useMemo, useState } from "react";
 import { BrowserRouter, Link, Navigate, Outlet, Route, Routes, useNavigate } from "react-router";
 import type { UserProfile } from "@shared/schemas";
@@ -164,6 +165,17 @@ function AppRouter({
   onToggleTheme: () => void;
 }) {
   const navigate = useNavigate();
+  const [nativePlaybackError, setNativePlaybackError] = useState("");
+  useEffect(() => {
+    if (!isAndroidApp()) return;
+    const error = (event: Event) => setNativePlaybackError(String((event as CustomEvent).detail));
+    window.addEventListener("background-playback-error", error);
+    return () => window.removeEventListener("background-playback-error", error);
+  }, []);
+  useEffect(() => {
+    if (storageMode === "loading") return;
+    return bootstrapBackgroundPlayback(route => navigate(route));
+  }, [navigate, storageMode]);
 
   async function handleLogoutAndRedirect() {
     await onLogout();
@@ -172,6 +184,9 @@ function AppRouter({
 
   return (
     <Suspense fallback={<PageLoader />}>
+      {nativePlaybackError && <div role="alert" className="fixed bottom-6 left-4 right-4 z-[100] mx-auto max-w-lg rounded-xl border p-4 shadow-lg" style={{ background: colors.card, color: colors.danger }}>
+        <span>{nativePlaybackError}</span><button className="ml-4 underline" onClick={() => setNativePlaybackError("")}>关闭</button>
+      </div>}
       <Routes>
         <Route
           path="/login"

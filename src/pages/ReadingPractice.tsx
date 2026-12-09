@@ -1,3 +1,6 @@
+import { useSearchParams } from "react-router";
+import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
+import { stopPlayback } from "../features/native/backgroundPlayback";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { CloseIcon } from "../components/ui/navigationIcons";
@@ -223,6 +226,8 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
 });
 
 export default function ReadingPractice({ c }: { c: ThemeColors }) {
+  const [playbackParams] = useSearchParams();
+  useEffect(() => { const id = playbackParams.get("chapter"); if (id) setNovelChapterId(id); }, [playbackParams]);
   const [novelIndex, setNovelIndex] = useState<NovelIndex | null>(() => readCachedNovelIndex());
   const [novelChapterId, setNovelChapterId] = useState<string>(() => loadLastNovelChapterId() || DEFAULT_NOVEL_CHAPTER_ID);
   const [chapter, setChapter] = useState<NovelChapterContent | null>(() =>
@@ -550,6 +555,10 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     return player;
   }, [stopAudio, stopCueAnimationFrame, syncCueFromPlayer]);
 
+  useBackgroundMedia({ autoAdvance: true, source: chapter?.audioUrl ?? "", media: () => audioRef.current ?? (chapterRef.current ? prepareChapterAudio(chapterRef.current) : null), onRestore: (state) => {
+    hasChapterAudioRef.current = true; setHasChapterAudio(true); seekArmedRef.current = true; setSeekArmed(true); setAudioRate(state.rate); setPlayingAudio(state.playing);
+  } });
+
   /** Start (or jump within) the local chapter audio at a given cue index. */
   const playCue = useCallback((index: number, autoplay = true) => {
     const currentChapter = chapterRef.current;
@@ -588,6 +597,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   }, [prepareChapterAudio]);
 
   const closeChapterAudio = useCallback(() => {
+    void stopPlayback();
     const player = audioRef.current;
     const currentChapter = chapterRef.current;
     if (player && currentChapter?.id && player.currentTime > 1) {
