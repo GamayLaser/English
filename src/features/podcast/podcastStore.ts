@@ -62,7 +62,7 @@ export type PodcastEpisodeContent = {
 };
 
 export const DEFAULT_PODCAST_ID = "ep-001";
-export const PODCAST_DATA_REVISION = "20261209-podcast-zh-batch4";
+export const PODCAST_DATA_REVISION = "20261209-podcast-zh-batch5";
 
 const LAST_PODCAST_KEY = "english:last-podcast-ep-v1";
 const COMPLETED_PODCASTS_KEY = "english:completed-podcasts-v1";
