@@ -68,7 +68,7 @@ def publish(directory, release, identity, known_hosts):
                '-o', f'UserKnownHostsFile={known_hosts}', '-o', 'ConnectTimeout=25',
                '-o', 'IdentitiesOnly=yes', '-o', 'BatchMode=yes', '-i', str(identity)]
     def ssh(command):
-        return subprocess.check_output(['ssh', '-p', '65002', *options, host, command], text=True, timeout=90).strip()
+        return subprocess.check_output(['ssh', '-p', '65002', *options, host, command], text=True, encoding='utf-8', timeout=90).strip()
     def put(local, remote):
         if '"' in str(local) or '"' in remote or '\n' in str(local):
             raise ValueError('Invalid transfer path')
