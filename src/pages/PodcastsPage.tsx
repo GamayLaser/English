@@ -1,9 +1,7 @@
 import { PlaybackRouteRequest } from "../features/native/playbackRouteRequest";
 import { useSearchParams } from "react-router";
-import { startNativePlaybackForSource, useBackgroundMedia, nativeSessionMatchesSource } from "../features/native/backgroundPlaybackMedia";
-import { isNativePlaybackOwner, nativePlaybackAudible, nativePlaybackCommand, nativePlaybackSync } from "../features/native/nativePlaybackControl";
-import { playbackController, stopPlayback } from "../features/native/backgroundPlayback";
-import { isAndroidApp } from "../features/native/nativeApp";
+import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
+import { stopPlayback } from "../features/native/backgroundPlayback";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import type { VocabEntry } from "@shared/schemas";
@@ -172,20 +170,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [activeVocabCard, setActiveVocabCard] = useState<VocabCardAnchor | null>(null);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
-  useStudyActivity({
-    module: "podcasts",
-    contentId: selectedMeta?.id ?? "",
-    title: selectedMeta?.title ?? "",
-    background: true,
-    media: isAndroidApp() ? undefined : () => audioRef.current,
-    playbackSample: isAndroidApp()
-      ? () => {
-          const s = playbackController.state;
-          if (!nativeSessionMatchesSource(episode?.audioUrl ?? "")) return null;
-          return { time: s.position, rate: s.rate, playing: nativePlaybackAudible(s) };
-        }
-      : undefined,
-  });
+  useStudyActivity({ module: "podcasts", contentId: selectedMeta?.id ?? "", title: selectedMeta?.title ?? "", background: true, media: () => audioRef.current });
   const progressBarRef = useRef<HTMLInputElement | null>(null);
   const elapsedRef = useRef<HTMLSpanElement | null>(null);
   const accentRef = useRef(c.accent);
@@ -196,14 +181,14 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const paintProgress = useCallback((t: number) => {
     if (elapsedRef.current) elapsedRef.current.textContent = formatAudioClock(t);
     const bar = progressBarRef.current;
-    const rawDuration = audioRef.current?.duration ?? audioDuration ?? 0;
+    const rawDuration = audioRef.current?.duration ?? 0;
     const safe = Number.isFinite(rawDuration) && rawDuration > 0 ? rawDuration : 0;
     if (!bar || safe <= 0) return;
     bar.max = String(safe);
     bar.value = String(Math.min(t, safe));
     const pct = Math.min(100, (Math.min(t, safe) / safe) * 100);
     bar.style.background = `linear-gradient(to right, ${accentRef.current} 0%, ${accentRef.current} ${pct}%, ${trackRef.current} ${pct}%, ${trackRef.current} 100%)`;
-  }, [audioDuration]);
+  }, []);
   const activeLineRef = useRef<HTMLParagraphElement | null>(null);
   const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
   const spreadCardRef = useRef<HTMLDivElement | null>(null);
@@ -247,12 +232,10 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }, []);
 
   useEffect(() => {
-    if (isAndroidApp() && nativeSessionMatchesSource(episode?.audioUrl ?? "")) {
-      void nativePlaybackSync({ rate: speed });
-      return;
+    if (audioRef.current) {
+      audioRef.current.playbackRate = speed;
     }
-    if (audioRef.current) audioRef.current.playbackRate = speed;
-  }, [speed, episode?.id, episode?.audioUrl]);
+  }, [speed, episode?.id]);
 
   const cues = episode?.cues ?? [];
   const activeCue = activeCueIndex >= 0 ? cues[activeCueIndex] ?? null : null;
@@ -486,6 +469,9 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     const meta = routeRequestRef.current.take(routeQuery, episodes);
     if (meta) { setViewMode("player"); void openEpisode(meta, false); }
   }, [routeQuery, episodes, openEpisode]);
+  useBackgroundMedia({ autoAdvance: true, source: episode?.audioUrl ?? "", media: () => audioRef.current,
+    loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
+    onRestore: state => { setSpeed(state.rate); seekArmedRef.current = true; setSeekArmed(true); setIsPlaying(state.playing); } });
 
   function toggleCompleted(id: string) {
     const next = new Set(completedIds);
@@ -496,15 +482,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }
 
   function seekBy(deltaSec: number) {
-    const src = episode?.audioUrl ?? "";
-    if (isAndroidApp() && nativeSessionMatchesSource(src)) {
-      const s = playbackController.state;
-      const maxTime = s.duration > 0 ? s.duration : audioDuration || 99999;
-      const nextTime = Math.max(0, Math.min(maxTime, s.position + deltaSec));
-      void nativePlaybackCommand("seek", nextTime);
-      paintProgress(nextTime);
-      return;
-    }
     const el = audioRef.current;
     if (!el) return;
     const maxTime = Number.isFinite(el.duration) && el.duration > 0 ? el.duration : audioDuration || 99999;
@@ -514,26 +491,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }
 
   function toggleAudioPlayback() {
-    const src = episode?.audioUrl ?? "";
-    if (isAndroidApp() && src) {
-      const s = playbackController.state;
-      if (nativeSessionMatchesSource(src)) {
-        void nativePlaybackCommand(nativePlaybackAudible(s) ? "pause" : "play");
-      } else {
-        const saved = selectedMeta ? loadPlaybackPosition(`podcast:${selectedMeta.id}`) : resumeAtRef.current;
-        void startNativePlaybackForSource(src, {
-          position: saved > 1 ? saved : 0,
-          rate: speed,
-          playing: true,
-          autoAdvance: true,
-          loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
-        }).then(() => {
-          seekArmedRef.current = true;
-          setSeekArmed(true);
-        }).catch(() => { });
-      }
-      return;
-    }
     const el = audioRef.current;
     if (!el) return;
     if (el.paused || el.ended) {
@@ -547,13 +504,10 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }
 
   function closeAudioPlayback() {
-    const pos = isAndroidApp() && nativeSessionMatchesSource(episode?.audioUrl ?? "")
-      ? playbackController.state.position
-      : audioRef.current?.currentTime ?? 0;
     void stopPlayback();
     const el = audioRef.current;
-    if (selectedMeta && pos > 1) {
-      rememberPlaybackPosition(`podcast:${selectedMeta.id}`, pos);
+    if (el && selectedMeta && el.currentTime > 1) {
+      rememberPlaybackPosition(`podcast:${selectedMeta.id}`, el.currentTime);
     }
     flushPlaybackPosition();
     el?.pause();
@@ -586,7 +540,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
 
   const jumpToCue = useCallback(
     (cue: PodcastCue) => {
-      if (!seekArmedRef.current) return;
+      const el = audioRef.current;
+      if (!el || !seekArmedRef.current) return;
       resumeAutoScroll();
       setLockedCue(cue);
       const idx = cues.findIndex((item) => item.id === cue.id);
@@ -595,34 +550,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         setActiveCueIndex(idx);
       }
       const nextTime = cue.startSec + 0.01;
-      const src = episode?.audioUrl ?? "";
-      if (isAndroidApp() && src) {
-        if (!nativeSessionMatchesSource(src)) {
-          void startNativePlaybackForSource(src, {
-            position: nextTime,
-            rate: speed,
-            playing: true,
-            autoAdvance: true,
-            loop: loopSentence ? { start: cue.startSec, end: cue.endSec } : undefined,
-          }).then(() => {
-            seekArmedRef.current = true;
-            setSeekArmed(true);
-          });
-        } else {
-          void nativePlaybackCommand("seek", nextTime).then(() => {
-            if (!playbackController.state.playing) return nativePlaybackCommand("play");
-          });
-        }
-        paintProgress(nextTime);
-        return;
-      }
-      const el = audioRef.current;
-      if (!el) return;
       el.currentTime = nextTime;
       paintProgress(nextTime);
       void el.play().catch(() => { });
     },
-    [cues, episode?.audioUrl, loopSentence, paintProgress, resumeAutoScroll, speed],
+    [cues, paintProgress, resumeAutoScroll],
   );
 
   const saveCue = useCallback(
@@ -653,7 +585,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }
 
   useEffect(() => {
-    if (!isPlaying || (isAndroidApp() && nativeSessionMatchesSource(episode?.audioUrl ?? ""))) return;
+    if (!isPlaying) return;
     let rafId = 0;
     const tick = () => {
       const el = audioRef.current;
@@ -662,13 +594,13 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     };
     rafId = window.requestAnimationFrame(tick);
     return () => window.cancelAnimationFrame(rafId);
-  }, [isPlaying, cues, episode?.audioUrl, loopSentence, lockedCue]);
+  }, [isPlaying, cues, loopSentence, lockedCue]);
 
   function handleTimeUpdate(t: number) {
     paintProgress(t);
     if (selectedMeta && seekArmedRef.current) rememberPlaybackPosition(`podcast:${selectedMeta.id}`, t);
     if (!seekArmedRef.current || !cues.length) return;
-    if (loopSentence && lockedCue && t >= lockedCue.endSec && audioRef.current && !isNativePlaybackOwner()) {
+    if (loopSentence && lockedCue && t >= lockedCue.endSec && audioRef.current) {
       audioRef.current.currentTime = lockedCue.startSec + 0.01;
       void audioRef.current.play().catch(() => { });
       return;
@@ -679,21 +611,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       setActiveCueIndex(idx);
     }
   }
-
-  useBackgroundMedia({
-    autoAdvance: true,
-    source: episode?.audioUrl ?? "",
-    media: () => audioRef.current,
-    loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
-    onState: state => {
-      setSpeed(state.rate);
-      if (state.duration > 0) setAudioDuration(state.duration);
-      seekArmedRef.current = true;
-      setSeekArmed(true);
-      setIsPlaying(nativePlaybackAudible(state));
-      handleTimeUpdate(state.position);
-    },
-  });
 
   const openVocabCard = useCallback((entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => {
     const card = placeVocabCard(entry, event, sentence);
@@ -1171,7 +1088,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               key={episode.id}
               ref={audioRef}
               preload={seekArmed || isPlaying ? "auto" : "metadata"}
-              src={isAndroidApp() ? undefined : episode.audioUrl}
+              src={episode.audioUrl}
               onLoadedMetadata={(e) => {
                 const duration = e.currentTarget.duration;
                 if (Number.isFinite(duration)) setAudioDuration(duration);

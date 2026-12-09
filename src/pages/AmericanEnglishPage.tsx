@@ -1,7 +1,5 @@
-import { startNativePlaybackForSource, useBackgroundMedia, nativeSessionMatchesSource } from "../features/native/backgroundPlaybackMedia";
-import { playbackController, stopPlayback } from "../features/native/backgroundPlayback";
-import { nativePlaybackAudible, nativePlaybackCommand, nativePlaybackSync } from "../features/native/nativePlaybackControl";
-import { isAndroidApp } from "../features/native/nativeApp";
+import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
+import { stopPlayback } from "../features/native/backgroundPlayback";
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate, useSearchParams } from "react-router";
@@ -162,6 +160,14 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const pcLayout = usePcLayout();
   const dualSpreadActive = dualPage && pcLayout && spreadLayout.width >= 960;
 
+  useStudyActivity({
+    module: "listening",
+    contentId: selected.id,
+    title: selected.title,
+    background: true,
+    media: () => audioRef.current,
+  });
+
   useEffect(() => {
     setCompletedIds(loadCompletedSet(storageScope));
   }, [storageScope]);
@@ -187,21 +193,10 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const audioSrc = lesson ? resolveMediaUrl(lesson.audioUrl) : "";
   const hasZh = cues.some((cue) => cue.zh);
   const backgroundLockedCue = loopSentence ? cues.find(cue => cue.id === lockedCueId) : undefined;
+  useBackgroundMedia({ autoAdvance: true, source: audioSrc, media: () => audioRef.current,
+    loop: backgroundLockedCue ? {start: backgroundLockedCue.startSec, end: backgroundLockedCue.endSec} : undefined,
+    onRestore: state => { setSpeed(state.rate); seekArmedRef.current = true; setSeekArmed(true); setIsPlaying(state.playing); } });
 
-  useStudyActivity({
-    module: "listening",
-    contentId: selected.id,
-    title: selected.title,
-    background: true,
-    media: isAndroidApp() ? undefined : () => audioRef.current,
-    playbackSample: isAndroidApp()
-      ? () => {
-          const s = playbackController.state;
-          if (!nativeSessionMatchesSource(audioSrc)) return null;
-          return { time: s.position, rate: s.rate, playing: nativePlaybackAudible(s) };
-        }
-      : undefined,
-  });
 
   const categoryGroups = useMemo(() => {
     const q = tocQuery.trim().toLowerCase();
@@ -293,37 +288,16 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
 
   const jumpToCue = useCallback(
     (idx: number) => {
+      const el = audioRef.current;
       const cue = cues[idx];
-      if (!cue || !seekArmedRef.current) return;
+      if (!el || !cue || !seekArmedRef.current) return;
       setLockedCueId(cue.id);
       activeCueIndexRef.current = idx;
       setActiveCueIndex(idx);
-      const t = cue.startSec + 0.01;
-      if (isAndroidApp() && audioSrc) {
-        if (!nativeSessionMatchesSource(audioSrc)) {
-          void startNativePlaybackForSource(audioSrc, {
-            position: t,
-            rate: speed,
-            playing: true,
-            autoAdvance: true,
-            loop: loopSentence ? { start: cue.startSec, end: cue.endSec } : undefined,
-          }).then(() => {
-            seekArmedRef.current = true;
-            setSeekArmed(true);
-          });
-        } else {
-          void nativePlaybackCommand("seek", t).then(() => {
-            if (!playbackController.state.playing) return nativePlaybackCommand("play");
-          });
-        }
-        return;
-      }
-      const el = audioRef.current;
-      if (!el) return;
-      el.currentTime = t;
+      el.currentTime = cue.startSec + 0.01;
       void el.play().catch(() => {});
     },
-    [audioSrc, cues, loopSentence, speed],
+    [cues],
   );
 
   const stepCue = useCallback(
@@ -337,28 +311,8 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   );
 
   const togglePlay = useCallback(() => {
-    if (!audioSrc) return;
-    if (isAndroidApp()) {
-      const s = playbackController.state;
-      if (nativeSessionMatchesSource(audioSrc)) {
-        void nativePlaybackCommand(nativePlaybackAudible(s) ? "pause" : "play");
-      } else {
-        const saved = loadPlaybackPosition(`course:${selected.id}`);
-        void startNativePlaybackForSource(audioSrc, {
-          position: saved > 1 ? saved : 0,
-          rate: speed,
-          playing: true,
-          autoAdvance: true,
-          loop: backgroundLockedCue ? { start: backgroundLockedCue.startSec, end: backgroundLockedCue.endSec } : undefined,
-        }).then(() => {
-          seekArmedRef.current = true;
-          setSeekArmed(true);
-        });
-      }
-      return;
-    }
     const el = audioRef.current;
-    if (!el) return;
+    if (!el || !audioSrc) return;
     if (el.paused) {
       el.playbackRate = speed;
       seekArmedRef.current = true;
@@ -367,7 +321,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
     } else {
       el.pause();
     }
-  }, [audioSrc, backgroundLockedCue, selected.id, speed]);
+  }, [audioSrc, speed]);
 
   const closeAudio = useCallback(() => {
     void stopPlayback();
@@ -422,10 +376,6 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   }, [audioSrc, togglePlay]);
 
   useEffect(() => {
-    if (isAndroidApp() && nativeSessionMatchesSource(audioSrc)) {
-      void nativePlaybackSync({ rate: speed });
-      return;
-    }
     if (audioRef.current) audioRef.current.playbackRate = speed;
   }, [speed, audioSrc]);
 
@@ -435,7 +385,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
       if (!seekArmedRef.current) return;
       if (loopSentence && lockedCueId) {
         const locked = cues.find((item) => item.id === lockedCueId);
-        if (locked && t >= locked.endSec - 0.05 && audioRef.current && !audioRef.current.paused && !isAndroidApp()) {
+        if (locked && t >= locked.endSec - 0.05 && audioRef.current && !audioRef.current.paused) {
           audioRef.current.currentTime = locked.startSec + 0.01;
           return;
         }
@@ -448,20 +398,6 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
     },
     [cues, lockedCueId, loopSentence, selected.id],
   );
-
-  useBackgroundMedia({
-    autoAdvance: true,
-    source: audioSrc,
-    media: () => audioRef.current,
-    loop: backgroundLockedCue ? { start: backgroundLockedCue.startSec, end: backgroundLockedCue.endSec } : undefined,
-    onState: state => {
-      setSpeed(state.rate);
-      seekArmedRef.current = true;
-      setSeekArmed(true);
-      setIsPlaying(nativePlaybackAudible(state));
-      handleTimeUpdate(state.position);
-    },
-  });
 
   const dualStride = dualSpreadActive ? spreadGeometry(spreadLayout.width).stride : 0;
 
@@ -679,7 +615,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
           before={audioSrc && (
             <audio
               ref={audioRef}
-              src={isAndroidApp() ? undefined : audioSrc}
+              src={audioSrc}
               preload={seekArmed || isPlaying ? "auto" : "metadata"}
               onLoadedMetadata={(e) => {
                 e.currentTarget.playbackRate = speed;

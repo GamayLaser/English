@@ -11,11 +11,8 @@ import android.os.*;
 import androidx.media3.common.*;
 import androidx.media3.exoplayer.DefaultLoadControl;
 import androidx.media3.exoplayer.ExoPlayer;
-import androidx.media3.datasource.DefaultDataSource;
-import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
 import androidx.media3.extractor.DefaultExtractorsFactory;
-import androidx.media3.extractor.mp3.Mp3Extractor;
 import org.json.*;
 import java.io.File;
 import java.lang.ref.WeakReference;
@@ -36,12 +33,8 @@ public class BackgroundPlaybackService extends Service {
     private long sequence;
     private String pendingHandoff;
     private PowerManager.WakeLock wakeLock;
-    private int ensureGeneration;
-    private boolean webSilenced;
+    private int ensureGeneration, ensureAttempts;
     private boolean loopRestarting;
-    private long suppressLoopUntil;
-    private boolean videoWanted;
-    private java.lang.ref.WeakReference<androidx.media3.ui.PlayerView> videoView = new java.lang.ref.WeakReference<>(null);
     private final java.util.ArrayList<JSONObject> activityIntervals = new java.util.ArrayList<>();
     private JSONObject interval;
     private void checkpointActivity(boolean close) {
@@ -59,6 +52,24 @@ public class BackgroundPlaybackService extends Service {
         }
     }
     void prepareHandoff(String id) { pendingHandoff = id; }
+    /** Position read from the page element at the moment it is paused. Ignored after native playback starts. */
+    void applyHandoffSample(String id, double position, double rate) {
+        if (!active() || !id.equals(state.optString("sessionId")) || nativeOwner()) return;
+        if (PlaybackValidation.number(position, 0, 604800)) put(state, "position", position);
+        if (PlaybackValidation.number(rate, .25, 4)) put(state, "rate", rate);
+    }
+    private void applyLoop() {
+        JSONObject loop = state.optJSONObject("loop");
+        if (loop == null || player == null || !player.isPlaying()) { loopRestarting = false; return; }
+        long start = (long) (loop.optDouble("start") * 1000);
+        long end = (long) (loop.optDouble("end") * 1000);
+        long pos = player.getCurrentPosition();
+        if (loopRestarting) {
+            if (pos + 150 < end && pos + 80 >= start) loopRestarting = false;
+            return;
+        }
+        if (pos >= end - 40) { loopRestarting = true; player.seekTo(start); }
+    }
     void cancelHandoff() { pendingHandoff = null; }
     private Bitmap artwork;
     private String artworkKey = "";
@@ -139,83 +150,21 @@ public class BackgroundPlaybackService extends Service {
         put(s, "owner", "web"); return s;
     }
     JSONObject mirror(JSONObject input) throws Exception {
-        String sid = input.optString("sessionId");
-        if (active() && state.optString("sessionId").equals(sid) && nativeOwner()) return patchNative(input);
-        if (active() && state.optString("sessionId").equals(sid) && state.optString("sessionId").equals(pendingHandoff)) return snapshot();
+        if (active() && state.optString("sessionId").equals(input.optString("sessionId")) && (nativeOwner() || state.optString("sessionId").equals(pendingHandoff))) return snapshot();
         JSONObject next = validate(input); next.remove("endedSessionId"); releasePlayer(); state = next; publish(); return snapshot();
-    }
-    private JSONObject patchNative(JSONObject input) throws Exception {
-        if (!input.optString("sessionId").equals(state.optString("sessionId"))) throw new IllegalArgumentException("sessionId");
-        if (input.has("loop")) {
-            JSONObject loop = input.optJSONObject("loop");
-            if (loop == null) state.remove("loop");
-            else {
-                if (!PlaybackValidation.number(loop.getDouble("start"), 0, 604800)
-                    || !PlaybackValidation.number(loop.getDouble("end"), loop.getDouble("start") + .05, 604800)) throw new IllegalArgumentException("loop bounds");
-                put(state, "loop", loop);
-            }
-        }
-        if (input.has("autoAdvance")) put(state, "autoAdvance", input.optBoolean("autoAdvance"));
-        if (input.has("videoPresentation")) videoWanted = input.optBoolean("videoPresentation");
-        boolean rateChanged = false;
-        if (input.has("rate")) {
-            double rate = input.getDouble("rate");
-            if (!PlaybackValidation.number(rate, .25, 4)) throw new IllegalArgumentException("rate");
-            if (Math.abs(rate - state.optDouble("rate", 1)) > 0.01) { put(state, "rate", rate); rateChanged = true; }
-        }
-        boolean intentChanged = false;
-        if (input.has("playing") && input.optBoolean("playing") != state.optBoolean("playing")) {
-            put(state, "playing", input.optBoolean("playing")); intentChanged = true;
-        }
-        if (player != null) {
-            if (rateChanged) player.setPlaybackSpeed((float) state.optDouble("rate", 1));
-            if (intentChanged) {
-                if (state.optBoolean("playing")) { state.remove("error"); player.play(); }
-                else player.pause();
-            }
-            // Echoed progress from the page must not seek; that aborts the HTTP read (ExoPlayer 2000) and stutters.
-        }
-        snapshotPlayer(); publish(); return snapshot();
-    }
-    void setVideoWanted(boolean wanted) { videoWanted = wanted; if (!wanted) clearVideoSurface(); }
-    boolean videoWanted() { return videoWanted; }
-    void attachVideoSurface(androidx.media3.ui.PlayerView view) {
-        if (player == null || view == null) return;
-        androidx.media3.ui.PlayerView previous = videoView.get();
-        if (previous != null && previous != view) previous.setPlayer(null);
-        videoView = new java.lang.ref.WeakReference<>(view);
-        if (view.getPlayer() == player) return;
-        view.setPlayer(player);
-    }
-    void clearVideoSurface() {
-        androidx.media3.ui.PlayerView view = videoView.get();
-        if (view != null) view.setPlayer(null);
-        videoView = new java.lang.ref.WeakReference<>(null);
-        if (player != null) player.clearVideoSurface();
     }
     JSONObject enter(String id) {
         if (!active() || !state.optString("sessionId").equals(id) || nativeOwner()) return snapshot();
         pendingHandoff = null;
-        webSilenced = false;
         try {
             startService(new Intent(this, BackgroundPlaybackService.class));
             put(state, "owner", "native");
-            DefaultHttpDataSource.Factory http = new DefaultHttpDataSource.Factory()
-                .setUserAgent("Cadence/Android")
-                .setAllowCrossProtocolRedirects(true)
-                .setConnectTimeoutMs(20000)
-                .setReadTimeoutMs(20000);
-            DefaultDataSource.Factory sources = new DefaultDataSource.Factory(this, http);
-            boolean video = currentIsVideo();
-            // Keep already-heard audio so a backward sentence tap or a loop does not reopen the file.
-            DefaultLoadControl loadControl = new DefaultLoadControl.Builder()
-                .setBackBuffer(video ? 20_000 : 20 * 60 * 1000, true)
-                .build();
-            DefaultExtractorsFactory extractors = new DefaultExtractorsFactory()
-                .setConstantBitrateSeekingEnabled(true)
-                .setMp3ExtractorFlags(Mp3Extractor.FLAG_ENABLE_INDEX_SEEKING);
-            player = new ExoPlayer.Builder(this, new DefaultMediaSourceFactory(sources, extractors))
-                .setLoadControl(loadControl)
+            // CBR seeking lets index-less MP3s resume at the web position instead of restarting or stalling.
+            // A short back buffer keeps a sentence-loop seek inside memory instead of reopening the file.
+            DefaultLoadControl load = new DefaultLoadControl.Builder().setBackBuffer(30_000, true).build();
+            player = new ExoPlayer.Builder(this)
+                .setMediaSourceFactory(new DefaultMediaSourceFactory(this, new DefaultExtractorsFactory().setConstantBitrateSeekingEnabled(true)))
+                .setLoadControl(load)
                 .build();
             final ExoPlayer ownedPlayer = player;
             player.setAudioAttributes(new AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_SPEECH).build(), true);
@@ -223,61 +172,26 @@ public class BackgroundPlaybackService extends Service {
             player.setHandleAudioBecomingNoisy(true); player.setWakeMode(C.WAKE_MODE_NETWORK);
             player.addListener(new Player.Listener() {
                 @Override public void onEvents(Player p, Player.Events events) { if (player == ownedPlayer && !changing && nativeOwner()) { snapshotPlayer(); publish(); } }
-                @Override public void onIsPlayingChanged(boolean playingNow) {
+                @Override public void onIsPlayingChanged(boolean isPlaying) {
                     if (player != ownedPlayer || changing || !nativeOwner()) return;
-                    if (playingNow && !webSilenced) {
-                        webSilenced = true;
-                        BackgroundPlaybackPlugin plugin = bridge.get();
-                        if (plugin != null) plugin.silenceWebMedia();
-                    }
                     snapshotPlayer(); publish();
-                    if (!playingNow && state.optBoolean("playing") && player.getPlayerError() == null
-                        && player.getPlaybackState() != Player.STATE_BUFFERING) scheduleEnsurePlaying();
+                    if (isPlaying) ensureAttempts = 0;
+                    else if (state.optBoolean("playing") && player.getPlayerError() == null) scheduleEnsurePlaying();
                 }
                 @Override public void onPlaybackStateChanged(int status) {
                     if (player != ownedPlayer || changing || !nativeOwner()) return;
                     if (status == Player.STATE_READY && state.optBoolean("playing")) scheduleEnsurePlaying();
                     if (status != Player.STATE_ENDED) return;
-                    if (state.optJSONObject("loop") != null) { loopRestarting = true; player.seekTo((long)(state.optJSONObject("loop").optDouble("start") * 1000)); player.play(); }
+                    if (state.optJSONObject("loop") != null) { player.seekTo((long)(state.optJSONObject("loop").optDouble("start") * 1000)); player.play(); }
                     else if (state.optBoolean("autoAdvance", false) && state.optInt("index") + 1 < state.optJSONArray("items").length()) { put(state, "playing", true); move(1); }
                     else { put(state, "playing", false); publish(); }
                 }
                 @Override public void onPlayerError(PlaybackException error) { if (player != ownedPlayer) return; put(state, "error", "无法播放此媒体（" + error.errorCode + "）"); put(state, "playing", false); publish(); }
-                @Override public void onVideoSizeChanged(androidx.media3.common.VideoSize videoSize) {
-                    if (player != ownedPlayer || videoSize.width <= 0) return;
-                    put(state, "videoWidth", videoSize.width); put(state, "videoHeight", videoSize.height); publish();
-                }
             });
             loadCurrent(); snapshotPlayer(); updateCard(true); scheduleEnsurePlaying();
-            BackgroundPlaybackPlugin plugin = bridge.get();
-            if (plugin != null && videoWanted) plugin.attachVideoIfPresenting();
         } catch (Exception error) { releasePlayer(); put(state, "owner", "web"); state.remove("buffering"); put(state, "error", "无法启动后台播放"); put(state, "playing", false); }
+        ensureAttempts = 0; loopRestarting = false;
         publish(); return snapshot();
-    }
-    private boolean currentIsVideo() {
-        String uri = item() == null ? "" : item().optString("uri").toLowerCase(java.util.Locale.ROOT);
-        int query = uri.indexOf('?');
-        if (query >= 0) uri = uri.substring(0, query);
-        return uri.endsWith(".mp4") || uri.endsWith(".m4v") || uri.endsWith(".webm") || uri.endsWith(".mov");
-    }
-    /** Seek back to the loop start once, then wait until playback is inside the sentence again. */
-    private void applyLoop() {
-        JSONObject loop = state.optJSONObject("loop");
-        if (player == null || loop == null || !state.optBoolean("playing") || SystemClock.uptimeMillis() < suppressLoopUntil) {
-            loopRestarting = false;
-            return;
-        }
-        long start = (long) (loop.optDouble("start") * 1000);
-        long end = (long) (loop.optDouble("end") * 1000);
-        long pos = player.getCurrentPosition();
-        if (loopRestarting) {
-            if (pos + 120 < end && pos + 80 >= start) loopRestarting = false;
-            return;
-        }
-        if (pos >= end - 30) {
-            loopRestarting = true;
-            player.seekTo(start);
-        }
     }
     private void loadCurrent() {
         changing = true; boolean play = state.optBoolean("playing");
@@ -320,9 +234,7 @@ public class BackgroundPlaybackService extends Service {
             case "seek":
                 if (!PlaybackValidation.number(position, 0, 604800)) throw new IllegalArgumentException("position");
                 double duration = state.optDouble("duration");
-                // A text tap may leave the current sentence before the page sends the new loop.
-                suppressLoopUntil = SystemClock.uptimeMillis() + 700;
-                loopRestarting = false;
+                JSONObject loop = state.optJSONObject("loop"); if (loop != null) position = Math.max(loop.optDouble("start"), Math.min(loop.optDouble("end"), position));
                 player.seekTo((long)(Math.min(position, duration > 0 ? duration : position) * 1000)); break;
             default: throw new IllegalArgumentException("action");
         }
@@ -347,13 +259,18 @@ public class BackgroundPlaybackService extends Service {
         releasePlayer(); state = idle(); put(state, "endedSessionId", endedSessionId); publish(); stopSelf(); return snapshot();
     }
     private void scheduleEnsurePlaying() {
-        if (!nativeOwner() || player == null || !state.optBoolean("playing") || player.isPlaying()) return;
+        if (!nativeOwner() || player == null || player.isPlaying() || !state.optBoolean("playing") || ensureAttempts >= 4) return;
+        if (player.getPlayerError() != null) return;
+        // Buffering with play already requested is the normal hitch. Calling play() again restarts it.
+        boolean focusLost = player.getPlaybackSuppressionReason() == Player.PLAYBACK_SUPPRESSION_REASON_TRANSIENT_AUDIO_FOCUS_LOSS;
+        if (player.getPlayWhenReady() && !focusLost) return;
         final int gen = ++ensureGeneration;
+        ensureAttempts++;
         handler.postDelayed(() -> {
             if (gen != ensureGeneration || !nativeOwner() || player == null || player.isPlaying()) return;
-            if (!state.optBoolean("playing") || player.getPlayerError() != null || player.getPlaybackState() == Player.STATE_IDLE) return;
+            if (!state.optBoolean("playing") || player.getPlayerError() != null) return;
             player.play();
-        }, 750);
+        }, 500);
     }
     private void syncWakeLock() {
         boolean need = nativeOwner() && state.optBoolean("playing");
@@ -367,8 +284,8 @@ public class BackgroundPlaybackService extends Service {
     }
     private void releasePlayer() {
         checkpointActivity(true); ensureGeneration++; changing = true;
-        if (player != null) { clearVideoSurface(); player.release(); player = null; }
-        changing = false; pendingHandoff = null; videoWanted = false; syncWakeLock();
+        if (player != null) { player.release(); player = null; }
+        changing = false; pendingHandoff = null; loopRestarting = false; ensureAttempts = 0; syncWakeLock();
     }
     private void publish() {
         put(state, "sequence", ++sequence); syncWakeLock(); updateCard(false);

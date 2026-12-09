@@ -1,9 +1,7 @@
 import { PlaybackRouteRequest } from "../features/native/playbackRouteRequest";
 import { useSearchParams } from "react-router";
-import { startNativePlaybackForSource, useBackgroundMedia, nativeSessionMatchesSource } from "../features/native/backgroundPlaybackMedia";
-import { playbackController, stopPlayback } from "../features/native/backgroundPlayback";
-import { nativePlaybackAudible, nativePlaybackCommand, nativePlaybackSync } from "../features/native/nativePlaybackControl";
-import { isAndroidApp } from "../features/native/nativeApp";
+import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
+import { stopPlayback } from "../features/native/backgroundPlayback";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
 import type { VocabEntry } from "@shared/schemas";
@@ -249,21 +247,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const videoStageRef = useRef<HTMLDivElement | null>(null);
   const playerBoundsRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  useStudyActivity({
-    module: "shows",
-    contentId: activeShowIdRef.current || videoSrc,
-    title: activeTitle,
-    enabled: Boolean(videoSrc),
-    background: viewMode === "audio" || isAndroidApp(),
-    media: isAndroidApp() ? undefined : () => videoRef.current,
-    playbackSample: isAndroidApp()
-      ? () => {
-          const s = playbackController.state;
-          if (!nativeSessionMatchesSource(videoSrc)) return null;
-          return { time: s.position, rate: s.rate, playing: nativePlaybackAudible(s) };
-        }
-      : undefined,
-  });
+  useStudyActivity({ module: "shows", contentId: activeShowIdRef.current || videoSrc, title: activeTitle, enabled: Boolean(videoSrc), background: viewMode === "audio", media: () => videoRef.current });
   const transcriptScrollRef = useRef<HTMLDivElement | null>(null);
   const activeLineRef = useRef<HTMLDivElement | null>(null);
   const toolsDrawerRef = useRef<HTMLDivElement | null>(null);
@@ -403,11 +387,9 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }, [cues, vocabMatcher, vocabMastered]);
 
   useEffect(() => {
-    if (isAndroidApp() && nativeSessionMatchesSource(videoSrc)) {
-      void nativePlaybackSync({ rate: speed });
-      return;
+    if (videoRef.current) {
+      videoRef.current.playbackRate = speed;
     }
-    if (videoRef.current) videoRef.current.playbackRate = speed;
   }, [speed, videoSrc]);
 
   const scrollActiveCueToCenter = useCallback((behavior: ScrollBehavior = "smooth") => {
@@ -455,7 +437,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }, [activeCueIndex, mediaPlaying, scrollActiveCueToCenter]);
 
   useEffect(() => {
-    if (!mediaPlaying || (isAndroidApp() && nativeSessionMatchesSource(videoSrc))) return;
+    if (!mediaPlaying) return;
     let rafId = 0;
     const tick = () => {
       const el = videoRef.current;
@@ -476,7 +458,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     };
     rafId = window.requestAnimationFrame(tick);
     return () => window.cancelAnimationFrame(rafId);
-  }, [mediaPlaying, cues, loopSentence, lockedCue, videoSrc]);
+  }, [mediaPlaying, cues, loopSentence, lockedCue]);
 
   function handleTimeUpdate() {
     const el = videoRef.current;
@@ -491,44 +473,17 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       activeCueIndexRef.current = idx;
       setActiveCueIndex(idx);
     }
-    if (loopSentence && lockedCue && t >= lockedCue.endSec && !isAndroidApp()) {
+    if (loopSentence && lockedCue && t >= lockedCue.endSec) {
       el.currentTime = lockedCue.startSec;
       void el.play().catch(() => {});
     }
   }
 
-  function syncNativePlaybackUi(t: number, state?: { duration?: number; videoWidth?: number; videoHeight?: number }) {
-    setMediaTime(t);
-    if (state?.duration && state.duration > 0) setMediaDuration(state.duration);
-    if (state?.videoWidth && state.videoHeight) {
-      const h = cropBottom > 0 ? state.videoHeight * (1 - cropBottom) : state.videoHeight;
-      setVideoAspect(`${state.videoWidth} / ${h}`);
-    }
-    if (activeShowIdRef.current) rememberPlaybackPosition(`show:${activeShowIdRef.current}`, t);
-    const idx = findCueIndexAtTime(cues, t);
-    if (idx !== activeCueIndexRef.current) {
-      activeCueIndexRef.current = idx;
-      setActiveCueIndex(idx);
-    }
-  }
-
-  useBackgroundMedia({
-    source: videoSrc,
-    media: () => videoRef.current,
-    loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
-    presentVideo: viewMode === "video",
-    videoAnchor: () => videoStageRef.current,
-    onState: state => {
-      setSpeed(state.rate);
-      setAudioArmed(true);
-      setMediaPlaying(nativePlaybackAudible(state));
-      syncNativePlaybackUi(state.position, state);
-    },
-  });
-
   const jumpToCue = useCallback(
     (cue: SubtitleCue) => {
       if (viewMode === "audio" && !audioArmed) return;
+      const el = videoRef.current;
+      if (!el) return;
       autoScrollPausedRef.current = false;
       if (autoScrollResumeTimerRef.current !== null) {
         window.clearTimeout(autoScrollResumeTimerRef.current);
@@ -543,25 +498,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         setActiveCueIndex(resolvedIdx);
       }
       const targetSec = cue.startSec + 0.01;
-      if (isAndroidApp() && videoSrc) {
-        if (!nativeSessionMatchesSource(videoSrc)) {
-          void startNativePlaybackForSource(videoSrc, {
-            position: targetSec,
-            rate: speed,
-            playing: true,
-            videoPresentation: viewMode === "video",
-            loop: loopSentence ? { start: cue.startSec, end: cue.endSec } : undefined,
-          }).then(() => setAudioArmed(true));
-        } else {
-          void nativePlaybackCommand("seek", targetSec).then(() => {
-            if (!playbackController.state.playing) return nativePlaybackCommand("play");
-          });
-        }
-        syncNativePlaybackUi(targetSec);
-        return;
-      }
-      const el = videoRef.current;
-      if (!el) return;
       if (el.readyState >= 1) {
         pendingSeekSecRef.current = null;
         el.currentTime = targetSec;
@@ -570,7 +506,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       }
       void el.play().catch(() => {});
     },
-    [cues, loopSentence, speed, videoSrc, viewMode, audioArmed],
+    [cues, viewMode, audioArmed],
   );
 
   function closeAudio() {
@@ -623,25 +559,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }
 
   function togglePlayPause() {
-    if (isAndroidApp() && videoSrc) {
-      const s = playbackController.state;
-      if (nativeSessionMatchesSource(videoSrc)) {
-        void nativePlaybackCommand(nativePlaybackAudible(s) ? "pause" : "play");
-      } else {
-        const saved = loadPlaybackPosition(`show:${activeShowIdRef.current}`);
-        void startNativePlaybackForSource(videoSrc, {
-          position: saved > 1 ? saved : 0,
-          rate: speed,
-          playing: true,
-          videoPresentation: viewMode === "video",
-          loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
-        }).then(() => {
-          setAudioArmed(true);
-        });
-      }
-      bumpControls();
-      return;
-    }
     const el = videoRef.current;
     if (!el) return;
     if (el.paused || el.ended) void el.play().catch(() => {});
@@ -712,6 +629,9 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     const item = routeRequestRef.current.take(routeQuery, shows);
     if (item) void selectShow(item);
   }, [routeQuery, shows]);
+  useBackgroundMedia({ source: videoSrc, media: () => videoRef.current,
+    loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
+    onRestore: state => { setSpeed(state.rate); setAudioArmed(true); setMediaPlaying(state.playing); } });
 
   function backToLibrary() {
     void stopPlayback();
@@ -943,7 +863,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 ref={videoRef}
                 preload={mediaPlaying ? "auto" : "metadata"}
                 playsInline
-                src={isAndroidApp() ? undefined : videoSrc}
+                src={videoSrc}
                 onPlay={() => { setMediaPlaying(true); setAudioArmed(true); }}
                 onPause={() => {
                   setMediaPlaying(false);
