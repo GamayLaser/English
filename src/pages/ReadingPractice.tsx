@@ -1,6 +1,8 @@
 import { useSearchParams } from "react-router";
-import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
-import { stopPlayback } from "../features/native/backgroundPlayback";
+import { startNativePlaybackForSource, useBackgroundMedia, nativeSessionMatchesSource } from "../features/native/backgroundPlaybackMedia";
+import { playbackController, stopPlayback } from "../features/native/backgroundPlayback";
+import { nativePlaybackAudible, nativePlaybackCommand } from "../features/native/nativePlaybackControl";
+import { isAndroidApp } from "../features/native/nativeApp";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { CloseIcon } from "../components/ui/navigationIcons";
@@ -237,8 +239,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     readCachedLastChapter(loadLastNovelChapterId() || DEFAULT_NOVEL_CHAPTER_ID) ? "ready" : "loading",
   );
   const [chapterRetry, setChapterRetry] = useState(0);
-  useStudyActivity({ module: "novel", contentId: chapter?.id ?? "", title: chapter?.title ?? "", enabled: chapterState === "ready" });
-
   const [fontIdx, setFontIdx] = useState(loadNovelFontIdx);
   const [dualPage, setDualPage] = useState(loadDualPagePreference);
   const [spreadPage, setSpreadPage] = useState(0);
@@ -279,6 +279,22 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const [audioRate, setAudioRate] = useState(loadNovelRate);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  useStudyActivity({
+    module: "novel",
+    contentId: chapter?.id ?? "",
+    title: chapter?.title ?? "",
+    enabled: chapterState === "ready",
+    background: true,
+    media: isAndroidApp() ? undefined : () => audioRef.current,
+    playbackSample: isAndroidApp()
+      ? () => {
+          const s = playbackController.state;
+          const url = chapter?.audioUrl ?? "";
+          if (!url || !nativeSessionMatchesSource(url)) return null;
+          return { time: s.position, rate: s.rate, playing: nativePlaybackAudible(s) };
+        }
+      : undefined,
+  });
   const cueAnimationFrameRef = useRef<number | null>(null);
   const audioUrlRef = useRef<string | null>(null);
   const chapterRef = useRef<NovelChapterContent | null>(null);
@@ -555,9 +571,28 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     return player;
   }, [stopAudio, stopCueAnimationFrame, syncCueFromPlayer]);
 
-  useBackgroundMedia({ autoAdvance: true, source: chapter?.audioUrl ?? "", media: () => audioRef.current ?? (chapterRef.current ? prepareChapterAudio(chapterRef.current) : null), onRestore: (state) => {
-    hasChapterAudioRef.current = true; setHasChapterAudio(true); seekArmedRef.current = true; setSeekArmed(true); setAudioRate(state.rate); setPlayingAudio(state.playing);
-  } });
+  useBackgroundMedia({
+    autoAdvance: true,
+    source: chapter?.audioUrl ?? "",
+    media: () => audioRef.current ?? (chapterRef.current ? prepareChapterAudio(chapterRef.current) : null),
+    onState: (state) => {
+      hasChapterAudioRef.current = true;
+      setHasChapterAudio(true);
+      seekArmedRef.current = true;
+      setSeekArmed(true);
+      setAudioRate(state.rate);
+      setPlayingAudio(nativePlaybackAudible(state));
+      const currentChapter = chapterRef.current;
+      const cueList = currentChapter?.cues;
+      if (cueList?.length) {
+        if (nativePlaybackAudible(state) && currentChapter?.id) {
+          rememberPlaybackPosition(`novel:${currentChapter.id}`, state.position);
+        }
+        const found = findCueIndexAtTime(cueList, state.position, { inclusiveEnd: false });
+        if (found >= 0) setActiveCueIndex((prev) => (prev === found ? prev : found));
+      }
+    },
+  });
 
   /** Start (or jump within) the local chapter audio at a given cue index. */
   const playCue = useCallback((index: number, autoplay = true) => {
@@ -1224,8 +1259,37 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   function playChapter() {
     if (!chapter) return;
+    if (!chapter.cues?.length) {
+      setAudioMessage("本章暂无本地音频。");
+      return;
+    }
+    const audioUrl = chapter.audioUrl ?? "";
+    if (isAndroidApp() && audioUrl) {
+      const s = playbackController.state;
+      if (nativeSessionMatchesSource(audioUrl) && hasChapterAudioRef.current) {
+        void nativePlaybackCommand(nativePlaybackAudible(s) ? "pause" : "play");
+        return;
+      }
+      const resumeAt = loadPlaybackPosition(`novel:${chapter.id}`);
+      const startAt = resumeAt > 1 ? resumeAt : chapter.cues[0].startSec;
+      void startNativePlaybackForSource(audioUrl, {
+        position: startAt,
+        rate: audioRate,
+        playing: true,
+        autoAdvance: true,
+      }).then(() => {
+        hasChapterAudioRef.current = true;
+        setHasChapterAudio(true);
+        seekArmedRef.current = true;
+        setSeekArmed(true);
+        setPlayingAudio(true);
+        const foundCue = findCueIndexAtTime(chapter.cues!, startAt, { inclusiveEnd: false });
+        setActiveCueIndex(foundCue >= 0 ? foundCue : 0);
+      }).catch(() => setAudioMessage("音频启动失败，请重试。"));
+      return;
+    }
     const current = audioRef.current ?? prepareChapterAudio(chapter);
-    if (!current || !chapter.cues?.length) {
+    if (!current) {
       setAudioMessage("本章暂无本地音频。");
       return;
     }

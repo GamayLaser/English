@@ -1,7 +1,9 @@
 package com.gamay.english;
 
 import android.content.*;
+import android.graphics.Rect;
 import android.os.*;
+import android.util.DisplayMetrics;
 import com.getcapacitor.*;
 import com.getcapacitor.annotation.CapacitorPlugin;
 import org.json.JSONObject;
@@ -17,6 +19,7 @@ public class BackgroundPlaybackPlugin extends Plugin {
     private BackgroundPlaybackService service;
     private boolean bound, paused;
     private String activeHandoff;
+    private NativeVideoPresenter videoPresenter;
     private boolean muteWeb(boolean mute) {
         if (!WebViewFeature.isFeatureSupported(WebViewFeature.MUTE_AUDIO)) return false;
         WebViewCompat.setAudioMuted(getBridge().getWebView(), mute); return true;
@@ -31,7 +34,14 @@ public class BackgroundPlaybackPlugin extends Plugin {
     };
     @Override public void load() {
         BackgroundPlaybackService.bridge = new WeakReference<>(this);
+        videoPresenter = new NativeVideoPresenter(getActivity());
         captureOpen(getActivity().getIntent());
+    }
+    void attachVideoIfPresenting() {
+        main.post(() -> ready(() -> {
+            if (service == null || !service.videoWanted() || videoPresenter == null) return;
+            service.attachVideoSurface(videoPresenter.view());
+        }));
     }
     private void ready(Runnable run) {
         if (service != null) { run.run(); return; }
@@ -52,10 +62,14 @@ public class BackgroundPlaybackPlugin extends Plugin {
     @PluginMethod public void setState(PluginCall call) {
         invoke(call, () -> { JSONObject state = service.mirror(call.getData()); if ("web".equals(state.optString("owner"))) muteWeb(false); return state; });
     }
-    /**
-     * Native playback must not start until WebView media is actually paused; starting early leaves
-     * ExoPlayer silent while play intent stays true (progress moves, no sound).
-     */
+    /** 由原生在确认出声后再静音并暂停 WebView，避免抢焦点时原生一直无声。 */
+    public void silenceWebMedia() {
+        main.post(() -> {
+            muteWeb(true);
+            if (getBridge().getWebView() != null) getBridge().getWebView().evaluateJavascript(PAUSE_MEDIA, null);
+        });
+    }
+  /** 开始原生播放；网页在原生 {@code onIsPlayingChanged(true)} 后再静音暂停。 */
     private void handOff(String id, java.util.function.Consumer<JSONObject> done) {
         main.post(() -> ready(() -> {
             JSONObject snap = service.snapshot();
@@ -64,31 +78,10 @@ public class BackgroundPlaybackPlugin extends Plugin {
             if (id.equals(activeHandoff)) { main.postDelayed(() -> handOff(id, done), 80); return; }
             activeHandoff = id;
             service.prepareHandoff(id);
-            muteWeb(true);
-            final boolean[] started = {false};
-            final Runnable finish = () -> {
-                if (started[0]) return;
-                started[0] = true;
-                activeHandoff = null;
-                JSONObject state = service.enter(id);
-                if (!"native".equals(state.optString("owner"))) muteWeb(false);
-                done.accept(state);
-            };
-            final int[] attempts = {0};
-            final Runnable verifyPaused = new Runnable() {
-                @Override public void run() {
-                    if (started[0]) return;
-                    getBridge().getWebView().evaluateJavascript(
-                        "(function(){var m=[].slice.call(document.querySelectorAll('audio,video'));for(var i=0;i<m.length;i++){try{if(!m[i].paused)m[i].pause();}catch(e){}}return m.length===0||m.every(function(x){return x.paused});})()",
-                        result -> {
-                            if ("true".equals(result)) finish.run();
-                            else if (++attempts[0] >= 40) finish.run();
-                            else main.postDelayed(this, 50);
-                        });
-                }
-            };
-            verifyPaused.run();
-            main.postDelayed(() -> { if (!started[0]) finish.run(); }, 2500);
+            JSONObject state = service.enter(id);
+            activeHandoff = null;
+            if (!"native".equals(state.optString("owner"))) muteWeb(false);
+            done.accept(state);
         }));
     }
     @PluginMethod public void enterBackground(PluginCall call) {
@@ -121,6 +114,30 @@ public class BackgroundPlaybackPlugin extends Plugin {
             return state;
         });
     }
+    @PluginMethod public void setVideoPresentation(PluginCall call) {
+        main.post(() -> ready(() -> {
+            try {
+                boolean enabled = call.getBoolean("enabled", false);
+                service.setVideoWanted(enabled);
+                if (!enabled) {
+                    if (videoPresenter != null) videoPresenter.dismiss();
+                    resolve(call, service.snapshot());
+                    return;
+                }
+                DisplayMetrics dm = getContext().getResources().getDisplayMetrics();
+                float d = dm.density;
+                int left = Math.round(call.getFloat("x", 0f) * d);
+                int top = Math.round(call.getFloat("y", 0f) * d);
+                int width = Math.round(call.getFloat("width", 0f) * d);
+                int height = Math.round(call.getFloat("height", 0f) * d);
+                if (videoPresenter != null && width > 0 && height > 0) {
+                    videoPresenter.present(new Rect(left, top, left + width, top + height));
+                    service.attachVideoSurface(videoPresenter.view());
+                }
+                resolve(call, service.snapshot());
+            } catch (Exception e) { call.reject(e.getMessage()); }
+        }));
+    }
     @PluginMethod public void command(PluginCall call) {
         invoke(call, () -> {
             String action = call.getString("action", "");
@@ -149,9 +166,10 @@ public class BackgroundPlaybackPlugin extends Plugin {
     @Override protected void handleOnNewIntent(Intent intent) { captureOpen(intent); }
     @Override protected void handleOnPause() {
         paused = true;
+        if (videoPresenter != null) videoPresenter.dismiss();
         if (service == null) return;
         JSONObject state = service.snapshot();
-        if (!"web".equals(state.optString("owner")) || state.optString("sessionId").isEmpty()) return;
+        if (!"web".equals(state.optString("owner")) || state.optString("sessionId").isEmpty()) return; // 前台已预交接时跳过
         // Mirrored logical play intent is preserved: WebView auto-pause must not erase it.
         handOff(state.optString("sessionId"), next -> { if (!paused && "native".equals(next.optString("owner"))) emit("appResumed", next); });
     }

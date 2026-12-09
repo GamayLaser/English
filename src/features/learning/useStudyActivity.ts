@@ -4,7 +4,16 @@ import { captureLearningOwner, isLearningOwnerCurrent, learningSnapshot, recordL
 
 export const useLearningSnapshot = () => useSyncExternalStore(subscribeLearning, learningSnapshot, learningSnapshot);
 
-export function useStudyActivity(options: { module: LearningModule; contentId: string; title: string; enabled?: boolean; background?: boolean; media?: () => HTMLMediaElement | null }) {
+export function useStudyActivity(options: {
+  module: LearningModule;
+  contentId: string;
+  title: string;
+  enabled?: boolean;
+  background?: boolean;
+  media?: () => HTMLMediaElement | null;
+  /** 原生播放时提供时间与倍速，避免用已静音的网页 media 采样。 */
+  playbackSample?: () => { time: number; rate: number; playing: boolean } | null;
+}) {
   const latest = useRef(options); latest.current = options;
   const { actorId, ready } = useLearningSnapshot();
   useEffect(() => {
@@ -18,7 +27,18 @@ export function useStudyActivity(options: { module: LearningModule; contentId: s
       const current = latest.current;
       let active = current.enabled !== false && (current.background || document.visibilityState === "visible");
       const now = Date.now();
-      if (current.media) {
+      const sample = current.playbackSample?.() ?? null;
+      if (sample) {
+        if (!sample.playing) { active = false; previous = null; }
+        else {
+          if (previous) {
+            const wall = (now-previous.wall)/1000;
+            const moved = sample.time-previous.time;
+            active = active && wall>0 && moved>0 && moved <= wall * Math.max(1,sample.rate) + .75;
+          } else active = false;
+          previous = {time:sample.time,wall:now};
+        }
+      } else if (current.media) {
         const media = current.media();
         if (!media || media.paused || media.ended || media.seeking || media.readyState < 3) { active = false; previous = null; }
         else {

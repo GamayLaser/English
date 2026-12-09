@@ -14,6 +14,7 @@ interface NativeBridge extends PlaybackBridge {
  addListener(event:'appResumed',callback:(state:PlaybackState)=>void):Promise<PluginListenerHandle>;
  consumeOpenRequest():Promise<{route?:string}>;
  command(options:{action:string;position?:number}):Promise<unknown>;
+ setVideoPresentation(options:{enabled:boolean;x:number;y:number;width:number;height:number}):Promise<PlaybackState>;
 }
 export const BackgroundPlayback = registerPlugin<NativeBridge>('BackgroundPlayback');
 const LEARNING_OWNER_KEY='cadence:native-playback-owner-v1';
