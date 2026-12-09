@@ -1,6 +1,6 @@
 import type { NativeActivityInterval } from './backgroundPlaybackLearning';
 export interface PlaybackTrack { id:string; title:string; subtitle?:string; uri:string; remoteUrl:string; artworkUri?:string; route:string; progressKey:string; duration?:number }
-export interface PlaybackState { sessionId:string; endedSessionId?:string; items:PlaybackTrack[]; index:number; position:number; duration:number; playing:boolean; rate:number; owner:'web'|'native'; loop?:{start:number;end:number}; autoAdvance?:boolean; error?:string; sequence:number; activityIntervals?:NativeActivityInterval[] }
+export interface PlaybackState { sessionId:string; endedSessionId?:string; items:PlaybackTrack[]; index:number; position:number; duration:number; playing:boolean; buffering?:boolean; rate:number; owner:'web'|'native'; loop?:{start:number;end:number}; autoAdvance?:boolean; error?:string; sequence:number; activityIntervals?:NativeActivityInterval[] }
 export type StateInput = Omit<PlaybackState,'owner'|'sequence'>;
 export interface PlaybackBridge { setState(state:StateInput):Promise<PlaybackState>; enterBackground(input:{sessionId:string}):Promise<PlaybackState>; takeForeground(input:{sessionId:string}):Promise<PlaybackState>; getState():Promise<PlaybackState>; stop(input:{sessionId?:string}):Promise<unknown> }
 export interface PlaybackMedia { currentTime:number; duration:number; playbackRate:number; paused:boolean; pause():void; play():Promise<void> }

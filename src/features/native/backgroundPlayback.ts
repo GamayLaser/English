@@ -11,6 +11,7 @@ interface NativeBridge extends PlaybackBridge {
  addListener(event:'playbackState',callback:(state:PlaybackState)=>void):Promise<PluginListenerHandle>;
  addListener(event:'playbackCommand',callback:(event:{sessionId:string;action:string;position?:number})=>void):Promise<PluginListenerHandle>;
  addListener(event:'openPlayback',callback:(event:{route:string})=>void):Promise<PluginListenerHandle>;
+ addListener(event:'appResumed',callback:(state:PlaybackState)=>void):Promise<PluginListenerHandle>;
  consumeOpenRequest():Promise<{route?:string}>;
  command(options:{action:string;position?:number}):Promise<unknown>;
 }
@@ -62,6 +63,7 @@ export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
    window.dispatchEvent(new CustomEvent('background-playback-state',{detail:s}));
   }));
   handles.push(await BackgroundPlayback.addListener('openPlayback',e=>open(e.route)));
+  handles.push(await BackgroundPlayback.addListener('appResumed',()=>{if(document.visibilityState==='visible')reclaim();}));
   handles.push(await BackgroundPlayback.addListener('playbackCommand',e=>{
    const c=playbackController;if(e.sessionId!==c.state.sessionId||c.state.owner!=='web')return;
    const m=c.media;if(e.action==='stop'){void stopPlayback();return;}
@@ -77,10 +79,11 @@ export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
   const request=await BackgroundPlayback.consumeOpenRequest();open(request.route);
   if(disposed)for(const h of handles)void h.remove();
  };
+ function reclaim(){void BackgroundPlayback.getState().then(s=>{playbackController.hydrate(s);playbackController.accept(s);saveProgress(s);const route=s.items[s.index]?.route;if(route&&s.owner==='native'&&location.pathname===route.split('?')[0])open(route);window.dispatchEvent(new CustomEvent('background-playback-state',{detail:s}));}).catch(reportPlaybackError);}
  void listen().catch(reportPlaybackError);
  const visibility=()=>{
   if(document.visibilityState==='hidden'){const m=playbackController.media;if(m)void playbackController.detach(m).catch(reportPlaybackError);}
-  else void BackgroundPlayback.getState().then(s=>{playbackController.hydrate(s);playbackController.accept(s);saveProgress(s);const route=s.items[s.index]?.route;if(route&&s.owner==='native'&&location.pathname===route.split('?')[0])open(route);window.dispatchEvent(new CustomEvent('background-playback-state',{detail:s}));}).catch(reportPlaybackError);
+  else reclaim();
  };
  document.addEventListener('visibilitychange',visibility);
  return ()=>{disposed=true;unsubscribe();document.removeEventListener('visibilitychange',visibility);for(const h of handles)void h.remove();};

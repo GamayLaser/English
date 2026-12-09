@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { useCadenceDismiss } from '../features/navigation/cadenceBackStack';
 import { Link } from 'react-router';
 import { Directory, Filesystem } from '@capacitor/filesystem';
 import { EnglishButton, EnglishPageHeader, EnglishSegmentedTabs } from '../components/english/EnglishUi';
@@ -39,6 +40,8 @@ export default function DownloadsPage({ c }: { c: ThemeColors }) {
   const [notice, setNotice] = useState('');
   const [online, setOnline] = useState(() => navigator.onLine !== false);
   const queue = useSyncExternalStore(offlineDownloadQueue.subscribe, offlineDownloadQueue.getSnapshot);
+
+  useCadenceDismiss(Boolean(confirmation), () => { if (!deleting) setConfirmation(null); });
 
   useEffect(() => {
     if (!confirmation) return;

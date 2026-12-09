@@ -51,14 +51,30 @@ public class BackgroundPlaybackPlugin extends Plugin {
     @PluginMethod public void setState(PluginCall call) {
         invoke(call, () -> { JSONObject state = service.mirror(call.getData()); if ("web".equals(state.optString("owner"))) muteWeb(false); return state; });
     }
+    /**
+     * Web media is muted and paused before ExoPlayer requests audio focus, so the two players never
+     * contend for focus. A muted WebView may skip the pause callback while backgrounded, hence the timeout.
+     */
+    private void handOff(String id, java.util.function.Consumer<JSONObject> done) {
+        service.prepareHandoff(id);
+        boolean guarded = muteWeb(true);
+        boolean[] started = {false};
+        Runnable start = () -> {
+            if (started[0]) return; started[0] = true;
+            if (service == null) return;
+            JSONObject state = service.enter(id);
+            if (!"native".equals(state.optString("owner"))) muteWeb(false);
+            done.accept(state);
+        };
+        getBridge().getWebView().evaluateJavascript(PAUSE_MEDIA, ignored -> start.run());
+        if (guarded) main.postDelayed(start, 600);
+    }
     @PluginMethod public void enterBackground(PluginCall call) {
         main.post(() -> ready(() -> {
             String id = call.getString("sessionId", "");
-            if (!id.equals(service.snapshot().optString("sessionId"))) { resolve(call, service.snapshot()); return; }
-            service.prepareHandoff(id);
-            boolean guarded = muteWeb(true);
-            getBridge().getWebView().evaluateJavascript(PAUSE_MEDIA, ignored -> { if (!guarded) resolve(call, service.enter(id)); });
-            if (guarded) resolve(call, service.enter(id));
+            JSONObject current = service.snapshot();
+            if (!id.equals(current.optString("sessionId")) || "native".equals(current.optString("owner"))) { resolve(call, current); return; }
+            handOff(id, state -> resolve(call, state));
         }));
     }
     @PluginMethod public void takeForeground(PluginCall call) {
@@ -114,17 +130,17 @@ public class BackgroundPlaybackPlugin extends Plugin {
         if (service == null) return;
         JSONObject state = service.snapshot();
         if (!"web".equals(state.optString("owner")) || state.optString("sessionId").isEmpty()) return;
-        String id = state.optString("sessionId");
-        service.prepareHandoff(id);
-        // Pause actual WebView elements before native playback can acquire ownership.
-        // Preserve mirrored logical play intent: WebView auto-pause must not erase it.
-        boolean guarded = muteWeb(true);
-        getBridge().getWebView().evaluateJavascript(PAUSE_MEDIA, ignored -> {
-            if (service != null) { if (paused) service.enter(id); else service.cancelHandoff(); }
-        });
-        if (guarded) service.enter(id);
+        // Mirrored logical play intent is preserved: WebView auto-pause must not erase it.
+        handOff(state.optString("sessionId"), next -> { if (!paused && "native".equals(next.optString("owner"))) emit("appResumed", next); });
     }
-    @Override protected void handleOnResume() { paused = false; }
+    @Override protected void handleOnResume() {
+        paused = false;
+        if (service == null) return;
+        JSONObject state = service.snapshot();
+        if (!"native".equals(state.optString("owner"))) { muteWeb(false); return; }
+        // A pause/resume without a visibility change (dialogs, multi-window) gives the page no other cue to reclaim playback.
+        emit("appResumed", state);
+    }
     @Override protected void handleOnDestroy() {
         if (BackgroundPlaybackService.bridge.get() == this) BackgroundPlaybackService.bridge.clear();
         if (bound) { getContext().unbindService(connection); bound = false; }

@@ -1,5 +1,6 @@
 import { navigationIcons as ICONS } from "../components/ui/navigationIcons";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import { createPortal } from "react-dom";
 import { NavLink, Outlet, useLocation } from "react-router";
 import type { UserProfile } from "@shared/schemas";
@@ -264,6 +265,9 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
       window.removeEventListener("keydown", onKeyDown);
     };
   }, [openGroup]);
+
+  useCadenceDismiss(Boolean(openGroup), () => setOpenGroup(null));
+  useCadenceDismiss(mobileMenuOpen, () => setMobileMenuOpen(false));
 
   useEffect(() => {
     if (!mobileMenuOpen) return;

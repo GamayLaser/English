@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
+import { useCadenceDismiss } from "../../features/navigation/cadenceBackStack";
 import type { ThemeColors } from "../../types";
 import { CheckIcon } from "./navigationIcons";
 
@@ -41,6 +42,8 @@ export default function SelectDropdown({
   const [query, setQuery] = useState("");
   const rootRef = useRef<HTMLDivElement | null>(null);
   const listId = useId();
+
+  useCadenceDismiss(open, () => setOpen(false));
 
   useEffect(() => {
     if (!open) return;

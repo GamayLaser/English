@@ -10,6 +10,8 @@ import android.media.session.PlaybackState;
 import android.os.*;
 import androidx.media3.common.*;
 import androidx.media3.exoplayer.ExoPlayer;
+import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
+import androidx.media3.extractor.DefaultExtractorsFactory;
 import org.json.*;
 import java.io.File;
 import java.lang.ref.WeakReference;
@@ -135,11 +137,13 @@ public class BackgroundPlaybackService extends Service {
         pendingHandoff = null;
         try {
             startService(new Intent(this, BackgroundPlaybackService.class));
-            put(state, "owner", "native"); updateCard(true);
-            player = new ExoPlayer.Builder(this).build();
+            put(state, "owner", "native");
+            // CBR seeking lets index-less MP3s resume at the web position instead of restarting or stalling.
+            player = new ExoPlayer.Builder(this, new DefaultMediaSourceFactory(this, new DefaultExtractorsFactory().setConstantBitrateSeekingEnabled(true))).build();
             final ExoPlayer ownedPlayer = player;
             player.setAudioAttributes(new AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_SPEECH).build(), true);
-            player.setHandleAudioBecomingNoisy(true); player.setWakeMode(C.WAKE_MODE_LOCAL);
+            // Network wake mode holds a Wi-Fi lock; screen-off streaming otherwise stalls in buffering.
+            player.setHandleAudioBecomingNoisy(true); player.setWakeMode(C.WAKE_MODE_NETWORK);
             player.addListener(new Player.Listener() {
                 @Override public void onEvents(Player p, Player.Events events) { if (player == ownedPlayer && !changing && nativeOwner()) { snapshotPlayer(); publish(); } }
                 @Override public void onPlaybackStateChanged(int status) {
@@ -150,8 +154,8 @@ public class BackgroundPlaybackService extends Service {
                 }
                 @Override public void onPlayerError(PlaybackException error) { if (player != ownedPlayer) return; put(state, "error", "无法播放此媒体（" + error.errorCode + "）"); put(state, "playing", false); publish(); }
             });
-            loadCurrent();
-        } catch (Exception error) { put(state, "error", "无法启动后台播放"); put(state, "playing", false); releasePlayer(); }
+            loadCurrent(); snapshotPlayer(); updateCard(true);
+        } catch (Exception error) { releasePlayer(); put(state, "owner", "web"); state.remove("buffering"); put(state, "error", "无法启动后台播放"); put(state, "playing", false); }
         publish(); return snapshot();
     }
     private void loadCurrent() {
@@ -162,7 +166,7 @@ public class BackgroundPlaybackService extends Service {
         player.setPlaybackSpeed((float)state.optDouble("rate", 1)); player.prepare(); player.setPlayWhenReady(play); changing = false;
     }
     JSONObject take(String id) {
-        if (active() && state.optString("sessionId").equals(id) && nativeOwner()) { snapshotPlayer(); releasePlayer(); put(state, "owner", "web"); publish(); }
+        if (active() && state.optString("sessionId").equals(id) && nativeOwner()) { snapshotPlayer(); releasePlayer(); put(state, "owner", "web"); state.remove("buffering"); publish(); }
         return snapshot();
     }
     private void snapshotPlayer() {
@@ -171,8 +175,11 @@ public class BackgroundPlaybackService extends Service {
         put(state, "position", Math.max(0, player.getCurrentPosition()) / 1000d);
         if (player.getDuration() != C.TIME_UNSET) put(state, "duration", Math.max(0, player.getDuration()) / 1000d);
         // Transient focus loss suppresses playback while retaining playWhenReady for resumption.
-        put(state, "playing", player.getPlayWhenReady() && player.getPlaybackSuppressionReason() == Player.PLAYBACK_SUPPRESSION_REASON_NONE
-            && player.getPlaybackState() != Player.STATE_ENDED && player.getPlayerError() == null);
+        boolean intent = player.getPlayWhenReady() && player.getPlaybackSuppressionReason() == Player.PLAYBACK_SUPPRESSION_REASON_NONE
+            && player.getPlaybackState() != Player.STATE_ENDED && player.getPlayerError() == null;
+        put(state, "playing", intent);
+        // "playing" is the play intent; only isPlaying() means audio is actually being rendered.
+        put(state, "buffering", intent && !player.isPlaying());
     }
     JSONObject snapshot() {
         if (nativeOwner()) snapshotPlayer();
@@ -237,9 +244,12 @@ public class BackgroundPlaybackService extends Service {
         session.setSessionActivity(tap); session.setActive(true);
         long actions = PlaybackState.ACTION_PLAY | PlaybackState.ACTION_PAUSE | PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO
             | PlaybackState.ACTION_SKIP_TO_NEXT | PlaybackState.ACTION_SKIP_TO_PREVIOUS | PlaybackState.ACTION_STOP | PlaybackState.ACTION_SET_PLAYBACK_SPEED;
-        session.setPlaybackState(new PlaybackState.Builder().setActions(actions).setState(
-            state.has("error") ? PlaybackState.STATE_ERROR : state.optBoolean("playing") ? PlaybackState.STATE_PLAYING : PlaybackState.STATE_PAUSED,
-            (long)(state.optDouble("position") * 1000), (float)state.optDouble("rate", 1)).build());
+        boolean buffering = nativeOwner() && state.optBoolean("buffering");
+        // System UI extrapolates progress from STATE_PLAYING, so silence must never be reported as playing.
+        int status = state.has("error") ? PlaybackState.STATE_ERROR : buffering ? PlaybackState.STATE_BUFFERING
+            : state.optBoolean("playing") ? PlaybackState.STATE_PLAYING : PlaybackState.STATE_PAUSED;
+        session.setPlaybackState(new PlaybackState.Builder().setActions(actions).setState(status,
+            (long)(state.optDouble("position") * 1000), status == PlaybackState.STATE_PLAYING ? (float)state.optDouble("rate", 1) : 0f).build());
         String art = track.optString("artworkUri");
         if (!art.equals(artworkKey)) { artworkKey = art; artwork = null; fetchArtwork(art); }
         MediaMetadata.Builder metadata = new MediaMetadata.Builder().putString(MediaMetadata.METADATA_KEY_TITLE, track.optString("title"))
@@ -247,7 +257,7 @@ public class BackgroundPlaybackService extends Service {
         if (artwork != null) metadata.putBitmap(MediaMetadata.METADATA_KEY_ALBUM_ART, artwork);
         session.setMetadata(metadata.build()); boolean playing = state.optBoolean("playing");
         Notification.Builder b = new Notification.Builder(this, CHANNEL).setSmallIcon(android.R.drawable.ic_media_play)
-            .setContentTitle(track.optString("title")).setContentText(track.optString("subtitle")).setContentIntent(tap)
+            .setContentTitle(track.optString("title")).setContentText(buffering ? "正在缓冲…" : track.optString("subtitle")).setContentIntent(tap)
             .setVisibility(Notification.VISIBILITY_PUBLIC).setOnlyAlertOnce(true).setOngoing(playing)
             .addAction(new Notification.Action.Builder(android.R.drawable.ic_media_previous, "上一项", action("previous", 1)).build())
             .addAction(new Notification.Action.Builder(playing ? android.R.drawable.ic_media_pause : android.R.drawable.ic_media_play, playing ? "暂停" : "播放", action(playing ? "pause" : "play", 2)).build())

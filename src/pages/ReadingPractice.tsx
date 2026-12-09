@@ -49,7 +49,7 @@ import {
   type NovelChapterContent,
   type NovelIndex,
 } from "../features/novel/novelStore";
-import { useCadenceBackStep } from "../features/navigation/cadenceBackStack";
+import { useCadenceBackStep, useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import { subscribePrivateWorkspaceChanges } from "../features/persistence/privateWorkspaceStore";
 import { placeVocabCard, VocabCardPopover } from "../components/english/VocabCardPopover";
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher } from "../features/vocab/vocabMatcher";
@@ -614,6 +614,12 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     setActiveCueIndex(-1);
   }, []);
 
+  useCadenceDismiss(Boolean(pending), () => {
+    lastCapturedSelectionRef.current = "";
+    setPending(null);
+    window.getSelection()?.removeAllRanges();
+  });
+
   const readerOverlayOpen = mobileTocOpen || toolsDrawerOpen || immersive;
   useCadenceBackStep(
     readerOverlayOpen,
@@ -890,6 +896,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   useEffect(() => {
     let timer: number | null = null;
     let isPointerDown = false;
+    // 安卓长按选词会取消触摸序列，随后拖动的是原生手柄，网页收不到松手事件。
+    let nativeSelecting = false;
 
     const tryCaptureFromSelection = () => {
       if (document.activeElement?.closest("[data-selection-popup]")) return;
@@ -918,6 +926,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       const target = event.target as HTMLElement | null;
       if (target?.closest("[data-selection-popup]")) return;
       isPointerDown = true;
+      nativeSelecting = false;
       if (timer !== null) {
         window.clearTimeout(timer);
         timer = null;
@@ -931,15 +940,24 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       scheduleCapture(24);
     };
 
+    const onPointerCancel = () => {
+      if (!isPointerDown) return;
+      isPointerDown = false;
+      nativeSelecting = true;
+      scheduleCapture(450);
+    };
+
     const onSelectionChange = () => {
       if (isPointerDown) return;
-      scheduleCapture(180);
+      scheduleCapture(nativeSelecting ? 450 : 180);
     };
 
     document.addEventListener("pointerdown", onPointerDown, true);
     document.addEventListener("touchstart", onPointerDown, true);
     document.addEventListener("pointerup", onPointerUp, true);
     document.addEventListener("touchend", onPointerUp, true);
+    document.addEventListener("pointercancel", onPointerCancel, true);
+    document.addEventListener("touchcancel", onPointerCancel, true);
     document.addEventListener("selectionchange", onSelectionChange);
     return () => {
       if (timer !== null) window.clearTimeout(timer);
@@ -947,6 +965,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       document.removeEventListener("touchstart", onPointerDown, true);
       document.removeEventListener("pointerup", onPointerUp, true);
       document.removeEventListener("touchend", onPointerUp, true);
+      document.removeEventListener("pointercancel", onPointerCancel, true);
+      document.removeEventListener("touchcancel", onPointerCancel, true);
       document.removeEventListener("selectionchange", onSelectionChange);
     };
   }, [captureSelection]);

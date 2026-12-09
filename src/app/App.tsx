@@ -12,6 +12,8 @@ import AppShell from "./AppShell";
 import { setAiAuthenticated } from "../features/ai/chatRequest";
 import { setLearningUser } from "../features/learning/learningStore";
 import { isAndroidApp } from "../features/native/nativeApp";
+import "../features/navigation/cadenceBackStack";
+import { installReaderSelectionMenu } from "../features/native/readerSelection";
 
 const TodayPage = lazy(() => import("../pages/TodayPage"));
 const ShowsPage = lazy(() => import("../pages/ShowsPage"));
@@ -172,6 +174,7 @@ function AppRouter({
     window.addEventListener("background-playback-error", error);
     return () => window.removeEventListener("background-playback-error", error);
   }, []);
+  useEffect(() => installReaderSelectionMenu(), []);
   useEffect(() => {
     if (storageMode === "loading") return;
     return bootstrapBackgroundPlayback(route => navigate(route));

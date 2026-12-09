@@ -1,4 +1,5 @@
 import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { Button, Card, EmptyState, FilterChip, Modal, SearchField } from "../components/ui";
 import { CheckIcon } from "../components/ui/navigationIcons";
@@ -135,6 +136,8 @@ function CategoryDropdown({
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const rootRef = useRef<HTMLDivElement | null>(null);
+
+  useCadenceDismiss(open, () => setOpen(false));
 
   useEffect(() => {
     if (!open) return;
@@ -749,6 +752,8 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     const nextCard = flashcardList[flashcardIndex + 1];
     if (nextCard) prefetchCardImage(nextCard, cdnBaseUrl);
   }, [flashcardOpen, flashcardIndex, flashcardList, cdnBaseUrl]);
+
+  useCadenceDismiss(flashcardOpen, () => setFlashcardOpen(false));
 
   useEffect(() => {
     if (!flashcardOpen) return;

@@ -4,6 +4,7 @@ import type { VocabEntry } from "@shared/schemas";
 import { tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../../features/vocab/vocabMatcher";
 import { getCardImageUrl } from "../../features/vocab/vocabStore";
 import type { ThemeColors } from "../../types";
+import { useCadenceDismiss } from "../../features/navigation/cadenceBackStack";
 
 export type VocabCardAnchor = {
   entry: VocabEntry;
@@ -100,6 +101,7 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
   onToggleMastered: (entryId: string) => void;
 }) {
   const [imgOk, setImgOk] = useState(true);
+  useCadenceDismiss(true, onClose);
   return (
     <>
       <div className="fixed inset-0 z-[55]" onClick={onClose} aria-hidden="true" />

@@ -2,6 +2,7 @@ import { useEffect, useId, useRef } from "react";
 import { createPortal } from "react-dom";
 import type { ReactNode } from "react";
 import type { ThemeColors } from "../../types";
+import { useCadenceDismiss } from "../../features/navigation/cadenceBackStack";
 
 export default function Modal({
   open,
@@ -19,6 +20,7 @@ export default function Modal({
   maxWidthClassName?: string;
 }) {
   void c;
+  useCadenceDismiss(open, onClose);
   const titleId = useId();
   const panelRef = useRef<HTMLElement>(null);
   const lastFocused = useRef<HTMLElement | null>(null);
