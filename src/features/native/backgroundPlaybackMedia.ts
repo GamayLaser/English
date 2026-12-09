@@ -18,7 +18,8 @@ export interface BackgroundMediaOptions {
   media: () => HTMLMediaElement | null;
   loop?: { start: number; end: number };
   autoAdvance?: boolean;
-  videoPresentation?: boolean | (() => boolean);
+  /** 影视视频模式：同一 ExoPlayer 在前台出画面。用布尔值，避免每次渲染拆掉画面。 */
+  presentVideo?: boolean;
   videoAnchor?: () => HTMLElement | null;
   onState?: (state: PlaybackState) => void;
   /** @deprecated 网页不再从原生夺回 media，仅同步 UI */
@@ -96,9 +97,11 @@ function boundsFromElement(el: HTMLElement): VideoPresentationBounds {
 function silenceDomMedia(media: () => HTMLMediaElement | null) {
   const m = media();
   if (!m) return;
-  m.pause();
-  m.removeAttribute('src');
-  m.load();
+  if (!m.paused) m.pause();
+  if (m.getAttribute('src') || m.currentSrc) {
+    m.removeAttribute('src');
+    m.load();
+  }
 }
 
 /**
@@ -121,7 +124,6 @@ export function useBackgroundMedia(options: BackgroundMediaOptions) {
     const onNativeEvent = (event: Event) => {
       const s = (event as CustomEvent<PlaybackState>).detail;
       if (!nativeSessionMatchesSource(latest.current.source)) return;
-      silenceDomMedia(latest.current.media);
       notify(s);
     };
 
@@ -147,13 +149,13 @@ export function useBackgroundMedia(options: BackgroundMediaOptions) {
     void controller.syncSession({
       loop: options.loop,
       autoAdvance: options.autoAdvance ?? false,
-      videoPresentation: typeof options.videoPresentation === 'function' ? options.videoPresentation() : options.videoPresentation,
+      ...(options.presentVideo == null ? {} : { videoPresentation: options.presentVideo }),
     }).catch(reportPlaybackError);
-  }, [options.source, options.loop?.start, options.loop?.end, options.autoAdvance, options.videoPresentation]);
+  }, [options.source, options.loop?.start, options.loop?.end, options.autoAdvance, options.presentVideo]);
 
   useEffect(() => {
     if (!isAndroidApp()) return;
-    const wantVideo = typeof options.videoPresentation === 'function' ? options.videoPresentation() : options.videoPresentation;
+    const wantVideo = options.presentVideo;
     if (!wantVideo || !nativeSessionMatchesSource(options.source)) {
       void nativeVideoPresentation(false).catch(reportPlaybackError);
       return;
@@ -176,17 +178,19 @@ export function useBackgroundMedia(options: BackgroundMediaOptions) {
     };
     window.addEventListener('scroll', onScroll, true);
     window.addEventListener('resize', onScroll);
-    document.addEventListener('visibilitychange', () => {
+    const onVisible = () => {
       if (document.visibilityState === 'visible') layout();
       else void nativeVideoPresentation(false).catch(reportPlaybackError);
-    });
+    };
+    document.addEventListener('visibilitychange', onVisible);
     return () => {
       ro?.disconnect();
       window.removeEventListener('scroll', onScroll, true);
       window.removeEventListener('resize', onScroll);
+      document.removeEventListener('visibilitychange', onVisible);
       void nativeVideoPresentation(false).catch(reportPlaybackError);
     };
-  }, [options.source, options.videoPresentation, options.videoAnchor]);
+  }, [options.source, options.presentVideo]);
 }
 
 export { nativePlaybackAudible, nativeSessionMatchesSource };

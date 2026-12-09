@@ -36,8 +36,11 @@ public class NativeVideoPresenter {
         return playerView;
     }
 
+    private Rect shown;
     void present(Rect bounds) {
         ensure();
+        if (shown != null && shown.equals(bounds) && host.getVisibility() == android.view.View.VISIBLE) return;
+        shown = new Rect(bounds);
         FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) host.getLayoutParams();
         lp.width = bounds.width();
         lp.height = bounds.height();
@@ -49,6 +52,7 @@ public class NativeVideoPresenter {
     }
 
     void dismiss() {
+        shown = null;
         if (host != null) host.setVisibility(android.view.View.GONE);
         BackgroundPlaybackService service = BackgroundPlaybackService.current;
         if (service != null) service.clearVideoSurface();

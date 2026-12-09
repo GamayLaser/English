@@ -516,7 +516,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     source: videoSrc,
     media: () => videoRef.current,
     loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
-    videoPresentation: () => viewMode === "video",
+    presentVideo: viewMode === "video",
     videoAnchor: () => videoStageRef.current,
     onState: state => {
       setSpeed(state.rate);

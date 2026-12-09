@@ -10,6 +10,7 @@ import android.media.session.PlaybackState;
 import android.os.*;
 import androidx.media3.common.*;
 import androidx.media3.exoplayer.ExoPlayer;
+import androidx.media3.datasource.DefaultDataSource;
 import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
 import androidx.media3.extractor.DefaultExtractorsFactory;
@@ -157,22 +158,19 @@ public class BackgroundPlaybackService extends Service {
         if (input.has("rate")) {
             double rate = input.getDouble("rate");
             if (!PlaybackValidation.number(rate, .25, 4)) throw new IllegalArgumentException("rate");
-            put(state, "rate", rate); rateChanged = true;
+            if (Math.abs(rate - state.optDouble("rate", 1)) > 0.01) { put(state, "rate", rate); rateChanged = true; }
         }
         boolean intentChanged = false;
-        if (input.has("playing")) { put(state, "playing", input.optBoolean("playing")); intentChanged = true; }
+        if (input.has("playing") && input.optBoolean("playing") != state.optBoolean("playing")) {
+            put(state, "playing", input.optBoolean("playing")); intentChanged = true;
+        }
         if (player != null) {
             if (rateChanged) player.setPlaybackSpeed((float) state.optDouble("rate", 1));
             if (intentChanged) {
                 if (state.optBoolean("playing")) { state.remove("error"); player.play(); }
                 else player.pause();
             }
-            if (input.has("position") && PlaybackValidation.number(input.getDouble("position"), 0, 604800)) {
-                double position = input.getDouble("position");
-                JSONObject loop = state.optJSONObject("loop");
-                if (loop != null) position = Math.max(loop.optDouble("start"), Math.min(loop.optDouble("end"), position));
-                player.seekTo((long) (position * 1000));
-            }
+            // Echoed progress from the page must not seek; that aborts the HTTP read (ExoPlayer 2000) and stutters.
         }
         snapshotPlayer(); publish(); return snapshot();
     }
@@ -183,6 +181,7 @@ public class BackgroundPlaybackService extends Service {
         androidx.media3.ui.PlayerView previous = videoView.get();
         if (previous != null && previous != view) previous.setPlayer(null);
         videoView = new java.lang.ref.WeakReference<>(view);
+        if (view.getPlayer() == player) return;
         view.setPlayer(player);
     }
     void clearVideoSurface() {
@@ -199,11 +198,13 @@ public class BackgroundPlaybackService extends Service {
             startService(new Intent(this, BackgroundPlaybackService.class));
             put(state, "owner", "native");
             DefaultHttpDataSource.Factory http = new DefaultHttpDataSource.Factory()
-                .setUserAgent("Cadence/Android ExoPlayer")
-                .setAllowCrossProtocolRedirects(true);
+                .setUserAgent("Cadence/Android")
+                .setAllowCrossProtocolRedirects(true)
+                .setConnectTimeoutMs(20000)
+                .setReadTimeoutMs(20000);
+            DefaultDataSource.Factory sources = new DefaultDataSource.Factory(this, http);
             DefaultExtractorsFactory extractors = new DefaultExtractorsFactory().setConstantBitrateSeekingEnabled(true);
-            // CBR seeking lets index-less MP3s resume at the web position instead of restarting or stalling.
-            player = new ExoPlayer.Builder(this, new DefaultMediaSourceFactory(http, extractors)).build();
+            player = new ExoPlayer.Builder(this, new DefaultMediaSourceFactory(sources, extractors)).build();
             final ExoPlayer ownedPlayer = player;
             player.setAudioAttributes(new AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_SPEECH).build(), true);
             // Network wake mode holds a Wi-Fi lock; screen-off streaming otherwise stalls in buffering.

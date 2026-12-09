@@ -582,6 +582,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       setSeekArmed(true);
       setAudioRate(state.rate);
       setPlayingAudio(nativePlaybackAudible(state));
+      if (state.error) setAudioMessage(state.error);
       const currentChapter = chapterRef.current;
       const cueList = currentChapter?.cues;
       if (cueList?.length) {
