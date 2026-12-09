@@ -16,6 +16,7 @@ type NavItem = { to: string; label: string; icon: ReactNode };
 
 
 const MINE_BASE_ITEMS: NavItem[] = [
+  { to: "/updates", label: "检查更新", icon: ICONS.reports },
   { to: "/downloads", label: "离线下载", icon: ICONS.listening },
   { to: "/chunks", label: "我的收藏", icon: ICONS.chunks },
   { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
