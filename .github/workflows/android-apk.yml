@@ -109,6 +109,7 @@ jobs:
             bash scripts/ci-android-update-preservation.sh
             bash scripts/ci-android-playback-qa.sh
       - name: Upload verified APK release
+        if: success() || failure()
         uses: actions/upload-artifact@v4
         with:
           name: cadence-android-release
