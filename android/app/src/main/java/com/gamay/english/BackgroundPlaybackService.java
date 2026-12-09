@@ -203,7 +203,7 @@ public class BackgroundPlaybackService extends Service {
                 .setAllowCrossProtocolRedirects(true);
             DefaultExtractorsFactory extractors = new DefaultExtractorsFactory().setConstantBitrateSeekingEnabled(true);
             // CBR seeking lets index-less MP3s resume at the web position instead of restarting or stalling.
-            player = new ExoPlayer.Builder(this, new DefaultMediaSourceFactory(http).setExtractorsFactory(extractors)).build();
+            player = new ExoPlayer.Builder(this, new DefaultMediaSourceFactory(http, extractors)).build();
             final ExoPlayer ownedPlayer = player;
             player.setAudioAttributes(new AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_SPEECH).build(), true);
             // Network wake mode holds a Wi-Fi lock; screen-off streaming otherwise stalls in buffering.
