@@ -38,7 +38,7 @@ public class OfflineDownloadsUiTest {
     }
     private void screenshot(String name) throws Exception {
         instrumentation.waitForIdleSync();
-        Thread.sleep(250);
+        Thread.sleep(1200); // Allow the WebView compositor to present the asserted React view.
         Bitmap bitmap = instrumentation.getUiAutomation().takeScreenshot();
         assertNotNull("Screenshot", bitmap);
         File directory = new File(context.getExternalFilesDir(null), "qa-downloads");

@@ -41,6 +41,17 @@ public class BackgroundPlaybackServiceTest {
     private String diagnostic() throws Exception {
         return main(() -> BackgroundPlaybackService.current == null ? "service absent" : BackgroundPlaybackService.current.snapshot().toString());
     }
+    private void deliverNoisyCallback() throws Exception {
+        main(() -> {
+            // Android protects this system broadcast: an app UID cannot send it.
+            // Invoke the registered production receiver's real callback on its delivery looper.
+            BackgroundPlaybackService service = BackgroundPlaybackService.current;
+            java.lang.reflect.Field field = BackgroundPlaybackService.class.getDeclaredField("noisy");
+            field.setAccessible(true);
+            ((BroadcastReceiver)field.get(service)).onReceive(service, new Intent(android.media.AudioManager.ACTION_AUDIO_BECOMING_NOISY));
+            return null;
+        });
+    }
     private void readyContent(MainActivity activity) throws Exception {
         await(() -> "true".equals(js(activity, "document.readyState==='complete' && !!window.Capacitor && !!document.querySelector('a[href=\"/today\"]')")));
         js(activity, "document.querySelector('a[href=\"/today\"]').click()");
@@ -76,7 +87,7 @@ public class BackgroundPlaybackServiceTest {
         JSONArray items = new JSONArray();
         for (int i = 0; i < 2; i++) items.put(new JSONObject().put("id", "fixture-" + i).put("title", "本地音频 " + i)
             .put("subtitle", "CI fixture").put("uri", f.toURI().toString()).put("remoteUrl", "https://example.org/fixture-" + i + ".wav")
-            .put("route", "/podcasts?episode=fixture-" + i).put("progressKey", "english:ci:fixture-" + i).put("duration", 30));
+            .put("route", "/podcasts?item=fixture-" + i).put("progressKey", "english:ci:fixture-" + i).put("duration", 30));
         return new JSONObject().put("sessionId", session).put("items", items).put("index", 0).put("position", 1)
             .put("duration", 30).put("rate", 1).put("playing", true).put("autoAdvance", false);
     }
@@ -161,11 +172,11 @@ public class BackgroundPlaybackServiceTest {
             initial.put("playing", false).put("position", 0);
             main(() -> { BackgroundPlaybackService.current.mirror(initial); BackgroundPlaybackService.current.stopSession("old-session"); return null; });
             assertTrue(snapshot().getBoolean("playing")); assertEquals("native", snapshot().getString("owner"));
-            context.sendBroadcast(new Intent(android.media.AudioManager.ACTION_AUDIO_BECOMING_NOISY).setPackage(context.getPackageName()));
+            deliverNoisyCallback();
             await(() -> !snapshot().getBoolean("playing"));
             assertNotNull(main(() -> context.getSystemService(NotificationManager.class).getActiveNotifications()).length > 0 ? controller.getSessionActivity() : null);
             controller.getSessionActivity().send();
-            await(() -> "/podcasts?episode=fixture-0".equals(BackgroundPlaybackService.openRoute));
+            await(() -> "/podcasts?item=fixture-0".equals(BackgroundPlaybackService.openRoute));
             JSONObject restored = main(() -> BackgroundPlaybackService.current.take("ci-first"));
             assertEquals("web", restored.getString("owner")); assertTrue(restored.getDouble("position") > 1);
             assertArrayEquals("cache bytes survive handoff and transports", original, Files.readAllBytes(f.toPath()));
