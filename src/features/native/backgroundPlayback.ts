@@ -70,7 +70,7 @@ export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
    if(e.action==='seek'&&m&&Number.isFinite(e.position))m.currentTime=Math.max(0,e.position!);
    if(e.action==='next'||e.action==='previous'){
     const i=c.state.index+(e.action==='next'?1:-1);const track=c.state.items[i];if(!track)return;
-    if(m)void c.detach(m).then(async()=>{if(c.state.sessionId!==e.sessionId)return;await BackgroundPlayback.command({action:e.action});const s=await BackgroundPlayback.getState();if(c.state.sessionId!==e.sessionId||s.sessionId!==e.sessionId)return;c.accept(s);saveProgress(s);open(s.items[s.index]?.route);}).catch(reportPlaybackError);
+    void c.navigate(e.action,async action=>{await BackgroundPlayback.command({action});return BackgroundPlayback.getState();}).then(s=>{if(!s)return;saveProgress(s);open(s.items[s.index]?.route);window.dispatchEvent(new CustomEvent('background-playback-state',{detail:s}));}).catch(reportPlaybackError);
    }
   }));
   const state=await BackgroundPlayback.getState();playbackController.hydrate(state);saveProgress(state);

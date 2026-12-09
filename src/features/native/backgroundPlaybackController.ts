@@ -1,17 +1,18 @@
 import type { NativeActivityInterval } from './backgroundPlaybackLearning';
 export interface PlaybackTrack { id:string; title:string; subtitle?:string; uri:string; remoteUrl:string; artworkUri?:string; route:string; progressKey:string; duration?:number }
-export interface PlaybackState { sessionId:string; items:PlaybackTrack[]; index:number; position:number; duration:number; playing:boolean; rate:number; owner:'web'|'native'; loop?:{start:number;end:number}; autoAdvance?:boolean; error?:string; sequence:number; activityIntervals?:NativeActivityInterval[] }
+export interface PlaybackState { sessionId:string; endedSessionId?:string; items:PlaybackTrack[]; index:number; position:number; duration:number; playing:boolean; rate:number; owner:'web'|'native'; loop?:{start:number;end:number}; autoAdvance?:boolean; error?:string; sequence:number; activityIntervals?:NativeActivityInterval[] }
 export type StateInput = Omit<PlaybackState,'owner'|'sequence'>;
 export interface PlaybackBridge { setState(state:StateInput):Promise<PlaybackState>; enterBackground(input:{sessionId:string}):Promise<PlaybackState>; takeForeground(input:{sessionId:string}):Promise<PlaybackState>; getState():Promise<PlaybackState>; stop(input:{sessionId?:string}):Promise<unknown> }
 export interface PlaybackMedia { currentTime:number; duration:number; playbackRate:number; paused:boolean; pause():void; play():Promise<void> }
 export const idlePlayback = ():PlaybackState => ({sessionId:'',items:[],index:-1,position:0,duration:0,playing:false,rate:1,owner:'web',sequence:0});
 /** Serial bridge writes and a generation token keep late asynchronous responses from reviving old players. */
 export class PlaybackController {
- state=idlePlayback(); media:PlaybackMedia|null=null; private generation=0; private queue:Promise<unknown>=Promise.resolve();
+ state=idlePlayback(); media:PlaybackMedia|null=null; private generation=0; private queue:Promise<unknown>=Promise.resolve(); private navigationTransactions=0;
  get revision(){return this.generation;}
+ get canAttach(){return this.navigationTransactions===0;}
  constructor(private bridge:PlaybackBridge, private onSession:(state:PlaybackState)=>void=()=>{}, private onSnapshot:(state:PlaybackState)=>void=()=>{}){}
  private serial<T>(work:()=>Promise<T>):Promise<T>{ const result=this.queue.then(work);this.queue=result.catch(()=>{});return result; }
- accept(s:PlaybackState){if(s.sessionId!==this.state.sessionId || s.sequence<this.state.sequence)return false;this.state=s;if(s.owner==='native'&&this.media){const old=this.media;this.media=null;old.pause();}this.onSnapshot(s);return true;}
+ accept(s:PlaybackState){const terminal=s.sessionId===''&&Boolean(this.state.sessionId)&&s.endedSessionId===this.state.sessionId;if((s.sessionId!==this.state.sessionId&&!terminal) || s.sequence<this.state.sequence)return false;this.state=s;if((s.owner==='native'||terminal)&&this.media){const old=this.media;this.media=null;old.pause();}this.onSnapshot(s);return true;}
  hydrate(s:PlaybackState){if(!this.state.sessionId){this.state=s;this.onSnapshot(s);}}
  async start(media:PlaybackMedia,items:PlaybackTrack[],index:number,options:Pick<PlaybackState,'loop'|'autoAdvance'>={}){
   const generation=++this.generation;const previous=this.state.sessionId;const old=this.media;this.media=null;old?.pause();this.media=media;
@@ -32,9 +33,19 @@ export class PlaybackController {
   return this.serial(async()=>{if(generation!==this.generation)return this.state;await this.bridge.setState(state);const native=await this.bridge.enterBackground({sessionId:state.sessionId});if(generation===this.generation)this.accept(native);return this.state;});
  }
  async attach(media:PlaybackMedia,id:string){
-  if(this.state.owner!=='native'||this.state.items[this.state.index]?.id!==id)return false;
+  if(!this.canAttach||this.state.owner!=='native'||this.state.items[this.state.index]?.id!==id)return false;
   const generation=this.generation;const sessionId=this.state.sessionId;
-  return this.serial(async()=>{if(generation!==this.generation)return false;const s=await this.bridge.takeForeground({sessionId});if(generation!==this.generation||s.sessionId!==sessionId||s.items[s.index]?.id!==id)return false;this.accept(s);this.media=media;media.currentTime=s.position;media.playbackRate=s.rate;if(s.playing)await media.play();else media.pause();return true;});
+  return this.serial(async()=>{if(generation!==this.generation||!this.canAttach)return false;const s=await this.bridge.takeForeground({sessionId});if(generation!==this.generation||s.sessionId!==sessionId||s.items[s.index]?.id!==id)return false;this.accept(s);this.media=media;media.currentTime=s.position;media.playbackRate=s.rate;if(s.playing)await media.play();else media.pause();return true;});
+ }
+ async navigate(action:'next'|'previous',command:(action:'next'|'previous')=>Promise<PlaybackState>){
+  const sessionId=this.state.sessionId;const generation=this.generation;this.navigationTransactions++;
+  try{
+   if(this.media)await this.detach(this.media);
+   if(generation!==this.generation||this.state.sessionId!==sessionId)return undefined;
+   const state=await command(action);
+   if(generation!==this.generation||state.sessionId!==sessionId)return undefined;
+   this.accept(state);return this.state;
+  }finally{this.navigationTransactions--;}
  }
  async stop(){const sessionId=this.state.sessionId;++this.generation;const old=this.media;this.media=null;old?.pause();this.state=idlePlayback();const stopped=await this.serial(()=>this.bridge.stop({sessionId}));if(stopped&&typeof stopped==='object')this.onSnapshot(stopped as PlaybackState);}
 }

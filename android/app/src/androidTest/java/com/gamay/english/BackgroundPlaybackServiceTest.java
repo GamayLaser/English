@@ -152,8 +152,20 @@ public class BackgroundPlaybackServiceTest {
             JSONObject newer = state(f, "ci-new");
             main(() -> { BackgroundPlaybackService.current.mirror(newer); BackgroundPlaybackService.current.stopSession("ci-loop"); return null; });
             assertEquals("ci-new", snapshot().getString("sessionId"));
-            main(() -> { BackgroundPlaybackService.current.stopSession("ci-new"); return null; });
-            assertEquals("", snapshot().getString("sessionId"));
+            assertFalse(snapshot().has("endedSessionId"));
+            long activeSequence = snapshot().getLong("sequence");
+            controls.stop(); await(() -> snapshot().getString("sessionId").isEmpty());
+            JSONObject terminal = snapshot();
+            assertEquals("ci-new", terminal.getString("endedSessionId"));
+            assertTrue(terminal.getLong("sequence") > activeSequence);
+            assertTrue(terminal.getJSONArray("activityIntervals").length() > 0);
+            main(() -> { BackgroundPlaybackService.current.stopSession(null); return null; });
+            assertEquals("ci-new", snapshot().getString("endedSessionId"));
+            assertEquals(terminal.getLong("sequence"), snapshot().getLong("sequence"));
+            JSONObject afterStop = state(f, "ci-after-stop").put("endedSessionId", "ci-new");
+            main(() -> { BackgroundPlaybackService.current.mirror(afterStop); BackgroundPlaybackService.current.stopSession("ci-new"); return null; });
+            assertEquals("ci-after-stop", snapshot().getString("sessionId"));
+            assertFalse(snapshot().has("endedSessionId"));
             assertArrayEquals(original, Files.readAllBytes(f.toPath()));
         } finally {
             main(() -> { if (BackgroundPlaybackService.current != null) BackgroundPlaybackService.current.stopSession(null); return null; });

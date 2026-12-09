@@ -13,10 +13,10 @@ const learningCompiled = await build({entryPoints:['src/features/native/backgrou
 await writeFile(path.join(dir,'learning.mjs'),learningCompiled.outputFiles[0].text);
 const {nativeActivityEvents}=await import('file:///' + path.join(dir,'learning.mjs').replaceAll('\\','/'));
 const item = id => ({id,title:id,uri:'https://example.test/'+id,remoteUrl:'/'+id,route:'/shows?item='+id,progressKey:'shows:'+id});
-function fixture() {
+function fixture(onSnapshot = () => {}) {
  let state = null; const calls=[];
  const bridge={setState:async s => (calls.push('mirror'),state={...s,owner:'web',sequence:0}),enterBackground:async () => (calls.push('native'),state={...state,owner:'native',sequence:1}),takeForeground:async () => (calls.push('web'),state={...state,owner:'web',sequence:state.sequence+1}),stop:async () => {calls.push('stop');},getState:async()=>state};
- const c=new PlaybackController(bridge); const m={currentTime:12,duration:100,playbackRate:1.5,paused:false,pause(){calls.push('pause');this.paused=true;},async play(){calls.push('play');this.paused=false;}};
+ const c=new PlaybackController(bridge, undefined, onSnapshot); const m={currentTime:12,duration:100,playbackRate:1.5,paused:false,pause(){calls.push('pause');this.paused=true;},async play(){calls.push('play');this.paused=false;}};
  return {c,m,calls,bridge};
 }
 test('handoff pauses DOM before native while retaining logical playing/rate/loop',async()=>{
@@ -56,4 +56,16 @@ test('reload hydrates without starting playback until the matching page is ready
 
 test('route cleanup preserves mirrored position when React has already changed the DOM source',async()=>{
  const {c,m}=fixture();await c.start(m,[item('a')],0);m.currentTime=0;const state=await c.detach(m,true);assert.equal(state.position,12);assert.equal(state.playing,true);
+});
+test('web next suppresses foreground reclaim throughout native handoff and command',async()=>{
+ const {c,m,bridge}=fixture();await c.start(m,[item('a'),item('b')],0);const original=bridge.enterBackground;let tried=false;
+ bridge.enterBackground=async args=>{const state=await original(args);c.accept(state);tried=true;assert.equal(await c.attach(m,'a'),false);return state;};
+ const state=await c.navigate('next',async()=>{assert.equal(c.state.owner,'native');return {...c.state,index:1,position:0,sequence:4};});
+ assert.equal(tried,true);assert.equal(state.items[state.index].id,'b');assert.equal(c.canAttach,true);
+});
+test('correlated terminal snapshots clear only their own current session and retain journal credit',async()=>{
+ const credited=[];const {c,m}=fixture(s=>credited.push(...(s.activityIntervals??[])));await c.start(m,[item('a')],0);const old=c.state.sessionId;
+ const interval={id:'native-final',progressKey:'shows:a',occurredAt:1000,endedAt:2000};
+ assert.equal(c.accept({sessionId:'',endedSessionId:old,items:[],index:-1,position:0,duration:0,playing:false,rate:1,owner:'web',sequence:10,activityIntervals:[interval]}),true);assert.equal(c.state.sessionId,'');assert.deepEqual(credited,[interval]);
+ await c.start(m,[item('b')],0);assert.equal(c.accept({sessionId:'',endedSessionId:old,items:[],index:-1,position:0,duration:0,playing:false,rate:1,owner:'web',sequence:99}),false);assert.equal(c.state.items[0].id,'b');
 });

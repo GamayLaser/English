@@ -28,7 +28,7 @@ export function useBackgroundMedia(options:BackgroundMediaOptions){
   if(!isAndroidApp()||!options.source)return;
   let disposed=false;let bound:HTMLMediaElement|null=null;let remove=()=>{};let ticket=0;let restoring=false;
   const restored=async()=>{
-   if(restoring||document.visibilityState!=='visible')return;
+   if(restoring||!controller.canAttach||document.visibilityState!=='visible')return;
    const m=latest.current.media();if(!m||m.readyState<1)return;
    const s=controller.state;const track=s.items[s.index];const record=findOfflineMediaRecord(options.source);const key=normalizeRemoteKey(record?.remotePath??options.source);
    if(s.owner!=='native'||normalizeRemoteKey(track?.remoteUrl??'')!==key)return;

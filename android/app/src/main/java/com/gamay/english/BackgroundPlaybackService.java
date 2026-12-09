@@ -128,7 +128,7 @@ public class BackgroundPlaybackService extends Service {
     }
     JSONObject mirror(JSONObject input) throws Exception {
         if (active() && state.optString("sessionId").equals(input.optString("sessionId")) && (nativeOwner() || state.optString("sessionId").equals(pendingHandoff))) return snapshot();
-        JSONObject next = validate(input); releasePlayer(); state = next; publish(); return snapshot();
+        JSONObject next = validate(input); next.remove("endedSessionId"); releasePlayer(); state = next; publish(); return snapshot();
     }
     JSONObject enter(String id) {
         if (!active() || !state.optString("sessionId").equals(id) || nativeOwner()) return snapshot();
@@ -210,7 +210,9 @@ public class BackgroundPlaybackService extends Service {
     }
     JSONObject stopSession(String id) {
         if (id != null && !id.equals(state.optString("sessionId"))) return snapshot();
-        releasePlayer(); state = idle(); publish(); stopSelf(); return snapshot();
+        if (!active()) return snapshot();
+        String endedSessionId = state.optString("sessionId");
+        releasePlayer(); state = idle(); put(state, "endedSessionId", endedSessionId); publish(); stopSelf(); return snapshot();
     }
     private void releasePlayer() { checkpointActivity(true); changing = true; if (player != null) { player.release(); player = null; } changing = false; pendingHandoff = null; }
     private void publish() {

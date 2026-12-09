@@ -1,3 +1,4 @@
+import { PlaybackRouteRequest } from "../features/native/playbackRouteRequest";
 import { useSearchParams } from "react-router";
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
 import { stopPlayback } from "../features/native/backgroundPlayback";
@@ -81,6 +82,8 @@ function formatAudioClock(sec: number): string {
 
 export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [playbackParams] = useSearchParams();
+  const routeRequestRef = useRef(new PlaybackRouteRequest());
+  const routeQuery = playbackParams.toString();
   const initialIndex = readCachedPodcastIndex();
   const initialEpId = loadLastPodcastId() || DEFAULT_PODCAST_ID;
   const initialEpisode = readCachedLastEpisode(initialEpId);
@@ -463,9 +466,9 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }, [loading, episodes, openEpisode, episode]);
 
   useEffect(() => {
-    const id = playbackParams.get("item"); const meta = episodes.find(item => item.id === id);
-    if (meta) { setViewMode("player"); if (episode?.id !== id) void openEpisode(meta, false); }
-  }, [playbackParams, episodes, openEpisode, episode?.id]);
+    const meta = routeRequestRef.current.take(routeQuery, episodes);
+    if (meta) { setViewMode("player"); void openEpisode(meta, false); }
+  }, [routeQuery, episodes, openEpisode]);
   useBackgroundMedia({ autoAdvance: true, source: episode?.audioUrl ?? "", media: () => audioRef.current,
     loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
     onRestore: state => { setSpeed(state.rate); seekArmedRef.current = true; setSeekArmed(true); setIsPlaying(state.playing); } });
