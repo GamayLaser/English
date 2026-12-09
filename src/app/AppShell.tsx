@@ -6,18 +6,18 @@ import type { UserProfile } from "@shared/schemas";
 import BrandLogo from "../components/ui/BrandLogo";
 import { loadWrongBook } from "../features/english/storage";
 import { installGlobalSpacebarPlayback } from "../features/media/spacebarPlayback";
-import { getApiOrigin, isNativeApp, setApiOrigin } from "../features/native/nativeApp";
+import { isAndroidApp } from "../features/native/nativeApp";
 import { replaceFailedPrivateWorkspaceWithCloud, retryFailedPrivateWorkspaceSaves, subscribePrivateWorkspaceSyncErrors, type WorkspaceStorageMode } from "../features/persistence/privateWorkspaceStore";
 import { loadVocabProgress } from "../features/vocab/vocabStore";
 import type { Theme, ThemeColors } from "../types";
 
-type NavItem = { to: string; label: string; icon: ReactNode };
+type NavItem = { to: string; label: string; icon: ReactNode; androidOnly?: boolean };
 
 
 
 const MINE_BASE_ITEMS: NavItem[] = [
-  { to: "/updates", label: "检查更新", icon: ICONS.reports },
-  { to: "/downloads", label: "离线下载", icon: ICONS.listening },
+  { to: "/updates", label: "检查更新", icon: ICONS.reports, androidOnly: true },
+  { to: "/downloads", label: "离线下载", icon: ICONS.listening, androidOnly: true },
   { to: "/chunks", label: "我的收藏", icon: ICONS.chunks },
   { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
   { to: "/reports", label: "报告", icon: ICONS.reports },
@@ -218,23 +218,24 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
   const [syncNotice, setSyncNotice] = useState("");
   const location = useLocation();
   const isAdmin = user?.role === "admin";
+  const androidApp = isAndroidApp();
   const navGroups = useMemo(
     () =>
-      NAV_GROUPS.map((group) =>
+      NAV_GROUPS.map((group) => ({ ...group, items: group.items.filter((item) => !item.androidOnly || androidApp) })).map((group) =>
         group.title === "我的" && isAdmin
           ? { ...group, items: [...group.items, { to: "/admin", label: "用户管理", icon: ICONS.admin }] }
           : group,
       ),
-    [isAdmin],
+    [isAdmin, androidApp],
   );
   const mobileNavGroups = useMemo(
     () =>
-      MOBILE_NAV_GROUPS.map((group) =>
+      MOBILE_NAV_GROUPS.map((group) => ({ ...group, items: group.items.filter((item) => !item.androidOnly || androidApp) })).map((group) =>
         group.title === "我的" && isAdmin
           ? { ...group, items: [...group.items, { to: "/admin", label: "用户管理", icon: ICONS.admin }] }
           : group,
       ),
-    [isAdmin],
+    [isAdmin, androidApp],
   );
   const mobileNavItems = useMemo(() => mobileNavGroups.flatMap((g) => g.items), [mobileNavGroups]);
   const vocabRoute = location.pathname.startsWith("/words") || location.pathname.startsWith("/phrases") || location.pathname.startsWith("/sentences");
@@ -451,24 +452,6 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
                   ) : (
                     <span>今日学习节奏良好</span>
                   )}
-                  {isNativeApp() && (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setMobileMenuOpen(false);
-                        const current = getApiOrigin();
-                        const next = window.prompt("请输入后端服务器地址（如 https://your-domain.com）", current);
-                        if (next !== null) {
-                          setApiOrigin(next);
-                          window.location.reload();
-                        }
-                      }}
-                      className="rounded-lg px-2 py-0.5 font-semibold cursor-pointer"
-                      style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}
-                    >
-                      服务器
-                    </button>
-                  )}
                 </div>
               </div>
 
@@ -516,28 +499,6 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           </div>,
           document.body,
         )}
-
-      {isNativeApp() && !getApiOrigin() && (
-        <div
-          className="no-print shrink-0 px-4 py-2 text-center text-xs flex flex-wrap items-center justify-center gap-2"
-          style={{ background: "var(--accent-secondary-soft)", color: "var(--accent-secondary)" }}
-        >
-          <span>安卓端尚未配置服务器地址，登录、词卡图片与音视频暂时无法连接</span>
-          <button
-            type="button"
-            onClick={() => {
-              const next = window.prompt("请输入后端服务器地址（如 https://your-domain.com）", "");
-              if (next && next.trim()) {
-                setApiOrigin(next);
-                window.location.reload();
-              }
-            }}
-            className="rounded-lg px-2.5 py-0.5 font-semibold underline cursor-pointer"
-          >
-            立即设置
-          </button>
-        </div>
-      )}
 
       {syncNotice && storageMode === "remote" && (
         <div

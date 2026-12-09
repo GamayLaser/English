@@ -18,7 +18,7 @@ const compiled = await build({
   bundle: true, platform: 'node', format: 'esm', write: false,
   plugins: [{ name: 'native-platform', setup(builder) {
     builder.onResolve({ filter: /^@capacitor\/core$/ }, () => ({ path: 'capacitor', namespace: 'test' }));
-    builder.onLoad({ filter: /.*/, namespace: 'test' }, () => ({ contents: 'export const Capacitor = { isNativePlatform: () => globalThis.__nativeClient };' }));
+    builder.onLoad({ filter: /.*/, namespace: 'test' }, () => ({ contents: 'export const Capacitor = { isNativePlatform: () => globalThis.__nativeClient, getPlatform: () => globalThis.__nativePlatform ?? "android" };' }));
   } }],
 });
 const directory = await mkdtemp(path.join(tmpdir(), 'cadence-native-client-'));
@@ -26,6 +26,15 @@ const file = path.join(directory, 'client.mjs');
 await writeFile(file, compiled.outputFiles[0].text);
 const client = await import(pathToFileURL(file).href);
 after(() => rm(directory, { recursive: true, force: true }));
+
+test('Android-only features stay hidden in a phone browser and other native platforms', () => {
+  globalThis.__nativeClient = false; globalThis.__nativePlatform = 'android';
+  assert.equal(client.isAndroidApp(), false);
+  globalThis.__nativeClient = true; globalThis.__nativePlatform = 'ios';
+  assert.equal(client.isAndroidApp(), false);
+  globalThis.__nativePlatform = 'android';
+  assert.equal(client.isAndroidApp(), true);
+});
 
 test('an APK with no manual server configuration connects to the production website', () => {
   storage.clear(); globalThis.__nativeClient = true;

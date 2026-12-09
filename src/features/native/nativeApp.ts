@@ -11,6 +11,10 @@ export function isNativeApp(): boolean {
   }
 }
 
+export function isAndroidApp(): boolean {
+  return isNativeApp() && Capacitor.getPlatform() === "android";
+}
+
 export function getApiOrigin(): string {
   if (typeof window !== "undefined") {
     try {

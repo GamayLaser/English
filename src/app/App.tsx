@@ -10,6 +10,7 @@ import type { Theme } from "../types";
 import AppShell from "./AppShell";
 import { setAiAuthenticated } from "../features/ai/chatRequest";
 import { setLearningUser } from "../features/learning/learningStore";
+import { isAndroidApp } from "../features/native/nativeApp";
 
 const TodayPage = lazy(() => import("../pages/TodayPage"));
 const ShowsPage = lazy(() => import("../pages/ShowsPage"));
@@ -204,8 +205,8 @@ function AppRouter({
           <Route path="/writing" element={<WritingPractice c={colors} />} />
           <Route path="/wrongbook" element={<WrongbookPage c={colors} />} />
           <Route path="/reports" element={<ReportsPage c={colors} />} />
-          <Route path="/downloads" element={<DownloadsPage c={colors} />} />
-          <Route path="/updates" element={<UpdatesPage c={colors} />} />
+          <Route path="/downloads" element={isAndroidApp() ? <DownloadsPage c={colors} /> : <Navigate to="/today" replace />} />
+          <Route path="/updates" element={isAndroidApp() ? <UpdatesPage c={colors} /> : <Navigate to="/today" replace />} />
           <Route path="/chunks" element={<ChunksPage c={colors} />} />
           <Route path="/admin" element={<AdminUsersPage c={colors} user={user} onSessionEnded={handleLogoutAndRedirect} />} />
           <Route path="*" element={<NotFoundPage />} />
