@@ -69,3 +69,11 @@ test('correlated terminal snapshots clear only their own current session and ret
  assert.equal(c.accept({sessionId:'',endedSessionId:old,items:[],index:-1,position:0,duration:0,playing:false,rate:1,owner:'web',sequence:10,activityIntervals:[interval]}),true);assert.equal(c.state.sessionId,'');assert.deepEqual(credited,[interval]);
  await c.start(m,[item('b')],0);assert.equal(c.accept({sessionId:'',endedSessionId:old,items:[],index:-1,position:0,duration:0,playing:false,rate:1,owner:'web',sequence:99}),false);assert.equal(c.state.items[0].id,'b');
 });
+
+test('terminal snapshots invalidate queued mirrors before they can revive stopped native audio',async()=>{
+ const {c,m,calls}=fixture();await c.start(m,[item('a')],0);const old=c.state.sessionId;const writes=calls.filter(x=>x==='mirror').length;
+ const pending=c.mirror(m);
+ assert.equal(c.accept({sessionId:'',endedSessionId:old,items:[],index:-1,position:0,duration:0,playing:false,rate:1,owner:'web',sequence:10}),true);
+ await pending;
+ assert.equal(calls.filter(x=>x==='mirror').length,writes);assert.equal(c.state.sessionId,'');assert.equal(c.media,null);
+});

@@ -12,7 +12,7 @@ export class PlaybackController {
  get canAttach(){return this.navigationTransactions===0;}
  constructor(private bridge:PlaybackBridge, private onSession:(state:PlaybackState)=>void=()=>{}, private onSnapshot:(state:PlaybackState)=>void=()=>{}){}
  private serial<T>(work:()=>Promise<T>):Promise<T>{ const result=this.queue.then(work);this.queue=result.catch(()=>{});return result; }
- accept(s:PlaybackState){const terminal=s.sessionId===''&&Boolean(this.state.sessionId)&&s.endedSessionId===this.state.sessionId;if((s.sessionId!==this.state.sessionId&&!terminal) || s.sequence<this.state.sequence)return false;this.state=s;if((s.owner==='native'||terminal)&&this.media){const old=this.media;this.media=null;old.pause();}this.onSnapshot(s);return true;}
+ accept(s:PlaybackState){const terminal=s.sessionId===''&&Boolean(this.state.sessionId)&&s.endedSessionId===this.state.sessionId;if((s.sessionId!==this.state.sessionId&&!terminal) || s.sequence<this.state.sequence)return false;if(terminal)++this.generation;this.state=s;if((s.owner==='native'||terminal)&&this.media){const old=this.media;this.media=null;old.pause();}this.onSnapshot(s);return true;}
  hydrate(s:PlaybackState){if(!this.state.sessionId){this.state=s;this.onSnapshot(s);}}
  async start(media:PlaybackMedia,items:PlaybackTrack[],index:number,options:Pick<PlaybackState,'loop'|'autoAdvance'>={}){
   const generation=++this.generation;const previous=this.state.sessionId;const old=this.media;this.media=null;old?.pause();this.media=media;
