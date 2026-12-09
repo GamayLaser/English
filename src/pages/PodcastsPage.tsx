@@ -1,3 +1,6 @@
+import { useSearchParams } from "react-router";
+import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
+import { stopPlayback } from "../features/native/backgroundPlayback";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import type { VocabEntry } from "@shared/schemas";
@@ -77,6 +80,7 @@ function formatAudioClock(sec: number): string {
 }
 
 export default function PodcastsPage({ c }: { c: ThemeColors }) {
+  const [playbackParams] = useSearchParams();
   const initialIndex = readCachedPodcastIndex();
   const initialEpId = loadLastPodcastId() || DEFAULT_PODCAST_ID;
   const initialEpisode = readCachedLastEpisode(initialEpId);
@@ -458,6 +462,14 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     void openEpisode(start, false);
   }, [loading, episodes, openEpisode, episode]);
 
+  useEffect(() => {
+    const id = playbackParams.get("item"); const meta = episodes.find(item => item.id === id);
+    if (meta) { setViewMode("player"); if (episode?.id !== id) void openEpisode(meta, false); }
+  }, [playbackParams, episodes, openEpisode, episode?.id]);
+  useBackgroundMedia({ autoAdvance: true, source: episode?.audioUrl ?? "", media: () => audioRef.current,
+    loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
+    onRestore: state => { setSpeed(state.rate); seekArmedRef.current = true; setSeekArmed(true); setIsPlaying(state.playing); } });
+
   function toggleCompleted(id: string) {
     const next = new Set(completedIds);
     if (next.has(id)) next.delete(id);
@@ -489,6 +501,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }
 
   function closeAudioPlayback() {
+    void stopPlayback();
     const el = audioRef.current;
     if (el && selectedMeta && el.currentTime > 1) {
       rememberPlaybackPosition(`podcast:${selectedMeta.id}`, el.currentTime);

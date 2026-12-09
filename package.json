@@ -12,7 +12,7 @@
     "deploy": "npm run build && npm start",
     "typecheck": "tsc -b --noEmit",
     "offline:catalog": "node scripts/build-offline-catalog.mjs",
-    "test:offline": "node --test scripts/test-offline-queue.mjs scripts/test-offline-media.mjs scripts/test-offline-catalog.mjs",
+    "test:offline": "node --test scripts/test-offline-queue.mjs scripts/test-offline-media.mjs scripts/test-offline-catalog.mjs scripts/test-offline-view.mjs",
     "db:generate": "drizzle-kit generate",
     "db:migrate:local": "wrangler d1 migrations apply english-db --local",
     "db:migrate:remote": "wrangler d1 migrations apply english-db --remote",

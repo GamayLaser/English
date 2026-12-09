@@ -5,6 +5,10 @@ export interface OfflineCatalogItem {
   title: string;
   module: OfflineMediaModule;
   remoteUrl: string;
+  contentId?: string;
+  route?: string;
+  progressKey?: string;
+  artworkUri?: string;
   size?: number;
   groupId?: string;
   groupTitle?: string;

@@ -2,6 +2,7 @@ import { Capacitor } from "@capacitor/core";
 import { Directory, Filesystem } from "@capacitor/filesystem";
 import { isNativeApp, resolveApiUrl } from "../native/nativeApp";
 import { normalizeRemoteKey, offlineDownloadPath } from "./offlineMediaKey";
+import { cacheHealthFromStatError } from "./offlineView";
 
 export { normalizeRemoteKey } from "./offlineMediaKey";
 
@@ -195,10 +196,12 @@ export async function removeOfflineMedia(idOrRemotePath: string): Promise<void> 
   const matched = findOfflineMediaRecord(idOrRemotePath);
   const target = matched ? records.find((item) => item.localPath === matched.localPath) : records.find((item) => item.id === idOrRemotePath);
   if (target) {
-    await Filesystem.deleteFile({
-      path: target.localPath,
-      directory: Directory.Data,
-    });
+    try {
+      await Filesystem.deleteFile({ path: target.localPath, directory: Directory.Data });
+    } catch (error) {
+      // Only a definite absent file permits removing its stale index entry.
+      if (cacheHealthFromStatError(error) !== "missing") throw error;
+    }
   }
   if (target) saveOfflineMediaList(listOfflineMedia().filter((item) => item.localPath !== target.localPath));
 }

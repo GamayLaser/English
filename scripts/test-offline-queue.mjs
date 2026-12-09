@@ -14,6 +14,27 @@ await writeFile(file, compiled.outputFiles[0].text);
 const { OfflineQueue } = await import(pathToFileURL(file).href);
 const item = (id, remoteUrl = `/novels/vol-1/${id}.mp3`) => ({ id, title: id, module: 'novels', remoteUrl });
 const tick = () => new Promise(resolve => setImmediate(resolve));
+test('storage exhaustion stops subsequent files until explicit retry', async () => {
+  const h = harness(); h.queue.enqueue([item('one'), item('two')]); h.queue.start();
+  h.pending[0].reject(new Error('ENOSPC: No space left on device')); await tick();
+  assert.deepEqual(h.calls, ['one']);
+  assert.equal(h.queue.getSnapshot().paused, true);
+  assert.equal(h.queue.getSnapshot().items[1].status, 'pending');
+});
+
+test('network loss during a transfer stops following files even if connectivity returns', async () => {
+  const h = harness(); h.queue.enqueue([item('one'), item('two')]); h.queue.start();
+  h.pending[0].reject(new Error('Network connection lost')); await tick();
+  assert.deepEqual(h.calls, ['one']);
+  assert.equal(h.queue.getSnapshot().paused, true);
+});
+
+test('native structured storage errors stop remaining transfers and preserve their message', async () => {
+  const h = harness(); h.queue.enqueue([item('one'), item('two')]); h.queue.start();
+  h.pending[0].reject({ code: 'ENOSPC', message: 'Storage unavailable' }); await tick();
+  assert.deepEqual(h.calls, ['one']);
+  assert.equal(h.queue.getSnapshot().items[0].error, 'Storage unavailable');
+});
 function harness(saved = []) {
   const pending = [], calls = [], cached = new Set();
   let persisted;
@@ -51,9 +72,9 @@ test('pause lets the current transfer finish and start resumes only the remainin
 
 test('a failed transfer does not loop, remaining files continue and explicit retry handles failures', async () => {
   const h = harness(); h.queue.enqueue([item('bad'), item('good')]); h.queue.start();
-  h.pending[0].reject(new Error('connection lost')); await tick();
+  h.pending[0].reject(new Error('HTTP 404')); await tick();
   assert.deepEqual(h.calls, ['bad', 'good']);
-  assert.equal(h.queue.getSnapshot().items[0].error, 'connection lost');
+  assert.equal(h.queue.getSnapshot().items[0].error, 'HTTP 404');
   h.pending[1].resolve(); await tick();
   h.queue.retryFailed(); assert.equal(h.calls.length, 2);
   h.queue.start(); assert.deepEqual(h.calls, ['bad', 'good', 'bad']);

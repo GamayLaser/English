@@ -11,7 +11,11 @@ function group(id, title, module, entries, mediaField = 'audioUrl') {
     const remoteUrl = entry[mediaField];
     if (seen.has(remoteUrl)) throw new Error(`Duplicate offline media: ${remoteUrl}`);
     seen.add(remoteUrl);
-    return { id: `${id}:${entry.id}`, title: entry.titleZh || entry.title, module, remoteUrl,
+    const routeBase = module === 'courses' ? (id.startsWith('englishpod-') ? 'englishpod' : 'american-english') : module === 'novels' ? 'reading' : module;
+    const queryKey = module === 'courses' ? 'lesson' : module === 'novels' ? 'chapter' : 'item';
+    const progressKey = module === 'courses' ? `course:${entry.id}` : `${module === 'novels' ? 'novel' : module === 'podcasts' ? 'podcast' : 'show'}:${entry.id}`;
+    return { id: `${id}:${entry.id}`, contentId: entry.id, route: `/${routeBase}?${queryKey}=${encodeURIComponent(entry.id)}`, progressKey,
+      ...(entry.posterUrl ? { artworkUri: entry.posterUrl } : {}), title: entry.titleZh || entry.title, module, remoteUrl,
       ...(entry.size > 0 ? { size: entry.size } : {}), groupId: id, groupTitle: title };
   });
   if (items.length || module === 'novels') groups.push({ id, title, module, items });

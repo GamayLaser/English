@@ -1,3 +1,6 @@
+import { useSearchParams } from "react-router";
+import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
+import { stopPlayback } from "../features/native/backgroundPlayback";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
 import type { VocabEntry } from "@shared/schemas";
@@ -199,6 +202,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   const [activeTitle, setActiveTitle] = useState("未选择视频");
   const activeShowIdRef = useRef("");
+  const [playbackParams] = useSearchParams();
   const [videoSrc, setVideoSrc] = useState("");
   const [cropBottom, setCropBottom] = useState(0);
   const [videoAspect, setVideoAspect] = useState("16 / 9");
@@ -503,6 +507,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   );
 
   function closeAudio() {
+    void stopPlayback();
     const el = videoRef.current;
     if (el) el.pause();
     setMediaPlaying(false);
@@ -617,7 +622,16 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     }
   }
 
+  useEffect(() => {
+    const id = playbackParams.get("item"); const item = shows.find(show => show.id === id);
+    if (item && activeShowId !== id) void selectShow(item);
+  }, [playbackParams, shows, activeShowId]);
+  useBackgroundMedia({ source: videoSrc, media: () => videoRef.current,
+    loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
+    onRestore: state => { setSpeed(state.rate); setAudioArmed(true); setMediaPlaying(state.playing); } });
+
   function backToLibrary() {
+    void stopPlayback();
     const el = videoRef.current;
     if (el) {
       el.pause();
