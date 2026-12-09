@@ -609,8 +609,9 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             setSeekArmed(true);
           });
         } else {
-          void nativePlaybackCommand("seek", nextTime);
-          void nativePlaybackCommand("play");
+          void nativePlaybackCommand("seek", nextTime).then(() => {
+            if (!playbackController.state.playing) return nativePlaybackCommand("play");
+          });
         }
         paintProgress(nextTime);
         return;

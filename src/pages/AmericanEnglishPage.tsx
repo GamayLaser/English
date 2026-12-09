@@ -312,8 +312,9 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
             setSeekArmed(true);
           });
         } else {
-          void nativePlaybackCommand("seek", t);
-          void nativePlaybackCommand("play");
+          void nativePlaybackCommand("seek", t).then(() => {
+            if (!playbackController.state.playing) return nativePlaybackCommand("play");
+          });
         }
         return;
       }

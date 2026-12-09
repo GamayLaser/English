@@ -553,8 +553,9 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             loop: loopSentence ? { start: cue.startSec, end: cue.endSec } : undefined,
           }).then(() => setAudioArmed(true));
         } else {
-          void nativePlaybackCommand("seek", targetSec);
-          void nativePlaybackCommand("play");
+          void nativePlaybackCommand("seek", targetSec).then(() => {
+            if (!playbackController.state.playing) return nativePlaybackCommand("play");
+          });
         }
         syncNativePlaybackUi(targetSec);
         return;

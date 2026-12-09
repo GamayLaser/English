@@ -606,10 +606,22 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       window.clearTimeout(autoScrollResumeTimerRef.current);
       autoScrollResumeTimerRef.current = null;
     }
-    const player = audioRef.current ?? prepareChapterAudio(currentChapter);
-    if (!player) return false;
     skipNextAutoScrollRef.current = true;
     const targetSec = Math.max(0, cues[index].startSec);
+    if (isAndroidApp()) {
+      setActiveCueIndex(index);
+      hasChapterAudioRef.current = true;
+      setHasChapterAudio(true);
+      const jump = nativeSessionMatchesSource(audioUrl)
+        ? nativePlaybackCommand("seek", targetSec).then(() => {
+            if (autoplay && !playbackController.state.playing) return nativePlaybackCommand("play");
+          })
+        : startNativePlaybackForSource(audioUrl, { position: targetSec, rate: audioRateRef.current, playing: autoplay, autoAdvance: true });
+      void jump.catch(() => setAudioMessage("跳转失败，请重试。"));
+      return true;
+    }
+    const player = audioRef.current ?? prepareChapterAudio(currentChapter);
+    if (!player) return false;
     if (player.readyState >= 1) {
       player.currentTime = targetSec;
     } else {

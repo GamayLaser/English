@@ -9,11 +9,13 @@ import android.media.session.MediaSession;
 import android.media.session.PlaybackState;
 import android.os.*;
 import androidx.media3.common.*;
+import androidx.media3.exoplayer.DefaultLoadControl;
 import androidx.media3.exoplayer.ExoPlayer;
 import androidx.media3.datasource.DefaultDataSource;
 import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
 import androidx.media3.extractor.DefaultExtractorsFactory;
+import androidx.media3.extractor.mp3.Mp3Extractor;
 import org.json.*;
 import java.io.File;
 import java.lang.ref.WeakReference;
@@ -36,6 +38,8 @@ public class BackgroundPlaybackService extends Service {
     private PowerManager.WakeLock wakeLock;
     private int ensureGeneration;
     private boolean webSilenced;
+    private boolean loopRestarting;
+    private long suppressLoopUntil;
     private boolean videoWanted;
     private java.lang.ref.WeakReference<androidx.media3.ui.PlayerView> videoView = new java.lang.ref.WeakReference<>(null);
     private final java.util.ArrayList<JSONObject> activityIntervals = new java.util.ArrayList<>();
@@ -97,9 +101,8 @@ public class BackgroundPlaybackService extends Service {
     private final Runnable tick = new Runnable() {
         @Override public void run() {
             if (nativeOwner() && player != null) {
-                snapshotPlayer(); JSONObject loop = state.optJSONObject("loop");
-                if (loop != null && state.optBoolean("playing") && player.getCurrentPosition() >= loop.optDouble("end") * 1000)
-                    player.seekTo((long)(loop.optDouble("start") * 1000));
+                snapshotPlayer();
+                applyLoop();
                 publish();
             }
             handler.postDelayed(this, 250);
@@ -203,8 +206,17 @@ public class BackgroundPlaybackService extends Service {
                 .setConnectTimeoutMs(20000)
                 .setReadTimeoutMs(20000);
             DefaultDataSource.Factory sources = new DefaultDataSource.Factory(this, http);
-            DefaultExtractorsFactory extractors = new DefaultExtractorsFactory().setConstantBitrateSeekingEnabled(true);
-            player = new ExoPlayer.Builder(this, new DefaultMediaSourceFactory(sources, extractors)).build();
+            boolean video = currentIsVideo();
+            // Keep already-heard audio so a backward sentence tap or a loop does not reopen the file.
+            DefaultLoadControl loadControl = new DefaultLoadControl.Builder()
+                .setBackBuffer(video ? 20_000 : 20 * 60 * 1000, true)
+                .build();
+            DefaultExtractorsFactory extractors = new DefaultExtractorsFactory()
+                .setConstantBitrateSeekingEnabled(true)
+                .setMp3ExtractorFlags(Mp3Extractor.FLAG_ENABLE_INDEX_SEEKING);
+            player = new ExoPlayer.Builder(this, new DefaultMediaSourceFactory(sources, extractors))
+                .setLoadControl(loadControl)
+                .build();
             final ExoPlayer ownedPlayer = player;
             player.setAudioAttributes(new AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_SPEECH).build(), true);
             // Network wake mode holds a Wi-Fi lock; screen-off streaming otherwise stalls in buffering.
@@ -219,13 +231,14 @@ public class BackgroundPlaybackService extends Service {
                         if (plugin != null) plugin.silenceWebMedia();
                     }
                     snapshotPlayer(); publish();
-                    if (!playingNow && state.optBoolean("playing") && player.getPlayerError() == null) scheduleEnsurePlaying();
+                    if (!playingNow && state.optBoolean("playing") && player.getPlayerError() == null
+                        && player.getPlaybackState() != Player.STATE_BUFFERING) scheduleEnsurePlaying();
                 }
                 @Override public void onPlaybackStateChanged(int status) {
                     if (player != ownedPlayer || changing || !nativeOwner()) return;
                     if (status == Player.STATE_READY && state.optBoolean("playing")) scheduleEnsurePlaying();
                     if (status != Player.STATE_ENDED) return;
-                    if (state.optJSONObject("loop") != null) { player.seekTo((long)(state.optJSONObject("loop").optDouble("start") * 1000)); player.play(); }
+                    if (state.optJSONObject("loop") != null) { loopRestarting = true; player.seekTo((long)(state.optJSONObject("loop").optDouble("start") * 1000)); player.play(); }
                     else if (state.optBoolean("autoAdvance", false) && state.optInt("index") + 1 < state.optJSONArray("items").length()) { put(state, "playing", true); move(1); }
                     else { put(state, "playing", false); publish(); }
                 }
@@ -240,6 +253,31 @@ public class BackgroundPlaybackService extends Service {
             if (plugin != null && videoWanted) plugin.attachVideoIfPresenting();
         } catch (Exception error) { releasePlayer(); put(state, "owner", "web"); state.remove("buffering"); put(state, "error", "无法启动后台播放"); put(state, "playing", false); }
         publish(); return snapshot();
+    }
+    private boolean currentIsVideo() {
+        String uri = item() == null ? "" : item().optString("uri").toLowerCase(java.util.Locale.ROOT);
+        int query = uri.indexOf('?');
+        if (query >= 0) uri = uri.substring(0, query);
+        return uri.endsWith(".mp4") || uri.endsWith(".m4v") || uri.endsWith(".webm") || uri.endsWith(".mov");
+    }
+    /** Seek back to the loop start once, then wait until playback is inside the sentence again. */
+    private void applyLoop() {
+        JSONObject loop = state.optJSONObject("loop");
+        if (player == null || loop == null || !state.optBoolean("playing") || SystemClock.uptimeMillis() < suppressLoopUntil) {
+            loopRestarting = false;
+            return;
+        }
+        long start = (long) (loop.optDouble("start") * 1000);
+        long end = (long) (loop.optDouble("end") * 1000);
+        long pos = player.getCurrentPosition();
+        if (loopRestarting) {
+            if (pos + 120 < end && pos + 80 >= start) loopRestarting = false;
+            return;
+        }
+        if (pos >= end - 30) {
+            loopRestarting = true;
+            player.seekTo(start);
+        }
     }
     private void loadCurrent() {
         changing = true; boolean play = state.optBoolean("playing");
@@ -282,7 +320,9 @@ public class BackgroundPlaybackService extends Service {
             case "seek":
                 if (!PlaybackValidation.number(position, 0, 604800)) throw new IllegalArgumentException("position");
                 double duration = state.optDouble("duration");
-                JSONObject loop = state.optJSONObject("loop"); if (loop != null) position = Math.max(loop.optDouble("start"), Math.min(loop.optDouble("end"), position));
+                // A text tap may leave the current sentence before the page sends the new loop.
+                suppressLoopUntil = SystemClock.uptimeMillis() + 700;
+                loopRestarting = false;
                 player.seekTo((long)(Math.min(position, duration > 0 ? duration : position) * 1000)); break;
             default: throw new IllegalArgumentException("action");
         }
