@@ -170,7 +170,9 @@ public class BackgroundPlaybackService extends Service {
         checkpointActivity(!player.isPlaying());
         put(state, "position", Math.max(0, player.getCurrentPosition()) / 1000d);
         if (player.getDuration() != C.TIME_UNSET) put(state, "duration", Math.max(0, player.getDuration()) / 1000d);
-        put(state, "playing", player.getPlayWhenReady() && player.getPlaybackState() != Player.STATE_ENDED && player.getPlayerError() == null);
+        // Transient focus loss suppresses playback while retaining playWhenReady for resumption.
+        put(state, "playing", player.getPlayWhenReady() && player.getPlaybackSuppressionReason() == Player.PLAYBACK_SUPPRESSION_REASON_NONE
+            && player.getPlaybackState() != Player.STATE_ENDED && player.getPlayerError() == null);
     }
     JSONObject snapshot() {
         if (nativeOwner()) snapshotPlayer();
