@@ -14,9 +14,13 @@ export function createAndroidRelease({ apk, badging, signatures, certificateSha2
   assert.ok(Number.isSafeInteger(versionCode) && versionCode > 0, 'Invalid version code');
   assert.match(versionName ?? '', /^\d+\.\d+\.\d+(?:-[A-Za-z0-9.-]+)?$/, 'Invalid version name');
   assert.ok(Number.isInteger(minAndroidSdk) && minAndroidSdk >= 26 && minAndroidSdk <= 99, 'Invalid minimum SDK');
-  const signers = [...signatures.matchAll(/^Signer #\d+ certificate SHA-256 digest:\s*([a-f\d]{64})\s*$/gmi)];
+  const signers = [...signatures.matchAll(/^(Signer #\d+|V\d+(?:\.\d+)? Signer):? certificate SHA-256 digest:\s*([a-f\d]{64})[ \t]*$/gmi)];
+  const signerCount = /^Number of signers:\s*(\d+)[ \t]*$/mi.exec(signatures)?.[1];
   const expected = certificateSha256.trim().toLowerCase();
-  assert.ok(signers.length === 1 && /^[a-f\d]{64}$/.test(expected) && signers[0][1].toLowerCase() === expected, 'Persistent signing certificate mismatch');
+  assert.ok(signers.length > 0 && /^[a-f\d]{64}$/.test(expected) &&
+    (signerCount === undefined || signerCount === '1') && new Set(signers.map(match => match[1])).size === signers.length &&
+    signers.every(([, label, digest]) => digest.toLowerCase() === expected &&
+      (/^Signer #1$/i.test(label) || (/^V/i.test(label) && signerCount === '1'))), 'Persistent signing certificate mismatch');
   assert.ok(apk.length > 0 && apk.length <= 512 * 1024 * 1024, 'APK empty or too large');
   assert.ok(notes?.versionName === versionName && Array.isArray(notes.releaseNotes) && notes.releaseNotes.length <= 20 &&
     notes.releaseNotes.every(note => typeof note === 'string' && note.length <= 500), 'Release notes must match the APK version');
