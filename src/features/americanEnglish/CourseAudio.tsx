@@ -1,3 +1,4 @@
+import { registerPlaybackMedia, unregisterPlaybackMedia } from "../native/mediaRegistry";
 import { useEffect, useRef, useState } from "react";
 import { SelectDropdown } from "../../components/ui";
 import { EnglishButton } from "../../components/english/EnglishUi";
@@ -13,6 +14,11 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
   lesson: CourseLesson; c: ThemeColors; transcript?: boolean; onPlayingChange?: (playing: boolean) => void;
 }) {
   const audioRef = useRef<HTMLAudioElement>(null);
+  useEffect(() => {
+    const el = audioRef.current;
+    registerPlaybackMedia(el);
+    return () => unregisterPlaybackMedia(el);
+  }, [lesson.audioUrl]);
   const stopAt = useRef<number | null>(null);
   const generation = useRef(0);
   const [playbackRate, setPlaybackRate] = useState("1");

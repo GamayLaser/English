@@ -1,7 +1,7 @@
 import { PlaybackRouteRequest } from "../features/native/playbackRouteRequest";
 import { useSearchParams } from "react-router";
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
-import { stopPlayback } from "../features/native/backgroundPlayback";
+import { isWebPlaybackSuspended, stopPlayback } from "../features/native/backgroundPlayback";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import type { VocabEntry } from "@shared/schemas";
@@ -588,6 +588,10 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     if (!isPlaying) return;
     let rafId = 0;
     const tick = () => {
+      if (isWebPlaybackSuspended()) {
+        rafId = window.requestAnimationFrame(tick);
+        return;
+      }
       const el = audioRef.current;
       if (el) handleTimeUpdate(el.currentTime);
       rafId = window.requestAnimationFrame(tick);
@@ -601,6 +605,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     if (selectedMeta && seekArmedRef.current) rememberPlaybackPosition(`podcast:${selectedMeta.id}`, t);
     if (!seekArmedRef.current || !cues.length) return;
     if (loopSentence && lockedCue && t >= lockedCue.endSec && audioRef.current) {
+      if (isWebPlaybackSuspended()) return;
       audioRef.current.currentTime = lockedCue.startSec + 0.01;
       void audioRef.current.play().catch(() => { });
       return;

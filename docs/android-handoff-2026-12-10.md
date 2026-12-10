@@ -1,30 +1,46 @@
-# Android first-handoff silent playback (1.3.7)
+# Android background handoff silence (1.3.8)
 
-Scope: keep the existing web foreground player and native background ExoPlayer. No second playback engine.
+Scope: keep web foreground players and native background ExoPlayer. Cover every audible surface that can hold Android audio focus.
 
-## Symptom
+## Symptom (device-reported after 1.3.7)
 
-First time the app is sent to the background while audio is playing: handoff appears to succeed, sound plays for a few seconds, then audio goes silent while the position keeps advancing. Pause + play from the notification restores sound for the rest of the session; previous/next keep working afterward.
+- Novel: first background handoff sometimes stayed audible.
+- Podcasts and 赖世雄美语 / EnglishPod: still went silent after a few seconds while progress advanced; notification pause/play recovered sound.
+- Returning to novel reproduced the failure; killing the app did not permanently clear it.
+- User asked that 影视 and every other audio/video path be included.
 
-## Root cause (verified in code)
+## Coverage map
 
-1. Novel chapters use `new Audio()` outside the document. The 1.3.6 handoff script only called `document.querySelectorAll('audio,video')`, so the novel player kept playing (WebView-muted) and continued to hold Android audio focus after ExoPlayer started.
-2. ExoPlayer therefore starts while Chromium still owns or is releasing focus. That matches a short audible window followed by a silent native player whose play intent and position still advance. Notification pause/play re-requests focus after the web element has finally paused, which is why recovery is permanent for that session.
-3. Podcast/DOM players were paused by the old script, but the fixed 350ms timer could still start ExoPlayer before focus was released.
+| Content | Player | In DOM? | Background handoff |
+|---|---|---|---|
+| 小说 ReadingPractice | `new Audio()` | no | yes (`useBackgroundMedia`) |
+| 播客 / EnglishPod PodcastsPage | `<audio>` | yes | yes |
+| 赖世雄美语 AmericanEnglishPage | `<audio>` | yes | yes |
+| 影视 ShowsPage (video + audio-only UI) | `<video>` | yes | yes |
+| 听力 ListeningPractice CourseAudio | `<audio>` | yes | no dedicated session (must still pause on handoff) |
+| 单词发音 vocab clips | `new Audio()` | no | no session (must still pause/mute on handoff) |
+| TTS `speechSynthesis` | system | n/a | cancelled on handoff |
 
-Codex's branch correctly introduced `__cadencePauseForNative` / `pauseForHandoff` for detached Audio and fail-closed acknowledgement. It incorrectly unmuted the WebView immediately after the pause ack (`muteWeb(false)` before/with `enter`), which invites the WebView back into the focus contest during native ownership. Pause acknowledgement is also not the same as focus release.
+## Root cause (re-evaluated; 1.3.7 incomplete)
 
-## Fix
+1. **Not only novel off-DOM Audio.** DOM players (podcast / American English / shows) also keep a warm Chromium media pipeline. A fixed ~180ms wait after pause is not a reliable audio-focus release signal, especially on later handoffs.
+2. **Handoff mute race.** `setState` unmuted the WebView whenever mirrored owner stayed `"web"`. During `pendingHandoff` the snapshot owner is still web, so mid-handoff mirrors could call `muteWeb(false)` and let Chromium contest focus again after ExoPlayer started. That matches “a few seconds of sound, then silence, progress still moving” and “notification pause/play fixes it”.
+3. **Incomplete pause set.** Orphan novel `Audio`, vocab clips, and speechSynthesis were not always paused. Page sentence-loop `requestAnimationFrame` handlers could call `play()`/`seek` if React `isPlaying` lagged behind the native pause.
+4. Why novel “worked once”: cold WebView + small chapter file released focus fast enough for the 180ms heuristic; later sessions with larger podcast/course pipelines and unmuted mid-handoff mirrors failed consistently.
 
-- Keep controller pause acknowledgement for detached novel Audio and DOM media.
-- Retry pause up to twice if the ack is not actually paused; fail closed afterward.
-- After a good ack, wait ~180ms for Chromium to drop audio focus, then start ExoPlayer.
-- Keep the WebView muted for the entire native ownership period (same as 1.3.6). Unmute only when ownership returns to web, the session stops, or a pending handoff is cancelled back to the foreground.
-- Refuse `takeForeground` while the Activity is paused; block late web `play()` while backgrounded; restore the matching foreground element if a handoff is cancelled mid-flight.
-- During the first 15s after handoff, restore volume to 1 and re-assert `play()` if transient focus suppression appears. Logcat tag `CadencePlayback` records state without URLs, tokens, or API keys.
+## Fix (1.3.8)
+
+- Global media registry for DOM and off-DOM players; handoff pauses/mutes registry + `querySelectorAll('audio,video')`, stops vocab clips, cancels `speechSynthesis`.
+- Keep WebView muted for the whole native ownership period; **do not unmute from `setState` while handoff is pending or Activity is paused**.
+- After pause acknowledgement, probe `AUDIOFOCUS_GAIN` (retry with re-pause) before starting ExoPlayer; abandon the probe as ExoPlayer takes over.
+- Extend post-handoff self-heal to 30s: restore volume and re-assert `play()` whenever intended playback is silent.
+- Page sentence loops (podcast / shows / American English) no-op while `isWebPlaybackSuspended()`.
+- Regression tests: registry silence helpers + instrumentation for DOM+detached dual pause.
 
 ## Validation
 
-Node controller regressions, production web build, and Android instrumentation (detached slow ack, rejected background reclaim). Emulators still have no reliable audible output; physical device listening is required for the exact silent-after-seconds symptom.
+- `node --test scripts/test-background-playback.mjs`
+- Android instrumentation (`BackgroundPlaybackServiceTest`)
+- Physical device: novel, podcast, 赖世雄/EnglishPod, shows — background within first seconds and again after switching modules; confirm continuous sound without needing notification pause/play.
 
-Release only with the established signer and applicationId. Publish through `scripts/publish-android-release.py` and verify `/api/app-updates/latest`.
+Do not publish until device confirmation. Release only with the established signer via `scripts/publish-android-release.py`.

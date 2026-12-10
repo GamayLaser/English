@@ -3,6 +3,8 @@ import { nativeActivityEvents } from './backgroundPlaybackLearning';
 import type { PlaybackTrack } from './backgroundPlaybackController';
 import { registerPlugin, type PluginListenerHandle } from '@capacitor/core';
 import { isAndroidApp } from './nativeApp';
+import { registeredPlaybackMedia } from './mediaRegistry';
+import { stopVocabClipAudio } from '../vocab/vocabStore';
 import { PlaybackController, type PlaybackBridge, type PlaybackState } from './backgroundPlaybackController';
 import { flushPlaybackPosition, rememberPlaybackPosition } from '../media/playbackProgress';
 import { saveLastNovelChapterId } from '../novel/novelStore';
@@ -46,13 +48,23 @@ let lastError='';
 let activityPaused=false;
 /** True from Activity onPause until onResume. The page must not reclaim audio during this gap. */
 export function isNativeActivityPaused(){return activityPaused;}
+/** True while Activity is paused or native ExoPlayer owns audio — page loops must not call play()/seek. */
+export function isWebPlaybackSuspended(){return activityPaused||playbackController.state.owner==='native'||Boolean((typeof window!=='undefined'&&(window as Window&{__cadenceActivityPaused?:boolean}).__cadenceActivityPaused));}
 export function reportPlaybackError(error:unknown){lastError=error instanceof Error?error.message:String(error);if(typeof window!=='undefined')window.dispatchEvent(new CustomEvent('background-playback-error',{detail:lastError}));}
 /** Install after workspace activation. Importing this bridge has no DOM/storage side effects. */
 export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
  if(!isAndroidApp())return ()=>{};
- const page=window as Window&{__cadencePauseForNative?:(id:string)=>ReturnType<PlaybackController['pauseForHandoff']>};
- const pauseForNative=(id:string)=>playbackController.pauseForHandoff(id);
+ const page=window as Window&{
+  __cadencePauseForNative?:(id:string)=>ReturnType<PlaybackController['pauseForHandoff']>;
+  __cadenceRegisteredMedia?:()=>HTMLMediaElement[];
+ };
+ const pauseForNative=(id:string)=>{
+  try{stopVocabClipAudio();}catch{}
+  try{if('speechSynthesis' in window)window.speechSynthesis.cancel();}catch{}
+  return playbackController.pauseForHandoff(id);
+ };
  page.__cadencePauseForNative=pauseForNative;
+ page.__cadenceRegisteredMedia=()=>registeredPlaybackMedia();
  let disposed=false;const handles:PluginListenerHandle[]=[];
  const initialActor=learningSnapshot().actorId;
  sessionLearning=null;learningOwner=undefined;creditedEnds.clear();
@@ -95,5 +107,5 @@ export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
   else if(!activityPaused) reclaim();
  };
  document.addEventListener('visibilitychange',visibility);
- return ()=>{disposed=true;if(page.__cadencePauseForNative===pauseForNative)delete page.__cadencePauseForNative;unsubscribe();document.removeEventListener('visibilitychange',visibility);for(const h of handles)void h.remove();};
+ return ()=>{disposed=true;if(page.__cadencePauseForNative===pauseForNative)delete page.__cadencePauseForNative;if(page.__cadenceRegisteredMedia)delete page.__cadenceRegisteredMedia;unsubscribe();document.removeEventListener('visibilitychange',visibility);for(const h of handles)void h.remove();};
 }

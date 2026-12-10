@@ -1,5 +1,5 @@
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
-import { stopPlayback } from "../features/native/backgroundPlayback";
+import { isWebPlaybackSuspended, stopPlayback } from "../features/native/backgroundPlayback";
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate, useSearchParams } from "react-router";
@@ -384,6 +384,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
       if (selected.id && t > 1) rememberPlaybackPosition(`course:${selected.id}`, t);
       if (!seekArmedRef.current) return;
       if (loopSentence && lockedCueId) {
+        if (isWebPlaybackSuspended()) return;
         const locked = cues.find((item) => item.id === lockedCueId);
         if (locked && t >= locked.endSec - 0.05 && audioRef.current && !audioRef.current.paused) {
           audioRef.current.currentTime = locked.startSec + 0.01;

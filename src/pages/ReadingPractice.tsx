@@ -1,6 +1,7 @@
 import { useSearchParams } from "react-router";
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
-import { stopPlayback } from "../features/native/backgroundPlayback";
+import { isWebPlaybackSuspended, stopPlayback } from "../features/native/backgroundPlayback";
+import { registerPlaybackMedia, unregisterPlaybackMedia } from "../features/native/mediaRegistry";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { CloseIcon } from "../components/ui/navigationIcons";
@@ -467,6 +468,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     const player = audioRef.current;
     audioRef.current = null;
     if (player) {
+      unregisterPlaybackMedia(player);
       player.ontimeupdate = null;
       player.onseeked = null;
       player.onplay = null;
@@ -508,6 +510,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     if (existing) stopAudio();
 
     const player = new Audio(data.audioUrl);
+    registerPlaybackMedia(player);
     player.preload = "metadata";
     player.playbackRate = audioRateRef.current;
     player.ontimeupdate = () => syncCueFromPlayer(player);

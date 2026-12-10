@@ -96,3 +96,26 @@ test('cancelled pause acknowledgement restores its matching foreground player, n
  assert.equal(await c.resumeCancelledHandoff(id),true);assert.equal(m.paused,false);assert.equal(c.media,m);
  c.pauseForHandoff(id);await c.start({...m},[item('b')],0);assert.equal(await c.resumeCancelledHandoff(id),false);assert.equal(c.state.items[0].id,'b');
 });
+
+test('pause acknowledgement silences orphan registered media beside the session player',async()=>{
+ const registryCompiled=await build({entryPoints:['src/features/native/mediaRegistry.ts'],bundle:true,platform:'node',format:'esm',write:false});
+ await writeFile(path.join(dir,'registry.mjs'),registryCompiled.outputFiles[0].text);
+ const {registerPlaybackMedia,unregisterPlaybackMedia,silenceAllWebMedia}=await import('file:///' + path.join(dir,'registry.mjs').replaceAll('\\','/'));
+ const {c,m}=fixture();await c.start(m,[item('a')],0);const id=c.state.sessionId;
+ const orphan={currentTime:9,duration:30,playbackRate:1,paused:false,muted:false,pause(){this.paused=true;},async play(){this.paused=false;}};
+ registerPlaybackMedia(/** @type {any} */(orphan));
+ const sample=c.pauseForHandoff(id);
+ assert.equal(sample.paused,true);assert.equal(m.paused,true);assert.equal(orphan.paused,true);assert.equal(orphan.muted,true);
+ unregisterPlaybackMedia(/** @type {any} */(orphan));
+ assert.equal(silenceAllWebMedia().paused,true);
+});
+
+test('silenceAllWebMedia stays unpaused when one registered player refuses to pause',async()=>{
+ const registryCompiled=await build({entryPoints:['src/features/native/mediaRegistry.ts'],bundle:true,platform:'node',format:'esm',write:false});
+ await writeFile(path.join(dir,'registry-stuck.mjs'),registryCompiled.outputFiles[0].text);
+ const {registerPlaybackMedia,unregisterPlaybackMedia,silenceAllWebMedia}=await import('file:///' + path.join(dir,'registry-stuck.mjs').replaceAll('\\','/'));
+ const stuck={paused:false,currentTime:0,playbackRate:1,muted:false,pause(){}};
+ registerPlaybackMedia(/** @type {any} */(stuck));
+ assert.equal(silenceAllWebMedia().paused,false);
+ unregisterPlaybackMedia(/** @type {any} */(stuck));
+});

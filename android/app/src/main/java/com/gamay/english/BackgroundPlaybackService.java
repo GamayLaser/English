@@ -4,6 +4,8 @@ import android.app.*;
 import android.content.*;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
+import android.media.AudioFocusRequest;
+import android.media.AudioManager;
 import android.media.MediaMetadata;
 import android.media.session.MediaSession;
 import android.media.session.PlaybackState;
@@ -36,6 +38,8 @@ public class BackgroundPlaybackService extends Service {
     private int ensureGeneration, ensureAttempts;
     private boolean loopRestarting;
     private long diagnosticUntil, lastDiagnostic;
+    private AudioFocusRequest probeFocusRequest;
+    private boolean handoffPlayIntent;
     private void diagnose(String event) {
         if (player == null) return;
         android.util.Log.i("CadencePlayback", event + " owner=" + state.optString("owner")
@@ -61,6 +65,7 @@ public class BackgroundPlaybackService extends Service {
         }
     }
     void prepareHandoff(String id) { pendingHandoff = id; }
+    boolean handoffPending() { return pendingHandoff != null; }
     /** Position read from the page element at the moment it is paused. Ignored after native playback starts. */
     void applyHandoffSample(String id, double position, double rate) {
         if (!active() || !id.equals(state.optString("sessionId")) || nativeOwner()) return;
@@ -79,7 +84,33 @@ public class BackgroundPlaybackService extends Service {
         }
         if (pos >= end - 40) { loopRestarting = true; player.seekTo(start); }
     }
-    void cancelHandoff() { pendingHandoff = null; }
+    void cancelHandoff() { pendingHandoff = null; abandonProbeFocus(); }
+    /** Briefly steal MEDIA focus so Chromium must drop it before ExoPlayer starts. */
+    boolean probeWebFocusReleased() {
+        AudioManager am = getSystemService(AudioManager.class);
+        if (am == null) return true;
+        abandonProbeFocus();
+        android.media.AudioAttributes attrs = new android.media.AudioAttributes.Builder()
+            .setUsage(android.media.AudioAttributes.USAGE_MEDIA)
+            .setContentType(android.media.AudioAttributes.CONTENT_TYPE_SPEECH)
+            .build();
+        probeFocusRequest = new AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN)
+            .setAudioAttributes(attrs)
+            .setOnAudioFocusChangeListener(change -> {})
+            .setAcceptsDelayedFocusGain(false)
+            .build();
+        int result = am.requestAudioFocus(probeFocusRequest);
+        boolean granted = result == AudioManager.AUDIOFOCUS_REQUEST_GRANTED;
+        diagnose("focus-probe-" + (granted ? "granted" : "denied"));
+        // Keep focus until enter() so Chromium cannot reclaim during the gap; enter abandons before ExoPlayer requests its own.
+        return granted;
+    }
+    private void abandonProbeFocus() {
+        if (probeFocusRequest == null) return;
+        AudioManager am = getSystemService(AudioManager.class);
+        if (am != null) am.abandonAudioFocusRequest(probeFocusRequest);
+        probeFocusRequest = null;
+    }
     private Bitmap artwork;
     private String artworkKey = "";
     private final java.util.concurrent.ExecutorService artExecutor = java.util.concurrent.Executors.newSingleThreadExecutor();
@@ -122,14 +153,15 @@ public class BackgroundPlaybackService extends Service {
         @Override public void run() {
             if (nativeOwner() && player != null) {
                 long now = android.os.SystemClock.elapsedRealtime();
-                if (now < diagnosticUntil && now - lastDiagnostic >= 1000) {
+                if (now < diagnosticUntil && now - lastDiagnostic >= 750) {
                     lastDiagnostic = now;
                     if (player.getVolume() < 0.99f) player.setVolume(1f);
-                    // First-handoff recover: focus loss after a brief audible start leaves play intent
-                    // true while output is silent; re-assert play while the diagnostic window is open.
-                    if (state.optBoolean("playing") && !player.isPlaying()
-                        && player.getPlaybackSuppressionReason() != Player.PLAYBACK_SUPPRESSION_REASON_NONE) {
+                    // Recover silent-but-advancing and permanent focus loss during the post-handoff window.
+                    boolean wantPlay = handoffPlayIntent || state.optBoolean("playing");
+                    if (wantPlay && !player.isPlaying()) {
                         diagnose("handoff-refocus");
+                        put(state, "playing", true);
+                        player.setVolume(1f);
                         player.play();
                     }
                     diagnose("handoff-observe");
@@ -210,7 +242,9 @@ public class BackgroundPlaybackService extends Service {
                 }
                 @Override public void onPlayerError(PlaybackException error) { if (player != ownedPlayer) return; put(state, "error", "无法播放此媒体（" + error.errorCode + "）"); put(state, "playing", false); publish(); }
             });
-            diagnosticUntil = android.os.SystemClock.elapsedRealtime() + 15000;
+            handoffPlayIntent = state.optBoolean("playing");
+            diagnosticUntil = android.os.SystemClock.elapsedRealtime() + 30000;
+            abandonProbeFocus();
             loadCurrent(); snapshotPlayer(); updateCard(true); scheduleEnsurePlaying(); diagnose("handoff-start");
         } catch (Exception error) { releasePlayer(); put(state, "owner", "web"); state.remove("buffering"); put(state, "error", "无法启动后台播放"); put(state, "playing", false); }
         ensureAttempts = 0; loopRestarting = false;
@@ -251,8 +285,8 @@ public class BackgroundPlaybackService extends Service {
         if (player == null) return;
         diagnose("command-" + action);
         switch (action) {
-            case "play": state.remove("error"); updateCard(true); player.play(); break;
-            case "pause": player.pause(); break;
+            case "play": handoffPlayIntent = true; state.remove("error"); updateCard(true); player.play(); break;
+            case "pause": handoffPlayIntent = false; player.pause(); break;
             case "next": move(1); break;
             case "previous": move(-1); break;
             case "seek":
@@ -309,7 +343,7 @@ public class BackgroundPlaybackService extends Service {
     private void releasePlayer() {
         checkpointActivity(true); ensureGeneration++; changing = true;
         if (player != null) { player.release(); player = null; }
-        changing = false; pendingHandoff = null; loopRestarting = false; ensureAttempts = 0; syncWakeLock();
+        changing = false; pendingHandoff = null; loopRestarting = false; ensureAttempts = 0; handoffPlayIntent = false; abandonProbeFocus(); syncWakeLock();
     }
     private void publish() {
         put(state, "sequence", ++sequence); syncWakeLock(); updateCard(false);

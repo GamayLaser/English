@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { Directory, Filesystem } from '@capacitor/filesystem';
 import { isAndroidApp, resolveApiUrl } from './nativeApp';
 import { isNativeActivityPaused, playbackController as controller, reportPlaybackError } from './backgroundPlayback';
+import { registerPlaybackMedia, unregisterPlaybackMedia } from './mediaRegistry';
 import type { PlaybackState, PlaybackTrack } from './backgroundPlaybackController';
 import { loadOfflineCatalog } from '../media/offlineCatalog';
 import { findOfflineMediaRecord, normalizeRemoteKey } from '../media/offlineMediaStore';
@@ -37,12 +38,12 @@ export function useBackgroundMedia(options:BackgroundMediaOptions){
    try{if(await controller.attach(m,track.id)){latest.current.onRestore?.(controller.state);m.dispatchEvent(new Event('timeupdate'));}}finally{restoring=false;}
   };
   const bind=()=>{
-   const m=latest.current.media();if(m===bound)return;if(bound){void controller.detach(bound,true).catch(reportPlaybackError);remove();}bound=m;if(!m)return;
+   const m=latest.current.media();if(m===bound)return;if(bound){unregisterPlaybackMedia(bound);void controller.detach(bound,true).catch(reportPlaybackError);remove();}bound=m;if(!m)return;registerPlaybackMedia(m);
    const play=async()=>{
-    if(isNativeActivityPaused()||(window as Window&{__cadenceActivityPaused?:boolean}).__cadenceActivityPaused||document.visibilityState==='hidden'){m.pause();return;}
+    if(isNativeActivityPaused()||(window as Window&{__cadenceActivityPaused?:boolean}).__cadenceActivityPaused||document.visibilityState==='hidden'||controller.state.owner==='native'){m.pause();return;}
     if(restoring)return;const current=++ticket;
     if(controller.media===m&&controller.state.owner==='web'){await controller.mirror(m,{loop:latest.current.loop,autoAdvance:latest.current.autoAdvance??false});return;}
-    const intent=++playbackIntent;const revision=controller.revision;m.pause();
+    const intent=++playbackIntent;const revision=controller.revision;m.pause();try{m.muted=false;}catch{}
     try{const {tracks,index}=await playlist(options.source);if(disposed||current!==ticket||intent!==playbackIntent||revision!==controller.revision)return;await controller.start(m,tracks,index,{loop:latest.current.loop,autoAdvance:latest.current.autoAdvance??false});if(disposed||current!==ticket||intent!==playbackIntent)return;restoring=true;try{await m.play();}finally{restoring=false;}}catch(e){reportPlaybackError(e);}
    };
    let lastPositionMirror=0;
@@ -64,13 +65,14 @@ export function useBackgroundMedia(options:BackgroundMediaOptions){
     const s=(event as CustomEvent<PlaybackState>).detail;
     if(s.owner!=='native')return;
     const m=latest.current.media();if(!m)return;
-    // Do not seek this element while native audio is playing. A background seek reopens the file and takes focus back.
+    // Do not seek/play this element while native audio is playing. A background seek reopens the file and takes focus back.
+    try{m.muted=true;}catch{}
     if(!m.paused)m.pause();
   };
   const state=()=>{bind();void restored().catch(reportPlaybackError);};
   window.addEventListener('background-playback-state',syncNative);
   window.addEventListener('background-playback-state',state);window.addEventListener('background-media-created',bind);
-  return ()=>{disposed=true;++ticket;clearInterval(timer);window.removeEventListener('background-playback-state',syncNative);window.removeEventListener('background-playback-state',state);window.removeEventListener('background-media-created',bind);remove();if(bound)void controller.detach(bound,true).catch(reportPlaybackError);};
+  return ()=>{disposed=true;++ticket;clearInterval(timer);window.removeEventListener('background-playback-state',syncNative);window.removeEventListener('background-playback-state',state);window.removeEventListener('background-media-created',bind);remove();if(bound){unregisterPlaybackMedia(bound);void controller.detach(bound,true).catch(reportPlaybackError);}};
  },[options.source]);
  useEffect(()=>{const m=options.media();if(m)void controller.mirror(m,{loop:options.loop,autoAdvance:options.autoAdvance??false}).catch(reportPlaybackError);},[options.loop?.start,options.loop?.end]);
 }

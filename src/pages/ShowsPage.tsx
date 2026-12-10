@@ -1,7 +1,7 @@
 import { PlaybackRouteRequest } from "../features/native/playbackRouteRequest";
 import { useSearchParams } from "react-router";
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
-import { stopPlayback } from "../features/native/backgroundPlayback";
+import { isWebPlaybackSuspended, stopPlayback } from "../features/native/backgroundPlayback";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
 import type { VocabEntry } from "@shared/schemas";
@@ -450,8 +450,10 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           setActiveCueIndex(idx);
         }
         if (loopSentence && lockedCue && t >= lockedCue.endSec) {
-          el.currentTime = lockedCue.startSec;
-          void el.play().catch(() => {});
+          if (!isWebPlaybackSuspended()) {
+            el.currentTime = lockedCue.startSec;
+            void el.play().catch(() => {});
+          }
         }
       }
       rafId = window.requestAnimationFrame(tick);
@@ -474,6 +476,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       setActiveCueIndex(idx);
     }
     if (loopSentence && lockedCue && t >= lockedCue.endSec) {
+      if (isWebPlaybackSuspended()) return;
       el.currentTime = lockedCue.startSec;
       void el.play().catch(() => {});
     }

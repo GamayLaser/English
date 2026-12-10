@@ -2,6 +2,7 @@ import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { resolveMediaUrl } from "../media/mediaUrl";
 import { resolveApiUrl } from "../native/nativeApp";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
+import { registerPlaybackMedia, unregisterPlaybackMedia } from "../native/mediaRegistry";
 
 export type VocabMode = "word" | "phrase" | "sentence";
 
@@ -308,6 +309,7 @@ export function preloadVocabEntryAudio(
   if (!vocabClipAudio) {
     vocabClipAudio = new Audio();
     vocabClipAudio.preload = "auto";
+    registerPlaybackMedia(vocabClipAudio);
   }
   if (vocabClipAudio.src !== targetHref) {
     vocabClipAudio.src = resolved;
@@ -340,6 +342,7 @@ export function playVocabEntryAudio(
   if (!vocabClipAudio) {
     vocabClipAudio = new Audio();
     vocabClipAudio.preload = "auto";
+    registerPlaybackMedia(vocabClipAudio);
   }
 
   const audio = vocabClipAudio;
