@@ -77,3 +77,22 @@ test('terminal snapshots invalidate queued mirrors before they can revive stoppe
  await pending;
  assert.equal(calls.filter(x=>x==='mirror').length,writes);assert.equal(c.state.sessionId,'');assert.equal(c.media,null);
 });
+
+test('pause acknowledgement covers detached novel audio without erasing play intent or sending stale mirrors',async()=>{
+ const {c,m,calls}=fixture();await c.start(m,[item('a')],0);const id=c.state.sessionId;
+ m.currentTime=27;m.pause=function(){this.paused=true;void c.mirror(this);};const queued=c.mirror(m);const writes=calls.filter(x=>x==='mirror').length;
+ const sample=c.pauseForHandoff(id);await queued;
+ assert.deepEqual(sample,{sessionId:id,position:27,rate:1.5,paused:true});assert.equal(m.paused,true);assert.equal(c.state.playing,true);assert.equal(c.media,null);assert.equal(calls.filter(x=>x==='mirror').length,writes);
+ assert.equal(c.pauseForHandoff('old-session'),null);
+});
+
+test('refused foreground claim never restarts DOM audio while native retains ownership',async()=>{
+ const {c,m,bridge}=fixture();await c.start(m,[item('a')],0);await c.detach(m);const native={...c.state,sequence:5};bridge.takeForeground=async()=>native;
+ assert.equal(await c.attach(m,'a'),false);assert.equal(m.paused,true);assert.equal(c.media,null);assert.equal(c.state.owner,'native');
+});
+
+test('cancelled pause acknowledgement restores its matching foreground player, never a newer session',async()=>{
+ const {c,m}=fixture();await c.start(m,[item('a')],0);const id=c.state.sessionId;c.pauseForHandoff(id);
+ assert.equal(await c.resumeCancelledHandoff(id),true);assert.equal(m.paused,false);assert.equal(c.media,m);
+ c.pauseForHandoff(id);await c.start({...m},[item('b')],0);assert.equal(await c.resumeCancelledHandoff(id),false);assert.equal(c.state.items[0].id,'b');
+});

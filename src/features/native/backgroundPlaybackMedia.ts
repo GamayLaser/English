@@ -39,6 +39,7 @@ export function useBackgroundMedia(options:BackgroundMediaOptions){
   const bind=()=>{
    const m=latest.current.media();if(m===bound)return;if(bound){void controller.detach(bound,true).catch(reportPlaybackError);remove();}bound=m;if(!m)return;
    const play=async()=>{
+    if(isNativeActivityPaused()||(window as Window&{__cadenceActivityPaused?:boolean}).__cadenceActivityPaused||document.visibilityState==='hidden'){m.pause();return;}
     if(restoring)return;const current=++ticket;
     if(controller.media===m&&controller.state.owner==='web'){await controller.mirror(m,{loop:latest.current.loop,autoAdvance:latest.current.autoAdvance??false});return;}
     const intent=++playbackIntent;const revision=controller.revision;m.pause();

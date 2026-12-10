@@ -108,6 +108,9 @@ public class BackgroundPlaybackServiceTest {
             await(() -> "native".equals(snapshot().getString("owner")));
             double position = snapshot().getDouble("position");
             awaitProgress("ci-lifecycle", position, .7);
+            js(activity, "window.Capacitor.nativePromise('BackgroundPlayback','takeForeground',{sessionId:'ci-lifecycle'}).then(s=>window._ciRejectedOwner=s.owner)");
+            await(() -> "\"native\"".equals(js(activity,"window._ciRejectedOwner")));
+            assertEquals("background page cannot steal playback", "native", snapshot().getString("owner"));
             assertTrue("actual native playing interval journal", snapshot().getJSONArray("activityIntervals").length() > 0);
             // Warm notification launches the Activity, but native retains sound until ready-page claim.
             MediaController controller = main(() -> new MediaController(context, BackgroundPlaybackService.current.mediaToken()));
@@ -121,6 +124,28 @@ public class BackgroundPlaybackServiceTest {
         } finally {
             js(activity, "if(window._ciAudio){_ciAudio.pause();_ciAudio.remove()}");
             main(() -> { if (BackgroundPlaybackService.current != null) BackgroundPlaybackService.current.stopSession(null); BackgroundPlaybackService.openRoute = null; activity.finish(); return null; });
+        }
+    }
+    @Test public void slowPauseAcknowledgementIncludesDetachedAudioBeforeNativeStarts() throws Exception {
+        File f=wav();
+        MainActivity activity=(MainActivity)instrumentation.startActivitySync(new Intent(context,MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+        try {
+            readyContent(activity);
+            main(() -> { activity.getBridge().getWebView().getSettings().setMediaPlaybackRequiresUserGesture(false);return null; });
+            String local="https://localhost/_capacitor_file_"+f.getAbsolutePath();
+            js(activity,"window._ciDetached=new Audio("+JSONObject.quote(local)+");_ciDetached.play().then(()=>window._ciDetachedPlaying=true)");
+            await(() -> "true".equals(js(activity,"!!window._ciDetachedPlaying&&_ciDetached.currentTime>0.2")));
+            JSONObject s=state(f,"ci-delayed");
+            js(activity,"window.__cadencePauseForNative=function(id){var end=performance.now()+900;while(performance.now()<end){};_ciDetached.pause();return {sessionId:id,position:_ciDetached.currentTime,rate:1,paused:_ciDetached.paused}};window.Capacitor.nativePromise('BackgroundPlayback','setState',"+s+").then(()=>window.Capacitor.nativePromise('BackgroundPlayback','enterBackground',{sessionId:'ci-delayed'}))");
+            await(() -> "ci-delayed".equals(snapshot().optString("sessionId")));
+            Thread.sleep(500);
+            assertEquals("must wait for detached audio pause, not the old 350ms timer","web",snapshot().getString("owner"));
+            await(() -> "native".equals(snapshot().optString("owner")));
+            assertEquals("true",js(activity,"_ciDetached.paused"));
+            double position=snapshot().getDouble("position");awaitProgress("ci-delayed",position,.7);
+        } finally {
+            js(activity,"if(window._ciDetached)_ciDetached.pause();delete window.__cadencePauseForNative");
+            main(() -> {if(BackgroundPlaybackService.current!=null)BackgroundPlaybackService.current.stopSession(null);activity.finish();return null;});
         }
     }
     @Test public void backgroundPlaybackAndSystemTransportsPreserveCache() throws Exception {

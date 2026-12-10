@@ -35,6 +35,15 @@ public class BackgroundPlaybackService extends Service {
     private PowerManager.WakeLock wakeLock;
     private int ensureGeneration, ensureAttempts;
     private boolean loopRestarting;
+    private long diagnosticUntil, lastDiagnostic;
+    private void diagnose(String event) {
+        if (player == null) return;
+        android.util.Log.i("CadencePlayback", event + " owner=" + state.optString("owner")
+            + " position=" + player.getCurrentPosition() + " state=" + player.getPlaybackState()
+            + " requested=" + player.getPlayWhenReady() + " playing=" + player.isPlaying()
+            + " suppression=" + player.getPlaybackSuppressionReason() + " volume=" + player.getVolume()
+            + " audioSession=" + player.getAudioSessionId());
+    }
     private final java.util.ArrayList<JSONObject> activityIntervals = new java.util.ArrayList<>();
     private JSONObject interval;
     private void checkpointActivity(boolean close) {
@@ -112,6 +121,19 @@ public class BackgroundPlaybackService extends Service {
     private final Runnable tick = new Runnable() {
         @Override public void run() {
             if (nativeOwner() && player != null) {
+                long now = android.os.SystemClock.elapsedRealtime();
+                if (now < diagnosticUntil && now - lastDiagnostic >= 1000) {
+                    lastDiagnostic = now;
+                    if (player.getVolume() < 0.99f) player.setVolume(1f);
+                    // First-handoff recover: focus loss after a brief audible start leaves play intent
+                    // true while output is silent; re-assert play while the diagnostic window is open.
+                    if (state.optBoolean("playing") && !player.isPlaying()
+                        && player.getPlaybackSuppressionReason() != Player.PLAYBACK_SUPPRESSION_REASON_NONE) {
+                        diagnose("handoff-refocus");
+                        player.play();
+                    }
+                    diagnose("handoff-observe");
+                }
                 snapshotPlayer();
                 applyLoop();
                 publish();
@@ -188,7 +210,8 @@ public class BackgroundPlaybackService extends Service {
                 }
                 @Override public void onPlayerError(PlaybackException error) { if (player != ownedPlayer) return; put(state, "error", "无法播放此媒体（" + error.errorCode + "）"); put(state, "playing", false); publish(); }
             });
-            loadCurrent(); snapshotPlayer(); updateCard(true); scheduleEnsurePlaying();
+            diagnosticUntil = android.os.SystemClock.elapsedRealtime() + 15000;
+            loadCurrent(); snapshotPlayer(); updateCard(true); scheduleEnsurePlaying(); diagnose("handoff-start");
         } catch (Exception error) { releasePlayer(); put(state, "owner", "web"); state.remove("buffering"); put(state, "error", "无法启动后台播放"); put(state, "playing", false); }
         ensureAttempts = 0; loopRestarting = false;
         publish(); return snapshot();
@@ -198,7 +221,7 @@ public class BackgroundPlaybackService extends Service {
         JSONObject loop = state.optJSONObject("loop");
         if (loop != null && (state.optDouble("position") < loop.optDouble("start") || state.optDouble("position") >= loop.optDouble("end"))) put(state, "position", loop.optDouble("start"));
         player.setMediaItem(MediaItem.fromUri(item().optString("uri")), (long)(state.optDouble("position") * 1000));
-        player.setPlaybackSpeed((float)state.optDouble("rate", 1)); player.prepare(); player.setPlayWhenReady(play); changing = false;
+        player.setPlaybackSpeed((float)state.optDouble("rate", 1)); player.setVolume(1f); player.prepare(); player.setPlayWhenReady(play); changing = false;
     }
     JSONObject take(String id) {
         if (active() && state.optString("sessionId").equals(id) && nativeOwner()) { snapshotPlayer(); releasePlayer(); put(state, "owner", "web"); state.remove("buffering"); publish(); }
@@ -226,6 +249,7 @@ public class BackgroundPlaybackService extends Service {
         if ("stop".equals(action)) { stopSession(null); return; }
         if (!nativeOwner()) { sendCommand(action, position); return; }
         if (player == null) return;
+        diagnose("command-" + action);
         switch (action) {
             case "play": state.remove("error"); updateCard(true); player.play(); break;
             case "pause": player.pause(); break;

@@ -50,6 +50,9 @@ export function reportPlaybackError(error:unknown){lastError=error instanceof Er
 /** Install after workspace activation. Importing this bridge has no DOM/storage side effects. */
 export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
  if(!isAndroidApp())return ()=>{};
+ const page=window as Window&{__cadencePauseForNative?:(id:string)=>ReturnType<PlaybackController['pauseForHandoff']>};
+ const pauseForNative=(id:string)=>playbackController.pauseForHandoff(id);
+ page.__cadencePauseForNative=pauseForNative;
  let disposed=false;const handles:PluginListenerHandle[]=[];
  const initialActor=learningSnapshot().actorId;
  sessionLearning=null;learningOwner=undefined;creditedEnds.clear();
@@ -84,7 +87,7 @@ export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
   const request=await BackgroundPlayback.consumeOpenRequest();open(request.route);
   if(disposed)for(const h of handles)void h.remove();
  };
- function reclaim(){void BackgroundPlayback.getState().then(s=>{playbackController.hydrate(s);playbackController.accept(s);saveProgress(s);const route=s.items[s.index]?.route;if(route&&s.owner==='native'&&location.pathname===route.split('?')[0])open(route);window.dispatchEvent(new CustomEvent('background-playback-state',{detail:s}));}).catch(reportPlaybackError);}
+ function reclaim(){void BackgroundPlayback.getState().then(async s=>{playbackController.hydrate(s);playbackController.accept(s);saveProgress(s);if(s.owner==='web'&&!activityPaused&&document.visibilityState==='visible')await playbackController.resumeCancelledHandoff(s.sessionId);const route=s.items[s.index]?.route;if(route&&s.owner==='native'&&location.pathname===route.split('?')[0])open(route);window.dispatchEvent(new CustomEvent('background-playback-state',{detail:s}));}).catch(reportPlaybackError);}
  void listen().catch(reportPlaybackError);
  const visibility=()=>{
   // Activity onPause already hands off on Android; a second detach races with native audio focus.
@@ -92,5 +95,5 @@ export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
   else if(!activityPaused) reclaim();
  };
  document.addEventListener('visibilitychange',visibility);
- return ()=>{disposed=true;unsubscribe();document.removeEventListener('visibilitychange',visibility);for(const h of handles)void h.remove();};
+ return ()=>{disposed=true;if(page.__cadencePauseForNative===pauseForNative)delete page.__cadencePauseForNative;unsubscribe();document.removeEventListener('visibilitychange',visibility);for(const h of handles)void h.remove();};
 }
