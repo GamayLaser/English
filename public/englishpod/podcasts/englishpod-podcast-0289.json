@@ -59,1827 +59,2143 @@
       "paragraphIndex": 0,
       "startSec": 1.04,
       "endSec": 3.34,
-      "text": "Hello everyone and welcome to EnglishPod."
+      "text": "Hello everyone and welcome to EnglishPod.",
+      "zh": "大家好，欢迎收听 EnglishPod。"
     },
     {
       "id": "englishpod-podcast-0289-1",
       "paragraphIndex": 0,
       "startSec": 3.42,
       "endSec": 4.04,
-      "text": "My name is Marco."
+      "text": "My name is Marco.",
+      "zh": "我是马可。"
     },
     {
       "id": "englishpod-podcast-0289-2",
       "paragraphIndex": 0,
       "startSec": 4.4,
       "endSec": 10.06,
-      "text": "My name is Catherine and today we have part 7 of our series all about giving a presentation in English."
+      "text": "My name is Catherine and today we have part 7 of our series all about giving a presentation in English.",
+      "zh": "我是凯瑟琳，今天是「用英语做演讲」系列的第七讲。"
     },
     {
       "id": "englishpod-podcast-0289-3",
       "paragraphIndex": 0,
       "startSec": 10.42,
       "endSec": 14.7,
-      "text": "That's right, so obviously not every presentation is going to go perfectly."
+      "text": "That's right, so obviously not every presentation is going to go perfectly.",
+      "zh": "没错，显而易见，演讲不可能场场都一帆风顺。"
     },
     {
       "id": "englishpod-podcast-0289-4",
       "paragraphIndex": 0,
       "startSec": 14.96,
       "endSec": 22.06,
-      "text": "Sometimes we do have some problems and on this occasion we're going to take a look at tech problems and how to handle them."
+      "text": "Sometimes we do have some problems and on this occasion we're going to take a look at tech problems and how to handle them.",
+      "zh": "有时会出点状况，这一次我们就来看看技术故障，以及该怎么应对。"
     },
     {
       "id": "englishpod-podcast-0289-5",
       "paragraphIndex": 0,
       "startSec": 22.38,
       "endSec": 27.78,
-      "text": "That's right, so you're going to learn some great ways to discuss and to explain technical problems."
+      "text": "That's right, so you're going to learn some great ways to discuss and to explain technical problems.",
+      "zh": "对，你会学到不少讨论、解释技术问题的好说法。"
     },
     {
       "id": "englishpod-podcast-0289-6",
       "paragraphIndex": 1,
       "startSec": 27.82,
       "endSec": 29.22,
-      "text": "Let's take a listen to our dialogue."
+      "text": "Let's take a listen to our dialogue.",
+      "zh": "我们先来听对话。"
     },
     {
       "id": "englishpod-podcast-0289-7",
       "paragraphIndex": 1,
       "startSec": 34.6,
       "endSec": 39.14,
-      "text": "Okay, so if we could dim the lights, Jonathan, we can kick off with the first TV advert."
+      "text": "Okay, so if we could dim the lights, Jonathan, we can kick off with the first TV advert.",
+      "zh": "好的，乔纳森，麻烦把灯调暗，我们就从第一支电视广告开始。"
     },
     {
       "id": "englishpod-podcast-0289-8",
       "paragraphIndex": 1,
       "startSec": 39.6,
       "endSec": 44.18,
-      "text": "Please note that we're still in the early days with this advert, so it might seem a bit rough around the edges."
+      "text": "Please note that we're still in the early days with this advert, so it might seem a bit rough around the edges.",
+      "zh": "请注意，这支广告还在早期阶段，看起来可能有点粗糙。"
     },
     {
       "id": "englishpod-podcast-0289-9",
       "paragraphIndex": 1,
       "startSec": 44.66,
       "endSec": 49.14,
-      "text": "Okay, so I just need to click this and the advert should pop up on the screen."
+      "text": "Okay, so I just need to click this and the advert should pop up on the screen.",
+      "zh": "好，我只要点一下这里，广告就会出现在屏幕上。"
     },
     {
       "id": "englishpod-podcast-0289-10",
       "paragraphIndex": 2,
       "startSec": 50.53,
       "endSec": 52.33,
-      "text": "Hmm, sorry about this."
+      "text": "Hmm, sorry about this.",
+      "zh": "嗯，抱歉。"
     },
     {
       "id": "englishpod-podcast-0289-11",
       "paragraphIndex": 2,
       "startSec": 52.43,
       "endSec": 53.63,
-      "text": "Bear with me a second."
+      "text": "Bear with me a second.",
+      "zh": "请稍等我一下。"
     },
     {
       "id": "englishpod-podcast-0289-12",
       "paragraphIndex": 2,
       "startSec": 54.23,
       "endSec": 55.83,
-      "text": "There seems to be a problem with the projector."
+      "text": "There seems to be a problem with the projector.",
+      "zh": "投影仪好像出了点问题。"
     },
     {
       "id": "englishpod-podcast-0289-13",
       "paragraphIndex": 2,
       "startSec": 56.71,
       "endSec": 57.39,
-      "text": "Let me see."
+      "text": "Let me see.",
+      "zh": "让我看看。"
     },
     {
       "id": "englishpod-podcast-0289-14",
       "paragraphIndex": 2,
       "startSec": 57.93,
       "endSec": 59.67,
-      "text": "Jonathan, could you lend a hand a second?"
+      "text": "Jonathan, could you lend a hand a second?",
+      "zh": "乔纳森，你能来帮一下忙吗？"
     },
     {
       "id": "englishpod-podcast-0289-15",
       "paragraphIndex": 3,
       "startSec": 65.76,
       "endSec": 68.74,
-      "text": "It looks like the projector is not recognizing the computer."
+      "text": "It looks like the projector is not recognizing the computer.",
+      "zh": "看起来投影仪识别不到电脑。"
     },
     {
       "id": "englishpod-podcast-0289-16",
       "paragraphIndex": 3,
       "startSec": 69.22,
       "endSec": 70.96,
-      "text": "Let me check the connection a second."
+      "text": "Let me check the connection a second.",
+      "zh": "让我检查一下连接。"
     },
     {
       "id": "englishpod-podcast-0289-17",
       "paragraphIndex": 3,
       "startSec": 71.92,
       "endSec": 75.76,
-      "text": "Well, the connection seems okay and the computer is running normally."
+      "text": "Well, the connection seems okay and the computer is running normally.",
+      "zh": "嗯，连接看起来没问题，电脑也运行正常。"
     },
     {
       "id": "englishpod-podcast-0289-18",
       "paragraphIndex": 3,
       "startSec": 76.46,
       "endSec": 76.8,
-      "text": "Hmm."
+      "text": "Hmm.",
+      "zh": "嗯。"
     },
     {
       "id": "englishpod-podcast-0289-19",
       "paragraphIndex": 3,
       "startSec": 77.66,
       "endSec": 78.98,
-      "text": "Okay, sorry guys."
+      "text": "Okay, sorry guys.",
+      "zh": "好的，抱歉各位。"
     },
     {
       "id": "englishpod-podcast-0289-20",
       "paragraphIndex": 3,
       "startSec": 79.14,
       "endSec": 80.68,
-      "text": "Obviously a problem with the system."
+      "text": "Obviously a problem with the system.",
+      "zh": "显然是系统出了问题。"
     },
     {
       "id": "englishpod-podcast-0289-21",
       "paragraphIndex": 4,
       "startSec": 81.16,
       "endSec": 82.92,
-      "text": "Let's just reboot and start over."
+      "text": "Let's just reboot and start over.",
+      "zh": "我们重启一下，重新开始吧。"
     },
     {
       "id": "englishpod-podcast-0289-22",
       "paragraphIndex": 4,
       "startSec": 83.08,
       "endSec": 84.82,
-      "text": "Let's see if this resolves the issue."
+      "text": "Let's see if this resolves the issue.",
+      "zh": "看看这样能不能解决问题。"
     },
     {
       "id": "englishpod-podcast-0289-23",
       "paragraphIndex": 4,
       "startSec": 88.09,
       "endSec": 89.33,
-      "text": "Right, let's try again."
+      "text": "Right, let's try again.",
+      "zh": "好，我们再试一次。"
     },
     {
       "id": "englishpod-podcast-0289-24",
       "paragraphIndex": 4,
       "startSec": 89.89,
       "endSec": 91.47,
-      "text": "No, still nothing Michael."
+      "text": "No, still nothing Michael.",
+      "zh": "不行，迈克尔，还是没反应。"
     },
     {
       "id": "englishpod-podcast-0289-25",
       "paragraphIndex": 4,
       "startSec": 91.97,
       "endSec": 94.05,
-      "text": "There might be a technical issue with the projector."
+      "text": "There might be a technical issue with the projector.",
+      "zh": "投影仪可能有技术故障。"
     },
     {
       "id": "englishpod-podcast-0289-26",
       "paragraphIndex": 4,
       "startSec": 94.67,
       "endSec": 96.51,
-      "text": "I think maybe the projector has overheated."
+      "text": "I think maybe the projector has overheated.",
+      "zh": "我觉得可能是投影仪过热了。"
     },
     {
       "id": "englishpod-podcast-0289-27",
       "paragraphIndex": 5,
       "startSec": 96.81,
       "endSec": 99.75,
-      "text": "We might need to cool it down for 10 minutes and start again."
+      "text": "We might need to cool it down for 10 minutes and start again.",
+      "zh": "我们可能需要让它冷却 10 分钟再重新开始。"
     },
     {
       "id": "englishpod-podcast-0289-28",
       "paragraphIndex": 5,
       "startSec": 100.07,
       "endSec": 101.93,
-      "text": "I'll call IT support to come over right now."
+      "text": "I'll call IT support to come over right now.",
+      "zh": "我马上叫 IT 支持过来。"
     },
     {
       "id": "englishpod-podcast-0289-29",
       "paragraphIndex": 5,
       "startSec": 102.73,
       "endSec": 107.67,
-      "text": "Okay guys, unfortunately technical problems do crop up from time to time, don't they?"
+      "text": "Okay guys, unfortunately technical problems do crop up from time to time, don't they?",
+      "zh": "好的各位，不幸的是技术问题确实会时不时出现，对吧？"
     },
     {
       "id": "englishpod-podcast-0289-30",
       "paragraphIndex": 5,
       "startSec": 108.11,
       "endSec": 109.53,
-      "text": "But it's not a huge problem."
+      "text": "But it's not a huge problem.",
+      "zh": "但这不是什么大问题。"
     },
     {
       "id": "englishpod-podcast-0289-31",
       "paragraphIndex": 5,
       "startSec": 109.67,
       "endSec": 114.8,
-      "text": "In the meantime, while the IT guys get to work on that, I can talk a little bit more about the advertising concept."
+      "text": "In the meantime, while the IT guys get to work on that, I can talk a little bit more about the advertising concept.",
+      "zh": "趁 IT 的同事处理这个，这段时间我可以再多讲讲广告的构思。"
     },
     {
       "id": "englishpod-podcast-0289-32",
       "paragraphIndex": 5,
       "startSec": 114.8,
       "endSec": 117.59,
-      "text": "And what we are looking to achieve overall with this camera."
+      "text": "And what we are looking to achieve overall with this camera.",
+      "zh": "以及我们这次活动整体上想达到什么目标。"
     },
     {
       "id": "englishpod-podcast-0289-33",
       "paragraphIndex": 6,
       "startSec": 122.77,
       "endSec": 128.79,
-      "text": "Alright, so we're back and now let's take a look at five keywords that we've picked out for you on language takeaway."
+      "text": "Alright, so we're back and now let's take a look at five keywords that we've picked out for you on language takeaway.",
+      "zh": "好，我们回来了，接下来看看 Language Takeaway 里挑出的五个关键词。"
     },
     {
       "id": "englishpod-podcast-0289-34",
       "paragraphIndex": 6,
       "startSec": 131.38,
       "endSec": 132.66,
-      "text": "Language takeaway."
+      "text": "Language takeaway.",
+      "zh": "Language Takeaway，重点词汇。"
     },
     {
       "id": "englishpod-podcast-0289-35",
       "paragraphIndex": 6,
       "startSec": 134.82,
       "endSec": 137.06,
-      "text": "Okay, so we have some phrasal verbs today."
+      "text": "Okay, so we have some phrasal verbs today.",
+      "zh": "好，今天有几个短语动词。"
     },
     {
       "id": "englishpod-podcast-0289-36",
       "paragraphIndex": 6,
       "startSec": 137.14,
       "endSec": 139.5,
-      "text": "The first one is to kick off."
+      "text": "The first one is to kick off.",
+      "zh": "第一个是 to kick off。"
     },
     {
       "id": "englishpod-podcast-0289-37",
       "paragraphIndex": 6,
       "startSec": 139.92,
       "endSec": 140.4,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0289-38",
       "paragraphIndex": 6,
       "startSec": 140.5,
       "endSec": 144.56,
-      "text": "Mr. Ford started out by saying that we can kick off the first TV advert."
+      "text": "Mr. Ford started out by saying that we can kick off the first TV advert.",
+      "zh": "福特先生一开头就说 we can kick off the first TV advert，我们可以开始放第一支电视广告。"
     },
     {
       "id": "englishpod-podcast-0289-39",
       "paragraphIndex": 7,
       "startSec": 144.9,
       "endSec": 147.88,
-      "text": "So this phrasal verb to kick off, what does it mean?"
+      "text": "So this phrasal verb to kick off, what does it mean?",
+      "zh": "那 to kick off 这个短语动词是什么意思？"
     },
     {
       "id": "englishpod-podcast-0289-40",
       "paragraphIndex": 7,
       "startSec": 148.18,
       "endSec": 149.74,
-      "text": "It means to start something."
+      "text": "It means to start something.",
+      "zh": "它的意思是「开始某件事」。"
     },
     {
       "id": "englishpod-podcast-0289-41",
       "paragraphIndex": 7,
       "startSec": 150.1,
       "endSec": 150.5,
-      "text": "Okay?"
+      "text": "Okay?",
+      "zh": "明白吗？"
     },
     {
       "id": "englishpod-podcast-0289-42",
       "paragraphIndex": 7,
       "startSec": 150.86,
       "endSec": 153.36,
-      "text": "So to kick it off means to start."
+      "text": "So to kick it off means to start.",
+      "zh": "所以 to kick it off 就是「开始」。"
     },
     {
       "id": "englishpod-podcast-0289-43",
       "paragraphIndex": 7,
       "startSec": 153.7,
       "endSec": 157.1,
-      "text": "So I can say tonight we're kicking off the party at eight o'clock."
+      "text": "So I can say tonight we're kicking off the party at eight o'clock.",
+      "zh": "比如可以说 tonight we're kicking off the party at eight o'clock，今晚八点我们开派对。"
     },
     {
       "id": "englishpod-podcast-0289-44",
       "paragraphIndex": 7,
       "startSec": 157.34,
       "endSec": 157.88,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0289-45",
       "paragraphIndex": 8,
       "startSec": 157.94,
       "endSec": 162.1,
-      "text": "Or let's kick off this new product with a big party."
+      "text": "Or let's kick off this new product with a big party.",
+      "zh": "或者 let's kick off this new product with a big party，咱们办场大派对来发布这款新品。"
     },
     {
       "id": "englishpod-podcast-0289-46",
       "paragraphIndex": 8,
       "startSec": 162.44,
       "endSec": 163.12,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0289-47",
       "paragraphIndex": 8,
       "startSec": 163.28,
       "endSec": 163.66,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0289-48",
       "paragraphIndex": 8,
       "startSec": 163.96,
       "endSec": 167.92,
-      "text": "So the Phrasal verb to kick off, you've probably also seen it in sports."
+      "text": "So the Phrasal verb to kick off, you've probably also seen it in sports.",
+      "zh": "to kick off 这个短语动词，你在体育里大概也见过。"
     },
     {
       "id": "englishpod-podcast-0289-49",
       "paragraphIndex": 8,
       "startSec": 167.92,
       "endSec": 174.7,
-      "text": "I think in soccer you have the kickoff, which is the same thing that's right, except it's a noun, so be careful with that one."
+      "text": "I think in soccer you have the kickoff, which is the same thing that's right, except it's a noun, so be careful with that one.",
+      "zh": "足球里有 the kickoff，意思一样，对，只不过它是名词，这点要留意。"
     },
     {
       "id": "englishpod-podcast-0289-50",
       "paragraphIndex": 8,
       "startSec": 174.7,
       "endSec": 177.42,
-      "text": "The kickoff is the very beginning of the game."
+      "text": "The kickoff is the very beginning of the game.",
+      "zh": "the kickoff 就是比赛的开球、开场。"
     },
     {
       "id": "englishpod-podcast-0289-51",
       "paragraphIndex": 9,
       "startSec": 177.42,
       "endSec": 178.4,
-      "text": "Okay, very good."
+      "text": "Okay, very good.",
+      "zh": "好，很好。"
     },
     {
       "id": "englishpod-podcast-0289-52",
       "paragraphIndex": 9,
       "startSec": 178.4,
       "endSec": 182.74,
-      "text": "In that same paragraph, towards the end, we see mr. Ford saying, okay."
+      "text": "In that same paragraph, towards the end, we see mr. Ford saying, okay.",
+      "zh": "同一段快结尾的地方，福特先生说了句 okay。"
     },
     {
       "id": "englishpod-podcast-0289-53",
       "paragraphIndex": 9,
       "startSec": 182.74,
       "endSec": 188.07,
-      "text": "So I just need to click this and the adwords should pop up on the screen, pop right."
+      "text": "So I just need to click this and the adwords should pop up on the screen, pop right.",
+      "zh": "so I just need to click this and the adverts should pop up on the screen，我只要点一下，广告就该出现在屏幕上，pop up。"
     },
     {
       "id": "englishpod-podcast-0289-54",
       "paragraphIndex": 9,
       "startSec": 188.07,
       "endSec": 191.93,
-      "text": "I like this verb, actually, because it makes me think of that."
+      "text": "I like this verb, actually, because it makes me think of that.",
+      "zh": "我挺喜欢这个动词，它让我联想到……"
     },
     {
       "id": "englishpod-podcast-0289-55",
       "paragraphIndex": 9,
       "startSec": 191.93,
       "endSec": 201.65,
-      "text": "But when you're using a computer and you have these little windows or these little icons, those little pictures, when something changes, they appear quickly."
+      "text": "But when you're using a computer and you have these little windows or these little icons, those little pictures, when something changes, they appear quickly.",
+      "zh": "用电脑时，那些小窗口、小图标、小图片，一有变化就「嗖」地冒出来。"
     },
     {
       "id": "englishpod-podcast-0289-56",
       "paragraphIndex": 9,
       "startSec": 201.89,
       "endSec": 205.01,
-      "text": "And that means in computer talk, it means to pop up."
+      "text": "And that means in computer talk, it means to pop up.",
+      "zh": "用电脑的行话来说，这就叫 to pop up。"
     },
     {
       "id": "englishpod-podcast-0289-57",
       "paragraphIndex": 10,
       "startSec": 205.25,
       "endSec": 205.6,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0289-58",
       "paragraphIndex": 10,
       "startSec": 205.6,
       "endSec": 207.65,
-      "text": "You obviously may be heard of this already."
+      "text": "You obviously may be heard of this already.",
+      "zh": "大家多半已经听说过。"
     },
     {
       "id": "englishpod-podcast-0289-59",
       "paragraphIndex": 10,
       "startSec": 207.79,
       "endSec": 209.25,
-      "text": "You have annoying pop ups."
+      "text": "You have annoying pop ups.",
+      "zh": "比如烦人的 pop ups，弹窗。"
     },
     {
       "id": "englishpod-podcast-0289-60",
       "paragraphIndex": 10,
       "startSec": 209.39,
       "endSec": 213.17,
-      "text": "Maybe you visit a website and all of a sudden these new windows start to open."
+      "text": "Maybe you visit a website and all of a sudden these new windows start to open.",
+      "zh": "也许你打开一个网页，突然冒出一堆新窗口。"
     },
     {
       "id": "englishpod-podcast-0289-61",
       "paragraphIndex": 10,
       "startSec": 213.47,
       "endSec": 214.37,
-      "text": "They're all advertisements."
+      "text": "They're all advertisements.",
+      "zh": "全是广告。"
     },
     {
       "id": "englishpod-podcast-0289-62",
       "paragraphIndex": 10,
       "startSec": 214.69,
       "endSec": 216.36,
-      "text": "You buy this, buy this, buy this, buy this."
+      "text": "You buy this, buy this, buy this, buy this.",
+      "zh": "买这个、买这个、买这个、买这个。"
     },
     {
       "id": "englishpod-podcast-0289-63",
       "paragraphIndex": 11,
       "startSec": 216.36,
       "endSec": 217.33,
-      "text": "Those are pop ups."
+      "text": "Those are pop ups.",
+      "zh": "那些就是 pop ups。"
     },
     {
       "id": "englishpod-podcast-0289-64",
       "paragraphIndex": 11,
       "startSec": 217.81,
       "endSec": 222.15,
-      "text": "But also you can have a pop up in a chat window, for example."
+      "text": "But also you can have a pop up in a chat window, for example.",
+      "zh": "聊天窗口里也会弹 pop up，比如消息提示。"
     },
     {
       "id": "englishpod-podcast-0289-65",
       "paragraphIndex": 11,
       "startSec": 222.85,
       "endSec": 224.65,
-      "text": "And in this case we also use it as a verb."
+      "text": "And in this case we also use it as a verb.",
+      "zh": "而这里我们是把它当动词用。"
     },
     {
       "id": "englishpod-podcast-0289-66",
       "paragraphIndex": 11,
       "startSec": 224.75,
       "endSec": 226.09,
-      "text": "It should pop up."
+      "text": "It should pop up.",
+      "zh": "It should pop up，它应该会弹出来。"
     },
     {
       "id": "englishpod-podcast-0289-67",
       "paragraphIndex": 11,
       "startSec": 226.35,
       "endSec": 227.51,
-      "text": "So to pop up."
+      "text": "So to pop up.",
+      "zh": "所以 to pop up。"
     },
     {
       "id": "englishpod-podcast-0289-68",
       "paragraphIndex": 11,
       "startSec": 227.63,
       "endSec": 228.21,
-      "text": "To appear."
+      "text": "To appear.",
+      "zh": "就是「出现」。"
     },
     {
       "id": "englishpod-podcast-0289-69",
       "paragraphIndex": 12,
       "startSec": 228.43,
       "endSec": 228.95,
-      "text": "To appear."
+      "text": "To appear.",
+      "zh": "出现。"
     },
     {
       "id": "englishpod-podcast-0289-70",
       "paragraphIndex": 12,
       "startSec": 229.39,
       "endSec": 230.27,
-      "text": "Alright very good."
+      "text": "Alright very good.",
+      "zh": "好，很好。"
     },
     {
       "id": "englishpod-podcast-0289-71",
       "paragraphIndex": 12,
       "startSec": 230.29,
       "endSec": 231.83,
-      "text": "Now obviously it didn't work."
+      "text": "Now obviously it didn't work.",
+      "zh": "显然，刚才没成功。"
     },
     {
       "id": "englishpod-podcast-0289-72",
       "paragraphIndex": 12,
       "startSec": 231.99,
       "endSec": 240.87,
-      "text": "Something was happening with the projector and Mr. Ford was going through maybe some of the problems and he said let me check the connection a second."
+      "text": "Something was happening with the projector and Mr. Ford was going through maybe some of the problems and he said let me check the connection a second.",
+      "zh": "投影仪出了问题，福特先生一一排查，说 let me check the connection a second，我检查一下连接。"
     },
     {
       "id": "englishpod-podcast-0289-73",
       "paragraphIndex": 12,
       "startSec": 241.09,
       "endSec": 242.83,
-      "text": "Well the connection seems okay."
+      "text": "Well the connection seems okay.",
+      "zh": "嗯，连接好像没问题。"
     },
     {
       "id": "englishpod-podcast-0289-74",
       "paragraphIndex": 12,
       "startSec": 243.37,
       "endSec": 247.83,
-      "text": "Okay connection is a very important noun especially when we're talking about technical things like computers."
+      "text": "Okay connection is a very important noun especially when we're talking about technical things like computers.",
+      "zh": "connection 是个很重要的名词，聊电脑这类技术话题时尤其常用。"
     },
     {
       "id": "englishpod-podcast-0289-75",
       "paragraphIndex": 13,
       "startSec": 248.29,
       "endSec": 250.03,
-      "text": "You can have an internet connection."
+      "text": "You can have an internet connection.",
+      "zh": "比如 an internet connection，网络连接。"
     },
     {
       "id": "englishpod-podcast-0289-76",
       "paragraphIndex": 13,
       "startSec": 250.33,
       "endSec": 253.71,
-      "text": "This means how you are able to use the internet."
+      "text": "This means how you are able to use the internet.",
+      "zh": "指的是你靠什么方式上网。"
     },
     {
       "id": "englishpod-podcast-0289-77",
       "paragraphIndex": 13,
       "startSec": 254.07,
       "endSec": 258.89,
-      "text": "But in this case we're talking about a projector, which makes things bigger, and a computer."
+      "text": "But in this case we're talking about a projector, which makes things bigger, and a computer.",
+      "zh": "但这里说的是投影仪——把画面放大的那个——和一台电脑。"
     },
     {
       "id": "englishpod-podcast-0289-78",
       "paragraphIndex": 13,
       "startSec": 259.33,
       "endSec": 262.25,
-      "text": "And so those things need to have a connection."
+      "text": "And so those things need to have a connection.",
+      "zh": "这两样东西之间得有个 connection，连接。"
     },
     {
       "id": "englishpod-podcast-0289-79",
       "paragraphIndex": 13,
       "startSec": 262.39,
       "endSec": 268.07,
-      "text": "They need to have a cord or something that you plug into one and to the other so that they can talk to each other."
+      "text": "They need to have a cord or something that you plug into one and to the other so that they can talk to each other.",
+      "zh": "得有根线之类的，一头插这个、一头插那个，两边才能「对上话」。"
     },
     {
       "id": "englishpod-podcast-0289-80",
       "paragraphIndex": 13,
       "startSec": 268.31,
       "endSec": 268.73,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0289-81",
       "paragraphIndex": 14,
       "startSec": 268.77,
       "endSec": 271.89,
-      "text": "So as you notice, we are using it as a noun."
+      "text": "So as you notice, we are using it as a noun.",
+      "zh": "你注意到了，这里用的是名词。"
     },
     {
       "id": "englishpod-podcast-0289-82",
       "paragraphIndex": 14,
       "startSec": 272.17,
       "endSec": 276.27,
-      "text": "They need to have the computer and the projector needs to have a connection."
+      "text": "They need to have the computer and the projector needs to have a connection.",
+      "zh": "电脑和投影仪之间得有一个 connection。"
     },
     {
       "id": "englishpod-podcast-0289-83",
       "paragraphIndex": 14,
       "startSec": 276.67,
       "endSec": 281.15,
-      "text": "So you have the verb to connect, but then you have the noun a connection."
+      "text": "So you have the verb to connect, but then you have the noun a connection.",
+      "zh": "动词是 to connect，名词是 a connection。"
     },
     {
       "id": "englishpod-podcast-0289-84",
       "paragraphIndex": 14,
       "startSec": 281.31,
       "endSec": 282.67,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0289-85",
       "paragraphIndex": 14,
       "startSec": 282.77,
       "endSec": 286.21,
-      "text": "And let's move on to another possible solution."
+      "text": "And let's move on to another possible solution.",
+      "zh": "接着看另一个可能的解决办法。"
     },
     {
       "id": "englishpod-podcast-0289-86",
       "paragraphIndex": 14,
       "startSec": 286.45,
       "endSec": 288.91,
-      "text": "Mr. Ford suggests rebooting the system."
+      "text": "Mr. Ford suggests rebooting the system.",
+      "zh": "福特先生建议 reboot 一下系统，重启系统。"
     },
     {
       "id": "englishpod-podcast-0289-87",
       "paragraphIndex": 15,
       "startSec": 289.31,
       "endSec": 289.65,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0289-88",
       "paragraphIndex": 15,
       "startSec": 289.71,
       "endSec": 297.51,
-      "text": "So the verb here to reboot is another special computer word that means to turn off and turn on again to restart."
+      "text": "So the verb here to reboot is another special computer word that means to turn off and turn on again to restart.",
+      "zh": "to reboot 是又一个电脑专用词，意思是关掉再打开、重新启动。"
     },
     {
       "id": "englishpod-podcast-0289-89",
       "paragraphIndex": 15,
       "startSec": 297.91,
       "endSec": 305.21,
-      "text": "So if I say reboot that I'm using the prefix there, which means a repetition or to do it again."
+      "text": "So if I say reboot that I'm using the prefix there, which means a repetition or to do it again.",
+      "zh": "说 reboot 时用到了前缀 re-，表示「重复、再来一次」。"
     },
     {
       "id": "englishpod-podcast-0289-90",
       "paragraphIndex": 15,
       "startSec": 305.35,
       "endSec": 309.93,
-      "text": "If I just say boot, can I say just I need to boot the computer?"
+      "text": "If I just say boot, can I say just I need to boot the computer?",
+      "zh": "那单说 boot 呢，我能不能讲 I need to boot the computer？"
     },
     {
       "id": "englishpod-podcast-0289-91",
       "paragraphIndex": 15,
       "startSec": 309.99,
       "endSec": 311.4,
-      "text": "I need to. boot up the computer."
+      "text": "I need to. boot up the computer.",
+      "zh": "要说 I need to boot up the computer，我得把电脑启动起来。"
     },
     {
       "id": "englishpod-podcast-0289-92",
       "paragraphIndex": 15,
       "startSec": 311.62,
       "endSec": 312.42,
-      "text": "Okay, boot up."
+      "text": "Okay, boot up.",
+      "zh": "嗯，boot up。"
     },
     {
       "id": "englishpod-podcast-0289-93",
       "paragraphIndex": 16,
       "startSec": 312.56,
       "endSec": 313.02,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0289-94",
       "paragraphIndex": 16,
       "startSec": 313.08,
       "endSec": 318.04,
-      "text": "So in this case, you would be talking about a computer that is off and you want to turn it on."
+      "text": "So in this case, you would be talking about a computer that is off and you want to turn it on.",
+      "zh": "这里说的是电脑原本关着，你想把它开机。"
     },
     {
       "id": "englishpod-podcast-0289-95",
       "paragraphIndex": 16,
       "startSec": 318.16,
       "endSec": 320.88,
-      "text": "So I would say, Hey, Marco, can you boot up the computer for me?"
+      "text": "So I would say, Hey, Marco, can you boot up the computer for me?",
+      "zh": "我就会说 Hey, Marco, can you boot up the computer for me，嘿马可，帮我把电脑开一下行吗？"
     },
     {
       "id": "englishpod-podcast-0289-96",
       "paragraphIndex": 16,
       "startSec": 321.38,
       "endSec": 327.16,
-      "text": "Now about using the word reboot or to boot up, it's usually for electronic things, electric things."
+      "text": "Now about using the word reboot or to boot up, it's usually for electronic things, electric things.",
+      "zh": "不管是 reboot 还是 to boot up，一般都用在电子、电器上。"
     },
     {
       "id": "englishpod-podcast-0289-97",
       "paragraphIndex": 16,
       "startSec": 327.16,
       "endSec": 330.68,
-      "text": "You wouldn't say to reboot your car or to boot up your car."
+      "text": "You wouldn't say to reboot your car or to boot up your car.",
+      "zh": "你不会说 to reboot your car、to boot up your car。"
     },
     {
       "id": "englishpod-podcast-0289-98",
       "paragraphIndex": 16,
       "startSec": 330.78,
       "endSec": 333.7,
-      "text": "No, this is for, for computers, specifically electronics."
+      "text": "No, this is for, for computers, specifically electronics.",
+      "zh": "对，这是给电脑、准确说给电子产品用的。"
     },
     {
       "id": "englishpod-podcast-0289-99",
       "paragraphIndex": 17,
       "startSec": 333.7,
       "endSec": 338.4,
-      "text": "For example, oh man, my iPhone just froze."
+      "text": "For example, oh man, my iPhone just froze.",
+      "zh": "比如，哎呀，我的 iPhone 卡死了。"
     },
     {
       "id": "englishpod-podcast-0289-100",
       "paragraphIndex": 17,
       "startSec": 338.82,
       "endSec": 339.81,
-      "text": "I need to reboot."
+      "text": "I need to reboot.",
+      "zh": "I need to reboot，我得重启一下。"
     },
     {
       "id": "englishpod-podcast-0289-101",
       "paragraphIndex": 17,
       "startSec": 339.81,
       "endSec": 341.4,
-      "text": "Okay, very good."
+      "text": "Okay, very good.",
+      "zh": "好，很好。"
     },
     {
       "id": "englishpod-podcast-0289-102",
       "paragraphIndex": 17,
       "startSec": 341.82,
       "endSec": 350.14,
-      "text": "All right, and for our last phrasal verb for today on language takeaway, we have towards the end of the dialogue, towards the end."
+      "text": "All right, and for our last phrasal verb for today on language takeaway, we have towards the end of the dialogue, towards the end.",
+      "zh": "好，Language Takeaway 今天最后一个短语动词，出现在对话快结尾的地方。"
     },
     {
       "id": "englishpod-podcast-0289-103",
       "paragraphIndex": 17,
       "startSec": 350.69,
       "endSec": 358.53,
-      "text": "Towards the end of the dialogue, Mr. Ford apologizes and says, you know what, I'm sorry, but technical problems do crop up sometimes."
+      "text": "Towards the end of the dialogue, Mr. Ford apologizes and says, you know what, I'm sorry, but technical problems do crop up sometimes.",
+      "zh": "临近结尾，福特先生道歉说，不好意思，技术问题确实偶尔会 crop up。"
     },
     {
       "id": "englishpod-podcast-0289-104",
       "paragraphIndex": 17,
       "startSec": 359.15,
       "endSec": 366.25,
-      "text": "Okay, so this verb to crop up means to appear or to happen, but not all the time."
+      "text": "Okay, so this verb to crop up means to appear or to happen, but not all the time.",
+      "zh": "嗯，to crop up 意思是「出现、发生」，但不是经常发生。"
     },
     {
       "id": "englishpod-podcast-0289-105",
       "paragraphIndex": 18,
       "startSec": 366.47,
       "endSec": 368.71,
-      "text": "So unexpectedly or occasionally."
+      "text": "So unexpectedly or occasionally.",
+      "zh": "也就是出其不意地、偶尔地。"
     },
     {
       "id": "englishpod-podcast-0289-106",
       "paragraphIndex": 18,
       "startSec": 369.59,
       "endSec": 370.13,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0289-107",
       "paragraphIndex": 18,
       "startSec": 370.31,
       "endSec": 372.83,
-      "text": "So these things do crop up sometimes."
+      "text": "So these things do crop up sometimes.",
+      "zh": "所以这类事确实会时不时 crop up。"
     },
     {
       "id": "englishpod-podcast-0289-108",
       "paragraphIndex": 18,
       "startSec": 373.11,
       "endSec": 376.81,
-      "text": "It means every once in a while this problem will happen."
+      "text": "It means every once in a while this problem will happen.",
+      "zh": "意思是隔一阵子就会出这么个问题。"
     },
     {
       "id": "englishpod-podcast-0289-109",
       "paragraphIndex": 18,
       "startSec": 377.17,
       "endSec": 379.21,
-      "text": "So can I use this for a person??"
+      "text": "So can I use this for a person??",
+      "zh": "那能用在人身上吗？"
     },
     {
       "id": "englishpod-podcast-0289-110",
       "paragraphIndex": 18,
       "startSec": 380.13,
       "endSec": 381.39,
-      "text": "You say, oh, you scared me."
+      "text": "You say, oh, you scared me.",
+      "zh": "比如你说，哎哟，你吓我一跳。"
     },
     {
       "id": "englishpod-podcast-0289-111",
       "paragraphIndex": 19,
       "startSec": 381.47,
       "endSec": 382.55,
-      "text": "You cropped up on me."
+      "text": "You cropped up on me.",
+      "zh": "You cropped up on me？能说「你突然冒出来吓我一跳」吗？"
     },
     {
       "id": "englishpod-podcast-0289-112",
       "paragraphIndex": 19,
       "startSec": 382.79,
       "endSec": 384.37,
-      "text": "No, it creeped up on me."
+      "text": "No, it creeped up on me.",
+      "zh": "不对，得说 it creeped up on me，它是悄悄凑过来的。"
     },
     {
       "id": "englishpod-podcast-0289-113",
       "paragraphIndex": 19,
       "startSec": 384.47,
       "endSec": 384.89,
-      "text": "Creeped up."
+      "text": "Creeped up.",
+      "zh": "应该是 creeped up，悄悄逼近，而不是 cropped up。"
     },
     {
       "id": "englishpod-podcast-0289-114",
       "paragraphIndex": 19,
       "startSec": 384.91,
       "endSec": 385.31,
-      "text": "Very good."
+      "text": "Very good.",
+      "zh": "很好。"
     },
     {
       "id": "englishpod-podcast-0289-115",
       "paragraphIndex": 19,
       "startSec": 385.31,
       "endSec": 387.93,
-      "text": "So we can't confuse those two, but they sound very similar."
+      "text": "So we can't confuse those two, but they sound very similar.",
+      "zh": "这两个别搞混，不过听着确实很像。"
     },
     {
       "id": "englishpod-podcast-0289-116",
       "paragraphIndex": 19,
       "startSec": 388.05,
       "endSec": 394.99,
-      "text": "They do sound similar, but to crop up is usually a problem or an event or a thing that happens."
+      "text": "They do sound similar, but to crop up is usually a problem or an event or a thing that happens.",
+      "zh": "是挺像，但 to crop up 通常指问题、事件这类发生的事。"
     },
     {
       "id": "englishpod-podcast-0289-117",
       "paragraphIndex": 20,
       "startSec": 395.81,
       "endSec": 397.39,
-      "text": "And it happens not very often."
+      "text": "And it happens not very often.",
+      "zh": "而且不常发生。"
     },
     {
       "id": "englishpod-podcast-0289-118",
       "paragraphIndex": 20,
       "startSec": 397.67,
       "endSec": 398.01,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0289-119",
       "paragraphIndex": 20,
       "startSec": 398.37,
       "endSec": 399.23,
-      "text": "Very good."
+      "text": "Very good.",
+      "zh": "很好。"
     },
     {
       "id": "englishpod-podcast-0289-120",
       "paragraphIndex": 20,
       "startSec": 399.41,
       "endSec": 403.79,
-      "text": "So I think we've taken a look at a lot of words here, specifically phrasal verbs."
+      "text": "So I think we've taken a look at a lot of words here, specifically phrasal verbs.",
+      "zh": "今天我们看了不少词，尤其是短语动词。"
     },
     {
       "id": "englishpod-podcast-0289-121",
       "paragraphIndex": 20,
       "startSec": 404.09,
       "endSec": 405.41,
-      "text": "So let's review those."
+      "text": "So let's review those.",
+      "zh": "来复习一下。"
     },
     {
       "id": "englishpod-podcast-0289-122",
       "paragraphIndex": 20,
       "startSec": 405.55,
       "endSec": 406.89,
-      "text": "Let's listen to our dialogue again."
+      "text": "Let's listen to our dialogue again.",
+      "zh": "再听一遍对话。"
     },
     {
       "id": "englishpod-podcast-0289-123",
       "paragraphIndex": 21,
       "startSec": 412.31,
       "endSec": 416.81,
-      "text": "Okay, so if we could dim the lights Jonathan, we can kick off with the first TV advert."
+      "text": "Okay, so if we could dim the lights Jonathan, we can kick off with the first TV advert.",
+      "zh": "好的，乔纳森，麻烦把灯调暗，我们就从第一支电视广告开始。"
     },
     {
       "id": "englishpod-podcast-0289-124",
       "paragraphIndex": 21,
       "startSec": 417.21,
       "endSec": 421.85,
-      "text": "Please note that we're still in the early days with this advert, so it might seem a bit rough around the edges."
+      "text": "Please note that we're still in the early days with this advert, so it might seem a bit rough around the edges.",
+      "zh": "请注意，这支广告还在早期阶段，看起来可能有点粗糙。"
     },
     {
       "id": "englishpod-podcast-0289-125",
       "paragraphIndex": 21,
       "startSec": 422.33,
       "endSec": 426.79,
-      "text": "Okay, so I just need to click this and the advert should pop up on the screen."
+      "text": "Okay, so I just need to click this and the advert should pop up on the screen.",
+      "zh": "好，我只要点一下这里，广告就会出现在屏幕上。"
     },
     {
       "id": "englishpod-podcast-0289-126",
       "paragraphIndex": 22,
       "startSec": 428.16,
       "endSec": 429.94,
-      "text": "Hmm, sorry about this."
+      "text": "Hmm, sorry about this.",
+      "zh": "嗯，抱歉。"
     },
     {
       "id": "englishpod-podcast-0289-127",
       "paragraphIndex": 22,
       "startSec": 430.08,
       "endSec": 431.32,
-      "text": "Bear with me a second."
+      "text": "Bear with me a second.",
+      "zh": "请稍等我一下。"
     },
     {
       "id": "englishpod-podcast-0289-128",
       "paragraphIndex": 22,
       "startSec": 431.86,
       "endSec": 433.52,
-      "text": "There seems to be a problem with the projector."
+      "text": "There seems to be a problem with the projector.",
+      "zh": "投影仪好像出了点问题。"
     },
     {
       "id": "englishpod-podcast-0289-129",
       "paragraphIndex": 22,
       "startSec": 434.24,
       "endSec": 435.06,
-      "text": "Let me see."
+      "text": "Let me see.",
+      "zh": "让我看看。"
     },
     {
       "id": "englishpod-podcast-0289-130",
       "paragraphIndex": 22,
       "startSec": 435.6,
       "endSec": 437.34,
-      "text": "Jonathan, could you lend a hand a second?"
+      "text": "Jonathan, could you lend a hand a second?",
+      "zh": "乔纳森，你能来帮一下忙吗？"
     },
     {
       "id": "englishpod-podcast-0289-131",
       "paragraphIndex": 23,
       "startSec": 443.43,
       "endSec": 446.39,
-      "text": "It looks like the projector is not recognizing the computer."
+      "text": "It looks like the projector is not recognizing the computer.",
+      "zh": "看起来投影仪识别不到电脑。"
     },
     {
       "id": "englishpod-podcast-0289-132",
       "paragraphIndex": 23,
       "startSec": 446.87,
       "endSec": 448.63,
-      "text": "Let me check the connection a second."
+      "text": "Let me check the connection a second.",
+      "zh": "让我检查一下连接。"
     },
     {
       "id": "englishpod-podcast-0289-133",
       "paragraphIndex": 23,
       "startSec": 449.59,
       "endSec": 453.45,
-      "text": "Well, the connection seems okay and the computer is running normally."
+      "text": "Well, the connection seems okay and the computer is running normally.",
+      "zh": "嗯，连接看起来没问题，电脑也运行正常。"
     },
     {
       "id": "englishpod-podcast-0289-134",
       "paragraphIndex": 23,
       "startSec": 454.11,
       "endSec": 454.45,
-      "text": "Hmm."
+      "text": "Hmm.",
+      "zh": "嗯。"
     },
     {
       "id": "englishpod-podcast-0289-135",
       "paragraphIndex": 23,
       "startSec": 455.31,
       "endSec": 456.65,
-      "text": "Okay, sorry guys."
+      "text": "Okay, sorry guys.",
+      "zh": "好的，抱歉各位。"
     },
     {
       "id": "englishpod-podcast-0289-136",
       "paragraphIndex": 23,
       "startSec": 456.79,
       "endSec": 458.33,
-      "text": "Obviously a problem with the system."
+      "text": "Obviously a problem with the system.",
+      "zh": "显然是系统出了问题。"
     },
     {
       "id": "englishpod-podcast-0289-137",
       "paragraphIndex": 24,
       "startSec": 458.79,
       "endSec": 460.59,
-      "text": "Let's just reboot and start over."
+      "text": "Let's just reboot and start over.",
+      "zh": "我们重启一下，重新开始吧。"
     },
     {
       "id": "englishpod-podcast-0289-138",
       "paragraphIndex": 24,
       "startSec": 460.75,
       "endSec": 462.49,
-      "text": "Let's see if this resolves the issue."
+      "text": "Let's see if this resolves the issue.",
+      "zh": "看看这样能不能解决问题。"
     },
     {
       "id": "englishpod-podcast-0289-139",
       "paragraphIndex": 24,
       "startSec": 465.62,
       "endSec": 466.98,
-      "text": "Right, let's try again."
+      "text": "Right, let's try again.",
+      "zh": "好，我们再试一次。"
     },
     {
       "id": "englishpod-podcast-0289-140",
       "paragraphIndex": 24,
       "startSec": 467.54,
       "endSec": 469.18,
-      "text": "No, still nothing, Michael."
+      "text": "No, still nothing, Michael.",
+      "zh": "不行，迈克尔，还是没反应。"
     },
     {
       "id": "englishpod-podcast-0289-141",
       "paragraphIndex": 24,
       "startSec": 469.62,
       "endSec": 471.72,
-      "text": "There might be a technical issue with the projector."
+      "text": "There might be a technical issue with the projector.",
+      "zh": "投影仪可能有技术故障。"
     },
     {
       "id": "englishpod-podcast-0289-142",
       "paragraphIndex": 24,
       "startSec": 472.34,
       "endSec": 474.18,
-      "text": "I think maybe the projector has overheated."
+      "text": "I think maybe the projector has overheated.",
+      "zh": "我觉得可能是投影仪过热了。"
     },
     {
       "id": "englishpod-podcast-0289-143",
       "paragraphIndex": 25,
       "startSec": 474.48,
       "endSec": 477.42,
-      "text": "We might need to cool it down for 10 minutes and start again."
+      "text": "We might need to cool it down for 10 minutes and start again.",
+      "zh": "我们可能需要让它冷却 10 分钟再重新开始。"
     },
     {
       "id": "englishpod-podcast-0289-144",
       "paragraphIndex": 25,
       "startSec": 477.74,
       "endSec": 479.58,
-      "text": "I'll call IT support to come over right now."
+      "text": "I'll call IT support to come over right now.",
+      "zh": "我马上叫 IT 支持过来。"
     },
     {
       "id": "englishpod-podcast-0289-145",
       "paragraphIndex": 25,
       "startSec": 480.38,
       "endSec": 485.32,
-      "text": "Okay guys, unfortunately technical problems do crop up from time to time, don't they?"
+      "text": "Okay guys, unfortunately technical problems do crop up from time to time, don't they?",
+      "zh": "好的各位，不幸的是技术问题确实会时不时出现，对吧？"
     },
     {
       "id": "englishpod-podcast-0289-146",
       "paragraphIndex": 25,
       "startSec": 485.74,
       "endSec": 487.18,
-      "text": "But it's not a huge problem."
+      "text": "But it's not a huge problem.",
+      "zh": "但这不是什么大问题。"
     },
     {
       "id": "englishpod-podcast-0289-147",
       "paragraphIndex": 25,
       "startSec": 487.36,
       "endSec": 495.42,
-      "text": "In the meantime, while the IT guys get to work on that, I can talk a little bit more about the advertising concept and what we are looking to achieve overall with this campaign."
+      "text": "In the meantime, while the IT guys get to work on that, I can talk a little bit more about the advertising concept and what we are looking to achieve overall with this campaign.",
+      "zh": "与此同时，趁 IT 人员处理这个问题，我可以多谈谈广告概念，以及我们希望通过这次活动整体实现什么目标。"
     },
     {
       "id": "englishpod-podcast-0289-148",
       "paragraphIndex": 26,
       "startSec": 500.44,
       "endSec": 501.3,
-      "text": "Alright, we're back."
+      "text": "Alright, we're back.",
+      "zh": "好，我们回来了。"
     },
     {
       "id": "englishpod-podcast-0289-149",
       "paragraphIndex": 26,
       "startSec": 501.34,
       "endSec": 504.6,
-      "text": "So now let's take a look at some phrases on Fluency Builder."
+      "text": "So now let's take a look at some phrases on Fluency Builder.",
+      "zh": "接下来看看 Fluency Builder 里的几个短语。"
     },
     {
       "id": "englishpod-podcast-0289-150",
       "paragraphIndex": 26,
       "startSec": 506.24,
       "endSec": 507.22,
-      "text": "Fluency Builder."
+      "text": "Fluency Builder.",
+      "zh": "Fluency Builder，流利表达。"
     },
     {
       "id": "englishpod-podcast-0289-151",
       "paragraphIndex": 26,
       "startSec": 507.9,
       "endSec": 514.56,
-      "text": "So this first phrase we have is very important, especially when we're using video or a projector in a presentation."
+      "text": "So this first phrase we have is very important, especially when we're using video or a projector in a presentation.",
+      "zh": "第一个短语很重要，尤其是演讲里要用视频或投影仪的时候。"
     },
     {
       "id": "englishpod-podcast-0289-152",
       "paragraphIndex": 26,
       "startSec": 514.88,
       "endSec": 516.88,
-      "text": "We say, let's dim the lights."
+      "text": "We say, let's dim the lights.",
+      "zh": "我们会说 let's dim the lights，把灯调暗。"
     },
     {
       "id": "englishpod-podcast-0289-153",
       "paragraphIndex": 26,
       "startSec": 517.24,
       "endSec": 517.74,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0289-154",
       "paragraphIndex": 27,
       "startSec": 517.78,
       "endSec": 519.54,
-      "text": "So we have the verb to dim."
+      "text": "So we have the verb to dim.",
+      "zh": "这里有动词 to dim。"
     },
     {
       "id": "englishpod-podcast-0289-155",
       "paragraphIndex": 27,
       "startSec": 520.1,
       "endSec": 523.14,
-      "text": "So to dim something is to make it darker."
+      "text": "So to dim something is to make it darker.",
+      "zh": "to dim something 就是把光调暗。"
     },
     {
       "id": "englishpod-podcast-0289-156",
       "paragraphIndex": 27,
       "startSec": 524.12,
       "endSec": 525.82,
-      "text": "But not turn it off completely."
+      "text": "But not turn it off completely.",
+      "zh": "但不是全关掉。"
     },
     {
       "id": "englishpod-podcast-0289-157",
       "paragraphIndex": 27,
       "startSec": 526.28,
       "endSec": 526.68,
-      "text": "No."
+      "text": "No.",
+      "zh": "不。"
     },
     {
       "id": "englishpod-podcast-0289-158",
       "paragraphIndex": 27,
       "startSec": 526.98,
       "endSec": 530.22,
-      "text": "It means maybe to lower the lights."
+      "text": "It means maybe to lower the lights.",
+      "zh": "意思是把灯光调低一点。"
     },
     {
       "id": "englishpod-podcast-0289-159",
       "paragraphIndex": 27,
       "startSec": 531.06,
       "endSec": 535.46,
-      "text": "We could actually see this on a computer also when the screen is very, very bright."
+      "text": "We could actually see this on a computer also when the screen is very, very bright.",
+      "zh": "电脑屏幕特别亮的时候，也能用这个词。"
     },
     {
       "id": "englishpod-podcast-0289-160",
       "paragraphIndex": 28,
       "startSec": 535.68,
       "endSec": 537.22,
-      "text": "We say, oh, it's too bright."
+      "text": "We say, oh, it's too bright.",
+      "zh": "你会说，哎，太亮了。"
     },
     {
       "id": "englishpod-podcast-0289-161",
       "paragraphIndex": 28,
       "startSec": 537.5,
       "endSec": 539.48,
-      "text": "I need you to dim it a little."
+      "text": "I need you to dim it a little.",
+      "zh": "I need you to dim it a little，帮我调暗一点。"
     },
     {
       "id": "englishpod-podcast-0289-162",
       "paragraphIndex": 28,
       "startSec": 539.56,
       "endSec": 540.92,
-      "text": "Make it a little bit darker."
+      "text": "Make it a little bit darker.",
+      "zh": "稍微弄暗一点。"
     },
     {
       "id": "englishpod-podcast-0289-163",
       "paragraphIndex": 28,
       "startSec": 541.12,
       "endSec": 541.5,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0289-164",
       "paragraphIndex": 28,
       "startSec": 541.54,
       "endSec": 547.7,
-      "text": "So you can use this verb to dim to make it a little bit darker or to make it lower in intensity."
+      "text": "So you can use this verb to dim to make it a little bit darker or to make it lower in intensity.",
+      "zh": "所以 to dim 就是调暗一点、把强度降下来。"
     },
     {
       "id": "englishpod-podcast-0289-165",
       "paragraphIndex": 28,
       "startSec": 548.2,
       "endSec": 548.58,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0289-166",
       "paragraphIndex": 29,
       "startSec": 548.74,
       "endSec": 550.3,
-      "text": "Dim the color, dim the lights."
+      "text": "Dim the color, dim the lights.",
+      "zh": "可以说 dim the color 调淡颜色，dim the lights 调暗灯光。"
     },
     {
       "id": "englishpod-podcast-0289-167",
       "paragraphIndex": 29,
       "startSec": 550.54,
       "endSec": 550.94,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0289-168",
       "paragraphIndex": 29,
       "startSec": 550.98,
       "endSec": 551.5,
-      "text": "Very good."
+      "text": "Very good.",
+      "zh": "很好。"
     },
     {
       "id": "englishpod-podcast-0289-169",
       "paragraphIndex": 29,
       "startSec": 551.94,
       "endSec": 558.24,
-      "text": "Now, Mr. Ford, when he was talking about the advert, he said, well, it's new and it's not ready yet completely."
+      "text": "Now, Mr. Ford, when he was talking about the advert, he said, well, it's new and it's not ready yet completely.",
+      "zh": "福特先生聊到广告时说，这是新的，还没完全做好。"
     },
     {
       "id": "englishpod-podcast-0289-170",
       "paragraphIndex": 29,
       "startSec": 558.5,
       "endSec": 561.9,
-      "text": "So it might seem a bit rough around the edges."
+      "text": "So it might seem a bit rough around the edges.",
+      "zh": "所以可能看着有点 rough around the edges。"
     },
     {
       "id": "englishpod-podcast-0289-171",
       "paragraphIndex": 29,
       "startSec": 562.52,
       "endSec": 562.88,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0289-172",
       "paragraphIndex": 30,
       "startSec": 562.92,
       "endSec": 567.48,
-      "text": "This is a very, very popular phrase that means that something is incomplete."
+      "text": "This is a very, very popular phrase that means that something is incomplete.",
+      "zh": "这是个特别常用的短语，意思是某样东西还不完整。"
     },
     {
       "id": "englishpod-podcast-0289-173",
       "paragraphIndex": 30,
       "startSec": 567.88,
       "endSec": 569.53,
-      "text": "Maybe it's not perfect yet."
+      "text": "Maybe it's not perfect yet.",
+      "zh": "也许还不够完美。"
     },
     {
       "id": "englishpod-podcast-0289-174",
       "paragraphIndex": 30,
       "startSec": 569.53,
       "endSec": 570.3,
-      "text": "It needs some work."
+      "text": "It needs some work.",
+      "zh": "还得再打磨打磨。"
     },
     {
       "id": "englishpod-podcast-0289-175",
       "paragraphIndex": 30,
       "startSec": 570.62,
       "endSec": 576.34,
-      "text": "Okay, so if maybe you're designing a new website and it's maybe 50% done."
+      "text": "Okay, so if maybe you're designing a new website and it's maybe 50% done.",
+      "zh": "比如你在做一个新网站，才完成一半。"
     },
     {
       "id": "englishpod-podcast-0289-176",
       "paragraphIndex": 30,
       "startSec": 576.74,
       "endSec": 581.2,
-      "text": "So you say the website is almost finished, but it's still rough around the edges."
+      "text": "So you say the website is almost finished, but it's still rough around the edges.",
+      "zh": "你就可以说网站快做完了，但还 rough around the edges，边边角角有点糙。"
     },
     {
       "id": "englishpod-podcast-0289-177",
       "paragraphIndex": 30,
       "startSec": 581.26,
       "endSec": 583.72,
-      "text": "We need to make some changes to fix it."
+      "text": "We need to make some changes to fix it.",
+      "zh": "还得改改才行。"
     },
     {
       "id": "englishpod-podcast-0289-178",
       "paragraphIndex": 31,
       "startSec": 583.8,
       "endSec": 584.24,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0289-179",
       "paragraphIndex": 31,
       "startSec": 584.36,
       "endSec": 589.12,
-      "text": "So rough around the edges is a phrase that is the opposite of the word polished."
+      "text": "So rough around the edges is a phrase that is the opposite of the word polished.",
+      "zh": "rough around the edges 正好是 polished 的反义。"
     },
     {
       "id": "englishpod-podcast-0289-180",
       "paragraphIndex": 31,
       "startSec": 589.5,
       "endSec": 592.52,
-      "text": "Something is polished if it's perfect and ready to go."
+      "text": "Something is polished if it's perfect and ready to go.",
+      "zh": "一样东西完美、可以直接拿出去，就叫 polished。"
     },
     {
       "id": "englishpod-podcast-0289-181",
       "paragraphIndex": 31,
       "startSec": 592.72,
       "endSec": 593.26,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0289-182",
       "paragraphIndex": 31,
       "startSec": 593.68,
       "endSec": 597.35,
-      "text": "And well, when the Technical problem started."
+      "text": "And well, when the Technical problem started.",
+      "zh": "那技术故障刚出现的时候……"
     },
     {
       "id": "englishpod-podcast-0289-183",
       "paragraphIndex": 31,
       "startSec": 597.41,
       "endSec": 600.51,
-      "text": "Mr. Ford was apologizing and said, hey, look, I'm sorry."
+      "text": "Mr. Ford was apologizing and said, hey, look, I'm sorry.",
+      "zh": "福特先生一边道歉一边说，哎，不好意思。"
     },
     {
       "id": "englishpod-podcast-0289-184",
       "paragraphIndex": 32,
       "startSec": 600.51,
       "endSec": 604.6,
-      "text": "And he also used this interesting phrase bear with me, bear with me."
+      "text": "And he also used this interesting phrase bear with me, bear with me.",
+      "zh": "他还用了个有意思的说法 bear with me。"
     },
     {
       "id": "englishpod-podcast-0289-185",
       "paragraphIndex": 32,
       "startSec": 604.6,
       "endSec": 605.13,
-      "text": "A second."
+      "text": "A second.",
+      "zh": "稍等一下。"
     },
     {
       "id": "englishpod-podcast-0289-186",
       "paragraphIndex": 32,
       "startSec": 605.13,
       "endSec": 610.96,
-      "text": "Okay, so this is interesting because it's not the animal, the bear, right, right, this is different."
+      "text": "Okay, so this is interesting because it's not the animal, the bear, right, right, this is different.",
+      "zh": "有意思的是，这里跟「熊」那个 bear 没关系，对，是另一回事。"
     },
     {
       "id": "englishpod-podcast-0289-187",
       "paragraphIndex": 32,
       "startSec": 610.96,
       "endSec": 613.48,
-      "text": "This means, you know, excuse me."
+      "text": "This means, you know, excuse me.",
+      "zh": "它的意思是「不好意思、打扰一下」。"
     },
     {
       "id": "englishpod-podcast-0289-188",
       "paragraphIndex": 32,
       "startSec": 613.48,
       "endSec": 618.13,
-      "text": "Please be patient. I have to do something and you have to wait."
+      "text": "Please be patient. I have to do something and you have to wait.",
+      "zh": "请耐心点，我得处理点事，你得稍等。"
     },
     {
       "id": "englishpod-podcast-0289-189",
       "paragraphIndex": 32,
       "startSec": 618.13,
       "endSec": 623.53,
-      "text": "So this is a very, very polite way of asking some people, or some person to wait for you to tolerate."
+      "text": "So this is a very, very polite way of asking some people, or some person to wait for you to tolerate.",
+      "zh": "这是请别人等你、多包涵时特别客气的说法。"
     },
     {
       "id": "englishpod-podcast-0289-190",
       "paragraphIndex": 33,
       "startSec": 623.79,
       "endSec": 629.31,
-      "text": "Yes, so both people The animal bear and to bear with me are spelled the same way."
+      "text": "Yes, so both people The animal bear and to bear with me are spelled the same way.",
+      "zh": "对，名词「熊」和 to bear with me 拼法一模一样。"
     },
     {
       "id": "englishpod-podcast-0289-191",
       "paragraphIndex": 33,
       "startSec": 629.45,
       "endSec": 632.36,
-      "text": "It looks exactly like the animal, but we're not talking about the animal."
+      "text": "It looks exactly like the animal, but we're not talking about the animal.",
+      "zh": "看着就跟那个动物一样，可我们说的不是熊。"
     },
     {
       "id": "englishpod-podcast-0289-192",
       "paragraphIndex": 33,
       "startSec": 632.36,
       "endSec": 638.37,
-      "text": "No, we're asking someone to tolerate something that's annoying or frustrating."
+      "text": "No, we're asking someone to tolerate something that's annoying or frustrating.",
+      "zh": "而是请对方容忍一下有点烦人、让人着急的状况。"
     },
     {
       "id": "englishpod-podcast-0289-193",
       "paragraphIndex": 33,
       "startSec": 638.61,
       "endSec": 642.61,
-      "text": "For example, I'm trying to show you a file on my computer, Marco."
+      "text": "For example, I'm trying to show you a file on my computer, Marco.",
+      "zh": "比如马可，我想给你看电脑里的一个文件。"
     },
     {
       "id": "englishpod-podcast-0289-194",
       "paragraphIndex": 33,
       "startSec": 642.75,
       "endSec": 644.05,
-      "text": "My computer's not working."
+      "text": "My computer's not working.",
+      "zh": "结果电脑不争气。"
     },
     {
       "id": "englishpod-podcast-0289-195",
       "paragraphIndex": 33,
       "startSec": 644.11,
       "endSec": 645.81,
-      "text": "I say, please bear with me a second."
+      "text": "I say, please bear with me a second.",
+      "zh": "我就说 please bear with me a second，请稍等我一下。"
     },
     {
       "id": "englishpod-podcast-0289-196",
       "paragraphIndex": 34,
       "startSec": 645.83,
       "endSec": 647.59,
-      "text": "I have to reboot my computer."
+      "text": "I have to reboot my computer.",
+      "zh": "我得把电脑重启一下。"
     },
     {
       "id": "englishpod-podcast-0289-197",
       "paragraphIndex": 34,
       "startSec": 647.69,
       "endSec": 648.81,
-      "text": "I have to wait here."
+      "text": "I have to wait here.",
+      "zh": "你得在这儿等一等。"
     },
     {
       "id": "englishpod-podcast-0289-198",
       "paragraphIndex": 34,
       "startSec": 649.11,
       "endSec": 650.11,
-      "text": "Okay, very good."
+      "text": "Okay, very good.",
+      "zh": "好，很好。"
     },
     {
       "id": "englishpod-podcast-0289-199",
       "paragraphIndex": 34,
       "startSec": 650.59,
       "endSec": 662.31,
-      "text": "Now towards the end of the dialogue, when we talked about to crop up, The second part of that, Mr. Ford said, unfortunately, technical problems do crop up from time to time."
+      "text": "Now towards the end of the dialogue, when we talked about to crop up, The second part of that, Mr. Ford said, unfortunately, technical problems do crop up from time to time.",
+      "zh": "对话快结尾讲 to crop up 那句，福特先生说，很遗憾，技术问题确实会 from time to time 地冒出来。"
     },
     {
       "id": "englishpod-podcast-0289-200",
       "paragraphIndex": 34,
       "startSec": 662.39,
       "endSec": 664.51,
-      "text": "So we already discussed cropped up."
+      "text": "So we already discussed cropped up.",
+      "zh": "cropped up 我们刚讲过。"
     },
     {
       "id": "englishpod-podcast-0289-201",
       "paragraphIndex": 34,
       "startSec": 665.05,
       "endSec": 667.45,
-      "text": "What is time to time, from time to time?"
+      "text": "What is time to time, from time to time?",
+      "zh": "那 from time to time 又是什么意思？"
     },
     {
       "id": "englishpod-podcast-0289-202",
       "paragraphIndex": 35,
       "startSec": 667.65,
       "endSec": 672.19,
-      "text": "Okay, think of this as a set phrase because we said already that you could also say sometimes."
+      "text": "Okay, think of this as a set phrase because we said already that you could also say sometimes.",
+      "zh": "把它当固定短语记，前面说过它也能换成 sometimes。"
     },
     {
       "id": "englishpod-podcast-0289-203",
       "paragraphIndex": 35,
       "startSec": 672.53,
       "endSec": 676.15,
-      "text": "So from time to time means every once in a while."
+      "text": "So from time to time means every once in a while.",
+      "zh": "from time to time 就是「偶尔、时不时」。"
     },
     {
       "id": "englishpod-podcast-0289-204",
       "paragraphIndex": 35,
       "startSec": 676.77,
       "endSec": 677.39,
-      "text": "Occasionally."
+      "text": "Occasionally.",
+      "zh": "偶尔。"
     },
     {
       "id": "englishpod-podcast-0289-205",
       "paragraphIndex": 35,
       "startSec": 677.69,
       "endSec": 678.31,
-      "text": "Occasionally."
+      "text": "Occasionally.",
+      "zh": "偶尔。"
     },
     {
       "id": "englishpod-podcast-0289-206",
       "paragraphIndex": 35,
       "startSec": 678.55,
       "endSec": 680.59,
-      "text": "So it's an adverbial phrase."
+      "text": "So it's an adverbial phrase.",
+      "zh": "它是个副词短语。"
     },
     {
       "id": "englishpod-podcast-0289-207",
       "paragraphIndex": 35,
       "startSec": 680.75,
       "endSec": 683.43,
-      "text": "It's a way of telling people how often something happens."
+      "text": "It's a way of telling people how often something happens.",
+      "zh": "用来告诉别人某件事发生的频率。"
     },
     {
       "id": "englishpod-podcast-0289-208",
       "paragraphIndex": 36,
       "startSec": 683.58,
       "endSec": 685.62,
-      "text": "But in this case, it's not very common."
+      "text": "But in this case, it's not very common.",
+      "zh": "而这里指的是不太频繁。"
     },
     {
       "id": "englishpod-podcast-0289-209",
       "paragraphIndex": 36,
       "startSec": 686.1,
       "endSec": 689.76,
-      "text": "So for example, you can say, I like to go to the movies from time to time."
+      "text": "So for example, you can say, I like to go to the movies from time to time.",
+      "zh": "比如可以说 I like to go to the movies from time to time，我偶尔会去看场电影。"
     },
     {
       "id": "englishpod-podcast-0289-210",
       "paragraphIndex": 36,
       "startSec": 689.96,
       "endSec": 690.34,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0289-211",
       "paragraphIndex": 36,
       "startSec": 690.4,
       "endSec": 693.14,
-      "text": "So maybe once or twice a month, you like to go to the movies."
+      "text": "So maybe once or twice a month, you like to go to the movies.",
+      "zh": "大概一个月一两次，去看个电影。"
     },
     {
       "id": "englishpod-podcast-0289-212",
       "paragraphIndex": 36,
       "startSec": 693.88,
       "endSec": 696.58,
-      "text": "But what if I come to work every day?"
+      "text": "But what if I come to work every day?",
+      "zh": "那要是我天天都来上班呢？"
     },
     {
       "id": "englishpod-podcast-0289-213",
       "paragraphIndex": 36,
       "startSec": 696.6,
       "endSec": 698.06,
-      "text": "Do I come to work from time to time?"
+      "text": "Do I come to work from time to time?",
+      "zh": "能说 I come to work from time to time 吗？"
     },
     {
       "id": "englishpod-podcast-0289-214",
       "paragraphIndex": 37,
       "startSec": 698.2,
       "endSec": 698.88,
-      "text": "No, right."
+      "text": "No, right.",
+      "zh": "不行，对吧。"
     },
     {
       "id": "englishpod-podcast-0289-215",
       "paragraphIndex": 37,
       "startSec": 699.14,
       "endSec": 700.06,
-      "text": "That's OK."
+      "text": "That's OK.",
+      "zh": "那可不行。"
     },
     {
       "id": "englishpod-podcast-0289-216",
       "paragraphIndex": 37,
       "startSec": 700.22,
       "endSec": 704.06,
-      "text": "So from time to time is rarely or occasionally not very often."
+      "text": "So from time to time is rarely or occasionally not very often.",
+      "zh": "所以 from time to time 是很少、偶尔，不常发生。"
     },
     {
       "id": "englishpod-podcast-0289-217",
       "paragraphIndex": 37,
       "startSec": 704.24,
       "endSec": 704.6,
-      "text": "Exactly."
+      "text": "Exactly.",
+      "zh": "正是。"
     },
     {
       "id": "englishpod-podcast-0289-218",
       "paragraphIndex": 37,
       "startSec": 705.04,
       "endSec": 705.58,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0289-219",
       "paragraphIndex": 37,
       "startSec": 705.68,
       "endSec": 706.26,
-      "text": "Very good."
+      "text": "Very good.",
+      "zh": "很好。"
     },
     {
       "id": "englishpod-podcast-0289-220",
       "paragraphIndex": 38,
       "startSec": 706.42,
       "endSec": 710.72,
-      "text": "So now let's listen to our dialogue one last time and review everything we've just learned."
+      "text": "So now let's listen to our dialogue one last time and review everything we've just learned.",
+      "zh": "那我们最后再听一遍对话，把刚学的都复习一遍。"
     },
     {
       "id": "englishpod-podcast-0289-221",
       "paragraphIndex": 38,
       "startSec": 715.94,
       "endSec": 720.46,
-      "text": "Okay, so if we could dim the lights Jonathan, we can kick off with the first TV advert."
+      "text": "Okay, so if we could dim the lights Jonathan, we can kick off with the first TV advert.",
+      "zh": "好的，乔纳森，麻烦把灯调暗，我们就从第一支电视广告开始。"
     },
     {
       "id": "englishpod-podcast-0289-222",
       "paragraphIndex": 38,
       "startSec": 720.84,
       "endSec": 725.5,
-      "text": "Please note that we're still in the early days with this advert, so it might seem a bit rough around the edges."
+      "text": "Please note that we're still in the early days with this advert, so it might seem a bit rough around the edges.",
+      "zh": "请注意，这支广告还在早期阶段，看起来可能有点粗糙。"
     },
     {
       "id": "englishpod-podcast-0289-223",
       "paragraphIndex": 38,
       "startSec": 725.94,
       "endSec": 730.44,
-      "text": "Okay, so I just need to click this and the advert should pop up on the screen."
+      "text": "Okay, so I just need to click this and the advert should pop up on the screen.",
+      "zh": "好，我只要点一下这里，广告就会出现在屏幕上。"
     },
     {
       "id": "englishpod-podcast-0289-224",
       "paragraphIndex": 39,
       "startSec": 731.82,
       "endSec": 734.96,
-      "text": "Hmm, sorry about this, spare with me a second."
+      "text": "Hmm, sorry about this, spare with me a second.",
+      "zh": "嗯，抱歉，请稍等我一下。"
     },
     {
       "id": "englishpod-podcast-0289-225",
       "paragraphIndex": 39,
       "startSec": 735.52,
       "endSec": 737.16,
-      "text": "There seems to be a problem with the projector."
+      "text": "There seems to be a problem with the projector.",
+      "zh": "投影仪好像出了点问题。"
     },
     {
       "id": "englishpod-podcast-0289-226",
       "paragraphIndex": 39,
       "startSec": 737.92,
       "endSec": 738.7,
-      "text": "Let me see."
+      "text": "Let me see.",
+      "zh": "让我看看。"
     },
     {
       "id": "englishpod-podcast-0289-227",
       "paragraphIndex": 39,
       "startSec": 739.22,
       "endSec": 740.98,
-      "text": "Jonathan, could you lend a hand a second?"
+      "text": "Jonathan, could you lend a hand a second?",
+      "zh": "乔纳森，你能来帮一下忙吗？"
     },
     {
       "id": "englishpod-podcast-0289-228",
       "paragraphIndex": 40,
       "startSec": 747.07,
       "endSec": 750.03,
-      "text": "It looks like the projector is not recognizing the computer."
+      "text": "It looks like the projector is not recognizing the computer.",
+      "zh": "看起来投影仪识别不到电脑。"
     },
     {
       "id": "englishpod-podcast-0289-229",
       "paragraphIndex": 40,
       "startSec": 750.51,
       "endSec": 752.27,
-      "text": "Let me check the connection a second."
+      "text": "Let me check the connection a second.",
+      "zh": "让我检查一下连接。"
     },
     {
       "id": "englishpod-podcast-0289-230",
       "paragraphIndex": 40,
       "startSec": 753.23,
       "endSec": 757.07,
-      "text": "Well, the connection seems okay and the computer is running normally."
+      "text": "Well, the connection seems okay and the computer is running normally.",
+      "zh": "嗯，连接看起来没问题，电脑也运行正常。"
     },
     {
       "id": "englishpod-podcast-0289-231",
       "paragraphIndex": 40,
       "startSec": 757.75,
       "endSec": 758.09,
-      "text": "Hmm."
+      "text": "Hmm.",
+      "zh": "嗯。"
     },
     {
       "id": "englishpod-podcast-0289-232",
       "paragraphIndex": 40,
       "startSec": 758.95,
       "endSec": 760.29,
-      "text": "Okay, sorry guys."
+      "text": "Okay, sorry guys.",
+      "zh": "好的，抱歉各位。"
     },
     {
       "id": "englishpod-podcast-0289-233",
       "paragraphIndex": 40,
       "startSec": 760.43,
       "endSec": 761.97,
-      "text": "Obviously a problem with the system."
+      "text": "Obviously a problem with the system.",
+      "zh": "显然是系统出了问题。"
     },
     {
       "id": "englishpod-podcast-0289-234",
       "paragraphIndex": 41,
       "startSec": 762.47,
       "endSec": 764.23,
-      "text": "Let's just reboot and start over."
+      "text": "Let's just reboot and start over.",
+      "zh": "我们重启一下，重新开始吧。"
     },
     {
       "id": "englishpod-podcast-0289-235",
       "paragraphIndex": 41,
       "startSec": 764.39,
       "endSec": 766.11,
-      "text": "Let's see if this resolves the issue."
+      "text": "Let's see if this resolves the issue.",
+      "zh": "看看这样能不能解决问题。"
     },
     {
       "id": "englishpod-podcast-0289-236",
       "paragraphIndex": 41,
       "startSec": 769.35,
       "endSec": 770.63,
-      "text": "Right, let's try again."
+      "text": "Right, let's try again.",
+      "zh": "好，我们再试一次。"
     },
     {
       "id": "englishpod-podcast-0289-237",
       "paragraphIndex": 41,
       "startSec": 771.15,
       "endSec": 772.79,
-      "text": "No, still nothing Michael."
+      "text": "No, still nothing Michael.",
+      "zh": "不行，迈克尔，还是没反应。"
     },
     {
       "id": "englishpod-podcast-0289-238",
       "paragraphIndex": 41,
       "startSec": 773.27,
       "endSec": 775.35,
-      "text": "There might be a technical issue with the projector."
+      "text": "There might be a technical issue with the projector.",
+      "zh": "投影仪可能有技术故障。"
     },
     {
       "id": "englishpod-podcast-0289-239",
       "paragraphIndex": 41,
       "startSec": 775.97,
       "endSec": 777.81,
-      "text": "I think maybe the projector has overheated."
+      "text": "I think maybe the projector has overheated.",
+      "zh": "我觉得可能是投影仪过热了。"
     },
     {
       "id": "englishpod-podcast-0289-240",
       "paragraphIndex": 42,
       "startSec": 778.13,
       "endSec": 781.07,
-      "text": "We might need to cool it down for 10 minutes and start again."
+      "text": "We might need to cool it down for 10 minutes and start again.",
+      "zh": "我们可能需要让它冷却 10 分钟再重新开始。"
     },
     {
       "id": "englishpod-podcast-0289-241",
       "paragraphIndex": 42,
       "startSec": 781.41,
       "endSec": 783.21,
-      "text": "I'll call IT support to come over right now."
+      "text": "I'll call IT support to come over right now.",
+      "zh": "我马上叫 IT 支持过来。"
     },
     {
       "id": "englishpod-podcast-0289-242",
       "paragraphIndex": 42,
       "startSec": 784.09,
       "endSec": 788.97,
-      "text": "Okay guys, unfortunately technical problems do crop up from time to time, don't they?"
+      "text": "Okay guys, unfortunately technical problems do crop up from time to time, don't they?",
+      "zh": "好的各位，不幸的是技术问题确实会时不时出现，对吧？"
     },
     {
       "id": "englishpod-podcast-0289-243",
       "paragraphIndex": 42,
       "startSec": 789.41,
       "endSec": 790.83,
-      "text": "But it's not a huge problem."
+      "text": "But it's not a huge problem.",
+      "zh": "但这不是什么大问题。"
     },
     {
       "id": "englishpod-podcast-0289-244",
       "paragraphIndex": 42,
       "startSec": 790.99,
       "endSec": 796.07,
-      "text": "In the meantime, while the IT guys get to work on that, I can talk a little bit more about the advertising concept."
+      "text": "In the meantime, while the IT guys get to work on that, I can talk a little bit more about the advertising concept.",
+      "zh": "与此同时，趁 IT 人员处理这个，我可以多谈谈广告概念。"
     },
     {
       "id": "englishpod-podcast-0289-245",
       "paragraphIndex": 42,
       "startSec": 796.07,
       "endSec": 798.83,
-      "text": "And what we are looking to achieve overall with this camera."
+      "text": "And what we are looking to achieve overall with this camera.",
+      "zh": "以及我们希望通过这次活动整体实现什么目标。"
     },
     {
       "id": "englishpod-podcast-0289-246",
       "paragraphIndex": 43,
       "startSec": 798.83,
       "endSec": 799.19,
-      "text": "And pain."
+      "text": "And pain.",
+      "zh": "还有这次宣传活动。"
     },
     {
       "id": "englishpod-podcast-0289-247",
       "paragraphIndex": 43,
       "startSec": 804.38,
       "endSec": 808.1,
-      "text": "All right, so this was part seven of our presentation series."
+      "text": "All right, so this was part seven of our presentation series.",
+      "zh": "好，这就是我们「演讲系列」的第七讲。"
     },
     {
       "id": "englishpod-podcast-0289-248",
       "paragraphIndex": 43,
       "startSec": 808.1,
       "endSec": 818.06,
-      "text": "And actually, these type of problems occur very, very often, specifically with the laptop and the projector, and sometimes it doesn't work, it doesn't recognize it."
+      "text": "And actually, these type of problems occur very, very often, specifically with the laptop and the projector, and sometimes it doesn't work, it doesn't recognize it.",
+      "zh": "其实这类问题特别常见，尤其是笔记本接投影仪，有时候就是连不上、识别不出来。"
     },
     {
       "id": "englishpod-podcast-0289-249",
       "paragraphIndex": 43,
       "startSec": 818.48,
       "endSec": 820.5,
-      "text": "And so this is a nice way of handling it."
+      "text": "And so this is a nice way of handling it.",
+      "zh": "所以上面那套说法，就是很得体的应对方式。"
     },
     {
       "id": "englishpod-podcast-0289-250",
       "paragraphIndex": 43,
       "startSec": 820.72,
       "endSec": 824.7,
-      "text": "This is and we hope that these are phrases that you can use in your daily life as well."
+      "text": "This is and we hope that these are phrases that you can use in your daily life as well.",
+      "zh": "也希望这些短语你日常生活里也用得上。"
     },
     {
       "id": "englishpod-podcast-0289-251",
       "paragraphIndex": 43,
       "startSec": 824.74,
       "endSec": 828.43,
-      "text": "Maybe you're working with your colleagues and you're having some technical problems."
+      "text": "Maybe you're working with your colleagues and you're having some technical problems.",
+      "zh": "比如跟同事一起干活，碰上了技术故障。"
     },
     {
       "id": "englishpod-podcast-0289-252",
       "paragraphIndex": 44,
       "startSec": 828.43,
       "endSec": 832.48,
-      "text": "Or if you're having a problem and someone gives you instructions for how to solve that problem."
+      "text": "Or if you're having a problem and someone gives you instructions for how to solve that problem.",
+      "zh": "或者你遇到问题，别人教你一步步怎么解决。"
     },
     {
       "id": "englishpod-podcast-0289-253",
       "paragraphIndex": 44,
       "startSec": 832.58,
       "endSec": 835.16,
-      "text": "Like I often get this from my technical team."
+      "text": "Like I often get this from my technical team.",
+      "zh": "我就常从技术团队那儿听到这种话。"
     },
     {
       "id": "englishpod-podcast-0289-254",
       "paragraphIndex": 44,
       "startSec": 835.24,
       "endSec": 839.98,
-      "text": "I say, listen, I have a problem and they say, hey, just reboot your computer and it will be okay."
+      "text": "I say, listen, I have a problem and they say, hey, just reboot your computer and it will be okay.",
+      "zh": "我说，喂，我这儿出问题了，他们就说，重启一下电脑就好啦。"
     },
     {
       "id": "englishpod-podcast-0289-255",
       "paragraphIndex": 44,
       "startSec": 840.3,
       "endSec": 847.26,
-      "text": "So these are very, very common issues that I think that you can learn how to describe in English with today's lesson."
+      "text": "So these are very, very common issues that I think that you can learn how to describe in English with today's lesson.",
+      "zh": "这些都是特别常见的情况，今天这节课你能学会用英语怎么描述。"
     },
     {
       "id": "englishpod-podcast-0289-256",
       "paragraphIndex": 44,
       "startSec": 847.5,
       "endSec": 848.4,
-      "text": "All right, very good."
+      "text": "All right, very good.",
+      "zh": "好，很好。"
     },
     {
       "id": "englishpod-podcast-0289-257",
       "paragraphIndex": 44,
       "startSec": 848.54,
       "endSec": 856.78,
-      "text": "And of course, if you guys have any questions or any doubts about this or any of our lessons, please come to our website, EnglishPod.com, on the lessons page."
+      "text": "And of course, if you guys have any questions or any doubts about this or any of our lessons, please come to our website, EnglishPod.com, on the lessons page.",
+      "zh": "当然，如果对这节课或别的课程有疑问，欢迎到我们网站 EnglishPod.com 的课程页面。"
     },
     {
       "id": "englishpod-podcast-0289-258",
       "paragraphIndex": 45,
       "startSec": 856.86,
       "endSec": 860.2,
-      "text": "You can leave your comments and questions and we'll see you guys next time."
+      "text": "You can leave your comments and questions and we'll see you guys next time.",
+      "zh": "可以在那儿留言、提问，我们下期见。"
     },
     {
       "id": "englishpod-podcast-0289-259",
       "paragraphIndex": 45,
       "startSec": 860.24,
       "endSec": 860.62,
-      "text": "Bye."
+      "text": "Bye.",
+      "zh": "拜拜。"
     },
     {
       "id": "englishpod-podcast-0289-260",
       "paragraphIndex": 45,
       "startSec": 860.74,
       "endSec": 861.0,
-      "text": "Bye."
+      "text": "Bye.",
+      "zh": "拜拜。"
     }
-  ]
+  ],
+  "titleZh": "演讲系列（七）：技术故障",
+  "zhParagraphs": [
+    "大家好，欢迎收听 EnglishPod。\n我是马可。\n我是凯瑟琳，今天是「用英语做演讲」系列的第七讲。\n没错，显而易见，演讲不可能场场都一帆风顺。\n有时会出点状况，这一次我们就来看看技术故障，以及该怎么应对。\n对，你会学到不少讨论、解释技术问题的好说法。",
+    "我们先来听对话。\n好的，乔纳森，麻烦把灯调暗，我们就从第一支电视广告开始。\n请注意，这支广告还在早期阶段，看起来可能有点粗糙。\n好，我只要点一下这里，广告就会出现在屏幕上。",
+    "嗯，抱歉。\n请稍等我一下。\n投影仪好像出了点问题。\n让我看看。\n乔纳森，你能来帮一下忙吗？",
+    "看起来投影仪识别不到电脑。\n让我检查一下连接。\n嗯，连接看起来没问题，电脑也运行正常。\n嗯。\n好的，抱歉各位。\n显然是系统出了问题。",
+    "我们重启一下，重新开始吧。\n看看这样能不能解决问题。\n好，我们再试一次。\n不行，迈克尔，还是没反应。\n投影仪可能有技术故障。\n我觉得可能是投影仪过热了。",
+    "我们可能需要让它冷却 10 分钟再重新开始。\n我马上叫 IT 支持过来。\n好的各位，不幸的是技术问题确实会时不时出现，对吧？\n但这不是什么大问题。\n趁 IT 的同事处理这个，这段时间我可以再多讲讲广告的构思。\n以及我们这次活动整体上想达到什么目标。",
+    "好，我们回来了，接下来看看 Language Takeaway 里挑出的五个关键词。\nLanguage Takeaway，重点词汇。\n好，今天有几个短语动词。\n第一个是 to kick off。\n没错。\n福特先生一开头就说 we can kick off the first TV advert，我们可以开始放第一支电视广告。",
+    "那 to kick off 这个短语动词是什么意思？\n它的意思是「开始某件事」。\n明白吗？\n所以 to kick it off 就是「开始」。\n比如可以说 tonight we're kicking off the party at eight o'clock，今晚八点我们开派对。\n没错。",
+    "或者 let's kick off this new product with a big party，咱们办场大派对来发布这款新品。\n没错。\n好。\nto kick off 这个短语动词，你在体育里大概也见过。\n足球里有 the kickoff，意思一样，对，只不过它是名词，这点要留意。\nthe kickoff 就是比赛的开球、开场。",
+    "好，很好。\n同一段快结尾的地方，福特先生说了句 okay。\nso I just need to click this and the adverts should pop up on the screen，我只要点一下，广告就该出现在屏幕上，pop up。\n我挺喜欢这个动词，它让我联想到……\n用电脑时，那些小窗口、小图标、小图片，一有变化就「嗖」地冒出来。\n用电脑的行话来说，这就叫 to pop up。",
+    "没错。\n大家多半已经听说过。\n比如烦人的 pop ups，弹窗。\n也许你打开一个网页，突然冒出一堆新窗口。\n全是广告。\n买这个、买这个、买这个、买这个。",
+    "那些就是 pop ups。\n聊天窗口里也会弹 pop up，比如消息提示。\n而这里我们是把它当动词用。\nIt should pop up，它应该会弹出来。\n所以 to pop up。\n就是「出现」。",
+    "出现。\n好，很好。\n显然，刚才没成功。\n投影仪出了问题，福特先生一一排查，说 let me check the connection a second，我检查一下连接。\n嗯，连接好像没问题。\nconnection 是个很重要的名词，聊电脑这类技术话题时尤其常用。",
+    "比如 an internet connection，网络连接。\n指的是你靠什么方式上网。\n但这里说的是投影仪——把画面放大的那个——和一台电脑。\n这两样东西之间得有个 connection，连接。\n得有根线之类的，一头插这个、一头插那个，两边才能「对上话」。\n没错。",
+    "你注意到了，这里用的是名词。\n电脑和投影仪之间得有一个 connection。\n动词是 to connect，名词是 a connection。\n好的。\n接着看另一个可能的解决办法。\n福特先生建议 reboot 一下系统，重启系统。",
+    "好。\nto reboot 是又一个电脑专用词，意思是关掉再打开、重新启动。\n说 reboot 时用到了前缀 re-，表示「重复、再来一次」。\n那单说 boot 呢，我能不能讲 I need to boot the computer？\n要说 I need to boot up the computer，我得把电脑启动起来。\n嗯，boot up。",
+    "没错。\n这里说的是电脑原本关着，你想把它开机。\n我就会说 Hey, Marco, can you boot up the computer for me，嘿马可，帮我把电脑开一下行吗？\n不管是 reboot 还是 to boot up，一般都用在电子、电器上。\n你不会说 to reboot your car、to boot up your car。\n对，这是给电脑、准确说给电子产品用的。",
+    "比如，哎呀，我的 iPhone 卡死了。\nI need to reboot，我得重启一下。\n好，很好。\n好，Language Takeaway 今天最后一个短语动词，出现在对话快结尾的地方。\n临近结尾，福特先生道歉说，不好意思，技术问题确实偶尔会 crop up。\n嗯，to crop up 意思是「出现、发生」，但不是经常发生。",
+    "也就是出其不意地、偶尔地。\n没错。\n所以这类事确实会时不时 crop up。\n意思是隔一阵子就会出这么个问题。\n那能用在人身上吗？\n比如你说，哎哟，你吓我一跳。",
+    "You cropped up on me？能说「你突然冒出来吓我一跳」吗？\n不对，得说 it creeped up on me，它是悄悄凑过来的。\n应该是 creeped up，悄悄逼近，而不是 cropped up。\n很好。\n这两个别搞混，不过听着确实很像。\n是挺像，但 to crop up 通常指问题、事件这类发生的事。",
+    "而且不常发生。\n好。\n很好。\n今天我们看了不少词，尤其是短语动词。\n来复习一下。\n再听一遍对话。",
+    "好的，乔纳森，麻烦把灯调暗，我们就从第一支电视广告开始。\n请注意，这支广告还在早期阶段，看起来可能有点粗糙。\n好，我只要点一下这里，广告就会出现在屏幕上。",
+    "嗯，抱歉。\n请稍等我一下。\n投影仪好像出了点问题。\n让我看看。\n乔纳森，你能来帮一下忙吗？",
+    "看起来投影仪识别不到电脑。\n让我检查一下连接。\n嗯，连接看起来没问题，电脑也运行正常。\n嗯。\n好的，抱歉各位。\n显然是系统出了问题。",
+    "我们重启一下，重新开始吧。\n看看这样能不能解决问题。\n好，我们再试一次。\n不行，迈克尔，还是没反应。\n投影仪可能有技术故障。\n我觉得可能是投影仪过热了。",
+    "我们可能需要让它冷却 10 分钟再重新开始。\n我马上叫 IT 支持过来。\n好的各位，不幸的是技术问题确实会时不时出现，对吧？\n但这不是什么大问题。\n与此同时，趁 IT 人员处理这个问题，我可以多谈谈广告概念，以及我们希望通过这次活动整体实现什么目标。",
+    "好，我们回来了。\n接下来看看 Fluency Builder 里的几个短语。\nFluency Builder，流利表达。\n第一个短语很重要，尤其是演讲里要用视频或投影仪的时候。\n我们会说 let's dim the lights，把灯调暗。\n没错。",
+    "这里有动词 to dim。\nto dim something 就是把光调暗。\n但不是全关掉。\n不。\n意思是把灯光调低一点。\n电脑屏幕特别亮的时候，也能用这个词。",
+    "你会说，哎，太亮了。\nI need you to dim it a little，帮我调暗一点。\n稍微弄暗一点。\n好。\n所以 to dim 就是调暗一点、把强度降下来。\n没错。",
+    "可以说 dim the color 调淡颜色，dim the lights 调暗灯光。\n好的。\n很好。\n福特先生聊到广告时说，这是新的，还没完全做好。\n所以可能看着有点 rough around the edges。\n好。",
+    "这是个特别常用的短语，意思是某样东西还不完整。\n也许还不够完美。\n还得再打磨打磨。\n比如你在做一个新网站，才完成一半。\n你就可以说网站快做完了，但还 rough around the edges，边边角角有点糙。\n还得改改才行。",
+    "没错。\nrough around the edges 正好是 polished 的反义。\n一样东西完美、可以直接拿出去，就叫 polished。\n好。\n那技术故障刚出现的时候……\n福特先生一边道歉一边说，哎，不好意思。",
+    "他还用了个有意思的说法 bear with me。\n稍等一下。\n有意思的是，这里跟「熊」那个 bear 没关系，对，是另一回事。\n它的意思是「不好意思、打扰一下」。\n请耐心点，我得处理点事，你得稍等。\n这是请别人等你、多包涵时特别客气的说法。",
+    "对，名词「熊」和 to bear with me 拼法一模一样。\n看着就跟那个动物一样，可我们说的不是熊。\n而是请对方容忍一下有点烦人、让人着急的状况。\n比如马可，我想给你看电脑里的一个文件。\n结果电脑不争气。\n我就说 please bear with me a second，请稍等我一下。",
+    "我得把电脑重启一下。\n你得在这儿等一等。\n好，很好。\n对话快结尾讲 to crop up 那句，福特先生说，很遗憾，技术问题确实会 from time to time 地冒出来。\ncropped up 我们刚讲过。\n那 from time to time 又是什么意思？",
+    "把它当固定短语记，前面说过它也能换成 sometimes。\nfrom time to time 就是「偶尔、时不时」。\n偶尔。\n偶尔。\n它是个副词短语。\n用来告诉别人某件事发生的频率。",
+    "而这里指的是不太频繁。\n比如可以说 I like to go to the movies from time to time，我偶尔会去看场电影。\n没错。\n大概一个月一两次，去看个电影。\n那要是我天天都来上班呢？\n能说 I come to work from time to time 吗？",
+    "不行，对吧。\n那可不行。\n所以 from time to time 是很少、偶尔，不常发生。\n正是。\n好的。\n很好。",
+    "那我们最后再听一遍对话，把刚学的都复习一遍。\n好的，乔纳森，麻烦把灯调暗，我们就从第一支电视广告开始。\n请注意，这支广告还在早期阶段，看起来可能有点粗糙。\n好，我只要点一下这里，广告就会出现在屏幕上。",
+    "嗯，抱歉，请稍等我一下。\n投影仪好像出了点问题。\n让我看看。\n乔纳森，你能来帮一下忙吗？",
+    "看起来投影仪识别不到电脑。\n让我检查一下连接。\n嗯，连接看起来没问题，电脑也运行正常。\n嗯。\n好的，抱歉各位。\n显然是系统出了问题。",
+    "我们重启一下，重新开始吧。\n看看这样能不能解决问题。\n好，我们再试一次。\n不行，迈克尔，还是没反应。\n投影仪可能有技术故障。\n我觉得可能是投影仪过热了。",
+    "我们可能需要让它冷却 10 分钟再重新开始。\n我马上叫 IT 支持过来。\n好的各位，不幸的是技术问题确实会时不时出现，对吧？\n但这不是什么大问题。\n与此同时，趁 IT 人员处理这个，我可以多谈谈广告概念。\n以及我们希望通过这次活动整体实现什么目标。",
+    "还有这次宣传活动。\n好，这就是我们「演讲系列」的第七讲。\n其实这类问题特别常见，尤其是笔记本接投影仪，有时候就是连不上、识别不出来。\n所以上面那套说法，就是很得体的应对方式。\n也希望这些短语你日常生活里也用得上。\n比如跟同事一起干活，碰上了技术故障。",
+    "或者你遇到问题，别人教你一步步怎么解决。\n我就常从技术团队那儿听到这种话。\n我说，喂，我这儿出问题了，他们就说，重启一下电脑就好啦。\n这些都是特别常见的情况，今天这节课你能学会用英语怎么描述。\n好，很好。\n当然，如果对这节课或别的课程有疑问，欢迎到我们网站 EnglishPod.com 的课程页面。",
+    "可以在那儿留言、提问，我们下期见。\n拜拜。\n拜拜。"
+  ],
+  "translation": {
+    "method": "session-translation-with-dialogue-reuse",
+    "sourceSha256": "2a24842a5a81e3809b7e43d2b28cf199a5733ee494aca04690e17df66f213880",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
+  }
 }

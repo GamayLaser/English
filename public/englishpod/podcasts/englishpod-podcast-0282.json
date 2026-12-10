@@ -49,1456 +49,1709 @@
       "paragraphIndex": 0,
       "startSec": 0.0,
       "endSec": 3.44,
-      "text": "You Hello everyone and welcome to EnglishPod."
+      "text": "You Hello everyone and welcome to EnglishPod.",
+      "zh": "大家好，欢迎收听 EnglishPod。"
     },
     {
       "id": "englishpod-podcast-0282-1",
       "paragraphIndex": 0,
       "startSec": 3.5,
       "endSec": 4.1,
-      "text": "My name is Marco."
+      "text": "My name is Marco.",
+      "zh": "我是马可。"
     },
     {
       "id": "englishpod-podcast-0282-2",
       "paragraphIndex": 0,
       "startSec": 4.46,
       "endSec": 8.51,
-      "text": "My name is Catherine and today we have an advanced level lesson for you."
+      "text": "My name is Catherine and today we have an advanced level lesson for you.",
+      "zh": "我是凯瑟琳，今天我们要给大家上一节高级别的课。"
     },
     {
       "id": "englishpod-podcast-0282-3",
       "paragraphIndex": 0,
       "startSec": 8.51,
       "endSec": 9.6,
-      "text": "This one's a bit difficult."
+      "text": "This one's a bit difficult.",
+      "zh": "这课有点难。"
     },
     {
       "id": "englishpod-podcast-0282-4",
       "paragraphIndex": 0,
       "startSec": 10.06,
       "endSec": 11.04,
-      "text": "It's all about science."
+      "text": "It's all about science.",
+      "zh": "全是关于科学的。"
     },
     {
       "id": "englishpod-podcast-0282-5",
       "paragraphIndex": 0,
       "startSec": 11.68,
       "endSec": 12.18,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0282-6",
       "paragraphIndex": 1,
       "startSec": 12.26,
       "endSec": 23.44,
-      "text": "Today, we're going to talk about physics, specifically about, well, you know, things like Stephen Hawking and wormholes, black holes and general theory of relativity and all that good stuff."
+      "text": "Today, we're going to talk about physics, specifically about, well, you know, things like Stephen Hawking and wormholes, black holes and general theory of relativity and all that good stuff.",
+      "zh": "今天我们要聊聊物理，具体说，就是像史蒂芬·霍金、虫洞、黑洞以及广义相对论之类的好东西。"
     },
     {
       "id": "englishpod-podcast-0282-7",
       "paragraphIndex": 1,
       "startSec": 23.76,
       "endSec": 24.1,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-8",
       "paragraphIndex": 1,
       "startSec": 24.2,
       "endSec": 25.26,
-      "text": "So we're in class."
+      "text": "So we're in class.",
+      "zh": "我们现在在课堂上。"
     },
     {
       "id": "englishpod-podcast-0282-9",
       "paragraphIndex": 1,
       "startSec": 25.44,
       "endSec": 29.0,
-      "text": "We're learning about physics today and you're going to hear a lot of terms."
+      "text": "We're learning about physics today and you're going to hear a lot of terms.",
+      "zh": "今天学物理，你会听到很多术语。"
     },
     {
       "id": "englishpod-podcast-0282-10",
       "paragraphIndex": 1,
       "startSec": 29.16,
       "endSec": 33.48,
-      "text": "Don't worry if you're not really sure. what they mean, we'll be back in a moment to talk about them."
+      "text": "Don't worry if you're not really sure. what they mean, we'll be back in a moment to talk about them.",
+      "zh": "如果你不太确定它们是什么意思，别担心，我们稍后回来讲解。"
     },
     {
       "id": "englishpod-podcast-0282-11",
       "paragraphIndex": 2,
       "startSec": 43.09,
       "endSec": 44.39,
-      "text": "Good morning everybody."
+      "text": "Good morning everybody.",
+      "zh": "大家早上好。"
     },
     {
       "id": "englishpod-podcast-0282-12",
       "paragraphIndex": 2,
       "startSec": 44.85,
       "endSec": 45.97,
-      "text": "Welcome to Physics 101."
+      "text": "Welcome to Physics 101.",
+      "zh": "欢迎来到物理101。"
     },
     {
       "id": "englishpod-podcast-0282-13",
       "paragraphIndex": 2,
       "startSec": 46.42,
       "endSec": 49.6,
-      "text": "My name is Ed Brown and I will be your professor for this semester."
+      "text": "My name is Ed Brown and I will be your professor for this semester.",
+      "zh": "我是埃德·布朗，这学期由我来做你们的教授。"
     },
     {
       "id": "englishpod-podcast-0282-14",
       "paragraphIndex": 2,
       "startSec": 50.16,
       "endSec": 51.61,
-      "text": "Since the day is our first day."
+      "text": "Since the day is our first day.",
+      "zh": "因为今天是第一天。"
     },
     {
       "id": "englishpod-podcast-0282-15",
       "paragraphIndex": 2,
       "startSec": 51.61,
       "endSec": 57.78,
-      "text": "I wanted to give you an overview of what this course will look like, how you will be graded, and what we will cover this semester."
+      "text": "I wanted to give you an overview of what this course will look like, how you will be graded, and what we will cover this semester.",
+      "zh": "我想给大家概览一下这门课的样子、评分方式，以及这学期我们要讲的内容。"
     },
     {
       "id": "englishpod-podcast-0282-16",
       "paragraphIndex": 2,
       "startSec": 58.44,
       "endSec": 62.52,
-      "text": "Will we be focusing more on theoretical physics or experimental physics, professor?"
+      "text": "Will we be focusing more on theoretical physics or experimental physics, professor?",
+      "zh": "教授，我们会更侧重理论物理还是实验物理？"
     },
     {
       "id": "englishpod-podcast-0282-17",
       "paragraphIndex": 3,
       "startSec": 63.0,
       "endSec": 68.12,
-      "text": "This is an introductory course, and my aim is to give you a broad overview of the field of physics."
+      "text": "This is an introductory course, and my aim is to give you a broad overview of the field of physics.",
+      "zh": "这是一门导论课，我的目标是让大家对物理领域有一个全面的概览。"
     },
     {
       "id": "englishpod-podcast-0282-18",
       "paragraphIndex": 3,
       "startSec": 68.56,
       "endSec": 75.8,
-      "text": "The term physics encompasses many different areas of research and study, and I hope this course will provide you with a conceptual understanding of physics."
+      "text": "The term physics encompasses many different areas of research and study, and I hope this course will provide you with a conceptual understanding of physics.",
+      "zh": "物理这个术语涵盖许多不同的研究和学习领域，我希望这门课能让大家对物理有一个概念性的理解。"
     },
     {
       "id": "englishpod-podcast-0282-19",
       "paragraphIndex": 3,
       "startSec": 75.8,
       "endSec": 80.21,
-      "text": "Which will prove useful whether or not you choose to further your study in the field."
+      "text": "Which will prove useful whether or not you choose to further your study in the field.",
+      "zh": "无论你们将来是否选择在这个领域继续深造，这种理解都会有用。"
     },
     {
       "id": "englishpod-podcast-0282-20",
       "paragraphIndex": 3,
       "startSec": 80.73,
       "endSec": 84.09,
-      "text": "We will begin the course by looking at the fundamental concepts of physics."
+      "text": "We will begin the course by looking at the fundamental concepts of physics.",
+      "zh": "我们会从物理学的基本概念讲起。"
     },
     {
       "id": "englishpod-podcast-0282-21",
       "paragraphIndex": 3,
       "startSec": 84.35,
       "endSec": 88.57,
-      "text": "Then by the middle of the semester we will begin exploring the more theoretical side of physics."
+      "text": "Then by the middle of the semester we will begin exploring the more theoretical side of physics.",
+      "zh": "到学期中段，我们会开始探讨物理中更偏理论的部分。"
     },
     {
       "id": "englishpod-podcast-0282-22",
       "paragraphIndex": 3,
       "startSec": 89.21,
       "endSec": 95.38,
-      "text": "It is essential that you first have a firm grasp of the fundamentals, so that you can better understand the theoretical concepts."
+      "text": "It is essential that you first have a firm grasp of the fundamentals, so that you can better understand the theoretical concepts.",
+      "zh": "你们必须先牢牢掌握基础，才能更好地理解那些理论概念。"
     },
     {
       "id": "englishpod-podcast-0282-23",
       "paragraphIndex": 4,
       "startSec": 95.38,
       "endSec": 96.25,
-      "text": "When we get to them."
+      "text": "When we get to them.",
+      "zh": "等我们讲到的时候。"
     },
     {
       "id": "englishpod-podcast-0282-24",
       "paragraphIndex": 4,
       "startSec": 96.65,
       "endSec": 100.85,
-      "text": "Will we learn about black holes, wormholes, and string theory?"
+      "text": "Will we learn about black holes, wormholes, and string theory?",
+      "zh": "我们会学黑洞、虫洞和弦理论吗？"
     },
     {
       "id": "englishpod-podcast-0282-25",
       "paragraphIndex": 4,
       "startSec": 101.07,
       "endSec": 105.03,
-      "text": "We will learn about the general theory of relativity, including black holes."
+      "text": "We will learn about the general theory of relativity, including black holes.",
+      "zh": "我们会学广义相对论，包括黑洞。"
     },
     {
       "id": "englishpod-podcast-0282-26",
       "paragraphIndex": 5,
       "startSec": 130.3,
       "endSec": 134.4,
-      "text": "Oh man, looks like this isn't going to be the easy A I thought it B."
+      "text": "Oh man, looks like this isn't going to be the easy A I thought it B.",
+      "zh": "天哪，看来这可不是我原本以为的轻松拿A的课。"
     },
     {
       "id": "englishpod-podcast-0282-27",
       "paragraphIndex": 5,
       "startSec": 139.19,
       "endSec": 140.29,
-      "text": "Alright, we're back."
+      "text": "Alright, we're back.",
+      "zh": "好，我们回来了。"
     },
     {
       "id": "englishpod-podcast-0282-28",
       "paragraphIndex": 5,
       "startSec": 140.53,
       "endSec": 146.77,
-      "text": "So obviously we are in a class, as you said, and the professor is pretty much introducing the course and what's going to happen during the semester."
+      "text": "So obviously we are in a class, as you said, and the professor is pretty much introducing the course and what's going to happen during the semester.",
+      "zh": "显然我们在课堂上，正如你说的，教授基本是在介绍这门课以及这学期会发生什么。"
     },
     {
       "id": "englishpod-podcast-0282-29",
       "paragraphIndex": 5,
       "startSec": 146.89,
       "endSec": 147.41,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-30",
       "paragraphIndex": 5,
       "startSec": 147.41,
       "endSec": 151.91,
-      "text": "So he's talking about the different kinds of physics or the different elements of physics."
+      "text": "So he's talking about the different kinds of physics or the different elements of physics.",
+      "zh": "他谈到了不同种类的物理，也就是物理的不同分支。"
     },
     {
       "id": "englishpod-podcast-0282-31",
       "paragraphIndex": 5,
       "startSec": 151.91,
       "endSec": 155.13,
-      "text": "That will be a part of this course, and there's a very eager student."
+      "text": "That will be a part of this course, and there's a very eager student.",
+      "zh": "这些都是这门课要讲的内容，另外还有个特别热心的学生。"
     },
     {
       "id": "englishpod-podcast-0282-32",
       "paragraphIndex": 6,
       "startSec": 155.19,
       "endSec": 160.41,
-      "text": "He's very excited and he wants to know are these interesting things going to be a part of the course?"
+      "text": "He's very excited and he wants to know are these interesting things going to be a part of the course?",
+      "zh": "他很兴奋，想知道这些有趣的东西会不会包含在课程里。"
     },
     {
       "id": "englishpod-podcast-0282-33",
       "paragraphIndex": 6,
       "startSec": 160.51,
       "endSec": 161.74,
-      "text": "And so when we start out."
+      "text": "And so when we start out.",
+      "zh": "我们一开始的时候。"
     },
     {
       "id": "englishpod-podcast-0282-34",
       "paragraphIndex": 6,
       "startSec": 161.74,
       "endSec": 169.53,
-      "text": "We talked about these two different fields of physics, and I think maybe it would be helpful to start there with these two branches. of this field."
+      "text": "We talked about these two different fields of physics, and I think maybe it would be helpful to start there with these two branches. of this field.",
+      "zh": "我们提到了物理的两个不同领域，我想从这个领域的这两个分支讲起可能会有帮助。"
     },
     {
       "id": "englishpod-podcast-0282-35",
       "paragraphIndex": 6,
       "startSec": 169.77,
       "endSec": 170.13,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-36",
       "paragraphIndex": 6,
       "startSec": 170.17,
       "endSec": 177.15,
-      "text": "He mentioned this boy Matt said if they're going to be focusing more on theoretical physics or experimental physics."
+      "text": "He mentioned this boy Matt said if they're going to be focusing more on theoretical physics or experimental physics.",
+      "zh": "他提到那个男孩马特问，他们会更侧重理论物理还是实验物理。"
     },
     {
       "id": "englishpod-podcast-0282-37",
       "paragraphIndex": 6,
       "startSec": 177.91,
       "endSec": 182.97,
-      "text": "Now theoretical physics and experimental physics are what we call two different branches of physics."
+      "text": "Now theoretical physics and experimental physics are what we call two different branches of physics.",
+      "zh": "理论物理和实验物理是我们所说的物理的两个不同分支。"
     },
     {
       "id": "englishpod-podcast-0282-38",
       "paragraphIndex": 7,
       "startSec": 183.13,
       "endSec": 184.19,
-      "text": "That means they're both physics."
+      "text": "That means they're both physics.",
+      "zh": "意思是它们都属于物理。"
     },
     {
       "id": "englishpod-podcast-0282-39",
       "paragraphIndex": 7,
       "startSec": 184.47,
       "endSec": 188.99,
-      "text": "But people who do them have different methods and maybe focus on different things."
+      "text": "But people who do them have different methods and maybe focus on different things.",
+      "zh": "但做这两类研究的人方法不同，关注的东西也许也不同。"
     },
     {
       "id": "englishpod-podcast-0282-40",
       "paragraphIndex": 7,
       "startSec": 190.21,
       "endSec": 191.97,
-      "text": "Theoretical comes from the word theory."
+      "text": "Theoretical comes from the word theory.",
+      "zh": "Theoretical（理论的）来自 theory（理论）这个词。"
     },
     {
       "id": "englishpod-podcast-0282-41",
       "paragraphIndex": 7,
       "startSec": 192.47,
       "endSec": 192.81,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-42",
       "paragraphIndex": 7,
       "startSec": 193.33,
       "endSec": 199.11,
-      "text": "So I have a theory about something and I'm going to think about if whether or not it's possible."
+      "text": "So I have a theory about something and I'm going to think about if whether or not it's possible.",
+      "zh": "比如我对某件事有个理论，我会想它到底可不可能。"
     },
     {
       "id": "englishpod-podcast-0282-43",
       "paragraphIndex": 7,
       "startSec": 199.11,
       "endSec": 201.96,
-      "text": "And maybe, you know, there's some math involved."
+      "text": "And maybe, you know, there's some math involved.",
+      "zh": "也许还会涉及一些数学。"
     },
     {
       "id": "englishpod-podcast-0282-44",
       "paragraphIndex": 8,
       "startSec": 201.96,
       "endSec": 213.63,
-      "text": "But with experimental physics, the keyword here is experiment, experimental, that means we actually build experiments to test our theories, that's right, so I guess, theoretical physics."
+      "text": "But with experimental physics, the keyword here is experiment, experimental, that means we actually build experiments to test our theories, that's right, so I guess, theoretical physics.",
+      "zh": "但实验物理的关键词是 experiment（实验），experimental 意思是我们真的去做实验来检验我们的理论，对，所以我想，理论物理。"
     },
     {
       "id": "englishpod-podcast-0282-45",
       "paragraphIndex": 8,
       "startSec": 213.63,
       "endSec": 221.94,
-      "text": "We can just have theories about how things happen or explain them, but we can't really prove them, we can just have theories around them."
+      "text": "We can just have theories about how things happen or explain them, but we can't really prove them, we can just have theories around them.",
+      "zh": "我们可以对事情如何发生提出理论或加以解释，但没法真正证明，只能围绕它们提出理论。"
     },
     {
       "id": "englishpod-podcast-0282-46",
       "paragraphIndex": 8,
       "startSec": 221.94,
       "endSec": 229.51,
-      "text": "Maybe we can try and prove them mathematically, but experimental physics, you can actually, as you said, create an experiment to prove it or not."
+      "text": "Maybe we can try and prove them mathematically, but experimental physics, you can actually, as you said, create an experiment to prove it or not.",
+      "zh": "也许我们可以试着用数学证明，但实验物理，你真的可以像你说的那样，做一个实验来证明或证伪。"
     },
     {
       "id": "englishpod-podcast-0282-47",
       "paragraphIndex": 8,
       "startSec": 229.81,
       "endSec": 230.31,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-48",
       "paragraphIndex": 8,
       "startSec": 230.53,
       "endSec": 234.87,
-      "text": "And so those are the two main branches that the young man asks about."
+      "text": "And so those are the two main branches that the young man asks about.",
+      "zh": "这就是那个年轻人问的两个主要分支。"
     },
     {
       "id": "englishpod-podcast-0282-49",
       "paragraphIndex": 8,
       "startSec": 235.07,
       "endSec": 239.19,
-      "text": "But the professor says, you know, listen, we're going to be talking about the fundamental concepts of physics."
+      "text": "But the professor says, you know, listen, we're going to be talking about the fundamental concepts of physics.",
+      "zh": "但教授说，听着，我们要讲的是物理学的基本概念。"
     },
     {
       "id": "englishpod-podcast-0282-50",
       "paragraphIndex": 9,
       "startSec": 239.35,
       "endSec": 245.89,
-      "text": "And so fundamental concepts are things that you often hear a professor talk about in your introductory class."
+      "text": "And so fundamental concepts are things that you often hear a professor talk about in your introductory class.",
+      "zh": "基本概念是你在导论课上经常听教授讲的东西。"
     },
     {
       "id": "englishpod-podcast-0282-51",
       "paragraphIndex": 9,
       "startSec": 246.03,
       "endSec": 248.21,
-      "text": "So introductions to mathematics or introduction to physics."
+      "text": "So introductions to mathematics or introduction to physics.",
+      "zh": "比如数学导论或者物理导论。"
     },
     {
       "id": "englishpod-podcast-0282-52",
       "paragraphIndex": 9,
       "startSec": 248.57,
       "endSec": 250.79,
-      "text": "So fundamental concepts are the basics."
+      "text": "So fundamental concepts are the basics.",
+      "zh": "基本概念就是基础。"
     },
     {
       "id": "englishpod-podcast-0282-53",
       "paragraphIndex": 9,
       "startSec": 251.37,
       "endSec": 251.83,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-54",
       "paragraphIndex": 9,
       "startSec": 251.93,
       "endSec": 259.76,
-      "text": "So the most important, but also the ones at the very bottom, the foundation. because you can learn about more difficult or more complicated things later."
+      "text": "So the most important, but also the ones at the very bottom, the foundation. because you can learn about more difficult or more complicated things later.",
+      "zh": "也就是最重要的、同时位于最底层的东西，是根基，因为你之后才能学习更难、更复杂的内容。"
     },
     {
       "id": "englishpod-podcast-0282-55",
       "paragraphIndex": 9,
       "startSec": 260.24,
       "endSec": 261.66,
-      "text": "But first you have to have a foundation."
+      "text": "But first you have to have a foundation.",
+      "zh": "但首先你得有这个基础。"
     },
     {
       "id": "englishpod-podcast-0282-56",
       "paragraphIndex": 10,
       "startSec": 261.92,
       "endSec": 263.54,
-      "text": "So those are the fundamental concepts."
+      "text": "So those are the fundamental concepts.",
+      "zh": "这些就是基本概念。"
     },
     {
       "id": "englishpod-podcast-0282-57",
       "paragraphIndex": 10,
       "startSec": 264.14,
       "endSec": 264.22,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-58",
       "paragraphIndex": 10,
       "startSec": 264.62,
       "endSec": 268.8,
-      "text": "And actually, after the professor said that this other, this guy."
+      "text": "And actually, after the professor said that this other, this guy.",
+      "zh": "实际上，教授说完之后，另一个人，也就是那个马特。"
     },
     {
       "id": "englishpod-podcast-0282-59",
       "paragraphIndex": 10,
       "startSec": 268.8,
       "endSec": 274.92,
-      "text": "Matt went on to ask if they were going to learn about black holes, wormholes and string theory."
+      "text": "Matt went on to ask if they were going to learn about black holes, wormholes and string theory.",
+      "zh": "接着问他们会不会学黑洞、虫洞和弦理论。"
     },
     {
       "id": "englishpod-podcast-0282-60",
       "paragraphIndex": 10,
       "startSec": 275.38,
       "endSec": 275.74,
-      "text": "OK."
+      "text": "OK.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0282-61",
       "paragraphIndex": 10,
       "startSec": 275.92,
       "endSec": 279.22,
-      "text": "So three very important parts of physics but very very complicated things."
+      "text": "So three very important parts of physics but very very complicated things.",
+      "zh": "这是物理中三个非常重要的部分，但也是非常非常复杂的东西。"
     },
     {
       "id": "englishpod-podcast-0282-62",
       "paragraphIndex": 11,
       "startSec": 279.34,
       "endSec": 281.08,
-      "text": "The first two are related right."
+      "text": "The first two are related right.",
+      "zh": "前两个是相关的，对吧。"
     },
     {
       "id": "englishpod-podcast-0282-63",
       "paragraphIndex": 11,
       "startSec": 281.14,
       "endSec": 283.5,
-      "text": "So we've got astrophysics."
+      "text": "So we've got astrophysics.",
+      "zh": "我们有天体物理学。"
     },
     {
       "id": "englishpod-podcast-0282-64",
       "paragraphIndex": 11,
       "startSec": 283.78,
       "endSec": 285.04,
-      "text": "Astro means star."
+      "text": "Astro means star.",
+      "zh": "Astro 意思是恒星。"
     },
     {
       "id": "englishpod-podcast-0282-65",
       "paragraphIndex": 11,
       "startSec": 285.38,
       "endSec": 285.48,
-      "text": "So."
+      "text": "So.",
+      "zh": "所以。"
     },
     {
       "id": "englishpod-podcast-0282-66",
       "paragraphIndex": 11,
       "startSec": 285.54,
       "endSec": 290.86,
-      "text": "Astrophysics is the physics of things, bodies in space, planets, stars, things like that."
+      "text": "Astrophysics is the physics of things, bodies in space, planets, stars, things like that.",
+      "zh": "天体物理学就是关于太空中的物体、天体、行星、恒星之类的物理。"
     },
     {
       "id": "englishpod-podcast-0282-67",
       "paragraphIndex": 11,
       "startSec": 290.86,
       "endSec": 297.98,
-      "text": "That's right, and so two concepts that we often talk about in astrophysics are black holes and wormholes, That's right."
+      "text": "That's right, and so two concepts that we often talk about in astrophysics are black holes and wormholes, That's right.",
+      "zh": "对，我们在天体物理学里常谈的两个概念就是黑洞和虫洞，没错。"
     },
     {
       "id": "englishpod-podcast-0282-68",
       "paragraphIndex": 12,
       "startSec": 298.0,
       "endSec": 301.75,
-      "text": "So I think many of you have already heard this word black hole."
+      "text": "So I think many of you have already heard this word black hole.",
+      "zh": "我想很多人已经听过 black hole（黑洞）这个词。"
     },
     {
       "id": "englishpod-podcast-0282-69",
       "paragraphIndex": 12,
       "startSec": 301.75,
       "endSec": 308.29,
-      "text": "The concept of it is basically a huge hole in space that just sucks up everything, the gravitational force."
+      "text": "The concept of it is basically a huge hole in space that just sucks up everything, the gravitational force.",
+      "zh": "它的概念基本上就是太空中的一个巨大的洞，把一切都吸进去，靠的是引力。"
     },
     {
       "id": "englishpod-podcast-0282-70",
       "paragraphIndex": 12,
       "startSec": 308.29,
       "endSec": 314.32,
-      "text": "So the pull of gravity is so strong that nothing can resist it, everything that comes close to the to a black hole."
+      "text": "So the pull of gravity is so strong that nothing can resist it, everything that comes close to the to a black hole.",
+      "zh": "也就是引力非常强，没有什么能抵抗它，任何靠近黑洞的东西。"
     },
     {
       "id": "englishpod-podcast-0282-71",
       "paragraphIndex": 12,
       "startSec": 314.32,
       "endSec": 315.21,
-      "text": "It's like an drain."
+      "text": "It's like an drain.",
+      "zh": "就像下水道。"
     },
     {
       "id": "englishpod-podcast-0282-72",
       "paragraphIndex": 12,
       "startSec": 315.69,
       "endSec": 318.01,
-      "text": "Everything that comes close to it gets sucked in."
+      "text": "Everything that comes close to it gets sucked in.",
+      "zh": "任何靠近它的东西都会被吸进去。"
     },
     {
       "id": "englishpod-podcast-0282-73",
       "paragraphIndex": 12,
       "startSec": 318.59,
       "endSec": 319.93,
-      "text": "No light can escape it."
+      "text": "No light can escape it.",
+      "zh": "连光都逃不出来。"
     },
     {
       "id": "englishpod-podcast-0282-74",
       "paragraphIndex": 13,
       "startSec": 320.05,
       "endSec": 320.63,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-75",
       "paragraphIndex": 13,
       "startSec": 321.15,
       "endSec": 323.53,
-      "text": "And the other concept there is a wormhole."
+      "text": "And the other concept there is a wormhole.",
+      "zh": "另一个概念是 wormhole（虫洞）。"
     },
     {
       "id": "englishpod-podcast-0282-76",
       "paragraphIndex": 13,
       "startSec": 323.89,
       "endSec": 331.26,
-      "text": "So it's basically a sort of bending of space and time, in which you can travel from one point to another."
+      "text": "So it's basically a sort of bending of space and time, in which you can travel from one point to another.",
+      "zh": "它基本上是一种空间和时间的弯曲，你可以借它从一个点到达另一个点。"
     },
     {
       "id": "englishpod-podcast-0282-77",
       "paragraphIndex": 13,
       "startSec": 331.26,
       "endSec": 333.11,
-      "text": "A lot faster than going in a straight line."
+      "text": "A lot faster than going in a straight line.",
+      "zh": "比走直线快得多。"
     },
     {
       "id": "englishpod-podcast-0282-78",
       "paragraphIndex": 13,
       "startSec": 333.21,
       "endSec": 334.51,
-      "text": "Or from one time to another."
+      "text": "Or from one time to another.",
+      "zh": "或者从一个时间到另一个时间。"
     },
     {
       "id": "englishpod-podcast-0282-79",
       "paragraphIndex": 13,
       "startSec": 334.61,
       "endSec": 338.65,
-      "text": "So this is a very, very popular concept in science fiction movies and books."
+      "text": "So this is a very, very popular concept in science fiction movies and books.",
+      "zh": "所以这是科幻电影和书籍里非常非常流行的概念。"
     },
     {
       "id": "englishpod-podcast-0282-80",
       "paragraphIndex": 14,
       "startSec": 339.09,
       "endSec": 344.79,
-      "text": "For example, Star Trek, the most recent movie, the new movie Star Trek, there was a wormhole."
+      "text": "For example, Star Trek, the most recent movie, the new movie Star Trek, there was a wormhole.",
+      "zh": "比如《星际迷航》，最新的那部电影，新的《星际迷航》电影里，就有虫洞。"
     },
     {
       "id": "englishpod-podcast-0282-81",
       "paragraphIndex": 14,
       "startSec": 344.99,
       "endSec": 348.73,
-      "text": "So one ship goes from the future and it comes into the past."
+      "text": "So one ship goes from the future and it comes into the past.",
+      "zh": "一艘飞船从未来出发，来到了过去。"
     },
     {
       "id": "englishpod-podcast-0282-82",
       "paragraphIndex": 14,
       "startSec": 348.93,
       "endSec": 349.33,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-83",
       "paragraphIndex": 14,
       "startSec": 349.35,
       "endSec": 351.09,
-      "text": "So it has to travel through this wormhole."
+      "text": "So it has to travel through this wormhole.",
+      "zh": "所以它必须穿过这个虫洞。"
     },
     {
       "id": "englishpod-podcast-0282-84",
       "paragraphIndex": 14,
       "startSec": 351.23,
       "endSec": 351.81,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0282-85",
       "paragraphIndex": 14,
       "startSec": 351.93,
       "endSec": 354.93,
-      "text": "So, and actually, yeah, you say science fiction and it."
+      "text": "So, and actually, yeah, you say science fiction and it.",
+      "zh": "所以，对了，你刚才说科幻，它……"
     },
     {
       "id": "englishpod-podcast-0282-86",
       "paragraphIndex": 15,
       "startSec": 354.93,
       "endSec": 356.93,
-      "text": "And obviously it's hard to prove it."
+      "text": "And obviously it's hard to prove it.",
+      "zh": "显然很难证明它。"
     },
     {
       "id": "englishpod-podcast-0282-87",
       "paragraphIndex": 15,
       "startSec": 356.93,
       "endSec": 365.49,
-      "text": "But this is one of the concepts that Physicists think they can prove someday, someday, and this is why it's a part of theoretical physics, That's right."
+      "text": "But this is one of the concepts that Physicists think they can prove someday, someday, and this is why it's a part of theoretical physics, That's right.",
+      "zh": "但这是物理学家认为有一天能证明的概念之一，所以才属于理论物理，没错。"
     },
     {
       "id": "englishpod-podcast-0282-88",
       "paragraphIndex": 15,
       "startSec": 365.57,
       "endSec": 368.49,
-      "text": "And what about this other concept string theory?"
+      "text": "And what about this other concept string theory?",
+      "zh": "那另一个概念 string theory（弦理论）呢？"
     },
     {
       "id": "englishpod-podcast-0282-89",
       "paragraphIndex": 15,
       "startSec": 369.03,
       "endSec": 380.73,
-      "text": "Okay, string theory is a is a theory about the way the world works, basically, and it is a theory that actually competes with Einstein's view of the way the world works."
+      "text": "Okay, string theory is a is a theory about the way the world works, basically, and it is a theory that actually competes with Einstein's view of the way the world works.",
+      "zh": "好，弦理论基本上是关于世界如何运作的一种理论，而且它实际上与爱因斯坦看待世界的方式相竞争。"
     },
     {
       "id": "englishpod-podcast-0282-90",
       "paragraphIndex": 15,
       "startSec": 380.73,
       "endSec": 381.17,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-91",
       "paragraphIndex": 15,
       "startSec": 381.17,
       "endSec": 394.54,
-      "text": "And string theory is about basically strings that are vibrating, and that's the way the entire universe is kind of built. Yeah, so basically, at the subatomic level, usually you're supposed to have an atom."
+      "text": "And string theory is about basically strings that are vibrating, and that's the way the entire universe is kind of built. Yeah, so basically, at the subatomic level, usually you're supposed to have an atom.",
+      "zh": "弦理论讲的是振动的弦，整个宇宙基本上就是以这种方式构成的。对，基本上在亚原子层面，通常你应该有个原子。"
     },
     {
       "id": "englishpod-podcast-0282-92",
       "paragraphIndex": 16,
       "startSec": 394.54,
       "endSec": 395.65,
-      "text": "But also, supposedly."
+      "text": "But also, supposedly.",
+      "zh": "不过据说。"
     },
     {
       "id": "englishpod-podcast-0282-93",
       "paragraphIndex": 16,
       "startSec": 395.65,
       "endSec": 403.69,
-      "text": "These atoms are made up of strings that, depending on the frequency at which they vibrate, they can constitute different elements or different parts."
+      "text": "These atoms are made up of strings that, depending on the frequency at which they vibrate, they can constitute different elements or different parts.",
+      "zh": "这些原子是由弦组成的，根据弦振动的频率不同，它们可以构成不同的元素或不同的部分。"
     },
     {
       "id": "englishpod-podcast-0282-94",
       "paragraphIndex": 16,
       "startSec": 403.69,
       "endSec": 404.56,
-      "text": "Different kinds of matter, right?"
+      "text": "Different kinds of matter, right?",
+      "zh": "不同种类的物质，对吧？"
     },
     {
       "id": "englishpod-podcast-0282-95",
       "paragraphIndex": 16,
       "startSec": 404.56,
       "endSec": 404.9,
-      "text": "Exactly."
+      "text": "Exactly.",
+      "zh": "正是。"
     },
     {
       "id": "englishpod-podcast-0282-96",
       "paragraphIndex": 16,
       "startSec": 405.32,
       "endSec": 416.03,
-      "text": "And so we're talking about the very, very, very, very, very, very smallest building blocks of the things in the world. atoms and even quarks and jewels and those things."
+      "text": "And so we're talking about the very, very, very, very, very, very smallest building blocks of the things in the world. atoms and even quarks and jewels and those things.",
+      "zh": "所以我们谈论的是世界上事物最最最最最最小的构成单元，原子，甚至是夸克、胶子之类的东西。"
     },
     {
       "id": "englishpod-podcast-0282-97",
       "paragraphIndex": 16,
       "startSec": 416.61,
       "endSec": 416.69,
-      "text": "Exactly."
+      "text": "Exactly.",
+      "zh": "正是。"
     },
     {
       "id": "englishpod-podcast-0282-98",
       "paragraphIndex": 17,
       "startSec": 416.83,
       "endSec": 422.45,
-      "text": "So it's actually one of these new things that people are talking about string theory."
+      "text": "So it's actually one of these new things that people are talking about string theory.",
+      "zh": "所以弦理论是人们现在谈论的这些新事物之一。"
     },
     {
       "id": "englishpod-podcast-0282-99",
       "paragraphIndex": 17,
       "startSec": 422.59,
       "endSec": 430.25,
-      "text": "It's kind of this new way of seeing the world and explaining the unexplainable, because there are so many things still in the world that we can't explain."
+      "text": "It's kind of this new way of seeing the world and explaining the unexplainable, because there are so many things still in the world that we can't explain.",
+      "zh": "它算是看待世界、解释无法解释之事的一种新方式，因为世界上还有很多东西我们无法解释。"
     },
     {
       "id": "englishpod-podcast-0282-100",
       "paragraphIndex": 17,
       "startSec": 430.53,
       "endSec": 436.69,
-      "text": "And people argue about this because obviously if you can't prove it, it's hard to say what is right and what is wrong."
+      "text": "And people argue about this because obviously if you can't prove it, it's hard to say what is right and what is wrong.",
+      "zh": "人们对此争论不休，因为显然如果你没法证明，就很难说谁对谁错。"
     },
     {
       "id": "englishpod-podcast-0282-101",
       "paragraphIndex": 17,
       "startSec": 436.71,
       "endSec": 437.21,
-      "text": "Exactly."
+      "text": "Exactly.",
+      "zh": "正是。"
     },
     {
       "id": "englishpod-podcast-0282-102",
       "paragraphIndex": 17,
       "startSec": 437.61,
       "endSec": 442.53,
-      "text": "But actually, one thing that was proven was Einstein's general theory of Relativity."
+      "text": "But actually, one thing that was proven was Einstein's general theory of Relativity.",
+      "zh": "但有一点被证明了，那就是爱因斯坦的广义相对论。"
     },
     {
       "id": "englishpod-podcast-0282-103",
       "paragraphIndex": 17,
       "startSec": 442.53,
       "endSec": 446.52,
-      "text": "So this is something we all learned back in high school or in college."
+      "text": "So this is something we all learned back in high school or in college.",
+      "zh": "这是我们所有人在高中或大学都学过的东西。"
     },
     {
       "id": "englishpod-podcast-0282-104",
       "paragraphIndex": 18,
       "startSec": 446.52,
       "endSec": 447.23,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-105",
       "paragraphIndex": 18,
       "startSec": 447.23,
       "endSec": 455.04,
-      "text": "So basically, the general theory of relativity is this idea that space and time are not fixed, They're they're relative to each other."
+      "text": "So basically, the general theory of relativity is this idea that space and time are not fixed, They're they're relative to each other.",
+      "zh": "基本上，广义相对论就是这样一个观点：空间和时间不是固定的，它们是相对的。"
     },
     {
       "id": "englishpod-podcast-0282-106",
       "paragraphIndex": 18,
       "startSec": 455.04,
       "endSec": 462.75,
-      "text": "So an example my teacher used to use is that when you travel very, very, very fast, Imagine going around a jet around the world."
+      "text": "So an example my teacher used to use is that when you travel very, very, very fast, Imagine going around a jet around the world.",
+      "zh": "比如我老师过去常举的例子，当你以非常非常快的速度旅行时，想象一架喷气式飞机绕地球飞行。"
     },
     {
       "id": "englishpod-podcast-0282-107",
       "paragraphIndex": 18,
       "startSec": 462.75,
       "endSec": 464.39,
-      "text": "Counterclockwise."
+      "text": "Counterclockwise.",
+      "zh": "逆时针方向。"
     },
     {
       "id": "englishpod-podcast-0282-108",
       "paragraphIndex": 18,
       "startSec": 464.39,
       "endSec": 467.38,
-      "text": "Time slows down the faster you move."
+      "text": "Time slows down the faster you move.",
+      "zh": "你移动得越快，时间就越慢。"
     },
     {
       "id": "englishpod-podcast-0282-109",
       "paragraphIndex": 18,
       "startSec": 467.38,
       "endSec": 467.89,
-      "text": "Mm-hmm."
+      "text": "Mm-hmm.",
+      "zh": "嗯哼。"
     },
     {
       "id": "englishpod-podcast-0282-110",
       "paragraphIndex": 19,
       "startSec": 467.97,
       "endSec": 472.74,
-      "text": "Okay, so that proves that that time and space are not fixed."
+      "text": "Okay, so that proves that that time and space are not fixed.",
+      "zh": "好，这就证明了时间和空间不是固定的。"
     },
     {
       "id": "englishpod-podcast-0282-111",
       "paragraphIndex": 19,
       "startSec": 473.22,
       "endSec": 473.62,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-112",
       "paragraphIndex": 19,
       "startSec": 473.94,
       "endSec": 484.53,
-      "text": "Actually, this, the general theory of relativity, and specifically this aspect of speed and time, was proven with the example that you give."
+      "text": "Actually, this, the general theory of relativity, and specifically this aspect of speed and time, was proven with the example that you give.",
+      "zh": "实际上，广义相对论，尤其是速度和时间这一方面，就是用你举的那个例子证明的。"
     },
     {
       "id": "englishpod-podcast-0282-113",
       "paragraphIndex": 19,
       "startSec": 484.53,
       "endSec": 495.1,
-      "text": "With two atomic clocks that you kept one on the ground, like, I don't know, your house, and you put one in an airplane that was traveling faster than the speed of sound."
+      "text": "With two atomic clocks that you kept one on the ground, like, I don't know, your house, and you put one in an airplane that was traveling faster than the speed of sound.",
+      "zh": "用两个原子钟，一个留在地面，比如说放在你家里，另一个放在一架飞行速度快于音速的飞机上。"
     },
     {
       "id": "englishpod-podcast-0282-114",
       "paragraphIndex": 19,
       "startSec": 495.71,
       "endSec": 498.9,
-      "text": "And so after maybe an hour, the plane would land."
+      "text": "And so after maybe an hour, the plane would land.",
+      "zh": "大概一小时后，飞机降落。"
     },
     {
       "id": "englishpod-podcast-0282-115",
       "paragraphIndex": 19,
       "startSec": 498.9,
       "endSec": 505.97,
-      "text": "And the clocks would have not the same time anymore, but they would be the clock that was in the airplane."
+      "text": "And the clocks would have not the same time anymore, but they would be the clock that was in the airplane.",
+      "zh": "两个钟的时间就不一样了，飞机上的那个钟。"
     },
     {
       "id": "englishpod-podcast-0282-116",
       "paragraphIndex": 20,
       "startSec": 505.97,
       "endSec": 511.43,
-      "text": "Traveling faster would be maybe half a second off or something very, very small."
+      "text": "Traveling faster would be maybe half a second off or something very, very small.",
+      "zh": "因为飞得更快，可能会差上半秒左右，非常非常小的量。"
     },
     {
       "id": "englishpod-podcast-0282-117",
       "paragraphIndex": 20,
       "startSec": 511.55,
       "endSec": 515.99,
-      "text": "But you would see that time moves slower because your speed is faster."
+      "text": "But you would see that time moves slower because your speed is faster.",
+      "zh": "但你会看到，因为速度更快，时间走得慢了。"
     },
     {
       "id": "englishpod-podcast-0282-118",
       "paragraphIndex": 20,
       "startSec": 516.31,
       "endSec": 516.73,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0282-119",
       "paragraphIndex": 20,
       "startSec": 516.89,
       "endSec": 518.19,
-      "text": "So that's the general theory."
+      "text": "So that's the general theory.",
+      "zh": "这就是那个一般理论。"
     },
     {
       "id": "englishpod-podcast-0282-120",
       "paragraphIndex": 20,
       "startSec": 518.35,
       "endSec": 520.15,
-      "text": "Oh, that's a part of the general theory of relativity."
+      "text": "Oh, that's a part of the general theory of relativity.",
+      "zh": "哦，那是广义相对论的一部分。"
     },
     {
       "id": "englishpod-podcast-0282-121",
       "paragraphIndex": 20,
       "startSec": 520.81,
       "endSec": 525.45,
-      "text": "It's a very important theory in the history of the world, but also in the history of physics."
+      "text": "It's a very important theory in the history of the world, but also in the history of physics.",
+      "zh": "这是世界历史上、也是物理历史上非常重要的理论。"
     },
     {
       "id": "englishpod-podcast-0282-122",
       "paragraphIndex": 21,
       "startSec": 526.01,
       "endSec": 532.01,
-      "text": "Another thing though that the professor mentioned that is very important in physics these days is quantum mechanics."
+      "text": "Another thing though that the professor mentioned that is very important in physics these days is quantum mechanics.",
+      "zh": "教授提到的另一件当今物理中非常重要的东西是量子力学。"
     },
     {
       "id": "englishpod-podcast-0282-123",
       "paragraphIndex": 21,
       "startSec": 532.57,
       "endSec": 539.69,
-      "text": "Yes, this is actually a very interesting field of physics, but very hard to understand."
+      "text": "Yes, this is actually a very interesting field of physics, but very hard to understand.",
+      "zh": "是的，这其实是一个非常有趣的物理领域，但很难理解。"
     },
     {
       "id": "englishpod-podcast-0282-124",
       "paragraphIndex": 21,
       "startSec": 539.91,
       "endSec": 541.67,
-      "text": "In my opinion, for me, it's very, very hard."
+      "text": "In my opinion, for me, it's very, very hard.",
+      "zh": "在我看来，对我来说非常非常难。"
     },
     {
       "id": "englishpod-podcast-0282-125",
       "paragraphIndex": 21,
       "startSec": 541.93,
       "endSec": 543.29,
-      "text": "I find it very complex too."
+      "text": "I find it very complex too.",
+      "zh": "我也觉得它很复杂。"
     },
     {
       "id": "englishpod-podcast-0282-126",
       "paragraphIndex": 21,
       "startSec": 544.17,
       "endSec": 546.65,
-      "text": "Well, mechanics are the way things work, right?"
+      "text": "Well, mechanics are the way things work, right?",
+      "zh": "嗯，mechanics（力学）就是事物运作的方式，对吧？"
     },
     {
       "id": "englishpod-podcast-0282-127",
       "paragraphIndex": 21,
       "startSec": 547.51,
       "endSec": 550.26,
-      "text": "And so quantum is at the atomic and subatomic level."
+      "text": "And so quantum is at the atomic and subatomic level.",
+      "zh": "而 quantum（量子）是在原子和亚原子层面。"
     },
     {
       "id": "englishpod-podcast-0282-128",
       "paragraphIndex": 22,
       "startSec": 550.26,
       "endSec": 550.55,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-129",
       "paragraphIndex": 22,
       "startSec": 550.69,
       "endSec": 555.31,
-      "text": "And so you're talking about basically the building blocks of the things in universe."
+      "text": "And so you're talking about basically the building blocks of the things in universe.",
+      "zh": "所以你基本上是在谈论宇宙中事物的构成单元。"
     },
     {
       "id": "englishpod-podcast-0282-130",
       "paragraphIndex": 22,
       "startSec": 555.31,
       "endSec": 563.07,
-      "text": "And the people who are studying this or working on this, quantum mechanics, they don't like the Einsteinians."
+      "text": "And the people who are studying this or working on this, quantum mechanics, they don't like the Einsteinians.",
+      "zh": "研究量子力学或从事这方面工作的人，不喜欢爱因斯坦派。"
     },
     {
       "id": "englishpod-podcast-0282-131",
       "paragraphIndex": 22,
       "startSec": 563.17,
       "endSec": 568.49,
-      "text": "They don't like the people who follow Einstein because these two theories, they don't actually go together very well."
+      "text": "They don't like the people who follow Einstein because these two theories, they don't actually go together very well.",
+      "zh": "他们不喜欢追随爱因斯坦的人，因为这两种理论其实并不太相容。"
     },
     {
       "id": "englishpod-podcast-0282-132",
       "paragraphIndex": 22,
       "startSec": 568.53,
       "endSec": 570.59,
-      "text": "You either have to believe one or you have to believe the other."
+      "text": "You either have to believe one or you have to believe the other.",
+      "zh": "你要么相信这一个，要么相信那一个。"
     },
     {
       "id": "englishpod-podcast-0282-133",
       "paragraphIndex": 22,
       "startSec": 570.89,
       "endSec": 578.59,
-      "text": "Well, the problem is that when you're talking about, when you're talking at the macro level, the way things work and the way things move."
+      "text": "Well, the problem is that when you're talking about, when you're talking at the macro level, the way things work and the way things move.",
+      "zh": "问题在于，当你谈论宏观层面，谈论事物运作和运动的方式时。"
     },
     {
       "id": "englishpod-podcast-0282-134",
       "paragraphIndex": 23,
       "startSec": 578.59,
       "endSec": 580.17,
-      "text": "Like, for example, you and me."
+      "text": "Like, for example, you and me.",
+      "zh": "比如，你和我。"
     },
     {
       "id": "englishpod-podcast-0282-135",
       "paragraphIndex": 23,
       "startSec": 580.17,
       "endSec": 586.48,
-      "text": "Of course, there are formulas and they're everything that explains and that prove that things are the way they are."
+      "text": "Of course, there are formulas and they're everything that explains and that prove that things are the way they are.",
+      "zh": "当然，有公式，有一切东西来解释并证明事物就是那个样子。"
     },
     {
       "id": "englishpod-podcast-0282-136",
       "paragraphIndex": 23,
       "startSec": 586.76,
       "endSec": 591.16,
-      "text": "But the problem is that in quantum mechanics at some atomic level it's so different."
+      "text": "But the problem is that in quantum mechanics at some atomic level it's so different.",
+      "zh": "但问题是在量子力学里，在原子层面就完全不同了。"
     },
     {
       "id": "englishpod-podcast-0282-137",
       "paragraphIndex": 23,
       "startSec": 591.48,
       "endSec": 595.8,
-      "text": "Like, for example, electronics, the reason why we're able to have microprocessors."
+      "text": "Like, for example, electronics, the reason why we're able to have microprocessors.",
+      "zh": "比如电子，我们能拥有微处理器的原因。"
     },
     {
       "id": "englishpod-podcast-0282-138",
       "paragraphIndex": 24,
       "startSec": 597.25,
       "endSec": 598.89,
-      "text": "And electronics is because."
+      "text": "And electronics is because.",
+      "zh": "以及电子学，是因为。"
     },
     {
       "id": "englishpod-podcast-0282-139",
       "paragraphIndex": 24,
       "startSec": 598.89,
       "endSec": 603.97,
-      "text": "For example, atoms can be in two places at the same time, which is impossible in our world."
+      "text": "For example, atoms can be in two places at the same time, which is impossible in our world.",
+      "zh": "比如说，原子可以同时处于两个地方，这在我们的世界里是不可能的。"
     },
     {
       "id": "englishpod-podcast-0282-140",
       "paragraphIndex": 24,
       "startSec": 603.97,
       "endSec": 607.21,
-      "text": "It's like saying, you know, Catherine can be in two places at the exact same time."
+      "text": "It's like saying, you know, Catherine can be in two places at the exact same time.",
+      "zh": "就好比说，凯瑟琳可以在完全相同的同一时间出现在两个地方。"
     },
     {
       "id": "englishpod-podcast-0282-141",
       "paragraphIndex": 24,
       "startSec": 607.59,
       "endSec": 611.03,
-      "text": "And there's also this problem of observation that I've read about."
+      "text": "And there's also this problem of observation that I've read about.",
+      "zh": "还有我读到过的观察问题。"
     },
     {
       "id": "englishpod-podcast-0282-142",
       "paragraphIndex": 24,
       "startSec": 611.11,
       "endSec": 619.21,
-      "text": "So there are some kinds of particles like electrons, for example, that if you're observing them, sometimes appear as waves."
+      "text": "So there are some kinds of particles like electrons, for example, that if you're observing them, sometimes appear as waves.",
+      "zh": "有些粒子，比如电子，如果你观察它们，有时表现为波。"
     },
     {
       "id": "englishpod-podcast-0282-143",
       "paragraphIndex": 24,
       "startSec": 619.29,
       "endSec": 621.07,
-      "text": "But if you're observing them, sometimes appear to have mass."
+      "text": "But if you're observing them, sometimes appear to have mass.",
+      "zh": "但如果你观察它们，有时又显得有质量。"
     },
     {
       "id": "englishpod-podcast-0282-144",
       "paragraphIndex": 25,
       "startSec": 621.19,
       "endSec": 622.29,
-      "text": "Exactly, like light."
+      "text": "Exactly, like light.",
+      "zh": "正是，比如光。"
     },
     {
       "id": "englishpod-podcast-0282-145",
       "paragraphIndex": 25,
       "startSec": 622.71,
       "endSec": 623.01,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-146",
       "paragraphIndex": 25,
       "startSec": 623.11,
       "endSec": 629.76,
-      "text": "So you're talking about these things that Seem to have a whole different set of rules from the rules that we have here."
+      "text": "So you're talking about these things that Seem to have a whole different set of rules from the rules that we have here.",
+      "zh": "你谈论的是这些似乎遵循完全不同的规则体系的事物，和我们这里的规则不同。"
     },
     {
       "id": "englishpod-podcast-0282-147",
       "paragraphIndex": 25,
       "startSec": 629.76,
       "endSec": 632.56,
-      "text": "Walking around and eating food and going to work."
+      "text": "Walking around and eating food and going to work.",
+      "zh": "我们这里走路、吃东西、上班的规则。"
     },
     {
       "id": "englishpod-podcast-0282-148",
       "paragraphIndex": 25,
       "startSec": 632.56,
       "endSec": 640.4,
-      "text": "And so I think that's what's fascinating about physics, that, you know, You can break things down to the very smallest parts and they seem very different."
+      "text": "And so I think that's what's fascinating about physics, that, you know, You can break things down to the very smallest parts and they seem very different.",
+      "zh": "我想这正是物理的迷人之处，你可以把事物分解到最小的部分，它们看起来非常不同。"
     },
     {
       "id": "englishpod-podcast-0282-149",
       "paragraphIndex": 25,
       "startSec": 640.4,
       "endSec": 645.43,
-      "text": "Or you can think about the stars and the moon, and you know, these planets, and they have their own rules too."
+      "text": "Or you can think about the stars and the moon, and you know, these planets, and they have their own rules too.",
+      "zh": "或者你可以想想星星、月亮，这些行星，它们也有自己的规则。"
     },
     {
       "id": "englishpod-podcast-0282-150",
       "paragraphIndex": 26,
       "startSec": 645.43,
       "endSec": 647.75,
-      "text": "And so, you know, That's why physics is such a very."
+      "text": "And so, you know, That's why physics is such a very.",
+      "zh": "所以，你知道，这就是为什么物理是一门如此……"
     },
     {
       "id": "englishpod-podcast-0282-151",
       "paragraphIndex": 26,
       "startSec": 647.75,
       "endSec": 648.63,
-      "text": "I think it's, it's."
+      "text": "I think it's, it's.",
+      "zh": "我觉得它，它。"
     },
     {
       "id": "englishpod-podcast-0282-152",
       "paragraphIndex": 26,
       "startSec": 648.63,
       "endSec": 652.45,
-      "text": "It's frustrating, frustrating, and it's exciting at the same time."
+      "text": "It's frustrating, frustrating, and it's exciting at the same time.",
+      "zh": "它既让人抓狂，又同时令人兴奋。"
     },
     {
       "id": "englishpod-podcast-0282-153",
       "paragraphIndex": 26,
       "startSec": 652.45,
       "endSec": 653.19,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-154",
       "paragraphIndex": 26,
       "startSec": 653.19,
       "endSec": 654.0,
-      "text": "And actually."
+      "text": "And actually.",
+      "zh": "实际上。"
     },
     {
       "id": "englishpod-podcast-0282-155",
       "paragraphIndex": 26,
       "startSec": 654.0,
       "endSec": 663.34,
-      "text": "Some of the other fields that the professor said they were going to explore are the fields of thermodynamics, electromagnetism, and even nuclear physics."
+      "text": "Some of the other fields that the professor said they were going to explore are the fields of thermodynamics, electromagnetism, and even nuclear physics.",
+      "zh": "教授说他们要探讨的其他一些领域是热力学、电磁学，甚至是核物理。"
     },
     {
       "id": "englishpod-podcast-0282-156",
       "paragraphIndex": 27,
       "startSec": 664.04,
       "endSec": 667.24,
-      "text": "So very important branches, I think, of physics as well."
+      "text": "So very important branches, I think, of physics as well.",
+      "zh": "所以这些也是非常重要的物理分支，我想。"
     },
     {
       "id": "englishpod-podcast-0282-157",
       "paragraphIndex": 27,
       "startSec": 667.66,
       "endSec": 673.66,
-      "text": "So, when you're studying physics or science, you will definitely hear about the laws of thermodynamics."
+      "text": "So, when you're studying physics or science, you will definitely hear about the laws of thermodynamics.",
+      "zh": "所以当你学物理或科学时，一定会听到热力学定律。"
     },
     {
       "id": "englishpod-podcast-0282-158",
       "paragraphIndex": 27,
       "startSec": 673.94,
       "endSec": 677.62,
-      "text": "Thermal means heat and dynamics means changing, changing state."
+      "text": "Thermal means heat and dynamics means changing, changing state.",
+      "zh": "Thermal 意思是热，dynamics 意思是变化，改变状态。"
     },
     {
       "id": "englishpod-podcast-0282-159",
       "paragraphIndex": 27,
       "startSec": 678.3,
       "endSec": 683.14,
-      "text": "And electromagnetism, of course, is the combination of two words, electricity and magnetism."
+      "text": "And electromagnetism, of course, is the combination of two words, electricity and magnetism.",
+      "zh": "而 electromagnetism（电磁学）当然是两个词的组合，electricity（电）和 magnetism（磁）。"
     },
     {
       "id": "englishpod-podcast-0282-160",
       "paragraphIndex": 27,
       "startSec": 683.36,
       "endSec": 687.61,
-      "text": "Like magnets. the plus end and the minus end, and they attract or they repel."
+      "text": "Like magnets. the plus end and the minus end, and they attract or they repel.",
+      "zh": "比如磁铁，正极和负极，它们相吸或相斥。"
     },
     {
       "id": "englishpod-podcast-0282-161",
       "paragraphIndex": 27,
       "startSec": 688.45,
       "endSec": 689.85,
-      "text": "Then finally nuclear physics."
+      "text": "Then finally nuclear physics.",
+      "zh": "最后是核物理。"
     },
     {
       "id": "englishpod-podcast-0282-162",
       "paragraphIndex": 28,
       "startSec": 690.19,
       "endSec": 698.97,
-      "text": "Nuclear physics is very important because it's again about the about atoms and breaking down atoms and finding out what their parts are."
+      "text": "Nuclear physics is very important because it's again about the about atoms and breaking down atoms and finding out what their parts are.",
+      "zh": "核物理非常重要，因为它又是关于原子、分解原子、弄清它们的组成部分。"
     },
     {
       "id": "englishpod-podcast-0282-163",
       "paragraphIndex": 28,
       "startSec": 699.25,
       "endSec": 701.59,
-      "text": "So you might have heard about the Hadron supercollider."
+      "text": "So you might have heard about the Hadron supercollider.",
+      "zh": "所以你可能听说过大强子对撞机。"
     },
     {
       "id": "englishpod-podcast-0282-164",
       "paragraphIndex": 28,
       "startSec": 701.83,
       "endSec": 702.05,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-165",
       "paragraphIndex": 28,
       "startSec": 702.09,
       "endSec": 709.27,
-      "text": "This is like a big, it's like a big racetrack for atoms, and they basically spin these atoms around the racetrack, going faster and faster."
+      "text": "This is like a big, it's like a big racetrack for atoms, and they basically spin these atoms around the racetrack, going faster and faster.",
+      "zh": "它就像一个大型的，像是一条原子跑道，他们基本上让这些原子绕着跑道转，越转越快。"
     },
     {
       "id": "englishpod-podcast-0282-166",
       "paragraphIndex": 28,
       "startSec": 709.27,
       "endSec": 712.27,
-      "text": "And then they put objects in their way so that they break."
+      "text": "And then they put objects in their way so that they break.",
+      "zh": "然后在它们路上放上物体，让它们撞碎。"
     },
     {
       "id": "englishpod-podcast-0282-167",
       "paragraphIndex": 28,
       "startSec": 712.45,
       "endSec": 713.07,
-      "text": "They crash."
+      "text": "They crash.",
+      "zh": "它们相撞。"
     },
     {
       "id": "englishpod-podcast-0282-168",
       "paragraphIndex": 29,
       "startSec": 713.25,
       "endSec": 713.58,
-      "text": "They crash."
+      "text": "They crash.",
+      "zh": "它们相撞。"
     },
     {
       "id": "englishpod-podcast-0282-169",
       "paragraphIndex": 29,
       "startSec": 713.58,
       "endSec": 719.55,
-      "text": "And they study what the what the pieces look like and what happens and how much energy is released."
+      "text": "And they study what the what the pieces look like and what happens and how much energy is released.",
+      "zh": "然后研究碎片是什么样子、发生了什么、释放了多少能量。"
     },
     {
       "id": "englishpod-podcast-0282-170",
       "paragraphIndex": 29,
       "startSec": 719.55,
       "endSec": 724.78,
-      "text": "It's all very interesting and and it seems like things that are out of science fiction."
+      "text": "It's all very interesting and and it seems like things that are out of science fiction.",
+      "zh": "这一切都非常有趣，看起来像是科幻小说里的东西。"
     },
     {
       "id": "englishpod-podcast-0282-171",
       "paragraphIndex": 29,
       "startSec": 724.78,
       "endSec": 727.17,
-      "text": "Because it's not Something mainstream."
+      "text": "Because it's not Something mainstream.",
+      "zh": "因为它不是主流。"
     },
     {
       "id": "englishpod-podcast-0282-172",
       "paragraphIndex": 29,
       "startSec": 727.17,
       "endSec": 731.44,
-      "text": "That you hear about in the news very often, or that sometimes we understand."
+      "text": "That you hear about in the news very often, or that sometimes we understand.",
+      "zh": "你不会经常在新闻里听到，或者有时我们也能理解的东西。"
     },
     {
       "id": "englishpod-podcast-0282-173",
       "paragraphIndex": 29,
       "startSec": 731.44,
       "endSec": 735.59,
-      "text": "Like, obviously, we all hear about the gossip magazines and who's eating who?"
+      "text": "Like, obviously, we all hear about the gossip magazines and who's eating who?",
+      "zh": "比如，显然我们都听说八卦杂志，谁和谁怎样了。"
     },
     {
       "id": "englishpod-podcast-0282-174",
       "paragraphIndex": 30,
       "startSec": 735.59,
       "endSec": 737.29,
-      "text": "And all this other type of news."
+      "text": "And all this other type of news.",
+      "zh": "以及所有其他这类新闻。"
     },
     {
       "id": "englishpod-podcast-0282-175",
       "paragraphIndex": 30,
       "startSec": 737.29,
       "endSec": 744.06,
-      "text": "But very rarely do we really pay attention to this type of information or news, because it is a little bit complex to understand."
+      "text": "But very rarely do we really pay attention to this type of information or news, because it is a little bit complex to understand.",
+      "zh": "但我们很少真正去关注这类信息或新闻，因为它理解起来有点复杂。"
     },
     {
       "id": "englishpod-podcast-0282-176",
       "paragraphIndex": 30,
       "startSec": 744.06,
       "endSec": 752.8,
-      "text": "And it seems that I think scientists are not the best writers for average people like you and me, they write in their own language, almost. Oftentimes that's the case."
+      "text": "And it seems that I think scientists are not the best writers for average people like you and me, they write in their own language, almost. Oftentimes that's the case.",
+      "zh": "而且我觉得科学家并不是最适合像你我这样的普通人的作家，他们几乎是用自己的语言写作。很多时候确实如此。"
     },
     {
       "id": "englishpod-podcast-0282-177",
       "paragraphIndex": 30,
       "startSec": 752.8,
       "endSec": 757.86,
-      "text": "But I have to say, I recently read Bill Bryson's book, a short history of nearly everything."
+      "text": "But I have to say, I recently read Bill Bryson's book, a short history of nearly everything.",
+      "zh": "不过我得说，我最近读了比尔·布莱森的《万物简史》。"
     },
     {
       "id": "englishpod-podcast-0282-178",
       "paragraphIndex": 30,
       "startSec": 757.86,
       "endSec": 762.5,
-      "text": "And it talks about the history of the world and us, and the animals and plants in it."
+      "text": "And it talks about the history of the world and us, and the animals and plants in it.",
+      "zh": "它讲的是世界和我们、其中的动物和植物的历史。"
     },
     {
       "id": "englishpod-podcast-0282-179",
       "paragraphIndex": 30,
       "startSec": 762.5,
       "endSec": 764.75,
-      "text": "And he talks about physics especially."
+      "text": "And he talks about physics especially.",
+      "zh": "他特别谈到了物理。"
     },
     {
       "id": "englishpod-podcast-0282-180",
       "paragraphIndex": 31,
       "startSec": 764.75,
       "endSec": 767.75,
-      "text": "And I think that if you're interested in that, I don't know."
+      "text": "And I think that if you're interested in that, I don't know.",
+      "zh": "我想如果你对那个感兴趣，我也不知道。"
     },
     {
       "id": "englishpod-podcast-0282-181",
       "paragraphIndex": 31,
       "startSec": 767.75,
       "endSec": 771.48,
-      "text": "I mean, if you're an advanced English learner, it might be challenging."
+      "text": "I mean, if you're an advanced English learner, it might be challenging.",
+      "zh": "我是说，如果你是高级英语学习者，可能会有挑战。"
     },
     {
       "id": "englishpod-podcast-0282-182",
       "paragraphIndex": 31,
       "startSec": 771.48,
       "endSec": 776.88,
-      "text": "It was challenging for me, but it's definitely a good book to read, to learn about some of these things."
+      "text": "It was challenging for me, but it's definitely a good book to read, to learn about some of these things.",
+      "zh": "对我来说有挑战，但这绝对是一本值得读的好书，可以了解这些东西。"
     },
     {
       "id": "englishpod-podcast-0282-183",
       "paragraphIndex": 31,
       "startSec": 777.12,
       "endSec": 779.43,
-      "text": "Yeah, it's actually a very good idea."
+      "text": "Yeah, it's actually a very good idea.",
+      "zh": "对，这其实是个很好的主意。"
     },
     {
       "id": "englishpod-podcast-0282-184",
       "paragraphIndex": 31,
       "startSec": 779.43,
       "endSec": 782.72,
-      "text": "And I don't know, many of us, I think many of us as well."
+      "text": "And I don't know, many of us, I think many of us as well.",
+      "zh": "我也不知道，我们很多人，我想我们很多人。"
     },
     {
       "id": "englishpod-podcast-0282-185",
       "paragraphIndex": 31,
       "startSec": 782.72,
       "endSec": 789.15,
-      "text": "Growing up, maybe we had a hard time with some of these exact sciences, like chemistry or physics."
+      "text": "Growing up, maybe we had a hard time with some of these exact sciences, like chemistry or physics.",
+      "zh": "成长过程中，可能在化学或物理这样的精确科学上遇到过困难。"
     },
     {
       "id": "englishpod-podcast-0282-186",
       "paragraphIndex": 32,
       "startSec": 789.15,
       "endSec": 792.14,
-      "text": "So we obviously find it hard to be interested in it."
+      "text": "So we obviously find it hard to be interested in it.",
+      "zh": "所以我们自然觉得很难对它们产生兴趣。"
     },
     {
       "id": "englishpod-podcast-0282-187",
       "paragraphIndex": 32,
       "startSec": 792.14,
       "endSec": 793.74,
-      "text": "But you know, it's very different."
+      "text": "But you know, it's very different.",
+      "zh": "但你知道吗，情况很不一样。"
     },
     {
       "id": "englishpod-podcast-0282-188",
       "paragraphIndex": 32,
       "startSec": 793.74,
       "endSec": 801.1,
-      "text": "Because it's not math and formulas, you don't really have to know how to derive the formula or anything, you just kind of have to understand the theory."
+      "text": "Because it's not math and formulas, you don't really have to know how to derive the formula or anything, you just kind of have to understand the theory.",
+      "zh": "因为它不是数学和公式，你不需要真的知道怎么推导公式什么的，你只要理解理论就行。"
     },
     {
       "id": "englishpod-podcast-0282-189",
       "paragraphIndex": 32,
       "startSec": 801.22,
       "endSec": 802.7,
-      "text": "It's very, very interesting, I must say."
+      "text": "It's very, very interesting, I must say.",
+      "zh": "我必须说，这非常非常有意思。"
     },
     {
       "id": "englishpod-podcast-0282-190",
       "paragraphIndex": 32,
       "startSec": 803.0,
       "endSec": 806.46,
-      "text": "It is, and it's fun because you can talk about..."
+      "text": "It is, and it's fun because you can talk about...",
+      "zh": "确实，而且它很有趣，因为你可以谈论……"
     },
     {
       "id": "englishpod-podcast-0282-191",
       "paragraphIndex": 32,
       "startSec": 806.46,
       "endSec": 808.1,
-      "text": "It's like philosophy sometimes."
+      "text": "It's like philosophy sometimes.",
+      "zh": "它有时就像哲学一样。"
     },
     {
       "id": "englishpod-podcast-0282-192",
       "paragraphIndex": 33,
       "startSec": 808.26,
       "endSec": 811.79,
-      "text": "You can talk about if this were the case, then what would happen."
+      "text": "You can talk about if this were the case, then what would happen.",
+      "zh": "你可以说，如果情况是那样，那么会发生什么。"
     },
     {
       "id": "englishpod-podcast-0282-193",
       "paragraphIndex": 33,
       "startSec": 811.79,
       "endSec": 813.54,
-      "text": "These hypothetical situations."
+      "text": "These hypothetical situations.",
+      "zh": "这些假设的情境。"
     },
     {
       "id": "englishpod-podcast-0282-194",
       "paragraphIndex": 33,
       "startSec": 814.22,
       "endSec": 817.22,
-      "text": "I think that's maybe more in line with theoretical physics."
+      "text": "I think that's maybe more in line with theoretical physics.",
+      "zh": "我想那可能更接近理论物理。"
     },
     {
       "id": "englishpod-podcast-0282-195",
       "paragraphIndex": 33,
       "startSec": 817.22,
       "endSec": 822.16,
-      "text": "But it's really interesting to think about and to let your mind go into these very strange places."
+      "text": "But it's really interesting to think about and to let your mind go into these very strange places.",
+      "zh": "但思考这些、让你的思绪进入这些非常奇特的地方，真的很有意思。"
     },
     {
       "id": "englishpod-podcast-0282-196",
       "paragraphIndex": 33,
       "startSec": 822.44,
       "endSec": 822.98,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0282-197",
       "paragraphIndex": 33,
       "startSec": 823.34,
       "endSec": 825.24,
-      "text": "Actually, we are curious to know."
+      "text": "Actually, we are curious to know.",
+      "zh": "其实我们很好奇。"
     },
     {
       "id": "englishpod-podcast-0282-198",
       "paragraphIndex": 34,
       "startSec": 825.24,
       "endSec": 829.2,
-      "text": "If you believe that maybe someday we will be able to travel in time?"
+      "text": "If you believe that maybe someday we will be able to travel in time?",
+      "zh": "你是否相信也许有一天我们能进行时间旅行？"
     },
     {
       "id": "englishpod-podcast-0282-199",
       "paragraphIndex": 34,
       "startSec": 829.2,
       "endSec": 832.85,
-      "text": "Or do you believe that live on other planets?"
+      "text": "Or do you believe that live on other planets?",
+      "zh": "或者你相信有生命存在于其他星球上？"
     },
     {
       "id": "englishpod-podcast-0282-200",
       "paragraphIndex": 34,
       "startSec": 832.85,
       "endSec": 836.99,
-      "text": "Or will have space travel as a part of our holiday making.?"
+      "text": "Or will have space travel as a part of our holiday making.?",
+      "zh": "或者太空旅行会成为我们度假的一部分？"
     },
     {
       "id": "englishpod-podcast-0282-201",
       "paragraphIndex": 34,
       "startSec": 837.29,
       "endSec": 841.65,
-      "text": "Yeah, they supposedly already are arranging tourism to the moon, right?"
+      "text": "Yeah, they supposedly already are arranging tourism to the moon, right?",
+      "zh": "对，据说他们已经在安排去月球的旅游了，对吧？"
     },
     {
       "id": "englishpod-podcast-0282-202",
       "paragraphIndex": 34,
       "startSec": 841.79,
       "endSec": 842.53,
-      "text": "Yeah, they are."
+      "text": "Yeah, they are.",
+      "zh": "对，是的。"
     },
     {
       "id": "englishpod-podcast-0282-203",
       "paragraphIndex": 34,
       "startSec": 842.59,
       "endSec": 847.67,
-      "text": "So I wonder if one day, like in the fifth element, we're going to have these cruises to space."
+      "text": "So I wonder if one day, like in the fifth element, we're going to have these cruises to space.",
+      "zh": "所以我想知道是不是有一天，就像《第五元素》里那样，我们会有太空游轮。"
     },
     {
       "id": "englishpod-podcast-0282-204",
       "paragraphIndex": 35,
       "startSec": 848.01,
       "endSec": 849.03,
-      "text": "Yeah, that would be fun."
+      "text": "Yeah, that would be fun.",
+      "zh": "对，那会很好玩。"
     },
     {
       "id": "englishpod-podcast-0282-205",
       "paragraphIndex": 35,
       "startSec": 849.47,
       "endSec": 852.28,
-      "text": "So, let us know what your opinions are about this topic."
+      "text": "So, let us know what your opinions are about this topic.",
+      "zh": "那么，请告诉我们你对这个话题的看法。"
     },
     {
       "id": "englishpod-podcast-0282-206",
       "paragraphIndex": 35,
       "startSec": 852.28,
       "endSec": 857.71,
-      "text": "And also if you have any suggestions or questions, you can always visit us on our website EnglishPod.com."
+      "text": "And also if you have any suggestions or questions, you can always visit us on our website EnglishPod.com.",
+      "zh": "另外如果你有任何建议或问题，随时可以访问我们的网站 EnglishPod.com。"
     },
     {
       "id": "englishpod-podcast-0282-207",
       "paragraphIndex": 35,
       "startSec": 857.85,
       "endSec": 860.61,
-      "text": "We hope to see you there and until next time, time, bye bye."
+      "text": "We hope to see you there and until next time, time, bye bye.",
+      "zh": "希望能在那里见到大家，下次再见，拜拜。"
     }
-  ]
+  ],
+  "titleZh": "物理",
+  "zhParagraphs": [
+    "大家好，欢迎收听 EnglishPod。\n我是马可。\n我是凯瑟琳，今天我们要给大家上一节高级别的课。\n这课有点难。\n全是关于科学的。\n没错。",
+    "今天我们要聊聊物理，具体说，就是像史蒂芬·霍金、虫洞、黑洞以及广义相对论之类的好东西。\n对。\n我们现在在课堂上。\n今天学物理，你会听到很多术语。\n如果你不太确定它们是什么意思，别担心，我们稍后回来讲解。",
+    "大家早上好。\n欢迎来到物理101。\n我是埃德·布朗，这学期由我来做你们的教授。\n因为今天是第一天。\n我想给大家概览一下这门课的样子、评分方式，以及这学期我们要讲的内容。\n教授，我们会更侧重理论物理还是实验物理？",
+    "这是一门导论课，我的目标是让大家对物理领域有一个全面的概览。\n物理这个术语涵盖许多不同的研究和学习领域，我希望这门课能让大家对物理有一个概念性的理解。\n无论你们将来是否选择在这个领域继续深造，这种理解都会有用。\n我们会从物理学的基本概念讲起。\n到学期中段，我们会开始探讨物理中更偏理论的部分。\n你们必须先牢牢掌握基础，才能更好地理解那些理论概念。",
+    "等我们讲到的时候。\n我们会学黑洞、虫洞和弦理论吗？\n我们会学广义相对论，包括黑洞。",
+    "天哪，看来这可不是我原本以为的轻松拿A的课。\n好，我们回来了。\n显然我们在课堂上，正如你说的，教授基本是在介绍这门课以及这学期会发生什么。\n对。\n他谈到了不同种类的物理，也就是物理的不同分支。\n这些都是这门课要讲的内容，另外还有个特别热心的学生。",
+    "他很兴奋，想知道这些有趣的东西会不会包含在课程里。\n我们一开始的时候。\n我们提到了物理的两个不同领域，我想从这个领域的这两个分支讲起可能会有帮助。\n对。\n他提到那个男孩马特问，他们会更侧重理论物理还是实验物理。\n理论物理和实验物理是我们所说的物理的两个不同分支。",
+    "意思是它们都属于物理。\n但做这两类研究的人方法不同，关注的东西也许也不同。\nTheoretical（理论的）来自 theory（理论）这个词。\n对。\n比如我对某件事有个理论，我会想它到底可不可能。\n也许还会涉及一些数学。",
+    "但实验物理的关键词是 experiment（实验），experimental 意思是我们真的去做实验来检验我们的理论，对，所以我想，理论物理。\n我们可以对事情如何发生提出理论或加以解释，但没法真正证明，只能围绕它们提出理论。\n也许我们可以试着用数学证明，但实验物理，你真的可以像你说的那样，做一个实验来证明或证伪。\n对。\n这就是那个年轻人问的两个主要分支。\n但教授说，听着，我们要讲的是物理学的基本概念。",
+    "基本概念是你在导论课上经常听教授讲的东西。\n比如数学导论或者物理导论。\n基本概念就是基础。\n对。\n也就是最重要的、同时位于最底层的东西，是根基，因为你之后才能学习更难、更复杂的内容。\n但首先你得有这个基础。",
+    "这些就是基本概念。\n对。\n实际上，教授说完之后，另一个人，也就是那个马特。\n接着问他们会不会学黑洞、虫洞和弦理论。\n好的。\n这是物理中三个非常重要的部分，但也是非常非常复杂的东西。",
+    "前两个是相关的，对吧。\n我们有天体物理学。\nAstro 意思是恒星。\n所以。\n天体物理学就是关于太空中的物体、天体、行星、恒星之类的物理。\n对，我们在天体物理学里常谈的两个概念就是黑洞和虫洞，没错。",
+    "我想很多人已经听过 black hole（黑洞）这个词。\n它的概念基本上就是太空中的一个巨大的洞，把一切都吸进去，靠的是引力。\n也就是引力非常强，没有什么能抵抗它，任何靠近黑洞的东西。\n就像下水道。\n任何靠近它的东西都会被吸进去。\n连光都逃不出来。",
+    "对。\n另一个概念是 wormhole（虫洞）。\n它基本上是一种空间和时间的弯曲，你可以借它从一个点到达另一个点。\n比走直线快得多。\n或者从一个时间到另一个时间。\n所以这是科幻电影和书籍里非常非常流行的概念。",
+    "比如《星际迷航》，最新的那部电影，新的《星际迷航》电影里，就有虫洞。\n一艘飞船从未来出发，来到了过去。\n对。\n所以它必须穿过这个虫洞。\n没错。\n所以，对了，你刚才说科幻，它……",
+    "显然很难证明它。\n但这是物理学家认为有一天能证明的概念之一，所以才属于理论物理，没错。\n那另一个概念 string theory（弦理论）呢？\n好，弦理论基本上是关于世界如何运作的一种理论，而且它实际上与爱因斯坦看待世界的方式相竞争。\n对。\n弦理论讲的是振动的弦，整个宇宙基本上就是以这种方式构成的。对，基本上在亚原子层面，通常你应该有个原子。",
+    "不过据说。\n这些原子是由弦组成的，根据弦振动的频率不同，它们可以构成不同的元素或不同的部分。\n不同种类的物质，对吧？\n正是。\n所以我们谈论的是世界上事物最最最最最最小的构成单元，原子，甚至是夸克、胶子之类的东西。\n正是。",
+    "所以弦理论是人们现在谈论的这些新事物之一。\n它算是看待世界、解释无法解释之事的一种新方式，因为世界上还有很多东西我们无法解释。\n人们对此争论不休，因为显然如果你没法证明，就很难说谁对谁错。\n正是。\n但有一点被证明了，那就是爱因斯坦的广义相对论。\n这是我们所有人在高中或大学都学过的东西。",
+    "对。\n基本上，广义相对论就是这样一个观点：空间和时间不是固定的，它们是相对的。\n比如我老师过去常举的例子，当你以非常非常快的速度旅行时，想象一架喷气式飞机绕地球飞行。\n逆时针方向。\n你移动得越快，时间就越慢。\n嗯哼。",
+    "好，这就证明了时间和空间不是固定的。\n对。\n实际上，广义相对论，尤其是速度和时间这一方面，就是用你举的那个例子证明的。\n用两个原子钟，一个留在地面，比如说放在你家里，另一个放在一架飞行速度快于音速的飞机上。\n大概一小时后，飞机降落。\n两个钟的时间就不一样了，飞机上的那个钟。",
+    "因为飞得更快，可能会差上半秒左右，非常非常小的量。\n但你会看到，因为速度更快，时间走得慢了。\n好。\n这就是那个一般理论。\n哦，那是广义相对论的一部分。\n这是世界历史上、也是物理历史上非常重要的理论。",
+    "教授提到的另一件当今物理中非常重要的东西是量子力学。\n是的，这其实是一个非常有趣的物理领域，但很难理解。\n在我看来，对我来说非常非常难。\n我也觉得它很复杂。\n嗯，mechanics（力学）就是事物运作的方式，对吧？\n而 quantum（量子）是在原子和亚原子层面。",
+    "对。\n所以你基本上是在谈论宇宙中事物的构成单元。\n研究量子力学或从事这方面工作的人，不喜欢爱因斯坦派。\n他们不喜欢追随爱因斯坦的人，因为这两种理论其实并不太相容。\n你要么相信这一个，要么相信那一个。\n问题在于，当你谈论宏观层面，谈论事物运作和运动的方式时。",
+    "比如，你和我。\n当然，有公式，有一切东西来解释并证明事物就是那个样子。\n但问题是在量子力学里，在原子层面就完全不同了。\n比如电子，我们能拥有微处理器的原因。",
+    "以及电子学，是因为。\n比如说，原子可以同时处于两个地方，这在我们的世界里是不可能的。\n就好比说，凯瑟琳可以在完全相同的同一时间出现在两个地方。\n还有我读到过的观察问题。\n有些粒子，比如电子，如果你观察它们，有时表现为波。\n但如果你观察它们，有时又显得有质量。",
+    "正是，比如光。\n对。\n你谈论的是这些似乎遵循完全不同的规则体系的事物，和我们这里的规则不同。\n我们这里走路、吃东西、上班的规则。\n我想这正是物理的迷人之处，你可以把事物分解到最小的部分，它们看起来非常不同。\n或者你可以想想星星、月亮，这些行星，它们也有自己的规则。",
+    "所以，你知道，这就是为什么物理是一门如此……\n我觉得它，它。\n它既让人抓狂，又同时令人兴奋。\n对。\n实际上。\n教授说他们要探讨的其他一些领域是热力学、电磁学，甚至是核物理。",
+    "所以这些也是非常重要的物理分支，我想。\n所以当你学物理或科学时，一定会听到热力学定律。\nThermal 意思是热，dynamics 意思是变化，改变状态。\n而 electromagnetism（电磁学）当然是两个词的组合，electricity（电）和 magnetism（磁）。\n比如磁铁，正极和负极，它们相吸或相斥。\n最后是核物理。",
+    "核物理非常重要，因为它又是关于原子、分解原子、弄清它们的组成部分。\n所以你可能听说过大强子对撞机。\n对。\n它就像一个大型的，像是一条原子跑道，他们基本上让这些原子绕着跑道转，越转越快。\n然后在它们路上放上物体，让它们撞碎。\n它们相撞。",
+    "它们相撞。\n然后研究碎片是什么样子、发生了什么、释放了多少能量。\n这一切都非常有趣，看起来像是科幻小说里的东西。\n因为它不是主流。\n你不会经常在新闻里听到，或者有时我们也能理解的东西。\n比如，显然我们都听说八卦杂志，谁和谁怎样了。",
+    "以及所有其他这类新闻。\n但我们很少真正去关注这类信息或新闻，因为它理解起来有点复杂。\n而且我觉得科学家并不是最适合像你我这样的普通人的作家，他们几乎是用自己的语言写作。很多时候确实如此。\n不过我得说，我最近读了比尔·布莱森的《万物简史》。\n它讲的是世界和我们、其中的动物和植物的历史。\n他特别谈到了物理。",
+    "我想如果你对那个感兴趣，我也不知道。\n我是说，如果你是高级英语学习者，可能会有挑战。\n对我来说有挑战，但这绝对是一本值得读的好书，可以了解这些东西。\n对，这其实是个很好的主意。\n我也不知道，我们很多人，我想我们很多人。\n成长过程中，可能在化学或物理这样的精确科学上遇到过困难。",
+    "所以我们自然觉得很难对它们产生兴趣。\n但你知道吗，情况很不一样。\n因为它不是数学和公式，你不需要真的知道怎么推导公式什么的，你只要理解理论就行。\n我必须说，这非常非常有意思。\n确实，而且它很有趣，因为你可以谈论……\n它有时就像哲学一样。",
+    "你可以说，如果情况是那样，那么会发生什么。\n这些假设的情境。\n我想那可能更接近理论物理。\n但思考这些、让你的思绪进入这些非常奇特的地方，真的很有意思。\n对。\n其实我们很好奇。",
+    "你是否相信也许有一天我们能进行时间旅行？\n或者你相信有生命存在于其他星球上？\n或者太空旅行会成为我们度假的一部分？\n对，据说他们已经在安排去月球的旅游了，对吧？\n对，是的。\n所以我想知道是不是有一天，就像《第五元素》里那样，我们会有太空游轮。",
+    "对，那会很好玩。\n那么，请告诉我们你对这个话题的看法。\n另外如果你有任何建议或问题，随时可以访问我们的网站 EnglishPod.com。\n希望能在那里见到大家，下次再见，拜拜。"
+  ],
+  "translation": {
+    "method": "session-translation-with-dialogue-reuse",
+    "sourceSha256": "c29fdaea70af4f0930e45da38c157a3066687f89075a9d6d9a74f2ac140ce854",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
+  }
 }

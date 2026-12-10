@@ -57,1764 +57,2069 @@
       "paragraphIndex": 0,
       "startSec": 0.72,
       "endSec": 5.57,
-      "text": "Hello everyone and welcome to EnglishPod."
+      "text": "Hello everyone and welcome to EnglishPod.",
+      "zh": "大家好，欢迎来到 EnglishPod。"
     },
     {
       "id": "englishpod-podcast-0203-1",
       "paragraphIndex": 0,
       "startSec": 5.75,
       "endSec": 6.45,
-      "text": "My name is Marco."
+      "text": "My name is Marco.",
+      "zh": "我是马可。"
     },
     {
       "id": "englishpod-podcast-0203-2",
       "paragraphIndex": 0,
       "startSec": 6.77,
       "endSec": 11.35,
-      "text": "My name is Catherine and today we have an elementary level lesson for you all about computers."
+      "text": "My name is Catherine and today we have an elementary level lesson for you all about computers.",
+      "zh": "我是凯瑟琳，今天我们给大家带来一节关于电脑的初级课程。"
     },
     {
       "id": "englishpod-podcast-0203-3",
       "paragraphIndex": 0,
       "startSec": 11.99,
       "endSec": 12.81,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0203-4",
       "paragraphIndex": 0,
       "startSec": 12.99,
       "endSec": 17.7,
-      "text": "So we are going to take a look at some of the basic parts of a computer."
+      "text": "So we are going to take a look at some of the basic parts of a computer.",
+      "zh": "我们会讲讲电脑的一些基本部件。"
     },
     {
       "id": "englishpod-podcast-0203-5",
       "paragraphIndex": 0,
       "startSec": 17.7,
       "endSec": 23.35,
-      "text": "And also about bad programs that could affect your computer and make it not work."
+      "text": "And also about bad programs that could affect your computer and make it not work.",
+      "zh": "还有可能影响电脑、让它无法工作的恶意程序。"
     },
     {
       "id": "englishpod-podcast-0203-6",
       "paragraphIndex": 1,
       "startSec": 23.75,
       "endSec": 24.27,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0203-7",
       "paragraphIndex": 1,
       "startSec": 24.37,
       "endSec": 30.83,
-      "text": "So before we get going, we have a verb for you that we're going to look at in vocabulary preview."
+      "text": "So before we get going, we have a verb for you that we're going to look at in vocabulary preview.",
+      "zh": "开始之前，我们先在 Vocabulary Preview 里看一个动词。"
     },
     {
       "id": "englishpod-podcast-0203-8",
       "paragraphIndex": 1,
       "startSec": 32.34,
       "endSec": 33.6,
-      "text": "Vocabulary preview."
+      "text": "Vocabulary preview.",
+      "zh": "Vocabulary Preview，词汇预览。"
     },
     {
       "id": "englishpod-podcast-0203-9",
       "paragraphIndex": 1,
       "startSec": 34.18,
       "endSec": 40.82,
-      "text": "Alright, so today on vocabulary preview we have a verb as you said and it's to crash."
+      "text": "Alright, so today on vocabulary preview we have a verb as you said and it's to crash.",
+      "zh": "好，今天词汇预览要讲的动词就是你说的 to crash。"
     },
     {
       "id": "englishpod-podcast-0203-10",
       "paragraphIndex": 1,
       "startSec": 41.26,
       "endSec": 41.96,
-      "text": "To crash."
+      "text": "To crash.",
+      "zh": "to crash，崩溃。"
     },
     {
       "id": "englishpod-podcast-0203-11",
       "paragraphIndex": 1,
       "startSec": 42.67,
       "endSec": 52.07,
-      "text": "Okay, this has a couple of different meanings, but in today's dialogue, this means for your computer to shut down, or to freeze, or to stop working."
+      "text": "Okay, this has a couple of different meanings, but in today's dialogue, this means for your computer to shut down, or to freeze, or to stop working.",
+      "zh": "这个词有几个不同意思，但在今天的对话里，指电脑关机、死机或者停止工作。"
     },
     {
       "id": "englishpod-podcast-0203-12",
       "paragraphIndex": 2,
       "startSec": 52.29,
       "endSec": 57.27,
-      "text": "Right, because maybe you heard of a car crash, right, when two cars bam hit each other."
+      "text": "Right, because maybe you heard of a car crash, right, when two cars bam hit each other.",
+      "zh": "对，你可能听过 car crash 车祸，就是两辆车砰地撞在一起。"
     },
     {
       "id": "englishpod-podcast-0203-13",
       "paragraphIndex": 2,
       "startSec": 57.57,
       "endSec": 61.05,
-      "text": "In this case, your computer is just not working anymore."
+      "text": "In this case, your computer is just not working anymore.",
+      "zh": "这里指你的电脑没法再工作了。"
     },
     {
       "id": "englishpod-podcast-0203-14",
       "paragraphIndex": 2,
       "startSec": 61.11,
       "endSec": 62.11,
-      "text": "It stopped working."
+      "text": "It stopped working.",
+      "zh": "它停止运行了。"
     },
     {
       "id": "englishpod-podcast-0203-15",
       "paragraphIndex": 2,
       "startSec": 62.41,
       "endSec": 63.33,
-      "text": "It freezes."
+      "text": "It freezes.",
+      "zh": "死机了。"
     },
     {
       "id": "englishpod-podcast-0203-16",
       "paragraphIndex": 2,
       "startSec": 63.79,
       "endSec": 64.33,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0203-17",
       "paragraphIndex": 2,
       "startSec": 64.39,
       "endSec": 65.37,
-      "text": "So you can't use it."
+      "text": "So you can't use it.",
+      "zh": "所以你没法用它。"
     },
     {
       "id": "englishpod-podcast-0203-18",
       "paragraphIndex": 3,
       "startSec": 65.55,
       "endSec": 69.71,
-      "text": "So my computer crashed is a way to say my computer stopped working."
+      "text": "So my computer crashed is a way to say my computer stopped working.",
+      "zh": "My computer crashed 就是一种说法，表示我的电脑坏了。"
     },
     {
       "id": "englishpod-podcast-0203-19",
       "paragraphIndex": 3,
       "startSec": 70.19,
       "endSec": 73.96,
-      "text": "Okay, so that's a that we're gonna listen in our dialogue today."
+      "text": "Okay, so that's a that we're gonna listen in our dialogue today.",
+      "zh": "好，这就是我们今天对话里会听到的词。"
     },
     {
       "id": "englishpod-podcast-0203-20",
       "paragraphIndex": 3,
       "startSec": 73.96,
       "endSec": 75.8,
-      "text": "Why don't we jump right into it?"
+      "text": "Why don't we jump right into it?",
+      "zh": "我们直接进入对话吧。"
     },
     {
       "id": "englishpod-podcast-0203-21",
       "paragraphIndex": 3,
       "startSec": 75.8,
       "endSec": 77.34,
-      "text": "And we'll be back shortly.?"
+      "text": "And we'll be back shortly.?",
+      "zh": "待会儿回来。"
     },
     {
       "id": "englishpod-podcast-0203-22",
       "paragraphIndex": 4,
       "startSec": 82.82,
       "endSec": 85.5,
-      "text": "Hello, thanks for calling 123 Tech Help."
+      "text": "Hello, thanks for calling 123 Tech Help.",
+      "zh": "您好，感谢您致电123技术支持。"
     },
     {
       "id": "englishpod-podcast-0203-23",
       "paragraphIndex": 4,
       "startSec": 85.7,
       "endSec": 86.14,
-      "text": "I'm Todd."
+      "text": "I'm Todd.",
+      "zh": "我是托德。"
     },
     {
       "id": "englishpod-podcast-0203-24",
       "paragraphIndex": 4,
       "startSec": 86.32,
       "endSec": 87.06,
-      "text": "How can I help you?"
+      "text": "How can I help you?",
+      "zh": "有什么可以帮您？"
     },
     {
       "id": "englishpod-podcast-0203-25",
       "paragraphIndex": 4,
       "startSec": 87.5,
       "endSec": 87.8,
-      "text": "Hello?"
+      "text": "Hello?",
+      "zh": "喂？"
     },
     {
       "id": "englishpod-podcast-0203-26",
       "paragraphIndex": 4,
       "startSec": 88.5,
       "endSec": 90.48,
-      "text": "Can you help me on my computer?"
+      "text": "Can you help me on my computer?",
+      "zh": "你能帮我看看电脑吗？"
     },
     {
       "id": "englishpod-podcast-0203-27",
       "paragraphIndex": 4,
       "startSec": 90.96,
       "endSec": 91.66,
-      "text": "Oh man."
+      "text": "Oh man.",
+      "zh": "天哪。"
     },
     {
       "id": "englishpod-podcast-0203-28",
       "paragraphIndex": 5,
       "startSec": 91.92,
       "endSec": 92.72,
-      "text": "It's okay sir."
+      "text": "It's okay sir.",
+      "zh": "没事的，先生。"
     },
     {
       "id": "englishpod-podcast-0203-29",
       "paragraphIndex": 5,
       "startSec": 93.02,
       "endSec": 93.62,
-      "text": "Calm down."
+      "text": "Calm down.",
+      "zh": "冷静一下。"
     },
     {
       "id": "englishpod-podcast-0203-30",
       "paragraphIndex": 5,
       "startSec": 93.84,
       "endSec": 94.32,
-      "text": "What happened?"
+      "text": "What happened?",
+      "zh": "发生什么事了？"
     },
     {
       "id": "englishpod-podcast-0203-31",
       "paragraphIndex": 5,
       "startSec": 94.78,
       "endSec": 96.52,
-      "text": "I turned on my laptop and it broke."
+      "text": "I turned on my laptop and it broke.",
+      "zh": "我打开笔记本电脑，它就坏了。"
     },
     {
       "id": "englishpod-podcast-0203-32",
       "paragraphIndex": 5,
       "startSec": 97.22,
       "endSec": 98.7,
-      "text": "I mean the monitor went black."
+      "text": "I mean the monitor went black.",
+      "zh": "我是说屏幕变黑了。"
     },
     {
       "id": "englishpod-podcast-0203-33",
       "paragraphIndex": 5,
       "startSec": 99.1,
       "endSec": 99.86,
-      "text": "Okay sir."
+      "text": "Okay sir.",
+      "zh": "好的，先生。"
     },
     {
       "id": "englishpod-podcast-0203-34",
       "paragraphIndex": 6,
       "startSec": 100.06,
       "endSec": 101.84,
-      "text": "It sounds like you might have a virus."
+      "text": "It sounds like you might have a virus.",
+      "zh": "听起来您的电脑可能中了病毒。"
     },
     {
       "id": "englishpod-podcast-0203-35",
       "paragraphIndex": 6,
       "startSec": 102.46,
       "endSec": 103.9,
-      "text": "I don't feel sick."
+      "text": "I don't feel sick.",
+      "zh": "我没觉得不舒服啊。"
     },
     {
       "id": "englishpod-podcast-0203-36",
       "paragraphIndex": 6,
       "startSec": 104.34,
       "endSec": 105.12,
-      "text": "I'll be checked."
+      "text": "I'll be checked.",
+      "zh": "让我查一下。"
     },
     {
       "id": "englishpod-podcast-0203-37",
       "paragraphIndex": 6,
       "startSec": 105.74,
       "endSec": 107.66,
-      "text": "Nope, no fever, I'm fine."
+      "text": "Nope, no fever, I'm fine.",
+      "zh": "没发烧，我没事。"
     },
     {
       "id": "englishpod-podcast-0203-38",
       "paragraphIndex": 6,
       "startSec": 107.86,
       "endSec": 110.64,
-      "text": "No, your computer might have a virus."
+      "text": "No, your computer might have a virus.",
+      "zh": "不是您，是您的电脑可能中了病毒。"
     },
     {
       "id": "englishpod-podcast-0203-39",
       "paragraphIndex": 6,
       "startSec": 110.94,
       "endSec": 113.6,
-      "text": "I mean, it has a bad program on it."
+      "text": "I mean, it has a bad program on it.",
+      "zh": "我是说，电脑里有个恶意程序。"
     },
     {
       "id": "englishpod-podcast-0203-40",
       "paragraphIndex": 7,
       "startSec": 113.86,
       "endSec": 115.28,
-      "text": "Maybe that's why it crashed."
+      "text": "Maybe that's why it crashed.",
+      "zh": "也许这就是它崩溃的原因。"
     },
     {
       "id": "englishpod-podcast-0203-41",
       "paragraphIndex": 7,
       "startSec": 115.8,
       "endSec": 121.98,
-      "text": "I recommend that you run an antivirus program in order to safely remove any unwanted spyware or Trojans."
+      "text": "I recommend that you run an antivirus program in order to safely remove any unwanted spyware or Trojans.",
+      "zh": "我建议您运行杀毒软件，以便安全清除任何不需要的间谍软件或木马。"
     },
     {
       "id": "englishpod-podcast-0203-42",
       "paragraphIndex": 7,
       "startSec": 122.52,
       "endSec": 123.0,
-      "text": "Phew."
+      "text": "Phew.",
+      "zh": "呼。"
     },
     {
       "id": "englishpod-podcast-0203-43",
       "paragraphIndex": 7,
       "startSec": 123.97,
       "endSec": 124.69,
-      "text": "Wait a minute."
+      "text": "Wait a minute.",
+      "zh": "等一下。"
     },
     {
       "id": "englishpod-podcast-0203-44",
       "paragraphIndex": 7,
       "startSec": 125.21,
       "endSec": 125.71,
-      "text": "Crash?"
+      "text": "Crash?",
+      "zh": "崩溃？"
     },
     {
       "id": "englishpod-podcast-0203-45",
       "paragraphIndex": 7,
       "startSec": 126.47,
       "endSec": 127.19,
-      "text": "Spyware?"
+      "text": "Spyware?",
+      "zh": "间谍软件？"
     },
     {
       "id": "englishpod-podcast-0203-46",
       "paragraphIndex": 8,
       "startSec": 127.63,
       "endSec": 128.33,
-      "text": "Trojans?"
+      "text": "Trojans?",
+      "zh": "木马？"
     },
     {
       "id": "englishpod-podcast-0203-47",
       "paragraphIndex": 8,
       "startSec": 128.75,
       "endSec": 129.15,
-      "text": "What?"
+      "text": "What?",
+      "zh": "什么？"
     },
     {
       "id": "englishpod-podcast-0203-48",
       "paragraphIndex": 8,
       "startSec": 129.55,
       "endSec": 129.97,
-      "text": "Where?"
+      "text": "Where?",
+      "zh": "在哪里？"
     },
     {
       "id": "englishpod-podcast-0203-49",
       "paragraphIndex": 8,
       "startSec": 130.51,
       "endSec": 130.77,
-      "text": "Where?"
+      "text": "Where?",
+      "zh": "在哪里？"
     },
     {
       "id": "englishpod-podcast-0203-50",
       "paragraphIndex": 9,
       "startSec": 135.04,
       "endSec": 138.6,
-      "text": "Alright, so lots of great technology words today."
+      "text": "Alright, so lots of great technology words today.",
+      "zh": "好，今天有很多很棒的科技词汇。"
     },
     {
       "id": "englishpod-podcast-0203-51",
       "paragraphIndex": 9,
       "startSec": 138.64,
       "endSec": 141.52,
-      "text": "Let's take a look at a few of them in language takeaway."
+      "text": "Let's take a look at a few of them in language takeaway.",
+      "zh": "我们在 Language Takeaway 里看几个。"
     },
     {
       "id": "englishpod-podcast-0203-52",
       "paragraphIndex": 9,
       "startSec": 144.03,
       "endSec": 145.25,
-      "text": "Language takeaway."
+      "text": "Language takeaway.",
+      "zh": "Language Takeaway，词汇讲解。"
     },
     {
       "id": "englishpod-podcast-0203-53",
       "paragraphIndex": 9,
       "startSec": 146.32,
       "endSec": 149.7,
-      "text": "Alright, so let's start off with our first word."
+      "text": "Alright, so let's start off with our first word.",
+      "zh": "好，我们先看第一个词。"
     },
     {
       "id": "englishpod-podcast-0203-54",
       "paragraphIndex": 9,
       "startSec": 150.0,
       "endSec": 153.5,
-      "text": "You've probably heard it before, but let's go over it just in case."
+      "text": "You've probably heard it before, but let's go over it just in case.",
+      "zh": "你大概听过，不过我们还是复习一下。"
     },
     {
       "id": "englishpod-podcast-0203-55",
       "paragraphIndex": 9,
       "startSec": 154.08,
       "endSec": 154.9,
-      "text": "A laptop."
+      "text": "A laptop.",
+      "zh": "laptop，笔记本电脑。"
     },
     {
       "id": "englishpod-podcast-0203-56",
       "paragraphIndex": 10,
       "startSec": 155.4,
       "endSec": 158.78,
-      "text": "A laptop is a kind of computer."
+      "text": "A laptop is a kind of computer.",
+      "zh": "laptop 是一种电脑。"
     },
     {
       "id": "englishpod-podcast-0203-57",
       "paragraphIndex": 10,
       "startSec": 159.06,
       "endSec": 160.94,
-      "text": "We have desktop, laptop."
+      "text": "We have desktop, laptop.",
+      "zh": "我们有 desktop 台式机、laptop 笔记本。"
     },
     {
       "id": "englishpod-podcast-0203-58",
       "paragraphIndex": 10,
       "startSec": 161.3,
       "endSec": 163.82,
-      "text": "So your lap is the top part of your legs."
+      "text": "So your lap is the top part of your legs.",
+      "zh": "lap 是大腿上面部分。"
     },
     {
       "id": "englishpod-podcast-0203-59",
       "paragraphIndex": 10,
       "startSec": 164.38,
       "endSec": 170.22,
-      "text": "So a laptop computer is a small portable computer that you can take with you anywhere."
+      "text": "So a laptop computer is a small portable computer that you can take with you anywhere.",
+      "zh": "所以 laptop 是一种小巧便携的电脑，可以随身带到任何地方。"
     },
     {
       "id": "englishpod-podcast-0203-60",
       "paragraphIndex": 10,
       "startSec": 170.5,
       "endSec": 170.96,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0203-61",
       "paragraphIndex": 10,
       "startSec": 170.98,
       "endSec": 174.54,
-      "text": "A lot of students have laptops and businessmen as well."
+      "text": "A lot of students have laptops and businessmen as well.",
+      "zh": "很多学生有笔记本电脑，商务人士也有。"
     },
     {
       "id": "englishpod-podcast-0203-62",
       "paragraphIndex": 11,
       "startSec": 174.76,
       "endSec": 177.1,
-      "text": "So you mentioned the opposite. it would be a desktop."
+      "text": "So you mentioned the opposite. it would be a desktop.",
+      "zh": "你提到了它的反义词，就是 desktop 台式机。"
     },
     {
       "id": "englishpod-podcast-0203-63",
       "paragraphIndex": 11,
       "startSec": 177.7,
       "endSec": 179.68,
-      "text": "Right, so it sits on top of a desk."
+      "text": "Right, so it sits on top of a desk.",
+      "zh": "对，它放在桌子上。"
     },
     {
       "id": "englishpod-podcast-0203-64",
       "paragraphIndex": 11,
       "startSec": 179.86,
       "endSec": 186.68,
-      "text": "Okay, so both a desktop and a laptop have monitors, a computer monitor."
+      "text": "Okay, so both a desktop and a laptop have monitors, a computer monitor.",
+      "zh": "好，台式机和笔记本都有 monitor，显示器。"
     },
     {
       "id": "englishpod-podcast-0203-65",
       "paragraphIndex": 11,
       "startSec": 187.0,
       "endSec": 190.3,
-      "text": "So a monitor is like a TV for your computer."
+      "text": "So a monitor is like a TV for your computer.",
+      "zh": "monitor 就像电脑的电视。"
     },
     {
       "id": "englishpod-podcast-0203-66",
       "paragraphIndex": 11,
       "startSec": 190.56,
       "endSec": 192.68,
-      "text": "It's where you can see what you're doing."
+      "text": "It's where you can see what you're doing.",
+      "zh": "你在上面看到自己在做什么。"
     },
     {
       "id": "englishpod-podcast-0203-67",
       "paragraphIndex": 11,
       "startSec": 192.92,
       "endSec": 196.84,
-      "text": "Okay, so it's called a monitor or a screen maybe."
+      "text": "Okay, so it's called a monitor or a screen maybe.",
+      "zh": "它叫 monitor，也可以叫 screen 屏幕。"
     },
     {
       "id": "englishpod-podcast-0203-68",
       "paragraphIndex": 12,
       "startSec": 197.44,
       "endSec": 207.8,
-      "text": "You can also use the word screen, but monitor is the the technical word for the usually a box, like a TV that goes with the desktop computer."
+      "text": "You can also use the word screen, but monitor is the the technical word for the usually a box, like a TV that goes with the desktop computer.",
+      "zh": "也可以用 screen 这个词，但 monitor 是技术术语，通常指台式机旁边像电视一样的盒子。"
     },
     {
       "id": "englishpod-podcast-0203-69",
       "paragraphIndex": 12,
       "startSec": 207.94,
       "endSec": 209.0,
-      "text": "Okay, very good."
+      "text": "Okay, very good.",
+      "zh": "好，很好。"
     },
     {
       "id": "englishpod-podcast-0203-70",
       "paragraphIndex": 12,
       "startSec": 209.62,
       "endSec": 215.4,
-      "text": "So Todd, the computer guy said, hey, I think your computer might have a virus."
+      "text": "So Todd, the computer guy said, hey, I think your computer might have a virus.",
+      "zh": "电脑专家托德说，嘿，我想你的电脑可能中了病毒。"
     },
     {
       "id": "englishpod-podcast-0203-71",
       "paragraphIndex": 12,
       "startSec": 215.94,
       "endSec": 217.3,
-      "text": "Ooh, that doesn't sound good."
+      "text": "Ooh, that doesn't sound good.",
+      "zh": "哦，听起来不太妙。"
     },
     {
       "id": "englishpod-podcast-0203-72",
       "paragraphIndex": 12,
       "startSec": 217.48,
       "endSec": 218.58,
-      "text": "Yeah, a virus."
+      "text": "Yeah, a virus.",
+      "zh": "对，病毒。"
     },
     {
       "id": "englishpod-podcast-0203-73",
       "paragraphIndex": 12,
       "startSec": 218.78,
       "endSec": 222.26,
-      "text": "So I guess you know what a virus is when you get sick, right?"
+      "text": "So I guess you know what a virus is when you get sick, right?",
+      "zh": "我想你知道人生病时说的病毒是什么，对吧？"
     },
     {
       "id": "englishpod-podcast-0203-74",
       "paragraphIndex": 13,
       "startSec": 222.32,
       "endSec": 223.88,
-      "text": "You get the flu or the cold."
+      "text": "You get the flu or the cold.",
+      "zh": "比如得流感或感冒。"
     },
     {
       "id": "englishpod-podcast-0203-75",
       "paragraphIndex": 13,
       "startSec": 223.94,
       "endSec": 224.3,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0203-76",
       "paragraphIndex": 13,
       "startSec": 224.3,
       "endSec": 225.84,
-      "text": "You can say, I have a virus."
+      "text": "You can say, I have a virus.",
+      "zh": "你可以说 I have a virus，我感染了病毒。"
     },
     {
       "id": "englishpod-podcast-0203-77",
       "paragraphIndex": 13,
       "startSec": 226.86,
       "endSec": 229.62,
-      "text": "But how can a computer have a virus?"
+      "text": "But how can a computer have a virus?",
+      "zh": "但电脑怎么会中病毒呢？"
     },
     {
       "id": "englishpod-podcast-0203-78",
       "paragraphIndex": 13,
       "startSec": 229.74,
       "endSec": 234.36,
-      "text": "This means It's a program that is designed to hurt your computer."
+      "text": "This means It's a program that is designed to hurt your computer.",
+      "zh": "这是指专门设计来破坏电脑的程序。"
     },
     {
       "id": "englishpod-podcast-0203-79",
       "paragraphIndex": 13,
       "startSec": 234.7,
       "endSec": 237.56,
-      "text": "All right, so it's like your computer is sick and it doesn't work."
+      "text": "All right, so it's like your computer is sick and it doesn't work.",
+      "zh": "好，就像你的电脑生病了，不能工作了。"
     },
     {
       "id": "englishpod-podcast-0203-80",
       "paragraphIndex": 14,
       "startSec": 237.7,
       "endSec": 240.96,
-      "text": "So a virus might make your computer crash."
+      "text": "So a virus might make your computer crash.",
+      "zh": "病毒可能导致电脑崩溃。"
     },
     {
       "id": "englishpod-podcast-0203-81",
       "paragraphIndex": 14,
       "startSec": 241.36,
       "endSec": 241.84,
-      "text": "Exactly."
+      "text": "Exactly.",
+      "zh": "正是。"
     },
     {
       "id": "englishpod-podcast-0203-82",
       "paragraphIndex": 14,
       "startSec": 242.1,
       "endSec": 246.92,
-      "text": "So in order to avoid this, what we need is an antivirus program."
+      "text": "So in order to avoid this, what we need is an antivirus program.",
+      "zh": "要避免这种情况，我们需要杀毒软件。"
     },
     {
       "id": "englishpod-podcast-0203-83",
       "paragraphIndex": 14,
       "startSec": 247.48,
       "endSec": 249.66,
-      "text": "Okay, so virus is a bad thing."
+      "text": "Okay, so virus is a bad thing.",
+      "zh": "好，virus 病毒是坏东西。"
     },
     {
       "id": "englishpod-podcast-0203-84",
       "paragraphIndex": 14,
       "startSec": 250.26,
       "endSec": 251.64,
-      "text": "Antivirus is a good thing."
+      "text": "Antivirus is a good thing.",
+      "zh": "antivirus 杀毒是好东西。"
     },
     {
       "id": "englishpod-podcast-0203-85",
       "paragraphIndex": 14,
       "startSec": 251.82,
       "endSec": 257.14,
-      "text": "An antivirus program is a program that protects your computer from viruses."
+      "text": "An antivirus program is a program that protects your computer from viruses.",
+      "zh": "杀毒软件是保护电脑免受病毒侵害的程序。"
     },
     {
       "id": "englishpod-podcast-0203-86",
       "paragraphIndex": 15,
       "startSec": 258.04,
       "endSec": 259.66,
-      "text": "So you would say antivirus."
+      "text": "So you would say antivirus.",
+      "zh": "你就说 antivirus。"
     },
     {
       "id": "englishpod-podcast-0203-87",
       "paragraphIndex": 15,
       "startSec": 260.16,
       "endSec": 267.04,
-      "text": "You might have heard of a very famous program called Norton Antivirus or McAfee Antivirus."
+      "text": "You might have heard of a very famous program called Norton Antivirus or McAfee Antivirus.",
+      "zh": "你可能听说过很有名的 Norton Antivirus 诺顿杀毒或 McAfee Antivirus 迈克菲杀毒。"
     },
     {
       "id": "englishpod-podcast-0203-88",
       "paragraphIndex": 15,
       "startSec": 267.08,
       "endSec": 268.24,
-      "text": "These are brands."
+      "text": "These are brands.",
+      "zh": "这些都是品牌。"
     },
     {
       "id": "englishpod-podcast-0203-89",
       "paragraphIndex": 15,
       "startSec": 268.9,
       "endSec": 269.96,
-      "text": "Okay, very good."
+      "text": "Okay, very good.",
+      "zh": "好，很好。"
     },
     {
       "id": "englishpod-podcast-0203-90",
       "paragraphIndex": 15,
       "startSec": 270.5,
       "endSec": 274.28,
-      "text": "So those are some of the main technical terms that we have on language takeaway."
+      "text": "So those are some of the main technical terms that we have on language takeaway.",
+      "zh": "这些就是词汇讲解里的主要技术术语。"
     },
     {
       "id": "englishpod-podcast-0203-91",
       "paragraphIndex": 15,
       "startSec": 274.92,
       "endSec": 277.24,
-      "text": "Why don't we listen to our dialogue quickly once again?"
+      "text": "Why don't we listen to our dialogue quickly once again?",
+      "zh": "我们再快速听一遍对话。"
     },
     {
       "id": "englishpod-podcast-0203-92",
       "paragraphIndex": 16,
       "startSec": 277.24,
       "endSec": 282.22,
-      "text": "Why don't we listen to our dialogue quickly again and we'll be back with Fluency Builder."
+      "text": "Why don't we listen to our dialogue quickly again and we'll be back with Fluency Builder.",
+      "zh": "我们再快速听一遍对话，待会儿回来讲 Fluency Builder。"
     },
     {
       "id": "englishpod-podcast-0203-93",
       "paragraphIndex": 16,
       "startSec": 286.25,
       "endSec": 288.99,
-      "text": "Hello, thanks for calling 123 Tech Help."
+      "text": "Hello, thanks for calling 123 Tech Help.",
+      "zh": "您好，感谢您致电123技术支持。"
     },
     {
       "id": "englishpod-podcast-0203-94",
       "paragraphIndex": 16,
       "startSec": 289.19,
       "endSec": 289.65,
-      "text": "I'm Todd."
+      "text": "I'm Todd.",
+      "zh": "我是托德。"
     },
     {
       "id": "englishpod-podcast-0203-95",
       "paragraphIndex": 16,
       "startSec": 289.81,
       "endSec": 290.57,
-      "text": "How can I help you?"
+      "text": "How can I help you?",
+      "zh": "有什么可以帮您？"
     },
     {
       "id": "englishpod-podcast-0203-96",
       "paragraphIndex": 16,
       "startSec": 290.99,
       "endSec": 291.27,
-      "text": "Hello?"
+      "text": "Hello?",
+      "zh": "喂？"
     },
     {
       "id": "englishpod-podcast-0203-97",
       "paragraphIndex": 16,
       "startSec": 291.95,
       "endSec": 293.97,
-      "text": "Can you help me on my computer?"
+      "text": "Can you help me on my computer?",
+      "zh": "你能帮我看看电脑吗？"
     },
     {
       "id": "englishpod-podcast-0203-98",
       "paragraphIndex": 17,
       "startSec": 294.45,
       "endSec": 295.15,
-      "text": "Oh man."
+      "text": "Oh man.",
+      "zh": "天哪。"
     },
     {
       "id": "englishpod-podcast-0203-99",
       "paragraphIndex": 17,
       "startSec": 295.61,
       "endSec": 296.45,
-      "text": "It's okay sir."
+      "text": "It's okay sir.",
+      "zh": "没事的，先生。"
     },
     {
       "id": "englishpod-podcast-0203-100",
       "paragraphIndex": 17,
       "startSec": 296.77,
       "endSec": 297.35,
-      "text": "Calm down."
+      "text": "Calm down.",
+      "zh": "冷静一下。"
     },
     {
       "id": "englishpod-podcast-0203-101",
       "paragraphIndex": 17,
       "startSec": 297.55,
       "endSec": 298.09,
-      "text": "What happened?"
+      "text": "What happened?",
+      "zh": "发生什么事了？"
     },
     {
       "id": "englishpod-podcast-0203-102",
       "paragraphIndex": 17,
       "startSec": 298.53,
       "endSec": 300.25,
-      "text": "I turned on my laptop and it broke."
+      "text": "I turned on my laptop and it broke.",
+      "zh": "我打开笔记本电脑，它就坏了。"
     },
     {
       "id": "englishpod-podcast-0203-103",
       "paragraphIndex": 17,
       "startSec": 300.97,
       "endSec": 302.45,
-      "text": "I mean the monitor went black."
+      "text": "I mean the monitor went black.",
+      "zh": "我是说屏幕变黑了。"
     },
     {
       "id": "englishpod-podcast-0203-104",
       "paragraphIndex": 18,
       "startSec": 302.85,
       "endSec": 303.61,
-      "text": "Okay sir."
+      "text": "Okay sir.",
+      "zh": "好的，先生。"
     },
     {
       "id": "englishpod-podcast-0203-105",
       "paragraphIndex": 18,
       "startSec": 303.81,
       "endSec": 305.61,
-      "text": "It sounds like you might have a virus."
+      "text": "It sounds like you might have a virus.",
+      "zh": "听起来您的电脑可能中了病毒。"
     },
     {
       "id": "englishpod-podcast-0203-106",
       "paragraphIndex": 18,
       "startSec": 306.19,
       "endSec": 307.83,
-      "text": "I don't feel sick."
+      "text": "I don't feel sick.",
+      "zh": "我没觉得不舒服啊。"
     },
     {
       "id": "englishpod-podcast-0203-107",
       "paragraphIndex": 18,
       "startSec": 308.25,
       "endSec": 309.07,
-      "text": "Well let me check."
+      "text": "Well let me check.",
+      "zh": "让我查一下。"
     },
     {
       "id": "englishpod-podcast-0203-108",
       "paragraphIndex": 18,
       "startSec": 309.69,
       "endSec": 310.29,
-      "text": "Nope."
+      "text": "Nope.",
+      "zh": "没有。"
     },
     {
       "id": "englishpod-podcast-0203-109",
       "paragraphIndex": 18,
       "startSec": 310.37,
       "endSec": 310.91,
-      "text": "No fever."
+      "text": "No fever.",
+      "zh": "没发烧。"
     },
     {
       "id": "englishpod-podcast-0203-110",
       "paragraphIndex": 19,
       "startSec": 311.11,
       "endSec": 311.57,
-      "text": "I'm fine."
+      "text": "I'm fine.",
+      "zh": "我没事。"
     },
     {
       "id": "englishpod-podcast-0203-111",
       "paragraphIndex": 19,
       "startSec": 311.91,
       "endSec": 312.47,
-      "text": "No."
+      "text": "No.",
+      "zh": "不是。"
     },
     {
       "id": "englishpod-podcast-0203-112",
       "paragraphIndex": 19,
       "startSec": 312.77,
       "endSec": 314.73,
-      "text": "Your computer might have a virus."
+      "text": "Your computer might have a virus.",
+      "zh": "是您的电脑可能中了病毒。"
     },
     {
       "id": "englishpod-podcast-0203-113",
       "paragraphIndex": 19,
       "startSec": 314.97,
       "endSec": 317.69,
-      "text": "I mean it's It has a bad program on it."
+      "text": "I mean it's It has a bad program on it.",
+      "zh": "我是说，电脑里有个恶意程序。"
     },
     {
       "id": "englishpod-podcast-0203-114",
       "paragraphIndex": 19,
       "startSec": 318.01,
       "endSec": 319.35,
-      "text": "Maybe that's why it crashed."
+      "text": "Maybe that's why it crashed.",
+      "zh": "也许这就是它崩溃的原因。"
     },
     {
       "id": "englishpod-podcast-0203-115",
       "paragraphIndex": 19,
       "startSec": 319.87,
       "endSec": 326.07,
-      "text": "I recommend that you run an antivirus program in order to safely remove any unwanted spyware or trojans."
+      "text": "I recommend that you run an antivirus program in order to safely remove any unwanted spyware or trojans.",
+      "zh": "我建议您运行杀毒软件，以便安全清除任何不需要的间谍软件或木马。"
     },
     {
       "id": "englishpod-podcast-0203-116",
       "paragraphIndex": 20,
       "startSec": 326.73,
       "endSec": 327.13,
-      "text": "Phew."
+      "text": "Phew.",
+      "zh": "呼。"
     },
     {
       "id": "englishpod-podcast-0203-117",
       "paragraphIndex": 20,
       "startSec": 328.17,
       "endSec": 328.85,
-      "text": "Wait a minute."
+      "text": "Wait a minute.",
+      "zh": "等一下。"
     },
     {
       "id": "englishpod-podcast-0203-118",
       "paragraphIndex": 20,
       "startSec": 329.41,
       "endSec": 332.55,
-      "text": "Crash spyware trojans."
+      "text": "Crash spyware trojans.",
+      "zh": "崩溃？间谍软件？木马？"
     },
     {
       "id": "englishpod-podcast-0203-119",
       "paragraphIndex": 20,
       "startSec": 332.91,
       "endSec": 333.35,
-      "text": "What?"
+      "text": "What?",
+      "zh": "什么？"
     },
     {
       "id": "englishpod-podcast-0203-120",
       "paragraphIndex": 20,
       "startSec": 333.67,
       "endSec": 334.17,
-      "text": "Where?"
+      "text": "Where?",
+      "zh": "在哪里？"
     },
     {
       "id": "englishpod-podcast-0203-121",
       "paragraphIndex": 20,
       "startSec": 334.69,
       "endSec": 335.03,
-      "text": "When?"
+      "text": "When?",
+      "zh": "什么时候？"
     },
     {
       "id": "englishpod-podcast-0203-122",
       "paragraphIndex": 21,
       "startSec": 338.8,
       "endSec": 344.2,
-      "text": "Alright we're back so now let's start off with three key phrases on Fluency Builder."
+      "text": "Alright we're back so now let's start off with three key phrases on Fluency Builder.",
+      "zh": "好，我们回来了，现在到 Fluency Builder 讲三个关键短语。"
     },
     {
       "id": "englishpod-podcast-0203-123",
       "paragraphIndex": 21,
       "startSec": 344.69,
       "endSec": 347.77,
-      "text": "This first phrase is one that I know you use a lot."
+      "text": "This first phrase is one that I know you use a lot.",
+      "zh": "第一个短语我知道你很常用。"
     },
     {
       "id": "englishpod-podcast-0203-124",
       "paragraphIndex": 21,
       "startSec": 347.87,
       "endSec": 348.61,
-      "text": "I use it too."
+      "text": "I use it too.",
+      "zh": "我也常用。"
     },
     {
       "id": "englishpod-podcast-0203-125",
       "paragraphIndex": 21,
       "startSec": 348.79,
       "endSec": 350.03,
-      "text": "We say, oh man."
+      "text": "We say, oh man.",
+      "zh": "我们说 oh man，天哪。"
     },
     {
       "id": "englishpod-podcast-0203-126",
       "paragraphIndex": 21,
       "startSec": 350.51,
       "endSec": 351.25,
-      "text": "Oh man."
+      "text": "Oh man.",
+      "zh": "oh man，天哪。"
     },
     {
       "id": "englishpod-podcast-0203-127",
       "paragraphIndex": 21,
       "startSec": 351.85,
       "endSec": 356.11,
-      "text": "So now depending on the tone, it can mean different things, right?"
+      "text": "So now depending on the tone, it can mean different things, right?",
+      "zh": "根据语气不同，它意思也不同，对吧？"
     },
     {
       "id": "englishpod-podcast-0203-128",
       "paragraphIndex": 22,
       "startSec": 357.29,
       "endSec": 358.63,
-      "text": "So in this case, what does it mean?"
+      "text": "So in this case, what does it mean?",
+      "zh": "那在这个例子里是什么意思？"
     },
     {
       "id": "englishpod-podcast-0203-129",
       "paragraphIndex": 22,
       "startSec": 359.17,
       "endSec": 363.13,
-      "text": "So the man who's having problems with his computer says, my computer."
+      "text": "So the man who's having problems with his computer says, my computer.",
+      "zh": "电脑出问题的那个人说，我的电脑。"
     },
     {
       "id": "englishpod-podcast-0203-130",
       "paragraphIndex": 22,
       "startSec": 363.71,
       "endSec": 364.71,
-      "text": "Oh man."
+      "text": "Oh man.",
+      "zh": "天哪。"
     },
     {
       "id": "englishpod-podcast-0203-131",
       "paragraphIndex": 22,
       "startSec": 365.35,
       "endSec": 367.25,
-      "text": "Right, he seems a little bit anguished."
+      "text": "Right, he seems a little bit anguished.",
+      "zh": "对，他看起来有点苦恼。"
     },
     {
       "id": "englishpod-podcast-0203-132",
       "paragraphIndex": 22,
       "startSec": 367.43,
       "endSec": 367.99,
-      "text": "Disappointed."
+      "text": "Disappointed.",
+      "zh": "很失望。"
     },
     {
       "id": "englishpod-podcast-0203-133",
       "paragraphIndex": 22,
       "startSec": 368.21,
       "endSec": 368.53,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0203-134",
       "paragraphIndex": 23,
       "startSec": 368.97,
       "endSec": 369.75,
-      "text": "Oh man."
+      "text": "Oh man.",
+      "zh": "天哪。"
     },
     {
       "id": "englishpod-podcast-0203-135",
       "paragraphIndex": 23,
       "startSec": 370.19,
       "endSec": 371.85,
-      "text": "So it's an interjection."
+      "text": "So it's an interjection.",
+      "zh": "这是个感叹词。"
     },
     {
       "id": "englishpod-podcast-0203-136",
       "paragraphIndex": 23,
       "startSec": 372.09,
       "endSec": 372.55,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0203-137",
       "paragraphIndex": 23,
       "startSec": 372.63,
       "endSec": 375.74,
-      "text": "So you can say, Oh man, my computer crashed."
+      "text": "So you can say, Oh man, my computer crashed.",
+      "zh": "比如可以说 Oh man, my computer crashed，天哪，我的电脑崩溃了。"
     },
     {
       "id": "englishpod-podcast-0203-138",
       "paragraphIndex": 23,
       "startSec": 376.1,
       "endSec": 376.44,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0203-139",
       "paragraphIndex": 23,
       "startSec": 376.56,
       "endSec": 378.54,
-      "text": "Oh man, you're always late."
+      "text": "Oh man, you're always late.",
+      "zh": "Oh man, you're always late，天哪，你总是迟到。"
     },
     {
       "id": "englishpod-podcast-0203-140",
       "paragraphIndex": 24,
       "startSec": 378.86,
       "endSec": 382.76,
-      "text": "Now you can also say it for maybe surprise like oh man."
+      "text": "Now you can also say it for maybe surprise like oh man.",
+      "zh": "也可以表示惊讶，比如 oh man。"
     },
     {
       "id": "englishpod-podcast-0203-141",
       "paragraphIndex": 24,
       "startSec": 382.98,
       "endSec": 387.3,
-      "text": "So when you're excited about something oh man, this computer game is awesome."
+      "text": "So when you're excited about something oh man, this computer game is awesome.",
+      "zh": "当你对某事很兴奋时说 Oh man, this computer game is awesome，天哪，这电脑游戏太棒了。"
     },
     {
       "id": "englishpod-podcast-0203-142",
       "paragraphIndex": 24,
       "startSec": 388.42,
       "endSec": 394.56,
-      "text": "Okay, so it's just a way of expressing maybe disappointment or in some cases excitement."
+      "text": "Okay, so it's just a way of expressing maybe disappointment or in some cases excitement.",
+      "zh": "好，它就是表达失望，有时也表达兴奋的方式。"
     },
     {
       "id": "englishpod-podcast-0203-143",
       "paragraphIndex": 24,
       "startSec": 394.92,
       "endSec": 395.3,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0203-144",
       "paragraphIndex": 24,
       "startSec": 395.4,
       "endSec": 397.58,
-      "text": "So think about the way that you say it."
+      "text": "So think about the way that you say it.",
+      "zh": "所以要注意你说话的语气。"
     },
     {
       "id": "englishpod-podcast-0203-145",
       "paragraphIndex": 24,
       "startSec": 397.72,
       "endSec": 398.5,
-      "text": "Oh man."
+      "text": "Oh man.",
+      "zh": "天哪。"
     },
     {
       "id": "englishpod-podcast-0203-146",
       "paragraphIndex": 25,
       "startSec": 398.68,
       "endSec": 399.46,
-      "text": "Oh man."
+      "text": "Oh man.",
+      "zh": "天哪。"
     },
     {
       "id": "englishpod-podcast-0203-147",
       "paragraphIndex": 25,
       "startSec": 399.9,
       "endSec": 404.52,
-      "text": "Okay, so now the guy talks He tells him hey, sir."
+      "text": "Okay, so now the guy talks He tells him hey, sir.",
+      "zh": "好，那个人接着说，嘿，先生。"
     },
     {
       "id": "englishpod-podcast-0203-148",
       "paragraphIndex": 25,
       "startSec": 404.58,
       "endSec": 413.3,
-      "text": "It's okay calm down right okay, so this might be funny sounding because we say Calm so be calm calm down."
+      "text": "It's okay calm down right okay, so this might be funny sounding because we say Calm so be calm calm down.",
+      "zh": "没事的，冷静点。这可能听起来有点好笑，我们说 Calm，be calm，calm down。"
     },
     {
       "id": "englishpod-podcast-0203-149",
       "paragraphIndex": 25,
       "startSec": 413.38,
       "endSec": 414.22,
-      "text": "This is a phrase."
+      "text": "This is a phrase.",
+      "zh": "这是个短语。"
     },
     {
       "id": "englishpod-podcast-0203-150",
       "paragraphIndex": 25,
       "startSec": 414.3,
       "endSec": 424.34,
-      "text": "It's almost like you're so upset and you're standing up, calm down, Calm down, cool it, okay, so you tell someone to Calm down."
+      "text": "It's almost like you're so upset and you're standing up, calm down, Calm down, cool it, okay, so you tell someone to Calm down.",
+      "zh": "就像你很激动、站着的时候，别人说 calm down，冷静，cool it，别激动，让某人冷静下来。"
     },
     {
       "id": "englishpod-podcast-0203-151",
       "paragraphIndex": 25,
       "startSec": 424.6,
       "endSec": 425.26,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0203-152",
       "paragraphIndex": 26,
       "startSec": 425.32,
       "endSec": 428.2,
-      "text": "So you might hear a parent say about their child."
+      "text": "So you might hear a parent say about their child.",
+      "zh": "你可能会听到家长这样说自己的孩子。"
     },
     {
       "id": "englishpod-podcast-0203-153",
       "paragraphIndex": 26,
       "startSec": 428.4,
       "endSec": 430.22,
-      "text": "The child won't calm down."
+      "text": "The child won't calm down.",
+      "zh": "孩子安静不下来。"
     },
     {
       "id": "englishpod-podcast-0203-154",
       "paragraphIndex": 26,
       "startSec": 430.34,
       "endSec": 431.04,
-      "text": "What do I do?"
+      "text": "What do I do?",
+      "zh": "我该怎么办？"
     },
     {
       "id": "englishpod-podcast-0203-155",
       "paragraphIndex": 26,
       "startSec": 431.62,
       "endSec": 432.16,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0203-156",
       "paragraphIndex": 26,
       "startSec": 432.38,
       "endSec": 433.38,
-      "text": "So it's a phrase."
+      "text": "So it's a phrase.",
+      "zh": "这是个短语。"
     },
     {
       "id": "englishpod-podcast-0203-157",
       "paragraphIndex": 26,
       "startSec": 433.54,
       "endSec": 434.5,
-      "text": "Let's use it together."
+      "text": "Let's use it together.",
+      "zh": "我们一起来用一下。"
     },
     {
       "id": "englishpod-podcast-0203-158",
       "paragraphIndex": 27,
       "startSec": 434.74,
       "endSec": 435.42,
-      "text": "Calm down."
+      "text": "Calm down.",
+      "zh": "冷静点。"
     },
     {
       "id": "englishpod-podcast-0203-159",
       "paragraphIndex": 27,
       "startSec": 435.56,
       "endSec": 436.74,
-      "text": "Calm down to calm down."
+      "text": "Calm down to calm down.",
+      "zh": "Calm down，to calm down，冷静下来。"
     },
     {
       "id": "englishpod-podcast-0203-160",
       "paragraphIndex": 27,
       "startSec": 437.12,
       "endSec": 437.72,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0203-161",
       "paragraphIndex": 27,
       "startSec": 437.82,
       "endSec": 439.56,
-      "text": "And now for our third phrase."
+      "text": "And now for our third phrase.",
+      "zh": "现在看第三个短语。"
     },
     {
       "id": "englishpod-podcast-0203-162",
       "paragraphIndex": 27,
       "startSec": 440.3,
       "endSec": 442.72,
-      "text": "I mean, I mean, okay."
+      "text": "I mean, I mean, okay.",
+      "zh": "I mean，我是说，好。"
     },
     {
       "id": "englishpod-podcast-0203-163",
       "paragraphIndex": 27,
       "startSec": 442.82,
       "endSec": 446.48,
-      "text": "So this is also an interjection and it's very, very, very common."
+      "text": "So this is also an interjection and it's very, very, very common.",
+      "zh": "这也是个感叹词，非常非常常见。"
     },
     {
       "id": "englishpod-podcast-0203-164",
       "paragraphIndex": 28,
       "startSec": 446.58,
       "endSec": 446.84,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0203-165",
       "paragraphIndex": 28,
       "startSec": 447.16,
       "endSec": 451.58,
-      "text": "So you'll probably hear people when they're talking, they're like, Oh, I went over there."
+      "text": "So you'll probably hear people when they're talking, they're like, Oh, I went over there.",
+      "zh": "你可能会听到人们说话时说，哦，我去了那边。"
     },
     {
       "id": "englishpod-podcast-0203-166",
       "paragraphIndex": 28,
       "startSec": 451.64,
       "endSec": 452.91,
-      "text": "I mean, we went to this place."
+      "text": "I mean, we went to this place.",
+      "zh": "I mean, we went to this place，我是说，我们去了那个地方。"
     },
     {
       "id": "englishpod-podcast-0203-167",
       "paragraphIndex": 28,
       "startSec": 452.91,
       "endSec": 454.36,
-      "text": "It's an injection."
+      "text": "It's an injection.",
+      "zh": "这是个感叹词。"
     },
     {
       "id": "englishpod-podcast-0203-168",
       "paragraphIndex": 28,
       "startSec": 454.94,
       "endSec": 455.3,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0203-169",
       "paragraphIndex": 28,
       "startSec": 455.46,
       "endSec": 460.08,
-      "text": "And usually we say this when we want to correct what we just said."
+      "text": "And usually we say this when we want to correct what we just said.",
+      "zh": "我们通常在想纠正刚说的话时用。"
     },
     {
       "id": "englishpod-podcast-0203-170",
       "paragraphIndex": 29,
       "startSec": 460.12,
       "endSec": 462.92,
-      "text": "For example, your computer might have a virus."
+      "text": "For example, your computer might have a virus.",
+      "zh": "比如，你的电脑可能中了病毒。"
     },
     {
       "id": "englishpod-podcast-0203-171",
       "paragraphIndex": 29,
       "startSec": 463.18,
       "endSec": 466.42,
-      "text": "I mean, it has a bad program on it."
+      "text": "I mean, it has a bad program on it.",
+      "zh": "我是说，电脑里有个恶意程序。"
     },
     {
       "id": "englishpod-podcast-0203-172",
       "paragraphIndex": 29,
       "startSec": 466.56,
       "endSec": 466.88,
-      "text": "Okay?"
+      "text": "Okay?",
+      "zh": "好吗？"
     },
     {
       "id": "englishpod-podcast-0203-173",
       "paragraphIndex": 29,
       "startSec": 467.4,
       "endSec": 474.1,
-      "text": "So the computer support man, Todd, he understands maybe this person doesn't know what a virus is."
+      "text": "So the computer support man, Todd, he understands maybe this person doesn't know what a virus is.",
+      "zh": "电脑技术支持托德明白，对方可能不知道病毒是什么。"
     },
     {
       "id": "englishpod-podcast-0203-174",
       "paragraphIndex": 29,
       "startSec": 474.64,
       "endSec": 476.94,
-      "text": "So I mean, he's changing what he just said."
+      "text": "So I mean, he's changing what he just said.",
+      "zh": "所以他说 I mean，是在修正自己刚说的话。"
     },
     {
       "id": "englishpod-podcast-0203-175",
       "paragraphIndex": 29,
       "startSec": 477.52,
       "endSec": 480.08,
-      "text": "We could say, oh, Saturday I'm going to the movies."
+      "text": "We could say, oh, Saturday I'm going to the movies.",
+      "zh": "比如我们可以说，哦，周六我要去看电影。"
     },
     {
       "id": "englishpod-podcast-0203-176",
       "paragraphIndex": 30,
       "startSec": 480.2,
       "endSec": 482.2,
-      "text": "I mean, Sunday I'm going to the movies."
+      "text": "I mean, Sunday I'm going to the movies.",
+      "zh": "我是说，周日我要去看电影。"
     },
     {
       "id": "englishpod-podcast-0203-177",
       "paragraphIndex": 30,
       "startSec": 483.18,
       "endSec": 484.42,
-      "text": "What are you doing on Sunday?"
+      "text": "What are you doing on Sunday?",
+      "zh": "你周日要做什么？"
     },
     {
       "id": "englishpod-podcast-0203-178",
       "paragraphIndex": 30,
       "startSec": 484.7,
       "endSec": 485.0,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0203-179",
       "paragraphIndex": 30,
       "startSec": 485.38,
       "endSec": 489.97,
-      "text": "So you use it to correct yourself or maybe further explain something."
+      "text": "So you use it to correct yourself or maybe further explain something.",
+      "zh": "你可以用它来纠正自己，或者进一步解释。"
     },
     {
       "id": "englishpod-podcast-0203-180",
       "paragraphIndex": 30,
       "startSec": 489.97,
       "endSec": 498.02,
-      "text": "Because maybe you are talking about a topic and maybe the person is not understanding you, so you want to make it more clear."
+      "text": "Because maybe you are talking about a topic and maybe the person is not understanding you, so you want to make it more clear.",
+      "zh": "因为你在说某个话题，对方没听懂，你想说得更清楚。"
     },
     {
       "id": "englishpod-podcast-0203-181",
       "paragraphIndex": 30,
       "startSec": 498.36,
       "endSec": 499.1,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0203-182",
       "paragraphIndex": 31,
       "startSec": 499.5,
       "endSec": 501.04,
-      "text": "I mean..."
+      "text": "I mean...",
+      "zh": "I mean，我是说……"
     },
     {
       "id": "englishpod-podcast-0203-183",
       "paragraphIndex": 31,
       "startSec": 501.04,
       "endSec": 503.66,
-      "text": "Right, like, she was very angry at me."
+      "text": "Right, like, she was very angry at me.",
+      "zh": "对，比如，她很生我的气。"
     },
     {
       "id": "englishpod-podcast-0203-184",
       "paragraphIndex": 31,
       "startSec": 503.78,
       "endSec": 506.72,
-      "text": "I mean, of course she was because I did something wrong."
+      "text": "I mean, of course she was because I did something wrong.",
+      "zh": "我是说，她当然生气，因为我做错了事。"
     },
     {
       "id": "englishpod-podcast-0203-185",
       "paragraphIndex": 31,
       "startSec": 507.0,
       "endSec": 509.4,
-      "text": "Right, so it's a way to offer an explanation."
+      "text": "Right, so it's a way to offer an explanation.",
+      "zh": "对，这是给出解释的方式。"
     },
     {
       "id": "englishpod-podcast-0203-186",
       "paragraphIndex": 31,
       "startSec": 510.08,
       "endSec": 512.92,
-      "text": "Alright, so try and use that one in your speech this week."
+      "text": "Alright, so try and use that one in your speech this week.",
+      "zh": "好，这周说话时试着用用这个。"
     },
     {
       "id": "englishpod-podcast-0203-187",
       "paragraphIndex": 31,
       "startSec": 513.36,
       "endSec": 516.62,
-      "text": "It's a really, really great common English phrase."
+      "text": "It's a really, really great common English phrase.",
+      "zh": "这是非常非常常用、很棒的英语短语。"
     },
     {
       "id": "englishpod-podcast-0203-188",
       "paragraphIndex": 32,
       "startSec": 516.88,
       "endSec": 522.4,
-      "text": "Alright, so why don't we listen to our dialogue for the last time and we'll be back to talk a little bit more."
+      "text": "Alright, so why don't we listen to our dialogue for the last time and we'll be back to talk a little bit more.",
+      "zh": "好，我们最后听一遍对话，待会儿回来再聊。"
     },
     {
       "id": "englishpod-podcast-0203-189",
       "paragraphIndex": 32,
       "startSec": 528.44,
       "endSec": 531.18,
-      "text": "Hello, thanks for calling 123 Tech Help."
+      "text": "Hello, thanks for calling 123 Tech Help.",
+      "zh": "您好，感谢您致电123技术支持。"
     },
     {
       "id": "englishpod-podcast-0203-190",
       "paragraphIndex": 32,
       "startSec": 531.38,
       "endSec": 531.84,
-      "text": "I'm Todd."
+      "text": "I'm Todd.",
+      "zh": "我是托德。"
     },
     {
       "id": "englishpod-podcast-0203-191",
       "paragraphIndex": 32,
       "startSec": 532.02,
       "endSec": 532.76,
-      "text": "How can I help you?"
+      "text": "How can I help you?",
+      "zh": "有什么可以帮您？"
     },
     {
       "id": "englishpod-podcast-0203-192",
       "paragraphIndex": 32,
       "startSec": 533.18,
       "endSec": 533.5,
-      "text": "Hello?"
+      "text": "Hello?",
+      "zh": "喂？"
     },
     {
       "id": "englishpod-podcast-0203-193",
       "paragraphIndex": 32,
       "startSec": 534.24,
       "endSec": 536.16,
-      "text": "Can you help me on my computer?"
+      "text": "Can you help me on my computer?",
+      "zh": "你能帮我看看电脑吗？"
     },
     {
       "id": "englishpod-podcast-0203-194",
       "paragraphIndex": 33,
       "startSec": 536.72,
       "endSec": 537.34,
-      "text": "Oh man."
+      "text": "Oh man.",
+      "zh": "天哪。"
     },
     {
       "id": "englishpod-podcast-0203-195",
       "paragraphIndex": 33,
       "startSec": 537.6,
       "endSec": 538.4,
-      "text": "It's okay sir."
+      "text": "It's okay sir.",
+      "zh": "没事的，先生。"
     },
     {
       "id": "englishpod-podcast-0203-196",
       "paragraphIndex": 33,
       "startSec": 538.72,
       "endSec": 539.32,
-      "text": "Calm down."
+      "text": "Calm down.",
+      "zh": "冷静一下。"
     },
     {
       "id": "englishpod-podcast-0203-197",
       "paragraphIndex": 33,
       "startSec": 539.52,
       "endSec": 540.04,
-      "text": "What happened?"
+      "text": "What happened?",
+      "zh": "发生什么事了？"
     },
     {
       "id": "englishpod-podcast-0203-198",
       "paragraphIndex": 33,
       "startSec": 540.48,
       "endSec": 542.2,
-      "text": "I turned on my laptop and it broke."
+      "text": "I turned on my laptop and it broke.",
+      "zh": "我打开笔记本电脑，它就坏了。"
     },
     {
       "id": "englishpod-podcast-0203-199",
       "paragraphIndex": 33,
       "startSec": 542.92,
       "endSec": 544.4,
-      "text": "I mean the monitor went black."
+      "text": "I mean the monitor went black.",
+      "zh": "我是说屏幕变黑了。"
     },
     {
       "id": "englishpod-podcast-0203-200",
       "paragraphIndex": 34,
       "startSec": 544.82,
       "endSec": 545.54,
-      "text": "Okay sir."
+      "text": "Okay sir.",
+      "zh": "好的，先生。"
     },
     {
       "id": "englishpod-podcast-0203-201",
       "paragraphIndex": 34,
       "startSec": 545.76,
       "endSec": 547.54,
-      "text": "It sounds like you might have a virus."
+      "text": "It sounds like you might have a virus.",
+      "zh": "听起来您的电脑可能中了病毒。"
     },
     {
       "id": "englishpod-podcast-0203-202",
       "paragraphIndex": 34,
       "startSec": 548.0,
       "endSec": 549.54,
-      "text": "I don't feel sick."
+      "text": "I don't feel sick.",
+      "zh": "我没觉得不舒服啊。"
     },
     {
       "id": "englishpod-podcast-0203-203",
       "paragraphIndex": 34,
       "startSec": 550.06,
       "endSec": 550.84,
-      "text": "I'll be checked."
+      "text": "I'll be checked.",
+      "zh": "让我查一下。"
     },
     {
       "id": "englishpod-podcast-0203-204",
       "paragraphIndex": 34,
       "startSec": 551.42,
       "endSec": 553.36,
-      "text": "Nope, no fever, I'm fine."
+      "text": "Nope, no fever, I'm fine.",
+      "zh": "没发烧，我没事。"
     },
     {
       "id": "englishpod-podcast-0203-205",
       "paragraphIndex": 34,
       "startSec": 553.56,
       "endSec": 556.34,
-      "text": "No, your computer might have a virus."
+      "text": "No, your computer might have a virus.",
+      "zh": "不是您，是您的电脑可能中了病毒。"
     },
     {
       "id": "englishpod-podcast-0203-206",
       "paragraphIndex": 35,
       "startSec": 556.64,
       "endSec": 559.3,
-      "text": "I mean, it has a bad program on it."
+      "text": "I mean, it has a bad program on it.",
+      "zh": "我是说，电脑里有个恶意程序。"
     },
     {
       "id": "englishpod-podcast-0203-207",
       "paragraphIndex": 35,
       "startSec": 559.54,
       "endSec": 560.96,
-      "text": "Maybe that's why it crashed."
+      "text": "Maybe that's why it crashed.",
+      "zh": "也许这就是它崩溃的原因。"
     },
     {
       "id": "englishpod-podcast-0203-208",
       "paragraphIndex": 35,
       "startSec": 561.48,
       "endSec": 567.68,
-      "text": "I recommend that you run an antivirus program in order to safely remove any unwanted spyware or Trojans."
+      "text": "I recommend that you run an antivirus program in order to safely remove any unwanted spyware or Trojans.",
+      "zh": "我建议您运行杀毒软件，以便安全清除任何不需要的间谍软件或木马。"
     },
     {
       "id": "englishpod-podcast-0203-209",
       "paragraphIndex": 35,
       "startSec": 568.26,
       "endSec": 568.7,
-      "text": "Phew."
+      "text": "Phew.",
+      "zh": "呼。"
     },
     {
       "id": "englishpod-podcast-0203-210",
       "paragraphIndex": 35,
       "startSec": 569.63,
       "endSec": 570.37,
-      "text": "Wait a minute."
+      "text": "Wait a minute.",
+      "zh": "等一下。"
     },
     {
       "id": "englishpod-podcast-0203-211",
       "paragraphIndex": 35,
       "startSec": 570.91,
       "endSec": 574.05,
-      "text": "Crash spyware Trojans!"
+      "text": "Crash spyware Trojans!",
+      "zh": "崩溃？间谍软件？木马！"
     },
     {
       "id": "englishpod-podcast-0203-212",
       "paragraphIndex": 36,
       "startSec": 574.37,
       "endSec": 574.87,
-      "text": "What?"
+      "text": "What?",
+      "zh": "什么？"
     },
     {
       "id": "englishpod-podcast-0203-213",
       "paragraphIndex": 36,
       "startSec": 575.25,
       "endSec": 575.67,
-      "text": "Where?"
+      "text": "Where?",
+      "zh": "在哪里？"
     },
     {
       "id": "englishpod-podcast-0203-214",
       "paragraphIndex": 36,
       "startSec": 576.13,
       "endSec": 576.49,
-      "text": "When?"
+      "text": "When?",
+      "zh": "什么时候？"
     },
     {
       "id": "englishpod-podcast-0203-215",
       "paragraphIndex": 37,
       "startSec": 583.3,
       "endSec": 584.51,
-      "text": "Alright, so Marco."
+      "text": "Alright, so Marco.",
+      "zh": "好，马可。"
     },
     {
       "id": "englishpod-podcast-0203-216",
       "paragraphIndex": 37,
       "startSec": 584.51,
       "endSec": 594.9,
-      "text": "In today's dialogue, we heard a couple of strange words about computer viruses, one of them you might be familiar with from Greek stories and fables."
+      "text": "In today's dialogue, we heard a couple of strange words about computer viruses, one of them you might be familiar with from Greek stories and fables.",
+      "zh": "今天的对话里，我们听到几个关于电脑病毒的奇怪词汇，其中一个你可能在希腊故事和寓言里见过。"
     },
     {
       "id": "englishpod-podcast-0203-217",
       "paragraphIndex": 37,
       "startSec": 595.14,
       "endSec": 596.6,
-      "text": "Mm-hmm atrogyn."
+      "text": "Mm-hmm atrogyn.",
+      "zh": "嗯，木马。"
     },
     {
       "id": "englishpod-podcast-0203-218",
       "paragraphIndex": 37,
       "startSec": 596.6,
       "endSec": 602.19,
-      "text": "All right, atrogyn, so it's a kind of Bad software that will hurt your computer."
+      "text": "All right, atrogyn, so it's a kind of Bad software that will hurt your computer.",
+      "zh": "好，木马，是一种会破坏电脑的恶意软件。"
     },
     {
       "id": "englishpod-podcast-0203-219",
       "paragraphIndex": 37,
       "startSec": 602.33,
       "endSec": 602.95,
-      "text": "Yeah, it's a."
+      "text": "Yeah, it's a.",
+      "zh": "对，它是一种。"
     },
     {
       "id": "englishpod-podcast-0203-220",
       "paragraphIndex": 37,
       "startSec": 602.95,
       "endSec": 608.94,
-      "text": "It's a type of virus that comes in and it's supposed to be a good program or not harm your computer."
+      "text": "It's a type of virus that comes in and it's supposed to be a good program or not harm your computer.",
+      "zh": "它是一种病毒，进来时装作是好程序，或者不会伤害你的电脑。"
     },
     {
       "id": "englishpod-podcast-0203-221",
       "paragraphIndex": 38,
       "startSec": 608.94,
       "endSec": 610.49,
-      "text": "But it's really just a lie."
+      "text": "But it's really just a lie.",
+      "zh": "但那其实是个谎言。"
     },
     {
       "id": "englishpod-podcast-0203-222",
       "paragraphIndex": 38,
       "startSec": 610.59,
       "endSec": 611.38,
-      "text": "It's disguised."
+      "text": "It's disguised.",
+      "zh": "它是伪装的。"
     },
     {
       "id": "englishpod-podcast-0203-223",
       "paragraphIndex": 38,
       "startSec": 611.38,
       "endSec": 614.63,
-      "text": "It's something else and then it starts to really ruin your computer."
+      "text": "It's something else and then it starts to really ruin your computer.",
+      "zh": "它伪装成别的东西，然后开始真正破坏你的电脑。"
     },
     {
       "id": "englishpod-podcast-0203-224",
       "paragraphIndex": 38,
       "startSec": 614.63,
       "endSec": 618.51,
-      "text": "They're very very dangerous Yeah, so why do you think it's called a Trojan?"
+      "text": "They're very very dangerous Yeah, so why do you think it's called a Trojan?",
+      "zh": "它们非常非常危险。那你觉得为什么叫木马？"
     },
     {
       "id": "englishpod-podcast-0203-225",
       "paragraphIndex": 38,
       "startSec": 618.55,
       "endSec": 624.7,
-      "text": "I don't know, probably because of Troy, something, because it's very difficult, like a Trojan."
+      "text": "I don't know, probably because of Troy, something, because it's very difficult, like a Trojan.",
+      "zh": "我不知道，大概跟特洛伊有关吧，因为很难对付，像特洛伊木马。"
     },
     {
       "id": "englishpod-podcast-0203-226",
       "paragraphIndex": 38,
       "startSec": 624.7,
       "endSec": 628.32,
-      "text": "Well, think about the story of the Trojan horse, right?"
+      "text": "Well, think about the story of the Trojan horse, right?",
+      "zh": "想想特洛伊木马的故事，对吧？"
     },
     {
       "id": "englishpod-podcast-0203-227",
       "paragraphIndex": 39,
       "startSec": 628.32,
       "endSec": 629.67,
-      "text": "You know that story?"
+      "text": "You know that story?",
+      "zh": "你知道那个故事吗？"
     },
     {
       "id": "englishpod-podcast-0203-228",
       "paragraphIndex": 39,
       "startSec": 629.67,
       "endSec": 635.69,
-      "text": "So so, back in ancient Greece, there was a war happening and Troy wanted to defeat its enemy."
+      "text": "So so, back in ancient Greece, there was a war happening and Troy wanted to defeat its enemy.",
+      "zh": "在古希腊，当时正在打仗，特洛伊想打败敌人。"
     },
     {
       "id": "englishpod-podcast-0203-229",
       "paragraphIndex": 39,
       "startSec": 635.69,
       "endSec": 637.42,
-      "text": "And they didn't know how to do it."
+      "text": "And they didn't know how to do it.",
+      "zh": "但他们不知道该怎么做。"
     },
     {
       "id": "englishpod-podcast-0203-230",
       "paragraphIndex": 39,
       "startSec": 637.42,
       "endSec": 639.69,
-      "text": "So they thought and thought and thought."
+      "text": "So they thought and thought and thought.",
+      "zh": "于是他们想啊想。"
     },
     {
       "id": "englishpod-podcast-0203-231",
       "paragraphIndex": 39,
       "startSec": 639.69,
       "endSec": 644.38,
-      "text": "And they came up with an idea, they would build a horse and they would give it as a gift."
+      "text": "And they came up with an idea, they would build a horse and they would give it as a gift.",
+      "zh": "他们想出一个主意：造一匹木马，把它作为礼物送出去。"
     },
     {
       "id": "englishpod-podcast-0203-232",
       "paragraphIndex": 39,
       "startSec": 644.74,
       "endSec": 647.6,
-      "text": "But inside the horse would be warriors, fighters."
+      "text": "But inside the horse would be warriors, fighters.",
+      "zh": "但马肚子里藏着战士、士兵。"
     },
     {
       "id": "englishpod-podcast-0203-233",
       "paragraphIndex": 40,
       "startSec": 648.42,
       "endSec": 655.94,
-      "text": "So when the city opened its doors to this wonderful gift, they would receive a horrible gift, an attack."
+      "text": "So when the city opened its doors to this wonderful gift, they would receive a horrible gift, an attack.",
+      "zh": "当城里的人为这份奇妙的礼物打开城门时，迎来的却是一份可怕的礼物——袭击。"
     },
     {
       "id": "englishpod-podcast-0203-234",
       "paragraphIndex": 40,
       "startSec": 656.36,
       "endSec": 657.72,
-      "text": "And so Trojan is like that."
+      "text": "And so Trojan is like that.",
+      "zh": "木马病毒就是这样。"
     },
     {
       "id": "englishpod-podcast-0203-235",
       "paragraphIndex": 40,
       "startSec": 657.82,
       "endSec": 662.28,
-      "text": "It's like software that you think is safe, but then it attacks your computer by surprise."
+      "text": "It's like software that you think is safe, but then it attacks your computer by surprise.",
+      "zh": "它就像你以为安全的软件，却突然攻击你的电脑。"
     },
     {
       "id": "englishpod-podcast-0203-236",
       "paragraphIndex": 40,
       "startSec": 663.0,
       "endSec": 663.76,
-      "text": "They're very dangerous."
+      "text": "They're very dangerous.",
+      "zh": "它们非常危险。"
     },
     {
       "id": "englishpod-podcast-0203-237",
       "paragraphIndex": 40,
       "startSec": 663.86,
       "endSec": 669.56,
-      "text": "And now things have come up like Trojans and worms and a lot of different names for them."
+      "text": "And now things have come up like Trojans and worms and a lot of different names for them.",
+      "zh": "现在还出现了木马、蠕虫等很多不同的名字。"
     },
     {
       "id": "englishpod-podcast-0203-238",
       "paragraphIndex": 40,
       "startSec": 669.58,
       "endSec": 671.36,
-      "text": "But it's crazy now."
+      "text": "But it's crazy now.",
+      "zh": "现在真是太疯狂了。"
     },
     {
       "id": "englishpod-podcast-0203-239",
       "paragraphIndex": 41,
       "startSec": 671.44,
       "endSec": 674.11,
-      "text": "Although I hear Mac users don't have these problems."
+      "text": "Although I hear Mac users don't have these problems.",
+      "zh": "不过我听说 Mac 用户没有这些问题。"
     },
     {
       "id": "englishpod-podcast-0203-240",
       "paragraphIndex": 41,
       "startSec": 674.29,
       "endSec": 675.07,
-      "text": "We do not."
+      "text": "We do not.",
+      "zh": "我们确实没有。"
     },
     {
       "id": "englishpod-podcast-0203-241",
       "paragraphIndex": 41,
       "startSec": 675.41,
       "endSec": 682.27,
-      "text": "That's if you use a Macintosh computer you probably have very few problems with viruses and things like that."
+      "text": "That's if you use a Macintosh computer you probably have very few problems with viruses and things like that.",
+      "zh": "如果你用 Macintosh 电脑，病毒之类的问题可能很少。"
     },
     {
       "id": "englishpod-podcast-0203-242",
       "paragraphIndex": 41,
       "startSec": 682.51,
       "endSec": 682.59,
-      "text": "Wow."
+      "text": "Wow.",
+      "zh": "哇。"
     },
     {
       "id": "englishpod-podcast-0203-243",
       "paragraphIndex": 41,
       "startSec": 682.81,
       "endSec": 685.11,
-      "text": "That's one point in favor for Mac users."
+      "text": "That's one point in favor for Mac users.",
+      "zh": "这是 Mac 用户的一个优势。"
     },
     {
       "id": "englishpod-podcast-0203-244",
       "paragraphIndex": 41,
       "startSec": 685.13,
       "endSec": 685.59,
-      "text": "Absolutely."
+      "text": "Absolutely.",
+      "zh": "当然。"
     },
     {
       "id": "englishpod-podcast-0203-245",
       "paragraphIndex": 42,
       "startSec": 686.05,
       "endSec": 689.11,
-      "text": "So let us know have you had problems with a virus on your computer?"
+      "text": "So let us know have you had problems with a virus on your computer?",
+      "zh": "那告诉我们，你的电脑中过病毒吗？"
     },
     {
       "id": "englishpod-podcast-0203-246",
       "paragraphIndex": 42,
       "startSec": 689.45,
       "endSec": 690.81,
-      "text": "Have you ever called tech support?"
+      "text": "Have you ever called tech support?",
+      "zh": "你打过技术支持电话吗？"
     },
     {
       "id": "englishpod-podcast-0203-247",
       "paragraphIndex": 42,
       "startSec": 690.95,
       "endSec": 692.77,
-      "text": "Our website is EnglishPod.com."
+      "text": "Our website is EnglishPod.com.",
+      "zh": "我们的网站是 EnglishPod.com。"
     },
     {
       "id": "englishpod-podcast-0203-248",
       "paragraphIndex": 42,
       "startSec": 692.81,
       "endSec": 693.57,
-      "text": "We hope to see you there."
+      "text": "We hope to see you there.",
+      "zh": "希望网站上见。"
     },
     {
       "id": "englishpod-podcast-0203-249",
       "paragraphIndex": 42,
       "startSec": 693.69,
       "endSec": 694.09,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0203-250",
       "paragraphIndex": 42,
       "startSec": 694.13,
       "endSec": 694.55,
-      "text": "Bye everyone."
+      "text": "Bye everyone.",
+      "zh": "大家再见。"
     },
     {
       "id": "englishpod-podcast-0203-251",
       "paragraphIndex": 43,
       "startSec": 694.69,
       "endSec": 694.93,
-      "text": "Bye."
+      "text": "Bye.",
+      "zh": "再见。"
     }
-  ]
+  ],
+  "titleZh": "电脑故障",
+  "zhParagraphs": [
+    "大家好，欢迎来到 EnglishPod。\n我是马可。\n我是凯瑟琳，今天我们给大家带来一节关于电脑的初级课程。\n没错。\n我们会讲讲电脑的一些基本部件。\n还有可能影响电脑、让它无法工作的恶意程序。",
+    "没错。\n开始之前，我们先在 Vocabulary Preview 里看一个动词。\nVocabulary Preview，词汇预览。\n好，今天词汇预览要讲的动词就是你说的 to crash。\nto crash，崩溃。\n这个词有几个不同意思，但在今天的对话里，指电脑关机、死机或者停止工作。",
+    "对，你可能听过 car crash 车祸，就是两辆车砰地撞在一起。\n这里指你的电脑没法再工作了。\n它停止运行了。\n死机了。\n没错。\n所以你没法用它。",
+    "My computer crashed 就是一种说法，表示我的电脑坏了。\n好，这就是我们今天对话里会听到的词。\n我们直接进入对话吧。\n待会儿回来。",
+    "您好，感谢您致电123技术支持。\n我是托德。\n有什么可以帮您？\n喂？\n你能帮我看看电脑吗？\n天哪。",
+    "没事的，先生。\n冷静一下。\n发生什么事了？\n我打开笔记本电脑，它就坏了。\n我是说屏幕变黑了。\n好的，先生。",
+    "听起来您的电脑可能中了病毒。\n我没觉得不舒服啊。\n让我查一下。\n没发烧，我没事。\n不是您，是您的电脑可能中了病毒。\n我是说，电脑里有个恶意程序。",
+    "也许这就是它崩溃的原因。\n我建议您运行杀毒软件，以便安全清除任何不需要的间谍软件或木马。\n呼。\n等一下。\n崩溃？\n间谍软件？",
+    "木马？\n什么？\n在哪里？\n在哪里？",
+    "好，今天有很多很棒的科技词汇。\n我们在 Language Takeaway 里看几个。\nLanguage Takeaway，词汇讲解。\n好，我们先看第一个词。\n你大概听过，不过我们还是复习一下。\nlaptop，笔记本电脑。",
+    "laptop 是一种电脑。\n我们有 desktop 台式机、laptop 笔记本。\nlap 是大腿上面部分。\n所以 laptop 是一种小巧便携的电脑，可以随身带到任何地方。\n没错。\n很多学生有笔记本电脑，商务人士也有。",
+    "你提到了它的反义词，就是 desktop 台式机。\n对，它放在桌子上。\n好，台式机和笔记本都有 monitor，显示器。\nmonitor 就像电脑的电视。\n你在上面看到自己在做什么。\n它叫 monitor，也可以叫 screen 屏幕。",
+    "也可以用 screen 这个词，但 monitor 是技术术语，通常指台式机旁边像电视一样的盒子。\n好，很好。\n电脑专家托德说，嘿，我想你的电脑可能中了病毒。\n哦，听起来不太妙。\n对，病毒。\n我想你知道人生病时说的病毒是什么，对吧？",
+    "比如得流感或感冒。\n没错。\n你可以说 I have a virus，我感染了病毒。\n但电脑怎么会中病毒呢？\n这是指专门设计来破坏电脑的程序。\n好，就像你的电脑生病了，不能工作了。",
+    "病毒可能导致电脑崩溃。\n正是。\n要避免这种情况，我们需要杀毒软件。\n好，virus 病毒是坏东西。\nantivirus 杀毒是好东西。\n杀毒软件是保护电脑免受病毒侵害的程序。",
+    "你就说 antivirus。\n你可能听说过很有名的 Norton Antivirus 诺顿杀毒或 McAfee Antivirus 迈克菲杀毒。\n这些都是品牌。\n好，很好。\n这些就是词汇讲解里的主要技术术语。\n我们再快速听一遍对话。",
+    "我们再快速听一遍对话，待会儿回来讲 Fluency Builder。\n您好，感谢您致电123技术支持。\n我是托德。\n有什么可以帮您？\n喂？\n你能帮我看看电脑吗？",
+    "天哪。\n没事的，先生。\n冷静一下。\n发生什么事了？\n我打开笔记本电脑，它就坏了。\n我是说屏幕变黑了。",
+    "好的，先生。\n听起来您的电脑可能中了病毒。\n我没觉得不舒服啊。\n让我查一下。\n没有。\n没发烧。",
+    "我没事。\n不是。\n是您的电脑可能中了病毒。\n我是说，电脑里有个恶意程序。\n也许这就是它崩溃的原因。\n我建议您运行杀毒软件，以便安全清除任何不需要的间谍软件或木马。",
+    "呼。\n等一下。\n崩溃？间谍软件？木马？\n什么？\n在哪里？\n什么时候？",
+    "好，我们回来了，现在到 Fluency Builder 讲三个关键短语。\n第一个短语我知道你很常用。\n我也常用。\n我们说 oh man，天哪。\noh man，天哪。\n根据语气不同，它意思也不同，对吧？",
+    "那在这个例子里是什么意思？\n电脑出问题的那个人说，我的电脑。\n天哪。\n对，他看起来有点苦恼。\n很失望。\n对。",
+    "天哪。\n这是个感叹词。\n没错。\n比如可以说 Oh man, my computer crashed，天哪，我的电脑崩溃了。\n对。\nOh man, you're always late，天哪，你总是迟到。",
+    "也可以表示惊讶，比如 oh man。\n当你对某事很兴奋时说 Oh man, this computer game is awesome，天哪，这电脑游戏太棒了。\n好，它就是表达失望，有时也表达兴奋的方式。\n没错。\n所以要注意你说话的语气。\n天哪。",
+    "天哪。\n好，那个人接着说，嘿，先生。\n没事的，冷静点。这可能听起来有点好笑，我们说 Calm，be calm，calm down。\n这是个短语。\n就像你很激动、站着的时候，别人说 calm down，冷静，cool it，别激动，让某人冷静下来。\n没错。",
+    "你可能会听到家长这样说自己的孩子。\n孩子安静不下来。\n我该怎么办？\n好。\n这是个短语。\n我们一起来用一下。",
+    "冷静点。\nCalm down，to calm down，冷静下来。\n好。\n现在看第三个短语。\nI mean，我是说，好。\n这也是个感叹词，非常非常常见。",
+    "好。\n你可能会听到人们说话时说，哦，我去了那边。\nI mean, we went to this place，我是说，我们去了那个地方。\n这是个感叹词。\n没错。\n我们通常在想纠正刚说的话时用。",
+    "比如，你的电脑可能中了病毒。\n我是说，电脑里有个恶意程序。\n好吗？\n电脑技术支持托德明白，对方可能不知道病毒是什么。\n所以他说 I mean，是在修正自己刚说的话。\n比如我们可以说，哦，周六我要去看电影。",
+    "我是说，周日我要去看电影。\n你周日要做什么？\n好。\n你可以用它来纠正自己，或者进一步解释。\n因为你在说某个话题，对方没听懂，你想说得更清楚。\n没错。",
+    "I mean，我是说……\n对，比如，她很生我的气。\n我是说，她当然生气，因为我做错了事。\n对，这是给出解释的方式。\n好，这周说话时试着用用这个。\n这是非常非常常用、很棒的英语短语。",
+    "好，我们最后听一遍对话，待会儿回来再聊。\n您好，感谢您致电123技术支持。\n我是托德。\n有什么可以帮您？\n喂？\n你能帮我看看电脑吗？",
+    "天哪。\n没事的，先生。\n冷静一下。\n发生什么事了？\n我打开笔记本电脑，它就坏了。\n我是说屏幕变黑了。",
+    "好的，先生。\n听起来您的电脑可能中了病毒。\n我没觉得不舒服啊。\n让我查一下。\n没发烧，我没事。\n不是您，是您的电脑可能中了病毒。",
+    "我是说，电脑里有个恶意程序。\n也许这就是它崩溃的原因。\n我建议您运行杀毒软件，以便安全清除任何不需要的间谍软件或木马。\n呼。\n等一下。\n崩溃？间谍软件？木马！",
+    "什么？\n在哪里？\n什么时候？",
+    "好，马可。\n今天的对话里，我们听到几个关于电脑病毒的奇怪词汇，其中一个你可能在希腊故事和寓言里见过。\n嗯，木马。\n好，木马，是一种会破坏电脑的恶意软件。\n对，它是一种。\n它是一种病毒，进来时装作是好程序，或者不会伤害你的电脑。",
+    "但那其实是个谎言。\n它是伪装的。\n它伪装成别的东西，然后开始真正破坏你的电脑。\n它们非常非常危险。那你觉得为什么叫木马？\n我不知道，大概跟特洛伊有关吧，因为很难对付，像特洛伊木马。\n想想特洛伊木马的故事，对吧？",
+    "你知道那个故事吗？\n在古希腊，当时正在打仗，特洛伊想打败敌人。\n但他们不知道该怎么做。\n于是他们想啊想。\n他们想出一个主意：造一匹木马，把它作为礼物送出去。\n但马肚子里藏着战士、士兵。",
+    "当城里的人为这份奇妙的礼物打开城门时，迎来的却是一份可怕的礼物——袭击。\n木马病毒就是这样。\n它就像你以为安全的软件，却突然攻击你的电脑。\n它们非常危险。\n现在还出现了木马、蠕虫等很多不同的名字。\n现在真是太疯狂了。",
+    "不过我听说 Mac 用户没有这些问题。\n我们确实没有。\n如果你用 Macintosh 电脑，病毒之类的问题可能很少。\n哇。\n这是 Mac 用户的一个优势。\n当然。",
+    "那告诉我们，你的电脑中过病毒吗？\n你打过技术支持电话吗？\n我们的网站是 EnglishPod.com。\n希望网站上见。\n好。\n大家再见。",
+    "再见。"
+  ],
+  "translation": {
+    "method": "session-translation-with-dialogue-reuse",
+    "sourceSha256": "989f09975a4dce4839a3d83b9e0e2cdab89384d2c99061fda8168778f5343910",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
+  }
 }

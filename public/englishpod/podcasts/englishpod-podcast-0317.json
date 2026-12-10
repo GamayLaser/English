@@ -60,1918 +60,2248 @@
       "paragraphIndex": 0,
       "startSec": 2.24,
       "endSec": 4.48,
-      "text": "Hello everyone and welcome to EnglishPod."
+      "text": "Hello everyone and welcome to EnglishPod.",
+      "zh": "大家好，欢迎来到 EnglishPod。"
     },
     {
       "id": "englishpod-podcast-0317-1",
       "paragraphIndex": 0,
       "startSec": 4.56,
       "endSec": 5.16,
-      "text": "My name is Marco."
+      "text": "My name is Marco.",
+      "zh": "我是马可。"
     },
     {
       "id": "englishpod-podcast-0317-2",
       "paragraphIndex": 0,
       "startSec": 5.64,
       "endSec": 9.46,
-      "text": "My name is Catherine and today we have a very complicated topic for you."
+      "text": "My name is Catherine and today we have a very complicated topic for you.",
+      "zh": "我是凯瑟琳，今天给大家带来一个挺复杂的话题。"
     },
     {
       "id": "englishpod-podcast-0317-3",
       "paragraphIndex": 0,
       "startSec": 9.7,
       "endSec": 10.06,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-4",
       "paragraphIndex": 0,
       "startSec": 10.08,
       "endSec": 14.22,
-      "text": "This is an upper intermediate lesson, a little bit more difficult."
+      "text": "This is an upper intermediate lesson, a little bit more difficult.",
+      "zh": "这是一节中高级课程，稍微难一点。"
     },
     {
       "id": "englishpod-podcast-0317-5",
       "paragraphIndex": 0,
       "startSec": 14.22,
       "endSec": 20.88,
-      "text": "And we're talking all about taxes, paychecks and all the information for when you work in the United States."
+      "text": "And we're talking all about taxes, paychecks and all the information for when you work in the United States.",
+      "zh": "我们要聊的是税、工资单，还有在美国工作时会碰到的各种相关情况。"
     },
     {
       "id": "englishpod-podcast-0317-6",
       "paragraphIndex": 1,
       "startSec": 21.1,
       "endSec": 21.46,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-7",
       "paragraphIndex": 1,
       "startSec": 21.48,
       "endSec": 23.04,
-      "text": "It confuses me and I'm American."
+      "text": "It confuses me and I'm American.",
+      "zh": "连我这个美国人都觉得晕。"
     },
     {
       "id": "englishpod-podcast-0317-8",
       "paragraphIndex": 1,
       "startSec": 23.34,
       "endSec": 25.0,
-      "text": "So take a close listen."
+      "text": "So take a close listen.",
+      "zh": "所以大家要仔细听。"
     },
     {
       "id": "englishpod-podcast-0317-9",
       "paragraphIndex": 1,
       "startSec": 25.08,
       "endSec": 29.1,
-      "text": "We're going to listen to this dialogue one time and we'll be back in a moment to discuss what's going on."
+      "text": "We're going to listen to this dialogue one time and we'll be back in a moment to discuss what's going on.",
+      "zh": "我们先把对话听一遍，稍后回来给大家讲讲到底是怎么回事。"
     },
     {
       "id": "englishpod-podcast-0317-10",
       "paragraphIndex": 2,
       "startSec": 36.16,
       "endSec": 37.98,
-      "text": "Hey Susan, have you got a sec?"
+      "text": "Hey Susan, have you got a sec?",
+      "zh": "嘿，苏珊，你有空吗？"
     },
     {
       "id": "englishpod-podcast-0317-11",
       "paragraphIndex": 2,
       "startSec": 38.54,
       "endSec": 40.06,
-      "text": "I have some questions about my paycheck."
+      "text": "I have some questions about my paycheck.",
+      "zh": "关于我的工资单，我有几个问题。"
     },
     {
       "id": "englishpod-podcast-0317-12",
       "paragraphIndex": 2,
       "startSec": 40.66,
       "endSec": 41.44,
-      "text": "You bet, Emily."
+      "text": "You bet, Emily.",
+      "zh": "当然可以，艾米丽。"
     },
     {
       "id": "englishpod-podcast-0317-13",
       "paragraphIndex": 2,
       "startSec": 41.76,
       "endSec": 42.28,
-      "text": "Pull up a chair."
+      "text": "Pull up a chair.",
+      "zh": "搬把椅子过来坐。"
     },
     {
       "id": "englishpod-podcast-0317-14",
       "paragraphIndex": 2,
       "startSec": 42.72,
       "endSec": 47.2,
-      "text": "Well, this is my first paycheck here in the States and there are a few things I don't understand."
+      "text": "Well, this is my first paycheck here in the States and there are a few things I don't understand.",
+      "zh": "嗯，这是我在美国的第一张工资单，有几处我不太明白。"
     },
     {
       "id": "englishpod-podcast-0317-15",
       "paragraphIndex": 2,
       "startSec": 48.24,
       "endSec": 52.4,
-      "text": "First off, what is this FICA and SUI SDI tax?"
+      "text": "First off, what is this FICA and SUI SDI tax?",
+      "zh": "首先，这个 FICA 和 SUI/SDI 税是什么？"
     },
     {
       "id": "englishpod-podcast-0317-16",
       "paragraphIndex": 3,
       "startSec": 52.96,
       "endSec": 56.82,
-      "text": "And why are there deductions both for Medicare and for my health insurance plan?"
+      "text": "And why are there deductions both for Medicare and for my health insurance plan?",
+      "zh": "为什么联邦医疗保险和我的健康保险计划都有扣款？"
     },
     {
       "id": "englishpod-podcast-0317-17",
       "paragraphIndex": 3,
       "startSec": 57.66,
       "endSec": 60.52,
-      "text": "Okay, let's start from the top of your pay stub."
+      "text": "Okay, let's start from the top of your pay stub.",
+      "zh": "好的，我们从你的工资单最上面开始看。"
     },
     {
       "id": "englishpod-podcast-0317-18",
       "paragraphIndex": 3,
       "startSec": 61.12,
       "endSec": 63.78,
-      "text": "This number here represents your gross pay."
+      "text": "This number here represents your gross pay.",
+      "zh": "这里的数字代表你的总工资。"
     },
     {
       "id": "englishpod-podcast-0317-19",
       "paragraphIndex": 3,
       "startSec": 64.1,
       "endSec": 65.72,
-      "text": "Yes, that's easy enough to understand."
+      "text": "Yes, that's easy enough to understand.",
+      "zh": "是的，这个很好理解。"
     },
     {
       "id": "englishpod-podcast-0317-20",
       "paragraphIndex": 3,
       "startSec": 66.35,
       "endSec": 68.49,
-      "text": "Then here we have a series of deductions."
+      "text": "Then here we have a series of deductions.",
+      "zh": "然后这里有一系列的扣款。"
     },
     {
       "id": "englishpod-podcast-0317-21",
       "paragraphIndex": 3,
       "startSec": 68.97,
       "endSec": 70.67,
-      "text": "First off are the federal ones."
+      "text": "First off are the federal ones.",
+      "zh": "首先是联邦的扣款。"
     },
     {
       "id": "englishpod-podcast-0317-22",
       "paragraphIndex": 4,
       "startSec": 70.89,
       "endSec": 75.61,
-      "text": "FICA stands for Federal Insurance Contribution Act or something like that."
+      "text": "FICA stands for Federal Insurance Contribution Act or something like that.",
+      "zh": "FICA 是 Federal Insurance Contribution Act（《联邦保险贡献法》）之类的缩写，大致是这么个意思。"
     },
     {
       "id": "englishpod-podcast-0317-23",
       "paragraphIndex": 4,
       "startSec": 75.87,
       "endSec": 84.55,
-      "text": "It's your federal income tax, and then there's Social Security and Medicare, which are both federal programs to help you out after you retire or if you are unable to work."
+      "text": "It's your federal income tax, and then there's Social Security and Medicare, which are both federal programs to help you out after you retire or if you are unable to work.",
+      "zh": "这是你的联邦所得税，另外还有社会保障和联邦医疗保险，它们都是联邦项目，在你退休后或无法工作时提供帮助。"
     },
     {
       "id": "englishpod-podcast-0317-24",
       "paragraphIndex": 4,
       "startSec": 84.71,
       "endSec": 85.71,
-      "text": "Alright, I see."
+      "text": "Alright, I see.",
+      "zh": "好的，我明白了。"
     },
     {
       "id": "englishpod-podcast-0317-25",
       "paragraphIndex": 4,
       "startSec": 86.23,
       "endSec": 89.65,
-      "text": "So the Medicare isn't actually a health insurance I can use now?"
+      "text": "So the Medicare isn't actually a health insurance I can use now?",
+      "zh": "这么说，联邦医疗保险其实不是我现在就能用的健康保险？"
     },
     {
       "id": "englishpod-podcast-0317-26",
       "paragraphIndex": 4,
       "startSec": 90.11,
       "endSec": 91.01,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-27",
       "paragraphIndex": 4,
       "startSec": 91.45,
       "endSec": 94.09,
-      "text": "Below the federal deductions are the state deductions."
+      "text": "Below the federal deductions are the state deductions.",
+      "zh": "在联邦扣款下面是州扣款。"
     },
     {
       "id": "englishpod-podcast-0317-28",
       "paragraphIndex": 5,
       "startSec": 94.37,
       "endSec": 95.73,
-      "text": "There's the state income tax."
+      "text": "There's the state income tax.",
+      "zh": "有州所得税。"
     },
     {
       "id": "englishpod-podcast-0317-29",
       "paragraphIndex": 5,
       "startSec": 95.73,
       "endSec": 104.72,
-      "text": "Tax, and then this SUISDI tax you were asking about is paying into an unemployment and or disability fund that our state has set up."
+      "text": "Tax, and then this SUISDI tax you were asking about is paying into an unemployment and or disability fund that our state has set up.",
+      "zh": "然后你问的这个 SUI/SDI 税，是缴进我们州设立的失业和伤残基金。"
     },
     {
       "id": "englishpod-podcast-0317-30",
       "paragraphIndex": 5,
       "startSec": 104.88,
       "endSec": 107.58,
-      "text": "But you can see that it's a pretty small quantity that they take."
+      "text": "But you can see that it's a pretty small quantity that they take.",
+      "zh": "但你可以看到，他们扣的金额很小。"
     },
     {
       "id": "englishpod-podcast-0317-31",
       "paragraphIndex": 5,
       "startSec": 108.04,
       "endSec": 110.38,
-      "text": "Yeah, I don't mind giving them $1.50 for that."
+      "text": "Yeah, I don't mind giving them $1.50 for that.",
+      "zh": "是的，我不介意为此付 1.5 美元。"
     },
     {
       "id": "englishpod-podcast-0317-32",
       "paragraphIndex": 5,
       "startSec": 110.92,
       "endSec": 116.28,
-      "text": "So there are two separate income taxes, one at a state level and one at a federal level."
+      "text": "So there are two separate income taxes, one at a state level and one at a federal level.",
+      "zh": "所以有两种单独的所得税，一种是州级的，一种是联邦级的。"
     },
     {
       "id": "englishpod-podcast-0317-33",
       "paragraphIndex": 5,
       "startSec": 116.68,
       "endSec": 117.48,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-34",
       "paragraphIndex": 6,
       "startSec": 118.0,
       "endSec": 119.62,
-      "text": "Not all states have an income tax."
+      "text": "Not all states have an income tax.",
+      "zh": "不是所有的州都有所得税。"
     },
     {
       "id": "englishpod-podcast-0317-35",
       "paragraphIndex": 6,
       "startSec": 119.92,
       "endSec": 123.12,
-      "text": "Some use higher property taxes or sales taxes instead."
+      "text": "Some use higher property taxes or sales taxes instead.",
+      "zh": "有些州用更高的房产税或销售税来代替。"
     },
     {
       "id": "englishpod-podcast-0317-36",
       "paragraphIndex": 6,
       "startSec": 123.76,
       "endSec": 124.42,
-      "text": "I see."
+      "text": "I see.",
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-podcast-0317-37",
       "paragraphIndex": 6,
       "startSec": 124.88,
       "endSec": 128.38,
-      "text": "Alright, well I think everything else I can figure out on my own."
+      "text": "Alright, well I think everything else I can figure out on my own.",
+      "zh": "好吧，其他我想我自己能弄明白。"
     },
     {
       "id": "englishpod-podcast-0317-38",
       "paragraphIndex": 6,
       "startSec": 128.86,
       "endSec": 133.64,
-      "text": "The deductions for health insurance and my 401k are pretty self-explanatory."
+      "text": "The deductions for health insurance and my 401k are pretty self-explanatory.",
+      "zh": "健康保险和我的 401k 退休计划的扣款都很容易理解。"
     },
     {
       "id": "englishpod-podcast-0317-39",
       "paragraphIndex": 6,
       "startSec": 134.1,
       "endSec": 134.96,
-      "text": "Thanks for your help Susan."
+      "text": "Thanks for your help Susan.",
+      "zh": "谢谢你的帮忙，苏珊。"
     },
     {
       "id": "englishpod-podcast-0317-40",
       "paragraphIndex": 7,
       "startSec": 135.38,
       "endSec": 135.96,
-      "text": "No problem."
+      "text": "No problem.",
+      "zh": "不客气。"
     },
     {
       "id": "englishpod-podcast-0317-41",
       "paragraphIndex": 7,
       "startSec": 136.5,
       "endSec": 140.84,
-      "text": "All those deductions do add up and nobody's net pay is as high as they'd like."
+      "text": "All those deductions do add up and nobody's net pay is as high as they'd like.",
+      "zh": "所有这些扣款加起来，没有人的净工资会像他们希望的那样高。"
     },
     {
       "id": "englishpod-podcast-0317-42",
       "paragraphIndex": 7,
       "startSec": 141.24,
       "endSec": 143.1,
-      "text": "I can understand why you'd want some explanation."
+      "text": "I can understand why you'd want some explanation.",
+      "zh": "我能理解你为什么想要一些解释。"
     },
     {
       "id": "englishpod-podcast-0317-43",
       "paragraphIndex": 7,
       "startSec": 143.64,
       "endSec": 145.44,
-      "text": "Yeah, I guess it's the same in the UK."
+      "text": "Yeah, I guess it's the same in the UK.",
+      "zh": "是的，我想在英国也是一样。"
     },
     {
       "id": "englishpod-podcast-0317-44",
       "paragraphIndex": 7,
       "startSec": 145.88,
       "endSec": 147.12,
-      "text": "I just never paid much attention."
+      "text": "I just never paid much attention.",
+      "zh": "我只是以前没太注意。"
     },
     {
       "id": "englishpod-podcast-0317-45",
       "paragraphIndex": 7,
       "startSec": 147.46,
       "endSec": 147.96,
-      "text": "See you later."
+      "text": "See you later.",
+      "zh": "回头见。"
     },
     {
       "id": "englishpod-podcast-0317-46",
       "paragraphIndex": 8,
       "startSec": 151.59,
       "endSec": 152.59,
-      "text": "Alright we're back."
+      "text": "Alright we're back.",
+      "zh": "好，我们回来了。"
     },
     {
       "id": "englishpod-podcast-0317-47",
       "paragraphIndex": 8,
       "startSec": 152.77,
       "endSec": 158.22,
-      "text": "So obviously a lot of vocab there, a lot of acronyms as well, like FICA and all that stuff."
+      "text": "So obviously a lot of vocab there, a lot of acronyms as well, like FICA and all that stuff.",
+      "zh": "显然里面的词汇不少，还有一堆缩写，像 FICA 之类的。"
     },
     {
       "id": "englishpod-podcast-0317-48",
       "paragraphIndex": 8,
       "startSec": 158.22,
       "endSec": 167.44,
-      "text": "We'll take a look at that in a little bit first. Let's start off with some language on language takeaway, Language takeaway."
+      "text": "We'll take a look at that in a little bit first. Let's start off with some language on language takeaway, Language takeaway.",
+      "zh": "那些稍后再看，我们先从 Language Takeaway 里的语言点讲起。Language Takeaway，重点词汇。"
     },
     {
       "id": "englishpod-podcast-0317-49",
       "paragraphIndex": 9,
       "startSec": 168.83,
       "endSec": 173.13,
-      "text": "So when you get paid, there's a very important number you want to look at, or a couple of numbers."
+      "text": "So when you get paid, there's a very important number you want to look at, or a couple of numbers.",
+      "zh": "拿到工资的时候，有几个数字你一定得看，可能是一个，也可能是好几个。"
     },
     {
       "id": "englishpod-podcast-0317-50",
       "paragraphIndex": 9,
       "startSec": 173.13,
       "endSec": 174.68,
-      "text": "These are called deductions now."
+      "text": "These are called deductions now.",
+      "zh": "这些就叫 deductions，扣款。"
     },
     {
       "id": "englishpod-podcast-0317-51",
       "paragraphIndex": 9,
       "startSec": 174.68,
       "endSec": 176.57,
-      "text": "Why do deductions make people sad, Marco?"
+      "text": "Why do deductions make people sad, Marco?",
+      "zh": "马可，为什么 deductions 会让人心情不好呢？"
     },
     {
       "id": "englishpod-podcast-0317-52",
       "paragraphIndex": 9,
       "startSec": 176.85,
       "endSec": 180.15,
-      "text": "Because a deduction is to take away or reduce."
+      "text": "Because a deduction is to take away or reduce.",
+      "zh": "因为 deduction 就是拿走、减掉的意思。"
     },
     {
       "id": "englishpod-podcast-0317-53",
       "paragraphIndex": 9,
       "startSec": 180.15,
       "endSec": 189.7,
-      "text": "So obviously, if your salary is, let's say, a thousand dollars and you have $500 deductions, then you only get five instead of a thousand."
+      "text": "So obviously, if your salary is, let's say, a thousand dollars and you have $500 deductions, then you only get five instead of a thousand.",
+      "zh": "很明显，假如你工资是一千美元，扣款有五百美元，那到手就只剩五百，而不是一千了。"
     },
     {
       "id": "englishpod-podcast-0317-54",
       "paragraphIndex": 9,
       "startSec": 189.7,
       "endSec": 195.14,
-      "text": "All right, so deductions mean what money is being taken away from you, all right."
+      "text": "All right, so deductions mean what money is being taken away from you, all right.",
+      "zh": "好，所以 deductions 指的是从你这儿被扣掉的钱。"
     },
     {
       "id": "englishpod-podcast-0317-55",
       "paragraphIndex": 10,
       "startSec": 195.14,
       "endSec": 199.29,
-      "text": "That's the money that's deducted for certain taxes or certain programs."
+      "text": "That's the money that's deducted for certain taxes or certain programs.",
+      "zh": "也就是因为某些税、某些项目被扣掉的那部分钱。"
     },
     {
       "id": "englishpod-podcast-0317-56",
       "paragraphIndex": 10,
       "startSec": 199.83,
       "endSec": 204.33,
-      "text": "It's important to remember that deduct to deduct is the opposite of to add."
+      "text": "It's important to remember that deduct to deduct is the opposite of to add.",
+      "zh": "要记住，动词 deduct，扣除，正好是 add，加上，的反义词。"
     },
     {
       "id": "englishpod-podcast-0317-57",
       "paragraphIndex": 10,
       "startSec": 204.41,
       "endSec": 205.15,
-      "text": "It means to take away."
+      "text": "It means to take away.",
+      "zh": "它的意思是拿走。"
     },
     {
       "id": "englishpod-podcast-0317-58",
       "paragraphIndex": 10,
       "startSec": 205.37,
       "endSec": 206.43,
-      "text": "To take away, that's right."
+      "text": "To take away, that's right.",
+      "zh": "拿走，没错。"
     },
     {
       "id": "englishpod-podcast-0317-59",
       "paragraphIndex": 10,
       "startSec": 206.71,
       "endSec": 211.82,
-      "text": "So Emily had some questions about her salary, and so she brought her pay stub to Susan to ask her."
+      "text": "So Emily had some questions about her salary, and so she brought her pay stub to Susan to ask her.",
+      "zh": "艾米丽对工资有疑问，就拿着工资单去找苏珊请教。"
     },
     {
       "id": "englishpod-podcast-0317-60",
       "paragraphIndex": 10,
       "startSec": 211.82,
       "endSec": 213.41,
-      "text": "Why are all these deductions??"
+      "text": "Why are all these deductions??",
+      "zh": "Why are all these deductions?，怎么扣了这么多？"
     },
     {
       "id": "englishpod-podcast-0317-61",
       "paragraphIndex": 11,
       "startSec": 213.61,
       "endSec": 215.33,
-      "text": "Well, why am I not getting all my salary?"
+      "text": "Well, why am I not getting all my salary?",
+      "zh": "Why am I not getting all my salary?，为什么我拿不到全部工资？"
     },
     {
       "id": "englishpod-podcast-0317-62",
       "paragraphIndex": 11,
       "startSec": 215.75,
       "endSec": 216.09,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-63",
       "paragraphIndex": 11,
       "startSec": 216.17,
       "endSec": 218.75,
-      "text": "So pay stubs are very important pieces of paper."
+      "text": "So pay stubs are very important pieces of paper.",
+      "zh": "所以 pay stub，工资单，是非常重要的几张纸。"
     },
     {
       "id": "englishpod-podcast-0317-64",
       "paragraphIndex": 11,
       "startSec": 218.93,
       "endSec": 221.65,
-      "text": "Basically, when you go to a store and you buy something, you get a receipt."
+      "text": "Basically, when you go to a store and you buy something, you get a receipt.",
+      "zh": "简单说，你去商店买东西，会拿到一张小票。"
     },
     {
       "id": "englishpod-podcast-0317-65",
       "paragraphIndex": 11,
       "startSec": 221.85,
       "endSec": 225.75,
-      "text": "Well, when you go to work and you get paid, you get a receipt for your payment."
+      "text": "Well, when you go to work and you get paid, you get a receipt for your payment.",
+      "zh": "同样，你去上班领工资，也会拿到一张关于这笔钱的小票。"
     },
     {
       "id": "englishpod-podcast-0317-66",
       "paragraphIndex": 11,
       "startSec": 226.07,
       "endSec": 230.25,
-      "text": "That means that it shows you how how much money you earn and all of these deductions."
+      "text": "That means that it shows you how how much money you earn and all of these deductions.",
+      "zh": "上面会写清楚你挣了多少钱，还有各项扣款。"
     },
     {
       "id": "englishpod-podcast-0317-67",
       "paragraphIndex": 12,
       "startSec": 231.03,
       "endSec": 234.53,
-      "text": "So if you're paid every month, you get a pay stub every month."
+      "text": "So if you're paid every month, you get a pay stub every month.",
+      "zh": "所以你要是每月领一次工资，就每月有一张工资单。"
     },
     {
       "id": "englishpod-podcast-0317-68",
       "paragraphIndex": 12,
       "startSec": 234.95,
       "endSec": 237.43,
-      "text": "If you're paid every two weeks, you get a pay stub every two weeks."
+      "text": "If you're paid every two weeks, you get a pay stub every two weeks.",
+      "zh": "要是每两周发一次，就每两周有一张。"
     },
     {
       "id": "englishpod-podcast-0317-69",
       "paragraphIndex": 12,
       "startSec": 237.51,
       "endSec": 237.91,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0317-70",
       "paragraphIndex": 12,
       "startSec": 238.27,
       "endSec": 242.48,
-      "text": "So it's basically a little receipt that tells you you have been paid and how much you were paid."
+      "text": "So it's basically a little receipt that tells you you have been paid and how much you were paid.",
+      "zh": "说白了它就是一张小凭证，证明你领到工资了，还写明领了多少。"
     },
     {
       "id": "englishpod-podcast-0317-71",
       "paragraphIndex": 12,
       "startSec": 242.48,
       "endSec": 242.97,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-72",
       "paragraphIndex": 12,
       "startSec": 243.43,
       "endSec": 243.77,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0317-73",
       "paragraphIndex": 13,
       "startSec": 243.99,
       "endSec": 249.99,
-      "text": "So Susan started explaining about her gross salary and her net salary."
+      "text": "So Susan started explaining about her gross salary and her net salary.",
+      "zh": "接着苏珊开始给她讲 gross salary 和 net salary，也就是税前工资和实发工资。"
     },
     {
       "id": "englishpod-podcast-0317-74",
       "paragraphIndex": 13,
       "startSec": 250.63,
       "endSec": 250.95,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0317-75",
       "paragraphIndex": 13,
       "startSec": 250.95,
       "endSec": 253.79,
-      "text": "And these are the two most important numbers on your pay stub."
+      "text": "And these are the two most important numbers on your pay stub.",
+      "zh": "这是工资单上最重要的两个数字。"
     },
     {
       "id": "englishpod-podcast-0317-76",
       "paragraphIndex": 13,
       "startSec": 253.97,
       "endSec": 256.13,
-      "text": "On your pay stub, it will say gross pay."
+      "text": "On your pay stub, it will say gross pay.",
+      "zh": "工资单上会写着 gross pay，总工资。"
     },
     {
       "id": "englishpod-podcast-0317-77",
       "paragraphIndex": 13,
       "startSec": 256.86,
       "endSec": 260.12,
-      "text": "Not gross, like icky gross, but like total, total."
+      "text": "Not gross, like icky gross, but like total, total.",
+      "zh": "这里的 gross 不是「恶心」那个 gross，而是「总共、合计」的意思。"
     },
     {
       "id": "englishpod-podcast-0317-78",
       "paragraphIndex": 13,
       "startSec": 260.12,
       "endSec": 265.79,
-      "text": "So, in total, you earn $1,000 a month, But that's not how much money you have in your bank."
+      "text": "So, in total, you earn $1,000 a month, But that's not how much money you have in your bank.",
+      "zh": "比如你一个月总共挣一千美元，可这并不等于你银行卡里就有这么多。"
     },
     {
       "id": "englishpod-podcast-0317-79",
       "paragraphIndex": 14,
       "startSec": 265.79,
       "endSec": 273.79,
-      "text": "Because the money that you earn is actually a little bit different because of these deductions we mentioned so."
+      "text": "Because the money that you earn is actually a little bit different because of these deductions we mentioned so.",
+      "zh": "因为刚才说的那些扣款，实际到手的钱跟挣的钱是不一样的。"
     },
     {
       "id": "englishpod-podcast-0317-80",
       "paragraphIndex": 14,
       "startSec": 273.79,
       "endSec": 278.89,
-      "text": "The net pay is the actual amount of money you get to keep, right right?"
+      "text": "The net pay is the actual amount of money you get to keep, right right?",
+      "zh": "net pay 净工资，是你真正能留下、能拿到手的钱，对吧？"
     },
     {
       "id": "englishpod-podcast-0317-81",
       "paragraphIndex": 14,
       "startSec": 278.89,
       "endSec": 282.14,
-      "text": "So the company will pay a thousand dollars."
+      "text": "So the company will pay a thousand dollars.",
+      "zh": "公司会按一千美元发。"
     },
     {
       "id": "englishpod-podcast-0317-82",
       "paragraphIndex": 14,
       "startSec": 282.14,
       "endSec": 290.3,
-      "text": "But with taxes and all these deductions, the the actual money that you get is less, and that's called the net pay."
+      "text": "But with taxes and all these deductions, the the actual money that you get is less, and that's called the net pay.",
+      "zh": "可扣掉税和各项扣款后，实际到手的就少了一截，这部分就叫 net pay，净工资。"
     },
     {
       "id": "englishpod-podcast-0317-83",
       "paragraphIndex": 14,
       "startSec": 290.88,
       "endSec": 294.4,
-      "text": "So it's important when you're looking at these numbers, look at your gross pay, is that correct?"
+      "text": "So it's important when you're looking at these numbers, look at your gross pay, is that correct?",
+      "zh": "所以看这些数字的时候，要先看 gross pay，对吗？"
     },
     {
       "id": "englishpod-podcast-0317-84",
       "paragraphIndex": 14,
       "startSec": 294.7,
       "endSec": 296.42,
-      "text": "And then afterwards look at your net pay."
+      "text": "And then afterwards look at your net pay.",
+      "zh": "然后再看 net pay。"
     },
     {
       "id": "englishpod-podcast-0317-85",
       "paragraphIndex": 15,
       "startSec": 296.52,
       "endSec": 298.78,
-      "text": "Is that what money you actually received?"
+      "text": "Is that what money you actually received?",
+      "zh": "net pay 就是你实际收到的钱，是吗？"
     },
     {
       "id": "englishpod-podcast-0317-86",
       "paragraphIndex": 15,
       "startSec": 298.9,
       "endSec": 299.46,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-87",
       "paragraphIndex": 15,
       "startSec": 299.94,
       "endSec": 306.54,
-      "text": "All right, so now getting into a little bit of taxes and the type of taxes that we have out there."
+      "text": "All right, so now getting into a little bit of taxes and the type of taxes that we have out there.",
+      "zh": "好，接下来稍微讲讲税，看看都有哪几种税。"
     },
     {
       "id": "englishpod-podcast-0317-88",
       "paragraphIndex": 15,
       "startSec": 306.74,
       "endSec": 310.78,
-      "text": "Not considering the taxes for the salary, this is a different one."
+      "text": "Not considering the taxes for the salary, this is a different one.",
+      "zh": "先不说工资相关的税，我们看另外一种。"
     },
     {
       "id": "englishpod-podcast-0317-89",
       "paragraphIndex": 15,
       "startSec": 310.82,
       "endSec": 312.28,
-      "text": "We have a property tax."
+      "text": "We have a property tax.",
+      "zh": "有 property tax，房产税。"
     },
     {
       "id": "englishpod-podcast-0317-90",
       "paragraphIndex": 15,
       "startSec": 312.54,
       "endSec": 312.94,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-91",
       "paragraphIndex": 16,
       "startSec": 313.02,
       "endSec": 318.16,
-      "text": "So some places in America tax you the amount of money you earn at your job."
+      "text": "So some places in America tax you the amount of money you earn at your job.",
+      "zh": "美国有些地方按你工作挣的钱来征税。"
     },
     {
       "id": "englishpod-podcast-0317-92",
       "paragraphIndex": 16,
       "startSec": 318.64,
       "endSec": 321.52,
-      "text": "But a lot of others like to collect taxes from different areas."
+      "text": "But a lot of others like to collect taxes from different areas.",
+      "zh": "但还有很多地方喜欢从别的方面收税。"
     },
     {
       "id": "englishpod-podcast-0317-93",
       "paragraphIndex": 16,
       "startSec": 321.62,
       "endSec": 323.1,
-      "text": "So property tax is one of those."
+      "text": "So property tax is one of those.",
+      "zh": "property tax 房产税就是其中一种。"
     },
     {
       "id": "englishpod-podcast-0317-94",
       "paragraphIndex": 16,
       "startSec": 323.38,
       "endSec": 331.16,
-      "text": "If you own land, if you own a house or a condo, you will pay a property tax every year."
+      "text": "If you own land, if you own a house or a condo, you will pay a property tax every year.",
+      "zh": "你要是有地、有房子或者公寓，每年都得交房产税。"
     },
     {
       "id": "englishpod-podcast-0317-95",
       "paragraphIndex": 16,
       "startSec": 331.28,
       "endSec": 333.82,
-      "text": "Every year you have to pay for owning this property."
+      "text": "Every year you have to pay for owning this property.",
+      "zh": "只要持有这份房产，年年都得交。"
     },
     {
       "id": "englishpod-podcast-0317-96",
       "paragraphIndex": 16,
       "startSec": 333.96,
       "endSec": 334.44,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-97",
       "paragraphIndex": 17,
       "startSec": 334.52,
       "endSec": 338.8,
-      "text": "Because basically you're paying the state for the land that you have or the space that you have."
+      "text": "Because basically you're paying the state for the land that you have or the space that you have.",
+      "zh": "说白了，你是为你占的那块地、那片空间向州里交钱。"
     },
     {
       "id": "englishpod-podcast-0317-98",
       "paragraphIndex": 17,
       "startSec": 338.92,
       "endSec": 343.66,
-      "text": "And the bigger your house is, the bigger the land is, the more money you pay."
+      "text": "And the bigger your house is, the bigger the land is, the more money you pay.",
+      "zh": "房子越大、地越大，交的钱就越多。"
     },
     {
       "id": "englishpod-podcast-0317-99",
       "paragraphIndex": 17,
       "startSec": 344.51,
       "endSec": 347.93,
-      "text": "And you have to pay the same value every year or does it change over time?"
+      "text": "And you have to pay the same value every year or does it change over time?",
+      "zh": "是每年都交一样的数，还是会随时间变？"
     },
     {
       "id": "englishpod-podcast-0317-100",
       "paragraphIndex": 17,
       "startSec": 348.19,
       "endSec": 349.35,
-      "text": "It can change over time."
+      "text": "It can change over time.",
+      "zh": "会变的。"
     },
     {
       "id": "englishpod-podcast-0317-101",
       "paragraphIndex": 17,
       "startSec": 349.55,
       "endSec": 356.69,
-      "text": "You hear this sometimes property taxes are property value increases and so then property tax will probably increase as well."
+      "text": "You hear this sometimes property taxes are property value increases and so then property tax will probably increase as well.",
+      "zh": "你有时候会听说房产升值了，房产税多半也跟着涨。"
     },
     {
       "id": "englishpod-podcast-0317-102",
       "paragraphIndex": 17,
       "startSec": 356.81,
       "endSec": 358.93,
-      "text": "Okay, and what about sales tax?"
+      "text": "Okay, and what about sales tax?",
+      "zh": "好，那 sales tax 销售税呢？"
     },
     {
       "id": "englishpod-podcast-0317-103",
       "paragraphIndex": 18,
       "startSec": 359.09,
       "endSec": 362.19,
-      "text": "I think this is a very straightforward, but how does it work?"
+      "text": "I think this is a very straightforward, but how does it work?",
+      "zh": "我觉得这个挺直白，不过它具体怎么收？"
     },
     {
       "id": "englishpod-podcast-0317-104",
       "paragraphIndex": 18,
       "startSec": 362.41,
       "endSec": 366.19,
-      "text": "Well, it's straightforward Marco, but I don't think they have this in many other places in the world."
+      "text": "Well, it's straightforward Marco, but I don't think they have this in many other places in the world.",
+      "zh": "马可，道理是简单，可世界上很多地方根本没有这种税。"
     },
     {
       "id": "englishpod-podcast-0317-105",
       "paragraphIndex": 18,
       "startSec": 366.49,
       "endSec": 368.53,
-      "text": "China, for example, we don't really have a sales tax."
+      "text": "China, for example, we don't really have a sales tax.",
+      "zh": "比如中国，就没有真正意义上的销售税。"
     },
     {
       "id": "englishpod-podcast-0317-106",
       "paragraphIndex": 18,
       "startSec": 368.73,
       "endSec": 370.79,
-      "text": "So people don't have to worry about it."
+      "text": "So people don't have to worry about it.",
+      "zh": "所以大家不用操这个心。"
     },
     {
       "id": "englishpod-podcast-0317-107",
       "paragraphIndex": 18,
       "startSec": 370.79,
       "endSec": 374.71,
-      "text": "But a sales tax is a small tax that you pay every time you buy something."
+      "text": "But a sales tax is a small tax that you pay every time you buy something.",
+      "zh": "sales tax 是每买一样东西都要交的一小笔税。"
     },
     {
       "id": "englishpod-podcast-0317-108",
       "paragraphIndex": 18,
       "startSec": 375.21,
       "endSec": 375.47,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0317-109",
       "paragraphIndex": 19,
       "startSec": 375.73,
       "endSec": 382.69,
-      "text": "Alright, if I buy a TV and the TV is $100, it's possible that the sales tax is 3%, I pay $103."
+      "text": "Alright, if I buy a TV and the TV is $100, it's possible that the sales tax is 3%, I pay $103.",
+      "zh": "好，比如我买台一百美元的电视，销售税要是 3%，我就得付一百零三美元。"
     },
     {
       "id": "englishpod-podcast-0317-110",
       "paragraphIndex": 19,
       "startSec": 383.69,
       "endSec": 390.95,
-      "text": "So that's another way that you are taxed, not on how much money you make but on the purchases that you make."
+      "text": "So that's another way that you are taxed, not on how much money you make but on the purchases that you make.",
+      "zh": "这又是一种征税方式，不看你挣多少，而看你买多少。"
     },
     {
       "id": "englishpod-podcast-0317-111",
       "paragraphIndex": 19,
       "startSec": 391.03,
       "endSec": 391.59,
-      "text": "That makes sense."
+      "text": "That makes sense.",
+      "zh": "这就说得通了。"
     },
     {
       "id": "englishpod-podcast-0317-112",
       "paragraphIndex": 19,
       "startSec": 391.67,
       "endSec": 401.49,
-      "text": "If I buy a lot of cool things, cars, TVs, you know, I'm paying more money to my state to provide services like schools and roads and things like that."
+      "text": "If I buy a lot of cool things, cars, TVs, you know, I'm paying more money to my state to provide services like schools and roads and things like that.",
+      "zh": "我买车、买电视这类好东西越多，交给州里的钱就越多，用来办学校、修路这些公共服务。"
     },
     {
       "id": "englishpod-podcast-0317-113",
       "paragraphIndex": 19,
       "startSec": 401.55,
       "endSec": 404.16,
-      "text": "Okay. of interesting things here."
+      "text": "Okay. of interesting things here.",
+      "zh": "好，这里头有意思的东西还真不少。"
     },
     {
       "id": "englishpod-podcast-0317-114",
       "paragraphIndex": 19,
       "startSec": 404.2,
       "endSec": 413.72,
-      "text": "I think we can move on now to specifically talking about the taxes related to people's salaries or how it works in the United States."
+      "text": "I think we can move on now to specifically talking about the taxes related to people's salaries or how it works in the United States.",
+      "zh": "我想我们可以往下走了，专门聊聊跟工资挂钩的税，以及美国这套是怎么运作的。"
     },
     {
       "id": "englishpod-podcast-0317-115",
       "paragraphIndex": 20,
       "startSec": 414.24,
       "endSec": 417.44,
-      "text": "This is a remember that we are talking specifically about the United States here."
+      "text": "This is a remember that we are talking specifically about the United States here.",
+      "zh": "这里要提醒一句：我们说的都是美国的情况。"
     },
     {
       "id": "englishpod-podcast-0317-116",
       "paragraphIndex": 20,
       "startSec": 417.52,
       "endSec": 420.12,
-      "text": "So let's take a look at that now on Fluency Builder."
+      "text": "So let's take a look at that now on Fluency Builder.",
+      "zh": "好，我们到 Fluency Builder 里来看。"
     },
     {
       "id": "englishpod-podcast-0317-117",
       "paragraphIndex": 20,
       "startSec": 424.45,
       "endSec": 428.13,
-      "text": "Alright, so one of the scary acronyms here, Marco, was FICA."
+      "text": "Alright, so one of the scary acronyms here, Marco, was FICA.",
+      "zh": "马可，这里有个挺吓人的缩写，FICA。"
     },
     {
       "id": "englishpod-podcast-0317-118",
       "paragraphIndex": 20,
       "startSec": 428.49,
       "endSec": 429.85,
-      "text": "The FICA, FICA."
+      "text": "The FICA, FICA.",
+      "zh": "这个 FICA、FICA。"
     },
     {
       "id": "englishpod-podcast-0317-119",
       "paragraphIndex": 20,
       "startSec": 430.19,
       "endSec": 431.74,
-      "text": "It looks very strange here."
+      "text": "It looks very strange here.",
+      "zh": "摆在这儿看着特别怪。"
     },
     {
       "id": "englishpod-podcast-0317-120",
       "paragraphIndex": 20,
       "startSec": 431.74,
       "endSec": 433.01,
-      "text": "What is this FICA?"
+      "text": "What is this FICA?",
+      "zh": "这个 FICA 到底是什么？"
     },
     {
       "id": "englishpod-podcast-0317-121",
       "paragraphIndex": 21,
       "startSec": 433.31,
       "endSec": 434.13,
-      "text": "Well, this is an acronym."
+      "text": "Well, this is an acronym.",
+      "zh": "嗯，这是个 acronym，首字母缩写。"
     },
     {
       "id": "englishpod-podcast-0317-122",
       "paragraphIndex": 21,
       "startSec": 434.39,
       "endSec": 437.59,
-      "text": "And remember, acronyms are words that stand for other words."
+      "text": "And remember, acronyms are words that stand for other words.",
+      "zh": "记住，缩写词就是用几个字母代表另外一串词。"
     },
     {
       "id": "englishpod-podcast-0317-123",
       "paragraphIndex": 21,
       "startSec": 437.75,
       "endSec": 444.19,
-      "text": "So F, federal, I, insurance, C, contribution, and A, act."
+      "text": "So F, federal, I, insurance, C, contribution, and A, act.",
+      "zh": "F 是 federal 联邦，I 是 insurance 保险，C 是 contribution 缴纳，A 是 act 法案。"
     },
     {
       "id": "englishpod-podcast-0317-124",
       "paragraphIndex": 21,
       "startSec": 444.39,
       "endSec": 446.77,
-      "text": "So federal insurance, contribution act."
+      "text": "So federal insurance, contribution act.",
+      "zh": "合起来就是 Federal Insurance Contribution Act，联邦保险贡献法。"
     },
     {
       "id": "englishpod-podcast-0317-125",
       "paragraphIndex": 21,
       "startSec": 447.27,
       "endSec": 449.69,
-      "text": "Basically, this is a federal tax."
+      "text": "Basically, this is a federal tax.",
+      "zh": "说到底，这是一项联邦税。"
     },
     {
       "id": "englishpod-podcast-0317-126",
       "paragraphIndex": 21,
       "startSec": 449.97,
       "endSec": 452.19,
-      "text": "That means that it's everyone in the country."
+      "text": "That means that it's everyone in the country.",
+      "zh": "也就是说全国所有人都涉及。"
     },
     {
       "id": "englishpod-podcast-0317-127",
       "paragraphIndex": 22,
       "startSec": 452.37,
       "endSec": 454.57,
-      "text": "Everyone has to pay it, no matter what. you live."
+      "text": "Everyone has to pay it, no matter what. you live.",
+      "zh": "不管你住在哪儿，人人都得交。"
     },
     {
       "id": "englishpod-podcast-0317-128",
       "paragraphIndex": 22,
       "startSec": 454.73,
       "endSec": 457.61,
-      "text": "Yeah, Illinois, New York, California, everyone has to pay."
+      "text": "Yeah, Illinois, New York, California, everyone has to pay.",
+      "zh": "对，伊利诺伊、纽约、加州，谁都跑不掉。"
     },
     {
       "id": "englishpod-podcast-0317-129",
       "paragraphIndex": 22,
       "startSec": 457.75,
       "endSec": 459.87,
-      "text": "And how much is this tax, do you know?"
+      "text": "And how much is this tax, do you know?",
+      "zh": "那这税到底交多少，你知道吗？"
     },
     {
       "id": "englishpod-podcast-0317-130",
       "paragraphIndex": 22,
       "startSec": 460.05,
       "endSec": 460.83,
-      "text": "I do not know."
+      "text": "I do not know.",
+      "zh": "这个我还真不知道。"
     },
     {
       "id": "englishpod-podcast-0317-131",
       "paragraphIndex": 22,
       "startSec": 461.09,
       "endSec": 463.09,
-      "text": "It's called a graduated income tax."
+      "text": "It's called a graduated income tax.",
+      "zh": "它叫 graduated income tax，累进所得税。"
     },
     {
       "id": "englishpod-podcast-0317-132",
       "paragraphIndex": 22,
       "startSec": 463.19,
       "endSec": 465.95,
-      "text": "That means that people who earn very little pay very little."
+      "text": "That means that people who earn very little pay very little.",
+      "zh": "意思是挣得少的人交得也少。"
     },
     {
       "id": "englishpod-podcast-0317-133",
       "paragraphIndex": 23,
       "startSec": 466.05,
       "endSec": 467.31,
-      "text": "People who earn a lot pay more."
+      "text": "People who earn a lot pay more.",
+      "zh": "挣得多的人交得多。"
     },
     {
       "id": "englishpod-podcast-0317-134",
       "paragraphIndex": 23,
       "startSec": 467.51,
       "endSec": 473.29,
-      "text": "Okay, so this is something that everyone has to pay and that's why it's called federal tax, right?"
+      "text": "Okay, so this is something that everyone has to pay and that's why it's called federal tax, right?",
+      "zh": "好，这是人人都得交的，所以才叫联邦税，对吧？"
     },
     {
       "id": "englishpod-podcast-0317-135",
       "paragraphIndex": 23,
       "startSec": 473.47,
       "endSec": 473.89,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-136",
       "paragraphIndex": 23,
       "startSec": 473.95,
       "endSec": 480.05,
-      "text": "So in America, federal means national and state means more local for your own state."
+      "text": "So in America, federal means national and state means more local for your own state.",
+      "zh": "所以在美国，federal 是全国层面的，state 则是本州更地方性的。"
     },
     {
       "id": "englishpod-podcast-0317-137",
       "paragraphIndex": 23,
       "startSec": 480.23,
       "endSec": 485.69,
-      "text": "Okay, now she is obviously paying the federal tax that everyone has to pay."
+      "text": "Okay, now she is obviously paying the federal tax that everyone has to pay.",
+      "zh": "好，她显然在交那个人人都得交的联邦税。"
     },
     {
       "id": "englishpod-podcast-0317-138",
       "paragraphIndex": 23,
       "startSec": 486.17,
       "endSec": 487.25,
-      "text": "And what about Medicare?"
+      "text": "And what about Medicare?",
+      "zh": "那 Medicare 呢？"
     },
     {
       "id": "englishpod-podcast-0317-139",
       "paragraphIndex": 24,
       "startSec": 487.91,
       "endSec": 489.99,
-      "text": "All right, so this is not a tax per se."
+      "text": "All right, so this is not a tax per se.",
+      "zh": "好，严格说它不算税。"
     },
     {
       "id": "englishpod-podcast-0317-140",
       "paragraphIndex": 24,
       "startSec": 490.07,
       "endSec": 495.35,
-      "text": "This is actually a deduction that goes into kind of a fund."
+      "text": "This is actually a deduction that goes into kind of a fund.",
+      "zh": "其实是一笔扣款，缴进某个基金里。"
     },
     {
       "id": "englishpod-podcast-0317-141",
       "paragraphIndex": 24,
       "startSec": 495.73,
       "endSec": 496.97,
-      "text": "You know, it's a government program."
+      "text": "You know, it's a government program.",
+      "zh": "你知道的，这是个政府项目。"
     },
     {
       "id": "englishpod-podcast-0317-142",
       "paragraphIndex": 24,
       "startSec": 497.15,
       "endSec": 511.11,
-      "text": "And when you're older, when you're retired, you will receive benefits from the federal government, from the United States government to get health care. So Medicare is a kind of health care that is paid for by the U.S. government."
+      "text": "And when you're older, when you're retired, you will receive benefits from the federal government, from the United States government to get health care. So Medicare is a kind of health care that is paid for by the U.S. government.",
+      "zh": "等你上了年纪、退休以后，就能从联邦政府、也就是美国政府那儿领到福利，用来看病。所以 Medicare 是由美国政府买单的一种医疗保障。"
     },
     {
       "id": "englishpod-podcast-0317-143",
       "paragraphIndex": 24,
       "startSec": 511.33,
       "endSec": 511.87,
-      "text": "I see."
+      "text": "I see.",
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-podcast-0317-144",
       "paragraphIndex": 24,
       "startSec": 512.48,
       "endSec": 515.64,
-      "text": "When you're older, you don't really have to pay for your hospital bills."
+      "text": "When you're older, you don't really have to pay for your hospital bills.",
+      "zh": "老了以后，住院的费用基本不用自己掏。"
     },
     {
       "id": "englishpod-podcast-0317-145",
       "paragraphIndex": 25,
       "startSec": 515.64,
       "endSec": 520.1,
-      "text": "Then because you worked and contributed to this Medicare fund, then you can go and get treatment."
+      "text": "Then because you worked and contributed to this Medicare fund, then you can go and get treatment.",
+      "zh": "因为你工作过、往这个 Medicare 基金里缴过钱，就能去看病、接受治疗。"
     },
     {
       "id": "englishpod-podcast-0317-146",
       "paragraphIndex": 25,
       "startSec": 520.36,
       "endSec": 520.82,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-147",
       "paragraphIndex": 25,
       "startSec": 520.84,
       "endSec": 522.82,
-      "text": "Or you pay for part of it and they pay for part of it."
+      "text": "Or you pay for part of it and they pay for part of it.",
+      "zh": "或者你自己付一部分，政府付一部分。"
     },
     {
       "id": "englishpod-podcast-0317-148",
       "paragraphIndex": 25,
       "startSec": 522.82,
       "endSec": 525.0,
-      "text": "So it depends on the system."
+      "text": "So it depends on the system.",
+      "zh": "要看具体制度怎么定。"
     },
     {
       "id": "englishpod-podcast-0317-149",
       "paragraphIndex": 25,
       "startSec": 525.3,
       "endSec": 528.24,
-      "text": "But yes, it's a way to get healthcare through the government."
+      "text": "But yes, it's a way to get healthcare through the government.",
+      "zh": "但总之，这是通过政府获得医疗服务的一个途径。"
     },
     {
       "id": "englishpod-podcast-0317-150",
       "paragraphIndex": 25,
       "startSec": 528.48,
       "endSec": 528.82,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0317-151",
       "paragraphIndex": 26,
       "startSec": 529.22,
       "endSec": 533.56,
-      "text": "And now our next word is interesting because we've heard about social security before."
+      "text": "And now our next word is interesting because we've heard about social security before.",
+      "zh": "下面这个词有意思，因为我们之前提过 social security，社会保障。"
     },
     {
       "id": "englishpod-podcast-0317-152",
       "paragraphIndex": 26,
       "startSec": 533.68,
       "endSec": 537.12,
-      "text": "You have the Social Security card, which is basically your ID."
+      "text": "You have the Social Security card, which is basically your ID.",
+      "zh": "你有 Social Security card 社保卡，基本就相当于身份证。"
     },
     {
       "id": "englishpod-podcast-0317-153",
       "paragraphIndex": 26,
       "startSec": 537.4,
       "endSec": 539.58,
-      "text": "It states also that you are an American."
+      "text": "It states also that you are an American.",
+      "zh": "上面还能证明你是美国人。"
     },
     {
       "id": "englishpod-podcast-0317-154",
       "paragraphIndex": 26,
       "startSec": 539.84,
       "endSec": 543.6,
-      "text": "But what is the Social Security fund now that you are contributing to?"
+      "text": "But what is the Social Security fund now that you are contributing to?",
+      "zh": "可你现在往里缴钱的这个 Social Security fund 社保基金，又是什么？"
     },
     {
       "id": "englishpod-podcast-0317-155",
       "paragraphIndex": 26,
       "startSec": 543.98,
       "endSec": 550.05,
-      "text": "Well, basically, this is another government program that is designed to make sure that people are comfortable when they stop working."
+      "text": "Well, basically, this is another government program that is designed to make sure that people are comfortable when they stop working.",
+      "zh": "简单说，这也是个政府项目，为的是让大家不工作以后日子还能过得下去。"
     },
     {
       "id": "englishpod-podcast-0317-156",
       "paragraphIndex": 26,
       "startSec": 550.05,
       "endSec": 553.92,
-      "text": "Because when you stop working, you don't have any income anymore, you need money to live."
+      "text": "Because when you stop working, you don't have any income anymore, you need money to live.",
+      "zh": "因为一旦不工作了，就没了收入，可生活还得花钱。"
     },
     {
       "id": "englishpod-podcast-0317-157",
       "paragraphIndex": 27,
       "startSec": 554.12,
       "endSec": 554.3,
-      "text": "Right."
+      "text": "Right.",
+      "zh": "对。"
     },
     {
       "id": "englishpod-podcast-0317-158",
       "paragraphIndex": 27,
       "startSec": 554.36,
       "endSec": 560.38,
-      "text": "And so your whole life, you, you're paying into this fund and the government will then give you the money back."
+      "text": "And so your whole life, you, you're paying into this fund and the government will then give you the money back.",
+      "zh": "所以你一辈子都在往这个基金里缴，之后政府再把钱还给你。"
     },
     {
       "id": "englishpod-podcast-0317-159",
       "paragraphIndex": 27,
       "startSec": 560.38,
       "endSec": 564.14,
-      "text": "Some money, to to basically live off of when you're retired."
+      "text": "Some money, to to basically live off of when you're retired.",
+      "zh": "返一些钱，让你退休后有个依靠、能过日子。"
     },
     {
       "id": "englishpod-podcast-0317-160",
       "paragraphIndex": 27,
       "startSec": 564.52,
       "endSec": 565.06,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0317-161",
       "paragraphIndex": 27,
       "startSec": 565.62,
       "endSec": 571.52,
-      "text": "And so how long do you actually have to work in order to be eligible for Social Security?"
+      "text": "And so how long do you actually have to work in order to be eligible for Social Security?",
+      "zh": "那到底得工作多久，才有资格领 Social Security 呢？"
     },
     {
       "id": "englishpod-podcast-0317-162",
       "paragraphIndex": 27,
       "startSec": 571.9,
       "endSec": 576.36,
-      "text": "I believe you have to be 65 to be eligible for Social Security, but I'm not sure."
+      "text": "I believe you have to be 65 to be eligible for Social Security, but I'm not sure.",
+      "zh": "我记得好像得到 65 岁才够格，不过我也不敢肯定。"
     },
     {
       "id": "englishpod-podcast-0317-163",
       "paragraphIndex": 28,
       "startSec": 576.44,
       "endSec": 577.54,
-      "text": "Is it a 60 or 65?"
+      "text": "Is it a 60 or 65?",
+      "zh": "是 60 岁还是 65 岁来着？"
     },
     {
       "id": "englishpod-podcast-0317-164",
       "paragraphIndex": 28,
       "startSec": 577.86,
       "endSec": 578.26,
-      "text": "Okay."
+      "text": "Okay.",
+      "zh": "好。"
     },
     {
       "id": "englishpod-podcast-0317-165",
       "paragraphIndex": 28,
       "startSec": 578.32,
       "endSec": 578.94,
-      "text": "I'm not there yet."
+      "text": "I'm not there yet.",
+      "zh": "我还没到那个岁数呢。"
     },
     {
       "id": "englishpod-podcast-0317-166",
       "paragraphIndex": 28,
       "startSec": 578.94,
       "endSec": 579.36,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0317-167",
       "paragraphIndex": 28,
       "startSec": 579.92,
       "endSec": 588.34,
-      "text": "And actually, another one that's very similar is you have this 401k, which is actually a very interesting name for this tax or fund."
+      "text": "And actually, another one that's very similar is you have this 401k, which is actually a very interesting name for this tax or fund.",
+      "zh": "其实还有个很相似的，401k，这个名字用作一项税或者基金，挺有意思的。"
     },
     {
       "id": "englishpod-podcast-0317-168",
       "paragraphIndex": 28,
       "startSec": 588.76,
       "endSec": 590.76,
-      "text": "Yeah, 401k is more of an investment."
+      "text": "Yeah, 401k is more of an investment.",
+      "zh": "对，401k 更像是一种投资。"
     },
     {
       "id": "englishpod-podcast-0317-169",
       "paragraphIndex": 29,
       "startSec": 591.04,
       "endSec": 598.06,
-      "text": "So a 401k 401k is something that you put money into every month or year to access later on when you're retired."
+      "text": "So a 401k 401k is something that you put money into every month or year to access later on when you're retired.",
+      "zh": "401k 就是你每月或每年往里存一笔钱，等退休以后再取出来用。"
     },
     {
       "id": "englishpod-podcast-0317-170",
       "paragraphIndex": 29,
       "startSec": 598.44,
       "endSec": 600.66,
-      "text": "So again, it's a kind of security for you."
+      "text": "So again, it's a kind of security for you.",
+      "zh": "所以同样，它也是给你的一份保障。"
     },
     {
       "id": "englishpod-podcast-0317-171",
       "paragraphIndex": 29,
       "startSec": 600.88,
       "endSec": 607.62,
-      "text": "If you work every day, every year for 30 years, 40 years, you want to have some money when you're all done."
+      "text": "If you work every day, every year for 30 years, 40 years, you want to have some money when you're all done.",
+      "zh": "你日复一日干了三十年、四十年，总希望干到头的时候手里有点钱。"
     },
     {
       "id": "englishpod-podcast-0317-172",
       "paragraphIndex": 29,
       "startSec": 607.84,
       "endSec": 610.64,
-      "text": "And this is basically a retirement savings plan."
+      "text": "And this is basically a retirement savings plan.",
+      "zh": "说白了这就是个退休储蓄计划。"
     },
     {
       "id": "englishpod-podcast-0317-173",
       "paragraphIndex": 29,
       "startSec": 611.1,
       "endSec": 615.44,
-      "text": "So what is the difference between Social Security and the 401k?"
+      "text": "So what is the difference between Social Security and the 401k?",
+      "zh": "那 Social Security 和 401k 有什么区别？"
     },
     {
       "id": "englishpod-podcast-0317-174",
       "paragraphIndex": 29,
       "startSec": 615.5,
       "endSec": 616.28,
-      "text": "Or are they the same?"
+      "text": "Or are they the same?",
+      "zh": "还是说其实是一回事？"
     },
     {
       "id": "englishpod-podcast-0317-175",
       "paragraphIndex": 30,
       "startSec": 616.58,
       "endSec": 618.92,
-      "text": "I think the difference is where the money goes."
+      "text": "I think the difference is where the money goes.",
+      "zh": "我觉得区别在钱流去了哪儿。"
     },
     {
       "id": "englishpod-podcast-0317-176",
       "paragraphIndex": 30,
       "startSec": 619.12,
       "endSec": 620.06,
-      "text": "I'm not 100%."
+      "text": "I'm not 100%.",
+      "zh": "我也不是百分百确定。"
     },
     {
       "id": "englishpod-podcast-0317-177",
       "paragraphIndex": 30,
       "startSec": 620.61,
       "endSec": 624.62,
-      "text": "Of these are like, you have to give the government this money."
+      "text": "Of these are like, you have to give the government this money.",
+      "zh": "这些钱是不是非得交给政府？"
     },
     {
       "id": "englishpod-podcast-0317-178",
       "paragraphIndex": 30,
       "startSec": 624.62,
       "endSec": 626.5,
-      "text": "Or can I say, hey, I don't want to?"
+      "text": "Or can I say, hey, I don't want to?",
+      "zh": "还是我可以说，嘿，我不想交？"
     },
     {
       "id": "englishpod-podcast-0317-179",
       "paragraphIndex": 30,
       "startSec": 626.5,
       "endSec": 631.57,
-      "text": "Don't worry about me, I don't need social security, I'm set, I'm saving all on my own."
+      "text": "Don't worry about me, I don't need social security, I'm set, I'm saving all on my own.",
+      "zh": "别管我，我不需要社保，我自己都安排好了，自己存钱就行。"
     },
     {
       "id": "englishpod-podcast-0317-180",
       "paragraphIndex": 30,
       "startSec": 631.57,
       "endSec": 633.89,
-      "text": "And can I refuse to pay you these taxes?"
+      "text": "And can I refuse to pay you these taxes?",
+      "zh": "我能拒绝交这些税吗？"
     },
     {
       "id": "englishpod-podcast-0317-181",
       "paragraphIndex": 31,
       "startSec": 633.89,
       "endSec": 634.13,
-      "text": "401k?"
+      "text": "401k?",
+      "zh": "你说的是 401k？"
     },
     {
       "id": "englishpod-podcast-0317-182",
       "paragraphIndex": 31,
       "startSec": 634.13,
       "endSec": 637.2,
-      "text": "Yes, you can refuse, it's not a tax, it's just something that you can."
+      "text": "Yes, you can refuse, it's not a tax, it's just something that you can.",
+      "zh": "可以拒，它不是税，是你自己可选的。"
     },
     {
       "id": "englishpod-podcast-0317-183",
       "paragraphIndex": 31,
       "startSec": 637.2,
       "endSec": 637.62,
-      "text": "Usually."
+      "text": "Usually.",
+      "zh": "一般是这样。"
     },
     {
       "id": "englishpod-podcast-0317-184",
       "paragraphIndex": 31,
       "startSec": 637.62,
       "endSec": 643.93,
-      "text": "This is not a government, this is not a government program, this is something that the company that you work for will set up for you."
+      "text": "This is not a government, this is not a government program, this is something that the company that you work for will set up for you.",
+      "zh": "这不是政府的、不是政府项目，而是你所在的公司替你设立的。"
     },
     {
       "id": "englishpod-podcast-0317-185",
       "paragraphIndex": 31,
       "startSec": 643.93,
       "endSec": 647.93,
-      "text": "Okay, but Medicare and Social Security, these are things that you have to pay into."
+      "text": "Okay, but Medicare and Social Security, these are things that you have to pay into.",
+      "zh": "好，可 Medicare 和 Social Security 是必须缴的。"
     },
     {
       "id": "englishpod-podcast-0317-186",
       "paragraphIndex": 31,
       "startSec": 647.93,
       "endSec": 653.61,
-      "text": "Because even if you're rich and you have all this money, you know, there are a lot of people in America that don't have any of this."
+      "text": "Because even if you're rich and you have all this money, you know, there are a lot of people in America that don't have any of this.",
+      "zh": "因为就算你很有钱、什么都不缺，美国还有很多人连这些保障都没有。"
     },
     {
       "id": "englishpod-podcast-0317-187",
       "paragraphIndex": 32,
       "startSec": 653.67,
       "endSec": 657.85,
-      "text": "And so we consider it something that we do for each other as much as for ourselves."
+      "text": "And so we consider it something that we do for each other as much as for ourselves.",
+      "zh": "所以我们把它看成既是为自己、也是为大家彼此做的一件事。"
     },
     {
       "id": "englishpod-podcast-0317-188",
       "paragraphIndex": 32,
       "startSec": 658.39,
       "endSec": 663.71,
-      "text": "Because also, you know, Medicare and Medicaid, these are programs that you can also be eligible for."
+      "text": "Because also, you know, Medicare and Medicaid, these are programs that you can also be eligible for.",
+      "zh": "再说，Medicare 和 Medicaid 这些项目，你也可能符合条件享受得到。"
     },
     {
       "id": "englishpod-podcast-0317-189",
       "paragraphIndex": 32,
       "startSec": 663.71,
       "endSec": 665.91,
-      "text": "Even if you're 25 years old or 30 years old."
+      "text": "Even if you're 25 years old or 30 years old.",
+      "zh": "哪怕你才 25 岁、30 岁。"
     },
     {
       "id": "englishpod-podcast-0317-190",
       "paragraphIndex": 32,
       "startSec": 666.15,
       "endSec": 667.97,
-      "text": "You're poor, you don't have a job."
+      "text": "You're poor, you don't have a job.",
+      "zh": "只要你穷、没工作。"
     },
     {
       "id": "englishpod-podcast-0317-191",
       "paragraphIndex": 32,
       "startSec": 668.43,
       "endSec": 670.05,
-      "text": "So these are social programs."
+      "text": "So these are social programs.",
+      "zh": "所以这些都属于社会福利项目。"
     },
     {
       "id": "englishpod-podcast-0317-192",
       "paragraphIndex": 32,
       "startSec": 670.19,
       "endSec": 671.15,
-      "text": "Okay, very good."
+      "text": "Okay, very good.",
+      "zh": "好，讲得很清楚。"
     },
     {
       "id": "englishpod-podcast-0317-193",
       "paragraphIndex": 33,
       "startSec": 671.45,
       "endSec": 672.57,
-      "text": "It's very, very interesting."
+      "text": "It's very, very interesting.",
+      "zh": "真的挺有意思。"
     },
     {
       "id": "englishpod-podcast-0317-194",
       "paragraphIndex": 33,
       "startSec": 672.69,
       "endSec": 682.78,
-      "text": "You see that, obviously, this is why in movies, you see that people make fun of taxes, and how much tax in America there is, and how you can escape taxes."
+      "text": "You see that, obviously, this is why in movies, you see that people make fun of taxes, and how much tax in America there is, and how you can escape taxes.",
+      "zh": "你看，这就是为什么电影里老拿税开玩笑，调侃美国税多，还有怎么避税。"
     },
     {
       "id": "englishpod-podcast-0317-195",
       "paragraphIndex": 33,
       "startSec": 683.44,
       "endSec": 689.14,
-      "text": "But it's interesting to see how it's made up and why you are giving your money to the government."
+      "text": "But it's interesting to see how it's made up and why you are giving your money to the government.",
+      "zh": "不过弄明白这套税是怎么构成的、你的钱为什么交给了政府，倒是挺有意思。"
     },
     {
       "id": "englishpod-podcast-0317-196",
       "paragraphIndex": 33,
       "startSec": 689.5,
       "endSec": 690.0,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-197",
       "paragraphIndex": 33,
       "startSec": 690.08,
       "endSec": 691.66,
-      "text": "So let's listen to today's dialogue again."
+      "text": "So let's listen to today's dialogue again.",
+      "zh": "我们再来听一遍今天的对话。"
     },
     {
       "id": "englishpod-podcast-0317-198",
       "paragraphIndex": 33,
       "startSec": 691.76,
       "endSec": 696.06,
-      "text": "It was pretty complicated, so hopefully you've understood a little bit more after we've talked about it now."
+      "text": "It was pretty complicated, so hopefully you've understood a little bit more after we've talked about it now.",
+      "zh": "内容挺复杂，希望我们这么一讲，大家能多明白一点。"
     },
     {
       "id": "englishpod-podcast-0317-199",
       "paragraphIndex": 34,
       "startSec": 703.2,
       "endSec": 705.04,
-      "text": "Hey Susan, have you got a sec?"
+      "text": "Hey Susan, have you got a sec?",
+      "zh": "嘿，苏珊，你有空吗？"
     },
     {
       "id": "englishpod-podcast-0317-200",
       "paragraphIndex": 34,
       "startSec": 705.6,
       "endSec": 707.1,
-      "text": "I have some questions about my paycheck."
+      "text": "I have some questions about my paycheck.",
+      "zh": "关于我的工资单，我有几个问题。"
     },
     {
       "id": "englishpod-podcast-0317-201",
       "paragraphIndex": 34,
       "startSec": 707.72,
       "endSec": 708.48,
-      "text": "You bet, Emily."
+      "text": "You bet, Emily.",
+      "zh": "当然可以，艾米丽。"
     },
     {
       "id": "englishpod-podcast-0317-202",
       "paragraphIndex": 34,
       "startSec": 708.84,
       "endSec": 709.32,
-      "text": "Pull up a chair."
+      "text": "Pull up a chair.",
+      "zh": "搬把椅子过来坐。"
     },
     {
       "id": "englishpod-podcast-0317-203",
       "paragraphIndex": 34,
       "startSec": 709.8,
       "endSec": 714.26,
-      "text": "Well, this is my first paycheck here in the States and there are a few things I don't understand."
+      "text": "Well, this is my first paycheck here in the States and there are a few things I don't understand.",
+      "zh": "嗯，这是我在美国的第一张工资单，有几处我不太明白。"
     },
     {
       "id": "englishpod-podcast-0317-204",
       "paragraphIndex": 34,
       "startSec": 715.28,
       "endSec": 719.44,
-      "text": "First off, what is this FICA and SUI SDI tax?"
+      "text": "First off, what is this FICA and SUI SDI tax?",
+      "zh": "首先，这个 FICA 和 SUI SDI 税是什么？"
     },
     {
       "id": "englishpod-podcast-0317-205",
       "paragraphIndex": 35,
       "startSec": 719.96,
       "endSec": 723.86,
-      "text": "And why are there deductions both for Medicare and for my health insurance plan?"
+      "text": "And why are there deductions both for Medicare and for my health insurance plan?",
+      "zh": "为什么联邦医疗保险和我的健康保险计划都有扣款？"
     },
     {
       "id": "englishpod-podcast-0317-206",
       "paragraphIndex": 35,
       "startSec": 724.7,
       "endSec": 727.54,
-      "text": "Okay, let's start from the top of your pay stub."
+      "text": "Okay, let's start from the top of your pay stub.",
+      "zh": "好的，我们从你的工资单最上面开始看。"
     },
     {
       "id": "englishpod-podcast-0317-207",
       "paragraphIndex": 35,
       "startSec": 728.18,
       "endSec": 730.84,
-      "text": "This number here represents your gross pay."
+      "text": "This number here represents your gross pay.",
+      "zh": "这里的数字代表你的总工资。"
     },
     {
       "id": "englishpod-podcast-0317-208",
       "paragraphIndex": 35,
       "startSec": 731.14,
       "endSec": 732.72,
-      "text": "Yes, that's easy enough to understand."
+      "text": "Yes, that's easy enough to understand.",
+      "zh": "是的，这个很好理解。"
     },
     {
       "id": "englishpod-podcast-0317-209",
       "paragraphIndex": 35,
       "startSec": 733.39,
       "endSec": 735.55,
-      "text": "Then here we have a series of deductions."
+      "text": "Then here we have a series of deductions.",
+      "zh": "然后这里有一系列的扣款。"
     },
     {
       "id": "englishpod-podcast-0317-210",
       "paragraphIndex": 35,
       "startSec": 735.97,
       "endSec": 737.71,
-      "text": "First off are the federal ones."
+      "text": "First off are the federal ones.",
+      "zh": "首先是联邦的扣款。"
     },
     {
       "id": "englishpod-podcast-0317-211",
       "paragraphIndex": 36,
       "startSec": 737.95,
       "endSec": 742.65,
-      "text": "FICA stands for Federal Insurance Contribution Act or something like that."
+      "text": "FICA stands for Federal Insurance Contribution Act or something like that.",
+      "zh": "FICA 是 Federal Insurance Contribution Act（《联邦保险贡献法》）之类的缩写，大致是这么个意思。"
     },
     {
       "id": "englishpod-podcast-0317-212",
       "paragraphIndex": 36,
       "startSec": 742.85,
       "endSec": 744.25,
-      "text": "It's your federal income tax."
+      "text": "It's your federal income tax.",
+      "zh": "这是你的联邦所得税。"
     },
     {
       "id": "englishpod-podcast-0317-213",
       "paragraphIndex": 36,
       "startSec": 744.61,
       "endSec": 751.59,
-      "text": "And then there's Social Security and Medicare, which are both federal programs to help you out after you retire or if you're unable to work."
+      "text": "And then there's Social Security and Medicare, which are both federal programs to help you out after you retire or if you're unable to work.",
+      "zh": "然后是社会保障和联邦医疗保险，它们都是联邦项目，在你退休后或无法工作时帮助你。"
     },
     {
       "id": "englishpod-podcast-0317-214",
       "paragraphIndex": 36,
       "startSec": 751.75,
       "endSec": 752.75,
-      "text": "Alright, I see."
+      "text": "Alright, I see.",
+      "zh": "好的，我明白了。"
     },
     {
       "id": "englishpod-podcast-0317-215",
       "paragraphIndex": 36,
       "startSec": 753.25,
       "endSec": 756.69,
-      "text": "So the Medicare isn't actually a health insurance I can use now?"
+      "text": "So the Medicare isn't actually a health insurance I can use now?",
+      "zh": "这么说，联邦医疗保险其实不是我现在就能用的健康保险？"
     },
     {
       "id": "englishpod-podcast-0317-216",
       "paragraphIndex": 36,
       "startSec": 757.15,
       "endSec": 758.07,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-217",
       "paragraphIndex": 37,
       "startSec": 758.49,
       "endSec": 761.13,
-      "text": "Below the federal deductions are the state deductions."
+      "text": "Below the federal deductions are the state deductions.",
+      "zh": "在联邦扣款下面是州扣款。"
     },
     {
       "id": "englishpod-podcast-0317-218",
       "paragraphIndex": 37,
       "startSec": 761.41,
       "endSec": 762.79,
-      "text": "There's the state income tax."
+      "text": "There's the state income tax.",
+      "zh": "有州所得税。"
     },
     {
       "id": "englishpod-podcast-0317-219",
       "paragraphIndex": 37,
       "startSec": 762.79,
       "endSec": 771.79,
-      "text": "And then this SUISDI tax you were asking about is paying into an unemployment and or disability fund that our state has set up."
+      "text": "And then this SUISDI tax you were asking about is paying into an unemployment and or disability fund that our state has set up.",
+      "zh": "然后你问的这个 SUI/SDI 税，是缴进我们州设立的失业和伤残基金。"
     },
     {
       "id": "englishpod-podcast-0317-220",
       "paragraphIndex": 37,
       "startSec": 771.91,
       "endSec": 774.65,
-      "text": "But you can see that it's a pretty small quantity that they take."
+      "text": "But you can see that it's a pretty small quantity that they take.",
+      "zh": "但你可以看到，他们扣的金额很小。"
     },
     {
       "id": "englishpod-podcast-0317-221",
       "paragraphIndex": 37,
       "startSec": 775.07,
       "endSec": 777.45,
-      "text": "Yeah, I don't mind giving them $1.50 for that."
+      "text": "Yeah, I don't mind giving them $1.50 for that.",
+      "zh": "是的，我不介意为此付 1.5 美元。"
     },
     {
       "id": "englishpod-podcast-0317-222",
       "paragraphIndex": 37,
       "startSec": 777.95,
       "endSec": 783.35,
-      "text": "So there are two separate income taxes, one at a state level and one at a federal level."
+      "text": "So there are two separate income taxes, one at a state level and one at a federal level.",
+      "zh": "所以有两种单独的所得税，一种是州级的，一种是联邦级的。"
     },
     {
       "id": "englishpod-podcast-0317-223",
       "paragraphIndex": 38,
       "startSec": 783.71,
       "endSec": 784.51,
-      "text": "That's right."
+      "text": "That's right.",
+      "zh": "没错。"
     },
     {
       "id": "englishpod-podcast-0317-224",
       "paragraphIndex": 38,
       "startSec": 785.05,
       "endSec": 786.67,
-      "text": "Not all states have an income tax."
+      "text": "Not all states have an income tax.",
+      "zh": "不是所有的州都有所得税。"
     },
     {
       "id": "englishpod-podcast-0317-225",
       "paragraphIndex": 38,
       "startSec": 786.91,
       "endSec": 790.15,
-      "text": "Some use higher property taxes or sales taxes instead."
+      "text": "Some use higher property taxes or sales taxes instead.",
+      "zh": "有些州用更高的房产税或销售税来代替。"
     },
     {
       "id": "englishpod-podcast-0317-226",
       "paragraphIndex": 38,
       "startSec": 790.83,
       "endSec": 791.47,
-      "text": "I see."
+      "text": "I see.",
+      "zh": "我明白了。"
     },
     {
       "id": "englishpod-podcast-0317-227",
       "paragraphIndex": 38,
       "startSec": 791.95,
       "endSec": 795.39,
-      "text": "Alright, well I think everything else I can figure out on my own."
+      "text": "Alright, well I think everything else I can figure out on my own.",
+      "zh": "好吧，其他我想我自己能弄明白。"
     },
     {
       "id": "englishpod-podcast-0317-228",
       "paragraphIndex": 38,
       "startSec": 795.91,
       "endSec": 800.69,
-      "text": "The deductions for health insurance and my 401k are pretty self-explanatory."
+      "text": "The deductions for health insurance and my 401k are pretty self-explanatory.",
+      "zh": "健康保险和我的 401k 退休计划的扣款都很容易理解。"
     },
     {
       "id": "englishpod-podcast-0317-229",
       "paragraphIndex": 39,
       "startSec": 801.17,
       "endSec": 802.01,
-      "text": "Thanks for your help Susan."
+      "text": "Thanks for your help Susan.",
+      "zh": "谢谢你的帮忙，苏珊。"
     },
     {
       "id": "englishpod-podcast-0317-230",
       "paragraphIndex": 39,
       "startSec": 802.41,
       "endSec": 803.01,
-      "text": "No problem."
+      "text": "No problem.",
+      "zh": "不客气。"
     },
     {
       "id": "englishpod-podcast-0317-231",
       "paragraphIndex": 39,
       "startSec": 803.55,
       "endSec": 807.87,
-      "text": "All those deductions do add up and nobody's net pay is as high as they'd like."
+      "text": "All those deductions do add up and nobody's net pay is as high as they'd like.",
+      "zh": "所有这些扣款加起来，没有人的净工资会像他们希望的那样高。"
     },
     {
       "id": "englishpod-podcast-0317-232",
       "paragraphIndex": 39,
       "startSec": 808.29,
       "endSec": 810.15,
-      "text": "I can understand why you'd want some explanation."
+      "text": "I can understand why you'd want some explanation.",
+      "zh": "我能理解你为什么想要一些解释。"
     },
     {
       "id": "englishpod-podcast-0317-233",
       "paragraphIndex": 39,
       "startSec": 810.69,
       "endSec": 812.47,
-      "text": "Yeah, I guess it's the same in the UK."
+      "text": "Yeah, I guess it's the same in the UK.",
+      "zh": "是的，我想在英国也是一样。"
     },
     {
       "id": "englishpod-podcast-0317-234",
       "paragraphIndex": 39,
       "startSec": 812.91,
       "endSec": 814.15,
-      "text": "I just never paid much attention."
+      "text": "I just never paid much attention.",
+      "zh": "我只是以前没太注意。"
     },
     {
       "id": "englishpod-podcast-0317-235",
       "paragraphIndex": 40,
       "startSec": 814.49,
       "endSec": 815.01,
-      "text": "See you later."
+      "text": "See you later.",
+      "zh": "回头见。"
     },
     {
       "id": "englishpod-podcast-0317-236",
       "paragraphIndex": 40,
       "startSec": 819.13,
       "endSec": 830.01,
-      "text": "Alright, so another interesting thought that came up was well, where does the money for government spending come from?"
+      "text": "Alright, so another interesting thought that came up was well, where does the money for government spending come from?",
+      "zh": "好，还有个有意思的问题冒出来了：政府花钱的钱到底从哪儿来？"
     },
     {
       "id": "englishpod-podcast-0317-237",
       "paragraphIndex": 40,
       "startSec": 830.13,
       "endSec": 834.5,
-      "text": "So because you have all these taxes that are for you basically have property tax."
+      "text": "So because you have all these taxes that are for you basically have property tax.",
+      "zh": "你看有这么多税，比方说房产税。"
     },
     {
       "id": "englishpod-podcast-0317-238",
       "paragraphIndex": 40,
       "startSec": 834.5,
       "endSec": 836.43,
-      "text": "Or maybe does it come from sales tax?"
+      "text": "Or maybe does it come from sales tax?",
+      "zh": "还是说来自销售税？"
     },
     {
       "id": "englishpod-podcast-0317-239",
       "paragraphIndex": 40,
       "startSec": 836.43,
       "endSec": 838.35,
-      "text": "That maybe the government can make?"
+      "text": "That maybe the government can make?",
+      "zh": "政府是不是靠这些来筹钱？"
     },
     {
       "id": "englishpod-podcast-0317-240",
       "paragraphIndex": 40,
       "startSec": 838.35,
       "endSec": 840.27,
-      "text": "Roads and Parks and stuff like this."
+      "text": "Roads and Parks and stuff like this.",
+      "zh": "好去修路、建公园这类设施。"
     },
     {
       "id": "englishpod-podcast-0317-241",
       "paragraphIndex": 41,
       "startSec": 840.31,
       "endSec": 842.49,
-      "text": "Well, that's the thing Remember earlier."
+      "text": "Well, that's the thing Remember earlier.",
+      "zh": "嗯，问题就在这儿，还记得前面。"
     },
     {
       "id": "englishpod-podcast-0317-242",
       "paragraphIndex": 41,
       "startSec": 842.49,
       "endSec": 844.65,
-      "text": "We talked about federal and state taxes."
+      "text": "We talked about federal and state taxes.",
+      "zh": "我们讲过联邦税和州税。"
     },
     {
       "id": "englishpod-podcast-0317-243",
       "paragraphIndex": 41,
       "startSec": 844.71,
       "endSec": 852.03,
-      "text": "Well, if it's a state tax, like sales tax, you know, in America I can pay sales tax in California, but maybe in New Mexico there is no sales tax."
+      "text": "Well, if it's a state tax, like sales tax, you know, in America I can pay sales tax in California, but maybe in New Mexico there is no sales tax.",
+      "zh": "如果是州税，比如销售税，在美国我在加州要交销售税，可新墨西哥州说不定就没有。"
     },
     {
       "id": "englishpod-podcast-0317-244",
       "paragraphIndex": 41,
       "startSec": 852.51,
       "endSec": 853.69,
-      "text": "So this is state tax."
+      "text": "So this is state tax.",
+      "zh": "所以这是州税。"
     },
     {
       "id": "englishpod-podcast-0317-245",
       "paragraphIndex": 41,
       "startSec": 854.05,
       "endSec": 860.95,
-      "text": "And that means that the state government can use the money for state projects, parks, roads, things like that."
+      "text": "And that means that the state government can use the money for state projects, parks, roads, things like that.",
+      "zh": "也就是说州政府能把这笔钱用在州里的项目上，公园、道路等等。"
     },
     {
       "id": "englishpod-podcast-0317-246",
       "paragraphIndex": 41,
       "startSec": 861.27,
       "endSec": 869.69,
-      "text": "But then the Federal Insurance Contribution Act, the FICA, this federal tax, that is something that's used for our military, our government."
+      "text": "But then the Federal Insurance Contribution Act, the FICA, this federal tax, that is something that's used for our military, our government.",
+      "zh": "而 Federal Insurance Contribution Act、也就是 FICA 这项联邦税，是用来养军队、维持政府的。"
     },
     {
       "id": "englishpod-podcast-0317-247",
       "paragraphIndex": 42,
       "startSec": 869.85,
       "endSec": 872.75,
-      "text": "You know, this pays the paychecks of people in Congress, the president."
+      "text": "You know, this pays the paychecks of people in Congress, the president.",
+      "zh": "比如国会议员、总统的工资，就是从这里出。"
     },
     {
       "id": "englishpod-podcast-0317-248",
       "paragraphIndex": 42,
       "startSec": 873.23,
       "endSec": 875.33,
-      "text": "This is where all the money to pay them comes from."
+      "text": "This is where all the money to pay them comes from.",
+      "zh": "给他们发钱的钱都来自这儿。"
     },
     {
       "id": "englishpod-podcast-0317-249",
       "paragraphIndex": 42,
       "startSec": 875.59,
       "endSec": 883.07,
-      "text": "And so basically the state taxes pay for state benefits and programs and the federal taxes pay for these nationwide programs."
+      "text": "And so basically the state taxes pay for state benefits and programs and the federal taxes pay for these nationwide programs.",
+      "zh": "所以大体上，州税负担州里的福利和项目，联邦税负担全国性的这些项目。"
     },
     {
       "id": "englishpod-podcast-0317-250",
       "paragraphIndex": 42,
       "startSec": 883.29,
       "endSec": 887.23,
-      "text": "So that's, I think one of the most interesting things about this topic is that."
+      "text": "So that's, I think one of the most interesting things about this topic is that.",
+      "zh": "我觉得这个话题最有意思的一点就在这儿。"
     },
     {
       "id": "englishpod-podcast-0317-251",
       "paragraphIndex": 42,
       "startSec": 887.23,
       "endSec": 892.05,
-      "text": "The United States is like 50 small countries that kind of have their own little governments."
+      "text": "The United States is like 50 small countries that kind of have their own little governments.",
+      "zh": "美国就像 50 个小国家，各自都有自己的小政府。"
     },
     {
       "id": "englishpod-podcast-0317-252",
       "paragraphIndex": 42,
       "startSec": 892.05,
       "endSec": 895.36,
-      "text": "You know, they have their own taxes and they have their own rules."
+      "text": "You know, they have their own taxes and they have their own rules.",
+      "zh": "有自己的税，也有自己的规矩。"
     },
     {
       "id": "englishpod-podcast-0317-253",
       "paragraphIndex": 43,
       "startSec": 895.36,
       "endSec": 899.96,
-      "text": "Like in some, in some states, you can start driving when you're 16 and others when you're 15."
+      "text": "Like in some, in some states, you can start driving when you're 16 and others when you're 15.",
+      "zh": "比如有的州 16 岁就能开车，有的州 15 岁就行。"
     },
     {
       "id": "englishpod-podcast-0317-254",
       "paragraphIndex": 43,
       "startSec": 899.96,
       "endSec": 902.56,
-      "text": "And so it's like all these little, small countries."
+      "text": "And so it's like all these little, small countries.",
+      "zh": "所以真像一堆小国家凑在一起。"
     },
     {
       "id": "englishpod-podcast-0317-255",
       "paragraphIndex": 43,
       "startSec": 902.56,
       "endSec": 910.77,
-      "text": "But at the same time, you have this one mega country that has federal taxes and federal insurance, and military and all this."
+      "text": "But at the same time, you have this one mega country that has federal taxes and federal insurance, and military and all this.",
+      "zh": "但同时，又有一个庞大的国家管着联邦税、联邦保险、军队这些大事。"
     },
     {
       "id": "englishpod-podcast-0317-256",
       "paragraphIndex": 43,
       "startSec": 910.91,
       "endSec": 913.15,
-      "text": "That's true, and you know, it's interesting."
+      "text": "That's true, and you know, it's interesting.",
+      "zh": "没错，而且挺有意思。"
     },
     {
       "id": "englishpod-podcast-0317-257",
       "paragraphIndex": 43,
       "startSec": 913.15,
       "endSec": 920.09,
-      "text": "It's an interesting fact about American history that the most conflict in our country has really come down to the two groups."
+      "text": "It's an interesting fact about American history that the most conflict in our country has really come down to the two groups.",
+      "zh": "美国历史上有个有趣的现象：国内最大的分歧，其实归结为两派。"
     },
     {
       "id": "englishpod-podcast-0317-258",
       "paragraphIndex": 43,
       "startSec": 920.35,
       "endSec": 925.55,
-      "text": "One group believes that the federal government so that's the national government should have more power than the states."
+      "text": "One group believes that the federal government so that's the national government should have more power than the states.",
+      "zh": "一派认为联邦政府、也就是中央政府，权力应该大过各州。"
     },
     {
       "id": "englishpod-podcast-0317-259",
       "paragraphIndex": 44,
       "startSec": 925.83,
       "endSec": 930.59,
-      "text": "And another group believes that the states should have more power, and that is a big problem."
+      "text": "And another group believes that the states should have more power, and that is a big problem.",
+      "zh": "另一派则认为各州该有更大的权力，这可是个大矛盾。"
     },
     {
       "id": "englishpod-podcast-0317-260",
       "paragraphIndex": 44,
       "startSec": 930.59,
       "endSec": 935.79,
-      "text": "You know, this disagreement that we've had in America, that goes back to 1776 and the founding fathers."
+      "text": "You know, this disagreement that we've had in America, that goes back to 1776 and the founding fathers.",
+      "zh": "美国这场争论，能一直追溯到 1776 年和开国元勋们。"
     },
     {
       "id": "englishpod-podcast-0317-261",
       "paragraphIndex": 44,
       "startSec": 935.79,
       "endSec": 938.2,
-      "text": "And so I don't think it's something that is fixed."
+      "text": "And so I don't think it's something that is fixed.",
+      "zh": "所以我觉得这事并没有一锤定音。"
     },
     {
       "id": "englishpod-podcast-0317-262",
       "paragraphIndex": 44,
       "startSec": 938.48,
       "endSec": 944.78,
-      "text": "You know, these things change, you know, sometimes more federal power, sometimes less, but it's a very interesting part of American history."
+      "text": "You know, these things change, you know, sometimes more federal power, sometimes less, but it's a very interesting part of American history.",
+      "zh": "风向一直在变，有时联邦权力大些，有时小些，但这确实是美国历史里很有意思的一页。"
     },
     {
       "id": "englishpod-podcast-0317-263",
       "paragraphIndex": 44,
       "startSec": 945.02,
       "endSec": 951.99,
-      "text": "And also, it would be interesting to hear from our users how it works over there, because I know that."
+      "text": "And also, it would be interesting to hear from our users how it works over there, because I know that.",
+      "zh": "另外，我也很想听听听众那边是怎么个情况，因为我知道。"
     },
     {
       "id": "englishpod-podcast-0317-264",
       "paragraphIndex": 44,
       "startSec": 951.99,
       "endSec": 959.06,
-      "text": "Approximately a rough estimate is that around 30 to 40% of Americans income goes to tax, right??"
+      "text": "Approximately a rough estimate is that around 30 to 40% of Americans income goes to tax, right??",
+      "zh": "粗略估一下，美国人收入的 30% 到 40% 左右都交了税，对吧？"
     },
     {
       "id": "englishpod-podcast-0317-265",
       "paragraphIndex": 45,
       "startSec": 959.26,
       "endSec": 959.82,
-      "text": "About that."
+      "text": "About that.",
+      "zh": "差不多是这个数。"
     },
     {
       "id": "englishpod-podcast-0317-266",
       "paragraphIndex": 45,
       "startSec": 959.86,
       "endSec": 960.06,
-      "text": "Yeah."
+      "text": "Yeah.",
+      "zh": "是啊。"
     },
     {
       "id": "englishpod-podcast-0317-267",
       "paragraphIndex": 45,
       "startSec": 960.2,
       "endSec": 963.34,
-      "text": "So almost half of your money goes into taxes."
+      "text": "So almost half of your money goes into taxes.",
+      "zh": "等于将近一半的钱都交税了。"
     },
     {
       "id": "englishpod-podcast-0317-268",
       "paragraphIndex": 45,
       "startSec": 963.34,
       "endSec": 969.34,
-      "text": "So I wonder how much it is in other people's countries, maybe they have 60% of taxes or maybe 10."
+      "text": "So I wonder how much it is in other people's countries, maybe they have 60% of taxes or maybe 10.",
+      "zh": "所以我很好奇别的国家是多少，也许高达 60%，也许才 10%。"
     },
     {
       "id": "englishpod-podcast-0317-269",
       "paragraphIndex": 45,
       "startSec": 969.86,
       "endSec": 970.74,
-      "text": "Yeah, so let us know."
+      "text": "Yeah, so let us know.",
+      "zh": "对，欢迎大家告诉我们。"
     },
     {
       "id": "englishpod-podcast-0317-270",
       "paragraphIndex": 45,
       "startSec": 970.82,
       "endSec": 972.64,
-      "text": "Our website is EnglishPod.com."
+      "text": "Our website is EnglishPod.com.",
+      "zh": "我们的网站是 EnglishPod.com。"
     },
     {
       "id": "englishpod-podcast-0317-271",
       "paragraphIndex": 46,
       "startSec": 972.66,
       "endSec": 973.64,
-      "text": "We hope to see you guys there."
+      "text": "We hope to see you guys there.",
+      "zh": "期待在网站上见到大家。"
     },
     {
       "id": "englishpod-podcast-0317-272",
       "paragraphIndex": 46,
       "startSec": 973.74,
       "endSec": 974.14,
-      "text": "All right."
+      "text": "All right.",
+      "zh": "好的。"
     },
     {
       "id": "englishpod-podcast-0317-273",
       "paragraphIndex": 46,
       "startSec": 974.18,
       "endSec": 974.5,
-      "text": "See you guys."
+      "text": "See you guys.",
+      "zh": "各位再见。"
     }
-  ]
+  ],
+  "titleZh": "第一张工资单",
+  "zhParagraphs": [
+    "大家好，欢迎来到 EnglishPod。\n我是马可。\n我是凯瑟琳，今天给大家带来一个挺复杂的话题。\n没错。\n这是一节中高级课程，稍微难一点。\n我们要聊的是税、工资单，还有在美国工作时会碰到的各种相关情况。",
+    "没错。\n连我这个美国人都觉得晕。\n所以大家要仔细听。\n我们先把对话听一遍，稍后回来给大家讲讲到底是怎么回事。",
+    "嘿，苏珊，你有空吗？\n关于我的工资单，我有几个问题。\n当然可以，艾米丽。\n搬把椅子过来坐。\n嗯，这是我在美国的第一张工资单，有几处我不太明白。\n首先，这个 FICA 和 SUI/SDI 税是什么？",
+    "为什么联邦医疗保险和我的健康保险计划都有扣款？\n好的，我们从你的工资单最上面开始看。\n这里的数字代表你的总工资。\n是的，这个很好理解。\n然后这里有一系列的扣款。\n首先是联邦的扣款。",
+    "FICA 是 Federal Insurance Contribution Act（《联邦保险贡献法》）之类的缩写，大致是这么个意思。\n这是你的联邦所得税，另外还有社会保障和联邦医疗保险，它们都是联邦项目，在你退休后或无法工作时提供帮助。\n好的，我明白了。\n这么说，联邦医疗保险其实不是我现在就能用的健康保险？\n没错。\n在联邦扣款下面是州扣款。",
+    "有州所得税。\n然后你问的这个 SUI/SDI 税，是缴进我们州设立的失业和伤残基金。\n但你可以看到，他们扣的金额很小。\n是的，我不介意为此付 1.5 美元。\n所以有两种单独的所得税，一种是州级的，一种是联邦级的。\n没错。",
+    "不是所有的州都有所得税。\n有些州用更高的房产税或销售税来代替。\n我明白了。\n好吧，其他我想我自己能弄明白。\n健康保险和我的 401k 退休计划的扣款都很容易理解。\n谢谢你的帮忙，苏珊。",
+    "不客气。\n所有这些扣款加起来，没有人的净工资会像他们希望的那样高。\n我能理解你为什么想要一些解释。\n是的，我想在英国也是一样。\n我只是以前没太注意。\n回头见。",
+    "好，我们回来了。\n显然里面的词汇不少，还有一堆缩写，像 FICA 之类的。\n那些稍后再看，我们先从 Language Takeaway 里的语言点讲起。Language Takeaway，重点词汇。",
+    "拿到工资的时候，有几个数字你一定得看，可能是一个，也可能是好几个。\n这些就叫 deductions，扣款。\n马可，为什么 deductions 会让人心情不好呢？\n因为 deduction 就是拿走、减掉的意思。\n很明显，假如你工资是一千美元，扣款有五百美元，那到手就只剩五百，而不是一千了。\n好，所以 deductions 指的是从你这儿被扣掉的钱。",
+    "也就是因为某些税、某些项目被扣掉的那部分钱。\n要记住，动词 deduct，扣除，正好是 add，加上，的反义词。\n它的意思是拿走。\n拿走，没错。\n艾米丽对工资有疑问，就拿着工资单去找苏珊请教。\nWhy are all these deductions?，怎么扣了这么多？",
+    "Why am I not getting all my salary?，为什么我拿不到全部工资？\n没错。\n所以 pay stub，工资单，是非常重要的几张纸。\n简单说，你去商店买东西，会拿到一张小票。\n同样，你去上班领工资，也会拿到一张关于这笔钱的小票。\n上面会写清楚你挣了多少钱，还有各项扣款。",
+    "所以你要是每月领一次工资，就每月有一张工资单。\n要是每两周发一次，就每两周有一张。\n好。\n说白了它就是一张小凭证，证明你领到工资了，还写明领了多少。\n没错。\n好的。",
+    "接着苏珊开始给她讲 gross salary 和 net salary，也就是税前工资和实发工资。\n好的。\n这是工资单上最重要的两个数字。\n工资单上会写着 gross pay，总工资。\n这里的 gross 不是「恶心」那个 gross，而是「总共、合计」的意思。\n比如你一个月总共挣一千美元，可这并不等于你银行卡里就有这么多。",
+    "因为刚才说的那些扣款，实际到手的钱跟挣的钱是不一样的。\nnet pay 净工资，是你真正能留下、能拿到手的钱，对吧？\n公司会按一千美元发。\n可扣掉税和各项扣款后，实际到手的就少了一截，这部分就叫 net pay，净工资。\n所以看这些数字的时候，要先看 gross pay，对吗？\n然后再看 net pay。",
+    "net pay 就是你实际收到的钱，是吗？\n没错。\n好，接下来稍微讲讲税，看看都有哪几种税。\n先不说工资相关的税，我们看另外一种。\n有 property tax，房产税。\n没错。",
+    "美国有些地方按你工作挣的钱来征税。\n但还有很多地方喜欢从别的方面收税。\nproperty tax 房产税就是其中一种。\n你要是有地、有房子或者公寓，每年都得交房产税。\n只要持有这份房产，年年都得交。\n没错。",
+    "说白了，你是为你占的那块地、那片空间向州里交钱。\n房子越大、地越大，交的钱就越多。\n是每年都交一样的数，还是会随时间变？\n会变的。\n你有时候会听说房产升值了，房产税多半也跟着涨。\n好，那 sales tax 销售税呢？",
+    "我觉得这个挺直白，不过它具体怎么收？\n马可，道理是简单，可世界上很多地方根本没有这种税。\n比如中国，就没有真正意义上的销售税。\n所以大家不用操这个心。\nsales tax 是每买一样东西都要交的一小笔税。\n对。",
+    "好，比如我买台一百美元的电视，销售税要是 3%，我就得付一百零三美元。\n这又是一种征税方式，不看你挣多少，而看你买多少。\n这就说得通了。\n我买车、买电视这类好东西越多，交给州里的钱就越多，用来办学校、修路这些公共服务。\n好，这里头有意思的东西还真不少。\n我想我们可以往下走了，专门聊聊跟工资挂钩的税，以及美国这套是怎么运作的。",
+    "这里要提醒一句：我们说的都是美国的情况。\n好，我们到 Fluency Builder 里来看。\n马可，这里有个挺吓人的缩写，FICA。\n这个 FICA、FICA。\n摆在这儿看着特别怪。\n这个 FICA 到底是什么？",
+    "嗯，这是个 acronym，首字母缩写。\n记住，缩写词就是用几个字母代表另外一串词。\nF 是 federal 联邦，I 是 insurance 保险，C 是 contribution 缴纳，A 是 act 法案。\n合起来就是 Federal Insurance Contribution Act，联邦保险贡献法。\n说到底，这是一项联邦税。\n也就是说全国所有人都涉及。",
+    "不管你住在哪儿，人人都得交。\n对，伊利诺伊、纽约、加州，谁都跑不掉。\n那这税到底交多少，你知道吗？\n这个我还真不知道。\n它叫 graduated income tax，累进所得税。\n意思是挣得少的人交得也少。",
+    "挣得多的人交得多。\n好，这是人人都得交的，所以才叫联邦税，对吧？\n没错。\n所以在美国，federal 是全国层面的，state 则是本州更地方性的。\n好，她显然在交那个人人都得交的联邦税。\n那 Medicare 呢？",
+    "好，严格说它不算税。\n其实是一笔扣款，缴进某个基金里。\n你知道的，这是个政府项目。\n等你上了年纪、退休以后，就能从联邦政府、也就是美国政府那儿领到福利，用来看病。所以 Medicare 是由美国政府买单的一种医疗保障。\n我明白了。\n老了以后，住院的费用基本不用自己掏。",
+    "因为你工作过、往这个 Medicare 基金里缴过钱，就能去看病、接受治疗。\n没错。\n或者你自己付一部分，政府付一部分。\n要看具体制度怎么定。\n但总之，这是通过政府获得医疗服务的一个途径。\n好。",
+    "下面这个词有意思，因为我们之前提过 social security，社会保障。\n你有 Social Security card 社保卡，基本就相当于身份证。\n上面还能证明你是美国人。\n可你现在往里缴钱的这个 Social Security fund 社保基金，又是什么？\n简单说，这也是个政府项目，为的是让大家不工作以后日子还能过得下去。\n因为一旦不工作了，就没了收入，可生活还得花钱。",
+    "对。\n所以你一辈子都在往这个基金里缴，之后政府再把钱还给你。\n返一些钱，让你退休后有个依靠、能过日子。\n好。\n那到底得工作多久，才有资格领 Social Security 呢？\n我记得好像得到 65 岁才够格，不过我也不敢肯定。",
+    "是 60 岁还是 65 岁来着？\n好。\n我还没到那个岁数呢。\n好的。\n其实还有个很相似的，401k，这个名字用作一项税或者基金，挺有意思的。\n对，401k 更像是一种投资。",
+    "401k 就是你每月或每年往里存一笔钱，等退休以后再取出来用。\n所以同样，它也是给你的一份保障。\n你日复一日干了三十年、四十年，总希望干到头的时候手里有点钱。\n说白了这就是个退休储蓄计划。\n那 Social Security 和 401k 有什么区别？\n还是说其实是一回事？",
+    "我觉得区别在钱流去了哪儿。\n我也不是百分百确定。\n这些钱是不是非得交给政府？\n还是我可以说，嘿，我不想交？\n别管我，我不需要社保，我自己都安排好了，自己存钱就行。\n我能拒绝交这些税吗？",
+    "你说的是 401k？\n可以拒，它不是税，是你自己可选的。\n一般是这样。\n这不是政府的、不是政府项目，而是你所在的公司替你设立的。\n好，可 Medicare 和 Social Security 是必须缴的。\n因为就算你很有钱、什么都不缺，美国还有很多人连这些保障都没有。",
+    "所以我们把它看成既是为自己、也是为大家彼此做的一件事。\n再说，Medicare 和 Medicaid 这些项目，你也可能符合条件享受得到。\n哪怕你才 25 岁、30 岁。\n只要你穷、没工作。\n所以这些都属于社会福利项目。\n好，讲得很清楚。",
+    "真的挺有意思。\n你看，这就是为什么电影里老拿税开玩笑，调侃美国税多，还有怎么避税。\n不过弄明白这套税是怎么构成的、你的钱为什么交给了政府，倒是挺有意思。\n没错。\n我们再来听一遍今天的对话。\n内容挺复杂，希望我们这么一讲，大家能多明白一点。",
+    "嘿，苏珊，你有空吗？\n关于我的工资单，我有几个问题。\n当然可以，艾米丽。\n搬把椅子过来坐。\n嗯，这是我在美国的第一张工资单，有几处我不太明白。\n首先，这个 FICA 和 SUI SDI 税是什么？",
+    "为什么联邦医疗保险和我的健康保险计划都有扣款？\n好的，我们从你的工资单最上面开始看。\n这里的数字代表你的总工资。\n是的，这个很好理解。\n然后这里有一系列的扣款。\n首先是联邦的扣款。",
+    "FICA 是 Federal Insurance Contribution Act（《联邦保险贡献法》）之类的缩写，大致是这么个意思。\n这是你的联邦所得税。\n然后是社会保障和联邦医疗保险，它们都是联邦项目，在你退休后或无法工作时帮助你。\n好的，我明白了。\n这么说，联邦医疗保险其实不是我现在就能用的健康保险？\n没错。",
+    "在联邦扣款下面是州扣款。\n有州所得税。\n然后你问的这个 SUI/SDI 税，是缴进我们州设立的失业和伤残基金。\n但你可以看到，他们扣的金额很小。\n是的，我不介意为此付 1.5 美元。\n所以有两种单独的所得税，一种是州级的，一种是联邦级的。",
+    "没错。\n不是所有的州都有所得税。\n有些州用更高的房产税或销售税来代替。\n我明白了。\n好吧，其他我想我自己能弄明白。\n健康保险和我的 401k 退休计划的扣款都很容易理解。",
+    "谢谢你的帮忙，苏珊。\n不客气。\n所有这些扣款加起来，没有人的净工资会像他们希望的那样高。\n我能理解你为什么想要一些解释。\n是的，我想在英国也是一样。\n我只是以前没太注意。",
+    "回头见。\n好，还有个有意思的问题冒出来了：政府花钱的钱到底从哪儿来？\n你看有这么多税，比方说房产税。\n还是说来自销售税？\n政府是不是靠这些来筹钱？\n好去修路、建公园这类设施。",
+    "嗯，问题就在这儿，还记得前面。\n我们讲过联邦税和州税。\n如果是州税，比如销售税，在美国我在加州要交销售税，可新墨西哥州说不定就没有。\n所以这是州税。\n也就是说州政府能把这笔钱用在州里的项目上，公园、道路等等。\n而 Federal Insurance Contribution Act、也就是 FICA 这项联邦税，是用来养军队、维持政府的。",
+    "比如国会议员、总统的工资，就是从这里出。\n给他们发钱的钱都来自这儿。\n所以大体上，州税负担州里的福利和项目，联邦税负担全国性的这些项目。\n我觉得这个话题最有意思的一点就在这儿。\n美国就像 50 个小国家，各自都有自己的小政府。\n有自己的税，也有自己的规矩。",
+    "比如有的州 16 岁就能开车，有的州 15 岁就行。\n所以真像一堆小国家凑在一起。\n但同时，又有一个庞大的国家管着联邦税、联邦保险、军队这些大事。\n没错，而且挺有意思。\n美国历史上有个有趣的现象：国内最大的分歧，其实归结为两派。\n一派认为联邦政府、也就是中央政府，权力应该大过各州。",
+    "另一派则认为各州该有更大的权力，这可是个大矛盾。\n美国这场争论，能一直追溯到 1776 年和开国元勋们。\n所以我觉得这事并没有一锤定音。\n风向一直在变，有时联邦权力大些，有时小些，但这确实是美国历史里很有意思的一页。\n另外，我也很想听听听众那边是怎么个情况，因为我知道。\n粗略估一下，美国人收入的 30% 到 40% 左右都交了税，对吧？",
+    "差不多是这个数。\n是啊。\n等于将近一半的钱都交税了。\n所以我很好奇别的国家是多少，也许高达 60%，也许才 10%。\n对，欢迎大家告诉我们。\n我们的网站是 EnglishPod.com。",
+    "期待在网站上见到大家。\n好的。\n各位再见。"
+  ],
+  "translation": {
+    "method": "session-translation-with-dialogue-reuse",
+    "sourceSha256": "499ec9b867f898bc5685b1b08dfbfd0f0ea2681b3f9065bd9c36c9771dd98da2",
+    "dialogueReusedIndices": [],
+    "externalModelApiCallsDuringContinuation": 0
+  }
 }
