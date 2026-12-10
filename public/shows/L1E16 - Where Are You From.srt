@@ -1,215 +1,269 @@
 1
 00:00:19,470 --> 00:00:43,400
 Hello! Washington, D.C. has many tourists! People from different countries come here. Today, my job is to interview tourists. I have to learn why they come here. This is very exciting! Excuse me. I’m Anna Matteo from The News. Do you have time for an interview?
+你好！华盛顿特区有很多游客！不同国家的人来到这里。今天，我的工作是采访游客。我得了解他们为什么来这里。这太令人兴奋了！打扰一下。我是《新闻》的安娜·马特奥。您有时间接受采访吗？
 
 2
 00:00:44,000 --> 00:00:44,960
 Sure, I have time.
+当然，我有时间。
 
 3
 00:00:45,800 --> 00:00:47,440
 What is your name?
+你叫什么名字？
 
 4
 00:00:48,140 --> 00:00:49,240
 My name is Sabrina.
+我叫萨布丽娜。
 
 5
 00:00:49,260 --> 00:00:51,860
 What country are you from?
+你来自哪个国家？
 
 6
 00:00:52,800 --> 00:00:53,480
 I’m from Bangladesh.
+我来自孟加拉国。
 
 7
 00:00:54,220 --> 00:00:56,120
 So, you are Bangladeshi.
+所以，你是孟加拉国人。
 
 8
 00:00:57,000 --> 00:01:00,120
 That’s right! My nationality is Bangladeshi.
+没错！我的国籍是孟加拉国。
 
 9
 00:01:00,740 --> 00:01:03,180
 Do you like Washington, D.C.?
+你喜欢华盛顿特区吗？
 
 10
 00:01:03,860 --> 00:01:06,600
 Yes! The city is very beautiful!
+喜欢！这座城市非常美丽！
 
 11
 00:01:07,700 --> 00:01:10,720
 What do you like to do in Washington D.C.?
+你在华盛顿特区喜欢做什么？
 
 12
 00:01:11,400 --> 00:01:22,800
 I like history. So, I like walking around and looking at all the monuments and memorials. They make history come alive!
+我喜欢历史。所以，我喜欢到处走走，看看所有的纪念碑和纪念堂。它们让历史活了起来！
 
 13
 00:01:23,520 --> 00:01:32,980
 Washington has many monuments and memorials. The Washington Monument is behind us! Which is your favorite?
+华盛顿有很多纪念碑和纪念堂。华盛顿纪念碑就在我们身后！你最喜欢哪一个？
 
 14
 00:01:33,980 --> 00:01:43,120
 I really like Lincoln Memorial. It is very beautiful. And it feels like Abraham Lincoln is still alive.
+我真的很喜欢林肯纪念堂。它非常漂亮。感觉亚伯拉罕·林肯还活着。
 
 15
 00:01:44,080 --> 00:01:47,340
 Awesome. Thank you for your time, Sabrina!
+太好了。谢谢你抽出时间，萨布丽娜！
 
 16
 00:01:48,320 --> 00:01:48,720
 You’re welcome.
+不客气。
 
 17
 00:01:50,480 --> 00:01:51,680
 Let’s find another tourist.
+我们再去找一位游客。
 
 18
 00:01:54,540 --> 00:01:55,780
 What country are you from?
+你来自哪个国家？
 
 19
 00:02:03,790 --> 00:02:05,310
 I'm from Bangladesh.
+我来自孟加拉国。
 
 20
 00:02:06,630 --> 00:02:08,270
 No, you try it.
+不，你来试试。
 
 21
 00:02:17,450 --> 00:02:24,490
 Oh! Excuse me. I am Anna Matteo from The News. Do you have time for a couple of questions?
+哦！打扰一下。我是《新闻》的安娜·马特奥。您有时间回答几个问题吗？
 
 22
 00:02:25,590 --> 00:02:26,230
 Sure!
+当然！
 
 23
 00:02:27,130 --> 00:02:29,090
 Are you from Washington, D.C.?
+你来自华盛顿特区吗？
 
 24
 00:02:30,010 --> 00:02:30,990
 No, I’m not.
+不，我不是。
 
 25
 00:02:31,530 --> 00:02:33,730
 What is your name and where are you from?
+你叫什么名字，你来自哪里？
 
 26
 00:02:34,350 --> 00:02:36,770
 My name is Louis. And I’m from China.
+我叫路易斯。我来自中国。
 
 27
 00:02:37,410 --> 00:02:38,870
 What languages do you speak?
+你会说哪些语言？
 
 28
 00:02:39,490 --> 00:02:41,070
 I speak Chinese and English.
+我会说中文和英语。
 
 29
 00:02:41,830 --> 00:02:44,410
 What do you like about Washington DC?
+你喜欢华盛顿特区的什么？
 
 30
 00:02:45,470 --> 00:02:48,770
 I like the museums. I really like the art museums.
+我喜欢博物馆。我真的很喜欢艺术博物馆。
 
 31
 00:02:49,430 --> 00:02:51,770
 Many of the museums are free.
+很多博物馆都是免费的。
 
 32
 00:02:52,550 --> 00:02:53,530
 I like that too!
+我也喜欢这一点！
 
 33
 00:02:54,290 --> 00:02:55,610
 Awesome! Thanks for your time, Louis.
+太好了！谢谢你抽出时间，路易斯。
 
 34
 00:02:56,790 --> 00:02:57,790
 You’re very welcome. Bye!
+非常不客气。再见！
 
 35
 00:02:59,370 --> 00:03:01,570
 Now, let’s find another tourist!
+现在，我们再去找一位游客！
 
 36
 00:03:04,880 --> 00:03:06,780
 What languages do you speak?
+你会说哪些语言？
 
 37
 00:03:14,790 --> 00:03:17,590
 I speak Chinese and English.
+我会说中文和英语。
 
 38
 00:03:19,110 --> 00:03:20,770
 No, you try it.
+不，你来试试。
 
 39
 00:03:30,350 --> 00:03:34,810
 Hello! I am Anna Matteo from The News. Do you have time to answer a couple of questions?
+你好！我是《新闻》的安娜·马特奥。您有时间回答几个问题吗？
 
 40
 00:03:35,270 --> 00:03:35,620
 Sure!
+当然！
 
 41
 00:03:36,290 --> 00:03:38,690
 What is your name and where’re you from?
+你叫什么名字，你来自哪里？
 
 42
 00:03:39,330 --> 00:03:42,930
 My name is Mehrnoush. I am from Iran. I’m Iranian.
+我叫梅赫努什。我来自伊朗。我是伊朗人。
 
 43
 00:03:43,530 --> 00:03:46,650
 What language do they speak in Iran? Is it Persian?
+在伊朗他们说什么语言？是波斯语吗？
 
 44
 00:03:47,390 --> 00:03:48,470
 They speak Farsi.
+他们说波斯语。
 
 45
 00:03:49,130 --> 00:03:51,950
 What do you like to do in Washington DC?
+你在华盛顿特区喜欢做什么？
 
 46
 00:03:53,310 --> 00:03:57,430
 Well, I like learning about government and politics.
+嗯，我喜欢了解政府和政治。
 
 47
 00:03:57,830 --> 00:03:59,950
 Washington has many politicians!
+华盛顿有很多政客！
 
 48
 00:04:00,670 --> 00:04:03,400
 It does! I want to see the U.S. Capitol.
+确实！我想去看看美国国会大厦。
 
 49
 00:04:03,680 --> 00:04:05,520
 Look, you are very near.
+看，你离得很近。
 
 50
 00:04:06,040 --> 00:04:06,420
 I am!
+是啊！
 
 51
 00:04:06,520 --> 00:04:07,060
 Have fun!
+玩得开心！
 
 52
 00:04:07,320 --> 00:04:07,670
 Thanks!
+谢谢！
 
 53
 00:04:10,480 --> 00:04:26,320
 There you have it. Tourists from all over the world come to Washington, D.C. They all like doing and seeing different things in the city. This is Anna Matteo reporting for The News. Until next time!
+就是这样。世界各地的游客来到华盛顿特区。他们都喜欢在这座城市里做不同的事、看不同的东西。这是安娜·马特奥为《新闻》报道。下次见！
 
 54
 00:04:26,340 --> 00:04:36,420
 Is that okay? Awesome! Now, I want to do my favorite thing in the city … ride the carousel!
+这样可以吗？太好了！现在，我想做我在城里最喜欢的事……坐旋转木马！
