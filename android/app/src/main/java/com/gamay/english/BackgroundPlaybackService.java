@@ -122,7 +122,18 @@ public class BackgroundPlaybackService extends Service {
         @Override public void run() {
             if (nativeOwner() && player != null) {
                 long now = android.os.SystemClock.elapsedRealtime();
-                if (now < diagnosticUntil && now - lastDiagnostic >= 1000) { lastDiagnostic = now; diagnose("handoff-observe"); }
+                if (now < diagnosticUntil && now - lastDiagnostic >= 1000) {
+                    lastDiagnostic = now;
+                    if (player.getVolume() < 0.99f) player.setVolume(1f);
+                    // First-handoff recover: focus loss after a brief audible start leaves play intent
+                    // true while output is silent; re-assert play while the diagnostic window is open.
+                    if (state.optBoolean("playing") && !player.isPlaying()
+                        && player.getPlaybackSuppressionReason() != Player.PLAYBACK_SUPPRESSION_REASON_NONE) {
+                        diagnose("handoff-refocus");
+                        player.play();
+                    }
+                    diagnose("handoff-observe");
+                }
                 snapshotPlayer();
                 applyLoop();
                 publish();
@@ -210,7 +221,7 @@ public class BackgroundPlaybackService extends Service {
         JSONObject loop = state.optJSONObject("loop");
         if (loop != null && (state.optDouble("position") < loop.optDouble("start") || state.optDouble("position") >= loop.optDouble("end"))) put(state, "position", loop.optDouble("start"));
         player.setMediaItem(MediaItem.fromUri(item().optString("uri")), (long)(state.optDouble("position") * 1000));
-        player.setPlaybackSpeed((float)state.optDouble("rate", 1)); player.prepare(); player.setPlayWhenReady(play); changing = false;
+        player.setPlaybackSpeed((float)state.optDouble("rate", 1)); player.setVolume(1f); player.prepare(); player.setPlayWhenReady(play); changing = false;
     }
     JSONObject take(String id) {
         if (active() && state.optString("sessionId").equals(id) && nativeOwner()) { snapshotPlayer(); releasePlayer(); put(state, "owner", "web"); state.remove("buffering"); publish(); }
