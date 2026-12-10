@@ -73,7 +73,1140 @@
         "zh"
       ],
       "cueGranularity": "aligned",
-      "subtitleRevision": "066a41eac2b932a5"
+      "subtitleRevision": "a5037481107cdcbf"
+    },
+    {
+      "id": "L1E02 - Hello Im Anna",
+      "title": "Let's Learn English L1E02 - Hello Im Anna",
+      "videoUrl": "/shows/L1E02%20-%20Hello%20Im%20Anna.mp4",
+      "subtitleUrl": "/shows/L1E02%20-%20Hello%20Im%20Anna.srt",
+      "posterUrl": "/shows/L1E02%20-%20Hello%20Im%20Anna.webp",
+      "size": 61054435,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "defa640c8aeccdea"
+    },
+    {
+      "id": "L1E03 - Im Here",
+      "title": "Let's Learn English L1E03 - Im Here",
+      "videoUrl": "/shows/L1E03%20-%20Im%20Here.mp4",
+      "subtitleUrl": "/shows/L1E03%20-%20Im%20Here.srt",
+      "posterUrl": "/shows/L1E03%20-%20Im%20Here.webp",
+      "size": 36977215,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "742bf62c56b60b19"
+    },
+    {
+      "id": "L1E04 - What Is It",
+      "title": "Let's Learn English L1E04 - What Is It",
+      "videoUrl": "/shows/L1E04%20-%20What%20Is%20It.mp4",
+      "subtitleUrl": "/shows/L1E04%20-%20What%20Is%20It.srt",
+      "posterUrl": "/shows/L1E04%20-%20What%20Is%20It.webp",
+      "size": 45724325,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "668957aa5d7a5272"
+    },
+    {
+      "id": "L1E05 - Where Are You",
+      "title": "Let's Learn English L1E05 - Where Are You",
+      "videoUrl": "/shows/L1E05%20-%20Where%20Are%20You.mp4",
+      "subtitleUrl": "/shows/L1E05%20-%20Where%20Are%20You.srt",
+      "posterUrl": "/shows/L1E05%20-%20Where%20Are%20You.webp",
+      "size": 34528936,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "5f3a5015540df653"
+    },
+    {
+      "id": "L1E06 - Where Is the Gym",
+      "title": "Let's Learn English L1E06 - Where Is the Gym",
+      "videoUrl": "/shows/L1E06%20-%20Where%20Is%20the%20Gym.mp4",
+      "subtitleUrl": "/shows/L1E06%20-%20Where%20Is%20the%20Gym.srt",
+      "posterUrl": "/shows/L1E06%20-%20Where%20Is%20the%20Gym.webp",
+      "size": 34963223,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "f4dbada4d786ac0e"
+    },
+    {
+      "id": "L1E07 - What Are You Doing",
+      "title": "Let's Learn English L1E07 - What Are You Doing",
+      "videoUrl": "/shows/L1E07%20-%20What%20Are%20You%20Doing.mp4",
+      "subtitleUrl": "/shows/L1E07%20-%20What%20Are%20You%20Doing.srt",
+      "posterUrl": "/shows/L1E07%20-%20What%20Are%20You%20Doing.webp",
+      "size": 36000460,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "4a4f8a2122f0a023"
+    },
+    {
+      "id": "L1E08 - Are You Busy",
+      "title": "Let's Learn English L1E08 - Are You Busy",
+      "videoUrl": "/shows/L1E08%20-%20Are%20You%20Busy.mp4",
+      "subtitleUrl": "/shows/L1E08%20-%20Are%20You%20Busy.srt",
+      "posterUrl": "/shows/L1E08%20-%20Are%20You%20Busy.webp",
+      "size": 35852862,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "8e84b27ec544e089"
+    },
+    {
+      "id": "L1E09 - Is It Cold",
+      "title": "Let's Learn English L1E09 - Is It Cold",
+      "videoUrl": "/shows/L1E09%20-%20Is%20It%20Cold.mp4",
+      "subtitleUrl": "/shows/L1E09%20-%20Is%20It%20Cold.srt",
+      "posterUrl": "/shows/L1E09%20-%20Is%20It%20Cold.webp",
+      "size": 37956232,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "aaaf67d4c64b6420"
+    },
+    {
+      "id": "L1E10 - Come Over to My Place",
+      "title": "Let's Learn English L1E10 - Come Over to My Place",
+      "videoUrl": "/shows/L1E10%20-%20Come%20Over%20to%20My%20Place.mp4",
+      "subtitleUrl": "/shows/L1E10%20-%20Come%20Over%20to%20My%20Place.srt",
+      "posterUrl": "/shows/L1E10%20-%20Come%20Over%20to%20My%20Place.webp",
+      "size": 43469596,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "0061243cb8f24daa"
+    },
+    {
+      "id": "L1E11 - This Is My Neighborhood",
+      "title": "Let's Learn English L1E11 - This Is My Neighborhood",
+      "videoUrl": "/shows/L1E11%20-%20This%20Is%20My%20Neighborhood.mp4",
+      "subtitleUrl": "/shows/L1E11%20-%20This%20Is%20My%20Neighborhood.srt",
+      "posterUrl": "/shows/L1E11%20-%20This%20Is%20My%20Neighborhood.webp",
+      "size": 47992261,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "1036d29d1bbe35e0"
+    },
+    {
+      "id": "L1E12 - Meet My Family",
+      "title": "Let's Learn English L1E12 - Meet My Family",
+      "videoUrl": "/shows/L1E12%20-%20Meet%20My%20Family.mp4",
+      "subtitleUrl": "/shows/L1E12%20-%20Meet%20My%20Family.srt",
+      "posterUrl": "/shows/L1E12%20-%20Meet%20My%20Family.webp",
+      "size": 56128053,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "bfb379d92745dabf"
+    },
+    {
+      "id": "L1E13 - Happy Birthday William Shakespeare",
+      "title": "Let's Learn English L1E13 - Happy Birthday William Shakespeare",
+      "videoUrl": "/shows/L1E13%20-%20Happy%20Birthday%20William%20Shakespeare.mp4",
+      "subtitleUrl": "/shows/L1E13%20-%20Happy%20Birthday%20William%20Shakespeare.srt",
+      "posterUrl": "/shows/L1E13%20-%20Happy%20Birthday%20William%20Shakespeare.webp",
+      "size": 67165594,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "b25928c8c11b2da0"
+    },
+    {
+      "id": "L1E14 - How About This",
+      "title": "Let's Learn English L1E14 - How About This",
+      "videoUrl": "/shows/L1E14%20-%20How%20About%20This.mp4",
+      "subtitleUrl": "/shows/L1E14%20-%20How%20About%20This.srt",
+      "posterUrl": "/shows/L1E14%20-%20How%20About%20This.webp",
+      "size": 69467144,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "26e23eb4629b8be5"
+    },
+    {
+      "id": "L1E15 - I Love People-Watching",
+      "title": "Let's Learn English L1E15 - I Love People-Watching",
+      "videoUrl": "/shows/L1E15%20-%20I%20Love%20People-Watching.mp4",
+      "subtitleUrl": "/shows/L1E15%20-%20I%20Love%20People-Watching.srt",
+      "posterUrl": "/shows/L1E15%20-%20I%20Love%20People-Watching.webp",
+      "size": 68779571,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "ca84203529a56d61"
+    },
+    {
+      "id": "L1E16 - Where Are You From",
+      "title": "Let's Learn English L1E16 - Where Are You From",
+      "videoUrl": "/shows/L1E16%20-%20Where%20Are%20You%20From.mp4",
+      "subtitleUrl": "/shows/L1E16%20-%20Where%20Are%20You%20From.srt",
+      "posterUrl": "/shows/L1E16%20-%20Where%20Are%20You%20From.webp",
+      "size": 75586244,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "1ff7fad620942a5a"
+    },
+    {
+      "id": "L1E17 - Are You Free on Friday",
+      "title": "Let's Learn English L1E17 - Are You Free on Friday",
+      "videoUrl": "/shows/L1E17%20-%20Are%20You%20Free%20on%20Friday.mp4",
+      "subtitleUrl": "/shows/L1E17%20-%20Are%20You%20Free%20on%20Friday.srt",
+      "posterUrl": "/shows/L1E17%20-%20Are%20You%20Free%20on%20Friday.webp",
+      "size": 26542304,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "subtitleRevision": "b6035998121dea9a"
+    },
+    {
+      "id": "L1E18 - She Always Does That",
+      "title": "Let's Learn English L1E18 - She Always Does That",
+      "videoUrl": "/shows/L1E18%20-%20She%20Always%20Does%20That.mp4",
+      "subtitleUrl": "/shows/L1E18%20-%20She%20Always%20Does%20That.srt",
+      "posterUrl": "/shows/L1E18%20-%20She%20Always%20Does%20That.webp",
+      "size": 72387425,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "309934a6460ca6ab"
+    },
+    {
+      "id": "L1E19 - When Do I Start",
+      "title": "Let's Learn English L1E19 - When Do I Start",
+      "videoUrl": "/shows/L1E19%20-%20When%20Do%20I%20Start.mp4",
+      "subtitleUrl": "/shows/L1E19%20-%20When%20Do%20I%20Start.srt",
+      "posterUrl": "/shows/L1E19%20-%20When%20Do%20I%20Start.webp",
+      "size": 68018049,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "1ecfe00ed2bf5326"
+    },
+    {
+      "id": "L1E20 - What Can You Do",
+      "title": "Let's Learn English L1E20 - What Can You Do",
+      "videoUrl": "/shows/L1E20%20-%20What%20Can%20You%20Do.mp4",
+      "subtitleUrl": "/shows/L1E20%20-%20What%20Can%20You%20Do.srt",
+      "posterUrl": "/shows/L1E20%20-%20What%20Can%20You%20Do.webp",
+      "size": 44552522,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "47d10657ba34c5df"
+    },
+    {
+      "id": "L1E21 - Can You Come to the Party",
+      "title": "Let's Learn English L1E21 - Can You Come to the Party",
+      "videoUrl": "/shows/L1E21%20-%20Can%20You%20Come%20to%20the%20Party.mp4",
+      "subtitleUrl": "/shows/L1E21%20-%20Can%20You%20Come%20to%20the%20Party.srt",
+      "posterUrl": "/shows/L1E21%20-%20Can%20You%20Come%20to%20the%20Party.webp",
+      "size": 57017514,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "5bdb9786e13ac91c"
+    },
+    {
+      "id": "L1E22 - Next Summer...",
+      "title": "Let's Learn English L1E22 - Next Summer...",
+      "videoUrl": "/shows/L1E22%20-%20Next%20Summer....mp4",
+      "subtitleUrl": "/shows/L1E22%20-%20Next%20Summer....srt",
+      "posterUrl": "/shows/L1E22%20-%20Next%20Summer....webp",
+      "size": 64905138,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "d98ed328d52ef571"
+    },
+    {
+      "id": "L1E23 - What Do You Want",
+      "title": "Let's Learn English L1E23 - What Do You Want",
+      "videoUrl": "/shows/L1E23%20-%20What%20Do%20You%20Want.mp4",
+      "subtitleUrl": "/shows/L1E23%20-%20What%20Do%20You%20Want.srt",
+      "posterUrl": "/shows/L1E23%20-%20What%20Do%20You%20Want.webp",
+      "size": 74769494,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "dd3a192844336a99"
+    },
+    {
+      "id": "L1E24 - Yesterday Was Amazing",
+      "title": "Let's Learn English L1E24 - Yesterday Was Amazing",
+      "videoUrl": "/shows/L1E24%20-%20Yesterday%20Was%20Amazing.mp4",
+      "subtitleUrl": "/shows/L1E24%20-%20Yesterday%20Was%20Amazing.srt",
+      "posterUrl": "/shows/L1E24%20-%20Yesterday%20Was%20Amazing.webp",
+      "size": 69164766,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "659a799f18844641"
+    },
+    {
+      "id": "L1E25 - Watch Out",
+      "title": "Let's Learn English L1E25 - Watch Out",
+      "videoUrl": "/shows/L1E25%20-%20Watch%20Out.mp4",
+      "subtitleUrl": "/shows/L1E25%20-%20Watch%20Out.srt",
+      "posterUrl": "/shows/L1E25%20-%20Watch%20Out.webp",
+      "size": 66526982,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "3218b5246d72d03f"
+    },
+    {
+      "id": "L1E26 - This Game Is Fun",
+      "title": "Let's Learn English L1E26 - This Game Is Fun",
+      "videoUrl": "/shows/L1E26%20-%20This%20Game%20Is%20Fun.mp4",
+      "subtitleUrl": "/shows/L1E26%20-%20This%20Game%20Is%20Fun.srt",
+      "posterUrl": "/shows/L1E26%20-%20This%20Game%20Is%20Fun.webp",
+      "size": 67507712,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "84e0a55d1a56c712"
+    },
+    {
+      "id": "L1E27 - I Cant Come In",
+      "title": "Let's Learn English L1E27 - I Cant Come In",
+      "videoUrl": "/shows/L1E27%20-%20I%20Cant%20Come%20In.mp4",
+      "subtitleUrl": "/shows/L1E27%20-%20I%20Cant%20Come%20In.srt",
+      "posterUrl": "/shows/L1E27%20-%20I%20Cant%20Come%20In.webp",
+      "size": 72102405,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "53ec654b1c2816e8"
+    },
+    {
+      "id": "L1E28 - I Passed It",
+      "title": "Let's Learn English L1E28 - I Passed It",
+      "videoUrl": "/shows/L1E28%20-%20I%20Passed%20It.mp4",
+      "subtitleUrl": "/shows/L1E28%20-%20I%20Passed%20It.srt",
+      "posterUrl": "/shows/L1E28%20-%20I%20Passed%20It.webp",
+      "size": 70924753,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "209fea73276a03d9"
+    },
+    {
+      "id": "L1E29 - Will Anna Be the Next President",
+      "title": "Let's Learn English L1E29 - Will Anna Be the Next President",
+      "videoUrl": "/shows/L1E29%20-%20Will%20Anna%20Be%20the%20Next%20President.mp4",
+      "subtitleUrl": "/shows/L1E29%20-%20Will%20Anna%20Be%20the%20Next%20President.srt",
+      "posterUrl": "/shows/L1E29%20-%20Will%20Anna%20Be%20the%20Next%20President.webp",
+      "size": 74699925,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "343779801cabaf54"
+    },
+    {
+      "id": "L1E30 - Rolling on the River",
+      "title": "Let's Learn English L1E30 - Rolling on the River",
+      "videoUrl": "/shows/L1E30%20-%20Rolling%20on%20the%20River.mp4",
+      "subtitleUrl": "/shows/L1E30%20-%20Rolling%20on%20the%20River.srt",
+      "posterUrl": "/shows/L1E30%20-%20Rolling%20on%20the%20River.webp",
+      "size": 75123378,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "6b1ff42589448df9"
+    },
+    {
+      "id": "L1E31 - Take Me Out to the Ball Game",
+      "title": "Let's Learn English L1E31 - Take Me Out to the Ball Game",
+      "videoUrl": "/shows/L1E31%20-%20Take%20Me%20Out%20to%20the%20Ball%20Game.mp4",
+      "subtitleUrl": "/shows/L1E31%20-%20Take%20Me%20Out%20to%20the%20Ball%20Game.srt",
+      "posterUrl": "/shows/L1E31%20-%20Take%20Me%20Out%20to%20the%20Ball%20Game.webp",
+      "size": 76287888,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "4076f146a923eb95"
+    },
+    {
+      "id": "L1E32 - Welcome to the Treehouse",
+      "title": "Let's Learn English L1E32 - Welcome to the Treehouse",
+      "videoUrl": "/shows/L1E32%20-%20Welcome%20to%20the%20Treehouse.mp4",
+      "subtitleUrl": "/shows/L1E32%20-%20Welcome%20to%20the%20Treehouse.srt",
+      "posterUrl": "/shows/L1E32%20-%20Welcome%20to%20the%20Treehouse.webp",
+      "size": 75238848,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "e3d449c958048b6d"
+    },
+    {
+      "id": "L1E33 - Learning Americas Sport",
+      "title": "Let's Learn English L1E33 - Learning Americas Sport",
+      "videoUrl": "/shows/L1E33%20-%20Learning%20Americas%20Sport.mp4",
+      "subtitleUrl": "/shows/L1E33%20-%20Learning%20Americas%20Sport.srt",
+      "posterUrl": "/shows/L1E33%20-%20Learning%20Americas%20Sport.webp",
+      "size": 66502994,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "50d0f6c96f125bd2"
+    },
+    {
+      "id": "L1E34 - What Will I Do",
+      "title": "Let's Learn English L1E34 - What Will I Do",
+      "videoUrl": "/shows/L1E34%20-%20What%20Will%20I%20Do.mp4",
+      "subtitleUrl": "/shows/L1E34%20-%20What%20Will%20I%20Do.srt",
+      "posterUrl": "/shows/L1E34%20-%20What%20Will%20I%20Do.webp",
+      "size": 97750120,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "953019f51ac2969a"
+    },
+    {
+      "id": "L1E35 - Lets Make Dinner",
+      "title": "Let's Learn English L1E35 - Lets Make Dinner",
+      "videoUrl": "/shows/L1E35%20-%20Lets%20Make%20Dinner.mp4",
+      "subtitleUrl": "/shows/L1E35%20-%20Lets%20Make%20Dinner.srt",
+      "posterUrl": "/shows/L1E35%20-%20Lets%20Make%20Dinner.webp",
+      "size": 63891999,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "f4a35317c57cf687"
+    },
+    {
+      "id": "L1E36 - I Can Fix This",
+      "title": "Let's Learn English L1E36 - I Can Fix This",
+      "videoUrl": "/shows/L1E36%20-%20I%20Can%20Fix%20This.mp4",
+      "subtitleUrl": "/shows/L1E36%20-%20I%20Can%20Fix%20This.srt",
+      "posterUrl": "/shows/L1E36%20-%20I%20Can%20Fix%20This.webp",
+      "size": 58410387,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "d8963b5bb7a69d45"
+    },
+    {
+      "id": "L1E37 - Let's Agree to Disagree",
+      "title": "Let's Learn English L1E37 - Let's Agree to Disagree",
+      "videoUrl": "/shows/L1E37%20-%20Let's%20Agree%20to%20Disagree.mp4",
+      "subtitleUrl": "/shows/L1E37%20-%20Let's%20Agree%20to%20Disagree.srt",
+      "posterUrl": "/shows/L1E37%20-%20Let's%20Agree%20to%20Disagree.webp",
+      "size": 58148479,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "1512120a71366a23"
+    },
+    {
+      "id": "L1E38 - She's My Best Friend",
+      "title": "Let's Learn English L1E38 - She's My Best Friend",
+      "videoUrl": "/shows/L1E38%20-%20She's%20My%20Best%20Friend.mp4",
+      "subtitleUrl": "/shows/L1E38%20-%20She's%20My%20Best%20Friend.srt",
+      "posterUrl": "/shows/L1E38%20-%20She's%20My%20Best%20Friend.webp",
+      "size": 58036366,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "0a18fea444a0cd26"
+    },
+    {
+      "id": "L1E39 - It’s Unbelievable",
+      "title": "Let's Learn English L1E39 - It’s Unbelievable",
+      "videoUrl": "/shows/L1E39%20-%20It%E2%80%99s%20Unbelievable.mp4",
+      "subtitleUrl": "/shows/L1E39%20-%20It%E2%80%99s%20Unbelievable.srt",
+      "posterUrl": "/shows/L1E39%20-%20It%E2%80%99s%20Unbelievable.webp",
+      "size": 60314004,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "543c44e53964cc60"
+    },
+    {
+      "id": "L1E40 - The Woods Are Alive",
+      "title": "Let's Learn English L1E40 - The Woods Are Alive",
+      "videoUrl": "/shows/L1E40%20-%20The%20Woods%20Are%20Alive.mp4",
+      "subtitleUrl": "/shows/L1E40%20-%20The%20Woods%20Are%20Alive.srt",
+      "posterUrl": "/shows/L1E40%20-%20The%20Woods%20Are%20Alive.webp",
+      "size": 59845846,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "826ebcc627b342ef"
+    },
+    {
+      "id": "L1E41 - Teamwork Works Best With a Team",
+      "title": "Let's Learn English L1E41 - Teamwork Works Best With a Team",
+      "videoUrl": "/shows/L1E41%20-%20Teamwork%20Works%20Best%20With%20a%20Team.mp4",
+      "subtitleUrl": "/shows/L1E41%20-%20Teamwork%20Works%20Best%20With%20a%20Team.srt",
+      "posterUrl": "/shows/L1E41%20-%20Teamwork%20Works%20Best%20With%20a%20Team.webp",
+      "size": 58467655,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "b1742e9398f9d3b0"
+    },
+    {
+      "id": "L1E42 - I Was Minding My Own Business",
+      "title": "Let's Learn English L1E42 - I Was Minding My Own Business",
+      "videoUrl": "/shows/L1E42%20-%20I%20Was%20Minding%20My%20Own%20Business.mp4",
+      "subtitleUrl": "/shows/L1E42%20-%20I%20Was%20Minding%20My%20Own%20Business.srt",
+      "posterUrl": "/shows/L1E42%20-%20I%20Was%20Minding%20My%20Own%20Business.webp",
+      "size": 57158268,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "f9f536a6f6f2a89c"
+    },
+    {
+      "id": "L1E43 - Time for Plan B",
+      "title": "Let's Learn English L1E43 - Time for Plan B",
+      "videoUrl": "/shows/L1E43%20-%20Time%20for%20Plan%20B.mp4",
+      "subtitleUrl": "/shows/L1E43%20-%20Time%20for%20Plan%20B.srt",
+      "posterUrl": "/shows/L1E43%20-%20Time%20for%20Plan%20B.webp",
+      "size": 58472544,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "cf32f21d6db1f2d9"
+    },
+    {
+      "id": "L1E44 - Making Healthy Choices",
+      "title": "Let's Learn English L1E44 - Making Healthy Choices",
+      "videoUrl": "/shows/L1E44%20-%20Making%20Healthy%20Choices.mp4",
+      "subtitleUrl": "/shows/L1E44%20-%20Making%20Healthy%20Choices.srt",
+      "posterUrl": "/shows/L1E44%20-%20Making%20Healthy%20Choices.webp",
+      "size": 57597394,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "872ebbd93091ac33"
+    },
+    {
+      "id": "L1E45 - This Land is Your Land",
+      "title": "Let's Learn English L1E45 - This Land is Your Land",
+      "videoUrl": "/shows/L1E45%20-%20This%20Land%20is%20Your%20Land.mp4",
+      "subtitleUrl": "/shows/L1E45%20-%20This%20Land%20is%20Your%20Land.srt",
+      "posterUrl": "/shows/L1E45%20-%20This%20Land%20is%20Your%20Land.webp",
+      "size": 57934161,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "14113b9659fa640c"
+    },
+    {
+      "id": "L1E46 - May I Borrow That",
+      "title": "Let's Learn English L1E46 - May I Borrow That",
+      "videoUrl": "/shows/L1E46%20-%20May%20I%20Borrow%20That.mp4",
+      "subtitleUrl": "/shows/L1E46%20-%20May%20I%20Borrow%20That.srt",
+      "posterUrl": "/shows/L1E46%20-%20May%20I%20Borrow%20That.webp",
+      "size": 58561158,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "d0cc4a4671b6a675"
+    },
+    {
+      "id": "L1E47 - How Can I help",
+      "title": "Let's Learn English L1E47 - How Can I help",
+      "videoUrl": "/shows/L1E47%20-%20How%20Can%20I%20help.mp4",
+      "subtitleUrl": "/shows/L1E47%20-%20How%20Can%20I%20help.srt",
+      "posterUrl": "/shows/L1E47%20-%20How%20Can%20I%20help.webp",
+      "size": 58531859,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "da85e0aef1060adf"
+    },
+    {
+      "id": "L1E48 - Have You Ever",
+      "title": "Let's Learn English L1E48 - Have You Ever",
+      "videoUrl": "/shows/L1E48%20-%20Have%20You%20Ever.mp4",
+      "subtitleUrl": "/shows/L1E48%20-%20Have%20You%20Ever.srt",
+      "posterUrl": "/shows/L1E48%20-%20Have%20You%20Ever.webp",
+      "size": 58735732,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "3b9fa8bd8d849e62"
+    },
+    {
+      "id": "L1E49 - Operation Spy",
+      "title": "Let's Learn English L1E49 - Operation Spy",
+      "videoUrl": "/shows/L1E49%20-%20Operation%20Spy.mp4",
+      "subtitleUrl": "/shows/L1E49%20-%20Operation%20Spy.srt",
+      "posterUrl": "/shows/L1E49%20-%20Operation%20Spy.webp",
+      "size": 58557159,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "76dfd41f974b03ac"
+    },
+    {
+      "id": "L1E50 - Back to School",
+      "title": "Let's Learn English L1E50 - Back to School",
+      "videoUrl": "/shows/L1E50%20-%20Back%20to%20School.mp4",
+      "subtitleUrl": "/shows/L1E50%20-%20Back%20to%20School.srt",
+      "posterUrl": "/shows/L1E50%20-%20Back%20to%20School.webp",
+      "size": 57857740,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "429ef5a6d3134883"
+    },
+    {
+      "id": "L1E51 - A Good Habit",
+      "title": "Let's Learn English L1E51 - A Good Habit",
+      "videoUrl": "/shows/L1E51%20-%20A%20Good%20Habit.mp4",
+      "subtitleUrl": "/shows/L1E51%20-%20A%20Good%20Habit.srt",
+      "posterUrl": "/shows/L1E51%20-%20A%20Good%20Habit.webp",
+      "size": 59311998,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "58843ca3f3de4415"
+    },
+    {
+      "id": "L1E52 - Taking Chances",
+      "title": "Let's Learn English L1E52 - Taking Chances",
+      "videoUrl": "/shows/L1E52%20-%20Taking%20Chances.mp4",
+      "subtitleUrl": "/shows/L1E52%20-%20Taking%20Chances.srt",
+      "posterUrl": "/shows/L1E52%20-%20Taking%20Chances.webp",
+      "size": 57960446,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "6d0989c93af5d5e7"
+    },
+    {
+      "id": "L2E01 - Budget Cuts",
+      "title": "Let's Learn English L2E01 - Budget Cuts",
+      "videoUrl": "/shows/L2E01%20-%20Budget%20Cuts.mp4",
+      "subtitleUrl": "/shows/L2E01%20-%20Budget%20Cuts.srt",
+      "posterUrl": "/shows/L2E01%20-%20Budget%20Cuts.webp",
+      "size": 30278377,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "27b3013950bb9a87"
+    },
+    {
+      "id": "L2E02 - The Interview",
+      "title": "Let's Learn English L2E02 - The Interview",
+      "videoUrl": "/shows/L2E02%20-%20The%20Interview.mp4",
+      "subtitleUrl": "/shows/L2E02%20-%20The%20Interview.srt",
+      "posterUrl": "/shows/L2E02%20-%20The%20Interview.webp",
+      "size": 28620766,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "1bf47a6fef7e9dc5"
+    },
+    {
+      "id": "L2E03 - He Said - She Said",
+      "title": "Let's Learn English L2E03 - He Said - She Said",
+      "videoUrl": "/shows/L2E03%20-%20He%20Said%20-%20She%20Said.mp4",
+      "subtitleUrl": "/shows/L2E03%20-%20He%20Said%20-%20She%20Said.srt",
+      "posterUrl": "/shows/L2E03%20-%20He%20Said%20-%20She%20Said.webp",
+      "size": 36497571,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "53254a583f4427cd"
+    },
+    {
+      "id": "L2E04 - Run Away With the Circus!",
+      "title": "Let's Learn English L2E04 - Run Away With the Circus!",
+      "videoUrl": "/shows/L2E04%20-%20Run%20Away%20With%20the%20Circus!.mp4",
+      "subtitleUrl": "/shows/L2E04%20-%20Run%20Away%20With%20the%20Circus!.srt",
+      "posterUrl": "/shows/L2E04%20-%20Run%20Away%20With%20the%20Circus!.webp",
+      "size": 60120418,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "07c69daed9b17ae7"
+    },
+    {
+      "id": "L2E05 - Greatest Vacation of All Time",
+      "title": "Let's Learn English L2E05 - Greatest Vacation of All Time",
+      "videoUrl": "/shows/L2E05%20-%20Greatest%20Vacation%20of%20All%20Time.mp4",
+      "subtitleUrl": "/shows/L2E05%20-%20Greatest%20Vacation%20of%20All%20Time.srt",
+      "posterUrl": "/shows/L2E05%20-%20Greatest%20Vacation%20of%20All%20Time.webp",
+      "size": 29027461,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "670e245789d2974b"
+    },
+    {
+      "id": "L2E06 - Will It Float",
+      "title": "Let's Learn English L2E06 - Will It Float",
+      "videoUrl": "/shows/L2E06%20-%20Will%20It%20Float.mp4",
+      "subtitleUrl": "/shows/L2E06%20-%20Will%20It%20Float.srt",
+      "posterUrl": "/shows/L2E06%20-%20Will%20It%20Float.webp",
+      "size": 38331829,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "f3ed75beaaf46e2b"
+    },
+    {
+      "id": "L2E07 - Tip Your Tour Guide",
+      "title": "Let's Learn English L2E07 - Tip Your Tour Guide",
+      "videoUrl": "/shows/L2E07%20-%20Tip%20Your%20Tour%20Guide.mp4",
+      "subtitleUrl": "/shows/L2E07%20-%20Tip%20Your%20Tour%20Guide.srt",
+      "posterUrl": "/shows/L2E07%20-%20Tip%20Your%20Tour%20Guide.webp",
+      "size": 59632540,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "b6c439b69c8932b5"
+    },
+    {
+      "id": "L2E08 - The Best Barbeque",
+      "title": "Let's Learn English L2E08 - The Best Barbeque",
+      "videoUrl": "/shows/L2E08%20-%20The%20Best%20Barbeque.mp4",
+      "subtitleUrl": "/shows/L2E08%20-%20The%20Best%20Barbeque.srt",
+      "posterUrl": "/shows/L2E08%20-%20The%20Best%20Barbeque.webp",
+      "size": 35971543,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "7bc1c11d9de31177"
+    },
+    {
+      "id": "L2E09 - Pets Are Family, Too!",
+      "title": "Let's Learn English L2E09 - Pets Are Family, Too!",
+      "videoUrl": "/shows/L2E09%20-%20Pets%20Are%20Family%2C%20Too!.mp4",
+      "subtitleUrl": "/shows/L2E09%20-%20Pets%20Are%20Family%2C%20Too!.srt",
+      "posterUrl": "/shows/L2E09%20-%20Pets%20Are%20Family%2C%20Too!.webp",
+      "size": 53001806,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "6d9504bf542cf094"
+    },
+    {
+      "id": "L2E10 - Visit to Peru",
+      "title": "Let's Learn English L2E10 - Visit to Peru",
+      "videoUrl": "/shows/L2E10%20-%20Visit%20to%20Peru.mp4",
+      "subtitleUrl": "/shows/L2E10%20-%20Visit%20to%20Peru.srt",
+      "posterUrl": "/shows/L2E10%20-%20Visit%20to%20Peru.webp",
+      "size": 38065019,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "6bedc65f7f3a2d56"
+    },
+    {
+      "id": "L2E11 - The Big Snow",
+      "title": "Let's Learn English L2E11 - The Big Snow",
+      "videoUrl": "/shows/L2E11%20-%20The%20Big%20Snow.mp4",
+      "subtitleUrl": "/shows/L2E11%20-%20The%20Big%20Snow.srt",
+      "posterUrl": "/shows/L2E11%20-%20The%20Big%20Snow.webp",
+      "size": 34440626,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "250c10087745e55e"
+    },
+    {
+      "id": "L2E12 - Run! Bees!",
+      "title": "Let's Learn English L2E12 - Run! Bees!",
+      "videoUrl": "/shows/L2E12%20-%20Run!%20Bees!.mp4",
+      "subtitleUrl": "/shows/L2E12%20-%20Run!%20Bees!.srt",
+      "posterUrl": "/shows/L2E12%20-%20Run!%20Bees!.webp",
+      "size": 29736030,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "cf63f32514ea7a6a"
+    },
+    {
+      "id": "L2E13 - Save the Bees!",
+      "title": "Let's Learn English L2E13 - Save the Bees!",
+      "videoUrl": "/shows/L2E13%20-%20Save%20the%20Bees!.mp4",
+      "subtitleUrl": "/shows/L2E13%20-%20Save%20the%20Bees!.srt",
+      "posterUrl": "/shows/L2E13%20-%20Save%20the%20Bees!.webp",
+      "size": 32951065,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "de02e3b75919dc3b"
+    },
+    {
+      "id": "L2E14 - Made for Each Other",
+      "title": "Let's Learn English L2E14 - Made for Each Other",
+      "videoUrl": "/shows/L2E14%20-%20Made%20for%20Each%20Other.mp4",
+      "subtitleUrl": "/shows/L2E14%20-%20Made%20for%20Each%20Other.srt",
+      "posterUrl": "/shows/L2E14%20-%20Made%20for%20Each%20Other.webp",
+      "size": 30738222,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "fc12434fd9462716"
+    },
+    {
+      "id": "L2E15 - Before and After",
+      "title": "Let's Learn English L2E15 - Before and After",
+      "videoUrl": "/shows/L2E15%20-%20Before%20and%20After.mp4",
+      "subtitleUrl": "/shows/L2E15%20-%20Before%20and%20After.srt",
+      "posterUrl": "/shows/L2E15%20-%20Before%20and%20After.webp",
+      "size": 39075558,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "a847ac5a12b95528"
+    },
+    {
+      "id": "L2E16 - Find Your Joy!",
+      "title": "Let's Learn English L2E16 - Find Your Joy!",
+      "videoUrl": "/shows/L2E16%20-%20Find%20Your%20Joy!.mp4",
+      "subtitleUrl": "/shows/L2E16%20-%20Find%20Your%20Joy!.srt",
+      "posterUrl": "/shows/L2E16%20-%20Find%20Your%20Joy!.webp",
+      "size": 28870530,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "bea732e32fbb3bbe"
+    },
+    {
+      "id": "L2E17 - Flour Baby, Part 1",
+      "title": "Let's Learn English L2E17 - Flour Baby, Part 1",
+      "videoUrl": "/shows/L2E17%20-%20Flour%20Baby%2C%20Part%201.mp4",
+      "subtitleUrl": "/shows/L2E17%20-%20Flour%20Baby%2C%20Part%201.srt",
+      "posterUrl": "/shows/L2E17%20-%20Flour%20Baby%2C%20Part%201.webp",
+      "size": 25501902,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "bcb284bc0e16c7f2"
+    },
+    {
+      "id": "L2E18 - Flour Baby, Part 2",
+      "title": "Let's Learn English L2E18 - Flour Baby, Part 2",
+      "videoUrl": "/shows/L2E18%20-%20Flour%20Baby%2C%20Part%202.mp4",
+      "subtitleUrl": "/shows/L2E18%20-%20Flour%20Baby%2C%20Part%202.srt",
+      "posterUrl": "/shows/L2E18%20-%20Flour%20Baby%2C%20Part%202.webp",
+      "size": 30066026,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "a00773c5448d4a24"
+    },
+    {
+      "id": "L2E19 - Movie Night",
+      "title": "Let's Learn English L2E19 - Movie Night",
+      "videoUrl": "/shows/L2E19%20-%20Movie%20Night.mp4",
+      "subtitleUrl": "/shows/L2E19%20-%20Movie%20Night.srt",
+      "posterUrl": "/shows/L2E19%20-%20Movie%20Night.webp",
+      "size": 18310720,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "e45931faaffcfbdc"
+    },
+    {
+      "id": "L2E20 - The Test Drive",
+      "title": "Let's Learn English L2E20 - The Test Drive",
+      "videoUrl": "/shows/L2E20%20-%20The%20Test%20Drive.mp4",
+      "subtitleUrl": "/shows/L2E20%20-%20The%20Test%20Drive.srt",
+      "posterUrl": "/shows/L2E20%20-%20The%20Test%20Drive.webp",
+      "size": 42849012,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "f277509ffe8b159b"
+    },
+    {
+      "id": "L2E21 - It Speaks to Me",
+      "title": "Let's Learn English L2E21 - It Speaks to Me",
+      "videoUrl": "/shows/L2E21%20-%20It%20Speaks%20to%20Me.mp4",
+      "subtitleUrl": "/shows/L2E21%20-%20It%20Speaks%20to%20Me.srt",
+      "posterUrl": "/shows/L2E21%20-%20It%20Speaks%20to%20Me.webp",
+      "size": 34782333,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "24fd790993330bdf"
+    },
+    {
+      "id": "L2E22 - Trash to Treasure, Part 2",
+      "title": "Let's Learn English L2E22 - Trash to Treasure, Part 2",
+      "videoUrl": "/shows/L2E22%20-%20Trash%20to%20Treasure%2C%20Part%202.mp4",
+      "subtitleUrl": "/shows/L2E22%20-%20Trash%20to%20Treasure%2C%20Part%202.srt",
+      "posterUrl": "/shows/L2E22%20-%20Trash%20to%20Treasure%2C%20Part%202.webp",
+      "size": 33434729,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "f7345805f611e9ac"
+    },
+    {
+      "id": "L2E23 - Rock Star",
+      "title": "Let's Learn English L2E23 - Rock Star",
+      "videoUrl": "/shows/L2E23%20-%20Rock%20Star.mp4",
+      "subtitleUrl": "/shows/L2E23%20-%20Rock%20Star.srt",
+      "posterUrl": "/shows/L2E23%20-%20Rock%20Star.webp",
+      "size": 34279603,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "a79b5dde2c0751e3"
+    },
+    {
+      "id": "L2E24 - I Feel Super!",
+      "title": "Let's Learn English L2E24 - I Feel Super!",
+      "videoUrl": "/shows/L2E24%20-%20I%20Feel%20Super!.mp4",
+      "subtitleUrl": "/shows/L2E24%20-%20I%20Feel%20Super!.srt",
+      "posterUrl": "/shows/L2E24%20-%20I%20Feel%20Super!.webp",
+      "size": 34127348,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "4dad327fa2b40fc7"
+    },
+    {
+      "id": "L2E25 - Only Human",
+      "title": "Let's Learn English L2E25 - Only Human",
+      "videoUrl": "/shows/L2E25%20-%20Only%20Human.mp4",
+      "subtitleUrl": "/shows/L2E25%20-%20Only%20Human.srt",
+      "posterUrl": "/shows/L2E25%20-%20Only%20Human.webp",
+      "size": 39138730,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "b1b8d01eae944367"
+    },
+    {
+      "id": "L2E26 - Look-alikes",
+      "title": "Let's Learn English L2E26 - Look-alikes",
+      "videoUrl": "/shows/L2E26%20-%20Look-alikes.mp4",
+      "subtitleUrl": "/shows/L2E26%20-%20Look-alikes.srt",
+      "posterUrl": "/shows/L2E26%20-%20Look-alikes.webp",
+      "size": 32894367,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "2f645b34c14d6caa"
+    },
+    {
+      "id": "L2E27 - Fish out of Water",
+      "title": "Let's Learn English L2E27 - Fish out of Water",
+      "videoUrl": "/shows/L2E27%20-%20Fish%20out%20of%20Water.mp4",
+      "subtitleUrl": "/shows/L2E27%20-%20Fish%20out%20of%20Water.srt",
+      "posterUrl": "/shows/L2E27%20-%20Fish%20out%20of%20Water.webp",
+      "size": 37538973,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "18263f2a28d3e6c6"
+    },
+    {
+      "id": "L2E28 - For the Birds",
+      "title": "Let's Learn English L2E28 - For the Birds",
+      "videoUrl": "/shows/L2E28%20-%20For%20the%20Birds.mp4",
+      "subtitleUrl": "/shows/L2E28%20-%20For%20the%20Birds.srt",
+      "posterUrl": "/shows/L2E28%20-%20For%20the%20Birds.webp",
+      "size": 37613285,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "56ab5a74266e7b8d"
+    },
+    {
+      "id": "L2E29 - Where There's Smoke",
+      "title": "Let's Learn English L2E29 - Where There's Smoke",
+      "videoUrl": "/shows/L2E29%20-%20Where%20There's%20Smoke.mp4",
+      "subtitleUrl": "/shows/L2E29%20-%20Where%20There's%20Smoke.srt",
+      "posterUrl": "/shows/L2E29%20-%20Where%20There's%20Smoke.webp",
+      "size": 37734995,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "e623c4ed6ae8eceb"
+    },
+    {
+      "id": "L2E30 - Dream a Little Dream",
+      "title": "Let's Learn English L2E30 - Dream a Little Dream",
+      "videoUrl": "/shows/L2E30%20-%20Dream%20a%20Little%20Dream.mp4",
+      "subtitleUrl": "/shows/L2E30%20-%20Dream%20a%20Little%20Dream.srt",
+      "posterUrl": "/shows/L2E30%20-%20Dream%20a%20Little%20Dream.webp",
+      "size": 32608872,
+      "cropBottom": 0,
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cueGranularity": "aligned",
+      "subtitleRevision": "19f5f16d44495d16"
     },
     {
       "id": "S01E01 - Pilot",

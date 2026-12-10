@@ -22,7 +22,7 @@ async function scan(dir, into) {
     return;
   }
   for (const name of names) {
-    if (name.startsWith(".") || name.includes("..")) continue;
+    if (name.startsWith(".") || name.includes("/") || name.includes("\\")) continue;
     const ext = path.extname(name).toLowerCase();
     const stem = name.slice(0, -ext.length);
     const full = path.join(dir, name);
