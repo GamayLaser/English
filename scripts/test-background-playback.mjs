@@ -90,3 +90,9 @@ test('refused foreground claim never restarts DOM audio while native retains own
  const {c,m,bridge}=fixture();await c.start(m,[item('a')],0);await c.detach(m);const native={...c.state,sequence:5};bridge.takeForeground=async()=>native;
  assert.equal(await c.attach(m,'a'),false);assert.equal(m.paused,true);assert.equal(c.media,null);assert.equal(c.state.owner,'native');
 });
+
+test('cancelled pause acknowledgement restores its matching foreground player, never a newer session',async()=>{
+ const {c,m}=fixture();await c.start(m,[item('a')],0);const id=c.state.sessionId;c.pauseForHandoff(id);
+ assert.equal(await c.resumeCancelledHandoff(id),true);assert.equal(m.paused,false);assert.equal(c.media,m);
+ c.pauseForHandoff(id);await c.start({...m},[item('b')],0);assert.equal(await c.resumeCancelledHandoff(id),false);assert.equal(c.state.items[0].id,'b');
+});
