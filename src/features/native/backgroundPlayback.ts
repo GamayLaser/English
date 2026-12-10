@@ -50,6 +50,9 @@ export function reportPlaybackError(error:unknown){lastError=error instanceof Er
 /** Install after workspace activation. Importing this bridge has no DOM/storage side effects. */
 export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
  if(!isAndroidApp())return ()=>{};
+ const page=window as Window&{__cadencePauseForNative?:(id:string)=>ReturnType<PlaybackController['pauseForHandoff']>};
+ const pauseForNative=(id:string)=>playbackController.pauseForHandoff(id);
+ page.__cadencePauseForNative=pauseForNative;
  let disposed=false;const handles:PluginListenerHandle[]=[];
  const initialActor=learningSnapshot().actorId;
  sessionLearning=null;learningOwner=undefined;creditedEnds.clear();
@@ -92,5 +95,5 @@ export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
   else if(!activityPaused) reclaim();
  };
  document.addEventListener('visibilitychange',visibility);
- return ()=>{disposed=true;unsubscribe();document.removeEventListener('visibilitychange',visibility);for(const h of handles)void h.remove();};
+ return ()=>{disposed=true;if(page.__cadencePauseForNative===pauseForNative)delete page.__cadencePauseForNative;unsubscribe();document.removeEventListener('visibilitychange',visibility);for(const h of handles)void h.remove();};
 }

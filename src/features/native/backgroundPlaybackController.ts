@@ -14,6 +14,12 @@ export class PlaybackController {
  private serial<T>(work:()=>Promise<T>):Promise<T>{ const result=this.queue.then(work);this.queue=result.catch(()=>{});return result; }
  accept(s:PlaybackState){const terminal=s.sessionId===''&&Boolean(this.state.sessionId)&&s.endedSessionId===this.state.sessionId;if((s.sessionId!==this.state.sessionId&&!terminal) || s.sequence<this.state.sequence)return false;if(terminal)++this.generation;this.state=s;if((s.owner==='native'||terminal)&&this.media){const old=this.media;this.media=null;old.pause();}this.onSnapshot(s);return true;}
  hydrate(s:PlaybackState){if(!this.state.sessionId){this.state=s;this.onSnapshot(s);}}
+ pauseForHandoff(sessionId:string){
+  if(sessionId!==this.state.sessionId||this.state.owner!=='web')return null;
+  ++this.generation;const media=this.media;this.media=null;
+  if(media){this.state={...this.state,position:media.currentTime,rate:media.playbackRate};media.pause();}
+  return {sessionId,position:this.state.position,rate:this.state.rate,paused:media?media.paused:true};
+ }
  async start(media:PlaybackMedia,items:PlaybackTrack[],index:number,options:Pick<PlaybackState,'loop'|'autoAdvance'>={}){
   const generation=++this.generation;const previous=this.state.sessionId;const old=this.media;this.media=null;old?.pause();this.media=media;
   this.state={...idlePlayback(),sessionId:`web-${Date.now()}-${generation}-${Math.random().toString(36).slice(2)}`,items,index,position:media.currentTime,duration:Number.isFinite(media.duration)?media.duration:0,rate:media.playbackRate,playing:true,autoAdvance:false,...options};
@@ -35,7 +41,7 @@ export class PlaybackController {
  async attach(media:PlaybackMedia,id:string){
   if(!this.canAttach||this.state.owner!=='native'||this.state.items[this.state.index]?.id!==id)return false;
   const generation=this.generation;const sessionId=this.state.sessionId;
-  return this.serial(async()=>{if(generation!==this.generation||!this.canAttach)return false;const s=await this.bridge.takeForeground({sessionId});if(generation!==this.generation||s.sessionId!==sessionId||s.items[s.index]?.id!==id)return false;this.accept(s);this.media=media;media.currentTime=s.position;media.playbackRate=s.rate;if(s.playing)await media.play();else media.pause();return true;});
+  return this.serial(async()=>{if(generation!==this.generation||!this.canAttach)return false;const s=await this.bridge.takeForeground({sessionId});if(generation!==this.generation||s.sessionId!==sessionId||s.owner!=='web'||s.items[s.index]?.id!==id)return false;this.accept(s);this.media=media;media.currentTime=s.position;media.playbackRate=s.rate;if(s.playing)await media.play();else media.pause();return true;});
  }
  async navigate(action:'next'|'previous',command:(action:'next'|'previous')=>Promise<PlaybackState>){
   const sessionId=this.state.sessionId;const generation=this.generation;this.navigationTransactions++;
