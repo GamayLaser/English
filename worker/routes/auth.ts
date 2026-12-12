@@ -1,15 +1,18 @@
 import { eq, lt } from "drizzle-orm";
 import { Hono } from "hono";
-import { deleteCookie, setCookie } from "hono/cookie";
+import { deleteCookie } from "hono/cookie";
 import { loginInputSchema, registerInputSchema } from "@shared/schemas";
 import { getDb } from "../db";
 import { sessions, users } from "../db/schema";
 import type { Env } from "../env";
 import { resolveSessionUser, SESSION_COOKIE_NAME } from "../middleware/auth";
 import { generateSessionToken, hashPassword, sha256Hex, verifyPassword } from "../services/crypto";
+import { DEFAULT_ALLOWED_MENUS_JSON, parseAllowedMenus } from "@shared/menus";
+import { getClientIp as readClientIp } from "../services/clientIp";
+import { SESSION_TTL_MS, setSessionCookie } from "../services/sessionCookie";
+import { consumeInviteCode, matchesSharedInvite, normalizeInviteCode, registrationPolicy, releaseInviteCode } from "../services/invites";
 import { isNativeOrigin } from "../middleware/nativeCors";
 
-const SESSION_TTL_MS = 30 * 24 * 60 * 60 * 1000;
 const LOGIN_WINDOW_MS = 15 * 60 * 1000;
 const LOGIN_MAX_FAILS = 5;
 const REGISTER_WINDOW_MS = 60 * 60 * 1000;
@@ -20,10 +23,8 @@ const loginHits = new Map<string, { n: number; until: number }>();
 const registerHits = new Map<string, { n: number; until: number }>();
 let lastSessionCleanupAt = 0;
 
-function getClientIp(c: Parameters<typeof setCookie>[0]): string {
-  const forwarded = c.req.header("x-forwarded-for");
-  if (forwarded) return forwarded.split(",")[0]?.trim() || "unknown";
-  return c.req.header("x-real-ip")?.trim() || "unknown";
+function getClientIp(c: { req: { header: (name: string) => string | undefined } }): string {
+  return readClientIp((name) => c.req.header(name));
 }
 
 function pruneMap(map: Map<string, { n: number; until: number }>, now: number) {
@@ -41,15 +42,20 @@ async function cleanupExpiredSessionsIfDue(db: NonNullable<ReturnType<typeof get
 
 export const authRoutes = new Hono<{ Bindings: Env }>();
 
-function setSessionCookie(c: Parameters<typeof setCookie>[0], token: string) {
-  const isHttps = c.req.url.startsWith("https://");
-  setCookie(c, SESSION_COOKIE_NAME, token, {
-    httpOnly: true,
-    path: "/",
-    sameSite: "Lax",
-    secure: isHttps,
-    maxAge: Math.floor(SESSION_TTL_MS / 1000),
+authRoutes.get("/config", (c) => {
+  const policy = registrationPolicy(c.env);
+  return c.json({
+    authRequired: isAuthRequired(c.env),
+    registrationOpen: policy.open,
+    inviteRequired: policy.inviteRequired,
   });
+});
+
+/** The login gate is on whenever accounts can exist (MySQL configured), unless explicitly disabled. */
+export function isAuthRequired(env: Env): boolean {
+  if (env.AUTH_REQUIRED === "false" || env.AUTH_REQUIRED === "0") return false;
+  if (env.AUTH_REQUIRED === "true" || env.AUTH_REQUIRED === "1") return true;
+  return Boolean(getDb());
 }
 
 authRoutes.get("/me", async (c) => {
@@ -59,10 +65,6 @@ authRoutes.get("/me", async (c) => {
 });
 
 authRoutes.post("/register", async (c) => {
-  if (c.env.ALLOW_OPEN_REGISTRATION === "0") {
-    return c.json({ error: "当前已关闭开放注册，请联系管理员开通账号" }, 403);
-  }
-
   const nowMs = Date.now();
   const ip = getClientIp(c);
   pruneMap(registerHits, nowMs);
@@ -78,9 +80,11 @@ authRoutes.post("/register", async (c) => {
     return c.json({ error: issueMsg || "用户名至少 3 位，密码至少 8 位" }, 400);
   }
 
-  const requiredInvite = c.env.REGISTRATION_INVITE_CODE?.trim();
-  if (requiredInvite && parsed.data.inviteCode !== requiredInvite) {
-    return c.json({ error: "需要有效的邀请码才能注册" }, 403);
+  const policy = registrationPolicy(c.env);
+  const inviteCode = normalizeInviteCode(parsed.data.inviteCode);
+  const rawInvite = parsed.data.inviteCode?.trim() ?? "";
+  if (!rawInvite && policy.inviteRequired) {
+    return c.json({ error: "当前为邀请制注册，请填写管理员提供的邀请码" }, 403);
   }
 
   const db = getDb();
@@ -96,21 +100,33 @@ authRoutes.post("/register", async (c) => {
     return c.json({ error: "该用户名已被注册" }, 409);
   }
 
+  let consumedInvite = false;
+  if (rawInvite && !matchesSharedInvite(c.env, rawInvite)) {
+    consumedInvite = await consumeInviteCode(db, inviteCode);
+    if (!consumedInvite) return c.json({ error: "邀请码无效、已过期或已用完" }, 403);
+  }
+
   const now = new Date();
   const userId = crypto.randomUUID();
   const passwordHash = await hashPassword(parsed.data.password);
 
-  await db.insert(users).values({
-    id: userId,
-    username: parsed.data.username,
-    usernameNormalized: normalized,
-    passwordHash,
-    role: "member",
-    isEnabled: true,
-    allowedMenus: '["cards","practice","reading","listening","writing","wrongbook"]',
-    createdAt: now,
-    updatedAt: now,
-  });
+  try {
+    await db.insert(users).values({
+      id: userId,
+      username: parsed.data.username,
+      usernameNormalized: normalized,
+      passwordHash,
+      role: "member",
+      isEnabled: true,
+      allowedMenus: DEFAULT_ALLOWED_MENUS_JSON,
+      createdAt: now,
+      updatedAt: now,
+    });
+  } catch (error) {
+    if (consumedInvite) await releaseInviteCode(db, inviteCode);
+    const duplicate = /duplicate/i.test(error instanceof Error ? error.message : String(error));
+    return c.json({ error: duplicate ? "该用户名已被注册" : "注册失败，请稍后再试" }, duplicate ? 409 : 500);
+  }
 
   registerHits.set(ip, {
     n: (regHit && regHit.until > nowMs ? regHit.n : 0) + 1,
@@ -136,7 +152,7 @@ authRoutes.post("/register", async (c) => {
         id: userId,
         username: parsed.data.username,
         role: "member" as const,
-        allowedMenus: ["cards", "practice", "reading", "listening", "writing", "wrongbook"],
+        allowedMenus: parseAllowedMenus(DEFAULT_ALLOWED_MENUS_JSON),
       },
     },
     201,
@@ -199,7 +215,7 @@ authRoutes.post("/login", async (c) => {
       id: current.id,
       username: current.username,
       role: current.role,
-      allowedMenus: JSON.parse(current.allowedMenus) as string[],
+      allowedMenus: parseAllowedMenus(current.allowedMenus),
     } };
   });
   if ("error" in result) {

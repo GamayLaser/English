@@ -1,6 +1,7 @@
 import { Capacitor } from "@capacitor/core";
 import { Directory, Filesystem } from "@capacitor/filesystem";
 import { isNativeApp, resolveApiUrl } from "../native/nativeApp";
+import { signMediaUrl } from "./mediaTicketState";
 import { normalizeRemoteKey, offlineDownloadPath } from "./offlineMediaKey";
 import { cacheHealthFromStatError } from "./offlineView";
 
@@ -109,7 +110,7 @@ async function downloadFile({
   const localPath = `offline-media/${module}/${fileKey}.${ext}`;
   // A stable temporary path lets a retry remove an interrupted transfer from a closed App.
   const temporaryPath = `${localPath}.part-download`;
-  const downloadUrl = resolveApiUrl(offlineDownloadPath(remoteUrl));
+  const downloadUrl = signMediaUrl(resolveApiUrl(offlineDownloadPath(remoteUrl)));
 
   let listenerHandle: { remove: () => Promise<void> } | null = null;
   let finalized = false;

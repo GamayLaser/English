@@ -54,12 +54,48 @@ export const aiChatInputSchema = z.object({
   responseFormat: z.enum(["json_object"]).nullable().optional().default(null),
 });
 
+const allowedMenusSchema = z.array(z.string().trim().min(1).max(32)).max(32);
+
+export const adminCreateUserSchema = z.object({
+  username: z.string().trim().min(3).max(64),
+  password: z.string().min(8).max(256).refine(isStrongEnoughPassword, {
+    message: "密码过于简单，请换一个更复杂的密码",
+  }),
+  role: z.enum(["admin", "member"]).optional().default("member"),
+  allowedMenus: allowedMenusSchema.optional(),
+}).strict();
+
+export const adminCreateInviteSchema = z.object({
+  maxUses: z.number().int().min(1).max(500).optional().default(1),
+  expiresInDays: z.number().int().min(0).max(365).optional().default(14),
+  note: z.string().trim().max(120).optional().default(""),
+  count: z.number().int().min(1).max(20).optional().default(1),
+}).strict();
+
+export type AdminInviteSummary = {
+  code: string;
+  note: string;
+  maxUses: number;
+  usedCount: number;
+  disabled: boolean;
+  expiresAt: string | null;
+  lastUsedAt: string | null;
+  createdAt: string;
+};
+
+export type AuthConfig = {
+  authRequired: boolean;
+  registrationOpen: boolean;
+  inviteRequired: boolean;
+};
+
 export const adminUpdateUserSchema = z.object({
   isEnabled: z.boolean().optional(),
   role: z.enum(["admin", "member"]).optional(),
   password: z.string().min(8).max(256).refine(isStrongEnoughPassword, {
     message: "密码过于简单，请换一个更复杂的密码",
   }).optional(),
+  allowedMenus: allowedMenusSchema.optional(),
 }).strict().refine(value => Object.values(value).some(item => item !== undefined), {
   message: "至少提供一项用户状态、权限或新密码",
 });
@@ -74,6 +110,7 @@ export type AdminUserSummary = {
   lastActiveAt: string | null;
   lastSyncAt: string | null;
   recordCount: number;
+  allowedMenus: string[];
 };
 
 export type UserProfile = {

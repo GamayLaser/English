@@ -36,7 +36,7 @@ import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
 import { resolveMediaUrl } from "../features/media/mediaUrl";
 import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
-import { nextPlaybackRate, PLAYBACK_RATES } from "../features/media/playbackRates";
+import { loadStoredPlaybackRate, nextPlaybackRate, useApplyPlaybackRate } from "../features/media/playbackRates";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { useCadenceBackStep } from "../features/navigation/cadenceBackStack";
 import { workspaceStorage } from "../features/persistence/privateWorkspaceStore";
@@ -66,8 +66,7 @@ function loadCompletedSet(key: string): Set<string> {
 }
 
 function loadCourseRate(): number {
-  const raw = Number(workspaceStorage.getItem(RATE_KEY));
-  return PLAYBACK_RATES.some((r) => Math.abs(r - raw) < 0.02) ? raw : 1;
+  return loadStoredPlaybackRate(workspaceStorage, RATE_KEY);
 }
 
 function loadCourseFontIdx(): number {
@@ -375,9 +374,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
     });
   }, [audioSrc, togglePlay]);
 
-  useEffect(() => {
-    if (audioRef.current) audioRef.current.playbackRate = speed;
-  }, [speed, audioSrc]);
+  useApplyPlaybackRate(audioRef, speed, audioSrc);
 
   const handleTimeUpdate = useCallback(
     (t: number) => {
@@ -834,7 +831,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
                                 >
                                   <span className="min-w-0 flex-1 truncate" lang="en">{item.title}</span>
                                   {item.status && item.status !== "ready" ? (
-                                    <span className="shrink-0 text-[10px] opacity-60">{STATUS_LABELS[item.status]}</span>
+                                    <span className="shrink-0 text-[11px] opacity-60">{STATUS_LABELS[item.status]}</span>
                                   ) : isDone ? (
                                     <span className="shrink-0 inline-flex" style={{ color: c.success }}><CheckIcon size={12} /></span>
                                   ) : null}

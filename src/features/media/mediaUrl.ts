@@ -1,5 +1,6 @@
 import { resolveApiUrl } from "../native/nativeApp";
 import { getOfflineMediaUri } from "./offlineMediaStore";
+import { signMediaUrl } from "./mediaTicketState";
 
 let mediaBase = "";
 
@@ -30,5 +31,5 @@ export function resolveMediaUrl(url: string | null | undefined): string {
   const clean = path.split("?")[0];
   if (!STREAMED.some((pattern) => pattern.test(clean))) return resolveApiUrl(path);
   if (mediaBase) return `${mediaBase}${clean}`;
-  return resolveApiUrl(`/api/media${clean}`);
+  return signMediaUrl(resolveApiUrl(`/api/media${clean}`));
 }

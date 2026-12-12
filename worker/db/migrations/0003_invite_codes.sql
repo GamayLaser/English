@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS invite_codes (
+  code VARCHAR(64) PRIMARY KEY,
+  note VARCHAR(255) NOT NULL DEFAULT '',
+  max_uses INT NOT NULL DEFAULT 1,
+  used_count INT NOT NULL DEFAULT 0,
+  disabled BOOLEAN NOT NULL DEFAULT FALSE,
+  expires_at DATETIME(3) NULL,
+  last_used_at DATETIME(3) NULL,
+  created_by VARCHAR(64) NULL,
+  created_at DATETIME(3) NOT NULL
+);

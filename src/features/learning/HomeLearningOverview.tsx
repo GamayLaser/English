@@ -77,7 +77,7 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
             <div className="flex gap-1.5" aria-label="本周学习记录，周一至周日">
               {Array.from({length:7},(_,index)=>{
                 const date=periodBounds(now,"week").start+index*86400000,key=dayKey(date),done=week.daily[key]?.done,isToday=key===dayKey(now);
-                return <span key={key} title={`${key}${done?" 已学过":""}`} aria-label={`${key}${done?" 已完成学习":""}`} className="grid size-7 place-items-center rounded-full text-[10px] font-semibold transition-colors" style={{background:done?c.accent:c.card,color:done?c.accentFg:isToday?c.accent:c.fgMuted,border:`1.5px solid ${isToday?c.accent:done?c.accent:c.borderSub}`}}>{done?<CheckIcon size={13} />:["一","二","三","四","五","六","日"][index]}</span>;
+                return <span key={key} title={`${key}${done?" 已学过":""}`} aria-label={`${key}${done?" 已完成学习":""}`} className="grid size-7 place-items-center rounded-full text-[11px] font-semibold transition-colors" style={{background:done?c.accent:c.card,color:done?c.accentFg:isToday?c.accent:c.fgMuted,border:`1.5px solid ${isToday?c.accent:done?c.accent:c.borderSub}`}}>{done?<CheckIcon size={13} />:["一","二","三","四","五","六","日"][index]}</span>;
               })}
             </div>
           </div>
@@ -91,8 +91,8 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
           <span aria-hidden="true" className="grid size-10 shrink-0 place-items-center rounded-xl" style={{background:c.accent,color:c.accentFg}}>{navigationIcons.listening}</span>
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-full px-2 py-0.5 text-[10px] font-semibold" style={{background:c.accent,color:c.accentFg}}>核心主课</span>
-              <span className="text-[10px] font-semibold tracking-[.14em]" style={{color:c.accent}}>AMERICAN ENGLISH</span>
+              <span className="rounded-full px-2 py-0.5 text-[11px] font-semibold" style={{background:c.accent,color:c.accentFg}}>核心主课</span>
+              <span className="text-[11px] font-semibold tracking-[.14em]" style={{color:c.accent}}>AMERICAN ENGLISH</span>
             </div>
             <h2 className="mt-1 text-base sm:text-lg font-semibold" style={{color:c.fg}}>赖世雄美语（初级 · 中级 · 高级）</h2>
             <p className="mt-0.5 text-xs leading-relaxed" style={{color:c.fgMuted}}>系统打底的核心课程：原声精听、逐句跟读与配套听写。</p>
@@ -119,16 +119,16 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
               <div className="flex items-center justify-between gap-1.5">
                 <span aria-hidden="true" className="grid size-8 sm:size-9 place-items-center rounded-xl transition-transform duration-200 group-hover:scale-105" style={{background:c.accentDim,color:c.accent}}>{navigationIcons[ICON_KEYS[module]]}</span>
                 {done ? (
-                  <span className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold" style={{background:c.successDim,color:c.success}}><CheckIcon size={10} />今日已学</span>
+                  <span className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold" style={{background:c.successDim,color:c.success}}><CheckIcon size={10} />今日已学</span>
                 ) : (
-                  <span className="text-[9px] sm:text-[10px] font-semibold tracking-[.14em]" style={{color:c.fgMuted}}>{copy.en}</span>
+                  <span className="text-[11px] sm:text-[11px] font-semibold tracking-[.14em]" style={{color:c.fgMuted}}>{copy.en}</span>
                 )}
               </div>
               <h3 className="mt-3 text-[15px] sm:text-[17px] font-semibold" style={{color:c.fg}}>{MODULE_LABELS[module]}</h3>
               <p className="mt-1 line-clamp-2 min-h-[34px] text-[11px] sm:text-xs leading-relaxed" style={{color:c.fgMuted}} title={resume?.title}>{resume?.title??copy.hint}</p>
               <div className="mt-auto flex items-end justify-between gap-1 pt-3">
                 <span className="text-[11px] sm:text-xs font-semibold" style={{color:c.accent}}>{resume?`继续${copy.unit}`:copy.action}<span className="inline-block pl-1 transition-transform group-hover:translate-x-0.5" aria-hidden="true">→</span></span>
-                {snapshot.ready && (stats.assessments>0 || stats.seconds>0) && <span className="text-[10px] zen-tnum whitespace-nowrap" style={{color:c.fgMuted}}>{stats.assessments>0?`${stats.assessments} ${module==="translation"?"句":"篇"}`:duration(stats.seconds)}</span>}
+                {snapshot.ready && (stats.assessments>0 || stats.seconds>0) && <span className="text-[11px] zen-tnum whitespace-nowrap" style={{color:c.fgMuted}}>{stats.assessments>0?`${stats.assessments} ${module==="translation"?"句":"篇"}`:duration(stats.seconds)}</span>}
               </div>
             </Link>
           </Card>;
@@ -152,7 +152,7 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
             <div className="min-w-0 flex-1">
               <div className="flex items-center justify-between gap-1">
                 <h3 className="text-sm font-semibold truncate" style={{color:c.fg}}>{item.title}</h3>
-                <span className="text-[10px] font-semibold tracking-[.1em]" style={{color:c.accent}}>→</span>
+                <span className="text-[11px] font-semibold tracking-[.1em]" style={{color:c.accent}}>→</span>
               </div>
               <p className="mt-0.5 text-[11px] truncate" style={{color:c.fgMuted}}>{item.hint}</p>
             </div>
@@ -163,7 +163,7 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
 
     <Card c={c} className="p-4 sm:p-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div><p className="text-[10px] font-semibold tracking-[.16em]" style={{color:c.accent}}>YOUR LEARNING, OVER TIME</p><h2 className="mt-1 text-[17px] font-semibold" style={{color:c.fg,fontFamily:"var(--font-serif)"}}>每一点，都在积累</h2></div>
+        <div><p className="text-[11px] font-semibold tracking-[.16em]" style={{color:c.accent}}>YOUR LEARNING, OVER TIME</p><h2 className="mt-1 text-[17px] font-semibold" style={{color:c.fg,fontFamily:"var(--font-serif)"}}>每一点，都在积累</h2></div>
         <div role="group" aria-label="统计时间范围" className="inline-flex gap-1 rounded-xl p-1" style={{background:c.inputBg}}>
           {(["week","month"] as const).map(value=><button key={value} type="button" aria-pressed={period===value} onClick={()=>{setPeriod(value);setRecordModule(null);}} className="rounded-lg px-4 py-1.5 text-xs font-semibold transition-colors cursor-pointer" style={{background:period===value?c.card:"transparent",color:period===value?c.accent:c.fgMuted,boxShadow:period===value?"0 1px 3px rgba(0,0,0,.05)":undefined}}>{value==="week"?"本周":"本月"}</button>)}
         </div>
@@ -180,7 +180,7 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
             <span className="text-[11px] opacity-40 group-hover:opacity-100 transition-opacity" style={{color:c.accent}} aria-hidden="true">↗</span>
           </div>
           <p className="mt-2 text-[26px] leading-none font-semibold zen-tnum tracking-tight" style={{color:c.fg}}>{snapshot.ready?stat.value:"—"}<span className="ml-1 text-[11px] font-normal tracking-normal" style={{color:c.fgMuted}}>{stat.unit}</span></p>
-          <p className="mt-2 text-[10px] truncate" style={{color:c.fgMuted}}>{stat.hint}</p>
+          <p className="mt-2 text-[11px] truncate" style={{color:c.fgMuted}}>{stat.hint}</p>
         </button>)}
       </div>
       <div className="mt-4 flex flex-col gap-3 border-t pt-4 sm:flex-row sm:items-center sm:justify-between" style={{borderColor:c.borderSub}}>
@@ -197,12 +197,12 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
     </Card>
 
     <Modal c={c} open={recordModule!==null} onClose={closeRecords} label={`${periodLabel}练习记录`} maxWidthClassName="max-w-2xl">
-      <div className="flex items-start justify-between gap-3"><div><p className="text-[10px] tracking-widest" style={{color:c.accent}}>YOUR PRACTICE</p><h2 className="mt-1 text-lg font-semibold" style={{color:c.fg}}>{periodLabel}{recordModule && recordModule!=="all"?MODULE_LABELS[recordModule]:""}记录</h2></div><EnglishButton c={c} variant="ghost" onClick={()=>setRecordModule(null)}>关闭</EnglishButton></div>
+      <div className="flex items-start justify-between gap-3"><div><p className="text-[11px] tracking-widest" style={{color:c.accent}}>YOUR PRACTICE</p><h2 className="mt-1 text-lg font-semibold" style={{color:c.fg}}>{periodLabel}{recordModule && recordModule!=="all"?MODULE_LABELS[recordModule]:""}记录</h2></div><EnglishButton c={c} variant="ghost" onClick={()=>setRecordModule(null)}>关闭</EnglishButton></div>
       <p className="mt-2 text-xs" style={{color:c.fgMuted}}>共 {recent.length} 次独立练习，点击查看首次提交与反馈。</p>
       {recent.length===0?<p className="py-10 text-center text-sm" style={{color:c.fgMuted}}>这里还没有记录。完成一次批改，就会自动留下。</p>:<div className="mt-4 space-y-2">
         {recent.slice(0,recordLimit).map(event=><div key={event.id} className="rounded-xl border p-3" style={{borderColor:c.borderSub}}>
           <button type="button" className="flex w-full items-start justify-between gap-3 text-left cursor-pointer" onClick={()=>setExpanded(expanded?.id===event.id?null:event)} aria-expanded={expanded?.id===event.id}>
-            <div className="min-w-0"><p className="text-[10px]" style={{color:c.fgMuted}}>{MODULE_LABELS[event.module]} · {new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).format(event.occurredAt)}{event.details?.kind==="review"?" · 复习":""}</p><p className="mt-1 line-clamp-2 text-sm font-medium" style={{color:c.fg}}>{event.title}</p></div>
+            <div className="min-w-0"><p className="text-[11px]" style={{color:c.fgMuted}}>{MODULE_LABELS[event.module]} · {new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).format(event.occurredAt)}{event.details?.kind==="review"?" · 复习":""}</p><p className="mt-1 line-clamp-2 text-sm font-medium" style={{color:c.fg}}>{event.title}</p></div>
             <span className="shrink-0 text-sm font-semibold tabular-nums" style={{color:event.verdict==="needs_improvement"?c.fgSub:c.accent}}>{event.score} 分</span>
           </button>
           {expanded?.id===event.id && <div className="mt-3 space-y-3 border-t pt-3 text-xs leading-relaxed" style={{borderColor:c.borderSub,color:c.fgSub}}><p>{event.verdict==="needs_improvement"?"这次有可以改进的地方。":"这次表达已通过。"}</p>{event.details?.prompt&&<p className="whitespace-pre-wrap"><b>题目</b><br/>{event.details.prompt}</p>}{event.details?.answer&&<p className="whitespace-pre-wrap"><b>我的作答</b><br/>{event.details.answer}</p>}{event.details?.feedback&&<p className="whitespace-pre-wrap"><b>反馈</b><br/>{event.details.feedback}</p>}{!event.details&&<p>这是一条较早的评分记录，没有保留完整作答。</p>}</div>}

@@ -21,7 +21,7 @@ import { resolveApiUrl } from "../features/native/nativeApp";
 import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
-import { nextPlaybackRate, PLAYBACK_RATES } from "../features/media/playbackRates";
+import { nextPlaybackRate, useApplyPlaybackRate } from "../features/media/playbackRates";
 import { BILINGUAL_ZH_CLASS, READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import { formatTime, parseSubtitles, type SubtitleCue } from "../features/video/srtParser";
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../features/vocab/vocabMatcher";
@@ -45,7 +45,6 @@ type ShowItem = {
 
 type SubtitleMode = "bilingual" | "en" | "hidden";
 
-const SPEEDS = PLAYBACK_RATES;
 
 function formatBytes(bytes: number): string {
   if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(0)} KB`;
@@ -149,7 +148,7 @@ const TranscriptRow = memo(function TranscriptRow({
                           e.stopPropagation();
                           onRemoveAnnotation(seg.text, seg.startIndex);
                         }}
-                        className="absolute -top-2 -right-1 grid size-3.5 cursor-pointer place-items-center rounded-full text-[10px] leading-none opacity-0 transition-opacity group-hover/ann:opacity-100 focus:opacity-100"
+                        className="absolute -top-2 -right-1 grid size-3.5 cursor-pointer place-items-center rounded-full text-[11px] leading-none opacity-0 transition-opacity group-hover/ann:opacity-100 focus:opacity-100"
                         style={{ background: c.card, border: `1px solid ${c.accent}`, color: c.accent }}
                         aria-label={`删除 ${seg.text} 的释义`}
                       >
@@ -386,11 +385,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     return map;
   }, [cues, vocabMatcher, vocabMastered]);
 
-  useEffect(() => {
-    if (videoRef.current) {
-      videoRef.current.playbackRate = speed;
-    }
-  }, [speed, videoSrc]);
+  useApplyPlaybackRate(videoRef, speed, videoSrc);
 
   const scrollActiveCueToCenter = useCallback((behavior: ScrollBehavior = "smooth") => {
     const container = transcriptScrollRef.current;
@@ -754,7 +749,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         )}
         {toolChip(`字幕 ${subModeLabel}`, cycleSubMode, subMode !== "bilingual")}
         {toolChip(`字号 ${fontStyle.label}`, () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
-        {toolChip(`${speed}×`, () => setSpeed((s) => SPEEDS[(SPEEDS.indexOf(s) + 1) % SPEEDS.length]), speed !== 1)}
+        {toolChip(`${speed}×`, () => setSpeed((s) => nextPlaybackRate(s)), speed !== 1)}
         {toolChip(
           "单句循环",
           () => {
@@ -1162,11 +1157,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
                     {/* Top Badges */}
                     <div className="absolute top-2 inset-x-2 flex items-center justify-between gap-1.5">
-                      <span className="rounded-md bg-black/55 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-white backdrop-blur-sm sm:text-[11px]">
+                      <span className="rounded-md bg-black/55 px-1.5 py-0.5 font-mono text-[11px] font-semibold text-white backdrop-blur-sm sm:text-[11px]">
                         {isSeries ? `美剧 · ${String(idx + 1).padStart(2, "0")}` : "电影"}
                       </span>
                       <span
-                        className="rounded-md px-1.5 py-0.5 text-[10px] font-medium backdrop-blur-sm sm:text-[11px]"
+                        className="rounded-md px-1.5 py-0.5 text-[11px] font-medium backdrop-blur-sm sm:text-[11px]"
                         style={{
                           background: item.subtitleUrl ? "rgba(29, 35, 31, 0.78)" : "rgba(0, 0, 0, 0.55)",
                           color: "#fff",

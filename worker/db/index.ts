@@ -65,6 +65,19 @@ CREATE TABLE IF NOT EXISTS ai_usage_logs (
   CONSTRAINT ai_usage_logs_user_fk FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE SET NULL
 );
 
+CREATE TABLE IF NOT EXISTS invite_codes (
+  code VARCHAR(64) PRIMARY KEY,
+  note VARCHAR(255) NOT NULL DEFAULT '',
+  max_uses INT NOT NULL DEFAULT 1,
+  used_count INT NOT NULL DEFAULT 0,
+  disabled BOOLEAN NOT NULL DEFAULT FALSE,
+  expires_at DATETIME(3) NULL,
+  last_used_at DATETIME(3) NULL,
+  created_by VARCHAR(64) NULL,
+  created_at DATETIME(3) NOT NULL,
+  KEY invite_codes_created_idx (created_at)
+);
+
 CREATE TABLE IF NOT EXISTS learning_events (
   id VARCHAR(96) NOT NULL,
   user_id VARCHAR(64) NOT NULL,

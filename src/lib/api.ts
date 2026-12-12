@@ -1,4 +1,4 @@
-import type { AdminUserSummary, UserProfile } from "@shared/schemas";
+import type { AdminInviteSummary, AdminUserSummary, AuthConfig, UserProfile } from "@shared/schemas";
 import { postAiChat } from "../features/ai/chatRequest";
 import { nativeAuthHeaders, resolveApiUrl, setNativeAuthToken } from "../features/native/nativeApp";
 
@@ -19,7 +19,7 @@ async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
   return (await res.json()) as T;
 }
 
-type HealthInfo = { status: string; runtime: string; cardsCdnUrl: string; mediaCdnUrl?: string };
+type HealthInfo = { status: string; runtime: string; cardsCdnUrl: string; mediaCdnUrl?: string; authRequired?: boolean; mediaAuthRequired?: boolean };
 
 let cachedHealth: HealthInfo | null = null;
 let healthPromise: Promise<HealthInfo> | null = null;
@@ -35,10 +35,11 @@ export const api = {
       if (res.token) setNativeAuthToken(res.token);
       return { user: res.user };
     },
-    register: async (username: string, password: string) => {
+    config: () => requestJson<AuthConfig>("/api/auth/config"),
+    register: async (username: string, password: string, inviteCode?: string) => {
       const res = await requestJson<{ user: UserProfile; token?: string }>("/api/auth/register", {
         method: "POST",
-        body: JSON.stringify({ username, password }),
+        body: JSON.stringify({ username, password, ...(inviteCode?.trim() ? { inviteCode: inviteCode.trim() } : {}) }),
       });
       if (res.token) setNativeAuthToken(res.token);
       return { user: res.user };
@@ -71,7 +72,14 @@ export const api = {
   },
   admin: {
     listUsers: () => requestJson<{ users: AdminUserSummary[] }>("/api/admin/users"),
-    updateUser: (id: string, body: { isEnabled?: boolean; role?: "admin" | "member"; password?: string }) =>
+    createUser: (body: { username: string; password: string; role?: "admin" | "member"; allowedMenus?: string[] }) =>
+      requestJson<{ user: AdminUserSummary }>("/api/admin/users", { method: "POST", body: JSON.stringify(body) }),
+    listInvites: () => requestJson<{ invites: AdminInviteSummary[] }>("/api/admin/invites"),
+    createInvites: (body: { maxUses?: number; expiresInDays?: number; note?: string; count?: number }) =>
+      requestJson<{ invites: AdminInviteSummary[] }>("/api/admin/invites", { method: "POST", body: JSON.stringify(body) }),
+    disableInvite: (code: string) =>
+      requestJson<{ ok: boolean }>(`/api/admin/invites/${encodeURIComponent(code)}`, { method: "DELETE" }),
+    updateUser: (id: string, body: { isEnabled?: boolean; role?: "admin" | "member"; password?: string; allowedMenus?: string[] }) =>
       requestJson<{ ok: boolean }>(`/api/admin/users/${encodeURIComponent(id)}`, {
         method: "PATCH",
         body: JSON.stringify(body),
