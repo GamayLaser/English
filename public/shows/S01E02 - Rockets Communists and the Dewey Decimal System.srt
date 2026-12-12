@@ -124,7 +124,7 @@ Something wrong?
 怎么了？
 
 26
-00:01:35,360 --> 00:01:37,420
+00:01:35,360 --> 00:01:37,410
 How come math is easy for Sheldon and hard for me?
 为什么数学对谢尔顿那么简单，对我却这么难啊？
 
@@ -174,7 +174,7 @@ Tomorrow at lunch, would you mind sitting with your brother?
 明天吃午饭的时候，你能不能陪你弟弟坐一块儿？
 
 36
-00:02:00,660 --> 00:02:01,920
+00:02:00,660 --> 00:02:01,910
 Don't do it, Georgie.
 别答应她，小乔治。
 
@@ -184,7 +184,7 @@ You stay out of this.
 这儿没你的事，少插嘴。
 
 38
-00:02:03,440 --> 00:02:04,920
+00:02:03,440 --> 00:02:04,910
 I ate with him in second grade.
 我二年级的时候陪他吃过一次饭。
 
@@ -249,7 +249,7 @@ I don't know what to tell you, Sheldon.
 我也不知道该跟你说什么了，谢尔顿。
 
 51
-00:02:42,240 --> 00:02:43,220
+00:02:42,240 --> 00:02:43,210
 She said it's your fault.
 她说是你的错。
 
@@ -294,7 +294,7 @@ But it's worth it when point "b" is... The library.
 不过只要乙点是……图书馆，这一切就都值了。
 
 60
-00:03:18,290 --> 00:03:23,090
+00:03:18,290 --> 00:03:23,080
 Home to the original information superhighway, the Dewey decimal system.
 这里有着最早的信息高速公路——杜威十进制图书分类法。
 
@@ -319,7 +319,7 @@ Quantum mechanics? Astronomy?
 量子力学？天文学？
 
 65
-00:03:30,570 --> 00:03:32,110
+00:03:30,570 --> 00:03:32,100
 No, nothing fun today.
 不，今天不找好玩的书。
 
@@ -379,12 +379,12 @@ Don't criticize, condemn or complain."
 不批评，不指责，不抱怨。”
 
 77
-00:04:07,970 --> 00:04:10,530
+00:04:07,970 --> 00:04:10,520
 The three sharpest arrows in my quiver.
 这可是我箭囊里最锋利的三支箭啊。
 
 78
-00:04:10,550 --> 00:04:15,190
+00:04:10,550 --> 00:04:15,180
 Thus began the greatest challenge of my young life.
 就这样，我年少人生中最大的挑战开始了。
 
@@ -494,7 +494,7 @@ On the heels of that successful beta test, I decided to practice the carnegie pr
 ♪ 嘿
 
 100
-00:05:19,820 --> 00:05:22,600
+00:05:19,820 --> 00:05:22,590
 Hello, Billy sparks. Hey, Sheldon.
 你好，比利·斯帕克斯。嗨，谢尔顿。
 
@@ -574,7 +574,7 @@ J'ohh'
 哦……
 
 116
-00:06:17,290 --> 00:06:19,030
+00:06:17,290 --> 00:06:19,020
 Greetings from stall number one.
 一号隔间向你们问好。
 
@@ -599,7 +599,7 @@ Did you watch any sports programs over the weekend?
 你们周末看体育节目了吗？
 
 121
-00:06:36,951 --> 00:06:37,750
+00:06:36,951 --> 00:06:37,740
 ♪ that's what I like about...
 ♪ 这正是我喜欢的……
 
@@ -619,7 +619,7 @@ Can you hear me?
 你们听得见我说话吗？
 
 125
-00:06:46,794 --> 00:06:47,640
+00:06:46,794 --> 00:06:47,630
 ♪ hey! Hey!
 ♪ 嘿！嘿！
 
@@ -664,7 +664,7 @@ How come?
 干嘛重读？
 
 134
-00:07:07,830 --> 00:07:09,410
+00:07:07,830 --> 00:07:09,400
 I clearly missed something.
 我显然漏掉了什么要点。
 
@@ -774,7 +774,7 @@ Baby, you don't have to go to any trouble for me.
 宝贝，你不用为了我这么费心的。
 
 156
-00:08:11,570 --> 00:08:13,230
+00:08:11,570 --> 00:08:13,220
 But I like doing things for you.
 可我喜欢为你做事。
 
@@ -784,7 +784,7 @@ You're a nice lady.
 你是一位很好的女士。
 
 158
-00:08:14,660 --> 00:08:17,140
+00:08:14,660 --> 00:08:17,130
 But if the book's not working... It isn't.
 不过要是那书不管用的话……确实不管用。
 
@@ -794,7 +794,7 @@ But I realized if I find the other people who checked out the book, they'd be lo
 但我意识到，如果我找到其他借过这本书的人，他们肯定也在找朋友。
 
 160
-00:08:22,660 --> 00:08:25,020
+00:08:22,660 --> 00:08:25,010
 That's really smart.
 这想法真聪明。
 
@@ -814,17 +814,17 @@ I'm as surprised as you are.
 ♪ 哦，哦哦，哦
 
 164
-00:08:32,740 --> 00:08:34,840
+00:08:32,740 --> 00:08:34,830
 Excuse me, Ms. Ingram?
 打扰一下，请问是英格拉姆女士吗？
 
 165
-00:08:34,860 --> 00:08:36,960
+00:08:34,860 --> 00:08:36,950
 Sheldon, it's recess.
 谢尔顿，现在是课间休息。
 
 166
-00:08:36,980 --> 00:08:38,960
+00:08:36,980 --> 00:08:38,950
 Go outside, see what it's like.
 到外头去透透气，看看外面的世界。
 
@@ -854,7 +854,7 @@ Oh.
 哦。
 
 172
-00:08:53,080 --> 00:08:55,060
+00:08:53,080 --> 00:08:55,050
 Well, that was a long time ago.
 唉，那都是很久以前的事了。
 
@@ -869,12 +869,12 @@ With a friend? Friend.
 跟朋友吗？ 算是“朋友”吧。
 
 175
-00:09:00,000 --> 00:09:03,760
+00:09:00,000 --> 00:09:03,750
 Ha! I gave that man three years of my life and my innocence.
 呵！我把三年的青春和我的纯真都给了那个男人。
 
 176
-00:09:03,780 --> 00:09:05,260
+00:09:03,780 --> 00:09:05,250
 I don't know what that means.
 我不明白那是什么意思。
 
@@ -979,7 +979,7 @@ Because Victoria macelroy is not a man!
 因为维多利亚·麦克尔罗伊不是个男人！
 
 197
-00:10:08,150 --> 00:10:10,570
+00:10:08,150 --> 00:10:10,560
 Soto be clear, you're not interested in making friends?
 那明确一下，您对交朋友没有兴趣？
 
@@ -1039,7 +1039,7 @@ Two years later, Mr. Givens became the high school principal, which might be why
 两年后，吉文斯先生成为了高中校长，这大概也是麦克尔罗伊女士日后暴饮暴食、病态肥胖的原因。
 
 209
-00:10:55,930 --> 00:10:59,770
+00:10:55,930 --> 00:10:59,760
 I had the brains, I had the charm, and I don't like to brag, but I was pretty easy on the eyes back then.
 我有头脑，有魅力，而且不是我吹牛，当年我长得也挺养眼的。
 
@@ -1059,7 +1059,7 @@ Is that any good?
 那本书有用吗？
 
 213
-00:11:08,220 --> 00:11:09,240
+00:11:08,220 --> 00:11:09,230
 I'm afraid not.
 恐怕没啥用。
 
@@ -1184,7 +1184,7 @@ He did it!
 他真的做到了！
 
 238
-00:12:27,020 --> 00:12:27,960
+00:12:27,020 --> 00:12:27,950
 Our little boy has got a friend.
 咱们的小宝贝交到朋友了！
 
@@ -1224,7 +1224,7 @@ What's up, sweetie? I was wondering when I could continue my rocketry hobby.
 啥事啊，甜心？ 我想问一下，我什么时候能继续我的火箭爱好。
 
 246
-00:12:43,760 --> 00:12:45,620
+00:12:43,760 --> 00:12:45,610
 Uh, Sheldon, we've been through this.
 呃，谢尔顿，这事咱们早就说过了。
 
@@ -1269,7 +1269,7 @@ Ban is lifted.
 禁令解除。
 
 255
-00:13:00,500 --> 00:13:02,350
+00:13:00,500 --> 00:13:02,340
 Mary... It's for his friend.
 玛丽…… 这是为了他朋友。
 
@@ -1279,7 +1279,7 @@ He's got a friend.
 他好不容易交了个朋友。
 
 257
-00:13:04,170 --> 00:13:06,170
+00:13:04,170 --> 00:13:06,160
 Besides, those could have been rats.
 再说了，那些烧死的也可能是大老鼠。
 
@@ -1324,7 +1324,7 @@ He's here!
 他来了！
 
 266
-00:13:34,493 --> 00:13:39,220
+00:13:34,493 --> 00:13:39,210
 Everybody, stay calm! Just a normal day, just a normal dinner. Can I eat in front of the TV?
 大家保持镇定！就当平时一样，吃顿平常的晚饭。 我能在电视机前吃吗？
 
@@ -1469,7 +1469,7 @@ Oh. Well, that's too bad.
 哦，好吧，那真是太遗憾了。
 
 295
-00:14:54,420 --> 00:14:57,300
+00:14:54,420 --> 00:14:57,290
 Thank you, god, for this food, and bless the hands that prepared it.
 感谢主赐予我们食物，保佑烹饪这顿饭的双手。
 
@@ -1504,7 +1504,7 @@ We call it the American war.
 我们管它叫美国战争。
 
 302
-00:15:12,590 --> 00:15:17,990
+00:15:12,590 --> 00:15:17,980
 Hmm. Anyway, after the war, my father was sent to a reeducation camp because he fought on the wrong side.
 唔。总之，战后我父亲被送进了再教育营，因为他站错了阵营。
 
@@ -1519,22 +1519,22 @@ I was trying to be nice.
 我只是想客气点说。
 
 305
-00:15:21,490 --> 00:15:27,970
+00:15:21,490 --> 00:15:27,960
 So, for many years, my mother and my sisters and I were very poor and very often didn't have much to eat.
 所以很多年来，我妈妈、姐妹们和我都过得很穷，常常吃不饱饭。
 
 306
-00:15:27,990 --> 00:15:32,530
+00:15:27,990 --> 00:15:32,520
 Then, when he was released... What'd they teach him at the reeducation camp?
 后来，等他被放出来…… 他们在再教育营里教他什么了？
 
 307
-00:15:32,550 --> 00:15:33,630
+00:15:32,550 --> 00:15:33,620
 How to be a communist.
 教他怎么当一名共产主义者。
 
 308
-00:15:33,650 --> 00:15:35,590
+00:15:33,650 --> 00:15:35,580
 Cool, like in Rambo.
 酷，跟《第一滴血》里一样。
 
@@ -1579,7 +1579,7 @@ There's a happy ending. Huh?
 这不就是大团圆结局嘛，对吧？
 
 317
-00:16:11,130 --> 00:16:14,970
+00:16:11,130 --> 00:16:14,960
 See, kids? When the going gets tough, america provides. It did.
 看见没，孩子们？艰难时刻，美国总会雪中送炭。 确实如此。
 
@@ -1694,7 +1694,7 @@ It's ridiculous.
 太荒唐了。
 
 340
-00:17:32,500 --> 00:17:33,587
+00:17:32,500 --> 00:17:33,580
 Let's just go talk to him.
 咱们直接去跟他谈谈吧。
 
@@ -1704,7 +1704,7 @@ Huh?
 嗯？
 
 342
-00:17:34,060 --> 00:17:36,400
+00:17:34,060 --> 00:17:36,390
 He's just a little, itty-bitty thing.
 他还是个这么一丁点大的小不点儿呢。
 

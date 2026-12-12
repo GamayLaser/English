@@ -1,4 +1,5 @@
 import { PlaybackRouteRequest } from "../features/native/playbackRouteRequest";
+import { shouldRestartSentenceLoop } from "../features/media/sentenceLoop";
 import { useSearchParams } from "react-router";
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
 import { stopPlayback } from "../features/native/backgroundPlayback";
@@ -449,7 +450,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           activeCueIndexRef.current = idx;
           setActiveCueIndex(idx);
         }
-        if (loopSentence && lockedCue && t >= lockedCue.endSec) {
+        if (loopSentence && lockedCue && shouldRestartSentenceLoop(t, lockedCue.startSec, lockedCue.endSec, el.playbackRate)) {
           el.currentTime = lockedCue.startSec;
           void el.play().catch(() => {});
         }
@@ -473,7 +474,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       activeCueIndexRef.current = idx;
       setActiveCueIndex(idx);
     }
-    if (loopSentence && lockedCue && t >= lockedCue.endSec) {
+    if (loopSentence && lockedCue && shouldRestartSentenceLoop(t, lockedCue.startSec, lockedCue.endSec, el.playbackRate)) {
       el.currentTime = lockedCue.startSec;
       void el.play().catch(() => {});
     }

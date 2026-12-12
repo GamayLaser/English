@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "42b38031c79e3725702d3d627748951b69041895764a989933109d4960552c37",
   "duration": 94.067,
-  "content": "EnglishPod.com\nSeriously,\nI don't know why we need to get a new TV.\nHoney, I told you already.\nI can't appreciate the graphics level and detail of the games on my PlayStation 3 on our old TV.\nGood afternoon folks.\nHow can I be of service today?\nI'm looking to upgrade to a newer, bigger television set.\nYou've come to the right place.\nWhat size are you looking for just a normal-sized TV for a living room?\nI see Well, this set here is on sale It's a 46 inch\nHTV screen and it has all the works three HDMI connectors USB VGA and as video ports it even has a DVI port so you can hook up your PC or laptop This is, without a doubt, the complete home theater experience.\nThis is exactly what I need.\nCan you imagine watching movies or playing video games on this thing?\nHoney, I think it's a bit too big.\nI don't even think it will fit in our living room.\nNot to worry.\nWe will deliver and install it in your home.\nIt comes with a wall mount so you can just hang it on the wall like a picture.\nThis is great.\nHow much will this set me back?\nLucky for you, this is the last one we have in stock, so it's half off.\nI'll take it.",
+  "content": "EnglishPod.com\nSeriously,\nI don't know why we need to get a new TV.\nHoney, I told you already.\nI can't appreciate the graphics level and detail of the games on my PlayStation 3 on our old TV.\nGood afternoon folks.\nHow can I be of service today?\nI'm looking to upgrade to a newer, bigger television set.\nYou've come to the right place.\nWhat size are you looking for just a normal-sized TV for a living room?\nI see Well, this set here is on sale It's a 46 inch.\nHTV screen and it has all the works three HDMI connectors USB VGA and as video ports it even has a DVI port so you can hook up your PC or laptop This is, without a doubt, the complete home theater experience.\nThis is exactly what I need.\nCan you imagine watching movies or playing video games on this thing?\nHoney, I think it's a bit too big.\nI don't even think it will fit in our living room.\nNot to worry.\nWe will deliver and install it in your home.\nIt comes with a wall mount so you can just hang it on the wall like a picture.\nThis is great.\nHow much will this set me back?\nLucky for you, this is the last one we have in stock, so it's half off.\nI'll take it.",
   "cues": [
     {
       "id": "englishpod-dialogue-0134-001",
@@ -63,7 +63,7 @@
       "id": "englishpod-dialogue-0134-008",
       "text": "I'm looking to upgrade to a newer, bigger television set.",
       "startSec": 23.1,
-      "endSec": 27.04,
+      "endSec": 27.01,
       "zh": "我想换一台更新、更大的电视。"
     },
     {
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0134-011",
-      "text": "I see Well, this set here is on sale It's a 46 inch",
+      "text": "I see Well, this set here is on sale It's a 46 inch.",
       "startSec": 34.78,
       "endSec": 40.78,
       "zh": "我明白了。嗯，这台正在促销，是 46 英寸的"

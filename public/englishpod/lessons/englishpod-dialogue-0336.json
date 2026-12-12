@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "ef1d10170a2961fbb56f067322f94411f47f7d60a0df75d828245b8031fb6fc0",
   "duration": 65.202,
-  "content": "EnglishPod.com\nWhat are you doing awake?\nI can't sleep.\nBut it's almost midnight.\nExactly.\nI'm too excited for Christmas morning.\nAlso, I thought I heard Santa.\nReally?\nHow do you know it was Santa?\nWell, I heard that naughty boys and girls get coal in their stockings.\nSo I thought I'd be nice and make Santa cookies.\nI even left out some milk I heard someone in the kitchen eating the cookies, so I came downstairs\nHmm.\nWell, I know that Santa won't come down the chimney with you hiding behind the tree spying on him.\nReally?\nReally?\nLet's go back upstairs and get back to bed.\nThat way we can let Santa do his job Then when you wake up, it will be Christmas already.\nOkay\nHey honey, is that you?\nDon't eat all the cookies.\nI want some too!",
+  "content": "EnglishPod.com\nWhat are you doing awake?\nI can't sleep.\nBut it's almost midnight.\nExactly.\nI'm too excited for Christmas morning.\nAlso, I thought I heard Santa.\nReally?\nHow do you know it was Santa?\nWell, I heard that naughty boys and girls get coal in their stockings.\nSo I thought I'd be nice and make Santa cookies.\nI even left out some milk I heard someone in the kitchen eating the cookies, so I came downstairs.\nHmm.\nWell, I know that Santa won't come down the chimney with you hiding behind the tree spying on him.\nReally?\nReally?\nLet's go back upstairs and get back to bed.\nThat way we can let Santa do his job Then when you wake up, it will be Christmas already.\nOkay\nHey honey, is that you?\nDon't eat all the cookies.\nI want some too!",
   "cues": [
     {
       "id": "englishpod-dialogue-0336-001",
@@ -77,7 +77,7 @@
       "id": "englishpod-dialogue-0336-010",
       "text": "Well, I heard that naughty boys and girls get coal in their stockings.",
       "startSec": 21.66,
-      "endSec": 25.36,
+      "endSec": 25.33,
       "zh": "嗯，我听说淘气的孩子会在袜子里收到煤块。"
     },
     {
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0336-012",
-      "text": "I even left out some milk I heard someone in the kitchen eating the cookies, so I came downstairs",
+      "text": "I even left out some milk I heard someone in the kitchen eating the cookies, so I came downstairs.",
       "startSec": 28.52,
       "endSec": 34.28,
       "zh": "我还留了牛奶。我听到有人在厨房吃饼干，就下楼来了。"

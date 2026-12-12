@@ -61,7 +61,7 @@
       "id": "englishpod-podcast-0137-0",
       "paragraphIndex": 0,
       "startSec": 1.92,
-      "endSec": 4.53,
+      "endSec": 4.5,
       "text": "Hello English learners, welcome to EnglishPod.",
       "zh": "各位英语学习者，大家好，欢迎来到 EnglishPod。"
     },
@@ -85,7 +85,7 @@
       "id": "englishpod-podcast-0137-3",
       "paragraphIndex": 0,
       "startSec": 13.66,
-      "endSec": 17.13,
+      "endSec": 17.1,
       "text": "Right, I think, well, so many people use the Internet now and have it.",
       "zh": "对，现在很多人都在用互联网，家里也都装了。"
     },
@@ -93,7 +93,7 @@
       "id": "englishpod-podcast-0137-4",
       "paragraphIndex": 0,
       "startSec": 17.13,
-      "endSec": 23.09,
+      "endSec": 23.06,
       "text": "But it's sometimes a little bit complicated to maybe get a plan, or maybe if you're not too familiar with the terms.",
       "zh": "但有时候办套餐会有点复杂，特别是你对那些术语不太熟的时候。"
     },
@@ -109,7 +109,7 @@
       "id": "englishpod-podcast-0137-6",
       "paragraphIndex": 1,
       "startSec": 25.45,
-      "endSec": 27.19,
+      "endSec": 27.16,
       "text": "So listen out for some of these words today.",
       "zh": "所以今天要注意听这些词。"
     },
@@ -357,7 +357,7 @@
       "id": "englishpod-podcast-0137-37",
       "paragraphIndex": 6,
       "startSec": 145.28,
-      "endSec": 150.07,
+      "endSec": 150.04,
       "text": "Okay, so internet is pretty clear, but broadband you might be asking what the heck can this mean?",
       "zh": "internet 很清楚，但 broadband 你可能会问，这到底是什么意思？"
     },
@@ -373,7 +373,7 @@
       "id": "englishpod-podcast-0137-39",
       "paragraphIndex": 6,
       "startSec": 151.56,
-      "endSec": 153.2,
+      "endSec": 153.19,
       "text": "So broad means wide.",
       "zh": "broad 意思是\"宽的\"。"
     },
@@ -429,7 +429,7 @@
       "id": "englishpod-podcast-0137-46",
       "paragraphIndex": 8,
       "startSec": 164.14,
-      "endSec": 168.12,
+      "endSec": 168.09,
       "text": "That means the bigger the space is the more information can be transferred.",
       "zh": "意思是空间越大，能传输的信息就越多。"
     },
@@ -453,7 +453,7 @@
       "id": "englishpod-podcast-0137-49",
       "paragraphIndex": 8,
       "startSec": 170.98,
-      "endSec": 173.18,
+      "endSec": 173.15,
       "text": "Before broadband we had dial-up.",
       "zh": "在宽带之前，我们用的是拨号上网。"
     },
@@ -493,7 +493,7 @@
       "id": "englishpod-podcast-0137-54",
       "paragraphIndex": 9,
       "startSec": 185.96,
-      "endSec": 188.23,
+      "endSec": 188.2,
       "text": "So it was a dial-up connection, but it was so slow.",
       "zh": "那就是拨号连接，但非常慢。"
     },
@@ -509,7 +509,7 @@
       "id": "englishpod-podcast-0137-56",
       "paragraphIndex": 9,
       "startSec": 191.8,
-      "endSec": 194.12,
+      "endSec": 194.09,
       "text": "You had to dial up again and do the whole process.",
       "zh": "你得重新拨号，把整个过程再走一遍。"
     },
@@ -517,7 +517,7 @@
       "id": "englishpod-podcast-0137-57",
       "paragraphIndex": 10,
       "startSec": 194.12,
-      "endSec": 195.02,
+      "endSec": 195.01,
       "text": "It was so annoying.",
       "zh": "太烦人了。"
     },
@@ -557,7 +557,7 @@
       "id": "englishpod-podcast-0137-62",
       "paragraphIndex": 10,
       "startSec": 214.6,
-      "endSec": 218.96,
+      "endSec": 218.93,
       "text": "For example, as you said, you can download music or download photos.",
       "zh": "比如你说的，可以 download music（下载音乐）或 download photos（下载照片）。"
     },
@@ -613,7 +613,7 @@
       "id": "englishpod-podcast-0137-69",
       "paragraphIndex": 12,
       "startSec": 241.05,
-      "endSec": 243.65,
+      "endSec": 243.62,
       "text": "How fast you're downloading something?",
       "zh": "就是你下载东西有多快？"
     },
@@ -645,7 +645,7 @@
       "id": "englishpod-podcast-0137-73",
       "paragraphIndex": 12,
       "startSec": 252.58,
-      "endSec": 254.03,
+      "endSec": 254.0,
       "text": "You can think about kilobytes.",
       "zh": "你可以想想 kilobytes（千字节）。"
     },
@@ -685,7 +685,7 @@
       "id": "englishpod-podcast-0137-78",
       "paragraphIndex": 13,
       "startSec": 261.78,
-      "endSec": 265.86,
+      "endSec": 265.85,
       "text": "So 512 kilobytes per second.",
       "zh": "就是每秒512千字节。"
     },
@@ -693,7 +693,7 @@
       "id": "englishpod-podcast-0137-79",
       "paragraphIndex": 13,
       "startSec": 265.88,
-      "endSec": 270.68,
+      "endSec": 270.65,
       "text": "Per second that's Have no idea how much that is, it's maybe a lot.",
       "zh": "每秒，我完全不知道那是多少，也许很多吧。"
     },
@@ -701,7 +701,7 @@
       "id": "englishpod-podcast-0137-80",
       "paragraphIndex": 13,
       "startSec": 270.68,
-      "endSec": 272.45,
+      "endSec": 272.42,
       "text": "It sounds like a lot, right?",
       "zh": "听起来很多，对吧？"
     },
@@ -709,7 +709,7 @@
       "id": "englishpod-podcast-0137-81",
       "paragraphIndex": 14,
       "startSec": 272.45,
-      "endSec": 274.22,
+      "endSec": 274.19,
       "text": "Well, basically, It is a lot.",
       "zh": "嗯，基本上确实很多。"
     },
@@ -725,7 +725,7 @@
       "id": "englishpod-podcast-0137-83",
       "paragraphIndex": 14,
       "startSec": 279.41,
-      "endSec": 282.99,
+      "endSec": 282.96,
       "text": "Oh, so mega is bigger than KPBS, right?",
       "zh": "哦，所以 mega 比 KBPS 大，对吧？"
     },
@@ -741,7 +741,7 @@
       "id": "englishpod-podcast-0137-85",
       "paragraphIndex": 14,
       "startSec": 283.47,
-      "endSec": 288.12,
+      "endSec": 288.09,
       "text": "All right, so these are different speeds of transferring information, Right?",
       "zh": "好，所以这些是传输信息的不同速度，对吧？"
     },
@@ -749,7 +749,7 @@
       "id": "englishpod-podcast-0137-86",
       "paragraphIndex": 14,
       "startSec": 288.12,
-      "endSec": 291.95,
+      "endSec": 291.92,
       "text": "So this is a way for you to see what kind of internet plan you want.",
       "zh": "这样你就能判断自己想要哪种上网套餐。"
     },
@@ -789,7 +789,7 @@
       "id": "englishpod-podcast-0137-91",
       "paragraphIndex": 15,
       "startSec": 303.49,
-      "endSec": 306.04,
+      "endSec": 306.01,
       "text": "This is a word that you can use in a lot of different ways.",
       "zh": "这个词的用法很多。"
     },
@@ -853,7 +853,7 @@
       "id": "englishpod-podcast-0137-99",
       "paragraphIndex": 17,
       "startSec": 323.75,
-      "endSec": 325.35,
+      "endSec": 325.32,
       "text": "So that means the internet's too slow.",
       "zh": "意思是网速太慢。"
     },
@@ -869,7 +869,7 @@
       "id": "englishpod-podcast-0137-101",
       "paragraphIndex": 17,
       "startSec": 326.89,
-      "endSec": 329.56,
+      "endSec": 329.53,
       "text": "So that's what happens when you have a slow connection speed.",
       "zh": "这就是连接速度慢时的情况。"
     },
@@ -885,7 +885,7 @@
       "id": "englishpod-podcast-0137-103",
       "paragraphIndex": 17,
       "startSec": 330.67,
-      "endSec": 334.35,
+      "endSec": 334.32,
       "text": "And as you can say, it refers to something that's slow or delayed.",
       "zh": "正如你说的，它指慢的或有延迟的东西。"
     },
@@ -909,7 +909,7 @@
       "id": "englishpod-podcast-0137-106",
       "paragraphIndex": 18,
       "startSec": 345.03,
-      "endSec": 357.58,
+      "endSec": 357.55,
       "text": "So router is something that helps us to route an internet connection, so it, for example, is so it basically Distributes the internet connection to different computers or to different users.",
       "zh": "router 是帮我们\"路由\"网络连接的东西，基本上就是把网络分配给不同的电脑或不同的用户。"
     },
@@ -917,7 +917,7 @@
       "id": "englishpod-podcast-0137-107",
       "paragraphIndex": 18,
       "startSec": 357.58,
-      "endSec": 362.51,
+      "endSec": 362.48,
       "text": "And some of these you plug in, and some of them are Wireless, that means without a wire.",
       "zh": "有些路由器要插线，有些是无线的，意思就是不用线。"
     },
@@ -925,7 +925,7 @@
       "id": "englishpod-podcast-0137-108",
       "paragraphIndex": 18,
       "startSec": 362.51,
-      "endSec": 364.51,
+      "endSec": 364.48,
       "text": "So a wireless router is something.",
       "zh": "所以无线路由器是……"
     },
@@ -949,7 +949,7 @@
       "id": "englishpod-podcast-0137-111",
       "paragraphIndex": 19,
       "startSec": 372.41,
-      "endSec": 376.02,
+      "endSec": 375.99,
       "text": "So it's very popular now, you go to Starbucks and you have Wi-Fi.",
       "zh": "现在很流行，你去星巴克就有 Wi-Fi。"
     },
@@ -989,7 +989,7 @@
       "id": "englishpod-podcast-0137-116",
       "paragraphIndex": 19,
       "startSec": 392.15,
-      "endSec": 397.57,
+      "endSec": 397.54,
       "text": "Alright so personal firewall is a firewall that you have on your computer to keep people from spying on you.",
       "zh": "好，personal firewall（个人防火墙）就是你电脑上的防火墙，防止别人窥探你。"
     },
@@ -1005,7 +1005,7 @@
       "id": "englishpod-podcast-0137-118",
       "paragraphIndex": 20,
       "startSec": 399.92,
-      "endSec": 401.31,
+      "endSec": 401.28,
       "text": "So it's exactly that.",
       "zh": "正是如此。"
     },
@@ -1037,7 +1037,7 @@
       "id": "englishpod-podcast-0137-122",
       "paragraphIndex": 20,
       "startSec": 411.5,
-      "endSec": 420.61,
+      "endSec": 420.58,
       "text": "And oftentimes, governments and public offices, things like that, law offices, they have firewalls to protect the information that they store.",
       "zh": "政府机关、公共办公室、律师事务所等通常都有防火墙来保护存储的信息。"
     },
@@ -1061,7 +1061,7 @@
       "id": "englishpod-podcast-0137-125",
       "paragraphIndex": 21,
       "startSec": 422.84,
-      "endSec": 423.43,
+      "endSec": 423.4,
       "text": "That it's secretive.",
       "zh": "要保密。"
     },
@@ -1093,7 +1093,7 @@
       "id": "englishpod-podcast-0137-129",
       "paragraphIndex": 22,
       "startSec": 430.52,
-      "endSec": 433.07,
+      "endSec": 433.04,
       "text": "So that is our language takeaway for today.",
       "zh": "这就是我们今天的 \"Language Takeaway\"。"
     },
@@ -1237,7 +1237,7 @@
       "id": "englishpod-podcast-0137-147",
       "paragraphIndex": 25,
       "startSec": 494.21,
-      "endSec": 495.92,
+      "endSec": 495.89,
       "text": "Lucky for you this month.",
       "zh": "您运气真好，这个月……"
     },
@@ -1245,7 +1245,7 @@
       "id": "englishpod-podcast-0137-148",
       "paragraphIndex": 25,
       "startSec": 495.92,
-      "endSec": 498.84,
+      "endSec": 498.81,
       "text": "We aren't charging our normal installation fee.",
       "zh": "我们不收平时的安装费。"
     },
@@ -1253,7 +1253,7 @@
       "id": "englishpod-podcast-0137-149",
       "paragraphIndex": 25,
       "startSec": 498.84,
-      "endSec": 503.94,
+      "endSec": 503.91,
       "text": "You're saving yourself a hundred bucks right there and we'll throw in this pen drive.",
       "zh": "您这就省了100美元，我们还会送您一个U盘。"
     },
@@ -1261,7 +1261,7 @@
       "id": "englishpod-podcast-0137-150",
       "paragraphIndex": 25,
       "startSec": 503.94,
-      "endSec": 506.99,
+      "endSec": 506.96,
       "text": "Awesome, All right, great.",
       "zh": "太棒了！好，很好。"
     },
@@ -1269,7 +1269,7 @@
       "id": "englishpod-podcast-0137-151",
       "paragraphIndex": 25,
       "startSec": 506.99,
-      "endSec": 516.61,
+      "endSec": 516.58,
       "text": "So we just heard all these words that we looked at before, but now, why don't we take a look at some of these phrases in fluency builder, fluency builder?",
       "zh": "我们刚才听到了前面学过的所有词，现在我们来看看 \"Fluency Builder\" 里的几个短语，\"Fluency Builder\"？"
     },
@@ -1277,7 +1277,7 @@
       "id": "englishpod-podcast-0137-152",
       "paragraphIndex": 25,
       "startSec": 516.61,
-      "endSec": 517.97,
+      "endSec": 517.94,
       "text": "What's this first one??",
       "zh": "第一个是什么？"
     },
@@ -1285,7 +1285,7 @@
       "id": "englishpod-podcast-0137-153",
       "paragraphIndex": 26,
       "startSec": 517.97,
-      "endSec": 518.69,
+      "endSec": 518.66,
       "text": "I can't read it.",
       "zh": "我看不清。"
     },
@@ -1309,7 +1309,7 @@
       "id": "englishpod-podcast-0137-156",
       "paragraphIndex": 26,
       "startSec": 522.94,
-      "endSec": 525.3,
+      "endSec": 525.27,
       "text": "I have no idea what you're talking about.",
       "zh": "我完全不知道你在说什么。"
     },
@@ -1317,7 +1317,7 @@
       "id": "englishpod-podcast-0137-157",
       "paragraphIndex": 26,
       "startSec": 525.3,
-      "endSec": 527.24,
+      "endSec": 527.21,
       "text": "All right enough games now.",
       "zh": "好了，别闹了。"
     },
@@ -1325,7 +1325,7 @@
       "id": "englishpod-podcast-0137-158",
       "paragraphIndex": 26,
       "startSec": 527.24,
-      "endSec": 529.11,
+      "endSec": 529.08,
       "text": "I have no idea this is, this is.",
       "zh": "我完全不知道这是，这是……"
     },
@@ -1349,7 +1349,7 @@
       "id": "englishpod-podcast-0137-161",
       "paragraphIndex": 27,
       "startSec": 540.46,
-      "endSec": 541.3,
+      "endSec": 541.27,
       "text": "I don't know.",
       "zh": "我不知道。"
     },
@@ -1357,7 +1357,7 @@
       "id": "englishpod-podcast-0137-162",
       "paragraphIndex": 27,
       "startSec": 541.3,
-      "endSec": 541.89,
+      "endSec": 541.86,
       "text": "I don't know.",
       "zh": "我不知道。"
     },
@@ -1365,7 +1365,7 @@
       "id": "englishpod-podcast-0137-163",
       "paragraphIndex": 27,
       "startSec": 541.89,
-      "endSec": 543.04,
+      "endSec": 543.01,
       "text": "I really don't know.",
       "zh": "我真的不知道。"
     },
@@ -1373,7 +1373,7 @@
       "id": "englishpod-podcast-0137-164",
       "paragraphIndex": 27,
       "startSec": 543.04,
-      "endSec": 549.81,
+      "endSec": 549.78,
       "text": "Right, the guy was talking about Kbps and all these things, and and the other guy was like, I have no idea what you're talking about.",
       "zh": "对，那个人在讲 Kbps 之类的东西，另一个人就说 I have no idea what you're talking about（我完全不知道你在说什么）。"
     },
@@ -1389,7 +1389,7 @@
       "id": "englishpod-podcast-0137-166",
       "paragraphIndex": 28,
       "startSec": 550.86,
-      "endSec": 552.92,
+      "endSec": 552.89,
       "text": "And I can definitely emphasize.",
       "zh": "我完全能体会。"
     },
@@ -1445,7 +1445,7 @@
       "id": "englishpod-podcast-0137-173",
       "paragraphIndex": 29,
       "startSec": 563.77,
-      "endSec": 565.51,
+      "endSec": 565.48,
       "text": "200 bucks a lot of money, right?",
       "zh": "200 bucks 就是一大笔钱，对吧？"
     },
@@ -1453,7 +1453,7 @@
       "id": "englishpod-podcast-0137-174",
       "paragraphIndex": 29,
       "startSec": 565.51,
-      "endSec": 569.21,
+      "endSec": 569.18,
       "text": "So bucks is basically another way of saying dollars, all right.",
       "zh": "所以 bucks 基本上就是 dollars（美元）的另一种说法。"
     },
@@ -1461,7 +1461,7 @@
       "id": "englishpod-podcast-0137-175",
       "paragraphIndex": 29,
       "startSec": 569.21,
-      "endSec": 570.59,
+      "endSec": 570.56,
       "text": "So this is a way for well.",
       "zh": "这是一种……嗯。"
     },
@@ -1477,7 +1477,7 @@
       "id": "englishpod-podcast-0137-177",
       "paragraphIndex": 30,
       "startSec": 572.67,
-      "endSec": 574.64,
+      "endSec": 574.61,
       "text": "It's a one buck is one us. dollar.",
       "zh": "一 buck 就是一美元。"
     },
@@ -1485,7 +1485,7 @@
       "id": "englishpod-podcast-0137-178",
       "paragraphIndex": 30,
       "startSec": 574.64,
-      "endSec": 578.26,
+      "endSec": 578.23,
       "text": "All right, so I've kind of brought ten bucks, Marco, right?",
       "zh": "好，马可，我大概带了十美元，对吧？"
     },
@@ -1493,7 +1493,7 @@
       "id": "englishpod-podcast-0137-179",
       "paragraphIndex": 30,
       "startSec": 578.26,
-      "endSec": 579.74,
+      "endSec": 579.71,
       "text": "So yeah, sure, now bucks.",
       "zh": "对，是的，现在说 bucks。"
     },
@@ -1501,7 +1501,7 @@
       "id": "englishpod-podcast-0137-180",
       "paragraphIndex": 30,
       "startSec": 579.74,
-      "endSec": 582.95,
+      "endSec": 582.92,
       "text": "You can only use it for American currency, right?",
       "zh": "它只能用于美国货币，对吧？"
     },
@@ -1509,7 +1509,7 @@
       "id": "englishpod-podcast-0137-181",
       "paragraphIndex": 30,
       "startSec": 582.95,
-      "endSec": 585.25,
+      "endSec": 585.22,
       "text": "You can't use it for like, euros or no.",
       "zh": "不能用于欧元之类的，对吧。"
     },
@@ -1517,7 +1517,7 @@
       "id": "englishpod-podcast-0137-182",
       "paragraphIndex": 30,
       "startSec": 585.25,
-      "endSec": 587.66,
+      "endSec": 587.63,
       "text": "You can't say like 10 euros would be 10 bucks.",
       "zh": "你不能说10欧元就是10 bucks。"
     },
@@ -1525,7 +1525,7 @@
       "id": "englishpod-podcast-0137-183",
       "paragraphIndex": 31,
       "startSec": 587.66,
-      "endSec": 588.59,
+      "endSec": 588.58,
       "text": "No, no, no, no.",
       "zh": "不不不不。"
     },
@@ -1533,7 +1533,7 @@
       "id": "englishpod-podcast-0137-184",
       "paragraphIndex": 31,
       "startSec": 588.61,
-      "endSec": 593.74,
+      "endSec": 593.71,
       "text": "Usually you say this about American dollars and you say this just when you're hanging out or how much does this cost?",
       "zh": "通常你说的是美元，而且是在闲聊时才这么说，比如\"这多少钱？\""
     },
@@ -1557,7 +1557,7 @@
       "id": "englishpod-podcast-0137-187",
       "paragraphIndex": 31,
       "startSec": 595.25,
-      "endSec": 596.14,
+      "endSec": 596.11,
       "text": "Yeah, very good.",
       "zh": "对，很好。"
     },
@@ -1565,7 +1565,7 @@
       "id": "englishpod-podcast-0137-188",
       "paragraphIndex": 31,
       "startSec": 596.14,
-      "endSec": 600.04,
+      "endSec": 600.01,
       "text": "So the guy was telling him about the price of the internet and everything.",
       "zh": "那个人在跟他说上网的价格之类的。"
     },
@@ -1589,7 +1589,7 @@
       "id": "englishpod-podcast-0137-191",
       "paragraphIndex": 32,
       "startSec": 604.19,
-      "endSec": 605.33,
+      "endSec": 605.3,
       "text": "He's gonna throw it at him.",
       "zh": "他要朝他扔过去？"
     },
@@ -1621,7 +1621,7 @@
       "id": "englishpod-podcast-0137-195",
       "paragraphIndex": 33,
       "startSec": 612.88,
-      "endSec": 613.54,
+      "endSec": 613.53,
       "text": "Or include.",
       "zh": "或者\"包含\"。"
     },
@@ -1645,7 +1645,7 @@
       "id": "englishpod-podcast-0137-198",
       "paragraphIndex": 33,
       "startSec": 617.05,
-      "endSec": 622.23,
+      "endSec": 622.2,
       "text": "Here's your large popcorn and I'm gonna throw in a small diet coke for free.",
       "zh": "这是您的大份爆米花，我再免费送您一小杯健怡可乐。"
     },
@@ -1781,7 +1781,7 @@
       "id": "englishpod-podcast-0137-215",
       "paragraphIndex": 37,
       "startSec": 674.21,
-      "endSec": 675.49,
+      "endSec": 675.46,
       "text": "I think it's clear now.",
       "zh": "我想现在清楚了。"
     },
@@ -1805,7 +1805,7 @@
       "id": "englishpod-podcast-0137-218",
       "paragraphIndex": 37,
       "startSec": 679.59,
-      "endSec": 682.57,
+      "endSec": 682.54,
       "text": "Right, so why don't we listen to this dialogue for the last time?",
       "zh": "对，那我们最后再听一遍这段对话。"
     },
@@ -1965,7 +1965,7 @@
       "id": "englishpod-podcast-0137-238",
       "paragraphIndex": 41,
       "startSec": 755.99,
-      "endSec": 760.41,
+      "endSec": 760.4,
       "text": "So the internet is a big deal nowadays and now you can do so much on it.",
       "zh": "如今互联网可是件大事，你能在上面做很多事。"
     },
@@ -2029,7 +2029,7 @@
       "id": "englishpod-podcast-0137-246",
       "paragraphIndex": 42,
       "startSec": 779.49,
-      "endSec": 780.61,
+      "endSec": 780.6,
       "text": "You're always connected.",
       "zh": "你总是连着网。"
     },
@@ -2061,7 +2061,7 @@
       "id": "englishpod-podcast-0137-250",
       "paragraphIndex": 43,
       "startSec": 794.26,
-      "endSec": 795.52,
+      "endSec": 795.49,
       "text": "I'm speaking for myself.",
       "zh": "我说的是我自己。"
     },
@@ -2069,7 +2069,7 @@
       "id": "englishpod-podcast-0137-251",
       "paragraphIndex": 43,
       "startSec": 795.52,
-      "endSec": 798.76,
+      "endSec": 798.73,
       "text": "I never receive and I don't write them either so...",
       "zh": "我从来没收到过，自己也不写，所以……"
     },
@@ -2077,7 +2077,7 @@
       "id": "englishpod-podcast-0137-252",
       "paragraphIndex": 43,
       "startSec": 798.76,
-      "endSec": 800.02,
+      "endSec": 799.99,
       "text": "I guess I'm guilty of it.",
       "zh": "我想我也\"有罪\"吧。"
     },
@@ -2093,7 +2093,7 @@
       "id": "englishpod-podcast-0137-254",
       "paragraphIndex": 43,
       "startSec": 801.58,
-      "endSec": 808.05,
+      "endSec": 808.02,
       "text": "Obviously, it's more convenient, but maybe it's a little bit less significant, maybe, than actually going to the post office.",
       "zh": "显然更方便，但也许比起真的去邮局，少了点仪式感。"
     },
@@ -2109,7 +2109,7 @@
       "id": "englishpod-podcast-0137-256",
       "paragraphIndex": 44,
       "startSec": 811.86,
-      "endSec": 812.92,
+      "endSec": 812.89,
       "text": "Well, I don't know.",
       "zh": "嗯，我不知道。"
     },
@@ -2117,7 +2117,7 @@
       "id": "englishpod-podcast-0137-257",
       "paragraphIndex": 44,
       "startSec": 812.92,
-      "endSec": 815.86,
+      "endSec": 815.83,
       "text": "There's something nice about having a physical thing you can hold on to.",
       "zh": "手里能拿着实实在在的东西，自有它的美好。"
     },
@@ -2149,7 +2149,7 @@
       "id": "englishpod-podcast-0137-261",
       "paragraphIndex": 44,
       "startSec": 820.43,
-      "endSec": 821.33,
+      "endSec": 821.3,
       "text": "With a pen and pencil?",
       "zh": "用钢笔或铅笔？"
     },
@@ -2165,7 +2165,7 @@
       "id": "englishpod-podcast-0137-263",
       "paragraphIndex": 45,
       "startSec": 821.89,
-      "endSec": 827.63,
+      "endSec": 827.6,
       "text": "We're gonna have these little PDAs and these little iPhones, and they're gonna just, they're gonna talk and they're gonna take everything down.",
       "zh": "我们会用那些小小的 PDA 和 iPhone，它们会直接听你说话，把一切都记下来。"
     },
@@ -2173,7 +2173,7 @@
       "id": "englishpod-podcast-0137-264",
       "paragraphIndex": 45,
       "startSec": 827.63,
-      "endSec": 828.44,
+      "endSec": 828.41,
       "text": "In note form for you.",
       "zh": "帮你记成笔记。"
     },
@@ -2181,7 +2181,7 @@
       "id": "englishpod-podcast-0137-265",
       "paragraphIndex": 45,
       "startSec": 828.44,
-      "endSec": 831.43,
+      "endSec": 831.4,
       "text": "Well, now it's kind of happening with the Kindle, right?",
       "zh": "嗯，现在 Kindle 就有这种趋势了，对吧？"
     },
@@ -2189,7 +2189,7 @@
       "id": "englishpod-podcast-0137-266",
       "paragraphIndex": 45,
       "startSec": 831.43,
-      "endSec": 836.83,
+      "endSec": 836.8,
       "text": "Now you can have books on this electronic device that lets you read through them and...",
       "zh": "现在你可以在这种电子设备上放书，阅读它们，而且……"
     },
@@ -2197,7 +2197,7 @@
       "id": "englishpod-podcast-0137-267",
       "paragraphIndex": 45,
       "startSec": 836.83,
-      "endSec": 838.83,
+      "endSec": 838.8,
       "text": "You can carry a hundred books with you to the beach.",
       "zh": "你可以带一百本书去海边。"
     },
@@ -2213,7 +2213,7 @@
       "id": "englishpod-podcast-0137-269",
       "paragraphIndex": 46,
       "startSec": 839.64,
-      "endSec": 844.71,
+      "endSec": 844.68,
       "text": "So now you don't even really need physical books anymore, which is good on some level.",
       "zh": "所以现在你甚至不太需要实体书了，这在某种程度上是好事。"
     },
@@ -2221,7 +2221,7 @@
       "id": "englishpod-podcast-0137-270",
       "paragraphIndex": 46,
       "startSec": 844.71,
-      "endSec": 848.66,
+      "endSec": 848.63,
       "text": "Because, you know, you're saving trees and space and all that stuff.",
       "zh": "因为你知道，省了树、省了空间等等。"
     },
@@ -2237,7 +2237,7 @@
       "id": "englishpod-podcast-0137-272",
       "paragraphIndex": 46,
       "startSec": 848.88,
-      "endSec": 852.3,
+      "endSec": 852.29,
       "text": "But there's something physical about reading a book.",
       "zh": "但读实体书有一种实实在在的感觉。"
     },
@@ -2269,7 +2269,7 @@
       "id": "englishpod-podcast-0137-276",
       "paragraphIndex": 47,
       "startSec": 857.44,
-      "endSec": 860.44,
+      "endSec": 860.43,
       "text": "Maybe I'll be a convert one day, but for now I'm good with paper books.",
       "zh": "也许有一天我会\"改信\"，但目前我还是喜欢纸质书。"
     },
@@ -2285,7 +2285,7 @@
       "id": "englishpod-podcast-0137-278",
       "paragraphIndex": 47,
       "startSec": 860.97,
-      "endSec": 865.17,
+      "endSec": 865.14,
       "text": "So what do you guys think about the internet, about electronic books?",
       "zh": "那你们怎么看互联网和电子书？"
     },
@@ -2301,7 +2301,7 @@
       "id": "englishpod-podcast-0137-280",
       "paragraphIndex": 48,
       "startSec": 869.73,
-      "endSec": 872.76,
+      "endSec": 872.73,
       "text": "Hopefully everything is clear, but if not, we are here to answer your questions.",
       "zh": "希望大家都能听明白，如果有不懂的，我们随时为你解答。"
     },
@@ -2309,7 +2309,7 @@
       "id": "englishpod-podcast-0137-281",
       "paragraphIndex": 48,
       "startSec": 872.76,
-      "endSec": 875.75,
+      "endSec": 875.74,
       "text": "We'd like to do so, so check out our website, englisepod.com.",
       "zh": "我们很乐意解答，请访问我们的网站 englisepod.com。"
     },

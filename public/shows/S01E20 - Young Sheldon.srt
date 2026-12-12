@@ -1,5 +1,5 @@
 1
-00:00:01,450 --> 00:00:03,450
+00:00:01,450 --> 00:00:03,420
 It was a beautiful morning
 那是一个美好的清晨
 
@@ -14,7 +14,7 @@ The kind of morning that made you want to get up,
 这种清晨会让人想早早起床、
 
 4
-00:00:11,420 --> 00:00:14,080
+00:00:11,420 --> 00:00:14,050
 get dressed and test that acceleration
 穿好衣服，去验证重力加速度
 
@@ -29,12 +29,12 @@ I love Saturdays.
 我最喜欢周六了。
 
 7
-00:00:20,760 --> 00:00:23,820
+00:00:20,760 --> 00:00:23,790
 The earth causes the same gravitational acceleration
 地球对所有物体施加的
 
 8
-00:00:23,820 --> 00:00:24,840
+00:00:23,820 --> 00:00:24,820
 of everything,
 重力加速度都是一样的，
 
@@ -44,7 +44,7 @@ even a doll and a flying ping-pong ball.
 哪怕是一个洋娃娃和一只飞行的乒乓球。
 
 10
-00:00:28,060 --> 00:00:29,680
+00:00:28,060 --> 00:00:29,650
 It's not often a man of science
 一名科学人士难得有机会
 
@@ -64,7 +64,7 @@ Morning, herschel.
 早啊，赫歇尔。
 
 14
-00:00:40,750 --> 00:00:43,050
+00:00:40,750 --> 00:00:43,020
 Hey, George. Uh, you didn't see a dog
 嗨，乔治。呃，你没看见有条狗
 
@@ -79,7 +79,7 @@ No. Y'all get a dog?
 没有。你们家养狗了？
 
 17
-00:00:46,714 --> 00:00:48,790
+00:00:46,714 --> 00:00:48,760
 Uh, sort of. We took him in after my brother-in-law
 呃，算是吧。我小舅子搬去“封闭式社区”住了，
 
@@ -109,7 +109,7 @@ In physics,
 在物理学中，
 
 23
-00:00:57,650 --> 00:00:58,950
+00:00:57,650 --> 00:00:58,920
 nothing feels better
 没有什么比成功预测结果
 
@@ -214,7 +214,7 @@ Please help.
 ♪ 我是个了不起的小男子汉。
 
 44
-00:01:59,579 --> 00:02:00,806
+00:01:59,579 --> 00:02:00,800
 smurf: Uh, I was just admiring
 蓝精灵：呃，我只是在欣赏
 
@@ -329,7 +329,7 @@ Please get help.
 求你快去叫人。
 
 67
-00:02:43,350 --> 00:02:44,740
+00:02:43,350 --> 00:02:44,720
 Maybe we can keep it.
 说不定我们可以收养它。
 
@@ -374,7 +374,7 @@ Maybe he's teething.
 说不定它在长牙呢。
 
 76
-00:03:03,840 --> 00:03:04,900
+00:03:03,840 --> 00:03:04,870
 You know, when Billy was little,
 你知道吗，比利小时候，
 
@@ -399,12 +399,12 @@ So how y'all want to fix it?
 那你们打算怎么修？
 
 81
-00:03:12,810 --> 00:03:14,255
+00:03:12,810 --> 00:03:14,220
 Well, I figure I'll patch it,
 嗯，我打算补一下，
 
 82
-00:03:14,255 --> 00:03:16,090
+00:03:14,255 --> 00:03:16,060
 run some chicken wire along the bottom...
 再在底下钉一圈铁丝网……
 
@@ -464,7 +464,7 @@ Is cleaning the garage your job or dad's?
 打扫车库是你的工作还是爸爸的工作？
 
 94
-00:03:55,880 --> 00:03:57,240
+00:03:55,880 --> 00:03:57,210
 Don't you worry about that.
 别操心这个了。
 
@@ -504,7 +504,7 @@ You've been through enough.
 你今天受够了惊吓。
 
 102
-00:04:11,750 --> 00:04:13,290
+00:04:11,750 --> 00:04:13,280
 I prefer one ice cube.
 我更喜欢放一块冰。
 
@@ -514,7 +514,7 @@ Drink it.
 快喝吧。
 
 104
-00:04:17,680 --> 00:04:19,220
+00:04:17,680 --> 00:04:19,190
 It's nice when the kids are in bed,
 孩子们都睡下了真好，
 
@@ -539,7 +539,7 @@ He's still pretty shook up.
 他还是吓得不轻。
 
 109
-00:04:30,010 --> 00:04:30,730
+00:04:30,010 --> 00:04:30,700
 Maybe having
 说不定隔壁有这么一只
 
@@ -559,7 +559,7 @@ That's true.
 说得也是。
 
 113
-00:04:35,930 --> 00:04:37,330
+00:04:35,930 --> 00:04:37,300
 Remember when he got all freaked out
 还记得他以前看到酸奶底下有果肉
 
@@ -579,7 +579,7 @@ He still makes me stir it.
 那也还是非得让我给他搅匀了才吃。
 
 117
-00:04:42,610 --> 00:04:43,590
+00:04:42,610 --> 00:04:43,560
 Maybe you could start out
 说不定你可以先从
 
@@ -719,7 +719,7 @@ It might be funny one day, not right now.
 以后说起来可能挺有意思，但现在可笑不出来。
 
 145
-00:05:54,430 --> 00:05:55,815
+00:05:54,430 --> 00:05:55,790
 Look, I'm real sorry, George.
 听着，真的很抱歉，乔治。
 
@@ -754,7 +754,7 @@ Well, h-he is part hunting dog.
 呃，它……它多少有点猎犬血统。
 
 152
-00:06:07,590 --> 00:06:09,130
+00:06:07,590 --> 00:06:09,120
 I think that means he likes you.
 我觉得这说明它喜欢你。
 
@@ -774,7 +774,7 @@ Well, now, hold on.
 哎，等等，先别急。
 
 156
-00:06:15,450 --> 00:06:16,890
+00:06:15,450 --> 00:06:16,860
 How do we know it was bucky that left
 咱们怎么知道那只死松鼠
 
@@ -799,12 +799,12 @@ I don't know what kind of house you keep.
 我哪知道你们家平时收拾成什么样。
 
 161
-00:06:26,580 --> 00:06:27,400
+00:06:26,580 --> 00:06:27,370
 My house
 我家
 
 162
-00:06:27,400 --> 00:06:28,220
+00:06:27,400 --> 00:06:28,190
 is immaculate.
 一尘不染！
 
@@ -819,7 +819,7 @@ She does keep a nice house.
 她家里确实收拾得很干净。
 
 165
-00:06:31,600 --> 00:06:34,070
+00:06:31,600 --> 00:06:34,040
 Honey, it's a pretty good chance it was bucky.
 亲爱的，但八成真是巴基干的。
 
@@ -829,12 +829,12 @@ Whose side are you on? Yours, always yours.
 你到底站哪边的？你这边，永远站你这边。
 
 167
-00:06:36,160 --> 00:06:36,760
+00:06:36,160 --> 00:06:36,730
 All right.
 行了。
 
 168
-00:06:36,760 --> 00:06:38,160
+00:06:36,760 --> 00:06:38,130
 Everyone's upset, it's late.
 大家都上火了，时候也不早了。
 
@@ -849,7 +849,7 @@ That's a good idea. Okay.
 这主意不错。好吧。
 
 171
-00:06:41,380 --> 00:06:43,086
+00:06:41,380 --> 00:06:43,080
 You just keep your dog away from my son.
 管好你们家的狗，让它离我儿子远点。
 
@@ -859,12 +859,12 @@ There you go picking it up again. I am sorry,
 你瞧你又挑起话头了。我很抱歉，
 
 173
-00:06:45,280 --> 00:06:46,730
+00:06:45,280 --> 00:06:46,700
 but their dog broke into our home.
 但你们家的狗擅自闯进了我们家。
 
 174
-00:06:46,730 --> 00:06:47,880
+00:06:46,730 --> 00:06:47,850
 Something he probably learned
 这本事八成是
 
@@ -884,7 +884,7 @@ Okay, I think that's a good stopping point.
 好了，我觉得正好可以到此为止了。
 
 178
-00:06:52,750 --> 00:06:54,310
+00:06:52,750 --> 00:06:54,280
 How do we know that your son didn't
 咱们怎么知道不是你儿子
 
@@ -904,7 +904,7 @@ Oh, oh, oh! Oh!
 哦，哦，哦！哦！
 
 182
-00:07:04,258 --> 00:07:05,318
+00:07:04,258 --> 00:07:05,310
 H ersch e Night, George!
 赫歇尔：晚安，乔治！
 
@@ -929,7 +929,7 @@ Maybe bucky likes the way Sheldon smells?
 没准巴基喜欢谢尔顿身上的味道？
 
 187
-00:07:16,910 --> 00:07:19,055
+00:07:16,910 --> 00:07:19,030
 Your brother washes himself three times a day.
 你弟弟一天洗三次澡。
 
@@ -974,12 +974,12 @@ Maybe it was them, maybe it was me.
 也许是他们报的，也许是我报的。
 
 196
-00:07:37,710 --> 00:07:38,910
+00:07:37,710 --> 00:07:38,880
 Anyway, the point is,
 总之，重点是，
 
 197
-00:07:38,910 --> 00:07:40,050
+00:07:38,910 --> 00:07:40,020
 you don't can't go throwing
 你不能往火上
 
@@ -989,7 +989,7 @@ gasoline on the fire.
 浇汽油啊。
 
 199
-00:07:41,530 --> 00:07:42,946
+00:07:41,530 --> 00:07:42,930
 Well, they started this fire,
 是他们先点的火，
 
@@ -1004,12 +1004,12 @@ I believe you've had enough coffee.
 我看你咖啡喝得够多了。
 
 202
-00:07:47,860 --> 00:07:49,960
+00:07:47,860 --> 00:07:49,930
 Listen, why don't you let me talk to Brenda,
 听着，不如让我去跟布伦达谈谈，
 
 203
-00:07:49,960 --> 00:07:51,510
+00:07:49,960 --> 00:07:51,480
 and just smooth things out?
 把这事给抹平了？
 
@@ -1039,7 +1039,7 @@ Anyway,
 再说了，
 
 209
-00:08:00,830 --> 00:08:02,410
+00:08:00,830 --> 00:08:02,380
 I see her all the time at bowling.
 我打保龄球老碰见她。
 
@@ -1074,7 +1074,7 @@ Your daughter's a pain in my ass, that's how it's going.
 你女儿烦死我了，就这么个情况。
 
 216
-00:08:27,200 --> 00:08:28,780
+00:08:27,200 --> 00:08:28,750
 You don't beat around the bush.
 你说话从不拐弯抹角。
 
@@ -1094,7 +1094,7 @@ Unless you're looking to bowl, I don't want to hear it.
 除非你是来打保龄球的，否则我不想听。
 
 220
-00:08:34,974 --> 00:08:36,440
+00:08:34,974 --> 00:08:36,410
 Aw, now, come on.
 哎呀，别这样嘛。
 
@@ -1119,7 +1119,7 @@ I doubt that. It's true.
 我不太信。是真的。
 
 225
-00:08:45,710 --> 00:08:48,790
+00:08:45,710 --> 00:08:48,760
 Don't you think I realize that Mary can be a bit...
 你以为我不知道玛丽有时候有点……
 
@@ -1129,7 +1129,7 @@ Of a self-righteous bitch?
 像个自以为是的贱人？
 
 227
-00:08:50,730 --> 00:08:53,670
+00:08:50,730 --> 00:08:53,640
 I was gonna say "challenging," but sure, let's go with yours.
 我本来想说“难相处”，不过行吧，就用你的词。
 
@@ -1144,7 +1144,7 @@ Mmm.
 嗯。
 
 230
-00:08:58,450 --> 00:09:00,090
+00:08:58,450 --> 00:09:00,060
 Brenda, this is, by far,
 布伦达，这绝对是
 
@@ -1154,7 +1154,7 @@ the best bowling alley Margarita in town.
 全镇保龄球馆里最好喝的玛格丽特。
 
 232
-00:09:03,480 --> 00:09:04,140
+00:09:03,480 --> 00:09:04,110
 How long
 你和赫歇尔
 
@@ -1179,12 +1179,12 @@ Eh.
 呵。
 
 237
-00:09:12,920 --> 00:09:14,150
+00:09:12,920 --> 00:09:14,120
 I just wanted to thank you
 我就是想谢谢你
 
 238
-00:09:14,150 --> 00:09:16,900
+00:09:14,150 --> 00:09:16,870
 for being so patient and kind to my daughter and her family
 打从我女儿一家搬过来，
 
@@ -1194,7 +1194,7 @@ since they moved in.
 你一直这么包容、友善。
 
 240
-00:09:18,540 --> 00:09:19,990
+00:09:18,540 --> 00:09:19,960
 It's nothing. No,
 没什么。不，
 
@@ -1204,7 +1204,7 @@ it needs to be said.
 这话必须得说。
 
 242
-00:09:21,660 --> 00:09:24,700
+00:09:21,660 --> 00:09:24,670
 You know, Mary has a tough job raising those three kids,
 你知道的，玛丽拉扯三个孩子不容易，
 
@@ -1229,12 +1229,12 @@ Well, we try.
 唉，我们尽量呗。
 
 247
-00:09:34,460 --> 00:09:38,000
+00:09:34,460 --> 00:09:37,990
 And I know you know how stressful it is,
 而且我知道你肯定也懂这有多操心，
 
 248
-00:09:38,020 --> 00:09:39,800
+00:09:38,020 --> 00:09:39,770
 seeing as how you have your own child
 毕竟你家里也有个孩子
 
@@ -1249,12 +1249,12 @@ What's that supposed to mean?
 你这话是什么意思？
 
 251
-00:09:44,950 --> 00:09:48,855
+00:09:44,950 --> 00:09:48,830
 Well, I mean, hey, I know Billy is a terrific little boy,
 呃，我是说，比利是个很棒的小男孩，
 
 252
-00:09:48,855 --> 00:09:51,842
+00:09:48,855 --> 00:09:51,830
 but I am sure he has presented you and herschel
 但我敢肯定，他也给你和赫歇尔
 
@@ -1294,7 +1294,7 @@ Okay, see now, Brenda,
 行了，布伦达，你看啊，
 
 260
-00:10:05,210 --> 00:10:07,170
+00:10:05,210 --> 00:10:07,140
 you don't want to go calling my grandson weird
 我刚请你喝了一大杯玛格丽特，
 
@@ -1304,7 +1304,7 @@ when I've just treated you to a Margarita grande.
 你可不能反过来骂我外孙是怪胎。
 
 262
-00:10:09,950 --> 00:10:12,210
+00:10:09,950 --> 00:10:12,180
 Well, I'm sorry, but you shouldn't be inferring
 抱歉，但你不该暗指
 
@@ -1319,7 +1319,7 @@ Darlin', there's no inferring.
 亲爱的，我可没暗指。
 
 265
-00:10:16,310 --> 00:10:18,349
+00:10:16,310 --> 00:10:18,340
 I've seen the boy sitting in the dirt
 我亲眼看见那小子坐在土里
 
@@ -1409,7 +1409,7 @@ Ah, cynophobia. That's a good one.
 啊，恐犬症。这个不错。
 
 283
-00:11:15,510 --> 00:11:17,910
+00:11:15,510 --> 00:11:17,880
 Did you know there's over 50 million dogs
 你知道吗，光在美国
 
@@ -1444,17 +1444,17 @@ we'll find out.
 就知道了。
 
 290
-00:11:36,446 --> 00:11:37,960
+00:11:36,446 --> 00:11:37,930
 Adult The basic premise
 成年谢尔顿：这本书的基本理念是，
 
 291
-00:11:37,960 --> 00:11:39,720
+00:11:37,960 --> 00:11:39,690
 of the book was that phobias
 想要克服恐惧症，
 
 292
-00:11:39,720 --> 00:11:42,240
+00:11:39,720 --> 00:11:42,210
 were overcome by taking incremental steps
 就得一步一步循序渐进地
 
@@ -1464,7 +1464,7 @@ toward confronting the phobia in question.
 去面对所恐惧的事物。
 
 294
-00:11:44,780 --> 00:11:47,940
+00:11:44,780 --> 00:11:47,910
 In my case, that started with watching a TV show
 拿我来说，第一步是看一部
 
@@ -1484,7 +1484,7 @@ Scooby-doo!
 史酷比！
 
 298
-00:11:56,910 --> 00:11:59,510
+00:11:56,910 --> 00:11:59,480
 The next step was to go face-to-face
 下一步就是跟真狗
 
@@ -1524,7 +1524,7 @@ Hello, I'd like to speak with the veterinarian.
 你好，我想找兽医通话。
 
 306
-00:12:17,990 --> 00:12:20,030
+00:12:17,990 --> 00:12:20,000
 Well, I was hoping you might have one or two dogs
 呃，我想问问你们那儿有没有一两条
 
@@ -1554,7 +1554,7 @@ Why?
 干嘛？
 
 312
-00:12:30,070 --> 00:12:32,010
+00:12:30,070 --> 00:12:31,980
 I'm trying to overcome my fear of dogs
 我想趁着它还没给咱们家惹出更大麻烦前，
 
@@ -1574,7 +1574,7 @@ Meemaw got punched in the face because of me.
 姥姥就是因为我才被人打了一拳。
 
 316
-00:12:40,230 --> 00:12:44,365
+00:12:40,230 --> 00:12:44,340
 No, that wasn't because of you, and for the record,
 不，那不是因为你，而且说实话，
 
@@ -1584,7 +1584,7 @@ your meemaw gets punched in the face all the time.
 你姥姥平时也老挨打。
 
 318
-00:12:46,550 --> 00:12:48,070
+00:12:46,550 --> 00:12:48,040
 Well, I still think I need to take
 但我还是觉得我得采取点
 
@@ -1619,12 +1619,12 @@ Sorry.
 抱歉。
 
 325
-00:13:07,800 --> 00:13:10,560
+00:13:07,800 --> 00:13:10,530
 Now, it says here in Mark 12:31
 好了，《马可福音》12章31节写道，
 
 326
-00:13:10,560 --> 00:13:12,680
+00:13:10,560 --> 00:13:12,650
 that you should "love your neighbor
 你们要“爱邻舍
 
@@ -1659,7 +1659,7 @@ Okay, missy, we don't use that kind of language here.
 好了，米西，咱们在这儿不说脏话。
 
 333
-00:13:26,710 --> 00:13:29,250
+00:13:26,710 --> 00:13:29,220
 And if you think about it, in this world,
 而且仔细想想，如今交通这么发达，
 
@@ -1674,7 +1674,7 @@ Yes, Sheldon.
 请讲，谢尔顿。
 
 336
-00:13:34,280 --> 00:13:35,660
+00:13:34,280 --> 00:13:35,630
 How do we love our neighbors
 如果我们妈妈互相讨厌对方，
 
@@ -1719,12 +1719,12 @@ All right, stop. Let's stop.
 行了，停，都别说了。
 
 345
-00:13:52,770 --> 00:13:54,555
+00:13:52,770 --> 00:13:54,520
 Now this might be hard to understand,
 这道理可能有点难懂，
 
 346
-00:13:54,555 --> 00:13:56,430
+00:13:54,555 --> 00:13:56,400
 but living a loving, Christian life
 但要过上充满爱心的基督徒生活，
 
@@ -1749,7 +1749,7 @@ Just love your neighbor, 'Kay?
 总之爱你们的邻舍，好吗？
 
 351
-00:14:09,950 --> 00:14:12,470
+00:14:09,950 --> 00:14:12,440
 Now, I am more than willing to look the other way
 平时教区居民之间闹点小矛盾，
 
@@ -1759,7 +1759,7 @@ when my parishioners don't get along with each other.
 我都很乐意睁一只眼闭一只眼。
 
 353
-00:14:15,010 --> 00:14:17,510
+00:14:15,010 --> 00:14:17,480
 That sort of thing happens, but when it becomes a problem
 这种事在所难免，但要是已经影响到
 
@@ -1779,7 +1779,7 @@ other than these two thinking that they're better than me.
 无非就是她们娘俩觉得自己高人一等。
 
 357
-00:14:24,770 --> 00:14:26,130
+00:14:24,770 --> 00:14:26,100
 I don't think it, I know it.
 我不是觉得，我本来就是。
 
@@ -1809,7 +1809,7 @@ Do I need to remind you that we are christians?
 用不用我提醒你们，咱们都是基督徒？
 
 363
-00:14:34,750 --> 00:14:37,610
+00:14:34,750 --> 00:14:37,580
 In all our behavior, in all our actions,
 在我们的所有言行举止中，
 
@@ -1839,7 +1839,7 @@ Never mind.
 那算了。
 
 369
-00:14:48,740 --> 00:14:50,580
+00:14:48,740 --> 00:14:50,550
 In my life, I've often
 这一生中，我经常
 
@@ -1889,7 +1889,7 @@ Now often times, when we don't like someone,
 很多时候，当我们不喜欢一个人时，
 
 379
-00:15:23,520 --> 00:15:25,500
+00:15:23,520 --> 00:15:25,470
 what's happening is we see something in them
 其实是因为我们在对方身上看到了
 
@@ -2079,7 +2079,7 @@ Well, if he ever leaves that bathroom, I will.
 等他啥时候肯从卫生间出来，我一定说。
 
 417
-00:17:32,510 --> 00:17:36,300
+00:17:32,510 --> 00:17:36,290
 What I can't figure out is why that dog is so drawn to Sheldon.
 我想不通的是，那条狗怎么就偏偏缠着谢尔顿。
 
@@ -2114,7 +2114,7 @@ Hey, moonpie.
 嗨，小甜心。
 
 424
-00:18:19,350 --> 00:18:21,670
+00:18:19,350 --> 00:18:21,640
 I got you a little something to help you
 我给你带了个小礼物，好帮你
 
@@ -2139,7 +2139,7 @@ Why?
 为什么？
 
 429
-00:18:33,780 --> 00:18:35,600
+00:18:33,780 --> 00:18:35,570
 Well, I thought you could start small
 我想着你可以从小的开始，
 
@@ -2244,7 +2244,7 @@ Maybe he was just trying to give you a kiss. No.
 没准它只是想亲你一下呢。才不是。
 
 450
-00:19:24,970 --> 00:19:27,225
+00:19:24,970 --> 00:19:27,190
 He hates me. I never want to see him again.
 它恨我，我再也不想看见它了。
 

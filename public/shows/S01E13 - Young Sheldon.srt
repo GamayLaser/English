@@ -1,5 +1,5 @@
 1
-00:00:02,440 --> 00:00:05,980
+00:00:02,440 --> 00:00:05,950
 A simile directly compares two things,
 明喻是直接比较两种事物，
 
@@ -54,7 +54,7 @@ Metaphors are different from similes.
 暗喻和明喻是不一样的。
 
 12
-00:00:27,690 --> 00:00:30,340
+00:00:27,690 --> 00:00:30,310
 I've been called a germophobe,
 人们一直说我有洁癖，
 
@@ -84,7 +84,7 @@ During flu season...
 在流感季节……
 
 18
-00:00:46,560 --> 00:00:48,980
+00:00:46,560 --> 00:00:48,950
 A second sneeze means a plague is upon the land,
 打第二个喷嚏就意味着瘟疫降临人间，
 
@@ -214,12 +214,12 @@ Now, I understand Sheldon is an exceptional child,
 听着，我理解谢尔顿是个与众不同的孩子，
 
 44
-00:01:58,090 --> 00:01:59,470
+00:01:58,090 --> 00:01:59,440
 all right, but when he
 没错，但是当他
 
 45
-00:01:59,470 --> 00:02:01,370
+00:01:59,470 --> 00:02:01,340
 willfully disobeys the order of a teacher,
 故意违抗老师的指令时，
 
@@ -244,7 +244,7 @@ Well, Mary, in a case like this, a few days of detention.
 嗯，玛丽，像这种情况，得留校察看几天。
 
 50
-00:02:10,760 --> 00:02:13,020
+00:02:10,760 --> 00:02:12,990
 Really? That seems a little harsh.
 真的吗？这听起来有点太严厉了吧。
 
@@ -314,7 +314,7 @@ Smart.
 真聪明。
 
 64
-00:02:44,010 --> 00:02:46,870
+00:02:44,010 --> 00:02:46,840
 But these days you have to have a consent form
 不过现在这年头，打孩子之前
 
@@ -334,7 +334,7 @@ You ought to get one of those for when Georgie acts up.
 等小乔治调皮捣蛋的时候，你也该备一把这个。
 
 68
-00:02:54,990 --> 00:02:56,870
+00:02:54,990 --> 00:02:56,840
 Like you never thought about going upside his head
 说得好像你从没想过拿块木板
 
@@ -384,7 +384,7 @@ N n
 ♪ 我一直在躲藏
 
 78
-00:03:42,765 --> 00:03:44,159
+00:03:42,765 --> 00:03:44,150
 ♪ police on my back
 ♪ 警察在后面追我
 
@@ -414,7 +414,7 @@ what you doing, kid?!
 你小子在干嘛呢？！
 
 84
-00:03:52,983 --> 00:03:54,503
+00:03:52,983 --> 00:03:54,500
 ♪ Tuesday, Wednesday
 ♪ 星期二，星期三
 
@@ -474,17 +474,17 @@ But he is special.
 可他确实很特别啊。
 
 96
-00:04:22,670 --> 00:04:24,610
+00:04:22,670 --> 00:04:24,580
 You know what I mean. He can't just
 你明白我的意思。他不能因为自己想走
 
 97
-00:04:24,610 --> 00:04:26,740
+00:04:24,610 --> 00:04:26,720
 walk out of a classroom 'cause he feels like it.
 就直接走出教室。
 
 98
-00:04:26,750 --> 00:04:28,545
+00:04:26,750 --> 00:04:28,520
 He was worried about catching a cold.
 他是怕被传染感冒。
 
@@ -494,7 +494,7 @@ That is a legitimate concern.
 这是完全合理的担忧。
 
 100
-00:04:30,410 --> 00:04:32,630
+00:04:30,410 --> 00:04:32,600
 And now he's in danger of being mugged
 现在他倒好，有危险被一屋子小混混
 
@@ -509,7 +509,7 @@ He's not getting mugged.
 他不会被抢劫的。
 
 103
-00:04:36,450 --> 00:04:38,450
+00:04:36,450 --> 00:04:38,420
 It's half a dozen kids doing homework
 不过就是五六个小孩在老师眼皮底下
 
@@ -554,7 +554,7 @@ It's chocolate bazooka. What do you want?
 这是巧克力味泡泡糖。你有啥事？
 
 112
-00:05:02,380 --> 00:05:03,960
+00:05:02,380 --> 00:05:03,930
 I have detention tomorrow,
 我明天要留校察看，
 
@@ -574,7 +574,7 @@ It was not my intention to be bad "a" word, but thank you.
 我无意说那个“B”字头的粗话，不过谢谢你。
 
 116
-00:05:12,980 --> 00:05:15,220
+00:05:12,980 --> 00:05:15,190
 The only thing you need to worry about in detention
 留校察看唯一要注意的事
 
@@ -619,7 +619,7 @@ What do you think's gonna happen?
 你觉得会发生什么？
 
 125
-00:05:32,660 --> 00:05:35,240
+00:05:32,660 --> 00:05:35,210
 I thought we were gonna spend the time regretting our actions
 我以为大家会利用这段时间反省自己的所作所为，
 
@@ -844,7 +844,7 @@ I think the real issue we need to deal with is his germ phobia.
 我觉得我们真正需要解决的是他的洁癖恐惧症。
 
 170
-00:07:57,400 --> 00:07:58,340
+00:07:57,400 --> 00:07:58,310
 Oh, yes, you don't
 哦，没错，你总不希望
 
@@ -864,7 +864,7 @@ Peeing in a jar.
 把尿撒在罐子里。
 
 174
-00:08:04,100 --> 00:08:07,230
+00:08:04,100 --> 00:08:07,200
 Why would he pee into a jar? I don't know why he peed in a jar,
 他为什么要把尿撒在罐子里？我不知道他为什么撒在罐子里，
 
@@ -874,7 +874,7 @@ I just know he did.
 我只知道他真这么干了。
 
 176
-00:08:09,470 --> 00:08:10,665
+00:08:09,470 --> 00:08:10,640
 I hate to say it,
 我真不想这么说，
 
@@ -884,12 +884,12 @@ but I think we need help with this.
 但我觉得这事我们得找人帮忙。
 
 178
-00:08:12,670 --> 00:08:14,250
+00:08:12,670 --> 00:08:14,220
 Like what? Maybe we could
 找谁？也许我们可以
 
 179
-00:08:14,250 --> 00:08:16,630
+00:08:14,250 --> 00:08:16,600
 take him to that nice doctor who calmed him down
 带他去看那位好心的医生，就是上次谢尔顿确信自己
 
@@ -899,7 +899,7 @@ when he was convinced he had an enlarged prostate?
 前列腺肥大时安抚住他的那位？
 
 181
-00:08:19,010 --> 00:08:20,610
+00:08:19,010 --> 00:08:20,580
 Sheldon only calmed down when the doctor told him
 谢尔顿之所以冷静下来，是因为医生告诉了他
 
@@ -964,7 +964,7 @@ Hmm. Sheldon's not sick,
 嗯。谢尔顿并没有生病，
 
 194
-00:08:46,310 --> 00:08:49,130
+00:08:46,310 --> 00:08:49,100
 but he has become overly concerned with getting a cold
 但他对得感冒或流感这件事
 
@@ -984,7 +984,7 @@ sore throat, fever? No.
 喉咙痛、发烧？没有。
 
 198
-00:08:55,130 --> 00:08:58,430
+00:08:55,130 --> 00:08:58,400
 All right, well, Sheldon, if you do catch a cold,
 好吧，谢尔顿，就算你真的得了感冒，
 
@@ -1009,7 +1009,7 @@ Really? In India
 真的吗？在印度，
 
 203
-00:09:09,720 --> 00:09:11,640
+00:09:09,720 --> 00:09:11,610
 17 million people died.
 死了1700万人。
 
@@ -1019,17 +1019,17 @@ Okay, I think we're getting off the subject. Doctor,
 好吧，我觉得我们有点跑题了。医生，
 
 205
-00:09:14,400 --> 00:09:15,740
+00:09:14,400 --> 00:09:15,710
 Sheldon is afraid to go to school
 谢尔顿现在害怕去上学，
 
 206
-00:09:15,740 --> 00:09:16,820
+00:09:15,740 --> 00:09:16,790
 because he might get exposed
 因为他担心自己会接触到
 
 207
-00:09:16,820 --> 00:09:19,500
+00:09:16,820 --> 00:09:19,470
 to some kind of bacteria or virus.
 某种细菌或病毒。
 
@@ -1049,12 +1049,12 @@ You're a doctor, you should know that.
 您是个医生，应该懂这个道理。
 
 211
-00:09:26,775 --> 00:09:30,020
+00:09:26,775 --> 00:09:29,990
 Sheldon, you have nothing to worry about.
 谢尔顿，你没什么好担心的。
 
 212
-00:09:30,020 --> 00:09:32,020
+00:09:30,020 --> 00:09:32,000
 Even if you did get the flu,
 就算你真的得了流感，
 
@@ -1139,7 +1139,7 @@ Sucken
 咳咳……
 
 229
-00:10:33,050 --> 00:10:34,650
+00:10:33,050 --> 00:10:34,630
 woman: In national news,
 女播音员：国内新闻，
 
@@ -1149,7 +1149,7 @@ an unusually early flu season is buffeting the country.
 异常提前到来的流感季正席卷全国。
 
 231
-00:10:38,910 --> 00:10:41,830
+00:10:38,910 --> 00:10:41,800
 Doctors say the strain, originating in China,
 医生表示，这种源自中国的毒株
 
@@ -1189,7 +1189,7 @@ I know, baby, I know.
 我知道，宝贝，我知道。
 
 239
-00:10:58,250 --> 00:11:01,770
+00:10:58,250 --> 00:11:01,740
 But you need to understand that sometimes
 但你得明白，有时候
 
@@ -1364,7 +1364,7 @@ Sheldon?
 谢尔顿？
 
 274
-00:12:39,300 --> 00:12:39,880
+00:12:39,300 --> 00:12:39,860
 Yes.
 在。
 
@@ -1434,7 +1434,7 @@ George?
 乔治？
 
 288
-00:13:31,110 --> 00:13:32,875
+00:13:31,110 --> 00:13:32,850
 Just when you think he's gonna zig,
 每次你以为他要往左拐的时候，
 
@@ -1464,7 +1464,7 @@ He can't live in there.
 他总不能一直住在里面吧。
 
 294
-00:13:40,880 --> 00:13:42,160
+00:13:40,880 --> 00:13:42,130
 Well, actually, he can.
 嗯，其实他真能。
 
@@ -1499,7 +1499,7 @@ Mom? Yes, Shelly.
 妈妈？怎么了，小谢利。
 
 301
-00:13:57,160 --> 00:13:58,420
+00:13:57,160 --> 00:13:58,400
 Can you close the door?
 你能把门关上吗？
 
@@ -1569,17 +1569,17 @@ Aw.
 哦……
 
 315
-00:14:41,930 --> 00:14:43,150
+00:14:41,930 --> 00:14:43,120
 Shelly, if you don't mind
 小谢利，如果你不介意
 
 316
-00:14:43,150 --> 00:14:46,250
+00:14:43,150 --> 00:14:46,220
 me asking, what's your long-term plan here? I'm working
 我问一句，你在这儿的长期计划是什么？我在计算
 
 317
-00:14:46,250 --> 00:14:47,870
+00:14:46,250 --> 00:14:47,840
 on the math to turn the garage
 把车库改造成自给自足生态系统的
 
@@ -1589,12 +1589,12 @@ into a self-sustaining ecosystem.
 数学公式。
 
 319
-00:14:50,110 --> 00:14:53,230
+00:14:50,110 --> 00:14:53,200
 Okay. And what exactly does that mean? Well, all I need
 好吧。那具体是什么意思？嗯，我只需要
 
 320
-00:14:53,230 --> 00:14:56,055
+00:14:53,230 --> 00:14:56,020
 is sunlight and a few seeds to grow unlimited food
 阳光和几颗种子，就能种出吃不完的食物，
 
@@ -1609,7 +1609,7 @@ This just gets better.
 这下真是越来越精彩了。
 
 323
-00:15:00,740 --> 00:15:02,930
+00:15:00,740 --> 00:15:02,900
 If you're not gonna help, please go inside.
 如果你们不打算帮忙，请回屋里去。
 
@@ -1764,7 +1764,7 @@ Mary,
 玛丽，
 
 354
-00:16:20,300 --> 00:16:21,860
+00:16:20,300 --> 00:16:21,830
 I'm gonna run and go get my video camera.
 我跑去拿我的摄像机。
 
@@ -1784,7 +1784,7 @@ Sheldon, get over here!
 谢尔顿，给我过来！
 
 358
-00:16:26,570 --> 00:16:28,339
+00:16:26,570 --> 00:16:28,330
 ♪ it's the end of the world
 ♪ 这就是我们所知的世界末日
 
@@ -1844,7 +1844,7 @@ What are you gonna do that I couldn't do?
 你能有什么我没试过的办法？
 
 370
-00:17:00,896 --> 00:17:02,250
+00:17:00,896 --> 00:17:02,220
 Oh, a little trick I learned
 哦，一个小窍门，以前我试着把草原犬鼠
 
@@ -1939,7 +1939,7 @@ Listen to me, buster.
 听好了，小家伙。
 
 389
-00:17:57,250 --> 00:17:58,590
+00:17:57,250 --> 00:17:58,560
 Okay. You are
 行吧。你身上有
 
@@ -1969,7 +1969,7 @@ So?
 那又怎样？
 
 395
-00:18:14,650 --> 00:18:15,990
+00:18:14,650 --> 00:18:15,960
 So texans
 得克萨斯人
 
@@ -2029,12 +2029,12 @@ through and through.
 得克萨斯人。
 
 407
-00:18:44,332 --> 00:18:46,980
+00:18:44,332 --> 00:18:46,970
 Now I want you to quit hiding in this plastic bubble,
 现在我要你别再躲在这个塑料泡泡里了，
 
 408
-00:18:47,002 --> 00:18:48,440
+00:18:47,002 --> 00:18:48,410
 and I want you to come out here and
 我要你走出来，
 
@@ -2074,7 +2074,7 @@ As you can see,
 正如你们所见，
 
 416
-00:19:30,100 --> 00:19:33,600
+00:19:30,100 --> 00:19:33,570
 my meemaw successfully lured me back into the world
 我姥姥成功地把我诱回了现实世界，
 
@@ -2094,7 +2094,7 @@ I was a true son of the lone star state.
 我是孤星之州真正的儿子。
 
 420
-00:19:43,820 --> 00:19:45,630
+00:19:43,820 --> 00:19:45,600
 Albeit a true son
 只不过是个免疫系统极其脆弱的
 
@@ -2104,7 +2104,7 @@ with an incredibly fragile immune system.
 真正儿子罢了。
 
 422
-00:19:48,840 --> 00:19:51,900
+00:19:48,840 --> 00:19:51,870
 I woke up the next morning with a temperature of 102
 第二天早上醒来，我就烧到了102华氏度（约38.9摄氏度），
 

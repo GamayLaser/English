@@ -1,5 +1,5 @@
 1
-00:00:03,460 --> 00:00:04,820
+00:00:03,460 --> 00:00:04,810
 Let's go. Let's go.
 快走，快走。
 
@@ -44,7 +44,7 @@ George, help!
 乔治，快来帮忙！
 
 10
-00:00:37,060 --> 00:00:39,260
+00:00:37,060 --> 00:00:39,250
 Come here, boy. We got it. We just got to smack it out.
 过来，儿子。没事的，拍出来就好了。
 
@@ -54,7 +54,7 @@ To further complicate matters, in any real-life crisis, my family's default mode
 雪上加霜的是，一遇上现实中的突发危机，我家人的默认反应就是盲目惊慌。
 
 12
-00:00:46,122 --> 00:00:47,840
+00:00:46,122 --> 00:00:47,830
 Sheldon's gonna die! Sheldon's gonna die!
 谢尔顿要死了！谢尔顿要死了！
 
@@ -64,7 +64,7 @@ Or heartless apathy.
 要不就是冷血麻木。
 
 14
-00:00:50,293 --> 00:00:51,430
+00:00:50,293 --> 00:00:51,420
 Oh, lord.
 哎呀，老天爷。
 
@@ -119,7 +119,7 @@ George, heimlich!
 乔治，用海姆立克急救法！
 
 25
-00:01:18,238 --> 00:01:20,110
+00:01:18,238 --> 00:01:20,100
 Don't hurt his little ribs!
 别伤着他那小肋骨！
 
@@ -264,7 +264,7 @@ I'm sorry I'm late. I have a note.
 抱歉我迟到了，我有假条。
 
 54
-00:02:57,870 --> 00:03:00,130
+00:02:57,870 --> 00:03:00,120
 You poor thing, you had a medical emergency?
 哎哟可怜见的，你刚才突发急病了？
 
@@ -334,7 +334,7 @@ What's the matter?
 怎么了？
 
 68
-00:04:05,090 --> 00:04:06,810
+00:04:05,090 --> 00:04:06,800
 I-I don't think I can eat this.
 我……我觉得我吃不下这个。
 
@@ -354,7 +354,7 @@ How long do we have to be in this country before I get baloney?
 我们得在美国待多久，我才能吃上博洛尼亚香肠？
 
 72
-00:04:18,510 --> 00:04:19,590
+00:04:18,510 --> 00:04:19,580
 Mm, no, thank you.
 嗯，不用了，谢谢。
 
@@ -504,7 +504,7 @@ Sheldon almost died this morning.
 谢尔顿今早差点死掉。
 
 102
-00:05:28,220 --> 00:05:29,660
+00:05:28,220 --> 00:05:29,650
 What?! Oh, yeah.
 什么？！噢，可不是嘛。
 
@@ -574,7 +574,7 @@ Do it, mom. Do it.
 妈，快喂！快喂！
 
 116
-00:06:04,310 --> 00:06:06,770
+00:06:04,310 --> 00:06:06,760
 Mary, can I speak to you for a second? No. Enough is enough.
 玛丽，我能跟你说句话吗？不行，我忍够了。
 
@@ -654,22 +654,22 @@ The bee was your fault.
 蜜蜂那事儿怨你。
 
 132
-00:06:53,600 --> 00:06:55,640
+00:06:53,600 --> 00:06:55,630
 Okay. Secondly, this is about his health.
 行吧。其次，这次关乎他的健康。
 
 133
-00:06:55,660 --> 00:06:57,000
+00:06:55,660 --> 00:06:56,990
 He is a fragile little boy.
 他本来就是个娇弱的小男孩。
 
 134
-00:06:57,020 --> 00:06:58,320
+00:06:57,020 --> 00:06:58,310
 He can't go on like this.
 他不能再这样下去了。
 
 135
-00:06:58,340 --> 00:06:59,520
+00:06:58,340 --> 00:06:59,510
 I'm not arguing with you.
 我不跟你争。
 
@@ -699,7 +699,7 @@ Pork chop and gravy.
 猪排配肉汁。
 
 141
-00:07:17,280 --> 00:07:19,245
+00:07:17,280 --> 00:07:19,240
 I snuck some broccoli in there, too.
 我还偷偷往里加了点西兰花。
 
@@ -769,12 +769,12 @@ But it'd be better if I had two blenders.
 不过我要是有两台搅拌机就更好了。
 
 155
-00:08:09,560 --> 00:08:10,920
+00:08:09,560 --> 00:08:10,910
 Be better if you stopped coddling him.
 你要是不再这么惯着他就更好了。
 
 156
-00:08:10,940 --> 00:08:12,520
+00:08:10,940 --> 00:08:12,510
 Well, I don't know what else to do.
 那我也想不出别的办法了。
 
@@ -799,7 +799,7 @@ Not sure.
 说不好。
 
 161
-00:08:28,930 --> 00:08:31,770
+00:08:28,930 --> 00:08:31,760
 If we take him to a shrink, it feels like we're admitting something's wrong with him.
 要是带他去看心理医生，感觉就像承认他真有什么毛病似的。
 
@@ -844,7 +844,7 @@ My mother managed to locate a family psychiatrist within our price range.
 我妈总算在咱家的预算范围内，找到了一位家庭精神科医生。
 
 170
-00:09:05,230 --> 00:09:09,390
+00:09:05,230 --> 00:09:09,380
 No one seemed to be bothered that he had a coupon in the pennysaver.
 似乎没人在意他居然在《省钱报》上登了优惠券。
 
@@ -854,7 +854,7 @@ Is this man gonna make me eat solid foods?
 这个人会逼我吃固体食物吗？
 
 172
-00:09:12,880 --> 00:09:14,960
+00:09:12,880 --> 00:09:14,950
 No, he just wants to talk to you about it.
 不会，他只是想跟你聊聊这件事。
 
@@ -909,7 +909,7 @@ No, thank you.
 不了，谢谢。
 
 183
-00:09:41,350 --> 00:09:42,950
+00:09:41,350 --> 00:09:42,940
 Right on, right on.
 好极了，好极了。
 
@@ -979,7 +979,7 @@ I hear ya. George, tell him about how he's always going on and on about subatomi
 我懂。乔治，你跟医生说说，他平时是怎么没完没了地聊亚原子粒子什么的。
 
 197
-00:10:50,690 --> 00:10:52,330
+00:10:50,690 --> 00:10:52,320
 Oh, he'll get to gabbin' about it.
 哦，等会儿他自己就会滔滔不绝讲起来的。
 
@@ -1104,7 +1104,7 @@ You'd be surprised how many children have food phobias.
 要说有多少孩子患有食物恐惧症，说出来能吓你们一跳。
 
 222
-00:12:01,430 --> 00:12:07,000
+00:12:01,430 --> 00:12:06,990
 Is that so? Oh, yeah. When I was Sheldon's age, I was afraid of that weird skin on top of puddin'. Really?
 是吗？可不是嘛。我像谢尔顿这么大时，就特别怕布丁上面结的那层怪皮。真的吗？
 
@@ -1144,7 +1144,7 @@ Right on, right on.
 好极了，好极了。
 
 230
-00:12:25,100 --> 00:12:26,580
+00:12:25,100 --> 00:12:26,570
 I checked the bathroom, the stairs.
 我查过洗手间了，楼梯间也找了。
 
@@ -1184,7 +1184,7 @@ I had gotten my first taste of serialized superheroes, and I needed more.
 我初次尝到了连载超级英雄漫画的滋味，如今欲罢不能。
 
 238
-00:13:00,250 --> 00:13:03,590
+00:13:00,250 --> 00:13:03,580
 Excuse me, do you have X-Men #137?
 打扰一下，请问你们这儿有《X战警》第137期吗？
 
@@ -1219,12 +1219,12 @@ I'm a complicated young man.
 我是一个思想复杂的少年。
 
 245
-00:13:21,030 --> 00:13:22,630
+00:13:21,030 --> 00:13:22,620
 I think we should call the police.
 我觉得咱们该报警。
 
 246
-00:13:22,650 --> 00:13:24,610
+00:13:22,650 --> 00:13:24,600
 We don't need the police. We'll find him.
 用不着报警，我们能找到他。
 
@@ -1334,7 +1334,7 @@ Don't have to have 'em. You live long enough, your hair and your teeth start fal
 不用自己生。活到一定岁数，头发和牙齿开始掉，晚上又尿床，你自己就成小宝宝了。
 
 268
-00:14:40,670 --> 00:14:41,570
+00:14:40,670 --> 00:14:41,560
 That's funny.
 好好笑哦。
 
@@ -1419,7 +1419,7 @@ Yeah. I guess I never thought about it that way before.
 也是，我以前还真没往这方面想过。
 
 285
-00:15:23,120 --> 00:15:29,460
+00:15:23,120 --> 00:15:29,450
 You kidding me? Right now, they would be nagging you about cleaning your room and doing your homework.
 那可不？要是没他，这会儿他们准在唠叨你们打扫房间、写作业呢。
 
@@ -1429,7 +1429,7 @@ Instead, you're sitting in a parking lot, eating a blizzard for dinner.
 结果现在呢，你们坐在停车场里，拿暴风雪冰淇淋当晚饭吃。
 
 287
-00:15:35,640 --> 00:15:37,840
+00:15:35,640 --> 00:15:37,830
 With cookie dough in it. Exactly.
 里头还加了曲奇面团。没错。
 
@@ -1444,7 +1444,7 @@ Mom told me they were taking him for a haircut.
 妈跟我说他们是带他去理发了啊。
 
 290
-00:15:45,850 --> 00:15:47,750
+00:15:45,850 --> 00:15:47,740
 Oh. Yeah.
 哦，对。
 
@@ -1519,7 +1519,7 @@ Because this was the day I became... The chewer.
 因为正是这一天，我化身成了……咀嚼侠。
 
 305
-00:17:24,710 --> 00:17:28,650
+00:17:24,710 --> 00:17:28,640
 Just like that, I overcame my fear of choking.
 就这样，我克服了对噎住的恐惧。
 
@@ -1534,7 +1534,7 @@ Take a penny, leave a penny, fireworks, potbelly stoves, dust bunnies, that fuzz
 零钱自取盒、烟花、大肚火炉、毛絮球，还有桃子上的绒毛。呃。
 
 308
-00:17:53,860 --> 00:18:04,850
+00:17:53,860 --> 00:18:04,840
 What I find interesting is how many supervillains are scientists: Doctor octopus, doctor doom, Lex Luthor, green goblin, the list goes on and on.
 我觉得很有意思的是，好多超级反派都是科学家：章鱼博士、毁灭博士、莱克斯·卢瑟、绿魔，数都数不清。
 

@@ -91,6 +91,16 @@ export type VocabCategoryMeta = {
   description: string;
   group: string;
   count: number;
+  /** 主题分组（数据驱动的分类体系），见 scripts/vocab-clean-and-score.py */
+  theme?: string;
+  themeLabel?: string;
+  themeOrder?: number;
+  wordCount?: number;
+  phraseCount?: number;
+  sentenceCount?: number;
+  difficultyAvg?: number;
+  /** 情景句子的场景顺序 */
+  scenes?: string[];
 };
 
 export type VocabEntry = {
@@ -117,4 +127,8 @@ export type VocabEntry = {
   audioEndSec?: number;
   pattern?: string;
   usage?: string;
+  subtopic?: string;
+  /** 1–100 难度分，越大越难 */
+  difficultyScore?: number;
+  difficultyBand?: "入门" | "基础" | "进阶" | "高阶";
 };

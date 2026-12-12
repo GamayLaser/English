@@ -88,7 +88,7 @@
       "id": "starter-022-012",
       "text": "You're booked on flight number CX.",
       "startSec": 22.78,
-      "endSec": 24.68,
+      "endSec": 24.65,
       "zh": "您订的是 CX 航空"
     },
     {
@@ -158,7 +158,7 @@
       "id": "starter-022-022",
       "text": "It departs at 5.30.",
       "startSec": 56.56,
-      "endSec": 58.02,
+      "endSec": 57.99,
       "zh": "五点半起飞。"
     },
     {

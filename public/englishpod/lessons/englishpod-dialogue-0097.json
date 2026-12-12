@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "44f5f19fcc8678c8367f940127c130d6611d950fdd13e5b21620768d1fbf378e",
   "duration": 72.229,
-  "content": "EnglishPod.com\nand now let's go to Kenny Williams for today's weather forecast thank you bill and good morning Salt Lake City what's the weather looking like today Kenny?\nwell it's a bit of a mixed bag in Utah today we've got heavy cloud cover here in northern Utah and we're calling for scattered showers throughout the day with a daytime high of 45 degrees now if we move down to the south of\nthe state we can see that a cold front is moving in we can expect clear skies but it will be quite cold with temperatures hovering around a 30 degree mark It's a chilly day, folks, so don't forget your coats.\nWhat about tomorrow, Kenny?\nDo you have good news for us?\nWell, it'll be a rainy day for northern Utah.\nWe can expect some isolated downpours in the morning.\nWinds will be coming in from the northeast, with gust reaching 23 miles per hour.\nSalt Lake City can expect the rain to turn to sleet in the evening.\nThings are looking a bit better for the south.\nWe'll see cloudy skies with a chance of showers.\nLater in the day, we can expect partly cloudy skies with a forecast high of 38 degrees.\nYou heard it, folks.\nIt's going to be a cold one.\nthat's right bill\nwe'll have more later on today on the six o'clock news that's the weather forecast for this morning",
+  "content": "EnglishPod.com\nand now let's go to Kenny Williams for today's weather forecast thank you bill and good morning Salt Lake City what's the weather looking like today Kenny?\nwell it's a bit of a mixed bag in Utah today we've got heavy cloud cover here in northern Utah and we're calling for scattered showers throughout the day with a daytime high of 45 degrees now if we move down to the south of\nthe state we can see that a cold front is moving in we can expect clear skies but it will be quite cold with temperatures hovering around a 30 degree mark It's a chilly day, folks, so don't forget your coats.\nWhat about tomorrow, Kenny?\nDo you have good news for us?\nWell, it'll be a rainy day for northern Utah.\nWe can expect some isolated downpours in the morning.\nWinds will be coming in from the northeast, with gust reaching 23 miles per hour.\nSalt Lake City can expect the rain to turn to sleet in the evening.\nThings are looking a bit better for the south.\nWe'll see cloudy skies with a chance of showers.\nLater in the day, we can expect partly cloudy skies with a forecast high of 38 degrees.\nYou heard it, folks.\nIt's going to be a cold one.\nthat's right bill\nwe'll have more later on today on the six o'clock news that's the weather forecast for this morning.",
   "cues": [
     {
       "id": "englishpod-dialogue-0097-001",
@@ -21,14 +21,14 @@
       "id": "englishpod-dialogue-0097-002",
       "text": "and now let's go to Kenny Williams for today's weather forecast thank you bill and good morning Salt Lake City what's the weather looking like today Kenny?",
       "startSec": 5.5,
-      "endSec": 13.64,
+      "endSec": 13.61,
       "zh": "现在让我们连线肯尼·威廉姆斯，带来今天的天气预报。谢谢你，比尔。早上好，盐湖城！今天天气怎么样，肯尼？"
     },
     {
       "id": "englishpod-dialogue-0097-003",
       "text": "well it's a bit of a mixed bag in Utah today we've got heavy cloud cover here in northern Utah and we're calling for scattered showers throughout the day with a daytime high of 45 degrees now if we move down to the south of",
       "startSec": 13.64,
-      "endSec": 23.71,
+      "endSec": 23.68,
       "zh": "嗯，今天犹他州的天气有点复杂。犹他州北部今天云层很厚，我们预计全天会有零星阵雨，白天最高气温45华氏度。现在如果我们往州的南部看，"
     },
     {
@@ -56,7 +56,7 @@
       "id": "englishpod-dialogue-0097-007",
       "text": "Well, it'll be a rainy day for northern Utah.",
       "startSec": 37.72,
-      "endSec": 39.83,
+      "endSec": 39.8,
       "zh": "嗯，犹他州北部明天会是雨天。"
     },
     {
@@ -105,14 +105,14 @@
       "id": "englishpod-dialogue-0097-014",
       "text": "You heard it, folks.",
       "startSec": 58.4,
-      "endSec": 59.34,
+      "endSec": 59.31,
       "zh": "大家都听到了。"
     },
     {
       "id": "englishpod-dialogue-0097-015",
       "text": "It's going to be a cold one.",
       "startSec": 59.34,
-      "endSec": 60.47,
+      "endSec": 60.44,
       "zh": "天气会很冷。"
     },
     {
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0097-017",
-      "text": "we'll have more later on today on the six o'clock news that's the weather forecast for this morning",
+      "text": "we'll have more later on today on the six o'clock news that's the weather forecast for this morning.",
       "startSec": 61.96,
       "endSec": 66.46,
       "zh": "我们将在六点新闻中带来更多消息。这就是今天早上的天气预报。"

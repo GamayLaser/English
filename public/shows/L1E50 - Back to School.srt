@@ -154,7 +154,7 @@ Hello class.
 同学们好。
 
 32
-00:03:11,900 --> 00:03:12,880
+00:03:11,900 --> 00:03:12,850
 Sorry I'm late.
 抱歉我迟到了。
 
@@ -219,7 +219,7 @@ Until next time …Like I was saying, many people are saying that violence in th
 下次见……就像我刚才说的，很多人都说城市里的暴力是个问题。一个非常大的问题。
 
 45
-00:04:55,830 --> 00:04:56,510
+00:04:55,830 --> 00:04:56,500
 * topic = subject
 * topic = 主题
 

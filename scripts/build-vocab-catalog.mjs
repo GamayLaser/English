@@ -18,6 +18,7 @@ const matcherEntries = entries.map((e) => ({
   category: e.category,
   word: e.word,
   definition: e.definition,
+  ...(typeof e.difficultyScore === "number" ? { difficultyScore: e.difficultyScore } : {}),
   ...(e.entryType ? { entryType: e.entryType } : {}),
   ...(e.imageId && e.imageId !== e.id ? { imageId: e.imageId } : {}),
 }));

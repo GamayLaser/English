@@ -31,7 +31,7 @@ export function getCardsBaseUrl(): string {
   return cardsCdnBase;
 }
 
-const VOCAB_DATA_REVISION = "20261208-sentences-clean-bilingual";
+const VOCAB_DATA_REVISION = "20261212-vocab-dedupe-difficulty";
 
 export async function loadVocabIndex(): Promise<VocabCategoryMeta[]> {
   if (indexCache) return indexCache;
@@ -82,7 +82,7 @@ export async function loadVocabMatcherEntries(categories: VocabCategoryMeta[]): 
   if (!matcherPromise) {
     matcherPromise = (async () => {
       try {
-        const res = await fetch("/vocab-data/matcher-index.json");
+        const res = await fetch("/vocab-data/matcher-index.json?v=" + VOCAB_DATA_REVISION);
         if (res.ok) {
           matcherCache = (await res.json()) as VocabEntry[];
           return matcherCache;
@@ -105,7 +105,7 @@ export async function loadAllVocabEntries(categories: VocabCategoryMeta[]): Prom
     const wordCategories = categories.filter((category) => category.count > 0 && category.group !== "sentence");
     catalogPromise = (async () => {
       try {
-        const catalogRes = await fetch("/vocab-data/catalog.json");
+        const catalogRes = await fetch("/vocab-data/catalog.json?v=" + VOCAB_DATA_REVISION);
         if (catalogRes.ok) {
           catalogCache = (await catalogRes.json()) as VocabEntry[];
           return catalogCache;

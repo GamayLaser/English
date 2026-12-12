@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "d5ee1f8244db9584ed54da6d776f3fc342e00d54813ca3bfe4aab7dfd1f73876",
   "duration": 61.44,
-  "content": "EnglishPod.com\nGood evening, my name is Fabio.\nI'll be your waiter for tonight.\nMay I take your order?\nNo, I'm still working on it.\nThis menu is not even in English.\nWhat's good here?\nFor you, sir.\nI would recommend spaghetti and meatballs Does it come with coke and fries?\nIt comes with either soup or salad and a complimentary glass of wine, sir\nI'll go with the spaghetti and meatballs, salad and the wine.\nExcellent choice.\nYour order will be ready soon.\nHow soon is soon?\n20 minutes?\nYou know what?\nI'll just go grab a burger across the street.",
+  "content": "EnglishPod.com\nGood evening, my name is Fabio.\nI'll be your waiter for tonight.\nMay I take your order?\nNo, I'm still working on it.\nThis menu is not even in English.\nWhat's good here?\nFor you, sir.\nI would recommend spaghetti and meatballs Does it come with coke and fries?\nIt comes with either soup or salad and a complimentary glass of wine, sir.\nI'll go with the spaghetti and meatballs, salad and the wine.\nExcellent choice.\nYour order will be ready soon.\nHow soon is soon?\n20 minutes?\nYou know what?\nI'll just go grab a burger across the street.",
   "cues": [
     {
       "id": "englishpod-dialogue-0001-001",
@@ -21,14 +21,14 @@
       "id": "englishpod-dialogue-0001-002",
       "text": "Good evening, my name is Fabio.",
       "startSec": 9.98,
-      "endSec": 12.12,
+      "endSec": 12.09,
       "zh": "晚上好，我叫法比奥。"
     },
     {
       "id": "englishpod-dialogue-0001-003",
       "text": "I'll be your waiter for tonight.",
       "startSec": 12.12,
-      "endSec": 13.46,
+      "endSec": 13.43,
       "zh": "今晚由我来为您服务。"
     },
     {
@@ -63,7 +63,7 @@
       "id": "englishpod-dialogue-0001-008",
       "text": "For you, sir.",
       "startSec": 21.32,
-      "endSec": 22.26,
+      "endSec": 22.23,
       "zh": "先生，为您推荐。"
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0001-010",
-      "text": "It comes with either soup or salad and a complimentary glass of wine, sir",
+      "text": "It comes with either soup or salad and a complimentary glass of wine, sir.",
       "startSec": 28.98,
       "endSec": 34.66,
       "zh": "配汤或沙拉，还有一杯赠送的葡萄酒，先生。"

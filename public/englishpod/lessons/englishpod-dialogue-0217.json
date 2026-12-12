@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "236146551cc3f951edd8824572d89daf37b899005e56c38d4ce2e3f7cde824c0",
   "duration": 94.772,
-  "content": "EnglishPod.com Thanks\na lot for pitching in once again Judy.\nWe really appreciate your help.\nIt seems that at this time of year there are more and more people who are struggling to make ends meet.\nThere aren't many professional chefs like you who are so generous with their time.\nDon't be silly Mark.\nI'm more than happy to debate my time to a good cause.\nVolunteering at the soup kitchen has been really rewarding for me.\nYou know, it's satisfying to provide good meals for those who are less fortunate.\nI feel like I'm really making a difference in some small way.\nWell, your skills are definitely appreciated here.\nThe people who come here have fallen on hard times, and a delicious hot meal can really bolster their spirits.\nWow, that smells great!\nThe needy are sure lucky to have you.\nThanks, Mark.\nHere you go.\nEnjoy your meal.\nThank you, my dear.\nOh, this looks lovely.\nYou're welcome.\nHello, sir.\nToday we have George.\nWhat are you doing here?\nHey, Judy.\nI'll have a little of everything.\nThanks.\nMmm smells great George seriously.\nWhat are you doing here?\nI haven't seen you since our divorce was finalized.\nYou've got no right to be here.\nYou're hardly homeless Don't be like that Judy.\nI really miss your home cooking",
+  "content": "EnglishPod.com Thanks\na lot for pitching in once again Judy.\nWe really appreciate your help.\nIt seems that at this time of year there are more and more people who are struggling to make ends meet.\nThere aren't many professional chefs like you who are so generous with their time.\nDon't be silly Mark.\nI'm more than happy to debate my time to a good cause.\nVolunteering at the soup kitchen has been really rewarding for me.\nYou know, it's satisfying to provide good meals for those who are less fortunate.\nI feel like I'm really making a difference in some small way.\nWell, your skills are definitely appreciated here.\nThe people who come here have fallen on hard times, and a delicious hot meal can really bolster their spirits.\nWow, that smells great!\nThe needy are sure lucky to have you.\nThanks, Mark.\nHere you go.\nEnjoy your meal.\nThank you, my dear.\nOh, this looks lovely.\nYou're welcome.\nHello, sir.\nToday we have George.\nWhat are you doing here?\nHey, Judy.\nI'll have a little of everything.\nThanks.\nMmm smells great George seriously.\nWhat are you doing here?\nI haven't seen you since our divorce was finalized.\nYou've got no right to be here.\nYou're hardly homeless Don't be like that Judy.\nI really miss your home cooking.",
   "cues": [
     {
       "id": "englishpod-dialogue-0217-001",
@@ -49,7 +49,7 @@
       "id": "englishpod-dialogue-0217-006",
       "text": "Don't be silly Mark.",
       "startSec": 20.44,
-      "endSec": 21.48,
+      "endSec": 21.45,
       "zh": "别这么说，马克。"
     },
     {
@@ -210,14 +210,14 @@
       "id": "englishpod-dialogue-0217-029",
       "text": "I haven't seen you since our divorce was finalized.",
       "startSec": 80.83,
-      "endSec": 83.11,
+      "endSec": 83.08,
       "zh": "自从我们离婚手续办完后，我就没见过你。"
     },
     {
       "id": "englishpod-dialogue-0217-030",
       "text": "You've got no right to be here.",
       "startSec": 83.11,
-      "endSec": 84.82,
+      "endSec": 84.79,
       "zh": "你没资格来这里。"
     },
     {
@@ -229,7 +229,7 @@
     },
     {
       "id": "englishpod-dialogue-0217-032",
-      "text": "I really miss your home cooking",
+      "text": "I really miss your home cooking.",
       "startSec": 87.99,
       "endSec": 89.73,
       "zh": "我真的很想念你做的家常菜。"

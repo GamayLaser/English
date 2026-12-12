@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "0f6fa3ab84109d1e6c65fa22c782f91b368ecddc84b34f46090958c897403551",
   "duration": 35.553,
-  "content": "Horses open sleigh, or the fields we go Laughing all the way, they'll talk about the wind Making spirits bright, what fun it is to ride and sing a sleigh song tonight Jingle\nbells, jingle\nbells, jingle bells,\nJingle Horses open sleigh",
+  "content": "Horses open sleigh, or the fields we go Laughing all the way, they'll talk about the wind Making spirits bright, what fun it is to ride and sing a sleigh song tonight Jingle\nbells, jingle\nbells, jingle bells,\nJingle Horses open sleigh.",
   "cues": [
     {
       "id": "englishpod-dialogue-0180-001",
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0180-004",
-      "text": "Jingle Horses open sleigh",
+      "text": "Jingle Horses open sleigh.",
       "startSec": 33.93,
       "endSec": 35.47,
       "zh": "叮当，马儿拉雪橇"

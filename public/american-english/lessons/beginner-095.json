@@ -5,21 +5,14 @@
   "lesson": 95,
   "audioUrl": "/american-english/beginner-095.mp3",
   "duration": 33.646,
-  "content": "Lesson 95,\na balanced diet.\nSome people eat to live, but there are others who live to eat.\nTo live a long and healthy life, we must learn to have a balanced diet.\nA balanced diet simply means a bit of everything.\nA diet which includes meat, fish, vegetables and fruit is, of course, ideal.\nIf you watch your diet, then you won't have to suffer the pain of going on a diet.",
+  "content": "Lesson 95, a balanced diet.\nSome people eat to live, but there are others who live to eat.\nTo live a long and healthy life, we must learn to have a balanced diet.\nA balanced diet simply means a bit of everything.\nA diet which includes meat, fish, vegetables and fruit is, of course, ideal.\nIf you watch your diet, then you won't have to suffer the pain of going on a diet.",
   "cues": [
     {
       "id": "beginner-095-001",
-      "text": "Lesson 95,",
+      "text": "Lesson 95, a balanced diet.",
       "startSec": 1.7,
-      "endSec": 3.08,
-      "zh": "第九十五课，"
-    },
-    {
-      "id": "beginner-095-002",
-      "text": "a balanced diet.",
-      "startSec": 3.4,
       "endSec": 5.0,
-      "zh": "均衡的饮食。"
+      "zh": "第九十五课，均衡的饮食。"
     },
     {
       "id": "beginner-095-003",
@@ -63,6 +56,6 @@
     "audioSha256": "92c8b3720dcfd13411c8ecca12651ae9ac6ce3dbf6764124bef4a5cbab18041c",
     "automaticChecksOnly": true
   },
-  "contentZh": "第九十五课，\n均衡的饮食。\n有人吃饭是为了活着，也有人活着是为了吃饭。\n要想健康长寿，我们必须学会均衡饮食。\n均衡饮食说白了就是什么都吃一点。\n当然，包含肉、鱼、蔬菜和水果的饮食最理想。\n只要平时注意饮食，就不必受节食之苦了。",
+  "contentZh": "第九十五课，均衡的饮食。\n有人吃饭是为了活着，也有人活着是为了吃饭。\n要想健康长寿，我们必须学会均衡饮食。\n均衡饮食说白了就是什么都吃一点。\n当然，包含肉、鱼、蔬菜和水果的饮食最理想。\n只要平时注意饮食，就不必受节食之苦了。",
   "titleZh": "均衡的饮食"
 }

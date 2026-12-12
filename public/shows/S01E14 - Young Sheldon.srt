@@ -49,7 +49,7 @@ is once again the hit of the potluck.
 又一次成了百乐餐上最受欢迎的菜。
 
 11
-00:00:28,380 --> 00:00:30,060
+00:00:28,380 --> 00:00:30,030
 That's great, honey. I feel bad
 太棒了，亲爱的。我真替
 
@@ -94,7 +94,7 @@ Hi, Selena. Oh, yeah.
 嗨，塞琳娜。哦，记得。
 
 20
-00:00:47,965 --> 00:00:48,966
+00:00:47,965 --> 00:00:48,940
 Gqué tal?
 你好吗？
 
@@ -109,7 +109,7 @@ Why, yes, I am.
 对啊，没错。
 
 23
-00:00:52,460 --> 00:00:54,670
+00:00:52,460 --> 00:00:54,640
 You can think it... You don't need to say it.
 心里想想就行了……不用说出来。
 
@@ -179,22 +179,22 @@ Oh.
 哦。
 
 37
-00:01:25,480 --> 00:01:27,100
+00:01:25,480 --> 00:01:27,080
 I don't know if you've heard,
 我不知道你听说了没有，
 
 38
-00:01:27,110 --> 00:01:28,480
+00:01:27,110 --> 00:01:28,450
 but our church secretary,
 但我们教堂的秘书，
 
 39
-00:01:28,480 --> 00:01:30,800
+00:01:28,480 --> 00:01:30,770
 Elizabeth sohinki, is currently seeking treatment
 伊丽莎白·索辛基，目前正在接受治疗，
 
 40
-00:01:30,800 --> 00:01:33,060
+00:01:30,800 --> 00:01:33,030
 for a little problem with... shall we say...
 因为一点小毛病……怎么说呢……
 
@@ -209,7 +209,7 @@ Oh. So that rumor's true.
 哦，原来传言是真的。
 
 43
-00:01:36,806 --> 00:01:37,860
+00:01:36,806 --> 00:01:37,830
 Mm-hmm. Well, she did
 嗯哼。难怪她以前
 
@@ -224,7 +224,7 @@ Alert, shaky, sweaty. Anyway,
 亢奋、手抖、还冒汗。总之，
 
 46
-00:01:42,400 --> 00:01:44,550
+00:01:42,400 --> 00:01:44,520
 we need someone to step in and fill the position.
 我们需要找个人来接替这个职位。
 
@@ -254,7 +254,7 @@ And I'd also head the planning committee
 而且我还会担任筹委会主席，
 
 52
-00:01:57,286 --> 00:01:59,000
+00:01:57,286 --> 00:01:58,970
 for all the social events,
 负责所有社交活动，
 
@@ -319,7 +319,7 @@ What?
 什么意思？
 
 65
-00:02:31,200 --> 00:02:32,540
+00:02:31,200 --> 00:02:32,510
 You know, be one.
 你懂的，be one（成为一员）。
 
@@ -339,7 +339,7 @@ Well, now that you explained it, it's funny.
 好吧，经你这么一解释，还挺好笑的。
 
 69
-00:02:38,784 --> 00:02:40,530
+00:02:38,784 --> 00:02:40,500
 Yeah. Might be a thinker.
 是啊，得动动脑筋才能懂。
 
@@ -354,12 +354,12 @@ What about the twins?
 那双胞胎怎么办？
 
 72
-00:02:46,380 --> 00:02:48,900
+00:02:46,380 --> 00:02:48,870
 Well, I'll still get 'em off to school every day.
 嗯，早上我还是会送他们去上学。
 
 73
-00:02:48,900 --> 00:02:50,706
+00:02:48,900 --> 00:02:50,680
 And when they get home,
 等他们放学回家，
 
@@ -369,7 +369,7 @@ mom can keep an eye on 'em till I get back.
 妈可以帮我照看一下，直到我下班回来。
 
 75
-00:02:53,841 --> 00:02:54,830
+00:02:53,841 --> 00:02:54,820
 Think she'll go for it?
 你觉得她会答应吗？
 
@@ -394,7 +394,7 @@ You come on. I'm in the prime of my life.
 你才拜托呢。我现在正值人生巅峰。
 
 80
-00:03:03,309 --> 00:03:06,228
+00:03:03,309 --> 00:03:06,220
 I got my water aerobics and my salsa dancing
 我有水中健身操，有萨尔萨舞课，
 
@@ -409,7 +409,7 @@ But you love your grandchildren.
 可你不是很疼你的外孙和外孙女吗。
 
 83
-00:03:09,760 --> 00:03:12,320
+00:03:09,760 --> 00:03:12,290
 I love ice cream, too, but I don't want to eat it
 我也爱吃冰淇淋啊，但我不希望
 
@@ -439,7 +439,7 @@ Kinda defeats the purpose of making extra money.
 那我出去打工赚外快还有什么意义。
 
 89
-00:03:22,220 --> 00:03:23,100
+00:03:22,220 --> 00:03:23,070
 Oh, yeah, right.
 哦，对，也是。
 
@@ -454,7 +454,7 @@ Georgie.
 小乔治呢。
 
 92
-00:03:26,010 --> 00:03:27,097
+00:03:26,010 --> 00:03:27,090
 Football practice.
 他要参加橄榄球训练。
 
@@ -479,7 +479,7 @@ and missy... is his sister.
 而米茜……是他妹妹。
 
 97
-00:03:40,040 --> 00:03:41,580
+00:03:40,040 --> 00:03:41,550
 I think they'll be fine home alone
 我觉得放学后就他们俩待在家里
 
@@ -499,12 +499,12 @@ As a matter of fact, I actually think it'll be great for them.
 事实上，我反而觉得这对他们有好处。
 
 101
-00:03:48,600 --> 00:03:50,390
+00:03:48,600 --> 00:03:50,360
 These kids today are so coddled,
 现在的孩子被宠坏了，
 
 102
-00:03:50,390 --> 00:03:52,120
+00:03:50,390 --> 00:03:52,090
 I honestly think y'all are raising
 说真的，我觉得你们正在把这一代人
 
@@ -579,7 +579,7 @@ You know what, it's okay.
 算了，没关系。
 
 117
-00:04:35,910 --> 00:04:37,205
+00:04:35,910 --> 00:04:37,180
 The timing wasn't right.
 时机不太对。
 
@@ -609,12 +609,12 @@ Go ahead and take the job.
 你尽管去接下那份工作。
 
 123
-00:05:02,011 --> 00:05:02,955
+00:05:02,011 --> 00:05:02,940
 Yeah, if it turns out
 是啊，要是到时候发现
 
 124
-00:05:02,970 --> 00:05:04,520
+00:05:02,970 --> 00:05:04,490
 Sheldon and missy can't look out for themselves
 谢尔顿和米茜放学后那几个小时
 
@@ -629,7 +629,7 @@ then... well, we'll cross that bridge when we come to it.
 那……船到桥头自然直，到时候再说。
 
 127
-00:05:09,894 --> 00:05:10,940
+00:05:09,894 --> 00:05:10,910
 Are you sure about this?
 你确定这样行吗？
 
@@ -664,12 +664,12 @@ Mmm.
 嗯。
 
 134
-00:05:26,090 --> 00:05:27,450
+00:05:26,090 --> 00:05:27,420
 Thank you, god, for this food
 感谢上帝赐予我们这些食物，
 
 135
-00:05:27,450 --> 00:05:29,222
+00:05:27,450 --> 00:05:29,220
 we're about to receive, and for the nourishment
 滋养我们的身体，也请赐福给准备食物的双手。
 
@@ -709,7 +709,7 @@ I'm not sure I care.
 那我不太确定我关不关心了。
 
 143
-00:05:44,900 --> 00:05:47,020
+00:05:44,900 --> 00:05:46,990
 Starting next Monday, I'm gonna take
 从下周一开始，我要去教堂
 
@@ -729,7 +729,7 @@ Well, nothing will change in the morning... I'll make breakfast,
 嗯，早上一切照旧……我来做早饭，
 
 147
-00:05:54,400 --> 00:05:56,380
+00:05:54,400 --> 00:05:56,350
 take you both to school. Then, after school,
 送你们俩去上学。然后放学后，
 
@@ -739,7 +739,7 @@ you'll come home, do your homework,
 你们自己回家，写作业，
 
 149
-00:05:58,600 --> 00:06:00,320
+00:05:58,600 --> 00:06:00,290
 watch TV, play with your toys
 看看电视，玩玩玩具，
 
@@ -774,7 +774,7 @@ That's a brave choice.
 真是勇敢的决定。
 
 156
-00:06:12,530 --> 00:06:14,720
+00:06:12,530 --> 00:06:14,710
 Look, this job is important to your mother.
 听着，这份工作对你们妈妈很重要。
 
@@ -859,7 +859,7 @@ It's like she can read my mind.
 她简直能读懂我的心思。
 
 173
-00:07:06,650 --> 00:07:07,600
+00:07:06,650 --> 00:07:07,570
 Don't worry, mom.
 别担心，妈。
 
@@ -924,7 +924,7 @@ Okay, later.
 好了，回头见。
 
 186
-00:07:38,130 --> 00:07:40,860
+00:07:38,130 --> 00:07:40,850
 Sorry to bother you, peg, is pastor Jeff available?
 不好意思打扰了，佩格，杰夫牧师现在有空吗？
 
@@ -944,7 +944,7 @@ He's on the phone.
 他在打电话。
 
 190
-00:07:57,690 --> 00:08:00,820
+00:07:57,690 --> 00:08:00,790
 You know, my mother's had some luck cutting back on the smoking
 你知道吗，我妈嚼那个尼古丁口香糖，
 
@@ -1004,12 +1004,12 @@ So, I've been going over the books,
 那个，我一直在核对账本，
 
 202
-00:08:22,970 --> 00:08:25,390
+00:08:22,970 --> 00:08:25,360
 and I think we have enough money in our budget
 我觉得我们预算里的钱足够
 
 203
-00:08:25,390 --> 00:08:27,550
+00:08:25,390 --> 00:08:27,520
 to purchase a personal computer
 买一台个人电脑，
 
@@ -1024,12 +1024,12 @@ Okay.
 好啊。
 
 206
-00:08:31,800 --> 00:08:34,040
+00:08:31,800 --> 00:08:34,010
 Well, uh, why don't you leave the paperwork here,
 那，呃，你把文件留在这儿吧，
 
 207
-00:08:34,040 --> 00:08:35,260
+00:08:34,040 --> 00:08:35,230
 and I'll-I'll take a look at it.
 我……我回头看看。
 
@@ -1064,7 +1064,7 @@ All righty.
 那好吧。
 
 214
-00:08:48,540 --> 00:08:50,120
+00:08:48,540 --> 00:08:50,090
 Hey, if you have a minute,
 对了，要是您有空的话，
 
@@ -1129,7 +1129,7 @@ What's your homework?
 你的作业是什么？
 
 227
-00:10:09,110 --> 00:10:10,825
+00:10:09,110 --> 00:10:10,800
 Non-euclidean geometry.
 非欧几何。
 
@@ -1219,12 +1219,12 @@ And you don't think we can.
 可你觉得我们不行。
 
 245
-00:11:12,900 --> 00:11:13,960
+00:11:12,900 --> 00:11:13,930
 Of course I do.
 我当然觉得你们行。
 
 246
-00:11:13,960 --> 00:11:15,420
+00:11:13,960 --> 00:11:15,390
 I'm the one who told your mother
 当初就是我跟你们妈妈说
 
@@ -1269,7 +1269,7 @@ And I'm happy to keep this little incident a secret.
 而且我很乐意替你们保守刚才这个小秘密。
 
 255
-00:11:34,400 --> 00:11:36,280
+00:11:34,400 --> 00:11:36,250
 Really? I'm telling everyone.
 真的吗？我倒要告诉所有人。
 
@@ -1294,7 +1294,7 @@ That's when it is wonderful.
 恋爱的时候本来就是美好的。
 
 260
-00:11:49,650 --> 00:11:51,780
+00:11:49,650 --> 00:11:51,760
 All the problems started once we got married.
 可一结了婚，所有问题就都冒出来了。
 
@@ -1304,12 +1304,12 @@ Well, marriage will do that to a relationship.
 嗯，婚姻就是会这样改变一段关系。
 
 262
-00:11:54,560 --> 00:11:56,280
+00:11:54,560 --> 00:11:56,250
 I-I got Selena a credit card
 我……我给塞琳娜办了张信用卡，
 
 263
-00:11:56,280 --> 00:11:58,280
+00:11:56,280 --> 00:11:58,250
 to make small purchases for the house.
 让她买点家里用的小东西。
 
@@ -1324,7 +1324,7 @@ You know what she did?
 你知道她干了什么吗？
 
 266
-00:12:03,060 --> 00:12:04,820
+00:12:03,060 --> 00:12:04,790
 She went to that sharper image store
 她跑到那家锐步（Sharper Image）精品店，
 
@@ -1349,7 +1349,7 @@ It's $2,000.
 要两千美元呢。
 
 271
-00:12:11,880 --> 00:12:14,670
+00:12:11,880 --> 00:12:14,640
 Oh. Well, seeing as I know how much you make,
 哦，不过既然我知道你赚多少钱，
 
@@ -1364,7 +1364,7 @@ I... uh-uh.
 我……嗯哼，确实。
 
 274
-00:12:18,980 --> 00:12:20,500
+00:12:18,980 --> 00:12:20,470
 Of all the afflictions
 在所有可能降临到孩子身上的磨难中，
 
@@ -1419,7 +1419,7 @@ Call meemaw!
 快叫姥姥来！
 
 285
-00:12:46,920 --> 00:12:47,940
+00:12:46,920 --> 00:12:47,930
 Oh, calm down.
 哦，冷静点。
 
@@ -1494,7 +1494,7 @@ What's "gowz"?
 什么是“gowz”？
 
 300
-00:13:19,360 --> 00:13:21,740
+00:13:19,360 --> 00:13:21,710
 It's gauze, and the fact that you don't know that
 那念“纱布”，你连这都不认识，
 
@@ -1659,7 +1659,7 @@ Glad to hear it.
 那就好。
 
 333
-00:14:53,930 --> 00:14:54,950
+00:14:53,930 --> 00:14:54,920
 I'm watching TV,
 我正在看电视，
 
@@ -1669,7 +1669,7 @@ and Sheldon's reading quietly.
 谢尔顿在安静地看书。
 
 335
-00:14:58,050 --> 00:14:59,370
+00:14:58,050 --> 00:14:59,340
 I knew you could handle this.
 我就知道你们能应付得来。
 
@@ -1734,7 +1734,7 @@ Well, I'm not going in there.
 反正我不进那个房间。
 
 348
-00:15:27,860 --> 00:15:29,240
+00:15:27,860 --> 00:15:29,210
 Hello. Cooper residence.
 喂，库珀家。
 
@@ -1779,7 +1779,7 @@ She wants to know how my day's going.
 她问我今天过得怎么样。
 
 357
-00:15:48,260 --> 00:15:49,420
+00:15:48,260 --> 00:15:49,390
 Say it's going good.
 说“过得不错（going good）”。
 
@@ -1789,17 +1789,17 @@ I can't say that.
 我不能这么说。
 
 359
-00:15:50,400 --> 00:15:51,160
+00:15:50,400 --> 00:15:51,150
 Why not?
 为什么不能？
 
 360
-00:15:51,180 --> 00:15:52,190
+00:15:51,180 --> 00:15:52,160
 It's bad grammar.
 这语法不对。
 
 361
-00:15:52,190 --> 00:15:53,480
+00:15:52,190 --> 00:15:53,460
 How are you supposed to say it?
 那你该怎么说？
 
@@ -1814,7 +1814,7 @@ Oh, that's nice.
 哦，那就好。
 
 364
-00:15:56,760 --> 00:15:58,150
+00:15:56,760 --> 00:15:58,120
 I've got to get back to work,
 我得回去工作了，
 
@@ -1854,12 +1854,12 @@ I-It was wrong of me to unload my personal business on you.
 我……我不该把自己的私事倒给你听。
 
 372
-00:16:18,270 --> 00:16:19,820
+00:16:18,270 --> 00:16:19,800
 Here it is, your first day and all.
 今天还是你第一天上班呢。
 
 373
-00:16:19,830 --> 00:16:20,985
+00:16:19,830 --> 00:16:20,960
 Oh, that's fine.
 哦，没关系的。
 
@@ -1879,7 +1879,7 @@ Really? 'Cause you told me a lot.
 真的吗？可你已经说了很多了。
 
 377
-00:16:27,010 --> 00:16:29,080
+00:16:27,010 --> 00:16:29,060
 This morning, while Selena was in the shower,
 今天早上，趁塞琳娜在洗澡的时候，
 
@@ -1889,7 +1889,7 @@ I went through her purse and I took the credit card.
 我翻了她的钱包，把那张信用卡拿走了。
 
 379
-00:16:31,590 --> 00:16:33,115
+00:16:31,590 --> 00:16:33,090
 Oh, my. Now,
 哦，天哪。那你觉得
 
@@ -1919,12 +1919,12 @@ but on the other hand...
 但另一方面……
 
 385
-00:16:48,550 --> 00:16:50,415
+00:16:48,550 --> 00:16:50,380
 Well, there is no other hand.
 算了，没有另一方面。
 
 386
-00:16:50,415 --> 00:16:51,930
+00:16:50,415 --> 00:16:51,900
 You can't be doing things like that
 你不能做这种事，
 
@@ -1964,7 +1964,7 @@ Because of the language barrier?
 是因为语言障碍吗？
 
 394
-00:17:08,320 --> 00:17:11,200
+00:17:08,320 --> 00:17:11,170
 That, and I implied, when we were dating,
 一部分是，而且我们约会的时候，
 
@@ -1984,7 +1984,7 @@ You saw her.
 你也看见她了。
 
 398
-00:17:18,914 --> 00:17:20,440
+00:17:18,914 --> 00:17:20,410
 Uh, she is the kind of woman
 呃，她就是那种能让男人
 
@@ -2029,7 +2029,7 @@ Thank you.
 谢谢你。
 
 407
-00:17:45,815 --> 00:17:48,420
+00:17:45,815 --> 00:17:48,390
 God, please give me the strength
 上帝啊，请赐予我力量，
 
@@ -2094,7 +2094,7 @@ Nothing you can say will change my mind.
 你说什么都改变不了我的主意。
 
 420
-00:18:13,700 --> 00:18:15,440
+00:18:13,700 --> 00:18:15,410
 What if it gets infected and turns green
 要是感染发绿了怎么办，
 
@@ -2159,7 +2159,7 @@ How long till you're sterile?
 要泡多久才算无菌？
 
 433
-00:18:51,470 --> 00:18:52,230
+00:18:51,470 --> 00:18:52,220
 I don't know,
 我不知道，
 
@@ -2209,7 +2209,7 @@ Be right back.
 等我一下，马上回来。
 
 443
-00:19:24,430 --> 00:19:27,730
+00:19:24,430 --> 00:19:27,700
 In 1989 the Milton Bradley company
 1989年，米尔顿·布拉德利公司
 
@@ -2224,7 +2224,7 @@ but only one where you were the doctor.
 但只有一款能让你当医生。
 
 446
-00:19:38,280 --> 00:19:40,340
+00:19:38,280 --> 00:19:40,310
 Operation came complete
 “妙手医生”（Operation）桌游配备齐全，
 
@@ -2244,7 +2244,7 @@ and, most importantly, one pair of genuine tweezers.
 最重要的是，还有一把货真价实的镊子。
 
 450
-00:19:56,980 --> 00:19:59,940
+00:19:56,980 --> 00:19:59,910
 My sister performed a medical procedure using
 那天我妹妹用一款儿童桌游
 

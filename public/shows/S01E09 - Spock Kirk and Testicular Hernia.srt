@@ -4,7 +4,7 @@ Captain kirk: The enterprise is preparing to leave beta III in star system c-111
 柯克舰长：企业号正准备离开C-111星系的贝塔三号行星。
 
 2
-00:00:07,690 --> 00:00:16,080
+00:00:07,690 --> 00:00:16,070
 Sociologist lindstrom is remaining behind with a party of experts who will help restore the planet's culture to a human form.
 社会学家林德斯特伦将与一批专家留下来，协助将这颗星球的文明恢复到人类形态。
 
@@ -19,7 +19,7 @@ A marvelous feat of engineering.
 真是了不起的工程壮举。
 
 5
-00:00:20,000 --> 00:00:23,240
+00:00:20,000 --> 00:00:23,230
 A computer capable of directing the lives of millions of human beings.
 一台能够指引数百万人生活的计算机。
 
@@ -64,7 +64,7 @@ That's why I identify with him.
 这就是我跟他很有共鸣的原因。
 
 14
-00:00:50,920 --> 00:00:53,020
+00:00:50,920 --> 00:00:53,010
 Good luck. I gravitate a little more towards kirk.
 那祝你好运咯。我倒是更偏向柯克一点。
 
@@ -104,12 +104,12 @@ Is that really a good use of my time?
 这真的算是在合理利用我的时间吗？
 
 22
-00:01:11,110 --> 00:01:12,990
+00:01:11,110 --> 00:01:12,980
 Come on. I'm asking nice.
 得了吧，我都好声好气求你了。
 
 23
-00:01:13,010 --> 00:01:15,070
+00:01:13,010 --> 00:01:15,060
 If he doesn't pass, he won't be able to play football.
 要是他考不及格，就没法打橄榄球了。
 
@@ -124,7 +124,7 @@ So? Your mother's mean to me. I still try to be helpful.
 那又怎样？你妈对我也不好，我还不照样尽量搭把手。
 
 26
-00:01:21,390 --> 00:01:22,950
+00:01:21,390 --> 00:01:22,940
 Does she break wind on your head?
 她会对着你脑袋放屁吗？
 
@@ -294,7 +294,7 @@ Maybe for you.
 对你来说也许吧。
 
 60
-00:03:23,190 --> 00:03:24,950
+00:03:23,190 --> 00:03:24,940
 No, it's simple for everybody.
 不，对谁来说都很简单。
 
@@ -314,7 +314,7 @@ Try this. Close your eyes.
 试试这样，闭上眼睛。
 
 64
-00:03:33,040 --> 00:03:38,140
+00:03:33,040 --> 00:03:38,130
 'Kay. Can you see the slope of the line given by the coefficients of x and y?
 好。你能从x和y的系数看出这条直线的斜率吗？
 
@@ -399,7 +399,7 @@ Dad!
 爸！
 
 81
-00:04:24,020 --> 00:04:24,980
+00:04:24,020 --> 00:04:24,970
 George sr.: Keep going.
 乔治：继续。
 
@@ -434,7 +434,7 @@ I consoled myself with the knowledge that I was wonderful at everything else.
 我只能这样宽慰自己：好在我在其他所有事上都很出色。
 
 88
-00:04:45,570 --> 00:04:48,640
+00:04:45,570 --> 00:04:48,630
 N n take one and pass it back.
 拿一份往后传。
 
@@ -489,7 +489,7 @@ What?
 什么？
 
 99
-00:05:15,280 --> 00:05:16,740
+00:05:15,280 --> 00:05:16,730
 I enjoyed it very much.
 我做得很开心。
 
@@ -504,7 +504,7 @@ No, I don't have another one.
 没有，我可没有多余的了。
 
 102
-00:05:21,180 --> 00:05:22,640
+00:05:21,180 --> 00:05:22,630
 J-Just read ahead in the textbook.
 你、你就自己预习后面的课本吧。
 
@@ -584,7 +584,7 @@ Well, don't be so high-and-mighty.
 切，别摆出一副圣人架子。
 
 118
-00:06:03,710 --> 00:06:05,190
+00:06:03,710 --> 00:06:05,180
 I drank when I was pregnant with you.
 我怀你的时候就喝过酒。
 
@@ -624,7 +624,7 @@ Well, I'm gonna ask Jesus to help you get a good grade on that test.
 那好，我就去求耶稣保佑你这次考试拿个好成绩。
 
 126
-00:06:22,210 --> 00:06:24,550
+00:06:22,210 --> 00:06:24,540
 Shouldn't you have asked him before he took it?
 难道不该在他考试之前就求吗？
 
@@ -744,7 +744,7 @@ That'll never happen. He'll get kicked off the team.
 他绝不可能去自首的，会被踢出校队的。
 
 150
-00:07:41,680 --> 00:07:43,520
+00:07:41,680 --> 00:07:43,510
 I'm sorry, I can't accept this.
 抱歉，我无法接受这种事。
 
@@ -819,7 +819,7 @@ I don't see nothin'.
 这既是在妨碍司法公正，又恶心透顶。
 
 165
-00:09:13,180 --> 00:09:18,600
+00:09:13,180 --> 00:09:18,590
 Oh, relax. By passing that test, I get to play football, and you get to go to the train store.
 行了，放轻松。我通过考试就能继续打橄榄球，你也能去火车模型店了。
 
@@ -964,7 +964,7 @@ Georgie cheated on the test.
 哦。
 
 194
-00:10:34,690 --> 00:10:36,270
+00:10:34,690 --> 00:10:36,260
 And nothing bad happened.
 结果什么坏事也没发生。
 
@@ -1009,7 +1009,7 @@ I don't think you should let it bother you very much.
 我觉得你别把这事太往心里去。
 
 203
-00:11:01,580 --> 00:11:06,660
+00:11:01,580 --> 00:11:06,650
 I mean, there's always gonna be people in this world who are playing fast and loose with the rules.
 我的意思是，这世上总有那么些人办事不讲规矩、投机取巧。
 
@@ -1059,7 +1059,7 @@ The kobayashi mar... The what?
 小林丸…… 什么玩意儿？
 
 213
-00:11:35,270 --> 00:11:38,204
+00:11:35,270 --> 00:11:38,190
 Kobayashi mar... Kirk is a legend because of it.
 小林丸……柯克就是靠这个成了传奇。
 
@@ -1104,7 +1104,7 @@ Hmm.
 嗯。
 
 222
-00:12:09,630 --> 00:12:11,790
+00:12:09,630 --> 00:12:11,780
 All right. Well, I'm gonna go play with this train.
 好吧，那我去玩这列小火车了。
 
@@ -1474,7 +1474,7 @@ Today, we're going to learn about sir Isaac Newton.
 今天，我们要学习关于艾萨克·牛顿爵士的知识。
 
 296
-00:16:14,280 --> 00:16:15,523
+00:16:14,280 --> 00:16:15,510
 Hello, old friend.
 你好啊，老朋友。
 
@@ -1574,7 +1574,7 @@ It's got that little swoopy thing going on.
 上面还有那种飘逸的小弯钩呢。
 
 316
-00:16:57,520 --> 00:16:58,560
+00:16:57,520 --> 00:16:58,550
 I didn't write it.
 真不是我写的。
 
@@ -1634,7 +1634,7 @@ Wait.
 等等。
 
 328
-00:17:29,130 --> 00:17:31,070
+00:17:29,130 --> 00:17:31,060
 Koshimaki Magoo.
 科希马基马古。
 
@@ -1659,7 +1659,7 @@ Wait a minute, I'm gonna get this.
 谢尔顿·库珀谨上。
 
 333
-00:17:47,190 --> 00:17:49,330
+00:17:47,190 --> 00:17:49,320
 P.s. My meemaw makes excellent brisket."
 附言：我姥姥做的烤牛腩特别好吃。”
 
@@ -1709,7 +1709,7 @@ Starting in the library, where I had to reshelve hundreds of books.
 先是从图书馆开始，我得把几百本书重新上架。
 
 343
-00:18:25,890 --> 00:18:28,150
+00:18:25,890 --> 00:18:28,140
 Well, to be honest, that one was a hoot.
 好吧，老实说，那一项其实挺好玩的。
 

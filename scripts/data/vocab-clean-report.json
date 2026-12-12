@@ -1,0 +1,238 @@
+{
+ "before": {
+  "sentence": 9313,
+  "phrase": 1359,
+  "word": 3168,
+  "categories": 94,
+  "sentenceTopics": {
+   "学习与校园": 911,
+   "日常起居与作息": 620,
+   "社交与日常礼貌": 601,
+   "餐饮与厨房": 472,
+   "休闲游戏与户外": 976,
+   "家庭与日常对话": 3830,
+   "出行与旅行": 386,
+   "居家与家务": 167,
+   "情绪与鼓励沟通": 336,
+   "购物与消费": 182,
+   "健康与安全": 257,
+   "工作与商务沟通": 575
+  }
+ },
+ "after": {
+  "sentence": 9259,
+  "phrase": 1359,
+  "word": 3168,
+  "categories": 93,
+  "sentenceTopics": {
+   "高频口语": 378,
+   "晨间起居": 744,
+   "社交问候": 734,
+   "饮食用餐": 354,
+   "管教安全": 612,
+   "学习校园": 1571,
+   "家务整理": 273,
+   "外出交通": 522,
+   "游戏运动": 1095,
+   "睡前夜间": 228,
+   "情绪性格": 696,
+   "购物消费": 182,
+   "节日天气": 410,
+   "健康身体": 400,
+   "育儿成长": 485,
+   "工作商务": 575
+  }
+ },
+ "removedDuplicates": {
+  "sentence": 54
+ },
+ "homographsKept": 41,
+ "duplicateExamples": [
+  [
+   "Time to wake up!",
+   "Time to wake up"
+  ],
+  [
+   "Hurry up, honey.",
+   "Hurry up, honey!"
+  ],
+  [
+   "I'm full!",
+   "I'm full."
+  ],
+  [
+   "Good job!",
+   "Good job."
+  ],
+  [
+   "Thank you!",
+   "Thank you."
+  ],
+  [
+   "I'll do it after I'm done with this.",
+   "I'll do it after I'm done with this!"
+  ],
+  [
+   "Thanks!",
+   "Thanks."
+  ],
+  [
+   "No!",
+   "No."
+  ],
+  [
+   "Of course!",
+   "Of course."
+  ],
+  [
+   "Wait!",
+   "Wait,"
+  ],
+  [
+   "It's done.",
+   "It's done!"
+  ],
+  [
+   "Mom's busy.",
+   "Mom's busy!"
+  ],
+  [
+   "I love you both the same.",
+   "I love you both the same!"
+  ],
+  [
+   "It's too late!",
+   "It's too late."
+  ],
+  [
+   "There you are!",
+   "There you are."
+  ],
+  [
+   "Say, uh.",
+   "Say, uh..."
+  ],
+  [
+   "Mom,",
+   "Mom!"
+  ],
+  [
+   "Bye.",
+   "Bye!"
+  ],
+  [
+   "Good morning!",
+   "Good morning."
+  ],
+  [
+   "Have a good day.",
+   "Have a good day!"
+  ],
+  [
+   "I can't hold it.",
+   "I can't hold it!"
+  ],
+  [
+   "I have to poop.",
+   "I have to poop!"
+  ],
+  [
+   "Get it off.",
+   "Get it off!"
+  ],
+  [
+   "Yeah.",
+   "yeah!"
+  ],
+  [
+   "Don't move.",
+   "Don't move!"
+  ],
+  [
+   "Goodbye.",
+   "Goodbye!"
+  ],
+  [
+   "Hello.",
+   "Hello!"
+  ],
+  [
+   "I can't wait.",
+   "I can't wait!"
+  ],
+  [
+   "Hush.",
+   "Hush!"
+  ],
+  [
+   "Let's go.",
+   "Let's go!"
+  ],
+  [
+   "It was fun!",
+   "It was fun."
+  ],
+  [
+   "Mom, it's not working.",
+   "Mom, it's not working!"
+  ],
+  [
+   "It's too loud.",
+   "It's too loud!"
+  ],
+  [
+   "Please turn it down.",
+   "Please turn it down!"
+  ],
+  [
+   "It stinks!",
+   "It stinks."
+  ],
+  [
+   "Hey!",
+   "Hey,"
+  ],
+  [
+   "Right!",
+   "Right."
+  ],
+  [
+   "Stop.",
+   "Stop!"
+  ],
+  [
+   "That's right.",
+   "That's right!"
+  ],
+  [
+   "Be careful.",
+   "Be careful!"
+  ]
+ ],
+ "mergedCategories": {
+  "linking-adverbs": "time-frequency"
+ },
+ "difficulty": {
+  "word": {
+   "入门": 505,
+   "基础": 1783,
+   "进阶": 677,
+   "高阶": 203,
+   "mean": 42.3
+  },
+  "phrase": {
+   "入门": 567,
+   "基础": 517,
+   "进阶": 235,
+   "高阶": 40,
+   "mean": 34.4
+  },
+  "sentence": {
+   "入门": 3838,
+   "基础": 4865,
+   "进阶": 549,
+   "高阶": 7,
+   "mean": 29.2
+  }
+ }
+}

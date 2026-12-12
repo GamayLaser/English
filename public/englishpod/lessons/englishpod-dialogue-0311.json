@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 55.771,
-  "content": "EnglishPod.com Okay\neveryone shall we begin?\nSorry Maggie but we're missing a few people.\nCan we hang on a sec?\nWell I did say 11 o'clock sharp and it's now five past so...\nHi everyone I'm so sorry I'm late it's raining cats and dogs outside and I had to wait ages for a taxi.\nOkay James take a seat quickly please.\nRight the subject of the meeting is the importance\nHi guys, please excuse me, I was held up in traffic.\nRight, as I was saying the subject of the meeting is...\nHi Maggie, I'm terribly sorry, the traffic is murder out there.\nSit down, Bruno!\nOkay now, as you're aware, the topic for the meeting is the importance of being punctual.\nWho would like to start?",
+  "content": "EnglishPod.com Okay\neveryone shall we begin?\nSorry Maggie but we're missing a few people.\nCan we hang on a sec?\nWell I did say 11 o'clock sharp and it's now five past so...\nHi everyone I'm so sorry I'm late it's raining cats and dogs outside and I had to wait ages for a taxi.\nOkay James take a seat quickly please.\nRight the subject of the meeting is the importance.\nHi guys, please excuse me, I was held up in traffic.\nRight, as I was saying the subject of the meeting is...\nHi Maggie, I'm terribly sorry, the traffic is murder out there.\nSit down, Bruno!\nOkay now, as you're aware, the topic for the meeting is the importance of being punctual.\nWho would like to start?",
   "cues": [
     {
       "id": "englishpod-dialogue-0311-001",
@@ -42,7 +42,7 @@
       "id": "englishpod-dialogue-0311-005",
       "text": "Well I did say 11 o'clock sharp and it's now five past so...",
       "startSec": 11.0,
-      "endSec": 16.36,
+      "endSec": 16.33,
       "zh": "我说过11点整，现在已经过5分了，所以……"
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0311-008",
-      "text": "Right the subject of the meeting is the importance",
+      "text": "Right the subject of the meeting is the importance.",
       "startSec": 26.22,
       "endSec": 28.68,
       "zh": "好，会议的主题是……的重要性"
@@ -77,14 +77,14 @@
       "id": "englishpod-dialogue-0311-010",
       "text": "Right, as I was saying the subject of the meeting is...",
       "startSec": 33.67,
-      "endSec": 37.69,
+      "endSec": 37.66,
       "zh": "好，正如我刚才说的，会议的主题是……"
     },
     {
       "id": "englishpod-dialogue-0311-011",
       "text": "Hi Maggie, I'm terribly sorry, the traffic is murder out there.",
       "startSec": 37.69,
-      "endSec": 41.03,
+      "endSec": 41.0,
       "zh": "嗨，玛吉，非常抱歉，外面交通糟透了。"
     },
     {

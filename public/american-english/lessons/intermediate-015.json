@@ -5,21 +5,14 @@
   "lesson": 15,
   "audioUrl": "/american-english/intermediate-015.mp3",
   "duration": 52.402,
-  "content": "Lesson 15,\ndon't rely on luck.\nPassing exams is every student's dream.\nFailing them is their nightmare.\nSo to realize their dreams, many students try anything.\nThey even go to fortune tellers, buy lucky charms, and follow old customs.\nIn Korea, many students bury something personal in the university they want to enter.\nThey believe that these things will act as magnets and pull them into the university.\nWhether it works or not, nobody really knows.\nAt least it does ease the students' minds about passing exams.\nRemember though, you can't always rely on luck.\nThere is no substitute for hard work.",
+  "content": "Lesson 15, don't rely on luck.\nPassing exams is every student's dream.\nFailing them is their nightmare.\nSo to realize their dreams, many students try anything.\nThey even go to fortune tellers, buy lucky charms, and follow old customs.\nIn Korea, many students bury something personal in the university they want to enter.\nThey believe that these things will act as magnets and pull them into the university.\nWhether it works or not, nobody really knows.\nAt least it does ease the students' minds about passing exams.\nRemember though, you can't always rely on luck.\nThere is no substitute for hard work.",
   "cues": [
     {
       "id": "intermediate-015-001",
-      "text": "Lesson 15,",
+      "text": "Lesson 15, don't rely on luck.",
       "startSec": 3.34,
-      "endSec": 4.64,
-      "zh": "第十五课，"
-    },
-    {
-      "id": "intermediate-015-002",
-      "text": "don't rely on luck.",
-      "startSec": 4.94,
       "endSec": 6.56,
-      "zh": "勿心存侥幸。"
+      "zh": "第十五课，勿心存侥幸。"
     },
     {
       "id": "intermediate-015-003",
@@ -98,6 +91,6 @@
     "audioSha256": "e531fc08ff530bd288f3be7743be3fd247c24ac953cd9e9b7407c2d2c1c4ca0f",
     "automaticChecksOnly": true
   },
-  "contentZh": "第十五课，\n勿心存侥幸。\n考试及格是每个学生的梦想。\n不及格则是他们的噩梦。\n所以为了实现梦想，许多学生什么都愿意试。\n他们甚至去找算命先生、买幸运符、遵循老风俗。\n在韩国，许多学生把自己的一件随身物品埋在想考的大学里。\n他们相信这些东西会像磁铁一样，把他们吸进那所大学。\n这招灵不灵，谁也说不准。\n至少它能让考生心里踏实些。\n不过要记住，你不能总靠运气。\n努力是无可替代的。",
+  "contentZh": "第十五课，勿心存侥幸。\n考试及格是每个学生的梦想。\n不及格则是他们的噩梦。\n所以为了实现梦想，许多学生什么都愿意试。\n他们甚至去找算命先生、买幸运符、遵循老风俗。\n在韩国，许多学生把自己的一件随身物品埋在想考的大学里。\n他们相信这些东西会像磁铁一样，把他们吸进那所大学。\n这招灵不灵，谁也说不准。\n至少它能让考生心里踏实些。\n不过要记住，你不能总靠运气。\n努力是无可替代的。",
   "titleZh": "勿心存侥幸!"
 }

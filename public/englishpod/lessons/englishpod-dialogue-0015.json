@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "436b836bd6d320185eaba6e8c9d31afbf8aea494d218fa82a3b6e4e5a0b9aef5",
   "duration": 118.309,
-  "content": "EnglishPod.com\nWhoa, what's going on?\nWatch out!\nHey,\nwatch where you're going!\nOh no, I'm so sorry.\nAre you alright?\nI don't know.\nI feel terrible.\nI really didn't mean to knock you over.\nMy tire just exploded and I lost control of my bike.\nLike, really it was an accident.\nPlease accept my apologies.\nJust let me try to stand up.\nWhy do birds suddenly appear every time you are near?\nOh, wait a second.\nYou seem really familiar.\nI think I know you from somewhere\nYeah, that's right.\nI think we've met somewhere before we met at Aaron's place last weekend.\nWhat a coincidence\nBut anyway, I'm glad to see you're not badly hurt and I should probably get going.\nI've got a nine o'clock meeting\nBut here's my number call me and we'll exchange insurance information I hold my ankle.\nI think it's broken.\nYou can't just leave me like this\nAre you calling an ambulance?\nNope, I'm cancelling my appointment so that I can stay here with you.",
+  "content": "EnglishPod.com\nWhoa, what's going on?\nWatch out!\nHey,\nwatch where you're going!\nOh no, I'm so sorry.\nAre you alright?\nI don't know.\nI feel terrible.\nI really didn't mean to knock you over.\nMy tire just exploded and I lost control of my bike.\nLike, really it was an accident.\nPlease accept my apologies.\nJust let me try to stand up.\nWhy do birds suddenly appear every time you are near?\nOh, wait a second.\nYou seem really familiar.\nI think I know you from somewhere.\nYeah, that's right.\nI think we've met somewhere before we met at Aaron's place last weekend.\nWhat a coincidence.\nBut anyway, I'm glad to see you're not badly hurt and I should probably get going.\nI've got a nine o'clock meeting.\nBut here's my number call me and we'll exchange insurance information I hold my ankle.\nI think it's broken.\nYou can't just leave me like this.\nAre you calling an ambulance?\nNope, I'm cancelling my appointment so that I can stay here with you.",
   "cues": [
     {
       "id": "englishpod-dialogue-0015-001",
@@ -84,7 +84,7 @@
       "id": "englishpod-dialogue-0015-011",
       "text": "My tire just exploded and I lost control of my bike.",
       "startSec": 27.76,
-      "endSec": 29.94,
+      "endSec": 29.91,
       "zh": "我的车胎突然爆了，我控制不住自行车。"
     },
     {
@@ -126,12 +126,12 @@
       "id": "englishpod-dialogue-0015-017",
       "text": "You seem really familiar.",
       "startSec": 57.3,
-      "endSec": 58.56,
+      "endSec": 58.53,
       "zh": "你看起来好眼熟。"
     },
     {
       "id": "englishpod-dialogue-0015-018",
-      "text": "I think I know you from somewhere",
+      "text": "I think I know you from somewhere.",
       "startSec": 58.56,
       "endSec": 60.42,
       "zh": "我想我在哪儿见过你。"
@@ -140,7 +140,7 @@
       "id": "englishpod-dialogue-0015-019",
       "text": "Yeah, that's right.",
       "startSec": 61.06,
-      "endSec": 62.06,
+      "endSec": 62.05,
       "zh": "对，没错。"
     },
     {
@@ -152,7 +152,7 @@
     },
     {
       "id": "englishpod-dialogue-0015-021",
-      "text": "What a coincidence",
+      "text": "What a coincidence.",
       "startSec": 65.8,
       "endSec": 66.76,
       "zh": "真巧啊！"
@@ -166,7 +166,7 @@
     },
     {
       "id": "englishpod-dialogue-0015-023",
-      "text": "I've got a nine o'clock meeting",
+      "text": "I've got a nine o'clock meeting.",
       "startSec": 71.34,
       "endSec": 72.48,
       "zh": "我九点有个会。"
@@ -187,7 +187,7 @@
     },
     {
       "id": "englishpod-dialogue-0015-026",
-      "text": "You can't just leave me like this",
+      "text": "You can't just leave me like this.",
       "startSec": 80.04,
       "endSec": 82.0,
       "zh": "你不能就这样丢下我。"

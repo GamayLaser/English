@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "775b227137d2f023f84560fe451975d5ea37a375147b6e2a5f70e08078127190",
   "duration": 83.696,
-  "content": "EnglishPod.com.\nHey, Nick.\nWhat are you up to?\nNot much.\nJust heading over to the shooting range.\nYou want to come?\nSeriously?\nYou mean to fire a real weapon?\nI don't know, man.\nYeah, it will be fun.\nI have a 9mm pistol that's really easy to shoot.\nI also have a revolver that's really fun, too.\nThey have big targets at the range that we could use to practice and improve your aim.\nYeah, that would be cool.\nMaybe I can also have a try at other weapons like a machine gun, or a shotgun, maybe even a rocket launcher, or an anti-tank missile,\nor what about a flamethrower?\nWhoa, take it easy there, Rambo.\nDon't get carried away.\nThese weapons are not toys, and you must first learn how to handle them properly.\nThere are basic rules that you must abide by in order to be safe.\nFor example, never handle a weapon that you haven't inspected yourself.\nAlways make sure there isn't anything in the chamber and never put your finger to the trigger unless you are ready to shoot Wow, I didn't know it always looks so cool and easy in the movies The reality is different, you know running and\nfiring a weapon is a lot harder than in the movies So are you ready?\nLet's do it",
+  "content": "EnglishPod.com.\nHey, Nick.\nWhat are you up to?\nNot much.\nJust heading over to the shooting range.\nYou want to come?\nSeriously?\nYou mean to fire a real weapon?\nI don't know, man.\nYeah, it will be fun.\nI have a 9mm pistol that's really easy to shoot.\nI also have a revolver that's really fun, too.\nThey have big targets at the range that we could use to practice and improve your aim.\nYeah, that would be cool.\nMaybe I can also have a try at other weapons like a machine gun, or a shotgun, maybe even a rocket launcher, or an anti-tank missile,\nor what about a flamethrower?\nWhoa, take it easy there, Rambo.\nDon't get carried away.\nThese weapons are not toys, and you must first learn how to handle them properly.\nThere are basic rules that you must abide by in order to be safe.\nFor example, never handle a weapon that you haven't inspected yourself.\nAlways make sure there isn't anything in the chamber and never put your finger to the trigger unless you are ready to shoot Wow, I didn't know it always looks so cool and easy in the movies The reality is different, you know running and\nfiring a weapon is a lot harder than in the movies So are you ready?\nLet's do it.",
   "cues": [
     {
       "id": "englishpod-dialogue-0260-001",
@@ -42,7 +42,7 @@
       "id": "englishpod-dialogue-0260-005",
       "text": "Just heading over to the shooting range.",
       "startSec": 12.8,
-      "endSec": 14.35,
+      "endSec": 14.32,
       "zh": "正要去射击场。"
     },
     {
@@ -161,7 +161,7 @@
       "id": "englishpod-dialogue-0260-022",
       "text": "Always make sure there isn't anything in the chamber and never put your finger to the trigger unless you are ready to shoot Wow, I didn't know it always looks so cool and easy in the movies The reality is different, you know running and",
       "startSec": 59.67,
-      "endSec": 72.65,
+      "endSec": 72.62,
       "zh": "一定要确保枪膛里没有子弹，而且除非准备射击，否则手指绝不能放在扳机上。哇，我不知道，电影里看起来总是那么酷、那么容易。现实可不一样，你知道吗，奔跑中射击比电影里难多了。"
     },
     {
@@ -173,7 +173,7 @@
     },
     {
       "id": "englishpod-dialogue-0260-024",
-      "text": "Let's do it",
+      "text": "Let's do it.",
       "startSec": 76.41,
       "endSec": 77.31,
       "zh": "我们开始吧。"

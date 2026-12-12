@@ -1,0 +1,445 @@
+{
+ "dryRun": false,
+ "rules": {
+  "guardSec": 0.03,
+  "maxTrimSec": 0.06,
+  "minCueSec": 0.5
+ },
+ "stats": {
+  "podcast": {
+   "files": 120,
+   "cuesBefore": 65704,
+   "tightBoundary": 3258,
+   "timingSkippedUnsafe": 253,
+   "cuesAfter": 65704,
+   "filesChanged": 120
+  },
+  "englishpodPodcast": {
+   "files": 365,
+   "cuesBefore": 88696,
+   "tightBoundary": 22000,
+   "timingSkippedUnsafe": 2343,
+   "cuesAfter": 88696,
+   "filesChanged": 365
+  },
+  "englishpodDialogue": {
+   "files": 365,
+   "cuesBefore": 8559,
+   "addedEndPunctuation": 44,
+   "tightBoundary": 523,
+   "cuesAfter": 8558,
+   "contentRebuilt": 237,
+   "timingSkippedUnsafe": 43,
+   "mergedBrokenSentence": 1,
+   "filesChanged": 237
+  },
+  "laiShixiong": {
+   "files": 364,
+   "cuesBefore": 5529,
+   "cuesAfter": 5524,
+   "tightBoundary": 186,
+   "contentRebuilt": 126,
+   "timingSkippedUnsafe": 10,
+   "mergedBrokenSentence": 5,
+   "addedEndPunctuation": 3,
+   "filesChanged": 126
+  },
+  "novel": {
+   "files": 887,
+   "cuesBefore": 44380,
+   "tightBoundary": 23868,
+   "cuesAfter": 44380,
+   "timingSkippedUnsafe": 74,
+   "filesChanged": 787
+  },
+  "shows": {
+   "files": 111,
+   "cuesBefore": 22736,
+   "cuesAfter": 22736,
+   "tightBoundary": 3090,
+   "timingSkippedUnsafe": 43,
+   "filesChanged": 106
+  }
+ },
+ "twoSpeakerInlineTurns": {
+  "shows": 142
+ },
+ "examples": {
+  "podcast:timing": [
+   [
+    "Today, we are going to talk about a very common topic.",
+    27.01,
+    26.99,
+    27.02
+   ],
+   [
+    "Thank you and you?",
+    41.02,
+    41.0,
+    41.03
+   ],
+   [
+    "I want to hear about it.",
+    56.42,
+    56.4,
+    56.43
+   ],
+   [
+    "It was eventful.",
+    83.27,
+    83.25,
+    83.28
+   ],
+   [
+    "I bought milk, bread, fruit, and some chicken for dinner.",
+    163.11,
+    163.09,
+    163.12
+   ],
+   [
+    "Have you heard of it?",
+    224.32,
+    224.3,
+    224.33
+   ],
+   [
+    "After the movie, we were hungry, so we went to a pizza resta",
+    247.93,
+    247.91,
+    247.94
+   ],
+   [
+    "Yes, but it was a good tired.",
+    270.56,
+    270.54,
+    270.57
+   ]
+  ],
+  "englishpodPodcast:timing": [
+   [
+    "Hello English learners and welcome to EnglishPod.",
+    6.76,
+    6.73,
+    6.76
+   ],
+   [
+    "I'm Amira.",
+    8.75,
+    8.72,
+    8.75
+   ],
+   [
+    "Today we're gonna be talking about a restaurant.",
+    18.39,
+    18.36,
+    18.39
+   ],
+   [
+    "And I don't want to say any more.",
+    30.82,
+    30.79,
+    30.82
+   ],
+   [
+    "Okay, don't say any more.",
+    32.46,
+    32.43,
+    32.46
+   ],
+   [
+    "Good evening My name is Fabio.",
+    46.66,
+    46.63,
+    46.66
+   ],
+   [
+    "I'll be your waiter for tonight.",
+    47.96,
+    47.93,
+    47.96
+   ],
+   [
+    "No, I'm still working on it.",
+    51.96,
+    51.93,
+    51.96
+   ]
+  ],
+  "englishpodDialogue:punct": [
+   [
+    "It comes with either soup or salad and a complimentary glass of wine, sir",
+    "."
+   ],
+   [
+    "Sure, sorry about that",
+    "."
+   ],
+   [
+    "I think I know you from somewhere",
+    "."
+   ],
+   [
+    "What a coincidence",
+    "."
+   ],
+   [
+    "I've got a nine o'clock meeting",
+    "."
+   ],
+   [
+    "You can't just leave me like this",
+    "."
+   ],
+   [
+    "He's the VP of quality and safety for a top fortune 500 food company Nice to meet you",
+    "."
+   ],
+   [
+    "That alone means I have 1500 employees under me",
+    "."
+   ]
+  ],
+  "englishpodDialogue:timing": [
+   [
+    "Good evening, my name is Fabio.",
+    12.12,
+    12.09,
+    12.12
+   ],
+   [
+    "I'll be your waiter for tonight.",
+    13.46,
+    13.43,
+    13.46
+   ],
+   [
+    "For you, sir.",
+    22.26,
+    22.23,
+    22.26
+   ],
+   [
+    "And here is your key card to the presidential suite.",
+    25.24,
+    25.21,
+    25.24
+   ],
+   [
+    "So...",
+    45.84,
+    45.81,
+    45.84
+   ],
+   [
+    "Hi, I'm Adam.",
+    57.78,
+    57.75,
+    57.78
+   ],
+   [
+    "It must be a mile long.",
+    23.82,
+    23.79,
+    23.82
+   ],
+   [
+    "There's no way I'm waiting for another two hours.",
+    26.76,
+    26.75,
+    26.78
+   ]
+  ],
+  "englishpodDialogue:merge": [
+   [
+    "On May 3rd, 1886,",
+    "police fired into a crowd of strikers at the McCormick Reaper Works factory, killing four and wounding many."
+   ]
+  ],
+  "laiShixiong:timing": [
+   [
+    "The secret to basketball's success lies in three particular ",
+    30.4,
+    30.37,
+    30.4
+   ],
+   [
+    "Basketball shoes, t-shirts and even movies are made with the",
+    109.86,
+    109.83,
+    109.86
+   ],
+   [
+    "In no small part, of course it is, but other leading athlete",
+    136.8,
+    136.77,
+    136.8
+   ],
+   [
+    "Basketball league owners and managers wanted to change this ",
+    174.81,
+    174.78,
+    174.81
+   ],
+   [
+    "By the 1970s, basketball team recognition in the U.S.",
+    183.24,
+    183.21,
+    183.24
+   ],
+   [
+    "Teams like the Los Angeles Lakers, the Sacramento Kings, and",
+    194.495,
+    194.47,
+    194.495
+   ],
+   [
+    "As basketball equipment is minimal and inexpensive, it is no",
+    251.53,
+    251.5,
+    251.53
+   ],
+   [
+    "No matter which view you may hold, time is of relative impor",
+    29.13,
+    29.1,
+    29.13
+   ]
+  ],
+  "laiShixiong:merge": [
+   [
+    "Moreover,",
+    "he had to wait a long time for the next train."
+   ],
+   [
+    "Lesson 95,",
+    "a balanced diet."
+   ],
+   [
+    "Lesson 15,",
+    "don't rely on luck."
+   ],
+   [
+    "His American friend, Daisy,",
+    "suggested having lunch with him at a restaurant."
+   ],
+   [
+    "Lesson 69,",
+    "mean what you say."
+   ]
+  ],
+  "laiShixiong:punct": [
+   [
+    "That would really be funny well, that's fashion",
+    "."
+   ],
+   [
+    "You're hopeless and you're bird-brained",
+    "."
+   ],
+   [
+    "That's a good one Lions are beautiful aren't they they sure are after all the lion is king of the beasts Part",
+    "."
+   ]
+  ],
+  "novel:timing": [
+   [
+    "“I want my bike,” Ronan says.",
+    15.78,
+    15.75,
+    15.78
+   ],
+   [
+    "“Can you give him the money back?”",
+    51.58,
+    51.55,
+    51.58
+   ],
+   [
+    "“Are you selling your box too?”",
+    82.97,
+    82.96,
+    82.99
+   ],
+   [
+    "“We need money for a new home,” she says.",
+    111.1,
+    111.07,
+    111.1
+   ],
+   [
+    "“Why do we need a new home?”",
+    112.85,
+    112.82,
+    112.85
+   ],
+   [
+    "Then Ronan looks at the bell in his hand.",
+    155.14,
+    155.11,
+    155.14
+   ],
+   [
+    "Dad closes his blue box. Mum picks up the bread.",
+    163.28,
+    163.25,
+    163.28
+   ],
+   [
+    "“Let's go home,” Dad says.",
+    165.63,
+    165.6,
+    165.63
+   ]
+  ],
+  "shows:timing": [
+   [
+    "because of the greenhouse gases,",
+    78.041,
+    78.03,
+    78.056
+   ],
+   [
+    "and the oceans had risen to drown so many cities...",
+    80.69,
+    80.66,
+    80.69
+   ],
+   [
+    "Elsewhere, a high degree of prosperity survived...",
+    101.66,
+    101.63,
+    101.66
+   ],
+   [
+    "when most governments in the developed world...",
+    103.72,
+    103.69,
+    103.72
+   ],
+   [
+    "who are never hungry and who did not consume resources...",
+    113.343,
+    113.31,
+    113.344
+   ],
+   [
+    "To create an artificial being has been the dream of man...",
+    125.97,
+    125.94,
+    125.97
+   ],
+   [
+    "Love is first widening my eyes a little bit...",
+    304.8,
+    304.79,
+    304.815
+   ],
+   [
+    "and quickening my breathing a little...",
+    306.68,
+    306.66,
+    306.685
+   ]
+  ]
+ }
+}

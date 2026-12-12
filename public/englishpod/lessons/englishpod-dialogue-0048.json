@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "52827afaa3457730b30d54efa3e79d3586fbc2f68bf4eaa5adcfbf1219c91578",
   "duration": 76.748,
-  "content": "I can't believe we're here!\nCarnival in Rio!\nSeriously,\nthis is like a once in a lifetime opportunity!\nCan you believe it?\nWe're here at the biggest party in the world!\nI know!\nWe're so lucky we found tickets for the Samba Drone.\nGood thing we found that ticket\nLook!\nIt's starting!\nWow!\nThis is amazing!\nLook at how many dancers there are!\nOh my gosh!\nThe costumes are so colorful!\nThis is so cool!\nIt says here that the school that is dancing now is one of the oldest and most prestigious Samba schools in Rio.\nNo kidding!\nLook at them!\nThey're amazing!\nLook at that girl on top of that float!\nShe must be the Carnival Queen!\nMove over there so I can get a picture of you.\nOkay.\nHurry up, take the picture!\nOh, I'm coming to talk to people!\nOh, really?\nNo, I can't.\nReally, I don't know how to dance.\nHoney, I'll see you later!\nPatrick, don't just leave me here!",
+  "content": "I can't believe we're here!\nCarnival in Rio!\nSeriously,\nthis is like a once in a lifetime opportunity!\nCan you believe it?\nWe're here at the biggest party in the world!\nI know!\nWe're so lucky we found tickets for the Samba Drone.\nGood thing we found that ticket.\nLook!\nIt's starting!\nWow!\nThis is amazing!\nLook at how many dancers there are!\nOh my gosh!\nThe costumes are so colorful!\nThis is so cool!\nIt says here that the school that is dancing now is one of the oldest and most prestigious Samba schools in Rio.\nNo kidding!\nLook at them!\nThey're amazing!\nLook at that girl on top of that float!\nShe must be the Carnival Queen!\nMove over there so I can get a picture of you.\nOkay.\nHurry up, take the picture!\nOh, I'm coming to talk to people!\nOh, really?\nNo, I can't.\nReally, I don't know how to dance.\nHoney, I'll see you later!\nPatrick, don't just leave me here!",
   "cues": [
     {
       "id": "englishpod-dialogue-0048-001",
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0048-009",
-      "text": "Good thing we found that ticket",
+      "text": "Good thing we found that ticket.",
       "startSec": 22.52,
       "endSec": 23.66,
       "zh": "幸好我们买到了票。"
@@ -175,7 +175,7 @@
       "id": "englishpod-dialogue-0048-024",
       "text": "Move over there so I can get a picture of you.",
       "startSec": 48.94,
-      "endSec": 51.1,
+      "endSec": 51.07,
       "zh": "挪到那边去，我好给你拍张照。"
     },
     {
