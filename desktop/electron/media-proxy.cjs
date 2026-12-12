@@ -282,9 +282,11 @@ async function handleMedia(req, res, { mediaRoot, originBase }) {
 
   if (req.method === "HEAD") {
     try {
+      const headHeaders = { "User-Agent": "CadenceDesktop/0.1" };
+      if (req.headers.range) headHeaders.Range = req.headers.range;
       const originRes = await httpRequest(originMediaUrl(originBase, key), {
         method: "HEAD",
-        headers: { "User-Agent": "CadenceDesktop/0.1" },
+        headers: headHeaders,
         timeoutMs: 30000,
       });
       if (!originRes || (originRes.statusCode !== 200 && originRes.statusCode !== 206)) {
