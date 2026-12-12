@@ -148,6 +148,29 @@ public class BackgroundPlaybackServiceTest {
             main(() -> {if(BackgroundPlaybackService.current!=null)BackgroundPlaybackService.current.stopSession(null);activity.finish();return null;});
         }
     }
+    @Test public void handoffPausesDomAndDetachedPlayersTogether() throws Exception {
+        File f=wav();
+        MainActivity activity=(MainActivity)instrumentation.startActivitySync(new Intent(context,MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+        try {
+            readyContent(activity);
+            main(() -> { activity.getBridge().getWebView().getSettings().setMediaPlaybackRequiresUserGesture(false);return null; });
+            String local="https://localhost/_capacitor_file_"+f.getAbsolutePath();
+            js(activity,"window._ciDom=document.createElement('audio');_ciDom.src="+JSONObject.quote(local)+";document.body.appendChild(_ciDom);"
+                + "window._ciDetached=new Audio("+JSONObject.quote(local)+");"
+                + "window.__cadenceRegisteredMedia=function(){return [_ciDetached];};"
+                + "Promise.all([_ciDom.play(),_ciDetached.play()]).then(()=>window._ciBoth=true)");
+            await(() -> "true".equals(js(activity,"!!window._ciBoth&&_ciDom.currentTime>0.15&&_ciDetached.currentTime>0.15")));
+            JSONObject s=state(f,"ci-both");
+            js(activity,"window.__cadencePauseForNative=function(id){_ciDetached.pause();_ciDetached.muted=true;return {sessionId:id,position:_ciDetached.currentTime,rate:1,paused:_ciDetached.paused}};"
+                + "window.Capacitor.nativePromise('BackgroundPlayback','setState',"+s+").then(()=>window.Capacitor.nativePromise('BackgroundPlayback','enterBackground',{sessionId:'ci-both'}))");
+            await(() -> "native".equals(snapshot().optString("owner")));
+            assertEquals("true", js(activity,"String(_ciDom.paused&&_ciDetached.paused&&_ciDom.muted&&_ciDetached.muted)"));
+            awaitProgress("ci-both", snapshot().getDouble("position"), .5);
+        } finally {
+            js(activity,"if(window._ciDom){_ciDom.pause();_ciDom.remove()}if(window._ciDetached)_ciDetached.pause();delete window.__cadencePauseForNative;delete window.__cadenceRegisteredMedia");
+            main(() -> {if(BackgroundPlaybackService.current!=null)BackgroundPlaybackService.current.stopSession(null);activity.finish();return null;});
+        }
+    }
     @Test public void backgroundPlaybackAndSystemTransportsPreserveCache() throws Exception {
         File f = wav(); byte[] original = Files.readAllBytes(f.toPath());
         MainActivity activity = (MainActivity)instrumentation.startActivitySync(new Intent(context, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
