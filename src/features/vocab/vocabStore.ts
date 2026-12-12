@@ -1,3 +1,4 @@
+import { withDataVersion } from "../data/dataVersion";
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { resolveMediaUrl } from "../media/mediaUrl";
 import { resolveApiUrl } from "../native/nativeApp";
@@ -82,7 +83,7 @@ export async function loadVocabMatcherEntries(categories: VocabCategoryMeta[]): 
   if (!matcherPromise) {
     matcherPromise = (async () => {
       try {
-        const res = await fetch("/vocab-data/matcher-index.json");
+        const res = await fetch(withDataVersion("/vocab-data/matcher-index.json"));
         if (res.ok) {
           matcherCache = (await res.json()) as VocabEntry[];
           return matcherCache;
@@ -105,7 +106,7 @@ export async function loadAllVocabEntries(categories: VocabCategoryMeta[]): Prom
     const wordCategories = categories.filter((category) => category.count > 0 && category.group !== "sentence");
     catalogPromise = (async () => {
       try {
-        const catalogRes = await fetch("/vocab-data/catalog.json");
+        const catalogRes = await fetch(withDataVersion("/vocab-data/catalog.json"));
         if (catalogRes.ok) {
           catalogCache = (await catalogRes.json()) as VocabEntry[];
           return catalogCache;

@@ -1,5 +1,5 @@
 import { resolveMediaUrl } from "../media/mediaUrl";
-import { PLAYBACK_RATES } from "../media/playbackRates";
+import { loadStoredPlaybackRate } from "../media/playbackRates";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 import { READING_FONT_SIZES } from "../reading/typography";
 
@@ -223,8 +223,7 @@ export function saveNovelFontIdx(idx: number): void {
 }
 
 export function loadNovelRate(): number {
-  const raw = Number(workspaceStorage.getItem(NOVEL_RATE_KEY));
-  return PLAYBACK_RATES.some((r) => Math.abs(r - raw) < 0.02) ? raw : 1;
+  return loadStoredPlaybackRate(workspaceStorage, NOVEL_RATE_KEY);
 }
 
 export function saveNovelRate(rate: number): void {

@@ -73,6 +73,22 @@ export const aiUsageLogs = mysqlTable(
   (table) => [index("ai_usage_logs_user_created_idx").on(table.userId, table.createdAt)],
 );
 
+export const inviteCodes = mysqlTable(
+  "invite_codes",
+  {
+    code: varchar("code", { length: 64 }).primaryKey(),
+    note: varchar("note", { length: 255 }).notNull().default(""),
+    maxUses: int("max_uses").notNull().default(1),
+    usedCount: int("used_count").notNull().default(0),
+    disabled: boolean("disabled").notNull().default(false),
+    expiresAt: datetime("expires_at", { mode: "date", fsp: 3 }),
+    lastUsedAt: datetime("last_used_at", { mode: "date", fsp: 3 }),
+    createdBy: varchar("created_by", { length: 64 }),
+    createdAt: datetime("created_at", { mode: "date", fsp: 3 }).notNull(),
+  },
+  (table) => [index("invite_codes_created_idx").on(table.createdAt)],
+);
+
 export const learningEvents = mysqlTable("learning_events", {
   id: varchar("id", { length: 96 }).notNull(),
   userId: varchar("user_id", { length: 64 }).notNull().references(() => users.id, { onDelete: "cascade" }),

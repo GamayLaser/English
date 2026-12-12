@@ -1,5 +1,6 @@
 import { and, eq, inArray } from "drizzle-orm";
 import { Hono } from "hono";
+import { bodyLimit } from "hono/body-limit";
 import { privateRecordUpsertSchema } from "@shared/schemas";
 import { getDb } from "../db";
 import { privateRecords } from "../db/schema";
@@ -8,7 +9,26 @@ import { requireAuth, type AuthVariables } from "../middleware/auth";
 
 export const recordRoutes = new Hono<{ Bindings: Env; Variables: AuthVariables }>();
 
+/** Largest accepted JSON document for one record write or batch read. */
+export const RECORD_BODY_LIMIT_BYTES = 1024 * 1024;
+const NAMESPACE_RE = /^[^\u0000-\u001f/\\]{1,128}$/;
+const KEY_RE = /^[^\u0000-\u001f]{1,255}$/;
+
 recordRoutes.use("*", requireAuth);
+recordRoutes.use("*", bodyLimit({
+  maxSize: RECORD_BODY_LIMIT_BYTES,
+  onError: (c) => c.json({ error: "单条学习记录过大，已拒绝保存" }, 413),
+}));
+recordRoutes.use("/:namespace/*", async (c, next) => {
+  const namespace = c.req.param("namespace");
+  if (!namespace || !NAMESPACE_RE.test(namespace)) return c.json({ error: "无效的记录空间" }, 400);
+  await next();
+});
+recordRoutes.use("/:namespace/:key", async (c, next) => {
+  const key = c.req.param("key");
+  if (key && !KEY_RE.test(key)) return c.json({ error: "无效的记录键" }, 400);
+  await next();
+});
 
 recordRoutes.get("/:namespace", async (c) => {
   const namespace = c.req.param("namespace");

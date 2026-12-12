@@ -6,6 +6,7 @@ import { Card, Modal, SearchField } from "../components/ui";
 import { uiFieldClassName, uiFieldStyle } from "../components/ui/styles";
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
+import { CreateUserModal, InvitePanel, MenuPermissionModal, describeMenus } from "../components/admin/AdminExtras";
 
 type UserFilter = "all" | "enabled" | "disabled" | "admin";
 
@@ -38,6 +39,8 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
   const [passwordTarget, setPasswordTarget] = useState<AdminUserSummary | null>(null);
   const [nextPassword, setNextPassword] = useState("");
   const [deleteTarget, setDeleteTarget] = useState<AdminUserSummary | null>(null);
+  const [createOpen, setCreateOpen] = useState(false);
+  const [menuTarget, setMenuTarget] = useState<AdminUserSummary | null>(null);
 
   const isAdmin = user?.role === "admin";
   const busy = busyId !== null;
@@ -175,7 +178,7 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
           title="请先登录管理员账号"
           description="用户管理仅对管理员开放。请使用管理员账号登录后查看注册用户列表。"
           action={
-            <EnglishButton variant="primary" c={c} onClick={() => navigate("/login")}>
+            <EnglishButton variant="primary" c={c} onClick={() => navigate("/login?redirect=%2Fadmin")}>
               前往登录
             </EnglishButton>
           }
@@ -207,11 +210,16 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
         c={c}
         eyebrow="ADMIN CONSOLE"
         title="注册用户管理"
-        description="查看全部注册账号、最近活跃与云端同步数据条数，并支持启用/禁用、权限切换、重置密码或清理账号。"
+        description="查看全部注册账号、最近活跃与云端同步数据条数；支持新建账号、发放邀请码、按模块分配权限、启用/禁用、重置密码或清理账号。"
         aside={
-          <EnglishButton variant="secondary" c={c} disabled={loading || busy} onClick={() => void loadUsers()}>
-            {loading ? "刷新中…" : "刷新列表"}
-          </EnglishButton>
+          <div className="flex flex-wrap gap-2">
+            <EnglishButton variant="primary" c={c} disabled={busy} onClick={() => setCreateOpen(true)}>
+              新建账号
+            </EnglishButton>
+            <EnglishButton variant="secondary" c={c} disabled={loading || busy} onClick={() => void loadUsers()}>
+              {loading ? "刷新中…" : "刷新列表"}
+            </EnglishButton>
+          </div>
         }
       >
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">
@@ -320,6 +328,7 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
                         <span>活跃：{formatDateTime(row.lastActiveAt)}</span>
                         <span>云端记录：{row.recordCount} 条</span>
                         <span>最近同步：{formatDateTime(row.lastSyncAt)}</span>
+                        <span>权限：{describeMenus({ role: row.role, allowedMenus: row.allowedMenus ?? [] })}</span>
                       </div>
                     </div>
 
@@ -352,6 +361,14 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
                         重置密码
                       </EnglishButton>
                       <EnglishButton
+                        variant="secondary"
+                        c={c}
+                        disabled={busy || row.role === "admin"}
+                        onClick={() => setMenuTarget(row)}
+                      >
+                        模块权限
+                      </EnglishButton>
+                      <EnglishButton
                         variant="ghost"
                         c={c}
                         disabled={isSelf || busy}
@@ -368,6 +385,27 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
           )}
         </div>
       </Card>
+
+      <InvitePanel c={c} />
+
+      <CreateUserModal
+        c={c}
+        open={createOpen}
+        onClose={() => setCreateOpen(false)}
+        onCreated={(created) => {
+          setRows((prev) => [created, ...prev]);
+          setNotice(`已创建账号「${created.username}」`);
+        }}
+      />
+      <MenuPermissionModal
+        c={c}
+        target={menuTarget}
+        onClose={() => setMenuTarget(null)}
+        onSaved={(id, menus) => {
+          setRows((prev) => prev.map((r) => (r.id === id ? { ...r, allowedMenus: menus } : r)));
+          setNotice("已更新模块权限，对方刷新页面后生效");
+        }}
+      />
 
       <Modal
         open={Boolean(passwordTarget)}

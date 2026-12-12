@@ -3,6 +3,28 @@ import path from "node:path";
 import { Readable } from "node:stream";
 import type { Context } from "hono";
 import type { Env } from "../env";
+import { resolveSessionUser } from "../middleware/auth";
+import { isMediaAuthRequired, resolveMediaSecret, verifyMediaTicket } from "../services/mediaSigning";
+
+/**
+ * With REQUIRE_MEDIA_AUTH=true a media request needs either a valid session
+ * (cookie / Bearer) or a valid short-lived signed ticket in the query string.
+ * Off by default so already-installed Android builds keep streaming.
+ */
+export async function authorizeMediaRequest(c: Context<{ Bindings: Env }>): Promise<boolean> {
+  if (!isMediaAuthRequired(c.env.REQUIRE_MEDIA_AUTH)) return true;
+  const url = new URL(c.req.url);
+  const sig = url.searchParams.get("sig");
+  if (sig) {
+    const ok = await verifyMediaTicket(resolveMediaSecret(c.env.MEDIA_SIGNING_SECRET), {
+      uid: url.searchParams.get("uid"),
+      exp: url.searchParams.get("exp"),
+      sig,
+    });
+    if (ok) return true;
+  }
+  return Boolean(await resolveSessionUser(c).catch(() => null));
+}
 
 const TYPES = new Set(["cards", "novels", "podcasts", "shows", "american-english", "englishpod", "family-sentences"]);
 
@@ -61,6 +83,11 @@ export async function handleMedia(c: Context<{ Bindings: Env }>): Promise<Respon
     return c.json({ error: "Invalid path" }, 400);
   }
 
+  const gated = isMediaAuthRequired(c.env.REQUIRE_MEDIA_AUTH);
+  if (gated && !(await authorizeMediaRequest(c))) {
+    return c.json({ error: "请先登录后再播放" }, 401, { "Cache-Control": "no-store" });
+  }
+
   const resolved = await resolveMediaFile(c.env.MEDIA_ROOT, key);
   if (!resolved) return c.json({ error: "Not Found" }, 404);
 
@@ -68,7 +95,8 @@ export async function handleMedia(c: Context<{ Bindings: Env }>): Promise<Respon
   const headers = new Headers();
   headers.set("Content-Type", MIME[ext]);
   headers.set("Accept-Ranges", "bytes");
-  headers.set("Cache-Control", "public, max-age=31536000, immutable");
+  // Protected media must never be stored by shared caches/CDNs.
+  headers.set("Cache-Control", gated ? "private, max-age=86400" : "public, max-age=31536000, immutable");
 
   const range = c.req.header("Range");
   const parsed = range ? parseRange(range, size) : null;

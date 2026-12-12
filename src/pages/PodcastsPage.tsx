@@ -27,7 +27,7 @@ import { addUserChunk, loadUserChunks } from "../features/chunks/chunksStore";
 import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
 import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
-import { PLAYBACK_RATES, nextPlaybackRate } from "../features/media/playbackRates";
+import { nextPlaybackRate, useApplyPlaybackRate } from "../features/media/playbackRates";
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
 import { SelectionPopup } from "../components/reading/SelectionPopup";
 import { loadMediaAnnotations, type MediaAnnotation } from "../features/reading/mediaAnnotations";
@@ -66,7 +66,6 @@ import { useCadenceBackStep } from "../features/navigation/cadenceBackStack";
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
 
-const SPEEDS = PLAYBACK_RATES;
 
 function formatAudioClock(sec: number): string {
   if (!Number.isFinite(sec) || sec < 0) return "00:00";
@@ -231,11 +230,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     });
   }, []);
 
-  useEffect(() => {
-    if (audioRef.current) {
-      audioRef.current.playbackRate = speed;
-    }
-  }, [speed, episode?.id]);
+  useApplyPlaybackRate(audioRef, speed, episode?.id);
 
   const cues = episode?.cues ?? [];
   const activeCue = activeCueIndex >= 0 ? cues[activeCueIndex] ?? null : null;
@@ -1036,7 +1031,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             label={`${speed}×`}
             active={speed !== 1}
             onClick={() => setSpeed((value) => {
-              const next = SPEEDS[(SPEEDS.indexOf(value) + 1) % SPEEDS.length];
+              const next = nextPlaybackRate(value);
               savePodcastRate(next);
               return next;
             })}

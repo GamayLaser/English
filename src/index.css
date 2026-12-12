@@ -145,7 +145,7 @@ html.light {
 
   --text-primary: #1D231F;
   --text-secondary: #525B54;
-  --text-muted: #848C85;
+  --text-muted: #6B736C;
 
   --status-success: #2A6B4F;
   --status-success-soft: rgba(42, 107, 79, 0.10);
@@ -190,23 +190,23 @@ html.dark {
 
   --text-primary: #ECEAE4;
   --text-secondary: #9CA3AF;
-  --text-muted: #646B7A;
+  --text-muted: #8A91A0;
 
   --status-success: #34D399;
   --status-success-soft: rgba(52, 211, 153, 0.14);
   --status-success-fg: #06281a;
-  --status-warning: #E6A23C;
-  --status-warning-soft: rgba(230, 162, 60, 0.14);
+  --status-warning: #F08A5D;
+  --status-warning-soft: rgba(240, 138, 93, 0.14);
   --status-warning-fg: #0B0D12;
   --status-error: #F87171;
   --status-error-soft: rgba(248, 113, 113, 0.12);
   --accent-soft-strong: rgba(230, 162, 60, 0.22);
-  --radius-card: 14px;
-  --radius-btn: 9px;
+  --radius-card: 12px;
+  --radius-btn: 8px;
 
   --c-accent: #E6A23C;
   --c-success: #34D399;
-  --c-warning: #E6A23C;
+  --c-warning: #F08A5D;
   --c-danger: #F87171;
   --c-info: #E6A23C;
   --c-active: rgba(230, 162, 60, 0.14);

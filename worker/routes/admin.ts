@@ -1,8 +1,10 @@
 import { desc, eq, max, sql } from "drizzle-orm";
+import { DEFAULT_ALLOWED_MENUS_JSON, normalizeMenuSelection, parseAllowedMenus } from "@shared/menus";
+import { generateInviteCode } from "../services/invites";
 import { Hono } from "hono";
-import { adminUpdateUserSchema } from "@shared/schemas";
+import { adminCreateInviteSchema, adminCreateUserSchema, adminUpdateUserSchema } from "@shared/schemas";
 import { getDb } from "../db";
-import { privateRecords, sessions, users } from "../db/schema";
+import { inviteCodes, privateRecords, sessions, users } from "../db/schema";
 import type { Env } from "../env";
 import { requireAdmin, type AuthVariables } from "../middleware/auth";
 import { hashPassword } from "../services/crypto";
@@ -22,6 +24,7 @@ adminRoutes.get("/users", async (c) => {
         username: users.username,
         role: users.role,
         isEnabled: users.isEnabled,
+        allowedMenus: users.allowedMenus,
         createdAt: users.createdAt,
         updatedAt: users.updatedAt,
       })
@@ -66,6 +69,7 @@ adminRoutes.get("/users", async (c) => {
         lastActiveAt: sess ? new Date(sess).toISOString() : null,
         lastSyncAt: rec?.lastSyncAt ? new Date(rec.lastSyncAt).toISOString() : null,
         recordCount: rec?.recordCount ?? 0,
+        allowedMenus: parseAllowedMenus(u.allowedMenus),
       };
     }),
   });
@@ -80,7 +84,7 @@ adminRoutes.patch("/users/:id", async (c) => {
     return c.json({ error: "参数无效：请提供状态、权限或至少 8 位的新密码" }, 400);
   }
 
-  const { isEnabled, role, password } = parsed.data;
+  const { isEnabled, role, password, allowedMenus } = parsed.data;
   if (targetId === currentUser.id && isEnabled === false) {
     return c.json({ error: "不能禁用当前登录的管理员账号" }, 400);
   }
@@ -105,7 +109,9 @@ adminRoutes.patch("/users/:id", async (c) => {
     isEnabled?: boolean;
     role?: "admin" | "member";
     passwordHash?: string;
+    allowedMenus?: string;
   } = { updatedAt: new Date() };
+  if (allowedMenus) updates.allowedMenus = JSON.stringify(normalizeMenuSelection(allowedMenus));
 
   if (typeof isEnabled === "boolean") updates.isEnabled = isEnabled;
   if (role) updates.role = role;
@@ -141,5 +147,108 @@ adminRoutes.delete("/users/:id", async (c) => {
   }
 
   await db.delete(users).where(eq(users.id, targetId));
+  return c.json({ ok: true });
+});
+
+adminRoutes.post("/users", async (c) => {
+  const body = await c.req.json().catch(() => null);
+  const parsed = adminCreateUserSchema.safeParse(body);
+  if (!parsed.success) {
+    return c.json({ error: parsed.error.issues[0]?.message || "用户名至少 3 位，密码至少 8 位" }, 400);
+  }
+  const db = getDb();
+  if (!db) return c.json({ error: "数据库未配置" }, 503);
+  const normalized = parsed.data.username.toLowerCase();
+  const existing = await db.select({ id: users.id }).from(users).where(eq(users.usernameNormalized, normalized)).limit(1);
+  if (existing.length > 0) return c.json({ error: "该用户名已被注册" }, 409);
+  const now = new Date();
+  const id = crypto.randomUUID();
+  const allowedMenus = parsed.data.allowedMenus
+    ? JSON.stringify(normalizeMenuSelection(parsed.data.allowedMenus))
+    : DEFAULT_ALLOWED_MENUS_JSON;
+  await db.insert(users).values({
+    id,
+    username: parsed.data.username,
+    usernameNormalized: normalized,
+    passwordHash: await hashPassword(parsed.data.password),
+    role: parsed.data.role,
+    isEnabled: true,
+    allowedMenus,
+    createdAt: now,
+    updatedAt: now,
+  });
+  return c.json({
+    user: {
+      id,
+      username: parsed.data.username,
+      role: parsed.data.role,
+      isEnabled: true,
+      createdAt: now.toISOString(),
+      updatedAt: now.toISOString(),
+      lastActiveAt: null,
+      lastSyncAt: null,
+      recordCount: 0,
+      allowedMenus: parseAllowedMenus(allowedMenus),
+    },
+  }, 201);
+});
+
+adminRoutes.get("/invites", async (c) => {
+  const db = getDb();
+  if (!db) return c.json({ error: "数据库未配置" }, 503);
+  const rows = await db.select().from(inviteCodes).orderBy(desc(inviteCodes.createdAt)).limit(200);
+  return c.json({
+    invites: rows.map((row) => ({
+      code: row.code,
+      note: row.note,
+      maxUses: row.maxUses,
+      usedCount: row.usedCount,
+      disabled: Boolean(row.disabled),
+      expiresAt: row.expiresAt ? row.expiresAt.toISOString() : null,
+      lastUsedAt: row.lastUsedAt ? row.lastUsedAt.toISOString() : null,
+      createdAt: row.createdAt.toISOString(),
+    })),
+  });
+});
+
+adminRoutes.post("/invites", async (c) => {
+  const body = await c.req.json().catch(() => ({}));
+  const parsed = adminCreateInviteSchema.safeParse(body ?? {});
+  if (!parsed.success) return c.json({ error: "参数无效：使用次数 1–500，有效期 0–365 天" }, 400);
+  const db = getDb();
+  if (!db) return c.json({ error: "数据库未配置" }, 503);
+  const now = new Date();
+  const expiresAt = parsed.data.expiresInDays > 0 ? new Date(now.getTime() + parsed.data.expiresInDays * 86_400_000) : null;
+  const created = Array.from({ length: parsed.data.count }, () => ({
+    code: generateInviteCode(),
+    note: parsed.data.note,
+    maxUses: parsed.data.maxUses,
+    usedCount: 0,
+    disabled: false,
+    expiresAt,
+    lastUsedAt: null,
+    createdBy: c.get("user").id,
+    createdAt: now,
+  }));
+  await db.insert(inviteCodes).values(created);
+  return c.json({
+    invites: created.map((row) => ({
+      code: row.code,
+      note: row.note,
+      maxUses: row.maxUses,
+      usedCount: 0,
+      disabled: false,
+      expiresAt: row.expiresAt ? row.expiresAt.toISOString() : null,
+      lastUsedAt: null,
+      createdAt: now.toISOString(),
+    })),
+  }, 201);
+});
+
+adminRoutes.delete("/invites/:code", async (c) => {
+  const code = c.req.param("code").trim().toUpperCase();
+  const db = getDb();
+  if (!db) return c.json({ error: "数据库未配置" }, 503);
+  await db.update(inviteCodes).set({ disabled: true }).where(eq(inviteCodes.code, code));
   return c.json({ ok: true });
 });

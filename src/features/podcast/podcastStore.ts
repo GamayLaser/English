@@ -1,5 +1,5 @@
 import { resolveMediaUrl } from "../media/mediaUrl";
-import { PLAYBACK_RATES } from "../media/playbackRates";
+import { loadStoredPlaybackRate } from "../media/playbackRates";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 import { READING_FONT_SIZES } from "../reading/typography";
 
@@ -245,8 +245,7 @@ export function savePodcastFontIdx(idx: number): void {
 }
 
 export function loadPodcastRate(): number {
-  const raw = Number(workspaceStorage.getItem(PODCAST_RATE_KEY));
-  return PLAYBACK_RATES.some((r) => Math.abs(r - raw) < 0.02) ? raw : 1;
+  return loadStoredPlaybackRate(workspaceStorage, PODCAST_RATE_KEY);
 }
 
 export function savePodcastRate(rate: number): void {
