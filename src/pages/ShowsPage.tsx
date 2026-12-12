@@ -1279,6 +1279,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           );
         })()}
       <VocabCardPopover
+        contextRoute={activeShowId ? `/shows?item=${encodeURIComponent(activeShowId)}` : undefined}
+        sourceLabel={`影视 · ${activeTitle}`}
         c={c}
         card={activeVocabCard}
         bookmarked={activeVocabCard ? vocabBookmarks.has(activeVocabCard.entry.id) : false}

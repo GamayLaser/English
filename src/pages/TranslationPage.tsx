@@ -1,6 +1,11 @@
 import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { planTargetDifficulty, tagsFromTranslationErrors, type AdaptivePreference } from "@shared/adaptiveDifficulty";
+import type { GeneratedExercise } from "@shared/aiExercise";
+import AdaptivePanel from "../features/adaptive/AdaptivePanel";
+import { buildGenerateRequest, loadAbilityProfile, loadAdaptivePreference, loadCurrentExercise, NEEDS_REVIEW_SCORE, recordAdaptiveAttempt, saveAdaptivePreference, saveCurrentExercise } from "../features/adaptive/adaptiveStore";
+import { requestAiExercise } from "../features/adaptive/aiExerciseClient";
 import { useSearchParams } from "react-router";
 import type { VocabEntry } from "@shared/schemas";
 import { AutoAdvance, DiffFeedbackCard } from "../components/english/DiffFeedbackCard";
@@ -31,6 +36,18 @@ import type { Evaluation, PracticeQuestion, Sentence } from "../features/english
 import type { ThemeColors } from "../types";
 
 type PracticeSourceFilter = "smart" | "chunks" | "random";
+
+const AI_QUESTION_PREFIX = "ai-";
+
+function questionFromExercise(exercise: GeneratedExercise): PracticeQuestion {
+  const zh2en = exercise.direction === "zh2en";
+  return {
+    sentence: { id: AI_QUESTION_PREFIX + exercise.id, en: zh2en ? exercise.reference : exercise.prompt, zh: zh2en ? exercise.prompt : exercise.reference, source: "imported" },
+    direction: exercise.direction,
+    kind: "fresh",
+    previousIssues: [],
+  };
+}
 
 const TRANSLATION_RESET_FLAG = "english:translation-reset-v3";
 const SEEN_SENTENCES_KEY = "english:translation-seen-ids-v3";
@@ -137,6 +154,15 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const [sentenceEntries, setSentenceEntries] = useState<VocabEntry[]>([]);
   const answerInputRef = useRef<HTMLTextAreaElement>(null);
   const current = questions[index];
+  const [aiMode, setAiMode] = useState(() => Boolean(current?.sentence.id.startsWith(AI_QUESTION_PREFIX)));
+  const [aiExercise, setAiExercise] = useState<GeneratedExercise | null>(() => loadCurrentExercise("translation"));
+  const [aiPreference, setAiPreference] = useState<AdaptivePreference>(loadAdaptivePreference);
+  const [aiBusy, setAiBusy] = useState(false);
+  const [aiError, setAiError] = useState("");
+  const [aiVersion, setAiVersion] = useState(0);
+  const aiProfile = useMemo(() => loadAbilityProfile("translation"), [aiMode, aiVersion]);
+  const aiPlan = useMemo(() => planTargetDifficulty(aiProfile, aiPreference), [aiProfile, aiPreference]);
+  const activeAiExercise = aiExercise && current?.sentence.id === AI_QUESTION_PREFIX + aiExercise.id ? aiExercise : null;
   useStudyActivity({ module: "translation", contentId: current?.sentence.id ?? "", title: current?.sentence.en ?? "", enabled: Boolean(answer.trim()) });
 
   useEffect(() => {
@@ -236,7 +262,17 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
       replacePractice({ ...practice, attempts: [...attempts, attempt].slice(-50), evaluation: result });
       recordSentenceAttempt(current.sentence.id, result.score, attempt.completedAt);
       recordSeenSentenceId(current.sentence.id);
-      const isChunkItem = current.sentence.id.startsWith("chunk:");
+      const isChunkItem = current.sentence.id.startsWith("chunk:") || current.sentence.id.startsWith(AI_QUESTION_PREFIX);
+      if (activeAiExercise) {
+        const weakTags = [...new Set([...tagsFromTranslationErrors(result.errorTags), ...(result.verdict === "needs_improvement" ? activeAiExercise.reinforces : [])])];
+        recordAdaptiveAttempt({
+          id: activeAiExercise.id, type: "translation", direction: activeAiExercise.direction, title: activeAiExercise.title, prompt: activeAiExercise.prompt,
+          reference: activeAiExercise.reference, difficulty: activeAiExercise.difficulty, score: result.score, verdict: result.verdict, weakTags,
+          knowledgePoints: activeAiExercise.knowledgePoints, answer, feedback: result.feedback, needsReview: result.verdict === "needs_improvement" || result.score < NEEDS_REVIEW_SCORE,
+          learningEventId: attempt.learningEventId, at: attempt.completedAt, exercise: activeAiExercise,
+        });
+        setAiVersion((value) => value + 1);
+      }
       if (result.score >= 100 && !isChunkItem) {
         const vocabProgress = loadVocabProgress();
         if (!vocabProgress.mastered.has(current.sentence.id)) {
@@ -255,7 +291,45 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     }
   }
 
+  async function generateAiQuestion(preference = aiPreference) {
+    if (aiBusy) return;
+    setAiBusy(true);
+    setAiError("");
+    try {
+      const direction = directionMode === "mixed" ? (Math.random() < 0.5 ? "zh2en" : "en2zh") : directionMode;
+      const { request } = buildGenerateRequest("translation", direction, preference);
+      const exercise = await requestAiExercise(request);
+      saveCurrentExercise("translation", exercise);
+      setAiExercise(exercise);
+      replacePractice({ questions: [questionFromExercise(exercise)], index: 0, answer: "", attempts, evaluation: null });
+      setMessage("");
+    } catch (error) {
+      setAiError(error instanceof Error ? error.message : "AI 出题失败，请稍后重试");
+    } finally {
+      setAiBusy(false);
+    }
+  }
+
+  function toggleAiMode() {
+    if (aiMode) {
+      setAiMode(false);
+      setAiError("");
+      switchSettings(directionMode, sourceFilter);
+      return;
+    }
+    setAiMode(true);
+    if (aiExercise && !questions.some((q) => q.sentence.id === AI_QUESTION_PREFIX + aiExercise.id && attempts.some((a) => a.question.sentence.id === q.sentence.id))) {
+      replacePractice({ questions: [questionFromExercise(aiExercise)], index: 0, answer: "", attempts, evaluation: null });
+    } else {
+      void generateAiQuestion();
+    }
+  }
+
   function next() {
+    if (aiMode) {
+      void generateAiQuestion();
+      return;
+    }
     if (index + 1 >= questions.length) {
       const nextBatch = buildQuestionBatch(directionMode, sourceFilter, sentencePool, sentenceEntries);
       replacePractice({
@@ -284,10 +358,10 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   }, [index, questions]);
 
   useEffect(() => {
-    if (!evaluation || holdAdvance || !shouldAutoAdvance(evaluation.verdict)) return;
+    if (!evaluation || holdAdvance || aiMode || !shouldAutoAdvance(evaluation.verdict)) return;
     const timer = window.setTimeout(next, AUTO_ADVANCE_MS);
     return () => window.clearTimeout(timer);
-  }, [evaluation, index, holdAdvance]);
+  }, [evaluation, index, holdAdvance, aiMode]);
 
   useEffect(() => {
     if (!shouldFocusAnswerInput({ view: "practice", hasEvaluation: Boolean(evaluation), finished: false })) return;
@@ -308,6 +382,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     void submit();
   }
 
+  if (!current) return null;
   const prompt = current.direction === "en2zh" ? current.sentence.en : current.sentence.zh;
 
   return (
@@ -327,7 +402,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                 const id = next as PracticeDirectionMode;
                 if (id === directionMode) return;
                 setDirectionMode(id);
-                switchSettings(id, sourceFilter);
+                if (!aiMode) switchSettings(id, sourceFilter);
               }}
               tabs={[
                 { id: "zh2en", label: "汉译英" },
@@ -335,7 +410,17 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                 { id: "mixed", label: "混合" },
               ]}
             />
-            <SelectDropdown
+            <Button
+              type="button"
+              variant={aiMode ? "primary" : "secondary"}
+              c={c}
+              aria-pressed={aiMode}
+              onClick={toggleAiMode}
+              className="!h-9 !rounded-xl !text-xs shrink-0"
+            >
+              {aiMode ? "AI 自适应出题 ✓" : "AI 自适应出题"}
+            </Button>
+            {!aiMode && <SelectDropdown
               c={c}
               value={sourceFilter}
               ariaLabel="选择语料来源"
@@ -353,7 +438,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                 setSourceFilter(s);
                 switchSettings(directionMode, s);
               }}
-            />
+            />}
             <span
               className="inline-flex h-9 shrink-0 items-center rounded-xl px-3 text-xs font-semibold zen-tnum"
               style={{ background: c.inputBg, color: c.accent }}
@@ -365,6 +450,19 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
       />
 
       <div className="flex w-full flex-col gap-3 sm:gap-4">
+        {aiMode && (
+          <AdaptivePanel
+            c={c}
+            profile={aiProfile}
+            plan={aiPlan}
+            preference={aiPreference}
+            exercise={activeAiExercise}
+            busy={aiBusy}
+            error={aiError}
+            onPreference={(value) => { setAiPreference(value); saveAdaptivePreference(value); }}
+            onGenerate={() => void generateAiQuestion()}
+          />
+        )}
         {/* 题面 */}
         <Card c={c} data-testid="translation-prompt">
           <div className="flex min-h-[168px] flex-col justify-center px-4 py-8 text-center sm:px-8 sm:py-10">
@@ -375,6 +473,11 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               {current.kind === "review" && (
                 <span className="rounded-md px-1.5 py-0.5 text-xs font-medium" style={{ background: c.accentDim, color: c.accent }}>
                   错题复习
+                </span>
+              )}
+              {activeAiExercise && (
+                <span className="rounded-md px-1.5 py-0.5 text-xs font-medium zen-tnum" style={{ background: c.accentDim, color: c.accent }} title={activeAiExercise.difficultyExplanation.join("；")}>
+                  AI · 难度 {activeAiExercise.difficulty}
                 </span>
               )}
               {current.kind === "review" && current.previousIssues.length > 0 && (
@@ -393,6 +496,9 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             <p className="mt-4 text-xs" style={{ color: c.fgMuted }}>
               {current.direction === "en2zh" ? "用中文复述这句话的意思" : "用英文把这句话写出来"}
             </p>
+            {activeAiExercise?.hint && !evaluation && (
+              <p className="mt-1.5 text-xs" style={{ color: c.fgMuted }}>提示：{activeAiExercise.hint}</p>
+            )}
           </div>
         </Card>
 
@@ -455,11 +561,11 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
           ) : (
             <>
               <DiffFeedbackCard c={c} answer={answer} evaluation={evaluation} />
-              {shouldAutoAdvance(evaluation.verdict) && !holdAdvance ? (
+              {shouldAutoAdvance(evaluation.verdict) && !holdAdvance && !aiMode ? (
                 <AutoAdvance c={c} onStay={() => setHoldAdvance(true)} />
               ) : (
-                <Button type="button" variant="primary" c={c} className="self-center" onClick={next}>
-                  下一题
+                <Button type="button" variant="primary" c={c} className="self-center" disabled={aiBusy} onClick={next}>
+                  {aiMode ? (aiBusy ? "正在出题…" : "下一道 AI 题") : "下一题"}
                 </Button>
               )}
             </>

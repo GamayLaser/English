@@ -1480,6 +1480,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         )}
 
       <VocabCardPopover
+        contextRoute={`/reading?chapter=${encodeURIComponent(novelChapterId)}`}
+        sourceLabel="小说"
         c={c}
         card={activeVocabCard}
         bookmarked={activeVocabCard ? vocabBookmarks.has(activeVocabCard.entry.id) : false}

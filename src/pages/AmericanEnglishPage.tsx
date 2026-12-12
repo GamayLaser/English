@@ -863,6 +863,8 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
       />
 
       <VocabCardPopover
+        contextRoute={`${englishPod ? "/englishpod" : "/american-english"}?lesson=${encodeURIComponent(selected.id)}`}
+        sourceLabel={`${englishPod ? "EnglishPod" : "赖世雄"} · ${selected.title}`}
         c={c}
         card={activeVocabCard}
         bookmarked={activeVocabCard ? vocabBookmarks.has(activeVocabCard.entry.id) : false}

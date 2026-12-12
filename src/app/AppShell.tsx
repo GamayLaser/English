@@ -6,6 +6,7 @@ import { NavLink, Outlet, useLocation } from "react-router";
 import type { UserProfile } from "@shared/schemas";
 import { canAccessPath } from "@shared/menus";
 import BrandLogo from "../components/ui/BrandLogo";
+import GoalReminder from "../features/goals/GoalReminder";
 import { loadWrongBook } from "../features/english/storage";
 import { installGlobalSpacebarPlayback } from "../features/media/spacebarPlayback";
 import { isAndroidApp } from "../features/native/nativeApp";
@@ -29,7 +30,10 @@ const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = 
   {
     title: "今日",
     icon: ICONS.today,
-    items: [{ to: "/today", label: "今日", icon: ICONS.today }],
+    items: [
+      { to: "/today", label: "今日", icon: ICONS.today },
+      { to: "/review", label: "今日复习", icon: ICONS.wrongbook },
+    ],
   },
   {
     title: "赖世雄",
@@ -76,6 +80,7 @@ const MOBILE_NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
     title: "核心入口",
     items: [
       { to: "/today", label: "今日", icon: ICONS.today },
+      { to: "/review", label: "今日复习", icon: ICONS.wrongbook },
       { to: "/american-english", label: "赖世雄", icon: ICONS.listening },
     ],
   },
@@ -526,6 +531,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           className="w-full px-3 py-3 sm:px-4 sm:py-4 md:px-7 md:py-6"
           style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}
         >
+          <GoalReminder c={_colors} />
           <Outlet />
         </div>
       </main>

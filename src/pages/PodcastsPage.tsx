@@ -1196,6 +1196,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       />
 
       <VocabCardPopover
+        contextRoute={selectedMeta ? `/podcasts?item=${encodeURIComponent(selectedMeta.id)}` : undefined}
+        sourceLabel={selectedMeta ? `播客 · ${selectedMeta.title}` : undefined}
         card={activeVocabCard}
         c={c}
         cdnBaseUrl={cdnBaseUrl}
