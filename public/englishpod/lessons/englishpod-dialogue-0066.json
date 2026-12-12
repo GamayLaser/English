@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "6c58748611df1b73a23bd763c67b665c11ce8ecd9b39e68815de44c6b555a037",
   "duration": 67.5,
-  "content": "EnglishPod.com\nHello, hey, annual day eating space.\nHow are you?\nI'm good,\nhow are you?\nI'm good, how are you?\nActually,\nI'm eating feikwe elute day.\nI'm already say ute irheate.\nAt what time?\nI think I'm I'm in K.\nI'm day it a cut a Louie.\nI have a eddy hay or say hot day I mean Ray Osnay and I'm eating fea lightly say you're a shfaey.\nI say oh say or yeah I'm\nOkay, and they, I try and it gay, I'm saying I stray.",
+  "content": "EnglishPod.com\nHello, hey, annual day eating space.\nHow are you?\nI'm good,\nhow are you?\nI'm good, how are you?\nActually,\nI'm eating feikwe elute day.\nI'm already say ute irheate.\nAt what time?\nI think I'm I'm in K.\nI'm day it a cut a Louie.\nI have a eddy hay or say hot day I mean Ray Osnay and I'm eating fea lightly say you're a shfaey.\nI say oh say or yeah I'm.\nOkay, and they, I try and it gay, I'm saying I stray.",
   "cues": [
     {
       "id": "englishpod-dialogue-0066-001",
@@ -77,7 +77,7 @@
       "id": "englishpod-dialogue-0066-010",
       "text": "At what time?",
       "startSec": 25.52,
-      "endSec": 26.34,
+      "endSec": 26.31,
       "zh": "几点？"
     },
     {
@@ -98,12 +98,12 @@
       "id": "englishpod-dialogue-0066-013",
       "text": "I have a eddy hay or say hot day I mean Ray Osnay and I'm eating fea lightly say you're a shfaey.",
       "startSec": 35.18,
-      "endSec": 46.88,
+      "endSec": 46.85,
       "zh": "我有一个 eddy hay 或者说 hot day 我是说 Ray Osnay 而且我在吃 fea lightly 说你是个 shfaey。"
     },
     {
       "id": "englishpod-dialogue-0066-014",
-      "text": "I say oh say or yeah I'm",
+      "text": "I say oh say or yeah I'm.",
       "startSec": 46.88,
       "endSec": 49.48,
       "zh": "我说 oh say 或者 yeah 我"

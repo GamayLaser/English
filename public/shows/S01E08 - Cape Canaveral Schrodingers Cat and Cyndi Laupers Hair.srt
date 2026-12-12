@@ -14,7 +14,7 @@ It's been a while, huh?
 有阵子没这样了吧？
 
 4
-00:00:12,720 --> 00:00:13,560
+00:00:12,720 --> 00:00:13,550
 Don't blame me.
 别怪我。
 
@@ -44,7 +44,7 @@ Mm.
 嗯。
 
 10
-00:00:28,744 --> 00:00:29,744
+00:00:28,744 --> 00:00:29,730
 Hmm.
 嗯哼。
 
@@ -99,7 +99,7 @@ George.
 乔治。
 
 21
-00:01:00,590 --> 00:01:02,130
+00:01:00,590 --> 00:01:02,120
 You can't always leave him out.
 你不能老是把他晾在一边。
 
@@ -199,7 +199,7 @@ What?
 怎么了？
 
 41
-00:01:47,880 --> 00:01:50,014
+00:01:47,880 --> 00:01:50,000
 I was just remembering when I took him camping.
 我刚才想起来以前带他去露营那次。
 
@@ -264,7 +264,7 @@ Whatever you want.
 你想干什么都行。
 
 54
-00:02:38,560 --> 00:02:41,000
+00:02:38,560 --> 00:02:40,990
 Well, the filter on my air purifier needs to be changed.
 嗯，我空气净化器的滤网该换了。
 
@@ -299,12 +299,12 @@ All right, good.
 行，那就好。
 
 61
-00:02:57,200 --> 00:02:59,760
+00:02:57,200 --> 00:02:59,750
 But seriously, was fishing really that bad?
 不过说真的，钓鱼真有那么糟吗？
 
 62
-00:02:59,780 --> 00:03:03,170
+00:02:59,780 --> 00:03:03,160
 Mom! Dad's trying to convince me that fishing wasn't that bad!
 妈！爸还在试图说服我钓鱼其实没那么糟！
 
@@ -329,7 +329,7 @@ Thank you.
 谢谢。
 
 67
-00:03:14,660 --> 00:03:17,320
+00:03:14,660 --> 00:03:17,310
 There is the launching of the space shuttle this weekend.
 这周末正好有航天飞机发射。
 
@@ -409,7 +409,7 @@ Looks like I don't get a vote in this.
 看来这事儿没我投票的份啊。
 
 83
-00:04:01,830 --> 00:04:03,310
+00:04:01,830 --> 00:04:03,300
 Oh, good, you're catching on.
 哦，不错，你还挺有自知之明的。
 
@@ -444,7 +444,7 @@ So how long are you gonna be gone?
 那你们要去多久啊？
 
 90
-00:04:18,490 --> 00:04:23,270
+00:04:18,490 --> 00:04:23,260
 Oh, we'll leave first thing Saturday morning, stay the night in a motel, and see the launch bright and early on Sunday.
 哦，我们周六一大早就出发，在汽车旅馆住一晚，周日大清早就去看发射。
 
@@ -469,7 +469,7 @@ How come I don't get to go?
 为什么我不能去啊？
 
 95
-00:04:31,230 --> 00:04:33,530
+00:04:31,230 --> 00:04:33,520
 'Cause you, me, and meemaw are gonna have our own fun.
 因为你、我还有姥姥，咱们要自己找乐子。
 
@@ -494,12 +494,12 @@ We pinky swore. What are you doing?
 咱们不是拉过勾吗，你干嘛说出来啊？
 
 100
-00:04:41,630 --> 00:04:42,250
+00:04:41,630 --> 00:04:42,240
 Oh, yeah.
 哦，对哦。
 
 101
-00:04:42,270 --> 00:04:43,750
+00:04:42,270 --> 00:04:43,740
 Don't listen to me.
 别听我胡说。
 
@@ -509,7 +509,7 @@ I don't know what I'm saying.
 我也不知道自己在说什么。
 
 103
-00:04:50,820 --> 00:04:56,140
+00:04:50,820 --> 00:04:56,130
 I know you like to just keep driving, and get where you're going, but you can't ignore his bathroom schedule. I know.
 我知道你开车就爱一路直奔目的地，但你绝不能忽视他的如厕时间表。我知道。
 
@@ -519,7 +519,7 @@ He goes number one first thing in the morning, then again in the afternoon, once
 他早起第一件事是小便，下午一次，傍晚再一次，大概四点到四点半，看他喝了多少果汁，然后睡前还得匆匆嘘嘘一次。
 
 105
-00:05:07,280 --> 00:05:10,200
+00:05:07,280 --> 00:05:10,190
 "Piddle." got it. Now, number two's a little trickier.
 “嘘嘘”，明白了。对了，大便就有点讲究了。
 
@@ -559,7 +559,7 @@ Thank you.
 谢谢。
 
 113
-00:05:22,670 --> 00:05:23,610
+00:05:22,670 --> 00:05:23,600
 Okay, let's talk about food.
 好了，咱们再说说吃饭的事。
 
@@ -579,7 +579,7 @@ The different foods can't touch each other on the plate.
 盘子里不同的食物之间不能挨到一块儿。
 
 117
-00:05:33,000 --> 00:05:34,840
+00:05:33,000 --> 00:05:34,830
 Ketchup and mustard must come out of a packet.
 番茄酱和黄芥末酱必须是从独立小袋里挤出来的。
 
@@ -594,7 +594,7 @@ What about his issues with spaghetti?
 那他吃意大利面有什么讲究？
 
 120
-00:05:41,190 --> 00:05:42,250
+00:05:41,190 --> 00:05:42,240
 That's a trick question.
 这是个陷阱题。
 
@@ -734,7 +734,7 @@ Let your brother sit up front for a change.
 这次换让你弟弟坐前排。
 
 148
-00:07:02,430 --> 00:07:04,430
+00:07:02,430 --> 00:07:04,420
 I actually prefer sitting in the back.
 其实我更喜欢坐后排。
 
@@ -744,7 +744,7 @@ It's safer.
 这样更安全。
 
 150
-00:07:05,290 --> 00:07:07,570
+00:07:05,290 --> 00:07:07,560
 Oh, come on, sit up front with your daddy.
 哎呀，来嘛，坐前排陪陪你爸爸。
 
@@ -794,7 +794,7 @@ You get to ride up front.
 副驾归你坐了。
 
 160
-00:07:23,190 --> 00:07:24,590
+00:07:23,190 --> 00:07:24,580
 Can't we do two out of three?
 就不能三局两胜吗？
 
@@ -809,7 +809,7 @@ What's the point in calling shotgun?
 那喊抢副驾还有什么意义啊？
 
 163
-00:07:29,430 --> 00:07:30,690
+00:07:29,430 --> 00:07:30,680
 You're a good dad.
 你是个好爸爸。
 
@@ -879,7 +879,7 @@ I don't think so.
 我看还是算了吧。
 
 177
-00:08:17,130 --> 00:08:19,070
+00:08:17,130 --> 00:08:19,060
 Meemaw has friends with blue hair.
 姥姥的朋友里还有染蓝头发的呢。
 
@@ -969,7 +969,7 @@ Um, well, let's see.
 嗯，这个嘛……让我想想。
 
 195
-00:09:07,380 --> 00:09:11,030
+00:09:07,380 --> 00:09:11,020
 Uh... have you given much thought to what you want to be when you grow up?
 呃……你想过长大以后要做什么吗？
 
@@ -989,7 +989,7 @@ And what would that be?
 那你想干什么？
 
 199
-00:09:19,980 --> 00:09:22,240
+00:09:19,980 --> 00:09:22,230
 Oh. Most likely a scientist.
 哦，十有八九会当一名科学家。
 
@@ -1014,12 +1014,12 @@ Goes without saying.
 那还用说。
 
 204
-00:09:31,520 --> 00:09:34,040
+00:09:31,520 --> 00:09:34,030
 Did you always want to be a football coach?
 你一直都想当橄榄球教练吗？
 
 205
-00:09:34,060 --> 00:09:35,240
+00:09:34,060 --> 00:09:35,230
 Well, I always wanted to play.
 嗯，我以前一直想上场打球。
 
@@ -1029,7 +1029,7 @@ At least till I got hurt.
 至少在受伤之前是这样。
 
 207
-00:09:37,834 --> 00:09:38,834
+00:09:37,834 --> 00:09:38,820
 Mm.
 嗯。
 
@@ -1039,12 +1039,12 @@ Were you a good player?
 你球打得好吗？
 
 209
-00:09:40,880 --> 00:09:42,580
+00:09:40,880 --> 00:09:42,570
 Eh, not really.
 唉，算不上。
 
 210
-00:09:42,600 --> 00:09:44,320
+00:09:42,600 --> 00:09:44,310
 I was just bigger than the other kids.
 我只是块头比别的孩子大些。
 
@@ -1054,7 +1054,7 @@ So you compensated for mediocrity by being large.
 也就是说，你靠块头大来弥补球技平庸。
 
 212
-00:09:50,330 --> 00:09:50,930
+00:09:50,330 --> 00:09:50,920
 I guess.
 算是吧。
 
@@ -1069,7 +1069,7 @@ Oh, well, thanks for pointing that out.
 哦，那谢谢你特意指出来啊。
 
 215
-00:09:55,170 --> 00:09:55,890
+00:09:55,170 --> 00:09:55,880
 You're welcome.
 不客气。
 
@@ -1214,7 +1214,7 @@ Lucy's got a crush on him.
 露西还暗恋他呢。
 
 244
-00:11:21,790 --> 00:11:24,030
+00:11:21,790 --> 00:11:24,020
 Schrodinger's cat is a thought experiment.
 薛定谔的猫是一个思想实验。
 
@@ -1349,12 +1349,12 @@ We got to get up early if we're gonna get to cape canaveral in time for liftoff.
 咱们得早起，才能赶在发射升空前到卡纳维拉尔角。
 
 271
-00:12:32,530 --> 00:12:34,490
+00:12:32,530 --> 00:12:34,480
 I'm so excited, I don't know if I can.
 我太兴奋了，不知道能不能睡着。
 
 272
-00:12:34,510 --> 00:12:36,830
+00:12:34,510 --> 00:12:36,820
 Well, buddy, you're gonna have to try, all right?
 伙计，你得试着睡一觉，好吗？
 
@@ -1384,7 +1384,7 @@ It makes sense that I get a bed to myself.
 不行。
 
 278
-00:12:50,900 --> 00:12:53,552
+00:12:50,900 --> 00:12:53,540
 We'll flip for it. Georgie, call it.
 咱们抛硬币决定。小乔治，你猜正反。
 
@@ -1449,7 +1449,7 @@ Are you trying to kill me?
 如果是的话，你干得真漂亮。
 
 291
-00:13:29,480 --> 00:13:30,460
+00:13:29,480 --> 00:13:30,450
 Why is she only like a virgin?
 为什么她只是“像”个处女啊？
 
@@ -1504,7 +1504,7 @@ I'm teasing, come on. Of course I did.
 逗你的啦，拜托。我当然难受过。
 
 302
-00:13:54,360 --> 00:13:57,280
+00:13:54,360 --> 00:13:57,270
 Why else would I have begged you and George to move back to medford?
 不然我干嘛求你和乔治搬回梅德福住啊？
 
@@ -1519,12 +1519,12 @@ And you.
 还有陪你啊。
 
 305
-00:14:00,270 --> 00:14:01,710
+00:14:00,270 --> 00:14:01,700
 Really? Yeah.
 真的吗？真的。
 
 306
-00:14:01,730 --> 00:14:03,910
+00:14:01,730 --> 00:14:03,900
 You're the only one of my children still talking to me.
 我的孩子里，现在也就只有你还跟我说话了。
 
@@ -1579,7 +1579,7 @@ Dad.
 爸爸。
 
 317
-00:14:44,392 --> 00:14:44,970
+00:14:44,392 --> 00:14:44,960
 What?
 怎么了？
 
@@ -1649,7 +1649,7 @@ I think a light rain's okay.
 小雨应该没问题吧。
 
 331
-00:15:40,406 --> 00:15:41,680
+00:15:40,406 --> 00:15:41,670
 Oh, no.
 哦，不。
 
@@ -1704,7 +1704,7 @@ Well, when positive and negative charges grow large enough, a giant spark occurs
 嗯，当云层中的正负电荷积累到足够多时，就会产生一道巨大的电火花。
 
 342
-00:16:26,340 --> 00:16:28,960
+00:16:26,340 --> 00:16:28,950
 Ah, that-that's pretty cool. What causes the thunder?
 啊，这……这真厉害。那雷声是怎么来的？
 
@@ -1714,7 +1714,7 @@ It's a shock wave from particles heated to 10,000 degrees.
 那是粒子被加热到一万度后产生的冲击波。
 
 344
-00:16:32,620 --> 00:16:34,120
+00:16:32,620 --> 00:16:34,110
 Interesting.
 真有意思。
 

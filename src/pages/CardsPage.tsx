@@ -52,6 +52,24 @@ const STATUS_FILTERS = [
 
 const PAGE_BATCH_SIZE = 48;
 
+/** 100 分制难度分段，与 scripts/vocab-clean-and-score.py 的 band() 一致。 */
+const DIFFICULTY_FILTERS = [
+  { id: "all", label: "全部难度", min: 1, max: 100 },
+  { id: "入门", label: "入门 1–25", min: 1, max: 25 },
+  { id: "基础", label: "基础 26–50", min: 26, max: 50 },
+  { id: "进阶", label: "进阶 51–75", min: 51, max: 75 },
+  { id: "高阶", label: "高阶 76–100", min: 76, max: 100 },
+] as const;
+
+function DifficultyBadge({ score }: { score?: number }) {
+  if (typeof score !== "number") return null;
+  return (
+    <span className="vocab-difficulty-tag zen-tnum" title={"难度分 " + score + " / 100"}>
+      难度 {score}
+    </span>
+  );
+}
+
 type CategoryOption = { value: string; label: string; count?: number };
 type CategoryOptionGroup = { label: string; options: CategoryOption[] };
 
@@ -111,9 +129,13 @@ function cleanTopicLabel(topic: string): string {
   return topic.replace(/^Ch\d+-\d+\s*/i, "").trim() || topic;
 }
 
-function groupSentenceTopics(topics: string[]): CategoryOptionGroup[] {
+function groupSentenceTopics(topics: string[], order: string[] = []): CategoryOptionGroup[] {
   if (!topics.length) return [];
-  const sorted = [...topics].sort((a, b) => a.localeCompare(b, "zh-CN"));
+  const rank = (topic: string) => {
+    const i = order.indexOf(topic);
+    return i < 0 ? Number.MAX_SAFE_INTEGER : i;
+  };
+  const sorted = [...topics].sort((a, b) => rank(a) - rank(b) || a.localeCompare(b, "zh-CN"));
   return [{ label: "生活场景", options: sorted.map((topic) => ({ value: topic, label: cleanTopicLabel(topic) })) }];
 }
 
@@ -346,13 +368,14 @@ const VocabCardItem = memo(function VocabCardItem({
   return (
     <article className="vocab-card">
       <div className="vocab-card-header">
-        {showCategoryTag ? (
-          <span className="vocab-category-tag opacity-75" title={catName}>
-            {catName}
-          </span>
-        ) : (
-          <span />
-        )}
+        <span className="vocab-card-tags">
+          {showCategoryTag && (
+            <span className="vocab-category-tag opacity-75" title={catName}>
+              {catName}
+            </span>
+          )}
+          <DifficultyBadge score={item.difficultyScore} />
+        </span>
         <div className="vocab-card-actions">
           <button
             type="button"
@@ -465,6 +488,7 @@ const SentenceCardItem = memo(function SentenceCardItem({
           {item.word}
         </h3>
         <div className="sentence-tools">
+          <DifficultyBadge score={item.difficultyScore} />
           <span
             className="rounded-md px-1.5 py-0.5 text-[11px] font-medium tabular-nums shrink-0"
             style={{
@@ -553,6 +577,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const deferredSearchQuery = useDeferredValue(searchQuery);
   const [sentenceTopic, setSentenceTopic] = useState("");
   const [activeFilter, setActiveFilter] = useState("all");
+  const [difficultyFilter, setDifficultyFilter] = useState<(typeof DIFFICULTY_FILTERS)[number]["id"]>("all");
   const [visibleLimit, setVisibleLimit] = useState(PAGE_BATCH_SIZE);
   const loadMoreRef = useRef<HTMLDivElement | null>(null);
 
@@ -572,6 +597,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
 
   useEffect(() => {
     setActiveFilter("all");
+    setDifficultyFilter("all");
     setSearchQuery("");
     setSentenceTopic("");
     setVisibleLimit(PAGE_BATCH_SIZE);
@@ -622,7 +648,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
 
   const categoryNameById = useMemo(() => {
     const map = new Map<string, string>();
-    for (const cat of categories) map.set(cat.id, cat.nameEn);
+    for (const cat of categories) map.set(cat.id, cat.nameZh || cat.nameEn);
     return map;
   }, [categories]);
 
@@ -632,6 +658,25 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
       if (mode !== "sentence" && cat.group === "sentence") return false;
       return true;
     });
+    const modeCount = (cat: VocabCategoryMeta) =>
+      mode === "word" ? cat.wordCount : mode === "phrase" ? cat.phraseCount : cat.sentenceCount;
+    // 新数据带 theme：按数据里的主题分组，只列出当前模式（单词/词组）下有内容的分类，避免点进去是空的。
+    if (filtered.some((cat) => cat.theme)) {
+      const themes = new Map<string, { label: string; order: number; options: CategoryOption[] }>();
+      for (const cat of filtered) {
+        const count = modeCount(cat) ?? cat.count;
+        if (!count) continue;
+        const key = cat.theme || "other";
+        const order = cat.themeOrder ?? Number.MAX_SAFE_INTEGER;
+        const group = themes.get(key) ?? { label: cat.themeLabel || "其他", order, options: [] };
+        group.order = Math.min(group.order, order);
+        group.options.push({ value: cat.id, label: cat.nameZh || cat.nameEn, count });
+        themes.set(key, group);
+      }
+      return [...themes.values()]
+        .sort((a, b) => a.order - b.order)
+        .map(({ label, options }) => ({ label, options }));
+    }
     const byId = new Map(filtered.map((cat) => [cat.id, cat]));
     return CATEGORY_THEME_IDS.map((theme) => ({
       label: theme.label,
@@ -655,7 +700,14 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     return [...set];
   }, [entries]);
 
-  const sentenceTopicGroups = useMemo(() => groupSentenceTopics(sentenceTopics), [sentenceTopics]);
+  const sentenceSceneOrder = useMemo(
+    () => categories.find((cat) => cat.group === "sentence")?.scenes ?? [],
+    [categories],
+  );
+  const sentenceTopicGroups = useMemo(
+    () => groupSentenceTopics(sentenceTopics, sentenceSceneOrder),
+    [sentenceTopics, sentenceSceneOrder],
+  );
 
   const filteredCards = useMemo(() => {
     const q = deferredSearchQuery.trim().toLowerCase();
@@ -663,6 +715,11 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
       if (getEntryMode(item) !== mode) return false;
       if (mode === "sentence" && sentenceTopic && item.topic !== sentenceTopic) return false;
 
+      if (difficultyFilter !== "all") {
+        const band = DIFFICULTY_FILTERS.find((option) => option.id === difficultyFilter);
+        const score = item.difficultyScore;
+        if (band && (typeof score !== "number" || score < band.min || score > band.max)) return false;
+      }
       if (activeFilter === "bookmarked" && !bookmarked.has(item.id)) return false;
       if (activeFilter === "mastered" && !mastered.has(item.id)) return false;
       if (activeFilter === "unmastered" && mastered.has(item.id)) return false;
@@ -677,11 +734,11 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
         (item.pattern || "").toLowerCase().includes(q)
       );
     });
-  }, [entries, mode, sentenceTopic, activeFilter, bookmarked, mastered, deferredSearchQuery]);
+  }, [entries, mode, sentenceTopic, activeFilter, difficultyFilter, bookmarked, mastered, deferredSearchQuery]);
 
   useEffect(() => {
     setVisibleLimit(PAGE_BATCH_SIZE);
-  }, [mode, currentCategory, activeFilter, deferredSearchQuery, sentenceTopic]);
+  }, [mode, currentCategory, activeFilter, difficultyFilter, deferredSearchQuery, sentenceTopic]);
 
   const visibleCards = useMemo(
     () => filteredCards.slice(0, visibleLimit),
@@ -883,18 +940,31 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                 {chip.label}
               </FilterChip>
             ))}
+            <span className="mx-0.5 h-4 w-px opacity-30" style={{ background: c.fgMuted }} aria-hidden="true" />
+            {DIFFICULTY_FILTERS.map((option) => (
+              <FilterChip
+                key={option.id}
+                c={c}
+                compact
+                active={difficultyFilter === option.id}
+                onClick={() => setDifficultyFilter(option.id)}
+              >
+                {option.label}
+              </FilterChip>
+            ))}
           </div>
           <div className="flex items-center gap-2">
             <p className="text-xs sm:text-sm zen-tnum" style={{ color: c.fgMuted }}>
               {filteredCards.length} 张
             </p>
-            {(searchQuery || activeFilter !== "all" || sentenceTopic) && (
+            {(searchQuery || activeFilter !== "all" || difficultyFilter !== "all" || sentenceTopic) && (
               <Button
                 c={c}
                 variant="ghost"
                 onClick={() => {
                   setSearchQuery("");
                   setActiveFilter("all");
+                  setDifficultyFilter("all");
                   setSentenceTopic("");
                 }}
               >
@@ -921,6 +991,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                 onClick={() => {
                   setSearchQuery("");
                   setActiveFilter("all");
+                  setDifficultyFilter("all");
                   setSentenceTopic("");
                 }}
               >

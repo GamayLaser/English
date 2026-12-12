@@ -4,7 +4,7 @@ What are you doing?
 你在干嘛呢？
 
 2
-00:00:05,380 --> 00:00:07,340
+00:00:05,380 --> 00:00:07,310
 I heard you could punch a hole in these
 我听说在这上面打个孔，
 
@@ -89,7 +89,7 @@ Should we invite her to have lunch with us?
 我们要不要请她跟我们一起吃午饭？
 
 19
-00:00:45,410 --> 00:00:47,735
+00:00:45,410 --> 00:00:47,700
 I don't know. So far, it's just been you and me,
 我不知道。目前为止一直就咱俩，
 
@@ -159,7 +159,7 @@ You know who I am?
 你知道我是谁？
 
 33
-00:01:17,860 --> 00:01:19,713
+00:01:17,860 --> 00:01:19,680
 Well, there's only one nine-year-old in high school,
 废话，高中里只有一个九岁的孩子，
 
@@ -194,7 +194,7 @@ Why else?
 还能为什么？
 
 40
-00:01:33,800 --> 00:01:35,480
+00:01:33,800 --> 00:01:35,450
 So we can have a spirited conversation
 这样我们就能围绕地质统计学
 
@@ -239,7 +239,7 @@ My teeth are small, but my prefrontal cortex is enormous.
 ♪ 我是个了不起的小男子汉。
 
 49
-00:02:05,740 --> 00:02:07,560
+00:02:05,740 --> 00:02:07,530
 The addition of Libby brought
 莉比的加入让我们午餐时的讨论
 
@@ -249,7 +249,7 @@ a level of sophistication to our lunchtime discussion.
 上升到了一个新的高度。
 
 51
-00:02:11,160 --> 00:02:13,590
+00:02:11,160 --> 00:02:13,560
 Her mom also packed extra string cheese,
 她妈妈还多装了手撕奶酪条，
 
@@ -259,7 +259,7 @@ which is a well-known social lubricant.
 这可是众所周知的社交润滑剂。
 
 53
-00:02:15,600 --> 00:02:17,350
+00:02:15,600 --> 00:02:17,320
 You're gonna be a geologist.
 你以后要当一名地质学家啊。
 
@@ -274,7 +274,7 @@ Why'd you choose that?
 你为什么选这个？
 
 56
-00:02:19,720 --> 00:02:21,710
+00:02:19,720 --> 00:02:21,680
 When I was a little girl, my grandparents took me
 我小时候，外公外婆带我去过
 
@@ -314,7 +314,7 @@ Do you know what you're going to major in in college?
 你知道自己上大学打算学什么专业吗？
 
 64
-00:02:38,290 --> 00:02:41,570
+00:02:38,290 --> 00:02:41,540
 I'm leaning towards quantum chromodynamics, but who knows?
 我倾向于量子色动力学，不过谁知道呢？
 
@@ -339,7 +339,7 @@ Really?
 真的吗？
 
 69
-00:02:49,550 --> 00:02:50,975
+00:02:49,550 --> 00:02:50,940
 When did you decide that?
 你什么时候决定的？
 
@@ -389,7 +389,7 @@ Bye, Libby.
 再见，莉比。
 
 79
-00:03:15,988 --> 00:03:16,989
+00:03:15,988 --> 00:03:16,960
 "Y'all"?
 “你们（y'all）”？
 
@@ -409,7 +409,7 @@ So how was school today?
 今天在学校怎么样？
 
 83
-00:03:29,320 --> 00:03:30,580
+00:03:29,320 --> 00:03:30,550
 Sheldon's got a girlfriend.
 谢尔顿交女朋友了。
 
@@ -444,7 +444,7 @@ What grade is she in?
 她几年级？
 
 90
-00:03:43,030 --> 00:03:43,849
+00:03:43,030 --> 00:03:43,840
 Eleventh.
 十一年级。
 
@@ -454,7 +454,7 @@ An older woman. Nice.
 还是个大姐姐呢，不错啊。
 
 92
-00:03:46,780 --> 00:03:48,700
+00:03:46,780 --> 00:03:48,690
 Most everybody's older than me.
 几乎所有人都比我大。
 
@@ -509,7 +509,7 @@ Oh, lord.
 哦，老天爷。
 
 103
-00:04:11,760 --> 00:04:14,300
+00:04:11,760 --> 00:04:14,270
 And so, our little social circle
 就这样，我们的小小社交圈
 
@@ -544,7 +544,7 @@ the earth was much, much older than anyone thought,
 地球比任何人想象的都要古老得多，
 
 110
-00:04:28,200 --> 00:04:30,080
+00:04:28,200 --> 00:04:30,050
 which gave Darwin the courage to figure out
 这给了达尔文勇气去推导出
 
@@ -554,7 +554,7 @@ all species evolved over billions of years.
 所有物种都是在数十亿年间进化而来的。
 
 112
-00:04:32,760 --> 00:04:34,420
+00:04:32,760 --> 00:04:34,390
 That's good. I can use that
 这太棒了。我可以拿这个
 
@@ -609,7 +609,7 @@ Oh.
 哦。
 
 123
-00:05:07,808 --> 00:05:08,851
+00:05:07,808 --> 00:05:08,850
 Oh, what?
 哦什么？
 
@@ -644,7 +644,7 @@ What were you expecting?
 那你原本以为是什么样的？
 
 130
-00:05:20,240 --> 00:05:21,600
+00:05:20,240 --> 00:05:21,580
 It's a big school.
 学校这么大。
 
@@ -669,17 +669,17 @@ Morning.
 早安。
 
 135
-00:05:35,160 --> 00:05:37,080
+00:05:35,160 --> 00:05:37,050
 So why did it take people so long
 那为什么人们花了这么长时间
 
 136
-00:05:37,080 --> 00:05:38,720
+00:05:37,080 --> 00:05:38,690
 to believe in continental drift,
 才相信大陆漂移说，
 
 137
-00:05:38,720 --> 00:05:41,360
+00:05:38,720 --> 00:05:41,330
 when it's obvious that Africa and South America
 明明非洲和南美洲就像拼图一样
 
@@ -689,7 +689,7 @@ fit together like a puzzle? No, they don't.
 严丝合缝啊？不，它们并不严丝合缝。
 
 139
-00:05:44,880 --> 00:05:46,680
+00:05:44,880 --> 00:05:46,650
 People didn't understand continental drift
 人们之所以不理解大陆漂移，
 
@@ -704,7 +704,7 @@ What?
 什么？
 
 142
-00:05:51,410 --> 00:05:52,370
+00:05:51,410 --> 00:05:52,340
 I'm both threatened
 你的大脑既让我感到受威胁，
 
@@ -759,7 +759,7 @@ Sheldon's got a girlfriend.
 谢尔顿交女朋友了。
 
 153
-00:06:22,906 --> 00:06:23,778
+00:06:22,906 --> 00:06:23,750
 What are the odds?
 这概率有多大？
 
@@ -789,7 +789,7 @@ It was your motorcycle and you know it.
 靠的是你的摩托车，你自己心里清楚。
 
 159
-00:06:34,940 --> 00:06:36,970
+00:06:34,940 --> 00:06:36,940
 Good thing it wasn't your masculine physique,
 幸好不是靠你那健硕的男人身材，
 
@@ -809,7 +809,7 @@ How come he gets to tie up the phone and I can't?
 凭什么他可以一直霸占着电话，我就不行？
 
 163
-00:06:45,570 --> 00:06:48,075
+00:06:45,570 --> 00:06:48,050
 Because what is happening in there is called a miracle,
 因为那里面正在发生的事叫做奇迹，
 
@@ -819,7 +819,7 @@ and god-fearing people do not get in the way of those.
 而敬畏上帝的人是不能阻挡奇迹的。
 
 165
-00:06:51,287 --> 00:06:52,170
+00:06:51,287 --> 00:06:52,140
 George sr.: Hey, Georgie,
 嘿，小乔治，
 
@@ -834,7 +834,7 @@ maybe you can go on a double date with your brother.
 说不定还能跟你弟弟来个四人约会呢。
 
 168
-00:06:55,230 --> 00:06:56,580
+00:06:55,230 --> 00:06:56,550
 She's not his girlfriend.
 她不是他女朋友。
 
@@ -854,7 +854,7 @@ Yes, that was a geology joke.
 没错，那就是个地质学笑话。
 
 172
-00:07:02,440 --> 00:07:04,650
+00:07:02,440 --> 00:07:04,620
 We gotta get that sports illustrated swimsuit issue
 咱们得趁早把那本《体育画报》泳装特刊
 
@@ -884,7 +884,7 @@ like many men before me,
 像我之前的许多男人一样，
 
 178
-00:07:15,270 --> 00:07:19,298
+00:07:15,270 --> 00:07:19,290
 I was being seduced by the exotic world of geology.
 我被地质学那充满异域风情的世界迷住了。
 
@@ -929,7 +929,7 @@ we searched for tektites in a nearby ravine.
 我们在附近的沟壑里寻找玻璃陨石。
 
 187
-00:07:37,470 --> 00:07:39,590
+00:07:37,470 --> 00:07:39,560
 Tektites are natural glass
 玻璃陨石是一种天然玻璃，
 
@@ -939,12 +939,12 @@ formed during meteorite impacts.
 在陨石撞击时形成。
 
 189
-00:07:42,100 --> 00:07:44,380
+00:07:42,100 --> 00:07:44,350
 They also bear a close resemblance
 它们长得也很像
 
 190
-00:07:44,380 --> 00:07:47,140
+00:07:44,380 --> 00:07:47,110
 to raccoon feces, so I wisely adopted
 浣熊的粪便，所以我明智地采取了
 
@@ -964,7 +964,7 @@ a "no touching tektites" policy.
 ♪ 所以要是你问我……
 
 194
-00:07:53,740 --> 00:07:55,160
+00:07:53,740 --> 00:07:55,130
 it's called perfect cleavage
 当石膏像这样整齐地裂开时，
 
@@ -974,12 +974,12 @@ when gypsum separates this cleanly.
 这叫做完美解理。
 
 196
-00:07:57,160 --> 00:07:58,780
+00:07:57,160 --> 00:07:58,750
 I was so proud of tam
 我本来还为塔姆感到很骄傲，
 
 197
-00:07:58,780 --> 00:08:01,260
+00:07:58,780 --> 00:08:01,250
 for not making an immature cleavage joke.
 因为他没有拿“解理（乳沟）”开低俗玩笑。
 
@@ -1004,7 +1004,7 @@ geodes contained a secret surprise inside.
 晶洞里面藏着意想不到的惊喜。
 
 202
-00:08:12,920 --> 00:08:14,140
+00:08:12,920 --> 00:08:14,110
 But you didn't have to suffer
 而且你不用忍受一场生日派对，
 
@@ -1039,7 +1039,7 @@ What's up? Well,
 怎么了？嗯，
 
 209
-00:08:29,590 --> 00:08:31,470
+00:08:29,590 --> 00:08:31,440
 Sheldon's been spending quite a bit of time
 谢尔顿最近花了不少时间
 
@@ -1054,7 +1054,7 @@ Yeah, so?
 是啊，那又怎样？
 
 212
-00:08:34,210 --> 00:08:35,950
+00:08:34,210 --> 00:08:35,920
 So isn't he a little young
 他跟一群十几岁的青少年混在一起，
 
@@ -1064,7 +1064,7 @@ to be hanging with teenagers?
 难道不嫌太小了吗？
 
 214
-00:08:37,710 --> 00:08:39,445
+00:08:37,710 --> 00:08:39,420
 Oh, he's only young on the outside.
 哦，他只是外表年纪小罢了。
 
@@ -1109,7 +1109,7 @@ when we sent him to high school?
 你以为会发生什么？
 
 223
-00:08:56,230 --> 00:08:58,730
+00:08:56,230 --> 00:08:58,700
 I don't know... That he'd learn stuff
 我不知道……我以为他学点东西，
 
@@ -1224,7 +1224,7 @@ See you later.
 回头见。
 
 246
-00:10:12,980 --> 00:10:15,340
+00:10:12,980 --> 00:10:15,310
 Whoever said the quickest way to a man's heart
 说“抓住男人的心要先抓住他的胃”的人，
 
@@ -1274,7 +1274,7 @@ and it's on Star Trek, where it belongs.
 但它属于《星际迷航》，待在那儿挺好的。
 
 256
-00:10:36,210 --> 00:10:37,850
+00:10:36,210 --> 00:10:37,820
 You know they're playing a space shuttle movie
 你们知道自然科学博物馆正在放
 
@@ -1284,12 +1284,12 @@ at the museum of natural science.
 一部航天飞机的电影吗？
 
 258
-00:10:39,330 --> 00:10:41,468
+00:10:39,330 --> 00:10:41,450
 It's in imax. I heard about that.
 还是IMAX的。我听说过。
 
 259
-00:10:41,475 --> 00:10:43,495
+00:10:41,475 --> 00:10:43,490
 The screen is supposed to be huge. They also have
 据说银幕超级大。他们那儿还有
 
@@ -1299,7 +1299,7 @@ a great geology exhibit.
 一个很棒的地质展览。
 
 261
-00:10:44,978 --> 00:10:46,750
+00:10:44,978 --> 00:10:46,740
 Well, it's in Houston...
 可是那在休斯顿啊……
 
@@ -1319,7 +1319,7 @@ Don't you need to ask your parents first?
 你不需要先问过你父母吗？
 
 265
-00:10:52,930 --> 00:10:55,850
+00:10:52,930 --> 00:10:55,830
 No, Sheldon, I don't. But won't they worry where you are?
 不用，谢尔顿，不需要。可他们不会担心你在哪儿吗？
 
@@ -1369,12 +1369,12 @@ Great.
 太好了。
 
 275
-00:11:17,040 --> 00:11:18,990
+00:11:17,040 --> 00:11:18,960
 It's not great, George.
 一点也不好，乔治。
 
 276
-00:11:18,990 --> 00:11:21,080
+00:11:18,990 --> 00:11:21,050
 I don't want my little boy in some car
 我可不想让我的小儿子坐进
 
@@ -1394,7 +1394,7 @@ Yeah? Well, I don't like it.
 是吗？反正我不乐意。
 
 280
-00:11:26,450 --> 00:11:27,930
+00:11:26,450 --> 00:11:27,900
 Would you let me get in a car
 我年轻的时候，你会让我坐进
 
@@ -1414,7 +1414,7 @@ Hey. I want to talk to you.
 嘿，我有话跟你说。
 
 284
-00:11:43,620 --> 00:11:45,780
+00:11:43,620 --> 00:11:45,750
 Hold on. Let me bring this into the station
 等一下，我先把这趟车开进站，
 
@@ -1429,7 +1429,7 @@ They'd like to get home to their families.
 他们都想早点回家跟家人团聚呢。
 
 287
-00:11:54,310 --> 00:11:57,570
+00:11:54,310 --> 00:11:57,540
 I gave it a lot of thought, and I'm afraid I can't allow you
 我想了很久，恐怕我不能允许你
 
@@ -1444,7 +1444,7 @@ Why?
 为什么？
 
 290
-00:12:00,480 --> 00:12:02,380
+00:12:00,480 --> 00:12:02,360
 Well, honey, you're still a little boy.
 宝贝，你还是个小男孩呢。
 
@@ -1464,7 +1464,7 @@ I'm sorry, I made up my mind.
 抱歉，我已经决定了。
 
 294
-00:12:08,460 --> 00:12:10,200
+00:12:08,460 --> 00:12:10,170
 If you'd really like to see this movie,
 如果你真那么想看这部电影，
 
@@ -1639,7 +1639,7 @@ I'm listening.
 我听着呢。
 
 329
-00:13:49,820 --> 00:13:51,880
+00:13:49,820 --> 00:13:51,850
 You can go to Houston with your friends,
 你可以跟你的朋友们去休斯顿，
 
@@ -1649,7 +1649,7 @@ but I want to meet this girl first.
 但我得先见见那个女孩。
 
 331
-00:13:55,170 --> 00:13:56,800
+00:13:55,170 --> 00:13:56,790
 That's very reasonable.
 这很合理。
 
@@ -1664,7 +1664,7 @@ You're welcome.
 不客气。
 
 334
-00:13:59,510 --> 00:14:01,740
+00:13:59,510 --> 00:14:01,720
 Now, can you please reach the dryer sheets?
 现在，你能帮我拿一下柔顺纸吗？
 
@@ -1674,7 +1674,7 @@ I get vertigo on the step stool.
 我站上踏脚凳就头晕。
 
 336
-00:14:05,830 --> 00:14:07,170
+00:14:05,830 --> 00:14:07,140
 I've often been accused
 人们经常指责我
 
@@ -1709,7 +1709,7 @@ Thank you. Thank you.
 谢谢。谢谢。
 
 343
-00:14:23,300 --> 00:14:26,160
+00:14:23,300 --> 00:14:26,130
 I hope you'll forgive me, I just wanted to meet
 希望你别介意，我只是想见见
 
@@ -1734,12 +1734,12 @@ I wasn't talking to you, tam.
 我没在跟你说话，塔姆。
 
 348
-00:14:33,570 --> 00:14:35,470
+00:14:33,570 --> 00:14:35,440
 And I just wanted to make certain
 我只是想确认一下，
 
 349
-00:14:35,470 --> 00:14:37,170
+00:14:35,470 --> 00:14:37,140
 that you've had no traffic tickets
 你从来没有拿过交通罚单，
 
@@ -1794,12 +1794,12 @@ I find this very reassuring.
 这让我放心多了。
 
 360
-00:15:01,040 --> 00:15:01,960
+00:15:01,040 --> 00:15:01,930
 I have to admit,
 我得承认，
 
 361
-00:15:01,960 --> 00:15:03,540
+00:15:01,960 --> 00:15:03,510
 I had some trepidation, but...
 我之前是有些顾虑，不过……
 
@@ -1884,7 +1884,7 @@ No.
 不想。
 
 378
-00:15:52,050 --> 00:15:54,185
+00:15:52,050 --> 00:15:54,150
 I thought Libby and I were equals,
 我以为莉比和我是平等的伙伴，
 
@@ -1914,7 +1914,7 @@ She is almost twice your age.
 她差不多有你两倍大呢。
 
 384
-00:16:05,340 --> 00:16:07,420
+00:16:05,340 --> 00:16:07,390
 There are people five times my age
 这世上有五倍我这么大的人，
 
@@ -1954,7 +1954,7 @@ Why is he crying?
 他干嘛哭了？
 
 392
-00:16:20,660 --> 00:16:22,502
+00:16:20,660 --> 00:16:22,490
 Again, it's none of your business.
 再说一遍，不关你的事。
 
@@ -1984,7 +1984,7 @@ That's right.
 没错。
 
 398
-00:16:35,060 --> 00:16:38,540
+00:16:35,060 --> 00:16:38,520
 There's emotional maturity, physical maturity,
 有情感上的成熟，也有身体上的成熟，
 
@@ -2024,7 +2024,7 @@ From now on, it's a hermit's life for me.
 从今往后，我就要过隐士般的生活。
 
 406
-00:16:57,710 --> 00:17:00,210
+00:16:57,710 --> 00:17:00,180
 I bet, when you grow up, you will be surrounded
 我敢打赌，等你长大了，你身边一定会围绕着
 
@@ -2159,7 +2159,7 @@ As you can see,
 正如你所见，
 
 433
-00:18:09,000 --> 00:18:11,920
+00:18:09,000 --> 00:18:11,890
 sometimes a person can be both incredibly intelligent
 有时候一个人可以既聪明绝顶，
 

@@ -89,9 +89,9 @@ test('legacy fragment mistakes stay reviewable and keep their original write-bac
   assert.equal(questions[0].sentence.en, current.en);
 });
 
-test('all 9313 cleaned sentences have Chinese and no source citations or unresolved flags', async () => {
+test('all 9259 cleaned sentences (9313 minus 54 punctuation-only duplicates merged) have Chinese and no source citations or unresolved flags', async () => {
   const entries = JSON.parse(await readFile('public/vocab-data/categories/sentences.json', 'utf8'));
-  assert.equal(entries.length, 9313);
+  assert.equal(entries.length, 9259);
   assert.equal(new Set(entries.map(item => item.id)).size, entries.length);
   for (const item of entries) {
     assert.match(item.sentenceZh || '', /[\u4e00-\u9fff]/, `${item.id} lacks a sentence translation`);

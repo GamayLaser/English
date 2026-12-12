@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "b75714cfa30575c7c3be5a378a788050869edfd76d026e149f4e6ec6e08fc8e2",
   "duration": 88.581,
-  "content": "EnglishPod.com\nStupid girl making me spend so much money.\nNow I have to get it from the ATM.\nHello, welcome to Universal Bank.\nPlease insert your card into the slot.\nI know where to put my card.\nStupid machine talking to me like I'm an idiot.\nIt please input your six digit pin code followed by the pound key.\nThank you.\nPlease select an option Thank you.\nYou have selected withdraw.\nYeah.\nYeah.\nI know what I selected just give me my money Please type the amount you would like to withdraw\nThank you you want to transfer\n10,000 us dollars to the world wildlife foundation if this is correct, please press one No, no.\nStupid machine, what are you doing?\nNo!\nConfirmed.\nThank you for using our bank.\nPlease remove your card from the slot.\nGoodbye!\nNo way!\nWhat happened?\nGive me my money!\nDanger!\nDanger!\nThe exits have been sealed and the doors will remain locked until the local authorities arrive.\nThank you for using our bank.\nHave a nice day.\nNooooo!\nBye.\nBye.",
+  "content": "EnglishPod.com\nStupid girl making me spend so much money.\nNow I have to get it from the ATM.\nHello, welcome to Universal Bank.\nPlease insert your card into the slot.\nI know where to put my card.\nStupid machine talking to me like I'm an idiot.\nIt please input your six digit pin code followed by the pound key.\nThank you.\nPlease select an option Thank you.\nYou have selected withdraw.\nYeah.\nYeah.\nI know what I selected just give me my money Please type the amount you would like to withdraw.\nThank you you want to transfer\n10,000 us dollars to the world wildlife foundation if this is correct, please press one No, no.\nStupid machine, what are you doing?\nNo!\nConfirmed.\nThank you for using our bank.\nPlease remove your card from the slot.\nGoodbye!\nNo way!\nWhat happened?\nGive me my money!\nDanger!\nDanger!\nThe exits have been sealed and the doors will remain locked until the local authorities arrive.\nThank you for using our bank.\nHave a nice day.\nNooooo!\nBye.\nBye.",
   "cues": [
     {
       "id": "englishpod-dialogue-0083-001",
@@ -56,7 +56,7 @@
       "id": "englishpod-dialogue-0083-007",
       "text": "Stupid machine talking to me like I'm an idiot.",
       "startSec": 25.6,
-      "endSec": 27.54,
+      "endSec": 27.51,
       "zh": "愚蠢的机器，跟我说话像我是个白痴一样。"
     },
     {
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0083-014",
-      "text": "I know what I selected just give me my money Please type the amount you would like to withdraw",
+      "text": "I know what I selected just give me my money Please type the amount you would like to withdraw.",
       "startSec": 38.3,
       "endSec": 43.62,
       "zh": "我知道我选了什么，快给我钱。请输入您要取款的金额。"

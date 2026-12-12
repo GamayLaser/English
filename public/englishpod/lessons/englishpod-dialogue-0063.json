@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "e9c9bd7bbd3e6bf8c85930fcf633f314214b9adcbff06efee74c9f8c7a325948",
   "duration": 59.899,
-  "content": "Good afternoon.\nMay I help you?\nYes.\nI'm here to see Joanna Stevens.\nI have an appointment at four.\nCertainly.\nMay I take your name?\nI'll let her know you've arrived.\nSure.\nIt's Josh O'Neill.\nMs. Stevens will be with you momentarily.\nCan I offer you something to drink?\nYes.\nCoffee would be nice.\nThank you.\nHere you are.\nMs. Stevens is ready for you now.\nI'll show you to her office right this way.\nJust watch your step here",
+  "content": "Good afternoon.\nMay I help you?\nYes.\nI'm here to see Joanna Stevens.\nI have an appointment at four.\nCertainly.\nMay I take your name?\nI'll let her know you've arrived.\nSure.\nIt's Josh O'Neill.\nMs. Stevens will be with you momentarily.\nCan I offer you something to drink?\nYes.\nCoffee would be nice.\nThank you.\nHere you are.\nMs. Stevens is ready for you now.\nI'll show you to her office right this way.\nJust watch your step here.",
   "cues": [
     {
       "id": "englishpod-dialogue-0063-001",
@@ -35,7 +35,7 @@
       "id": "englishpod-dialogue-0063-004",
       "text": "I'm here to see Joanna Stevens.",
       "startSec": 11.94,
-      "endSec": 14.03,
+      "endSec": 14.0,
       "zh": "我来见乔安娜·史蒂文斯。"
     },
     {
@@ -105,7 +105,7 @@
       "id": "englishpod-dialogue-0063-014",
       "text": "Coffee would be nice.",
       "startSec": 29.88,
-      "endSec": 30.73,
+      "endSec": 30.7,
       "zh": "咖啡就好。"
     },
     {
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0063-019",
-      "text": "Just watch your step here",
+      "text": "Just watch your step here.",
       "startSec": 49.5,
       "endSec": 50.98,
       "zh": "这里请小心脚下。"

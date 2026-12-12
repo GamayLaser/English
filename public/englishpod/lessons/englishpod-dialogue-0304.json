@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "18c92fe8db273e81a40dba8c0ec73adc02d151cff821cf916606ddb3a4110453",
   "duration": 51.043,
-  "content": "This bathroom is a pig's die.\nHelen, why do you keep flushing the toilet?\nWhat's wrong?\nI just can't stand it.\nIt's really gross in here.\nThere's a stain on the toilet seat and the floor was wet and slippery, so I cleaned it.\nYou did what?\nHelen, I know it's gross but I've seen many public washrooms that are much worse.\nWhy are you cleaning the countertop?\nAre you out of your mind?\nI can't help myself.\nIt's just so disgusting in here Helen.\nThis is not like your own bathroom Just leave it to the cleaners.\nOkay.\nHang on.\nI'm just gonna quickly wipe this sink and sweep the floor You're sucked a neat freak.\nI'm out here",
+  "content": "This bathroom is a pig's die.\nHelen, why do you keep flushing the toilet?\nWhat's wrong?\nI just can't stand it.\nIt's really gross in here.\nThere's a stain on the toilet seat and the floor was wet and slippery, so I cleaned it.\nYou did what?\nHelen, I know it's gross but I've seen many public washrooms that are much worse.\nWhy are you cleaning the countertop?\nAre you out of your mind?\nI can't help myself.\nIt's just so disgusting in here Helen.\nThis is not like your own bathroom Just leave it to the cleaners.\nOkay.\nHang on.\nI'm just gonna quickly wipe this sink and sweep the floor You're sucked a neat freak.\nI'm out here.",
   "cues": [
     {
       "id": "englishpod-dialogue-0304-001",
@@ -77,7 +77,7 @@
       "id": "englishpod-dialogue-0304-010",
       "text": "Are you out of your mind?",
       "startSec": 26.66,
-      "endSec": 28.0,
+      "endSec": 27.97,
       "zh": "你疯了吗？"
     },
     {
@@ -98,7 +98,7 @@
       "id": "englishpod-dialogue-0304-013",
       "text": "This is not like your own bathroom Just leave it to the cleaners.",
       "startSec": 31.82,
-      "endSec": 35.42,
+      "endSec": 35.39,
       "zh": "这又不是你自己家的卫生间，就留给清洁工吧。"
     },
     {
@@ -112,7 +112,7 @@
       "id": "englishpod-dialogue-0304-015",
       "text": "Hang on.",
       "startSec": 35.71,
-      "endSec": 36.43,
+      "endSec": 36.4,
       "zh": "等一下。"
     },
     {
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0304-017",
-      "text": "I'm out here",
+      "text": "I'm out here.",
       "startSec": 40.62,
       "endSec": 41.5,
       "zh": "我在外面。"

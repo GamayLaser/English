@@ -34,7 +34,7 @@ Do you want to sit down, Anna? Do you want some water? (Anna takes the bottle an
 你想坐下吗，安娜？要喝点水吗？（安娜接过瓶子，又想还回去）不用谢。你留着吧。
 
 8
-00:01:18,420 --> 00:01:23,310
+00:01:18,420 --> 00:01:23,300
 Thanks. I didn’t know you like to run.
 谢谢。我不知道你喜欢跑步。
 
@@ -89,7 +89,7 @@ Anna, training a little every day is a good habit to get into. Not all at once!
 安娜，每天训练一点是个值得养成的好习惯。不是一次练个够！
 
 19
-00:02:45,490 --> 00:02:51,130
+00:02:45,490 --> 00:02:51,120
 Thanks for the advice, Ashley. But I’m running in a special race.
 谢谢你的建议，阿什莉。不过我要跑的是一场特别的比赛。
 

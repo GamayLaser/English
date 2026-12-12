@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "44ecb73e86bdf8b01332d33f113bb71d519d2f28b752777f84203d0eccb8d272",
   "duration": 62.067,
-  "content": "EnglishPod.com\nThis is such a beautiful day.\nGreat day for sailing.\nIt sure is.\nThe water looks so nice.\nAnchored the boat for a little while.\nI'm going to take a dip.\nWhy are you doggie paddling?\nI thought you had a swim.\nDo your breast stroke.\nI get too tired.\nI'll just backstroke.\nIt's easier\nTry kicking your legs more\nThat's good.\nDon't go out too far.\nIt's fine jump in\nKathy get back here.\nI see a shark\nBye.\nBye.",
+  "content": "EnglishPod.com\nThis is such a beautiful day.\nGreat day for sailing.\nIt sure is.\nThe water looks so nice.\nAnchored the boat for a little while.\nI'm going to take a dip.\nWhy are you doggie paddling?\nI thought you had a swim.\nDo your breast stroke.\nI get too tired.\nI'll just backstroke.\nIt's easier\nTry kicking your legs more.\nThat's good.\nDon't go out too far.\nIt's fine jump in.\nKathy get back here.\nI see a shark.\nBye.\nBye.",
   "cues": [
     {
       "id": "englishpod-dialogue-0061-001",
@@ -77,7 +77,7 @@
       "id": "englishpod-dialogue-0061-010",
       "text": "Do your breast stroke.",
       "startSec": 27.48,
-      "endSec": 28.98,
+      "endSec": 28.95,
       "zh": "游你的蛙泳。"
     },
     {
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0061-014",
-      "text": "Try kicking your legs more",
+      "text": "Try kicking your legs more.",
       "startSec": 35.02,
       "endSec": 36.72,
       "zh": "试着多踢踢腿。"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0061-017",
-      "text": "It's fine jump in",
+      "text": "It's fine jump in.",
       "startSec": 40.1,
       "endSec": 42.74,
       "zh": "没事，跳下来吧。"
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0061-019",
-      "text": "I see a shark",
+      "text": "I see a shark.",
       "startSec": 46.34,
       "endSec": 47.12,
       "zh": "我看到鲨鱼了。"

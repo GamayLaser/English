@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "d533c8c6e677995e4ddf180761a94708b82e57e44f6eb85c447f4aa81f18aed1",
   "duration": 39.941,
-  "content": "EnglishPod.com\nHeyya Tracy, how are you doing?\nI'm swell Sandy.\nHey listen, you wanna go to the sock hop with me this Friday?\nIt'll be a blast.\nFirst of all, it's the Sadie Hawkins dance.\nThe girl's gotta ask the guys also.\nOh right, so when are you gonna ask me?\nI've had my eye on you for a while.\nHey buddy, ease off my girl man, or do you want a knuckle sandwich?\nCool it guys.\nYour girl says who says meet Pipsqueak",
+  "content": "EnglishPod.com\nHeyya Tracy, how are you doing?\nI'm swell Sandy.\nHey listen, you wanna go to the sock hop with me this Friday?\nIt'll be a blast.\nFirst of all, it's the Sadie Hawkins dance.\nThe girl's gotta ask the guys also.\nOh right, so when are you gonna ask me?\nI've had my eye on you for a while.\nHey buddy, ease off my girl man, or do you want a knuckle sandwich?\nCool it guys.\nYour girl says who says meet Pipsqueak.",
   "cues": [
     {
       "id": "englishpod-dialogue-0092-001",
@@ -56,7 +56,7 @@
       "id": "englishpod-dialogue-0092-007",
       "text": "The girl's gotta ask the guys also.",
       "startSec": 17.08,
-      "endSec": 19.48,
+      "endSec": 19.47,
       "zh": "女生也得邀请男生。"
     },
     {
@@ -84,12 +84,12 @@
       "id": "englishpod-dialogue-0092-011",
       "text": "Cool it guys.",
       "startSec": 27.9,
-      "endSec": 28.86,
+      "endSec": 28.83,
       "zh": "冷静点，伙计们。"
     },
     {
       "id": "englishpod-dialogue-0092-012",
-      "text": "Your girl says who says meet Pipsqueak",
+      "text": "Your girl says who says meet Pipsqueak.",
       "startSec": 28.86,
       "endSec": 33.74,
       "zh": "你的女孩？谁说的，小矮子？"

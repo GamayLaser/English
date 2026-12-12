@@ -864,6 +864,24 @@ html.dark .vocab-card:hover {
   white-space: nowrap;
 }
 
+.vocab-card-tags {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.vocab-difficulty-tag {
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background-color: var(--accent-dim);
+  color: var(--accent-primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 .vocab-card-actions {
   display: flex;
   align-items: center;

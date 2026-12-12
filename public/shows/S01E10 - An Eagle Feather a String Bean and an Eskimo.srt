@@ -24,7 +24,7 @@ Okay, the problem is, the curriculum here is not challenging enough for Sheldon.
 好吧，问题是这里的课程对谢尔顿来说太没有挑战性了。
 
 6
-00:00:16,300 --> 00:00:22,640
+00:00:16,300 --> 00:00:22,630
 Now, he gets bored and maybe doesn't express himself in the most productive way.
 这样一来他会觉得无聊，表达方式可能就不太恰当。
 
@@ -124,7 +124,7 @@ Now, I told her all about Sheldon, and she seemed to think he would be a perfect
 我把谢尔顿的情况都跟她说了，她觉得他去那儿再合适不过。
 
 26
-00:01:25,310 --> 00:01:27,010
+00:01:25,310 --> 00:01:27,000
 We already looked into private school.
 我们以前打听过私立学校。
 
@@ -149,7 +149,7 @@ But I can tell you this.
 不过我可以告诉你们。
 
 31
-00:01:35,070 --> 00:01:39,140
+00:01:35,070 --> 00:01:39,130
 Wilmot has been known to give children like Sheldon full scholarship.
 威尔莫特学院向来会给谢尔顿这样的孩子提供全额奖学金。
 
@@ -199,7 +199,7 @@ Look, we appreciate you going to bat for him, but he's just a wee little thing.
 听着，我们很感激你这么替他争取，但他还是个小不点儿呢。
 
 41
-00:02:07,940 --> 00:02:09,520
+00:02:07,940 --> 00:02:09,510
 We can't ship him off to Dallas.
 我们不能把他送去达拉斯。
 
@@ -219,7 +219,7 @@ This could be a great opportunity for Sheldon.
 这对谢尔顿来说可能是个绝佳的机会。
 
 45
-00:02:15,490 --> 00:02:16,910
+00:02:15,490 --> 00:02:16,900
 He's nine years old.
 他才九岁。
 
@@ -289,7 +289,7 @@ J'j' nobody else is stronger than I am j'j' j'j' yesterday I moved a mountain j'
 ♪ 世上没人比我更强壮，昨天我还移过山，我敢说我能做你的英雄，我虽是个小小男子汉却力量无穷，我虽是个小小男子汉却力量无穷 ♪
 
 59
-00:03:12,830 --> 00:03:14,910
+00:03:12,830 --> 00:03:14,900
 Well, I don't understand how you could turn this down.
 哎，我真不明白你们怎么能拒绝呢。
 
@@ -599,7 +599,7 @@ Well, that's real nice to hear. Now, listen to this: "Putting aside his superior
 哎呀，听您这么说真是太欣慰了。来，听听这段：“抛开他过人的才智不谈，谢尔顿在班上也是个讨人喜欢的孩子。
 
 121
-00:06:32,630 --> 00:06:39,050
+00:06:32,630 --> 00:06:39,040
 "He's fun-loving, "easy to get along with, and always ready to help another student.“ that doesn't sound like me at all.
 “他风趣爱玩，随和好相处，还随时乐于帮助同学。”这听起来跟我一点也不像。
 
@@ -614,7 +614,7 @@ Dr. Douglas... Oh, no. Please call me flora.
 道格拉斯博士……别这么客气，叫我弗洛拉就好。
 
 124
-00:06:43,910 --> 00:06:47,010
+00:06:43,910 --> 00:06:47,000
 Flora, I have to ask about the living arrangements.
 弗洛拉，我得问问住宿安排的事。
 
@@ -719,7 +719,7 @@ Why'd he give it to her?
 他为什么要送给她？
 
 145
-00:07:42,320 --> 00:07:50,930
+00:07:42,320 --> 00:07:50,920
 Well, according to family lore, she was, uh, a very accommodating young lady and, uh, they hit it off.
 嗯，据家族野史记载，她当年是个……呃，非常善解人意的大姑娘，而且他们俩……相当投缘。
 
@@ -854,12 +854,12 @@ I'm sorry. You are stuck with me.
 抱歉，你甩不掉我了。
 
 172
-00:09:10,390 --> 00:09:18,950
+00:09:10,390 --> 00:09:18,940
 Adult As you can see, even as a small child, people cherished having me around and wept over my absence.
 正如你们所见，哪怕在我还是个小孩子的时候，大家都很珍惜我在身边的日子，还会为我的离开而落泪。
 
 173
-00:09:18,970 --> 00:09:24,170
+00:09:18,970 --> 00:09:24,160
 And no one took my impending departure harder than my best friend, tam.
 而面对我即将离开的消息，最难过的莫过于我最好的朋友，谭。
 
@@ -969,7 +969,7 @@ To me, you're like string beans.
 对我来说，你就像四季豆。
 
 195
-00:10:22,190 --> 00:10:24,930
+00:10:22,190 --> 00:10:24,920
 No one asks for them, no one wonders about them.
 没人会特意点它，也没人会惦记它。
 
@@ -994,7 +994,7 @@ You're gonna miss me.
 你会想我的。
 
 200
-00:10:50,720 --> 00:10:52,360
+00:10:50,720 --> 00:10:52,350
 All right, let's say grace.
 好了，我们来做饭前祷告吧。
 
@@ -1024,7 +1024,7 @@ And, god, we ask that you watch over our Sheldon... As he begins this wonderful 
 主啊，恳请您看顾我们的谢尔顿……当他开启这段美妙的新……
 
 206
-00:11:20,320 --> 00:11:23,660
+00:11:20,320 --> 00:11:23,650
 As he begins this wonderful new chapter in his life.
 当他开启人生这美好新篇章的时候。
 
@@ -1064,7 +1064,7 @@ Sheldon seemed very comfortable with the whole thing.
 谢尔顿看起来对这一切都很适应。
 
 214
-00:11:38,680 --> 00:11:40,820
+00:11:38,680 --> 00:11:40,810
 Welcome! How was the drive?
 欢迎！一路开过来还顺利吗？
 
@@ -1129,7 +1129,7 @@ Eh, a little traffic comin' into the city but otherwise okay.
 呃，进城的时候有点堵，不过其他还好。
 
 227
-00:12:12,510 --> 00:12:16,510
+00:12:12,510 --> 00:12:16,500
 Sheldon, I want you to meet my husband, Elliot.
 谢尔顿，我想让你见见我丈夫，埃利奥特。
 
@@ -1149,7 +1149,7 @@ I've heard a lot about you.
 关于你的事，我可听说过不少呢。
 
 231
-00:12:30,410 --> 00:12:31,830
+00:12:30,410 --> 00:12:31,820
 George sr.: Oh, come on.
 乔治：得了吧。
 
@@ -1199,7 +1199,7 @@ I know what I saw.
 我清楚我看到了什么。
 
 241
-00:12:50,090 --> 00:12:51,170
+00:12:50,090 --> 00:12:51,160
 Mary, it's been a long day.
 玛丽，今天折腾一天够累了。
 
@@ -1244,7 +1244,7 @@ Watched a lot of football.
 看了好几场橄榄球赛。
 
 250
-00:13:19,480 --> 00:13:21,340
+00:13:19,480 --> 00:13:21,330
 You know, the dolphins' helmet has a dolphin on it.
 你知道吗，海豚队的头盔上画着一只海豚。
 
@@ -1289,7 +1289,7 @@ Uh, we don't do that in our house.
 呃，我们家不做这个。
 
 259
-00:13:44,716 --> 00:13:45,690
+00:13:44,716 --> 00:13:45,680
 0h.
 哦。
 
@@ -1364,7 +1364,7 @@ Everything's all right here, but I think mom misses you real bad.
 家里一切都好，不过我觉得妈妈可想你了。
 
 274
-00:14:42,160 --> 00:14:44,964
+00:14:42,160 --> 00:14:44,950
 All right, I can't hear you, so I'm gonna hang up now.
 好吧，我听不见你说话，那我先挂了。
 
@@ -1374,22 +1374,22 @@ Good night.
 晚安。
 
 276
-00:14:49,300 --> 00:14:51,160
+00:14:49,300 --> 00:14:51,150
 I'm telling you, this is a terrible idea.
 我跟你说，这主意太糟糕了。
 
 277
-00:14:51,180 --> 00:14:54,000
+00:14:51,180 --> 00:14:53,990
 This is a terrible, terrible idea. He's gonna be fine.
 这真是个糟糕透顶的主意。他会没事的。
 
 278
-00:14:54,020 --> 00:14:56,060
+00:14:54,020 --> 00:14:56,050
 You'll see. I can't believe you're okay with this.
 你会明白的。真不敢相信你能接受这件事。
 
 279
-00:14:56,080 --> 00:14:57,360
+00:14:56,080 --> 00:14:57,350
 I'm not okay with this.
 我也接受不了。
 
@@ -1404,7 +1404,7 @@ What? You thought him leaving was a good idea.
 什么？你之前不是觉得让他去是个好主意吗。
 
 282
-00:15:02,400 --> 00:15:04,820
+00:15:02,400 --> 00:15:04,810
 Oh, I only said that because you thought it was a bad idea.
 噢，我这么说只是因为你觉得那是个坏主意。
 
@@ -1424,7 +1424,7 @@ I'll see you in a bit.
 我一会儿回来。
 
 286
-00:15:14,190 --> 00:15:15,490
+00:15:14,190 --> 00:15:15,480
 Where are you off to?
 你这是要去哪儿？
 
@@ -1449,7 +1449,7 @@ Y'all want me to go or not?
 你们到底想不想让我去？
 
 291
-00:15:23,390 --> 00:15:24,462
+00:15:23,390 --> 00:15:24,450
 Yes! Go! Yes, and hurry up!
 想！快去！快去，麻利点！
 
@@ -1564,7 +1564,7 @@ I mean, why'd I bother becoming a teacher?
 我是说，我当初干嘛费劲当老师啊？
 
 314
-00:17:27,360 --> 00:17:29,540
+00:17:27,360 --> 00:17:29,530
 He knows what I'm gonna say before I say it.
 我还没开口，他就知道我要说什么了。
 
@@ -1609,7 +1609,7 @@ Course he's right.
 当然对了。
 
 323
-00:17:49,960 --> 00:17:52,340
+00:17:49,960 --> 00:17:52,330
 He's always right.
 他永远都是对的。
 
@@ -1619,7 +1619,7 @@ Tell you what I do.
 跟你说我是怎么对付他的。
 
 325
-00:17:54,120 --> 00:17:55,520
+00:17:54,120 --> 00:17:55,510
 I send him on little errands.
 我就派他去跑点小腿儿。
 

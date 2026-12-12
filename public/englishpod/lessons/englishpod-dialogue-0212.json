@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 92.5,
-  "content": "EnglishPod.com\nLast will and testament of Luke Thompson\nI, Luke Thompson, residing in California Being of sound mind, do hereby declare this instrument to be my last will and testament I hereby revoke all previous wills and codicils I direct that the disposition of my remains be as follows I am to be\ncremated and taken to the summit of Mount Everest, where my ashes will forever remain at the ceiling of the earth.\nI give all the rest and residue of my estate to my spouse, Betty Thompson, should she survive me for sixty days?\nIf my spouse, Betty Thompson, does not survive me, I give all the rest and residue of my estate to English Pod.\nIf neither Betty Thompson nor English Pod survives me, I give all the rest and residue of my estate to my heirs as determined by the laws of the state of California relating to dissent and distribution.\nI appoint Robert Porter to act as the executor of this will, to serve without bond.\nShould Robert Porter be unable or unwilling to serve, then I appoint Jason Smalls to act as the executor of this will.\nI herewith affix my signature to this will on this the 23rd of May 2010, in the presence of the following witnesses who witnessed and subscribed this will at my request and in my presence.",
+  "content": "EnglishPod.com\nLast will and testament of Luke Thompson.\nI, Luke Thompson, residing in California Being of sound mind, do hereby declare this instrument to be my last will and testament I hereby revoke all previous wills and codicils I direct that the disposition of my remains be as follows I am to be\ncremated and taken to the summit of Mount Everest, where my ashes will forever remain at the ceiling of the earth.\nI give all the rest and residue of my estate to my spouse, Betty Thompson, should she survive me for sixty days?\nIf my spouse, Betty Thompson, does not survive me, I give all the rest and residue of my estate to English Pod.\nIf neither Betty Thompson nor English Pod survives me, I give all the rest and residue of my estate to my heirs as determined by the laws of the state of California relating to dissent and distribution.\nI appoint Robert Porter to act as the executor of this will, to serve without bond.\nShould Robert Porter be unable or unwilling to serve, then I appoint Jason Smalls to act as the executor of this will.\nI herewith affix my signature to this will on this the 23rd of May 2010, in the presence of the following witnesses who witnessed and subscribed this will at my request and in my presence.",
   "cues": [
     {
       "id": "englishpod-dialogue-0212-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0212-002",
-      "text": "Last will and testament of Luke Thompson",
+      "text": "Last will and testament of Luke Thompson.",
       "startSec": 5.5,
       "endSec": 8.16,
       "zh": "卢克·汤普森的遗嘱"
@@ -28,7 +28,7 @@
       "id": "englishpod-dialogue-0212-003",
       "text": "I, Luke Thompson, residing in California Being of sound mind, do hereby declare this instrument to be my last will and testament I hereby revoke all previous wills and codicils I direct that the disposition of my remains be as follows I am to be",
       "startSec": 8.96,
-      "endSec": 26.3,
+      "endSec": 26.27,
       "zh": "我，卢克·汤普森，居住在加利福尼亚州，神志清醒，特此声明本文件为我的遗嘱。我特此撤销之前所有的遗嘱和遗嘱附录。我指示我的遗体按如下方式处理：我将被"
     },
     {

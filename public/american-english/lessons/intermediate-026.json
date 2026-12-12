@@ -5,7 +5,7 @@
   "lesson": 26,
   "audioUrl": "/american-english/intermediate-026.mp3",
   "duration": 56.869,
-  "content": "Lesson 26.\nThe Missing Tip.\nChen is in America.\nHis American friend, Daisy,\nsuggested having lunch with him at a restaurant.\nWhy is that waiter so angry?\nThose people who just left didn't seem to give him any tip, which made him angry.\nIs that absolutely necessary here?\nKind of.\nIt's the custom.\nYou can't really avoid leaving at least a small tip.\nBut suppose the service is bad.\nIn that case, of course, we don't leave one.\nAnd does the waiter know that's why you didn't give him a tip?\nExactly.\nIt's just like telling him off.\nNo wonder he's so angry.\nWell, in fact, the people did leave him a tip, but that kid over there took it.",
+  "content": "Lesson 26.\nThe Missing Tip.\nChen is in America.\nHis American friend, Daisy, suggested having lunch with him at a restaurant.\nWhy is that waiter so angry?\nThose people who just left didn't seem to give him any tip, which made him angry.\nIs that absolutely necessary here?\nKind of.\nIt's the custom.\nYou can't really avoid leaving at least a small tip.\nBut suppose the service is bad.\nIn that case, of course, we don't leave one.\nAnd does the waiter know that's why you didn't give him a tip?\nExactly.\nIt's just like telling him off.\nNo wonder he's so angry.\nWell, in fact, the people did leave him a tip, but that kid over there took it.",
   "cues": [
     {
       "id": "intermediate-026-001",
@@ -30,17 +30,10 @@
     },
     {
       "id": "intermediate-026-004",
-      "text": "His American friend, Daisy,",
+      "text": "His American friend, Daisy, suggested having lunch with him at a restaurant.",
       "startSec": 9.32,
-      "endSec": 11.3,
-      "zh": "他的美国朋友黛西"
-    },
-    {
-      "id": "intermediate-026-005",
-      "text": "suggested having lunch with him at a restaurant.",
-      "startSec": 11.6,
       "endSec": 14.52,
-      "zh": "约他一起去餐厅吃午饭。"
+      "zh": "他的美国朋友黛西，约他一起去餐厅吃午饭。"
     },
     {
       "id": "intermediate-026-006",
@@ -81,7 +74,7 @@
       "id": "intermediate-026-011",
       "text": "You can't really avoid leaving at least a small tip.",
       "startSec": 28.84,
-      "endSec": 32.29,
+      "endSec": 32.26,
       "zh": "多少总得留一点，躲不掉的。"
     },
     {
@@ -109,7 +102,7 @@
       "id": "intermediate-026-015",
       "text": "Exactly.",
       "startSec": 42.78,
-      "endSec": 43.62,
+      "endSec": 43.59,
       "zh": "正是。"
     },
     {
@@ -140,6 +133,6 @@
     "audioSha256": "02d7612eb91813c60849ad3003dd755e37e627e0238ddd50d7c3a38d64a24707",
     "automaticChecksOnly": true
   },
-  "contentZh": "第二十六课。\n失踪的小费。\n小陈在美国。\n他的美国朋友黛西\n约他一起去餐厅吃午饭。\n那个服务员为什么那么生气？\n刚走的那几个人好像没给他小费，把他气坏了。\n这里非得给小费吗？\n差不多吧。\n这是习俗。\n多少总得留一点，躲不掉的。\n可要是服务不好呢？\n那种情况当然不给。\n那服务员知道你是因此才不给的吗？\n正是。\n那就等于当面骂他。\n难怪他那么生气。\n其实，那几个人是留了小费的，只是被那边那个小子拿走了。",
+  "contentZh": "第二十六课。\n失踪的小费。\n小陈在美国。\n他的美国朋友黛西，约他一起去餐厅吃午饭。\n那个服务员为什么那么生气？\n刚走的那几个人好像没给他小费，把他气坏了。\n这里非得给小费吗？\n差不多吧。\n这是习俗。\n多少总得留一点，躲不掉的。\n可要是服务不好呢？\n那种情况当然不给。\n那服务员知道你是因此才不给的吗？\n正是。\n那就等于当面骂他。\n难怪他那么生气。\n其实，那几个人是留了小费的，只是被那边那个小子拿走了。",
   "titleZh": "失踪的小费"
 }

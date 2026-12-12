@@ -1,5 +1,5 @@
 1
-00:00:03,240 --> 00:00:05,520
+00:00:03,240 --> 00:00:05,490
 Now we're looking for two binomials
 现在我们要找两个二项式，
 
@@ -9,7 +9,7 @@ that multiply to get the given trinomial.
 使它们的乘积等于给定的三项式。
 
 3
-00:00:08,600 --> 00:00:09,680
+00:00:08,600 --> 00:00:09,650
 Whenever I wasn't being
 每当我的大脑在智力上
 
@@ -44,7 +44,7 @@ So fix it!
 那就修好它！
 
 10
-00:00:26,240 --> 00:00:28,500
+00:00:26,240 --> 00:00:28,470
 We can't. Our computer programs weren't designed
 我们做不到，我们的计算机程序并不是
 
@@ -54,7 +54,7 @@ to handle a chaotic system.
 为处理混沌系统而设计的。
 
 12
-00:00:29,940 --> 00:00:32,460
+00:00:29,940 --> 00:00:32,430
 Darn it! If only someone could calculate the maneuver
 该死！要是有人能算出变轨参数
 
@@ -104,7 +104,7 @@ You heard him. Do it!
 听到他说的了，照做！
 
 22
-00:00:51,594 --> 00:00:53,596
+00:00:51,594 --> 00:00:53,570
 Right away. Sheldon?
 马上执行。谢尔顿？
 
@@ -129,7 +129,7 @@ Then what'd I say?
 那我刚才说了什么？
 
 27
-00:01:00,400 --> 00:01:02,000
+00:01:00,400 --> 00:01:01,970
 When factoring a trinomial
 在对三项式进行因式分解时，
 
@@ -139,7 +139,7 @@ where the leading coefficient isn't one,
 如果首项系数不为1，
 
 29
-00:01:04,180 --> 00:01:06,060
+00:01:04,180 --> 00:01:06,030
 it must be written in descending order
 就必须按照降幂排列，
 
@@ -224,7 +224,7 @@ to honor you in all we do.
 让我们在所行的一切事上荣耀您。
 
 46
-00:02:04,480 --> 00:02:05,660
+00:02:04,480 --> 00:02:05,650
 In Jesus' name.
 奉耶稣之名。
 
@@ -254,7 +254,7 @@ Yeah, what I like about the other one...
 是啊，我喜欢以前那句是因为……
 
 52
-00:02:13,384 --> 00:02:14,653
+00:02:13,384 --> 00:02:14,650
 And bless the hands that prepared it.
 也请赐福准备这顿饭的双手。
 
@@ -279,7 +279,7 @@ What does that mean?
 这是什么意思？
 
 57
-00:02:23,350 --> 00:02:24,885
+00:02:23,350 --> 00:02:24,850
 Well, I don't learn anything there,
 嗯，我在那儿什么也学不到，
 
@@ -304,7 +304,7 @@ Shh. Well?
 嘘。说吧？
 
 62
-00:02:32,330 --> 00:02:34,630
+00:02:32,330 --> 00:02:34,600
 I've been corresponding with Dr. John sturgis
 我一直在跟东得克萨斯理工学院的
 
@@ -339,7 +339,7 @@ That ain't strange.
 这确实一点也不奇怪。
 
 69
-00:02:49,230 --> 00:02:51,290
+00:02:49,230 --> 00:02:51,270
 Now, Shelly, I appreciate that you want
 听着，小谢利，我很高兴你想
 
@@ -364,7 +364,7 @@ Again, who cares? Let him go.
 再说一次，谁在乎呢？让他去吧。
 
 74
-00:02:59,400 --> 00:03:00,555
+00:02:59,400 --> 00:03:00,530
 He could hitchhike.
 他可以搭便车去啊。
 
@@ -389,7 +389,7 @@ I'm gonna start eating dinner at my house.
 我以后还是回自己家吃晚饭吧。
 
 79
-00:03:15,860 --> 00:03:17,640
+00:03:15,860 --> 00:03:17,610
 You better make a whole lot of money
 你最好以后挣大钱，
 
@@ -409,7 +409,7 @@ I'm interested in the pursuit of knowledge.
 我感兴趣的是追求知识。
 
 83
-00:03:23,780 --> 00:03:26,340
+00:03:23,780 --> 00:03:26,310
 That is the wrong thing to say to someone
 对一个牺牲周五晚上给你当专职司机的人说这种话，
 
@@ -429,12 +429,12 @@ because the first automobiles were steam-powered,
 因为最早的汽车是蒸汽驱动的，
 
 87
-00:03:35,120 --> 00:03:37,040
+00:03:35,120 --> 00:03:37,030
 and the driver had to stoke the engine?
 驾驶员必须往引擎里添煤生火。
 
 88
-00:03:37,055 --> 00:03:40,110
+00:03:37,055 --> 00:03:40,080
 Right there. Why am I driving you to college
 就冲这一句，既然你什么都知道了，
 
@@ -514,7 +514,7 @@ I believe so, yes.
 我想是的，没错。
 
 104
-00:04:27,390 --> 00:04:29,630
+00:04:27,390 --> 00:04:29,600
 I'll be right outside. Are you sure
 我就在外面等着。你确定
 
@@ -619,7 +619,7 @@ I guess. Gimme.
 大概吧，拿来我看看。
 
 125
-00:05:19,240 --> 00:05:21,920
+00:05:19,240 --> 00:05:21,890
 There's a list of sentences, and you're supposed to say
 这里有一串句子，让你判断
 
@@ -684,7 +684,7 @@ Do you think we're stupid?
 你觉得我们俩很蠢吗？
 
 138
-00:05:52,010 --> 00:05:53,450
+00:05:52,010 --> 00:05:53,420
 Sheldon's in college right now,
 谢尔顿现在都在上大学了，
 
@@ -699,7 +699,7 @@ What do you think?
 你觉得呢？
 
 141
-00:05:57,120 --> 00:05:59,600
+00:05:57,120 --> 00:05:59,570
 Sometimes I tell myself I only look stupid
 有时候我安慰自己，我显得蠢
 
@@ -819,7 +819,7 @@ Sheldon Cooper.
 谢尔顿·库珀。
 
 165
-00:07:10,790 --> 00:07:14,055
+00:07:10,790 --> 00:07:14,030
 The nine-year-old with the flawless penmanship.
 那个字迹工整得无可挑剔的九岁男孩。
 
@@ -849,7 +849,7 @@ Will you be discussing quantum chromodynamics?
 您要讲的是量子色动力学吗？
 
 171
-00:07:26,250 --> 00:07:27,530
+00:07:26,250 --> 00:07:27,500
 I certainly hope so.
 我当然希望能讲到。
 
@@ -904,7 +904,7 @@ Well, I'm so glad you enjoyed it.
 太好了，很高兴您能喜欢。
 
 182
-00:07:55,540 --> 00:07:57,360
+00:07:55,540 --> 00:07:57,330
 So, Sheldon, what did you think
 那么，谢尔顿，你对自己的第一堂
 
@@ -924,7 +924,7 @@ Good choice.
 明智的选择。
 
 186
-00:08:05,440 --> 00:08:07,460
+00:08:05,440 --> 00:08:07,450
 Connie, I would like to see you again.
 康妮，我很希望能再见到你。
 
@@ -969,7 +969,7 @@ excehent so, where are we eating?
 太棒了！那我们去哪儿吃？
 
 195
-00:08:22,127 --> 00:08:24,260
+00:08:22,127 --> 00:08:24,230
 Okay, this says, "a complete sentence
 好，这上面写着：“一个完整的句子
 
@@ -1004,7 +1004,7 @@ The action is sucking.
 里面的动作就是“烂透了”。
 
 202
-00:08:37,180 --> 00:08:38,820
+00:08:37,180 --> 00:08:38,790
 So, the first one on your homework is,
 所以，你作业上的第一题是：
 
@@ -1054,12 +1054,12 @@ I don't think so. They're in love.
 我可不这么认为，他们俩坠入爱河了。
 
 212
-00:09:01,870 --> 00:09:03,370
+00:09:01,870 --> 00:09:03,340
 They were looking into each other's eyes
 他们当时深情对望，
 
 213
-00:09:03,370 --> 00:09:04,610
+00:09:03,370 --> 00:09:04,580
 like there was something in there
 就好像对方眼睛里除了角膜和虹膜之外，
 
@@ -1079,7 +1079,7 @@ It'd be more than wonderful.
 何止是美好啊。
 
 217
-00:09:11,370 --> 00:09:13,590
+00:09:11,370 --> 00:09:13,560
 If they get married, we immediately double
 如果他们结婚了，我们家的聪明人数量
 
@@ -1089,7 +1089,7 @@ the number of smart people in our family.
 立刻就能翻倍。
 
 219
-00:09:16,910 --> 00:09:18,840
+00:09:16,910 --> 00:09:18,830
 That means we go from one to two.
 也就是说，从一个人变成两个人。
 
@@ -1099,7 +1099,7 @@ I got that.
 这句我听懂了。
 
 221
-00:09:21,060 --> 00:09:22,830
+00:09:21,060 --> 00:09:22,800
 So, did you understand any of it?
 所以，您听懂了哪怕一点吗？
 
@@ -1129,7 +1129,7 @@ Oh, he loved it.
 哦，他爱死那堂课了。
 
 227
-00:09:34,160 --> 00:09:36,320
+00:09:34,160 --> 00:09:36,290
 He sat there for an hour and a half
 他在那儿坐了一个半小时，
 
@@ -1139,7 +1139,7 @@ just as happy as a pig in poop.
 开心得就像泥坑里打滚的小猪一样。
 
 229
-00:09:38,620 --> 00:09:40,080
+00:09:38,620 --> 00:09:40,050
 He mentioned you were pretty happy
 他说您对这次体验
 
@@ -1204,12 +1204,12 @@ I do have feelings, y'all.
 我也是有自尊心的好不好，各位。
 
 242
-00:10:12,140 --> 00:10:13,440
+00:10:12,140 --> 00:10:13,420
 Don't put on too much of that.
 香水别喷太多。
 
 243
-00:10:13,445 --> 00:10:15,185
+00:10:13,445 --> 00:10:15,150
 We want him to like you for your mind.
 我们希望他喜欢的是您的内在头脑。
 
@@ -1439,7 +1439,7 @@ and then we'll head out.
 咱们就出发。
 
 289
-00:12:06,180 --> 00:12:07,450
+00:12:06,180 --> 00:12:07,420
 I just need to
 我只需要借用一下
 
@@ -1494,7 +1494,7 @@ Excellent.
 太好了。
 
 300
-00:12:31,070 --> 00:12:32,950
+00:12:31,070 --> 00:12:32,920
 so, would you be opposed
 那个，你介意我
 
@@ -1544,7 +1544,7 @@ Okay.
 好吧。
 
 310
-00:13:15,295 --> 00:13:16,730
+00:13:15,295 --> 00:13:16,700
 Did you hang it on your wall?
 你把它挂在墙上了吗？
 
@@ -1579,7 +1579,7 @@ Or Mexican people. Or people.
 也没有什么墨西哥人，甚至连人都没几个。
 
 317
-00:13:31,110 --> 00:13:33,590
+00:13:31,110 --> 00:13:33,560
 It's just mashed up avocados. I think you'd like it.
 其实就是捣碎的牛油果，我觉得你会喜欢的。
 
@@ -1699,7 +1699,7 @@ I won't be able to sleep.
 我睡不着的。
 
 341
-00:14:42,340 --> 00:14:43,550
+00:14:42,340 --> 00:14:43,520
 I'm not telling you to go to sleep,
 我不是叫你现在就睡着，
 
@@ -1709,7 +1709,7 @@ I'm telling you to go to bed.
 我是叫你回床上躺着。
 
 343
-00:14:45,600 --> 00:14:46,200
+00:14:45,600 --> 00:14:46,170
 You don't think
 你觉得他们今晚
 
@@ -1774,7 +1774,7 @@ They all seemed pleased with the outcome.
 她们看起来都对这个结果挺满意的。
 
 356
-00:15:10,240 --> 00:15:12,160
+00:15:10,240 --> 00:15:12,150
 Especially number four.
 尤其是第四位。
 
@@ -1869,7 +1869,7 @@ Oh! What the hell?
 啊！搞什么鬼？！
 
 375
-00:16:02,080 --> 00:16:03,910
+00:16:02,080 --> 00:16:03,880
 I wanted to know how your date went,
 我想知道你们的约会怎么样了，
 
@@ -1969,7 +1969,7 @@ Well, that's kind of charming.
 嗯，听起来还挺可爱的嘛。
 
 395
-00:16:40,340 --> 00:16:42,340
+00:16:40,340 --> 00:16:42,330
 He doesn't know how to drive a car.
 他不会开车。
 
@@ -1989,7 +1989,7 @@ There's something about him.
 他身上有种说不出的魅力。
 
 399
-00:16:47,260 --> 00:16:51,300
+00:16:47,260 --> 00:16:51,270
 I mean, he's smart as hell, and gentle and funny.
 我是说，他聪明绝顶，又温柔又风趣。
 
@@ -2009,7 +2009,7 @@ Sounds like Sheldon.
 听起来简直像谢尔顿。
 
 403
-00:16:59,330 --> 00:17:00,830
+00:16:59,330 --> 00:17:00,800
 Now, why would you go
 好端端的，你干嘛往我脑子里
 
@@ -2019,7 +2019,7 @@ and put that thought in my mind?
 灌输这种可怕的想法？
 
 405
-00:17:04,080 --> 00:17:05,580
+00:17:04,080 --> 00:17:05,550
 Well, I think you should
 好吧，我觉得你应该
 
@@ -2049,7 +2049,7 @@ Aw.
 啊哦。
 
 411
-00:17:35,480 --> 00:17:36,840
+00:17:35,480 --> 00:17:36,810
 So, now we can discuss
 好了，现在我们可以讨论一下
 
@@ -2059,7 +2059,7 @@ what the perturbative qcd corrections to r-bar look like.
 微扰量子色动力学对R-bar的修正是什么样的。
 
 413
-00:17:41,340 --> 00:17:44,100
+00:17:41,340 --> 00:17:44,070
 So, you can also write it as "r“
 所以，你也可以把它写成“r”
 
@@ -2094,12 +2094,12 @@ I'm sorry, where was I?
 抱歉，我刚才讲到哪儿了？
 
 420
-00:18:02,260 --> 00:18:03,655
+00:18:02,260 --> 00:18:03,620
 "R" divided by the length of “r."
 “r”除以“r”的模长。
 
 421
-00:18:03,655 --> 00:18:04,630
+00:18:03,655 --> 00:18:04,600
 That would be a vector
 这就得到一个平行于“r”的
 
@@ -2144,17 +2144,17 @@ So...
 所以……
 
 430
-00:18:33,822 --> 00:18:35,280
+00:18:33,822 --> 00:18:35,250
 When we divide "r"
 当我们用“r”
 
 431
-00:18:35,280 --> 00:18:36,710
+00:18:35,280 --> 00:18:36,680
 by the length of "r,"
 除以“r”的模长时，
 
 432
-00:18:36,710 --> 00:18:39,670
+00:18:36,710 --> 00:18:39,640
 that would be a vector of unit length
 那将是一个单位长度的矢量，
 
@@ -2164,22 +2164,22 @@ parallel to "r."
 平行于“r”。
 
 434
-00:18:50,360 --> 00:18:51,680
+00:18:50,360 --> 00:18:51,650
 Sir, bad news.
 长官，坏消息。
 
 435
-00:18:51,680 --> 00:18:53,600
+00:18:51,680 --> 00:18:53,570
 Don't tell me. There's another problem
 别告诉我，又出现了一个
 
 436
-00:18:53,600 --> 00:18:55,220
+00:18:53,600 --> 00:18:55,190
 we're not smart enough to solve?
 我们蠢到解决不了的问题？
 
 437
-00:18:55,220 --> 00:18:57,800
+00:18:55,220 --> 00:18:57,770
 It's the satellite... the liquid helium is boiling off.
 是卫星……里面的液氦正在沸腾蒸发。
 
@@ -2194,7 +2194,7 @@ I'll tell you why.
 我来告诉你们为什么。
 
 440
-00:19:02,060 --> 00:19:04,100
+00:19:02,060 --> 00:19:04,070
 The sun must be glinting off the solar panel
 一定是太阳光从太阳能电池板反射，
 
@@ -2214,17 +2214,17 @@ I'm a disappointment, sir.
 我真让您失望，长官。
 
 444
-00:19:08,140 --> 00:19:10,220
+00:19:08,140 --> 00:19:10,190
 We need to calculate all the euler angles
 我们需要计算出所有会导致太阳光
 
 445
-00:19:10,220 --> 00:19:12,420
+00:19:10,220 --> 00:19:12,390
 that would cause the sun to hit the liquid helium.
 照射到液氦的欧拉角。
 
 446
-00:19:12,420 --> 00:19:13,420
+00:19:12,420 --> 00:19:13,410
 Can you do it in time?
 你来得及算出来吗？
 

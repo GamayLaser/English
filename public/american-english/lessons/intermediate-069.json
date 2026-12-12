@@ -5,21 +5,14 @@
   "lesson": 69,
   "audioUrl": "/american-english/intermediate-069.mp3",
   "duration": 53.055,
-  "content": "Lesson 69,\nmean what you say.\nSome people say that promises are made to be broken.\nThat certainly seems to be true in this cutthroat society that we live in.\nBut if you break your promise, you will ruin your reputation, and no one will trust you anymore.\nSo whenever we say, I give you my word, we should mean it.\nThere is nothing worse than to be let down by others because they have not kept their promises.\nIn fact, it isn't so difficult to keep promises.\nJust remember never to promise anything we are not sure we can live up to.\nIn short, therefore, to be trustworthy, we should always say what we mean and mean what we say.",
+  "content": "Lesson 69, mean what you say.\nSome people say that promises are made to be broken.\nThat certainly seems to be true in this cutthroat society that we live in.\nBut if you break your promise, you will ruin your reputation, and no one will trust you anymore.\nSo whenever we say, I give you my word, we should mean it.\nThere is nothing worse than to be let down by others because they have not kept their promises.\nIn fact, it isn't so difficult to keep promises.\nJust remember never to promise anything we are not sure we can live up to.\nIn short, therefore, to be trustworthy, we should always say what we mean and mean what we say.",
   "cues": [
     {
       "id": "intermediate-069-001",
-      "text": "Lesson 69,",
+      "text": "Lesson 69, mean what you say.",
       "startSec": 3.62,
-      "endSec": 5.14,
-      "zh": "第六十九课，"
-    },
-    {
-      "id": "intermediate-069-002",
-      "text": "mean what you say.",
-      "startSec": 5.48,
       "endSec": 6.96,
-      "zh": "说话算话。"
+      "zh": "第六十九课，说话算话。"
     },
     {
       "id": "intermediate-069-003",
@@ -84,6 +77,6 @@
     "audioSha256": "ce6e8ccf44eb55244d06e25d0eeefbecf646d8e6ae29fd26684d6472d792a289",
     "automaticChecksOnly": true
   },
-  "contentZh": "第六十九课，\n说话算话。\n有人说，承诺就是为了被打破而存在的。\n在我们这个竞争残酷的社会里，这话似乎确实不假。\n可你要是食言，就会毁了自己的名声，再也没人信任你。\n所以，每当我说“我向你保证”，就该说到做到。\n没有比被人辜负更糟的事了，因为他们没有守约。\n其实，守承诺并不那么难。\n只要记住：没把握做到的事，绝不轻易许诺。\n总之，要想值得信赖，就该言出必行、言行一致。",
+  "contentZh": "第六十九课，说话算话。\n有人说，承诺就是为了被打破而存在的。\n在我们这个竞争残酷的社会里，这话似乎确实不假。\n可你要是食言，就会毁了自己的名声，再也没人信任你。\n所以，每当我说“我向你保证”，就该说到做到。\n没有比被人辜负更糟的事了，因为他们没有守约。\n其实，守承诺并不那么难。\n只要记住：没把握做到的事，绝不轻易许诺。\n总之，要想值得信赖，就该言出必行、言行一致。",
   "titleZh": "说话算话"
 }

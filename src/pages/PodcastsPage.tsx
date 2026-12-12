@@ -1,4 +1,5 @@
 import { PlaybackRouteRequest } from "../features/native/playbackRouteRequest";
+import { shouldRestartSentenceLoop } from "../features/media/sentenceLoop";
 import { useSearchParams } from "react-router";
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
 import { stopPlayback } from "../features/native/backgroundPlayback";
@@ -595,7 +596,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     paintProgress(t);
     if (selectedMeta && seekArmedRef.current) rememberPlaybackPosition(`podcast:${selectedMeta.id}`, t);
     if (!seekArmedRef.current || !cues.length) return;
-    if (loopSentence && lockedCue && t >= lockedCue.endSec && audioRef.current) {
+    if (loopSentence && lockedCue && audioRef.current && shouldRestartSentenceLoop(t, lockedCue.startSec, lockedCue.endSec, audioRef.current.playbackRate)) {
       audioRef.current.currentTime = lockedCue.startSec + 0.01;
       void audioRef.current.play().catch(() => { });
       return;

@@ -1,4 +1,5 @@
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
+import { shouldRestartSentenceLoop } from "../features/media/sentenceLoop";
 import { stopPlayback } from "../features/native/backgroundPlayback";
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
@@ -382,7 +383,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
       if (!seekArmedRef.current) return;
       if (loopSentence && lockedCueId) {
         const locked = cues.find((item) => item.id === lockedCueId);
-        if (locked && t >= locked.endSec - 0.05 && audioRef.current && !audioRef.current.paused) {
+        if (locked && audioRef.current && !audioRef.current.paused && shouldRestartSentenceLoop(t, locked.startSec, locked.endSec, audioRef.current.playbackRate)) {
           audioRef.current.currentTime = locked.startSec + 0.01;
           return;
         }
@@ -395,6 +396,19 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
     },
     [cues, lockedCueId, loopSentence, selected.id],
   );
+
+  // timeupdate 每 150–250ms 才触发一次；播放时逐帧检查，单句循环才能在句末准时回跳。
+  useEffect(() => {
+    if (!isPlaying) return;
+    let rafId = 0;
+    const tick = () => {
+      const el = audioRef.current;
+      if (el && !el.paused) handleTimeUpdate(el.currentTime);
+      rafId = window.requestAnimationFrame(tick);
+    };
+    rafId = window.requestAnimationFrame(tick);
+    return () => window.cancelAnimationFrame(rafId);
+  }, [isPlaying, handleTimeUpdate]);
 
   const dualStride = dualSpreadActive ? spreadGeometry(spreadLayout.width).stride : 0;
 

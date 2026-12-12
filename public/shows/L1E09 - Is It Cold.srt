@@ -1,5 +1,5 @@
 1
-00:00:18,830 --> 00:00:41,250
+00:00:18,830 --> 00:00:41,240
 Oh, hi, everyone! Here in Washington, DC, the weather changes often. One day is cold and windy. But the next day is warm and sunny! So, every day I check the forecast. Hello, Phone? What is today’s temperature?
 哦，大家好！在华盛顿特区，天气变化很频繁。某一天又冷又刮风。可第二天就变得温暖又晴朗！所以，我每天都查看天气预报。你好，手机？今天的气温是多少？
 
@@ -14,7 +14,7 @@ Eighteen degrees! That is cold!
 18度！好冷啊！
 
 4
-00:00:47,690 --> 00:00:49,170
+00:00:47,690 --> 00:00:49,160
 … eighteen degrees Celsius.
 ……18摄氏度。
 
@@ -129,7 +129,7 @@ One day is cold and windy.
 某一天又冷又刮风。
 
 27
-00:03:08,080 --> 00:03:11,220
+00:03:08,080 --> 00:03:11,190
 But the next day is warm and sunny.
 可第二天就变得温暖又晴朗。
 
@@ -159,7 +159,7 @@ Excuse me, phone. Is it windy today? Is it sunny today?
 打扰一下，手机。今天刮风吗？今天出太阳吗？
 
 33
-00:03:48,120 --> 00:03:50,760
+00:03:48,120 --> 00:03:50,730
 Yes, Anna. It is sunny.
 是的，安娜。晴天。
 
@@ -189,7 +189,7 @@ Great for seeing Washington, DC
 很适合游览华盛顿特区
 
 39
-00:04:11,910 --> 00:04:19,170
+00:04:11,910 --> 00:04:19,140
 It is not warm and sunny. It is cold and windy and snowy
 不是温暖晴朗。是又冷又刮风又下雪
 
@@ -204,7 +204,7 @@ Mexico
 墨西哥
 
 42
-00:04:36,690 --> 00:04:39,060
+00:04:36,690 --> 00:04:39,030
 Washington weather changes often
 华盛顿的天气变化频繁
 
@@ -214,7 +214,7 @@ Remember to check the forecast, the right forecast.
 记得查看天气预报，正确的那个预报。
 
 44
-00:04:44,400 --> 00:04:48,340
+00:04:44,400 --> 00:04:48,310
 Yes, Anna. Next time, remember to check the right forecast.
 是的，安娜。下次记得查看正确的预报。
 

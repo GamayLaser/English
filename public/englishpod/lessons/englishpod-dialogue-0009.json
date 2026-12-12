@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "9fb94a18ff842bba01afe3ff6f7bc5a3ab1e873e3b29bea5d814ebc49f7b76a0",
   "duration": 59.141,
-  "content": "EnglishPod.com\nThose people in front of us are making so much noise.\nIt's so inconsiderate.\nDon't worry about it.\nIt's not such a big deal Oh, I can't hear a thing Excuse me.\nCan you keep it down?\nSure, sorry about that\nSomeone's phone is ringing!\nHoney, I think it's your phone.\nDid you forget to switch it off?\nOh no!\nYou're right.\nThat's so embarrassing.\nDo you mind keeping it down?\nI'm trying to watch a movie here.",
+  "content": "EnglishPod.com\nThose people in front of us are making so much noise.\nIt's so inconsiderate.\nDon't worry about it.\nIt's not such a big deal Oh, I can't hear a thing Excuse me.\nCan you keep it down?\nSure, sorry about that.\nSomeone's phone is ringing!\nHoney, I think it's your phone.\nDid you forget to switch it off?\nOh no!\nYou're right.\nThat's so embarrassing.\nDo you mind keeping it down?\nI'm trying to watch a movie here.",
   "cues": [
     {
       "id": "englishpod-dialogue-0009-001",
@@ -35,14 +35,14 @@
       "id": "englishpod-dialogue-0009-004",
       "text": "Don't worry about it.",
       "startSec": 21.06,
-      "endSec": 22.22,
+      "endSec": 22.19,
       "zh": "别在意。"
     },
     {
       "id": "englishpod-dialogue-0009-005",
       "text": "It's not such a big deal Oh, I can't hear a thing Excuse me.",
       "startSec": 22.22,
-      "endSec": 26.94,
+      "endSec": 26.91,
       "zh": "没什么大不了的。哦，我什么都听不见了。打扰一下。"
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0009-007",
-      "text": "Sure, sorry about that",
+      "text": "Sure, sorry about that.",
       "startSec": 28.92,
       "endSec": 30.4,
       "zh": "当然，抱歉。"
@@ -70,7 +70,7 @@
       "id": "englishpod-dialogue-0009-009",
       "text": "Honey, I think it's your phone.",
       "startSec": 39.24,
-      "endSec": 41.29,
+      "endSec": 41.26,
       "zh": "亲爱的，好像是你的手机。"
     },
     {
@@ -98,7 +98,7 @@
       "id": "englishpod-dialogue-0009-013",
       "text": "That's so embarrassing.",
       "startSec": 48.2,
-      "endSec": 49.75,
+      "endSec": 49.72,
       "zh": "太尴尬了。"
     },
     {

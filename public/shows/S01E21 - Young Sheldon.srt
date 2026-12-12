@@ -1,10 +1,10 @@
 1
-00:00:01,000 --> 00:00:03,060
+00:00:01,000 --> 00:00:03,030
 Previously, on young Sheldon...
 前情回顾，《小谢尔顿》……
 
 2
-00:00:03,060 --> 00:00:05,440
+00:00:03,060 --> 00:00:05,410
 I've been corresponding with Dr. John sturgis
 我一直在和东得克萨斯理工大学的
 
@@ -19,7 +19,7 @@ He said I could audit his course.
 他说我可以旁听他的课。
 
 5
-00:00:08,740 --> 00:00:10,640
+00:00:08,740 --> 00:00:10,610
 Connie, I would like to see you again.
 康妮，我很想再见到你。
 
@@ -39,7 +39,7 @@ We would?
 “我们”？
 
 9
-00:00:16,240 --> 00:00:18,440
+00:00:16,240 --> 00:00:18,410
 If they get married, we immediately double
 要是他们结婚了，咱们家的聪明人
 
@@ -54,7 +54,7 @@ Hello, Dr. Sturgis.
 你好，斯特吉斯博士。
 
 12
-00:00:22,830 --> 00:00:23,790
+00:00:22,830 --> 00:00:23,760
 Hello, Sheldon.
 你好，谢尔顿。
 
@@ -69,7 +69,7 @@ mmm. Good ratio of hot dog chunks to spaghetti.
 嗯，热狗块和意面的比例刚刚好。
 
 15
-00:00:34,880 --> 00:00:37,890
+00:00:34,880 --> 00:00:37,860
 I've been experimenting. Glad you noticed. Kids!
 我一直在摸索比例，很高兴你注意到了。孩子们！
 
@@ -184,7 +184,7 @@ Thank you, Sheldon.
 谢谢你，谢尔顿。
 
 38
-00:01:28,140 --> 00:01:30,320
+00:01:28,140 --> 00:01:30,290
 Sheldon, you think you might've let me know
 谢尔顿，你邀请客人来吃晚饭，
 
@@ -254,12 +254,12 @@ Why's your hair wet?
 你头发怎么湿了？
 
 52
-00:02:11,293 --> 00:02:12,400
+00:02:11,293 --> 00:02:12,380
 If you must know,
 你非要问的话，
 
 53
-00:02:12,415 --> 00:02:13,830
+00:02:12,415 --> 00:02:13,800
 I was doing my water aerobics,
 我刚在做水中健美操，
 
@@ -274,7 +274,7 @@ This sturgis fella didn't say a word to you?
 这个叫斯特吉斯的家伙一点没跟你打招呼？
 
 56
-00:02:17,570 --> 00:02:20,010
+00:02:17,570 --> 00:02:19,980
 If he did, do you think I would have been doing frog kicks
 他要是打了招呼，你觉得我还会
 
@@ -329,7 +329,7 @@ Well, then, let's go.
 那好，咱们走吧。
 
 67
-00:02:44,665 --> 00:02:46,350
+00:02:44,665 --> 00:02:46,340
 Meemaw, you smell like chlorine.
 姥姥，你身上有股氯气味。
 
@@ -349,7 +349,7 @@ Spaghetti and hot dogs is delightful.
 意面配热狗简直太美味了。
 
 71
-00:02:57,260 --> 00:02:58,030
+00:02:57,260 --> 00:02:58,000
 Even better
 自从我妈把热狗块比例调到完美，
 
@@ -359,7 +359,7 @@ since mom perfected the chunk ratio.
 就更美味了。
 
 73
-00:03:00,765 --> 00:03:02,880
+00:03:00,765 --> 00:03:02,850
 So, Dr. Sturgis, Sheldon tells us
 对了，斯特吉斯博士，谢尔顿跟我们说
 
@@ -374,7 +374,7 @@ I am. Hmm.
 是的。嗯。
 
 76
-00:03:05,733 --> 00:03:07,920
+00:03:05,733 --> 00:03:07,910
 Does that mean that you're only here temporarily?
 那是不是意味着您只是暂时待在这儿？
 
@@ -389,7 +389,7 @@ But I could be enticed to stay.
 不过如果有人挽留，我也可以留下来。
 
 79
-00:03:16,120 --> 00:03:18,380
+00:03:16,120 --> 00:03:18,370
 Meemaw, I do believe there was subtext there.
 姥姥，我觉得这话里有弦外之音。
 
@@ -424,7 +424,7 @@ Okay, we're all good.
 好，那就没问题了。
 
 86
-00:03:27,480 --> 00:03:29,320
+00:03:27,480 --> 00:03:29,290
 I can't believe they're making me sit and eat
 真不敢相信他们让我坐这儿
 
@@ -439,7 +439,7 @@ It's better here. How?
 坐这儿更好。好在哪儿？
 
 89
-00:03:32,800 --> 00:03:35,120
+00:03:32,800 --> 00:03:35,090
 We don't have to pray, eat our vegetables,
 咱们不用做祷告，不用吃蔬菜，
 
@@ -464,7 +464,7 @@ Dr. Sturgis, do you think
 斯特吉斯博士，您觉得
 
 94
-00:03:44,020 --> 00:03:45,800
+00:03:44,020 --> 00:03:45,770
 we're ever going to unify gravity
 我们有朝一日能把引力
 
@@ -474,7 +474,7 @@ with the other three fundamental forces?
 和其他三种基本力统一起来吗？
 
 96
-00:03:48,600 --> 00:03:50,960
+00:03:48,600 --> 00:03:50,930
 I have a sticky note on my refrigerator
 我冰箱上贴了张便利贴，
 
@@ -489,12 +489,12 @@ When did you decide to focus your research
 您是什么时候决定把研究重心放在
 
 99
-00:03:56,862 --> 00:03:58,090
+00:03:56,862 --> 00:03:58,070
 on quantum... Um, Sheldon, I think
 量子……呃，谢尔顿，我觉得
 
 100
-00:03:58,100 --> 00:04:00,260
+00:03:58,100 --> 00:04:00,240
 you're kind of dominating the conversation.
 你有点垄断话题了。
 
@@ -544,12 +544,12 @@ Plus,
 再说，
 
 110
-00:04:24,150 --> 00:04:25,410
+00:04:24,150 --> 00:04:25,380
 hot dogs and spaghetti
 热狗配意面
 
 111
-00:04:25,410 --> 00:04:27,230
+00:04:25,410 --> 00:04:27,200
 is a highly caloric event
 可是高热量的一顿，
 
@@ -564,7 +564,7 @@ Well, it was a pleasure spending the evening with you.
 好吧，今晚和你共度晚餐非常愉快。
 
 114
-00:04:33,230 --> 00:04:34,680
+00:04:33,230 --> 00:04:34,660
 We should do it again sometime.
 我们改天应该再聚一次。
 
@@ -579,7 +579,7 @@ How about tomorrow?
 明天怎么样？
 
 117
-00:04:37,630 --> 00:04:39,330
+00:04:37,630 --> 00:04:39,300
 You know what, we'll figure it out.
 这样吧，咱们回头再约。
 
@@ -599,7 +599,7 @@ Good night.
 晚安。
 
 121
-00:04:45,703 --> 00:04:47,450
+00:04:45,703 --> 00:04:47,420
 Well, that was the most stimulating dinner
 这真是我在这个家里吃过的
 
@@ -629,7 +629,7 @@ Oh, believe me, I know.
 哦，相信我，我知道。
 
 127
-00:05:06,360 --> 00:05:08,100
+00:05:06,360 --> 00:05:08,070
 You gonna keep it all bottled up,
 你是打算一直闷在心里，
 
@@ -659,7 +659,7 @@ Sweet dreams.
 做个好梦。
 
 133
-00:05:24,170 --> 00:05:25,950
+00:05:24,170 --> 00:05:25,920
 You know you want to talk about it.
 你明明就想聊聊。
 
@@ -669,7 +669,7 @@ You saw it.
 你也看见了。
 
 135
-00:05:27,270 --> 00:05:29,740
+00:05:27,270 --> 00:05:29,730
 My own son can't even imagine me being a role model?
 我自己的儿子，甚至都不把我当成榜样？
 
@@ -694,12 +694,12 @@ Now he wants to grow up and be Tony danza.
 现在他长大了只想当托尼·丹扎。
 
 140
-00:05:37,520 --> 00:05:39,400
+00:05:37,520 --> 00:05:39,370
 Did you forget you have a daughter
 你是不是忘了你还有个女儿，
 
 141
-00:05:39,400 --> 00:05:40,660
+00:05:39,400 --> 00:05:40,630
 who would really benefit
 她正需要一个好男人
 
@@ -709,7 +709,7 @@ from having a good man to look up to?
 来当她的榜样呢？
 
 143
-00:05:44,010 --> 00:05:45,275
+00:05:44,010 --> 00:05:45,250
 Oh, dear lord.
 哦，天哪。
 
@@ -734,12 +734,12 @@ It ain't rocket science, George.
 这又不是造火箭，乔治。
 
 148
-00:05:52,630 --> 00:05:53,695
+00:05:52,630 --> 00:05:53,670
 She's a little girl.
 她只是个小女孩。
 
 149
-00:05:53,695 --> 00:05:55,070
+00:05:53,695 --> 00:05:55,040
 Ask her what she wants to do,
 问问她想做什么，
 
@@ -769,7 +769,7 @@ Yeah, I'll give it a try.
 嗯，我试试看。
 
 155
-00:06:07,910 --> 00:06:10,940
+00:06:07,910 --> 00:06:10,910
 Hey, when we do, you know, whatever it is she likes to do,
 哎，等我们去做她喜欢的事的时候，
 
@@ -804,7 +804,7 @@ What?
 干嘛？
 
 162
-00:06:30,099 --> 00:06:31,280
+00:06:30,099 --> 00:06:31,250
 I've been researching things
 我一直在研究咱们俩
 
@@ -814,27 +814,27 @@ that you and I can do with Dr. Sturgis.
 可以跟斯特吉斯博士一起参加的活动。
 
 164
-00:06:33,220 --> 00:06:34,400
+00:06:33,220 --> 00:06:34,370
 There's a lecture tonight
 今晚在莱斯大学有场讲座，
 
 165
-00:06:34,400 --> 00:06:35,920
+00:06:34,400 --> 00:06:35,890
 at rice university called
 叫作
 
 166
-00:06:35,920 --> 00:06:38,140
+00:06:35,920 --> 00:06:38,110
 "what's happening at the center of our galaxy."
 “银河系中心正在发生什么”。
 
 167
-00:06:38,140 --> 00:06:39,500
+00:06:38,140 --> 00:06:39,490
 Let me just stop you right there.
 打住，先听我说。
 
 168
-00:06:39,520 --> 00:06:41,880
+00:06:39,520 --> 00:06:41,860
 Don't worry. I know what's happening at the center,
 别担心，我知道银河系中心在发生什么，
 
@@ -844,12 +844,12 @@ but I would never spoil it for you.
 但我绝不会给你剧透的。
 
 170
-00:06:43,988 --> 00:06:45,790
+00:06:43,988 --> 00:06:45,760
 Look, I know you're invested
 听着，我知道你很上心
 
 171
-00:06:45,790 --> 00:06:47,470
+00:06:45,790 --> 00:06:47,440
 in me and John having a relationship,
 我和约翰能不能发展下去，
 
@@ -869,7 +869,7 @@ Have I been underfoot?
 我老在旁边晃悠了吗？
 
 175
-00:06:53,900 --> 00:06:56,333
+00:06:53,900 --> 00:06:56,330
 Honey, in order for grown-ups
 宝贝，成年人想要
 
@@ -894,12 +894,12 @@ Go home and have your breakfast.
 回家吃你的早饭去。
 
 180
-00:07:07,050 --> 00:07:08,709
+00:07:07,050 --> 00:07:08,700
 And then she said for grown-ups
 然后她说，成年人想要
 
 181
-00:07:08,730 --> 00:07:10,065
+00:07:08,730 --> 00:07:10,040
 to get to know each other,
 互相了解对方，
 
@@ -934,7 +934,7 @@ I'm at your service.
 随时效劳。
 
 188
-00:07:29,760 --> 00:07:31,820
+00:07:29,760 --> 00:07:31,790
 Oh, Celeste, why do you always
 哦，塞莱斯特，你为什么总是
 
@@ -999,7 +999,7 @@ we don't spend much time together.
 平时很少单独待在一块儿。
 
 201
-00:07:52,310 --> 00:07:54,630
+00:07:52,310 --> 00:07:54,600
 You know, we should find something to do,
 咱俩应该找点事儿一起做，
 
@@ -1044,7 +1044,7 @@ Red lobster, where the surf meets the turf.
 红龙虾餐厅，“海味与陆鲜交汇之处”。
 
 210
-00:08:15,970 --> 00:08:16,913
+00:08:15,970 --> 00:08:16,910
 You got it.
 没问题。
 
@@ -1074,7 +1074,7 @@ Connie, this is John sturgis.
 康妮，我是约翰·斯特吉斯。
 
 216
-00:08:29,410 --> 00:08:31,060
+00:08:29,410 --> 00:08:31,030
 Well, hello, John sturgis.
 哎呀，你好呀，约翰·斯特吉斯。
 
@@ -1084,7 +1084,7 @@ How are you?
 最近好吗？
 
 218
-00:08:32,210 --> 00:08:34,695
+00:08:32,210 --> 00:08:34,670
 I chipped a tooth on a peach pit this morning,
 今早吃桃子啃核时把牙崩了一小块，
 
@@ -1139,7 +1139,7 @@ Szechuan.
 四川风味。
 
 229
-00:08:56,780 --> 00:08:59,700
+00:08:56,780 --> 00:08:59,670
 It's a style of Chinese cooking I learned
 那是我在中国旅行时
 
@@ -1194,7 +1194,7 @@ Terrific.
 太棒了。
 
 240
-00:09:19,680 --> 00:09:23,260
+00:09:19,680 --> 00:09:23,230
 Oh, and, um, let's not mention this to Sheldon
 哦，还有，嗯，咱们先别跟谢尔顿提这事，
 
@@ -1219,7 +1219,7 @@ Do I really need to get dressed up to go to red lobster?
 去吃个红龙虾餐厅，我真用得着穿这么正式吗？
 
 245
-00:09:40,340 --> 00:09:42,050
+00:09:40,340 --> 00:09:42,020
 You're getting dressed up for your daughter.
 你是为了你女儿才打扮的。
 
@@ -1284,7 +1284,7 @@ Oh, my.
 哦，天哪。
 
 258
-00:10:33,550 --> 00:10:35,290
+00:10:33,550 --> 00:10:35,260
 I know, I look like
 我知道，我看起来像
 
@@ -1324,7 +1324,7 @@ Fine.
 随你吧。
 
 266
-00:10:58,090 --> 00:11:01,050
+00:10:58,090 --> 00:11:01,020
 During that time, I saw three cars drive by
 那段时间里，我看见三辆车开过，
 
@@ -1414,7 +1414,7 @@ Okay.
 好吧。
 
 284
-00:11:56,970 --> 00:11:58,950
+00:11:56,970 --> 00:11:58,920
 Now, you may notice
 一会儿你可能会觉得
 
@@ -1464,7 +1464,7 @@ As a matter of fact, it was.
 说对了，还真是。
 
 294
-00:12:23,850 --> 00:12:26,395
+00:12:23,850 --> 00:12:26,370
 Everybody in China rides bicycles.
 中国人人人都骑自行车。
 
@@ -1484,7 +1484,7 @@ Interesting fact:
 有个冷知识：
 
 298
-00:12:31,890 --> 00:12:33,750
+00:12:31,890 --> 00:12:33,720
 It's filled with the dead bodies
 长城里面埋着当年修筑长城的
 
@@ -1519,7 +1519,7 @@ if it's just the two of us, why can't I eat watching TV?
 既然只有咱们俩，为什么我不能边看电视边吃？
 
 305
-00:12:48,020 --> 00:12:49,770
+00:12:48,020 --> 00:12:49,750
 'Cause you're having dinner with your mother
 因为你在陪你妈吃晚饭，
 
@@ -1624,7 +1624,7 @@ He did the math. What math?
 他算出来的。算什么？
 
 326
-00:13:31,690 --> 00:13:33,570
+00:13:31,690 --> 00:13:33,540
 He said the time between my birthday
 他说我的出生日期
 
@@ -1684,7 +1684,7 @@ Why?
 因为我非常想聊点别的。
 
 338
-00:14:00,410 --> 00:14:02,590
+00:14:00,410 --> 00:14:02,560
 And then Heather b said she didn't want
 然后希瑟·B说她再也不想
 
@@ -1734,7 +1734,7 @@ That's what Heather b said.
 希瑟·B也是这么说的。
 
 348
-00:14:19,860 --> 00:14:21,170
+00:14:19,860 --> 00:14:21,140
 This is delicious,
 这菜真香，
 
@@ -1749,7 +1749,7 @@ I'm about to break a sweat here.
 我都快冒汗了。
 
 351
-00:14:26,116 --> 00:14:28,030
+00:14:26,116 --> 00:14:28,000
 Well, here's something
 对了，这儿有个事
 
@@ -1759,12 +1759,12 @@ you might find interesting.
 你可能会觉得有趣。
 
 353
-00:14:29,810 --> 00:14:33,590
+00:14:29,810 --> 00:14:33,560
 Spicy food is typically found in warmer climates
 辛辣食物通常出现在气候炎热的地区，
 
 354
-00:14:33,590 --> 00:14:35,080
+00:14:33,590 --> 00:14:35,050
 because it induces sweating,
 因为吃辣会让人出汗，
 
@@ -1794,7 +1794,7 @@ You are such a gentleman.
 你真是个绅士。
 
 360
-00:14:48,590 --> 00:14:49,535
+00:14:48,590 --> 00:14:49,500
 When I was younger,
 我年轻的时候，
 
@@ -1804,12 +1804,12 @@ I read a book on etiquette.
 读过一本礼仪书。
 
 362
-00:14:52,050 --> 00:14:53,035
+00:14:52,050 --> 00:14:53,000
 That's how I know
 所以我才知道
 
 363
-00:14:53,035 --> 00:14:55,595
+00:14:53,035 --> 00:14:55,570
 that if I ever have an audience at the Vatican,
 要是哪天我有幸在梵蒂冈获得觐见，
 
@@ -1819,7 +1819,7 @@ I should wear evening attire or a sack coat.
 我得穿晚礼服或者短上衣。
 
 365
-00:15:00,100 --> 00:15:01,520
+00:15:00,100 --> 00:15:01,490
 I don't know what a sack coat is,
 我不知道什么是短上衣，
 
@@ -1879,7 +1879,7 @@ John.
 约翰。
 
 377
-00:15:40,400 --> 00:15:41,780
+00:15:40,400 --> 00:15:41,750
 I'm inviting you
 我在邀请你
 
@@ -1899,7 +1899,7 @@ No, thank you.
 不用了，谢谢。
 
 381
-00:15:55,770 --> 00:15:57,900
+00:15:55,770 --> 00:15:57,870
 Don't they make babies that are born too soon
 早产的婴儿不是都得
 
@@ -1909,12 +1909,12 @@ stay in the hospital?
 留在医院观察吗？
 
 383
-00:15:59,390 --> 00:16:03,060
+00:15:59,390 --> 00:16:03,030
 Normally, yes, but you were born
 正常情况下是的，但你生下来
 
 384
-00:16:03,060 --> 00:16:05,840
+00:16:03,060 --> 00:16:05,810
 with such a great head full of hair
 头发长得实在太茂密了，
 
@@ -2004,7 +2004,7 @@ Here.
 来。
 
 402
-00:16:57,480 --> 00:17:01,040
+00:16:57,480 --> 00:17:01,010
 All right, now, we just... snap her off
 好了，现在咱们只要……这么一掰
 
@@ -2124,7 +2124,7 @@ I invited you to spend the night, I got rejected?
 我邀请你留宿，却被你拒绝了？
 
 426
-00:18:17,910 --> 00:18:19,710
+00:18:17,910 --> 00:18:19,680
 I did do that, didn't I?
 我确实拒绝了，对吧？
 
@@ -2144,17 +2144,17 @@ Please do.
 请务必解释。
 
 430
-00:18:25,280 --> 00:18:28,295
+00:18:25,280 --> 00:18:28,270
 I didn't want you to think that I would think
 我不想让你以为，我会觉得
 
 431
-00:18:28,295 --> 00:18:30,250
+00:18:28,295 --> 00:18:30,220
 that you were the sort of woman
 你是那种
 
 432
-00:18:30,250 --> 00:18:31,670
+00:18:30,250 --> 00:18:31,640
 who would engage in coitus
 会跟我发生性关系的女人——
 
@@ -2184,7 +2184,7 @@ Oh, boy.
 哎哟喂。
 
 438
-00:18:45,760 --> 00:18:47,360
+00:18:45,760 --> 00:18:47,330
 Would you honor me with an evening
 你愿意赏光与我共度一个
 

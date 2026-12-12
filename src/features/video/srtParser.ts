@@ -31,7 +31,8 @@ function stripTags(line: string): string {
   let cleaned = withoutMarkup;
   // Remove speaker-turn leading/inline dashes (e.g. "- And raise you a quarter.")
   cleaned = cleaned.replace(/^[-–—]\s+/, "").trim();
-  cleaned = cleaned.replace(/\s+[-–—]\s+/g, " ").trim();
+  // 句末标点后的 " - " 是换人说话：保留成 " — "，避免两个人的话看起来像一句。
+  cleaned = cleaned.replace(/([.!?…])\s+[-–—]\s+/g, "$1 — ").replace(/\s+[-–—]\s+/g, " ").trim();
   // Remove SDH speaker labels (e.g. "Adult Sheldon:", "Mary:", "Man 1:")
   cleaned = cleaned
     .replace(/^(?:[A-Z][A-Za-z.'-]*)(?:\s+[A-Z0-9][A-Za-z0-9.'-]*){0,2}:\s*/, "")

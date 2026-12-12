@@ -54,7 +54,7 @@ How can I help?
 我能帮什么忙？
 
 12
-00:01:21,470 --> 00:01:23,210
+00:01:21,470 --> 00:01:23,180
 Can you fix a car yourself?
 你自己会修车吗？
 
@@ -94,12 +94,12 @@ Where’re your tools?
 你的工具在哪儿？
 
 20
-00:01:58,200 --> 00:02:04,470
+00:01:58,200 --> 00:02:04,460
 I have this. (puts a useless tool in her hand). And this. (hands her another useless tool)
 我有这个。（把一个没用的工具放到她手里）还有这个。（又递给她一个没用的工具）
 
 21
-00:02:04,490 --> 00:02:10,790
+00:02:04,490 --> 00:02:10,780
 Great. Um, I’ll get my tools. I’ll be back in a flash!
 太好了。呃，我去拿我的工具。我马上就回来！
 
@@ -129,7 +129,7 @@ Okay.
 好吧。
 
 27
-00:02:53,840 --> 00:03:00,340
+00:02:53,840 --> 00:03:00,330
 Great! But we need teamwork. You sit in the car. When I say “go,” you start the engine.
 太好了！但我们需要配合。你坐进车里。我说‘开始’，你就发动引擎。
 
@@ -214,7 +214,7 @@ Sorry, Anna.
 抱歉，安娜。
 
 44
-00:04:33,510 --> 00:04:34,350
+00:04:33,510 --> 00:04:34,320
 I'll go get some.
 我去加点油。
 
