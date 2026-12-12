@@ -8,7 +8,7 @@
  *   ["cards","practice","reading","listening","writing","wrongbook"]) means
  *   "every module". Existing accounts therefore keep full access.
  * - "*" explicitly grants every module.
- * - Otherwise only the listed module ids are granted. "/today" and the personal
+ * - Otherwise only the listed module ids are granted. "/today", "/review" and the personal
  *   pages (wrongbook, favourites, reports, downloads, updates) are always open.
  */
 export const MENU_MODULES = [

@@ -289,6 +289,10 @@ test('menu permissions: admins and legacy/unconfigured accounts get everything',
   assert.equal(m.canAccessPath(limited, '/podcasts'), false);
   assert.equal(m.canAccessPath(limited, '/today'), true);
   assert.equal(m.canAccessPath(limited, '/wrongbook'), true);
+  // Daily review (/review) is open to every signed-in account, never blocked by allowedMenus.
+  assert.equal(m.canAccessPath(limited, '/review'), true);
+  assert.equal(m.canAccessPath({ role: 'member', allowedMenus: ['podcasts'] }, '/review'), true);
+  assert.equal(m.canAccessPath(null, '/review'), false);
   assert.equal(m.canAccessPath(limited, '/admin'), false);
   assert.equal(m.canAccessPath(null, '/today'), false);
   assert.deepEqual(m.normalizeMenuSelection(['shows', 'bogus']), ['shows']);

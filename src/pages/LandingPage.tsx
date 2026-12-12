@@ -16,7 +16,7 @@ const STATS: Array<{ value: string; unit: string; label: string; note: string }>
   { value: "120", unit: "集", label: "精选双语播客", note: "句级时间轴点读" },
   { value: "364", unit: "课", label: "赖世雄美语", note: "从入门到进阶全套" },
   { value: "111", unit: "部/集", label: "影视与 Let's Learn English", note: "82 集 VOA 课程 · 22 集美剧 · 7 部电影" },
-  { value: "4,527", unit: "条", label: "分级词汇与表达", note: "94 个主题分类" },
+  { value: "4,527", unit: "条", label: "分级单词与词组", note: "92 个主题分类 · 另有 9,259 条情境句子" },
 ];
 
 const MODULES: Array<{ id: string; tag: string; title: string; lead: string; points: string[]; icon: ReactNode }> = [
@@ -56,7 +56,7 @@ const MODULES: Array<{ id: string; tag: string; title: string; lead: string; poi
     id: "vocab",
     tag: "分级词汇与今日复习",
     title: "在语境里记住，到期了再复习",
-    lead: "4,527 条单词、词组与句子，按 94 个主题分类，并以 100 分制标注难度，从你能学会的那一档开始。",
+    lead: "4,527 条单词与词组（92 个主题分类）加 9,259 条覆盖 16 个生活场景的情境句子，全部以 100 分制标注难度，从你能学会的那一档开始。",
     points: ["今日待复习队列，按遗忘规律安排", "生词可回跳到原文出处，带着句子复习", "收藏、错题、学习报告集中管理"],
     icon: ICONS.word,
   },

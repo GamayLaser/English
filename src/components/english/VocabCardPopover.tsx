@@ -128,6 +128,8 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
   const entry = card.entry as RichVocabEntry;
   const phonetic = entry.phonetic || entry.ipa;
   const score = typeof entry.difficultyScore === "number" && Number.isFinite(entry.difficultyScore) ? Math.round(entry.difficultyScore) : null;
+  // Prefer the band baked into the cleaned vocab data (1-25/26-50/51-75/76-100) so the popover matches the library filters.
+  const band = score === null ? "" : entry.difficultyBand || difficultyBand(score);
   const examples = (entry.examples?.length ? entry.examples : entry.sentence && entry.sentence.trim() !== card.contextSentence.trim() ? [{ en: entry.sentence, zh: entry.sentenceZh }] : []).slice(0, 2);
   const toggleBookmark = () => {
     if (!bookmarked) {
@@ -158,7 +160,7 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
             <p className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[11px]" style={{ color: c.fgMuted }}>
               {phonetic && <span lang="en">{phonetic.startsWith("/") || phonetic.startsWith("[") ? phonetic : "/" + phonetic + "/"}</span>}
               {entry.pos && <span className="italic">{entry.pos}</span>}
-              {score !== null && <span className="rounded px-1 py-px font-semibold zen-tnum" style={{ background: c.accentDim, color: c.accent }} title="难度分（100 分制）">难度 {score} · {difficultyBand(score)}</span>}
+              {score !== null && <span className="rounded px-1 py-px font-semibold zen-tnum" style={{ background: c.accentDim, color: c.accent }} title="难度分（100 分制）">难度 {score} · {band}</span>}
               {bookmarked && <span style={{ color: c.accent }}>已在生词本</span>}
             </p>
           </div>
