@@ -14,6 +14,7 @@ import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition }
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
 import { nextPlaybackRate } from "../features/media/playbackRates";
+import { shouldRestartSentenceLoop } from "../features/media/sentenceLoop";
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
 import {
   dualPageLabel,
@@ -276,6 +277,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const [activeCueIndex, setActiveCueIndex] = useState(-1);
   const [seekArmed, setSeekArmed] = useState(false);
   const seekArmedRef = useRef(false);
+  const [loopSentence, setLoopSentence] = useState(false);
+  const loopSentenceRef = useRef(false);
+  loopSentenceRef.current = loopSentence;
+  const activeCueIndexRef = useRef(-1);
+  activeCueIndexRef.current = activeCueIndex;
   const [audioRate, setAudioRate] = useState(loadNovelRate);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -484,6 +490,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     setPlayingAudio(false);
     setHasChapterAudio(false);
     setActiveCueIndex(-1);
+    setLoopSentence(false);
   }, [stopCueAnimationFrame]);
 
   const syncCueFromPlayer = useCallback((player: HTMLAudioElement) => {
@@ -494,6 +501,14 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     const t = player.currentTime;
     if (!player.paused && currentChapter?.id) {
       rememberPlaybackPosition(`novel:${currentChapter.id}`, t);
+    }
+    if (loopSentenceRef.current && !player.paused) {
+      const lockedIdx = activeCueIndexRef.current;
+      const locked = lockedIdx >= 0 ? cues[lockedIdx] : undefined;
+      if (locked && shouldRestartSentenceLoop(t, locked.startSec, locked.endSec, player.playbackRate)) {
+        player.currentTime = locked.startSec + 0.01;
+        return;
+      }
     }
     const found = findCueIndexAtTime(cues, t, { inclusiveEnd: false });
     if (found >= 0) {
@@ -1340,6 +1355,16 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
             }}
           />
         )}
+        {chapter?.audioUrl && (playingAudio || hasChapterAudio || seekArmed) && (
+          <ReaderToolButton
+            c={c}
+            label="单句循环"
+            active={loopSentence}
+            disabled={!seekArmed || !(chapter?.cues?.length)}
+            onClick={() => setLoopSentence((v) => !v)}
+          />
+        )}
+
         <ReaderToolButton
           c={c}
           label={immersive ? "退出沉浸" : "沉浸模式"}

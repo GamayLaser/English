@@ -578,6 +578,8 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const [sentenceTopic, setSentenceTopic] = useState("");
   const [activeFilter, setActiveFilter] = useState("all");
   const [difficultyFilter, setDifficultyFilter] = useState<(typeof DIFFICULTY_FILTERS)[number]["id"]>("all");
+  const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
+  useCadenceDismiss(mobileFilterOpen, () => setMobileFilterOpen(false));
   const [visibleLimit, setVisibleLimit] = useState(PAGE_BATCH_SIZE);
   const loadMoreRef = useRef<HTMLDivElement | null>(null);
 
@@ -926,9 +928,9 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
           </div>
         </Card>
 
-        {/* Status Filter & Count Bar */}
+        {/* Status Filter & Count Bar — desktop chips; mobile opens a filter sheet */}
         <div className="flex flex-wrap items-center justify-between gap-2 px-0.5">
-          <div className="flex flex-wrap items-center gap-1.5">
+          <div className="hidden md:flex flex-wrap items-center gap-1.5">
             {STATUS_FILTERS.map((chip) => (
               <FilterChip
                 key={chip.id}
@@ -953,6 +955,29 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
               </FilterChip>
             ))}
           </div>
+          <div className="flex md:hidden items-center gap-2 min-w-0">
+            <Button
+              c={c}
+              variant="secondary"
+              className="min-h-10 px-3 text-sm shrink-0"
+              onClick={() => setMobileFilterOpen(true)}
+              aria-haspopup="dialog"
+              aria-expanded={mobileFilterOpen}
+            >
+              筛选
+              {(activeFilter !== "all" || difficultyFilter !== "all") && (
+                <span className="ml-1.5 inline-flex size-5 items-center justify-center rounded-full text-[11px] font-semibold zen-tnum" style={{ background: c.accentDim, color: c.accent }}>
+                  {(activeFilter !== "all" ? 1 : 0) + (difficultyFilter !== "all" ? 1 : 0)}
+                </span>
+              )}
+            </Button>
+            {(activeFilter !== "all" || difficultyFilter !== "all") && (
+              <span className="truncate text-xs" style={{ color: c.fgMuted }}>
+                {STATUS_FILTERS.find((f) => f.id === activeFilter)?.label}
+                {difficultyFilter !== "all" ? ` · ${DIFFICULTY_FILTERS.find((f) => f.id === difficultyFilter)?.label}` : ""}
+              </span>
+            )}
+          </div>
           <div className="flex items-center gap-2">
             <p className="text-xs sm:text-sm zen-tnum" style={{ color: c.fgMuted }}>
               {filteredCards.length} 张
@@ -973,7 +998,6 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
             )}
           </div>
         </div>
-
         {/* Cards Viewport */}
         {loading ? (
           <div className="py-20 text-center type-secondary" style={{ color: c.fgMuted }}>
@@ -1057,6 +1081,72 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
       </div>
 
       {/* 3D Flashcard Modal */}
+      {mobileFilterOpen && (
+        <>
+          <div className="fixed inset-0 z-[55] md:hidden" style={{ background: "rgba(15,23,42,0.45)" }} onClick={() => setMobileFilterOpen(false)} aria-hidden="true" />
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label="筛选词卡"
+            className="fixed inset-x-0 bottom-0 z-[60] md:hidden rounded-t-2xl p-4 pb-[max(1rem,env(safe-area-inset-bottom))] shadow-2xl"
+            style={{ background: c.card, color: c.fg, borderTop: `1px solid ${c.border}` }}
+          >
+            <div className="mx-auto mb-3 h-1 w-10 rounded-full opacity-30" style={{ background: c.fgMuted }} />
+            <div className="flex items-center justify-between gap-3 mb-4">
+              <h3 className="text-base font-semibold">筛选</h3>
+              <button type="button" className="min-h-10 px-2 text-sm font-medium cursor-pointer" style={{ color: c.accent }} onClick={() => setMobileFilterOpen(false)}>完成</button>
+            </div>
+            <div className="space-y-4">
+              <div>
+                <p className="mb-2 text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>掌握状态</p>
+                <div className="flex flex-wrap gap-2">
+                  {STATUS_FILTERS.map((chip) => (
+                    <FilterChip
+                      key={chip.id}
+                      c={c}
+                      active={activeFilter === chip.id}
+                      onClick={() => setActiveFilter(chip.id)}
+                    >
+                      {chip.label}
+                    </FilterChip>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <p className="mb-2 text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>难度</p>
+                <div className="flex flex-wrap gap-2">
+                  {DIFFICULTY_FILTERS.map((option) => (
+                    <FilterChip
+                      key={option.id}
+                      c={c}
+                      active={difficultyFilter === option.id}
+                      onClick={() => setDifficultyFilter(option.id)}
+                    >
+                      {option.label}
+                    </FilterChip>
+                  ))}
+                </div>
+              </div>
+              <div className="flex gap-2 pt-1">
+                <Button
+                  c={c}
+                  variant="ghost"
+                  className="flex-1 min-h-11"
+                  onClick={() => {
+                    setActiveFilter("all");
+                    setDifficultyFilter("all");
+                  }}
+                >
+                  清除条件
+                </Button>
+                <Button c={c} variant="primary" className="flex-1 min-h-11" onClick={() => setMobileFilterOpen(false)}>
+                  查看结果
+                </Button>
+              </div>
+            </div>
+          </div>
+        </>
+      )}
       <Modal
         c={c}
         open={flashcardOpen && Boolean(activeFlashcard)}
