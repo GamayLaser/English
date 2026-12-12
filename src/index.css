@@ -1258,3 +1258,50 @@ html.dark .novel-vocab-hit:hover {
   font-family: var(--font-sans);
   text-spacing-trim: trim-start;
 }
+
+/* ── Round 2 polish ─────────────────────────────────────────────── */
+/* Landing hero title: tighten tracking slightly where the column is only
+   ~7px too narrow, so 「背了就忘、听不懂连读、」 stays on one line.
+   Below 390px the phrase would need to shrink too much, so keep the wrap. */
+@media (min-width: 390px) and (max-width: 639.98px) {
+  .landing-hero-title {
+    letter-spacing: -0.05em;
+  }
+}
+
+/* Mobile touch targets (<768px): expand hit areas of card icon buttons to
+   40px without changing the icon or button visuals. Desktop unchanged. */
+@media (max-width: 767.98px) {
+  .vocab-card .vocab-action-btn,
+  .vocab-card .vocab-audio-btn,
+  .vocab-card .vocab-sentence-audio-btn {
+    position: relative;
+  }
+  .vocab-card .vocab-action-btn::after,
+  .vocab-card .vocab-audio-btn::after,
+  .vocab-card .vocab-sentence-audio-btn::after {
+    content: "";
+    position: absolute;
+  }
+  /* 收藏 / 标记掌握: 27px buttons. On mobile the gap between them grows from
+     4px to 14px (icons keep their size) so each can own a 40px-wide,
+     40px-tall hit area without overlapping; the area is shifted up so it
+     stays clear of the illustration button below. */
+  .vocab-card .vocab-card-actions {
+    gap: 14px;
+  }
+  .vocab-card .vocab-card-actions .vocab-action-btn::after {
+    top: -8px;
+    bottom: -5px;
+    left: -6.5px;
+    right: -6.5px;
+  }
+  /* 朗读单词: 32px -> 40px */
+  .vocab-card .vocab-word-row .vocab-audio-btn::after {
+    inset: -4px;
+  }
+  /* 朗读例句: 18px -> 40px */
+  .vocab-card .vocab-sentence-audio-btn::after {
+    inset: -11px;
+  }
+}

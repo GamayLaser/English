@@ -213,14 +213,14 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
 
       <main id="top">
         {/* Hero */}
-        <section className="mx-auto max-w-[1180px] px-4 sm:px-6 pt-10 sm:pt-16 lg:pt-20 pb-14 sm:pb-20 grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-14 items-center">
+        <section className="mx-auto max-w-[1180px] px-4 sm:px-6 pt-10 sm:pt-16 lg:pt-20 pb-14 sm:pb-20 grid lg:grid-cols-[1.05fr_1fr] xl:grid-cols-[1.1fr_1fr] gap-10 lg:gap-14 items-center">
           <div className="zen-page-enter">
             <p className="inline-flex items-center gap-2 rounded-full px-3 py-1 text-[12.5px] font-medium" style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}>
               <span className="size-1.5 rounded-full" style={{ background: "var(--accent-secondary)" }} />
               原声 · 双语 · 句级精学的英语学习平台
             </p>
-            <h1 className="mt-5 text-[34px] sm:text-[46px] lg:text-[52px] leading-[1.15] font-semibold tracking-tight [word-break:keep-all] [overflow-wrap:normal]" style={{ fontFamily: "var(--font-serif)" }}>
-              背了就忘、<wbr />听不懂<span className="whitespace-nowrap">连读</span>、<br className="hidden sm:block" />看剧跟不上？
+            <h1 className="landing-hero-title mt-5 text-[34px] sm:text-[46px] lg:text-[52px] leading-[1.15] font-semibold tracking-tight [word-break:keep-all] [overflow-wrap:normal]" style={{ fontFamily: "var(--font-serif)" }}>
+              背了就忘、听不懂<span className="whitespace-nowrap">连读</span>、<br className="hidden sm:block" />看剧跟不上？
               <span className="block mt-2" style={{ color: "var(--accent-primary)" }}>在真实语境里<wbr />把英语<span className="whitespace-nowrap">学会</span>。</span>
             </h1>
             <p className="mt-5 max-w-xl text-[16px] sm:text-[17px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>

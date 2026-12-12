@@ -99,10 +99,10 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-2 shrink-0">
-          <Link to="/american-english" className="inline-flex items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-xs font-semibold transition-opacity hover:opacity-90" style={{background:c.accent,color:c.accentFg}}>
+          <Link to="/american-english" className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-xs font-semibold transition-opacity hover:opacity-90 md:min-h-0" style={{background:c.accent,color:c.accentFg}}>
             进入赖世雄课程 <span aria-hidden="true">→</span>
           </Link>
-          <Link to="/listening" className="inline-flex items-center justify-center rounded-xl border px-3.5 py-2 text-xs font-semibold transition-colors hover:opacity-85" style={{background:c.card,borderColor:c.border,color:c.fg}}>
+          <Link to="/listening" className="inline-flex min-h-10 items-center justify-center rounded-xl border px-3.5 py-2 text-xs font-semibold transition-colors hover:opacity-85 md:min-h-0" style={{background:c.card,borderColor:c.border,color:c.fg}}>
             配套听写
           </Link>
         </div>

@@ -70,7 +70,7 @@ export default function DailyGoalCard({ c }: { c: ThemeColors }) {
           <Bar c={c} label="练习题数" unit="题" m={progress.exercises} />
         </div>
         <div className="flex items-center gap-2 sm:flex-col sm:items-stretch">
-          <Link to="/review" className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold transition-opacity hover:opacity-90" style={{ background: c.accent, color: c.accentFg }}>今日复习{dueCount > 0 ? " · " + dueCount : ""}</Link>
+          <Link to="/review" className="inline-flex min-h-10 flex-1 items-center justify-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold transition-opacity hover:opacity-90 md:min-h-0" style={{ background: c.accent, color: c.accentFg }}>今日复习{dueCount > 0 ? " · " + dueCount : ""}</Link>
           <EnglishButton variant="secondary" c={c} className="flex-1 text-xs" onClick={() => setEditing(true)}>设置目标</EnglishButton>
         </div>
       </div>
