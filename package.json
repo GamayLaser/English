@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "main": "desktop/electron/main.cjs",
   "scripts": {
     "dev": "node scripts/dev.mjs",
     "dev:ui": "vite --config vite.config.ui.ts",
@@ -28,7 +29,10 @@
     "vocab:catalog": "node scripts/build-vocab-catalog.mjs",
     "podcasts:split-cues": "node scripts/split-podcast-cues.mjs",
     "cap:sync": "npm run build && npx cap sync android",
-    "cap:open": "npx cap open android"
+    "cap:open": "npx cap open android",
+    "desktop:dev": "electron .",
+    "desktop:pack:win": "CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder --win zip --x64 --config desktop/electron-builder.yml",
+    "desktop:pack:dir": "CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder --win dir --x64 --config desktop/electron-builder.yml"
   },
   "dependencies": {
     "@capacitor/core": "^9.1.1",
@@ -55,6 +59,8 @@
     "@types/react-dom": "^19.1.0",
     "@vitejs/plugin-react": "^4.4.0",
     "drizzle-kit": "^0.30.6",
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8",
     "esbuild": "^0.28.2",
     "typescript": "^5.8.2",
     "vite": "^6.2.5",

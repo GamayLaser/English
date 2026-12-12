@@ -1,0 +1,56 @@
+# Cadence Windows desktop package (Electron)
+appId: com.gamay.english.desktop
+productName: Cadence
+copyright: Cadence
+directories:
+  output: desktop-dist
+  buildResources: desktop
+files:
+  - desktop/electron/**/*
+  - package.json
+  - "!**/*.map"
+  - "!desktop-dist/**"
+  - "!android/**"
+  - "!scripts/**"
+extraResources:
+  - from: dist
+    to: cadence/dist
+  - from: public/englishpod
+    to: cadence/public/englishpod
+  - from: public/american-english
+    to: cadence/public/american-english
+  - from: node_modules/hono
+    to: cadence/node_modules/hono
+  - from: node_modules/@hono
+    to: cadence/node_modules/@hono
+  - from: node_modules/drizzle-orm
+    to: cadence/node_modules/drizzle-orm
+  - from: node_modules/mysql2
+    to: cadence/node_modules/mysql2
+  - from: node_modules/iconv-lite
+    to: cadence/node_modules/iconv-lite
+  - from: node_modules/safer-buffer
+    to: cadence/node_modules/safer-buffer
+  - from: node_modules/long
+    to: cadence/node_modules/long
+  - from: node_modules/generate-function
+    to: cadence/node_modules/generate-function
+  - from: node_modules/is-property
+    to: cadence/node_modules/is-property
+  - from: node_modules/lru.min
+    to: cadence/node_modules/lru.min
+  - from: node_modules/aws-ssl-profiles
+    to: cadence/node_modules/aws-ssl-profiles
+  - from: node_modules/sql-escaper
+    to: cadence/node_modules/sql-escaper
+  - from: desktop/runtime-package.json
+    to: cadence/package.json
+asar: true
+win:
+  target:
+    - target: zip
+      arch:
+        - x64
+  artifactName: Cadence-${version}-win-x64.${ext}
+  icon: desktop/icon.png
+  signAndEditExecutable: false
