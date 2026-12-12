@@ -871,6 +871,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                     );
                   })}
                 </div>
+                {episodes.length > 0 && (
+                  <p className="w-full text-xs zen-tnum" style={{ color: c.fgMuted }}>
+                    共 {episodes.length} 集 = 日常英语 {dailyPool.length} 集 + EnglishPod {epPool.length} 集
+                  </p>
+                )}
               </div>
 
               <SearchField

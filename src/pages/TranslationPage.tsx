@@ -416,7 +416,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               c={c}
               aria-pressed={aiMode}
               onClick={toggleAiMode}
-              className="!h-9 !rounded-xl !text-xs shrink-0"
+              className="!h-10 md:!h-9 !rounded-xl !text-xs shrink-0"
             >
               {aiMode ? "AI 自适应出题 ✓" : "AI 自适应出题"}
             </Button>
@@ -426,7 +426,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               ariaLabel="选择语料来源"
               align="right"
               className="shrink-0"
-              buttonClassName="!h-9 !rounded-xl !text-xs"
+              buttonClassName="!h-10 md:!h-9 !rounded-xl !text-xs"
               options={[
                 { value: "smart", label: "每日推荐" },
                 { value: "chunks", label: "专练收藏" },

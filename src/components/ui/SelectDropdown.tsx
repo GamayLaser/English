@@ -84,7 +84,7 @@ export default function SelectDropdown({
         aria-controls={listId}
         aria-label={ariaLabel}
         onClick={() => setOpen((prev) => !prev)}
-        className={`flex h-9 w-full items-center justify-between gap-2 rounded-xl border px-3 text-xs sm:text-[13px] font-medium cursor-pointer transition-all outline-none ${buttonClassName}`}
+        className={`flex h-10 md:h-9 w-full items-center justify-between gap-2 rounded-xl border px-3 text-xs sm:text-[13px] font-medium cursor-pointer transition-all outline-none ${buttonClassName}`}
         style={{
           background: open ? c.card : c.inputBg,
           borderColor: open ? c.accent : c.inputBorder,

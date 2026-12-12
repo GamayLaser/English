@@ -25,7 +25,7 @@ export function uiIconButtonClassName() {
 
 export function filterChipClassName(compact = false) {
   return `inline-flex items-center justify-center gap-1 rounded-lg font-medium transition-colors cursor-pointer ${uiFocusRingClassName} ${
-    compact ? "min-h-9 md:min-h-7 px-2.5 text-[12px]" : "min-h-10 md:min-h-8 px-3 text-[12.5px]"
+    compact ? "min-h-10 md:min-h-7 px-2.5 text-[12px]" : "min-h-10 md:min-h-8 px-3 text-[12.5px]"
   }`;
 }
 

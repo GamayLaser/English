@@ -37,8 +37,8 @@ export default function AdaptivePanel({ c, profile, plan, preference, exercise, 
       <div className="grid grid-cols-3 gap-2">
         {stats.map((stat) => <div key={stat.label} className="rounded-xl border p-2.5 sm:p-3" style={{ background: c.bg, borderColor: c.borderSub }}>
           <p className="text-[11px]" style={{ color: c.fgMuted }}>{stat.label}</p>
-          <p className="mt-1 text-xl sm:text-2xl font-semibold leading-none zen-tnum" style={{ color: c.fg }}>{stat.value}<span className="ml-0.5 text-[10px] font-normal" style={{ color: c.fgMuted }}>/100</span></p>
-          <p className="mt-1.5 text-[10px] leading-snug line-clamp-2" style={{ color: c.fgMuted }}>{stat.hint}</p>
+          <p className="mt-1 text-xl sm:text-2xl font-semibold leading-none zen-tnum" style={{ color: c.fg }}>{stat.value}<span className="ml-0.5 text-[11px] font-normal" style={{ color: c.fgMuted }}>/100</span></p>
+          <p className="mt-1.5 text-[11px] leading-snug line-clamp-2" style={{ color: c.fgMuted }}>{stat.hint}</p>
         </div>)}
       </div>
       <div className="flex flex-wrap items-center gap-1.5 text-[11px]" style={{ color: c.fgMuted }}>

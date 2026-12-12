@@ -202,7 +202,7 @@ function CategoryDropdown({
         aria-expanded={open}
         aria-controls="vocab-category-list"
         onClick={() => setOpen((prev) => !prev)}
-        className="flex h-9 sm:h-10 w-full items-center justify-between gap-2 rounded-xl border px-3 text-[13px] font-medium cursor-pointer transition-all outline-none sm:w-[228px]"
+        className="flex h-10 w-full items-center justify-between gap-2 rounded-xl border px-3 text-[13px] font-medium cursor-pointer transition-all outline-none sm:w-[228px]"
         style={{
           background: value !== allValue || open ? c.card : c.inputBg,
           borderColor: open || value !== allValue ? c.accent : c.inputBorder,

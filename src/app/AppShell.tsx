@@ -311,7 +311,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
       >
         <div className="mx-auto max-w-[1440px] flex items-center justify-between gap-2.5 h-[52px] lg:h-14">
           {/* Brand */}
-          <NavLink to="/today" className="flex items-center gap-2 shrink-0">
+          <NavLink to="/today" className="flex min-h-10 items-center gap-2 shrink-0">
             <BrandLogo size={26} />
             <span
               className="text-[18px] font-semibold tracking-tight leading-none -translate-y-[1px]"

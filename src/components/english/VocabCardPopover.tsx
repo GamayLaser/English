@@ -232,15 +232,15 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
         </p>
         {entry.definitionEn && <p className="text-xs leading-relaxed text-center" style={{ color: c.fgMuted }} lang="en">{entry.definitionEn}</p>}
         {card.contextSentence.trim() && card.contextSentence.trim() !== entry.word.trim() && <div className="rounded-xl px-2.5 py-2 text-xs leading-relaxed" style={{ background: "var(--bg-subtle)", color: c.fgSub }}>
-          <p className="mb-0.5 text-[10px] font-semibold" style={{ color: c.fgMuted }}>当前句子{bookmarked ? " · 已保存为复习语境" : ""}</p>
+          <p className="mb-0.5 text-[11px] font-semibold" style={{ color: c.fgMuted }}>当前句子{bookmarked ? " · 已保存为复习语境" : ""}</p>
           <p lang="en" className="line-clamp-4"><HighlightedSentence text={card.contextSentence} word={entry.word} accent={c.accent} /></p>
         </div>}
         {(entry.collocations?.length || entry.pattern || entry.usage) && <div className="text-xs leading-relaxed" style={{ color: c.fgSub }}>
-          <p className="text-[10px] font-semibold" style={{ color: c.fgMuted }}>常见搭配</p>
+          <p className="text-[11px] font-semibold" style={{ color: c.fgMuted }}>常见搭配</p>
           <p lang="en">{entry.collocations?.length ? entry.collocations.slice(0, 4).join(" · ") : entry.pattern || entry.usage}</p>
         </div>}
         {examples.length > 0 && <div className="space-y-1 text-xs leading-relaxed" style={{ color: c.fgSub }}>
-          <p className="text-[10px] font-semibold" style={{ color: c.fgMuted }}>例句</p>
+          <p className="text-[11px] font-semibold" style={{ color: c.fgMuted }}>例句</p>
           {examples.map((example) => <p key={example.en}><span lang="en"><HighlightedSentence text={example.en} word={entry.word} accent={c.accent} /></span>{example.zh && <span className="block" style={{ color: c.fgMuted }}>{example.zh}</span>}</p>)}
         </div>}
       </div>

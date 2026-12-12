@@ -72,7 +72,7 @@ export default function ReviewPage({ c }: { c: ThemeColors }) {
     </EnglishPageHeader>
 
     {!current ? <EnglishEmptyState c={c} title={queue.length ? "这一类已经复习完了" : "今天的复习都完成了"} description={queue.length ? "切换到其他类型继续。" : "在阅读、影视、播客里点词收藏，或做翻译和写作练习，需要巩固的内容会自动出现在这里。"}
-      action={<Link to="/today" className="text-sm font-semibold" style={{ color: c.accent }}>回到今日 →</Link>} /> :
+      action={<Link to="/today" className="inline-flex min-h-10 md:min-h-8 items-center text-sm font-semibold" style={{ color: c.accent }}>回到今日 →</Link>} /> :
     <Card c={c} data-testid="review-card">
       <div className="p-4 sm:p-8 flex flex-col items-center text-center gap-3 min-h-[260px]">
         <div className="flex flex-wrap items-center justify-center gap-2 text-xs">
@@ -95,7 +95,7 @@ export default function ReviewPage({ c }: { c: ThemeColors }) {
           <div className="mt-2 grid w-full max-w-md grid-cols-3 gap-2">
             {(["forgot", "fuzzy", "know"] as const).map((g, i) => <button key={g} type="button" onClick={() => grade(g)} className="rounded-xl border px-2 py-2.5 text-sm font-semibold cursor-pointer transition-opacity hover:opacity-90"
               style={{ background: g === "know" ? c.successDim : g === "forgot" ? c.dangerDim : c.warningDim, color: g === "know" ? c.success : g === "forgot" ? c.danger : c.warning, borderColor: c.borderSub }}>
-              {REVIEW_GRADE_LABELS[g]}<span className="block text-[10px] font-normal opacity-80 zen-tnum">{describeNextInterval(current.state, g, now)} 后 · {i + 1}</span>
+              {REVIEW_GRADE_LABELS[g]}<span className="block text-[11px] font-normal opacity-80 zen-tnum">{describeNextInterval(current.state, g, now)} 后 · {i + 1}</span>
             </button>)}
           </div>
         </>}

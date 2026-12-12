@@ -191,6 +191,11 @@ const TranscriptRow = memo(function TranscriptRow({
 
 type ShowCategory = "all" | "series" | "movie";
 
+/** VOA "Let's Learn English" lessons (L1E01…, L2E01…) sit in the series group but are not 美剧. */
+function isVoaLessonItem(item: ShowItem): boolean {
+  return /\bL[12]E\d{2}\b/i.test(item.title) || /\bL[12]E\d{2}\b/i.test(item.id);
+}
+
 function isSeriesItem(item: ShowItem): boolean {
   return /\b(?:S\d{1,2}E\d{1,2}|L[12]E\d{2})\b/i.test(item.title) || /\b(?:S\d{1,2}E\d{1,2}|L[12]E\d{2})\b/i.test(item.id);
 }
@@ -786,7 +791,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             c={c}
             eyebrow="CINEMA & SERIES STUDIO"
             title="影视精听"
-            description="选择美剧或电影，点击字幕开始精听。"
+            description="选择 VOA Let's Learn English 课程、美剧或电影，点击字幕开始精听。"
           />
         </div>
       ) : null}
@@ -1099,12 +1104,15 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           const seriesItems = shows.filter(isSeriesItem);
           const movieItems = shows.filter((item) => !isSeriesItem(item));
           const seriesCount = seriesItems.length;
+          const voaCount = seriesItems.filter(isVoaLessonItem).length;
+          const dramaCount = seriesCount - voaCount;
           const movieCount = movieItems.length;
           const filteredCount =
             showCategory === "all" ? shows.length : showCategory === "series" ? seriesCount : movieCount;
 
           const renderShowCard = (item: ShowItem, idx: number) => {
             const isSeries = isSeriesItem(item);
+            const isVoa = isSeries && isVoaLessonItem(item);
             return (
               <Card
                 key={item.id}
@@ -1159,7 +1167,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                     {/* Top Badges */}
                     <div className="absolute top-2 inset-x-2 flex items-center justify-between gap-1.5">
                       <span className="rounded-md bg-black/55 px-1.5 py-0.5 font-mono text-[11px] font-semibold text-white backdrop-blur-sm sm:text-[11px]">
-                        {isSeries ? `美剧 · ${String(idx + 1).padStart(2, "0")}` : "电影"}
+                        {isSeries ? `${isVoa ? "VOA" : "美剧"} · ${String(idx + 1).padStart(2, "0")}` : "电影"}
                       </span>
                       <span
                         className="rounded-md px-1.5 py-0.5 text-[11px] font-medium backdrop-blur-sm sm:text-[11px]"
@@ -1189,7 +1197,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                         {item.title}
                       </p>
                       <p className="mt-0.5 truncate text-[11px] sm:text-xs" style={{ color: c.fgMuted }}>
-                        {isSeries ? "美剧剧集" : "完整电影"} · {item.subtitleUrl ? "点击进入精听" : "无外挂字幕"}
+                        {isSeries ? (isVoa ? "VOA Let's Learn English" : "美剧剧集") : "完整电影"} · {item.subtitleUrl ? "点击进入精听" : "无外挂字幕"}
                       </p>
                     </div>
                     <span
@@ -1211,11 +1219,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             showCategory === "all"
               ? [
                   { key: "movie", title: "电影", subtitle: `${movieCount} 部完整电影`, items: movieItems },
-                  { key: "series", title: "美剧", subtitle: `${seriesCount} 集剧集`, items: seriesItems },
+                  { key: "series", title: "VOA · 美剧", subtitle: `${seriesCount} 集（VOA Let's Learn English ${voaCount} 集 + 美剧 ${dramaCount} 集）`, items: seriesItems },
                 ].filter((sec) => sec.items.length > 0)
               : showCategory === "movie"
                 ? [{ key: "movie", title: "电影", subtitle: `${movieCount} 部完整电影`, items: movieItems }]
-                : [{ key: "series", title: "美剧", subtitle: `${seriesCount} 集剧集`, items: seriesItems }];
+                : [{ key: "series", title: "VOA · 美剧", subtitle: `${seriesCount} 集（VOA Let's Learn English ${voaCount} 集 + 美剧 ${dramaCount} 集）`, items: seriesItems }];
 
           return (
         <section className="container-page space-y-6">
@@ -1227,7 +1235,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
               {(
                 [
                   { id: "all", label: `全部 (${shows.length})` },
-                  { id: "series", label: `美剧 (${seriesCount})` },
+                  { id: "series", label: `VOA · 美剧 (${seriesCount})` },
                   { id: "movie", label: `电影 (${movieCount})` },
                 ] as const
               ).map((tab) => {
@@ -1261,7 +1269,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
             <div className="space-y-8">
               {sections.map((sec) => (
                 <div key={sec.key} className="space-y-3.5">
-                  <div className="flex items-baseline justify-between gap-2 border-b pb-2" style={{ borderColor: c.borderSub }}>
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5 border-b pb-2" style={{ borderColor: c.borderSub }}>
                     <h2 className="text-[15px] font-semibold tracking-tight" style={{ color: c.fg }}>
                       {sec.title}
                     </h2>

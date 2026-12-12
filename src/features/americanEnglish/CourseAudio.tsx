@@ -110,7 +110,7 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
         value={playbackRate}
         ariaLabel="播放速度"
         className="w-[72px] shrink-0"
-        buttonClassName="!h-9 !rounded-xl !text-xs"
+        buttonClassName="!h-10 md:!h-9 !rounded-xl !text-xs"
         options={[0.75, 1, 1.25, 1.5].map((rate) => ({
           value: String(rate),
           label: `${rate}×`,
@@ -124,7 +124,7 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
         <button
           type="button"
           onClick={() => setShowCuePicker((v) => !v)}
-          className="sm:ml-auto w-[108px] h-9 inline-flex items-center justify-between rounded-xl border px-2.5 text-xs font-semibold tabular-nums cursor-pointer transition-colors shrink-0"
+          className="sm:ml-auto w-[108px] h-10 md:h-9 inline-flex items-center justify-between rounded-xl border px-2.5 text-xs font-semibold tabular-nums cursor-pointer transition-colors shrink-0"
           style={{
             background: showCuePicker ? c.accentDim : c.inputBg,
             borderColor: showCuePicker ? c.accent : c.border,

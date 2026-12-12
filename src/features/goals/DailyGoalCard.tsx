@@ -59,7 +59,7 @@ export default function DailyGoalCard({ c }: { c: ThemeColors }) {
         <div className="flex items-center gap-3.5 sm:w-56 sm:shrink-0">
           <Ring c={c} value={ready ? progress.overall : 0} />
           <div className="min-w-0">
-            <p className="text-[10px] font-semibold tracking-[.16em]" style={{ color: c.accent }}>DAILY GOAL</p>
+            <p className="text-[11px] font-semibold tracking-[.16em]" style={{ color: c.accent }}>DAILY GOAL</p>
             <p className="mt-0.5 text-sm font-semibold" style={{ color: c.fg }}>{progress.met ? "今日目标已达成" : "今日目标"}</p>
             <p className="mt-0.5 text-[11px] zen-tnum" style={{ color: c.fgMuted }}>连续学习 <b style={{ color: c.fg }}>{streak.current}</b> 天 · 最长 {streak.best} 天</p>
           </div>

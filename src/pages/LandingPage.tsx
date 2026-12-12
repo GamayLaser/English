@@ -126,17 +126,17 @@ function ProductPreview() {
   const rail = ["单句循环", "上一句", "下一句", "1.0×", "译文"];
   return (
     <div className="relative">
-      <div aria-hidden="true" className="absolute -inset-6 sm:-inset-10 rounded-[40px] opacity-70 blur-2xl" style={{ background: "radial-gradient(60% 60% at 70% 30%, var(--accent-soft-strong), transparent 70%), radial-gradient(50% 50% at 20% 80%, var(--accent-secondary-soft), transparent 70%)" }} />
+      <div aria-hidden="true" className="pointer-events-none absolute -inset-y-6 inset-x-0 sm:-inset-10 rounded-[40px] opacity-70 blur-2xl" style={{ background: "radial-gradient(60% 60% at 70% 30%, var(--accent-soft-strong), transparent 70%), radial-gradient(50% 50% at 20% 80%, var(--accent-secondary-soft), transparent 70%)" }} />
       <div className="relative rounded-[22px] overflow-hidden" style={{ background: "var(--bg-elevated)", border: "1px solid var(--border-subtle)", boxShadow: "var(--shadow-book)" }}>
-        <div className="flex items-center justify-between px-4 py-3 border-b" style={{ borderColor: "var(--border-subtle)" }}>
+        <div className="flex items-center justify-between gap-2 px-3 sm:px-4 py-3 border-b" style={{ borderColor: "var(--border-subtle)" }}>
           <div className="flex items-center gap-2 min-w-0">
-            <span className="inline-grid size-7 place-items-center rounded-lg" style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}>{ICONS.podcasts}</span>
+            <span className="inline-grid size-7 shrink-0 place-items-center rounded-lg" style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}>{ICONS.podcasts}</span>
             <div className="min-w-0">
-              <p className="text-[13px] font-semibold truncate" style={{ color: "var(--text-primary)" }}>EnglishPod · Borrowing Notes</p>
+              <p className="text-[12.5px] sm:text-[13px] font-semibold leading-snug sm:truncate" style={{ color: "var(--text-primary)" }}>EnglishPod · <span className="whitespace-nowrap">Borrowing Notes</span></p>
               <p className="text-[11px]" style={{ color: "var(--text-muted)" }}>双语字幕 · 句级时间轴</p>
             </div>
           </div>
-          <span className="rounded-full px-2 py-0.5 text-[11px] font-semibold zen-tnum" style={{ background: "var(--accent-secondary-soft)", color: "var(--accent-secondary)" }}>难度 42 / 100</span>
+          <span className="shrink-0 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold zen-tnum" style={{ background: "var(--accent-secondary-soft)", color: "var(--accent-secondary)" }}>难度 42 / 100</span>
         </div>
         <div className="flex">
           <div className="flex-1 min-w-0 p-4 sm:p-5 space-y-3">
@@ -191,7 +191,7 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
     <div className="min-h-dvh" style={{ background: "var(--bg-canvas)", color: "var(--text-primary)" }}>
       <header className="sticky top-0 z-40 border-b zen-glass" style={{ background: "color-mix(in srgb, var(--bg-surface) 88%, transparent)", borderColor: "var(--border-subtle)", paddingTop: "env(safe-area-inset-top)" }}>
         <div className="mx-auto max-w-[1180px] h-[60px] px-4 sm:px-6 flex items-center justify-between gap-3">
-          <a href="#top" className="flex items-center gap-2 shrink-0" aria-label="Cadence 首页">
+          <a href="#top" className="flex min-h-10 items-center gap-2 shrink-0" aria-label="Cadence 首页">
             <BrandLogo size={28} />
             <span className="text-[19px] font-semibold tracking-tight" style={{ fontFamily: "var(--font-serif)" }}>Cadence</span>
           </a>
@@ -219,9 +219,9 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
               <span className="size-1.5 rounded-full" style={{ background: "var(--accent-secondary)" }} />
               原声 · 双语 · 句级精学的英语学习平台
             </p>
-            <h1 className="mt-5 text-[34px] sm:text-[46px] lg:text-[52px] leading-[1.15] font-semibold tracking-tight" style={{ fontFamily: "var(--font-serif)" }}>
-              背了就忘、听不懂连读、<br className="hidden sm:block" />看剧跟不上？
-              <span className="block mt-2" style={{ color: "var(--accent-primary)" }}>在真实语境里把英语学会。</span>
+            <h1 className="mt-5 text-[34px] sm:text-[46px] lg:text-[52px] leading-[1.15] font-semibold tracking-tight [word-break:keep-all] [overflow-wrap:normal]" style={{ fontFamily: "var(--font-serif)" }}>
+              背了就忘、<wbr />听不懂<span className="whitespace-nowrap">连读</span>、<br className="hidden sm:block" />看剧跟不上？
+              <span className="block mt-2" style={{ color: "var(--accent-primary)" }}>在真实语境里<wbr />把英语<span className="whitespace-nowrap">学会</span>。</span>
             </h1>
             <p className="mt-5 max-w-xl text-[16px] sm:text-[17px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>
               Cadence 把分级小说、EnglishPod、赖世雄美语、美剧电影放进同一个精学工具：
@@ -308,7 +308,7 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
         <section id="modules" className="scroll-mt-20 border-t" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
           <div className="mx-auto max-w-[1180px] px-4 sm:px-6 py-16 sm:py-24">
             <SectionHeading eyebrow="核心模块" title="六大模块，覆盖从输入到输出的每一步" lead="同一套精学交互贯穿所有内容：句级时间轴、即点即查、右侧快捷操作栏、进度与生词全局同步。" />
-            <div role="tablist" aria-label="核心模块" className="mt-8 -mx-4 px-4 sm:mx-0 sm:px-0 flex gap-2 overflow-x-auto pb-1 [scrollbar-width:none]">
+            <div role="tablist" aria-label="核心模块" className="relative mt-8 -mx-4 px-4 sm:mx-0 sm:px-0 flex min-w-0 max-w-none gap-2 overflow-x-auto pb-1 [scrollbar-width:none]">
               {MODULES.map((m) => {
                 const active = m.id === module.id;
                 return (
@@ -408,14 +408,14 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
                       </div>
                       <div className="w-10 flex flex-col gap-1.5">
                         {["循环", "上句", "下句", "1.0×", "译"].map((l, i) => (
-                          <span key={l} className="rounded-lg py-1.5 text-center text-[10px] font-medium" style={i === 0 ? { background: "var(--accent-primary)", color: "var(--accent-on-primary)" } : { background: "var(--bg-subtle)", color: "var(--text-secondary)" }}>{l}</span>
+                          <span key={l} className="rounded-lg py-1.5 text-center text-[11px] font-medium" style={i === 0 ? { background: "var(--accent-primary)", color: "var(--accent-on-primary)" } : { background: "var(--bg-subtle)", color: "var(--text-secondary)" }}>{l}</span>
                         ))}
                       </div>
                     </div>
                     <div className="mt-3 rounded-xl p-2 flex items-center gap-2" style={{ background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}>
-                      <span className="inline-grid size-7 place-items-center rounded-full text-[10px]" style={{ background: "var(--accent-primary)", color: "var(--accent-on-primary)" }}>❚❚</span>
+                      <span className="inline-grid size-7 place-items-center rounded-full text-[11px]" style={{ background: "var(--accent-primary)", color: "var(--accent-on-primary)" }}>❚❚</span>
                       <div className="flex-1"><div className="h-1 rounded-full" style={{ background: "var(--bg-subtle)" }}><div className="h-1 w-1/2 rounded-full" style={{ background: "var(--accent-primary)" }} /></div></div>
-                      <span className="text-[10px]" style={{ color: "var(--text-muted)" }}>已下载</span>
+                      <span className="text-[11px]" style={{ color: "var(--text-muted)" }}>已下载</span>
                     </div>
                   </div>
                 </div>

@@ -165,7 +165,7 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div><p className="text-[11px] font-semibold tracking-[.16em]" style={{color:c.accent}}>YOUR LEARNING, OVER TIME</p><h2 className="mt-1 text-[17px] font-semibold" style={{color:c.fg,fontFamily:"var(--font-serif)"}}>每一点，都在积累</h2></div>
         <div role="group" aria-label="统计时间范围" className="inline-flex gap-1 rounded-xl p-1" style={{background:c.inputBg}}>
-          {(["week","month"] as const).map(value=><button key={value} type="button" aria-pressed={period===value} onClick={()=>{setPeriod(value);setRecordModule(null);}} className="rounded-lg px-4 py-1.5 text-xs font-semibold transition-colors cursor-pointer" style={{background:period===value?c.card:"transparent",color:period===value?c.accent:c.fgMuted,boxShadow:period===value?"0 1px 3px rgba(0,0,0,.05)":undefined}}>{value==="week"?"本周":"本月"}</button>)}
+          {(["week","month"] as const).map(value=><button key={value} type="button" aria-pressed={period===value} onClick={()=>{setPeriod(value);setRecordModule(null);}} className="inline-flex min-h-10 md:min-h-8 items-center rounded-lg px-4 py-1.5 text-xs font-semibold transition-colors cursor-pointer" style={{background:period===value?c.card:"transparent",color:period===value?c.accent:c.fgMuted,boxShadow:period===value?"0 1px 3px rgba(0,0,0,.05)":undefined}}>{value==="week"?"本周":"本月"}</button>)}
         </div>
       </div>
       <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
@@ -188,7 +188,7 @@ export default function HomeLearningOverview({c}:{c:ThemeColors}) {
           {(["novel","shows","podcasts"] as const).map(module=><span key={module} className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1" style={{background:c.inputBg}}>{MODULE_LABELS[module]} <b className="font-semibold zen-tnum" style={{color:c.fg}}>{duration(summary.modules[module].seconds)}</b></span>)}
           <span className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1" style={{background:c.accentDim,color:c.accent}}>合计 <b className="font-semibold zen-tnum">{duration(summary.seconds)}</b> · {summary.days} 天</span>
         </div>
-        <button type="button" onClick={()=>openRecords("all")} className="text-left text-xs font-semibold cursor-pointer shrink-0 hover:opacity-80" style={{color:c.accent}}>查看全部练习记录 →</button>
+        <button type="button" onClick={()=>openRecords("all")} className="inline-flex min-h-10 md:min-h-8 items-center text-left text-xs font-semibold cursor-pointer shrink-0 hover:opacity-80" style={{color:c.accent}}>查看全部练习记录 →</button>
       </div>
       <p className="mt-3 text-[11px] leading-relaxed" style={{color:c.fgMuted}}>
         北京时间 · 周一至周日 · 按每篇首次评分统计。{snapshot.actorId===null?" 未登录的记录仅保存在当前设备。":snapshot.syncing?" 正在同步…":snapshot.pending.length?` ${snapshot.pending.length} 条记录待同步。`:""}
