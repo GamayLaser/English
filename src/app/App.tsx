@@ -31,6 +31,7 @@ const AdminUsersPage = lazy(() => import("../pages/AdminUsersPage"));
 const LoginPage = lazy(() => import("../pages/LoginPage"));
 const DownloadsPage = lazy(() => import("../pages/DownloadsPage"));
 const UpdatesPage = lazy(() => import("../pages/UpdatesPage"));
+const ReviewPage = lazy(() => import("../pages/ReviewPage"));
 
 function PageLoader() {
   return <div className="py-16 text-center text-sm opacity-60">正在加载页面…</div>;
@@ -221,6 +222,7 @@ function AppRouter({
           <Route path="/reading" element={<ReadingPractice c={colors} />} />
           <Route path="/listening" element={<ListeningPractice c={colors} />} />
           <Route path="/writing" element={<WritingPractice c={colors} />} />
+          <Route path="/review" element={<ReviewPage c={colors} />} />
           <Route path="/wrongbook" element={<WrongbookPage c={colors} />} />
           <Route path="/reports" element={<ReportsPage c={colors} />} />
           <Route path="/downloads" element={isAndroidApp() ? <DownloadsPage c={colors} /> : <Navigate to="/today" replace />} />

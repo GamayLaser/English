@@ -1,6 +1,12 @@
 import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useSearchParams } from "react-router";
+import { planTargetDifficulty, tagsFromWritingScores, type AdaptivePreference } from "@shared/adaptiveDifficulty";
+import type { GeneratedExercise } from "@shared/aiExercise";
+import AdaptivePanel from "../features/adaptive/AdaptivePanel";
+import { buildGenerateRequest, loadAbilityProfile, loadAdaptiveHistory, loadAdaptivePreference, loadCurrentExercise, NEEDS_REVIEW_SCORE, recordAdaptiveAttempt, saveAdaptivePreference, saveCurrentExercise } from "../features/adaptive/adaptiveStore";
+import { requestAiExercise } from "../features/adaptive/aiExerciseClient";
 import { EnglishButton, EnglishEmptyState, EnglishPageHeader } from "../components/english/EnglishUi";
 import { Modal } from "../components/ui";
 import { loadUserChunks } from "../features/chunks/chunksStore";
@@ -12,6 +18,22 @@ import { saveWritingReport, completeWritingGroup, loadLastWritingTopic, loadWrit
 import { evaluateWriting } from "../features/writing/writingEvaluator";
 import type { ThemeColors } from "../types";
 import Card from "../components/ui/Card";
+const AI_TOPIC_PREFIX = "ai-writing-";
+
+function topicFromExercise(exercise: GeneratedExercise): WritingTopic {
+  const difficulty = exercise.difficulty;
+  return {
+    id: AI_TOPIC_PREFIX + exercise.id,
+    title: exercise.title,
+    prompt: exercise.prompt,
+    minWords: exercise.minWords ?? 60,
+    recommendedWords: exercise.recommendedWords ?? 80,
+    requiredPoints: exercise.requiredPoints?.length ? exercise.requiredPoints : exercise.rubric,
+    vocabularyHints: exercise.vocabularyHints ?? [],
+    level: difficulty <= 40 ? "basic" : difficulty <= 65 ? "intermediate" : "real",
+  };
+}
+
 function countEnglishWords(text: string) {
   return text.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g)?.length ?? 0;
 }
@@ -25,7 +47,18 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
     return firstPending?.id ?? topics[0]?.id ?? "";
   });
   const [levelFilter, setLevelFilter] = useState<"all" | "basic" | "intermediate" | "real">("all");
-  const topic = topics.find((item) => item.id === topicId) ?? topics[0];
+  const [searchParams, setSearchParams] = useSearchParams();
+  const [aiExercise, setAiExercise] = useState<GeneratedExercise | null>(() => loadCurrentExercise("writing"));
+  const [aiMode, setAiMode] = useState(false);
+  const [aiPreference, setAiPreference] = useState<AdaptivePreference>(loadAdaptivePreference);
+  const [aiBusy, setAiBusy] = useState(false);
+  const [aiError, setAiError] = useState("");
+  const [aiVersion, setAiVersion] = useState(0);
+  const aiProfile = useMemo(() => loadAbilityProfile("writing"), [aiMode, aiVersion]);
+  const aiPlan = useMemo(() => planTargetDifficulty(aiProfile, aiPreference), [aiProfile, aiPreference]);
+  const aiTopic = useMemo(() => (aiExercise ? topicFromExercise(aiExercise) : null), [aiExercise]);
+  const topic = aiMode && aiTopic ? aiTopic : topics.find((item) => item.id === topicId) ?? topics[0];
+  const activeAiExercise = aiMode && aiTopic && topic?.id === aiTopic.id ? aiExercise : null;
   const [progress, setProgress] = useState<WritingProgress>(() => topic ? loadWritingProgress(topic.id) : { draft: "", lastOpenedAt: 0 });
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
@@ -34,9 +67,29 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
   const draftInputRef = useRef<HTMLTextAreaElement>(null);
   useStudyActivity({ module: "writing", contentId: topic?.id ?? "", title: topic?.title ?? "", enabled: Boolean(progress.draft.trim()) });
 
+  const targetChunks = useMemo(
+    () =>
+      loadUserChunks()
+        .filter((ch) => !ch.mastered && ch.en.trim().length > 1)
+        .slice(0, 4),
+    [topic?.id],
+  );
+
+  useEffect(() => {
+    const aiId = searchParams.get("ai");
+    if (!aiId) return;
+    const attempt = loadAdaptiveHistory().find((item) => item.id === aiId && item.exercise);
+    if (attempt?.exercise) {
+      setAiExercise(attempt.exercise);
+      saveCurrentExercise("writing", attempt.exercise);
+      setAiMode(true);
+    }
+    setSearchParams({}, { replace: true });
+  }, [searchParams]);
+
   useEffect(() => {
     if (!topic) return;
-    saveLastWritingTopic(topic.id);
+    if (!topic.id.startsWith(AI_TOPIC_PREFIX)) saveLastWritingTopic(topic.id);
     setProgress(loadWritingProgress(topic.id));
     setMessage("");
   }, [topic?.id]);
@@ -44,13 +97,30 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
   if (!topic) return <EnglishEmptyState c={c} title="还没有写作题目" description="写作题目准备好后，就能开始练习。" />;
   const wordCount = countEnglishWords(progress.draft);
   const effectiveMinWords = chunkMode ? 60 : topic.minWords;
-  const targetChunks = useMemo(
-    () =>
-      loadUserChunks()
-        .filter((ch) => !ch.mastered && ch.en.trim().length > 1)
-        .slice(0, 4),
-    [topic.id],
-  );
+
+  async function generateAiTopic(preference = aiPreference) {
+    if (aiBusy) return;
+    setAiBusy(true);
+    setAiError("");
+    try {
+      const { request } = buildGenerateRequest("writing", "zh2en", preference);
+      const exercise = await requestAiExercise(request);
+      saveCurrentExercise("writing", exercise);
+      setAiExercise(exercise);
+      setChunkMode(false);
+    } catch (error) {
+      setAiError(error instanceof Error ? error.message : "AI 出题失败，请稍后重试");
+    } finally {
+      setAiBusy(false);
+    }
+  }
+
+  function toggleAiMode() {
+    if (aiMode) { setAiMode(false); setAiError(""); return; }
+    setAiMode(true);
+    setChunkMode(false);
+    if (!aiExercise) void generateAiTopic();
+  }
 
   function updateDraft(draft: string) {
     setProgress(saveWritingDraft(topic.id, draft));
@@ -103,6 +173,17 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
       recordLearningAssessment({ id: next.learning!.id, module: "writing", contentId: topic.id, title: topic.title,
         occurredAt: next.learning!.at!, score: next.learning!.firstScore!, verdict: next.learning!.firstScore! >= 60 ? "acceptable" : "needs_improvement",
         details: { prompt: scoredTopic.prompt, answer: next.draft, feedback: evaluation.feedback } }, owner);
+      if (activeAiExercise) {
+        const weakTags = [...new Set([...tagsFromWritingScores(evaluation.scores), ...(evaluation.totalScore < 75 ? activeAiExercise.reinforces : [])])];
+        recordAdaptiveAttempt({
+          id: activeAiExercise.id, type: "writing", direction: "zh2en", title: activeAiExercise.title, prompt: activeAiExercise.prompt,
+          reference: activeAiExercise.reference, difficulty: activeAiExercise.difficulty, score: evaluation.totalScore,
+          verdict: evaluation.totalScore >= 60 ? "acceptable" : "needs_improvement", weakTags, knowledgePoints: activeAiExercise.knowledgePoints,
+          answer: next.draft, feedback: evaluation.feedback, needsReview: evaluation.totalScore < NEEDS_REVIEW_SCORE,
+          learningEventId: next.learning?.id, at: Date.now(), exercise: activeAiExercise,
+        });
+        setAiVersion((value) => value + 1);
+      }
     } catch (error) {
       setMessage(error instanceof Error ? error.message : "评分失败，请重试。");
     } finally {
@@ -112,6 +193,11 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
 
   function completeGroup() {
     if (!progress.evaluation) return;
+    if (activeAiExercise) {
+      completeWritingGroup({ topics, topic, progress, completedAt: Date.now() });
+      void generateAiTopic();
+      return;
+    }
     const { nextTopicId } = completeWritingGroup({ topics, topic, progress, completedAt: Date.now() });
     if (nextTopicId) setTopicId(nextTopicId);
   }
@@ -124,7 +210,10 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
       description={`至少 ${topic.minWords} 词，建议 ${topic.recommendedWords} 词左右；草稿自动保存。`}
       aside={
         <>
-          {targetChunks.length > 0 && (
+          <EnglishButton variant={aiMode ? "primary" : "secondary"} c={c} aria-pressed={aiMode} onClick={toggleAiMode} className="text-xs sm:text-sm">
+            {aiMode ? "AI 自适应出题 ✓" : "AI 自适应出题"}
+          </EnglishButton>
+          {targetChunks.length > 0 && !aiMode && (
             <EnglishButton
               variant={chunkMode ? "primary" : "secondary"}
               c={c}
@@ -134,7 +223,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
               {chunkMode ? "收藏造句模式 ✓" : "从收藏出题"}
             </EnglishButton>
           )}
-          {topics.length > 1 && (
+          {topics.length > 1 && !aiMode && (
             <EnglishButton variant="secondary" c={c} onClick={() => setTopicModalOpen(true)} className="text-xs sm:text-sm">
               换题 ({topics.findIndex((t) => t.id === topic.id) + 1}/{topics.length})
             </EnglishButton>
@@ -143,11 +232,15 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
         </>
       }
     />
+    {aiMode && (
+      <AdaptivePanel c={c} profile={aiProfile} plan={aiPlan} preference={aiPreference} exercise={activeAiExercise} busy={aiBusy} error={aiError}
+        onPreference={(value) => { setAiPreference(value); saveAdaptivePreference(value); }} onGenerate={() => void generateAiTopic()} />
+    )}
     <Card c={c}>
       <div className="p-3.5 sm:p-5 md:p-6">
         <div>
           <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>
-            {chunkMode ? "CHUNK CHALLENGE · 60–80 WORDS" : "TOPIC PROMPT"}
+            {chunkMode ? "CHUNK CHALLENGE · 60–80 WORDS" : activeAiExercise ? "AI TOPIC · 难度 " + activeAiExercise.difficulty + " · " + activeAiExercise.difficultyBand : "TOPIC PROMPT"}
           </p>
           <h3 className="mt-1 text-base sm:text-lg font-semibold leading-snug" style={{ color: c.fg }}>
             {chunkMode
@@ -192,6 +285,13 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
         {message && <p className="mt-3 text-xs sm:text-sm" style={{ color: c.danger }}>{message}</p>}
         <div className="mt-4 sm:mt-5 flex justify-end"><EnglishButton variant="primary" c={c} disabled={busy} onClick={() => void evaluateDraft()} className="w-full sm:w-auto justify-center">{busy ? "AI 正在评分…" : "交给 AI 评分与解析"}</EnglishButton></div>
         {progress.evaluation && <WritingEvaluationCard c={c} draft={progress.draft} evaluation={progress.evaluation} onComplete={completeGroup} />}
+        {progress.evaluation && activeAiExercise && (
+          <details className="mt-4 rounded-xl p-4" style={{ background: "var(--bg-subtle)", border: "1px solid var(--border-subtle)" }}>
+            <summary className="cursor-pointer text-xs font-semibold" style={{ color: c.accent }}>查看 AI 出题范文与评分要点</summary>
+            <p className="type-english mt-2 whitespace-pre-wrap text-sm leading-relaxed" style={{ color: c.fgSub }}>{activeAiExercise.reference}</p>
+            {activeAiExercise.rubric.length > 0 && <ul className="mt-2 space-y-1 text-xs" style={{ color: c.fgMuted }}>{activeAiExercise.rubric.map((item) => <li key={item}>· {item}</li>)}</ul>}
+          </details>
+        )}
       </div>
     </Card>
 

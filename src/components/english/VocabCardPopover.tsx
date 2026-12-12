@@ -2,7 +2,9 @@ import { memo, useMemo, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../../features/vocab/vocabMatcher";
-import { getCardImageUrl } from "../../features/vocab/vocabStore";
+import { getCardImageUrl, playVocabEntryAudio, speakVocabText } from "../../features/vocab/vocabStore";
+import { rememberVocabContext } from "../../features/review/reviewStore";
+import { difficultyBand } from "@shared/adaptiveDifficulty";
 import type { ThemeColors } from "../../types";
 import { useCadenceDismiss } from "../../features/navigation/cadenceBackStack";
 
@@ -14,6 +16,23 @@ export type VocabCardAnchor = {
   contextSentence: string;
 };
 
+/** Optional enrichment fields that newer vocab data may carry (100-point difficulty, phonetics, collocations). */
+type RichVocabEntry = VocabEntry & {
+  phonetic?: string;
+  ipa?: string;
+  difficultyScore?: number;
+  definitionEn?: string;
+  collocations?: string[];
+  examples?: Array<{ en: string; zh?: string }>;
+};
+
+function HighlightedSentence({ text, word, accent }: { text: string; word: string; accent: string }) {
+  const needle = word.trim().toLowerCase();
+  const index = needle ? text.toLowerCase().indexOf(needle) : -1;
+  if (index < 0) return <>{text}</>;
+  return <>{text.slice(0, index)}<b style={{ color: accent }}>{text.slice(index, index + needle.length)}</b>{text.slice(index + needle.length)}</>;
+}
+
 export function placeVocabCard(
   entry: VocabEntry,
   event: MouseEvent<HTMLElement>,
@@ -23,7 +42,7 @@ export function placeVocabCard(
   if (selection && !selection.isCollapsed && selection.toString().trim().length > 0) return null;
   event.stopPropagation();
   const rect = event.currentTarget.getBoundingClientRect();
-  const cardWidth = 280;
+  const cardWidth = Math.min(300, window.innerWidth - 24);
   const x = Math.min(
     Math.max(cardWidth / 2 + 12, rect.left + rect.width / 2),
     window.innerWidth - cardWidth / 2 - 12,
@@ -82,6 +101,8 @@ export const VocabLinkedText = memo(function VocabLinkedText({
 });
 
 const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
+  contextRoute,
+  sourceLabel,
   c,
   card,
   bookmarked,
@@ -91,6 +112,8 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
   onToggleBookmark,
   onToggleMastered,
 }: {
+  contextRoute?: string;
+  sourceLabel?: string;
   c: ThemeColors;
   card: VocabCardAnchor;
   bookmarked: boolean;
@@ -102,24 +125,54 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
 }) {
   const [imgOk, setImgOk] = useState(true);
   useCadenceDismiss(true, onClose);
+  const entry = card.entry as RichVocabEntry;
+  const phonetic = entry.phonetic || entry.ipa;
+  const score = typeof entry.difficultyScore === "number" && Number.isFinite(entry.difficultyScore) ? Math.round(entry.difficultyScore) : null;
+  const examples = (entry.examples?.length ? entry.examples : entry.sentence && entry.sentence.trim() !== card.contextSentence.trim() ? [{ en: entry.sentence, zh: entry.sentenceZh }] : []).slice(0, 2);
+  const toggleBookmark = () => {
+    if (!bookmarked) {
+      const route = contextRoute ?? (typeof window !== "undefined" ? window.location.pathname + window.location.search : undefined);
+      rememberVocabContext(card.entry, card.contextSentence, route, sourceLabel);
+    }
+    onToggleBookmark(card.entry, card.contextSentence);
+  };
+  const play = () => {
+    if (entry.entryType === "sentence") playVocabEntryAudio(entry);
+    else speakVocabText(entry.word, 0.9);
+  };
   return (
     <>
       <div className="fixed inset-0 z-[55]" onClick={onClose} aria-hidden="true" />
       <div
-        className={`fixed z-[60] w-[280px] max-h-[82vh] overflow-y-auto -translate-x-1/2 rounded-2xl p-3.5 zen-card zen-modal space-y-2.5 ${card.above ? "-translate-y-full" : ""}`}
+        className={`fixed z-[60] w-[300px] max-w-[calc(100vw-24px)] max-h-[82vh] overflow-y-auto -translate-x-1/2 rounded-2xl p-3.5 zen-card zen-modal space-y-2.5 ${card.above ? "-translate-y-full" : ""}`}
         style={{ left: card.x, top: card.y }}
       >
-        <div className="flex items-center justify-end gap-1.5">
+        <div className="flex items-start gap-1.5">
+          <div className="min-w-0 flex-1">
+            <div className="flex items-center gap-1.5">
+              <p className="text-base font-semibold leading-tight break-words" style={{ color: c.fg }} lang="en">{entry.word}</p>
+              <button type="button" onClick={play} className="grid size-6 shrink-0 place-items-center rounded-md cursor-pointer" style={{ background: "var(--bg-subtle)", color: c.accent }} title="播放发音" aria-label="播放发音">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z" /><path d="M15.5 8.5a5 5 0 0 1 0 7" /></svg>
+              </button>
+            </div>
+            <p className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[11px]" style={{ color: c.fgMuted }}>
+              {phonetic && <span lang="en">{phonetic.startsWith("/") || phonetic.startsWith("[") ? phonetic : "/" + phonetic + "/"}</span>}
+              {entry.pos && <span className="italic">{entry.pos}</span>}
+              {score !== null && <span className="rounded px-1 py-px font-semibold zen-tnum" style={{ background: c.accentDim, color: c.accent }} title="难度分（100 分制）">难度 {score} · {difficultyBand(score)}</span>}
+              {bookmarked && <span style={{ color: c.accent }}>已在生词本</span>}
+            </p>
+          </div>
           <button
             type="button"
-            onClick={() => onToggleBookmark(card.entry, card.contextSentence)}
+            onClick={toggleBookmark}
             className="grid size-7 place-items-center rounded-lg cursor-pointer transition-colors"
             style={{
               background: bookmarked ? c.accentDim : "var(--bg-subtle)",
               color: bookmarked ? c.accent : c.fgMuted,
             }}
-            title={bookmarked ? "取消收藏" : "收藏"}
-            aria-label={bookmarked ? "取消收藏" : "收藏"}
+            title={bookmarked ? "移出生词本" : "加入生词本"}
+            aria-label={bookmarked ? "移出生词本" : "加入生词本"}
+            aria-pressed={bookmarked}
           >
             <svg width="15" height="15" viewBox="0 0 24 24" fill={bookmarked ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
@@ -156,7 +209,7 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
         </div>
 
         {imgOk && card.entry.entryType !== "sentence" && (
-          <div className="w-full aspect-[4/3] overflow-hidden rounded-xl flex items-center justify-center" style={{ background: "var(--bg-subtle)" }}>
+          <div className="w-full aspect-[16/10] overflow-hidden rounded-xl flex items-center justify-center" style={{ background: "var(--bg-subtle)" }}>
             <img
               src={getCardImageUrl(card.entry, cdnBaseUrl)}
               alt={card.entry.definition || card.entry.word}
@@ -175,12 +228,27 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
         >
           {card.entry.definition}
         </p>
+        {entry.definitionEn && <p className="text-xs leading-relaxed text-center" style={{ color: c.fgMuted }} lang="en">{entry.definitionEn}</p>}
+        {card.contextSentence.trim() && card.contextSentence.trim() !== entry.word.trim() && <div className="rounded-xl px-2.5 py-2 text-xs leading-relaxed" style={{ background: "var(--bg-subtle)", color: c.fgSub }}>
+          <p className="mb-0.5 text-[10px] font-semibold" style={{ color: c.fgMuted }}>当前句子{bookmarked ? " · 已保存为复习语境" : ""}</p>
+          <p lang="en" className="line-clamp-4"><HighlightedSentence text={card.contextSentence} word={entry.word} accent={c.accent} /></p>
+        </div>}
+        {(entry.collocations?.length || entry.pattern || entry.usage) && <div className="text-xs leading-relaxed" style={{ color: c.fgSub }}>
+          <p className="text-[10px] font-semibold" style={{ color: c.fgMuted }}>常见搭配</p>
+          <p lang="en">{entry.collocations?.length ? entry.collocations.slice(0, 4).join(" · ") : entry.pattern || entry.usage}</p>
+        </div>}
+        {examples.length > 0 && <div className="space-y-1 text-xs leading-relaxed" style={{ color: c.fgSub }}>
+          <p className="text-[10px] font-semibold" style={{ color: c.fgMuted }}>例句</p>
+          {examples.map((example) => <p key={example.en}><span lang="en"><HighlightedSentence text={example.en} word={entry.word} accent={c.accent} /></span>{example.zh && <span className="block" style={{ color: c.fgMuted }}>{example.zh}</span>}</p>)}
+        </div>}
       </div>
     </>
   );
 });
 
 export const VocabCardPopover = memo(function VocabCardPopover({
+  contextRoute,
+  sourceLabel,
   c,
   card,
   bookmarked,
@@ -190,6 +258,9 @@ export const VocabCardPopover = memo(function VocabCardPopover({
   onToggleBookmark,
   onToggleMastered,
 }: {
+  /** Deep link back to the current lesson/episode, stored with the saved word for review. */
+  contextRoute?: string;
+  sourceLabel?: string;
   c: ThemeColors;
   card: VocabCardAnchor | null;
   bookmarked: boolean;
@@ -203,6 +274,8 @@ export const VocabCardPopover = memo(function VocabCardPopover({
   return createPortal(
     <VocabCardPopoverBody
       key={card.entry.id}
+      contextRoute={contextRoute}
+      sourceLabel={sourceLabel}
       c={c}
       card={card}
       bookmarked={bookmarked}
