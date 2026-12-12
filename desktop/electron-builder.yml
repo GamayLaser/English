@@ -45,6 +45,14 @@ extraResources:
     to: cadence/node_modules/sql-escaper
   - from: desktop/runtime-package.json
     to: cadence/package.json
+  # Incomplete local media: card images (~176MB) + three sample audio files.
+  # Audio library is not complete; missing audio falls back to riverains.top.
+  - from: local-media
+    to: cadence/local-media
+    filter:
+      - "**/*"
+      - "!**/*.partial-*"
+      - "!**/.DS_Store"
 asar: true
 win:
   target:

@@ -4,12 +4,16 @@ const http = require("node:http");
 const path = require("node:path");
 const fs = require("node:fs");
 const net = require("node:net");
+const { startMediaFrontDoor } = require("./media-proxy.cjs");
 
 const PREFERRED_PORT = Number(process.env.CADENCE_PORT || 17831);
 const READY_TIMEOUT_MS = 60_000;
+const MEDIA_ORIGIN = process.env.MEDIA_ORIGIN || "https://riverains.top";
 
 /** @type {import('node:child_process').ChildProcess | null} */
 let serverProcess = null;
+/** @type {import('node:http').Server | null} */
+let frontDoor = null;
 /** @type {BrowserWindow | null} */
 let mainWindow = null;
 let shuttingDown = false;
@@ -65,7 +69,7 @@ function waitForServer(port, timeoutMs) {
   });
 }
 
-function startServer(port) {
+function startServer(port, mediaRoot) {
   const root = runtimeRoot();
   const serverJs = path.join(root, "dist", "server.js");
   if (!fs.existsSync(serverJs)) {
@@ -85,7 +89,9 @@ function startServer(port) {
     AUTH_REQUIRED: process.env.AUTH_REQUIRED || "false",
     // Do not inherit or invent AI keys; leave empty unless the user set them outside this app.
     DEEPSEEK_API_KEY: process.env.DEEPSEEK_API_KEY || "",
-    MEDIA_ROOT: process.env.MEDIA_ROOT || path.join(root, "local-media"),
+    // Upstream still has MEDIA_ROOT for any non-proxied paths; the desktop
+    // front door owns /api/media with origin fallback + cache.
+    MEDIA_ROOT: mediaRoot,
   };
 
   serverProcess = spawn(process.execPath, [serverJs], {
@@ -119,6 +125,14 @@ function startServer(port) {
 
 function stopServer() {
   shuttingDown = true;
+  if (frontDoor) {
+    try {
+      frontDoor.close();
+    } catch {
+      // ignore
+    }
+    frontDoor = null;
+  }
   if (!serverProcess || serverProcess.killed) return;
   try {
     serverProcess.kill();
@@ -162,10 +176,33 @@ async function createWindow(port) {
 
 app.whenReady().then(async () => {
   try {
-    const port = await findFreePort(PREFERRED_PORT);
-    startServer(port);
-    await waitForServer(port, READY_TIMEOUT_MS);
-    await createWindow(port);
+    const root = runtimeRoot();
+    const mediaRoot =
+      process.env.MEDIA_ROOT || path.join(root, "local-media");
+    // Public port for the window; upstream Cadence server on a private port.
+    const publicPort = await findFreePort(PREFERRED_PORT);
+    const upstreamPort = await findFreePort(publicPort + 1);
+    startServer(upstreamPort, mediaRoot);
+    await waitForServer(upstreamPort, READY_TIMEOUT_MS);
+    frontDoor = await startMediaFrontDoor({
+      mediaRoot,
+      originBase: MEDIA_ORIGIN,
+      upstreamPort,
+      listenHost: "127.0.0.1",
+      listenPort: publicPort,
+    });
+    console.log(
+      "[cadence-desktop] media front door on " +
+        publicPort +
+        " (upstream " +
+        upstreamPort +
+        ", MEDIA_ROOT=" +
+        mediaRoot +
+        ", origin=" +
+        MEDIA_ORIGIN +
+        ")",
+    );
+    await createWindow(publicPort);
   } catch (error) {
     console.error(error);
     const message = error instanceof Error ? error.message : String(error);
