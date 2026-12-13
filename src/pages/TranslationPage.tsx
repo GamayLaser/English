@@ -11,7 +11,7 @@ import type { VocabEntry } from "@shared/schemas";
 import { AutoAdvance, DiffFeedbackCard } from "../components/english/DiffFeedbackCard";
 import { EnglishPageHeader, EnglishSegmentedTabs } from "../components/english/EnglishUi";
 import { ERROR_LABELS } from "../components/english/RadarScoreCard";
-import { Button, Card, SelectDropdown } from "../components/ui";
+import { Button, Card, Modal, SelectDropdown } from "../components/ui";
 import { loadUserChunks } from "../features/chunks/chunksStore";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { evaluateTranslation } from "../features/english/deepseekEvaluator";
@@ -150,6 +150,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const [holdAdvance, setHoldAdvance] = useState(false);
   const [directionMode, setDirectionMode] = useState<PracticeDirectionMode>("en2zh");
   const [showHint, setShowHint] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const [sourceFilter, setSourceFilter] = useState<PracticeSourceFilter>("smart");
   const [sentencePool, setSentencePool] = useState<Sentence[]>(() => loadSentenceLibrary());
   const [sentenceEntries, setSentenceEntries] = useState<VocabEntry[]>([]);
@@ -392,62 +393,29 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         c={c}
         eyebrow="TRANSLATION DRILL"
         title="翻译训练"
-        description="一次一句，先想清楚再落笔；提交后由模型给出逐句对照反馈。"
-      >
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-[minmax(0,1.4fr)_auto_auto_auto] sm:items-center">
-          <EnglishSegmentedTabs
-            c={c}
-            ariaLabel="翻译方向模式"
-            value={directionMode}
-            onChange={(next) => {
-              const id = next as PracticeDirectionMode;
-              if (id === directionMode) return;
-              setDirectionMode(id);
-              if (!aiMode) switchSettings(id, sourceFilter);
-            }}
-            tabs={[
-              { id: "zh2en", label: "汉译英" },
-              { id: "en2zh", label: "英译汉" },
-              { id: "mixed", label: "混合" },
-            ]}
-          />
-          <Button
-            type="button"
-            variant={aiMode ? "primary" : "secondary"}
-            c={c}
-            aria-pressed={aiMode}
-            onClick={toggleAiMode}
-            className="!h-9 !min-h-0 !rounded-xl !text-xs"
-          >
-            {aiMode ? "AI 出题开" : "AI 出题"}
-          </Button>
-          {!aiMode ? <SelectDropdown
-            c={c}
-            value={sourceFilter}
-            ariaLabel="选择语料来源"
-            align="right"
-            className="min-w-0"
-            buttonClassName="!h-9 !min-h-0 !w-full !rounded-xl !text-xs"
-            options={[
-              { value: "smart", label: "每日推荐" },
-              { value: "chunks", label: "专练收藏" },
-              { value: "random", label: "随机刷句" },
-            ]}
-            onChange={(next) => {
-              const s = next as PracticeSourceFilter;
-              if (s === sourceFilter) return;
-              setSourceFilter(s);
-              switchSettings(directionMode, s);
-            }}
-          /> : <span />}
-          <span
-            className="col-span-2 inline-flex h-9 items-center justify-center rounded-xl px-3 text-xs font-semibold zen-tnum sm:col-span-1"
-            style={{ background: c.inputBg, color: c.accent }}
-          >
-            已答 {attempts.length} 题
-          </span>
-        </div>
-      </EnglishPageHeader>
+        aside={
+          <div className="flex items-center gap-2">
+            <span
+              className="inline-flex h-9 items-center justify-center rounded-xl px-3 text-xs font-semibold zen-tnum"
+              style={{ background: c.inputBg, color: c.accent }}
+            >
+              已答 {attempts.length} 题
+            </span>
+            <Button
+              type="button"
+              variant="secondary"
+              c={c}
+              aria-haspopup="dialog"
+              aria-expanded={settingsOpen}
+              onClick={() => setSettingsOpen(true)}
+              className="!h-9 !min-h-0 !rounded-xl !px-3 !text-xs font-semibold"
+            >
+              设置
+            </Button>
+          </div>
+        }
+      />
+
 
       <div className="flex w-full flex-col gap-3 sm:gap-4">
         {aiMode && (
@@ -493,17 +461,8 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             >
               {prompt}
             </p>
-            <p className="mt-4 text-xs" style={{ color: c.fgMuted }}>
-              {current.direction === "en2zh" ? "用中文复述这句话的意思" : "用英文把这句话写出来"}
-            </p>
-            {activeAiExercise?.hint && !evaluation && (
-              <label className="mt-3 inline-flex items-center gap-2 text-xs cursor-pointer" style={{ color: c.fgSub }}>
-                <input type="checkbox" checked={showHint} onChange={(event) => setShowHint(event.target.checked)} />
-                显示提示
-              </label>
-            )}
             {showHint && activeAiExercise?.hint && !evaluation && (
-              <p className="mt-1.5 text-xs" style={{ color: c.fgMuted }}>提示：{activeAiExercise.hint}</p>
+              <p className="mt-3 text-xs" style={{ color: c.fgMuted }}>提示：{activeAiExercise.hint}</p>
             )}
           </div>
         </Card>
@@ -547,7 +506,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                   </div>
                   <div className="mt-4 flex items-center justify-between gap-3">
                     <p className="text-xs" style={{ color: message ? c.danger : c.fgMuted }}>
-                      {message || "不必追求一次完美，先写出你的版本。"}
+                      {message || ""}
                     </p>
                     <Button
                       type="button"
@@ -578,6 +537,92 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
           )}
         </div>
       </div>
+
+      <Modal c={c} open={settingsOpen} onClose={() => setSettingsOpen(false)} label="翻译设置" maxWidthClassName="max-w-md">
+        <div className="space-y-5">
+          <div className="flex items-center justify-between gap-3">
+            <h3 className="text-base font-semibold" style={{ color: c.fg, fontFamily: "var(--font-serif)" }}>翻译设置</h3>
+            <Button type="button" variant="ghost" c={c} className="!min-h-0 !h-9 !px-2 text-sm" onClick={() => setSettingsOpen(false)}>完成</Button>
+          </div>
+
+          <section className="space-y-2">
+            <p className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>翻译方向</p>
+            <EnglishSegmentedTabs
+              c={c}
+              ariaLabel="翻译方向模式"
+              value={directionMode}
+              onChange={(next) => {
+                const id = next as PracticeDirectionMode;
+                if (id === directionMode) return;
+                setDirectionMode(id);
+                if (!aiMode) switchSettings(id, sourceFilter);
+              }}
+              tabs={[
+                { id: "zh2en", label: "汉译英" },
+                { id: "en2zh", label: "英译汉" },
+                { id: "mixed", label: "混合" },
+              ]}
+            />
+          </section>
+
+          <section className="space-y-2">
+            <p className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>出题方式</p>
+            <div className="grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                className="min-h-11 rounded-xl px-3 text-sm font-medium cursor-pointer"
+                style={aiMode ? { background: c.accent, color: "#fff" } : { background: c.inputBg, color: c.fg }}
+                onClick={() => { if (!aiMode) toggleAiMode(); }}
+              >
+                AI 出题
+              </button>
+              <button
+                type="button"
+                className="min-h-11 rounded-xl px-3 text-sm font-medium cursor-pointer"
+                style={!aiMode ? { background: c.accent, color: "#fff" } : { background: c.inputBg, color: c.fg }}
+                onClick={() => { if (aiMode) toggleAiMode(); }}
+              >
+                自选
+              </button>
+            </div>
+            {!aiMode && (
+              <div className="pt-1">
+                <SelectDropdown
+                  c={c}
+                  value={sourceFilter}
+                  ariaLabel="选择语料来源"
+                  className="min-w-0 w-full"
+                  buttonClassName="!h-11 !min-h-0 !w-full !rounded-xl !text-sm"
+                  options={[
+                    { value: "smart", label: "每日推荐" },
+                    { value: "chunks", label: "专练收藏" },
+                    { value: "random", label: "随机刷句" },
+                  ]}
+                  onChange={(next) => {
+                    const s = next as PracticeSourceFilter;
+                    if (s === sourceFilter) return;
+                    setSourceFilter(s);
+                    switchSettings(directionMode, s);
+                  }}
+                />
+              </div>
+            )}
+          </section>
+
+          <section className="space-y-2">
+            <p className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>显示</p>
+            <label className="flex min-h-11 items-center justify-between gap-3 rounded-xl px-3 cursor-pointer" style={{ background: c.inputBg }}>
+              <span className="text-sm" style={{ color: c.fg }}>显示提示</span>
+              <input
+                type="checkbox"
+                checked={showHint}
+                onChange={(event) => setShowHint(event.target.checked)}
+                className="size-4"
+              />
+            </label>
+          </section>
+        </div>
+      </Modal>
     </div>
   );
 }

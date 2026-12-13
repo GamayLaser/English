@@ -19,11 +19,18 @@ const STATS: Array<{ value: string; unit: string; label: string; note: string }>
   { value: "4,527", unit: "条", label: "分级单词与词组", note: "92 个主题分类 · 另有 9,259 条情境句子" },
 ];
 
-
 const ANDROID_APK_URL = "https://riverains.top/api/app-updates/releases/Cadence-1.3.10.apk";
 const ANDROID_APK_VERSION = "1.3.10";
 
-const MODULES: Array<{ id: string; tag: string; title: string; lead: string; points: string[]; icon: ReactNode }> = [
+const MODULES: Array<{
+  id: string;
+  tag: string;
+  title: string;
+  lead: string;
+  points: string[];
+  icon: ReactNode;
+  shot: string;
+}> = [
   {
     id: "novel",
     tag: "分级小说精读",
@@ -31,6 +38,7 @@ const MODULES: Array<{ id: string; tag: string; title: string; lead: string; poi
     lead: "6 册小说按难度一级一级往上走，专门给成人零基础一条能爬的坡。1,047 章原文和朗读对齐，读到哪听到哪，下次接着来。",
     points: ["打开单句循环，点哪句就反复听哪句，想换句就点下一句", "沉浸模式只留正文和声音，适合长时间读和听", "同一章既能阅读，也能直接当听写材料"],
     icon: ICONS.reading,
+    shot: "/landing/novel.svg",
   },
   {
     id: "podcast",
@@ -39,6 +47,7 @@ const MODULES: Array<{ id: string; tag: string; title: string; lead: string; poi
     lead: "365 集 EnglishPod 与 120 集精选播客，每一句都有中英对照与时间轴，听不清的地方点一下就回放。",
     points: ["对话与讲解分开练，先听懂再精学", "中文译文一键显隐，逼自己先用耳朵", "后台播放，通勤路上也能刷完一集"],
     icon: ICONS.podcasts,
+    shot: "/landing/podcast.svg",
   },
   {
     id: "lai",
@@ -47,6 +56,7 @@ const MODULES: Array<{ id: string; tag: string; title: string; lead: string; poi
     lead: "赖世雄美语 364 课，从入门、初级、中级到进阶，课程目录与学习进度一目了然。",
     points: ["课文与音频同步，逐句点读", "已完成课程自动标记", "适合打基础与系统复习语法表达"],
     icon: ICONS.listening,
+    shot: "/landing/lai.svg",
   },
   {
     id: "shows",
@@ -55,6 +65,7 @@ const MODULES: Array<{ id: string; tag: string; title: string; lead: string; poi
     lead: "111 部/集影视内容配精确对齐的双语字幕：82 集 VOA Let's Learn English 课程、22 集美剧与 7 部经典电影。",
     points: ["字幕逐句可点，跳到这一句的原声", "一句话反复听，直到听清每个连读", "生词带着剧情语境进入复习"],
     icon: ICONS.shows,
+    shot: "/landing/shows.svg",
   },
   {
     id: "vocab",
@@ -63,14 +74,16 @@ const MODULES: Array<{ id: string; tag: string; title: string; lead: string; poi
     lead: "4,527 条单词与词组（92 个主题分类）加 9,259 条覆盖 16 个生活场景的情境句子，全部以 100 分制标注难度，从你能学会的那一档开始。",
     points: ["今日待复习队列，按遗忘规律安排", "生词可回跳到原文出处，带着句子复习", "收藏、错题、学习报告集中管理"],
     icon: ICONS.word,
+    shot: "/landing/vocab.svg",
   },
   {
     id: "ai",
     tag: "翻译与写作 · AI 出题",
     title: "练你刚好需要练的那一题",
     lead: "AI 根据你的能力水平、做过的题和错题，生成难度匹配的翻译与写作练习，并给出逐句批改反馈。",
-    points: ["按你现在的水平出题，不会一上来就超纲", "提示默认关掉，想看的时候再勾上", "错题自动回来，对照批改看清每一处"],
+    points: ["按你现在的水平出题，不会一上来就超纲", "提示默认关掉，可在设置里打开", "错题自动回来，对照批改看清每一处"],
     icon: ICONS.practice,
+    shot: "/landing/ai.svg",
   },
 ];
 
@@ -120,62 +133,26 @@ function CheckIcon() {
   );
 }
 
-/** A faithful, static rendering of the reader: bilingual cues, timeline and the right-hand action rail. */
-function ProductPreview() {
-  const cues = [
-    { t: "00:41", en: "I've been meaning to ask you something.", zh: "我一直想问你一件事。", active: false },
-    { t: "00:44", en: "Would you mind if I borrowed your notes?", zh: "你介意我借一下你的笔记吗？", active: true },
-    { t: "00:48", en: "Not at all. Help yourself.", zh: "一点也不介意，你随便用。", active: false },
-  ];
-  const rail = ["单句循环", "上一句", "下一句", "1.0×", "译文"];
+function ProductShot({ src, alt }: { src: string; alt: string }) {
   return (
     <div className="relative">
-      <div aria-hidden="true" className="pointer-events-none absolute -inset-y-6 inset-x-0 sm:-inset-10 rounded-[40px] opacity-70 blur-2xl" style={{ background: "radial-gradient(60% 60% at 70% 30%, var(--accent-soft-strong), transparent 70%), radial-gradient(50% 50% at 20% 80%, var(--accent-secondary-soft), transparent 70%)" }} />
-      <div className="relative rounded-[22px] overflow-hidden" style={{ background: "var(--bg-elevated)", border: "1px solid var(--border-subtle)", boxShadow: "var(--shadow-book)" }}>
-        <div className="flex items-center justify-between gap-2 px-3 sm:px-4 py-3 border-b" style={{ borderColor: "var(--border-subtle)" }}>
-          <div className="flex items-center gap-2 min-w-0">
-            <span className="inline-grid size-7 shrink-0 place-items-center rounded-lg" style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}>{ICONS.podcasts}</span>
-            <div className="min-w-0">
-              <p className="text-[12.5px] sm:text-[13px] font-semibold leading-snug sm:truncate" style={{ color: "var(--text-primary)" }}>EnglishPod · <span className="whitespace-nowrap">Borrowing Notes</span></p>
-              <p className="text-[11px]" style={{ color: "var(--text-muted)" }}>双语字幕 · 句级时间轴</p>
-            </div>
-          </div>
-          <span className="shrink-0 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold zen-tnum" style={{ background: "var(--accent-secondary-soft)", color: "var(--accent-secondary)" }}>难度 42 / 100</span>
-        </div>
-        <div className="flex">
-          <div className="flex-1 min-w-0 p-4 sm:p-5 space-y-3">
-            {cues.map((cue) => (
-              <div key={cue.t} className="rounded-xl px-3 py-2.5 transition-colors" style={cue.active ? { background: "var(--accent-soft)", boxShadow: "inset 3px 0 0 var(--accent-primary)" } : undefined}>
-                <div className="flex items-baseline gap-2">
-                  <span className="text-[11px] zen-tnum shrink-0" style={{ color: "var(--text-muted)" }}>{cue.t}</span>
-                  <p className="text-[14.5px] sm:text-[15px] leading-snug" style={{ fontFamily: "var(--font-reading)", color: "var(--text-primary)" }}>
-                    {cue.active ? (
-                      <>Would you mind if I <span className="rounded px-0.5" style={{ background: "var(--accent-secondary-soft)", color: "var(--accent-secondary)", textDecoration: "underline", textUnderlineOffset: 3 }}>borrowed</span> your notes?</>
-                    ) : cue.en}
-                  </p>
-                </div>
-                <p className="mt-1 pl-[42px] text-[12.5px]" style={{ color: "var(--text-secondary)" }}>{cue.zh}</p>
-              </div>
-            ))}
-            <div className="ml-[42px] rounded-xl p-3 text-[12.5px] leading-relaxed" style={{ background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}>
-              <p><strong style={{ color: "var(--text-primary)" }}>borrow</strong> <span style={{ color: "var(--text-muted)" }}>/ˈbɑːroʊ/ v.</span></p>
-              <p style={{ color: "var(--text-secondary)" }}>借（入）；已加入今日待复习 · 可回跳原句</p>
-            </div>
-            <div className="pt-1">
-              <div className="h-1.5 rounded-full overflow-hidden" style={{ background: "var(--bg-subtle)" }}>
-                <div className="h-full rounded-full" style={{ width: "38%", background: "var(--accent-primary)" }} />
-              </div>
-              <div className="mt-1.5 flex justify-between text-[11px] zen-tnum" style={{ color: "var(--text-muted)" }}><span>00:44</span><span>单句循环中 · 第 2 遍</span><span>01:56</span></div>
-            </div>
-          </div>
-          <div className="w-[64px] sm:w-[72px] shrink-0 border-l py-4 flex flex-col items-center gap-2" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }} aria-label="右侧快捷操作栏示意">
-            {rail.map((label, i) => (
-              <span key={label} className="w-[52px] sm:w-[58px] rounded-xl py-2 text-center text-[11px] font-medium leading-tight" style={i === 0 ? { background: "var(--accent-primary)", color: "var(--accent-on-primary)" } : { background: "var(--bg-subtle)", color: "var(--text-secondary)" }}>
-                {label}
-              </span>
-            ))}
-          </div>
-        </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -inset-y-6 inset-x-0 sm:-inset-10 rounded-[40px] opacity-70 blur-2xl"
+        style={{
+          background:
+            "radial-gradient(60% 60% at 70% 30%, var(--accent-soft-strong), transparent 70%), radial-gradient(50% 50% at 20% 80%, var(--accent-secondary-soft), transparent 70%)",
+        }}
+      />
+      <div
+        className="relative overflow-hidden rounded-[22px]"
+        style={{
+          background: "var(--bg-elevated)",
+          border: "1px solid var(--border-subtle)",
+          boxShadow: "var(--shadow-book)",
+        }}
+      >
+        <img src={src} alt={alt} width={960} height={720} className="block h-auto w-full" decoding="async" />
       </div>
     </div>
   );
@@ -216,7 +193,6 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
       </header>
 
       <main id="top">
-        {/* Hero */}
         <section className="mx-auto max-w-[1180px] px-4 sm:px-6 pt-10 sm:pt-16 lg:pt-20 pb-14 sm:pb-20 grid lg:grid-cols-[1.05fr_1fr] xl:grid-cols-[1.1fr_1fr] gap-10 lg:gap-14 items-center">
           <div className="zen-page-enter">
             <p className="inline-flex items-center gap-2 rounded-full px-3 py-1 text-[12.5px] font-medium" style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}>
@@ -245,10 +221,9 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
               ))}
             </ul>
           </div>
-          <ProductPreview />
+          <ProductShot src="/landing/hero.svg" alt="Cadence 精读界面截图：双语字幕、单句循环与右侧操作栏" />
         </section>
 
-        {/* Real content scale */}
         <section aria-label="内容规模" className="border-y" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
           <div className="mx-auto max-w-[1180px] px-4 sm:px-6 py-10 sm:py-12">
             <p className="text-center text-[13px]" style={{ color: "var(--text-muted)" }}>平台现有学习内容（按实际收录统计）</p>
@@ -260,7 +235,7 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
                     <span className="text-[30px] sm:text-[34px] font-semibold zen-tnum tracking-tight" style={{ fontFamily: "var(--font-serif)", color: "var(--accent-primary)" }}>{s.value}</span>
                     <span className="ml-1 text-[13px]" style={{ color: "var(--text-secondary)" }}>{s.unit}</span>
                     <p className="mt-1 text-[14px] font-medium" style={{ color: "var(--text-primary)" }}>{s.label}</p>
-                    <p className="mt-0.5 text-[12.5px] leading-snug" style={{ color: "var(--text-muted)" }}>{s.note}</p>
+                    <p className="mt-0.5 text-[12.5px]" style={{ color: "var(--text-muted)" }}>{s.note}</p>
                   </dd>
                 </div>
               ))}
@@ -268,47 +243,28 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
           </div>
         </section>
 
-        {/* Pain vs solution */}
         <section id="why" className="scroll-mt-20 mx-auto max-w-[1180px] px-4 sm:px-6 py-16 sm:py-24">
-          <SectionHeading center eyebrow="为什么选 Cadence" title="不是学得不够多，而是学的方式断了线" lead="背单词软件只给你孤立的词，刷剧只给你一闪而过的字幕。英语真正长在“听懂一句、用出一句”的反复里。" />
-          <div className="mt-10 sm:mt-12 grid md:grid-cols-2 gap-4 sm:gap-5">
-            <div className="rounded-2xl p-6 sm:p-7" style={{ background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}>
-              <p className="text-[13px] font-semibold tracking-wide" style={{ color: "var(--text-muted)" }}>常见的学习方式</p>
-              <ul className="mt-4 space-y-4">
-                {[
-                  ["背单词软件", "词与语境脱节，认识却不会用，几天就忘。"],
-                  ["直接刷美剧", "字幕一闪而过，听不清的地方只能拖进度条乱找。"],
-                  ["零散的听力材料", "没有译文、没有时间轴，卡住了就只能放弃。"],
-                  ["只输入不输出", "看了很多，写一句、译一句时还是卡壳。"],
-                ].map(([title, body]) => (
-                  <li key={title} className="flex gap-3">
-                    <span className="mt-1.5 size-2 rounded-full shrink-0" style={{ background: "var(--border-strong)" }} />
-                    <div><p className="text-[15px] font-medium">{title}</p><p className="mt-0.5 text-[14px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>{body}</p></div>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="rounded-2xl p-6 sm:p-7" style={{ background: "var(--accent-soft)", border: "1px solid var(--accent-soft-strong)" }}>
-              <p className="text-[13px] font-semibold tracking-wide" style={{ color: "var(--accent-primary)" }}>Cadence 的做法</p>
-              <ul className="mt-4 space-y-4">
-                {[
-                  ["原声精听 + 点句循环", "每一句都有时间轴，听不清就单句反复，直到听清连读。"],
-                  ["即点即查", "不认识的词点一下就有释义，顺手收进生词本。"],
-                  ["语境生词复习", "到期的词带着原句回来，一键回跳到出处再听一遍。"],
-                  ["同一份材料，读或听写", "分级小说从最容易的一册往上爬。打开译文才出现中文，盖住文字就能当听写。"],
-                  ["难度跟着你走", "翻译和写作按当前水平出题，提示默认关掉，需要时再勾选。"],
-                ].map(([title, body]) => (
-                  <li key={title} className="flex gap-3">
-                    <span style={{ color: "var(--accent-primary)" }}><CheckIcon /></span>
-                    <div><p className="text-[15px] font-medium">{title}</p><p className="mt-0.5 text-[14px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>{body}</p></div>
-                  </li>
-                ))}
-              </ul>
-            </div>
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+            <SectionHeading eyebrow="为什么选 Cadence" title="不是又一个词书 App，而是一套能坚持下来的精学闭环" lead="把「听不懂」拆成一句一句，把「背了就忘」变成带着语境回来复习，再把学过的内容用翻译和写作检验。" />
+            <ul className="space-y-5">
+              {[
+                ["真实材料，不是编造例句", "小说、播客、课程和影视都是完整语料，学到的句子能在真实场景里再遇到。"],
+                ["单句循环，听清为止", "点哪句就循环哪句，右侧快捷栏单手可及，不用反复拖进度条。"],
+                ["进度与生词全局同步", "手机和电脑登录同一账号，阅读位置、收藏、错题和练习记录都会跟着走。"],
+                ["输出检验输入", "翻译与写作按你当前水平出题，错题回来对照批改，形成完整闭环。"],
+              ].map(([title, body]) => (
+                <li key={title} className="flex gap-3">
+                  <span style={{ color: "var(--accent-primary)" }}><CheckIcon /></span>
+                  <div>
+                    <p className="text-[15px] font-medium">{title}</p>
+                    <p className="mt-0.5 text-[14px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>{body}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
-        {/* Modules */}
         <section id="modules" className="scroll-mt-20 border-t" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
           <div className="mx-auto max-w-[1180px] px-4 sm:px-6 py-16 sm:py-24">
             <SectionHeading eyebrow="核心模块" title="六大模块，覆盖从输入到输出的每一步" lead="同一套精学交互贯穿所有内容：句级时间轴、即点即查、右侧快捷操作栏、进度与生词全局同步。" />
@@ -330,7 +286,7 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
                 );
               })}
             </div>
-            <div role="tabpanel" className="mt-6 grid lg:grid-cols-[1.1fr_1fr] gap-5">
+            <div role="tabpanel" className="mt-6 grid lg:grid-cols-[0.95fr_1.15fr] gap-6 lg:gap-8 items-start">
               <div className="rounded-2xl p-6 sm:p-8" style={{ background: "var(--bg-elevated)", border: "1px solid var(--border-subtle)", boxShadow: "var(--shadow-card)" }}>
                 <p className="text-[13px] font-semibold" style={{ color: "var(--accent-secondary)" }}>{module.tag}</p>
                 <h3 className="mt-2 text-[22px] sm:text-[26px] leading-snug font-semibold" style={{ fontFamily: "var(--font-serif)" }}>{module.title}</h3>
@@ -341,26 +297,11 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
                   ))}
                 </ul>
               </div>
-              <div className="grid grid-cols-2 gap-3 content-start">
-                {MODULES.map((m) => (
-                  <button
-                    key={m.id}
-                    type="button"
-                    onClick={() => setActiveModule(m.id)}
-                    className="text-left rounded-2xl p-4 transition-all cursor-pointer zen-card-hover"
-                    style={{ background: m.id === module.id ? "var(--accent-soft)" : "var(--bg-canvas)", border: `1px solid ${m.id === module.id ? "var(--accent-soft-strong)" : "var(--border-subtle)"}` }}
-                  >
-                    <span className="inline-grid size-9 place-items-center rounded-xl" style={{ background: "var(--bg-surface)", color: "var(--accent-primary)" }}>{m.icon}</span>
-                    <p className="mt-3 text-[14px] font-semibold leading-snug">{m.tag}</p>
-                    <p className="mt-1 text-[12.5px] leading-snug" style={{ color: "var(--text-muted)" }}>{m.title}</p>
-                  </button>
-                ))}
-              </div>
+              <ProductShot src={module.shot} alt={`${module.tag}界面截图`} />
             </div>
           </div>
         </section>
 
-        {/* Learning loop */}
         <section id="loop" className="scroll-mt-20 mx-auto max-w-[1180px] px-4 sm:px-6 py-16 sm:py-24">
           <SectionHeading center eyebrow="学习闭环" title="四步沉浸式闭环，让每一分钟都算数" />
           <ol className="mt-10 sm:mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -377,7 +318,6 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
           </ol>
         </section>
 
-        {/* Downloads · Android */}
         <section id="downloads" className="scroll-mt-20 border-y" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
           <div className="mx-auto max-w-[1180px] px-4 sm:px-6 py-16 sm:py-24">
             <SectionHeading
@@ -430,58 +370,9 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
                 </div>
               </div>
             </div>
-
-            <div className="mt-10 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-              <div>
-                <SectionHeading eyebrow="移动优先体验" title="为碎片时间而设计" lead="地铁上、排队时、睡前十分钟，打开就能接着上一句继续。" />
-                <div className="mt-8 grid sm:grid-cols-2 gap-4">
-                  {[
-                    ["右侧单手快捷操作栏", "循环、上一句、下一句、倍速、译文，拇指可及，不挡文本。"],
-                    ["离线下载", "提前下载音视频，没网也能完整学习。"],
-                    ["后台播放", "锁屏、切到别的 App，听力不中断。"],
-                    ["跨设备云端同步", "手机上听到哪，电脑上就从哪继续。"],
-                  ].map(([title, body]) => (
-                    <div key={title} className="rounded-2xl p-5" style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-subtle)" }}>
-                      <p className="text-[15px] font-semibold">{title}</p>
-                      <p className="mt-1.5 text-[14px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>{body}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-              <div className="flex justify-center">
-                <div className="w-[260px] sm:w-[280px] rounded-[38px] p-2.5" style={{ background: "var(--text-primary)", boxShadow: "var(--shadow-book)" }}>
-                  <div className="rounded-[30px] overflow-hidden" style={{ background: "var(--bg-canvas)" }}>
-                    <div className="h-7 flex items-center justify-center"><span className="h-1.5 w-16 rounded-full" style={{ background: "var(--border-strong)" }} /></div>
-                    <div className="px-3 pb-3">
-                      <p className="text-[11px] font-semibold" style={{ color: "var(--accent-secondary)" }}>分级小说 · 第 3 册</p>
-                      <p className="text-[13px] font-semibold" style={{ fontFamily: "var(--font-serif)" }}>Chapter 12</p>
-                      <div className="mt-2 flex gap-2">
-                        <div className="flex-1 space-y-2 text-[11.5px] leading-snug" style={{ fontFamily: "var(--font-reading)" }}>
-                          <p style={{ color: "var(--text-secondary)" }}>The rain had stopped by the time she reached the station.</p>
-                          <p className="rounded-lg p-1.5" style={{ background: "var(--accent-soft)", color: "var(--text-primary)" }}>She paused, wondering whether he would still be waiting.</p>
-                          <p style={{ color: "var(--text-secondary)" }}>A train pulled in, and the platform filled with noise.</p>
-                          <p style={{ color: "var(--text-muted)" }}>她停下脚步，想着他是否还在等。</p>
-                        </div>
-                        <div className="w-10 flex flex-col gap-1.5">
-                          {["循环", "上句", "下句", "1.0×", "译"].map((l, i) => (
-                            <span key={l} className="rounded-lg py-1.5 text-center text-[11px] font-medium" style={i === 0 ? { background: "var(--accent-primary)", color: "var(--accent-on-primary)" } : { background: "var(--bg-subtle)", color: "var(--text-secondary)" }}>{l}</span>
-                          ))}
-                        </div>
-                      </div>
-                      <div className="mt-3 rounded-xl p-2 flex items-center gap-2" style={{ background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}>
-                        <span className="inline-grid size-7 place-items-center rounded-full text-[11px]" style={{ background: "var(--accent-primary)", color: "var(--accent-on-primary)" }}>❚❚</span>
-                        <div className="flex-1"><div className="h-1 rounded-full" style={{ background: "var(--bg-subtle)" }}><div className="h-1 w-1/2 rounded-full" style={{ background: "var(--accent-primary)" }} /></div></div>
-                        <span className="text-[11px]" style={{ color: "var(--text-muted)" }}>已下载</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </section>
 
-        {/* FAQ */}
         <section id="faq" className="scroll-mt-20 mx-auto max-w-[860px] px-4 sm:px-6 py-16 sm:py-24">
           <SectionHeading center eyebrow="常见问题" title="开始之前，你可能想知道" />
           <div className="mt-10 space-y-3">
@@ -497,7 +388,6 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
           </div>
         </section>
 
-        {/* Closing CTA */}
         <section className="px-4 sm:px-6 pb-16 sm:pb-24">
           <div className="mx-auto max-w-[1180px] rounded-[28px] px-6 py-12 sm:py-16 text-center" style={{ background: "var(--accent-primary)", color: "var(--accent-on-primary)" }}>
             <h2 className="text-[26px] sm:text-[34px] leading-tight font-semibold" style={{ fontFamily: "var(--font-serif)" }}>今天，从听懂一句开始。</h2>

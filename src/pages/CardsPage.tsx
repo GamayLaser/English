@@ -484,61 +484,59 @@ const SentenceCardItem = memo(function SentenceCardItem({
   const translation = getSentenceTranslation(item);
   return (
     <article className="sentence-card">
-      <div className="sentence-headline">
-        <h3 className="sentence-target" lang="en">
-          {item.word}
-        </h3>
-        <div className="sentence-tools">
-          <DifficultyBadge score={item.difficultyScore} />
-          <span
-            className="rounded-md px-1.5 py-0.5 text-[11px] font-medium tabular-nums shrink-0"
-            style={{
-              background: attemptCount > 0 ? "var(--accent-dim)" : "var(--input-bg, rgba(128,128,128,0.12))",
-              color: attemptCount > 0 ? "var(--accent-primary)" : "var(--fg-muted)",
-            }}
-            title={`翻译训练已练习 ${attemptCount} 次`}
-          >
-            练 {attemptCount} 次
-          </span>
-          <button
-            type="button"
-            className="vocab-audio-btn relative"
-            onPointerDown={() => {
-              if (item.audioUrl) preloadVocabEntryAudio(item);
-            }}
-            onClick={() => playVocabEntryAudio(item, 1)}
-            aria-label={item.audioUrl ? "朗读句子（真人原声）" : "朗读句子（浏览器语音）"}
-            title={item.audioUrl ? "真人原声朗读" : "浏览器语音朗读"}
-          >
-            <SpeakerSvg size={15} />
-            {!item.audioUrl && (
-              <span
-                className="absolute -top-0.5 -right-0.5 size-2 rounded-full bg-emerald-500 ring-1 ring-white/80"
-                aria-hidden="true"
-              />
-            )}
-          </button>
-          <button
-            type="button"
-            className={`vocab-action-btn ${isBookmarked ? "bookmarked" : ""}`}
-            onClick={() => onToggleBookmark(item.id)}
-            title="收藏"
-          >
-            <BookmarkSvg filled={isBookmarked} />
-          </button>
-          <button
-            type="button"
-            className={`vocab-action-btn ${isMastered ? "mastered" : ""}`}
-            onClick={() => onToggleMastered(item.id)}
-            title="标记掌握"
-          >
-            <MasteredSvg />
-          </button>
-        </div>
-      </div>
+      <h3 className="sentence-target" lang="en">
+        {item.word}
+      </h3>
       {showZh && translation && (
-        <p className="sentence-definition mt-2" lang="zh-CN">{translation}</p>
+        <p className="sentence-definition" lang="zh-CN">{translation}</p>
       )}
+      <div className="sentence-tools">
+        <DifficultyBadge score={item.difficultyScore} />
+        <span
+          className="rounded-md px-1.5 py-0.5 text-[11px] font-medium tabular-nums shrink-0"
+          style={{
+            background: attemptCount > 0 ? "var(--accent-dim)" : "var(--input-bg, rgba(128,128,128,0.12))",
+            color: attemptCount > 0 ? "var(--accent-primary)" : "var(--fg-muted)",
+          }}
+          title={"翻译训练已练习 " + attemptCount + " 次"}
+        >
+          练 {attemptCount} 次
+        </span>
+        <button
+          type="button"
+          className="vocab-audio-btn relative"
+          onPointerDown={() => {
+            if (item.audioUrl) preloadVocabEntryAudio(item);
+          }}
+          onClick={() => playVocabEntryAudio(item, 1)}
+          aria-label={item.audioUrl ? "朗读句子（真人原声）" : "朗读句子（浏览器语音）"}
+          title={item.audioUrl ? "真人原声朗读" : "浏览器语音朗读"}
+        >
+          <SpeakerSvg size={15} />
+          {!item.audioUrl && (
+            <span
+              className="absolute -top-0.5 -right-0.5 size-2 rounded-full bg-emerald-500 ring-1 ring-white/80"
+              aria-hidden="true"
+            />
+          )}
+        </button>
+        <button
+          type="button"
+          className={"vocab-action-btn " + (isBookmarked ? "bookmarked" : "")}
+          onClick={() => onToggleBookmark(item.id)}
+          title="收藏"
+        >
+          <BookmarkSvg filled={isBookmarked} />
+        </button>
+        <button
+          type="button"
+          className={"vocab-action-btn " + (isMastered ? "mastered" : "")}
+          onClick={() => onToggleMastered(item.id)}
+          title="标记掌握"
+        >
+          <MasteredSvg />
+        </button>
+      </div>
     </article>
   );
 });
@@ -985,6 +983,43 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
             )}
           </div>
         </div>
+
+        {/* Active filters as removable chips */}
+        {(searchQuery || activeFilter !== "all" || difficultyFilter !== "all" || sentenceTopic || (mode === "sentence" && showSentenceZh) || currentCategory !== "all") && (
+          <div className="flex flex-wrap items-center gap-1.5 px-0.5" aria-label="当前筛选">
+            {searchQuery && (
+              <button type="button" className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setSearchQuery("")}>
+                搜索「{searchQuery}」 <span aria-hidden="true">×</span>
+              </button>
+            )}
+            {currentCategory !== "all" && (
+              <button type="button" className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setCurrentCategory("all")}>
+                {categories.find((cat) => cat.id === currentCategory)?.nameZh || categories.find((cat) => cat.id === currentCategory)?.nameEn || currentCategory} <span aria-hidden="true">×</span>
+              </button>
+            )}
+            {activeFilter !== "all" && (
+              <button type="button" className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setActiveFilter("all")}>
+                {STATUS_FILTERS.find((item) => item.id === activeFilter)?.label ?? activeFilter} <span aria-hidden="true">×</span>
+              </button>
+            )}
+            {difficultyFilter !== "all" && (
+              <button type="button" className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setDifficultyFilter("all")}>
+                {DIFFICULTY_FILTERS.find((item) => item.id === difficultyFilter)?.label ?? difficultyFilter} <span aria-hidden="true">×</span>
+              </button>
+            )}
+            {sentenceTopic && (
+              <button type="button" className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setSentenceTopic("")}>
+                {sentenceTopic} <span aria-hidden="true">×</span>
+              </button>
+            )}
+            {mode === "sentence" && showSentenceZh && (
+              <button type="button" className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setShowSentenceZh(false)}>
+                显示中文 <span aria-hidden="true">×</span>
+              </button>
+            )}
+          </div>
+        )}
+
         {/* Cards Viewport */}
         {loading ? (
           <div className="py-20 text-center type-secondary" style={{ color: c.fgMuted }}>

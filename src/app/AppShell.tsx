@@ -349,7 +349,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
                   items={group.items}
                   active={groupActive}
                   open={openGroup === group.title}
-                  badge={group.title === "我的" ? stats.wrongPending : 0}
+                  badge={0}
                   onToggle={() => setOpenGroup((current) => (current === group.title ? null : group.title))}
                   onClose={() => setOpenGroup(null)}
                 />
@@ -446,60 +446,34 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
             />
             <nav
               aria-label="全站导航"
-              className="relative mx-3 mt-2 max-h-[calc(100dvh-72px)] overflow-y-auto rounded-2xl p-4 shadow-xl zen-card space-y-4"
+              className="relative mx-3 mt-2 max-h-[calc(100dvh-72px)] overflow-y-auto rounded-2xl p-3 shadow-xl zen-card space-y-3"
               style={{ background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}
             >
-              <div
-                className="flex items-center justify-between rounded-xl px-3 py-2 text-xs"
-                style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
-              >
-                <span className="zen-tnum">已掌握词卡 <strong style={{ color: "var(--accent-primary)" }}>{stats.mastered}</strong></span>
-                <div className="flex items-center gap-2">
-                  {stats.wrongPending > 0 ? (
-                    <span className="zen-tnum" style={{ color: "var(--accent-secondary)" }}>
-                      待复习错题 {stats.wrongPending} 道
-                    </span>
-                  ) : (
-                    <span>今日学习节奏良好</span>
-                  )}
-                </div>
-              </div>
-
               {mobileNavGroups.map((group) => (
-                <div key={group.title} className="space-y-2">
+                <div key={group.title} className="space-y-1">
                   <p
-                    className="px-1 text-[12px] font-semibold tracking-[0.14em] uppercase"
+                    className="px-2 pt-1 text-[11px] font-semibold tracking-[0.14em] uppercase"
                     style={{ color: "var(--text-muted)" }}
                   >
                     {group.title}
                   </p>
-                  <div className="grid grid-cols-3 sm:grid-cols-4 gap-2">
+                  <div className="flex flex-col gap-0.5">
                     {group.items.map((item) => (
                       <NavLink
                         key={item.to}
                         to={item.to}
                         onClick={() => setMobileMenuOpen(false)}
                         className={({ isActive }) =>
-                          `relative flex min-h-0 flex-col items-center justify-center gap-1 rounded-xl px-1 py-2 text-[12px] font-medium transition-colors ${
-                            isActive ? "zen-nav-active" : ""
-                          }`
+`flex min-h-11 items-center gap-3 rounded-xl px-3 text-[14px] font-medium transition-colors ${isActive ? "zen-nav-active" : ""}`
                         }
                         style={({ isActive }) =>
                           isActive
                             ? undefined
-                            : { background: "var(--bg-subtle)", color: "var(--text-secondary)" }
+                            : { color: "var(--text-secondary)" }
                         }
                       >
-                        <span className="shrink-0 opacity-85">{item.icon}</span>
-                        <span className="whitespace-nowrap leading-none">{item.label}</span>
-                        {item.to === "/wrongbook" && stats.wrongPending > 0 && (
-                          <span
-                            className="rounded-full px-1.5 py-0.5 text-[11px] font-semibold zen-tnum leading-none"
-                            style={{ background: "var(--accent-secondary-soft)", color: "var(--accent-secondary)" }}
-                          >
-                            {stats.wrongPending}
-                          </span>
-                        )}
+                        <span className="inline-grid size-8 shrink-0 place-items-center rounded-lg opacity-90" style={{ background: "var(--bg-subtle)" }}>{item.icon}</span>
+                        <span className="truncate leading-none">{item.label}</span>
                       </NavLink>
                     ))}
                   </div>

@@ -207,11 +207,10 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
       c={c}
       eyebrow="WRITING PRACTICE"
       title="写作训练"
-      description={`至少 ${topic.minWords} 词，建议 ${topic.recommendedWords} 词左右；草稿自动保存。`}
       aside={
         <>
           <EnglishButton variant={aiMode ? "primary" : "secondary"} c={c} aria-pressed={aiMode} onClick={toggleAiMode} className="text-xs sm:text-sm">
-            {aiMode ? "AI 自适应出题 ✓" : "AI 自适应出题"}
+            {aiMode ? "AI 出题 ✓" : "AI 出题"}
           </EnglishButton>
           {targetChunks.length > 0 && !aiMode && (
             <EnglishButton
@@ -240,7 +239,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
       <div className="p-3.5 sm:p-5 md:p-6">
         <div>
           <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>
-            {chunkMode ? "CHUNK CHALLENGE · 60–80 WORDS" : activeAiExercise ? "AI TOPIC · 难度 " + activeAiExercise.difficulty + " · " + activeAiExercise.difficultyBand : "TOPIC PROMPT"}
+            {chunkMode ? "收藏造句" : activeAiExercise ? ("AI · 难度 " + activeAiExercise.difficulty) : "题目"}
           </p>
           <h3 className="mt-1 text-base sm:text-lg font-semibold leading-snug" style={{ color: c.fg }}>
             {chunkMode
@@ -252,11 +251,11 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
       </div>
     </Card>
     <Card c={c}>
-      <div className="p-3.5 sm:p-5 md:p-8"><div className="flex items-center justify-between gap-3"><div><h3 className="text-sm sm:text-base font-semibold" style={{ color: c.fg }}>你的作文</h3><p className="mt-0.5 text-xs sm:text-sm hidden sm:block" style={{ color: c.fgMuted }}>完成后可交给 AI 从内容、语法、词汇、结构四维评分。</p></div><span className="text-xs font-medium shrink-0" style={{ color: wordCount >= effectiveMinWords ? c.success : c.fgMuted }}>{wordCount >= effectiveMinWords ? "已达到最低词数" : `还差 ${effectiveMinWords - wordCount} 词`}</span></div>
+      <div className="p-3.5 sm:p-5 md:p-8"><div className="flex items-center justify-between gap-3"><div><h3 className="text-sm sm:text-base font-semibold" style={{ color: c.fg }}>你的作文</h3></div><span className="text-xs font-medium shrink-0" style={{ color: wordCount >= effectiveMinWords ? c.success : c.fgMuted }}>{wordCount >= effectiveMinWords ? "已达到最低词数" : `还差 ${effectiveMinWords - wordCount} 词`}</span></div>
         {targetChunks.length > 0 && (
           <div className="mt-3 sm:mt-4 rounded-xl p-2.5 sm:p-3.5 space-y-2" style={{ background: c.inputBg, border: `1px solid ${c.borderSub}` }}>
             <p className="text-xs font-semibold" style={{ color: c.fgMuted }}>
-              点选插入收藏表达（用上后自动变绿）：
+              收藏表达
             </p>
             <div className="flex flex-wrap gap-1.5 sm:gap-2">
               {targetChunks.map((ch) => {
