@@ -53,7 +53,7 @@ public class BackgroundPlaybackPlugin extends Plugin {
         try { notifyListeners(event, JSObject.fromJSONObject(data)); } catch (org.json.JSONException e) { throw new IllegalStateException(e); }
     }
     @PluginMethod public void setState(PluginCall call) {
-        invoke(call, () -> { JSONObject state = service.mirror(call.getData()); if ("web".equals(state.optString("owner"))) muteWeb(false); return state; });
+        invoke(call, () -> { JSONObject state = service.mirror(call.getData()); if ("web".equals(state.optString("owner")) && !service.handoffPending() && !paused) muteWeb(false); return state; });
     }
     /**
      * First background handoff must pause every web player (including detached novel Audio), wait for
@@ -73,13 +73,18 @@ public class BackgroundPlaybackPlugin extends Plugin {
         } catch (Exception ignored) { return false; }
     }
     private String pauseScript(String id, double fallbackPosition) {
+        // Cover DOM media, off-DOM novel Audio via registry/controller, vocab clips, and speechSynthesis.
         return "(function(){var id=" + JSONObject.quote(id)
             + ";var sample=window.__cadencePauseForNative?window.__cadencePauseForNative(id):null;"
-            + "var list=[].slice.call(document.querySelectorAll('audio,video'));var best=null;"
-            + "for(var i=0;i<list.length;i++){var m=list[i];if(!best||!m.paused)best=m;try{m.pause()}catch(e){}}"
+            + "try{if(window.speechSynthesis)window.speechSynthesis.cancel();}catch(e){}"
+            + "var list=[].slice.call(document.querySelectorAll('audio,video'));"
+            + "try{if(window.__cadenceRegisteredMedia)list=list.concat(window.__cadenceRegisteredMedia()||[]);}catch(e){}"
+            + "var seen=[],best=null;"
+            + "for(var i=0;i<list.length;i++){var m=list[i];if(!m||seen.indexOf(m)>=0)continue;seen.push(m);"
+            + "if(!best||!m.paused)best=m;try{m.pause();m.muted=true;}catch(e){}}"
             + "if(!sample)sample={sessionId:id,position:best?best.currentTime:"
             + fallbackPosition + ",rate:best?best.playbackRate:1,paused:true};"
-            + "sample.paused=!!sample.paused&&list.every(function(m){return m.paused});"
+            + "sample.paused=!!sample.paused&&seen.every(function(m){return m.paused});"
             + "return sample;})()";
     }
     private void handOff(String id, java.util.function.Consumer<JSONObject> done) {
@@ -125,15 +130,26 @@ public class BackgroundPlaybackPlugin extends Plugin {
                         return;
                     }
                     // Pause acknowledgement is not the same as audio-focus release. Keep the WebView
-                    // muted for native ownership, and wait briefly so Chromium can drop focus first.
-                    main.postDelayed(() -> {
+                    // muted, re-pause while Chromium still holds focus, then start ExoPlayer.
+                    final int[] focusAttempts = {0};
+                    final Runnable[] startWhenFocusFree = new Runnable[1];
+                    startWhenFocusFree[0] = () -> {
                         if (finished[0] || service == null) return;
                         if (!id.equals(service.snapshot().optString("sessionId")) || (background && !paused)) { cancelPendingHandoff.run(); return; }
+                        boolean free = service.probeWebFocusReleased();
+                        if (!free && focusAttempts[0]++ < 8) {
+                            if (getBridge() != null && getBridge().getWebView() != null) {
+                                getBridge().getWebView().evaluateJavascript(pauseScript(id, snap.optDouble("position", 0)), ignored -> {});
+                            }
+                            main.postDelayed(startWhenFocusFree[0], 120);
+                            return;
+                        }
                         JSONObject state = service.enter(id);
                         // Stay muted while native owns audio; unmute only when ownership returns to web.
                         if (!"native".equals(state.optString("owner"))) muteWeb(false);
                         complete.accept(state);
-                    }, 180);
+                    };
+                    main.postDelayed(startWhenFocusFree[0], 120);
                 });
             };
             requestPause[0].run();

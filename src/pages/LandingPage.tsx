@@ -20,10 +20,8 @@ const STATS: Array<{ value: string; unit: string; label: string; note: string }>
 ];
 
 
-const ANDROID_APK_URL = "https://riverains.top/api/app-updates/releases/Cadence-1.3.9.apk";
-const ANDROID_APK_VERSION = "1.3.9";
-const WINDOWS_ZIP_URL = "https://riverains.top/downloads/Cadence-0.1.0-win-x64.zip";
-const WINDOWS_ZIP_VERSION = "0.1.0";
+const ANDROID_APK_URL = "https://riverains.top/api/app-updates/releases/Cadence-1.3.10.apk";
+const ANDROID_APK_VERSION = "1.3.10";
 
 const MODULES: Array<{ id: string; tag: string; title: string; lead: string; points: string[]; icon: ReactNode }> = [
   {
@@ -243,7 +241,7 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
               </a>
             </div>
             <ul className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-[13px]" style={{ color: "var(--text-secondary)" }}>
-              {["网页 · Android · Windows", "离线下载 · 后台播放", "多设备进度同步"].map((item) => (
+              {["网页 · Android App", "离线下载 · 后台播放", "多设备进度同步"].map((item) => (
                 <li key={item} className="inline-flex items-center gap-1.5"><span style={{ color: "var(--status-success)" }}><CheckIcon /></span>{item}</li>
               ))}
             </ul>
@@ -379,17 +377,16 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
           </ol>
         </section>
 
-        {/* Downloads · Android + Windows */}
+        {/* Downloads · Android */}
         <section id="downloads" className="scroll-mt-20 border-y" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
           <div className="mx-auto max-w-[1180px] px-4 sm:px-6 py-16 sm:py-24">
             <SectionHeading
               center
               eyebrow="客户端下载"
-              title="Android 扫码安装 · Windows 一键下载"
-              lead="网页随时可用；手机和电脑客户端登录后，进度与生词自动同步。安装包需登录账号后才能进入学习内容。"
+              title="Android 扫码安装"
+              lead="网页随时可用；手机 App 登录后，进度与生词自动同步。安装后需登录账号才能进入学习内容。"
             />
-            <div className="mt-10 sm:mt-12 grid md:grid-cols-2 gap-5 lg:gap-6">
-              {/* Android */}
+            <div className="mt-10 sm:mt-12 mx-auto max-w-2xl">
               <div className="rounded-2xl p-6 sm:p-7 flex flex-col" style={{ background: "var(--bg-elevated)", border: "1px solid var(--border-subtle)", boxShadow: "var(--shadow-card)" }}>
                 <div className="flex items-start justify-between gap-3">
                   <div>
@@ -430,44 +427,6 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
                       ))}
                     </ul>
                   </div>
-                </div>
-              </div>
-
-              {/* Windows */}
-              <div className="rounded-2xl p-6 sm:p-7 flex flex-col" style={{ background: "var(--bg-elevated)", border: "1px solid var(--border-subtle)", boxShadow: "var(--shadow-card)" }}>
-                <div className="flex items-start justify-between gap-3">
-                  <div>
-                    <p className="text-[13px] font-semibold tracking-wide" style={{ color: "var(--accent-secondary)" }}>Windows 桌面版</p>
-                    <h3 className="mt-1 text-[20px] sm:text-[22px] font-semibold" style={{ fontFamily: "var(--font-serif)" }}>点击下载安装包</h3>
-                    <p className="mt-2 text-[14px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>
-                      适用于 Windows 64 位。解压后运行即可，大屏阅读与精听更舒适。打开后需登录账号。
-                    </p>
-                  </div>
-                  <span className="shrink-0 rounded-full px-2.5 py-1 text-[12px] font-semibold" style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}>v{WINDOWS_ZIP_VERSION}</span>
-                </div>
-                <div className="mt-8 flex flex-1 flex-col justify-center gap-4">
-                  <div className="rounded-2xl p-5 flex items-center gap-4" style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-subtle)" }}>
-                    <span className="inline-grid size-12 place-items-center rounded-2xl shrink-0" style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }} aria-hidden="true">
-                      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7.1H3v6Zm8.2 1.2L21 21V12.5H11.2v7.2Zm0-15.4V11H21V3L11.2 4.3Z"/></svg>
-                    </span>
-                    <div className="min-w-0">
-                      <p className="text-[15px] font-semibold">Cadence-0.1.0-win-x64.zip</p>
-                      <p className="mt-0.5 text-[13px]" style={{ color: "var(--text-muted)" }}>约 345 MB · 免安装绿色包</p>
-                    </div>
-                  </div>
-                  <a
-                    href={WINDOWS_ZIP_URL}
-                    className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-5 text-[15px] font-semibold transition-transform active:scale-[0.98]"
-                    style={{ background: "var(--accent-primary)", color: "var(--accent-on-primary)" }}
-                  >
-                    下载 Windows 版
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg>
-                  </a>
-                  <ul className="space-y-1.5 text-[13px]" style={{ color: "var(--text-secondary)" }}>
-                    {["打开后先进入登录页", "与网页、手机进度同步", "本地媒体缓存，听读更稳"].map((t) => (
-                      <li key={t} className="inline-flex items-center gap-1.5"><span style={{ color: "var(--status-success)" }}><CheckIcon /></span>{t}</li>
-                    ))}
-                  </ul>
                 </div>
               </div>
             </div>
