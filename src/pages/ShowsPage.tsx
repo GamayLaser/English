@@ -640,7 +640,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     const item = routeRequestRef.current.take(routeQuery, shows);
     if (item) void selectShow(item);
   }, [routeQuery, shows]);
-  useBackgroundMedia({ source: videoSrc, media: () => videoRef.current,
+  useBackgroundMedia({ source: videoSrc, showVideo: viewMode === "video" || anyFullscreen, media: () => videoRef.current,
     loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
     onRestore: state => { setSpeed(state.rate); setAudioArmed(true); setMediaPlaying(state.playing); } });
 

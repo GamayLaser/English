@@ -1,5 +1,6 @@
 import { navigationIcons as ICONS } from "../components/ui/navigationIcons";
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { appUpdateClient } from "../features/native/appUpdate";
+import { useSyncExternalStore, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import { createPortal } from "react-dom";
 import { NavLink, Outlet, useLocation } from "react-router";
@@ -226,6 +227,10 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
   const location = useLocation();
   const isAdmin = user?.role === "admin";
   const androidApp = isAndroidApp();
+  const update = useSyncExternalStore(appUpdateClient.subscribe, appUpdateClient.getSnapshot);
+  useEffect(() => {
+    if (androidApp && appUpdateClient.getSnapshot().status === "idle") void appUpdateClient.check();
+  }, [androidApp]);
   const navGroups = useMemo(
     () =>
       NAV_GROUPS.map((group) => ({ ...group, items: group.items.filter((item) => (!item.androidOnly || androidApp) && (!user || canAccessPath(user, item.to))) })).filter((group) => group.items.length > 0).map((group) =>
@@ -500,6 +505,11 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
       )}
 
       {/* Main Content */}
+      {androidApp && location.pathname !== "/updates" && ["available", "ready"].includes(update.status) && (
+        <NavLink to="/updates" className="block px-4 py-2 text-center text-sm font-medium" style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}>
+          Cadence {update.release?.versionName} {update.status === "ready" ? "已下载，点击安装" : "可更新，点击查看"}
+        </NavLink>
+      )}
       <main className="flex-1 min-w-0">
         <div
           className="w-full px-3 py-3 sm:px-4 sm:py-4 md:px-7 md:py-6"

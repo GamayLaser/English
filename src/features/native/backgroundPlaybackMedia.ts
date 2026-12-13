@@ -1,12 +1,12 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useLayoutEffect, useRef } from 'react';
 import { Directory, Filesystem } from '@capacitor/filesystem';
 import { isAndroidApp, resolveApiUrl } from './nativeApp';
-import { isNativeActivityPaused, playbackController as controller, reportPlaybackError } from './backgroundPlayback';
+import { BackgroundPlayback, isNativeActivityPaused, playbackController as controller, reportPlaybackError } from './backgroundPlayback';
 import type { PlaybackState, PlaybackTrack } from './backgroundPlaybackController';
 import { loadOfflineCatalog } from '../media/offlineCatalog';
 import { findOfflineMediaRecord, normalizeRemoteKey } from '../media/offlineMediaStore';
 import { resolveMediaUrl } from '../media/mediaUrl';
-export interface BackgroundMediaOptions { source:string; media:()=>HTMLMediaElement|null; loop?:{start:number;end:number}; autoAdvance?:boolean; onRestore?:(state:PlaybackState)=>void }
+export interface BackgroundMediaOptions { source:string; media:()=>HTMLMediaElement|null; loop?:{start:number;end:number}; autoAdvance?:boolean; showVideo?:boolean; onRestore?:(state:PlaybackState)=>void }
 let playbackIntent=0;
 async function playlist(source:string){
  const cached=findOfflineMediaRecord(source);const key=normalizeRemoteKey(cached?.remotePath??source);const catalog=await loadOfflineCatalog();
@@ -21,56 +21,144 @@ async function playlist(source:string){
  }
  const index=tracks.findIndex(i=>normalizeRemoteKey(i.remoteUrl)===key);if(index<0)throw new Error('缓存文件缺失或不完整，请重新下载');return {tracks,index};
 }
-/** Binds existing DOM controls without creating a second media element or autoplaying hydration. */
+
+// Only the page's course element gets this adapter. Never change HTMLMediaElement.prototype,
+// word pronunciation clips, or the browser build. ExoPlayer is the only audio clock.
+function bindControls(m:HTMLMediaElement, options:()=>BackgroundMediaOptions) {
+  const source=options().source;
+  const key=normalizeRemoteKey(findOfflineMediaRecord(source)?.remotePath ?? source);
+  const video=m instanceof HTMLVideoElement;
+  const raw=HTMLMediaElement.prototype;
+  const time=Object.getOwnPropertyDescriptor(raw,'currentTime')!;
+  const rate=Object.getOwnPropertyDescriptor(raw,'playbackRate')!;
+  const originalMute=m.muted;
+  let position=m.currentTime, speed=m.playbackRate, playing=false, ended=false;
+  let pending=false, disposed=false, revision=0, active=false;
+  let lastSample=performance.now(), advancing=false;
+  const matches=(s:PlaybackState)=>s.continuous && s.owner==='native' && key &&
+    normalizeRemoteKey(s.items[s.index]?.remoteUrl??'')===key;
+  const visible=()=>!isNativeActivityPaused() && document.visibilityState==='visible';
+  const clock=()=>position+(advancing?Math.min(0.4,(performance.now()-lastSample)/1000)*speed:0);
+  const emit=(name:string)=>m.dispatchEvent(new Event(name));
+  const command=async(action:string, patch:Partial<Pick<PlaybackState,'position'|'loop'|'rate'>>={})=>{
+    const s=controller.state;
+    if(disposed||!matches(s))return;
+    try {
+      const next=await BackgroundPlayback.control({sessionId:s.sessionId,index:s.index,action,...patch});
+      if(controller.accept(next))sync(next);
+    } catch(error){reportPlaybackError(error);}
+  };
+  function syncPicture(){
+    if(!video)return;
+    // Only the muted picture follows native time. No seek, pause or play is echoed to audio.
+    if(!visible()||!options().showVideo||!active){raw.pause.call(m);return;}
+    if(m.readyState<1)return;
+    if(Math.abs(rate.get!.call(m)-speed)>.01)rate.set!.call(m,speed);
+    if(!m.seeking && Math.abs(time.get!.call(m)-clock())>.18)time.set!.call(m,clock());
+    if(advancing){
+      if(Object.getOwnPropertyDescriptor(raw,'paused')!.get!.call(m))void raw.play.call(m).catch(()=>{});
+    }else raw.pause.call(m);
+  }
+  function sync(s:PlaybackState){
+    if(disposed)return;
+    if(!matches(s)){
+      if(active){
+        active=false; advancing=false; playing=false;
+        syncPicture();emit('pause');
+      }
+      return;
+    }
+    const first=!active, wasPlaying=playing;
+    active=true;position=s.position;lastSample=performance.now();speed=s.rate;
+    playing=s.playing;ended=!!s.ended;advancing=playing&&!s.buffering;
+    syncPicture();
+    if(!visible())return;
+    if(first||playing!==wasPlaying)emit(playing?'play':'pause');
+    options().onRestore?.(s);
+    emit('timeupdate');
+  }
+  async function play(){
+    if(disposed||!visible())return;
+    if(matches(controller.state)&&!controller.state.error){
+      if(!controller.state.playing)await command('play');
+      return;
+    }
+    if(pending)return;
+    pending=true;
+    const intent=++playbackIntent, ticket=++revision, generation=controller.revision;
+    try {
+      const {tracks,index}=await playlist(source);
+      if(disposed||ticket!==revision||intent!==playbackIntent||generation!==controller.revision)return;
+      const {loop,autoAdvance}=options();
+      await controller.startNative(m,tracks,index,{loop,autoAdvance});
+      sync(controller.state);
+    }catch(error){reportPlaybackError(error);throw error;}
+    finally{if(ticket===revision)pending=false;}
+  }
+  function pause(){
+    ++revision;pending=false;
+    if(matches(controller.state))void command('pause');
+  }
+  const wasRunning=!m.paused;
+  raw.pause.call(m);
+  m.muted=true;
+  m.setAttribute('data-native-clock','');
+  Object.defineProperties(m,{
+    play:{configurable:true,value:play},
+    pause:{configurable:true,value:pause},
+    paused:{configurable:true,get:()=>!playing&&!pending},
+    ended:{configurable:true,get:()=>ended},
+    currentTime:{configurable:true,get:clock,set:(value:number)=>{
+      if(!Number.isFinite(value)||value<0)return;
+      position=value;lastSample=performance.now();ended=false;
+      if(active)void command('seek',{position});
+      else if(video&&m.readyState>=1)time.set!.call(m,value);
+    }},
+    playbackRate:{configurable:true,get:()=>speed,set:(value:number)=>{
+      if(!Number.isFinite(value)||value<.25||value>4||Math.abs(speed-value)<.001)return;
+      position=clock();lastSample=performance.now();speed=value;
+      if(active)void command('rate',{rate:value});
+    }}
+  });
+  const update=()=>sync(controller.state);
+  window.addEventListener('background-playback-state',update);
+  document.addEventListener('visibilitychange',update);
+  m.addEventListener('loadedmetadata',update);
+  update();
+  if(wasRunning&&!active)void play().catch(()=>{});
+  return {
+    syncPicture,
+    loop:()=>{if(active)void command('loop',{loop:options().loop});},
+    dispose(){
+      disposed=true;
+      window.removeEventListener('background-playback-state',update);
+      document.removeEventListener('visibilitychange',update);
+      m.removeEventListener('loadedmetadata',update);
+      raw.pause.call(m);
+      for(const name of ['play','pause','paused','ended','currentTime','playbackRate'])Reflect.deleteProperty(m,name);
+      m.removeAttribute('data-native-clock');
+      m.muted=originalMute;
+    }
+  };
+}
+
 export function useBackgroundMedia(options:BackgroundMediaOptions){
- const latest=useRef(options);latest.current=options;
- useEffect(()=>{
-  if(!isAndroidApp()||!options.source)return;
-  let disposed=false;let bound:HTMLMediaElement|null=null;let remove=()=>{};let ticket=0;let restoring=false;
-  const restored=async()=>{
-   const pagePaused=(window as Window&{__cadenceActivityPaused?:boolean}).__cadenceActivityPaused;
-   if(restoring||!controller.canAttach||document.visibilityState!=='visible'||isNativeActivityPaused()||pagePaused)return;
-   const m=latest.current.media();if(!m||m.readyState<1)return;
-   const s=controller.state;const track=s.items[s.index];const record=findOfflineMediaRecord(options.source);const key=normalizeRemoteKey(record?.remotePath??options.source);
-   if(s.owner!=='native'||normalizeRemoteKey(track?.remoteUrl??'')!==key)return;
-   restoring=true;
-   try{if(await controller.attach(m,track.id)){latest.current.onRestore?.(controller.state);m.dispatchEvent(new Event('timeupdate'));}}finally{restoring=false;}
-  };
-  const bind=()=>{
-   const m=latest.current.media();if(m===bound)return;if(bound){void controller.detach(bound,true).catch(reportPlaybackError);remove();}bound=m;if(!m)return;
-   const play=async()=>{
-    if(isNativeActivityPaused()||(window as Window&{__cadenceActivityPaused?:boolean}).__cadenceActivityPaused||document.visibilityState==='hidden'){m.pause();return;}
-    if(restoring)return;const current=++ticket;
-    if(controller.media===m&&controller.state.owner==='web'){await controller.mirror(m,{loop:latest.current.loop,autoAdvance:latest.current.autoAdvance??false});return;}
-    const intent=++playbackIntent;const revision=controller.revision;m.pause();
-    try{const {tracks,index}=await playlist(options.source);if(disposed||current!==ticket||intent!==playbackIntent||revision!==controller.revision)return;await controller.start(m,tracks,index,{loop:latest.current.loop,autoAdvance:latest.current.autoAdvance??false});if(disposed||current!==ticket||intent!==playbackIntent)return;restoring=true;try{await m.play();}finally{restoring=false;}}catch(e){reportPlaybackError(e);}
-   };
-   let lastPositionMirror=0;
-   const mirror=(event:Event)=>{
-    if(restoring||disposed||document.visibilityState==='hidden')return;
-    // Progress ticks must not cross the bridge. Seeks and loops stay on this element.
-    if(event.type==='timeupdate'&&Date.now()-lastPositionMirror<2000)return;
-    lastPositionMirror=Date.now();
-    void controller.mirror(m,{loop:latest.current.loop,autoAdvance:latest.current.autoAdvance??false}).catch(reportPlaybackError);
-   };
-   const onPlay=()=>{void play().catch(reportPlaybackError);};const onReady=()=>{void restored().catch(reportPlaybackError);};
-   m.addEventListener('play',onPlay);for(const e of ['pause','seeked','ratechange','timeupdate'])m.addEventListener(e,mirror);m.addEventListener('loadedmetadata',onReady);
-   remove=()=>{m.removeEventListener('play',onPlay);for(const e of ['pause','seeked','ratechange','timeupdate'])m.removeEventListener(e,mirror);m.removeEventListener('loadedmetadata',onReady);};
-   onReady();if(!m.paused&&controller.media!==m)onPlay();
-  };
-  // Novel audio is created imperatively; the interval also finds a player prepared after metadata arrives.
-  bind();const timer=window.setInterval(bind,100);
-  const syncNative=(event:Event)=>{
-    const s=(event as CustomEvent<PlaybackState>).detail;
-    if(s.owner!=='native')return;
-    const m=latest.current.media();if(!m)return;
-    // Do not seek this element while native audio is playing. A background seek reopens the file and takes focus back.
-    if(!m.paused)m.pause();
-  };
-  const state=()=>{bind();void restored().catch(reportPlaybackError);};
-  window.addEventListener('background-playback-state',syncNative);
-  window.addEventListener('background-playback-state',state);window.addEventListener('background-media-created',bind);
-  return ()=>{disposed=true;++ticket;clearInterval(timer);window.removeEventListener('background-playback-state',syncNative);window.removeEventListener('background-playback-state',state);window.removeEventListener('background-media-created',bind);remove();if(bound)void controller.detach(bound,true).catch(reportPlaybackError);};
- },[options.source]);
- useEffect(()=>{const m=options.media();if(m)void controller.mirror(m,{loop:options.loop,autoAdvance:options.autoAdvance??false}).catch(reportPlaybackError);},[options.loop?.start,options.loop?.end]);
+  const latest=useRef(options);latest.current=options;
+  const controls=useRef<ReturnType<typeof bindControls>|null>(null);
+  useLayoutEffect(()=>{
+    if(!isAndroidApp()||!options.source)return;
+    let bound:HTMLMediaElement|null=null;
+    const bind=()=>{
+      const m=latest.current.media();
+      if(m===bound)return;
+      controls.current?.dispose();
+      bound=m;
+      controls.current=m?bindControls(m,()=>latest.current):null;
+    };
+    bind();
+    const timer=window.setInterval(bind,150);
+    return ()=>{clearInterval(timer);controls.current?.dispose();controls.current=null;};
+  },[options.source]);
+  useEffect(()=>{controls.current?.loop();},[options.loop?.start,options.loop?.end]);
+  useEffect(()=>{controls.current?.syncPicture();},[options.showVideo]);
 }

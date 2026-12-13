@@ -570,7 +570,9 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     return player;
   }, [stopAudio, stopCueAnimationFrame, syncCueFromPlayer]);
 
-  useBackgroundMedia({ autoAdvance: true, source: chapter?.audioUrl ?? "", media: () => audioRef.current ?? (chapterRef.current ? prepareChapterAudio(chapterRef.current) : null), onRestore: (state) => {
+  const loopCue = loopSentence ? chapter?.cues?.[activeCueIndex] : undefined;
+  useBackgroundMedia({ autoAdvance: true,
+    loop: loopCue ? { start: loopCue.startSec, end: loopCue.endSec } : undefined, source: chapter?.audioUrl ?? "", media: () => audioRef.current ?? (chapterRef.current ? prepareChapterAudio(chapterRef.current) : null), onRestore: (state) => {
     hasChapterAudioRef.current = true; setHasChapterAudio(true); seekArmedRef.current = true; setSeekArmed(true); setAudioRate(state.rate); setPlayingAudio(state.playing);
   } });
 

@@ -96,3 +96,25 @@ test('cancelled pause acknowledgement restores its matching foreground player, n
  assert.equal(await c.resumeCancelledHandoff(id),true);assert.equal(m.paused,false);assert.equal(c.media,m);
  c.pauseForHandoff(id);await c.start({...m},[item('b')],0);assert.equal(await c.resumeCancelledHandoff(id),false);assert.equal(c.state.items[0].id,'b');
 });
+test('continuous audio starts native on first play, never asks the page to take over on resume',async()=>{
+ const {c,m,calls,bridge}=fixture();
+ bridge.startNative=async s=>({...s,owner:'native',sequence:7});
+ await c.startNative(m,[item('a'),item('b')],0,{autoAdvance:true});
+ assert.equal(c.state.owner,'native');
+ assert.equal(c.state.position,12);
+ assert.equal(c.state.rate,1.5);
+ assert.equal(c.state.playing,true);
+ const id=c.state.sessionId;
+ await c.detach(m);
+ assert.equal(await c.attach(m,'a'),false);
+ assert.deepEqual(calls,[]);
+ assert.equal(c.state.sessionId,id);
+});
+test('stop cancels a native play still queued for a previous page',async()=>{
+ const {c,m,bridge}=fixture();
+ let started=false;
+ bridge.startNative=async s=>{started=true;return {...s,owner:'native',sequence:1}};
+ await Promise.all([c.startNative(m,[item('a')],0,{}),c.stop()]);
+ assert.equal(started,false);
+ assert.equal(c.state.sessionId,'');
+});

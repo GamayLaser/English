@@ -14,6 +14,7 @@ interface NativeBridge extends PlaybackBridge {
  addListener(event:'appPaused',callback:()=>void):Promise<PluginListenerHandle>;
  addListener(event:'appResumed',callback:(state:PlaybackState)=>void):Promise<PluginListenerHandle>;
  consumeOpenRequest():Promise<{route?:string}>;
+ control(options:{sessionId:string;index:number;action:string;position?:number;rate?:number;loop?:PlaybackState['loop']}):Promise<PlaybackState>;
  command(options:{action:string;position?:number}):Promise<unknown>;
 }
 export const BackgroundPlayback = registerPlugin<NativeBridge>('BackgroundPlayback');
@@ -53,6 +54,7 @@ export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
  const page=window as Window&{__cadencePauseForNative?:(id:string)=>ReturnType<PlaybackController['pauseForHandoff']>};
  const pauseForNative=(id:string)=>playbackController.pauseForHandoff(id);
  page.__cadencePauseForNative=pauseForNative;
+ let lastVisibleTrack="";
  let disposed=false;const handles:PluginListenerHandle[]=[];
  const initialActor=learningSnapshot().actorId;
  sessionLearning=null;learningOwner=undefined;creditedEnds.clear();
@@ -64,9 +66,11 @@ export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
  const open=(route?:string)=>{if(!disposed&&route&&allowedPlaybackRoute(route))navigate(route);};
  const listen=async()=>{
   handles.push(await BackgroundPlayback.addListener('playbackState',s=>{
+   const before=playbackController.state;
    if(!playbackController.accept(s))return;
    saveProgress(s);if(s.error)reportPlaybackError(s.error);
-   const route=s.items[s.index]?.route;if(route&&s.owner==='native'&&!activityPaused&&document.visibilityState==='visible'&&location.pathname===route.split('?')[0]&&location.pathname+location.search!==route)open(route);
+   const route=s.items[s.index]?.route;if(route&&(!s.continuous||s.index!==before.index)&&s.owner==='native'&&!activityPaused&&document.visibilityState==='visible'&&location.pathname===route.split('?')[0]&&location.pathname+location.search!==route)open(route);
+   if(!activityPaused && document.visibilityState==='visible') lastVisibleTrack=s.items[s.index]?.id??'';
    window.dispatchEvent(new CustomEvent('background-playback-state',{detail:s}));
   }));
   handles.push(await BackgroundPlayback.addListener('openPlayback',e=>open(e.route)));
@@ -87,7 +91,7 @@ export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
   const request=await BackgroundPlayback.consumeOpenRequest();open(request.route);
   if(disposed)for(const h of handles)void h.remove();
  };
- function reclaim(){void BackgroundPlayback.getState().then(async s=>{playbackController.hydrate(s);playbackController.accept(s);saveProgress(s);if(s.owner==='web'&&!activityPaused&&document.visibilityState==='visible')await playbackController.resumeCancelledHandoff(s.sessionId);const route=s.items[s.index]?.route;if(route&&s.owner==='native'&&location.pathname===route.split('?')[0])open(route);window.dispatchEvent(new CustomEvent('background-playback-state',{detail:s}));}).catch(reportPlaybackError);}
+ function reclaim(){void BackgroundPlayback.getState().then(async s=>{playbackController.hydrate(s);playbackController.accept(s);saveProgress(s);if(s.owner==='web'&&!activityPaused&&document.visibilityState==='visible')await playbackController.resumeCancelledHandoff(s.sessionId);const route=s.items[s.index]?.route;if(route&&s.owner==='native'&&(!s.continuous||lastVisibleTrack!==s.items[s.index]?.id)&&location.pathname===route.split('?')[0]&&location.pathname+location.search!==route)open(route);lastVisibleTrack=s.items[s.index]?.id??'';window.dispatchEvent(new CustomEvent('background-playback-state',{detail:s}));}).catch(reportPlaybackError);}
  void listen().catch(reportPlaybackError);
  const visibility=()=>{
   // Activity onPause already hands off on Android; a second detach races with native audio focus.

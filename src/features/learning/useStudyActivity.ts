@@ -20,7 +20,7 @@ export function useStudyActivity(options: { module: LearningModule; contentId: s
       const now = Date.now();
       if (current.media) {
         const media = current.media();
-        if (!media || media.paused || media.ended || media.seeking || media.readyState < 3) { active = false; previous = null; }
+        if (!media || media.hasAttribute("data-native-clock") || media.paused || media.ended || media.seeking || media.readyState < 3) { active = false; previous = null; }
         else {
           if (previous) {
             const wall = (now-previous.wall)/1000;

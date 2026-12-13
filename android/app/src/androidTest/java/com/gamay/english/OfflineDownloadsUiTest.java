@@ -56,6 +56,7 @@ public class OfflineDownloadsUiTest {
         MainActivity activity = (MainActivity) instrumentation.startActivitySync(intent);
         try {
             until(activity, "location.origin==='https://localhost'&&document.readyState==='complete'");
+            js(activity, OfflineProfile.SEED);
             instrumentation.runOnMainSync(() -> activity.getBridge().getWebView().loadUrl("https://localhost/downloads"));
             until(activity, "document.querySelector('[role=tablist][aria-label=\"离线下载视图\"]')!==null");
             tab(activity, "添加下载");

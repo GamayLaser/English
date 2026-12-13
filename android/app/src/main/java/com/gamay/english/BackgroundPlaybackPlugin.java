@@ -52,15 +52,20 @@ public class BackgroundPlaybackPlugin extends Plugin {
     void emit(String event, JSONObject data) {
         try { notifyListeners(event, JSObject.fromJSONObject(data)); } catch (org.json.JSONException e) { throw new IllegalStateException(e); }
     }
+    @PluginMethod public void startNative(PluginCall call) {
+        invoke(call, () -> {
+            if (cancelPendingHandoff != null) cancelPendingHandoff.run();
+            muteWeb(false);
+            return service.startNative(call.getData());
+        });
+    }
+    @PluginMethod public void control(PluginCall call) {
+        invoke(call, () -> service.control(call.getData()));
+    }
     @PluginMethod public void setState(PluginCall call) {
         invoke(call, () -> { JSONObject state = service.mirror(call.getData()); if ("web".equals(state.optString("owner")) && !service.handoffPending() && !paused) muteWeb(false); return state; });
     }
-    /**
-     * First background handoff must pause every web player (including detached novel Audio), wait for
-     * that pause to stick, give Chromium a beat to drop audio focus, then start ExoPlayer while the
-     * WebView stays muted for the whole native ownership period. Starting ExoPlayer before the web
-     * player releases focus produces a few seconds of sound followed by a silent but advancing player.
-     */
+    // Compatibility path for legacy WebView-only sessions.
     private boolean applySample(String id, String raw) {
         try {
             Object value = new org.json.JSONTokener(raw).nextValue();
@@ -81,7 +86,7 @@ public class BackgroundPlaybackPlugin extends Plugin {
             + "try{if(window.__cadenceRegisteredMedia)list=list.concat(window.__cadenceRegisteredMedia()||[]);}catch(e){}"
             + "var seen=[],best=null;"
             + "for(var i=0;i<list.length;i++){var m=list[i];if(!m||seen.indexOf(m)>=0)continue;seen.push(m);"
-            + "if(!best||!m.paused)best=m;try{m.pause();m.muted=true;}catch(e){}}"
+            + "if(!best||!m.paused)best=m;try{m.pause();}catch(e){}}"
             + "if(!sample)sample={sessionId:id,position:best?best.currentTime:"
             + fallbackPosition + ",rate:best?best.playbackRate:1,paused:true};"
             + "sample.paused=!!sample.paused&&seen.every(function(m){return m.paused});"
@@ -129,27 +134,9 @@ public class BackgroundPlaybackPlugin extends Plugin {
                         fail.run();
                         return;
                     }
-                    // Pause acknowledgement is not the same as audio-focus release. Keep the WebView
-                    // muted, re-pause while Chromium still holds focus, then start ExoPlayer.
-                    final int[] focusAttempts = {0};
-                    final Runnable[] startWhenFocusFree = new Runnable[1];
-                    startWhenFocusFree[0] = () -> {
-                        if (finished[0] || service == null) return;
-                        if (!id.equals(service.snapshot().optString("sessionId")) || (background && !paused)) { cancelPendingHandoff.run(); return; }
-                        boolean free = service.probeWebFocusReleased();
-                        if (!free && focusAttempts[0]++ < 8) {
-                            if (getBridge() != null && getBridge().getWebView() != null) {
-                                getBridge().getWebView().evaluateJavascript(pauseScript(id, snap.optDouble("position", 0)), ignored -> {});
-                            }
-                            main.postDelayed(startWhenFocusFree[0], 120);
-                            return;
-                        }
-                        JSONObject state = service.enter(id);
-                        // Stay muted while native owns audio; unmute only when ownership returns to web.
-                        if (!"native".equals(state.optString("owner"))) muteWeb(false);
-                        complete.accept(state);
-                    };
-                    main.postDelayed(startWhenFocusFree[0], 120);
+                    JSONObject state = service.enter(id);
+                    if (!"native".equals(state.optString("owner"))) muteWeb(false);
+                    complete.accept(state);
                 });
             };
             requestPause[0].run();
@@ -167,7 +154,7 @@ public class BackgroundPlaybackPlugin extends Plugin {
     @PluginMethod public void takeForeground(PluginCall call) {
         main.post(() -> ready(() -> {
             JSONObject current = service.snapshot();
-            if (paused || !call.getString("sessionId", "").equals(current.optString("sessionId")) || !"native".equals(current.optString("owner"))) { resolve(call, current); return; }
+            if (paused || current.optBoolean("continuous") || !call.getString("sessionId", "").equals(current.optString("sessionId")) || !"native".equals(current.optString("owner"))) { resolve(call, current); return; }
             getBridge().getWebView().evaluateJavascript(PAUSE_MEDIA, ignored -> {
             if (paused) { resolve(call, service.snapshot()); return; }
             JSONObject state = service.take(call.getString("sessionId", ""));

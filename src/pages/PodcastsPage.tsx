@@ -383,7 +383,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
 
   const openEpisode = useCallback(async (meta: PodcastEpisodeMeta, preserveCurrent = true) => {
     flushPlaybackPosition();
-    audioRef.current?.pause();
+    if (preserveCurrent) audioRef.current?.pause();
     const saved = loadPlaybackPosition(`podcast:${meta.id}`);
     resumeAtRef.current = saved;
     setSelectedMeta(meta);

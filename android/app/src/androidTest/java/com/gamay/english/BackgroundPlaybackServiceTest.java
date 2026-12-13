@@ -53,11 +53,10 @@ public class BackgroundPlaybackServiceTest {
         });
     }
     private void readyContent(MainActivity activity) throws Exception {
-        await(() -> "true".equals(js(activity, "document.readyState==='complete' && !!window.Capacitor && !!document.querySelector('a[href=\"/today\"]')")));
-        js(activity, "document.querySelector('a[href=\"/today\"]').click()");
-        // StorageGate unmounts only after the initial account/workspace activation.
-        // document.readyState alone allows a synthetic session to precede that activation.
-        await(() -> "true".equals(js(activity, "location.pathname==='/today' && !!document.querySelector('main h1') && !document.querySelector('main').textContent.includes('正在打开学习记录')")));
+        await(() -> "true".equals(js(activity, "document.readyState==='complete' && !!window.Capacitor && location.origin==='https://localhost'")));
+        js(activity, OfflineProfile.SEED);
+        main(() -> { activity.getBridge().getWebView().loadUrl("https://localhost/today");return null; });
+        await(() -> "true".equals(js(activity, "location.pathname==='/today' && !!document.querySelector('main') && !!window.__cadencePauseForNative")));
     }
     private void awaitProgress(String id, double before, double delta) throws Exception {
         long deadline = SystemClock.elapsedRealtime() + 15000;
@@ -72,7 +71,8 @@ public class BackgroundPlaybackServiceTest {
         }
         fail("Audio did not advance in background by " + delta + " seconds from " + before + "; " + last);
     }
-    private File wav() throws Exception {
+    private File wav() throws Exception { return wav(220); }
+    private File wav(int frequency) throws Exception {
         File f = new File(context.getFilesDir(), "offline-media/ci-playback/fixture.wav");
         assertTrue(f.getParentFile().mkdirs() || f.getParentFile().isDirectory());
         int samples = 16000 * 30;
@@ -80,7 +80,7 @@ public class BackgroundPlaybackServiceTest {
         b.put("RIFF".getBytes("US-ASCII")).putInt(36 + samples * 2).put("WAVEfmt ".getBytes("US-ASCII"));
         b.putInt(16).putShort((short)1).putShort((short)1).putInt(16000).putInt(32000).putShort((short)2).putShort((short)16);
         b.put("data".getBytes("US-ASCII")).putInt(samples * 2);
-        for (int i = 0; i < samples; i++) b.putShort((short)(Math.sin(i * 2 * Math.PI * 220 / 16000) * 1500));
+        for (int i = 0; i < samples; i++) b.putShort((short)(Math.sin(i * 2 * Math.PI * frequency / 16000) * 1500));
         Files.write(f.toPath(), b.array()); return f;
     }
     private JSONObject state(File f, String session) throws Exception {
@@ -90,6 +90,45 @@ public class BackgroundPlaybackServiceTest {
             .put("route", "/podcasts?item=fixture-" + i).put("progressKey", "english:ci:fixture-" + i).put("duration", 30));
         return new JSONObject().put("sessionId", session).put("items", items).put("index", 0).put("position", 1)
             .put("duration", 30).put("rate", 1).put("playing", true).put("autoAdvance", false);
+    }
+    @Test public void podcastKeepsOneAudioSessionAcrossHomeAndReturn() throws Exception {
+        File file = wav(440);
+        MainActivity activity = (MainActivity)instrumentation.startActivitySync(new Intent(context,MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+        try {
+            readyContent(activity);
+            JSONObject cached = new JSONObject().put("id","ep-001").put("title","CI tone").put("module","podcasts")
+                .put("remotePath","/podcasts/001.m4a").put("localPath","offline-media/ci-playback/fixture.wav")
+                .put("localUri",file.toURI().toString()).put("bytes",file.length()).put("downloadedAt",1);
+            js(activity,"localStorage.setItem('english:offline-media-v1',JSON.stringify(["+cached+"]))");
+            main(() -> { activity.getBridge().getWebView().loadUrl("https://localhost/podcasts?item=ep-001");return null; });
+            await(() -> "true".equals(js(activity,"!!document.querySelector('audio[data-native-clock]')")));
+            js(activity,"window._ciErrors=[];window.addEventListener('background-playback-error',e=>_ciErrors.push(e.detail));document.querySelector('audio').play().catch(e=>_ciErrors.push(String(e)))");
+            await(() -> snapshot().optBoolean("continuous") && snapshot().optDouble("position")>.5);
+            String id=snapshot().getString("sessionId");
+            assertEquals("native",snapshot().getString("owner"));
+            assertEquals("true",js(activity,"document.querySelector('audio').muted && Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype,'paused').get.call(document.querySelector('audio'))"));
+            java.lang.reflect.Field field=BackgroundPlaybackService.class.getDeclaredField("player");
+            field.setAccessible(true);
+            androidx.media3.exoplayer.ExoPlayer player=main(()->(androidx.media3.exoplayer.ExoPlayer)field.get(BackgroundPlaybackService.current));
+            int audioSession=main(player::getAudioSessionId);
+            assertTrue(audioSession>0);
+            context.startActivity(new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+            double before=snapshot().getDouble("position");
+            awaitProgress(id,before,11);
+            assertSame(player,main(()->field.get(BackgroundPlaybackService.current)));
+            assertEquals(audioSession,main(player::getAudioSessionId).intValue());
+            context.startActivity(new Intent(context,MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+            await(() -> "true".equals(js(activity,"document.visibilityState==='visible'&&!document.querySelector('audio').paused")));
+            awaitProgress(id,snapshot().getDouble("position"),.8);
+            assertSame(player,main(()->field.get(BackgroundPlaybackService.current)));
+            assertEquals("[]",js(activity,"_ciErrors"));
+            js(activity,"document.querySelector('audio').pause()");
+            await(()->!snapshot().getBoolean("playing"));
+            js(activity,"document.querySelector('audio').currentTime=4");
+            await(()->Math.abs(snapshot().getDouble("position")-4)<.2);
+        } finally {
+            main(()->{if(BackgroundPlaybackService.current!=null)BackgroundPlaybackService.current.stopSession(null);activity.finish();return null;});
+        }
     }
     @Test public void activityHomeHandsOffRealWebAudioAndRestoresWithoutDoubleOwner() throws Exception {
         File f = wav(); byte[] bytes = Files.readAllBytes(f.toPath());
@@ -164,7 +203,7 @@ public class BackgroundPlaybackServiceTest {
             js(activity,"window.__cadencePauseForNative=function(id){_ciDetached.pause();_ciDetached.muted=true;return {sessionId:id,position:_ciDetached.currentTime,rate:1,paused:_ciDetached.paused}};"
                 + "window.Capacitor.nativePromise('BackgroundPlayback','setState',"+s+").then(()=>window.Capacitor.nativePromise('BackgroundPlayback','enterBackground',{sessionId:'ci-both'}))");
             await(() -> "native".equals(snapshot().optString("owner")));
-            assertEquals("true", js(activity,"String(_ciDom.paused&&_ciDetached.paused&&_ciDom.muted&&_ciDetached.muted)"));
+            assertEquals("true", js(activity,"String(_ciDom.paused&&_ciDetached.paused&&!_ciDom.muted&&_ciDetached.muted)"));
             awaitProgress("ci-both", snapshot().getDouble("position"), .5);
         } finally {
             js(activity,"if(window._ciDom){_ciDom.pause();_ciDom.remove()}if(window._ciDetached)_ciDetached.pause();delete window.__cadencePauseForNative;delete window.__cadenceRegisteredMedia");
