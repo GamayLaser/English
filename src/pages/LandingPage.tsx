@@ -38,7 +38,7 @@ const MODULES: Array<{
     lead: "6 册小说按难度一级一级往上走，专门给成人零基础一条能爬的坡。1,047 章原文和朗读对齐，读到哪听到哪，下次接着来。",
     points: ["打开单句循环，点哪句就反复听哪句，想换句就点下一句", "沉浸模式只留正文和声音，适合长时间读和听", "同一章既能阅读，也能直接当听写材料"],
     icon: ICONS.reading,
-    shot: "/landing/novel.svg",
+    shot: "/landing/novel.png",
   },
   {
     id: "podcast",
@@ -47,7 +47,7 @@ const MODULES: Array<{
     lead: "365 集 EnglishPod 与 120 集精选播客，每一句都有中英对照与时间轴，听不清的地方点一下就回放。",
     points: ["对话与讲解分开练，先听懂再精学", "中文译文一键显隐，逼自己先用耳朵", "后台播放，通勤路上也能刷完一集"],
     icon: ICONS.podcasts,
-    shot: "/landing/podcast.svg",
+    shot: "/landing/podcast.png",
   },
   {
     id: "lai",
@@ -56,7 +56,7 @@ const MODULES: Array<{
     lead: "赖世雄美语 364 课，从入门、初级、中级到进阶，课程目录与学习进度一目了然。",
     points: ["课文与音频同步，逐句点读", "已完成课程自动标记", "适合打基础与系统复习语法表达"],
     icon: ICONS.listening,
-    shot: "/landing/lai.svg",
+    shot: "/landing/lai.png",
   },
   {
     id: "shows",
@@ -65,7 +65,7 @@ const MODULES: Array<{
     lead: "111 部/集影视内容配精确对齐的双语字幕：82 集 VOA Let's Learn English 课程、22 集美剧与 7 部经典电影。",
     points: ["字幕逐句可点，跳到这一句的原声", "一句话反复听，直到听清每个连读", "生词带着剧情语境进入复习"],
     icon: ICONS.shows,
-    shot: "/landing/shows.svg",
+    shot: "/landing/shows.png",
   },
   {
     id: "vocab",
@@ -74,7 +74,7 @@ const MODULES: Array<{
     lead: "4,527 条单词与词组（92 个主题分类）加 9,259 条覆盖 16 个生活场景的情境句子，全部以 100 分制标注难度，从你能学会的那一档开始。",
     points: ["今日待复习队列，按遗忘规律安排", "生词可回跳到原文出处，带着句子复习", "收藏、错题、学习报告集中管理"],
     icon: ICONS.word,
-    shot: "/landing/vocab.svg",
+    shot: "/landing/vocab.png",
   },
   {
     id: "ai",
@@ -83,7 +83,7 @@ const MODULES: Array<{
     lead: "AI 根据你的能力水平、做过的题和错题，生成难度匹配的翻译与写作练习，并给出逐句批改反馈。",
     points: ["按你现在的水平出题，不会一上来就超纲", "提示默认关掉，可在设置里打开", "错题自动回来，对照批改看清每一处"],
     icon: ICONS.practice,
-    shot: "/landing/ai.svg",
+    shot: "/landing/ai.png",
   },
 ];
 
@@ -221,7 +221,7 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
               ))}
             </ul>
           </div>
-          <ProductShot src="/landing/hero.svg" alt="Cadence 精读界面截图：双语字幕、单句循环与右侧操作栏" />
+          <ProductShot src="/landing/hero.png" alt="Cadence 精读界面截图：双语字幕、单句循环与右侧操作栏" />
         </section>
 
         <section aria-label="内容规模" className="border-y" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
