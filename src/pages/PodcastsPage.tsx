@@ -1043,6 +1043,25 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             })}
           />
         )}
+        {episode?.audioUrl && (
+          <ReaderToolButton
+            c={c}
+            label="单句循环"
+            active={loopSentence}
+            disabled={!seekArmed}
+            onClick={() => {
+              setLoopSentence((value) => {
+                const next = !value;
+                if (next) {
+                  const cue = lockedCue ?? (activeCueIndex >= 0 ? cues[activeCueIndex] ?? null : null);
+                  if (cue) setLockedCue(cue);
+                }
+                return next;
+              });
+            }}
+          />
+        )}
+
         <ReaderToolButton
           c={c}
           label={immersive ? "退出沉浸" : "沉浸模式"}

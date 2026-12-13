@@ -1,4 +1,4 @@
-import { memo, useMemo, useState, type MouseEvent } from "react";
+import { memo, useEffect, useMemo, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../../features/vocab/vocabMatcher";
@@ -124,6 +124,16 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
   onToggleMastered: (entryId: string) => void;
 }) {
   const [imgOk, setImgOk] = useState(true);
+  const [isMobileSheet, setIsMobileSheet] = useState(
+    () => typeof window !== "undefined" && window.matchMedia("(max-width: 767.98px)").matches,
+  );
+  useEffect(() => {
+    const query = window.matchMedia("(max-width: 767.98px)");
+    const update = () => setIsMobileSheet(query.matches);
+    update();
+    query.addEventListener("change", update);
+    return () => query.removeEventListener("change", update);
+  }, []);
   useCadenceDismiss(true, onClose);
   const entry = card.entry as RichVocabEntry;
   const phonetic = entry.phonetic || entry.ipa;
@@ -139,21 +149,30 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
     onToggleBookmark(card.entry, card.contextSentence);
   };
   const play = () => {
-    if (entry.entryType === "sentence") playVocabEntryAudio(entry);
-    else speakVocabText(entry.word, 0.9);
+    // Headword only. Bundled clip when present; otherwise dict audio (Android WebView-safe) via speakVocabText.
+    if (entry.audioUrl) playVocabEntryAudio(entry, 0.95, entry.audioText || entry.word);
+    else speakVocabText(entry.audioText || entry.word, 0.95);
   };
   return (
     <>
       <div className="fixed inset-0 z-[55]" onClick={onClose} aria-hidden="true" />
       <div
-        className={`fixed z-[60] w-[300px] max-w-[calc(100vw-24px)] max-h-[82vh] overflow-y-auto -translate-x-1/2 rounded-2xl p-3.5 zen-card zen-modal space-y-2.5 ${card.above ? "-translate-y-full" : ""}`}
-        style={{ left: card.x, top: card.y }}
+        className={
+          isMobileSheet
+            ? "vocab-card-sheet zen-card zen-modal space-y-2.5"
+            : `fixed z-[60] w-[300px] max-w-[calc(100vw-24px)] max-h-[82vh] overflow-y-auto -translate-x-1/2 rounded-2xl p-3.5 zen-card zen-modal space-y-2.5 ${card.above ? "-translate-y-full" : ""}`
+        }
+        style={isMobileSheet ? { background: "var(--bg-elevated)", color: c.fg, boxShadow: "var(--shadow-book)" } : { left: card.x, top: card.y }}
+        role="dialog"
+        aria-modal="true"
+        aria-label={`单词 · ${entry.word}`}
       >
+        {isMobileSheet && <div className="vocab-card-sheet-handle" aria-hidden="true" />}
         <div className="flex items-start gap-1.5">
           <div className="min-w-0 flex-1">
             <div className="flex items-center gap-1.5">
               <p className="text-base font-semibold leading-tight break-words" style={{ color: c.fg }} lang="en">{entry.word}</p>
-              <button type="button" onClick={play} className="grid size-6 shrink-0 place-items-center rounded-md cursor-pointer" style={{ background: "var(--bg-subtle)", color: c.accent }} title="播放发音" aria-label="播放发音">
+              <button type="button" onClick={play} className="grid size-10 sm:size-7 shrink-0 place-items-center rounded-lg cursor-pointer" style={{ background: "var(--bg-subtle)", color: c.accent }} title="播放发音" aria-label="播放发音">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z" /><path d="M15.5 8.5a5 5 0 0 1 0 7" /></svg>
               </button>
             </div>
@@ -231,10 +250,7 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
           {card.entry.definition}
         </p>
         {entry.definitionEn && <p className="text-xs leading-relaxed text-center" style={{ color: c.fgMuted }} lang="en">{entry.definitionEn}</p>}
-        {card.contextSentence.trim() && card.contextSentence.trim() !== entry.word.trim() && <div className="rounded-xl px-2.5 py-2 text-xs leading-relaxed" style={{ background: "var(--bg-subtle)", color: c.fgSub }}>
-          <p className="mb-0.5 text-[11px] font-semibold" style={{ color: c.fgMuted }}>当前句子{bookmarked ? " · 已保存为复习语境" : ""}</p>
-          <p lang="en" className="line-clamp-4"><HighlightedSentence text={card.contextSentence} word={entry.word} accent={c.accent} /></p>
-        </div>}
+
         {(entry.collocations?.length || entry.pattern || entry.usage) && <div className="text-xs leading-relaxed" style={{ color: c.fgSub }}>
           <p className="text-[11px] font-semibold" style={{ color: c.fgMuted }}>常见搭配</p>
           <p lang="en">{entry.collocations?.length ? entry.collocations.slice(0, 4).join(" · ") : entry.pattern || entry.usage}</p>

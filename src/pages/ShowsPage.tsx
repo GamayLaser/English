@@ -189,7 +189,7 @@ const TranscriptRow = memo(function TranscriptRow({
   );
 });
 
-type ShowCategory = "all" | "series" | "movie";
+type ShowCategory = "all" | "voa" | "series" | "movie";
 
 /** VOA "Let's Learn English" lessons (L1E01…, L2E01…) sit in the series group but are not 美剧. */
 function isVoaLessonItem(item: ShowItem): boolean {
@@ -1101,14 +1101,16 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       </div>
       ) : (() => {
         /* Cinema Poster Show Library (2-layer: Canvas -> Poster Cards) */
-          const seriesItems = shows.filter(isSeriesItem);
+          const voaItems = shows.filter(isVoaLessonItem);
+          const dramaItems = shows.filter((item) => isSeriesItem(item) && !isVoaLessonItem(item));
           const movieItems = shows.filter((item) => !isSeriesItem(item));
+          const seriesItems = [...voaItems, ...dramaItems];
           const seriesCount = seriesItems.length;
-          const voaCount = seriesItems.filter(isVoaLessonItem).length;
-          const dramaCount = seriesCount - voaCount;
+          const voaCount = voaItems.length;
+          const dramaCount = dramaItems.length;
           const movieCount = movieItems.length;
           const filteredCount =
-            showCategory === "all" ? shows.length : showCategory === "series" ? seriesCount : movieCount;
+            showCategory === "all" ? shows.length : showCategory === "voa" ? voaCount : showCategory === "series" ? dramaCount : movieCount;
 
           const renderShowCard = (item: ShowItem, idx: number) => {
             const isSeries = isSeriesItem(item);
@@ -1218,12 +1220,15 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           const sections =
             showCategory === "all"
               ? [
+                  { key: "voa", title: "Let's Learn English", subtitle: `${voaCount} 集 VOA 课程（约 5 分钟/集）`, items: voaItems },
+                  { key: "series", title: "美剧", subtitle: `${dramaCount} 集美剧剧集`, items: dramaItems },
                   { key: "movie", title: "电影", subtitle: `${movieCount} 部完整电影`, items: movieItems },
-                  { key: "series", title: "VOA · 美剧", subtitle: `${seriesCount} 集（VOA Let's Learn English ${voaCount} 集 + 美剧 ${dramaCount} 集）`, items: seriesItems },
                 ].filter((sec) => sec.items.length > 0)
-              : showCategory === "movie"
-                ? [{ key: "movie", title: "电影", subtitle: `${movieCount} 部完整电影`, items: movieItems }]
-                : [{ key: "series", title: "VOA · 美剧", subtitle: `${seriesCount} 集（VOA Let's Learn English ${voaCount} 集 + 美剧 ${dramaCount} 集）`, items: seriesItems }];
+              : showCategory === "voa"
+                ? [{ key: "voa", title: "Let's Learn English", subtitle: `${voaCount} 集 VOA 课程（约 5 分钟/集）`, items: voaItems }]
+                : showCategory === "movie"
+                  ? [{ key: "movie", title: "电影", subtitle: `${movieCount} 部完整电影`, items: movieItems }]
+                  : [{ key: "series", title: "美剧", subtitle: `${dramaCount} 集美剧剧集`, items: dramaItems }];
 
           return (
         <section className="container-page space-y-6">
@@ -1235,7 +1240,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
               {(
                 [
                   { id: "all", label: `全部 (${shows.length})` },
-                  { id: "series", label: `VOA · 美剧 (${seriesCount})` },
+                  { id: "voa", label: `Let's Learn English (${voaCount})` },
+                  { id: "series", label: `美剧 (${dramaCount})` },
                   { id: "movie", label: `电影 (${movieCount})` },
                 ] as const
               ).map((tab) => {

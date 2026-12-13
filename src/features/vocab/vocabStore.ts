@@ -256,14 +256,52 @@ export function playBrowserSpeech(text: string, rate = 1.0): Promise<void> {
   });
 }
 
-export function speakVocabText(text: string, rate = 1.0): void {
-  stopVocabClipAudio();
-  void playBrowserSpeech(text, rate).catch(() => undefined);
-}
-
 let vocabClipAudio: HTMLAudioElement | null = null;
 let vocabClipStopAt: number | null = null;
 let vocabClipPlayToken = 0;
+
+/** Dictionary TTS for words/phrases that have no bundled clip (works in Android WebView where speechSynthesis often stays silent). */
+function wordPronunciationUrl(text: string): string {
+  return `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text.trim())}&type=2`;
+}
+
+export function speakVocabText(text: string, rate = 1.0): void {
+  const content = text.trim();
+  if (!content || typeof window === "undefined") return;
+  stopBrowserSpeech();
+  stopVocabClipMonitor();
+  vocabClipStopAt = null;
+  const token = ++vocabClipPlayToken;
+  if (!vocabClipAudio) {
+    vocabClipAudio = new Audio();
+    vocabClipAudio.preload = "auto";
+  }
+  const audio = vocabClipAudio;
+  const fallback = () => {
+    if (token !== vocabClipPlayToken) return;
+    void playBrowserSpeech(content, rate).catch(() => undefined);
+  };
+  audio.onerror = fallback;
+  audio.onended = null;
+  try {
+    audio.pause();
+  } catch {
+    /* ignore */
+  }
+  audio.src = wordPronunciationUrl(content);
+  // Remote short clips ignore exotic rates; keep near 1 for intelligibility.
+  audio.playbackRate = rate >= 0.85 && rate <= 1.15 ? rate : 1;
+  void audio.play().then(() => {
+    if (token !== vocabClipPlayToken) {
+      try {
+        audio.pause();
+      } catch {
+        /* ignore */
+      }
+    }
+  }).catch(fallback);
+}
+
 let vocabClipRaf = 0;
 
 function stopVocabClipMonitor(): void {

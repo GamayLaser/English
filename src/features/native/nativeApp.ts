@@ -15,6 +15,22 @@ export function isAndroidApp(): boolean {
   return isNativeApp() && Capacitor.getPlatform() === "android";
 }
 
+/** Electron / Windows packaged shell (preload exposes window.cadenceDesktop). */
+export function isDesktopApp(): boolean {
+  if (typeof window === "undefined") return false;
+  try {
+    const desktop = (window as Window & { cadenceDesktop?: { shell?: string; platform?: string } }).cadenceDesktop;
+    return desktop?.shell === "electron" || desktop?.platform === "windows";
+  } catch {
+    return false;
+  }
+}
+
+/** Capacitor Android or Electron desktop — both should open Login before content. */
+export function isPackagedClient(): boolean {
+  return isNativeApp() || isDesktopApp();
+}
+
 export function getApiOrigin(): string {
   if (typeof window !== "undefined") {
     try {

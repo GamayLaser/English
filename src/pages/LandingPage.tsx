@@ -19,6 +19,10 @@ const STATS: Array<{ value: string; unit: string; label: string; note: string }>
   { value: "4,527", unit: "条", label: "分级单词与词组", note: "92 个主题分类 · 另有 9,259 条情境句子" },
 ];
 
+
+const ANDROID_APK_URL = "https://riverains.top/api/app-updates/releases/Cadence-1.3.10.apk";
+const ANDROID_APK_VERSION = "1.3.10";
+
 const MODULES: Array<{ id: string; tag: string; title: string; lead: string; points: string[]; icon: ReactNode }> = [
   {
     id: "novel",
@@ -196,7 +200,7 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
             <span className="text-[19px] font-semibold tracking-tight" style={{ fontFamily: "var(--font-serif)" }}>Cadence</span>
           </a>
           <nav aria-label="页面导航" className="hidden md:flex items-center gap-1 text-[14px]">
-            {[["#modules", "核心模块"], ["#loop", "学习闭环"], ["#why", "为什么选 Cadence"], ["#faq", "常见问题"]].map(([href, label]) => (
+            {[["#modules", "核心模块"], ["#loop", "学习闭环"], ["#downloads", "客户端下载"], ["#why", "为什么选 Cadence"], ["#faq", "常见问题"]].map(([href, label]) => (
               <a key={href} href={href} className="rounded-lg px-3 py-2 transition-colors hover:opacity-80" style={{ color: "var(--text-secondary)" }}>{label}</a>
             ))}
           </nav>
@@ -237,7 +241,7 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
               </a>
             </div>
             <ul className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-[13px]" style={{ color: "var(--text-secondary)" }}>
-              {["网页 + Android App", "离线下载 · 后台播放", "多设备进度同步"].map((item) => (
+              {["网页 · Android App", "离线下载 · 后台播放", "多设备进度同步"].map((item) => (
                 <li key={item} className="inline-flex items-center gap-1.5"><span style={{ color: "var(--status-success)" }}><CheckIcon /></span>{item}</li>
               ))}
             </ul>
@@ -373,49 +377,102 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
           </ol>
         </section>
 
-        {/* Mobile / App */}
-        <section className="border-y" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
-          <div className="mx-auto max-w-[1180px] px-4 sm:px-6 py-16 sm:py-24 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-            <div>
-              <SectionHeading eyebrow="移动优先 · Android App" title="为手机上的碎片时间而设计" lead="地铁上、排队时、睡前十分钟，打开就能接着上一句继续。" />
-              <div className="mt-8 grid sm:grid-cols-2 gap-4">
-                {[
-                  ["右侧单手快捷操作栏", "循环、上一句、下一句、倍速、译文，拇指可及，不挡文本。"],
-                  ["离线下载", "提前下载音视频，没网也能完整学习。"],
-                  ["后台播放", "锁屏、切到别的 App，听力不中断。"],
-                  ["跨设备云端同步", "手机上听到哪，电脑上就从哪继续。"],
-                ].map(([title, body]) => (
-                  <div key={title} className="rounded-2xl p-5" style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-subtle)" }}>
-                    <p className="text-[15px] font-semibold">{title}</p>
-                    <p className="mt-1.5 text-[14px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>{body}</p>
+        {/* Downloads · Android */}
+        <section id="downloads" className="scroll-mt-20 border-y" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
+          <div className="mx-auto max-w-[1180px] px-4 sm:px-6 py-16 sm:py-24">
+            <SectionHeading
+              center
+              eyebrow="客户端下载"
+              title="Android 扫码安装"
+              lead="网页随时可用；手机 App 登录后，进度与生词自动同步。安装后需登录账号才能进入学习内容。"
+            />
+            <div className="mt-10 sm:mt-12 mx-auto max-w-2xl">
+              <div className="rounded-2xl p-6 sm:p-7 flex flex-col" style={{ background: "var(--bg-elevated)", border: "1px solid var(--border-subtle)", boxShadow: "var(--shadow-card)" }}>
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <p className="text-[13px] font-semibold tracking-wide" style={{ color: "var(--accent-secondary)" }}>Android App</p>
+                    <h3 className="mt-1 text-[20px] sm:text-[22px] font-semibold" style={{ fontFamily: "var(--font-serif)" }}>手机扫码下载安装</h3>
+                    <p className="mt-2 text-[14px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>
+                      用手机相机或浏览器扫描右侧二维码，直接下载 Cadence {ANDROID_APK_VERSION} 安装包。支持离线下载与后台播放。
+                    </p>
                   </div>
-                ))}
+                  <span className="shrink-0 rounded-full px-2.5 py-1 text-[12px] font-semibold" style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}>v{ANDROID_APK_VERSION}</span>
+                </div>
+                <div className="mt-6 flex flex-col sm:flex-row items-center gap-5">
+                  <div className="rounded-2xl p-3" style={{ background: "#fff", border: "1px solid var(--border-subtle)" }}>
+                    <img
+                      src="/downloads/android-apk-qr.png"
+                      alt="扫描下载 Cadence Android 安装包"
+                      width={168}
+                      height={168}
+                      className="size-[148px] sm:size-[168px] block"
+                      decoding="async"
+                    />
+                  </div>
+                  <div className="min-w-0 flex-1 space-y-3 text-center sm:text-left">
+                    <p className="text-[13px] leading-relaxed" style={{ color: "var(--text-muted)" }}>
+                      扫码后会开始下载 APK。若手机无法扫码，也可点击下方链接直接下载。
+                    </p>
+                    <a
+                      href={ANDROID_APK_URL}
+                      className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 text-[14px] font-semibold transition-transform active:scale-[0.98]"
+                      style={{ background: "var(--accent-primary)", color: "var(--accent-on-primary)" }}
+                    >
+                      直接下载 APK
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg>
+                    </a>
+                    <ul className="space-y-1.5 text-[13px]" style={{ color: "var(--text-secondary)" }}>
+                      {["进入后先登录，再看学习内容", "离线下载音视频", "锁屏后台继续播放"].map((t) => (
+                        <li key={t} className="inline-flex w-full items-center justify-center sm:justify-start gap-1.5"><span style={{ color: "var(--status-success)" }}><CheckIcon /></span>{t}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
               </div>
             </div>
-            <div className="flex justify-center">
-              <div className="w-[260px] sm:w-[280px] rounded-[38px] p-2.5" style={{ background: "var(--text-primary)", boxShadow: "var(--shadow-book)" }}>
-                <div className="rounded-[30px] overflow-hidden" style={{ background: "var(--bg-canvas)" }}>
-                  <div className="h-7 flex items-center justify-center"><span className="h-1.5 w-16 rounded-full" style={{ background: "var(--border-strong)" }} /></div>
-                  <div className="px-3 pb-3">
-                    <p className="text-[11px] font-semibold" style={{ color: "var(--accent-secondary)" }}>分级小说 · 第 3 册</p>
-                    <p className="text-[13px] font-semibold" style={{ fontFamily: "var(--font-serif)" }}>Chapter 12</p>
-                    <div className="mt-2 flex gap-2">
-                      <div className="flex-1 space-y-2 text-[11.5px] leading-snug" style={{ fontFamily: "var(--font-reading)" }}>
-                        <p style={{ color: "var(--text-secondary)" }}>The rain had stopped by the time she reached the station.</p>
-                        <p className="rounded-lg p-1.5" style={{ background: "var(--accent-soft)", color: "var(--text-primary)" }}>She paused, wondering whether he would still be waiting.</p>
-                        <p style={{ color: "var(--text-secondary)" }}>A train pulled in, and the platform filled with noise.</p>
-                        <p style={{ color: "var(--text-muted)" }}>她停下脚步，想着他是否还在等。</p>
-                      </div>
-                      <div className="w-10 flex flex-col gap-1.5">
-                        {["循环", "上句", "下句", "1.0×", "译"].map((l, i) => (
-                          <span key={l} className="rounded-lg py-1.5 text-center text-[11px] font-medium" style={i === 0 ? { background: "var(--accent-primary)", color: "var(--accent-on-primary)" } : { background: "var(--bg-subtle)", color: "var(--text-secondary)" }}>{l}</span>
-                        ))}
-                      </div>
+
+            <div className="mt-10 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+              <div>
+                <SectionHeading eyebrow="移动优先体验" title="为碎片时间而设计" lead="地铁上、排队时、睡前十分钟，打开就能接着上一句继续。" />
+                <div className="mt-8 grid sm:grid-cols-2 gap-4">
+                  {[
+                    ["右侧单手快捷操作栏", "循环、上一句、下一句、倍速、译文，拇指可及，不挡文本。"],
+                    ["离线下载", "提前下载音视频，没网也能完整学习。"],
+                    ["后台播放", "锁屏、切到别的 App，听力不中断。"],
+                    ["跨设备云端同步", "手机上听到哪，电脑上就从哪继续。"],
+                  ].map(([title, body]) => (
+                    <div key={title} className="rounded-2xl p-5" style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-subtle)" }}>
+                      <p className="text-[15px] font-semibold">{title}</p>
+                      <p className="mt-1.5 text-[14px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>{body}</p>
                     </div>
-                    <div className="mt-3 rounded-xl p-2 flex items-center gap-2" style={{ background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}>
-                      <span className="inline-grid size-7 place-items-center rounded-full text-[11px]" style={{ background: "var(--accent-primary)", color: "var(--accent-on-primary)" }}>❚❚</span>
-                      <div className="flex-1"><div className="h-1 rounded-full" style={{ background: "var(--bg-subtle)" }}><div className="h-1 w-1/2 rounded-full" style={{ background: "var(--accent-primary)" }} /></div></div>
-                      <span className="text-[11px]" style={{ color: "var(--text-muted)" }}>已下载</span>
+                  ))}
+                </div>
+              </div>
+              <div className="flex justify-center">
+                <div className="w-[260px] sm:w-[280px] rounded-[38px] p-2.5" style={{ background: "var(--text-primary)", boxShadow: "var(--shadow-book)" }}>
+                  <div className="rounded-[30px] overflow-hidden" style={{ background: "var(--bg-canvas)" }}>
+                    <div className="h-7 flex items-center justify-center"><span className="h-1.5 w-16 rounded-full" style={{ background: "var(--border-strong)" }} /></div>
+                    <div className="px-3 pb-3">
+                      <p className="text-[11px] font-semibold" style={{ color: "var(--accent-secondary)" }}>分级小说 · 第 3 册</p>
+                      <p className="text-[13px] font-semibold" style={{ fontFamily: "var(--font-serif)" }}>Chapter 12</p>
+                      <div className="mt-2 flex gap-2">
+                        <div className="flex-1 space-y-2 text-[11.5px] leading-snug" style={{ fontFamily: "var(--font-reading)" }}>
+                          <p style={{ color: "var(--text-secondary)" }}>The rain had stopped by the time she reached the station.</p>
+                          <p className="rounded-lg p-1.5" style={{ background: "var(--accent-soft)", color: "var(--text-primary)" }}>She paused, wondering whether he would still be waiting.</p>
+                          <p style={{ color: "var(--text-secondary)" }}>A train pulled in, and the platform filled with noise.</p>
+                          <p style={{ color: "var(--text-muted)" }}>她停下脚步，想着他是否还在等。</p>
+                        </div>
+                        <div className="w-10 flex flex-col gap-1.5">
+                          {["循环", "上句", "下句", "1.0×", "译"].map((l, i) => (
+                            <span key={l} className="rounded-lg py-1.5 text-center text-[11px] font-medium" style={i === 0 ? { background: "var(--accent-primary)", color: "var(--accent-on-primary)" } : { background: "var(--bg-subtle)", color: "var(--text-secondary)" }}>{l}</span>
+                          ))}
+                        </div>
+                      </div>
+                      <div className="mt-3 rounded-xl p-2 flex items-center gap-2" style={{ background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}>
+                        <span className="inline-grid size-7 place-items-center rounded-full text-[11px]" style={{ background: "var(--accent-primary)", color: "var(--accent-on-primary)" }}>❚❚</span>
+                        <div className="flex-1"><div className="h-1 rounded-full" style={{ background: "var(--bg-subtle)" }}><div className="h-1 w-1/2 rounded-full" style={{ background: "var(--accent-primary)" }} /></div></div>
+                        <span className="text-[11px]" style={{ color: "var(--text-muted)" }}>已下载</span>
+                      </div>
                     </div>
                   </div>
                 </div>
