@@ -357,7 +357,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     let active = true;
-    fetch(resolveApiUrl("/shows/index.json?v=20261208-voa"), { cache: "no-store" })
+    fetch("/shows/index.json?v=20261208-voa", { cache: "no-store" })
       .then((res) => (res.ok ? res.json() : fetch(resolveApiUrl("/api/shows")).then((live) => (live.ok ? live.json() : Promise.reject(new Error("无法读取片库"))))))
       .then((data: { videos?: ShowItem[] }) => {
         if (!active) return;
@@ -460,7 +460,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           activeCueIndexRef.current = idx;
           setActiveCueIndex(idx);
         }
-        if (loopSentence && lockedCue && shouldRestartSentenceLoop(t, lockedCue.startSec, lockedCue.endSec, el.playbackRate)) {
+        if (!el.hasAttribute("data-native-clock") && loopSentence && lockedCue && shouldRestartSentenceLoop(t, lockedCue.startSec, lockedCue.endSec, el.playbackRate)) {
           el.currentTime = lockedCue.startSec;
           void el.play().catch(() => {});
         }
@@ -484,7 +484,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       activeCueIndexRef.current = idx;
       setActiveCueIndex(idx);
     }
-    if (loopSentence && lockedCue && shouldRestartSentenceLoop(t, lockedCue.startSec, lockedCue.endSec, el.playbackRate)) {
+    if (!el.hasAttribute("data-native-clock") && loopSentence && lockedCue && shouldRestartSentenceLoop(t, lockedCue.startSec, lockedCue.endSec, el.playbackRate)) {
       el.currentTime = lockedCue.startSec;
       void el.play().catch(() => {});
     }
@@ -899,6 +899,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                     const h = cropBottom > 0 ? videoHeight * (1 - cropBottom) : videoHeight;
                     setVideoAspect(`${videoWidth} / ${h}`);
                   }
+                  if (e.currentTarget.hasAttribute("data-native-clock") && !e.currentTarget.paused) return;
                   const pendingSeek = pendingSeekSecRef.current;
                   if (pendingSeek !== null) {
                     pendingSeekSecRef.current = null;

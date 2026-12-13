@@ -1,0 +1,13 @@
+// Wire-compatible subset of the Android emulator's emulator_controller.proto.
+syntax = "proto3";
+package android.emulation.control;
+message AudioFormat {
+  uint64 samplingRate = 1;
+  int32 channels = 2;
+  int32 format = 3;
+}
+message AudioPacket {
+  AudioFormat format = 1;
+  uint64 timestamp = 2;
+  bytes audio = 3;
+}

@@ -6,7 +6,7 @@ import type { PlaybackState, PlaybackTrack } from './backgroundPlaybackControlle
 import { loadOfflineCatalog } from '../media/offlineCatalog';
 import { findOfflineMediaRecord, normalizeRemoteKey } from '../media/offlineMediaStore';
 import { resolveMediaUrl } from '../media/mediaUrl';
-export interface BackgroundMediaOptions { source:string; media:()=>HTMLMediaElement|null; loop?:{start:number;end:number}; autoAdvance?:boolean; showVideo?:boolean; onRestore?:(state:PlaybackState)=>void }
+export interface BackgroundMediaOptions { source:string; media:()=>HTMLMediaElement|null; loop?:{start:number;end:number}; autoAdvance?:boolean; showVideo?:boolean; onComplete?:()=>void; onRestore?:(state:PlaybackState)=>void }
 let playbackIntent=0;
 async function playlist(source:string){
  const cached=findOfflineMediaRecord(source);const key=normalizeRemoteKey(cached?.remotePath??source);const catalog=await loadOfflineCatalog();
@@ -34,6 +34,7 @@ function bindControls(m:HTMLMediaElement, options:()=>BackgroundMediaOptions) {
   const originalMute=m.muted;
   let position=m.currentTime, speed=m.playbackRate, playing=false, ended=false;
   let pending=false, disposed=false, revision=0, active=false;
+  let activeId='', completed=false;
   let lastSample=performance.now(), advancing=false;
   const matches=(s:PlaybackState)=>s.continuous && s.owner==='native' && key &&
     normalizeRemoteKey(s.items[s.index]?.remoteUrl??'')===key;
@@ -61,6 +62,10 @@ function bindControls(m:HTMLMediaElement, options:()=>BackgroundMediaOptions) {
   }
   function sync(s:PlaybackState){
     if(disposed)return;
+    if(active && activeId && !completed && s.completedId===activeId){
+      completed=true;
+      options().onComplete?.();
+    }
     if(!matches(s)){
       if(active){
         active=false; advancing=false; playing=false;
@@ -69,6 +74,8 @@ function bindControls(m:HTMLMediaElement, options:()=>BackgroundMediaOptions) {
       return;
     }
     const first=!active, wasPlaying=playing;
+    activeId=s.items[s.index].id;
+    if(!s.completedId)completed=false;
     active=true;position=s.position;lastSample=performance.now();speed=s.rate;
     playing=s.playing;ended=!!s.ended;advancing=playing&&!s.buffering;
     syncPicture();
@@ -128,7 +135,10 @@ function bindControls(m:HTMLMediaElement, options:()=>BackgroundMediaOptions) {
   if(wasRunning&&!active)void play().catch(()=>{});
   return {
     syncPicture,
-    loop:()=>{if(active)void command('loop',{loop:options().loop});},
+    loop:()=>{
+      const next=options().loop;
+      if(active && (next || controller.state.loop))void command('loop',{loop:next});
+    },
     dispose(){
       disposed=true;
       window.removeEventListener('background-playback-state',update);

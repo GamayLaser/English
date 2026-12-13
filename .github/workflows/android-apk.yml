@@ -39,6 +39,14 @@ jobs:
         run: |
           npm run build
           npx cap sync android
+      - name: Generate local test video for the instrumentation APK only
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+          mkdir -p android/app/src/androidTest/assets
+          ffmpeg -loglevel error -f lavfi -i testsrc2=size=256x144:rate=15 -f lavfi -i sine=frequency=880:sample_rate=44100 -t 30 -c:v libx264 -pix_fmt yuv420p -c:a aac -movflags +faststart android/app/src/androidTest/assets/video.mp4
       - name: Prepare persistent signing identity
         env:
           CADENCE_SIGNING_BASE64: ${{ secrets.CADENCE_ANDROID_KEYSTORE_BASE64 }}
@@ -103,6 +111,11 @@ jobs:
           pulseaudio --start --exit-idle-time=-1
           pactl load-module module-null-sink sink_name=cadence
           pactl set-default-sink cadence
+          echo "PULSE_SERVER=unix:$(pactl info | sed -n 's/^Server String: //p')" >> "$GITHUB_ENV"
+          echo "PULSE_SINK=cadence" >> "$GITHUB_ENV"
+          python3 -m venv "$RUNNER_TEMP/speaker"
+          "$RUNNER_TEMP/speaker/bin/pip" install grpcio-tools
+          "$RUNNER_TEMP/speaker/bin/python" -m grpc_tools.protoc -Iscripts --python_out="$RUNNER_TEMP" scripts/speaker.proto
       - name: Verify upgrade preservation, background playback and downloads UI
         uses: reactivecircus/android-emulator-runner@v2
         with:
@@ -110,7 +123,7 @@ jobs:
           target: google_apis
           arch: x86_64
           profile: pixel_2
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none
+          emulator-options: -no-window -grpc 8556 -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none
           disable-animations: true
           script: |
             bash scripts/ci-android-update-preservation.sh

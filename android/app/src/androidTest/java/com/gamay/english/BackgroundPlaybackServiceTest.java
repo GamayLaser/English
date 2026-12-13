@@ -39,7 +39,13 @@ public class BackgroundPlaybackServiceTest {
         fail("Timed out waiting for playback condition; " + diagnostic());
     }
     private String diagnostic() throws Exception {
-        return main(() -> BackgroundPlaybackService.current == null ? "service absent" : BackgroundPlaybackService.current.snapshot().toString());
+        return main(() -> {
+            if(BackgroundPlaybackService.current==null)return "service absent";
+            JSONObject state=BackgroundPlaybackService.current.snapshot();
+            state.remove("items");
+            state.remove("activityIntervals");
+            return state.toString();
+        });
     }
     private void deliverNoisyCallback() throws Exception {
         main(() -> {
@@ -63,13 +69,13 @@ public class BackgroundPlaybackServiceTest {
         JSONObject last = snapshot();
         while (SystemClock.elapsedRealtime() < deadline) {
             last = snapshot();
-            assertEquals("Playback session changed while waiting for background progress: " + last, id, last.optString("sessionId"));
-            assertEquals("Playback owner changed while waiting for background progress: " + last, "native", last.optString("owner"));
-            assertFalse("Native playback failed: " + last, last.has("error"));
+            assertEquals("Playback session changed while waiting for background progress: " + diagnostic(), id, last.optString("sessionId"));
+            assertEquals("Playback owner changed while waiting for background progress: " + diagnostic(), "native", last.optString("owner"));
+            assertFalse("Native playback failed: " + diagnostic(), last.has("error"));
             if (last.optDouble("position") > before + delta) return;
             Thread.sleep(100);
         }
-        fail("Audio did not advance in background by " + delta + " seconds from " + before + "; " + last);
+        fail("Audio did not advance in background by " + delta + " seconds from " + before + "; " + diagnostic());
     }
     private File wav() throws Exception { return wav(220); }
     private File wav(int frequency) throws Exception {
@@ -91,6 +97,34 @@ public class BackgroundPlaybackServiceTest {
         return new JSONObject().put("sessionId", session).put("items", items).put("index", 0).put("position", 1)
             .put("duration", 30).put("rate", 1).put("playing", true).put("autoAdvance", false);
     }
+    @Test public void videoKeepsSoundAcrossHomeAndPictureResyncs() throws Exception {
+        File file=new File(context.getFilesDir(),"offline-media/ci-playback/video.mp4");
+        assertTrue(file.getParentFile().mkdirs() || file.getParentFile().isDirectory());
+        try(java.io.InputStream asset=instrumentation.getContext().getAssets().open("video.mp4")){
+            Files.copy(asset,file.toPath(),java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+        }
+        MainActivity activity=(MainActivity)instrumentation.startActivitySync(new Intent(context,MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+        try {
+            readyContent(activity);
+            JSONObject cached=new JSONObject().put("id","L1E01 - Welcome").put("title","CI video").put("module","shows")
+                .put("remotePath","/shows/L1E01%20-%20Welcome.mp4").put("localPath","offline-media/ci-playback/video.mp4")
+                .put("localUri",android.net.Uri.fromFile(file).toString()).put("bytes",file.length()).put("downloadedAt",1);
+            js(activity,"localStorage.setItem('english:offline-media-v1',JSON.stringify(["+cached+"]))");
+            main(() -> { activity.getBridge().getWebView().loadUrl("https://localhost/shows?item=L1E01%20-%20Welcome");return null; });
+            await(() -> "true".equals(js(activity,"!!document.querySelector('video[data-native-clock]') && document.querySelector('video').readyState>=1")));
+            js(activity,"window._video=document.querySelector('video');window._frame=()=>Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype,'currentTime').get.call(_video);document.querySelector('button[aria-label=播放]').click()");
+            await(() -> "true".equals(js(activity,"_video.muted && _frame()>.3 && Math.abs(_frame()-_video.currentTime)<.5")));
+            String id=snapshot().getString("sessionId");
+            assertTrue(snapshot().getBoolean("continuous"));
+            context.startActivity(new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+            awaitProgress(id,snapshot().getDouble("position"),11);
+            context.startActivity(new Intent(context,MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+            await(() -> "true".equals(js(activity,"_video.muted && _frame()>10 && Math.abs(_frame()-_video.currentTime)<.5")));
+            awaitProgress(id,snapshot().getDouble("position"),.8);
+        } finally {
+            main(()->{if(BackgroundPlaybackService.current!=null)BackgroundPlaybackService.current.stopSession(null);activity.finish();return null;});
+        }
+    }
     @Test public void podcastKeepsOneAudioSessionAcrossHomeAndReturn() throws Exception {
         File file = wav(440);
         MainActivity activity = (MainActivity)instrumentation.startActivitySync(new Intent(context,MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
@@ -98,15 +132,15 @@ public class BackgroundPlaybackServiceTest {
             readyContent(activity);
             JSONObject cached = new JSONObject().put("id","ep-001").put("title","CI tone").put("module","podcasts")
                 .put("remotePath","/podcasts/001.m4a").put("localPath","offline-media/ci-playback/fixture.wav")
-                .put("localUri",file.toURI().toString()).put("bytes",file.length()).put("downloadedAt",1);
+                .put("localUri",android.net.Uri.fromFile(file).toString()).put("bytes",file.length()).put("downloadedAt",1);
             js(activity,"localStorage.setItem('english:offline-media-v1',JSON.stringify(["+cached+"]))");
             main(() -> { activity.getBridge().getWebView().loadUrl("https://localhost/podcasts?item=ep-001");return null; });
             await(() -> "true".equals(js(activity,"!!document.querySelector('audio[data-native-clock]')")));
-            js(activity,"window._ciErrors=[];window.addEventListener('background-playback-error',e=>_ciErrors.push(e.detail));document.querySelector('audio').play().catch(e=>_ciErrors.push(String(e)))");
+            js(activity,"window._ciErrors=[];window.addEventListener('background-playback-error',e=>_ciErrors.push(e.detail));document.querySelector('audio[data-native-clock]').play().catch(e=>_ciErrors.push(String(e)))");
             await(() -> snapshot().optBoolean("continuous") && snapshot().optDouble("position")>.5);
             String id=snapshot().getString("sessionId");
             assertEquals("native",snapshot().getString("owner"));
-            assertEquals("true",js(activity,"document.querySelector('audio').muted && Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype,'paused').get.call(document.querySelector('audio'))"));
+            assertEquals("true",js(activity,"document.querySelector('audio[data-native-clock]').muted && Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype,'paused').get.call(document.querySelector('audio[data-native-clock]'))"));
             java.lang.reflect.Field field=BackgroundPlaybackService.class.getDeclaredField("player");
             field.setAccessible(true);
             androidx.media3.exoplayer.ExoPlayer player=main(()->(androidx.media3.exoplayer.ExoPlayer)field.get(BackgroundPlaybackService.current));
@@ -118,13 +152,13 @@ public class BackgroundPlaybackServiceTest {
             assertSame(player,main(()->field.get(BackgroundPlaybackService.current)));
             assertEquals(audioSession,main(player::getAudioSessionId).intValue());
             context.startActivity(new Intent(context,MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
-            await(() -> "true".equals(js(activity,"document.visibilityState==='visible'&&!document.querySelector('audio').paused")));
+            await(() -> "true".equals(js(activity,"document.visibilityState==='visible'&&!document.querySelector('audio[data-native-clock]').paused")));
             awaitProgress(id,snapshot().getDouble("position"),.8);
             assertSame(player,main(()->field.get(BackgroundPlaybackService.current)));
             assertEquals("[]",js(activity,"_ciErrors"));
-            js(activity,"document.querySelector('audio').pause()");
+            js(activity,"document.querySelector('audio[data-native-clock]').pause()");
             await(()->!snapshot().getBoolean("playing"));
-            js(activity,"document.querySelector('audio').currentTime=4");
+            js(activity,"document.querySelector('audio[data-native-clock]').currentTime=4");
             await(()->Math.abs(snapshot().getDouble("position")-4)<.2);
         } finally {
             main(()->{if(BackgroundPlaybackService.current!=null)BackgroundPlaybackService.current.stopSession(null);activity.finish();return null;});
@@ -203,7 +237,7 @@ public class BackgroundPlaybackServiceTest {
             js(activity,"window.__cadencePauseForNative=function(id){_ciDetached.pause();_ciDetached.muted=true;return {sessionId:id,position:_ciDetached.currentTime,rate:1,paused:_ciDetached.paused}};"
                 + "window.Capacitor.nativePromise('BackgroundPlayback','setState',"+s+").then(()=>window.Capacitor.nativePromise('BackgroundPlayback','enterBackground',{sessionId:'ci-both'}))");
             await(() -> "native".equals(snapshot().optString("owner")));
-            assertEquals("true", js(activity,"String(_ciDom.paused&&_ciDetached.paused&&!_ciDom.muted&&_ciDetached.muted)"));
+            assertEquals("true", js(activity,"_ciDom.paused&&_ciDetached.paused&&!_ciDom.muted&&_ciDetached.muted"));
             awaitProgress("ci-both", snapshot().getDouble("position"), .5);
         } finally {
             js(activity,"if(window._ciDom){_ciDom.pause();_ciDom.remove()}if(window._ciDetached)_ciDetached.pause();delete window.__cadencePauseForNative;delete window.__cadenceRegisteredMedia");

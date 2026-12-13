@@ -73,7 +73,7 @@ public class BackgroundPlaybackService extends Service {
         long end = (long) (loop.optDouble("end") * 1000);
         long pos = player.getCurrentPosition();
         if (loopRestarting) {
-            if (pos + 150 < end && pos + 80 >= start) loopRestarting = false;
+            if (pos < end && pos + 80 >= start) loopRestarting = false;
             return;
         }
         if (pos >= end - 40) { loopRestarting = true; player.seekTo(start); }
@@ -118,13 +118,19 @@ public class BackgroundPlaybackService extends Service {
         handler.post(tick);
     }
     private final Runnable tick = new Runnable() {
+        private long nextProgress;
         @Override public void run() {
-            if (nativeOwner() && player != null) {
-                snapshotPlayer();
+            boolean advancing = nativeOwner() && player != null && player.isPlaying();
+            if (advancing) {
                 applyLoop();
-                publish();
+                long now = SystemClock.elapsedRealtime();
+                if (now >= nextProgress) {
+                    nextProgress = now + 250;
+                    snapshotPlayer();
+                    publish();
+                }
             }
-            handler.postDelayed(this, 250);
+            handler.postDelayed(this, advancing && state.optJSONObject("loop") != null ? 50 : 250);
         }
     };
     @Override public IBinder onBind(Intent intent) { return new LocalBinder(); }
@@ -182,6 +188,8 @@ public class BackgroundPlaybackService extends Service {
                     || !PlaybackValidation.number(loop.getDouble("end"), loop.getDouble("start") + .05, 604800)))
                     throw new IllegalArgumentException("loop");
                 put(state, "loop", loop);
+                if (loop != null && (state.optDouble("position") < loop.optDouble("start") || state.optDouble("position") >= loop.optDouble("end")))
+                    player.seekTo((long)(loop.optDouble("start") * 1000));
                 loopRestarting = false;
                 break;
             case "play": case "pause": case "seek":
@@ -209,6 +217,9 @@ public class BackgroundPlaybackService extends Service {
                 .setMediaSourceFactory(new DefaultMediaSourceFactory(this, new DefaultExtractorsFactory().setConstantBitrateSeekingEnabled(true)))
                 .setLoadControl(load)
                 .build();
+            // The page renders the muted picture. Do not allocate another video decoder in the service.
+            player.setTrackSelectionParameters(player.getTrackSelectionParameters().buildUpon()
+                .setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, true).build());
             final ExoPlayer ownedPlayer = player;
             player.setAudioAttributes(new AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_SPEECH).build(), true);
             // Network wake mode holds a Wi-Fi lock; screen-off streaming otherwise stalls in buffering.
@@ -218,6 +229,7 @@ public class BackgroundPlaybackService extends Service {
                 @Override public void onPlaybackStateChanged(int status) {
                     if (player != ownedPlayer || changing || !nativeOwner()) return;
                     if (status != Player.STATE_ENDED) return;
+                    if (state.optJSONObject("loop") == null) put(state, "completedId", item().optString("id"));
                     if (state.optJSONObject("loop") != null) { player.seekTo((long)(state.optJSONObject("loop").optDouble("start") * 1000)); player.play(); }
                     else if (state.optBoolean("autoAdvance", false) && state.optInt("index") + 1 < state.optJSONArray("items").length()) { put(state, "playing", true); move(1); }
                     else { put(state, "playing", false); publish(); }
@@ -267,7 +279,7 @@ public class BackgroundPlaybackService extends Service {
         if (player == null) return;
         diagnose("command-" + action);
         switch (action) {
-            case "play": state.remove("error"); updateCard(true);
+            case "play": state.remove("completedId"); state.remove("error"); updateCard(true);
                 if (player.getPlaybackState() == Player.STATE_ENDED) player.seekTo(0);
                 if (player.getPlaybackState() == Player.STATE_IDLE) player.prepare();
                 player.play(); break;
@@ -277,7 +289,12 @@ public class BackgroundPlaybackService extends Service {
             case "seek":
                 if (!PlaybackValidation.number(position, 0, 604800)) throw new IllegalArgumentException("position");
                 double duration = state.optDouble("duration");
-                JSONObject loop = state.optJSONObject("loop"); if (loop != null) position = Math.max(loop.optDouble("start"), Math.min(loop.optDouble("end"), position));
+                JSONObject loop = state.optJSONObject("loop");
+                // The page may be selecting a new sentence. Its loop update follows the seek.
+                if (loop != null && (position < loop.optDouble("start") || position >= loop.optDouble("end"))) {
+                    state.remove("loop");
+                    loopRestarting = false;
+                }
                 player.seekTo((long)(Math.min(position, duration > 0 ? duration : position) * 1000)); break;
             default: throw new IllegalArgumentException("action");
         }
@@ -287,6 +304,7 @@ public class BackgroundPlaybackService extends Service {
         int next = state.optInt("index") + delta;
         if (next < 0 || next >= state.optJSONArray("items").length()) return;
         checkpointActivity(true);
+        if (!item().optString("id").equals(state.optString("completedId"))) state.remove("completedId");
         put(state, "index", next); put(state, "position", 0); put(state, "duration", item().optDouble("duration", 0));
         state.remove("loop"); state.remove("error"); loadCurrent(); publish();
     }

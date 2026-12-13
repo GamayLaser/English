@@ -467,6 +467,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }, [routeQuery, episodes, openEpisode]);
   useBackgroundMedia({ autoAdvance: true, source: episode?.audioUrl ?? "", media: () => audioRef.current,
     loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
+    onComplete: () => { if (selectedMeta && !completedIds.has(selectedMeta.id)) toggleCompleted(selectedMeta.id); },
     onRestore: state => { setSpeed(state.rate); seekArmedRef.current = true; setSeekArmed(true); setIsPlaying(state.playing); } });
 
   function toggleCompleted(id: string) {
@@ -596,7 +597,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     paintProgress(t);
     if (selectedMeta && seekArmedRef.current) rememberPlaybackPosition(`podcast:${selectedMeta.id}`, t);
     if (!seekArmedRef.current || !cues.length) return;
-    if (loopSentence && lockedCue && audioRef.current && shouldRestartSentenceLoop(t, lockedCue.startSec, lockedCue.endSec, audioRef.current.playbackRate)) {
+    if (loopSentence && lockedCue && audioRef.current && !audioRef.current.hasAttribute("data-native-clock") && shouldRestartSentenceLoop(t, lockedCue.startSec, lockedCue.endSec, audioRef.current.playbackRate)) {
       audioRef.current.currentTime = lockedCue.startSec + 0.01;
       void audioRef.current.play().catch(() => { });
       return;
@@ -1097,6 +1098,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               onLoadedMetadata={(e) => {
                 const duration = e.currentTarget.duration;
                 if (Number.isFinite(duration)) setAudioDuration(duration);
+                if (e.currentTarget.hasAttribute("data-native-clock") && !e.currentTarget.paused) return;
                 e.currentTarget.playbackRate = speed;
                 if (autoPlayNextRef.current) {
                   autoPlayNextRef.current = false;

@@ -1,6 +1,6 @@
 import type { NativeActivityInterval } from './backgroundPlaybackLearning';
 export interface PlaybackTrack { id:string; title:string; subtitle?:string; uri:string; remoteUrl:string; artworkUri?:string; route:string; progressKey:string; duration?:number }
-export interface PlaybackState { sessionId:string; continuous?:boolean; ended?:boolean; endedSessionId?:string; items:PlaybackTrack[]; index:number; position:number; duration:number; playing:boolean; buffering?:boolean; rate:number; owner:'web'|'native'; loop?:{start:number;end:number}; autoAdvance?:boolean; error?:string; sequence:number; activityIntervals?:NativeActivityInterval[] }
+export interface PlaybackState { sessionId:string; continuous?:boolean; completedId?:string; ended?:boolean; endedSessionId?:string; items:PlaybackTrack[]; index:number; position:number; duration:number; playing:boolean; buffering?:boolean; rate:number; owner:'web'|'native'; loop?:{start:number;end:number}; autoAdvance?:boolean; error?:string; sequence:number; activityIntervals?:NativeActivityInterval[] }
 export type StateInput = Omit<PlaybackState,'owner'|'sequence'>;
 export interface PlaybackBridge { startNative(state:StateInput):Promise<PlaybackState>; setState(state:StateInput):Promise<PlaybackState>; enterBackground(input:{sessionId:string}):Promise<PlaybackState>; takeForeground(input:{sessionId:string}):Promise<PlaybackState>; getState():Promise<PlaybackState>; stop(input:{sessionId?:string}):Promise<unknown> }
 export interface PlaybackMedia { currentTime:number; duration:number; playbackRate:number; paused:boolean; pause():void; play():Promise<void> }
@@ -30,7 +30,7 @@ export class PlaybackController {
   const generation=++this.generation;
   this.pausedHandoff=null;
   this.media=null;
-  const state:PlaybackState={...idlePlayback(),sessionId:crypto.randomUUID(),continuous:true,owner:'native',
+  const state:PlaybackState={...idlePlayback(),sessionId:crypto.randomUUID?.() ?? `native-${Date.now()}-${generation}`,continuous:true,owner:'native',
    items,index,position:media.currentTime,duration:Number.isFinite(media.duration)?media.duration:0,
    rate:media.playbackRate,playing:true,...options};
   const previous=this.state;

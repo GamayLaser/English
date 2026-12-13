@@ -17,11 +17,20 @@ run_instrumentation() {
 # Record only the CI virtual sink, never a microphone. Check for the 440 Hz WAV after Home.
 parec --device=cadence.monitor --format=s16le --rate=8000 --channels=1 --raw > "$RUNNER_TEMP/playback.pcm" &
 monitor=$!
+PYTHONPATH="$RUNNER_TEMP" "$RUNNER_TEMP/speaker/bin/python" scripts/ci-emulator-output.py "$RUNNER_TEMP/emulator.pcm" &
+speaker=$!
+pactl list short sink-inputs
 run_instrumentation com.gamay.english.BackgroundPlaybackServiceTest background-playback
+kill "$speaker" || true
+wait "$speaker" || true
 kill "$monitor" || true
 wait "$monitor" || true
 adb logcat -d -s CadencePlayback:I > artifacts/android-qa/playback-events.txt
-python3 scripts/check-playback-tone.py "$RUNNER_TEMP/playback.pcm" | tee artifacts/android-qa/playback-tone.txt || failed=1
+for hz in 440 880; do
+  if ! python3 scripts/check-playback-tone.py "$RUNNER_TEMP/emulator.pcm" "$hz" | tee "artifacts/android-qa/emulator-$hz.txt"; then
+    python3 scripts/check-playback-tone.py "$RUNNER_TEMP/playback.pcm" "$hz" | tee "artifacts/android-qa/playback-$hz.txt" || failed=1
+  fi
+done
 run_instrumentation com.gamay.english.OfflineDownloadsUiTest offline-downloads-ui
 adb pull /sdcard/Android/data/com.gamay.english/files/qa-downloads artifacts/android-qa/downloads || true
 if [ "$failed" -ne 0 ]; then exit 1; fi

@@ -505,7 +505,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     if (loopSentenceRef.current && !player.paused) {
       const lockedIdx = activeCueIndexRef.current;
       const locked = lockedIdx >= 0 ? cues[lockedIdx] : undefined;
-      if (locked && shouldRestartSentenceLoop(t, locked.startSec, locked.endSec, player.playbackRate)) {
+      if (locked && player.hasAttribute("data-native-clock") && t >= locked.endSec) return;
+      if (!player.hasAttribute("data-native-clock") && locked && shouldRestartSentenceLoop(t, locked.startSec, locked.endSec, player.playbackRate)) {
         player.currentTime = locked.startSec + 0.01;
         return;
       }
@@ -591,7 +592,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     if (!player) return false;
     skipNextAutoScrollRef.current = true;
     const targetSec = Math.max(0, cues[index].startSec);
-    if (player.readyState >= 1) {
+    if (player.hasAttribute("data-native-clock") || player.readyState >= 1) {
       player.currentTime = targetSec;
     } else {
       player.addEventListener("loadedmetadata", () => {
@@ -710,7 +711,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         const player = prepareChapterAudio(data);
         if (player) {
           const firstCueStart = data.cues[0].startSec;
-          if (player.readyState >= 1) {
+          if (player.hasAttribute("data-native-clock") || player.readyState >= 1) {
             player.currentTime = firstCueStart;
           } else {
             player.addEventListener("loadedmetadata", () => {
@@ -1273,7 +1274,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       const target = resumeAt > 1 && (liveDuration === 0 || resumeAt < liveDuration - 1) ? resumeAt : chapter.cues![0].startSec;
       current.currentTime = target;
     };
-    if (current.readyState >= 1) {
+    if (current.hasAttribute("data-native-clock") || current.readyState >= 1) {
       current.currentTime = startAt;
     } else {
       current.addEventListener("loadedmetadata", applyStartTime, { once: true });

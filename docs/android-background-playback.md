@@ -1,14 +1,37 @@
 # Android background playback and offline library
 
-Cadence 1.3.0 (versionCode 5) adds native sound while backgrounded and a unified three-tab download library. All changes use the established signing identity; app-private media, WebView storage, annotations and learning data are preserved.
+## Cadence 1.3.10 (versionCode 16)
 
-## Playback ownership
+Android keeps one Media3 ExoPlayer from the first play through Home, screen off and return.
+This replaces the foreground HTML audio to background native transfer for reading, podcasts,
+EnglishPod, American English and shows. The browser build continues to use normal HTML media.
 
-Existing HTML audio/video controls, transcript layout and subtitle seeking remain foreground UI. The BackgroundPlayback Capacitor plugin mirrors their logical state to an internal foreground mediaPlayback service. The native ExoPlayer owns audio when the Activity backgrounds or a media page detaches; the visible matching ready page explicitly claims ownership back. No PiP is created. A modern WebView native audio mute guard prevents duplicate audible playback while JS pauses; old WebViews without MUTE_AUDIO wait for the DOM pause acknowledgement.
+### Playback ownership
 
-A single session ID, monotonic snapshots and serialized writes reject stale controls. Previous/next performs the complete handoff-command-route transaction before the old page can reclaim playback. A native terminal snapshot includes endedSessionId, so only the ended session is cleared. Notification routes are restricted internal content pages; URL requests are consumed once, allowing normal later selections.
+* The Android course element exposes page controls and a native position clock through
+  `useBackgroundMedia`. The adapter only affects the bound element. Audio elements stay
+  paused. The visible video element plays muted and follows the native clock. Hiding the
+  picture never sends pause to the service. The service disables its own video decoder.
+* `startNative` validates the queue before replacing a session. Native controls carry
+  session and track index so a delayed seek or pause cannot control a different chapter.
+  Foreground reclaim is disabled for continuous sessions. The legacy mirrored-session
+  path remains for compatibility and instrumentation.
+* Establish the foreground service before requesting playback. Media3 handles focus.
+  Do not introduce a separate focus probe or retry play on focus loss. A timeline
+  advancing or isPlaying alone cannot establish whether the system is outputting sound.
+* The service retains notification controls, speed, sentence loop, auto advance,
+  and native listening intervals. A page using the native clock skips DOM activity credit.
+  Persist only title and progress key for attributing native intervals after a reload.
 
-The service publishes system MediaSession/MediaStyle metadata and previous/play-pause/next/seek controls, handles focus and noisy output, retains playback speed and sentence loop bounds, and can advance its prepared playlist while JS is suspended. Sources are resolved HTTPS or validated files under files/offline-media; canonical remote paths remain cache identities. Native wallclock listening intervals have stable IDs, are split at 60 seconds and retained in a bounded journal. Frontend credit is associated with the captured learning owner and uses existing interval deduplication.
+### Regression checks
+
+The Android workflow seeds an offline test profile only in the instrumentation app.
+On Android 15 it exercises the packaged podcast and video pages with local test media,
+including Home, more than ten seconds in the background and return. The podcast test
+compares player identity and audio session ID. The video test reads the underlying
+WebView frame time after resuming. The emulator speaker stream or the CI PulseAudio monitor checks the virtual output separately
+for 440 and 880 Hz. A missing or short signal fails publication even if the progress
+assertions pass. Physical device audio routing and OEM power policies require phone testing.
 
 ## Offline library
 

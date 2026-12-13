@@ -193,7 +193,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const audioSrc = lesson ? resolveMediaUrl(lesson.audioUrl) : "";
   const hasZh = cues.some((cue) => cue.zh);
   const backgroundLockedCue = loopSentence ? cues.find(cue => cue.id === lockedCueId) : undefined;
-  useBackgroundMedia({ autoAdvance: true, source: audioSrc, media: () => audioRef.current,
+  useBackgroundMedia({ autoAdvance: true, source: audioSrc, onComplete: () => markCompleted(selected.id), media: () => audioRef.current,
     loop: backgroundLockedCue ? {start: backgroundLockedCue.startSec, end: backgroundLockedCue.endSec} : undefined,
     onRestore: state => { setSpeed(state.rate); seekArmedRef.current = true; setSeekArmed(true); setIsPlaying(state.playing); } });
 
@@ -383,7 +383,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
       if (!seekArmedRef.current) return;
       if (loopSentence && lockedCueId) {
         const locked = cues.find((item) => item.id === lockedCueId);
-        if (locked && audioRef.current && !audioRef.current.paused && shouldRestartSentenceLoop(t, locked.startSec, locked.endSec, audioRef.current.playbackRate)) {
+        if (locked && audioRef.current && !audioRef.current.hasAttribute("data-native-clock") && !audioRef.current.paused && shouldRestartSentenceLoop(t, locked.startSec, locked.endSec, audioRef.current.playbackRate)) {
           audioRef.current.currentTime = locked.startSec + 0.01;
           return;
         }
@@ -629,6 +629,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
               src={audioSrc}
               preload={seekArmed || isPlaying ? "auto" : "metadata"}
               onLoadedMetadata={(e) => {
+                if (e.currentTarget.hasAttribute("data-native-clock") && !e.currentTarget.paused) return;
                 e.currentTarget.playbackRate = speed;
                 if (autoPlayNextRef.current) {
                   autoPlayNextRef.current = false;

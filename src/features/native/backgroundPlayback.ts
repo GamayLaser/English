@@ -27,7 +27,7 @@ function registerSession(s:PlaybackState){
  if(!sessionLearning||sessionLearning.actor!==snapshot.actorId)sessionLearning={actor:snapshot.actorId??null,since:Date.now(),tracks:[]};
  learningOwner=captureLearningOwner();
  const tracks=new Map(sessionLearning.tracks.map(t=>[t.progressKey,t]));for(const t of s.items)tracks.set(t.progressKey,t);sessionLearning.tracks=[...tracks.values()];
- try{localStorage.setItem(LEARNING_OWNER_KEY,JSON.stringify(sessionLearning));}catch{}
+ try{localStorage.setItem(LEARNING_OWNER_KEY,JSON.stringify({...sessionLearning,tracks:sessionLearning.tracks.map(({progressKey,title})=>({progressKey,title}))}));}catch{}
 }
 function creditActivity(s:PlaybackState){
  if(learningOwner===undefined||!sessionLearning||!isLearningOwnerCurrent(learningOwner)||sessionLearning.actor!==learningSnapshot().actorId)return;
@@ -39,7 +39,8 @@ export async function stopPlayback(){if(isAndroidApp())await playbackController.
 export function allowedPlaybackRoute(route:string){return /^\/(reading|shows|podcasts|american-english|englishpod)(?:[?#]|$)/.test(route);}
 function saveProgress(s:PlaybackState){
  const track=s.items[s.index];if(!track)return;
- rememberPlaybackPosition(track.progressKey,s.position);flushPlaybackPosition();
+ rememberPlaybackPosition(track.progressKey,s.position);
+ if(!s.playing || s.ended)flushPlaybackPosition();
  if(track.progressKey.startsWith('novel:'))saveLastNovelChapterId(track.progressKey.slice(6));
  if(track.progressKey.startsWith('podcast:'))saveLastPodcastId(track.progressKey.slice(8));
 }
@@ -88,6 +89,7 @@ export function bootstrapBackgroundPlayback(navigate:(route:string)=>void){
    }
   }));
   const state=await BackgroundPlayback.getState();playbackController.hydrate(state);saveProgress(state);
+  window.dispatchEvent(new CustomEvent('background-playback-state',{detail:playbackController.state}));
   const request=await BackgroundPlayback.consumeOpenRequest();open(request.route);
   if(disposed)for(const h of handles)void h.remove();
  };
