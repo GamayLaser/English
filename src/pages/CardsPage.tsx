@@ -1,4 +1,5 @@
 import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { Button, Card, EmptyState, FilterChip, Modal, SearchField } from "../components/ui";
@@ -1080,8 +1081,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
         )}
       </div>
 
-      {/* 3D Flashcard Modal */}
-      {mobileFilterOpen && (
+      {mobileFilterOpen && typeof document !== "undefined" && createPortal(
         <>
           <div className="fixed inset-0 z-[55] md:hidden" style={{ background: "rgba(15,23,42,0.45)" }} onClick={() => setMobileFilterOpen(false)} aria-hidden="true" />
           <div
@@ -1145,8 +1145,11 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
               </div>
             </div>
           </div>
-        </>
+        </>,
+        document.body,
       )}
+
+      {/* 3D Flashcard Modal */}
       <Modal
         c={c}
         open={flashcardOpen && Boolean(activeFlashcard)}

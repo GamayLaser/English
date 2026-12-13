@@ -1355,7 +1355,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
             }}
           />
         )}
-        {chapter?.audioUrl && (playingAudio || hasChapterAudio || seekArmed) && (
+        {chapter?.audioUrl && (
           <ReaderToolButton
             c={c}
             label="单句循环"

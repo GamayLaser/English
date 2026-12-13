@@ -2,7 +2,7 @@ import { memo, useEffect, useMemo, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
 import type { VocabEntry } from "@shared/schemas";
 import { tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../../features/vocab/vocabMatcher";
-import { getCardImageUrl, playVocabEntryAudio } from "../../features/vocab/vocabStore";
+import { getCardImageUrl, playVocabEntryAudio, speakVocabText } from "../../features/vocab/vocabStore";
 import { rememberVocabContext } from "../../features/review/reviewStore";
 import { difficultyBand } from "@shared/adaptiveDifficulty";
 import type { ThemeColors } from "../../types";
@@ -149,8 +149,9 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
     onToggleBookmark(card.entry, card.contextSentence);
   };
   const play = () => {
-    // Prefer entry audio (or TTS fallback). speakVocabText alone often fails on Android WebView.
-    playVocabEntryAudio(entry, 0.9, entry.audioText || entry.word);
+    // Headword only. Bundled clip when present; otherwise dict audio (Android WebView-safe) via speakVocabText.
+    if (entry.audioUrl) playVocabEntryAudio(entry, 0.95, entry.audioText || entry.word);
+    else speakVocabText(entry.audioText || entry.word, 0.95);
   };
   return (
     <>

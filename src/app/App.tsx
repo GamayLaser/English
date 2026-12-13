@@ -15,7 +15,7 @@ import ErrorBoundary from "../components/ErrorBoundary";
 import BrandLogo from "../components/ui/BrandLogo";
 import { setAiAuthenticated } from "../features/ai/chatRequest";
 import { setLearningUser } from "../features/learning/learningStore";
-import { isAndroidApp, isNativeApp } from "../features/native/nativeApp";
+import { isAndroidApp, isNativeApp, isPackagedClient } from "../features/native/nativeApp";
 import "../features/navigation/cadenceBackStack";
 import { installReaderSelectionMenu } from "../features/native/readerSelection";
 import { clearCachedUser, loadCachedUser, safeRedirectPath, saveCachedUser } from "./authSession";
@@ -164,7 +164,7 @@ export default function App() {
       }
       // Fail closed when the server cannot be reached: the gate stays on.
       // Packaged Android / native clients must always require login before content.
-      const required = isNativeApp() ? true : health ? health.authRequired !== false : true;
+      const required = isPackagedClient() ? true : health ? health.authRequired !== false : true;
       setAuthRequired(required);
       setMediaAuthRequired(Boolean(health?.mediaAuthRequired));
       setUser(resolvedUser);
@@ -230,8 +230,8 @@ function HomeRoute({ user, authRequired, children }: { user: UserProfile | null;
   const [params] = useSearchParams();
   const location = useLocation();
   if (user || !authRequired) return <Navigate to={safeRedirectPath(params.get("redirect"))} replace />;
-  // Android / native: open Login directly so the first screen is not the public landing or any content.
-  if (isNativeApp() && location.pathname === "/") {
+  // Android / Windows packaged clients: open Login first, not the marketing landing or content.
+  if (isPackagedClient() && location.pathname === "/") {
     const redirect = params.get("redirect");
     const to = redirect ? `/login?redirect=${encodeURIComponent(safeRedirectPath(redirect))}` : "/login";
     return <Navigate to={to} replace />;
