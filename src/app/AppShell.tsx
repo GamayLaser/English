@@ -462,23 +462,32 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
                   >
                     {group.title}
                   </p>
-                  <div className="grid grid-cols-2 gap-2">
+                  <div className="grid grid-cols-2 gap-1.5">
                     {group.items.map((item) => (
                       <NavLink
                         key={item.to}
                         to={item.to}
                         onClick={() => setMobileMenuOpen(false)}
                         className={({ isActive }) =>
-                          `flex min-h-[4.25rem] flex-col items-center justify-center gap-1.5 rounded-xl px-2 py-2.5 text-center text-[13px] font-medium transition-colors ${isActive ? "zen-nav-active" : ""}`
+                          `flex min-h-11 items-center gap-2 rounded-xl px-2.5 py-2 text-[13px] font-medium transition-colors ${isActive ? "zen-nav-active" : ""}`
                         }
                         style={({ isActive }) =>
                           isActive
                             ? undefined
-                            : { color: "var(--text-secondary)", background: "var(--bg-subtle)" }
+                            : {
+                                color: "var(--text-secondary)",
+                                background: "var(--bg-subtle)",
+                                border: "1px solid var(--border-subtle)",
+                              }
                         }
                       >
-                        <span className="inline-grid size-9 shrink-0 place-items-center rounded-lg opacity-90" style={{ background: "var(--bg-surface)" }}>{item.icon}</span>
-                        <span className="w-full truncate leading-tight whitespace-nowrap">{item.label}</span>
+                        <span
+                          className="inline-grid size-8 shrink-0 place-items-center rounded-lg opacity-90"
+                          style={{ background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}
+                        >
+                          {item.icon}
+                        </span>
+                        <span className="min-w-0 flex-1 truncate leading-none whitespace-nowrap">{item.label}</span>
                       </NavLink>
                     ))}
                   </div>
