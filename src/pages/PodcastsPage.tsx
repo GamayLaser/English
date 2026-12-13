@@ -1,6 +1,7 @@
 import { PlaybackRouteRequest } from "../features/native/playbackRouteRequest";
 import { shouldRestartSentenceLoop } from "../features/media/sentenceLoop";
-import { useSearchParams } from "react-router";
+import { useLocation, useSearchParams } from "react-router";
+import { isMobileViewport, useMobileDetail } from "../features/navigation/mobileDetail";
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
 import { stopPlayback } from "../features/native/backgroundPlayback";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
@@ -82,7 +83,8 @@ function formatAudioClock(sec: number): string {
 
 export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [playbackParams] = useSearchParams();
-  const routeRequestRef = useRef(new PlaybackRouteRequest());
+  const { key: routeKey } = useLocation();
+  const routeRequest = useMemo(() => new PlaybackRouteRequest(), [routeKey]);
   const routeQuery = playbackParams.toString();
   const initialIndex = readCachedPodcastIndex();
   const initialEpId = loadLastPodcastId() || DEFAULT_PODCAST_ID;
@@ -462,10 +464,12 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   }, [loading, episodes, openEpisode, episode]);
 
   useEffect(() => {
-    const meta = routeRequestRef.current.take(routeQuery, episodes);
+    const meta = routeRequest.take(routeQuery, episodes);
     if (meta) { setViewMode("player"); void openEpisode(meta, false); }
-  }, [routeQuery, episodes, openEpisode]);
-  useBackgroundMedia({ autoAdvance: true, source: episode?.audioUrl ?? "", media: () => audioRef.current,
+  }, [routeRequest, routeQuery, episodes, openEpisode]);
+  useMobileDetail(viewMode === "player");
+  useBackgroundMedia({ autoAdvance: true, source: viewMode === "player" ? episode?.audioUrl ?? "" : "", media: () => audioRef.current,
+    track: episode ? { title: episode.title, route: `/podcasts?item=${encodeURIComponent(episode.id)}`, progressKey: `podcast:${episode.id}` } : undefined,
     loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
     onComplete: () => { if (selectedMeta && !completedIds.has(selectedMeta.id)) toggleCompleted(selectedMeta.id); },
     onRestore: state => { setSpeed(state.rate); seekArmedRef.current = true; setSeekArmed(true); setIsPlaying(state.playing); } });
@@ -500,6 +504,21 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     }
   }
 
+  function backToLibrary() {
+    if (!isMobileViewport()) closeAudioPlayback();
+    else {
+      setIsPlaying(false);
+      seekArmedRef.current = false;
+      setSeekArmed(false);
+      setLockedCue(null);
+      activeCueIndexRef.current = -1;
+      setActiveCueIndex(-1);
+    }
+    setToolsDrawerOpen(false);
+    setImmersive(false);
+    setViewMode("hub");
+  }
+
   function closeAudioPlayback() {
     void stopPlayback();
     const el = audioRef.current;
@@ -528,11 +547,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         setImmersive(false);
         return;
       }
-      closeAudioPlayback();
-      setToolsDrawerOpen(false);
-      setViewMode("hub");
+      backToLibrary();
     },
-    `${toolsDrawerOpen}:${immersive}`,
   );
 
   const jumpToCue = useCallback(
@@ -802,7 +818,10 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                 c={c}
                 variant="primary"
                 className="shrink-0"
-                onClick={() => setViewMode("player")}
+                onClick={() => {
+                  resumeAtRef.current = loadPlaybackPosition(`podcast:${selectedMeta.id}`);
+                  setViewMode("player");
+                }}
               >
                 继续收听 →
               </EnglishButton>
@@ -907,7 +926,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                         hover
                         onClick={() => {
                           setViewMode("player");
-                          void openEpisode(ep);
+                          void openEpisode(ep, false);
                         }}
                         className="p-3.5 cursor-pointer flex flex-col justify-between gap-2.5"
                         style={isCurrent ? { borderColor: c.accent } : undefined}
@@ -966,11 +985,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
         <ReaderToolButton
           c={c}
           label="返回集库"
-          onClick={() => {
-            closeAudioPlayback();
-            setToolsDrawerOpen(false);
-            setViewMode("hub");
-          }}
+          onClick={backToLibrary}
         />
         <ReaderToolButton c={c} label="波浪线" active={showVocabHints} onClick={() => setShowVocabHints((value) => !value)} />
         {hasBilingual && (

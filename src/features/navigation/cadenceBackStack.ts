@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useReducer, useRef } from "react";
 
 type BackStep = {
   id: number;
@@ -86,12 +86,18 @@ export function useCadenceDismiss(active: boolean, onDismiss: () => void) {
 /**
  * 将一层 UI（目录、片库、播客集库等）挂到浏览器 history，使移动端边缘左滑先走这一层，而不是直接离开站点或跳路由。
  */
-export function useCadenceBackStep(active: boolean, onBack: () => void, layerKey: unknown = 0) {
+export function useCadenceBackStep(active: boolean, onBack: () => void) {
+  // Multiple layers share one pending step. Rearm it only after a real pop,
+  // so toggling the tool drawer cannot race history.back() with pushState().
+  const [popped, rearm] = useReducer((version: number) => version + 1, 0);
   const onBackRef = useRef(onBack);
   onBackRef.current = onBack;
 
   useEffect(() => {
     if (!active) return;
-    return pushCadenceBackStep(() => onBackRef.current());
-  }, [active, layerKey]);
+    return pushCadenceBackStep(() => {
+      onBackRef.current();
+      rearm();
+    });
+  }, [active, popped]);
 }

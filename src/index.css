@@ -1207,6 +1207,7 @@ html.dark .dialogue-speaker {
   color: var(--accent-primary);
 }
 
+html.novel-immersive .mobile-navigation,
 html.novel-immersive .app-shell-header {
   display: none !important;
 }

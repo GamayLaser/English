@@ -193,7 +193,9 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const audioSrc = lesson ? resolveMediaUrl(lesson.audioUrl) : "";
   const hasZh = cues.some((cue) => cue.zh);
   const backgroundLockedCue = loopSentence ? cues.find(cue => cue.id === lockedCueId) : undefined;
-  useBackgroundMedia({ autoAdvance: true, source: audioSrc, onComplete: () => markCompleted(selected.id), media: () => audioRef.current,
+  useBackgroundMedia({ autoAdvance: true, source: audioSrc,
+    track: { title: selected.title, route: `/${storageScope}?lesson=${encodeURIComponent(selected.id)}`, progressKey: `course:${selected.id}` },
+    onComplete: () => markCompleted(selected.id), media: () => audioRef.current,
     loop: backgroundLockedCue ? {start: backgroundLockedCue.startSec, end: backgroundLockedCue.endSec} : undefined,
     onRestore: state => { setSpeed(state.rate); seekArmedRef.current = true; setSeekArmed(true); setIsPlaying(state.playing); } });
 
@@ -518,7 +520,6 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
       }
       if (immersive) setImmersive(false);
     },
-    `${tocOpen}:${toolsDrawerOpen}:${immersive}`,
   );
 
   function markCompleted(id: string) {

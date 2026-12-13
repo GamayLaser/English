@@ -6,7 +6,20 @@ import type { PlaybackState, PlaybackTrack } from './backgroundPlaybackControlle
 import { loadOfflineCatalog } from '../media/offlineCatalog';
 import { findOfflineMediaRecord, normalizeRemoteKey } from '../media/offlineMediaStore';
 import { resolveMediaUrl } from '../media/mediaUrl';
-export interface BackgroundMediaOptions { source:string; media:()=>HTMLMediaElement|null; loop?:{start:number;end:number}; autoAdvance?:boolean; showVideo?:boolean; onComplete?:()=>void; onRestore?:(state:PlaybackState)=>void }
+import { attachPageMedia, getMini, minimize, type MobileTrack } from '../media/mobilePlayback';
+import { isMobileViewport } from '../navigation/mobileDetail';
+
+export interface BackgroundMediaOptions {
+  source: string;
+  media: () => HTMLMediaElement | null;
+  existingMedia?: () => HTMLMediaElement | null;
+  track?: MobileTrack;
+  loop?: {start:number;end:number};
+  autoAdvance?: boolean;
+  showVideo?: boolean;
+  onComplete?: () => void;
+  onRestore?: (state: Pick<PlaybackState, "playing" | "rate">) => void;
+}
 let playbackIntent=0;
 async function playlist(source:string){
  const cached=findOfflineMediaRecord(source);const key=normalizeRemoteKey(cached?.remotePath??source);const catalog=await loadOfflineCatalog();
@@ -156,7 +169,22 @@ export function useBackgroundMedia(options:BackgroundMediaOptions){
   const latest=useRef(options);latest.current=options;
   const controls=useRef<ReturnType<typeof bindControls>|null>(null);
   useLayoutEffect(()=>{
-    if(!isAndroidApp()||!options.source)return;
+    if (!options.source) return;
+    if (!isAndroidApp()) {
+      const { track, existingMedia, media } = options;
+      if (!track) return;
+      // Novel audio is created lazily, except when returning from the mini player.
+      const element = existingMedia && getMini()?.track.route !== track.route ? existingMedia() : media();
+      const detach = element && attachPageMedia(element, track, (playing, rate) => {
+        latest.current.onRestore?.({ playing, rate });
+      });
+      return () => {
+        detach?.();
+        if (!isMobileViewport() || (latest.current.source && latest.current.source !== options.source)) return;
+        const current = existingMedia ? existingMedia() : element;
+        if (current) minimize(current, track);
+      };
+    }
     let bound:HTMLMediaElement|null=null;
     const bind=()=>{
       const m=latest.current.media();

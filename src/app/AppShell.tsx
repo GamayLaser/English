@@ -5,7 +5,9 @@ import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import { createPortal } from "react-dom";
 import { NavLink, Outlet, useLocation } from "react-router";
 import type { UserProfile } from "@shared/schemas";
-import { canAccessPath } from "@shared/menus";
+import { navigationFor, type NavItem } from "./navigation";
+import { MobileHeader, MobileNavigation } from "./MobileNavigation";
+import { MobileDetailContext } from "../features/navigation/mobileDetail";
 import BrandLogo from "../components/ui/BrandLogo";
 import GoalReminder from "../features/goals/GoalReminder";
 import { loadWrongBook } from "../features/english/storage";
@@ -14,107 +16,6 @@ import { isAndroidApp } from "../features/native/nativeApp";
 import { replaceFailedPrivateWorkspaceWithCloud, retryFailedPrivateWorkspaceSaves, subscribePrivateWorkspaceSyncErrors, type WorkspaceStorageMode } from "../features/persistence/privateWorkspaceStore";
 import { loadVocabProgress } from "../features/vocab/vocabStore";
 import type { Theme, ThemeColors } from "../types";
-
-type NavItem = { to: string; label: string; icon: ReactNode; androidOnly?: boolean };
-
-
-
-const MINE_BASE_ITEMS: NavItem[] = [
-  { to: "/updates", label: "检查更新", icon: ICONS.reports, androidOnly: true },
-  { to: "/downloads", label: "离线下载", icon: ICONS.listening, androidOnly: true },
-  { to: "/chunks", label: "我的收藏", icon: ICONS.chunks },
-  { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
-  { to: "/reports", label: "报告", icon: ICONS.reports },
-];
-
-const NAV_GROUPS: Array<{ title: string; icon: ReactNode; items: NavItem[] }> = [
-  {
-    title: "今日",
-    icon: ICONS.today,
-    items: [
-      { to: "/today", label: "今日", icon: ICONS.today },
-      { to: "/review", label: "今日复习", icon: ICONS.wrongbook },
-    ],
-  },
-  {
-    title: "赖世雄",
-    icon: ICONS.listening,
-    items: [{ to: "/american-english", label: "赖世雄", icon: ICONS.listening }],
-  },
-  {
-    title: "词汇",
-    icon: ICONS.word,
-    items: [
-      { to: "/words", label: "单词", icon: ICONS.word },
-      { to: "/phrases", label: "短语", icon: ICONS.phrase },
-      { to: "/sentences", label: "句子", icon: ICONS.sentence },
-    ],
-  },
-  {
-    title: "视听",
-    icon: ICONS.reading,
-    items: [
-      { to: "/reading", label: "小说", icon: ICONS.reading },
-      { to: "/shows", label: "影视", icon: ICONS.shows },
-      { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
-      { to: "/englishpod", label: "EnglishPod", icon: ICONS.listening },
-    ],
-  },
-  {
-    title: "训练",
-    icon: ICONS.train,
-    items: [
-      { to: "/practice", label: "翻译", icon: ICONS.practice },
-      { to: "/listening", label: "听写", icon: ICONS.listening },
-      { to: "/writing", label: "写作", icon: ICONS.writing },
-    ],
-  },
-  {
-    title: "我的",
-    icon: ICONS.mine,
-    items: MINE_BASE_ITEMS,
-  },
-];
-
-const MOBILE_NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
-  {
-    title: "核心入口",
-    items: [
-      { to: "/today", label: "今日", icon: ICONS.today },
-      { to: "/review", label: "今日复习", icon: ICONS.wrongbook },
-      { to: "/american-english", label: "赖世雄", icon: ICONS.listening },
-    ],
-  },
-  {
-    title: "词汇",
-    items: [
-      { to: "/words", label: "单词", icon: ICONS.word },
-      { to: "/phrases", label: "短语", icon: ICONS.phrase },
-      { to: "/sentences", label: "句子", icon: ICONS.sentence },
-    ],
-  },
-  {
-    title: "视听",
-    items: [
-      { to: "/reading", label: "小说", icon: ICONS.reading },
-      { to: "/shows", label: "影视", icon: ICONS.shows },
-      { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
-      { to: "/englishpod", label: "EnglishPod", icon: ICONS.listening },
-    ],
-  },
-  {
-    title: "训练",
-    items: [
-      { to: "/practice", label: "翻译", icon: ICONS.practice },
-      { to: "/listening", label: "听写", icon: ICONS.listening },
-      { to: "/writing", label: "写作", icon: ICONS.writing },
-    ],
-  },
-  {
-    title: "我的",
-    items: MINE_BASE_ITEMS,
-  },
-];
 
 function DesktopNavMenu({
   title,
@@ -221,41 +122,20 @@ function readLearningStats() {
 
 export default function AppShell({ theme, colors: _colors, user, storageMode = "loading", onLogout, onToggleTheme }: AppShellProps) {
   const [stats, setStats] = useState(readLearningStats);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mobileDetail, setMobileDetail] = useState(false);
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const [syncNotice, setSyncNotice] = useState("");
   const location = useLocation();
-  const isAdmin = user?.role === "admin";
   const androidApp = isAndroidApp();
   const update = useSyncExternalStore(appUpdateClient.subscribe, appUpdateClient.getSnapshot);
   useEffect(() => {
     if (androidApp && appUpdateClient.getSnapshot().status === "idle") void appUpdateClient.check();
   }, [androidApp]);
-  const navGroups = useMemo(
-    () =>
-      NAV_GROUPS.map((group) => ({ ...group, items: group.items.filter((item) => (!item.androidOnly || androidApp) && (!user || canAccessPath(user, item.to))) })).filter((group) => group.items.length > 0).map((group) =>
-        group.title === "我的" && isAdmin
-          ? { ...group, items: [...group.items, { to: "/admin", label: "用户管理", icon: ICONS.admin }] }
-          : group,
-      ),
-    [isAdmin, androidApp, user],
-  );
-  const mobileNavGroups = useMemo(
-    () =>
-      MOBILE_NAV_GROUPS.map((group) => ({ ...group, items: group.items.filter((item) => (!item.androidOnly || androidApp) && (!user || canAccessPath(user, item.to))) })).filter((group) => group.items.length > 0).map((group) =>
-        group.title === "我的" && isAdmin
-          ? { ...group, items: [...group.items, { to: "/admin", label: "用户管理", icon: ICONS.admin }] }
-          : group,
-      ),
-    [isAdmin, androidApp, user],
-  );
-  const mobileNavItems = useMemo(() => mobileNavGroups.flatMap((g) => g.items), [mobileNavGroups]);
+  const { desktop: navGroups, mobile } = useMemo(() => navigationFor(user, androidApp), [user, androidApp]);
+  const hideMobileNav = mobileDetail || ["/reading", "/american-english", "/englishpod"].includes(location.pathname);
   const vocabRoute = location.pathname.startsWith("/words") || location.pathname.startsWith("/phrases") || location.pathname.startsWith("/sentences");
-  const activeNav =
-    mobileNavItems.find((item) => location.pathname.startsWith(item.to)) ?? mobileNavItems[0];
 
   useEffect(() => {
-    setMobileMenuOpen(false);
     setOpenGroup(null);
   }, [location.pathname]);
 
@@ -278,17 +158,6 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
   }, [openGroup]);
 
   useCadenceDismiss(Boolean(openGroup), () => setOpenGroup(null));
-  useCadenceDismiss(mobileMenuOpen, () => setMobileMenuOpen(false));
-
-  useEffect(() => {
-    if (!mobileMenuOpen) return;
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setMobileMenuOpen(false);
-    };
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [mobileMenuOpen]);
-
   useEffect(() => {
     const refresh = () => setStats(readLearningStats());
     refresh();
@@ -314,7 +183,8 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           paddingTop: "env(safe-area-inset-top)",
         }}
       >
-        <div className="mx-auto max-w-[1440px] flex items-center justify-between gap-2.5 h-[52px] lg:h-14">
+        <MobileHeader groups={mobile} />
+        <div className="mx-auto max-w-[1440px] hidden lg:flex items-center justify-between gap-2.5 h-14">
           {/* Brand */}
           <NavLink to="/today" className="flex min-h-10 items-center gap-2 shrink-0">
             <BrandLogo size={26} />
@@ -362,34 +232,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
             })}
           </nav>
 
-          {/* Right Controls: Mobile Menu Switcher + Stats Pill + Theme Toggle + Auth */}
-          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-            <button
-              type="button"
-              onClick={() => setMobileMenuOpen((v) => !v)}
-              aria-expanded={mobileMenuOpen}
-              aria-label={mobileMenuOpen ? "关闭导航菜单" : "打开导航菜单"}
-              className="lg:hidden inline-flex items-center justify-center gap-1 h-8 rounded-lg px-2.5 text-[12px] font-semibold cursor-pointer transition-colors"
-              style={{
-                background: mobileMenuOpen ? "var(--accent-soft)" : "var(--bg-subtle)",
-                color: mobileMenuOpen ? "var(--accent-primary)" : "var(--text-primary)",
-              }}
-            >
-              <span className="opacity-85">{activeNav.icon}</span>
-              <span>{activeNav.label}</span>
-              <svg
-                width="12"
-                height="12"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.2"
-                className={`transition-transform duration-200 ${mobileMenuOpen ? "rotate-180" : ""}`}
-              >
-                <path d="m6 9 6 6 6-6" />
-              </svg>
-            </button>
-
+          <div className="flex items-center gap-2 shrink-0">
             <span
               className="hidden xl:inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium zen-tnum"
               style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}
@@ -437,67 +280,6 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
         </div>
       </header>
 
-      {/* Mobile / Tablet Grouped Menu Drawer */}
-      {mobileMenuOpen &&
-        typeof document !== "undefined" &&
-        createPortal(
-          <div className="lg:hidden fixed inset-0 z-50" style={{ top: "calc(53px + env(safe-area-inset-top))" }}>
-            <button
-              type="button"
-              aria-label="关闭导航菜单"
-              onClick={() => setMobileMenuOpen(false)}
-              className="absolute inset-0 cursor-pointer"
-              style={{ background: "rgba(0, 0, 0, 0.35)" }}
-            />
-            <nav
-              aria-label="全站导航"
-              className="relative mx-3 mt-2 max-h-[calc(100dvh-72px)] overflow-y-auto rounded-2xl p-3 shadow-xl zen-card space-y-3"
-              style={{ background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}
-            >
-              {mobileNavGroups.map((group) => (
-                <div key={group.title} className="space-y-1">
-                  <p
-                    className="px-2 pt-1 text-[11px] font-semibold tracking-[0.14em] uppercase"
-                    style={{ color: "var(--text-muted)" }}
-                  >
-                    {group.title}
-                  </p>
-                  <div className="grid grid-cols-2 gap-1.5">
-                    {group.items.map((item) => (
-                      <NavLink
-                        key={item.to}
-                        to={item.to}
-                        onClick={() => setMobileMenuOpen(false)}
-                        className={({ isActive }) =>
-                          `flex min-h-11 items-center gap-2 rounded-xl px-2.5 py-2 text-[13px] font-medium transition-colors ${isActive ? "zen-nav-active" : ""}`
-                        }
-                        style={({ isActive }) =>
-                          isActive
-                            ? undefined
-                            : {
-                                color: "var(--text-secondary)",
-                                background: "var(--bg-subtle)",
-                                border: "1px solid var(--border-subtle)",
-                              }
-                        }
-                      >
-                        <span
-                          className="inline-grid size-8 shrink-0 place-items-center rounded-lg opacity-90"
-                          style={{ background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}
-                        >
-                          {item.icon}
-                        </span>
-                        <span className="min-w-0 flex-1 truncate leading-none whitespace-nowrap">{item.label}</span>
-                      </NavLink>
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </nav>
-          </div>,
-          document.body,
-        )}
-
       {syncNotice && storageMode === "remote" && (
         <div
           className="no-print shrink-0 px-4 py-1.5 text-center text-xs"
@@ -525,9 +307,12 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}
         >
           <GoalReminder c={_colors} />
-          <Outlet />
+          <MobileDetailContext.Provider value={setMobileDetail}>
+            <Outlet />
+          </MobileDetailContext.Provider>
         </div>
       </main>
+      <MobileNavigation groups={mobile} hidden={hideMobileNav} />
     </div>
   );
 }

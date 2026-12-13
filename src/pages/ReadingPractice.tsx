@@ -1,4 +1,5 @@
 import { useSearchParams } from "react-router";
+import { isMiniMedia, stopOtherMiniMedia } from "../features/media/mobilePlayback";
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
 import { stopPlayback } from "../features/native/backgroundPlayback";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject, type ReactNode } from "react";
@@ -479,9 +480,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       player.onpause = null;
       player.onended = null;
       player.onerror = null;
-      player.pause();
-      player.removeAttribute("src");
-      player.load();
+      if (!isMiniMedia(player)) {
+        player.pause();
+        player.removeAttribute("src");
+        player.load();
+      }
     }
     if (audioUrlRef.current) URL.revokeObjectURL(audioUrlRef.current);
     audioUrlRef.current = null;
@@ -529,6 +532,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     player.ontimeupdate = () => syncCueFromPlayer(player);
     player.onseeked = () => syncCueFromPlayer(player);
     player.onplay = () => {
+      stopOtherMiniMedia(player);
       if (audioRef.current !== player) return;
       setPlayingAudio(true);
       if (chapterRef.current?.cueGranularity !== "sentence") return;
@@ -573,6 +577,8 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   const loopCue = loopSentence ? chapter?.cues?.[activeCueIndex] : undefined;
   useBackgroundMedia({ autoAdvance: true,
+    existingMedia: () => audioRef.current,
+    track: chapter ? { title: chapter.title, route: `/reading?chapter=${encodeURIComponent(chapter.id)}`, progressKey: `novel:${chapter.id}` } : undefined,
     loop: loopCue ? { start: loopCue.startSec, end: loopCue.endSec } : undefined, source: chapter?.audioUrl ?? "", media: () => audioRef.current ?? (chapterRef.current ? prepareChapterAudio(chapterRef.current) : null), onRestore: (state) => {
     hasChapterAudioRef.current = true; setHasChapterAudio(true); seekArmedRef.current = true; setSeekArmed(true); setAudioRate(state.rate); setPlayingAudio(state.playing);
   } });
@@ -652,7 +658,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       }
       if (immersive) setImmersive(false);
     },
-    `${mobileTocOpen}:${toolsDrawerOpen}:${immersive}`,
   );
 
   useEffect(() => {

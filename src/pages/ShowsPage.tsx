@@ -1,6 +1,7 @@
 import { PlaybackRouteRequest } from "../features/native/playbackRouteRequest";
 import { shouldRestartSentenceLoop } from "../features/media/sentenceLoop";
-import { useSearchParams } from "react-router";
+import { useLocation, useSearchParams } from "react-router";
+import { isMobileViewport, useMobileDetail } from "../features/navigation/mobileDetail";
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
 import { stopPlayback } from "../features/native/backgroundPlayback";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
@@ -219,7 +220,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [activeTitle, setActiveTitle] = useState("未选择视频");
   const activeShowIdRef = useRef("");
   const [playbackParams] = useSearchParams();
-  const routeRequestRef = useRef(new PlaybackRouteRequest());
+  const { key: routeKey } = useLocation();
+  const routeRequest = useMemo(() => new PlaybackRouteRequest(), [routeKey]);
   const routeQuery = playbackParams.toString();
   const [videoSrc, setVideoSrc] = useState("");
   const [cropBottom, setCropBottom] = useState(0);
@@ -637,20 +639,25 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   }
 
   useEffect(() => {
-    const item = routeRequestRef.current.take(routeQuery, shows);
+    const item = routeRequest.take(routeQuery, shows);
     if (item) void selectShow(item);
-  }, [routeQuery, shows]);
-  useBackgroundMedia({ source: videoSrc, showVideo: viewMode === "video" || anyFullscreen, media: () => videoRef.current,
+  }, [routeRequest, routeQuery, shows]);
+  useMobileDetail(Boolean(videoSrc));
+  useBackgroundMedia({ source: videoSrc,
+    track: activeShowId ? { title: activeTitle, route: `/shows?item=${encodeURIComponent(activeShowId)}`, progressKey: `show:${activeShowId}` } : undefined,
+    showVideo: viewMode === "video" || anyFullscreen, media: () => videoRef.current,
     loop: loopSentence && lockedCue ? { start: lockedCue.startSec, end: lockedCue.endSec } : undefined,
     onRestore: state => { setSpeed(state.rate); setAudioArmed(true); setMediaPlaying(state.playing); } });
 
   function backToLibrary() {
-    void stopPlayback();
-    const el = videoRef.current;
-    if (el) {
-      el.pause();
-      el.removeAttribute("src");
-      el.load();
+    if (!isMobileViewport()) {
+      void stopPlayback();
+      const el = videoRef.current;
+      if (el) {
+        el.pause();
+        el.removeAttribute("src");
+        el.load();
+      }
     }
     setCssLandscapeFs(false);
     setActiveShowId("");
@@ -680,7 +687,6 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       }
       backToLibrary();
     },
-    toolsDrawerOpen,
   );
 
   const cycleSubMode = () => {

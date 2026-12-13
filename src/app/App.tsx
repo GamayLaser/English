@@ -10,6 +10,7 @@ import { setCardsBaseUrl } from "../features/vocab/vocabStore";
 import { api } from "../lib/api";
 import { buildTheme } from "../theme/palette";
 import type { Theme } from "../types";
+import MinePage from "../pages/MinePage";
 import AppShell from "./AppShell";
 import ErrorBoundary from "../components/ErrorBoundary";
 import BrandLogo from "../components/ui/BrandLogo";
@@ -316,6 +317,7 @@ function AppRouter({
         >
           <Route element={<StorageGate ready={storageMode !== "loading"} />}>
           <Route element={<ModuleGate user={user} enforce={authRequired} />}>
+          <Route path="/mine" element={<MinePage user={user} theme={theme} onToggleTheme={onToggleTheme} onLogout={handleLogoutAndRedirect} />} />
           <Route path="/today" element={<TodayPage c={colors} />} />
           <Route path="/shows" element={<ShowsPage c={colors} />} />
           <Route path="/podcasts" element={<PodcastsPage c={colors} />} />
