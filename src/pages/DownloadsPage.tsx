@@ -130,7 +130,7 @@ export default function DownloadsPage({ c }: { c: ThemeColors }) {
     <SelectDropdown c={c} ariaLabel="内容分组" value={currentGroupId} options={[...(tab === 'library' ? [{ value: '', label: '全部分组' }] : []), ...groups.map(group => ({ value: group.id, label: group.title }))]} onChange={value => { setGroupId(value); resetSelection(); }} searchable />
     <SearchField c={c} label="搜索下载内容" placeholder="搜索标题" value={search} onChange={value => { setSearch(value); resetSelection(); }} />
   </div>;
-  const more = (count: number) => count > limit && <EnglishButton c={c} variant="secondary" onClick={() => setLimit(value => value + PAGE_SIZE)}>加载更多（已显示 {limit} / {count}）</EnglishButton>;
+  const more = (count: number) => count > limit && <EnglishButton c={c} variant="secondary" onClick={() => setLimit(value => value + PAGE_SIZE)}>加载更多（已显示 {Math.min(limit, count)} / {count}）</EnglishButton>;
 
   return <div className="mx-auto max-w-5xl space-y-4" style={{ color: c.fg }}>
     <EnglishPageHeader c={c} title="离线下载" />

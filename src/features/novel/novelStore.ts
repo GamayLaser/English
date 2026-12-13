@@ -231,7 +231,7 @@ export function saveNovelRate(rate: number): void {
 }
 
 export function loadNovelShowZh(): boolean {
-  return workspaceStorage.getItem(NOVEL_SHOW_ZH_KEY) !== "0";
+  return workspaceStorage.getItem(NOVEL_SHOW_ZH_KEY) === "1";
 }
 
 export function saveNovelShowZh(show: boolean): void {

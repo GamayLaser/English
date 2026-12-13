@@ -13,7 +13,7 @@ import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
-import { nextPlaybackRate } from "../features/media/playbackRates";
+import { bindPlaybackRate, nextPlaybackRate } from "../features/media/playbackRates";
 import { shouldRestartSentenceLoop } from "../features/media/sentenceLoop";
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
 import {
@@ -524,7 +524,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
     const player = new Audio(data.audioUrl);
     player.preload = "metadata";
-    player.playbackRate = audioRateRef.current;
+    bindPlaybackRate(player, () => audioRateRef.current);
     player.ontimeupdate = () => syncCueFromPlayer(player);
     player.onseeked = () => syncCueFromPlayer(player);
     player.onplay = () => {

@@ -63,7 +63,19 @@ export default function LoginPage({
       className="min-h-dvh grid place-items-center px-4 py-8 sm:p-6 zen-page-enter"
       style={{ background: c.bg, color: c.fg, paddingTop: "max(2rem, env(safe-area-inset-top))" }}
     >
-      <div className="w-full max-w-[420px] space-y-4">
+      <div className="w-full max-w-[920px] grid gap-6 lg:grid-cols-[1fr_420px] lg:items-center">
+        <div className="space-y-4">
+          <p className="text-[13px] font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>CADENCE</p>
+          <h2 className="text-[28px] sm:text-[34px] leading-tight font-semibold" style={{ fontFamily: "var(--font-serif)", color: c.fg }}>
+            从听清一句开始，一级一级往上走。
+          </h2>
+          <ul className="space-y-2 text-[14px] leading-relaxed" style={{ color: c.fgSub }}>
+            {["分级小说适合成人零基础慢慢爬坡", "点哪句就循环哪句，沉浸模式只留正文", "同一材料可以阅读，也可以直接听写", "翻译难度跟着你当前的水平"].map((line) => (
+              <li key={line} className="flex gap-2"><span style={{ color: c.accent }}>·</span>{line}</li>
+            ))}
+          </ul>
+        </div>
+        <div className="space-y-4">
         <Link to={backHref} className="inline-flex min-h-11 items-center gap-1.5 text-[13px] font-medium" style={{ color: c.fgSub }}>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
           返回 Cadence 介绍
@@ -186,6 +198,7 @@ export default function LoginPage({
         <p className="text-center text-[12px]" style={{ color: c.fgMuted }}>
           没有账号或忘记密码？请联系管理员开通或重置。
         </p>
+        </div>
       </div>
     </div>
   );

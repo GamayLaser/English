@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react"
+import { EnglishLoadMore } from "../components/english/EnglishUi"
 import { useCourseLesson } from "../features/americanEnglish/useCourse"
 
 import { loadSentenceLearningStats } from "../features/english/learningStats"
@@ -266,7 +267,7 @@ function ListeningContent({ c }: { c: ThemeColors }) {
           </article>
         ))}
       </div>
-      {items.length > visibleCount && <button type="button" onClick={() => setVisibleCount((count) => count + 24)} className="mt-5 rounded-xl px-5 py-3 text-sm font-semibold" style={{ background: c.inputBg, color: c.accent }}>加载更多听力原文</button>}
+      <EnglishLoadMore c={c} shown={Math.min(visibleCount, items.length)} total={items.length} onMore={() => setVisibleCount((count) => count + 24)} />
       {selected && (
         <ContentDrawer
           title={selected.title}
@@ -414,7 +415,7 @@ function SentenceContent({ c }: { c: ThemeColors }) {
           )
         })}
       </div>
-      {visible.length > visibleCount && <button type="button" onClick={() => setVisibleCount((count) => count + 24)} className="mt-5 rounded-xl px-5 py-3 text-sm font-semibold" style={{ background: c.inputBg, color: c.accent }}>加载更多句子</button>}
+      <EnglishLoadMore c={c} shown={Math.min(visibleCount, visible.length)} total={visible.length} onMore={() => setVisibleCount((count) => count + 24)} />
     </section>
   )
 }
@@ -548,7 +549,7 @@ function ArticleContent({ c }: { c: ThemeColors }) {
           </article>
         ))}
       </div>
-      {visible.length > visibleCount && <button type="button" onClick={() => setVisibleCount((count) => count + 24)} className="mt-5 rounded-xl px-5 py-3 text-sm font-semibold" style={{ background: c.inputBg, color: c.accent }}>加载更多阅读文章</button>}
+      <EnglishLoadMore c={c} shown={Math.min(visibleCount, visible.length)} total={visible.length} onMore={() => setVisibleCount((count) => count + 24)} />
       {selected && (
         <ContentDrawer
           title={selected.title}

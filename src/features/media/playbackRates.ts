@@ -26,9 +26,36 @@ export function loadStoredPlaybackRate(storage: { getItem(key: string): string |
   }
 }
 
+/**
+ * Browsers reset playbackRate to 1 when a new source loads, often after the first assignment.
+ * Re-apply the chosen speed on each load and play event so the audible rate matches the label.
+ */
+export function bindPlaybackRate(media: HTMLMediaElement, getRate: () => number): () => void {
+  const apply = () => {
+    const rate = getRate();
+    if (!Number.isFinite(rate) || rate <= 0) return;
+    if (Math.abs(media.playbackRate - rate) > 0.02) media.playbackRate = rate;
+  };
+  apply();
+  media.addEventListener("loadedmetadata", apply);
+  media.addEventListener("canplay", apply);
+  media.addEventListener("play", apply);
+  media.addEventListener("playing", apply);
+  media.addEventListener("ratechange", apply);
+  return () => {
+    media.removeEventListener("loadedmetadata", apply);
+    media.removeEventListener("canplay", apply);
+    media.removeEventListener("play", apply);
+    media.removeEventListener("playing", apply);
+    media.removeEventListener("ratechange", apply);
+  };
+}
+
 /** Keep a media element's playbackRate in sync with React state (re-applied when the source changes). */
 export function useApplyPlaybackRate(ref: RefObject<HTMLMediaElement | null>, rate: number, sourceKey?: unknown) {
   useEffect(() => {
-    if (ref.current) ref.current.playbackRate = rate;
+    const media = ref.current;
+    if (!media) return;
+    return bindPlaybackRate(media, () => rate);
   }, [ref, rate, sourceKey]);
 }

@@ -28,8 +28,8 @@ const MODULES: Array<{ id: string; tag: string; title: string; lead: string; poi
     id: "novel",
     tag: "分级小说精读",
     title: "一本一本，把原版书真正读完",
-    lead: "6 册分级英文小说、1,047 章，原声朗读与文字逐句对齐。读到哪、听到哪，进度自动记住。",
-    points: ["单句循环、倍速与跟读节奏自由控制", "点击任意单词即查释义，一键收入生词本", "双页书本排版，长时间阅读不累眼"],
+    lead: "6 册小说按难度一级一级往上走，专门给成人零基础一条能爬的坡。1,047 章原文和朗读对齐，读到哪听到哪，下次接着来。",
+    points: ["打开单句循环，点哪句就反复听哪句，想换句就点下一句", "沉浸模式只留正文和声音，适合长时间读和听", "同一章既能阅读，也能直接当听写材料"],
     icon: ICONS.reading,
   },
   {
@@ -69,7 +69,7 @@ const MODULES: Array<{ id: string; tag: string; title: string; lead: string; poi
     tag: "翻译与写作 · AI 出题",
     title: "练你刚好需要练的那一题",
     lead: "AI 根据你的能力水平、做过的题和错题，生成难度匹配的翻译与写作练习，并给出逐句批改反馈。",
-    points: ["100 分制难度，循序渐进不劝退", "错题自动回流，薄弱点反复巩固", "对比式批改，看清每一处改进"],
+    points: ["按你现在的水平出题，不会一上来就超纲", "提示默认关掉，想看的时候再勾上", "错题自动回来，对照批改看清每一处"],
     icon: ICONS.practice,
   },
 ];
@@ -96,7 +96,7 @@ const FAQS = [
   },
   {
     q: "适合什么水平的人？",
-    a: "从入门到进阶都能找到合适内容：Let's Learn English 和赖世雄入门课适合打基础，EnglishPod 与分级小说适合进阶，美剧电影适合挑战真实语速。",
+    a: "成人零基础也可以从分级小说最容易的一册开始，一册听顺了再升一级。听不清就让这一句循环，同一章既能读也能听写。课程、播客和美剧按同样的方式往上加，翻译题会跟着你当前的水平出。",
   },
 ];
 
@@ -221,15 +221,14 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
           <div className="zen-page-enter">
             <p className="inline-flex items-center gap-2 rounded-full px-3 py-1 text-[12.5px] font-medium" style={{ background: "var(--accent-soft)", color: "var(--accent-primary)" }}>
               <span className="size-1.5 rounded-full" style={{ background: "var(--accent-secondary)" }} />
-              原声 · 双语 · 句级精学的英语学习平台
+              给成人零基础的一条爬坡路
             </p>
             <h1 className="landing-hero-title mt-5 text-[34px] sm:text-[46px] lg:text-[52px] leading-[1.15] font-semibold tracking-tight [word-break:keep-all] [overflow-wrap:normal]" style={{ fontFamily: "var(--font-serif)" }}>
               背了就忘、听不懂<span className="whitespace-nowrap">连读</span>、<br className="hidden sm:block" />看剧跟不上？
               <span className="block mt-2" style={{ color: "var(--accent-primary)" }}>在真实语境里<wbr />把英语<span className="whitespace-nowrap">学会</span>。</span>
             </h1>
             <p className="mt-5 max-w-xl text-[16px] sm:text-[17px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>
-              Cadence 把分级小说、EnglishPod、赖世雄美语、美剧电影放进同一个精学工具：
-              <strong style={{ color: "var(--text-primary)", fontWeight: 600 }}>听、读、查、练、复习</strong>一气呵成，每一句都能单独精磨，每个生词都带着出处复习。
+              小说从最容易的一册开始，听不懂就让这一句一直循环。同一份材料可以读，也可以盖住文字听写。翻译和写作按你眼下的水平出题，不会把你扔进看不懂的句子里。
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
               <Link to={loginHref} className={primaryBtn} style={{ background: "var(--accent-primary)", color: "var(--accent-on-primary)" }}>
@@ -241,7 +240,7 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
               </a>
             </div>
             <ul className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-[13px]" style={{ color: "var(--text-secondary)" }}>
-              {["网页 · Android App", "离线下载 · 后台播放", "多设备进度同步"].map((item) => (
+              {["点哪句循环哪句", "沉浸阅读，也能直接听写", "难度跟着你的水平走"].map((item) => (
                 <li key={item} className="inline-flex items-center gap-1.5"><span style={{ color: "var(--status-success)" }}><CheckIcon /></span>{item}</li>
               ))}
             </ul>
@@ -296,7 +295,8 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
                   ["原声精听 + 点句循环", "每一句都有时间轴，听不清就单句反复，直到听清连读。"],
                   ["即点即查", "不认识的词点一下就有释义，顺手收进生词本。"],
                   ["语境生词复习", "到期的词带着原句回来，一键回跳到出处再听一遍。"],
-                  ["AI 针对性出题", "按你的水平和错题出翻译、写作题，把输入变成输出。"],
+                  ["同一份材料，读或听写", "分级小说从最容易的一册往上爬。打开译文才出现中文，盖住文字就能当听写。"],
+                  ["难度跟着你走", "翻译和写作按当前水平出题，提示默认关掉，需要时再勾选。"],
                 ].map(([title, body]) => (
                   <li key={title} className="flex gap-3">
                     <span style={{ color: "var(--accent-primary)" }}><CheckIcon /></span>

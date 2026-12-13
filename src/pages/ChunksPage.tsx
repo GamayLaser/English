@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router";
-import { EnglishButton, EnglishEmptyState, EnglishFilterTabs, EnglishPageHeader } from "../components/english/EnglishUi";
+import { EnglishButton, EnglishEmptyState, EnglishFilterTabs, EnglishLoadMore, EnglishPageHeader } from "../components/english/EnglishUi";
 import { Card, Modal, SearchField } from "../components/ui";
 import {
   getDueUserChunks,
@@ -72,6 +72,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
   const [sentenceEntries, setSentenceEntries] = useState<VocabEntry[]>([]);
   const [statusFilter, setStatusFilter] = useState<StatusFilter>("all");
   const [sourceFilter, setSourceFilter] = useState<SourceFilter>("all");
+  const [chunkLimit, setChunkLimit] = useState(24);
   const [query, setQuery] = useState("");
   const [removedChunk, setRemovedChunk] = useState<UserChunk | null>(null);
 
@@ -131,6 +132,8 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
       return true;
     });
   }, [chunks, statusFilter, sourceFilter, query]);
+  useEffect(() => { setChunkLimit(24); }, [statusFilter, sourceFilter, query]);
+  const visibleChunks = filteredChunks.slice(0, chunkLimit);
 
   function startChunkReview() {
     const sourcePool = sourceFilter === "all" ? chunks : chunks.filter((ch) => sourceBucket(ch.source) === sourceFilter);
@@ -276,7 +279,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
               </p>
             ) : (
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {filteredChunks.map((chunk) => {
+                {visibleChunks.map((chunk) => {
                   const bucket = sourceBucket(chunk.source);
                   return (
                     <div
@@ -347,6 +350,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
                 })}
               </div>
             )}
+            <EnglishLoadMore c={c} shown={visibleChunks.length} total={filteredChunks.length} onMore={() => setChunkLimit((value) => value + 24)} />
           </div>
         </Card>
       )}

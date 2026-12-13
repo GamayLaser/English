@@ -253,7 +253,7 @@ export function savePodcastRate(rate: number): void {
 }
 
 export function loadPodcastShowZh(): boolean {
-  return workspaceStorage.getItem(PODCAST_SHOW_ZH_KEY) !== "0";
+  return workspaceStorage.getItem(PODCAST_SHOW_ZH_KEY) === "1";
 }
 
 export function savePodcastShowZh(show: boolean): void {

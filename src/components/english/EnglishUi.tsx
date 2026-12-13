@@ -36,6 +36,16 @@ export function EnglishSegmentedTabs({ tabs, value, onChange, ariaLabel, c }: { 
   </div>;
 }
 
+/** Same load-more line on every list: how many are on screen, and how many exist. */
+export function EnglishLoadMore({ c, shown, total, onMore }: { c: ThemeColors; shown: number; total: number; onMore: () => void }) {
+  if (shown >= total) return null;
+  return (
+    <div className="py-4 text-center">
+      <Button c={c} variant="secondary" onClick={onMore}>加载更多（已显示 {shown} / {total}）</Button>
+    </div>
+  );
+}
+
 export function EnglishFilterTabs({ tabs, value, onChange, ariaLabel, c }: { tabs: readonly EnglishSegment[]; value: string; onChange: (value: string) => void; ariaLabel: string; c: ThemeColors }) {
   return <div role="tablist" aria-label={ariaLabel} className="flex flex-wrap gap-2">
     {tabs.map((tab) => {

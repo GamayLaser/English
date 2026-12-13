@@ -366,6 +366,7 @@ const VocabCardItem = memo(function VocabCardItem({
   onToggleBookmark: (id: string) => void;
   onToggleMastered: (id: string) => void;
 }) {
+  const gloss = /^Oxford\b/i.test(item.definition.trim()) ? "" : item.definition.trim();
   return (
     <article className="vocab-card">
       <div className="vocab-card-header">
@@ -403,7 +404,7 @@ const VocabCardItem = memo(function VocabCardItem({
         <button
           type="button"
           className="vocab-illustration-frame"
-          onClick={() => speakVocabText(item.audioText || item.word, 1)}
+          onClick={() => speakVocabText(item.word, 1)}
           title="点击图片朗读"
           aria-label={`朗读 ${item.word}`}
         >
@@ -427,7 +428,7 @@ const VocabCardItem = memo(function VocabCardItem({
           <button
             type="button"
             className="vocab-audio-btn"
-            onClick={() => speakVocabText(item.audioText || item.word, 1)}
+            onClick={() => speakVocabText(item.word, 1)}
             aria-label="朗读单词"
             title="朗读单词"
           >
@@ -437,7 +438,7 @@ const VocabCardItem = memo(function VocabCardItem({
 
         <div className="vocab-meaning-row">
           {item.pos && <span className="vocab-pos-tag">{item.pos}</span>}
-          <span className="vocab-meaning-text">{item.definition}</span>
+          {gloss && <span className="vocab-meaning-text" lang="en">{gloss}</span>}
         </div>
 
         {item.sentence && (
@@ -449,9 +450,7 @@ const VocabCardItem = memo(function VocabCardItem({
               <button
                 type="button"
                 className="vocab-sentence-audio-btn"
-                onClick={() =>
-                  speakVocabText(item.exampleAudio || item.sentence || item.word, 1)
-                }
+                onClick={() => speakVocabText(item.sentence || item.word, 1)}
                 title="朗读例句"
                 aria-label="朗读例句"
               >
@@ -470,6 +469,7 @@ const SentenceCardItem = memo(function SentenceCardItem({
   attemptCount,
   isBookmarked,
   isMastered,
+  showZh,
   onToggleBookmark,
   onToggleMastered,
 }: {
@@ -477,10 +477,10 @@ const SentenceCardItem = memo(function SentenceCardItem({
   attemptCount: number;
   isBookmarked: boolean;
   isMastered: boolean;
+  showZh: boolean;
   onToggleBookmark: (id: string) => void;
   onToggleMastered: (id: string) => void;
 }) {
-  const [showZh, setShowZh] = useState(false);
   const translation = getSentenceTranslation(item);
   return (
     <article className="sentence-card">
@@ -536,20 +536,8 @@ const SentenceCardItem = memo(function SentenceCardItem({
           </button>
         </div>
       </div>
-      {translation && (
-        <div>
-          <button
-            type="button"
-            className="text-xs font-medium cursor-pointer"
-            style={{ color: "var(--accent-primary)" }}
-            aria-expanded={showZh}
-            aria-controls={`sentence-zh-${item.id}`}
-            onClick={() => setShowZh((value) => !value)}
-          >
-            {showZh ? "收起中文" : "显示中文"}
-          </button>
-          {showZh && <p id={`sentence-zh-${item.id}`} className="sentence-definition mt-2" lang="zh-CN">{translation}</p>}
-        </div>
+      {showZh && translation && (
+        <p className="sentence-definition mt-2" lang="zh-CN">{translation}</p>
       )}
     </article>
   );
@@ -580,6 +568,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const [activeFilter, setActiveFilter] = useState("all");
   const [difficultyFilter, setDifficultyFilter] = useState<(typeof DIFFICULTY_FILTERS)[number]["id"]>("all");
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
+  const [showSentenceZh, setShowSentenceZh] = useState(false);
   useCadenceDismiss(mobileFilterOpen, () => setMobileFilterOpen(false));
   const [visibleLimit, setVisibleLimit] = useState(PAGE_BATCH_SIZE);
   const loadMoreRef = useRef<HTMLDivElement | null>(null);
@@ -944,6 +933,11 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
               </FilterChip>
             ))}
             <span className="mx-0.5 h-4 w-px opacity-30" style={{ background: c.fgMuted }} aria-hidden="true" />
+            {mode === "sentence" && (
+              <FilterChip c={c} compact active={showSentenceZh} onClick={() => setShowSentenceZh((value) => !value)}>
+                显示中文
+              </FilterChip>
+            )}
             {DIFFICULTY_FILTERS.map((option) => (
               <FilterChip
                 key={option.id}
@@ -956,42 +950,34 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
               </FilterChip>
             ))}
           </div>
-          <div className="flex md:hidden items-center gap-2 min-w-0">
+          <p className="text-xs sm:text-sm zen-tnum md:hidden" style={{ color: c.fgMuted }}>
+            {filteredCards.length} 张
+          </p>
+          <div className="flex items-center gap-2">
+            <p className="hidden text-xs sm:text-sm zen-tnum md:block" style={{ color: c.fgMuted }}>
+              {filteredCards.length} 张
+            </p>
             <Button
               c={c}
               variant="secondary"
-              className="min-h-10 px-3 text-sm shrink-0"
+              className="!h-8 !min-h-0 px-2.5 text-sm md:hidden"
               onClick={() => setMobileFilterOpen(true)}
               aria-haspopup="dialog"
               aria-expanded={mobileFilterOpen}
             >
               筛选
-              {(activeFilter !== "all" || difficultyFilter !== "all") && (
-                <span className="ml-1.5 inline-flex size-5 items-center justify-center rounded-full text-[11px] font-semibold zen-tnum" style={{ background: c.accentDim, color: c.accent }}>
-                  {(activeFilter !== "all" ? 1 : 0) + (difficultyFilter !== "all" ? 1 : 0)}
-                </span>
-              )}
             </Button>
-            {(activeFilter !== "all" || difficultyFilter !== "all") && (
-              <span className="truncate text-xs" style={{ color: c.fgMuted }}>
-                {STATUS_FILTERS.find((f) => f.id === activeFilter)?.label}
-                {difficultyFilter !== "all" ? ` · ${DIFFICULTY_FILTERS.find((f) => f.id === difficultyFilter)?.label}` : ""}
-              </span>
-            )}
-          </div>
-          <div className="flex items-center gap-2">
-            <p className="text-xs sm:text-sm zen-tnum" style={{ color: c.fgMuted }}>
-              {filteredCards.length} 张
-            </p>
-            {(searchQuery || activeFilter !== "all" || difficultyFilter !== "all" || sentenceTopic) && (
+            {(searchQuery || activeFilter !== "all" || difficultyFilter !== "all" || sentenceTopic || showSentenceZh) && (
               <Button
                 c={c}
                 variant="ghost"
+                className="hidden md:inline-flex"
                 onClick={() => {
                   setSearchQuery("");
                   setActiveFilter("all");
                   setDifficultyFilter("all");
                   setSentenceTopic("");
+                  setShowSentenceZh(false);
                 }}
               >
                 重置筛选
@@ -1040,6 +1026,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                       attemptCount={sentenceStats[item.id]?.attemptCount ?? 0}
                       isBookmarked={bookmarked.has(item.id)}
                       isMastered={mastered.has(item.id)}
+                      showZh={showSentenceZh}
                       onToggleBookmark={toggleBookmark}
                       onToggleMastered={toggleMastered}
                     />
@@ -1075,7 +1062,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                 setVisibleLimit((prev) => Math.min(filteredCards.length, prev + PAGE_BATCH_SIZE))
               }
             >
-              加载更多 ({visibleCards.length} / {filteredCards.length})
+              加载更多（已显示 {visibleCards.length} / {filteredCards.length}）
             </Button>
           </div>
         )}
@@ -1127,6 +1114,14 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                   ))}
                 </div>
               </div>
+              {mode === "sentence" && (
+                <div>
+                  <p className="mb-2 text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>中文</p>
+                  <FilterChip c={c} active={showSentenceZh} onClick={() => setShowSentenceZh((value) => !value)}>
+                    显示中文
+                  </FilterChip>
+                </div>
+              )}
               <div className="flex gap-2 pt-1">
                 <Button
                   c={c}
@@ -1135,6 +1130,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                   onClick={() => {
                     setActiveFilter("all");
                     setDifficultyFilter("all");
+                    setShowSentenceZh(false);
                   }}
                 >
                   清除条件
@@ -1223,7 +1219,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                     </span>
                   )}
                   <p className="text-xl font-semibold mb-4" style={{ color: c.fg }}>
-                    {activeFlashcard.entryType === "sentence" ? getSentenceTranslation(activeFlashcard) : activeFlashcard.definition}
+                    {activeFlashcard.entryType === "sentence" ? getSentenceTranslation(activeFlashcard) : (/^Oxford\b/i.test(activeFlashcard.definition.trim()) ? "" : activeFlashcard.definition)}
                   </p>
                   {activeFlashcard.sentence && (
                     <p

@@ -6,7 +6,7 @@ import { stopPlayback } from "../features/native/backgroundPlayback";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import type { VocabEntry } from "@shared/schemas";
-import { EnglishButton, EnglishPageHeader } from "../components/english/EnglishUi";
+import { EnglishButton, EnglishLoadMore, EnglishPageHeader } from "../components/english/EnglishUi";
 import { OfflineDownloadButton } from "../components/english/OfflineDownloadButton";
 import { Card, SearchField } from "../components/ui";
 import { CheckIcon } from "../components/ui/navigationIcons";
@@ -775,12 +775,12 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     const visibleEpisodes = filteredEpisodes.slice(0, hubLimit);
 
     return (
-      <div className="container-page space-y-5 pb-8 zen-page-enter">
+      <div className="container-page space-y-3 pb-8 zen-page-enter">
         <EnglishPageHeader
           c={c}
           eyebrow="PODCAST LIBRARY"
           title="英语播客"
-          description="选择一期播客开始双语精听、划词翻译与生词收藏。"
+          description="选一期开始听。正文默认只有英文，需要对照时再打开双语。"
         />
 
         {selectedMeta && (
@@ -871,11 +871,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                     );
                   })}
                 </div>
-                {episodes.length > 0 && (
-                  <p className="w-full text-xs zen-tnum" style={{ color: c.fgMuted }}>
-                    共 {episodes.length} 集 = 日常英语 {dailyPool.length} 集 + EnglishPod {epPool.length} 集
-                  </p>
-                )}
               </div>
 
               <SearchField
@@ -947,17 +942,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                     );
                   })}
                 </div>
-                {hubLimit < filteredEpisodes.length && (
-                  <div className="pt-2 text-center">
-                    <EnglishButton
-                      c={c}
-                      variant="secondary"
-                      onClick={() => setHubLimit((prev) => prev + 60)}
-                    >
-                      加载更多（还有 {filteredEpisodes.length - hubLimit} 期）
-                    </EnglishButton>
-                  </div>
-                )}
+                <EnglishLoadMore c={c} shown={visibleEpisodes.length} total={filteredEpisodes.length} onMore={() => setHubLimit((prev) => prev + 60)} />
               </>
             )}
           </div>

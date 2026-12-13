@@ -6,7 +6,7 @@ import { stopPlayback } from "../features/native/backgroundPlayback";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent, type RefObject } from "react";
 import type { VocabEntry } from "@shared/schemas";
-import { EnglishPageHeader } from "../components/english/EnglishUi";
+import { EnglishLoadMore, EnglishPageHeader } from "../components/english/EnglishUi";
 import { OfflineDownloadButton } from "../components/english/OfflineDownloadButton";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import { ReaderHeader, ReaderToolDock } from "../components/reading/ReaderLayout";
@@ -22,7 +22,8 @@ import { resolveApiUrl } from "../features/native/nativeApp";
 import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
-import { nextPlaybackRate, useApplyPlaybackRate } from "../features/media/playbackRates";
+import { loadStoredPlaybackRate, nextPlaybackRate, useApplyPlaybackRate } from "../features/media/playbackRates";
+import { workspaceStorage } from "../features/persistence/privateWorkspaceStore";
 import { BILINGUAL_ZH_CLASS, READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import { formatTime, parseSubtitles, type SubtitleCue } from "../features/video/srtParser";
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../features/vocab/vocabMatcher";
@@ -30,6 +31,9 @@ import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered } from "../fea
 import { useCadenceBackStep } from "../features/navigation/cadenceBackStack";
 import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
+
+const SHOWS_SUB_KEY = "english:shows-subtitle-mode-v1";
+const SHOWS_RATE_KEY = "english:shows-rate-v1";
 
 type ShowItem = {
   id: string;
@@ -45,6 +49,11 @@ type ShowItem = {
 };
 
 type SubtitleMode = "bilingual" | "en" | "hidden";
+
+function loadShowSubMode(): SubtitleMode {
+  const raw = workspaceStorage.getItem(SHOWS_SUB_KEY);
+  return raw === "bilingual" || raw === "hidden" || raw === "en" ? raw : "en";
+}
 
 
 function formatBytes(bytes: number): string {
@@ -204,6 +213,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [statusMessage, setStatusMessage] = useState("");
   const [shows, setShows] = useState<ShowItem[]>([]);
   const [showCategory, setShowCategory] = useState<ShowCategory>("all");
+  const [libraryLimit, setLibraryLimit] = useState(24);
   const [showsLoading, setShowsLoading] = useState(true);
 
   const [activeTitle, setActiveTitle] = useState("未选择视频");
@@ -217,8 +227,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [cues, setCues] = useState<SubtitleCue[]>([]);
   const [activeCueIndex, setActiveCueIndex] = useState(-1);
   const activeCueIndexRef = useRef(-1);
-  const [subMode, setSubMode] = useState<SubtitleMode>("bilingual");
-  const [speed, setSpeed] = useState(1.0);
+  const [subMode, setSubMode] = useState<SubtitleMode>(loadShowSubMode);
+  const [speed, setSpeed] = useState(() => loadStoredPlaybackRate(workspaceStorage, SHOWS_RATE_KEY));
   const [fontIdx, setFontIdx] = useState(0);
   const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
   const [loopSentence, setLoopSentence] = useState(false);
@@ -674,9 +684,13 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   );
 
   const cycleSubMode = () => {
-    setSubMode((curr) => cues.some(cue => cue.zh)
-      ? (curr === "bilingual" ? "en" : curr === "en" ? "hidden" : "bilingual")
-      : (curr === "hidden" ? "en" : "hidden"));
+    setSubMode((curr) => {
+      const next = cues.some(cue => cue.zh)
+        ? (curr === "bilingual" ? "en" : curr === "en" ? "hidden" : "bilingual")
+        : (curr === "hidden" ? "en" : "hidden");
+      workspaceStorage.setItem(SHOWS_SUB_KEY, next);
+      return next;
+    });
   };
   const subModeLabel = subMode === "hidden" ? "盲听" : subMode === "bilingual" && cues.some(cue => cue.zh) ? "双语" : "英文";
 
@@ -755,7 +769,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         )}
         {toolChip(`字幕 ${subModeLabel}`, cycleSubMode, subMode !== "bilingual")}
         {toolChip(`字号 ${fontStyle.label}`, () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
-        {toolChip(`${speed}×`, () => setSpeed((s) => nextPlaybackRate(s)), speed !== 1)}
+        {toolChip(`${speed}×`, () => setSpeed((s) => {
+          const next = nextPlaybackRate(s);
+          workspaceStorage.setItem(SHOWS_RATE_KEY, String(next));
+          return next;
+        }), speed !== 1)}
         {toolChip(
           "单句循环",
           () => {
@@ -1252,7 +1270,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                     type="button"
                     role="tab"
                     aria-selected={active}
-                    onClick={() => setShowCategory(tab.id)}
+                    onClick={() => { setShowCategory(tab.id); setLibraryLimit(24); }}
                     className={filterChipClassName(true)}
                     style={filterChipStyle(active, c)}
                   >
@@ -1272,8 +1290,15 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
               </p>
             </Card>
           ) : (
+            <>
             <div className="space-y-8">
-              {sections.map((sec) => (
+              {(() => {
+                let remaining = libraryLimit;
+                return sections.map((sec) => {
+                  const items = sec.items.slice(0, Math.max(0, remaining));
+                  remaining -= items.length;
+                  if (!items.length) return null;
+                  return (
                 <div key={sec.key} className="space-y-3.5">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5 border-b pb-2" style={{ borderColor: c.borderSub }}>
                     <h2 className="text-[15px] font-semibold tracking-tight" style={{ color: c.fg }}>
@@ -1284,11 +1309,20 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                     </span>
                   </div>
                   <div className="grid grid-cols-2 gap-2.5 sm:gap-3 md:grid-cols-3 lg:grid-cols-4">
-                    {sec.items.map((item, idx) => renderShowCard(item, idx))}
+                    {items.map((item, idx) => renderShowCard(item, idx))}
                   </div>
                 </div>
-              ))}
+                  );
+                });
+              })()}
             </div>
+            <EnglishLoadMore
+              c={c}
+              shown={Math.min(libraryLimit, sections.reduce((sum, sec) => sum + sec.items.length, 0))}
+              total={sections.reduce((sum, sec) => sum + sec.items.length, 0)}
+              onMore={() => setLibraryLimit((value) => value + 24)}
+            />
+            </>
           )}
         </section>
           );
