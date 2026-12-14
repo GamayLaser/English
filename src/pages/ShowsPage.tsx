@@ -733,7 +733,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     return (
       <>
         {toolChip("返回片库", () => { setToolsDrawerOpen(false); backToLibrary(); })}
-        <ChoiceTabs segmented ariaLabel="播放模式" value={viewMode}
+        <ChoiceTabs segmented vertical ariaLabel="播放模式" value={viewMode}
           tabs={[{id:"video",label:"视频"},{id:"audio",label:"音频"}]}
           onChange={mode=>{
             setViewMode(mode as typeof viewMode);

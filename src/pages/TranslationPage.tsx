@@ -156,6 +156,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const [sentencePool, setSentencePool] = useState<Sentence[]>(() => loadSentenceLibrary());
   const [sentenceEntries, setSentenceEntries] = useState<VocabEntry[]>([]);
   const answerInputRef = useRef<HTMLTextAreaElement>(null);
+  const exerciseRef = useRef<HTMLDivElement>(null);
   const current = questions[index];
   const [aiMode, setAiMode] = useState(() => Boolean(current?.sentence.id.startsWith(AI_QUESTION_PREFIX)));
   const [aiExercise, setAiExercise] = useState<GeneratedExercise | null>(() => loadCurrentExercise("translation"));
@@ -368,8 +369,50 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   }, [evaluation, index, holdAdvance, aiMode]);
 
   useEffect(() => {
+    const panel = exerciseRef.current;
+    const input = answerInputRef.current;
+    if (!panel || !input || evaluation) return;
+    // Android WebView may resize the window. Mobile Safari can pan the visual
+    // viewport instead. Use the visible rectangle for both cases.
+    const viewport = window.visualViewport;
+    let fullHeight = window.innerHeight;
+    let frame = 0;
+    const update = () => {
+      const height = viewport?.height ?? window.innerHeight;
+      const focused = document.activeElement === input;
+      if (!focused && !panel.hasAttribute("data-keyboard")) fullHeight = window.innerHeight;
+      const shrunk = Math.max(window.innerHeight, fullHeight) - height > 90;
+      if (!shrunk || (!focused && !panel.hasAttribute("data-keyboard")) || (viewport?.scale ?? 1) > 1.05) {
+        panel.removeAttribute("data-keyboard");
+        if (!shrunk) fullHeight = window.innerHeight;
+        return;
+      }
+      panel.dataset.keyboard = height < 260 && window.innerWidth >= 480 ? "wide" : "open";
+      panel.style.setProperty("--visible-height", height + "px");
+      panel.style.setProperty("--visible-top", (viewport?.offsetTop ?? 0) + "px");
+    };
+    const schedule = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(update);
+    };
+    update();
+    input.addEventListener("focus", schedule);
+    window.addEventListener("resize", schedule);
+    viewport?.addEventListener("resize", schedule);
+    viewport?.addEventListener("scroll", schedule);
+    return () => {
+      cancelAnimationFrame(frame);
+      panel.removeAttribute("data-keyboard");
+      input.removeEventListener("focus", schedule);
+      window.removeEventListener("resize", schedule);
+      viewport?.removeEventListener("resize", schedule);
+      viewport?.removeEventListener("scroll", schedule);
+    };
+  }, [evaluation, Boolean(current)]);
+
+  useEffect(() => {
     if (!shouldFocusAnswerInput({ view: "practice", hasEvaluation: Boolean(evaluation), finished: false })) return;
-    const frame = window.requestAnimationFrame(() => answerInputRef.current?.focus());
+    const frame = window.requestAnimationFrame(() => answerInputRef.current?.focus({ preventScroll: true }));
     return () => window.cancelAnimationFrame(frame);
   }, [index, evaluation]);
 
@@ -390,7 +433,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const prompt = current.direction === "en2zh" ? current.sentence.en : current.sentence.zh;
 
   return (
-    <div className="container-page flex flex-col gap-3 pb-8 zen-page-enter sm:gap-4">
+    <div className="container-page flex flex-col gap-3 pb-8 sm:gap-4">
       <EnglishPageHeader
         c={c}
         title="翻译"
@@ -432,9 +475,10 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             onGenerate={() => void generateAiQuestion()}
           />
         )}
+        <div ref={exerciseRef} className="translation-exercise flex min-w-0 flex-col gap-3 sm:gap-4">
         {/* 题面 */}
-        <Card c={c} data-testid="translation-prompt" className="sticky top-[calc(52px+env(safe-area-inset-top))] z-20 lg:top-[calc(56px+env(safe-area-inset-top))]">
-          <div className="flex min-h-[168px] flex-col justify-center px-4 py-8 text-center sm:px-8 sm:py-10">
+        <Card c={c} data-testid="translation-prompt" className="translation-question sticky top-[env(safe-area-inset-top)] z-20 lg:top-[calc(56px+env(safe-area-inset-top))]">
+          <div className="flex min-h-[120px] sm:min-h-[168px] flex-col justify-center px-4 py-5 text-center sm:px-8 sm:py-10">
             <div className="mb-2 flex flex-wrap items-center justify-center gap-2">
               <span className="text-xs font-semibold tracking-[0.14em]" style={{ color: c.accent }}>
                 {current.direction === "en2zh" ? "EN → ZH" : "ZH → EN"}
@@ -472,7 +516,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         <div className="flex flex-col gap-3 sm:gap-4">
           {!evaluation ? (
             <>
-              <Card c={c} className="overflow-hidden">
+              <Card c={c} className="translation-entry overflow-hidden">
                 <div className="p-4 sm:p-6">
                   <div className="mb-3 flex items-center justify-between gap-2">
                     <label htmlFor="translation-answer" className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>
@@ -484,7 +528,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                   </div>
                   <div
                     onClick={() => answerInputRef.current?.focus()}
-                    className="flex min-h-[124px] md:min-h-[148px] w-full cursor-text items-center justify-center rounded-2xl border px-5 py-4 transition-all focus-within:border-[var(--accent-primary)] focus-within:ring-2 focus-within:ring-[var(--accent-primary)]/20"
+                    className="translation-field flex min-h-[124px] md:min-h-[148px] w-full cursor-text items-center justify-center rounded-2xl border px-5 py-4 transition-all focus-within:border-[var(--accent-primary)] focus-within:ring-2 focus-within:ring-[var(--accent-primary)]/20"
                     style={{
                       background: c.bg,
                       borderColor: c.borderSub,
@@ -506,7 +550,12 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                     />
                   </div>
                   <div className="mt-4 flex items-center justify-between gap-3">
-                    <p className="text-xs" style={{ color: message ? c.danger : c.fgMuted }}>
+                    <button type="button" className="dismiss-keyboard hidden min-h-10 shrink-0 px-2 text-xs text-muted-fg"
+                      onClick={() => {
+                        answerInputRef.current?.blur();
+                        exerciseRef.current?.removeAttribute("data-keyboard");
+                      }}>收起键盘</button>
+                    <p className="min-w-0 text-xs [overflow-wrap:anywhere]" style={{ color: message ? c.danger : c.fgMuted }}>
                       {message || ""}
                     </p>
                     <Button
@@ -514,6 +563,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                       variant="primary"
                       c={c}
                       aria-label="提交翻译"
+                      onMouseDown={event => event.preventDefault()}
                       disabled={busy || !answer.trim()}
                       onClick={() => void submit()}
                       className="shrink-0 font-semibold px-5"
@@ -536,6 +586,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               )}
             </>
           )}
+        </div>
         </div>
       </div>
 

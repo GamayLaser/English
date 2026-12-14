@@ -1446,3 +1446,45 @@ input[type="number"]:not(.zen-number-input input)::-webkit-inner-spin-button {
 @media (max-width: 380px) {
   .choice-tabs button { padding-inline: 10px; }
 }
+
+/* Keep collection filters readable even at the 1,000 item limit. */
+.collection-panel .choice-tabs:not(.segmented) { flex-wrap:wrap; overflow:visible; }
+.collection-panel .choice-tabs.segmented button {
+  flex:1 1 0; min-width:0; padding-inline:3px; white-space:normal; line-height:1.3;
+}
+.translation-question { overflow-wrap:anywhere; max-height:46dvh; overflow-y:auto; }
+@media (max-width:1023px), (pointer:coarse) {
+  .translation-exercise[data-keyboard] {
+    position:fixed; inset-inline:0; top:var(--visible-top); height:var(--visible-height);
+    z-index:55; gap:8px; padding:calc(6px + env(safe-area-inset-top)) 10px 6px;
+    background:var(--bg-canvas); overscroll-behavior:contain;
+  }
+  .translation-exercise[data-keyboard] .translation-question {
+    position:static; flex:none; max-height:49%; overscroll-behavior:contain;
+  }
+  .translation-exercise[data-keyboard] .translation-question > div {
+    min-height:0; padding:10px 12px;
+  }
+  .translation-exercise[data-keyboard] [data-testid="translation-prompt-text"] {
+    font-size:clamp(17px,5vw,22px); line-height:1.35;
+  }
+  .translation-exercise[data-keyboard] > div:last-child,
+  .translation-exercise[data-keyboard] .translation-entry,
+  .translation-exercise[data-keyboard] .translation-entry > div {
+    display:flex; flex-direction:column; min-height:0; min-width:0; flex:1;
+  }
+  .translation-exercise[data-keyboard] .dismiss-keyboard { display:block; }
+  .translation-exercise[data-keyboard] .translation-entry > div { padding:8px; }
+  .translation-exercise[data-keyboard] .translation-entry > div > div:first-child { display:none; }
+  .translation-exercise[data-keyboard] .translation-field {
+    min-height:0; flex:1; padding:6px 10px; transition:none;
+  }
+  .translation-exercise[data-keyboard] textarea {
+    max-height:100%; overflow-y:auto; font-size:18px; line-height:1.4;
+  }
+  .translation-exercise[data-keyboard] .translation-entry > div > div:last-child {
+    margin-top:6px; flex:none;
+  }
+  .translation-exercise[data-keyboard="wide"] { flex-direction:row; }
+  .translation-exercise[data-keyboard="wide"] .translation-question { flex:1; max-height:100%; }
+}

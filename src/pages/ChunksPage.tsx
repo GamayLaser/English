@@ -193,10 +193,10 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
           className="flex items-center justify-between gap-3 rounded-xl px-4 py-2.5 text-sm"
           style={{ background: c.card, border: `1px solid ${c.borderSub}`, color: c.fg }}
         >
-          <span>已移除「{removedChunk.en.slice(0, 48)}」</span>
+          <span className="min-w-0 [overflow-wrap:anywhere]">已移除「{removedChunk.en.slice(0, 48)}」</span>
           <button
             type="button"
-            className="font-semibold cursor-pointer"
+            className="shrink-0 font-semibold cursor-pointer"
             style={{ color: c.accent }}
             onClick={() => {
               restoreUserChunk(removedChunk);
@@ -221,7 +221,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
           }
         />
       ) : (
-        <Card c={c}>
+        <Card c={c} className="collection-panel min-w-0">
           <div className="p-3.5 sm:p-5 space-y-4">
             <EnglishFilterTabs c={c} ariaLabel="收藏掌握状态" segmented value={statusFilter}
               onChange={id=>setStatusFilter(id as StatusFilter)}
@@ -253,18 +253,18 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
                 没有符合筛选条件的收藏
               </p>
             ) : (
-              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid min-w-0 grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {visibleChunks.map((chunk) => {
                   const bucket = sourceBucket(chunk.source);
                   const original = chunkRoute(chunk, contexts[chunk.en.trim().toLowerCase()]);
                   return (
                     <div
                       key={chunk.id}
-                      className="rounded-xl p-4 flex flex-col justify-between gap-3"
+                      className="min-w-0 rounded-xl p-3 sm:p-4 flex flex-col justify-between gap-3 [overflow-wrap:anywhere]"
                       style={{ background: c.bg, border: `1px solid ${c.borderSub}` }}
                     >
                       <div>
-                        <p className="text-[15px] font-semibold leading-snug break-words" style={{ color: c.fg }} lang="en">
+                        <p className="text-[15px] font-semibold leading-snug" style={{ color: c.fg }} lang="en">
                           {chunk.en}
                         </p>
                         {chunk.zh && (
@@ -273,8 +273,8 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
                           </p>
                         )}
                       </div>
-                      <div className="flex items-center justify-between gap-2 pt-2 border-t" style={{ borderColor: c.borderSub }}>
-                        <div className="flex flex-wrap items-center gap-1.5 min-w-0">
+                      <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t" style={{ borderColor: c.borderSub }}>
+                        <div className="flex flex-1 basis-28 flex-wrap items-center gap-1.5 min-w-0">
                           <span
                             className="rounded-md px-1.5 py-0.5 text-xs font-semibold shrink-0"
                             style={{ background: c.inputBg, color: c.fgMuted }}
@@ -288,7 +288,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
                             </span>
                           )}
                         </div>
-                        <div className="flex items-center gap-1.5 shrink-0">
+                        <div className="ml-auto flex items-center gap-1.5 shrink-0">
                           <button
                             type="button"
                             onClick={() => speakVocabText(chunk.en, 0.9)}
@@ -350,7 +350,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
               <EnglishButton c={c} variant="ghost" onClick={() => setReviewOpen(false)}>退出</EnglishButton>
             </div>
 
-            <div className="rounded-2xl p-6 text-center space-y-3" style={{ background: "var(--bg-subtle)", border: "1px solid var(--border-subtle)" }}>
+            <div className="min-w-0 [overflow-wrap:anywhere] rounded-2xl p-4 sm:p-6 text-center space-y-3" style={{ background: "var(--bg-subtle)", border: "1px solid var(--border-subtle)" }}>
               <p className="text-xs font-semibold" style={{ color: c.accent }}>
                 {activeReviewChunk.zh ? "看中文，试着开口说出英文" : "听音写英文：先听一遍，再把这句写出来"}
               </p>

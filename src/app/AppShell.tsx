@@ -201,7 +201,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
   useEffect(() => {
     const focus = (e: FocusEvent) => {
       const field = e.target;
-      if (!(field instanceof HTMLElement) || !field.matches("input,textarea,[contenteditable=true]")) return;
+      if (!(field instanceof HTMLElement) || field.id === "translation-answer" || !field.matches("input,textarea,[contenteditable=true]")) return;
       window.setTimeout(() => {
         if (document.activeElement !== field) return;
         const viewport = window.visualViewport;
