@@ -66,6 +66,39 @@ const DIFFICULTY_FILTERS = [
   { id: "高阶", label: "高阶 76–100", min: 76, max: 100 },
 ] as const;
 
+const SORT_OPTIONS = [
+  { id: "alpha", label: "按字母" },
+  { id: "difficulty", label: "难度" },
+  { id: "category", label: "分类" },
+] as const;
+
+type VocabSortId = (typeof SORT_OPTIONS)[number]["id"];
+
+function sortVocabEntries(
+  items: VocabEntry[],
+  sortBy: VocabSortId,
+  categoryNameById: Map<string, string>,
+  mode: VocabMode,
+) {
+  const list = [...items];
+  list.sort((a, b) => {
+    if (sortBy === "difficulty") {
+      const sa = a.difficultyScore ?? 999;
+      const sb = b.difficultyScore ?? 999;
+      if (sa !== sb) return sa - sb;
+    } else if (sortBy === "category") {
+      const label = (item: VocabEntry) =>
+        mode === "sentence"
+          ? item.topic || ""
+          : item.topic || categoryNameById.get(item.category) || item.category || "";
+      const cmp = label(a).localeCompare(label(b), "zh-CN");
+      if (cmp) return cmp;
+    }
+    return a.word.localeCompare(b.word, "en", { sensitivity: "base" });
+  });
+  return list;
+}
+
 function DifficultyBadge({ score }: { score?: number }) {
   if (typeof score !== "number") return null;
   return (
@@ -215,8 +248,6 @@ const HighlightedSentence = memo(function HighlightedSentence({ sentence, word }
 
 const VocabCardItem = memo(function VocabCardItem({
   item,
-  catName,
-  showCategoryTag,
   cdnBaseUrl,
   isBookmarked,
   isMastered,
@@ -226,8 +257,6 @@ const VocabCardItem = memo(function VocabCardItem({
   meaningMap,
 }: {
   item: VocabEntry;
-  catName: string;
-  showCategoryTag: boolean;
   cdnBaseUrl: string;
   isBookmarked: boolean;
   isMastered: boolean;
@@ -242,11 +271,6 @@ const VocabCardItem = memo(function VocabCardItem({
     <article className="vocab-card">
       <div className="vocab-card-header">
         <span className="vocab-card-tags">
-          {showCategoryTag && (
-            <span className="vocab-category-tag opacity-75" title={catName}>
-              {catName}
-            </span>
-          )}
           <DifficultyBadge score={item.difficultyScore} />
         </span>
         <div className="vocab-card-actions">
@@ -442,6 +466,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const [sentenceTopic, setSentenceTopic] = useSavedView(mode + ":sentenceTopic", "");
   const [activeFilter, setActiveFilter] = useSavedView(mode + ":activeFilter", "all");
   const [difficultyFilter, setDifficultyFilter] = useSavedView<(typeof DIFFICULTY_FILTERS)[number]["id"]>(mode + ":difficultyFilter", "all");
+  const [sortBy, setSortBy] = useSavedView<VocabSortId>(mode + ":sortBy", "alpha");
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
   const [showZh, setShowZh] = useSavedView(SHOW_VOCAB_ZH_KEY, false);
   const [meaningMap, setMeaningMap] = useState<Record<string, string>>({});
@@ -477,6 +502,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     setDifficultyFilter("all");
     setCurrentCategory(defaultCategory);
     setSentenceTopic("");
+    setSortBy("alpha");
     setVisibleLimit(PAGE_BATCH_SIZE);
   }
 
@@ -606,42 +632,35 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     });
   }, [entries, mode, sentenceTopic, activeFilter, difficultyFilter, bookmarked, mastered, deferredSearchQuery]);
 
+  const sortedCards = useMemo(
+    () => sortVocabEntries(filteredCards, sortBy, categoryNameById, mode),
+    [filteredCards, sortBy, categoryNameById, mode],
+  );
+
   useEffect(() => {
     if (filterMounted.current) setVisibleLimit(PAGE_BATCH_SIZE);
     filterMounted.current = true;
-  }, [mode, currentCategory, activeFilter, difficultyFilter, deferredSearchQuery, sentenceTopic]);
+  }, [mode, currentCategory, activeFilter, difficultyFilter, deferredSearchQuery, sentenceTopic, sortBy]);
 
   const visibleCards = useMemo(
-    () => filteredCards.slice(0, visibleLimit),
-    [filteredCards, visibleLimit],
+    () => sortedCards.slice(0, visibleLimit),
+    [sortedCards, visibleLimit],
   );
 
   useEffect(() => {
     const node = loadMoreRef.current;
-    if (!node || visibleLimit >= filteredCards.length) return;
+    if (!node || visibleLimit >= sortedCards.length) return;
     const observer = new IntersectionObserver(
       (obs) => {
         if (obs[0]?.isIntersecting) {
-          setVisibleLimit((prev) => Math.min(filteredCards.length, prev + PAGE_BATCH_SIZE));
+          setVisibleLimit((prev) => Math.min(sortedCards.length, prev + PAGE_BATCH_SIZE));
         }
       },
       { rootMargin: "320px" },
     );
     observer.observe(node);
     return () => observer.disconnect();
-  }, [visibleLimit, filteredCards.length]);
-
-  const sentenceGroups = useMemo(() => {
-    if (mode !== "sentence") return [];
-    const groups = new Map<string, VocabEntry[]>();
-    for (const item of visibleCards) {
-      const topic = item.topic || "Sentences";
-      const arr = groups.get(topic) ?? [];
-      arr.push(item);
-      groups.set(topic, arr);
-    }
-    return [...groups.entries()];
-  }, [mode, visibleCards]);
+  }, [visibleLimit, sortedCards.length]);
 
   const toggleBookmark = useCallback((id: string) => {
     const next = new Set(loadVocabProgress().bookmarked);
@@ -672,7 +691,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     saveVocabMastered(next);
   }, []);
 
-  const flashcardList = shuffledOrder ?? filteredCards;
+  const flashcardList = shuffledOrder ?? sortedCards;
   const activeFlashcard = flashcardList[flashcardIndex] ?? null;
 
   useEffect(() => {
@@ -808,17 +827,27 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                 {option.label}
               </FilterChip>
             ))}
+            <span className="mx-0.5 h-4 w-px opacity-30" style={{ background: c.fgMuted }} aria-hidden="true" />
+            {SORT_OPTIONS.map((option) => (
+              <FilterChip
+                key={option.id}
+                c={c}
+                compact
+                active={sortBy === option.id}
+                onClick={() => setSortBy(option.id)}
+              >
+                {option.label}
+              </FilterChip>
+            ))}
           </div>
           <p className="text-xs sm:text-sm zen-tnum md:hidden" style={{ color: c.fgMuted }}>
             {filteredCards.length} 张
           </p>
           <div className="flex items-center gap-2">
-            {mode !== "sentence" && (
-              <label className="flex shrink-0 items-center gap-2 text-xs font-medium" style={{ color: c.fgMuted }}>
-                显示中文
-                <ZenCheckbox checked={showZh} aria-label="显示中文释义" onChange={setShowZh} />
-              </label>
-            )}
+            <label className="flex shrink-0 items-center gap-2 text-xs font-medium" style={{ color: c.fgMuted }}>
+              显示中文
+              <ZenCheckbox checked={showZh} aria-label="显示中文释义" onChange={setShowZh} />
+            </label>
             <p className="hidden text-xs sm:text-sm zen-tnum md:block" style={{ color: c.fgMuted }}>
               {filteredCards.length} 张
             </p>
@@ -836,7 +865,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
         </div>
 
         {/* Active filters as removable chips */}
-        {(activeFilter !== "all" || difficultyFilter !== "all" || sentenceTopic) && (
+        {(activeFilter !== "all" || difficultyFilter !== "all" || sentenceTopic || sortBy !== "alpha") && (
           <div className="flex flex-wrap items-center gap-1.5 px-0.5" aria-label="当前筛选">
             {activeFilter !== "all" && (
               <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setActiveFilter("all")}>
@@ -851,6 +880,11 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
             {sentenceTopic && (
               <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setSentenceTopic("")}>
                 {sentenceTopic} <span aria-hidden="true">×</span>
+              </button>
+            )}
+            {sortBy !== "alpha" && (
+              <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setSortBy("alpha")}>
+                {SORT_OPTIONS.find((item) => item.id === sortBy)?.label ?? sortBy} <span aria-hidden="true">×</span>
               </button>
             )}
           </div>
@@ -877,36 +911,18 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
             }
           />
         ) : mode === "sentence" ? (
-          <div className="sentence-groups">
-            {sentenceGroups.map(([topic, items], groupIndex) => (
-              <section key={topic}>
-                <h3 className="sentence-group-title">
-                  <span className="sentence-group-heading">
-                    {cleanTopicLabel(topic)}
-                    <span>{items.length}</span>
-                  </span>
-                  {(topic === "高频口语" || (groupIndex === 0 && !sentenceGroups.some(([t]) => t === "高频口语"))) && (
-                    <label className="flex shrink-0 items-center gap-2 text-xs font-medium" style={{ color: c.fgMuted }}>
-                      显示中文
-                      <ZenCheckbox checked={showZh} aria-label="显示中文释义" onChange={setShowZh} />
-                    </label>
-                  )}
-                </h3>
-                <div className="sentence-list">
-                  {items.map((item) => (
-                    <SentenceCardItem
-                      key={item.id}
-                      item={item}
-                      attemptCount={sentenceStats[item.id]?.attemptCount ?? 0}
-                      isBookmarked={bookmarked.has(item.id)}
-                      isMastered={mastered.has(item.id)}
-                      showZh={showZh}
-                      onToggleBookmark={toggleBookmark}
-                      onToggleMastered={toggleMastered}
-                    />
-                  ))}
-                </div>
-              </section>
+          <div className="sentence-list">
+            {visibleCards.map((item) => (
+              <SentenceCardItem
+                key={item.id}
+                item={item}
+                attemptCount={sentenceStats[item.id]?.attemptCount ?? 0}
+                isBookmarked={bookmarked.has(item.id)}
+                isMastered={mastered.has(item.id)}
+                showZh={showZh}
+                onToggleBookmark={toggleBookmark}
+                onToggleMastered={toggleMastered}
+              />
             ))}
           </div>
         ) : (
@@ -915,8 +931,6 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
               <VocabCardItem
                 key={item.id}
                 item={item}
-                catName={item.topic || categoryNameById.get(item.category) || ""}
-                showCategoryTag={currentCategory === "all"}
                 cdnBaseUrl={cdnBaseUrl}
                 isBookmarked={bookmarked.has(item.id)}
                 isMastered={mastered.has(item.id)}
@@ -929,16 +943,16 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
           </div>
         )}
 
-        {visibleLimit < filteredCards.length && (
+        {visibleLimit < sortedCards.length && (
           <div ref={loadMoreRef} className="py-6 text-center">
             <Button
               c={c}
               variant="secondary"
               onClick={() =>
-                setVisibleLimit((prev) => Math.min(filteredCards.length, prev + PAGE_BATCH_SIZE))
+                setVisibleLimit((prev) => Math.min(sortedCards.length, prev + PAGE_BATCH_SIZE))
               }
             >
-              加载更多（已显示 {visibleCards.length} / {filteredCards.length}）
+              加载更多（已显示 {visibleCards.length} / {sortedCards.length}）
             </Button>
           </div>
         )}
@@ -984,6 +998,21 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                       c={c}
                       active={difficultyFilter === option.id}
                       onClick={() => setDifficultyFilter(option.id)}
+                    >
+                      {option.label}
+                    </FilterChip>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <p className="mb-2 text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>排序</p>
+                <div className="flex flex-wrap gap-2">
+                  {SORT_OPTIONS.map((option) => (
+                    <FilterChip
+                      key={option.id}
+                      c={c}
+                      active={sortBy === option.id}
+                      onClick={() => setSortBy(option.id)}
                     >
                       {option.label}
                     </FilterChip>

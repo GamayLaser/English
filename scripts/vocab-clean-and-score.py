@@ -9,6 +9,9 @@
 import glob, json, math, os, re, sys, unicodedata, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+from oxford_theme_classify import OXFORD_SOURCES, classify_oxford_entry
+
 VD = os.path.join(ROOT, 'public', 'vocab-data')
 DATA = os.path.join(ROOT, 'scripts', 'data')
 ZIPF_FILE = os.path.join(DATA, 'word-zipf.json')
@@ -68,7 +71,7 @@ def zipf_of(w):
 def clamp(x):
     return int(max(1, min(100, round(x))))
 
-def word_score(w, category=None):
+def word_score(w, category=None, entry=None):
     w = w.lower()
     z = zipf_of(w)
     freq = (7.0 - z) / 5.2 * 100          # zipf 7 -> 0, zipf 1.8 -> 100
@@ -77,15 +80,15 @@ def word_score(w, category=None):
     s += max(0, syllables(w) - 2) * 4.0
     if AFFIX.search(w) and len(w) > 6: s += 4
     if PREFIX.search(w) and len(w) > 6: s += 2
-    cefr = CEFR_BY_CATEGORY.get(category or '')
+    cefr = (entry or {}).get('cefrLevel') or CEFR_BY_CATEGORY.get(category or '')
     if cefr: s = 0.5 * s + 0.5 * CEFR_SCORE[cefr]
     if category and SPECIALIST.match(category): s += 10
     return clamp(s)
 
-def phrase_score(text, category=None, pos=''):
+def phrase_score(text, category=None, pos='', entry=None):
     toks = tokens(text)
     content = [t for t in toks if t not in FUNCTION] or toks or ['x']
-    ws = [word_score(t) for t in content]
+    ws = [word_score(t, entry=entry) for t in content]
     s = 0.55 * (sum(ws) / len(ws)) + 0.3 * max(ws) + max(0, len(toks) - 2) * 2.5
     if re.search(r'phr|idiom', pos or '', re.I): s += 5   # 短语动词/习语的语义不透明度
     if category and SPECIALIST.match(category): s += 8
@@ -113,7 +116,6 @@ def band(score):
 
 # ---------- 分类体系 ----------
 THEMES = [
-    ('core', '核心词表 · 牛津分级', ['oxford-a1', 'oxford-a2', 'oxford-b1', 'oxford-b2', 'oxford-phrases']),
     ('actions', '日常动作 · 动词', ['daily-routines', 'body-actions', 'everyday-actions', 'hands-tasks', 'home-housework', 'cooking-actions', 'communication-verbs', 'digital-actions', 'core-verbs', 'verb-combinations']),
     ('scene-phrases', '情景短语 · 常用句型', ['travel-phrases', 'everyday-phrases', 'scene-phrases', 'meal-shopping-phrases', 'social-phrases', 'health-phrases', 'time-phrases', 'situation-phrases', 'verb-patterns', 'organising-phrases', 'question-patterns', 'reference-comparison', 'reference-quantity']),
     ('people', '人物 · 身体 · 健康', ['body-parts', 'people-family', 'people-descriptions', 'jobs', 'personal-info', 'personal-care', 'healthcare-items']),
@@ -127,7 +129,7 @@ THEMES = [
 ]
 # 过碎或重叠的分类并入更清晰的上级分类（条目 id 不变，只改 category 字段）
 MERGE_CATEGORIES = {'linking-adverbs': 'time-frequency'}
-GROUP_FIX = {'oxford-a1': 'core', 'oxford-a2': 'core', 'oxford-b1': 'core', 'oxford-b2': 'core', 'oxford-phrases': 'core'}
+GROUP_FIX = {}
 
 SCENES = ['高频口语', '晨间起居', '睡前夜间', '饮食用餐', '家务整理', '购物消费', '外出交通', '学习校园', '游戏运动', '节日天气', '情绪性格', '管教安全', '健康身体', '社交问候', '育儿成长', '工作商务']
 # 情景句子：按原书章节标题（繁体）确定性归类，顺序即优先级
@@ -195,6 +197,25 @@ def main():
     report['before'] = dict(collections.Counter(mode(e) for e in allE), categories=len(index))
     report['before']['sentenceTopics'] = dict(collections.Counter(e.get('topic') for e in cats['sentences']))
 
+    # 0) 牛津分级词条并入主题分类（保留 cefrLevel 供难度评分）
+    oxford_moves = collections.Counter()
+    for oid in list(OXFORD_SOURCES):
+        if oid not in cats:
+            continue
+        for e in cats.pop(oid):
+            lvl = CEFR_BY_CATEGORY.get(oid)
+            if lvl:
+                e['cefrLevel'] = lvl
+            new_cat = classify_oxford_entry(e, oid)
+            e['category'] = new_cat
+            oxford_moves[new_cat] += 1
+            cats.setdefault(new_cat, []).append(e)
+        index = [c for c in index if c['id'] != oid]
+        p = os.path.join(VD, 'categories', oid + '.json')
+        if os.path.exists(p):
+            os.remove(p)
+    report['oxfordReassign'] = dict(oxford_moves)
+
     # 1) 合并过碎分类
     for src, dst in MERGE_CATEGORIES.items():
         if src in cats:
@@ -248,8 +269,8 @@ def main():
         for e in L:
             m = mode(e)
             if m == 'sentence': s = sentence_score(e['word'])
-            elif m == 'phrase': s = phrase_score(e['word'], cid, e.get('pos', ''))
-            else: s = word_score(e['word'], cid)
+            elif m == 'phrase': s = phrase_score(e['word'], cid, e.get('pos', ''), e)
+            else: s = word_score(e['word'], cid, e)
             e['difficultyScore'] = s
             e['difficultyBand'] = band(s)
 

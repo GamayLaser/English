@@ -1,28 +1,8 @@
 {
  "before": {
-  "sentence": 9313,
-  "phrase": 1359,
-  "word": 3168,
-  "categories": 94,
-  "sentenceTopics": {
-   "学习与校园": 911,
-   "日常起居与作息": 620,
-   "社交与日常礼貌": 601,
-   "餐饮与厨房": 472,
-   "休闲游戏与户外": 976,
-   "家庭与日常对话": 3830,
-   "出行与旅行": 386,
-   "居家与家务": 167,
-   "情绪与鼓励沟通": 336,
-   "购物与消费": 182,
-   "健康与安全": 257,
-   "工作与商务沟通": 575
-  }
- },
- "after": {
   "sentence": 9259,
-  "phrase": 1359,
   "word": 3168,
+  "phrase": 1359,
   "categories": 93,
   "sentenceTopics": {
    "高频口语": 378,
@@ -43,172 +23,99 @@
    "工作商务": 575
   }
  },
- "removedDuplicates": {
-  "sentence": 54
+ "after": {
+  "sentence": 9259,
+  "phrase": 1359,
+  "word": 3168,
+  "categories": 88,
+  "sentenceTopics": {
+   "高频口语": 378,
+   "晨间起居": 744,
+   "社交问候": 734,
+   "饮食用餐": 354,
+   "管教安全": 612,
+   "学习校园": 1571,
+   "家务整理": 273,
+   "外出交通": 522,
+   "游戏运动": 1095,
+   "睡前夜间": 228,
+   "情绪性格": 696,
+   "购物消费": 182,
+   "节日天气": 410,
+   "健康身体": 400,
+   "育儿成长": 485,
+   "工作商务": 575
+  }
  },
+ "oxfordReassign": {
+  "time-frequency": 77,
+  "condition-state": 16,
+  "jobs": 56,
+  "feelings": 51,
+  "animals": 18,
+  "food-items": 31,
+  "town-places": 44,
+  "materials": 9,
+  "people-family": 48,
+  "technology": 46,
+  "colors-shapes": 11,
+  "money-shopping": 49,
+  "geography": 27,
+  "work-business": 60,
+  "communication-verbs": 48,
+  "prepositions-place": 20,
+  "nature-weather": 32,
+  "kitchen-items": 3,
+  "everyday-actions": 33,
+  "school-office": 34,
+  "manner-degree": 4,
+  "body-parts": 35,
+  "size-quality": 54,
+  "language-learning": 4,
+  "sports-hobbies": 17,
+  "prepositions-movement": 41,
+  "daily-routines": 1,
+  "ideas-concepts": 48,
+  "hands-tasks": 1,
+  "time-day": 3,
+  "drinks-dining": 4,
+  "tools-measurement": 3,
+  "organising-phrases": 34,
+  "verb-patterns": 74,
+  "travel-phrases": 5,
+  "reference-comparison": 11,
+  "scene-phrases": 1,
+  "time-phrases": 1,
+  "situation-phrases": 2,
+  "everyday-phrases": 55,
+  "meal-shopping-phrases": 1,
+  "reference-quantity": 1,
+  "adjective-phrases": 1,
+  "body-actions": 8,
+  "transport": 36,
+  "healthcare-items": 21,
+  "order-quantity": 7,
+  "relation-words": 2,
+  "restaurant": 1,
+  "week-seasons": 3,
+  "personal-info": 3,
+  "objects-parts": 7,
+  "clothes": 7,
+  "food-taste": 1,
+  "cooking-actions": 1,
+  "home-rooms": 3,
+  "months-calendar": 6,
+  "place-expressions": 6,
+  "people-descriptions": 2,
+  "celebrations": 4,
+  "home-housework": 1,
+  "social-phrases": 1,
+  "digital-actions": 1,
+  "travel-facilities": 1
+ },
+ "removedDuplicates": {},
  "homographsKept": 41,
- "duplicateExamples": [
-  [
-   "Time to wake up!",
-   "Time to wake up"
-  ],
-  [
-   "Hurry up, honey.",
-   "Hurry up, honey!"
-  ],
-  [
-   "I'm full!",
-   "I'm full."
-  ],
-  [
-   "Good job!",
-   "Good job."
-  ],
-  [
-   "Thank you!",
-   "Thank you."
-  ],
-  [
-   "I'll do it after I'm done with this.",
-   "I'll do it after I'm done with this!"
-  ],
-  [
-   "Thanks!",
-   "Thanks."
-  ],
-  [
-   "No!",
-   "No."
-  ],
-  [
-   "Of course!",
-   "Of course."
-  ],
-  [
-   "Wait!",
-   "Wait,"
-  ],
-  [
-   "It's done.",
-   "It's done!"
-  ],
-  [
-   "Mom's busy.",
-   "Mom's busy!"
-  ],
-  [
-   "I love you both the same.",
-   "I love you both the same!"
-  ],
-  [
-   "It's too late!",
-   "It's too late."
-  ],
-  [
-   "There you are!",
-   "There you are."
-  ],
-  [
-   "Say, uh.",
-   "Say, uh..."
-  ],
-  [
-   "Mom,",
-   "Mom!"
-  ],
-  [
-   "Bye.",
-   "Bye!"
-  ],
-  [
-   "Good morning!",
-   "Good morning."
-  ],
-  [
-   "Have a good day.",
-   "Have a good day!"
-  ],
-  [
-   "I can't hold it.",
-   "I can't hold it!"
-  ],
-  [
-   "I have to poop.",
-   "I have to poop!"
-  ],
-  [
-   "Get it off.",
-   "Get it off!"
-  ],
-  [
-   "Yeah.",
-   "yeah!"
-  ],
-  [
-   "Don't move.",
-   "Don't move!"
-  ],
-  [
-   "Goodbye.",
-   "Goodbye!"
-  ],
-  [
-   "Hello.",
-   "Hello!"
-  ],
-  [
-   "I can't wait.",
-   "I can't wait!"
-  ],
-  [
-   "Hush.",
-   "Hush!"
-  ],
-  [
-   "Let's go.",
-   "Let's go!"
-  ],
-  [
-   "It was fun!",
-   "It was fun."
-  ],
-  [
-   "Mom, it's not working.",
-   "Mom, it's not working!"
-  ],
-  [
-   "It's too loud.",
-   "It's too loud!"
-  ],
-  [
-   "Please turn it down.",
-   "Please turn it down!"
-  ],
-  [
-   "It stinks!",
-   "It stinks."
-  ],
-  [
-   "Hey!",
-   "Hey,"
-  ],
-  [
-   "Right!",
-   "Right."
-  ],
-  [
-   "Stop.",
-   "Stop!"
-  ],
-  [
-   "That's right.",
-   "That's right!"
-  ],
-  [
-   "Be careful.",
-   "Be careful!"
-  ]
- ],
+ "duplicateExamples": [],
  "mergedCategories": {
   "linking-adverbs": "time-frequency"
  },
