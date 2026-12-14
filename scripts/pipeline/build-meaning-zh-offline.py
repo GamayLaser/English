@@ -14,6 +14,7 @@ CEDICT_PATH = ROOT / "scripts" / "data" / "cedict_ts.u8"
 CEDICT_URL = "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz"
 OUT = ROOT / "public" / "vocab-data" / "meaning-zh.json"
 INDEX = ROOT / "public" / "vocab-data" / "index.json"
+CURATED = ROOT / "scripts" / "data" / "meaning-zh-curated.json"
 
 LINE_RE = re.compile(
     r"^(?P<trad>\S+)\s+(?P<simp>\S+)\s+\[(?P<pin>[^\]]+)\]\s+/(?P<eng>.+)/$"
@@ -52,6 +53,11 @@ def parse_cedict() -> dict[str, list[tuple[str, str]]]:
             head = re.split(r"[,;]", part, maxsplit=1)[0].strip().lower()
             if head and head != key:
                 index.setdefault(head, []).append((simp, part))
+            bare = re.sub(r"\([^)]*\)", "", head).strip()
+            if bare and bare != head:
+                index.setdefault(bare, []).append((simp, part))
+            if bare.startswith("to ") and len(bare) > 3:
+                index.setdefault(bare[3:].strip(), []).append((simp, part))
     return index
 
 
@@ -59,11 +65,27 @@ def normalize_term(word: str) -> str:
     return re.sub(r"\s+", " ", word.strip().lower())
 
 
+def spelling_variants(key: str) -> list[str]:
+    variants = [key]
+    if "ou" in key:
+        variants.append(key.replace("ou", "o"))
+    if key.endswith("ise"):
+        variants.append(key[:-3] + "ize")
+    elif key.endswith("ize"):
+        variants.append(key[:-3] + "ise")
+    if key.endswith("our"):
+        variants.append(key[:-3] + "or")
+    return list(dict.fromkeys(variants))
+
+
 def lookup(term: str, index: dict[str, list[tuple[str, str]]]) -> str:
     key = normalize_term(term)
     if not key:
         return ""
-  # exact
+    for variant in spelling_variants(key):
+        if variant in index:
+            return index[variant][0][0]
+    # exact
     if key in index:
         return index[key][0][0]
     # without parenthetical
@@ -108,10 +130,18 @@ def manual_overrides() -> dict[str, str]:
     }
 
 
+def load_curated() -> dict[str, str]:
+    if not CURATED.exists():
+        return {}
+    data = json.loads(CURATED.read_text(encoding="utf-8"))
+    return {str(k): str(v) for k, v in data.items()}
+
+
 def main() -> None:
     ensure_cedict()
     index = parse_cedict()
     overrides = manual_overrides()
+    curated = load_curated()
     meta = json.loads(INDEX.read_text(encoding="utf-8"))
     out: dict[str, str] = {}
     missing: list[str] = []
@@ -126,7 +156,11 @@ def main() -> None:
                 continue
             eid = entry["id"]
             word = str(entry.get("word", "")).strip()
-            zh = overrides.get(normalize_term(word)) or lookup(word, index)
+            zh = (
+                curated.get(eid)
+                or overrides.get(normalize_term(word))
+                or lookup(word, index)
+            )
             if zh:
                 out[eid] = zh
             else:
