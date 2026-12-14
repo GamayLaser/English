@@ -13,6 +13,7 @@ function dataVersion(): string {
   for (const file of [
     "public/novel-data/index.json",
     "public/podcast-data/index.json",
+    "public/article-data/index.json",
     "public/vocab-data/index.json",
     "public/vocab-data/catalog.json",
     "public/vocab-data/matcher-index.json",
@@ -43,7 +44,7 @@ export default defineConfig({
       "/api": `http://127.0.0.1:${apiPort}`,
     },
     watch: {
-      ignored: ["**/local-media/**", "**/novel-data/**", "**/podcast-data/**"],
+      ignored: ["**/local-media/**", "**/novel-data/**", "**/podcast-data/**", "**/article-data/**"],
     },
   },
   resolve: {

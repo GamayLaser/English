@@ -9,7 +9,7 @@ const STREAM_EXT_RE = /\.(mp4|m4v|webm|mov|m4a|mp3|aac|wav)$/i;
 
 // Public course files only. Never cache account data, signed URLs or API responses here.
 const STUDY_CACHE = "cadence-study-resources-v1";
-const STUDY_FILE = /^\/(?:american-english|englishpod|novel-data|podcast-data|vocab-data|shows)\/[^?]+\.(?:json|srt|vtt)$/i;
+const STUDY_FILE = /^\/(?:american-english|englishpod|novel-data|podcast-data|article-data|vocab-data|shows)\/[^?]+\.(?:json|srt|vtt)$/i;
 async function studyResource(request, refresh) {
   const cache = await caches.open(STUDY_CACHE);
   const saved = await cache.match(request);

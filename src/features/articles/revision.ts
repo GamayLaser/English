@@ -1,0 +1,1 @@
+export const ARTICLE_DATA_REVISION = "35c74c2e22b3";

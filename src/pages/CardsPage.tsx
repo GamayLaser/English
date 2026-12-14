@@ -8,7 +8,6 @@ import { Button, Card, EmptyState, FilterChip, Modal, SearchField, ZenCheckbox }
 import { getHeadwordZh, loadMeaningZhMap, SHOW_VOCAB_ZH_KEY } from "../features/vocab/meaningZh";
 import SelectDropdown from "../components/ui/SelectDropdown";
 import { ChoiceTabs } from "../components/ui/ChoiceTabs";
-import { ResetFilters } from "../components/ui/SearchField";
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { loadSentenceLearningStats } from "../features/english/learningStats";
 import { markTodayModule } from "../features/persistence/todayActivity";
@@ -831,9 +830,8 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
               aria-haspopup="dialog"
               aria-expanded={mobileFilterOpen}
             >
-              筛选{filterCount ? " · " + filterCount : ""}
+              筛选
             </Button>
-            {(filterCount > 0 || searchQuery) && <ResetFilters onClick={resetFilters} />}
           </div>
         </div>
 

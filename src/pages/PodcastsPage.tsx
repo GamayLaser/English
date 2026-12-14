@@ -1,6 +1,12 @@
 import { searchText } from "../components/ui/searchText";
 import { nextInQueue } from "../features/media/mobilePlayback";
-import { ResetFilters } from "../components/ui/SearchField";
+import { LibraryHubChrome } from "../components/english/LibraryHubChrome";
+import {
+  PodcastActiveFilterChips,
+  PodcastDesktopStatusChips,
+  PodcastMobileFilterSheet,
+  PodcastSeriesDropdown,
+} from "../components/podcasts/PodcastHubFilters";
 import { sleepAfterTrack, setSleepTimer } from "../features/media/sleepTimer";
 import { useReadingStyle, useReaderPosition } from "../features/reading/readingOptions";
 import { useVisit, useListPosition, useSavedView, savedView, recentVisits } from "../features/navigation/studyHistory";
@@ -15,9 +21,8 @@ import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } fr
 import type { VocabEntry } from "@shared/schemas";
 import { EnglishButton, EnglishLoadMore, EnglishPageHeader } from "../components/english/EnglishUi";
 import { OfflineDownloadButton } from "../components/english/OfflineDownloadButton";
-import { Card, SearchField } from "../components/ui";
+import { Card } from "../components/ui";
 import { CheckIcon } from "../components/ui/navigationIcons";
-import { ChoiceTabs } from "../components/ui/ChoiceTabs";
 import { placeVocabCard, VocabCardPopover, type VocabCardAnchor } from "../components/english/VocabCardPopover";
 import {
   dualPageLabel,
@@ -119,6 +124,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [hubStatus, setHubStatus] = useSavedView<"all" | "pending" | "done">("hubStatus", "all");
   const [hubQuery, setHubQuery] = useSavedView("hubQuery", "");
   const [hubLimit, setHubLimit] = useSavedView("hubLimit", 60);
+  const [podcastMobileFilterOpen, setPodcastMobileFilterOpen] = useState(false);
 
   const [selectedMeta, setSelectedMeta] = useState<PodcastEpisodeMeta | null>(() => initialMeta);
   const [episode, setEpisode] = useState<PodcastEpisodeContent | null>(() => initialEpisode);
@@ -780,6 +786,14 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       return true;
     });
     const visibleEpisodes = filteredEpisodes.slice(0, hubLimit);
+    const resetPodcastHubFilters = () => {
+      setHubQuery("");
+      setHubSeries("all");
+      setHubStatus("all");
+      setHubLimit(60);
+      setPodcastMobileFilterOpen(false);
+    };
+    const bumpPodcastHubLimit = () => setHubLimit(60);
 
     return (
       <div className="container-page space-y-3 pb-8 zen-page-enter">
@@ -822,22 +836,59 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             {error || "正在加载播客集库…"}
           </div>
         ) : (
-          <div className="space-y-4">
-            <div className="flex flex-col gap-3">
-              <ChoiceTabs segmented ariaLabel="播客系列" value={hubSeries}
-                tabs={[{id:"all",label:"全部"},{id:"daily",label:"日常英语"},{id:"englishpod",label:"EnglishPod"}]}
-                onChange={id=>{setHubSeries(id as typeof hubSeries);setHubLimit(60);}} />
-              <SearchField c={c} value={hubQuery} label="搜索播客" placeholder="搜索期号或标题"
-                onChange={val=>{setHubQuery(val);setHubLimit(60);}} />
-              <div className="flex min-w-0 items-center justify-between gap-1">
-                <ChoiceTabs ariaLabel="收听进度" value={hubStatus}
-                  tabs={[{id:"all",label:"全部状态"},{id:"pending",label:"未完成"},{id:"done",label:"已完成"}]}
-                  onChange={id=>{setHubStatus(id as typeof hubStatus);setHubLimit(60);}} />
-                {hubQuery || hubSeries !== "all" || hubStatus !== "all" ?
-                  <ResetFilters onClick={()=>{setHubQuery("");setHubSeries("all");setHubStatus("all");setHubLimit(60);}} /> :
-                  <span className="shrink-0 text-xs text-muted-fg">{filteredEpisodes.length} 集</span>}
-              </div>
-            </div>
+          <div className="space-y-3.5 sm:space-y-4">
+            <LibraryHubChrome
+              c={c}
+              searchLabel="搜索播客"
+              searchPlaceholder="搜索期号或标题"
+              query={hubQuery}
+              onQueryChange={(val) => { setHubQuery(val); bumpPodcastHubLimit(); }}
+              searchAside={(
+                <PodcastSeriesDropdown
+                  c={c}
+                  series={hubSeries}
+                  total={episodes.length}
+                  dailyCount={dailyPool.length}
+                  epCount={epPool.length}
+                  onSeries={(id) => { setHubSeries(id); bumpPodcastHubLimit(); }}
+                />
+              )}
+              count={filteredEpisodes.length}
+              countUnit="集"
+              desktopFilters={(
+                <PodcastDesktopStatusChips
+                  c={c}
+                  status={hubStatus}
+                  onStatus={(id) => { setHubStatus(id); bumpPodcastHubLimit(); }}
+                />
+              )}
+              onMobileFilterOpen={setPodcastMobileFilterOpen}
+              mobileFilterOpen={podcastMobileFilterOpen}
+              mobileFilterDialog={(
+                <PodcastMobileFilterSheet
+                  c={c}
+                  open={podcastMobileFilterOpen}
+                  onClose={() => setPodcastMobileFilterOpen(false)}
+                  series={hubSeries}
+                  status={hubStatus}
+                  resultCount={filteredEpisodes.length}
+                  onSeries={(id) => { setHubSeries(id); bumpPodcastHubLimit(); }}
+                  onStatus={(id) => { setHubStatus(id); bumpPodcastHubLimit(); }}
+                  onReset={resetPodcastHubFilters}
+                />
+              )}
+              activeChips={
+                (hubSeries !== "all" || hubStatus !== "all") ? (
+                  <PodcastActiveFilterChips
+                    c={c}
+                    series={hubSeries}
+                    status={hubStatus}
+                    onSeries={(id) => { setHubSeries(id); bumpPodcastHubLimit(); }}
+                    onStatus={(id) => { setHubStatus(id); bumpPodcastHubLimit(); }}
+                  />
+                ) : undefined
+              }
+            />
 
             {filteredEpisodes.length === 0 ? (
               <Card c={c} className="py-14 text-center">

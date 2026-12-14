@@ -16,6 +16,9 @@ local-media/cards-webp/
 local-media/shows/
 local-media/podcasts/
 local-media/novels/
+local-media/articles/
+public/article-data/articles/
+public/article-data/audio/
 *.log
 *.log.err
 *.tsbuildinfo

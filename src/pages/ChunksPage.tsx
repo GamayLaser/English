@@ -22,7 +22,7 @@ import type { VocabEntry } from "@shared/schemas";
 import type { ThemeColors } from "../types";
 
 type StatusFilter = "all" | "pending" | "mastered";
-type SourceFilter = "all" | "novel" | "podcast" | "shows" | "card" | "translator";
+type SourceFilter = "all" | "novel" | "podcast" | "article" | "shows" | "card" | "translator";
 
 function SpeakerIcon() {
   return (
@@ -57,6 +57,7 @@ function sourceBucket(source: ChunkSource): Exclude<SourceFilter, "all"> {
   if (source === "reading" || source === "novel") return "novel";
   if (source === "show" || source === "shows") return "shows";
   if (source === "podcast") return "podcast";
+  if (source === "article") return "article";
   if (source === "translator") return "translator";
   return "card";
 }
@@ -65,6 +66,7 @@ const SOURCE_LABELS: Record<SourceFilter, string> = {
   all: "全部来源",
   novel: "小说",
   podcast: "播客",
+  article: "文章",
   shows: "影视",
   card: "词卡",
   translator: "翻译",
@@ -106,6 +108,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
     const bySource: Record<Exclude<SourceFilter, "all">, number> = {
       novel: 0,
       podcast: 0,
+      article: 0,
       shows: 0,
       card: 0,
       translator: 0,

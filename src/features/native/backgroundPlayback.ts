@@ -7,6 +7,7 @@ import { PlaybackController, type PlaybackBridge, type PlaybackState } from './b
 import { flushPlaybackPosition, rememberPlaybackPosition } from '../media/playbackProgress';
 import { saveLastNovelChapterId } from '../novel/novelStore';
 import { saveLastPodcastId } from '../podcast/podcastStore';
+import { saveLastArticleId } from '../articles/articleStore';
 interface NativeBridge extends PlaybackBridge {
  setSleepTimer(options:{deadline:number;atEnd:boolean}):Promise<unknown>;
  addListener(event:'sleepExpired',callback:()=>void):Promise<PluginListenerHandle>;
@@ -38,13 +39,14 @@ function creditActivity(s:PlaybackState){
 export const playbackController = new PlaybackController(BackgroundPlayback,registerSession,creditActivity);
 export function getActivePlaybackRemoteUrl():string|null {const s=playbackController.state;return s.items[s.index]?.remoteUrl??null;}
 export async function stopPlayback(){if(isAndroidApp())await playbackController.stop();}
-export function allowedPlaybackRoute(route:string){return /^\/(reading|shows|podcasts|american-english|englishpod)(?:[?#]|$)/.test(route);}
+export function allowedPlaybackRoute(route:string){return /^\/(reading|shows|podcasts|articles|american-english|englishpod)(?:[?#]|$)/.test(route);}
 function saveProgress(s:PlaybackState){
  const track=s.items[s.index];if(!track)return;
  rememberPlaybackPosition(track.progressKey,s.position);
  if(!s.playing || s.ended)flushPlaybackPosition();
  if(track.progressKey.startsWith('novel:'))saveLastNovelChapterId(track.progressKey.slice(6));
  if(track.progressKey.startsWith('podcast:'))saveLastPodcastId(track.progressKey.slice(8));
+ if(track.progressKey.startsWith('article:'))saveLastArticleId(track.progressKey.slice(8));
 }
 let lastError='';
 let activityPaused=false;

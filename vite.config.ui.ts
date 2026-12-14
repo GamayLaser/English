@@ -40,7 +40,7 @@ export default defineConfig({
   ],
   server: {
     watch: {
-      ignored: ["**/local-media/**", "**/novel-data/**", "**/podcast-data/**"],
+      ignored: ["**/local-media/**", "**/novel-data/**", "**/podcast-data/**", "**/article-data/**"],
     },
   },
   resolve: {

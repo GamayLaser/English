@@ -12,12 +12,13 @@
  *   pages (wrongbook, favourites, reports, downloads, updates) are always open.
  */
 export const MENU_MODULES = [
-  { id: "american-english", label: "赖世雄", paths: ["/american-english"] },
-  { id: "vocab", label: "词汇（单词/短语/句子）", paths: ["/words", "/phrases", "/sentences"] },
-  { id: "reading", label: "小说精读", paths: ["/reading"] },
+  { id: "articles", label: "每日文章", paths: ["/articles"] },
   { id: "shows", label: "影视", paths: ["/shows"] },
+  { id: "reading", label: "小说精读", paths: ["/reading"] },
   { id: "podcasts", label: "播客", paths: ["/podcasts"] },
+  { id: "american-english", label: "赖世雄", paths: ["/american-english"] },
   { id: "englishpod", label: "EnglishPod", paths: ["/englishpod"] },
+  { id: "vocab", label: "词汇（单词/短语/句子）", paths: ["/words", "/phrases", "/sentences"] },
   { id: "practice", label: "翻译训练", paths: ["/practice"] },
   { id: "listening", label: "听写训练", paths: ["/listening"] },
   { id: "writing", label: "写作训练", paths: ["/writing"] },

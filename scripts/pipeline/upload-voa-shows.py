@@ -68,12 +68,16 @@ def upload_file(local: Path, remote_name: str):
             print("SKIP (same) " + remote_name, flush=True)
             return
         print("REPLACE " + remote_name + " (re-encoded)", flush=True)
-    ssh("touch -- " + shlex.quote(partial))
-    batch = WORK / "upload.sftp"
+    ssh("rm -f -- " + shlex.quote(partial))
     WORK.mkdir(parents=True, exist_ok=True)
-    batch.write_text(f'reput "{local.as_posix()}" "{partial}"\n', encoding="utf-8")
-    with (WORK / "upload.log").open("a", encoding="utf-8") as log:
-        subprocess.run(["sftp", "-P", "65002", *OPTIONS, "-b", str(batch), HOST], stdout=log, stderr=log, check=True, timeout=7200)
+    safe = re.sub(r"[^A-Za-z0-9._-]+", "_", remote_name)[:120]
+    batch = WORK / f"upload-{safe}.sftp"
+    batch.write_text(f'put "{local.as_posix()}" "{partial}"\n', encoding="utf-8")
+    try:
+        with (WORK / "upload.log").open("a", encoding="utf-8") as log:
+            subprocess.run(["sftp", "-P", "65002", *OPTIONS, "-b", str(batch), HOST], stdout=log, stderr=log, check=True, timeout=7200)
+    finally:
+        batch.unlink(missing_ok=True)
     actual = ssh("sha256sum -- " + shlex.quote(partial)).split()[0]
     assert actual == digest, remote_name
     ssh("mv -- " + shlex.quote(partial) + " " + shlex.quote(final))

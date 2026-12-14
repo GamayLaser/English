@@ -1,6 +1,6 @@
 import { searchText } from "../components/ui/searchText";
-import { ResetFilters } from "../components/ui/SearchField";
-import SearchField from "../components/ui/SearchField";
+import { ActiveFilterChip, LibraryHubChrome } from "../components/english/LibraryHubChrome";
+import SelectDropdown from "../components/ui/SelectDropdown";
 import { sleepAfterTrack, setSleepTimer } from "../features/media/sleepTimer";
 import { useReadingStyle, useReaderPosition } from "../features/reading/readingOptions";
 import { useVisit, useListPosition, useSavedView, savedView, recentVisits } from "../features/navigation/studyHistory";
@@ -1236,16 +1236,41 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   ? [{ key: "movie", title: "电影", subtitle: `${movieCount} 部完整电影`, items: movieItems }]
                   : [{ key: "series", title: "美剧", subtitle: `${dramaCount} 集美剧剧集`, items: dramaItems }];
 
+          const showCategoryLabel = showCategory === "voa" ? "VOA" : showCategory === "series" ? "美剧" : showCategory === "movie" ? "电影" : "";
+          const bumpShowLimit = () => setLibraryLimit(24);
+
           return (
-        <section className="container-page space-y-3">
-          <ChoiceTabs segmented ariaLabel="影视分类" value={showCategory}
-            tabs={[{id:"all",label:"全部"},{id:"voa",label:"VOA"},{id:"series",label:"美剧"},{id:"movie",label:"电影"}]}
-            onChange={id=>{setShowCategory(id as ShowCategory);setLibraryLimit(24);}} />
-          <div className="flex items-center gap-1">
-            <SearchField c={c} value={showQuery} onChange={v=>{setShowQuery(v);setLibraryLimit(24);}}
-              label="搜索影视" placeholder="搜索片名或集号" />
-            {(showQuery || showCategory !== "all") && <ResetFilters onClick={()=>{setShowQuery("");setShowCategory("all");setLibraryLimit(24);}} />}
-          </div>
+        <section className="container-page space-y-3.5 sm:space-y-4">
+          <LibraryHubChrome
+            c={c}
+            searchLabel="搜索影视"
+            searchPlaceholder="搜索片名或集号"
+            query={showQuery}
+            onQueryChange={(v) => { setShowQuery(v); bumpShowLimit(); }}
+            searchAside={(
+              <SelectDropdown
+                c={c}
+                value={showCategory}
+                onChange={(id) => { setShowCategory(id as ShowCategory); bumpShowLimit(); }}
+                ariaLabel="选择影视分类"
+                align="right"
+                className="w-full sm:w-[228px]"
+                options={[
+                  { value: "all", label: `全部分类 (${results.length})` },
+                  { value: "voa", label: `VOA (${voaCount})`, hint: String(voaCount) },
+                  { value: "series", label: `美剧 (${dramaCount})`, hint: String(dramaCount) },
+                  { value: "movie", label: `电影 (${movieCount})`, hint: String(movieCount) },
+                ]}
+              />
+            )}
+            count={filteredCount}
+            countUnit="项"
+            activeChips={
+              showCategory !== "all" ? (
+                <ActiveFilterChip c={c} label={showCategoryLabel} onRemove={() => setShowCategory("all")} />
+              ) : undefined
+            }
+          />
           {showsLoading ? (
             <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>正在读取片库…</p>
           ) : filteredCount === 0 ? (

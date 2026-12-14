@@ -25,6 +25,7 @@ const PreferencesPage = lazy(() => import("../pages/PreferencesPage"));
 const TodayPage = lazy(() => import("../pages/TodayPage"));
 const ShowsPage = lazy(() => import("../pages/ShowsPage"));
 const PodcastsPage = lazy(() => import("../pages/PodcastsPage"));
+const ArticlesPage = lazy(() => import("../pages/ArticlesPage"));
 const AmericanEnglishPage = lazy(() => import("../pages/AmericanEnglishPage"));
 const CardsPage = lazy(() => import("../pages/CardsPage"));
 const TranslationPage = lazy(() => import("../pages/TranslationPage"));
@@ -323,6 +324,7 @@ function AppRouter({
           <Route path="/today" element={<TodayPage c={colors} user={user} />} />
           <Route path="/shows" element={<ShowsPage c={colors} />} />
           <Route path="/podcasts" element={<PodcastsPage c={colors} />} />
+          <Route path="/articles" element={<ArticlesPage c={colors} />} />
           <Route path="/american-english" element={<AmericanEnglishPage c={colors} />} />
           <Route path="/englishpod" element={<AmericanEnglishPage key="englishpod" c={colors} englishPod />} />
           <Route path="/words" element={<CardsPage key="word" mode="word" c={colors} />} />

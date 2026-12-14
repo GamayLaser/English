@@ -30,7 +30,7 @@ export function useVisit(path: string, title: string, id = "") {
 
 export function detailRoute(path: string, id: string) {
   if (!id) return path;
-  const param = path === "/reading" ? "chapter" : ["/podcasts","/shows"].includes(path) ? "item"
+  const param = path === "/reading" ? "chapter" : ["/podcasts","/shows","/articles"].includes(path) ? "item"
     : ["/american-english","/englishpod"].includes(path) ? "lesson" : "";
   return param ? path + "?" + param + "=" + encodeURIComponent(id) : path;
 }

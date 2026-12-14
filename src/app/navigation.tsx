@@ -26,11 +26,6 @@ const NAV_GROUPS: NavGroup[] = [
     ],
   },
   {
-    title: "赖世雄美语",
-    icon: ICONS.listening,
-    items: [{ to: "/american-english", label: "赖世雄美语", icon: ICONS.listening }],
-  },
-  {
     title: "词句",
     icon: ICONS.word,
     items: [
@@ -43,10 +38,12 @@ const NAV_GROUPS: NavGroup[] = [
     title: "视听",
     icon: ICONS.reading,
     items: [
-      { to: "/englishpod", label: "EnglishPod", icon: ICONS.listening },
+      { to: "/articles", label: "每日文章", icon: ICONS.reading },
+      { to: "/shows", label: "影视精听", icon: ICONS.shows },
       { to: "/reading", label: "有声小说", icon: ICONS.reading },
       { to: "/podcasts", label: "英语播客", icon: ICONS.podcasts },
-      { to: "/shows", label: "影视精听", icon: ICONS.shows },
+      { to: "/american-english", label: "赖世雄美语", icon: ICONS.listening },
+      { to: "/englishpod", label: "EnglishPod", icon: ICONS.listening },
     ],
   },
   {
@@ -78,12 +75,8 @@ export function navigationFor(user: UserProfile | null | undefined, android: boo
       ? personalItems(user, android)
       : group.items.filter(item => !user || canAccessPath(user, item.to)),
   })).filter(group => group.items.length > 0);
-  const media = desktop.filter(group => group.title === "赖世雄美语" || group.title === "视听");
-  const mobile = ["今日", "词句", "视听", "练习", "我的"].flatMap(title => {
-    if (title === "视听") return media.length
-      ? [{ title, icon: ICONS.listening, items: media.flatMap(group => group.items) }]
-      : [];
-    return desktop.filter(group => group.title === title);
-  });
+  const mobile = ["今日", "词句", "视听", "练习", "我的"].flatMap(title =>
+    desktop.filter(group => group.title === title),
+  );
   return { desktop, mobile };
 }

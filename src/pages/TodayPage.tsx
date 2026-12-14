@@ -25,11 +25,11 @@ export default function TodayPage({ c, user }: { c: ThemeColors; user: UserProfi
     const item = entries.find(e => e.to === visit.path);
     if (!item || seen.has(item.to)) return [];
     seen.add(item.to);
-    const kind = ({"/reading":"novel","/podcasts":"podcast","/shows":"show","/american-english":"course","/englishpod":"course"} as Record<string,string>)[item.to];
+    const kind = ({"/reading":"novel","/podcasts":"podcast","/articles":"article","/shows":"show","/american-english":"course","/englishpod":"course"} as Record<string,string>)[item.to];
     const seconds = kind && visit.id ? loadPlaybackPosition(kind + ":" + visit.id) : 0;
     return [{...item, to: detailRoute(item.to,visit.id), title: visit.title, time: seconds ? formatPlaybackClock(seconds) : ""}];
   });
-  const suggestions = ["/american-english","/reading","/podcasts","/words","/englishpod","/shows", ...entries.map(e=>e.to)];
+  const suggestions = ["/articles","/shows","/reading","/podcasts","/american-english","/englishpod","/words", ...entries.map(e=>e.to)];
   const starters = Array.from(new Set(suggestions)).flatMap(to => {
     const item = entries.find(e=>e.to===to);
     return item && !seen.has(to) ? [{...item, title:item.label, time:""}] : [];

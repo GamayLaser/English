@@ -66,7 +66,7 @@ if (serveStaticFiles) {
       return;
     }
     const cacheable =
-      /^\/(novel-data|podcast-data|vocab-data|shows|englishpod|american-english)\//.test(requestPath) &&
+      /^\/(novel-data|podcast-data|article-data|vocab-data|shows|englishpod|american-english)\//.test(requestPath) &&
       /\.(json|srt|webp|svg)$/i.test(requestPath);
     if (cacheable) {
       c.res.headers.set("Cache-Control", "public, max-age=86400, stale-while-revalidate=604800");

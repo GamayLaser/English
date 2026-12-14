@@ -180,7 +180,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
     const normalize = (value: string) => value.trim().replace(/\s+/g, " ").toLowerCase();
     const targets = [location.state?.sourceText, location.state?.sourceExcerpt]
       .filter((value): value is string => typeof value === "string" && !!value.trim()).map(normalize);
-    if (!targets.length || !["/reading","/podcasts","/shows","/american-english","/englishpod"].includes(location.pathname)) return;
+    if (!targets.length || !["/reading","/podcasts","/articles","/shows","/american-english","/englishpod"].includes(location.pathname)) return;
     const find = () => {
       const lines = Array.from(document.querySelectorAll<HTMLElement>("[data-reading-line], [data-audio-cue], [data-transcript-line]"));
       let line: HTMLElement | undefined;
