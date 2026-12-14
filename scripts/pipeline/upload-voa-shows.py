@@ -9,8 +9,16 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 LOCAL = ROOT / "local-media" / "shows"
+STAGED = ROOT / "local-media" / "voa-encode" / "out"
 PUBLIC = ROOT / "public" / "shows"
 WORK = ROOT / "local-media" / "voa-upload"
+
+
+def local_video(stem: str) -> Path:
+    staged = STAGED / f"{stem}.mp4"
+    if staged.exists():
+        return staged
+    return LOCAL / f"{stem}.mp4"
 HOST = "u717336399@145.223.108.123"
 REMOTE = "/home/u717336399/domains/riverains.top/english-media/shows/"
 OPTIONS = [
@@ -42,7 +50,7 @@ def voa_jobs():
             continue
         name = entry["videoUrl"].split("/shows/", 1)[1]
         stem = __import__("urllib.parse").parse.unquote(name).replace(".mp4", "")
-        video = LOCAL / f"{stem}.mp4"
+        video = local_video(stem)
         if not video.exists():
             raise FileNotFoundError(video)
         poster = PUBLIC / f"{stem}.webp"
@@ -59,7 +67,7 @@ def upload_file(local: Path, remote_name: str):
         if existing.split()[0] == digest:
             print("SKIP (same) " + remote_name, flush=True)
             return
-        raise RuntimeError("Remote differs, refusing overwrite: " + remote_name)
+        print("REPLACE " + remote_name + " (re-encoded)", flush=True)
     ssh("touch -- " + shlex.quote(partial))
     batch = WORK / "upload.sftp"
     WORK.mkdir(parents=True, exist_ok=True)

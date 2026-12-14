@@ -8,6 +8,7 @@ import { difficultyBand } from "@shared/adaptiveDifficulty";
 import type { ThemeColors } from "../../types";
 import { useCadenceDismiss } from "../../features/navigation/cadenceBackStack";
 import { useSavedView } from "../../features/navigation/studyHistory";
+import { ZenCheckbox } from "../ui";
 import { getHeadwordZh, loadMeaningZhMap, SHOW_VOCAB_ZH_KEY } from "../../features/vocab/meaningZh";
 import { getEntryMode } from "../../features/vocab/vocabStore";
 
@@ -128,7 +129,7 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
 }) {
   const [imgOk, setImgOk] = useState(true);
   const [meaningMap, setMeaningMap] = useState<Record<string, string>>({});
-  const [showZh] = useSavedView(SHOW_VOCAB_ZH_KEY, false);
+  const [showZh, setShowZh] = useSavedView(SHOW_VOCAB_ZH_KEY, false);
   const [isMobileSheet, setIsMobileSheet] = useState(
     () => typeof window !== "undefined" && window.matchMedia("(max-width: 767.98px)").matches,
   );
@@ -254,6 +255,13 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
               onError={() => setImgOk(false)}
             />
           </div>
+        )}
+
+        {vocabMode !== "sentence" && (
+          <label className="flex items-center justify-end gap-2 text-[11px] font-medium" style={{ color: c.fgMuted }}>
+            显示中文
+            <ZenCheckbox checked={showZh} aria-label="显示中文释义" onChange={setShowZh} />
+          </label>
         )}
 
         {zhOnly ? (

@@ -310,10 +310,12 @@ const VocabCardItem = memo(function VocabCardItem({
 
         <div className="vocab-meaning-row">
           {item.pos && <span className="vocab-pos-tag">{item.pos}</span>}
-          {headwordZh ? (
+          {showZh && headwordZh ? (
             <span className="vocab-meaning-text" lang="zh">{headwordZh}</span>
-          ) : gloss ? (
+          ) : !showZh && gloss ? (
             <span className="vocab-meaning-text" lang="en">{gloss}</span>
+          ) : showZh ? (
+            <span className="vocab-meaning-text opacity-60" lang="zh">暂无译文</span>
           ) : null}
         </div>
 
@@ -812,6 +814,12 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
             {filteredCards.length} 张
           </p>
           <div className="flex items-center gap-2">
+            {mode !== "sentence" && (
+              <label className="flex shrink-0 items-center gap-2 text-xs font-medium" style={{ color: c.fgMuted }}>
+                显示中文
+                <ZenCheckbox checked={showZh} aria-label="显示中文释义" onChange={setShowZh} />
+              </label>
+            )}
             <p className="hidden text-xs sm:text-sm zen-tnum md:block" style={{ color: c.fgMuted }}>
               {filteredCards.length} 张
             </p>
