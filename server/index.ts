@@ -3,6 +3,7 @@ import path from "node:path";
 import { serve } from "@hono/node-server";
 import { serveStatic } from "@hono/node-server/serve-static";
 import app from "../worker/index";
+import { articleFiles } from "./articleFiles";
 import type { Env } from "../worker/env";
 import { ensureAdminUser, initDb } from "../worker/db";
 
@@ -76,6 +77,7 @@ if (serveStaticFiles) {
       c.res.headers.set("Cache-Control", "public, max-age=86400, stale-while-revalidate=604800");
     }
   });
+  app.get("/article-data/*", articleFiles(env.MEDIA_ROOT));
   app.use("*", serveStatic({ root: staticRoot }));
   app.get("*", async (c) => {
     const indexPath = path.join(staticRoot, "index.html");

@@ -62,7 +62,7 @@ def assert_publishable(current, release):
     if previous == release['versionCode'] and current.get('sha256') != release['sha256']:
         raise ValueError('A published version is immutable; increase versionCode and versionName')
 
-def publish(directory, release, identity, known_hosts):
+def publish(directory, release, identity, known_hosts, *, check_download=True):
     host = 'u717336399@145.223.108.123'
     options = ['-o', 'KexAlgorithms=curve25519-sha256', '-o', 'StrictHostKeyChecking=yes',
                '-o', f'UserKnownHostsFile={known_hosts}', '-o', 'ConnectTimeout=25',
@@ -105,6 +105,9 @@ def publish(directory, release, identity, known_hosts):
         with urllib.request.urlopen(request, timeout=45) as response:
             if json.load(response) != release:
                 raise ValueError('Public release metadata did not match the published artifact')
+        if not check_download:
+            print('Remote APK checksum and public release manifest verified', filename, flush=True)
+            return
         request = urllib.request.Request(release['apkUrl'], method='HEAD')
         with urllib.request.urlopen(request, timeout=45) as response:
             if response.status != 200 or int(response.headers.get('Content-Length', '0')) != release['size']:
@@ -115,12 +118,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--release-dir', required=True, type=Path)
     parser.add_argument('--publish', action='store_true')
+    parser.add_argument('--verify-manifest-only', action='store_true',
+                        help='Verify remote hashes and public latest.json without requesting the APK endpoint')
     parser.add_argument('--identity', type=Path, default=ROOT / 'local-media/deploy/hostinger_ed25519')
     parser.add_argument('--known-hosts', type=Path, default=ROOT / 'local-media/deploy/known_hosts')
     args = parser.parse_args()
     release = validate_release(args.release_dir, (ROOT / 'android/signing-certificate.sha256').read_text().strip())
     if args.publish:
-        publish(args.release_dir.resolve(), release, args.identity.resolve(), args.known_hosts.resolve())
+        publish(args.release_dir.resolve(), release, args.identity.resolve(), args.known_hosts.resolve(), check_download=not args.verify_manifest_only)
     else:
         print('Local release verified. No network or publication requested.')
 
