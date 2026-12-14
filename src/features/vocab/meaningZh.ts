@@ -4,7 +4,7 @@ import { getEntryMode } from "./vocabStore";
 let mapPromise: Promise<Record<string, string>> | null = null;
 let mapCache: Record<string, string> | null = null;
 
-const REV = "20261214-meaning-zh-v3";
+const REV = "20261214-meaning-zh-reviewed-complete";
 
 export async function loadMeaningZhMap(): Promise<Record<string, string>> {
   if (mapCache) return mapCache;

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build meaning-zh.json from CC-CEDICT (no network API keys)."""
+"""Deprecated: do not auto-fill meaning-zh from CC-CEDICT. Use merge-meaning-zh-reviewed.py."""
 from __future__ import annotations
 
 import gzip
@@ -138,6 +138,11 @@ def load_curated() -> dict[str, str]:
 
 
 def main() -> None:
+    print(
+        "CEDICT auto-build is disabled. Run: python scripts/pipeline/merge-meaning-zh-reviewed.py",
+        file=sys.stderr,
+    )
+    raise SystemExit(2)
     ensure_cedict()
     index = parse_cedict()
     overrides = manual_overrides()
