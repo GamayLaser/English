@@ -278,8 +278,29 @@ public class BackgroundPlaybackServiceTest {
             controls.skipToPrevious(); await(() -> snapshot().getInt("index") == 0);
             controls.setPlaybackSpeed(1.5f); await(() -> snapshot().getDouble("rate") == 1.5);
             controls.play(); await(() -> snapshot().getBoolean("playing"));
+            // Activity is backgrounded. A cancelled alarm must not stop the next one.
+            main(() -> {
+                BackgroundPlaybackService service = BackgroundPlaybackService.current;
+                service.setSleepTimer(System.currentTimeMillis() + 300, false);
+                service.setSleepTimer(0, false);
+                return null;
+            });
             double speedStart = snapshot().getDouble("position"); Thread.sleep(1500);
             assertTrue("speed advances native timeline", snapshot().getDouble("position") > speedStart + 1.7);
+            main(() -> BackgroundPlaybackService.current.setSleepTimer(System.currentTimeMillis() + 1600, false));
+            controls.skipToNext();
+            await(() -> snapshot().getInt("index") == 1);
+            await(() -> !snapshot().getBoolean("playing"));
+            JSONObject stopped = snapshot();
+            assertEquals(0L, stopped.getLong("sleepRemainingMs"));
+            assertFalse(stopped.optBoolean("ended"));
+            Thread.sleep(450);
+            assertEquals(stopped.getDouble("position"), snapshot().getDouble("position"), .1);
+            controls.skipToPrevious();
+            await(() -> snapshot().getInt("index") == 0);
+            controls.seekTo(3000);
+            controls.play();
+            await(() -> snapshot().getBoolean("playing") && snapshot().getDouble("position") > 3);
             android.media.AudioManager audio = context.getSystemService(android.media.AudioManager.class);
             android.media.AudioFocusRequest focus = new android.media.AudioFocusRequest.Builder(android.media.AudioManager.AUDIOFOCUS_GAIN_TRANSIENT)
                 .setAudioAttributes(new android.media.AudioAttributes.Builder().setUsage(android.media.AudioAttributes.USAGE_MEDIA).build())

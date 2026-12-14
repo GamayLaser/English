@@ -69,7 +69,7 @@ export function ArticleCategoryDropdown({
   category: string;
   onCategory: (id: string) => void;
 }) {
-  const categoryCounts = tally(articles, (article) => article.category);
+  const categoryCounts = useMemo(() => tally(articles, article => article.category), [articles]);
   const options = useMemo(() => {
     const ids = [...CATEGORIES];
     for (const id of categoryCounts.keys()) if (!ids.includes(id)) ids.push(id);
@@ -201,6 +201,7 @@ function optionsFor(order: string[], counts: Map<string, number>, total: number)
 export function ArticleMobileFilterSheet({
   c,
   open,
+  extraFilters,
   onClose,
   articles,
   level,
@@ -214,6 +215,7 @@ export function ArticleMobileFilterSheet({
 }: {
   c: ThemeColors;
   open: boolean;
+  extraFilters?: React.ReactNode;
   onClose: () => void;
   articles: ArticleMeta[];
   level: string;
@@ -272,6 +274,7 @@ export function ArticleMobileFilterSheet({
               ))}
             </div>
           </div>
+          <div className="flex flex-wrap gap-2 empty:hidden">{extraFilters}</div>
           <ChipGroup label="难度" value={level} options={levelOptions} c={c} onChange={onLevel} />
           <ChipGroup label="类别" value={category} options={categoryOptions} c={c} onChange={onCategory} />
         </div>

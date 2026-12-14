@@ -11,7 +11,7 @@ export function SleepButton({ route }: { route?: string }) {
   const label = useSyncExternalStore(subscribeTimer, timerLabel);
   const mode = useSyncExternalStore(subscribeTimer, timerMode);
   const section = (route ?? pathname).split("?")[0];
-  const ending = section === "/reading" ? "本章结束时" : ["/shows","/podcasts"].includes(section) ? "本集结束时" : "本课结束时";
+  const ending = section === "/reading" ? "本章结束时" : section === "/articles" ? "本篇结束时" : ["/shows","/podcasts"].includes(section) ? "本集结束时" : "本课结束时";
   useCadenceDismiss(open, () => dialog.current?.close());
   useEffect(() => { if (open) dialog.current?.showModal(); }, [open]);
   return <>

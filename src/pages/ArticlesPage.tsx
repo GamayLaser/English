@@ -1,4 +1,7 @@
-import { searchText } from "../components/ui/searchText";
+import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
+import { SortControl } from "../components/ui/SortControl";
+import { ActiveFilterChip } from "../components/english/LibraryHubChrome";
+import { matchesTerms, searchText } from "../components/ui/searchText";
 import { nextInQueue } from "../features/media/mobilePlayback";
 import { sleepAfterTrack } from "../features/media/sleepTimer";
 import { useReadingStyle, useReaderPosition } from "../features/reading/readingOptions";
@@ -42,6 +45,8 @@ import { shouldRestartSentenceLoop } from "../features/media/sentenceLoop";
 import { INITIAL_SPREAD_LAYOUT, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
 import { READING_FONT_SIZES } from "../features/reading/typography";
 import {
+  ARTICLE_REFRESH_MS,
+  articlePlaylist,
   formatArticleLength,
   loadArticle,
   loadArticleIndex,
@@ -59,6 +64,11 @@ import {
 } from "../features/articles/articleStore";
 import type { ThemeColors } from "../types";
 
+const articleSorts = [
+  { id: "latest", label: "最新发布" }, { id: "level", label: "由易到难" },
+  { id: "short", label: "短文优先" }, { id: "number", label: "编号顺序" },
+] as const;
+
 export default function ArticlesPage({ c }: { c: ThemeColors }) {
   const [params, setParams] = useSearchParams();
   const itemId = params.get("item") ?? "";
@@ -67,12 +77,17 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
   const [error, setError] = useState("");
   const [article, setArticle] = useState<ArticleContent | null>(null);
   const [epLoading, setEpLoading] = useState(false);
-  const [hubQuery, setHubQuery] = useState("");
+  const [hubQuery, setHubQuery] = useSavedView("articleQuery", "");
+  const [sort, setSort] = useSavedView<typeof articleSorts[number]["id"]>("articleSort", "latest");
+  const [genre, setGenre] = useSavedView("articleGenre", "all");
+  const [length, setLength] = useSavedView("articleLength", "all");
+  const [refreshing, setRefreshing] = useState(false);
   const [hubLevel, setHubLevel] = useSavedView<string>("articleLevel", "all");
   const [hubCategory, setHubCategory] = useSavedView<string>("articleCategory", "all");
   const [hubStatus, setHubStatus] = useSavedView<ArticleHubStatus>("articleStatus", "all");
-  const [hubLimit, setHubLimit] = useState(60);
+  const [hubLimit, setHubLimit] = useSavedView("articleLimit", 60);
   const [articleMobileFilterOpen, setArticleMobileFilterOpen] = useState(false);
+  useCadenceDismiss(articleMobileFilterOpen, () => setArticleMobileFilterOpen(false));
   const [completedIds, setCompletedIds] = useState<Set<string>>(() => loadCompletedArticleIds());
   const [lastId, setLastId] = useState(() => loadLastArticleId() ?? "");
   const [showZh, setShowZh] = useState(loadArticleShowZh);
@@ -116,21 +131,37 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
   useApplyPlaybackRate(audioRef, speed, article?.id);
   useReaderPosition("article:" + (article?.id ?? ""), spreadViewportRef, viewMode === "player" && Boolean(article) && !(pcLayout && dualPage && spreadLayout.cardWidth >= 960));
 
+  const readingRef = useRef(itemId);
+  readingRef.current = itemId;
+  const refresh = useCallback(async (force = false) => {
+    setRefreshing(true);
+    try {
+      const index = await loadArticleIndex(force);
+      if (readingRef.current && !loading) return;
+      setArticles(index.articles);
+      setError("");
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "无法加载文章目录");
+    } finally {
+      setLoading(false);
+      setRefreshing(false);
+    }
+  }, [loading]);
+  useEffect(() => { if (loading) void refresh(); }, [refresh, loading]);
   useEffect(() => {
-    let cancel = false;
-    loadArticleIndex()
-      .then((index) => {
-        if (cancel) return;
-        setArticles(index.articles);
-        setLoading(false);
-      })
-      .catch((err: unknown) => {
-        if (cancel) return;
-        setError(err instanceof Error ? err.message : "无法加载文章目录");
-        setLoading(false);
-      });
-    return () => { cancel = true; };
-  }, []);
+    if (itemId) return; // never replace the active reader or interrupt its audio
+    const check = () => { if (!document.hidden) void refresh(); };
+    const reconnect = () => { void refresh(true); };
+    if (!loading) check();
+    window.addEventListener("online", reconnect);
+    document.addEventListener("visibilitychange", check);
+    const interval = window.setInterval(check, ARTICLE_REFRESH_MS);
+    return () => {
+      window.clearInterval(interval);
+      window.removeEventListener("online", reconnect);
+      document.removeEventListener("visibilitychange", check);
+    };
+  }, [itemId, refresh, loading]);
 
   useEffect(() => {
     if (!itemId) {
@@ -181,11 +212,23 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
 
   const cues = article?.cues ?? [];
 
-  const queue = useMemo(() => {
-    const rows = articles.filter((item) => (hubLevel === "all" || item.level === hubLevel) && (hubCategory === "all" || item.category === hubCategory));
-    if (selected && !rows.some((item) => item.id === selected.id)) return articles;
-    return rows;
-  }, [articles, hubLevel, hubCategory, selected]);
+  const filtered = useMemo(() => {
+    const query = searchText(hubQuery).replace(/^#/, "");
+    return articles.filter(item => {
+      if (hubLevel !== "all" && item.level !== hubLevel) return false;
+      if (hubCategory !== "all" && item.category !== hubCategory) return false;
+      if (genre !== "all" && genre !== item.genre) return false;
+      if (length !== "all" && length !== item.wordRange) return false;
+      if (hubStatus !== "all" && completedIds.has(item.id) !== (hubStatus === "done")) return false;
+      return !query || matchesTerms(searchText([item.id, item.title, item.titleZh, item.category, item.level, item.genre].join(" ")), query);
+    }).sort((a,b) => {
+      if (sort === "number") return a.number - b.number;
+      const order = sort === "level" ? parseInt(a.level) - parseInt(b.level)
+        : sort === "short" ? a.wordCount - b.wordCount : 0;
+      return order || (b.publishedAt || "").localeCompare(a.publishedAt || "") || b.number - a.number;
+    });
+  }, [articles, hubLevel, hubCategory, genre, length, hubStatus, completedIds, hubQuery, sort]);
+  const queue = selected && !filtered.includes(selected) ? articles : filtered;
   const activeIdx = selected ? queue.findIndex((item) => item.id === selected.id) : -1;
   const nextArticle = activeIdx >= 0 ? queue[activeIdx + 1] : undefined;
   const dualSpreadActive = pcLayout && dualPage && spreadLayout.cardWidth >= 960 && spreadLayout.height >= 180;
@@ -349,18 +392,16 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     if (!isPlaying) return;
-    let frame = 0;
-    const tick = () => {
+    const timer = window.setInterval(() => {
       const el = audioRef.current;
-      if (el) onTimeRef.current(el.currentTime);
-      frame = window.requestAnimationFrame(tick);
-    };
-    frame = window.requestAnimationFrame(tick);
-    return () => window.cancelAnimationFrame(frame);
+      if (el && !document.hidden) onTimeRef.current(el.currentTime);
+    }, loopSentence ? 40 : 100);
+    return () => window.clearInterval(timer);
   }, [isPlaying, cues, loopSentence, lockedCue]);
 
   useBackgroundMedia({
     autoAdvance: true,
+    nativePlaylist: () => articlePlaylist(queue, activeIdx),
     source: viewMode === "player" ? article?.audioUrl ?? "" : "",
     media: () => audioRef.current,
     track: article ? {
@@ -392,20 +433,13 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
   }
 
   if (viewMode === "hub") {
-    const query = searchText(hubQuery);
-    const filtered = articles.filter((item) => {
-      if (hubLevel !== "all" && item.level !== hubLevel) return false;
-      if (hubCategory !== "all" && item.category !== hubCategory) return false;
-      if (hubStatus === "done" && !completedIds.has(item.id)) return false;
-      if (hubStatus === "pending" && completedIds.has(item.id)) return false;
-      if (!query) return true;
-      const hay = searchText(`${String(item.number).padStart(4, "0")} ${item.title} ${item.titleZh} ${item.category} ${item.level}`);
-      return hay.includes(query);
-    });
+    const hasFilter = [hubLevel, hubCategory, hubStatus, genre, length].some(v => v !== "all");
     const visible = filtered.slice(0, hubLimit);
     const last = articles.find((item) => item.id === lastId) ?? null;
     const resetHubFilters = () => {
       setHubQuery("");
+      setGenre("all");
+      setLength("all");
       setHubLevel("all");
       setHubCategory("all");
       setHubStatus("all");
@@ -413,13 +447,25 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
       setArticleMobileFilterOpen(false);
     };
     const bumpHubLimit = () => setHubLimit(60);
+    const extraFilters = ([
+      ["体裁", genre, setGenre, articles.map(a => a.genre)],
+      ["词数", length, setLength, articles.map(a => a.wordRange)],
+    ] as const).map(([label, value, set, values]) => {
+      const choices = [...new Set(values.filter(Boolean))].sort((a, b) => a!.localeCompare(b!, "zh-CN", { numeric: true }));
+      return choices.length || value !== "all" ? <select key={label} aria-label={label} value={value}
+        className="min-h-11 rounded-xl border border-border-sub bg-card px-2 text-sm md:min-h-9"
+        onChange={e => { set(e.target.value); bumpHubLimit(); }}>
+        <option value="all">全部{label}</option>
+        {choices.map(v => <option key={v} value={v}>{v}</option>)}
+      </select> : null;
+    });
 
     return (
       <div className="container-page space-y-3 pb-8 zen-page-enter">
         <EnglishPageHeader
           c={c}
           title="每日文章"
-          aside={<span className="text-sm text-muted-fg">{articles.length} 篇</span>}
+          aside={<button className="min-h-11 px-2 text-sm font-medium text-accent" disabled={refreshing} onClick={() => void refresh(true)}>{refreshing ? "刷新中…" : "↻ 刷新"}</button>}
         />
         {last && (
           <Card c={c} hover className="p-3.5 sm:p-4">
@@ -444,7 +490,9 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
             <LibraryHubChrome
               c={c}
               searchLabel="搜索文章"
-              searchPlaceholder="搜索标题、类别或难度"
+              reset={resetHubFilters}
+              sort={<SortControl value={sort} options={articleSorts} onChange={id => { setSort(id); bumpHubLimit(); }} />}
+              searchPlaceholder="搜索中英文标题、编号、类别或体裁"
               query={hubQuery}
               onQueryChange={(value) => { setHubQuery(value); bumpHubLimit(); }}
               searchAside={(
@@ -459,6 +507,7 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
               countUnit="篇"
               desktopFilters={(
                 <>
+                  {extraFilters}
                   <ArticleDesktopStatusChips
                     c={c}
                     status={hubStatus}
@@ -477,6 +526,7 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
               mobileFilterDialog={(
                 <ArticleMobileFilterSheet
                   c={c}
+                  extraFilters={extraFilters}
                   open={articleMobileFilterOpen}
                   onClose={() => setArticleMobileFilterOpen(false)}
                   articles={articles}
@@ -491,7 +541,9 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
                 />
               )}
               activeChips={
-                (hubLevel !== "all" || hubCategory !== "all" || hubStatus !== "all") ? (
+                hasFilter ? (<>
+                  {genre !== "all" && <ActiveFilterChip c={c} label={genre} onRemove={() => setGenre("all")} />}
+                  {length !== "all" && <ActiveFilterChip c={c} label={length+" 词"} onRemove={() => setLength("all")} />}
                   <ArticleActiveFilterChips
                     c={c}
                     level={hubLevel}
@@ -501,12 +553,12 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
                     onCategory={(id) => { setHubCategory(id); bumpHubLimit(); }}
                     onStatus={(id) => { setHubStatus(id); bumpHubLimit(); }}
                   />
-                ) : undefined
+                </>) : undefined
               }
             />
             {filtered.length === 0 ? (
               <Card c={c} className="py-14 text-center">
-                <p className="text-sm" style={{ color: c.fgMuted }}>{error || "没有匹配的文章"}</p>
+                <p className="text-sm" style={{ color: c.fgMuted }}>{error || (articles.length ? "没有匹配的文章" : "暂无已发布文章")}</p>
               </Card>
             ) : (
               <>
@@ -536,7 +588,7 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
                               {item.title}
                             </span>
                             <span className="mt-1 block text-xs text-muted-fg">
-                              {item.category} · {item.level} · {formatArticleLength(item.durationSec)} · {item.wordCount} 词
+                              {item.category}{item.genre && " · " + item.genre} · {item.level} · {formatArticleLength(item.durationSec)} · {item.wordCount} 词
                               {done ? " · 已完成" : ""}
                             </span>
                           </span>

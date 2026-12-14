@@ -279,7 +279,8 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
   if (event.request.method === "GET" && url.origin === self.location.origin && STUDY_FILE.test(url.pathname)
-      && [...url.searchParams.keys()].every(key => key === "v")) {
+      && !url.pathname.startsWith("/article-data/")
+      && [...url.searchParams.keys()].every(key => ["v", "content", "dv"].includes(key))) {
     const refresh = refreshResource(event.request);
     event.waitUntil(refresh.then(() => {}, () => {}));
     event.respondWith(studyResource(event.request, refresh).catch(() => refresh));

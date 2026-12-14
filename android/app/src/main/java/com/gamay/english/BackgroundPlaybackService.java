@@ -39,6 +39,16 @@ public class BackgroundPlaybackService extends Service {
     private long sleepAt;
     private boolean sleepAtEnd;
     private boolean fading;
+    // One service-owned deadline, independent of WebView lifecycle, progress polling
+    // and the current track. The elapsed-time check in tick also covers device sleep.
+    private final Runnable sleepDeadline = this::scheduleSleepDeadline;
+    private void scheduleSleepDeadline() {
+        handler.removeCallbacks(sleepDeadline);
+        if (sleepAt == 0) return;
+        long delay = sleepAt - SystemClock.elapsedRealtime();
+        if (delay <= 0) expireTimer();
+        else handler.postDelayed(sleepDeadline, delay);
+    }
     JSONObject setSleepTimer(long deadline, boolean atEnd) {
         long remaining = deadline - System.currentTimeMillis();
         if (remaining > 3600000L || deadline < 0) throw new IllegalArgumentException("sleep deadline");
@@ -46,16 +56,19 @@ public class BackgroundPlaybackService extends Service {
         sleepAtEnd = atEnd;
         if (player != null && fading) player.setVolume(1f);
         fading = false;
+        scheduleSleepDeadline();
         return new JSONObject();
     }
     private boolean timerDue() {
         return sleepAt != 0 && SystemClock.elapsedRealtime() >= sleepAt;
     }
     private void expireTimer() {
+        handler.removeCallbacks(sleepDeadline);
         sleepAt = 0;
         sleepAtEnd = false;
         if (player != null && nativeOwner()) {
-            player.pause();
+            // Drop play intent even while buffering or waiting for audio focus.
+            player.setPlayWhenReady(false);
             player.setVolume(1f);
             snapshotPlayer();
             put(state, "playing", false);
@@ -72,7 +85,12 @@ public class BackgroundPlaybackService extends Service {
         long remaining = sleepAt - SystemClock.elapsedRealtime();
         if (sleepAtEnd) {
             if (player.getDuration() <= 0) return;
-            remaining = (long)((player.getDuration() - player.getCurrentPosition()) / player.getPlaybackParameters().speed);
+            JSONObject loop = state.optJSONObject("loop");
+            long end = loop == null ? player.getDuration() : (long)(loop.optDouble("end") * 1000);
+            remaining = (long)((end - player.getCurrentPosition()) / player.getPlaybackParameters().speed);
+            if (loop != null && remaining <= 45 && player.isPlaying()) { expireTimer(); return; }
+            // Do not fade out the entire sentence when the user is looping a short excerpt.
+            if (loop != null) remaining *= 10;
         }
         if (remaining <= 10000 || fading) {
             player.setVolume(Math.max(0f, Math.min(1f, remaining / 10000f)));
@@ -317,6 +335,8 @@ public class BackgroundPlaybackService extends Service {
     }
     JSONObject snapshot() {
         if (nativeOwner()) snapshotPlayer();
+        put(state, "sleepRemainingMs", sleepAt == 0 ? 0 : Math.max(0, sleepAt - SystemClock.elapsedRealtime()));
+        put(state, "sleepAtEnd", sleepAtEnd);
         put(state, "activityIntervals", new JSONArray(activityIntervals));
         try { return new JSONObject(state.toString()); } catch (Exception e) { throw new IllegalStateException(e); }
     }

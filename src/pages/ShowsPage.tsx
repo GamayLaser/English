@@ -1,4 +1,5 @@
-import { searchText } from "../components/ui/searchText";
+import { SortControl } from "../components/ui/SortControl";
+import { matchesTerms, searchText } from "../components/ui/searchText";
 import { ActiveFilterChip, LibraryHubChrome } from "../components/english/LibraryHubChrome";
 import SelectDropdown from "../components/ui/SelectDropdown";
 import { sleepAfterTrack, setSleepTimer } from "../features/media/sleepTimer";
@@ -26,6 +27,7 @@ import { ChoiceTabs } from "../components/ui/ChoiceTabs";
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { resolveMediaUrl } from "../features/media/mediaUrl";
+import { contentFetch } from "../features/data/contentFetch";
 import { resolveApiUrl } from "../features/native/nativeApp";
 import { flushPlaybackPosition, loadPlaybackPosition, rememberPlaybackPosition } from "../features/media/playbackProgress";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
@@ -222,6 +224,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [shows, setShows] = useState<ShowItem[]>([]);
   const [showQuery,setShowQuery] = useSavedView("showQuery","");
   const [showCategory, setShowCategory] = useSavedView<ShowCategory>("showCategory", "all");
+  const [showSort, setShowSort] = useSavedView<"source" | "title" | "reverse">("showSort", "source");
   const [libraryLimit, setLibraryLimit] = useSavedView("libraryLimit", 24);
   const [showsLoading, setShowsLoading] = useState(true);
 
@@ -370,7 +373,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     let active = true;
-    fetch("/shows/index.json?v=20261208-voa", { cache: "no-store" })
+    contentFetch("/shows/index.json?v=20261208-voa", { cache: "no-store" })
       .then((res) => (res.ok ? res.json() : fetch(resolveApiUrl("/api/shows")).then((live) => (live.ok ? live.json() : Promise.reject(new Error("无法读取片库"))))))
       .then((data: { videos?: ShowItem[] }) => {
         if (!active) return;
@@ -627,7 +630,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     if (!item.subtitleUrl) return;
     try {
       const sep = item.subtitleUrl.includes("?") ? "&" : "?";
-      const res = await fetch(`${item.subtitleUrl}${sep}v=${item.subtitleRevision ?? "20261204-bilingual-1"}`);
+      const res = await contentFetch(`${item.subtitleUrl}${sep}v=${item.subtitleRevision ?? "20261204-bilingual-1"}`);
       if (!res.ok) return;
       setCues(parseSubtitles(await res.text(), { aligned: item.cueGranularity === "aligned" }));
     } catch {
@@ -1108,10 +1111,18 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       ) : (() => {
         /* Cinema Poster Show Library (2-layer: Canvas -> Poster Cards) */
           const q = searchText(showQuery);
-          const results = q ? shows.filter(item => searchText((item.title + " " + item.id)).includes(q)) : shows;
-          const voaItems = results.filter(isVoaLessonItem);
-          const dramaItems = results.filter((item) => isSeriesItem(item) && !isVoaLessonItem(item));
-          const movieItems = results.filter((item) => !isSeriesItem(item));
+          const results = q ? shows.filter(item => matchesTerms(searchText(item.title + " " + item.id), q)) : shows;
+          const order = (items: ShowItem[]) => {
+            if (showSort === "reverse") return items.reverse();
+            if (showSort === "title") {
+              const collator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
+              items.sort((a, b) => collator.compare(a.title, b.title));
+            }
+            return items;
+          };
+          const voaItems = order(results.filter(isVoaLessonItem));
+          const dramaItems = order(results.filter((item) => isSeriesItem(item) && !isVoaLessonItem(item)));
+          const movieItems = order(results.filter((item) => !isSeriesItem(item)));
           const voaCount = voaItems.length;
           const dramaCount = dramaItems.length;
           const movieCount = movieItems.length;
@@ -1144,7 +1155,10 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   <div className="relative aspect-video w-full overflow-hidden bg-[#0F172A]">
                     {item.posterUrl ? (
                       <img
-                        src={item.posterUrl}
+                        src={item.posterUrl} onError={e => {
+                          const url = resolveApiUrl(item.posterUrl!);
+                          if (url.startsWith("https://") && e.currentTarget.src !== url) e.currentTarget.src = url;
+                        }}
                         alt={item.title}
                         loading="lazy"
                         decoding="async"
@@ -1243,6 +1257,9 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         <section className="container-page space-y-3.5 sm:space-y-4">
           <LibraryHubChrome
             c={c}
+            reset={() => { setShowQuery(""); setShowCategory("all"); bumpShowLimit(); }}
+            sort={<SortControl value={showSort} onChange={value => { setShowSort(value); bumpShowLimit(); }}
+              options={[{id:"source",label:"分组顺序"},{id:"reverse",label:"组内倒序"},{id:"title",label:"片名 A–Z"}]} />}
             searchLabel="搜索影视"
             searchPlaceholder="搜索片名或集号"
             query={showQuery}

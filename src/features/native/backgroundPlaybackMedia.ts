@@ -11,6 +11,7 @@ import { isMobileViewport } from '../navigation/mobileDetail';
 
 export interface BackgroundMediaOptions {
   source: string;
+  nativePlaylist?: () => { tracks: PlaybackTrack[]; index: number };
   media: () => HTMLMediaElement | null;
   existingMedia?: () => HTMLMediaElement | null;
   track?: MobileTrack;
@@ -107,7 +108,7 @@ function bindControls(m:HTMLMediaElement, options:()=>BackgroundMediaOptions) {
     pending=true;
     const intent=++playbackIntent, ticket=++revision, generation=controller.revision;
     try {
-      const {tracks,index}=await playlist(source);
+      const {tracks,index}=options().nativePlaylist?.() ?? await playlist(source);
       if(disposed||ticket!==revision||intent!==playbackIntent||generation!==controller.revision)return;
       const {loop,autoAdvance}=options();
       await controller.startNative(m,tracks,index,{loop,autoAdvance});

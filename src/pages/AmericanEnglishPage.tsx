@@ -1,4 +1,4 @@
-import { searchText } from "../components/ui/searchText";
+import { matchesTerms, searchText } from "../components/ui/searchText";
 import { nextInQueue } from "../features/media/mobilePlayback";
 import SearchField from "../components/ui/SearchField";
 import { sleepAfterTrack, setSleepTimer } from "../features/media/sleepTimer";
@@ -224,7 +224,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
       for (let start = 1; start <= entries.length; start += 20) {
         const end = Math.min(entries.length, start + 19);
         const slice = entries.slice(start - 1, end);
-        const filtered = q ? slice.filter((item) => searchText((item.title + " " + String(item.lesson).padStart(3,"0"))).includes(q)) : slice;
+        const filtered = q ? slice.filter((item) => matchesTerms(searchText(item.title + " " + String(item.lesson).padStart(3,"0")), q)) : slice;
         if (filtered.length > 0) {
           groups.push({
             value: `ep-${start}`,
@@ -238,7 +238,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
     return CATEGORIES.map((cat) => ({
       ...cat,
       items: entries.filter(
-        (item) => item.category === cat.value && (!q || searchText((item.title + " " + String(item.lesson).padStart(3,"0"))).includes(q)),
+        (item) => item.category === cat.value && (!q || matchesTerms(searchText(item.title + " " + String(item.lesson).padStart(3,"0")), q)),
       ),
     })).filter((g) => g.items.length > 0);
   }, [entries, tocQuery, englishPod]);

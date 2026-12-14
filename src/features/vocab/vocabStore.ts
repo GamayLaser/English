@@ -1,3 +1,4 @@
+import { contentFetch } from "../data/contentFetch";
 import { withDataVersion } from "../data/dataVersion";
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { resolveMediaUrl } from "../media/mediaUrl";
@@ -37,7 +38,7 @@ const VOCAB_DATA_REVISION = "20261212-vocab-dedupe-difficulty";
 export async function loadVocabIndex(): Promise<VocabCategoryMeta[]> {
   if (indexCache) return indexCache;
   if (!indexPromise) {
-    indexPromise = fetch(`/vocab-data/index.json?v=${VOCAB_DATA_REVISION}`)
+    indexPromise = contentFetch(`/vocab-data/index.json?v=${VOCAB_DATA_REVISION}`)
       .then(async (res) => {
         if (!res.ok) throw new Error("无法加载词库目录");
         const data = (await res.json()) as VocabCategoryMeta[];
@@ -57,7 +58,7 @@ export async function loadCategoryEntries(categoryId: string): Promise<VocabEntr
   if (cached) return cached;
   let pending = categoryPromises.get(categoryId);
   if (!pending) {
-    pending = fetch(`/vocab-data/categories/${encodeURIComponent(categoryId)}.json?v=${VOCAB_DATA_REVISION}`)
+    pending = contentFetch(`/vocab-data/categories/${encodeURIComponent(categoryId)}.json?v=${VOCAB_DATA_REVISION}`)
       .then(async (res) => {
         if (!res.ok) throw new Error(`无法加载分类 ${categoryId}`);
         const list = (await res.json()) as VocabEntry[];
@@ -83,7 +84,7 @@ export async function loadVocabMatcherEntries(categories: VocabCategoryMeta[]): 
   if (!matcherPromise) {
     matcherPromise = (async () => {
       try {
-        const res = await fetch(withDataVersion("/vocab-data/matcher-index.json?v=" + VOCAB_DATA_REVISION));
+        const res = await contentFetch(withDataVersion("/vocab-data/matcher-index.json?v=" + VOCAB_DATA_REVISION));
         if (res.ok) {
           matcherCache = (await res.json()) as VocabEntry[];
           return matcherCache;
@@ -106,7 +107,7 @@ export async function loadAllVocabEntries(categories: VocabCategoryMeta[]): Prom
     const wordCategories = categories.filter((category) => category.count > 0 && category.group !== "sentence");
     catalogPromise = (async () => {
       try {
-        const catalogRes = await fetch(withDataVersion("/vocab-data/catalog.json?v=" + VOCAB_DATA_REVISION));
+        const catalogRes = await contentFetch(withDataVersion("/vocab-data/catalog.json?v=" + VOCAB_DATA_REVISION));
         if (catalogRes.ok) {
           catalogCache = (await catalogRes.json()) as VocabEntry[];
           return catalogCache;

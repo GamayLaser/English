@@ -16,6 +16,7 @@ export function ActiveFilterChip({
       type="button"
       className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer"
       style={{ background: c.accentDim, color: c.accent }}
+      aria-label={`移除筛选：${label}`}
       onClick={onRemove}
     >
       {label}
@@ -38,6 +39,8 @@ export function LibraryHubChrome({
   mobileFilterOpen,
   mobileFilterDialog,
   activeChips,
+  sort,
+  reset,
 }: {
   c: ThemeColors;
   searchLabel: string;
@@ -52,6 +55,8 @@ export function LibraryHubChrome({
   mobileFilterOpen?: boolean;
   mobileFilterDialog?: ReactNode;
   activeChips?: ReactNode;
+  sort?: ReactNode;
+  reset?: () => void;
 }) {
   const showMobileFilter = Boolean(mobileFilterDialog) && Boolean(onMobileFilterOpen);
 
@@ -80,13 +85,14 @@ export function LibraryHubChrome({
       ) : (
         <span className="hidden md:block flex-1" aria-hidden="true" />
       )}
-      <p className="text-xs sm:text-sm zen-tnum md:hidden" style={{ color: c.fgMuted }}>
+      <p role="status" className="text-xs sm:text-sm zen-tnum md:hidden" style={{ color: c.fgMuted }}>
         {count} {countUnit}
       </p>
       <div className="flex items-center gap-2">
         <p className="hidden text-xs sm:text-sm zen-tnum md:block" style={{ color: c.fgMuted }}>
           {count} {countUnit}
         </p>
+        {sort}
         {showMobileFilter ? (
           <Button
             c={c}
@@ -96,15 +102,16 @@ export function LibraryHubChrome({
             aria-haspopup="dialog"
             aria-expanded={mobileFilterOpen}
           >
-            筛选
+            筛选{activeChips ? " · 已选" : ""}
           </Button>
         ) : null}
       </div>
     </div>
 
-    {activeChips ? (
+    {activeChips || (query && reset) ? (
       <div className="flex flex-wrap items-center gap-1.5 px-0.5" aria-label="当前筛选">
         {activeChips}
+        {reset && <button type="button" className="min-h-10 px-2 text-xs font-medium text-accent" onClick={reset}>清空条件</button>}
       </div>
     ) : null}
 

@@ -4,14 +4,15 @@ import { build } from 'esbuild';
 import { mkdtemp, writeFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 const dir = await mkdtemp(path.join(tmpdir(), 'playback-'));
 after(() => rm(dir, {recursive:true, force:true}));
 const result = await build({entryPoints:['src/features/native/backgroundPlaybackController.ts'], bundle:true, platform:'node', format:'esm', write:false});
 await writeFile(path.join(dir,'controller.mjs'), result.outputFiles[0].text);
-const { PlaybackController } = await import('file:///' + path.join(dir,'controller.mjs').replaceAll('\\','/'));
+const { PlaybackController } = await import(pathToFileURL(path.join(dir,'controller.mjs')).href);
 const learningCompiled = await build({entryPoints:['src/features/native/backgroundPlaybackLearning.ts'],bundle:true,platform:'node',format:'esm',write:false});
 await writeFile(path.join(dir,'learning.mjs'),learningCompiled.outputFiles[0].text);
-const {nativeActivityEvents}=await import('file:///' + path.join(dir,'learning.mjs').replaceAll('\\','/'));
+const {nativeActivityEvents}=await import(pathToFileURL(path.join(dir,'learning.mjs')).href);
 const item = id => ({id,title:id,uri:'https://example.test/'+id,remoteUrl:'/'+id,route:'/shows?item='+id,progressKey:'shows:'+id});
 function fixture(onSnapshot = () => {}) {
  let state = null; const calls=[];

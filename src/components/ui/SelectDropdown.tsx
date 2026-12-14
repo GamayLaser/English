@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { useCadenceDismiss } from "../../features/navigation/cadenceBackStack";
 import type { ThemeColors } from "../../types";
-import { searchText } from "./searchText";
+import { matchesTerms, searchText } from "./searchText";
 import SearchField from "./SearchField";
 import { CheckIcon, CloseIcon } from "./navigationIcons";
 
@@ -78,7 +78,7 @@ export default function SelectDropdown({
   const selected = options.find((opt) => opt.value === value);
   const q = searchText(query);
   const visibleOptions = searchable && q
-    ? options.filter(opt => [opt.label,opt.group,opt.hint,opt.keywords].some(field => field && searchText(field).includes(q)))
+    ? options.filter(opt => matchesTerms(searchText([opt.label,opt.group,opt.hint,opt.keywords].join(" ")), q))
     : options;
 
   const list = open && (

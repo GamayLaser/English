@@ -52,6 +52,10 @@ if (serveStaticFiles) {
   app.use("*", async (c, next) => {
     await next();
     const requestPath = new URL(c.req.url).pathname;
+    if (c.req.path === "/content-revisions.json" || c.req.path === "/article-data/index.json") {
+      c.res.headers.set("Cache-Control", "no-cache, must-revalidate");
+      return;
+    }
     if (c.res.headers.has("Cache-Control")) return;
     if (requestPath === "/shows/index.json") {
       c.res.headers.set("Cache-Control", "no-store");

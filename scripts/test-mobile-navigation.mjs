@@ -13,11 +13,11 @@ const labels = groups => groups.map(group => group.title);
 const links = groups => groups.flatMap(group => group.items.map(item => item.to));
 const member = { role: "member", allowedMenus: [] };
 
-test("mobile groups cover all desktop links once, merging the course into media", () => {
+test("mobile groups cover all desktop links once, including daily articles and courses in media", () => {
   const { desktop, mobile } = navigationFor(member, false);
-  assert.deepEqual(labels(desktop), ["今日", "赖世雄美语", "词句", "视听", "练习", "我的"]);
+  assert.deepEqual(labels(desktop), ["今日", "词句", "视听", "练习", "我的"]);
   assert.deepEqual(labels(mobile), ["今日", "词句", "视听", "练习", "我的"]);
-  assert.deepEqual(links([mobile[2]]), ["/american-english", "/englishpod", "/reading", "/podcasts", "/shows"]);
+  assert.deepEqual(links([mobile[2]]), ["/articles", "/shows", "/reading", "/podcasts", "/american-english", "/englishpod"]);
   assert.deepEqual(links(mobile).sort(), links(desktop).sort());
   assert.deepEqual(links([mobile[4]]), ["/chunks", "/wrongbook", "/reports", "/preferences"]);
 });

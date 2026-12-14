@@ -1,3 +1,4 @@
+import { contentFetch } from "../data/contentFetch";
 import { resolveMediaUrl } from "../media/mediaUrl";
 import { loadStoredPlaybackRate } from "../media/playbackRates";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
@@ -138,13 +139,13 @@ export async function loadNovelIndex(): Promise<NovelIndex> {
   if (indexCache) return indexCache;
   if (!indexPromise) {
     indexPromise = (async () => {
-      const res = await fetch(`/novel-data/index.json?v=${NOVEL_DATA_REVISION}`);
+      const res = await contentFetch(`/novel-data/index.json?v=${NOVEL_DATA_REVISION}`);
       if (!res.ok) throw new Error("无法加载小说目录");
       const data = (await res.json()) as NovelIndex;
       const volumes = await Promise.all(data.volumes.map(async (volume) => {
         if (volume.chapters?.length) return volume;
         if (!volume.file) return { ...volume, chapters: [] };
-        const fileRes = await fetch(`/novel-data/${volume.file}?v=${NOVEL_DATA_REVISION}`);
+        const fileRes = await contentFetch(`/novel-data/${volume.file}?v=${NOVEL_DATA_REVISION}`);
         if (!fileRes.ok) throw new Error("无法加载分册目录");
         const body = (await fileRes.json()) as { chapters?: NovelChapterMeta[] };
         return { ...volume, chapters: body.chapters ?? [] };
@@ -179,7 +180,7 @@ export async function loadNovelChapter(file: string): Promise<NovelChapterConten
   if (cached) return cached;
   let pending = CHAPTER_PROMISES.get(file);
   if (!pending) {
-    pending = fetch(`/novel-data/chapters/${file}?v=${NOVEL_DATA_REVISION}`)
+    pending = contentFetch(`/novel-data/chapters/${file}?v=${NOVEL_DATA_REVISION}`)
       .then(async (res) => {
         if (!res.ok) throw new Error("无法加载章节内容");
         const data = (await res.json()) as NovelChapterContent;

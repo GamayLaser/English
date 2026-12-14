@@ -1,4 +1,4 @@
-import { searchText } from "../components/ui/searchText";
+import { matchesTerms, searchText } from "../components/ui/searchText";
 import { ResetFilters } from "../components/ui/SearchField";
 import { useSavedView } from "../features/navigation/studyHistory";
 import { useEffect, useMemo, useState } from "react";
@@ -134,7 +134,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
       if (sourceFilter !== "all" && sourceBucket(ch.source) !== sourceFilter) return false;
       if (q) {
         const hay = searchText(`${ch.en} ${ch.zh} ${ch.context ?? ""} ${ch.sourceRef ?? ""}`);
-        if (!hay.includes(q)) return false;
+        if (!matchesTerms(hay, q)) return false;
       }
       return true;
     });

@@ -75,7 +75,7 @@ export function setSleepTimer(next: SleepMode, notifyNative = true) {
   window.clearInterval(timer);
   mode = next;
   deadline = typeof next === "number" && next ? Date.now() + next * 60000 : 0;
-  if (mode) timer = window.setInterval(tick, 250);
+  if (mode) timer = window.setInterval(tick, isAndroidApp() ? 1000 : 250);
   if (isAndroidApp() && notifyNative) {
     void BackgroundPlayback.setSleepTimer({deadline, atEnd: next === "end"}).catch(error => {
       if (next) { setSleepTimer(0, false); reportPlaybackError(error); }
@@ -94,13 +94,30 @@ export function sleepAfterTrack(media: HTMLMediaElement) {
 }
 
 export function installSleepTimer() {
-  const wake = () => tick();
+  let disposed = false;
+  const wake = () => {
+    tick();
+    if (!isAndroidApp() || document.visibilityState !== "visible") return;
+    const previous = deadline;
+    const previousMode = mode;
+    void BackgroundPlayback.getState().then(state => {
+      if (disposed || previous !== deadline || previousMode !== mode) return;
+      if (state.sleepAtEnd) setSleepTimer("end", false);
+      else if (state.sleepRemainingMs && state.sleepRemainingMs > 0) {
+        setSleepTimer(typeof mode === "number" && mode ? mode : sleepOptions.find((v): v is 10|20|30|60 => typeof v === "number" && v * 60000 >= state.sleepRemainingMs!) ?? 60, false);
+        deadline = Date.now() + state.sleepRemainingMs;
+        tick();
+      } else if (mode && state.sleepRemainingMs === 0) setSleepTimer(0, false);
+    }).catch(reportPlaybackError);
+  };
+  wake();
   document.addEventListener("visibilitychange", wake);
   const native = isAndroidApp() ? BackgroundPlayback.addListener("sleepExpired", () => {
     current?.pause();
     setSleepTimer(0, false);
   }) : null;
   return () => {
+    disposed = true;
     document.removeEventListener("visibilitychange", wake);
     void native?.then(handle => handle.remove());
     if (mode) setSleepTimer(0);

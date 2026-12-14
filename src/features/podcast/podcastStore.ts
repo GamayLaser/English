@@ -1,3 +1,4 @@
+import { contentFetch } from "../data/contentFetch";
 import { resolveMediaUrl } from "../media/mediaUrl";
 import { loadStoredPlaybackRate } from "../media/playbackRates";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
@@ -138,8 +139,8 @@ export async function loadPodcastIndex(): Promise<PodcastIndex> {
   if (indexCache) return indexCache;
   if (!indexPromise) {
     indexPromise = Promise.all([
-      fetch(`/podcast-data/index.json?v=${PODCAST_DATA_REVISION}`),
-      fetch(`/englishpod/podcasts.json?v=${PODCAST_DATA_REVISION}`).catch(() => null),
+      contentFetch(`/podcast-data/index.json?v=${PODCAST_DATA_REVISION}`),
+      contentFetch(`/englishpod/podcasts.json?v=${PODCAST_DATA_REVISION}`).catch(() => null),
     ])
       .then(async ([res, englishPodRes]) => {
         if (!res.ok) throw new Error("无法加载播客目录");
@@ -172,7 +173,7 @@ export async function loadPodcastEpisode(file: string): Promise<PodcastEpisodeCo
   let pending = EPISODE_PROMISES.get(file);
   if (!pending) {
     if (/^englishpod-podcast-\d{4}\.json$/.test(file)) {
-      pending = fetch(`/englishpod/podcasts/${file}?v=${PODCAST_DATA_REVISION}`)
+      pending = contentFetch(`/englishpod/podcasts/${file}?v=${PODCAST_DATA_REVISION}`)
         .then(async (res) => {
           if (!res.ok || !res.headers.get("content-type")?.includes("json")) {
             throw new Error("这期 EnglishPod 尚未通过制作检查。");
@@ -187,8 +188,8 @@ export async function loadPodcastEpisode(file: string): Promise<PodcastEpisodeCo
         });
     } else {
       pending = Promise.all([
-        fetch(`/podcast-data/episodes/${file}?v=${PODCAST_DATA_REVISION}`),
-        fetch(`/podcast-data/cues/${file}?v=${PODCAST_DATA_REVISION}`),
+        contentFetch(`/podcast-data/episodes/${file}?v=${PODCAST_DATA_REVISION}`),
+        contentFetch(`/podcast-data/cues/${file}?v=${PODCAST_DATA_REVISION}`),
       ])
         .then(async ([res, cueRes]) => {
           if (!res.ok) throw new Error("无法加载播客文稿");

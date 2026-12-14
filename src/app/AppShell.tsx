@@ -11,6 +11,7 @@ import { MobileDetailContext } from "../features/navigation/mobileDetail";
 import BrandLogo from "../components/ui/BrandLogo";
 import GoalReminder from "../features/goals/GoalReminder";
 import { loadWrongBook } from "../features/english/storage";
+import { BackToTop } from "../components/ui/BackToTop";
 import { installSleepTimer } from "../features/media/sleepTimer";
 import { installGlobalSpacebarPlayback } from "../features/media/spacebarPlayback";
 import { isAndroidApp } from "../features/native/nativeApp";
@@ -345,7 +346,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           Cadence {update.release?.versionName} {update.status === "ready" ? "已下载，点击安装" : "可更新，点击查看"}
         </NavLink>
       )}
-      <main className="flex-1 min-w-0 max-lg:pt-[env(safe-area-inset-top)]">
+      <main tabIndex={-1} className="outline-none flex-1 min-w-0 max-lg:pt-[env(safe-area-inset-top)]">
         <div
           className="w-full px-3 py-3 sm:px-4 sm:py-4 md:px-7 md:py-6"
           style={hideMobileNav ? undefined : { paddingBottom: "0.75rem" }}
@@ -356,6 +357,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           </MobileDetailContext.Provider>
         </div>
       </main>
+      {!hideMobileNav && <BackToTop key={location.pathname} />}
       <MobileNavigation groups={mobile} hidden={hideMobileNav} />
     </div>
   );

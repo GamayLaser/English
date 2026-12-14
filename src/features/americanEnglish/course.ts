@@ -1,3 +1,4 @@
+import { contentFetch } from "../data/contentFetch";
 import titleData from "../../../public/american-english/titles.json";
 import englishPodData from "../../../public/englishpod/catalogue.json";
 
@@ -60,7 +61,7 @@ export function validateLesson(value: unknown, id: string): CourseLesson {
 
 export async function loadCourseIndex(signal?: AbortSignal, englishPod = false): Promise<CourseEntry[]> {
   const catalogue = englishPod ? ENGLISHPOD_CATALOGUE : COURSE_CATALOGUE;
-  const response = await fetch(englishPod ? "/englishpod/index.json" : "/american-english/index.json", { signal });
+  const response = await contentFetch(englishPod ? "/englishpod/index.json" : "/american-english/index.json", { signal });
   if (!response.ok) throw new Error("课程目录暂时无法加载，请重试。");
   const data = await response.json();
   if (!Array.isArray(data.lessons) || data.lessons.length !== catalogue.length) throw new Error("课程目录不完整。");
@@ -74,7 +75,7 @@ export async function loadCourseLesson(id: string, signal?: AbortSignal): Promis
   if (!ALL_COURSES.some(entry => entry.id === id)) throw new Error("没有这节课程。");
   const root = id.startsWith("englishpod-") ? "englishpod" : "american-english";
   const suffix = id.startsWith("englishpod-") ? "" : `?v=${COURSE_DATA_REVISION}`;
-  const response = await fetch(`/${root}/lessons/${id}.json${suffix}`, { signal });
+  const response = await contentFetch(`/${root}/lessons/${id}.json${suffix}`, { signal });
   if (!response.ok || !response.headers.get("content-type")?.includes("json")) throw new Error("这课尚未完成转写与质量检查，请稍后重试。");
   return validateLesson(await response.json(), id);
 }

@@ -63,7 +63,7 @@ function BottomTabs({ groups }: { groups: NavGroup[] }) {
           const active = to === pathname || items.some(item => item.to === pathname);
           const className = `flex min-w-0 flex-1 flex-col items-center justify-center gap-0.5 text-xs active:opacity-70 ${active ? "font-semibold text-accent" : "font-medium text-muted-fg"}`;
           const label = <>
-            <span className={`grid h-8 w-12 place-items-center rounded-full [&_svg]:size-[21px] ${active ? "bg-info-dim" : ""}`}>{group.icon}</span>
+            <span className={`grid h-8 w-12 place-items-center rounded-full [&_svg]:size-[21px] ${active ? "active-destination" : ""}`}>{group.icon}</span>
             {title}
           </>;
           return to

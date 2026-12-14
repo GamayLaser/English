@@ -32,9 +32,9 @@ export function filterChipClassName(compact = false) {
 export function filterChipStyle(active: boolean, c: ThemeColors): CSSProperties {
   return active
     ? {
-        background: c.accentDim,
-        color: c.accent,
-        border: `1px solid ${c.accentDim}`,
+        background: c.accent,
+        color: c.accentFg,
+        border: `1px solid ${c.accent}`,
       }
     : {
         background: "transparent",

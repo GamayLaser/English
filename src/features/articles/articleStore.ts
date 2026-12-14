@@ -1,11 +1,17 @@
 import { resolveMediaUrl } from "../media/mediaUrl";
 import { loadStoredPlaybackRate } from "../media/playbackRates";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
+import { isAndroidApp, resolveApiUrl } from "../native/nativeApp";
+import { onlineFile } from "../data/contentFetch";
+import type { PlaybackTrack } from "../native/backgroundPlaybackController";
 import { ARTICLE_DATA_REVISION } from "./revision";
 
 export type ArticleMeta = {
   id: string;
   number: number;
+  genre?: string;
+  publishedAt?: string;
+  revision?: string;
   title: string;
   titleZh: string;
   category: string;
@@ -44,47 +50,97 @@ const ARTICLE_PROMISES = new Map<string, Promise<ArticleContent>>();
 let indexCache: ArticleIndex | null = null;
 let indexPromise: Promise<ArticleIndex> | null = null;
 
-function withAudio<T extends ArticleMeta>(article: T): T {
-  return { ...article, audioUrl: resolveMediaUrl(article.audioUrl) || article.audioUrl };
+let lastChecked = 0;
+export const ARTICLE_REFRESH_MS = 5 * 60_000;
+
+function checkMeta(item: ArticleMeta) {
+  if (!/^ART\d{4,}$/.test(item?.id) || item.file !== item.id + ".json" ||
+      item.audioUrl !== "/article-data/audio/" + item.id + ".mp3" ||
+      !Number.isFinite(item.number) || !Number.isFinite(item.wordCount) ||
+      ![item.title, item.titleZh, item.category, item.level].every(v => typeof v === "string")) {
+    throw new Error("文章目录格式异常");
+  }
+  const suffix = item.revision ? "?v=" + encodeURIComponent(item.revision) : "";
+  return { ...item, audioUrl: resolveMediaUrl(item.audioUrl + suffix) };
 }
 
-export async function loadArticleIndex(): Promise<ArticleIndex> {
-  if (indexCache) return indexCache;
-  if (!indexPromise) {
-    indexPromise = fetch(`/article-data/index.json?v=${ARTICLE_DATA_REVISION}`)
-      .then(async (res) => {
-        if (!res.ok) throw new Error("无法加载文章目录");
-        const data = (await res.json()) as ArticleIndex;
-        data.articles = (data.articles ?? []).map(withAudio);
-        indexCache = data;
-        return data;
-      })
-      .catch((err) => {
-        indexPromise = null;
-        throw err;
-      });
+async function readData<T>(path: string, parse: (value: any) => T, index = false): Promise<T> {
+  const url = resolveApiUrl(path);
+  let cache: Cache | undefined;
+  try { cache = await globalThis.caches?.open("cadence-articles-1"); } catch { /* private browsing */ }
+  const readCache = async () => {
+    try {
+      const hit = await cache?.match(url);
+      if (hit) return parse(await hit.json());
+    } catch { /* corrupt or evicted */ }
+  };
+  if (!index && path.includes("?v=")) {
+    const previous = await readCache();
+    if (previous) return previous;
   }
-  return indexPromise;
+  try {
+    if (navigator.onLine === false) throw new Error();
+    const response = await onlineFile(url, index ? 5000 : 10000, undefined, true);
+    const data = parse(await response.clone().json());
+    void cache?.put(url, response).catch(() => {});
+    return data;
+  } catch {
+    const previous = await readCache();
+    if (previous) return previous;
+    if (isAndroidApp()) {
+      try {
+        const local = await fetch(path.split("?")[0] + "?v=" + ARTICLE_DATA_REVISION);
+        if (local.ok) return parse(await local.json());
+      } catch { /* no copy in this build */ }
+    }
+    throw new Error(index ? "无法刷新文章目录，请检查网络" : "这篇文章尚未缓存，请联网重试");
+  }
+}
+
+export function loadArticleIndex(force = false): Promise<ArticleIndex> {
+  if (indexCache && !force && Date.now() - lastChecked < ARTICLE_REFRESH_MS) return Promise.resolve(indexCache);
+  return indexPromise ??= readData("/article-data/index.json?feed=1", (data: ArticleIndex) => {
+    if (!Array.isArray(data?.articles)) throw new Error();
+    return { articles: data.articles.map(checkMeta) };
+  }, true).then(data => {
+    lastChecked = Date.now();
+    indexCache = data;
+    return data;
+  }).finally(() => { indexPromise = null; });
 }
 
 export async function loadArticle(file: string): Promise<ArticleContent> {
-  const cached = ARTICLE_CACHE.get(file);
+  const meta = indexCache?.articles.find(row => row.file === file);
+  if (!meta) throw new Error("请先刷新文章目录");
+  const key = file + (meta.revision ? "?v=" + encodeURIComponent(meta.revision) : "?feed=1");
+  const cached = ARTICLE_CACHE.get(key);
   if (cached) return cached;
-  let pending = ARTICLE_PROMISES.get(file);
+  let pending = ARTICLE_PROMISES.get(key);
   if (!pending) {
-    pending = fetch(`/article-data/articles/${file}?v=${ARTICLE_DATA_REVISION}`)
-      .then(async (res) => {
-        if (!res.ok) throw new Error("无法加载这篇文章");
-        const data = withAudio((await res.json()) as ArticleContent);
-        ARTICLE_CACHE.set(file, data);
-        return data;
-      })
-      .finally(() => {
-        ARTICLE_PROMISES.delete(file);
-      });
-    ARTICLE_PROMISES.set(file, pending);
+    pending = readData("/article-data/articles/" + key, (data: ArticleContent) => {
+      if (data?.id !== meta.id || data.revision !== meta.revision || !Array.isArray(data.cues) ||
+          !data.cues.length || data.cues.some(cue => typeof cue.text !== "string" ||
+            !Number.isFinite(cue.startSec) || !(cue.endSec > cue.startSec))) throw new Error();
+      return { ...checkMeta(data), cues: data.cues };
+    }).then(data => {
+      if (ARTICLE_CACHE.size >= 20) ARTICLE_CACHE.delete(ARTICLE_CACHE.keys().next().value!);
+      ARTICLE_CACHE.set(key, data);
+      return data;
+    }).finally(() => { ARTICLE_PROMISES.delete(key); });
+    ARTICLE_PROMISES.set(key, pending);
   }
   return pending;
+}
+
+// Keep service snapshots small even after years of daily releases.
+export function articlePlaylist(queue: ArticleMeta[], index: number) {
+  const start = Math.max(0, index - 10);
+  const tracks: PlaybackTrack[] = queue.slice(start, start + 80).map(item => ({
+    id: item.id, title: item.title, subtitle: item.category, uri: item.audioUrl,
+    remoteUrl: "/article-data/audio/" + item.id + ".mp3", route: "/articles?item=" + item.id,
+    progressKey: "article:" + item.id, duration: item.durationSec,
+  }));
+  return { tracks, index: index - start };
 }
 
 export function loadLastArticleId(): string | null {

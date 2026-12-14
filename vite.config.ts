@@ -31,13 +31,30 @@ function dataVersion(): string {
   return hash.digest("hex").slice(0, 12);
 }
 
+// A small, data-only manifest lets installed clients keep using bundled files
+// until the corresponding family of static learning resources actually changes.
+const revisions: Record<string, string> = {};
+for (const family of ["vocab-data", "novel-data", "podcast-data", "englishpod", "american-english", "offline", "shows"]) {
+  const dir = path.resolve(import.meta.dirname, "public", family);
+  if (!fs.existsSync(dir)) continue;
+  const hash = createHash("sha256");
+  for (const file of fs.readdirSync(dir, { recursive: true, encoding: "utf8" }).sort()) {
+    if (/\.(json|vtt|srt)$/i.test(file)) hash.update(file.replaceAll("\\", "/")).update(fs.readFileSync(path.join(dir, file)));
+  }
+  revisions[family] = hash.digest("hex").slice(0, 16);
+}
+
 export default defineConfig({
   define: {
     __CADENCE_DATA_VERSION__: JSON.stringify(dataVersion()),
+    __CADENCE_REVISIONS__: JSON.stringify(revisions),
   },
   plugins: [
     react(),
     tailwindcss(),
+    { name: "learning-revisions", apply: "build", generateBundle() {
+      this.emitFile({ type: "asset", fileName: "content-revisions.json", source: JSON.stringify({ schema: 1, revisions }) });
+    } },
   ],
   server: {
     proxy: {

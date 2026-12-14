@@ -1,4 +1,5 @@
-import { searchText } from "../components/ui/searchText";
+import { SortControl } from "../components/ui/SortControl";
+import { matchesTerms, searchText } from "../components/ui/searchText";
 import { useSavedView, useListPosition, useVisit } from "../features/navigation/studyHistory";
 import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
@@ -12,11 +13,11 @@ import { addUserChunk } from "../features/chunks/chunksStore";
 import { loadSentenceLearningStats } from "../features/english/learningStats";
 import { markTodayModule } from "../features/persistence/todayActivity";
 import { getBookmarkTranslation, getSentenceTranslation } from "../features/vocab/sentenceTranslations";
-import { api } from "../lib/api";
 import type { ThemeColors } from "../types";
 import {
   getCardImageUrl,
   getEntryMode,
+  getCardsBaseUrl,
   loadAllVocabEntries,
   loadCategoryEntries,
   loadVocabIndex,
@@ -66,9 +67,12 @@ const DIFFICULTY_FILTERS = [
   { id: "高阶", label: "高阶 76–100", min: 76, max: 100 },
 ] as const;
 
+const alphabet = new Intl.Collator("en", { sensitivity: "base", numeric: true });
+const byCategory = new Intl.Collator("zh-CN", { numeric: true });
 const SORT_OPTIONS = [
-  { id: "alpha", label: "按字母" },
-  { id: "difficulty", label: "难度" },
+  { id: "original", label: "原始顺序" },
+  { id: "alpha", label: "字母 A–Z" },
+  { id: "difficulty", label: "由易到难" },
   { id: "category", label: "分类" },
 ] as const;
 
@@ -80,6 +84,7 @@ function sortVocabEntries(
   categoryNameById: Map<string, string>,
   mode: VocabMode,
 ) {
+  if (sortBy === "original") return items;
   const list = [...items];
   list.sort((a, b) => {
     if (sortBy === "difficulty") {
@@ -91,10 +96,10 @@ function sortVocabEntries(
         mode === "sentence"
           ? item.topic || ""
           : item.topic || categoryNameById.get(item.category) || item.category || "";
-      const cmp = label(a).localeCompare(label(b), "zh-CN");
+      const cmp = byCategory.compare(label(a), label(b));
       if (cmp) return cmp;
     }
-    return a.word.localeCompare(b.word, "en", { sensitivity: "base" });
+    return alphabet.compare(a.word, b.word);
   });
   return list;
 }
@@ -447,7 +452,9 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const [categories, setCategories] = useState<VocabCategoryMeta[]>([]);
   const [entries, setEntries] = useState<VocabEntry[]>([]);
   const [loading, setLoading] = useState(true);
-  const [cdnBaseUrl, setCdnBaseUrl] = useState("");
+  const cdnBaseUrl = getCardsBaseUrl();
+  const [loadError, setLoadError] = useState(false);
+  const [retry, setRetry] = useState(0);
 
   const [currentCategory, setCurrentCategory] = useSavedView<string>(mode + ":currentCategory", mode === "sentence" ? "sentences" : "all");
   const [sentenceStats, setSentenceStats] = useState(() =>
@@ -466,7 +473,8 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const [sentenceTopic, setSentenceTopic] = useSavedView(mode + ":sentenceTopic", "");
   const [activeFilter, setActiveFilter] = useSavedView(mode + ":activeFilter", "all");
   const [difficultyFilter, setDifficultyFilter] = useSavedView<(typeof DIFFICULTY_FILTERS)[number]["id"]>(mode + ":difficultyFilter", "all");
-  const [sortBy, setSortBy] = useSavedView<VocabSortId>(mode + ":sortBy", "alpha");
+  const defaultSort = mode === "sentence" ? "original" : "difficulty";
+  const [sortBy, setSortBy] = useSavedView<VocabSortId>(mode + ":sortBy", defaultSort);
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
   const [showZh, setShowZh] = useSavedView(SHOW_VOCAB_ZH_KEY, false);
   const [meaningMap, setMeaningMap] = useState<Record<string, string>>({});
@@ -487,9 +495,9 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const [shuffledOrder, setShuffledOrder] = useState<VocabEntry[] | null>(null);
 
   useEffect(() => {
-    api.health().then((h) => setCdnBaseUrl(h.cardsCdnUrl || "")).catch(() => undefined);
-    loadVocabIndex().then(setCategories).catch(() => undefined);
-  }, []);
+    setLoadError(false);
+    loadVocabIndex().then(setCategories).catch(() => { setLoadError(true); setLoading(false); });
+  }, [retry]);
 
   useVisit("/" + mode + "s", ({word:"单词",phrase:"短语",sentence:"句子"})[mode]);
   useListPosition(mode, !loading && entries.length > 0);
@@ -502,7 +510,6 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     setDifficultyFilter("all");
     setCurrentCategory(defaultCategory);
     setSentenceTopic("");
-    setSortBy("alpha");
     setVisibleLimit(PAGE_BATCH_SIZE);
   }
 
@@ -510,37 +517,14 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     if (!categories.length) return;
     let active = true;
     setLoading(true);
-    if (currentCategory === "all") {
-      const wordCats = categories.filter((cat) => cat.count > 0 && cat.group !== "sentence");
-      const firstBatch = wordCats.slice(0, 2);
-      Promise.all(firstBatch.map((cat) => loadCategoryEntries(cat.id)))
-        .then((lists) => {
-          if (active) {
-            setEntries(lists.flat());
-            setLoading(false);
-          }
-          return loadAllVocabEntries(categories);
-        })
-        .then((all) => {
-          if (active) setEntries(all);
-        })
-        .catch(() => {})
-        .finally(() => {
-          if (active) setLoading(false);
-        });
-    } else {
-      loadCategoryEntries(currentCategory)
-        .then((list) => {
-          if (active) setEntries(list);
-        })
-        .finally(() => {
-          if (active) setLoading(false);
-        });
-    }
-    return () => {
-      active = false;
-    };
-  }, [categories, currentCategory]);
+    setLoadError(false);
+    // A complete catalog makes counts, sort and the first flashcard stable on first paint.
+    const task = currentCategory === "all" ? loadAllVocabEntries(categories) : loadCategoryEntries(currentCategory);
+    task.then(list => { if (active) setEntries(list); })
+      .catch(() => { if (active) { setEntries([]); setLoadError(true); } })
+      .finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
+  }, [categories, currentCategory, retry]);
 
   const categoryNameById = useMemo(() => {
     const map = new Map<string, string>();
@@ -605,37 +589,37 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     [sentenceTopics, sentenceSceneOrder],
   );
 
+  const ordered = useMemo(() => {
+    const pool = entries.filter(item => getEntryMode(item) === mode);
+    return sortVocabEntries(pool, sortBy, categoryNameById, mode);
+  }, [entries, mode, sortBy, categoryNameById]);
+  const searchIndex = useMemo(() => new WeakMap<VocabEntry, { word: string; text: string }>(), [entries, meaningMap]);
   const filteredCards = useMemo(() => {
     const q = searchText(deferredSearchQuery);
-    return entries.filter((item) => {
-      if (getEntryMode(item) !== mode) return false;
-      if (mode === "sentence" && sentenceTopic && item.topic !== sentenceTopic) return false;
-
-      if (difficultyFilter !== "all") {
-        const band = DIFFICULTY_FILTERS.find((option) => option.id === difficultyFilter);
-        const score = item.difficultyScore;
-        if (band && (typeof score !== "number" || score < band.min || score > band.max)) return false;
+    const band = DIFFICULTY_FILTERS.find(option => option.id === difficultyFilter);
+    const exact: VocabEntry[] = [], prefix: VocabEntry[] = [], rest: VocabEntry[] = [];
+    for (const item of ordered) {
+      if (mode === "sentence" && sentenceTopic && item.topic !== sentenceTopic) continue;
+      if (difficultyFilter !== "all" && band && (item.difficultyScore == null ||
+          item.difficultyScore < band.min || item.difficultyScore > band.max)) continue;
+      if (activeFilter === "bookmarked" && !bookmarked.has(item.id)) continue;
+      if (activeFilter === "mastered" && !mastered.has(item.id)) continue;
+      if (activeFilter === "unmastered" && mastered.has(item.id)) continue;
+      if (!q) { rest.push(item); continue; }
+      let normalized = searchIndex.get(item);
+      if (!normalized) {
+        const word = searchText(item.word);
+        normalized = {word, text:searchText([word, item.definition, getHeadwordZh(item, meaningMap),
+          getSentenceTranslation(item), item.topic, item.sentence, item.pattern, categoryNameById.get(item.category)].join(" "))};
+        searchIndex.set(item, normalized);
       }
-      if (activeFilter === "bookmarked" && !bookmarked.has(item.id)) return false;
-      if (activeFilter === "mastered" && !mastered.has(item.id)) return false;
-      if (activeFilter === "unmastered" && mastered.has(item.id)) return false;
-
-      if (!q) return true;
-      return (
-        searchText(item.word).includes(q) ||
-        searchText(item.definition).includes(q) ||
-        searchText(getSentenceTranslation(item)).includes(q) ||
-        searchText((item.topic || "")).includes(q) ||
-        searchText((item.sentence || "")).includes(q) ||
-        searchText((item.pattern || "")).includes(q)
-      );
-    });
-  }, [entries, mode, sentenceTopic, activeFilter, difficultyFilter, bookmarked, mastered, deferredSearchQuery]);
-
-  const sortedCards = useMemo(
-    () => sortVocabEntries(filteredCards, sortBy, categoryNameById, mode),
-    [filteredCards, sortBy, categoryNameById, mode],
-  );
+      if (normalized.word === q) exact.push(item);
+      else if (normalized.word.startsWith(q)) prefix.push(item);
+      else if (matchesTerms(normalized.text, q)) rest.push(item);
+    }
+    return q ? exact.concat(prefix, rest) : rest;
+  }, [ordered, mode, sentenceTopic, activeFilter, difficultyFilter, bookmarked, mastered, deferredSearchQuery, searchIndex, meaningMap, categoryNameById]);
+  const sortedCards = filteredCards;
 
   useEffect(() => {
     if (filterMounted.current) setVisibleLimit(PAGE_BATCH_SIZE);
@@ -828,19 +812,9 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
               </FilterChip>
             ))}
             <span className="mx-0.5 h-4 w-px opacity-30" style={{ background: c.fgMuted }} aria-hidden="true" />
-            {SORT_OPTIONS.map((option) => (
-              <FilterChip
-                key={option.id}
-                c={c}
-                compact
-                active={sortBy === option.id}
-                onClick={() => setSortBy(option.id)}
-              >
-                {option.label}
-              </FilterChip>
-            ))}
+            <SortControl value={sortBy} options={SORT_OPTIONS} onChange={setSortBy} />
           </div>
-          <p className="text-xs sm:text-sm zen-tnum md:hidden" style={{ color: c.fgMuted }}>
+          <p role="status" className="text-xs sm:text-sm zen-tnum md:hidden" style={{ color: c.fgMuted }}>
             {filteredCards.length} 张
           </p>
           <div className="flex items-center gap-2">
@@ -859,13 +833,13 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
               aria-haspopup="dialog"
               aria-expanded={mobileFilterOpen}
             >
-              筛选
+              筛选{filterCount ? " · " + filterCount : ""}
             </Button>
           </div>
         </div>
 
         {/* Active filters as removable chips */}
-        {(activeFilter !== "all" || difficultyFilter !== "all" || sentenceTopic || sortBy !== "alpha") && (
+        {(filterCount > 0 || sortBy !== defaultSort || searchQuery.trim()) && (
           <div className="flex flex-wrap items-center gap-1.5 px-0.5" aria-label="当前筛选">
             {activeFilter !== "all" && (
               <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setActiveFilter("all")}>
@@ -882,8 +856,13 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                 {sentenceTopic} <span aria-hidden="true">×</span>
               </button>
             )}
-            {sortBy !== "alpha" && (
-              <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setSortBy("alpha")}>
+            {currentCategory !== defaultCategory && (
+              <button type="button" className="min-h-10 rounded-xl bg-info-dim px-2.5 text-xs text-accent"
+                onClick={() => setCurrentCategory(defaultCategory)}>{categoryNameById.get(currentCategory) || currentCategory} ×</button>
+            )}
+            {(filterCount > 0 || searchQuery.trim()) && <button className="min-h-10 px-2 text-xs font-medium text-accent" onClick={resetFilters}>清空条件</button>}
+            {sortBy !== defaultSort && (
+              <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setSortBy(defaultSort)}>
                 {SORT_OPTIONS.find((item) => item.id === sortBy)?.label ?? sortBy} <span aria-hidden="true">×</span>
               </button>
             )}
@@ -895,6 +874,8 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
           <div className="py-20 text-center type-secondary" style={{ color: c.fgMuted }}>
             正在加载词卡…
           </div>
+        ) : loadError ? (
+          <EmptyState c={c} title="词卡加载失败" description="请检查网络后重试。" action={<Button c={c} onClick={() => setRetry(n => n+1)}>重试</Button>} />
         ) : filteredCards.length === 0 ? (
           <EmptyState
             c={c}

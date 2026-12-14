@@ -1,4 +1,4 @@
-import { searchText } from "../components/ui/searchText";
+import { matchesTerms, searchText } from "../components/ui/searchText";
 import { nextInQueue } from "../features/media/mobilePlayback";
 import SearchField from "../components/ui/SearchField";
 import { watchSleepMedia, releaseSleepMedia, sleepAfterTrack, setSleepTimer } from "../features/media/sleepTimer";
@@ -1049,7 +1049,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     if (!novelIndex) return null;
     const q = searchText(tocQuery);
     const volumes = q ? novelIndex.volumes.map(volume => ({...volume,
-      chapters:volume.chapters.filter(ch => searchText((ch.title + " " + ch.id)).includes(q)),
+      chapters:volume.chapters.filter(ch => matchesTerms(searchText(ch.title + " " + ch.id), q)),
     })).filter(volume => volume.chapters.length) : novelIndex.volumes;
     return (
       <nav aria-label="小说章节目录">

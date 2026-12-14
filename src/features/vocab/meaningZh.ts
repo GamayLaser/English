@@ -1,3 +1,4 @@
+import { contentFetch } from "../data/contentFetch";
 import type { VocabEntry } from "@shared/schemas";
 import { getEntryMode } from "./vocabStore";
 
@@ -9,7 +10,7 @@ const REV = "20261214-meaning-zh-reviewed-complete";
 export async function loadMeaningZhMap(): Promise<Record<string, string>> {
   if (mapCache) return mapCache;
   if (!mapPromise) {
-    mapPromise = fetch(`/vocab-data/meaning-zh.json?v=${REV}`)
+    mapPromise = contentFetch(`/vocab-data/meaning-zh.json?v=${REV}`)
       .then(async (res) => {
         if (!res.ok) return {};
         const data = (await res.json()) as Record<string, string>;

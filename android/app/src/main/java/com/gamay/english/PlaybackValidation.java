@@ -13,7 +13,7 @@ final class PlaybackValidation {
         try {
             URI uri = new URI(value);
             return !uri.isAbsolute() && uri.getRawAuthority() == null
-                && uri.getPath().matches("/(today|shows|podcasts|american-english|englishpod|reading)");
+                && uri.getPath().matches("/(today|shows|podcasts|american-english|englishpod|reading|articles)");
         } catch (Exception e) { return false; }
     }
     static boolean identity(String value) {
@@ -23,7 +23,7 @@ final class PlaybackValidation {
             URI uri = new URI(value);
             String path = uri.getPath();
             return !uri.isAbsolute() && uri.getRawAuthority() == null && uri.getQuery() == null && uri.getFragment() == null
-                && path.matches("/(novels|shows|podcasts|american-english|englishpod)/[^\\\\]+\\.(mp3|mp4|m4a|m4v|aac|wav|webm|mov)")
+                && (path.matches("/article-data/audio/ART[0-9]{4,}\\.mp3") || path.matches("/(novels|shows|podcasts|american-english|englishpod)/[^\\\\]+\\.(mp3|mp4|m4a|m4v|aac|wav|webm|mov)"))
                 && !path.contains("/../") && !path.contains("/./") && !path.contains("//") && !path.contains(".part");
         } catch (Exception e) { return false; }
     }
