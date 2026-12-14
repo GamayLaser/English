@@ -188,6 +188,10 @@ public class BackgroundPlaybackServiceTest {
             // Warm notification launches the Activity, but native retains sound until ready-page claim.
             MediaController controller = main(() -> new MediaController(context, BackgroundPlaybackService.current.mediaToken()));
             controller.getSessionActivity().send();
+            // send() returns before onResume. The audio was already paused on Home,
+            // so its paused flag alone cannot establish a foreground page.
+            await(() -> main(activity::hasWindowFocus)
+                && "true".equals(js(activity, "document.visibilityState==='visible'")));
             await(() -> "true".equals(js(activity, "_ciAudio.paused")));
             assertEquals("native", snapshot().getString("owner"));
             js(activity, "window.Capacitor.nativePromise('BackgroundPlayback','takeForeground',{sessionId:'ci-lifecycle'}).then(s=>{window._ciRestored=s;_ciAudio.currentTime=s.position;if(s.playing)_ciAudio.play()})");
