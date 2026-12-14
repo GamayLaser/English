@@ -1,3 +1,5 @@
+import { searchText } from "../components/ui/searchText";
+import { ResetFilters } from "../components/ui/SearchField";
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { useCadenceDismiss } from '../features/navigation/cadenceBackStack';
 import { Link } from 'react-router';
@@ -91,11 +93,11 @@ export default function DownloadsPage({ c }: { c: ThemeColors }) {
   const queueByKey = useMemo(() => new Map(queue.items.map(item => [normalizeRemoteKey(item.remoteUrl), item])), [queue.items]);
   const groups = catalog?.groups.filter(group => group.module === module) ?? [];
   const currentGroupId = groupId || (tab === 'add' ? groups[0]?.id ?? '' : '');
-  const query = search.trim().toLocaleLowerCase();
-  const filtered = catalogItems.filter(item => item.module === module && (!currentGroupId || item.groupId === currentGroupId) && (!query || item.title.toLocaleLowerCase().includes(query)));
+  const query = searchText(search);
+  const filtered = catalogItems.filter(item => item.module === module && (!currentGroupId || item.groupId === currentGroupId) && (!query || searchText(item.title).includes(query)));
   const eligible = eligibleDownloads(filtered, cachedKeys, queue.items);
   const chosen = selectedDownloads(eligible, selected);
-  const library = cached.filter(item => item.module === module && (!currentGroupId || byKey.get(normalizeRemoteKey(item.remotePath))?.groupId === currentGroupId) && (!query || item.title.toLocaleLowerCase().includes(query)));
+  const library = cached.filter(item => item.module === module && (!currentGroupId || byKey.get(normalizeRemoteKey(item.remotePath))?.groupId === currentGroupId) && (!query || searchText(item.title).includes(query)));
   const selectedCache = library.filter(item => selected.has(item.localPath));
   const work = queue.items.filter(item => item.status !== 'done' && item.status !== 'skipped');
   const pending = work.filter(item => item.status === 'pending').length;
@@ -128,7 +130,8 @@ export default function DownloadsPage({ c }: { c: ThemeColors }) {
   const filters = <div className="grid gap-3 sm:grid-cols-3">
     <SelectDropdown c={c} ariaLabel="内容类型" value={module} options={MODULES} onChange={value => { setModule(value as OfflineMediaModule); setGroupId(''); setSearch(''); resetSelection(); }} />
     <SelectDropdown c={c} ariaLabel="内容分组" value={currentGroupId} options={[...(tab === 'library' ? [{ value: '', label: '全部分组' }] : []), ...groups.map(group => ({ value: group.id, label: group.title }))]} onChange={value => { setGroupId(value); resetSelection(); }} searchable />
-    <SearchField c={c} label="搜索下载内容" placeholder="搜索标题" value={search} onChange={value => { setSearch(value); resetSelection(); }} />
+    <div className="flex items-center gap-1"><SearchField c={c} label="搜索下载内容" placeholder="搜索标题" value={search} onChange={value => { setSearch(value); resetSelection(); }} />
+      {(search || groupId) && <ResetFilters onClick={()=>{setGroupId("");setSearch("");resetSelection();}} />}</div>
   </div>;
   const more = (count: number) => count > limit && <EnglishButton c={c} variant="secondary" onClick={() => setLimit(value => value + PAGE_SIZE)}>加载更多（已显示 {Math.min(limit, count)} / {count}）</EnglishButton>;
 

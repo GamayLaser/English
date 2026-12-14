@@ -1,9 +1,13 @@
+import { searchText } from "../components/ui/searchText";
+import { useSavedView, useListPosition, useVisit } from "../features/navigation/studyHistory";
 import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { Button, Card, EmptyState, FilterChip, Modal, SearchField } from "../components/ui";
-import { CheckIcon } from "../components/ui/navigationIcons";
+import SelectDropdown from "../components/ui/SelectDropdown";
+import { ChoiceTabs } from "../components/ui/ChoiceTabs";
+import { ResetFilters } from "../components/ui/SearchField";
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { loadSentenceLearningStats } from "../features/english/learningStats";
 import { markTodayModule } from "../features/persistence/todayActivity";
@@ -31,16 +35,16 @@ const MODE_META: Record<
   { title: string; searchPlaceholder: string }
 > = {
   word: {
-    title: "单词词卡",
-    searchPlaceholder: "搜索英文单词、中文释义或例句…",
+    title: "单词",
+    searchPlaceholder: "搜索单词、释义或例句",
   },
   phrase: {
-    title: "词组搭配",
-    searchPlaceholder: "搜索英文词组、搭配或例句…",
+    title: "短语",
+    searchPlaceholder: "搜索短语、释义或例句",
   },
   sentence: {
-    title: "情景句子",
-    searchPlaceholder: "搜索英文句子、中文翻译或情境…",
+    title: "句子",
+    searchPlaceholder: "搜索句子、翻译或情境",
   },
 };
 
@@ -156,152 +160,14 @@ function CategoryDropdown({
   groups: CategoryOptionGroup[];
   onChange: (value: string) => void;
 }) {
-  const [open, setOpen] = useState(false);
-  const [query, setQuery] = useState("");
-  const rootRef = useRef<HTMLDivElement | null>(null);
-
-  useCadenceDismiss(open, () => setOpen(false));
-
-  useEffect(() => {
-    if (!open) return;
-    const onPointerDown = (event: PointerEvent) => {
-      if (rootRef.current && !rootRef.current.contains(event.target as Node)) setOpen(false);
-    };
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setOpen(false);
-    };
-    document.addEventListener("pointerdown", onPointerDown);
-    document.addEventListener("keydown", onKeyDown);
-    return () => {
-      document.removeEventListener("pointerdown", onPointerDown);
-      document.removeEventListener("keydown", onKeyDown);
-    };
-  }, [open]);
-
-  const selected = groups.flatMap((group) => group.options).find((option) => option.value === value);
-  const q = query.trim().toLowerCase();
-  const shownGroups = groups
-    .map((group) => ({
-      label: group.label,
-      options: group.options.filter(
-        (option) => !q || option.label.toLowerCase().includes(q) || option.value.toLowerCase().includes(q),
-      ),
-    }))
-    .filter((group) => group.options.length > 0);
-
-  const choose = (next: string) => {
-    onChange(next);
-    setOpen(false);
-    setQuery("");
-  };
-
-  return (
-    <div ref={rootRef} className="relative">
-      <button
-        type="button"
-        aria-haspopup="listbox"
-        aria-expanded={open}
-        aria-controls="vocab-category-list"
-        onClick={() => setOpen((prev) => !prev)}
-        className="flex h-10 w-full items-center justify-between gap-2 rounded-xl border px-3 text-[13px] font-medium cursor-pointer transition-all outline-none sm:w-[228px]"
-        style={{
-          background: value !== allValue || open ? c.card : c.inputBg,
-          borderColor: open || value !== allValue ? c.accent : c.inputBorder,
-          color: value !== allValue ? c.accent : c.fg,
-          boxShadow: open ? `0 0 0 3px ${c.accentDim}` : undefined,
-        }}
-      >
-        <span className="flex items-center gap-2 min-w-0">
-          <svg
-            width="14"
-            height="14"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            className="shrink-0 opacity-75"
-          >
-            <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
-          </svg>
-          <span className="truncate">{selected?.label ?? allLabel}</span>
-        </span>
-        <svg
-          width="14"
-          height="14"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2.3"
-          className={`shrink-0 opacity-75 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
-        >
-          <polyline points="6 9 12 15 18 9" />
-        </svg>
-      </button>
-
-      {open && (
-        <div
-          className="absolute left-0 sm:left-auto sm:right-0 top-[calc(100%+6px)] z-50 w-full sm:w-[320px] rounded-2xl border p-2 zen-card"
-          style={{ background: c.card, borderColor: c.border, boxShadow: "0 18px 40px -16px rgba(15,23,42,0.35)" }}
-        >
-          <div className="px-1 pb-2">
-            <input
-              autoFocus
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              placeholder="搜索分类…"
-              aria-label="搜索分类"
-              className="h-8 w-full rounded-lg border px-2.5 text-xs outline-none"
-              style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
-            />
-          </div>
-          <div id="vocab-category-list" role="listbox" aria-label="词汇分类" className="max-h-[280px] overflow-y-auto zen-no-scrollbar">
-            <button
-              type="button"
-              role="option"
-              aria-selected={value === allValue}
-              onClick={() => choose(allValue)}
-              className="mb-1 flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-left text-[13px] font-medium cursor-pointer"
-              style={{ background: value === allValue ? c.accentDim : "transparent", color: value === allValue ? c.accent : c.fg }}
-            >
-              <span>{allLabel}</span>
-              {value === allValue && <CheckIcon size={13} />}
-            </button>
-            {shownGroups.map((group) => (
-              <div key={group.label} className="px-1 pb-1.5">
-                <p className="px-2 py-1 text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>
-                  {group.label}
-                </p>
-                {group.options.map((option) => (
-                  <button
-                    key={option.value}
-                    type="button"
-                    role="option"
-                    aria-selected={value === option.value}
-                    onClick={() => choose(option.value)}
-                    className="flex w-full items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-left text-[13px] cursor-pointer transition-colors"
-                    style={{
-                      background: value === option.value ? c.accentDim : "transparent",
-                      color: value === option.value ? c.accent : c.fg,
-                    }}
-                  >
-                    <span className="truncate">{option.label}</span>
-                    {option.count !== undefined && (
-                      <span className="zen-tnum shrink-0 text-xs opacity-60">{option.count}</span>
-                    )}
-                  </button>
-                ))}
-              </div>
-            ))}
-            {shownGroups.length === 0 && (
-              <p className="px-2 py-4 text-center text-xs" style={{ color: c.fgMuted }}>没有匹配的分类</p>
-            )}
-          </div>
-        </div>
-      )}
-    </div>
-  );
+  return <SelectDropdown c={c} value={value} onChange={onChange}
+    ariaLabel={allValue ? "选择主题" : "选择情境"} searchable searchPlaceholder="搜索分类…"
+    align="right" className="w-full sm:w-[228px]" options={[
+      {value:allValue,label:allLabel},
+      ...groups.flatMap(group => group.options.map(option=>({
+        ...option, group:group.label, hint:option.count?.toString(), keywords:option.value,
+      }))),
+    ]} />;
 }
 
 function SpeakerSvg({ size = 16 }: { size?: number }) {
@@ -548,7 +414,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const [loading, setLoading] = useState(true);
   const [cdnBaseUrl, setCdnBaseUrl] = useState("");
 
-  const [currentCategory, setCurrentCategory] = useState<string>("all");
+  const [currentCategory, setCurrentCategory] = useSavedView<string>(mode + ":currentCategory", mode === "sentence" ? "sentences" : "all");
   const [sentenceStats, setSentenceStats] = useState(() =>
     mode === "sentence" ? loadSentenceLearningStats() : {},
   );
@@ -560,15 +426,15 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     window.addEventListener("workspace:stats-updated", refresh);
     return () => window.removeEventListener("workspace:stats-updated", refresh);
   }, [mode]);
-  const [searchQuery, setSearchQuery] = useState("");
+  const [searchQuery, setSearchQuery] = useSavedView(mode + ":searchQuery", "");
   const deferredSearchQuery = useDeferredValue(searchQuery);
-  const [sentenceTopic, setSentenceTopic] = useState("");
-  const [activeFilter, setActiveFilter] = useState("all");
-  const [difficultyFilter, setDifficultyFilter] = useState<(typeof DIFFICULTY_FILTERS)[number]["id"]>("all");
+  const [sentenceTopic, setSentenceTopic] = useSavedView(mode + ":sentenceTopic", "");
+  const [activeFilter, setActiveFilter] = useSavedView(mode + ":activeFilter", "all");
+  const [difficultyFilter, setDifficultyFilter] = useSavedView<(typeof DIFFICULTY_FILTERS)[number]["id"]>(mode + ":difficultyFilter", "all");
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
-  const [showSentenceZh, setShowSentenceZh] = useState(false);
+  const [showSentenceZh, setShowSentenceZh] = useSavedView(mode + ":showSentenceZh", false);
   useCadenceDismiss(mobileFilterOpen, () => setMobileFilterOpen(false));
-  const [visibleLimit, setVisibleLimit] = useState(PAGE_BATCH_SIZE);
+  const [visibleLimit, setVisibleLimit] = useSavedView(mode + ":visibleLimit", PAGE_BATCH_SIZE);
   const loadMoreRef = useRef<HTMLDivElement | null>(null);
 
   const initial = useMemo(() => loadVocabProgress(), []);
@@ -585,20 +451,19 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
     loadVocabIndex().then(setCategories).catch(() => undefined);
   }, []);
 
-  useEffect(() => {
+  useVisit("/" + mode + "s", ({word:"单词",phrase:"短语",sentence:"句子"})[mode]);
+  useListPosition(mode, !loading && entries.length > 0);
+  const filterMounted = useRef(false);
+  const defaultCategory = mode === "sentence" ? "sentences" : "all";
+  const filterCount = [activeFilter !== "all", difficultyFilter !== "all", !!sentenceTopic, currentCategory !== defaultCategory].filter(Boolean).length;
+  function resetFilters() {
+    setSearchQuery("");
     setActiveFilter("all");
     setDifficultyFilter("all");
-    setSearchQuery("");
+    setCurrentCategory(defaultCategory);
     setSentenceTopic("");
     setVisibleLimit(PAGE_BATCH_SIZE);
-    if (!categories.length) return;
-    if (mode === "sentence") {
-      const sentenceCat = categories.find((cat) => cat.group === "sentence");
-      if (sentenceCat) setCurrentCategory(sentenceCat.id);
-    } else {
-      setCurrentCategory("all");
-    }
-  }, [mode, categories]);
+  }
 
   useEffect(() => {
     if (!categories.length) return;
@@ -700,7 +565,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   );
 
   const filteredCards = useMemo(() => {
-    const q = deferredSearchQuery.trim().toLowerCase();
+    const q = searchText(deferredSearchQuery);
     return entries.filter((item) => {
       if (getEntryMode(item) !== mode) return false;
       if (mode === "sentence" && sentenceTopic && item.topic !== sentenceTopic) return false;
@@ -716,18 +581,19 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
 
       if (!q) return true;
       return (
-        item.word.toLowerCase().includes(q) ||
-        item.definition.toLowerCase().includes(q) ||
-        getSentenceTranslation(item).toLowerCase().includes(q) ||
-        (item.topic || "").toLowerCase().includes(q) ||
-        (item.sentence || "").toLowerCase().includes(q) ||
-        (item.pattern || "").toLowerCase().includes(q)
+        searchText(item.word).includes(q) ||
+        searchText(item.definition).includes(q) ||
+        searchText(getSentenceTranslation(item)).includes(q) ||
+        searchText((item.topic || "")).includes(q) ||
+        searchText((item.sentence || "")).includes(q) ||
+        searchText((item.pattern || "")).includes(q)
       );
     });
   }, [entries, mode, sentenceTopic, activeFilter, difficultyFilter, bookmarked, mastered, deferredSearchQuery]);
 
   useEffect(() => {
-    setVisibleLimit(PAGE_BATCH_SIZE);
+    if (filterMounted.current) setVisibleLimit(PAGE_BATCH_SIZE);
+    filterMounted.current = true;
   }, [mode, currentCategory, activeFilter, difficultyFilter, deferredSearchQuery, sentenceTopic]);
 
   const visibleCards = useMemo(
@@ -868,7 +734,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                   value={searchQuery}
                   onChange={setSearchQuery}
                   placeholder={meta.searchPlaceholder}
-                  label={meta.title}
+                  label={"搜索" + meta.title}
                 />
               </div>
               <div className="shrink-0">
@@ -894,24 +760,9 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
               </div>
             </div>
             {mode === "sentence" && categories.filter((cat) => cat.group === "sentence").length > 1 && (
-              <div className="flex flex-wrap items-center gap-1.5 pt-0.5" role="tablist" aria-label="句子库切换">
-                {categories
-                  .filter((cat) => cat.group === "sentence")
-                  .map((cat) => (
-                    <FilterChip
-                      key={cat.id}
-                      c={c}
-                      active={currentCategory === cat.id}
-                      onClick={() => {
-                        setCurrentCategory(cat.id);
-                        setSentenceTopic("");
-                        setVisibleLimit(PAGE_BATCH_SIZE);
-                      }}
-                    >
-                      {cat.nameZh || cat.nameEn} ({cat.count})
-                    </FilterChip>
-                  ))}
-              </div>
+              <ChoiceTabs ariaLabel="句子库切换" value={currentCategory}
+                tabs={categories.filter(cat=>cat.group==="sentence").map(cat=>({id:cat.id,label:(cat.nameZh || cat.nameEn) + " " + cat.count}))}
+                onChange={id=>{setCurrentCategory(id);setSentenceTopic("");setVisibleLimit(PAGE_BATCH_SIZE);}} />
             )}
           </div>
         </Card>
@@ -958,62 +809,37 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
             <Button
               c={c}
               variant="secondary"
-              className="!h-8 !min-h-0 px-2.5 text-sm md:hidden"
+              className="min-h-11 px-3 text-sm md:hidden"
               onClick={() => setMobileFilterOpen(true)}
               aria-haspopup="dialog"
               aria-expanded={mobileFilterOpen}
             >
-              筛选
+              筛选{filterCount ? " · " + filterCount : ""}
             </Button>
-            {(searchQuery || activeFilter !== "all" || difficultyFilter !== "all" || sentenceTopic || showSentenceZh) && (
-              <Button
-                c={c}
-                variant="ghost"
-                className="hidden md:inline-flex"
-                onClick={() => {
-                  setSearchQuery("");
-                  setActiveFilter("all");
-                  setDifficultyFilter("all");
-                  setSentenceTopic("");
-                  setShowSentenceZh(false);
-                }}
-              >
-                重置筛选
-              </Button>
-            )}
+            {(filterCount > 0 || searchQuery) && <ResetFilters onClick={resetFilters} />}
           </div>
         </div>
 
         {/* Active filters as removable chips */}
-        {(searchQuery || activeFilter !== "all" || difficultyFilter !== "all" || sentenceTopic || (mode === "sentence" && showSentenceZh) || currentCategory !== "all") && (
+        {(activeFilter !== "all" || difficultyFilter !== "all" || sentenceTopic || (mode === "sentence" && showSentenceZh)) && (
           <div className="flex flex-wrap items-center gap-1.5 px-0.5" aria-label="当前筛选">
-            {searchQuery && (
-              <button type="button" className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setSearchQuery("")}>
-                搜索「{searchQuery}」 <span aria-hidden="true">×</span>
-              </button>
-            )}
-            {currentCategory !== "all" && (
-              <button type="button" className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setCurrentCategory("all")}>
-                {categories.find((cat) => cat.id === currentCategory)?.nameZh || categories.find((cat) => cat.id === currentCategory)?.nameEn || currentCategory} <span aria-hidden="true">×</span>
-              </button>
-            )}
             {activeFilter !== "all" && (
-              <button type="button" className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setActiveFilter("all")}>
+              <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setActiveFilter("all")}>
                 {STATUS_FILTERS.find((item) => item.id === activeFilter)?.label ?? activeFilter} <span aria-hidden="true">×</span>
               </button>
             )}
             {difficultyFilter !== "all" && (
-              <button type="button" className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setDifficultyFilter("all")}>
+              <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setDifficultyFilter("all")}>
                 {DIFFICULTY_FILTERS.find((item) => item.id === difficultyFilter)?.label ?? difficultyFilter} <span aria-hidden="true">×</span>
               </button>
             )}
             {sentenceTopic && (
-              <button type="button" className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setSentenceTopic("")}>
+              <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setSentenceTopic("")}>
                 {sentenceTopic} <span aria-hidden="true">×</span>
               </button>
             )}
             {mode === "sentence" && showSentenceZh && (
-              <button type="button" className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setShowSentenceZh(false)}>
+              <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setShowSentenceZh(false)}>
                 显示中文 <span aria-hidden="true">×</span>
               </button>
             )}
@@ -1034,12 +860,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
               <Button
                 c={c}
                 variant="secondary"
-                onClick={() => {
-                  setSearchQuery("");
-                  setActiveFilter("all");
-                  setDifficultyFilter("all");
-                  setSentenceTopic("");
-                }}
+                onClick={resetFilters}
               >
                 查看全部
               </Button>
@@ -1162,16 +983,12 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                   c={c}
                   variant="ghost"
                   className="flex-1 min-h-11"
-                  onClick={() => {
-                    setActiveFilter("all");
-                    setDifficultyFilter("all");
-                    setShowSentenceZh(false);
-                  }}
+                  onClick={resetFilters}
                 >
-                  清除条件
+                  重置筛选
                 </Button>
                 <Button c={c} variant="primary" className="flex-1 min-h-11" onClick={() => setMobileFilterOpen(false)}>
-                  查看结果
+                  查看 {filteredCards.length} 张
                 </Button>
               </div>
             </div>

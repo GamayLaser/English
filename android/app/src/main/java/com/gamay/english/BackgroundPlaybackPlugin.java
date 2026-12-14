@@ -59,6 +59,9 @@ public class BackgroundPlaybackPlugin extends Plugin {
             return service.startNative(call.getData());
         });
     }
+    @PluginMethod public void setSleepTimer(PluginCall call) {
+        invoke(call, () -> service.setSleepTimer(call.getData().optLong("deadline", 0), call.getData().optBoolean("atEnd", false)));
+    }
     @PluginMethod public void control(PluginCall call) {
         invoke(call, () -> service.control(call.getData()));
     }

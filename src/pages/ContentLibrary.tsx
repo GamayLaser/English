@@ -1,3 +1,5 @@
+import { searchText } from "../components/ui/searchText";
+import { useSavedView } from "../features/navigation/studyHistory";
 import { useEffect, useRef, useState } from "react"
 import { EnglishLoadMore } from "../components/english/EnglishUi"
 import { useCourseLesson } from "../features/americanEnglish/useCourse"
@@ -284,7 +286,7 @@ function SentenceContent({ c }: { c: ThemeColors }) {
   const [sentences, setSentences] = useState(loadSentenceLibrary)
   const [visibleCount, setVisibleCount] = useState(24)
 
-  const [query, setQuery] = useState("")
+  const [query, setQuery] = useSavedView("library:sentences","")
 
   const [message, setMessage] = useState("")
 
@@ -292,11 +294,10 @@ function SentenceContent({ c }: { c: ThemeColors }) {
 
   const stats = loadSentenceLearningStats()
 
-  const visible = query.trim()
+  const needle = searchText(query)
+  const visible = needle
     ? sentences.filter((item) =>
-        `${item.en} ${item.zh}`
-          .toLocaleLowerCase()
-          .includes(query.trim().toLocaleLowerCase()),
+        searchText(`${item.en} ${item.zh}`).includes(needle),
       )
     : sentences
 
@@ -426,17 +427,16 @@ function ArticleContent({ c }: { c: ThemeColors }) {
 
   const [selected, setSelected] = useState<ReadingArticle | null>(null)
 
-  const [query, setQuery] = useState("")
+  const [query, setQuery] = useSavedView("library:articles","")
 
   const [message, setMessage] = useState("")
 
   const inputRef = useRef<HTMLInputElement>(null)
 
-  const visible = query.trim()
+  const needle = searchText(query)
+  const visible = needle
     ? articles.filter((item) =>
-        `${item.title} ${item.content}`
-          .toLocaleLowerCase()
-          .includes(query.trim().toLocaleLowerCase()),
+        searchText(`${item.title} ${item.content}`).includes(needle),
       )
     : articles
 

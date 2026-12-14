@@ -1,4 +1,4 @@
-export const READING_FONT_FAMILY = "var(--font-reading)";
+export const READING_FONT_FAMILY = "var(--reader-typeface, var(--font-reading))";
 
 export const READING_FONT_SIZES = [
   { label: "小", size: 20, lineHeight: 1.82, zhSize: 13, zhLineHeight: 1.6 },

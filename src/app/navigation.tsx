@@ -8,9 +8,10 @@ export type NavItem = { to: string; label: string; icon: ReactNode; androidOnly?
 const MINE_BASE_ITEMS: NavItem[] = [
   { to: "/updates", label: "检查更新", icon: ICONS.reports, androidOnly: true },
   { to: "/downloads", label: "离线下载", icon: ICONS.listening, androidOnly: true },
-  { to: "/chunks", label: "我的收藏", icon: ICONS.chunks },
-  { to: "/wrongbook", label: "错题", icon: ICONS.wrongbook },
-  { to: "/reports", label: "报告", icon: ICONS.reports },
+  { to: "/chunks", label: "收藏夹", icon: ICONS.chunks },
+  { to: "/wrongbook", label: "错题本", icon: ICONS.wrongbook },
+  { to: "/reports", label: "学习报告", icon: ICONS.reports },
+  { to: "/preferences", label: "学习偏好", icon: ICONS.library },
 ];
 
 export type NavGroup = { title: string; icon: ReactNode; items: NavItem[] };
@@ -25,12 +26,12 @@ const NAV_GROUPS: NavGroup[] = [
     ],
   },
   {
-    title: "赖世雄",
+    title: "赖世雄美语",
     icon: ICONS.listening,
-    items: [{ to: "/american-english", label: "赖世雄", icon: ICONS.listening }],
+    items: [{ to: "/american-english", label: "赖世雄美语", icon: ICONS.listening }],
   },
   {
-    title: "词汇",
+    title: "词句",
     icon: ICONS.word,
     items: [
       { to: "/words", label: "单词", icon: ICONS.word },
@@ -42,14 +43,14 @@ const NAV_GROUPS: NavGroup[] = [
     title: "视听",
     icon: ICONS.reading,
     items: [
-      { to: "/reading", label: "小说", icon: ICONS.reading },
-      { to: "/shows", label: "影视", icon: ICONS.shows },
-      { to: "/podcasts", label: "播客", icon: ICONS.podcasts },
       { to: "/englishpod", label: "EnglishPod", icon: ICONS.listening },
+      { to: "/reading", label: "有声小说", icon: ICONS.reading },
+      { to: "/podcasts", label: "英语播客", icon: ICONS.podcasts },
+      { to: "/shows", label: "影视精听", icon: ICONS.shows },
     ],
   },
   {
-    title: "训练",
+    title: "练习",
     icon: ICONS.train,
     items: [
       { to: "/practice", label: "翻译", icon: ICONS.practice },
@@ -77,8 +78,8 @@ export function navigationFor(user: UserProfile | null | undefined, android: boo
       ? personalItems(user, android)
       : group.items.filter(item => !user || canAccessPath(user, item.to)),
   })).filter(group => group.items.length > 0);
-  const media = desktop.filter(group => group.title === "赖世雄" || group.title === "视听");
-  const mobile = ["今日", "词汇", "视听", "训练", "我的"].flatMap(title => {
+  const media = desktop.filter(group => group.title === "赖世雄美语" || group.title === "视听");
+  const mobile = ["今日", "词句", "视听", "练习", "我的"].flatMap(title => {
     if (title === "视听") return media.length
       ? [{ title, icon: ICONS.listening, items: media.flatMap(group => group.items) }]
       : [];

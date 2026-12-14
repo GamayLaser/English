@@ -5,6 +5,9 @@ import type { VocabEntry } from "@shared/schemas";
 import { VocabLinkedText } from "../english/VocabCardPopover";
 import { MEDIA_SHORTCUT_HINT } from "../../features/media/mediaKeys";
 import { DUAL_GAP_TARGET, type SpreadLayoutState } from "../../features/reading/dualPageSpread";
+import { SleepButton } from "../../features/media/SleepButton";
+import { savedView, saveView } from "../../features/navigation/studyHistory";
+import { BackButton } from "../ui/BackButton";
 import { BILINGUAL_ZH_CLASS, READING_FONT_FAMILY } from "../../features/reading/typography";
 import { buildAnnotatedSegments, type MediaAnnotation } from "../../features/reading/mediaAnnotations";
 import type { VocabMatcher, VocabToken } from "../../features/vocab/vocabMatcher";
@@ -34,8 +37,8 @@ export function ReaderStage({
     <div
       className={
         immersive
-          ? "fixed inset-0 z-40 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 py-1.5 sm:px-2 sm:py-2.5 lg:px-2 lg:py-3"
-          : `zen-page-enter -mx-3 -my-3 sm:-mx-4 sm:-my-4 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 sm:px-2 md:-mx-7 md:-my-6 md:px-2.5 h-[calc(100dvh-3.5rem)] py-1.5 sm:py-2.5`
+          ? "reader-screen fixed inset-0 z-40 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 py-1.5 sm:px-2 sm:py-2.5 lg:px-2 lg:py-3"
+          : `reader-screen zen-page-enter -mx-3 -my-3 sm:-mx-4 sm:-my-4 flex min-h-0 items-stretch justify-center overflow-hidden px-0.5 sm:px-2 md:-mx-7 md:-my-6 md:px-2.5 h-[calc(100dvh-3.5rem)] py-1.5 sm:py-2.5`
       }
       style={immersive ? { background: "var(--bg-canvas)" } : undefined}
     >
@@ -94,7 +97,7 @@ export function ReaderBook({
       {before}
       <div
         className={dualSpreadActive ? "h-full flex flex-col zen-book-cover" : "h-full flex flex-col overflow-hidden rounded-2xl zen-paper"}
-        style={dualSpreadActive ? undefined : { boxShadow: "var(--shadow-book)", background: c.card, border: `1px solid ${c.border}` }}
+        style={dualSpreadActive ? undefined : { boxShadow: "var(--shadow-book)", background: "var(--bg-paper)", border: `1px solid ${c.border}` }}
       >
         <div className={dualSpreadActive ? "h-full flex flex-col overflow-hidden zen-book-pages" : "h-full flex flex-col overflow-hidden"}>
           {dualSpreadActive && (
@@ -179,14 +182,10 @@ export function ReaderHeader({
 }) {
   return (
     <header
-      className={`text-center ${compact ? "border-b pb-3.5 mb-4" : immersive ? "mb-4" : "border-b pb-5 mb-6"}`}
+      className={`relative text-center ${!immersive ? "max-lg:px-10" : ""} ${compact ? "border-b pb-3.5 mb-4" : immersive ? "mb-4" : "border-b pb-5 mb-6"}`}
       style={{ borderColor: c.borderSub, breakAfter: "avoid" }}
     >
-      {!compact && !immersive && (
-        <p className="text-xs font-semibold tracking-[0.2em] uppercase" style={{ color: c.accent }}>
-          {eyebrow}
-        </p>
-      )}
+      {!immersive && <BackButton reader />}
       <h1
         className={`${compact ? "text-xl" : immersive ? "text-xl sm:text-2xl" : "mt-2 text-2xl"} font-bold tracking-tight`}
         style={{ color: c.fg, fontFamily: READING_FONT_FAMILY }}
@@ -391,7 +390,7 @@ export function ReaderToolButton({
       disabled={disabled}
       onClick={onClick}
       title={label.includes("×") ? MEDIA_SHORTCUT_HINT : undefined}
-      className="zen-tool-chip w-full shrink-0 whitespace-nowrap min-h-8 rounded-[10px] px-2.5 text-[12px] font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40"
+      className="zen-tool-chip w-full shrink-0 whitespace-nowrap min-h-10 lg:min-h-8 rounded-[10px] px-2.5 text-[12px] font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40"
       style={active ? { background: c.accentDim, color: c.accent } : { background: c.inputBg, color: c.fgSub }}
     >
       {label}
@@ -408,6 +407,7 @@ export function ReaderToolDivider({ c }: { c: ThemeColors }) {
  * PC 端默认右侧悬浮条（可收起）；移动端与收起态贴右边沿显示细竖条，点开弹出紧凑竖排面板。
  */
 export function ReaderToolDock({
+  resumeFollow,
   c,
   drawerOpen,
   onDrawerOpenChange,
@@ -416,6 +416,7 @@ export function ReaderToolDock({
   children,
 }: {
   c: ThemeColors;
+  resumeFollow?: () => void;
   drawerOpen: boolean;
   onDrawerOpenChange: (open: boolean) => void;
   drawerRef: RefObject<HTMLDivElement | null>;
@@ -423,6 +424,8 @@ export function ReaderToolDock({
   children: ReactNode;
 }) {
   const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
+  const [dockY,setDockY] = useState(() => savedView("dock-y",50));
+  const drag = useRef({origin:0, moved:false, y:50});
 
   useEffect(() => {
     if (!drawerOpen) return;
@@ -447,17 +450,19 @@ export function ReaderToolDock({
 
   return createPortal(
     <>
+      {resumeFollow && <button type="button" className="fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] left-1/2 z-40 min-h-10 -translate-x-1/2 rounded-full bg-accent px-4 text-sm text-[var(--accent-on-primary)] shadow-md" onClick={resumeFollow}>回到当前句 ↓</button>}
       {!pcDockCollapsed && (
         <aside
           aria-label="页面阅读与播放工具"
-          className="hidden lg:flex fixed right-3 top-1/2 -translate-y-1/2 z-[45] w-[92px] max-h-[calc(100vh-32px)] overflow-y-auto zen-no-scrollbar flex-col gap-1.5 rounded-2xl p-1.5 zen-card zen-glass"
+          className="hidden lg:flex fixed right-3 top-1/2 -translate-y-1/2 z-[45] w-[92px] max-h-[calc(100dvh-32px)] overflow-y-auto zen-no-scrollbar flex-col gap-1.5 rounded-2xl p-1.5 zen-card zen-glass"
         >
           {children}
+          <SleepButton />
           <button
             type="button"
             onClick={() => setPcDockCollapsed(true)}
             aria-label="收起右侧工具栏"
-            className="text-[11px] py-0.5 rounded-lg opacity-60 hover:opacity-100 cursor-pointer"
+            className="text-xs min-h-9 rounded-lg opacity-70 hover:opacity-100 cursor-pointer"
             style={{ color: c.fgMuted }}
           >
             收起 ›
@@ -467,15 +472,17 @@ export function ReaderToolDock({
 
       <div
         ref={drawerRef}
+        style={{top:drawerOpen?"50%":dockY+"%"}}
         className={`fixed right-0 top-1/2 -translate-y-1/2 z-[45] ${pcDockCollapsed ? "" : "lg:hidden"}`}
       >
         {drawerOpen ? (
-          <div className="mr-2 w-[96px] max-h-[calc(100vh-32px)] overflow-y-auto zen-no-scrollbar flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass">
+          <div className="mr-2 w-[96px] max-h-[calc(100dvh-32px)] overflow-y-auto zen-no-scrollbar flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass">
             {children}
+            <SleepButton />
             <button
               type="button"
               onClick={() => onDrawerOpenChange(false)}
-              className="text-[11px] py-0.5 rounded-lg opacity-60 hover:opacity-100 cursor-pointer"
+              className="text-xs min-h-9 rounded-lg opacity-70 hover:opacity-100 cursor-pointer"
               style={{ color: c.fgMuted }}
             >
               收起 ›
@@ -485,11 +492,20 @@ export function ReaderToolDock({
           <button
             type="button"
             onClick={() => {
+              if (drag.current.moved) { drag.current.moved=false; return; }
               if (pcDockCollapsed) setPcDockCollapsed(false);
               else onDrawerOpenChange(true);
             }}
+            onPointerDown={e=>{drag.current={origin:e.clientY,moved:false,y:dockY}; e.currentTarget.setPointerCapture(e.pointerId);}}
+            onPointerMove={e=>{
+              if (!e.currentTarget.hasPointerCapture(e.pointerId) || Math.abs(e.clientY-drag.current.origin)<5) return;
+              drag.current.moved=true;
+              drag.current.y=Math.max(12,Math.min(88,e.clientY/innerHeight*100));
+              setDockY(drag.current.y);
+            }}
+            onPointerUp={()=>{ if (drag.current.moved) saveView("dock-y",drag.current.y); }}
             aria-label="展开工具栏"
-            className="w-3 sm:w-3.5 h-16 rounded-l-md flex items-center justify-center shadow-md cursor-pointer opacity-90 hover:opacity-100 transition-opacity"
+            className="touch-none w-4 h-16 before:absolute before:inset-y-0 before:-left-3 before:right-0 rounded-l-md flex items-center justify-center shadow-md cursor-pointer opacity-90 hover:opacity-100 transition-opacity"
             style={{ background: c.accent, color: c.accentFg }}
           >
             <span className="w-0.5 h-7 rounded-full bg-white/85" />

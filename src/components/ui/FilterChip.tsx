@@ -14,6 +14,7 @@ export default function FilterChip({
   return (
     <button
       type="button"
+      aria-pressed={active}
       {...props}
       className={`${filterChipClassName(compact)} ${className}`}
       style={{ ...filterChipStyle(active, c), ...style }}

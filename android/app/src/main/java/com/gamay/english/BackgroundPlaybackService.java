@@ -34,6 +34,51 @@ public class BackgroundPlaybackService extends Service {
     private String pendingHandoff;
     private PowerManager.WakeLock wakeLock;
     private boolean loopRestarting;
+    // The service outlives the WebView. Use elapsed time so pausing playback
+    // or changing tracks cannot restart a wall-clock countdown.
+    private long sleepAt;
+    private boolean sleepAtEnd;
+    private boolean fading;
+    JSONObject setSleepTimer(long deadline, boolean atEnd) {
+        long remaining = deadline - System.currentTimeMillis();
+        if (remaining > 3600000L || deadline < 0) throw new IllegalArgumentException("sleep deadline");
+        sleepAt = deadline == 0 ? 0 : SystemClock.elapsedRealtime() + Math.max(0L, remaining);
+        sleepAtEnd = atEnd;
+        if (player != null && fading) player.setVolume(1f);
+        fading = false;
+        return new JSONObject();
+    }
+    private boolean timerDue() {
+        return sleepAt != 0 && SystemClock.elapsedRealtime() >= sleepAt;
+    }
+    private void expireTimer() {
+        sleepAt = 0;
+        sleepAtEnd = false;
+        if (player != null && nativeOwner()) {
+            player.pause();
+            player.setVolume(1f);
+            snapshotPlayer();
+            put(state, "playing", false);
+            publish();
+        }
+        fading = false;
+        BackgroundPlaybackPlugin plugin = bridge.get();
+        if (plugin != null) plugin.emit("sleepExpired", new JSONObject());
+    }
+    private void updateTimer() {
+        if (sleepAt == 0 && !sleepAtEnd) return;
+        if (timerDue()) { expireTimer(); return; }
+        if (!nativeOwner() || player == null) return;
+        long remaining = sleepAt - SystemClock.elapsedRealtime();
+        if (sleepAtEnd) {
+            if (player.getDuration() <= 0) return;
+            remaining = (long)((player.getDuration() - player.getCurrentPosition()) / player.getPlaybackParameters().speed);
+        }
+        if (remaining <= 10000 || fading) {
+            player.setVolume(Math.max(0f, Math.min(1f, remaining / 10000f)));
+            fading = remaining <= 10000;
+        }
+    }
     private void diagnose(String event) {
         if (player == null) return;
         android.util.Log.i("CadencePlayback", event + " owner=" + state.optString("owner")
@@ -120,6 +165,7 @@ public class BackgroundPlaybackService extends Service {
     private final Runnable tick = new Runnable() {
         private long nextProgress;
         @Override public void run() {
+            updateTimer();
             boolean advancing = nativeOwner() && player != null && player.isPlaying();
             if (advancing) {
                 applyLoop();
@@ -230,6 +276,7 @@ public class BackgroundPlaybackService extends Service {
                     if (player != ownedPlayer || changing || !nativeOwner()) return;
                     if (status != Player.STATE_ENDED) return;
                     if (state.optJSONObject("loop") == null) put(state, "completedId", item().optString("id"));
+                    if (sleepAtEnd || timerDue()) { expireTimer(); return; }
                     if (state.optJSONObject("loop") != null) { player.seekTo((long)(state.optJSONObject("loop").optDouble("start") * 1000)); player.play(); }
                     else if (state.optBoolean("autoAdvance", false) && state.optInt("index") + 1 < state.optJSONArray("items").length()) { put(state, "playing", true); move(1); }
                     else { put(state, "playing", false); publish(); }
@@ -247,8 +294,9 @@ public class BackgroundPlaybackService extends Service {
         changing = true; boolean play = state.optBoolean("playing");
         JSONObject loop = state.optJSONObject("loop");
         if (loop != null && (state.optDouble("position") < loop.optDouble("start") || state.optDouble("position") >= loop.optDouble("end"))) put(state, "position", loop.optDouble("start"));
+        if (timerDue()) { play = false; expireTimer(); }
         player.setMediaItem(MediaItem.fromUri(item().optString("uri")), (long)(state.optDouble("position") * 1000));
-        player.setPlaybackSpeed((float)state.optDouble("rate", 1)); player.setVolume(1f); player.prepare(); player.setPlayWhenReady(play); changing = false;
+        player.setPlaybackSpeed((float)state.optDouble("rate", 1)); player.setVolume(1f); if (sleepAt != 0) updateTimer(); player.prepare(); player.setPlayWhenReady(play); changing = false;
     }
     JSONObject take(String id) {
         if (active() && state.optString("sessionId").equals(id) && nativeOwner()) { snapshotPlayer(); releasePlayer(); put(state, "owner", "web"); state.remove("buffering"); publish(); }
@@ -317,6 +365,7 @@ public class BackgroundPlaybackService extends Service {
         if (id != null && !id.equals(state.optString("sessionId"))) return snapshot();
         if (!active()) return snapshot();
         String endedSessionId = state.optString("sessionId");
+        setSleepTimer(0, false);
         releasePlayer(); state = idle(); put(state, "endedSessionId", endedSessionId); publish(); stopSelf(); return snapshot();
     }
     private void syncWakeLock() {

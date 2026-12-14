@@ -1,3 +1,10 @@
+import { searchText } from "../components/ui/searchText";
+import { nextInQueue } from "../features/media/mobilePlayback";
+import SearchField from "../components/ui/SearchField";
+import { watchSleepMedia, releaseSleepMedia, sleepAfterTrack, setSleepTimer } from "../features/media/sleepTimer";
+import { BackButton } from "../components/ui/BackButton";
+import { useReadingStyle, useReaderPosition } from "../features/reading/readingOptions";
+import { useVisit, useListPosition, useSavedView, savedView, recentVisits } from "../features/navigation/studyHistory";
 import { useSearchParams } from "react-router";
 import { isMiniMedia, stopOtherMiniMedia } from "../features/media/mobilePlayback";
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
@@ -146,6 +153,7 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
       className={`select-text group relative ${inline ? "inline" : ""} ${isActiveCue ? "novel-cue-active" : ""}`}
     >
       <p
+        data-cue-en
         ref={activeLineRef}
         onClick={hasCue && seekArmed ? (event) => {
           if (event.target instanceof HTMLElement && event.target.closest("button")) return;
@@ -241,7 +249,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const [chapterRetry, setChapterRetry] = useState(0);
   useStudyActivity({ module: "novel", contentId: chapter?.id ?? "", title: chapter?.title ?? "", enabled: chapterState === "ready" });
 
-  const [fontIdx, setFontIdx] = useState(loadNovelFontIdx);
+  const { fontIdx, setFontIdx, fontStyle } = useReadingStyle(loadNovelFontIdx);
   const [dualPage, setDualPage] = useState(loadDualPagePreference);
   const [spreadPage, setSpreadPage] = useState(0);
   const [bookFlip, setBookFlip] = useState<{ dir: "next" | "prev"; key: number } | null>(null);
@@ -249,6 +257,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const [immersive, setImmersive] = useState(false);
   const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
   const [openVolumes, setOpenVolumes] = useState<Set<string>>(() => new Set(["vol-1"]));
+  const [tocQuery, setTocQuery] = useState("");
   const [mobileTocOpen, setMobileTocOpen] = useState(false);
   const pcLayout = usePcLayout();
 
@@ -259,7 +268,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   const [vocabMatcher, setVocabMatcher] = useState<VocabMatcher | null>(null);
   const [cdnBaseUrl, setCdnBaseUrl] = useState("");
-  const [showVocabHints, setShowVocabHints] = useState(true);
+  const [showVocabHints, setShowVocabHints] = useSavedView("hints",true);
   const [showZh, setShowZh] = useState(loadNovelShowZh);
   const [activeVocabCard, setActiveVocabCard] = useState<{
     entry: VocabEntry;
@@ -302,7 +311,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   const spreadTrackRef = useRef<HTMLDivElement | null>(null);
   const activeLineRef = useRef<HTMLParagraphElement | null>(null);
   const autoScrollPausedRef = useRef(false);
-  const autoScrollResumeTimerRef = useRef<number | null>(null);
+  const [manualScroll, setManualScroll] = useState(false);
+  useEffect(() => {
+    autoScrollPausedRef.current = false;
+    setManualScroll(false);
+  }, [chapter?.id]);
 
   useEffect(() => {
     loadVocabMatcher().then(setVocabMatcher).catch(() => {});
@@ -481,6 +494,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       player.onended = null;
       player.onerror = null;
       if (!isMiniMedia(player)) {
+        releaseSleepMedia(player);
         player.pause();
         player.removeAttribute("src");
         player.load();
@@ -532,8 +546,9 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     player.ontimeupdate = () => syncCueFromPlayer(player);
     player.onseeked = () => syncCueFromPlayer(player);
     player.onplay = () => {
-      stopOtherMiniMedia(player);
       if (audioRef.current !== player) return;
+      stopOtherMiniMedia(player);
+      watchSleepMedia(player, `novel:${data.id}`);
       setPlayingAudio(true);
       if (chapterRef.current?.cueGranularity !== "sentence") return;
       stopCueAnimationFrame();
@@ -555,6 +570,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     player.onended = () => {
       if (audioRef.current !== player) return;
       stopCueAnimationFrame();
+      if (sleepAfterTrack(player)) { setPlayingAudio(false); return; }
       const nextChapter = allChaptersRef.current[currentIdxRef.current + 1];
       if (nextChapter) {
         autoPlayNextRef.current = true;
@@ -576,9 +592,12 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   }, [stopAudio, stopCueAnimationFrame, syncCueFromPlayer]);
 
   const loopCue = loopSentence ? chapter?.cues?.[activeCueIndex] : undefined;
+  useVisit("/reading", chapter?.title ?? "", chapter?.id);
+  useReaderPosition("novel:" + chapter?.id, spreadViewportRef, Boolean(chapter) && !dualSpreadActive);
   useBackgroundMedia({ autoAdvance: true,
     existingMedia: () => audioRef.current,
-    track: chapter ? { title: chapter.title, route: `/reading?chapter=${encodeURIComponent(chapter.id)}`, progressKey: `novel:${chapter.id}` } : undefined,
+    track: chapter ? { title: chapter.title, route: `/reading?chapter=${encodeURIComponent(chapter.id)}`, progressKey: `novel:${chapter.id}`,
+      next:nextInQueue(allChapters,currentIdx,"/reading?chapter=","novel:",async item=>(await loadNovelChapter(item.file)).audioUrl) } : undefined,
     loop: loopCue ? { start: loopCue.startSec, end: loopCue.endSec } : undefined, source: chapter?.audioUrl ?? "", media: () => audioRef.current ?? (chapterRef.current ? prepareChapterAudio(chapterRef.current) : null), onRestore: (state) => {
     hasChapterAudioRef.current = true; setHasChapterAudio(true); seekArmedRef.current = true; setSeekArmed(true); setAudioRate(state.rate); setPlayingAudio(state.playing);
   } });
@@ -590,10 +609,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
     const audioUrl = currentChapter?.audioUrl;
     if (!seekArmedRef.current || !cues?.length || !audioUrl || index < 0 || index >= cues.length) return false;
     autoScrollPausedRef.current = false;
-    if (autoScrollResumeTimerRef.current !== null) {
-      window.clearTimeout(autoScrollResumeTimerRef.current);
-      autoScrollResumeTimerRef.current = null;
-    }
+    setManualScroll(false);
     const player = audioRef.current ?? prepareChapterAudio(currentChapter);
     if (!player) return false;
     skipNextAutoScrollRef.current = true;
@@ -621,6 +637,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   }, [prepareChapterAudio]);
 
   const closeChapterAudio = useCallback(() => {
+    setSleepTimer(0);
     void stopPlayback();
     const player = audioRef.current;
     const currentChapter = chapterRef.current;
@@ -692,7 +709,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       flushPlaybackPosition();
       stopAudio();
       if (!chapterRef.current) setChapterState("loading");
-      spreadViewportRef.current?.scrollTo({ top: 0, behavior: "smooth" });
+
     }
     saveLastNovelChapterId(activeMeta.id);
     setProgress(loadReadingProgress(`novel:${activeMeta.id}`));
@@ -771,9 +788,6 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       if (keys.includes("english:vocab-mastered-v1")) {
         setVocabMastered(loadVocabProgress().mastered);
       }
-      if (keys.includes("english:novel-font-idx-v1")) {
-        setFontIdx(loadNovelFontIdx());
-      }
       if (keys.includes("english:novel-rate-v1")) {
         const rate = loadNovelRate();
         setAudioRate(rate);
@@ -792,11 +806,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   useEffect(() => () => stopAudio(), []);
 
-  useEffect(() => {
-    return () => {
-      if (autoScrollResumeTimerRef.current !== null) window.clearTimeout(autoScrollResumeTimerRef.current);
-    };
-  }, []);
+
 
   useEffect(() => {
     if (autoScrollPausedRef.current || activeCueIndex < 0) return;
@@ -1013,19 +1023,18 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   if ((chapterState === "error" && !chapter) || !activeMeta || !chapter) {
     return (
-      <EnglishEmptyState
+      <div className="relative"><BackButton reader/><EnglishEmptyState
         c={c}
         title="这一章没有打开"
         description="章节内容没有加载成功。"
         action={<EnglishButton c={c} variant="secondary" onClick={() => setChapterRetry((n) => n + 1)}>重试</EnglishButton>}
-      />
+      /></div>
     );
   }
 
   const activeVolume = novelIndex?.volumes.find((v) => v.id === activeMeta.volumeId) ?? novelIndex?.volumes[0];
   const volumeLabel = getEnglishVolumeName(chapter.volumeId || activeMeta.volumeId, activeVolume?.name || "Book");
   const nextChapter = allChapters[currentIdx + 1] ?? null;
-  const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
 
   function toggleVolume(volumeId: string) {
     setOpenVolumes((prev) => {
@@ -1038,20 +1047,24 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   function renderToc(onSelect: () => void) {
     if (!novelIndex) return null;
+    const q = searchText(tocQuery);
+    const volumes = q ? novelIndex.volumes.map(volume => ({...volume,
+      chapters:volume.chapters.filter(ch => searchText((ch.title + " " + ch.id)).includes(q)),
+    })).filter(volume => volume.chapters.length) : novelIndex.volumes;
     return (
       <nav aria-label="小说章节目录">
-        <p className="px-1 pb-2 text-xs font-semibold tracking-[0.16em] uppercase" style={{ color: c.accent }}>
-          目录
-        </p>
+        <SearchField c={c} value={tocQuery} onChange={setTocQuery} label="搜索章节" placeholder="搜索章号或标题" className="mb-3"/>
+        {!volumes.length && <p role="status" className="py-6 text-center text-sm text-muted-fg">没有匹配的章节</p>}
         <div className="space-y-1">
-          {novelIndex.volumes.map((volume) => {
-            const open = openVolumes.has(volume.id);
+          {volumes.map((volume) => {
+            const open = !!q || openVolumes.has(volume.id);
             const containsCurrent = volume.id === activeMeta.volumeId;
             return (
               <div key={volume.id}>
                 <button
                   type="button"
                   aria-expanded={open}
+                  disabled={!!q}
                   onClick={() => toggleVolume(volume.id)}
                   className="flex w-full items-center gap-2 rounded-lg px-2 py-2 text-left text-sm font-semibold cursor-pointer"
                   style={{ color: containsCurrent ? c.accent : c.fg }}
@@ -1071,10 +1084,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                             data-novel-current={isCurrent ? "true" : undefined}
                             title={ch.title}
                             onClick={() => {
+                              setTocQuery("");
                               setNovelChapterId(ch.id);
                               onSelect();
                             }}
-                            className="w-full truncate rounded-md px-2.5 py-1.5 text-left text-xs cursor-pointer"
+                            className="min-h-11 w-full truncate rounded-lg px-2.5 py-1.5 text-left text-[13px] cursor-pointer"
                             style={{
                               color: isCurrent ? c.accent : c.fgSub,
                               background: isCurrent ? c.accentDim : "transparent",
@@ -1200,6 +1214,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         context: contextSentence.slice(0, 120),
         source: "novel",
         sourceRef: activeMeta?.id,
+        route: `/reading?chapter=${encodeURIComponent(novelChapterId)}`,
       });
     }
     setVocabBookmarks(next);
@@ -1240,6 +1255,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
       en: pending.text,
       zh: pending.translation,
       context: chapter.title,
+      route: `/reading?chapter=${encodeURIComponent(novelChapterId)}`,
       source: "novel",
     });
     setChunkSaved(true);
@@ -1314,15 +1330,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
             })}
           />
         ) : null}
-        <ReaderToolButton c={c} label="波浪线" active={showVocabHints} onClick={() => setShowVocabHints((v) => !v)} />
+        <ReaderToolButton c={c} label="词汇提示" active={showVocabHints} onClick={() => setShowVocabHints((v) => !v)} />
         <ReaderToolButton
           c={c}
-          label={`字号 ${fontStyle.label}`}
-          onClick={() => setFontIdx((i) => {
-            const next = (i + 1) % READING_FONT_SIZES.length;
-            saveNovelFontIdx(next);
-            return next;
-          })}
+          label="字号"
+          onClick={() => setFontIdx(i => (i + 1) % READING_FONT_SIZES.length)}
         />
         {pcLayout && (
           <ReaderToolButton
@@ -1341,19 +1353,19 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         {chapter?.audioUrl && (
           <ReaderToolButton
             c={c}
-            label={audioBusy ? "准备中…" : playingAudio ? "暂停" : hasChapterAudio ? "继续" : "播放音频"}
+            label={audioBusy ? "准备中…" : playingAudio ? "暂停" : hasChapterAudio ? "继续" : "播放"}
             active={playingAudio || hasChapterAudio}
             disabled={audioBusy}
             onClick={() => void playChapter()}
           />
         )}
         {chapter?.audioUrl && (playingAudio || hasChapterAudio || seekArmed) && (
-          <ReaderToolButton c={c} label="关闭音频" onClick={closeChapterAudio} />
+          <ReaderToolButton c={c} label="停止" onClick={closeChapterAudio} />
         )}
         {chapter?.audioUrl && (
           <ReaderToolButton
             c={c}
-            label={`${audioRate}×`}
+            label={`${audioRate === 1 ? "1.0" : audioRate}×`}
             active={audioRate !== 1}
             onClick={() => {
               const next = nextPlaybackRate(audioRate);
@@ -1375,7 +1387,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
         <ReaderToolButton
           c={c}
-          label={immersive ? "退出沉浸" : "沉浸模式"}
+          label={immersive ? "退出沉浸" : "沉浸"}
           active={immersive}
           onClick={() => {
             setImmersive((v) => !v);
@@ -1388,21 +1400,9 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
   }
 
   function pauseAutoScroll() {
+    if (activeCueIndex < 0) return;
     autoScrollPausedRef.current = true;
-    if (autoScrollResumeTimerRef.current !== null) window.clearTimeout(autoScrollResumeTimerRef.current);
-    autoScrollResumeTimerRef.current = window.setTimeout(() => {
-      autoScrollPausedRef.current = false;
-      autoScrollResumeTimerRef.current = null;
-      const el = activeLineRef.current;
-      if (!el) return;
-      if (dualSpreadActive && spreadLayout.width > 0) {
-        const { stride } = spreadGeometry(spreadLayout.width);
-        const page = Math.max(0, Math.min(spreadLayout.totalSpreads - 1, Math.floor(el.offsetLeft / stride)));
-        setSpreadPage((prev) => (prev === page ? prev : page));
-        return;
-      }
-      el.scrollIntoView({ block: "center", behavior: "smooth" });
-    }, 4000);
+    setManualScroll(true);
   }
 
   const runningLeft = `RIVER STREET · ${volumeLabel}`;
@@ -1442,6 +1442,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         }
         dock={
           <ReaderToolDock
+              resumeFollow={manualScroll && activeCueIndex >= 0 ? () => {
+                autoScrollPausedRef.current = false;
+                setManualScroll(false);
+                activeLineRef.current?.scrollIntoView({block:"center", behavior:"smooth"});
+              } : undefined}
             c={c}
             drawerOpen={toolsDrawerOpen}
             onDrawerOpenChange={setToolsDrawerOpen}

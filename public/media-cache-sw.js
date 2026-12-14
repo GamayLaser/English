@@ -7,6 +7,43 @@ const BLOCK_SIZE = 512 * 1024; // 512 KB per cached block
 const MAX_CACHED_BLOCKS = 800; // ~400 MB LRU cap
 const STREAM_EXT_RE = /\.(mp4|m4v|webm|mov|m4a|mp3|aac|wav)$/i;
 
+// Public course files only. Never cache account data, signed URLs or API responses here.
+const STUDY_CACHE = "cadence-study-resources-v1";
+const STUDY_FILE = /^\/(?:american-english|englishpod|novel-data|podcast-data|vocab-data|shows)\/[^?]+\.(?:json|srt|vtt)$/i;
+async function studyResource(request, refresh) {
+  const cache = await caches.open(STUDY_CACHE);
+  const saved = await cache.match(request);
+  if (saved) return saved;
+  return refresh;
+}
+
+async function refreshResource(request) {
+  const response = await fetch(request);
+  if (response.ok && !response.redirected && !response.headers.get("content-type")?.includes("text/html")) {
+    const copy = response.clone();
+    try {
+      const cache = await caches.open(STUDY_CACHE);
+      await cache.put(request, copy);
+      const keys = await cache.keys();
+      if (keys.length > 200) await Promise.all(keys.slice(0, keys.length - 180).map(key => cache.delete(key)));
+    } catch { /* Storage pressure should not block reading. */ }
+  }
+  return response;
+}
+
+async function fetchRange(url, init) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const response = await fetch(url, init);
+      if (response.status < 500 || attempt >= 2) return response;
+      await response.body?.cancel();
+    } catch (error) {
+      if (attempt >= 2 || error.name === "AbortError") throw error;
+    }
+    await new Promise(resolve => setTimeout(resolve, 350 * (attempt + 1)));
+  }
+}
+
 const inFlightBlocks = new Map();
 const inFlightMeta = new Map();
 
@@ -72,7 +109,7 @@ async function fetchMeta(cache, requestUrl, baseUrl) {
     return inFlightMeta.get(baseUrl);
   }
   const promise = (async () => {
-    const res = await fetch(requestUrl, {
+    const res = await fetchRange(requestUrl, {
       headers: { Range: "bytes=0-0" },
       credentials: "same-origin",
     });
@@ -124,7 +161,7 @@ async function getBlock(cache, requestUrl, baseUrl, blockIndex, totalSize) {
   const promise = (async () => {
     const start = blockIndex * BLOCK_SIZE;
     const end = Math.min(totalSize - 1, start + BLOCK_SIZE - 1);
-    const res = await fetch(requestUrl, {
+    const res = await fetchRange(requestUrl, {
       headers: { Range: `bytes=${start}-${end}` },
       credentials: "same-origin",
     });
@@ -197,10 +234,8 @@ async function handleMediaRangeRequest(request, event) {
   const firstBlock = Math.floor(start / BLOCK_SIZE);
   const lastBlock = Math.floor(end / BLOCK_SIZE);
 
-  const buffers = [];
-  for (let b = firstBlock; b <= lastBlock; b++) {
-    buffers.push(await getBlock(cache, request.url, baseUrl, b, meta.totalSize));
-  }
+  const buffers = await Promise.all(Array.from({length: lastBlock - firstBlock + 1},
+    (_, i) => getBlock(cache, request.url, baseUrl, firstBlock + i, meta.totalSize)));
 
   event.waitUntil(evictOldBlocksIfNeeded(cache));
 
@@ -242,6 +277,14 @@ self.addEventListener("activate", (event) => {
 });
 
 self.addEventListener("fetch", (event) => {
+  const url = new URL(event.request.url);
+  if (event.request.method === "GET" && url.origin === self.location.origin && STUDY_FILE.test(url.pathname)
+      && [...url.searchParams.keys()].every(key => key === "v")) {
+    const refresh = refreshResource(event.request);
+    event.waitUntil(refresh.then(() => {}, () => {}));
+    event.respondWith(studyResource(event.request, refresh).catch(() => refresh));
+    return;
+  }
   if (!isCacheableMediaRequest(event.request)) return;
   event.respondWith(
     handleMediaRangeRequest(event.request, event).catch(() => fetch(event.request)),

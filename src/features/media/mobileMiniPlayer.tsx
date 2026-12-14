@@ -3,6 +3,8 @@ import { Link } from "react-router";
 import { CloseIcon, navigationIcons } from "../../components/ui/navigationIcons";
 import { BackgroundPlayback, allowedPlaybackRoute, playbackController, reportPlaybackError, stopPlayback } from "../native/backgroundPlayback";
 import { isAndroidApp } from "../native/nativeApp";
+import { SleepButton } from "./SleepButton";
+import { setSleepTimer } from "./sleepTimer";
 import { closeMini, getMini, subscribeMini } from "./mobilePlayback";
 
 function subscribeNative(listener: () => void) {
@@ -22,6 +24,7 @@ export function MobileMiniPlayer() {
 
   async function control(action: "play" | "pause" | "stop") {
     try {
+      if (action === "stop") setSleepTimer(0);
       if (!android) {
         if (action === "stop") closeMini();
         else await web?.media[action]();
@@ -42,6 +45,7 @@ export function MobileMiniPlayer() {
         <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-info-dim text-accent [&_svg]:size-5">{navigationIcons.listening}</span>
         <span className="truncate text-sm font-medium">{track.title}</span>
       </Link>
+      <SleepButton route={track.route} />
       <button type="button" aria-label={playing ? "暂停播放" : "继续播放"} className="grid size-11 place-items-center text-accent" onClick={() => void control(playing ? "pause" : "play")}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d={playing ? "M5 4h5v16H5zm9 0h5v16h-5z" : "M6 3v18l15-9z"} /></svg>
       </button>

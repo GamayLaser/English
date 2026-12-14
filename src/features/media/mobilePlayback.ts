@@ -1,6 +1,24 @@
+import { releaseSleepMedia, sleepAfterTrack, watchSleepMedia, timerMode } from "./sleepTimer";
 import { flushPlaybackPosition, rememberPlaybackPosition } from "./playbackProgress";
 
-export type MobileTrack = { title: string; route: string; progressKey: string };
+type NextTrack = MobileTrack & { src: string };
+export type MobileTrack = { title: string; route: string; progressKey: string; next?: () => Promise<NextTrack | null> };
+
+// Reuse the page's ordering, including series boundaries, without preloading the entire library.
+export function nextInQueue<T extends {id:string;title:string}>(
+  items: readonly T[], index: number, routePrefix: string, keyPrefix: string,
+  getSource: (item:T) => Promise<string | null | undefined>,
+): MobileTrack["next"] {
+  const item = items[index+1];
+  if (index < 0 || !item) return;
+  return async () => {
+    const src = await getSource(item);
+    return src ? {
+      title:item.title, src, route:routePrefix + encodeURIComponent(item.id), progressKey:keyPrefix + item.id,
+      next:nextInQueue(items,index+1,routePrefix,keyPrefix,getSource),
+    } : null;
+  };
+}
 type Player = { media: HTMLMediaElement; track: MobileTrack; playing: boolean };
 let player: Player | null = null;
 let detach: (() => void) | undefined;
@@ -25,6 +43,7 @@ export function closeMini() {
   detach?.();
   detach = undefined;
   update(null);
+  releaseSleepMedia(media);
   media.pause();
 }
 
@@ -44,17 +63,39 @@ export function minimize(media: HTMLMediaElement, track: MobileTrack) {
     if (!isMiniMedia(media) || media.isConnected) return;
     document.body.append(holder);
     holder.append(media);
-    if (media.paused && !media.ended) void media.play().catch(changed);
+    if (media.paused && !media.ended) void media.play().catch(() => { if (isMiniMedia(media)) changed(); });
   });
   const save = () => rememberPlaybackPosition(track.progressKey, media.currentTime);
   const changed = () => {
-    if (media.ended || media.error) closeMini();
-    else update({ media, track, playing: !media.paused });
+    if (!isMiniMedia(media) && player) return;
+    if (media.error) closeMini();
+    else if (!media.ended) update({ media, track, playing: !media.paused });
   };
-  const events = ["play", "pause", "ended", "error"];
+  const advance = async () => {
+    save();
+    flushPlaybackPosition();
+    if (sleepAfterTrack(media) || !track.next) { closeMini(); return; }
+    const timed = !!timerMode();
+    const rate = media.playbackRate;
+    const previous = track;
+    const next = await track.next().catch(() => null);
+    if (player?.track !== previous || !media.ended) return;
+    if (!next || (timed && !timerMode())) { closeMini(); return; }
+    track = next;
+    media.src = next.src;
+    media.defaultPlaybackRate = rate;
+    media.playbackRate = rate;
+    watchSleepMedia(media, track.progressKey);
+    if (timed && !timerMode()) { closeMini(); return; }
+    update({media,track,playing:true});
+    void media.play().catch(() => { if (player?.track === next) changed(); });
+  };
+  media.addEventListener("ended",advance);
+  const events = ["play", "pause", "error"];
   events.forEach(event => media.addEventListener(event, changed));
   media.addEventListener("timeupdate", save);
   detach = () => {
+    media.removeEventListener("ended",advance);
     events.forEach(event => media.removeEventListener(event, changed));
     media.removeEventListener("timeupdate", save);
     holder.remove();
@@ -65,7 +106,10 @@ export function minimize(media: HTMLMediaElement, track: MobileTrack) {
 }
 
 export function attachPageMedia(media: HTMLMediaElement, track: MobileTrack, restore: (playing: boolean, rate: number) => void) {
-  const start = () => stopOtherMiniMedia(media);
+  const start = () => {
+    stopOtherMiniMedia(media);
+    watchSleepMedia(media,track.progressKey);
+  };
   media.addEventListener("play", start);
   const previous = player;
   function resume() {
@@ -83,6 +127,7 @@ export function attachPageMedia(media: HTMLMediaElement, track: MobileTrack, res
   }
   return () => {
     media.removeEventListener("play", start);
+    queueMicrotask(() => { if (!isMiniMedia(media)) releaseSleepMedia(media); });
     media.removeEventListener("loadedmetadata", resume);
   };
 }

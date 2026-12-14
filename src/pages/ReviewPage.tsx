@@ -1,3 +1,4 @@
+import { useSavedView } from "../features/navigation/studyHistory";
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router";
 import type { VocabEntry } from "@shared/schemas";
@@ -21,7 +22,7 @@ function highlight(text: string, word: string, c: ThemeColors) {
 export default function ReviewPage({ c }: { c: ThemeColors }) {
   const [entries, setEntries] = useState<Map<string, VocabEntry> | undefined>();
   const [version, setVersion] = useState(0);
-  const [filter, setFilter] = useState<Filter>("all");
+  const [filter, setFilter] = useSavedView<Filter>("review:filter","all");
   const [revealed, setRevealed] = useState(false);
   const [done, setDone] = useState(() => todayReviewedCount());
 
@@ -55,7 +56,7 @@ export default function ReviewPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
-      if (!current || (event.target as HTMLElement | null)?.closest("input,textarea")) return;
+      if (!current || (event.target as HTMLElement | null)?.closest("input,textarea,button,a")) return;
       if (event.key === " " && !revealed) { event.preventDefault(); setRevealed(true); }
       else if (revealed && (event.key === "1" || event.key === "2" || event.key === "3")) grade((["forgot", "fuzzy", "know"] as const)[Number(event.key) - 1]);
     };
@@ -66,13 +67,13 @@ export default function ReviewPage({ c }: { c: ThemeColors }) {
   const counts = { all: queue.length, vocab: queue.filter((i) => matches(i, "vocab")).length, sentence: queue.filter((i) => matches(i, "sentence")).length, wrong: queue.filter((i) => matches(i, "wrong")).length };
 
   return <div className="container-page flex flex-col gap-3 pb-8 zen-page-enter sm:gap-4">
-    <EnglishPageHeader c={c} eyebrow="TODAY'S REVIEW" title="今日待复习" description="生词、词组、收藏句子和错题按间隔复习自动排期：认识的隔久一点，忘记的很快再见。"
+    <EnglishPageHeader c={c} title="今日复习"
       aside={<span className="inline-flex h-9 items-center rounded-xl px-3 text-xs font-semibold zen-tnum" style={{ background: c.inputBg, color: c.accent }}>今日已复习 {done} · 待复习 {queue.length}</span>}>
       <EnglishFilterTabs c={c} ariaLabel="复习类型" value={filter} onChange={(v) => setFilter(v as Filter)} tabs={FILTERS.map((f) => ({ id: f.id, label: f.label + " " + counts[f.id] }))} />
     </EnglishPageHeader>
 
-    {!current ? <EnglishEmptyState c={c} title={queue.length ? "这一类已经复习完了" : "今天的复习都完成了"} description={queue.length ? "切换到其他类型继续。" : "在阅读、影视、播客里点词收藏，或做翻译和写作练习，需要巩固的内容会自动出现在这里。"}
-      action={<Link to="/today" className="inline-flex min-h-10 md:min-h-8 items-center text-sm font-semibold" style={{ color: c.accent }}>回到今日 →</Link>} /> :
+    {!current ? <EnglishEmptyState c={c} title={queue.length ? "这一类已经复习完了" : "今天的复习都完成了"} description=""
+      action={queue.length ? <button type="button" className="min-h-11 text-sm font-semibold text-accent" onClick={()=>setFilter("all")}>查看全部待复习</button> : <Link to="/today" className="inline-flex min-h-10 md:min-h-8 items-center text-sm font-semibold" style={{ color: c.accent }}>回到今日 →</Link>} /> :
     <Card c={c} data-testid="review-card">
       <div className="p-4 sm:p-8 flex flex-col items-center text-center gap-3 min-h-[260px]">
         <div className="flex flex-wrap items-center justify-center gap-2 text-xs">
@@ -91,7 +92,7 @@ export default function ReviewPage({ c }: { c: ThemeColors }) {
             <p className="mb-1 text-[11px] font-semibold" style={{ color: c.fgMuted }}>原句语境</p>
             <p lang="en">{highlight(current.context, current.frontLang === "en" ? current.front : "", c)}</p>
           </div>}
-          {current.route && <Link to={current.route} className="text-xs font-semibold" style={{ color: c.accent }}>回到原文 / 原题 →</Link>}
+          {current.route && <Link to={current.route} state={{sourceText:current.context, sourceExcerpt:current.front}} className="text-xs font-semibold" style={{ color: c.accent }}>回到原文 / 原题 →</Link>}
           <div className="mt-2 grid w-full max-w-md grid-cols-3 gap-2">
             {(["forgot", "fuzzy", "know"] as const).map((g, i) => <button key={g} type="button" onClick={() => grade(g)} className="rounded-xl border px-2 py-2.5 text-sm font-semibold cursor-pointer transition-opacity hover:opacity-90"
               style={{ background: g === "know" ? c.successDim : g === "forgot" ? c.dangerDim : c.warningDim, color: g === "know" ? c.success : g === "forgot" ? c.danger : c.warning, borderColor: c.borderSub }}>

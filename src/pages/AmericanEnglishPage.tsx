@@ -1,3 +1,9 @@
+import { searchText } from "../components/ui/searchText";
+import { nextInQueue } from "../features/media/mobilePlayback";
+import SearchField from "../components/ui/SearchField";
+import { sleepAfterTrack, setSleepTimer } from "../features/media/sleepTimer";
+import { useReadingStyle, useReaderPosition } from "../features/reading/readingOptions";
+import { useVisit, useListPosition, useSavedView, savedView, recentVisits } from "../features/navigation/studyHistory";
 import { useBackgroundMedia } from "../features/native/backgroundPlaybackMedia";
 import { shouldRestartSentenceLoop } from "../features/media/sentenceLoop";
 import { stopPlayback } from "../features/native/backgroundPlayback";
@@ -31,7 +37,8 @@ import {
   STATUS_LABELS,
   type CourseEntry,
 } from "../features/americanEnglish/course";
-import { useCourseLesson } from "../features/americanEnglish/useCourse";
+import { BackButton } from "../components/ui/BackButton";
+import { prepareLesson, useCourseLesson } from "../features/americanEnglish/useCourse";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
@@ -81,6 +88,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const storageScope = englishPod ? "englishpod" : "american-english";
   const seriesEyebrow = englishPod ? "ENGLISHPOD" : "赖世雄美语";
 
+  const [lastLesson] = useState(() => recentVisits().find(row => row.path === "/" + storageScope)?.id);
   const [params, setParams] = useSearchParams();
   const [entries, setEntries] = useState<CourseEntry[]>(catalogue);
   const [indexError, setIndexError] = useState("");
@@ -91,20 +99,20 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   );
 
   const selected = useMemo(
-    () => entries.find((item) => item.id === params.get("lesson")) ?? entries[0],
-    [entries, params],
+    () => entries.find((item) => item.id === (params.get("lesson") || lastLesson)) ?? entries[0],
+    [entries, params, lastLesson],
   );
   const { lesson, loading, error, retry } = useCourseLesson(selected.id);
 
   const [completedIds, setCompletedIds] = useState<Set<string>>(() => loadCompletedSet(storageScope));
   const [speed, setSpeed] = useState(loadCourseRate);
-  const [fontIdx, setFontIdx] = useState(loadCourseFontIdx);
+  const { fontIdx, setFontIdx, fontStyle } = useReadingStyle(loadCourseFontIdx);
   const [dualPage, setDualPage] = useState(loadDualPagePreference);
   const [spreadPage, setSpreadPage] = useState(0);
   const [spreadLayout, setSpreadLayout] = useState(INITIAL_SPREAD_LAYOUT);
   const [immersive, setImmersive] = useState(false);
   const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
-  const [showVocabHints, setShowVocabHints] = useState(true);
+  const [showVocabHints, setShowVocabHints] = useSavedView("hints",true);
   const [showZh, setShowZh] = useState(() => workspaceStorage.getItem(SHOW_ZH_KEY) === "1");
   const [bookFlip, setBookFlip] = useState<{ dir: "next" | "prev"; key: number } | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -154,9 +162,12 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const seekArmedRef = useRef(false);
   const activeCueIndexRef = useRef(-1);
   const autoScrollPausedRef = useRef(false);
-  const autoScrollResumeTimerRef = useRef<number | null>(null);
+  const [manualScroll, setManualScroll] = useState(false);
+  useEffect(() => {
+    autoScrollPausedRef.current = false;
+    setManualScroll(false);
+  }, [selected.id]);
 
-  const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
   const pcLayout = usePcLayout();
   const dualSpreadActive = dualPage && pcLayout && spreadLayout.width >= 960;
 
@@ -190,24 +201,30 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const cues = lesson?.cues ?? [];
   const activeIdx = entries.findIndex((item) => item.id === selected.id);
   const nextEntry = activeIdx >= 0 && activeIdx < entries.length - 1 ? entries[activeIdx + 1] : null;
+  useEffect(() => {
+    if (isPlaying && nextEntry) return prepareLesson(nextEntry.id);
+  }, [nextEntry?.id, isPlaying]);
   const audioSrc = lesson ? resolveMediaUrl(lesson.audioUrl) : "";
   const hasZh = cues.some((cue) => cue.zh);
   const backgroundLockedCue = loopSentence ? cues.find(cue => cue.id === lockedCueId) : undefined;
+  useVisit("/" + storageScope, selected.title, selected.id);
+  useReaderPosition(storageScope + selected.id, spreadViewportRef, Boolean(lesson) && !dualSpreadActive);
   useBackgroundMedia({ autoAdvance: true, source: audioSrc,
-    track: { title: selected.title, route: `/${storageScope}?lesson=${encodeURIComponent(selected.id)}`, progressKey: `course:${selected.id}` },
+    track: { title: selected.title, route: `/${storageScope}?lesson=${encodeURIComponent(selected.id)}`, progressKey: `course:${selected.id}`,
+      next:nextInQueue(entries,activeIdx,`/${storageScope}?lesson=`,"course:",async item=>resolveMediaUrl(item.audioUrl)) },
     onComplete: () => markCompleted(selected.id), media: () => audioRef.current,
     loop: backgroundLockedCue ? {start: backgroundLockedCue.startSec, end: backgroundLockedCue.endSec} : undefined,
     onRestore: state => { setSpeed(state.rate); seekArmedRef.current = true; setSeekArmed(true); setIsPlaying(state.playing); } });
 
 
   const categoryGroups = useMemo(() => {
-    const q = tocQuery.trim().toLowerCase();
+    const q = searchText(tocQuery);
     if (englishPod) {
       const groups: Array<{ value: string; label: string; items: CourseEntry[] }> = [];
       for (let start = 1; start <= entries.length; start += 20) {
         const end = Math.min(entries.length, start + 19);
         const slice = entries.slice(start - 1, end);
-        const filtered = q ? slice.filter((item) => item.title.toLowerCase().includes(q)) : slice;
+        const filtered = q ? slice.filter((item) => searchText((item.title + " " + String(item.lesson).padStart(3,"0"))).includes(q)) : slice;
         if (filtered.length > 0) {
           groups.push({
             value: `ep-${start}`,
@@ -221,7 +238,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
     return CATEGORIES.map((cat) => ({
       ...cat,
       items: entries.filter(
-        (item) => item.category === cat.value && (!q || item.title.toLowerCase().includes(q)),
+        (item) => item.category === cat.value && (!q || searchText((item.title + " " + String(item.lesson).padStart(3,"0"))).includes(q)),
       ),
     })).filter((g) => g.items.length > 0);
   }, [entries, tocQuery, englishPod]);
@@ -326,6 +343,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   }, [audioSrc, speed]);
 
   const closeAudio = useCallback(() => {
+    setSleepTimer(0);
     void stopPlayback();
     flushPlaybackPosition();
     audioRef.current?.pause();
@@ -425,19 +443,11 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
     el.scrollIntoView({ block: "center", behavior: "smooth" });
   }, [dualSpreadActive, dualStride, spreadLayout.totalSpreads]);
 
-  const pauseAutoScroll = useCallback(() => {
+  function pauseAutoScroll() {
+    if (activeCueIndex < 0) return;
     autoScrollPausedRef.current = true;
-    if (autoScrollResumeTimerRef.current !== null) window.clearTimeout(autoScrollResumeTimerRef.current);
-    autoScrollResumeTimerRef.current = window.setTimeout(() => {
-      autoScrollPausedRef.current = false;
-      autoScrollResumeTimerRef.current = null;
-      followActiveLine();
-    }, 4000);
-  }, [followActiveLine]);
-
-  useEffect(() => () => {
-    if (autoScrollResumeTimerRef.current !== null) window.clearTimeout(autoScrollResumeTimerRef.current);
-  }, []);
+    setManualScroll(true);
+  }
 
   useEffect(() => {
     if (autoScrollPausedRef.current || activeCueIndex < 0) return;
@@ -474,12 +484,13 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
           context: contextSentence.slice(0, 120),
           source: "podcast",
           sourceRef: selected.title,
+          route: `/${storageScope}?lesson=${encodeURIComponent(selected.id)}`,
         });
       }
       saveVocabBookmarks(next);
       return next;
     });
-  }, [selected.title]);
+  }, [selected.title, selected.id, storageScope]);
 
   const toggleVocabCardMastered = useCallback((id: string) => {
     setVocabMastered((prev) => {
@@ -499,11 +510,12 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
         context: selected.title,
         source: "podcast",
         sourceRef: selected.title,
+        route: `/${storageScope}?lesson=${encodeURIComponent(selected.id)}`,
       });
       setSavedNotice("已保存到我的收藏");
       window.setTimeout(() => setSavedNotice(""), 1800);
     },
-    [selected.title],
+    [selected.title, selected.id, storageScope],
   );
 
   const courseOverlayOpen = tocOpen || toolsDrawerOpen || immersive;
@@ -535,7 +547,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
     return (
       <>
         <ReaderToolButton c={c} label="目录" active={tocOpen} onClick={() => { setTocOpen((o) => !o); setToolsDrawerOpen(false); }} />
-        <ReaderToolButton c={c} label="波浪线" active={showVocabHints} onClick={() => setShowVocabHints((v) => !v)} />
+        <ReaderToolButton c={c} label="词汇提示" active={showVocabHints} onClick={() => setShowVocabHints((v) => !v)} />
         {hasZh && (
           <ReaderToolButton
             c={c}
@@ -549,12 +561,8 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
         )}
         <ReaderToolButton
           c={c}
-          label={`字号 ${fontStyle.label}`}
-          onClick={() => setFontIdx((idx) => {
-            const next = (idx + 1) % READING_FONT_SIZES.length;
-            workspaceStorage.setItem(FONT_KEY, String(next));
-            return next;
-          })}
+          label="字号"
+          onClick={() => setFontIdx(i => (i + 1) % READING_FONT_SIZES.length)}
         />
         {pcLayout && (
           <ReaderToolButton
@@ -573,20 +581,20 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
         {audioSrc && (
           <ReaderToolButton
             c={c}
-            label={isPlaying ? "暂停" : seekArmed ? "继续" : "播放音频"}
+            label={isPlaying ? "暂停" : seekArmed ? "继续" : "播放"}
             active={isPlaying || seekArmed}
             onClick={togglePlay}
           />
         )}
-        {audioSrc && (isPlaying || seekArmed) && <ReaderToolButton c={c} label="关闭音频" onClick={closeAudio} />}
-        {audioSrc && <ReaderToolButton c={c} label={`${speed}×`} active={speed !== 1} onClick={cycleSpeed} />}
+        {audioSrc && (isPlaying || seekArmed) && <ReaderToolButton c={c} label="停止" onClick={closeAudio} />}
+        {audioSrc && <ReaderToolButton c={c} label={`${speed === 1 ? "1.0" : speed}×`} active={speed !== 1} onClick={cycleSpeed} />}
         {audioSrc && (
           <ReaderToolButton c={c} label="单句循环" active={loopSentence} disabled={!seekArmed} onClick={() => setLoopSentence((v) => !v)} />
         )}
         <ReaderToolButton c={c} label="练听写" onClick={() => navigate(`/listening?lesson=${selected.id}`)} />
         <ReaderToolButton
           c={c}
-          label={immersive ? "退出沉浸" : "沉浸模式"}
+          label={immersive ? "退出沉浸" : "沉浸"}
           active={immersive}
           onClick={() => {
             setImmersive((v) => !v);
@@ -648,8 +656,9 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
                 setIsPlaying(true);
               }}
               onPause={() => setIsPlaying(false)}
-              onEnded={() => {
+              onEnded={e => {
                 markCompleted(selected.id);
+                if (sleepAfterTrack(e.currentTarget)) { setIsPlaying(false); return; }
                 if (nextEntry) {
                   autoPlayNextRef.current = true;
                   selectLesson(nextEntry);
@@ -678,6 +687,11 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
           }
           dock={
             <ReaderToolDock
+              resumeFollow={manualScroll && activeCueIndex >= 0 ? () => {
+                autoScrollPausedRef.current = false;
+                setManualScroll(false);
+                activeLineRef.current?.scrollIntoView({block:"center", behavior:"smooth"});
+              } : undefined}
               c={c}
               drawerOpen={toolsDrawerOpen}
               onDrawerOpenChange={setToolsDrawerOpen}
@@ -691,7 +705,8 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
           {loading ? (
             <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>正在加载课程…</p>
           ) : error ? (
-            <div className="py-12 text-center space-y-3">
+            <div className="relative py-12 text-center space-y-3">
+              <BackButton reader/>
               <p className="text-sm" style={{ color: c.fgMuted }}>
                 {selected.status === "needs-review" ? "这课有待复核的文本或时间边界，通过检查后开放学习。" : error}
               </p>
@@ -794,15 +809,9 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
                   关闭
                 </button>
               </div>
-              <input
-                type="search"
-                value={tocQuery}
-                onChange={(e) => setTocQuery(e.target.value)}
-                placeholder="搜索课程标题…"
-                className="mb-3 w-full rounded-xl px-3 py-2 text-xs outline-none"
-                style={{ background: c.inputBg, color: c.fg, border: `1px solid ${c.borderSub}` }}
-              />
+              <SearchField c={c} value={tocQuery} onChange={setTocQuery} label="搜索课程" placeholder="搜索课号或标题" className="mb-3" />
               <nav aria-label="课程目录" className="space-y-1">
+                {tocQuery && !categoryGroups.length && <p role="status" className="py-6 text-center text-sm text-muted-fg">没有匹配的课程</p>}
                 {categoryGroups.map((group) => {
                   const open = tocQuery.trim() ? true : openCategories.has(group.value);
                   return (
@@ -818,7 +827,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
                             return next;
                           })
                         }
-                        className="flex w-full items-center gap-2 rounded-lg px-2 py-2 text-left text-sm font-semibold cursor-pointer"
+                        className="flex min-h-11 w-full items-center gap-2 rounded-lg px-2 py-2 text-left text-sm font-semibold cursor-pointer"
                         style={{ color: selected.category === group.value ? c.accent : c.fg }}
                       >
                         <span className="w-3 shrink-0 text-xs" style={{ color: c.fgMuted }}>{open ? "▾" : "▸"}</span>
@@ -835,6 +844,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
                                 <button
                                   type="button"
                                   onClick={() => {
+                                    setTocQuery("");
                                     selectLesson(item);
                                     setTocOpen(false);
                                   }}

@@ -1,12 +1,16 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { useCadenceDismiss } from "../../features/navigation/cadenceBackStack";
 import type { ThemeColors } from "../../types";
+import { searchText } from "./searchText";
+import SearchField from "./SearchField";
 import { CheckIcon } from "./navigationIcons";
 
 export type SelectDropdownOption = {
   value: string;
   label: string;
   hint?: string;
+  group?: string;
+  keywords?: string;
 };
 
 export default function SelectDropdown({
@@ -43,48 +47,98 @@ export default function SelectDropdown({
   const rootRef = useRef<HTMLDivElement | null>(null);
   const listId = useId();
 
-  useCadenceDismiss(open, () => setOpen(false));
-
+  const trigger = useRef<HTMLButtonElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
+  const sheet = useRef<HTMLDialogElement>(null);
+  const [mobile, setMobile] = useState(false);
+  function close() {
+    setQuery("");
+    setOpen(false);
+    trigger.current?.focus({preventScroll:true});
+  }
+  useCadenceDismiss(open, close);
   useEffect(() => {
     if (!open) return;
-    const onPointerDown = (event: PointerEvent) => {
-      if (rootRef.current && !rootRef.current.contains(event.target as Node)) {
+    if (mobile) sheet.current?.showModal();
+    const outside = (event: PointerEvent) => {
+      if (!mobile && !rootRef.current?.contains(event.target as Node)) {
+        setQuery("");
         setOpen(false);
       }
     };
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setOpen(false);
-    };
-    document.addEventListener("pointerdown", onPointerDown);
-    document.addEventListener("keydown", onKeyDown);
-    return () => {
-      document.removeEventListener("pointerdown", onPointerDown);
-      document.removeEventListener("keydown", onKeyDown);
-    };
-  }, [open]);
-
+    document.addEventListener("pointerdown", outside);
+    return () => document.removeEventListener("pointerdown", outside);
+  }, [open, mobile]);
+  useEffect(() => {
+    if (!open) return;
+    const box = panel.current?.querySelector<HTMLElement>('[role=listbox]');
+    const active = box?.querySelector<HTMLElement>('[aria-selected=true]');
+    if (box) box.scrollTop = query || !active ? 0 : active.offsetTop - (box.clientHeight-active.clientHeight)/2;
+  }, [open, query]);
   const selected = options.find((opt) => opt.value === value);
-  const q = query.trim().toLowerCase();
+  const q = searchText(query);
   const visibleOptions = searchable && q
-    ? options.filter((opt) => opt.label.toLowerCase().includes(q) || (opt.hint ?? "").toLowerCase().includes(q))
+    ? options.filter(opt => [opt.label,opt.group,opt.hint,opt.keywords].some(field => field && searchText(field).includes(q)))
     : options;
 
-  const choose = (nextValue: string) => {
-    onChange(nextValue);
-    setOpen(false);
-    setQuery("");
-  };
-
+  const list = open && (
+    <div ref={panel} className={mobile ? "p-4 pb-[max(1rem,env(safe-area-inset-bottom))]" :
+      `absolute ${align === "right" ? "right-0" : "left-0"} top-[calc(100%+6px)] z-50 min-w-full w-max max-w-[min(86vw,340px)] rounded-2xl border bg-card p-2 shadow-xl ${menuClassName}`}>
+      {mobile && <div className="mb-2 flex items-center justify-between font-semibold">
+        {ariaLabel}<button className="size-11 text-xl" type="button" aria-label="关闭选择" onClick={close}>×</button>
+      </div>}
+      {searchable && <SearchField c={c} autoFocus={!mobile} value={query} onChange={setQuery}
+        label={searchPlaceholder.replace(/…$/,"")} placeholder={searchPlaceholder} className="mb-2" />}
+      <div id={listId} role="listbox" aria-label={ariaLabel} className="relative max-h-[50dvh] overflow-y-auto overscroll-contain md:max-h-[min(40vh,320px)]">
+        {!visibleOptions.length && <p role="status" className="py-6 text-center text-sm text-muted-fg">没有匹配项</p>}
+        {visibleOptions.map((option,i) => {
+          const active = option.value === value;
+          return <div key={option.value} role="presentation">
+            {option.group && option.group !== visibleOptions[i-1]?.group &&
+              <p className="px-3 pb-1 pt-3 text-xs font-medium text-muted-fg">{option.group}</p>}
+            <button type="button" role="option" aria-selected={active} tabIndex={active || (i === 0 && !visibleOptions.some(o=>o.value===value)) ? 0 : -1}
+              onClick={() => { if (!active) onChange(option.value); close(); }}
+              className="flex min-h-11 w-full cursor-pointer items-center justify-between gap-2 rounded-xl px-3 py-2 text-left text-sm hover:bg-muted aria-selected:bg-info-dim aria-selected:font-semibold aria-selected:text-accent md:min-h-10"
+            >
+              <span className="min-w-0 break-words">{option.label}</span>
+              <span className="flex shrink-0 items-center gap-1.5">
+                {option.hint && <span className="text-xs text-muted-fg">{option.hint}</span>}
+                {active && <CheckIcon size={16} />}
+              </span>
+            </button>
+          </div>;
+        })}
+      </div>
+    </div>
+  );
   return (
-    <div ref={rootRef} className={`relative ${className}`}>
+    <div ref={rootRef} className={`relative ${className}`}
+      onKeyDown={event=>{
+        if (event.nativeEvent.isComposing) return;
+        if (event.key === "Escape" && open) { event.preventDefault(); event.stopPropagation(); close(); return; }
+        if (!["ArrowDown","ArrowUp"].includes(event.key)) return;
+        event.preventDefault();
+        if (!open) { trigger.current?.click(); return; }
+        const rows = Array.from(panel.current?.querySelectorAll<HTMLButtonElement>('[role=option]') ?? []);
+        if (!rows.length) return;
+        const index = rows.indexOf(document.activeElement as HTMLButtonElement);
+        const next = index < 0 ? Math.max(0,rows.findIndex(r=>r.ariaSelected==="true"))
+          : (index + (event.key==="ArrowDown" ? 1 : -1) + rows.length) % rows.length;
+        rows[next].focus();
+      }}>
       <button
         type="button"
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-controls={listId}
         aria-label={ariaLabel}
-        onClick={() => setOpen((prev) => !prev)}
-        className={`flex h-10 md:h-9 w-full items-center justify-between gap-2 rounded-xl border px-3 text-xs sm:text-[13px] font-medium cursor-pointer transition-all outline-none ${buttonClassName}`}
+        ref={trigger}
+        onClick={() => {
+          if (open) { close(); return; }
+          setMobile(window.matchMedia("(max-width: 767px)").matches);
+          setOpen(true);
+        }}
+        className={`flex h-11 md:h-10 w-full items-center justify-between gap-2 rounded-xl border px-3 text-xs sm:text-[13px] font-medium cursor-pointer transition-colors focus-visible:ring-2 focus-visible:ring-accent ${buttonClassName}`}
         style={{
           background: open ? c.card : c.inputBg,
           borderColor: open ? c.accent : c.inputBorder,
@@ -110,65 +164,11 @@ export default function SelectDropdown({
         </svg>
       </button>
 
-      {open && (
-        <div
-          className={`absolute ${align === "right" ? "right-0" : "left-0"} top-[calc(100%+6px)] z-50 min-w-full w-max max-w-[min(86vw,300px)] rounded-2xl border p-1.5 zen-card ${menuClassName}`}
-          style={{
-            background: c.card,
-            borderColor: c.border,
-            boxShadow: "0 18px 40px -16px rgba(15,23,42,0.35)",
-          }}
-        >
-          {searchable && (
-            <div className="px-1 pb-1.5">
-              <input
-                autoFocus
-                value={query}
-                onChange={(event) => setQuery(event.target.value)}
-                placeholder={searchPlaceholder}
-                aria-label={searchPlaceholder}
-                className="h-8 w-full rounded-lg border px-2.5 text-xs outline-none"
-                style={{ background: c.inputBg, borderColor: c.inputBorder, color: c.fg }}
-              />
-            </div>
-          )}
-          <div id={listId} role="listbox" aria-label={ariaLabel} className="max-h-[260px] overflow-y-auto zen-no-scrollbar space-y-0.5">
-            {visibleOptions.length === 0 ? (
-              <p className="px-3 py-4 text-center text-xs" style={{ color: c.fgMuted }}>
-                没有匹配项
-              </p>
-            ) : (
-              visibleOptions.map((option) => {
-                const active = option.value === value;
-                return (
-                  <button
-                    key={option.value}
-                    type="button"
-                    role="option"
-                    aria-selected={active}
-                    onClick={() => choose(option.value)}
-                    className="flex w-full items-center justify-between gap-2.5 rounded-xl px-2.5 py-2 text-left text-xs sm:text-[13px] font-medium cursor-pointer transition-colors hover:bg-[var(--bg-subtle)]"
-                    style={{
-                      background: active ? c.accentDim : "transparent",
-                      color: active ? c.accent : c.fg,
-                    }}
-                  >
-                    <span className="min-w-0 truncate">{option.label}</span>
-                    <span className="flex items-center gap-1.5 shrink-0">
-                      {option.hint && (
-                        <span className="text-xs font-normal" style={{ color: c.fgMuted }}>
-                          {option.hint}
-                        </span>
-                      )}
-                      {active && <CheckIcon size={13} />}
-                    </span>
-                  </button>
-                );
-              })
-            )}
-          </div>
-        </div>
-      )}
+      {mobile && open ? <dialog ref={sheet} aria-label={ariaLabel} onCancel={close}
+        onClick={event=>{ if (event.target === event.currentTarget) close(); }}
+        className="fixed inset-x-0 top-auto bottom-0 m-auto mb-0 max-h-[85dvh] w-full max-w-md rounded-t-3xl bg-card text-inherit backdrop:bg-black/40">
+        {list}
+      </dialog> : list}
     </div>
   );
 }

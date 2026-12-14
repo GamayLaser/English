@@ -1,3 +1,4 @@
+import { useVisit, savedView, saveView } from "../features/navigation/studyHistory";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
@@ -88,8 +89,21 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
     const firstPending = articles.find((a) => !loadListeningProgress(a.id).evaluation);
     return firstPending?.id ?? articles[0]?.id ?? "";
   });
-  const [levelFilter, setLevelFilter] = useState("all");
-  const [originFilter, setOriginFilter] = useState(() => listeningOrigin(articles.find(item => item.id === id) ?? articles[0]));
+  const [originFilter, setOriginFilter] = useState(() => {
+    const current = articles.find(item => item.id === id) ?? articles[0];
+    if (!current) return "all";
+    return savedView<string>("listening:origin","") === "all" ? "all" : listeningOrigin(current);
+  });
+  const [levelFilter, setLevelFilter] = useState(() => {
+    const current = articles.find(item => item.id === id);
+    if (!current) return "all";
+    const level = originFilter === "englishpod" ? englishPodGroupOf(id) : listeningCategory(current);
+    return savedView<string>("listening:level","all") === level ? level : "all";
+  });
+  useEffect(()=>{
+    saveView("listening:origin",originFilter);
+    saveView("listening:level",levelFilter);
+  },[originFilter,levelFilter]);
   const originArticles = articles.filter(item => originFilter === "all" || listeningOrigin(item) === originFilter);
   const filteredArticles = originArticles.filter((item) => {
     if (levelFilter === "all") return true;
@@ -121,8 +135,15 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   const [instantChecked, setInstantChecked] = useState(true);
   const [message, setMessage] = useState("");
   const speechPlayingRef = useRef(false);
+  useVisit("/listening", article?.title ?? "", article?.id);
   useStudyActivity({ module: "listening", contentId: article?.id ?? "", title: article?.title ?? "", enabled: playing || Boolean(progress.draft.trim()) });
   const refs = useRef<Array<HTMLInputElement | null>>([]);
+  useEffect(() => {
+    const index = savedView("dictation:" + id, -1);
+    if (index < 0) return;
+    const frame = requestAnimationFrame(() => refs.current[index]?.scrollIntoView({block:"center"}));
+    return () => cancelAnimationFrame(frame);
+  }, [id, course.lesson?.id]);
   const spaceToggleRef = useRef<() => boolean>(() => false);
 
   useEffect(() => {
@@ -257,15 +278,14 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
     <div className="container-page flex flex-col gap-3 sm:gap-5 pb-8 zen-page-enter">
       <EnglishPageHeader
         c={c}
-        eyebrow="LISTENING DICTATION"
-        title="听写训练"
+        title="听写"
         aside={
           <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2 w-full sm:w-auto">
             {articles.length > 1 && (
               <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 min-w-0">
-                <SelectDropdown c={c} value={originFilter} ariaLabel="筛选听写来源" className="w-full sm:w-[130px] shrink-0"
+                <SelectDropdown c={c} value={originFilter} ariaLabel="筛选听写来源" className="min-w-0 flex-1 sm:flex-none sm:w-[130px]"
                   options={[{ value: "all", label: "全部来源" }, { value: "american-english", label: "赖世雄" }, { value: "englishpod", label: "EnglishPod" }, ...(articles.some(item => item.source === "imported") ? [{ value: "imported", label: "导入材料" }] : [])]}
-                  onChange={value => { setOriginFilter(value); setLevelFilter("all"); const next = articles.find(item => value === "all" || listeningOrigin(item) === value); if (next) setId(next.id); }} />
+                  onChange={value => { setOriginFilter(value); setLevelFilter("all"); if (value !== "all" && listeningOrigin(article) !== value) { const next = articles.find(item => listeningOrigin(item) === value); if (next) setId(next.id); } }} />
                 <SelectDropdown
                   c={c}
                   value={levelFilter}
@@ -275,7 +295,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                       ? [{ value: "all", label: "全部 1-365" }, ...ENGLISHPOD_GROUP_OPTIONS]
                       : LEVEL_OPTIONS.filter(option => option.value === "all" || originArticles.some(item => listeningCategory(item) === option.value))
                   }
-                  className="shrink-0 w-[112px] sm:w-[126px]"
+                  className="min-w-0 flex-1 sm:flex-none sm:w-[126px]"
                   onChange={(nextLevel) => {
                     const typed = nextLevel as typeof levelFilter;
                     setLevelFilter(typed);
@@ -295,9 +315,10 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                   searchable={articlePool.length > 6}
                   searchPlaceholder="搜索文章标题…"
                   align="right"
-                  className="min-w-0 flex-1 sm:w-[216px]"
+                  className="min-w-0 w-full sm:w-[216px]"
                   options={articlePool.map((item) => ({
                     value: item.id,
+                    keywords: item.title,
                     label: item.title.replace(/[（(][^（）()]*[\u4e00-\u9fff][^（）()]*[）)]/g, "").trim(),
                     hint: loadListeningProgress(item.id).evaluation ? "已评分" : LEVEL_HINTS[listeningCategory(item)],
                   }))}
@@ -380,6 +401,7 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                     refs.current[index] = node;
                   }}
                   value={currentWord}
+                  onFocus={() => saveView("dictation:" + id, index)}
                   readOnly={showTranscript}
                   autoCapitalize="none"
                   autoCorrect="off"

@@ -29,7 +29,7 @@ export default function MinePage({ user, theme, onToggleTheme, onLogout }: Props
       </div>
       <button type="button" role="switch" aria-checked={dark} onClick={onToggleTheme}
         className="zen-card flex min-h-14 w-full items-center gap-3 rounded-2xl px-4 text-sm font-medium">
-        <span className="text-accent [&_svg]:size-5">{icons.moon}</span>深色模式
+        <span className="text-accent [&_svg]:size-5">{icons.moon}</span>外观设置<span className="text-xs text-muted-fg">{dark ? "深色" : "浅色"}</span>
         <span className={`ml-auto flex h-6 w-11 items-center rounded-full p-[3px] ${dark ? "bg-accent" : "bg-[var(--border-subtle)]"}`}>
           <span className={`size-[18px] rounded-full bg-white shadow-sm transition-transform ${dark ? "translate-x-5" : ""}`} />
         </span>

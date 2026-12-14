@@ -182,7 +182,7 @@ export function useBackgroundMedia(options:BackgroundMediaOptions){
         detach?.();
         if (!isMobileViewport() || (latest.current.source && latest.current.source !== options.source)) return;
         const current = existingMedia ? existingMedia() : element;
-        if (current) minimize(current, track);
+        if (current) minimize(current, latest.current.track?.route === track.route ? latest.current.track : track);
       };
     }
     let bound:HTMLMediaElement|null=null;

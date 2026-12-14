@@ -36,7 +36,7 @@ export default function UpdatesPage({ c }: { c: ThemeColors }) {
   const downloadable = status === "available" || status === "downloadError";
   const installable = status === "ready" || status === "launched";
   return <div className="mx-auto w-full min-w-0 max-w-2xl space-y-4 break-words">
-    <EnglishPageHeader c={c} eyebrow="APP UPDATE" title="检查更新" description="下载新版，继续你的学习。">
+    <EnglishPageHeader c={c} title="检查更新">
       <p className="text-sm leading-relaxed" style={{ color: c.fgMuted }}>{isAndroidApp
         ? "正常覆盖更新会保留已下载的音视频和学习记录。下载完成后，由你点击打开系统安装。"
         : "网页端可查看最新版本和下载安装包。应用内更新请在安卓 App 的“我的 → 检查更新”中完成。"}</p>

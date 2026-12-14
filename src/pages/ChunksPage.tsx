@@ -1,5 +1,9 @@
+import { searchText } from "../components/ui/searchText";
+import { ResetFilters } from "../components/ui/SearchField";
+import { useSavedView } from "../features/navigation/studyHistory";
 import { useEffect, useMemo, useState } from "react";
-import { useNavigate } from "react-router";
+import { chunkRoute, loadVocabContexts } from "../features/review/reviewStore";
+import { Link, useNavigate } from "react-router";
 import { EnglishButton, EnglishEmptyState, EnglishFilterTabs, EnglishLoadMore, EnglishPageHeader } from "../components/english/EnglishUi";
 import { Card, Modal, SearchField } from "../components/ui";
 import {
@@ -70,10 +74,10 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
   const navigate = useNavigate();
   const [tick, setTick] = useState(0);
   const [sentenceEntries, setSentenceEntries] = useState<VocabEntry[]>([]);
-  const [statusFilter, setStatusFilter] = useState<StatusFilter>("all");
-  const [sourceFilter, setSourceFilter] = useState<SourceFilter>("all");
+  const [statusFilter, setStatusFilter] = useSavedView<StatusFilter>("chunks:status","all");
+  const [sourceFilter, setSourceFilter] = useSavedView<SourceFilter>("chunks:source","all");
   const [chunkLimit, setChunkLimit] = useState(24);
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useSavedView("chunks:query","");
   const [removedChunk, setRemovedChunk] = useState<UserChunk | null>(null);
 
   const [reviewOpen, setReviewOpen] = useState(false);
@@ -93,7 +97,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
     return () => window.removeEventListener("workspace:stats-updated", refresh);
   }, []);
 
-  void tick;
+  const contexts = useMemo(loadVocabContexts, [tick]);
   const chunks = hydrateLegacySentenceChunks(loadUserChunks(), sentenceEntries);
   const dueChunks = getDueUserChunks();
 
@@ -120,13 +124,13 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
   }, [chunks, dueChunks.length]);
 
   const filteredChunks = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = searchText(query);
     return chunks.filter((ch) => {
       if (statusFilter === "pending" && ch.mastered) return false;
       if (statusFilter === "mastered" && !ch.mastered) return false;
       if (sourceFilter !== "all" && sourceBucket(ch.source) !== sourceFilter) return false;
       if (q) {
-        const hay = `${ch.en} ${ch.zh} ${ch.context ?? ""} ${ch.sourceRef ?? ""}`.toLowerCase();
+        const hay = searchText(`${ch.en} ${ch.zh} ${ch.context ?? ""} ${ch.sourceRef ?? ""}`);
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -153,9 +157,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
     <div className="container-page space-y-4 pb-8 zen-page-enter">
       <EnglishPageHeader
         c={c}
-        eyebrow="MY COLLECTION · 我的收藏"
-        title="我的收藏"
-        description="集中管理你在小说、播客、影视与词卡中收藏的地道表达，支持按来源筛选与间隔重复回译复习。"
+        title="收藏夹"
         aside={
           counts.pending > 0 ? (
             <EnglishButton variant="primary" c={c} onClick={startChunkReview}>
@@ -218,49 +220,19 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
       ) : (
         <Card c={c}>
           <div className="p-3.5 sm:p-5 space-y-4">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-              <EnglishFilterTabs
-                c={c}
-                ariaLabel="收藏掌握状态"
-                value={statusFilter}
-                onChange={(v) => setStatusFilter(v as StatusFilter)}
-                tabs={[
-                  { id: "all", label: `全部 (${counts.total})` },
-                  { id: "pending", label: `未掌握 (${counts.pending})` },
-                  { id: "mastered", label: `已掌握 (${counts.mastered})` },
-                ]}
-              />
-              <SearchField
-                c={c}
-                value={query}
-                onChange={setQuery}
-                label="搜索收藏"
-                placeholder="搜索英文、中文或出处…"
-                className="sm:max-w-[260px]"
-              />
+            <EnglishFilterTabs c={c} ariaLabel="收藏掌握状态" segmented value={statusFilter}
+              onChange={id=>setStatusFilter(id as StatusFilter)}
+              tabs={[{id:"all",label:"全部 " + counts.total},{id:"pending",label:"未掌握 " + counts.pending},{id:"mastered",label:"已掌握 " + counts.mastered}]} />
+            <div className="flex items-center gap-1">
+              <SearchField c={c} value={query} onChange={setQuery} label="搜索收藏" placeholder="搜索英文、中文或出处" />
+              {(query || sourceFilter !== "all" || statusFilter !== "all") &&
+                <ResetFilters onClick={()=>{setQuery("");setStatusFilter("all");setSourceFilter("all");}} />}
             </div>
-
             <div className="flex flex-wrap items-center gap-1.5">
-              {(["all", "novel", "podcast", "shows", "card", "translator"] as SourceFilter[]).map((src) => {
-                const count = src === "all" ? counts.total : counts.bySource[src];
-                if (src !== "all" && count === 0) return null;
-                const active = sourceFilter === src;
-                return (
-                  <button
-                    key={src}
-                    type="button"
-                    onClick={() => setSourceFilter(src)}
-                    className="rounded-lg px-2.5 py-1 text-xs font-medium cursor-pointer transition-colors"
-                    style={
-                      active
-                        ? { background: c.accentDim, color: c.accent }
-                        : { background: c.inputBg, color: c.fgMuted }
-                    }
-                  >
-                    {SOURCE_LABELS[src]} ({count})
-                  </button>
-                );
-              })}
+              <EnglishFilterTabs c={c} ariaLabel="收藏来源" value={sourceFilter}
+                onChange={id=>setSourceFilter(id as SourceFilter)}
+                tabs={(Object.keys(SOURCE_LABELS) as SourceFilter[]).filter(id=>id==="all" || counts.bySource[id] || id===sourceFilter)
+                  .map(id=>({id,label:SOURCE_LABELS[id] + " " + (id==="all" ? counts.total : counts.bySource[id])}))} />
               {unmasteredInView > 0 && sourceFilter !== "all" && (
                 <button
                   type="button"
@@ -281,6 +253,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {visibleChunks.map((chunk) => {
                   const bucket = sourceBucket(chunk.source);
+                  const original = chunkRoute(chunk, contexts[chunk.en.trim().toLowerCase()]);
                   return (
                     <div
                       key={chunk.id}
@@ -305,6 +278,7 @@ export default function ChunksPage({ c }: { c: ThemeColors }) {
                           >
                             {SOURCE_LABELS[bucket]}
                           </span>
+                          {original && <Link to={original} state={{sourceText:chunk.context, sourceExcerpt:chunk.en}} className="py-2 text-xs font-medium text-accent">回到原文 ›</Link>}
                           {chunk.context && (
                             <span className="text-xs truncate max-w-full" style={{ color: c.fgMuted }} title={chunk.context}>
                               {chunk.context}

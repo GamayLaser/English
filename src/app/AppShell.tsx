@@ -6,11 +6,12 @@ import { createPortal } from "react-dom";
 import { NavLink, Outlet, useLocation } from "react-router";
 import type { UserProfile } from "@shared/schemas";
 import { navigationFor, type NavItem } from "./navigation";
-import { MobileHeader, MobileNavigation } from "./MobileNavigation";
+import { MobileNavigation } from "./MobileNavigation";
 import { MobileDetailContext } from "../features/navigation/mobileDetail";
 import BrandLogo from "../components/ui/BrandLogo";
 import GoalReminder from "../features/goals/GoalReminder";
 import { loadWrongBook } from "../features/english/storage";
+import { installSleepTimer } from "../features/media/sleepTimer";
 import { installGlobalSpacebarPlayback } from "../features/media/spacebarPlayback";
 import { isAndroidApp } from "../features/native/nativeApp";
 import { replaceFailedPrivateWorkspaceWithCloud, retryFailedPrivateWorkspaceSaves, subscribePrivateWorkspaceSyncErrors, type WorkspaceStorageMode } from "../features/persistence/privateWorkspaceStore";
@@ -166,6 +167,50 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
   }, [user?.id]);
 
   useEffect(() => installGlobalSpacebarPlayback(), []);
+  useEffect(installSleepTimer, [user?.id]);
+  useEffect(() => {
+    if (!androidApp || !navigator.vibrate) return;
+    const feedback = (e: MouseEvent) => {
+      if (e.target instanceof Element && e.target.closest(".mobile-navigation button,.zen-tool-chip,.vocab-action-btn,button[role=switch]")) navigator.vibrate(8);
+    };
+    document.addEventListener("click", feedback);
+    return () => document.removeEventListener("click",feedback);
+  }, [androidApp]);
+  useEffect(() => {
+    const normalize = (value: string) => value.trim().replace(/\s+/g, " ").toLowerCase();
+    const targets = [location.state?.sourceText, location.state?.sourceExcerpt]
+      .filter((value): value is string => typeof value === "string" && !!value.trim()).map(normalize);
+    if (!targets.length || !["/reading","/podcasts","/shows","/american-english","/englishpod"].includes(location.pathname)) return;
+    const find = () => {
+      const lines = Array.from(document.querySelectorAll<HTMLElement>("[data-reading-line], [data-audio-cue], [data-transcript-line]"));
+      let line: HTMLElement | undefined;
+      for (const target of targets) {
+        line = lines.find(node => normalize(node.dataset.readingText ?? node.textContent ?? "").includes(target));
+        if (line) break;
+      }
+      if (!line) return;
+      window.clearInterval(timer);
+      line.scrollIntoView({block:"center"});
+      line.animate([{backgroundColor:"var(--accent-soft-strong)"},{backgroundColor:"transparent"}], {duration:2400});
+    };
+    const timer = window.setInterval(find,250);
+    const limit = window.setTimeout(() => window.clearInterval(timer),8000);
+    return () => { window.clearInterval(timer); window.clearTimeout(limit); };
+  }, [location.key]);
+  useEffect(() => {
+    const focus = (e: FocusEvent) => {
+      const field = e.target;
+      if (!(field instanceof HTMLElement) || !field.matches("input,textarea,[contenteditable=true]")) return;
+      window.setTimeout(() => {
+        if (document.activeElement !== field) return;
+        const viewport = window.visualViewport;
+        const bottom = (viewport?.height ?? innerHeight) + (viewport?.offsetTop ?? 0);
+        if (field.getBoundingClientRect().bottom > bottom - 80) field.scrollIntoView({block:"center"});
+      }, 320);
+    };
+    document.addEventListener("focusin", focus);
+    return () => document.removeEventListener("focusin", focus);
+  }, []);
 
   useEffect(() => subscribePrivateWorkspaceSyncErrors((message) => setSyncNotice(message)), []);
 
@@ -176,14 +221,13 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
     >
       {/* Minimal Top Navigation Bar */}
       <header
-        className="app-shell-header no-print sticky top-0 z-30 shrink-0 border-b px-3.5 md:px-6 zen-glass"
+        className="app-shell-header hidden lg:block no-print sticky top-0 z-30 shrink-0 border-b px-3.5 md:px-6 zen-glass"
         style={{
           background: "var(--bg-surface)",
           borderColor: "var(--border-subtle)",
           paddingTop: "env(safe-area-inset-top)",
         }}
       >
-        <MobileHeader groups={mobile} />
         <div className="mx-auto max-w-[1440px] hidden lg:flex items-center justify-between gap-2.5 h-14">
           {/* Brand */}
           <NavLink to="/today" className="flex min-h-10 items-center gap-2 shrink-0">
@@ -199,7 +243,7 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           {/* Desktop Horizontal Nav Links */}
           <nav className="hidden lg:flex items-center gap-0.5 overflow-visible py-1">
             {navGroups.map((group) => {
-              const groupActive = group.title === "词汇"
+              const groupActive = group.title === "词句"
                 ? vocabRoute
                 : group.items.some((item) => location.pathname.startsWith(item.to));
               if (group.items.length === 1) {
@@ -301,10 +345,10 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           Cadence {update.release?.versionName} {update.status === "ready" ? "已下载，点击安装" : "可更新，点击查看"}
         </NavLink>
       )}
-      <main className="flex-1 min-w-0">
+      <main className="flex-1 min-w-0 max-lg:pt-[env(safe-area-inset-top)]">
         <div
           className="w-full px-3 py-3 sm:px-4 sm:py-4 md:px-7 md:py-6"
-          style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}
+          style={hideMobileNav ? undefined : { paddingBottom: "0.75rem" }}
         >
           <GoalReminder c={_colors} />
           <MobileDetailContext.Provider value={setMobileDetail}>

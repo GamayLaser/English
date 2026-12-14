@@ -8,6 +8,8 @@ import { flushPlaybackPosition, rememberPlaybackPosition } from '../media/playba
 import { saveLastNovelChapterId } from '../novel/novelStore';
 import { saveLastPodcastId } from '../podcast/podcastStore';
 interface NativeBridge extends PlaybackBridge {
+ setSleepTimer(options:{deadline:number;atEnd:boolean}):Promise<unknown>;
+ addListener(event:'sleepExpired',callback:()=>void):Promise<PluginListenerHandle>;
  addListener(event:'playbackState',callback:(state:PlaybackState)=>void):Promise<PluginListenerHandle>;
  addListener(event:'playbackCommand',callback:(event:{sessionId:string;action:string;position?:number})=>void):Promise<PluginListenerHandle>;
  addListener(event:'openPlayback',callback:(event:{route:string})=>void):Promise<PluginListenerHandle>;

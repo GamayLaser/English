@@ -1,3 +1,9 @@
+import { searchText } from "../components/ui/searchText";
+import { ResetFilters } from "../components/ui/SearchField";
+import SearchField from "../components/ui/SearchField";
+import { sleepAfterTrack, setSleepTimer } from "../features/media/sleepTimer";
+import { useReadingStyle, useReaderPosition } from "../features/reading/readingOptions";
+import { useVisit, useListPosition, useSavedView, savedView, recentVisits } from "../features/navigation/studyHistory";
 import { PlaybackRouteRequest } from "../features/native/playbackRouteRequest";
 import { shouldRestartSentenceLoop } from "../features/media/sentenceLoop";
 import { useLocation, useSearchParams } from "react-router";
@@ -10,12 +16,13 @@ import type { VocabEntry } from "@shared/schemas";
 import { EnglishLoadMore, EnglishPageHeader } from "../components/english/EnglishUi";
 import { OfflineDownloadButton } from "../components/english/OfflineDownloadButton";
 import { placeVocabCard, VocabCardPopover, VocabLinkedText, type VocabCardAnchor } from "../components/english/VocabCardPopover";
+import { BackButton } from "../components/ui/BackButton";
 import { ReaderHeader, ReaderToolDock } from "../components/reading/ReaderLayout";
 import { SelectionPopup } from "../components/reading/SelectionPopup";
 import { buildAnnotatedSegments, loadMediaAnnotations, type MediaAnnotation } from "../features/reading/mediaAnnotations";
 import { useSelectionTranslate } from "../features/reading/useSelectionTranslate";
 import { Card } from "../components/ui";
-import { filterChipClassName, filterChipStyle } from "../components/ui/styles";
+import { ChoiceTabs } from "../components/ui/ChoiceTabs";
 import { addUserChunk } from "../features/chunks/chunksStore";
 import { findCueIndexAtTime } from "../features/media/cueLookup";
 import { resolveMediaUrl } from "../features/media/mediaUrl";
@@ -213,8 +220,9 @@ function isSeriesItem(item: ShowItem): boolean {
 export default function ShowsPage({ c }: { c: ThemeColors }) {
   const [statusMessage, setStatusMessage] = useState("");
   const [shows, setShows] = useState<ShowItem[]>([]);
-  const [showCategory, setShowCategory] = useState<ShowCategory>("all");
-  const [libraryLimit, setLibraryLimit] = useState(24);
+  const [showQuery,setShowQuery] = useSavedView("showQuery","");
+  const [showCategory, setShowCategory] = useSavedView<ShowCategory>("showCategory", "all");
+  const [libraryLimit, setLibraryLimit] = useSavedView("libraryLimit", 24);
   const [showsLoading, setShowsLoading] = useState(true);
 
   const [activeTitle, setActiveTitle] = useState("未选择视频");
@@ -231,8 +239,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const activeCueIndexRef = useRef(-1);
   const [subMode, setSubMode] = useState<SubtitleMode>(loadShowSubMode);
   const [speed, setSpeed] = useState(() => loadStoredPlaybackRate(workspaceStorage, SHOWS_RATE_KEY));
-  const [fontIdx, setFontIdx] = useState(0);
-  const fontStyle = READING_FONT_SIZES[fontIdx] ?? READING_FONT_SIZES[0];
+  const { fontIdx, setFontIdx, fontStyle } = useReadingStyle();
   const [loopSentence, setLoopSentence] = useState(false);
   const [lockedCue, setLockedCue] = useState<SubtitleCue | null>(null);
   const [viewMode, setViewMode] = useState<"video" | "audio">("video");
@@ -272,7 +279,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   const pendingSeekSecRef = useRef<number | null>(null);
   const skipNextAutoScrollRef = useRef(false);
   const autoScrollPausedRef = useRef(false);
-  const autoScrollResumeTimerRef = useRef<number | null>(null);
+  const [manualScroll, setManualScroll] = useState(false);
+  useEffect(() => {
+    autoScrollPausedRef.current = false;
+    setManualScroll(false);
+  }, [videoSrc]);
 
   useEffect(() => {
     const updateOrientation = () => setPortraitViewport(window.innerHeight > window.innerWidth);
@@ -418,24 +429,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     });
   }, []);
 
-  const pauseAutoScroll = useCallback(() => {
+  function pauseAutoScroll() {
+    if (activeCueIndex < 0) return;
     autoScrollPausedRef.current = true;
-    if (autoScrollResumeTimerRef.current !== null) {
-      window.clearTimeout(autoScrollResumeTimerRef.current);
-    }
-    autoScrollResumeTimerRef.current = window.setTimeout(() => {
-      autoScrollPausedRef.current = false;
-      autoScrollResumeTimerRef.current = null;
-      if (!mediaPlaying) return;
-      scrollActiveCueToCenter("smooth");
-    }, 4000);
-  }, [mediaPlaying, scrollActiveCueToCenter]);
-
-  useEffect(() => {
-    return () => {
-      if (autoScrollResumeTimerRef.current !== null) window.clearTimeout(autoScrollResumeTimerRef.current);
-    };
-  }, []);
+    setManualScroll(true);
+  }
 
   useEffect(() => {
     if (!mediaPlaying || autoScrollPausedRef.current || activeCueIndex < 0) return;
@@ -498,10 +496,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       const el = videoRef.current;
       if (!el) return;
       autoScrollPausedRef.current = false;
-      if (autoScrollResumeTimerRef.current !== null) {
-        window.clearTimeout(autoScrollResumeTimerRef.current);
-        autoScrollResumeTimerRef.current = null;
-      }
+      setManualScroll(false);
       skipNextAutoScrollRef.current = true;
       setLockedCue(cue);
       const idx = findCueIndexAtTime(cues, cue.startSec + 0.001);
@@ -523,6 +518,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
   );
 
   function closeAudio() {
+    setSleepTimer(0);
     void stopPlayback();
     const el = videoRef.current;
     if (el) el.pause();
@@ -597,6 +593,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         context: contextSentence.slice(0, 120),
         source: "shows",
         sourceRef: activeTitle,
+        route: `/shows?item=${encodeURIComponent(activeShowId)}`,
       });
     }
     setVocabBookmarks(next);
@@ -643,6 +640,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     if (item) void selectShow(item);
   }, [routeRequest, routeQuery, shows]);
   useMobileDetail(Boolean(videoSrc));
+  useVisit("/shows", videoSrc ? activeTitle : "", activeShowId);
+  useListPosition("shows", !videoSrc && !showsLoading);
   useBackgroundMedia({ source: videoSrc,
     track: activeShowId ? { title: activeTitle, route: `/shows?item=${encodeURIComponent(activeShowId)}`, progressKey: `show:${activeShowId}` } : undefined,
     showVideo: viewMode === "video" || anyFullscreen, media: () => videoRef.current,
@@ -651,6 +650,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
 
   function backToLibrary() {
     if (!isMobileViewport()) {
+      setSleepTimer(0);
       void stopPlayback();
       const el = videoRef.current;
       if (el) {
@@ -730,52 +730,32 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     return (
       <>
         {toolChip("返回片库", () => { setToolsDrawerOpen(false); backToLibrary(); })}
-        <div
-          role="group"
-          aria-label="播放模式"
-          className="grid grid-cols-2 gap-1 rounded-xl p-1"
-          style={{ background: c.inputBg }}
-        >
-          <button
-            type="button"
-            onClick={() => { setViewMode("video"); setToolsDrawerOpen(false); }}
-            className="rounded-lg py-1.5 text-[11px] font-semibold cursor-pointer transition-colors"
-            style={viewMode === "video" ? { background: c.accent, color: c.accentFg } : { color: c.fgSub }}
-          >
-            视频
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              setViewMode("audio");
-              setToolsDrawerOpen(false);
-              if (!mediaPlaying) {
-                activeCueIndexRef.current = -1;
-                setActiveCueIndex(-1);
-              }
-            }}
-            className="rounded-lg py-1.5 text-[11px] font-semibold cursor-pointer transition-colors"
-            style={viewMode === "audio" ? { background: c.accent, color: c.accentFg } : { color: c.fgSub }}
-          >
-            音频
-          </button>
-        </div>
+        <ChoiceTabs segmented ariaLabel="播放模式" value={viewMode}
+          tabs={[{id:"video",label:"视频"},{id:"audio",label:"音频"}]}
+          onChange={mode=>{
+            setViewMode(mode as typeof viewMode);
+            setToolsDrawerOpen(false);
+            if (mode==="audio" && !mediaPlaying) {
+              activeCueIndexRef.current = -1;
+              setActiveCueIndex(-1);
+            }
+          }} />
         {viewMode === "audio" && (
           <>
             {toolChip(
-              mediaPlaying ? "暂停" : audioArmed ? "继续" : "播放音频",
+              mediaPlaying ? "暂停" : audioArmed ? "继续" : "播放",
               () => {
                 setAudioArmed(true);
                 togglePlayPause();
               },
               mediaPlaying || audioArmed,
             )}
-            {(mediaPlaying || audioArmed) && toolChip("关闭音频", () => { closeAudio(); setToolsDrawerOpen(false); })}
+            {(mediaPlaying || audioArmed) && toolChip("停止", () => { closeAudio(); setToolsDrawerOpen(false); })}
           </>
         )}
         {toolChip(`字幕 ${subModeLabel}`, cycleSubMode, subMode !== "bilingual")}
-        {toolChip(`字号 ${fontStyle.label}`, () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
-        {toolChip(`${speed}×`, () => setSpeed((s) => {
+        {toolChip("字号", () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
+        {toolChip(`${speed === 1 ? "1.0" : speed}×`, () => setSpeed((s) => {
           const next = nextPlaybackRate(s);
           workspaceStorage.setItem(SHOWS_RATE_KEY, String(next));
           return next;
@@ -805,7 +785,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     <div
       className={
         videoSrc
-          ? `${cssLandscapeFs ? "" : "zen-page-enter "}-mx-3 -my-3 sm:-mx-4 sm:-my-4 px-1 pt-1.5 pb-1.5 sm:px-2 h-[calc(100dvh-3.5rem)] flex flex-col gap-1.5 overflow-hidden md:-mx-7 md:-my-6 md:px-2.5 md:pt-2 md:pb-2 lg:px-2`
+          ? `${cssLandscapeFs ? "" : "zen-page-enter "}reader-screen -mx-3 -my-3 sm:-mx-4 sm:-my-4 px-1 pt-1.5 pb-1.5 sm:px-2 h-[calc(100dvh-3.5rem)] flex flex-col gap-1.5 overflow-hidden md:-mx-7 md:-my-6 md:px-2.5 md:pt-2 md:pb-2 lg:px-2`
           : "space-y-4 pb-8 zen-page-enter"
       }
     >
@@ -813,9 +793,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         <div className="container-page">
           <EnglishPageHeader
             c={c}
-            eyebrow="CINEMA & SERIES STUDIO"
-            title="影视精听"
-            description="选择 VOA Let's Learn English 课程、美剧或电影，点击字幕开始精听。"
+            title="影视精听" aside={<span className="text-sm text-muted-fg">{shows.length} 部</span>}
           />
         </div>
       ) : null}
@@ -843,7 +821,8 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         <div className="shrink-0 flex flex-col gap-2 min-w-0">
           {viewMode === "video" && (
             <div className="flex items-center justify-between gap-2 px-1">
-              <h1 className="text-xs sm:text-sm font-semibold truncate min-w-0" style={{ color: c.fg }}>
+              <div className="relative size-11 shrink-0 lg:hidden"><BackButton reader /></div>
+              <h1 className="flex-1 text-xs sm:text-sm font-semibold truncate min-w-0" style={{ color: c.fg }}>
                 {activeTitle}
               </h1>
               {cues.length > 0 && (
@@ -897,7 +876,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                     setActiveCueIndex(-1);
                   }
                 }}
-                onEnded={() => setMediaPlaying(false)}
+                onEnded={e => { sleepAfterTrack(e.currentTarget); setMediaPlaying(false); }}
                 onLoadedMetadata={(e) => {
                   const { videoWidth, videoHeight, duration } = e.currentTarget;
                   if (Number.isFinite(duration) && duration > 0) setMediaDuration(duration);
@@ -1021,7 +1000,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           </Card>
 
           {/* Desktop Current Sentence Spotlight (compact, actions moved to collapsible dock) */}
-          {viewMode === "video" && cues.length > 0 && (
+          {viewMode === "video" && activeCue && cues.length > 0 && (
             <Card c={c} className="hidden lg:block p-3.5">
               <div className="min-w-0">
                 <p className="text-xs font-medium" style={{ color: c.fgMuted }}>
@@ -1029,7 +1008,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                 </p>
                 {subMode === "hidden" ? (
                   <p className="mt-1 text-sm italic" style={{ color: c.fgMuted }}>
-                    无字幕盲听中 — 先听再对照右侧台词或切换字幕模式
+                    盲听中
                   </p>
                 ) : activeCue ? (
                   <p
@@ -1044,11 +1023,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   >
                     {activeCue.en}
                   </p>
-                ) : (
-                  <p className="mt-1 text-sm" style={{ color: c.fgMuted }}>
-                    播放视频或点击右侧任意一句开始精听
-                  </p>
-                )}
+                ) : null}
               </div>
             </Card>
           )}
@@ -1115,6 +1090,11 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         </div>
 
         <ReaderToolDock
+              resumeFollow={manualScroll && activeCueIndex >= 0 ? () => {
+                autoScrollPausedRef.current = false;
+                setManualScroll(false);
+                scrollActiveCueToCenter("smooth");
+              } : undefined}
           c={c}
           drawerOpen={toolsDrawerOpen}
           onDrawerOpenChange={setToolsDrawerOpen}
@@ -1126,16 +1106,16 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       </div>
       ) : (() => {
         /* Cinema Poster Show Library (2-layer: Canvas -> Poster Cards) */
-          const voaItems = shows.filter(isVoaLessonItem);
-          const dramaItems = shows.filter((item) => isSeriesItem(item) && !isVoaLessonItem(item));
-          const movieItems = shows.filter((item) => !isSeriesItem(item));
-          const seriesItems = [...voaItems, ...dramaItems];
-          const seriesCount = seriesItems.length;
+          const q = searchText(showQuery);
+          const results = q ? shows.filter(item => searchText((item.title + " " + item.id)).includes(q)) : shows;
+          const voaItems = results.filter(isVoaLessonItem);
+          const dramaItems = results.filter((item) => isSeriesItem(item) && !isVoaLessonItem(item));
+          const movieItems = results.filter((item) => !isSeriesItem(item));
           const voaCount = voaItems.length;
           const dramaCount = dramaItems.length;
           const movieCount = movieItems.length;
           const filteredCount =
-            showCategory === "all" ? shows.length : showCategory === "voa" ? voaCount : showCategory === "series" ? dramaCount : movieCount;
+            showCategory === "all" ? results.length : showCategory === "voa" ? voaCount : showCategory === "series" ? dramaCount : movieCount;
 
           const renderShowCard = (item: ShowItem, idx: number) => {
             const isSeries = isSeriesItem(item);
@@ -1224,7 +1204,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                         {item.title}
                       </p>
                       <p className="mt-0.5 truncate text-[11px] sm:text-xs" style={{ color: c.fgMuted }}>
-                        {isSeries ? (isVoa ? "VOA Let's Learn English" : "美剧剧集") : "完整电影"} · {item.subtitleUrl ? "点击进入精听" : "无外挂字幕"}
+                        {isSeries ? (isVoa ? "VOA Let's Learn English" : "美剧剧集") : "完整电影"}{!item.subtitleUrl && " · 无字幕"}
                       </p>
                     </div>
                     <span
@@ -1256,44 +1236,21 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
                   : [{ key: "series", title: "美剧", subtitle: `${dramaCount} 集美剧剧集`, items: dramaItems }];
 
           return (
-        <section className="container-page space-y-6">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>
-              MEDIA LIBRARY · {filteredCount} 部作品
-            </p>
-            <div className="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="影视分类">
-              {(
-                [
-                  { id: "all", label: `全部 (${shows.length})` },
-                  { id: "voa", label: `Let's Learn English (${voaCount})` },
-                  { id: "series", label: `美剧 (${dramaCount})` },
-                  { id: "movie", label: `电影 (${movieCount})` },
-                ] as const
-              ).map((tab) => {
-                const active = showCategory === tab.id;
-                return (
-                  <button
-                    key={tab.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={active}
-                    onClick={() => { setShowCategory(tab.id); setLibraryLimit(24); }}
-                    className={filterChipClassName(true)}
-                    style={filterChipStyle(active, c)}
-                  >
-                    {tab.label}
-                  </button>
-                );
-              })}
-            </div>
+        <section className="container-page space-y-3">
+          <ChoiceTabs segmented ariaLabel="影视分类" value={showCategory}
+            tabs={[{id:"all",label:"全部"},{id:"voa",label:"VOA"},{id:"series",label:"美剧"},{id:"movie",label:"电影"}]}
+            onChange={id=>{setShowCategory(id as ShowCategory);setLibraryLimit(24);}} />
+          <div className="flex items-center gap-1">
+            <SearchField c={c} value={showQuery} onChange={v=>{setShowQuery(v);setLibraryLimit(24);}}
+              label="搜索影视" placeholder="搜索片名或集号" />
+            {(showQuery || showCategory !== "all") && <ResetFilters onClick={()=>{setShowQuery("");setShowCategory("all");setLibraryLimit(24);}} />}
           </div>
-
           {showsLoading ? (
             <p className="py-12 text-center text-sm" style={{ color: c.fgMuted }}>正在读取片库…</p>
           ) : filteredCount === 0 ? (
             <Card c={c} className="p-8 text-center">
               <p className="text-sm" style={{ color: c.fgMuted }}>
-                当前分类下暂时还没有作品。
+                没有匹配的影视
               </p>
             </Card>
           ) : (

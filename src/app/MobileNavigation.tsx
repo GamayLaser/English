@@ -1,45 +1,14 @@
 import { useCallback, useLayoutEffect, useRef, useState } from "react";
-import { Link, NavLink, useLocation, useNavigate, useNavigationType } from "react-router";
-import BrandLogo from "../components/ui/BrandLogo";
+import { Link, NavLink, useLocation, useNavigationType } from "react-router";
+
 import { CloseIcon } from "../components/ui/navigationIcons";
 import { isMobileViewport } from "../features/navigation/mobileDetail";
 import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import { MobileMiniPlayer } from "../features/media/mobileMiniPlayer";
 import type { NavGroup } from "./navigation";
 
-export function MobileHeader({ groups }: { groups: NavGroup[] }) {
-  const { pathname } = useLocation();
-  const navigate = useNavigate();
-  const navigationType = useNavigationType();
-  useLayoutEffect(() => {
-    if (navigationType !== "POP" && isMobileViewport()) window.scrollTo(0, 0);
-  }, [pathname, navigationType]);
-  const group = groups.find(g => g.items.some(item => item.to === pathname));
-  const title = pathname === "/mine" ? "我的" : group?.items.find(item => item.to === pathname)?.label;
-  function goBack() {
-    const state = window.history.state;
-    if (state?.cadenceBack != null || state?.idx > 0) navigate(-1);
-    else navigate(group?.title === "我的" ? "/mine" : "/today", { replace: true });
-  }
-  return (
-    <div className="flex h-[52px] items-center justify-center lg:hidden">
-      {pathname === "/today" ? (
-        <div className="flex items-center gap-2 text-lg font-semibold tracking-tight" style={{ fontFamily: "var(--font-serif)" }}>
-          <BrandLogo size={25} /> Cadence
-        </div>
-      ) : (
-        <>
-          <button type="button" onClick={goBack} aria-label="返回" className="absolute left-2 grid size-11 place-items-center rounded-full active:bg-info-dim">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m15 5-7 7 7 7" /></svg>
-          </button>
-          <span className="text-base font-semibold">{title ?? "Cadence"}</span>
-        </>
-      )}
-    </div>
-  );
-}
-
 function SectionSheet({ group, close }: { group: NavGroup; close: () => void }) {
+  const touchY = useRef(0);
   const dialog = useRef<HTMLDialogElement>(null);
   useCadenceDismiss(true, close);
   useLayoutEffect(() => {
@@ -57,7 +26,8 @@ function SectionSheet({ group, close }: { group: NavGroup; close: () => void }) 
   }, [close]);
 
   return (
-    <dialog ref={dialog} aria-label={group.title} onCancel={close}
+    <dialog ref={dialog} onTouchStart={e => { touchY.current = e.touches[0].clientY; }}
+      onTouchEnd={e => { if (!e.currentTarget.scrollTop && e.changedTouches[0].clientY - touchY.current > 65) close(); }} aria-label={group.title} onCancel={close}
       onClick={event => { if (event.target === event.currentTarget) close(); }}
       className="fixed inset-x-0 top-auto bottom-0 m-auto mb-0 max-h-[85dvh] w-full max-w-xl overflow-y-auto overscroll-contain rounded-t-3xl border-0 bg-card p-0 text-inherit shadow-xl backdrop:bg-black/40">
       <div className="px-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-2">
@@ -109,6 +79,10 @@ function BottomTabs({ groups }: { groups: NavGroup[] }) {
 
 export function MobileNavigation({ groups, hidden }: { groups: NavGroup[]; hidden: boolean }) {
   const { pathname } = useLocation();
+  const navigationType = useNavigationType();
+  useLayoutEffect(() => {
+    if (navigationType !== "POP" && isMobileViewport()) window.scrollTo(0, 0);
+  }, [pathname, navigationType]);
   return (
     <div className={`mobile-navigation no-print sticky bottom-0 z-40 shrink-0 border-t border-border-sub bg-card pb-[env(safe-area-inset-bottom)] lg:hidden ${hidden ? "hidden" : ""}`}>
       <MobileMiniPlayer />

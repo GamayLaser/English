@@ -1,3 +1,5 @@
+import { useSavedView } from "../features/navigation/studyHistory";
+import { useVisit } from "../features/navigation/studyHistory";
 import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -7,7 +9,7 @@ import type { GeneratedExercise } from "@shared/aiExercise";
 import AdaptivePanel from "../features/adaptive/AdaptivePanel";
 import { buildGenerateRequest, loadAbilityProfile, loadAdaptiveHistory, loadAdaptivePreference, loadCurrentExercise, NEEDS_REVIEW_SCORE, recordAdaptiveAttempt, saveAdaptivePreference, saveCurrentExercise } from "../features/adaptive/adaptiveStore";
 import { requestAiExercise } from "../features/adaptive/aiExerciseClient";
-import { EnglishButton, EnglishEmptyState, EnglishPageHeader } from "../components/english/EnglishUi";
+import { EnglishButton, EnglishEmptyState, EnglishPageHeader, EnglishFilterTabs } from "../components/english/EnglishUi";
 import { Modal } from "../components/ui";
 import { loadUserChunks } from "../features/chunks/chunksStore";
 import { speakVocabText } from "../features/vocab/vocabStore";
@@ -46,7 +48,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
     const firstPending = topics.find((t) => !loadWritingProgress(t.id).evaluation);
     return firstPending?.id ?? topics[0]?.id ?? "";
   });
-  const [levelFilter, setLevelFilter] = useState<"all" | "basic" | "intermediate" | "real">("all");
+  const [levelFilter, setLevelFilter] = useSavedView<"all" | "basic" | "intermediate" | "real">("writing:level","all");
   const [searchParams, setSearchParams] = useSearchParams();
   const [aiExercise, setAiExercise] = useState<GeneratedExercise | null>(() => loadCurrentExercise("writing"));
   const [aiMode, setAiMode] = useState(false);
@@ -65,6 +67,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
   const [topicModalOpen, setTopicModalOpen] = useState(false);
   const [chunkMode, setChunkMode] = useState(false);
   const draftInputRef = useRef<HTMLTextAreaElement>(null);
+  useVisit("/writing", topic?.title ?? "", topic?.id);
   useStudyActivity({ module: "writing", contentId: topic?.id ?? "", title: topic?.title ?? "", enabled: Boolean(progress.draft.trim()) });
 
   const targetChunks = useMemo(
@@ -205,8 +208,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
   return <div className="container-page flex flex-col gap-3.5 sm:gap-5 pb-8 zen-page-enter">
     <EnglishPageHeader
       c={c}
-      eyebrow="WRITING PRACTICE"
-      title="写作训练"
+      title="写作"
       aside={
         <>
           <EnglishButton variant={aiMode ? "primary" : "secondary"} c={c} aria-pressed={aiMode} onClick={toggleAiMode} className="text-xs sm:text-sm">
@@ -298,35 +300,13 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
       <div className="space-y-4">
         <div className="flex items-center justify-between">
           <div>
-            <p className="type-caption font-semibold tracking-[0.14em] uppercase" style={{ color: c.accent }}>WRITING TOPICS</p>
             <h3 className="type-title mt-0.5" style={{ color: c.fg }}>选择写作题目</h3>
           </div>
           <EnglishButton variant="ghost" c={c} onClick={() => setTopicModalOpen(false)}>关闭</EnglishButton>
         </div>
-        <div className="flex flex-wrap gap-1.5">
-          {(
-            [
-              { id: "all", label: "全部" },
-              { id: "basic", label: "基础" },
-              { id: "intermediate", label: "进阶" },
-              { id: "real", label: "真实场景" },
-            ] as const
-          ).map((tab) => (
-            <button
-              key={tab.id}
-              type="button"
-              onClick={() => setLevelFilter(tab.id)}
-              className="rounded-lg px-2.5 py-1 text-xs font-medium cursor-pointer"
-              style={
-                levelFilter === tab.id
-                  ? { background: c.accentDim, color: c.accent }
-                  : { background: c.inputBg, color: c.fgMuted }
-              }
-            >
-              {tab.label}
-            </button>
-          ))}
-        </div>
+        <EnglishFilterTabs c={c} ariaLabel="写作难度" value={levelFilter}
+          onChange={id=>setLevelFilter(id as typeof levelFilter)}
+          tabs={[{id:"all",label:"全部"},{id:"basic",label:"基础"},{id:"intermediate",label:"进阶"},{id:"real",label:"真实场景"}]} />
         <div className="max-h-[55vh] overflow-y-auto space-y-2 pr-1">
           {topics
             .filter((item) => levelFilter === "all" || item.level === levelFilter)

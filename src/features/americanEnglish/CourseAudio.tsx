@@ -1,3 +1,6 @@
+import { SleepButton } from "../media/SleepButton";
+import { watchSleepMedia, sleepAfterTrack, releaseSleepMedia } from "../media/sleepTimer";
+import { closeMini } from "../media/mobilePlayback";
 import { useEffect, useRef, useState } from "react";
 import { SelectDropdown } from "../../components/ui";
 import { EnglishButton } from "../../components/english/EnglishUi";
@@ -88,11 +91,12 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
   }, [playing, activeCues]);
   useEffect(() => {
     const audio = audioRef.current;
-    return () => { generation.current++; audio?.pause(); };
+    return () => { generation.current++; audio?.pause(); if(audio) releaseSleepMedia(audio); };
   }, []);
   useEffect(() => { onPlayingChange?.(playing); }, [playing, onPlayingChange]);
   return <section className="space-y-3" aria-label="课程原录音与逐句播放">
-    <div className="flex items-center gap-2">
+    <div className="flex flex-wrap items-center gap-2">
+      <SleepButton />
       <EnglishButton
         c={c}
         variant="primary"
@@ -141,7 +145,7 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
     <audio ref={audioRef} src={resolveMediaUrl(lesson.audioUrl)} preload="metadata" controls={transcript} className={transcript ? "w-full" : "hidden"} aria-label={`${lesson.title} 原录音`}
       onPointerDown={() => { stopAt.current = null; generation.current++; }}
       onTimeUpdate={syncPlayback}
-      onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)}
+      onPlay={e => {closeMini();watchSleepMedia(e.currentTarget);setPlaying(true)}} onPause={() => setPlaying(false)} onEnded={e => {sleepAfterTrack(e.currentTarget);setPlaying(false)}}
       onError={() => { setPlaying(false); setError("原录音无法加载，请检查本地媒体文件。"); }} />
     {error && <p role="alert" className="text-sm" style={{ color: c.danger }}>{error}</p>}
     {(transcript || showCuePicker) && (

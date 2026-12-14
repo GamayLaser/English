@@ -15,18 +15,18 @@ const member = { role: "member", allowedMenus: [] };
 
 test("mobile groups cover all desktop links once, merging the course into media", () => {
   const { desktop, mobile } = navigationFor(member, false);
-  assert.deepEqual(labels(desktop), ["今日", "赖世雄", "词汇", "视听", "训练", "我的"]);
-  assert.deepEqual(labels(mobile), ["今日", "词汇", "视听", "训练", "我的"]);
-  assert.deepEqual(links([mobile[2]]), ["/american-english", "/reading", "/shows", "/podcasts", "/englishpod"]);
+  assert.deepEqual(labels(desktop), ["今日", "赖世雄美语", "词句", "视听", "练习", "我的"]);
+  assert.deepEqual(labels(mobile), ["今日", "词句", "视听", "练习", "我的"]);
+  assert.deepEqual(links([mobile[2]]), ["/american-english", "/englishpod", "/reading", "/podcasts", "/shows"]);
   assert.deepEqual(links(mobile).sort(), links(desktop).sort());
-  assert.deepEqual(links([mobile[4]]), ["/chunks", "/wrongbook", "/reports"]);
+  assert.deepEqual(links([mobile[4]]), ["/chunks", "/wrongbook", "/reports", "/preferences"]);
 });
 
 test("a restricted account sees only granted learning links and no empty sections", () => {
   const { mobile } = navigationFor({ ...member, allowedMenus: ["american-english", "writing"] }, false);
-  assert.deepEqual(labels(mobile), ["今日", "视听", "训练", "我的"]);
-  assert.deepEqual(links(mobile), ["/today", "/review", "/american-english", "/writing", "/chunks", "/wrongbook", "/reports"]);
-  assert.deepEqual(labels(navigationFor({ ...member, allowedMenus: ["cards"] }, false).mobile), ["今日", "词汇", "我的"]);
+  assert.deepEqual(labels(mobile), ["今日", "视听", "练习", "我的"]);
+  assert.deepEqual(links(mobile), ["/today", "/review", "/american-english", "/writing", "/chunks", "/wrongbook", "/reports", "/preferences"]);
+  assert.deepEqual(labels(navigationFor({ ...member, allowedMenus: ["cards"] }, false).mobile), ["今日", "词句", "我的"]);
 });
 
 test("personal links respect platform and role independently", () => {

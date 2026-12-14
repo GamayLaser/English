@@ -44,9 +44,7 @@ export default function WrongbookPage({
     <div className="container-page space-y-3.5 sm:space-y-5 pb-8 zen-page-enter">
       <EnglishPageHeader
         c={c}
-        eyebrow="REVIEW QUEUE"
         title="错题本"
-        description="默认只显示还没通过的题。开始强化后，这一组全部来自错题本。"
         aside={
           <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto">
             <span

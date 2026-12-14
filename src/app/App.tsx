@@ -21,6 +21,7 @@ import "../features/navigation/cadenceBackStack";
 import { installReaderSelectionMenu } from "../features/native/readerSelection";
 import { clearCachedUser, loadCachedUser, safeRedirectPath, saveCachedUser } from "./authSession";
 
+const PreferencesPage = lazy(() => import("../pages/PreferencesPage"));
 const TodayPage = lazy(() => import("../pages/TodayPage"));
 const ShowsPage = lazy(() => import("../pages/ShowsPage"));
 const PodcastsPage = lazy(() => import("../pages/PodcastsPage"));
@@ -317,15 +318,16 @@ function AppRouter({
         >
           <Route element={<StorageGate ready={storageMode !== "loading"} />}>
           <Route element={<ModuleGate user={user} enforce={authRequired} />}>
+          <Route path="/preferences" element={<PreferencesPage c={colors} />} />
           <Route path="/mine" element={<MinePage user={user} theme={theme} onToggleTheme={onToggleTheme} onLogout={handleLogoutAndRedirect} />} />
-          <Route path="/today" element={<TodayPage c={colors} />} />
+          <Route path="/today" element={<TodayPage c={colors} user={user} />} />
           <Route path="/shows" element={<ShowsPage c={colors} />} />
           <Route path="/podcasts" element={<PodcastsPage c={colors} />} />
           <Route path="/american-english" element={<AmericanEnglishPage c={colors} />} />
           <Route path="/englishpod" element={<AmericanEnglishPage key="englishpod" c={colors} englishPod />} />
-          <Route path="/words" element={<CardsPage mode="word" c={colors} />} />
-          <Route path="/phrases" element={<CardsPage mode="phrase" c={colors} />} />
-          <Route path="/sentences" element={<CardsPage mode="sentence" c={colors} />} />
+          <Route path="/words" element={<CardsPage key="word" mode="word" c={colors} />} />
+          <Route path="/phrases" element={<CardsPage key="phrase" mode="phrase" c={colors} />} />
+          <Route path="/sentences" element={<CardsPage key="sentence" mode="sentence" c={colors} />} />
           <Route path="/practice" element={<TranslationPage c={colors} />} />
           <Route path="/reading" element={<ReadingPractice c={colors} />} />
           <Route path="/listening" element={<ListeningPractice c={colors} />} />

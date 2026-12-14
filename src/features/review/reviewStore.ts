@@ -90,8 +90,9 @@ export function findVocabContext(word: string): VocabContext | undefined {
 
 const SOURCE_LABELS: Record<string, string> = { reading: "阅读", novel: "小说", shows: "影视", show: "影视", podcast: "播客", card: "词卡", translator: "划词翻译" };
 
-function chunkRoute(chunk: UserChunk, context?: VocabContext): string | undefined {
-  if (context?.route) return context.route;
+export function chunkRoute(chunk: UserChunk, context?: VocabContext): string | undefined {
+  const route = chunk.route ?? context?.route;
+  if (route && /^\/(reading|podcasts|shows|american-english|englishpod|words|phrases|sentences)(?:\?|$)/.test(route)) return route;
   if (chunk.source === "novel" && chunk.sourceRef) return "/reading?chapter=" + encodeURIComponent(chunk.sourceRef);
   return undefined;
 }

@@ -1,3 +1,4 @@
+import { ChoiceTabs } from "../components/ui/ChoiceTabs";
 import { useState, type ReactNode } from "react";
 import { Link, useSearchParams } from "react-router";
 import BrandLogo from "../components/ui/BrandLogo";
@@ -268,23 +269,9 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
         <section id="modules" className="scroll-mt-20 border-t" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
           <div className="mx-auto max-w-[1180px] px-4 sm:px-6 py-16 sm:py-24">
             <SectionHeading eyebrow="核心模块" title="六大模块，覆盖从输入到输出的每一步" lead="同一套精学交互贯穿所有内容：句级时间轴、即点即查、右侧快捷操作栏、进度与生词全局同步。" />
-            <div role="tablist" aria-label="核心模块" className="relative mt-8 -mx-4 px-4 sm:mx-0 sm:px-0 flex min-w-0 max-w-none gap-2 overflow-x-auto pb-1 [scrollbar-width:none]">
-              {MODULES.map((m) => {
-                const active = m.id === module.id;
-                return (
-                  <button
-                    key={m.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={active}
-                    onClick={() => setActiveModule(m.id)}
-                    className="shrink-0 inline-flex min-h-11 items-center gap-2 rounded-xl px-4 text-[14px] font-medium transition-colors cursor-pointer"
-                    style={active ? { background: "var(--accent-primary)", color: "var(--accent-on-primary)" } : { background: "var(--bg-canvas)", color: "var(--text-secondary)", border: "1px solid var(--border-subtle)" }}
-                  >
-                    <span className="opacity-90">{m.icon}</span>{m.tag}
-                  </button>
-                );
-              })}
+            <div className="mt-8">
+              <ChoiceTabs ariaLabel="核心模块" value={module.id} onChange={id=>setActiveModule(id as typeof activeModule)}
+                tabs={MODULES.map(m=>({id:m.id, label:<>{m.icon}{m.tag}</>}))} />
             </div>
             <div role="tabpanel" className="mt-6 grid lg:grid-cols-[0.95fr_1.15fr] gap-6 lg:gap-8 items-start">
               <div className="rounded-2xl p-6 sm:p-8" style={{ background: "var(--bg-elevated)", border: "1px solid var(--border-subtle)", boxShadow: "var(--shadow-card)" }}>

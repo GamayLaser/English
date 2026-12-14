@@ -15,6 +15,7 @@ export type UserChunk = {
   context?: string;
   source: ChunkSource;
   sourceRef?: string;
+  route?: string;
   createdAt: number;
   mastered: boolean;
   masteryLevel?: number;
@@ -56,6 +57,7 @@ export function addUserChunk(input: {
   context?: string;
   source: ChunkSource;
   sourceRef?: string;
+  route?: string;
 }): UserChunk[] {
   const en = input.en.trim();
   const zh = input.zh.trim();
@@ -73,6 +75,7 @@ export function addUserChunk(input: {
     context: input.context?.trim() || prev?.context,
     source: normalizeSource(input.source),
     sourceRef: input.sourceRef || prev?.sourceRef,
+    route: input.route ?? prev?.route,
     createdAt: prev?.createdAt ?? now,
     mastered: prev?.mastered ?? false,
     masteryLevel: prev?.masteryLevel ?? 0,

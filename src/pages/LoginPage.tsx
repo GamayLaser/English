@@ -1,3 +1,4 @@
+import { ChoiceTabs } from "../components/ui/ChoiceTabs";
 import { useEffect, useState, type FormEvent } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router";
 import type { AuthConfig, UserProfile } from "@shared/schemas";
@@ -92,21 +93,9 @@ export default function LoginPage({
               </h1>
             </div>
 
-            <div role="tablist" aria-label="登录或注册" className="grid grid-cols-2 gap-1 rounded-xl p-1" style={{ background: c.inputBg }}>
-              {(["login", "register"] as const).map((item) => (
-                <button
-                  key={item}
-                  type="button"
-                  role="tab"
-                  aria-selected={mode === item}
-                  onClick={() => { setError(""); setMode(item); }}
-                  className="min-h-11 rounded-lg text-[14px] font-medium transition-colors cursor-pointer"
-                  style={mode === item ? { background: c.card, color: c.fg, boxShadow: "var(--shadow-card)" } : { color: c.fgSub }}
-                >
-                  {item === "login" ? "登录" : "注册"}
-                </button>
-              ))}
-            </div>
+            <ChoiceTabs segmented ariaLabel="登录或注册" value={mode}
+              tabs={[{id:"login",label:"登录"},{id:"register",label:"注册"}]}
+              onChange={item=>{ setError(""); setMode(item as typeof mode); }} />
 
             {error && (
               <p className="rounded-xl px-3 py-2 text-[13px]" style={{ background: "color-mix(in srgb, var(--status-danger) 12%, transparent)", color: "var(--status-danger)" }} role="alert">

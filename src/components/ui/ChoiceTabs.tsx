@@ -1,0 +1,43 @@
+import { useLayoutEffect, useRef, type ReactNode } from "react";
+
+type Choice = { id: string; label: ReactNode };
+export function ChoiceTabs({ tabs, value, onChange, ariaLabel, segmented = false }: {
+  tabs: readonly Choice[];
+  value: string;
+  onChange: (value: string) => void;
+  ariaLabel: string;
+  segmented?: boolean;
+}) {
+  const row = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const bar = row.current;
+    const button = bar?.querySelector<HTMLElement>('[aria-selected="true"]');
+    if (!bar || !button) return;
+    const reveal = () => {
+      const left = button.offsetLeft;
+      const right = left + button.offsetWidth;
+      if (left < bar.scrollLeft || right > bar.scrollLeft + bar.clientWidth) {
+        bar.scrollLeft = left - (bar.clientWidth - button.offsetWidth) / 2;
+      }
+    };
+    reveal();
+    const observer = new ResizeObserver(reveal);
+    observer.observe(bar);
+    return () => observer.disconnect();
+  }, [value, tabs.length]);
+  return <div ref={row} role="tablist" aria-label={ariaLabel}
+    className={`choice-tabs zen-no-scrollbar relative flex min-w-0 max-w-full overflow-x-auto overscroll-x-contain ${segmented ? "segmented w-full gap-1 rounded-2xl p-1" : "gap-1.5"}`}>
+    {tabs.map(({id,label}, i) => <button key={id} type="button" role="tab" aria-selected={id === value}
+      tabIndex={id === value || (!tabs.some(t=>t.id===value) && i===0) ? 0 : -1}
+      className="inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border px-3 text-[13px] font-medium transition-colors"
+      onClick={() => { if (value !== id) onChange(id); }}
+      onKeyDown={event => {
+        const next = ({ ArrowRight: (i+1)%tabs.length, ArrowLeft: (i-1+tabs.length)%tabs.length,
+          Home: 0, End: tabs.length-1 } as Record<string,number>)[event.key];
+        if (typeof next !== "number") return;
+        event.preventDefault();
+        (row.current?.children[next] as HTMLElement)?.focus({preventScroll:true});
+        if (value !== tabs[next].id) onChange(tabs[next].id);
+      }}>{label}</button>)}
+  </div>;
+}

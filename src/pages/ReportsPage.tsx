@@ -1,4 +1,7 @@
+import { useSavedView } from "../features/navigation/studyHistory";
 import { useState } from "react";
+import { exportStudyRecords } from "../features/learning/exportStudyRecords";
+import HomeLearningOverview from "../features/learning/HomeLearningOverview";
 import { EnglishPageHeader, EnglishSegmentedTabs } from "../components/english/EnglishUi";
 import { Button, Card } from "../components/ui";
 import { loadUserChunks } from "../features/chunks/chunksStore";
@@ -153,7 +156,7 @@ function WritingReportDetail({ report, onBack, c }: { report: WritingReport; onB
 }
 
 export default function ReportsPage({ c }: { c: ThemeColors }) {
-  const [historyTab, setHistoryTab] = useState<"listening" | "writing">("listening");
+  const [historyTab, setHistoryTab] = useSavedView<"listening" | "writing">("reports:tab","listening");
   const tabs = [
     { id: "listening", label: "听力报告" },
     { id: "writing", label: "写作报告" },
@@ -165,36 +168,12 @@ export default function ReportsPage({ c }: { c: ThemeColors }) {
 
   return (
     <div className="container-page space-y-3.5 sm:space-y-5 pb-8 zen-page-enter">
-      <EnglishPageHeader
-        c={c}
-        eyebrow="LEARNING REPORTS"
-        title="历史报告"
-        description="按模块归档听写与写作练习的得分、AI 解析与详细记录。"
-      >
-        <EnglishSegmentedTabs
-          tabs={[...tabs]}
-          value={historyTab}
-          onChange={(value) => setHistoryTab(value as typeof historyTab)}
-          ariaLabel="历史报告类型"
-          c={c}
-        />
-      </EnglishPageHeader>
-
-      <div className="grid grid-cols-3 gap-2.5 sm:gap-3">
-        <Card c={c} className="px-3 py-2.5 sm:px-4 sm:py-3">
-          <p className="text-xs sm:text-xs" style={{ color: "var(--text-muted)" }}>听力报告</p>
-          <p className="type-title zen-tnum mt-0.5" style={{ color: "var(--text-primary)" }}>{listeningReports.length} 篇</p>
-        </Card>
-        <Card c={c} className="px-3 py-2.5 sm:px-4 sm:py-3">
-          <p className="text-xs sm:text-xs" style={{ color: "var(--text-muted)" }}>写作报告</p>
-          <p className="type-title zen-tnum mt-0.5" style={{ color: "var(--accent-primary)" }}>{writingReports.length} 篇</p>
-        </Card>
-        <Card c={c} className="px-3 py-2.5 sm:px-4 sm:py-3">
-          <p className="text-xs sm:text-xs" style={{ color: "var(--text-muted)" }}>我的收藏</p>
-          <p className="type-title zen-tnum mt-0.5" style={{ color: "var(--text-primary)" }}>{chunksCount} 条</p>
-        </Card>
-      </div>
-
+      <EnglishPageHeader c={c} title="学习报告" aside={<button className="min-h-10 px-2 text-sm text-accent" onClick={exportStudyRecords}>导出学习记录</button>} />
+      <HomeLearningOverview c={c} />
+      <EnglishSegmentedTabs
+        tabs={[...tabs]} value={historyTab} onChange={value=>setHistoryTab(value as typeof historyTab)}
+        ariaLabel="报告类型" c={c}
+      />
       {historyTab === "listening" ? (
         <ListeningReportHistory c={c} />
       ) : (

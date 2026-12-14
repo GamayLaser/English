@@ -1,3 +1,5 @@
+import { searchText } from "../components/ui/searchText";
+import { ResetFilters } from "../components/ui/SearchField";
 import { useCallback, useEffect, useMemo, useState, type FormEvent } from "react";
 import { useNavigate } from "react-router";
 import type { AdminUserSummary, UserProfile } from "@shared/schemas";
@@ -88,12 +90,12 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
   }, [rows]);
 
   const filteredRows = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = searchText(query);
     return rows.filter((row) => {
       if (filter === "enabled" && !row.isEnabled) return false;
       if (filter === "disabled" && row.isEnabled) return false;
       if (filter === "admin" && row.role !== "admin") return false;
-      if (q && !row.username.toLowerCase().includes(q)) return false;
+      if (q && !searchText(row.username).includes(q)) return false;
       return true;
     });
   }, [rows, filter, query]);
@@ -208,9 +210,7 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
     <div className="container-page space-y-4 pb-8 zen-page-enter">
       <EnglishPageHeader
         c={c}
-        eyebrow="ADMIN CONSOLE"
         title="注册用户管理"
-        description="查看全部注册账号、最近活跃与云端同步数据条数；支持新建账号、发放邀请码、按模块分配权限、启用/禁用、重置密码或清理账号。"
         aside={
           <div className="flex flex-wrap gap-2">
             <EnglishButton variant="primary" c={c} disabled={busy} onClick={() => setCreateOpen(true)}>
@@ -275,6 +275,7 @@ export default function AdminUsersPage({ c, user, onSessionEnded }: {
               placeholder="搜索用户名…"
               className="sm:max-w-[260px]"
             />
+            {(query || filter !== "all") && <ResetFilters onClick={()=>{setQuery("");setFilter("all");}} />}
           </div>
 
           {loading ? (

@@ -1,3 +1,4 @@
+import { useVisit } from "../features/navigation/studyHistory";
 import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -165,6 +166,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const aiProfile = useMemo(() => loadAbilityProfile("translation"), [aiMode, aiVersion]);
   const aiPlan = useMemo(() => planTargetDifficulty(aiProfile, aiPreference), [aiProfile, aiPreference]);
   const activeAiExercise = aiExercise && current?.sentence.id === AI_QUESTION_PREFIX + aiExercise.id ? aiExercise : null;
+  useVisit("/practice", "翻译", "");
   useStudyActivity({ module: "translation", contentId: current?.sentence.id ?? "", title: current?.sentence.en ?? "", enabled: Boolean(answer.trim()) });
 
   useEffect(() => {
@@ -391,8 +393,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     <div className="container-page flex flex-col gap-3 pb-8 zen-page-enter sm:gap-4">
       <EnglishPageHeader
         c={c}
-        eyebrow="TRANSLATION DRILL"
-        title="翻译训练"
+        title="翻译"
         aside={
           <div className="flex items-center gap-2">
             <span
@@ -567,24 +568,9 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
 
           <section className="space-y-2">
             <p className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>出题方式</p>
-            <div className="grid grid-cols-2 gap-2">
-              <button
-                type="button"
-                className="min-h-11 rounded-xl px-3 text-sm font-medium cursor-pointer"
-                style={aiMode ? { background: c.accent, color: "#fff" } : { background: c.inputBg, color: c.fg }}
-                onClick={() => { if (!aiMode) toggleAiMode(); }}
-              >
-                AI 出题
-              </button>
-              <button
-                type="button"
-                className="min-h-11 rounded-xl px-3 text-sm font-medium cursor-pointer"
-                style={!aiMode ? { background: c.accent, color: "#fff" } : { background: c.inputBg, color: c.fg }}
-                onClick={() => { if (aiMode) toggleAiMode(); }}
-              >
-                自选
-              </button>
-            </div>
+            <EnglishSegmentedTabs c={c} ariaLabel="出题方式" value={aiMode ? "ai" : "manual"}
+              tabs={[{id:"ai",label:"AI 出题"},{id:"manual",label:"自选"}]}
+              onChange={() => toggleAiMode()} />
             {!aiMode && (
               <div className="pt-1">
                 <SelectDropdown
