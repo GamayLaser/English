@@ -23,7 +23,7 @@ export function spreadGeometry(width: number) {
 
 export function dualPageLabel(dualPage: boolean, cardWidth: number) {
   if (!dualPage) return "双页";
-  return cardWidth > 0 && cardWidth < 960 ? "双页（需宽屏）" : "双页 ✓";
+  return cardWidth > 0 && cardWidth < 960 ? "双页（需宽屏）" : "双页·开";
 }
 
 export function ReaderStage({
@@ -413,6 +413,7 @@ export function ReaderToolDock({
   onDrawerOpenChange,
   drawerRef,
   boundsRef: _boundsRef,
+  playbackActive = false,
   children,
 }: {
   c: ThemeColors;
@@ -421,6 +422,8 @@ export function ReaderToolDock({
   onDrawerOpenChange: (open: boolean) => void;
   drawerRef: RefObject<HTMLDivElement | null>;
   boundsRef?: { readonly current: HTMLElement | null };
+  /** When false, hide sleep timer until media is playing (or armed). */
+  playbackActive?: boolean;
   children: ReactNode;
 }) {
   const [pcDockCollapsed, setPcDockCollapsed] = useState(false);
@@ -457,7 +460,7 @@ export function ReaderToolDock({
           className="hidden lg:flex fixed right-3 top-1/2 -translate-y-1/2 z-[45] w-[92px] max-h-[calc(100dvh-32px)] overflow-y-auto zen-no-scrollbar flex-col gap-1.5 rounded-2xl p-1.5 zen-card zen-glass"
         >
           {children}
-          <SleepButton />
+          {playbackActive && <SleepButton />}
           <button
             type="button"
             onClick={() => setPcDockCollapsed(true)}
@@ -478,7 +481,7 @@ export function ReaderToolDock({
         {drawerOpen ? (
           <div className="mr-2 w-[96px] max-h-[calc(100dvh-32px)] overflow-y-auto zen-no-scrollbar flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass">
             {children}
-            <SleepButton />
+            {playbackActive && <SleepButton />}
             <button
               type="button"
               onClick={() => onDrawerOpenChange(false)}

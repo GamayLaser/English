@@ -212,7 +212,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
       aside={
         <>
           <EnglishButton variant={aiMode ? "primary" : "secondary"} c={c} aria-pressed={aiMode} onClick={toggleAiMode} className="text-xs sm:text-sm">
-            {aiMode ? "AI 出题 ✓" : "AI 出题"}
+            AI 出题
           </EnglishButton>
           {targetChunks.length > 0 && !aiMode && (
             <EnglishButton
@@ -221,7 +221,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
               onClick={() => setChunkMode((v) => !v)}
               className="text-xs sm:text-sm"
             >
-              {chunkMode ? "收藏造句模式 ✓" : "从收藏出题"}
+              {chunkMode ? "收藏造句模式" : "从收藏出题"}
             </EnglishButton>
           )}
           {topics.length > 1 && !aiMode && (
@@ -275,7 +275,7 @@ export default function WritingPractice({ c }: { c: ThemeColors }) {
                     }}
                     title={ch.zh}
                   >
-                    {used ? `✓ ${ch.en}` : ch.en}
+                    {ch.en}
                   </button>
                 );
               })}

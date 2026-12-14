@@ -148,6 +148,8 @@ export type VocabEntry = {
   word: string;
   pos?: string;
   definition: string;
+  /** 单词/短语的中文释义（仅词条本身，非英英释义） */
+  meaningZh?: string;
   sentenceZh?: string;
   aliases?: string[];
   legacyIds?: string[];

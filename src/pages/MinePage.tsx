@@ -3,6 +3,7 @@ import type { UserProfile } from "@shared/schemas";
 import type { Theme } from "../types";
 import { personalItems } from "../app/navigation";
 import { isAndroidApp } from "../features/native/nativeApp";
+import { defaultAvatarUrl } from "../features/user/defaultAvatar";
 import { navigationIcons as icons } from "../components/ui/navigationIcons";
 
 type Props = { user: UserProfile | null; theme: Theme; onToggleTheme: () => void; onLogout: () => void };
@@ -12,7 +13,14 @@ export default function MinePage({ user, theme, onToggleTheme, onLogout }: Props
   return (
     <div className="zen-page-enter mx-auto max-w-xl space-y-4 py-2">
       <div className="flex items-center gap-4 px-2 py-3">
-        <span className="grid size-14 shrink-0 place-items-center rounded-full bg-info-dim text-accent [&_svg]:size-7">{icons.mine}</span>
+        <img
+          src={defaultAvatarUrl(user?.id ?? "guest")}
+          alt=""
+          className="size-14 shrink-0 rounded-full bg-info-dim object-cover ring-2 ring-[var(--border-subtle)]"
+          width={56}
+          height={56}
+          decoding="async"
+        />
         <div className="min-w-0">
           <h1 className="truncate text-xl font-semibold">{user?.username ?? "本地学习"}</h1>
           <p className="mt-1 text-xs text-muted-fg">{user ? user.role === "admin" ? "管理员" : "学习账号" : "未登录"}</p>

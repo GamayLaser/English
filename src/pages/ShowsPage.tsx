@@ -1090,6 +1090,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         </div>
 
         <ReaderToolDock
+              playbackActive={mediaPlaying || audioArmed}
               resumeFollow={manualScroll && activeCueIndex >= 0 ? () => {
                 autoScrollPausedRef.current = false;
                 setManualScroll(false);

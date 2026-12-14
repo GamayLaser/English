@@ -7,6 +7,9 @@ import { rememberVocabContext } from "../../features/review/reviewStore";
 import { difficultyBand } from "@shared/adaptiveDifficulty";
 import type { ThemeColors } from "../../types";
 import { useCadenceDismiss } from "../../features/navigation/cadenceBackStack";
+import { useSavedView } from "../../features/navigation/studyHistory";
+import { getHeadwordZh, loadMeaningZhMap, SHOW_VOCAB_ZH_KEY } from "../../features/vocab/meaningZh";
+import { getEntryMode } from "../../features/vocab/vocabStore";
 
 export type VocabCardAnchor = {
   entry: VocabEntry;
@@ -124,9 +127,14 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
   onToggleMastered: (entryId: string) => void;
 }) {
   const [imgOk, setImgOk] = useState(true);
+  const [meaningMap, setMeaningMap] = useState<Record<string, string>>({});
+  const [showZh] = useSavedView(SHOW_VOCAB_ZH_KEY, false);
   const [isMobileSheet, setIsMobileSheet] = useState(
     () => typeof window !== "undefined" && window.matchMedia("(max-width: 767.98px)").matches,
   );
+  useEffect(() => {
+    void loadMeaningZhMap().then(setMeaningMap);
+  }, []);
   useEffect(() => {
     const query = window.matchMedia("(max-width: 767.98px)");
     const update = () => setIsMobileSheet(query.matches);
@@ -141,6 +149,9 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
   // Prefer the band baked into the cleaned vocab data (1-25/26-50/51-75/76-100) so the popover matches the library filters.
   const band = score === null ? "" : entry.difficultyBand || difficultyBand(score);
   const examples = (entry.examples?.length ? entry.examples : entry.sentence && entry.sentence.trim() !== card.contextSentence.trim() ? [{ en: entry.sentence, zh: entry.sentenceZh }] : []).slice(0, 2);
+  const headwordZh = getHeadwordZh(card.entry, meaningMap);
+  const vocabMode = getEntryMode(card.entry);
+  const zhOnly = showZh && Boolean(headwordZh) && vocabMode !== "sentence";
   const toggleBookmark = () => {
     if (!bookmarked) {
       const route = contextRoute ?? (typeof window !== "undefined" ? window.location.pathname + window.location.search : undefined);
@@ -170,16 +181,20 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
         {isMobileSheet && <div className="vocab-card-sheet-handle" aria-hidden="true" />}
         <div className="flex items-start gap-1.5">
           <div className="min-w-0 flex-1">
-            <div className="flex items-center gap-1.5">
-              <p className="text-base font-semibold leading-tight break-words" style={{ color: c.fg }} lang="en">{entry.word}</p>
+            <div className="flex flex-wrap items-center gap-1.5">
+              <p className="vocab-popover-word min-w-0 break-words" style={{ color: c.fg }} lang="en">{entry.word}</p>
               <button type="button" onClick={play} className="grid size-10 sm:size-7 shrink-0 place-items-center rounded-lg cursor-pointer" style={{ background: "var(--bg-subtle)", color: c.accent }} title="播放发音" aria-label="播放发音">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z" /><path d="M15.5 8.5a5 5 0 0 1 0 7" /></svg>
               </button>
+              {score !== null && (
+                <span className="rounded px-1.5 py-0.5 text-[11px] font-semibold zen-tnum" style={{ background: c.accentDim, color: c.accent }} title="难度分（100 分制）">
+                  难度 {score} · {band}
+                </span>
+              )}
             </div>
             <p className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[11px]" style={{ color: c.fgMuted }}>
               {phonetic && <span lang="en">{phonetic.startsWith("/") || phonetic.startsWith("[") ? phonetic : "/" + phonetic + "/"}</span>}
               {entry.pos && <span className="italic">{entry.pos}</span>}
-              {score !== null && <span className="rounded px-1 py-px font-semibold zen-tnum" style={{ background: c.accentDim, color: c.accent }} title="难度分（100 分制）">难度 {score} · {band}</span>}
               {bookmarked && <span style={{ color: c.accent }}>已在生词本</span>}
             </p>
           </div>
@@ -218,8 +233,7 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
           <button
             type="button"
             onClick={onClose}
-            className="grid size-7 place-items-center rounded-lg cursor-pointer transition-colors"
-            style={{ background: "var(--bg-subtle)", color: c.fgMuted }}
+            className="zen-icon-button grid size-9 place-items-center cursor-pointer"
             aria-label="关闭单词卡片"
             title="关闭"
           >
@@ -242,23 +256,37 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
           </div>
         )}
 
-        <p
-          className="text-sm leading-relaxed text-center px-1"
-          style={{ color: "var(--text-primary)" }}
-          lang="en"
-        >
-          {card.entry.definition}
-        </p>
-        {entry.definitionEn && <p className="text-xs leading-relaxed text-center" style={{ color: c.fgMuted }} lang="en">{entry.definitionEn}</p>}
-
-        {(entry.collocations?.length || entry.pattern || entry.usage) && <div className="text-xs leading-relaxed" style={{ color: c.fgSub }}>
-          <p className="text-[11px] font-semibold" style={{ color: c.fgMuted }}>常见搭配</p>
-          <p lang="en">{entry.collocations?.length ? entry.collocations.slice(0, 4).join(" · ") : entry.pattern || entry.usage}</p>
-        </div>}
-        {examples.length > 0 && <div className="space-y-1 text-xs leading-relaxed" style={{ color: c.fgSub }}>
-          <p className="text-[11px] font-semibold" style={{ color: c.fgMuted }}>例句</p>
-          {examples.map((example) => <p key={example.en}><span lang="en"><HighlightedSentence text={example.en} word={entry.word} accent={c.accent} /></span>{example.zh && <span className="block" style={{ color: c.fgMuted }}>{example.zh}</span>}</p>)}
-        </div>}
+        {zhOnly ? (
+          <p className="text-base leading-relaxed text-center px-1 font-medium" style={{ color: c.fg }} lang="zh">
+            {headwordZh}
+          </p>
+        ) : showZh && vocabMode === "sentence" && headwordZh ? (
+          <p className="text-base leading-relaxed text-center px-1" style={{ color: c.fgSub }} lang="zh">{headwordZh}</p>
+        ) : (
+          <>
+            <p className="text-sm leading-relaxed text-center px-1" style={{ color: "var(--text-primary)" }} lang="en">
+              {card.entry.definition}
+            </p>
+            {entry.definitionEn && <p className="text-xs leading-relaxed text-center" style={{ color: c.fgMuted }} lang="en">{entry.definitionEn}</p>}
+            {(entry.collocations?.length || entry.pattern || entry.usage) && (
+              <div className="text-xs leading-relaxed" style={{ color: c.fgSub }}>
+                <p className="text-[11px] font-semibold" style={{ color: c.fgMuted }}>常见搭配</p>
+                <p lang="en">{entry.collocations?.length ? entry.collocations.slice(0, 4).join(" · ") : entry.pattern || entry.usage}</p>
+              </div>
+            )}
+            {examples.length > 0 && (
+              <div className="space-y-1 text-xs leading-relaxed" style={{ color: c.fgSub }}>
+                <p className="text-[11px] font-semibold" style={{ color: c.fgMuted }}>例句</p>
+                {examples.map((example) => (
+                  <p key={example.en}>
+                    <span lang="en"><HighlightedSentence text={example.en} word={entry.word} accent={c.accent} /></span>
+                    {example.zh && <span className="block" style={{ color: c.fgMuted }}>{example.zh}</span>}
+                  </p>
+                ))}
+              </div>
+            )}
+          </>
+        )}
       </div>
     </>
   );

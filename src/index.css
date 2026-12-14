@@ -1064,12 +1064,20 @@ html.dark .vocab-example-en mark {
 
 .sentence-group-title {
   display: flex;
-  align-items: baseline;
+  align-items: center;
+  justify-content: space-between;
   gap: 10px;
   margin-bottom: 12px;
   font-size: 1.02rem;
   font-weight: 700;
   color: var(--text-primary);
+}
+
+.sentence-group-title .sentence-group-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  min-width: 0;
 }
 
 .sentence-group-title span {
@@ -1340,6 +1348,46 @@ html.dark .novel-vocab-hit:hover {
   box-shadow: 0 0 0 3px var(--accent-soft);
 }
 .search-field input::-webkit-search-cancel-button { appearance: none; }
+
+.zen-icon-button {
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  color: var(--text-muted);
+  background: var(--bg-subtle);
+  transition: color 0.15s ease, background 0.15s ease;
+}
+.zen-icon-button:hover {
+  color: var(--text-primary);
+  background: var(--bg-elevated);
+}
+
+.zen-number-input input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+.zen-number-input input[type="number"]::-webkit-outer-spin-button,
+.zen-number-input input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"]:not(.zen-number-input input) {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+input[type="number"]:not(.zen-number-input input)::-webkit-outer-spin-button,
+input[type="number"]:not(.zen-number-input input)::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.vocab-popover-word {
+  font-size: 1.28rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
 .search-field input:focus-visible { outline: none; box-shadow: none; }
 .choice-tabs button {
   min-height: 44px;

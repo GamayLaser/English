@@ -4,7 +4,8 @@ import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useSta
 import { createPortal } from "react-dom";
 import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
-import { Button, Card, EmptyState, FilterChip, Modal, SearchField } from "../components/ui";
+import { Button, Card, EmptyState, FilterChip, Modal, SearchField, ZenCheckbox } from "../components/ui";
+import { getHeadwordZh, loadMeaningZhMap, SHOW_VOCAB_ZH_KEY } from "../features/vocab/meaningZh";
 import SelectDropdown from "../components/ui/SelectDropdown";
 import { ChoiceTabs } from "../components/ui/ChoiceTabs";
 import { ResetFilters } from "../components/ui/SearchField";
@@ -222,6 +223,8 @@ const VocabCardItem = memo(function VocabCardItem({
   isMastered,
   onToggleBookmark,
   onToggleMastered,
+  showZh,
+  meaningMap,
 }: {
   item: VocabEntry;
   catName: string;
@@ -231,8 +234,11 @@ const VocabCardItem = memo(function VocabCardItem({
   isMastered: boolean;
   onToggleBookmark: (id: string) => void;
   onToggleMastered: (id: string) => void;
+  showZh?: boolean;
+  meaningMap?: Record<string, string>;
 }) {
   const gloss = /^Oxford\b/i.test(item.definition.trim()) ? "" : item.definition.trim();
+  const headwordZh = showZh ? getHeadwordZh(item, meaningMap) : "";
   return (
     <article className="vocab-card">
       <div className="vocab-card-header">
@@ -304,7 +310,11 @@ const VocabCardItem = memo(function VocabCardItem({
 
         <div className="vocab-meaning-row">
           {item.pos && <span className="vocab-pos-tag">{item.pos}</span>}
-          {gloss && <span className="vocab-meaning-text" lang="en">{gloss}</span>}
+          {headwordZh ? (
+            <span className="vocab-meaning-text" lang="zh">{headwordZh}</span>
+          ) : gloss ? (
+            <span className="vocab-meaning-text" lang="en">{gloss}</span>
+          ) : null}
         </div>
 
         {item.sentence && (
@@ -432,7 +442,11 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const [activeFilter, setActiveFilter] = useSavedView(mode + ":activeFilter", "all");
   const [difficultyFilter, setDifficultyFilter] = useSavedView<(typeof DIFFICULTY_FILTERS)[number]["id"]>(mode + ":difficultyFilter", "all");
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
-  const [showSentenceZh, setShowSentenceZh] = useSavedView(mode + ":showSentenceZh", false);
+  const [showZh, setShowZh] = useSavedView(SHOW_VOCAB_ZH_KEY, false);
+  const [meaningMap, setMeaningMap] = useState<Record<string, string>>({});
+  useEffect(() => {
+    if (mode === "word" || mode === "phrase") void loadMeaningZhMap().then(setMeaningMap);
+  }, [mode]);
   useCadenceDismiss(mobileFilterOpen, () => setMobileFilterOpen(false));
   const [visibleLimit, setVisibleLimit] = useSavedView(mode + ":visibleLimit", PAGE_BATCH_SIZE);
   const loadMoreRef = useRef<HTMLDivElement | null>(null);
@@ -782,11 +796,6 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
               </FilterChip>
             ))}
             <span className="mx-0.5 h-4 w-px opacity-30" style={{ background: c.fgMuted }} aria-hidden="true" />
-            {mode === "sentence" && (
-              <FilterChip c={c} compact active={showSentenceZh} onClick={() => setShowSentenceZh((value) => !value)}>
-                显示中文
-              </FilterChip>
-            )}
             {DIFFICULTY_FILTERS.map((option) => (
               <FilterChip
                 key={option.id}
@@ -821,7 +830,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
         </div>
 
         {/* Active filters as removable chips */}
-        {(activeFilter !== "all" || difficultyFilter !== "all" || sentenceTopic || (mode === "sentence" && showSentenceZh)) && (
+        {(activeFilter !== "all" || difficultyFilter !== "all" || sentenceTopic) && (
           <div className="flex flex-wrap items-center gap-1.5 px-0.5" aria-label="当前筛选">
             {activeFilter !== "all" && (
               <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setActiveFilter("all")}>
@@ -836,11 +845,6 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
             {sentenceTopic && (
               <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setSentenceTopic("")}>
                 {sentenceTopic} <span aria-hidden="true">×</span>
-              </button>
-            )}
-            {mode === "sentence" && showSentenceZh && (
-              <button type="button" className="inline-flex min-h-10 items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-medium cursor-pointer" style={{ background: c.accentDim, color: c.accent }} onClick={() => setShowSentenceZh(false)}>
-                显示中文 <span aria-hidden="true">×</span>
               </button>
             )}
           </div>
@@ -868,11 +872,19 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
           />
         ) : mode === "sentence" ? (
           <div className="sentence-groups">
-            {sentenceGroups.map(([topic, items]) => (
+            {sentenceGroups.map(([topic, items], groupIndex) => (
               <section key={topic}>
                 <h3 className="sentence-group-title">
-                  {cleanTopicLabel(topic)}
-                  <span>{items.length}</span>
+                  <span className="sentence-group-heading">
+                    {cleanTopicLabel(topic)}
+                    <span>{items.length}</span>
+                  </span>
+                  {(topic === "高频口语" || (groupIndex === 0 && !sentenceGroups.some(([t]) => t === "高频口语"))) && (
+                    <label className="flex shrink-0 items-center gap-2 text-xs font-medium" style={{ color: c.fgMuted }}>
+                      显示中文
+                      <ZenCheckbox checked={showZh} aria-label="显示中文释义" onChange={setShowZh} />
+                    </label>
+                  )}
                 </h3>
                 <div className="sentence-list">
                   {items.map((item) => (
@@ -882,7 +894,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                       attemptCount={sentenceStats[item.id]?.attemptCount ?? 0}
                       isBookmarked={bookmarked.has(item.id)}
                       isMastered={mastered.has(item.id)}
-                      showZh={showSentenceZh}
+                      showZh={showZh}
                       onToggleBookmark={toggleBookmark}
                       onToggleMastered={toggleMastered}
                     />
@@ -904,6 +916,8 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                 isMastered={mastered.has(item.id)}
                 onToggleBookmark={toggleBookmark}
                 onToggleMastered={toggleMastered}
+                showZh={showZh}
+                meaningMap={meaningMap}
               />
             ))}
           </div>
@@ -970,14 +984,6 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                   ))}
                 </div>
               </div>
-              {mode === "sentence" && (
-                <div>
-                  <p className="mb-2 text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>中文</p>
-                  <FilterChip c={c} active={showSentenceZh} onClick={() => setShowSentenceZh((value) => !value)}>
-                    显示中文
-                  </FilterChip>
-                </div>
-              )}
               <div className="flex gap-2 pt-1">
                 <Button
                   c={c}

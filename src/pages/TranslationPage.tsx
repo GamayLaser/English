@@ -12,7 +12,7 @@ import type { VocabEntry } from "@shared/schemas";
 import { AutoAdvance, DiffFeedbackCard } from "../components/english/DiffFeedbackCard";
 import { EnglishPageHeader, EnglishSegmentedTabs } from "../components/english/EnglishUi";
 import { ERROR_LABELS } from "../components/english/RadarScoreCard";
-import { Button, Card, Modal, SelectDropdown } from "../components/ui";
+import { Button, Card, Modal, SelectDropdown, ZenCheckbox } from "../components/ui";
 import { loadUserChunks } from "../features/chunks/chunksStore";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { evaluateTranslation } from "../features/english/deepseekEvaluator";
@@ -599,12 +599,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             <p className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>显示</p>
             <label className="flex min-h-11 items-center justify-between gap-3 rounded-xl px-3 cursor-pointer" style={{ background: c.inputBg }}>
               <span className="text-sm" style={{ color: c.fg }}>显示提示</span>
-              <input
-                type="checkbox"
-                checked={showHint}
-                onChange={(event) => setShowHint(event.target.checked)}
-                className="size-4"
-              />
+              <ZenCheckbox checked={showHint} aria-label="显示提示" onChange={setShowHint} />
             </label>
           </section>
         </div>

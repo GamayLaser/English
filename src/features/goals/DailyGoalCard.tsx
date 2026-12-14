@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router";
 import { computeDailyGoalProgress, computeStreak, type DailyGoals } from "@shared/learningGoals";
-import { Modal } from "../../components/ui";
+import { Modal, ZenCheckbox, ZenNumberInput } from "../../components/ui";
 import { EnglishButton } from "../../components/english/EnglishUi";
 import { useLearningSnapshot } from "../learning/useStudyActivity";
 import { loadDueReviewQueue, loadReviewLog } from "../review/reviewStore";
@@ -64,8 +64,8 @@ function GoalSettingsModal({ c, goals, onClose }: { c: ThemeColors; goals: Daily
   const [note, setNote] = useState("");
   const field = (key: "minutes" | "reviews" | "exercises", label: string, unit: string, max: number) =>
     <label className="block text-xs" style={{ color: c.fgMuted }}>{label}
-      <div className="mt-1 flex items-center gap-2"><input type="number" min={0} max={max} value={draft[key]} onChange={(e) => setDraft({ ...draft, [key]: Number(e.target.value) })}
-        className="w-full rounded-xl px-3 py-2 text-sm outline-none" style={{ background: c.inputBg, border: "1px solid " + c.inputBorder, color: c.fg }} /><span className="shrink-0">{unit}</span></div>
+      <div className="mt-1 flex items-center gap-2"><ZenNumberInput min={0} max={max} className="w-full" value={draft[key]}
+        onChange={(n) => setDraft({ ...draft, [key]: n })} /><span className="shrink-0">{unit}</span></div>
     </label>;
   async function toggleNotify(checked: boolean) {
     if (!checked) { setDraft({ ...draft, notify: false }); return; }
@@ -81,12 +81,12 @@ function GoalSettingsModal({ c, goals, onClose }: { c: ThemeColors; goals: Daily
       </div>
       <div className="rounded-xl p-3 space-y-2.5" style={{ background: c.inputBg, border: "1px solid " + c.borderSub }}>
         <label className="flex items-center justify-between gap-3 text-sm" style={{ color: c.fg }}>每日提醒（北京时间）
-          <input type="checkbox" checked={draft.reminderEnabled} onChange={(e) => setDraft({ ...draft, reminderEnabled: e.target.checked })} />
+          <ZenCheckbox checked={draft.reminderEnabled} aria-label="开启每日提醒" onChange={(checked) => setDraft({ ...draft, reminderEnabled: checked })} />
         </label>
         {draft.reminderEnabled && <>
           <input type="time" value={draft.reminderTime} onChange={(e) => setDraft({ ...draft, reminderTime: e.target.value || draft.reminderTime })} className="rounded-lg px-2.5 py-1.5 text-sm" style={{ background: c.card, border: "1px solid " + c.inputBorder, color: c.fg }} />
           {notificationSupported() && <label className="flex items-center justify-between gap-3 text-xs" style={{ color: c.fgSub }}>同时发送浏览器本地通知（可选）
-            <input type="checkbox" checked={draft.notify} onChange={(e) => void toggleNotify(e.target.checked)} />
+            <ZenCheckbox checked={draft.notify} aria-label="浏览器本地通知" onChange={(checked) => void toggleNotify(checked)} />
           </label>}
           <p className="text-[11px]" style={{ color: c.fgMuted }}>到点后如果还没达标，打开应用时会看到一条温和的提醒，不会反复打扰。</p>
         </>}

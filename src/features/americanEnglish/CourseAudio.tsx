@@ -12,13 +12,34 @@ import { registerSpacebarMedia } from "../media/spacebarPlayback";
 import { useStudyActivity } from "../learning/useStudyActivity";
 import type { CourseLesson } from "./course";
 
-export default function CourseAudio({ lesson, c, transcript = true, onPlayingChange }: {
-  lesson: CourseLesson; c: ThemeColors; transcript?: boolean; onPlayingChange?: (playing: boolean) => void;
+export default function CourseAudio({
+  lesson,
+  c,
+  transcript = true,
+  onPlayingChange,
+  showSleepTimer = true,
+  showSpeedPicker = true,
+  playbackRate: playbackRateProp,
+  onPlaybackRateChange,
+}: {
+  lesson: CourseLesson;
+  c: ThemeColors;
+  transcript?: boolean;
+  onPlayingChange?: (playing: boolean) => void;
+  showSleepTimer?: boolean;
+  showSpeedPicker?: boolean;
+  playbackRate?: string;
+  onPlaybackRateChange?: (rate: string) => void;
 }) {
   const audioRef = useRef<HTMLAudioElement>(null);
   const stopAt = useRef<number | null>(null);
   const generation = useRef(0);
-  const [playbackRate, setPlaybackRate] = useState("1");
+  const [playbackRateInternal, setPlaybackRateInternal] = useState("1");
+  const playbackRate = playbackRateProp ?? playbackRateInternal;
+  const setPlaybackRate = (rate: string) => {
+    if (onPlaybackRateChange) onPlaybackRateChange(rate);
+    else setPlaybackRateInternal(rate);
+  };
   const [active, setActive] = useState(-1);
   const [playing, setPlaying] = useState(false);
   const [showCuePicker, setShowCuePicker] = useState(false);
@@ -94,9 +115,13 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
     return () => { generation.current++; audio?.pause(); if(audio) releaseSleepMedia(audio); };
   }, []);
   useEffect(() => { onPlayingChange?.(playing); }, [playing, onPlayingChange]);
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (audio && playbackRate) audio.playbackRate = Number(playbackRate);
+  }, [playbackRate]);
   return <section className="space-y-3" aria-label="课程原录音与逐句播放">
     <div className="flex flex-wrap items-center gap-2">
-      <SleepButton />
+      {showSleepTimer && playing && <SleepButton />}
       <EnglishButton
         c={c}
         variant="primary"
@@ -109,21 +134,23 @@ export default function CourseAudio({ lesson, c, transcript = true, onPlayingCha
       >
         {playing ? "暂停" : !transcript && active >= 0 ? `重听第 ${active + 1} 句` : "播放原录音"}
       </EnglishButton>
-      <SelectDropdown
-        c={c}
-        value={playbackRate}
-        ariaLabel="播放速度"
-        className="w-[72px] shrink-0"
-        buttonClassName="!h-10 md:!h-9 !rounded-xl !text-xs"
-        options={[0.75, 1, 1.25, 1.5].map((rate) => ({
-          value: String(rate),
-          label: `${rate}×`,
-        }))}
-        onChange={(nextRate) => {
-          setPlaybackRate(nextRate);
-          if (audioRef.current) audioRef.current.playbackRate = Number(nextRate);
-        }}
-      />
+      {showSpeedPicker && (
+        <SelectDropdown
+          c={c}
+          value={playbackRate}
+          ariaLabel="播放速度"
+          className="w-[72px] shrink-0"
+          buttonClassName="!h-10 md:!h-9 !rounded-xl !text-xs"
+          options={[0.75, 1, 1.25, 1.5].map((rate) => ({
+            value: String(rate),
+            label: `${rate}×`,
+          }))}
+          onChange={(nextRate) => {
+            setPlaybackRate(nextRate);
+            if (audioRef.current) audioRef.current.playbackRate = Number(nextRate);
+          }}
+        />
+      )}
       {!transcript ? (
         <button
           type="button"

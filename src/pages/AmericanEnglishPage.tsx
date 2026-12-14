@@ -687,6 +687,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
           }
           dock={
             <ReaderToolDock
+              playbackActive={isPlaying || seekArmed}
               resumeFollow={manualScroll && activeCueIndex >= 0 ? () => {
                 autoScrollPausedRef.current = false;
                 setManualScroll(false);

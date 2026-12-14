@@ -1,4 +1,4 @@
-import { useVisit, savedView, saveView } from "../features/navigation/studyHistory";
+import { useVisit, useSavedView, savedView, saveView } from "../features/navigation/studyHistory";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
 import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
@@ -23,7 +23,7 @@ import {
   saveListeningReport,
 } from "../features/listening/listeningProgress";
 import type { ThemeColors } from "../types";
-import { Card, SelectDropdown } from "../components/ui";
+import { Button, Card, Modal, SelectDropdown } from "../components/ui";
 
 const countDictationWords = (value: string) =>
   dictationWords(value).length;
@@ -134,6 +134,8 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
   const [showTranscript, setShowTranscript] = useState(false);
   const [instantChecked, setInstantChecked] = useState(true);
   const [message, setMessage] = useState("");
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [dictationRate, setDictationRate] = useSavedView("listening:dictationRate", "1");
   const speechPlayingRef = useRef(false);
   useVisit("/listening", article?.title ?? "", article?.id);
   useStudyActivity({ module: "listening", contentId: article?.id ?? "", title: article?.title ?? "", enabled: playing || Boolean(progress.draft.trim()) });
@@ -280,79 +282,116 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
         c={c}
         title="听写"
         aside={
-          <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2 w-full sm:w-auto">
+          <div className="flex w-full sm:w-auto flex-wrap items-center gap-2">
             {articles.length > 1 && (
-              <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 min-w-0">
-                <SelectDropdown c={c} value={originFilter} ariaLabel="筛选听写来源" className="min-w-0 flex-1 sm:flex-none sm:w-[130px]"
-                  options={[{ value: "all", label: "全部来源" }, { value: "american-english", label: "赖世雄" }, { value: "englishpod", label: "EnglishPod" }, ...(articles.some(item => item.source === "imported") ? [{ value: "imported", label: "导入材料" }] : [])]}
-                  onChange={value => { setOriginFilter(value); setLevelFilter("all"); if (value !== "all" && listeningOrigin(article) !== value) { const next = articles.find(item => listeningOrigin(item) === value); if (next) setId(next.id); } }} />
-                <SelectDropdown
+              <SelectDropdown
+                c={c}
+                value={article.id}
+                ariaLabel="选择听力原文"
+                searchable={articlePool.length > 6}
+                searchPlaceholder="搜索文章标题…"
+                align="right"
+                className="min-w-0 flex-1 sm:flex-none sm:min-w-[min(100%,280px)] sm:max-w-sm"
+                options={articlePool.map((item) => ({
+                  value: item.id,
+                  keywords: item.title,
+                  label: item.title.replace(/[（(][^（）()]*[\u4e00-\u9fff][^（）()]*[）)]/g, "").trim(),
+                  hint: loadListeningProgress(item.id).evaluation ? "已评分" : LEVEL_HINTS[listeningCategory(item)],
+                }))}
+                onChange={(nextId) => setId(nextId)}
+              />
+            )}
+            <EnglishButton variant="secondary" c={c} className="text-xs sm:text-sm shrink-0" onClick={() => setSettingsOpen(true)}>
+              设置
+            </EnglishButton>
+            {!article.courseId && (
+              <div className="flex w-full sm:w-auto items-center gap-2">
+                <AudioVisualizerBars active={playing} color={c.accent} />
+                <EnglishButton
+                  variant={playing ? "danger" : "primary"}
                   c={c}
-                  value={levelFilter}
-                  ariaLabel="筛选听写类别"
-                  options={
-                    originFilter === "englishpod"
-                      ? [{ value: "all", label: "全部 1-365" }, ...ENGLISHPOD_GROUP_OPTIONS]
-                      : LEVEL_OPTIONS.filter(option => option.value === "all" || originArticles.some(item => listeningCategory(item) === option.value))
-                  }
-                  className="min-w-0 flex-1 sm:flex-none sm:w-[126px]"
-                  onChange={(nextLevel) => {
-                    const typed = nextLevel as typeof levelFilter;
-                    setLevelFilter(typed);
-                    const matching = originArticles.filter((item) =>
-                      typed === "all" || (originFilter === "englishpod" ? englishPodGroupOf(item.id) === typed : listeningCategory(item) === typed),
-                    );
-                    if (matching.length && !matching.some((item) => item.id === article.id)) {
-                      const nextPending = matching.find((item) => !loadListeningProgress(item.id).evaluation);
-                      setId((nextPending ?? matching[0]).id);
-                    }
-                  }}
-                />
-                <SelectDropdown
-                  c={c}
-                  value={article.id}
-                  ariaLabel="选择听力原文"
-                  searchable={articlePool.length > 6}
-                  searchPlaceholder="搜索文章标题…"
-                  align="right"
-                  className="min-w-0 w-full sm:w-[216px]"
-                  options={articlePool.map((item) => ({
-                    value: item.id,
-                    keywords: item.title,
-                    label: item.title.replace(/[（(][^（）()]*[\u4e00-\u9fff][^（）()]*[）)]/g, "").trim(),
-                    hint: loadListeningProgress(item.id).evaluation ? "已评分" : LEVEL_HINTS[listeningCategory(item)],
-                  }))}
-                  onChange={(nextId) => setId(nextId)}
-                />
+                  onClick={() => (playing ? stop() : void play())}
+                  className="flex-1 sm:flex-none justify-center"
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    {playing ? <rect x="6" y="6" width="12" height="12" rx="2" /> : <polygon points="6 4 20 12 6 20 6 4" />}
+                  </svg>
+                  {playing ? "停止朗读" : "朗读原文"}
+                </EnglishButton>
               </div>
             )}
-            {!article.courseId && <div className="flex items-center justify-between sm:justify-start gap-2">
-              <AudioVisualizerBars active={playing} color={c.accent} />
-              <EnglishButton
-                variant={playing ? "danger" : "primary"}
-                c={c}
-                onClick={() => (playing ? stop() : void play())}
-                className="flex-1 sm:flex-none justify-center"
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  {playing ? (
-                    <rect x="6" y="6" width="12" height="12" rx="2" />
-                  ) : (
-                    <polygon points="6 4 20 12 6 20 6 4" />
-                  )}
-                </svg>
-                {playing ? "停止朗读" : "朗读原文"}
-              </EnglishButton>
-            </div>}
           </div>
         }
       />
 
-      {article.courseId && <Card c={c} className="sticky top-14 z-20 p-3 sm:p-4 shadow-sm" style={{ background: c.card }}>
-        {course.loading && <p className="text-sm" style={{ color: c.fgMuted }}>正在加载课程原音与文本…</p>}
-        {course.error && <div className="space-y-3"><p role="status" className="text-sm" style={{ color: c.fgMuted }}>{course.error}</p><EnglishButton c={c} variant="secondary" onClick={course.retry}>重试加载</EnglishButton><Link to={article.courseId.startsWith("englishpod-") ? "/englishpod" : "/american-english"} className="ml-3 text-sm underline">查看课程制作状态</Link></div>}
-        {course.lesson && <CourseAudio key={course.lesson.id} c={c} lesson={course.lesson} transcript={false} onPlayingChange={setPlaying} />}
-      </Card>}
+      {article.courseId && (
+        <Card c={c} className="p-3 sm:p-4" style={{ background: c.card }}>
+          {course.loading && <p className="text-sm" style={{ color: c.fgMuted }}>正在加载课程原音与文本…</p>}
+          {course.error && (
+            <div className="space-y-3">
+              <p role="status" className="text-sm" style={{ color: c.fgMuted }}>{course.error}</p>
+              <EnglishButton c={c} variant="secondary" onClick={course.retry}>重试加载</EnglishButton>
+              <Link to={article.courseId.startsWith("englishpod-") ? "/englishpod" : "/american-english"} className="ml-3 text-sm underline">查看课程制作状态</Link>
+            </div>
+          )}
+          {course.lesson && (
+            <CourseAudio
+              key={course.lesson.id}
+              c={c}
+              lesson={course.lesson}
+              transcript={false}
+              showSleepTimer={false}
+              showSpeedPicker={false}
+              playbackRate={dictationRate}
+              onPlayingChange={setPlaying}
+            />
+          )}
+        </Card>
+      )}
+
+      <Modal c={c} open={settingsOpen} onClose={() => setSettingsOpen(false)} label="听写设置" maxWidthClassName="max-w-md">
+        <div className="space-y-4">
+          <h3 className="text-base font-semibold" style={{ color: c.fg }}>听写设置</h3>
+          {articles.length > 1 && (
+            <>
+              <SelectDropdown c={c} value={originFilter} ariaLabel="筛选听写来源" className="w-full"
+                options={[{ value: "all", label: "全部来源" }, { value: "american-english", label: "赖世雄" }, { value: "englishpod", label: "EnglishPod" }, ...(articles.some(item => item.source === "imported") ? [{ value: "imported", label: "导入材料" }] : [])]}
+                onChange={value => { setOriginFilter(value); setLevelFilter("all"); if (value !== "all" && listeningOrigin(article) !== value) { const next = articles.find(item => listeningOrigin(item) === value); if (next) setId(next.id); } }} />
+              <SelectDropdown
+                c={c}
+                value={levelFilter}
+                ariaLabel="筛选听写类别"
+                className="w-full"
+                options={
+                  originFilter === "englishpod"
+                    ? [{ value: "all", label: "全部 1-365" }, ...ENGLISHPOD_GROUP_OPTIONS]
+                    : LEVEL_OPTIONS.filter(option => option.value === "all" || originArticles.some(item => listeningCategory(item) === option.value))
+                }
+                onChange={(nextLevel) => {
+                  const typed = nextLevel as typeof levelFilter;
+                  setLevelFilter(typed);
+                  const matching = originArticles.filter((item) =>
+                    typed === "all" || (originFilter === "englishpod" ? englishPodGroupOf(item.id) === typed : listeningCategory(item) === typed),
+                  );
+                  if (matching.length && !matching.some((item) => item.id === article.id)) {
+                    const nextPending = matching.find((item) => !loadListeningProgress(item.id).evaluation);
+                    setId((nextPending ?? matching[0]).id);
+                  }
+                }}
+              />
+            </>
+          )}
+          <SelectDropdown
+            c={c}
+            value={dictationRate}
+            ariaLabel="播放倍速"
+            className="w-full"
+            options={[0.75, 1, 1.25, 1.5].map((rate) => ({ value: String(rate), label: `${rate}× 倍速` }))}
+            onChange={setDictationRate}
+          />
+          <Button c={c} variant="primary" className="w-full min-h-11" onClick={() => setSettingsOpen(false)}>完成</Button>
+        </div>
+      </Modal>
       {(!article.courseId || course.lesson) && <Card c={c} className="p-3.5 sm:p-5 md:p-8">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">

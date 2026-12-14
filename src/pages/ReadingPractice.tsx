@@ -1442,6 +1442,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
         }
         dock={
           <ReaderToolDock
+              playbackActive={playingAudio || seekArmed}
               resumeFollow={manualScroll && activeCueIndex >= 0 ? () => {
                 autoScrollPausedRef.current = false;
                 setManualScroll(false);

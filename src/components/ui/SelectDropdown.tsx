@@ -3,7 +3,7 @@ import { useCadenceDismiss } from "../../features/navigation/cadenceBackStack";
 import type { ThemeColors } from "../../types";
 import { searchText } from "./searchText";
 import SearchField from "./SearchField";
-import { CheckIcon } from "./navigationIcons";
+import { CheckIcon, CloseIcon } from "./navigationIcons";
 
 export type SelectDropdownOption = {
   value: string;
@@ -85,7 +85,7 @@ export default function SelectDropdown({
     <div ref={panel} className={mobile ? "p-4 pb-[max(1rem,env(safe-area-inset-bottom))]" :
       `absolute ${align === "right" ? "right-0" : "left-0"} top-[calc(100%+6px)] z-50 min-w-full w-max max-w-[min(86vw,340px)] rounded-2xl border bg-card p-2 shadow-xl ${menuClassName}`}>
       {mobile && <div className="mb-2 flex items-center justify-between font-semibold">
-        {ariaLabel}<button className="size-11 text-xl" type="button" aria-label="关闭选择" onClick={close}>×</button>
+        {ariaLabel}<button className="zen-icon-button size-11" type="button" aria-label="关闭选择" onClick={close}><CloseIcon size={18} /></button>
       </div>}
       {searchable && <SearchField c={c} autoFocus={!mobile} value={query} onChange={setQuery}
         label={searchPlaceholder.replace(/…$/,"")} placeholder={searchPlaceholder} className="mb-2" />}

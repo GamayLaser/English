@@ -1072,6 +1072,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
           )}
           dock={
             <ReaderToolDock
+              playbackActive={isPlaying || seekArmed}
               resumeFollow={manualScroll && activeCueIndex >= 0 ? () => {
                 autoScrollPausedRef.current = false;
                 setManualScroll(false);
