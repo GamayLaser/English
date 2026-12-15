@@ -4,6 +4,7 @@ import { useSyncExternalStore, useEffect, useMemo, useRef, useState, type ReactN
 import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import { createPortal } from "react-dom";
 import { NavLink, Outlet, useLocation, useNavigation } from "react-router";
+import ErrorBoundary from "../components/ErrorBoundary";
 import type { UserProfile } from "@shared/schemas";
 import { navigationFor, type NavItem } from "./navigation";
 import { MobileNavigation } from "./MobileNavigation";
@@ -88,8 +89,9 @@ function DesktopNavMenu({
               key={item.to}
               to={item.to}
               role="menuitem"
-              className={({ isActive }) => `flex items-center gap-2 rounded-lg px-3 py-2 text-sm touch-manipulation ${isActive ? "zen-nav-active" : ""}`}
-              style={({ isActive }) => (isActive ? undefined : { color: "var(--text-secondary)" })}
+              className={({ isActive }) =>
+                `flex items-center gap-2 rounded-lg px-3 py-2 text-sm touch-manipulation ${isActive ? "zen-nav-active" : "text-[var(--text-secondary)]"}`
+              }
               onClick={onClose}
             >
               <span className="shrink-0 opacity-85">{item.icon}</span>
@@ -111,6 +113,11 @@ type AppShellProps = {
   onLogout?: () => void;
   onToggleTheme: () => void;
 };
+
+function PageErrorBoundary({ children }: { children: ReactNode }) {
+  const { pathname } = useLocation();
+  return <ErrorBoundary resetKey={pathname}>{children}</ErrorBoundary>;
+}
 
 function readLearningStats() {
   const vocab = loadVocabProgress();
@@ -362,7 +369,9 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           style={hideMobileNav ? undefined : { paddingBottom: "0.75rem" }}
         >
           <MobileDetailContext.Provider value={setMobileDetail}>
-            <Outlet />
+            <PageErrorBoundary>
+              <Outlet />
+            </PageErrorBoundary>
           </MobileDetailContext.Provider>
         </div>
       </main>

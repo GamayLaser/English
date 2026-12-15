@@ -1,5 +1,6 @@
 import { bootstrapBackgroundPlayback } from "../features/native/backgroundPlayback";
-import { lazy, Suspense, useEffect, useMemo, useState, type ReactNode } from "react";
+import { Suspense, useEffect, useMemo, useState, type ReactNode } from "react";
+import { lazyRoute } from "./lazyRoute";
 import { BrowserRouter, Link, Navigate, Outlet, Route, Routes, useLocation, useNavigate, useSearchParams } from "react-router";
 import type { UserProfile } from "@shared/schemas";
 import { canAccessPath } from "@shared/menus";
@@ -12,7 +13,6 @@ import { buildTheme } from "../theme/palette";
 import type { Theme } from "../types";
 import MinePage from "../pages/MinePage";
 import AppShell from "./AppShell";
-import ErrorBoundary from "../components/ErrorBoundary";
 import BrandLogo from "../components/ui/BrandLogo";
 import { setAiAuthenticated } from "../features/ai/chatRequest";
 import { setLearningUser } from "../features/learning/learningStore";
@@ -21,27 +21,27 @@ import "../features/navigation/cadenceBackStack";
 import { installReaderSelectionMenu } from "../features/native/readerSelection";
 import { clearCachedUser, loadCachedUser, safeRedirectPath, saveCachedUser } from "./authSession";
 
-const PreferencesPage = lazy(() => import("../pages/PreferencesPage"));
-const TodayPage = lazy(() => import("../pages/TodayPage"));
-const ShowsPage = lazy(() => import("../pages/ShowsPage"));
-const VoaPage = lazy(() => import("../pages/VoaPage"));
-const PodcastsPage = lazy(() => import("../pages/PodcastsPage"));
-const ArticlesPage = lazy(() => import("../pages/ArticlesPage"));
-const AmericanEnglishPage = lazy(() => import("../pages/AmericanEnglishPage"));
-const CardsPage = lazy(() => import("../pages/CardsPage"));
-const TranslationPage = lazy(() => import("../pages/TranslationPage"));
-const WrongbookPage = lazy(() => import("../pages/WrongbookPage"));
-const ReportsPage = lazy(() => import("../pages/ReportsPage"));
-const ReadingPractice = lazy(() => import("../pages/ReadingPractice"));
-const ListeningPractice = lazy(() => import("../pages/ListeningPractice"));
-const WritingPractice = lazy(() => import("../pages/WritingPractice"));
-const ChunksPage = lazy(() => import("../pages/ChunksPage"));
-const AdminUsersPage = lazy(() => import("../pages/AdminUsersPage"));
-const LoginPage = lazy(() => import("../pages/LoginPage"));
-const LandingPage = lazy(() => import("../pages/LandingPage"));
-const DownloadsPage = lazy(() => import("../pages/DownloadsPage"));
-const UpdatesPage = lazy(() => import("../pages/UpdatesPage"));
-const ReviewPage = lazy(() => import("../pages/ReviewPage"));
+const PreferencesPage = lazyRoute(() => import("../pages/PreferencesPage"));
+const TodayPage = lazyRoute(() => import("../pages/TodayPage"));
+const ShowsPage = lazyRoute(() => import("../pages/ShowsPage"));
+const VoaPage = lazyRoute(() => import("../pages/VoaPage"));
+const PodcastsPage = lazyRoute(() => import("../pages/PodcastsPage"));
+const ArticlesPage = lazyRoute(() => import("../pages/ArticlesPage"));
+const AmericanEnglishPage = lazyRoute(() => import("../pages/AmericanEnglishPage"));
+const CardsPage = lazyRoute(() => import("../pages/CardsPage"));
+const TranslationPage = lazyRoute(() => import("../pages/TranslationPage"));
+const WrongbookPage = lazyRoute(() => import("../pages/WrongbookPage"));
+const ReportsPage = lazyRoute(() => import("../pages/ReportsPage"));
+const ReadingPractice = lazyRoute(() => import("../pages/ReadingPractice"));
+const ListeningPractice = lazyRoute(() => import("../pages/ListeningPractice"));
+const WritingPractice = lazyRoute(() => import("../pages/WritingPractice"));
+const ChunksPage = lazyRoute(() => import("../pages/ChunksPage"));
+const AdminUsersPage = lazyRoute(() => import("../pages/AdminUsersPage"));
+const LoginPage = lazyRoute(() => import("../pages/LoginPage"));
+const LandingPage = lazyRoute(() => import("../pages/LandingPage"));
+const DownloadsPage = lazyRoute(() => import("../pages/DownloadsPage"));
+const UpdatesPage = lazyRoute(() => import("../pages/UpdatesPage"));
+const ReviewPage = lazyRoute(() => import("../pages/ReviewPage"));
 
 function PageLoader() {
   return <div className="py-16 text-center text-sm" style={{ color: "var(--text-muted)" }}>正在加载页面…</div>;
@@ -100,11 +100,6 @@ function ModuleGate({ user, enforce }: { user: UserProfile | null; enforce: bool
   const location = useLocation();
   if (enforce && user && !canAccessPath(user, location.pathname) && location.pathname !== "/admin") return <NoAccessPage />;
   return <Outlet />;
-}
-
-function RouteErrorBoundary({ children }: { children: ReactNode }) {
-  const location = useLocation();
-  return <ErrorBoundary resetKey={location.pathname}>{children}</ErrorBoundary>;
 }
 
 export default function App() {
@@ -214,18 +209,16 @@ export default function App() {
 
   return (
     <BrowserRouter>
-      <RouteErrorBoundary>
-        <AppRouter
-          theme={theme}
-          colors={colors}
-          user={user}
-          authRequired={authRequired}
-          storageMode={storageMode}
-          onAuthenticated={handleAuthenticated}
-          onLogout={handleLogout}
-          onToggleTheme={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
-        />
-      </RouteErrorBoundary>
+      <AppRouter
+        theme={theme}
+        colors={colors}
+        user={user}
+        authRequired={authRequired}
+        storageMode={storageMode}
+        onAuthenticated={handleAuthenticated}
+        onLogout={handleLogout}
+        onToggleTheme={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
+      />
     </BrowserRouter>
   );
 }

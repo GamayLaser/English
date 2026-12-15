@@ -21,7 +21,9 @@ export default class ErrorBoundary extends Component<Props, State> {
 
   render() {
     if (!this.state.error) return this.props.children;
-    const chunkError = /Loading chunk|dynamically imported module|Failed to fetch/i.test(this.state.error.message);
+    const chunkError = /Loading chunk|dynamically imported module|Failed to fetch|Importing a module script failed|error loading/i.test(
+      this.state.error.message,
+    );
     return (
       <div role="alert" className="min-h-[60vh] grid place-items-center px-6 py-16">
         <div className="w-full max-w-md rounded-2xl zen-card p-6 text-center space-y-3" style={{ background: "var(--bg-surface)" }}>

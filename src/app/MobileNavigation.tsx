@@ -12,18 +12,31 @@ function SectionSheet({ group, close }: { group: NavGroup; close: () => void }) 
   const dialog = useRef<HTMLDialogElement>(null);
   useCadenceDismiss(true, close);
   useLayoutEffect(() => {
-    const el = dialog.current!;
+    const el = dialog.current;
+    if (!el) return;
     const desktop = window.matchMedia("(min-width: 64rem)");
     const previous = document.documentElement.style.overflow;
     document.documentElement.style.overflow = "hidden";
-    el.showModal();
+    if (!el.open) {
+      try {
+        el.showModal();
+      } catch {
+        // Another open/close cycle (e.g. StrictMode) left the dialog in a bad state.
+        if (el.open) el.close();
+        try {
+          el.showModal();
+        } catch {
+          /* fall through: sheet still works as a positioned panel */
+        }
+      }
+    }
     desktop.addEventListener("change", close);
     return () => {
       desktop.removeEventListener("change", close);
       document.documentElement.style.overflow = previous;
-      el.close();
+      if (el.open) el.close();
     };
-  }, [close]);
+  }, [close, group.title]);
 
   return (
     <dialog ref={dialog} onTouchStart={e => { touchY.current = e.touches[0].clientY; }}
