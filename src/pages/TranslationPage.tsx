@@ -42,8 +42,10 @@ import type { Evaluation, PracticeQuestion, Sentence } from "../features/english
 import type { ThemeColors } from "../types";
 
 const AI_QUESTION_PREFIX = "ai-";
-const TRANSLATION_PROMPT_TEXT_CLASS = "translation-prompt-text text-[35px] font-bold leading-[1.32] tracking-tight sm:text-[35px]";
-const TRANSLATION_ANSWER_TEXT_CLASS = "translation-answer-text text-[30px] font-semibold leading-[1.35] tracking-tight sm:text-[30px]";
+const TRANSLATION_PROMPT_TEXT_CLASS = "translation-prompt-text text-[30px] font-bold leading-[1.32] tracking-tight sm:text-[30px]";
+const TRANSLATION_ANSWER_TEXT_CLASS = "translation-answer-text text-[24px] font-semibold leading-[1.38] tracking-tight sm:text-[24px]";
+const TRANSLATION_QUESTION_STICKY_CLASS =
+  "sticky top-[env(safe-area-inset-top)] z-20 lg:top-[calc(56px+env(safe-area-inset-top))]";
 
 function questionFromExercise(exercise: GeneratedExercise): PracticeQuestion {
   const zh2en = exercise.direction === "zh2en";
@@ -125,6 +127,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const [directionMode, setDirectionMode] = useState<PracticeDirectionMode>("en2zh");
   const [showHint, setShowHint] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [answerFocused, setAnswerFocused] = useState(false);
   const [sourceFilter, setSourceFilter] = useState<TranslationSourceFilter>("wrongbook");
   const [sentencePool, setSentencePool] = useState<Sentence[]>(() => loadSentenceLibrary());
   const [sentenceEntries, setSentenceEntries] = useState<VocabEntry[]>([]);
@@ -338,7 +341,12 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     setHoldAdvance(false);
+    setAnswerFocused(false);
   }, [index, questions]);
+
+  useEffect(() => {
+    if (evaluation) setAnswerFocused(false);
+  }, [evaluation]);
 
   useEffect(() => {
     if (!evaluation || holdAdvance || aiMode || !shouldAutoAdvance(evaluation.verdict)) return;
@@ -495,7 +503,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         <Card
           c={c}
           data-testid="translation-prompt"
-          className={`translation-question ${evaluation ? "relative z-0" : "sticky top-[env(safe-area-inset-top)] z-20 lg:top-[calc(56px+env(safe-area-inset-top))]"}`}
+          className={`translation-question relative z-0 ${!evaluation && answerFocused ? TRANSLATION_QUESTION_STICKY_CLASS : ""}`}
         >
           <div className="flex flex-col justify-center px-4 py-5 text-center sm:px-8 sm:py-8">
             <div className="mb-2 flex flex-wrap items-center justify-center gap-2">
@@ -536,8 +544,8 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
           {!evaluation ? (
             <>
               <Card c={c} className="translation-entry overflow-hidden">
-                <div className="p-4 sm:p-6">
-                  <div className="mb-3 flex items-center justify-between gap-2">
+                <div className="p-3 sm:p-5">
+                  <div className="mb-2 flex items-center justify-between gap-2">
                     <label htmlFor="translation-answer" className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>
                       你的译文
                     </label>
@@ -547,7 +555,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                   </div>
                   <div
                     onClick={() => answerInputRef.current?.focus()}
-                    className="translation-field flex min-h-[200px] md:min-h-[224px] w-full cursor-text items-center justify-center rounded-2xl border px-5 py-5 transition-all focus-within:border-[var(--accent-primary)] focus-within:ring-2 focus-within:ring-[var(--accent-primary)]/20"
+                    className="translation-field flex min-h-[112px] md:min-h-[128px] w-full cursor-text items-center justify-center rounded-2xl border px-4 py-3 transition-all focus-within:border-[var(--accent-primary)] focus-within:ring-2 focus-within:ring-[var(--accent-primary)]/20"
                     style={{
                       background: c.bg,
                       borderColor: c.borderSub,
@@ -562,6 +570,8 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                       ref={answerInputRef}
                       value={answer}
                       onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
+                      onFocus={() => setAnswerFocused(true)}
+                      onBlur={() => setAnswerFocused(false)}
                       onKeyDown={onAnswerKeyDown}
                       placeholder="在这里输入你的译文…"
                       className={`w-full resize-none overflow-hidden bg-transparent text-center outline-none placeholder:font-normal placeholder:opacity-45 ${TRANSLATION_ANSWER_TEXT_CLASS}`}
