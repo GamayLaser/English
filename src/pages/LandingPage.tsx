@@ -40,7 +40,7 @@ const MODULES: Array<{
     lead: "6 册小说按难度一级一级往上走，专门给成人零基础一条能爬的坡。1,047 章原文和朗读对齐，读到哪听到哪，下次接着来。",
     points: ["播放后可以单句循环，点哪句就反复听哪句", "右侧可切换双语、字号、双页和沉浸", "同一章既能阅读，也能直接去练听写"],
     icon: ICONS.reading,
-    shot: "/landing/novel.png",
+    shot: "/landing/novel.png?v=20261215",
   },
   {
     id: "podcast",
@@ -49,7 +49,7 @@ const MODULES: Array<{
     lead: "365 集 EnglishPod 与 120 集精选播客，每一句都有中英对照与时间轴，听不清的地方点一下就回放。",
     points: ["课文逐句点读，中文译文用「双语」开关", "播放后可以单句循环，听不清就停在这一句", "同一课可以直接去练听写"],
     icon: ICONS.podcasts,
-    shot: "/landing/podcast.png",
+    shot: "/landing/podcast.png?v=20261215",
   },
   {
     id: "lai",
@@ -58,7 +58,7 @@ const MODULES: Array<{
     lead: "赖世雄美语 364 课，从入门、初级、中级到进阶，课程目录与学习进度一目了然。",
     points: ["课文与音频同步，逐句点读", "右侧同样有双语、字号、双页、播放和沉浸", "适合打基础与系统复习语法表达"],
     icon: ICONS.listening,
-    shot: "/landing/lai.png",
+    shot: "/landing/lai.png?v=20261215",
   },
   {
     id: "shows",
@@ -67,7 +67,7 @@ const MODULES: Array<{
     lead: "影视精听只收电影和美剧：7 部电影排在前面，22 集美剧排在后面。82 集 VOA Let's Learn English 不混在片库里，从「视听」进入单独的 VOA 美语。",
     points: ["片库按电影、美剧分开展示，可按片名或集号搜索", "进入一集后字幕逐句可点，跳到这一句的原声", "播放后可以单句循环，直到听清连读"],
     icon: ICONS.shows,
-    shot: "/landing/shows.png",
+    shot: "/landing/shows.png?v=20261215",
   },
   {
     id: "vocab",
@@ -76,7 +76,7 @@ const MODULES: Array<{
     lead: "4,527 条单词与词组（92 个主题分类）加 9,259 条覆盖 16 个生活场景的情境句子，全部以 100 分制标注难度，从你能学会的那一档开始。",
     points: ["今日待复习队列，按遗忘规律安排", "生词可回跳到原文出处，带着句子复习", "收藏、错题、学习报告集中管理"],
     icon: ICONS.word,
-    shot: "/landing/vocab.png",
+    shot: "/landing/vocab.png?v=20261215",
   },
   {
     id: "ai",
@@ -85,7 +85,7 @@ const MODULES: Array<{
     lead: "AI 根据你的能力水平、做过的题和错题，生成难度匹配的翻译与写作练习，并给出逐句批改反馈。",
     points: ["按你现在的水平出题，不会一上来就超纲", "提示默认关掉，可在设置里打开", "错题自动回来，对照批改看清每一处"],
     icon: ICONS.practice,
-    shot: "/landing/ai.png",
+    shot: "/landing/ai.png?v=20261215",
   },
 ];
 
@@ -223,7 +223,7 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
               ))}
             </ul>
           </div>
-          <ProductShot priority src="/landing/hero.png" alt="Cadence 小说精读：逐句正文，右侧有目录、双语、字号、双页、播放、练听写和沉浸" />
+          <ProductShot priority src="/landing/hero.png?v=20261215" alt="Cadence 小说精读：逐句正文，右侧有目录、双语、字号、双页、播放、练听写和沉浸" />
         </section>
 
         <section aria-label="内容规模" className="border-y" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
