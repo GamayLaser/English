@@ -17,7 +17,7 @@ test("mobile groups cover all desktop links once, including daily articles and c
   const { desktop, mobile } = navigationFor(member, false);
   assert.deepEqual(labels(desktop), ["今日", "词句", "视听", "练习", "我的"]);
   assert.deepEqual(labels(mobile), ["今日", "词句", "视听", "练习", "我的"]);
-  assert.deepEqual(links([mobile[2]]), ["/articles", "/shows", "/reading", "/podcasts", "/american-english", "/englishpod"]);
+  assert.deepEqual(links([mobile[2]]), ["/articles", "/shows", "/reading", "/podcasts", "/american-english", "/englishpod", "/voa"]);
   assert.deepEqual(links(mobile).sort(), links(desktop).sort());
   assert.deepEqual(links([mobile[4]]), ["/chunks", "/wrongbook", "/reports", "/preferences"]);
 });
