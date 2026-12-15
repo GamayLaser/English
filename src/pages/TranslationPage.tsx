@@ -1,7 +1,7 @@
 import { useVisit } from "../features/navigation/studyHistory";
 import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { planTargetDifficulty, tagsFromTranslationErrors, type AdaptivePreference } from "@shared/adaptiveDifficulty";
 import type { GeneratedExercise } from "@shared/aiExercise";
 import AdaptivePanel from "../features/adaptive/AdaptivePanel";
@@ -42,10 +42,8 @@ import type { Evaluation, PracticeQuestion, Sentence } from "../features/english
 import type { ThemeColors } from "../types";
 
 const AI_QUESTION_PREFIX = "ai-";
-const TRANSLATION_PROMPT_TEXT_CLASS = "translation-prompt-text text-[30px] font-bold leading-[1.32] tracking-tight sm:text-[30px]";
-const TRANSLATION_ANSWER_TEXT_CLASS = "translation-answer-text text-[24px] font-semibold leading-[1.38] tracking-tight sm:text-[24px]";
-const TRANSLATION_QUESTION_STICKY_CLASS =
-  "sticky top-[env(safe-area-inset-top)] z-20 lg:top-[calc(56px+env(safe-area-inset-top))]";
+const TRANSLATION_PROMPT_TEXT_CLASS = "translation-prompt-text font-bold tracking-tight";
+const TRANSLATION_ANSWER_TEXT_CLASS = "translation-answer-text font-semibold tracking-tight";
 
 function questionFromExercise(exercise: GeneratedExercise): PracticeQuestion {
   const zh2en = exercise.direction === "zh2en";
@@ -133,6 +131,9 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const [sentenceEntries, setSentenceEntries] = useState<VocabEntry[]>([]);
   const answerInputRef = useRef<HTMLTextAreaElement>(null);
   const exerciseRef = useRef<HTMLDivElement>(null);
+  const questionAnchorRef = useRef<HTMLDivElement>(null);
+  const questionPinRef = useRef<{ top: number; left: number; width: number; maxHeight: number; spacer: number } | null>(null);
+  const [questionPin, setQuestionPin] = useState<{ top: number; left: number; width: number; maxHeight: number; spacer: number } | null>(null);
   const current = questions[index];
   const [aiMode, setAiMode] = useState(() => Boolean(current?.sentence.id.startsWith(AI_QUESTION_PREFIX)));
   const [aiExercise, setAiExercise] = useState<GeneratedExercise | null>(() => loadCurrentExercise("translation"));
@@ -342,7 +343,67 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   useEffect(() => {
     setHoldAdvance(false);
     setAnswerFocused(false);
+    questionPinRef.current = null;
+    setQuestionPin(null);
   }, [index, questions]);
+
+  useLayoutEffect(() => {
+    if (evaluation || !answerFocused) {
+      questionPinRef.current = null;
+      setQuestionPin(null);
+      return;
+    }
+    const anchor = questionAnchorRef.current;
+    const exercise = exerciseRef.current;
+    if (!anchor || !exercise) return;
+    let align = true;
+    const place = () => {
+      const desktop = window.matchMedia("(min-width: 1024px)").matches;
+      const viewport = window.visualViewport;
+      const top = (desktop ? 56 : 0) + (viewport?.offsetTop ?? 0);
+      const visibleBottom = (viewport?.height ?? window.innerHeight) + (viewport?.offsetTop ?? 0);
+      const maxHeight = Math.max(96, visibleBottom - top - 156);
+      const column = exercise.getBoundingClientRect();
+      const card = anchor.querySelector<HTMLElement>(".translation-question");
+      const natural = card?.scrollHeight ?? 0;
+      const spacer = Math.min(natural || maxHeight, maxHeight);
+      const next = { top, left: column.left, width: column.width, maxHeight, spacer };
+      const prev = questionPinRef.current;
+      const same = prev
+        && Math.abs(prev.top - next.top) < 1
+        && Math.abs(prev.left - next.left) < 1
+        && Math.abs(prev.width - next.width) < 1
+        && Math.abs(prev.maxHeight - next.maxHeight) < 1
+        && Math.abs(prev.spacer - next.spacer) < 1;
+      if (!same) {
+        questionPinRef.current = next;
+        setQuestionPin(next);
+      }
+      if (!align) return;
+      align = false;
+      const alignToTop = () => {
+        const nextTop = (window.matchMedia("(min-width: 1024px)").matches ? 56 : 0) + (window.visualViewport?.offsetTop ?? 0);
+        const delta = anchor.getBoundingClientRect().top - nextTop;
+        if (Math.abs(delta) > 2) window.scrollBy(0, delta);
+      };
+      alignToTop();
+      requestAnimationFrame(alignToTop);
+    };
+    place();
+    const card = anchor.querySelector(".translation-question");
+    const observer = new ResizeObserver(() => place());
+    if (card) observer.observe(card);
+    const viewport = window.visualViewport;
+    window.addEventListener("resize", place);
+    viewport?.addEventListener("resize", place);
+    viewport?.addEventListener("scroll", place);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", place);
+      viewport?.removeEventListener("resize", place);
+      viewport?.removeEventListener("scroll", place);
+    };
+  }, [answerFocused, evaluation, current?.sentence.id, current?.direction]);
 
   useEffect(() => {
     if (evaluation) setAnswerFocused(false);
@@ -499,13 +560,23 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
           />
         )}
         <div ref={exerciseRef} className="translation-exercise flex min-w-0 flex-col gap-3 sm:gap-4">
-        {/* 题面 */}
+        {/* 题面：作答聚焦时整卡固定在顶栏下，避免被卷出可视区域 */}
+        <div ref={questionAnchorRef} style={questionPin ? { height: questionPin.spacer } : undefined}>
         <Card
           c={c}
           data-testid="translation-prompt"
-          className={`translation-question relative z-0 ${!evaluation && answerFocused ? TRANSLATION_QUESTION_STICKY_CLASS : ""}`}
+          className={`translation-question relative z-0 ${questionPin ? "is-pinned" : ""}`}
+          style={questionPin ? {
+            position: "fixed",
+            zIndex: 25,
+            top: questionPin.top,
+            left: questionPin.left,
+            width: questionPin.width,
+            maxHeight: questionPin.maxHeight,
+            overflowY: "auto",
+          } : undefined}
         >
-          <div className="flex flex-col justify-center px-4 py-5 text-center sm:px-8 sm:py-8">
+          <div className={`translation-question-body flex flex-col justify-center px-4 text-center sm:px-8 ${questionPin ? "py-3 sm:py-4" : "py-5 sm:py-8"}`}>
             <div className="mb-2 flex flex-wrap items-center justify-center gap-2">
               <span className="text-xs font-semibold tracking-[0.14em]" style={{ color: c.accent }}>
                 {current.direction === "en2zh" ? "EN → ZH" : "ZH → EN"}
@@ -538,6 +609,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             )}
           </div>
         </Card>
+        </div>
 
         {/* 作答与反馈 */}
         <div className={`flex flex-col gap-3 sm:gap-4 ${evaluation ? "relative z-10" : ""}`}>

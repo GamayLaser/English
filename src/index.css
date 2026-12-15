@@ -1469,13 +1469,18 @@ input[type="number"]:not(.zen-number-input input)::-webkit-inner-spin-button {
 }
 .translation-question { overflow-wrap: anywhere; }
 /* 题面/译文字号（写在层外，避免被移动端 16px 输入框规则压过 Tailwind） */
+/* 题面/译文字号：移动端 24/20，PC（lg）35/30。写在层外，避免被移动端 16px 输入框规则压过。 */
 .translation-prompt-text {
-  font-size: 30px;
-  line-height: 1.32;
+  font-size: 24px;
+  line-height: 1.35;
 }
 .translation-answer-text {
-  font-size: 24px;
-  line-height: 1.38;
+  font-size: 20px;
+  line-height: 1.4;
+}
+@media (min-width: 1024px) {
+  .translation-prompt-text { font-size: 35px; line-height: 1.32; }
+  .translation-answer-text { font-size: 30px; line-height: 1.35; }
 }
 .translation-exercise .translation-feedback-scroll {
   scroll-margin-top: calc(env(safe-area-inset-top) + 12px);
