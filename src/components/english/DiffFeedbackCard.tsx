@@ -31,11 +31,13 @@ export function DiffFeedbackCard({
   c,
   answer,
   evaluation,
+  englishSource,
   answerTextClassName = "text-[15px] font-medium leading-relaxed",
 }: {
   c: ThemeColors;
   answer: string;
   evaluation: Evaluation;
+  englishSource?: string;
   answerTextClassName?: string;
 }) {
   const good = evaluation.verdict === "acceptable";
@@ -94,7 +96,7 @@ export function DiffFeedbackCard({
             style={{ background: "var(--accent-soft)", border: "1px solid var(--border-subtle)" }}
           >
             <p className="text-xs font-semibold mb-2.5" style={{ color: "var(--accent-primary)" }}>
-              地道参考表达（点击朗读跟读）
+              {englishSource ? "参考译文" : "地道参考表达（点击朗读跟读）"}
             </p>
             <div className="space-y-2">
               {evaluation.acceptedTranslations.map((item) => (
@@ -102,16 +104,20 @@ export function DiffFeedbackCard({
                   <span className="text-sm font-medium" style={{ color: "var(--text-primary)" }}>
                     {item}
                   </span>
-                  <button
+                  {!englishSource && <button
                     type="button"
                     onClick={() => speakVocabText(item, 0.9)}
                     className="shrink-0 rounded-lg px-2 py-1 text-xs font-medium cursor-pointer"
                     style={{ background: "var(--bg-surface)", color: "var(--accent-primary)" }}
                   >
                     朗读
-                  </button>
+                  </button>}
                 </div>
               ))}
+              {englishSource && (
+                <button type="button" className="text-xs font-semibold py-2" style={{ color: c.accent }}
+                  onClick={() => speakVocabText(englishSource, 0.9)}>朗读英文原句</button>
+              )}
             </div>
           </div>
         </div>
@@ -121,7 +127,7 @@ export function DiffFeedbackCard({
           style={{ background: "var(--bg-surface)", border: "1px solid var(--border-subtle)" }}
         >
           <span className="text-xs font-semibold mb-1" style={{ color: "var(--text-muted)" }}>
-            5维维度评分
+            五维估分
           </span>
           <RadarChart5D scores={dimScores} c={c} size={180} />
         </div>
@@ -146,7 +152,7 @@ export function DiffFeedbackCard({
                   {ERROR_LABELS[issue.category]}
                 </span>
                 <span className="text-xs font-medium" style={{ color: "var(--accent-primary)" }}>
-                  建议：{issue.suggestion}
+                  {issue.userFragment && answer.includes(issue.userFragment) ? "「" + issue.userFragment + "」→ " : "建议："}{issue.suggestion}
                 </span>
               </div>
               <p className="text-xs leading-relaxed" style={{ color: "var(--text-secondary)" }}>

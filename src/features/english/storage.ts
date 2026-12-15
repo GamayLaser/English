@@ -1,3 +1,5 @@
+import type { PracticeDirectionMode } from "./practiceScheduler";
+import type { TranslationSourceFilter } from "./translationBatch";
 import { workspaceStorage } from "../persistence/privateWorkspaceStore";
 import type { Evaluation, PracticeAttempt, PracticeQuestion, PracticeReport, SchedulerHistory, WrongBookItem } from "./types";
 
@@ -6,7 +8,17 @@ const REPORTS_KEY = "english:reports-v3";
 const HISTORY_KEY = "english:scheduler-history-v2";
 const TRANSLATION_SESSION_KEY = "english:translation-session-v1";
 
+export interface TranslationOptions {
+  directionMode: PracticeDirectionMode;
+  sourceFilter: TranslationSourceFilter;
+  aiMode: boolean;
+  showHint: boolean;
+  autoAdvance: boolean;
+}
+
 export interface TranslationPracticeSession {
+  options?: TranslationOptions;
+  answeredCount?: number;
   questions: PracticeQuestion[];
   index: number;
   answer: string;

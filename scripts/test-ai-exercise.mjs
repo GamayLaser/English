@@ -53,10 +53,25 @@ test('parser validates direction, filters tags, blends difficulty', () => {
   assert.throws(() => ex.parseGeneratedExercise('{"prompt":""}', baseInput, { id: 'x', now: 1 }), /缺失/);
 });
 
-test('parser tolerates code fences and surrounding chatter, adds missing focus tag', () => {
-  const raw = '好的，题目如下：\n' + '\u0060\u0060\u0060json\n' + JSON.stringify({ prompt: '我们下周一开会。', reference: 'We will have a meeting next Monday.', difficulty: '30', reinforces: [] }) + '\n\u0060\u0060\u0060';
+test('parser tolerates code fences and surrounding chatter with valid exercise metadata', () => {
+  const raw = '好的，题目如下：\n' + '\u0060\u0060\u0060json\n' + JSON.stringify({ ...JSON.parse(goodTranslation), title: '', difficulty: '52' }) + '\n\u0060\u0060\u0060';
   const e = ex.parseGeneratedExercise(raw, baseInput, { id: 'x2', now: 1 });
-  assert.equal(e.modelDifficulty, 30); assert.deepEqual(e.reinforces, ['tense']); assert.equal(e.title, 'AI 翻译题');
+  assert.equal(e.modelDifficulty, 52); assert.deepEqual(e.reinforces, ['tense']); assert.equal(e.title, 'AI 翻译题');
+});
+
+test('translation rejects duplicates, wrong language, truncation, unsubstantiated focus and difficulty outliers', () => {
+  const good = JSON.parse(goodTranslation);
+  const parse = (patch, overrides = {}) => ex.parseGeneratedExercise(JSON.stringify({ ...good, ...patch }), { ...baseInput, ...overrides }, { id: 'q', now: 3 });
+  assert.throws(() => parse({ prompt: ' 我昨天 去了超市！' }), /重复/);
+  assert.throws(() => parse({ reinforces: [] }), /强化点/);
+  assert.throws(() => parse({ rubric: [] }), /评分要点/);
+  assert.throws(() => parse({ reference: 'I 我昨天出发了。' }), /语言方向/);
+  assert.throws(() => parse({ reference: 'The word '.repeat(80) }), /过长/);
+  assert.throws(() => parse({}, { target: { min: 1, max: 5, target: 3 } }), /偏离/);
+  assert.equal(parse({ hint: '参考：' + good.reference }).hint, undefined);
+  const reverse = { prompt: good.reference, reference: good.prompt };
+  assert.equal(parse(reverse, { direction: 'en2zh' }).direction, 'en2zh');
+  assert.throws(() => parse(reverse, { direction: 'en2zh', recentPrompts: [good.reference.toUpperCase()] }), /重复/);
 });
 
 test('writing exercises require points and clamp word counts', () => {

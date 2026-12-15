@@ -10,7 +10,7 @@ type ChatCompletion = { choices?: Array<{ message?: { content?: string } }>; usa
 
 /**
  * Builds the server-controlled prompt, calls the configured model and validates the JSON.
- * One retry is made only when the model returns malformed JSON. fetchImpl is injectable for mock tests.
+ * One retry is made when the generated content fails validation. fetchImpl is injectable for mock tests.
  */
 export async function generateExercise(options: {
   apiKey: string;
@@ -35,7 +35,7 @@ export async function generateExercise(options: {
         thinking: { type: "disabled" },
         response_format: { type: "json_object" },
         max_tokens: options.input.type === "writing" ? 1400 : 700,
-        temperature: 1.1,
+        temperature: options.input.type === "translation" ? 0.7 : 1.1,
         messages,
       }),
     });
@@ -49,6 +49,9 @@ export async function generateExercise(options: {
     } catch (error) {
       if (!(error instanceof ExerciseParseError)) throw error;
       lastError = error.message;
+      if (options.input.type === "translation") {
+        messages.push({ role: "user", content: "上一次未通过检查（" + lastError + "）。请按原要求重新出一道不同的题，并返回完整 JSON。" });
+      }
     }
   }
   throw new ExerciseGenerationError(lastError, "invalid", usage);

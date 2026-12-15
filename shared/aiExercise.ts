@@ -68,6 +68,9 @@ export function buildExerciseMessages(input: AiGenerateExerciseInput): Array<{ r
     const from = input.direction === "zh2en" ? "中文" : "英文";
     const to = input.direction === "zh2en" ? "英文" : "中文";
     lines.push("任务：生成 1 道翻译题，学生把" + from + "原句翻译成" + to + "。");
+    lines.push("先自行双向核对原文和译文的主语、时态、否定、条件、时间和数量，必须信息等价，无增译漏译。不要输出核对过程。");
+    lines.push("题干只写可独立理解的原文，不写指令、括号释义或答案。提示只点拨思路，不给整句答案。评分要点列出具体语义，允许合理同义表达。");
+    lines.push(t.target <= 20 ? "用高频词和简单句，建议英文 4–9 词，聚焦一个日常表达。" : t.target <= 40 ? "用常见词和短句，建议英文 8–15 词。" : "优先用真实语境、搭配和句法控制难度，避免堆砌生僻词。");
     lines.push("prompt 必须是" + from + "单句或两句以内短段（不超过 60 个英文词或 90 个汉字）；reference 是自然地道的" + to + "参考译文。");
   } else {
     lines.push("任务：生成 1 道英文写作题。prompt 用中文描述写作任务与情境；reference 是一篇符合要求的英文范文。");
@@ -122,8 +125,13 @@ const intIn = (value: unknown, min: number, max: number) => {
 
 export class ExerciseParseError extends Error {}
 
+const comparisonKey = (text: string) => text.normalize("NFKC").toLowerCase().replace(/[\p{P}\p{Z}\s]/gu, "");
+
+type GenerationContext = Pick<AiGenerateExerciseInput, "type" | "direction" | "focusTag">
+  & Partial<Pick<AiGenerateExerciseInput, "recentPrompts" | "target">>;
+
 /** Strict validation of the model output; computes the final explainable difficulty score. */
-export function parseGeneratedExercise(raw: unknown, input: Pick<AiGenerateExerciseInput, "type" | "direction" | "focusTag">, options: { id: string; now: number }): GeneratedExercise {
+export function parseGeneratedExercise(raw: unknown, input: GenerationContext, options: { id: string; now: number }): GeneratedExercise {
   const value = extractJsonObject(raw);
   if (!value) throw new ExerciseParseError("模型没有返回有效的 JSON");
   const isWriting = input.type === "writing";
@@ -133,14 +141,30 @@ export function parseGeneratedExercise(raw: unknown, input: Pick<AiGenerateExerc
   if (!isWriting) {
     const english = input.direction === "zh2en" ? reference : prompt;
     const chinese = input.direction === "zh2en" ? prompt : reference;
-    if (!containsChinese(chinese) || !containsEnglish(english)) throw new ExerciseParseError("题目语言方向不正确");
+    if (!containsChinese(chinese) || !containsEnglish(english) || containsChinese(english)) {
+      throw new ExerciseParseError("题目语言方向不正确");
+    }
+    if (String(value.prompt).trim().length > 400 || String(value.reference).trim().length > 600 ||
+        (english.match(/[a-z]+(?:['’-][a-z]+)*/gi) ?? []).length > 60 || (chinese.match(/[\u3400-\u9fff]/g) ?? []).length > 90) {
+      throw new ExerciseParseError("翻译题过长");
+    }
+    const key = comparisonKey(prompt.slice(0, 240));
+    if (input.recentPrompts?.some(text => comparisonKey(text) === key)) throw new ExerciseParseError("与近期题目重复");
+    if (comparisonKey(chinese).includes(comparisonKey(english))) throw new ExerciseParseError("题目包含完整译文");
   } else if (!containsEnglish(reference)) throw new ExerciseParseError("范文必须是英文");
   const english = isWriting ? reference : input.direction === "zh2en" ? reference : prompt;
   const local = scoreTextDifficulty(english);
   const modelDifficulty = intIn(value.difficulty, 1, 100);
   const difficulty = blendDifficulty(modelDifficulty, local.score);
   const reinforces = strList(value.reinforces, 4, 24).filter(isWeakTag);
-  if (input.focusTag && !reinforces.includes(input.focusTag)) reinforces.unshift(input.focusTag);
+  if (!isWriting) {
+    // The local score is heuristic, so reject clear outliers only. Never relabel an
+    // exercise as hitting a target that the model did not actually report.
+    if (modelDifficulty === null || Number(value.difficulty) < 1 || Number(value.difficulty) > 100) throw new ExerciseParseError("缺少有效难度");
+    if (input.target && (difficulty < input.target.min - 12 || difficulty > input.target.max + 12)) throw new ExerciseParseError("题目难度偏离目标");
+    if (input.focusTag && !reinforces.includes(input.focusTag)) throw new ExerciseParseError("缺少指定的强化点");
+    if (!strList(value.knowledgePoints, 4, 40).length || strList(value.rubric, 4, 80).length < 2) throw new ExerciseParseError("缺少考点或评分要点");
+  } else if (input.focusTag && !reinforces.includes(input.focusTag)) reinforces.unshift(input.focusTag);
   const exercise: GeneratedExercise = {
     id: options.id,
     type: input.type,
@@ -159,7 +183,7 @@ export function parseGeneratedExercise(raw: unknown, input: Pick<AiGenerateExerc
     createdAt: options.now,
   };
   const hint = str(value.hint, 120);
-  if (hint) exercise.hint = hint;
+  if (hint && (isWriting || !comparisonKey(hint).includes(comparisonKey(reference)))) exercise.hint = hint;
   if (isWriting) {
     const minWords = intIn(value.minWords, 30, 300) ?? 60;
     exercise.minWords = minWords;

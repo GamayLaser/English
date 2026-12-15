@@ -1468,7 +1468,6 @@ input[type="number"]:not(.zen-number-input input)::-webkit-inner-spin-button {
   flex:1 1 0; min-width:0; padding-inline:3px; white-space:normal; line-height:1.3;
 }
 .translation-question { overflow-wrap: anywhere; }
-/* 题面/译文字号（写在层外，避免被移动端 16px 输入框规则压过 Tailwind） */
 /* 题面/译文字号：移动端 24/20，PC（lg）35/30。写在层外，避免被移动端 16px 输入框规则压过。 */
 .translation-prompt-text {
   font-size: 24px;
@@ -1485,30 +1484,75 @@ input[type="number"]:not(.zen-number-input input)::-webkit-inner-spin-button {
 .translation-exercise .translation-feedback-scroll {
   scroll-margin-top: calc(env(safe-area-inset-top) + 12px);
 }
-.translation-exercise.is-docked {
-  display: flex;
-  flex-direction: column;
+#translation-answer {
+  field-sizing: content;
+  max-height: 42dvh;
+  overscroll-behavior: contain;
+}
+html:has(.translation-exercise.is-docked),
+body:has(.translation-exercise.is-docked) {
   overflow: hidden;
-  background: var(--bg-canvas);
+  overscroll-behavior: none;
+  scroll-padding: 0;
+}
+.translation-exercise.is-docked {
+  position: fixed;
+  z-index: 65;
+  container-type: size;
+  overflow: hidden;
   box-sizing: border-box;
+  padding: max(6px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) 0 max(8px, env(safe-area-inset-left));
+  gap: 8px;
+  background: var(--bg-canvas);
 }
-.translation-exercise.is-docked .translation-question {
-  flex: 0 1 auto;
-  min-height: 0;
+.is-docked .translation-question {
+  flex: none;
+  max-height: 52%;
   overflow-y: auto;
+  overscroll-behavior: contain;
 }
-.translation-exercise.is-docked .translation-answer-pane {
-  flex: 1 1 auto;
-  min-height: 0;
-}
-.translation-exercise.is-docked .translation-entry {
-  flex: 1 1 auto;
+.is-docked .translation-question-body { padding: 10px 12px; }
+.is-docked .translation-prompt-text { font-size: clamp(18px, 5.8cqh, 24px); }
+.is-docked .translation-answer-pane,
+.is-docked .translation-entry {
+  flex: 1 1 0;
   min-height: 0;
   display: flex;
   flex-direction: column;
 }
-@media (max-width: 1023px), (pointer: coarse) {
-  .translation-exercise[data-keyboard] .dismiss-keyboard { display: block; }
+.is-docked .translation-entry { border-radius: 16px 16px 0 0; }
+.is-docked .translation-editor { padding: 10px; }
+.is-docked .translation-field { min-height: 0; padding: 4px 10px; transition-property: border-color, box-shadow; }
+.is-docked #translation-answer {
+  min-height: 0;
+  max-height: 100%;
+  scroll-margin: 0;
+  font-size: clamp(17px, 5.4cqh, 21px);
+}
+.is-docked .translation-actions { margin-top: 6px; gap: 6px; }
+.is-docked .translation-actions p { max-height: 40px; overflow: auto; }
+.is-docked .dismiss-keyboard { display: block; color: var(--text-secondary); }
+@container (height < 420px) {
+  .translation-question[data-long] .translation-prompt-text { font-size: 16px; line-height: 1.24; }
+}
+@container (height < 310px) {
+  .is-docked #translation-answer { font-size: 16px; line-height: 1.25; }
+  .translation-question[data-long] .translation-question-body > div { display: none; }
+}
+@container (height < 360px) {
+  .translation-label { display: none; }
+  .is-docked .translation-editor { padding: 6px; }
+  .is-docked .translation-question-body { padding: 5px 8px; }
+  .translation-question-body > div { margin-bottom: 3px; }
+  .translation-actions button { min-height: 36px; }
+}
+@container (height < 215px) {
+  .translation-question-body > div { display: none; }
+  .translation-editor { flex-direction: row; gap: 6px; }
+  .is-docked .translation-actions { margin-top: 0; }
+  .translation-actions button { padding-inline: 6px; }
+  .translation-field { min-width: 0; }
+  .translation-actions p { max-width: 20cqw; }
 }
 
 .zen-select-trigger-open {

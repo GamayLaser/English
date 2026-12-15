@@ -1,8 +1,8 @@
-import { planTargetDifficulty, scoreTextDifficulty } from "@shared/adaptiveDifficulty";
+import { containsChinese, containsEnglish, planTargetDifficulty, scoreTextDifficulty } from "@shared/adaptiveDifficulty";
 import type { VocabEntry } from "@shared/schemas";
 import { loadAbilityProfile, loadAdaptivePreference } from "../adaptive/adaptiveStore";
 import { loadUserChunks } from "../chunks/chunksStore";
-import { hydrateLegacySentenceChunks } from "../vocab/sentenceTranslations";
+import { hydrateLegacySentenceChunks, hydrateSentenceQuestions } from "../vocab/sentenceTranslations";
 import { PRACTICE_GROUP_SIZE, createWrongBookSet, type PracticeDirectionMode } from "./practiceScheduler";
 import { loadWrongBook } from "./storage";
 import type { PracticeQuestion, Sentence } from "./types";
@@ -31,11 +31,9 @@ function poolInDifficultyBand(
   max: number,
   minCount: number,
 ) {
+  const scores = pool.map(sentence => sentenceDifficulty(sentence, entryMap));
   const inBand = (low: number, high: number) =>
-    pool.filter((sentence) => {
-      const score = sentenceDifficulty(sentence, entryMap);
-      return score >= low && score <= high;
-    });
+    pool.filter((_, index) => scores[index] >= low && scores[index] <= high);
   let band = inBand(min, max);
   for (let widen = 5; band.length < minCount && widen <= 30; widen += 5) {
     band = inBand(min - widen, max + widen);
@@ -68,23 +66,19 @@ export function buildTranslationQuestionBatch(
   sentenceEntries: VocabEntry[],
   seenIds: ReadonlySet<string>,
 ): PracticeQuestion[] {
-  const entryMap = new Map(sentenceEntries.map((entry) => [entry.id, entry]));
-  const hasZhPool = sentencePool.filter((sentence) => Boolean(sentence.zh?.trim()));
-  const basePool = directionMode === "en2zh" ? sentencePool : hasZhPool.length > 0 ? hasZhPool : sentencePool;
-  const unseenPool = basePool.filter((sentence) => !seenIds.has(sentence.id));
-  const activePool = unseenPool.length >= 20 ? unseenPool : basePool;
-
   if (sourceFilter === "wrongbook") {
-    return createWrongBookSet(loadWrongBook(), directionMode).slice(0, PRACTICE_GROUP_SIZE);
+    const review = createWrongBookSet(loadWrongBook().filter(item => item.lastVerdict !== "acceptable"), directionMode);
+    return hydrateSentenceQuestions(review, sentenceEntries, loadUserChunks());
   }
-
+  const entryMap = new Map(sentenceEntries.map((entry) => [entry.id, entry]));
+  const bilingual = (item: Pick<Sentence, "en" | "zh">) => containsEnglish(item.en) && containsChinese(item.zh) && item.en.trim() !== item.zh.trim();
   const profile = loadAbilityProfile("translation");
   const plan = planTargetDifficulty(profile, loadAdaptivePreference());
 
   if (sourceFilter === "chunks") {
     const chunkSentences = hydrateLegacySentenceChunks(loadUserChunks(), sentenceEntries)
-      .filter((ch) => !ch.mastered && ch.en.trim() && (directionMode === "en2zh" || ch.zh.trim()))
-      .map((ch) => ({ id: `chunk:${ch.id}`, en: ch.en, zh: ch.zh || ch.en, source: "imported" as const }));
+      .filter((ch) => !ch.mastered && bilingual(ch))
+      .map((ch) => ({ id: `chunk:${ch.id}`, en: ch.en, zh: ch.zh, source: "imported" as const }));
     if (!chunkSentences.length) return [];
     const band = poolInDifficultyBand(chunkSentences, entryMap, plan.min, plan.max, Math.min(PRACTICE_GROUP_SIZE, chunkSentences.length));
     return shuffled(band)
@@ -92,8 +86,10 @@ export function buildTranslationQuestionBatch(
       .map((sentence, index) => directionOf(sentence, index, directionMode, "review", []));
   }
 
-  const band = poolInDifficultyBand(activePool, entryMap, plan.min, plan.max, PRACTICE_GROUP_SIZE);
-  return shuffled(band)
+  const basePool = sentencePool.filter(bilingual);
+  const unseen = basePool.filter(sentence => !seenIds.has(sentence.id));
+  const activePool = poolInDifficultyBand(unseen.length ? unseen : basePool, entryMap, plan.min, plan.max, PRACTICE_GROUP_SIZE);
+  return shuffled(activePool)
     .slice(0, PRACTICE_GROUP_SIZE)
     .map((sentence, index) => directionOf(sentence, index, directionMode, "fresh", []));
 }

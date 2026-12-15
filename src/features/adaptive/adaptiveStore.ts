@@ -98,11 +98,19 @@ export function buildGenerateRequest(type: ExerciseType, direction: ExerciseDire
   const plan = planTargetDifficulty(profile, preference);
   const history = loadAdaptiveHistory().filter((item) => item.type === type);
   const focusTag = pickFocusTag(plan, profile.weakTags, history.length);
-  const mistakes = history.filter((item) => item.needsReview).slice(0, 4).map((item) => ({ prompt: item.prompt.slice(0, 300), answer: item.answer.slice(0, 300), tags: item.weakTags.filter(isWeakTag).slice(0, 4) }));
-  if (type === "translation" && mistakes.length < 4) {
-    for (const wrong of loadWrongBook().filter((item) => item.lastVerdict !== "acceptable").slice(-(4 - mistakes.length))) {
-      mistakes.push({ prompt: (wrong.sentence.zh || wrong.sentence.en).slice(0, 300), answer: (wrong.latestAttempt?.answer ?? "").slice(0, 300), tags: tagsFromTranslationErrors(wrong.latestAttempt?.evaluation.errorTags ?? []).slice(0, 4) });
-    }
+  const wrongBook = type === "translation" ? loadWrongBook() : [];
+  const resolved = new Set(wrongBook.filter(item => item.lastVerdict === "acceptable").map(item => item.sentence.id));
+  const mistakes = history
+    .filter(item => item.needsReview && (type !== "translation" || (item.direction === direction && !resolved.has("ai-" + item.id))))
+    .slice(0, 4)
+    .map(item => ({ prompt: item.prompt.slice(0, 300), answer: item.answer.slice(0, 300), tags: item.weakTags.filter(isWeakTag).slice(0, 4) }));
+  for (const wrong of wrongBook.reverse()) {
+    if (mistakes.length >= 4) break;
+    const attempt = wrong.latestAttempt;
+    if (wrong.lastVerdict === "acceptable" || !attempt || attempt.question.direction !== direction) continue;
+    const prompt = (direction === "en2zh" ? wrong.sentence.en : wrong.sentence.zh).slice(0, 300);
+    if (mistakes.some(item => item.prompt === prompt)) continue;
+    mistakes.push({ prompt, answer: attempt.answer.slice(0, 300), tags: tagsFromTranslationErrors(attempt.evaluation.errorTags).slice(0, 4) });
   }
   return {
     profile,

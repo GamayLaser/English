@@ -1,3 +1,5 @@
+import { mobileAnswerLayout, useTranslationDock } from "../features/english/useTranslationDock";
+import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import { useVisit } from "../features/navigation/studyHistory";
 import { captureLearningOwner, isLearningOwnerCurrent, recordLearningAssessment } from "../features/learning/learningStore";
 import { useStudyActivity } from "../features/learning/useStudyActivity";
@@ -17,7 +19,7 @@ import { loadAiSettings } from "../features/english/aiSettings";
 import { evaluateTranslation } from "../features/english/deepseekEvaluator";
 import { recordSentenceAttempt } from "../features/english/learningStats";
 import { AUTO_ADVANCE_MS, shouldAutoAdvance, shouldFocusAnswerInput } from "../features/english/practiceFlow";
-import { createPracticeSet, createWrongBookSet, type PracticeDirectionMode } from "../features/english/practiceScheduler";
+import { createWrongBookSet, type PracticeDirectionMode } from "../features/english/practiceScheduler";
 import { loadSentenceLibrary } from "../features/english/sentenceLibrary";
 import {
   buildTranslationQuestionBatch,
@@ -27,13 +29,13 @@ import {
 } from "../features/english/translationBatch";
 import {
   clearTranslationPracticeSession,
-  loadSchedulerHistory,
   loadTranslationPracticeSession,
   loadWrongBook,
   saveSchedulerHistory,
   saveTranslationPracticeSession,
   upsertWrongBookItem,
   type TranslationPracticeSession,
+  type TranslationOptions,
 } from "../features/english/storage";
 import { loadCategoryEntries, loadVocabProgress, saveVocabMastered } from "../features/vocab/vocabStore";
 import { workspaceStorage } from "../features/persistence/privateWorkspaceStore";
@@ -108,49 +110,69 @@ function createSession(
 function loadOrCreateSession(): TranslationPracticeSession {
   resetLegacyTranslationStateOnce();
   const session = loadTranslationPracticeSession();
-  if (session && session.questions.length > 0 && session.index < session.questions.length) return session;
+  if (session && session.index < session.questions.length) return session;
+  if (session?.options && !session.questions.length) {
+    const { aiMode, directionMode, sourceFilter } = session.options;
+    return aiMode ? session : { ...session, questions: createSession(directionMode, sourceFilter).questions };
+  }
   clearTranslationPracticeSession();
-  return createSession("en2zh", "wrongbook");
+  return createSession("en2zh", loadWrongBook().some(item => item.lastVerdict !== "acceptable") ? "wrongbook" : "adaptive");
+}
+
+function restoreOptions(session: TranslationPracticeSession): TranslationOptions {
+  const question = session.questions[session.index];
+  const source = question?.sentence.id.startsWith("chunk:") ? "chunks" : question?.kind === "review" ? "wrongbook" : "adaptive";
+  const mixed = session.questions.some(q => q.direction !== question?.direction);
+  return session.options ?? {
+    directionMode: mixed ? "mixed" : question?.direction ?? "en2zh",
+    sourceFilter: source,
+    aiMode: question?.kind === "fresh" && question.sentence.id.startsWith(AI_QUESTION_PREFIX),
+    showHint: false,
+    autoAdvance: !mobileAnswerLayout(),
+  };
 }
 
 export default function TranslationPage({ c }: { c: ThemeColors }) {
   const [searchParams, setSearchParams] = useSearchParams();
   const wrongIdParam = searchParams.get("wrongId");
   const sourceParam = searchParams.get("source");
-  const [practice, setPractice] = useState<TranslationPracticeSession>(loadOrCreateSession);
+  const [practice, setPractice] = useState(() => {
+    const session = loadOrCreateSession();
+    return { ...session, options: restoreOptions(session) };
+  });
   const { questions, index, answer, evaluation, attempts } = practice;
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [holdAdvance, setHoldAdvance] = useState(false);
-  const [directionMode, setDirectionMode] = useState<PracticeDirectionMode>("en2zh");
-  const [showHint, setShowHint] = useState(false);
-  const [settingsOpen, setSettingsOpen] = useState(false);
+  const { directionMode, sourceFilter, aiMode, showHint, autoAdvance } = practice.options;
+  const [draft, setDraft] = useState<TranslationOptions | null>(null);
+  const settingsOpen = draft !== null;
   const [answerFocused, setAnswerFocused] = useState(false);
-  const [sourceFilter, setSourceFilter] = useState<TranslationSourceFilter>("wrongbook");
+  const pendingRequest = useRef<AbortController | null>(null);
+  useEffect(() => () => pendingRequest.current?.abort(), []);
+  useEffect(() => { saveTranslationPracticeSession(practice); }, [practice]);
   const [sentencePool, setSentencePool] = useState<Sentence[]>(() => loadSentenceLibrary());
   const [sentenceEntries, setSentenceEntries] = useState<VocabEntry[]>([]);
   const answerInputRef = useRef<HTMLTextAreaElement>(null);
   const exerciseRef = useRef<HTMLDivElement>(null);
-  const dockSlotRef = useRef<HTMLDivElement>(null);
-  const answerDockRef = useRef<{ top: number; left: number; width: number; height: number } | null>(null);
-  const [answerDock, setAnswerDock] = useState<{ top: number; left: number; width: number; height: number } | null>(null);
   const current = questions[index];
-  const [aiMode, setAiMode] = useState(() => Boolean(current?.sentence.id.startsWith(AI_QUESTION_PREFIX)));
+  const editing = answerFocused && !evaluation && Boolean(current);
+  useTranslationDock(exerciseRef, editing);
+  useCadenceDismiss(editing && mobileAnswerLayout(), () => answerInputRef.current?.blur());
   const [aiExercise, setAiExercise] = useState<GeneratedExercise | null>(() => loadCurrentExercise("translation"));
   const [aiPreference, setAiPreference] = useState<AdaptivePreference>(loadAdaptivePreference);
   const [aiBusy, setAiBusy] = useState(false);
   const [aiError, setAiError] = useState("");
-  const [aiVersion, setAiVersion] = useState(0);
-  const aiProfile = useMemo(() => loadAbilityProfile("translation"), [aiMode, aiVersion]);
+  const aiProfile = useMemo(() => loadAbilityProfile("translation"), [aiMode, attempts]);
   const aiPlan = useMemo(() => planTargetDifficulty(aiProfile, aiPreference), [aiProfile, aiPreference]);
-  const activeAiExercise = aiExercise && current?.sentence.id === AI_QUESTION_PREFIX + aiExercise.id ? aiExercise : null;
+  const activeAiExercise = aiMode && aiExercise && current?.sentence.id === AI_QUESTION_PREFIX + aiExercise.id ? aiExercise : null;
   const entryMap = useMemo(() => new Map(sentenceEntries.map((entry) => [entry.id, entry])), [sentenceEntries]);
   const currentDifficulty = useMemo(() => {
     if (!current || activeAiExercise) return null;
     return sentenceDifficulty(current.sentence, entryMap);
   }, [current, activeAiExercise, entryMap]);
   useVisit("/practice", "翻译", "");
-  useStudyActivity({ module: "translation", contentId: current?.sentence.id ?? "", title: current?.sentence.en ?? "", enabled: Boolean(answer.trim()) });
+  useStudyActivity({ module: "translation", contentId: current?.sentence.id ?? "", title: current?.sentence.en ?? "", enabled: !evaluation && Boolean(answer.trim()) });
 
   useEffect(() => {
     let active = true;
@@ -161,23 +183,17 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         if (!mapped.length) return;
         setSentenceEntries(entries);
         setSentencePool(mapped);
+        if (pendingRequest.current || (answerInputRef.current && document.activeElement === answerInputRef.current && mobileAnswerLayout())) return;
         setPractice((prev) => {
-          const isInitialBuiltIn = prev.questions.every((q) => q.sentence.id.startsWith("greetings-"));
-          if (!isInitialBuiltIn || prev.attempts.length > 0) {
-            const before = hydrateSentenceQuestions(prev.questions.slice(0, prev.index), entries, loadUserChunks());
-            const pending = hydrateSentenceQuestions(prev.questions.slice(prev.index), entries, loadUserChunks());
-            if (!pending.length) return { ...createSession(directionMode, sourceFilter, mapped, entries), attempts: prev.attempts };
-            const changed = pending[0].sentence.id !== prev.questions[prev.index]?.sentence.id || pending[0].sentence.en !== prev.questions[prev.index]?.sentence.en;
-            return {
-              ...prev,
-              questions: [...before, ...pending],
-              index: before.length,
-              ...(changed ? { answer: "", evaluation: null } : {}),
-            };
+          if (prev.options.aiMode || prev.answer || prev.evaluation) return prev;
+          const { directionMode, sourceFilter } = prev.options;
+          const fallback = sourceFilter === "adaptive" && prev.questions.every(q => q.sentence.id.startsWith("greetings-"));
+          const pending = fallback ? [] : hydrateSentenceQuestions(prev.questions.slice(prev.index), entries, loadUserChunks());
+          if (!pending.length) {
+            const fresh = createSession(directionMode, sourceFilter, mapped, entries);
+            return { ...prev, questions: fresh.questions, index: 0 };
           }
-          const fresh = createSession(directionMode, sourceFilter, mapped, entries);
-          saveTranslationPracticeSession(fresh);
-          return fresh;
+          return { ...prev, questions: [...prev.questions.slice(0, prev.index), ...pending] };
         });
       })
       .catch(() => {});
@@ -187,80 +203,59 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   }, []);
 
   useEffect(() => {
-    if (!wrongIdParam) return;
-    const wrongItem = loadWrongBook().find((item) => item.sentence.id === wrongIdParam);
-    if (wrongItem) {
-      const targetQuestion: PracticeQuestion = {
-        sentence: sentencePool.find((item) => item.id === wrongItem.sentence.id) ?? wrongItem.sentence,
-        kind: "review",
-        direction: "zh2en",
-        previousIssues: wrongItem.latestAttempt?.evaluation.issues ?? [],
-      };
-      const history = loadSchedulerHistory();
-      const base = createPracticeSet({
-        library: loadSentenceLibrary(),
-        wrongBook: loadWrongBook(),
-        ...history,
-        directionMode: "zh2en",
-      }).filter((q) => q.sentence.id !== wrongIdParam);
-      replacePractice({
-        questions: hydrateSentenceQuestions([targetQuestion, ...base], sentenceEntries, loadUserChunks()),
-        index: 0,
-        answer: "",
-        attempts: [],
-        evaluation: null,
-      });
-      setMessage("");
-    }
+    if (!wrongIdParam && sourceParam !== "wrongbook") return;
+    pendingRequest.current?.abort();
+    const items = loadWrongBook();
+    const target = items.find(item => item.sentence.id === wrongIdParam);
+    const mode = target?.latestAttempt?.question.direction ?? directionMode;
+    const review = createWrongBookSet(items.filter(item => item !== target && item.lastVerdict !== "acceptable"), mode);
+    if (target) review.unshift({
+      sentence: target.sentence,
+      kind: "review",
+      direction: target.latestAttempt?.question.direction ?? (mode === "mixed" ? "zh2en" : mode),
+      previousIssues: target.latestAttempt?.evaluation.issues ?? [],
+    });
+    setPractice(prev => ({
+      options: { ...prev.options, directionMode: mode, sourceFilter: "wrongbook", aiMode: false },
+      questions: hydrateSentenceQuestions(review, sentenceEntries, loadUserChunks()),
+      index: 0, answer: "", attempts: [], evaluation: null,
+    }));
+    setMessage("");
     setSearchParams({}, { replace: true });
-  }, [wrongIdParam]);
-
-  useEffect(() => {
-    if (sourceParam !== "wrongbook") return;
-    const wrongQuestions = hydrateSentenceQuestions(createWrongBookSet(loadWrongBook(), "zh2en"), sentenceEntries, loadUserChunks());
-    if (wrongQuestions.length > 0) {
-      replacePractice({ questions: wrongQuestions, index: 0, answer: "", attempts: [], evaluation: null });
-      setMessage(`优先安排错题本中的 ${wrongQuestions.length} 道待复习题。`);
-    }
-    setSearchParams({}, { replace: true });
-  }, [sourceParam]);
-
-  function replacePractice(next: TranslationPracticeSession) {
-    setPractice(next);
-    saveTranslationPracticeSession(next);
-  }
+  }, [wrongIdParam, sourceParam]);
 
   async function submit() {
-    if (!current) return;
+    if (!current || pendingRequest.current || evaluation) return;
     const settings = loadAiSettings();
     if (!answer.trim()) {
       setMessage("请输入翻译后再提交。");
       return;
     }
+    const controller = new AbortController();
+    pendingRequest.current = controller;
     setBusy(true);
     setMessage("");
     const owner = captureLearningOwner();
     try {
-      const result: Evaluation = await evaluateTranslation({ settings, question: current, answer });
-      if (!isLearningOwnerCurrent(owner)) return;
+      const result: Evaluation = await evaluateTranslation({ settings, question: current, answer, rubric: activeAiExercise?.rubric, signal: controller.signal });
+      if (controller.signal.aborted || !isLearningOwnerCurrent(owner)) return;
       const attempt = { question: current, answer, evaluation: result, completedAt: Date.now(), learningEventId: crypto.randomUUID() };
       recordLearningAssessment({ id: attempt.learningEventId, module: "translation", contentId: current.sentence.id, title: current.sentence.en,
         occurredAt: attempt.completedAt, score: result.score, verdict: result.verdict, details: { prompt: current.direction === "en2zh" ? current.sentence.en : current.sentence.zh, answer, feedback: result.feedback, kind: current.kind } }, owner);
-      replacePractice({ ...practice, attempts: [...attempts, attempt].slice(-50), evaluation: result });
+      setPractice({ ...practice, answeredCount: (practice.answeredCount ?? attempts.length) + 1, attempts: [...attempts, attempt].slice(-50), evaluation: result });
       recordSentenceAttempt(current.sentence.id, result.score, attempt.completedAt);
       recordSeenSentenceId(current.sentence.id);
-      const isChunkItem = current.sentence.id.startsWith("chunk:") || current.sentence.id.startsWith(AI_QUESTION_PREFIX);
+      const outsideVocabulary = current.sentence.id.startsWith("chunk:") || current.sentence.id.startsWith(AI_QUESTION_PREFIX);
       if (activeAiExercise) {
-        const weakTags = [...new Set([...tagsFromTranslationErrors(result.errorTags), ...(result.verdict === "needs_improvement" ? activeAiExercise.reinforces : [])])];
+        const weakTags = tagsFromTranslationErrors(result.errorTags);
         recordAdaptiveAttempt({
           id: activeAiExercise.id, type: "translation", direction: activeAiExercise.direction, title: activeAiExercise.title, prompt: activeAiExercise.prompt,
           reference: activeAiExercise.reference, difficulty: activeAiExercise.difficulty, score: result.score, verdict: result.verdict, weakTags,
           knowledgePoints: activeAiExercise.knowledgePoints, answer, feedback: result.feedback, needsReview: result.verdict === "needs_improvement" || result.score < NEEDS_REVIEW_SCORE,
           learningEventId: attempt.learningEventId, at: attempt.completedAt, exercise: activeAiExercise,
         });
-        setAiVersion((value) => value + 1);
       }
-      if (result.score >= 100 && !isChunkItem) {
+      if (result.verdict === "acceptable" && result.score >= 100 && !outsideVocabulary) {
         const vocabProgress = loadVocabProgress();
         if (!vocabProgress.mastered.has(current.sentence.id)) {
           const nextMastered = new Set(vocabProgress.mastered);
@@ -268,48 +263,59 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
           saveVocabMastered(nextMastered);
         }
       }
-      if (result.verdict === "needs_improvement" || (current.kind === "review" && !isChunkItem)) {
+      if (result.verdict === "needs_improvement" || loadWrongBook().some(item => item.sentence.id === current.sentence.id)) {
         upsertWrongBookItem(attempt);
       }
     } catch (error) {
-      setMessage(error instanceof Error ? error.message : "模型请求失败，请重试。");
+      if (!controller.signal.aborted) setMessage(error instanceof Error ? error.message : "模型请求失败，请重试。");
     } finally {
+      pendingRequest.current = null;
       setBusy(false);
     }
   }
 
-  async function generateAiQuestion(preference = aiPreference) {
-    if (aiBusy) return;
+  async function generateAiQuestion() {
+    if (pendingRequest.current) return;
+    if (!evaluation && answer.trim() && !window.confirm("换题会清空当前译文，确定换题吗？")) return;
+    const controller = new AbortController();
+    pendingRequest.current = controller;
+    const owner = captureLearningOwner();
     setAiBusy(true);
     setAiError("");
     try {
-      const direction = directionMode === "mixed" ? (Math.random() < 0.5 ? "zh2en" : "en2zh") : directionMode;
-      const { request } = buildGenerateRequest("translation", direction, preference);
-      const exercise = await requestAiExercise(request);
+      const direction = directionMode === "mixed" ? (current?.direction === "zh2en" ? "en2zh" : "zh2en") : directionMode;
+      const { request } = buildGenerateRequest("translation", direction, aiPreference);
+      if (activeAiExercise) {
+        request.recentPrompts = [...new Set([activeAiExercise.prompt.slice(0, 240), ...(request.recentPrompts ?? [])])].slice(0, 12);
+      }
+      const exercise = await requestAiExercise(request, fetch, controller.signal);
+      if (controller.signal.aborted || !isLearningOwnerCurrent(owner)) return;
+      if (exercise.type !== "translation" || exercise.direction !== direction) throw new Error("出题方向不符，请重新生成。");
       saveCurrentExercise("translation", exercise);
       setAiExercise(exercise);
-      replacePractice({ questions: [questionFromExercise(exercise)], index: 0, answer: "", attempts, evaluation: null });
+      setPractice({ ...practice, questions: [questionFromExercise(exercise)], index: 0, answer: "", evaluation: null });
       setMessage("");
     } catch (error) {
-      setAiError(error instanceof Error ? error.message : "AI 出题失败，请稍后重试");
+      if (!controller.signal.aborted) setAiError(error instanceof Error ? error.message : "AI 出题失败，请稍后重试");
     } finally {
+      pendingRequest.current = null;
       setAiBusy(false);
     }
   }
 
-  function toggleAiMode() {
-    if (aiMode) {
-      setAiMode(false);
+  function applySettings() {
+    if (!draft || pendingRequest.current) return;
+    const changed = draft.directionMode !== directionMode || draft.sourceFilter !== sourceFilter || draft.aiMode !== aiMode;
+    if (changed && !evaluation && answer.trim() && !window.confirm("切换练习会清空当前译文，确定切换吗？")) return;
+    if (changed) {
+      const questions = draft.aiMode ? [] : createSession(draft.directionMode, draft.sourceFilter, sentencePool, sentenceEntries).questions;
+      setPractice({ ...practice, options: draft, questions, index: 0, answer: "", evaluation: null });
+      setMessage("");
       setAiError("");
-      switchSettings(directionMode, sourceFilter);
-      return;
-    }
-    setAiMode(true);
-    if (aiExercise && !questions.some((q) => q.sentence.id === AI_QUESTION_PREFIX + aiExercise.id && attempts.some((a) => a.question.sentence.id === q.sentence.id))) {
-      replacePractice({ questions: [questionFromExercise(aiExercise)], index: 0, answer: "", attempts, evaluation: null });
     } else {
-      void generateAiQuestion();
+      setPractice({ ...practice, options: draft });
     }
+    setDraft(null);
   }
 
   function next() {
@@ -319,7 +325,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     }
     if (index + 1 >= questions.length) {
       const nextBatch = buildTranslationQuestionBatch(directionMode, sourceFilter, sentencePool, sentenceEntries, loadSeenSentenceIds());
-      replacePractice({
+      setPractice({
         ...practice,
         questions: nextBatch,
         index: 0,
@@ -327,162 +333,60 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         evaluation: null,
       });
     } else {
-      replacePractice({ ...practice, index: index + 1, answer: "", evaluation: null });
+      setPractice({ ...practice, index: index + 1, answer: "", evaluation: null });
     }
     setMessage("");
   }
-
-  function switchSettings(nextDir = directionMode, nextSource = sourceFilter) {
-    replacePractice({
-      ...createSession(nextDir, nextSource, sentencePool, sentenceEntries),
-      attempts,
-    });
-    setMessage("");
-  }
-
-  useEffect(() => {
-    setHoldAdvance(false);
-    setAnswerFocused(false);
-    answerDockRef.current = null;
-    setAnswerDock(null);
-  }, [index, questions]);
-
-  useLayoutEffect(() => {
-    if (evaluation || !answerFocused) {
-      answerDockRef.current = null;
-      setAnswerDock(null);
-      return;
-    }
-    const slot = dockSlotRef.current;
-    if (!slot) return;
-    const place = () => {
-      const desktop = window.matchMedia("(min-width: 1024px)").matches;
-      const viewport = window.visualViewport;
-      const keyboard = window.innerHeight - (viewport?.height ?? window.innerHeight) > 80;
-      if (desktop && !keyboard) {
-        if (answerDockRef.current) {
-          answerDockRef.current = null;
-          setAnswerDock(null);
-        }
-        return;
-      }
-      const header = desktop ? 56 : 0;
-      const top = (viewport?.offsetTop ?? 0) + header;
-      const height = Math.max(220, (viewport?.height ?? window.innerHeight) - header);
-      const column = slot.getBoundingClientRect();
-      const next = { top, left: column.left, width: column.width, height };
-      const prev = answerDockRef.current;
-      const same = prev
-        && Math.abs(prev.top - next.top) < 1
-        && Math.abs(prev.left - next.left) < 1
-        && Math.abs(prev.width - next.width) < 1
-        && Math.abs(prev.height - next.height) < 1;
-      if (same) return;
-      answerDockRef.current = next;
-      setAnswerDock(next);
-    };
-    const viewport = window.visualViewport;
-    let locked = false;
-    let scrollY = 0;
-    const lockScroll = () => {
-      if (locked && window.scrollY !== scrollY) window.scrollTo(0, scrollY);
-    };
-    const placeAndLock = () => {
-      const before = answerDockRef.current;
-      place();
-      if (answerDockRef.current && !before) {
-        scrollY = window.scrollY;
-        locked = true;
-      }
-      if (!answerDockRef.current) locked = false;
-    };
-    placeAndLock();
-    window.addEventListener("resize", placeAndLock);
-    viewport?.addEventListener("resize", placeAndLock);
-    viewport?.addEventListener("scroll", placeAndLock);
-    window.addEventListener("scroll", lockScroll);
-    return () => {
-      window.removeEventListener("resize", placeAndLock);
-      viewport?.removeEventListener("resize", placeAndLock);
-      viewport?.removeEventListener("scroll", placeAndLock);
-      window.removeEventListener("scroll", lockScroll);
-    };
-  }, [answerFocused, evaluation, current?.sentence.id, current?.direction]);
-
-  useEffect(() => {
-    if (evaluation) setAnswerFocused(false);
-  }, [evaluation]);
-
-  useEffect(() => {
-    if (!evaluation || holdAdvance || aiMode || !shouldAutoAdvance(evaluation.verdict)) return;
-    const timer = window.setTimeout(next, AUTO_ADVANCE_MS);
-    return () => window.clearTimeout(timer);
-  }, [evaluation, index, holdAdvance, aiMode]);
 
   useEffect(() => {
     const panel = exerciseRef.current;
-    const input = answerInputRef.current;
-    if (!panel || !input || evaluation) return;
-    // Android WebView may resize the window. Mobile Safari can pan the visual
-    // viewport instead. Use the visible rectangle for both cases.
-    const viewport = window.visualViewport;
-    let fullHeight = window.innerHeight;
-    let frame = 0;
-    const update = () => {
-      const height = viewport?.height ?? window.innerHeight;
-      const focused = document.activeElement === input;
-      if (!focused && !panel.hasAttribute("data-keyboard")) fullHeight = window.innerHeight;
-      const shrunk = Math.max(window.innerHeight, fullHeight) - height > 90;
-      if (!shrunk || (!focused && !panel.hasAttribute("data-keyboard")) || (viewport?.scale ?? 1) > 1.05) {
-        panel.removeAttribute("data-keyboard");
-        if (!shrunk) fullHeight = window.innerHeight;
-        return;
-      }
-      panel.dataset.keyboard = "open";
-    };
-    const schedule = () => {
-      cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(update);
-    };
-    update();
-    input.addEventListener("focus", schedule);
-    window.addEventListener("resize", schedule);
-    viewport?.addEventListener("resize", schedule);
-    viewport?.addEventListener("scroll", schedule);
-    return () => {
-      cancelAnimationFrame(frame);
-      panel.removeAttribute("data-keyboard");
-      input.removeEventListener("focus", schedule);
-      window.removeEventListener("resize", schedule);
-      viewport?.removeEventListener("resize", schedule);
-      viewport?.removeEventListener("scroll", schedule);
-    };
-  }, [evaluation, Boolean(current)]);
+    if (!panel || !mobileAnswerLayout()) return;
+    const target = evaluation ? panel.querySelector(".translation-feedback-scroll") : panel;
+    if (!target) return;
+    const { top } = target.getBoundingClientRect();
+    if (top < 0 || top > window.innerHeight * 0.6) target.scrollIntoView({ block: "start" });
+  }, [current?.sentence.id, evaluation, index]);
 
   useEffect(() => {
-    if (!shouldFocusAnswerInput({ view: "practice", hasEvaluation: Boolean(evaluation), finished: false })) return;
+    setHoldAdvance(false);
+    if (evaluation || !current) setAnswerFocused(false);
+  }, [current?.sentence.id, index, evaluation]);
+
+  useEffect(() => {
+    if (!evaluation || !autoAdvance || settingsOpen || holdAdvance || aiMode || !shouldAutoAdvance(evaluation.verdict)) return;
+    const timer = window.setTimeout(next, AUTO_ADVANCE_MS);
+    return () => window.clearTimeout(timer);
+  }, [evaluation, index, holdAdvance, aiMode, autoAdvance, settingsOpen, sentenceEntries]);
+
+  useEffect(() => {
+    if (settingsOpen || mobileAnswerLayout() || !shouldFocusAnswerInput({ view: "practice", hasEvaluation: Boolean(evaluation), finished: false })) return;
     const frame = window.requestAnimationFrame(() => answerInputRef.current?.focus({ preventScroll: true }));
     return () => window.cancelAnimationFrame(frame);
-  }, [index, evaluation]);
+  }, [index, evaluation, current?.sentence.id, settingsOpen]);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = answerInputRef.current;
+    if (CSS.supports("field-sizing", "content")) return;
     if (!el) return;
+    if (answerFocused && mobileAnswerLayout()) {
+      el.style.height = "100%";
+      return;
+    }
     el.style.height = "auto";
     el.style.height = `${el.scrollHeight}px`;
-  }, [answer, index, evaluation]);
+  }, [answer, index, evaluation, answerFocused]);
 
   function onAnswerKeyDown(event: React.KeyboardEvent<HTMLTextAreaElement>) {
-    if (event.key !== "Enter" || event.shiftKey || event.nativeEvent.isComposing || busy || evaluation || !answer.trim()) return;
+    if (event.key !== "Enter" || event.shiftKey || event.nativeEvent.isComposing || event.nativeEvent.keyCode === 229 || busy || evaluation || !answer.trim()) return;
     event.preventDefault();
     void submit();
   }
 
   const emptyPracticeHint =
     sourceFilter === "chunks"
-      ? { title: "还没有可练的收藏", description: "在词卡、句子或阅读里先加入个人收藏，并确保未标记为已掌握；也可以改选「错题巩固」或「自适应刷句」。" }
+      ? { title: "还没有可练的收藏", description: "请选择同时有英文和中文释义、尚未掌握的收藏，也可以改选「自适应刷句」。" }
       : sourceFilter === "wrongbook"
-        ? { title: "错题本是空的", description: "提交需要改进的翻译后会自动收录；也可以先用「自适应刷句」按难度练句库。" }
+        ? { title: "暂时没有待复习的错题", description: "提交需要改进的翻译后会自动收录；也可以先用「自适应刷句」按难度练句库。" }
         : { title: "暂时没有合适的题目", description: "请稍后重试，或切换其他出题方式。" };
 
   const settingsTrigger = (
@@ -492,7 +396,8 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
       c={c}
       aria-haspopup="dialog"
       aria-expanded={settingsOpen}
-      onClick={() => setSettingsOpen(true)}
+      disabled={busy || aiBusy}
+      onClick={() => setDraft(practice.options)}
       className="!h-9 !min-h-0 !rounded-xl !px-3 !text-xs font-semibold"
     >
       设置
@@ -513,7 +418,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                 className="inline-flex h-9 items-center justify-center rounded-xl px-3 text-xs font-semibold zen-tnum"
                 style={{ background: c.inputBg, color: c.accent }}
               >
-                已答 {attempts.length} 题
+                已答 {practice.answeredCount ?? attempts.length} 题
               </span>
             )}
             {settingsTrigger}
@@ -521,20 +426,21 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         }
       />
 
-      {!current ? (
-        aiMode ? (
+      {aiMode && (
           <AdaptivePanel
             c={c}
             profile={aiProfile}
             plan={aiPlan}
             preference={aiPreference}
             exercise={activeAiExercise}
-            busy={aiBusy}
+            busy={aiBusy || busy}
             error={aiError}
             onPreference={(value) => { setAiPreference(value); saveAdaptivePreference(value); }}
             onGenerate={() => void generateAiQuestion()}
           />
-        ) : (
+      )}
+      {!current ? (
+        !aiMode && (
           <EnglishEmptyState
             c={c}
             title={emptyPracticeHint.title}
@@ -544,51 +450,32 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                 <Link to="/chunks">
                   <EnglishButton c={c} variant="primary">去个人收藏</EnglishButton>
                 </Link>
+              ) : sourceFilter === "wrongbook" ? (
+                <EnglishButton c={c} variant="primary" onClick={() => {
+                  const options: TranslationOptions = { ...practice.options, sourceFilter: "adaptive" };
+                  setPractice({ ...practice, options, questions: createSession(directionMode, "adaptive", sentencePool, sentenceEntries).questions, index: 0 });
+                }}>继续练习新句</EnglishButton>
               ) : undefined
             }
           />
         )
       ) : (
-      <div className="flex w-full flex-col gap-3 sm:gap-4">
-        {aiMode && (
-          <AdaptivePanel
-            c={c}
-            profile={aiProfile}
-            plan={aiPlan}
-            preference={aiPreference}
-            exercise={activeAiExercise}
-            busy={aiBusy}
-            error={aiError}
-            onPreference={(value) => { setAiPreference(value); saveAdaptivePreference(value); }}
-            onGenerate={() => void generateAiQuestion()}
-          />
-        )}
-        <div ref={dockSlotRef} style={answerDock ? { height: answerDock.height } : undefined}>
-        <div
-          ref={exerciseRef}
-          className={`translation-exercise flex min-w-0 flex-col gap-3 sm:gap-4 ${answerDock ? "is-docked" : ""}`}
-          style={answerDock ? {
-            position: "fixed",
-            zIndex: 25,
-            top: answerDock.top,
-            left: answerDock.left,
-            width: answerDock.width,
-            height: answerDock.height,
-          } : undefined}
-        >
+      <div className="w-full">
+        <div ref={exerciseRef} className="translation-exercise flex min-w-0 flex-col gap-3 sm:gap-4">
         <Card
           c={c}
           data-testid="translation-prompt"
           className="translation-question relative z-0"
+          data-long={prompt.length > (current.direction === "en2zh" ? 90 : 44) || undefined}
         >
-          <div className={`translation-question-body flex flex-col justify-center px-4 text-center sm:px-8 ${answerDock ? "py-3 sm:py-4" : "py-5 sm:py-8"}`}>
+          <div className="translation-question-body flex flex-col justify-center px-4 py-5 text-center sm:px-8 sm:py-8">
             <div className="mb-2 flex flex-wrap items-center justify-center gap-2">
               <span className="text-xs font-semibold tracking-[0.14em]" style={{ color: c.accent }}>
                 {current.direction === "en2zh" ? "EN → ZH" : "ZH → EN"}
               </span>
               {current.kind === "review" && (
                 <span className="rounded-md px-1.5 py-0.5 text-xs font-medium" style={{ background: c.accentDim, color: c.accent }}>
-                  错题复习
+                  {sourceFilter === "chunks" ? "个人收藏" : "错题复习"}
                 </span>
               )}
               {activeAiExercise && (
@@ -620,17 +507,17 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
           {!evaluation ? (
             <>
               <Card c={c} className="translation-entry min-h-0 overflow-hidden">
-                <div className="flex min-h-0 flex-1 flex-col p-3 sm:p-5">
-                  <div className="mb-2 flex items-center justify-between gap-2">
+                <div className="translation-editor flex min-h-0 flex-1 flex-col p-3 sm:p-5">
+                  <div className="translation-label mb-2 flex items-center justify-between gap-2">
                     <label htmlFor="translation-answer" className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>
                       你的译文
                     </label>
-                    <span className="text-[11px] zen-tnum" style={{ color: c.fgMuted }}>
+                    <span className="hidden lg:block text-[11px] zen-tnum" style={{ color: c.fgMuted }}>
                       Enter 提交 · Shift+Enter 换行
                     </span>
                   </div>
                   <div
-                    onClick={() => answerInputRef.current?.focus()}
+                    onClick={() => answerInputRef.current?.focus({ preventScroll: true })}
                     className="translation-field flex min-h-[88px] w-full flex-1 cursor-text items-center justify-center rounded-2xl border px-4 py-3 transition-all focus-within:border-[var(--accent-primary)] focus-within:ring-2 focus-within:ring-[var(--accent-primary)]/20"
                     style={{
                       background: c.bg,
@@ -643,24 +530,26 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                       data-testid="translation-answer"
                       aria-label="你的翻译"
                       rows={1}
+                      enterKeyHint="done"
                       ref={answerInputRef}
                       value={answer}
-                      onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
+                      readOnly={busy || aiBusy}
+                      onChange={(event) => {
+                        if (message) setMessage("");
+                        setPractice({ ...practice, answer: event.target.value });
+                      }}
                       onFocus={() => setAnswerFocused(true)}
                       onBlur={() => setAnswerFocused(false)}
                       onKeyDown={onAnswerKeyDown}
                       placeholder="在这里输入你的译文…"
-                      className={`w-full resize-none overflow-hidden bg-transparent text-center outline-none placeholder:font-normal placeholder:opacity-45 ${TRANSLATION_ANSWER_TEXT_CLASS}`}
+                      className={`w-full resize-none overflow-y-auto bg-transparent text-center outline-none placeholder:font-normal placeholder:opacity-45 ${TRANSLATION_ANSWER_TEXT_CLASS}`}
                       style={{ color: c.fg, caretColor: c.accent }}
                     />
                   </div>
-                  <div className="mt-4 flex items-center justify-between gap-3">
+                  <div className="translation-actions mt-4 flex items-center justify-between gap-3">
                     <button type="button" className="dismiss-keyboard hidden min-h-10 shrink-0 px-2 text-xs text-muted-fg"
-                      onClick={() => {
-                        answerInputRef.current?.blur();
-                        exerciseRef.current?.removeAttribute("data-keyboard");
-                      }}>收起键盘</button>
-                    <p className="min-w-0 text-xs [overflow-wrap:anywhere]" style={{ color: message ? c.danger : c.fgMuted }}>
+                      onMouseDown={event => event.preventDefault()} onClick={() => answerInputRef.current?.blur()}>收起键盘</button>
+                    <p role="status" className="min-w-0 text-xs [overflow-wrap:anywhere]" style={{ color: message ? c.danger : c.fgMuted }}>
                       {message || ""}
                     </p>
                     <Button
@@ -669,7 +558,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                       c={c}
                       aria-label="提交翻译"
                       onMouseDown={event => event.preventDefault()}
-                      disabled={busy || !answer.trim()}
+                      disabled={busy || aiBusy || !answer.trim()}
                       onClick={() => void submit()}
                       className="shrink-0 font-semibold px-5"
                     >
@@ -681,10 +570,10 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             </>
           ) : (
             <>
-              <div className="translation-feedback-scroll">
-                <DiffFeedbackCard c={c} answer={answer} evaluation={evaluation} answerTextClassName={TRANSLATION_ANSWER_TEXT_CLASS} />
+              <div className="translation-feedback-scroll" aria-live="polite">
+                <DiffFeedbackCard englishSource={current.direction === "en2zh" ? prompt : undefined} c={c} answer={answer} evaluation={evaluation} answerTextClassName={TRANSLATION_ANSWER_TEXT_CLASS} />
               </div>
-              {shouldAutoAdvance(evaluation.verdict) && !holdAdvance && !aiMode ? (
+              {autoAdvance && shouldAutoAdvance(evaluation.verdict) && !holdAdvance && !aiMode ? (
                 <AutoAdvance c={c} onStay={() => setHoldAdvance(true)} />
               ) : (
                 <Button type="button" variant="primary" c={c} className="self-center" disabled={aiBusy} onClick={next}>
@@ -695,15 +584,14 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
           )}
         </div>
         </div>
-        </div>
       </div>
       )}
 
-      <Modal c={c} open={settingsOpen} onClose={() => setSettingsOpen(false)} label="翻译设置" maxWidthClassName="max-w-md">
+      {draft && <Modal c={c} open={settingsOpen} onClose={() => setDraft(null)} label="翻译设置" maxWidthClassName="max-w-md">
         <div className="space-y-5">
           <div className="flex items-center justify-between gap-3">
             <h3 className="text-base font-semibold" style={{ color: c.fg, fontFamily: "var(--font-serif)" }}>翻译设置</h3>
-            <Button type="button" variant="ghost" c={c} className="!min-h-0 !h-9 !px-2 text-sm" onClick={() => setSettingsOpen(false)}>完成</Button>
+            <Button type="button" variant="ghost" c={c} className="!min-h-0 !h-9 !px-2 text-sm" onClick={applySettings}>完成</Button>
           </div>
 
           <section className="space-y-2">
@@ -711,13 +599,8 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             <EnglishSegmentedTabs
               c={c}
               ariaLabel="翻译方向模式"
-              value={directionMode}
-              onChange={(next) => {
-                const id = next as PracticeDirectionMode;
-                if (id === directionMode) return;
-                setDirectionMode(id);
-                if (!aiMode) switchSettings(id, sourceFilter);
-              }}
+              value={draft.directionMode}
+              onChange={(next) => setDraft({ ...draft, directionMode: next as PracticeDirectionMode })}
               tabs={[
                 { id: "zh2en", label: "汉译英" },
                 { id: "en2zh", label: "英译汉" },
@@ -728,20 +611,15 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
 
           <section className="space-y-2">
             <p className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>出题方式</p>
-            <EnglishSegmentedTabs c={c} ariaLabel="出题方式" value={aiMode ? "ai" : "manual"}
+            <EnglishSegmentedTabs c={c} ariaLabel="出题方式" value={draft.aiMode ? "ai" : "manual"}
               tabs={[{id:"ai",label:"AI 出题"},{id:"manual",label:"自选"}]}
-              onChange={() => toggleAiMode()} />
-            {!aiMode && (
+              onChange={(value) => setDraft({ ...draft, aiMode: value === "ai" })} />
+            {!draft.aiMode && (
               <EnglishSegmentedTabs
                 c={c}
                 ariaLabel="语料来源"
-                value={sourceFilter}
-                onChange={(next) => {
-                  const s = normalizeTranslationSourceFilter(next);
-                  if (s === sourceFilter) return;
-                  setSourceFilter(s);
-                  switchSettings(directionMode, s);
-                }}
+                value={draft.sourceFilter}
+                onChange={(value) => setDraft({ ...draft, sourceFilter: normalizeTranslationSourceFilter(value) })}
                 tabs={[
                   { id: "wrongbook", label: "错题巩固" },
                   { id: "chunks", label: "专练收藏" },
@@ -752,14 +630,17 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
           </section>
 
           <section className="space-y-2">
-            <p className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>显示</p>
-            <label className="flex min-h-11 items-center justify-between gap-3 rounded-xl px-3 cursor-pointer" style={{ background: c.inputBg }}>
+            <p className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>练习偏好</p>
+            {draft.aiMode ? <label className="flex min-h-11 items-center justify-between gap-3 rounded-xl px-3 cursor-pointer" style={{ background: c.inputBg }}>
               <span className="text-sm" style={{ color: c.fg }}>显示提示</span>
-              <ZenCheckbox checked={showHint} aria-label="显示提示" onChange={setShowHint} />
-            </label>
+              <ZenCheckbox checked={draft.showHint} aria-label="显示提示" onChange={showHint => setDraft({ ...draft, showHint })} />
+            </label> : <label className="flex min-h-11 items-center justify-between gap-3 rounded-xl px-3 cursor-pointer" style={{ background: c.inputBg }}>
+              <span className="text-sm" style={{ color: c.fg }}>答对后 2 秒自动进入下一题</span>
+              <ZenCheckbox checked={draft.autoAdvance} aria-label="自动下一题" onChange={autoAdvance => setDraft({ ...draft, autoAdvance })} />
+            </label>}
           </section>
         </div>
-      </Modal>
+      </Modal>}
     </div>
   );
 }
