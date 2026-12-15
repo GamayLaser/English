@@ -5,7 +5,6 @@ import { useSavedView } from "../features/navigation/studyHistory";
 import { fonts, spacing, family } from "../features/reading/readingOptions";
 import { READING_FONT_SIZES } from "../features/reading/typography";
 import { loadDailyGoals, saveDailyGoals } from "../features/goals/goalsStore";
-import { ZenCheckbox } from "../components/ui/ZenCheckbox";
 import { ZenNumberInput } from "../components/ui/ZenNumberInput";
 
 function Options({ title, options, index, choose }: {title:string; options:string[]; index:number; choose:(n:number)=>void}) {
@@ -40,13 +39,6 @@ export default function PreferencesPage({ c }: { c:ThemeColors }) {
         <ZenNumberInput min={0} max={500} className="ml-auto w-[7.5rem]" value={goals.reviews}
           onChange={(n)=>{setReviews(String(n));setGoals(saveDailyGoals({...goals,reviews:n}));}}/> 条
       </label>
-      <label className="flex min-h-11 items-center justify-between gap-3">每日提醒
-        <ZenCheckbox checked={goals.reminderEnabled} aria-label="开启每日提醒"
-          onChange={(checked)=>setGoals(saveDailyGoals({...goals,reminderEnabled:checked}))}/>
-      </label>
-      {goals.reminderEnabled && <label className="flex items-center justify-between">提醒时间（北京时间）
-        <input type="time" className="rounded-xl bg-card p-2" value={goals.reminderTime} onChange={e=>setGoals(saveDailyGoals({...goals,reminderTime:e.target.value}))}/>
-      </label>}
     </div>
   </div>;
 }

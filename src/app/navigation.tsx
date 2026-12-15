@@ -6,12 +6,15 @@ import { navigationIcons as ICONS } from "../components/ui/navigationIcons";
 export type NavItem = { to: string; label: string; icon: ReactNode; androidOnly?: boolean };
 
 const MINE_BASE_ITEMS: NavItem[] = [
-  { to: "/updates", label: "检查更新", icon: ICONS.reports, androidOnly: true },
-  { to: "/downloads", label: "离线下载", icon: ICONS.listening, androidOnly: true },
   { to: "/chunks", label: "收藏夹", icon: ICONS.chunks },
   { to: "/wrongbook", label: "错题本", icon: ICONS.wrongbook },
   { to: "/reports", label: "学习报告", icon: ICONS.reports },
   { to: "/preferences", label: "学习偏好", icon: ICONS.library },
+];
+
+const MINE_ANDROID_ITEMS: NavItem[] = [
+  { to: "/updates", label: "检查更新", icon: ICONS.reports },
+  { to: "/downloads", label: "离线下载", icon: ICONS.listening },
 ];
 
 export type NavGroup = { title: string; icon: ReactNode; items: NavItem[] };
@@ -64,8 +67,9 @@ const NAV_GROUPS: NavGroup[] = [
 ];
 
 export function personalItems(user: UserProfile | null | undefined, android: boolean) {
-  const items = MINE_BASE_ITEMS.filter(item => !item.androidOnly || android);
+  const items = [...MINE_BASE_ITEMS];
   if (user?.role === "admin") items.push({ to: "/admin", label: "用户管理", icon: ICONS.admin });
+  if (android) items.push(...MINE_ANDROID_ITEMS);
   return items;
 }
 

@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router";
 import { computeDailyGoalProgress, computeStreak, type DailyGoals } from "@shared/learningGoals";
-import { Modal, ZenCheckbox, ZenNumberInput } from "../../components/ui";
+import { Modal, ZenNumberInput } from "../../components/ui";
 import { EnglishButton } from "../../components/english/EnglishUi";
 import { useLearningSnapshot } from "../learning/useStudyActivity";
 import { loadDueReviewQueue, loadReviewLog } from "../review/reviewStore";
-import { loadDailyGoals, notificationSupported, requestReminderPermission, saveDailyGoals } from "./goalsStore";
+import { loadDailyGoals, saveDailyGoals } from "./goalsStore";
 import type { ThemeColors } from "../../types";
 
 function useWorkspaceTick() {
@@ -61,38 +61,18 @@ export default function DailyGoalCard({ c }: { c: ThemeColors }) {
 
 function GoalSettingsModal({ c, goals, onClose }: { c: ThemeColors; goals: DailyGoals; onClose: () => void }) {
   const [draft, setDraft] = useState(goals);
-  const [note, setNote] = useState("");
   const field = (key: "minutes" | "reviews" | "exercises", label: string, unit: string, max: number) =>
     <label className="block text-xs" style={{ color: c.fgMuted }}>{label}
       <div className="mt-1 flex items-center gap-2"><ZenNumberInput min={0} max={max} className="w-full" value={draft[key]}
         onChange={(n) => setDraft({ ...draft, [key]: n })} /><span className="shrink-0">{unit}</span></div>
     </label>;
-  async function toggleNotify(checked: boolean) {
-    if (!checked) { setDraft({ ...draft, notify: false }); return; }
-    const granted = await requestReminderPermission();
-    setDraft({ ...draft, notify: granted });
-    setNote(granted ? "" : "浏览器未允许通知，仍会在打开应用时显示站内提醒。");
-  }
   return <Modal c={c} open onClose={onClose} label="设置每日目标">
     <div className="space-y-4">
       <div><h3 className="type-title mt-0.5" style={{ color: c.fg }}>每日学习目标</h3></div>
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
         {field("minutes", "学习时长", "分钟", 600)}{field("reviews", "复习条数", "条", 500)}{field("exercises", "练习题数", "题", 200)}
       </div>
-      <div className="rounded-xl p-3 space-y-2.5" style={{ background: c.inputBg, border: "1px solid " + c.borderSub }}>
-        <label className="flex items-center justify-between gap-3 text-sm" style={{ color: c.fg }}>每日提醒（北京时间）
-          <ZenCheckbox checked={draft.reminderEnabled} aria-label="开启每日提醒" onChange={(checked) => setDraft({ ...draft, reminderEnabled: checked })} />
-        </label>
-        {draft.reminderEnabled && <>
-          <input type="time" value={draft.reminderTime} onChange={(e) => setDraft({ ...draft, reminderTime: e.target.value || draft.reminderTime })} className="rounded-lg px-2.5 py-1.5 text-sm" style={{ background: c.card, border: "1px solid " + c.inputBorder, color: c.fg }} />
-          {notificationSupported() && <label className="flex items-center justify-between gap-3 text-xs" style={{ color: c.fgSub }}>同时发送浏览器本地通知（可选）
-            <ZenCheckbox checked={draft.notify} aria-label="浏览器本地通知" onChange={(checked) => void toggleNotify(checked)} />
-          </label>}
-          <p className="text-[11px]" style={{ color: c.fgMuted }}>到点后如果还没达标，打开应用时会看到一条温和的提醒，不会反复打扰。</p>
-        </>}
-        {note && <p className="text-[11px]" style={{ color: c.warning }}>{note}</p>}
-      </div>
-      <div className="flex justify-end gap-2"><EnglishButton variant="ghost" c={c} onClick={onClose}>取消</EnglishButton><EnglishButton variant="primary" c={c} onClick={() => { saveDailyGoals(draft); onClose(); }}>保存</EnglishButton></div>
+      <div className="flex justify-end gap-2"><EnglishButton variant="ghost" c={c} onClick={onClose}>取消</EnglishButton><EnglishButton variant="primary" c={c} onClick={() => { saveDailyGoals({ ...draft, reminderEnabled: false, notify: false }); onClose(); }}>保存</EnglishButton></div>
     </div>
   </Modal>;
 }

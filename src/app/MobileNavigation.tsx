@@ -1,4 +1,4 @@
-import { useCallback, useLayoutEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation, useNavigationType } from "react-router";
 
 import { CloseIcon } from "../components/ui/navigationIcons";
@@ -38,7 +38,7 @@ function SectionSheet({ group, close }: { group: NavGroup; close: () => void }) 
         <div className="grid grid-cols-2 gap-2">
           {group.items.map(item => (
             <NavLink key={item.to} to={item.to} onClick={close}
-              className={({ isActive }) => `flex min-h-14 items-center gap-2 rounded-2xl px-2.5 text-sm font-medium active:opacity-75 ${isActive ? "zen-nav-active" : "bg-[var(--bg-subtle)]"}`}>
+              className={({ isActive }) => `flex min-h-14 items-center gap-2 rounded-2xl px-2.5 text-sm font-medium active:opacity-75 touch-manipulation ${isActive ? "zen-nav-active" : "bg-[var(--bg-subtle)]"}`}>
               <span className="grid size-8 shrink-0 place-items-center rounded-xl bg-card text-accent [&_svg]:size-[18px]">{item.icon}</span>
               {item.label}
             </NavLink>
@@ -54,6 +54,9 @@ function BottomTabs({ groups }: { groups: NavGroup[] }) {
   const [open, setOpen] = useState("");
   const sheet = groups.find(group => group.title === open);
   const close = useCallback(() => setOpen(""), []);
+  useEffect(() => {
+    setOpen("");
+  }, [pathname]);
   return (
     <>
       <nav aria-label="底部导航" className="mx-auto flex h-16 max-w-xl items-stretch px-1">
@@ -67,8 +70,8 @@ function BottomTabs({ groups }: { groups: NavGroup[] }) {
             {title}
           </>;
           return to
-            ? <Link key={title} to={to} aria-current={active ? "page" : undefined} className={className}>{label}</Link>
-            : <button type="button" key={title} className={className} aria-haspopup="dialog" aria-expanded={open === title}
+            ? <Link key={title} to={to} aria-current={active ? "page" : undefined} className={`${className} touch-manipulation`}>{label}</Link>
+            : <button type="button" key={title} className={`${className} touch-manipulation`} aria-haspopup="dialog" aria-expanded={open === title}
                 aria-current={active ? "true" : undefined} onClick={() => setOpen(title)}>{label}</button>;
         })}
       </nav>
@@ -86,7 +89,7 @@ export function MobileNavigation({ groups, hidden }: { groups: NavGroup[]; hidde
   return (
     <div className={`mobile-navigation no-print sticky bottom-0 z-40 shrink-0 border-t border-border-sub bg-card pb-[env(safe-area-inset-bottom)] lg:hidden ${hidden ? "hidden" : ""}`}>
       <MobileMiniPlayer />
-      {!hidden && <BottomTabs key={pathname} groups={groups} />}
+      {!hidden && <BottomTabs groups={groups} />}
     </div>
   );
 }

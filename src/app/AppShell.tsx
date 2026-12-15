@@ -3,13 +3,12 @@ import { appUpdateClient } from "../features/native/appUpdate";
 import { useSyncExternalStore, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import { createPortal } from "react-dom";
-import { NavLink, Outlet, useLocation } from "react-router";
+import { NavLink, Outlet, useLocation, useNavigation } from "react-router";
 import type { UserProfile } from "@shared/schemas";
 import { navigationFor, type NavItem } from "./navigation";
 import { MobileNavigation } from "./MobileNavigation";
 import { MobileDetailContext } from "../features/navigation/mobileDetail";
 import BrandLogo from "../components/ui/BrandLogo";
-import GoalReminder from "../features/goals/GoalReminder";
 import { loadWrongBook } from "../features/english/storage";
 import { BackToTop } from "../components/ui/BackToTop";
 import { installSleepTimer } from "../features/media/sleepTimer";
@@ -89,7 +88,7 @@ function DesktopNavMenu({
               key={item.to}
               to={item.to}
               role="menuitem"
-              className={({ isActive }) => `flex items-center gap-2 rounded-lg px-3 py-2 text-sm ${isActive ? "zen-nav-active" : ""}`}
+              className={({ isActive }) => `flex items-center gap-2 rounded-lg px-3 py-2 text-sm touch-manipulation ${isActive ? "zen-nav-active" : ""}`}
               style={({ isActive }) => (isActive ? undefined : { color: "var(--text-secondary)" })}
               onClick={onClose}
             >
@@ -128,6 +127,8 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const [syncNotice, setSyncNotice] = useState("");
   const location = useLocation();
+  const navigation = useNavigation();
+  const routeLoading = navigation.state === "loading";
   const androidApp = isAndroidApp();
   const update = useSyncExternalStore(appUpdateClient.subscribe, appUpdateClient.getSnapshot);
   useEffect(() => {
@@ -325,6 +326,15 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
         </div>
       </header>
 
+      {routeLoading && (
+        <div
+          className="no-print pointer-events-none fixed inset-x-0 top-0 z-[90] h-0.5 origin-left animate-pulse"
+          style={{ background: "var(--accent-primary)", top: "max(0px, env(safe-area-inset-top))" }}
+          role="progressbar"
+          aria-label="页面加载中"
+        />
+      )}
+
       {syncNotice && storageMode === "remote" && (
         <div
           className="no-print shrink-0 px-4 py-1.5 text-center text-xs"
@@ -351,7 +361,6 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           className="w-full px-3 py-3 sm:px-4 sm:py-4 md:px-7 md:py-6"
           style={hideMobileNav ? undefined : { paddingBottom: "0.75rem" }}
         >
-          <GoalReminder c={_colors} />
           <MobileDetailContext.Provider value={setMobileDetail}>
             <Outlet />
           </MobileDetailContext.Provider>
