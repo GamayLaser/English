@@ -1,0 +1,55 @@
+name: Publish Android APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Build Android APK workflow run ID (artifact cadence-android-release)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Download verified release artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: cadence-android-release
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: ${{ github.repository }}
+          run-id: ${{ inputs.run_id }}
+          path: artifacts/android-release
+      - name: Configure Hostinger SSH identity
+        env:
+          CADENCE_HOSTINGER_SSH_PRIVATE_KEY: ${{ secrets.CADENCE_HOSTINGER_SSH_PRIVATE_KEY }}
+        run: |
+          if [ -z "$CADENCE_HOSTINGER_SSH_PRIVATE_KEY" ]; then
+            echo "CADENCE_HOSTINGER_SSH_PRIVATE_KEY is not configured." >&2
+            exit 1
+          fi
+          install -m 700 -d "$RUNNER_TEMP/ssh"
+          printf '%s\n' "$CADENCE_HOSTINGER_SSH_PRIVATE_KEY" > "$RUNNER_TEMP/ssh/hostinger_ed25519"
+          chmod 600 "$RUNNER_TEMP/ssh/hostinger_ed25519"
+          printf '%s\n' '[145.223.108.123]:65002 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBj+I//lMpeiFgSGOrY/kmMPNsHAWrzVbI2RW8t//9NZ' > "$RUNNER_TEMP/ssh/known_hosts"
+          ssh -p 65002 -o ConnectTimeout=30 -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$RUNNER_TEMP/ssh/known_hosts" -o IdentitiesOnly=yes -o BatchMode=yes -i "$RUNNER_TEMP/ssh/hostinger_ed25519" u717336399@145.223.108.123 'echo ssh-ok'
+      - name: Publish to app-updates (SFTP + latest.json)
+        env:
+          CADENCE_HOSTINGER_SSH_PRIVATE_KEY: ${{ secrets.CADENCE_HOSTINGER_SSH_PRIVATE_KEY }}
+        run: |
+          install -m 700 -d "$RUNNER_TEMP/ssh"
+          printf '%s\n' "$CADENCE_HOSTINGER_SSH_PRIVATE_KEY" > "$RUNNER_TEMP/ssh/hostinger_ed25519"
+          chmod 600 "$RUNNER_TEMP/ssh/hostinger_ed25519"
+          printf '%s\n' '[145.223.108.123]:65002 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBj+I//lMpeiFgSGOrY/kmMPNsHAWrzVbI2RW8t//9NZ' > "$RUNNER_TEMP/ssh/known_hosts"
+          python3 scripts/publish-android-release.py \
+            --release-dir artifacts/android-release \
+            --identity "$RUNNER_TEMP/ssh/hostinger_ed25519" \
+            --known-hosts "$RUNNER_TEMP/ssh/known_hosts" \
+            --publish
