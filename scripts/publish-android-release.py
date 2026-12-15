@@ -76,7 +76,7 @@ def publish(directory, release, identity, known_hosts, *, check_download=True):
             batch.write(f'put "{Path(local).as_posix()}" "{remote}"\n')
             batch_path = Path(batch.name)
         try:
-            subprocess.run(['sftp', '-P', '65002', *options, '-b', str(batch_path), host], check=True, timeout=600)
+            subprocess.run(['sftp', '-P', '65002', *options, '-b', str(batch_path), host], check=True, timeout=1200)
         finally:
             batch_path.unlink(missing_ok=True)
     with publication_lock(ssh):

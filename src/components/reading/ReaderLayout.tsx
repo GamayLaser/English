@@ -390,7 +390,7 @@ export function ReaderToolButton({
       disabled={disabled}
       onClick={onClick}
       title={label.includes("×") ? MEDIA_SHORTCUT_HINT : undefined}
-      className="zen-tool-chip w-full shrink-0 whitespace-nowrap min-h-10 lg:min-h-8 rounded-[10px] px-2.5 text-[12px] font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40"
+      className="zen-tool-chip reader-tool-action w-full shrink-0 whitespace-nowrap rounded-[10px] px-2.5 text-[12px] font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40"
       style={active ? { background: c.accentDim, color: c.accent } : { background: c.inputBg, color: c.fgSub }}
     >
       {label}
@@ -457,7 +457,7 @@ export function ReaderToolDock({
       {!pcDockCollapsed && (
         <aside
           aria-label="页面阅读与播放工具"
-          className="hidden lg:flex fixed right-3 top-1/2 -translate-y-1/2 z-[45] w-[92px] max-h-[calc(100dvh-32px)] overflow-y-auto zen-no-scrollbar flex-col gap-1.5 rounded-2xl p-1.5 zen-card zen-glass"
+          className="reader-tool-dock hidden lg:flex fixed right-3 top-1/2 -translate-y-1/2 z-[45] w-[92px] max-h-[calc(100dvh-32px)] overflow-y-auto zen-no-scrollbar flex-col gap-1.5 rounded-2xl p-1.5 zen-card zen-glass"
         >
           {children}
           {playbackActive && <SleepButton />}
@@ -479,7 +479,7 @@ export function ReaderToolDock({
         className={`fixed right-0 top-1/2 -translate-y-1/2 z-[45] ${pcDockCollapsed ? "" : "lg:hidden"}`}
       >
         {drawerOpen ? (
-          <div className="mr-2 w-[96px] max-h-[calc(100dvh-32px)] overflow-y-auto zen-no-scrollbar flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass">
+          <div className="reader-tool-dock mr-2 w-[96px] max-h-[calc(100dvh-32px)] overflow-y-auto zen-no-scrollbar flex flex-col gap-1.5 rounded-2xl p-1.5 shadow-xl zen-card zen-glass">
             {children}
             {playbackActive && <SleepButton />}
             <button

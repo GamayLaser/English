@@ -1,4 +1,3 @@
-import { SortControl } from "../components/ui/SortControl";
 import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import { matchesTerms, searchText } from "../components/ui/searchText";
 import { nextInQueue } from "../features/media/mobilePlayback";
@@ -128,8 +127,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
   const [hubLimit, setHubLimit] = useSavedView("hubLimit", 60);
   const [podcastMobileFilterOpen, setPodcastMobileFilterOpen] = useState(false);
   useCadenceDismiss(podcastMobileFilterOpen, () => setPodcastMobileFilterOpen(false));
-  const [order, setOrder] = useSavedView<"source" | "reverse" | "title">("podcastSort", "source");
-
   const [selectedMeta, setSelectedMeta] = useState<PodcastEpisodeMeta | null>(() => initialMeta);
   const [episode, setEpisode] = useState<PodcastEpisodeContent | null>(() => initialEpisode);
   const [epLoading, setEpLoading] = useState(() => !initialEpisode);
@@ -789,11 +786,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
       }
       return true;
     });
-    if (order === "reverse") filteredEpisodes.reverse();
-    if (order === "title") {
-      const collator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
-      filteredEpisodes.sort((a, b) => collator.compare(a.title, b.title));
-    }
     const visibleEpisodes = filteredEpisodes.slice(0, hubLimit);
     const resetPodcastHubFilters = () => {
       setHubQuery("");
@@ -848,8 +840,6 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
           <div className="space-y-3.5 sm:space-y-4">
             <LibraryHubChrome
               reset={resetPodcastHubFilters}
-              sort={<SortControl value={order} onChange={value => { setOrder(value); bumpPodcastHubLimit(); }}
-                options={[{id:"source",label:"节目顺序"},{id:"reverse",label:"节目倒序"},{id:"title",label:"标题 A–Z"}]} />}
               c={c}
               searchLabel="搜索播客"
               searchPlaceholder="搜索期号或标题"
@@ -1006,7 +996,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             })}
           />
         )}
-        {episode?.audioUrl && (
+        {episode?.audioUrl && (isPlaying || seekArmed) && (
           <ReaderToolButton
             c={c}
             label="单句循环"

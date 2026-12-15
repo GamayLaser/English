@@ -588,7 +588,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
         )}
         {audioSrc && (isPlaying || seekArmed) && <ReaderToolButton c={c} label="停止" onClick={closeAudio} />}
         {audioSrc && <ReaderToolButton c={c} label={`${speed === 1 ? "1.0" : speed}×`} active={speed !== 1} onClick={cycleSpeed} />}
-        {audioSrc && (
+        {audioSrc && (isPlaying || seekArmed) && (
           <ReaderToolButton c={c} label="单句循环" active={loopSentence} disabled={!seekArmed} onClick={() => setLoopSentence((v) => !v)} />
         )}
         <ReaderToolButton c={c} label="练听写" onClick={() => navigate(`/listening?lesson=${selected.id}`)} />

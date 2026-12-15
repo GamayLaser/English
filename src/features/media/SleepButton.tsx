@@ -11,13 +11,13 @@ export function SleepButton({ route }: { route?: string }) {
   const label = useSyncExternalStore(subscribeTimer, timerLabel);
   const mode = useSyncExternalStore(subscribeTimer, timerMode);
   const section = (route ?? pathname).split("?")[0];
-  const ending = section === "/reading" ? "本章结束时" : section === "/articles" ? "本篇结束时" : ["/shows","/podcasts"].includes(section) ? "本集结束时" : "本课结束时";
+  const ending = section === "/reading" ? "本章结束时" : section === "/articles" ? "本篇结束时" : ["/shows", "/voa", "/podcasts"].includes(section) ? "本集结束时" : "本课结束时";
   useCadenceDismiss(open, () => dialog.current?.close());
   useEffect(() => { if (open) dialog.current?.showModal(); }, [open]);
   return <>
     <button type="button" aria-label="定时停止播放" aria-haspopup="dialog" aria-expanded={open}
       onClick={()=>setOpen(true)}
-      className={`grid min-h-10 shrink-0 place-items-center rounded-xl px-2 text-xs font-medium tabular-nums ${mode ? "bg-info-dim text-accent" : "bg-[var(--bg-subtle)]"}`}>{label}</button>
+      className={`reader-tool-action zen-tool-chip grid shrink-0 place-items-center rounded-xl px-2 text-xs font-medium tabular-nums ${mode ? "bg-info-dim text-accent" : "bg-[var(--bg-subtle)]"}`}>{label}</button>
     {open && <dialog ref={dialog} aria-label="定时停止播放" onClose={()=>setOpen(false)}
       onClick={e=>{ if (e.target === e.currentTarget) dialog.current?.close(); }}
       className="fixed inset-x-0 top-auto bottom-0 m-auto mb-0 max-h-[90dvh] w-full max-w-md rounded-t-3xl bg-card text-inherit shadow-xl backdrop:bg-black/40 lg:inset-0 lg:my-auto lg:rounded-2xl">

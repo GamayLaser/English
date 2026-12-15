@@ -63,7 +63,7 @@ export function OfflineDownloadButton({
       type="button"
       onClick={() => void handleClick()}
       disabled={downloading || waiting}
-      className="w-full rounded-xl py-1.5 px-1.5 text-center text-[11px] font-medium leading-tight cursor-pointer transition-colors disabled:opacity-60"
+      className="reader-tool-action zen-tool-chip w-full rounded-xl px-2.5 text-center text-xs font-medium leading-tight cursor-pointer transition-colors disabled:opacity-60"
       style={
         downloaded
           ? { background: c.successDim, color: c.success }

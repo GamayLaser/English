@@ -13,7 +13,7 @@
  */
 export const MENU_MODULES = [
   { id: "articles", label: "每日文章", paths: ["/articles"] },
-  { id: "shows", label: "影视", paths: ["/shows"] },
+  { id: "shows", label: "影视", paths: ["/shows", "/voa"] },
   { id: "reading", label: "小说精读", paths: ["/reading"] },
   { id: "podcasts", label: "播客", paths: ["/podcasts"] },
   { id: "american-english", label: "赖世雄", paths: ["/american-english"] },

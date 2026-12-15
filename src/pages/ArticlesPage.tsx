@@ -1,5 +1,4 @@
 import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
-import { SortControl } from "../components/ui/SortControl";
 import { ActiveFilterChip } from "../components/english/LibraryHubChrome";
 import { matchesTerms, searchText } from "../components/ui/searchText";
 import { nextInQueue } from "../features/media/mobilePlayback";
@@ -64,11 +63,6 @@ import {
 } from "../features/articles/articleStore";
 import type { ThemeColors } from "../types";
 
-const articleSorts = [
-  { id: "latest", label: "最新发布" }, { id: "level", label: "由易到难" },
-  { id: "short", label: "短文优先" }, { id: "number", label: "编号顺序" },
-] as const;
-
 export default function ArticlesPage({ c }: { c: ThemeColors }) {
   const [params, setParams] = useSearchParams();
   const itemId = params.get("item") ?? "";
@@ -78,7 +72,6 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
   const [article, setArticle] = useState<ArticleContent | null>(null);
   const [epLoading, setEpLoading] = useState(false);
   const [hubQuery, setHubQuery] = useSavedView("articleQuery", "");
-  const [sort, setSort] = useSavedView<typeof articleSorts[number]["id"]>("articleSort", "latest");
   const [genre, setGenre] = useSavedView("articleGenre", "all");
   const [length, setLength] = useSavedView("articleLength", "all");
   const [refreshing, setRefreshing] = useState(false);
@@ -221,13 +214,10 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
       if (length !== "all" && length !== item.wordRange) return false;
       if (hubStatus !== "all" && completedIds.has(item.id) !== (hubStatus === "done")) return false;
       return !query || matchesTerms(searchText([item.id, item.title, item.titleZh, item.category, item.level, item.genre].join(" ")), query);
-    }).sort((a,b) => {
-      if (sort === "number") return a.number - b.number;
-      const order = sort === "level" ? parseInt(a.level) - parseInt(b.level)
-        : sort === "short" ? a.wordCount - b.wordCount : 0;
-      return order || (b.publishedAt || "").localeCompare(a.publishedAt || "") || b.number - a.number;
-    });
-  }, [articles, hubLevel, hubCategory, genre, length, hubStatus, completedIds, hubQuery, sort]);
+    }).sort((a, b) =>
+      (b.publishedAt || "").localeCompare(a.publishedAt || "") || b.number - a.number,
+    );
+  }, [articles, hubLevel, hubCategory, genre, length, hubStatus, completedIds, hubQuery]);
   const queue = selected && !filtered.includes(selected) ? articles : filtered;
   const activeIdx = selected ? queue.findIndex((item) => item.id === selected.id) : -1;
   const nextArticle = activeIdx >= 0 ? queue[activeIdx + 1] : undefined;
@@ -491,7 +481,6 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
               c={c}
               searchLabel="搜索文章"
               reset={resetHubFilters}
-              sort={<SortControl value={sort} options={articleSorts} onChange={id => { setSort(id); bumpHubLimit(); }} />}
               searchPlaceholder="搜索中英文标题、编号、类别或体裁"
               query={hubQuery}
               onQueryChange={(value) => { setHubQuery(value); bumpHubLimit(); }}
@@ -779,7 +768,7 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
                   })}
                 />
               )}
-              {article?.audioUrl && (
+              {article?.audioUrl && (isPlaying || seekArmed) && (
                 <ReaderToolButton
                   c={c}
                   label="单句循环"

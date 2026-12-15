@@ -640,6 +640,21 @@ html.dark .zen-tool-chip:hover:not(:disabled) {
   filter: brightness(1.22);
 }
 
+.reader-tool-dock .reader-tool-action,
+.reader-tool-dock .choice-tabs button {
+  min-height: 2rem;
+  height: 2rem;
+  padding-block: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reader-tool-dock .choice-tabs.segmented {
+  gap: 0.25rem;
+  padding: 0.25rem;
+}
+
 /* ── 全平台统一按钮标准（Button Standards） ───────────────────────── */
 .ui-btn-primary {
   box-shadow: 0 6px 16px -8px color-mix(in srgb, var(--c-accent) 70%, transparent);
@@ -1460,31 +1475,28 @@ input[type="number"]:not(.zen-number-input input)::-webkit-inner-spin-button {
     background:var(--bg-canvas); overscroll-behavior:contain;
   }
   .translation-exercise[data-keyboard] .translation-question {
-    position:static; flex:none; max-height:49%; overscroll-behavior:contain;
+    position: static;
+    flex: none;
+    max-height: min(46dvh, 100%);
+    overscroll-behavior: contain;
   }
-  .translation-exercise[data-keyboard] .translation-question > div {
-    min-height:0; padding:10px 12px;
+  .translation-exercise[data-keyboard] > div:last-child {
+    flex: none;
+    min-height: 0;
+    min-width: 0;
   }
-  .translation-exercise[data-keyboard] [data-testid="translation-prompt-text"] {
-    font-size:clamp(17px,5vw,22px); line-height:1.35;
-  }
-  .translation-exercise[data-keyboard] > div:last-child,
-  .translation-exercise[data-keyboard] .translation-entry,
-  .translation-exercise[data-keyboard] .translation-entry > div {
-    display:flex; flex-direction:column; min-height:0; min-width:0; flex:1;
-  }
-  .translation-exercise[data-keyboard] .dismiss-keyboard { display:block; }
-  .translation-exercise[data-keyboard] .translation-entry > div { padding:8px; }
-  .translation-exercise[data-keyboard] .translation-entry > div > div:first-child { display:none; }
+  .translation-exercise[data-keyboard] .dismiss-keyboard { display: block; }
+  .translation-exercise[data-keyboard] .translation-entry > div > div:first-child { display: none; }
   .translation-exercise[data-keyboard] .translation-field {
-    min-height:0; flex:1; padding:6px 10px; transition:none;
+    min-height: 7rem;
+    flex: none;
+    padding: 0.75rem 1rem;
+    transition: none;
   }
   .translation-exercise[data-keyboard] textarea {
-    max-height:100%; overflow-y:auto; font-size:18px; line-height:1.4;
+    max-height: 8rem;
+    overflow-y: auto;
   }
-  .translation-exercise[data-keyboard] .translation-entry > div > div:last-child {
-    margin-top:6px; flex:none;
-  }
-  .translation-exercise[data-keyboard="wide"] { flex-direction:row; }
-  .translation-exercise[data-keyboard="wide"] .translation-question { flex:1; max-height:100%; }
+  .translation-exercise[data-keyboard="wide"] { flex-direction: row; align-items: flex-start; }
+  .translation-exercise[data-keyboard="wide"] .translation-question { flex: 1; max-height: 100%; }
 }

@@ -1,4 +1,3 @@
-import { SortControl } from "../components/ui/SortControl";
 import { matchesTerms, searchText } from "../components/ui/searchText";
 import { ActiveFilterChip, LibraryHubChrome } from "../components/english/LibraryHubChrome";
 import SelectDropdown from "../components/ui/SelectDropdown";
@@ -208,7 +207,7 @@ const TranscriptRow = memo(function TranscriptRow({
   );
 });
 
-type ShowCategory = "all" | "voa" | "series" | "movie";
+type ShowCategory = "all" | "series" | "movie";
 
 /** VOA "Let's Learn English" lessons (L1E01…, L2E01…) sit in the series group but are not 美剧. */
 function isVoaLessonItem(item: ShowItem): boolean {
@@ -219,12 +218,13 @@ function isSeriesItem(item: ShowItem): boolean {
   return /\b(?:S\d{1,2}E\d{1,2}|L[12]E\d{2})\b/i.test(item.title) || /\b(?:S\d{1,2}E\d{1,2}|L[12]E\d{2})\b/i.test(item.id);
 }
 
-export default function ShowsPage({ c }: { c: ThemeColors }) {
+export default function ShowsPage({ c, libraryScope = "shows" }: { c: ThemeColors; libraryScope?: "shows" | "voa" }) {
+  const libraryPath = libraryScope === "voa" ? "/voa" : "/shows";
   const [statusMessage, setStatusMessage] = useState("");
   const [shows, setShows] = useState<ShowItem[]>([]);
   const [showQuery,setShowQuery] = useSavedView("showQuery","");
-  const [showCategory, setShowCategory] = useSavedView<ShowCategory>("showCategory", "all");
-  const [showSort, setShowSort] = useSavedView<"source" | "title" | "reverse">("showSort", "source");
+  const [showCategory, setShowCategory] = useSavedView<ShowCategory | "voa">("showCategory", "all");
+  const resolvedCategory: ShowCategory = showCategory === "voa" ? "all" : showCategory;
   const [libraryLimit, setLibraryLimit] = useSavedView("libraryLimit", 24);
   const [showsLoading, setShowsLoading] = useState(true);
 
@@ -643,7 +643,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
     if (item) void selectShow(item);
   }, [routeRequest, routeQuery, shows]);
   useMobileDetail(Boolean(videoSrc));
-  useVisit("/shows", videoSrc ? activeTitle : "", activeShowId);
+  useVisit(libraryPath, videoSrc ? activeTitle : "", activeShowId);
   useListPosition("shows", !videoSrc && !showsLoading);
   useBackgroundMedia({ source: videoSrc,
     track: activeShowId ? { title: activeTitle, route: `/shows?item=${encodeURIComponent(activeShowId)}`, progressKey: `show:${activeShowId}` } : undefined,
@@ -715,7 +715,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         type="button"
         disabled={disabled}
         onClick={onClick}
-        className="w-full shrink-0 whitespace-nowrap min-h-8 rounded-xl px-2.5 text-xs font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40"
+        className="zen-tool-chip reader-tool-action w-full shrink-0 whitespace-nowrap rounded-xl px-2.5 text-xs font-medium text-center cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-40"
         style={
           danger
             ? { background: c.dangerDim, color: c.danger }
@@ -763,7 +763,7 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           workspaceStorage.setItem(SHOWS_RATE_KEY, String(next));
           return next;
         }), speed !== 1)}
-        {toolChip(
+        {(mediaPlaying || audioArmed) && toolChip(
           "单句循环",
           () => {
             const next = !loopSentence;
@@ -796,7 +796,14 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
         <div className="container-page">
           <EnglishPageHeader
             c={c}
-            title="影视精听" aside={<span className="text-sm text-muted-fg">{shows.length} 部</span>}
+            title={libraryScope === "voa" ? "VOA 美语" : "影视精听"}
+            aside={
+              <span className="text-sm text-muted-fg">
+                {libraryScope === "voa"
+                  ? `${shows.filter(isVoaLessonItem).length} 集`
+                  : `${shows.filter((item) => !isVoaLessonItem(item)).length} 部`}
+              </span>
+            }
           />
         </div>
       ) : null}
@@ -1111,23 +1118,25 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
       ) : (() => {
         /* Cinema Poster Show Library (2-layer: Canvas -> Poster Cards) */
           const q = searchText(showQuery);
-          const results = q ? shows.filter(item => matchesTerms(searchText(item.title + " " + item.id), q)) : shows;
-          const order = (items: ShowItem[]) => {
-            if (showSort === "reverse") return items.reverse();
-            if (showSort === "title") {
-              const collator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
-              items.sort((a, b) => collator.compare(a.title, b.title));
-            }
-            return items;
-          };
-          const voaItems = order(results.filter(isVoaLessonItem));
-          const dramaItems = order(results.filter((item) => isSeriesItem(item) && !isVoaLessonItem(item)));
-          const movieItems = order(results.filter((item) => !isSeriesItem(item)));
-          const voaCount = voaItems.length;
+          const scopedShows = libraryScope === "voa"
+            ? shows.filter(isVoaLessonItem)
+            : shows.filter((item) => !isVoaLessonItem(item));
+          const results = q
+            ? scopedShows.filter(item => matchesTerms(searchText(item.title + " " + item.id), q))
+            : scopedShows;
+          const voaItems = libraryScope === "voa" ? results : [];
+          const dramaItems = results.filter((item) => isSeriesItem(item) && !isVoaLessonItem(item));
+          const movieItems = results.filter((item) => !isSeriesItem(item));
           const dramaCount = dramaItems.length;
           const movieCount = movieItems.length;
           const filteredCount =
-            showCategory === "all" ? results.length : showCategory === "voa" ? voaCount : showCategory === "series" ? dramaCount : movieCount;
+            libraryScope === "voa"
+              ? results.length
+              : resolvedCategory === "all"
+                ? results.length
+                : resolvedCategory === "series"
+                  ? dramaCount
+                  : movieCount;
 
           const renderShowCard = (item: ShowItem, idx: number) => {
             const isSeries = isSeriesItem(item);
@@ -1238,19 +1247,18 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           };
 
           const sections =
-            showCategory === "all"
-              ? [
-                  { key: "voa", title: "Let's Learn English", subtitle: `${voaCount} 集 VOA 课程（约 5 分钟/集）`, items: voaItems },
-                  { key: "series", title: "美剧", subtitle: `${dramaCount} 集美剧剧集`, items: dramaItems },
-                  { key: "movie", title: "电影", subtitle: `${movieCount} 部完整电影`, items: movieItems },
-                ].filter((sec) => sec.items.length > 0)
-              : showCategory === "voa"
-                ? [{ key: "voa", title: "Let's Learn English", subtitle: `${voaCount} 集 VOA 课程（约 5 分钟/集）`, items: voaItems }]
-                : showCategory === "movie"
+            libraryScope === "voa"
+              ? [{ key: "voa", title: "Let's Learn English", subtitle: `${results.length} 集 VOA 课程（约 5 分钟/集）`, items: voaItems }]
+              : resolvedCategory === "all"
+                ? [
+                    { key: "movie", title: "电影", subtitle: `${movieCount} 部完整电影`, items: movieItems },
+                    { key: "series", title: "美剧", subtitle: `${dramaCount} 集美剧剧集`, items: dramaItems },
+                  ].filter((sec) => sec.items.length > 0)
+                : resolvedCategory === "movie"
                   ? [{ key: "movie", title: "电影", subtitle: `${movieCount} 部完整电影`, items: movieItems }]
                   : [{ key: "series", title: "美剧", subtitle: `${dramaCount} 集美剧剧集`, items: dramaItems }];
 
-          const showCategoryLabel = showCategory === "voa" ? "VOA" : showCategory === "series" ? "美剧" : showCategory === "movie" ? "电影" : "";
+          const showCategoryLabel = resolvedCategory === "series" ? "美剧" : resolvedCategory === "movie" ? "电影" : "";
           const bumpShowLimit = () => setLibraryLimit(24);
 
           return (
@@ -1258,32 +1266,29 @@ export default function ShowsPage({ c }: { c: ThemeColors }) {
           <LibraryHubChrome
             c={c}
             reset={() => { setShowQuery(""); setShowCategory("all"); bumpShowLimit(); }}
-            sort={<SortControl value={showSort} onChange={value => { setShowSort(value); bumpShowLimit(); }}
-              options={[{id:"source",label:"分组顺序"},{id:"reverse",label:"组内倒序"},{id:"title",label:"片名 A–Z"}]} />}
-            searchLabel="搜索影视"
-            searchPlaceholder="搜索片名或集号"
+            searchLabel={libraryScope === "voa" ? "搜索课程" : "搜索影视"}
+            searchPlaceholder={libraryScope === "voa" ? "搜索课程名或集号" : "搜索片名或集号"}
             query={showQuery}
             onQueryChange={(v) => { setShowQuery(v); bumpShowLimit(); }}
-            searchAside={(
+            searchAside={libraryScope === "shows" ? (
               <SelectDropdown
                 c={c}
-                value={showCategory}
+                value={resolvedCategory}
                 onChange={(id) => { setShowCategory(id as ShowCategory); bumpShowLimit(); }}
                 ariaLabel="选择影视分类"
                 align="right"
                 className="w-full sm:w-[228px]"
                 options={[
                   { value: "all", label: `全部分类 (${results.length})` },
-                  { value: "voa", label: `VOA (${voaCount})`, hint: String(voaCount) },
                   { value: "series", label: `美剧 (${dramaCount})`, hint: String(dramaCount) },
                   { value: "movie", label: `电影 (${movieCount})`, hint: String(movieCount) },
                 ]}
               />
-            )}
+            ) : undefined}
             count={filteredCount}
             countUnit="项"
             activeChips={
-              showCategory !== "all" ? (
+              libraryScope === "shows" && resolvedCategory !== "all" ? (
                 <ActiveFilterChip c={c} label={showCategoryLabel} onRemove={() => setShowCategory("all")} />
               ) : undefined
             }

@@ -44,6 +44,7 @@ const NAV_GROUPS: NavGroup[] = [
       { to: "/podcasts", label: "英语播客", icon: ICONS.podcasts },
       { to: "/american-english", label: "赖世雄美语", icon: ICONS.listening },
       { to: "/englishpod", label: "EnglishPod", icon: ICONS.listening },
+      { to: "/voa", label: "VOA 美语", icon: ICONS.shows },
     ],
   },
   {

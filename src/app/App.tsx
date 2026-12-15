@@ -24,6 +24,7 @@ import { clearCachedUser, loadCachedUser, safeRedirectPath, saveCachedUser } fro
 const PreferencesPage = lazy(() => import("../pages/PreferencesPage"));
 const TodayPage = lazy(() => import("../pages/TodayPage"));
 const ShowsPage = lazy(() => import("../pages/ShowsPage"));
+const VoaPage = lazy(() => import("../pages/VoaPage"));
 const PodcastsPage = lazy(() => import("../pages/PodcastsPage"));
 const ArticlesPage = lazy(() => import("../pages/ArticlesPage"));
 const AmericanEnglishPage = lazy(() => import("../pages/AmericanEnglishPage"));
@@ -323,6 +324,7 @@ function AppRouter({
           <Route path="/mine" element={<MinePage user={user} theme={theme} onToggleTheme={onToggleTheme} onLogout={handleLogoutAndRedirect} />} />
           <Route path="/today" element={<TodayPage c={colors} user={user} />} />
           <Route path="/shows" element={<ShowsPage c={colors} />} />
+          <Route path="/voa" element={<VoaPage c={colors} />} />
           <Route path="/podcasts" element={<PodcastsPage c={colors} />} />
           <Route path="/articles" element={<ArticlesPage c={colors} />} />
           <Route path="/american-english" element={<AmericanEnglishPage c={colors} />} />
