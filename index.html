@@ -10,6 +10,16 @@
     <meta name="apple-mobile-web-app-title" content="Cadence" />
     <link rel="manifest" href="/manifest.json" />
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <script>
+      if (location.pathname === "/" || location.pathname === "") {
+        var hero = document.createElement("link");
+        hero.rel = "preload";
+        hero.as = "image";
+        hero.href = "/landing/hero.webp?v=20261215c";
+        hero.fetchPriority = "high";
+        document.head.appendChild(hero);
+      }
+    </script>
     <title>Cadence — 语流与沉浸式英语</title>
   </head>
   <body class="antialiased" style="background: var(--bg-canvas); color: var(--text-primary);">

@@ -21,8 +21,10 @@ const STATS: Array<{ value: string; unit: string; label: string; note: string }>
   { value: "4,527", unit: "条", label: "分级单词与词组", note: "92 个主题分类 · 另有 9,259 条情境句子" },
 ];
 
-const ANDROID_APK_URL = "https://riverains.top/api/app-updates/releases/Cadence-1.3.10.apk";
-const ANDROID_APK_VERSION = "1.3.10";
+const ANDROID_APK_URL = "https://riverains.top/api/app-updates/releases/Cadence-1.4.0.apk";
+const ANDROID_APK_VERSION = "1.4.0";
+const SHOT = "/landing";
+const SHOT_V = "20261215c";
 
 const MODULES: Array<{
   id: string;
@@ -40,7 +42,7 @@ const MODULES: Array<{
     lead: "6 册小说按难度一级一级往上走，专门给成人零基础一条能爬的坡。1,047 章原文和朗读对齐，读到哪听到哪，下次接着来。",
     points: ["播放后可以单句循环，点哪句就反复听哪句", "右侧可切换双语、字号、双页和沉浸", "同一章既能阅读，也能直接去练听写"],
     icon: ICONS.reading,
-    shot: "/landing/novel.png?v=20261215",
+    shot: `${SHOT}/hero.webp?v=${SHOT_V}`,
   },
   {
     id: "podcast",
@@ -49,7 +51,7 @@ const MODULES: Array<{
     lead: "365 集 EnglishPod 与 120 集精选播客，每一句都有中英对照与时间轴，听不清的地方点一下就回放。",
     points: ["课文逐句点读，中文译文用「双语」开关", "播放后可以单句循环，听不清就停在这一句", "同一课可以直接去练听写"],
     icon: ICONS.podcasts,
-    shot: "/landing/podcast.png?v=20261215",
+    shot: `${SHOT}/podcast.webp?v=${SHOT_V}`,
   },
   {
     id: "lai",
@@ -58,7 +60,7 @@ const MODULES: Array<{
     lead: "赖世雄美语 364 课，从入门、初级、中级到进阶，课程目录与学习进度一目了然。",
     points: ["课文与音频同步，逐句点读", "右侧同样有双语、字号、双页、播放和沉浸", "适合打基础与系统复习语法表达"],
     icon: ICONS.listening,
-    shot: "/landing/lai.png?v=20261215",
+    shot: `${SHOT}/lai.webp?v=${SHOT_V}`,
   },
   {
     id: "shows",
@@ -67,7 +69,7 @@ const MODULES: Array<{
     lead: "影视精听只收电影和美剧：7 部电影排在前面，22 集美剧排在后面。82 集 VOA Let's Learn English 不混在片库里，从「视听」进入单独的 VOA 美语。",
     points: ["片库按电影、美剧分开展示，可按片名或集号搜索", "进入一集后字幕逐句可点，跳到这一句的原声", "播放后可以单句循环，直到听清连读"],
     icon: ICONS.shows,
-    shot: "/landing/shows.png?v=20261215",
+    shot: `${SHOT}/shows.webp?v=${SHOT_V}`,
   },
   {
     id: "vocab",
@@ -76,7 +78,7 @@ const MODULES: Array<{
     lead: "4,527 条单词与词组（92 个主题分类）加 9,259 条覆盖 16 个生活场景的情境句子，全部以 100 分制标注难度，从你能学会的那一档开始。",
     points: ["今日待复习队列，按遗忘规律安排", "生词可回跳到原文出处，带着句子复习", "收藏、错题、学习报告集中管理"],
     icon: ICONS.word,
-    shot: "/landing/vocab.png?v=20261215",
+    shot: `${SHOT}/vocab.webp?v=${SHOT_V}`,
   },
   {
     id: "ai",
@@ -85,7 +87,7 @@ const MODULES: Array<{
     lead: "AI 根据你的能力水平、做过的题和错题，生成难度匹配的翻译与写作练习，并给出逐句批改反馈。",
     points: ["按你现在的水平出题，不会一上来就超纲", "提示默认关掉，可在设置里打开", "错题自动回来，对照批改看清每一处"],
     icon: ICONS.practice,
-    shot: "/landing/ai.png?v=20261215",
+    shot: `${SHOT}/ai.webp?v=${SHOT_V}`,
   },
 ];
 
@@ -140,7 +142,7 @@ function ProductShot({ src, alt, priority = false }: { src: string; alt: string;
     <div className="relative overflow-x-clip">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -inset-y-6 inset-x-0 sm:-inset-10 rounded-[40px] opacity-70 blur-2xl"
+        className="pointer-events-none absolute -inset-y-6 inset-x-0 sm:-inset-y-10 rounded-[40px] opacity-70 blur-2xl"
         style={{
           background:
             "radial-gradient(60% 60% at 70% 30%, var(--accent-soft-strong), transparent 70%), radial-gradient(50% 50% at 20% 80%, var(--accent-secondary-soft), transparent 70%)",
@@ -154,7 +156,7 @@ function ProductShot({ src, alt, priority = false }: { src: string; alt: string;
           boxShadow: "var(--shadow-book)",
         }}
       >
-        <img src={src} alt={alt} width={1440} height={900} className="block h-auto w-full" decoding="async" fetchPriority={priority ? "high" : "auto"} loading={priority ? "eager" : "lazy"} />
+        <img src={src} alt={alt} width={1100} height={688} className="block h-auto w-full" decoding="async" fetchPriority={priority ? "high" : "auto"} loading={priority ? "eager" : "lazy"} />
       </div>
     </div>
   );
@@ -178,16 +180,16 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
             <BrandLogo size={28} />
             <span className="text-[19px] font-semibold tracking-tight" style={{ fontFamily: "var(--font-serif)" }}>Cadence</span>
           </a>
-          <nav aria-label="页面导航" className="hidden md:flex items-center gap-1 text-[14px]">
+          <nav aria-label="页面导航" className="hidden lg:flex items-center gap-0.5 text-[13px] xl:gap-1 xl:text-[14px]">
             {[["#modules", "核心模块"], ["#loop", "学习闭环"], ["#downloads", "客户端下载"], ["#why", "为什么选 Cadence"], ["#faq", "常见问题"]].map(([href, label]) => (
-              <a key={href} href={href} className="rounded-lg px-3 py-2 transition-colors hover:opacity-80" style={{ color: "var(--text-secondary)" }}>{label}</a>
+              <a key={href} href={href} className="whitespace-nowrap rounded-lg px-2 py-2 transition-colors hover:opacity-80 xl:px-3" style={{ color: "var(--text-secondary)" }}>{label}</a>
             ))}
           </nav>
           <div className="flex items-center gap-2">
             <button type="button" onClick={onToggleTheme} aria-label="切换主题" className="inline-grid size-11 md:size-10 place-items-center rounded-xl cursor-pointer" style={{ background: "var(--bg-subtle)", color: "var(--text-secondary)" }}>
               {theme === "dark" ? ICONS.sun : ICONS.moon}
             </button>
-            <Link to={loginHref} className="inline-flex min-h-11 md:min-h-10 items-center rounded-xl px-4 text-[14px] font-semibold ui-btn-primary" style={{ background: "var(--accent-primary)", color: "var(--accent-on-primary)" }}>
+            <Link to={loginHref} className="inline-flex min-h-11 md:min-h-10 items-center whitespace-nowrap rounded-xl px-4 text-[14px] font-semibold ui-btn-primary" style={{ background: "var(--accent-primary)", color: "var(--accent-on-primary)" }}>
               立即登录
             </Link>
           </div>
@@ -223,7 +225,7 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
               ))}
             </ul>
           </div>
-          <ProductShot priority src="/landing/hero.png?v=20261215" alt="Cadence 小说精读：逐句正文，右侧有目录、双语、字号、双页、播放、练听写和沉浸" />
+          <ProductShot priority src={`${SHOT}/hero.webp?v=${SHOT_V}`} alt="Cadence 小说精读：逐句正文，右侧有目录、双语、字号、双页、播放、练听写和沉浸" />
         </section>
 
         <section aria-label="内容规模" className="border-y" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
