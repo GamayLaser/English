@@ -13,6 +13,7 @@ import { buildTheme } from "../theme/palette";
 import type { Theme } from "../types";
 import MinePage from "../pages/MinePage";
 import AppShell from "./AppShell";
+import ErrorBoundary from "../components/ErrorBoundary";
 import BrandLogo from "../components/ui/BrandLogo";
 import { setAiAuthenticated } from "../features/ai/chatRequest";
 import { setLearningUser } from "../features/learning/learningStore";
@@ -79,7 +80,16 @@ function NoAccessPage() {
 }
 
 function StorageGate({ ready }: { ready: boolean }) {
-  if (!ready) {
+  const [forceReady, setForceReady] = useState(false);
+  useEffect(() => {
+    if (ready) {
+      setForceReady(false);
+      return;
+    }
+    const timer = window.setTimeout(() => setForceReady(true), 12_000);
+    return () => window.clearTimeout(timer);
+  }, [ready]);
+  if (!ready && !forceReady) {
     return <div className="py-16 text-center text-sm" style={{ color: "var(--text-muted)" }}>正在打开学习记录…</div>;
   }
   return <Outlet />;
@@ -100,6 +110,15 @@ function ModuleGate({ user, enforce }: { user: UserProfile | null; enforce: bool
   const location = useLocation();
   if (enforce && user && !canAccessPath(user, location.pathname) && location.pathname !== "/admin") return <NoAccessPage />;
   return <Outlet />;
+}
+
+function RouteErrorBoundary({ children }: { children: ReactNode }) {
+  const location = useLocation();
+  return <ErrorBoundary resetKey={location.pathname}>{children}</ErrorBoundary>;
+}
+
+function BootRouter({ children }: { children: ReactNode }) {
+  return <BrowserRouter>{children}</BrowserRouter>;
 }
 
 export default function App() {
@@ -172,8 +191,21 @@ export default function App() {
       setCardsBaseUrl(health?.cardsCdnUrl || "");
       setAuthChecked(true);
       const namespace = resolvedUser?.id ?? "dev-user";
-      const mode = await activatePrivateWorkspaceStorage(namespace, { remoteSync });
-      if (active) { setLearningUser(remoteSync ? resolvedUser?.id ?? null : null); setStorageMode(mode); }
+      let mode: WorkspaceStorageMode = "local";
+      try {
+        mode = await activatePrivateWorkspaceStorage(namespace, { remoteSync });
+      } catch {
+        mode = "local";
+      }
+      if (active) {
+        setLearningUser(remoteSync ? resolvedUser?.id ?? null : null);
+        setStorageMode(mode);
+        try {
+          sessionStorage.removeItem("cadence:lazy-route-reload");
+        } catch {
+          /* ignore */
+        }
+      }
     })();
     return () => {
       active = false;
@@ -208,18 +240,20 @@ export default function App() {
   if (!authChecked) return <Splash />;
 
   return (
-    <BrowserRouter>
-      <AppRouter
-        theme={theme}
-        colors={colors}
-        user={user}
-        authRequired={authRequired}
-        storageMode={storageMode}
-        onAuthenticated={handleAuthenticated}
-        onLogout={handleLogout}
-        onToggleTheme={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
-      />
-    </BrowserRouter>
+    <BootRouter>
+      <RouteErrorBoundary>
+        <AppRouter
+          theme={theme}
+          colors={colors}
+          user={user}
+          authRequired={authRequired}
+          storageMode={storageMode}
+          onAuthenticated={handleAuthenticated}
+          onLogout={handleLogout}
+          onToggleTheme={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
+        />
+      </RouteErrorBoundary>
+    </BootRouter>
   );
 }
 

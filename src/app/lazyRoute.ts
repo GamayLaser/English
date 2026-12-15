@@ -1,7 +1,11 @@
 import { lazy, type ComponentType, type LazyExoticComponent } from "react";
 
-const CHUNK_RE =
-  /Loading chunk|dynamically imported module|Failed to fetch|Importing a module script failed|error loading/i;
+/** Match Vite / browser dynamic-import failures only (not generic fetch errors). */
+export function isChunkLoadError(message: string) {
+  return /Failed to fetch dynamically imported module|error loading dynamically imported module|Importing a module script failed|Loading chunk [\w-]+ failed/i.test(
+    message,
+  );
+}
 
 const RELOAD_FLAG = "cadence:lazy-route-reload";
 
@@ -13,10 +17,9 @@ async function importWithChunkRecovery<T extends { default: ComponentType<any> }
     return await importer();
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
-    if (typeof window !== "undefined" && CHUNK_RE.test(message) && !sessionStorage.getItem(RELOAD_FLAG)) {
+    if (typeof window !== "undefined" && isChunkLoadError(message) && !sessionStorage.getItem(RELOAD_FLAG)) {
       sessionStorage.setItem(RELOAD_FLAG, "1");
       window.location.reload();
-      return new Promise(() => {});
     }
     throw error;
   }

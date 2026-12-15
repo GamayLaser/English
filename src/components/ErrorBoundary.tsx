@@ -21,7 +21,7 @@ export default class ErrorBoundary extends Component<Props, State> {
 
   render() {
     if (!this.state.error) return this.props.children;
-    const chunkError = /Loading chunk|dynamically imported module|Failed to fetch|Importing a module script failed|error loading/i.test(
+    const chunkError = /Failed to fetch dynamically imported module|error loading dynamically imported module|Importing a module script failed|Loading chunk [\w-]+ failed/i.test(
       this.state.error.message,
     );
     return (
