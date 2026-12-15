@@ -94,7 +94,7 @@ export default function Modal({
         aria-modal="true"
         aria-labelledby={titleId}
         aria-label={label}
-        className={`relative max-h-[min(92vh,720px)] w-full overflow-y-auto rounded-t-2xl p-5 zen-card zen-modal sm:rounded-2xl sm:p-6 ${maxWidthClassName}`}
+        className={`relative max-h-[min(92vh,720px)] w-full overflow-x-hidden overflow-y-auto rounded-t-2xl p-5 zen-card zen-modal sm:rounded-2xl sm:p-6 ${maxWidthClassName}`}
       >
         {children}
       </section>

@@ -1,4 +1,4 @@
-import { blendDifficulty, estimateAbility, pickFocusTag, planTargetDifficulty, scoreTextDifficulty, tagsFromTranslationErrors, type AbilityProfile, type AbilitySample, type AdaptivePreference, type DifficultyPlan, type WeakTag, isWeakTag } from "@shared/adaptiveDifficulty";
+import { blendDifficulty, DEFAULT_ABILITY, estimateAbility, pickFocusTag, planTargetDifficulty, scoreTextDifficulty, tagsFromTranslationErrors, type AbilityProfile, type AbilitySample, type AdaptivePreference, type DifficultyPlan, type WeakTag, isWeakTag } from "@shared/adaptiveDifficulty";
 import type { AiGenerateExerciseRequest, ExerciseDirection, ExerciseType, GeneratedExercise } from "@shared/aiExercise";
 import { isGeneratedExercise } from "@shared/aiExercise";
 import type { LearningEvent } from "@shared/learning";
@@ -86,8 +86,11 @@ export function buildAbilitySamples(type: ExerciseType, history = loadAdaptiveHi
   return samples;
 }
 
+const TRANSLATION_ABILITY_PRIOR = 10;
+
 export function loadAbilityProfile(type: ExerciseType, now = Date.now()): AbilityProfile {
-  return estimateAbility(buildAbilitySamples(type), now);
+  const prior = type === "translation" ? TRANSLATION_ABILITY_PRIOR : DEFAULT_ABILITY;
+  return estimateAbility(buildAbilitySamples(type), now, prior);
 }
 
 export function buildGenerateRequest(type: ExerciseType, direction: ExerciseDirection, preference: AdaptivePreference, now = Date.now()): { request: AiGenerateExerciseRequest; profile: AbilityProfile; plan: DifficultyPlan } {

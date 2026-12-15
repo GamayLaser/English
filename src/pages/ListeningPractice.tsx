@@ -7,7 +7,7 @@ import { CATEGORIES } from "../features/americanEnglish/course";
 import { useCourseLesson } from "../features/americanEnglish/useCourse";
 import CourseAudio from "../features/americanEnglish/CourseAudio";
 import { dictationWords, stripDictationIntroText } from "../features/listening/dictationWords";
-import { EnglishButton, EnglishEmptyState, EnglishPageHeader } from "../components/english/EnglishUi";
+import { EnglishButton, EnglishEmptyState, EnglishPageHeader, EnglishSegmentedTabs } from "../components/english/EnglishUi";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { playBrowserSpeech, stopBrowserSpeech } from "../features/vocab/vocabStore";
@@ -282,7 +282,8 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
         c={c}
         title="听写"
         aside={
-          <div className="flex w-full sm:w-auto flex-wrap items-center gap-2">
+          <div className="flex w-full min-w-0 flex-col gap-2 lg:flex-row lg:items-center lg:justify-end">
+            <div className="flex min-w-0 flex-1 items-center gap-2">
             {articles.length > 1 && (
               <SelectDropdown
                 c={c}
@@ -291,7 +292,8 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                 searchable={articlePool.length > 6}
                 searchPlaceholder="搜索文章标题…"
                 align="right"
-                className="min-w-0 flex-1 sm:flex-none sm:min-w-[min(100%,280px)] sm:max-w-sm"
+                mobilePresentation="sheet"
+                className="min-w-0 flex-1 lg:max-w-sm"
                 options={articlePool.map((item) => ({
                   value: item.id,
                   keywords: item.title,
@@ -301,11 +303,12 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
                 onChange={(nextId) => setId(nextId)}
               />
             )}
-            <EnglishButton variant="secondary" c={c} className="text-xs sm:text-sm shrink-0" onClick={() => setSettingsOpen(true)}>
+            <EnglishButton variant="secondary" c={c} className="!h-10 shrink-0 whitespace-nowrap px-3 text-xs sm:text-sm" onClick={() => setSettingsOpen(true)}>
               设置
             </EnglishButton>
+            </div>
             {!article.courseId && (
-              <div className="flex w-full sm:w-auto items-center gap-2">
+              <div className="flex w-full items-center gap-2 lg:w-auto">
                 <AudioVisualizerBars active={playing} color={c.accent} />
                 <EnglishButton
                   variant={playing ? "danger" : "primary"}
@@ -354,41 +357,80 @@ export default function ListeningPractice({ c }: { c: ThemeColors }) {
           <h3 className="text-base font-semibold" style={{ color: c.fg }}>听写设置</h3>
           {articles.length > 1 && (
             <>
-              <SelectDropdown c={c} value={originFilter} ariaLabel="筛选听写来源" className="w-full"
-                options={[{ value: "all", label: "全部来源" }, { value: "american-english", label: "赖世雄" }, { value: "englishpod", label: "EnglishPod" }, ...(articles.some(item => item.source === "imported") ? [{ value: "imported", label: "导入材料" }] : [])]}
-                onChange={value => { setOriginFilter(value); setLevelFilter("all"); if (value !== "all" && listeningOrigin(article) !== value) { const next = articles.find(item => listeningOrigin(item) === value); if (next) setId(next.id); } }} />
-              <SelectDropdown
-                c={c}
-                value={levelFilter}
-                ariaLabel="筛选听写类别"
-                className="w-full"
-                options={
-                  originFilter === "englishpod"
-                    ? [{ value: "all", label: "全部 1-365" }, ...ENGLISHPOD_GROUP_OPTIONS]
-                    : LEVEL_OPTIONS.filter(option => option.value === "all" || originArticles.some(item => listeningCategory(item) === option.value))
-                }
-                onChange={(nextLevel) => {
-                  const typed = nextLevel as typeof levelFilter;
-                  setLevelFilter(typed);
-                  const matching = originArticles.filter((item) =>
-                    typed === "all" || (originFilter === "englishpod" ? englishPodGroupOf(item.id) === typed : listeningCategory(item) === typed),
-                  );
-                  if (matching.length && !matching.some((item) => item.id === article.id)) {
-                    const nextPending = matching.find((item) => !loadListeningProgress(item.id).evaluation);
-                    setId((nextPending ?? matching[0]).id);
-                  }
-                }}
-              />
+              <section className="space-y-2">
+                <p className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>听写来源</p>
+                <EnglishSegmentedTabs
+                  c={c}
+                  ariaLabel="筛选听写来源"
+                  value={originFilter}
+                  onChange={(value) => {
+                    setOriginFilter(value);
+                    setLevelFilter("all");
+                    if (value !== "all" && article && listeningOrigin(article) !== value) {
+                      const next = articles.find((item) => listeningOrigin(item) === value);
+                      if (next) setId(next.id);
+                    }
+                  }}
+                  tabs={[
+                    { id: "all", label: "全部" },
+                    { id: "american-english", label: "赖世雄" },
+                    { id: "englishpod", label: "EnglishPod" },
+                    ...(articles.some((item) => item.source === "imported") ? [{ id: "imported", label: "导入" }] : []),
+                  ]}
+                />
+              </section>
+              {originFilter === "englishpod" ? (
+                <SelectDropdown
+                  c={c}
+                  value={levelFilter}
+                  ariaLabel="筛选 EnglishPod 集数"
+                  className="w-full"
+                  searchable
+                  searchPlaceholder="搜索集数范围…"
+                  options={[{ value: "all", label: "全部 1-365" }, ...ENGLISHPOD_GROUP_OPTIONS]}
+                  onChange={(nextLevel) => {
+                    setLevelFilter(nextLevel);
+                    const matching = originArticles.filter((item) => nextLevel === "all" || englishPodGroupOf(item.id) === nextLevel);
+                    if (matching.length && article && !matching.some((item) => item.id === article.id)) {
+                      const nextPending = matching.find((item) => !loadListeningProgress(item.id).evaluation);
+                      setId((nextPending ?? matching[0]).id);
+                    }
+                  }}
+                />
+              ) : (
+                <section className="space-y-2">
+                  <p className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>难度类别</p>
+                  <EnglishSegmentedTabs
+                    c={c}
+                    ariaLabel="筛选听写类别"
+                    value={levelFilter}
+                    onChange={(nextLevel) => {
+                      setLevelFilter(nextLevel);
+                      const matching = originArticles.filter((item) => nextLevel === "all" || listeningCategory(item) === nextLevel);
+                      if (matching.length && article && !matching.some((item) => item.id === article.id)) {
+                        const nextPending = matching.find((item) => !loadListeningProgress(item.id).evaluation);
+                        setId((nextPending ?? matching[0]).id);
+                      }
+                    }}
+                    tabs={LEVEL_OPTIONS.filter((option) => option.value === "all" || originArticles.some((item) => listeningCategory(item) === option.value)).map((option) => ({
+                      id: option.value,
+                      label: option.value === "all" ? "全部" : option.label,
+                    }))}
+                  />
+                </section>
+              )}
             </>
           )}
-          <SelectDropdown
-            c={c}
-            value={dictationRate}
-            ariaLabel="播放倍速"
-            className="w-full"
-            options={[0.75, 1, 1.25, 1.5].map((rate) => ({ value: String(rate), label: `${rate}× 倍速` }))}
-            onChange={setDictationRate}
-          />
+          <section className="space-y-2">
+            <p className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>播放倍速</p>
+            <EnglishSegmentedTabs
+              c={c}
+              ariaLabel="播放倍速"
+              value={dictationRate}
+              onChange={setDictationRate}
+              tabs={[0.75, 1, 1.25, 1.5].map((rate) => ({ id: String(rate), label: `${rate}×` }))}
+            />
+          </section>
           <Button c={c} variant="primary" className="w-full min-h-11" onClick={() => setSettingsOpen(false)}>完成</Button>
         </div>
       </Modal>

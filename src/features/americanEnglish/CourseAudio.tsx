@@ -2,7 +2,7 @@ import { SleepButton } from "../media/SleepButton";
 import { watchSleepMedia, sleepAfterTrack, releaseSleepMedia } from "../media/sleepTimer";
 import { closeMini } from "../media/mobilePlayback";
 import { useEffect, useRef, useState } from "react";
-import { SelectDropdown } from "../../components/ui";
+import { EnglishSegmentedTabs } from "../../components/english/EnglishUi";
 import { EnglishButton } from "../../components/english/EnglishUi";
 import type { ThemeColors } from "../../types";
 import { resolveMediaUrl } from "../media/mediaUrl";
@@ -135,20 +135,15 @@ export default function CourseAudio({
         {playing ? "暂停" : !transcript && active >= 0 ? `重听第 ${active + 1} 句` : "播放原录音"}
       </EnglishButton>
       {showSpeedPicker && (
-        <SelectDropdown
+        <EnglishSegmentedTabs
           c={c}
-          value={playbackRate}
           ariaLabel="播放速度"
-          className="w-[72px] shrink-0"
-          buttonClassName="!h-10 md:!h-9 !rounded-xl !text-xs"
-          options={[0.75, 1, 1.25, 1.5].map((rate) => ({
-            value: String(rate),
-            label: `${rate}×`,
-          }))}
+          value={playbackRate}
           onChange={(nextRate) => {
             setPlaybackRate(nextRate);
             if (audioRef.current) audioRef.current.playbackRate = Number(nextRate);
           }}
+          tabs={[0.75, 1, 1.25, 1.5].map((rate) => ({ id: String(rate), label: `${rate}×` }))}
         />
       )}
       {!transcript ? (

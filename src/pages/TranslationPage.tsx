@@ -12,7 +12,7 @@ import type { VocabEntry } from "@shared/schemas";
 import { AutoAdvance, DiffFeedbackCard } from "../components/english/DiffFeedbackCard";
 import { EnglishPageHeader, EnglishSegmentedTabs } from "../components/english/EnglishUi";
 import { ERROR_LABELS } from "../components/english/RadarScoreCard";
-import { Button, Card, Modal, SelectDropdown, ZenCheckbox } from "../components/ui";
+import { Button, Card, Modal, ZenCheckbox } from "../components/ui";
 import { loadUserChunks } from "../features/chunks/chunksStore";
 import { loadAiSettings } from "../features/english/aiSettings";
 import { evaluateTranslation } from "../features/english/deepseekEvaluator";
@@ -20,6 +20,11 @@ import { recordSentenceAttempt } from "../features/english/learningStats";
 import { AUTO_ADVANCE_MS, shouldAutoAdvance, shouldFocusAnswerInput } from "../features/english/practiceFlow";
 import { createPracticeSet, createWrongBookSet, type PracticeDirectionMode } from "../features/english/practiceScheduler";
 import { loadSentenceLibrary } from "../features/english/sentenceLibrary";
+import {
+  buildTranslationQuestionBatch,
+  normalizeTranslationSourceFilter,
+  type TranslationSourceFilter,
+} from "../features/english/translationBatch";
 import {
   clearTranslationPracticeSession,
   loadSchedulerHistory,
@@ -32,13 +37,12 @@ import {
 } from "../features/english/storage";
 import { loadCategoryEntries, loadVocabProgress, saveVocabMastered } from "../features/vocab/vocabStore";
 import { workspaceStorage } from "../features/persistence/privateWorkspaceStore";
-import { hydrateLegacySentenceChunks, hydrateSentenceQuestions, toPracticeSentence } from "../features/vocab/sentenceTranslations";
+import { hydrateSentenceQuestions, toPracticeSentence } from "../features/vocab/sentenceTranslations";
 import type { Evaluation, PracticeQuestion, Sentence } from "../features/english/types";
 import type { ThemeColors } from "../types";
 
-type PracticeSourceFilter = "smart" | "chunks" | "random";
-
 const AI_QUESTION_PREFIX = "ai-";
+const TRANSLATION_PROMPT_TEXT_CLASS = "translation-prompt-text text-[32px] font-bold leading-snug tracking-tight sm:text-[36px]";
 
 function questionFromExercise(exercise: GeneratedExercise): PracticeQuestion {
   const zh2en = exercise.direction === "zh2en";
@@ -79,57 +83,25 @@ function resetLegacyTranslationStateOnce() {
   workspaceStorage.setItem(TRANSLATION_RESET_FLAG, "1");
 }
 
-function buildQuestionBatch(
-  directionMode: PracticeDirectionMode = "en2zh",
-  sourceFilter: PracticeSourceFilter = "smart",
-  sentencePool: Sentence[] = loadSentenceLibrary(),
-  sentenceEntries: VocabEntry[] = [],
-) {
-  const seen = loadSeenSentenceIds();
-  const hasZhPool = sentencePool.filter((s) => Boolean(s.zh?.trim()));
-  const basePool = directionMode === "en2zh" ? sentencePool : hasZhPool.length > 0 ? hasZhPool : loadSentenceLibrary();
-  const unseenPool = basePool.filter((s) => !seen.has(s.id));
-  const activePool = unseenPool.length >= 20 ? unseenPool : basePool;
-
-  const history = loadSchedulerHistory();
-  const baseQuestions = createPracticeSet({
-    library: activePool,
-    wrongBook: sourceFilter === "random" ? [] : loadWrongBook(),
-    ...history,
-    directionMode,
-  });
-
-  const chunkQuestions: PracticeQuestion[] = hydrateLegacySentenceChunks(loadUserChunks(), sentenceEntries)
-    .filter((ch) => !ch.mastered && ch.en.trim() && (directionMode === "en2zh" || ch.zh.trim()))
-    .slice(0, sourceFilter === "chunks" ? 20 : 3)
-    .map((ch, idx) => ({
-      sentence: { id: `chunk:${ch.id}`, en: ch.en, zh: ch.zh || ch.en, source: "imported" },
-      direction: directionMode === "en2zh" ? "en2zh" : directionMode === "mixed" && idx % 2 === 1 ? "en2zh" : "zh2en",
-      kind: "review" as const,
-      previousIssues: [],
-    }));
-
-  const questions =
-    sourceFilter === "chunks" && chunkQuestions.length > 0
-      ? chunkQuestions
-      : sourceFilter === "smart" && chunkQuestions.length > 0
-        ? [...chunkQuestions, ...baseQuestions.slice(0, Math.max(1, baseQuestions.length - chunkQuestions.length))]
-        : baseQuestions;
-
-  saveSchedulerHistory({
-    groupsCreated: history.groupsCreated + 1,
-    reviewsAssigned: history.reviewsAssigned + questions.filter((item) => item.kind === "review").length,
-  });
-  return questions;
-}
-
 function createSession(
   directionMode: PracticeDirectionMode = "en2zh",
-  sourceFilter: PracticeSourceFilter = "smart",
+  sourceFilter: TranslationSourceFilter = "wrongbook",
   sentencePool?: Sentence[],
   sentenceEntries: VocabEntry[] = [],
 ): TranslationPracticeSession {
-  return { questions: buildQuestionBatch(directionMode, sourceFilter, sentencePool, sentenceEntries), index: 0, answer: "", attempts: [], evaluation: null };
+  return {
+    questions: buildTranslationQuestionBatch(
+      directionMode,
+      sourceFilter,
+      sentencePool ?? loadSentenceLibrary(),
+      sentenceEntries,
+      loadSeenSentenceIds(),
+    ),
+    index: 0,
+    answer: "",
+    attempts: [],
+    evaluation: null,
+  };
 }
 
 function loadOrCreateSession(): TranslationPracticeSession {
@@ -137,7 +109,7 @@ function loadOrCreateSession(): TranslationPracticeSession {
   const session = loadTranslationPracticeSession();
   if (session && session.questions.length > 0 && session.index < session.questions.length) return session;
   clearTranslationPracticeSession();
-  return createSession("en2zh", "smart");
+  return createSession("en2zh", "wrongbook");
 }
 
 export default function TranslationPage({ c }: { c: ThemeColors }) {
@@ -152,7 +124,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const [directionMode, setDirectionMode] = useState<PracticeDirectionMode>("en2zh");
   const [showHint, setShowHint] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
-  const [sourceFilter, setSourceFilter] = useState<PracticeSourceFilter>("smart");
+  const [sourceFilter, setSourceFilter] = useState<TranslationSourceFilter>("wrongbook");
   const [sentencePool, setSentencePool] = useState<Sentence[]>(() => loadSentenceLibrary());
   const [sentenceEntries, setSentenceEntries] = useState<VocabEntry[]>([]);
   const answerInputRef = useRef<HTMLTextAreaElement>(null);
@@ -336,7 +308,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
       return;
     }
     if (index + 1 >= questions.length) {
-      const nextBatch = buildQuestionBatch(directionMode, sourceFilter, sentencePool, sentenceEntries);
+      const nextBatch = buildTranslationQuestionBatch(directionMode, sourceFilter, sentencePool, sentenceEntries, loadSeenSentenceIds());
       replacePractice({
         ...practice,
         questions: nextBatch,
@@ -387,9 +359,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         if (!shrunk) fullHeight = window.innerHeight;
         return;
       }
-      panel.dataset.keyboard = height < 260 && window.innerWidth >= 480 ? "wide" : "open";
-      panel.style.setProperty("--visible-height", height + "px");
-      panel.style.setProperty("--visible-top", (viewport?.offsetTop ?? 0) + "px");
+      panel.dataset.keyboard = "open";
     };
     const schedule = () => {
       cancelAnimationFrame(frame);
@@ -477,8 +447,12 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         )}
         <div ref={exerciseRef} className="translation-exercise flex min-w-0 flex-col gap-3 sm:gap-4">
         {/* 题面 */}
-        <Card c={c} data-testid="translation-prompt" className="translation-question sticky top-[env(safe-area-inset-top)] z-20 lg:top-[calc(56px+env(safe-area-inset-top))]">
-          <div className="flex min-h-[120px] sm:min-h-[168px] flex-col justify-center px-4 py-5 text-center sm:px-8 sm:py-10">
+        <Card
+          c={c}
+          data-testid="translation-prompt"
+          className={`translation-question ${evaluation ? "relative z-0" : "sticky top-[env(safe-area-inset-top)] z-20 lg:top-[calc(56px+env(safe-area-inset-top))]"}`}
+        >
+          <div className="flex flex-col justify-center px-4 py-5 text-center sm:px-8 sm:py-8">
             <div className="mb-2 flex flex-wrap items-center justify-center gap-2">
               <span className="text-xs font-semibold tracking-[0.14em]" style={{ color: c.accent }}>
                 {current.direction === "en2zh" ? "EN → ZH" : "ZH → EN"}
@@ -501,7 +475,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             </div>
             <p
               data-testid="translation-prompt-text"
-              className="mx-auto w-full break-words text-2xl font-bold leading-snug tracking-tight sm:text-3xl"
+              className={`mx-auto w-full break-words ${TRANSLATION_PROMPT_TEXT_CLASS}`}
               style={{ color: c.fg }}
             >
               {prompt}
@@ -513,7 +487,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         </Card>
 
         {/* 作答与反馈 */}
-        <div className="flex flex-col gap-3 sm:gap-4">
+        <div className={`flex flex-col gap-3 sm:gap-4 ${evaluation ? "relative z-10" : ""}`}>
           {!evaluation ? (
             <>
               <Card c={c} className="translation-entry overflow-hidden">
@@ -545,7 +519,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                       onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
                       onKeyDown={onAnswerKeyDown}
                       placeholder="在这里输入你的译文…"
-                      className="w-full resize-none overflow-hidden bg-transparent text-center text-2xl font-bold leading-snug tracking-tight sm:text-3xl outline-none placeholder:font-normal placeholder:opacity-45"
+                      className={`w-full resize-none overflow-hidden bg-transparent text-center outline-none placeholder:font-normal placeholder:opacity-45 ${TRANSLATION_PROMPT_TEXT_CLASS}`}
                       style={{ color: c.fg, caretColor: c.accent }}
                     />
                   </div>
@@ -576,7 +550,9 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
             </>
           ) : (
             <>
-              <DiffFeedbackCard c={c} answer={answer} evaluation={evaluation} />
+              <div className="translation-feedback-scroll">
+                <DiffFeedbackCard c={c} answer={answer} evaluation={evaluation} />
+              </div>
               {shouldAutoAdvance(evaluation.verdict) && !holdAdvance && !aiMode ? (
                 <AutoAdvance c={c} onStay={() => setHoldAdvance(true)} />
               ) : (
@@ -623,26 +599,22 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
               tabs={[{id:"ai",label:"AI 出题"},{id:"manual",label:"自选"}]}
               onChange={() => toggleAiMode()} />
             {!aiMode && (
-              <div className="pt-1">
-                <SelectDropdown
-                  c={c}
-                  value={sourceFilter}
-                  ariaLabel="选择语料来源"
-                  className="min-w-0 w-full"
-                  buttonClassName="!h-11 !min-h-0 !w-full !rounded-xl !text-sm"
-                  options={[
-                    { value: "smart", label: "每日推荐" },
-                    { value: "chunks", label: "专练收藏" },
-                    { value: "random", label: "随机刷句" },
-                  ]}
-                  onChange={(next) => {
-                    const s = next as PracticeSourceFilter;
-                    if (s === sourceFilter) return;
-                    setSourceFilter(s);
-                    switchSettings(directionMode, s);
-                  }}
-                />
-              </div>
+              <EnglishSegmentedTabs
+                c={c}
+                ariaLabel="语料来源"
+                value={sourceFilter}
+                onChange={(next) => {
+                  const s = normalizeTranslationSourceFilter(next);
+                  if (s === sourceFilter) return;
+                  setSourceFilter(s);
+                  switchSettings(directionMode, s);
+                }}
+                tabs={[
+                  { id: "wrongbook", label: "错题巩固" },
+                  { id: "chunks", label: "专练收藏" },
+                  { id: "adaptive", label: "自适应刷句" },
+                ]}
+              />
             )}
           </section>
 
