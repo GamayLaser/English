@@ -3,7 +3,7 @@ import { appUpdateClient } from "../features/native/appUpdate";
 import { useSyncExternalStore, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import { createPortal } from "react-dom";
-import { NavLink, Outlet, useLocation, useNavigation } from "react-router";
+import { NavLink, Outlet, useLocation } from "react-router";
 import ErrorBoundary from "../components/ErrorBoundary";
 import type { UserProfile } from "@shared/schemas";
 import { navigationFor, type NavItem } from "./navigation";
@@ -134,8 +134,6 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const [syncNotice, setSyncNotice] = useState("");
   const location = useLocation();
-  const navigation = useNavigation();
-  const routeLoading = navigation.state === "loading";
   const androidApp = isAndroidApp();
   const update = useSyncExternalStore(appUpdateClient.subscribe, appUpdateClient.getSnapshot);
   useEffect(() => {
@@ -332,15 +330,6 @@ export default function AppShell({ theme, colors: _colors, user, storageMode = "
           </div>
         </div>
       </header>
-
-      {routeLoading && (
-        <div
-          className="no-print pointer-events-none fixed inset-x-0 top-0 z-[90] h-0.5 origin-left animate-pulse"
-          style={{ background: "var(--accent-primary)", top: "max(0px, env(safe-area-inset-top))" }}
-          role="progressbar"
-          aria-label="页面加载中"
-        />
-      )}
 
       {syncNotice && storageMode === "remote" && (
         <div
