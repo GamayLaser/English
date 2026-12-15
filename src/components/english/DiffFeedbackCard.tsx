@@ -27,7 +27,17 @@ export function AutoAdvance({ c, onStay }: { c: ThemeColors; onStay: () => void 
   );
 }
 
-export function DiffFeedbackCard({ c, answer, evaluation }: { c: ThemeColors; answer: string; evaluation: Evaluation }) {
+export function DiffFeedbackCard({
+  c,
+  answer,
+  evaluation,
+  answerTextClassName = "text-[15px] font-medium leading-relaxed",
+}: {
+  c: ThemeColors;
+  answer: string;
+  evaluation: Evaluation;
+  answerTextClassName?: string;
+}) {
   const good = evaluation.verdict === "acceptable";
   const badgeColor = good ? c.success : c.danger;
   const dimScores = computeDimensionScores(evaluation);
@@ -70,7 +80,7 @@ export function DiffFeedbackCard({ c, answer, evaluation }: { c: ThemeColors; an
               你的表达
             </p>
             <p
-              className={`mt-1.5 text-[15px] font-medium leading-relaxed ${
+              className={`mt-1.5 break-words ${answerTextClassName} ${
                 !good ? "underline decoration-red-400/70 decoration-wavy underline-offset-4" : ""
               }`}
               style={{ color: "var(--text-primary)" }}

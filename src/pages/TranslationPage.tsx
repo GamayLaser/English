@@ -42,7 +42,8 @@ import type { Evaluation, PracticeQuestion, Sentence } from "../features/english
 import type { ThemeColors } from "../types";
 
 const AI_QUESTION_PREFIX = "ai-";
-const TRANSLATION_PROMPT_TEXT_CLASS = "translation-prompt-text text-[48px] font-bold leading-[1.28] tracking-tight sm:text-[56px]";
+const TRANSLATION_PROMPT_TEXT_CLASS = "translation-prompt-text text-[35px] font-bold leading-[1.32] tracking-tight sm:text-[35px]";
+const TRANSLATION_ANSWER_TEXT_CLASS = "translation-answer-text text-[30px] font-semibold leading-[1.35] tracking-tight sm:text-[30px]";
 
 function questionFromExercise(exercise: GeneratedExercise): PracticeQuestion {
   const zh2en = exercise.direction === "zh2en";
@@ -563,7 +564,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                       onChange={(event) => replacePractice({ ...practice, answer: event.target.value })}
                       onKeyDown={onAnswerKeyDown}
                       placeholder="在这里输入你的译文…"
-                      className={`w-full resize-none overflow-hidden bg-transparent text-center outline-none placeholder:font-normal placeholder:opacity-45 ${TRANSLATION_PROMPT_TEXT_CLASS}`}
+                      className={`w-full resize-none overflow-hidden bg-transparent text-center outline-none placeholder:font-normal placeholder:opacity-45 ${TRANSLATION_ANSWER_TEXT_CLASS}`}
                       style={{ color: c.fg, caretColor: c.accent }}
                     />
                   </div>
@@ -595,7 +596,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
           ) : (
             <>
               <div className="translation-feedback-scroll">
-                <DiffFeedbackCard c={c} answer={answer} evaluation={evaluation} />
+                <DiffFeedbackCard c={c} answer={answer} evaluation={evaluation} answerTextClassName={TRANSLATION_ANSWER_TEXT_CLASS} />
               </div>
               {shouldAutoAdvance(evaluation.verdict) && !holdAdvance && !aiMode ? (
                 <AutoAdvance c={c} onStay={() => setHoldAdvance(true)} />

@@ -21,8 +21,8 @@ const STATS: Array<{ value: string; unit: string; label: string; note: string }>
   { value: "4,527", unit: "条", label: "分级单词与词组", note: "92 个主题分类 · 另有 9,259 条情境句子" },
 ];
 
-const ANDROID_APK_URL = "https://riverains.top/api/app-updates/releases/Cadence-1.5.0.apk";
-const ANDROID_APK_VERSION = "1.5.0";
+const ANDROID_APK_URL = "https://riverains.top/api/app-updates/releases/Cadence-1.5.1.apk";
+const ANDROID_APK_VERSION = "1.5.1";
 const SHOT = "/landing";
 const SHOT_V = "20261215c";
 

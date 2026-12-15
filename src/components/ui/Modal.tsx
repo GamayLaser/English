@@ -10,15 +10,20 @@ export default function Modal({
   label,
   c,
   children,
-  maxWidthClassName = "max-w-lg",
+  maxWidthClassName = "sm:max-w-lg",
 }: {
   open: boolean;
   onClose: () => void;
   label: string;
   c: ThemeColors;
   children: ReactNode;
+  /** Max width on `sm` and up; mobile bottom sheet stays edge-to-edge. */
   maxWidthClassName?: string;
 }) {
+  const desktopMaxWidth =
+    maxWidthClassName.startsWith("max-w-") && !maxWidthClassName.startsWith("sm:")
+      ? maxWidthClassName.replace(/^max-w-/, "sm:max-w-")
+      : maxWidthClassName;
   void c;
   useCadenceDismiss(open, onClose);
   const titleId = useId();
@@ -94,7 +99,7 @@ export default function Modal({
         aria-modal="true"
         aria-labelledby={titleId}
         aria-label={label}
-        className={`relative max-h-[min(92vh,720px)] w-full overflow-x-hidden overflow-y-auto rounded-t-2xl p-5 zen-card zen-modal sm:rounded-2xl sm:p-6 ${maxWidthClassName}`}
+        className={`relative max-h-[min(92vh,720px)] w-full max-w-none overflow-x-hidden overflow-y-auto rounded-t-2xl rounded-b-none border-x-0 p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] zen-card zen-modal sm:rounded-2xl sm:border-x sm:p-6 ${desktopMaxWidth}`}
       >
         {children}
       </section>
