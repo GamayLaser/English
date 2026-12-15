@@ -1485,6 +1485,28 @@ input[type="number"]:not(.zen-number-input input)::-webkit-inner-spin-button {
 .translation-exercise .translation-feedback-scroll {
   scroll-margin-top: calc(env(safe-area-inset-top) + 12px);
 }
+.translation-exercise.is-docked {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--bg-canvas);
+  box-sizing: border-box;
+}
+.translation-exercise.is-docked .translation-question {
+  flex: 0 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+}
+.translation-exercise.is-docked .translation-answer-pane {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.translation-exercise.is-docked .translation-entry {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
 @media (max-width: 1023px), (pointer: coarse) {
   .translation-exercise[data-keyboard] .dismiss-keyboard { display: block; }
 }
