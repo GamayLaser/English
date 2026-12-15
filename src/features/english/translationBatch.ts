@@ -18,7 +18,7 @@ function shuffled<T>(items: T[]) {
   return copy;
 }
 
-function sentenceDifficulty(sentence: Sentence, entryMap: Map<string, VocabEntry>): number {
+export function sentenceDifficulty(sentence: Sentence, entryMap: Map<string, VocabEntry>): number {
   const scored = entryMap.get(sentence.id)?.difficultyScore;
   if (typeof scored === "number" && scored > 0) return scored;
   return scoreTextDifficulty(sentence.en || sentence.zh).score;
@@ -78,24 +78,20 @@ export function buildTranslationQuestionBatch(
     return createWrongBookSet(loadWrongBook(), directionMode).slice(0, PRACTICE_GROUP_SIZE);
   }
 
-  if (sourceFilter === "chunks") {
-    const chunkQuestions = hydrateLegacySentenceChunks(loadUserChunks(), sentenceEntries)
-      .filter((ch) => !ch.mastered && ch.en.trim() && (directionMode === "en2zh" || ch.zh.trim()))
-      .slice(0, PRACTICE_GROUP_SIZE)
-      .map((ch, idx) =>
-        directionOf(
-          { id: `chunk:${ch.id}`, en: ch.en, zh: ch.zh || ch.en, source: "imported" },
-          idx,
-          directionMode,
-          "review",
-          [],
-        ),
-      );
-    return chunkQuestions.length > 0 ? chunkQuestions : [];
-  }
-
   const profile = loadAbilityProfile("translation");
   const plan = planTargetDifficulty(profile, loadAdaptivePreference());
+
+  if (sourceFilter === "chunks") {
+    const chunkSentences = hydrateLegacySentenceChunks(loadUserChunks(), sentenceEntries)
+      .filter((ch) => !ch.mastered && ch.en.trim() && (directionMode === "en2zh" || ch.zh.trim()))
+      .map((ch) => ({ id: `chunk:${ch.id}`, en: ch.en, zh: ch.zh || ch.en, source: "imported" as const }));
+    if (!chunkSentences.length) return [];
+    const band = poolInDifficultyBand(chunkSentences, entryMap, plan.min, plan.max, Math.min(PRACTICE_GROUP_SIZE, chunkSentences.length));
+    return shuffled(band)
+      .slice(0, PRACTICE_GROUP_SIZE)
+      .map((sentence, index) => directionOf(sentence, index, directionMode, "review", []));
+  }
+
   const band = poolInDifficultyBand(activePool, entryMap, plan.min, plan.max, PRACTICE_GROUP_SIZE);
   return shuffled(band)
     .slice(0, PRACTICE_GROUP_SIZE)

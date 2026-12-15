@@ -7,11 +7,10 @@ import type { GeneratedExercise } from "@shared/aiExercise";
 import AdaptivePanel from "../features/adaptive/AdaptivePanel";
 import { buildGenerateRequest, loadAbilityProfile, loadAdaptivePreference, loadCurrentExercise, NEEDS_REVIEW_SCORE, recordAdaptiveAttempt, saveAdaptivePreference, saveCurrentExercise } from "../features/adaptive/adaptiveStore";
 import { requestAiExercise } from "../features/adaptive/aiExerciseClient";
-import { useSearchParams } from "react-router";
+import { Link, useSearchParams } from "react-router";
 import type { VocabEntry } from "@shared/schemas";
 import { AutoAdvance, DiffFeedbackCard } from "../components/english/DiffFeedbackCard";
-import { EnglishPageHeader, EnglishSegmentedTabs } from "../components/english/EnglishUi";
-import { ERROR_LABELS } from "../components/english/RadarScoreCard";
+import { EnglishButton, EnglishEmptyState, EnglishPageHeader, EnglishSegmentedTabs } from "../components/english/EnglishUi";
 import { Button, Card, Modal, ZenCheckbox } from "../components/ui";
 import { loadUserChunks } from "../features/chunks/chunksStore";
 import { loadAiSettings } from "../features/english/aiSettings";
@@ -23,6 +22,7 @@ import { loadSentenceLibrary } from "../features/english/sentenceLibrary";
 import {
   buildTranslationQuestionBatch,
   normalizeTranslationSourceFilter,
+  sentenceDifficulty,
   type TranslationSourceFilter,
 } from "../features/english/translationBatch";
 import {
@@ -42,7 +42,7 @@ import type { Evaluation, PracticeQuestion, Sentence } from "../features/english
 import type { ThemeColors } from "../types";
 
 const AI_QUESTION_PREFIX = "ai-";
-const TRANSLATION_PROMPT_TEXT_CLASS = "translation-prompt-text text-[32px] font-bold leading-snug tracking-tight sm:text-[36px]";
+const TRANSLATION_PROMPT_TEXT_CLASS = "translation-prompt-text text-[48px] font-bold leading-[1.28] tracking-tight sm:text-[56px]";
 
 function questionFromExercise(exercise: GeneratedExercise): PracticeQuestion {
   const zh2en = exercise.direction === "zh2en";
@@ -139,6 +139,11 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
   const aiProfile = useMemo(() => loadAbilityProfile("translation"), [aiMode, aiVersion]);
   const aiPlan = useMemo(() => planTargetDifficulty(aiProfile, aiPreference), [aiProfile, aiPreference]);
   const activeAiExercise = aiExercise && current?.sentence.id === AI_QUESTION_PREFIX + aiExercise.id ? aiExercise : null;
+  const entryMap = useMemo(() => new Map(sentenceEntries.map((entry) => [entry.id, entry])), [sentenceEntries]);
+  const currentDifficulty = useMemo(() => {
+    if (!current || activeAiExercise) return null;
+    return sentenceDifficulty(current.sentence, entryMap);
+  }, [current, activeAiExercise, entryMap]);
   useVisit("/practice", "翻译", "");
   useStudyActivity({ module: "translation", contentId: current?.sentence.id ?? "", title: current?.sentence.en ?? "", enabled: Boolean(answer.trim()) });
 
@@ -399,8 +404,28 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
     void submit();
   }
 
-  if (!current) return null;
-  const prompt = current.direction === "en2zh" ? current.sentence.en : current.sentence.zh;
+  const emptyPracticeHint =
+    sourceFilter === "chunks"
+      ? { title: "还没有可练的收藏", description: "在词卡、句子或阅读里先加入个人收藏，并确保未标记为已掌握；也可以改选「错题巩固」或「自适应刷句」。" }
+      : sourceFilter === "wrongbook"
+        ? { title: "错题本是空的", description: "提交需要改进的翻译后会自动收录；也可以先用「自适应刷句」按难度练句库。" }
+        : { title: "暂时没有合适的题目", description: "请稍后重试，或切换其他出题方式。" };
+
+  const settingsTrigger = (
+    <Button
+      type="button"
+      variant="secondary"
+      c={c}
+      aria-haspopup="dialog"
+      aria-expanded={settingsOpen}
+      onClick={() => setSettingsOpen(true)}
+      className="!h-9 !min-h-0 !rounded-xl !px-3 !text-xs font-semibold"
+    >
+      设置
+    </Button>
+  );
+
+  const prompt = current ? (current.direction === "en2zh" ? current.sentence.en : current.sentence.zh) : "";
 
   return (
     <div className="container-page flex flex-col gap-3 pb-8 sm:gap-4">
@@ -409,28 +434,47 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         title="翻译"
         aside={
           <div className="flex items-center gap-2">
-            <span
-              className="inline-flex h-9 items-center justify-center rounded-xl px-3 text-xs font-semibold zen-tnum"
-              style={{ background: c.inputBg, color: c.accent }}
-            >
-              已答 {attempts.length} 题
-            </span>
-            <Button
-              type="button"
-              variant="secondary"
-              c={c}
-              aria-haspopup="dialog"
-              aria-expanded={settingsOpen}
-              onClick={() => setSettingsOpen(true)}
-              className="!h-9 !min-h-0 !rounded-xl !px-3 !text-xs font-semibold"
-            >
-              设置
-            </Button>
+            {current && (
+              <span
+                className="inline-flex h-9 items-center justify-center rounded-xl px-3 text-xs font-semibold zen-tnum"
+                style={{ background: c.inputBg, color: c.accent }}
+              >
+                已答 {attempts.length} 题
+              </span>
+            )}
+            {settingsTrigger}
           </div>
         }
       />
 
-
+      {!current ? (
+        aiMode ? (
+          <AdaptivePanel
+            c={c}
+            profile={aiProfile}
+            plan={aiPlan}
+            preference={aiPreference}
+            exercise={activeAiExercise}
+            busy={aiBusy}
+            error={aiError}
+            onPreference={(value) => { setAiPreference(value); saveAdaptivePreference(value); }}
+            onGenerate={() => void generateAiQuestion()}
+          />
+        ) : (
+          <EnglishEmptyState
+            c={c}
+            title={emptyPracticeHint.title}
+            description={emptyPracticeHint.description}
+            action={
+              sourceFilter === "chunks" ? (
+                <Link to="/chunks">
+                  <EnglishButton c={c} variant="primary">去个人收藏</EnglishButton>
+                </Link>
+              ) : undefined
+            }
+          />
+        )
+      ) : (
       <div className="flex w-full flex-col gap-3 sm:gap-4">
         {aiMode && (
           <AdaptivePanel
@@ -467,9 +511,9 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                   AI · 难度 {activeAiExercise.difficulty}
                 </span>
               )}
-              {current.kind === "review" && current.previousIssues.length > 0 && (
-                <span className="truncate text-xs" style={{ color: c.fgMuted }}>
-                  · {current.previousIssues.map((item) => ERROR_LABELS[item.category]).join("、")}
+              {currentDifficulty != null && !activeAiExercise && (
+                <span className="rounded-md px-1.5 py-0.5 text-xs font-medium zen-tnum" style={{ background: c.accentDim, color: c.accent }}>
+                  难度 {currentDifficulty}
                 </span>
               )}
             </div>
@@ -502,7 +546,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                   </div>
                   <div
                     onClick={() => answerInputRef.current?.focus()}
-                    className="translation-field flex min-h-[124px] md:min-h-[148px] w-full cursor-text items-center justify-center rounded-2xl border px-5 py-4 transition-all focus-within:border-[var(--accent-primary)] focus-within:ring-2 focus-within:ring-[var(--accent-primary)]/20"
+                    className="translation-field flex min-h-[200px] md:min-h-[224px] w-full cursor-text items-center justify-center rounded-2xl border px-5 py-5 transition-all focus-within:border-[var(--accent-primary)] focus-within:ring-2 focus-within:ring-[var(--accent-primary)]/20"
                     style={{
                       background: c.bg,
                       borderColor: c.borderSub,
@@ -565,6 +609,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
         </div>
         </div>
       </div>
+      )}
 
       <Modal c={c} open={settingsOpen} onClose={() => setSettingsOpen(false)} label="翻译设置" maxWidthClassName="max-w-md">
         <div className="space-y-5">
