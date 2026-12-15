@@ -16,7 +16,8 @@ const STATS: Array<{ value: string; unit: string; label: string; note: string }>
   { value: "365", unit: "集", label: "EnglishPod", note: "对话 + 讲解双语字幕" },
   { value: "120", unit: "集", label: "精选双语播客", note: "句级时间轴点读" },
   { value: "364", unit: "课", label: "赖世雄美语", note: "从入门到进阶全套" },
-  { value: "111", unit: "部/集", label: "影视与 Let's Learn English", note: "82 集 VOA 课程 · 22 集美剧 · 7 部电影" },
+  { value: "29", unit: "部", label: "影视精听", note: "7 部电影在前 · 22 集美剧在后" },
+  { value: "82", unit: "集", label: "VOA 美语", note: "Let's Learn English，在视听里单独成页" },
   { value: "4,527", unit: "条", label: "分级单词与词组", note: "92 个主题分类 · 另有 9,259 条情境句子" },
 ];
 
@@ -37,7 +38,7 @@ const MODULES: Array<{
     tag: "分级小说精读",
     title: "一本一本，把原版书真正读完",
     lead: "6 册小说按难度一级一级往上走，专门给成人零基础一条能爬的坡。1,047 章原文和朗读对齐，读到哪听到哪，下次接着来。",
-    points: ["打开单句循环，点哪句就反复听哪句，想换句就点下一句", "沉浸模式只留正文和声音，适合长时间读和听", "同一章既能阅读，也能直接当听写材料"],
+    points: ["播放后可以单句循环，点哪句就反复听哪句", "右侧可切换双语、字号、双页和沉浸", "同一章既能阅读，也能直接去练听写"],
     icon: ICONS.reading,
     shot: "/landing/novel.png",
   },
@@ -46,7 +47,7 @@ const MODULES: Array<{
     tag: "EnglishPod & 双语播客",
     title: "听得懂的真实对话，才是你的英语",
     lead: "365 集 EnglishPod 与 120 集精选播客，每一句都有中英对照与时间轴，听不清的地方点一下就回放。",
-    points: ["对话与讲解分开练，先听懂再精学", "中文译文一键显隐，逼自己先用耳朵", "后台播放，通勤路上也能刷完一集"],
+    points: ["课文逐句点读，中文译文用「双语」开关", "播放后可以单句循环，听不清就停在这一句", "同一课可以直接去练听写"],
     icon: ICONS.podcasts,
     shot: "/landing/podcast.png",
   },
@@ -55,16 +56,16 @@ const MODULES: Array<{
     tag: "赖世雄美语",
     title: "经典系统课，按课推进不迷路",
     lead: "赖世雄美语 364 课，从入门、初级、中级到进阶，课程目录与学习进度一目了然。",
-    points: ["课文与音频同步，逐句点读", "已完成课程自动标记", "适合打基础与系统复习语法表达"],
+    points: ["课文与音频同步，逐句点读", "右侧同样有双语、字号、双页、播放和沉浸", "适合打基础与系统复习语法表达"],
     icon: ICONS.listening,
     shot: "/landing/lai.png",
   },
   {
     id: "shows",
-    tag: "美剧 / 电影 / Let's Learn English",
-    title: "看剧不再只是看字幕",
-    lead: "111 部/集影视内容配精确对齐的双语字幕：82 集 VOA Let's Learn English 课程、22 集美剧与 7 部经典电影。",
-    points: ["字幕逐句可点，跳到这一句的原声", "一句话反复听，直到听清每个连读", "生词带着剧情语境进入复习"],
+    tag: "影视精听",
+    title: "电影和美剧分开精听",
+    lead: "影视精听只收电影和美剧：7 部电影排在前面，22 集美剧排在后面。82 集 VOA Let's Learn English 不混在片库里，从「视听」进入单独的 VOA 美语。",
+    points: ["片库按电影、美剧分开展示，可按片名或集号搜索", "进入一集后字幕逐句可点，跳到这一句的原声", "播放后可以单句循环，直到听清连读"],
     icon: ICONS.shows,
     shot: "/landing/shows.png",
   },
@@ -134,9 +135,9 @@ function CheckIcon() {
   );
 }
 
-function ProductShot({ src, alt }: { src: string; alt: string }) {
+function ProductShot({ src, alt, priority = false }: { src: string; alt: string; priority?: boolean }) {
   return (
-    <div className="relative">
+    <div className="relative overflow-x-clip">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -inset-y-6 inset-x-0 sm:-inset-10 rounded-[40px] opacity-70 blur-2xl"
@@ -153,7 +154,7 @@ function ProductShot({ src, alt }: { src: string; alt: string }) {
           boxShadow: "var(--shadow-book)",
         }}
       >
-        <img src={src} alt={alt} width={960} height={720} className="block h-auto w-full" decoding="async" />
+        <img src={src} alt={alt} width={1440} height={900} className="block h-auto w-full" decoding="async" fetchPriority={priority ? "high" : "auto"} loading={priority ? "eager" : "lazy"} />
       </div>
     </div>
   );
@@ -222,13 +223,13 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
               ))}
             </ul>
           </div>
-          <ProductShot src="/landing/hero.png" alt="Cadence 精读界面截图：双语字幕、单句循环与右侧操作栏" />
+          <ProductShot priority src="/landing/hero.png" alt="Cadence 小说精读：逐句正文，右侧有目录、双语、字号、双页、播放、练听写和沉浸" />
         </section>
 
         <section aria-label="内容规模" className="border-y" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
           <div className="mx-auto max-w-[1180px] px-4 sm:px-6 py-10 sm:py-12">
             <p className="text-center text-[13px]" style={{ color: "var(--text-muted)" }}>平台现有学习内容（按实际收录统计）</p>
-            <dl className="mt-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-x-4 gap-y-7">
+            <dl className="mt-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-7">
               {STATS.map((s) => (
                 <div key={s.label} className="text-center lg:text-left">
                   <dt className="sr-only">{s.label}</dt>
@@ -268,7 +269,7 @@ export default function LandingPage({ theme, onToggleTheme }: { theme: Theme; on
 
         <section id="modules" className="scroll-mt-20 border-t" style={{ borderColor: "var(--border-subtle)", background: "var(--bg-surface)" }}>
           <div className="mx-auto max-w-[1180px] px-4 sm:px-6 py-16 sm:py-24">
-            <SectionHeading eyebrow="核心模块" title="六大模块，覆盖从输入到输出的每一步" lead="同一套精学交互贯穿所有内容：句级时间轴、即点即查、右侧快捷操作栏、进度与生词全局同步。" />
+            <SectionHeading eyebrow="核心模块" title="六大模块，覆盖从输入到输出的每一步" lead="视听里小说、播客、课程、影视和 VOA 分开进入。阅读页右侧是目录、双语、字号、双页、播放、练听写和沉浸；开始播放后才能单句循环。" />
             <div className="mt-8">
               <ChoiceTabs ariaLabel="核心模块" value={module.id} onChange={id=>setActiveModule(id as typeof activeModule)}
                 tabs={MODULES.map(m=>({id:m.id, label:<>{m.icon}{m.tag}</>}))} />
