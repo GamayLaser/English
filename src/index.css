@@ -1471,41 +1471,64 @@ input[type="number"]:not(.zen-number-input input)::-webkit-inner-spin-button {
 @media (max-width:1023px), (pointer:coarse) {
   .translation-exercise[data-keyboard] {
     position:fixed; inset-inline:0; top:var(--visible-top); height:var(--visible-height);
-    z-index:55; gap:6px; padding:calc(6px + env(safe-area-inset-top)) 10px 4px;
-    background:var(--bg-canvas); overscroll-behavior:contain; justify-content:flex-start;
+    z-index:55; gap:8px; padding:calc(8px + env(safe-area-inset-top)) 12px 8px;
+    background:var(--bg-canvas); overscroll-behavior:contain;
   }
-  .translation-exercise[data-keyboard] .translation-question {
-    position: static;
-    flex: 1 1 auto;
-    min-height: 0;
-    max-height: min(54dvh, 58%);
-    overscroll-behavior: contain;
-  }
-  .translation-exercise[data-keyboard] .translation-question > div {
-    min-height: min(140px, 28dvh);
-  }
+  .translation-exercise[data-keyboard] .translation-question,
   .translation-exercise[data-keyboard] > div:last-child {
-    flex: none;
+    flex: 1 1 0;
     min-height: 0;
-    min-width: 0;
-    margin-top: auto;
+    max-height: none;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .translation-exercise[data-keyboard] .translation-question { position: static; overscroll-behavior: contain; }
+  .translation-exercise[data-keyboard] .translation-question > div {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1rem 1.25rem;
+  }
+  .translation-exercise[data-keyboard] [data-testid="translation-prompt-text"] {
+    width: auto;
+    max-width: 12em;
+    margin-inline: auto;
+    text-align: center;
+  }
+  .translation-exercise[data-keyboard] .translation-entry {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
   }
   .translation-exercise[data-keyboard] .dismiss-keyboard { display: block; }
   .translation-exercise[data-keyboard] .translation-entry > div > div:first-child { display: none; }
   .translation-exercise[data-keyboard] .translation-entry > div {
-    padding-top: 0.5rem;
-    padding-bottom: 0.5rem;
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 0.75rem 1rem;
   }
   .translation-exercise[data-keyboard] .translation-field {
-    min-height: 9rem;
-    flex: none;
-    padding: 0.875rem 1rem;
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1rem;
     transition: none;
   }
   .translation-exercise[data-keyboard] textarea {
-    max-height: 10.5rem;
+    width: min(100%, 12em);
+    max-height: 100%;
+    margin-inline: auto;
+    text-align: center;
     overflow-y: auto;
   }
-  .translation-exercise[data-keyboard="wide"] { flex-direction: row; align-items: flex-start; }
-  .translation-exercise[data-keyboard="wide"] .translation-question { flex: 1; max-height: 100%; }
+  .translation-exercise[data-keyboard="wide"] { flex-direction: row; align-items: stretch; }
+  .translation-exercise[data-keyboard="wide"] .translation-question { flex: 1; max-height: none; }
 }
