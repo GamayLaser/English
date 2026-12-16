@@ -1511,7 +1511,7 @@ body:has(.translation-exercise.is-docked) {
   overflow-y: auto;
   overscroll-behavior: contain;
 }
-.is-docked .translation-question-body { padding: 10px 12px; }
+.is-docked .translation-question-body { padding: 25px 12px; }
 .is-docked .translation-prompt-text { font-size: clamp(18px, 5.8cqh, 24px); }
 .is-docked .translation-answer-pane,
 .is-docked .translation-entry {
@@ -1542,7 +1542,7 @@ body:has(.translation-exercise.is-docked) {
 @container (height < 360px) {
   .translation-label { display: none; }
   .is-docked .translation-editor { padding: 6px; }
-  .is-docked .translation-question-body { padding: 5px 8px; }
+  .is-docked .translation-question-body { padding: 20px 8px; }
   .translation-question-body > div { margin-bottom: 3px; }
   .translation-actions button { min-height: 36px; }
 }
