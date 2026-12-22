@@ -35,7 +35,7 @@
       "id": "englishpod-dialogue-0158-004",
       "text": "Your neighbor is crazy.",
       "startSec": 11.5,
-      "endSec": 13.0,
+      "endSec": 13,
       "zh": "你的邻居疯了。"
     },
     {
@@ -77,7 +77,7 @@
       "id": "englishpod-dialogue-0158-010",
       "text": "I thought it was just like any other day, except for the fact that people visit the cemetery and remember their loved ones.",
       "startSec": 25.34,
-      "endSec": 31.0,
+      "endSec": 31,
       "zh": "我以为它和其他日子没什么不同，除了人们会去墓地缅怀亲人。"
     },
     {
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0158-013",
-      "text": "In Mexico, for example, it's common to see people building private altars honoring the deceased,",
+      "text": "In Mexico, for example, it's common to see people building private altars honoring the deceased,.",
       "startSec": 36.14,
       "endSec": 40.82,
       "zh": "例如在墨西哥，人们通常会搭建私人祭坛来纪念逝者，"

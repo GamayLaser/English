@@ -49,7 +49,7 @@
       "id": "englishpod-dialogue-0260-006",
       "text": "You want to come?",
       "startSec": 14.35,
-      "endSec": 15.0,
+      "endSec": 15,
       "zh": "你想来吗？"
     },
     {
@@ -76,7 +76,7 @@
     {
       "id": "englishpod-dialogue-0260-010",
       "text": "Yeah, it will be fun.",
-      "startSec": 21.0,
+      "startSec": 21,
       "endSec": 22.16,
       "zh": "是啊，会很好玩的。"
     },
@@ -97,7 +97,7 @@
     {
       "id": "englishpod-dialogue-0260-013",
       "text": "They have big targets at the range that we could use to practice and improve your aim.",
-      "startSec": 28.0,
+      "startSec": 28,
       "endSec": 31.46,
       "zh": "射击场里有大靶子，我们可以用来练习，提高你的准头。"
     },
@@ -110,7 +110,7 @@
     },
     {
       "id": "englishpod-dialogue-0260-015",
-      "text": "Maybe I can also have a try at other weapons like a machine gun, or a shotgun, maybe even a rocket launcher, or an anti-tank missile,",
+      "text": "Maybe I can also have a try at other weapons like a machine gun, or a shotgun, maybe even a rocket launcher, or an anti-tank missile,.",
       "startSec": 33.88,
       "endSec": 41.84,
       "zh": "也许我还能试试其他武器，比如机关枪、霰弹枪，甚至火箭筒或反坦克导弹，"
@@ -140,7 +140,7 @@
       "id": "englishpod-dialogue-0260-019",
       "text": "These weapons are not toys, and you must first learn how to handle them properly.",
       "startSec": 48.48,
-      "endSec": 52.0,
+      "endSec": 52,
       "zh": "这些武器不是玩具，你必须先学会如何正确使用它们。"
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "id": "englishpod-dialogue-0260-022",
-      "text": "Always make sure there isn't anything in the chamber and never put your finger to the trigger unless you are ready to shoot Wow, I didn't know it always looks so cool and easy in the movies The reality is different, you know running and",
+      "text": "Always make sure there isn't anything in the chamber and never put your finger to the trigger unless you are ready to shoot Wow, I didn't know it always looks so cool and easy in the movies The reality is different, you know running and.",
       "startSec": 59.67,
       "endSec": 72.62,
       "zh": "一定要确保枪膛里没有子弹，而且除非准备射击，否则手指绝不能放在扳机上。哇，我不知道，电影里看起来总是那么酷、那么容易。现实可不一样，你知道吗，奔跑中射击比电影里难多了。"

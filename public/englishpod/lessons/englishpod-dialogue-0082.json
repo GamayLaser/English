@@ -119,7 +119,7 @@
       "id": "englishpod-dialogue-0082-016",
       "text": "Officer!",
       "startSec": 34.64,
-      "endSec": 35.0,
+      "endSec": 35,
       "zh": "警官！"
     },
     {
@@ -243,7 +243,7 @@
     },
     {
       "id": "englishpod-dialogue-0082-034",
-      "text": "AHHHHH!!!!",
+      "text": "AHHHH!",
       "startSec": 89.44,
       "endSec": 90.32,
       "zh": "啊！！！"

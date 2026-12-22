@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0120-012",
-      "text": "In the blue corner, winging at 220 pounds,",
+      "text": "In the blue corner, winging at 220 pounds,.",
       "startSec": 43.76,
       "endSec": 48.7,
       "zh": "在蓝色角落，体重220磅，"
@@ -111,7 +111,7 @@
     {
       "id": "englishpod-dialogue-0120-015",
       "text": "Weighing 218 pounds, and with a record of 47 wins and 37 knockouts, the undefeated, undisputed heavyweight champion of the world, the Italian stallion, Rocky Balboa!",
-      "startSec": 63.0,
+      "startSec": 63,
       "endSec": 80.06,
       "zh": "体重218磅，战绩47胜37次击倒，不败的、无可争议的世界重量级冠军，意大利种马，洛奇·巴尔博亚！"
     },
@@ -119,14 +119,14 @@
       "id": "englishpod-dialogue-0120-016",
       "text": "There's the bell, and this fight is underway.",
       "startSec": 84.12,
-      "endSec": 87.0,
+      "endSec": 87,
       "zh": "铃声响了，比赛开始了。"
     },
     {
       "id": "englishpod-dialogue-0120-017",
       "text": "Apollo quickly attacks Rocky with quick, strong jabs.",
       "startSec": 87.6,
-      "endSec": 90.0,
+      "endSec": 90,
       "zh": "阿波罗迅速用快速有力的刺拳攻击洛奇。"
     },
     {

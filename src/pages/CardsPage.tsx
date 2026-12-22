@@ -399,7 +399,7 @@ const SentenceCardItem = memo(function SentenceCardItem({
       <div className="sentence-tools">
         <DifficultyBadge score={item.difficultyScore} />
         <span
-          className="rounded-md px-1.5 py-0.5 text-[11px] font-medium tabular-nums shrink-0"
+          className="rounded-md px-1.5 py-0.5 text-xs font-medium tabular-nums shrink-0"
           style={{
             background: attemptCount > 0 ? "var(--accent-dim)" : "var(--input-bg, rgba(128,128,128,0.12))",
             color: attemptCount > 0 ? "var(--accent-primary)" : "var(--fg-muted)",

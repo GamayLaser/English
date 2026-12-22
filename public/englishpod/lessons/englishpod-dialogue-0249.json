@@ -56,7 +56,7 @@
       "id": "englishpod-dialogue-0249-007",
       "text": "Bread.",
       "startSec": 18.7,
-      "endSec": 19.0,
+      "endSec": 19,
       "zh": "面包。"
     },
     {
@@ -146,7 +146,7 @@
     {
       "id": "englishpod-dialogue-0249-020",
       "text": "You can't go wrong with them.",
-      "startSec": 72.0,
+      "startSec": 72,
       "endSec": 73.18,
       "zh": "选这些准没错。"
     },
@@ -180,7 +180,7 @@
     },
     {
       "id": "englishpod-dialogue-0249-025",
-      "text": "That's all the time we have for today, but join us next time where we'll be going over how to make the perfect lasagna till next time",
+      "text": "That's all the time we have for today, but join us next time where we'll be going over how to make the perfect lasagna till next time.",
       "startSec": 106.39,
       "endSec": 112.97,
       "zh": "今天的时间就到这里，但下次请继续收听，我们会讲解如何做出完美的千层面，下次见。"

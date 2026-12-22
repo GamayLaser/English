@@ -20,7 +20,7 @@
     {
       "id": "englishpod-dialogue-0096-002",
       "text": "Hey man, I really like your pad.",
-      "startSec": 8.0,
+      "startSec": 8,
       "endSec": 10.22,
       "zh": "嘿，哥们儿，我真的很喜欢你的住处。"
     },
@@ -28,7 +28,7 @@
       "id": "englishpod-dialogue-0096-003",
       "text": "Those lava lamps are far out.",
       "startSec": 10.28,
-      "endSec": 12.0,
+      "endSec": 12,
       "zh": "那些熔岩灯太酷了。"
     },
     {
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0096-013",
-      "text": "Don't worry about me brother,",
+      "text": "Don't worry about me brother,.",
       "startSec": 32.425,
       "endSec": 34.07,
       "zh": "别担心我，兄弟，"

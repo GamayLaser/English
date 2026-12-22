@@ -6,7 +6,6 @@ import {
   PodcastActiveFilterChips,
   PodcastDesktopStatusChips,
   PodcastMobileFilterSheet,
-  PodcastSeriesDropdown,
 } from "../components/podcasts/PodcastHubFilters";
 import { sleepAfterTrack, setSleepTimer } from "../features/media/sleepTimer";
 import { useReadingStyle, useReaderPosition } from "../features/reading/readingOptions";
@@ -94,7 +93,7 @@ function formatAudioClock(sec: number): string {
 }
 
 export default function PodcastsPage({ c }: { c: ThemeColors }) {
-  const [playbackParams] = useSearchParams();
+  const [playbackParams, setPlaybackParams] = useSearchParams();
   const { key: routeKey } = useLocation();
   const routeRequest = useMemo(() => new PlaybackRouteRequest(), [routeKey]);
   const routeQuery = playbackParams.toString();
@@ -455,8 +454,16 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     const meta = routeRequest.take(routeQuery, episodes);
-    if (meta) { setViewMode("player"); void openEpisode(meta, false); }
-  }, [routeRequest, routeQuery, episodes, openEpisode]);
+    if (meta) { setViewMode("player"); void openEpisode(meta, false); return; }
+    const epParam = playbackParams.get("ep");
+    if (epParam && episodes.length > 0 && viewMode === "hub") {
+      const target = episodes.find((e) => e.id === epParam);
+      if (target) {
+        setViewMode("player");
+        void openEpisode(target, false);
+      }
+    }
+  }, [routeRequest, routeQuery, episodes, openEpisode, playbackParams, viewMode]);
   useMobileDetail(viewMode === "player");
   useVisit("/podcasts", viewMode === "player" ? episode?.title ?? "" : "", episode?.id);
   useListPosition("podcasts", viewMode === "hub" && !loading);
@@ -521,6 +528,11 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     setToolsDrawerOpen(false);
     setImmersive(false);
     setViewMode("hub");
+    if (playbackParams.has("ep")) {
+      const next = new URLSearchParams(playbackParams);
+      next.delete("ep");
+      setPlaybackParams(next, { replace: true });
+    }
   }
 
   function closeAudioPlayback() {
@@ -773,9 +785,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
 
   if (viewMode === "hub") {
     const dailyPool = episodes.filter((ep) => !ep.id.startsWith("englishpod-"));
-    const epPool = episodes.filter((ep) => ep.id.startsWith("englishpod-"));
-    const seriesPool =
-      hubSeries === "daily" ? dailyPool : hubSeries === "englishpod" ? epPool : episodes;
+    const seriesPool = dailyPool;
     const q = searchText(hubQuery).replace(/^#/, "");
     const filteredEpisodes = seriesPool.filter((ep) => {
       if (hubStatus === "done" && !completedIds.has(ep.id)) return false;
@@ -789,32 +799,33 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
     const visibleEpisodes = filteredEpisodes.slice(0, hubLimit);
     const resetPodcastHubFilters = () => {
       setHubQuery("");
-      setHubSeries("all");
+      setHubSeries("daily");
       setHubStatus("all");
       setHubLimit(60);
       setPodcastMobileFilterOpen(false);
     };
     const bumpPodcastHubLimit = () => setHubLimit(60);
+    const resumeMeta = selectedMeta && !selectedMeta.id.startsWith("englishpod-") ? selectedMeta : dailyPool[0] ?? null;
 
     return (
       <div className="container-page space-y-3 pb-8 zen-page-enter">
         <EnglishPageHeader
           c={c}
-          title="英语播客" aside={<span className="text-sm text-muted-fg">{episodes.length} 期</span>}
+          title="英语播客" aside={<span className="text-sm text-muted-fg">{dailyPool.length} 期</span>}
         />
 
-        {selectedMeta && (
+        {resumeMeta && (
           <Card c={c} hover className="p-3.5 sm:p-4">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div className="min-w-0">
                 <div className="flex items-center gap-2 text-xs font-semibold" style={{ color: c.accent }}>
                   <span>上次收听</span>
                   <span className="zen-tnum opacity-80">
-                    {selectedMeta.id.startsWith("englishpod-") ? "EnglishPod" : "日常英语"} · #{String(selectedMeta.number).padStart(3, "0")}
+                    日常英语 · #{String(resumeMeta.number).padStart(3, "0")}
                   </span>
                 </div>
                 <p className="mt-0.5 text-sm sm:text-base font-semibold truncate" style={{ color: c.fg }} lang="en">
-                  {selectedMeta.title}
+                  {resumeMeta.title}
                 </p>
               </div>
               <EnglishButton
@@ -822,8 +833,10 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                 variant="primary"
                 className="shrink-0"
                 onClick={() => {
-                  resumeAtRef.current = loadPlaybackPosition(`podcast:${selectedMeta.id}`);
+                  resumeAtRef.current = loadPlaybackPosition(`podcast:${resumeMeta.id}`);
+                  setPlaybackParams({ ep: resumeMeta.id }, { replace: true });
                   setViewMode("player");
+                  void openEpisode(resumeMeta, false);
                 }}
               >
                 继续收听 →
@@ -845,18 +858,8 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               searchPlaceholder="搜索期号或标题"
               query={hubQuery}
               onQueryChange={(val) => { setHubQuery(val); bumpPodcastHubLimit(); }}
-              searchAside={(
-                <PodcastSeriesDropdown
-                  c={c}
-                  series={hubSeries}
-                  total={episodes.length}
-                  dailyCount={dailyPool.length}
-                  epCount={epPool.length}
-                  onSeries={(id) => { setHubSeries(id); bumpPodcastHubLimit(); }}
-                />
-              )}
               count={filteredEpisodes.length}
-              countUnit="集"
+              countUnit="期"
               desktopFilters={(
                 <PodcastDesktopStatusChips
                   c={c}
@@ -905,7 +908,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
                     const isCurrent = selectedMeta?.id === ep.id;
                     const done = completedIds.has(ep.id);
                     return <button key={ep.id} type="button"
-                      onClick={() => { setViewMode("player"); void openEpisode(ep, false); }}
+                      onClick={() => { setPlaybackParams({ ep: ep.id }, { replace: true }); setViewMode("player"); void openEpisode(ep, false); }}
                       className="flex w-full items-center gap-3 px-1 py-3 text-left hover:bg-info-dim">
                       <span className={`grid size-10 shrink-0 place-items-center rounded-xl text-[13px] font-medium tabular-nums ${isCurrent ? "bg-accent text-[var(--accent-on-primary)]" : "bg-info-dim text-accent"}`}>
                         {done ? <CheckIcon size={16}/> : String(ep.number).padStart(3,"0")}

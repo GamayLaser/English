@@ -382,11 +382,14 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
 
   useEffect(() => {
     if (!isPlaying) return;
-    const timer = window.setInterval(() => {
+    let rafId = 0;
+    const tick = () => {
       const el = audioRef.current;
       if (el && !document.hidden) onTimeRef.current(el.currentTime);
-    }, loopSentence ? 40 : 100);
-    return () => window.clearInterval(timer);
+      rafId = window.requestAnimationFrame(tick);
+    };
+    rafId = window.requestAnimationFrame(tick);
+    return () => window.cancelAnimationFrame(rafId);
   }, [isPlaying, cues, loopSentence, lockedCue]);
 
   useBackgroundMedia({
@@ -477,6 +480,15 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
           <div className="py-16 text-center text-sm" style={{ color: c.fgMuted }}>{error || "正在加载文章…"}</div>
         ) : (
           <div className="space-y-3.5 sm:space-y-4">
+          {!loading && articles.length === 0 ? (
+            <Card c={c} className="py-16 text-center space-y-2">
+              <p className="text-base font-semibold" style={{ color: c.fg }}>每日文章即将上线</p>
+              <p className="text-sm" style={{ color: c.fgMuted }}>
+                {error || "当前暂无已发布文章，发布后将在此显示全部检索与难度筛选。"}
+              </p>
+            </Card>
+          ) : (
+            <>
             <LibraryHubChrome
               c={c}
               searchLabel="搜索文章"
@@ -547,7 +559,7 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
             />
             {filtered.length === 0 ? (
               <Card c={c} className="py-14 text-center">
-                <p className="text-sm" style={{ color: c.fgMuted }}>{error || (articles.length ? "没有匹配的文章" : "暂无已发布文章")}</p>
+                <p className="text-sm" style={{ color: c.fgMuted }}>{error || "没有匹配的文章"}</p>
               </Card>
             ) : (
               <>
@@ -589,6 +601,8 @@ export default function ArticlesPage({ c }: { c: ThemeColors }) {
                 <EnglishLoadMore c={c} shown={visible.length} total={filtered.length} onMore={() => setHubLimit((prev) => prev + 60)} />
               </>
             )}
+            </>
+          )}
           </div>
         )}
       </div>

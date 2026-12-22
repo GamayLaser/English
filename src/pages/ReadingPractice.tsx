@@ -1071,6 +1071,11 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
                 >
                   <span className="w-3 shrink-0 text-xs" style={{ color: c.fgMuted }}>{open ? "▾" : "▸"}</span>
                   <span className="min-w-0 flex-1 truncate">{volume.name}</span>
+                  {volume.id === "vol-4" && (
+                    <span className="shrink-0 rounded px-1.5 py-0.5 text-[11px] font-medium" style={{ background: c.inputBg, color: c.fgMuted }}>
+                      纯文本
+                    </span>
+                  )}
                   <span className="shrink-0 text-xs zen-tnum" style={{ color: c.fgMuted }}>{volume.chapters.length}</span>
                 </button>
                 {open && (

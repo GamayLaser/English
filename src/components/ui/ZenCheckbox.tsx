@@ -20,7 +20,7 @@ export function ZenCheckbox({
       aria-label={ariaLabel}
       disabled={disabled}
       onClick={() => onChange(!checked)}
-      className={`grid size-5 shrink-0 place-items-center rounded-md border transition-colors cursor-pointer disabled:cursor-not-allowed disabled:opacity-45 ${className}`}
+      className={`relative grid size-5 shrink-0 place-items-center rounded-md border transition-colors cursor-pointer disabled:cursor-not-allowed disabled:opacity-45 after:content-[''] after:absolute after:-inset-2 ${className}`}
       style={{
         borderColor: checked ? "var(--accent-primary)" : "var(--border-strong)",
         background: checked ? "var(--accent-primary)" : "var(--bg-subtle)",

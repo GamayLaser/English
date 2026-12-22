@@ -9,17 +9,59 @@
   "cues": [
     {
       "id": "beginner-025-001",
-      "text": "lesson 25 my father my father does the same thing every morning he gets up at six o'clock he washes brushes his teeth and combs his hair then he puts on his clothes and eats breakfast at 630 he listens to the news on",
+      "text": "Lesson 25. My Father.",
       "startSec": 1.18,
-      "endSec": 21.78,
-      "zh": "第二十五课 我的父亲 我父亲每天早上都做同样的事。他六点起床，洗脸、刷牙、梳头，然后穿好衣服，六点半吃早饭。他听收音机里的新闻，"
+      "endSec": 3.1,
+      "zh": "第二十五课：我的父亲。"
     },
     {
       "id": "beginner-025-002",
-      "text": "the radio at exactly seven o'clock he leaves the house my father has very regular habits.",
-      "startSec": 21.81,
-      "endSec": 30.04,
-      "zh": "正好七点时出门。我父亲的作息非常规律。"
+      "text": "My father does the same thing every morning.",
+      "startSec": 3.14,
+      "endSec": 6.99,
+      "zh": "我父亲每天早上都做同样的事。"
+    },
+    {
+      "id": "beginner-025-003",
+      "text": "He gets up at six o'clock.",
+      "startSec": 7.03,
+      "endSec": 9.92,
+      "zh": "他六点起床。"
+    },
+    {
+      "id": "beginner-025-004",
+      "text": "He washes, brushes his teeth, and combs his hair.",
+      "startSec": 9.96,
+      "endSec": 14.29,
+      "zh": "他洗脸、刷牙、梳头。"
+    },
+    {
+      "id": "beginner-025-005",
+      "text": "Then he puts on his clothes and eats breakfast.",
+      "startSec": 14.33,
+      "endSec": 18.66,
+      "zh": "然后他穿好衣服并吃早饭。"
+    },
+    {
+      "id": "beginner-025-006",
+      "text": "At 6:30, he listens to the news on the radio.",
+      "startSec": 18.7,
+      "endSec": 23.51,
+      "zh": "六点半，他听收音机里的新闻。"
+    },
+    {
+      "id": "beginner-025-007",
+      "text": "At exactly seven o'clock, he leaves the house.",
+      "startSec": 23.55,
+      "endSec": 27.4,
+      "zh": "正好七点整，他出门离开家。"
+    },
+    {
+      "id": "beginner-025-008",
+      "text": "My father has very regular habits.",
+      "startSec": 27.44,
+      "endSec": 30.22,
+      "zh": "我父亲的作息非常规律。"
     }
   ],
   "quality": {

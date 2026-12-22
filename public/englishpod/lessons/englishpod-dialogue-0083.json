@@ -41,7 +41,7 @@
     {
       "id": "englishpod-dialogue-0083-005",
       "text": "Please insert your card into the slot.",
-      "startSec": 22.0,
+      "startSec": 22,
       "endSec": 24.16,
       "zh": "请将您的卡插入卡槽。"
     },
@@ -110,7 +110,7 @@
     },
     {
       "id": "englishpod-dialogue-0083-015",
-      "text": "Thank you you want to transfer",
+      "text": "Thank you you want to transfer.",
       "startSec": 46.76,
       "endSec": 48.96,
       "zh": "谢谢。您要转账吗？"

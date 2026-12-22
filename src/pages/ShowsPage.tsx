@@ -1197,11 +1197,11 @@ export default function ShowsPage({ c, libraryScope = "shows" }: { c: ThemeColor
 
                     {/* Top Badges */}
                     <div className="absolute top-2 inset-x-2 flex items-center justify-between gap-1.5">
-                      <span className="rounded-md bg-black/55 px-1.5 py-0.5 font-mono text-[11px] font-semibold text-white backdrop-blur-sm sm:text-[11px]">
+                      <span className="rounded-md bg-black/55 px-1.5 py-0.5 font-mono text-xs font-semibold text-white backdrop-blur-sm">
                         {isSeries ? `${isVoa ? "VOA" : "美剧"} · ${String(idx + 1).padStart(2, "0")}` : "电影"}
                       </span>
                       <span
-                        className="rounded-md px-1.5 py-0.5 text-[11px] font-medium backdrop-blur-sm sm:text-[11px]"
+                        className="rounded-md px-1.5 py-0.5 text-xs font-medium backdrop-blur-sm"
                         style={{
                           background: item.subtitleUrl ? "rgba(29, 35, 31, 0.78)" : "rgba(0, 0, 0, 0.55)",
                           color: "#fff",
@@ -1224,11 +1224,11 @@ export default function ShowsPage({ c, libraryScope = "shows" }: { c: ThemeColor
                   {/* Clean Card Footer */}
                   <div className="flex items-center justify-between gap-2 px-2.5 py-2">
                     <div className="min-w-0">
-                      <p className="truncate text-[13px] font-semibold leading-snug sm:text-sm" style={{ color: c.fg }}>
-                        {item.title}
+                      <p className="truncate text-[13px] font-semibold leading-snug sm:text-sm" style={{ color: c.fg }} title={item.title}>
+                        {isVoa ? item.title.replace(/^Let's Learn English\s+/i, "").replace(/\s*-\s*/, " · ") : item.title}
                       </p>
-                      <p className="mt-0.5 truncate text-[11px] sm:text-xs" style={{ color: c.fgMuted }}>
-                        {isSeries ? (isVoa ? "VOA Let's Learn English" : "美剧剧集") : "完整电影"}{!item.subtitleUrl && " · 无字幕"}
+                      <p className="mt-0.5 truncate text-xs" style={{ color: c.fgMuted }}>
+                        {isSeries ? (isVoa ? "VOA 美语课程" : "美剧剧集") : "完整电影"}{!item.subtitleUrl && " · 无字幕"}
                       </p>
                     </div>
                     <span

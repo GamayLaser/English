@@ -67,11 +67,46 @@
       "zh": "亲爱的，别。"
     },
     {
-      "id": "englishpod-dialogue-0005-009",
-      "text": "hey man the end of the line is over there yeah no seriously I was here first and you can't cut in line like this says who I do so sue me all right that's it",
+      "id": "englishpod-dialogue-0005-009-1",
+      "text": "Hey man, the end of the line is over there.",
       "startSec": 30.84,
+      "endSec": 33.68,
+      "zh": "嘿，伙计，队伍的末尾在那边。"
+    },
+    {
+      "id": "englishpod-dialogue-0005-009-2",
+      "text": "Yeah, no, seriously, I was here first and you can't cut in line like this.",
+      "startSec": 33.7,
+      "endSec": 37.96,
+      "zh": "不，说真的，我先来的，你不能这样插队。"
+    },
+    {
+      "id": "englishpod-dialogue-0005-009-3",
+      "text": "Says who?",
+      "startSec": 37.98,
+      "endSec": 38.55,
+      "zh": "谁说的？"
+    },
+    {
+      "id": "englishpod-dialogue-0005-009-4",
+      "text": "I do.",
+      "startSec": 38.57,
+      "endSec": 39.14,
+      "zh": "我说的。"
+    },
+    {
+      "id": "englishpod-dialogue-0005-009-5",
+      "text": "So sue me.",
+      "startSec": 39.16,
+      "endSec": 40.01,
+      "zh": "那你去告我啊。"
+    },
+    {
+      "id": "englishpod-dialogue-0005-009-6",
+      "text": "All right, that's it.",
+      "startSec": 40.03,
       "endSec": 41.06,
-      "zh": "嘿，伙计，队伍的末尾在那边。是啊，不，说真的，我先来的，你不能这样插队。谁说的？我说的。那你去告我啊。好吧，够了。"
+      "zh": "好吧，够了。"
     }
   ],
   "quality": {

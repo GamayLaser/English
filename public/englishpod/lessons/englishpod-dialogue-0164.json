@@ -20,7 +20,7 @@
     {
       "id": "englishpod-dialogue-0164-002",
       "text": "I come here today in this way because I need to apologize to you.",
-      "startSec": 2.0,
+      "startSec": 2,
       "endSec": 5.98,
       "zh": "我今天以这种方式来找你，是因为我需要向你道歉。"
     },
@@ -75,14 +75,14 @@
     },
     {
       "id": "englishpod-dialogue-0164-010",
-      "text": "You placed comfort where there was fear,",
+      "text": "You placed comfort where there was fear,.",
       "startSec": 38.44,
       "endSec": 40.22,
       "zh": "你在恐惧之处带来了安慰，"
     },
     {
       "id": "englishpod-dialogue-0164-011",
-      "text": "confidence when there was doubt,",
+      "text": "confidence when there was doubt,.",
       "startSec": 40.82,
       "endSec": 42.46,
       "zh": "在怀疑之处带来了信心，"
@@ -195,7 +195,7 @@
     {
       "id": "englishpod-dialogue-0164-027",
       "text": "Forgive me, please.",
-      "startSec": 116.0,
+      "startSec": 116,
       "endSec": 116.92,
       "zh": "请原谅我。"
     }

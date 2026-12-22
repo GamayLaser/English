@@ -117,7 +117,7 @@ export function ReaderBook({
                 />
               )}
               <div
-                className="relative z-10 shrink-0 grid grid-cols-2 gap-12 px-3 lg:px-5 pt-3 pb-0.5 text-xs tracking-[0.14em] uppercase opacity-50 select-none"
+                className="relative z-10 shrink-0 grid grid-cols-2 gap-12 px-3 lg:pl-5 lg:pr-24 pt-3 pb-0.5 text-xs tracking-[0.14em] uppercase opacity-50 select-none"
                 style={{ color: c.fgMuted }}
               >
                 <span className="truncate">{runningLeft}</span>
@@ -131,7 +131,7 @@ export function ReaderBook({
             ref={viewportRef}
             onMouseUp={onViewportMouseUp}
             className={`relative z-10 min-h-0 flex-1 ${
-              dualSpreadActive ? "overflow-hidden mx-2 my-1.5 lg:mx-3 lg:my-2" : "overflow-y-auto px-1.5 py-4 sm:px-4 sm:py-5"
+              dualSpreadActive ? "overflow-hidden ml-2 mr-16 my-1.5 lg:ml-4 lg:mr-24 lg:my-2" : "overflow-y-auto px-1.5 py-4 sm:px-4 sm:py-5 lg:pr-20"
             }`}
           >
             <div

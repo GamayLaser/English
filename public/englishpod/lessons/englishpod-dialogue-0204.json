@@ -12,7 +12,7 @@
   "cues": [
     {
       "id": "englishpod-dialogue-0204-001",
-      "text": "Your Honor, ladies and gentlemen of the jury,",
+      "text": "Your Honor, ladies and gentlemen of the jury,.",
       "startSec": 5.22,
       "endSec": 8.8,
       "zh": "法官大人，陪审团的各位女士们、先生们，"
@@ -98,7 +98,7 @@
       "id": "englishpod-dialogue-0204-013",
       "text": "There is no evidence.",
       "startSec": 49.32,
-      "endSec": 52.0,
+      "endSec": 52,
       "zh": "没有证据。"
     },
     {
@@ -196,7 +196,7 @@
       "id": "englishpod-dialogue-0204-027",
       "text": "Thanks once again.",
       "startSec": 85.68,
-      "endSec": 87.0,
+      "endSec": 87,
       "zh": "再次感谢。"
     },
     {
