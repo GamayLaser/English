@@ -49,6 +49,7 @@ import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { useCadenceBackStep } from "../features/navigation/cadenceBackStack";
 import { workspaceStorage } from "../features/persistence/privateWorkspaceStore";
 import { INITIAL_SPREAD_LAYOUT, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
+import { loadLiaisonEnabled, saveLiaisonEnabled } from "../features/reading/liaison";
 import { loadMediaAnnotations, type MediaAnnotation } from "../features/reading/mediaAnnotations";
 import { useSelectionTranslate } from "../features/reading/useSelectionTranslate";
 import { READING_FONT_SIZES } from "../features/reading/typography";
@@ -113,6 +114,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
   const [immersive, setImmersive] = useState(false);
   const [toolsDrawerOpen, setToolsDrawerOpen] = useState(false);
   const [showVocabHints, setShowVocabHints] = useSavedView("hints",true);
+  const [showLiaison, setShowLiaison] = useState(loadLiaisonEnabled);
   const [showZh, setShowZh] = useState(() => workspaceStorage.getItem(SHOW_ZH_KEY) === "1");
   const [bookFlip, setBookFlip] = useState<{ dir: "next" | "prev"; key: number } | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -548,6 +550,16 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
       <>
         <ReaderToolButton c={c} label="目录" active={tocOpen} onClick={() => { setTocOpen((o) => !o); setToolsDrawerOpen(false); }} />
         <ReaderToolButton c={c} label="词汇提示" active={showVocabHints} onClick={() => setShowVocabHints((v) => !v)} />
+        <ReaderToolButton
+          c={c}
+          label="连读"
+          active={showLiaison}
+          onClick={() => setShowLiaison((v) => {
+            const next = !v;
+            saveLiaisonEnabled(next);
+            return next;
+          })}
+        />
         {hasZh && (
           <ReaderToolButton
             c={c}
@@ -756,6 +768,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
                       vocabMastered={vocabMastered}
                       tokens={episodeTokensByKey.get(cue.id)}
                       annotations={annotationsByLine.get(cue.id)}
+                      showLiaison={showLiaison}
                       activeLineRef={active ? activeLineRef : undefined}
                       onActivate={() => jumpToCue(idx)}
                       onDoubleClick={() => saveCue(cue.text, cue.zh)}

@@ -1567,3 +1567,39 @@ body:has(.translation-exercise.is-docked) {
   border-color: var(--border-subtle);
   box-shadow: var(--shadow-card);
 }
+
+/* ── Connected-speech / Liaison marks (Plan A: subtle, non-intrusive) ── */
+.liaison-arc,
+.liaison-assim {
+  position: relative;
+  display: inline;
+  cursor: help;
+}
+.liaison-glyph {
+  position: absolute;
+  left: 50%;
+  bottom: -0.34em;
+  transform: translateX(-50%);
+  font-size: 0.78em;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+.liaison-arc .liaison-glyph {
+  color: var(--accent-primary);
+  opacity: 0.82;
+}
+.liaison-assim .liaison-glyph {
+  color: var(--status-warning, #d97706);
+  opacity: 0.9;
+  bottom: -0.26em;
+}
+.liaison-elide {
+  opacity: 0.44;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--text-muted);
+  text-underline-offset: 3px;
+  cursor: help;
+}

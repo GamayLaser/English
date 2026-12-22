@@ -11,6 +11,7 @@ import { useSavedView } from "../../features/navigation/studyHistory";
 import { ZenCheckbox } from "../ui";
 import { getHeadwordZh, loadMeaningZhMap, SHOW_VOCAB_ZH_KEY } from "../../features/vocab/meaningZh";
 import { getEntryMode } from "../../features/vocab/vocabStore";
+import { LiaisonText } from "../reading/LiaisonText";
 
 export type VocabCardAnchor = {
   entry: VocabEntry;
@@ -65,6 +66,7 @@ export const VocabLinkedText = memo(function VocabLinkedText({
   tokens: precomputedTokens,
   className,
   hitClassName,
+  showLiaison = false,
   onOpen,
 }: {
   text: string;
@@ -73,12 +75,20 @@ export const VocabLinkedText = memo(function VocabLinkedText({
   tokens?: VocabToken[];
   className?: string;
   hitClassName?: string;
+  showLiaison?: boolean;
   onOpen: (entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => void;
 }) {
   const tokens = useMemo(
     () => precomputedTokens ?? tokenizeVocabMatches(text, matcher, { excludedIds }),
     [precomputedTokens, text, matcher, excludedIds],
   );
+  if (showLiaison && (!matcher || !tokens.some((t) => t.entry && !excludedIds?.has(t.entry.id)))) {
+    return (
+      <span className={className}>
+        <LiaisonText text={text} />
+      </span>
+    );
+  }
   return (
     <>
       {tokens.map((token, index) => {
@@ -92,11 +102,11 @@ export const VocabLinkedText = memo(function VocabLinkedText({
             onTouchEnd={(event) => event.stopPropagation()}
             onClick={(event) => onOpen(activeEntry, event, text)}
           >
-            {token.text}
+            {showLiaison ? <LiaisonText text={token.text} /> : token.text}
           </span>
         ) : (
           <span key={index} className={className}>
-            {token.text}
+            {showLiaison ? <LiaisonText text={token.text} /> : token.text}
           </span>
         );
       })}

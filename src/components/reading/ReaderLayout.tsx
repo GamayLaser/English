@@ -260,6 +260,7 @@ export const ReaderCueLine = memo(function ReaderCueLine({
   vocabMastered,
   tokens,
   annotations,
+  showLiaison = false,
   activeLineRef,
   onActivate,
   onDoubleClick,
@@ -283,6 +284,7 @@ export const ReaderCueLine = memo(function ReaderCueLine({
   vocabMastered: Set<string>;
   tokens?: VocabToken[];
   annotations?: MediaAnnotation[];
+  showLiaison?: boolean;
   activeLineRef?: RefObject<HTMLParagraphElement | null>;
   onActivate?: () => void;
   onDoubleClick?: () => void;
@@ -353,12 +355,13 @@ export const ReaderCueLine = memo(function ReaderCueLine({
                   text={segment.text}
                   matcher={vocabMatcher}
                   excludedIds={vocabMastered}
+                  showLiaison={showLiaison}
                   onOpen={onOpenVocab}
                 />
               )
             ))
           ) : (
-            <VocabLinkedText text={text} matcher={vocabMatcher} excludedIds={vocabMastered} tokens={tokens} onOpen={onOpenVocab} />
+            <VocabLinkedText text={text} matcher={vocabMatcher} excludedIds={vocabMastered} tokens={tokens} showLiaison={showLiaison} onOpen={onOpenVocab} />
           )}
         </span>
       </p>

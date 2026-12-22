@@ -35,6 +35,7 @@ import { loadStoredPlaybackRate, nextPlaybackRate, useApplyPlaybackRate } from "
 import { workspaceStorage } from "../features/persistence/privateWorkspaceStore";
 import { BILINGUAL_ZH_CLASS, READING_FONT_FAMILY, READING_FONT_SIZES } from "../features/reading/typography";
 import { formatTime, parseSubtitles, type SubtitleCue } from "../features/video/srtParser";
+import { loadLiaisonEnabled, saveLiaisonEnabled } from "../features/reading/liaison";
 import { loadVocabMatcher, tokenizeVocabMatches, type VocabMatcher, type VocabToken } from "../features/vocab/vocabMatcher";
 import { loadVocabProgress, saveVocabBookmarks, saveVocabMastered } from "../features/vocab/vocabStore";
 import { useCadenceBackStep } from "../features/navigation/cadenceBackStack";
@@ -84,6 +85,7 @@ type TranscriptRowProps = {
   vocabMastered: Set<string>;
   tokens?: VocabToken[];
   annotations?: MediaAnnotation[];
+  showLiaison?: boolean;
   onJump: (cue: SubtitleCue) => void;
   onOpenVocab: (entry: VocabEntry, event: MouseEvent<HTMLElement>, sentence: string) => void;
   onCaptureSelection?: () => void;
@@ -104,6 +106,7 @@ const TranscriptRow = memo(function TranscriptRow({
   vocabMastered,
   tokens,
   annotations,
+  showLiaison = false,
   onJump,
   onOpenVocab,
   onCaptureSelection,
@@ -176,7 +179,7 @@ const TranscriptRow = memo(function TranscriptRow({
                     )}
                   </span>
                 ) : (
-                  <VocabLinkedText key={i} text={seg.text} matcher={vocabMatcher} excludedIds={vocabMastered} onOpen={onOpenVocab} />
+                  <VocabLinkedText key={i} text={seg.text} matcher={vocabMatcher} excludedIds={vocabMastered} showLiaison={showLiaison} onOpen={onOpenVocab} />
                 ),
               )
             ) : (
@@ -185,6 +188,7 @@ const TranscriptRow = memo(function TranscriptRow({
                 matcher={vocabMatcher}
                 excludedIds={vocabMastered}
                 tokens={tokens}
+                showLiaison={showLiaison}
                 onOpen={onOpenVocab}
               />
             )}
@@ -241,6 +245,7 @@ export default function ShowsPage({ c, libraryScope = "shows" }: { c: ThemeColor
   const [activeCueIndex, setActiveCueIndex] = useState(-1);
   const activeCueIndexRef = useRef(-1);
   const [subMode, setSubMode] = useState<SubtitleMode>(loadShowSubMode);
+  const [showLiaison, setShowLiaison] = useState(loadLiaisonEnabled);
   const [speed, setSpeed] = useState(() => loadStoredPlaybackRate(workspaceStorage, SHOWS_RATE_KEY));
   const { fontIdx, setFontIdx, fontStyle } = useReadingStyle();
   const [loopSentence, setLoopSentence] = useState(false);
@@ -757,6 +762,11 @@ export default function ShowsPage({ c, libraryScope = "shows" }: { c: ThemeColor
           </>
         )}
         {toolChip(`字幕 ${subModeLabel}`, cycleSubMode, subMode !== "bilingual")}
+        {toolChip("连读", () => setShowLiaison((v) => {
+          const next = !v;
+          saveLiaisonEnabled(next);
+          return next;
+        }), showLiaison)}
         {toolChip("字号", () => setFontIdx((i) => (i + 1) % READING_FONT_SIZES.length))}
         {toolChip(`${speed === 1 ? "1.0" : speed}×`, () => setSpeed((s) => {
           const next = nextPlaybackRate(s);
@@ -1088,6 +1098,7 @@ export default function ShowsPage({ c, libraryScope = "shows" }: { c: ThemeColor
                     vocabMastered={vocabMastered}
                     tokens={cueTokensById.get(cue.id)}
                     annotations={annotationsByLine.get(cue.id)}
+                    showLiaison={showLiaison}
                     onJump={jumpToCue}
                     onOpenVocab={openVocabCard}
                     onCaptureSelection={() => void selection.capture(cue.id, cue.en)}

@@ -23,6 +23,8 @@ import { registerSpacebarMedia } from "../features/media/spacebarPlayback";
 import { isTypingTarget, nudgeMediaTime } from "../features/media/mediaKeys";
 import { bindPlaybackRate, nextPlaybackRate } from "../features/media/playbackRates";
 import { shouldRestartSentenceLoop } from "../features/media/sentenceLoop";
+import { loadLiaisonEnabled, saveLiaisonEnabled } from "../features/reading/liaison";
+import { LiaisonText } from "../components/reading/LiaisonText";
 import { BookSpreadFooter } from "../components/reading/BookSpreadFooter";
 import {
   dualPageLabel,
@@ -114,6 +116,7 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
   lineHeight,
   c,
   vocabMastered,
+  showLiaison = false,
   activeLineRef,
   onCaptureSelection,
   onPlayCue,
@@ -133,6 +136,7 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
   lineHeight: number;
   c: ThemeColors;
   vocabMastered: Set<string>;
+  showLiaison?: boolean;
   activeLineRef?: RefObject<HTMLParagraphElement | null>;
   onCaptureSelection: (lineId: string, text: string) => void;
   onPlayCue: (index: number) => void;
@@ -219,13 +223,13 @@ const NovelParagraphItem = memo(function NovelParagraphItem({
                         className="novel-vocab-hit"
                         onClick={(e) => onVocabHitClick(activeEntry, e, paragraph.text)}
                       >
-                        {tok.text}
+                        {showLiaison ? <LiaisonText text={tok.text} /> : tok.text}
                       </span>
                     ) : (
-                      tok.text
+                      showLiaison ? <LiaisonText key={tokIdx} text={tok.text} /> : tok.text
                     );
                   })
-                : segment.text}
+                : showLiaison ? <LiaisonText text={segment.text} /> : segment.text}
             </span>
           );
         })}
@@ -251,6 +255,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
 
   const { fontIdx, setFontIdx, fontStyle } = useReadingStyle(loadNovelFontIdx);
   const [dualPage, setDualPage] = useState(loadDualPagePreference);
+  const [showLiaison, setShowLiaison] = useState(loadLiaisonEnabled);
   const [spreadPage, setSpreadPage] = useState(0);
   const [bookFlip, setBookFlip] = useState<{ dir: "next" | "prev"; key: number } | null>(null);
   const [spreadLayout, setSpreadLayout] = useState({ cardWidth: 0, width: 0, height: 0, numCols: 2, totalSpreads: 1 });
@@ -1137,6 +1142,7 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
           lineHeight={fontStyle.lineHeight}
           c={c}
           vocabMastered={vocabMastered}
+          showLiaison={showLiaison}
           activeLineRef={isActiveCue ? activeLineRef : undefined}
           onCaptureSelection={captureSelection}
           onPlayCue={playCue}
@@ -1336,6 +1342,16 @@ export default function ReadingPractice({ c }: { c: ThemeColors }) {
           />
         ) : null}
         <ReaderToolButton c={c} label="词汇提示" active={showVocabHints} onClick={() => setShowVocabHints((v) => !v)} />
+        <ReaderToolButton
+          c={c}
+          label="连读"
+          active={showLiaison}
+          onClick={() => setShowLiaison((v) => {
+            const next = !v;
+            saveLiaisonEnabled(next);
+            return next;
+          })}
+        />
         <ReaderToolButton
           c={c}
           label="字号"

@@ -6,6 +6,8 @@ import { createPortal } from "react-dom";
 import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { Button, Card, EmptyState, FilterChip, Modal, SearchField, ZenCheckbox } from "../components/ui";
+import { LiaisonText } from "../components/reading/LiaisonText";
+import { loadLiaisonEnabled, saveLiaisonEnabled } from "../features/reading/liaison";
 import { getHeadwordZh, loadMeaningZhMap, SHOW_VOCAB_ZH_KEY } from "../features/vocab/meaningZh";
 import SelectDropdown from "../components/ui/SelectDropdown";
 import { ChoiceTabs } from "../components/ui/ChoiceTabs";
@@ -376,6 +378,7 @@ const SentenceCardItem = memo(function SentenceCardItem({
   isBookmarked,
   isMastered,
   showZh,
+  showLiaison,
   onToggleBookmark,
   onToggleMastered,
 }: {
@@ -384,6 +387,7 @@ const SentenceCardItem = memo(function SentenceCardItem({
   isBookmarked: boolean;
   isMastered: boolean;
   showZh: boolean;
+  showLiaison: boolean;
   onToggleBookmark: (id: string) => void;
   onToggleMastered: (id: string) => void;
 }) {
@@ -391,7 +395,7 @@ const SentenceCardItem = memo(function SentenceCardItem({
   return (
     <article className="sentence-card">
       <h3 className="sentence-target" lang="en">
-        {item.word}
+        {showLiaison ? <LiaisonText text={item.word} /> : item.word}
       </h3>
       {showZh && translation && (
         <p className="sentence-definition" lang="zh-CN">{translation}</p>
@@ -452,6 +456,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
   const [categories, setCategories] = useState<VocabCategoryMeta[]>([]);
   const [entries, setEntries] = useState<VocabEntry[]>([]);
   const [loading, setLoading] = useState(true);
+  const [showLiaison, setShowLiaison] = useState(loadLiaisonEnabled);
   const cdnBaseUrl = getCardsBaseUrl();
   const [loadError, setLoadError] = useState(false);
   const [retry, setRetry] = useState(0);
@@ -818,6 +823,19 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
             {filteredCards.length} 张
           </p>
           <div className="flex items-center gap-2">
+            {mode === "sentence" && (
+              <label className="flex shrink-0 items-center gap-2 text-xs font-medium" style={{ color: c.fgMuted }}>
+                连读
+                <ZenCheckbox
+                  checked={showLiaison}
+                  aria-label="显示连读标记"
+                  onChange={(next) => {
+                    setShowLiaison(next);
+                    saveLiaisonEnabled(next);
+                  }}
+                />
+              </label>
+            )}
             <label className="flex shrink-0 items-center gap-2 text-xs font-medium" style={{ color: c.fgMuted }}>
               显示中文
               <ZenCheckbox checked={showZh} aria-label="显示中文释义" onChange={setShowZh} />
@@ -901,6 +919,7 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
                 isBookmarked={bookmarked.has(item.id)}
                 isMastered={mastered.has(item.id)}
                 showZh={showZh}
+                showLiaison={showLiaison}
                 onToggleBookmark={toggleBookmark}
                 onToggleMastered={toggleMastered}
               />

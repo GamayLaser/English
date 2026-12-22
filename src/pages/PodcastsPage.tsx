@@ -46,6 +46,7 @@ import { SelectionPopup } from "../components/reading/SelectionPopup";
 import { loadMediaAnnotations, type MediaAnnotation } from "../features/reading/mediaAnnotations";
 import { useSelectionTranslate } from "../features/reading/useSelectionTranslate";
 import { INITIAL_SPREAD_LAYOUT, loadDualPagePreference, saveDualPagePreference, useDualPageSpread, usePcLayout } from "../features/reading/dualPageSpread";
+import { loadLiaisonEnabled, saveLiaisonEnabled } from "../features/reading/liaison";
 import { READING_FONT_SIZES } from "../features/reading/typography";
 import { subscribePrivateWorkspaceChanges } from "../features/persistence/privateWorkspaceStore";
 import {
@@ -118,6 +119,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
 
   const [episodes, setEpisodes] = useState<PodcastEpisodeMeta[]>(() => initialIndex?.episodes ?? []);
   const [loading, setLoading] = useState(() => !initialIndex?.episodes.length);
+  const [showLiaison, setShowLiaison] = useState(loadLiaisonEnabled);
   const [error, setError] = useState("");
   const [viewMode, setViewMode] = useState<"hub" | "player">("hub");
   const [hubSeries, setHubSeries] = useSavedView<"all" | "daily" | "englishpod">("hubSeries", "all");
@@ -743,6 +745,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
               vocabMastered={vocabMastered}
               tokens={episodeTokensByKey.get(cue.id)}
               annotations={annotationsByLine.get(cue.id)}
+              showLiaison={showLiaison}
               activeLineRef={active ? activeLineRef : undefined}
               onActivate={() => jumpToCue(cue)}
               onOpenVocab={openVocabCard}
@@ -774,6 +777,7 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
             vocabMastered={vocabMastered}
             tokens={episodeTokensByKey.get(key)}
             annotations={annotationsByLine.get(key)}
+            showLiaison={showLiaison}
             onOpenVocab={openVocabCard}
             onCaptureSelection={() => void selection.capture(key, en)}
             onRemoveAnnotation={(selectedText, startIndex) => selection.removeNote(key, selectedText, startIndex)}
@@ -947,6 +951,16 @@ export default function PodcastsPage({ c }: { c: ThemeColors }) {
           onClick={backToLibrary}
         />
         <ReaderToolButton c={c} label="词汇提示" active={showVocabHints} onClick={() => setShowVocabHints((value) => !value)} />
+        <ReaderToolButton
+          c={c}
+          label="连读"
+          active={showLiaison}
+          onClick={() => setShowLiaison((value) => {
+            const next = !value;
+            saveLiaisonEnabled(next);
+            return next;
+          })}
+        />
         {hasBilingual && (
           <ReaderToolButton
             c={c}
