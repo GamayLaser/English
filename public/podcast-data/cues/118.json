@@ -1362,24 +1362,24 @@
   {
     "id": "118-170",
     "paragraphIndex": 19,
-    "startSec": 551.77,
-    "endSec": 551.92,
+    "startSec": 551.75,
+    "endSec": 551.79,
     "text": "Future, the plane will take off in 10 minutes.",
     "zh": "将来时：the plane will take off in 10 minutes。"
   },
   {
     "id": "118-171",
     "paragraphIndex": 19,
-    "startSec": 551.86,
-    "endSec": 552.01,
+    "startSec": 551.79,
+    "endSec": 551.83,
     "text": "The plane will take off in 10 minutes.",
     "zh": "The plane will take off in 10 minutes，飞机十分钟后起飞。"
   },
   {
     "id": "118-172",
     "paragraphIndex": 20,
-    "startSec": 551.86,
-    "endSec": 551.86,
+    "startSec": 551.83,
+    "endSec": 551.87,
     "text": "Now you try I say a time, you make a sentence about a plane.",
     "zh": "现在你试试，我说一个时间，你造一个关于飞机的句子。"
   },
@@ -1659,14 +1659,14 @@
     "id": "118-207",
     "paragraphIndex": 24,
     "startSec": 591.69,
-    "endSec": 591.89,
+    "endSec": 591.78,
     "text": "Now you try I say a time.",
     "zh": "现在你试试，我说一个时间。"
   },
   {
     "id": "118-208",
     "paragraphIndex": 24,
-    "startSec": 591.87,
+    "startSec": 591.78,
     "endSec": 591.87,
     "text": "You make a sentence about a plane.",
     "zh": "你造一个关于飞机的句子。"
@@ -1858,32 +1858,32 @@
   {
     "id": "118-232",
     "paragraphIndex": 27,
-    "startSec": 654.39,
-    "endSec": 654.54,
+    "startSec": 654.38,
+    "endSec": 654.42,
     "text": "Future, the plane will take off in 10 minutes.",
     "zh": "将来时：the plane will take off in 10 minutes。"
   },
   {
     "id": "118-233",
     "paragraphIndex": 27,
-    "startSec": 654.53,
-    "endSec": 654.68,
+    "startSec": 654.42,
+    "endSec": 654.46,
     "text": "The plane will take off in ten minutes.",
     "zh": "The plane will take off in ten minutes，飞机十分钟后起飞。"
   },
   {
     "id": "118-234",
     "paragraphIndex": 28,
-    "startSec": 654.53,
-    "endSec": 654.68,
+    "startSec": 654.46,
+    "endSec": 654.5,
     "text": "Now you try I say a time.",
     "zh": "现在你试试，我说一个时间。"
   },
   {
     "id": "118-235",
     "paragraphIndex": 28,
-    "startSec": 654.53,
-    "endSec": 654.53,
+    "startSec": 654.5,
+    "endSec": 654.54,
     "text": "You make a sentence about a plane.",
     "zh": "你造一个关于飞机的句子。"
   },
