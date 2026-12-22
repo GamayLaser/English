@@ -1,3 +1,12 @@
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/landing/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/article-data/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
 /novel-data/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 

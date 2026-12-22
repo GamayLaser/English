@@ -86,17 +86,17 @@ export default function ReviewPage({ c }: { c: ThemeColors }) {
           {current.frontLang === "en" && <button type="button" aria-label="播放发音" title="播放发音" onClick={() => speakVocabText(current.front, 0.9)} className="grid size-8 shrink-0 place-items-center rounded-lg cursor-pointer" style={{ background: "var(--bg-subtle)", color: c.accent }}>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z" /><path d="M15.5 8.5a5 5 0 0 1 0 7" /></svg></button>}
         </div>
-        {!revealed ? <EnglishButton variant="secondary" c={c} className="mt-4" onClick={() => setRevealed(true)}>显示答案 <span className="opacity-50 text-[11px]">空格</span></EnglishButton> : <>
+        {!revealed ? <EnglishButton variant="secondary" c={c} className="mt-4" onClick={() => setRevealed(true)}>显示答案 <span className="opacity-50 text-xs">空格</span></EnglishButton> : <>
           <p lang={current.frontLang === "en" ? "zh" : "en"} className="max-w-xl whitespace-pre-wrap text-base leading-relaxed" style={{ color: c.fgSub }}>{current.back || "（暂无释义）"}</p>
           {current.context && <div className="w-full max-w-xl rounded-xl p-3 text-left text-sm leading-relaxed" style={{ background: c.inputBg, border: "1px solid " + c.borderSub, color: c.fgSub }}>
-            <p className="mb-1 text-[11px] font-semibold" style={{ color: c.fgMuted }}>原句语境</p>
+            <p className="mb-1 text-xs font-semibold" style={{ color: c.fgMuted }}>原句语境</p>
             <p lang="en">{highlight(current.context, current.frontLang === "en" ? current.front : "", c)}</p>
           </div>}
           {current.route && <Link to={current.route} state={{sourceText:current.context, sourceExcerpt:current.front}} className="text-xs font-semibold" style={{ color: c.accent }}>回到原文 / 原题 →</Link>}
           <div className="mt-2 grid w-full max-w-md grid-cols-3 gap-2">
             {(["forgot", "fuzzy", "know"] as const).map((g, i) => <button key={g} type="button" onClick={() => grade(g)} className="rounded-xl border px-2 py-2.5 text-sm font-semibold cursor-pointer transition-opacity hover:opacity-90"
               style={{ background: g === "know" ? c.successDim : g === "forgot" ? c.dangerDim : c.warningDim, color: g === "know" ? c.success : g === "forgot" ? c.danger : c.warning, borderColor: c.borderSub }}>
-              {REVIEW_GRADE_LABELS[g]}<span className="block text-[11px] font-normal opacity-80 zen-tnum">{describeNextInterval(current.state, g, now)} 后 · {i + 1}</span>
+              {REVIEW_GRADE_LABELS[g]}<span className="block text-xs font-normal opacity-80 zen-tnum">{describeNextInterval(current.state, g, now)} 后 · {i + 1}</span>
             </button>)}
           </div>
         </>}

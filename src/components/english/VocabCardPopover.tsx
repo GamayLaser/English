@@ -188,12 +188,12 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z" /><path d="M15.5 8.5a5 5 0 0 1 0 7" /></svg>
               </button>
               {score !== null && (
-                <span className="rounded px-1.5 py-0.5 text-[11px] font-semibold zen-tnum" style={{ background: c.accentDim, color: c.accent }} title="难度分（100 分制）">
+                <span className="rounded px-1.5 py-0.5 text-xs font-semibold zen-tnum" style={{ background: c.accentDim, color: c.accent }} title="难度分（100 分制）">
                   难度 {score} · {band}
                 </span>
               )}
             </div>
-            <p className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[11px]" style={{ color: c.fgMuted }}>
+            <p className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs" style={{ color: c.fgMuted }}>
               {phonetic && <span lang="en">{phonetic.startsWith("/") || phonetic.startsWith("[") ? phonetic : "/" + phonetic + "/"}</span>}
               {entry.pos && <span className="italic">{entry.pos}</span>}
               {bookmarked && <span style={{ color: c.accent }}>已在生词本</span>}
@@ -258,7 +258,7 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
         )}
 
         {vocabMode !== "sentence" && (
-          <label className="flex items-center justify-end gap-2 text-[11px] font-medium" style={{ color: c.fgMuted }}>
+          <label className="flex items-center justify-end gap-2 text-xs font-medium" style={{ color: c.fgMuted }}>
             显示中文
             <ZenCheckbox checked={showZh} aria-label="显示中文释义" onChange={setShowZh} />
           </label>
@@ -278,13 +278,13 @@ const VocabCardPopoverBody = memo(function VocabCardPopoverBody({
             {entry.definitionEn && <p className="text-xs leading-relaxed text-center" style={{ color: c.fgMuted }} lang="en">{entry.definitionEn}</p>}
             {(entry.collocations?.length || entry.pattern || entry.usage) && (
               <div className="text-xs leading-relaxed" style={{ color: c.fgSub }}>
-                <p className="text-[11px] font-semibold" style={{ color: c.fgMuted }}>常见搭配</p>
+                <p className="text-xs font-semibold" style={{ color: c.fgMuted }}>常见搭配</p>
                 <p lang="en">{entry.collocations?.length ? entry.collocations.slice(0, 4).join(" · ") : entry.pattern || entry.usage}</p>
               </div>
             )}
             {examples.length > 0 && (
               <div className="space-y-1 text-xs leading-relaxed" style={{ color: c.fgSub }}>
-                <p className="text-[11px] font-semibold" style={{ color: c.fgMuted }}>例句</p>
+                <p className="text-xs font-semibold" style={{ color: c.fgMuted }}>例句</p>
                 {examples.map((example) => (
                   <p key={example.en}>
                     <span lang="en"><HighlightedSentence text={example.en} word={entry.word} accent={c.accent} /></span>

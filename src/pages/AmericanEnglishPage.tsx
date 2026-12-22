@@ -858,7 +858,7 @@ export default function AmericanEnglishPage({ c, englishPod = false }: { c: Them
                                 >
                                   <span className="min-w-0 flex-1 truncate" lang="en">{item.title}</span>
                                   {item.status && item.status !== "ready" ? (
-                                    <span className="shrink-0 text-[11px] opacity-60">{STATUS_LABELS[item.status]}</span>
+                                    <span className="shrink-0 text-xs opacity-60">{STATUS_LABELS[item.status]}</span>
                                   ) : isDone ? (
                                     <span className="shrink-0 inline-flex" style={{ color: c.success }}><CheckIcon size={12} /></span>
                                   ) : null}

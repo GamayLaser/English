@@ -11,7 +11,6 @@ import { setCardsBaseUrl } from "../features/vocab/vocabStore";
 import { api } from "../lib/api";
 import { buildTheme } from "../theme/palette";
 import type { Theme } from "../types";
-import MinePage from "../pages/MinePage";
 import AppShell from "./AppShell";
 import ErrorBoundary from "../components/ErrorBoundary";
 import BrandLogo from "../components/ui/BrandLogo";
@@ -43,6 +42,7 @@ const LandingPage = lazyRoute(() => import("../pages/LandingPage"));
 const DownloadsPage = lazyRoute(() => import("../pages/DownloadsPage"));
 const UpdatesPage = lazyRoute(() => import("../pages/UpdatesPage"));
 const ReviewPage = lazyRoute(() => import("../pages/ReviewPage"));
+const MinePage = lazyRoute(() => import("../pages/MinePage"));
 
 function PageLoader() {
   return <div className="py-16 text-center text-sm" style={{ color: "var(--text-muted)" }}>正在加载页面…</div>;

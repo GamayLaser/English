@@ -805,6 +805,8 @@ html.dark .zen-tool-chip:hover:not(:disabled) {
   border: 1px solid var(--border-subtle);
   border-radius: 16px;
   overflow: hidden;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 260px;
   box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
   display: flex;
   flex-direction: column;
@@ -1118,6 +1120,8 @@ html.dark .vocab-example-en mark {
   border: 1px solid var(--border-subtle);
   border-radius: 16px;
   padding: 14px 16px 16px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 112px;
   display: flex;
   flex-direction: column;
   gap: 10px;

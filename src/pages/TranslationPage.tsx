@@ -512,7 +512,7 @@ export default function TranslationPage({ c }: { c: ThemeColors }) {
                     <label htmlFor="translation-answer" className="text-xs font-semibold tracking-wide" style={{ color: c.fgMuted }}>
                       你的译文
                     </label>
-                    <span className="hidden lg:block text-[11px] zen-tnum" style={{ color: c.fgMuted }}>
+                    <span className="hidden lg:block text-xs zen-tnum" style={{ color: c.fgMuted }}>
                       Enter 提交 · Shift+Enter 换行
                     </span>
                   </div>

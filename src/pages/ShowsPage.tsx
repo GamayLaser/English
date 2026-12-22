@@ -956,7 +956,7 @@ export default function ShowsPage({ c, libraryScope = "shows" }: { c: ThemeColor
                   type="button"
                   onClick={togglePlayPause}
                   aria-label={mediaPlaying ? "暂停" : "播放"}
-                  className="grid size-7 shrink-0 place-items-center rounded-md hover:bg-white/15 cursor-pointer"
+                  className="grid size-9 shrink-0 place-items-center rounded-md hover:bg-white/15 cursor-pointer"
                 >
                   {mediaPlaying ? (
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
@@ -992,7 +992,7 @@ export default function ShowsPage({ c, libraryScope = "shows" }: { c: ThemeColor
                   onClick={() => void toggleStageFullscreen()}
                   aria-label={anyFullscreen ? "退出横屏全屏" : "横屏全屏"}
                   title={anyFullscreen ? "退出全屏" : "横屏全屏（含字幕）"}
-                  className="grid size-7 shrink-0 place-items-center rounded-md hover:bg-white/15 cursor-pointer"
+                  className="grid size-9 shrink-0 place-items-center rounded-md hover:bg-white/15 cursor-pointer"
                 >
                   {anyFullscreen ? (
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
