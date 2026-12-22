@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "8ce74dfa0608aea08523c3f431939a92288a8f9d1b5bbb39abdac4abf5b2560d",
   "duration": 100.963,
-  "content": "EnglishPod.com\nHey Gary, great to see you again.\nPlease have a seat.\nSo tell me what seems to be the problem.\nThanks Doc.\nI've got a really bad tooth ache.\nI can't eat anything and look my face is all swollen.\nI think it might be my wisdom teeth.\nWell, let's have a look.\nOpen wide.\nHmm, this doesn't look good.\nWell, it looks like you have a cavity and your crown is loose.\nWe'll need to put in a filling before it gets any worse, and the crown probably needs to be refitted.\nI'm going to order some x-rays.\nIs it going to hurt?\nNo, not at all.\nJust lay back and relax.\nOkay, spit.",
+  "content": "EnglishPod.com\nHey, Gary, great to see you again.\nPlease have a seat.\nSo tell me, what seems to be the problem?\nThanks, doc.\nI've got a really bad toothache!\nI can't eat anything, and look, my face is all swollen.\nI think it might be my wisdom tooth.\nWell, let's have a look.\nOpen wide.\nHmm... this doesn't look good.\nWell, it looks like you have a cavity and your crown is loose.\nWe'll need to put in a filling before it gets any worse, and the crown probably needs to be refitted.\nI'm going to order some x-rays.\nIs it gonna hurt?\nNo, not at all!\nJust lay back and relax.\nA: Ok, spit.",
   "cues": [
     {
       "id": "englishpod-dialogue-0075-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0075-002",
-      "text": "Hey Gary, great to see you again.",
+      "text": "Hey, Gary, great to see you again.",
       "startSec": 9.9,
       "endSec": 14.38,
       "zh": "嘿，加里，很高兴又见到你。"
@@ -33,35 +33,35 @@
     },
     {
       "id": "englishpod-dialogue-0075-004",
-      "text": "So tell me what seems to be the problem.",
+      "text": "So tell me, what seems to be the problem?",
       "startSec": 17.54,
       "endSec": 21.9,
       "zh": "那么，告诉我哪里不舒服。"
     },
     {
       "id": "englishpod-dialogue-0075-005",
-      "text": "Thanks Doc.",
+      "text": "Thanks, doc.",
       "startSec": 23.22,
       "endSec": 24.22,
       "zh": "谢谢医生。"
     },
     {
       "id": "englishpod-dialogue-0075-006",
-      "text": "I've got a really bad tooth ache.",
+      "text": "I've got a really bad toothache!",
       "startSec": 24.66,
       "endSec": 25.98,
       "zh": "我牙疼得厉害。"
     },
     {
       "id": "englishpod-dialogue-0075-007",
-      "text": "I can't eat anything and look my face is all swollen.",
+      "text": "I can't eat anything, and look, my face is all swollen.",
       "startSec": 26.46,
       "endSec": 29.2,
       "zh": "我什么都吃不下，而且你看我的脸都肿了。"
     },
     {
       "id": "englishpod-dialogue-0075-008",
-      "text": "I think it might be my wisdom teeth.",
+      "text": "I think it might be my wisdom tooth.",
       "startSec": 29.66,
       "endSec": 31.82,
       "zh": "我觉得可能是我的智齿。"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0075-011",
-      "text": "Hmm, this doesn't look good.",
+      "text": "Hmm... this doesn't look good.",
       "startSec": 46.54,
       "endSec": 49.44,
       "zh": "嗯，这看起来不太好。"
@@ -110,14 +110,14 @@
     },
     {
       "id": "englishpod-dialogue-0075-015",
-      "text": "Is it going to hurt?",
+      "text": "Is it gonna hurt?",
       "startSec": 68.24,
       "endSec": 69.86,
       "zh": "会疼吗？"
     },
     {
       "id": "englishpod-dialogue-0075-016",
-      "text": "No, not at all.",
+      "text": "No, not at all!",
       "startSec": 70.28,
       "endSec": 72.76,
       "zh": "不，一点也不疼。"
@@ -131,7 +131,7 @@
     },
     {
       "id": "englishpod-dialogue-0075-018",
-      "text": "Okay, spit.",
+      "text": "A: Ok, spit.",
       "startSec": 93.74,
       "endSec": 94.92,
       "zh": "好了，吐掉。"

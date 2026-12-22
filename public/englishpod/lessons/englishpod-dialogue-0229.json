@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "e0861c7476efc7f6323fd3502ef3faa0986bee6b48df4bf9f4c590d30e113ccc",
   "duration": 77.923,
-  "content": "EnglishPod.com\nHi, I'm looking for a pair of shoes for my son.\nSure thing.\nHere we are.\nIf you're looking for dress shoes, we have several different styles of Oxford for boys.\nWe also carry athletic shoes, hiking boots.\nOh, Jacob, how about these sneakers?\nMom, they've got Velcro.\nWell, then how about these?\nWhat is this style called?\nThey're tennis shoes.\nThey're very popular with teens and young adults.\nOh, Mom, can I get these?\nWhat are those?\nThey're Chuck Taylor's!\nEveryone has them!\nCan I please?\nI don't know.\nWould they go with your clothes?\nThe backs are really high and the way the tongue just sticks up, they're almost like a boot and the sole doesn't look like it would have a very good grip.\nThey're only $45!\nAnd they've got cool fluorescent orange shoelaces.\nMom!\nMom!\nOkay, try them on.\nWhat size are your feet?\nHere's a size 9.\nWe'll try a size 43 on you first and see how that fits.\nA what?\nThey come in European sizes.\nHe should be a size 43.\nI'll be right back.",
+  "content": "EnglishPod.com\nHi! I am looking for a pair of shoes for my son.\nSure thing!\nHere we are!\nIf you're looking for dress shoes, we have several different styles of Oxfords for boys.\nWe also carry athletic shoes, hiking boots.\nOh Jacob, how about these sneakers?\nMom? They've got Velcro.\nWell, then how about these?\nWhat is this style called?\nThey're tennis shoes.\nThey're very popular with teens and young adults.\nOooo, Mom, can I get these?\nWhat are those?\nThey're Chuck Taylor's!\nEveryone has them!\nCan I, please?\nI don't know.\nWould they go with your clothes?\nThe backs are really high. and the way the tongue just sticks up. They're almost like a boot. And the sole doesn't look like it would have a very good grip.\nThey're only forty-five dollars!\nAnd they've got cool fluorescent orange shoelaces!\nMom?\nMom!\nOk, try them on.\nWhat size are your feet?\nHe is a size nine.\nWe'll try a size forty-three on you first and see how that fits.\nA what?\nThey come in European sizes.\nHe should be a size forty-three.\nI'll be right back.",
   "cues": [
     {
       "id": "englishpod-dialogue-0229-001",
@@ -19,28 +19,28 @@
     },
     {
       "id": "englishpod-dialogue-0229-002",
-      "text": "Hi, I'm looking for a pair of shoes for my son.",
+      "text": "Hi! I am looking for a pair of shoes for my son.",
       "startSec": 6.7,
       "endSec": 9.9,
       "zh": "你好，我想给我儿子买双鞋。"
     },
     {
       "id": "englishpod-dialogue-0229-003",
-      "text": "Sure thing.",
+      "text": "Sure thing!",
       "startSec": 10.1,
       "endSec": 10.78,
       "zh": "没问题。"
     },
     {
       "id": "englishpod-dialogue-0229-004",
-      "text": "Here we are.",
+      "text": "Here we are!",
       "startSec": 11.14,
       "endSec": 11.76,
       "zh": "我们到了。"
     },
     {
       "id": "englishpod-dialogue-0229-005",
-      "text": "If you're looking for dress shoes, we have several different styles of Oxford for boys.",
+      "text": "If you're looking for dress shoes, we have several different styles of Oxfords for boys.",
       "startSec": 12.1,
       "endSec": 16.22,
       "zh": "如果您想找正装鞋，我们有好几款男孩穿的牛津鞋。"
@@ -54,14 +54,14 @@
     },
     {
       "id": "englishpod-dialogue-0229-007",
-      "text": "Oh, Jacob, how about these sneakers?",
+      "text": "Oh Jacob, how about these sneakers?",
       "startSec": 19.64,
       "endSec": 21.54,
       "zh": "哦，雅各布，这双运动鞋怎么样？"
     },
     {
       "id": "englishpod-dialogue-0229-008",
-      "text": "Mom, they've got Velcro.",
+      "text": "Mom? They've got Velcro.",
       "startSec": 22.12,
       "endSec": 24.06,
       "zh": "妈妈，这双有魔术贴。"
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0229-013",
-      "text": "Oh, Mom, can I get these?",
+      "text": "Oooo, Mom, can I get these?",
       "startSec": 31.98,
       "endSec": 33.92,
       "zh": "哦，妈妈，我能买这双吗？"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0229-017",
-      "text": "Can I please?",
+      "text": "Can I, please?",
       "startSec": 38.51,
       "endSec": 39.53,
       "zh": "求你了，行吗？"
@@ -145,28 +145,28 @@
     },
     {
       "id": "englishpod-dialogue-0229-020",
-      "text": "The backs are really high and the way the tongue just sticks up, they're almost like a boot and the sole doesn't look like it would have a very good grip.",
+      "text": "The backs are really high. and the way the tongue just sticks up. They're almost like a boot. And the sole doesn't look like it would have a very good grip.",
       "startSec": 42.85,
       "endSec": 49.69,
       "zh": "鞋帮很高，鞋舌翘起来，几乎像靴子，鞋底看起来抓地力也不太好。"
     },
     {
       "id": "englishpod-dialogue-0229-021",
-      "text": "They're only $45!",
+      "text": "They're only forty-five dollars!",
       "startSec": 49.93,
       "endSec": 51.09,
       "zh": "只要45美元！"
     },
     {
       "id": "englishpod-dialogue-0229-022",
-      "text": "And they've got cool fluorescent orange shoelaces.",
+      "text": "And they've got cool fluorescent orange shoelaces!",
       "startSec": 51.95,
       "endSec": 54.65,
       "zh": "而且鞋带是很酷的荧光橙色。"
     },
     {
       "id": "englishpod-dialogue-0229-023",
-      "text": "Mom!",
+      "text": "Mom?",
       "startSec": 55.31,
       "endSec": 55.91,
       "zh": "妈妈！"
@@ -180,7 +180,7 @@
     },
     {
       "id": "englishpod-dialogue-0229-025",
-      "text": "Okay, try them on.",
+      "text": "Ok, try them on.",
       "startSec": 57.39,
       "endSec": 58.95,
       "zh": "好吧，试试看。"
@@ -194,14 +194,14 @@
     },
     {
       "id": "englishpod-dialogue-0229-027",
-      "text": "Here's a size 9.",
+      "text": "He is a size nine.",
       "startSec": 60.81,
       "endSec": 61.85,
       "zh": "这双是9码。"
     },
     {
       "id": "englishpod-dialogue-0229-028",
-      "text": "We'll try a size 43 on you first and see how that fits.",
+      "text": "We'll try a size forty-three on you first and see how that fits.",
       "startSec": 62.29,
       "endSec": 66.69,
       "zh": "我们先给你试43码，看看合不合适。"
@@ -222,7 +222,7 @@
     },
     {
       "id": "englishpod-dialogue-0229-031",
-      "text": "He should be a size 43.",
+      "text": "He should be a size forty-three.",
       "startSec": 69.65,
       "endSec": 71.27,
       "zh": "他应该是43码。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "f8b8162c21859bc953abefdcafb4a47fb1669e53f64ee55ce5b9f2ca90f351ba",
   "duration": 64.914,
-  "content": "EnglishPod.com\nOkay, class, settle down.\nI have the results of your individual personality tests.\nI am going to hand them out and if you'd like, you can read them out loud to the rest of the class.\nI'll read mine!\nOkay, go ahead.\nIt says here that I am adventurous, outgoing, and easygoing.\nIt says that I'm a little superstitious and occasionally naive.\nThat's not true.\nWell, the test isn't 100% accurate.\nIs that all it says?\nNo, it also says that I'm open-minded with great ambition, but that I can also be reckless and clumsy.\nThis is stupid.\nOkay, anyone else wants to read theirs?\nI'll go.\nIt says that I'm an extroverted, well-balanced person.\nIt says I am generous, outspoken, and very diligent.\nThis is so true.\nIt also says that I am a magnanimous, eloquent, and daring.\nThis is totally me.\nWhatever.\nThese tests are baloney.",
+  "content": "EnglishPod.com\nOK class, settle down.\nI have the results of your individual personality tests.\nI am going to hand them out and if you'd like, you can read them out loud to the rest of the class.\nI'll read mine!\nA: OK, go ahead.\nIt says here that I am adventurous, outgoing and easy-going.\nIt says that I am a little superstitious and occasionally naive!\nThat's not true!\nThe test isn't one-hundred percent accurate.\nIs that all it says?\nNo! It also says that I am open-minded with great ambition but that I can also be reckless and clumsy.\nThis is stupid!\nOk, anyone else want to read theirs?\nI'll go!\nIt says that I am an extroverted, well balanced person.\nIt says I am generous, outspoken, and very diligent.\nThis is so true!\nIt also says that I am magnanimous, eloquent and daring!\nThis is totally me! Pfft\nwhatever,\nthese tests are bologna!",
   "cues": [
     {
       "id": "englishpod-dialogue-0214-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0214-002",
-      "text": "Okay, class, settle down.",
+      "text": "OK class, settle down.",
       "startSec": 4.76,
       "endSec": 6.98,
       "zh": "好了，同学们，安静下来。"
@@ -47,35 +47,35 @@
     },
     {
       "id": "englishpod-dialogue-0214-006",
-      "text": "Okay, go ahead.",
+      "text": "A: OK, go ahead.",
       "startSec": 16.7,
       "endSec": 17.62,
       "zh": "好的，开始吧。"
     },
     {
       "id": "englishpod-dialogue-0214-007",
-      "text": "It says here that I am adventurous, outgoing, and easygoing.",
+      "text": "It says here that I am adventurous, outgoing and easy-going.",
       "startSec": 18.06,
       "endSec": 21.76,
       "zh": "上面说我爱冒险、外向、随和。"
     },
     {
       "id": "englishpod-dialogue-0214-008",
-      "text": "It says that I'm a little superstitious and occasionally naive.",
+      "text": "It says that I am a little superstitious and occasionally naive!",
       "startSec": 21.92,
       "endSec": 25.18,
       "zh": "上面说我有点迷信，偶尔天真。"
     },
     {
       "id": "englishpod-dialogue-0214-009",
-      "text": "That's not true.",
+      "text": "That's not true!",
       "startSec": 25.68,
       "endSec": 26.68,
       "zh": "那不是真的。"
     },
     {
       "id": "englishpod-dialogue-0214-010",
-      "text": "Well, the test isn't 100% accurate.",
+      "text": "The test isn't one-hundred percent accurate.",
       "startSec": 27.0,
       "endSec": 29.72,
       "zh": "嗯，测试不是100%准确的。"
@@ -89,35 +89,35 @@
     },
     {
       "id": "englishpod-dialogue-0214-012",
-      "text": "No, it also says that I'm open-minded with great ambition, but that I can also be reckless and clumsy.",
+      "text": "No! It also says that I am open-minded with great ambition but that I can also be reckless and clumsy.",
       "startSec": 31.58,
       "endSec": 38.28,
       "zh": "不，上面还说我有开放的心态和远大的抱负，但也可能鲁莽和笨拙。"
     },
     {
       "id": "englishpod-dialogue-0214-013",
-      "text": "This is stupid.",
+      "text": "This is stupid!",
       "startSec": 38.66,
       "endSec": 39.78,
       "zh": "这太蠢了。"
     },
     {
       "id": "englishpod-dialogue-0214-014",
-      "text": "Okay, anyone else wants to read theirs?",
+      "text": "Ok, anyone else want to read theirs?",
       "startSec": 40.3,
       "endSec": 42.68,
       "zh": "好的，还有谁想读自己的？"
     },
     {
       "id": "englishpod-dialogue-0214-015",
-      "text": "I'll go.",
+      "text": "I'll go!",
       "startSec": 43.24,
       "endSec": 43.76,
       "zh": "我来。"
     },
     {
       "id": "englishpod-dialogue-0214-016",
-      "text": "It says that I'm an extroverted, well-balanced person.",
+      "text": "It says that I am an extroverted, well balanced person.",
       "startSec": 44.06,
       "endSec": 46.64,
       "zh": "上面说我是一个外向、平衡的人。"
@@ -131,35 +131,35 @@
     },
     {
       "id": "englishpod-dialogue-0214-018",
-      "text": "This is so true.",
+      "text": "This is so true!",
       "startSec": 49.96,
       "endSec": 51.1,
       "zh": "这太对了。"
     },
     {
       "id": "englishpod-dialogue-0214-019",
-      "text": "It also says that I am a magnanimous, eloquent, and daring.",
+      "text": "It also says that I am magnanimous, eloquent and daring!",
       "startSec": 51.3,
       "endSec": 54.66,
       "zh": "上面还说我宽宏大量、能言善辩、大胆。"
     },
     {
       "id": "englishpod-dialogue-0214-020",
-      "text": "This is totally me.",
+      "text": "This is totally me! Pfft",
       "startSec": 55.08,
       "endSec": 56.32,
       "zh": "这完全就是我。"
     },
     {
       "id": "englishpod-dialogue-0214-021",
-      "text": "Whatever.",
+      "text": "whatever,",
       "startSec": 57.02,
       "endSec": 57.74,
       "zh": "随便吧。"
     },
     {
       "id": "englishpod-dialogue-0214-022",
-      "text": "These tests are baloney.",
+      "text": "these tests are bologna!",
       "startSec": 58.14,
       "endSec": 59.58,
       "zh": "这些测试都是胡扯。"

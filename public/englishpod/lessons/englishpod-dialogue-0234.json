@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "40306949ea2d6e0427090932536d5d2cd8d8012d9c3896f5702652e0a40a08de",
   "duration": 121.522,
-  "content": "EnglishPod.com Good\nafternoon Chloe, I'm Dr. Evans.\nWhat seems to be the problem?\nHi, Dr. Evans.\nThanks for seeing me on such short notice.\nWhen I woke up this morning, I had a really sore throat and a really bad cough.\nI think I'm coming down with the flu.\nAh, I see.\nYes, you do sound rather croaky.\nWell, let's have a look, shall we?\nCould you please open your mouth and say ah?\nAh...\nGood, yes.\nYour tonsils are a little swollen and red.\nHow are your ears?\nBlocked at all?\nA little, actually.\nMy sinuses are a little blocked up as well.\nI really feel terrible.\nOkay, Chloe, can you please breathe in and out slowly for me while I listen to your chest?\nWow,\nyou really are all bunged up.\nYou don't sound too good at all.\nOkay, I'm going to set you up with a bunch of antibiotics.\nYou will need to take these orange pills twice a day and these blue pills every evening.\nYou will also have to take this cough medicine three times a day after meals.\nFinally, I am giving you an inhaler to use every time you feel breathless, just to clear up your lungs.\nWhoa, so many drugs.\nUgh, I hate swallowing pills.\nAm I able to go to work?\nAbsolutely not.\nYou are highly contagious.\nYou don't want to infect the rest of your coworkers, do you?\nI recommend staying in bed for at least three days and drinking plenty of fluids so you don't get weak and dehydrated.\nYou can catch up on all the latest TV shows and movies.\nOkay.\nWould you mind writing me a doctor's note for work?\nOtherwise, they may think I'm faking it.\nSure, no problem.\nHere you are.\nNow, off home and away to bed.\nIf you have any questions, just give me a call.\nFeel better soon and take care.\nThanks Doc.\nBye.\nBye.",
+  "content": "EnglishPod.com Good\nafternoon Chloe, I'm Doctor Evans.\nWhat seems to be the problem?\nHi, Dr Evans.\nThanks for seeing me on such short notice.\nWhen I woke up this morning I had a really sore throat and a really bad cough.\nI think I am coming down with the flu.\nAh, I see.\nYes you do sound rather croaky.\nWell let's have a look, shall we?\nCould you please open your mouth and say \" ah\".\nAh...\nGood, yes,\nyour tonsils are a little swollen and red.\nHow are your ears,\nblocked at all? Chloe:\nA little actually.\nMy sinuses are a little blocked up as well –\nI really feel terrible.\nDoctor Evans: Ok Chloe, can you please breathe in and out slowly for me while I listen to your chest?\nWow,\nYou really are all bunged up,\nyou don't sound too good at all.\nOk I'm going to set you up with a bunch of antibiotics.\nYou will need to take these orange pills twice a day and these blue pills every evening.\nYou will also have to take this cough medicine three times a day after meals.\nFinally, I am giving you an inhaler to use every time you feel breathless... just to clear up your lungs!\nWhoa! So many drugs....\nI hate swallowing pills.\nAm I able to go to work? Doctor Evans:\nAbsolutely not!\nYou are highly contagious!\nYou don't want to infect the rest of your co-workers do you?\nI recommend staying in bed for at least three days and drinking plenty of fluids so you don't get weak and dehydrated.\nYou can catch up on all the latest tv shows and movies!\nOk!\nWould you mind writing me a doctor's note for work,\notherwise they may think I am faking it! Doctor Evans: Ha-ha,\nsure not a problem!\nHere you are.\nNow off you go and away to bed.\nIf you have any questions just give me a call!\nFeel better soon and take care.\nThanks doc,\nbye!\nBye.",
   "cues": [
     {
       "id": "englishpod-dialogue-0234-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0234-002",
-      "text": "afternoon Chloe, I'm Dr. Evans.",
+      "text": "afternoon Chloe, I'm Doctor Evans.",
       "startSec": 6.99,
       "endSec": 8.63,
       "zh": "下午好，克洛伊，我是埃文斯医生。"
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0234-004",
-      "text": "Hi, Dr. Evans.",
+      "text": "Hi, Dr Evans.",
       "startSec": 10.29,
       "endSec": 11.53,
       "zh": "你好，埃文斯医生。"
@@ -47,14 +47,14 @@
     },
     {
       "id": "englishpod-dialogue-0234-006",
-      "text": "When I woke up this morning, I had a really sore throat and a really bad cough.",
+      "text": "When I woke up this morning I had a really sore throat and a really bad cough.",
       "startSec": 14.51,
       "endSec": 19.45,
       "zh": "今天早上醒来的时候，我喉咙特别痛，咳嗽也很厉害。"
     },
     {
       "id": "englishpod-dialogue-0234-007",
-      "text": "I think I'm coming down with the flu.",
+      "text": "I think I am coming down with the flu.",
       "startSec": 19.89,
       "endSec": 22.49,
       "zh": "我觉得我得了流感。"
@@ -68,21 +68,21 @@
     },
     {
       "id": "englishpod-dialogue-0234-009",
-      "text": "Yes, you do sound rather croaky.",
+      "text": "Yes you do sound rather croaky.",
       "startSec": 24.31,
       "endSec": 26.27,
       "zh": "是的，你的声音听起来确实有点沙哑。"
     },
     {
       "id": "englishpod-dialogue-0234-010",
-      "text": "Well, let's have a look, shall we?",
+      "text": "Well let's have a look, shall we?",
       "startSec": 26.47,
       "endSec": 28.01,
       "zh": "好吧，让我检查一下，好吗？"
     },
     {
       "id": "englishpod-dialogue-0234-011",
-      "text": "Could you please open your mouth and say ah?",
+      "text": "Could you please open your mouth and say \" ah\".",
       "startSec": 28.29,
       "endSec": 30.37,
       "zh": "请你张开嘴，说“啊”好吗？"
@@ -96,42 +96,42 @@
     },
     {
       "id": "englishpod-dialogue-0234-013",
-      "text": "Good, yes.",
+      "text": "Good, yes,",
       "startSec": 32.635,
       "endSec": 33.51,
       "zh": "好，是的。"
     },
     {
       "id": "englishpod-dialogue-0234-014",
-      "text": "Your tonsils are a little swollen and red.",
+      "text": "your tonsils are a little swollen and red.",
       "startSec": 33.67,
       "endSec": 35.59,
       "zh": "你的扁桃体有点红肿。"
     },
     {
       "id": "englishpod-dialogue-0234-015",
-      "text": "How are your ears?",
+      "text": "How are your ears,",
       "startSec": 36.15,
       "endSec": 36.95,
       "zh": "你的耳朵怎么样？"
     },
     {
       "id": "englishpod-dialogue-0234-016",
-      "text": "Blocked at all?",
+      "text": "blocked at all? Chloe:",
       "startSec": 37.15,
       "endSec": 37.81,
       "zh": "有没有堵塞的感觉？"
     },
     {
       "id": "englishpod-dialogue-0234-017",
-      "text": "A little, actually.",
+      "text": "A little actually.",
       "startSec": 38.53,
       "endSec": 39.85,
       "zh": "其实有一点。"
     },
     {
       "id": "englishpod-dialogue-0234-018",
-      "text": "My sinuses are a little blocked up as well.",
+      "text": "My sinuses are a little blocked up as well –",
       "startSec": 40.51,
       "endSec": 43.15,
       "zh": "我的鼻窦也有点堵。"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0234-020",
-      "text": "Okay, Chloe, can you please breathe in and out slowly for me while I listen to your chest?",
+      "text": "Doctor Evans: Ok Chloe, can you please breathe in and out slowly for me while I listen to your chest?",
       "startSec": 45.83,
       "endSec": 50.21,
       "zh": "好的，克洛伊，请你慢慢吸气和呼气，我来听听你的胸部。"
@@ -159,21 +159,21 @@
     },
     {
       "id": "englishpod-dialogue-0234-022",
-      "text": "you really are all bunged up.",
+      "text": "You really are all bunged up,",
       "startSec": 53.69,
       "endSec": 55.11,
       "zh": "你真的全都堵住了。"
     },
     {
       "id": "englishpod-dialogue-0234-023",
-      "text": "You don't sound too good at all.",
+      "text": "you don't sound too good at all.",
       "startSec": 55.35,
       "endSec": 56.79,
       "zh": "你听起来情况不太好。"
     },
     {
       "id": "englishpod-dialogue-0234-024",
-      "text": "Okay, I'm going to set you up with a bunch of antibiotics.",
+      "text": "Ok I'm going to set you up with a bunch of antibiotics.",
       "startSec": 57.01,
       "endSec": 59.79,
       "zh": "好的，我会给你开一些抗生素。"
@@ -194,49 +194,49 @@
     },
     {
       "id": "englishpod-dialogue-0234-027",
-      "text": "Finally, I am giving you an inhaler to use every time you feel breathless, just to clear up your lungs.",
+      "text": "Finally, I am giving you an inhaler to use every time you feel breathless... just to clear up your lungs!",
       "startSec": 69.26,
       "endSec": 74.82,
       "zh": "最后，我给你一个吸入器，每次觉得喘不上气的时候就用，帮助清理肺部。"
     },
     {
       "id": "englishpod-dialogue-0234-028",
-      "text": "Whoa, so many drugs.",
+      "text": "Whoa! So many drugs....",
       "startSec": 75.32,
       "endSec": 77.34,
       "zh": "哇，这么多药。"
     },
     {
       "id": "englishpod-dialogue-0234-029",
-      "text": "Ugh, I hate swallowing pills.",
+      "text": "I hate swallowing pills.",
       "startSec": 77.92,
       "endSec": 80.2,
       "zh": "唉，我讨厌吞药片。"
     },
     {
       "id": "englishpod-dialogue-0234-030",
-      "text": "Am I able to go to work?",
+      "text": "Am I able to go to work? Doctor Evans:",
       "startSec": 80.58,
       "endSec": 81.96,
       "zh": "我能去上班吗？"
     },
     {
       "id": "englishpod-dialogue-0234-031",
-      "text": "Absolutely not.",
+      "text": "Absolutely not!",
       "startSec": 82.3,
       "endSec": 83.4,
       "zh": "绝对不行。"
     },
     {
       "id": "englishpod-dialogue-0234-032",
-      "text": "You are highly contagious.",
+      "text": "You are highly contagious!",
       "startSec": 83.52,
       "endSec": 84.74,
       "zh": "你传染性很强。"
     },
     {
       "id": "englishpod-dialogue-0234-033",
-      "text": "You don't want to infect the rest of your coworkers, do you?",
+      "text": "You don't want to infect the rest of your co-workers do you?",
       "startSec": 85.28,
       "endSec": 87.92,
       "zh": "你不想传染给其他同事吧？"
@@ -250,35 +250,35 @@
     },
     {
       "id": "englishpod-dialogue-0234-035",
-      "text": "You can catch up on all the latest TV shows and movies.",
+      "text": "You can catch up on all the latest tv shows and movies!",
       "startSec": 94.49,
       "endSec": 96.87,
       "zh": "你可以把最新的电视节目和电影都补上。"
     },
     {
       "id": "englishpod-dialogue-0234-036",
-      "text": "Okay.",
+      "text": "Ok!",
       "startSec": 97.23,
       "endSec": 97.69,
       "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0234-037",
-      "text": "Would you mind writing me a doctor's note for work?",
+      "text": "Would you mind writing me a doctor's note for work,",
       "startSec": 97.89,
       "endSec": 100.61,
       "zh": "您能帮我开一张病假条给公司吗？"
     },
     {
       "id": "englishpod-dialogue-0234-038",
-      "text": "Otherwise, they may think I'm faking it.",
+      "text": "otherwise they may think I am faking it! Doctor Evans: Ha-ha,",
       "startSec": 101.11,
       "endSec": 103.75,
       "zh": "不然他们可能以为我在装病。"
     },
     {
       "id": "englishpod-dialogue-0234-039",
-      "text": "Sure, no problem.",
+      "text": "sure not a problem!",
       "startSec": 104.91,
       "endSec": 106.23,
       "zh": "当然，没问题。"
@@ -292,14 +292,14 @@
     },
     {
       "id": "englishpod-dialogue-0234-041",
-      "text": "Now, off home and away to bed.",
+      "text": "Now off you go and away to bed.",
       "startSec": 107.55,
       "endSec": 109.47,
       "zh": "现在回家上床休息吧。"
     },
     {
       "id": "englishpod-dialogue-0234-042",
-      "text": "If you have any questions, just give me a call.",
+      "text": "If you have any questions just give me a call!",
       "startSec": 109.83,
       "endSec": 111.97,
       "zh": "如果有任何问题，就给我打电话。"
@@ -313,14 +313,14 @@
     },
     {
       "id": "englishpod-dialogue-0234-044",
-      "text": "Thanks Doc.",
+      "text": "Thanks doc,",
       "startSec": 114.11,
       "endSec": 115.07,
       "zh": "谢谢医生。"
     },
     {
       "id": "englishpod-dialogue-0234-045",
-      "text": "Bye.",
+      "text": "bye!",
       "startSec": 115.51,
       "endSec": 115.99,
       "zh": "再见。"

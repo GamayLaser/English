@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "401aa99ff6c8db169df37d3da60ac9b9979374023df40b74dd004f849eeb1dbe",
   "duration": 80.091,
-  "content": "EnglishPod.com\nHello?\nHey, do you want to go out tonight?\nNo, I think I'll pass.\nMark broke up with me.\nI feel awful.\nWhat?\nWhat happened?\nJust last week you were talking about going on vacation together.\nI don't know what I did wrong.\nwrong.\nHe said he needed some space to figure things out.\nHe said, I didn't do anything wrong, that I'm a great person, just not the one for him.\nThat's so cliche.\nMark's not worth your time, Lydia.\nYou deserve so much better.\nI know we had hit a rough patch,\nbut I had hoped we could work it out next weekend when we both had some time off.\nI think he found someone else.\nI had been getting suspicious because he had been spending a lot of time with a co-worker.\nWhatever.\nHe's a jerk.\nForget about him.\nThere are many more fish in the sea.\nTalk about being cliche, Maggie.\nBut you're right.\nThere's no use for me to sulk around.\nLet's go out tonight.",
+  "content": "EnglishPod.com\nHello?\nHey! Do you want to go out tonight?\nNo, I think I'll pass.\nMark broke up with me.\nI feel awful.\nWhat?!?\nWhat happened?\nJust last week you were talking about going on vacation together!\nI don't know what I did wrong.\nWrong.\nHe said he needed some space to figure things out...\nHe said I didn't do anything wrong, that I'm a great person... just not the one for him... Ugh!\nThat's so cliche.\nMark's not worth your time, Lydia.\nYou deserve so much better!\nI know we had hit a rough patch\nbut I had hoped we could work it out next weekend, when we both had some time off...\nI think he found someone else.\nI had been getting suspicious because he had been spending a lot of time with a coworker...\nWhatever.\nHe's a jerk,\nforget about him!\nThere are many more fish in the sea.\nTalk about being clich ′ e, Maggie!\nBut you 're right.\nThere's no use for me to sulk around...\nLet's go out tonight!",
   "cues": [
     {
       "id": "englishpod-dialogue-0281-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0281-003",
-      "text": "Hey, do you want to go out tonight?",
+      "text": "Hey! Do you want to go out tonight?",
       "startSec": 9.12,
       "endSec": 11.24,
       "zh": "嘿，你今晚想出去吗？"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0281-007",
-      "text": "What?",
+      "text": "What?!?",
       "startSec": 18.7,
       "endSec": 19.12,
       "zh": "什么？"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0281-009",
-      "text": "Just last week you were talking about going on vacation together.",
+      "text": "Just last week you were talking about going on vacation together!",
       "startSec": 21.08,
       "endSec": 24.52,
       "zh": "就在上周你们还在说要一起去度假呢。"
@@ -82,21 +82,21 @@
     },
     {
       "id": "englishpod-dialogue-0281-011",
-      "text": "wrong.",
+      "text": "Wrong.",
       "startSec": 27.16,
       "endSec": 27.28,
       "zh": "做错了。"
     },
     {
       "id": "englishpod-dialogue-0281-012",
-      "text": "He said he needed some space to figure things out.",
+      "text": "He said he needed some space to figure things out...",
       "startSec": 27.72,
       "endSec": 31.1,
       "zh": "他说他需要一些空间来把事情想清楚。"
     },
     {
       "id": "englishpod-dialogue-0281-013",
-      "text": "He said, I didn't do anything wrong, that I'm a great person, just not the one for him.",
+      "text": "He said I didn't do anything wrong, that I'm a great person... just not the one for him... Ugh!",
       "startSec": 31.48,
       "endSec": 36.92,
       "zh": "他说，我没做错任何事，我是个很好的人，只是不是他的那个人。"
@@ -117,21 +117,21 @@
     },
     {
       "id": "englishpod-dialogue-0281-016",
-      "text": "You deserve so much better.",
+      "text": "You deserve so much better!",
       "startSec": 42.7,
       "endSec": 44.36,
       "zh": "你值得更好的。"
     },
     {
       "id": "englishpod-dialogue-0281-017",
-      "text": "I know we had hit a rough patch,.",
+      "text": "I know we had hit a rough patch",
       "startSec": 44.94,
       "endSec": 46.96,
       "zh": "我知道我们之前经历了一段困难时期，"
     },
     {
       "id": "englishpod-dialogue-0281-018",
-      "text": "but I had hoped we could work it out next weekend when we both had some time off.",
+      "text": "but I had hoped we could work it out next weekend, when we both had some time off...",
       "startSec": 47.56,
       "endSec": 51.82,
       "zh": "但我本来希望下周末我们都有空的时候能解决这个问题。"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0281-020",
-      "text": "I had been getting suspicious because he had been spending a lot of time with a co-worker.",
+      "text": "I had been getting suspicious because he had been spending a lot of time with a coworker...",
       "startSec": 55.26,
       "endSec": 59.64,
       "zh": "我一直有点怀疑，因为他和一个同事待在一起的时间很多。"
@@ -159,14 +159,14 @@
     },
     {
       "id": "englishpod-dialogue-0281-022",
-      "text": "He's a jerk.",
+      "text": "He's a jerk,",
       "startSec": 61.2,
       "endSec": 62.04,
       "zh": "他是个混蛋。"
     },
     {
       "id": "englishpod-dialogue-0281-023",
-      "text": "Forget about him.",
+      "text": "forget about him!",
       "startSec": 62.4,
       "endSec": 63.22,
       "zh": "忘了他吧。"
@@ -180,28 +180,28 @@
     },
     {
       "id": "englishpod-dialogue-0281-025",
-      "text": "Talk about being cliche, Maggie.",
+      "text": "Talk about being clich ′ e, Maggie!",
       "startSec": 66.94,
       "endSec": 68.96,
       "zh": "还说别人老套呢，玛吉。"
     },
     {
       "id": "englishpod-dialogue-0281-026",
-      "text": "But you're right.",
+      "text": "But you 're right.",
       "startSec": 69.52,
       "endSec": 70.96,
       "zh": "但你说得对。"
     },
     {
       "id": "englishpod-dialogue-0281-027",
-      "text": "There's no use for me to sulk around.",
+      "text": "There's no use for me to sulk around...",
       "startSec": 71.32,
       "endSec": 73.34,
       "zh": "我闷闷不乐也没用。"
     },
     {
       "id": "englishpod-dialogue-0281-028",
-      "text": "Let's go out tonight.",
+      "text": "Let's go out tonight!",
       "startSec": 74.26,
       "endSec": 75.16,
       "zh": "我们今晚出去吧。"

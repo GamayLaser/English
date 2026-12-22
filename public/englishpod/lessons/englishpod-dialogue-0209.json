@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "7c500e73da4c1e371c9b99476f80c967db200c57788f0356c7287caf0600ca95",
   "duration": 55.145,
-  "content": "EnglishPod.com Have\nyou heard?\nNo.\nGo on, tell me.\nWhat's the latest office gossip?\nWell, you didn't hear this from me, but the rumor is Paula is getting a promotion.\nNo way!\nBut she's a terrible worker, and you can't trust her.\nShe's so two-faced, you can't believe anything she says.\nHey guys, what are you two whispering about?\nOh, hi Paula!\nHow are you?\nI've got some good news!\nI'm getting a promotion!\nCongratulations!\nWho can I with just saying that you were the best person for the job?\nYes, you're the best!",
+  "content": "EnglishPod.com Have\nyou heard? Hm?\nNo...\nGo on, tell me,\nwhat's the latest office gossip?\nWell, you didn't hear this from me but the rumor is.......... is getting a promotion!\nNo way!\nBut... she's a terrible worker... and you can't trust her...\nShe's so two-faced – you can't believe anything she says!\nHey guys, what are you two whispering about?\nOh Hi Paula!\nHow are you?\nI've got some good news!\nI'm getting a promotion!\nCongratulations!\nEric and I were just saying that you are the best person forthe job....\nYes! You're the best!",
   "cues": [
     {
       "id": "englishpod-dialogue-0209-001",
@@ -19,35 +19,35 @@
     },
     {
       "id": "englishpod-dialogue-0209-002",
-      "text": "you heard?",
+      "text": "you heard? Hm?",
       "startSec": 11.56,
       "endSec": 12.14,
       "zh": "听说了吗？"
     },
     {
       "id": "englishpod-dialogue-0209-003",
-      "text": "No.",
+      "text": "No...",
       "startSec": 13.09,
       "endSec": 13.53,
       "zh": "没有。"
     },
     {
       "id": "englishpod-dialogue-0209-004",
-      "text": "Go on, tell me.",
+      "text": "Go on, tell me,",
       "startSec": 13.75,
       "endSec": 14.55,
       "zh": "快说，告诉我。"
     },
     {
       "id": "englishpod-dialogue-0209-005",
-      "text": "What's the latest office gossip?",
+      "text": "what's the latest office gossip?",
       "startSec": 14.63,
       "endSec": 15.97,
       "zh": "办公室最新的八卦是什么？"
     },
     {
       "id": "englishpod-dialogue-0209-006",
-      "text": "Well, you didn't hear this from me, but the rumor is Paula is getting a promotion.",
+      "text": "Well, you didn't hear this from me but the rumor is.......... is getting a promotion!",
       "startSec": 16.45,
       "endSec": 23.04,
       "zh": "嗯，你别跟别人说是我说的，但有传言说 Paula 要升职了。"
@@ -61,14 +61,14 @@
     },
     {
       "id": "englishpod-dialogue-0209-008",
-      "text": "But she's a terrible worker, and you can't trust her.",
+      "text": "But... she's a terrible worker... and you can't trust her...",
       "startSec": 25.0,
       "endSec": 28.02,
       "zh": "但她工作很差劲，而且你不能信任她。"
     },
     {
       "id": "englishpod-dialogue-0209-009",
-      "text": "She's so two-faced, you can't believe anything she says.",
+      "text": "She's so two-faced – you can't believe anything she says!",
       "startSec": 28.28,
       "endSec": 31.21,
       "zh": "她特别两面派，她说的话你一句都不能信。"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0209-011",
-      "text": "Oh, hi Paula!",
+      "text": "Oh Hi Paula!",
       "startSec": 33.54,
       "endSec": 35.24,
       "zh": "哦，嗨，Paula！"
@@ -117,14 +117,14 @@
     },
     {
       "id": "englishpod-dialogue-0209-016",
-      "text": "Who can I with just saying that you were the best person for the job?",
+      "text": "Eric and I were just saying that you are the best person forthe job....",
       "startSec": 41.68,
       "endSec": 44.78,
       "zh": "我刚才正说你是这个职位的最佳人选呢，谁能比得上你？"
     },
     {
       "id": "englishpod-dialogue-0209-017",
-      "text": "Yes, you're the best!",
+      "text": "Yes! You're the best!",
       "startSec": 44.9,
       "endSec": 46.5,
       "zh": "是啊，你最棒了！"

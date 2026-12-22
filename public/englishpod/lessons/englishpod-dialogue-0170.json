@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "132db16d6d6d54a7d05904854b66db24053838c9fca40791119d9a9c5c45fcbc",
   "duration": 78.603,
-  "content": "EnglishPod.com Man,\nI'm freaking out.\nYou gotta help me.\nWhoa, whoa, take it easy, relax.\nGeez, you're sweating like a pig.\nWhat's going on?\nI can't go through with this.\nI just can't.\nI'm not ready for marriage.\nWhat was I thinking?\nI'm only 35 years old.\nI've got my entire life ahead of me.\nAdventure's waiting.\nI can't settle down yet.\nWhat are you talking about?\nIt wasn't more than a month ago that you were rambling on about how you are tired of living the life of a bachelor and how you envy your friends that have a family.\nI know, I know.\nLet's think this through.\nFirst of all, you cannot leave Amy at the altar.\nNot only will she be humiliated and kill you, but she is the woman that you love and the woman of your dreams.\nWhy would you want to end that or jeopardize it like this?\nSecond of all, you were just getting cold feet.\nYou know deep down inside that you'd want to marry her.\nSo cut the crap and do it.\nYou're right.\nI'm being crazy.\nOkay, I'm ready.\nLet's do this.\nGreat.\nPhew!\nThat was a close one.\nYou had me going there for a minute.\nI thought I was gonna have to slap some sense into you.",
+  "content": "EnglishPod.com Man,\nI'm freaking out!\nYou gotta help me!\nWhoa whoa take it easy, relax.\nGeez, you're sweating like a pig!\nWhat's going on?\nI can't go through with this!\nI just can't!\nI'm not ready for marriage!\nWhat was I thinking?\nI'm only thirty five years old!\nI've got my entire life ahead of me,\nadventures waiting!\nI can't settle down yet!\nWhat are you talking about?\nIt wasn't more than a month ago that you were rambling on about how you are tired of living the life of a bachelor and how you envy your friends that have a family!\nI know I know!\nLet's think this through.\nFirst of all, you cannot leave Amy at the altar.\nNot only will she be humiliated and kill you, but she is the woman that you love andthe woman of your dreams!\nWhy would you want to end that or jeopardize it like this?\nSecond of all, you are just getting cold feet.\nYou know deep down inside that you want to marry her,\nso cut the crap and do it!\nYou're right.\nI'm being crazy!\nOk, I'm ready,\nlets do this!\nGreat!\nPhew!\nThat was a close one!\nYou had me going there for a minute\nI thought I was gonna have to slap some sense into you",
   "cues": [
     {
       "id": "englishpod-dialogue-0170-001",
@@ -19,28 +19,28 @@
     },
     {
       "id": "englishpod-dialogue-0170-002",
-      "text": "I'm freaking out.",
+      "text": "I'm freaking out!",
       "startSec": 7.2,
       "endSec": 8.1,
       "zh": "我快吓死了。"
     },
     {
       "id": "englishpod-dialogue-0170-003",
-      "text": "You gotta help me.",
+      "text": "You gotta help me!",
       "startSec": 8.32,
       "endSec": 9.16,
       "zh": "你得帮帮我。"
     },
     {
       "id": "englishpod-dialogue-0170-004",
-      "text": "Whoa, whoa, take it easy, relax.",
+      "text": "Whoa whoa take it easy, relax.",
       "startSec": 9.28,
       "endSec": 11.84,
       "zh": "哇，哇，放轻松，别紧张。"
     },
     {
       "id": "englishpod-dialogue-0170-005",
-      "text": "Geez, you're sweating like a pig.",
+      "text": "Geez, you're sweating like a pig!",
       "startSec": 12.42,
       "endSec": 14.24,
       "zh": "天哪，你汗流浃背。"
@@ -54,21 +54,21 @@
     },
     {
       "id": "englishpod-dialogue-0170-007",
-      "text": "I can't go through with this.",
+      "text": "I can't go through with this!",
       "startSec": 15.66,
       "endSec": 16.94,
       "zh": "我没法完成这件事。"
     },
     {
       "id": "englishpod-dialogue-0170-008",
-      "text": "I just can't.",
+      "text": "I just can't!",
       "startSec": 17.14,
       "endSec": 18.04,
       "zh": "我就是不行。"
     },
     {
       "id": "englishpod-dialogue-0170-009",
-      "text": "I'm not ready for marriage.",
+      "text": "I'm not ready for marriage!",
       "startSec": 18.08,
       "endSec": 19.3,
       "zh": "我还没准备好结婚。"
@@ -82,28 +82,28 @@
     },
     {
       "id": "englishpod-dialogue-0170-011",
-      "text": "I'm only 35 years old.",
+      "text": "I'm only thirty five years old!",
       "startSec": 20.92,
       "endSec": 22.6,
       "zh": "我才35岁。"
     },
     {
       "id": "englishpod-dialogue-0170-012",
-      "text": "I've got my entire life ahead of me.",
+      "text": "I've got my entire life ahead of me,",
       "startSec": 22.92,
       "endSec": 24.76,
       "zh": "我的人生还长着呢。"
     },
     {
       "id": "englishpod-dialogue-0170-013",
-      "text": "Adventure's waiting.",
+      "text": "adventures waiting!",
       "startSec": 24.79,
       "endSec": 25.74,
       "zh": "冒险在等着我。"
     },
     {
       "id": "englishpod-dialogue-0170-014",
-      "text": "I can't settle down yet.",
+      "text": "I can't settle down yet!",
       "startSec": 25.9,
       "endSec": 27.06,
       "zh": "我还不能安定下来。"
@@ -117,14 +117,14 @@
     },
     {
       "id": "englishpod-dialogue-0170-016",
-      "text": "It wasn't more than a month ago that you were rambling on about how you are tired of living the life of a bachelor and how you envy your friends that have a family.",
+      "text": "It wasn't more than a month ago that you were rambling on about how you are tired of living the life of a bachelor and how you envy your friends that have a family!",
       "startSec": 28.98,
       "endSec": 36.86,
       "zh": "不到一个月前，你还在唠叨说你厌倦了单身汉的生活，羡慕那些有家庭的朋友。"
     },
     {
       "id": "englishpod-dialogue-0170-017",
-      "text": "I know, I know.",
+      "text": "I know I know!",
       "startSec": 37.08,
       "endSec": 38.3,
       "zh": "我知道，我知道。"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0170-020",
-      "text": "Not only will she be humiliated and kill you, but she is the woman that you love and the woman of your dreams.",
+      "text": "Not only will she be humiliated and kill you, but she is the woman that you love andthe woman of your dreams!",
       "startSec": 43.08,
       "endSec": 48.92,
       "zh": "她不仅会丢脸、会杀了你，而且她是你爱的女人，是你的梦中情人。"
@@ -159,21 +159,21 @@
     },
     {
       "id": "englishpod-dialogue-0170-022",
-      "text": "Second of all, you were just getting cold feet.",
+      "text": "Second of all, you are just getting cold feet.",
       "startSec": 52.78,
       "endSec": 55.06,
       "zh": "其次，你只是临阵退缩了。"
     },
     {
       "id": "englishpod-dialogue-0170-023",
-      "text": "You know deep down inside that you'd want to marry her.",
+      "text": "You know deep down inside that you want to marry her,",
       "startSec": 55.25,
       "endSec": 58.15,
       "zh": "你内心深处知道你想娶她。"
     },
     {
       "id": "englishpod-dialogue-0170-024",
-      "text": "So cut the crap and do it.",
+      "text": "so cut the crap and do it!",
       "startSec": 58.29,
       "endSec": 59.61,
       "zh": "所以别废话了，去做吧。"
@@ -187,28 +187,28 @@
     },
     {
       "id": "englishpod-dialogue-0170-026",
-      "text": "I'm being crazy.",
+      "text": "I'm being crazy!",
       "startSec": 60.93,
       "endSec": 61.71,
       "zh": "我疯了。"
     },
     {
       "id": "englishpod-dialogue-0170-027",
-      "text": "Okay, I'm ready.",
+      "text": "Ok, I'm ready,",
       "startSec": 62.25,
       "endSec": 63.23,
       "zh": "好了，我准备好了。"
     },
     {
       "id": "englishpod-dialogue-0170-028",
-      "text": "Let's do this.",
+      "text": "lets do this!",
       "startSec": 63.55,
       "endSec": 64.27,
       "zh": "我们开始吧。"
     },
     {
       "id": "englishpod-dialogue-0170-029",
-      "text": "Great.",
+      "text": "Great!",
       "startSec": 64.71,
       "endSec": 65.17,
       "zh": "太好了。"
@@ -222,21 +222,21 @@
     },
     {
       "id": "englishpod-dialogue-0170-031",
-      "text": "That was a close one.",
+      "text": "That was a close one!",
       "startSec": 66.17,
       "endSec": 67.27,
       "zh": "刚才好险。"
     },
     {
       "id": "englishpod-dialogue-0170-032",
-      "text": "You had me going there for a minute.",
+      "text": "You had me going there for a minute",
       "startSec": 67.55,
       "endSec": 68.89,
       "zh": "你刚才真把我吓到了。"
     },
     {
       "id": "englishpod-dialogue-0170-033",
-      "text": "I thought I was gonna have to slap some sense into you.",
+      "text": "I thought I was gonna have to slap some sense into you",
       "startSec": 69.05,
       "endSec": 71.43,
       "zh": "我还以为我得扇你几巴掌让你清醒过来。"

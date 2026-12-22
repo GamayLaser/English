@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "8648441a6cd80a52357ff9b9f7b6b26c2365957630f75dea00b73f8d02efb041",
   "duration": 85.133,
-  "content": "EnglishPod.com\nWelcome back soccer fans, my name is Rick Fields and as always I am joined by my commentating wingman Bob Copeland and we're in the break of soccer history today as Ecuador and Brazil are tied 1-1 as we begin the second half of\nthe 2022\nWorld Cup.\nThe ref calls the players for the kickoff and here we go.\nEcuador quickly passes the ball to the midfield but oh it's out of bounds.\nThat'll be a throw in for Brazil.\nAdreano has the ball and makes a long pass to Rubinho and the ref has called him offside.\nNo question about it he was offside by a mile.\nWe have a goal kick for Ecuador.\nEdison Mendes heads it to Valencia.\nHe shoots deflected by the defender and we have a corner kick.\nDelgado takes the corner.\nWe have a foul.\nOh no, Dita the goalkeeper has fouled the Ecuadorian player.\nHe gets a yellow card and that will be a penalty kick.\nThis is the perfect opportunity for Ecuador to get ahead in this match and become world champions.\nHe gets ready for the kick, he shoots and he...",
+  "content": "EnglishPod.com\nWelcome back, soccer fans. My name is Rick Fields and, as always, I am joined by my commentating wingman, Bob Copeland. And we're on the brink of soccer history today, as Ecuador and Brazil are tied one-one as we begin the second half of\nthe 2022\nWorld Cup!\nThe ref calls the players for the kick off, and here we go!\nEcuador quickly passes the ball to the midfield, but, ohhh, it's out of bounds.\nThat will be a throw in for Brazil.\nAdriano has the ball and makes a long pass to Robinho, and the ref has called him offside.\nNo question about it. He was offside by a mile!\nWe have a goal kick for Ecuador.\nEdison Mendez heads it to Valenica,\nhe shoots! Deflected by the defender and we have a corner kick.\nDelgado takes the corner.\nWe have a foul!\nOh no, Dida, the goalkeeper, has fouled the Ecuadorian player!\nHe gets a yellow card and that will be a penalty kick!\nThis is the perfect opportunity for Ecuador to get ahead in this match and become World Champions!\nHe gets ready for the kick. He shoots! and he...",
   "cues": [
     {
       "id": "englishpod-dialogue-0067-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0067-002",
-      "text": "Welcome back soccer fans, my name is Rick Fields and as always I am joined by my commentating wingman Bob Copeland and we're in the break of soccer history today as Ecuador and Brazil are tied 1-1 as we begin the second half of.",
+      "text": "Welcome back, soccer fans. My name is Rick Fields and, as always, I am joined by my commentating wingman, Bob Copeland. And we're on the brink of soccer history today, as Ecuador and Brazil are tied one-one as we begin the second half of",
       "startSec": 14.3,
       "endSec": 27.93,
       "zh": "欢迎回来，球迷朋友们，我是里克·菲尔兹，和往常一样，我的解说搭档鲍勃·科普兰也在我身边。今天我们将见证足球历史，厄瓜多尔和巴西以1比1战平，下半场即将开始，这是"
@@ -33,42 +33,42 @@
     },
     {
       "id": "englishpod-dialogue-0067-004",
-      "text": "World Cup.",
+      "text": "World Cup!",
       "startSec": 29.54,
       "endSec": 30.5,
       "zh": "世界杯。"
     },
     {
       "id": "englishpod-dialogue-0067-005",
-      "text": "The ref calls the players for the kickoff and here we go.",
+      "text": "The ref calls the players for the kick off, and here we go!",
       "startSec": 31.64,
       "endSec": 34.2,
       "zh": "裁判示意球员开球，比赛开始了。"
     },
     {
       "id": "englishpod-dialogue-0067-006",
-      "text": "Ecuador quickly passes the ball to the midfield but oh it's out of bounds.",
+      "text": "Ecuador quickly passes the ball to the midfield, but, ohhh, it's out of bounds.",
       "startSec": 34.44,
       "endSec": 38.33,
       "zh": "厄瓜多尔迅速将球传到中场，但哦，球出界了。"
     },
     {
       "id": "englishpod-dialogue-0067-007",
-      "text": "That'll be a throw in for Brazil.",
+      "text": "That will be a throw in for Brazil.",
       "startSec": 38.36,
       "endSec": 39.82,
       "zh": "巴西队获得界外球。"
     },
     {
       "id": "englishpod-dialogue-0067-008",
-      "text": "Adreano has the ball and makes a long pass to Rubinho and the ref has called him offside.",
+      "text": "Adriano has the ball and makes a long pass to Robinho, and the ref has called him offside.",
       "startSec": 40.36,
       "endSec": 45.34,
       "zh": "阿德里亚诺拿球，长传给鲁比尼奥，但裁判判他越位了。"
     },
     {
       "id": "englishpod-dialogue-0067-009",
-      "text": "No question about it he was offside by a mile.",
+      "text": "No question about it. He was offside by a mile!",
       "startSec": 45.68,
       "endSec": 48.04,
       "zh": "毫无疑问，他越位了很远。"
@@ -82,14 +82,14 @@
     },
     {
       "id": "englishpod-dialogue-0067-011",
-      "text": "Edison Mendes heads it to Valencia.",
+      "text": "Edison Mendez heads it to Valenica,",
       "startSec": 50.28,
       "endSec": 51.86,
       "zh": "爱迪生·门德斯头球传给瓦伦西亚。"
     },
     {
       "id": "englishpod-dialogue-0067-012",
-      "text": "He shoots deflected by the defender and we have a corner kick.",
+      "text": "he shoots! Deflected by the defender and we have a corner kick.",
       "startSec": 52.04,
       "endSec": 55.44,
       "zh": "他射门，被后卫挡出，我们获得角球。"
@@ -103,35 +103,35 @@
     },
     {
       "id": "englishpod-dialogue-0067-014",
-      "text": "We have a foul.",
+      "text": "We have a foul!",
       "startSec": 57.32,
       "endSec": 57.96,
       "zh": "有犯规。"
     },
     {
       "id": "englishpod-dialogue-0067-015",
-      "text": "Oh no, Dita the goalkeeper has fouled the Ecuadorian player.",
+      "text": "Oh no, Dida, the goalkeeper, has fouled the Ecuadorian player!",
       "startSec": 58.9,
       "endSec": 62.5,
       "zh": "哦不，门将迪塔对厄瓜多尔球员犯规了。"
     },
     {
       "id": "englishpod-dialogue-0067-016",
-      "text": "He gets a yellow card and that will be a penalty kick.",
+      "text": "He gets a yellow card and that will be a penalty kick!",
       "startSec": 62.94,
       "endSec": 65.5,
       "zh": "他得到一张黄牌，这将是一个点球。"
     },
     {
       "id": "englishpod-dialogue-0067-017",
-      "text": "This is the perfect opportunity for Ecuador to get ahead in this match and become world champions.",
+      "text": "This is the perfect opportunity for Ecuador to get ahead in this match and become World Champions!",
       "startSec": 65.96,
       "endSec": 70.08,
       "zh": "这是厄瓜多尔在比赛中取得领先并成为世界冠军的绝佳机会。"
     },
     {
       "id": "englishpod-dialogue-0067-018",
-      "text": "He gets ready for the kick, he shoots and he...",
+      "text": "He gets ready for the kick. He shoots! and he...",
       "startSec": 70.64,
       "endSec": 74.1,
       "zh": "他准备好罚球，射门，他……"

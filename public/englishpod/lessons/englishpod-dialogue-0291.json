@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "9f453fbd54138d7ae012917a2b6742e1faccb4c21d998c8165bae7e79dd21eab",
   "duration": 86.962,
-  "content": "EnglishPod.com Hi,\nwelcome to Happy Buddha.\nCan I get you anything to drink?\nCoke for me please.\nI'll have a sprite.\nOkay, I'll go get that for you.\nAre there any questions with the menu?\nDo you use MSG?\nNo ma'am, we are MSG free.\nOh man, I haven't had Chinese food in so long I want everything.\nThis place has the best sesame chicken.\nYeah, I've been craving Chinese for such a long time.\nI used to get takeout all the time.\nIt's definitely been a while.\nLet's start off with some crab rangoon.\nOh, yeah, that sounds good.\nI think I'm going to get the sesame chicken with fried rice, a spring roll and egg drop soup.\nIt's so tempting to order everything on the menu.\nIt all looks so appetizing.\nI think I'll get General Toad's chicken, hot and sour soup, fried wontons, and white rice.\nAren't you supposed to be on a diet?\nYou should at least get brown rice.\nI don't think so.\nI hate brown rice.\nAnd I'm so sick of eating healthy all the time.\nI've been eating so much salad, I swear I've forgotten what meat tastes like.\nThere's no better remedy than some nice, greasy, calorie-laden Chinese food.\nI might even get an order of broccoli beef.\nOh gosh, I'm so hungry.\nLet's call the waitress over.",
+  "content": "EnglishPod.com Hi,\nwelcome to Happy Buddah!\nCan I get you anything to drink? A\nCoke for me, please. Andrea:\nI'll have a Sprite.\nOkay, I'll go get that for you.\nAre there any questions with the menu? Andrea:\nDo you use MSG?\nNo ma'am, we are MSG-free.\nOh man, I haven't had Chinese food in so long! I want everything!\nThis place has the BEST sesame chicken.\nYeah, I've been craving Chinese for such a long time.\nI used to get take-out all the time.\nIt's definitely been a while.\nLet's start off with some crab rangoon.\nOoh yeah, that sounds good.\nI think I'm going to get the sesame chicken with fried rice, a spring roll, and egg drop soup.\nIt's so tempting to order everything on the menu,\nit all looks so appetizing!\nI think I'll get General Tso's chicken, hot and sour soup, fried wontons, and white rice.\nAren't you supposed to be on a diet?\nYou should at least get brown rice.\nI don't think so!\nI hate brown rice,\nand I'm so sick of eating healthy all the time.\nI've been eating so much salad I swear I've forgotten what meat tastes like!\nThere's no better remedy than some nice, greasy, calorieladen Chinese food.\nI might even get an order of broccoli beef!\nGosh, I'm so hungry!\nLet's call the waitress over!",
   "cues": [
     {
       "id": "englishpod-dialogue-0291-001",
@@ -19,28 +19,28 @@
     },
     {
       "id": "englishpod-dialogue-0291-002",
-      "text": "welcome to Happy Buddha.",
+      "text": "welcome to Happy Buddah!",
       "startSec": 6.48,
       "endSec": 7.58,
       "zh": "欢迎光临快乐佛餐厅。"
     },
     {
       "id": "englishpod-dialogue-0291-003",
-      "text": "Can I get you anything to drink?",
+      "text": "Can I get you anything to drink? A",
       "startSec": 7.72,
       "endSec": 9.12,
       "zh": "需要来点喝的吗？"
     },
     {
       "id": "englishpod-dialogue-0291-004",
-      "text": "Coke for me please.",
+      "text": "Coke for me, please. Andrea:",
       "startSec": 9.52,
       "endSec": 10.64,
       "zh": "请给我一杯可乐。"
     },
     {
       "id": "englishpod-dialogue-0291-005",
-      "text": "I'll have a sprite.",
+      "text": "I'll have a Sprite.",
       "startSec": 10.74,
       "endSec": 11.58,
       "zh": "我要一杯雪碧。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0291-007",
-      "text": "Are there any questions with the menu?",
+      "text": "Are there any questions with the menu? Andrea:",
       "startSec": 14.5,
       "endSec": 16.08,
       "zh": "菜单有什么问题吗？"
@@ -68,21 +68,21 @@
     },
     {
       "id": "englishpod-dialogue-0291-009",
-      "text": "No ma'am, we are MSG free.",
+      "text": "No ma'am, we are MSG-free.",
       "startSec": 18.1,
       "endSec": 20.1,
       "zh": "不用，女士，我们不用味精。"
     },
     {
       "id": "englishpod-dialogue-0291-010",
-      "text": "Oh man, I haven't had Chinese food in so long I want everything.",
+      "text": "Oh man, I haven't had Chinese food in so long! I want everything!",
       "startSec": 24.36,
       "endSec": 28.92,
       "zh": "天哪，我好久没吃中餐了，什么都想吃。"
     },
     {
       "id": "englishpod-dialogue-0291-011",
-      "text": "This place has the best sesame chicken.",
+      "text": "This place has the BEST sesame chicken.",
       "startSec": 29.42,
       "endSec": 32.12,
       "zh": "这家的芝麻鸡最好吃了。"
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0291-013",
-      "text": "I used to get takeout all the time.",
+      "text": "I used to get take-out all the time.",
       "startSec": 35.14,
       "endSec": 37.03,
       "zh": "我以前经常点外卖。"
@@ -117,35 +117,35 @@
     },
     {
       "id": "englishpod-dialogue-0291-016",
-      "text": "Oh, yeah, that sounds good.",
+      "text": "Ooh yeah, that sounds good.",
       "startSec": 40.58,
       "endSec": 42.42,
       "zh": "哦，好啊，听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0291-017",
-      "text": "I think I'm going to get the sesame chicken with fried rice, a spring roll and egg drop soup.",
+      "text": "I think I'm going to get the sesame chicken with fried rice, a spring roll, and egg drop soup.",
       "startSec": 42.9,
       "endSec": 48.48,
       "zh": "我想点芝麻鸡配炒饭、一个春卷和蛋花汤。"
     },
     {
       "id": "englishpod-dialogue-0291-018",
-      "text": "It's so tempting to order everything on the menu.",
+      "text": "It's so tempting to order everything on the menu,",
       "startSec": 48.76,
       "endSec": 51.58,
       "zh": "真想菜单上每样都点一份。"
     },
     {
       "id": "englishpod-dialogue-0291-019",
-      "text": "It all looks so appetizing.",
+      "text": "it all looks so appetizing!",
       "startSec": 51.64,
       "endSec": 53.86,
       "zh": "看起来都好好吃。"
     },
     {
       "id": "englishpod-dialogue-0291-020",
-      "text": "I think I'll get General Toad's chicken, hot and sour soup, fried wontons, and white rice.",
+      "text": "I think I'll get General Tso's chicken, hot and sour soup, fried wontons, and white rice.",
       "startSec": 54.08,
       "endSec": 59.5,
       "zh": "我要左宗棠鸡、酸辣汤、炸馄饨和白米饭。"
@@ -166,56 +166,56 @@
     },
     {
       "id": "englishpod-dialogue-0291-023",
-      "text": "I don't think so.",
+      "text": "I don't think so!",
       "startSec": 63.6,
       "endSec": 64.55,
       "zh": "我才不要。"
     },
     {
       "id": "englishpod-dialogue-0291-024",
-      "text": "I hate brown rice.",
+      "text": "I hate brown rice,",
       "startSec": 64.58,
       "endSec": 65.56,
       "zh": "我讨厌糙米。"
     },
     {
       "id": "englishpod-dialogue-0291-025",
-      "text": "And I'm so sick of eating healthy all the time.",
+      "text": "and I'm so sick of eating healthy all the time.",
       "startSec": 65.66,
       "endSec": 67.9,
       "zh": "而且我受够了一直吃健康食品。"
     },
     {
       "id": "englishpod-dialogue-0291-026",
-      "text": "I've been eating so much salad, I swear I've forgotten what meat tastes like.",
+      "text": "I've been eating so much salad I swear I've forgotten what meat tastes like!",
       "startSec": 68.08,
       "endSec": 71.96,
       "zh": "我吃了太多沙拉，我发誓我都忘了肉是什么味道了。"
     },
     {
       "id": "englishpod-dialogue-0291-027",
-      "text": "There's no better remedy than some nice, greasy, calorie-laden Chinese food.",
+      "text": "There's no better remedy than some nice, greasy, calorieladen Chinese food.",
       "startSec": 72.26,
       "endSec": 77.08,
       "zh": "没有什么比油腻、高热量的中餐更能治愈我了。"
     },
     {
       "id": "englishpod-dialogue-0291-028",
-      "text": "I might even get an order of broccoli beef.",
+      "text": "I might even get an order of broccoli beef!",
       "startSec": 77.42,
       "endSec": 79.28,
       "zh": "我可能还会点一份西兰花牛肉。"
     },
     {
       "id": "englishpod-dialogue-0291-029",
-      "text": "Oh gosh, I'm so hungry.",
+      "text": "Gosh, I'm so hungry!",
       "startSec": 79.48,
       "endSec": 81.1,
       "zh": "天哪，我好饿。"
     },
     {
       "id": "englishpod-dialogue-0291-030",
-      "text": "Let's call the waitress over.",
+      "text": "Let's call the waitress over!",
       "startSec": 81.16,
       "endSec": 82.44,
       "zh": "我们把服务员叫过来吧。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "3202247127f0af6ae8091977b4f058c7d56e45e610d79238cc091652fc9176b8",
   "duration": 52.454,
-  "content": "EnglishPod.com\nHey, Daddy, you look great today.\nI like your tie.\nBy the way, I was wondering can I- No.\nI haven't even told you what it is yet.\nOkay, okay.\nWhat do you want?\nDo you think I could borrow the car?\nI'm going to a concert tonight.\nUm, I don't think so.\nI need the car tonight to pick up your mother.\nUgh!\nI told you about it last week!\nSmelly Toes is playing, and Eric asked if I would go with him.\nWho is this Eric guy?\nDuh!\nHe's like the hottest and most popular guy at school.\nCome on, Dad, please!\nNo can do.\nSorry.\nFine then.\nWould you mind giving me 100 bucks?\nNo way.\nUgh!\nThat's so unfair!",
+  "content": "EnglishPod.com\nHey daddy! You look great today;\nI like your tie!\nBy the way, I was wondering can I... NO!\nI havent even told you what it is yet!\nOkay, okay,\nwhat do you want?\nDo you think I could borrow the car?\nI'm going to a concert tonight.\nUm.. I don't think so.\nI need the car tonight to pick up your mother.\nUgg!\nI told you about it last week!\nSmelly Toes is playing, and Eric asked if I would go with him!\nWho's this Eric guy?\nDuh!\nHe's like the hottest and most popular guy at school!\nCome on, dad! Please!\nNo can do...\nSorry.\nFine then!\nWould you mind giving me 100 bucks?\nNo way!\nUgh!\nThat's so unfair!",
   "cues": [
     {
       "id": "englishpod-dialogue-0049-001",
@@ -19,42 +19,42 @@
     },
     {
       "id": "englishpod-dialogue-0049-002",
-      "text": "Hey, Daddy, you look great today.",
+      "text": "Hey daddy! You look great today;",
       "startSec": 6.06,
       "endSec": 8.68,
       "zh": "嘿，爸爸，你今天看起来真帅。"
     },
     {
       "id": "englishpod-dialogue-0049-003",
-      "text": "I like your tie.",
+      "text": "I like your tie!",
       "startSec": 9.0,
       "endSec": 9.9,
       "zh": "我喜欢你的领带。"
     },
     {
       "id": "englishpod-dialogue-0049-004",
-      "text": "By the way, I was wondering can I- No.",
+      "text": "By the way, I was wondering can I... NO!",
       "startSec": 10.28,
       "endSec": 12.94,
       "zh": "顺便问一下，我在想能不能——不行。"
     },
     {
       "id": "englishpod-dialogue-0049-005",
-      "text": "I haven't even told you what it is yet.",
+      "text": "I havent even told you what it is yet!",
       "startSec": 13.38,
       "endSec": 15.54,
       "zh": "我还没告诉你是什么事呢。"
     },
     {
       "id": "englishpod-dialogue-0049-006",
-      "text": "Okay, okay.",
+      "text": "Okay, okay,",
       "startSec": 15.98,
       "endSec": 16.84,
       "zh": "好吧，好吧。"
     },
     {
       "id": "englishpod-dialogue-0049-007",
-      "text": "What do you want?",
+      "text": "what do you want?",
       "startSec": 17.0,
       "endSec": 17.62,
       "zh": "你想要什么？"
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0049-010",
-      "text": "Um, I don't think so.",
+      "text": "Um.. I don't think so.",
       "startSec": 23.06,
       "endSec": 24.62,
       "zh": "嗯，我觉得不行。"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0049-012",
-      "text": "Ugh!",
+      "text": "Ugg!",
       "startSec": 26.58,
       "endSec": 27.2,
       "zh": "唉！"
@@ -103,14 +103,14 @@
     },
     {
       "id": "englishpod-dialogue-0049-014",
-      "text": "Smelly Toes is playing, and Eric asked if I would go with him.",
+      "text": "Smelly Toes is playing, and Eric asked if I would go with him!",
       "startSec": 29.54,
       "endSec": 32.8,
       "zh": "Smelly Toes 乐队要演出，Eric 问我愿不愿意和他一起去。"
     },
     {
       "id": "englishpod-dialogue-0049-015",
-      "text": "Who is this Eric guy?",
+      "text": "Who's this Eric guy?",
       "startSec": 33.12,
       "endSec": 34.34,
       "zh": "这个 Eric 是谁？"
@@ -124,21 +124,21 @@
     },
     {
       "id": "englishpod-dialogue-0049-017",
-      "text": "He's like the hottest and most popular guy at school.",
+      "text": "He's like the hottest and most popular guy at school!",
       "startSec": 35.3,
       "endSec": 37.9,
       "zh": "他可是学校里最帅、最受欢迎的男生。"
     },
     {
       "id": "englishpod-dialogue-0049-018",
-      "text": "Come on, Dad, please!",
+      "text": "Come on, dad! Please!",
       "startSec": 38.12,
       "endSec": 39.26,
       "zh": "拜托了，爸爸，求你了！"
     },
     {
       "id": "englishpod-dialogue-0049-019",
-      "text": "No can do.",
+      "text": "No can do...",
       "startSec": 40.08,
       "endSec": 40.74,
       "zh": "不行。"
@@ -152,7 +152,7 @@
     },
     {
       "id": "englishpod-dialogue-0049-021",
-      "text": "Fine then.",
+      "text": "Fine then!",
       "startSec": 41.56,
       "endSec": 42.26,
       "zh": "那好吧。"
@@ -166,7 +166,7 @@
     },
     {
       "id": "englishpod-dialogue-0049-023",
-      "text": "No way.",
+      "text": "No way!",
       "startSec": 44.72,
       "endSec": 45.76,
       "zh": "没门。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "8cbda28b30c34b64072db09bf3838f5c36afbd6c181818fd0ffe9399de06ad53",
   "duration": 69.616,
-  "content": "EnglishPod.com How\nmay I help you?\nMy car won't start.\nStupid old car.\nHold on.\nBefore you kick your car, let's go through some possible problems.\nFine.\nOkay.\nFirst of all, can you turn the key in the ignition?\nYeah.\nI'm here with my friend and he thinks it may be the spark plug or the starter motor.\nThose are possible problems, but tell me, when you turn the key, do you hear the starter motor crank?\nYeah.\nIt sounds like it usually does when I start the car, but nothing else happens.\nThe engine won't start.\nShould I maybe press the accelerator?\nNo.\nIf you step on the accelerator pedal,\nyou can flood the carburetor and your...\nSo, what do you think it is?\nI know this may seem like a silly question.\nThis is your car have...\nUm...\nYeah.\nRight.\nI got the car started.\nThanks for your help.\nI told you to fill the tank!",
+  "content": "EnglishPod.com How\nmay I help you?\nMy car won't start!\nStupid old car!\nHold on,\nbefore you kick your car let's go through some possible problems.\nFine.\nOk,\nfirst of all, can you turn the key in the ignition?\nYeah!\nI am here with my friend and he thinks it may be the spark plug or the starter motor.\nThose are possible problems, but tell me, when you turn the key, do you hear the starter motor crank?\nYeah,\nit sounds like it usually does when I start the car, but nothing else happens.\nThe engine won't start.\nShould I maybe press the accelerator?\nNo.\nIf you step on the accelerator pedal\nyou can flood the carburetor and your car will never start.\nSo what do you think it is?\nI know this may seem like a silly question,\nbut does your car have\nUm...\nYeah!\nRight!\nI got the car started!\nThanks for your help!\nI told you to fill the tank!",
   "cues": [
     {
       "id": "englishpod-dialogue-0221-001",
@@ -26,28 +26,28 @@
     },
     {
       "id": "englishpod-dialogue-0221-003",
-      "text": "My car won't start.",
+      "text": "My car won't start!",
       "startSec": 8.54,
       "endSec": 9.8,
       "zh": "我的车发动不起来了。"
     },
     {
       "id": "englishpod-dialogue-0221-004",
-      "text": "Stupid old car.",
+      "text": "Stupid old car!",
       "startSec": 10.18,
       "endSec": 11.44,
       "zh": "这破车。"
     },
     {
       "id": "englishpod-dialogue-0221-005",
-      "text": "Hold on.",
+      "text": "Hold on,",
       "startSec": 12.12,
       "endSec": 12.86,
       "zh": "等一下。"
     },
     {
       "id": "englishpod-dialogue-0221-006",
-      "text": "Before you kick your car, let's go through some possible problems.",
+      "text": "before you kick your car let's go through some possible problems.",
       "startSec": 13.1,
       "endSec": 16.1,
       "zh": "在您踢车之前，我们先来排查一下可能的问题。"
@@ -61,28 +61,28 @@
     },
     {
       "id": "englishpod-dialogue-0221-008",
-      "text": "Okay.",
+      "text": "Ok,",
       "startSec": 17.16,
       "endSec": 17.74,
       "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0221-009",
-      "text": "First of all, can you turn the key in the ignition?",
+      "text": "first of all, can you turn the key in the ignition?",
       "startSec": 17.94,
       "endSec": 20.18,
       "zh": "首先，您能把钥匙插进点火开关转动吗？"
     },
     {
       "id": "englishpod-dialogue-0221-010",
-      "text": "Yeah.",
+      "text": "Yeah!",
       "startSec": 20.68,
       "endSec": 21.22,
       "zh": "能。"
     },
     {
       "id": "englishpod-dialogue-0221-011",
-      "text": "I'm here with my friend and he thinks it may be the spark plug or the starter motor.",
+      "text": "I am here with my friend and he thinks it may be the spark plug or the starter motor.",
       "startSec": 21.54,
       "endSec": 26.18,
       "zh": "我和朋友在一起，他觉得可能是火花塞或者启动马达的问题。"
@@ -96,14 +96,14 @@
     },
     {
       "id": "englishpod-dialogue-0221-013",
-      "text": "Yeah.",
+      "text": "Yeah,",
       "startSec": 32.52,
       "endSec": 33.16,
       "zh": "听到了。"
     },
     {
       "id": "englishpod-dialogue-0221-014",
-      "text": "It sounds like it usually does when I start the car, but nothing else happens.",
+      "text": "it sounds like it usually does when I start the car, but nothing else happens.",
       "startSec": 33.51,
       "endSec": 37.67,
       "zh": "听起来和我平时启动车时一样，但别的什么都没发生。"
@@ -131,35 +131,35 @@
     },
     {
       "id": "englishpod-dialogue-0221-018",
-      "text": "If you step on the accelerator pedal,.",
+      "text": "If you step on the accelerator pedal",
       "startSec": 42.71,
       "endSec": 44.59,
       "zh": "如果您踩油门踏板，"
     },
     {
       "id": "englishpod-dialogue-0221-019",
-      "text": "you can flood the carburetor and your...",
+      "text": "you can flood the carburetor and your car will never start.",
       "startSec": 45.19,
       "endSec": 47.17,
       "zh": "可能会让化油器进油过多，然后您的……"
     },
     {
       "id": "englishpod-dialogue-0221-020",
-      "text": "So, what do you think it is?",
+      "text": "So what do you think it is?",
       "startSec": 48.57,
       "endSec": 50.05,
       "zh": "那您觉得是什么问题？"
     },
     {
       "id": "englishpod-dialogue-0221-021",
-      "text": "I know this may seem like a silly question.",
+      "text": "I know this may seem like a silly question,",
       "startSec": 50.63,
       "endSec": 52.79,
       "zh": "我知道这个问题可能听起来有点傻。"
     },
     {
       "id": "englishpod-dialogue-0221-022",
-      "text": "This is your car have...",
+      "text": "but does your car have",
       "startSec": 53.37,
       "endSec": 54.77,
       "zh": "您的车有没有……"
@@ -173,28 +173,28 @@
     },
     {
       "id": "englishpod-dialogue-0221-024",
-      "text": "Yeah.",
+      "text": "Yeah!",
       "startSec": 57.03,
       "endSec": 57.57,
       "zh": "有。"
     },
     {
       "id": "englishpod-dialogue-0221-025",
-      "text": "Right.",
+      "text": "Right!",
       "startSec": 58.23,
       "endSec": 58.83,
       "zh": "对。"
     },
     {
       "id": "englishpod-dialogue-0221-026",
-      "text": "I got the car started.",
+      "text": "I got the car started!",
       "startSec": 59.29,
       "endSec": 60.57,
       "zh": "我把车发动起来了。"
     },
     {
       "id": "englishpod-dialogue-0221-027",
-      "text": "Thanks for your help.",
+      "text": "Thanks for your help!",
       "startSec": 60.89,
       "endSec": 61.85,
       "zh": "谢谢您的帮助。"

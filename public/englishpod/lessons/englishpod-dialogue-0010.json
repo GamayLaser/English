@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "d5b9d5897210bafcc5566b94b4252dd2d6c8848d95521ae95f5970b4d1dc9b87",
   "duration": 86.1,
-  "content": "EnglishPod.com.\nAlright people, we're holding this meeting today because we've got to do something about our sales and we need to do it now.\nI want concrete solutions.\nHow do you plan to drive sales?\nRoger?\nWell, in fact, we're the most expensive in the market so maybe we need to lower our prices to match the competitors?\nLower our prices.\nNot very creative.\nIt'll never fly with Swann.\nWhat kind of thinking is that?\nJeez.\nAnyone have a better plan?\nNatalie?\nUm, perhaps a promotion.\nMaybe a two-for-one offer or something like that.\nWhat?\nThat's the same thing.\nBad idea.\nReally bad idea.\nDammit people, come on.\nThink!\nThe CEO will be here any minute.\nHello, Mr. Swann.\nOh, Mr. Swann.\nHello, Mr. Swann.\nDo we have any ideas yet?\nYes, Mr. Swan, we were kind of considering a two-for-one offer to get more competitive.\nA two-for-one promotion.\nHmm.\nI kind of like the sound of that.\nIt sounds like something we should consider.\nYeah, exactly!\nThat's just what I was thinking.\nIn fact, it's a brilliant idea.\nI'm glad we thought of that.\nVery creative.",
+  "content": "EnglishPod.com.\nAll right, people. We're holding this meeting today because we've got to do something about our sales, and we need to do it NOW!\nI want concrete solutions.\nHow do you intend to drive sales...\nRoger?\nWell, in fact, we're the most expensive in the market, so maybe we need to lower our prices to match the competitors?\nLower our prices?\nNot very creative.\nIt'll never fly with Swan.\nWhat kind of thinking is that?\nJeez.\nElse have a better plan?\nNatalie?\nUm, perhaps, um, a sales promotion.\nMaybe a two-for-one offer, or something like that!\nWhat?\nThat's the same thing.\nBad idea.\nReally bad idea.\nDammit people come on!\nThink!\nThe CEO will be here any minute.\nHello, Mr. Swann.\nOh, Mr. Swann.\nHello, Mr. Swann.\nDo we have any ideas yet?\nYes Mr. Swan, we were kind of considering a two-for- one offer to get more competitive.\nA two-for-one promotion?\nHmm.\nI kind of like the sound of that.\nIt sounds like something we should consider.\nYeah, exactly.\nJust what I was thinking!\nIn fact, that's a brilliant idea!\nI'm glad we thought of that.\nVery creative.",
   "cues": [
     {
       "id": "englishpod-dialogue-0010-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0010-002",
-      "text": "Alright people, we're holding this meeting today because we've got to do something about our sales and we need to do it now.",
+      "text": "All right, people. We're holding this meeting today because we've got to do something about our sales, and we need to do it NOW!",
       "startSec": 13.6,
       "endSec": 20.52,
       "zh": "好了各位，我们今天开这个会，是因为我们必须对销售做点什么，而且现在就得做。"
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0010-004",
-      "text": "How do you plan to drive sales?",
+      "text": "How do you intend to drive sales...",
       "startSec": 23.22,
       "endSec": 24.6,
       "zh": "你打算怎么推动销售？"
@@ -47,14 +47,14 @@
     },
     {
       "id": "englishpod-dialogue-0010-006",
-      "text": "Well, in fact, we're the most expensive in the market so maybe we need to lower our prices to match the competitors?",
+      "text": "Well, in fact, we're the most expensive in the market, so maybe we need to lower our prices to match the competitors?",
       "startSec": 26.26,
       "endSec": 33.4,
       "zh": "嗯，事实上，我们是市场上最贵的，所以也许我们需要降价来和竞争对手持平？"
     },
     {
       "id": "englishpod-dialogue-0010-007",
-      "text": "Lower our prices.",
+      "text": "Lower our prices?",
       "startSec": 33.74,
       "endSec": 35.08,
       "zh": "降价。"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0010-009",
-      "text": "It'll never fly with Swann.",
+      "text": "It'll never fly with Swan.",
       "startSec": 36.39,
       "endSec": 37.76,
       "zh": "斯旺绝对不会同意的。"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0010-012",
-      "text": "Anyone have a better plan?",
+      "text": "Else have a better plan?",
       "startSec": 39.88,
       "endSec": 41.12,
       "zh": "有人有更好的计划吗？"
@@ -103,14 +103,14 @@
     },
     {
       "id": "englishpod-dialogue-0010-014",
-      "text": "Um, perhaps a promotion.",
+      "text": "Um, perhaps, um, a sales promotion.",
       "startSec": 42.2,
       "endSec": 44.66,
       "zh": "嗯，也许做个促销。"
     },
     {
       "id": "englishpod-dialogue-0010-015",
-      "text": "Maybe a two-for-one offer or something like that.",
+      "text": "Maybe a two-for-one offer, or something like that!",
       "startSec": 45.18,
       "endSec": 47.8,
       "zh": "比如买一送一之类的。"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0010-020",
-      "text": "Dammit people, come on.",
+      "text": "Dammit people come on!",
       "startSec": 51.91,
       "endSec": 53.1,
       "zh": "见鬼，各位，拜托。"
@@ -194,14 +194,14 @@
     },
     {
       "id": "englishpod-dialogue-0010-027",
-      "text": "Yes, Mr. Swan, we were kind of considering a two-for-one offer to get more competitive.",
+      "text": "Yes Mr. Swan, we were kind of considering a two-for- one offer to get more competitive.",
       "startSec": 62.6,
       "endSec": 67.4,
       "zh": "有的，斯旺先生，我们刚才在考虑做一个买一送一的活动，让竞争力更强一些。"
     },
     {
       "id": "englishpod-dialogue-0010-028",
-      "text": "A two-for-one promotion.",
+      "text": "A two-for-one promotion?",
       "startSec": 67.88,
       "endSec": 69.94,
       "zh": "买一送一的促销。"
@@ -229,21 +229,21 @@
     },
     {
       "id": "englishpod-dialogue-0010-032",
-      "text": "Yeah, exactly!",
+      "text": "Yeah, exactly.",
       "startSec": 73.96,
       "endSec": 75.18,
       "zh": "对，没错！"
     },
     {
       "id": "englishpod-dialogue-0010-033",
-      "text": "That's just what I was thinking.",
+      "text": "Just what I was thinking!",
       "startSec": 75.21,
       "endSec": 76.59,
       "zh": "这正是我想的。"
     },
     {
       "id": "englishpod-dialogue-0010-034",
-      "text": "In fact, it's a brilliant idea.",
+      "text": "In fact, that's a brilliant idea!",
       "startSec": 76.62,
       "endSec": 78.31,
       "zh": "事实上，这是个绝妙的主意。"

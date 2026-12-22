@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "b0f5a0328daad1078ef89b381d0f21c78aeab46fc1d698bc79523f9ba5fb75d1",
   "duration": 58.227,
-  "content": "EnglishPod.com Hello,\nthanks for calling 123 Tech Help.\nI'm Todd.\nHow can I help you?\nHello?\nCan you help me on my computer?\nOh man.\nIt's okay sir.\nCalm down.\nWhat happened?\nI turned on my laptop and it broke.\nI mean the monitor went black.\nOkay sir.\nIt sounds like you might have a virus.\nI don't feel sick.\nWell let me check.\nNope, nope.\nNo, your computer might have a virus.\nI mean, it has a bad program on it.\nMaybe that's why it crashed.\nI recommend that you run an antivirus program in order to safely remove any unwanted spyware or trojans.\nPhew.\nWait a minute.\nCrash?\nSpyware?\nTrojans?\nWhat?\nWhere?",
+  "content": "EnglishPod.com Hello,\nthanks for calling 123TechHelp,\nI'm Todd.\nHow can I help you?\nHello?\nCan you help me? My computer!\nOh man...\nIt's okay sir,\ncalm down.\nWhat happened?\nI turned on my laptop and it broke!\nI mean, the monitor went black!\nOk, sir,\nit sounds like you might have a virus.\nI don't feel\nsick,...let me check...\nNope, nope.\nNo, your computer might have a virus,\nI mean, it has a bad program on it.\nMaybe that's why it crashed.\nI recommend that you run an antivirus program in order to safely remove any unwanted spyware or Trojans.\nPhew.\nPhew!......Wait a minute,\nCRASH??!!\nSpyware?\nTrojans!\nWhat?\nWhere?",
   "cues": [
     {
       "id": "englishpod-dialogue-0203-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0203-002",
-      "text": "thanks for calling 123 Tech Help.",
+      "text": "thanks for calling 123TechHelp,",
       "startSec": 5.94,
       "endSec": 7.92,
       "zh": "感谢致电 123 技术支持。"
@@ -47,28 +47,28 @@
     },
     {
       "id": "englishpod-dialogue-0203-006",
-      "text": "Can you help me on my computer?",
+      "text": "Can you help me? My computer!",
       "startSec": 10.86,
       "endSec": 12.9,
       "zh": "你能帮我看看电脑吗？"
     },
     {
       "id": "englishpod-dialogue-0203-007",
-      "text": "Oh man.",
+      "text": "Oh man...",
       "startSec": 13.4,
       "endSec": 14.08,
       "zh": "天哪。"
     },
     {
       "id": "englishpod-dialogue-0203-008",
-      "text": "It's okay sir.",
+      "text": "It's okay sir,",
       "startSec": 14.28,
       "endSec": 15.14,
       "zh": "没事的，先生。"
     },
     {
       "id": "englishpod-dialogue-0203-009",
-      "text": "Calm down.",
+      "text": "calm down.",
       "startSec": 15.38,
       "endSec": 16.04,
       "zh": "冷静一下。"
@@ -82,42 +82,42 @@
     },
     {
       "id": "englishpod-dialogue-0203-011",
-      "text": "I turned on my laptop and it broke.",
+      "text": "I turned on my laptop and it broke!",
       "startSec": 17.12,
       "endSec": 18.94,
       "zh": "我打开笔记本电脑，它就坏了。"
     },
     {
       "id": "englishpod-dialogue-0203-012",
-      "text": "I mean the monitor went black.",
+      "text": "I mean, the monitor went black!",
       "startSec": 19.58,
       "endSec": 21.12,
       "zh": "我是说屏幕变黑了。"
     },
     {
       "id": "englishpod-dialogue-0203-013",
-      "text": "Okay sir.",
+      "text": "Ok, sir,",
       "startSec": 21.48,
       "endSec": 22.28,
       "zh": "好的，先生。"
     },
     {
       "id": "englishpod-dialogue-0203-014",
-      "text": "It sounds like you might have a virus.",
+      "text": "it sounds like you might have a virus.",
       "startSec": 22.42,
       "endSec": 24.28,
       "zh": "听起来您的电脑可能中了病毒。"
     },
     {
       "id": "englishpod-dialogue-0203-015",
-      "text": "I don't feel sick.",
+      "text": "I don't feel",
       "startSec": 24.76,
       "endSec": 26.3,
       "zh": "我没觉得不舒服啊。"
     },
     {
       "id": "englishpod-dialogue-0203-016",
-      "text": "Well let me check.",
+      "text": "sick,...let me check...",
       "startSec": 26.68,
       "endSec": 27.56,
       "zh": "让我查一下。"
@@ -131,7 +131,7 @@
     },
     {
       "id": "englishpod-dialogue-0203-018",
-      "text": "No, your computer might have a virus.",
+      "text": "No, your computer might have a virus,",
       "startSec": 29.79,
       "endSec": 33.07,
       "zh": "不是您，是您的电脑可能中了病毒。"
@@ -152,7 +152,7 @@
     },
     {
       "id": "englishpod-dialogue-0203-021",
-      "text": "I recommend that you run an antivirus program in order to safely remove any unwanted spyware or trojans.",
+      "text": "I recommend that you run an antivirus program in order to safely remove any unwanted spyware or Trojans.",
       "startSec": 38.13,
       "endSec": 44.39,
       "zh": "我建议您运行杀毒软件，以便安全清除任何不需要的间谍软件或木马。"
@@ -166,14 +166,14 @@
     },
     {
       "id": "englishpod-dialogue-0203-023",
-      "text": "Wait a minute.",
+      "text": "Phew!......Wait a minute,",
       "startSec": 46.37,
       "endSec": 47.09,
       "zh": "等一下。"
     },
     {
       "id": "englishpod-dialogue-0203-024",
-      "text": "Crash?",
+      "text": "CRASH??!!",
       "startSec": 47.55,
       "endSec": 48.13,
       "zh": "崩溃？"
@@ -187,7 +187,7 @@
     },
     {
       "id": "englishpod-dialogue-0203-026",
-      "text": "Trojans?",
+      "text": "Trojans!",
       "startSec": 49.95,
       "endSec": 50.77,
       "zh": "木马？"

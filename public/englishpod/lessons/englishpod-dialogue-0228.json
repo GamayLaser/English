@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "1501b733f86b82f82bf9e813dbc74b31d31c6e9ed87d634f8e20950786d741b7",
   "duration": 86.126,
-  "content": "EnglishPod.com Oh\nGeorge, what a beautiful day it is.\nThe sun is hot and there are just a few clouds scattered here and there.\nWhat a perfect day to be at the beach.\nThe kids are going to have so much fun and we'll be able to relax in the sun while they're playing.\nIt does seem like the perfect day.\nGlad we chose to get out of the city and enjoy the nice weather.\nThis looks like the perfect spot.\nOkay kids, put on your sunscreen while your mom and I set up camp.\nHere Mary, help me lay down these beach towels.\nThere we go.\nCan you help me with the umbrella?\nPerfect.\nOkay kids, here's a beach ball and a frisbee, a pail and a shovel.\nI want to see an impressive sand castle by the time we leave.\nDon't stray too far.\nWait!\nLeave your sandals here or put on your wet shoes.\nAnd stay in the shallow area.\nI don't want to see you go any further than that sandbar.\nIt's too deep out there and we didn't bring your floaties.\nYou're back already.\nThe water was too cold, huh?\nI'll tell you a secret.\nDo you see that small pool of water over there?\nIt'll be warmer in there.\nGo see if you can find some seashells or catch some minnows.\nAh!\nWhat is that?\nA jellyfish?\nJeremy, put that down right now!\nIt could sting you!\nAh!\nNot on me!",
+  "content": "EnglishPod.com Oh\nGeorge, what a beautiful day it is today!\nThe sun is hot and there are just a few clouds scattered here and there!\nWhat a perfect day to be at the beach!\nThe kids are going to have so much fun! And we'll be able to relax in the sun while they're playing.\nIt does seem like the perfect day! I'm\nglad we chose to get out of the city and enjoy the nice weather!\nThis looks like the perfect spot!\nOk kids, put on your sunscreen while your mom and I set up camp.\nHere, Mary, help me lay down these beach towels.\nThere we go.\nCan you help me with the umbrella?\nPerfect.\nOk kids, here's a beach ball and a Frisbee, a pail and a shovel.\nI want to see an impressive sandcastle by the time we leave.\nDon't stray too far.\nWait!\nLeave your sandals here or put on your wet shoes.\nAnd stay in the shallow area.\nI don't want to see you go any farther than that sandbar!\nIt's too deep out there and we didn't bring your floaties.\nYou're back already?\nThe water was too cold, huh?\nI'll tell you a secret.\nDo you see that small pool of water over there?\nIt'll be warmer in there.\nGo see if you can find some seashells or catch some minnows.\nAh!\nWhat is that?\nA jellyfish?\nJeremy, put that down right now!\nIt could sting you!\nAh!\nNot onme! Ow!",
   "cues": [
     {
       "id": "englishpod-dialogue-0228-001",
@@ -19,63 +19,63 @@
     },
     {
       "id": "englishpod-dialogue-0228-002",
-      "text": "George, what a beautiful day it is.",
+      "text": "George, what a beautiful day it is today!",
       "startSec": 6.74,
       "endSec": 9.18,
       "zh": "乔治，今天天气真好。"
     },
     {
       "id": "englishpod-dialogue-0228-003",
-      "text": "The sun is hot and there are just a few clouds scattered here and there.",
+      "text": "The sun is hot and there are just a few clouds scattered here and there!",
       "startSec": 9.38,
       "endSec": 12.64,
       "zh": "太阳火辣辣的，天上只有几朵云零星地飘着。"
     },
     {
       "id": "englishpod-dialogue-0228-004",
-      "text": "What a perfect day to be at the beach.",
+      "text": "What a perfect day to be at the beach!",
       "startSec": 12.76,
       "endSec": 14.5,
       "zh": "真是去海滩的完美日子。"
     },
     {
       "id": "englishpod-dialogue-0228-005",
-      "text": "The kids are going to have so much fun and we'll be able to relax in the sun while they're playing.",
+      "text": "The kids are going to have so much fun! And we'll be able to relax in the sun while they're playing.",
       "startSec": 14.82,
       "endSec": 19.28,
       "zh": "孩子们会玩得很开心，他们玩的时候我们也能在阳光下放松一下。"
     },
     {
       "id": "englishpod-dialogue-0228-006",
-      "text": "It does seem like the perfect day.",
+      "text": "It does seem like the perfect day! I'm",
       "startSec": 19.76,
       "endSec": 22.4,
       "zh": "看起来确实是完美的一天。"
     },
     {
       "id": "englishpod-dialogue-0228-007",
-      "text": "Glad we chose to get out of the city and enjoy the nice weather.",
+      "text": "glad we chose to get out of the city and enjoy the nice weather!",
       "startSec": 22.7,
       "endSec": 25.96,
       "zh": "真高兴我们选择离开城市，享受这好天气。"
     },
     {
       "id": "englishpod-dialogue-0228-008",
-      "text": "This looks like the perfect spot.",
+      "text": "This looks like the perfect spot!",
       "startSec": 26.46,
       "endSec": 28.3,
       "zh": "这里看起来是个绝佳的位置。"
     },
     {
       "id": "englishpod-dialogue-0228-009",
-      "text": "Okay kids, put on your sunscreen while your mom and I set up camp.",
+      "text": "Ok kids, put on your sunscreen while your mom and I set up camp.",
       "startSec": 28.88,
       "endSec": 32.4,
       "zh": "好了孩子们，涂上防晒霜，我和妈妈来搭帐篷。"
     },
     {
       "id": "englishpod-dialogue-0228-010",
-      "text": "Here Mary, help me lay down these beach towels.",
+      "text": "Here, Mary, help me lay down these beach towels.",
       "startSec": 32.72,
       "endSec": 35.34,
       "zh": "来，玛丽，帮我把这些沙滩巾铺好。"
@@ -103,14 +103,14 @@
     },
     {
       "id": "englishpod-dialogue-0228-014",
-      "text": "Okay kids, here's a beach ball and a frisbee, a pail and a shovel.",
+      "text": "Ok kids, here's a beach ball and a Frisbee, a pail and a shovel.",
       "startSec": 39.76,
       "endSec": 43.68,
       "zh": "好了孩子们，这里有沙滩球、飞盘、小桶和铲子。"
     },
     {
       "id": "englishpod-dialogue-0228-015",
-      "text": "I want to see an impressive sand castle by the time we leave.",
+      "text": "I want to see an impressive sandcastle by the time we leave.",
       "startSec": 44.28,
       "endSec": 47.88,
       "zh": "我希望我们离开的时候能看到一座令人印象深刻的沙堡。"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0228-020",
-      "text": "I don't want to see you go any further than that sandbar.",
+      "text": "I don't want to see you go any farther than that sandbar!",
       "startSec": 54.34,
       "endSec": 56.98,
       "zh": "我不希望你们越过那个沙洲。"
@@ -159,7 +159,7 @@
     },
     {
       "id": "englishpod-dialogue-0228-022",
-      "text": "You're back already.",
+      "text": "You're back already?",
       "startSec": 59.9,
       "endSec": 60.82,
       "zh": "你们这么快就回来了。"
@@ -243,7 +243,7 @@
     },
     {
       "id": "englishpod-dialogue-0228-034",
-      "text": "Not on me!",
+      "text": "Not onme! Ow!",
       "startSec": 79.76,
       "endSec": 80.6,
       "zh": "别弄到我身上！"

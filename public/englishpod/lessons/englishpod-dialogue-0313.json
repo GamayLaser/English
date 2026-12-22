@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "7a49d81bff3291eeef87befeb8e1dc8532b55244df7914c453b97e7a309d8be8",
   "duration": 48.091,
-  "content": "EnglishPod.com Hey\nMichelle, is that you?\nWow, Grace!\nLong time no see!\nWhere have you been?\nOh yeah, well, you see I got a promotion so I moved to the new Pudong office last September.\nYou did?\nCongratulations!\nThanks a lot.\nSo how are things with you, Michelle?\nWell, same old, same old, you know.\nNothing much has changed here.\nAre you still seeing Chris?\nNo, actually, we split up last month.\nOh dear, I'm sorry to hear that.\nBut I'm in a really cute guy last night at a networking party, so...\nWell, let's just wait and see.\nGood for you, Michelle!",
+  "content": "EnglishPod.com Hey\nMichelle! Is that you?\nWow, Grace!\nLong time no see!\nWhere have you been?\nOh yeah. Well you see I got a promotion, so I moved tothe new Pudong office last September.\nYou did?\nCongratulations!\nThanks a lot.\nSo how are things with you Michelle?\nWell, same old same oldyou know.\nNothing much has changed here. Grace:\nAre you still seeing Chris?\nNo, actually we split up last month. Grace:\nOh dear. I'm sorry to hear that.\nBut I met a really cute guy last night at a networking party\nso,........well, let's just wait and see......\nGood for you Michelle!",
   "cues": [
     {
       "id": "englishpod-dialogue-0313-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0313-002",
-      "text": "Michelle, is that you?",
+      "text": "Michelle! Is that you?",
       "startSec": 6.93,
       "endSec": 8.35,
       "zh": "米歇尔，是你吗？"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0313-006",
-      "text": "Oh yeah, well, you see I got a promotion so I moved to the new Pudong office last September.",
+      "text": "Oh yeah. Well you see I got a promotion, so I moved tothe new Pudong office last September.",
       "startSec": 12.97,
       "endSec": 18.49,
       "zh": "哦，是啊，你看，我升职了，所以去年九月搬到了新的浦东办公室。"
@@ -75,21 +75,21 @@
     },
     {
       "id": "englishpod-dialogue-0313-010",
-      "text": "So how are things with you, Michelle?",
+      "text": "So how are things with you Michelle?",
       "startSec": 21.93,
       "endSec": 23.75,
       "zh": "米歇尔，你最近怎么样？"
     },
     {
       "id": "englishpod-dialogue-0313-011",
-      "text": "Well, same old, same old, you know.",
+      "text": "Well, same old same oldyou know.",
       "startSec": 24.23,
       "endSec": 26.21,
       "zh": "嗯，老样子，老样子，你知道的。"
     },
     {
       "id": "englishpod-dialogue-0313-012",
-      "text": "Nothing much has changed here.",
+      "text": "Nothing much has changed here. Grace:",
       "startSec": 26.43,
       "endSec": 27.89,
       "zh": "这里没什么变化。"
@@ -103,35 +103,35 @@
     },
     {
       "id": "englishpod-dialogue-0313-014",
-      "text": "No, actually, we split up last month.",
+      "text": "No, actually we split up last month. Grace:",
       "startSec": 29.49,
       "endSec": 32.05,
       "zh": "不，实际上，我们上个月分手了。"
     },
     {
       "id": "englishpod-dialogue-0313-015",
-      "text": "Oh dear, I'm sorry to hear that.",
+      "text": "Oh dear. I'm sorry to hear that.",
       "startSec": 32.27,
       "endSec": 34.67,
       "zh": "哦，天哪，听到这个我很难过。"
     },
     {
       "id": "englishpod-dialogue-0313-016",
-      "text": "But I'm in a really cute guy last night at a networking party, so...",
+      "text": "But I met a really cute guy last night at a networking party",
       "startSec": 35.01,
       "endSec": 39.76,
       "zh": "不过我昨晚在一个社交派对上认识了一个很可爱的男生，所以……"
     },
     {
       "id": "englishpod-dialogue-0313-017",
-      "text": "Well, let's just wait and see.",
+      "text": "so,........well, let's just wait and see......",
       "startSec": 39.79,
       "endSec": 41.31,
       "zh": "嗯，我们就等着瞧吧。"
     },
     {
       "id": "englishpod-dialogue-0313-018",
-      "text": "Good for you, Michelle!",
+      "text": "Good for you Michelle!",
       "startSec": 41.49,
       "endSec": 42.37,
       "zh": "真有你的，米歇尔！"

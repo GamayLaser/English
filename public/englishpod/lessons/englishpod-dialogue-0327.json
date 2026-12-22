@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "f04e10a78345698538fd55e98cbb2c09c42f0d8ceb5e4ca2bb1f4ab567d269e8",
   "duration": 62.903,
-  "content": "EnglishPod.com\nExcuse me, can I try on this pair of jeans?\nSure, let me see.\nI'm afraid we don't have any size 8's left.\nWhat are you talking about?\nI'm always a size 4.\nHere, I'll try these.\nThey see you a bit too tight.\nShall I find you a larger size?\nNo, they fit fine!\nThey show off my curves perfectly.\nYeah, your love handles.\nThey sure do.\nAlthough, here, you forgot to close this button.\nYeah, right.\nI'll do it now.\nYou",
+  "content": "EnglishPod.com\nExcuse me, can I try on this pair of jeans?\nSure. Let me see...\nI'm afraid we don't have any size eights left.\nWhat are you talking about?\nI'm always a size four.\nHere, I'll try these.\nThey seem a bit too tight.\nShall I find you a larger size?\nNo, they fit fine!\nThey show off my curves perfectly!\nYeah, your love handles. Yeah,\nthey sure do,\nalthough... here, you forgot to close this button.\nYeah right,\nI'll do it now...\nYou",
   "cues": [
     {
       "id": "englishpod-dialogue-0327-001",
@@ -26,14 +26,14 @@
     },
     {
       "id": "englishpod-dialogue-0327-003",
-      "text": "Sure, let me see.",
+      "text": "Sure. Let me see...",
       "startSec": 12.64,
       "endSec": 13.94,
       "zh": "当然，让我看看。"
     },
     {
       "id": "englishpod-dialogue-0327-004",
-      "text": "I'm afraid we don't have any size 8's left.",
+      "text": "I'm afraid we don't have any size eights left.",
       "startSec": 15.26,
       "endSec": 17.66,
       "zh": "恐怕8码的已经没有了。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0327-006",
-      "text": "I'm always a size 4.",
+      "text": "I'm always a size four.",
       "startSec": 19.88,
       "endSec": 21.2,
       "zh": "我一直穿4码的。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0327-008",
-      "text": "They see you a bit too tight.",
+      "text": "They seem a bit too tight.",
       "startSec": 37.76,
       "endSec": 39.6,
       "zh": "这条你穿有点太紧了。"
@@ -82,42 +82,42 @@
     },
     {
       "id": "englishpod-dialogue-0327-011",
-      "text": "They show off my curves perfectly.",
+      "text": "They show off my curves perfectly!",
       "startSec": 45.3,
       "endSec": 47.06,
       "zh": "它完美地展现了我的曲线。"
     },
     {
       "id": "englishpod-dialogue-0327-012",
-      "text": "Yeah, your love handles.",
+      "text": "Yeah, your love handles. Yeah,",
       "startSec": 47.32,
       "endSec": 48.74,
       "zh": "是啊，你的腰间赘肉。"
     },
     {
       "id": "englishpod-dialogue-0327-013",
-      "text": "They sure do.",
+      "text": "they sure do,",
       "startSec": 49.46,
       "endSec": 50.48,
       "zh": "确实如此。"
     },
     {
       "id": "englishpod-dialogue-0327-014",
-      "text": "Although, here, you forgot to close this button.",
+      "text": "although... here, you forgot to close this button.",
       "startSec": 50.68,
       "endSec": 53.14,
       "zh": "不过，这里，你忘了扣上这颗扣子。"
     },
     {
       "id": "englishpod-dialogue-0327-015",
-      "text": "Yeah, right.",
+      "text": "Yeah right,",
       "startSec": 53.86,
       "endSec": 54.62,
       "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0327-016",
-      "text": "I'll do it now.",
+      "text": "I'll do it now...",
       "startSec": 54.98,
       "endSec": 55.74,
       "zh": "我现在就扣。"

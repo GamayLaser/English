@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "e634af5a6e1e4a53e3118583bacf0ec5b7a20abb03933ba2aadb90513d4e353b",
   "duration": 93.1,
-  "content": "EnglishPod.com\nTom, how are you?\nHey, we missed you at the party last night.\nAre you okay?\nI don't know.\nI didn't really feel like going out.\nI guess I'm feeling a little homesick.\nCome on.\nWe've been through this already.\nLook, I know the adjustment was hard when you first got here, but we agree that you were going to try and deal with it.\nI was.\nIt's just that the holidays are coming up and I won't be able to go home because I can't afford the airfare.\nI'm just longing for some of the comforts of home, like my mom's cooking and being around my family.\nYeah, it can get pretty lonely over the holidays.\nWhen I first got here, I'd get depressed and nostalgic for anything that reminded me of home.\nI almost let it get to me, but then I started going out, keeping myself busy, and before I knew it, I was used to it.\nI see what you mean, but I'm still bummed out.\nOkay, how does this sound?\nLet's get you suited up and hit the dance club tonight.\nI hear that an awesome DJ is playing and there will be a lot of pretty single girls there.\nYou know, I could really go for that.\nYou don't mind being my wingman for tonight?\nNot at all.\nIt'll be fun.\nIt will be like a boys night out.\nWell, kinda.\nGreat!\nI must warn you though, whatever happens, don't let me go on a drinking binge.\nTrust me, it's not a pretty picture.",
+  "content": "EnglishPod.com\nTom! How are you?\nWe missed you at the party last night.\nAre you ok?\nI don't know.\nI didn't really feel like going out.\nI guess I'm feeling a little homesick.\nCome on\nWe've been through this already!\nLook, I know the adjustment was hard when you first got here, but we agreed that you were gonna try and deal with it.\nI was.\nIt's just that the holidays are coming up and I won't be able to home because I can't afford the airfare.\nI'm just longing for some of the comforts of home, like my mom's cooking and being around my family.\nYeah, it can get pretty lonely over the holidays.\nWhen I first got here, I'd get depressed and nostalgic for anything that reminded me of home.\nI almost let it get to me, but then I started going out, keeping myself busy and before I knew it, I was used to to it.\nI see what you mean, but I 'm still bummed out.\nOk how does this sound:\nlet's get you suited up and hit the dance club tonight.\nI hear that an awesome DJ is playing and there will be a lot of pretty single girls there!\nYou know, I could really go for that.\nYou don't mind being my wingman for tonight?\nNot at all!\nIt be fun!\nIt will be like a boys night out...\nWell kinda...\nGreat!\nI must warn you though, whatever happens, don't let me go on a drinking binge.\nTrust me, it's not a pretty picture!",
   "cues": [
     {
       "id": "englishpod-dialogue-0153-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0153-002",
-      "text": "Tom, how are you?",
+      "text": "Tom! How are you?",
       "startSec": 6.36,
       "endSec": 8.6,
       "zh": "汤姆，你好吗？"
     },
     {
       "id": "englishpod-dialogue-0153-003",
-      "text": "Hey, we missed you at the party last night.",
+      "text": "We missed you at the party last night.",
       "startSec": 8.72,
       "endSec": 10.42,
       "zh": "嘿，我们昨晚在聚会上没见到你。"
     },
     {
       "id": "englishpod-dialogue-0153-004",
-      "text": "Are you okay?",
+      "text": "Are you ok?",
       "startSec": 10.45,
       "endSec": 11.02,
       "zh": "你没事吧？"
@@ -61,21 +61,21 @@
     },
     {
       "id": "englishpod-dialogue-0153-008",
-      "text": "Come on.",
+      "text": "Come on",
       "startSec": 17.34,
       "endSec": 17.98,
       "zh": "别这样。"
     },
     {
       "id": "englishpod-dialogue-0153-009",
-      "text": "We've been through this already.",
+      "text": "We've been through this already!",
       "startSec": 18.16,
       "endSec": 19.52,
       "zh": "我们已经经历过这个了。"
     },
     {
       "id": "englishpod-dialogue-0153-010",
-      "text": "Look, I know the adjustment was hard when you first got here, but we agree that you were going to try and deal with it.",
+      "text": "Look, I know the adjustment was hard when you first got here, but we agreed that you were gonna try and deal with it.",
       "startSec": 19.7,
       "endSec": 25.26,
       "zh": "听着，我知道你刚来的时候适应很难，但我们说好了你会试着去应对的。"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0153-012",
-      "text": "It's just that the holidays are coming up and I won't be able to go home because I can't afford the airfare.",
+      "text": "It's just that the holidays are coming up and I won't be able to home because I can't afford the airfare.",
       "startSec": 26.92,
       "endSec": 32.22,
       "zh": "只是假期快到了，我回不了家，因为我买不起机票。"
@@ -117,35 +117,35 @@
     },
     {
       "id": "englishpod-dialogue-0153-016",
-      "text": "I almost let it get to me, but then I started going out, keeping myself busy, and before I knew it, I was used to it.",
+      "text": "I almost let it get to me, but then I started going out, keeping myself busy and before I knew it, I was used to to it.",
       "startSec": 47.08,
       "endSec": 52.48,
       "zh": "我差点让它影响到我，但后来我开始出去走走，让自己忙起来，不知不觉就习惯了。"
     },
     {
       "id": "englishpod-dialogue-0153-017",
-      "text": "I see what you mean, but I'm still bummed out.",
+      "text": "I see what you mean, but I 'm still bummed out.",
       "startSec": 52.8,
       "endSec": 56.1,
       "zh": "我明白你的意思，但我还是心情不好。"
     },
     {
       "id": "englishpod-dialogue-0153-018",
-      "text": "Okay, how does this sound?",
+      "text": "Ok how does this sound:",
       "startSec": 56.56,
       "endSec": 58.34,
       "zh": "好吧，这样怎么样？"
     },
     {
       "id": "englishpod-dialogue-0153-019",
-      "text": "Let's get you suited up and hit the dance club tonight.",
+      "text": "let's get you suited up and hit the dance club tonight.",
       "startSec": 58.72,
       "endSec": 61.4,
       "zh": "我们把你打扮一下，今晚去舞厅玩。"
     },
     {
       "id": "englishpod-dialogue-0153-020",
-      "text": "I hear that an awesome DJ is playing and there will be a lot of pretty single girls there.",
+      "text": "I hear that an awesome DJ is playing and there will be a lot of pretty single girls there!",
       "startSec": 61.68,
       "endSec": 66.6,
       "zh": "我听说有个很棒的DJ在打碟，而且那里会有很多漂亮的单身女孩。"
@@ -166,28 +166,28 @@
     },
     {
       "id": "englishpod-dialogue-0153-023",
-      "text": "Not at all.",
+      "text": "Not at all!",
       "startSec": 72.44,
       "endSec": 73.24,
       "zh": "一点也不。"
     },
     {
       "id": "englishpod-dialogue-0153-024",
-      "text": "It'll be fun.",
+      "text": "It be fun!",
       "startSec": 73.6,
       "endSec": 74.42,
       "zh": "会很有趣的。"
     },
     {
       "id": "englishpod-dialogue-0153-025",
-      "text": "It will be like a boys night out.",
+      "text": "It will be like a boys night out...",
       "startSec": 74.84,
       "endSec": 76.5,
       "zh": "就像男生的夜晚外出。"
     },
     {
       "id": "englishpod-dialogue-0153-026",
-      "text": "Well, kinda.",
+      "text": "Well kinda...",
       "startSec": 76.78,
       "endSec": 77.92,
       "zh": "嗯，差不多吧。"
@@ -208,7 +208,7 @@
     },
     {
       "id": "englishpod-dialogue-0153-029",
-      "text": "Trust me, it's not a pretty picture.",
+      "text": "Trust me, it's not a pretty picture!",
       "startSec": 83.98,
       "endSec": 85.88,
       "zh": "相信我，那画面可不好看。"

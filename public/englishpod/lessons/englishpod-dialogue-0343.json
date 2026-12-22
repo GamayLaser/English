@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "ff44cfc9497bce0bc1c2cbc936e45fa214f3e68d7f50010975a0b9bf4922842b",
   "duration": 62.694,
-  "content": "EnglishPod.com This\nis such a nice restaurant.\nI feel so classy.\nYeah, it's a little bit pricey, but they serve the best seafood in town.\nMay I take your order?\nYes, I would like some marinated grilled shrimp for starters, and I'll also have the lobster.\nExcellent choice, sir.\nAnd for you, madam?\nI would like the baked oysters and the seafood platter.\nVery good, madam.\nThat seafood platter sounds good.\nExcuse me, what does the platter have?\nIt's a great combination of clams, scallops, mussels, calamari, and filet of salmon and tuna.\nIt comes with a side of butter sauce and french fries.\nThat sounds great!\nCancel the lobster and give me one of the same please.\nVery well, sir.\nAnything to drink?\nCan we get a bottle of your house-wiped wine, please?\nSuperb choice.\nI will be back shortly with the wine.",
+  "content": "EnglishPod.com This\nis such a nice restaurant!\nI feel so classy!\nYeah, it's a little bit pricey, but they serve the best seafood in town.\nMay I Take your order?\nYes, I would like some marinated grilled shrimp for starters and I'll also have the lobster.\nExcellent choice sir.\nAnd for you madame?\nI would like the baked oysters and the seafood platter.\nVery good madame.\nThat seafood platter sounds good.\nExcuse me, what does the platter have?\nIt's a great combination of clams, scallops, squid mussels, calamari and fillets of salmon and tuna.\nIt comes with a side of butter sauce and French fries.\nThat sounds great!\nCancel the lobster and give me one of the same please.\nVery well sir.\nAnything to drink?\nCan we get a bottle of your house white wine please?\nSuperb choice.\nI will be back shortly with the wine.",
   "cues": [
     {
       "id": "englishpod-dialogue-0343-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0343-002",
-      "text": "is such a nice restaurant.",
+      "text": "is such a nice restaurant!",
       "startSec": 8.8,
       "endSec": 10.12,
       "zh": "这家餐厅真不错。"
     },
     {
       "id": "englishpod-dialogue-0343-003",
-      "text": "I feel so classy.",
+      "text": "I feel so classy!",
       "startSec": 10.2,
       "endSec": 11.46,
       "zh": "我感觉自己好有格调。"
@@ -40,28 +40,28 @@
     },
     {
       "id": "englishpod-dialogue-0343-005",
-      "text": "May I take your order?",
+      "text": "May I Take your order?",
       "startSec": 15.38,
       "endSec": 16.64,
       "zh": "可以为您点餐了吗？"
     },
     {
       "id": "englishpod-dialogue-0343-006",
-      "text": "Yes, I would like some marinated grilled shrimp for starters, and I'll also have the lobster.",
+      "text": "Yes, I would like some marinated grilled shrimp for starters and I'll also have the lobster.",
       "startSec": 17.16,
       "endSec": 21.92,
       "zh": "好的，前菜我要腌烤虾，再来一份龙虾。"
     },
     {
       "id": "englishpod-dialogue-0343-007",
-      "text": "Excellent choice, sir.",
+      "text": "Excellent choice sir.",
       "startSec": 22.58,
       "endSec": 23.84,
       "zh": "先生，您选得真好。"
     },
     {
       "id": "englishpod-dialogue-0343-008",
-      "text": "And for you, madam?",
+      "text": "And for you madame?",
       "startSec": 23.94,
       "endSec": 25.14,
       "zh": "女士，您呢？"
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0343-010",
-      "text": "Very good, madam.",
+      "text": "Very good madame.",
       "startSec": 29.06,
       "endSec": 30.12,
       "zh": "好的，女士。"
@@ -96,14 +96,14 @@
     },
     {
       "id": "englishpod-dialogue-0343-013",
-      "text": "It's a great combination of clams, scallops, mussels, calamari, and filet of salmon and tuna.",
+      "text": "It's a great combination of clams, scallops, squid mussels, calamari and fillets of salmon and tuna.",
       "startSec": 34.46,
       "endSec": 40.9,
       "zh": "里面有蛤蜊、扇贝、贻贝、鱿鱼，还有三文鱼和金枪鱼片，搭配得很棒。"
     },
     {
       "id": "englishpod-dialogue-0343-014",
-      "text": "It comes with a side of butter sauce and french fries.",
+      "text": "It comes with a side of butter sauce and French fries.",
       "startSec": 41.18,
       "endSec": 43.72,
       "zh": "还配黄油酱和薯条。"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0343-017",
-      "text": "Very well, sir.",
+      "text": "Very well sir.",
       "startSec": 47.58,
       "endSec": 48.46,
       "zh": "好的，先生。"
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0343-019",
-      "text": "Can we get a bottle of your house-wiped wine, please?",
+      "text": "Can we get a bottle of your house white wine please?",
       "startSec": 49.72,
       "endSec": 52.52,
       "zh": "能给我们来一瓶你们店里的招牌葡萄酒吗？"

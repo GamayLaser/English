@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "bcd529f81fa07f63e4716141fe4485e6c8676d23520ff3b1e8b7724e370dde91",
   "duration": 133.643,
-  "content": "EnglishPod.com\nWhat's going on?\nI will come clean as soon as we get to safety, okay?\nFor now you have to trust me, please.\nI would never do anything to hurt you.\nSteven, I- Okay, run!\nI haven't been completely honest with you Veronica.\nI'm sorry.\nI'm not a fireman.\nI'm not even from the United States.\nI'm a spy for the Indian government.\nWhat?\nWhy didn't you tell me before?\nWhat are you doing here?\nWhen I was a young boy, I used to play cricket with my father back in my hometown of Hyderabad.\nIt was a peaceful town, and my father was a renowned chemist.\nOne day he was approached by members of the CIA, claiming that my father had made the discovery of the millennium in his small lab back at the university, where he taught biochemistry.\nI never saw him again.\nI vowed to discover the whereabouts of my father and consequently joined the Indian Intelligence Bureau What does that have to do with those men shooting at us?\nMost importantly Why did you lie to me?\nI'm sorry.\nI wasn't supposed to meet you I wasn't supposed to fall in love with you But you have to believe me when I tell you that what I feel for you is real.\nI can't believe this.\nWhy are all these things happening to me?\nI can't take it anymore.\nLet me out of the car.\nVeronica, wait!",
+  "content": "EnglishPod.com\nWhat's going on!\nI will come clean as soon as we get to safety, OK?\nFor now, you have to trust me, please!\nI would never do anything to hurt you. B:\nSteven, I... Okay, run!\nI haven't been completely honest with you Veronica,\nI'm sorry.\nI'm not a fireman.\nI'm not even from the United States.\nI'm a spy for the Indian government.\nWhat?\nWhy didn't you tell me before?\nWhat are you doing here?\nWhen I was a young boy, I used to play cricket my father back in my hometown of Hyderabad.\nIt was a peaceful town, and my father was a renowned chemist.\nOne day, he was approached by members of the CIA, claiming that my father had made the discovery of the millennium in his small lab back at the university where he taught bio-chemistry.\nI never saw him again.\nI vowed to discover the whereabouts of my father and consequently joined the Indian Intelligence Bureau. What does that have to do with those men shooting at us?\nMost importantly, why did you lie to me!\nI'm sorry,\nI wasn't supposed to meet you. I wasn't supposed to fall in love with you, but you have to believe me when I tell you that what I feel for you is real.\nI can't believe this!\nWhy are all these things happening to me!\nI can't take it anymore!\nLet me out of the car!\nVeronica, wait!",
   "cues": [
     {
       "id": "englishpod-dialogue-0090-001",
@@ -19,42 +19,42 @@
     },
     {
       "id": "englishpod-dialogue-0090-002",
-      "text": "What's going on?",
+      "text": "What's going on!",
       "startSec": 30.18,
       "endSec": 31.22,
       "zh": "怎么回事？"
     },
     {
       "id": "englishpod-dialogue-0090-003",
-      "text": "I will come clean as soon as we get to safety, okay?",
+      "text": "I will come clean as soon as we get to safety, OK?",
       "startSec": 31.6,
       "endSec": 33.64,
       "zh": "我们一到安全的地方，我就坦白一切，好吗？"
     },
     {
       "id": "englishpod-dialogue-0090-004",
-      "text": "For now you have to trust me, please.",
+      "text": "For now, you have to trust me, please!",
       "startSec": 33.98,
       "endSec": 35.44,
       "zh": "现在你必须相信我，拜托。"
     },
     {
       "id": "englishpod-dialogue-0090-005",
-      "text": "I would never do anything to hurt you.",
+      "text": "I would never do anything to hurt you. B:",
       "startSec": 35.58,
       "endSec": 37.16,
       "zh": "我绝不会做任何伤害你的事。"
     },
     {
       "id": "englishpod-dialogue-0090-006",
-      "text": "Steven, I- Okay, run!",
+      "text": "Steven, I... Okay, run!",
       "startSec": 37.22,
       "endSec": 39.06,
       "zh": "史蒂文，我——好，快跑！"
     },
     {
       "id": "englishpod-dialogue-0090-007",
-      "text": "I haven't been completely honest with you Veronica.",
+      "text": "I haven't been completely honest with you Veronica,",
       "startSec": 58.38,
       "endSec": 61.08,
       "zh": "维罗妮卡，我对你没有完全诚实。"
@@ -110,7 +110,7 @@
     },
     {
       "id": "englishpod-dialogue-0090-015",
-      "text": "When I was a young boy, I used to play cricket with my father back in my hometown of Hyderabad.",
+      "text": "When I was a young boy, I used to play cricket my father back in my hometown of Hyderabad.",
       "startSec": 74.26,
       "endSec": 78.64,
       "zh": "我小时候，常和父亲在家乡海得拉巴打板球。"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0090-017",
-      "text": "One day he was approached by members of the CIA, claiming that my father had made the discovery of the millennium in his small lab back at the university, where he taught biochemistry.",
+      "text": "One day, he was approached by members of the CIA, claiming that my father had made the discovery of the millennium in his small lab back at the university where he taught bio-chemistry.",
       "startSec": 83.3,
       "endSec": 93.53,
       "zh": "有一天，中情局的人找到他，声称我父亲在他任教生物化学的那所大学的小实验室里，做出了千禧年的重大发现。"
@@ -138,56 +138,56 @@
     },
     {
       "id": "englishpod-dialogue-0090-019",
-      "text": "I vowed to discover the whereabouts of my father and consequently joined the Indian Intelligence Bureau What does that have to do with those men shooting at us?",
+      "text": "I vowed to discover the whereabouts of my father and consequently joined the Indian Intelligence Bureau. What does that have to do with those men shooting at us?",
       "startSec": 95.5,
       "endSec": 103.66,
       "zh": "我发誓要查明父亲的下落，于是加入了印度情报局。这跟那些朝我们开枪的人有什么关系？"
     },
     {
       "id": "englishpod-dialogue-0090-020",
-      "text": "Most importantly Why did you lie to me?",
+      "text": "Most importantly, why did you lie to me!",
       "startSec": 104.0,
       "endSec": 106.7,
       "zh": "最重要的是，你为什么骗我？"
     },
     {
       "id": "englishpod-dialogue-0090-021",
-      "text": "I'm sorry.",
+      "text": "I'm sorry,",
       "startSec": 106.98,
       "endSec": 107.82,
       "zh": "对不起。"
     },
     {
       "id": "englishpod-dialogue-0090-022",
-      "text": "I wasn't supposed to meet you I wasn't supposed to fall in love with you But you have to believe me when I tell you that what I feel for you is real.",
+      "text": "I wasn't supposed to meet you. I wasn't supposed to fall in love with you, but you have to believe me when I tell you that what I feel for you is real.",
       "startSec": 107.94,
       "endSec": 115.9,
       "zh": "我本不该遇见你，本不该爱上你。但你必须相信我，我对你的感情是真的。"
     },
     {
       "id": "englishpod-dialogue-0090-023",
-      "text": "I can't believe this.",
+      "text": "I can't believe this!",
       "startSec": 116.18,
       "endSec": 118.48,
       "zh": "我真不敢相信。"
     },
     {
       "id": "englishpod-dialogue-0090-024",
-      "text": "Why are all these things happening to me?",
+      "text": "Why are all these things happening to me!",
       "startSec": 119.32,
       "endSec": 121.0,
       "zh": "为什么这些事都发生在我身上？"
     },
     {
       "id": "englishpod-dialogue-0090-025",
-      "text": "I can't take it anymore.",
+      "text": "I can't take it anymore!",
       "startSec": 121.12,
       "endSec": 122.74,
       "zh": "我再也受不了了。"
     },
     {
       "id": "englishpod-dialogue-0090-026",
-      "text": "Let me out of the car.",
+      "text": "Let me out of the car!",
       "startSec": 122.9,
       "endSec": 123.74,
       "zh": "让我下车。"

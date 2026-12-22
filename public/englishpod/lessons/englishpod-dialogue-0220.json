@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "f507a2920a51181d5c53ab73b11a51e9c56abc4052c28cec6fb98dd2cfaa8dea",
   "duration": 43.285,
-  "content": "EnglishPod.com How\nabout this floor lamp?\nFine, just get it.\nWe have been shopping for furniture for five hours.\nI'm so tired.\nWe still need to find an armoire and a dresser.\nFine.\nI'm going to go home and drop off this nice, thin coffee table and love seat while you look for the rest of the things.\nGreat.\nPick me up in about an hour because I think I'll also get a bean bag and a dining set.\nWhile you're at it, Can you pick up a nice recliner?\nI really want one so I can watch TV.\nRecliner?\nIn my beautifully decorated living room?\nI don't think so.",
+  "content": "EnglishPod.com How\nabout this floor lamp?\nFine just get it!\nWe have been shopping for furniture for five hours!\nI'm so tired!\nWe still need to find an armoire and a dresser.\nFine!\nI am going to go home and drop off this nightstand, coffee table and love seat while you look for the rest of the things.\nGreat!\nPick me up in about an hour because I think I'll also get a bean bag and a dining set.\nWhile you are at it can you pick out a nice recliner?\nI really want one so I can watch TV.\nRecliner?\nIn my beautifully decorated living room?\nI don't think so!",
   "cues": [
     {
       "id": "englishpod-dialogue-0220-001",
@@ -26,21 +26,21 @@
     },
     {
       "id": "englishpod-dialogue-0220-003",
-      "text": "Fine, just get it.",
+      "text": "Fine just get it!",
       "startSec": 7.48,
       "endSec": 8.66,
       "zh": "行，就买它吧。"
     },
     {
       "id": "englishpod-dialogue-0220-004",
-      "text": "We have been shopping for furniture for five hours.",
+      "text": "We have been shopping for furniture for five hours!",
       "startSec": 8.72,
       "endSec": 11.02,
       "zh": "我们已经逛了五个小时的家具了。"
     },
     {
       "id": "englishpod-dialogue-0220-005",
-      "text": "I'm so tired.",
+      "text": "I'm so tired!",
       "startSec": 11.06,
       "endSec": 12.0,
       "zh": "我太累了。"
@@ -54,21 +54,21 @@
     },
     {
       "id": "englishpod-dialogue-0220-007",
-      "text": "Fine.",
+      "text": "Fine!",
       "startSec": 15.12,
       "endSec": 15.66,
       "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0220-008",
-      "text": "I'm going to go home and drop off this nice, thin coffee table and love seat while you look for the rest of the things.",
+      "text": "I am going to go home and drop off this nightstand, coffee table and love seat while you look for the rest of the things.",
       "startSec": 15.92,
       "endSec": 21.32,
       "zh": "我先把这张漂亮轻薄的咖啡桌和双人沙发送回家，你继续找剩下的东西。"
     },
     {
       "id": "englishpod-dialogue-0220-009",
-      "text": "Great.",
+      "text": "Great!",
       "startSec": 21.6,
       "endSec": 22.18,
       "zh": "太好了。"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0220-011",
-      "text": "While you're at it, Can you pick up a nice recliner?",
+      "text": "While you are at it can you pick out a nice recliner?",
       "startSec": 28.5,
       "endSec": 31.36,
       "zh": "你顺便帮我挑一把舒服的躺椅吧？"
@@ -110,7 +110,7 @@
     },
     {
       "id": "englishpod-dialogue-0220-015",
-      "text": "I don't think so.",
+      "text": "I don't think so!",
       "startSec": 37.75,
       "endSec": 38.89,
       "zh": "我看还是算了吧。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "d97dd0e030c1bbf48cccb4719440b8764c0ea6e4b2c48a606da27faa9856b8b1",
   "duration": 80.954,
-  "content": "EnglishPod.com Excuse\nme, sir.\nThis is the express checkout lane for people that have 15 items or fewer.\nIt looks like you have more than 15 items there.\nOh, come on.\nI have 16 items.\nCut me some slack, will ya?\nFine.\nPlease place your items on the belt and push your shopping cart through.\nDo you prefer paper or plastic?\nPlastic.\nI also have a couple of coupons.\nNo problem.\nI'll take those.\nSir.\nThese coupons expired yesterday.\nDarn!\nOh well, I guess it's just not my day.\nThanks anyway.\nDo you have a club card or will it be cash?\nYeah, I got a club card.\nHere you go.\nWill this be debit or credit?\nDebit, please.\nAlso, can I get cash back?\n$50 would be great.\nYeah, sure.\nYour total is $78.33.\nHere's your receipt.\nHave a nice day.",
+  "content": "EnglishPod.com Excuse\nme sir,\nthis is the express check-out lane for people that have fifteen items or fewer.\nIt looks like you have more than fifteen items there.\nOh, come on!\nI have sixteen items!\nCut me some slack, will ya?\nFine!\nPlease place your items on the belt and push your shopping cart through.\nDo you prefer paper or plastic?\nPlastic.\nI also have a couple of coupons.\nNo problem,\nI'll take those.\nSir,\nthese coupons expired yesterday.\nDarn!\nOh, well. I guess it's just not my day.\nThanks anyway.\nDo you have a club card or will it be cash?\nYeah I got a club card.\nHere you go.\nWill this be debit or credit?\nDebit please.\nAlso, could I get cash back?\nFifty dollars would be great.\nYeah, sure.\nYour total is $78.33.\nCents. Here is your receipt.\nHave a nice day.",
   "cues": [
     {
       "id": "englishpod-dialogue-0122-001",
@@ -19,35 +19,35 @@
     },
     {
       "id": "englishpod-dialogue-0122-002",
-      "text": "me, sir.",
+      "text": "me sir,",
       "startSec": 8.11,
       "endSec": 8.83,
       "zh": "这是快速结账通道，只限购买15件或更少商品的顾客。"
     },
     {
       "id": "englishpod-dialogue-0122-003",
-      "text": "This is the express checkout lane for people that have 15 items or fewer.",
+      "text": "this is the express check-out lane for people that have fifteen items or fewer.",
       "startSec": 9.41,
       "endSec": 13.37,
       "zh": "看起来您这里不止15件商品。"
     },
     {
       "id": "englishpod-dialogue-0122-004",
-      "text": "It looks like you have more than 15 items there.",
+      "text": "It looks like you have more than fifteen items there.",
       "startSec": 13.93,
       "endSec": 16.61,
       "zh": "哦，拜托。"
     },
     {
       "id": "englishpod-dialogue-0122-005",
-      "text": "Oh, come on.",
+      "text": "Oh, come on!",
       "startSec": 16.69,
       "endSec": 17.59,
       "zh": "我就16件。"
     },
     {
       "id": "englishpod-dialogue-0122-006",
-      "text": "I have 16 items.",
+      "text": "I have sixteen items!",
       "startSec": 17.81,
       "endSec": 18.99,
       "zh": "通融一下，行吗？"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0122-008",
-      "text": "Fine.",
+      "text": "Fine!",
       "startSec": 20.95,
       "endSec": 21.47,
       "zh": "请把商品放在传送带上，然后把购物车推过去。"
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0122-013",
-      "text": "No problem.",
+      "text": "No problem,",
       "startSec": 38.88,
       "endSec": 39.83,
       "zh": "我来收。"
@@ -110,14 +110,14 @@
     },
     {
       "id": "englishpod-dialogue-0122-015",
-      "text": "Sir.",
+      "text": "Sir,",
       "startSec": 46.1,
       "endSec": 46.62,
       "zh": "这些优惠券昨天就过期了。"
     },
     {
       "id": "englishpod-dialogue-0122-016",
-      "text": "These coupons expired yesterday.",
+      "text": "these coupons expired yesterday.",
       "startSec": 46.8,
       "endSec": 48.6,
       "zh": "该死！"
@@ -131,7 +131,7 @@
     },
     {
       "id": "englishpod-dialogue-0122-018",
-      "text": "Oh well, I guess it's just not my day.",
+      "text": "Oh, well. I guess it's just not my day.",
       "startSec": 50.16,
       "endSec": 52.3,
       "zh": "还是谢谢了。"
@@ -152,7 +152,7 @@
     },
     {
       "id": "englishpod-dialogue-0122-021",
-      "text": "Yeah, I got a club card.",
+      "text": "Yeah I got a club card.",
       "startSec": 56.28,
       "endSec": 57.4,
       "zh": "给你。"
@@ -173,21 +173,21 @@
     },
     {
       "id": "englishpod-dialogue-0122-024",
-      "text": "Debit, please.",
+      "text": "Debit please.",
       "startSec": 60.46,
       "endSec": 61.34,
       "zh": "另外，我能取点现金吗？"
     },
     {
       "id": "englishpod-dialogue-0122-025",
-      "text": "Also, can I get cash back?",
+      "text": "Also, could I get cash back?",
       "startSec": 61.98,
       "endSec": 63.54,
       "zh": "取50美元就行。"
     },
     {
       "id": "englishpod-dialogue-0122-026",
-      "text": "$50 would be great.",
+      "text": "Fifty dollars would be great.",
       "startSec": 63.84,
       "endSec": 65.0,
       "zh": "好的，没问题。"
@@ -208,7 +208,7 @@
     },
     {
       "id": "englishpod-dialogue-0122-029",
-      "text": "Here's your receipt.",
+      "text": "Cents. Here is your receipt.",
       "startSec": 71.31,
       "endSec": 72.14,
       "zh": "祝您愉快。"

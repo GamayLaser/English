@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "695c64aeb4a6ce380a5a219c39040ce693aac1c7789011e6558c285c97bc1870",
   "duration": 76.043,
-  "content": "EnglishPod.com\nWelcome to adventure tours.\nHow may I help you?\nI want to book a tour with adventure sports.\nExcellent!\nOur company has more than ten years of experience in the adventure tourism and sports field.\nLet me show you some options.\nThis is our most popular choice.\nOur river guides will take you on a white water rafting trip followed by riding a hot air balloon.\nI don't really think I'm ready to throw myself down a river full of jagged rocks and a rubber boat.\nor go up in the air in a wicker basket held up by an oversized balloon.\nWhat else do you have?\nWell, in that case, we can take you hang gliding with one of our experienced instructors.\nIt's the closest you can get to flying.\nWhat?\nYou mean strap myself to a flimsy kite?\nNo, thank you.\nNext?\nHmm, okay.\nWell, why don't you tell me a little bit more about what you would like?\nWe have everything from mountain biking to rock climbing to street luge!\nI'm thinking something exciting, but...\nSafer.\nI have the perfect option.\nThis package will take you on a hiking trip through the Himalayas for three days and afterwards there's a dog sledding journey.\nThat's more like it.",
+  "content": "EnglishPod.com\nWelcome to Adventure Tours.\nHow may I help you?\nI want to book a tour with adventure sports.\nExcellent!\nOur company has more than ten years of experience in the adventure tourism and sports field.\nLet me show you some options.\nThis is our most popular choice,\nour river guides will take you on a whitewater rafting trip followed by a ride in a hot air balloon!\nI don't really think I'm ready to throw myself down a river full of jagged rocks in a rubber boat\nor go up in the air in a wicker basket held up by an oversize balloon.\nWhat else do you have?\nWell, in that case, we can take you hang gliding with one of our experienced instructors.\nIt's the closest you can get to flying.\nWhat?\nYou mean strap myself to a flimsy kite?\nNo thank you!\nNext!\nMmm. ok.\nWell, why don't you tell me a little bit more about what you would like?\nWe have everything from mountain biking, to rock climbing to street luge.\nI'm thinking something exciting but.\nSafer.\nI have the perfect option,\nthis package will take you on a hiking trip through the Himalayas for three days and afterwards there's a dog sledding journey! B:\nThat's more like it!",
   "cues": [
     {
       "id": "englishpod-dialogue-0239-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0239-002",
-      "text": "Welcome to adventure tours.",
+      "text": "Welcome to Adventure Tours.",
       "startSec": 5.96,
       "endSec": 8.3,
       "zh": "欢迎来到冒险之旅。"
@@ -61,28 +61,28 @@
     },
     {
       "id": "englishpod-dialogue-0239-008",
-      "text": "This is our most popular choice.",
+      "text": "This is our most popular choice,",
       "startSec": 19.2,
       "endSec": 20.7,
       "zh": "这是我们最受欢迎的项目。"
     },
     {
       "id": "englishpod-dialogue-0239-009",
-      "text": "Our river guides will take you on a white water rafting trip followed by riding a hot air balloon.",
+      "text": "our river guides will take you on a whitewater rafting trip followed by a ride in a hot air balloon!",
       "startSec": 21.0,
       "endSec": 25.4,
       "zh": "我们的河流向导会带您进行白水漂流，然后乘坐热气球。"
     },
     {
       "id": "englishpod-dialogue-0239-010",
-      "text": "I don't really think I'm ready to throw myself down a river full of jagged rocks and a rubber boat.",
+      "text": "I don't really think I'm ready to throw myself down a river full of jagged rocks in a rubber boat",
       "startSec": 25.62,
       "endSec": 31.02,
       "zh": "我真的不觉得自己准备好把自己扔进一条满是锯齿状岩石的河里，坐在橡皮艇里。"
     },
     {
       "id": "englishpod-dialogue-0239-011",
-      "text": "or go up in the air in a wicker basket held up by an oversized balloon.",
+      "text": "or go up in the air in a wicker basket held up by an oversize balloon.",
       "startSec": 31.18,
       "endSec": 34.74,
       "zh": "或者坐在一个由超大号气球吊着的柳条篮里升到空中。"
@@ -124,21 +124,21 @@
     },
     {
       "id": "englishpod-dialogue-0239-017",
-      "text": "No, thank you.",
+      "text": "No thank you!",
       "startSec": 47.0,
       "endSec": 47.98,
       "zh": "不了，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0239-018",
-      "text": "Next?",
+      "text": "Next!",
       "startSec": 48.08,
       "endSec": 48.54,
       "zh": "下一个？"
     },
     {
       "id": "englishpod-dialogue-0239-019",
-      "text": "Hmm, okay.",
+      "text": "Mmm. ok.",
       "startSec": 48.86,
       "endSec": 50.08,
       "zh": "嗯，好吧。"
@@ -152,14 +152,14 @@
     },
     {
       "id": "englishpod-dialogue-0239-021",
-      "text": "We have everything from mountain biking to rock climbing to street luge!",
+      "text": "We have everything from mountain biking, to rock climbing to street luge.",
       "startSec": 53.62,
       "endSec": 57.3,
       "zh": "从山地自行车到攀岩再到街头无舵雪橇，我们应有尽有！"
     },
     {
       "id": "englishpod-dialogue-0239-022",
-      "text": "I'm thinking something exciting, but...",
+      "text": "I'm thinking something exciting but.",
       "startSec": 57.8,
       "endSec": 60.35,
       "zh": "我在想一些刺激的，但是……"
@@ -173,21 +173,21 @@
     },
     {
       "id": "englishpod-dialogue-0239-024",
-      "text": "I have the perfect option.",
+      "text": "I have the perfect option,",
       "startSec": 61.38,
       "endSec": 63.18,
       "zh": "我有一个完美的选择。"
     },
     {
       "id": "englishpod-dialogue-0239-025",
-      "text": "This package will take you on a hiking trip through the Himalayas for three days and afterwards there's a dog sledding journey.",
+      "text": "this package will take you on a hiking trip through the Himalayas for three days and afterwards there's a dog sledding journey! B:",
       "startSec": 63.28,
       "endSec": 70.12,
       "zh": "这个套餐会带您进行为期三天的喜马拉雅山徒步旅行，之后还有狗拉雪橇之旅。"
     },
     {
       "id": "englishpod-dialogue-0239-026",
-      "text": "That's more like it.",
+      "text": "That's more like it!",
       "startSec": 70.32,
       "endSec": 71.74,
       "zh": "这才像话。"

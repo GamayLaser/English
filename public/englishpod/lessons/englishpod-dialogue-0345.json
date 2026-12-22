@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "a11249c12d7ec02784c607c0ada985990fc879db88b0e4946535f37a4998fa1c",
   "duration": 48.536,
-  "content": "EnglishPod.com\nDo you want to go catch a movie tonight?\nI can't.\nI have to go to the gym.\nCome on, you can go tomorrow.\nJust skip it today.\nIt's not as if you're going to get in trouble.\nActually, I will.\nI'm working out with a personal trainer that gets on my case if I don't go.\nI like it because it makes me feel more obligated to go and get healthy.\nThat's cool.\nDoes your personal trainer basically teach you how to work out?\nYeah, he makes a workout plan depending on the areas I want to work on, or the muscles I want to build.\nLike, for example, in order to get better muscle tone in my abs, pecs, and biceps, he makes me work out with free weights.\nThen for my quads, calves, and hamstrings, I do leg lifts or squats.\nSounds like you're really getting into shape.",
+  "content": "EnglishPod.com\nDo you want to go catch a movie tonight?\nI can't,\nI have to go tothe gym.\nCome on! You can go tomorrow,\njust skip it today.\nIt's not as if you are gonna get in trouble!\nActually I will!\nI am working out with a personal trainer that gets on my case if I don't go.\nI like it, because it makes me feel more obligated to go and get healthy.\nThat's cool,\ndoes your personal trainer basically teach you how to work out?\nYeah. He makes a work put plan depending on the areas I want to work on, or the muscles I want to build.\nLike for example in order to get better muscle tone in my abs, pecs and biceps, he makes me work out with free weights.\nThen for my quads, calves and hamstrings, I do leg lifts or squats.\nSounds like you are really getting in shape!",
   "cues": [
     {
       "id": "englishpod-dialogue-0345-001",
@@ -26,98 +26,98 @@
     },
     {
       "id": "englishpod-dialogue-0345-003",
-      "text": "I can't.",
+      "text": "I can't,",
       "startSec": 8.28,
       "endSec": 8.91,
       "zh": "我去不了。"
     },
     {
       "id": "englishpod-dialogue-0345-004",
-      "text": "I have to go to the gym.",
+      "text": "I have to go tothe gym.",
       "startSec": 8.94,
       "endSec": 9.76,
       "zh": "我得去健身房。"
     },
     {
       "id": "englishpod-dialogue-0345-005",
-      "text": "Come on, you can go tomorrow.",
+      "text": "Come on! You can go tomorrow,",
       "startSec": 10.06,
       "endSec": 11.38,
       "zh": "别这样，你明天再去也行啊。"
     },
     {
       "id": "englishpod-dialogue-0345-006",
-      "text": "Just skip it today.",
+      "text": "just skip it today.",
       "startSec": 11.46,
       "endSec": 12.28,
       "zh": "今天就别去了。"
     },
     {
       "id": "englishpod-dialogue-0345-007",
-      "text": "It's not as if you're going to get in trouble.",
+      "text": "It's not as if you are gonna get in trouble!",
       "startSec": 12.48,
       "endSec": 14.06,
       "zh": "又不是说你会挨批评。"
     },
     {
       "id": "englishpod-dialogue-0345-008",
-      "text": "Actually, I will.",
+      "text": "Actually I will!",
       "startSec": 14.56,
       "endSec": 15.6,
       "zh": "其实我会的。"
     },
     {
       "id": "englishpod-dialogue-0345-009",
-      "text": "I'm working out with a personal trainer that gets on my case if I don't go.",
+      "text": "I am working out with a personal trainer that gets on my case if I don't go.",
       "startSec": 15.86,
       "endSec": 18.8,
       "zh": "我是跟私人教练一起练，不去的话他会盯着我不放。"
     },
     {
       "id": "englishpod-dialogue-0345-010",
-      "text": "I like it because it makes me feel more obligated to go and get healthy.",
+      "text": "I like it, because it makes me feel more obligated to go and get healthy.",
       "startSec": 19.08,
       "endSec": 22.48,
       "zh": "我喜欢这样，因为这会让我觉得更有义务去锻炼，让自己更健康。"
     },
     {
       "id": "englishpod-dialogue-0345-011",
-      "text": "That's cool.",
+      "text": "That's cool,",
       "startSec": 22.84,
       "endSec": 23.46,
       "zh": "真不错。"
     },
     {
       "id": "englishpod-dialogue-0345-012",
-      "text": "Does your personal trainer basically teach you how to work out?",
+      "text": "does your personal trainer basically teach you how to work out?",
       "startSec": 23.56,
       "endSec": 25.79,
       "zh": "你的私人教练基本上就是教你怎么锻炼吗？"
     },
     {
       "id": "englishpod-dialogue-0345-013",
-      "text": "Yeah, he makes a workout plan depending on the areas I want to work on, or the muscles I want to build.",
+      "text": "Yeah. He makes a work put plan depending on the areas I want to work on, or the muscles I want to build.",
       "startSec": 25.82,
       "endSec": 31.56,
       "zh": "对，他会根据我想练的部位或想增肌的肌肉来制定训练计划。"
     },
     {
       "id": "englishpod-dialogue-0345-014",
-      "text": "Like, for example, in order to get better muscle tone in my abs, pecs, and biceps, he makes me work out with free weights.",
+      "text": "Like for example in order to get better muscle tone in my abs, pecs and biceps, he makes me work out with free weights.",
       "startSec": 31.84,
       "endSec": 37.6,
       "zh": "比如，为了让我的腹肌、胸肌和二头肌线条更好，他让我用自由重量器械练。"
     },
     {
       "id": "englishpod-dialogue-0345-015",
-      "text": "Then for my quads, calves, and hamstrings, I do leg lifts or squats.",
+      "text": "Then for my quads, calves and hamstrings, I do leg lifts or squats.",
       "startSec": 37.8,
       "endSec": 40.94,
       "zh": "然后针对股四头肌、小腿和腘绳肌，我做抬腿或深蹲。"
     },
     {
       "id": "englishpod-dialogue-0345-016",
-      "text": "Sounds like you're really getting into shape.",
+      "text": "Sounds like you are really getting in shape!",
       "startSec": 41.26,
       "endSec": 43.46,
       "zh": "听起来你真的在练出好身材了。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "33d0faedd96fc5ef4587a3ca26f944341287a66d93c0ddb6b0d607b6a677f865",
   "duration": 55.249,
-  "content": "EnglishPod.com.\nHey man, you wanna buy some weed?\nSome what?\nWeed, you know, pot, ganja, Mary Jane, some chronic.\nOh, uh, no thanks.\nI also have blow if you prefer to do a few blinds.\nNo, I'm okay, really.\nCome on man, I even got dope and acid, try some.\nDo you really have all of these drugs?\nWhere do you get them from?\nI got my connections.\nJust tell me what you want, and I'll even give you an ounce for free.\nHmm, sounds good.\nLet's see.\nI want...\nYeah?\nI want you to put your hands behind your head.\nYou are under arrest.\nDon't!",
+  "content": "EnglishPod.com.\nHey man, you wanna buy some weed?\nSome what?\nWeed! You know? Pot, Ganja, Mary Jane some chronic!\nOh, umm, no thanks.\nI also have blow if you prefer to do a few lines.\nNo, I am ok, really.\nCome on man! I even got dope and acid! Try some!\nDo you really have all of these drugs?\nWhere do you get them from?\nI got my connections!\nJust tell me what you want and I'll even give you one ounce for free.\nSounds good!\nLet's see,\nI want.\nYeah?\nI want you to put your hands behind your head!\nYou are under arrest!\nDon't!",
   "cues": [
     {
       "id": "englishpod-dialogue-0279-001",
@@ -33,35 +33,35 @@
     },
     {
       "id": "englishpod-dialogue-0279-004",
-      "text": "Weed, you know, pot, ganja, Mary Jane, some chronic.",
+      "text": "Weed! You know? Pot, Ganja, Mary Jane some chronic!",
       "startSec": 10.65,
       "endSec": 16.33,
       "zh": "大麻，你知道的，pot、ganja、Mary Jane，一些chronic。"
     },
     {
       "id": "englishpod-dialogue-0279-005",
-      "text": "Oh, uh, no thanks.",
+      "text": "Oh, umm, no thanks.",
       "startSec": 16.91,
       "endSec": 19.41,
       "zh": "哦，呃，不了，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0279-006",
-      "text": "I also have blow if you prefer to do a few blinds.",
+      "text": "I also have blow if you prefer to do a few lines.",
       "startSec": 19.89,
       "endSec": 23.24,
       "zh": "如果你想来几口可卡因，我也有。"
     },
     {
       "id": "englishpod-dialogue-0279-007",
-      "text": "No, I'm okay, really.",
+      "text": "No, I am ok, really.",
       "startSec": 23.27,
       "endSec": 24.89,
       "zh": "不用了，我真的没事。"
     },
     {
       "id": "englishpod-dialogue-0279-008",
-      "text": "Come on man, I even got dope and acid, try some.",
+      "text": "Come on man! I even got dope and acid! Try some!",
       "startSec": 25.01,
       "endSec": 29.19,
       "zh": "来吧，哥们儿，我还有海洛因和迷幻药，试试吧。"
@@ -82,35 +82,35 @@
     },
     {
       "id": "englishpod-dialogue-0279-011",
-      "text": "I got my connections.",
+      "text": "I got my connections!",
       "startSec": 33.93,
       "endSec": 35.29,
       "zh": "我有我的门路。"
     },
     {
       "id": "englishpod-dialogue-0279-012",
-      "text": "Just tell me what you want, and I'll even give you an ounce for free.",
+      "text": "Just tell me what you want and I'll even give you one ounce for free.",
       "startSec": 35.67,
       "endSec": 39.23,
       "zh": "告诉我你想要什么，我甚至可以免费给你一盎司。"
     },
     {
       "id": "englishpod-dialogue-0279-013",
-      "text": "Hmm, sounds good.",
+      "text": "Sounds good!",
       "startSec": 39.71,
       "endSec": 41.13,
       "zh": "嗯，听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0279-014",
-      "text": "Let's see.",
+      "text": "Let's see,",
       "startSec": 41.67,
       "endSec": 42.43,
       "zh": "让我想想。"
     },
     {
       "id": "englishpod-dialogue-0279-015",
-      "text": "I want...",
+      "text": "I want.",
       "startSec": 42.85,
       "endSec": 43.98,
       "zh": "我想要……"
@@ -124,14 +124,14 @@
     },
     {
       "id": "englishpod-dialogue-0279-017",
-      "text": "I want you to put your hands behind your head.",
+      "text": "I want you to put your hands behind your head!",
       "startSec": 44.69,
       "endSec": 47.09,
       "zh": "我要你把手放在脑后。"
     },
     {
       "id": "englishpod-dialogue-0279-018",
-      "text": "You are under arrest.",
+      "text": "You are under arrest!",
       "startSec": 47.25,
       "endSec": 48.25,
       "zh": "你被捕了。"

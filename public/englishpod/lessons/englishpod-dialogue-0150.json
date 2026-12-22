@@ -8,32 +8,32 @@
   "kind": "dg",
   "pdfSha256": "1365e9a7344332fdafd8144ff250e6aae95b9fc51c75fef8fab129007c292e32",
   "duration": 45.793,
-  "content": "The mosquitoes are biting me!\nMe too!\nI can't stop scratching!\nThey are everywhere sneaky little jerks!\nDo you have any bug spray?\nNo, I forgot to buy some.\nThen we'll have to put up with it.\nWe can cover ourselves with beer!\nThat way if they bite us, they'll get drunk and fall asleep!\nThat's without doubt the best idea you've ever had!\nLet's do it!\nRun!\nThey're thirsty for more!",
+  "content": "The mosquitos are biting me!\nMe too,\nI can't stop scratching.\nThey are everywhere! Sneaky little jerks.\nDo you have any bug spray?\nNo, I forgot to buy some.\nThen we'll have to put up with it.\nWe can cover ourselves with beer!\nThat way if they bite us, they'll get drunk and fall asleep\nThat's without a doubt, the best idea youve had!\nLets do it!\nRun!\nThey are thirsty for more!",
   "cues": [
     {
       "id": "englishpod-dialogue-0150-001",
-      "text": "The mosquitoes are biting me!",
+      "text": "The mosquitos are biting me!",
       "startSec": 5.97,
       "endSec": 8.21,
       "zh": "蚊子一直在咬我！"
     },
     {
       "id": "englishpod-dialogue-0150-002",
-      "text": "Me too!",
+      "text": "Me too,",
       "startSec": 8.65,
       "endSec": 9.37,
       "zh": "我也是！"
     },
     {
       "id": "englishpod-dialogue-0150-003",
-      "text": "I can't stop scratching!",
+      "text": "I can't stop scratching.",
       "startSec": 9.57,
       "endSec": 10.91,
       "zh": "我忍不住一直抓！"
     },
     {
       "id": "englishpod-dialogue-0150-004",
-      "text": "They are everywhere sneaky little jerks!",
+      "text": "They are everywhere! Sneaky little jerks.",
       "startSec": 11.21,
       "endSec": 13.83,
       "zh": "它们到处都是，鬼鬼祟祟的小混蛋！"
@@ -68,21 +68,21 @@
     },
     {
       "id": "englishpod-dialogue-0150-009",
-      "text": "That way if they bite us, they'll get drunk and fall asleep!",
+      "text": "That way if they bite us, they'll get drunk and fall asleep",
       "startSec": 23.45,
       "endSec": 26.53,
       "zh": "这样如果它们咬我们，就会喝醉然后睡着！"
     },
     {
       "id": "englishpod-dialogue-0150-010",
-      "text": "That's without doubt the best idea you've ever had!",
+      "text": "That's without a doubt, the best idea youve had!",
       "startSec": 27.07,
       "endSec": 32.42,
       "zh": "这绝对是你出过的最好的主意！"
     },
     {
       "id": "englishpod-dialogue-0150-011",
-      "text": "Let's do it!",
+      "text": "Lets do it!",
       "startSec": 32.45,
       "endSec": 33.29,
       "zh": "我们开始吧！"
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0150-013",
-      "text": "They're thirsty for more!",
+      "text": "They are thirsty for more!",
       "startSec": 36.81,
       "endSec": 37.99,
       "zh": "它们还想喝更多！"

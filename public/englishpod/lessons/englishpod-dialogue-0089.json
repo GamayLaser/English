@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "8c6f86872adb110c1739281a648861e76c9e6f1f714e15215e685904c96b0690",
   "duration": 75.05,
-  "content": "EnglishPod.com\nNext please.\nHello sir, may I see your passport please?\nYes, here you go.\nWill you be checking any bags today?\nYes, I'd like to check three pieces.\nI'm sorry sir.\nAirline policy only allows two pieces of Czech luggage at 20 kilograms each plus one piece of Kareon luggage.\nI will have to charge you extra for the additional suitcase.\nWhat?\nWhy?\nI'm taking an intercontinental flight.\nI'm flying 16,000 kilometers.\nHow am I supposed to take only two 20 kilo bags?\nThat's absurd.\nI'm sorry, sir.\nThere's nothing I can do.\nYou cannot board the flight with that large bag either.\nCarry-on bags must fit in the overhead compartment or under your seat.\nThat bag is clearly too big.\nNow I see.\nYou charge next to nothing for an international ticket.\nWhen it comes to charging for any other small thing, you charge an arm and a leg.\nSo tell me, miss,\nhow much will I have to pay for all of this?\nLet's see.\n$625.\nThat's more than my round trip ticket!",
+  "content": "EnglishPod.com\nNext please!\nHello sir, may I see your passport please?\nYes, here you go.\nWill you be checking any bags.\nYes, I'd like to check three pieces.\nI'm sorry, sir.\nAirline policy allows only two pieces of checked luggage, at twenty kilograms each, plus one piece of carry-on luggage.\nI will have to charge you extra for the additional suitcase.\nWhat?\nWhy!\nI am taking an intercontinental flight!\nI'm flying 16,000 kilometers.\nHow am I supposed to only take two, twenty kilo bags?\nThat's absurd!\nA: I am sorry, sir,\nthere's nothing I can do.\nYou cannot board the flight with that large bag either.\nCarry-on bags must fit in the over-head compartment or under your seat.\nThat bag is clearly too big.\nNow I see.\nYou charge next to nothing for an international ticket, but\nwhen it comes to charging for any other small thing, you charge an arm and a leg!\nSo tell me, miss,\nhow much will I have to pay for all of this.\nLet's see...\n$625.\nThat's more than my round-trip ticket!",
   "cues": [
     {
       "id": "englishpod-dialogue-0089-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0089-002",
-      "text": "Next please.",
+      "text": "Next please!",
       "startSec": 7.72,
       "endSec": 8.72,
       "zh": "下一位。"
@@ -40,7 +40,7 @@
     },
     {
       "id": "englishpod-dialogue-0089-005",
-      "text": "Will you be checking any bags today?",
+      "text": "Will you be checking any bags.",
       "startSec": 13.94,
       "endSec": 15.66,
       "zh": "您今天要托运几件行李吗？"
@@ -54,14 +54,14 @@
     },
     {
       "id": "englishpod-dialogue-0089-007",
-      "text": "I'm sorry sir.",
+      "text": "I'm sorry, sir.",
       "startSec": 18.34,
       "endSec": 19.36,
       "zh": "抱歉，先生。"
     },
     {
       "id": "englishpod-dialogue-0089-008",
-      "text": "Airline policy only allows two pieces of Czech luggage at 20 kilograms each plus one piece of Kareon luggage.",
+      "text": "Airline policy allows only two pieces of checked luggage, at twenty kilograms each, plus one piece of carry-on luggage.",
       "startSec": 19.76,
       "endSec": 26.48,
       "zh": "航空公司政策只允许两件各20公斤的托运行李，外加一件随身行李。"
@@ -82,14 +82,14 @@
     },
     {
       "id": "englishpod-dialogue-0089-011",
-      "text": "Why?",
+      "text": "Why!",
       "startSec": 30.08,
       "endSec": 30.6,
       "zh": "为什么？"
     },
     {
       "id": "englishpod-dialogue-0089-012",
-      "text": "I'm taking an intercontinental flight.",
+      "text": "I am taking an intercontinental flight!",
       "startSec": 31.02,
       "endSec": 32.64,
       "zh": "我坐的是洲际航班。"
@@ -103,28 +103,28 @@
     },
     {
       "id": "englishpod-dialogue-0089-014",
-      "text": "How am I supposed to take only two 20 kilo bags?",
+      "text": "How am I supposed to only take two, twenty kilo bags?",
       "startSec": 35.14,
       "endSec": 38.04,
       "zh": "我怎么可能只带两个20公斤的行李？"
     },
     {
       "id": "englishpod-dialogue-0089-015",
-      "text": "That's absurd.",
+      "text": "That's absurd!",
       "startSec": 38.24,
       "endSec": 38.82,
       "zh": "这太荒谬了。"
     },
     {
       "id": "englishpod-dialogue-0089-016",
-      "text": "I'm sorry, sir.",
+      "text": "A: I am sorry, sir,",
       "startSec": 39.36,
       "endSec": 40.48,
       "zh": "抱歉，先生。"
     },
     {
       "id": "englishpod-dialogue-0089-017",
-      "text": "There's nothing I can do.",
+      "text": "there's nothing I can do.",
       "startSec": 40.54,
       "endSec": 41.52,
       "zh": "我无能为力。"
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0089-019",
-      "text": "Carry-on bags must fit in the overhead compartment or under your seat.",
+      "text": "Carry-on bags must fit in the over-head compartment or under your seat.",
       "startSec": 44.92,
       "endSec": 48.52,
       "zh": "随身行李必须能放进头顶行李舱或您座位下方。"
@@ -159,14 +159,14 @@
     },
     {
       "id": "englishpod-dialogue-0089-022",
-      "text": "You charge next to nothing for an international ticket.",
+      "text": "You charge next to nothing for an international ticket, but",
       "startSec": 52.4,
       "endSec": 54.52,
       "zh": "国际机票你们几乎不收钱。"
     },
     {
       "id": "englishpod-dialogue-0089-023",
-      "text": "When it comes to charging for any other small thing, you charge an arm and a leg.",
+      "text": "when it comes to charging for any other small thing, you charge an arm and a leg!",
       "startSec": 54.8,
       "endSec": 58.17,
       "zh": "一到其他任何小费用，你们就漫天要价。"
@@ -180,14 +180,14 @@
     },
     {
       "id": "englishpod-dialogue-0089-025",
-      "text": "how much will I have to pay for all of this?",
+      "text": "how much will I have to pay for all of this.",
       "startSec": 60.24,
       "endSec": 61.74,
       "zh": "这些一共要付多少钱？"
     },
     {
       "id": "englishpod-dialogue-0089-026",
-      "text": "Let's see.",
+      "text": "Let's see...",
       "startSec": 62.64,
       "endSec": 63.52,
       "zh": "我看看。"
@@ -201,7 +201,7 @@
     },
     {
       "id": "englishpod-dialogue-0089-028",
-      "text": "That's more than my round trip ticket!",
+      "text": "That's more than my round-trip ticket!",
       "startSec": 66.78,
       "endSec": 68.48,
       "zh": "这比我的往返机票还贵！"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "431a5d6c49a875ae8f2c3d08e427ab30590ed306e0b8ac987925875bc7255d70",
   "duration": 61.623,
-  "content": "EnglishPod.com.\nDo you want to hang out tomorrow?\nOh, I can't.\nI have a date.\nReally?\nWow, with who?\nThis girl I've been chatting with for the past couple of months.\nShe's really cool and she's driving over here this weekend.\nWait a minute.\nYou mean you met her online?\nYeah.\nI signed up for a website called Match.com and it's great.\nYou fill in all your details and preferences, like if you are a smoker.\nOr if you have any pets, then you find people that have similar characteristics and you can email them or chat.\nThat's kind of weird.\nWhat if she's a psycho or something like that?\nIt's the same as meeting people anywhere and dating them.\nI'm just tired of going to bars or being set up for dates by my friends.\nI think this is a really cool alternative, especially if you are a bit shy.\nI guess it does seem logical.\nI'll have to check it out.",
+  "content": "EnglishPod.com.\nDo you want to hang out tomorrow?\nOh, I can't.\nI have a date!\nReally?\nWow with who?\nThis girl I've been chatting with forthe past couple of months.\nShe's really cool and she's driving over here this weekend.\nWait a minute,\nyou mean you met her online?\nYeah!\nI signed up for a website called match. and it is great!\nYou fill in all your details and preferences, like if you are a smoker\nor if you have any pets. Then you find people that have similar characteristics and you can email them or chat.\nThat is kind of weird!\nWhat if she is a psycho or something like that?\nIt's the same as meeting people anywhere and dating them!\nI am just tired of going to bars or being set up for dates by my friends!\nI think this is a really cool alternative, especially if you are a bit shy.\nI guess it does seem logical.\nI'll have to check it out!",
   "cues": [
     {
       "id": "englishpod-dialogue-0300-001",
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0300-004",
-      "text": "I have a date.",
+      "text": "I have a date!",
       "startSec": 9.86,
       "endSec": 10.7,
       "zh": "我有个约会。"
@@ -47,14 +47,14 @@
     },
     {
       "id": "englishpod-dialogue-0300-006",
-      "text": "Wow, with who?",
+      "text": "Wow with who?",
       "startSec": 12.2,
       "endSec": 13.54,
       "zh": "哇，和谁呀？"
     },
     {
       "id": "englishpod-dialogue-0300-007",
-      "text": "This girl I've been chatting with for the past couple of months.",
+      "text": "This girl I've been chatting with forthe past couple of months.",
       "startSec": 13.96,
       "endSec": 16.88,
       "zh": "就是过去几个月我一直在网上聊天的那个女孩。"
@@ -68,70 +68,70 @@
     },
     {
       "id": "englishpod-dialogue-0300-009",
-      "text": "Wait a minute.",
+      "text": "Wait a minute,",
       "startSec": 19.9,
       "endSec": 20.7,
       "zh": "等一下。"
     },
     {
       "id": "englishpod-dialogue-0300-010",
-      "text": "You mean you met her online?",
+      "text": "you mean you met her online?",
       "startSec": 21.32,
       "endSec": 23.46,
       "zh": "你是说你在网上认识她的？"
     },
     {
       "id": "englishpod-dialogue-0300-011",
-      "text": "Yeah.",
+      "text": "Yeah!",
       "startSec": 24.16,
       "endSec": 24.74,
       "zh": "是啊。"
     },
     {
       "id": "englishpod-dialogue-0300-012",
-      "text": "I signed up for a website called Match.com and it's great.",
+      "text": "I signed up for a website called match. and it is great!",
       "startSec": 25.16,
       "endSec": 28.28,
       "zh": "我注册了一个叫 Match.com 的网站，特别棒。"
     },
     {
       "id": "englishpod-dialogue-0300-013",
-      "text": "You fill in all your details and preferences, like if you are a smoker.",
+      "text": "You fill in all your details and preferences, like if you are a smoker",
       "startSec": 28.74,
       "endSec": 32.54,
       "zh": "你把自己的详细信息和偏好都填进去，比如你是不是抽烟。"
     },
     {
       "id": "englishpod-dialogue-0300-014",
-      "text": "Or if you have any pets, then you find people that have similar characteristics and you can email them or chat.",
+      "text": "or if you have any pets. Then you find people that have similar characteristics and you can email them or chat.",
       "startSec": 32.76,
       "endSec": 38.2,
       "zh": "或者你有没有养宠物，然后你就能找到有相似特点的人，可以给他们发邮件或者聊天。"
     },
     {
       "id": "englishpod-dialogue-0300-015",
-      "text": "That's kind of weird.",
+      "text": "That is kind of weird!",
       "startSec": 38.52,
       "endSec": 39.98,
       "zh": "这有点怪怪的。"
     },
     {
       "id": "englishpod-dialogue-0300-016",
-      "text": "What if she's a psycho or something like that?",
+      "text": "What if she is a psycho or something like that?",
       "startSec": 40.4,
       "endSec": 42.94,
       "zh": "万一她是个疯子或者类似的人怎么办？"
     },
     {
       "id": "englishpod-dialogue-0300-017",
-      "text": "It's the same as meeting people anywhere and dating them.",
+      "text": "It's the same as meeting people anywhere and dating them!",
       "startSec": 43.32,
       "endSec": 45.9,
       "zh": "这跟在任何地方认识人然后约会是一样的。"
     },
     {
       "id": "englishpod-dialogue-0300-018",
-      "text": "I'm just tired of going to bars or being set up for dates by my friends.",
+      "text": "I am just tired of going to bars or being set up for dates by my friends!",
       "startSec": 46.08,
       "endSec": 49.5,
       "zh": "我只是厌倦了去酒吧或者让朋友给我安排约会。"
@@ -152,7 +152,7 @@
     },
     {
       "id": "englishpod-dialogue-0300-021",
-      "text": "I'll have to check it out.",
+      "text": "I'll have to check it out!",
       "startSec": 55.66,
       "endSec": 56.78,
       "zh": "我得去看看。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "7678698cbbd8a9a9ce6872347b687c197746141bd47958e9ba5f9ff44a9f57c3",
   "duration": 107.781,
-  "content": "EnglishPod.com Alright,\nsettle down everyone.\nAs part of this school's curriculum, we'll be covering sex ed this week.\nOh boy, yeah.\nNow, I want everyone to take this class seriously.\nSexual education is very important and I want you to ask as many questions as you can think of.\nRemember, there are no stupid questions here.\nMiss Carlton?\nWhat exactly is sexual education?\nAre you going to teach us like Kamasutra and stuff like that?\nNo, Jason.\nThat's not actually what sex ed is.\nBasically, we will talk about sexually transmitted diseases, contraceptives, and how the male and female bodies work.\nMy older sister is in college, and she takes what she and her friends call the pill.\nI never really understood what that is.\nBut I know it has to do with sex or something.\nGood point, Jason.\nThis will be the topic of our first class, contraceptives.\nAs you mentioned, the pill is one of the many that exist.\nThe birth control pill is taken daily by a woman in order to prevent unwanted pregnancy, but it does not protect her from contracting STDs from an infected person.\nAnother popular method is using condoms.\nThis is probably the best method if you have sex, since it not only prevents a woman from getting pregnant, but also protects you from STDs.\nYes, Jason?\nWhat are condoms made out of?\nHow is it exactly that a woman gets...\nfragment.\nCondoms are usually made out of an elastic material called latex.\nAs for your other question, that's a whole new class.",
+  "content": "EnglishPod.com Alright,\nsettle down everyone.\nAs part of this school's curriculum we'll be covering sex ed this week.\nOh boy, yeah.\nNow I want everyone to take this class seriously,\nsexual education is very important and I want you to ask as many questions as you can think of.\nRemember, there are no stupid questions here.\nMiss Carlton?\nWhat exactly is sexual education?\nAre you going to teach us like Kama sutra stuff like that?\nNo Jason,\nthat's not exactly what sex ed is.\nBasically, we will talk about sexually transmitted diseases, contraceptives and how the male and female bodies work.\nMy older sister is in college and she takes what she and her friends call the pill.\nI never really understood what that is,\nbut I know it has to do with sex or something.\nGood point Jason!\nThis will be the topic of our first class, contraceptives.\nAs you mentioned, the pill is one of the many that exist.\nThe birth control pill is taken daily by a woman in order to prevent unwanted pregnancy, but it does not protect her from contracting STD's from an infected person.\nAnother popular method is using condoms.\nThis is probably the best method if you have sex, since it not only prevents a woman from getting pregnant but also protects both from STD's.\nYes Jason?\nWhat are condoms made out of?\nHow exactly is it that a woman gets\nfragment.\nCondoms are usually made out of an elastic material called Latex.\nAs for your other question, that's a whole new class.",
   "cues": [
     {
       "id": "englishpod-dialogue-0252-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0252-003",
-      "text": "As part of this school's curriculum, we'll be covering sex ed this week.",
+      "text": "As part of this school's curriculum we'll be covering sex ed this week.",
       "startSec": 9.77,
       "endSec": 13.41,
       "zh": "作为学校课程的一部分，这周我们要上性教育课。"
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0252-005",
-      "text": "Now, I want everyone to take this class seriously.",
+      "text": "Now I want everyone to take this class seriously,",
       "startSec": 16.51,
       "endSec": 19.17,
       "zh": "现在，我希望大家认真对待这门课。"
     },
     {
       "id": "englishpod-dialogue-0252-006",
-      "text": "Sexual education is very important and I want you to ask as many questions as you can think of.",
+      "text": "sexual education is very important and I want you to ask as many questions as you can think of.",
       "startSec": 19.49,
       "endSec": 24.79,
       "zh": "性教育非常重要，我希望你们尽可能多地提问。"
@@ -75,56 +75,56 @@
     },
     {
       "id": "englishpod-dialogue-0252-010",
-      "text": "Are you going to teach us like Kamasutra and stuff like that?",
+      "text": "Are you going to teach us like Kama sutra stuff like that?",
       "startSec": 33.87,
       "endSec": 37.11,
       "zh": "你会教我们《爱经》之类的东西吗？"
     },
     {
       "id": "englishpod-dialogue-0252-011",
-      "text": "No, Jason.",
+      "text": "No Jason,",
       "startSec": 37.95,
       "endSec": 39.09,
       "zh": "不，杰森。"
     },
     {
       "id": "englishpod-dialogue-0252-012",
-      "text": "That's not actually what sex ed is.",
+      "text": "that's not exactly what sex ed is.",
       "startSec": 39.29,
       "endSec": 41.51,
       "zh": "那其实不是性教育的内容。"
     },
     {
       "id": "englishpod-dialogue-0252-013",
-      "text": "Basically, we will talk about sexually transmitted diseases, contraceptives, and how the male and female bodies work.",
+      "text": "Basically, we will talk about sexually transmitted diseases, contraceptives and how the male and female bodies work.",
       "startSec": 41.75,
       "endSec": 49.05,
       "zh": "基本上，我们会讨论性传播疾病、避孕措施，以及男性和女性身体的工作原理。"
     },
     {
       "id": "englishpod-dialogue-0252-014",
-      "text": "My older sister is in college, and she takes what she and her friends call the pill.",
+      "text": "My older sister is in college and she takes what she and her friends call the pill.",
       "startSec": 49.51,
       "endSec": 53.35,
       "zh": "我姐姐在上大学，她吃一种她和朋友们称为“避孕药”的东西。"
     },
     {
       "id": "englishpod-dialogue-0252-015",
-      "text": "I never really understood what that is.",
+      "text": "I never really understood what that is,",
       "startSec": 53.73,
       "endSec": 55.61,
       "zh": "我一直不太明白那是什么。"
     },
     {
       "id": "englishpod-dialogue-0252-016",
-      "text": "But I know it has to do with sex or something.",
+      "text": "but I know it has to do with sex or something.",
       "startSec": 56.09,
       "endSec": 58.27,
       "zh": "但我知道它跟性有关还是什么的。"
     },
     {
       "id": "englishpod-dialogue-0252-017",
-      "text": "Good point, Jason.",
+      "text": "Good point Jason!",
       "startSec": 58.51,
       "endSec": 59.57,
       "zh": "问得好，杰森。"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0252-020",
-      "text": "The birth control pill is taken daily by a woman in order to prevent unwanted pregnancy, but it does not protect her from contracting STDs from an infected person.",
+      "text": "The birth control pill is taken daily by a woman in order to prevent unwanted pregnancy, but it does not protect her from contracting STD's from an infected person.",
       "startSec": 66.94,
       "endSec": 76.92,
       "zh": "口服避孕药需要女性每天服用，以防止意外怀孕，但它不能保护她不被感染者传染性病。"
@@ -159,14 +159,14 @@
     },
     {
       "id": "englishpod-dialogue-0252-022",
-      "text": "This is probably the best method if you have sex, since it not only prevents a woman from getting pregnant, but also protects you from STDs.",
+      "text": "This is probably the best method if you have sex, since it not only prevents a woman from getting pregnant but also protects both from STD's.",
       "startSec": 79.98,
       "endSec": 87.42,
       "zh": "如果你发生性行为，这可能是最好的方法，因为它不仅能防止女性怀孕，还能保护你免受性病感染。"
     },
     {
       "id": "englishpod-dialogue-0252-023",
-      "text": "Yes, Jason?",
+      "text": "Yes Jason?",
       "startSec": 87.78,
       "endSec": 88.76,
       "zh": "什么事，杰森？"
@@ -180,7 +180,7 @@
     },
     {
       "id": "englishpod-dialogue-0252-025",
-      "text": "How is it exactly that a woman gets...",
+      "text": "How exactly is it that a woman gets",
       "startSec": 91.38,
       "endSec": 93.11,
       "zh": "女性到底是怎么……"
@@ -194,7 +194,7 @@
     },
     {
       "id": "englishpod-dialogue-0252-027",
-      "text": "Condoms are usually made out of an elastic material called latex.",
+      "text": "Condoms are usually made out of an elastic material called Latex.",
       "startSec": 94.33,
       "endSec": 98.15,
       "zh": "避孕套通常由一种叫做乳胶的弹性材料制成。"

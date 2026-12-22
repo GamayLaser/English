@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "a9e613070e892f40f7cc0c83f9ae96bdc658ae45334e971bbd8c053175eabee6",
   "duration": 71.889,
-  "content": "EnglishPod.com\nMother, father, I'd like to introduce you to my fiancé, Bob.\nHello, Bob.\nWelcome.\nThanks for having me.\nNice to meet the both of you.\nI've heard so much.\nSo, Cindy told you about bringing home her last boyfriend then.\nHa!\nThat idiot.\nShhh, Thurston!\nYou're going to scare the poor boy.\nCome in and have a drink.\nDinner will be on in just a bit.\nWhat will you be having?\nWhiskey, bourbon?\nPick your poison.\nIf you have a lemonade, that'd be great.\nLemonade?\nWhy?\nSure, there's some in the fridge.\nMother makes her own lemonade from scratch.\nIt's the best.\nSo, what are your hobbies, son?\nIf you want, we can do some hunting tomorrow.\nI've just picked up a new rifle I've been meaning to try out.\nShould be a real hoot.\nUm, I'm not really...\nI don't really hunt.\nYou don't hunt?\nWell, I'll be damned.\nBob is an animal rights activist.\nHe doesn't believe in harming animals.\nDinner's ready.\nLet's go out to the patio where the pig is roasting.\nRoast pig?\nI'm a vegetarian.",
+  "content": "EnglishPod.com\nMother, father, I'd like to introduce you to my fianc′ e, Bob.\nHello, Bob.\nWelcome.\nThanks for having me.\nNice to meet the both of you.\nI've heard so much!\nO Cindy told you about bringing home her last boyfriend, then?\nHah,\nthat idiot...\nShhh! Thurston,\nyou're going to scare the poor boy.\nCome in and have a drink.\nDinner will be on in just a bit.\nHat'll you be having?\nWhiskey? Bourbon?\nPick your poison!\nIf you have a lemonade that'd be great.\nLemonade?\nWhy\nsure, there's some in the fridge!\nMother makes her own lemonade from scratch.\nIt's the best!\nO what are your hobbies, son?\nIf you want, we can do some hunting tomorrow.\nI've just picked up a new rifle I've been meaning to try out.\nShould be a real hoot!\nUm. I'm not really. eh.\nI don't really hunt.\nThurstonY:ou don't hunt?\nWell I'll be...\nBob is an animal rights activist.\nHe doesn't believe in harming animals.\nDinner's ready!\nLet's go out to the patio where the pig is roasting.\nRoast pig?\nI'm a vegetarian.",
   "cues": [
     {
       "id": "englishpod-dialogue-0210-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0210-002",
-      "text": "Mother, father, I'd like to introduce you to my fiancé, Bob.",
+      "text": "Mother, father, I'd like to introduce you to my fianc′ e, Bob.",
       "startSec": 7.12,
       "endSec": 11.1,
       "zh": "妈妈，爸爸，我想向你们介绍我的未婚夫，鲍勃。"
@@ -54,42 +54,42 @@
     },
     {
       "id": "englishpod-dialogue-0210-007",
-      "text": "I've heard so much.",
+      "text": "I've heard so much!",
       "startSec": 15.86,
       "endSec": 16.9,
       "zh": "久仰大名。"
     },
     {
       "id": "englishpod-dialogue-0210-008",
-      "text": "So, Cindy told you about bringing home her last boyfriend then.",
+      "text": "O Cindy told you about bringing home her last boyfriend, then?",
       "startSec": 17.48,
       "endSec": 20.94,
       "zh": "那么，辛迪跟你说了她上次带男朋友回家的事吧。"
     },
     {
       "id": "englishpod-dialogue-0210-009",
-      "text": "Ha!",
+      "text": "Hah,",
       "startSec": 21.4,
       "endSec": 21.7,
       "zh": "哈！"
     },
     {
       "id": "englishpod-dialogue-0210-010",
-      "text": "That idiot.",
+      "text": "that idiot...",
       "startSec": 21.92,
       "endSec": 22.5,
       "zh": "那个白痴。"
     },
     {
       "id": "englishpod-dialogue-0210-011",
-      "text": "Shhh, Thurston!",
+      "text": "Shhh! Thurston,",
       "startSec": 22.58,
       "endSec": 23.44,
       "zh": "嘘，瑟斯顿！"
     },
     {
       "id": "englishpod-dialogue-0210-012",
-      "text": "You're going to scare the poor boy.",
+      "text": "you're going to scare the poor boy.",
       "startSec": 23.7,
       "endSec": 25.24,
       "zh": "你会吓到这个可怜的小伙子的。"
@@ -110,28 +110,28 @@
     },
     {
       "id": "englishpod-dialogue-0210-015",
-      "text": "What will you be having?",
+      "text": "Hat'll you be having?",
       "startSec": 28.5,
       "endSec": 29.46,
       "zh": "你想喝点什么？"
     },
     {
       "id": "englishpod-dialogue-0210-016",
-      "text": "Whiskey, bourbon?",
+      "text": "Whiskey? Bourbon?",
       "startSec": 29.84,
       "endSec": 31.06,
       "zh": "威士忌，波本？"
     },
     {
       "id": "englishpod-dialogue-0210-017",
-      "text": "Pick your poison.",
+      "text": "Pick your poison!",
       "startSec": 31.28,
       "endSec": 31.98,
       "zh": "随便挑一种吧。"
     },
     {
       "id": "englishpod-dialogue-0210-018",
-      "text": "If you have a lemonade, that'd be great.",
+      "text": "If you have a lemonade that'd be great.",
       "startSec": 32.78,
       "endSec": 34.98,
       "zh": "如果有柠檬水的话，那就太好了。"
@@ -145,14 +145,14 @@
     },
     {
       "id": "englishpod-dialogue-0210-020",
-      "text": "Why?",
+      "text": "Why",
       "startSec": 35.7,
       "endSec": 35.98,
       "zh": "为什么？"
     },
     {
       "id": "englishpod-dialogue-0210-021",
-      "text": "Sure, there's some in the fridge.",
+      "text": "sure, there's some in the fridge!",
       "startSec": 36.08,
       "endSec": 37.3,
       "zh": "当然，冰箱里有一些。"
@@ -166,14 +166,14 @@
     },
     {
       "id": "englishpod-dialogue-0210-023",
-      "text": "It's the best.",
+      "text": "It's the best!",
       "startSec": 40.04,
       "endSec": 40.86,
       "zh": "那是最好的。"
     },
     {
       "id": "englishpod-dialogue-0210-024",
-      "text": "So, what are your hobbies, son?",
+      "text": "O what are your hobbies, son?",
       "startSec": 41.18,
       "endSec": 42.84,
       "zh": "那么，你的爱好是什么，孩子？"
@@ -194,14 +194,14 @@
     },
     {
       "id": "englishpod-dialogue-0210-027",
-      "text": "Should be a real hoot.",
+      "text": "Should be a real hoot!",
       "startSec": 47.87,
       "endSec": 48.82,
       "zh": "应该会很有趣。"
     },
     {
       "id": "englishpod-dialogue-0210-028",
-      "text": "Um, I'm not really...",
+      "text": "Um. I'm not really. eh.",
       "startSec": 48.94,
       "endSec": 51.11,
       "zh": "呃，我不太……"
@@ -215,14 +215,14 @@
     },
     {
       "id": "englishpod-dialogue-0210-030",
-      "text": "You don't hunt?",
+      "text": "ThurstonY:ou don't hunt?",
       "startSec": 53.04,
       "endSec": 54.04,
       "zh": "你不打猎？"
     },
     {
       "id": "englishpod-dialogue-0210-031",
-      "text": "Well, I'll be damned.",
+      "text": "Well I'll be...",
       "startSec": 54.72,
       "endSec": 55.9,
       "zh": "好吧，我真是服了。"
@@ -243,7 +243,7 @@
     },
     {
       "id": "englishpod-dialogue-0210-034",
-      "text": "Dinner's ready.",
+      "text": "Dinner's ready!",
       "startSec": 60.18,
       "endSec": 60.96,
       "zh": "晚饭好了。"

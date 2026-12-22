@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 55.771,
-  "content": "EnglishPod.com Okay\neveryone shall we begin?\nSorry Maggie but we're missing a few people.\nCan we hang on a sec?\nWell I did say 11 o'clock sharp and it's now five past so...\nHi everyone I'm so sorry I'm late it's raining cats and dogs outside and I had to wait ages for a taxi.\nOkay James take a seat quickly please.\nRight the subject of the meeting is the importance.\nHi guys, please excuse me, I was held up in traffic.\nRight, as I was saying the subject of the meeting is...\nHi Maggie, I'm terribly sorry, the traffic is murder out there.\nSit down, Bruno!\nOkay now, as you're aware, the topic for the meeting is the importance of being punctual.\nWho would like to start?",
+  "content": "EnglishPod.com Okay\neveryone, shall we begin?\nSorry Maggie, but we are missing a few people.\nCan we hang on a sec? Maggie Gao:\nWell, I did say eleven o'clock sharp, and it's now five past so....\nHi everyone, I'm so sorry I'm late. It's raining cats and dogs outside and I had to wait ages for a taxi. Maggie Gao:\nOkay James, take a seat quickly please.\nRight, the subject ofthe meeting is.\nHi guys. Please excuse me, I was held up in traffic. Maggie Gao:\nRight, as I was saying the subject ofthe m...\nHi Maggie. I'm terribly sorry. The traffic is murder out there. Maggie Gao:\nSit down Bruno!\nOkay now, as you are aware, the topic for this meeting is 'The importance of being punctual'.\nWho would like to start?",
   "cues": [
     {
       "id": "englishpod-dialogue-0311-001",
@@ -19,84 +19,84 @@
     },
     {
       "id": "englishpod-dialogue-0311-002",
-      "text": "everyone shall we begin?",
+      "text": "everyone, shall we begin?",
       "startSec": 6.04,
       "endSec": 7.46,
       "zh": "各位，我们开始吧？"
     },
     {
       "id": "englishpod-dialogue-0311-003",
-      "text": "Sorry Maggie but we're missing a few people.",
+      "text": "Sorry Maggie, but we are missing a few people.",
       "startSec": 7.58,
       "endSec": 9.78,
       "zh": "抱歉，玛吉，还缺几个人。"
     },
     {
       "id": "englishpod-dialogue-0311-004",
-      "text": "Can we hang on a sec?",
+      "text": "Can we hang on a sec? Maggie Gao:",
       "startSec": 9.82,
       "endSec": 10.76,
       "zh": "我们能稍等一下吗？"
     },
     {
       "id": "englishpod-dialogue-0311-005",
-      "text": "Well I did say 11 o'clock sharp and it's now five past so...",
+      "text": "Well, I did say eleven o'clock sharp, and it's now five past so....",
       "startSec": 11.0,
       "endSec": 16.33,
       "zh": "我说过11点整，现在已经过5分了，所以……"
     },
     {
       "id": "englishpod-dialogue-0311-006",
-      "text": "Hi everyone I'm so sorry I'm late it's raining cats and dogs outside and I had to wait ages for a taxi.",
+      "text": "Hi everyone, I'm so sorry I'm late. It's raining cats and dogs outside and I had to wait ages for a taxi. Maggie Gao:",
       "startSec": 16.36,
       "endSec": 23.22,
       "zh": "大家好，很抱歉我迟到了，外面下着倾盆大雨，我等出租车等了好久。"
     },
     {
       "id": "englishpod-dialogue-0311-007",
-      "text": "Okay James take a seat quickly please.",
+      "text": "Okay James, take a seat quickly please.",
       "startSec": 23.42,
       "endSec": 25.9,
       "zh": "好的，詹姆斯，请快坐下。"
     },
     {
       "id": "englishpod-dialogue-0311-008",
-      "text": "Right the subject of the meeting is the importance.",
+      "text": "Right, the subject ofthe meeting is.",
       "startSec": 26.22,
       "endSec": 28.68,
       "zh": "好，会议的主题是……的重要性"
     },
     {
       "id": "englishpod-dialogue-0311-009",
-      "text": "Hi guys, please excuse me, I was held up in traffic.",
+      "text": "Hi guys. Please excuse me, I was held up in traffic. Maggie Gao:",
       "startSec": 29.21,
       "endSec": 33.03,
       "zh": "嗨，各位，请原谅，我堵在路上了。"
     },
     {
       "id": "englishpod-dialogue-0311-010",
-      "text": "Right, as I was saying the subject of the meeting is...",
+      "text": "Right, as I was saying the subject ofthe m...",
       "startSec": 33.67,
       "endSec": 37.66,
       "zh": "好，正如我刚才说的，会议的主题是……"
     },
     {
       "id": "englishpod-dialogue-0311-011",
-      "text": "Hi Maggie, I'm terribly sorry, the traffic is murder out there.",
+      "text": "Hi Maggie. I'm terribly sorry. The traffic is murder out there. Maggie Gao:",
       "startSec": 37.69,
       "endSec": 41.0,
       "zh": "嗨，玛吉，非常抱歉，外面交通糟透了。"
     },
     {
       "id": "englishpod-dialogue-0311-012",
-      "text": "Sit down, Bruno!",
+      "text": "Sit down Bruno!",
       "startSec": 41.03,
       "endSec": 41.83,
       "zh": "坐下，布鲁诺！"
     },
     {
       "id": "englishpod-dialogue-0311-013",
-      "text": "Okay now, as you're aware, the topic for the meeting is the importance of being punctual.",
+      "text": "Okay now, as you are aware, the topic for this meeting is 'The importance of being punctual'.",
       "startSec": 43.42,
       "endSec": 49.7,
       "zh": "好了，大家都知道，本次会议的主题是守时的重要性。"

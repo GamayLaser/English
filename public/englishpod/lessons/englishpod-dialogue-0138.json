@@ -8,11 +8,11 @@
   "kind": "dg",
   "pdfSha256": "1653c252a7c62403e1d6804b570a7d3fe380067456792d601c0b701141c5c650",
   "duration": 72.333,
-  "content": "Hi, I made a reservation for a mid-sized vehicle.\nThe name is Jimmy Fox.\nI'm sorry, we have no mid-size available at the moment.\nI don't understand.\nI made a reservation.\nDo you have my reservation?\nYes, we do.\nUnfortunately, we ran out of cars.\nBut the reservation keeps the car here.\nThat's why you have the reservation.\nI know why we have reservations.\nI don't think you do.\nIf you did, I'd have a car.\nSee, you know how to take the reservation.\nYou just don't know how to hold the reservation, and that's really the most important part of the reservation, the holding.\nAnybody can just take them.\nBut we do have a compact or an SUV, if you'd like.\nFine.\nI'll take the compact.\nAll right.\nWe have a blue Ford Focus for you, Mr. Fox.\nWould you like insurance?\nYeah, you better give me the insurance, because I'm going to beat the hell out of this car.",
+  "content": "Hi, I made a reservation for a mid-size vehicle.\nThe name is Jimmy Fox.\nI'm sorry, we have no mid-size available at the moment.\nI don't understand,\nI made a reservation,\ndo you have my reservation?\nYes, we do,\nunfortunately we ran out of cars.\nBut the reservation keeps the car here.\nThat's why you have the reservation.\nI know why we have reservations.\nI don't think you do.\nIf you did, I'd have a car.\nSee, you know how to take the reservation,\nyou just don't know how to hold the reservation and that's really the most important part of the reservation, the holding.\nAnybody can just take them.\nBut we do have a compact or an SUV if you'd like.\nFine.\nI'll take the compact.\nAll right.\nWe have a blue Ford Focus for you Mr. Fox.\nWould you like insurance?\nYeah, you better give me the insurance, because I am gonna beat the hell out of this car.",
   "cues": [
     {
       "id": "englishpod-dialogue-0138-001",
-      "text": "Hi, I made a reservation for a mid-sized vehicle.",
+      "text": "Hi, I made a reservation for a mid-size vehicle.",
       "startSec": 4.9,
       "endSec": 9.0,
       "zh": "你好，我预订了一辆中型车。"
@@ -33,35 +33,35 @@
     },
     {
       "id": "englishpod-dialogue-0138-004",
-      "text": "I don't understand.",
+      "text": "I don't understand,",
       "startSec": 15.46,
       "endSec": 16.4,
       "zh": "我不明白。"
     },
     {
       "id": "englishpod-dialogue-0138-005",
-      "text": "I made a reservation.",
+      "text": "I made a reservation,",
       "startSec": 16.92,
       "endSec": 17.92,
       "zh": "我预订了。"
     },
     {
       "id": "englishpod-dialogue-0138-006",
-      "text": "Do you have my reservation?",
+      "text": "do you have my reservation?",
       "startSec": 18.22,
       "endSec": 19.44,
       "zh": "你们有我的预订吗？"
     },
     {
       "id": "englishpod-dialogue-0138-007",
-      "text": "Yes, we do.",
+      "text": "Yes, we do,",
       "startSec": 20.32,
       "endSec": 22.5,
       "zh": "有的。"
     },
     {
       "id": "englishpod-dialogue-0138-008",
-      "text": "Unfortunately, we ran out of cars.",
+      "text": "unfortunately we ran out of cars.",
       "startSec": 23.66,
       "endSec": 26.22,
       "zh": "很遗憾，我们的车都租完了。"
@@ -103,14 +103,14 @@
     },
     {
       "id": "englishpod-dialogue-0138-014",
-      "text": "See, you know how to take the reservation.",
+      "text": "See, you know how to take the reservation,",
       "startSec": 39.56,
       "endSec": 41.62,
       "zh": "你看，你知道怎么接受预订。"
     },
     {
       "id": "englishpod-dialogue-0138-015",
-      "text": "You just don't know how to hold the reservation, and that's really the most important part of the reservation, the holding.",
+      "text": "you just don't know how to hold the reservation and that's really the most important part of the reservation, the holding.",
       "startSec": 42.06,
       "endSec": 47.88,
       "zh": "你只是不知道怎么保留预订，而这才是预订中最重要的一部分——保留。"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0138-017",
-      "text": "But we do have a compact or an SUV, if you'd like.",
+      "text": "But we do have a compact or an SUV if you'd like.",
       "startSec": 50.26,
       "endSec": 53.88,
       "zh": "不过我们有一辆紧凑型车或一辆SUV，如果您想要的话。"
@@ -152,7 +152,7 @@
     },
     {
       "id": "englishpod-dialogue-0138-021",
-      "text": "We have a blue Ford Focus for you, Mr. Fox.",
+      "text": "We have a blue Ford Focus for you Mr. Fox.",
       "startSec": 58.62,
       "endSec": 61.6,
       "zh": "福克斯先生，我们为您准备了一辆蓝色的福特福克斯。"
@@ -166,7 +166,7 @@
     },
     {
       "id": "englishpod-dialogue-0138-023",
-      "text": "Yeah, you better give me the insurance, because I'm going to beat the hell out of this car.",
+      "text": "Yeah, you better give me the insurance, because I am gonna beat the hell out of this car.",
       "startSec": 63.86,
       "endSec": 68.18,
       "zh": "是的，你最好给我上保险，因为我要把这辆车狠狠地开个够。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "bee96ca4873039dcff70d2d86f5fc42d28cf27137c39f09a3b33a3573404e4c7",
   "duration": 68.676,
-  "content": "EnglishPod.com So,\nwhat are you doing for Thanksgiving?\nNot much really.\nIt's more of an American tradition.\nSo back home we don't really celebrate it.\nIn fact, I'm not even sure of what exactly is being celebrated.\nWell, you know, it's a time to get together with all your family and be thankful for everything.\nYeah, but how did this holiday come to be?\nWell, the first settlers of Massachusetts arrived there because of religious persecution from England and King James.\nOnce in the New World, they befriended a native named Squanto who taught them how to harvest food from the area such as corn.\nAnd then what happened?\nWell, they had enough harvest for the next winter, and in celebration they decided to have a big feast with the natives, giving thanks to the land and everyone for their food, health, and new lives.\nInteresting.\nI am amazed how big and delicious Thanksgiving dinners are.\nCome to my house for Thanksgiving!\nWe're having turkey, pumpkin pie, mashed potatoes with gravy, and lots of stuffing.\nCount me in!",
+  "content": "EnglishPod.com So,\nwhat are you doing for Thanksgiving?\nNot much really.\nIt's more of an American tradition,\nso back home we don't really celebrate it.\nIn fact, I am not even sure of what exactly is being celebrated!\nWell you know, it's a time to get together with all your family and be thankful for everything!\nYeah but, how did this holiday come to be?\nWell, the first settlers of Massachusetts arrived there because of religious persecution from England and King James.\nOnce inthe New World, they befriended an native named Squanto, who taught them how to harvest food from the area such as corn.\nAnd then what happened?\nWell, they had enough harvest for the next winter, and in celebration they decided to have a big feast with the natives, giving thanks to the land and everyone for their food, health, and new lives.\nInteresting!\nI am amazed how big and delicious thanksgiving dinners are!\nCome to my house for Thanksgiving!\nWe are having turkey, pumpkin pie, mashed potatoes with gravy, and lots of stuffing!\nCount me in!",
   "cues": [
     {
       "id": "englishpod-dialogue-0324-001",
@@ -33,35 +33,35 @@
     },
     {
       "id": "englishpod-dialogue-0324-004",
-      "text": "It's more of an American tradition.",
+      "text": "It's more of an American tradition,",
       "startSec": 12.32,
       "endSec": 13.8,
       "zh": "这更像是美国人的传统。"
     },
     {
       "id": "englishpod-dialogue-0324-005",
-      "text": "So back home we don't really celebrate it.",
+      "text": "so back home we don't really celebrate it.",
       "startSec": 14.14,
       "endSec": 16.0,
       "zh": "在我们家乡，我们并不怎么庆祝这个节日。"
     },
     {
       "id": "englishpod-dialogue-0324-006",
-      "text": "In fact, I'm not even sure of what exactly is being celebrated.",
+      "text": "In fact, I am not even sure of what exactly is being celebrated!",
       "startSec": 16.03,
       "endSec": 19.56,
       "zh": "事实上，我甚至不太确定到底在庆祝什么。"
     },
     {
       "id": "englishpod-dialogue-0324-007",
-      "text": "Well, you know, it's a time to get together with all your family and be thankful for everything.",
+      "text": "Well you know, it's a time to get together with all your family and be thankful for everything!",
       "startSec": 19.8,
       "endSec": 24.82,
       "zh": "嗯，你知道的，这是一个和家人团聚、感恩一切的时刻。"
     },
     {
       "id": "englishpod-dialogue-0324-008",
-      "text": "Yeah, but how did this holiday come to be?",
+      "text": "Yeah but, how did this holiday come to be?",
       "startSec": 25.28,
       "endSec": 28.14,
       "zh": "是啊，但这个节日是怎么来的呢？"
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0324-010",
-      "text": "Once in the New World, they befriended a native named Squanto who taught them how to harvest food from the area such as corn.",
+      "text": "Once inthe New World, they befriended an native named Squanto, who taught them how to harvest food from the area such as corn.",
       "startSec": 34.57,
       "endSec": 39.81,
       "zh": "一到新大陆，他们就结识了一个名叫斯匡托的当地人，他教他们如何从这片土地上收获食物，比如玉米。"
@@ -96,14 +96,14 @@
     },
     {
       "id": "englishpod-dialogue-0324-013",
-      "text": "Interesting.",
+      "text": "Interesting!",
       "startSec": 50.79,
       "endSec": 51.39,
       "zh": "真有意思。"
     },
     {
       "id": "englishpod-dialogue-0324-014",
-      "text": "I am amazed how big and delicious Thanksgiving dinners are.",
+      "text": "I am amazed how big and delicious thanksgiving dinners are!",
       "startSec": 52.01,
       "endSec": 55.47,
       "zh": "我很惊讶感恩节晚餐竟然这么丰盛、这么美味。"
@@ -117,7 +117,7 @@
     },
     {
       "id": "englishpod-dialogue-0324-016",
-      "text": "We're having turkey, pumpkin pie, mashed potatoes with gravy, and lots of stuffing.",
+      "text": "We are having turkey, pumpkin pie, mashed potatoes with gravy, and lots of stuffing!",
       "startSec": 57.33,
       "endSec": 61.61,
       "zh": "我们会吃火鸡、南瓜派、土豆泥配肉汁，还有很多填料。"

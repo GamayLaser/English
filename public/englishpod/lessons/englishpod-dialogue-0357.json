@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "d8d57bb56109ffaa8eed58d8bb3fb391252a2f34b84e0c8f05968177886e647c",
   "duration": 32.888,
-  "content": "EnglishPod.com Bruno\nObistro, how may I help you?\nYes, hello.\nCertainly sir, for which day and time please?\nTonight at seven.\nI'm sorry sir, but we are fully booked tonight until eight.\nIn that case, eight o'clock is fine.\nVery well, and how many people will attend tonight?\nFour people.\nLastly may I please know what name I should make the reservation under?\nMark.",
+  "content": "EnglishPod.com Bruno\nBistro, how may I help you?\nYes, hello.\nCertainly sir, For which day and time please?\nTonight at seven.\nI'm sorry sir, but we are fully booked tonight until eight.\nIn that case, eight o'clock is fine.\nVery well, and how many people will attend tonight?\nFour people.\nLastly, may I please know what name I should make the reservation under?\nMark.",
   "cues": [
     {
       "id": "englishpod-dialogue-0357-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0357-002",
-      "text": "Obistro, how may I help you?",
+      "text": "Bistro, how may I help you?",
       "startSec": 7.53,
       "endSec": 9.15,
       "zh": "奥小馆，有什么可以帮您的吗？"
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0357-004",
-      "text": "Certainly sir, for which day and time please?",
+      "text": "Certainly sir, For which day and time please?",
       "startSec": 11.62,
       "endSec": 13.72,
       "zh": "好的先生，请问是哪一天、几点呢？"
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0357-010",
-      "text": "Lastly may I please know what name I should make the reservation under?",
+      "text": "Lastly, may I please know what name I should make the reservation under?",
       "startSec": 24.5,
       "endSec": 27.62,
       "zh": "最后请问，预订名字用什么呢？"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "c5044498963169a7128243d963dabb475c6a22896045a170003d19521e1ec822",
   "duration": 54.857,
-  "content": "EnglishPod.com\nHey man, how's it hanging?\nHey man, everything is just groovy baby.\nDid you go to the roller rink on Saturday?\nI heard it was far out man.\nI wanted to but I ran into this foxy lady that just moved to my block.\nI was chatting her up a bit and then we mellowed out at her place.\nRight on, right on.\nWell, Jim went to the rink with Sherry and he said it was done no matter what.\nHe was low on bread but Sherry paid for everything.\nGravy!\nJim is such a jive turkey man.\nHe's always hitting me up for cash.\nAnyway, you want a book and go grab some grub?\nYeah man, I'm starving.",
+  "content": "EnglishPod.com\nHey man! How's it hanging?\nHey man! Everything is just groovy baby!\nDid you go to the roller rink on Saturday?\nI heard it was far out, man!\nI wanted to, but I ran into this foxy lady that just moved to my block!\nI was chatting her up a bit and then we mellowed out at her place.\nRight on, right on!\nWell, Jim went to the rink with Sherry and he said it was dy-no-mite!\nHe was low on bread, but Sherry paid for everything.\nGravy!\nJim is such a jive turkey man.\nHe is always hitting me up for cash.\nAnyway, you wanna book and go grab some grub?\nYeah man, I'm starving!",
   "cues": [
     {
       "id": "englishpod-dialogue-0101-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0101-002",
-      "text": "Hey man, how's it hanging?",
+      "text": "Hey man! How's it hanging?",
       "startSec": 7.86,
       "endSec": 9.58,
       "zh": "嘿，哥们儿，最近怎么样？"
     },
     {
       "id": "englishpod-dialogue-0101-003",
-      "text": "Hey man, everything is just groovy baby.",
+      "text": "Hey man! Everything is just groovy baby!",
       "startSec": 10.28,
       "endSec": 13.1,
       "zh": "嘿，哥们儿，一切都棒极了，宝贝。"
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0101-005",
-      "text": "I heard it was far out man.",
+      "text": "I heard it was far out, man!",
       "startSec": 15.68,
       "endSec": 17.42,
       "zh": "我听说那里特别棒，哥们儿。"
     },
     {
       "id": "englishpod-dialogue-0101-006",
-      "text": "I wanted to but I ran into this foxy lady that just moved to my block.",
+      "text": "I wanted to, but I ran into this foxy lady that just moved to my block!",
       "startSec": 18.02,
       "endSec": 22.88,
       "zh": "我本来想去的，但我碰到了一个刚搬到我们街区的漂亮姑娘。"
@@ -61,21 +61,21 @@
     },
     {
       "id": "englishpod-dialogue-0101-008",
-      "text": "Right on, right on.",
+      "text": "Right on, right on!",
       "startSec": 26.92,
       "endSec": 28.24,
       "zh": "好极了，好极了。"
     },
     {
       "id": "englishpod-dialogue-0101-009",
-      "text": "Well, Jim went to the rink with Sherry and he said it was done no matter what.",
+      "text": "Well, Jim went to the rink with Sherry and he said it was dy-no-mite!",
       "startSec": 28.7,
       "endSec": 32.9,
       "zh": "嗯，吉姆和雪莉去了溜冰场，他说那里棒极了。"
     },
     {
       "id": "englishpod-dialogue-0101-010",
-      "text": "He was low on bread but Sherry paid for everything.",
+      "text": "He was low on bread, but Sherry paid for everything.",
       "startSec": 33.14,
       "endSec": 35.58,
       "zh": "他手头紧，但雪莉付了所有费用。"
@@ -96,21 +96,21 @@
     },
     {
       "id": "englishpod-dialogue-0101-013",
-      "text": "He's always hitting me up for cash.",
+      "text": "He is always hitting me up for cash.",
       "startSec": 39.76,
       "endSec": 41.98,
       "zh": "他总是向我借钱。"
     },
     {
       "id": "englishpod-dialogue-0101-014",
-      "text": "Anyway, you want a book and go grab some grub?",
+      "text": "Anyway, you wanna book and go grab some grub?",
       "startSec": 42.66,
       "endSec": 45.38,
       "zh": "不管怎样，你想去吃点东西吗？"
     },
     {
       "id": "englishpod-dialogue-0101-015",
-      "text": "Yeah man, I'm starving.",
+      "text": "Yeah man, I'm starving!",
       "startSec": 45.56,
       "endSec": 47.26,
       "zh": "好啊，哥们儿，我饿死了。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "c4e816f4f08263a9ebfd76a5ee81e4e842401c40229498c16f1b6342ab8bc260",
   "duration": 125.048,
-  "content": "EnglishPod.com.\nHey Susan, have you got a sec?\nI have some questions about my paycheck.\nYou bet Emily, pull up a chair.\nWell, this is my first paycheck here in the States and there are a few things I don't understand.\nFirst off, what is this FECA and SUI, SDI tax?\nAnd why are there deductions both for Medicare and for my health insurance plan?\nOkay, let's start from the top of your pay stub.\nThis number here represents your gross pay.\nYes, that's easy enough to understand.\nThen here we have a series of deductions.\nFirst off are the federal ones.\nFICA stands for Federal Insurance Contribution Act, or something like that.\nIt's your federal income tax.\nAnd then there's Social Security and Medicare, which are both federal programs to help you out after you retire or if you're unable to work.\nAlright, I see.\nSo the Medicare isn't actually a health insurance I can use now.\nThat's right.\nBelow the federal deductions are the state deductions.\nThere's the state income tax, and then this SUISDI tax you were asking about is paying into an unemployment and or disability fund that our state has set up.\nBut you can see that it's a pretty small quantity that they take.\nYeah, I don't mind giving them $1.50 for that.\nSo there are two separate income taxes, one at a state level and one at a federal level.\nThat's right.\nNot all states have an income tax.\nSome use higher property taxes or sales taxes instead.\nI see.\nAll right.\nWell, I think everything else I can figure out on my own.\nThe deductions for health insurance and my 401k are pretty self-explanatory.\nThanks for your help, Susan.\nNo problem.\nAll those deductions do add up and nobody's net pay is as high as they'd like.\nI can understand why you'd want some explanation.\nYeah, I guess it's the same in the UK.\nI just never paid much attention.\nSee you later.",
+  "content": "EnglishPod.com.\nHey, Susan. Have you got a sec?\nI have some questions about my paycheck.\nYou bet, Emily. Pull up a chair.\nWell, this is my first paycheck here inthe States and there are a few things Idon't understand.\nFirst off, what is this FICA, and SUI Y tax,\nand why are there deductions both for Medicare and for my health insurance plan?\nOK, let's start from the top of your pay stub.\nThis number here represents your gross pay.\nYes, that's easy enough to understand.\nThen here we have a series of deductions.\nFirst off are the federal ones.\nFICA stands for Federal Insurance Contribution Act, or something like that.\nIt's your federal income tax.\nAnd then there's Social Security and Medicare, which are both federal programs to help you out after you retire or if you were unable to work.\nAll right, I see.\nSo the Medicare isn't actually a health insurance I can use now.\nThat's right.\nBelow the federal deductions are the state deductions.\nThere's the state income tax, and then this SUI SDItax you were asking about is paying into an unemployment and disability fund that our state has set up,\nbut you can see it's a pretty small quantity that they take.\nYeah, I don't mind giving them a dollar fifty for that.\nSo there are two separate income taxes – one at a state level and one at a federal level?\nThat's right.\nNot all states have an income tax.\nSome use higher property taxes or sales taxes instead.\nI see.\nAll right,\nwell I think everything else I can figure out on my own.\nThe deductions for health insurance and my 401(K) are pretty self-explanatory.\nThanks for your help, Susan.\nNo problem!\nAll those deductions do add up, and nobody's net pay is as high as they'd like.\nI can understand why you'd want some explanation.\nYeah, I guess it's the same in the UK,\nI just never paid much attention.\nSee you later!",
   "cues": [
     {
       "id": "englishpod-dialogue-0317-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0317-002",
-      "text": "Hey Susan, have you got a sec?",
+      "text": "Hey, Susan. Have you got a sec?",
       "startSec": 8.1,
       "endSec": 9.94,
       "zh": "嘿，苏珊，你有空吗？"
@@ -33,35 +33,35 @@
     },
     {
       "id": "englishpod-dialogue-0317-004",
-      "text": "You bet Emily, pull up a chair.",
+      "text": "You bet, Emily. Pull up a chair.",
       "startSec": 12.54,
       "endSec": 14.26,
       "zh": "当然可以，艾米丽，拉把椅子过来坐。"
     },
     {
       "id": "englishpod-dialogue-0317-005",
-      "text": "Well, this is my first paycheck here in the States and there are a few things I don't understand.",
+      "text": "Well, this is my first paycheck here inthe States and there are a few things Idon't understand.",
       "startSec": 14.64,
       "endSec": 19.16,
       "zh": "嗯，这是我在美国的第一张工资单，有几处我不太明白。"
     },
     {
       "id": "englishpod-dialogue-0317-006",
-      "text": "First off, what is this FECA and SUI, SDI tax?",
+      "text": "First off, what is this FICA, and SUI Y tax,",
       "startSec": 19.98,
       "endSec": 24.34,
       "zh": "首先，这个 FECA 和 SUI、SDI 税是什么？"
     },
     {
       "id": "englishpod-dialogue-0317-007",
-      "text": "And why are there deductions both for Medicare and for my health insurance plan?",
+      "text": "and why are there deductions both for Medicare and for my health insurance plan?",
       "startSec": 24.82,
       "endSec": 28.8,
       "zh": "为什么联邦医疗保险和我的健康保险计划都有扣款？"
     },
     {
       "id": "englishpod-dialogue-0317-008",
-      "text": "Okay, let's start from the top of your pay stub.",
+      "text": "OK, let's start from the top of your pay stub.",
       "startSec": 29.64,
       "endSec": 32.46,
       "zh": "好的，我们从你的工资单最上面开始看。"
@@ -110,14 +110,14 @@
     },
     {
       "id": "englishpod-dialogue-0317-015",
-      "text": "And then there's Social Security and Medicare, which are both federal programs to help you out after you retire or if you're unable to work.",
+      "text": "And then there's Social Security and Medicare, which are both federal programs to help you out after you retire or if you were unable to work.",
       "startSec": 49.44,
       "endSec": 56.5,
       "zh": "然后是社会保障和联邦医疗保险，它们都是联邦项目，在你退休后或无法工作时帮助你。"
     },
     {
       "id": "englishpod-dialogue-0317-016",
-      "text": "Alright, I see.",
+      "text": "All right, I see.",
       "startSec": 56.62,
       "endSec": 57.68,
       "zh": "好的，我明白了。"
@@ -145,28 +145,28 @@
     },
     {
       "id": "englishpod-dialogue-0317-020",
-      "text": "There's the state income tax, and then this SUISDI tax you were asking about is paying into an unemployment and or disability fund that our state has set up.",
+      "text": "There's the state income tax, and then this SUI SDItax you were asking about is paying into an unemployment and disability fund that our state has set up,",
       "startSec": 66.33,
       "endSec": 76.71,
       "zh": "有州所得税，然后你问的这个 SUI SDI 税是缴纳给州里设立的失业和/或残疾基金。"
     },
     {
       "id": "englishpod-dialogue-0317-021",
-      "text": "But you can see that it's a pretty small quantity that they take.",
+      "text": "but you can see it's a pretty small quantity that they take.",
       "startSec": 76.79,
       "endSec": 79.55,
       "zh": "但你可以看到，他们扣的金额很小。"
     },
     {
       "id": "englishpod-dialogue-0317-022",
-      "text": "Yeah, I don't mind giving them $1.50 for that.",
+      "text": "Yeah, I don't mind giving them a dollar fifty for that.",
       "startSec": 79.87,
       "endSec": 82.35,
       "zh": "是的，我不介意为此付 1.5 美元。"
     },
     {
       "id": "englishpod-dialogue-0317-023",
-      "text": "So there are two separate income taxes, one at a state level and one at a federal level.",
+      "text": "So there are two separate income taxes – one at a state level and one at a federal level?",
       "startSec": 82.79,
       "endSec": 88.25,
       "zh": "所以有两种单独的所得税，一种是州级的，一种是联邦级的。"
@@ -201,21 +201,21 @@
     },
     {
       "id": "englishpod-dialogue-0317-028",
-      "text": "All right.",
+      "text": "All right,",
       "startSec": 96.82,
       "endSec": 97.44,
       "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0317-029",
-      "text": "Well, I think everything else I can figure out on my own.",
+      "text": "well I think everything else I can figure out on my own.",
       "startSec": 97.54,
       "endSec": 100.32,
       "zh": "嗯，我想其他的我都能自己弄明白。"
     },
     {
       "id": "englishpod-dialogue-0317-030",
-      "text": "The deductions for health insurance and my 401k are pretty self-explanatory.",
+      "text": "The deductions for health insurance and my 401(K) are pretty self-explanatory.",
       "startSec": 100.76,
       "endSec": 105.62,
       "zh": "健康保险和我的 401k 退休计划的扣款都很容易理解。"
@@ -229,14 +229,14 @@
     },
     {
       "id": "englishpod-dialogue-0317-032",
-      "text": "No problem.",
+      "text": "No problem!",
       "startSec": 107.24,
       "endSec": 107.92,
       "zh": "不客气。"
     },
     {
       "id": "englishpod-dialogue-0317-033",
-      "text": "All those deductions do add up and nobody's net pay is as high as they'd like.",
+      "text": "All those deductions do add up, and nobody's net pay is as high as they'd like.",
       "startSec": 108.34,
       "endSec": 112.8,
       "zh": "所有这些扣款加起来，没有人的净工资会像他们希望的那样高。"
@@ -250,7 +250,7 @@
     },
     {
       "id": "englishpod-dialogue-0317-035",
-      "text": "Yeah, I guess it's the same in the UK.",
+      "text": "Yeah, I guess it's the same in the UK,",
       "startSec": 115.44,
       "endSec": 117.42,
       "zh": "是的，我想在英国也是一样。"
@@ -264,7 +264,7 @@
     },
     {
       "id": "englishpod-dialogue-0317-037",
-      "text": "See you later.",
+      "text": "See you later!",
       "startSec": 119.32,
       "endSec": 119.9,
       "zh": "回头见。"

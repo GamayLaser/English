@@ -8,11 +8,11 @@
   "kind": "dg",
   "pdfSha256": "6715af065717c6a9bd7e83ca3460af489a83817a3cb4e9d92d4a2add2a8bafba",
   "duration": 61.44,
-  "content": "Honey, we're all out of wine and cheese.\nDo you mind running to the deli and picking up a few things?\nCan't wait.\nI'm watching the game right now.\nYour friends and family are coming over tonight, and we still need to get a lot of things.\nFine.\nWhat do you need?\nOkay, pick up some cured meats to go with the wine.\nMaybe a pound of Polish sausages, ham, liverwurst, salami, and any other cold cuts that are on sale.\nI think I saw a promotion for pastrami.\nAlso, get some coleslaw and a jar of olives.\nWhoa, wait a minute.\nIsn't that a bit too much?\nI mean, how much is all this going to cost?\nNever mind that.\nGet some dips as well.\nGet a jar of spinach and blue cheese dips and also some satsuki.\nIf they have bean dip, get that as well.\nLast but not least, get some pickles.\nIs that all, Your Majesty?\nVery funny.\nGet a move on.\nPeople will be here any minute.",
+  "content": "Honey, we are all out of wine and cheese.\nDo you mind running to the deli and picking up a few things?\nCan't it wait?\nI'm watching the game right now!\nYour friends and family are coming over tonight and we still need to get a lot of things.\nFine!\nWhat do you need?\nOk, pick up some cured meats to go with the wine.\nMaybe a pound of polish sausages, ham, liverwurst, salami and any other cold cuts that are on sale.\nI think I saw a promotion for pastrami.\nAlso get some cole slaw and a jar of olives.\nWhoa wait a minute!\nIsn't that a bit too much?\nI mean, how much is all of this going to cost!\nNever mind that.\nGet some dips as well.\nGet a jar of spinach and blue cheese dip and also some Tzatziki.\nIf they have bean dip get that as well.\nLast but not least, get some pickles.\nIs that all, your majesty?\nVery funny!\nGet a move on!\nPeople will be here any minute.",
   "cues": [
     {
       "id": "englishpod-dialogue-0215-001",
-      "text": "Honey, we're all out of wine and cheese.",
+      "text": "Honey, we are all out of wine and cheese.",
       "startSec": 6.2,
       "endSec": 8.26,
       "zh": "亲爱的，我们的葡萄酒和奶酪都吃完了。"
@@ -26,28 +26,28 @@
     },
     {
       "id": "englishpod-dialogue-0215-003",
-      "text": "Can't wait.",
+      "text": "Can't it wait?",
       "startSec": 11.34,
       "endSec": 12.08,
       "zh": "等不及了。"
     },
     {
       "id": "englishpod-dialogue-0215-004",
-      "text": "I'm watching the game right now.",
+      "text": "I'm watching the game right now!",
       "startSec": 12.36,
       "endSec": 13.78,
       "zh": "我正在看比赛呢。"
     },
     {
       "id": "englishpod-dialogue-0215-005",
-      "text": "Your friends and family are coming over tonight, and we still need to get a lot of things.",
+      "text": "Your friends and family are coming over tonight and we still need to get a lot of things.",
       "startSec": 14.14,
       "endSec": 17.94,
       "zh": "你的朋友和家人今晚要过来，我们还有很多东西要买。"
     },
     {
       "id": "englishpod-dialogue-0215-006",
-      "text": "Fine.",
+      "text": "Fine!",
       "startSec": 18.14,
       "endSec": 18.64,
       "zh": "好吧。"
@@ -61,14 +61,14 @@
     },
     {
       "id": "englishpod-dialogue-0215-008",
-      "text": "Okay, pick up some cured meats to go with the wine.",
+      "text": "Ok, pick up some cured meats to go with the wine.",
       "startSec": 20.44,
       "endSec": 23.2,
       "zh": "好的，买些腌肉来配葡萄酒。"
     },
     {
       "id": "englishpod-dialogue-0215-009",
-      "text": "Maybe a pound of Polish sausages, ham, liverwurst, salami, and any other cold cuts that are on sale.",
+      "text": "Maybe a pound of polish sausages, ham, liverwurst, salami and any other cold cuts that are on sale.",
       "startSec": 23.48,
       "endSec": 29.3,
       "zh": "也许来一磅波兰香肠、火腿、肝泥香肠、萨拉米香肠，还有其他特价的冷切肉。"
@@ -82,14 +82,14 @@
     },
     {
       "id": "englishpod-dialogue-0215-011",
-      "text": "Also, get some coleslaw and a jar of olives.",
+      "text": "Also get some cole slaw and a jar of olives.",
       "startSec": 31.97,
       "endSec": 34.85,
       "zh": "另外，买点凉拌卷心菜和一罐橄榄。"
     },
     {
       "id": "englishpod-dialogue-0215-012",
-      "text": "Whoa, wait a minute.",
+      "text": "Whoa wait a minute!",
       "startSec": 35.15,
       "endSec": 36.75,
       "zh": "哇，等一下。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0215-014",
-      "text": "I mean, how much is all this going to cost?",
+      "text": "I mean, how much is all of this going to cost!",
       "startSec": 38.15,
       "endSec": 40.21,
       "zh": "我是说，这些一共要花多少钱？"
@@ -124,14 +124,14 @@
     },
     {
       "id": "englishpod-dialogue-0215-017",
-      "text": "Get a jar of spinach and blue cheese dips and also some satsuki.",
+      "text": "Get a jar of spinach and blue cheese dip and also some Tzatziki.",
       "startSec": 43.47,
       "endSec": 46.73,
       "zh": "买一罐菠菜蓝纹奶酪蘸酱，再来点寿司。"
     },
     {
       "id": "englishpod-dialogue-0215-018",
-      "text": "If they have bean dip, get that as well.",
+      "text": "If they have bean dip get that as well.",
       "startSec": 47.23,
       "endSec": 49.21,
       "zh": "如果有豆泥蘸酱，也买一罐。"
@@ -145,21 +145,21 @@
     },
     {
       "id": "englishpod-dialogue-0215-020",
-      "text": "Is that all, Your Majesty?",
+      "text": "Is that all, your majesty?",
       "startSec": 51.51,
       "endSec": 52.83,
       "zh": "就这些了吗，女王陛下？"
     },
     {
       "id": "englishpod-dialogue-0215-021",
-      "text": "Very funny.",
+      "text": "Very funny!",
       "startSec": 53.31,
       "endSec": 54.15,
       "zh": "真搞笑。"
     },
     {
       "id": "englishpod-dialogue-0215-022",
-      "text": "Get a move on.",
+      "text": "Get a move on!",
       "startSec": 54.43,
       "endSec": 55.23,
       "zh": "快点行动。"

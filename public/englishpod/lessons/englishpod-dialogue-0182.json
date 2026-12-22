@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 68.885,
-  "content": "EnglishPod.com\nWhat do you think of this one?\nEh, so-so.\nAnd this one?\nToo flashy?\nNah, not too flashy.\nUgh, and this sweater from my aunt, isn't it hideous?\nI guess.\nAre you even listening?\nI'm trying to have a conversation with you.\nAnd I'm trying to watch the game, but you're yapping on about your new clothes.\nWell, I have to decide which gifts to keep and which to exchange for better ones when I go to the boxing day sales this afternoon.\nWell, could you do me the favor of making this quick?\nIt's the third quarter you've been blabbering on since the first.\nOh, your precious game.\nYou watch the same game every year, and each year your beloved hometown team loses by at least three goals.\nOh, no you didn't.\nYou didn't just insult the Salisbury seals, did you?\nWhy don't you just go return all those stupid clothes and not come back until the sales are over?\nI might just enjoy your stupid game.\nAnd Merry Christmas.\nMerry Christmas!",
+  "content": "EnglishPod.com\nWhat do you think of this one?\nEh, so so.\nAnd this one?\nToo flashy?\nNah, not too flashy.\nUhg! And this sweater from my aunt? Isn't it hideous?\nI guess.\nAre you even listening?\nI'm trying to have a conversation with you.\nAnd I'm trying to watch the game, but you're yapping on about your new clothes!\nWell I have to decide which gifts to keep and which to exchange for better ones when I go to the Boxing Day sales this afternoon!\nWell could you do me the favor of making this quick?\nIt's the third quarter and you've been blabbering on since the first!\nOh, your precious game.\nYou watch the same game every year, and each year your beloved hometown team loses by at least three goals!\nOh no you didn't.\nYou didn't just insult the Salsbury Seals, did you?\nWhy don't you just. just go and return all of those stupid clothes and not come back until the sales are over?\nI might just! Enjoy your stupid game!\nAnd Merry Christmas!\nMerry Christmas!",
   "cues": [
     {
       "id": "englishpod-dialogue-0182-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0182-003",
-      "text": "Eh, so-so.",
+      "text": "Eh, so so.",
       "startSec": 9.88,
       "endSec": 11.06,
       "zh": "呃，马马虎虎。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0182-007",
-      "text": "Ugh, and this sweater from my aunt, isn't it hideous?",
+      "text": "Uhg! And this sweater from my aunt? Isn't it hideous?",
       "startSec": 14.92,
       "endSec": 17.98,
       "zh": "呃，还有我姑妈送的这件毛衣，是不是很难看？"
@@ -82,28 +82,28 @@
     },
     {
       "id": "englishpod-dialogue-0182-011",
-      "text": "And I'm trying to watch the game, but you're yapping on about your new clothes.",
+      "text": "And I'm trying to watch the game, but you're yapping on about your new clothes!",
       "startSec": 22.06,
       "endSec": 25.82,
       "zh": "我想看比赛，可你一直在唠叨你的新衣服。"
     },
     {
       "id": "englishpod-dialogue-0182-012",
-      "text": "Well, I have to decide which gifts to keep and which to exchange for better ones when I go to the boxing day sales this afternoon.",
+      "text": "Well I have to decide which gifts to keep and which to exchange for better ones when I go to the Boxing Day sales this afternoon!",
       "startSec": 26.14,
       "endSec": 31.88,
       "zh": "嗯，我得决定哪些礼物留下，哪些下午去节礼日大减价时换成更好的。"
     },
     {
       "id": "englishpod-dialogue-0182-013",
-      "text": "Well, could you do me the favor of making this quick?",
+      "text": "Well could you do me the favor of making this quick?",
       "startSec": 32.33,
       "endSec": 34.99,
       "zh": "那你能不能帮我个忙，快点说完？"
     },
     {
       "id": "englishpod-dialogue-0182-014",
-      "text": "It's the third quarter you've been blabbering on since the first.",
+      "text": "It's the third quarter and you've been blabbering on since the first!",
       "startSec": 35.09,
       "endSec": 37.91,
       "zh": "从第一节开始你就唠叨个没完，现在都第三节了。"
@@ -117,42 +117,42 @@
     },
     {
       "id": "englishpod-dialogue-0182-016",
-      "text": "You watch the same game every year, and each year your beloved hometown team loses by at least three goals.",
+      "text": "You watch the same game every year, and each year your beloved hometown team loses by at least three goals!",
       "startSec": 40.07,
       "endSec": 46.39,
       "zh": "你每年都看同一场比赛，而你心爱的主队每年都至少输三个球。"
     },
     {
       "id": "englishpod-dialogue-0182-017",
-      "text": "Oh, no you didn't.",
+      "text": "Oh no you didn't.",
       "startSec": 46.69,
       "endSec": 48.21,
       "zh": "哦，你竟然敢这么说。"
     },
     {
       "id": "englishpod-dialogue-0182-018",
-      "text": "You didn't just insult the Salisbury seals, did you?",
+      "text": "You didn't just insult the Salsbury Seals, did you?",
       "startSec": 48.47,
       "endSec": 51.21,
       "zh": "你刚才是不是在侮辱索尔兹伯里海豹队？"
     },
     {
       "id": "englishpod-dialogue-0182-019",
-      "text": "Why don't you just go return all those stupid clothes and not come back until the sales are over?",
+      "text": "Why don't you just. just go and return all of those stupid clothes and not come back until the sales are over?",
       "startSec": 51.79,
       "endSec": 57.17,
       "zh": "你干脆去把那些破衣服全退了，等大减价结束再回来。"
     },
     {
       "id": "englishpod-dialogue-0182-020",
-      "text": "I might just enjoy your stupid game.",
+      "text": "I might just! Enjoy your stupid game!",
       "startSec": 57.27,
       "endSec": 59.69,
       "zh": "我可能就好好享受你那破比赛。"
     },
     {
       "id": "englishpod-dialogue-0182-021",
-      "text": "And Merry Christmas.",
+      "text": "And Merry Christmas!",
       "startSec": 59.85,
       "endSec": 61.03,
       "zh": "还有，圣诞快乐。"

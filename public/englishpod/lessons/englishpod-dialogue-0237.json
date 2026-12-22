@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "b7e93d4fa3f2121e7dbde04b28285f2371386d0d3c3f6715e87f6cf8b3dcaf1e",
   "duration": 118.883,
-  "content": "EnglishPod.com Stephanie,\ndid you just get to school?\nBut you were up and about when I left the dorm this morning.\nThat was about an hour and a half ago.\nThis happens all the time.\nWhy do you always take so long to get ready in the mornings?\nIt's a skill.\nWhat can I say?\nI don't know why.\nI just have a long routine.\nPlease explain because it makes no sense to me.\nHow can a girl's routine be so complicated?\nYou get up, you shower, you get dressed, you brush your teeth, you're out the door.\nHalf an hour tops.\nJacob, you have the luxury of having a haircut that rarely needs styling.\nI don't.\nI have to set aside about an hour and a half to get ready in the mornings.\nEvery day I wake up and head straight for the shower.\nEvery second day I wash my hair.\nIf it's a hair washing day, I frequently need to wash my hair twice because it gets really oily.\nThen I usually put in a conditioner and have to rinse that out too because my hair is so long I seldom manage to take a shower in under 20 minutes.\nAfterwards, I often put on a pot of coffee and get dressed while I wait for it to brew.\nI take a long time to get dressed in the morning.\nEvery now and then I remember to choose my outfit the night before, but usually I do it in the morning.\nIn all, getting dressed takes about half an hour, at which time my hair is now semi-dry, so then I have to style my hair.\nFrom time to time, I'll put my hair up, but oftentimes I blow dry it straight.\nAnd then, because of the texture of my hair, I regularly have to flat iron it to keep it from frizzing.\nThat's another 20 minutes or so.\nAfter that, I have my daily makeup routine.\nTrue.\nI hardly ever see you without your hair done and your makeup on, even when you show up to class and sweatpants.\nTell me, how long does it take you to choose that outfit in the morning?\nNot funny.",
+  "content": "EnglishPod.com Stephanie,\nDid you just get to school?\nBut you were up and about when I left the dorm this morning!\nThat was about an hour and a half ago.\nThis happens all the time!\nWhy do you always take so long to get ready the morning?\nIt's a skill.\nWhat can I say?\nI don't know why,\nI just have a long routine.\nPlease explain because it makes no sense to me.\nHow can a girl's routine be so complicated?\nYou get up, you shower, you get dressed, you brush your teeth, you're out the door.\nHalf an hour, tops.\nJacob, you have the luxury of having a haircut that rarely needs styling.\nI don't.\nI have to set aside about an hour and a half to get ready in the mornings.\nEvery day, I wake up and head straight for the shower.\nEvery second day, I wash my hair.\nIf it's a hair-washing day, I frequently need to wash my hair twice because it gets really oily.\nThen I usually put in a conditioner and have to rinse that out too. Because my hair is so long, I seldom manage to take a shower in under twenty minutes.\nAfterwards, I often put on a pot of coffee and get dressed while I wait for it to brew.\nI take a long time to get dressed in the morning.\nEvery now and then I remember to choose my outfit the night before, but usually I do it in the morning.\nIn all, getting dressed takes about half an hour, at which time my hair is now semi-dry so then I have to style my hair.\nFrom time to time I'll put my hair up, but oftentimes I blowdry it straight.\nAnd then, because of the texture of my hair, I regularly have to flat-iron it to keep it from frizzing.\nThat's another twenty minutes or so.\nAfter that, I have my daily makeup routine.\nTrue,\nI hardly ever see you without your hair done and your makeup on, even when you show up to class in sweatpants.\nTell me, how long does it take you to choose that outfit in the morning?\nNot funny.",
   "cues": [
     {
       "id": "englishpod-dialogue-0237-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0237-002",
-      "text": "did you just get to school?",
+      "text": "Did you just get to school?",
       "startSec": 7.79,
       "endSec": 8.91,
       "zh": "你刚到学校吗？"
     },
     {
       "id": "englishpod-dialogue-0237-003",
-      "text": "But you were up and about when I left the dorm this morning.",
+      "text": "But you were up and about when I left the dorm this morning!",
       "startSec": 9.11,
       "endSec": 11.67,
       "zh": "但我今天早上离开宿舍时，你已经起床活动了。"
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0237-005",
-      "text": "This happens all the time.",
+      "text": "This happens all the time!",
       "startSec": 13.69,
       "endSec": 14.89,
       "zh": "这种事经常发生。"
     },
     {
       "id": "englishpod-dialogue-0237-006",
-      "text": "Why do you always take so long to get ready in the mornings?",
+      "text": "Why do you always take so long to get ready the morning?",
       "startSec": 14.97,
       "endSec": 17.13,
       "zh": "你为什么早上总是花那么长时间准备？"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0237-009",
-      "text": "I don't know why.",
+      "text": "I don't know why,",
       "startSec": 20.5,
       "endSec": 21.46,
       "zh": "我不知道为什么。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0237-014",
-      "text": "Half an hour tops.",
+      "text": "Half an hour, tops.",
       "startSec": 33.75,
       "endSec": 35.15,
       "zh": "最多半小时。"
@@ -131,28 +131,28 @@
     },
     {
       "id": "englishpod-dialogue-0237-018",
-      "text": "Every day I wake up and head straight for the shower.",
+      "text": "Every day, I wake up and head straight for the shower.",
       "startSec": 45.81,
       "endSec": 48.45,
       "zh": "每天我醒来就直接去洗澡。"
     },
     {
       "id": "englishpod-dialogue-0237-019",
-      "text": "Every second day I wash my hair.",
+      "text": "Every second day, I wash my hair.",
       "startSec": 48.81,
       "endSec": 50.81,
       "zh": "每隔一天洗一次头。"
     },
     {
       "id": "englishpod-dialogue-0237-020",
-      "text": "If it's a hair washing day, I frequently need to wash my hair twice because it gets really oily.",
+      "text": "If it's a hair-washing day, I frequently need to wash my hair twice because it gets really oily.",
       "startSec": 50.97,
       "endSec": 57.07,
       "zh": "如果是洗头日，我经常需要洗两次，因为头发真的很油。"
     },
     {
       "id": "englishpod-dialogue-0237-021",
-      "text": "Then I usually put in a conditioner and have to rinse that out too because my hair is so long I seldom manage to take a shower in under 20 minutes.",
+      "text": "Then I usually put in a conditioner and have to rinse that out too. Because my hair is so long, I seldom manage to take a shower in under twenty minutes.",
       "startSec": 57.61,
       "endSec": 66.34,
       "zh": "然后我通常会涂护发素，也得冲洗掉，因为我的头发太长了，我很少能在20分钟内洗完澡。"
@@ -180,28 +180,28 @@
     },
     {
       "id": "englishpod-dialogue-0237-025",
-      "text": "In all, getting dressed takes about half an hour, at which time my hair is now semi-dry, so then I have to style my hair.",
+      "text": "In all, getting dressed takes about half an hour, at which time my hair is now semi-dry so then I have to style my hair.",
       "startSec": 80.22,
       "endSec": 86.36,
       "zh": "总共穿衣服大约要半小时，这时我的头发已经半干了，所以我得做发型。"
     },
     {
       "id": "englishpod-dialogue-0237-026",
-      "text": "From time to time, I'll put my hair up, but oftentimes I blow dry it straight.",
+      "text": "From time to time I'll put my hair up, but oftentimes I blowdry it straight.",
       "startSec": 86.78,
       "endSec": 90.92,
       "zh": "有时我会把头发扎起来，但很多时候我会吹直。"
     },
     {
       "id": "englishpod-dialogue-0237-027",
-      "text": "And then, because of the texture of my hair, I regularly have to flat iron it to keep it from frizzing.",
+      "text": "And then, because of the texture of my hair, I regularly have to flat-iron it to keep it from frizzing.",
       "startSec": 91.4,
       "endSec": 97.16,
       "zh": "然后，因为我的发质，我经常需要用直发夹拉直，防止头发毛躁。"
     },
     {
       "id": "englishpod-dialogue-0237-028",
-      "text": "That's another 20 minutes or so.",
+      "text": "That's another twenty minutes or so.",
       "startSec": 97.64,
       "endSec": 99.4,
       "zh": "那又要20分钟左右。"
@@ -215,14 +215,14 @@
     },
     {
       "id": "englishpod-dialogue-0237-030",
-      "text": "True.",
+      "text": "True,",
       "startSec": 102.82,
       "endSec": 103.3,
       "zh": "没错。"
     },
     {
       "id": "englishpod-dialogue-0237-031",
-      "text": "I hardly ever see you without your hair done and your makeup on, even when you show up to class and sweatpants.",
+      "text": "I hardly ever see you without your hair done and your makeup on, even when you show up to class in sweatpants.",
       "startSec": 103.36,
       "endSec": 108.56,
       "zh": "我几乎没见过你不做头发、不化妆的样子，即使你穿着运动裤来上课。"

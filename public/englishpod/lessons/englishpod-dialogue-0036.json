@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "72f6833d74d293f095b23d03d0780dc3180583ad90a1cc11281f472df79e4907",
   "duration": 73.535,
-  "content": "EnglishPod.com\nSteven, where have you been?\nI've been trying to get a hold of you for hours.\nI...\nthere was an emergency at work, so...\nI was waiting for you in the restaurant for three hours.\nAnd you didn't even have the decency to call me.\nDo you have any idea how embarrassed I was?\nHoney, I promise this won't happen again.\nIt's just that I...\nYeah, right.\nI've heard it all before.\nI'm not going to take any more of your empty promises.\nThis is the fifth time you stood me up in two weeks.\nYou need to get your priorities straight.\nI'm tired of you putting your job first all the time.\nCome on, Veronica.\nThat's not fair.\nI do care about you a lot.\nYou know that.\nI try to...\nYou know what?\nMaybe we should just take a break.\nI need some time to think about where this relationship is heading.\nBut Veronica, would you listen to me?\nThere was a fire alarm at my office building today, and I was...",
+  "content": "EnglishPod.com\nSteven! Where have you been?\nI've been trying to get a hold of you for hours!\nI...\nThere was an emergency at work, so... A:\nI was waiting for you in the restaurant for three hours!\nAnd you didn't even have the decency to call me!\nDo you have any idea how embarrassed I was? B:\nHoney, I promise this won't happen again,\nit's just that I...\nYeah, right.\nI've heard it all before.\nI'm not going to take any more of your empty promises.\nThis is the 5th time you've stood me up in two weeks!\nYou need to get your priorities straight.\nI'm tired of you putting your job first all the time!\nCome on, Veronica,\nthat's not fair.\nIdo care about you a lot,\nyou know that.\nI tried to...\nYou know what?\nMaybe we should just take a break.\nI need some time to think about where this relationship is heading.\nBut... Veronica, would you just listen to me?\nThere was a fire alarm at my office building today and I was",
   "cues": [
     {
       "id": "englishpod-dialogue-0036-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0036-002",
-      "text": "Steven, where have you been?",
+      "text": "Steven! Where have you been?",
       "startSec": 11.46,
       "endSec": 13.52,
       "zh": "史蒂文，你去哪儿了？"
     },
     {
       "id": "englishpod-dialogue-0036-003",
-      "text": "I've been trying to get a hold of you for hours.",
+      "text": "I've been trying to get a hold of you for hours!",
       "startSec": 14.1,
       "endSec": 16.42,
       "zh": "我几个小时以来一直想联系上你。"
@@ -40,42 +40,42 @@
     },
     {
       "id": "englishpod-dialogue-0036-005",
-      "text": "there was an emergency at work, so...",
+      "text": "There was an emergency at work, so... A:",
       "startSec": 17.84,
       "endSec": 20.07,
       "zh": "工作上出了紧急情况，所以……"
     },
     {
       "id": "englishpod-dialogue-0036-006",
-      "text": "I was waiting for you in the restaurant for three hours.",
+      "text": "I was waiting for you in the restaurant for three hours!",
       "startSec": 20.1,
       "endSec": 22.58,
       "zh": "我在餐厅等了你三个小时。"
     },
     {
       "id": "englishpod-dialogue-0036-007",
-      "text": "And you didn't even have the decency to call me.",
+      "text": "And you didn't even have the decency to call me!",
       "startSec": 22.96,
       "endSec": 25.92,
       "zh": "你甚至都没有礼貌地给我打个电话。"
     },
     {
       "id": "englishpod-dialogue-0036-008",
-      "text": "Do you have any idea how embarrassed I was?",
+      "text": "Do you have any idea how embarrassed I was? B:",
       "startSec": 26.34,
       "endSec": 28.99,
       "zh": "你知道我有多尴尬吗？"
     },
     {
       "id": "englishpod-dialogue-0036-009",
-      "text": "Honey, I promise this won't happen again.",
+      "text": "Honey, I promise this won't happen again,",
       "startSec": 29.02,
       "endSec": 31.92,
       "zh": "亲爱的，我保证这种事不会再发生了。"
     },
     {
       "id": "englishpod-dialogue-0036-010",
-      "text": "It's just that I...",
+      "text": "it's just that I...",
       "startSec": 32.26,
       "endSec": 33.29,
       "zh": "只是我……"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0036-014",
-      "text": "This is the fifth time you stood me up in two weeks.",
+      "text": "This is the 5th time you've stood me up in two weeks!",
       "startSec": 39.04,
       "endSec": 42.14,
       "zh": "这是你两周内第五次放我鸽子了。"
@@ -117,42 +117,42 @@
     },
     {
       "id": "englishpod-dialogue-0036-016",
-      "text": "I'm tired of you putting your job first all the time.",
+      "text": "I'm tired of you putting your job first all the time!",
       "startSec": 44.94,
       "endSec": 47.46,
       "zh": "我受够了你总是把工作放在第一位。"
     },
     {
       "id": "englishpod-dialogue-0036-017",
-      "text": "Come on, Veronica.",
+      "text": "Come on, Veronica,",
       "startSec": 48.14,
       "endSec": 49.16,
       "zh": "别这样，维罗妮卡。"
     },
     {
       "id": "englishpod-dialogue-0036-018",
-      "text": "That's not fair.",
+      "text": "that's not fair.",
       "startSec": 49.4,
       "endSec": 50.16,
       "zh": "这不公平。"
     },
     {
       "id": "englishpod-dialogue-0036-019",
-      "text": "I do care about you a lot.",
+      "text": "Ido care about you a lot,",
       "startSec": 50.6,
       "endSec": 52.18,
       "zh": "我真的很在乎你。"
     },
     {
       "id": "englishpod-dialogue-0036-020",
-      "text": "You know that.",
+      "text": "you know that.",
       "startSec": 52.26,
       "endSec": 52.72,
       "zh": "你知道的。"
     },
     {
       "id": "englishpod-dialogue-0036-021",
-      "text": "I try to...",
+      "text": "I tried to...",
       "startSec": 52.96,
       "endSec": 54.15,
       "zh": "我试着……"
@@ -180,14 +180,14 @@
     },
     {
       "id": "englishpod-dialogue-0036-025",
-      "text": "But Veronica, would you listen to me?",
+      "text": "But... Veronica, would you just listen to me?",
       "startSec": 60.24,
       "endSec": 62.18,
       "zh": "但是维罗妮卡，你能听我说吗？"
     },
     {
       "id": "englishpod-dialogue-0036-026",
-      "text": "There was a fire alarm at my office building today, and I was...",
+      "text": "There was a fire alarm at my office building today and I was",
       "startSec": 62.58,
       "endSec": 65.9,
       "zh": "今天我们办公楼发生了火警，我……"

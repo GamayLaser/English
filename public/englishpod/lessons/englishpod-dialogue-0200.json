@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "3c03ceebabe6a402b5bc36caa847d573d6f4c2a6cf3851174f13059b8a34ae82",
   "duration": 43.938,
-  "content": "EnglishPod.com I'm\nhungry.\nLet's go grab a bite to eat.\nSure.\nHow about we go home and prepare a couple of sandwiches?\nNah, let's get a burger and fries.\nWhat you ever do is have unhealthy fast food.\nPizza, fries, burgers and hot dogs.\nYou have to start eating better.\nWhat are you talking about?\nI have salad sometimes.\nYeah, right.\nI'm serious.\nYou should also cut down on your sugar intake as well.\nYou drink carbonated drinks that are high in fructose syrup.\nIt's really not healthy.\nFine, I'll start drinking water and having home cooked meals that are low in fat.\nAre you happy now?\nIt's a start, but I'll be happy when I see you stick to your promise.",
+  "content": "EnglishPod.com I'm\nhungry,\nlet's grab a bite to eat.\nSure!\nHow about we go home and prepare a couple of sandwiches?\nNah! Let's go get a burger and fries.\nAll you ever do is have unhealthy fast food\nPizza, fries, burgers and hot dogs!\nYou have to start eating better!\nWhat are you talking about?\nI have salads sometimes.\nYeah right!\nI'm serious!\nYou should also cut down on your sugar intake as well.\nYou drink carbonated drinks that are high in fructose syrup!\nIt's really not healthy!\nFine! I'll start drinking and having home cooked meals that are low in fat.\nAre you happy now?\nIt's a start, but I'll be happy when I see you stick to your promise!",
   "cues": [
     {
       "id": "englishpod-dialogue-0200-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0200-002",
-      "text": "hungry.",
+      "text": "hungry,",
       "startSec": 5.95,
       "endSec": 6.47,
       "zh": "饿了。"
     },
     {
       "id": "englishpod-dialogue-0200-003",
-      "text": "Let's go grab a bite to eat.",
+      "text": "let's grab a bite to eat.",
       "startSec": 6.61,
       "endSec": 7.79,
       "zh": "我们去吃点东西吧。"
     },
     {
       "id": "englishpod-dialogue-0200-004",
-      "text": "Sure.",
+      "text": "Sure!",
       "startSec": 8.05,
       "endSec": 8.53,
       "zh": "好啊。"
@@ -47,28 +47,28 @@
     },
     {
       "id": "englishpod-dialogue-0200-006",
-      "text": "Nah, let's get a burger and fries.",
+      "text": "Nah! Let's go get a burger and fries.",
       "startSec": 11.09,
       "endSec": 12.73,
       "zh": "不，我们去吃汉堡和薯条吧。"
     },
     {
       "id": "englishpod-dialogue-0200-007",
-      "text": "What you ever do is have unhealthy fast food.",
+      "text": "All you ever do is have unhealthy fast food",
       "startSec": 13.15,
       "endSec": 15.53,
       "zh": "你总是吃不健康的快餐。"
     },
     {
       "id": "englishpod-dialogue-0200-008",
-      "text": "Pizza, fries, burgers and hot dogs.",
+      "text": "Pizza, fries, burgers and hot dogs!",
       "startSec": 15.79,
       "endSec": 17.85,
       "zh": "披萨、薯条、汉堡和热狗。"
     },
     {
       "id": "englishpod-dialogue-0200-009",
-      "text": "You have to start eating better.",
+      "text": "You have to start eating better!",
       "startSec": 18.05,
       "endSec": 19.61,
       "zh": "你得开始吃得更健康了。"
@@ -82,21 +82,21 @@
     },
     {
       "id": "englishpod-dialogue-0200-011",
-      "text": "I have salad sometimes.",
+      "text": "I have salads sometimes.",
       "startSec": 21.03,
       "endSec": 22.15,
       "zh": "我有时候也吃沙拉。"
     },
     {
       "id": "englishpod-dialogue-0200-012",
-      "text": "Yeah, right.",
+      "text": "Yeah right!",
       "startSec": 22.49,
       "endSec": 23.27,
       "zh": "得了吧。"
     },
     {
       "id": "englishpod-dialogue-0200-013",
-      "text": "I'm serious.",
+      "text": "I'm serious!",
       "startSec": 23.53,
       "endSec": 24.37,
       "zh": "我是认真的。"
@@ -110,21 +110,21 @@
     },
     {
       "id": "englishpod-dialogue-0200-015",
-      "text": "You drink carbonated drinks that are high in fructose syrup.",
+      "text": "You drink carbonated drinks that are high in fructose syrup!",
       "startSec": 27.11,
       "endSec": 29.95,
       "zh": "你喝的那些碳酸饮料含有大量果葡糖浆。"
     },
     {
       "id": "englishpod-dialogue-0200-016",
-      "text": "It's really not healthy.",
+      "text": "It's really not healthy!",
       "startSec": 30.03,
       "endSec": 31.23,
       "zh": "真的很不健康。"
     },
     {
       "id": "englishpod-dialogue-0200-017",
-      "text": "Fine, I'll start drinking water and having home cooked meals that are low in fat.",
+      "text": "Fine! I'll start drinking and having home cooked meals that are low in fat.",
       "startSec": 31.69,
       "endSec": 35.32,
       "zh": "好吧，我开始喝水，吃低脂肪的家常菜。"
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0200-019",
-      "text": "It's a start, but I'll be happy when I see you stick to your promise.",
+      "text": "It's a start, but I'll be happy when I see you stick to your promise!",
       "startSec": 36.31,
       "endSec": 39.37,
       "zh": "这是个开始，但我要看到你信守承诺才会满意。"

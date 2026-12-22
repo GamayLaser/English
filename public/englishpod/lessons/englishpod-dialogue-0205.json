@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "29ac7045d54e40f9232a133032daa83b534cf4479d35efd33387a3c9e1263329",
   "duration": 158.198,
-  "content": "EnglishPod.com.\nI'm glad you could find time to meet with me, Mr. Johnson.\nI can't think of a nicer environment for our meeting today.\nThe ambience here is lovely.\nNo problem.\nIf possible, I always combine business with pleasure.\nNow let's hear more about these chocolates you're offering.\nWell, as you know, I have recently become the sole distributor for Granger's Gourmet Bonbons here in the United States.\nThey're a new manufacturer and are looking to break into the luxury market.\nNaturally, your restaurants sprang into my mind immediately.\nI think your brand exemplifies many of the same traits as Granger's and serving these chocolates would really add to your reputation for providing elegant, luxurious, first-class dining.\nSounds interesting, gourmet chocolates.\nWhere are they produced, Belgium?\nActually, the factory is located in Scotland.\nReally?\nI didn't think they were known for their luxury chocolate production.\nThat's what makes this such a fantastic opportunity.\nThe government is 100% supportive of creating new export markets and has guaranteed a low tariff for all wholesale orders of over 1,000 units.\nThey've also reduced the red tape involved at customs as well.\nHere, I brought these especially for you.\nTry one.\nOh, thanks.\nHmm.\nHmm.\nCreamy texture?\nVery smooth.\nUnique, aren't they?\nI bet you've never tasted anything like it.\nQuality is assured as I personally visit the factory to make sure no one's cutting corners with the ingredients.\nOnly the creme de la creme make it through inspection.\nYes, very interesting flavors.\nSlightly spicy.\nHmm, very unique.\nThat's for sure.\nExactly what are the ingredients?\nI have it on highest authority that this traditional secret recipe has been handed down in the Granger family for generations.\nI'm sure you can keep a secret.\nButtermilk, cacao beans, sugar,\nand haggis.\nHaggis?\nWhat's haggis?\nIt's a traditional Scottish delicacy.\nYou take sheep's liver, heart, and lung and stuff it inside the sheep's stomach.\nI'll get back to you.\nMr. Johnson?\nMr. Johnson!",
+  "content": "EnglishPod.com.\nI'm glad you could find time to meet with me, Mr. Johnson.\nI can't think of a nicer environment for our meeting today,\nthe ambiance here is lovely! Mr. Johnson:\nNo problem,\nif possible I always combine business with pleasure.\nNow, let's hear more about these chocolates you're offering. Mr. Smith:\nWell, as you know, I have recently become the sole distributor for Grangers Gourmet Bon-bons here in the United States.\nThey're a new manufacturer and are looking to break into the luxury market.\nNaturally, your restaurant sprang into my mind immediately.\nI think your brand exemplifies many ofthe same traits as Grangers and serving these chocolates would really add to your reputation for providing elegant, luxurious, first class dining. Mr. Johnson: Hmmm,\nsounds interesting.... gourmet chocolates,\nwhere are they produced? Belgium? Mr. Smith:\nActually, the factory is located in Scotland. Mr. Johnson:\nReally?\nI didn't think they were known for their luxury chocolate production... Mr. Smith:\nThat's what makes this such a fantastic opportunity!\nThe government is one hundred percent supportive of creating new export markets and has guaranteed a low tariff for all wholesale orders of over one thousand units.\nThey've also reduced the red tape involved at customs as well.\nHere, I brought these especially for you,\nTry one.\nOh, thanks.\nMmm,\nhmm,\ncreamy texture,\nVery smooth.\nUnique aren't they?\nI bet you've never tasted anything like it!\nQuality is assured as I personally visit the factory to make sure no one's cutting corners with the ingredients.\nOnly the cr `eme de la cr `eme make it through inspection. Mr. Johnson:\nYes, very interesting flavors.......\nSlightly spicy,\nvery unique,\nthat's for sure.\nExactly what ARE the ingredients? Mr. Smith:\nI have it on highest authority that this traditional secret recipe has been handed down inthe Granger family for generations.\nI'm sure you can keep a secret.\nButtermilk, cacao beans, sugar\nand haggis.\nHaggis?\nWhat's haggis?\nIt's a traditional Scottish delicacy;\nyou take sheep's liver, heart and lung and stuff it inside ofthe sheep's stomach.\nMr. Johnson: Ah, get back to you.\nMr. Johnson?\nMr. Johnson?",
   "cues": [
     {
       "id": "englishpod-dialogue-0205-001",
@@ -26,42 +26,42 @@
     },
     {
       "id": "englishpod-dialogue-0205-003",
-      "text": "I can't think of a nicer environment for our meeting today.",
+      "text": "I can't think of a nicer environment for our meeting today,",
       "startSec": 13.04,
       "endSec": 16.1,
       "zh": "我想不出比这更好的环境来开今天的会了。"
     },
     {
       "id": "englishpod-dialogue-0205-004",
-      "text": "The ambience here is lovely.",
+      "text": "the ambiance here is lovely! Mr. Johnson:",
       "startSec": 16.18,
       "endSec": 17.52,
       "zh": "这里的氛围很宜人。"
     },
     {
       "id": "englishpod-dialogue-0205-005",
-      "text": "No problem.",
+      "text": "No problem,",
       "startSec": 17.85,
       "endSec": 18.91,
       "zh": "没问题。"
     },
     {
       "id": "englishpod-dialogue-0205-006",
-      "text": "If possible, I always combine business with pleasure.",
+      "text": "if possible I always combine business with pleasure.",
       "startSec": 19.19,
       "endSec": 22.13,
       "zh": "如果可能的话，我总是把生意和乐趣结合起来。"
     },
     {
       "id": "englishpod-dialogue-0205-007",
-      "text": "Now let's hear more about these chocolates you're offering.",
+      "text": "Now, let's hear more about these chocolates you're offering. Mr. Smith:",
       "startSec": 22.51,
       "endSec": 24.93,
       "zh": "现在让我们多了解一下您提供的这些巧克力吧。"
     },
     {
       "id": "englishpod-dialogue-0205-008",
-      "text": "Well, as you know, I have recently become the sole distributor for Granger's Gourmet Bonbons here in the United States.",
+      "text": "Well, as you know, I have recently become the sole distributor for Grangers Gourmet Bon-bons here in the United States.",
       "startSec": 25.37,
       "endSec": 32.65,
       "zh": "嗯，如您所知，我最近成为了格兰杰美食巧克力在美国的独家经销商。"
@@ -75,35 +75,35 @@
     },
     {
       "id": "englishpod-dialogue-0205-010",
-      "text": "Naturally, your restaurants sprang into my mind immediately.",
+      "text": "Naturally, your restaurant sprang into my mind immediately.",
       "startSec": 37.35,
       "endSec": 40.29,
       "zh": "很自然地，我立刻就想到了您的餐厅。"
     },
     {
       "id": "englishpod-dialogue-0205-011",
-      "text": "I think your brand exemplifies many of the same traits as Granger's and serving these chocolates would really add to your reputation for providing elegant, luxurious, first-class dining.",
+      "text": "I think your brand exemplifies many ofthe same traits as Grangers and serving these chocolates would really add to your reputation for providing elegant, luxurious, first class dining. Mr. Johnson: Hmmm,",
       "startSec": 40.63,
       "endSec": 52.31,
       "zh": "我认为您的品牌体现了与格兰杰相同的许多特质，供应这些巧克力真的会提升您提供优雅、奢华、一流餐饮的声誉。"
     },
     {
       "id": "englishpod-dialogue-0205-012",
-      "text": "Sounds interesting, gourmet chocolates.",
+      "text": "sounds interesting.... gourmet chocolates,",
       "startSec": 53.11,
       "endSec": 55.77,
       "zh": "听起来很有趣，美食巧克力。"
     },
     {
       "id": "englishpod-dialogue-0205-013",
-      "text": "Where are they produced, Belgium?",
+      "text": "where are they produced? Belgium? Mr. Smith:",
       "startSec": 56.55,
       "endSec": 57.99,
       "zh": "它们产自哪里，比利时吗？"
     },
     {
       "id": "englishpod-dialogue-0205-014",
-      "text": "Actually, the factory is located in Scotland.",
+      "text": "Actually, the factory is located in Scotland. Mr. Johnson:",
       "startSec": 58.49,
       "endSec": 61.19,
       "zh": "实际上，工厂位于苏格兰。"
@@ -117,21 +117,21 @@
     },
     {
       "id": "englishpod-dialogue-0205-016",
-      "text": "I didn't think they were known for their luxury chocolate production.",
+      "text": "I didn't think they were known for their luxury chocolate production... Mr. Smith:",
       "startSec": 62.63,
       "endSec": 65.73,
       "zh": "我没想到他们以生产奢华巧克力而闻名。"
     },
     {
       "id": "englishpod-dialogue-0205-017",
-      "text": "That's what makes this such a fantastic opportunity.",
+      "text": "That's what makes this such a fantastic opportunity!",
       "startSec": 66.03,
       "endSec": 69.35,
       "zh": "这正是这个机会如此绝妙的原因。"
     },
     {
       "id": "englishpod-dialogue-0205-018",
-      "text": "The government is 100% supportive of creating new export markets and has guaranteed a low tariff for all wholesale orders of over 1,000 units.",
+      "text": "The government is one hundred percent supportive of creating new export markets and has guaranteed a low tariff for all wholesale orders of over one thousand units.",
       "startSec": 69.77,
       "endSec": 79.99,
       "zh": "政府百分之百支持开拓新的出口市场，并保证对所有超过1000件的批发订单征收低关税。"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0205-020",
-      "text": "Here, I brought these especially for you.",
+      "text": "Here, I brought these especially for you,",
       "startSec": 83.83,
       "endSec": 86.05,
       "zh": "给，我特意为您带来了这些。"
@@ -166,21 +166,21 @@
     },
     {
       "id": "englishpod-dialogue-0205-023",
-      "text": "Hmm.",
+      "text": "Mmm,",
       "startSec": 88.89,
       "endSec": 89.61,
       "zh": "嗯。"
     },
     {
       "id": "englishpod-dialogue-0205-024",
-      "text": "Hmm.",
+      "text": "hmm,",
       "startSec": 89.99,
       "endSec": 90.55,
       "zh": "嗯。"
     },
     {
       "id": "englishpod-dialogue-0205-025",
-      "text": "Creamy texture?",
+      "text": "creamy texture,",
       "startSec": 91.13,
       "endSec": 92.23,
       "zh": "口感细腻？"
@@ -194,14 +194,14 @@
     },
     {
       "id": "englishpod-dialogue-0205-027",
-      "text": "Unique, aren't they?",
+      "text": "Unique aren't they?",
       "startSec": 94.01,
       "endSec": 95.25,
       "zh": "很独特，不是吗？"
     },
     {
       "id": "englishpod-dialogue-0205-028",
-      "text": "I bet you've never tasted anything like it.",
+      "text": "I bet you've never tasted anything like it!",
       "startSec": 95.35,
       "endSec": 97.69,
       "zh": "我打赌您从未尝过这样的东西。"
@@ -215,49 +215,49 @@
     },
     {
       "id": "englishpod-dialogue-0205-030",
-      "text": "Only the creme de la creme make it through inspection.",
+      "text": "Only the cr `eme de la cr `eme make it through inspection. Mr. Johnson:",
       "startSec": 103.55,
       "endSec": 106.35,
       "zh": "只有最顶尖的才能通过检验。"
     },
     {
       "id": "englishpod-dialogue-0205-031",
-      "text": "Yes, very interesting flavors.",
+      "text": "Yes, very interesting flavors.......",
       "startSec": 106.61,
       "endSec": 108.59,
       "zh": "是的，非常有趣的味道。"
     },
     {
       "id": "englishpod-dialogue-0205-032",
-      "text": "Slightly spicy.",
+      "text": "Slightly spicy,",
       "startSec": 108.95,
       "endSec": 109.99,
       "zh": "稍微有点辣。"
     },
     {
       "id": "englishpod-dialogue-0205-033",
-      "text": "Hmm, very unique.",
+      "text": "very unique,",
       "startSec": 110.64,
       "endSec": 111.94,
       "zh": "嗯，非常独特。"
     },
     {
       "id": "englishpod-dialogue-0205-034",
-      "text": "That's for sure.",
+      "text": "that's for sure.",
       "startSec": 111.98,
       "endSec": 112.72,
       "zh": "那是肯定的。"
     },
     {
       "id": "englishpod-dialogue-0205-035",
-      "text": "Exactly what are the ingredients?",
+      "text": "Exactly what ARE the ingredients? Mr. Smith:",
       "startSec": 112.92,
       "endSec": 114.9,
       "zh": "原料到底是什么？"
     },
     {
       "id": "englishpod-dialogue-0205-036",
-      "text": "I have it on highest authority that this traditional secret recipe has been handed down in the Granger family for generations.",
+      "text": "I have it on highest authority that this traditional secret recipe has been handed down inthe Granger family for generations.",
       "startSec": 115.26,
       "endSec": 123.04,
       "zh": "我从最高权威那里得知，这个传统秘方在格兰杰家族中代代相传。"
@@ -271,7 +271,7 @@
     },
     {
       "id": "englishpod-dialogue-0205-038",
-      "text": "Buttermilk, cacao beans, sugar,",
+      "text": "Buttermilk, cacao beans, sugar",
       "startSec": 126.64,
       "endSec": 129.52,
       "zh": "酪乳、可可豆、糖，"
@@ -299,21 +299,21 @@
     },
     {
       "id": "englishpod-dialogue-0205-042",
-      "text": "It's a traditional Scottish delicacy.",
+      "text": "It's a traditional Scottish delicacy;",
       "startSec": 135.39,
       "endSec": 137.91,
       "zh": "这是一种传统的苏格兰美食。"
     },
     {
       "id": "englishpod-dialogue-0205-043",
-      "text": "You take sheep's liver, heart, and lung and stuff it inside the sheep's stomach.",
+      "text": "you take sheep's liver, heart and lung and stuff it inside ofthe sheep's stomach.",
       "startSec": 138.13,
       "endSec": 142.79,
       "zh": "把羊肝、羊心和羊肺塞进羊胃里。"
     },
     {
       "id": "englishpod-dialogue-0205-044",
-      "text": "I'll get back to you.",
+      "text": "Mr. Johnson: Ah, get back to you.",
       "startSec": 147.42,
       "endSec": 149.07,
       "zh": "我再联系您。"
@@ -327,7 +327,7 @@
     },
     {
       "id": "englishpod-dialogue-0205-046",
-      "text": "Mr. Johnson!",
+      "text": "Mr. Johnson?",
       "startSec": 150.12,
       "endSec": 150.94,
       "zh": "约翰逊先生！"

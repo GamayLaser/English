@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 42.998,
-  "content": "EnglishPod.com Bye,\nMom!\nWait, Jimmy!\nIt's cold outside.\nPut a hat on.\nOkay, bye!\nNo, wait!\nYou'll be too cold without mittens!\nAlright, see ya!\nHold on!\nWith that wind, you're gonna catch a cold.\nWear this scoff!\nOkay, see ya after school!\nOh, and ear muffs!\nPut these on!\nHere we go!\nHuh?\nYes, honey?\nUh, I can't breathe!",
+  "content": "EnglishPod.com Bye,\nmom!\nWait, Jimmy,\nit's cold outside.\nPut a hat on!\nOk. Bye!\nNo, wait,\nyou will be too cold without mittens.\nAlright. See ya!\nHold on,\nwith that wind, you're going to catch a cold.\nWear this scarf.\nOk, see you after school...\nOh... and ear muffs!\nPut these on...\nHere we go.\nHuh?\nYes, honey...\nI... I can't breathe.",
   "cues": [
     {
       "id": "englishpod-dialogue-0183-001",
@@ -19,105 +19,105 @@
     },
     {
       "id": "englishpod-dialogue-0183-002",
-      "text": "Mom!",
+      "text": "mom!",
       "startSec": 5.72,
       "endSec": 6.06,
       "zh": "妈妈！"
     },
     {
       "id": "englishpod-dialogue-0183-003",
-      "text": "Wait, Jimmy!",
+      "text": "Wait, Jimmy,",
       "startSec": 6.3,
       "endSec": 7.1,
       "zh": "等等，吉米！"
     },
     {
       "id": "englishpod-dialogue-0183-004",
-      "text": "It's cold outside.",
+      "text": "it's cold outside.",
       "startSec": 7.24,
       "endSec": 8.08,
       "zh": "外面很冷。"
     },
     {
       "id": "englishpod-dialogue-0183-005",
-      "text": "Put a hat on.",
+      "text": "Put a hat on!",
       "startSec": 8.28,
       "endSec": 9.02,
       "zh": "戴上帽子。"
     },
     {
       "id": "englishpod-dialogue-0183-006",
-      "text": "Okay, bye!",
+      "text": "Ok. Bye!",
       "startSec": 9.6,
       "endSec": 10.7,
       "zh": "好的，再见！"
     },
     {
       "id": "englishpod-dialogue-0183-007",
-      "text": "No, wait!",
+      "text": "No, wait,",
       "startSec": 10.96,
       "endSec": 11.7,
       "zh": "不，等等！"
     },
     {
       "id": "englishpod-dialogue-0183-008",
-      "text": "You'll be too cold without mittens!",
+      "text": "you will be too cold without mittens.",
       "startSec": 11.78,
       "endSec": 13.44,
       "zh": "不戴连指手套你会太冷的！"
     },
     {
       "id": "englishpod-dialogue-0183-009",
-      "text": "Alright, see ya!",
+      "text": "Alright. See ya!",
       "startSec": 15.36,
       "endSec": 16.48,
       "zh": "好吧，回头见！"
     },
     {
       "id": "englishpod-dialogue-0183-010",
-      "text": "Hold on!",
+      "text": "Hold on,",
       "startSec": 16.7,
       "endSec": 17.45,
       "zh": "等一下！"
     },
     {
       "id": "englishpod-dialogue-0183-011",
-      "text": "With that wind, you're gonna catch a cold.",
+      "text": "with that wind, you're going to catch a cold.",
       "startSec": 17.48,
       "endSec": 19.12,
       "zh": "风这么大，你会感冒的。"
     },
     {
       "id": "englishpod-dialogue-0183-012",
-      "text": "Wear this scoff!",
+      "text": "Wear this scarf.",
       "startSec": 19.3,
       "endSec": 20.04,
       "zh": "戴上这条围巾！"
     },
     {
       "id": "englishpod-dialogue-0183-013",
-      "text": "Okay, see ya after school!",
+      "text": "Ok, see you after school...",
       "startSec": 26.81,
       "endSec": 28.18,
       "zh": "好的，放学后见！"
     },
     {
       "id": "englishpod-dialogue-0183-014",
-      "text": "Oh, and ear muffs!",
+      "text": "Oh... and ear muffs!",
       "startSec": 28.21,
       "endSec": 29.6,
       "zh": "哦，还有耳罩！"
     },
     {
       "id": "englishpod-dialogue-0183-015",
-      "text": "Put these on!",
+      "text": "Put these on...",
       "startSec": 29.63,
       "endSec": 30.33,
       "zh": "把这些戴上！"
     },
     {
       "id": "englishpod-dialogue-0183-016",
-      "text": "Here we go!",
+      "text": "Here we go.",
       "startSec": 30.53,
       "endSec": 31.33,
       "zh": "我走了！"
@@ -131,14 +131,14 @@
     },
     {
       "id": "englishpod-dialogue-0183-018",
-      "text": "Yes, honey?",
+      "text": "Yes, honey...",
       "startSec": 33.6,
       "endSec": 34.3,
       "zh": "怎么了，亲爱的？"
     },
     {
       "id": "englishpod-dialogue-0183-019",
-      "text": "Uh, I can't breathe!",
+      "text": "I... I can't breathe.",
       "startSec": 34.76,
       "endSec": 36.52,
       "zh": "呃，我没法呼吸了！"

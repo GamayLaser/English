@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "175415ca087fdb387c0e7e05f035107053c3bfac099f072c5a917e17f7689718",
   "duration": 97.254,
-  "content": "EnglishPod.com\nNow that we've been over the gory details of our disastrous first quarter, Ed, give us some good news.\nHow are things looking for us in terms of sales this month?\nUh, well, would you like the bad news first or the really bad news?\nWhat?\nEd, don't tell me you only have bad news!\nWell sir, our sales have dropped.\nNo plunged.\n50% in the past month alone.\nWe are currently overstocked and overstaffed and our profits are falling fast.\nThe market is in recession and we have no way of moving our inventory or getting rid of our staff.\nIf we consider redundancies, it would cost us a fortune because of the new regulations governing compensation packages.\nIt's a real mess.\nYou're crying out loud.\nHow fast are we losing money?\nHow can I put this?\nLet's just say that at this pace, we will be filing for Chapter 11 in less than three months.\nWhat?\nGeez!\nHow could this have happened?\nSo what's the bad news?\nOh, that's the really bad news.\nOur supplier suffered QC problems and well half of our production is faulty.\nWe're gonna have to recall all items sold in the last quarter and the worst part we're gonna have to shoulder this cost.\nAre you joking?\nGet the supplier on the line now.\nThey have to assume the cost of this mess.\nWe tried that sir.\nThe factory has gone under and the owner apparently has fled the country.\nOh, we're doomed.\nThere's some really good news though.\nReally?\nWhat?\nI got offered a new job!\nEnglishPod.com",
+  "content": "EnglishPod.com\nNow that we have been over the gory details of our disastrous first quarter, Ed! Give us some good news.\nHow are things looking for us in terms of sales this month?\nUh well... would you like the bad news first or the really bad news?\nWhat?\nEd, don't tell me you only have bad news!\nWell sir, our sales have dropped,\nno plunged,\nfifty percent in the past month alone.\nWe are currently overstocked and overstaffed and our profits are falling fast.\nThe market is in recession and we have no way of moving our inventory, or getting rid of our staff.\nIf we consider redundancies, it would cost us a fortune because of the new regulations governing compensation packages.\nIt's a real mess.\nFor crying out loud...\nHow fast are we losing money?\nUm... how can I put this?\nLet's just say that at this pace, we will be filing for Chapter eleven in less than three months.\nWhat!\nGeez!\nHow could this have happened?\nSo what's the bad news?\nOh, that's the really bad news.\nOur supplier suffered QC problems and, well, half of our production is faulty.\nWe're going to have to recall all items sold in the last quarter. And the worst part? We're going to have to shoulder this cost.\nAre you joking?\nGet the supplier on the line now!\nThey have to assume the costs of this mess!\nWe tried that, sir.\nThe factory has gone under and the owner apparently has fled the country.\nWe're doomed!\nThere is some really good news though! A:\nReally?\nWhat!\nI got offered a new job!\nEnglishPod.com",
   "cues": [
     {
       "id": "englishpod-dialogue-0108-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0108-002",
-      "text": "Now that we've been over the gory details of our disastrous first quarter, Ed, give us some good news.",
+      "text": "Now that we have been over the gory details of our disastrous first quarter, Ed! Give us some good news.",
       "startSec": 7.06,
       "endSec": 13.8,
       "zh": "既然我们已经详细回顾了第一季度那些惨痛细节，埃德，给我们来点好消息吧。"
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0108-004",
-      "text": "Uh, well, would you like the bad news first or the really bad news?",
+      "text": "Uh well... would you like the bad news first or the really bad news?",
       "startSec": 16.4,
       "endSec": 20.54,
       "zh": "呃，这个嘛，您想先听坏消息，还是更坏的消息？"
@@ -54,21 +54,21 @@
     },
     {
       "id": "englishpod-dialogue-0108-007",
-      "text": "Well sir, our sales have dropped.",
+      "text": "Well sir, our sales have dropped,",
       "startSec": 24.52,
       "endSec": 26.4,
       "zh": "呃，先生，我们的销售额下降了。"
     },
     {
       "id": "englishpod-dialogue-0108-008",
-      "text": "No plunged.",
+      "text": "no plunged,",
       "startSec": 26.58,
       "endSec": 27.74,
       "zh": "不，是暴跌。"
     },
     {
       "id": "englishpod-dialogue-0108-009",
-      "text": "50% in the past month alone.",
+      "text": "fifty percent in the past month alone.",
       "startSec": 27.88,
       "endSec": 29.9,
       "zh": "仅过去一个月就跌了50%。"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0108-011",
-      "text": "The market is in recession and we have no way of moving our inventory or getting rid of our staff.",
+      "text": "The market is in recession and we have no way of moving our inventory, or getting rid of our staff.",
       "startSec": 33.99,
       "endSec": 38.43,
       "zh": "市场正处于衰退期，我们没办法消化库存，也没办法裁员。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0108-014",
-      "text": "You're crying out loud.",
+      "text": "For crying out loud...",
       "startSec": 46.15,
       "endSec": 47.05,
       "zh": "我的天哪。"
@@ -117,21 +117,21 @@
     },
     {
       "id": "englishpod-dialogue-0108-016",
-      "text": "How can I put this?",
+      "text": "Um... how can I put this?",
       "startSec": 49.33,
       "endSec": 51.23,
       "zh": "我该怎么说呢？"
     },
     {
       "id": "englishpod-dialogue-0108-017",
-      "text": "Let's just say that at this pace, we will be filing for Chapter 11 in less than three months.",
+      "text": "Let's just say that at this pace, we will be filing for Chapter eleven in less than three months.",
       "startSec": 51.73,
       "endSec": 56.52,
       "zh": "这么说吧，照这个速度，不到三个月我们就得申请破产保护了。"
     },
     {
       "id": "englishpod-dialogue-0108-018",
-      "text": "What?",
+      "text": "What!",
       "startSec": 56.55,
       "endSec": 56.97,
       "zh": "什么？"
@@ -166,14 +166,14 @@
     },
     {
       "id": "englishpod-dialogue-0108-023",
-      "text": "Our supplier suffered QC problems and well half of our production is faulty.",
+      "text": "Our supplier suffered QC problems and, well, half of our production is faulty.",
       "startSec": 63.69,
       "endSec": 67.93,
       "zh": "我们的供应商遇到了质量控制问题，呃，我们一半的产品都有缺陷。"
     },
     {
       "id": "englishpod-dialogue-0108-024",
-      "text": "We're gonna have to recall all items sold in the last quarter and the worst part we're gonna have to shoulder this cost.",
+      "text": "We're going to have to recall all items sold in the last quarter. And the worst part? We're going to have to shoulder this cost.",
       "startSec": 68.23,
       "endSec": 74.05,
       "zh": "我们得召回上个季度售出的所有产品，最糟糕的是，这笔费用得我们自己承担。"
@@ -187,21 +187,21 @@
     },
     {
       "id": "englishpod-dialogue-0108-026",
-      "text": "Get the supplier on the line now.",
+      "text": "Get the supplier on the line now!",
       "startSec": 75.75,
       "endSec": 77.57,
       "zh": "马上给供应商打电话。"
     },
     {
       "id": "englishpod-dialogue-0108-027",
-      "text": "They have to assume the cost of this mess.",
+      "text": "They have to assume the costs of this mess!",
       "startSec": 77.73,
       "endSec": 79.65,
       "zh": "他们必须承担这堆烂摊子的费用。"
     },
     {
       "id": "englishpod-dialogue-0108-028",
-      "text": "We tried that sir.",
+      "text": "We tried that, sir.",
       "startSec": 79.83,
       "endSec": 80.93,
       "zh": "我们试过了，先生。"
@@ -215,14 +215,14 @@
     },
     {
       "id": "englishpod-dialogue-0108-030",
-      "text": "Oh, we're doomed.",
+      "text": "We're doomed!",
       "startSec": 84.67,
       "endSec": 85.45,
       "zh": "哦，我们完蛋了。"
     },
     {
       "id": "englishpod-dialogue-0108-031",
-      "text": "There's some really good news though.",
+      "text": "There is some really good news though! A:",
       "startSec": 85.78,
       "endSec": 87.48,
       "zh": "不过还是有个真正的好消息。"
@@ -236,7 +236,7 @@
     },
     {
       "id": "englishpod-dialogue-0108-033",
-      "text": "What?",
+      "text": "What!",
       "startSec": 88.38,
       "endSec": 88.74,
       "zh": "什么？"

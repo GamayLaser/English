@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "3821105d4825a07082ac3d1726bfceaed5c03f9a500a9eac30a443acb10f643b",
   "duration": 59.768,
-  "content": "EnglishPod.com Welcome\nto Bill's Fabric World.\nWhat can I do for you today?\nI was wondering if you guys also tailor clothes.\nSure we do.\nWe have the best tailors in the country.\nWhat is it that you need exactly?\nWell, I'm looking to get a custom-made suit.\nExcellent.\nWe have the finest cashmere at affordable prices.\nHow about we get you measured?\nLet's start off by measuring the width of your shoulders.\nNow, let's measure the length of your arms and this bit around your neck here.\nCan you make sure you leave a little extra space in the collar?\nMy neck gets easily irritated.\nNo problem.\nNow for your pants.\nLet me just measure your waist and the inseam.\nYou might also want to leave a little extra room in the waist area.\nI tend to gain a few pounds over the holidays.\nOkay.\nNow you can pick your fabric and pattern design.\nPlease follow me.",
+  "content": "EnglishPod.com Welcome\nto Bill's Fabric World.\nWhat can Idofor you today?\nI was wondering if you guys also tailor clothes? A:\nSure we do!\nWe have the best tailors in the country!\nWhat is it that you need exactly?\nWell, I'm looking to get a custom-made suit.\nExcellent!\nWe have the finest cashmeres at affordable prices.\nHow about we get you measured?\nLet's start off by measuring the width of your shoulders.\nNow, let's measure the length of your arms and this bit around your neck here.\nCan you make sure you leave a little extra space in the collar?\nMy neck gets easily irritated.\nNo problem!\nNow for your pants,\nlet me just measure your waist and the inseam.\nYou might also want to leave a little extra room in the waist area.\nI tend to gain a few pounds over the holidays.\nOK.\nNow you can pick your fabric and pattern design.\nPlease follow me.",
   "cues": [
     {
       "id": "englishpod-dialogue-0196-001",
@@ -26,28 +26,28 @@
     },
     {
       "id": "englishpod-dialogue-0196-003",
-      "text": "What can I do for you today?",
+      "text": "What can Idofor you today?",
       "startSec": 7.07,
       "endSec": 8.09,
       "zh": "今天有什么可以帮您的？"
     },
     {
       "id": "englishpod-dialogue-0196-004",
-      "text": "I was wondering if you guys also tailor clothes.",
+      "text": "I was wondering if you guys also tailor clothes? A:",
       "startSec": 8.49,
       "endSec": 11.55,
       "zh": "我想问问你们这里是否也改衣服。"
     },
     {
       "id": "englishpod-dialogue-0196-005",
-      "text": "Sure we do.",
+      "text": "Sure we do!",
       "startSec": 11.67,
       "endSec": 12.37,
       "zh": "当然可以。"
     },
     {
       "id": "englishpod-dialogue-0196-006",
-      "text": "We have the best tailors in the country.",
+      "text": "We have the best tailors in the country!",
       "startSec": 12.4,
       "endSec": 13.99,
       "zh": "我们有全国最好的裁缝。"
@@ -68,14 +68,14 @@
     },
     {
       "id": "englishpod-dialogue-0196-009",
-      "text": "Excellent.",
+      "text": "Excellent!",
       "startSec": 19.13,
       "endSec": 19.65,
       "zh": "太好了。"
     },
     {
       "id": "englishpod-dialogue-0196-010",
-      "text": "We have the finest cashmere at affordable prices.",
+      "text": "We have the finest cashmeres at affordable prices.",
       "startSec": 19.97,
       "endSec": 22.45,
       "zh": "我们有最优质的开司米，价格实惠。"
@@ -117,21 +117,21 @@
     },
     {
       "id": "englishpod-dialogue-0196-016",
-      "text": "No problem.",
+      "text": "No problem!",
       "startSec": 39.57,
       "endSec": 40.33,
       "zh": "没问题。"
     },
     {
       "id": "englishpod-dialogue-0196-017",
-      "text": "Now for your pants.",
+      "text": "Now for your pants,",
       "startSec": 40.61,
       "endSec": 41.57,
       "zh": "现在量裤子。"
     },
     {
       "id": "englishpod-dialogue-0196-018",
-      "text": "Let me just measure your waist and the inseam.",
+      "text": "let me just measure your waist and the inseam.",
       "startSec": 41.71,
       "endSec": 44.05,
       "zh": "我来量一下您的腰围和内接缝。"
@@ -152,7 +152,7 @@
     },
     {
       "id": "englishpod-dialogue-0196-021",
-      "text": "Okay.",
+      "text": "OK.",
       "startSec": 51.54,
       "endSec": 52.04,
       "zh": "好的。"

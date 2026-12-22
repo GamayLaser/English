@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "81f7d105fbb0a6f3f40430c52624c6e427e73b2ec6105619643d95ea7097c249",
   "duration": 57.208,
-  "content": "EnglishPod.com Oh\nman, I had the best supper last night.\nMy wife made a stir-fry and it was amazing.\nI love stir-fry.\nCrispy bite-sized vegetables covered in a mixture of soy sauce and oyster sauce.\nWilted greens and fresh bean sprouts.\nThrow in some onion and garlic and ginger.\nIt's almost lunchtime.\nI would die for a plate of stir-fry right now.\nWell, you can keep the vegetables.\nI'll take the meat.\nThe stir-fry my wife made was really hearty, with chunks of beef and slivers of bell peppers and onion.\nWhat?\nYou call that a stir-fry?\nMore meat than vegetables?\nThat's the worst insult you could throw at a Chinese stir-fry.\nWhat a disgrace to the wok she fried it in.\nWhat you had is equivalent to a fajita without the wrap.",
+  "content": "EnglishPod.com Oh\nman. I had the best supper last night.\nMy wife made a stir fry and it was amazing!\nI love stir fry\nCrispy bite-sized vegetables covered in a mixture of soy sauce and oyster sauce.\nWilted greens and fresh bean sprouts.\nThrow in some onion and garlic and ginger! Mmm! Mmm!\nIt's almost lunchtime.\nI would die for a plate of stir fry right now!\nWell, you can keep the vegetables,\nI'll take the meat.\nThe stir fry my wife made was really hearty, with chunks of beef and slivers of bell peppers and onion...\nWhat?\nYou call that a stir fry?\nMore meat than vegetables?\nThat's the worst insult you could throw at a Chinese stir fry\nWhat a disgrace to the wok she fried it in!\nWhat you had is equivalent to a fajita without the wrap!",
   "cues": [
     {
       "id": "englishpod-dialogue-0194-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0194-002",
-      "text": "man, I had the best supper last night.",
+      "text": "man. I had the best supper last night.",
       "startSec": 6.82,
       "endSec": 9.74,
       "zh": "天哪，我昨晚的晚餐棒极了。"
     },
     {
       "id": "englishpod-dialogue-0194-003",
-      "text": "My wife made a stir-fry and it was amazing.",
+      "text": "My wife made a stir fry and it was amazing!",
       "startSec": 9.9,
       "endSec": 12.7,
       "zh": "我妻子做了个炒菜，味道好极了。"
     },
     {
       "id": "englishpod-dialogue-0194-004",
-      "text": "I love stir-fry.",
+      "text": "I love stir fry",
       "startSec": 13.1,
       "endSec": 14.58,
       "zh": "我超爱炒菜。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0194-007",
-      "text": "Throw in some onion and garlic and ginger.",
+      "text": "Throw in some onion and garlic and ginger! Mmm! Mmm!",
       "startSec": 22.12,
       "endSec": 23.9,
       "zh": "再放点洋葱、大蒜和生姜。"
@@ -68,14 +68,14 @@
     },
     {
       "id": "englishpod-dialogue-0194-009",
-      "text": "I would die for a plate of stir-fry right now.",
+      "text": "I would die for a plate of stir fry right now!",
       "startSec": 26.62,
       "endSec": 29.18,
       "zh": "我现在真想来一盘炒菜，想得要命。"
     },
     {
       "id": "englishpod-dialogue-0194-010",
-      "text": "Well, you can keep the vegetables.",
+      "text": "Well, you can keep the vegetables,",
       "startSec": 29.36,
       "endSec": 31.36,
       "zh": "好吧，蔬菜你留着。"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0194-012",
-      "text": "The stir-fry my wife made was really hearty, with chunks of beef and slivers of bell peppers and onion.",
+      "text": "The stir fry my wife made was really hearty, with chunks of beef and slivers of bell peppers and onion...",
       "startSec": 32.57,
       "endSec": 38.65,
       "zh": "我妻子做的炒菜料很足，有大块的牛肉，还有切成丝的甜椒和洋葱。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0194-014",
-      "text": "You call that a stir-fry?",
+      "text": "You call that a stir fry?",
       "startSec": 39.53,
       "endSec": 40.93,
       "zh": "你管那叫炒菜？"
@@ -117,21 +117,21 @@
     },
     {
       "id": "englishpod-dialogue-0194-016",
-      "text": "That's the worst insult you could throw at a Chinese stir-fry.",
+      "text": "That's the worst insult you could throw at a Chinese stir fry",
       "startSec": 42.89,
       "endSec": 46.15,
       "zh": "那是对中式炒菜最大的侮辱。"
     },
     {
       "id": "englishpod-dialogue-0194-017",
-      "text": "What a disgrace to the wok she fried it in.",
+      "text": "What a disgrace to the wok she fried it in!",
       "startSec": 46.43,
       "endSec": 49.19,
       "zh": "真是糟蹋了她炒菜的那口锅。"
     },
     {
       "id": "englishpod-dialogue-0194-018",
-      "text": "What you had is equivalent to a fajita without the wrap.",
+      "text": "What you had is equivalent to a fajita without the wrap!",
       "startSec": 49.65,
       "endSec": 52.51,
       "zh": "你吃的那东西，跟不加饼的墨西哥铁板烧差不多。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "07c0e2d2a78a087795c1e334994269db1fa5e03d25e8e1aa011f2a75058b246e",
   "duration": 56.712,
-  "content": "EnglishPod.com\nWell, Rebecca, is there anything else you need to know for now?\nI don't think so, Mr. Parsons.\nI think you have covered all the main points for me.\nOkay, well, listen.\nHere's my business card with my mobile number.\nIf any other questions spring to mind, don't hesitate to contact me.\nOf course, you can also call Ms. Childs, too.\nGreat.\nUm,\nwhen can I expect to hear from you?\nWell, we are finishing the short list interviews tomorrow, so we will certainly have a decision made by early next week.\nMs. Childs will call you to discuss more on Monday or Tuesday.\nHow does that sound?\nThat sounds perfect.\nThank you very much for taking the time to speak to me, Mr. Parsons.\nThe pleasure is all mine, Rebecca.\nI hope to hear from you very soon.\nAbsolutely.\nThanks for coming, Rebecca.\nGoodbye.",
+  "content": "EnglishPod.com\nWell Rebecca, is there anything else you need to know for now?\nI don't think so Mr. Parsons.\nI think you have covered all the main points for me. Mr Parsons:\nOkay well listen,\nhere is my business card with my mobile number.\nIf any other questions spring to mind don't hesitate to contact me.\nOf course you can also call Miss Childs too.\nGreat.\nUm,\nwhen can I expect to hear from you? Mr. Parsons:\nWell, we are finishing the shortlist interviews tomorrow, so we will certainly have a decision made by early next week.\nMiss Childs will call you to discuss more on Monday or Tuesday.\nHow does that sound?\nThat sounds perfect.\nThank you very much for taking the time to speak to me Mr. Parsons. Mr. Parsons:\nThe pleasure's all mine Rebecca.\nI hope to hear from you very soon. Mr. Parsons:\nAbsolutely.\nThanks for coming Rebecca.\nGoodbye.",
   "cues": [
     {
       "id": "englishpod-dialogue-0262-001",
@@ -19,49 +19,49 @@
     },
     {
       "id": "englishpod-dialogue-0262-002",
-      "text": "Well, Rebecca, is there anything else you need to know for now?",
+      "text": "Well Rebecca, is there anything else you need to know for now?",
       "startSec": 4.19,
       "endSec": 8.23,
       "zh": "那么，丽贝卡，你现在还有什么需要了解的吗？"
     },
     {
       "id": "englishpod-dialogue-0262-003",
-      "text": "I don't think so, Mr. Parsons.",
+      "text": "I don't think so Mr. Parsons.",
       "startSec": 8.59,
       "endSec": 10.27,
       "zh": "我想没有了，帕森斯先生。"
     },
     {
       "id": "englishpod-dialogue-0262-004",
-      "text": "I think you have covered all the main points for me.",
+      "text": "I think you have covered all the main points for me. Mr Parsons:",
       "startSec": 10.57,
       "endSec": 12.79,
       "zh": "我想您已经把所有要点都跟我说清楚了。"
     },
     {
       "id": "englishpod-dialogue-0262-005",
-      "text": "Okay, well, listen.",
+      "text": "Okay well listen,",
       "startSec": 13.15,
       "endSec": 14.61,
       "zh": "好的，那这样。"
     },
     {
       "id": "englishpod-dialogue-0262-006",
-      "text": "Here's my business card with my mobile number.",
+      "text": "here is my business card with my mobile number.",
       "startSec": 14.79,
       "endSec": 17.05,
       "zh": "这是我的名片，上面有我的手机号码。"
     },
     {
       "id": "englishpod-dialogue-0262-007",
-      "text": "If any other questions spring to mind, don't hesitate to contact me.",
+      "text": "If any other questions spring to mind don't hesitate to contact me.",
       "startSec": 17.23,
       "endSec": 20.83,
       "zh": "如果你又想到其他问题，随时联系我。"
     },
     {
       "id": "englishpod-dialogue-0262-008",
-      "text": "Of course, you can also call Ms. Childs, too.",
+      "text": "Of course you can also call Miss Childs too.",
       "startSec": 21.41,
       "endSec": 23.65,
       "zh": "当然，你也可以打电话给蔡尔兹女士。"
@@ -82,21 +82,21 @@
     },
     {
       "id": "englishpod-dialogue-0262-011",
-      "text": "when can I expect to hear from you?",
+      "text": "when can I expect to hear from you? Mr. Parsons:",
       "startSec": 25.99,
       "endSec": 27.67,
       "zh": "我什么时候能收到您的消息呢？"
     },
     {
       "id": "englishpod-dialogue-0262-012",
-      "text": "Well, we are finishing the short list interviews tomorrow, so we will certainly have a decision made by early next week.",
+      "text": "Well, we are finishing the shortlist interviews tomorrow, so we will certainly have a decision made by early next week.",
       "startSec": 28.06,
       "endSec": 34.82,
       "zh": "我们明天会完成入围名单的面试，所以下周初肯定能做出决定。"
     },
     {
       "id": "englishpod-dialogue-0262-013",
-      "text": "Ms. Childs will call you to discuss more on Monday or Tuesday.",
+      "text": "Miss Childs will call you to discuss more on Monday or Tuesday.",
       "startSec": 35.32,
       "endSec": 38.34,
       "zh": "蔡尔兹女士会在周一或周二打电话跟你进一步沟通。"
@@ -117,21 +117,21 @@
     },
     {
       "id": "englishpod-dialogue-0262-016",
-      "text": "Thank you very much for taking the time to speak to me, Mr. Parsons.",
+      "text": "Thank you very much for taking the time to speak to me Mr. Parsons. Mr. Parsons:",
       "startSec": 41.2,
       "endSec": 44.4,
       "zh": "非常感谢您抽时间跟我面谈，帕森斯先生。"
     },
     {
       "id": "englishpod-dialogue-0262-017",
-      "text": "The pleasure is all mine, Rebecca.",
+      "text": "The pleasure's all mine Rebecca.",
       "startSec": 44.64,
       "endSec": 46.38,
       "zh": "这是我的荣幸，丽贝卡。"
     },
     {
       "id": "englishpod-dialogue-0262-018",
-      "text": "I hope to hear from you very soon.",
+      "text": "I hope to hear from you very soon. Mr. Parsons:",
       "startSec": 46.84,
       "endSec": 48.42,
       "zh": "希望很快能收到您的消息。"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0262-020",
-      "text": "Thanks for coming, Rebecca.",
+      "text": "Thanks for coming Rebecca.",
       "startSec": 49.74,
       "endSec": 51.04,
       "zh": "谢谢你来面试，丽贝卡。"

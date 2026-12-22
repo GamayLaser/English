@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "06fd22237272bddda8eb13f8c451deed77cb2b5e0c36428aae4e2ed3c66f7cad",
   "duration": 65.358,
-  "content": "EnglishPod.com\nHello, may I help you?\nYeah, this dress is really nice.\nHow much is it?\nThat one is $150.\n$150?\nWhat about this other one over here?\nThat's $140.\nUm, that's a bit out of my price range.\nCan you give me a better deal?\nThis is an exclusive design by DaMarco.\nOh, it's a bargain at that price.\nWell, I don't know.\nI think I'll shop around.\nOkay, okay.\nHow about a hundred dollars?\nThat's still more than I wanted to spend.\nWhat if I take both dresses?\nOkay, I can give you a special discount just because you seem like a nice person.\nA hundred and ninety for both.\nI don't know.\nIt's still a bit pricey.\nThanks anyway.\nOkay, my final price.\nOne hundred dollars for both.\nthat's two for the price of one and that's my last offer.\nGreat!\nYou caused a deal.",
+  "content": "EnglishPod.com\nHello. May I help you?\nYeah, this dress is really nice!\nHow much is it?\nThat one is $150.\n$150?\nWhat about this other one over here?\nThat's $140.\nAnd forty dollars. Hmm... that's a bit out of my price range.\nCan you give me a better deal?\nThis is an exclusive design by DaMarco!\nIt's a bargain at that price.\nWell, I don't know.\nI think I'll shop around.\nOkay, okay,\nhow about one hundred dollars?\nThat's still more than I wanted to spend.\nWhat if I take both dresses?\nOkay, I can give you a special discount, just because you seem like a nice person.\nOne hundred and ninety dollars for both.\nI don't know...\nIt's still a bit pricey....\nThanks anyway.\nOkay, my final price!\nOne hundred dollars for both!\nThat's two for the price of one. That's my last offer!\nGreat!\nYou've got a deal!",
   "cues": [
     {
       "id": "englishpod-dialogue-0051-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0051-002",
-      "text": "Hello, may I help you?",
+      "text": "Hello. May I help you?",
       "startSec": 6.28,
       "endSec": 7.42,
       "zh": "您好，需要帮忙吗？"
     },
     {
       "id": "englishpod-dialogue-0051-003",
-      "text": "Yeah, this dress is really nice.",
+      "text": "Yeah, this dress is really nice!",
       "startSec": 7.82,
       "endSec": 9.88,
       "zh": "嗯，这条裙子真漂亮。"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0051-009",
-      "text": "Um, that's a bit out of my price range.",
+      "text": "And forty dollars. Hmm... that's a bit out of my price range.",
       "startSec": 19.3,
       "endSec": 22.12,
       "zh": "嗯，这有点超出我的预算了。"
@@ -82,14 +82,14 @@
     },
     {
       "id": "englishpod-dialogue-0051-011",
-      "text": "This is an exclusive design by DaMarco.",
+      "text": "This is an exclusive design by DaMarco!",
       "startSec": 24.86,
       "endSec": 27.47,
       "zh": "这是DaMarco的独家设计。"
     },
     {
       "id": "englishpod-dialogue-0051-012",
-      "text": "Oh, it's a bargain at that price.",
+      "text": "It's a bargain at that price.",
       "startSec": 27.5,
       "endSec": 29.7,
       "zh": "哦，这个价格已经很划算了。"
@@ -110,14 +110,14 @@
     },
     {
       "id": "englishpod-dialogue-0051-015",
-      "text": "Okay, okay.",
+      "text": "Okay, okay,",
       "startSec": 33.58,
       "endSec": 34.14,
       "zh": "好吧，好吧。"
     },
     {
       "id": "englishpod-dialogue-0051-016",
-      "text": "How about a hundred dollars?",
+      "text": "how about one hundred dollars?",
       "startSec": 34.32,
       "endSec": 35.36,
       "zh": "100美元怎么样？"
@@ -138,28 +138,28 @@
     },
     {
       "id": "englishpod-dialogue-0051-019",
-      "text": "Okay, I can give you a special discount just because you seem like a nice person.",
+      "text": "Okay, I can give you a special discount, just because you seem like a nice person.",
       "startSec": 41.96,
       "endSec": 45.54,
       "zh": "好吧，看在你人不错的份上，我可以给你一个特别折扣。"
     },
     {
       "id": "englishpod-dialogue-0051-020",
-      "text": "A hundred and ninety for both.",
+      "text": "One hundred and ninety dollars for both.",
       "startSec": 46.14,
       "endSec": 47.56,
       "zh": "两件190美元。"
     },
     {
       "id": "englishpod-dialogue-0051-021",
-      "text": "I don't know.",
+      "text": "I don't know...",
       "startSec": 48.3,
       "endSec": 49.62,
       "zh": "我不确定。"
     },
     {
       "id": "englishpod-dialogue-0051-022",
-      "text": "It's still a bit pricey.",
+      "text": "It's still a bit pricey....",
       "startSec": 50.16,
       "endSec": 51.84,
       "zh": "还是有点贵。"
@@ -173,21 +173,21 @@
     },
     {
       "id": "englishpod-dialogue-0051-024",
-      "text": "Okay, my final price.",
+      "text": "Okay, my final price!",
       "startSec": 52.98,
       "endSec": 54.34,
       "zh": "好吧，我的最终价格。"
     },
     {
       "id": "englishpod-dialogue-0051-025",
-      "text": "One hundred dollars for both.",
+      "text": "One hundred dollars for both!",
       "startSec": 54.62,
       "endSec": 55.65,
       "zh": "两件100美元。"
     },
     {
       "id": "englishpod-dialogue-0051-026",
-      "text": "that's two for the price of one and that's my last offer.",
+      "text": "That's two for the price of one. That's my last offer!",
       "startSec": 55.68,
       "endSec": 57.88,
       "zh": "这相当于买一送一，也是我的最后报价。"
@@ -201,7 +201,7 @@
     },
     {
       "id": "englishpod-dialogue-0051-028",
-      "text": "You caused a deal.",
+      "text": "You've got a deal!",
       "startSec": 58.84,
       "endSec": 59.52,
       "zh": "成交！"

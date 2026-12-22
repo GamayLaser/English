@@ -8,25 +8,25 @@
   "kind": "dg",
   "pdfSha256": "54be2ce90cc54e0db28aa6dd985fac30d8c9a82b46cfdc659e684a53f0cb1f5f",
   "duration": 108.878,
-  "content": "All right, ladies and gentlemen, we've been hired to build a deck on this here house and turn this boring and drab lawn into a backyard oasis.\nThere is one catch though, we've only got one day to finish this, so I'm going to need everyone to give 110% today.\nIt's going to be tough, but we've got a great team here and I know that together we can tackle this project.\nThat being said, let's get to work!\nThat's right.\nNow remember, we've been over the plans, but we really need to make sure that everything is up to code.\nThe home inspectors here are pretty thorough, so please make sure you follow the plans exactly.\nAnd remember, the Carpenters rule of thumb, measure twice, cut once.\nOkay guys, let's get at it!\nBob, pass me that hammer!\nThe nails won't go in.\nThe wood is too hard.\nI think I'm going to need the nail gun.\nThat did it.\nHey, do me a favor and help me cut this 2x4 will ya?\nPass me that circle saw and grab hold at the end of the board.\nNow help me drill some holes in it so we can place the bolts.\nI think you should sand the edges.\nLook at all these splinters.\nSomeone could get hurt.\nJeez, you gotta take pride in your work.\nYeah, you're right.\nPass me the sander and I'll take care of it.\nJulia, get over here with that level measuring tape and that box of screws.\nOh no!\nLook out below!",
+  "content": "Alright, ladies and gentlemen. We've been hired to build a deck on this here house, and turn this boring and drab lawn into a backyard oasis.\nThere is one catch, though. We've only got one day to finish this, so I'm gonna need everyone to give one hundred and ten percent today.\nIt's going to be tough, but we've got a great team here, and I know that together we can tackle this project.\nThat being said, let's get to work!\nThat's right.\nNow, remember, we've been over the plans, but we really need to make sure that everything is up to code.\nThe home inspectors here are pretty thorough, so please make sure you follow the plans exactly.\nAnd remember the carpenter's rule of thumb: measure twice and cut once.\nOkay, guys. Let's get at it.\nBob! Pass me that hammer!\nThe nails won't go in;\nthe wood is too hard.\nIthink I'm gonna need the nail gun.\nThat did it!\nDo me a favor and help me cut this two-by-four, will ya?\nPass me the circular saw, and grab hold of the end of the board.\nNow help me drill some holes in it so we can place the bolts.\nI think you should sand the edges.\nLook at all these splinters,\nsomeone could get hurt.\nGeez... you gotta take pride in your work!\nYeah, you're right.\nPass me the sander and I'll take care of it.\nJulia! Get over here with the level, measuring tape and that box of screws!\nOh, no!\nLook out below!",
   "cues": [
     {
       "id": "englishpod-dialogue-0124-001",
-      "text": "All right, ladies and gentlemen, we've been hired to build a deck on this here house and turn this boring and drab lawn into a backyard oasis.",
+      "text": "Alright, ladies and gentlemen. We've been hired to build a deck on this here house, and turn this boring and drab lawn into a backyard oasis.",
       "startSec": 6.48,
       "endSec": 14.52,
       "zh": "好了，女士们先生们，我们受雇在这栋房子上建一个露台，把这个无聊又单调的草坪变成一个后院绿洲。"
     },
     {
       "id": "englishpod-dialogue-0124-002",
-      "text": "There is one catch though, we've only got one day to finish this, so I'm going to need everyone to give 110% today.",
+      "text": "There is one catch, though. We've only got one day to finish this, so I'm gonna need everyone to give one hundred and ten percent today.",
       "startSec": 15.1,
       "endSec": 22.06,
       "zh": "不过有一个问题，我们只有一天时间来完成，所以我需要大家今天付出110%的努力。"
     },
     {
       "id": "englishpod-dialogue-0124-003",
-      "text": "It's going to be tough, but we've got a great team here and I know that together we can tackle this project.",
+      "text": "It's going to be tough, but we've got a great team here, and I know that together we can tackle this project.",
       "startSec": 22.34,
       "endSec": 27.57,
       "zh": "这会很艰难，但我们有一个很棒的团队，我知道我们一起能搞定这个项目。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0124-006",
-      "text": "Now remember, we've been over the plans, but we really need to make sure that everything is up to code.",
+      "text": "Now, remember, we've been over the plans, but we really need to make sure that everything is up to code.",
       "startSec": 31.44,
       "endSec": 36.36,
       "zh": "现在记住，我们已经看过计划了，但我们真的需要确保一切都符合规范。"
@@ -61,63 +61,63 @@
     },
     {
       "id": "englishpod-dialogue-0124-008",
-      "text": "And remember, the Carpenters rule of thumb, measure twice, cut once.",
+      "text": "And remember the carpenter's rule of thumb: measure twice and cut once.",
       "startSec": 42.2,
       "endSec": 45.84,
       "zh": "记住，木匠的经验法则：量两次，切一次。"
     },
     {
       "id": "englishpod-dialogue-0124-009",
-      "text": "Okay guys, let's get at it!",
+      "text": "Okay, guys. Let's get at it.",
       "startSec": 46.64,
       "endSec": 48.3,
       "zh": "好了伙计们，我们开始吧！"
     },
     {
       "id": "englishpod-dialogue-0124-010",
-      "text": "Bob, pass me that hammer!",
+      "text": "Bob! Pass me that hammer!",
       "startSec": 48.84,
       "endSec": 50.0,
       "zh": "鲍勃，把那个锤子递给我！"
     },
     {
       "id": "englishpod-dialogue-0124-011",
-      "text": "The nails won't go in.",
+      "text": "The nails won't go in;",
       "startSec": 54.9,
       "endSec": 56.32,
       "zh": "钉子钉不进去。"
     },
     {
       "id": "englishpod-dialogue-0124-012",
-      "text": "The wood is too hard.",
+      "text": "the wood is too hard.",
       "startSec": 56.72,
       "endSec": 57.5,
       "zh": "木头太硬了。"
     },
     {
       "id": "englishpod-dialogue-0124-013",
-      "text": "I think I'm going to need the nail gun.",
+      "text": "Ithink I'm gonna need the nail gun.",
       "startSec": 58.0,
       "endSec": 59.74,
       "zh": "我想我需要钉枪。"
     },
     {
       "id": "englishpod-dialogue-0124-014",
-      "text": "That did it.",
+      "text": "That did it!",
       "startSec": 64.54,
       "endSec": 65.36,
       "zh": "这样就行了。"
     },
     {
       "id": "englishpod-dialogue-0124-015",
-      "text": "Hey, do me a favor and help me cut this 2x4 will ya?",
+      "text": "Do me a favor and help me cut this two-by-four, will ya?",
       "startSec": 66.3,
       "endSec": 69.7,
       "zh": "嘿，帮我个忙，帮我切一下这块2x4的木板，好吗？"
     },
     {
       "id": "englishpod-dialogue-0124-016",
-      "text": "Pass me that circle saw and grab hold at the end of the board.",
+      "text": "Pass me the circular saw, and grab hold of the end of the board.",
       "startSec": 70.28,
       "endSec": 73.98,
       "zh": "把那个圆锯递给我，抓住木板的一端。"
@@ -138,21 +138,21 @@
     },
     {
       "id": "englishpod-dialogue-0124-019",
-      "text": "Look at all these splinters.",
+      "text": "Look at all these splinters,",
       "startSec": 83.76,
       "endSec": 84.94,
       "zh": "看看这些木刺。"
     },
     {
       "id": "englishpod-dialogue-0124-020",
-      "text": "Someone could get hurt.",
+      "text": "someone could get hurt.",
       "startSec": 85.48,
       "endSec": 86.4,
       "zh": "有人可能会受伤。"
     },
     {
       "id": "englishpod-dialogue-0124-021",
-      "text": "Jeez, you gotta take pride in your work.",
+      "text": "Geez... you gotta take pride in your work!",
       "startSec": 87.1,
       "endSec": 89.84,
       "zh": "天哪，你得对自己的工作感到自豪。"
@@ -173,14 +173,14 @@
     },
     {
       "id": "englishpod-dialogue-0124-024",
-      "text": "Julia, get over here with that level measuring tape and that box of screws.",
+      "text": "Julia! Get over here with the level, measuring tape and that box of screws!",
       "startSec": 95.74,
       "endSec": 99.36,
       "zh": "朱莉娅，带着水平仪、卷尺和那盒螺丝过来。"
     },
     {
       "id": "englishpod-dialogue-0124-025",
-      "text": "Oh no!",
+      "text": "Oh, no!",
       "startSec": 99.96,
       "endSec": 100.7,
       "zh": "哦不！"

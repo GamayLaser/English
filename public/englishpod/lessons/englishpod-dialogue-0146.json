@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "eadd83b34882cad5a61293d9394c93f56610faa805fa813c5ef70bb7eb8aa180",
   "duration": 68.624,
-  "content": "EnglishPod.com.\nYou should have seen the TV show that was on last night.\nThe topic it covered was really interesting.\nAnimal rights.\nDo you really believe in that?\nIf they're gonna focus on something, they should do it on civil rights.\nYes, but we can't deny that animals are vulnerable, defenseless, and are completely at the mercy of human beings.\nI understand your point, but we continue to have transgressions against human rights.\nIf so much attention weren't devoted to the topic of animals, We would then concentrate more on saving a human being instead of protecting a koala.\nYou can't compare apples and oranges.\nI believe that both topics are important and that we can't ignore them.\nThe mistreatment of animals can cause a great environmental imbalance.\nI believe that governments should prohibit activities like poaching.\nWell, you are right on that point.\nThis is the reason that I don't buy leather and I try to buy synthetic products.\nAt least you're doing your part.\nMy contribution is to have a pet in the house that I treat like a member of the family.\nAs long as you don't treat it better than your wife, it's fine.",
+  "content": "EnglishPod.com.\nYou should have seen the T.V. show that was on last night,\nthe topic it covered was really interesting;\nanimal rights.\nDo you really believe in that?\nIf they are going to focus on something, they should do it on civil rights.\nYes, but we cant deny that animals are vulnerable, defenseless, and are completely at the mercy of human beings.\nI understand your point, but we continue to have transgressions against human rights.\nIf so much attention weren't devoted to the topic of animals, we would then concentrate more on saving a human being instead of protecting a koala.\nYou can't compare apples and oranges;\nI believe that both topics are important and that we can't ignore them,\nthe mistreatment of animals can cause a great environmental imbalance.\nI believe that governments should prohibit activities like poaching.\nWell, you are right on that point.\nThis is the reason that I don't buy leather and I try to buy synthetic products.\nAt least youre doing your part.\nMy contribution is to have a pet in the house that I treat like a member of the family.\nAs long as you dont treat it better than your wife, its fine.",
   "cues": [
     {
       "id": "englishpod-dialogue-0146-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0146-002",
-      "text": "You should have seen the TV show that was on last night.",
+      "text": "You should have seen the T.V. show that was on last night,",
       "startSec": 6.52,
       "endSec": 9.46,
       "zh": "你真该看看昨晚播的那个电视节目。"
     },
     {
       "id": "englishpod-dialogue-0146-003",
-      "text": "The topic it covered was really interesting.",
+      "text": "the topic it covered was really interesting;",
       "startSec": 9.66,
       "endSec": 11.7,
       "zh": "它涉及的话题真的很有意思。"
     },
     {
       "id": "englishpod-dialogue-0146-004",
-      "text": "Animal rights.",
+      "text": "animal rights.",
       "startSec": 12.06,
       "endSec": 12.76,
       "zh": "动物权利。"
@@ -47,14 +47,14 @@
     },
     {
       "id": "englishpod-dialogue-0146-006",
-      "text": "If they're gonna focus on something, they should do it on civil rights.",
+      "text": "If they are going to focus on something, they should do it on civil rights.",
       "startSec": 15.02,
       "endSec": 18.1,
       "zh": "如果他们要把重点放在某件事上，那也应该是公民权利。"
     },
     {
       "id": "englishpod-dialogue-0146-007",
-      "text": "Yes, but we can't deny that animals are vulnerable, defenseless, and are completely at the mercy of human beings.",
+      "text": "Yes, but we cant deny that animals are vulnerable, defenseless, and are completely at the mercy of human beings.",
       "startSec": 18.6,
       "endSec": 24.82,
       "zh": "是的，但我们不能否认动物是脆弱的、毫无防备的，完全任由人类摆布。"
@@ -68,28 +68,28 @@
     },
     {
       "id": "englishpod-dialogue-0146-009",
-      "text": "If so much attention weren't devoted to the topic of animals, We would then concentrate more on saving a human being instead of protecting a koala.",
+      "text": "If so much attention weren't devoted to the topic of animals, we would then concentrate more on saving a human being instead of protecting a koala.",
       "startSec": 29.34,
       "endSec": 36.87,
       "zh": "如果不是把这么多注意力放在动物话题上，我们就能更专注于拯救人类，而不是保护考拉。"
     },
     {
       "id": "englishpod-dialogue-0146-010",
-      "text": "You can't compare apples and oranges.",
+      "text": "You can't compare apples and oranges;",
       "startSec": 37.37,
       "endSec": 39.23,
       "zh": "你不能拿苹果和橘子比。"
     },
     {
       "id": "englishpod-dialogue-0146-011",
-      "text": "I believe that both topics are important and that we can't ignore them.",
+      "text": "I believe that both topics are important and that we can't ignore them,",
       "startSec": 39.55,
       "endSec": 42.69,
       "zh": "我认为这两个话题都很重要，我们不能忽视它们。"
     },
     {
       "id": "englishpod-dialogue-0146-012",
-      "text": "The mistreatment of animals can cause a great environmental imbalance.",
+      "text": "the mistreatment of animals can cause a great environmental imbalance.",
       "startSec": 43.11,
       "endSec": 46.01,
       "zh": "虐待动物会造成严重的环境失衡。"
@@ -117,7 +117,7 @@
     },
     {
       "id": "englishpod-dialogue-0146-016",
-      "text": "At least you're doing your part.",
+      "text": "At least youre doing your part.",
       "startSec": 56.59,
       "endSec": 57.97,
       "zh": "至少你在尽自己的一份力。"
@@ -131,7 +131,7 @@
     },
     {
       "id": "englishpod-dialogue-0146-018",
-      "text": "As long as you don't treat it better than your wife, it's fine.",
+      "text": "As long as you dont treat it better than your wife, its fine.",
       "startSec": 62.25,
       "endSec": 64.83,
       "zh": "只要你对它不比对你老婆还好，那就没事。"

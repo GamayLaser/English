@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "624a12d20793e37ae0a2180ed19bbd1866d25813f18186d5e7a24ce34438b8dd",
   "duration": 85.29,
-  "content": "EnglishPod.com What\ncan I get for you?\nI'd like half a pound of ground beef please.\nGood choice.\nOur ground beef is extra lean if you know what I mean.\nCould I also have half a dozen pork chops and two pounds of boneless chicken breast?\nNo, no,\nno chicken breasts at the moment.\nBut we have some nice chicken thighs.\nNo, that won't do.\nI'll take this smoked ham you have here.\nOkay.\nIs there anything else?\nIs this salami and bologna you have here?\nYes.\nIt's very fine meat.\nMade it myself.\nSounds good.\nOkay, that's it.\nWait.\nWe have tibal, ribeye, and sirloin steaks.\nThey are very fresh.\nJust came from the slaughterhouse.\nOkay,\nthat'll be $34.50.",
+  "content": "EnglishPod.com What\ncan I get for you?\nId like a half a pound of ground beef, please.\nGood choice!\nOur ground beef is extra lean, if you know what I mean.\nCould I also have half a dozen pork chops and two pounds of boneless chicken breasts? No,\nno no\nno chicken breasts at the moment,\nbut we have some nice chicken thighs.\nNo, that won't do.\nI'll take this smoked ham you have here.\nOkay,\nIs there anything else?\nIs this salami and bologna you have here?\nYes!\nIt's very fine meat!\nMade it myself...\nSounds good.\nOkay, that's it.\nWait!\nWe have T-bone, rib eye, and sirloin steaks.\nThey are very fresh!\nJust came from the slaughter house... Mmm... No that's\nokay,\nthat'll be $34.50.",
   "cues": [
     {
       "id": "englishpod-dialogue-0143-001",
@@ -26,49 +26,49 @@
     },
     {
       "id": "englishpod-dialogue-0143-003",
-      "text": "I'd like half a pound of ground beef please.",
+      "text": "Id like a half a pound of ground beef, please.",
       "startSec": 11.92,
       "endSec": 14.16,
       "zh": "请给我半磅牛绞肉。"
     },
     {
       "id": "englishpod-dialogue-0143-004",
-      "text": "Good choice.",
+      "text": "Good choice!",
       "startSec": 14.52,
       "endSec": 15.7,
       "zh": "好眼光。"
     },
     {
       "id": "englishpod-dialogue-0143-005",
-      "text": "Our ground beef is extra lean if you know what I mean.",
+      "text": "Our ground beef is extra lean, if you know what I mean.",
       "startSec": 16.22,
       "endSec": 21.18,
       "zh": "我们的牛绞肉是超瘦的，你懂我意思吧。"
     },
     {
       "id": "englishpod-dialogue-0143-006",
-      "text": "Could I also have half a dozen pork chops and two pounds of boneless chicken breast?",
+      "text": "Could I also have half a dozen pork chops and two pounds of boneless chicken breasts? No,",
       "startSec": 22.27,
       "endSec": 26.63,
       "zh": "我能不能再要半打猪排和两磅去骨鸡胸肉？"
     },
     {
       "id": "englishpod-dialogue-0143-007",
-      "text": "No, no,",
+      "text": "no no",
       "startSec": 27.07,
       "endSec": 28.69,
       "zh": "不行，不行，"
     },
     {
       "id": "englishpod-dialogue-0143-008",
-      "text": "no chicken breasts at the moment.",
+      "text": "no chicken breasts at the moment,",
       "startSec": 29.25,
       "endSec": 32.21,
       "zh": "现在没有鸡胸肉。"
     },
     {
       "id": "englishpod-dialogue-0143-009",
-      "text": "But we have some nice chicken thighs.",
+      "text": "but we have some nice chicken thighs.",
       "startSec": 32.41,
       "endSec": 36.43,
       "zh": "不过我们有一些不错的鸡腿肉。"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0143-012",
-      "text": "Okay.",
+      "text": "Okay,",
       "startSec": 41.02,
       "endSec": 41.58,
       "zh": "好的。"
@@ -110,21 +110,21 @@
     },
     {
       "id": "englishpod-dialogue-0143-015",
-      "text": "Yes.",
+      "text": "Yes!",
       "startSec": 47.62,
       "endSec": 48.32,
       "zh": "是的。"
     },
     {
       "id": "englishpod-dialogue-0143-016",
-      "text": "It's very fine meat.",
+      "text": "It's very fine meat!",
       "startSec": 49.1,
       "endSec": 51.38,
       "zh": "这是非常好的肉。"
     },
     {
       "id": "englishpod-dialogue-0143-017",
-      "text": "Made it myself.",
+      "text": "Made it myself...",
       "startSec": 51.76,
       "endSec": 53.02,
       "zh": "我自己做的。"
@@ -145,35 +145,35 @@
     },
     {
       "id": "englishpod-dialogue-0143-020",
-      "text": "Wait.",
+      "text": "Wait!",
       "startSec": 56.06,
       "endSec": 56.5,
       "zh": "等等。"
     },
     {
       "id": "englishpod-dialogue-0143-021",
-      "text": "We have tibal, ribeye, and sirloin steaks.",
+      "text": "We have T-bone, rib eye, and sirloin steaks.",
       "startSec": 57.18,
       "endSec": 61.92,
       "zh": "我们有T骨牛排、肋眼牛排和西冷牛排。"
     },
     {
       "id": "englishpod-dialogue-0143-022",
-      "text": "They are very fresh.",
+      "text": "They are very fresh!",
       "startSec": 62.27,
       "endSec": 63.65,
       "zh": "它们非常新鲜。"
     },
     {
       "id": "englishpod-dialogue-0143-023",
-      "text": "Just came from the slaughterhouse.",
+      "text": "Just came from the slaughter house... Mmm... No that's",
       "startSec": 64.17,
       "endSec": 66.31,
       "zh": "刚从屠宰场运来。"
     },
     {
       "id": "englishpod-dialogue-0143-024",
-      "text": "Okay,",
+      "text": "okay,",
       "startSec": 68.47,
       "endSec": 69.75,
       "zh": "好的，"

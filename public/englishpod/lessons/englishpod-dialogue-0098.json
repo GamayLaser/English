@@ -8,11 +8,11 @@
   "kind": "dg",
   "pdfSha256": "b341c68196ff64edbd07bf4fd2af316c21afa4dc310f0086a47cf68e6bfed61d",
   "duration": 91.977,
-  "content": "www.englishpod.com\nValerie!\nHi, wow, how have you been?\nIt's been such a long time.\nDarlene, indeed it's been a while.\nHow have you been?\nWow, you look amazing.\nI love what you've done with your hair.\nReally?\nThanks.\nI went to that hair salon you told me about, but enough about me.\nLook at you.\nGod, you haven't ate it today.\nWhat is your secret?\nOh, come on.\nWell, I've been watching what I eat and I work out three times a week.\nBy the way, I heard your son recently graduated.\nYes, my little Paul is finally a doctor.\nThey grew up so fast, you know.\nHe is such a handsome guy.\nHe gets his looks from his mother, of course.\nThank you.\nWhat about your daughter Pamela?\nI heard she passed the bar exam and married recently.\nOh, yes.\nShe had a beautiful wedding in Cozumel, Mexico, and we all attended.\nSuch a lovely girl.\nI hope my Paul is lucky enough to find a girl like that someday.\nBut of course.\nWell, it's been great talking to you, but I have to get going.\nSame here.\nWe'll catch up soon, maybe over coffee.\nThat would be great.\nGive me a call.\nSee you soon.\nBye.\nI cannot stand that woman or her obnoxious daughter.",
+  "content": "Www.englishpod.com\nValerie!\nHi! Wow how are you?\nIt's been such a long time!\nDarlene! Indeed, it's been a while!\nHow have you been?\nWow, you look amazing!\nI love what you've done with your hair!\nReally?\nThanks!\nI went to that hair salon that you told me about, but enough about me!\nLook at you!\nGod, you haven't ate it today.\nWhat is your secret!\nHa ha, come on!\nWell, I've been watching what I eat, and working out three times a week.\nBy the way, I heard your son recently graduated!\nYes, my little Paul is finally a doctor.\nThey grow up so fast you know.\nHe is such a handsome guy.\nHe gets his looks from his mother of course!\nThank you!\nWhat about your daughter, Pamela?\nI heard she has passed the bar exam and married recently.\nOh yes.\nShe had a beautiful wedding in Cozumel Mexico and we all attended.\nSuch a lovely girl.\nI hope my Paul is lucky enough to find a girl like that someday!\nBut of course!\nWell, it's been great talking to you, but I have to get going.\nSame here!\nWe will catch up soon, maybe over coffee!\nThat would be great!\nGive me a call!\nSee you soon!\nBye.\nI can't stand that woman or her obnoxious son.",
   "cues": [
     {
       "id": "englishpod-dialogue-0098-001",
-      "text": "www.englishpod.com",
+      "text": "Www.englishpod.com",
       "startSec": 0.0,
       "endSec": 2.52,
       "zh": "www.englishpod.com"
@@ -26,21 +26,21 @@
     },
     {
       "id": "englishpod-dialogue-0098-003",
-      "text": "Hi, wow, how have you been?",
+      "text": "Hi! Wow how are you?",
       "startSec": 8.62,
       "endSec": 10.34,
       "zh": "嗨，哇，你最近怎么样？"
     },
     {
       "id": "englishpod-dialogue-0098-004",
-      "text": "It's been such a long time.",
+      "text": "It's been such a long time!",
       "startSec": 10.4,
       "endSec": 11.86,
       "zh": "好久不见了。"
     },
     {
       "id": "englishpod-dialogue-0098-005",
-      "text": "Darlene, indeed it's been a while.",
+      "text": "Darlene! Indeed, it's been a while!",
       "startSec": 12.14,
       "endSec": 14.2,
       "zh": "达琳，确实有一阵子了。"
@@ -54,14 +54,14 @@
     },
     {
       "id": "englishpod-dialogue-0098-007",
-      "text": "Wow, you look amazing.",
+      "text": "Wow, you look amazing!",
       "startSec": 15.66,
       "endSec": 17.14,
       "zh": "哇，你看起来美极了。"
     },
     {
       "id": "englishpod-dialogue-0098-008",
-      "text": "I love what you've done with your hair.",
+      "text": "I love what you've done with your hair!",
       "startSec": 17.56,
       "endSec": 19.1,
       "zh": "我喜欢你弄的头发。"
@@ -75,21 +75,21 @@
     },
     {
       "id": "englishpod-dialogue-0098-010",
-      "text": "Thanks.",
+      "text": "Thanks!",
       "startSec": 20.72,
       "endSec": 21.22,
       "zh": "谢谢。"
     },
     {
       "id": "englishpod-dialogue-0098-011",
-      "text": "I went to that hair salon you told me about, but enough about me.",
+      "text": "I went to that hair salon that you told me about, but enough about me!",
       "startSec": 21.48,
       "endSec": 24.86,
       "zh": "我去了你告诉我的那家美发沙龙，不过别说我了。"
     },
     {
       "id": "englishpod-dialogue-0098-012",
-      "text": "Look at you.",
+      "text": "Look at you!",
       "startSec": 25.16,
       "endSec": 25.8,
       "zh": "看看你。"
@@ -103,28 +103,28 @@
     },
     {
       "id": "englishpod-dialogue-0098-014",
-      "text": "What is your secret?",
+      "text": "What is your secret!",
       "startSec": 27.28,
       "endSec": 28.49,
       "zh": "你的秘诀是什么？"
     },
     {
       "id": "englishpod-dialogue-0098-015",
-      "text": "Oh, come on.",
+      "text": "Ha ha, come on!",
       "startSec": 28.52,
       "endSec": 30.48,
       "zh": "哦，别这么说。"
     },
     {
       "id": "englishpod-dialogue-0098-016",
-      "text": "Well, I've been watching what I eat and I work out three times a week.",
+      "text": "Well, I've been watching what I eat, and working out three times a week.",
       "startSec": 30.96,
       "endSec": 34.98,
       "zh": "嗯，我一直注意饮食，而且每周锻炼三次。"
     },
     {
       "id": "englishpod-dialogue-0098-017",
-      "text": "By the way, I heard your son recently graduated.",
+      "text": "By the way, I heard your son recently graduated!",
       "startSec": 35.42,
       "endSec": 38.02,
       "zh": "顺便说一下，我听说你儿子最近毕业了。"
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0098-019",
-      "text": "They grew up so fast, you know.",
+      "text": "They grow up so fast you know.",
       "startSec": 42.76,
       "endSec": 44.18,
       "zh": "他们长得太快了，你知道的。"
@@ -152,42 +152,42 @@
     },
     {
       "id": "englishpod-dialogue-0098-021",
-      "text": "He gets his looks from his mother, of course.",
+      "text": "He gets his looks from his mother of course!",
       "startSec": 46.54,
       "endSec": 48.22,
       "zh": "他当然是遗传了他妈妈的长相。"
     },
     {
       "id": "englishpod-dialogue-0098-022",
-      "text": "Thank you.",
+      "text": "Thank you!",
       "startSec": 48.72,
       "endSec": 49.46,
       "zh": "谢谢。"
     },
     {
       "id": "englishpod-dialogue-0098-023",
-      "text": "What about your daughter Pamela?",
+      "text": "What about your daughter, Pamela?",
       "startSec": 50.34,
       "endSec": 52.28,
       "zh": "你女儿帕梅拉怎么样？"
     },
     {
       "id": "englishpod-dialogue-0098-024",
-      "text": "I heard she passed the bar exam and married recently.",
+      "text": "I heard she has passed the bar exam and married recently.",
       "startSec": 52.54,
       "endSec": 55.19,
       "zh": "我听说她通过了律师资格考试，而且最近结婚了。"
     },
     {
       "id": "englishpod-dialogue-0098-025",
-      "text": "Oh, yes.",
+      "text": "Oh yes.",
       "startSec": 55.22,
       "endSec": 56.3,
       "zh": "哦，是的。"
     },
     {
       "id": "englishpod-dialogue-0098-026",
-      "text": "She had a beautiful wedding in Cozumel, Mexico, and we all attended.",
+      "text": "She had a beautiful wedding in Cozumel Mexico and we all attended.",
       "startSec": 56.4,
       "endSec": 59.7,
       "zh": "她在墨西哥科苏梅尔岛办了一场美丽的婚礼，我们都参加了。"
@@ -201,14 +201,14 @@
     },
     {
       "id": "englishpod-dialogue-0098-028",
-      "text": "I hope my Paul is lucky enough to find a girl like that someday.",
+      "text": "I hope my Paul is lucky enough to find a girl like that someday!",
       "startSec": 62.56,
       "endSec": 66.12,
       "zh": "希望我的保罗将来能幸运地找到像她那样的女孩。"
     },
     {
       "id": "englishpod-dialogue-0098-029",
-      "text": "But of course.",
+      "text": "But of course!",
       "startSec": 66.46,
       "endSec": 67.06,
       "zh": "那当然。"
@@ -222,35 +222,35 @@
     },
     {
       "id": "englishpod-dialogue-0098-031",
-      "text": "Same here.",
+      "text": "Same here!",
       "startSec": 70.48,
       "endSec": 71.16,
       "zh": "我也是。"
     },
     {
       "id": "englishpod-dialogue-0098-032",
-      "text": "We'll catch up soon, maybe over coffee.",
+      "text": "We will catch up soon, maybe over coffee!",
       "startSec": 71.64,
       "endSec": 73.74,
       "zh": "我们很快再聚，也许喝杯咖啡。"
     },
     {
       "id": "englishpod-dialogue-0098-033",
-      "text": "That would be great.",
+      "text": "That would be great!",
       "startSec": 74.02,
       "endSec": 75.02,
       "zh": "那太好了。"
     },
     {
       "id": "englishpod-dialogue-0098-034",
-      "text": "Give me a call.",
+      "text": "Give me a call!",
       "startSec": 75.3,
       "endSec": 75.96,
       "zh": "给我打电话。"
     },
     {
       "id": "englishpod-dialogue-0098-035",
-      "text": "See you soon.",
+      "text": "See you soon!",
       "startSec": 76.2,
       "endSec": 77.08,
       "zh": "回头见。"
@@ -264,7 +264,7 @@
     },
     {
       "id": "englishpod-dialogue-0098-037",
-      "text": "I cannot stand that woman or her obnoxious daughter.",
+      "text": "I can't stand that woman or her obnoxious son.",
       "startSec": 80.2,
       "endSec": 84.1,
       "zh": "我受不了那个女人，还有她那讨厌的女儿。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "c3aff7caffbe3bddc17ad075639a6c87f2e4105b27e4bb27dff822cb01e781a1",
   "duration": 62.302,
-  "content": "EnglishPod.com\nCan you help me set up my voicemail message?\nI just got the service and I'm not really sure what I'm supposed to say.\nSure.\nYou just basically got to let the caller know who they called and ask them for their contact information so you can call them back.\nOkay so I can say, this is Abby's voicemail, I will call you later so leave me your name and number.\nThat's more or less the idea, but try something that sounds more friendly.\nOkay, so how about this?\nThis is Abby, and I'm really happy you called!\nI promise I will give you a ring as soon as I can, so please leave me your name and number.\nTalk to you soon!\nUh, a little too friendly, Abby.\nJust say this.\nHi, you've reached Abby.\nI'm unable to answer your call right now, but if you leave me your name and phone number, I will get back to you as soon as possible.\nThanks.\nThat's perfect.\nCan you say that again and record it for me?",
+  "content": "EnglishPod.com\nCan you help me set up my voicemail message?\nI just got this service and I am not really sure what I am supposed to say.\nSure!\nYou just basically gotta let the caller know who they called, and ask them for their contact information so you can call them back.\nOk, so can I say, \" This is Abby's voicemail. I will call you later, so leave me your name and number\". B:\nThat's more or less the idea, but try something that sounds more friendly.\nOk, so how about this, \"\nThis is Abby and I am really happy you called!\nI promise I will give you a ring as soon as I can, so please leave me your name and number.\nTalk to you soon!\".\nA little too friendly Abby.\nJust say this, \"\nHi, you have reached Abby.\nI am unable to answer your call right now, but if you leave me your name and phone number, I will get back to you as soon as possible.\nThanks\".\nThat's perfect!\nCan you say that again and record it for me?",
   "cues": [
     {
       "id": "englishpod-dialogue-0332-001",
@@ -26,28 +26,28 @@
     },
     {
       "id": "englishpod-dialogue-0332-003",
-      "text": "I just got the service and I'm not really sure what I'm supposed to say.",
+      "text": "I just got this service and I am not really sure what I am supposed to say.",
       "startSec": 9.28,
       "endSec": 13.5,
       "zh": "我刚开通这个服务，不太确定该说些什么。"
     },
     {
       "id": "englishpod-dialogue-0332-004",
-      "text": "Sure.",
+      "text": "Sure!",
       "startSec": 13.92,
       "endSec": 14.3,
       "zh": "当然可以。"
     },
     {
       "id": "englishpod-dialogue-0332-005",
-      "text": "You just basically got to let the caller know who they called and ask them for their contact information so you can call them back.",
+      "text": "You just basically gotta let the caller know who they called, and ask them for their contact information so you can call them back.",
       "startSec": 14.72,
       "endSec": 20.56,
       "zh": "你基本上只需要让来电者知道他们打给了谁，并请他们留下联系方式，这样你就能给他们回电话。"
     },
     {
       "id": "englishpod-dialogue-0332-006",
-      "text": "Okay so I can say, this is Abby's voicemail, I will call you later so leave me your name and number.",
+      "text": "Ok, so can I say, \" This is Abby's voicemail. I will call you later, so leave me your name and number\". B:",
       "startSec": 20.86,
       "endSec": 26.81,
       "zh": "好的，那我可以说：这是艾比的语音信箱，我稍后会给你回电话，请留下你的姓名和电话号码。"
@@ -61,14 +61,14 @@
     },
     {
       "id": "englishpod-dialogue-0332-008",
-      "text": "Okay, so how about this?",
+      "text": "Ok, so how about this, \"",
       "startSec": 31.02,
       "endSec": 32.76,
       "zh": "好的，那这样如何？"
     },
     {
       "id": "englishpod-dialogue-0332-009",
-      "text": "This is Abby, and I'm really happy you called!",
+      "text": "This is Abby and I am really happy you called!",
       "startSec": 33.26,
       "endSec": 35.62,
       "zh": "我是艾比，很高兴你打电话来！"
@@ -82,49 +82,49 @@
     },
     {
       "id": "englishpod-dialogue-0332-011",
-      "text": "Talk to you soon!",
+      "text": "Talk to you soon!\".",
       "startSec": 40.96,
       "endSec": 41.9,
       "zh": "回头聊！"
     },
     {
       "id": "englishpod-dialogue-0332-012",
-      "text": "Uh, a little too friendly, Abby.",
+      "text": "A little too friendly Abby.",
       "startSec": 42.42,
       "endSec": 44.36,
       "zh": "呃，有点太热情了，艾比。"
     },
     {
       "id": "englishpod-dialogue-0332-013",
-      "text": "Just say this.",
+      "text": "Just say this, \"",
       "startSec": 44.68,
       "endSec": 45.46,
       "zh": "这样说吧。"
     },
     {
       "id": "englishpod-dialogue-0332-014",
-      "text": "Hi, you've reached Abby.",
+      "text": "Hi, you have reached Abby.",
       "startSec": 45.84,
       "endSec": 47.16,
       "zh": "你好，你打的是艾比的电话。"
     },
     {
       "id": "englishpod-dialogue-0332-015",
-      "text": "I'm unable to answer your call right now, but if you leave me your name and phone number, I will get back to you as soon as possible.",
+      "text": "I am unable to answer your call right now, but if you leave me your name and phone number, I will get back to you as soon as possible.",
       "startSec": 47.34,
       "endSec": 52.32,
       "zh": "我现在无法接听你的电话，但如果你留下姓名和电话号码，我会尽快给你回电话。"
     },
     {
       "id": "englishpod-dialogue-0332-016",
-      "text": "Thanks.",
+      "text": "Thanks\".",
       "startSec": 52.46,
       "endSec": 52.8,
       "zh": "谢谢。"
     },
     {
       "id": "englishpod-dialogue-0332-017",
-      "text": "That's perfect.",
+      "text": "That's perfect!",
       "startSec": 53.32,
       "endSec": 54.18,
       "zh": "这样很完美。"

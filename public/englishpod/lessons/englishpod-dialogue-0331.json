@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "52b33236890fc80b058271eaecf3a19643f275d91e9d61b6ea29bcff75a25e97",
   "duration": 70.06,
-  "content": "EnglishPod.com Hey\nMichelle, jumping quick.\nIt's pouring out there.\nOh hi Melissa.\nAre you going to the conference too?\nI was planning to pick up Mr. Campbell.\nYes, he told me.\nWe need to pick him up at his hotel and then go to the conference.\nOh, I see.\nOkay.\nSo I heard you got married.\nCongratulations.\nOh, thank you.\nI'm very excited.\nWe were going to get married next year, but then we decided to get married on holiday instead.\nIt was wonderful.\nThat sounds so romantic.\nJack and I were hoping to get married in Europe next year, but we had to postpone our plans.\nWe just don't have the money.\nI know what you mean.\nI think Shanghai is getting more and more expensive.\nDon't you?\nI sure do.\nIn my opinion, it's actually becoming more expensive than back home.\nDefinitely.\nOh, there's Mr. Campbell.\nDriver, can you stop here, please?",
+  "content": "EnglishPod.com Hey\nMichelle, jump in quick.\nIt's pouring out there!\nOh hi Melissa.\nAre you going to the conference too?\nI was planning to pick up Mr. Campbell.\nYes, he told me.\nWe need to pick him up at his hotel and then go to the conference.\nOh I see,\nokay.\nSo I heard you got married.\nCongratulations!\nAh thank you!\nI'm very excited.\nWe were going to get married next year, but then we decided to get married on holiday instead.\nIt was wonderful.\nThat sounds so romantic!\nJack and I were hoping to get married in Europe next year, but we had to postpone our plans.\nWe just don't have the money!\nI know what you mean.\nI think Shanghai is getting more and more expensive,\ndon't you?\nI sure do.\nIn my opinion it's actually becoming more expensive than back home.\nDefinitely.\nOh there's Mr. Campbell.\nDriver can you stop here please?",
   "cues": [
     {
       "id": "englishpod-dialogue-0331-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0331-002",
-      "text": "Michelle, jumping quick.",
+      "text": "Michelle, jump in quick.",
       "startSec": 12.07,
       "endSec": 13.81,
       "zh": "米歇尔，快上车。"
     },
     {
       "id": "englishpod-dialogue-0331-003",
-      "text": "It's pouring out there.",
+      "text": "It's pouring out there!",
       "startSec": 13.93,
       "endSec": 14.99,
       "zh": "外面下着倾盆大雨。"
@@ -68,14 +68,14 @@
     },
     {
       "id": "englishpod-dialogue-0331-009",
-      "text": "Oh, I see.",
+      "text": "Oh I see,",
       "startSec": 27.1,
       "endSec": 27.86,
       "zh": "哦，我明白了。"
     },
     {
       "id": "englishpod-dialogue-0331-010",
-      "text": "Okay.",
+      "text": "okay.",
       "startSec": 27.94,
       "endSec": 28.3,
       "zh": "好的。"
@@ -89,14 +89,14 @@
     },
     {
       "id": "englishpod-dialogue-0331-012",
-      "text": "Congratulations.",
+      "text": "Congratulations!",
       "startSec": 30.52,
       "endSec": 30.96,
       "zh": "恭喜你。"
     },
     {
       "id": "englishpod-dialogue-0331-013",
-      "text": "Oh, thank you.",
+      "text": "Ah thank you!",
       "startSec": 31.66,
       "endSec": 32.96,
       "zh": "哦，谢谢你。"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0331-017",
-      "text": "That sounds so romantic.",
+      "text": "That sounds so romantic!",
       "startSec": 40.94,
       "endSec": 42.54,
       "zh": "听起来真浪漫。"
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0331-019",
-      "text": "We just don't have the money.",
+      "text": "We just don't have the money!",
       "startSec": 48.56,
       "endSec": 49.78,
       "zh": "我们就是没有钱。"
@@ -152,14 +152,14 @@
     },
     {
       "id": "englishpod-dialogue-0331-021",
-      "text": "I think Shanghai is getting more and more expensive.",
+      "text": "I think Shanghai is getting more and more expensive,",
       "startSec": 51.62,
       "endSec": 54.38,
       "zh": "我觉得上海越来越贵了。"
     },
     {
       "id": "englishpod-dialogue-0331-022",
-      "text": "Don't you?",
+      "text": "don't you?",
       "startSec": 54.62,
       "endSec": 55.22,
       "zh": "你不觉得吗？"
@@ -173,7 +173,7 @@
     },
     {
       "id": "englishpod-dialogue-0331-024",
-      "text": "In my opinion, it's actually becoming more expensive than back home.",
+      "text": "In my opinion it's actually becoming more expensive than back home.",
       "startSec": 56.54,
       "endSec": 60.06,
       "zh": "在我看来，这里其实比老家还贵了。"
@@ -187,14 +187,14 @@
     },
     {
       "id": "englishpod-dialogue-0331-026",
-      "text": "Oh, there's Mr. Campbell.",
+      "text": "Oh there's Mr. Campbell.",
       "startSec": 61.26,
       "endSec": 62.66,
       "zh": "哦，坎贝尔先生在那儿。"
     },
     {
       "id": "englishpod-dialogue-0331-027",
-      "text": "Driver, can you stop here, please?",
+      "text": "Driver can you stop here please?",
       "startSec": 62.96,
       "endSec": 64.38,
       "zh": "司机，请在这里停一下。"

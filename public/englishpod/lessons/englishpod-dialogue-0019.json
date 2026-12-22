@@ -8,11 +8,11 @@
   "kind": "dg",
   "pdfSha256": "5c3fc9e72c86cdee233b709c2f84781c8736622ccb842aa5f247d992c807238a",
   "duration": 101.799,
-  "content": "I hate working on Christmas Eve.\nWhoa!\nGet a load of this guy.\nCome in central.\nI think we got ourselves a situation here.\nHere.\nLicense and registration please.\nHave you been drinking tonight, sir?\nI had one or two glasses of eggnog, but nothing else.\nStep out of the vehicle, please.\nSir, what do you have in the back?\nDon't take that tone with me.\nDo you have an invoice for these items?\nYou are under arrest, sir.\nYou have the right to remain silent.\nYou better not power.\nYou better not cry.\nAnything you say can and will be used against you.\nYou have the right to an attorney.\nIf you can't afford one, the state will appoint one for you.\nDo you understand these rights that have just been read to you?\nYou can't take me to jail?\nWhat about my sleigh?\nIt's Christmas Eve.\nI have presents to deliver.\nRoonhulf, Prancer, Dancer, good health!",
+  "content": "I hate working on Christmas Eve!\nWhoa!\nGet a load of this guy!\nCome in central,\nI think we've got ourselves a situation\nhere.\nLicense and registration please.\nHave you been drinking tonight, sir?\nI had one or two glasses of eggnog, but nothing else.\nStep out of the vehicle, please.\nSir, what do you have in the back?\nDon't take that tone with me.\nDo you have an invoice for these items?\nYou are under arrest, sir.\nYou have the right to remain silent.\nYou better not pout,\nyou better not cry.\nAnything you say can and will be used against you.\nYou have the right to an attorney;\nif you cannot afford one, the state will appoint\nDo you understand these rights that have just been read to you?\nYou can't take me to jail!\nWhat about my sleigh?\nIt's Christmas Eve!\nI have Presents to deliver!\nRudolph! Prancer! Dancer! Get help!",
   "cues": [
     {
       "id": "englishpod-dialogue-0019-001",
-      "text": "I hate working on Christmas Eve.",
+      "text": "I hate working on Christmas Eve!",
       "startSec": 10.02,
       "endSec": 12.0,
       "zh": "我讨厌在平安夜上班。"
@@ -26,28 +26,28 @@
     },
     {
       "id": "englishpod-dialogue-0019-003",
-      "text": "Get a load of this guy.",
+      "text": "Get a load of this guy!",
       "startSec": 14.44,
       "endSec": 15.44,
       "zh": "看看这家伙。"
     },
     {
       "id": "englishpod-dialogue-0019-004",
-      "text": "Come in central.",
+      "text": "Come in central,",
       "startSec": 15.78,
       "endSec": 16.56,
       "zh": "总部，请回答。"
     },
     {
       "id": "englishpod-dialogue-0019-005",
-      "text": "I think we got ourselves a situation here.",
+      "text": "I think we've got ourselves a situation",
       "startSec": 16.66,
       "endSec": 18.19,
       "zh": "我想我们这儿有情况了。"
     },
     {
       "id": "englishpod-dialogue-0019-006",
-      "text": "Here.",
+      "text": "here.",
       "startSec": 18.22,
       "endSec": 18.32,
       "zh": "给。"
@@ -117,14 +117,14 @@
     },
     {
       "id": "englishpod-dialogue-0019-016",
-      "text": "You better not power.",
+      "text": "You better not pout,",
       "startSec": 64.14,
       "endSec": 65.08,
       "zh": "你最好别发火。"
     },
     {
       "id": "englishpod-dialogue-0019-017",
-      "text": "You better not cry.",
+      "text": "you better not cry.",
       "startSec": 65.14,
       "endSec": 66.06,
       "zh": "你最好别哭。"
@@ -138,14 +138,14 @@
     },
     {
       "id": "englishpod-dialogue-0019-019",
-      "text": "You have the right to an attorney.",
+      "text": "You have the right to an attorney;",
       "startSec": 69.28,
       "endSec": 70.24,
       "zh": "您有权请律师。"
     },
     {
       "id": "englishpod-dialogue-0019-020",
-      "text": "If you can't afford one, the state will appoint one for you.",
+      "text": "if you cannot afford one, the state will appoint",
       "startSec": 70.4,
       "endSec": 73.05,
       "zh": "如果您请不起律师，法庭将为您指派一位。"
@@ -159,7 +159,7 @@
     },
     {
       "id": "englishpod-dialogue-0019-022",
-      "text": "You can't take me to jail?",
+      "text": "You can't take me to jail!",
       "startSec": 75.22,
       "endSec": 77.44,
       "zh": "你不能把我送进监狱！"
@@ -173,21 +173,21 @@
     },
     {
       "id": "englishpod-dialogue-0019-024",
-      "text": "It's Christmas Eve.",
+      "text": "It's Christmas Eve!",
       "startSec": 79.5,
       "endSec": 80.54,
       "zh": "今天是平安夜。"
     },
     {
       "id": "englishpod-dialogue-0019-025",
-      "text": "I have presents to deliver.",
+      "text": "I have Presents to deliver!",
       "startSec": 80.88,
       "endSec": 82.24,
       "zh": "我还有礼物要送呢。"
     },
     {
       "id": "englishpod-dialogue-0019-026",
-      "text": "Roonhulf, Prancer, Dancer, good health!",
+      "text": "Rudolph! Prancer! Dancer! Get help!",
       "startSec": 82.64,
       "endSec": 85.66,
       "zh": "鲁道夫、欢腾、舞者，祝你们健康！"

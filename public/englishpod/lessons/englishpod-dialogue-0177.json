@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "f2776c54d14f4cee06a4ec6076445e512d7ab876ef867dc9fc24add0d3222817",
   "duration": 44.617,
-  "content": "EnglishPod.com\nI'm home!\nEveryone come here!\nI bought a Christmas tree!\nLook at this beautiful pine tree!\nWow, it's huge!\nAre you sure it will fit in the living room?\nAwesome!\nI'll go get the Christmas lights!\nOf course it will!\nHelp me put it in the living room!\nI found the lights!\nI got the Christmas ornaments!\nWe could also place these stockings next to the chimney.\nGreat idea!\nWhile we decorate the tree we can listen to some good old Christmas songs!",
+  "content": "EnglishPod.com\nI'm home!\nEveryone come here!\nI bought a Christmas tree!\nLook at this beautiful pine tree!\nWow, it's huge!\nAre you sure it will fit inthe living room?\nAwesome!\nI'll go getthe Christmas lights!\nOf course it will.\nHelp me put it in the living room.\nI found the lights!\nI got the Christmas ornaments!\nWe could also place these stockings next to the chimney.\nGreat idea!\nWhile we decorate the tree, we can listen to some good old Christmas songs!",
   "cues": [
     {
       "id": "englishpod-dialogue-0177-001",
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0177-007",
-      "text": "Are you sure it will fit in the living room?",
+      "text": "Are you sure it will fit inthe living room?",
       "startSec": 15.3,
       "endSec": 16.96,
       "zh": "你确定客厅放得下吗？"
@@ -68,21 +68,21 @@
     },
     {
       "id": "englishpod-dialogue-0177-009",
-      "text": "I'll go get the Christmas lights!",
+      "text": "I'll go getthe Christmas lights!",
       "startSec": 17.98,
       "endSec": 19.48,
       "zh": "我去拿圣诞彩灯！"
     },
     {
       "id": "englishpod-dialogue-0177-010",
-      "text": "Of course it will!",
+      "text": "Of course it will.",
       "startSec": 20.18,
       "endSec": 21.56,
       "zh": "当然放得下！"
     },
     {
       "id": "englishpod-dialogue-0177-011",
-      "text": "Help me put it in the living room!",
+      "text": "Help me put it in the living room.",
       "startSec": 21.7,
       "endSec": 23.58,
       "zh": "帮我把它搬到客厅！"
@@ -117,7 +117,7 @@
     },
     {
       "id": "englishpod-dialogue-0177-016",
-      "text": "While we decorate the tree we can listen to some good old Christmas songs!",
+      "text": "While we decorate the tree, we can listen to some good old Christmas songs!",
       "startSec": 33.01,
       "endSec": 37.51,
       "zh": "我们装饰圣诞树的时候，可以听一些经典圣诞歌曲！"

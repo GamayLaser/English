@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "4591cb68ac6bc1c395c97a3a156bdb10f6c25eadf1239dc92d64fa69757c3e25",
   "duration": 54.57,
-  "content": "EnglishPod.com.\nWe've been going around in circles for the past hour.\nWill you just please stop?\nMeek route.\nYeah, whatever.\nI told you we should buy that GPS that was on sale.\nBut would you listen to me?\nNo, this is so typical.\nFine.\nI'll ask this guy for directions if it will shut your trap.\nExcuse me, sir.\nCan you tell me how to get to St. Mary's Church?\nSure, go down Park Road, turn left, go up as far as the set of traffic lights and turn left.\nThe place you're looking for is the second building on the right.\nThanks.\nSee, was that hard?\nIf you would only listen to me more often, you would be better off.",
+  "content": "EnglishPod.com.\nWe have been going around in circles for the past hour!\nWill you just please stop\nMeek route.\nYeah, whatever.\nI told you we should buy that GPS that was on sale,\nbut would you listen to me?\nNo! This is so typical.\nFine!\nI'll ask this guy for directions if it will shut your trap!\nExcuse me, sir.\nCan you tell me how to get to Saint Mary's Church?\nSure! Go down Park Road. turn left, go up as far as the set of traffic lights and turn left.\nThe place you are looking for is the second building on the right.\nThanks!\nSee? Was that hard?\nIf you would only listen to me more often, you would be better off.",
   "cues": [
     {
       "id": "englishpod-dialogue-0202-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0202-002",
-      "text": "We've been going around in circles for the past hour.",
+      "text": "We have been going around in circles for the past hour!",
       "startSec": 5.9,
       "endSec": 8.38,
       "zh": "我们过去一个小时一直在原地打转。"
     },
     {
       "id": "englishpod-dialogue-0202-003",
-      "text": "Will you just please stop?",
+      "text": "Will you just please stop",
       "startSec": 8.46,
       "endSec": 9.93,
       "zh": "你能不能停下来？"
@@ -47,35 +47,35 @@
     },
     {
       "id": "englishpod-dialogue-0202-006",
-      "text": "I told you we should buy that GPS that was on sale.",
+      "text": "I told you we should buy that GPS that was on sale,",
       "startSec": 11.76,
       "endSec": 14.3,
       "zh": "我告诉过你我们应该买那个打折的GPS。"
     },
     {
       "id": "englishpod-dialogue-0202-007",
-      "text": "But would you listen to me?",
+      "text": "but would you listen to me?",
       "startSec": 14.52,
       "endSec": 15.6,
       "zh": "可你听我的吗？"
     },
     {
       "id": "englishpod-dialogue-0202-008",
-      "text": "No, this is so typical.",
+      "text": "No! This is so typical.",
       "startSec": 15.74,
       "endSec": 17.44,
       "zh": "不，你总是这样。"
     },
     {
       "id": "englishpod-dialogue-0202-009",
-      "text": "Fine.",
+      "text": "Fine!",
       "startSec": 17.94,
       "endSec": 18.54,
       "zh": "行。"
     },
     {
       "id": "englishpod-dialogue-0202-010",
-      "text": "I'll ask this guy for directions if it will shut your trap.",
+      "text": "I'll ask this guy for directions if it will shut your trap!",
       "startSec": 19.02,
       "endSec": 21.94,
       "zh": "我去问这个人路，这样能让你闭嘴。"
@@ -89,35 +89,35 @@
     },
     {
       "id": "englishpod-dialogue-0202-012",
-      "text": "Can you tell me how to get to St. Mary's Church?",
+      "text": "Can you tell me how to get to Saint Mary's Church?",
       "startSec": 23.64,
       "endSec": 26.26,
       "zh": "你能告诉我怎么去圣玛丽教堂吗？"
     },
     {
       "id": "englishpod-dialogue-0202-013",
-      "text": "Sure, go down Park Road, turn left, go up as far as the set of traffic lights and turn left.",
+      "text": "Sure! Go down Park Road. turn left, go up as far as the set of traffic lights and turn left.",
       "startSec": 26.8,
       "endSec": 35.64,
       "zh": "当然，沿着公园路走，左转，一直走到红绿灯处再左转。"
     },
     {
       "id": "englishpod-dialogue-0202-014",
-      "text": "The place you're looking for is the second building on the right.",
+      "text": "The place you are looking for is the second building on the right.",
       "startSec": 35.84,
       "endSec": 39.3,
       "zh": "你要找的地方是右边第二栋楼。"
     },
     {
       "id": "englishpod-dialogue-0202-015",
-      "text": "Thanks.",
+      "text": "Thanks!",
       "startSec": 39.68,
       "endSec": 40.38,
       "zh": "谢谢。"
     },
     {
       "id": "englishpod-dialogue-0202-016",
-      "text": "See, was that hard?",
+      "text": "See? Was that hard?",
       "startSec": 41.08,
       "endSec": 42.62,
       "zh": "看，这难吗？"

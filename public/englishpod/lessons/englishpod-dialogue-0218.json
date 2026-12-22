@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "6ff09f8415f0b14a9b95e5f5dd059b1b6c917717df60d06f5affa82591f7a795",
   "duration": 130.09,
-  "content": "EnglishPod.com\nJoanne, let's not make this divorce any more acrimonious than it already is, okay?\nLet's just get down to business and start dividing this stuff up fairly so we can go our separate ways, alright?\nFine with me.\nI just want to get this over with.\nIt's important we make a clean break.\nI should have signed a prenup.\nWhat was that?\nNothing!\nAnyway, you're right.\nThere's no reason this has to be nasty.\nMy lawyer tells me that you've accepted our alimony proposal and the division of property.\nas well as the custody agreement.\nI keep the cat and you get the dog, so that's done.\nFinally.\nWell, let's not go there, Joanne.\nOkay, so let's start with the record collection.\nI'll take the albums I contributed, and you can have your cheesy disco albums back.\nFine, but I'm keeping the antique gramophone as my grandfather gave it to me.\nI believe that was a wedding present to both of us, Joanne, and you hardly ever use it.\nHe's my grandfather, and he never really liked you anyway.\nWhatever!\nAlright, I'll concede the silly gramophone if you agree that I get the silver tea set.\nHow typical!\nWhen are you ever going to use a silver tea set?\nFine, I don't want to drag this out any more than necessary.\nWhat's next?\nWhat about these old photographs?\nWhich ones?\nLet me have a look.\nOh well, look at that.\nThat brings back memories.\nRemember that?\nOur trip to Italy, I remember that day.\nWe were going to visit the Trevi Fountain, and we got caught in the rain.\nAnd he looked so adorable with your hair all wet.\nI did take a picture of you standing there in that little alley, smiling and laughing in the rain.\nOh, we really did have fun back then, didn't we?\nOh, Joanne,\nare we making a big mistake?\nI know our relationship has been on the rocks for some time, but are you sure we can't reconcile and try again?\nI still love you.\nOh, Jeff, I love you too!\nI'm so glad we didn't have to decide who keeps the motorcycle.\nThe motorcycle?\nBut that's mine!",
+  "content": "EnglishPod.com\nJoanne, let's not make this divorce any more acrimonious than it already is, okay?\nLet's just get down to business and start dividing this stuff up fairly, so we can go our separate ways, alright?\nFine with me.\nI just want to get this over with.\nIt's important we make a clean break.\nI should have signed a pre-nup.\nWhat was that?\nNothing!\nAnyway, you're right,\nthere's no reason this has to be nasty.\nMy lawyer tells me you've accepted our alimony proposal and the division of property,\nas well as the custody agreement-\nI keep the cat and you get the dog. So that's done....\nFinally.\nLet's not go there, Joanne!\nOk, so let's start with the record collection,\nI'll take the albums I contributed and you can have your cheesy disco albums back.\nFine, but I'm keeping the antique gramophone as my grandfather gave it to me.\nI believe that was a wedding present to both of us, Joanne. And you hardly ever use it!\nHe's my grandfather, and he never really liked you anyway!\nWhatever!\nAlright, I'll concede the silly gramophone, if you'll agree that I get the silver tea set.\nHow typical,\nwhen are you ever going to use a silver tea set?\nFine! I don't want to drag this out any longer than necessary.\nWhat's next?\nWhat about these old photographs?\nWhich ones?\nLet me have a look.\nWow, look at that!\nThat brings back memories....\nRemember that?\nOur trip to Italy! I remember that day.\nWe were going to visit the Trevi fountain, and we got caught in the rain.... ...\nAnd you looked so adorable with your hair all wet.\nI had to take a picture of you standing there in that little alley, smiling and laughing in the rain....\nOh, we really did have fun back then didn't we?\nOh, Joanne,\nare we making a big mistake?\nI know our relationship has been on the rocks for sometime but are you sure we can't reconcile and try again?\nI still love you.\nOh Jeff! Ilove you too!\nI'm so glad we didn't have to decide who keeps the motorcycle.\nThe motorcycle?\nBut that's mine!",
   "cues": [
     {
       "id": "englishpod-dialogue-0218-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0218-003",
-      "text": "Let's just get down to business and start dividing this stuff up fairly so we can go our separate ways, alright?",
+      "text": "Let's just get down to business and start dividing this stuff up fairly, so we can go our separate ways, alright?",
       "startSec": 11.05,
       "endSec": 15.75,
       "zh": "我们就直接谈正事，开始公平地分东西，然后各走各的路，行吗？"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0218-007",
-      "text": "I should have signed a prenup.",
+      "text": "I should have signed a pre-nup.",
       "startSec": 21.13,
       "endSec": 22.91,
       "zh": "我当初就该签婚前协议。"
@@ -75,35 +75,35 @@
     },
     {
       "id": "englishpod-dialogue-0218-010",
-      "text": "Anyway, you're right.",
+      "text": "Anyway, you're right,",
       "startSec": 25.05,
       "endSec": 26.1,
       "zh": "总之，你说得对。"
     },
     {
       "id": "englishpod-dialogue-0218-011",
-      "text": "There's no reason this has to be nasty.",
+      "text": "there's no reason this has to be nasty.",
       "startSec": 26.13,
       "endSec": 27.71,
       "zh": "没必要把这事搞得很不愉快。"
     },
     {
       "id": "englishpod-dialogue-0218-012",
-      "text": "My lawyer tells me that you've accepted our alimony proposal and the division of property.",
+      "text": "My lawyer tells me you've accepted our alimony proposal and the division of property,",
       "startSec": 28.09,
       "endSec": 32.21,
       "zh": "我的律师告诉我，你已经接受了我们的赡养费方案和财产分割方案。"
     },
     {
       "id": "englishpod-dialogue-0218-013",
-      "text": "as well as the custody agreement.",
+      "text": "as well as the custody agreement-",
       "startSec": 32.39,
       "endSec": 33.99,
       "zh": "还有监护权协议。"
     },
     {
       "id": "englishpod-dialogue-0218-014",
-      "text": "I keep the cat and you get the dog, so that's done.",
+      "text": "I keep the cat and you get the dog. So that's done....",
       "startSec": 34.31,
       "endSec": 37.15,
       "zh": "我养猫，你养狗，这事就这么定了。"
@@ -117,21 +117,21 @@
     },
     {
       "id": "englishpod-dialogue-0218-016",
-      "text": "Well, let's not go there, Joanne.",
+      "text": "Let's not go there, Joanne!",
       "startSec": 38.91,
       "endSec": 40.61,
       "zh": "好了，我们别说这个了，乔安妮。"
     },
     {
       "id": "englishpod-dialogue-0218-017",
-      "text": "Okay, so let's start with the record collection.",
+      "text": "Ok, so let's start with the record collection,",
       "startSec": 41.19,
       "endSec": 43.61,
       "zh": "好，那我们从唱片收藏开始吧。"
     },
     {
       "id": "englishpod-dialogue-0218-018",
-      "text": "I'll take the albums I contributed, and you can have your cheesy disco albums back.",
+      "text": "I'll take the albums I contributed and you can have your cheesy disco albums back.",
       "startSec": 44.17,
       "endSec": 48.57,
       "zh": "我拿我带来的那些专辑，你可以把你的那些俗气的迪斯科专辑拿回去。"
@@ -145,14 +145,14 @@
     },
     {
       "id": "englishpod-dialogue-0218-020",
-      "text": "I believe that was a wedding present to both of us, Joanne, and you hardly ever use it.",
+      "text": "I believe that was a wedding present to both of us, Joanne. And you hardly ever use it!",
       "startSec": 53.31,
       "endSec": 58.23,
       "zh": "我记得那是送给我们俩的结婚礼物，乔安妮，而且你几乎没用过。"
     },
     {
       "id": "englishpod-dialogue-0218-021",
-      "text": "He's my grandfather, and he never really liked you anyway.",
+      "text": "He's my grandfather, and he never really liked you anyway!",
       "startSec": 58.29,
       "endSec": 61.75,
       "zh": "他是我祖父，而且他本来就不怎么喜欢你。"
@@ -166,28 +166,28 @@
     },
     {
       "id": "englishpod-dialogue-0218-023",
-      "text": "Alright, I'll concede the silly gramophone if you agree that I get the silver tea set.",
+      "text": "Alright, I'll concede the silly gramophone, if you'll agree that I get the silver tea set.",
       "startSec": 63.37,
       "endSec": 67.85,
       "zh": "好吧，如果你同意我拿那套银茶具，我就让出那台可笑的留声机。"
     },
     {
       "id": "englishpod-dialogue-0218-024",
-      "text": "How typical!",
+      "text": "How typical,",
       "startSec": 67.95,
       "endSec": 68.79,
       "zh": "真典型！"
     },
     {
       "id": "englishpod-dialogue-0218-025",
-      "text": "When are you ever going to use a silver tea set?",
+      "text": "when are you ever going to use a silver tea set?",
       "startSec": 69.15,
       "endSec": 71.69,
       "zh": "你什么时候会用得上一套银茶具？"
     },
     {
       "id": "englishpod-dialogue-0218-026",
-      "text": "Fine, I don't want to drag this out any more than necessary.",
+      "text": "Fine! I don't want to drag this out any longer than necessary.",
       "startSec": 72.07,
       "endSec": 75.03,
       "zh": "行，我不想再拖下去了。"
@@ -222,14 +222,14 @@
     },
     {
       "id": "englishpod-dialogue-0218-031",
-      "text": "Oh well, look at that.",
+      "text": "Wow, look at that!",
       "startSec": 82.51,
       "endSec": 83.57,
       "zh": "哦，看这个。"
     },
     {
       "id": "englishpod-dialogue-0218-032",
-      "text": "That brings back memories.",
+      "text": "That brings back memories....",
       "startSec": 84.39,
       "endSec": 85.73,
       "zh": "这勾起了回忆。"
@@ -243,35 +243,35 @@
     },
     {
       "id": "englishpod-dialogue-0218-034",
-      "text": "Our trip to Italy, I remember that day.",
+      "text": "Our trip to Italy! I remember that day.",
       "startSec": 88.33,
       "endSec": 91.01,
       "zh": "我们的意大利之旅，我记得那天。"
     },
     {
       "id": "englishpod-dialogue-0218-035",
-      "text": "We were going to visit the Trevi Fountain, and we got caught in the rain.",
+      "text": "We were going to visit the Trevi fountain, and we got caught in the rain.... ...",
       "startSec": 91.26,
       "endSec": 94.78,
       "zh": "我们本来要去参观特雷维喷泉，结果淋了雨。"
     },
     {
       "id": "englishpod-dialogue-0218-036",
-      "text": "And he looked so adorable with your hair all wet.",
+      "text": "And you looked so adorable with your hair all wet.",
       "startSec": 94.84,
       "endSec": 97.46,
       "zh": "你头发全湿了，看起来可爱极了。"
     },
     {
       "id": "englishpod-dialogue-0218-037",
-      "text": "I did take a picture of you standing there in that little alley, smiling and laughing in the rain.",
+      "text": "I had to take a picture of you standing there in that little alley, smiling and laughing in the rain....",
       "startSec": 98.12,
       "endSec": 102.86,
       "zh": "我确实拍了一张你站在那条小巷里的照片，你在雨中笑着。"
     },
     {
       "id": "englishpod-dialogue-0218-038",
-      "text": "Oh, we really did have fun back then, didn't we?",
+      "text": "Oh, we really did have fun back then didn't we?",
       "startSec": 103.26,
       "endSec": 105.98,
       "zh": "哦，我们那时候真的很开心，不是吗？"
@@ -292,7 +292,7 @@
     },
     {
       "id": "englishpod-dialogue-0218-041",
-      "text": "I know our relationship has been on the rocks for some time, but are you sure we can't reconcile and try again?",
+      "text": "I know our relationship has been on the rocks for sometime but are you sure we can't reconcile and try again?",
       "startSec": 110.25,
       "endSec": 115.63,
       "zh": "我知道我们的关系已经岌岌可危一段时间了，但你确定我们不能和好再试一次吗？"
@@ -306,7 +306,7 @@
     },
     {
       "id": "englishpod-dialogue-0218-043",
-      "text": "Oh, Jeff, I love you too!",
+      "text": "Oh Jeff! Ilove you too!",
       "startSec": 117.45,
       "endSec": 119.31,
       "zh": "哦，杰夫，我也爱你！"

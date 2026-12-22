@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "e76f96ffe55576e04ce5fce03fcd10291c2e7ba1c2b01c36e00117ce2bb00eff",
   "duration": 84.663,
-  "content": "EnglishPod.com Hey\nJohn, I haven't seen you in ages.\nWhat's new?\nWhat have you been up to?\nPete, nice to see you.\nWell, on top of the norm, you know, life and kids and work, I've actually gotten into doing some trading.\nTrading?\nYou big guy?\nWhat are you trading?\nCurrencies.\nCurrencies?\nAs in euros, dollars, pounds and rupees?\nIt's called Forex, foreign exchange.\nThe great thing about it is that I don't have to invest a huge amount.\nI put in a margin deposit and then I can buy and sell up to a hundred times that much.\nI don't understand.\nYou're buying and selling money?\nYou got it.\nJust last night I made 150 US dollars.\nLast night?\nYeah, it's a 24 hour market.\nI'd bought some rem and be earlier at a low asking price, but last night it appreciated drastically.\nSo I made a split second decision and sold all of my R&B at an amazing bid.\nI've also done some trading with Swiss francs and Australian dollars and Hong Kong dollars.\nI've made some good profits, but I've also suffered some losses.\nDepends on a lot of factors, just like any other market.\nIn total, I've made about 500 US dollars in the past few months.\nYou're kidding!\nI'm on.\nWhere do I sign up?",
+  "content": "EnglishPod.com Hey\nJohn! I haven't seen you in ages!\nWhat's new?\nWhat have you been up to?\nPete! Nice to see you.\nWell, on top the norm, you know, wife and kids and work, I've actually gotten into doing some trading.\nTrading?\nYou, big guy?\nWhat are you trading?\nCurrencies.\nCurrencies?\nAs in Euros, Dollars, Pounds and Rupees?\nIt's called Forex. Foreign Exchange.\nThe great thing about it is that I don't have to invest a huge amount.\nI put in a margin deposit and then I can buy and sell up to 100 times that much!\nI don't understand.\nYou're buying and selling money?\nYou got it!\nJust last night I made USD 150!\nLast night?\nYeah! It's a 24 hour market!\nI had bought some RMB earlier at a low asking price but last night it appreciated drastically\nso I made a split second decision and sold all my RMB at an amazing bid!\nI've also done some trading with CHF and AUD and HKD.\nI've made some good profits but I've also suffered some losses. It\ndepends on a lot of factors just like any other market.\nIn total I've made about USD 500 in the past few months.\nYou're kidding!\nI'm on!\nWhere do I sign up?",
   "cues": [
     {
       "id": "englishpod-dialogue-0233-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0233-002",
-      "text": "John, I haven't seen you in ages.",
+      "text": "John! I haven't seen you in ages!",
       "startSec": 6.13,
       "endSec": 8.19,
       "zh": "约翰，好久不见。"
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0233-005",
-      "text": "Pete, nice to see you.",
+      "text": "Pete! Nice to see you.",
       "startSec": 11.17,
       "endSec": 12.81,
       "zh": "皮特，见到你真好。"
     },
     {
       "id": "englishpod-dialogue-0233-006",
-      "text": "Well, on top of the norm, you know, life and kids and work, I've actually gotten into doing some trading.",
+      "text": "Well, on top the norm, you know, wife and kids and work, I've actually gotten into doing some trading.",
       "startSec": 13.15,
       "endSec": 19.37,
       "zh": "嗯，除了日常的生活、孩子和工作，我其实开始做一些交易了。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0233-008",
-      "text": "You big guy?",
+      "text": "You, big guy?",
       "startSec": 20.97,
       "endSec": 21.95,
       "zh": "你？大块头？"
@@ -89,14 +89,14 @@
     },
     {
       "id": "englishpod-dialogue-0233-012",
-      "text": "As in euros, dollars, pounds and rupees?",
+      "text": "As in Euros, Dollars, Pounds and Rupees?",
       "startSec": 25.73,
       "endSec": 28.67,
       "zh": "像欧元、美元、英镑和卢比？"
     },
     {
       "id": "englishpod-dialogue-0233-013",
-      "text": "It's called Forex, foreign exchange.",
+      "text": "It's called Forex. Foreign Exchange.",
       "startSec": 29.09,
       "endSec": 31.45,
       "zh": "这叫外汇，foreign exchange。"
@@ -110,7 +110,7 @@
     },
     {
       "id": "englishpod-dialogue-0233-015",
-      "text": "I put in a margin deposit and then I can buy and sell up to a hundred times that much.",
+      "text": "I put in a margin deposit and then I can buy and sell up to 100 times that much!",
       "startSec": 36.01,
       "endSec": 40.51,
       "zh": "我存入一笔保证金，然后就可以买卖高达一百倍的金额。"
@@ -131,14 +131,14 @@
     },
     {
       "id": "englishpod-dialogue-0233-018",
-      "text": "You got it.",
+      "text": "You got it!",
       "startSec": 44.27,
       "endSec": 45.09,
       "zh": "你说对了。"
     },
     {
       "id": "englishpod-dialogue-0233-019",
-      "text": "Just last night I made 150 US dollars.",
+      "text": "Just last night I made USD 150!",
       "startSec": 45.37,
       "endSec": 48.01,
       "zh": "就在昨晚我赚了150美元。"
@@ -152,49 +152,49 @@
     },
     {
       "id": "englishpod-dialogue-0233-021",
-      "text": "Yeah, it's a 24 hour market.",
+      "text": "Yeah! It's a 24 hour market!",
       "startSec": 49.49,
       "endSec": 51.33,
       "zh": "对，这是个24小时市场。"
     },
     {
       "id": "englishpod-dialogue-0233-022",
-      "text": "I'd bought some rem and be earlier at a low asking price, but last night it appreciated drastically.",
+      "text": "I had bought some RMB earlier at a low asking price but last night it appreciated drastically",
       "startSec": 51.66,
       "endSec": 56.88,
       "zh": "我早前以较低的卖价买入了一些人民币，但昨晚它大幅升值。"
     },
     {
       "id": "englishpod-dialogue-0233-023",
-      "text": "So I made a split second decision and sold all of my R&B at an amazing bid.",
+      "text": "so I made a split second decision and sold all my RMB at an amazing bid!",
       "startSec": 57.32,
       "endSec": 62.08,
       "zh": "所以我瞬间做了决定，以一个很好的买价卖掉了所有的人民币。"
     },
     {
       "id": "englishpod-dialogue-0233-024",
-      "text": "I've also done some trading with Swiss francs and Australian dollars and Hong Kong dollars.",
+      "text": "I've also done some trading with CHF and AUD and HKD.",
       "startSec": 62.58,
       "endSec": 66.96,
       "zh": "我还交易过瑞士法郎、澳元和港币。"
     },
     {
       "id": "englishpod-dialogue-0233-025",
-      "text": "I've made some good profits, but I've also suffered some losses.",
+      "text": "I've made some good profits but I've also suffered some losses. It",
       "startSec": 67.44,
       "endSec": 70.1,
       "zh": "我赚了一些不错的利润，但也遭受了一些损失。"
     },
     {
       "id": "englishpod-dialogue-0233-026",
-      "text": "Depends on a lot of factors, just like any other market.",
+      "text": "depends on a lot of factors just like any other market.",
       "startSec": 70.56,
       "endSec": 73.26,
       "zh": "这取决于很多因素，就像其他任何市场一样。"
     },
     {
       "id": "englishpod-dialogue-0233-027",
-      "text": "In total, I've made about 500 US dollars in the past few months.",
+      "text": "In total I've made about USD 500 in the past few months.",
       "startSec": 73.74,
       "endSec": 77.2,
       "zh": "总的来说，过去几个月我赚了大约500美元。"
@@ -208,7 +208,7 @@
     },
     {
       "id": "englishpod-dialogue-0233-029",
-      "text": "I'm on.",
+      "text": "I'm on!",
       "startSec": 78.66,
       "endSec": 79.26,
       "zh": "我加入。"

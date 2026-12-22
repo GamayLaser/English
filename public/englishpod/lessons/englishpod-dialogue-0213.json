@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "df3740d900023576dc1bbee3b88a10d55e5729bb61c77191808dd4e27d469b90",
   "duration": 63.739,
-  "content": "EnglishPod.com Hi\nDaniel.\nHow are you holding up?\nI'm greatly sorry for your loss.\nThank you.\nI'm doing much better.\nI've begun organizing everything for the funeral.\nHow's that going?\nIt's a lot harder than I imagine.\nThere are many things that you have to arrange.\nI booked a time and date with the funeral home, but I still have a lot of things to do.\nHave you bought a burial plot and a casket?\nNo.\nWendy's being cremated.\nShe was talked about how she didn't want to be buried.\nI already chose a cremation urn and we plan to spread the ashes in the ocean.\nI see.\nThat sounds like something she would have really liked.\nI'm sure the memorial service will be tasteful.\nYou're doing a great job.\nThanks.\nIt hasn't been easy, but luckily we have life insurance and Wendy left behind a detailed will that will sort out any other legal matters.",
+  "content": "EnglishPod.com Hi\nDaniel,\nhow are you holding up?\nI am greatly sorry for your loss.\nThank you.\nI'm doing much better.\nI've begun organizing everything for the funeral.\nHow's that going?\nIt's a lot harder than I imagined.\nThere are many things that you have to to arrange.\nI booked a time and date with the funeral home, but I still have a lot of things to do.\nHave you bought a burial plot and a casket?\nNo.\nWendy is being cremated.\nShe always talked about how she didn't want to be buried.\nI already chose a cremation urn and we plan to spread the ashes in the ocean.\nI see,\nthat sounds like something she would have really liked.\nI am sure the memorial service will be tasteful.\nYou are doing a great job.\nThanks,\nit hasn't been easy, but luckily we have life insurance and Wendy left behind a detailed will that will sort out any other legal matters.",
   "cues": [
     {
       "id": "englishpod-dialogue-0213-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0213-002",
-      "text": "Daniel.",
+      "text": "Daniel,",
       "startSec": 8.18,
       "endSec": 8.64,
       "zh": "丹尼尔。"
     },
     {
       "id": "englishpod-dialogue-0213-003",
-      "text": "How are you holding up?",
+      "text": "how are you holding up?",
       "startSec": 8.92,
       "endSec": 9.98,
       "zh": "你还好吗？"
     },
     {
       "id": "englishpod-dialogue-0213-004",
-      "text": "I'm greatly sorry for your loss.",
+      "text": "I am greatly sorry for your loss.",
       "startSec": 10.36,
       "endSec": 11.92,
       "zh": "对你的损失我深表遗憾。"
@@ -68,14 +68,14 @@
     },
     {
       "id": "englishpod-dialogue-0213-009",
-      "text": "It's a lot harder than I imagine.",
+      "text": "It's a lot harder than I imagined.",
       "startSec": 18.63,
       "endSec": 20.25,
       "zh": "比我想象的要难得多。"
     },
     {
       "id": "englishpod-dialogue-0213-010",
-      "text": "There are many things that you have to arrange.",
+      "text": "There are many things that you have to to arrange.",
       "startSec": 20.81,
       "endSec": 22.57,
       "zh": "有很多事情需要安排。"
@@ -103,14 +103,14 @@
     },
     {
       "id": "englishpod-dialogue-0213-014",
-      "text": "Wendy's being cremated.",
+      "text": "Wendy is being cremated.",
       "startSec": 31.47,
       "endSec": 32.81,
       "zh": "温迪要火化。"
     },
     {
       "id": "englishpod-dialogue-0213-015",
-      "text": "She was talked about how she didn't want to be buried.",
+      "text": "She always talked about how she didn't want to be buried.",
       "startSec": 33.36,
       "endSec": 35.8,
       "zh": "她之前说过不想土葬。"
@@ -124,42 +124,42 @@
     },
     {
       "id": "englishpod-dialogue-0213-017",
-      "text": "I see.",
+      "text": "I see,",
       "startSec": 40.92,
       "endSec": 41.58,
       "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0213-018",
-      "text": "That sounds like something she would have really liked.",
+      "text": "that sounds like something she would have really liked.",
       "startSec": 42.04,
       "endSec": 44.1,
       "zh": "听起来她会很喜欢的。"
     },
     {
       "id": "englishpod-dialogue-0213-019",
-      "text": "I'm sure the memorial service will be tasteful.",
+      "text": "I am sure the memorial service will be tasteful.",
       "startSec": 44.46,
       "endSec": 46.58,
       "zh": "我相信追悼会一定会办得很得体。"
     },
     {
       "id": "englishpod-dialogue-0213-020",
-      "text": "You're doing a great job.",
+      "text": "You are doing a great job.",
       "startSec": 46.8,
       "endSec": 47.9,
       "zh": "你做得很好。"
     },
     {
       "id": "englishpod-dialogue-0213-021",
-      "text": "Thanks.",
+      "text": "Thanks,",
       "startSec": 48.56,
       "endSec": 49.18,
       "zh": "谢谢。"
     },
     {
       "id": "englishpod-dialogue-0213-022",
-      "text": "It hasn't been easy, but luckily we have life insurance and Wendy left behind a detailed will that will sort out any other legal matters.",
+      "text": "it hasn't been easy, but luckily we have life insurance and Wendy left behind a detailed will that will sort out any other legal matters.",
       "startSec": 49.82,
       "endSec": 56.96,
       "zh": "这并不容易，但幸运的是我们有寿险，而且温迪留下了一份详细的遗嘱，其他法律事务都能处理好。"

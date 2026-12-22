@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "dc39ad282b801dfdcbe7ad6b8b712190786b64781e0cae9cf895de12eb042ad4",
   "duration": 70.452,
-  "content": "EnglishPod.com.\nThis is the operator, how may I help you?\nYes, I would like to make a collect call.\nOkay sir, please dial the number.\nNow please state your name.\nTommy.\nPlease wait a moment.\nOh, you have a collect call from Tommy.\nWould you like to accept the charges?\nYes, of course.\nDad?\nYeah Tommy, what happened?\nAre you okay?\nYeah dad, everything is okay.\nI'm calling you because I want to know if it's okay for me to go to my friend's house today after school.\nYeah, sure.\nNo problem.\nYou scared me to death.\nI've told you to make a collect call in case of an emergency only.\nWhy didn't you call me from your mobile phone?\nI\nalso didn't have 25 cents for the payphone.\nSorry, Dad.",
+  "content": "EnglishPod.com.\nThis is the operator, how may I help you?\nYes, I would like to make a collect call.\nOk sir, please dial the number.\nNow please state your name.\nTommy.\nPlease wait a moment.\nHello, you have a collect call from Tommy.\nWould you like to accept the charges?\nYes of course.\nDad?\nYeah Tommy, what happened\nare you ok?\nYeah dad everything is ok.\nI'm calling you because I want to know if it's ok for me to go to my friend's house today after school.\nYeah sure\nno problem.\nYou scared me to death!\nI've told you to make a collect call in case of an emergency only!\nWhy didn't you call me from your mobile phone?\nI\nalso didn't have twenty five cents N forthe payphone.\nSorry dad.",
   "cues": [
     {
       "id": "englishpod-dialogue-0314-001",
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0314-004",
-      "text": "Okay sir, please dial the number.",
+      "text": "Ok sir, please dial the number.",
       "startSec": 17.0,
       "endSec": 19.0,
       "zh": "好的，先生，请拨号码。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0314-008",
-      "text": "Oh, you have a collect call from Tommy.",
+      "text": "Hello, you have a collect call from Tommy.",
       "startSec": 36.63,
       "endSec": 38.99,
       "zh": "哦，您有一个来自汤米的对方付费电话。"
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0314-010",
-      "text": "Yes, of course.",
+      "text": "Yes of course.",
       "startSec": 41.45,
       "endSec": 42.23,
       "zh": "是的，当然。"
@@ -89,56 +89,56 @@
     },
     {
       "id": "englishpod-dialogue-0314-012",
-      "text": "Yeah Tommy, what happened?",
+      "text": "Yeah Tommy, what happened",
       "startSec": 43.53,
       "endSec": 44.72,
       "zh": "汤米，怎么了？"
     },
     {
       "id": "englishpod-dialogue-0314-013",
-      "text": "Are you okay?",
+      "text": "are you ok?",
       "startSec": 44.75,
       "endSec": 45.27,
       "zh": "你没事吧？"
     },
     {
       "id": "englishpod-dialogue-0314-014",
-      "text": "Yeah dad, everything is okay.",
+      "text": "Yeah dad everything is ok.",
       "startSec": 45.55,
       "endSec": 47.0,
       "zh": "没事，爸爸，一切都好。"
     },
     {
       "id": "englishpod-dialogue-0314-015",
-      "text": "I'm calling you because I want to know if it's okay for me to go to my friend's house today after school.",
+      "text": "I'm calling you because I want to know if it's ok for me to go to my friend's house today after school.",
       "startSec": 47.03,
       "endSec": 51.55,
       "zh": "我打电话是想问您，今天放学后我能不能去朋友家。"
     },
     {
       "id": "englishpod-dialogue-0314-016",
-      "text": "Yeah, sure.",
+      "text": "Yeah sure",
       "startSec": 51.58,
       "endSec": 52.66,
       "zh": "可以，当然。"
     },
     {
       "id": "englishpod-dialogue-0314-017",
-      "text": "No problem.",
+      "text": "no problem.",
       "startSec": 52.84,
       "endSec": 53.64,
       "zh": "没问题。"
     },
     {
       "id": "englishpod-dialogue-0314-018",
-      "text": "You scared me to death.",
+      "text": "You scared me to death!",
       "startSec": 54.1,
       "endSec": 55.32,
       "zh": "你吓死我了。"
     },
     {
       "id": "englishpod-dialogue-0314-019",
-      "text": "I've told you to make a collect call in case of an emergency only.",
+      "text": "I've told you to make a collect call in case of an emergency only!",
       "startSec": 55.46,
       "endSec": 58.94,
       "zh": "我告诉过你，只有在紧急情况下才能打对方付费电话。"
@@ -159,14 +159,14 @@
     },
     {
       "id": "englishpod-dialogue-0314-022",
-      "text": "also didn't have 25 cents for the payphone.",
+      "text": "also didn't have twenty five cents N forthe payphone.",
       "startSec": 62.34,
       "endSec": 64.52,
       "zh": "也没有25美分打公用电话。"
     },
     {
       "id": "englishpod-dialogue-0314-023",
-      "text": "Sorry, Dad.",
+      "text": "Sorry dad.",
       "startSec": 64.62,
       "endSec": 65.38,
       "zh": "对不起，爸爸。"

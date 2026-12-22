@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "e83918ca3f19d68eed9e244cfb49db40b924eb85d9c8ce8f9fe5aa06940163e4",
   "duration": 51.252,
-  "content": "EnglishPod.com\nHey Joe, where have you been these past few days?\nI've been busy with the first aid course that I started about a week ago at the Red Cross.\nCool!\nI've always wanted to do something like that.\nHave you learnt anything useful?\nFor sure.\nI mean, we learned how to apply pressure to stop bleeding, how to check for a pulse, and even how to apply CPR.\nHave you treated any real emergencies?\nWell, they took us along with some paramedics.\nThere was this guy who fell off his motorcycle and suffered a concussion as well as a couple of compound fractures.\nHis wounds were pretty serious, so they had to rush him to the hospital.\nIt was intense.\nI can imagine.\nI tend to faint when I see blood, so I think I won't be taking up a course like that anytime soon.",
+  "content": "EnglishPod.com\nHey Joe! Where have you been these past few days?\nI've been busy with a first aid course that I started about a week ago at the Red Cross.\nCool!\nI've always wanted to do something like that!\nHave you learned anything useful?\nFor sure!\nI mean we've learned how to apply pressure to stop bleeding, how to check for a pulse, and even how to apply CPR!\nHave you treated any real emergencies?\nWell, they took us along with some paramedics.\nThere was this guy who fell off his motorcycle and suffered a concussion as well as a couple of compound fractures.\nHis wounds were pretty serious so they had to rush him to the hospital.\nIt was intense!\nI can imagine!\nI tend to faint when I see blood, so I think I won't be taking up a course like that anytime soon!",
   "cues": [
     {
       "id": "englishpod-dialogue-0199-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0199-002",
-      "text": "Hey Joe, where have you been these past few days?",
+      "text": "Hey Joe! Where have you been these past few days?",
       "startSec": 5.39,
       "endSec": 8.63,
       "zh": "嘿，乔，你这几天去哪儿了？"
     },
     {
       "id": "englishpod-dialogue-0199-003",
-      "text": "I've been busy with the first aid course that I started about a week ago at the Red Cross.",
+      "text": "I've been busy with a first aid course that I started about a week ago at the Red Cross.",
       "startSec": 8.79,
       "endSec": 12.73,
       "zh": "我一直在忙急救课程，大约一周前在红十字会开始上的。"
@@ -40,28 +40,28 @@
     },
     {
       "id": "englishpod-dialogue-0199-005",
-      "text": "I've always wanted to do something like that.",
+      "text": "I've always wanted to do something like that!",
       "startSec": 13.77,
       "endSec": 15.91,
       "zh": "我一直想做那样的事情。"
     },
     {
       "id": "englishpod-dialogue-0199-006",
-      "text": "Have you learnt anything useful?",
+      "text": "Have you learned anything useful?",
       "startSec": 16.11,
       "endSec": 17.27,
       "zh": "你学到什么有用的东西了吗？"
     },
     {
       "id": "englishpod-dialogue-0199-007",
-      "text": "For sure.",
+      "text": "For sure!",
       "startSec": 17.57,
       "endSec": 18.17,
       "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0199-008",
-      "text": "I mean, we learned how to apply pressure to stop bleeding, how to check for a pulse, and even how to apply CPR.",
+      "text": "I mean we've learned how to apply pressure to stop bleeding, how to check for a pulse, and even how to apply CPR!",
       "startSec": 18.55,
       "endSec": 24.43,
       "zh": "我是说，我们学会了如何按压止血、如何检查脉搏，甚至如何做心肺复苏（CPR）。"
@@ -89,28 +89,28 @@
     },
     {
       "id": "englishpod-dialogue-0199-012",
-      "text": "His wounds were pretty serious, so they had to rush him to the hospital.",
+      "text": "His wounds were pretty serious so they had to rush him to the hospital.",
       "startSec": 34.88,
       "endSec": 37.7,
       "zh": "他的伤口相当严重，所以他们不得不赶紧把他送到医院。"
     },
     {
       "id": "englishpod-dialogue-0199-013",
-      "text": "It was intense.",
+      "text": "It was intense!",
       "startSec": 38.0,
       "endSec": 38.76,
       "zh": "那场面很紧张。"
     },
     {
       "id": "englishpod-dialogue-0199-014",
-      "text": "I can imagine.",
+      "text": "I can imagine!",
       "startSec": 39.06,
       "endSec": 39.96,
       "zh": "我能想象。"
     },
     {
       "id": "englishpod-dialogue-0199-015",
-      "text": "I tend to faint when I see blood, so I think I won't be taking up a course like that anytime soon.",
+      "text": "I tend to faint when I see blood, so I think I won't be taking up a course like that anytime soon!",
       "startSec": 40.16,
       "endSec": 44.72,
       "zh": "我一看到血就容易晕倒，所以我想我短期内不会去上那样的课程。"

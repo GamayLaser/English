@@ -8,67 +8,67 @@
   "kind": "dg",
   "pdfSha256": "59cf971396487122a2b86f7849d6e6085483b105c7f95a84cc86b646d6728e01",
   "duration": 58.958,
-  "content": "Welcome back racing fans, my name is Rick Fields and as always I'm joined by my partner in crime, Bob Copeland.\nWe're in the last stretch of this very exciting race and Kimi Raikonen is leading the pack with only 4 laps to go.\nThey're heading to turn 3 and Lewis Hamilton tries to pass Raikonen.\nIt's a close one and oh no!\nHamilton hits the wall.\nHe came in too fast, jammed on the brakes and spun out.\nWe have yellow flag and the pace car is making its way into the track.\nThe clean up crew is towing the heavily damaged car and the green flag drops.\nRayconan is still in the lead with only two laps to go.\nSmoke is coming out of his car!\nHe seems to be having engine trouble, he makes his way under the pit, and Fernando Alonso takes the lead!\nHow unlucky for Rayconan, and this race is over, ladies and gentlemen.\nAlonso takes the checkered flag.",
+  "content": "Welcome back racing fans! My name is Rick Fields and, as always, I am joined by my partner in crime, Bob Copeland.\nWe're in the last stretch of this very exciting race, and Kimi Rikknen is leading the pack with only four laps to go!\nThey are heading to turn three and Lewis Hamilton tries to pass Rikknen!\nIt's a close one and, oh no!\nHamilton hits the wall!\nHe came in too fast, jammed on the breaks and spun out.\nWe have a yellow flag and the pace car is making its way onto the track.\nThe cleanup crew is towing the heavily damaged car and the green flag drops!\nRikknen is still in the lead with only two laps to go!\nSmoke is coming out of his car!\nHe seems to be having engine trouble! He makes his way into the pit, and Fernando Alonso takes the lead!\nHow unlucky for Rikknen, and this race is over ladies and gentlemen,\nAlonso takes the checkered flag!",
   "cues": [
     {
       "id": "englishpod-dialogue-0077-001",
-      "text": "Welcome back racing fans, my name is Rick Fields and as always I'm joined by my partner in crime, Bob Copeland.",
+      "text": "Welcome back racing fans! My name is Rick Fields and, as always, I am joined by my partner in crime, Bob Copeland.",
       "startSec": 5.5,
       "endSec": 10.62,
       "zh": "欢迎回来，赛车迷们，我是里克·菲尔兹，和往常一样，我的搭档鲍勃·科普兰也和我一起。"
     },
     {
       "id": "englishpod-dialogue-0077-002",
-      "text": "We're in the last stretch of this very exciting race and Kimi Raikonen is leading the pack with only 4 laps to go.",
+      "text": "We're in the last stretch of this very exciting race, and Kimi Rikknen is leading the pack with only four laps to go!",
       "startSec": 10.98,
       "endSec": 16.8,
       "zh": "我们正处于这场激动人心的比赛的最后阶段，基米·莱科宁领先，只剩4圈了。"
     },
     {
       "id": "englishpod-dialogue-0077-003",
-      "text": "They're heading to turn 3 and Lewis Hamilton tries to pass Raikonen.",
+      "text": "They are heading to turn three and Lewis Hamilton tries to pass Rikknen!",
       "startSec": 17.04,
       "endSec": 20.48,
       "zh": "他们正驶向3号弯，刘易斯·汉密尔顿试图超越莱科宁。"
     },
     {
       "id": "englishpod-dialogue-0077-004",
-      "text": "It's a close one and oh no!",
+      "text": "It's a close one and, oh no!",
       "startSec": 20.88,
       "endSec": 22.98,
       "zh": "很接近了，哦不！"
     },
     {
       "id": "englishpod-dialogue-0077-005",
-      "text": "Hamilton hits the wall.",
+      "text": "Hamilton hits the wall!",
       "startSec": 23.34,
       "endSec": 24.52,
       "zh": "汉密尔顿撞上了墙。"
     },
     {
       "id": "englishpod-dialogue-0077-006",
-      "text": "He came in too fast, jammed on the brakes and spun out.",
+      "text": "He came in too fast, jammed on the breaks and spun out.",
       "startSec": 24.55,
       "endSec": 27.26,
       "zh": "他进弯太快，猛踩刹车，然后打转失控了。"
     },
     {
       "id": "englishpod-dialogue-0077-007",
-      "text": "We have yellow flag and the pace car is making its way into the track.",
+      "text": "We have a yellow flag and the pace car is making its way onto the track.",
       "startSec": 27.42,
       "endSec": 30.24,
       "zh": "现在出示黄旗，安全车正在进入赛道。"
     },
     {
       "id": "englishpod-dialogue-0077-008",
-      "text": "The clean up crew is towing the heavily damaged car and the green flag drops.",
+      "text": "The cleanup crew is towing the heavily damaged car and the green flag drops!",
       "startSec": 30.62,
       "endSec": 34.16,
       "zh": "清理人员正在拖走严重受损的赛车，绿旗落下。"
     },
     {
       "id": "englishpod-dialogue-0077-009",
-      "text": "Rayconan is still in the lead with only two laps to go.",
+      "text": "Rikknen is still in the lead with only two laps to go!",
       "startSec": 34.6,
       "endSec": 37.68,
       "zh": "莱科宁仍然领先，只剩两圈了。"
@@ -82,21 +82,21 @@
     },
     {
       "id": "englishpod-dialogue-0077-011",
-      "text": "He seems to be having engine trouble, he makes his way under the pit, and Fernando Alonso takes the lead!",
+      "text": "He seems to be having engine trouble! He makes his way into the pit, and Fernando Alonso takes the lead!",
       "startSec": 39.56,
       "endSec": 44.7,
       "zh": "他似乎是引擎出了问题，他驶向维修区，费尔南多·阿隆索取得领先！"
     },
     {
       "id": "englishpod-dialogue-0077-012",
-      "text": "How unlucky for Rayconan, and this race is over, ladies and gentlemen.",
+      "text": "How unlucky for Rikknen, and this race is over ladies and gentlemen,",
       "startSec": 45.3,
       "endSec": 48.83,
       "zh": "莱科宁真不走运，女士们先生们，比赛结束了。"
     },
     {
       "id": "englishpod-dialogue-0077-013",
-      "text": "Alonso takes the checkered flag.",
+      "text": "Alonso takes the checkered flag!",
       "startSec": 48.86,
       "endSec": 50.74,
       "zh": "阿隆索冲过终点线，挥舞着方格旗。"

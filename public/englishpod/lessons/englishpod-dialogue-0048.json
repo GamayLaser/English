@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "52827afaa3457730b30d54efa3e79d3586fbc2f68bf4eaa5adcfbf1219c91578",
   "duration": 76.748,
-  "content": "I can't believe we're here!\nCarnival in Rio!\nSeriously,\nthis is like a once in a lifetime opportunity!\nCan you believe it?\nWe're here at the biggest party in the world!\nI know!\nWe're so lucky we found tickets for the Samba Drone.\nGood thing we found that ticket.\nLook!\nIt's starting!\nWow!\nThis is amazing!\nLook at how many dancers there are!\nOh my gosh!\nThe costumes are so colorful!\nThis is so cool!\nIt says here that the school that is dancing now is one of the oldest and most prestigious Samba schools in Rio.\nNo kidding!\nLook at them!\nThey're amazing!\nLook at that girl on top of that float!\nShe must be the Carnival Queen!\nMove over there so I can get a picture of you.\nOkay.\nHurry up, take the picture!\nOh, I'm coming to talk to people!\nOh, really?\nNo, I can't.\nReally, I don't know how to dance.\nHoney, I'll see you later!\nPatrick, don't just leave me here!",
+  "content": "I can't believe we're here!\nCarnival in Rio!\nSeriously,\nthis is like a once in a lifetime opportunity!\nCan you believe it?\nWe're here at the biggest party in the world!\nI know!\nWe're so lucky that we found tickets for the Sambadrome!\nGood thing we found that ticket scalper.\nLook!\nIt's starting!\nWow,\nthis is amazing!\nLook at how many dancers there are.\nOh my gosh!\nThe costumes are so colorful!\nThis is so cool!\nIt says here that the school that is dancing now is one of the oldest and most prestigious samba schools in Rio.\nNo kidding!\nLook at them,\nthey're amazing!\nLook at that girl on the top of that float!\nShe must be the carnival queen!\nMove over there so I can get a picture of you!\nOk.\nHurry up take the picture!\nOh, I'm coming to talk to people!\nOh really....\nNo I can't. No\nreally, I don't know how to dance!\nHoney I'll see you later!\nPatrick! Don't just leave me here!",
   "cues": [
     {
       "id": "englishpod-dialogue-0048-001",
@@ -61,14 +61,14 @@
     },
     {
       "id": "englishpod-dialogue-0048-008",
-      "text": "We're so lucky we found tickets for the Samba Drone.",
+      "text": "We're so lucky that we found tickets for the Sambadrome!",
       "startSec": 19.92,
       "endSec": 22.28,
       "zh": "我们太幸运了，能买到桑巴舞场地的票。"
     },
     {
       "id": "englishpod-dialogue-0048-009",
-      "text": "Good thing we found that ticket.",
+      "text": "Good thing we found that ticket scalper.",
       "startSec": 22.52,
       "endSec": 23.66,
       "zh": "幸好我们买到了票。"
@@ -89,21 +89,21 @@
     },
     {
       "id": "englishpod-dialogue-0048-012",
-      "text": "Wow!",
+      "text": "Wow,",
       "startSec": 26.34,
       "endSec": 26.7,
       "zh": "哇！"
     },
     {
       "id": "englishpod-dialogue-0048-013",
-      "text": "This is amazing!",
+      "text": "this is amazing!",
       "startSec": 26.8,
       "endSec": 27.56,
       "zh": "太棒了！"
     },
     {
       "id": "englishpod-dialogue-0048-014",
-      "text": "Look at how many dancers there are!",
+      "text": "Look at how many dancers there are.",
       "startSec": 28.42,
       "endSec": 30.24,
       "zh": "看看有多少舞者！"
@@ -131,7 +131,7 @@
     },
     {
       "id": "englishpod-dialogue-0048-018",
-      "text": "It says here that the school that is dancing now is one of the oldest and most prestigious Samba schools in Rio.",
+      "text": "It says here that the school that is dancing now is one of the oldest and most prestigious samba schools in Rio.",
       "startSec": 35.12,
       "endSec": 40.32,
       "zh": "这里写着现在跳舞的桑巴学校是里约最古老、最负盛名的桑巴学校之一。"
@@ -145,49 +145,49 @@
     },
     {
       "id": "englishpod-dialogue-0048-020",
-      "text": "Look at them!",
+      "text": "Look at them,",
       "startSec": 41.58,
       "endSec": 42.28,
       "zh": "看他们！"
     },
     {
       "id": "englishpod-dialogue-0048-021",
-      "text": "They're amazing!",
+      "text": "they're amazing!",
       "startSec": 42.48,
       "endSec": 43.2,
       "zh": "他们太棒了！"
     },
     {
       "id": "englishpod-dialogue-0048-022",
-      "text": "Look at that girl on top of that float!",
+      "text": "Look at that girl on the top of that float!",
       "startSec": 43.66,
       "endSec": 45.62,
       "zh": "看花车顶上那个女孩！"
     },
     {
       "id": "englishpod-dialogue-0048-023",
-      "text": "She must be the Carnival Queen!",
+      "text": "She must be the carnival queen!",
       "startSec": 46.1,
       "endSec": 48.06,
       "zh": "她一定是狂欢节女王！"
     },
     {
       "id": "englishpod-dialogue-0048-024",
-      "text": "Move over there so I can get a picture of you.",
+      "text": "Move over there so I can get a picture of you!",
       "startSec": 48.94,
       "endSec": 51.07,
       "zh": "挪到那边去，我好给你拍张照。"
     },
     {
       "id": "englishpod-dialogue-0048-025",
-      "text": "Okay.",
+      "text": "Ok.",
       "startSec": 51.1,
       "endSec": 51.98,
       "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0048-026",
-      "text": "Hurry up, take the picture!",
+      "text": "Hurry up take the picture!",
       "startSec": 52.72,
       "endSec": 54.0,
       "zh": "快点，拍照！"
@@ -201,35 +201,35 @@
     },
     {
       "id": "englishpod-dialogue-0048-028",
-      "text": "Oh, really?",
+      "text": "Oh really....",
       "startSec": 57.08,
       "endSec": 57.94,
       "zh": "哦，真的吗？"
     },
     {
       "id": "englishpod-dialogue-0048-029",
-      "text": "No, I can't.",
+      "text": "No I can't. No",
       "startSec": 58.02,
       "endSec": 58.7,
       "zh": "不，我不行。"
     },
     {
       "id": "englishpod-dialogue-0048-030",
-      "text": "Really, I don't know how to dance.",
+      "text": "really, I don't know how to dance!",
       "startSec": 59.24,
       "endSec": 60.94,
       "zh": "真的，我不会跳舞。"
     },
     {
       "id": "englishpod-dialogue-0048-031",
-      "text": "Honey, I'll see you later!",
+      "text": "Honey I'll see you later!",
       "startSec": 62.24,
       "endSec": 63.7,
       "zh": "亲爱的，回头见！"
     },
     {
       "id": "englishpod-dialogue-0048-032",
-      "text": "Patrick, don't just leave me here!",
+      "text": "Patrick! Don't just leave me here!",
       "startSec": 64.38,
       "endSec": 66.4,
       "zh": "帕特里克，别把我一个人丢在这儿！"

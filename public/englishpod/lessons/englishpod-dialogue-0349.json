@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "347657cf679423a214c45e7d4ff2736cf043049e0addc850f5214a1984af50e2",
   "duration": 99.683,
-  "content": "EnglishPod.com\nWhat's wrong?\nI have a headache.\nThese past few days I've been living off painkillers.\nMan, I feel like my head is going to explode.\nYou should get acupuncture treatment.\nMy mom was always having headache issues and it was acupuncture that cured her.\nThe results are too slow.\nOn top of that, just the thought of smoking needles poking into my flesh frightens me.\nThey don't just randomly stick you, they find your pressure points.\nThe heat allows the body to immediately respond to the treatment, restoring the body's chi.\nBut I get scared the moment I see a needle.\nHow could I stand having needles in my body for hours on end?\nThe needles are very thin, and as long as the doctor's technique is good and the patient himself is relaxed, it won't hurt.\nOn the contrary, it will actually alleviate pain.\nNow there are high-tech needles that are micro-thin, they don't hurt at all.\nHowever, if you are really scared of acupuncture, scraping or cupping are also options.\nScraping is too terrifying.\nWhen they finish scraping, your body is all red as if you were just tortured.\nCupping is the same.\nYour body ends up with red circles all over it.\nIt looks like someone beat you up.\nThis only signifies that the toxins have left the body.\nActually, there's only discomfort during the treatment process.\nOnce it's over, you'll feel very comfortable.\nChinese medicine is strange.\nThe patients are already ill, and then the doctor makes them suffer more.\nThis is the only way to get at the problem.\nAnyway, if you want to relieve the pain, you are just going to have to be tough and do it.\nForget it.\nI don't want to inflict any more pain on myself.\nIn a little while, I'll go and buy some more painkillers and take a nap.",
+  "content": "EnglishPod.com\nWhat's wrong?\nI have a headache.\nThese past few days I've been living off painkillers.\nMan, I feel like my head is going to explode.\nYou should get acupuncture treatment.\nMy mom was always having headache issues and it was acupuncture that cured her.\nThe results are too slow.\nOn top of that, just the thought of smoking needles poking into my flesh frightens me.\nThey don't just randomly stick you, they find your pressure points.\nThe heat allows the body to immediately respond to the treatment, restoring the body's \"chi\".\nBut I get scared the moment I see a needle.\nHow could I stand having needles in my body for hours on end?\nThe needles are very thin, and as long as the doctor's technique is good, and the patient himself is relaxed, it won't\nhurt–on the contrary it will actually alleviate pain.\nNow there are high-tech needles that are micro thin; they don't hurt at all.\nHowever, if you are really scared of acupuncture, scraping or cupping are also options.\nScraping is too terrifying.\nWhen they finish scrapping, your body is all red, as if you were just tortured.\nCupping is the same,\nyour body ends up with red circles all over\nit–looks like someone beat you up. A:\nThis only signifies that the toxins have left the body.\nActually, there is only discomfort during the treatment process.\nOnce it's over you feel very comfortable.\nChinese medicine is strange.\nThe patients are already ill, and then the doctor makes them suffer more.\nThis is the only way to get at the problem.\nAnyway, if you want to relieve the pain, You are just going to have to be tough and do it.\nForget it.\nI don't want to inflict any more pain on myself.\nIn a little while I'll go and buy some more painkillers and take a nap.",
   "cues": [
     {
       "id": "englishpod-dialogue-0349-001",
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0349-011",
-      "text": "The heat allows the body to immediately respond to the treatment, restoring the body's chi.",
+      "text": "The heat allows the body to immediately respond to the treatment, restoring the body's \"chi\".",
       "startSec": 30.42,
       "endSec": 34.38,
       "zh": "热力能让身体立刻对治疗产生反应，恢复体内的气。"
@@ -103,21 +103,21 @@
     },
     {
       "id": "englishpod-dialogue-0349-014",
-      "text": "The needles are very thin, and as long as the doctor's technique is good and the patient himself is relaxed, it won't hurt.",
+      "text": "The needles are very thin, and as long as the doctor's technique is good, and the patient himself is relaxed, it won't",
       "startSec": 41.7,
       "endSec": 47.56,
       "zh": "针很细，只要医生技术好，病人自己放松，就不会疼。"
     },
     {
       "id": "englishpod-dialogue-0349-015",
-      "text": "On the contrary, it will actually alleviate pain.",
+      "text": "hurt–on the contrary it will actually alleviate pain.",
       "startSec": 47.94,
       "endSec": 50.36,
       "zh": "相反，它其实能缓解疼痛。"
     },
     {
       "id": "englishpod-dialogue-0349-016",
-      "text": "Now there are high-tech needles that are micro-thin, they don't hurt at all.",
+      "text": "Now there are high-tech needles that are micro thin; they don't hurt at all.",
       "startSec": 50.82,
       "endSec": 53.89,
       "zh": "现在有高科技的超细针，一点都不疼。"
@@ -138,28 +138,28 @@
     },
     {
       "id": "englishpod-dialogue-0349-019",
-      "text": "When they finish scraping, your body is all red as if you were just tortured.",
+      "text": "When they finish scrapping, your body is all red, as if you were just tortured.",
       "startSec": 60.36,
       "endSec": 63.88,
       "zh": "刮完之后，身上红通通的，就像刚被折磨过一样。"
     },
     {
       "id": "englishpod-dialogue-0349-020",
-      "text": "Cupping is the same.",
+      "text": "Cupping is the same,",
       "startSec": 64.56,
       "endSec": 65.62,
       "zh": "拔罐也一样。"
     },
     {
       "id": "englishpod-dialogue-0349-021",
-      "text": "Your body ends up with red circles all over it.",
+      "text": "your body ends up with red circles all over",
       "startSec": 65.66,
       "endSec": 67.88,
       "zh": "身上到处都是红圈。"
     },
     {
       "id": "englishpod-dialogue-0349-022",
-      "text": "It looks like someone beat you up.",
+      "text": "it–looks like someone beat you up. A:",
       "startSec": 67.91,
       "endSec": 69.16,
       "zh": "看起来像被人揍了一顿。"
@@ -173,14 +173,14 @@
     },
     {
       "id": "englishpod-dialogue-0349-024",
-      "text": "Actually, there's only discomfort during the treatment process.",
+      "text": "Actually, there is only discomfort during the treatment process.",
       "startSec": 72.4,
       "endSec": 74.92,
       "zh": "其实只有治疗过程中会不舒服。"
     },
     {
       "id": "englishpod-dialogue-0349-025",
-      "text": "Once it's over, you'll feel very comfortable.",
+      "text": "Once it's over you feel very comfortable.",
       "startSec": 75.08,
       "endSec": 76.98,
       "zh": "一旦结束，你会感觉很舒服。"
@@ -208,7 +208,7 @@
     },
     {
       "id": "englishpod-dialogue-0349-029",
-      "text": "Anyway, if you want to relieve the pain, you are just going to have to be tough and do it.",
+      "text": "Anyway, if you want to relieve the pain, You are just going to have to be tough and do it.",
       "startSec": 84.8,
       "endSec": 88.2,
       "zh": "总之，如果你想缓解疼痛，就得咬牙坚持。"
@@ -229,7 +229,7 @@
     },
     {
       "id": "englishpod-dialogue-0349-032",
-      "text": "In a little while, I'll go and buy some more painkillers and take a nap.",
+      "text": "In a little while I'll go and buy some more painkillers and take a nap.",
       "startSec": 92.14,
       "endSec": 95.04,
       "zh": "过一会儿我去买点止痛药，然后睡一觉。"

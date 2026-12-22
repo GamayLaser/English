@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "95cfa4d0f9dc2d7e37b1849f2e78d97dd8aa42a945bd77d648f029717853a04d",
   "duration": 46.367,
-  "content": "EnglishPod.com\nExcuse me, is this seat taken?\nNo, please, feel free.\nThanks a lot.\nDo you work in Shanghai?\nYes, I do.\nHow about you?\nNo, I'm a tourist.\nThis place is amazing.\nIt's much bigger than I imagined and much more exciting.\nThere's so much to see here.\nYou can say that again.\nIt's much more modern than people imagine.\nWhere are you from?\nWell, let's see.\nI'm from Kansas originally, a much quieter and more peaceful place than here.\nThat's for sure.\nBut I'm living in Paris right now.\nOh, Paris?\nWonderful.\nI'd love to visit sometime.",
+  "content": "EnglishPod.com\nExcuse me, is this seat taken?\nNo, please feel free.\nThanks a lot.\nDo you work in Shanghai?\nYes I do.\nHow about you?\nNo, I'm a tourist.\nThis place is amazing!\nIt's much bigger than I imagined, and much more exciting!\nThere's so much to see here.\nYou can say that again!\nIt's much more modern than people imagine.\nWhere are you from? Um,\nwell let's\nsee.....I'm from Kansas originally. A much quieter and more peaceful place than here,\nthat's for sure! Uh huh....\nBut I'm living in Paris right now.\nOh Paris!\nWonderful,\nI'd love to visit some time!",
   "cues": [
     {
       "id": "englishpod-dialogue-0322-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0322-003",
-      "text": "No, please, feel free.",
+      "text": "No, please feel free.",
       "startSec": 9.74,
       "endSec": 10.88,
       "zh": "没有，请随意坐。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0322-006",
-      "text": "Yes, I do.",
+      "text": "Yes I do.",
       "startSec": 14.06,
       "endSec": 14.96,
       "zh": "是的，我在上海工作。"
@@ -68,14 +68,14 @@
     },
     {
       "id": "englishpod-dialogue-0322-009",
-      "text": "This place is amazing.",
+      "text": "This place is amazing!",
       "startSec": 17.68,
       "endSec": 18.76,
       "zh": "这地方太棒了。"
     },
     {
       "id": "englishpod-dialogue-0322-010",
-      "text": "It's much bigger than I imagined and much more exciting.",
+      "text": "It's much bigger than I imagined, and much more exciting!",
       "startSec": 19.08,
       "endSec": 21.5,
       "zh": "比我想象的大得多，也热闹得多。"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0322-012",
-      "text": "You can say that again.",
+      "text": "You can say that again!",
       "startSec": 23.34,
       "endSec": 24.64,
       "zh": "你说得没错。"
@@ -103,28 +103,28 @@
     },
     {
       "id": "englishpod-dialogue-0322-014",
-      "text": "Where are you from?",
+      "text": "Where are you from? Um,",
       "startSec": 27.88,
       "endSec": 28.79,
       "zh": "你从哪里来？"
     },
     {
       "id": "englishpod-dialogue-0322-015",
-      "text": "Well, let's see.",
+      "text": "well let's",
       "startSec": 28.82,
       "endSec": 30.58,
       "zh": "嗯，让我想想。"
     },
     {
       "id": "englishpod-dialogue-0322-016",
-      "text": "I'm from Kansas originally, a much quieter and more peaceful place than here.",
+      "text": "see.....I'm from Kansas originally. A much quieter and more peaceful place than here,",
       "startSec": 30.78,
       "endSec": 34.62,
       "zh": "我老家在堪萨斯，那里比这里安静平和多了。"
     },
     {
       "id": "englishpod-dialogue-0322-017",
-      "text": "That's for sure.",
+      "text": "that's for sure! Uh huh....",
       "startSec": 34.68,
       "endSec": 35.38,
       "zh": "那当然。"
@@ -138,21 +138,21 @@
     },
     {
       "id": "englishpod-dialogue-0322-019",
-      "text": "Oh, Paris?",
+      "text": "Oh Paris!",
       "startSec": 38.06,
       "endSec": 39.02,
       "zh": "哦，巴黎？"
     },
     {
       "id": "englishpod-dialogue-0322-020",
-      "text": "Wonderful.",
+      "text": "Wonderful,",
       "startSec": 39.36,
       "endSec": 39.84,
       "zh": "太棒了。"
     },
     {
       "id": "englishpod-dialogue-0322-021",
-      "text": "I'd love to visit sometime.",
+      "text": "I'd love to visit some time!",
       "startSec": 40.3,
       "endSec": 41.62,
       "zh": "有机会我真想去看看。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "49cb7596420f5245f27956d42c694f4b7e585e2031830919fe83a4b3fa365854",
   "duration": 113.162,
-  "content": "EnglishPod.com\nIt's pretty intense.\nOh honey, I'm glad you're okay, but I have some exciting news.\nI think I'm pregnant.\nReally?\nWow, that's amazing!\nThis is great news!\nI've always wanted to be a father.\nWe'll go to the doctor first thing in the morning.\nWe have your test results back, and indeed, you are pregnant.\nLet's see here.\nEverything seems to be in order.\nYour approximate due date is October 27th, 2009, so that means the baby was conceived on February 3rd, 2009.\nAre you sure?\nAre these things accurate?\nWell, yes, sir.\nThey are.\nWhat's wrong?\nWhy are you asking these questions?\nThis baby isn't mine.\nI was away the first week of February at a training seminar.\nI...\nI...\nNo.\nIt can't be.",
+  "content": "EnglishPod.com\nIt's pretty intense.\nOh, honey, I'm glad you're okay! But I have some exciting news...\nI think I'm pregnant!\nReally?\nWow, that's amazing!\nThis is great news!\nI've always wanted to be a father!\nWe'll go to the doctor first thing in the morning!\nWe have your test results back and, indeed, you are pregnant.\nLet's see here...\nEverything seems to be in order.\nYour approximate due date is October twenty-seventh two thousand and nine, so that means that the baby was conceived on February third, two thousand and nine.\nAre you sure?\nAre these things accurate? C:\nWell, yes sir,\nthey are.\nWhat's wrong?\nWhy are you asking these questions?\nThis baby isn't mine!\nI was away the first week of February at a training seminar!\nI...\nI...\nNo,\nit can't be...",
   "cues": [
     {
       "id": "englishpod-dialogue-0054-001",
@@ -26,14 +26,14 @@
     },
     {
       "id": "englishpod-dialogue-0054-003",
-      "text": "Oh honey, I'm glad you're okay, but I have some exciting news.",
+      "text": "Oh, honey, I'm glad you're okay! But I have some exciting news...",
       "startSec": 31.56,
       "endSec": 35.9,
       "zh": "哦，亲爱的，你没事我很高兴，但我有个令人兴奋的消息。"
     },
     {
       "id": "englishpod-dialogue-0054-004",
-      "text": "I think I'm pregnant.",
+      "text": "I think I'm pregnant!",
       "startSec": 37.78,
       "endSec": 39.2,
       "zh": "我想我怀孕了。"
@@ -61,28 +61,28 @@
     },
     {
       "id": "englishpod-dialogue-0054-008",
-      "text": "I've always wanted to be a father.",
+      "text": "I've always wanted to be a father!",
       "startSec": 44.34,
       "endSec": 45.68,
       "zh": "我一直想当爸爸。"
     },
     {
       "id": "englishpod-dialogue-0054-009",
-      "text": "We'll go to the doctor first thing in the morning.",
+      "text": "We'll go to the doctor first thing in the morning!",
       "startSec": 46.26,
       "endSec": 47.98,
       "zh": "我们明天一早就去看医生。"
     },
     {
       "id": "englishpod-dialogue-0054-010",
-      "text": "We have your test results back, and indeed, you are pregnant.",
+      "text": "We have your test results back and, indeed, you are pregnant.",
       "startSec": 63.76,
       "endSec": 67.62,
       "zh": "你的检查结果出来了，你确实怀孕了。"
     },
     {
       "id": "englishpod-dialogue-0054-011",
-      "text": "Let's see here.",
+      "text": "Let's see here...",
       "startSec": 68.06,
       "endSec": 68.96,
       "zh": "让我看看。"
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0054-013",
-      "text": "Your approximate due date is October 27th, 2009, so that means the baby was conceived on February 3rd, 2009.",
+      "text": "Your approximate due date is October twenty-seventh two thousand and nine, so that means that the baby was conceived on February third, two thousand and nine.",
       "startSec": 70.74,
       "endSec": 78.56,
       "zh": "你的预产期大约是2009年10月27日，也就是说宝宝是在2009年2月3日怀上的。"
@@ -110,21 +110,21 @@
     },
     {
       "id": "englishpod-dialogue-0054-015",
-      "text": "Are these things accurate?",
+      "text": "Are these things accurate? C:",
       "startSec": 82.2,
       "endSec": 83.68,
       "zh": "这些数据准确吗？"
     },
     {
       "id": "englishpod-dialogue-0054-016",
-      "text": "Well, yes, sir.",
+      "text": "Well, yes sir,",
       "startSec": 84.26,
       "endSec": 85.1,
       "zh": "嗯，是的，先生。"
     },
     {
       "id": "englishpod-dialogue-0054-017",
-      "text": "They are.",
+      "text": "they are.",
       "startSec": 85.22,
       "endSec": 85.64,
       "zh": "是的。"
@@ -145,14 +145,14 @@
     },
     {
       "id": "englishpod-dialogue-0054-020",
-      "text": "This baby isn't mine.",
+      "text": "This baby isn't mine!",
       "startSec": 92.1,
       "endSec": 93.54,
       "zh": "这个孩子不是我的。"
     },
     {
       "id": "englishpod-dialogue-0054-021",
-      "text": "I was away the first week of February at a training seminar.",
+      "text": "I was away the first week of February at a training seminar!",
       "startSec": 94.0,
       "endSec": 97.1,
       "zh": "二月的第一周我在外地参加培训研讨会。"
@@ -173,14 +173,14 @@
     },
     {
       "id": "englishpod-dialogue-0054-024",
-      "text": "No.",
+      "text": "No,",
       "startSec": 99.48,
       "endSec": 100.1,
       "zh": "不。"
     },
     {
       "id": "englishpod-dialogue-0054-025",
-      "text": "It can't be.",
+      "text": "it can't be...",
       "startSec": 100.86,
       "endSec": 102.26,
       "zh": "不可能。"

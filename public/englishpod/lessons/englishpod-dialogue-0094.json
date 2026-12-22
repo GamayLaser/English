@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "ad88a867da8b944d4ebc62de9c9d924d6112319df5e3e4275788dddcfdf1d321",
   "duration": 87.353,
-  "content": "What's up?\nYou don't look too good.\nYeah, my head hurts, that's all.\nI've been in physics class all day.\nIt's killer.\nI liked physics.\nIt's all math, really.\nArcs, curves, velocity.\nCool stuff.\nYeah, yeah.\nBut today's lesson was all about the creation of the universe.\nA physics class about the creation of the universe?\nThat's some pretty unscientific language there.\nIt sounds more religious to me.\nIt's all religion.\nTake the theory of the Big Bang.\nHow is it possible that all of stuff in the universe comes from an explosion.\nThat's no better than Atlas carrying the globe on his back, or African myths about turtles and stuff.\nTurtles?\nWhatever.\nLook, all that's required for the creation of matter is an imbalance of particles and anti-particles.\nAt least, that's what the math says.\nMath?\nShmath?\nWhat's the evidence?\nThere is evidence.\nYou know Edwin Hubble, the guy who in the early 20th century was the first scientist to measure the drift of matter in the universe, thus advancing notions of an expanding universe.\nWhat would it be expanding from?\nWell, the Big Bang, duh.\nAnyway, it's just a theory.\nWhy do people go around touting theories?\nWhere's the rigor in that?\nDude, don't equivocate.\nA theory only becomes a theory after withstanding, rigorous testing.\nYou slept through class, didn't you?\nUgh, you're making my head hurt again.\nQuit with the questions.",
+  "content": "What's up?\nYou don't look too good.\nYeah, my head hurts, that's all.\nI've been in physics class all day.\nIt's killer!\nI liked physics.\nIt's all math, really;\narcs, curves, velocity,\ncool stuff.\nYeah, yeah,\nbut today's lesson was all about the creation of the universe.\nA physics class about the creation of the universe?\nThat's some pretty unscientific language there.\nSounds more religious to me.\nIt's all religion.\nTake the theory of the Big Bang.\nHow is it possible that all of the stuff in the universe comes from an explosion?\nThat's no better than Atlas carrying the globe on his back or African myths about turtles and stuff.\nTurtles?\nWhatever...\nLook, all that's required for the creation of matter an imbalance of particles and anti-particles.\nAt least, that's what the math says.\nMath,\nshmath.\nWhat's the evidence?\nThere is evidence!\nYou know Edwin Hubble? He's the guy who in the early twentieth century was the first scientist to measure the drift of matter in the universe, thus advancing notions of an expanding universe.\nWhat would it be expanding from?\nWell, the Big Bang... DUH!\nAnyway, it's just a theory.\nWhy do people go around touting theories?\nWhere's the scientific rigor in that?\nDude, don't equivocate.\nA theory only becomes a theory after withstanding rigorous testing.\nYou slept through class, didn't you?\nAgh! You're making my head hurt again!\nQuit with the questions!",
   "cues": [
     {
       "id": "englishpod-dialogue-0094-001",
@@ -40,7 +40,7 @@
     },
     {
       "id": "englishpod-dialogue-0094-005",
-      "text": "It's killer.",
+      "text": "It's killer!",
       "startSec": 13.99,
       "endSec": 14.64,
       "zh": "累死人了。"
@@ -54,35 +54,35 @@
     },
     {
       "id": "englishpod-dialogue-0094-007",
-      "text": "It's all math, really.",
+      "text": "It's all math, really;",
       "startSec": 16.18,
       "endSec": 17.08,
       "zh": "其实都是数学。"
     },
     {
       "id": "englishpod-dialogue-0094-008",
-      "text": "Arcs, curves, velocity.",
+      "text": "arcs, curves, velocity,",
       "startSec": 17.11,
       "endSec": 18.27,
       "zh": "弧线、曲线、速度。"
     },
     {
       "id": "englishpod-dialogue-0094-009",
-      "text": "Cool stuff.",
+      "text": "cool stuff.",
       "startSec": 18.3,
       "endSec": 18.91,
       "zh": "挺酷的。"
     },
     {
       "id": "englishpod-dialogue-0094-010",
-      "text": "Yeah, yeah.",
+      "text": "Yeah, yeah,",
       "startSec": 18.94,
       "endSec": 19.7,
       "zh": "是啊，是啊。"
     },
     {
       "id": "englishpod-dialogue-0094-011",
-      "text": "But today's lesson was all about the creation of the universe.",
+      "text": "but today's lesson was all about the creation of the universe.",
       "startSec": 19.88,
       "endSec": 23.44,
       "zh": "但今天的课全是关于宇宙的起源。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0094-014",
-      "text": "It sounds more religious to me.",
+      "text": "Sounds more religious to me.",
       "startSec": 28.07,
       "endSec": 29.45,
       "zh": "我觉得听起来更像宗教。"
@@ -124,14 +124,14 @@
     },
     {
       "id": "englishpod-dialogue-0094-017",
-      "text": "How is it possible that all of stuff in the universe comes from an explosion.",
+      "text": "How is it possible that all of the stuff in the universe comes from an explosion?",
       "startSec": 32.67,
       "endSec": 36.7,
       "zh": "宇宙中所有的物质怎么可能来自一场爆炸呢？"
     },
     {
       "id": "englishpod-dialogue-0094-018",
-      "text": "That's no better than Atlas carrying the globe on his back, or African myths about turtles and stuff.",
+      "text": "That's no better than Atlas carrying the globe on his back or African myths about turtles and stuff.",
       "startSec": 37.12,
       "endSec": 41.14,
       "zh": "这跟阿特拉斯把地球扛在背上，或者非洲神话里乌龟什么的，没什么两样。"
@@ -145,14 +145,14 @@
     },
     {
       "id": "englishpod-dialogue-0094-020",
-      "text": "Whatever.",
+      "text": "Whatever...",
       "startSec": 41.97,
       "endSec": 42.54,
       "zh": "随便啦。"
     },
     {
       "id": "englishpod-dialogue-0094-021",
-      "text": "Look, all that's required for the creation of matter is an imbalance of particles and anti-particles.",
+      "text": "Look, all that's required for the creation of matter an imbalance of particles and anti-particles.",
       "startSec": 42.68,
       "endSec": 47.79,
       "zh": "听着，创造物质只需要粒子和反粒子的不平衡。"
@@ -166,14 +166,14 @@
     },
     {
       "id": "englishpod-dialogue-0094-023",
-      "text": "Math?",
+      "text": "Math,",
       "startSec": 49.3,
       "endSec": 49.88,
       "zh": "数学？"
     },
     {
       "id": "englishpod-dialogue-0094-024",
-      "text": "Shmath?",
+      "text": "shmath.",
       "startSec": 49.91,
       "endSec": 50.56,
       "zh": "数学个鬼？"
@@ -187,14 +187,14 @@
     },
     {
       "id": "englishpod-dialogue-0094-026",
-      "text": "There is evidence.",
+      "text": "There is evidence!",
       "startSec": 51.8,
       "endSec": 52.86,
       "zh": "有证据啊。"
     },
     {
       "id": "englishpod-dialogue-0094-027",
-      "text": "You know Edwin Hubble, the guy who in the early 20th century was the first scientist to measure the drift of matter in the universe, thus advancing notions of an expanding universe.",
+      "text": "You know Edwin Hubble? He's the guy who in the early twentieth century was the first scientist to measure the drift of matter in the universe, thus advancing notions of an expanding universe.",
       "startSec": 53.2,
       "endSec": 62.58,
       "zh": "你知道埃德温·哈勃吧，就是20世纪初第一个测量宇宙中物质漂移的科学家，从而推动了宇宙膨胀的概念。"
@@ -208,7 +208,7 @@
     },
     {
       "id": "englishpod-dialogue-0094-029",
-      "text": "Well, the Big Bang, duh.",
+      "text": "Well, the Big Bang... DUH!",
       "startSec": 64.62,
       "endSec": 66.28,
       "zh": "呃，大爆炸啊，废话。"
@@ -229,7 +229,7 @@
     },
     {
       "id": "englishpod-dialogue-0094-032",
-      "text": "Where's the rigor in that?",
+      "text": "Where's the scientific rigor in that?",
       "startSec": 70.8,
       "endSec": 72.24,
       "zh": "严谨性在哪里？"
@@ -243,7 +243,7 @@
     },
     {
       "id": "englishpod-dialogue-0094-034",
-      "text": "A theory only becomes a theory after withstanding, rigorous testing.",
+      "text": "A theory only becomes a theory after withstanding rigorous testing.",
       "startSec": 74.06,
       "endSec": 77.52,
       "zh": "一个理论只有在经受住严格检验之后才能成为理论。"
@@ -257,14 +257,14 @@
     },
     {
       "id": "englishpod-dialogue-0094-036",
-      "text": "Ugh, you're making my head hurt again.",
+      "text": "Agh! You're making my head hurt again!",
       "startSec": 79.15,
       "endSec": 81.43,
       "zh": "呃，你又让我头疼了。"
     },
     {
       "id": "englishpod-dialogue-0094-037",
-      "text": "Quit with the questions.",
+      "text": "Quit with the questions!",
       "startSec": 81.46,
       "endSec": 82.58,
       "zh": "别问了。"

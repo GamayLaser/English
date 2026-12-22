@@ -8,11 +8,11 @@
   "kind": "dg",
   "pdfSha256": "002ecf01d59d8a92e0499c3d3290ad9a604b16b55a00a3bff6ba7c4e4771d90c",
   "duration": 49.816,
-  "content": "www.englishpod.com\nThe Superior Suite has a double bed and mini bar.\nOkay, I would like to reserve the Superior Suite.\nIs breakfast included?\nYes, a buffet breakfast is served every morning.\nI will need your name and your credit card details in order to complete the reservation.\nSure, my credit card number is...",
+  "content": "Www.englishpod.com\nThe Superior Suite has a double bed and mini bar.\nOkay, I would like to reserve the Superior Suite.\nIs breakfast included?\nYes, a buffet breakfast is served every morning.\nI will need your name and your credit card details in order to complete the reservation.\nSure, my credit card number is...",
   "cues": [
     {
       "id": "englishpod-dialogue-0344-001",
-      "text": "www.englishpod.com",
+      "text": "Www.englishpod.com",
       "startSec": 0.0,
       "endSec": 2.48,
       "zh": "www.englishpod.com"

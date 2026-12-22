@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "5b55c8e1f943ae3735d0329ed61c99abac3f08526b62cf823f78a5bfd007f7bb",
   "duration": 72.046,
-  "content": "EnglishPod.com\nWelcome to Gallonet.\nHow can I help you?\nHi, I would like to get an internet plan for my house.\nOf course!\nWe have three different plans with different prices you can choose from.\nThe first one is the cheapest but most basic plan which is $30 a month.\nThis is for broadband internet with a download speed of 512 kbps.\nI have no idea what kbps means I just want to be able to get online, play games, and chat with my friends.\nOh, and watch movies online as well.\nWell, this connection might be a bit too slow for your needs.\nI suggest you get the premium package for $50 a month, which includes a connection speed of two megabytes.\nThat way, you can play games online without any lag.\nThis package also includes a wireless router and a personal firewall, absolutely free.\nDo I have to pay an installation fee?\nLucky for you, this month we aren't charging our normal installation fee.\nYou are saving yourself a hundred bucks right there, and we'll throw in this pen drive.\nAwesome!",
+  "content": "EnglishPod.com\nWelcome to Galanet.\nHow can I help you?\nHi. I would like to get an internet plan for my house.\nOf course.\nWe have three different plans with different prices you can choose from.\nThe first one is the cheapest but most basic plan which is thirty dollars a month.\nThis is for broadband internet with a download speed of five hundred and twelve kbps.\nI have no idea what kbps means. I just want to be able to get online, play games and chat with my friends.\nOh, and watch movies online as well.\nWell, this connection might be a bit too slow for your needs.\nI suggest you get the premium package for fifty dollars a month which includes a connection speed of two megabytes.\nThat way you can play games online without any lag.\nThis package also includes a wireless router and a personal firewall absolutely free!\nDo I have to pay an installation fee?\nLucky for you, this month we aren't charging our normal installation fee.\nYou are saving yourself 100 bucks right there! And we'll throw in this pen drive!\nAwesome!",
   "cues": [
     {
       "id": "englishpod-dialogue-0137-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0137-002",
-      "text": "Welcome to Gallonet.",
+      "text": "Welcome to Galanet.",
       "startSec": 5.37,
       "endSec": 7.47,
       "zh": "欢迎致电Gallonet。"
@@ -33,14 +33,14 @@
     },
     {
       "id": "englishpod-dialogue-0137-004",
-      "text": "Hi, I would like to get an internet plan for my house.",
+      "text": "Hi. I would like to get an internet plan for my house.",
       "startSec": 9.05,
       "endSec": 11.83,
       "zh": "你好，我想给家里办一个上网套餐。"
     },
     {
       "id": "englishpod-dialogue-0137-005",
-      "text": "Of course!",
+      "text": "Of course.",
       "startSec": 12.17,
       "endSec": 12.77,
       "zh": "当然可以！"
@@ -54,21 +54,21 @@
     },
     {
       "id": "englishpod-dialogue-0137-007",
-      "text": "The first one is the cheapest but most basic plan which is $30 a month.",
+      "text": "The first one is the cheapest but most basic plan which is thirty dollars a month.",
       "startSec": 17.89,
       "endSec": 22.49,
       "zh": "第一个是最便宜但最基础的套餐，每月30美元。"
     },
     {
       "id": "englishpod-dialogue-0137-008",
-      "text": "This is for broadband internet with a download speed of 512 kbps.",
+      "text": "This is for broadband internet with a download speed of five hundred and twelve kbps.",
       "startSec": 22.85,
       "endSec": 27.85,
       "zh": "这是宽带上网，下载速度为512 kbps。"
     },
     {
       "id": "englishpod-dialogue-0137-009",
-      "text": "I have no idea what kbps means I just want to be able to get online, play games, and chat with my friends.",
+      "text": "I have no idea what kbps means. I just want to be able to get online, play games and chat with my friends.",
       "startSec": 28.43,
       "endSec": 35.55,
       "zh": "我不知道kbps是什么意思，我只想能上网、玩游戏、和朋友聊天。"
@@ -89,21 +89,21 @@
     },
     {
       "id": "englishpod-dialogue-0137-012",
-      "text": "I suggest you get the premium package for $50 a month, which includes a connection speed of two megabytes.",
+      "text": "I suggest you get the premium package for fifty dollars a month which includes a connection speed of two megabytes.",
       "startSec": 41.69,
       "endSec": 47.65,
       "zh": "我建议您选择每月50美元的高级套餐，包含2兆的连接速度。"
     },
     {
       "id": "englishpod-dialogue-0137-013",
-      "text": "That way, you can play games online without any lag.",
+      "text": "That way you can play games online without any lag.",
       "startSec": 48.03,
       "endSec": 50.89,
       "zh": "这样您玩在线游戏就不会卡了。"
     },
     {
       "id": "englishpod-dialogue-0137-014",
-      "text": "This package also includes a wireless router and a personal firewall, absolutely free.",
+      "text": "This package also includes a wireless router and a personal firewall absolutely free!",
       "startSec": 51.15,
       "endSec": 55.45,
       "zh": "这个套餐还免费赠送一个无线路由器和个人防火墙。"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0137-017",
-      "text": "You are saving yourself a hundred bucks right there, and we'll throw in this pen drive.",
+      "text": "You are saving yourself 100 bucks right there! And we'll throw in this pen drive!",
       "startSec": 62.78,
       "endSec": 67.02,
       "zh": "您这就省了100美元，我们还会送您一个U盘。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "d3e202b6f55743e08e083eb7be1036fd68d5929e9b1b9fbf9a2a3daa66b7cda1",
   "duration": 80.431,
-  "content": "Oh,\nI don't know if you've heard, but someone moved into that old house down the road.\nYeah, I know.\nI met the owner of the house yesterday as he was moving in.\nHis name is Armand.\nReally?\nWhat's he like?\nYou have to fill me in.\nActually, he's a bit strange.\nI don't know.\nI've just got a bad feeling about him.\nReally?\nWhy?\nWell, yesterday I brought over a housewarming gift, but Armand started acting really weird and then he practically kicked me out.\nI tried to sort of peek into his house, but everything was so dark inside that I couldn't really get a good look.\nThe whole thing really creeped me out.\nWell, you'll never guess what I saw this morning.\nA delivery truck pulled into his driveway and it dropped off a long rectangular box.\nIt almost looked like a coffin.\nYou see?\nWhy would he?\nHello, ladies.\nArmand!\nYou scared the heck out of me.\nThis is my friend Doris.\nPleasure to meet you.\nIf you're not doing anything tonight, I'd like to have you both for dinner.\nI mean...\nI'd like to have you both over for dinner.",
+  "content": "Oh,\nI don't know if you heard, but someone moved into that old house down the road.\nYeah, I know.\nI met the owner of the house yesterday as he was moving in.\nHis name is Armand. A:\nReally?\nWhat's he like?\nYou have to fill me in.\nActually, he's a bit strange.\nI don't know...\nI've got a bad feeling about him.\nReally?\nWhy?\nWell, yesterday I brought over a housewarming gift, but Armand started acting really weird, and then he practically kicked me out!\nI tried to, sort of, peek into his house, but everything was so dark inside that I couldn't really get a good look.\nThe whole thing really creeped me out.\nWell, you'll never guess what I saw this morning.\nA delivery truck pulled into his driveway, and it dropped off a long, rectangular box.\nIt almost looked like a coffin!\nYou see!\nWhy would he... C:\nHello ladies... Ah,\nArmand!\nYou scared the heck out of me!\nThis is my friend Doris. A\npleasure to meet you... If you\nare not doing anything tonight, I would like to have you both for dinner.I\nI mean...\nWould like to have you both over for dinner.",
   "cues": [
     {
       "id": "englishpod-dialogue-0011-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0011-002",
-      "text": "I don't know if you've heard, but someone moved into that old house down the road.",
+      "text": "I don't know if you heard, but someone moved into that old house down the road.",
       "startSec": 8.48,
       "endSec": 11.7,
       "zh": "不知道你听说没有，有人搬进了路那头的那栋老房子。"
@@ -40,7 +40,7 @@
     },
     {
       "id": "englishpod-dialogue-0011-005",
-      "text": "His name is Armand.",
+      "text": "His name is Armand. A:",
       "startSec": 16.2,
       "endSec": 17.42,
       "zh": "他叫阿曼德。"
@@ -75,14 +75,14 @@
     },
     {
       "id": "englishpod-dialogue-0011-010",
-      "text": "I don't know.",
+      "text": "I don't know...",
       "startSec": 23.28,
       "endSec": 23.84,
       "zh": "我也说不上来。"
     },
     {
       "id": "englishpod-dialogue-0011-011",
-      "text": "I've just got a bad feeling about him.",
+      "text": "I've got a bad feeling about him.",
       "startSec": 24.18,
       "endSec": 26.24,
       "zh": "就是对他有种不好的感觉。"
@@ -103,14 +103,14 @@
     },
     {
       "id": "englishpod-dialogue-0011-014",
-      "text": "Well, yesterday I brought over a housewarming gift, but Armand started acting really weird and then he practically kicked me out.",
+      "text": "Well, yesterday I brought over a housewarming gift, but Armand started acting really weird, and then he practically kicked me out!",
       "startSec": 27.76,
       "endSec": 35.46,
       "zh": "昨天我带了份乔迁礼物过去，但阿曼德开始表现得很奇怪，然后几乎把我赶了出来。"
     },
     {
       "id": "englishpod-dialogue-0011-015",
-      "text": "I tried to sort of peek into his house, but everything was so dark inside that I couldn't really get a good look.",
+      "text": "I tried to, sort of, peek into his house, but everything was so dark inside that I couldn't really get a good look.",
       "startSec": 35.8,
       "endSec": 41.2,
       "zh": "我试着往他屋里瞄一眼，但里面太暗了，我根本看不清。"
@@ -131,35 +131,35 @@
     },
     {
       "id": "englishpod-dialogue-0011-018",
-      "text": "A delivery truck pulled into his driveway and it dropped off a long rectangular box.",
+      "text": "A delivery truck pulled into his driveway, and it dropped off a long, rectangular box.",
       "startSec": 45.54,
       "endSec": 50.48,
       "zh": "一辆送货车开进他的车道，卸下了一个长长的长方形箱子。"
     },
     {
       "id": "englishpod-dialogue-0011-019",
-      "text": "It almost looked like a coffin.",
+      "text": "It almost looked like a coffin!",
       "startSec": 51.08,
       "endSec": 52.36,
       "zh": "看起来几乎像口棺材。"
     },
     {
       "id": "englishpod-dialogue-0011-020",
-      "text": "You see?",
+      "text": "You see!",
       "startSec": 53.24,
       "endSec": 53.8,
       "zh": "你看吧？"
     },
     {
       "id": "englishpod-dialogue-0011-021",
-      "text": "Why would he?",
+      "text": "Why would he... C:",
       "startSec": 54.3,
       "endSec": 55.18,
       "zh": "他为什么要这样？"
     },
     {
       "id": "englishpod-dialogue-0011-022",
-      "text": "Hello, ladies.",
+      "text": "Hello ladies... Ah,",
       "startSec": 55.28,
       "endSec": 55.76,
       "zh": "你们好，女士们。"
@@ -173,28 +173,28 @@
     },
     {
       "id": "englishpod-dialogue-0011-024",
-      "text": "You scared the heck out of me.",
+      "text": "You scared the heck out of me!",
       "startSec": 57.5,
       "endSec": 59.16,
       "zh": "你吓死我了。"
     },
     {
       "id": "englishpod-dialogue-0011-025",
-      "text": "This is my friend Doris.",
+      "text": "This is my friend Doris. A",
       "startSec": 59.42,
       "endSec": 60.84,
       "zh": "这是我朋友多丽丝。"
     },
     {
       "id": "englishpod-dialogue-0011-026",
-      "text": "Pleasure to meet you.",
+      "text": "pleasure to meet you... If you",
       "startSec": 61.08,
       "endSec": 62.3,
       "zh": "很高兴认识你。"
     },
     {
       "id": "englishpod-dialogue-0011-027",
-      "text": "If you're not doing anything tonight, I'd like to have you both for dinner.",
+      "text": "are not doing anything tonight, I would like to have you both for dinner.I",
       "startSec": 62.76,
       "endSec": 66.32,
       "zh": "如果你们今晚没事，我想请你们两位吃晚饭。"
@@ -208,7 +208,7 @@
     },
     {
       "id": "englishpod-dialogue-0011-029",
-      "text": "I'd like to have you both over for dinner.",
+      "text": "Would like to have you both over for dinner.",
       "startSec": 68.56,
       "endSec": 71.38,
       "zh": "我想请你们两位过来吃晚饭。"

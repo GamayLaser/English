@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "039e6ac1abc20ebcb276c1f4d325bce202d75d20df1ab4dde2faa63647a2e784",
   "duration": 77.662,
-  "content": "EnglishPod.com\nBobby, come here.\nLook what I got here.\nWhat is that?\nA chess board.\nDaddy's gonna teach you how to play.\nCool!\nOkay, each player gets 16 pieces.\nYou can be the white ones and I'll play with the black pieces.\nNow in the front, you set up the pawns.\nThose are the least viable pieces, and can only move one space forward.\nWhen you're about to capture another piece, it can move one space diagonally.\nWhat about all these other pieces?\nSee this one?\nIt looks like a tower.\nIt's called the Rook.\nThe one with the tall hat is called the Bishop.\nSee this little horsey?\nThis is called the Knight.\nIt's a very important piece, so it's best not to let your opponent capture it.\nAnd these two?\nThey are husband and wife.\nThat's right.\nThat's the queen and that's the king.\nIf the other player captures your king, he will say, Checkmate, and the game is over.\nDoesn't this sound fun?\nNah.\nThis sounds boring.\nI'm gonna go play killer zombies on my PlayStation.",
+  "content": "EnglishPod.com\nBobby! Come here,\nlook what I got you!\nWhat is that?\nA chess board!\nDaddy is going to teach you how to play!\nCool!\nOk, each player gets 16 pieces.\nYou can be the white ones and I'll play with the black pieces.\nNow in the front, you set up the pawns.\nThose are the least valuable pieces and can only move one space forward.\nWhen you are about to capture another piece, it can move one space diagonally.\nWhat about all these other pieces?\nSee this one\nthat looks like a tower?\nIt's called the rook.\nThe one with the tall hat is called the bishop.\nSee this little horsey?\nThis is called the knight,\nit's a very important piece so it's best to not let your opponent capture it.\nAnd these two?\nThey are husband and wife?\nThat's right!\nThat's the queen and that's the king.\nIf the other player captures your king, he will say \"Check Mate\" and the game is over!\nDoesn't this sound fun?\nNah!\nThis is boring!\nI'm gonna go play Killer Zombies on my PlayStation!",
   "cues": [
     {
       "id": "englishpod-dialogue-0139-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0139-002",
-      "text": "Bobby, come here.",
+      "text": "Bobby! Come here,",
       "startSec": 5.74,
       "endSec": 7.32,
       "zh": "博比，过来。"
     },
     {
       "id": "englishpod-dialogue-0139-003",
-      "text": "Look what I got here.",
+      "text": "look what I got you!",
       "startSec": 7.62,
       "endSec": 8.58,
       "zh": "看看我这儿有什么。"
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0139-005",
-      "text": "A chess board.",
+      "text": "A chess board!",
       "startSec": 11.04,
       "endSec": 11.9,
       "zh": "一个棋盘。"
     },
     {
       "id": "englishpod-dialogue-0139-006",
-      "text": "Daddy's gonna teach you how to play.",
+      "text": "Daddy is going to teach you how to play!",
       "startSec": 12.42,
       "endSec": 14.02,
       "zh": "爸爸要教你下棋。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0139-008",
-      "text": "Okay, each player gets 16 pieces.",
+      "text": "Ok, each player gets 16 pieces.",
       "startSec": 15.68,
       "endSec": 19.3,
       "zh": "好，每个玩家有16个棋子。"
@@ -82,14 +82,14 @@
     },
     {
       "id": "englishpod-dialogue-0139-011",
-      "text": "Those are the least viable pieces, and can only move one space forward.",
+      "text": "Those are the least valuable pieces and can only move one space forward.",
       "startSec": 26.52,
       "endSec": 31.42,
       "zh": "这些是最弱的棋子，只能向前走一格。"
     },
     {
       "id": "englishpod-dialogue-0139-012",
-      "text": "When you're about to capture another piece, it can move one space diagonally.",
+      "text": "When you are about to capture another piece, it can move one space diagonally.",
       "startSec": 32.1,
       "endSec": 36.94,
       "zh": "当你要吃子时，它可以斜着走一格。"
@@ -103,28 +103,28 @@
     },
     {
       "id": "englishpod-dialogue-0139-014",
-      "text": "See this one?",
+      "text": "See this one",
       "startSec": 39.8,
       "endSec": 40.78,
       "zh": "看到这个了吗？"
     },
     {
       "id": "englishpod-dialogue-0139-015",
-      "text": "It looks like a tower.",
+      "text": "that looks like a tower?",
       "startSec": 40.92,
       "endSec": 41.84,
       "zh": "它看起来像一座塔。"
     },
     {
       "id": "englishpod-dialogue-0139-016",
-      "text": "It's called the Rook.",
+      "text": "It's called the rook.",
       "startSec": 42.36,
       "endSec": 43.26,
       "zh": "它叫车。"
     },
     {
       "id": "englishpod-dialogue-0139-017",
-      "text": "The one with the tall hat is called the Bishop.",
+      "text": "The one with the tall hat is called the bishop.",
       "startSec": 43.6,
       "endSec": 46.18,
       "zh": "戴着高帽子的那个叫象。"
@@ -138,14 +138,14 @@
     },
     {
       "id": "englishpod-dialogue-0139-019",
-      "text": "This is called the Knight.",
+      "text": "This is called the knight,",
       "startSec": 48.82,
       "endSec": 50.0,
       "zh": "这叫马。"
     },
     {
       "id": "englishpod-dialogue-0139-020",
-      "text": "It's a very important piece, so it's best not to let your opponent capture it.",
+      "text": "it's a very important piece so it's best to not let your opponent capture it.",
       "startSec": 50.54,
       "endSec": 55.25,
       "zh": "它是非常重要的棋子，所以最好不要让你的对手吃掉它。"
@@ -159,14 +159,14 @@
     },
     {
       "id": "englishpod-dialogue-0139-022",
-      "text": "They are husband and wife.",
+      "text": "They are husband and wife?",
       "startSec": 56.8,
       "endSec": 58.1,
       "zh": "他们是夫妻。"
     },
     {
       "id": "englishpod-dialogue-0139-023",
-      "text": "That's right.",
+      "text": "That's right!",
       "startSec": 58.56,
       "endSec": 59.42,
       "zh": "没错。"
@@ -180,7 +180,7 @@
     },
     {
       "id": "englishpod-dialogue-0139-025",
-      "text": "If the other player captures your king, he will say, Checkmate, and the game is over.",
+      "text": "If the other player captures your king, he will say \"Check Mate\" and the game is over!",
       "startSec": 61.98,
       "endSec": 67.0,
       "zh": "如果对方吃了你的王，他会说“将死”，游戏就结束了。"
@@ -194,21 +194,21 @@
     },
     {
       "id": "englishpod-dialogue-0139-027",
-      "text": "Nah.",
+      "text": "Nah!",
       "startSec": 69.36,
       "endSec": 69.82,
       "zh": "不。"
     },
     {
       "id": "englishpod-dialogue-0139-028",
-      "text": "This sounds boring.",
+      "text": "This is boring!",
       "startSec": 70.28,
       "endSec": 71.42,
       "zh": "这听起来很无聊。"
     },
     {
       "id": "englishpod-dialogue-0139-029",
-      "text": "I'm gonna go play killer zombies on my PlayStation.",
+      "text": "I'm gonna go play Killer Zombies on my PlayStation!",
       "startSec": 72.06,
       "endSec": 74.28,
       "zh": "我要去玩我的PlayStation上的杀僵尸游戏。"

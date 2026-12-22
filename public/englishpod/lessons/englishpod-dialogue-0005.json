@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "305970f11ec842efbd6a3799c5d9c12e3285e5cbc9c82f8da3f7b38958223c07",
   "duration": 49.842,
-  "content": "I can't believe it took us two hours to get here.\nThe traffic in New York is unbelievable.\nYeah, but just relax honey, we're here and we're going on vacation.\nIn a few hours we'll be in Hawaii and you'll be on the golf course.\nI don't know, look at that line.\nIt must be a mile long.\nThere's no way I'm waiting for another two hours.\nHoney, don't.\nhey man the end of the line is over there yeah no seriously I was here first and you can't cut in line like this says who I do so sue me all right that's it",
+  "content": "I can't believe it took us two hours to get here.\nThe traffic in New York is unbelievable.\nYeah, but just relax honey, we're here and we're going on vacation.\nIn a few hours we'll be in Hawaii, and you'll be on the golf course.\nOh no! Look at that line!\nIt must be a mile long!\nThere's no way I'm waiting for another two hours.\nHoney... don't...\nHey man, the end of the line is over there.\nYeah... No seriously, I was here first, and you can't cut in line like this.\nSays who?\nI do!\nSo sue me!\nAll right, that's it.",
   "cues": [
     {
       "id": "englishpod-dialogue-0005-001",
@@ -33,21 +33,21 @@
     },
     {
       "id": "englishpod-dialogue-0005-004",
-      "text": "In a few hours we'll be in Hawaii and you'll be on the golf course.",
+      "text": "In a few hours we'll be in Hawaii, and you'll be on the golf course.",
       "startSec": 17.4,
       "endSec": 20.38,
       "zh": "再过几个小时我们就到夏威夷了，你就能在高尔夫球场上了。"
     },
     {
       "id": "englishpod-dialogue-0005-005",
-      "text": "I don't know, look at that line.",
+      "text": "Oh no! Look at that line!",
       "startSec": 20.8,
       "endSec": 22.24,
       "zh": "我不知道，看看那条队。"
     },
     {
       "id": "englishpod-dialogue-0005-006",
-      "text": "It must be a mile long.",
+      "text": "It must be a mile long!",
       "startSec": 22.64,
       "endSec": 23.79,
       "zh": "肯定有一英里长。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0005-008",
-      "text": "Honey, don't.",
+      "text": "Honey... don't...",
       "startSec": 26.78,
       "endSec": 27.92,
       "zh": "亲爱的，别。"
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0005-009-2",
-      "text": "Yeah, no, seriously, I was here first and you can't cut in line like this.",
+      "text": "Yeah... No seriously, I was here first, and you can't cut in line like this.",
       "startSec": 33.7,
       "endSec": 37.96,
       "zh": "不，说真的，我先来的，你不能这样插队。"
@@ -89,14 +89,14 @@
     },
     {
       "id": "englishpod-dialogue-0005-009-4",
-      "text": "I do.",
+      "text": "I do!",
       "startSec": 38.57,
       "endSec": 39.14,
       "zh": "我说的。"
     },
     {
       "id": "englishpod-dialogue-0005-009-5",
-      "text": "So sue me.",
+      "text": "So sue me!",
       "startSec": 39.16,
       "endSec": 40.01,
       "zh": "那你去告我啊。"

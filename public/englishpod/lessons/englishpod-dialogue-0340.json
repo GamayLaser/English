@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "7129217cd70793edf594e39bdf03f6a1faf520b66c7e04d61d771501edf08da7",
   "duration": 53.133,
-  "content": "EnglishPod.com\nIt's almost midnight.\nWe're about to start a brand new year.\nI know, it's so exciting.\nA new year is always like a clean slate.\nA fresh start to accomplish any dreams, objectives and goals.\nDo you have a new year's resolution?\nI was thinking about it, but I'm never able to keep my new year's resolutions.\nLast year, for example, I joined a gym and only went twice.\nYeah, I know what you mean.\nThat's why this year I am keeping things more simple.\nMaybe like getting together with friends I haven't seen in a long time, or doing some volunteering work.\nThat seems reasonable.\nWe should get together and watch the ball drop in Times Square.\nSure.\nAs long as you don't try to kiss me at midnight.\nWell we can't break tradition.\nIt's bad luck!",
+  "content": "EnglishPod.com\nIt's almost midnight!\nWe are about to start a brand new year!\nIknow it's so exciting!\nA new year is always like a clean slate.\nFresh start to accomplish any dreams, objectives and goals.\nDo you have a New Year's resolution?\nI was thinking about it, but I'm never able to keep my New Year's resolution.\nLast year for example I joined a gym and only went twice.\nYeah I know what you mean.\nThat's why this year I am keeping things more simple.\nMaybe like getting together with friends I haven't seen in a long time, or doing some volunteering work.\nThat seems reasonable.\nWe should get together and watch the ball drop in Times Square.\nSure,\nas long as you don't try to kiss me at midnight!\nWell, we can't break tradition!\nIt's bad luck!",
   "cues": [
     {
       "id": "englishpod-dialogue-0340-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0340-002",
-      "text": "It's almost midnight.",
+      "text": "It's almost midnight!",
       "startSec": 6.84,
       "endSec": 8.0,
       "zh": "快到午夜了。"
     },
     {
       "id": "englishpod-dialogue-0340-003",
-      "text": "We're about to start a brand new year.",
+      "text": "We are about to start a brand new year!",
       "startSec": 8.34,
       "endSec": 10.36,
       "zh": "我们即将迎来崭新的一年。"
     },
     {
       "id": "englishpod-dialogue-0340-004",
-      "text": "I know, it's so exciting.",
+      "text": "Iknow it's so exciting!",
       "startSec": 10.68,
       "endSec": 12.3,
       "zh": "我知道，太令人兴奋了。"
@@ -47,35 +47,35 @@
     },
     {
       "id": "englishpod-dialogue-0340-006",
-      "text": "A fresh start to accomplish any dreams, objectives and goals.",
+      "text": "Fresh start to accomplish any dreams, objectives and goals.",
       "startSec": 14.78,
       "endSec": 17.96,
       "zh": "一个全新的开始，去实现任何梦想、目标和计划。"
     },
     {
       "id": "englishpod-dialogue-0340-007",
-      "text": "Do you have a new year's resolution?",
+      "text": "Do you have a New Year's resolution?",
       "startSec": 18.24,
       "endSec": 19.92,
       "zh": "你有新年决心吗？"
     },
     {
       "id": "englishpod-dialogue-0340-008",
-      "text": "I was thinking about it, but I'm never able to keep my new year's resolutions.",
+      "text": "I was thinking about it, but I'm never able to keep my New Year's resolution.",
       "startSec": 20.54,
       "endSec": 23.7,
       "zh": "我本来在考虑，但我从来没能坚持我的新年决心。"
     },
     {
       "id": "englishpod-dialogue-0340-009",
-      "text": "Last year, for example, I joined a gym and only went twice.",
+      "text": "Last year for example I joined a gym and only went twice.",
       "startSec": 24.16,
       "endSec": 27.26,
       "zh": "比如去年，我办了张健身卡，只去了两次。"
     },
     {
       "id": "englishpod-dialogue-0340-010",
-      "text": "Yeah, I know what you mean.",
+      "text": "Yeah I know what you mean.",
       "startSec": 27.66,
       "endSec": 29.32,
       "zh": "是啊，我明白你的意思。"
@@ -110,21 +110,21 @@
     },
     {
       "id": "englishpod-dialogue-0340-015",
-      "text": "Sure.",
+      "text": "Sure,",
       "startSec": 42.04,
       "endSec": 42.48,
       "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0340-016",
-      "text": "As long as you don't try to kiss me at midnight.",
+      "text": "as long as you don't try to kiss me at midnight!",
       "startSec": 42.8,
       "endSec": 45.36,
       "zh": "只要你别在午夜时亲我就行。"
     },
     {
       "id": "englishpod-dialogue-0340-017",
-      "text": "Well we can't break tradition.",
+      "text": "Well, we can't break tradition!",
       "startSec": 45.82,
       "endSec": 47.16,
       "zh": "我们不能打破传统。"

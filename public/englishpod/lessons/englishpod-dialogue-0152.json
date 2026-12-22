@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "deaf88472feaa1836765fcd15f9be4acc9883bc0212761592f495ba0f777d55b",
   "duration": 69.695,
-  "content": "EnglishPod.com Hey,\nMary, can you cut that out?\nCut what out?\nI'm not doing anything.\nThe tapping of your pen on your desk?\nIt's driving me crazy.\nFine.\nBy the way, would you mind not slurping your coffee every time you have a cup?\nI don't slurp my coffee.\nAnd plus, how can you hear it when you're shouting into your phone all the time?\nYou've got to be kidding me.\nYou're complaining about me talking on the phone when you go out for a cigarette break ten times a day to shoot the breeze?\nLook, we have a lot of accumulated anger from working in these conditions.\nAnd it's probably okay to let off steam once in a while.\nBut it's probably not a good idea to keep it up.\nI'm willing to forgive and forget if you are.\nFine.\nLet's call it truce.\nI'll try to be more considerate and keep the noise down.\nYeah, I'll try to do the same.\nSo, I was wondering,\ndo you want to go out to dinner Friday night?",
+  "content": "EnglishPod.com Hey,\nMary, can you cut that out?\nCut what out\nI'm not doing anything.\nThe tapping of your pen on your desk.\nIt's driving me crazy.\nFine!\nBy the way would you mind not slurping your coffee every time you have a cup!\nI don't slurp my coffee.\nAnd plus, how can you hear it when you're shouting into your phone all the time?\nYou 've got to be kidding me!\nYou're complaining about me talking on the phone when you go out for a cigarette break ten times a day to shoot the breeze?\nLook, we have a lot of accumulated anger from working in these conditions,\nand it's probably okay to let off steam once in a while\nBut, it's probably not a good idea to keep it up\nI'm willing to forgive and forget and if you are.\nFine.\nLet's call a truce.\nI'll try to more considerate and to keep the noise down\nYeah, I'll try to do the same.\nSo, I was wondering\nyou wanna go out to dinner Friday night?",
   "cues": [
     {
       "id": "englishpod-dialogue-0152-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0152-003",
-      "text": "Cut what out?",
+      "text": "Cut what out",
       "startSec": 8.38,
       "endSec": 9.2,
       "zh": "别怎样？"
@@ -40,7 +40,7 @@
     },
     {
       "id": "englishpod-dialogue-0152-005",
-      "text": "The tapping of your pen on your desk?",
+      "text": "The tapping of your pen on your desk.",
       "startSec": 10.58,
       "endSec": 13.16,
       "zh": "你用笔敲桌子的声音？"
@@ -54,14 +54,14 @@
     },
     {
       "id": "englishpod-dialogue-0152-007",
-      "text": "Fine.",
+      "text": "Fine!",
       "startSec": 15.36,
       "endSec": 15.78,
       "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0152-008",
-      "text": "By the way, would you mind not slurping your coffee every time you have a cup?",
+      "text": "By the way would you mind not slurping your coffee every time you have a cup!",
       "startSec": 16.36,
       "endSec": 20.54,
       "zh": "顺便说一下，你每次喝咖啡能不能别发出咕噜声？"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0152-011",
-      "text": "You've got to be kidding me.",
+      "text": "You 've got to be kidding me!",
       "startSec": 27.44,
       "endSec": 29.04,
       "zh": "你在开玩笑吧。"
@@ -96,28 +96,28 @@
     },
     {
       "id": "englishpod-dialogue-0152-013",
-      "text": "Look, we have a lot of accumulated anger from working in these conditions.",
+      "text": "Look, we have a lot of accumulated anger from working in these conditions,",
       "startSec": 36.44,
       "endSec": 40.5,
       "zh": "听着，我们在这种环境下工作积累了很多怒气。"
     },
     {
       "id": "englishpod-dialogue-0152-014",
-      "text": "And it's probably okay to let off steam once in a while.",
+      "text": "and it's probably okay to let off steam once in a while",
       "startSec": 40.86,
       "endSec": 43.76,
       "zh": "偶尔发泄一下也许没问题。"
     },
     {
       "id": "englishpod-dialogue-0152-015",
-      "text": "But it's probably not a good idea to keep it up.",
+      "text": "But, it's probably not a good idea to keep it up",
       "startSec": 44.06,
       "endSec": 46.28,
       "zh": "但一直这样下去可能不太好。"
     },
     {
       "id": "englishpod-dialogue-0152-016",
-      "text": "I'm willing to forgive and forget if you are.",
+      "text": "I'm willing to forgive and forget and if you are.",
       "startSec": 46.74,
       "endSec": 49.2,
       "zh": "如果你愿意，我也愿意既往不咎。"
@@ -131,14 +131,14 @@
     },
     {
       "id": "englishpod-dialogue-0152-018",
-      "text": "Let's call it truce.",
+      "text": "Let's call a truce.",
       "startSec": 50.26,
       "endSec": 51.22,
       "zh": "我们休战吧。"
     },
     {
       "id": "englishpod-dialogue-0152-019",
-      "text": "I'll try to be more considerate and keep the noise down.",
+      "text": "I'll try to more considerate and to keep the noise down",
       "startSec": 51.68,
       "endSec": 54.58,
       "zh": "我会尽量多体谅别人，小声一点。"
@@ -152,14 +152,14 @@
     },
     {
       "id": "englishpod-dialogue-0152-021",
-      "text": "So, I was wondering,",
+      "text": "So, I was wondering",
       "startSec": 57.25,
       "endSec": 58.47,
       "zh": "所以，我在想，"
     },
     {
       "id": "englishpod-dialogue-0152-022",
-      "text": "do you want to go out to dinner Friday night?",
+      "text": "you wanna go out to dinner Friday night?",
       "startSec": 59.44,
       "endSec": 60.96,
       "zh": "周五晚上你想出去吃晚饭吗？"

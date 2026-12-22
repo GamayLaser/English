@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "b5a13c2be730cf1ef79c9c75184f2b3405aa1d43d4bad83ea24835c7c5b8ae9a",
   "duration": 86.282,
-  "content": "EnglishPod.com\nHello there.\nCome on in.\nDon't just stand there.\nCome and take a seat.\nUm, okay.\nWell, I just want to trim nothing too fancy.\nOh my gosh your hair is amazing so silky so shiny I am gonna work my magic on your hair you hear me you are gonna look like a million box okay can you make sure my sideburns are even and you just take a\nlittle off the top don't you I love your curly hair.\nIt's so fluffy and cute.\nYou should totally let it grow out and Afro would look great on you.\nUm, no.\nOkay, but you are going to be my masterpiece.",
+  "content": "EnglishPod.com\nHello there!\nCome on in!\nDon't just stand there!\nCome and take a seat!\nUm, okay.\nWell, I just want a trim. Nothing too fancy.\nOh my gosh! Your hair is amazing! So silky, so shiny! I am going to work my magic on your hair! You hear me? You are going to look like a million bucks! Okay. Um... can you make sure my sideburns are even and you just take a\nlittle off the top don't you I love your curly hair.\nIt's so fluffy and cute!\nYou should totally let it grow out. An afro would look great on you!\nUm... no.\nOkay, but you are going to be my masterpiece!",
   "cues": [
     {
       "id": "englishpod-dialogue-0081-001",
@@ -19,28 +19,28 @@
     },
     {
       "id": "englishpod-dialogue-0081-002",
-      "text": "Hello there.",
+      "text": "Hello there!",
       "startSec": 12.68,
       "endSec": 13.76,
       "zh": "你好呀。"
     },
     {
       "id": "englishpod-dialogue-0081-003",
-      "text": "Come on in.",
+      "text": "Come on in!",
       "startSec": 14.2,
       "endSec": 15,
       "zh": "快进来。"
     },
     {
       "id": "englishpod-dialogue-0081-004",
-      "text": "Don't just stand there.",
+      "text": "Don't just stand there!",
       "startSec": 15.36,
       "endSec": 16.52,
       "zh": "别光站在那儿。"
     },
     {
       "id": "englishpod-dialogue-0081-005",
-      "text": "Come and take a seat.",
+      "text": "Come and take a seat!",
       "startSec": 16.8,
       "endSec": 17.98,
       "zh": "过来坐下吧。"
@@ -54,14 +54,14 @@
     },
     {
       "id": "englishpod-dialogue-0081-007",
-      "text": "Well, I just want to trim nothing too fancy.",
+      "text": "Well, I just want a trim. Nothing too fancy.",
       "startSec": 19.96,
       "endSec": 22.75,
       "zh": "嗯，我只想稍微修一下，不用太花哨。"
     },
     {
       "id": "englishpod-dialogue-0081-008",
-      "text": "Oh my gosh your hair is amazing so silky so shiny I am gonna work my magic on your hair you hear me you are gonna look like a million box okay can you make sure my sideburns are even and you just take a.",
+      "text": "Oh my gosh! Your hair is amazing! So silky, so shiny! I am going to work my magic on your hair! You hear me? You are going to look like a million bucks! Okay. Um... can you make sure my sideburns are even and you just take a",
       "startSec": 22.78,
       "endSec": 46.13,
       "zh": "天哪，你的头发太棒了，又顺又亮。我要在你的头发上施展我的魔法，你听到了吗？你会看起来像百万美元一样。好的，你能确保我的鬓角剪齐吗？然后你只要把头顶稍微剪掉一点。"
@@ -75,28 +75,28 @@
     },
     {
       "id": "englishpod-dialogue-0081-010",
-      "text": "It's so fluffy and cute.",
+      "text": "It's so fluffy and cute!",
       "startSec": 54.58,
       "endSec": 56.72,
       "zh": "它毛茸茸的，好可爱。"
     },
     {
       "id": "englishpod-dialogue-0081-011",
-      "text": "You should totally let it grow out and Afro would look great on you.",
+      "text": "You should totally let it grow out. An afro would look great on you!",
       "startSec": 57.2,
       "endSec": 61.54,
       "zh": "你真的应该让它留长，爆炸头会很适合你。"
     },
     {
       "id": "englishpod-dialogue-0081-012",
-      "text": "Um, no.",
+      "text": "Um... no.",
       "startSec": 61.84,
       "endSec": 62.96,
       "zh": "呃，不要。"
     },
     {
       "id": "englishpod-dialogue-0081-013",
-      "text": "Okay, but you are going to be my masterpiece.",
+      "text": "Okay, but you are going to be my masterpiece!",
       "startSec": 63.34,
       "endSec": 66.32,
       "zh": "好吧，但你会成为我的杰作。"

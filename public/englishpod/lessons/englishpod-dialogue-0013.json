@@ -8,11 +8,11 @@
   "kind": "dg",
   "pdfSha256": "02161a936fb8e399a2c7e6d38a10ff5c40540a83dc4c372248aac4f31793b0d2",
   "duration": 60.839,
-  "content": "EnglishPod.com Okay, so now the last point on our agenda.\nJill, let's go over the profit and loss statement.\nGreat.\nWell, the main issue here, as you can see, is that our expenses are through the roof.\nLet's see.\nThese numbers are off the charts.\nWhat's going on here?\nWell, um, sir, the company expenditures on entertainment and travel are out of control.\nLook at these bills, for example.\nJust this month, we've paid over $20,000 for hotel charges.\nOkay, thank you.\nI'll look into it.\nThe list goes on and on.\nHere, this is a bill for $5,000 for spa treatments.\nThank you.\nThat will be all.\nI'll take care of it.\nLook at this one, sir.\n$8,000 were expensed in one night at a place called Wild Thing.\nOkay, I get it.\nThank you for your very thorough analysis.",
+  "content": "OK, so now the last point on our agenda.\nJill, let's go over the profit and loss statement.\nGreat.\nWell, the main issue here, as you can see, is that our expenses are through the roof.\nLet's see...\nThese numbers are off the charts!\nWhat's going on here!\nWell, um, sir, the company expenditures on entertainment and travel are out of control.\nLook at these bills for example.\nJust this month we've paid over twenty thousand dollars for hotel charges!\nOK, thank you.\nI'll look into it.\nThe list goes on and on.\nHere, this is a bill for five thousand dollars for spa treatments!\nThank you;\nthat will be all.\nI'll take care of it.\nLook at this one sir,\neight thousand dollars were spent in one night at a place called \"Wild Things\"?!\nOK, I get it!!\nThank you for your very thorough analysis!",
   "cues": [
     {
       "id": "englishpod-dialogue-0013-001",
-      "text": "EnglishPod.com Okay, so now the last point on our agenda.",
+      "text": "OK, so now the last point on our agenda.",
       "startSec": 1.3,
       "endSec": 8.24,
       "zh": "EnglishPod.com 好的，现在我们议程上的最后一点。"
@@ -40,21 +40,21 @@
     },
     {
       "id": "englishpod-dialogue-0013-005",
-      "text": "Let's see.",
+      "text": "Let's see...",
       "startSec": 17.54,
       "endSec": 18.22,
       "zh": "我看看。"
     },
     {
       "id": "englishpod-dialogue-0013-006",
-      "text": "These numbers are off the charts.",
+      "text": "These numbers are off the charts!",
       "startSec": 18.74,
       "endSec": 20.4,
       "zh": "这些数字简直爆表了。"
     },
     {
       "id": "englishpod-dialogue-0013-007",
-      "text": "What's going on here?",
+      "text": "What's going on here!",
       "startSec": 20.44,
       "endSec": 21.28,
       "zh": "这是怎么回事？"
@@ -68,21 +68,21 @@
     },
     {
       "id": "englishpod-dialogue-0013-009",
-      "text": "Look at these bills, for example.",
+      "text": "Look at these bills for example.",
       "startSec": 27.84,
       "endSec": 29.68,
       "zh": "比如看看这些账单。"
     },
     {
       "id": "englishpod-dialogue-0013-010",
-      "text": "Just this month, we've paid over $20,000 for hotel charges.",
+      "text": "Just this month we've paid over twenty thousand dollars for hotel charges!",
       "startSec": 30.06,
       "endSec": 34.44,
       "zh": "仅这个月，我们就支付了超过两万美元的酒店费用。"
     },
     {
       "id": "englishpod-dialogue-0013-011",
-      "text": "Okay, thank you.",
+      "text": "OK, thank you.",
       "startSec": 34.9,
       "endSec": 35.92,
       "zh": "好的，谢谢。"
@@ -103,21 +103,21 @@
     },
     {
       "id": "englishpod-dialogue-0013-014",
-      "text": "Here, this is a bill for $5,000 for spa treatments.",
+      "text": "Here, this is a bill for five thousand dollars for spa treatments!",
       "startSec": 39.18,
       "endSec": 42.4,
       "zh": "这里，这是一张五千美元的水疗账单。"
     },
     {
       "id": "englishpod-dialogue-0013-015",
-      "text": "Thank you.",
+      "text": "Thank you;",
       "startSec": 42.54,
       "endSec": 43.18,
       "zh": "谢谢。"
     },
     {
       "id": "englishpod-dialogue-0013-016",
-      "text": "That will be all.",
+      "text": "that will be all.",
       "startSec": 43.44,
       "endSec": 44.36,
       "zh": "就到这里吧。"
@@ -131,28 +131,28 @@
     },
     {
       "id": "englishpod-dialogue-0013-018",
-      "text": "Look at this one, sir.",
+      "text": "Look at this one sir,",
       "startSec": 45.72,
       "endSec": 46.68,
       "zh": "看看这张，先生。"
     },
     {
       "id": "englishpod-dialogue-0013-019",
-      "text": "$8,000 were expensed in one night at a place called Wild Thing.",
+      "text": "eight thousand dollars were spent in one night at a place called \"Wild Things\"?!",
       "startSec": 46.92,
       "endSec": 51.62,
       "zh": "一个晚上就在一个叫“狂野之物”的地方报销了八千美元。"
     },
     {
       "id": "englishpod-dialogue-0013-020",
-      "text": "Okay, I get it.",
+      "text": "OK, I get it!!",
       "startSec": 51.72,
       "endSec": 52.78,
       "zh": "好了，我知道了。"
     },
     {
       "id": "englishpod-dialogue-0013-021",
-      "text": "Thank you for your very thorough analysis.",
+      "text": "Thank you for your very thorough analysis!",
       "startSec": 52.86,
       "endSec": 55.94,
       "zh": "谢谢你非常详尽的分析。"

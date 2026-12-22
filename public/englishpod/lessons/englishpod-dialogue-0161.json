@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "e88648f00073629f973c8df291811a413a4f247e89debfd65c8663d334235a46",
   "duration": 67.736,
-  "content": "EnglishPod.com\nMark, where have you been?\nI've been calling you all morning.\nI've been playing computer games.\nWhat?\nSo you blew me off yesterday and today over a stupid video game.\nWhat game is so important that you have no time for me anymore?\nWhat are you playing?\nIt's called Counter Strike.\nIt's a first-person shooter game.\nIt's awesome!\nIt's a multiplayer game where you can go online and compete against players from all over the world.\nYou've been wasting your time on this.\nI can't believe it.\nIt doesn't even look fun or challenging.\nMy laptop is on my bed.\nIf you think it's so easy then get online and try to beat me.\nFine!\nDamn it!\nHow are you killing me with a single shot?\nIt's not fair!\nI don't want to play anymore!\nLet's go get something to eat.\nCan you bring me something?\nI'm totally hooked on this game.",
+  "content": "EnglishPod.com\nMark, Where have you been?\nI've been calling you all morning.\nI've been playing computer games.\nWhat?\nSo you blew me off yesterday and today over a stupid video game?\nWhat game is so important that you have no time for me anymore?\nWhat are you playing?\nIt's called Counter Strike\nIt's a first person shooter game.\nIt's awesome.\nIt's a multi player game where you can go online and compete against players from all over the world.\nYou've been wasting your time on this?\nI can't believe it!\nIt doesn't even look fun or challenging! B:\nMy laptop is on my bed.\nIf you think it's so easy then get onlineand try to beat me.\nFine!\nDamm it!\nHow are you killing me with a single shot?\nIt's not fair!\nI don't want to play anymore!\nLet's go get something to eat.\nCan you bring me something?\nI am totally hooked on this game!",
   "cues": [
     {
       "id": "englishpod-dialogue-0161-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0161-002",
-      "text": "Mark, where have you been?",
+      "text": "Mark, Where have you been?",
       "startSec": 4.82,
       "endSec": 8.71,
       "zh": "马克，你去哪儿了？"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0161-006",
-      "text": "So you blew me off yesterday and today over a stupid video game.",
+      "text": "So you blew me off yesterday and today over a stupid video game?",
       "startSec": 13.0,
       "endSec": 16.36,
       "zh": "所以你昨天和今天都为了一个愚蠢的电子游戏放我鸽子。"
@@ -68,49 +68,49 @@
     },
     {
       "id": "englishpod-dialogue-0161-009",
-      "text": "It's called Counter Strike.",
+      "text": "It's called Counter Strike",
       "startSec": 20.54,
       "endSec": 21.82,
       "zh": "叫《反恐精英》。"
     },
     {
       "id": "englishpod-dialogue-0161-010",
-      "text": "It's a first-person shooter game.",
+      "text": "It's a first person shooter game.",
       "startSec": 21.86,
       "endSec": 23.27,
       "zh": "是一款第一人称射击游戏。"
     },
     {
       "id": "englishpod-dialogue-0161-011",
-      "text": "It's awesome!",
+      "text": "It's awesome.",
       "startSec": 23.3,
       "endSec": 24.02,
       "zh": "超棒的！"
     },
     {
       "id": "englishpod-dialogue-0161-012",
-      "text": "It's a multiplayer game where you can go online and compete against players from all over the world.",
+      "text": "It's a multi player game where you can go online and compete against players from all over the world.",
       "startSec": 24.46,
       "endSec": 28.78,
       "zh": "这是一款多人游戏，你可以上网和全世界的玩家对战。"
     },
     {
       "id": "englishpod-dialogue-0161-013",
-      "text": "You've been wasting your time on this.",
+      "text": "You've been wasting your time on this?",
       "startSec": 29.2,
       "endSec": 31.12,
       "zh": "你一直在浪费时间玩这个。"
     },
     {
       "id": "englishpod-dialogue-0161-014",
-      "text": "I can't believe it.",
+      "text": "I can't believe it!",
       "startSec": 31.18,
       "endSec": 32.42,
       "zh": "我真不敢相信。"
     },
     {
       "id": "englishpod-dialogue-0161-015",
-      "text": "It doesn't even look fun or challenging.",
+      "text": "It doesn't even look fun or challenging! B:",
       "startSec": 32.45,
       "endSec": 34.58,
       "zh": "看起来一点都不好玩，也没什么挑战性。"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0161-017",
-      "text": "If you think it's so easy then get online and try to beat me.",
+      "text": "If you think it's so easy then get onlineand try to beat me.",
       "startSec": 36.48,
       "endSec": 39.2,
       "zh": "如果你觉得那么容易，那就上网来试试打败我。"
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0161-019",
-      "text": "Damn it!",
+      "text": "Damm it!",
       "startSec": 53.27,
       "endSec": 54.01,
       "zh": "该死！"
@@ -180,7 +180,7 @@
     },
     {
       "id": "englishpod-dialogue-0161-025",
-      "text": "I'm totally hooked on this game.",
+      "text": "I am totally hooked on this game!",
       "startSec": 62.0,
       "endSec": 63.58,
       "zh": "我完全迷上这个游戏了。"

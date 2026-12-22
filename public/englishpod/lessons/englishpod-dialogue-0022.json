@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "67651bc88cb7f6639f7246158a284a145a2481e8beae1c650f76fe1f9fd18902",
   "duration": 85.238,
-  "content": "EnglishPod.com\nHahahaha!\nIt's Christmas Eve and I have all these presents to deliver.\nWhere's your Christmas spirit?\nWhat'll happen when all the children wake up tomorrow and don't find any gifts in their stockings?\nSorry, buddy.\nYou're parked in a no-parking zone.\nYou were speeding and you have no ID.\nBesides that, even if we let you go now, your sleigh's been impounded and those reindeer were taken to the city zoo.\nWhat?\nThis is unbelievable.\nWhat's this world coming to?\nChristmas is ruined!\nWhat's that up ahead?\nIt looks like...\nelves!\nWhoa!\nThey're shooting candy canes!\nMayday!\nMayday!\nWe're under heavy attack!\nWe need backup!",
+  "content": "EnglishPod.com\nHahahaha!\nIt's Christmas Eve and I have all these presents to deliver.\nWhere's your Christmas spirit?\nWhat'll happen when all the children wake up tomorrow and don't find any gifts in their stockings?\nSorry, buddy.\nYou're parked in a no-parking zone.\nYou were speeding and you have no ID.\nBesides that, even if we let you go now, your sleigh's been impounded and those reindeer were taken to the city zoo.\nWhat?\nThis is unbelievable.\nWhat's this world coming to?\nChristmas is ruined!\nWhat's that up ahead?\nIt looks like...\nElves!\nWhoa!\nThey're shooting candy canes!\nMayday!\nMayday!\nWe're under heavy attack!\nWe need backup!",
   "cues": [
     {
       "id": "englishpod-dialogue-0022-001",
@@ -117,7 +117,7 @@
     },
     {
       "id": "englishpod-dialogue-0022-016",
-      "text": "elves!",
+      "text": "Elves!",
       "startSec": 66.2,
       "endSec": 66.96,
       "zh": "小精灵！"

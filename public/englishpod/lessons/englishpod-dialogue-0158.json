@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "64c1937d33e10beae9402a24cd5ea88707eaf66be0fdb05e8244e65b14aa7788",
   "duration": 70.191,
-  "content": "EnglishPod.com The\nday of the dead has arrived!\nAll souls day and all saints day!\nYour neighbor is crazy.\nWhy is he screaming that?\nBecause today is the first of November, the day of the dead.\nOh, that's right.\nThis is a very special day among many cultures around the world, especially in Latin America.\nSeriously?\nI thought it was just like any other day, except for the fact that people visit the cemetery and remember their loved ones.\nWell, that's just part of it.\nPeople across the world celebrate in different ways.\nIn Mexico, for example, it's common to see people building private altars honoring the deceased,\nusing sugar skulls, preparing the favorite foods and beverages of the departed, and visiting graves with these as gifts.\nIn the Philippines, the tombs are cleaned or repainted.\nCandles are lit and flowers are offered.\nEntire families camp out in cemeteries and sometimes spend a night or two near the relatives' tombs.\nWhoa, that's scary.\nI don't know if I could do that.\nWhy?\nWe should fear the living, not the dead.",
+  "content": "EnglishPod.com The\nDay of the Dead has arrived\nAll Soul's Dayand All Saint's Day!\nYour neighbor is crazy.\nWhy is he screaming that? B:\nBecause today is the first of November the Day of the Dead\nOh, that's right.\nThis is a very special day among many cultures around the world especially in Latin America\nSeriously?\nI thought it was just like any other day, except for the fact that people visit the cemetery and remember their loved ones.\nWell, that's just part of it\nPeople across the world celebrate in different ways.\nIn Mexcio for example it's Common to see people building private altars honoring the\ndeceasedusing sugar skulls, preparing the favorite foods and beverages of the departed and visiting graves with these as gifts.\nIn the Philippines, the tombs are cleaned or repainted,\ncandles are lit and flowers are offered\nEntire families camp out in cemeteries.and sometimes spend a night or two near their relatives' tombs!\nWhoa! That's scary!\nI don't know if I could do that! B:\nWhy?\nWe should fear the living, not the dead.",
   "cues": [
     {
       "id": "englishpod-dialogue-0158-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0158-002",
-      "text": "day of the dead has arrived!",
+      "text": "Day of the Dead has arrived",
       "startSec": 6.7,
       "endSec": 8.54,
       "zh": "亡灵节到了！"
     },
     {
       "id": "englishpod-dialogue-0158-003",
-      "text": "All souls day and all saints day!",
+      "text": "All Soul's Dayand All Saint's Day!",
       "startSec": 8.9,
       "endSec": 11.34,
       "zh": "万灵节和万圣节！"
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0158-005",
-      "text": "Why is he screaming that?",
+      "text": "Why is he screaming that? B:",
       "startSec": 13.16,
       "endSec": 14.36,
       "zh": "他为什么那样大喊？"
     },
     {
       "id": "englishpod-dialogue-0158-006",
-      "text": "Because today is the first of November, the day of the dead.",
+      "text": "Because today is the first of November the Day of the Dead",
       "startSec": 14.88,
       "endSec": 17.84,
       "zh": "因为今天是十一月一日，亡灵节。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0158-008",
-      "text": "This is a very special day among many cultures around the world, especially in Latin America.",
+      "text": "This is a very special day among many cultures around the world especially in Latin America",
       "startSec": 19.52,
       "endSec": 24.44,
       "zh": "这在世界许多文化中都是一个非常特殊的日子，尤其是在拉丁美洲。"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0158-011",
-      "text": "Well, that's just part of it.",
+      "text": "Well, that's just part of it",
       "startSec": 31.36,
       "endSec": 32.98,
       "zh": "那只是其中一部分。"
@@ -96,49 +96,49 @@
     },
     {
       "id": "englishpod-dialogue-0158-013",
-      "text": "In Mexico, for example, it's common to see people building private altars honoring the deceased,.",
+      "text": "In Mexcio for example it's Common to see people building private altars honoring the",
       "startSec": 36.14,
       "endSec": 40.82,
       "zh": "例如在墨西哥，人们通常会搭建私人祭坛来纪念逝者，"
     },
     {
       "id": "englishpod-dialogue-0158-014",
-      "text": "using sugar skulls, preparing the favorite foods and beverages of the departed, and visiting graves with these as gifts.",
+      "text": "deceasedusing sugar skulls, preparing the favorite foods and beverages of the departed and visiting graves with these as gifts.",
       "startSec": 41.34,
       "endSec": 47.76,
       "zh": "使用糖骷髅，准备逝者生前喜爱的食物和饮料，并带着这些作为礼物去扫墓。"
     },
     {
       "id": "englishpod-dialogue-0158-015",
-      "text": "In the Philippines, the tombs are cleaned or repainted.",
+      "text": "In the Philippines, the tombs are cleaned or repainted,",
       "startSec": 48.44,
       "endSec": 51.62,
       "zh": "在菲律宾，人们会清扫或重新粉刷坟墓。"
     },
     {
       "id": "englishpod-dialogue-0158-016",
-      "text": "Candles are lit and flowers are offered.",
+      "text": "candles are lit and flowers are offered",
       "startSec": 52.06,
       "endSec": 54.18,
       "zh": "点燃蜡烛，献上鲜花。"
     },
     {
       "id": "englishpod-dialogue-0158-017",
-      "text": "Entire families camp out in cemeteries and sometimes spend a night or two near the relatives' tombs.",
+      "text": "Entire families camp out in cemeteries.and sometimes spend a night or two near their relatives' tombs!",
       "startSec": 54.76,
       "endSec": 59.88,
       "zh": "全家人会在墓地里露营，有时会在亲人墓旁待上一两个晚上。"
     },
     {
       "id": "englishpod-dialogue-0158-018",
-      "text": "Whoa, that's scary.",
+      "text": "Whoa! That's scary!",
       "startSec": 60.01,
       "endSec": 61.71,
       "zh": "哇，那太吓人了。"
     },
     {
       "id": "englishpod-dialogue-0158-019",
-      "text": "I don't know if I could do that.",
+      "text": "I don't know if I could do that! B:",
       "startSec": 61.85,
       "endSec": 63.23,
       "zh": "我不知道我能不能做到。"

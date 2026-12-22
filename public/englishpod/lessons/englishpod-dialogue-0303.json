@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "adbea78047d348e854a731edde8dd69d86857bc88710448cc5996e10cd9ab993",
   "duration": 40.542,
-  "content": "EnglishPod.com\nHello sir, welcome to Pistol Air Restaurant.\nMay I take your order?\nYes, I would like the chicken, cheese and chiladas with a side of guacamole.\nSorry sir, but we ran out of chicken.\nMay I suggest our delicious beef burritos or cheese quesadillas?\nBoth include a side of guacamole and jalapenos.\nSure, I'll have the burrito.\nDo you have nachos?\nOf course sir, our nachos come with melted cheese and chili.\nSounds good.\nWould you like anything to drink?\nSure, I'll have a corona.",
+  "content": "EnglishPod.com\nHello sir, welcome to Pistolera restaurant.\nMay I take your order?\nYes, I would like the chicken cheese enchiladas with a side of guacamole. I'm\nsorry sir, but we ran out of chicken.\nMay I suggest our delicious beef burritos or cheese quesadillas?\nBoth include a side of guacamole and jalapenos.\nSure I'll have the burrito..\nDo you have nachos? A:\nOf course sir. Our nachos come with melted cheese and chili.\nSounds good.\nWould you like anything to drink? B:\nSure, I'll have a Corona.",
   "cues": [
     {
       "id": "englishpod-dialogue-0303-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0303-002",
-      "text": "Hello sir, welcome to Pistol Air Restaurant.",
+      "text": "Hello sir, welcome to Pistolera restaurant.",
       "startSec": 5.64,
       "endSec": 8.83,
       "zh": "您好，先生，欢迎光临手枪空气餐厅。"
@@ -33,14 +33,14 @@
     },
     {
       "id": "englishpod-dialogue-0303-004",
-      "text": "Yes, I would like the chicken, cheese and chiladas with a side of guacamole.",
+      "text": "Yes, I would like the chicken cheese enchiladas with a side of guacamole. I'm",
       "startSec": 10.48,
       "endSec": 14.82,
       "zh": "好的，我想要鸡肉奶酪卷，配一份鳄梨酱。"
     },
     {
       "id": "englishpod-dialogue-0303-005",
-      "text": "Sorry sir, but we ran out of chicken.",
+      "text": "sorry sir, but we ran out of chicken.",
       "startSec": 14.98,
       "endSec": 17.16,
       "zh": "抱歉，先生，我们的鸡肉卖完了。"
@@ -61,21 +61,21 @@
     },
     {
       "id": "englishpod-dialogue-0303-008",
-      "text": "Sure, I'll have the burrito.",
+      "text": "Sure I'll have the burrito..",
       "startSec": 24.36,
       "endSec": 25.9,
       "zh": "好的，我要牛肉卷饼。"
     },
     {
       "id": "englishpod-dialogue-0303-009",
-      "text": "Do you have nachos?",
+      "text": "Do you have nachos? A:",
       "startSec": 26.18,
       "endSec": 27.2,
       "zh": "你们有烤干酪辣味玉米片吗？"
     },
     {
       "id": "englishpod-dialogue-0303-010",
-      "text": "Of course sir, our nachos come with melted cheese and chili.",
+      "text": "Of course sir. Our nachos come with melted cheese and chili.",
       "startSec": 27.5,
       "endSec": 30.78,
       "zh": "当然有，先生，我们的烤干酪辣味玉米片配有融化的奶酪和辣椒。"
@@ -89,14 +89,14 @@
     },
     {
       "id": "englishpod-dialogue-0303-012",
-      "text": "Would you like anything to drink?",
+      "text": "Would you like anything to drink? B:",
       "startSec": 32.3,
       "endSec": 33.62,
       "zh": "您想喝点什么吗？"
     },
     {
       "id": "englishpod-dialogue-0303-013",
-      "text": "Sure, I'll have a corona.",
+      "text": "Sure, I'll have a Corona.",
       "startSec": 34.1,
       "endSec": 35.52,
       "zh": "好的，我要一瓶科罗娜啤酒。"

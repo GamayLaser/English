@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "160753bc31b1eca086077f4b18ab451a79eb03af98bea5f99f28414f87c56cec",
   "duration": 59.507,
-  "content": "EnglishPod.com\nSo, are we all ready to go?\nYep, I think so.\nThe car's packed, we have munchies and music, and the map's in the car.\nDid you get the camera?\nGot it.\nDid you fill up the tank?\nYep, it's all set.\nYou're sure we're not forgetting anything?\nI'm sure.\nWe've got all our bases covered.\nWell, let's get going then.\nI love road trips.\nMmm, do you think we can make a pit stop?\nBut we've only been on the road for ten minutes.\nI know, but I forgot to go to the bathroom before we left.",
+  "content": "EnglishPod.com\nSo, are we all ready to go?\nYup, I think so.\nThe car's packed; we have munchies and music, and the map's in the car.\nDid you get the camera?\nGot it!\nDid you fill up the tank?\nYup, it's all set.\nYou're sure we're not forgetting anything?\nI'm sure...\nWe've got all our bases covered.\nWell... let's get going then!\nI love road trips!\nUm... do you think we can make a pit stop?\nBut we've only been on the road for ten minutes.\nI know, but I forgot to go to the bathroom before we left.",
   "cues": [
     {
       "id": "englishpod-dialogue-0006-001",
@@ -26,14 +26,14 @@
     },
     {
       "id": "englishpod-dialogue-0006-003",
-      "text": "Yep, I think so.",
+      "text": "Yup, I think so.",
       "startSec": 12.42,
       "endSec": 13.34,
       "zh": "是的，我想是的。"
     },
     {
       "id": "englishpod-dialogue-0006-004",
-      "text": "The car's packed, we have munchies and music, and the map's in the car.",
+      "text": "The car's packed; we have munchies and music, and the map's in the car.",
       "startSec": 13.46,
       "endSec": 16.52,
       "zh": "车已经装好了，我们有零食和音乐，地图也在车里。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0006-006",
-      "text": "Got it.",
+      "text": "Got it!",
       "startSec": 17.98,
       "endSec": 18.52,
       "zh": "带了。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0006-008",
-      "text": "Yep, it's all set.",
+      "text": "Yup, it's all set.",
       "startSec": 20.08,
       "endSec": 21.1,
       "zh": "加了，都准备好了。"
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0006-010",
-      "text": "I'm sure.",
+      "text": "I'm sure...",
       "startSec": 24.54,
       "endSec": 25.34,
       "zh": "我确定。"
@@ -89,21 +89,21 @@
     },
     {
       "id": "englishpod-dialogue-0006-012",
-      "text": "Well, let's get going then.",
+      "text": "Well... let's get going then!",
       "startSec": 27.58,
       "endSec": 29.36,
       "zh": "那我们就出发吧。"
     },
     {
       "id": "englishpod-dialogue-0006-013",
-      "text": "I love road trips.",
+      "text": "I love road trips!",
       "startSec": 29.54,
       "endSec": 30.88,
       "zh": "我喜欢公路旅行。"
     },
     {
       "id": "englishpod-dialogue-0006-014",
-      "text": "Mmm, do you think we can make a pit stop?",
+      "text": "Um... do you think we can make a pit stop?",
       "startSec": 45.78,
       "endSec": 47.98,
       "zh": "嗯，你觉得我们可以停一下车吗？"

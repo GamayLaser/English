@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "92e1700ceeeee12ff21fbecbc1a166d94f8f2b7e18b771dcd24e3d5f52db2325",
   "duration": 72.333,
-  "content": "EnglishPod.com\nOkay class, so today we're going to continue with our anatomy class.\nToday we will review everything we have learned.\nCan anyone tell me what the first major organ is?\nThe brain!\nThat's right, the brain!\nIt serves as a control center for the body, handling the processes of the central nervous system as well as cognition.\nThen what major organ is in our chest?\nThe heart!\nVery good!\nGood, it pumps blood throughout the body using the circulatory system such as blood vessels and veins.\nNow let's not forget that our lungs provide oxygen to our hardened body to keep us alive.\nNow what about the organs that help us digest food?\nThe stomach and intestines.\nVery good, let's not forget that the stomach is the one that breaks down our food and our intestines process the food and then expel the waste.\nAre we forgetting anything?\nYeah, our kidneys, liver and bladder.\nOh yes, you are right.\nVery important organs indeed.\nSo, what do these organs do, Teacher?\nWell, um, they...\nTime for a break!\nWe can talk about it when you get back.",
+  "content": "EnglishPod.com\nOK class, so today we are going to continue with our anatomy class,\ntoday we will review everything we have learned.\nCan anyone tell me what the first major organ is?\nThe brain!\nThat's right the brain!\nIt serves as a control center for the body, handling the processes of the central nervous system as well as cognition.\nThen what major organ is in our chest?\nThe heart!\nVery good!\nIt pumps blood throughout the body, using the circulatory system such as blood vessels and veins.\nNow let's not forget that our lungs provide oxygen to our heart and body to keep us alive!\nNow what about the organs that help us digest food?\nThe stomach and intestines!\nVery good! Let's not forget that the stomach is the one that breaks down our food and our intestines process that food and then expel the waste.\nAre we forgetting anything?\nYeah! Our kidneys, liver and bladder!\nOh yes, you are right.\nVery important organs indeed.\nSo what do these organs do teacher?\nWell, ummm,\nthey... Time for a break!\nWe can talk about it when you get back.",
   "cues": [
     {
       "id": "englishpod-dialogue-0333-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0333-002",
-      "text": "Okay class, so today we're going to continue with our anatomy class.",
+      "text": "OK class, so today we are going to continue with our anatomy class,",
       "startSec": 6.84,
       "endSec": 10.6,
       "zh": "好了，同学们，今天我们要继续上解剖课。"
     },
     {
       "id": "englishpod-dialogue-0333-003",
-      "text": "Today we will review everything we have learned.",
+      "text": "today we will review everything we have learned.",
       "startSec": 11.0,
       "endSec": 13.04,
       "zh": "今天我们要复习所有学过的内容。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0333-006",
-      "text": "That's right, the brain!",
+      "text": "That's right the brain!",
       "startSec": 16.58,
       "endSec": 17.76,
       "zh": "没错，大脑！"
@@ -82,14 +82,14 @@
     },
     {
       "id": "englishpod-dialogue-0333-011",
-      "text": "Good, it pumps blood throughout the body using the circulatory system such as blood vessels and veins.",
+      "text": "It pumps blood throughout the body, using the circulatory system such as blood vessels and veins.",
       "startSec": 27.52,
       "endSec": 33.02,
       "zh": "很好，它通过血液循环系统（如血管和静脉）将血液泵送到全身。"
     },
     {
       "id": "englishpod-dialogue-0333-012",
-      "text": "Now let's not forget that our lungs provide oxygen to our hardened body to keep us alive.",
+      "text": "Now let's not forget that our lungs provide oxygen to our heart and body to keep us alive!",
       "startSec": 33.58,
       "endSec": 38.2,
       "zh": "别忘了，我们的肺为身体提供氧气，让我们维持生命。"
@@ -103,14 +103,14 @@
     },
     {
       "id": "englishpod-dialogue-0333-014",
-      "text": "The stomach and intestines.",
+      "text": "The stomach and intestines!",
       "startSec": 41.48,
       "endSec": 42.9,
       "zh": "胃和肠道。"
     },
     {
       "id": "englishpod-dialogue-0333-015",
-      "text": "Very good, let's not forget that the stomach is the one that breaks down our food and our intestines process the food and then expel the waste.",
+      "text": "Very good! Let's not forget that the stomach is the one that breaks down our food and our intestines process that food and then expel the waste.",
       "startSec": 43.16,
       "endSec": 50.8,
       "zh": "非常好，别忘了胃负责分解食物，肠道则处理食物并排出废物。"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0333-017",
-      "text": "Yeah, our kidneys, liver and bladder.",
+      "text": "Yeah! Our kidneys, liver and bladder!",
       "startSec": 52.5,
       "endSec": 55.25,
       "zh": "对，还有肾脏、肝脏和膀胱。"
@@ -145,21 +145,21 @@
     },
     {
       "id": "englishpod-dialogue-0333-020",
-      "text": "So, what do these organs do, Teacher?",
+      "text": "So what do these organs do teacher?",
       "startSec": 59.14,
       "endSec": 61.36,
       "zh": "老师，那这些器官有什么功能呢？"
     },
     {
       "id": "englishpod-dialogue-0333-021",
-      "text": "Well, um, they...",
+      "text": "Well, ummm,",
       "startSec": 61.82,
       "endSec": 63.54,
       "zh": "嗯，这个……它们……"
     },
     {
       "id": "englishpod-dialogue-0333-022",
-      "text": "Time for a break!",
+      "text": "they... Time for a break!",
       "startSec": 64.42,
       "endSec": 65.52,
       "zh": "休息时间到了！"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "7f3d55c2427756eb3c56d8c523cf77f591ce8d68f644dabc5261194f16844765",
   "duration": 62.041,
-  "content": "EnglishPod.com\nHey, you're early.\nWhere is everyone?\nWell, I told them not to come.\nI made a reservation just for the two of us.\nI thought we could have a quiet evening all to ourselves.\nOh, why?\nJennifer,\nthere's something I want to ask you.\nSure.\nWhat is it?\nHmm, okay, here's the thing.\nI've always seen you as more than just a friend, and I can't take it anymore.\nI know you better than anyone.\nI know the pros and cons of your personality.\nI even know what side of the bed is yours.\nI think we would be great together, don't you?\nAre you serious?\nWe've been friends for years.\nWe can't just change that overnight.\nI know.\nI never had the guts to tell you.\nUntil today.\nSo what do you say?\nAre you willing to give me a shot?\nAh.\nAh.",
+  "content": "EnglishPod.com\nHey, you're early!\nWhere's everyone?\nWell... I told them not to come.\nI made a reservation just for the two of us.\nI thought we could have an quiet evening all to ourselves.\nOh... why?\nJennifer,\nthere's something I wanna ask you.\nSure.\nWhat is it?\nHmm... okay, here's the thing.\nI've always seen you as more than just a friend, and I can't take it any more.\nI know you better than anyone,\nI know the pros and cons of your personality,\nI even know what side of the bed is yours!\nI think we would be great together, don't you?\nAre you serious?\nWe've been friends for years!\nWe can't just change that overnight!\nI know!\nI never had the guts to tell you...\nUntil today.\nSo, what do you say?\nAre you willing to give me a shot?\nAh.\nAh.",
   "cues": [
     {
       "id": "englishpod-dialogue-0088-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0088-002",
-      "text": "Hey, you're early.",
+      "text": "Hey, you're early!",
       "startSec": 10.12,
       "endSec": 11.32,
       "zh": "嘿，你来早了。"
     },
     {
       "id": "englishpod-dialogue-0088-003",
-      "text": "Where is everyone?",
+      "text": "Where's everyone?",
       "startSec": 11.78,
       "endSec": 12.58,
       "zh": "其他人呢？"
     },
     {
       "id": "englishpod-dialogue-0088-004",
-      "text": "Well, I told them not to come.",
+      "text": "Well... I told them not to come.",
       "startSec": 12.98,
       "endSec": 14.6,
       "zh": "嗯，我告诉他们别来了。"
@@ -47,14 +47,14 @@
     },
     {
       "id": "englishpod-dialogue-0088-006",
-      "text": "I thought we could have a quiet evening all to ourselves.",
+      "text": "I thought we could have an quiet evening all to ourselves.",
       "startSec": 16.96,
       "endSec": 19.08,
       "zh": "我想我们可以安安静静地单独待一晚上。"
     },
     {
       "id": "englishpod-dialogue-0088-007",
-      "text": "Oh, why?",
+      "text": "Oh... why?",
       "startSec": 19.84,
       "endSec": 20.72,
       "zh": "哦，为什么？"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0088-009",
-      "text": "there's something I want to ask you.",
+      "text": "there's something I wanna ask you.",
       "startSec": 23.46,
       "endSec": 24.88,
       "zh": "我有件事想问你。"
@@ -89,35 +89,35 @@
     },
     {
       "id": "englishpod-dialogue-0088-012",
-      "text": "Hmm, okay, here's the thing.",
+      "text": "Hmm... okay, here's the thing.",
       "startSec": 26.36,
       "endSec": 28.4,
       "zh": "嗯，好吧，是这样的。"
     },
     {
       "id": "englishpod-dialogue-0088-013",
-      "text": "I've always seen you as more than just a friend, and I can't take it anymore.",
+      "text": "I've always seen you as more than just a friend, and I can't take it any more.",
       "startSec": 29.18,
       "endSec": 32.72,
       "zh": "我一直没把你只当朋友看，我再也忍不住了。"
     },
     {
       "id": "englishpod-dialogue-0088-014",
-      "text": "I know you better than anyone.",
+      "text": "I know you better than anyone,",
       "startSec": 33.18,
       "endSec": 34.56,
       "zh": "我比任何人都了解你。"
     },
     {
       "id": "englishpod-dialogue-0088-015",
-      "text": "I know the pros and cons of your personality.",
+      "text": "I know the pros and cons of your personality,",
       "startSec": 34.94,
       "endSec": 36.84,
       "zh": "我知道你性格的优缺点。"
     },
     {
       "id": "englishpod-dialogue-0088-016",
-      "text": "I even know what side of the bed is yours.",
+      "text": "I even know what side of the bed is yours!",
       "startSec": 37.5,
       "endSec": 39.1,
       "zh": "我甚至知道你睡床的哪一边。"
@@ -138,28 +138,28 @@
     },
     {
       "id": "englishpod-dialogue-0088-019",
-      "text": "We've been friends for years.",
+      "text": "We've been friends for years!",
       "startSec": 43.92,
       "endSec": 45.16,
       "zh": "我们都做了这么多年朋友了。"
     },
     {
       "id": "englishpod-dialogue-0088-020",
-      "text": "We can't just change that overnight.",
+      "text": "We can't just change that overnight!",
       "startSec": 45.6,
       "endSec": 47.06,
       "zh": "我们不能一夜之间就改变这种关系。"
     },
     {
       "id": "englishpod-dialogue-0088-021",
-      "text": "I know.",
+      "text": "I know!",
       "startSec": 47.44,
       "endSec": 47.84,
       "zh": "我知道。"
     },
     {
       "id": "englishpod-dialogue-0088-022",
-      "text": "I never had the guts to tell you.",
+      "text": "I never had the guts to tell you...",
       "startSec": 48.68,
       "endSec": 50.66,
       "zh": "我一直没勇气告诉你。"
@@ -173,7 +173,7 @@
     },
     {
       "id": "englishpod-dialogue-0088-024",
-      "text": "So what do you say?",
+      "text": "So, what do you say?",
       "startSec": 52.68,
       "endSec": 53.48,
       "zh": "那你怎么说？"

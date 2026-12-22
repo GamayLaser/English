@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "0024fcabf9a740ada9a9e86e83d54185b0ff241aad29e3fdea2b7abdc7b60bec",
   "duration": 77.375,
-  "content": "EnglishPod.com.\nWelcome to Al's Garage.\nWhat seems to be the problem?\nNo problem at all.\nI am taking a long road trip and I want to make sure my car is in good mechanical condition.\nVery wise decision.\nWhen was the last time you had a tune-up?\nNot that long ago.\nI think it was four months ago?\nWe usually recommend that you bring your car in every 5,000 kilometers.\nWhy?\nI mean...\nWhat exactly do you do to a car that you need to check it so often?\nFirst of all, we change the motor oil and oil filter.\nIf you don't do this, it can cause your engine to wear faster.\nAnd that means you would probably have to change the pistons and intake valves.\nI see.\nWhat else?\nWe also check your spark plugs, fuel filter, and other oil levels such as hydraulic fluid.\nWe also check the clutch and brakes to determine when you will need new ones.\nOkay, well...\nWhen you put it that way, it doesn't seem like a waste of time and money.\nTrust me.\nRegular tune-ups will keep your car running smoothly and avoid breakdowns.",
+  "content": "EnglishPod.com.\nWelcome to Al's Garage.\nWhat seems to be the problem?\nNo problem at all!\nI am taking a long road trip and I want to make sure my car is in good mechanical condition.\nVery wise decision.\nWhen was the last time you had a tune up?\nNot that long ago,\nI think it was four months ago.\nWe usually recommend that you bring your car in every five thousand kilometers.\nWhy?\nI mean,\nwhat exactly do you do to a car that you need to check it so often?\nFirst of all, we change the motor oil and oil filter.\nIf you don't do this, it can cause your engine to wear faster\nand that means you would probably have to change the pistons and intake valves.\nI see.\nWhat else?\nWe also check your spark plugs, fuel filter, and other oil levels such as hydraulic fluid.\nWe also check the clutch and brakes to determine when you will need new ones.\nOk, well,\nwhen you put it that way, it doesn't seem like a waste of time and money.\nTrust me,\nregular tune ups will keep your car running smoothly and avoid breakdowns.",
   "cues": [
     {
       "id": "englishpod-dialogue-0284-001",
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0284-004",
-      "text": "No problem at all.",
+      "text": "No problem at all!",
       "startSec": 12.16,
       "endSec": 13.24,
       "zh": "完全没问题。"
@@ -54,28 +54,28 @@
     },
     {
       "id": "englishpod-dialogue-0284-007",
-      "text": "When was the last time you had a tune-up?",
+      "text": "When was the last time you had a tune up?",
       "startSec": 20.78,
       "endSec": 22.72,
       "zh": "你上次做全面保养（tune-up）是什么时候？"
     },
     {
       "id": "englishpod-dialogue-0284-008",
-      "text": "Not that long ago.",
+      "text": "Not that long ago,",
       "startSec": 23.34,
       "endSec": 24.96,
       "zh": "没多久以前。"
     },
     {
       "id": "englishpod-dialogue-0284-009",
-      "text": "I think it was four months ago?",
+      "text": "I think it was four months ago.",
       "startSec": 25.24,
       "endSec": 27.0,
       "zh": "我想是四个月前吧？"
     },
     {
       "id": "englishpod-dialogue-0284-010",
-      "text": "We usually recommend that you bring your car in every 5,000 kilometers.",
+      "text": "We usually recommend that you bring your car in every five thousand kilometers.",
       "startSec": 27.38,
       "endSec": 31.14,
       "zh": "我们通常建议每 5,000 公里就把车开来保养一次。"
@@ -89,14 +89,14 @@
     },
     {
       "id": "englishpod-dialogue-0284-012",
-      "text": "I mean...",
+      "text": "I mean,",
       "startSec": 32.64,
       "endSec": 33.4,
       "zh": "我是说……"
     },
     {
       "id": "englishpod-dialogue-0284-013",
-      "text": "What exactly do you do to a car that you need to check it so often?",
+      "text": "what exactly do you do to a car that you need to check it so often?",
       "startSec": 33.43,
       "endSec": 36.84,
       "zh": "你们到底对车子做什么，需要这么频繁地检查？"
@@ -110,14 +110,14 @@
     },
     {
       "id": "englishpod-dialogue-0284-015",
-      "text": "If you don't do this, it can cause your engine to wear faster.",
+      "text": "If you don't do this, it can cause your engine to wear faster",
       "startSec": 40.82,
       "endSec": 43.7,
       "zh": "如果不这么做，会导致发动机磨损得更快。"
     },
     {
       "id": "englishpod-dialogue-0284-016",
-      "text": "And that means you would probably have to change the pistons and intake valves.",
+      "text": "and that means you would probably have to change the pistons and intake valves.",
       "startSec": 44.1,
       "endSec": 47.74,
       "zh": "那就意味着你可能得更换活塞和进气阀。"
@@ -152,28 +152,28 @@
     },
     {
       "id": "englishpod-dialogue-0284-021",
-      "text": "Okay, well...",
+      "text": "Ok, well,",
       "startSec": 60.28,
       "endSec": 61.77,
       "zh": "好吧，嗯……"
     },
     {
       "id": "englishpod-dialogue-0284-022",
-      "text": "When you put it that way, it doesn't seem like a waste of time and money.",
+      "text": "when you put it that way, it doesn't seem like a waste of time and money.",
       "startSec": 61.795,
       "endSec": 65.25,
       "zh": "听你这么一说，这倒不像是浪费时间和金钱了。"
     },
     {
       "id": "englishpod-dialogue-0284-023",
-      "text": "Trust me.",
+      "text": "Trust me,",
       "startSec": 65.51,
       "endSec": 66.21,
       "zh": "相信我。"
     },
     {
       "id": "englishpod-dialogue-0284-024",
-      "text": "Regular tune-ups will keep your car running smoothly and avoid breakdowns.",
+      "text": "regular tune ups will keep your car running smoothly and avoid breakdowns.",
       "startSec": 66.61,
       "endSec": 70.45,
       "zh": "定期做全面保养（tune-up）能让你的车保持顺畅运行，避免抛锚。"

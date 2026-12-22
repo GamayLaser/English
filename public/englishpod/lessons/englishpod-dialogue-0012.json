@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "903ec1850fa83c77e33b955e4cf4bb2ada6ebfd1390c123cda3a20783b7a17e4",
   "duration": 84.898,
-  "content": "EnglishPod.com\nHoney, the house is such a mess.\nI need you to help me tidy up a bit.\nMy boss and her husband are coming over for dinner and the house needs to be spotless.\nI'm in the middle of something right now.\nI'll be there in a second.\nThis can't wait.\nI need your help now.\nAll right, all right, I'm coming.\nOkay, here's a list of chores we need to get done.\nI'll do the dishes and get all the groceries for tonight.\nYou can sweep and mop the floors.\nOh, and the furniture needs to be dusted.\nYou know what?\nI have to pick something up in the mall, so why don't you clean the floors and I'll go to the supermarket and get all the groceries?\nSure, that's fine.\nHere's the list of all the things you need to get.\nDon't forget anything, and can you pick up a bottle of wine on your way home?\nHey honey, I'm back!\nWow, the house looks really good.\nGreat.\nCan you set the table?\nJust a sec, I'm just gonna vacuum this rug real fast.\nWait, don't turn it on!",
+  "content": "EnglishPod.com\nHoney, the house is such a mess!\nI need you to help me tidy up a bit.\nMy boss and her husband are coming over for dinner and the house needs to be spotless!\nI'm in the middle of something right now.\nI'll be there in a second.\nThis can't wait!\nI need your help now!\nB: Alright, alright. I'm coming.\nOk, here's a list of chores we need to get done.\nI'll do the dishes and get all the groceries for tonight.\nYou can sweep and mop the floors.\nOh, and the furniture needs to be dusted.\nYou know what,\nI have to pick something up at the mall, so why don't you clean the floors and Ill go to the supermarket and get all the groceries.\nSure that's fine.\nHere is the list of all the things you need to get.\nDont forget anything! And can you pick up a bottle of wine on your way home?\nHey, honey I'm back.\nWow, the house looks really good!\nGreat!\nCan you set the table?\nJust a sec I'm just gonna vacuum this rug real fast A:\nWait! Don't turn it on...",
   "cues": [
     {
       "id": "englishpod-dialogue-0012-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0012-002",
-      "text": "Honey, the house is such a mess.",
+      "text": "Honey, the house is such a mess!",
       "startSec": 8.64,
       "endSec": 11.11,
       "zh": "亲爱的，家里太乱了。"
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0012-004",
-      "text": "My boss and her husband are coming over for dinner and the house needs to be spotless.",
+      "text": "My boss and her husband are coming over for dinner and the house needs to be spotless!",
       "startSec": 13.6,
       "endSec": 17.72,
       "zh": "我老板和她丈夫要来吃晚饭，房子必须一尘不染。"
@@ -54,28 +54,28 @@
     },
     {
       "id": "englishpod-dialogue-0012-007",
-      "text": "This can't wait.",
+      "text": "This can't wait!",
       "startSec": 23.1,
       "endSec": 24.06,
       "zh": "这不能等。"
     },
     {
       "id": "englishpod-dialogue-0012-008",
-      "text": "I need your help now.",
+      "text": "I need your help now!",
       "startSec": 24.09,
       "endSec": 25.62,
       "zh": "我现在就需要你帮忙。"
     },
     {
       "id": "englishpod-dialogue-0012-009",
-      "text": "All right, all right, I'm coming.",
+      "text": "B: Alright, alright. I'm coming.",
       "startSec": 25.74,
       "endSec": 27.8,
       "zh": "好吧，好吧，我来了。"
     },
     {
       "id": "englishpod-dialogue-0012-010",
-      "text": "Okay, here's a list of chores we need to get done.",
+      "text": "Ok, here's a list of chores we need to get done.",
       "startSec": 28.72,
       "endSec": 31.3,
       "zh": "好，这是我们需要完成的家务清单。"
@@ -103,56 +103,56 @@
     },
     {
       "id": "englishpod-dialogue-0012-014",
-      "text": "You know what?",
+      "text": "You know what,",
       "startSec": 38.12,
       "endSec": 38.61,
       "zh": "这样吧，"
     },
     {
       "id": "englishpod-dialogue-0012-015",
-      "text": "I have to pick something up in the mall, so why don't you clean the floors and I'll go to the supermarket and get all the groceries?",
+      "text": "I have to pick something up at the mall, so why don't you clean the floors and Ill go to the supermarket and get all the groceries.",
       "startSec": 38.61,
       "endSec": 45.92,
       "zh": "我得去商场取点东西，不如你来擦地，我去超市买所有食材？"
     },
     {
       "id": "englishpod-dialogue-0012-016",
-      "text": "Sure, that's fine.",
+      "text": "Sure that's fine.",
       "startSec": 46.4,
       "endSec": 47.12,
       "zh": "当然，没问题。"
     },
     {
       "id": "englishpod-dialogue-0012-017",
-      "text": "Here's the list of all the things you need to get.",
+      "text": "Here is the list of all the things you need to get.",
       "startSec": 47.34,
       "endSec": 49.54,
       "zh": "这是你需要买的所有东西的清单。"
     },
     {
       "id": "englishpod-dialogue-0012-018",
-      "text": "Don't forget anything, and can you pick up a bottle of wine on your way home?",
+      "text": "Dont forget anything! And can you pick up a bottle of wine on your way home?",
       "startSec": 50.64,
       "endSec": 54.1,
       "zh": "别忘了任何东西，还有，你回家路上能带一瓶葡萄酒吗？"
     },
     {
       "id": "englishpod-dialogue-0012-019",
-      "text": "Hey honey, I'm back!",
+      "text": "Hey, honey I'm back.",
       "startSec": 59.48,
       "endSec": 60.92,
       "zh": "嘿，亲爱的，我回来了！"
     },
     {
       "id": "englishpod-dialogue-0012-020",
-      "text": "Wow, the house looks really good.",
+      "text": "Wow, the house looks really good!",
       "startSec": 61.74,
       "endSec": 63.9,
       "zh": "哇，房子看起来真不错。"
     },
     {
       "id": "englishpod-dialogue-0012-021",
-      "text": "Great.",
+      "text": "Great!",
       "startSec": 64.12,
       "endSec": 64.62,
       "zh": "太好了。"
@@ -166,14 +166,14 @@
     },
     {
       "id": "englishpod-dialogue-0012-023",
-      "text": "Just a sec, I'm just gonna vacuum this rug real fast.",
+      "text": "Just a sec I'm just gonna vacuum this rug real fast A:",
       "startSec": 67.36,
       "endSec": 70.3,
       "zh": "稍等，我很快吸一下这块地毯。"
     },
     {
       "id": "englishpod-dialogue-0012-024",
-      "text": "Wait, don't turn it on!",
+      "text": "Wait! Don't turn it on...",
       "startSec": 71.22,
       "endSec": 72.76,
       "zh": "等等，别开吸尘器！"

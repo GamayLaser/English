@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "ebe25fcf1615b24db4f25e7e998864244118a5948ed2a410cebbdf5a1c2fcd96",
   "duration": 118.962,
-  "content": "EnglishPod.com\nHello everyone and welcome to Open Mike Night.\nYou're in for a real treat as we've got a lot of great comics here with us tonight.\nFirst up, we have a very funny man coming straight from the state of Montana, Robert Hicks.\nThank you everyone.\nWell, what a lovely crowd.\nYou know there's nothing I love better than stand-up comedy.\nYou know, I've been working on my routine for months now, and I've got some real zingers for you tonight.\nLet's start out with some short jokes.\nHow about that?\nWhere do you find a one-legged dog?\nWhere you left it?\nGet it?\nMmm, anyways.\nWhat do you call a sheep with no legs?\nA cloud!\nOh, tough crowd.\nAlright, now you're gonna love this joke.\nIt's hilarious.\nWhat do cows do for entertainment?\nThey rent movies movies Okay,\nokay, okay, we've got a okay.\nWe've got a few hecklers in the audience, but this one is good What does a fish say when it runs into a wall?\nDamn Okay,\nokay, okay last one.\nWhy do gorillas have big nostrils?\nCuz they got big fingers.\nThanks\neveryone that was my time.",
+  "content": "EnglishPod.com\nAnnoHuenclleor:everyone, and welcome to open mic night!\nYou're in for a real treat as we've got a lot of great comics here with us tonight.\nFirst up, we have a very funny man coming straight from the state of Montana, Robert Hicks!\nThank you, everyone!\nWell, what a lovely crowd.\nYou know, there's nothing I love better than standup comedy!\nYou know, I've been working on my routine for months now, and I've got some real zingers for you tonight.\nLet's start out with some short jokes,\nhow bout that?\nWhere do you find a one legged dog?\nWhere you left it.\nGet it?\nMmm Anyways...\nWhat do you call a sheep with no legs?\nA cloud!\nTough crowd...\nAlright, now you're going to love this joke.\nIt's hilarious!\nWhat do cows do for entertainment?\nThey rent moooovies! moooovies A: Okay,\nokay, okay, we've got a okay.\nWe've got a few hecklers in the audience, but this one is good! What does a fish say when it runs into a wall?\nDamn Okay,\nOkay, Last one!\nWhy do gorillas have big nostrils?\nCuz they got big fingers.\nThanks\neveryone that was my time.",
   "cues": [
     {
       "id": "englishpod-dialogue-0126-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0126-002",
-      "text": "Hello everyone and welcome to Open Mike Night.",
+      "text": "AnnoHuenclleor:everyone, and welcome to open mic night!",
       "startSec": 5.81,
       "endSec": 9.75,
       "zh": "大家好，欢迎来到开放麦克风之夜。"
@@ -33,14 +33,14 @@
     },
     {
       "id": "englishpod-dialogue-0126-004",
-      "text": "First up, we have a very funny man coming straight from the state of Montana, Robert Hicks.",
+      "text": "First up, we have a very funny man coming straight from the state of Montana, Robert Hicks!",
       "startSec": 14.87,
       "endSec": 20.89,
       "zh": "首先，我们有请一位非常有趣的人，他来自蒙大拿州，罗伯特·希克斯。"
     },
     {
       "id": "englishpod-dialogue-0126-005",
-      "text": "Thank you everyone.",
+      "text": "Thank you, everyone!",
       "startSec": 22.87,
       "endSec": 24.19,
       "zh": "谢谢大家。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0126-007",
-      "text": "You know there's nothing I love better than stand-up comedy.",
+      "text": "You know, there's nothing I love better than standup comedy!",
       "startSec": 26.59,
       "endSec": 30.31,
       "zh": "你们知道，没有什么比单口喜剧更让我喜欢的了。"
@@ -68,28 +68,28 @@
     },
     {
       "id": "englishpod-dialogue-0126-009",
-      "text": "Let's start out with some short jokes.",
+      "text": "Let's start out with some short jokes,",
       "startSec": 36.6,
       "endSec": 39.18,
       "zh": "我们先来讲几个短笑话。"
     },
     {
       "id": "englishpod-dialogue-0126-010",
-      "text": "How about that?",
+      "text": "how bout that?",
       "startSec": 39.22,
       "endSec": 39.78,
       "zh": "怎么样？"
     },
     {
       "id": "englishpod-dialogue-0126-011",
-      "text": "Where do you find a one-legged dog?",
+      "text": "Where do you find a one legged dog?",
       "startSec": 40.3,
       "endSec": 42.76,
       "zh": "你在哪里能找到一条只有一条腿的狗？"
     },
     {
       "id": "englishpod-dialogue-0126-012",
-      "text": "Where you left it?",
+      "text": "Where you left it.",
       "startSec": 45.37,
       "endSec": 46.73,
       "zh": "就在你把它丢下的地方。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0126-014",
-      "text": "Mmm, anyways.",
+      "text": "Mmm Anyways...",
       "startSec": 52.03,
       "endSec": 53.05,
       "zh": "嗯，不管怎样。"
@@ -124,21 +124,21 @@
     },
     {
       "id": "englishpod-dialogue-0126-017",
-      "text": "Oh, tough crowd.",
+      "text": "Tough crowd...",
       "startSec": 60.74,
       "endSec": 61.64,
       "zh": "哦，观众真难伺候。"
     },
     {
       "id": "englishpod-dialogue-0126-018",
-      "text": "Alright, now you're gonna love this joke.",
+      "text": "Alright, now you're going to love this joke.",
       "startSec": 61.88,
       "endSec": 63.9,
       "zh": "好吧，现在你们会喜欢这个笑话的。"
     },
     {
       "id": "englishpod-dialogue-0126-019",
-      "text": "It's hilarious.",
+      "text": "It's hilarious!",
       "startSec": 64.1,
       "endSec": 64.76,
       "zh": "它特别好笑。"
@@ -152,7 +152,7 @@
     },
     {
       "id": "englishpod-dialogue-0126-021",
-      "text": "They rent movies movies Okay,.",
+      "text": "They rent moooovies! moooovies A: Okay,",
       "startSec": 68.43,
       "endSec": 73.93,
       "zh": "它们租电影看。好吧，"
@@ -166,7 +166,7 @@
     },
     {
       "id": "englishpod-dialogue-0126-023",
-      "text": "We've got a few hecklers in the audience, but this one is good What does a fish say when it runs into a wall?",
+      "text": "We've got a few hecklers in the audience, but this one is good! What does a fish say when it runs into a wall?",
       "startSec": 80.37,
       "endSec": 86.37,
       "zh": "观众里有几个起哄的，但这个不错。鱼撞到墙上会说什么？"
@@ -180,7 +180,7 @@
     },
     {
       "id": "englishpod-dialogue-0126-025",
-      "text": "okay, okay last one.",
+      "text": "Okay, Last one!",
       "startSec": 96.49,
       "endSec": 97.75,
       "zh": "好吧，好吧，最后一个。"

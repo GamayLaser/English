@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "079d3d46caced2d07ad559150b1dc5d7cb5edd485834782f528a40453d6e4da1",
   "duration": 86.152,
-  "content": "EnglishPod.com.\nSoon we're going to have amazing hotels and casinos here which will be good for business.\nAre you serious?\nGambling is a vice industry built on deception and fed by the intentional exploitation of human weakness for the sole purpose of monetary gain.\nIt disgusts me.\nWhat are you talking about?\nHow does it exploit people?\nWell, to begin with, gambling is addictive.\nIt ruins marriages, destroys families and bankrupts communities.\nOnce you're addicted, it's very difficult to stop.\nPeople have lost their houses, cars, and have been left out on the street after becoming addicted.\nSecondly, it exploits because men become addicted to gambling most often because of the action and risk.\nWomen gamble to escape, and senior citizens will start gambling for social interaction.\nUnderage gamblers often start gambling on sports with friends and then illegal bookies.\nGeez.\nNow that I think about it, maybe legalizing gambling isn't such a good idea.\nAlthough, I have been to Las Vegas and I didn't become addicted or anything like that.\nYou cannot predict who will become addicted to gambling.\nNow, excuse me, I have a protest rally to organize.",
+  "content": "EnglishPod.com.\nSoon we are gonna have amazing hotels and casinos here which will be good for our business!\nAre you serious?\nGambling is a vice industry built on deception and fed by the intentional exploitation of human weakness for the sole purpose of monetary gain!\nIt disgusts me.\nWhat are you talking about?\nHow does it exploit people?\nWell, to begin with, Gambling is addictive,\nruins marriages, destroys families and bankrupts communities.\nOnce you are addicted it is very difficult to stop.\nPeople have lost their houses, cars and been left out on the street after becoming addicted.\nSecondly, it exploits because men become addicted to gambling most often because of the action and risk.\nWomen gamble to escape, and senior citizens will start gambling for the social interaction.\nUnderage gamblers often start gambling on sports with friends and then illegal bookies.\nGeez!\nNow that I think about it, maybe legalizing gambling isn't such a good idea!\nAlthough, I have been to Las Vegas, and I didn't become addicted or anything like that.\nYou cannot predict who will become addicted to gambling.\nNow excuse me, I have a protest rally to organize!",
   "cues": [
     {
       "id": "englishpod-dialogue-0136-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0136-002",
-      "text": "Soon we're going to have amazing hotels and casinos here which will be good for business.",
+      "text": "Soon we are gonna have amazing hotels and casinos here which will be good for our business!",
       "startSec": 11.78,
       "endSec": 16.08,
       "zh": "很快我们这里就会有很棒的酒店和赌场，这对生意有好处。"
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0136-004",
-      "text": "Gambling is a vice industry built on deception and fed by the intentional exploitation of human weakness for the sole purpose of monetary gain.",
+      "text": "Gambling is a vice industry built on deception and fed by the intentional exploitation of human weakness for the sole purpose of monetary gain!",
       "startSec": 18.18,
       "endSec": 26.8,
       "zh": "赌博是一个建立在欺骗之上的罪恶行业，靠故意利用人性的弱点来牟取金钱利益。"
@@ -61,28 +61,28 @@
     },
     {
       "id": "englishpod-dialogue-0136-008",
-      "text": "Well, to begin with, gambling is addictive.",
+      "text": "Well, to begin with, Gambling is addictive,",
       "startSec": 33.22,
       "endSec": 36.26,
       "zh": "首先，赌博会让人上瘾。"
     },
     {
       "id": "englishpod-dialogue-0136-009",
-      "text": "It ruins marriages, destroys families and bankrupts communities.",
+      "text": "ruins marriages, destroys families and bankrupts communities.",
       "startSec": 36.58,
       "endSec": 40.52,
       "zh": "它毁掉婚姻、破坏家庭、让社区破产。"
     },
     {
       "id": "englishpod-dialogue-0136-010",
-      "text": "Once you're addicted, it's very difficult to stop.",
+      "text": "Once you are addicted it is very difficult to stop.",
       "startSec": 41.12,
       "endSec": 43.52,
       "zh": "一旦上瘾，就很难戒掉。"
     },
     {
       "id": "englishpod-dialogue-0136-011",
-      "text": "People have lost their houses, cars, and have been left out on the street after becoming addicted.",
+      "text": "People have lost their houses, cars and been left out on the street after becoming addicted.",
       "startSec": 43.9,
       "endSec": 47.7,
       "zh": "有人上瘾后失去了房子、车子，流落街头。"
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0136-013",
-      "text": "Women gamble to escape, and senior citizens will start gambling for social interaction.",
+      "text": "Women gamble to escape, and senior citizens will start gambling for the social interaction.",
       "startSec": 54.0,
       "endSec": 58.04,
       "zh": "女人赌博是为了逃避，老年人开始赌博是为了社交。"
@@ -110,21 +110,21 @@
     },
     {
       "id": "englishpod-dialogue-0136-015",
-      "text": "Geez.",
+      "text": "Geez!",
       "startSec": 63.48,
       "endSec": 64.12,
       "zh": "天哪。"
     },
     {
       "id": "englishpod-dialogue-0136-016",
-      "text": "Now that I think about it, maybe legalizing gambling isn't such a good idea.",
+      "text": "Now that I think about it, maybe legalizing gambling isn't such a good idea!",
       "startSec": 64.9,
       "endSec": 68.78,
       "zh": "现在想想，也许赌博合法化不是个好主意。"
     },
     {
       "id": "englishpod-dialogue-0136-017",
-      "text": "Although, I have been to Las Vegas and I didn't become addicted or anything like that.",
+      "text": "Although, I have been to Las Vegas, and I didn't become addicted or anything like that.",
       "startSec": 69.26,
       "endSec": 73.48,
       "zh": "不过，我去过拉斯维加斯，也没有上瘾什么的。"
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0136-019",
-      "text": "Now, excuse me, I have a protest rally to organize.",
+      "text": "Now excuse me, I have a protest rally to organize!",
       "startSec": 77.38,
       "endSec": 80.5,
       "zh": "现在，失陪了，我要去组织一场抗议集会。"

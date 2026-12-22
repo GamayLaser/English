@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "9fb94a18ff842bba01afe3ff6f7bc5a3ab1e873e3b29bea5d814ebc49f7b76a0",
   "duration": 59.141,
-  "content": "EnglishPod.com\nThose people in front of us are making so much noise.\nIt's so inconsiderate.\nDon't worry about it.\nIt's not such a big deal Oh, I can't hear a thing Excuse me.\nCan you keep it down?\nSure, sorry about that.\nSomeone's phone is ringing!\nHoney, I think it's your phone.\nDid you forget to switch it off?\nOh no!\nYou're right.\nThat's so embarrassing.\nDo you mind keeping it down?\nI'm trying to watch a movie here.",
+  "content": "EnglishPod.com\nThose people in front of us are making so much noise.\nIt's so inconsiderate!\nDont worry about it;\nit's not such a big deal. Oh... I cant hear a thing! Excuse me,\ncan you keep it down?\nSure, sorry 'bout that!\nSomeone's phone is ringing!\nHoney, I think it's your phone.\nDid you forget to switch it off?\nOh, no!\nYou're right.\nThat's so embarrassing!\nDo you mind keeping it down?\nI'm trying to watch a movie here!",
   "cues": [
     {
       "id": "englishpod-dialogue-0009-001",
@@ -26,35 +26,35 @@
     },
     {
       "id": "englishpod-dialogue-0009-003",
-      "text": "It's so inconsiderate.",
+      "text": "It's so inconsiderate!",
       "startSec": 19.52,
       "endSec": 20.84,
       "zh": "真不为别人着想。"
     },
     {
       "id": "englishpod-dialogue-0009-004",
-      "text": "Don't worry about it.",
+      "text": "Dont worry about it;",
       "startSec": 21.06,
       "endSec": 22.19,
       "zh": "别在意。"
     },
     {
       "id": "englishpod-dialogue-0009-005",
-      "text": "It's not such a big deal Oh, I can't hear a thing Excuse me.",
+      "text": "it's not such a big deal. Oh... I cant hear a thing! Excuse me,",
       "startSec": 22.22,
       "endSec": 26.91,
       "zh": "没什么大不了的。哦，我什么都听不见了。打扰一下。"
     },
     {
       "id": "englishpod-dialogue-0009-006",
-      "text": "Can you keep it down?",
+      "text": "can you keep it down?",
       "startSec": 26.94,
       "endSec": 28.2,
       "zh": "你们能小声点吗？"
     },
     {
       "id": "englishpod-dialogue-0009-007",
-      "text": "Sure, sorry about that.",
+      "text": "Sure, sorry 'bout that!",
       "startSec": 28.92,
       "endSec": 30.4,
       "zh": "当然，抱歉。"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0009-011",
-      "text": "Oh no!",
+      "text": "Oh, no!",
       "startSec": 45.52,
       "endSec": 46.16,
       "zh": "哦，不！"
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0009-013",
-      "text": "That's so embarrassing.",
+      "text": "That's so embarrassing!",
       "startSec": 48.2,
       "endSec": 49.72,
       "zh": "太尴尬了。"
@@ -110,7 +110,7 @@
     },
     {
       "id": "englishpod-dialogue-0009-015",
-      "text": "I'm trying to watch a movie here.",
+      "text": "I'm trying to watch a movie here!",
       "startSec": 51.12,
       "endSec": 52.38,
       "zh": "我正想看电影呢。"

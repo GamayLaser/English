@@ -8,11 +8,11 @@
   "kind": "dg",
   "pdfSha256": "1854fbd278dc15277825bfd7352161dc022e115f50a267c89372c1fdece01fb6",
   "duration": 170.083,
-  "content": "Stephen, good to see you brother.\nHow are you?\nHow was your trip?\nIt was fine.\nI've been better, but it's great to be home.\nI've missed you all.\nHow's mom?\nShe's great.\nAll she ever does is talk about you or little boy that went to the United States.\nYou're her pride and joy.\nYou know that, right?\nCan't wait to see her.\nYou?\nWhat's new with you?\nWell, Nisha and I are expecting you'll have another nephew or niece soon.\nThat's great.\nWow!\nCongrats!\nYou two are great together, you know.\nYou have such a beautiful family.\nI hope that one day I can have that.\nOf course, man.\nCome on.\nI mean everything was said here for you to marry Shalini.\nYou know, she's still pining up to you.\nI don't think she'll ever get over you.\nWhat are you talking about?\nI hardly knew her.\nHow could she be in love with me?\nI can go through with it even though she's a great woman.\nNo, I left my heart in the United States.\nI just hope Veronica is happy.\nGet over it.\nYou're home now.\nEveryone here thinks so highly of you.\nThey'll be girls throwing themselves at you.\nYou can marry anyone you want.\nI don't want to marry anyone.\nI want to marry her.\nDon't you understand?\nAnd?\nYou are incorrigible!\nSteven!\nMy baby!\nHow are you?\nI miss you so much!\nHey mom, great to see you!\nYou look so thin!\nDidn't those Americans feed you?\nCome, come, let's have some time!\nBy the way, there is a girl here waiting for you!\nHi Steven.\nVeronica, how did you get here?\nHow do you know where I live?\nI waited for you at the airport, but you never showed.\nI also have some little secrets that I haven't told you about, but we can discuss that later.\nI realized that I was just scared, scared of how much I love you and of the commitment that marriage requires.\nI'm here now.\nNow there's something I want to ask you.\nStephen,\nwill you marry me?\nI now declare you husband and wife.\nYou may kiss the bride.",
+  "content": "Steven! Good to see you brother!\nHow are you?\nHow was your trip?\nIt was fine.\nI've been better but, it's great to be home,\nI've missed you all!\nHow's mom?\nShe's great!\nAll she ever does is talk about you -her little boy that went to the United States.\nYou're her pride and joy,\nyou know that?\nCan't wait to see her. And\nyou?\nWhat's new with you?\nWell, Nisha and I are expecting! You'll have another nephew or niece soon!\nThat's great!\nWow!\nCongrats!\nYou two are great together, ya know.\nYou have such a beautiful family.\nI hope one day I can have that.\nOf course, man!\nCome on!\nI mean, everything was set here for you to marry Shalini!\nYou know, she's still pining after you.\nI don't think she'll ever get over you. Steven:\nWhat are you talking about?\nI hardly knew her!\nHow could she be in love with me?\nI couldn't go through with it even though she is a great woman.\nNo, I left my heart in the United States.\nI just hope Veronica is happy.\nGet over it!\nYou're home now.\nEveryone here thinks so highly of you;\nthere'll be girls throwing themselves at you.\nYou can marry anyone you want! Steven:\nI don't want to marry anyone!\nI want to marry her!\nDon't you understand?\nAnd?\nYou are incorrigible.\nSteven!\nMy baby\nhow are you!\nI've missed you so much!\nHey, mom! Great to see you!\nYou look so thin!\nDidn't those Americans feed you?\nCome come, let's have some chai.\nBy the way... There is a girl here waiting for you. Veronica:\nHi Steven.\nVeronica! How did you get here?\nHow did you know where I live?\nI waited for you at the airport but you never showed...\nI also have some little secrets that I haven't told you about, but we can discuss that later.\nI realized that I was just scared. Scared of how much I love you and of the commitment that marriage requires.\nI'm here now.\nNow there is something I wanna ask you.\nSteven,\nwill you marry me?\nI now declare you, husband and wife.\nYou may kiss the bride.",
   "cues": [
     {
       "id": "englishpod-dialogue-0128-001",
-      "text": "Stephen, good to see you brother.",
+      "text": "Steven! Good to see you brother!",
       "startSec": 16.06,
       "endSec": 17.42,
       "zh": "斯蒂芬，见到你真好，兄弟。"
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0128-005",
-      "text": "I've been better, but it's great to be home.",
+      "text": "I've been better but, it's great to be home,",
       "startSec": 20.6,
       "endSec": 22.9,
       "zh": "我之前状态不太好，但回到家真好。"
     },
     {
       "id": "englishpod-dialogue-0128-006",
-      "text": "I've missed you all.",
+      "text": "I've missed you all!",
       "startSec": 22.98,
       "endSec": 23.82,
       "zh": "我很想你们。"
@@ -61,42 +61,42 @@
     },
     {
       "id": "englishpod-dialogue-0128-008",
-      "text": "She's great.",
+      "text": "She's great!",
       "startSec": 25.02,
       "endSec": 25.57,
       "zh": "她很好。"
     },
     {
       "id": "englishpod-dialogue-0128-009",
-      "text": "All she ever does is talk about you or little boy that went to the United States.",
+      "text": "All she ever does is talk about you -her little boy that went to the United States.",
       "startSec": 25.6,
       "endSec": 30.0,
       "zh": "她整天就念叨你，说那个去了美国的小子。"
     },
     {
       "id": "englishpod-dialogue-0128-010",
-      "text": "You're her pride and joy.",
+      "text": "You're her pride and joy,",
       "startSec": 30.12,
       "endSec": 31.22,
       "zh": "你是她的骄傲和快乐。"
     },
     {
       "id": "englishpod-dialogue-0128-011",
-      "text": "You know that, right?",
+      "text": "you know that?",
       "startSec": 31.28,
       "endSec": 32.04,
       "zh": "你知道的，对吧？"
     },
     {
       "id": "englishpod-dialogue-0128-012",
-      "text": "Can't wait to see her.",
+      "text": "Can't wait to see her. And",
       "startSec": 32.76,
       "endSec": 33.98,
       "zh": "等不及要见她了。"
     },
     {
       "id": "englishpod-dialogue-0128-013",
-      "text": "You?",
+      "text": "you?",
       "startSec": 34.36,
       "endSec": 34.84,
       "zh": "你呢？"
@@ -110,14 +110,14 @@
     },
     {
       "id": "englishpod-dialogue-0128-015",
-      "text": "Well, Nisha and I are expecting you'll have another nephew or niece soon.",
+      "text": "Well, Nisha and I are expecting! You'll have another nephew or niece soon!",
       "startSec": 36.66,
       "endSec": 41.14,
       "zh": "嗯，妮莎和我快要有孩子了，你很快又要当叔叔或舅舅了。"
     },
     {
       "id": "englishpod-dialogue-0128-016",
-      "text": "That's great.",
+      "text": "That's great!",
       "startSec": 41.8,
       "endSec": 42.68,
       "zh": "太好了。"
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0128-019",
-      "text": "You two are great together, you know.",
+      "text": "You two are great together, ya know.",
       "startSec": 45.04,
       "endSec": 46.34,
       "zh": "你们俩在一起真好，你知道的。"
@@ -152,42 +152,42 @@
     },
     {
       "id": "englishpod-dialogue-0128-021",
-      "text": "I hope that one day I can have that.",
+      "text": "I hope one day I can have that.",
       "startSec": 48.4,
       "endSec": 50.16,
       "zh": "我希望有一天我也能拥有这样的家庭。"
     },
     {
       "id": "englishpod-dialogue-0128-022",
-      "text": "Of course, man.",
+      "text": "Of course, man!",
       "startSec": 50.4,
       "endSec": 51.26,
       "zh": "当然可以，兄弟。"
     },
     {
       "id": "englishpod-dialogue-0128-023",
-      "text": "Come on.",
+      "text": "Come on!",
       "startSec": 51.34,
       "endSec": 51.88,
       "zh": "加油。"
     },
     {
       "id": "englishpod-dialogue-0128-024",
-      "text": "I mean everything was said here for you to marry Shalini.",
+      "text": "I mean, everything was set here for you to marry Shalini!",
       "startSec": 52.02,
       "endSec": 54.77,
       "zh": "我的意思是，这里一切都为你和莎莉妮结婚准备好了。"
     },
     {
       "id": "englishpod-dialogue-0128-025",
-      "text": "You know, she's still pining up to you.",
+      "text": "You know, she's still pining after you.",
       "startSec": 54.8,
       "endSec": 57.04,
       "zh": "你知道，她还在苦苦思念你。"
     },
     {
       "id": "englishpod-dialogue-0128-026",
-      "text": "I don't think she'll ever get over you.",
+      "text": "I don't think she'll ever get over you. Steven:",
       "startSec": 57.28,
       "endSec": 58.78,
       "zh": "我觉得她永远也忘不了你。"
@@ -201,7 +201,7 @@
     },
     {
       "id": "englishpod-dialogue-0128-028",
-      "text": "I hardly knew her.",
+      "text": "I hardly knew her!",
       "startSec": 60.44,
       "endSec": 61.36,
       "zh": "我跟她根本不熟。"
@@ -215,7 +215,7 @@
     },
     {
       "id": "englishpod-dialogue-0128-030",
-      "text": "I can go through with it even though she's a great woman.",
+      "text": "I couldn't go through with it even though she is a great woman.",
       "startSec": 63.16,
       "endSec": 65.4,
       "zh": "虽然她是个好女人，但我没法跟她结婚。"
@@ -236,7 +236,7 @@
     },
     {
       "id": "englishpod-dialogue-0128-033",
-      "text": "Get over it.",
+      "text": "Get over it!",
       "startSec": 71.7,
       "endSec": 72.64,
       "zh": "别想了。"
@@ -250,35 +250,35 @@
     },
     {
       "id": "englishpod-dialogue-0128-035",
-      "text": "Everyone here thinks so highly of you.",
+      "text": "Everyone here thinks so highly of you;",
       "startSec": 74.06,
       "endSec": 76.06,
       "zh": "这里所有人都很看重你。"
     },
     {
       "id": "englishpod-dialogue-0128-036",
-      "text": "They'll be girls throwing themselves at you.",
+      "text": "there'll be girls throwing themselves at you.",
       "startSec": 76.48,
       "endSec": 78.35,
       "zh": "会有很多女孩主动追求你的。"
     },
     {
       "id": "englishpod-dialogue-0128-037",
-      "text": "You can marry anyone you want.",
+      "text": "You can marry anyone you want! Steven:",
       "startSec": 78.38,
       "endSec": 79.88,
       "zh": "你想娶谁都行。"
     },
     {
       "id": "englishpod-dialogue-0128-038",
-      "text": "I don't want to marry anyone.",
+      "text": "I don't want to marry anyone!",
       "startSec": 80.12,
       "endSec": 81.66,
       "zh": "我不想随便娶谁。"
     },
     {
       "id": "englishpod-dialogue-0128-039",
-      "text": "I want to marry her.",
+      "text": "I want to marry her!",
       "startSec": 82.22,
       "endSec": 83.18,
       "zh": "我只想娶她。"
@@ -299,7 +299,7 @@
     },
     {
       "id": "englishpod-dialogue-0128-042",
-      "text": "You are incorrigible!",
+      "text": "You are incorrigible.",
       "startSec": 85.04,
       "endSec": 86.46,
       "zh": "你真是无可救药！"
@@ -313,28 +313,28 @@
     },
     {
       "id": "englishpod-dialogue-0128-044",
-      "text": "My baby!",
+      "text": "My baby",
       "startSec": 99.04,
       "endSec": 99.74,
       "zh": "我的宝贝！"
     },
     {
       "id": "englishpod-dialogue-0128-045",
-      "text": "How are you?",
+      "text": "how are you!",
       "startSec": 99.9,
       "endSec": 100.8,
       "zh": "你好吗？"
     },
     {
       "id": "englishpod-dialogue-0128-046",
-      "text": "I miss you so much!",
+      "text": "I've missed you so much!",
       "startSec": 100.88,
       "endSec": 102.47,
       "zh": "我好想你！"
     },
     {
       "id": "englishpod-dialogue-0128-047",
-      "text": "Hey mom, great to see you!",
+      "text": "Hey, mom! Great to see you!",
       "startSec": 102.5,
       "endSec": 104.15,
       "zh": "嗨，妈妈，见到你真好！"
@@ -355,14 +355,14 @@
     },
     {
       "id": "englishpod-dialogue-0128-050",
-      "text": "Come, come, let's have some time!",
+      "text": "Come come, let's have some chai.",
       "startSec": 107.56,
       "endSec": 109.58,
       "zh": "来，来，我们吃点东西！"
     },
     {
       "id": "englishpod-dialogue-0128-051",
-      "text": "By the way, there is a girl here waiting for you!",
+      "text": "By the way... There is a girl here waiting for you. Veronica:",
       "startSec": 109.82,
       "endSec": 113.26,
       "zh": "对了，有个女孩在这里等你！"
@@ -376,21 +376,21 @@
     },
     {
       "id": "englishpod-dialogue-0128-053",
-      "text": "Veronica, how did you get here?",
+      "text": "Veronica! How did you get here?",
       "startSec": 117.2,
       "endSec": 118.92,
       "zh": "维罗妮卡，你怎么会在这里？"
     },
     {
       "id": "englishpod-dialogue-0128-054",
-      "text": "How do you know where I live?",
+      "text": "How did you know where I live?",
       "startSec": 119.52,
       "endSec": 120.82,
       "zh": "你怎么知道我住哪儿？"
     },
     {
       "id": "englishpod-dialogue-0128-055",
-      "text": "I waited for you at the airport, but you never showed.",
+      "text": "I waited for you at the airport but you never showed...",
       "startSec": 121.4,
       "endSec": 123.94,
       "zh": "我在机场等你，但你一直没出现。"
@@ -404,7 +404,7 @@
     },
     {
       "id": "englishpod-dialogue-0128-057",
-      "text": "I realized that I was just scared, scared of how much I love you and of the commitment that marriage requires.",
+      "text": "I realized that I was just scared. Scared of how much I love you and of the commitment that marriage requires.",
       "startSec": 130.68,
       "endSec": 136.7,
       "zh": "我意识到我只是害怕，害怕我太爱你，害怕婚姻所需要的承诺。"
@@ -418,14 +418,14 @@
     },
     {
       "id": "englishpod-dialogue-0128-059",
-      "text": "Now there's something I want to ask you.",
+      "text": "Now there is something I wanna ask you.",
       "startSec": 138.54,
       "endSec": 140.43,
       "zh": "现在有件事我想问你。"
     },
     {
       "id": "englishpod-dialogue-0128-060",
-      "text": "Stephen,",
+      "text": "Steven,",
       "startSec": 140.46,
       "endSec": 141.52,
       "zh": "斯蒂芬，"
@@ -439,7 +439,7 @@
     },
     {
       "id": "englishpod-dialogue-0128-062",
-      "text": "I now declare you husband and wife.",
+      "text": "I now declare you, husband and wife.",
       "startSec": 159.18,
       "endSec": 162.04,
       "zh": "我现在宣布你们结为夫妻。"

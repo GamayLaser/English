@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 99.788,
-  "content": "EnglishPod.com\nDad!\nDad!\nDad!\nWake up!\nIt's Christmas!\nTimmy, it's too early for this.\nLook, it's six in the morning.\nGo back to bed.\nNo way!\nSanta already came and left all our presents.\nCan we go open them please?\nPlease?\nOf course we can, honey.\nBill, come on, get dressed.\nFine.\nNot like Santa brought me any gifts.\nBill, honestly, you can be such a grouch sometimes.\nLook at all these presents under the Christmas tree!\nAwesome!\nAlright Timmy, knock yourself out.\nWe should get ready and head to the market to buy everything for Christmas dinner tonight.\nYeah, you're right.\nIt's the first time we're hosting Christmas dinner at our house, so everything has to be perfect.\nI've got the list right here.\nHam, turkey, mashed potatoes, ingredients for the gravy and of course, yams.\nMy dad offered to bring the eggnog, so we should be set.",
+  "content": "EnglishPod.com\nDad,\ndad,\ndad!\nWake up!\nIt's Christmas!\nTimmy. It's too early for this.\nLook, it's six in the morning!\nGo back to bed!\nNo way!\nSanta already came and left all our presents!\nCan we go open them? Please!\nPlease!\nOf course we can honey.\nBill, come on, get dressed.\nFine!\nNot like Santa brought me any gifts!\nBill! Honestly, you can be such a grouch sometimes.\nLook at all these presents under the Christmas tree!\nAwesome!\nAlright Timmy, knock yourself out.\nWe should get ready and head to the market to buy everything for the Christmas dinner tonight. C:\nYeah you're right.\nIt's the first time we are hosting Christmas dinner at our house so everything has to be perfect.\nI got the list right here.\nHam, turkey, mashed potatoes, ingredients for the gravy and of course, yams!\nMy dad offered to bring the eggnog so we should be set!",
   "cues": [
     {
       "id": "englishpod-dialogue-0181-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0181-002",
-      "text": "Dad!",
+      "text": "Dad,",
       "startSec": 31.34,
       "endSec": 31.98,
       "zh": "爸爸！"
     },
     {
       "id": "englishpod-dialogue-0181-003",
-      "text": "Dad!",
+      "text": "dad,",
       "startSec": 32.34,
       "endSec": 32.44,
       "zh": "爸爸！"
     },
     {
       "id": "englishpod-dialogue-0181-004",
-      "text": "Dad!",
+      "text": "dad!",
       "startSec": 32.6,
       "endSec": 32.86,
       "zh": "爸爸！"
@@ -54,21 +54,21 @@
     },
     {
       "id": "englishpod-dialogue-0181-007",
-      "text": "Timmy, it's too early for this.",
+      "text": "Timmy. It's too early for this.",
       "startSec": 35.72,
       "endSec": 38.1,
       "zh": "蒂米，现在太早了。"
     },
     {
       "id": "englishpod-dialogue-0181-008",
-      "text": "Look, it's six in the morning.",
+      "text": "Look, it's six in the morning!",
       "startSec": 38.74,
       "endSec": 41.04,
       "zh": "你看，才早上六点。"
     },
     {
       "id": "englishpod-dialogue-0181-009",
-      "text": "Go back to bed.",
+      "text": "Go back to bed!",
       "startSec": 41.4,
       "endSec": 42.4,
       "zh": "回去睡觉吧。"
@@ -82,28 +82,28 @@
     },
     {
       "id": "englishpod-dialogue-0181-011",
-      "text": "Santa already came and left all our presents.",
+      "text": "Santa already came and left all our presents!",
       "startSec": 44.08,
       "endSec": 46.92,
       "zh": "圣诞老人已经来过了，把我们的礼物都留下了。"
     },
     {
       "id": "englishpod-dialogue-0181-012",
-      "text": "Can we go open them please?",
+      "text": "Can we go open them? Please!",
       "startSec": 47.3,
       "endSec": 48.74,
       "zh": "我们能去拆礼物吗？"
     },
     {
       "id": "englishpod-dialogue-0181-013",
-      "text": "Please?",
+      "text": "Please!",
       "startSec": 49.1,
       "endSec": 49.44,
       "zh": "求你了？"
     },
     {
       "id": "englishpod-dialogue-0181-014",
-      "text": "Of course we can, honey.",
+      "text": "Of course we can honey.",
       "startSec": 50.56,
       "endSec": 52.16,
       "zh": "当然可以，宝贝。"
@@ -117,21 +117,21 @@
     },
     {
       "id": "englishpod-dialogue-0181-016",
-      "text": "Fine.",
+      "text": "Fine!",
       "startSec": 54.58,
       "endSec": 55.22,
       "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0181-017",
-      "text": "Not like Santa brought me any gifts.",
+      "text": "Not like Santa brought me any gifts!",
       "startSec": 55.84,
       "endSec": 57.83,
       "zh": "反正圣诞老人也没给我带礼物。"
     },
     {
       "id": "englishpod-dialogue-0181-018",
-      "text": "Bill, honestly, you can be such a grouch sometimes.",
+      "text": "Bill! Honestly, you can be such a grouch sometimes.",
       "startSec": 57.86,
       "endSec": 61.4,
       "zh": "比尔，说真的，你有时候真是个爱发牢骚的人。"
@@ -159,42 +159,42 @@
     },
     {
       "id": "englishpod-dialogue-0181-022",
-      "text": "We should get ready and head to the market to buy everything for Christmas dinner tonight.",
+      "text": "We should get ready and head to the market to buy everything for the Christmas dinner tonight. C:",
       "startSec": 73.52,
       "endSec": 77.04,
       "zh": "我们该准备一下，去市场买今晚圣诞晚餐要用的所有东西。"
     },
     {
       "id": "englishpod-dialogue-0181-023",
-      "text": "Yeah, you're right.",
+      "text": "Yeah you're right.",
       "startSec": 77.36,
       "endSec": 78.16,
       "zh": "是啊，你说得对。"
     },
     {
       "id": "englishpod-dialogue-0181-024",
-      "text": "It's the first time we're hosting Christmas dinner at our house, so everything has to be perfect.",
+      "text": "It's the first time we are hosting Christmas dinner at our house so everything has to be perfect.",
       "startSec": 78.36,
       "endSec": 82.45,
       "zh": "这是我们第一次在家办圣诞晚餐，所以一切都得完美。"
     },
     {
       "id": "englishpod-dialogue-0181-025",
-      "text": "I've got the list right here.",
+      "text": "I got the list right here.",
       "startSec": 82.48,
       "endSec": 84.56,
       "zh": "清单就在这儿。"
     },
     {
       "id": "englishpod-dialogue-0181-026",
-      "text": "Ham, turkey, mashed potatoes, ingredients for the gravy and of course, yams.",
+      "text": "Ham, turkey, mashed potatoes, ingredients for the gravy and of course, yams!",
       "startSec": 84.8,
       "endSec": 91.02,
       "zh": "火腿、火鸡、土豆泥、做肉汁的配料，当然还有红薯。"
     },
     {
       "id": "englishpod-dialogue-0181-027",
-      "text": "My dad offered to bring the eggnog, so we should be set.",
+      "text": "My dad offered to bring the eggnog so we should be set!",
       "startSec": 91.4,
       "endSec": 94.08,
       "zh": "我爸爸主动提出带蛋奶酒，所以我们应该没问题了。"

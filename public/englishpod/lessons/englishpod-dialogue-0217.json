@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "236146551cc3f951edd8824572d89daf37b899005e56c38d4ce2e3f7cde824c0",
   "duration": 94.772,
-  "content": "EnglishPod.com Thanks\na lot for pitching in once again Judy.\nWe really appreciate your help.\nIt seems that at this time of year there are more and more people who are struggling to make ends meet.\nThere aren't many professional chefs like you who are so generous with their time.\nDon't be silly Mark.\nI'm more than happy to debate my time to a good cause.\nVolunteering at the soup kitchen has been really rewarding for me.\nYou know, it's satisfying to provide good meals for those who are less fortunate.\nI feel like I'm really making a difference in some small way.\nWell, your skills are definitely appreciated here.\nThe people who come here have fallen on hard times, and a delicious hot meal can really bolster their spirits.\nWow, that smells great!\nThe needy are sure lucky to have you.\nThanks, Mark.\nHere you go.\nEnjoy your meal.\nThank you, my dear.\nOh, this looks lovely.\nYou're welcome.\nHello, sir.\nToday we have George.\nWhat are you doing here?\nHey, Judy.\nI'll have a little of everything.\nThanks.\nMmm smells great George seriously.\nWhat are you doing here?\nI haven't seen you since our divorce was finalized.\nYou've got no right to be here.\nYou're hardly homeless Don't be like that Judy.\nI really miss your home cooking.",
+  "content": "EnglishPod.com Thanks\na lot for pitching in once again Judy,\nwe really appreciate your help.\nIt seems that at this time of year there are more and more people who are struggling to make ends meet.\nThere aren't many professional chefs like you who are so generous with their time.\nDon't be silly Mark,\nI'm more than happy to donate my time to a good cause.\nVolunteering at the soup kitchen has been really rewarding for me.\nYou know, it's satisfying to provide good meals for those who are less fortunate,\nI feel like I'm really making a difference in some small way.\nWell, your skills are definitely appreciated here!\nThe people who come here have fallen on hard times and a delicious hot meal can really bolster their spirits.\nThat smells great!\nThe needy are sure lucky to have you!\nThanks Mark!\nHere you go,\nenjoy your meal! Old lady:\nThank you my dear,\nOh this looks lovely. Judy:\nYou're welcome,\nHello sir,\ntoday we have....\nAre you doing here?\nHey Judy!\nI'll have a little of everything,\nthanks....\nSmells great! George, seriously...\nWhat are you doing here?\nI haven't seen you since our divorce was finalized.\nYou've got no right to be here,\nyou're hardly homeless! Don't be like that Judy,\nI really miss your home cooking!",
   "cues": [
     {
       "id": "englishpod-dialogue-0217-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0217-002",
-      "text": "a lot for pitching in once again Judy.",
+      "text": "a lot for pitching in once again Judy,",
       "startSec": 6.82,
       "endSec": 8.66,
       "zh": "朱迪，再次感谢你帮忙。"
     },
     {
       "id": "englishpod-dialogue-0217-003",
-      "text": "We really appreciate your help.",
+      "text": "we really appreciate your help.",
       "startSec": 8.84,
       "endSec": 10.38,
       "zh": "我们真的很感激你的帮助。"
@@ -47,14 +47,14 @@
     },
     {
       "id": "englishpod-dialogue-0217-006",
-      "text": "Don't be silly Mark.",
+      "text": "Don't be silly Mark,",
       "startSec": 20.44,
       "endSec": 21.45,
       "zh": "别这么说，马克。"
     },
     {
       "id": "englishpod-dialogue-0217-007",
-      "text": "I'm more than happy to debate my time to a good cause.",
+      "text": "I'm more than happy to donate my time to a good cause.",
       "startSec": 21.48,
       "endSec": 24.18,
       "zh": "我很乐意为公益事业贡献自己的时间。"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0217-009",
-      "text": "You know, it's satisfying to provide good meals for those who are less fortunate.",
+      "text": "You know, it's satisfying to provide good meals for those who are less fortunate,",
       "startSec": 28.08,
       "endSec": 31.66,
       "zh": "你知道，能为那些不幸的人提供美味的饭菜，这让人很满足。"
@@ -82,119 +82,119 @@
     },
     {
       "id": "englishpod-dialogue-0217-011",
-      "text": "Well, your skills are definitely appreciated here.",
+      "text": "Well, your skills are definitely appreciated here!",
       "startSec": 35.68,
       "endSec": 38.6,
       "zh": "嗯，你的厨艺在这里绝对受到赞赏。"
     },
     {
       "id": "englishpod-dialogue-0217-012",
-      "text": "The people who come here have fallen on hard times, and a delicious hot meal can really bolster their spirits.",
+      "text": "The people who come here have fallen on hard times and a delicious hot meal can really bolster their spirits.",
       "startSec": 39.02,
       "endSec": 44.72,
       "zh": "来这里的人都遭遇了困难时期，一顿美味的热饭真的能提振他们的精神。"
     },
     {
       "id": "englishpod-dialogue-0217-013",
-      "text": "Wow, that smells great!",
+      "text": "That smells great!",
       "startSec": 46.08,
       "endSec": 48.9,
       "zh": "哇，闻起来真香！"
     },
     {
       "id": "englishpod-dialogue-0217-014",
-      "text": "The needy are sure lucky to have you.",
+      "text": "The needy are sure lucky to have you!",
       "startSec": 49.28,
       "endSec": 51.38,
       "zh": "那些有需要的人有你真是幸运。"
     },
     {
       "id": "englishpod-dialogue-0217-015",
-      "text": "Thanks, Mark.",
+      "text": "Thanks Mark!",
       "startSec": 51.66,
       "endSec": 52.74,
       "zh": "谢谢，马克。"
     },
     {
       "id": "englishpod-dialogue-0217-016",
-      "text": "Here you go.",
+      "text": "Here you go,",
       "startSec": 55.61,
       "endSec": 56.43,
       "zh": "给你。"
     },
     {
       "id": "englishpod-dialogue-0217-017",
-      "text": "Enjoy your meal.",
+      "text": "enjoy your meal! Old lady:",
       "startSec": 56.65,
       "endSec": 57.45,
       "zh": "请慢用。"
     },
     {
       "id": "englishpod-dialogue-0217-018",
-      "text": "Thank you, my dear.",
+      "text": "Thank you my dear,",
       "startSec": 58.01,
       "endSec": 59.37,
       "zh": "谢谢你，亲爱的。"
     },
     {
       "id": "englishpod-dialogue-0217-019",
-      "text": "Oh, this looks lovely.",
+      "text": "Oh this looks lovely. Judy:",
       "startSec": 59.75,
       "endSec": 62.23,
       "zh": "哦，这看起来真不错。"
     },
     {
       "id": "englishpod-dialogue-0217-020",
-      "text": "You're welcome.",
+      "text": "You're welcome,",
       "startSec": 62.97,
       "endSec": 63.77,
       "zh": "不客气。"
     },
     {
       "id": "englishpod-dialogue-0217-021",
-      "text": "Hello, sir.",
+      "text": "Hello sir,",
       "startSec": 65.75,
       "endSec": 66.67,
       "zh": "你好，先生。"
     },
     {
       "id": "englishpod-dialogue-0217-022",
-      "text": "Today we have George.",
+      "text": "today we have....",
       "startSec": 66.99,
       "endSec": 68.87,
       "zh": "今天我们有乔治。"
     },
     {
       "id": "englishpod-dialogue-0217-023",
-      "text": "What are you doing here?",
+      "text": "Are you doing here?",
       "startSec": 69.53,
       "endSec": 70.57,
       "zh": "你在这里做什么？"
     },
     {
       "id": "englishpod-dialogue-0217-024",
-      "text": "Hey, Judy.",
+      "text": "Hey Judy!",
       "startSec": 71.07,
       "endSec": 72.07,
       "zh": "嘿，朱迪。"
     },
     {
       "id": "englishpod-dialogue-0217-025",
-      "text": "I'll have a little of everything.",
+      "text": "I'll have a little of everything,",
       "startSec": 72.37,
       "endSec": 74.75,
       "zh": "每样都给我来一点。"
     },
     {
       "id": "englishpod-dialogue-0217-026",
-      "text": "Thanks.",
+      "text": "thanks....",
       "startSec": 74.99,
       "endSec": 75.31,
       "zh": "谢谢。"
     },
     {
       "id": "englishpod-dialogue-0217-027",
-      "text": "Mmm smells great George seriously.",
+      "text": "Smells great! George, seriously...",
       "startSec": 75.57,
       "endSec": 79.03,
       "zh": "嗯，闻起来真香，乔治，说真的。"
@@ -215,21 +215,21 @@
     },
     {
       "id": "englishpod-dialogue-0217-030",
-      "text": "You've got no right to be here.",
+      "text": "You've got no right to be here,",
       "startSec": 83.11,
       "endSec": 84.79,
       "zh": "你没资格来这里。"
     },
     {
       "id": "englishpod-dialogue-0217-031",
-      "text": "You're hardly homeless Don't be like that Judy.",
+      "text": "you're hardly homeless! Don't be like that Judy,",
       "startSec": 84.82,
       "endSec": 87.89,
       "zh": "你又不是无家可归。别这样，朱迪。"
     },
     {
       "id": "englishpod-dialogue-0217-032",
-      "text": "I really miss your home cooking.",
+      "text": "I really miss your home cooking!",
       "startSec": 87.99,
       "endSec": 89.73,
       "zh": "我真的很想念你做的家常菜。"

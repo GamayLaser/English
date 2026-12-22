@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "588b3dc463ad169042f0fed2356881056f0e440b9abdd9a013989b6e214bcd75",
   "duration": 82.939,
-  "content": "EnglishPod.com\nOkay, Sally.\nWe have an artist here to help us.\nWe'll ask you questions about the bank robber you saw and Paul will draw a picture.\nAre you ready?\nYes.\nWell, he had brown hair, long hair and he had some facial hair.\nIt was brown too.\nGood.\nOkay.\nThe facial hair.\nWas it a beard or a mustache?\nBoth.\nHis mustache was very short and thin, just on the top of his lip.\nHmm, like this?\nYes, that's the mustache.\nBut the beard isn't right.\nI mean, it didn't cover his whole face.\nI think it was just on his chin.\nA goatee?\nWas it like Paul's?\nUh, yes, that's it.\nHe had a goatee.\nOkay, now what about sideburns?\nDid he have sideburns?\nUm, yes.\nThey were long and thick.\nLike yours.\nAlright.\nThere.\nWas this the man you saw?\nYes, that's him.\nHmm.\nIt looks a lot like you.\nHmm.\nWhy yes he does.\nPaul.\nWhere were you on Friday afternoon?\nWhat?\nThat's ridiculous.\nIt wasn't me.\nI didn't do anything.",
+  "content": "EnglishPod.com\nOk Sally,\nwe have an artist here to help us.\nWe'll ask you questions about the bank robber you saw and Paul will draw a picture.\nAre you ready?\nYes.\nWell, he had brown hair... long hair... and he had some facial hair...\nWas brown, too.\nGood!\nOk,\nthe facial hair,\nwas it a beard or a Brown: mustache?\nBoth!\nHis mustache was very short and thin,.... on the top of his lip.\nUn-uh hmmm..., like this?\nYes, that's the mustache!\nBut the beard isn't right,\nmean, it didn't cover his whole face....\nThink it was just on his chin.\nA goatee?\nWas it like Paul's?\nBrown: Ah yes, that's it,\nhe had a goatee.........\nOk, what about sideburns?\nDid he have sideburns?\nUm, yes.\nThey were long and thick,\nyours! Paul:\nAlright,\nThere.\nWas this the man you saw?\nYes, that's him!\nHmmmmm,\nhe looks a lot like you.\nHmmm,\nwhy yes he does.\nPaul,\nwhere were Brown: you on Friday afternoon?\nWhat?\nThat's ridiculous!\nIt wasn't me!\nI didn't do anything.",
   "cues": [
     {
       "id": "englishpod-dialogue-0223-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0223-002",
-      "text": "Okay, Sally.",
+      "text": "Ok Sally,",
       "startSec": 5.3,
       "endSec": 6.98,
       "zh": "好的，莎莉。"
     },
     {
       "id": "englishpod-dialogue-0223-003",
-      "text": "We have an artist here to help us.",
+      "text": "we have an artist here to help us.",
       "startSec": 7.3,
       "endSec": 9.06,
       "zh": "我们这里有一位画家来帮助我们。"
@@ -54,91 +54,91 @@
     },
     {
       "id": "englishpod-dialogue-0223-007",
-      "text": "Well, he had brown hair, long hair and he had some facial hair.",
+      "text": "Well, he had brown hair... long hair... and he had some facial hair...",
       "startSec": 15.1,
       "endSec": 20.48,
       "zh": "嗯，他有一头棕色的长发，还有一些面部毛发。"
     },
     {
       "id": "englishpod-dialogue-0223-008",
-      "text": "It was brown too.",
+      "text": "Was brown, too.",
       "startSec": 20.74,
       "endSec": 22.02,
       "zh": "也是棕色的。"
     },
     {
       "id": "englishpod-dialogue-0223-009",
-      "text": "Good.",
+      "text": "Good!",
       "startSec": 22.74,
       "endSec": 23.2,
       "zh": "很好。"
     },
     {
       "id": "englishpod-dialogue-0223-010",
-      "text": "Okay.",
+      "text": "Ok,",
       "startSec": 23.4,
       "endSec": 23.78,
       "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0223-011",
-      "text": "The facial hair.",
+      "text": "the facial hair,",
       "startSec": 23.92,
       "endSec": 24.69,
       "zh": "面部毛发。"
     },
     {
       "id": "englishpod-dialogue-0223-012",
-      "text": "Was it a beard or a mustache?",
+      "text": "was it a beard or a Brown: mustache?",
       "startSec": 24.72,
       "endSec": 26.24,
       "zh": "是络腮胡还是小胡子？"
     },
     {
       "id": "englishpod-dialogue-0223-013",
-      "text": "Both.",
+      "text": "Both!",
       "startSec": 26.64,
       "endSec": 26.98,
       "zh": "都有。"
     },
     {
       "id": "englishpod-dialogue-0223-014",
-      "text": "His mustache was very short and thin, just on the top of his lip.",
+      "text": "His mustache was very short and thin,.... on the top of his lip.",
       "startSec": 27.4,
       "endSec": 31.18,
       "zh": "他的小胡子很短很细，只在嘴唇上方。"
     },
     {
       "id": "englishpod-dialogue-0223-015",
-      "text": "Hmm, like this?",
+      "text": "Un-uh hmmm..., like this?",
       "startSec": 32.04,
       "endSec": 33.6,
       "zh": "嗯，像这样吗？"
     },
     {
       "id": "englishpod-dialogue-0223-016",
-      "text": "Yes, that's the mustache.",
+      "text": "Yes, that's the mustache!",
       "startSec": 33.92,
       "endSec": 35.24,
       "zh": "是的，小胡子就是这样。"
     },
     {
       "id": "englishpod-dialogue-0223-017",
-      "text": "But the beard isn't right.",
+      "text": "But the beard isn't right,",
       "startSec": 35.64,
       "endSec": 36.96,
       "zh": "但是络腮胡不对。"
     },
     {
       "id": "englishpod-dialogue-0223-018",
-      "text": "I mean, it didn't cover his whole face.",
+      "text": "mean, it didn't cover his whole face....",
       "startSec": 37.2,
       "endSec": 39.26,
       "zh": "我的意思是，它没有覆盖他的整张脸。"
     },
     {
       "id": "englishpod-dialogue-0223-019",
-      "text": "I think it was just on his chin.",
+      "text": "Think it was just on his chin.",
       "startSec": 39.5,
       "endSec": 40.98,
       "zh": "我想它只在下巴上。"
@@ -159,21 +159,21 @@
     },
     {
       "id": "englishpod-dialogue-0223-022",
-      "text": "Uh, yes, that's it.",
+      "text": "Brown: Ah yes, that's it,",
       "startSec": 43.88,
       "endSec": 45.7,
       "zh": "呃，是的，就是那样。"
     },
     {
       "id": "englishpod-dialogue-0223-023",
-      "text": "He had a goatee.",
+      "text": "he had a goatee.........",
       "startSec": 45.84,
       "endSec": 46.78,
       "zh": "他留着山羊胡。"
     },
     {
       "id": "englishpod-dialogue-0223-024",
-      "text": "Okay, now what about sideburns?",
+      "text": "Ok, what about sideburns?",
       "startSec": 47.76,
       "endSec": 50.67,
       "zh": "好的，那鬓角呢？"
@@ -194,21 +194,21 @@
     },
     {
       "id": "englishpod-dialogue-0223-027",
-      "text": "They were long and thick.",
+      "text": "They were long and thick,",
       "startSec": 54.02,
       "endSec": 55.32,
       "zh": "它们又长又浓密。"
     },
     {
       "id": "englishpod-dialogue-0223-028",
-      "text": "Like yours.",
+      "text": "yours! Paul:",
       "startSec": 55.48,
       "endSec": 56.06,
       "zh": "就像你的那样。"
     },
     {
       "id": "englishpod-dialogue-0223-029",
-      "text": "Alright.",
+      "text": "Alright,",
       "startSec": 56.62,
       "endSec": 57.28,
       "zh": "好的。"
@@ -229,49 +229,49 @@
     },
     {
       "id": "englishpod-dialogue-0223-032",
-      "text": "Yes, that's him.",
+      "text": "Yes, that's him!",
       "startSec": 60.5,
       "endSec": 61.52,
       "zh": "是的，就是他。"
     },
     {
       "id": "englishpod-dialogue-0223-033",
-      "text": "Hmm.",
+      "text": "Hmmmmm,",
       "startSec": 62.01,
       "endSec": 62.67,
       "zh": "嗯。"
     },
     {
       "id": "englishpod-dialogue-0223-034",
-      "text": "It looks a lot like you.",
+      "text": "he looks a lot like you.",
       "startSec": 62.81,
       "endSec": 64.41,
       "zh": "他看起来很像你。"
     },
     {
       "id": "englishpod-dialogue-0223-035",
-      "text": "Hmm.",
+      "text": "Hmmm,",
       "startSec": 64.75,
       "endSec": 65.33,
       "zh": "嗯。"
     },
     {
       "id": "englishpod-dialogue-0223-036",
-      "text": "Why yes he does.",
+      "text": "why yes he does.",
       "startSec": 65.55,
       "endSec": 66.77,
       "zh": "哎呀，确实很像。"
     },
     {
       "id": "englishpod-dialogue-0223-037",
-      "text": "Paul.",
+      "text": "Paul,",
       "startSec": 66.97,
       "endSec": 67.37,
       "zh": "保罗。"
     },
     {
       "id": "englishpod-dialogue-0223-038",
-      "text": "Where were you on Friday afternoon?",
+      "text": "where were Brown: you on Friday afternoon?",
       "startSec": 67.95,
       "endSec": 69.75,
       "zh": "星期五下午你在哪里？"
@@ -285,14 +285,14 @@
     },
     {
       "id": "englishpod-dialogue-0223-040",
-      "text": "That's ridiculous.",
+      "text": "That's ridiculous!",
       "startSec": 71.01,
       "endSec": 72.45,
       "zh": "太荒谬了。"
     },
     {
       "id": "englishpod-dialogue-0223-041",
-      "text": "It wasn't me.",
+      "text": "It wasn't me!",
       "startSec": 73.31,
       "endSec": 74.23,
       "zh": "不是我。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "0f9e87cbdb68748433a31d0ba3d59f91b1004cb7faafcf2fcb871c9d5fd0963c",
   "duration": 70.87,
-  "content": "EnglishPod.com\nExcuse me.\nIs this where I register?\nI'd like to sign up for my courses for next semester.\nYes, of course.\nI need your student ID, please.\nHere you are.\nOkay, Susan.\nIt says here that you are a business major and that you're in your second year.\nIs this information correct?\nYes, I do want to take some additional credits this year to get a minor in psychology.\nSure, that's not a problem.\nDo you have a list of courses that you want to take this semester?\nYeah, here's my list.\nI'm not sure if the class schedule will allow me to take all of them, though.\nYeah, that's perfect.\nWhat about the subjects for your minor?\nOh yeah, I almost forgot.\nI need to take fundamental linguistics, consumer psychology, and neuroanatomy.\nWow, you're going to be busy this semester.\nOkay, here you go.\nYou're registered now, you have to make your first tuition payment before classes start.",
+  "content": "EnglishPod.com\nExcuse me?\nIs this where I register?\nI'd like to sign up for my courses for next semester.\nYes, of course.\nI need your student ID please. A:\nHere you are.\nOkay, Susan.\nIt says here that you are a business major and you are in your second year.\nIs this information correct?\nYes. I do want to take some additional credits this year to get a minor in psychology.\nSure. That's not a problem.\nDo you have the list of courses you want to take this semester?\nYeah. Here's my list.\nI'm not sure if the class schedule will allow me to take all of them though. B:\nYeah, that's perfect.\nWhat about the subjects for your minor?\nOh yeah! Almost forgot!\nI need to take fundamental linguistics, consumer psychology and neuroanatomy.\nWow, you are going to be busy this semester!\nOkay, here you go.\nYou are registered now; you'll have to make your first tuition payment before classes start.",
   "cues": [
     {
       "id": "englishpod-dialogue-0110-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0110-002",
-      "text": "Excuse me.",
+      "text": "Excuse me?",
       "startSec": 8.39,
       "endSec": 10.07,
       "zh": "打扰一下。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0110-006",
-      "text": "I need your student ID, please.",
+      "text": "I need your student ID please. A:",
       "startSec": 15.37,
       "endSec": 17.33,
       "zh": "请给我你的学生证。"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0110-009",
-      "text": "It says here that you are a business major and that you're in your second year.",
+      "text": "It says here that you are a business major and you are in your second year.",
       "startSec": 21.43,
       "endSec": 25.29,
       "zh": "这里显示你是商科专业，现在是二年级。"
@@ -82,35 +82,35 @@
     },
     {
       "id": "englishpod-dialogue-0110-011",
-      "text": "Yes, I do want to take some additional credits this year to get a minor in psychology.",
+      "text": "Yes. I do want to take some additional credits this year to get a minor in psychology.",
       "startSec": 27.01,
       "endSec": 31.67,
       "zh": "是的，我今年想多修一些学分，辅修心理学。"
     },
     {
       "id": "englishpod-dialogue-0110-012",
-      "text": "Sure, that's not a problem.",
+      "text": "Sure. That's not a problem.",
       "startSec": 32.05,
       "endSec": 33.31,
       "zh": "当然，没问题。"
     },
     {
       "id": "englishpod-dialogue-0110-013",
-      "text": "Do you have a list of courses that you want to take this semester?",
+      "text": "Do you have the list of courses you want to take this semester?",
       "startSec": 33.59,
       "endSec": 36.03,
       "zh": "你有这学期想选的课程清单吗？"
     },
     {
       "id": "englishpod-dialogue-0110-014",
-      "text": "Yeah, here's my list.",
+      "text": "Yeah. Here's my list.",
       "startSec": 36.65,
       "endSec": 38.03,
       "zh": "有，这是我的清单。"
     },
     {
       "id": "englishpod-dialogue-0110-015",
-      "text": "I'm not sure if the class schedule will allow me to take all of them, though.",
+      "text": "I'm not sure if the class schedule will allow me to take all of them though. B:",
       "startSec": 38.75,
       "endSec": 41.91,
       "zh": "不过我不确定课程表能不能让我全选上。"
@@ -131,21 +131,21 @@
     },
     {
       "id": "englishpod-dialogue-0110-018",
-      "text": "Oh yeah, I almost forgot.",
+      "text": "Oh yeah! Almost forgot!",
       "startSec": 45.51,
       "endSec": 47.13,
       "zh": "哦对，我差点忘了。"
     },
     {
       "id": "englishpod-dialogue-0110-019",
-      "text": "I need to take fundamental linguistics, consumer psychology, and neuroanatomy.",
+      "text": "I need to take fundamental linguistics, consumer psychology and neuroanatomy.",
       "startSec": 47.67,
       "endSec": 52.59,
       "zh": "我需要修基础语言学、消费者心理学和神经解剖学。"
     },
     {
       "id": "englishpod-dialogue-0110-020",
-      "text": "Wow, you're going to be busy this semester.",
+      "text": "Wow, you are going to be busy this semester!",
       "startSec": 52.83,
       "endSec": 54.65,
       "zh": "哇，你这学期会很忙。"
@@ -159,7 +159,7 @@
     },
     {
       "id": "englishpod-dialogue-0110-022",
-      "text": "You're registered now, you have to make your first tuition payment before classes start.",
+      "text": "You are registered now; you'll have to make your first tuition payment before classes start.",
       "startSec": 59.98,
       "endSec": 63.98,
       "zh": "你现在已经注册好了，必须在开课前支付第一笔学费。"

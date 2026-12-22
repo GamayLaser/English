@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "51dab7d956b06062128090ff1d588d9af69ff95888a390dd524db57da96606d4",
   "duration": 106.945,
-  "content": "EnglishPod.com Good\nmorning everybody.\nWelcome to Physics 101.\nMy name is Ed Brown and I will be your professor for this semester.\nSince the day is our first day, I wanted to give you an overview of what this course will look like, how you will be graded, and what we will cover this semester.\nWill we be focusing more on theoretical physics or experimental physics professor?\nThis is an introductory course and my aim is to give you a broad overview of the field of physics.\nThe term physics encompasses many different areas of research and study, and I hope this course will provide you with a conceptual understanding of physics, which will prove useful whether or not you choose to further your study in the field.\nWe will begin the course by looking at the fundamental concepts of physics, then by the middle of the semester we will begin exploring the more theoretical side of physics.\nIt is essential that you first have a firm grasp of the fundamentals, so that you can better understand the theoretical concepts when we get to them.\nWill we learn about black holes, wormholes, and string theory?\nWe will learn about the general theory of relativity, including black holes.\nWe will also explore the developing theories in quantum mechanics, such as string theory.\nWe will discuss some hypothetical features of space-time, like wormholes.\nWe will also explore some of the more influential developments in the field of thermodynamics, electromagnetism, and nuclear physics,\nall of which have had significant impacts on modern life.\nNow I'm going to have the TAs pass out their celibates for this class, so you can see how this course will be graded.\nOh man, looks like this isn't gonna be the easy A I thought it'd be.",
+  "content": "EnglishPod.com Good\nmorning, everybody.\nWelcome to Physics 101.\nMy name is Ed Brown, and I will be your professor for this semester.\nSince today is our first class, I wanted to give you an overview of what this course will look like, how you will be graded, and what we will cover this semester.\nWill we be focusing more on theoretical physics or experimental physics, Professor? Prof. Brown:\nThis is an introductory course, and my aim is to give you a broad overview of the field of physics.\nThe term \" physics\" encompasses many different areas of research and study, and I hope this course will provide you with conceptual understanding of physics, which will prove useful whether or not you choose to further your study in this field. Prof. Brown:\nWe will begin the course by looking at the fundamental concepts of physics, then by the middle of the semester we will begin exploring the more theoretical side of physics.\nIt is essential that you first have a firm grasp of the fundamentals, so that you can better understand the theoretical concepts when we get to them. Matt:\nWill we learn about black holes, wormholes, and string theory? Prof. Brown:\nWe will learn about the general theory of relativity, including black holes.\nWe will also explore developing theories in quantum mechanics, such as string theory.\nWe will discuss some hypothetical features of space-time, like wormholes. Prof. Brown:\nWe will also explore some of the more influential developments in the fields of thermodynamics, electromagnetism, and nuclear physics,\nall of which have had significant impacts on modern life.\nNow, I am going to have the TAs pass out the syllabus for this class, so you can see how this course will be graded.\nOh man, looks like this isn't gonna be the easy A Ithought it'd be!",
   "cues": [
     {
       "id": "englishpod-dialogue-0282-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0282-002",
-      "text": "morning everybody.",
+      "text": "morning, everybody.",
       "startSec": 10.75,
       "endSec": 11.61,
       "zh": "大家早上好。"
@@ -33,35 +33,35 @@
     },
     {
       "id": "englishpod-dialogue-0282-004",
-      "text": "My name is Ed Brown and I will be your professor for this semester.",
+      "text": "My name is Ed Brown, and I will be your professor for this semester.",
       "startSec": 13.65,
       "endSec": 16.79,
       "zh": "我叫埃德·布朗，这学期由我担任你们的教授。"
     },
     {
       "id": "englishpod-dialogue-0282-005",
-      "text": "Since the day is our first day, I wanted to give you an overview of what this course will look like, how you will be graded, and what we will cover this semester.",
+      "text": "Since today is our first class, I wanted to give you an overview of what this course will look like, how you will be graded, and what we will cover this semester.",
       "startSec": 17.29,
       "endSec": 24.99,
       "zh": "因为今天是第一节课，我想先给大家介绍一下这门课的形式、评分方式，以及这学期我们会讲哪些内容。"
     },
     {
       "id": "englishpod-dialogue-0282-006",
-      "text": "Will we be focusing more on theoretical physics or experimental physics professor?",
+      "text": "Will we be focusing more on theoretical physics or experimental physics, Professor? Prof. Brown:",
       "startSec": 25.47,
       "endSec": 29.73,
       "zh": "教授，我们会更侧重理论物理还是实验物理？"
     },
     {
       "id": "englishpod-dialogue-0282-007",
-      "text": "This is an introductory course and my aim is to give you a broad overview of the field of physics.",
+      "text": "This is an introductory course, and my aim is to give you a broad overview of the field of physics.",
       "startSec": 30.09,
       "endSec": 35.37,
       "zh": "这是一门入门课程，我的目标是让大家对物理学领域有一个全面的了解。"
     },
     {
       "id": "englishpod-dialogue-0282-008",
-      "text": "The term physics encompasses many different areas of research and study, and I hope this course will provide you with a conceptual understanding of physics, which will prove useful whether or not you choose to further your study in the field.",
+      "text": "The term \" physics\" encompasses many different areas of research and study, and I hope this course will provide you with conceptual understanding of physics, which will prove useful whether or not you choose to further your study in this field. Prof. Brown:",
       "startSec": 35.55,
       "endSec": 47.41,
       "zh": "物理学这个词涵盖了许多不同的研究和学习领域，我希望这门课能帮大家建立对物理学的概念性理解，无论你们以后是否继续在这个领域深造，这都会很有用。"
@@ -75,14 +75,14 @@
     },
     {
       "id": "englishpod-dialogue-0282-010",
-      "text": "It is essential that you first have a firm grasp of the fundamentals, so that you can better understand the theoretical concepts when we get to them.",
+      "text": "It is essential that you first have a firm grasp of the fundamentals, so that you can better understand the theoretical concepts when we get to them. Matt:",
       "startSec": 56.35,
       "endSec": 63.45,
       "zh": "你们必须先牢牢掌握基础知识，这样等我们讲到理论概念时，你们才能更好地理解。"
     },
     {
       "id": "englishpod-dialogue-0282-011",
-      "text": "Will we learn about black holes, wormholes, and string theory?",
+      "text": "Will we learn about black holes, wormholes, and string theory? Prof. Brown:",
       "startSec": 63.68,
       "endSec": 68.04,
       "zh": "我们会学到黑洞、虫洞和弦理论吗？"
@@ -96,21 +96,21 @@
     },
     {
       "id": "englishpod-dialogue-0282-013",
-      "text": "We will also explore the developing theories in quantum mechanics, such as string theory.",
+      "text": "We will also explore developing theories in quantum mechanics, such as string theory.",
       "startSec": 72.8,
       "endSec": 77.22,
       "zh": "我们也会探索量子力学中正在发展的理论，比如弦理论。"
     },
     {
       "id": "englishpod-dialogue-0282-014",
-      "text": "We will discuss some hypothetical features of space-time, like wormholes.",
+      "text": "We will discuss some hypothetical features of space-time, like wormholes. Prof. Brown:",
       "startSec": 77.52,
       "endSec": 81.52,
       "zh": "我们会讨论时空的一些假想特征，比如虫洞。"
     },
     {
       "id": "englishpod-dialogue-0282-015",
-      "text": "We will also explore some of the more influential developments in the field of thermodynamics, electromagnetism, and nuclear physics,.",
+      "text": "We will also explore some of the more influential developments in the fields of thermodynamics, electromagnetism, and nuclear physics,",
       "startSec": 81.8,
       "endSec": 88.04,
       "zh": "我们还会探索热力学、电磁学和核物理学领域中一些更有影响力的发展，"
@@ -124,14 +124,14 @@
     },
     {
       "id": "englishpod-dialogue-0282-017",
-      "text": "Now I'm going to have the TAs pass out their celibates for this class, so you can see how this course will be graded.",
+      "text": "Now, I am going to have the TAs pass out the syllabus for this class, so you can see how this course will be graded.",
       "startSec": 91.28,
       "endSec": 97.24,
       "zh": "现在我会让助教把课程大纲发下去，这样你们就能看到这门课的评分方式。"
     },
     {
       "id": "englishpod-dialogue-0282-018",
-      "text": "Oh man, looks like this isn't gonna be the easy A I thought it'd be.",
+      "text": "Oh man, looks like this isn't gonna be the easy A Ithought it'd be!",
       "startSec": 97.5,
       "endSec": 101.6,
       "zh": "天哪，看来这门课不会像我想的那样轻松拿A了。"

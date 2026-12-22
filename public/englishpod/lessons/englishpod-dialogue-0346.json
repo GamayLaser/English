@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "f4c2e92ca908ce642b9e6f7a19c08a10d528c1c9254cd2331461c865d5f2d7d7",
   "duration": 143.229,
-  "content": "EnglishPod.com.\nHello there, welcome to Wine World.\nLet me know if I can help you out at all.\nUm, yes, please.\nI could really use some help.\nI'm going over to my boss's house for dinner tonight and I don't know what kind of wine I should bring.\nOkay.\nUh, do you know what kind of food will be served?\nWell, his wife is Japanese.\nHe said she makes really good sushi.\nHmm,\nthat's a bit of a challenge.\nSushi is notoriously difficult to pair with wine.\nWell, let's see.\nIt'll have to be a white wine, of course.\nWhy, wouldn't a red wine go well with sushi?\nNo, I don't think so.\nSushi is a very delicately flavored food, and red wine would be a jarring contrast.\nYou need a white wine, which has more subtle flavors to complement the fish.\nI see.\nSo I should get a bottle of Chardonnay.\nThat's a white wine, right?\nYes, Chardonnay is a white wine, but I'm not sure it'd be your best bet.\nChardonnay is one of the more full-bodied whites, and tends to be a bit oaky.\nI'd suggest you go for something brighter, like this Sauvignon Blanc from New Zealand.\nOh, the Sauvignon Blanc?\nWhat's that?\nThat's another varietal, or type of grape, just like Chardonnay.\nLet's see, the label says it's got attractive citrus and grassy aromas that give way to crisp mineral flavors and a bone-dry finish.\nServe chilled.\nOh no, how long will it take to chill the wine?\nI'm on my way to dinner now.\nOh it's okay, don't worry.\nWe'll just choose a wine from the cooler.\nWe don't have quite as extensive a selection over here, but this Rhone Valley white would be lovely.\nAlright, what varietal is that?\nWell, this is a French wine, so they don't always specify the varietal on the label.\nThe French believe that the soil a grape is grown in is one of the most important factors in the final flavor of the wine.\nThis wine is probably a blend of a few different types of grapes, mostly vignette I guess.\nAnd you think this is a good wine?\nYes, this is one of our best sellers.\nIt's not quite as dry as the Sauvignon Blanc we were looking at earlier, which means it's more approachable.\nIt's light and crisp with a bit of a vanilla aroma.\nPerfect, I'll take it.",
+  "content": "EnglishPod.com.\nHello there, welcome to WineWorld.\nLet me know if I can help you out at all.\nUm, yes, please,\nI could really use some help.\nI'm going over to my boss' house for dinner tonight and don't know what kind of wine I should bring.\nOkay.\nOK, do you know what kind of food will be served?\nWell, his wife is Japanese.\nHe said she makes really good sushi.\nHmm,\nthat's a bit of a challenge.\nSushi is notoriously difficult to pair with wine.\nWell, let's see.\nHave to be a white wine, of course.\nWhy? Wouldn't a red wine go well with sushi?\nNo, I don't think so.\nSushi is a very delicately flavored food, and red wine would be a jarring contrast.\nYou need a white wine, which has more subtle flavors, to complement the fish.\nI see.\nSo should I get a bottle of Chardonnay?\nThat's a white wine, right?\nYes, Chardonnay is a white wine, but I'm not sure it'd be your best bet.\nChardonnay is one of the more fullbodied whites, and tends to be a bit oaky.\nI'd suggest that you go for something brighter, like this Sauvignon Blanc from New Zealand.\nOh, the Sauvignon Blanc?\nWhat's that?\nThat's another varietal, or type of grape, just like Chardonnay.\nLet's see. The label says it's got \"attractive citrus and grassy aromas that give way to crisp, mineral flavors and a bonedry finish.\nServe chilled.\"\nOh, no, how long will it take to chill the wine?\nI'm on my way to the dinner now.\nIt's OK, don't worry,\nwe'll just choose a wine from the cooler.\nWe don't have quite as extensive a selection over here, but... this Rhone Valley white would be lovely.\nAll right. What varietal is that?\nWell, this is a French wine, so they don't always specify the varietal on the label.\nThe French believe that the soil a grape is grown in is one of the most important factors in the final flavor of the wine.\nThis wine is probably a blend of a few different types of grapes, mostly Viognier, I'd guess.\nAnd you think this is a good wine?\nYes, this is one of our best-sellers.\nIt's not quite as dry as the Sauvignon Blanc we were looking at earlier, which means it's more approachable.\nIt's light and crisp, with a bit of a vanilla aroma.\nPerfect! I'll take it!",
   "cues": [
     {
       "id": "englishpod-dialogue-0346-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0346-002",
-      "text": "Hello there, welcome to Wine World.",
+      "text": "Hello there, welcome to WineWorld.",
       "startSec": 5.77,
       "endSec": 7.75,
       "zh": "你好，欢迎来到葡萄酒世界。"
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0346-004",
-      "text": "Um, yes, please.",
+      "text": "Um, yes, please,",
       "startSec": 10.13,
       "endSec": 11.31,
       "zh": "嗯，是的，麻烦你了。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0346-006",
-      "text": "I'm going over to my boss's house for dinner tonight and I don't know what kind of wine I should bring.",
+      "text": "I'm going over to my boss' house for dinner tonight and don't know what kind of wine I should bring.",
       "startSec": 12.67,
       "endSec": 16.65,
       "zh": "我今晚要去老板家吃晚饭，不知道应该带哪种葡萄酒。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0346-008",
-      "text": "Uh, do you know what kind of food will be served?",
+      "text": "OK, do you know what kind of food will be served?",
       "startSec": 17.91,
       "endSec": 20.59,
       "zh": "呃，你知道会有什么菜吗？"
@@ -110,14 +110,14 @@
     },
     {
       "id": "englishpod-dialogue-0346-015",
-      "text": "It'll have to be a white wine, of course.",
+      "text": "Have to be a white wine, of course.",
       "startSec": 34.04,
       "endSec": 36.7,
       "zh": "当然，得选白葡萄酒。"
     },
     {
       "id": "englishpod-dialogue-0346-016",
-      "text": "Why, wouldn't a red wine go well with sushi?",
+      "text": "Why? Wouldn't a red wine go well with sushi?",
       "startSec": 37.16,
       "endSec": 39.16,
       "zh": "为什么？红葡萄酒配寿司不好吗？"
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0346-019",
-      "text": "You need a white wine, which has more subtle flavors to complement the fish.",
+      "text": "You need a white wine, which has more subtle flavors, to complement the fish.",
       "startSec": 47.42,
       "endSec": 51.26,
       "zh": "你需要一款白葡萄酒，它的风味更微妙，能衬托出鱼的味道。"
@@ -152,7 +152,7 @@
     },
     {
       "id": "englishpod-dialogue-0346-021",
-      "text": "So I should get a bottle of Chardonnay.",
+      "text": "So should I get a bottle of Chardonnay?",
       "startSec": 52.64,
       "endSec": 54.35,
       "zh": "那我应该买一瓶霞多丽。"
@@ -173,14 +173,14 @@
     },
     {
       "id": "englishpod-dialogue-0346-024",
-      "text": "Chardonnay is one of the more full-bodied whites, and tends to be a bit oaky.",
+      "text": "Chardonnay is one of the more fullbodied whites, and tends to be a bit oaky.",
       "startSec": 61.17,
       "endSec": 65.63,
       "zh": "霞多丽是酒体较饱满的白葡萄酒之一，往往带有一点橡木味。"
     },
     {
       "id": "englishpod-dialogue-0346-025",
-      "text": "I'd suggest you go for something brighter, like this Sauvignon Blanc from New Zealand.",
+      "text": "I'd suggest that you go for something brighter, like this Sauvignon Blanc from New Zealand.",
       "startSec": 66.15,
       "endSec": 71.07,
       "zh": "我建议你选一款更清爽的，比如这款新西兰的长相思。"
@@ -208,56 +208,56 @@
     },
     {
       "id": "englishpod-dialogue-0346-029",
-      "text": "Let's see, the label says it's got attractive citrus and grassy aromas that give way to crisp mineral flavors and a bone-dry finish.",
+      "text": "Let's see. The label says it's got \"attractive citrus and grassy aromas that give way to crisp, mineral flavors and a bonedry finish.",
       "startSec": 78.63,
       "endSec": 86.17,
       "zh": "让我看看，标签上写着它有迷人的柑橘和青草香气，随后是爽脆的矿物风味和极干的口感。"
     },
     {
       "id": "englishpod-dialogue-0346-030",
-      "text": "Serve chilled.",
+      "text": "Serve chilled.\"",
       "startSec": 86.47,
       "endSec": 87.43,
       "zh": "冰镇后饮用。"
     },
     {
       "id": "englishpod-dialogue-0346-031",
-      "text": "Oh no, how long will it take to chill the wine?",
+      "text": "Oh, no, how long will it take to chill the wine?",
       "startSec": 87.95,
       "endSec": 90.21,
       "zh": "哦不，冰镇葡萄酒要多久？"
     },
     {
       "id": "englishpod-dialogue-0346-032",
-      "text": "I'm on my way to dinner now.",
+      "text": "I'm on my way to the dinner now.",
       "startSec": 90.46,
       "endSec": 91.86,
       "zh": "我现在正要去吃晚饭呢。"
     },
     {
       "id": "englishpod-dialogue-0346-033",
-      "text": "Oh it's okay, don't worry.",
+      "text": "It's OK, don't worry,",
       "startSec": 91.9,
       "endSec": 93.28,
       "zh": "哦，没关系，别担心。"
     },
     {
       "id": "englishpod-dialogue-0346-034",
-      "text": "We'll just choose a wine from the cooler.",
+      "text": "we'll just choose a wine from the cooler.",
       "startSec": 93.48,
       "endSec": 95.34,
       "zh": "我们就从冷藏柜里选一款吧。"
     },
     {
       "id": "englishpod-dialogue-0346-035",
-      "text": "We don't have quite as extensive a selection over here, but this Rhone Valley white would be lovely.",
+      "text": "We don't have quite as extensive a selection over here, but... this Rhone Valley white would be lovely.",
       "startSec": 95.9,
       "endSec": 102.76,
       "zh": "这边的选择没有那么多，但这款罗讷河谷白葡萄酒会很不错。"
     },
     {
       "id": "englishpod-dialogue-0346-036",
-      "text": "Alright, what varietal is that?",
+      "text": "All right. What varietal is that?",
       "startSec": 103.22,
       "endSec": 104.7,
       "zh": "好的，那是什么葡萄品种？"
@@ -278,7 +278,7 @@
     },
     {
       "id": "englishpod-dialogue-0346-039",
-      "text": "This wine is probably a blend of a few different types of grapes, mostly vignette I guess.",
+      "text": "This wine is probably a blend of a few different types of grapes, mostly Viognier, I'd guess.",
       "startSec": 117.02,
       "endSec": 123.3,
       "zh": "这款酒可能是几种不同葡萄的混酿，我猜主要是维欧尼。"
@@ -292,7 +292,7 @@
     },
     {
       "id": "englishpod-dialogue-0346-041",
-      "text": "Yes, this is one of our best sellers.",
+      "text": "Yes, this is one of our best-sellers.",
       "startSec": 125.16,
       "endSec": 126.98,
       "zh": "是的，这是我们最畅销的酒之一。"
@@ -306,14 +306,14 @@
     },
     {
       "id": "englishpod-dialogue-0346-043",
-      "text": "It's light and crisp with a bit of a vanilla aroma.",
+      "text": "It's light and crisp, with a bit of a vanilla aroma.",
       "startSec": 133.5,
       "endSec": 136.54,
       "zh": "它轻盈爽脆，带有一点香草香气。"
     },
     {
       "id": "englishpod-dialogue-0346-044",
-      "text": "Perfect, I'll take it.",
+      "text": "Perfect! I'll take it!",
       "startSec": 136.76,
       "endSec": 138.02,
       "zh": "太好了，我就要这瓶。"

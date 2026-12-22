@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "d533c8c6e677995e4ddf180761a94708b82e57e44f6eb85c447f4aa81f18aed1",
   "duration": 39.941,
-  "content": "EnglishPod.com\nHeyya Tracy, how are you doing?\nI'm swell Sandy.\nHey listen, you wanna go to the sock hop with me this Friday?\nIt'll be a blast.\nFirst of all, it's the Sadie Hawkins dance.\nThe girl's gotta ask the guys also.\nOh right, so when are you gonna ask me?\nI've had my eye on you for a while.\nHey buddy, ease off my girl man, or do you want a knuckle sandwich?\nCool it guys.\nYour girl says who says meet Pipsqueak.",
+  "content": "EnglishPod.com\nHeya, Tracy. How are you doing?\nI'm swell, Sandy!\nHey listen, you wanna go to the sock hop with me this Friday?\nIt'll be a blast!\nFirst of all it's the Sadie Hawkins dance.\nThe girls gotta ask the guys. Also...\nOh, right. So when are you gonna ask me?\nI've had my eye on you for a while.\nHey, buddy. Ease off my girl, man. Or do you want a knuckle-sandwich?\nCool it, guys.\nYour girl? Says who? Says me, pipsqueak!",
   "cues": [
     {
       "id": "englishpod-dialogue-0092-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0092-002",
-      "text": "Heyya Tracy, how are you doing?",
+      "text": "Heya, Tracy. How are you doing?",
       "startSec": 7.66,
       "endSec": 9.18,
       "zh": "嘿，特蕾西，你好吗？"
     },
     {
       "id": "englishpod-dialogue-0092-003",
-      "text": "I'm swell Sandy.",
+      "text": "I'm swell, Sandy!",
       "startSec": 9.38,
       "endSec": 10.42,
       "zh": "我很好，桑迪。"
@@ -40,28 +40,28 @@
     },
     {
       "id": "englishpod-dialogue-0092-005",
-      "text": "It'll be a blast.",
+      "text": "It'll be a blast!",
       "startSec": 13.88,
       "endSec": 14.58,
       "zh": "一定会很棒的。"
     },
     {
       "id": "englishpod-dialogue-0092-006",
-      "text": "First of all, it's the Sadie Hawkins dance.",
+      "text": "First of all it's the Sadie Hawkins dance.",
       "startSec": 14.84,
       "endSec": 16.84,
       "zh": "首先，这是萨迪·霍金斯舞会。"
     },
     {
       "id": "englishpod-dialogue-0092-007",
-      "text": "The girl's gotta ask the guys also.",
+      "text": "The girls gotta ask the guys. Also...",
       "startSec": 17.08,
       "endSec": 19.47,
       "zh": "女生也得邀请男生。"
     },
     {
       "id": "englishpod-dialogue-0092-008",
-      "text": "Oh right, so when are you gonna ask me?",
+      "text": "Oh, right. So when are you gonna ask me?",
       "startSec": 19.5,
       "endSec": 21.74,
       "zh": "哦，对，那你什么时候邀请我？"
@@ -75,21 +75,21 @@
     },
     {
       "id": "englishpod-dialogue-0092-010",
-      "text": "Hey buddy, ease off my girl man, or do you want a knuckle sandwich?",
+      "text": "Hey, buddy. Ease off my girl, man. Or do you want a knuckle-sandwich?",
       "startSec": 23.7,
       "endSec": 27.54,
       "zh": "嘿，伙计，离我的女孩远点，不然你想吃拳头三明治吗？"
     },
     {
       "id": "englishpod-dialogue-0092-011",
-      "text": "Cool it guys.",
+      "text": "Cool it, guys.",
       "startSec": 27.9,
       "endSec": 28.83,
       "zh": "冷静点，伙计们。"
     },
     {
       "id": "englishpod-dialogue-0092-012",
-      "text": "Your girl says who says meet Pipsqueak.",
+      "text": "Your girl? Says who? Says me, pipsqueak!",
       "startSec": 28.86,
       "endSec": 33.74,
       "zh": "你的女孩？谁说的，小矮子？"

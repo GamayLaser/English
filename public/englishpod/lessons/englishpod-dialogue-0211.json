@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "ba583ca02271ed36a20c69e4f6205cf00f913127869e435d33f8bcaa8c79ad33",
   "duration": 41.718,
-  "content": "EnglishPod.com Hey,\nwhy did you take that money?\nYou are such a cheater!\nI should send you to jail!\nI am not cheating!\nWhen you pass go, you collect two hundred dollars.\nEveryone knows that!\nWell, you can't just take the money.\nYou have to ask the bank for money.\nAnd I'm the banker.\nBanker?\nYes?\nCan I have my two hundred dollars, please?\nSure.\nHere you are, two hundred dollars.\nThank you, please come again.\nNow it's my turn to roll the dice.",
+  "content": "EnglishPod.com Hey,\nWhy did you take that money?\nYou are such a cheater!\nI should send you to jail!\nI am not cheating.\nWhen you pass go, you collect $200,\nEveryone knows that!\nWell you can't just take the money.\nYou have to ask the bank for money.\nAnd I'm the banker.\nBanker?\nYes...\nCan I have my $200 please?\nSure.\nHere you are, two hundred dollars.\nThank you, please come again!\nNow it's my turn to roll the dice.",
   "cues": [
     {
       "id": "englishpod-dialogue-0211-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0211-002",
-      "text": "why did you take that money?",
+      "text": "Why did you take that money?",
       "startSec": 6.25,
       "endSec": 7.95,
       "zh": "你为什么拿那笔钱？"
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0211-005",
-      "text": "I am not cheating!",
+      "text": "I am not cheating.",
       "startSec": 11.95,
       "endSec": 13.07,
       "zh": "我没有作弊！"
     },
     {
       "id": "englishpod-dialogue-0211-006",
-      "text": "When you pass go, you collect two hundred dollars.",
+      "text": "When you pass go, you collect $200,",
       "startSec": 13.35,
       "endSec": 15.81,
       "zh": "当你经过起点时，你可以收两百美元。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0211-008",
-      "text": "Well, you can't just take the money.",
+      "text": "Well you can't just take the money.",
       "startSec": 18.13,
       "endSec": 20.71,
       "zh": "嗯，你不能直接拿钱。"
@@ -89,14 +89,14 @@
     },
     {
       "id": "englishpod-dialogue-0211-012",
-      "text": "Yes?",
+      "text": "Yes...",
       "startSec": 25.57,
       "endSec": 26.11,
       "zh": "什么事？"
     },
     {
       "id": "englishpod-dialogue-0211-013",
-      "text": "Can I have my two hundred dollars, please?",
+      "text": "Can I have my $200 please?",
       "startSec": 26.55,
       "endSec": 28.55,
       "zh": "请问我能拿我的两百美元吗？"
@@ -117,7 +117,7 @@
     },
     {
       "id": "englishpod-dialogue-0211-016",
-      "text": "Thank you, please come again.",
+      "text": "Thank you, please come again!",
       "startSec": 32.17,
       "endSec": 33.83,
       "zh": "谢谢，欢迎再来。"

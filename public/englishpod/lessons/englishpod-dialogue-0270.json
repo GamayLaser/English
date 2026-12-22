@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "ed16640013a95bdc3a540e907e3674d35f99d46dcbf51c8160ac7989747e4850",
   "duration": 48.457,
-  "content": "EnglishPod.com.\nHello sir, what can I do for you today?\nHello, I need a new suit.\nI have an important interview next week, so I really need to look sharp.\nNo problem.\nWe have a broad selection of suits all tailor-made so it will fit perfectly.\nGreat.\nI want a three-piece suit, preferably made from Italian cashmere or wool.\nVery well sir.\nWould you like to have some shirts made also?\nSure.\nI also take some silver cufflinks and a pair of silk ties.\nVery good.\nNow if you will accompany me we can take your measurements and choose the patterns for your suit and shirts.",
+  "content": "EnglishPod.com.\nHello sir, what can I do for you today?\nHi, I need a new suit.\nI have an important interview next week, so I really need to look sharp.\nNo problem!\nWe have a broad selection of suits, all tailored made so that it will fit perfectly.\nGreat!\nI want a three piece suit, preferably made from Italian cashmere or wool.\nVery well sir.\nWould you like to have some shirts made also?\nSure.\nI'll also take some silver cuff link and a pair of silk ties.\nVery good.\nNow, if you will accompany me, we can take your measurements and choose the patterns for your suit and shirts.",
   "cues": [
     {
       "id": "englishpod-dialogue-0270-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0270-003",
-      "text": "Hello, I need a new suit.",
+      "text": "Hi, I need a new suit.",
       "startSec": 11.94,
       "endSec": 13.66,
       "zh": "你好，我需要一套新西装。"
@@ -40,28 +40,28 @@
     },
     {
       "id": "englishpod-dialogue-0270-005",
-      "text": "No problem.",
+      "text": "No problem!",
       "startSec": 18.02,
       "endSec": 18.9,
       "zh": "没问题。"
     },
     {
       "id": "englishpod-dialogue-0270-006",
-      "text": "We have a broad selection of suits all tailor-made so it will fit perfectly.",
+      "text": "We have a broad selection of suits, all tailored made so that it will fit perfectly.",
       "startSec": 19.1,
       "endSec": 22.76,
       "zh": "我们有多种西装可供选择，全部量身定制，因此会非常合身。"
     },
     {
       "id": "englishpod-dialogue-0270-007",
-      "text": "Great.",
+      "text": "Great!",
       "startSec": 23.18,
       "endSec": 23.64,
       "zh": "太好了。"
     },
     {
       "id": "englishpod-dialogue-0270-008",
-      "text": "I want a three-piece suit, preferably made from Italian cashmere or wool.",
+      "text": "I want a three piece suit, preferably made from Italian cashmere or wool.",
       "startSec": 24.06,
       "endSec": 28.38,
       "zh": "我想要一套三件套西装，最好是用意大利羊绒或羊毛做的。"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0270-012",
-      "text": "I also take some silver cufflinks and a pair of silk ties.",
+      "text": "I'll also take some silver cuff link and a pair of silk ties.",
       "startSec": 32.6,
       "endSec": 35.92,
       "zh": "我还要一些银袖扣和两条真丝领带。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0270-014",
-      "text": "Now if you will accompany me we can take your measurements and choose the patterns for your suit and shirts.",
+      "text": "Now, if you will accompany me, we can take your measurements and choose the patterns for your suit and shirts.",
       "startSec": 37.62,
       "endSec": 41.86,
       "zh": "现在请跟我来，我们为您量尺寸，并挑选西装和衬衫的款式。"

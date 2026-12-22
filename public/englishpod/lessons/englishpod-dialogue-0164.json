@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "beea0f12dc842859add0ee3301158ecdff1d23d08a32a24e665c505f9705adbf",
   "duration": 117.224,
-  "content": "Dear Mary,\nI come here today in this way because I need to apologize to you.\nI failed you.\nAlthough I did not lie to you in words, I lied to you with faces that did not belong to me.\nI never meant to ruin the friendship that meant the world to me.\nYou mean the world to me and now I come to you asking for forgiveness.\nIf in your heart you find you can't then I will understand and learn from this experience.\nYou came into my life at a time when I needed you the most.\nWe talked about so many things that I started to realize my heart and my soul could actually feel something other than hurt.\nYou placed comfort where there was fear,\nconfidence when there was doubt,\na shoulder where tears could fall in completeness where there was emptiness.\nI wanted to hold on to this so badly that I did whatever it took for you to notice.\nWhat I didn't realize was that I could lose my entire being, all of who I was and all of that I had placed in you.\nI wanted to be the one who would be there when you needed to talk.\nI wanted to be the comfort for your soul when the world was too much to handle.\nI wanted to be strong for you when everything else seemed impossible.\nI wanted to love you in only the way you deserve to be loved, never realizing that I was destroying myself and you.\nSomehow I needed you to be a part of my life.\nThe only problem was that I was willing to jeopardize everything to get that done.\nAll the things that I told you about how I felt and how you make me feel were true.\nNothing else mattered to me except hearing the laughter in your voice when you were happy.\nYou made my days easy to get through and my nights peaceful.\nYou helped me look forward to another day.\neven though distance separated us, just being was enough.\nI'm sorry for hurting you, and if I had to do it all over again, I would have been 100% with you.\nForgive me, please.",
+  "content": "Dear Mary,\nI come here today, in this way, because I need to apologize to you.\nI failed you.\nAlthough I did not lie to you in words, I lied to you with faces that did not belong to me.\nI never meant to ruin the friendship that meant the world to me.\nYou mean the world to me and now I come to you asking for forgiveness.\nIf in your heart you find you can't, then I will understand and learn from this experience.\nYou came into my life at a time when I needed you the most.\nWe talked about so many things that I started to realize my heart and my soul could actually feel something other than hurt.\nYou placed comfort where there was fear,\nconfidence where there was doubt,\na shoulder where tears could fall and completeness where there was emptiness.\nI wanted to hold onto to this so badly that I did whatever it took for you to notice.\nWhat I didn't realize was that I could lose my entire being, all of who I was and all that I had placed in you.\nI wanted to be the one who would be there when you needed to talk.\nI wanted to be the comfort for your soul when the world was too much to handle.\nI wanted to be strong for you when everything else seemed impossible.\nI wanted to love you in only the way you deserved to be loved, never realizing that I was destroying myself and you.\nSomehow I needed you to be a part of my life.\nThe only problem was that I was willing to jeopardize everything to get that done.\nAll the things that I told you about how I felt and how you make me feel were true.\nNothing else mattered to me except hearing the laughter in your voice when you were happy.\nYou made my days easy to get through and my nights peaceful;\nyou helped me look forward to another day.\nEven though distance separated us, just being was enough.\nI'm sorry for hurting you and if I had to do all over again I would have been 100% with you.\nForgive me please,",
   "cues": [
     {
       "id": "englishpod-dialogue-0164-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0164-002",
-      "text": "I come here today in this way because I need to apologize to you.",
+      "text": "I come here today, in this way, because I need to apologize to you.",
       "startSec": 2,
       "endSec": 5.98,
       "zh": "我今天以这种方式来找你，是因为我需要向你道歉。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0164-007",
-      "text": "If in your heart you find you can't then I will understand and learn from this experience.",
+      "text": "If in your heart you find you can't, then I will understand and learn from this experience.",
       "startSec": 21.86,
       "endSec": 26.46,
       "zh": "如果你心里觉得无法原谅，那我会理解，并从这次经历中吸取教训。"
@@ -75,35 +75,35 @@
     },
     {
       "id": "englishpod-dialogue-0164-010",
-      "text": "You placed comfort where there was fear,.",
+      "text": "You placed comfort where there was fear,",
       "startSec": 38.44,
       "endSec": 40.22,
       "zh": "你在恐惧之处带来了安慰，"
     },
     {
       "id": "englishpod-dialogue-0164-011",
-      "text": "confidence when there was doubt,.",
+      "text": "confidence where there was doubt,",
       "startSec": 40.82,
       "endSec": 42.46,
       "zh": "在怀疑之处带来了信心，"
     },
     {
       "id": "englishpod-dialogue-0164-012",
-      "text": "a shoulder where tears could fall in completeness where there was emptiness.",
+      "text": "a shoulder where tears could fall and completeness where there was emptiness.",
       "startSec": 43.12,
       "endSec": 47.02,
       "zh": "在空虚之处带来了一个可以尽情流泪的肩膀。"
     },
     {
       "id": "englishpod-dialogue-0164-013",
-      "text": "I wanted to hold on to this so badly that I did whatever it took for you to notice.",
+      "text": "I wanted to hold onto to this so badly that I did whatever it took for you to notice.",
       "startSec": 47.84,
       "endSec": 52.22,
       "zh": "我太想紧紧抓住这一切，以至于不惜一切代价想让你注意到我。"
     },
     {
       "id": "englishpod-dialogue-0164-014",
-      "text": "What I didn't realize was that I could lose my entire being, all of who I was and all of that I had placed in you.",
+      "text": "What I didn't realize was that I could lose my entire being, all of who I was and all that I had placed in you.",
       "startSec": 52.78,
       "endSec": 60.84,
       "zh": "我没有意识到的是，我可能会失去我的整个存在，失去我所有的自我，以及我寄托在你身上的一切。"
@@ -131,7 +131,7 @@
     },
     {
       "id": "englishpod-dialogue-0164-018",
-      "text": "I wanted to love you in only the way you deserve to be loved, never realizing that I was destroying myself and you.",
+      "text": "I wanted to love you in only the way you deserved to be loved, never realizing that I was destroying myself and you.",
       "startSec": 73.56,
       "endSec": 81.08,
       "zh": "我想用你值得被爱的方式去爱你，却从未意识到我正在毁掉自己，也在毁掉你。"
@@ -166,35 +166,35 @@
     },
     {
       "id": "englishpod-dialogue-0164-023",
-      "text": "You made my days easy to get through and my nights peaceful.",
+      "text": "You made my days easy to get through and my nights peaceful;",
       "startSec": 98.88,
       "endSec": 101.82,
       "zh": "你让我的日子变得容易度过，让我的夜晚变得安宁。"
     },
     {
       "id": "englishpod-dialogue-0164-024",
-      "text": "You helped me look forward to another day.",
+      "text": "you helped me look forward to another day.",
       "startSec": 102.32,
       "endSec": 104.24,
       "zh": "你让我期待新的一天。"
     },
     {
       "id": "englishpod-dialogue-0164-025",
-      "text": "even though distance separated us, just being was enough.",
+      "text": "Even though distance separated us, just being was enough.",
       "startSec": 104.86,
       "endSec": 108.38,
       "zh": "即使距离把我们分开，仅仅是存在就已经足够。"
     },
     {
       "id": "englishpod-dialogue-0164-026",
-      "text": "I'm sorry for hurting you, and if I had to do it all over again, I would have been 100% with you.",
+      "text": "I'm sorry for hurting you and if I had to do all over again I would have been 100% with you.",
       "startSec": 109.12,
       "endSec": 115.1,
       "zh": "对不起，我伤害了你。如果一切可以重来，我会百分之百真诚地对你。"
     },
     {
       "id": "englishpod-dialogue-0164-027",
-      "text": "Forgive me, please.",
+      "text": "Forgive me please,",
       "startSec": 116,
       "endSec": 116.92,
       "zh": "请原谅我。"

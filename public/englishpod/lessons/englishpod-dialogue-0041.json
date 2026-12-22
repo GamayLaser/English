@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "41cc87e6b304e8ff9b84ccc9108018a2656bfa1b8c5e5c2a556c3fd16ca03408",
   "duration": 107.285,
-  "content": "EnglishPod.com\nLook!\nIn a digital world, even the strongest must fight for survival.\nTwo people possess a secret so valuable, so powerful, They have to defend it at all costs.\nI don't care where they are.\nI don't care what it takes.\nYou find them and bring them to me.\nThey only had one chance, and their chance was to fight back.\nWith a little help from the governor.\nThis is me.\nWe have to get them off of there.\nNo matter what.\nNothing will prevent them from doing their job.\nDouble the action.\nGet down!\nTriple the excitement.\nGet down again!\nThis summer, nothing will stand in their way.\nI'm gonna make them all forget about people.\nTwo hosts, one podcast.\nEnglishPod, coming to a theater near you.",
+  "content": "EnglishPod.com\nLook!\nIn a digital world, even the strongest must fight for survival.\nTwo people, possess a secret so valuable, so powerful, they have to defend it at all costs.\nI don't care where they are,\nI don't care what it takes...\nYou find them and bring them to me!\nThey only had one chance, and their chance was to fight back.\nWith a little help from a Governor...\nThis is me.\nWe have to get them outta there!\nNo matter what!\nNothing will prevent them from doing their job!\nDouble the action.\nGet down!\nTriple the excitement. D:\nGet down again!\nThis summer... nothing will stand in their way. B:\nI'm gonna make them all forget about people.\nTwo hosts, one podcast,\ncoming to a theater near you.",
   "cues": [
     {
       "id": "englishpod-dialogue-0041-001",
@@ -33,28 +33,28 @@
     },
     {
       "id": "englishpod-dialogue-0041-004",
-      "text": "Two people possess a secret so valuable, so powerful, They have to defend it at all costs.",
+      "text": "Two people, possess a secret so valuable, so powerful, they have to defend it at all costs.",
       "startSec": 22.56,
       "endSec": 31.98,
       "zh": "两个人掌握着一个如此珍贵、如此强大的秘密，他们必须不惜一切代价保护它。"
     },
     {
       "id": "englishpod-dialogue-0041-005",
-      "text": "I don't care where they are.",
+      "text": "I don't care where they are,",
       "startSec": 32.46,
       "endSec": 34.22,
       "zh": "我不在乎他们在哪里。"
     },
     {
       "id": "englishpod-dialogue-0041-006",
-      "text": "I don't care what it takes.",
+      "text": "I don't care what it takes...",
       "startSec": 34.44,
       "endSec": 35.88,
       "zh": "我不在乎要付出什么代价。"
     },
     {
       "id": "englishpod-dialogue-0041-007",
-      "text": "You find them and bring them to me.",
+      "text": "You find them and bring them to me!",
       "startSec": 36.28,
       "endSec": 39.16,
       "zh": "你找到他们，把他们带到我这里来。"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0041-009",
-      "text": "With a little help from the governor.",
+      "text": "With a little help from a Governor...",
       "startSec": 59.06,
       "endSec": 61.5,
       "zh": "在州长的一点帮助下。"
@@ -82,21 +82,21 @@
     },
     {
       "id": "englishpod-dialogue-0041-011",
-      "text": "We have to get them off of there.",
+      "text": "We have to get them outta there!",
       "startSec": 63.98,
       "endSec": 65.52,
       "zh": "我们必须把他们从那里弄走。"
     },
     {
       "id": "englishpod-dialogue-0041-012",
-      "text": "No matter what.",
+      "text": "No matter what!",
       "startSec": 65.74,
       "endSec": 66.62,
       "zh": "无论如何。"
     },
     {
       "id": "englishpod-dialogue-0041-013",
-      "text": "Nothing will prevent them from doing their job.",
+      "text": "Nothing will prevent them from doing their job!",
       "startSec": 67.56,
       "endSec": 70.38,
       "zh": "没有什么能阻止他们完成工作。"
@@ -117,7 +117,7 @@
     },
     {
       "id": "englishpod-dialogue-0041-016",
-      "text": "Triple the excitement.",
+      "text": "Triple the excitement. D:",
       "startSec": 74.7,
       "endSec": 76.1,
       "zh": "三倍的刺激。"
@@ -131,7 +131,7 @@
     },
     {
       "id": "englishpod-dialogue-0041-018",
-      "text": "This summer, nothing will stand in their way.",
+      "text": "This summer... nothing will stand in their way. B:",
       "startSec": 78.9,
       "endSec": 82.26,
       "zh": "今年夏天，没有什么能阻挡他们。"
@@ -145,14 +145,14 @@
     },
     {
       "id": "englishpod-dialogue-0041-020",
-      "text": "Two hosts, one podcast.",
+      "text": "Two hosts, one podcast,",
       "startSec": 95.62,
       "endSec": 98.18,
       "zh": "两位主持人，一个播客。"
     },
     {
       "id": "englishpod-dialogue-0041-021",
-      "text": "EnglishPod, coming to a theater near you.",
+      "text": "coming to a theater near you.",
       "startSec": 100.28,
       "endSec": 103.28,
       "zh": "EnglishPod，即将在你附近的影院上映。"

@@ -8,25 +8,25 @@
   "kind": "dg",
   "pdfSha256": "e52c162904410d1c35a6bcb05b1abe3d631ad68d719fc85d5f7d6e5e09206ee6",
   "duration": 47.36,
-  "content": "EnglishPod.com Hello, Daniel speaking.\nHow may I help you?\nHi Daniel.\nJulie here.\nOh, hi Julie.\nHow are you?\nActually, I'm feeling quite ill today.\nOh, I'm sorry to hear that.\nWhat's wrong?\nI think I'm coming down with the flu.\nI have a headache, sore throat,\na runny nose and I'm feeling slightly feverish.\nSee, so you're calling in sick?\nYes, I was hoping to take the day off to recover.\nOkay then, try and get some rest.",
+  "content": "Hello, Daniel speaking,\nhow may I help you?\nHi, Daniel,\nJulie here.\nHi, Julie,\nhow are you?\nActually, I'm feeling quite ill today.\nI'm sorry to hear that.\nWhat's wrong?\nI think I'm coming down with the flu.\nI have a headache, a sore throat\na runny nose and I'm feeling slightly feverish. I\nsee... so you're calling in sick?\nYes, I was hoping to take the day off to recover.\nOK, then. Try and get some rest.",
   "cues": [
     {
       "id": "englishpod-dialogue-0002-001",
-      "text": "EnglishPod.com Hello, Daniel speaking.",
+      "text": "Hello, Daniel speaking,",
       "startSec": 1.32,
       "endSec": 7.88,
       "zh": "EnglishPod.com，你好，我是丹尼尔。"
     },
     {
       "id": "englishpod-dialogue-0002-002",
-      "text": "How may I help you?",
+      "text": "how may I help you?",
       "startSec": 8.04,
       "endSec": 8.66,
       "zh": "有什么可以帮您的？"
     },
     {
       "id": "englishpod-dialogue-0002-003",
-      "text": "Hi Daniel.",
+      "text": "Hi, Daniel,",
       "startSec": 9.5,
       "endSec": 9.96,
       "zh": "嗨，丹尼尔。"
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0002-005",
-      "text": "Oh, hi Julie.",
+      "text": "Hi, Julie,",
       "startSec": 13.06,
       "endSec": 14.02,
       "zh": "哦，嗨，朱莉。"
     },
     {
       "id": "englishpod-dialogue-0002-006",
-      "text": "How are you?",
+      "text": "how are you?",
       "startSec": 14.36,
       "endSec": 14.86,
       "zh": "你好吗？"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0002-008",
-      "text": "Oh, I'm sorry to hear that.",
+      "text": "I'm sorry to hear that.",
       "startSec": 18.66,
       "endSec": 20.22,
       "zh": "哦，听到这个我很难过。"
@@ -82,21 +82,21 @@
     },
     {
       "id": "englishpod-dialogue-0002-011",
-      "text": "I have a headache, sore throat,.",
+      "text": "I have a headache, a sore throat",
       "startSec": 24.1,
       "endSec": 26.72,
       "zh": "我头疼，嗓子疼，"
     },
     {
       "id": "englishpod-dialogue-0002-012",
-      "text": "a runny nose and I'm feeling slightly feverish.",
+      "text": "a runny nose and I'm feeling slightly feverish. I",
       "startSec": 27.38,
       "endSec": 31.28,
       "zh": "流鼻涕，还有点发烧。"
     },
     {
       "id": "englishpod-dialogue-0002-013",
-      "text": "See, so you're calling in sick?",
+      "text": "see... so you're calling in sick?",
       "startSec": 31.36,
       "endSec": 33.42,
       "zh": "所以，你是打电话来请病假？"
@@ -110,7 +110,7 @@
     },
     {
       "id": "englishpod-dialogue-0002-015",
-      "text": "Okay then, try and get some rest.",
+      "text": "OK, then. Try and get some rest.",
       "startSec": 38.46,
       "endSec": 41.04,
       "zh": "那好吧，尽量多休息。"

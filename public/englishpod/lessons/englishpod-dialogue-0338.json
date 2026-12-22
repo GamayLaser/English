@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "7b40862f23bf40c85118b16d60f6c26b644be23822cdc95b175d992f50c240a4",
   "duration": 55.667,
-  "content": "EnglishPod.com.\nWhat's for dinner?\nLeftovers.\nWhat?\nLeftovers of what and from when?\nFrom last night.\nI took the leftover turkey,\nmixed it with some diced peppers and onions, added a little bit of mayonnaise and made some sandwiches.\nIsn't that dangerous though?\nI mean bacteria and germs reproducing on food that was left out and reheated?\nWell, I didn't leave the turkey at a room temperature for more than an hour and I refrigerated it soon after we finished eating.\nAlso, when reheating, I put it in the oven for 15 minutes at 100 degrees Celsius.\nWell, okay.\nI'm just afraid of getting food poisoning.\nDon't worry about it.\nMaking a new meal out of leftovers is almost an art.\nNot only do you save money, but you also get to be creative and have something different to eat.",
+  "content": "EnglishPod.com.\nWhat's for dinner?\nLeftovers.\nWhat?\nLeftovers of what and from when?\nFrom last night!\nI took the left over turkey,\nmixed it with some diced peppers and onions, added a little bit of mayonnaise and made some sandwiches!\nIsn't that dangerous though?\nI mean bacteria and germs reproducing on food that was left out or reheated?\nWell, I didn't leave the turkey out at room temperature for more than an hour and I refrigerated it soon after we finished eating.\nAlso, when reheating, I put it in the oven for fifteen minutes at one hundred degrees Celsius.\nWell ok, I\nam just afraid of getting food poisoning.\nDon't worry about it!\nMaking a new meal out of leftovers is almost an art!\nNot only do you save money, but you also get to be creative and have something different to eat!",
   "cues": [
     {
       "id": "englishpod-dialogue-0338-001",
@@ -47,21 +47,21 @@
     },
     {
       "id": "englishpod-dialogue-0338-006",
-      "text": "From last night.",
+      "text": "From last night!",
       "startSec": 12.63,
       "endSec": 13.53,
       "zh": "昨晚的。"
     },
     {
       "id": "englishpod-dialogue-0338-007",
-      "text": "I took the leftover turkey,.",
+      "text": "I took the left over turkey,",
       "startSec": 14.29,
       "endSec": 15.55,
       "zh": "我把剩下的火鸡，"
     },
     {
       "id": "englishpod-dialogue-0338-008",
-      "text": "mixed it with some diced peppers and onions, added a little bit of mayonnaise and made some sandwiches.",
+      "text": "mixed it with some diced peppers and onions, added a little bit of mayonnaise and made some sandwiches!",
       "startSec": 16.07,
       "endSec": 20.35,
       "zh": "和切丁的辣椒、洋葱拌在一起，加了一点蛋黄酱，做了三明治。"
@@ -75,56 +75,56 @@
     },
     {
       "id": "englishpod-dialogue-0338-010",
-      "text": "I mean bacteria and germs reproducing on food that was left out and reheated?",
+      "text": "I mean bacteria and germs reproducing on food that was left out or reheated?",
       "startSec": 22.16,
       "endSec": 26.47,
       "zh": "我是说，细菌和病菌在放过的、重新加热的食物上繁殖？"
     },
     {
       "id": "englishpod-dialogue-0338-011",
-      "text": "Well, I didn't leave the turkey at a room temperature for more than an hour and I refrigerated it soon after we finished eating.",
+      "text": "Well, I didn't leave the turkey out at room temperature for more than an hour and I refrigerated it soon after we finished eating.",
       "startSec": 26.87,
       "endSec": 32.57,
       "zh": "嗯，火鸡在室温下放的时间没超过一小时，我们一吃完我就把它冷藏了。"
     },
     {
       "id": "englishpod-dialogue-0338-012",
-      "text": "Also, when reheating, I put it in the oven for 15 minutes at 100 degrees Celsius.",
+      "text": "Also, when reheating, I put it in the oven for fifteen minutes at one hundred degrees Celsius.",
       "startSec": 33.21,
       "endSec": 37.73,
       "zh": "而且重新加热时，我把它放进烤箱，100摄氏度烤了15分钟。"
     },
     {
       "id": "englishpod-dialogue-0338-013",
-      "text": "Well, okay.",
+      "text": "Well ok, I",
       "startSec": 38.55,
       "endSec": 39.47,
       "zh": "那好吧。"
     },
     {
       "id": "englishpod-dialogue-0338-014",
-      "text": "I'm just afraid of getting food poisoning.",
+      "text": "am just afraid of getting food poisoning.",
       "startSec": 39.71,
       "endSec": 41.49,
       "zh": "我只是怕食物中毒。"
     },
     {
       "id": "englishpod-dialogue-0338-015",
-      "text": "Don't worry about it.",
+      "text": "Don't worry about it!",
       "startSec": 41.85,
       "endSec": 43.05,
       "zh": "别担心。"
     },
     {
       "id": "englishpod-dialogue-0338-016",
-      "text": "Making a new meal out of leftovers is almost an art.",
+      "text": "Making a new meal out of leftovers is almost an art!",
       "startSec": 43.41,
       "endSec": 45.57,
       "zh": "用剩菜做新菜几乎是一门艺术。"
     },
     {
       "id": "englishpod-dialogue-0338-017",
-      "text": "Not only do you save money, but you also get to be creative and have something different to eat.",
+      "text": "Not only do you save money, but you also get to be creative and have something different to eat!",
       "startSec": 46.13,
       "endSec": 50.21,
       "zh": "你不仅能省钱，还能发挥创意，吃到不一样的东西。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "2c638f5ff18526c84083b165711d1aa1fc354ac6e7b999099d93ac480c81b752",
   "duration": 77.427,
-  "content": "EnglishPod.com What\nare you doing?\nI'm just looking for a nice pillow on eBay.\nYou're shopping for a pillow online?\nThat's absurd!\nWhy?\nI don't have to leave the house or browse a dozen stores to find what I'm looking for.\nThis way, I just search for it online, quick and easy.\nI see.\nBut how do you pay for it?\nHow do you know you aren't going to be ripped off by the seller?\nWell, the website handles a point system where if the seller does something wrong, people comment negatively, and then you know that he or she may not be trustworthy.\nWow, that sounds pretty safe.\nSo how do you pay?\nDo you need a credit card?\nYou can use a credit card or your debit card.\nThey also let you use the PayPal system, which is really safe and fast.\nI have never had any problems with someone hacking my information or anything.\nDo you think I can find a sweater for my dog online?\nYou can find anything!\nAre you sure you want to start shopping online though?\nOnce you step into this world, there is no turning back.\nLet's do it!",
+  "content": "EnglishPod.com What\nare you doing?\nI'm just looking for a nice pillow on Ebay.\nYou are shopping for a pillow online?\nThat's absurd!\nWhy?\nI don't have to leave the house or browse a dozen stores to find what I'm looking for.\nThis way, I just search for it online quick and easy.\nI see,\nbut how do you pay for it?\nHow do you know you aren't going to be ripped off by the seller?\nWell, the website handles a point system where if the seller does something wrong, people comment negatively and then you know that he or she may not be trustworthy.\nWow, that sounds pretty safe.\nSo how do you pay?\nDo you need a credit card?\nYou can use a credit card or your debit card.\nThey also let you use the PayPal system which is really safe and fast.\nI have never had any problems with someone hacking my information or anything.\nDo you think I can find a sweater for my dog online?\nYou can find anything!\nAre you sure you want to start shopping online though?\nOnce you step into this world, there is no turning back!\nLet's do it!",
   "cues": [
     {
       "id": "englishpod-dialogue-0207-001",
@@ -26,14 +26,14 @@
     },
     {
       "id": "englishpod-dialogue-0207-003",
-      "text": "I'm just looking for a nice pillow on eBay.",
+      "text": "I'm just looking for a nice pillow on Ebay.",
       "startSec": 12.35,
       "endSec": 14.71,
       "zh": "我只是在 eBay 上找个好枕头。"
     },
     {
       "id": "englishpod-dialogue-0207-004",
-      "text": "You're shopping for a pillow online?",
+      "text": "You are shopping for a pillow online?",
       "startSec": 15.21,
       "endSec": 17.21,
       "zh": "你在网上买枕头？"
@@ -61,21 +61,21 @@
     },
     {
       "id": "englishpod-dialogue-0207-008",
-      "text": "This way, I just search for it online, quick and easy.",
+      "text": "This way, I just search for it online quick and easy.",
       "startSec": 24.09,
       "endSec": 27.37,
       "zh": "这样我只要在网上搜一下，又快又方便。"
     },
     {
       "id": "englishpod-dialogue-0207-009",
-      "text": "I see.",
+      "text": "I see,",
       "startSec": 27.91,
       "endSec": 28.51,
       "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0207-010",
-      "text": "But how do you pay for it?",
+      "text": "but how do you pay for it?",
       "startSec": 28.81,
       "endSec": 30.15,
       "zh": "但你怎么付款呢？"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0207-012",
-      "text": "Well, the website handles a point system where if the seller does something wrong, people comment negatively, and then you know that he or she may not be trustworthy.",
+      "text": "Well, the website handles a point system where if the seller does something wrong, people comment negatively and then you know that he or she may not be trustworthy.",
       "startSec": 33.67,
       "endSec": 41.85,
       "zh": "嗯，网站有一个积分系统，如果卖家做了错事，人们会留下负面评价，然后你就知道他或她可能不可信。"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0207-017",
-      "text": "They also let you use the PayPal system, which is really safe and fast.",
+      "text": "They also let you use the PayPal system which is really safe and fast.",
       "startSec": 49.89,
       "endSec": 53.49,
       "zh": "他们也让你用 PayPal 系统，那真的又安全又快。"
@@ -159,7 +159,7 @@
     },
     {
       "id": "englishpod-dialogue-0207-022",
-      "text": "Once you step into this world, there is no turning back.",
+      "text": "Once you step into this world, there is no turning back!",
       "startSec": 66.38,
       "endSec": 69.26,
       "zh": "一旦你踏入这个世界，就没有回头路了。"

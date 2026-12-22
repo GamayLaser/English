@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "fca276c6b498fc11e3c332c02df9745ec65c268cdfa9761799a6465edbf18982",
   "duration": 54.674,
-  "content": "EnglishPod.com\nMr. McKenna, do you have a second?\nI need to talk to you about something.\nSure, Liv, what can I do for you?\nWell, I was just wondering, you see,\nI know I've used up all my vacation days this year, but my sister's getting married and the wedding is overseas and, well...\nYou want to take some time off, is that right?\nWell, sir, I was just hoping I might be able to take some unpaid leave this year.\nWhat dates are you planning on taking off?\nI'll need at least two months' notice so that I can plan for your absence.\nI was thinking of taking off from September 1st until the 30th.\nWould you be okay with that?\nWell,\nI guess so.",
+  "content": "EnglishPod.com\nMr. McKenna, do you have a second?\nI need to talk to you about something.\nSure, Liv, what can I dofor you?\nWell, I was just wondering... you see,\nI know I've used up all my vacation days this year, but my sister is getting married, and the wedding is overseas, and, well...\nYou wanna take some time off, is that right?\nWell, sir, I was just hoping that I might be able to take some unpaid leave this year.\nWhat dates are you planning on taking off?\nI'll need at least two months notice, so that I can plan for your absence.\nI was thinking of taking off from September first until the thirtieth.\nWould you be okay with that?\nWell,\nI guess so.",
   "cues": [
     {
       "id": "englishpod-dialogue-0027-001",
@@ -33,35 +33,35 @@
     },
     {
       "id": "englishpod-dialogue-0027-004",
-      "text": "Sure, Liv, what can I do for you?",
+      "text": "Sure, Liv, what can I dofor you?",
       "startSec": 15.5,
       "endSec": 17.26,
       "zh": "当然，丽芙，我能为你做什么？"
     },
     {
       "id": "englishpod-dialogue-0027-005",
-      "text": "Well, I was just wondering, you see,.",
+      "text": "Well, I was just wondering... you see,",
       "startSec": 17.6,
       "endSec": 20.04,
       "zh": "嗯，我只是在想，您看，"
     },
     {
       "id": "englishpod-dialogue-0027-006",
-      "text": "I know I've used up all my vacation days this year, but my sister's getting married and the wedding is overseas and, well...",
+      "text": "I know I've used up all my vacation days this year, but my sister is getting married, and the wedding is overseas, and, well...",
       "startSec": 20.76,
       "endSec": 27.15,
       "zh": "我知道今年的年假我都用完了，但我妹妹要结婚，婚礼在国外，所以……"
     },
     {
       "id": "englishpod-dialogue-0027-007",
-      "text": "You want to take some time off, is that right?",
+      "text": "You wanna take some time off, is that right?",
       "startSec": 27.18,
       "endSec": 28.84,
       "zh": "你想请几天假，对吗？"
     },
     {
       "id": "englishpod-dialogue-0027-008",
-      "text": "Well, sir, I was just hoping I might be able to take some unpaid leave this year.",
+      "text": "Well, sir, I was just hoping that I might be able to take some unpaid leave this year.",
       "startSec": 29.32,
       "endSec": 33.86,
       "zh": "嗯，先生，我只是希望今年能请几天无薪假。"
@@ -75,14 +75,14 @@
     },
     {
       "id": "englishpod-dialogue-0027-010",
-      "text": "I'll need at least two months' notice so that I can plan for your absence.",
+      "text": "I'll need at least two months notice, so that I can plan for your absence.",
       "startSec": 35.84,
       "endSec": 38.72,
       "zh": "我需要至少提前两个月得到通知，这样我才能为你的缺席做好安排。"
     },
     {
       "id": "englishpod-dialogue-0027-011",
-      "text": "I was thinking of taking off from September 1st until the 30th.",
+      "text": "I was thinking of taking off from September first until the thirtieth.",
       "startSec": 39.2,
       "endSec": 43.6,
       "zh": "我想从九月一号休到三十号。"

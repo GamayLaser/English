@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "746eff93cdd90d1de7320e7895a5387a8e166138f79a5249d0abe9c781f7c60d",
   "duration": 48.091,
-  "content": "EnglishPod.com.\nHi Michelle, do you need to use the photocopier?\nOh, hi Jeremy.\nNo please, go ahead.\nSo, how are you Jeremy?\nI was talking to Linda about you only last week.\nOh I'm fine, thanks.\nI'm super busy with work actually.\nDid you hear about the Lawson contract?\nNo, tell me more.\nWell, I was discussing the contract with Bill and he said that they met the head of Lawson's last week.\nAnd?\nAnd hopefully they're going to confirm the deal on Wednesday.\nFingers crossed.\nThat's great news, Jeremy.\nCongratulations!\nAnyway, I must get back, but give my regards to your wife, Monica.\nI will, Michelle.\nSpeak to you soon.",
+  "content": "EnglishPod.com.\nHi Michelle. Do you need to usethe photocopier?\nOh hi Jeremy.\nNo please, go ahead.\nSo how are you Jeremy?\nI was talking to Linda about you only last week.\nOh I'm fine thanks.\nI'm super busy with work actually.\nDid you hear about the Lawson contract?\nNo, tell me more.\nWell, I was discussing the contract with Bill and he said that they metthe head of Lawsons last week.\nAnd.\nAnd hopefully they are going to confirm the deal on Wednesday,\nfingers crossed\nThat's great news Jeremy.\nCongratulations!\nAnyway, I must get back, but give my regards to your wife Monica.\nI will Michelle.\nSpeak to you soon.",
   "cues": [
     {
       "id": "englishpod-dialogue-0316-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0316-002",
-      "text": "Hi Michelle, do you need to use the photocopier?",
+      "text": "Hi Michelle. Do you need to usethe photocopier?",
       "startSec": 6.39,
       "endSec": 8.63,
       "zh": "嗨，米歇尔，你要用复印机吗？"
     },
     {
       "id": "englishpod-dialogue-0316-003",
-      "text": "Oh, hi Jeremy.",
+      "text": "Oh hi Jeremy.",
       "startSec": 8.81,
       "endSec": 10.21,
       "zh": "哦，嗨，杰里米。"
@@ -40,7 +40,7 @@
     },
     {
       "id": "englishpod-dialogue-0316-005",
-      "text": "So, how are you Jeremy?",
+      "text": "So how are you Jeremy?",
       "startSec": 12.63,
       "endSec": 14.15,
       "zh": "那么，杰里米，你最近怎么样？"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0316-007",
-      "text": "Oh I'm fine, thanks.",
+      "text": "Oh I'm fine thanks.",
       "startSec": 17.33,
       "endSec": 18.39,
       "zh": "哦，我挺好的，谢谢。"
@@ -82,35 +82,35 @@
     },
     {
       "id": "englishpod-dialogue-0316-011",
-      "text": "Well, I was discussing the contract with Bill and he said that they met the head of Lawson's last week.",
+      "text": "Well, I was discussing the contract with Bill and he said that they metthe head of Lawsons last week.",
       "startSec": 24.33,
       "endSec": 29.13,
       "zh": "嗯，我正跟比尔讨论合同，他说他们上周见了劳森公司的负责人。"
     },
     {
       "id": "englishpod-dialogue-0316-012",
-      "text": "And?",
+      "text": "And.",
       "startSec": 29.21,
       "endSec": 29.75,
       "zh": "然后呢？"
     },
     {
       "id": "englishpod-dialogue-0316-013",
-      "text": "And hopefully they're going to confirm the deal on Wednesday.",
+      "text": "And hopefully they are going to confirm the deal on Wednesday,",
       "startSec": 30.03,
       "endSec": 32.83,
       "zh": "然后希望他们周三能确认这笔交易。"
     },
     {
       "id": "englishpod-dialogue-0316-014",
-      "text": "Fingers crossed.",
+      "text": "fingers crossed",
       "startSec": 32.99,
       "endSec": 33.71,
       "zh": "祝好运。"
     },
     {
       "id": "englishpod-dialogue-0316-015",
-      "text": "That's great news, Jeremy.",
+      "text": "That's great news Jeremy.",
       "startSec": 34.05,
       "endSec": 35.49,
       "zh": "杰里米，这真是好消息。"
@@ -124,14 +124,14 @@
     },
     {
       "id": "englishpod-dialogue-0316-017",
-      "text": "Anyway, I must get back, but give my regards to your wife, Monica.",
+      "text": "Anyway, I must get back, but give my regards to your wife Monica.",
       "startSec": 37.51,
       "endSec": 41.21,
       "zh": "好了，我得回去了，代我向你妻子莫妮卡问好。"
     },
     {
       "id": "englishpod-dialogue-0316-018",
-      "text": "I will, Michelle.",
+      "text": "I will Michelle.",
       "startSec": 41.65,
       "endSec": 42.31,
       "zh": "我会的，米歇尔。"

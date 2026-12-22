@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "a29eae3d1fca23a736aa37fe2bf19d60ba2a9b2c2c303019ec3d70fbb2f76af2",
   "duration": 69.878,
-  "content": "EnglishPod.com\nHi, Isabel.\nYou wanted to see me?\nYes, Anthony.\nCome on in and have a seat.\nIs everything okay?\nYou seem a bit preoccupied.\nWell, Anthony,\nthis is not going to be an easy conversation.\nThe company has made some decisions which will have a direct impact on your employment.\nOkay.\nI don't want to beat around the bush, so I'm just going to come out with it.\nWe're going to have to let you go.\nWhat?\nWhy?\nI mean,\njust like that.\nI'm fired?\nI'm sorry, but to be honest, you're a terrible employee.\nWhat?\nI resent that.\nAnthony, you were caught making international calls from the office phone.\nYou called in sick eight times this month, and you smell like alcohol.",
+  "content": "EnglishPod.com\nHi Isabel!\nYou wanted to see me?\nYes Anthony,\ncome on in. Have a seat.\nIs everything okay?\nYou seem a bit preoccupied. B:\nWell, Anthony,\nthis is not going to be an easy conversation.\nThe company has made some decisions which will have a direct impact on your employment.\nOkay...\nI don't want to beat around the bush so I'm just gonna come out with it.\nWe are going to have to let you go.\nWhat?\nWhy?\nI mean...\nJust like that?\nI'm fired? B:\nI'm sorry but, to be honest, you are a terrible employee!\nWhat!\nI resent that!\nAnthony, you were caught making international calls from the office phone,\nyou called in sick in eight times this month and you smell like alcohol!",
   "cues": [
     {
       "id": "englishpod-dialogue-0072-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0072-002",
-      "text": "Hi, Isabel.",
+      "text": "Hi Isabel!",
       "startSec": 11.0,
       "endSec": 11.98,
       "zh": "嗨，伊莎贝尔。"
@@ -33,14 +33,14 @@
     },
     {
       "id": "englishpod-dialogue-0072-004",
-      "text": "Yes, Anthony.",
+      "text": "Yes Anthony,",
       "startSec": 14.26,
       "endSec": 15.38,
       "zh": "是的，安东尼。"
     },
     {
       "id": "englishpod-dialogue-0072-005",
-      "text": "Come on in and have a seat.",
+      "text": "come on in. Have a seat.",
       "startSec": 15.9,
       "endSec": 17.52,
       "zh": "进来坐吧。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0072-007",
-      "text": "You seem a bit preoccupied.",
+      "text": "You seem a bit preoccupied. B:",
       "startSec": 21.72,
       "endSec": 23.66,
       "zh": "你看起来有点心不在焉。"
@@ -82,21 +82,21 @@
     },
     {
       "id": "englishpod-dialogue-0072-011",
-      "text": "Okay.",
+      "text": "Okay...",
       "startSec": 33.96,
       "endSec": 34.36,
       "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0072-012",
-      "text": "I don't want to beat around the bush, so I'm just going to come out with it.",
+      "text": "I don't want to beat around the bush so I'm just gonna come out with it.",
       "startSec": 35.26,
       "endSec": 38.7,
       "zh": "我不想拐弯抹角，所以就直接说了。"
     },
     {
       "id": "englishpod-dialogue-0072-013",
-      "text": "We're going to have to let you go.",
+      "text": "We are going to have to let you go.",
       "startSec": 39.06,
       "endSec": 40.4,
       "zh": "我们得让你走了。"
@@ -117,56 +117,56 @@
     },
     {
       "id": "englishpod-dialogue-0072-016",
-      "text": "I mean,",
+      "text": "I mean...",
       "startSec": 42.72,
       "endSec": 43.06,
       "zh": "我是说，"
     },
     {
       "id": "englishpod-dialogue-0072-017",
-      "text": "just like that.",
+      "text": "Just like that?",
       "startSec": 43.68,
       "endSec": 44.64,
       "zh": "就这么突然？"
     },
     {
       "id": "englishpod-dialogue-0072-018",
-      "text": "I'm fired?",
+      "text": "I'm fired? B:",
       "startSec": 44.82,
       "endSec": 45.34,
       "zh": "我被解雇了？"
     },
     {
       "id": "englishpod-dialogue-0072-019",
-      "text": "I'm sorry, but to be honest, you're a terrible employee.",
+      "text": "I'm sorry but, to be honest, you are a terrible employee!",
       "startSec": 45.9,
       "endSec": 49.64,
       "zh": "抱歉，但说实话，你是个糟糕的员工。"
     },
     {
       "id": "englishpod-dialogue-0072-020",
-      "text": "What?",
+      "text": "What!",
       "startSec": 50.2,
       "endSec": 50.64,
       "zh": "什么？"
     },
     {
       "id": "englishpod-dialogue-0072-021",
-      "text": "I resent that.",
+      "text": "I resent that!",
       "startSec": 51.44,
       "endSec": 52.76,
       "zh": "我对此很生气。"
     },
     {
       "id": "englishpod-dialogue-0072-022",
-      "text": "Anthony, you were caught making international calls from the office phone.",
+      "text": "Anthony, you were caught making international calls from the office phone,",
       "startSec": 53.2,
       "endSec": 57.25,
       "zh": "安东尼，你被抓到用办公室电话打国际长途。"
     },
     {
       "id": "englishpod-dialogue-0072-023",
-      "text": "You called in sick eight times this month, and you smell like alcohol.",
+      "text": "you called in sick in eight times this month and you smell like alcohol!",
       "startSec": 57.28,
       "endSec": 63.4,
       "zh": "这个月你请了八次病假，而且你身上有酒味。"

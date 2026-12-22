@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "fb3977e616318913dd3e4c50222eb7751b051105e73c623342ecb4e75fdf1024",
   "duration": 60.029,
-  "content": "EnglishPod.com.\nHey honey, how was your day?\nIt was alright.\nI ran into Bill and we got to talking for a while.\nHe's in a bit of a jam.\nWhy?\nWhat happened?\nWell, his son had an accident.\nBill doesn't have health insurance.\nThis really got me thinking.\nAnd I wondered if we shouldn't look into a couple of different HMOs.\nYeah, you're right.\nWe aren't getting any younger and our kids are getting older.\nExactly.\nI searched on the web and found a couple of HMOs with low copays and good coverage.\nThe deductibles are low too.\nSounds good.\nAlthough, do you think we can qualify for insurance?\nThose insurance companies are real pirates when it comes to money.\nWell, we don't have any pre-existing illnesses or conditions.\nSo we should be fine.\nI wish our company or country provided us with healthcare.\nNot in a million years.",
+  "content": "EnglishPod.com.\nHey honey, how was your day?\nIt was alright.\nI ran into Bill and we got to talking for a while.\nHe's in a bit of a jam.\nWhy?\nWhat happened?\nWell, his son had an accident and\nBill doesn't have health insurance.\nThis really got me thinking,\nand I wondered if we shouldn't look into a couple of different HMO's.\nYeah, you're right.\nWe aren't getting any younger and our kids are getting older.\nExactly!\nI searched on the web and found a couple of HMO's with low co pays and good coverage.\nThe deductibles are low, too.\nSounds good,\nalthough, do you think we can qualify for insurance?\nThose insurance companies are real pirates when it comes to money.\nWell, we don't have any pre-existing illnesses or conditions,\nso we should be fine.\nI wish our company or country provided us with healthcare.\nNot in a million years!",
   "cues": [
     {
       "id": "englishpod-dialogue-0160-001",
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0160-008",
-      "text": "Well, his son had an accident.",
+      "text": "Well, his son had an accident and",
       "startSec": 17.22,
       "endSec": 18.94,
       "zh": "嗯，他儿子出了意外。"
@@ -75,14 +75,14 @@
     },
     {
       "id": "englishpod-dialogue-0160-010",
-      "text": "This really got me thinking.",
+      "text": "This really got me thinking,",
       "startSec": 20.88,
       "endSec": 22.16,
       "zh": "这真的让我开始思考。"
     },
     {
       "id": "englishpod-dialogue-0160-011",
-      "text": "And I wondered if we shouldn't look into a couple of different HMOs.",
+      "text": "and I wondered if we shouldn't look into a couple of different HMO's.",
       "startSec": 22.42,
       "endSec": 25.86,
       "zh": "我在想我们是不是该研究一下几种不同的健康维护组织（HMO）。"
@@ -103,35 +103,35 @@
     },
     {
       "id": "englishpod-dialogue-0160-014",
-      "text": "Exactly.",
+      "text": "Exactly!",
       "startSec": 30.2,
       "endSec": 30.8,
       "zh": "没错。"
     },
     {
       "id": "englishpod-dialogue-0160-015",
-      "text": "I searched on the web and found a couple of HMOs with low copays and good coverage.",
+      "text": "I searched on the web and found a couple of HMO's with low co pays and good coverage.",
       "startSec": 31.18,
       "endSec": 35.74,
       "zh": "我在网上搜了搜，找到几个自付额低、保障范围又好的健康维护组织（HMO）。"
     },
     {
       "id": "englishpod-dialogue-0160-016",
-      "text": "The deductibles are low too.",
+      "text": "The deductibles are low, too.",
       "startSec": 36.06,
       "endSec": 37.46,
       "zh": "免赔额也很低。"
     },
     {
       "id": "englishpod-dialogue-0160-017",
-      "text": "Sounds good.",
+      "text": "Sounds good,",
       "startSec": 37.64,
       "endSec": 38.34,
       "zh": "听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0160-018",
-      "text": "Although, do you think we can qualify for insurance?",
+      "text": "although, do you think we can qualify for insurance?",
       "startSec": 38.72,
       "endSec": 41.1,
       "zh": "不过，你觉得我们能有资格投保吗？"
@@ -145,14 +145,14 @@
     },
     {
       "id": "englishpod-dialogue-0160-020",
-      "text": "Well, we don't have any pre-existing illnesses or conditions.",
+      "text": "Well, we don't have any pre-existing illnesses or conditions,",
       "startSec": 44.74,
       "endSec": 48.3,
       "zh": "嗯，我们没有任何既往疾病或状况。"
     },
     {
       "id": "englishpod-dialogue-0160-021",
-      "text": "So we should be fine.",
+      "text": "so we should be fine.",
       "startSec": 48.62,
       "endSec": 49.62,
       "zh": "所以我们应该没问题。"
@@ -166,7 +166,7 @@
     },
     {
       "id": "englishpod-dialogue-0160-023",
-      "text": "Not in a million years.",
+      "text": "Not in a million years!",
       "startSec": 53.8,
       "endSec": 56.22,
       "zh": "永远不可能。"

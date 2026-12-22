@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 65.881,
-  "content": "EnglishPod.com Oh\nman!\nI've been starving myself for days now and I haven't lost an ounce!\nAre you trying to lose weight?\nYeah!\nMy friend is getting married next month and I'm supposed to be a bridesmaid.\nI have to fit into my dress and look nice for her wedding, but I haven't lost any weight!\nLook at these love handles!\nYou don't have to starve yourself to lose weight.\nI think that's where you're going wrong.\nWhy?\nIf I eat less then my body will start eating away at my fat reserves, right?\nNot really.\nYou should try to not eat foods high in calories, salts, or saturated fats.\nStay away from oily food and artificial flavors.\nSo are you saying that I should eat, but I should just watch what I eat?\nYes.\nYou can also try to reduce your intake of carbohydrates and foods that are high in cholesterol.\nYou can have steamed veggies, or increase your protein intake found in chicken or fish.\nIf I do all of this, you think I can lose 20 pounds in four weeks?\nDon't count on it.",
+  "content": "EnglishPod.com Oh\nman!\nI've been starving myself for days now and I haven't lost an ounce!\nAre you trying to lose weight?\nYeah,\nmy friend is getting married next month and I'm supposed to be a bridesmaid.\nI have to fit into my dress and look nice for her wedding, but I haven't lost any weight!\nLook at these love handles.\nYou don't have to starve yourself to lose weight.\nI think that's where you're going wrong.\nWhy?\nIf I eat less, then my body will start eating away at my fat reserves right?\nNot really.\nYou should try to not eat foods high in calories, salts or saturated fats.\nStay away from oily food and artificial flavors.\nSo you are saying that I should eat, but I should just watch what I eat?\nYes!\nYou can also try to reduce your intake of carbohydrates and foods that are high in cholesterol.\nYou can have steamed veggies or increase your protein intake found in chicken or fish.\nIf I do all this do you think I can lose twenty pounds in four weeks?\nDon't count on it.",
   "cues": [
     {
       "id": "englishpod-dialogue-0187-001",
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0187-005",
-      "text": "Yeah!",
+      "text": "Yeah,",
       "startSec": 13.1,
       "endSec": 13.6,
       "zh": "是啊！"
     },
     {
       "id": "englishpod-dialogue-0187-006",
-      "text": "My friend is getting married next month and I'm supposed to be a bridesmaid.",
+      "text": "my friend is getting married next month and I'm supposed to be a bridesmaid.",
       "startSec": 13.68,
       "endSec": 16.96,
       "zh": "我朋友下个月结婚，我要当伴娘。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0187-008",
-      "text": "Look at these love handles!",
+      "text": "Look at these love handles.",
       "startSec": 21.38,
       "endSec": 22.8,
       "zh": "看看这些腰间赘肉！"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0187-012",
-      "text": "If I eat less then my body will start eating away at my fat reserves, right?",
+      "text": "If I eat less, then my body will start eating away at my fat reserves right?",
       "startSec": 28.6,
       "endSec": 32.2,
       "zh": "如果我吃得少，身体就会开始消耗我的脂肪储备，对吧？"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0187-014",
-      "text": "You should try to not eat foods high in calories, salts, or saturated fats.",
+      "text": "You should try to not eat foods high in calories, salts or saturated fats.",
       "startSec": 33.7,
       "endSec": 38.3,
       "zh": "你应该尽量不吃高热量、高盐分或高饱和脂肪的食物。"
@@ -117,14 +117,14 @@
     },
     {
       "id": "englishpod-dialogue-0187-016",
-      "text": "So are you saying that I should eat, but I should just watch what I eat?",
+      "text": "So you are saying that I should eat, but I should just watch what I eat?",
       "startSec": 41.54,
       "endSec": 44.56,
       "zh": "所以你是说我应该吃，但要注意吃什么？"
     },
     {
       "id": "englishpod-dialogue-0187-017",
-      "text": "Yes.",
+      "text": "Yes!",
       "startSec": 44.7,
       "endSec": 45.2,
       "zh": "是的。"
@@ -138,14 +138,14 @@
     },
     {
       "id": "englishpod-dialogue-0187-019",
-      "text": "You can have steamed veggies, or increase your protein intake found in chicken or fish.",
+      "text": "You can have steamed veggies or increase your protein intake found in chicken or fish.",
       "startSec": 51.64,
       "endSec": 56.24,
       "zh": "你可以吃清蒸蔬菜，或者增加鸡肉或鱼肉中的蛋白质摄入。"
     },
     {
       "id": "englishpod-dialogue-0187-020",
-      "text": "If I do all of this, you think I can lose 20 pounds in four weeks?",
+      "text": "If I do all this do you think I can lose twenty pounds in four weeks?",
       "startSec": 56.58,
       "endSec": 60.24,
       "zh": "如果我这些都做了，你觉得我能在四周内减掉20磅吗？"

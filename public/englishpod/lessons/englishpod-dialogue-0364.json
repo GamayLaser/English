@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "84f8102751245c474416252c0a60b70f1044d2673a7b2d7ee3867f03ff96dafc",
   "duration": 49.633,
-  "content": "EnglishPod.com Can\nyou help me write a newspaper ad?\nSure, what are you looking to buy or sell?\nActually, I want to hire someone to help me around the house.\nOh, you want to get a maid?\nWell, I think it's better if you call her a cleaning lady or domestic help.\nOkay, so what do you want her to do?\nWell, let's see.\nI want her to come in three times a week for a couple of hours to clean the kitchen, bathroom, and maybe do some cooking.\nGot it.\nAnd how much do you offer per month?\nI would pay her hourly.\nI don't know what the going rate is though.\nI know for sure it's more than minimum wage, but maybe you should just negotiate with the person that answers the ad.\nGreat!\nThanks for your help.",
+  "content": "EnglishPod.com Can\nyou help me write a newspaper ad?\nSure, what are you looking to buy or sell?\nActually, I want to hire someone to help me around the house.\nOh, you want to get a maid?\nWell, I think it's better if you call her a cleaning lady or domestic help.\nOk, so what do you want her to do?\nWell, let's see.\nI want her to come in three times a week for a couple of hours to clean the kitchen, bathroom and maybe do some cooking.\nGot it.\nAnd how much do you offer per month?\nI would pay her hourly,\nI don't know what the going rate is though.\nI know for sure it's more than minimum wage but maybe you should just negotiate with the person that answers the ad.\nGreat!\nThanks for your help!",
   "cues": [
     {
       "id": "englishpod-dialogue-0364-001",
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0364-007",
-      "text": "Okay, so what do you want her to do?",
+      "text": "Ok, so what do you want her to do?",
       "startSec": 21.94,
       "endSec": 24.36,
       "zh": "好的，那你想让她做什么？"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0364-009",
-      "text": "I want her to come in three times a week for a couple of hours to clean the kitchen, bathroom, and maybe do some cooking.",
+      "text": "I want her to come in three times a week for a couple of hours to clean the kitchen, bathroom and maybe do some cooking.",
       "startSec": 25.96,
       "endSec": 31.0,
       "zh": "我想让她每周来三次，每次几个小时，打扫厨房、浴室，也许做点饭。"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0364-012",
-      "text": "I would pay her hourly.",
+      "text": "I would pay her hourly,",
       "startSec": 34.75,
       "endSec": 35.89,
       "zh": "我会按小时付她钱。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0364-014",
-      "text": "I know for sure it's more than minimum wage, but maybe you should just negotiate with the person that answers the ad.",
+      "text": "I know for sure it's more than minimum wage but maybe you should just negotiate with the person that answers the ad.",
       "startSec": 37.85,
       "endSec": 43.55,
       "zh": "我确定肯定比最低工资高，但也许你应该直接和回复广告的人协商。"
@@ -117,7 +117,7 @@
     },
     {
       "id": "englishpod-dialogue-0364-016",
-      "text": "Thanks for your help.",
+      "text": "Thanks for your help!",
       "startSec": 44.35,
       "endSec": 45.13,
       "zh": "谢谢你的帮助。"

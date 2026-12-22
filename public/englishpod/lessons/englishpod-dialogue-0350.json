@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "3cffdb509ae928acd56dc1cdd7d05e103112c1f0859184b6aab8a9591133952b",
   "duration": 37.198,
-  "content": "EnglishPod.com\nWhat are you doing this weekend?\nMy brother-in-law is having a small get together at his house and he invited me.\nIs it a family thing or just friends?\nA bit of both.\nSome cousins and some uncles will be there, but also some friends from the neighborhood.\nIs your great-uncle Rick going to be there?\nHe is really funny.\nYeah, he's going to be there with his stepson and his ex-wife.\nYou mean your sister?\nNo.\nNow, Rick is actually my great-uncle, so he's my grandmother's brother.\nYou lost me.\nI'll explain later.\nLet's go.\nI'll see you in a minute.",
+  "content": "EnglishPod.com\nWhat are you doing this weekend?\nMy brother in law is having a small get together at his house and he invited me.\nIs it a family thing or just friends?\nA bit of both.\nSome cousins, aunts and uncles will be there, but also some friends from the neighborhood.\nIs your great uncle Rick going to be there?\nHe is really funny.\nYeah he is going to be there with his step-son and his ex-wife.\nYou mean your sister?\nNo,\nRick is actually my great uncle, so he is my grandmother's brother.\nYou lost me.\nI'll explain later,\nlet's go.\nI'll see you in a minute.",
   "cues": [
     {
       "id": "englishpod-dialogue-0350-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0350-003",
-      "text": "My brother-in-law is having a small get together at his house and he invited me.",
+      "text": "My brother in law is having a small get together at his house and he invited me.",
       "startSec": 6.98,
       "endSec": 10.46,
       "zh": "我姐夫在他家办了个小聚会，他邀请了我。"
@@ -47,14 +47,14 @@
     },
     {
       "id": "englishpod-dialogue-0350-006",
-      "text": "Some cousins and some uncles will be there, but also some friends from the neighborhood.",
+      "text": "Some cousins, aunts and uncles will be there, but also some friends from the neighborhood.",
       "startSec": 14.18,
       "endSec": 18.06,
       "zh": "一些堂兄弟姐妹和叔叔们会去，还有一些邻居朋友。"
     },
     {
       "id": "englishpod-dialogue-0350-007",
-      "text": "Is your great-uncle Rick going to be there?",
+      "text": "Is your great uncle Rick going to be there?",
       "startSec": 18.74,
       "endSec": 20.52,
       "zh": "你的叔公里克会去吗？"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0350-009",
-      "text": "Yeah, he's going to be there with his stepson and his ex-wife.",
+      "text": "Yeah he is going to be there with his step-son and his ex-wife.",
       "startSec": 22.12,
       "endSec": 24.96,
       "zh": "会啊，他会和他的继子以及前妻一起去。"
@@ -82,14 +82,14 @@
     },
     {
       "id": "englishpod-dialogue-0350-011",
-      "text": "No.",
+      "text": "No,",
       "startSec": 26.86,
       "endSec": 27.18,
       "zh": "不是。"
     },
     {
       "id": "englishpod-dialogue-0350-012",
-      "text": "Now, Rick is actually my great-uncle, so he's my grandmother's brother.",
+      "text": "Rick is actually my great uncle, so he is my grandmother's brother.",
       "startSec": 27.18,
       "endSec": 30.12,
       "zh": "现在里克其实是我的叔公，也就是我奶奶的兄弟。"
@@ -103,14 +103,14 @@
     },
     {
       "id": "englishpod-dialogue-0350-014",
-      "text": "I'll explain later.",
+      "text": "I'll explain later,",
       "startSec": 31.98,
       "endSec": 32.68,
       "zh": "我待会儿再解释。"
     },
     {
       "id": "englishpod-dialogue-0350-015",
-      "text": "Let's go.",
+      "text": "let's go.",
       "startSec": 32.82,
       "endSec": 33.2,
       "zh": "我们走吧。"

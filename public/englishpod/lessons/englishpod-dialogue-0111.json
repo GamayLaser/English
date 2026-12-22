@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "4a925606e1a5499737e1795859059de86f9cdbb998d1cdc526a8047d5a8cf8e5",
   "duration": 88.163,
-  "content": "EnglishPod.com.\nGood morning Golfoficionados, my name is Rick Fields and you guessed it, I'm here with my main man, Bob Copeland.\nThank you, Rick.\nAs you can see, ladies and gentlemen, we are here in beautiful Pebble Beach where the top golfers in the world are vying to win the grand prize of one million dollars.\nWhoa, that's a lot of cash.\nLet's go to the course and see how Tiger Woods is doing.\nAll right, we're here at the eighth hole.\nIt's a par four.\nand has some very difficult hazards which many golfers find difficult to avoid.\nAlthough I did see Jack Nicolaus hit a hole of one on this very same hole.\nOh no,\nnot a good swing at all.\nIt's definitely not his day today.\nOn the seventh hole he got a bogey and before that he barely made par.\nHe will definitely not get a birdie on this shot.\nIt seems that his ball has flown somewhere deep into the trees.\nHe's having a hard time finding it and even his caddy has climbed a tree to try and spot it.",
+  "content": "EnglishPod.com.\nGood morning golf aficionados! My name is Rick Fields, and you guessed it, I am here with my main man, Bob Copeland.\nThank you, Rick!\nAs you can see, ladies and gentleman, we are here in beautiful Pebble Beach where the top golfers in the world are trying to win the grand prize of one million dollars!\nWhoa, that's a lot of cash!\nLet's go to the course and see how Tiger Woods is doing.\nAll right, we're here at the eighth hole.\nIt's a par four,\nand has some very difficult hazards which many golfers find difficult to avoid.\nAlthough I did see Jack Nicolaus hit a hole of one on this very same hole.\nOh no!\nNot a good swing at all!\nIt's definitely not his day today.\nOn the seventh hole he got a bogey and before that he barely made par.\nHe will definitely not get a birdie on this shot.\nIt seems that his ball has flown somewhere deep in the trees.\nHe is having a hard time finding it and even his caddie has climbed a tree to try and spot it.",
   "cues": [
     {
       "id": "englishpod-dialogue-0111-001",
@@ -19,28 +19,28 @@
     },
     {
       "id": "englishpod-dialogue-0111-002",
-      "text": "Good morning Golfoficionados, my name is Rick Fields and you guessed it, I'm here with my main man, Bob Copeland.",
+      "text": "Good morning golf aficionados! My name is Rick Fields, and you guessed it, I am here with my main man, Bob Copeland.",
       "startSec": 6.98,
       "endSec": 12.1,
       "zh": "早上好，高尔夫爱好者们，我是里克·菲尔兹，你们猜对了，我和我的好搭档鲍勃·科普兰在一起。"
     },
     {
       "id": "englishpod-dialogue-0111-003",
-      "text": "Thank you, Rick.",
+      "text": "Thank you, Rick!",
       "startSec": 12.48,
       "endSec": 13.14,
       "zh": "谢谢你，里克。"
     },
     {
       "id": "englishpod-dialogue-0111-004",
-      "text": "As you can see, ladies and gentlemen, we are here in beautiful Pebble Beach where the top golfers in the world are vying to win the grand prize of one million dollars.",
+      "text": "As you can see, ladies and gentleman, we are here in beautiful Pebble Beach where the top golfers in the world are trying to win the grand prize of one million dollars!",
       "startSec": 13.18,
       "endSec": 22.22,
       "zh": "女士们先生们，正如你们所见，我们来到了美丽的圆石滩，世界顶尖高尔夫球手们正在这里争夺一百万美元的大奖。"
     },
     {
       "id": "englishpod-dialogue-0111-005",
-      "text": "Whoa, that's a lot of cash.",
+      "text": "Whoa, that's a lot of cash!",
       "startSec": 22.62,
       "endSec": 24.2,
       "zh": "哇，那可是一大笔钱。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0111-008",
-      "text": "It's a par four.",
+      "text": "It's a par four,",
       "startSec": 34.74,
       "endSec": 36.06,
       "zh": "这是一个四杆洞。"
@@ -82,14 +82,14 @@
     },
     {
       "id": "englishpod-dialogue-0111-011",
-      "text": "Oh no,",
+      "text": "Oh no!",
       "startSec": 52.0,
       "endSec": 57.4,
       "zh": "哦不，"
     },
     {
       "id": "englishpod-dialogue-0111-012",
-      "text": "not a good swing at all.",
+      "text": "Not a good swing at all!",
       "startSec": 60.28,
       "endSec": 61.8,
       "zh": "这一杆挥得一点也不好。"
@@ -117,14 +117,14 @@
     },
     {
       "id": "englishpod-dialogue-0111-016",
-      "text": "It seems that his ball has flown somewhere deep into the trees.",
+      "text": "It seems that his ball has flown somewhere deep in the trees.",
       "startSec": 70.44,
       "endSec": 73.64,
       "zh": "看起来他的球飞到了树林深处。"
     },
     {
       "id": "englishpod-dialogue-0111-017",
-      "text": "He's having a hard time finding it and even his caddy has climbed a tree to try and spot it.",
+      "text": "He is having a hard time finding it and even his caddie has climbed a tree to try and spot it.",
       "startSec": 73.84,
       "endSec": 77.98,
       "zh": "他很难找到球，连他的球童都爬上树去试图找到它。"

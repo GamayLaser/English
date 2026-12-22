@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "ef1d10170a2961fbb56f067322f94411f47f7d60a0df75d828245b8031fb6fc0",
   "duration": 65.202,
-  "content": "EnglishPod.com\nWhat are you doing awake?\nI can't sleep.\nBut it's almost midnight.\nExactly.\nI'm too excited for Christmas morning.\nAlso, I thought I heard Santa.\nReally?\nHow do you know it was Santa?\nWell, I heard that naughty boys and girls get coal in their stockings.\nSo I thought I'd be nice and make Santa cookies.\nI even left out some milk I heard someone in the kitchen eating the cookies, so I came downstairs.\nHmm.\nWell, I know that Santa won't come down the chimney with you hiding behind the tree spying on him.\nReally?\nReally?\nLet's go back upstairs and get back to bed.\nThat way we can let Santa do his job Then when you wake up, it will be Christmas already.\nOkay\nHey honey, is that you?\nDon't eat all the cookies.\nI want some too!",
+  "content": "EnglishPod.com\nWhat are you doing awake?\nI can't sleep...\nBut it's almost midnight!\nExactly.\nI'm too excited for Christmas morning.\nAlso, I thought I heard Santa.\nReally?\nHow do you know it was Santa?\nWell I heard that naughty boys and girls get coal in their stockings,\nso I thought I'd be nice and make Santa cookies.\nI even left out some milk. I heard someone in the kitchen eating the cookies, so I came downstairs!\nHmm...\nWell I know that Santa won't come down the chimney with you hiding behind the tree, spying on him!\nReally?\nReally!\nLet's go back upstairs and get back to bed.\nThat way, we can let Santa do his job. Then when you wake up, it will be Christmas already!\nO-K...\nHey, honey! Is that you?\nDon't eat all the cookies -\nI want some, too!",
   "cues": [
     {
       "id": "englishpod-dialogue-0336-001",
@@ -26,14 +26,14 @@
     },
     {
       "id": "englishpod-dialogue-0336-003",
-      "text": "I can't sleep.",
+      "text": "I can't sleep...",
       "startSec": 9.32,
       "endSec": 10.5,
       "zh": "我睡不着。"
     },
     {
       "id": "englishpod-dialogue-0336-004",
-      "text": "But it's almost midnight.",
+      "text": "But it's almost midnight!",
       "startSec": 10.74,
       "endSec": 11.98,
       "zh": "可是都快半夜了。"
@@ -75,35 +75,35 @@
     },
     {
       "id": "englishpod-dialogue-0336-010",
-      "text": "Well, I heard that naughty boys and girls get coal in their stockings.",
+      "text": "Well I heard that naughty boys and girls get coal in their stockings,",
       "startSec": 21.66,
       "endSec": 25.33,
       "zh": "嗯，我听说淘气的孩子会在袜子里收到煤块。"
     },
     {
       "id": "englishpod-dialogue-0336-011",
-      "text": "So I thought I'd be nice and make Santa cookies.",
+      "text": "so I thought I'd be nice and make Santa cookies.",
       "startSec": 25.36,
       "endSec": 28.1,
       "zh": "所以我想表现好一点，给圣诞老人做点饼干。"
     },
     {
       "id": "englishpod-dialogue-0336-012",
-      "text": "I even left out some milk I heard someone in the kitchen eating the cookies, so I came downstairs.",
+      "text": "I even left out some milk. I heard someone in the kitchen eating the cookies, so I came downstairs!",
       "startSec": 28.52,
       "endSec": 34.28,
       "zh": "我还留了牛奶。我听到有人在厨房吃饼干，就下楼来了。"
     },
     {
       "id": "englishpod-dialogue-0336-013",
-      "text": "Hmm.",
+      "text": "Hmm...",
       "startSec": 35.12,
       "endSec": 35.68,
       "zh": "嗯。"
     },
     {
       "id": "englishpod-dialogue-0336-014",
-      "text": "Well, I know that Santa won't come down the chimney with you hiding behind the tree spying on him.",
+      "text": "Well I know that Santa won't come down the chimney with you hiding behind the tree, spying on him!",
       "startSec": 35.78,
       "endSec": 40.98,
       "zh": "不过，我知道圣诞老人不会从烟囱下来，如果你躲在树后面偷看他的话。"
@@ -117,7 +117,7 @@
     },
     {
       "id": "englishpod-dialogue-0336-016",
-      "text": "Really?",
+      "text": "Really!",
       "startSec": 42.58,
       "endSec": 43.14,
       "zh": "真的吗？"
@@ -131,35 +131,35 @@
     },
     {
       "id": "englishpod-dialogue-0336-018",
-      "text": "That way we can let Santa do his job Then when you wake up, it will be Christmas already.",
+      "text": "That way, we can let Santa do his job. Then when you wake up, it will be Christmas already!",
       "startSec": 45.38,
       "endSec": 49.74,
       "zh": "这样圣诞老人才能干活。等你醒来，就已经是圣诞节了。"
     },
     {
       "id": "englishpod-dialogue-0336-019",
-      "text": "Okay",
+      "text": "O-K...",
       "startSec": 50.28,
       "endSec": 50.84,
       "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0336-020",
-      "text": "Hey honey, is that you?",
+      "text": "Hey, honey! Is that you?",
       "startSec": 55.72,
       "endSec": 57.62,
       "zh": "嘿，亲爱的，是你吗？"
     },
     {
       "id": "englishpod-dialogue-0336-021",
-      "text": "Don't eat all the cookies.",
+      "text": "Don't eat all the cookies -",
       "startSec": 58.06,
       "endSec": 58.94,
       "zh": "别把饼干都吃光了。"
     },
     {
       "id": "englishpod-dialogue-0336-022",
-      "text": "I want some too!",
+      "text": "I want some, too!",
       "startSec": 59.48,
       "endSec": 60.4,
       "zh": "我也想吃！"

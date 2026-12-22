@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "88b5353e6c3190a2ea5fcdbfe81f0d13f1de4b0f3f67a8e75504185231ac3166",
   "duration": 105.509,
-  "content": "EnglishPod.com We\nnow stand ten years past the midpoint of a century that has witnessed four major wars among great nations.\nThree of these involved our own country.\nDespite the carnage of these conflicts, America is today the strongest, the most influential, and the most productive nation in the world.\nWe are understandably proud of this preeminence.\nYet we realize that America's leadership and prestige depend not merely upon our unmatched material progress, riches, and military strength, but on how we use our power in the interests of world peace and human betterment.\nThroughout America's adventure in free government,\nsuch basic purposes have been to keep the peace, to foster progress in human achievement, and to enhance liberty, dignity, and integrity among peoples and among nations.\nWe pray that peoples of all faiths all races, all nations, may have their great human needs satisfied,\nthat those now denied opportunity shall come to enjoy it to the full,\nthat all who yearn for freedom may experience its spiritual blessings,\nthat those who have freedom will understand also its heavy responsibilities,\nthat all who are insensitive to the needs of others will learn charity,\nthat the scourges of poverty, disease, and ignorance will be made to disappear from the earth.\nand that in the goodness of time, all peoples will come to live together in a peace guaranteed by the binding force of mutual respect and love.\nNow, on Friday noon, I am to become a private citizen.\nI am proud to do so.\nI look forward to it.\nThank you, and good night.",
+  "content": "EnglishPod.com We\nnow stand ten years past the midpoint of a century that has witnessed four major wars among great nations.\nThree of these involved our own country.\nDespite the carnage of these conflicts, America is today the strongest, the most influential and most productive nation in the world.\nWe are understandably proud of this preeminence,\nyet we realize that America's leadership and prestige depend, not merely upon our unmatched material progress, riches and military strength, but on how we use our power in the interests of world peace and human betterment.\nThroughout America's adventure in free government,\nsuch basic purposes have been to keep the peace; to foster progress in human achievement, and to enhance liberty, dignity and integrity among peoples and among nations.\nWe pray that peoples of all faiths, all races, all nations, may have their great human needs satisfied;\nthat those now denied opportunity shall come to enjoy it to the full;\nthat all who yearn for freedom may experience its spiritual blessings;\nthat those who have freedom will understand, also, its heavy responsibilities;\nthat all who are insensitive to the needs of others will learn charity;\nthat the scourges of poverty, disease and ignorance will be made to disappear from the earth,\nand that, in the goodness of time, all peoples will come to live together in a peace guaranteed by the binding force of mutual respect and love.\nNow, on Friday noon, I am to become a private citizen.\nI am proud to do so.\nI look forward to it.\nThank you, and good night.",
   "cues": [
     {
       "id": "englishpod-dialogue-0129-001",
@@ -33,84 +33,84 @@
     },
     {
       "id": "englishpod-dialogue-0129-004",
-      "text": "Despite the carnage of these conflicts, America is today the strongest, the most influential, and the most productive nation in the world.",
+      "text": "Despite the carnage of these conflicts, America is today the strongest, the most influential and most productive nation in the world.",
       "startSec": 15.17,
       "endSec": 22.93,
       "zh": "尽管这些冲突带来了惨重伤亡，美国今天仍是世界上最强大、最具影响力、生产力最高的国家。"
     },
     {
       "id": "englishpod-dialogue-0129-005",
-      "text": "We are understandably proud of this preeminence.",
+      "text": "We are understandably proud of this preeminence,",
       "startSec": 23.72,
       "endSec": 26.22,
       "zh": "我们为这种卓越地位感到自豪，这是可以理解的。"
     },
     {
       "id": "englishpod-dialogue-0129-006",
-      "text": "Yet we realize that America's leadership and prestige depend not merely upon our unmatched material progress, riches, and military strength, but on how we use our power in the interests of world peace and human betterment.",
+      "text": "yet we realize that America's leadership and prestige depend, not merely upon our unmatched material progress, riches and military strength, but on how we use our power in the interests of world peace and human betterment.",
       "startSec": 26.42,
       "endSec": 40,
       "zh": "然而我们认识到，美国的领导地位和威望不仅取决于我们无与伦比的物质进步、财富和军事实力，更取决于我们如何为了世界和平与人类福祉运用我们的力量。"
     },
     {
       "id": "englishpod-dialogue-0129-007",
-      "text": "Throughout America's adventure in free government,.",
+      "text": "Throughout America's adventure in free government,",
       "startSec": 40.4,
       "endSec": 42.62,
       "zh": "在美国自由政体的探索历程中，"
     },
     {
       "id": "englishpod-dialogue-0129-008",
-      "text": "such basic purposes have been to keep the peace, to foster progress in human achievement, and to enhance liberty, dignity, and integrity among peoples and among nations.",
+      "text": "such basic purposes have been to keep the peace; to foster progress in human achievement, and to enhance liberty, dignity and integrity among peoples and among nations.",
       "startSec": 43.16,
       "endSec": 53.34,
       "zh": "这些基本目标一直是：维护和平、促进人类成就的进步，以及增进各民族和各国之间的自由、尊严与诚信。"
     },
     {
       "id": "englishpod-dialogue-0129-009",
-      "text": "We pray that peoples of all faiths all races, all nations, may have their great human needs satisfied,.",
+      "text": "We pray that peoples of all faiths, all races, all nations, may have their great human needs satisfied;",
       "startSec": 54.49,
       "endSec": 60.81,
       "zh": "我们祈祷，所有信仰、所有种族、所有国家的人民，其重大人类需求都能得到满足，"
     },
     {
       "id": "englishpod-dialogue-0129-010",
-      "text": "that those now denied opportunity shall come to enjoy it to the full,.",
+      "text": "that those now denied opportunity shall come to enjoy it to the full;",
       "startSec": 61.49,
       "endSec": 65.43,
       "zh": "那些现在被剥夺机会的人，将能充分享有这些机会，"
     },
     {
       "id": "englishpod-dialogue-0129-011",
-      "text": "that all who yearn for freedom may experience its spiritual blessings,.",
+      "text": "that all who yearn for freedom may experience its spiritual blessings;",
       "startSec": 66.07,
       "endSec": 69.79,
       "zh": "所有渴望自由的人，都能体验到自由带来的精神福祉，"
     },
     {
       "id": "englishpod-dialogue-0129-012",
-      "text": "that those who have freedom will understand also its heavy responsibilities,.",
+      "text": "that those who have freedom will understand, also, its heavy responsibilities;",
       "startSec": 70.51,
       "endSec": 75.01,
       "zh": "那些拥有自由的人，也能理解自由所伴随的重大责任，"
     },
     {
       "id": "englishpod-dialogue-0129-013",
-      "text": "that all who are insensitive to the needs of others will learn charity,.",
+      "text": "that all who are insensitive to the needs of others will learn charity;",
       "startSec": 75.61,
       "endSec": 79.07,
       "zh": "所有对他人需求漠不关心的人，将学会仁爱，"
     },
     {
       "id": "englishpod-dialogue-0129-014",
-      "text": "that the scourges of poverty, disease, and ignorance will be made to disappear from the earth.",
+      "text": "that the scourges of poverty, disease and ignorance will be made to disappear from the earth,",
       "startSec": 79.67,
       "endSec": 84.37,
       "zh": "贫困、疾病和无知这些祸害将从地球上消失。"
     },
     {
       "id": "englishpod-dialogue-0129-015",
-      "text": "and that in the goodness of time, all peoples will come to live together in a peace guaranteed by the binding force of mutual respect and love.",
+      "text": "and that, in the goodness of time, all peoples will come to live together in a peace guaranteed by the binding force of mutual respect and love.",
       "startSec": 84.72,
       "endSec": 93.38,
       "zh": "并且在时间的善意中，所有民族终将在相互尊重与爱的约束力所保障的和平中共同生活。"

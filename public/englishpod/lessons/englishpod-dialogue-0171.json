@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "e203355750a4a2aafdc47cbd2c98cf098f056473d82a57a7bd976efbe1bea6cc",
   "duration": 99.318,
-  "content": "EnglishPod.com\nHello ma'am, can I help you find something?\nYes actually, I'm looking to buy a camera.\nWe've got a wide selection.\nDo you know if you'd like a point and shoot or something a little fancier?\nAre you shopping for yourself or for someone else?\nActually, I'm buying a camera for my husband.\nAh, well then I'd recommend a nice entry level digital SLR.\nYeah?\nCan I take a look at the SLRs you carry?\nSure thing, follow me.\nThis here is the Canon EOS.\nYeah, it's okay, but I'm looking for something that performs better in low light, has a better display panel and longer battery life.\nOh, the Nikon D60 is a nice option.\nYeah, but what kit lens does this camera come with?\nI don't want some bulky telephoto lens.\nAh, well, this one has the...\nLooks to me like an 18 to 55mm lens.\nPretty standard.\nThat'll do.\nNot like my husband will be stalking celebrities or anything.\nSo, um, can I interest you in any accessories?\nDo you carry polarizing filters?\nPolarizing filters?\nUm, we should.\nI'm sorry, ma'am.\nLooks like we're sold out.\nNo you're not.\nThere's some right here.\nOh well, would you look at that.\nPolarizing filters.\nThanks for your help,\nRalph.\nNo problem, ma'am.",
+  "content": "EnglishPod.com\nHello, ma'am, can I help you find something?\nYes, actually I'm looking to buy a camera.\nWe've got a wide selection\ndo you know if you'd like a point-and-shoot, or something a little fancier?\nAre you shopping for yourself or for someone else?\nActually I'm buying a camera for my husband.\nAh, well then I'd recommend a nice entry-level digital SLR.\nYeah?\nCan I take a look at the SLRs you carry?\nSure thing, follow me.\nThis here is the. The Canon Eos.\nYeah it's ok, but I'm looking for something that performs better in low light, has a better display panel, and longer battery life.\nOh, ah, um the Nikon D60 is a nice option.\nYeah, but what kit lens does this camera come with?\nI don't want some bulky telephoto lens.\nOh, well this one has the, uh.\nLooks to me like an 18-55mm lens.\nPretty standard,\nthat will do.\nNot like my husband will be stalking celebrities or anything!\nSo, ahem, can I interest you in any acc... Accessories?\nDo you carry polarizing filters?\nPolarizing filter\num we should!\nI'm sorry, ma'am.\nLooks like we're sold out.\nNo you're not!\nThere are some right here!\nOh, well, would you look at that!\nPo-la-ri-zing filters.\nThanks for your help,\nRalph!\nNo problem, ma'am.",
   "cues": [
     {
       "id": "englishpod-dialogue-0171-001",
@@ -19,28 +19,28 @@
     },
     {
       "id": "englishpod-dialogue-0171-002",
-      "text": "Hello ma'am, can I help you find something?",
+      "text": "Hello, ma'am, can I help you find something?",
       "startSec": 8.52,
       "endSec": 11.56,
       "zh": "您好，女士，需要我帮您找什么吗？"
     },
     {
       "id": "englishpod-dialogue-0171-003",
-      "text": "Yes actually, I'm looking to buy a camera.",
+      "text": "Yes, actually I'm looking to buy a camera.",
       "startSec": 11.96,
       "endSec": 14.28,
       "zh": "是的，我想买一台相机。"
     },
     {
       "id": "englishpod-dialogue-0171-004",
-      "text": "We've got a wide selection.",
+      "text": "We've got a wide selection",
       "startSec": 14.6,
       "endSec": 16.36,
       "zh": "我们有很多选择。"
     },
     {
       "id": "englishpod-dialogue-0171-005",
-      "text": "Do you know if you'd like a point and shoot or something a little fancier?",
+      "text": "do you know if you'd like a point-and-shoot, or something a little fancier?",
       "startSec": 16.54,
       "endSec": 19.98,
       "zh": "您想要傻瓜相机还是稍微高级一点的？"
@@ -54,14 +54,14 @@
     },
     {
       "id": "englishpod-dialogue-0171-007",
-      "text": "Actually, I'm buying a camera for my husband.",
+      "text": "Actually I'm buying a camera for my husband.",
       "startSec": 23.18,
       "endSec": 25.18,
       "zh": "其实，我是给我丈夫买相机。"
     },
     {
       "id": "englishpod-dialogue-0171-008",
-      "text": "Ah, well then I'd recommend a nice entry level digital SLR.",
+      "text": "Ah, well then I'd recommend a nice entry-level digital SLR.",
       "startSec": 25.6,
       "endSec": 29.56,
       "zh": "啊，那我推荐一款不错的入门级数码单反。"
@@ -89,21 +89,21 @@
     },
     {
       "id": "englishpod-dialogue-0171-012",
-      "text": "This here is the Canon EOS.",
+      "text": "This here is the. The Canon Eos.",
       "startSec": 34.88,
       "endSec": 37.02,
       "zh": "这款是佳能 EOS。"
     },
     {
       "id": "englishpod-dialogue-0171-013",
-      "text": "Yeah, it's okay, but I'm looking for something that performs better in low light, has a better display panel and longer battery life.",
+      "text": "Yeah it's ok, but I'm looking for something that performs better in low light, has a better display panel, and longer battery life.",
       "startSec": 37.12,
       "endSec": 43.28,
       "zh": "嗯，还行，但我想找一款在弱光下表现更好、显示屏更好、电池续航更长的。"
     },
     {
       "id": "englishpod-dialogue-0171-014",
-      "text": "Oh, the Nikon D60 is a nice option.",
+      "text": "Oh, ah, um the Nikon D60 is a nice option.",
       "startSec": 43.68,
       "endSec": 47.52,
       "zh": "哦，尼康 D60 是个不错的选择。"
@@ -124,42 +124,42 @@
     },
     {
       "id": "englishpod-dialogue-0171-017",
-      "text": "Ah, well, this one has the...",
+      "text": "Oh, well this one has the, uh.",
       "startSec": 53.26,
       "endSec": 55.65,
       "zh": "啊，这个配的是……"
     },
     {
       "id": "englishpod-dialogue-0171-018",
-      "text": "Looks to me like an 18 to 55mm lens.",
+      "text": "Looks to me like an 18-55mm lens.",
       "startSec": 55.68,
       "endSec": 58.54,
       "zh": "我看是 18 到 55 毫米的镜头。"
     },
     {
       "id": "englishpod-dialogue-0171-019",
-      "text": "Pretty standard.",
+      "text": "Pretty standard,",
       "startSec": 58.6,
       "endSec": 59.34,
       "zh": "很标准。"
     },
     {
       "id": "englishpod-dialogue-0171-020",
-      "text": "That'll do.",
+      "text": "that will do.",
       "startSec": 59.5,
       "endSec": 60.06,
       "zh": "那就可以了。"
     },
     {
       "id": "englishpod-dialogue-0171-021",
-      "text": "Not like my husband will be stalking celebrities or anything.",
+      "text": "Not like my husband will be stalking celebrities or anything!",
       "startSec": 60.38,
       "endSec": 63.14,
       "zh": "反正我丈夫也不会去偷拍明星什么的。"
     },
     {
       "id": "englishpod-dialogue-0171-022",
-      "text": "So, um, can I interest you in any accessories?",
+      "text": "So, ahem, can I interest you in any acc... Accessories?",
       "startSec": 64.18,
       "endSec": 68.12,
       "zh": "那么，您需要配件吗？"
@@ -173,14 +173,14 @@
     },
     {
       "id": "englishpod-dialogue-0171-024",
-      "text": "Polarizing filters?",
+      "text": "Polarizing filter",
       "startSec": 71.42,
       "endSec": 72.62,
       "zh": "偏振镜？"
     },
     {
       "id": "englishpod-dialogue-0171-025",
-      "text": "Um, we should.",
+      "text": "um we should!",
       "startSec": 73.28,
       "endSec": 74.46,
       "zh": "嗯，应该有的。"
@@ -201,28 +201,28 @@
     },
     {
       "id": "englishpod-dialogue-0171-028",
-      "text": "No you're not.",
+      "text": "No you're not!",
       "startSec": 77.98,
       "endSec": 78.66,
       "zh": "没有卖完。"
     },
     {
       "id": "englishpod-dialogue-0171-029",
-      "text": "There's some right here.",
+      "text": "There are some right here!",
       "startSec": 78.78,
       "endSec": 80.02,
       "zh": "这里就有一些。"
     },
     {
       "id": "englishpod-dialogue-0171-030",
-      "text": "Oh well, would you look at that.",
+      "text": "Oh, well, would you look at that!",
       "startSec": 80.5,
       "endSec": 82.92,
       "zh": "哦，您看。"
     },
     {
       "id": "englishpod-dialogue-0171-031",
-      "text": "Polarizing filters.",
+      "text": "Po-la-ri-zing filters.",
       "startSec": 84.4,
       "endSec": 85.84,
       "zh": "偏振镜。"
@@ -236,7 +236,7 @@
     },
     {
       "id": "englishpod-dialogue-0171-033",
-      "text": "Ralph.",
+      "text": "Ralph!",
       "startSec": 89.38,
       "endSec": 89.92,
       "zh": "拉尔夫。"

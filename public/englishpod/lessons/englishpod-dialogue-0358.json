@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "951420fed2a32700b534898cdeedcd0e4db2fd8fe90b2d457cc9a448bf42cdec",
   "duration": 34.586,
-  "content": "EnglishPod.com.\nWhy didn't you text me last night?\nWhat?\nI sent you three or four messages.\nI didn't get any of them.\nI was waiting for you to text me the address of where the party was and I never got your message.\nWhy didn't you just call?\nI hate sending SMS messages.\nWell, because I didn't have any credit on my phone.\nI used it all up this month.\nI thought you had an unlimited SMS plan.\nI do, but if I don't have any credit in my phone, it won't let me call or send messages.\nNo wonder you didn't get my texts.",
+  "content": "EnglishPod.com.\nWhy didn't you text me last night?\nWhat?\nI sent you three or four messages!\nI didn't get any of them.\nI was waiting for you to text me the address of where the party was and I never got your message.\nWhy didn't you just call?\nI hate sending SMS messages.\nWell, because I didn't have any credit on my phone.\nI used it all up this month.\nI thought you had an unlimited SMS plan?\nIdo, but if I don't have any credit in my phone, it won't let me call or send messages.\nNo wonder you didn't get my texts!",
   "cues": [
     {
       "id": "englishpod-dialogue-0358-001",
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0358-004",
-      "text": "I sent you three or four messages.",
+      "text": "I sent you three or four messages!",
       "startSec": 8.32,
       "endSec": 9.78,
       "zh": "我给你发了三四条消息。"
@@ -82,21 +82,21 @@
     },
     {
       "id": "englishpod-dialogue-0358-011",
-      "text": "I thought you had an unlimited SMS plan.",
+      "text": "I thought you had an unlimited SMS plan?",
       "startSec": 22.16,
       "endSec": 24.54,
       "zh": "我以为你有无限短信套餐。"
     },
     {
       "id": "englishpod-dialogue-0358-012",
-      "text": "I do, but if I don't have any credit in my phone, it won't let me call or send messages.",
+      "text": "Ido, but if I don't have any credit in my phone, it won't let me call or send messages.",
       "startSec": 24.72,
       "endSec": 28.34,
       "zh": "我有，但如果手机里没有话费，就不能打电话或发短信。"
     },
     {
       "id": "englishpod-dialogue-0358-013",
-      "text": "No wonder you didn't get my texts.",
+      "text": "No wonder you didn't get my texts!",
       "startSec": 28.5,
       "endSec": 30.24,
       "zh": "难怪你没收到我的短信。"

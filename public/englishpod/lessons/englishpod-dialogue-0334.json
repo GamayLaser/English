@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "23026fa78346ba01bf56a24757bca551e9789ef23cf9aefdb28d5c7faae03c45",
   "duration": 52.637,
-  "content": "EnglishPod.com Hi\nladies, thanks for picking me up.\nIt's awful weather out there.\nAbsolutely.\nIt's been raining for hours.\nHow are you Melissa?\nAre you okay?\nI'm great thanks Mr. Campbell.\nDo you have any business trips plans in Mr. Campbell?\nOf course, I'm always traveling.\nI'll leave for London next Monday and then I'll fly to Boston from there.\nIt's going to be a busy month.\nHow about you Michelle?\nDo you have any vacation plans?\nYes, Mike and I will travel to Beijing to see my experience for the Spring Festival and hopefully next year we will visit London.\nI hear it's a wonderful city.\nI couldn't agree more.\nLondon is really fantastic.\nIt's my favorite city.\nI'm sure you'll have a great time.",
+  "content": "EnglishPod.com Hi\nladies. Thanks for picking me up.\nIt's awful weather out there!\nAbsolutely.\nIt's been raining for hours. Mr. Campbell:\nHow are you Melissa?\nAre you okay? Melissa:\nI'm great thanks, Mr. Campbell.\nDo you have any business trips planned soon Mr. Campbell? Mr. Campbell:\nOf course. I'm always traveling!\nI will leave for London next Monday, and then I'll fly to Boston from there.\nIt's going to be a busy month.\nHow about you Michelle?\nDo you have any vacation plans?\nYes. Mike and I will travel to Beijing to see Mikes parents for Spring festival, and hopefully next year we will visit London.\nI hear it's a wonderful city. Mr. Campbell:\nI couldn't agree more.\nLondon is really fantastic.\nIt's my favorite city.\nI'm sure you'll have a great time.",
   "cues": [
     {
       "id": "englishpod-dialogue-0334-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0334-002",
-      "text": "ladies, thanks for picking me up.",
+      "text": "ladies. Thanks for picking me up.",
       "startSec": 9.66,
       "endSec": 11.23,
       "zh": "女士们，谢谢你们来接我。"
     },
     {
       "id": "englishpod-dialogue-0334-003",
-      "text": "It's awful weather out there.",
+      "text": "It's awful weather out there!",
       "startSec": 11.26,
       "endSec": 12.62,
       "zh": "外面天气真糟糕。"
@@ -40,7 +40,7 @@
     },
     {
       "id": "englishpod-dialogue-0334-005",
-      "text": "It's been raining for hours.",
+      "text": "It's been raining for hours. Mr. Campbell:",
       "startSec": 14.94,
       "endSec": 16.42,
       "zh": "雨已经下了好几个小时了。"
@@ -54,35 +54,35 @@
     },
     {
       "id": "englishpod-dialogue-0334-007",
-      "text": "Are you okay?",
+      "text": "Are you okay? Melissa:",
       "startSec": 18.04,
       "endSec": 18.6,
       "zh": "你还好吗？"
     },
     {
       "id": "englishpod-dialogue-0334-008",
-      "text": "I'm great thanks Mr. Campbell.",
+      "text": "I'm great thanks, Mr. Campbell.",
       "startSec": 19.02,
       "endSec": 20.54,
       "zh": "我很好，谢谢，坎贝尔先生。"
     },
     {
       "id": "englishpod-dialogue-0334-009",
-      "text": "Do you have any business trips plans in Mr. Campbell?",
+      "text": "Do you have any business trips planned soon Mr. Campbell? Mr. Campbell:",
       "startSec": 20.96,
       "endSec": 23.4,
       "zh": "坎贝尔先生，您有出差计划吗？"
     },
     {
       "id": "englishpod-dialogue-0334-010",
-      "text": "Of course, I'm always traveling.",
+      "text": "Of course. I'm always traveling!",
       "startSec": 23.74,
       "endSec": 25.22,
       "zh": "当然，我总是在出差。"
     },
     {
       "id": "englishpod-dialogue-0334-011",
-      "text": "I'll leave for London next Monday and then I'll fly to Boston from there.",
+      "text": "I will leave for London next Monday, and then I'll fly to Boston from there.",
       "startSec": 25.5,
       "endSec": 28.64,
       "zh": "我下周一去伦敦，然后从那里飞波士顿。"
@@ -110,14 +110,14 @@
     },
     {
       "id": "englishpod-dialogue-0334-015",
-      "text": "Yes, Mike and I will travel to Beijing to see my experience for the Spring Festival and hopefully next year we will visit London.",
+      "text": "Yes. Mike and I will travel to Beijing to see Mikes parents for Spring festival, and hopefully next year we will visit London.",
       "startSec": 33.87,
       "endSec": 40.63,
       "zh": "有的，迈克和我打算去北京过春节，希望明年我们能去伦敦。"
     },
     {
       "id": "englishpod-dialogue-0334-016",
-      "text": "I hear it's a wonderful city.",
+      "text": "I hear it's a wonderful city. Mr. Campbell:",
       "startSec": 40.93,
       "endSec": 42.27,
       "zh": "我听说那是个很棒的城市。"

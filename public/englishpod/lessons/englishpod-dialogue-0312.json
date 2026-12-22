@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "bc64d3896aacd1fe307724d51ce2bd173c822b0cc15935e3358f4533943d60c0",
   "duration": 47.36,
-  "content": "EnglishPod.com.\nWhat can I get you?\nI'll have a Cosmo, please.\nDude, you can't order a Cosmo.\nThat's a lady's drink.\nYou're embarrassing me.\nWhat are you talking about?\nIt's a good drink.\nIt's too soft.\nOrder something with a little more kick to it.\nFine.\nI'll have a sex on the beach.\nYou have got to be kidding me.\nCome on, it's delicious, especially when served with a pineapple or a coconut.\nForget it.\nI'm ordering for you.\nI'll have a Scotch on the rocks and my friend here will have a Manhattan.\nPut it on my tab.\nHere.\nNow this is a real drink.\nThat's strong.\nThis is going to get me wasted.\nThat's the idea.",
+  "content": "EnglishPod.com.\nWhat Can I get you?\nI'll have a Cosmo please.\nDude! You can't order a Cosmo!\nThat's a ladies drink,\nyou're embarrasing me!\nWhat are you talking about?\nIt's a good drink!\nIt's too soft!\nOrder something with a little more kick to it!\nFine!\nI'll have a sex on the beach.\nYou have to be kidding me!\nCome on! It's delicious! Especially when served in a pineapple or coconut.\nForget it,\nI'm ordering for you.\nI'll have a Scotch on the rocks and my friend here will have a Manhattan.\nPut it on my tab.\nHere\nnow this is a real drink!\nThat's strong!\nThis is going to get me wasted!\nThat's the idea!",
   "cues": [
     {
       "id": "englishpod-dialogue-0312-001",
@@ -19,35 +19,35 @@
     },
     {
       "id": "englishpod-dialogue-0312-002",
-      "text": "What can I get you?",
+      "text": "What Can I get you?",
       "startSec": 6.8,
       "endSec": 7.98,
       "zh": "您想喝点什么？"
     },
     {
       "id": "englishpod-dialogue-0312-003",
-      "text": "I'll have a Cosmo, please.",
+      "text": "I'll have a Cosmo please.",
       "startSec": 8.26,
       "endSec": 9.38,
       "zh": "请给我来一杯大都会。"
     },
     {
       "id": "englishpod-dialogue-0312-004",
-      "text": "Dude, you can't order a Cosmo.",
+      "text": "Dude! You can't order a Cosmo!",
       "startSec": 9.58,
       "endSec": 11.66,
       "zh": "哥们儿，你不能点大都会。"
     },
     {
       "id": "englishpod-dialogue-0312-005",
-      "text": "That's a lady's drink.",
+      "text": "That's a ladies drink,",
       "startSec": 11.74,
       "endSec": 12.88,
       "zh": "那是女士喝的酒。"
     },
     {
       "id": "englishpod-dialogue-0312-006",
-      "text": "You're embarrassing me.",
+      "text": "you're embarrasing me!",
       "startSec": 13.02,
       "endSec": 13.96,
       "zh": "你让我很尴尬。"
@@ -61,28 +61,28 @@
     },
     {
       "id": "englishpod-dialogue-0312-008",
-      "text": "It's a good drink.",
+      "text": "It's a good drink!",
       "startSec": 15.5,
       "endSec": 16.24,
       "zh": "这酒挺好的。"
     },
     {
       "id": "englishpod-dialogue-0312-009",
-      "text": "It's too soft.",
+      "text": "It's too soft!",
       "startSec": 16.42,
       "endSec": 17.54,
       "zh": "太柔和了。"
     },
     {
       "id": "englishpod-dialogue-0312-010",
-      "text": "Order something with a little more kick to it.",
+      "text": "Order something with a little more kick to it!",
       "startSec": 17.94,
       "endSec": 20.04,
       "zh": "点个劲儿大点的。"
     },
     {
       "id": "englishpod-dialogue-0312-011",
-      "text": "Fine.",
+      "text": "Fine!",
       "startSec": 20.16,
       "endSec": 20.6,
       "zh": "好吧。"
@@ -96,21 +96,21 @@
     },
     {
       "id": "englishpod-dialogue-0312-013",
-      "text": "You have got to be kidding me.",
+      "text": "You have to be kidding me!",
       "startSec": 22.22,
       "endSec": 23.74,
       "zh": "你是在逗我吧。"
     },
     {
       "id": "englishpod-dialogue-0312-014",
-      "text": "Come on, it's delicious, especially when served with a pineapple or a coconut.",
+      "text": "Come on! It's delicious! Especially when served in a pineapple or coconut.",
       "startSec": 24.02,
       "endSec": 28.28,
       "zh": "拜托，这酒很好喝，尤其是配菠萝或椰子的时候。"
     },
     {
       "id": "englishpod-dialogue-0312-015",
-      "text": "Forget it.",
+      "text": "Forget it,",
       "startSec": 28.4,
       "endSec": 29.06,
       "zh": "算了。"
@@ -138,35 +138,35 @@
     },
     {
       "id": "englishpod-dialogue-0312-019",
-      "text": "Here.",
+      "text": "Here",
       "startSec": 35.87,
       "endSec": 36.41,
       "zh": "给。"
     },
     {
       "id": "englishpod-dialogue-0312-020",
-      "text": "Now this is a real drink.",
+      "text": "now this is a real drink!",
       "startSec": 36.73,
       "endSec": 38.27,
       "zh": "这才是真正的酒。"
     },
     {
       "id": "englishpod-dialogue-0312-021",
-      "text": "That's strong.",
+      "text": "That's strong!",
       "startSec": 38.73,
       "endSec": 39.81,
       "zh": "这酒真烈。"
     },
     {
       "id": "englishpod-dialogue-0312-022",
-      "text": "This is going to get me wasted.",
+      "text": "This is going to get me wasted!",
       "startSec": 39.91,
       "endSec": 41.29,
       "zh": "这酒会让我喝醉的。"
     },
     {
       "id": "englishpod-dialogue-0312-023",
-      "text": "That's the idea.",
+      "text": "That's the idea!",
       "startSec": 41.47,
       "endSec": 42.45,
       "zh": "就是这个意思。"

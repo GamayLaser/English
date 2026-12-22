@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "859d2c48e4a5a1387a41e94cc709667883fcf39e6de60177e32b294f2d3e2a35",
   "duration": 56.372,
-  "content": "EnglishPod.com.\nDo you know what time it is?\nUm, ten.\nGet in this door young man.\nIt's midnight.\nYou are two hours past curfew.\nI know, but it wasn't my fault.\nI told Jennifer she had to drop me off before ten, but she wouldn't leave the party.\nI don't care.\nYou are grounded for life, mister.\nMom, that is so unfair.\nYou know the rules and you broke them.\nNo allowance and no TV for a week.\nI usually never ground you, but this time I have to put my foot down.\nWhat?\nFor being a couple of hours late?\nYou have to be kidding.\nI don't want to hear it.\nNow go to your room.",
+  "content": "EnglishPod.com.\nDo you know what time it is?\nUm. Ten?\nGet in this door young man.\nIt's midnight,\nyou are two hours past curfew.\nI know, but it wasn't my fault!\nI told Jennifer she had to drop me off before ten, but she wouldn't leave the party!\nI don't care!\nYou are grounded for life mister!\nMom! That is so unfair!\nYou know the rules and you broke them.\nNo allowance and no TV for a week.\nI usually never ground you but this time I have to put my foot down!\nWhat!\nFor being a couple of hours late?\nYou have to be kidding!\nI don't want to hear it!\nNow go to your room!",
   "cues": [
     {
       "id": "englishpod-dialogue-0258-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0258-003",
-      "text": "Um, ten.",
+      "text": "Um. Ten?",
       "startSec": 14.84,
       "endSec": 16.14,
       "zh": "呃，十点。"
@@ -40,49 +40,49 @@
     },
     {
       "id": "englishpod-dialogue-0258-005",
-      "text": "It's midnight.",
+      "text": "It's midnight,",
       "startSec": 18.24,
       "endSec": 19.02,
       "zh": "现在都半夜了。"
     },
     {
       "id": "englishpod-dialogue-0258-006",
-      "text": "You are two hours past curfew.",
+      "text": "you are two hours past curfew.",
       "startSec": 19.42,
       "endSec": 21.44,
       "zh": "你比宵禁时间晚了两个小时。"
     },
     {
       "id": "englishpod-dialogue-0258-007",
-      "text": "I know, but it wasn't my fault.",
+      "text": "I know, but it wasn't my fault!",
       "startSec": 21.64,
       "endSec": 23.42,
       "zh": "我知道，但这不能怪我。"
     },
     {
       "id": "englishpod-dialogue-0258-008",
-      "text": "I told Jennifer she had to drop me off before ten, but she wouldn't leave the party.",
+      "text": "I told Jennifer she had to drop me off before ten, but she wouldn't leave the party!",
       "startSec": 23.56,
       "endSec": 27.48,
       "zh": "我跟詹妮弗说了她得在十点前送我回来，可她就是不肯离开派对。"
     },
     {
       "id": "englishpod-dialogue-0258-009",
-      "text": "I don't care.",
+      "text": "I don't care!",
       "startSec": 27.64,
       "endSec": 28.54,
       "zh": "我不管。"
     },
     {
       "id": "englishpod-dialogue-0258-010",
-      "text": "You are grounded for life, mister.",
+      "text": "You are grounded for life mister!",
       "startSec": 28.9,
       "endSec": 30.92,
       "zh": "你这辈子都别想出门了，小子。"
     },
     {
       "id": "englishpod-dialogue-0258-011",
-      "text": "Mom, that is so unfair.",
+      "text": "Mom! That is so unfair!",
       "startSec": 31.38,
       "endSec": 33.28,
       "zh": "妈，这也太不公平了。"
@@ -103,14 +103,14 @@
     },
     {
       "id": "englishpod-dialogue-0258-014",
-      "text": "I usually never ground you, but this time I have to put my foot down.",
+      "text": "I usually never ground you but this time I have to put my foot down!",
       "startSec": 39.28,
       "endSec": 43.68,
       "zh": "我一般从不罚你禁足，但这次我必须坚持到底。"
     },
     {
       "id": "englishpod-dialogue-0258-015",
-      "text": "What?",
+      "text": "What!",
       "startSec": 43.86,
       "endSec": 44.44,
       "zh": "什么？"
@@ -124,21 +124,21 @@
     },
     {
       "id": "englishpod-dialogue-0258-017",
-      "text": "You have to be kidding.",
+      "text": "You have to be kidding!",
       "startSec": 47.04,
       "endSec": 48.36,
       "zh": "你肯定是在开玩笑。"
     },
     {
       "id": "englishpod-dialogue-0258-018",
-      "text": "I don't want to hear it.",
+      "text": "I don't want to hear it!",
       "startSec": 48.76,
       "endSec": 49.92,
       "zh": "我不想听。"
     },
     {
       "id": "englishpod-dialogue-0258-019",
-      "text": "Now go to your room.",
+      "text": "Now go to your room!",
       "startSec": 50.1,
       "endSec": 51.12,
       "zh": "现在回你房间去。"

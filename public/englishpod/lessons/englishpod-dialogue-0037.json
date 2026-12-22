@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "4e937c2290ae180982b4f6b4786d0883e8b0071dc7027e4fc71f80bbff058e2a",
   "duration": 87.51,
-  "content": "EnglishPod.com\nI'm so excited about Chinese New Year.\nWhen do I get to visit Grandma?\nGrandma makes the best dumplings in the world.\nHa ha, right.\nSounds to me like you are more excited about dumplings than seeing your grandma.\nOf course I miss Grandma too.\nI bet she's going to teach me how to play mahjong.\nHey, Dad, are you going to buy me firecrackers this year?\nWe're going to have the best fireworks.\nI'm really looking forward to lighting them.\nSon, firecrackers aren't toys.\nThey are dangerous.\nNo, fireworks are awesome.\nWow, don't you remember?\nLast year when I set up the firecrackers, you covered both your ears and hid behind your mother.\nDad, I was scared because I saw a bug.\nThat's all.\nReally?\nOh, and I can't wait to watch the dragon dance.\nDad, can I sit on your shoulders this time?\nHey, I offered last year.\nWell, I...\nAnyways, I was just thinking of the red envelopes.\nI want to make a list of all the things I'm gonna buy with my red envelope money.\nI can't wait.\nI'm gonna have so much money.\nMom, can I get a pen and a piece of paper?\nI want a new transformer.\nNo, two transformers.\nI'm a surprise.\nWheeljack.\nI'll get a PSP game.\nHa ha ha.\nYou",
+  "content": "EnglishPod.com\nI'm so excited about Chinese New Year!\nWhen do I get to visit Grandma?\nGrandma makes the best dumplings in the world!\nHa ha, right.\nSounds to me like you're more excited about the dumplings than seeing your Grandma.\nOf course I miss Grandma, too.\nI bet she's gonna teach me how to play Mahjong!\nHey, Dad, are you going to buy me firecrackers this year?\nWe're going to have the best fireworks!\nI'm really looking forward to lighting them!\nSon, firecrackers aren't toys;\nthey're dangerous!\nNo, fireworks are awesome!\nWhoa, don't you remember?\nLast year when I set off the firecrackers, you covered both your ears and hid behind your mother?\nDad! I was scared because... because I saw a bug.\nThat's all. Hahaha...\nReally?\nOh, and I can't wait to watch the dragon dance!\nDad, can I sit on your shoulders this time?\nHey, I offered last year...\nWell, I...\nAnyways, I was just thinking of the red envelopes.\nI wanna make a list of all the things I'm gonna buy with my red envelope money!\nI can't wait!\nI'm gonna have so much money!\nMom, can I get a pen and a piece of paper?\nI want a new transformer,\nno, two transformers... the\nI'm a surprise.\nWheeljack?\nI'll get a PSP game,\nHa ha ha.\nYou",
   "cues": [
     {
       "id": "englishpod-dialogue-0037-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0037-002",
-      "text": "I'm so excited about Chinese New Year.",
+      "text": "I'm so excited about Chinese New Year!",
       "startSec": 7.82,
       "endSec": 10.72,
       "zh": "我对中国新年特别兴奋。"
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0037-004",
-      "text": "Grandma makes the best dumplings in the world.",
+      "text": "Grandma makes the best dumplings in the world!",
       "startSec": 12.82,
       "endSec": 14.8,
       "zh": "奶奶做的饺子是世界上最好吃的。"
@@ -47,21 +47,21 @@
     },
     {
       "id": "englishpod-dialogue-0037-006",
-      "text": "Sounds to me like you are more excited about dumplings than seeing your grandma.",
+      "text": "Sounds to me like you're more excited about the dumplings than seeing your Grandma.",
       "startSec": 16.62,
       "endSec": 20.36,
       "zh": "听起来你更兴奋的是饺子，而不是见奶奶。"
     },
     {
       "id": "englishpod-dialogue-0037-007",
-      "text": "Of course I miss Grandma too.",
+      "text": "Of course I miss Grandma, too.",
       "startSec": 20.9,
       "endSec": 22.38,
       "zh": "我当然也想奶奶。"
     },
     {
       "id": "englishpod-dialogue-0037-008",
-      "text": "I bet she's going to teach me how to play mahjong.",
+      "text": "I bet she's gonna teach me how to play Mahjong!",
       "startSec": 22.74,
       "endSec": 24.6,
       "zh": "我打赌她会教我打麻将。"
@@ -75,63 +75,63 @@
     },
     {
       "id": "englishpod-dialogue-0037-010",
-      "text": "We're going to have the best fireworks.",
+      "text": "We're going to have the best fireworks!",
       "startSec": 28.06,
       "endSec": 29.23,
       "zh": "我们要放最棒的烟花。"
     },
     {
       "id": "englishpod-dialogue-0037-011",
-      "text": "I'm really looking forward to lighting them.",
+      "text": "I'm really looking forward to lighting them!",
       "startSec": 29.26,
       "endSec": 31.42,
       "zh": "我真的很期待点燃它们。"
     },
     {
       "id": "englishpod-dialogue-0037-012",
-      "text": "Son, firecrackers aren't toys.",
+      "text": "Son, firecrackers aren't toys;",
       "startSec": 31.88,
       "endSec": 34.24,
       "zh": "儿子，鞭炮不是玩具。"
     },
     {
       "id": "englishpod-dialogue-0037-013",
-      "text": "They are dangerous.",
+      "text": "they're dangerous!",
       "startSec": 34.62,
       "endSec": 35.38,
       "zh": "它们很危险。"
     },
     {
       "id": "englishpod-dialogue-0037-014",
-      "text": "No, fireworks are awesome.",
+      "text": "No, fireworks are awesome!",
       "startSec": 36.0,
       "endSec": 37.78,
       "zh": "不，烟花超棒的。"
     },
     {
       "id": "englishpod-dialogue-0037-015",
-      "text": "Wow, don't you remember?",
+      "text": "Whoa, don't you remember?",
       "startSec": 38.3,
       "endSec": 40.12,
       "zh": "哇，你不记得了吗？"
     },
     {
       "id": "englishpod-dialogue-0037-016",
-      "text": "Last year when I set up the firecrackers, you covered both your ears and hid behind your mother.",
+      "text": "Last year when I set off the firecrackers, you covered both your ears and hid behind your mother?",
       "startSec": 40.64,
       "endSec": 46.12,
       "zh": "去年我放鞭炮的时候，你捂住两只耳朵，躲在你妈妈身后。"
     },
     {
       "id": "englishpod-dialogue-0037-017",
-      "text": "Dad, I was scared because I saw a bug.",
+      "text": "Dad! I was scared because... because I saw a bug.",
       "startSec": 46.68,
       "endSec": 49.26,
       "zh": "爸爸，我害怕是因为我看到了一只虫子。"
     },
     {
       "id": "englishpod-dialogue-0037-018",
-      "text": "That's all.",
+      "text": "That's all. Hahaha...",
       "startSec": 49.46,
       "endSec": 49.84,
       "zh": "就是这样。"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0037-020",
-      "text": "Oh, and I can't wait to watch the dragon dance.",
+      "text": "Oh, and I can't wait to watch the dragon dance!",
       "startSec": 51.94,
       "endSec": 54.62,
       "zh": "哦，我迫不及待想看舞龙。"
@@ -159,7 +159,7 @@
     },
     {
       "id": "englishpod-dialogue-0037-022",
-      "text": "Hey, I offered last year.",
+      "text": "Hey, I offered last year...",
       "startSec": 57.04,
       "endSec": 58.82,
       "zh": "嘿，我去年就提过。"
@@ -180,21 +180,21 @@
     },
     {
       "id": "englishpod-dialogue-0037-025",
-      "text": "I want to make a list of all the things I'm gonna buy with my red envelope money.",
+      "text": "I wanna make a list of all the things I'm gonna buy with my red envelope money!",
       "startSec": 62.64,
       "endSec": 65.58,
       "zh": "我想列个清单，写上我要用红包钱买的所有东西。"
     },
     {
       "id": "englishpod-dialogue-0037-026",
-      "text": "I can't wait.",
+      "text": "I can't wait!",
       "startSec": 65.84,
       "endSec": 66.5,
       "zh": "我等不及了。"
     },
     {
       "id": "englishpod-dialogue-0037-027",
-      "text": "I'm gonna have so much money.",
+      "text": "I'm gonna have so much money!",
       "startSec": 66.8,
       "endSec": 68.0,
       "zh": "我会有好多钱。"
@@ -208,14 +208,14 @@
     },
     {
       "id": "englishpod-dialogue-0037-029",
-      "text": "I want a new transformer.",
+      "text": "I want a new transformer,",
       "startSec": 70.92,
       "endSec": 71.98,
       "zh": "我想要一个新的变形金刚。"
     },
     {
       "id": "englishpod-dialogue-0037-030",
-      "text": "No, two transformers.",
+      "text": "no, two transformers... the",
       "startSec": 72.12,
       "endSec": 73.16,
       "zh": "不，两个变形金刚。"
@@ -229,14 +229,14 @@
     },
     {
       "id": "englishpod-dialogue-0037-032",
-      "text": "Wheeljack.",
+      "text": "Wheeljack?",
       "startSec": 74.3,
       "endSec": 74.74,
       "zh": "千斤顶。"
     },
     {
       "id": "englishpod-dialogue-0037-033",
-      "text": "I'll get a PSP game.",
+      "text": "I'll get a PSP game,",
       "startSec": 75.0,
       "endSec": 75.98,
       "zh": "我要买一个 PSP 游戏。"

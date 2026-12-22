@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "6fc943dc42952ec89e80ae4d9bdcbb26552958d787704ad8cef91f260d1d5386",
   "duration": 40.725,
-  "content": "Hey man, what do you have on tap?\nHeineken and Budweiser.\nWe have a two for one happy hour special.\nCool.\nGive me a pint of Heineken and half a pint of Bud.\nOkay.\nPint of Heineken, half a pint of Bud for table six.\nWhat about some appetizers?\nSure.\nLet's have some nachos and mozzarella sticks.\nOkay.\nThat'll be 80 bucks.\nWhat?",
+  "content": "Hey man, what do you have on tap?\nHeineken and Budweiser.\nWe have a two-for-one happy hour special.\nCool,\ngimme a pint of Heineken and half a pint of Bud.\nOkay... A\npint of Heineken and and half a pint of bud for table six! And\nwhat about some appetizers?\nSure!\nLet's have some nachos and mozzarella sticks.\nOkay.\nThat'll be 80 bucks. Wait...\nWhat!",
   "cues": [
     {
       "id": "englishpod-dialogue-0071-001",
@@ -26,49 +26,49 @@
     },
     {
       "id": "englishpod-dialogue-0071-003",
-      "text": "We have a two for one happy hour special.",
+      "text": "We have a two-for-one happy hour special.",
       "startSec": 14.3,
       "endSec": 16.02,
       "zh": "我们有欢乐时光买一送一特惠。"
     },
     {
       "id": "englishpod-dialogue-0071-004",
-      "text": "Cool.",
+      "text": "Cool,",
       "startSec": 16.66,
       "endSec": 17.02,
       "zh": "酷。"
     },
     {
       "id": "englishpod-dialogue-0071-005",
-      "text": "Give me a pint of Heineken and half a pint of Bud.",
+      "text": "gimme a pint of Heineken and half a pint of Bud.",
       "startSec": 17.36,
       "endSec": 19.6,
       "zh": "给我一品脱喜力和半品脱百威。"
     },
     {
       "id": "englishpod-dialogue-0071-006",
-      "text": "Okay.",
+      "text": "Okay... A",
       "startSec": 20.02,
       "endSec": 20.52,
       "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0071-007",
-      "text": "Pint of Heineken, half a pint of Bud for table six.",
+      "text": "pint of Heineken and and half a pint of bud for table six! And",
       "startSec": 21.48,
       "endSec": 23.5,
       "zh": "六号桌，一品脱喜力，半品脱百威。"
     },
     {
       "id": "englishpod-dialogue-0071-008",
-      "text": "What about some appetizers?",
+      "text": "what about some appetizers?",
       "startSec": 24.56,
       "endSec": 25.64,
       "zh": "来点开胃菜怎么样？"
     },
     {
       "id": "englishpod-dialogue-0071-009",
-      "text": "Sure.",
+      "text": "Sure!",
       "startSec": 26.9,
       "endSec": 27.28,
       "zh": "当然。"
@@ -89,14 +89,14 @@
     },
     {
       "id": "englishpod-dialogue-0071-012",
-      "text": "That'll be 80 bucks.",
+      "text": "That'll be 80 bucks. Wait...",
       "startSec": 32.24,
       "endSec": 33.16,
       "zh": "一共80美元。"
     },
     {
       "id": "englishpod-dialogue-0071-013",
-      "text": "What?",
+      "text": "What!",
       "startSec": 33.5,
       "endSec": 33.88,
       "zh": "什么？"

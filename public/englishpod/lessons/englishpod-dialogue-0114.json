@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "25e6573978de1ead1d1910e209a396dc16aefae7cfbe3fa567e63e671389ffc1",
   "duration": 68.284,
-  "content": "EnglishPod.com.\nJim, what's up man?\nCharlie, is that your ride?\nIt's butt ugly dude.\nDon't be an airhead!\nThis is a 1969 Chevy Impala.\nI just need to fix it up a bit.\nIn a couple of months this baby is gonna be wicked.\nNot even!\nCheck it out!\nNow that's a fresh ride.\nToo bad the driver's a major dweeb.\nAnyone can have a car like that if their daddy's loaded like his.\nHe's coming this way, be cool.\nHey guys, what do you think of my automobile?\nIsn't it bad to the bone?\nWord!\nThe ladies are gonna be lining up to get with you when they see you driving around in that car.\nYou really think so?\nFor sure!\nAwesome!\nPsych!\nYou totally fell for it!\nYou're a real scumbag, Charlie.\nWhen I do the nasty with the prom queen, we'll see who has the last laugh.\nDude, don't have a cow!",
+  "content": "EnglishPod.com.\nJim! What's up man!\nCharlie! Is that your ride?\nIt's butt ugly, dude!\nDon't be a airhead!\nThis is a nineteen sixty-nine Chevy Impala!\nI just need to fix it up a bit.\nIn a couple of months, this baby is gonna be wicked!\nNot even!\nCheck it out!\nNow that's a fresh ride! A:\nToo bad the driver is a major dweeb.\nAnyone can have a car like that if their daddy is loaded like his. B:\nHe's coming this way, be cool.\nHey guys! What do you think of my automobile?\nIsn't it bad to the bone?\nWord!\nThe ladies are gonna be lining up to get with you when they see you driving around in that car.\nYou really think so?\nFor sure! C:\nAwesome!\nPsych!\nYou totally fell for it.\nYou are a real scumbag, Charlie.\nWhen I do the nasty with the prom queen, we'll see who has the last laugh.\nDude, don't have a cow!",
   "cues": [
     {
       "id": "englishpod-dialogue-0114-001",
@@ -19,35 +19,35 @@
     },
     {
       "id": "englishpod-dialogue-0114-002",
-      "text": "Jim, what's up man?",
+      "text": "Jim! What's up man!",
       "startSec": 8.84,
       "endSec": 10.44,
       "zh": "吉姆，哥们儿，怎么了？"
     },
     {
       "id": "englishpod-dialogue-0114-003",
-      "text": "Charlie, is that your ride?",
+      "text": "Charlie! Is that your ride?",
       "startSec": 10.64,
       "endSec": 12.76,
       "zh": "查理，那是你的车吗？"
     },
     {
       "id": "englishpod-dialogue-0114-004",
-      "text": "It's butt ugly dude.",
+      "text": "It's butt ugly, dude!",
       "startSec": 13.16,
       "endSec": 14.72,
       "zh": "老兄，它丑爆了。"
     },
     {
       "id": "englishpod-dialogue-0114-005",
-      "text": "Don't be an airhead!",
+      "text": "Don't be a airhead!",
       "startSec": 15.72,
       "endSec": 17.16,
       "zh": "别傻了！"
     },
     {
       "id": "englishpod-dialogue-0114-006",
-      "text": "This is a 1969 Chevy Impala.",
+      "text": "This is a nineteen sixty-nine Chevy Impala!",
       "startSec": 17.36,
       "endSec": 19.86,
       "zh": "这是一辆1969年的雪佛兰英帕拉。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0114-008",
-      "text": "In a couple of months this baby is gonna be wicked.",
+      "text": "In a couple of months, this baby is gonna be wicked!",
       "startSec": 21.96,
       "endSec": 24.16,
       "zh": "再过几个月，这宝贝就会酷毙了。"
@@ -82,21 +82,21 @@
     },
     {
       "id": "englishpod-dialogue-0114-011",
-      "text": "Now that's a fresh ride.",
+      "text": "Now that's a fresh ride! A:",
       "startSec": 26.98,
       "endSec": 28.74,
       "zh": "那才叫靓车。"
     },
     {
       "id": "englishpod-dialogue-0114-012",
-      "text": "Too bad the driver's a major dweeb.",
+      "text": "Too bad the driver is a major dweeb.",
       "startSec": 29.06,
       "endSec": 31.28,
       "zh": "可惜司机是个大呆瓜。"
     },
     {
       "id": "englishpod-dialogue-0114-013",
-      "text": "Anyone can have a car like that if their daddy's loaded like his.",
+      "text": "Anyone can have a car like that if their daddy is loaded like his. B:",
       "startSec": 31.62,
       "endSec": 34.18,
       "zh": "谁都能有那样的车，只要他老爸像他老爸一样有钱。"
@@ -110,7 +110,7 @@
     },
     {
       "id": "englishpod-dialogue-0114-015",
-      "text": "Hey guys, what do you think of my automobile?",
+      "text": "Hey guys! What do you think of my automobile?",
       "startSec": 40.54,
       "endSec": 42.86,
       "zh": "嘿，伙计们，你们觉得我的车怎么样？"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0114-020",
-      "text": "For sure!",
+      "text": "For sure! C:",
       "startSec": 51.3,
       "endSec": 51.96,
       "zh": "当然！"
@@ -166,14 +166,14 @@
     },
     {
       "id": "englishpod-dialogue-0114-023",
-      "text": "You totally fell for it!",
+      "text": "You totally fell for it.",
       "startSec": 54.6,
       "endSec": 56.1,
       "zh": "你完全上当了！"
     },
     {
       "id": "englishpod-dialogue-0114-024",
-      "text": "You're a real scumbag, Charlie.",
+      "text": "You are a real scumbag, Charlie.",
       "startSec": 56.3,
       "endSec": 57.8,
       "zh": "查理，你真是个混蛋。"

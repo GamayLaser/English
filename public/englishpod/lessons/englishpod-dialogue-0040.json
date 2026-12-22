@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "3269e18768c55cc632d03f26a33f9386467bdacb118431964909e25103718275",
   "duration": 61.44,
-  "content": "EnglishPod.com\nUm,\nsorry to bother you.\nMy name is Rachel.\nI'm new here.\nCan I ask you for a favor?\nHi Rachel, welcome on board.\nI'm afraid I can't help you right now.\nI'm getting ready for a very important meeting.\nExcuse me, but can I bother you for a second?\nYou know what?\nI'd love to help you, but I'm about to meet an important client.\nDo you want to ask Shawn instead?\nCan you sit right over there?\nSorry to interrupt you, Shawn.\nCould you do me a quick favor?\nActually, I'm working on a document that's due in a couple of minutes.\nI really can't talk right now.\nSorry about that.\nGeez!\nI just want to know where the bathroom is!\nWhat's wrong with you people?",
+  "content": "EnglishPod.com\nUm,\nsorry to bother you, um...\nMy name is Rachel.\nI'm new here.\nCan I ask you a favor?\nHi Rachel, welcome on board.\nI'm afraid I can't help you right now.\nI'm getting ready for a very important meeting.\nExcuse me, but can I bother you for a sec?\nYou know what,\nI'd love to help you, but I'm about to meet an important client.\nDo you wanna try Sean instead?\nHe sits right over there.\nSorry to interrupt you Sean,\ncould you do me a quick favor?\nActually, I' m working on a document that is due in a couple minutes.\nI really can't talk to you right now.\nSorry about that.\nGeeze!\nI just want to know where the bathroom is!\nWhat's wrong with you people!",
   "cues": [
     {
       "id": "englishpod-dialogue-0040-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0040-003",
-      "text": "sorry to bother you.",
+      "text": "sorry to bother you, um...",
       "startSec": 9.08,
       "endSec": 10.34,
       "zh": "抱歉打扰你。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0040-006",
-      "text": "Can I ask you for a favor?",
+      "text": "Can I ask you a favor?",
       "startSec": 13.36,
       "endSec": 14.82,
       "zh": "能请你帮个忙吗？"
@@ -75,14 +75,14 @@
     },
     {
       "id": "englishpod-dialogue-0040-010",
-      "text": "Excuse me, but can I bother you for a second?",
+      "text": "Excuse me, but can I bother you for a sec?",
       "startSec": 20.64,
       "endSec": 23.04,
       "zh": "不好意思，能打扰你一下吗？"
     },
     {
       "id": "englishpod-dialogue-0040-011",
-      "text": "You know what?",
+      "text": "You know what,",
       "startSec": 23.58,
       "endSec": 24.36,
       "zh": "这样吧，"
@@ -96,42 +96,42 @@
     },
     {
       "id": "englishpod-dialogue-0040-013",
-      "text": "Do you want to ask Shawn instead?",
+      "text": "Do you wanna try Sean instead?",
       "startSec": 27.22,
       "endSec": 29.06,
       "zh": "你要不要改问肖恩？"
     },
     {
       "id": "englishpod-dialogue-0040-014",
-      "text": "Can you sit right over there?",
+      "text": "He sits right over there.",
       "startSec": 29.58,
       "endSec": 30.86,
       "zh": "你能坐在那边吗？"
     },
     {
       "id": "englishpod-dialogue-0040-015",
-      "text": "Sorry to interrupt you, Shawn.",
+      "text": "Sorry to interrupt you Sean,",
       "startSec": 36.0,
       "endSec": 37.52,
       "zh": "抱歉打断你，肖恩。"
     },
     {
       "id": "englishpod-dialogue-0040-016",
-      "text": "Could you do me a quick favor?",
+      "text": "could you do me a quick favor?",
       "startSec": 37.92,
       "endSec": 39.32,
       "zh": "你能帮我个小忙吗？"
     },
     {
       "id": "englishpod-dialogue-0040-017",
-      "text": "Actually, I'm working on a document that's due in a couple of minutes.",
+      "text": "Actually, I' m working on a document that is due in a couple minutes.",
       "startSec": 39.64,
       "endSec": 41.82,
       "zh": "其实，我正在赶一份几分钟后就要交的文件。"
     },
     {
       "id": "englishpod-dialogue-0040-018",
-      "text": "I really can't talk right now.",
+      "text": "I really can't talk to you right now.",
       "startSec": 41.88,
       "endSec": 42.95,
       "zh": "我现在真的没法说话。"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0040-020",
-      "text": "Geez!",
+      "text": "Geeze!",
       "startSec": 44.7,
       "endSec": 45.18,
       "zh": "天哪！"
@@ -159,7 +159,7 @@
     },
     {
       "id": "englishpod-dialogue-0040-022",
-      "text": "What's wrong with you people?",
+      "text": "What's wrong with you people!",
       "startSec": 48.36,
       "endSec": 49.88,
       "zh": "你们这些人怎么回事？"

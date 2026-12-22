@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "cc1bc4edf6ceee33ec57a3d8786d64ca2428ca2bea6b654de9a1709e55cd1568",
   "duration": 92.996,
-  "content": "EnglishPod.com\nPlease make yourselves at home.\nLet me take your coats.\nDinner's almost ready.\nI hope you brought your appetite.\nYour house is lovely, Armand.\nVery interesting decor.\nVery gothic.\nI think it's amazing.\nOh, you have such good taste, Armand.\nI'm thinking of redecorating my house.\nMaybe you could give me a few pointers?\nIt would be my pleasure.\nPlease have a seat.\nCan I offer you a glass of wine?\nWe would love some.\nHere you are, a very special Merlot, brought directly from my home country.\nIt has a unique ingredient, which gives it a pleasant aroma and a superior flavor.\nMmm, it's delicious.\nEllen?\nEllen?\nAre you okay?\nYeah.\nYeah.",
+  "content": "EnglishPod.com\nPlease make yourselves at home.\nLet me take your coats.\nDinner is almost ready;\nI hope you brought your appetite\nYour house is lovely, Armand!\nVery interesting\nVery gothic.\nI think it's amazing!\nYou have such good taste, Armand.\nI'm thinking of re-decorating my house;\nmaybe you could give me a few pointers?\nIt would be my pleasure.\nPlease have a seat.\nCan I offer you a glass of wine?\nWe would love some!\nHere you are. A very special merlot brought directly from my home country.\nIt has a unique ingredient which gives it a pleasant aroma and superior flavor.\nMmm, it's delicious.\nEllen!\nEllen!\nAre you okay?\nYeah...\nYeah.",
   "cues": [
     {
       "id": "englishpod-dialogue-0050-001",
@@ -33,28 +33,28 @@
     },
     {
       "id": "englishpod-dialogue-0050-004",
-      "text": "Dinner's almost ready.",
+      "text": "Dinner is almost ready;",
       "startSec": 17.18,
       "endSec": 18.46,
       "zh": "晚餐马上就好。"
     },
     {
       "id": "englishpod-dialogue-0050-005",
-      "text": "I hope you brought your appetite.",
+      "text": "I hope you brought your appetite",
       "startSec": 18.98,
       "endSec": 20.34,
       "zh": "希望你们胃口不错。"
     },
     {
       "id": "englishpod-dialogue-0050-006",
-      "text": "Your house is lovely, Armand.",
+      "text": "Your house is lovely, Armand!",
       "startSec": 21.2,
       "endSec": 22.74,
       "zh": "阿曼德，你家真漂亮。"
     },
     {
       "id": "englishpod-dialogue-0050-007",
-      "text": "Very interesting decor.",
+      "text": "Very interesting",
       "startSec": 23.26,
       "endSec": 24.78,
       "zh": "装饰很有意思。"
@@ -68,28 +68,28 @@
     },
     {
       "id": "englishpod-dialogue-0050-009",
-      "text": "I think it's amazing.",
+      "text": "I think it's amazing!",
       "startSec": 27.36,
       "endSec": 29.01,
       "zh": "我觉得太棒了。"
     },
     {
       "id": "englishpod-dialogue-0050-010",
-      "text": "Oh, you have such good taste, Armand.",
+      "text": "You have such good taste, Armand.",
       "startSec": 29.04,
       "endSec": 31.76,
       "zh": "哦，阿曼德，你品味真好。"
     },
     {
       "id": "englishpod-dialogue-0050-011",
-      "text": "I'm thinking of redecorating my house.",
+      "text": "I'm thinking of re-decorating my house;",
       "startSec": 32.14,
       "endSec": 34.04,
       "zh": "我正考虑重新装修我家。"
     },
     {
       "id": "englishpod-dialogue-0050-012",
-      "text": "Maybe you could give me a few pointers?",
+      "text": "maybe you could give me a few pointers?",
       "startSec": 34.38,
       "endSec": 36.7,
       "zh": "也许你能给我一些建议？"
@@ -117,21 +117,21 @@
     },
     {
       "id": "englishpod-dialogue-0050-016",
-      "text": "We would love some.",
+      "text": "We would love some!",
       "startSec": 42.76,
       "endSec": 43.82,
       "zh": "我们很想来点。"
     },
     {
       "id": "englishpod-dialogue-0050-017",
-      "text": "Here you are, a very special Merlot, brought directly from my home country.",
+      "text": "Here you are. A very special merlot brought directly from my home country.",
       "startSec": 47.16,
       "endSec": 52.7,
       "zh": "给，这是一款非常特别的美乐，直接从我的祖国带来的。"
     },
     {
       "id": "englishpod-dialogue-0050-018",
-      "text": "It has a unique ingredient, which gives it a pleasant aroma and a superior flavor.",
+      "text": "It has a unique ingredient which gives it a pleasant aroma and superior flavor.",
       "startSec": 53.24,
       "endSec": 58.5,
       "zh": "它有一种独特的成分，赋予了它宜人的香气和出众的口感。"
@@ -145,14 +145,14 @@
     },
     {
       "id": "englishpod-dialogue-0050-020",
-      "text": "Ellen?",
+      "text": "Ellen!",
       "startSec": 67.61,
       "endSec": 68.16,
       "zh": "艾伦？"
     },
     {
       "id": "englishpod-dialogue-0050-021",
-      "text": "Ellen?",
+      "text": "Ellen!",
       "startSec": 68.64,
       "endSec": 68.98,
       "zh": "艾伦？"
@@ -166,7 +166,7 @@
     },
     {
       "id": "englishpod-dialogue-0050-023",
-      "text": "Yeah.",
+      "text": "Yeah...",
       "startSec": 72.59,
       "endSec": 73.14,
       "zh": "还好。"

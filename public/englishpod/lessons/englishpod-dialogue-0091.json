@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "c75e878ae611dacd8077888588f10f2a45cf4bcbe288b4a2c71c02dcd4c19c98",
   "duration": 114.338,
-  "content": "EnglishPod.com\nOh, honey, this is so romantic.\nI have never seen like so many stars before.\nIt's beautiful.\nSee that constellation there?\nThat's Orion.\nAnd the very bright star?\nWell, it's not a star because it doesn't blink.\nThat's actually Venus.\nus.\nWhat's that big, flashy one?\nI don't know.\nI think it's a UFO.\nGreetings, Earthlings.\nI come from afar, from a distinct galaxy known only to a few.\nWhy Are you here?\nWhere did you come from?\nWe have been observing you for the last 3,000 years.\nWe have seen the amazing capacity that humans have to create such wonders as the Taj Mahal or masterpieces such as the Half-ner Symphony.\nUnfortunately, your intelligence and creativity does not come without consequence.\nYour ambition and desire for more will be your downfall, and we are here to save your planet from you.\nYou think you have us figured out?\nWhat gives you the right to come and judge us?\nWho are you to play God with our fate?\nSilence human, it is that belligerent attitude that has caused years of pain and anguish among yourselves.\nNow you will pay the price.",
+  "content": "EnglishPod.com\nOh honey, this is so romantic!\nI have never seen so many stars before!\nIt's beautiful!\nSee that constellation there?\nThat's Orion!\nAnd the very bright star?\nWell, it's not a star since it doesn't blink.\nThat's actually Venus.\nUs.\nWhat's that big flashy one?\nI don't know...\nI think it's a UFO!\nGreetings earthlings.\nI come from afar, from a distant galaxy known only to a few.\nWhy are you here?\nWhere did you come from?\nWe have been observing you for the last three thousand years.\nWe have seen the amazing capacity that humans have to create such wonders as the Taj Mahal or masterpieces such as the Haffner symphony.\nUnfortunately, your intelligence and creativity does not come without consequence.\nYour ambition and desire for more will be your downfall, and we are here to save your planet from you.\nYou think you have us figured out?\nWhat gives you the right to come and judge us?\nWho are you to play God with our fate?\nSilence human! It is that belligerent attitude that has caused years of pain and anguish among yourselves!\nNow you will pay the price!",
   "cues": [
     {
       "id": "englishpod-dialogue-0091-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0091-002",
-      "text": "Oh, honey, this is so romantic.",
+      "text": "Oh honey, this is so romantic!",
       "startSec": 6.98,
       "endSec": 10.2,
       "zh": "哦，亲爱的，这太浪漫了。"
     },
     {
       "id": "englishpod-dialogue-0091-003",
-      "text": "I have never seen like so many stars before.",
+      "text": "I have never seen so many stars before!",
       "startSec": 10.82,
       "endSec": 14.3,
       "zh": "我从来没见过这么多星星。"
     },
     {
       "id": "englishpod-dialogue-0091-004",
-      "text": "It's beautiful.",
+      "text": "It's beautiful!",
       "startSec": 14.46,
       "endSec": 15.4,
       "zh": "真美。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0091-006",
-      "text": "That's Orion.",
+      "text": "That's Orion!",
       "startSec": 17.74,
       "endSec": 18.68,
       "zh": "那是猎户座。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0091-008",
-      "text": "Well, it's not a star because it doesn't blink.",
+      "text": "Well, it's not a star since it doesn't blink.",
       "startSec": 21.08,
       "endSec": 23.34,
       "zh": "嗯，它不是恒星，因为它不闪烁。"
@@ -75,49 +75,49 @@
     },
     {
       "id": "englishpod-dialogue-0091-010",
-      "text": "us.",
+      "text": "Us.",
       "startSec": 25.16,
       "endSec": 25.32,
       "zh": "我们。"
     },
     {
       "id": "englishpod-dialogue-0091-011",
-      "text": "What's that big, flashy one?",
+      "text": "What's that big flashy one?",
       "startSec": 26.48,
       "endSec": 30.08,
       "zh": "那颗又大又闪的是什么？"
     },
     {
       "id": "englishpod-dialogue-0091-012",
-      "text": "I don't know.",
+      "text": "I don't know...",
       "startSec": 31.04,
       "endSec": 31.68,
       "zh": "我不知道。"
     },
     {
       "id": "englishpod-dialogue-0091-013",
-      "text": "I think it's a UFO.",
+      "text": "I think it's a UFO!",
       "startSec": 32.44,
       "endSec": 33.62,
       "zh": "我觉得是UFO。"
     },
     {
       "id": "englishpod-dialogue-0091-014",
-      "text": "Greetings, Earthlings.",
+      "text": "Greetings earthlings.",
       "startSec": 46.36,
       "endSec": 47.72,
       "zh": "地球人，你们好。"
     },
     {
       "id": "englishpod-dialogue-0091-015",
-      "text": "I come from afar, from a distinct galaxy known only to a few.",
+      "text": "I come from afar, from a distant galaxy known only to a few.",
       "startSec": 48.28,
       "endSec": 52.3,
       "zh": "我来自远方，来自一个只有少数人知道的独特星系。"
     },
     {
       "id": "englishpod-dialogue-0091-016",
-      "text": "Why Are you here?",
+      "text": "Why are you here?",
       "startSec": 52.78,
       "endSec": 53.76,
       "zh": "你为什么在这里？"
@@ -131,14 +131,14 @@
     },
     {
       "id": "englishpod-dialogue-0091-018",
-      "text": "We have been observing you for the last 3,000 years.",
+      "text": "We have been observing you for the last three thousand years.",
       "startSec": 57.18,
       "endSec": 60.1,
       "zh": "我们已经观察你们3000年了。"
     },
     {
       "id": "englishpod-dialogue-0091-019",
-      "text": "We have seen the amazing capacity that humans have to create such wonders as the Taj Mahal or masterpieces such as the Half-ner Symphony.",
+      "text": "We have seen the amazing capacity that humans have to create such wonders as the Taj Mahal or masterpieces such as the Haffner symphony.",
       "startSec": 60.46,
       "endSec": 67.32,
       "zh": "我们看到了人类惊人的能力，能创造出泰姬陵这样的奇迹，或者像《第九交响曲》这样的杰作。"
@@ -180,14 +180,14 @@
     },
     {
       "id": "englishpod-dialogue-0091-025",
-      "text": "Silence human, it is that belligerent attitude that has caused years of pain and anguish among yourselves.",
+      "text": "Silence human! It is that belligerent attitude that has caused years of pain and anguish among yourselves!",
       "startSec": 85.78,
       "endSec": 90.82,
       "zh": "住口，人类，正是这种好斗的态度导致了你们自己之间多年的痛苦和折磨。"
     },
     {
       "id": "englishpod-dialogue-0091-026",
-      "text": "Now you will pay the price.",
+      "text": "Now you will pay the price!",
       "startSec": 91.12,
       "endSec": 92.2,
       "zh": "现在你们要付出代价。"

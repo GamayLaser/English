@@ -8,35 +8,196 @@
   "kind": "dg",
   "pdfSha256": "0f6fa3ab84109d1e6c65fa22c782f91b368ecddc84b34f46090958c897403551",
   "duration": 35.553,
-  "content": "Horses open sleigh, or the fields we go Laughing all the way, they'll talk about the wind Making spirits bright, what fun it is to ride and sing a sleigh song tonight Jingle\nbells, jingle\nbells, jingle bells,\nJingle Horses open sleigh.",
+  "content": "Dashing through the snow\nIn a one horse open sleigh\nO'er the fields we go\nLaughing all the way\nBells on bobtails ring\nMaking spirits bright\nWhat fun it is to laugh and sing\nA sleighing song tonight\nOh, jingle bells, jingle bells\nJingle all the way\nOh, what fun it is to ride\nIn a one horse open sleigh\njingle bells, jingle bells\nJingle all the way\nOh, what fun it is to ride\nIn a one horse open sleigh\nDad, dad, dad! Wake up! It's Christmas!\nTimmy. It's too early for this. Look, it's six in the morning! Go back to bed!\nNo way! Santa already came and left all our presents! Can we go open them? Please! Please!\nOf course we can honey. Bill, come on, get dressed.\nFine! Not like Santa brought me any gifts!\nBill! Honestly, you can be such a grouch sometimes.\nLook at all these presents under the Christmas tree! Awesome!\nAlright Timmy, knock yourself out. We should get ready and head to the market to buy everything for the Christmas dinner tonight.\nYeah you're right. It's the first time we are hosting Christmas dinner at our house so everything has to be perfect.\nI got the list right here. Ham, turkey, mashed potatoes, ingredients for the gravy and of course, yams!\nMy dad offered to bring the eggnog so we should be set!",
   "cues": [
     {
       "id": "englishpod-dialogue-0180-001",
-      "text": "Horses open sleigh, or the fields we go Laughing all the way, they'll talk about the wind Making spirits bright, what fun it is to ride and sing a sleigh song tonight Jingle.",
+      "text": "Dashing through the snow",
       "startSec": 3.7,
-      "endSec": 18.94,
+      "endSec": 4.25,
       "zh": "马儿拉雪橇，我们奔向田野，一路欢笑，它们会谈论风儿，让心情明亮，今晚骑马唱歌多么有趣，叮当"
     },
     {
       "id": "englishpod-dialogue-0180-002",
-      "text": "bells, jingle",
-      "startSec": 20.41,
-      "endSec": 21.41,
+      "text": "In a one horse open sleigh",
+      "startSec": 4.27,
+      "endSec": 5.1,
       "zh": "铃儿，叮当"
     },
     {
       "id": "englishpod-dialogue-0180-003",
-      "text": "bells, jingle bells,",
-      "startSec": 28.45,
-      "endSec": 29.87,
+      "text": "O'er the fields we go",
+      "startSec": 5.12,
+      "endSec": 5.81,
       "zh": "铃儿，叮当铃儿，"
     },
     {
       "id": "englishpod-dialogue-0180-004",
-      "text": "Jingle Horses open sleigh.",
-      "startSec": 33.93,
-      "endSec": 35.47,
+      "text": "Laughing all the way",
+      "startSec": 5.83,
+      "endSec": 6.38,
       "zh": "叮当，马儿拉雪橇"
+    },
+    {
+      "id": "englishpod-dialogue-0180-005",
+      "text": "Bells on bobtails ring",
+      "startSec": 6.4,
+      "endSec": 6.95,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-006",
+      "text": "Making spirits bright",
+      "startSec": 6.97,
+      "endSec": 7.38,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-007",
+      "text": "What fun it is to laugh and sing",
+      "startSec": 7.4,
+      "endSec": 8.5,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-008",
+      "text": "A sleighing song tonight",
+      "startSec": 8.52,
+      "endSec": 9.07,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-009",
+      "text": "Oh, jingle bells, jingle bells",
+      "startSec": 9.09,
+      "endSec": 9.78,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-010",
+      "text": "Jingle all the way",
+      "startSec": 9.8,
+      "endSec": 10.35,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-011",
+      "text": "Oh, what fun it is to ride",
+      "startSec": 10.37,
+      "endSec": 11.33,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-012",
+      "text": "In a one horse open sleigh",
+      "startSec": 11.35,
+      "endSec": 12.18,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-013",
+      "text": "jingle bells, jingle bells",
+      "startSec": 12.2,
+      "endSec": 12.75,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-014",
+      "text": "Jingle all the way",
+      "startSec": 12.77,
+      "endSec": 13.32,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-015",
+      "text": "Oh, what fun it is to ride",
+      "startSec": 13.34,
+      "endSec": 14.3,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-016",
+      "text": "In a one horse open sleigh",
+      "startSec": 14.32,
+      "endSec": 15.15,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-017",
+      "text": "Dad, dad, dad! Wake up! It's Christmas!",
+      "startSec": 15.17,
+      "endSec": 16.13,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-018",
+      "text": "Timmy. It's too early for this. Look, it's six in the morning! Go back to bed!",
+      "startSec": 16.15,
+      "endSec": 18.35,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-019",
+      "text": "No way! Santa already came and left all our presents! Can we go open them? Please! Please!",
+      "startSec": 18.37,
+      "endSec": 20.71,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-020",
+      "text": "Of course we can honey. Bill, come on, get dressed.",
+      "startSec": 20.73,
+      "endSec": 22.11,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-021",
+      "text": "Fine! Not like Santa brought me any gifts!",
+      "startSec": 22.13,
+      "endSec": 23.23,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-022",
+      "text": "Bill! Honestly, you can be such a grouch sometimes.",
+      "startSec": 23.25,
+      "endSec": 24.49,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-023",
+      "text": "Look at all these presents under the Christmas tree! Awesome!",
+      "startSec": 24.51,
+      "endSec": 25.89,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-024",
+      "text": "Alright Timmy, knock yourself out. We should get ready and head to the market to buy everything for the Christmas dinner tonight.",
+      "startSec": 25.91,
+      "endSec": 28.94,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-025",
+      "text": "Yeah you're right. It's the first time we are hosting Christmas dinner at our house so everything has to be perfect.",
+      "startSec": 28.96,
+      "endSec": 31.85,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-026",
+      "text": "I got the list right here. Ham, turkey, mashed potatoes, ingredients for the gravy and of course, yams!",
+      "startSec": 31.87,
+      "endSec": 34.35,
+      "zh": ""
+    },
+    {
+      "id": "englishpod-dialogue-0180-027",
+      "text": "My dad offered to bring the eggnog so we should be set!",
+      "startSec": 34.37,
+      "endSec": 35.47,
+      "zh": ""
     }
   ],
   "quality": {

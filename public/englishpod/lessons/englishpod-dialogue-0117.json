@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "805709df3847fb0153015be309a4b06e17cfe5813f87342e174e02eb070cf2c2",
   "duration": 128.627,
-  "content": "EnglishPod.com\nVeronica, wait.\nCome on honey, get back in the car.\nLet's tug it over, okay?\nNo.\nI'm tired of your lies.\nI don't know who you are anymore.\nVeronica, it's me, the man that has and always will love you.\nI'm sorry that I've lied to you, believe me.\nIt's been hard for me as well and time and again I've thought of coming clean.\nBut I couldn't put you or my mission at risk.\nIt's all over now.\nMy assignment is complete.\nAnd now I have to go back to India.\nWhat?\nAre you kidding?\nIs there anything else I should know before I never see you again?\nHow could you deceive me like that?\nYes.\nVeronica,\nI know that this isn't the best time, and you probably hate me right now, but I want to be completely forthright with you.\nI know deep in my heart that you are the best thing that has ever happened to me.\nVeronica,\nwould you marry me?\nCome with me to India, baby.\nI can't make it for everything that's happened, but I can promise you my undying love.\nI will be the most devoted husband, and I will cherish you always.\nSteven...\nI can't just leave everything at the drop of a hat.\nWith everything that has happened between us, I just don't know you anymore.\nI just can't build a relationship on a foundation of lies.\nI do love you, but...\nI can't go with you.\nI'm sorry.\nI love you.\nThis is the last call for flight 815 from Los Angeles to Hydrova.\nI'm sorry sir, we can't wait any longer.\nYou must board the plane.\nAre you waiting for someone?\nI was, but I don't think she's coming.",
+  "content": "EnglishPod.com\nVeronica wait!\nCome on honey, get back in the car.\nLet's talk it over, okay?\nNo!\nI'm tired of your lies!\nI don't know who you are anymore!\nVeronica. It's me, the man that has and always will love you.\nI'm sorry that I've lied to you. Believe me,\nit's been so hard for me as well, and time and again, I've thought of coming clean.\nBut, I couldn't put you, or my mission at risk.\nIt's all over now.\nMy assignment is complete\nand now I have to go back to India.\nWhat?\nAre you kidding?\nIs there anything else I should know before I never see you again?\nHow could you deceive me like that?\nYes...\nVeronica...\nI know that this isn't the best time and that you probably hate me right now but, I want to be completely forthright with you.\nI know deep in my heart that you are the best thing that has ever happened to me.\nVeronica...\nWill you marry me?\nCome with me to India baby,\nI can't make up for everything that's happened, but I can promise you my undying love.\nI will be the most devoted husband, and I will cherish you always.\nSteven...\nI can't just leave everything at the drop of a hat!\nWith everything that has happened between us, I just don't know you any more.\nI just can't build a relationship on a foundation of lies.\nIdo love you but...\nI can't go with you.\nI'm sorry...\nI love you...\nThis is the last call for flight eight one five from Los Angeles to Hyderabad. Airline worker:\nI'm sorry sir we can't wait any longer\nyou must board the plane.\nAre you waiting for someone?\nI was but, I don't think she is coming...",
   "cues": [
     {
       "id": "englishpod-dialogue-0117-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0117-002",
-      "text": "Veronica, wait.",
+      "text": "Veronica wait!",
       "startSec": 7.9,
       "endSec": 9.4,
       "zh": "维罗妮卡，等等。"
@@ -33,56 +33,56 @@
     },
     {
       "id": "englishpod-dialogue-0117-004",
-      "text": "Let's tug it over, okay?",
+      "text": "Let's talk it over, okay?",
       "startSec": 11.06,
       "endSec": 12.12,
       "zh": "我们好好谈谈，好吗？"
     },
     {
       "id": "englishpod-dialogue-0117-005",
-      "text": "No.",
+      "text": "No!",
       "startSec": 12.56,
       "endSec": 13.12,
       "zh": "不。"
     },
     {
       "id": "englishpod-dialogue-0117-006",
-      "text": "I'm tired of your lies.",
+      "text": "I'm tired of your lies!",
       "startSec": 13.5,
       "endSec": 14.82,
       "zh": "我受够了你的谎言。"
     },
     {
       "id": "englishpod-dialogue-0117-007",
-      "text": "I don't know who you are anymore.",
+      "text": "I don't know who you are anymore!",
       "startSec": 15.34,
       "endSec": 17.0,
       "zh": "我已经不认识你了。"
     },
     {
       "id": "englishpod-dialogue-0117-008",
-      "text": "Veronica, it's me, the man that has and always will love you.",
+      "text": "Veronica. It's me, the man that has and always will love you.",
       "startSec": 17.86,
       "endSec": 21.28,
       "zh": "维罗妮卡，是我，那个一直爱着你、也将永远爱你的男人。"
     },
     {
       "id": "englishpod-dialogue-0117-009",
-      "text": "I'm sorry that I've lied to you, believe me.",
+      "text": "I'm sorry that I've lied to you. Believe me,",
       "startSec": 21.76,
       "endSec": 23.82,
       "zh": "对不起，我对你撒了谎，请相信我。"
     },
     {
       "id": "englishpod-dialogue-0117-010",
-      "text": "It's been hard for me as well and time and again I've thought of coming clean.",
+      "text": "it's been so hard for me as well, and time and again, I've thought of coming clean.",
       "startSec": 24.18,
       "endSec": 27.5,
       "zh": "我也一直很煎熬，一次又一次想向你坦白一切。"
     },
     {
       "id": "englishpod-dialogue-0117-011",
-      "text": "But I couldn't put you or my mission at risk.",
+      "text": "But, I couldn't put you, or my mission at risk.",
       "startSec": 27.82,
       "endSec": 30.3,
       "zh": "但我不能让你或我的任务陷入危险。"
@@ -96,14 +96,14 @@
     },
     {
       "id": "englishpod-dialogue-0117-013",
-      "text": "My assignment is complete.",
+      "text": "My assignment is complete",
       "startSec": 31.61,
       "endSec": 32.62,
       "zh": "我的任务完成了。"
     },
     {
       "id": "englishpod-dialogue-0117-014",
-      "text": "And now I have to go back to India.",
+      "text": "and now I have to go back to India.",
       "startSec": 33.0,
       "endSec": 34.42,
       "zh": "现在我得回印度了。"
@@ -138,21 +138,21 @@
     },
     {
       "id": "englishpod-dialogue-0117-019",
-      "text": "Yes.",
+      "text": "Yes...",
       "startSec": 42.78,
       "endSec": 43.32,
       "zh": "有。"
     },
     {
       "id": "englishpod-dialogue-0117-020",
-      "text": "Veronica,",
+      "text": "Veronica...",
       "startSec": 44.95,
       "endSec": 45.41,
       "zh": "维罗妮卡，"
     },
     {
       "id": "englishpod-dialogue-0117-021",
-      "text": "I know that this isn't the best time, and you probably hate me right now, but I want to be completely forthright with you.",
+      "text": "I know that this isn't the best time and that you probably hate me right now but, I want to be completely forthright with you.",
       "startSec": 46.03,
       "endSec": 53.43,
       "zh": "我知道现在不是最好的时机，你可能正恨着我，但我想对你完全坦诚。"
@@ -166,28 +166,28 @@
     },
     {
       "id": "englishpod-dialogue-0117-023",
-      "text": "Veronica,",
+      "text": "Veronica...",
       "startSec": 58.29,
       "endSec": 58.93,
       "zh": "维罗妮卡，"
     },
     {
       "id": "englishpod-dialogue-0117-024",
-      "text": "would you marry me?",
+      "text": "Will you marry me?",
       "startSec": 59.46,
       "endSec": 60.78,
       "zh": "你愿意嫁给我吗？"
     },
     {
       "id": "englishpod-dialogue-0117-025",
-      "text": "Come with me to India, baby.",
+      "text": "Come with me to India baby,",
       "startSec": 61.6,
       "endSec": 62.8,
       "zh": "跟我一起去印度吧，宝贝。"
     },
     {
       "id": "englishpod-dialogue-0117-026",
-      "text": "I can't make it for everything that's happened, but I can promise you my undying love.",
+      "text": "I can't make up for everything that's happened, but I can promise you my undying love.",
       "startSec": 63.23,
       "endSec": 67.43,
       "zh": "我无法弥补发生的一切，但我可以向你承诺我永恒的爱。"
@@ -208,14 +208,14 @@
     },
     {
       "id": "englishpod-dialogue-0117-029",
-      "text": "I can't just leave everything at the drop of a hat.",
+      "text": "I can't just leave everything at the drop of a hat!",
       "startSec": 73.46,
       "endSec": 77.24,
       "zh": "我不能就这样说走就走。"
     },
     {
       "id": "englishpod-dialogue-0117-030",
-      "text": "With everything that has happened between us, I just don't know you anymore.",
+      "text": "With everything that has happened between us, I just don't know you any more.",
       "startSec": 77.48,
       "endSec": 81.08,
       "zh": "经历了我们之间的这一切，我已经不认识你了。"
@@ -229,7 +229,7 @@
     },
     {
       "id": "englishpod-dialogue-0117-032",
-      "text": "I do love you, but...",
+      "text": "Ido love you but...",
       "startSec": 85.82,
       "endSec": 87.81,
       "zh": "我确实爱你，但是……"
@@ -243,35 +243,35 @@
     },
     {
       "id": "englishpod-dialogue-0117-034",
-      "text": "I'm sorry.",
+      "text": "I'm sorry...",
       "startSec": 89.44,
       "endSec": 90.26,
       "zh": "对不起。"
     },
     {
       "id": "englishpod-dialogue-0117-035",
-      "text": "I love you.",
+      "text": "I love you...",
       "startSec": 90.44,
       "endSec": 91.3,
       "zh": "我爱你。"
     },
     {
       "id": "englishpod-dialogue-0117-036",
-      "text": "This is the last call for flight 815 from Los Angeles to Hydrova.",
+      "text": "This is the last call for flight eight one five from Los Angeles to Hyderabad. Airline worker:",
       "startSec": 99.2,
       "endSec": 105.16,
       "zh": "这是从洛杉矶飞往海得拉巴的815次航班的最后一次登机通知。"
     },
     {
       "id": "englishpod-dialogue-0117-037",
-      "text": "I'm sorry sir, we can't wait any longer.",
+      "text": "I'm sorry sir we can't wait any longer",
       "startSec": 106.46,
       "endSec": 109.08,
       "zh": "对不起，先生，我们不能再等了。"
     },
     {
       "id": "englishpod-dialogue-0117-038",
-      "text": "You must board the plane.",
+      "text": "you must board the plane.",
       "startSec": 109.16,
       "endSec": 110.84,
       "zh": "您必须登机了。"
@@ -285,7 +285,7 @@
     },
     {
       "id": "englishpod-dialogue-0117-040",
-      "text": "I was, but I don't think she's coming.",
+      "text": "I was but, I don't think she is coming...",
       "startSec": 113.4,
       "endSec": 116.42,
       "zh": "我是在等，但我想她不会来了。"

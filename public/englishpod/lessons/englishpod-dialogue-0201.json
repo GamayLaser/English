@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "801a28a72afe600cae09f19d1329a84110094e76f046114a08fe6e1e8f364656",
   "duration": 48.509,
-  "content": "EnglishPod.com\nHi, I would like to send this package to China and these postcards as well.\nVery well.\nYou will need some stamps for the postcards and I need to weigh that package too.\nGreat.\nHow much is this going to cost?\nWell, it depends.\nDo you want to send it via priority, express or standard mail?\nWhat's the difference?\nWell, standard mail can take up to 15 working days.\nPriority is a bit faster and will arrive in about 5 to 8 working days.\nExpress is the fastest but it's also the most expensive.\nIt only takes three days and you can track your package online.\nI see.\nWell, there's no rush.\nPlease send it via priority mail.\nPlease be extra careful the contents of the package are fragile.",
+  "content": "EnglishPod.com\nHi, I would like to send this package to China, and these postcards as well.\nVery well.\nYou will need some stamps for the postcards and I need to weigh that package, too.\nGreat.\nHow much is this going to cost?\nWell, it depends.\nDo you want to send it via priority, express or standard mail?\nWhat's the difference?\nWell, standard mail can take up to fifteen working days.\nPriority is a bit faster and will arrive in about five to eight working days.\nExpress is the fastest, but it's also the most expensive.\nIt only takes three days and you can track your package online.\nI see.\nWell, there's no rush.\nPlease send it via priority mail.\nPlease be extra careful, the contents of the package are fragile.",
   "cues": [
     {
       "id": "englishpod-dialogue-0201-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0201-002",
-      "text": "Hi, I would like to send this package to China and these postcards as well.",
+      "text": "Hi, I would like to send this package to China, and these postcards as well.",
       "startSec": 6.36,
       "endSec": 10.9,
       "zh": "你好，我想把这个包裹寄到中国，还有这些明信片。"
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0201-004",
-      "text": "You will need some stamps for the postcards and I need to weigh that package too.",
+      "text": "You will need some stamps for the postcards and I need to weigh that package, too.",
       "startSec": 11.74,
       "endSec": 15.06,
       "zh": "明信片需要贴邮票，我还得称一下那个包裹的重量。"
@@ -75,21 +75,21 @@
     },
     {
       "id": "englishpod-dialogue-0201-010",
-      "text": "Well, standard mail can take up to 15 working days.",
+      "text": "Well, standard mail can take up to fifteen working days.",
       "startSec": 23.42,
       "endSec": 25.98,
       "zh": "普通邮寄最多需要15个工作日。"
     },
     {
       "id": "englishpod-dialogue-0201-011",
-      "text": "Priority is a bit faster and will arrive in about 5 to 8 working days.",
+      "text": "Priority is a bit faster and will arrive in about five to eight working days.",
       "startSec": 26.12,
       "endSec": 29.68,
       "zh": "优先快一些，大约5到8个工作日能到。"
     },
     {
       "id": "englishpod-dialogue-0201-012",
-      "text": "Express is the fastest but it's also the most expensive.",
+      "text": "Express is the fastest, but it's also the most expensive.",
       "startSec": 29.86,
       "endSec": 32.54,
       "zh": "快递最快，但也是最贵的。"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0201-017",
-      "text": "Please be extra careful the contents of the package are fragile.",
+      "text": "Please be extra careful, the contents of the package are fragile.",
       "startSec": 40.36,
       "endSec": 43.2,
       "zh": "请格外小心，包裹里的东西是易碎品。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "7bce4e812f478dc24bb8ba4f9c09c8f94b4f1cd44d0557407d6968ddd77aa0be",
   "duration": 54.831,
-  "content": "EnglishPod.com I'm\nforming a music band.\nDo you already know how to play an instrument?\nUh, yeah.\nI told you a thousand times that I'm learning to play the drums.\nNow that I know how to play well, I would like to form a rock band.\nAside from yourself, who are the other members of the band?\nWe have a guy who plays guitar and another who plays bass.\nAlthough, we still haven't found anyone to be our singer.\nYou told me that you had some musical talent, right?\nYes.\nI'm a singer.\nPerfect!\nSo you can audition this weekend here at my house.\nGreat!\nWait here?\nYou don't have enough room for the amplifiers, microphones, or even your drums!\nBy the way, where do you keep them or practice?\nDude, what are you talking about?\nIt's right here!\nAll we need is my Nintendo Wii and we're set!",
+  "content": "EnglishPod.com I'm\nforming a music band.\nDo you already know how to play an instrument?\nUh... Yeah!\nI've told you a thousand times that I'm learning to play the drums.\nNow that I know how to play well, I would like to form a rock band.\nAside from yourself, who are the other members of the band?\nWe have a guy who plays guitar, and another who plays bass.\nAlthough we still haven't found anyone to be our singer.\nYou told me that you had some musical talent, right?\nYes,\nI'm a singer.\nPerfect.\nSo you can audition this weekend here at my house.\nGreat!\nWait here?\nYou don't have enough room for the amplifiers, microphones or even your drums!\nBy the way where do you keep them or practice?\nDude? What are you talking about?\nIt's right here!\nAll we need is my Nintendo Wii and we are set!",
   "cues": [
     {
       "id": "englishpod-dialogue-0154-001",
@@ -33,14 +33,14 @@
     },
     {
       "id": "englishpod-dialogue-0154-004",
-      "text": "Uh, yeah.",
+      "text": "Uh... Yeah!",
       "startSec": 10.85,
       "endSec": 11.49,
       "zh": "呃，会啊。"
     },
     {
       "id": "englishpod-dialogue-0154-005",
-      "text": "I told you a thousand times that I'm learning to play the drums.",
+      "text": "I've told you a thousand times that I'm learning to play the drums.",
       "startSec": 11.61,
       "endSec": 13.89,
       "zh": "我跟你说了无数次了，我在学打鼓。"
@@ -61,14 +61,14 @@
     },
     {
       "id": "englishpod-dialogue-0154-008",
-      "text": "We have a guy who plays guitar and another who plays bass.",
+      "text": "We have a guy who plays guitar, and another who plays bass.",
       "startSec": 21.36,
       "endSec": 24.96,
       "zh": "我们有一个弹吉他的，还有一个弹贝斯的。"
     },
     {
       "id": "englishpod-dialogue-0154-009",
-      "text": "Although, we still haven't found anyone to be our singer.",
+      "text": "Although we still haven't found anyone to be our singer.",
       "startSec": 25.26,
       "endSec": 28.04,
       "zh": "不过我们还没找到主唱。"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0154-011",
-      "text": "Yes.",
+      "text": "Yes,",
       "startSec": 30.86,
       "endSec": 31.34,
       "zh": "是的。"
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0154-013",
-      "text": "Perfect!",
+      "text": "Perfect.",
       "startSec": 32.34,
       "endSec": 32.82,
       "zh": "太好了！"
@@ -124,21 +124,21 @@
     },
     {
       "id": "englishpod-dialogue-0154-017",
-      "text": "You don't have enough room for the amplifiers, microphones, or even your drums!",
+      "text": "You don't have enough room for the amplifiers, microphones or even your drums!",
       "startSec": 38.19,
       "endSec": 42.05,
       "zh": "你这里连放大器、麦克风，甚至你的鼓都放不下！"
     },
     {
       "id": "englishpod-dialogue-0154-018",
-      "text": "By the way, where do you keep them or practice?",
+      "text": "By the way where do you keep them or practice?",
       "startSec": 42.69,
       "endSec": 45.01,
       "zh": "顺便问一下，你把它们放在哪里，或者在哪里练习？"
     },
     {
       "id": "englishpod-dialogue-0154-019",
-      "text": "Dude, what are you talking about?",
+      "text": "Dude? What are you talking about?",
       "startSec": 45.65,
       "endSec": 47.52,
       "zh": "哥们儿，你在说什么呢？"
@@ -152,7 +152,7 @@
     },
     {
       "id": "englishpod-dialogue-0154-021",
-      "text": "All we need is my Nintendo Wii and we're set!",
+      "text": "All we need is my Nintendo Wii and we are set!",
       "startSec": 48.79,
       "endSec": 51.19,
       "zh": "我们只需要我的任天堂 Wii 就够了！"

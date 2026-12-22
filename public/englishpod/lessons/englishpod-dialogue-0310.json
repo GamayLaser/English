@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "cdca729f30d038106ef15c3763af2a2a7924310bcfe4e9dbc7eff81f084fc3b6",
   "duration": 60.761,
-  "content": "EnglishPod.com.\nSo Michelle,\nlet me introduce you to Maria.\nShe's my colleague from Brazil.\nMaria, this is Michelle.\nHi Michelle.\nSo what do you do here in Shanghai?\nI mean, what work do you do?\nI work in advertising right now.\nHow about you?\nI'm actually in the wine business.\nOh, that sounds really great.\nI love wine myself.\nIs this your first time to Shanghai, Maria?\nNo, actually, I often visit.\nI usually come to China for business at least once a year.\nAlso, I love the restaurants in Shanghai, so that's a good reason to come.\nMe too.\nActually, there's a great Brazilian restaurant, I recommend.\nI mean, the food is delicious, but the service isn't so good.\nI often like to get together with friends and have a great barbecue there.\nWe should go there together sometime.\nWonderful idea.\nI'd love that.",
+  "content": "EnglishPod.com.\nSo Michelle,\nlet me introduce you to Maria.\nShe's my colleague from Brazil.\nMaria, this is Michelle.\nHi Michelle.\nSo what do you do here in Shanghai?\nI mean, what work do you do?\nI work in advertising right now.\nHow about you?\nI'm actually inthe wine business.\nThat sounds really great.\nI love wine myself!\nIs this your first time to Shanghai Maria?\nNo actually, I often visit.\nI usually come to China for business at least once a year.\nAlso, I love the restaurants in Shanghai, so that's a good reason to come.\nMe too.\nActually, there's a great Brazilian restaurant I recommend.\nI mean, the food is delicious butthe service isn't so good.\nI often like to get together with friends and have a great barbecue there.\nWe should go together some time.\nWonderful idea!\nI'd love that!",
   "cues": [
     {
       "id": "englishpod-dialogue-0310-001",
@@ -82,35 +82,35 @@
     },
     {
       "id": "englishpod-dialogue-0310-011",
-      "text": "I'm actually in the wine business.",
+      "text": "I'm actually inthe wine business.",
       "startSec": 21.55,
       "endSec": 23.17,
       "zh": "我其实做葡萄酒生意。"
     },
     {
       "id": "englishpod-dialogue-0310-012",
-      "text": "Oh, that sounds really great.",
+      "text": "That sounds really great.",
       "startSec": 23.59,
       "endSec": 25.09,
       "zh": "哦，听起来真不错。"
     },
     {
       "id": "englishpod-dialogue-0310-013",
-      "text": "I love wine myself.",
+      "text": "I love wine myself!",
       "startSec": 25.21,
       "endSec": 26.53,
       "zh": "我自己也很喜欢葡萄酒。"
     },
     {
       "id": "englishpod-dialogue-0310-014",
-      "text": "Is this your first time to Shanghai, Maria?",
+      "text": "Is this your first time to Shanghai Maria?",
       "startSec": 27.09,
       "endSec": 28.99,
       "zh": "玛丽亚，这是你第一次来上海吗？"
     },
     {
       "id": "englishpod-dialogue-0310-015",
-      "text": "No, actually, I often visit.",
+      "text": "No actually, I often visit.",
       "startSec": 29.23,
       "endSec": 31.71,
       "zh": "不，其实我经常来。"
@@ -138,14 +138,14 @@
     },
     {
       "id": "englishpod-dialogue-0310-019",
-      "text": "Actually, there's a great Brazilian restaurant, I recommend.",
+      "text": "Actually, there's a great Brazilian restaurant I recommend.",
       "startSec": 40.57,
       "endSec": 43.69,
       "zh": "其实有一家很棒的巴西餐厅，我推荐。"
     },
     {
       "id": "englishpod-dialogue-0310-020",
-      "text": "I mean, the food is delicious, but the service isn't so good.",
+      "text": "I mean, the food is delicious butthe service isn't so good.",
       "startSec": 44.17,
       "endSec": 48.01,
       "zh": "我是说，食物很好吃，但服务不太好。"
@@ -159,21 +159,21 @@
     },
     {
       "id": "englishpod-dialogue-0310-022",
-      "text": "We should go there together sometime.",
+      "text": "We should go together some time.",
       "startSec": 52.21,
       "endSec": 53.45,
       "zh": "我们应该找个时间一起去。"
     },
     {
       "id": "englishpod-dialogue-0310-023",
-      "text": "Wonderful idea.",
+      "text": "Wonderful idea!",
       "startSec": 53.83,
       "endSec": 54.75,
       "zh": "好主意。"
     },
     {
       "id": "englishpod-dialogue-0310-024",
-      "text": "I'd love that.",
+      "text": "I'd love that!",
       "startSec": 54.97,
       "endSec": 55.77,
       "zh": "我很乐意。"

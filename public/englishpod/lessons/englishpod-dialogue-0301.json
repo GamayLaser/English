@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 56.764,
-  "content": "EnglishPod.com You\nwant to go to the movies tonight?\nSure!\nWhat's playing?\nThe new Twilight movie!\nTwilight?\nAs in the vampire movies?\nNo way am I watching that.\nI don't understand why everyone is so excited about these films about vampires.\nIt doesn't make sense.\nOf course it does!\nIt's like a modern tale of Romeo and Juliet.\nYou have a couple that is in love but can't be together because they are so different.\nAdd in the fact that immortality and superhuman strength is really sexy, and there you have it.\nPlus, the cast is hip.\nYoung people that make the movie even more enticing.\nI don't buy into that.\nI think it's just a fad.\nPretty soon this will pass and everyone will be into werewolves or zombies.",
+  "content": "EnglishPod.com You\nwant to go tothe movies tonight? B:\nSure!\nWhat's playing?\nThe new Twilight movie!\nTwilight?\nAs inthe vampire movies?\nNo way I am watching that.\nI don't understand why everyone isso excited about these films about vampires.\nIt doesn't make sense.\nOf course it does.\nIt's like a modern tale of Romeo and Juliet.\nYou have a couple that is in love but can't be together because they are so different.\nAdd in the fact that immortality and super human strengthis really sexy and there you have it!\nPlus the cast is hip,\nyoung people that make the movie even more enticing.\nI don't buy into that.\nI think it's just a fad.\nPretty soon this will pass and everyone will be into werewolves or zombies!",
   "cues": [
     {
       "id": "englishpod-dialogue-0301-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0301-002",
-      "text": "want to go to the movies tonight?",
+      "text": "want to go tothe movies tonight? B:",
       "startSec": 6.48,
       "endSec": 7.72,
       "zh": "今晚想去看电影吗？"
@@ -54,21 +54,21 @@
     },
     {
       "id": "englishpod-dialogue-0301-007",
-      "text": "As in the vampire movies?",
+      "text": "As inthe vampire movies?",
       "startSec": 13.02,
       "endSec": 15.0,
       "zh": "就是那些吸血鬼电影？"
     },
     {
       "id": "englishpod-dialogue-0301-008",
-      "text": "No way am I watching that.",
+      "text": "No way I am watching that.",
       "startSec": 15.54,
       "endSec": 17.6,
       "zh": "我绝对不会看那个。"
     },
     {
       "id": "englishpod-dialogue-0301-009",
-      "text": "I don't understand why everyone is so excited about these films about vampires.",
+      "text": "I don't understand why everyone isso excited about these films about vampires.",
       "startSec": 17.92,
       "endSec": 22.2,
       "zh": "我不明白为什么大家都对这些吸血鬼电影这么兴奋。"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0301-011",
-      "text": "Of course it does!",
+      "text": "Of course it does.",
       "startSec": 24.5,
       "endSec": 25.56,
       "zh": "当然说得通！"
@@ -103,21 +103,21 @@
     },
     {
       "id": "englishpod-dialogue-0301-014",
-      "text": "Add in the fact that immortality and superhuman strength is really sexy, and there you have it.",
+      "text": "Add in the fact that immortality and super human strengthis really sexy and there you have it!",
       "startSec": 32.96,
       "endSec": 38.3,
       "zh": "再加上永生和超人的力量真的很性感，就是这样。"
     },
     {
       "id": "englishpod-dialogue-0301-015",
-      "text": "Plus, the cast is hip.",
+      "text": "Plus the cast is hip,",
       "startSec": 38.58,
       "endSec": 39.96,
       "zh": "而且演员阵容很时髦。"
     },
     {
       "id": "englishpod-dialogue-0301-016",
-      "text": "Young people that make the movie even more enticing.",
+      "text": "young people that make the movie even more enticing.",
       "startSec": 40.22,
       "endSec": 42.66,
       "zh": "年轻人让这部电影更加诱人。"
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0301-019",
-      "text": "Pretty soon this will pass and everyone will be into werewolves or zombies.",
+      "text": "Pretty soon this will pass and everyone will be into werewolves or zombies!",
       "startSec": 46.52,
       "endSec": 51.12,
       "zh": "很快这股风潮就会过去，大家就会迷上狼人或僵尸。"

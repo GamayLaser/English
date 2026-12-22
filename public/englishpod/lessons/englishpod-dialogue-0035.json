@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "5129a126c84a065e91c6d4c66820d49440bf42f6151c6cd5678976f74ac5a359",
   "duration": 85.525,
-  "content": "So,\nLauren, I just wanted to talk to you quickly about our new customer support representative, Jason Hundley.\nSure.\nWhat's up?\nBasically, I've got a few concerns about him, and the bottom line is I don't think he's a good fit for our company.\nOkay.\nWhat makes you say that?\nI thought you were pleased with his overall performance.\nDidn't you just tell me last week how impressed you were with his attitude?\nYeah.\nHis attitude is great, but he's really unreliable.\nSometimes he's really productive, but then other times,\ntake last Tuesday for instance, he was 45 minutes late for our morning meeting.\nWell, I'm sure he had a perfectly good reason.\nBut that's not the only thing.\nYou know, he really doesn't have the best work ethic.\nI'm constantly catching him on MSN and Facebook when he should be talking to clients.\nYeah, but come on, Jeff.\nAs if you don't check Facebook at work.\nLook, you hired this guy.\nWe've invested a lot of time and money in his training.\nSo now it's up to you to coach him.\nMake it work, Jeff.\nMake it work, Jeff.\nYou would say that, wouldn't you?\nHe is your cousin.\nYou're a jerk.\nMake me hire your stupid, useless cousin.",
+  "content": "So,\nLauren, I just wanted to talk to you quickly about our new customer support representative, Jason Huntley.\nSure,\nwhat's up?\nBasically, I've got a few concerns about him, and the bottom line is, I don't think he's a good fit for our company.\nOkay...\nWhat makes you say that?\nI thought you were pleased with his overall performance.\nDidn't you just tell me last week how impressed you were with his attitude?\nYeah,\nhis attitude is great, but he's really unreliable.\nSometimes he's really productive, but then other times...\nTake last Tuesday for instance, he was forty-five minutes late for our morning meeting! B:\nWell, I'm sure he had a perfectly good reason... A:\nBut that's not the only thing...\nYou know, he really doesn't have the best work ethic,\nI'm constantly catching him on MSN and Facebook when he should be talking to clients.\nYeah, but come on, Geoff,\nas if you don't check Facebook at work.\nLook, you hired this guy,\nwe've invested a lot of time and money in his training,\nso now it's up to you to coach him.\nMake it work, Geoff! A:\nMake it work, Geoff.\nYou would say that, wouldn't you,\nhe is your cousin;\nYou're a jerk.\nMake me hire your stupid, useless, cousin.",
   "cues": [
     {
       "id": "englishpod-dialogue-0035-001",
@@ -19,35 +19,35 @@
     },
     {
       "id": "englishpod-dialogue-0035-002",
-      "text": "Lauren, I just wanted to talk to you quickly about our new customer support representative, Jason Hundley.",
+      "text": "Lauren, I just wanted to talk to you quickly about our new customer support representative, Jason Huntley.",
       "startSec": 9.56,
       "endSec": 15.06,
       "zh": "劳伦，我想跟你快速聊一下我们新来的客服代表，杰森·亨德利。"
     },
     {
       "id": "englishpod-dialogue-0035-003",
-      "text": "Sure.",
+      "text": "Sure,",
       "startSec": 15.36,
       "endSec": 15.84,
       "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0035-004",
-      "text": "What's up?",
+      "text": "what's up?",
       "startSec": 15.84,
       "endSec": 16.38,
       "zh": "怎么了？"
     },
     {
       "id": "englishpod-dialogue-0035-005",
-      "text": "Basically, I've got a few concerns about him, and the bottom line is I don't think he's a good fit for our company.",
+      "text": "Basically, I've got a few concerns about him, and the bottom line is, I don't think he's a good fit for our company.",
       "startSec": 17.16,
       "endSec": 23.04,
       "zh": "其实，我对他有一些顾虑，归根结底，我觉得他不适合我们公司。"
     },
     {
       "id": "englishpod-dialogue-0035-006",
-      "text": "Okay.",
+      "text": "Okay...",
       "startSec": 23.44,
       "endSec": 24.12,
       "zh": "好的。"
@@ -75,49 +75,49 @@
     },
     {
       "id": "englishpod-dialogue-0035-010",
-      "text": "Yeah.",
+      "text": "Yeah,",
       "startSec": 32.8,
       "endSec": 33.26,
       "zh": "是啊。"
     },
     {
       "id": "englishpod-dialogue-0035-011",
-      "text": "His attitude is great, but he's really unreliable.",
+      "text": "his attitude is great, but he's really unreliable.",
       "startSec": 33.26,
       "endSec": 36.32,
       "zh": "他的态度是很好，但他真的很不可靠。"
     },
     {
       "id": "englishpod-dialogue-0035-012",
-      "text": "Sometimes he's really productive, but then other times,.",
+      "text": "Sometimes he's really productive, but then other times...",
       "startSec": 37.06,
       "endSec": 39.6,
       "zh": "有时候他效率很高，但其他时候，"
     },
     {
       "id": "englishpod-dialogue-0035-013",
-      "text": "take last Tuesday for instance, he was 45 minutes late for our morning meeting.",
+      "text": "Take last Tuesday for instance, he was forty-five minutes late for our morning meeting! B:",
       "startSec": 40.08,
       "endSec": 44.44,
       "zh": "就拿上周二来说，他晨会迟到了45分钟。"
     },
     {
       "id": "englishpod-dialogue-0035-014",
-      "text": "Well, I'm sure he had a perfectly good reason.",
+      "text": "Well, I'm sure he had a perfectly good reason... A:",
       "startSec": 44.74,
       "endSec": 47.28,
       "zh": "嗯，我相信他一定有很正当的理由。"
     },
     {
       "id": "englishpod-dialogue-0035-015",
-      "text": "But that's not the only thing.",
+      "text": "But that's not the only thing...",
       "startSec": 47.42,
       "endSec": 48.52,
       "zh": "但这不是唯一的问题。"
     },
     {
       "id": "englishpod-dialogue-0035-016",
-      "text": "You know, he really doesn't have the best work ethic.",
+      "text": "You know, he really doesn't have the best work ethic,",
       "startSec": 48.68,
       "endSec": 51.96,
       "zh": "你知道，他的工作态度真的不怎么样。"
@@ -131,63 +131,63 @@
     },
     {
       "id": "englishpod-dialogue-0035-018",
-      "text": "Yeah, but come on, Jeff.",
+      "text": "Yeah, but come on, Geoff,",
       "startSec": 57.36,
       "endSec": 58.9,
       "zh": "是啊，但拜托，杰夫。"
     },
     {
       "id": "englishpod-dialogue-0035-019",
-      "text": "As if you don't check Facebook at work.",
+      "text": "as if you don't check Facebook at work.",
       "startSec": 59.34,
       "endSec": 61.48,
       "zh": "好像你上班不刷Facebook似的。"
     },
     {
       "id": "englishpod-dialogue-0035-020",
-      "text": "Look, you hired this guy.",
+      "text": "Look, you hired this guy,",
       "startSec": 61.51,
       "endSec": 63.1,
       "zh": "听着，这人是你招的。"
     },
     {
       "id": "englishpod-dialogue-0035-021",
-      "text": "We've invested a lot of time and money in his training.",
+      "text": "we've invested a lot of time and money in his training,",
       "startSec": 63.32,
       "endSec": 65.84,
       "zh": "我们在他的培训上投入了大量时间和金钱。"
     },
     {
       "id": "englishpod-dialogue-0035-022",
-      "text": "So now it's up to you to coach him.",
+      "text": "so now it's up to you to coach him.",
       "startSec": 66.18,
       "endSec": 68.12,
       "zh": "所以现在该由你来指导他。"
     },
     {
       "id": "englishpod-dialogue-0035-023",
-      "text": "Make it work, Jeff.",
+      "text": "Make it work, Geoff! A:",
       "startSec": 68.15,
       "endSec": 69.04,
       "zh": "想办法搞定，杰夫。"
     },
     {
       "id": "englishpod-dialogue-0035-024",
-      "text": "Make it work, Jeff.",
+      "text": "Make it work, Geoff.",
       "startSec": 74.58,
       "endSec": 75.67,
       "zh": "想办法搞定，杰夫。"
     },
     {
       "id": "englishpod-dialogue-0035-025",
-      "text": "You would say that, wouldn't you?",
+      "text": "You would say that, wouldn't you,",
       "startSec": 75.7,
       "endSec": 77.18,
       "zh": "你当然会这么说，对吧？"
     },
     {
       "id": "englishpod-dialogue-0035-026",
-      "text": "He is your cousin.",
+      "text": "he is your cousin;",
       "startSec": 77.21,
       "endSec": 78.1,
       "zh": "他是你表弟。"
@@ -201,7 +201,7 @@
     },
     {
       "id": "englishpod-dialogue-0035-028",
-      "text": "Make me hire your stupid, useless cousin.",
+      "text": "Make me hire your stupid, useless, cousin.",
       "startSec": 79.46,
       "endSec": 81.62,
       "zh": "逼我雇了你那个又蠢又没用的表弟。"

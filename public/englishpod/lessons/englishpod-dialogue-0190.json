@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 43.572,
-  "content": "EnglishPod.com\nIs everything ready for the big family barbecue tomorrow?\nYep, the steaks and chicken are marinated and I also bought hamburger buns.\nWe should also cook a couple dozen hot dogs and kebabs.\nYeah, good idea.\nWe could put some lawn furniture outside next to the grill.\nI also set up the tent outside so we can hide from the sun if it gets too hot.\nGreat!\nI asked Grace to bring cups and sirvettes as she is also bringing two big coolers for the beers This is gonna be a great barbecue.\nOh No, it's raining.",
+  "content": "EnglishPod.com\nIs everything ready for the big family barbecue tomorrow?\nYep. The steaks and chicken are marinated and I also bought hamburger buns.\nWe should also cook a couple dozen hot dogs and kebabs.\nYeah, good idea.\nWe can put some lawn furniture outside next to the grill.\nI also set up the tent outside so we can hide from the sun if it gets too hot.\nGreat!\nI asked Grace to bring cups and serviettes as she is also bringing two big coolers for the beers. B: This is gonna be a great barbecue!\nOh No, it's raining.",
   "cues": [
     {
       "id": "englishpod-dialogue-0190-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0190-003",
-      "text": "Yep, the steaks and chicken are marinated and I also bought hamburger buns.",
+      "text": "Yep. The steaks and chicken are marinated and I also bought hamburger buns.",
       "startSec": 9.32,
       "endSec": 13.08,
       "zh": "是的，牛排和鸡肉已经腌好了，我还买了汉堡面包。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0190-006",
-      "text": "We could put some lawn furniture outside next to the grill.",
+      "text": "We can put some lawn furniture outside next to the grill.",
       "startSec": 17.94,
       "endSec": 20.56,
       "zh": "我们可以在烤架旁边放一些户外家具。"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0190-009",
-      "text": "I asked Grace to bring cups and sirvettes as she is also bringing two big coolers for the beers This is gonna be a great barbecue.",
+      "text": "I asked Grace to bring cups and serviettes as she is also bringing two big coolers for the beers. B: This is gonna be a great barbecue!",
       "startSec": 25.28,
       "endSec": 32.84,
       "zh": "我让格蕾丝带杯子和餐巾纸，她还会带两个大冷藏箱来装啤酒。这将会是一场很棒的烧烤。"

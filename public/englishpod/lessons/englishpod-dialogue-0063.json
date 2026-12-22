@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "e9c9bd7bbd3e6bf8c85930fcf633f314214b9adcbff06efee74c9f8c7a325948",
   "duration": 59.899,
-  "content": "Good afternoon.\nMay I help you?\nYes.\nI'm here to see Joanna Stevens.\nI have an appointment at four.\nCertainly.\nMay I take your name?\nI'll let her know you've arrived.\nSure.\nIt's Josh O'Neill.\nMs. Stevens will be with you momentarily.\nCan I offer you something to drink?\nYes.\nCoffee would be nice.\nThank you.\nHere you are.\nMs. Stevens is ready for you now.\nI'll show you to her office right this way.\nJust watch your step here.",
+  "content": "Good afternoon.\nMay I help you?\nYes,\nI'm here to see Joanna Stevens.\nI have an appointment at four.\nCertainly,\nmay I take your name?\nI'll let her know you've arrived.\nSure,\nit's Josh O'Neil.\nMs. Stevens will be with you momentarily.\nCan I offer you something to drink?\nYes.\nCoffee would be nice,\nthank you.\nHere you are.\nMs. Stevens is ready for you now.\nI'll show you to her office, right this way.\nJust watch your step here...",
   "cues": [
     {
       "id": "englishpod-dialogue-0063-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0063-003",
-      "text": "Yes.",
+      "text": "Yes,",
       "startSec": 11.48,
       "endSec": 11.94,
       "zh": "是的。"
@@ -47,14 +47,14 @@
     },
     {
       "id": "englishpod-dialogue-0063-006",
-      "text": "Certainly.",
+      "text": "Certainly,",
       "startSec": 15.82,
       "endSec": 16.54,
       "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0063-007",
-      "text": "May I take your name?",
+      "text": "may I take your name?",
       "startSec": 16.96,
       "endSec": 18.04,
       "zh": "请问您的名字是？"
@@ -68,14 +68,14 @@
     },
     {
       "id": "englishpod-dialogue-0063-009",
-      "text": "Sure.",
+      "text": "Sure,",
       "startSec": 19.94,
       "endSec": 20.33,
       "zh": "当然。"
     },
     {
       "id": "englishpod-dialogue-0063-010",
-      "text": "It's Josh O'Neill.",
+      "text": "it's Josh O'Neil.",
       "startSec": 20.33,
       "endSec": 21.78,
       "zh": "我叫乔什·奥尼尔。"
@@ -103,14 +103,14 @@
     },
     {
       "id": "englishpod-dialogue-0063-014",
-      "text": "Coffee would be nice.",
+      "text": "Coffee would be nice,",
       "startSec": 29.88,
       "endSec": 30.7,
       "zh": "咖啡就好。"
     },
     {
       "id": "englishpod-dialogue-0063-015",
-      "text": "Thank you.",
+      "text": "thank you.",
       "startSec": 30.73,
       "endSec": 31.08,
       "zh": "谢谢。"
@@ -131,14 +131,14 @@
     },
     {
       "id": "englishpod-dialogue-0063-018",
-      "text": "I'll show you to her office right this way.",
+      "text": "I'll show you to her office, right this way.",
       "startSec": 43.14,
       "endSec": 45.9,
       "zh": "我这就带您去她的办公室。"
     },
     {
       "id": "englishpod-dialogue-0063-019",
-      "text": "Just watch your step here.",
+      "text": "Just watch your step here...",
       "startSec": 49.5,
       "endSec": 50.98,
       "zh": "这里请小心脚下。"

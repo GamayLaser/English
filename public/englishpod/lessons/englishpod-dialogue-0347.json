@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "7bc55aff97a7a66eea25785bf85b27631b89b9b343b9faed8d90a66d98dfaea4",
   "duration": 63.634,
-  "content": "EnglishPod.com Good\nafternoon.\nPassport and arrival card please.\nHere you are.\nWhere are you coming from?\nChina.\nIs this your country of birth or residence?\nI just work there.\nWhat is the purpose of your visit to the United States?\nI'm here on vacation.\nHow long do you plan to stay in the United States?\nAlmost three weeks.\nSir, you didn't fill out the information on your arrival card of where you'll be staying.\nOh, I'm sorry, but there are a couple different places I will travel to within the United States, so I wasn't sure what to put.\nYou must specify an address on the place where you will spend most of your time.\nOkay.\nHere you are.\nDo you have enough means to support yourself while you're here?\nYes, I have some travelers checks and two credit cards.\nVery good.\nDo you have anything to declare?\nNope.\nI only have my clothes and camera.\nVery well, sir.\nWelcome to the United States.\nEnjoy your visit.",
+  "content": "EnglishPod.com Good\nafternoon,\npassport and arrival card please.\nHere you are.\nWhere are you coming from?\nChina.\nIs this your country of birth or residence.\nI just work there.\nWhat is the purpose of your visit to the United States?\nI'm here on vacation.\nHow long do you plan to stay in the United States?\nAlmost three weeks.\nSir, you didn't fill out the information on your arrival card of where you will be staying.\nOh, I'm sorry, but there are a couple of different places I will travel to within the United States, so I wasn't sure what to put.\nYou must specify an address of the place where you will spend most of your time.\nOk,\nhere you are.\nDo you have enough means to support yourself while you are here?\nYes. I have some travellers cheques and two credit cards.\nVery good.\nDo you have anything to declare?\nNope.\nI only have my clothes and camera!\nVery well sir,\nwelcome to the United States,\nenjoy your visit.",
   "cues": [
     {
       "id": "englishpod-dialogue-0347-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0347-002",
-      "text": "afternoon.",
+      "text": "afternoon,",
       "startSec": 7.83,
       "endSec": 8.35,
       "zh": "下午好。"
     },
     {
       "id": "englishpod-dialogue-0347-003",
-      "text": "Passport and arrival card please.",
+      "text": "passport and arrival card please.",
       "startSec": 8.55,
       "endSec": 10.05,
       "zh": "请出示护照和入境卡。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0347-007",
-      "text": "Is this your country of birth or residence?",
+      "text": "Is this your country of birth or residence.",
       "startSec": 13.01,
       "endSec": 14.83,
       "zh": "这是您的出生国还是居住国？"
@@ -96,49 +96,49 @@
     },
     {
       "id": "englishpod-dialogue-0347-013",
-      "text": "Sir, you didn't fill out the information on your arrival card of where you'll be staying.",
+      "text": "Sir, you didn't fill out the information on your arrival card of where you will be staying.",
       "startSec": 24.61,
       "endSec": 28.73,
       "zh": "先生，您没有在入境卡上填写您将住宿的地址。"
     },
     {
       "id": "englishpod-dialogue-0347-014",
-      "text": "Oh, I'm sorry, but there are a couple different places I will travel to within the United States, so I wasn't sure what to put.",
+      "text": "Oh, I'm sorry, but there are a couple of different places I will travel to within the United States, so I wasn't sure what to put.",
       "startSec": 29.34,
       "endSec": 34.74,
       "zh": "哦，抱歉，但我在美国境内会去几个不同的地方，所以我不确定该填什么。"
     },
     {
       "id": "englishpod-dialogue-0347-015",
-      "text": "You must specify an address on the place where you will spend most of your time.",
+      "text": "You must specify an address of the place where you will spend most of your time.",
       "startSec": 34.8,
       "endSec": 38.68,
       "zh": "您必须填写一个您将度过大部分时间的地址。"
     },
     {
       "id": "englishpod-dialogue-0347-016",
-      "text": "Okay.",
+      "text": "Ok,",
       "startSec": 38.78,
       "endSec": 39.22,
       "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0347-017",
-      "text": "Here you are.",
+      "text": "here you are.",
       "startSec": 42.41,
       "endSec": 43.29,
       "zh": "给你。"
     },
     {
       "id": "englishpod-dialogue-0347-018",
-      "text": "Do you have enough means to support yourself while you're here?",
+      "text": "Do you have enough means to support yourself while you are here?",
       "startSec": 43.75,
       "endSec": 46.41,
       "zh": "您在这里期间有足够的资金支持自己吗？"
     },
     {
       "id": "englishpod-dialogue-0347-019",
-      "text": "Yes, I have some travelers checks and two credit cards.",
+      "text": "Yes. I have some travellers cheques and two credit cards.",
       "startSec": 46.53,
       "endSec": 49.03,
       "zh": "有，我有一些旅行支票和两张信用卡。"
@@ -166,28 +166,28 @@
     },
     {
       "id": "englishpod-dialogue-0347-023",
-      "text": "I only have my clothes and camera.",
+      "text": "I only have my clothes and camera!",
       "startSec": 52.25,
       "endSec": 53.85,
       "zh": "我只有衣服和相机。"
     },
     {
       "id": "englishpod-dialogue-0347-024",
-      "text": "Very well, sir.",
+      "text": "Very well sir,",
       "startSec": 54.05,
       "endSec": 54.89,
       "zh": "好的，先生。"
     },
     {
       "id": "englishpod-dialogue-0347-025",
-      "text": "Welcome to the United States.",
+      "text": "welcome to the United States,",
       "startSec": 55.25,
       "endSec": 56.59,
       "zh": "欢迎来到美国。"
     },
     {
       "id": "englishpod-dialogue-0347-026",
-      "text": "Enjoy your visit.",
+      "text": "enjoy your visit.",
       "startSec": 56.89,
       "endSec": 57.71,
       "zh": "祝您旅途愉快。"

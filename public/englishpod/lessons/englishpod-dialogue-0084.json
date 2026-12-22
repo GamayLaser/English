@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "cfb16be8f09761dba4dc4d476ebfffa6e4d662c5360c9a3d0670b12632920736",
   "duration": 64.549,
-  "content": "EnglishPod.com\nHello, sir.\nHow can I help you?\nYes, I need this prescription, please.\nLet's see.\nOkay, so 50 milligrams of Prozac.\nWould you prefer this in capsule or tablet?\nCapsules are fine.\nOkay.\nYou should take one capsule three times a day.\nBe sure not to take it on an empty stomach and also don't ever mix it with alcohol.\nAh, yes I know.\nIt's not the first time I'm taking this.\nDon't worry, I won't overdose.\nOkay, anything else I can get you?\nOh yes, I almost forgot.\nCan I also get some eye drops and some condoms?\nSure.\nDarn condoms aren't registered in our system.\nOh well, that's okay.\nI'll get some later, thanks.\nReally, it's no problem.\nJust hang on there a sec.\nCan I get a price check on Funtimes Ribbed Connems, please.\nOh.\nWow.",
+  "content": "EnglishPod.com\nHello sir,\nhow can I help you?\nYes, I need this prescription please.\nLet's see.\nOkay, so 50 mg of Prozac,\nwould you prefer this in capsule or tablet?\nCapsules are fine.\nOkay,\nyou should take 1 capsule 3 times a day.\nBe sure not to take it on an empty stomach, and also, don't ever mix it with alcohol!\nYes, I know.\nIt's not the first time I'm taking this!\nDon't worry, I won't overdose!\nOkay, anything else I can get you?\nOh, yes, I almost forgot!\nCan I also get some eye drops and um, some condoms?\nSure.\nDarn condoms aren't registered in our system.\nOh, well that's okay,\nI'll get some later, thanks...\nReally it's no problem.\nJust hang on there a sec.\nCan I get a price check on \" Fun Times Ribbed Condoms\" please!\nOh.\nWow.",
   "cues": [
     {
       "id": "englishpod-dialogue-0084-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0084-002",
-      "text": "Hello, sir.",
+      "text": "Hello sir,",
       "startSec": 6.74,
       "endSec": 7.72,
       "zh": "您好，先生。"
     },
     {
       "id": "englishpod-dialogue-0084-003",
-      "text": "How can I help you?",
+      "text": "how can I help you?",
       "startSec": 8.02,
       "endSec": 8.96,
       "zh": "有什么可以帮您的吗？"
     },
     {
       "id": "englishpod-dialogue-0084-004",
-      "text": "Yes, I need this prescription, please.",
+      "text": "Yes, I need this prescription please.",
       "startSec": 9.32,
       "endSec": 12.02,
       "zh": "是的，请帮我配一下这个处方。"
@@ -47,14 +47,14 @@
     },
     {
       "id": "englishpod-dialogue-0084-006",
-      "text": "Okay, so 50 milligrams of Prozac.",
+      "text": "Okay, so 50 mg of Prozac,",
       "startSec": 13.5,
       "endSec": 16.34,
       "zh": "好的，50毫克的百忧解。"
     },
     {
       "id": "englishpod-dialogue-0084-007",
-      "text": "Would you prefer this in capsule or tablet?",
+      "text": "would you prefer this in capsule or tablet?",
       "startSec": 16.58,
       "endSec": 18.8,
       "zh": "您想要胶囊还是片剂？"
@@ -68,42 +68,42 @@
     },
     {
       "id": "englishpod-dialogue-0084-009",
-      "text": "Okay.",
+      "text": "Okay,",
       "startSec": 20.32,
       "endSec": 20.84,
       "zh": "好的。"
     },
     {
       "id": "englishpod-dialogue-0084-010",
-      "text": "You should take one capsule three times a day.",
+      "text": "you should take 1 capsule 3 times a day.",
       "startSec": 20.98,
       "endSec": 23.54,
       "zh": "您应该每天服用三次，每次一粒胶囊。"
     },
     {
       "id": "englishpod-dialogue-0084-011",
-      "text": "Be sure not to take it on an empty stomach and also don't ever mix it with alcohol.",
+      "text": "Be sure not to take it on an empty stomach, and also, don't ever mix it with alcohol!",
       "startSec": 23.86,
       "endSec": 28.49,
       "zh": "注意不要空腹服用，也绝对不要和酒精混用。"
     },
     {
       "id": "englishpod-dialogue-0084-012",
-      "text": "Ah, yes I know.",
+      "text": "Yes, I know.",
       "startSec": 28.52,
       "endSec": 30.0,
       "zh": "啊，是的，我知道。"
     },
     {
       "id": "englishpod-dialogue-0084-013",
-      "text": "It's not the first time I'm taking this.",
+      "text": "It's not the first time I'm taking this!",
       "startSec": 30.34,
       "endSec": 31.66,
       "zh": "我不是第一次吃这个药了。"
     },
     {
       "id": "englishpod-dialogue-0084-014",
-      "text": "Don't worry, I won't overdose.",
+      "text": "Don't worry, I won't overdose!",
       "startSec": 31.92,
       "endSec": 33.16,
       "zh": "别担心，我不会过量服用的。"
@@ -117,14 +117,14 @@
     },
     {
       "id": "englishpod-dialogue-0084-016",
-      "text": "Oh yes, I almost forgot.",
+      "text": "Oh, yes, I almost forgot!",
       "startSec": 37.4,
       "endSec": 39.08,
       "zh": "哦，对了，我差点忘了。"
     },
     {
       "id": "englishpod-dialogue-0084-017",
-      "text": "Can I also get some eye drops and some condoms?",
+      "text": "Can I also get some eye drops and um, some condoms?",
       "startSec": 39.34,
       "endSec": 42.58,
       "zh": "能再给我拿点眼药水和一些避孕套吗？"
@@ -145,21 +145,21 @@
     },
     {
       "id": "englishpod-dialogue-0084-020",
-      "text": "Oh well, that's okay.",
+      "text": "Oh, well that's okay,",
       "startSec": 47.76,
       "endSec": 48.8,
       "zh": "哦，没关系。"
     },
     {
       "id": "englishpod-dialogue-0084-021",
-      "text": "I'll get some later, thanks.",
+      "text": "I'll get some later, thanks...",
       "startSec": 49.0,
       "endSec": 49.98,
       "zh": "我晚点再买，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0084-022",
-      "text": "Really, it's no problem.",
+      "text": "Really it's no problem.",
       "startSec": 50.24,
       "endSec": 51.28,
       "zh": "真的，没问题的。"
@@ -173,7 +173,7 @@
     },
     {
       "id": "englishpod-dialogue-0084-024",
-      "text": "Can I get a price check on Funtimes Ribbed Connems, please.",
+      "text": "Can I get a price check on \" Fun Times Ribbed Condoms\" please!",
       "startSec": 55.02,
       "endSec": 58.24,
       "zh": "请帮我查一下“欢乐时光”螺纹避孕套的价格。"

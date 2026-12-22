@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "1d32780b706d9b483e308ba3941b33f39a0b9af998251e09ec00aacb256ed8eb",
   "duration": 40.777,
-  "content": "EnglishPod.com Are\nyou okay?\nYou seem a bit anxious.\nYeah, I'm okay.\nI've been having a lot of mood swings lately.\nI think it has to do with the pills my doctor prescribed that are causing chaos on my hormones.\nSo you mean you feel ecstatic one minute and then blew the next?\nYeah, it's weird.\nFor example, just this morning I was feeling detached and lonely.\nEven though there was really no reason to feel that way.\nWell, maybe your mood will swing positively and you will feel confident, brave and hopeful.\nI hope you're right.",
+  "content": "EnglishPod.com Are\nyou ok?\nYou seem a bit anxious.\nYeah I'm OK, I\nhave been having a lot of mood swings lately.\nI think it has to do with the pills my doctor prescribed that are causing chaos on my hormones.\nSo you mean you feel ecstatic one minute and then blue the next?\nYeah, it's weird.\nFor example just this morning I was feeling detached and lonely,\neven though there was really no reason to feel that way.\nWell, maybe your mood will swing positively and you will feel confident, brave and hopeful!\nI hope you are right.",
   "cues": [
     {
       "id": "englishpod-dialogue-0362-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0362-002",
-      "text": "you okay?",
+      "text": "you ok?",
       "startSec": 7.0,
       "endSec": 7.58,
       "zh": "还好吗？"
@@ -33,14 +33,14 @@
     },
     {
       "id": "englishpod-dialogue-0362-004",
-      "text": "Yeah, I'm okay.",
+      "text": "Yeah I'm OK, I",
       "startSec": 9.62,
       "endSec": 10.62,
       "zh": "嗯，我没事。"
     },
     {
       "id": "englishpod-dialogue-0362-005",
-      "text": "I've been having a lot of mood swings lately.",
+      "text": "have been having a lot of mood swings lately.",
       "startSec": 10.86,
       "endSec": 12.8,
       "zh": "我最近情绪波动很大。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0362-007",
-      "text": "So you mean you feel ecstatic one minute and then blew the next?",
+      "text": "So you mean you feel ecstatic one minute and then blue the next?",
       "startSec": 17.94,
       "endSec": 21.48,
       "zh": "所以你是说你一会儿欣喜若狂，一会儿又情绪低落？"
@@ -68,28 +68,28 @@
     },
     {
       "id": "englishpod-dialogue-0362-009",
-      "text": "For example, just this morning I was feeling detached and lonely.",
+      "text": "For example just this morning I was feeling detached and lonely,",
       "startSec": 23.08,
       "endSec": 26.2,
       "zh": "比如，就在今天早上，我还觉得疏离又孤独。"
     },
     {
       "id": "englishpod-dialogue-0362-010",
-      "text": "Even though there was really no reason to feel that way.",
+      "text": "even though there was really no reason to feel that way.",
       "startSec": 26.6,
       "endSec": 29.0,
       "zh": "尽管真的没有理由有那种感觉。"
     },
     {
       "id": "englishpod-dialogue-0362-011",
-      "text": "Well, maybe your mood will swing positively and you will feel confident, brave and hopeful.",
+      "text": "Well, maybe your mood will swing positively and you will feel confident, brave and hopeful!",
       "startSec": 29.22,
       "endSec": 34.26,
       "zh": "嗯，也许你的情绪会往好的方向转变，你会感到自信、勇敢、充满希望。"
     },
     {
       "id": "englishpod-dialogue-0362-012",
-      "text": "I hope you're right.",
+      "text": "I hope you are right.",
       "startSec": 34.52,
       "endSec": 35.4,
       "zh": "希望你说得对。"

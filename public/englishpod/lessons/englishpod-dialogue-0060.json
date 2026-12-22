@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "aff2fc9309a9a3ffad04e17c1f2484d5fc8ac38b1a610f2eaa8ae0b6bf6a4833",
   "duration": 83.252,
-  "content": "EnglishPod.com\nAlright, drag her over here and help me tie her up.\nI can't believe she fell for it.\nShe is a lot more gullible than I thought.\nWell, you gotta admit, my acting was brilliant.\nWhatever.\nI was the one that convinced her to come.\nLook, she's waking up.\nWhat's going on, Ellen?\nWhat are you doing?\nThe cat's out of the bag, you witch!\nYou can stop pretending now.\nYeah, Lois.\nWe know who you are.\nNow we want some answers.\nWhy are you here?\nYou can't stop me!\nRun!",
+  "content": "EnglishPod.com\nAll right, drag her over here, and help me tie her up.\nI can't believe she fell for it!\nShe is a lot more gullible than I thought!\nWell, you gotta admit, my acting was brilliant!\nWhatever.\nI was the one that convinced her to come.\nLook, she's waking up!\nWhat's going on? Ellen?\nWhat are you doing?\nThe cat's out of the bag, you witch!\nYou can stop pretending, now!\nYeah Lois,\nwe know who you are!\nNow, we want some answers!\nWhy are you here?\nYou can't stop me!\nRun!",
   "cues": [
     {
       "id": "englishpod-dialogue-0060-001",
@@ -19,28 +19,28 @@
     },
     {
       "id": "englishpod-dialogue-0060-002",
-      "text": "Alright, drag her over here and help me tie her up.",
+      "text": "All right, drag her over here, and help me tie her up.",
       "startSec": 8.86,
       "endSec": 12.92,
       "zh": "好了，把她拖过来，帮我绑住她。"
     },
     {
       "id": "englishpod-dialogue-0060-003",
-      "text": "I can't believe she fell for it.",
+      "text": "I can't believe she fell for it!",
       "startSec": 14.38,
       "endSec": 16.38,
       "zh": "真不敢相信她会上当。"
     },
     {
       "id": "englishpod-dialogue-0060-004",
-      "text": "She is a lot more gullible than I thought.",
+      "text": "She is a lot more gullible than I thought!",
       "startSec": 16.66,
       "endSec": 19.12,
       "zh": "她比我想象的好骗多了。"
     },
     {
       "id": "englishpod-dialogue-0060-005",
-      "text": "Well, you gotta admit, my acting was brilliant.",
+      "text": "Well, you gotta admit, my acting was brilliant!",
       "startSec": 19.22,
       "endSec": 22.34,
       "zh": "不过你得承认，我的演技很棒。"
@@ -61,14 +61,14 @@
     },
     {
       "id": "englishpod-dialogue-0060-008",
-      "text": "Look, she's waking up.",
+      "text": "Look, she's waking up!",
       "startSec": 27.14,
       "endSec": 29.34,
       "zh": "看，她醒了。"
     },
     {
       "id": "englishpod-dialogue-0060-009",
-      "text": "What's going on, Ellen?",
+      "text": "What's going on? Ellen?",
       "startSec": 31.12,
       "endSec": 33.06,
       "zh": "怎么回事，艾伦？"
@@ -89,28 +89,28 @@
     },
     {
       "id": "englishpod-dialogue-0060-012",
-      "text": "You can stop pretending now.",
+      "text": "You can stop pretending, now!",
       "startSec": 37.94,
       "endSec": 39.26,
       "zh": "你不用再装了。"
     },
     {
       "id": "englishpod-dialogue-0060-013",
-      "text": "Yeah, Lois.",
+      "text": "Yeah Lois,",
       "startSec": 39.5,
       "endSec": 40.42,
       "zh": "是啊，洛伊丝。"
     },
     {
       "id": "englishpod-dialogue-0060-014",
-      "text": "We know who you are.",
+      "text": "we know who you are!",
       "startSec": 40.66,
       "endSec": 41.86,
       "zh": "我们知道你是谁。"
     },
     {
       "id": "englishpod-dialogue-0060-015",
-      "text": "Now we want some answers.",
+      "text": "Now, we want some answers!",
       "startSec": 42.2,
       "endSec": 43.72,
       "zh": "现在我们想要一些答案。"

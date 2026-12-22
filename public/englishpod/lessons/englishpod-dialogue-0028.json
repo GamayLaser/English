@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "f59ebfb402254917dccbdd656e264c9d401da1fb7c8f9913d3ef06c05c962bcd",
   "duration": 77.323,
-  "content": "EnglishPod.com\nI'm so relieved that your ankle wasn't broken.\nI feel just awful about this whole thing.\nI want to make it up to you.\nLet me take you out to dinner tonight, my treat.\nOh, that sounds great.\nI'd love to.\nHere's my address.\nPick me up at eight.\nPerfect.\nThank you for such a lovely evening.\nThe food was amazing and I had a great time.\nMe too.\nYou look so beautiful tonight.\nI wish this night would never end.\nThere's something that I have to tell you.\nBut what is it?\nI woke up today thinking that this would be just like any other day.\nWhen I was wrong.\nThe twist of fate brought us together.\nI crashed into your life and you into mine And this may sound crazy, but I'm falling in love with you Veronica.",
+  "content": "EnglishPod.com\nI'm so relieved that your ankle wasn't broken!\nI feel just awful about this whole thing.\nI wanna make it up to you.\nLet me take you out to dinner tonight. My treat.\nThat sounds great!\nI'd love to!\nHere is my address.\nPick me up at eight?\nPerfect!\nThank you for such a lovely evening!\nThe food was amazing, and I had a great time.\nMe too.\nYou look so beautiful tonight!\nI wish this night would never end.\nThere's something I have to tell you...\nWhat is it?\nI woke up today thinking this would be just like any other ordinary day,\nbut I was wrong.\nA twist of fate brought us together.\nI crashed into your life and you into mine, and this may sound crazy, but I'm falling",
   "cues": [
     {
       "id": "englishpod-dialogue-0028-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0028-002",
-      "text": "I'm so relieved that your ankle wasn't broken.",
+      "text": "I'm so relieved that your ankle wasn't broken!",
       "startSec": 7.0,
       "endSec": 9.1,
       "zh": "你的脚踝没骨折，我真是松了一口气。"
@@ -33,63 +33,63 @@
     },
     {
       "id": "englishpod-dialogue-0028-004",
-      "text": "I want to make it up to you.",
+      "text": "I wanna make it up to you.",
       "startSec": 11.7,
       "endSec": 12.96,
       "zh": "我想补偿你。"
     },
     {
       "id": "englishpod-dialogue-0028-005",
-      "text": "Let me take you out to dinner tonight, my treat.",
+      "text": "Let me take you out to dinner tonight. My treat.",
       "startSec": 13.08,
       "endSec": 14.88,
       "zh": "今晚让我请你出去吃晚饭吧，我请客。"
     },
     {
       "id": "englishpod-dialogue-0028-006",
-      "text": "Oh, that sounds great.",
+      "text": "That sounds great!",
       "startSec": 15.18,
       "endSec": 16.6,
       "zh": "哦，听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0028-007",
-      "text": "I'd love to.",
+      "text": "I'd love to!",
       "startSec": 16.78,
       "endSec": 17.58,
       "zh": "我很乐意。"
     },
     {
       "id": "englishpod-dialogue-0028-008",
-      "text": "Here's my address.",
+      "text": "Here is my address.",
       "startSec": 18.22,
       "endSec": 19.14,
       "zh": "这是我的地址。"
     },
     {
       "id": "englishpod-dialogue-0028-009",
-      "text": "Pick me up at eight.",
+      "text": "Pick me up at eight?",
       "startSec": 19.58,
       "endSec": 20.38,
       "zh": "八点来接我。"
     },
     {
       "id": "englishpod-dialogue-0028-010",
-      "text": "Perfect.",
+      "text": "Perfect!",
       "startSec": 20.86,
       "endSec": 21.34,
       "zh": "太好了。"
     },
     {
       "id": "englishpod-dialogue-0028-011",
-      "text": "Thank you for such a lovely evening.",
+      "text": "Thank you for such a lovely evening!",
       "startSec": 34.68,
       "endSec": 36.62,
       "zh": "谢谢你给我这么美好的一个夜晚。"
     },
     {
       "id": "englishpod-dialogue-0028-012",
-      "text": "The food was amazing and I had a great time.",
+      "text": "The food was amazing, and I had a great time.",
       "startSec": 36.72,
       "endSec": 39.42,
       "zh": "食物很棒，我玩得很开心。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0028-014",
-      "text": "You look so beautiful tonight.",
+      "text": "You look so beautiful tonight!",
       "startSec": 40.44,
       "endSec": 42.54,
       "zh": "你今晚看起来真美。"
@@ -117,42 +117,42 @@
     },
     {
       "id": "englishpod-dialogue-0028-016",
-      "text": "There's something that I have to tell you.",
+      "text": "There's something I have to tell you...",
       "startSec": 44.96,
       "endSec": 46.4,
       "zh": "有件事我必须告诉你。"
     },
     {
       "id": "englishpod-dialogue-0028-017",
-      "text": "But what is it?",
+      "text": "What is it?",
       "startSec": 46.74,
       "endSec": 47.64,
       "zh": "但是什么事呢？"
     },
     {
       "id": "englishpod-dialogue-0028-018",
-      "text": "I woke up today thinking that this would be just like any other day.",
+      "text": "I woke up today thinking this would be just like any other ordinary day,",
       "startSec": 47.88,
       "endSec": 51.78,
       "zh": "今天醒来时，我以为这会是和往常一样的一天。"
     },
     {
       "id": "englishpod-dialogue-0028-019",
-      "text": "When I was wrong.",
+      "text": "but I was wrong.",
       "startSec": 52.52,
       "endSec": 53.34,
       "zh": "但我错了。"
     },
     {
       "id": "englishpod-dialogue-0028-020",
-      "text": "The twist of fate brought us together.",
+      "text": "A twist of fate brought us together.",
       "startSec": 54.3,
       "endSec": 55.78,
       "zh": "命运的转折让我们走到了一起。"
     },
     {
       "id": "englishpod-dialogue-0028-021",
-      "text": "I crashed into your life and you into mine And this may sound crazy, but I'm falling in love with you Veronica.",
+      "text": "I crashed into your life and you into mine, and this may sound crazy, but I'm falling",
       "startSec": 56.1,
       "endSec": 61.62,
       "zh": "我闯进了你的生活，你也闯进了我的。这听起来可能有点疯狂，但我爱上你了，维罗妮卡。"

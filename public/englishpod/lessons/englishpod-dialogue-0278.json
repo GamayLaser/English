@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "11d17991656ffd25d4c76829b2d5a1a309421e452475eeb892c5c9bf4a6c0960",
   "duration": 87.38,
-  "content": "EnglishPod.com Hi\nthere!\nI am looking for a new car.\nI have this old Ford Pinto that I would like to trade in.\nI see.\nYou are in luck this month because all of our 2010 models are on sale.\nIt is a perfect time to buy a new car since it's the end of the year.\nPerfect!\nI like this one.\nThat is the Ford Focus, a very light but powerful vehicle.\nIt comes with dual-side airbags, power steering and power windows, tinted windows and your choice of either automatic or manual transmission.\nSounds like a good car.\nHow many miles to the gallon?\nIt is a very fuel efficient vehicle, giving you about 34 miles in the city and 40 on the highway.\nThat is really convenient, especially now the fuel prices are so high.\nWhat's under the hood?\nA very powerful 2.5 liter turbocharged engine.\nTrust me, this car is fast.\nNow for the most difficult question.\nWhat is the price tag for this lovely vehicle?\nVery affordable, ma'am.\nYou can take it out of this lot today with zero down payment and no interest for the first year.\nYou can test drive it now and we can sign the papers when we get back.\nGreat!\nLet's do it!",
+  "content": "EnglishPod.com Hi\nthere!\nI am looking for a new car.\nI have this old Ford Pinto that I would like to trade in.\nI see.\nYou are in luck this month because all of our models are on sale!\nIt is a perfect time to buy a new car since it's the end of the year, A:\nPerfect!\nI like this one.\nThat is the Ford Focus. A very light but powerful vehicle.\nIt comes with dual side airbags, power steering and power windows, tinted windows and your choice of either automatic or manual transmission.\nSounds like a good car!\nHow many miles to the gallon?\nIt is a very fuel efficient vehicle giving you about 34 miles in the city and 40 on the highway.\nThat is really convenient. Especially now that fuel prices are so high!\nWhat's under the hood?\nA very powerful 2.5-liter turbocharged engine,\nTrust me, this car is fast!\nNow for the most difficult question.\nWhat is the price tag for this lovely vehicle?\nVery affordable sir.\nYou can take it out of this lot today with 0% down payment and no interest for the first year!\nYou can test drive it now and we can sign the papers when we get back.\nGreat!\nLet's do it!",
   "cues": [
     {
       "id": "englishpod-dialogue-0278-001",
@@ -47,14 +47,14 @@
     },
     {
       "id": "englishpod-dialogue-0278-006",
-      "text": "You are in luck this month because all of our 2010 models are on sale.",
+      "text": "You are in luck this month because all of our models are on sale!",
       "startSec": 16.06,
       "endSec": 20.26,
       "zh": "您这个月运气真好，因为我们所有 2010 款车型都在促销。"
     },
     {
       "id": "englishpod-dialogue-0278-007",
-      "text": "It is a perfect time to buy a new car since it's the end of the year.",
+      "text": "It is a perfect time to buy a new car since it's the end of the year, A:",
       "startSec": 20.72,
       "endSec": 24.6,
       "zh": "现在是年底，正是买新车的好时机。"
@@ -75,21 +75,21 @@
     },
     {
       "id": "englishpod-dialogue-0278-010",
-      "text": "That is the Ford Focus, a very light but powerful vehicle.",
+      "text": "That is the Ford Focus. A very light but powerful vehicle.",
       "startSec": 27.92,
       "endSec": 32.02,
       "zh": "那是福特福克斯，一款非常轻便但动力强劲的车。"
     },
     {
       "id": "englishpod-dialogue-0278-011",
-      "text": "It comes with dual-side airbags, power steering and power windows, tinted windows and your choice of either automatic or manual transmission.",
+      "text": "It comes with dual side airbags, power steering and power windows, tinted windows and your choice of either automatic or manual transmission.",
       "startSec": 32.36,
       "endSec": 40.68,
       "zh": "它配有双侧安全气囊、动力转向和电动车窗、有色玻璃，您还可以选择自动挡或手动挡。"
     },
     {
       "id": "englishpod-dialogue-0278-012",
-      "text": "Sounds like a good car.",
+      "text": "Sounds like a good car!",
       "startSec": 40.88,
       "endSec": 42.4,
       "zh": "听起来是辆好车。"
@@ -103,14 +103,14 @@
     },
     {
       "id": "englishpod-dialogue-0278-014",
-      "text": "It is a very fuel efficient vehicle, giving you about 34 miles in the city and 40 on the highway.",
+      "text": "It is a very fuel efficient vehicle giving you about 34 miles in the city and 40 on the highway.",
       "startSec": 44.68,
       "endSec": 50.34,
       "zh": "这是一款非常省油的车，市区大约 34 英里，高速 40 英里。"
     },
     {
       "id": "englishpod-dialogue-0278-015",
-      "text": "That is really convenient, especially now the fuel prices are so high.",
+      "text": "That is really convenient. Especially now that fuel prices are so high!",
       "startSec": 50.5,
       "endSec": 54.7,
       "zh": "那真的很方便，尤其是现在油价这么高。"
@@ -124,14 +124,14 @@
     },
     {
       "id": "englishpod-dialogue-0278-017",
-      "text": "A very powerful 2.5 liter turbocharged engine.",
+      "text": "A very powerful 2.5-liter turbocharged engine,",
       "startSec": 56.54,
       "endSec": 60.94,
       "zh": "一台非常强劲的 2.5 升涡轮增压发动机。"
     },
     {
       "id": "englishpod-dialogue-0278-018",
-      "text": "Trust me, this car is fast.",
+      "text": "Trust me, this car is fast!",
       "startSec": 61.36,
       "endSec": 63.06,
       "zh": "相信我，这车很快。"
@@ -152,14 +152,14 @@
     },
     {
       "id": "englishpod-dialogue-0278-021",
-      "text": "Very affordable, ma'am.",
+      "text": "Very affordable sir.",
       "startSec": 68.6,
       "endSec": 69.8,
       "zh": "非常实惠，女士。"
     },
     {
       "id": "englishpod-dialogue-0278-022",
-      "text": "You can take it out of this lot today with zero down payment and no interest for the first year.",
+      "text": "You can take it out of this lot today with 0% down payment and no interest for the first year!",
       "startSec": 70.06,
       "endSec": 75.48,
       "zh": "您今天就可以零首付、第一年免息把它开走。"

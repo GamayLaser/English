@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "1828c208b196d0417cb3e5982ee03b1c084c56ef23e3964fc5294702e241a308",
   "duration": 58.436,
-  "content": "EnglishPod.com.\nWhat seems to be the problem?\nI have a really bad toothache.\nMy cheek is swollen and I can't eat anything.\nLet's have a look.\nHmm, this doesn't look too good.\nI think we may have to pull out your wisdom tooth.\nIt's pressing against your molars and that's one of the reasons you are experiencing so much pain.\nWhen you pull my tooth, will you also have to extract the nerve and the root?\nFirst, we will take some x-rays and see what we're dealing with.\nI also noticed a small cavity up front here, so you are going to need a filling.\nI guess that's what I get for not flossing or brushing my teeth three times a day.\nIt could be that, or maybe you are eating too many sweets.\nIn any case, I'll administer an anesthetic and you won't feel a thing.",
+  "content": "EnglishPod.com.\nWhat seems to be the problem?\nI have a really bad toothache!\nMy cheek is swollen and I can't eat anything.\nLet's have a look.\nHmmm. This doesn't look too good.\nI think we may have to pull out your wisdom tooth.\nIt's pressing against your molars and that's one of the reasons you are experiencing so much pain.\nWhen you pull my tooth will you also have to extract the nerve and the root?\nFirst we will take some x-rays and see what we're dealing with.\nI also noticed a small cavity up front here, so you are going to need a filling.\nI guess that's what I get for not flossing or brushing my teeth three times a day.\nIt could be that, or maybe you are eating too many sweets.\nIn any case, I'll administer an anesthetic and you won't feel a thing!",
   "cues": [
     {
       "id": "englishpod-dialogue-0264-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0264-003",
-      "text": "I have a really bad toothache.",
+      "text": "I have a really bad toothache!",
       "startSec": 9.63,
       "endSec": 11.79,
       "zh": "我牙痛得厉害。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0264-006",
-      "text": "Hmm, this doesn't look too good.",
+      "text": "Hmmm. This doesn't look too good.",
       "startSec": 18.71,
       "endSec": 20.69,
       "zh": "嗯，情况看起来不太好。"
@@ -68,14 +68,14 @@
     },
     {
       "id": "englishpod-dialogue-0264-009",
-      "text": "When you pull my tooth, will you also have to extract the nerve and the root?",
+      "text": "When you pull my tooth will you also have to extract the nerve and the root?",
       "startSec": 28.73,
       "endSec": 34.41,
       "zh": "拔牙的时候，神经和牙根也要一起拔掉吗？"
     },
     {
       "id": "englishpod-dialogue-0264-010",
-      "text": "First, we will take some x-rays and see what we're dealing with.",
+      "text": "First we will take some x-rays and see what we're dealing with.",
       "startSec": 34.76,
       "endSec": 37.66,
       "zh": "我们先拍几张X光片，看看具体情况。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0264-014",
-      "text": "In any case, I'll administer an anesthetic and you won't feel a thing.",
+      "text": "In any case, I'll administer an anesthetic and you won't feel a thing!",
       "startSec": 50.66,
       "endSec": 53.82,
       "zh": "不管怎样，我会给你打麻药，你就什么感觉都没有了。"

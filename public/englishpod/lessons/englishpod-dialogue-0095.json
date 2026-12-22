@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "907c0808eb3c989d1f8346018dd6f243ac085173272064c0a68e0457e81499de",
   "duration": 50.051,
-  "content": "EnglishPod.com\nMike, what's going on, man?\nLong time no see.\nHey, Pat.\nYeah, I haven't seen you in ages.\nHow's it going?\nThings are going great.\nIt's funny running into you like this.\nSmall world, eh?\nYou know, just last week I ran into Matt as well.\nYeah?\nHow's he doing?\nHe's doing well.\nWe went out for a couple of beers and the funniest thing happened.\nOh, yeah?\nWell, we were talking and catching up on what we've been doing.\nTalking about work and family, when all of a sudden, Matt saw a mouse run under the chair and he completely lost it.\nHe started freaking out and screaming.\nHaha, really?\nYeah, and the funniest thing was, then he jumped onto his chair and started shrieking like a girl.\nHe should have been there.\nEveryone was staring and laughing.\nIt was hilarious.\nHaha!\nHaha!\nHaha!\nHaha!\nHaha!",
+  "content": "EnglishPod.com\nMike, what's going on, man?\nLong time no see!\nHey, Pat!\nYeah, I haven't seen you in ages!\nHow's it going?\nAre you? I'm doing great!\nIt's funny running into you like this.\nSmall world, eh?\nJust last week I ran into Matt as well.\nYeah?\nHow's he doing?\nHe's doing well.\nWe went out for a couple of beers and the funniest thing happened.\nOh yeah?\nWell, we were talking and catching up on what we've been doing,\ntalking about work and family, when all of a sudden, Matt saw a mouse run under his chair and he completely lost it!\nHe started freaking out, and screaming...\nHa ha, really?\nYeah, and the funniest thing was, that he jumped on to his chair and started shrieking like a girl.\nYou had to be there!\nEveryone was staring and laughing...\nIt was hilarious!\nHaha!\nHaha!\nHaha!\nHaha!\nHaha!",
   "cues": [
     {
       "id": "englishpod-dialogue-0095-001",
@@ -26,21 +26,21 @@
     },
     {
       "id": "englishpod-dialogue-0095-003",
-      "text": "Long time no see.",
+      "text": "Long time no see!",
       "startSec": 8.34,
       "endSec": 9.31,
       "zh": "好久不见。"
     },
     {
       "id": "englishpod-dialogue-0095-004",
-      "text": "Hey, Pat.",
+      "text": "Hey, Pat!",
       "startSec": 9.34,
       "endSec": 9.98,
       "zh": "嘿，帕特。"
     },
     {
       "id": "englishpod-dialogue-0095-005",
-      "text": "Yeah, I haven't seen you in ages.",
+      "text": "Yeah, I haven't seen you in ages!",
       "startSec": 10.24,
       "endSec": 11.48,
       "zh": "是啊，我好久没见到你了。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0095-007",
-      "text": "Things are going great.",
+      "text": "Are you? I'm doing great!",
       "startSec": 12.52,
       "endSec": 13.54,
       "zh": "一切都很好。"
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0095-010",
-      "text": "You know, just last week I ran into Matt as well.",
+      "text": "Just last week I ran into Matt as well.",
       "startSec": 16.92,
       "endSec": 19.04,
       "zh": "你知道吗，就在上周我也碰到了马特。"
@@ -110,63 +110,63 @@
     },
     {
       "id": "englishpod-dialogue-0095-015",
-      "text": "Oh, yeah?",
+      "text": "Oh yeah?",
       "startSec": 24.72,
       "endSec": 25.16,
       "zh": "哦，是吗？"
     },
     {
       "id": "englishpod-dialogue-0095-016",
-      "text": "Well, we were talking and catching up on what we've been doing.",
+      "text": "Well, we were talking and catching up on what we've been doing,",
       "startSec": 25.72,
       "endSec": 28.31,
       "zh": "嗯，我们聊着天，叙叙旧，说说最近都在忙什么。"
     },
     {
       "id": "englishpod-dialogue-0095-017",
-      "text": "Talking about work and family, when all of a sudden, Matt saw a mouse run under the chair and he completely lost it.",
+      "text": "talking about work and family, when all of a sudden, Matt saw a mouse run under his chair and he completely lost it!",
       "startSec": 28.34,
       "endSec": 33.75,
       "zh": "聊着工作和家庭，突然，马特看见一只老鼠跑到椅子下面，他完全失控了。"
     },
     {
       "id": "englishpod-dialogue-0095-018",
-      "text": "He started freaking out and screaming.",
+      "text": "He started freaking out, and screaming...",
       "startSec": 33.78,
       "endSec": 35.24,
       "zh": "他开始抓狂，尖叫起来。"
     },
     {
       "id": "englishpod-dialogue-0095-019",
-      "text": "Haha, really?",
+      "text": "Ha ha, really?",
       "startSec": 35.36,
       "endSec": 36.14,
       "zh": "哈哈，真的吗？"
     },
     {
       "id": "englishpod-dialogue-0095-020",
-      "text": "Yeah, and the funniest thing was, then he jumped onto his chair and started shrieking like a girl.",
+      "text": "Yeah, and the funniest thing was, that he jumped on to his chair and started shrieking like a girl.",
       "startSec": 36.5,
       "endSec": 40.86,
       "zh": "是啊，最搞笑的是，然后他跳到椅子上，像女孩一样尖叫起来。"
     },
     {
       "id": "englishpod-dialogue-0095-021",
-      "text": "He should have been there.",
+      "text": "You had to be there!",
       "startSec": 41.08,
       "endSec": 42.0,
       "zh": "你真该在场。"
     },
     {
       "id": "englishpod-dialogue-0095-022",
-      "text": "Everyone was staring and laughing.",
+      "text": "Everyone was staring and laughing...",
       "startSec": 42.24,
       "endSec": 43.62,
       "zh": "大家都在盯着看，笑个不停。"
     },
     {
       "id": "englishpod-dialogue-0095-023",
-      "text": "It was hilarious.",
+      "text": "It was hilarious!",
       "startSec": 43.66,
       "endSec": 44.52,
       "zh": "太搞笑了。"

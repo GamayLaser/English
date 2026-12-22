@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "d5ee1f8244db9584ed54da6d776f3fc342e00d54813ca3bfe4aab7dfd1f73876",
   "duration": 61.44,
-  "content": "EnglishPod.com\nGood evening, my name is Fabio.\nI'll be your waiter for tonight.\nMay I take your order?\nNo, I'm still working on it.\nThis menu is not even in English.\nWhat's good here?\nFor you, sir.\nI would recommend spaghetti and meatballs Does it come with coke and fries?\nIt comes with either soup or salad and a complimentary glass of wine, sir.\nI'll go with the spaghetti and meatballs, salad and the wine.\nExcellent choice.\nYour order will be ready soon.\nHow soon is soon?\n20 minutes?\nYou know what?\nI'll just go grab a burger across the street.",
+  "content": "EnglishPod.com\nGood evening. My name is Fabio,\nI'll be your waiter for tonight.\nMay I take your order?\nNo, I'm still working on it.\nThis menu is not even in English.\nWhat's good here?\nFor you sir,\nI would recommend spaghetti and meatballs. Does it come with coke and fries?\nIt comes with either soup or salad and a complimentary glass of wine, Sir.\nI'll go with the spaghetti and meatballs, salad and the wine.\nExcellent choice,\nyour order will be ready soon.\nHow soon is soon?\nTwenty minutes?\nYou know what?\nI'll just go grab a burger across the street.",
   "cues": [
     {
       "id": "englishpod-dialogue-0001-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0001-002",
-      "text": "Good evening, my name is Fabio.",
+      "text": "Good evening. My name is Fabio,",
       "startSec": 9.98,
       "endSec": 12.09,
       "zh": "晚上好，我叫法比奥。"
@@ -61,21 +61,21 @@
     },
     {
       "id": "englishpod-dialogue-0001-008",
-      "text": "For you, sir.",
+      "text": "For you sir,",
       "startSec": 21.32,
       "endSec": 22.23,
       "zh": "先生，为您推荐。"
     },
     {
       "id": "englishpod-dialogue-0001-009",
-      "text": "I would recommend spaghetti and meatballs Does it come with coke and fries?",
+      "text": "I would recommend spaghetti and meatballs. Does it come with coke and fries?",
       "startSec": 22.26,
       "endSec": 27.86,
       "zh": "我推荐肉丸意面。配可乐和薯条吗？"
     },
     {
       "id": "englishpod-dialogue-0001-010",
-      "text": "It comes with either soup or salad and a complimentary glass of wine, sir.",
+      "text": "It comes with either soup or salad and a complimentary glass of wine, Sir.",
       "startSec": 28.98,
       "endSec": 34.66,
       "zh": "配汤或沙拉，还有一杯赠送的葡萄酒，先生。"
@@ -89,14 +89,14 @@
     },
     {
       "id": "englishpod-dialogue-0001-012",
-      "text": "Excellent choice.",
+      "text": "Excellent choice,",
       "startSec": 40.98,
       "endSec": 42.4,
       "zh": "好选择。"
     },
     {
       "id": "englishpod-dialogue-0001-013",
-      "text": "Your order will be ready soon.",
+      "text": "your order will be ready soon.",
       "startSec": 42.74,
       "endSec": 45.02,
       "zh": "您的菜很快就好。"
@@ -110,7 +110,7 @@
     },
     {
       "id": "englishpod-dialogue-0001-015",
-      "text": "20 minutes?",
+      "text": "Twenty minutes?",
       "startSec": 47.9,
       "endSec": 48.84,
       "zh": "20分钟？"

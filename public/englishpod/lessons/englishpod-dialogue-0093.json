@@ -8,11 +8,11 @@
   "kind": "dg",
   "pdfSha256": "96103338bf1165214e79ea438b346751b0adae3bf5ac490bfed538bdba52653a",
   "duration": 73.927,
-  "content": "It's a beautiful day here in New Zealand at the Men's Volleyball World Championship.\nMy name is Rick Fields and I'm joined by the man with the plan, Bob Copeland.\nThank you, Rick.\nWe've got a very exciting encounter ahead of us today as two powerhouse teams, Brazil and China, face off against each other and try to qualify for the next round.\nWithout a doubt, both teams are in top shape and this will prove to be a competitive match.\nThe ref signals the start of the game and here we go!\nRibert who serves and China quickly receives the ball.\nChun bumps it to the center and a very nice set by Chun.\nXu spikes it.\nWow what a great hit.\nThe Brazilian blockers anticipated the play and tried to block him but he managed to get the ball in.\nGreat play.\nIt's China's service now.\nWhat a superb jump serve by Li.\nOh oh and we have a let's serve.\nThe ball was coming in fast and almost made it over the net.\nBrazil calls for a time out and we'll be right back after a short commercial break.",
+  "content": "It's a beautiful day here in New Zealand at the Men's Volleyball world championship.\nMy name is Rick Fields and I'm joined by the man with the plan, Bob Copeland.\nThank you, Rick.\nWe've got a very exciting encounter ahead of us today as two powerhouse teams, Brazil and China, face off against each other and try to qualify for the next round.\nWithout a doubt, both teams are in top shape and this will prove to be a competitive match.\nThe ref signals the start of the game and here we go.\nRibeiro serves and China quickly receives the ball.\nChen bumps it to the setter, and... a very nice set by Chen!\nXu spikes it!\nWow, what a great hit!\nThe Brazilian blockers anticipated the play and tried to block him but he managed to get the ball in!\nGreat play.\nIt's China's service now.\nWhat a superb jump serve by Li,\noh, and we have a let serve.\nThe ball was coming in fast and almost made it over the net.\nBrazil calls for a time out and we'll be right back, after a short commercial break.",
   "cues": [
     {
       "id": "englishpod-dialogue-0093-001",
-      "text": "It's a beautiful day here in New Zealand at the Men's Volleyball World Championship.",
+      "text": "It's a beautiful day here in New Zealand at the Men's Volleyball world championship.",
       "startSec": 9.0,
       "endSec": 12.94,
       "zh": "今天在新西兰举行的男子排球世界锦标赛上，天气真好。"
@@ -47,42 +47,42 @@
     },
     {
       "id": "englishpod-dialogue-0093-006",
-      "text": "The ref signals the start of the game and here we go!",
+      "text": "The ref signals the start of the game and here we go.",
       "startSec": 33.14,
       "endSec": 35.36,
       "zh": "裁判示意比赛开始，我们开始了！"
     },
     {
       "id": "englishpod-dialogue-0093-007",
-      "text": "Ribert who serves and China quickly receives the ball.",
+      "text": "Ribeiro serves and China quickly receives the ball.",
       "startSec": 36.14,
       "endSec": 38.92,
       "zh": "里贝特发球，中国队迅速接球。"
     },
     {
       "id": "englishpod-dialogue-0093-008",
-      "text": "Chun bumps it to the center and a very nice set by Chun.",
+      "text": "Chen bumps it to the setter, and... a very nice set by Chen!",
       "startSec": 39.3,
       "endSec": 42.84,
       "zh": "春把球垫到中路，春的传球非常漂亮。"
     },
     {
       "id": "englishpod-dialogue-0093-009",
-      "text": "Xu spikes it.",
+      "text": "Xu spikes it!",
       "startSec": 43.24,
       "endSec": 44.34,
       "zh": "徐扣球。"
     },
     {
       "id": "englishpod-dialogue-0093-010",
-      "text": "Wow what a great hit.",
+      "text": "Wow, what a great hit!",
       "startSec": 44.58,
       "endSec": 45.8,
       "zh": "哇，打得太棒了。"
     },
     {
       "id": "englishpod-dialogue-0093-011",
-      "text": "The Brazilian blockers anticipated the play and tried to block him but he managed to get the ball in.",
+      "text": "The Brazilian blockers anticipated the play and tried to block him but he managed to get the ball in!",
       "startSec": 46.2,
       "endSec": 51.28,
       "zh": "巴西的拦网手预判到了这个球，试图拦住他，但他还是把球打进了界内。"
@@ -103,14 +103,14 @@
     },
     {
       "id": "englishpod-dialogue-0093-014",
-      "text": "What a superb jump serve by Li.",
+      "text": "What a superb jump serve by Li,",
       "startSec": 55.46,
       "endSec": 57.5,
       "zh": "李的跳发球太棒了。"
     },
     {
       "id": "englishpod-dialogue-0093-015",
-      "text": "Oh oh and we have a let's serve.",
+      "text": "oh, and we have a let serve.",
       "startSec": 57.8,
       "endSec": 60.0,
       "zh": "哦哦，我们有一个擦网球。"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0093-017",
-      "text": "Brazil calls for a time out and we'll be right back after a short commercial break.",
+      "text": "Brazil calls for a time out and we'll be right back, after a short commercial break.",
       "startSec": 62.98,
       "endSec": 67.02,
       "zh": "巴西队请求暂停，我们稍作休息后马上回来。"

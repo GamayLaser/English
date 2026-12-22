@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "c86f729dab4f06ebe28707d30c136577c74cc5df0dba1a5762d0b676320cc65c",
   "duration": 30.981,
-  "content": "EnglishPod.com\nLily, I found a pair of men's boxers in the laundry machine this morning.\nWhat?\nThat's weird.\nAre they your boyfriends?\nNah, Kevin only wears briefs.\nPlus, this pair is extra small.\nWhat do they look like?\nThey're light blue with thin pink stripes.\nOh, and there's a Snoopy on it, which is hilarious.\nThose are my undies.\nyou",
+  "content": "EnglishPod.com\nLily, Ifound a pair of men's boxers in the laundry machine this morning!\nWhat?!\nThat's weird.\nAre they your boyfriend's?\nNah, Kevin only wears briefs.\nPlus, this pair is extra small!\nWhat do they look like?\nThey're light blue with thin pink stripes...\nOh, and there's a Snoopy on it which is hilarious, hahah...\nThose are my undies!\nYou",
   "cues": [
     {
       "id": "englishpod-dialogue-0308-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0308-002",
-      "text": "Lily, I found a pair of men's boxers in the laundry machine this morning.",
+      "text": "Lily, Ifound a pair of men's boxers in the laundry machine this morning!",
       "startSec": 7.62,
       "endSec": 11.18,
       "zh": "莉莉，今天早上我在洗衣机里发现了一条男士平角内裤。"
     },
     {
       "id": "englishpod-dialogue-0308-003",
-      "text": "What?",
+      "text": "What?!",
       "startSec": 11.62,
       "endSec": 12.14,
       "zh": "什么？"
@@ -40,7 +40,7 @@
     },
     {
       "id": "englishpod-dialogue-0308-005",
-      "text": "Are they your boyfriends?",
+      "text": "Are they your boyfriend's?",
       "startSec": 13.46,
       "endSec": 14.34,
       "zh": "是你男朋友的吗？"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0308-007",
-      "text": "Plus, this pair is extra small.",
+      "text": "Plus, this pair is extra small!",
       "startSec": 16.6,
       "endSec": 18.46,
       "zh": "而且这条是特小号的。"
@@ -68,28 +68,28 @@
     },
     {
       "id": "englishpod-dialogue-0308-009",
-      "text": "They're light blue with thin pink stripes.",
+      "text": "They're light blue with thin pink stripes...",
       "startSec": 20.36,
       "endSec": 22.26,
       "zh": "浅蓝色，带粉色细条纹。"
     },
     {
       "id": "englishpod-dialogue-0308-010",
-      "text": "Oh, and there's a Snoopy on it, which is hilarious.",
+      "text": "Oh, and there's a Snoopy on it which is hilarious, hahah...",
       "startSec": 22.56,
       "endSec": 25.06,
       "zh": "哦，上面还有史努比，太搞笑了。"
     },
     {
       "id": "englishpod-dialogue-0308-011",
-      "text": "Those are my undies.",
+      "text": "Those are my undies!",
       "startSec": 25.7,
       "endSec": 27.18,
       "zh": "那是我的内裤。"
     },
     {
       "id": "englishpod-dialogue-0308-012",
-      "text": "you",
+      "text": "You",
       "startSec": 29.96,
       "endSec": 30.06,
       "zh": "你"

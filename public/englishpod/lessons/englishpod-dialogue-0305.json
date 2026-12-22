@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 61.179,
-  "content": "EnglishPod.com\nAlright, so the first thing you need to know about bowling is that you should never cross that line where the lane begins.\nWhy not?\nBecause they polish and oil it to make the ball slide down.\nIf you step there, you'll slip and fall.\nOkay, so I got my bowling shoes, my ball, our names on the scorecard, so now how the heck do I play this?\nYou throw the ball down the lane and try to knock down all the pins.\nIf you do, that is called a strike.\nIf you don't knock them all down in the first try, Then you get a chance to get the spare.\nAfter 10 frames, we add up the points and see who has the most.\n300 is a perfect score, but very hard to get.\nGot it.\nOkay, I'm going to give it a go.\nOh no, my ball went in the gutter.\nI told you, it's harder than you think.\nNow let a pro show you how it's done.",
+  "content": "EnglishPod.com\nAlright, so the first thing that you need to know about bowling is that you should never cross that line where the lane begins.\nWhy not?\nBecause they polish and oil it to make the ball slide down.\nIf you step there you will slip and fall.\nOK, so I got my bowling shoes, my ball, our names on the scorecard, so now, how the heck do I play this?\nYou throw the ball down the lane and try to knock down all the pins.\nIf you do, that is called a strike.\nIf you don't knock them all down on the first try, then you get a chance to get the spare.\nAfter ten frames, we add up the points and see who has the most.\nThree hundred is a perfect score, but very hard to get.\nGot it!\nOK, I'm gonna give it a go.\nOh no! My ball went in the gutter!\nI told you, its harder than you think.\nNow let a pro show you how it's done.",
   "cues": [
     {
       "id": "englishpod-dialogue-0305-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0305-002",
-      "text": "Alright, so the first thing you need to know about bowling is that you should never cross that line where the lane begins.",
+      "text": "Alright, so the first thing that you need to know about bowling is that you should never cross that line where the lane begins.",
       "startSec": 7.54,
       "endSec": 13.56,
       "zh": "好了，打保龄球你要知道的第一件事就是，绝对不能越过球道开始的那条线。"
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0305-005",
-      "text": "If you step there, you'll slip and fall.",
+      "text": "If you step there you will slip and fall.",
       "startSec": 17.18,
       "endSec": 18.56,
       "zh": "你要是踩上去，就会滑倒。"
     },
     {
       "id": "englishpod-dialogue-0305-006",
-      "text": "Okay, so I got my bowling shoes, my ball, our names on the scorecard, so now how the heck do I play this?",
+      "text": "OK, so I got my bowling shoes, my ball, our names on the scorecard, so now, how the heck do I play this?",
       "startSec": 19.0,
       "endSec": 25.68,
       "zh": "好，我穿上了保龄球鞋，拿好了球，记分牌上也写上了我们的名字，那这玩意儿到底怎么打？"
@@ -68,49 +68,49 @@
     },
     {
       "id": "englishpod-dialogue-0305-009",
-      "text": "If you don't knock them all down in the first try, Then you get a chance to get the spare.",
+      "text": "If you don't knock them all down on the first try, then you get a chance to get the spare.",
       "startSec": 31.92,
       "endSec": 35.86,
       "zh": "如果第一次没有全倒，那你还有机会打个补中（spare）。"
     },
     {
       "id": "englishpod-dialogue-0305-010",
-      "text": "After 10 frames, we add up the points and see who has the most.",
+      "text": "After ten frames, we add up the points and see who has the most.",
       "startSec": 36.26,
       "endSec": 39.68,
       "zh": "打完10局后，我们把分数加起来，看谁得分最高。"
     },
     {
       "id": "englishpod-dialogue-0305-011",
-      "text": "300 is a perfect score, but very hard to get.",
+      "text": "Three hundred is a perfect score, but very hard to get.",
       "startSec": 40.0,
       "endSec": 43.44,
       "zh": "300分是满分，但很难拿到。"
     },
     {
       "id": "englishpod-dialogue-0305-012",
-      "text": "Got it.",
+      "text": "Got it!",
       "startSec": 43.5,
       "endSec": 44.0,
       "zh": "明白了。"
     },
     {
       "id": "englishpod-dialogue-0305-013",
-      "text": "Okay, I'm going to give it a go.",
+      "text": "OK, I'm gonna give it a go.",
       "startSec": 44.0,
       "endSec": 45.16,
       "zh": "好，我来试试。"
     },
     {
       "id": "englishpod-dialogue-0305-014",
-      "text": "Oh no, my ball went in the gutter.",
+      "text": "Oh no! My ball went in the gutter!",
       "startSec": 48.04,
       "endSec": 50.22,
       "zh": "哎呀，我的球滚进沟里了。"
     },
     {
       "id": "englishpod-dialogue-0305-015",
-      "text": "I told you, it's harder than you think.",
+      "text": "I told you, its harder than you think.",
       "startSec": 50.64,
       "endSec": 52.36,
       "zh": "我早说了，这比你想的要难。"

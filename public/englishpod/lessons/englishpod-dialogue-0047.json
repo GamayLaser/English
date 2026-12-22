@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "4e7f8c274c2bc7a93ff5735fa9f17834e47e244a3c5b1e0567d8d4508734e9a6",
   "duration": 119.118,
-  "content": "EnglishPod.com\nI called this meeting today in order to discuss our manufacturing plan as I'm sure you're all aware with the credit crunch and the global financial crisis we're obligated to look for more cost-efficient ways of producing our goods we don't want to have\nto be looking at redundancies so we've outlined a brief plan to implement the just-in-time philosophy we have two basic points that we want to focus on First of all, we want to reduce our lead time.\nWhy would we want to do that?\nI think this is not an area that really needs to be worked on.\nWell, we want to reduce production and delivery lead times for better overall efficiency.\nRight.\nProduction lead times can be reduced by moving workstations closer together, reducing queue length, like, for example, reducing the number of jobs waiting to be processed at a given machine, and improving the coordination and cooperation between successive processes.\nDelivery lead times can be reduced through close cooperation with suppliers,\npossibly by inducing suppliers to locate closer to the factory, or working with a faster shipping company.\nI see.\nThat makes sense.\nThe second point is that we want to require supplier quality assurance and implement a zero-defects quality program.\nWe currently have far too many errors that lead to defective items and therefore they must be eliminated.\nA quality control at the source program must be implemented to give workers personal responsibility for the quality of the work they do and the authority to stop production when something goes wrong.\nI'm with you on this one.\nIt's essential that we reduce these errors.\nWe've got to force our suppliers to reduce their mistakes.\nExactly.\nWell, let's look at how we're going to put this plan into action.",
+  "content": "EnglishPod.com\nI called this meeting today in order to discuss our manufacturing plan. As I'm sure you're all aware, with the credit crunch, and the global financial crisis, we're obligated to look for more cost efficient ways of producing our goods. We don't want to have\nto be looking at redundancies. So, we've outlined a brief plan to implement the just-in-time philosophy. We have two basic points that we want to focus on. First of all, we want to reduce our lead time.\nWhy would want to do that?\nI think this is not an area that really needs to be worked on.\nWell, we want to reduce production and delivery lead timesfor better overall efficiency.\nRight,\nproduction lead times can be reduced by moving work stations closer together, reducing queue length, like for example, reducing the number of jobs waiting to be processed at a given machine, and improving the coordination and cooperation between successive processes.\nDelivery lead times can be reduced through close cooperation with suppliers,\npossibly by inducing suppliers to locate closer to the factory or working with a faster shipping company.\nI see...\nThat makes sense.\nThe second point is that we want to require supplier quality assurance and implement a zero defects quality program.\nWe currently have far too many errors that lead to defective items and therefore, they must be eliminated.\nA quality control at the source program must be implemented to give workers the personal responsibility for the quality of the work they do, and the authority to stop production when something goes wrong.\nI'm with you on this one.\nIt's essential that we reduce these errors;\nwe've got to force our suppliers to reduce their mistakes.\nExactly.\nWell, let's look at how we're going to put this plan into action.",
   "cues": [
     {
       "id": "englishpod-dialogue-0047-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0047-002",
-      "text": "I called this meeting today in order to discuss our manufacturing plan as I'm sure you're all aware with the credit crunch and the global financial crisis we're obligated to look for more cost-efficient ways of producing our goods we don't want to have.",
+      "text": "I called this meeting today in order to discuss our manufacturing plan. As I'm sure you're all aware, with the credit crunch, and the global financial crisis, we're obligated to look for more cost efficient ways of producing our goods. We don't want to have",
       "startSec": 9.18,
       "endSec": 22.65,
       "zh": "我今天召开这个会议是为了讨论我们的生产计划。我相信大家都知道，由于信贷紧缩和全球金融危机，我们有义务寻找更具成本效益的生产方式。我们不希望"
     },
     {
       "id": "englishpod-dialogue-0047-003",
-      "text": "to be looking at redundancies so we've outlined a brief plan to implement the just-in-time philosophy we have two basic points that we want to focus on First of all, we want to reduce our lead time.",
+      "text": "to be looking at redundancies. So, we've outlined a brief plan to implement the just-in-time philosophy. We have two basic points that we want to focus on. First of all, we want to reduce our lead time.",
       "startSec": 22.68,
       "endSec": 35.32,
       "zh": "不得不考虑裁员，所以我们概述了一个简短的方案来实施准时制理念。我们有两个基本要点想要重点讨论。首先，我们想缩短我们的前置时间。"
     },
     {
       "id": "englishpod-dialogue-0047-004",
-      "text": "Why would we want to do that?",
+      "text": "Why would want to do that?",
       "startSec": 35.84,
       "endSec": 37.22,
       "zh": "我们为什么要那么做？"
@@ -47,42 +47,42 @@
     },
     {
       "id": "englishpod-dialogue-0047-006",
-      "text": "Well, we want to reduce production and delivery lead times for better overall efficiency.",
+      "text": "Well, we want to reduce production and delivery lead timesfor better overall efficiency.",
       "startSec": 41.8,
       "endSec": 46.08,
       "zh": "嗯，我们想缩短生产和交付的前置时间，以提高整体效率。"
     },
     {
       "id": "englishpod-dialogue-0047-007",
-      "text": "Right.",
+      "text": "Right,",
       "startSec": 46.24,
       "endSec": 46.74,
       "zh": "对。"
     },
     {
       "id": "englishpod-dialogue-0047-008",
-      "text": "Production lead times can be reduced by moving workstations closer together, reducing queue length, like, for example, reducing the number of jobs waiting to be processed at a given machine, and improving the coordination and cooperation between successive processes.",
+      "text": "production lead times can be reduced by moving work stations closer together, reducing queue length, like for example, reducing the number of jobs waiting to be processed at a given machine, and improving the coordination and cooperation between successive processes.",
       "startSec": 46.98,
       "endSec": 62.78,
       "zh": "生产前置时间可以通过把工作站安排得更近、减少排队长度来缩短，比如减少在某一台机器前等待处理的作业数量，以及改善前后工序之间的协调与合作。"
     },
     {
       "id": "englishpod-dialogue-0047-009",
-      "text": "Delivery lead times can be reduced through close cooperation with suppliers,.",
+      "text": "Delivery lead times can be reduced through close cooperation with suppliers,",
       "startSec": 63.38,
       "endSec": 67.7,
       "zh": "交付前置时间可以通过与供应商的紧密合作来缩短，"
     },
     {
       "id": "englishpod-dialogue-0047-010",
-      "text": "possibly by inducing suppliers to locate closer to the factory, or working with a faster shipping company.",
+      "text": "possibly by inducing suppliers to locate closer to the factory or working with a faster shipping company.",
       "startSec": 68.26,
       "endSec": 74.52,
       "zh": "可能通过促使供应商把厂址设在离工厂更近的地方，或者与更快的货运公司合作。"
     },
     {
       "id": "englishpod-dialogue-0047-011",
-      "text": "I see.",
+      "text": "I see...",
       "startSec": 75.32,
       "endSec": 75.98,
       "zh": "我明白了。"
@@ -96,21 +96,21 @@
     },
     {
       "id": "englishpod-dialogue-0047-013",
-      "text": "The second point is that we want to require supplier quality assurance and implement a zero-defects quality program.",
+      "text": "The second point is that we want to require supplier quality assurance and implement a zero defects quality program.",
       "startSec": 78.34,
       "endSec": 84.1,
       "zh": "第二点是，我们想要求供应商进行质量保证，并实施零缺陷质量计划。"
     },
     {
       "id": "englishpod-dialogue-0047-014",
-      "text": "We currently have far too many errors that lead to defective items and therefore they must be eliminated.",
+      "text": "We currently have far too many errors that lead to defective items and therefore, they must be eliminated.",
       "startSec": 84.5,
       "endSec": 89.66,
       "zh": "我们目前有太多导致次品的错误，因此必须消除这些错误。"
     },
     {
       "id": "englishpod-dialogue-0047-015",
-      "text": "A quality control at the source program must be implemented to give workers personal responsibility for the quality of the work they do and the authority to stop production when something goes wrong.",
+      "text": "A quality control at the source program must be implemented to give workers the personal responsibility for the quality of the work they do, and the authority to stop production when something goes wrong.",
       "startSec": 90.36,
       "endSec": 99.22,
       "zh": "必须实施源头质量控制计划，让工人对自己所做工作的质量承担个人责任，并在出现问题时有权停止生产。"
@@ -124,14 +124,14 @@
     },
     {
       "id": "englishpod-dialogue-0047-017",
-      "text": "It's essential that we reduce these errors.",
+      "text": "It's essential that we reduce these errors;",
       "startSec": 101.24,
       "endSec": 103.64,
       "zh": "减少这些错误至关重要。"
     },
     {
       "id": "englishpod-dialogue-0047-018",
-      "text": "We've got to force our suppliers to reduce their mistakes.",
+      "text": "we've got to force our suppliers to reduce their mistakes.",
       "startSec": 104.18,
       "endSec": 106.9,
       "zh": "我们必须迫使供应商减少他们的错误。"

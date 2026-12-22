@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "1b1660af6cb5d0e201848236d4584b42d44fac581c02fbf98e9deda7ae48eb93",
   "duration": 68.989,
-  "content": "EnglishPod.com\nWoohoo!\nThis just might be the start of the rest of my life!\nWhat happened?\nI'm in the market for a job!\nI went on a website with hundreds of job listings in the area and browsed through them until I got the names of a few employers I would like to work for.\nI have the resume I wrote for English class last month and a cover letter will be a piece of cake to write.\nI've even done my research and found the names of the managers so I can address the letters personally.\nAnd you know, I can be charming in interviews.\nGoodbye, my penniless days.\nHello, salary and a career.\nBen, we're 15.\nWhat kind of job are you looking for?\nOh, just for a position as a gas station attendant, you know, starting at a simple lowly job just like all the greats before they made it big in the world.\nUh-huh.\nBut I'm just in it for the money, right?\nHow else am I going to be able to afford to keep taking Angela to the movies?\nBesides, I love the smell of gasoline, don't you?",
+  "content": "EnglishPod.com\nWoohoo!\nThis just might be the start of the rest of my life!\nWhat happened?\nI'm in the market for a job!\nI went on a website with hundreds of job listings in the area and browsed through them until I got the names of a few employers I would like to work for.\nI have the resume I wrote for English class last month and a cover letter will be a piece of cake to write.\nI've even done my research and found the names of the managers so I can address the letters personally.\nAnd you know I can be charming in interviews.\nGoodbye my penniless days!\nHello salary and a career!\nBen, we're fifteen.\nWhat kind of job are you looking for?\nOh, just for a position as a gas station attendant. You know, starting at a simple lowly job, just like all the greats before they made it big in the world.\nUh-huh.\nBut I'm just in it for the money, right?\nHow else am I going to be able to afford to keep taking Angela to the movies?\nBesides, I love the smell of gasoline, don't you?",
   "cues": [
     {
       "id": "englishpod-dialogue-0195-001",
@@ -68,28 +68,28 @@
     },
     {
       "id": "englishpod-dialogue-0195-009",
-      "text": "And you know, I can be charming in interviews.",
+      "text": "And you know I can be charming in interviews.",
       "startSec": 34.02,
       "endSec": 35.98,
       "zh": "而且你知道，我面试时还挺有魅力的。"
     },
     {
       "id": "englishpod-dialogue-0195-010",
-      "text": "Goodbye, my penniless days.",
+      "text": "Goodbye my penniless days!",
       "startSec": 36.66,
       "endSec": 38.38,
       "zh": "再见了，我身无分文的日子。"
     },
     {
       "id": "englishpod-dialogue-0195-011",
-      "text": "Hello, salary and a career.",
+      "text": "Hello salary and a career!",
       "startSec": 38.56,
       "endSec": 40.54,
       "zh": "你好，薪水和事业。"
     },
     {
       "id": "englishpod-dialogue-0195-012",
-      "text": "Ben, we're 15.",
+      "text": "Ben, we're fifteen.",
       "startSec": 41.2,
       "endSec": 42.24,
       "zh": "本，我们才15岁。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0195-014",
-      "text": "Oh, just for a position as a gas station attendant, you know, starting at a simple lowly job just like all the greats before they made it big in the world.",
+      "text": "Oh, just for a position as a gas station attendant. You know, starting at a simple lowly job, just like all the greats before they made it big in the world.",
       "startSec": 44.64,
       "endSec": 53.92,
       "zh": "哦，就是想找个加油站服务员的工作，你知道，从简单低微的工作做起，就像所有大人物成名前一样。"

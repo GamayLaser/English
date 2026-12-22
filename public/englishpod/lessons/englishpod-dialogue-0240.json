@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "93e9f93de05ef6ddfba1cf3904f9709ffd297900899e2c7ff644d07798dcd6a5",
   "duration": 58.828,
-  "content": "EnglishPod.com We\nhave been over this a hundred times.\nWe are not getting a pet.\nWhy not?\nCome on.\nJust a cute little puppy or a kitty.\nWho's gonna look after a dog or a cat?\nI will.\nI'll feed it, bathe it, and walk it every day.\nWe can get a Labrador or a German Shepherd.\nWhat if we want to take a vacation?\nWho will we leave it with?\nPlus, our apartment is too small for that breed of dog.\nOkay.\nHow about we get a cat?\nWe're a ferret.\nWe're planning on having children soon.\nI don't think those animals are a good idea with a baby in the house.\nFine.\nLet's get a bird then.\nWe can keep it in its cage and teach it to talk.\nThe parrot would be awesome.\nI'll tell you what, I can get you some hamsters and we'll take it from there.\nYay!",
+  "content": "EnglishPod.com We\nhave been over this a hundred times!\nWe are not getting a pet!\nWhy not?\nCome on!\nJust a cute little puppy. or a kitty!\nWho is going to look after a dog or a cat?\nI will!\nI'll feed it, bathe it and walk it every day!\nWe can get a Labrador or a German Shepard!\nWhat if we want to take a vacation?\nWho will we leave it with?\nPlus, our apartment is too small for that breed of dog.\nOk.\nHow about we get a cat\nor a ferret!\nWe're planning on having children soon,\nI don't think those animals are a good idea with a baby in the house.\nFine!\nLet's get a bird then!\nWe can keep it in its cage and teach it to talk!\nA parrot would be awesome!\nI'll tell you what, I can get you some hamsters and we'll take it from there.\nYay!",
   "cues": [
     {
       "id": "englishpod-dialogue-0240-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0240-002",
-      "text": "have been over this a hundred times.",
+      "text": "have been over this a hundred times!",
       "startSec": 5.56,
       "endSec": 7.36,
       "zh": "这件事我们已经讨论过一百遍了。"
     },
     {
       "id": "englishpod-dialogue-0240-003",
-      "text": "We are not getting a pet.",
+      "text": "We are not getting a pet!",
       "startSec": 7.39,
       "endSec": 8.9,
       "zh": "我们不会养宠物。"
@@ -40,42 +40,42 @@
     },
     {
       "id": "englishpod-dialogue-0240-005",
-      "text": "Come on.",
+      "text": "Come on!",
       "startSec": 10.2,
       "endSec": 10.82,
       "zh": "拜托。"
     },
     {
       "id": "englishpod-dialogue-0240-006",
-      "text": "Just a cute little puppy or a kitty.",
+      "text": "Just a cute little puppy. or a kitty!",
       "startSec": 11.02,
       "endSec": 13.06,
       "zh": "就养一只可爱的小狗或小猫嘛。"
     },
     {
       "id": "englishpod-dialogue-0240-007",
-      "text": "Who's gonna look after a dog or a cat?",
+      "text": "Who is going to look after a dog or a cat?",
       "startSec": 13.36,
       "endSec": 15.7,
       "zh": "谁来照顾狗或猫呢？"
     },
     {
       "id": "englishpod-dialogue-0240-008",
-      "text": "I will.",
+      "text": "I will!",
       "startSec": 15.88,
       "endSec": 16.46,
       "zh": "我来。"
     },
     {
       "id": "englishpod-dialogue-0240-009",
-      "text": "I'll feed it, bathe it, and walk it every day.",
+      "text": "I'll feed it, bathe it and walk it every day!",
       "startSec": 16.68,
       "endSec": 18.98,
       "zh": "我会每天喂它、给它洗澡、带它散步。"
     },
     {
       "id": "englishpod-dialogue-0240-010",
-      "text": "We can get a Labrador or a German Shepherd.",
+      "text": "We can get a Labrador or a German Shepard!",
       "startSec": 19.24,
       "endSec": 21.5,
       "zh": "我们可以养一只拉布拉多或德国牧羊犬。"
@@ -103,28 +103,28 @@
     },
     {
       "id": "englishpod-dialogue-0240-014",
-      "text": "Okay.",
+      "text": "Ok.",
       "startSec": 29.0,
       "endSec": 29.58,
       "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0240-015",
-      "text": "How about we get a cat?",
+      "text": "How about we get a cat",
       "startSec": 30.06,
       "endSec": 31.3,
       "zh": "那我们养只猫怎么样？"
     },
     {
       "id": "englishpod-dialogue-0240-016",
-      "text": "We're a ferret.",
+      "text": "or a ferret!",
       "startSec": 31.65,
       "endSec": 32.77,
       "zh": "我们养只雪貂吧。"
     },
     {
       "id": "englishpod-dialogue-0240-017",
-      "text": "We're planning on having children soon.",
+      "text": "We're planning on having children soon,",
       "startSec": 33.01,
       "endSec": 34.95,
       "zh": "我们很快就要有孩子了。"
@@ -138,28 +138,28 @@
     },
     {
       "id": "englishpod-dialogue-0240-019",
-      "text": "Fine.",
+      "text": "Fine!",
       "startSec": 38.99,
       "endSec": 39.55,
       "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0240-020",
-      "text": "Let's get a bird then.",
+      "text": "Let's get a bird then!",
       "startSec": 40.09,
       "endSec": 41.27,
       "zh": "那我们养只鸟吧。"
     },
     {
       "id": "englishpod-dialogue-0240-021",
-      "text": "We can keep it in its cage and teach it to talk.",
+      "text": "We can keep it in its cage and teach it to talk!",
       "startSec": 41.49,
       "endSec": 43.81,
       "zh": "我们可以把它关在笼子里，教它说话。"
     },
     {
       "id": "englishpod-dialogue-0240-022",
-      "text": "The parrot would be awesome.",
+      "text": "A parrot would be awesome!",
       "startSec": 44.35,
       "endSec": 45.65,
       "zh": "养只鹦鹉会很棒。"

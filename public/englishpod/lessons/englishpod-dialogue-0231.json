@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "31794a35415beb81f8bb16059589b800d9464811782038e78246b18644ab2675",
   "duration": 123.063,
-  "content": "EnglishPod.com Hi,\nexcuse me sir.\nI'm looking for a dress shoe.\nMy usual pair that I've had for years have finally been stretched out of shape.\nThey don't provide any support anymore.\nSure, what kind of shoe are you looking for?\nWe've got strappy sandals, sleek high heels, edgy pumps.\nIf you're looking for something a little more practical, we've got Mary Jane's ballerinas.\nShow me some classic high heels please.\nOkay, right this way.\nWhat color did you have in mind?\nBlack.\nClassic.\nOf course.\nWe've got this style here that is very popular.\nBecause it's an open-toe shoe, you can wear it any time of the year.\nThey look great on everyone.\nUm, too shiny.\nAnd I wear pantyhose with my shoes, so let's look for a closed-toe shoe.\nOkay, these are a very nice pair of leather shoes with a two-inch heel, so they are very comfortable.\nI don't like the pointed toes.\nLet me take a look at what else you have.\nToo high.\nThat one looks like the back would cut into my heel.\nI have a high instep so I doubt that one would fit properly.\nI don't want bows.\nI find sling backs very uncomfortable.\nThose might as well be stilettos.\nToo modern.\nAh, finally!\nThis is what I'm looking for.\nWhat size?\nSeven and a half.\nHere we are!\nHow does it fit?\nMmm, not good.\nThey're too tight.\nThe length is right but the shoe is too narrow and it's pinching my toes.\nand there'd be no room for my insoles.\nYou know what?\nI don't think I have the patience for this today.\nThey just don't make shoes like they used to.\nI'll come back another time.\nHave a nice day, ma'am.",
+  "content": "EnglishPod.com Hi,\nexcuse me Miss?\nI'm looking for a dress shoe.\nMy usual pair that I've had for years have finally been stretched out of shape.\nThey don't provide any support anymore.\nSure, what kind of shoe are you looking for?\nWe've got strappy sandals, sleek high heels, edgy pumps, or\nif you're looking for something a little more practical, we've got Mary Janes, ballerinas.\nShow me some classic high heels, please.\nOk, right this way.\nWhat color did you have in mind?\nBlack.\nClassic.\nOf course.\nWe've got this style here that is very popular.\nBecause it's an open-toe shoe, you can wear it any time of the year.\nThey look great on everyone.\nUmm. too shiny.\nAnd I wear pantyhose with my shoes so let's look for a closed-toe shoe.\nOk, these are a very nice pair of leather shoes with a two-inch heel so they are very comfortable.\nI don't like the pointed toes.\nLet me take a look at what else you have.\nToo high.\nThat one looks like the back would cut into my heel.\nI have a high instep so I doubt that one will fit properly.\nI don't want bows.\nI find slingbacks very uncomfortable.\nThose might as well be stilettos.\nToo modern.\nAh, finally,\nthis is what I'm looking for.\nWhat size?\nSeven and a half.\nHere we are\nHow does it fit?\nHmmm. not good.\nThey're too tight.\nThe length is right, but the shoe is too narrow and it's pinching my toes.\nAnd there'd be no room for my insoles.\nYou know what?\nI don't think I have the patience for this today.\nThey just don't make shoes like they used to.\nI'll come back another time.\nHave a nice day, Ma'am.",
   "cues": [
     {
       "id": "englishpod-dialogue-0231-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0231-002",
-      "text": "excuse me sir.",
+      "text": "excuse me Miss?",
       "startSec": 7.54,
       "endSec": 8.34,
       "zh": "先生，打扰一下。"
@@ -54,28 +54,28 @@
     },
     {
       "id": "englishpod-dialogue-0231-007",
-      "text": "We've got strappy sandals, sleek high heels, edgy pumps.",
+      "text": "We've got strappy sandals, sleek high heels, edgy pumps, or",
       "startSec": 18.62,
       "endSec": 23.36,
       "zh": "我们有系带凉鞋、细高跟、尖头高跟鞋。"
     },
     {
       "id": "englishpod-dialogue-0231-008",
-      "text": "If you're looking for something a little more practical, we've got Mary Jane's ballerinas.",
+      "text": "if you're looking for something a little more practical, we've got Mary Janes, ballerinas.",
       "startSec": 23.62,
       "endSec": 28.48,
       "zh": "如果您想找更实用的，我们有玛丽珍鞋和芭蕾平底鞋。"
     },
     {
       "id": "englishpod-dialogue-0231-009",
-      "text": "Show me some classic high heels please.",
+      "text": "Show me some classic high heels, please.",
       "startSec": 28.76,
       "endSec": 30.9,
       "zh": "请给我看看经典款的高跟鞋。"
     },
     {
       "id": "englishpod-dialogue-0231-010",
-      "text": "Okay, right this way.",
+      "text": "Ok, right this way.",
       "startSec": 31.1,
       "endSec": 32.44,
       "zh": "好的，这边请。"
@@ -131,21 +131,21 @@
     },
     {
       "id": "englishpod-dialogue-0231-018",
-      "text": "Um, too shiny.",
+      "text": "Umm. too shiny.",
       "startSec": 46.92,
       "endSec": 48.58,
       "zh": "嗯，太闪了。"
     },
     {
       "id": "englishpod-dialogue-0231-019",
-      "text": "And I wear pantyhose with my shoes, so let's look for a closed-toe shoe.",
+      "text": "And I wear pantyhose with my shoes so let's look for a closed-toe shoe.",
       "startSec": 48.94,
       "endSec": 52.46,
       "zh": "而且我穿鞋要配连裤袜，所以我们找找不露趾的鞋吧。"
     },
     {
       "id": "englishpod-dialogue-0231-020",
-      "text": "Okay, these are a very nice pair of leather shoes with a two-inch heel, so they are very comfortable.",
+      "text": "Ok, these are a very nice pair of leather shoes with a two-inch heel so they are very comfortable.",
       "startSec": 52.76,
       "endSec": 58.2,
       "zh": "好的，这双皮鞋很不错，跟高两英寸，所以非常舒适。"
@@ -180,7 +180,7 @@
     },
     {
       "id": "englishpod-dialogue-0231-025",
-      "text": "I have a high instep so I doubt that one would fit properly.",
+      "text": "I have a high instep so I doubt that one will fit properly.",
       "startSec": 67.73,
       "endSec": 70.75,
       "zh": "我脚背高，所以那双恐怕不合脚。"
@@ -194,7 +194,7 @@
     },
     {
       "id": "englishpod-dialogue-0231-027",
-      "text": "I find sling backs very uncomfortable.",
+      "text": "I find slingbacks very uncomfortable.",
       "startSec": 75.89,
       "endSec": 77.61,
       "zh": "我觉得后空鞋很不舒服。"
@@ -215,14 +215,14 @@
     },
     {
       "id": "englishpod-dialogue-0231-030",
-      "text": "Ah, finally!",
+      "text": "Ah, finally,",
       "startSec": 83.24,
       "endSec": 84.02,
       "zh": "啊，终于！"
     },
     {
       "id": "englishpod-dialogue-0231-031",
-      "text": "This is what I'm looking for.",
+      "text": "this is what I'm looking for.",
       "startSec": 84.18,
       "endSec": 85.36,
       "zh": "这就是我要找的。"
@@ -243,7 +243,7 @@
     },
     {
       "id": "englishpod-dialogue-0231-034",
-      "text": "Here we are!",
+      "text": "Here we are",
       "startSec": 90.55,
       "endSec": 91.47,
       "zh": "给您！"
@@ -257,7 +257,7 @@
     },
     {
       "id": "englishpod-dialogue-0231-036",
-      "text": "Mmm, not good.",
+      "text": "Hmmm. not good.",
       "startSec": 98.09,
       "endSec": 99.59,
       "zh": "嗯，不太好。"
@@ -271,14 +271,14 @@
     },
     {
       "id": "englishpod-dialogue-0231-038",
-      "text": "The length is right but the shoe is too narrow and it's pinching my toes.",
+      "text": "The length is right, but the shoe is too narrow and it's pinching my toes.",
       "startSec": 100.87,
       "endSec": 104.11,
       "zh": "长度合适，但鞋太窄了，挤得我脚趾疼。"
     },
     {
       "id": "englishpod-dialogue-0231-039",
-      "text": "and there'd be no room for my insoles.",
+      "text": "And there'd be no room for my insoles.",
       "startSec": 104.38,
       "endSec": 106.06,
       "zh": "而且没有空间放我的鞋垫。"
@@ -313,7 +313,7 @@
     },
     {
       "id": "englishpod-dialogue-0231-044",
-      "text": "Have a nice day, ma'am.",
+      "text": "Have a nice day, Ma'am.",
       "startSec": 116.7,
       "endSec": 118.74,
       "zh": "女士，祝您今天愉快。"

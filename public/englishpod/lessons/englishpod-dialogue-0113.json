@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "2e115896c091983ff97b25073923ec9dfe4ba87f2c15b98542bfc37afca66ef6",
   "duration": 65.228,
-  "content": "EnglishPod.com\nWhere is everyone?\nWe were supposed to start 15 minutes ago.\nJoe called and said she'd be here in a sec.\nShe said she got tied up with a client.\nSorry I'm late everyone.\nThere was a huge traffic jam on the highway this morning.\nMorning everyone.\nAre you stuck in traffic as well Jess?\nThere was a huge pile up on the highway.\nand traffic was backed up for miles.\nScotch has called and said that he's running late.\nHis last meeting ran over, but he's on his way now.\nGuys, this is not acceptable.\nIf I say the meeting starts at 10, the meeting starts at 10, not 10.01, and definitely not 10.20.\nAll right, let's get started.\nSo the first thing I wanted to talk about is our...\nI'm really sorry, everyone.\nI know I'm late, but really, it's not my fault.\nI was getting a coffee at Starbucks and the line was way, way too long.\nI was waiting for 20 minutes to get my coffee.",
+  "content": "EnglishPod.com\nWhere is everyone?\nWe were supposed to start fifteen minutes ago!\nJo called and said she'dbe here in a sec.\nShe said she got tied up with a client.\nSorry I'm late everyone.\nThere was a huge traffic jam on the highway this morning.\nMorning everyone!\nWere you stuck in traffic as well, Jess?\nThere was a huge pileup on the highway\nand traffic was backed up for miles.\nScott just called and said that he's running late.\nHis last meeting ran over, but he's on his way now. A:\nGuys, this is not acceptable.\nIf I say the meeting starts at ten, the meeting starts at ten. Not tenoh-one! And definitely not ten-ten!\nAll right. Let's get started.\nSo the first thing I want to talk about is our...\nI'm really sorry, everyone!\nI know I'm late. But really, it's not my fault.\nI was getting a coffee at Starbucks, and the line was way too long.\nI was waiting for twenty minutes to get my coffee!",
   "cues": [
     {
       "id": "englishpod-dialogue-0113-001",
@@ -26,14 +26,14 @@
     },
     {
       "id": "englishpod-dialogue-0113-003",
-      "text": "We were supposed to start 15 minutes ago.",
+      "text": "We were supposed to start fifteen minutes ago!",
       "startSec": 12.46,
       "endSec": 14.24,
       "zh": "我们本该15分钟前就开始的。"
     },
     {
       "id": "englishpod-dialogue-0113-004",
-      "text": "Joe called and said she'd be here in a sec.",
+      "text": "Jo called and said she'dbe here in a sec.",
       "startSec": 14.76,
       "endSec": 16.64,
       "zh": "乔打电话来说她马上就到。"
@@ -61,21 +61,21 @@
     },
     {
       "id": "englishpod-dialogue-0113-008",
-      "text": "Morning everyone.",
+      "text": "Morning everyone!",
       "startSec": 24.36,
       "endSec": 25.16,
       "zh": "大家早上好。"
     },
     {
       "id": "englishpod-dialogue-0113-009",
-      "text": "Are you stuck in traffic as well Jess?",
+      "text": "Were you stuck in traffic as well, Jess?",
       "startSec": 25.56,
       "endSec": 26.96,
       "zh": "杰丝，你也堵在路上了吗？"
     },
     {
       "id": "englishpod-dialogue-0113-010",
-      "text": "There was a huge pile up on the highway.",
+      "text": "There was a huge pileup on the highway",
       "startSec": 27.24,
       "endSec": 28.6,
       "zh": "高速公路上发生了严重的连环车祸。"
@@ -89,14 +89,14 @@
     },
     {
       "id": "englishpod-dialogue-0113-012",
-      "text": "Scotch has called and said that he's running late.",
+      "text": "Scott just called and said that he's running late.",
       "startSec": 31.64,
       "endSec": 33.6,
       "zh": "斯科奇打电话来说他要晚点到。"
     },
     {
       "id": "englishpod-dialogue-0113-013",
-      "text": "His last meeting ran over, but he's on his way now.",
+      "text": "His last meeting ran over, but he's on his way now. A:",
       "startSec": 33.74,
       "endSec": 36.1,
       "zh": "他上一个会议超时了，但他现在正在赶过来。"
@@ -110,49 +110,49 @@
     },
     {
       "id": "englishpod-dialogue-0113-015",
-      "text": "If I say the meeting starts at 10, the meeting starts at 10, not 10.01, and definitely not 10.20.",
+      "text": "If I say the meeting starts at ten, the meeting starts at ten. Not tenoh-one! And definitely not ten-ten!",
       "startSec": 40.88,
       "endSec": 46.52,
       "zh": "如果我说会议10点开始，会议就10点开始，不是10点01分，更不是10点20分。"
     },
     {
       "id": "englishpod-dialogue-0113-016",
-      "text": "All right, let's get started.",
+      "text": "All right. Let's get started.",
       "startSec": 46.7,
       "endSec": 48.26,
       "zh": "好了，我们开始吧。"
     },
     {
       "id": "englishpod-dialogue-0113-017",
-      "text": "So the first thing I wanted to talk about is our...",
+      "text": "So the first thing I want to talk about is our...",
       "startSec": 48.62,
       "endSec": 50.45,
       "zh": "我想谈的第一件事是我们的……"
     },
     {
       "id": "englishpod-dialogue-0113-018",
-      "text": "I'm really sorry, everyone.",
+      "text": "I'm really sorry, everyone!",
       "startSec": 50.48,
       "endSec": 51.48,
       "zh": "真的非常抱歉，各位。"
     },
     {
       "id": "englishpod-dialogue-0113-019",
-      "text": "I know I'm late, but really, it's not my fault.",
+      "text": "I know I'm late. But really, it's not my fault.",
       "startSec": 51.8,
       "endSec": 53.76,
       "zh": "我知道我迟到了，但真的不是我的错。"
     },
     {
       "id": "englishpod-dialogue-0113-020",
-      "text": "I was getting a coffee at Starbucks and the line was way, way too long.",
+      "text": "I was getting a coffee at Starbucks, and the line was way too long.",
       "startSec": 53.84,
       "endSec": 57.05,
       "zh": "我在星巴克买咖啡，队伍排得太长太长了。"
     },
     {
       "id": "englishpod-dialogue-0113-021",
-      "text": "I was waiting for 20 minutes to get my coffee.",
+      "text": "I was waiting for twenty minutes to get my coffee!",
       "startSec": 57.08,
       "endSec": 59.46,
       "zh": "我等了20分钟才拿到我的咖啡。"

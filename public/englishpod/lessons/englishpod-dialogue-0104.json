@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "fa80626bec4d544826429fccdc69f80ff8d2c57977ed94717c35f49cbc8b25fd",
   "duration": 114.39,
-  "content": "EnglishPod.com.\nThank you, Rick.\nWhat a beautiful day here in Aspen, Colorado.\nWhere the sun is shining, and we've got 12 inches of fresh powder.\nIt doesn't get much better than this.\nThat's right, Bob, but today we have a special treat for our viewers.\nWe're joined here by Ian Russey, four-time Giant Slalom Champion.\nAnd on this special edition of the show, Ian is going to teach us the basics of skiing, so let's hit the slopes.\nWell, first off, let's get those boots on.\nYou're going to want to make sure your boots fit snugly.\nThat's right.\nNow snap them into your bindings.\nAnd you're also going to want a good pair of goggles to protect your eyes.\nIt's a bright day today, so there's going to be a lot of glare out there on the slopes.\nWe don't want you hitting any of those moguls.\nBob, since you're a beginner skier and might take a few spills, it's a good idea to have a good warm pair of dry ski gloves.\nEasy there, Rick.\nWell, let's head over onto the chairlift and test your skills.\nAll right, we're up here on the bunny hill, so Bob, why don't you do a few snow plow turns?\nGnarly run, Rick!\nNice carving!\nYou've got some mad skills, that was sick!\nYou wanna see Gnarly?\nWell, see that bump over there?\nI'm gonna catch some major air!\nHa ha ha!\nButt plant!\nHa ha ha!\nHe lost his skis!\nYard sale!\nWell, thanks for joining us here today.\nI think that about does it.\nBob, Ian, time for some après-ski?\nNo way, man.\nWe're off to grab some freshies!",
+  "content": "EnglishPod.com.\nThank you, Rick!\nWhat a beautiful day here in Aspen, Colorado\nwhere the sun is shinning, and we've got twelve inches of fresh powder.\nIt doesn't get much better than this.\nThat's right, Bob, but today we have a special treat for our viewers.\nWe're joined here by Ian Roussy, the four-time giant slalom champion.\nAnd on this special edition of the show, Ian is going to teach us the basics of skiing! So, let's hit the slopes!\nWell, first off, let's get those boots on.\nYou're going to want to make sure your boots fit snugly.\nThat's right;\nnow snap them into your bindings.\nAnd you're also going to want a good pair of goggles to protect your eyes.\nIt's a bright day today, so there's going to be a lot of glare out there on the slopes.\nWe don't want you hitting any of thosemoguls!\nBob, since you're a beginner skier and might take a few spills, it is a good idea to have a good warm pair of dry ski gloves.\nEasy there, Rick!\nWell, let's head on over to the chairlift, and test your skills!\nAll right, we're up here on the bunny hill, so, Bob, why don't you do a few snow-plow turns.\nGnarly run, Rick!\nNice carving!\nYou've got some mad skills! That was sick!\nYou wanna see gnarley?\nWell, see that bump over there,\nI'm going to catch some major air.\nHa ha ha!\nButt plant!\nHa ha ha!\nHe lost his skis!\nYard sale!!! Ahem,\nwell. Thanks for joining us here today,\nI think that about does it.\nBob, Ian, time for some après-ski?\nNo way, man!\nWe're off to grab some freshies!!!",
   "cues": [
     {
       "id": "englishpod-dialogue-0104-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0104-002",
-      "text": "Thank you, Rick.",
+      "text": "Thank you, Rick!",
       "startSec": 15.64,
       "endSec": 16.66,
       "zh": "谢谢你，里克。"
     },
     {
       "id": "englishpod-dialogue-0104-003",
-      "text": "What a beautiful day here in Aspen, Colorado.",
+      "text": "What a beautiful day here in Aspen, Colorado",
       "startSec": 16.8,
       "endSec": 19.62,
       "zh": "科罗拉多州阿斯彭今天天气真好。"
     },
     {
       "id": "englishpod-dialogue-0104-004",
-      "text": "Where the sun is shining, and we've got 12 inches of fresh powder.",
+      "text": "where the sun is shinning, and we've got twelve inches of fresh powder.",
       "startSec": 19.9,
       "endSec": 24.1,
       "zh": "阳光明媚，我们还有12英寸厚的新雪。"
@@ -54,14 +54,14 @@
     },
     {
       "id": "englishpod-dialogue-0104-007",
-      "text": "We're joined here by Ian Russey, four-time Giant Slalom Champion.",
+      "text": "We're joined here by Ian Roussy, the four-time giant slalom champion.",
       "startSec": 29.22,
       "endSec": 32.34,
       "zh": "我们请到了伊恩·拉西，四届大回转冠军。"
     },
     {
       "id": "englishpod-dialogue-0104-008",
-      "text": "And on this special edition of the show, Ian is going to teach us the basics of skiing, so let's hit the slopes.",
+      "text": "And on this special edition of the show, Ian is going to teach us the basics of skiing! So, let's hit the slopes!",
       "startSec": 32.84,
       "endSec": 38.5,
       "zh": "在这期特别节目中，伊恩将教我们滑雪的基础知识，所以让我们上雪道吧。"
@@ -82,14 +82,14 @@
     },
     {
       "id": "englishpod-dialogue-0104-011",
-      "text": "That's right.",
+      "text": "That's right;",
       "startSec": 43.74,
       "endSec": 44.52,
       "zh": "没错。"
     },
     {
       "id": "englishpod-dialogue-0104-012",
-      "text": "Now snap them into your bindings.",
+      "text": "now snap them into your bindings.",
       "startSec": 44.68,
       "endSec": 46.22,
       "zh": "现在把它们扣进固定器里。"
@@ -110,35 +110,35 @@
     },
     {
       "id": "englishpod-dialogue-0104-015",
-      "text": "We don't want you hitting any of those moguls.",
+      "text": "We don't want you hitting any of thosemoguls!",
       "startSec": 53.94,
       "endSec": 55.84,
       "zh": "我们可不希望你撞上那些雪包。"
     },
     {
       "id": "englishpod-dialogue-0104-016",
-      "text": "Bob, since you're a beginner skier and might take a few spills, it's a good idea to have a good warm pair of dry ski gloves.",
+      "text": "Bob, since you're a beginner skier and might take a few spills, it is a good idea to have a good warm pair of dry ski gloves.",
       "startSec": 56.34,
       "endSec": 62.58,
       "zh": "鲍勃，因为你是初学者，可能会摔几跤，所以最好有一双暖和干燥的滑雪手套。"
     },
     {
       "id": "englishpod-dialogue-0104-017",
-      "text": "Easy there, Rick.",
+      "text": "Easy there, Rick!",
       "startSec": 62.76,
       "endSec": 63.84,
       "zh": "小心点，里克。"
     },
     {
       "id": "englishpod-dialogue-0104-018",
-      "text": "Well, let's head over onto the chairlift and test your skills.",
+      "text": "Well, let's head on over to the chairlift, and test your skills!",
       "startSec": 64.36,
       "endSec": 67.26,
       "zh": "好吧，我们坐缆车上去，试试你的技术。"
     },
     {
       "id": "englishpod-dialogue-0104-019",
-      "text": "All right, we're up here on the bunny hill, so Bob, why don't you do a few snow plow turns?",
+      "text": "All right, we're up here on the bunny hill, so, Bob, why don't you do a few snow-plow turns.",
       "startSec": 74.49,
       "endSec": 79.65,
       "zh": "好了，我们现在在初学者坡上，鲍勃，你来做几个犁式转弯怎么样？"
@@ -159,28 +159,28 @@
     },
     {
       "id": "englishpod-dialogue-0104-022",
-      "text": "You've got some mad skills, that was sick!",
+      "text": "You've got some mad skills! That was sick!",
       "startSec": 83.27,
       "endSec": 85.41,
       "zh": "你技术真牛，太酷了！"
     },
     {
       "id": "englishpod-dialogue-0104-023",
-      "text": "You wanna see Gnarly?",
+      "text": "You wanna see gnarley?",
       "startSec": 85.71,
       "endSec": 86.83,
       "zh": "你想看更厉害的吗？"
     },
     {
       "id": "englishpod-dialogue-0104-024",
-      "text": "Well, see that bump over there?",
+      "text": "Well, see that bump over there,",
       "startSec": 87.09,
       "endSec": 88.37,
       "zh": "看到那边那个雪包了吗？"
     },
     {
       "id": "englishpod-dialogue-0104-025",
-      "text": "I'm gonna catch some major air!",
+      "text": "I'm going to catch some major air.",
       "startSec": 88.45,
       "endSec": 89.81,
       "zh": "我要飞起来！"
@@ -215,14 +215,14 @@
     },
     {
       "id": "englishpod-dialogue-0104-030",
-      "text": "Yard sale!",
+      "text": "Yard sale!!! Ahem,",
       "startSec": 95.53,
       "endSec": 96.33,
       "zh": "摔得七零八落！"
     },
     {
       "id": "englishpod-dialogue-0104-031",
-      "text": "Well, thanks for joining us here today.",
+      "text": "well. Thanks for joining us here today,",
       "startSec": 96.59,
       "endSec": 98.73,
       "zh": "好的，感谢大家收看今天的节目。"
@@ -243,14 +243,14 @@
     },
     {
       "id": "englishpod-dialogue-0104-034",
-      "text": "No way, man.",
+      "text": "No way, man!",
       "startSec": 103.17,
       "endSec": 104.17,
       "zh": "不了，伙计。"
     },
     {
       "id": "englishpod-dialogue-0104-035",
-      "text": "We're off to grab some freshies!",
+      "text": "We're off to grab some freshies!!!",
       "startSec": 104.39,
       "endSec": 105.79,
       "zh": "我们要去滑新雪！"

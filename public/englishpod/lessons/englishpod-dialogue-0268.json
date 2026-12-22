@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "f4c68a78f9f5cc0ac42a80960e9341b72ccaef1fef52597bf7db3bcd6056b156",
   "duration": 74.684,
-  "content": "EnglishPod.com Good\nmorning Angela, how have you been lately?\nMorning Michael, I've been very busy lately.\nOne of our other vendors is going out of business and I've been searching for a suitable replacement.\nWell rest assured that you can count on us to be here for the long run.\nPlease sit down, coffee?\nNo thanks.\nI've been trying to cut down on the caffeine.\nI could never do that.\nI'd be a zombie if I didn't have my morning coffee fix.\nLet's get down to business then.\nYes.\nI've come to talk with you about ordering the 8 megapixel cameras for our new MiPhone.\nThe demand for phone cameras is growing and Pear has been falling behind in the market.\nThat's great!\nI'm glad to hear that Pear has finally jumped on the bandwagon.\nRight now our contract is for the 5 megapixel cameras.\nIs Pear still interested in having those?\nNo, we're changing all the cameras to 8 megapixels.\nWe were hoping that by making your company our sole supplier for cameras, we could negotiate a better deal.\nSurely.\nLet's get started by drafting a new contract.",
+  "content": "EnglishPod.com Good\nmorning, Angela, how have you been lately? B:\nMorning, Michael. I've been very busy lately.\nOne of our other vendors is going out of business and I've been searching for a suitable replacement.\nWell, rest assured that you can count on us to be here for the long run\nsit down. Coffee?\nNo, thanks.\nI've been trying to cut down on the caffeine. Haha,\nI could never do that.\nI'd be a zombie if I didn't have my morning coffee fix.\nLet's get down to business then.\nYes.\nI've come to talk with you about ordering the eight megapixel cameras for our new MePhone.\nThe demand for phone cameras is growing, and Pear has been falling behind in the market.\nThat's great!\nI'm glad to hear that Pear has finally jumped on the bandwagon.\nRight now our contract is for the five megapixel cameras.\nIs Pear still interested in having those?\nNo, we're changing all the cameras to eight megapixels.\nWe were hoping that by making your company our sole supplier for cameras we could negotiate a better deal.\nSurely.\nLet's get started by drafting a new contract.",
   "cues": [
     {
       "id": "englishpod-dialogue-0268-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0268-002",
-      "text": "morning Angela, how have you been lately?",
+      "text": "morning, Angela, how have you been lately? B:",
       "startSec": 8.53,
       "endSec": 10.51,
       "zh": "早上好，安吉拉，你最近怎么样？"
     },
     {
       "id": "englishpod-dialogue-0268-003",
-      "text": "Morning Michael, I've been very busy lately.",
+      "text": "Morning, Michael. I've been very busy lately.",
       "startSec": 10.93,
       "endSec": 13.81,
       "zh": "早上好，迈克尔，我最近特别忙。"
@@ -40,28 +40,28 @@
     },
     {
       "id": "englishpod-dialogue-0268-005",
-      "text": "Well rest assured that you can count on us to be here for the long run.",
+      "text": "Well, rest assured that you can count on us to be here for the long run",
       "startSec": 19.21,
       "endSec": 22.39,
       "zh": "你放心，我们公司会长期在这里，你可以信赖我们。"
     },
     {
       "id": "englishpod-dialogue-0268-006",
-      "text": "Please sit down, coffee?",
+      "text": "sit down. Coffee?",
       "startSec": 22.69,
       "endSec": 23.97,
       "zh": "请坐，要咖啡吗？"
     },
     {
       "id": "englishpod-dialogue-0268-007",
-      "text": "No thanks.",
+      "text": "No, thanks.",
       "startSec": 24.39,
       "endSec": 25.13,
       "zh": "不用了，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0268-008",
-      "text": "I've been trying to cut down on the caffeine.",
+      "text": "I've been trying to cut down on the caffeine. Haha,",
       "startSec": 25.59,
       "endSec": 27.53,
       "zh": "我一直在努力减少咖啡因的摄入。"
@@ -96,14 +96,14 @@
     },
     {
       "id": "englishpod-dialogue-0268-013",
-      "text": "I've come to talk with you about ordering the 8 megapixel cameras for our new MiPhone.",
+      "text": "I've come to talk with you about ordering the eight megapixel cameras for our new MePhone.",
       "startSec": 35.66,
       "endSec": 40.66,
       "zh": "我来是想和你谈谈为我们新款 MiPhone 订购 800 万像素摄像头的事。"
     },
     {
       "id": "englishpod-dialogue-0268-014",
-      "text": "The demand for phone cameras is growing and Pear has been falling behind in the market.",
+      "text": "The demand for phone cameras is growing, and Pear has been falling behind in the market.",
       "startSec": 41.1,
       "endSec": 45.54,
       "zh": "手机摄像头的需求在增长，而 Pear 在市场上已经落后了。"
@@ -124,7 +124,7 @@
     },
     {
       "id": "englishpod-dialogue-0268-017",
-      "text": "Right now our contract is for the 5 megapixel cameras.",
+      "text": "Right now our contract is for the five megapixel cameras.",
       "startSec": 50.16,
       "endSec": 52.98,
       "zh": "目前我们的合同是 500 万像素的摄像头。"
@@ -138,14 +138,14 @@
     },
     {
       "id": "englishpod-dialogue-0268-019",
-      "text": "No, we're changing all the cameras to 8 megapixels.",
+      "text": "No, we're changing all the cameras to eight megapixels.",
       "startSec": 55.6,
       "endSec": 59.2,
       "zh": "不需要了，我们要把所有摄像头都换成 800 万像素的。"
     },
     {
       "id": "englishpod-dialogue-0268-020",
-      "text": "We were hoping that by making your company our sole supplier for cameras, we could negotiate a better deal.",
+      "text": "We were hoping that by making your company our sole supplier for cameras we could negotiate a better deal.",
       "startSec": 59.51,
       "endSec": 65.77,
       "zh": "我们希望让贵公司成为我们摄像头的独家供应商，这样能谈一个更好的价格。"

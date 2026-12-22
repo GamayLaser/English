@@ -8,11 +8,11 @@
   "kind": "dg",
   "pdfSha256": "3a55883a45e9e2668387e1f5a14faa4e092707346b2df94d67aac9835f7fbf41",
   "duration": 46.08,
-  "content": "Honey, I'll be right back!\nWhere are you going?\nI told you already!\nI'm going to get my nails done!\nAgain?\nYou just went last week!\nYou spend more time at the nail salon than you do here at home!\nHonestly, why do you need to manicure every week?\nWell, first of all, I like to pamper myself and my nails look great!\nYou should come with me!\nWhy?\nI don't want to have nail polish or anything like that!\nThey don't only paint my nails, the manicurist will remove my cuticles, file my nails, and apply at least four coats of nail polish.\nYeah, sounds like something I should definitely do.",
+  "content": "Honey I'll be right back!\nWhere are you going?\nI told you already!\nI'm going to get my nails done.\nAgain?\nYou just went last week!\nYou spend more time atthe nail salon than you do here at home!\nHonestly, why do you need a manicure every week?\nWell, first of all, I like to pamper myself, and my nails look great.\nYou should come with me!\nWhy?\nI don't want to have nail polish or anything like that!\nThey don't only paint my nails! The manicurist will remove my cuticles, file my nails, and apply at least nails coats of nail polish!\nYeah, sounds like something I should definitely do.",
   "cues": [
     {
       "id": "englishpod-dialogue-0174-001",
-      "text": "Honey, I'll be right back!",
+      "text": "Honey I'll be right back!",
       "startSec": 5.75,
       "endSec": 7.07,
       "zh": "亲爱的，我马上回来！"
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0174-004",
-      "text": "I'm going to get my nails done!",
+      "text": "I'm going to get my nails done.",
       "startSec": 9.99,
       "endSec": 11.77,
       "zh": "我要去做美甲！"
@@ -54,21 +54,21 @@
     },
     {
       "id": "englishpod-dialogue-0174-007",
-      "text": "You spend more time at the nail salon than you do here at home!",
+      "text": "You spend more time atthe nail salon than you do here at home!",
       "startSec": 14.63,
       "endSec": 17.65,
       "zh": "你待在美甲店的时间比待在家里的时间还多！"
     },
     {
       "id": "englishpod-dialogue-0174-008",
-      "text": "Honestly, why do you need to manicure every week?",
+      "text": "Honestly, why do you need a manicure every week?",
       "startSec": 18.01,
       "endSec": 20.55,
       "zh": "说真的，你为什么每周都要修指甲？"
     },
     {
       "id": "englishpod-dialogue-0174-009",
-      "text": "Well, first of all, I like to pamper myself and my nails look great!",
+      "text": "Well, first of all, I like to pamper myself, and my nails look great.",
       "startSec": 20.89,
       "endSec": 24.65,
       "zh": "首先，我喜欢宠爱自己，而且我的指甲看起来很棒！"
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0174-013",
-      "text": "They don't only paint my nails, the manicurist will remove my cuticles, file my nails, and apply at least four coats of nail polish.",
+      "text": "They don't only paint my nails! The manicurist will remove my cuticles, file my nails, and apply at least nails coats of nail polish!",
       "startSec": 29.97,
       "endSec": 36.71,
       "zh": "他们不只是给我涂指甲油，美甲师还会帮我修剪死皮、修整指甲形状，然后至少涂上四层指甲油。"

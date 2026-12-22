@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "b75714cfa30575c7c3be5a378a788050869edfd76d026e149f4e6ec6e08fc8e2",
   "duration": 88.581,
-  "content": "EnglishPod.com\nStupid girl making me spend so much money.\nNow I have to get it from the ATM.\nHello, welcome to Universal Bank.\nPlease insert your card into the slot.\nI know where to put my card.\nStupid machine talking to me like I'm an idiot.\nIt please input your six digit pin code followed by the pound key.\nThank you.\nPlease select an option Thank you.\nYou have selected withdraw.\nYeah.\nYeah.\nI know what I selected just give me my money Please type the amount you would like to withdraw.\nThank you you want to transfer\n10,000 us dollars to the world wildlife foundation if this is correct, please press one No, no.\nStupid machine, what are you doing?\nNo!\nConfirmed.\nThank you for using our bank.\nPlease remove your card from the slot.\nGoodbye!\nNo way!\nWhat happened?\nGive me my money!\nDanger!\nDanger!\nThe exits have been sealed and the doors will remain locked until the local authorities arrive.\nThank you for using our bank.\nHave a nice day.\nNooooo!\nBye.\nBye.",
+  "content": "EnglishPod.com\nStupid girl, making me spend so much money,\nnow I have to get it from the ATM...\nHello, welcome to Universal Bank.\nPlease insert your card into the slot.\nI know where to put my card!\nStupid machine, talking to me like I'm an idiot...\nPlease input your 6 digit PIN code followed by the pound key.\nThank you.\nPlease select an option. Thank you.\nYou have selected withdrawal.\nYeah,\nyeah,\nI know what I selected. Just gimme my money! Please type the amount you would like to withdraw.\nThank you, you want to transfer\n10000 USD to the World Wildlife Foundation. If this is correct please press 1. No, no!\nStupid machine, what are you doing!\nNo!\nConfirmed.\nThank you for using our bank!\nPlease remove your card from the slot.\nGoodbye!\nNo way!\nWhat happened?\nGive me my money!\nDanger,\ndanger!\nThe exits have been sealed and the doors will remain locked in until the local authorities arrive.\nThank you for using our bank.\nHave a nice day.\nNooooo!\nBye.\nBye.",
   "cues": [
     {
       "id": "englishpod-dialogue-0083-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0083-002",
-      "text": "Stupid girl making me spend so much money.",
+      "text": "Stupid girl, making me spend so much money,",
       "startSec": 13.74,
       "endSec": 16.24,
       "zh": "傻女人让我花这么多钱。"
     },
     {
       "id": "englishpod-dialogue-0083-003",
-      "text": "Now I have to get it from the ATM.",
+      "text": "now I have to get it from the ATM...",
       "startSec": 16.52,
       "endSec": 18.12,
       "zh": "现在我必须从自动取款机取钱。"
@@ -47,21 +47,21 @@
     },
     {
       "id": "englishpod-dialogue-0083-006",
-      "text": "I know where to put my card.",
+      "text": "I know where to put my card!",
       "startSec": 24.26,
       "endSec": 25.32,
       "zh": "我知道该把卡放哪儿。"
     },
     {
       "id": "englishpod-dialogue-0083-007",
-      "text": "Stupid machine talking to me like I'm an idiot.",
+      "text": "Stupid machine, talking to me like I'm an idiot...",
       "startSec": 25.6,
       "endSec": 27.51,
       "zh": "愚蠢的机器，跟我说话像我是个白痴一样。"
     },
     {
       "id": "englishpod-dialogue-0083-008",
-      "text": "It please input your six digit pin code followed by the pound key.",
+      "text": "Please input your 6 digit PIN code followed by the pound key.",
       "startSec": 27.54,
       "endSec": 31.74,
       "zh": "请输入您的六位数密码，然后按井号键。"
@@ -75,56 +75,56 @@
     },
     {
       "id": "englishpod-dialogue-0083-010",
-      "text": "Please select an option Thank you.",
+      "text": "Please select an option. Thank you.",
       "startSec": 32.9,
       "endSec": 35.54,
       "zh": "请选择一个选项。谢谢。"
     },
     {
       "id": "englishpod-dialogue-0083-011",
-      "text": "You have selected withdraw.",
+      "text": "You have selected withdrawal.",
       "startSec": 35.6,
       "endSec": 37.62,
       "zh": "您选择了取款。"
     },
     {
       "id": "englishpod-dialogue-0083-012",
-      "text": "Yeah.",
+      "text": "Yeah,",
       "startSec": 37.68,
       "endSec": 38.04,
       "zh": "对。"
     },
     {
       "id": "englishpod-dialogue-0083-013",
-      "text": "Yeah.",
+      "text": "yeah,",
       "startSec": 38.04,
       "endSec": 38.3,
       "zh": "对。"
     },
     {
       "id": "englishpod-dialogue-0083-014",
-      "text": "I know what I selected just give me my money Please type the amount you would like to withdraw.",
+      "text": "I know what I selected. Just gimme my money! Please type the amount you would like to withdraw.",
       "startSec": 38.3,
       "endSec": 43.62,
       "zh": "我知道我选了什么，快给我钱。请输入您要取款的金额。"
     },
     {
       "id": "englishpod-dialogue-0083-015",
-      "text": "Thank you you want to transfer.",
+      "text": "Thank you, you want to transfer",
       "startSec": 46.76,
       "endSec": 48.96,
       "zh": "谢谢。您要转账吗？"
     },
     {
       "id": "englishpod-dialogue-0083-016",
-      "text": "10,000 us dollars to the world wildlife foundation if this is correct, please press one No, no.",
+      "text": "10000 USD to the World Wildlife Foundation. If this is correct please press 1. No, no!",
       "startSec": 49.8,
       "endSec": 57.74,
       "zh": "10,000美元转给世界野生动物基金会。如果正确，请按1。不，不。"
     },
     {
       "id": "englishpod-dialogue-0083-017",
-      "text": "Stupid machine, what are you doing?",
+      "text": "Stupid machine, what are you doing!",
       "startSec": 57.92,
       "endSec": 59.36,
       "zh": "愚蠢的机器，你在干什么？"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0083-020",
-      "text": "Thank you for using our bank.",
+      "text": "Thank you for using our bank!",
       "startSec": 61.2,
       "endSec": 62.76,
       "zh": "感谢您使用本银行。"
@@ -187,21 +187,21 @@
     },
     {
       "id": "englishpod-dialogue-0083-026",
-      "text": "Danger!",
+      "text": "Danger,",
       "startSec": 69.78,
       "endSec": 70.42,
       "zh": "危险！"
     },
     {
       "id": "englishpod-dialogue-0083-027",
-      "text": "Danger!",
+      "text": "danger!",
       "startSec": 70.78,
       "endSec": 71.16,
       "zh": "危险！"
     },
     {
       "id": "englishpod-dialogue-0083-028",
-      "text": "The exits have been sealed and the doors will remain locked until the local authorities arrive.",
+      "text": "The exits have been sealed and the doors will remain locked in until the local authorities arrive.",
       "startSec": 71.68,
       "endSec": 77.16,
       "zh": "出口已封闭，门将保持锁定，直到当地警方到达。"

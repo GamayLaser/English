@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "fb75657ea7d36b62dab160dd4b7a57894299e6af06bac3b49da58b092633c5c3",
   "duration": 58.697,
-  "content": "EnglishPod.com Okay\ndarling, I got some pizzas, potato chips, hot dogs and lots of cheese!\nOh John, I thought we said we'd start eating right!\nRemember?\nOur new healthy lifestyle?\nThat's all junk food!\nHuh...\nRight, so what did you get?\nWell, healthy food, of course!\nI got some whole wheat bread, skimmed milk, fresh fish and organic carrots.\nOrganic?\nWhat's organic?\nDo we need organic carrots?\nThey were grown without using any chemicals that are harmful to our health.\nAnd yes, John, we need organic carrots.\nOh, so organic vegetables are the green option, right?\nYep, better for the environment and better for us.\nWait a minute,\nwhat's that?\nDonuts!\nAre they organic donuts, Kelly?\nBut I like donuts.",
+  "content": "EnglishPod.com Okay\ndarling, got some pizzas, potato chips, hot dogs and lots of cheese!\nOh John, I thought we said we would start eating right!\nRemember?\nOur new healthy lifestyle?\nThat's all junk food!\nHrumph!\nRight, so what did you get?\nWell, healthy food, of course!\nI got some whole wheat bread, skimmed milk, fresh fish and organic carrots....\nOrganic?\nWhat's organic?\nDo we need organic carrots...?\nThey were grown without using any chemicals that are harmful to our health.\nAnd yes, John, we need organic carrots....\nOh, so organic vegetables are the 'green' option, right?\nYup, better for the environment and better for us!\nWait a minute,\nwhat's that?\nDonuts!\nDoughnuts? they organic doughnuts, Kelly?\nI like doughnuts.",
   "cues": [
     {
       "id": "englishpod-dialogue-0216-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0216-002",
-      "text": "darling, I got some pizzas, potato chips, hot dogs and lots of cheese!",
+      "text": "darling, got some pizzas, potato chips, hot dogs and lots of cheese!",
       "startSec": 5.94,
       "endSec": 10.52,
       "zh": "亲爱的，我买了些披萨、薯片、热狗和好多奶酪！"
     },
     {
       "id": "englishpod-dialogue-0216-003",
-      "text": "Oh John, I thought we said we'd start eating right!",
+      "text": "Oh John, I thought we said we would start eating right!",
       "startSec": 10.88,
       "endSec": 13.6,
       "zh": "哦，约翰，我以为我们说好要开始健康饮食了。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0216-007",
-      "text": "Huh...",
+      "text": "Hrumph!",
       "startSec": 18.82,
       "endSec": 19.43,
       "zh": "呃……"
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0216-010",
-      "text": "I got some whole wheat bread, skimmed milk, fresh fish and organic carrots.",
+      "text": "I got some whole wheat bread, skimmed milk, fresh fish and organic carrots....",
       "startSec": 23.28,
       "endSec": 28.0,
       "zh": "我买了些全麦面包、脱脂牛奶、鲜鱼和有机胡萝卜。"
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0216-013",
-      "text": "Do we need organic carrots?",
+      "text": "Do we need organic carrots...?",
       "startSec": 30.0,
       "endSec": 31.7,
       "zh": "我们需要有机胡萝卜吗？"
@@ -110,21 +110,21 @@
     },
     {
       "id": "englishpod-dialogue-0216-015",
-      "text": "And yes, John, we need organic carrots.",
+      "text": "And yes, John, we need organic carrots....",
       "startSec": 35.62,
       "endSec": 38.06,
       "zh": "而且是的，约翰，我们需要有机胡萝卜。"
     },
     {
       "id": "englishpod-dialogue-0216-016",
-      "text": "Oh, so organic vegetables are the green option, right?",
+      "text": "Oh, so organic vegetables are the 'green' option, right?",
       "startSec": 38.54,
       "endSec": 42.32,
       "zh": "哦，所以有机蔬菜就是绿色选择，对吧？"
     },
     {
       "id": "englishpod-dialogue-0216-017",
-      "text": "Yep, better for the environment and better for us.",
+      "text": "Yup, better for the environment and better for us!",
       "startSec": 42.68,
       "endSec": 45.22,
       "zh": "没错，对环境更好，对我们也好。"
@@ -152,14 +152,14 @@
     },
     {
       "id": "englishpod-dialogue-0216-021",
-      "text": "Are they organic donuts, Kelly?",
+      "text": "Doughnuts? they organic doughnuts, Kelly?",
       "startSec": 49.74,
       "endSec": 51.72,
       "zh": "凯利，它们是有机甜甜圈吗？"
     },
     {
       "id": "englishpod-dialogue-0216-022",
-      "text": "But I like donuts.",
+      "text": "I like doughnuts.",
       "startSec": 52.6,
       "endSec": 53.94,
       "zh": "但我喜欢甜甜圈。"

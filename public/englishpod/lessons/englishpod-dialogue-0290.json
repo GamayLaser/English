@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 126.537,
-  "content": "EnglishPod.com.\nGood afternoon, sir.\nIs there anything I can help you with today?\nUm, yeah.\nI'm looking for a nice gift to give my girlfriend.\nOur fifth anniversary is next Friday.\nWell, I would be happy to assist you in choosing the perfect gift for her.\nIs there anything in particular that you have in mind?\nNo, not really.\nI'm completely out of loss.\nWell, you can give her a set of pearl earrings or this beautiful heart-shaped pendant.\nWhat is your favorite gemstone?\nThat purple one.\nI'm sorry.\nI've never bought jewelry for anyone, and I'm kind of nervous.\nDon't worry.\nWe specialize in providing our customers a relaxed, pressure-free shopping environment.\nThat stone is an amethyst.\nWe have a range of beautiful amethyst pieces.\nTake a look at this bracelet.\nIt's 18 karat rose gold studded with amethyst and blue topaz.\nIt's a great statement piece.\nOh Wow, that's really pretty Jess would love that but I was thinking of something a little more delicate perhaps a necklace We have this beautiful platinum pendant or you could also get her a locket You could also get her a timepiece.\nIt's both glamorous and functional If you tell me a little more about your girlfriend, maybe I can help you find something for her.\nJess?\nWell, she's very smart.\nShe has a great sense of humor.\nShe's very feminine.\nPerhaps you could give her a ring.\nWell, actually, I was thinking about asking Jess to marry me.\nI've just been so nervous.\nWell, sir, I believe your fifth anniversary is a great time to propose.\nOkay, I've decided.\nI'm going to pop the question.\nFabulous.\nWe should look at engagement rings then.\nNow that's a whole other section.",
+  "content": "EnglishPod.com.\nGood afternoon, sir,\nis there anything I can help you with today?\nUmm... yeah!\nI'm looking for a nice gift to give my girlfriend.\nOur fifth anniversary's next Friday. Shop assistant:\nWell, I would be happy to assist you in choosing the perfect gift for her.\nIs there anything particular that you have in mind?\nNo, not really...\nI'm completely at a loss. Shop assistant:\nWell, you can give her a set of pearl earrings, or this beautiful heart-shaped pendant.\nWhat is her favorite gemstone?\nThat purple one.\nI'm sorry.\nSorry... I've never bought jewelery for anyone and I'm kind of nervous. Shop assistant:\nDon't worry,\nwe specialize in providing our customers a relaxed, pressure-free shopping environment.\nThat stone is an amethyst.\nWe have a range of beautiful amethyst pieces.\nTake a look at this bracelet.\nIt's 18K rose-gold, studded with amethyst and blue topaz.\nIt's a great statement piece.\nOh... wow. That's really pretty. Jess would love that. But... I was thinking of something a little more delicate, perhaps a necklace? Shop assistant: We have this beautiful platinum pendant, or you could also get her a locket. You could also get her a\ntimepiece—it's both glamorous yet functional. If you tell me a little more about your girlfriend, maybe I can help you find something for her. Mark:\nJess?\nWell, she's very smart,\nand has a great sense of humor.\nShe's very feminine... Shop assistant:\nPerhaps you could give her a ring?\nMark: Well... actually... I was thinking about asking Jess to marry\nme... I've just been so nervous. Shop assistant:\nWell sir, I believe your fifth anniversary is a great time to propose!\nOkay, I've decided.\nI'm going to pop the question! Shop assistant:\nFabulous!\nWe should look at engagement rings then!\nNow that's a whole other section.",
   "cues": [
     {
       "id": "englishpod-dialogue-0290-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0290-002",
-      "text": "Good afternoon, sir.",
+      "text": "Good afternoon, sir,",
       "startSec": 6.25,
       "endSec": 7.45,
       "zh": "下午好，先生。"
     },
     {
       "id": "englishpod-dialogue-0290-003",
-      "text": "Is there anything I can help you with today?",
+      "text": "is there anything I can help you with today?",
       "startSec": 7.83,
       "endSec": 9.63,
       "zh": "今天有什么可以帮您的吗？"
     },
     {
       "id": "englishpod-dialogue-0290-004",
-      "text": "Um, yeah.",
+      "text": "Umm... yeah!",
       "startSec": 9.97,
       "endSec": 10.99,
       "zh": "嗯，有。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0290-006",
-      "text": "Our fifth anniversary is next Friday.",
+      "text": "Our fifth anniversary's next Friday. Shop assistant:",
       "startSec": 13.51,
       "endSec": 15.15,
       "zh": "下周五是我们五周年纪念日。"
@@ -61,35 +61,35 @@
     },
     {
       "id": "englishpod-dialogue-0290-008",
-      "text": "Is there anything in particular that you have in mind?",
+      "text": "Is there anything particular that you have in mind?",
       "startSec": 20.65,
       "endSec": 23.25,
       "zh": "您心里有没有特别想找的东西？"
     },
     {
       "id": "englishpod-dialogue-0290-009",
-      "text": "No, not really.",
+      "text": "No, not really...",
       "startSec": 24.01,
       "endSec": 25.31,
       "zh": "没有，真没有。"
     },
     {
       "id": "englishpod-dialogue-0290-010",
-      "text": "I'm completely out of loss.",
+      "text": "I'm completely at a loss. Shop assistant:",
       "startSec": 25.77,
       "endSec": 27.15,
       "zh": "我完全没主意了。"
     },
     {
       "id": "englishpod-dialogue-0290-011",
-      "text": "Well, you can give her a set of pearl earrings or this beautiful heart-shaped pendant.",
+      "text": "Well, you can give her a set of pearl earrings, or this beautiful heart-shaped pendant.",
       "startSec": 27.58,
       "endSec": 34.26,
       "zh": "您可以送她一对珍珠耳环，或者这条漂亮的心形吊坠。"
     },
     {
       "id": "englishpod-dialogue-0290-012",
-      "text": "What is your favorite gemstone?",
+      "text": "What is her favorite gemstone?",
       "startSec": 34.64,
       "endSec": 36.6,
       "zh": "您最喜欢哪种宝石？"
@@ -110,21 +110,21 @@
     },
     {
       "id": "englishpod-dialogue-0290-015",
-      "text": "I've never bought jewelry for anyone, and I'm kind of nervous.",
+      "text": "Sorry... I've never bought jewelery for anyone and I'm kind of nervous. Shop assistant:",
       "startSec": 39.32,
       "endSec": 41.8,
       "zh": "我从没给别人买过珠宝，有点紧张。"
     },
     {
       "id": "englishpod-dialogue-0290-016",
-      "text": "Don't worry.",
+      "text": "Don't worry,",
       "startSec": 42.22,
       "endSec": 42.92,
       "zh": "别担心。"
     },
     {
       "id": "englishpod-dialogue-0290-017",
-      "text": "We specialize in providing our customers a relaxed, pressure-free shopping environment.",
+      "text": "we specialize in providing our customers a relaxed, pressure-free shopping environment.",
       "startSec": 43.04,
       "endSec": 48.54,
       "zh": "我们专门为顾客提供轻松、无压力的购物环境。"
@@ -152,7 +152,7 @@
     },
     {
       "id": "englishpod-dialogue-0290-021",
-      "text": "It's 18 karat rose gold studded with amethyst and blue topaz.",
+      "text": "It's 18K rose-gold, studded with amethyst and blue topaz.",
       "startSec": 56.67,
       "endSec": 62.13,
       "zh": "它是18K玫瑰金，镶嵌紫水晶和蓝色托帕石。"
@@ -166,14 +166,14 @@
     },
     {
       "id": "englishpod-dialogue-0290-023",
-      "text": "Oh Wow, that's really pretty Jess would love that but I was thinking of something a little more delicate perhaps a necklace We have this beautiful platinum pendant or you could also get her a locket You could also get her a timepiece.",
+      "text": "Oh... wow. That's really pretty. Jess would love that. But... I was thinking of something a little more delicate, perhaps a necklace? Shop assistant: We have this beautiful platinum pendant, or you could also get her a locket. You could also get her a",
       "startSec": 64.63,
       "endSec": 82.59,
       "zh": "哇，真漂亮，杰丝一定会喜欢。不过我想找更精致一点的，也许一条项链。我们有这条漂亮的铂金吊坠，或者您也可以给她买一个盒式吊坠。您还可以给她买一块腕表。"
     },
     {
       "id": "englishpod-dialogue-0290-024",
-      "text": "It's both glamorous and functional If you tell me a little more about your girlfriend, maybe I can help you find something for her.",
+      "text": "timepiece—it's both glamorous yet functional. If you tell me a little more about your girlfriend, maybe I can help you find something for her. Mark:",
       "startSec": 82.67,
       "endSec": 90.13,
       "zh": "它既迷人又实用。如果您多告诉我一些关于您女朋友的事，也许我能帮您找到适合她的东西。"
@@ -187,49 +187,49 @@
     },
     {
       "id": "englishpod-dialogue-0290-026",
-      "text": "Well, she's very smart.",
+      "text": "Well, she's very smart,",
       "startSec": 91.19,
       "endSec": 92.47,
       "zh": "嗯，她非常聪明。"
     },
     {
       "id": "englishpod-dialogue-0290-027",
-      "text": "She has a great sense of humor.",
+      "text": "and has a great sense of humor.",
       "startSec": 92.93,
       "endSec": 94.25,
       "zh": "她很有幽默感。"
     },
     {
       "id": "englishpod-dialogue-0290-028",
-      "text": "She's very feminine.",
+      "text": "She's very feminine... Shop assistant:",
       "startSec": 94.73,
       "endSec": 96.01,
       "zh": "她很有女人味。"
     },
     {
       "id": "englishpod-dialogue-0290-029",
-      "text": "Perhaps you could give her a ring.",
+      "text": "Perhaps you could give her a ring?",
       "startSec": 96.67,
       "endSec": 98.19,
       "zh": "也许您可以送她一枚戒指。"
     },
     {
       "id": "englishpod-dialogue-0290-030",
-      "text": "Well, actually, I was thinking about asking Jess to marry me.",
+      "text": "Mark: Well... actually... I was thinking about asking Jess to marry",
       "startSec": 99.07,
       "endSec": 103.07,
       "zh": "嗯，其实，我正考虑向杰丝求婚。"
     },
     {
       "id": "englishpod-dialogue-0290-031",
-      "text": "I've just been so nervous.",
+      "text": "me... I've just been so nervous. Shop assistant:",
       "startSec": 103.77,
       "endSec": 105.17,
       "zh": "我只是太紧张了。"
     },
     {
       "id": "englishpod-dialogue-0290-032",
-      "text": "Well, sir, I believe your fifth anniversary is a great time to propose.",
+      "text": "Well sir, I believe your fifth anniversary is a great time to propose!",
       "startSec": 105.73,
       "endSec": 110.63,
       "zh": "先生，我觉得五周年纪念日是求婚的好时机。"
@@ -243,21 +243,21 @@
     },
     {
       "id": "englishpod-dialogue-0290-034",
-      "text": "I'm going to pop the question.",
+      "text": "I'm going to pop the question! Shop assistant:",
       "startSec": 112.81,
       "endSec": 114.47,
       "zh": "我要开口求婚了。"
     },
     {
       "id": "englishpod-dialogue-0290-035",
-      "text": "Fabulous.",
+      "text": "Fabulous!",
       "startSec": 114.81,
       "endSec": 115.57,
       "zh": "太好了。"
     },
     {
       "id": "englishpod-dialogue-0290-036",
-      "text": "We should look at engagement rings then.",
+      "text": "We should look at engagement rings then!",
       "startSec": 115.75,
       "endSec": 118.27,
       "zh": "那我们应该看看订婚戒指。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "f0a3d7b4674cb71c02f7b1b506d15b981ef4d1eb7036551076c9c840066c9890",
   "duration": 75.363,
-  "content": "EnglishPod.com\nWhere to miss?\nHi, Crenshaw and Hawthorne at the Holiday Inn that is on that corner.\nSure thing.\nSo, where are you flying in from?\nFrom China.\nReally?\nYou don't look very Chinese to me if you don't mind me saying so.\nIt's fine.\nI am actually from Mexico.\nI was in China on a business trip visiting some local companies that manufacture bathroom products Wow sounds interesting Excuse me if I'm being a bit nosy, but how old are you?\nDon't you know it's rude to ask a lady her age?\nDon't get me wrong.\nIt's just that you seem so young and already doing business overseas Well, thank you in that case.\nI am 26 years old and what about yourself?\nI'm 40 years old and was born and raised here in the good old us of a although I have some Colombian heritage.\nReally?\nThat's great!\nDo you speak Spanish?\nUh, yeah, of course.\n¡Qué bien!\nEntonces podemos hablar en español.",
+  "content": "EnglishPod.com\nWhere to, miss?\nHi! Crenshaw and Hawthorne, at the Holiday Inn that is on that corner.\nSure thing.\nSo, where are you flying in from?\nFrom China.\nReally?\nYou don't look very Chinese to me, if you don't mind me saying so.\nIt's fine.\nI am actually from Mexico.\nI was in China on a business trip, visiting some local companies that manufacture bathroom products. Wow sounds interesting! Excuse me if I am being a bit nosy but, how old are you?\nDon't you know it's rude to ask a lady her age?\nDon't get me wrong!\nIt's just that you seem so young and already doing business overseas! Well thank you! In that case,\nI am 26 years old, and what about yourself?\nI am 40 years old and was born and raised here in the good old U.S of A, although I have some Colombian heritage.\nReally?\nThat's great!\nDo you speak some Spanish? A:\nUh... yeah.. of course!\nQue bien!\nEntonces podemos hablar en espanol!",
   "cues": [
     {
       "id": "englishpod-dialogue-0100-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0100-002",
-      "text": "Where to miss?",
+      "text": "Where to, miss?",
       "startSec": 7.68,
       "endSec": 9.12,
       "zh": "去哪儿，小姐？"
     },
     {
       "id": "englishpod-dialogue-0100-003",
-      "text": "Hi, Crenshaw and Hawthorne at the Holiday Inn that is on that corner.",
+      "text": "Hi! Crenshaw and Hawthorne, at the Holiday Inn that is on that corner.",
       "startSec": 9.68,
       "endSec": 14.22,
       "zh": "你好，去克伦肖和霍桑路口那家假日酒店。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0100-008",
-      "text": "You don't look very Chinese to me if you don't mind me saying so.",
+      "text": "You don't look very Chinese to me, if you don't mind me saying so.",
       "startSec": 22.28,
       "endSec": 24.6,
       "zh": "如果你不介意我这么说的话，你看起来不太像中国人。"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0100-011",
-      "text": "I was in China on a business trip visiting some local companies that manufacture bathroom products Wow sounds interesting Excuse me if I'm being a bit nosy, but how old are you?",
+      "text": "I was in China on a business trip, visiting some local companies that manufacture bathroom products. Wow sounds interesting! Excuse me if I am being a bit nosy but, how old are you?",
       "startSec": 28.06,
       "endSec": 38.44,
       "zh": "我去中国出差，拜访一些生产卫浴产品的本地公司。哇，听起来很有趣。不好意思，我有点多管闲事，你多大了？"
@@ -96,28 +96,28 @@
     },
     {
       "id": "englishpod-dialogue-0100-013",
-      "text": "Don't get me wrong.",
+      "text": "Don't get me wrong!",
       "startSec": 42.74,
       "endSec": 43.88,
       "zh": "别误会。"
     },
     {
       "id": "englishpod-dialogue-0100-014",
-      "text": "It's just that you seem so young and already doing business overseas Well, thank you in that case.",
+      "text": "It's just that you seem so young and already doing business overseas! Well thank you! In that case,",
       "startSec": 43.92,
       "endSec": 49.66,
       "zh": "只是你看起来这么年轻，就已经在做海外生意了。哦，这样的话，谢谢。"
     },
     {
       "id": "englishpod-dialogue-0100-015",
-      "text": "I am 26 years old and what about yourself?",
+      "text": "I am 26 years old, and what about yourself?",
       "startSec": 49.76,
       "endSec": 52.62,
       "zh": "我26岁，你呢？"
     },
     {
       "id": "englishpod-dialogue-0100-016",
-      "text": "I'm 40 years old and was born and raised here in the good old us of a although I have some Colombian heritage.",
+      "text": "I am 40 years old and was born and raised here in the good old U.S of A, although I have some Colombian heritage.",
       "startSec": 53.68,
       "endSec": 59.9,
       "zh": "我40岁，在伟大的美利坚合众国土生土长，不过我有一些哥伦比亚血统。"
@@ -138,28 +138,28 @@
     },
     {
       "id": "englishpod-dialogue-0100-019",
-      "text": "Do you speak Spanish?",
+      "text": "Do you speak some Spanish? A:",
       "startSec": 61.96,
       "endSec": 62.82,
       "zh": "你会说西班牙语吗？"
     },
     {
       "id": "englishpod-dialogue-0100-020",
-      "text": "Uh, yeah, of course.",
+      "text": "Uh... yeah.. of course!",
       "startSec": 63.48,
       "endSec": 64.9,
       "zh": "呃，当然会。"
     },
     {
       "id": "englishpod-dialogue-0100-021",
-      "text": "¡Qué bien!",
+      "text": "Que bien!",
       "startSec": 65.62,
       "endSec": 66.06,
       "zh": "太好了！"
     },
     {
       "id": "englishpod-dialogue-0100-022",
-      "text": "Entonces podemos hablar en español.",
+      "text": "Entonces podemos hablar en espanol!",
       "startSec": 66.12,
       "endSec": 67.42,
       "zh": "那我们就可以用西班牙语聊天了。"

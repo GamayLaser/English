@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "8e16092deb2f9ca2c4c15a13d9b037c3d815a5e3bfd1e34e1b0b4de1b56949f5",
   "duration": 47.883,
-  "content": "EnglishPod.com Why\ndid your girlfriend break up with you?\nI don't know.\nShe said she was tired of me not manning up and being more independent.\nWhich I think is all a bunch of crap.\nWell, you still live with your parents so she does have a point.\nWhat do you mean?\nA lot of people live with their parents.\nEspecially when rent is so expensive and the slump in the economy.\nYeah, but you're almost 40.\nPlus, you make good money so there's really no excuse.\nIt's just simply because you're a mama's boy.\nWhatever dude, I have everything I need.\nWhy would I move out?\nHave a great roof over my head, my mom does my laundry and cooks for me.\nWhat else could a guy ask for?\nLet's agree to disagree.",
+  "content": "EnglishPod.com Why\ndid your girlfriend break up with you?\nI don't know,\nshe said she was tired of me not manning up and being more independent,\nwhich I think is all a bunch of crap.\nWell, you still live with your parents, so she does have a point.\nWhat do you mean?\nLots of people live with their parents,\nespecially when rent is so expensive and the slump in the economy.\nYeah, but you are almost forty!\nPlus, you make good money so there is really no excuse.\nIt's simply because you are a momma's boy.\nWhatever dude, I have everything I need,\nwhy would I move out!\nHave a great roof over my head, my mom does my laundry and cooks for me,\nwhat else could a guy ask for!\nLet's agree to disagree.",
   "cues": [
     {
       "id": "englishpod-dialogue-0363-001",
@@ -26,28 +26,28 @@
     },
     {
       "id": "englishpod-dialogue-0363-003",
-      "text": "I don't know.",
+      "text": "I don't know,",
       "startSec": 9.06,
       "endSec": 9.74,
       "zh": "我不知道。"
     },
     {
       "id": "englishpod-dialogue-0363-004",
-      "text": "She said she was tired of me not manning up and being more independent.",
+      "text": "she said she was tired of me not manning up and being more independent,",
       "startSec": 10.0,
       "endSec": 13.16,
       "zh": "她说她受够了我没有男子气概、不够独立。"
     },
     {
       "id": "englishpod-dialogue-0363-005",
-      "text": "Which I think is all a bunch of crap.",
+      "text": "which I think is all a bunch of crap.",
       "startSec": 13.6,
       "endSec": 15.18,
       "zh": "我觉得这全是胡扯。"
     },
     {
       "id": "englishpod-dialogue-0363-006",
-      "text": "Well, you still live with your parents so she does have a point.",
+      "text": "Well, you still live with your parents, so she does have a point.",
       "startSec": 15.5,
       "endSec": 19.04,
       "zh": "不过，你还和父母住在一起，所以她说的也有道理。"
@@ -61,63 +61,63 @@
     },
     {
       "id": "englishpod-dialogue-0363-008",
-      "text": "A lot of people live with their parents.",
+      "text": "Lots of people live with their parents,",
       "startSec": 20.06,
       "endSec": 21.68,
       "zh": "很多人和父母住在一起。"
     },
     {
       "id": "englishpod-dialogue-0363-009",
-      "text": "Especially when rent is so expensive and the slump in the economy.",
+      "text": "especially when rent is so expensive and the slump in the economy.",
       "startSec": 21.72,
       "endSec": 24.9,
       "zh": "尤其是房租这么贵，经济又不景气的时候。"
     },
     {
       "id": "englishpod-dialogue-0363-010",
-      "text": "Yeah, but you're almost 40.",
+      "text": "Yeah, but you are almost forty!",
       "startSec": 25.34,
       "endSec": 27.26,
       "zh": "是啊，可你快40岁了。"
     },
     {
       "id": "englishpod-dialogue-0363-011",
-      "text": "Plus, you make good money so there's really no excuse.",
+      "text": "Plus, you make good money so there is really no excuse.",
       "startSec": 27.5,
       "endSec": 30.22,
       "zh": "而且你收入不错，所以真的没有借口。"
     },
     {
       "id": "englishpod-dialogue-0363-012",
-      "text": "It's just simply because you're a mama's boy.",
+      "text": "It's simply because you are a momma's boy.",
       "startSec": 30.7,
       "endSec": 32.78,
       "zh": "这完全是因为你是个妈宝男。"
     },
     {
       "id": "englishpod-dialogue-0363-013",
-      "text": "Whatever dude, I have everything I need.",
+      "text": "Whatever dude, I have everything I need,",
       "startSec": 32.91,
       "endSec": 35.25,
       "zh": "随便你怎么说，老兄，我需要的都有了。"
     },
     {
       "id": "englishpod-dialogue-0363-014",
-      "text": "Why would I move out?",
+      "text": "why would I move out!",
       "startSec": 35.31,
       "endSec": 36.33,
       "zh": "我为什么要搬出去？"
     },
     {
       "id": "englishpod-dialogue-0363-015",
-      "text": "Have a great roof over my head, my mom does my laundry and cooks for me.",
+      "text": "Have a great roof over my head, my mom does my laundry and cooks for me,",
       "startSec": 36.67,
       "endSec": 40.01,
       "zh": "有个很好的屋顶遮风挡雨，我妈给我洗衣服、做饭。"
     },
     {
       "id": "englishpod-dialogue-0363-016",
-      "text": "What else could a guy ask for?",
+      "text": "what else could a guy ask for!",
       "startSec": 40.04,
       "endSec": 41.39,
       "zh": "一个男人还能要求什么呢？"

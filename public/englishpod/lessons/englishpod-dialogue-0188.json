@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 75.207,
-  "content": "EnglishPod.com\nExcuse me, sir.\nMay I talk to you?\nBill!\nSure, come on in.\nWhat can I do for you?\nWell, sir, as you know, I have been an employee of this prestigious firm for over 10 years.\nYes?\nI won't beat around the bush.\nSir, I would like a raise.\nI currently have three companies after me, and so I decided to talk to you first.\nA raise?\nSon, I would love to give you a raise, but this is just not the right time.\nI understand your position, and I know that the current economic downturn has had a negative impact on sales.\nBut you must also take into consideration my hard work, pro-activness, and loyalty to this company for over a decade.\nTaking into account these factors and considering I don't want to start a brain drain, I'm willing to offer you a 10% raise and an extra 5 days of vacation time.\nHow does that sound?\nGreat!\nIt's a deal.\nThank you, sir.\nBefore you go, just out of curiosity, what companies were after you?\nOh,\nthe electric company, the gas company, and the water company.",
+  "content": "EnglishPod.com\nExcuse me sir,\nmay I talk to you?\nBill!\nSure, come on in.\nWhat can I dofor you?\nWell sir, as you know, I have been an employee of this prestigious firm for over ten years.\nYes.\nI won't beat around the bush.\nSir, I would like a raise.\nI currently have three companies after me and so I decided to talk to you first.\nA raise?\nSon, I would love to give you a raise, but this is just not the right time.\nI understand your position, and I know that the current economic downturn has had a negative impact on sales,\nbut you must also take into consideration my hard work, pro-activeness and loyalty to this company for over a decade.\nTaking into account these factors, and considering I don't want to start a brain drain, I'm willing to offer you a ten percent raise and an extra five days of vacation time.\nHow does that sound?\nGreat!\nIt's a deal!\nThank you, sir!\nBefore you go, just out of curiosity, what companies were after you?\nOh,\nthe electric company, gas company and water company!",
   "cues": [
     {
       "id": "englishpod-dialogue-0188-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0188-002",
-      "text": "Excuse me, sir.",
+      "text": "Excuse me sir,",
       "startSec": 5.18,
       "endSec": 6.98,
       "zh": "打扰一下，先生。"
     },
     {
       "id": "englishpod-dialogue-0188-003",
-      "text": "May I talk to you?",
+      "text": "may I talk to you?",
       "startSec": 7.08,
       "endSec": 7.98,
       "zh": "我能和您谈谈吗？"
@@ -47,21 +47,21 @@
     },
     {
       "id": "englishpod-dialogue-0188-006",
-      "text": "What can I do for you?",
+      "text": "What can I dofor you?",
       "startSec": 9.92,
       "endSec": 10.94,
       "zh": "我能为您做些什么？"
     },
     {
       "id": "englishpod-dialogue-0188-007",
-      "text": "Well, sir, as you know, I have been an employee of this prestigious firm for over 10 years.",
+      "text": "Well sir, as you know, I have been an employee of this prestigious firm for over ten years.",
       "startSec": 11.54,
       "endSec": 17.22,
       "zh": "嗯，先生，您也知道，我在这家享有盛誉的公司工作已经超过10年了。"
     },
     {
       "id": "englishpod-dialogue-0188-008",
-      "text": "Yes?",
+      "text": "Yes.",
       "startSec": 17.44,
       "endSec": 18.02,
       "zh": "嗯？"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0188-011",
-      "text": "I currently have three companies after me, and so I decided to talk to you first.",
+      "text": "I currently have three companies after me and so I decided to talk to you first.",
       "startSec": 22.32,
       "endSec": 26.88,
       "zh": "目前有三家公司想挖我，所以我决定先和您谈谈。"
@@ -103,21 +103,21 @@
     },
     {
       "id": "englishpod-dialogue-0188-014",
-      "text": "I understand your position, and I know that the current economic downturn has had a negative impact on sales.",
+      "text": "I understand your position, and I know that the current economic downturn has had a negative impact on sales,",
       "startSec": 32.5,
       "endSec": 38.1,
       "zh": "我理解您的立场，也知道当前经济衰退对销售产生了负面影响。"
     },
     {
       "id": "englishpod-dialogue-0188-015",
-      "text": "But you must also take into consideration my hard work, pro-activness, and loyalty to this company for over a decade.",
+      "text": "but you must also take into consideration my hard work, pro-activeness and loyalty to this company for over a decade.",
       "startSec": 38.54,
       "endSec": 44.84,
       "zh": "但您也必须考虑到我的努力工作、积极主动，以及十多年来对公司的忠诚。"
     },
     {
       "id": "englishpod-dialogue-0188-016",
-      "text": "Taking into account these factors and considering I don't want to start a brain drain, I'm willing to offer you a 10% raise and an extra 5 days of vacation time.",
+      "text": "Taking into account these factors, and considering I don't want to start a brain drain, I'm willing to offer you a ten percent raise and an extra five days of vacation time.",
       "startSec": 45.47,
       "endSec": 54.49,
       "zh": "考虑到这些因素，再加上我不想造成人才流失，我愿意给你加薪10%，并额外增加5天假期。"
@@ -138,14 +138,14 @@
     },
     {
       "id": "englishpod-dialogue-0188-019",
-      "text": "It's a deal.",
+      "text": "It's a deal!",
       "startSec": 56.37,
       "endSec": 56.93,
       "zh": "成交。"
     },
     {
       "id": "englishpod-dialogue-0188-020",
-      "text": "Thank you, sir.",
+      "text": "Thank you, sir!",
       "startSec": 57.09,
       "endSec": 57.87,
       "zh": "谢谢您，先生。"
@@ -166,7 +166,7 @@
     },
     {
       "id": "englishpod-dialogue-0188-023",
-      "text": "the electric company, the gas company, and the water company.",
+      "text": "the electric company, gas company and water company!",
       "startSec": 64.55,
       "endSec": 68.43,
       "zh": "电力公司、燃气公司和自来水公司。"

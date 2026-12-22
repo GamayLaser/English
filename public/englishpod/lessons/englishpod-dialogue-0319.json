@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "baf2b5220149ff28df3206216a4156dc39b407f9bdb2f2694347b1a89d5ff861",
   "duration": 54.753,
-  "content": "EnglishPod.com\nOh dear miss, you are soaked.\nWow, it's really raining heavily outside.\nYes, it sure is.\nI had to run here from work.\nI need to rush as I'm on my lunch break.\nWell, please, why don't you go ahead of me in line?\nI'm in no hurry.\nOh that's so nice of you.\nThank you very much.\nMy pleasure miss.\nActually, could you recommend what to eat here?\nI've never been here before.\nSure.\nWell, the avocado sandwich is delicious and it's the healthiest thing on the menu.\nPersonally, I think the beef salad is the tastiest choice.\nI usually get that.\nAlso, the milkshakes are the best milkshakes in town.\nWell, thanks for the suggestions.\nYeah, don't mention it.",
+  "content": "EnglishPod.com\nOh dear Miss, you are soaked!\nWow, it's really raining heavily outside.\nYes, it sure is.\nI had to run here from work!\nI need to rush as I'm on my lunch break.\nOlder gentle- man: ell please, why don't you go ahead of me in line?\nI'm in no hurry.\nOh, that's so nice of you!\nThank you very much. Older gentle- man:\nMy pleasure Miss.\nActually, could you recommend what to eat here?\nI've never been here before.\nSure.\nWell, the avocado sandwich is delicious, and it's the healthiest thing on the menu.\nPersonally, I think the beef salad is the tastiest choice.\nI usually get that.\nAlso, the milkshakes are the best milkshakes in town! Older gentle- man:\nWell, thanks for the suggestions.\nMichelle: Oh, don't mention it.",
   "cues": [
     {
       "id": "englishpod-dialogue-0319-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0319-002",
-      "text": "Oh dear miss, you are soaked.",
+      "text": "Oh dear Miss, you are soaked!",
       "startSec": 7.64,
       "endSec": 10.6,
       "zh": "哎呀，小姐，您全身都湿透了。"
@@ -40,7 +40,7 @@
     },
     {
       "id": "englishpod-dialogue-0319-005",
-      "text": "I had to run here from work.",
+      "text": "I had to run here from work!",
       "startSec": 15.34,
       "endSec": 17.0,
       "zh": "我不得不从公司跑过来。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0319-007",
-      "text": "Well, please, why don't you go ahead of me in line?",
+      "text": "Older gentle- man: ell please, why don't you go ahead of me in line?",
       "startSec": 19.9,
       "endSec": 22.36,
       "zh": "这样吧，您排我前面吧。"
@@ -68,21 +68,21 @@
     },
     {
       "id": "englishpod-dialogue-0319-009",
-      "text": "Oh that's so nice of you.",
+      "text": "Oh, that's so nice of you!",
       "startSec": 23.68,
       "endSec": 25.22,
       "zh": "哦，您真是太好了。"
     },
     {
       "id": "englishpod-dialogue-0319-010",
-      "text": "Thank you very much.",
+      "text": "Thank you very much. Older gentle- man:",
       "startSec": 25.28,
       "endSec": 26.5,
       "zh": "非常感谢。"
     },
     {
       "id": "englishpod-dialogue-0319-011",
-      "text": "My pleasure miss.",
+      "text": "My pleasure Miss.",
       "startSec": 26.53,
       "endSec": 27.52,
       "zh": "不客气，小姐。"
@@ -110,7 +110,7 @@
     },
     {
       "id": "englishpod-dialogue-0319-015",
-      "text": "Well, the avocado sandwich is delicious and it's the healthiest thing on the menu.",
+      "text": "Well, the avocado sandwich is delicious, and it's the healthiest thing on the menu.",
       "startSec": 32.7,
       "endSec": 37.06,
       "zh": "牛油果三明治很好吃，而且是菜单上最健康的。"
@@ -131,7 +131,7 @@
     },
     {
       "id": "englishpod-dialogue-0319-018",
-      "text": "Also, the milkshakes are the best milkshakes in town.",
+      "text": "Also, the milkshakes are the best milkshakes in town! Older gentle- man:",
       "startSec": 42.34,
       "endSec": 45.52,
       "zh": "还有，这里的奶昔是城里最好喝的。"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0319-020",
-      "text": "Yeah, don't mention it.",
+      "text": "Michelle: Oh, don't mention it.",
       "startSec": 47.56,
       "endSec": 48.5,
       "zh": "不客气。"

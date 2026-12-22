@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "9c8087a0f9acb73dab3c198847d62cf2d95ec899bfd0cdd89f7aa919cf4331e3",
   "duration": 85.917,
-  "content": "EnglishPod.com.\nHey Lydia, what are you reading?\nI'm looking at my horoscope for this month.\nMy outlook is very positive.\nIt says that I should take a vacation to some place exotic and that I will have a passionate summer fling.\nWhat are you talking about?\nLet me see that.\nWhat are horoscopes?\nIt's a prediction of your month based on your zodiac sign.\nYou have a different sign for the month and date you were born in.\nI was born on April 15th, so I'm in Aries.\nWhen were you born?\nJanuary 5th.\nLet's see...\nYou're a Capricorn.\nIt says that you'll be feeling stress at work, but you could see new exciting developments in your love life.\nLooks like we'll both have interesting summers.\nThat's bogus.\nI don't feel any stress at work, and my love life is practically non-existent.\nThis zodiac stuff is all a bunch of nonsense.\nNo, it's not.\nYour astrology sign can tell you a lot about your personality.\nSee, it says in an Aries is energetic and loves to socialize.\nWell, you certainly match those criteria, but they're so broad they could apply to anyone.\nWhat does it say about me?\nA Capricorn is serious-minded and practical.\nShe likes to do things in conventional ways.\nThat sounds just like you!",
+  "content": "EnglishPod.com.\nHey Lydia, what are you reading?\nI'm looking at my horoscope for this month!\nMy outlook is very positive.\nIt says that I should take a vacation to someplace exotic, and that I will have a passionate summer fling!\nWhat are you talking about?\nLet me see that...\nWhat are horoscopes?\nIt's a prediction of your month, based on your zodiac sign.\nYou have a different sign for the month and date you were born in.\nI was born on April 15th, so I'm an Aries.\nWhen were you born?\nJanuary 5th.\nLet's see...\nYou're a Capricorn.\nIt says that you will be feeling stress at work, but you could see new, exciting developments in your love life.\nLooks like we'll both have interesting summers!\nThat's bogus.\nI don't feel any stress at work, and my love life is practically nonexistent.\nThis zodiac stuff is all a bunch of nonsense.\nNo it's not,\nyour astrology sign can tell you a lot about your personality.\nSee? It says that an Aries is energetic and loves to socialize. Angela:\nWell, you certainly match those criteria, but they're so broad they could apply to anyone.\nWhat does it say about me?\nA Capricorn is serious-minded and practical.\nShe likes to do things in conventional ways. * laughs *\nThat sounds just like you!",
   "cues": [
     {
       "id": "englishpod-dialogue-0273-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0273-003",
-      "text": "I'm looking at my horoscope for this month.",
+      "text": "I'm looking at my horoscope for this month!",
       "startSec": 9.06,
       "endSec": 11.12,
       "zh": "我在看这个月的星座运势。"
@@ -40,7 +40,7 @@
     },
     {
       "id": "englishpod-dialogue-0273-005",
-      "text": "It says that I should take a vacation to some place exotic and that I will have a passionate summer fling.",
+      "text": "It says that I should take a vacation to someplace exotic, and that I will have a passionate summer fling!",
       "startSec": 13.86,
       "endSec": 19.1,
       "zh": "上面说我应该去一个充满异国情调的地方度假，而且我会有一段热烈的夏日恋情。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0273-007",
-      "text": "Let me see that.",
+      "text": "Let me see that...",
       "startSec": 21.3,
       "endSec": 22.26,
       "zh": "让我看看。"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0273-009",
-      "text": "It's a prediction of your month based on your zodiac sign.",
+      "text": "It's a prediction of your month, based on your zodiac sign.",
       "startSec": 24.87,
       "endSec": 27.95,
       "zh": "就是根据你的星座来预测你这个月的运势。"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0273-011",
-      "text": "I was born on April 15th, so I'm in Aries.",
+      "text": "I was born on April 15th, so I'm an Aries.",
       "startSec": 31.1,
       "endSec": 33.72,
       "zh": "我是4月15日出生的，所以我是白羊座。"
@@ -117,14 +117,14 @@
     },
     {
       "id": "englishpod-dialogue-0273-016",
-      "text": "It says that you'll be feeling stress at work, but you could see new exciting developments in your love life.",
+      "text": "It says that you will be feeling stress at work, but you could see new, exciting developments in your love life.",
       "startSec": 39.7,
       "endSec": 44.68,
       "zh": "上面说你在工作上会感到压力，但你的爱情生活可能会有令人兴奋的新进展。"
     },
     {
       "id": "englishpod-dialogue-0273-017",
-      "text": "Looks like we'll both have interesting summers.",
+      "text": "Looks like we'll both have interesting summers!",
       "startSec": 45.06,
       "endSec": 46.94,
       "zh": "看来我们俩都会有一个有趣的夏天。"
@@ -138,7 +138,7 @@
     },
     {
       "id": "englishpod-dialogue-0273-019",
-      "text": "I don't feel any stress at work, and my love life is practically non-existent.",
+      "text": "I don't feel any stress at work, and my love life is practically nonexistent.",
       "startSec": 48.54,
       "endSec": 52.98,
       "zh": "我工作上一点压力都没有，而且我的爱情生活几乎不存在。"
@@ -152,21 +152,21 @@
     },
     {
       "id": "englishpod-dialogue-0273-021",
-      "text": "No, it's not.",
+      "text": "No it's not,",
       "startSec": 56.54,
       "endSec": 57.34,
       "zh": "不，才不是呢。"
     },
     {
       "id": "englishpod-dialogue-0273-022",
-      "text": "Your astrology sign can tell you a lot about your personality.",
+      "text": "your astrology sign can tell you a lot about your personality.",
       "startSec": 57.66,
       "endSec": 60.7,
       "zh": "你的星座能告诉你很多关于你性格的事情。"
     },
     {
       "id": "englishpod-dialogue-0273-023",
-      "text": "See, it says in an Aries is energetic and loves to socialize.",
+      "text": "See? It says that an Aries is energetic and loves to socialize. Angela:",
       "startSec": 61.07,
       "endSec": 65.47,
       "zh": "你看，上面说白羊座的人精力充沛，喜欢社交。"
@@ -194,7 +194,7 @@
     },
     {
       "id": "englishpod-dialogue-0273-027",
-      "text": "She likes to do things in conventional ways.",
+      "text": "She likes to do things in conventional ways. * laughs *",
       "startSec": 76.65,
       "endSec": 78.85,
       "zh": "她喜欢用传统的方式做事。"

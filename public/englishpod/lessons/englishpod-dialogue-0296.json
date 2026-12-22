@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "f7aaa862ce61312ade49d12cc440b48b6bc5e3ad056082d1d739ad5d3ebb7da6",
   "duration": 61.518,
-  "content": "EnglishPod.com\nHey, Julie.\nDo you want to go grab something to eat?\nSure.\nWhat do you feel like having?\nI really feel like having a big juicy steak.\nOh, okay.\nI don't eat meat, but that's fine.\nI'm sure wherever we're going, they will have other options, right?\nI didn't know you were a vegetarian.\nI'm not.\nI'm a vegan.\nA what?\nWhat?\nA vegan.\nI don't eat or use any animal-based products.\nI don't wear leather, eat eggs, drink milk or anything that comes from an animal.\nI used to be a pescatarian before, which basically means you don't eat meat, but still have fish and seafood.\nWow, that's interesting.\nIt must be tough.\nIt's a bit difficult to find vegetarian-friendly restaurants sometimes, but since more and more people are vegetarians or vegans nowadays, it's getting a bit less difficult.\nbuilt.",
+  "content": "EnglishPod.com\nHey Julie,\nyou want to go grab something to eat?\nSure!\nWhat do you feel like having?\nI really feel like having a big juicy steak!\nOh. ok.\nI don't eat meat, but that's fine,\nI am sure wherever we are going they will have other options right?\nI didn't know you were a vegetarian! B:\nI'm not,\nI am a vegan.\nA what?\nWhat?\nA vegan.\nI don't eat or use any animal based products.\nI don't wear leather, eat eggs, drink milk or anything that comes from an animal.\nI used to be a pescatarian before, which basically means you don't eat meat, but still have fish and seafood.\nWow! That's interesting!\nIt must be tough!\nIt's a bit difficult to find vegetarian friendly restaurants sometimes, but since more and more people are vegetarians or vegans nowadays, it's getting a bit less difficult.\nBuilt.",
   "cues": [
     {
       "id": "englishpod-dialogue-0296-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0296-002",
-      "text": "Hey, Julie.",
+      "text": "Hey Julie,",
       "startSec": 5.58,
       "endSec": 6.62,
       "zh": "嘿，朱莉。"
     },
     {
       "id": "englishpod-dialogue-0296-003",
-      "text": "Do you want to go grab something to eat?",
+      "text": "you want to go grab something to eat?",
       "startSec": 7.18,
       "endSec": 8.8,
       "zh": "你想去吃点东西吗？"
     },
     {
       "id": "englishpod-dialogue-0296-004",
-      "text": "Sure.",
+      "text": "Sure!",
       "startSec": 9.06,
       "endSec": 9.48,
       "zh": "好啊。"
@@ -47,49 +47,49 @@
     },
     {
       "id": "englishpod-dialogue-0296-006",
-      "text": "I really feel like having a big juicy steak.",
+      "text": "I really feel like having a big juicy steak!",
       "startSec": 11.38,
       "endSec": 13.96,
       "zh": "我特别想吃一大块多汁的牛排。"
     },
     {
       "id": "englishpod-dialogue-0296-007",
-      "text": "Oh, okay.",
+      "text": "Oh. ok.",
       "startSec": 14.24,
       "endSec": 15.86,
       "zh": "哦，好吧。"
     },
     {
       "id": "englishpod-dialogue-0296-008",
-      "text": "I don't eat meat, but that's fine.",
+      "text": "I don't eat meat, but that's fine,",
       "startSec": 16.52,
       "endSec": 19.0,
       "zh": "我不吃肉，不过没关系。"
     },
     {
       "id": "englishpod-dialogue-0296-009",
-      "text": "I'm sure wherever we're going, they will have other options, right?",
+      "text": "I am sure wherever we are going they will have other options right?",
       "startSec": 19.12,
       "endSec": 22.26,
       "zh": "我确定不管我们去哪儿，都会有其他选择的，对吧？"
     },
     {
       "id": "englishpod-dialogue-0296-010",
-      "text": "I didn't know you were a vegetarian.",
+      "text": "I didn't know you were a vegetarian! B:",
       "startSec": 22.72,
       "endSec": 24.2,
       "zh": "我不知道你是素食主义者。"
     },
     {
       "id": "englishpod-dialogue-0296-011",
-      "text": "I'm not.",
+      "text": "I'm not,",
       "startSec": 24.78,
       "endSec": 25.44,
       "zh": "我不是。"
     },
     {
       "id": "englishpod-dialogue-0296-012",
-      "text": "I'm a vegan.",
+      "text": "I am a vegan.",
       "startSec": 25.76,
       "endSec": 26.7,
       "zh": "我是纯素主义者。"
@@ -117,7 +117,7 @@
     },
     {
       "id": "englishpod-dialogue-0296-016",
-      "text": "I don't eat or use any animal-based products.",
+      "text": "I don't eat or use any animal based products.",
       "startSec": 28.92,
       "endSec": 32.48,
       "zh": "我不吃也不使用任何动物制品。"
@@ -138,28 +138,28 @@
     },
     {
       "id": "englishpod-dialogue-0296-019",
-      "text": "Wow, that's interesting.",
+      "text": "Wow! That's interesting!",
       "startSec": 44.42,
       "endSec": 45.8,
       "zh": "哇，真有意思。"
     },
     {
       "id": "englishpod-dialogue-0296-020",
-      "text": "It must be tough.",
+      "text": "It must be tough!",
       "startSec": 46.1,
       "endSec": 46.9,
       "zh": "一定很不容易吧。"
     },
     {
       "id": "englishpod-dialogue-0296-021",
-      "text": "It's a bit difficult to find vegetarian-friendly restaurants sometimes, but since more and more people are vegetarians or vegans nowadays, it's getting a bit less difficult.",
+      "text": "It's a bit difficult to find vegetarian friendly restaurants sometimes, but since more and more people are vegetarians or vegans nowadays, it's getting a bit less difficult.",
       "startSec": 47.24,
       "endSec": 56.23,
       "zh": "有时候找素食友好的餐厅确实有点难，不过现在越来越多的人成为素食者或纯素者，所以也没那么难了。"
     },
     {
       "id": "englishpod-dialogue-0296-022",
-      "text": "built.",
+      "text": "Built.",
       "startSec": 56.26,
       "endSec": 56.48,
       "zh": "【原文转写不清】"

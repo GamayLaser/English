@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 98.821,
-  "content": "EnglishPod.com Those\nare the headlines for today and now for the International Weather Report with Mike Sanderson.\nThank you Bob.\nThis past week has been the beginning of Armageddon for many.\nAs a series of unprecedented meteorological events occurred around the world, in Switzerland a major avalanche was reported in the Alps.\nFortunately, no one was injured.\nDue to the extreme cold this winter, a blizzard has struck the US Midwest, causing classes in schools and universities to be temporarily cancelled.\nMoving on to Latin America, Ecuador has suffered a six-month drought that has not only affected farming, but has also forced the closure of the hydroelectric power plant that provides electricity for the entire country.\nIn Chile, a major earthquake that registered 7.5 on the Richter scale struck the southern region.\nLosses are reported to be in the billions.\nAuthorities have not yet released an official statement.\nNot a great week for the world.\nAny good news?\nI'm afraid not, Bob.\nOne of the major volcanoes in Mexico has erupted, causing major floods and landslides in the region.\nMeanwhile, Mexico's coast has been hit by Hurricane Liliana, and officials say that all the seismic activity leads them to believe that his tsunami made hit Central America, affecting Honduras, Guatemala, and Panama.\nThat's all the news we have for today, but stay tuned for updates on the 6 o'clock news.\nBack to you, Bob.",
+  "content": "EnglishPod.com Those\nare the headlines for today, and now for the international weather report with Mike Sanderson.\nThank you, Bob!\nThis past week has been the beginning of Armageddon for many,\na series of unprecedented meteorological events occurred around the world. In Switzerland, a major avalanche was reported in the Alps.\nFortunately, no one was injured.\nDue to to the extreme cold this winter, a blizzard has struck the US Midwest, causing classes in schools and universities to be temporarily canceled.\nMoving to to Latin American, Ecuador has suffered a six month drought that has not only affected farming, but has also forced the closure of the hydroelectric power plant that provides electricity for the entire country.\nIn Chile, a major earthquake that registered seven point five on the Richter scale struck the southern region.\nLosses are reported to be in the billions.\nAuthorities have not yet released an official statement.\nNot a great week for the world!\nAny good news?\nI'm afraid not, Bob.\nOne of the major volcanoes in Mexico has erupted, causing major floods and landslides in the region.\nMeanwhile, Mexico 's coast has been hit by hurricane Liliana and officials say that all the seismic activity leads them to believe that a tsunami may hit Central America, affecting Honduras, Guatemala and Panama.\nThat's all the news we have for today, but stay tuned for updates on the six o'clock news.\nBack to you Bob.",
   "cues": [
     {
       "id": "englishpod-dialogue-0192-001",
@@ -19,28 +19,28 @@
     },
     {
       "id": "englishpod-dialogue-0192-002",
-      "text": "are the headlines for today and now for the International Weather Report with Mike Sanderson.",
+      "text": "are the headlines for today, and now for the international weather report with Mike Sanderson.",
       "startSec": 10.83,
       "endSec": 15.59,
       "zh": "今天的头条新闻，接下来是迈克·桑德森带来的国际天气报告。"
     },
     {
       "id": "englishpod-dialogue-0192-003",
-      "text": "Thank you Bob.",
+      "text": "Thank you, Bob!",
       "startSec": 16.19,
       "endSec": 17.01,
       "zh": "谢谢你，鲍勃。"
     },
     {
       "id": "englishpod-dialogue-0192-004",
-      "text": "This past week has been the beginning of Armageddon for many.",
+      "text": "This past week has been the beginning of Armageddon for many,",
       "startSec": 17.39,
       "endSec": 20.25,
       "zh": "过去一周对许多人来说是世界末日的开始。"
     },
     {
       "id": "englishpod-dialogue-0192-005",
-      "text": "As a series of unprecedented meteorological events occurred around the world, in Switzerland a major avalanche was reported in the Alps.",
+      "text": "a series of unprecedented meteorological events occurred around the world. In Switzerland, a major avalanche was reported in the Alps.",
       "startSec": 20.53,
       "endSec": 28.39,
       "zh": "由于世界各地发生了一系列前所未有的气象事件，据报道瑞士阿尔卑斯山发生了一场大雪崩。"
@@ -54,21 +54,21 @@
     },
     {
       "id": "englishpod-dialogue-0192-007",
-      "text": "Due to the extreme cold this winter, a blizzard has struck the US Midwest, causing classes in schools and universities to be temporarily cancelled.",
+      "text": "Due to to the extreme cold this winter, a blizzard has struck the US Midwest, causing classes in schools and universities to be temporarily canceled.",
       "startSec": 30.56,
       "endSec": 38.48,
       "zh": "由于今年冬天极度寒冷，一场暴风雪袭击了美国中西部，导致中小学和大学暂时停课。"
     },
     {
       "id": "englishpod-dialogue-0192-008",
-      "text": "Moving on to Latin America, Ecuador has suffered a six-month drought that has not only affected farming, but has also forced the closure of the hydroelectric power plant that provides electricity for the entire country.",
+      "text": "Moving to to Latin American, Ecuador has suffered a six month drought that has not only affected farming, but has also forced the closure of the hydroelectric power plant that provides electricity for the entire country.",
       "startSec": 39.1,
       "endSec": 50.02,
       "zh": "接下来看拉丁美洲，厄瓜多尔遭受了长达六个月的干旱，不仅影响了农业，还迫使为全国供电的水力发电厂关闭。"
     },
     {
       "id": "englishpod-dialogue-0192-009",
-      "text": "In Chile, a major earthquake that registered 7.5 on the Richter scale struck the southern region.",
+      "text": "In Chile, a major earthquake that registered seven point five on the Richter scale struck the southern region.",
       "startSec": 50.21,
       "endSec": 56.41,
       "zh": "在智利，一场里氏7.5级的大地震袭击了南部地区。"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0192-012",
-      "text": "Not a great week for the world.",
+      "text": "Not a great week for the world!",
       "startSec": 61.85,
       "endSec": 63.75,
       "zh": "对世界来说，这不是美好的一周。"
@@ -117,21 +117,21 @@
     },
     {
       "id": "englishpod-dialogue-0192-016",
-      "text": "Meanwhile, Mexico's coast has been hit by Hurricane Liliana, and officials say that all the seismic activity leads them to believe that his tsunami made hit Central America, affecting Honduras, Guatemala, and Panama.",
+      "text": "Meanwhile, Mexico 's coast has been hit by hurricane Liliana and officials say that all the seismic activity leads them to believe that a tsunami may hit Central America, affecting Honduras, Guatemala and Panama.",
       "startSec": 72.79,
       "endSec": 83.53,
       "zh": "与此同时，墨西哥海岸遭到飓风莉莉安娜袭击，官员们表示，所有地震活动让他们相信海啸可能袭击中美洲，影响洪都拉斯、危地马拉和巴拿马。"
     },
     {
       "id": "englishpod-dialogue-0192-017",
-      "text": "That's all the news we have for today, but stay tuned for updates on the 6 o'clock news.",
+      "text": "That's all the news we have for today, but stay tuned for updates on the six o'clock news.",
       "startSec": 84.01,
       "endSec": 87.75,
       "zh": "这就是我们今天的所有新闻，请继续关注6点钟新闻的更新。"
     },
     {
       "id": "englishpod-dialogue-0192-018",
-      "text": "Back to you, Bob.",
+      "text": "Back to you Bob.",
       "startSec": 88.09,
       "endSec": 88.89,
       "zh": "交回给你，鲍勃。"

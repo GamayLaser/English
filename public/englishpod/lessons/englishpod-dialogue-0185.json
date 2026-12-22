@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 55.197,
-  "content": "EnglishPod.com\nIsn't this great?\nI always wanted to own a farm, live out in the country, grow my own food.\nThis is very beautiful, though I have to confess, I don't know the first thing about farming.\nThat's fine, don't worry about it.\nWhat was that?\nRelax, it was just a goat.\nAnd that?\nIt's just the cows that are grazing over there.\nWe can milk them later.\nWhat was that?\nHoney, seriously, it's just a sheep.\nRelax.\nRelax.\nThat was just the horses and donkeys that are in the stable.\nYou know what?\nI don't think I can hack it out here in the countryside.\nI'm going back to the city.",
+  "content": "EnglishPod.com\nIsn't this great?\nI always wanted to own a farm, live out in the country, grow my own food!\nThis is very beautiful. Though I have to confess, I don't know the first thing about farming!\nThat's fine! Don't worry about it!\nWhat was that?\nRelax, it was just a goat!\nAnd that?\nIt's just the cows that are grazing over there.\nWe can milk them later.\nWhat was that?\nHoney, seriously, It's just a sheep.\nRelax!\nRelax,\nthat was just the horses and donkeys that are in the stable.\nYou know what?\nI don't think I can hack it here out in the countryside.\nI'm going back to the city!",
   "cues": [
     {
       "id": "englishpod-dialogue-0185-001",
@@ -26,21 +26,21 @@
     },
     {
       "id": "englishpod-dialogue-0185-003",
-      "text": "I always wanted to own a farm, live out in the country, grow my own food.",
+      "text": "I always wanted to own a farm, live out in the country, grow my own food!",
       "startSec": 8.68,
       "endSec": 13.08,
       "zh": "我一直想拥有一个农场，住在乡下，自己种食物。"
     },
     {
       "id": "englishpod-dialogue-0185-004",
-      "text": "This is very beautiful, though I have to confess, I don't know the first thing about farming.",
+      "text": "This is very beautiful. Though I have to confess, I don't know the first thing about farming!",
       "startSec": 13.28,
       "endSec": 18.12,
       "zh": "这里很美，不过我得承认，我对农活一窍不通。"
     },
     {
       "id": "englishpod-dialogue-0185-005",
-      "text": "That's fine, don't worry about it.",
+      "text": "That's fine! Don't worry about it!",
       "startSec": 18.44,
       "endSec": 20.72,
       "zh": "没关系，别担心。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0185-007",
-      "text": "Relax, it was just a goat.",
+      "text": "Relax, it was just a goat!",
       "startSec": 23.01,
       "endSec": 24.61,
       "zh": "放松，只是一只山羊。"
@@ -89,28 +89,28 @@
     },
     {
       "id": "englishpod-dialogue-0185-012",
-      "text": "Honey, seriously, it's just a sheep.",
+      "text": "Honey, seriously, It's just a sheep.",
       "startSec": 34.5,
       "endSec": 36.7,
       "zh": "亲爱的，说真的，只是一只羊。"
     },
     {
       "id": "englishpod-dialogue-0185-013",
-      "text": "Relax.",
+      "text": "Relax!",
       "startSec": 36.96,
       "endSec": 37.42,
       "zh": "放松。"
     },
     {
       "id": "englishpod-dialogue-0185-014",
-      "text": "Relax.",
+      "text": "Relax,",
       "startSec": 41.48,
       "endSec": 42.04,
       "zh": "放松。"
     },
     {
       "id": "englishpod-dialogue-0185-015",
-      "text": "That was just the horses and donkeys that are in the stable.",
+      "text": "that was just the horses and donkeys that are in the stable.",
       "startSec": 42.26,
       "endSec": 45.28,
       "zh": "那只是马厩里的马和驴。"
@@ -124,14 +124,14 @@
     },
     {
       "id": "englishpod-dialogue-0185-017",
-      "text": "I don't think I can hack it out here in the countryside.",
+      "text": "I don't think I can hack it here out in the countryside.",
       "startSec": 46.38,
       "endSec": 48.6,
       "zh": "我觉得我在乡下待不下去了。"
     },
     {
       "id": "englishpod-dialogue-0185-018",
-      "text": "I'm going back to the city.",
+      "text": "I'm going back to the city!",
       "startSec": 48.74,
       "endSec": 49.86,
       "zh": "我要回城里去。"

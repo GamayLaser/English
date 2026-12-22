@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "91ab393d932f12a791b5e3260ad2ae94662a6075a27ee2cb6db9c1caa08f447f",
   "duration": 73.613,
-  "content": "EnglishPod.com.\nWhat are you doing?\nLook at me, I look so old.\nI look as if I were 30.\nCome on, stop being so vain.\nYou look great.\nYou are beautiful.\nYes I am, but I think it's time for some plastic surgery.\nI'm tired of these wrinkles and sagging skin.\nSee?\nI don't see any wrinkles or sagging skin.\nYou're 25.\nStop being ridiculous.\nBesides, I think that people who get Botox have facelifts or tummy tucks look weird.\nIt doesn't look natural.\nWhatever.\nI think I'm gonna get liposuction and a nose job and some breast implants as well.\nI think you need to get brain surgery.\nI honestly don't think you need cosmetic surgery.\nYou look amazing.\nI thought you were my friend and would support me on this.\nI just want to feel better about myself and feel more attractive.\nYou don't need plastic surgery to do that.\nYou're fine the way you are, and you have guys drooling all over you.\nPlus, plastic surgery hurts.\nReally?\nYeah.\nWhen I got my nose job, I was black and blue for a week.",
+  "content": "EnglishPod.com.\nWhat are you doing?\nLook at me. I look so old!\nI look as if I were thirty.\nCome on! Stop being so vain.\nYou look great!\nYou are beautiful!\nYes, I am, but I think it's time for some plastic surgery\nI'm tired of these wrinkles and sagging skin.\nSee?\nI don't see any wrinkles or sagging skin!\nYou are\nstop beings ridiculous.\nBesides, I think that people who get Botox, have facelifts, or tummy tucks look weird.\nIt doesn't look natural.\nWhatever,\nI think I'm gonna get liposuction and a nose job and some breast implants as well.\nI think you need to get brain surgery.\nI honestly don't think you need cosmetic surgery.\nYou look amazing.\nI thought you were my friend and would support me on this!\nI just want to feel better about myself and feel more attractive.\nYou don't need plastic surgery to do that.\nYou are fine the way you are and you have guys drooling all over you!\nPlus, plastic surgery hurts!\nReally?\nYeah!\nWhen I got my nose job I was black and blue for a week!",
   "cues": [
     {
       "id": "englishpod-dialogue-0166-001",
@@ -26,42 +26,42 @@
     },
     {
       "id": "englishpod-dialogue-0166-003",
-      "text": "Look at me, I look so old.",
+      "text": "Look at me. I look so old!",
       "startSec": 6.67,
       "endSec": 8.87,
       "zh": "看看我，我看起来好老。"
     },
     {
       "id": "englishpod-dialogue-0166-004",
-      "text": "I look as if I were 30.",
+      "text": "I look as if I were thirty.",
       "startSec": 9.01,
       "endSec": 10.35,
       "zh": "我看起来像30岁。"
     },
     {
       "id": "englishpod-dialogue-0166-005",
-      "text": "Come on, stop being so vain.",
+      "text": "Come on! Stop being so vain.",
       "startSec": 10.85,
       "endSec": 12.97,
       "zh": "别这样，别那么虚荣。"
     },
     {
       "id": "englishpod-dialogue-0166-006",
-      "text": "You look great.",
+      "text": "You look great!",
       "startSec": 13.21,
       "endSec": 13.97,
       "zh": "你看起来很棒。"
     },
     {
       "id": "englishpod-dialogue-0166-007",
-      "text": "You are beautiful.",
+      "text": "You are beautiful!",
       "startSec": 14.47,
       "endSec": 15.47,
       "zh": "你很漂亮。"
     },
     {
       "id": "englishpod-dialogue-0166-008",
-      "text": "Yes I am, but I think it's time for some plastic surgery.",
+      "text": "Yes, I am, but I think it's time for some plastic surgery",
       "startSec": 16.11,
       "endSec": 19.05,
       "zh": "是的，我很漂亮，但我觉得是时候做点整形手术了。"
@@ -82,28 +82,28 @@
     },
     {
       "id": "englishpod-dialogue-0166-011",
-      "text": "I don't see any wrinkles or sagging skin.",
+      "text": "I don't see any wrinkles or sagging skin!",
       "startSec": 22.69,
       "endSec": 25.15,
       "zh": "我没看到任何皱纹或松弛的皮肤。"
     },
     {
       "id": "englishpod-dialogue-0166-012",
-      "text": "You're 25.",
+      "text": "You are",
       "startSec": 25.57,
       "endSec": 26.69,
       "zh": "你才25岁。"
     },
     {
       "id": "englishpod-dialogue-0166-013",
-      "text": "Stop being ridiculous.",
+      "text": "stop beings ridiculous.",
       "startSec": 26.91,
       "endSec": 28.19,
       "zh": "别荒唐了。"
     },
     {
       "id": "englishpod-dialogue-0166-014",
-      "text": "Besides, I think that people who get Botox have facelifts or tummy tucks look weird.",
+      "text": "Besides, I think that people who get Botox, have facelifts, or tummy tucks look weird.",
       "startSec": 28.49,
       "endSec": 33.89,
       "zh": "而且，我觉得那些打肉毒杆菌、做拉皮或腹部除皱的人看起来很奇怪。"
@@ -117,7 +117,7 @@
     },
     {
       "id": "englishpod-dialogue-0166-016",
-      "text": "Whatever.",
+      "text": "Whatever,",
       "startSec": 35.71,
       "endSec": 36.27,
       "zh": "随便吧。"
@@ -152,7 +152,7 @@
     },
     {
       "id": "englishpod-dialogue-0166-021",
-      "text": "I thought you were my friend and would support me on this.",
+      "text": "I thought you were my friend and would support me on this!",
       "startSec": 48.01,
       "endSec": 50.43,
       "zh": "我以为你是我的朋友，会在这件事上支持我。"
@@ -173,14 +173,14 @@
     },
     {
       "id": "englishpod-dialogue-0166-024",
-      "text": "You're fine the way you are, and you have guys drooling all over you.",
+      "text": "You are fine the way you are and you have guys drooling all over you!",
       "startSec": 57.41,
       "endSec": 61.75,
       "zh": "你现在的样子就很好，而且有很多男人为你着迷。"
     },
     {
       "id": "englishpod-dialogue-0166-025",
-      "text": "Plus, plastic surgery hurts.",
+      "text": "Plus, plastic surgery hurts!",
       "startSec": 61.91,
       "endSec": 63.63,
       "zh": "另外，整形手术很疼。"
@@ -194,14 +194,14 @@
     },
     {
       "id": "englishpod-dialogue-0166-027",
-      "text": "Yeah.",
+      "text": "Yeah!",
       "startSec": 65.01,
       "endSec": 65.53,
       "zh": "是的。"
     },
     {
       "id": "englishpod-dialogue-0166-028",
-      "text": "When I got my nose job, I was black and blue for a week.",
+      "text": "When I got my nose job I was black and blue for a week!",
       "startSec": 65.77,
       "endSec": 68.93,
       "zh": "我做隆鼻手术的时候，身上青一块紫一块的，整整一个星期。"

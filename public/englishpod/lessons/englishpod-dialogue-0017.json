@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "debb7da82afd3e2e44efc03993b8b0fd80e97d67a9bf7ac37602b9068e23ffd6",
   "duration": 53.943,
-  "content": "EnglishPod.com\nI can't believe that Anthony is finally getting married.\nYeah, well it's about time.\nHe's been living with his parents for 40 years.\nDon't be mean.\nLook, here come the bridesmaids.\nOh, their dresses look beautiful.\nWhere are those kids walking down the aisle?\nThat's the flower girl and the rain bearer.\nI'm pretty sure that they're the groom's niece and nephew.\nOh, they look so cute.\nI just hope the priest makes it quick.\nI'm starving.\nI hope the food's good at the reception.\nThat's all you ever think about.\nFood.\nOh,\nI think the bride's coming now.\nOh, she looks gorgeous.\nWait, what's she doing?\nWhere is she going?\nSo great.\nDoes this mean that the reception is canceled?",
+  "content": "EnglishPod.com\nI can't believe that Anthony is finally getting married!\nYeah well it's about time!\nHe's been living with his parents for 40 years!\nDon't be mean.\nLook here come the bridesmaids!\nTheir dresses look beautiful!\nWho are those kids walking down the aisle?\nThat's the flower girl and the ring bearer.\nI'm pretty sure they're the groom's niece and nephew.\nOh, they look so cute!\nI just hope the priest makes it quick.\nI'm starving.\nI hope the food's good at the reception.\nThat's all you ever think about,\nfood!\nOh,\nI think the bride's coming now!\nShe looks gorgeous.\nWait, what's she doing?\nWhere's she going?\nOh great!\nDoes this mean that the reception is canceled?",
   "cues": [
     {
       "id": "englishpod-dialogue-0017-001",
@@ -19,21 +19,21 @@
     },
     {
       "id": "englishpod-dialogue-0017-002",
-      "text": "I can't believe that Anthony is finally getting married.",
+      "text": "I can't believe that Anthony is finally getting married!",
       "startSec": 6.54,
       "endSec": 9.22,
       "zh": "真不敢相信安东尼终于要结婚了。"
     },
     {
       "id": "englishpod-dialogue-0017-003",
-      "text": "Yeah, well it's about time.",
+      "text": "Yeah well it's about time!",
       "startSec": 9.52,
       "endSec": 10.84,
       "zh": "是啊，也该结了。"
     },
     {
       "id": "englishpod-dialogue-0017-004",
-      "text": "He's been living with his parents for 40 years.",
+      "text": "He's been living with his parents for 40 years!",
       "startSec": 11.14,
       "endSec": 12.98,
       "zh": "他都跟父母住了40年了。"
@@ -47,42 +47,42 @@
     },
     {
       "id": "englishpod-dialogue-0017-006",
-      "text": "Look, here come the bridesmaids.",
+      "text": "Look here come the bridesmaids!",
       "startSec": 15.52,
       "endSec": 17.18,
       "zh": "看，伴娘们来了。"
     },
     {
       "id": "englishpod-dialogue-0017-007",
-      "text": "Oh, their dresses look beautiful.",
+      "text": "Their dresses look beautiful!",
       "startSec": 17.28,
       "endSec": 18.84,
       "zh": "哦，她们的裙子真漂亮。"
     },
     {
       "id": "englishpod-dialogue-0017-008",
-      "text": "Where are those kids walking down the aisle?",
+      "text": "Who are those kids walking down the aisle?",
       "startSec": 19.34,
       "endSec": 20.92,
       "zh": "那些走在过道上的孩子是谁？"
     },
     {
       "id": "englishpod-dialogue-0017-009",
-      "text": "That's the flower girl and the rain bearer.",
+      "text": "That's the flower girl and the ring bearer.",
       "startSec": 21.24,
       "endSec": 23.56,
       "zh": "那是花童和戒童。"
     },
     {
       "id": "englishpod-dialogue-0017-010",
-      "text": "I'm pretty sure that they're the groom's niece and nephew.",
+      "text": "I'm pretty sure they're the groom's niece and nephew.",
       "startSec": 23.86,
       "endSec": 25.97,
       "zh": "我很确定他们是新郎的侄女和侄子。"
     },
     {
       "id": "englishpod-dialogue-0017-011",
-      "text": "Oh, they look so cute.",
+      "text": "Oh, they look so cute!",
       "startSec": 26.0,
       "endSec": 27.94,
       "zh": "哦，他们真可爱。"
@@ -110,14 +110,14 @@
     },
     {
       "id": "englishpod-dialogue-0017-015",
-      "text": "That's all you ever think about.",
+      "text": "That's all you ever think about,",
       "startSec": 33.2,
       "endSec": 34.68,
       "zh": "你就只想着吃。"
     },
     {
       "id": "englishpod-dialogue-0017-016",
-      "text": "Food.",
+      "text": "food!",
       "startSec": 34.84,
       "endSec": 35.24,
       "zh": "食物。"
@@ -131,14 +131,14 @@
     },
     {
       "id": "englishpod-dialogue-0017-018",
-      "text": "I think the bride's coming now.",
+      "text": "I think the bride's coming now!",
       "startSec": 36.56,
       "endSec": 38.18,
       "zh": "我想新娘现在来了。"
     },
     {
       "id": "englishpod-dialogue-0017-019",
-      "text": "Oh, she looks gorgeous.",
+      "text": "She looks gorgeous.",
       "startSec": 38.28,
       "endSec": 39.6,
       "zh": "哦，她看起来美极了。"
@@ -152,14 +152,14 @@
     },
     {
       "id": "englishpod-dialogue-0017-021",
-      "text": "Where is she going?",
+      "text": "Where's she going?",
       "startSec": 44.38,
       "endSec": 45.24,
       "zh": "她要去哪儿？"
     },
     {
       "id": "englishpod-dialogue-0017-022",
-      "text": "So great.",
+      "text": "Oh great!",
       "startSec": 45.54,
       "endSec": 46.44,
       "zh": "太棒了。"

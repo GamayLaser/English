@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "1eab515d59e8215370ab22f2a8fe1a42e54eb1e41eabb372fe5f2418cf699c40",
   "duration": 71.523,
-  "content": "EnglishPod.com\nEddie, why are we at this scary looking mansion?\nIt's like ultra spooky.\nI told you already, Shabby.\nThe owner of the house says there's a ghost haunting his house.\nSo we have to go in and investigate.\nI don't like this.\nCome on guys, stop being such cowards.\nIt's a mystery and an adventure.\nThis place gives me the creeps.\nSeriously guys, let's get out of here.\nI'm getting goose bumps just being here.\nShabby is a scaredy cat.\nThat lap came from this room.\nLet's go and check it out.\nLook, a ghost, run!",
+  "content": "EnglishPod.com\nEddie, why are we at this scary looking mansion?\nIt's like, ultra spooky!\nI told you already Shabby,\nthe owner of the house says there is a ghost haunting his house\nso we have to go in and investigate. Scruy puypoo:\nI don't like this!\nCome on guys, stop being such cowards.\nIt's a mystery and an adventure!\nThis place gives me the creeps!\nSeriously guys, let's get out of here!\nI'm getting goosebumps just being here!\nShabby is a scaredy cat!\nThat laugh came from this room.\nLet's go and check it out.\nLook! A ghost! Run!",
   "cues": [
     {
       "id": "englishpod-dialogue-0119-001",
@@ -26,35 +26,35 @@
     },
     {
       "id": "englishpod-dialogue-0119-003",
-      "text": "It's like ultra spooky.",
+      "text": "It's like, ultra spooky!",
       "startSec": 9.94,
       "endSec": 11.82,
       "zh": "这里超级阴森。"
     },
     {
       "id": "englishpod-dialogue-0119-004",
-      "text": "I told you already, Shabby.",
+      "text": "I told you already Shabby,",
       "startSec": 12.28,
       "endSec": 13.84,
       "zh": "我已经告诉过你了，沙比。"
     },
     {
       "id": "englishpod-dialogue-0119-005",
-      "text": "The owner of the house says there's a ghost haunting his house.",
+      "text": "the owner of the house says there is a ghost haunting his house",
       "startSec": 14.1,
       "endSec": 16.96,
       "zh": "房子的主人说有个鬼魂在他的房子里出没。"
     },
     {
       "id": "englishpod-dialogue-0119-006",
-      "text": "So we have to go in and investigate.",
+      "text": "so we have to go in and investigate. Scruy puypoo:",
       "startSec": 17.06,
       "endSec": 19.06,
       "zh": "所以我们必须进去调查。"
     },
     {
       "id": "englishpod-dialogue-0119-007",
-      "text": "I don't like this.",
+      "text": "I don't like this!",
       "startSec": 23.28,
       "endSec": 24.8,
       "zh": "我不喜欢这样。"
@@ -68,42 +68,42 @@
     },
     {
       "id": "englishpod-dialogue-0119-009",
-      "text": "It's a mystery and an adventure.",
+      "text": "It's a mystery and an adventure!",
       "startSec": 29.28,
       "endSec": 31.14,
       "zh": "这是个谜团，也是一场冒险。"
     },
     {
       "id": "englishpod-dialogue-0119-010",
-      "text": "This place gives me the creeps.",
+      "text": "This place gives me the creeps!",
       "startSec": 31.7,
       "endSec": 33.94,
       "zh": "这地方让我毛骨悚然。"
     },
     {
       "id": "englishpod-dialogue-0119-011",
-      "text": "Seriously guys, let's get out of here.",
+      "text": "Seriously guys, let's get out of here!",
       "startSec": 34.0,
       "endSec": 36.84,
       "zh": "说真的，伙计们，我们离开这里吧。"
     },
     {
       "id": "englishpod-dialogue-0119-012",
-      "text": "I'm getting goose bumps just being here.",
+      "text": "I'm getting goosebumps just being here!",
       "startSec": 37.12,
       "endSec": 39.9,
       "zh": "光待在这里我就起鸡皮疙瘩了。"
     },
     {
       "id": "englishpod-dialogue-0119-013",
-      "text": "Shabby is a scaredy cat.",
+      "text": "Shabby is a scaredy cat!",
       "startSec": 42.6,
       "endSec": 44.18,
       "zh": "沙比是个胆小鬼。"
     },
     {
       "id": "englishpod-dialogue-0119-014",
-      "text": "That lap came from this room.",
+      "text": "That laugh came from this room.",
       "startSec": 48.49,
       "endSec": 50.18,
       "zh": "那声音是从这个房间传来的。"
@@ -117,7 +117,7 @@
     },
     {
       "id": "englishpod-dialogue-0119-016",
-      "text": "Look, a ghost, run!",
+      "text": "Look! A ghost! Run!",
       "startSec": 56.76,
       "endSec": 58.9,
       "zh": "看，有鬼，快跑！"

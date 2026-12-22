@@ -837,31 +837,6 @@
     "difficultyBand": "入门"
   },
   {
-    "id": "family-ch00-01-040",
-    "category": "sentences",
-    "entryType": "sentence",
-    "word": "Do you want to poop?",
-    "pos": "sentence",
-    "definition": "爸妈最常使用的50句英文",
-    "sentence": "Do you want to poop?",
-    "exampleAudio": "Do you want to poop?",
-    "topic": "高频口语",
-    "audioUrl": "/family-sentences/ch00-01.mp3",
-    "audioStartSec": 138.25,
-    "audioEndSec": 139.4,
-    "sentenceZh": "你想拉便便吗？",
-    "legacyIds": [
-      "family-ch38-02-002"
-    ],
-    "aliases": [],
-    "legacyDefinitions": [
-      "排便訓練"
-    ],
-    "subtopic": "爸妈最常使用的50句英文",
-    "difficultyScore": 31,
-    "difficultyBand": "基础"
-  },
-  {
     "id": "family-ch00-01-041",
     "category": "sentences",
     "entryType": "sentence",
@@ -1935,24 +1910,6 @@
     "subtopic": "孩子最常使用的50句英文",
     "difficultyScore": 17,
     "difficultyBand": "入门"
-  },
-  {
-    "id": "family-ch00-02-037",
-    "category": "sentences",
-    "entryType": "sentence",
-    "word": "I need to poop.",
-    "pos": "sentence",
-    "definition": "孩子最常使用的50句英文",
-    "sentence": "I need to poop.",
-    "exampleAudio": "I need to poop.",
-    "topic": "高频口语",
-    "audioUrl": "/family-sentences/ch00-02.mp3",
-    "audioStartSec": 145.09,
-    "audioEndSec": 146.92,
-    "sentenceZh": "我要便便。",
-    "subtopic": "孩子最常使用的50句英文",
-    "difficultyScore": 29,
-    "difficultyBand": "基础"
   },
   {
     "id": "family-ch00-02-038",
@@ -4672,48 +4629,6 @@
     "difficultyBand": "入门"
   },
   {
-    "id": "family-ch01-07-002",
-    "category": "sentences",
-    "entryType": "sentence",
-    "word": "I have to poop.",
-    "pos": "sentence",
-    "definition": "上厕所",
-    "sentence": "I have to poop.",
-    "exampleAudio": "I have to poop.",
-    "topic": "晨间起居",
-    "audioUrl": "/family-sentences/ch01-07.mp3",
-    "audioStartSec": 13.05,
-    "audioEndSec": 14.68,
-    "sentenceZh": "我要去便便。",
-    "legacyIds": [
-      "family-ch23-02-004"
-    ],
-    "aliases": [
-      "I have to poop!"
-    ],
-    "subtopic": "上厕所",
-    "difficultyScore": 27,
-    "difficultyBand": "基础"
-  },
-  {
-    "id": "family-ch01-07-003",
-    "category": "sentences",
-    "entryType": "sentence",
-    "word": "I'm about to poop.",
-    "pos": "sentence",
-    "definition": "上厕所",
-    "sentence": "I'm about to poop.",
-    "exampleAudio": "I'm about to poop.",
-    "topic": "晨间起居",
-    "audioUrl": "/family-sentences/ch01-07.mp3",
-    "audioStartSec": 16.23,
-    "audioEndSec": 17.96,
-    "sentenceZh": "我快要大出来了。",
-    "subtopic": "上厕所",
-    "difficultyScore": 24,
-    "difficultyBand": "入门"
-  },
-  {
     "id": "family-ch01-07-004",
     "category": "sentences",
     "entryType": "sentence",
@@ -4833,42 +4748,6 @@
     "difficultyBand": "入门"
   },
   {
-    "id": "family-ch01-07-012",
-    "category": "sentences",
-    "entryType": "sentence",
-    "word": "Go pee!",
-    "pos": "sentence",
-    "definition": "上厕所",
-    "sentence": "Go pee!",
-    "exampleAudio": "Go pee!",
-    "topic": "晨间起居",
-    "audioUrl": "/family-sentences/ch01-07.mp3",
-    "audioStartSec": 44.65,
-    "audioEndSec": 45.42,
-    "sentenceZh": "去尿。",
-    "subtopic": "上厕所",
-    "difficultyScore": 20,
-    "difficultyBand": "入门"
-  },
-  {
-    "id": "family-ch01-07-013",
-    "category": "sentences",
-    "entryType": "sentence",
-    "word": "It's not good to hold your pee.",
-    "pos": "sentence",
-    "definition": "上厕所",
-    "sentence": "It's not good to hold your pee.",
-    "exampleAudio": "It's not good to hold your pee.",
-    "topic": "晨间起居",
-    "audioUrl": "/family-sentences/ch01-07.mp3",
-    "audioStartSec": 47.27,
-    "audioEndSec": 49.7,
-    "sentenceZh": "憋尿是不好的。",
-    "subtopic": "上厕所",
-    "difficultyScore": 31,
-    "difficultyBand": "基础"
-  },
-  {
     "id": "family-ch01-07-014",
     "category": "sentences",
     "entryType": "sentence",
@@ -4884,24 +4763,6 @@
     "sentenceZh": "我讨厌坐马桶。",
     "subtopic": "上厕所",
     "difficultyScore": 30,
-    "difficultyBand": "基础"
-  },
-  {
-    "id": "family-ch01-07-016",
-    "category": "sentences",
-    "entryType": "sentence",
-    "word": "Wash your hands after you poop.",
-    "pos": "sentence",
-    "definition": "上厕所",
-    "sentence": "Wash your hands after you poop.",
-    "exampleAudio": "Wash your hands after you poop.",
-    "topic": "晨间起居",
-    "audioUrl": "/family-sentences/ch01-07.mp3",
-    "audioStartSec": 59.51,
-    "audioEndSec": 62.04,
-    "sentenceZh": "便便后，要洗手。",
-    "subtopic": "上厕所",
-    "difficultyScore": 33,
     "difficultyBand": "基础"
   },
   {
@@ -4984,24 +4845,6 @@
     "difficultyBand": "入门"
   },
   {
-    "id": "family-ch01-07-026",
-    "category": "sentences",
-    "entryType": "sentence",
-    "word": "Did you pee in your pants?",
-    "pos": "sentence",
-    "definition": "上厕所",
-    "sentence": "Did you pee in your pants?",
-    "exampleAudio": "Did you pee in your pants?",
-    "topic": "晨间起居",
-    "audioUrl": "/family-sentences/ch01-07.mp3",
-    "audioStartSec": 93.39,
-    "audioEndSec": 95.62,
-    "sentenceZh": "你尿在裤子上了吗？",
-    "subtopic": "上厕所",
-    "difficultyScore": 36,
-    "difficultyBand": "基础"
-  },
-  {
     "id": "family-ch01-07-027",
     "category": "sentences",
     "entryType": "sentence",
@@ -5035,31 +4878,6 @@
     "sentenceZh": "你肚子痛吗？",
     "subtopic": "上厕所",
     "difficultyScore": 33,
-    "difficultyBand": "基础"
-  },
-  {
-    "id": "family-ch01-07-029",
-    "category": "sentences",
-    "entryType": "sentence",
-    "word": "Don't hold it till you have to pee in your pants next time.",
-    "pos": "sentence",
-    "definition": "上厕所",
-    "sentence": "Don't hold it till you have to pee in your pants next time.",
-    "exampleAudio": "Don't hold it till you have to pee in your pants next time.",
-    "topic": "晨间起居",
-    "audioUrl": "/family-sentences/ch01-07.mp3",
-    "audioStartSec": 105.21,
-    "audioEndSec": 109.52,
-    "sentenceZh": "下次别憋到尿裤子。",
-    "aliases": [
-      "Don't hold it till you have to pee in your pants next time!",
-      "time."
-    ],
-    "legacyIds": [
-      "family-ch01-07-030"
-    ],
-    "subtopic": "上厕所",
-    "difficultyScore": 48,
     "difficultyBand": "基础"
   },
   {
@@ -24791,24 +24609,6 @@
     "difficultyBand": "入门"
   },
   {
-    "id": "family-ch04-07-008",
-    "category": "sentences",
-    "entryType": "sentence",
-    "word": "Your hair smells.",
-    "pos": "sentence",
-    "definition": "洗头",
-    "sentence": "Your hair smells.",
-    "exampleAudio": "Your hair smells.",
-    "topic": "睡前夜间",
-    "audioUrl": "/family-sentences/ch04-07.mp3",
-    "audioStartSec": 33.33,
-    "audioEndSec": 34.78,
-    "sentenceZh": "你的头臭臭的。",
-    "subtopic": "洗头",
-    "difficultyScore": 20,
-    "difficultyBand": "入门"
-  },
-  {
     "id": "family-ch04-07-009",
     "category": "sentences",
     "entryType": "sentence",
@@ -24986,24 +24786,6 @@
     "sentenceZh": "我用吹风机来吹干你的头发。",
     "subtopic": "洗头",
     "difficultyScore": 35,
-    "difficultyBand": "基础"
-  },
-  {
-    "id": "family-ch04-07-019",
-    "category": "sentences",
-    "entryType": "sentence",
-    "word": "If you sleep with your hair wet, it will smell bad.",
-    "pos": "sentence",
-    "definition": "洗头",
-    "sentence": "If you sleep with your hair wet, it will smell bad.",
-    "exampleAudio": "If you sleep with your hair wet, it will smell bad.",
-    "topic": "睡前夜间",
-    "audioUrl": "/family-sentences/ch04-07.mp3",
-    "audioStartSec": 77.59,
-    "audioEndSec": 81.18,
-    "sentenceZh": "如果你头发湿湿的就睡觉的话，会臭臭 的。",
-    "subtopic": "洗头",
-    "difficultyScore": 45,
     "difficultyBand": "基础"
   },
   {
@@ -80499,24 +80281,6 @@
     "sentenceZh": "我拉肚子了。",
     "subtopic": "头／肚子痛的时候",
     "difficultyScore": 42,
-    "difficultyBand": "基础"
-  },
-  {
-    "id": "family-ch22-09-012",
-    "category": "sentences",
-    "entryType": "sentence",
-    "word": "My poop's coming out like water.",
-    "pos": "sentence",
-    "definition": "头/肚子痛的时候",
-    "sentence": "My poop's coming out like water.",
-    "exampleAudio": "My poop's coming out like water.",
-    "topic": "健康身体",
-    "audioUrl": "/family-sentences/ch22-09.mp3",
-    "audioStartSec": 45.31,
-    "audioEndSec": 47.98,
-    "sentenceZh": "我的便便像水一样流出来。",
-    "subtopic": "头／肚子痛的时候",
-    "difficultyScore": 33,
     "difficultyBand": "基础"
   },
   {

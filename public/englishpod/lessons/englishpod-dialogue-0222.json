@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "33dd0864b42325e544a4ff05e4489dbd0ec3d65cf7346be28026a1c4043c6bd1",
   "duration": 144.901,
-  "content": "EnglishPod.com So\nwhat's your guys take on all this global warming hysteria in the media?\nIt's pretty serious man.\nThere have been tons of scientific studies and the scientific community says that the earth is heating up.\nWe need to make some drastic changes to our lifestyle if we want to preserve our planet.\nI don't know.\nIt sounds like a bunch of mumble jumble if you ask me.\nThe earth will save itself.\nIt's survived worst disasters in the past.\nI mean honestly, we live in the boonies.\nThere's no way anyone here is ever going to walk or bike to work, especially in the winter.\nAnd we have no bus system.\nMy house is 40 years old and it would take a lot of money to get it refitted to be green and energy efficient.\nWell, I don't really know if I believe in global warming either or whether or not it was our doing or natural change the earth is going through.\nBut you have to admit that we're living pretty irresponsibly here in the West.\nI guess.\nI think the issue at hand is sustainability.\nWe've only got this one Earth we can live on, and our resources are quickly disappearing because of our own carelessness and our inability to think of anyone but ourselves and anything but the present.\nSo, like I was saying, we need to change the way we live.\nWe need to reduce our carbon footprint.\nBut it doesn't have to be that drastic.\nHybrid vehicles and solar panels are too expensive to be feasible right now, and we don't have to be hippies living off the land and buying everything organic either, though it helps.\nI carpool to work every day with some buddies of mine.\nI have a rain barrel outside my house I used to water my plants and my lawn in the summer, and I make sure I always bring reusable bags with me when I get my groceries.\nAnd we just started using biodegradable plastic made from corn oil for takeout orders at my family's restaurant.\nRemember the three R's?\nReduce, reuse, recycle.\nExactly.\nIt's just small, simple changes.\nLike buying energy saving light bulbs.\nStarting a compost bin, recycling bottles and papers, using reusable water bottles, stop using disposable cups and cutlery.\nLike the ones we're drinking out of.\nYeah.",
+  "content": "EnglishPod.com So\nwhat's your guys' take on all this global warming hysteria in the media?\nIt's pretty serious, man.\nThere have been tons of scientific studies and the scientific community says that the earth is heating up.\nWe need to make some drastic changes to our lifestyle if we want to preserve our planet.\nI don't know.\nIt sounds like a bunch of mumbo jumbo if you ask me. \"Save the earth!\"\nThe earth will save itself.\nIt's survived worst disasters in the past.\nI mean, honestly, we live in the boonies.\nThere's no way anyone here is ever going to walk or bike to work, especially in the winter.\nAnd we have no bus system.\nMy house is forty years old and it would take a lot of money to get it refitted to be \"green\" and \"energy-efficient\".\nWell I don't really know if I believe in global warming either, or whether or not it was our doing or a natural change the earth is going through,\nbut you have to admit that we're living pretty irresponsibly here in the west.\nI guess...\nI think the issue at hand is sustainability.\nWe've only got this one earth we can live on, and our resources are quickly disappearing because of our own carelessness and our inability to think of anyone but ourselves and anything but the present.\nSo, like I was saying, we need to change the way we live.\nWe need to reduce our carbon footprint.\nBut it doesn't have to be that drastic.\nHybrid vehicles and solar panels are too expensive to be feasible right now. And we don't have to be hippies living off the land and buying everything organic either, though it helps.\nI car pool to work everyday with some buddies of mine.\nI have a rain barrel outside my house I use to water my plants and my lawn in the summer, and I make sure I always bring reusable bags with me when I get my groceries.\nAnd we just started using bio-degradable plastic made from corn oil for take-out orders at my family's restaurant.\nRemember the three R's?\nReduce. Reuse. Recycle. C:\nExactly,\nit's just small simple changes,\nlike buying energy-saving light bulbs,\nstarting a compost bin, recycling bottles and papers, using reusable water bottles, stop using disposable cups and cutlery.\nLike the ones we're drinking out of? B:\nYeah.",
   "cues": [
     {
       "id": "englishpod-dialogue-0222-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0222-002",
-      "text": "what's your guys take on all this global warming hysteria in the media?",
+      "text": "what's your guys' take on all this global warming hysteria in the media?",
       "startSec": 7.01,
       "endSec": 10.47,
       "zh": "你们怎么看媒体上这些全球变暖的炒作？"
     },
     {
       "id": "englishpod-dialogue-0222-003",
-      "text": "It's pretty serious man.",
+      "text": "It's pretty serious, man.",
       "startSec": 10.81,
       "endSec": 12.37,
       "zh": "伙计，这事儿挺严重的。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0222-007",
-      "text": "It sounds like a bunch of mumble jumble if you ask me.",
+      "text": "It sounds like a bunch of mumbo jumbo if you ask me. \"Save the earth!\"",
       "startSec": 25.03,
       "endSec": 27.93,
       "zh": "要我说，这听起来就是一堆胡言乱语。"
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0222-010",
-      "text": "I mean honestly, we live in the boonies.",
+      "text": "I mean, honestly, we live in the boonies.",
       "startSec": 32.78,
       "endSec": 35.12,
       "zh": "说真的，我们住在偏远乡下。"
@@ -96,28 +96,28 @@
     },
     {
       "id": "englishpod-dialogue-0222-013",
-      "text": "My house is 40 years old and it would take a lot of money to get it refitted to be green and energy efficient.",
+      "text": "My house is forty years old and it would take a lot of money to get it refitted to be \"green\" and \"energy-efficient\".",
       "startSec": 42.96,
       "endSec": 48.96,
       "zh": "我的房子有40年了，要改造成绿色节能的得花很多钱。"
     },
     {
       "id": "englishpod-dialogue-0222-014",
-      "text": "Well, I don't really know if I believe in global warming either or whether or not it was our doing or natural change the earth is going through.",
+      "text": "Well I don't really know if I believe in global warming either, or whether or not it was our doing or a natural change the earth is going through,",
       "startSec": 49.4,
       "endSec": 57.66,
       "zh": "嗯，我也不太确定自己是否相信全球变暖，或者这到底是我们造成的，还是地球正在经历的自然变化。"
     },
     {
       "id": "englishpod-dialogue-0222-015",
-      "text": "But you have to admit that we're living pretty irresponsibly here in the West.",
+      "text": "but you have to admit that we're living pretty irresponsibly here in the west.",
       "startSec": 57.93,
       "endSec": 62.19,
       "zh": "但你得承认，我们在西方这边活得相当不负责任。"
     },
     {
       "id": "englishpod-dialogue-0222-016",
-      "text": "I guess.",
+      "text": "I guess...",
       "startSec": 62.39,
       "endSec": 62.97,
       "zh": "我想也是。"
@@ -131,7 +131,7 @@
     },
     {
       "id": "englishpod-dialogue-0222-018",
-      "text": "We've only got this one Earth we can live on, and our resources are quickly disappearing because of our own carelessness and our inability to think of anyone but ourselves and anything but the present.",
+      "text": "We've only got this one earth we can live on, and our resources are quickly disappearing because of our own carelessness and our inability to think of anyone but ourselves and anything but the present.",
       "startSec": 66.15,
       "endSec": 77.59,
       "zh": "我们只有这一个可以生活的地球，而我们的资源正因为自己的粗心大意，以及只考虑自己、只顾眼前而迅速消失。"
@@ -159,28 +159,28 @@
     },
     {
       "id": "englishpod-dialogue-0222-022",
-      "text": "Hybrid vehicles and solar panels are too expensive to be feasible right now, and we don't have to be hippies living off the land and buying everything organic either, though it helps.",
+      "text": "Hybrid vehicles and solar panels are too expensive to be feasible right now. And we don't have to be hippies living off the land and buying everything organic either, though it helps.",
       "startSec": 87.38,
       "endSec": 97.34,
       "zh": "混合动力汽车和太阳能板现在太贵，还不现实；我们也不必像嬉皮士那样靠土地生活、什么都买有机的，尽管那样也有帮助。"
     },
     {
       "id": "englishpod-dialogue-0222-023",
-      "text": "I carpool to work every day with some buddies of mine.",
+      "text": "I car pool to work everyday with some buddies of mine.",
       "startSec": 97.8,
       "endSec": 100.5,
       "zh": "我每天和几个哥们儿拼车上班。"
     },
     {
       "id": "englishpod-dialogue-0222-024",
-      "text": "I have a rain barrel outside my house I used to water my plants and my lawn in the summer, and I make sure I always bring reusable bags with me when I get my groceries.",
+      "text": "I have a rain barrel outside my house I use to water my plants and my lawn in the summer, and I make sure I always bring reusable bags with me when I get my groceries.",
       "startSec": 101.02,
       "endSec": 109.5,
       "zh": "我家外面有个雨水桶，夏天我用它给植物和草坪浇水；而且我买杂货时一定自带可重复使用的袋子。"
     },
     {
       "id": "englishpod-dialogue-0222-025",
-      "text": "And we just started using biodegradable plastic made from corn oil for takeout orders at my family's restaurant.",
+      "text": "And we just started using bio-degradable plastic made from corn oil for take-out orders at my family's restaurant.",
       "startSec": 110.01,
       "endSec": 117.09,
       "zh": "我们家餐厅的外卖订单刚开始用玉米油制成的可生物降解塑料。"
@@ -194,42 +194,42 @@
     },
     {
       "id": "englishpod-dialogue-0222-027",
-      "text": "Reduce, reuse, recycle.",
+      "text": "Reduce. Reuse. Recycle. C:",
       "startSec": 118.81,
       "endSec": 121.01,
       "zh": "减少使用、重复利用、回收再造。"
     },
     {
       "id": "englishpod-dialogue-0222-028",
-      "text": "Exactly.",
+      "text": "Exactly,",
       "startSec": 121.41,
       "endSec": 121.99,
       "zh": "没错。"
     },
     {
       "id": "englishpod-dialogue-0222-029",
-      "text": "It's just small, simple changes.",
+      "text": "it's just small simple changes,",
       "startSec": 122.59,
       "endSec": 124.79,
       "zh": "就是一些细小、简单的改变。"
     },
     {
       "id": "englishpod-dialogue-0222-030",
-      "text": "Like buying energy saving light bulbs.",
+      "text": "like buying energy-saving light bulbs,",
       "startSec": 125.33,
       "endSec": 128.07,
       "zh": "比如买节能灯泡。"
     },
     {
       "id": "englishpod-dialogue-0222-031",
-      "text": "Starting a compost bin, recycling bottles and papers, using reusable water bottles, stop using disposable cups and cutlery.",
+      "text": "starting a compost bin, recycling bottles and papers, using reusable water bottles, stop using disposable cups and cutlery.",
       "startSec": 128.43,
       "endSec": 136.64,
       "zh": "开始堆肥，回收瓶子和纸张，用可重复使用的水瓶，停止使用一次性杯子和餐具。"
     },
     {
       "id": "englishpod-dialogue-0222-032",
-      "text": "Like the ones we're drinking out of.",
+      "text": "Like the ones we're drinking out of? B:",
       "startSec": 136.67,
       "endSec": 138.59,
       "zh": "就像我们现在喝东西用的这些。"

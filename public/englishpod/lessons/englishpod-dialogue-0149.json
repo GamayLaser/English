@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "2c64d502ae288135984fb55460feb90017892147840236588282c273ea271327",
   "duration": 58.07,
-  "content": "EnglishPod.com\nOkay, that's fine.\nBye.\nWhat happened?\nThat's it.\nMy lease is up.\nI have to move.\nWhat?\nWhy?\nCan't you renew it?\nThe owner apparently is selling this place to make way for the construction of a parking lot.\nWell, I can help you pack.\nWe should start looking for a new place for you ASAP.\nI think I might move in with my parents for a couple of months until I can find something.\nYou know how hard it is to find a decent place around here.\nI'm gonna have to put most of my stuff in storage for a while.\nWell, let me know if there's anything I can do to help out.\nActually, would you mind looking after my pet tarantula and snake for a couple of weeks?\nUh,\nsure.",
+  "content": "EnglishPod.com\nOk, that's fine.\nBye.\nWhat happened?\nThat's it,\nmy lease is up.\nI have to move. B:\nWhat?\nWhy?\nCan't you renew it?\nThe owner apparently is selling this place to make way for the construction of a parking lot\nWell, I can help you pack.\nWe should start looking for a new place for you ASAP.\nI think I might move in with my parents for a couple of months until I can find something.\nYou know how hard it is to find a decent place around here.\nI'm gonna have to put most of my stuff in storage for a while.\nWell, let me know if there's anything I can do to help out.\nActually, would you mind looking after my pet tarantula and snake for a couple of weeks?\nUh,\nsure",
   "cues": [
     {
       "id": "englishpod-dialogue-0149-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0149-002",
-      "text": "Okay, that's fine.",
+      "text": "Ok, that's fine.",
       "startSec": 5.31,
       "endSec": 7.25,
       "zh": "好的，没问题。"
@@ -40,21 +40,21 @@
     },
     {
       "id": "englishpod-dialogue-0149-005",
-      "text": "That's it.",
+      "text": "That's it,",
       "startSec": 9.34,
       "endSec": 9.94,
       "zh": "就这样。"
     },
     {
       "id": "englishpod-dialogue-0149-006",
-      "text": "My lease is up.",
+      "text": "my lease is up.",
       "startSec": 10.18,
       "endSec": 11.04,
       "zh": "我的租约到期了。"
     },
     {
       "id": "englishpod-dialogue-0149-007",
-      "text": "I have to move.",
+      "text": "I have to move. B:",
       "startSec": 11.16,
       "endSec": 11.94,
       "zh": "我得搬家。"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0149-011",
-      "text": "The owner apparently is selling this place to make way for the construction of a parking lot.",
+      "text": "The owner apparently is selling this place to make way for the construction of a parking lot",
       "startSec": 15.4,
       "endSec": 20.08,
       "zh": "房东显然是要卖掉这个地方，好腾出地方建停车场。"
@@ -145,7 +145,7 @@
     },
     {
       "id": "englishpod-dialogue-0149-020",
-      "text": "sure.",
+      "text": "sure",
       "startSec": 51.84,
       "endSec": 52.34,
       "zh": "当然可以。"

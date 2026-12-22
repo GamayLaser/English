@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "f11f2b6580ef1c0735e2cab4b57bc8c9d4baf81eef1737c7c8d248a6ae0611b0",
   "duration": 100.153,
-  "content": "They are breaking through!\nSuch a blast!\nThere's no full power!\nExcellent job.\nSearch the ship.\nShe's gotta be in here somewhere.\nBring her to me!\nLord Hater, we have a survivor here.\nWhere is she?\nDon't make me destroy you.\nTell me where she is.\nNot so fast.\nShe will no longer be your prisoner.\nIt's time you and I settled this once and for all.\nYou are unwise to think you can defeat me.\nYou know nothing of the power of the obscure side.\nWe will stop you.\nLord Hager, we have an unidentified spacecraft taking off from the rear dock.\nThey somehow managed to escape our tractor beam.\nAfter them.\nThey're accelerating towards the speed of light.\nWe lost them, sir.\nYou",
+  "content": "They are breaking through!\nSuch a blast!\nBlasters to full power!\nExcellent job.\nSearch the ship,\nshe's gotta be in here somewhere...\nBring her to me!\nLord Hater, we have a survivor here...\nWhere is she?\nDon't make me destroy you,\ntell me where she is!\nNot so fast!\nShe will no longer be your prisoner!\nIt's time you and I settled this once and for all!\nYou are unwise to think you can defeat me.\nYou know nothing of the power of the obscure side!\nWe will stop you...\nLord Hater! We have an unidentified spacecraft taking off from the rear dock!\nThey somehow managed to escape our tractor beam!\nAfter them!\nThey are accelerating towards the speed of light\nWe lost them, sir...\nYou",
   "cues": [
     {
       "id": "englishpod-dialogue-0079-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0079-003",
-      "text": "There's no full power!",
+      "text": "Blasters to full power!",
       "startSec": 11.2,
       "endSec": 12.06,
       "zh": "没有全力！"
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0079-005",
-      "text": "Search the ship.",
+      "text": "Search the ship,",
       "startSec": 21.94,
       "endSec": 22.7,
       "zh": "搜查这艘船。"
     },
     {
       "id": "englishpod-dialogue-0079-006",
-      "text": "She's gotta be in here somewhere.",
+      "text": "she's gotta be in here somewhere...",
       "startSec": 23.24,
       "endSec": 24.72,
       "zh": "她肯定在这里的某个地方。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0079-008",
-      "text": "Lord Hater, we have a survivor here.",
+      "text": "Lord Hater, we have a survivor here...",
       "startSec": 29.96,
       "endSec": 31.64,
       "zh": "仇恨大人，我们这里有一个幸存者。"
@@ -75,35 +75,35 @@
     },
     {
       "id": "englishpod-dialogue-0079-010",
-      "text": "Don't make me destroy you.",
+      "text": "Don't make me destroy you,",
       "startSec": 36.2,
       "endSec": 38.64,
       "zh": "别逼我毁了你。"
     },
     {
       "id": "englishpod-dialogue-0079-011",
-      "text": "Tell me where she is.",
+      "text": "tell me where she is!",
       "startSec": 39.02,
       "endSec": 40.76,
       "zh": "告诉我她在哪里。"
     },
     {
       "id": "englishpod-dialogue-0079-012",
-      "text": "Not so fast.",
+      "text": "Not so fast!",
       "startSec": 41.66,
       "endSec": 42.74,
       "zh": "别那么快。"
     },
     {
       "id": "englishpod-dialogue-0079-013",
-      "text": "She will no longer be your prisoner.",
+      "text": "She will no longer be your prisoner!",
       "startSec": 43.3,
       "endSec": 44.94,
       "zh": "她不再是你的囚犯了。"
     },
     {
       "id": "englishpod-dialogue-0079-014",
-      "text": "It's time you and I settled this once and for all.",
+      "text": "It's time you and I settled this once and for all!",
       "startSec": 45.68,
       "endSec": 48.56,
       "zh": "是时候你和我一劳永逸地解决这件事了。"
@@ -117,49 +117,49 @@
     },
     {
       "id": "englishpod-dialogue-0079-016",
-      "text": "You know nothing of the power of the obscure side.",
+      "text": "You know nothing of the power of the obscure side!",
       "startSec": 52.72,
       "endSec": 56.02,
       "zh": "你对黑暗面的力量一无所知。"
     },
     {
       "id": "englishpod-dialogue-0079-017",
-      "text": "We will stop you.",
+      "text": "We will stop you...",
       "startSec": 70.08,
       "endSec": 72.04,
       "zh": "我们会阻止你的。"
     },
     {
       "id": "englishpod-dialogue-0079-018",
-      "text": "Lord Hager, we have an unidentified spacecraft taking off from the rear dock.",
+      "text": "Lord Hater! We have an unidentified spacecraft taking off from the rear dock!",
       "startSec": 75.24,
       "endSec": 78.98,
       "zh": "仇恨大人，有一艘不明飞船从后舱起飞了。"
     },
     {
       "id": "englishpod-dialogue-0079-019",
-      "text": "They somehow managed to escape our tractor beam.",
+      "text": "They somehow managed to escape our tractor beam!",
       "startSec": 79.2,
       "endSec": 81.02,
       "zh": "他们不知怎么逃脱了我们的牵引光束。"
     },
     {
       "id": "englishpod-dialogue-0079-020",
-      "text": "After them.",
+      "text": "After them!",
       "startSec": 81.94,
       "endSec": 82.76,
       "zh": "追他们。"
     },
     {
       "id": "englishpod-dialogue-0079-021",
-      "text": "They're accelerating towards the speed of light.",
+      "text": "They are accelerating towards the speed of light",
       "startSec": 84.28,
       "endSec": 86.52,
       "zh": "他们正在加速接近光速。"
     },
     {
       "id": "englishpod-dialogue-0079-022",
-      "text": "We lost them, sir.",
+      "text": "We lost them, sir...",
       "startSec": 86.72,
       "endSec": 87.6,
       "zh": "我们跟丢了，长官。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "7028943df0caf8e64ecf27f9ba1aa8bbf4cf96704c48d74a99305c0d110aeb94",
   "duration": 111.412,
-  "content": "EnglishPod.com\nSpongeBob SquarePants will be right back after these brief messages.\nWhat's that on the horizon?\nA pirate ship?\nGreat villages and fine-bearing treasure with this new pirate's Lego set.\nBuild the ship and decide who rules the sea.\nArrr!\nCool!\nThe new Play-Doh Sparkling Bright's precious gem press.\nMake large colorful gems for you and your friends with five special molds.\nComes with the new Sparkling Brides Play-Doh compound in four new colors.\nTreasure chest sold separately.\nWow, Mommy!\nCan I get that for my birthday?\nWell, great.\nJean Grey, Rogue, and Professor X.\nCollect all four of the special edition collectible X-Men action figures and decide the future of the mutants in our world.\nNo way!\nI want Professor X!\nThe new Collector's Edition Nursery Rhymes Porcelain Dolls.\nLittle Bo Peep comes with her own shape and staff!\nHer clothes are made with the finest fabrics and real Italian lace.\nAnd her face has been hand painted by our finest artists.\nOnly $199.\nOoh, she's pretty!\nI've never had a porcelain doll before.\nI doubt mom and dad will get you that for your birthday.\nShe costs a pretty penny.\nPlus,\nyou'd most likely break her.\nWhat is better than a board?\nWhat is better than one board game?\nThree board games in one!\nEnjoy playing chess and checkers on this side of the board.\nBut if you're looking for some more fun, flip it and play the classic game of Sorry!\nThat's ingenious!\nWhy hasn't anyone thought of that before?\nNow you can take SpongeBob SquarePants wherever you go with the new SpongeBob SquarePants glow in the dark yoyo.\nAnd now, back to our show!",
+  "content": "EnglishPod.com\nSpongebob Squarepants will be right back after these brief messages!\nWhat's that on the horizon?\nA pirate ship!\nRaid villages and find buried treasure with this new Pirates Lego set.\nBuild the ship and decide who rules the sea!\nHar!\nCool!\nThe New PLAY-DOH Sparkling Brights Precious Gem Press!\nMake large colorful gems for you and your friends with five special molds!\nComes with the new Sparkling Brights PLAY-DOH compound in four new colors!\nTreasure chest sold separately.\nWow! Mommy,\ncan I get that for my birthday?\nWell, great.\nJean Grey! Rogue! And Professor X!\nCollect all four of these special-edition collectible X-Men action figures and decide the future of mutants in our world!\nNo way!\nI want Professor X!\nThe new Collector's Edition Nursery Rhymes Porcelain Dolls!\nLittle Bo Peep comes with her own sheep and staff!\nHer clothes are made with the finest fabrics and real Italian lace,\nand her face has been hand-painted by our finest artists.\nOnly $199.\nOooo! She's pretty!\nI've never had a porcelain doll before.\nI doubt Mom and Dad would get you that for your birthday.\nShe costs a pretty penny.\nPlus,\nyou'd most likely break her.\nWhat is better than a board?\nWhat is better than one board game?\nThree board games in one!\nEnjoy playing Chess and Checkers on this side of the board.\nBut if you're looking for some more fun, flip it and play the classic game of Sorry!\nThat's ingenious!\nWhy hasn't anyone thought of that before?\nNow you can take Spongebob Squarepants wherever you go with the new Spongebob Squarepants Glow-in-the-Dark Yoyo!\nAnd now back to our show!",
   "cues": [
     {
       "id": "englishpod-dialogue-0232-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0232-002",
-      "text": "SpongeBob SquarePants will be right back after these brief messages.",
+      "text": "Spongebob Squarepants will be right back after these brief messages!",
       "startSec": 6.26,
       "endSec": 9.72,
       "zh": "海绵宝宝在这些简短广告后马上回来。"
@@ -33,28 +33,28 @@
     },
     {
       "id": "englishpod-dialogue-0232-004",
-      "text": "A pirate ship?",
+      "text": "A pirate ship!",
       "startSec": 12.08,
       "endSec": 12.9,
       "zh": "一艘海盗船？"
     },
     {
       "id": "englishpod-dialogue-0232-005",
-      "text": "Great villages and fine-bearing treasure with this new pirate's Lego set.",
+      "text": "Raid villages and find buried treasure with this new Pirates Lego set.",
       "startSec": 13.28,
       "endSec": 16.92,
       "zh": "用这款新的海盗乐高套装，建造伟大的村庄和满载宝藏的船。"
     },
     {
       "id": "englishpod-dialogue-0232-006",
-      "text": "Build the ship and decide who rules the sea.",
+      "text": "Build the ship and decide who rules the sea!",
       "startSec": 17.24,
       "endSec": 19.16,
       "zh": "建造这艘船，决定谁统治海洋。"
     },
     {
       "id": "englishpod-dialogue-0232-007",
-      "text": "Arrr!",
+      "text": "Har!",
       "startSec": 19.48,
       "endSec": 20.02,
       "zh": "啊！"
@@ -68,21 +68,21 @@
     },
     {
       "id": "englishpod-dialogue-0232-009",
-      "text": "The new Play-Doh Sparkling Bright's precious gem press.",
+      "text": "The New PLAY-DOH Sparkling Brights Precious Gem Press!",
       "startSec": 21.1,
       "endSec": 24.24,
       "zh": "新的培乐多闪亮亮珍贵宝石压模机。"
     },
     {
       "id": "englishpod-dialogue-0232-010",
-      "text": "Make large colorful gems for you and your friends with five special molds.",
+      "text": "Make large colorful gems for you and your friends with five special molds!",
       "startSec": 24.68,
       "endSec": 28.99,
       "zh": "用五个特殊模具为你和朋友们制作大颗彩色宝石。"
     },
     {
       "id": "englishpod-dialogue-0232-011",
-      "text": "Comes with the new Sparkling Brides Play-Doh compound in four new colors.",
+      "text": "Comes with the new Sparkling Brights PLAY-DOH compound in four new colors!",
       "startSec": 29.02,
       "endSec": 33.6,
       "zh": "附带新的闪亮新娘培乐多彩泥，有四种新颜色。"
@@ -96,14 +96,14 @@
     },
     {
       "id": "englishpod-dialogue-0232-013",
-      "text": "Wow, Mommy!",
+      "text": "Wow! Mommy,",
       "startSec": 35.42,
       "endSec": 36.24,
       "zh": "哇，妈妈！"
     },
     {
       "id": "englishpod-dialogue-0232-014",
-      "text": "Can I get that for my birthday?",
+      "text": "can I get that for my birthday?",
       "startSec": 36.66,
       "endSec": 38.08,
       "zh": "我生日能得到那个吗？"
@@ -117,14 +117,14 @@
     },
     {
       "id": "englishpod-dialogue-0232-016",
-      "text": "Jean Grey, Rogue, and Professor X.",
+      "text": "Jean Grey! Rogue! And Professor X!",
       "startSec": 39.6,
       "endSec": 42.14,
       "zh": "琴·葛蕾、罗刹女和X教授。"
     },
     {
       "id": "englishpod-dialogue-0232-017",
-      "text": "Collect all four of the special edition collectible X-Men action figures and decide the future of the mutants in our world.",
+      "text": "Collect all four of these special-edition collectible X-Men action figures and decide the future of mutants in our world!",
       "startSec": 42.42,
       "endSec": 48.84,
       "zh": "收集全部四款特别版可收藏X战警可动人偶，决定我们世界中变种人的未来。"
@@ -145,28 +145,28 @@
     },
     {
       "id": "englishpod-dialogue-0232-020",
-      "text": "The new Collector's Edition Nursery Rhymes Porcelain Dolls.",
+      "text": "The new Collector's Edition Nursery Rhymes Porcelain Dolls!",
       "startSec": 51.46,
       "endSec": 55.16,
       "zh": "新的收藏版童谣瓷娃娃。"
     },
     {
       "id": "englishpod-dialogue-0232-021",
-      "text": "Little Bo Peep comes with her own shape and staff!",
+      "text": "Little Bo Peep comes with her own sheep and staff!",
       "startSec": 55.72,
       "endSec": 58.78,
       "zh": "小波比带着她自己的形状和手杖！"
     },
     {
       "id": "englishpod-dialogue-0232-022",
-      "text": "Her clothes are made with the finest fabrics and real Italian lace.",
+      "text": "Her clothes are made with the finest fabrics and real Italian lace,",
       "startSec": 59.28,
       "endSec": 62.78,
       "zh": "她的衣服用最精美的面料和真正的意大利蕾丝制成。"
     },
     {
       "id": "englishpod-dialogue-0232-023",
-      "text": "And her face has been hand painted by our finest artists.",
+      "text": "and her face has been hand-painted by our finest artists.",
       "startSec": 63.1,
       "endSec": 66.54,
       "zh": "她的脸由我们最优秀的艺术家手绘。"
@@ -180,7 +180,7 @@
     },
     {
       "id": "englishpod-dialogue-0232-025",
-      "text": "Ooh, she's pretty!",
+      "text": "Oooo! She's pretty!",
       "startSec": 68.76,
       "endSec": 70.1,
       "zh": "哦，她真漂亮！"
@@ -194,7 +194,7 @@
     },
     {
       "id": "englishpod-dialogue-0232-027",
-      "text": "I doubt mom and dad will get you that for your birthday.",
+      "text": "I doubt Mom and Dad would get you that for your birthday.",
       "startSec": 72.54,
       "endSec": 74.92,
       "zh": "我怀疑爸爸妈妈不会在你生日时给你买那个。"
@@ -243,7 +243,7 @@
     },
     {
       "id": "englishpod-dialogue-0232-034",
-      "text": "Enjoy playing chess and checkers on this side of the board.",
+      "text": "Enjoy playing Chess and Checkers on this side of the board.",
       "startSec": 84.34,
       "endSec": 87.08,
       "zh": "在棋盘这一面享受国际象棋和跳棋。"
@@ -271,14 +271,14 @@
     },
     {
       "id": "englishpod-dialogue-0232-038",
-      "text": "Now you can take SpongeBob SquarePants wherever you go with the new SpongeBob SquarePants glow in the dark yoyo.",
+      "text": "Now you can take Spongebob Squarepants wherever you go with the new Spongebob Squarepants Glow-in-the-Dark Yoyo!",
       "startSec": 96.06,
       "endSec": 102.12,
       "zh": "现在你可以带着新的夜光海绵宝宝悠悠球，随时随地带着海绵宝宝。"
     },
     {
       "id": "englishpod-dialogue-0232-039",
-      "text": "And now, back to our show!",
+      "text": "And now back to our show!",
       "startSec": 102.66,
       "endSec": 104.68,
       "zh": "现在，回到我们的节目！"

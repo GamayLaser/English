@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "3f434f300f7285643e5d5744caecfe787cc0554019bef8d6a28850e30652a54c",
   "duration": 77.636,
-  "content": "EnglishPod.com\nNow, Ms. Childs passed on your resume to me and I've had a chance to look it over.\nI must say, I'm quite impressed.\nThank you very much.\nI've tried to keep it short and clear.\nIf there are any questions, please feel free to ask me.\nWell, yes, I do have a number of questions, but perhaps first you could give me a brief overview.\nI'd like to get a little bit of an idea of your background.\nYes, of course.\nWell, as you can see from the resume, I'm 27 and grew up in Brooklyn, New York, although our family moved to London when I was quite young, at around 16.\nAh, I see.\nSo you were actually educated in Europe.\nYes, precisely.\nAlthough I was born in the US, I would definitely call London home.\nBut as you see, I've actually spent a lot of my life moving from country to country.\nMy father was in on the oil business before he retired, so we also spent a number of years in Saudi Arabia too.\nVery interesting.\nSo seems you had quite an adventurous childhood.\nAbsolutely.\nWe were never still for too long, but now I'm really looking to settle down.\nI see.\nOkay, well let's move on to discuss your education, shall we?\nSure.",
+  "content": "EnglishPod.com\nNow, Miss Childs passed on your resume to me andI've had the chance to look it over and\nI must say I'm quite impressed.\nThank you very much.\nI've tried to keep it short and clear.\nIf there's any questions please feel free to ask me. Mr. Parsons:\nWell yes, I do have a number of questions, but perhaps first you could give me a brief overview\nI'd like to get a little bit of an idea of your background.\nYes of course.\nWell as you can see from the resume I'm up and grew up in Brooklyn, New York, although our family moved to London when I was quite young, at around rook. Mr. Parsons:\nAh I see,\nso you were actually educated in Europe?\nYes precisely.\nAlthough I was born in the US, I would definitely call London home.\nBut as you see I've actually spent a lot of my life moving from country to country.\nMy Father was inthe oil business before he retired so we also spent a number of years in Saudi Arabia too. Mr. Parsons:\nVery interesting.\nSo it seems you had quite an adventurous childhood.\nAbsolutely!\nWe were never still for too long. But now I'm really looking to settle down. Mr. Parsons:\nI see.\nOkay, well let's move on to discuss your education shall we?\nSure.",
   "cues": [
     {
       "id": "englishpod-dialogue-0238-001",
@@ -19,14 +19,14 @@
     },
     {
       "id": "englishpod-dialogue-0238-002",
-      "text": "Now, Ms. Childs passed on your resume to me and I've had a chance to look it over.",
+      "text": "Now, Miss Childs passed on your resume to me andI've had the chance to look it over and",
       "startSec": 5.67,
       "endSec": 10.45,
       "zh": "查尔兹女士把你的简历转给了我，我已经看过了。"
     },
     {
       "id": "englishpod-dialogue-0238-003",
-      "text": "I must say, I'm quite impressed.",
+      "text": "I must say I'm quite impressed.",
       "startSec": 10.89,
       "endSec": 12.77,
       "zh": "我得说，印象相当深刻。"
@@ -47,14 +47,14 @@
     },
     {
       "id": "englishpod-dialogue-0238-006",
-      "text": "If there are any questions, please feel free to ask me.",
+      "text": "If there's any questions please feel free to ask me. Mr. Parsons:",
       "startSec": 16.45,
       "endSec": 18.87,
       "zh": "如果有任何问题，请随时问我。"
     },
     {
       "id": "englishpod-dialogue-0238-007",
-      "text": "Well, yes, I do have a number of questions, but perhaps first you could give me a brief overview.",
+      "text": "Well yes, I do have a number of questions, but perhaps first you could give me a brief overview",
       "startSec": 19.17,
       "endSec": 24.23,
       "zh": "嗯，是的，我确实有一些问题，不过也许你可以先给我一个简要的概述。"
@@ -68,35 +68,35 @@
     },
     {
       "id": "englishpod-dialogue-0238-009",
-      "text": "Yes, of course.",
+      "text": "Yes of course.",
       "startSec": 27.35,
       "endSec": 28.13,
       "zh": "好的，当然可以。"
     },
     {
       "id": "englishpod-dialogue-0238-010",
-      "text": "Well, as you can see from the resume, I'm 27 and grew up in Brooklyn, New York, although our family moved to London when I was quite young, at around 16.",
+      "text": "Well as you can see from the resume I'm up and grew up in Brooklyn, New York, although our family moved to London when I was quite young, at around rook. Mr. Parsons:",
       "startSec": 28.35,
       "endSec": 37.75,
       "zh": "嗯，正如你从简历上看到的，我今年27岁，在纽约布鲁克林长大，不过我们全家在我很小的时候，大约16岁时搬到了伦敦。"
     },
     {
       "id": "englishpod-dialogue-0238-011",
-      "text": "Ah, I see.",
+      "text": "Ah I see,",
       "startSec": 38.53,
       "endSec": 39.69,
       "zh": "啊，我明白了。"
     },
     {
       "id": "englishpod-dialogue-0238-012",
-      "text": "So you were actually educated in Europe.",
+      "text": "so you were actually educated in Europe?",
       "startSec": 39.89,
       "endSec": 41.89,
       "zh": "所以你实际上是在欧洲接受的教育。"
     },
     {
       "id": "englishpod-dialogue-0238-013",
-      "text": "Yes, precisely.",
+      "text": "Yes precisely.",
       "startSec": 42.09,
       "endSec": 42.95,
       "zh": "是的，正是如此。"
@@ -110,14 +110,14 @@
     },
     {
       "id": "englishpod-dialogue-0238-015",
-      "text": "But as you see, I've actually spent a lot of my life moving from country to country.",
+      "text": "But as you see I've actually spent a lot of my life moving from country to country.",
       "startSec": 47.19,
       "endSec": 50.95,
       "zh": "但正如你所看到的，我一生中其实有很多时间是在不同国家之间搬来搬去。"
     },
     {
       "id": "englishpod-dialogue-0238-016",
-      "text": "My father was in on the oil business before he retired, so we also spent a number of years in Saudi Arabia too.",
+      "text": "My Father was inthe oil business before he retired so we also spent a number of years in Saudi Arabia too. Mr. Parsons:",
       "startSec": 51.23,
       "endSec": 56.77,
       "zh": "我父亲退休前从事石油行业，所以我们也在沙特阿拉伯待过几年。"
@@ -131,21 +131,21 @@
     },
     {
       "id": "englishpod-dialogue-0238-018",
-      "text": "So seems you had quite an adventurous childhood.",
+      "text": "So it seems you had quite an adventurous childhood.",
       "startSec": 58.97,
       "endSec": 62.11,
       "zh": "看来你的童年相当有冒险色彩。"
     },
     {
       "id": "englishpod-dialogue-0238-019",
-      "text": "Absolutely.",
+      "text": "Absolutely!",
       "startSec": 62.21,
       "endSec": 62.77,
       "zh": "没错。"
     },
     {
       "id": "englishpod-dialogue-0238-020",
-      "text": "We were never still for too long, but now I'm really looking to settle down.",
+      "text": "We were never still for too long. But now I'm really looking to settle down. Mr. Parsons:",
       "startSec": 63.35,
       "endSec": 67.05,
       "zh": "我们从来不会在一个地方待太久，但现在我真的很想安定下来。"
@@ -159,7 +159,7 @@
     },
     {
       "id": "englishpod-dialogue-0238-022",
-      "text": "Okay, well let's move on to discuss your education, shall we?",
+      "text": "Okay, well let's move on to discuss your education shall we?",
       "startSec": 68.47,
       "endSec": 72.37,
       "zh": "好的，那我们接着谈谈你的教育背景，好吗？"

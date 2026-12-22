@@ -8,25 +8,25 @@
   "kind": "dg",
   "pdfSha256": "d2dc2f6b93969901e6b7b208dc5201b227c9ddd9f1349dd74aa3600a18b104cc",
   "duration": 56.32,
-  "content": "honey come on we're going to be late honestly you take longer getting ready than I do I was drying my hair and ironing my shirt can you come here for a sec I need your help what is it why all these clothes on\nthe bed I don't know what to wear okay give me your opinion do you like the way this looks the strap short sleeve shirt with this checkered sweater my lucky sandals I like the cut and hemline of these shorts so I think I'll\nwear these as well Are you joking?\nWhat am I going to do with you?\nWe're going to a dinner party, not to the beach!\nWear this shirt with the silk tie I bought you and those corduroy pants.\nIt's chilly outside so you can wear this coat.\nThanks honey, you have such a great fashion sense.\nNow, what am I going to do with my hair?",
+  "content": "Honey come on! We are going to be late! Honestly, you take longer getting ready than I do! I was drying my hair and ironing my shirt! Can you come here for a sec? I need your help. What is it? Why are all these clothes on\nthe bed? B: I don't know what to wear! Ok, give me your opinion. Do you like the way this looks? The striped short sleeved shirt with this checkered sweater and my lucky sandals. I like the cut and hemline of these shorts so I think I'll\nwear these as well. Are you joking?\nWhat am I going to do with you?\nWe are going to a dinner party not the beach!\nWear the shirt with the silk tie I bought you and these corduroy pants.\nIt's chilly outside so you can wear this coat.\nThanks honey! You have such great fashion sense.\nNow, what am I going to do with my hair?",
   "cues": [
     {
       "id": "englishpod-dialogue-0142-001",
-      "text": "honey come on we're going to be late honestly you take longer getting ready than I do I was drying my hair and ironing my shirt can you come here for a sec I need your help what is it why all these clothes on.",
+      "text": "Honey come on! We are going to be late! Honestly, you take longer getting ready than I do! I was drying my hair and ironing my shirt! Can you come here for a sec? I need your help. What is it? Why are all these clothes on",
       "startSec": 6.46,
       "endSec": 19.98,
       "zh": "亲爱的，快点，我们要迟到了。说真的，你准备的时间比我还长。我刚才在吹头发、熨衬衫。你能过来一下吗？我需要你帮忙。怎么了？为什么床上全是这些衣服？"
     },
     {
       "id": "englishpod-dialogue-0142-002",
-      "text": "the bed I don't know what to wear okay give me your opinion do you like the way this looks the strap short sleeve shirt with this checkered sweater my lucky sandals I like the cut and hemline of these shorts so I think I'll.",
+      "text": "the bed? B: I don't know what to wear! Ok, give me your opinion. Do you like the way this looks? The striped short sleeved shirt with this checkered sweater and my lucky sandals. I like the cut and hemline of these shorts so I think I'll",
       "startSec": 20.01,
       "endSec": 32.62,
       "zh": "我不知道该穿什么。好吧，给我点意见。你觉得这样搭配怎么样？这件细肩带短袖衬衫配这件格纹毛衣，还有我的幸运凉鞋。我喜欢这条短裤的剪裁和裤脚，所以我想我也要穿这条。"
     },
     {
       "id": "englishpod-dialogue-0142-003",
-      "text": "wear these as well Are you joking?",
+      "text": "wear these as well. Are you joking?",
       "startSec": 32.65,
       "endSec": 34.7,
       "zh": "你在开玩笑吗？"
@@ -40,14 +40,14 @@
     },
     {
       "id": "englishpod-dialogue-0142-005",
-      "text": "We're going to a dinner party, not to the beach!",
+      "text": "We are going to a dinner party not the beach!",
       "startSec": 36.86,
       "endSec": 39.24,
       "zh": "我们是去参加晚宴，不是去海滩！"
     },
     {
       "id": "englishpod-dialogue-0142-006",
-      "text": "Wear this shirt with the silk tie I bought you and those corduroy pants.",
+      "text": "Wear the shirt with the silk tie I bought you and these corduroy pants.",
       "startSec": 39.86,
       "endSec": 43,
       "zh": "穿这件衬衫，配上我给你买的真丝领带和那条灯芯绒裤子。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0142-008",
-      "text": "Thanks honey, you have such a great fashion sense.",
+      "text": "Thanks honey! You have such great fashion sense.",
       "startSec": 46.02,
       "endSec": 48.58,
       "zh": "谢谢亲爱的，你的时尚品味真好。"

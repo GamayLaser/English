@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": null,
   "duration": 92.5,
-  "content": "EnglishPod.com\nLast will and testament of Luke Thompson.\nI, Luke Thompson, residing in California Being of sound mind, do hereby declare this instrument to be my last will and testament I hereby revoke all previous wills and codicils I direct that the disposition of my remains be as follows I am to be\ncremated and taken to the summit of Mount Everest, where my ashes will forever remain at the ceiling of the earth.\nI give all the rest and residue of my estate to my spouse, Betty Thompson, should she survive me for sixty days?\nIf my spouse, Betty Thompson, does not survive me, I give all the rest and residue of my estate to English Pod.\nIf neither Betty Thompson nor English Pod survives me, I give all the rest and residue of my estate to my heirs as determined by the laws of the state of California relating to dissent and distribution.\nI appoint Robert Porter to act as the executor of this will, to serve without bond.\nShould Robert Porter be unable or unwilling to serve, then I appoint Jason Smalls to act as the executor of this will.\nI herewith affix my signature to this will on this the 23rd of May 2010, in the presence of the following witnesses who witnessed and subscribed this will at my request and in my presence.",
+  "content": "EnglishPod.com\nLast will and testament of Luke Thompson.\nI, Luke Thompson, residing in California, being of sound mind, do hereby declare this instrument to be my last will and testament. I hereby revoke all previous wills and codicils. I direct that the disposition of my remains be as follows: I am to be\ncremated and taken to the summit of Mount Everest where my ashes will forever remain at the ceiling of the Earth.\nI give all the rest and residue of my estate to my spouse, Betty Thompson, should she survive me for days.\nIf my spouse, Betty Thompson, does not survive me, I give all the rest and residue of my estate to EnglishPod.\nIf neither Betty Thompson nor EnglishPod survives me, I give all the rest and residue of my estate to my heirs as determined by the laws of the State of California, relating to descent and distribution.\nI appoint Robert Porter, to act as the executor of this will, to serve without bond.\nShould Robert Porter be unable or unwilling to serve, then I appoint Jason Smalls to act as the executor of this will.\nI herewith affix my signature to this will on this the twenty third of May two thousand ten in the presence ofthe following witnesses, who witnessed and subscribed this will at my request, and in my presence.",
   "cues": [
     {
       "id": "englishpod-dialogue-0212-001",
@@ -26,42 +26,42 @@
     },
     {
       "id": "englishpod-dialogue-0212-003",
-      "text": "I, Luke Thompson, residing in California Being of sound mind, do hereby declare this instrument to be my last will and testament I hereby revoke all previous wills and codicils I direct that the disposition of my remains be as follows I am to be.",
+      "text": "I, Luke Thompson, residing in California, being of sound mind, do hereby declare this instrument to be my last will and testament. I hereby revoke all previous wills and codicils. I direct that the disposition of my remains be as follows: I am to be",
       "startSec": 8.96,
       "endSec": 26.27,
       "zh": "我，卢克·汤普森，居住在加利福尼亚州，神志清醒，特此声明本文件为我的遗嘱。我特此撤销之前所有的遗嘱和遗嘱附录。我指示我的遗体按如下方式处理：我将被"
     },
     {
       "id": "englishpod-dialogue-0212-004",
-      "text": "cremated and taken to the summit of Mount Everest, where my ashes will forever remain at the ceiling of the earth.",
+      "text": "cremated and taken to the summit of Mount Everest where my ashes will forever remain at the ceiling of the Earth.",
       "startSec": 26.3,
       "endSec": 32.34,
       "zh": "火化，并将骨灰带到珠穆朗玛峰山顶，我的骨灰将永远留在世界之巅。"
     },
     {
       "id": "englishpod-dialogue-0212-005",
-      "text": "I give all the rest and residue of my estate to my spouse, Betty Thompson, should she survive me for sixty days?",
+      "text": "I give all the rest and residue of my estate to my spouse, Betty Thompson, should she survive me for days.",
       "startSec": 33,
       "endSec": 40.4,
       "zh": "我将我所有的剩余遗产赠予我的配偶贝蒂·汤普森，前提是她比我多活六十天。"
     },
     {
       "id": "englishpod-dialogue-0212-006",
-      "text": "If my spouse, Betty Thompson, does not survive me, I give all the rest and residue of my estate to English Pod.",
+      "text": "If my spouse, Betty Thompson, does not survive me, I give all the rest and residue of my estate to EnglishPod.",
       "startSec": 41.34,
       "endSec": 48.32,
       "zh": "如果我的配偶贝蒂·汤普森没有比我活得更久，我将所有的剩余遗产赠予 English Pod。"
     },
     {
       "id": "englishpod-dialogue-0212-007",
-      "text": "If neither Betty Thompson nor English Pod survives me, I give all the rest and residue of my estate to my heirs as determined by the laws of the state of California relating to dissent and distribution.",
+      "text": "If neither Betty Thompson nor EnglishPod survives me, I give all the rest and residue of my estate to my heirs as determined by the laws of the State of California, relating to descent and distribution.",
       "startSec": 48.9,
       "endSec": 60.5,
       "zh": "如果贝蒂·汤普森和 English Pod 都没有比我活得更久，我将所有的剩余遗产赠予我的继承人，由加利福尼亚州关于无遗嘱继承的法律决定。"
     },
     {
       "id": "englishpod-dialogue-0212-008",
-      "text": "I appoint Robert Porter to act as the executor of this will, to serve without bond.",
+      "text": "I appoint Robert Porter, to act as the executor of this will, to serve without bond.",
       "startSec": 61.2,
       "endSec": 66.46,
       "zh": "我任命罗伯特·波特为本遗嘱的执行人，无需提供担保。"
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0212-010",
-      "text": "I herewith affix my signature to this will on this the 23rd of May 2010, in the presence of the following witnesses who witnessed and subscribed this will at my request and in my presence.",
+      "text": "I herewith affix my signature to this will on this the twenty third of May two thousand ten in the presence ofthe following witnesses, who witnessed and subscribed this will at my request, and in my presence.",
       "startSec": 74.72,
       "endSec": 87.18,
       "zh": "我于 2010 年 5 月 23 日在本遗嘱上签名，以下见证人在我的要求下并在我面前见证并签署了本遗嘱。"

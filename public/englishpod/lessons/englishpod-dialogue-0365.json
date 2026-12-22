@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "edfd022459c2a7230d53b00377cc1442f93ccf83c449510a9494afc1092bb480",
   "duration": 42.371,
-  "content": "EnglishPod.com\nKevin, what is this mess?\nIt looks like a pigsty in here.\nClean this up!\nOkay, Dad.\nI will do it in a minute.\nLet me just finish this level of this game.\nNo, I said now.\nPlus, you are grounded.\nYou're not allowed to play video games.\nI want you to make your bed, do the laundry, and then come downstairs and sweep the floors.\nThat's so unfair!\nYou have to pull your weight around here, young man.\nMy house, my rules.\nBut I already mopped the floors, dusted the furniture, and vacuumed the rugs.\nThat's great, but you still have work to do, so get to it.",
+  "content": "EnglishPod.com\nKevin, what is this mess?\nIt looks like a pigsty in here!\nClean this up!\nOk dad,\nI will do it in a minute,\nlet me just finish this level of this game.\nNo, I said now!\nPlus, you are grounded,\nyou're not allowed to play video games.\nI want you to make your bed, do the laundry and then come downstairs and sweep the floors.\nThat's so unfair!\nYou have to pull your weight around here young man.\nMy house, my rules.\nBut I already mopped the floors, dusted the furniture and vacuumed the rugs!\nThat's great, but you still have work to do, so get to it.",
   "cues": [
     {
       "id": "englishpod-dialogue-0365-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0365-003",
-      "text": "It looks like a pigsty in here.",
+      "text": "It looks like a pigsty in here!",
       "startSec": 8.74,
       "endSec": 10.4,
       "zh": "这里看起来像个猪圈。"
@@ -40,49 +40,49 @@
     },
     {
       "id": "englishpod-dialogue-0365-005",
-      "text": "Okay, Dad.",
+      "text": "Ok dad,",
       "startSec": 12.2,
       "endSec": 12.9,
       "zh": "好的，爸爸。"
     },
     {
       "id": "englishpod-dialogue-0365-006",
-      "text": "I will do it in a minute.",
+      "text": "I will do it in a minute,",
       "startSec": 13.14,
       "endSec": 14.1,
       "zh": "我一会儿就做。"
     },
     {
       "id": "englishpod-dialogue-0365-007",
-      "text": "Let me just finish this level of this game.",
+      "text": "let me just finish this level of this game.",
       "startSec": 14.22,
       "endSec": 15.93,
       "zh": "让我先打完这一关游戏。"
     },
     {
       "id": "englishpod-dialogue-0365-008",
-      "text": "No, I said now.",
+      "text": "No, I said now!",
       "startSec": 15.96,
       "endSec": 17.36,
       "zh": "不行，我说的是现在。"
     },
     {
       "id": "englishpod-dialogue-0365-009",
-      "text": "Plus, you are grounded.",
+      "text": "Plus, you are grounded,",
       "startSec": 17.52,
       "endSec": 18.78,
       "zh": "而且，你被禁足了。"
     },
     {
       "id": "englishpod-dialogue-0365-010",
-      "text": "You're not allowed to play video games.",
+      "text": "you're not allowed to play video games.",
       "startSec": 18.9,
       "endSec": 20.42,
       "zh": "你不准玩电子游戏。"
     },
     {
       "id": "englishpod-dialogue-0365-011",
-      "text": "I want you to make your bed, do the laundry, and then come downstairs and sweep the floors.",
+      "text": "I want you to make your bed, do the laundry and then come downstairs and sweep the floors.",
       "startSec": 20.66,
       "endSec": 24.98,
       "zh": "我要你整理床铺、洗衣服，然后下楼扫地。"
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0365-013",
-      "text": "You have to pull your weight around here, young man.",
+      "text": "You have to pull your weight around here young man.",
       "startSec": 27.0,
       "endSec": 29.1,
       "zh": "你得在这里尽自己的一份力，年轻人。"
@@ -110,7 +110,7 @@
     },
     {
       "id": "englishpod-dialogue-0365-015",
-      "text": "But I already mopped the floors, dusted the furniture, and vacuumed the rugs.",
+      "text": "But I already mopped the floors, dusted the furniture and vacuumed the rugs!",
       "startSec": 31.04,
       "endSec": 34.9,
       "zh": "但我已经拖过地、擦过家具、用吸尘器吸过地毯了。"

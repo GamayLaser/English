@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "7123d2dcbcba0288f3632eff9b1c187c9713538ad5859e7837ee5b97601dec86",
   "duration": 82.521,
-  "content": "EnglishPod.com\nThis sucks.\nI hate buying lingerie.\nOkay, just find something and get out of here.\nAll right, these are fine.\nOh no, don't come over here, don't come over here.\nYou look a little lost.\nCan I help you?\nUm, I'm just having a look around.\nIt's my girlfriend's birthday tomorrow.\nI'm trying to find her something.\nWhile you can't give her granny panties, have you thought about getting her some sleepwear?\nWe've got these lovely silky nighties, or how about some nice panties in a bra set?\nLook, here's a nice satin push-up bra, and you can choose a few different styles of undies to go with it.\nSure, that's fine.\nThis is so awkward.\nWell, what size do I pick?\nWhat size is she?\nWell, do you want a thong?\nSome bikini briefs?\nthis nice pair of lacy boy shorts just pick something and get the hell out of here um I'll go with these two this is more defying I just want to get this over with and she better thank you for this here you are\nsir I'm sure she'll enjoy them finally I'm sorry sir I'm going to have to take a look inside your bag.",
+  "content": "EnglishPod.com\nThis sucks;\nI hate buying lingerie.\nOkay, just find something and get out of here.\nAlright, these are fine.\nOh, no, don't come over here, don't come over here. B:\nYou look a little lost,\ncan I help you?\nUm, I'm just having a look around.\nIt's my girlfriend's birthday tomorrow.\nIm trying to find her something.\nWell, you can't give her granny panties. Have you thought about getting her some sleepwear?\nWe've got these lovely, silky nighties. Or, how about a nice panty-and and-bra set.\nLook, here's a nice satin push-up bra, and you can choose a few different styles of undies to go with it.\nSure that's fine.\nThis is so\nawkward... what ones do I pick?\nWhat size is she?\nWell, do you want a thong,\nsome bikini briefs, maybe\nthis nice pair of lacy boy shorts? Just pick something and get the hell out of here. A: Um, I'll go with these two. This is mortifying; I just want to get this over with. She better thank me for this... Here you are,\nsir. I'm sure she'll enjoy them. Finally! I'm sorry, sir. I'm going to have to take a look inside your bag.",
   "cues": [
     {
       "id": "englishpod-dialogue-0070-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0070-002",
-      "text": "This sucks.",
+      "text": "This sucks;",
       "startSec": 8.92,
       "endSec": 9.8,
       "zh": "真糟糕。"
@@ -40,28 +40,28 @@
     },
     {
       "id": "englishpod-dialogue-0070-005",
-      "text": "All right, these are fine.",
+      "text": "Alright, these are fine.",
       "startSec": 14.48,
       "endSec": 15.5,
       "zh": "好吧，这些还行。"
     },
     {
       "id": "englishpod-dialogue-0070-006",
-      "text": "Oh no, don't come over here, don't come over here.",
+      "text": "Oh, no, don't come over here, don't come over here. B:",
       "startSec": 15.96,
       "endSec": 18.1,
       "zh": "哦不，别过来，别过来。"
     },
     {
       "id": "englishpod-dialogue-0070-007",
-      "text": "You look a little lost.",
+      "text": "You look a little lost,",
       "startSec": 18.46,
       "endSec": 20.24,
       "zh": "你看起来有点迷茫。"
     },
     {
       "id": "englishpod-dialogue-0070-008",
-      "text": "Can I help you?",
+      "text": "can I help you?",
       "startSec": 20.32,
       "endSec": 21.14,
       "zh": "需要帮忙吗？"
@@ -82,21 +82,21 @@
     },
     {
       "id": "englishpod-dialogue-0070-011",
-      "text": "I'm trying to find her something.",
+      "text": "Im trying to find her something.",
       "startSec": 25.9,
       "endSec": 26.98,
       "zh": "我想给她找点东西。"
     },
     {
       "id": "englishpod-dialogue-0070-012",
-      "text": "While you can't give her granny panties, have you thought about getting her some sleepwear?",
+      "text": "Well, you can't give her granny panties. Have you thought about getting her some sleepwear?",
       "startSec": 27.9,
       "endSec": 33.08,
       "zh": "你不能送她大妈内裤，有没有想过给她买件睡衣？"
     },
     {
       "id": "englishpod-dialogue-0070-013",
-      "text": "We've got these lovely silky nighties, or how about some nice panties in a bra set?",
+      "text": "We've got these lovely, silky nighties. Or, how about a nice panty-and and-bra set.",
       "startSec": 33.48,
       "endSec": 38.56,
       "zh": "我们有这些可爱的丝绸睡裙，或者来一套漂亮的内衣套装怎么样？"
@@ -110,21 +110,21 @@
     },
     {
       "id": "englishpod-dialogue-0070-015",
-      "text": "Sure, that's fine.",
+      "text": "Sure that's fine.",
       "startSec": 44.01,
       "endSec": 44.98,
       "zh": "好的，没问题。"
     },
     {
       "id": "englishpod-dialogue-0070-016",
-      "text": "This is so awkward.",
+      "text": "This is so",
       "startSec": 45.8,
       "endSec": 46.96,
       "zh": "这太尴尬了。"
     },
     {
       "id": "englishpod-dialogue-0070-017",
-      "text": "Well, what size do I pick?",
+      "text": "awkward... what ones do I pick?",
       "startSec": 48,
       "endSec": 49.12,
       "zh": "那我该选什么尺码？"
@@ -138,28 +138,28 @@
     },
     {
       "id": "englishpod-dialogue-0070-019",
-      "text": "Well, do you want a thong?",
+      "text": "Well, do you want a thong,",
       "startSec": 50.74,
       "endSec": 52.14,
       "zh": "你想要丁字裤吗？"
     },
     {
       "id": "englishpod-dialogue-0070-020",
-      "text": "Some bikini briefs?",
+      "text": "some bikini briefs, maybe",
       "startSec": 52.52,
       "endSec": 54.31,
       "zh": "还是比基尼内裤？"
     },
     {
       "id": "englishpod-dialogue-0070-021",
-      "text": "this nice pair of lacy boy shorts just pick something and get the hell out of here um I'll go with these two this is more defying I just want to get this over with and she better thank you for this here you are.",
+      "text": "this nice pair of lacy boy shorts? Just pick something and get the hell out of here. A: Um, I'll go with these two. This is mortifying; I just want to get this over with. She better thank me for this... Here you are,",
       "startSec": 54.34,
       "endSec": 66.71,
       "zh": "这条漂亮的蕾丝平角内裤，随便挑一件然后赶紧离开这里。呃，我就拿这两件吧。这太折磨人了，我只想赶紧结束，她最好为此感谢你。给你。"
     },
     {
       "id": "englishpod-dialogue-0070-022",
-      "text": "sir I'm sure she'll enjoy them finally I'm sorry sir I'm going to have to take a look inside your bag.",
+      "text": "sir. I'm sure she'll enjoy them. Finally! I'm sorry, sir. I'm going to have to take a look inside your bag.",
       "startSec": 66.74,
       "endSec": 75.54,
       "zh": "先生，我相信她会喜欢的。最后，对不起先生，我需要检查一下您的包。"

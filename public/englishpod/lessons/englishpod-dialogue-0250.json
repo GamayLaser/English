@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "964f89f4fdea80e1f7573590d56436037dab235aeb95ed13f897659623194e4d",
   "duration": 56.686,
-  "content": "EnglishPod.com\nOkay, Rebecca, now you've given me a good idea of your work and academic background, but what about you as a person?\nHow would you describe your key strengths?\nWell, Mr. Parsons, as I mentioned before, and someone who needs new challenges, I'm really focused and hardworking.\nI think my academic results prove this.\nYes, true.\nBut how about other personal qualities?\nWell, I believe I'm a good team player.\nbut I can also work well independently.\nI'm very enthusiastic and, well, I hope my colleagues would agree I'm fun to work with.\nWhat would you say is your most positive quality?\nHmm, that's a tough question.\nBut I would have to say my passion.\nI'm really passionate about journalism and passionate about my career.",
+  "content": "EnglishPod.com\nOkay Rebecca. Now you've given me a good idea of your work and academic background, but what about you as a person?\nHow would you describe your key strengths?\nWell Mr. Parsons, as I mentioned before I'm someone who needs new challenges. I'm really focused and hard hard-working.\nI think my academic results prove this. Mr. Parsons:\nYes, true,\nBut how about other personal qualities?\nWell I believe I'm a good team-player,\nbut I can also work well independently.\nI'm very enthusiastic and, well I hope my colleagues would agree, I'm fun to work with. Mr. Parsons:\nWhat would you say is your most positive quality?\nHmmmmm, that's a tough question.\nBut I would have to say my passion.\nI'm really passionate about journalism and passionate about my career.",
   "cues": [
     {
       "id": "englishpod-dialogue-0250-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0250-002",
-      "text": "Okay, Rebecca, now you've given me a good idea of your work and academic background, but what about you as a person?",
+      "text": "Okay Rebecca. Now you've given me a good idea of your work and academic background, but what about you as a person?",
       "startSec": 5.11,
       "endSec": 12.11,
       "zh": "好的，丽贝卡，现在你已经让我对你的工作和学术背景有了很好的了解，但你个人方面呢？"
@@ -33,21 +33,21 @@
     },
     {
       "id": "englishpod-dialogue-0250-004",
-      "text": "Well, Mr. Parsons, as I mentioned before, and someone who needs new challenges, I'm really focused and hardworking.",
+      "text": "Well Mr. Parsons, as I mentioned before I'm someone who needs new challenges. I'm really focused and hard hard-working.",
       "startSec": 15.03,
       "endSec": 21.43,
       "zh": "嗯，帕森斯先生，正如我之前提到的，我是一个需要新挑战的人，我真的很专注、很努力。"
     },
     {
       "id": "englishpod-dialogue-0250-005",
-      "text": "I think my academic results prove this.",
+      "text": "I think my academic results prove this. Mr. Parsons:",
       "startSec": 21.75,
       "endSec": 23.83,
       "zh": "我认为我的学业成绩证明了这一点。"
     },
     {
       "id": "englishpod-dialogue-0250-006",
-      "text": "Yes, true.",
+      "text": "Yes, true,",
       "startSec": 24.29,
       "endSec": 25.53,
       "zh": "是的，没错。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0250-008",
-      "text": "Well, I believe I'm a good team player.",
+      "text": "Well I believe I'm a good team-player,",
       "startSec": 28.27,
       "endSec": 30.23,
       "zh": "嗯，我相信我是一个很好的团队合作者。"
@@ -75,7 +75,7 @@
     },
     {
       "id": "englishpod-dialogue-0250-010",
-      "text": "I'm very enthusiastic and, well, I hope my colleagues would agree I'm fun to work with.",
+      "text": "I'm very enthusiastic and, well I hope my colleagues would agree, I'm fun to work with. Mr. Parsons:",
       "startSec": 32.95,
       "endSec": 38.17,
       "zh": "我非常热情，而且，嗯，我希望我的同事会同意和我一起工作很有趣。"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0250-012",
-      "text": "Hmm, that's a tough question.",
+      "text": "Hmmmmm, that's a tough question.",
       "startSec": 43.28,
       "endSec": 45.54,
       "zh": "嗯，这是个很难回答的问题。"

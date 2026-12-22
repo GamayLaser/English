@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "1b6d5c5b2f2120222a63199e025e58702f7ce591bb25eb91e6f9f69ae610f7c5",
   "duration": 95.451,
-  "content": "Next,\nplease.\nMay I help you, sir?\nHello, yes.\nI'd like to open a bank account.\nCertainly.\nI can help you with that.\nWhat type of account would you like to open?\nA checking or a saving account?\nWhat features do they offer?\nWell, if you just take a look here, see.\nWith our checking account, you can have unlimited daily transactions for a small monthly fee.\nAnd our savings account has a higher interest rate.\nbut you must carry a minimum balance of $10,000.\nI see.\nWell, I think I'm more interested in a checking account.\nI'd like to have easy access to my money.\nAll right, then.\nWith this checking account, you'll be issued a debit card and a checkbook.\nWill you require overdraft protection?\nThere is an extra fee for that.\nNo, that won't be necessary.\nIn that case, I'll get you to fill out this paperwork.\nI'll need your social insurance number and two pieces of government ID.\nIf\nyou could just sign here, and here, and here, we'll be all set.\nWould you like to make a deposit today?\nYes, I'd like to deposit 1 BILLION DOLLARS!\n1 BILLION DOLLARS!",
+  "content": "Next,\nplease.\nMay I help you, sir?\nHello, yes,\nI'd like to open a bank account.\nCertainly,\nI can can help you with that.\nWhat type of account would you like to open?\nA chequing or a savings account? What\nWhat features do they offer?\nWell, if you just take a look here, see,\nwith our chequing account, you can have unlimited daily transactions for a small monthly fee,\nand our savings account has a higher interest rate,\nbut you must carry a minimum balance of $ 10,000 dollars.\nI see,\nwell, I think I'm more interested in a chequing account;\nI like to have easy access to my money.\nAlright, then,\nwith this chequing account you'll be issued a debit card and a cheque book.\nWill you require overdraft protection?\nThere is an extra fee for that.\nNo, that won't be necessary.\nIn that case, I'll get you to fill out this paperwork;\nI'll need your social insurance number, and two pieces of government ID.\nIf\nyou could just sign here, and here, and here; we'll be all set.\nWould you like to make a deposit today?\nYes, I'd like to deposit one billion dollars.\n1 BILLION DOLLARS!",
   "cues": [
     {
       "id": "englishpod-dialogue-0032-001",
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0032-004",
-      "text": "Hello, yes.",
+      "text": "Hello, yes,",
       "startSec": 11.98,
       "endSec": 13.23,
       "zh": "你好，是的。"
@@ -47,14 +47,14 @@
     },
     {
       "id": "englishpod-dialogue-0032-006",
-      "text": "Certainly.",
+      "text": "Certainly,",
       "startSec": 15.66,
       "endSec": 16.32,
       "zh": "当然可以。"
     },
     {
       "id": "englishpod-dialogue-0032-007",
-      "text": "I can help you with that.",
+      "text": "I can can help you with that.",
       "startSec": 16.8,
       "endSec": 17.74,
       "zh": "我可以帮您办理。"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0032-009",
-      "text": "A checking or a saving account?",
+      "text": "A chequing or a savings account? What",
       "startSec": 20.36,
       "endSec": 21.78,
       "zh": "支票账户还是储蓄账户？"
@@ -82,63 +82,63 @@
     },
     {
       "id": "englishpod-dialogue-0032-011",
-      "text": "Well, if you just take a look here, see.",
+      "text": "Well, if you just take a look here, see,",
       "startSec": 23.7,
       "endSec": 25.74,
       "zh": "您看一下这里。"
     },
     {
       "id": "englishpod-dialogue-0032-012",
-      "text": "With our checking account, you can have unlimited daily transactions for a small monthly fee.",
+      "text": "with our chequing account, you can have unlimited daily transactions for a small monthly fee,",
       "startSec": 26.22,
       "endSec": 30.64,
       "zh": "我们的支票账户每月只需少量费用，就可以享受不限次数的每日交易。"
     },
     {
       "id": "englishpod-dialogue-0032-013",
-      "text": "And our savings account has a higher interest rate.",
+      "text": "and our savings account has a higher interest rate,",
       "startSec": 31.08,
       "endSec": 33.58,
       "zh": "而我们的储蓄账户利率更高，"
     },
     {
       "id": "englishpod-dialogue-0032-014",
-      "text": "but you must carry a minimum balance of $10,000.",
+      "text": "but you must carry a minimum balance of $ 10,000 dollars.",
       "startSec": 33.88,
       "endSec": 37.0,
       "zh": "但您必须保持最低余额一万美元。"
     },
     {
       "id": "englishpod-dialogue-0032-015",
-      "text": "I see.",
+      "text": "I see,",
       "startSec": 37.48,
       "endSec": 38.08,
       "zh": "我明白了。"
     },
     {
       "id": "englishpod-dialogue-0032-016",
-      "text": "Well, I think I'm more interested in a checking account.",
+      "text": "well, I think I'm more interested in a chequing account;",
       "startSec": 38.34,
       "endSec": 41.3,
       "zh": "嗯，我想我对支票账户更感兴趣。"
     },
     {
       "id": "englishpod-dialogue-0032-017",
-      "text": "I'd like to have easy access to my money.",
+      "text": "I like to have easy access to my money.",
       "startSec": 41.82,
       "endSec": 43.72,
       "zh": "我希望可以方便地使用我的钱。"
     },
     {
       "id": "englishpod-dialogue-0032-018",
-      "text": "All right, then.",
+      "text": "Alright, then,",
       "startSec": 44.86,
       "endSec": 45.56,
       "zh": "好的，那么。"
     },
     {
       "id": "englishpod-dialogue-0032-019",
-      "text": "With this checking account, you'll be issued a debit card and a checkbook.",
+      "text": "with this chequing account you'll be issued a debit card and a cheque book.",
       "startSec": 45.68,
       "endSec": 49.4,
       "zh": "开这个支票账户，您会得到一张借记卡和一本支票簿。"
@@ -166,14 +166,14 @@
     },
     {
       "id": "englishpod-dialogue-0032-023",
-      "text": "In that case, I'll get you to fill out this paperwork.",
+      "text": "In that case, I'll get you to fill out this paperwork;",
       "startSec": 56.74,
       "endSec": 59.56,
       "zh": "这样的话，我让您填一下这些表格。"
     },
     {
       "id": "englishpod-dialogue-0032-024",
-      "text": "I'll need your social insurance number and two pieces of government ID.",
+      "text": "I'll need your social insurance number, and two pieces of government ID.",
       "startSec": 59.82,
       "endSec": 62.96,
       "zh": "我需要您的社会保险号码和两种政府签发的身份证件。"
@@ -187,7 +187,7 @@
     },
     {
       "id": "englishpod-dialogue-0032-026",
-      "text": "you could just sign here, and here, and here, we'll be all set.",
+      "text": "you could just sign here, and here, and here; we'll be all set.",
       "startSec": 68.42,
       "endSec": 73.24,
       "zh": "您能在这里、这里和这里签个名，我们就都办好了。"
@@ -201,7 +201,7 @@
     },
     {
       "id": "englishpod-dialogue-0032-028",
-      "text": "Yes, I'd like to deposit 1 BILLION DOLLARS!",
+      "text": "Yes, I'd like to deposit one billion dollars.",
       "startSec": 76.3,
       "endSec": 79.36,
       "zh": "是的，我想存十亿美元！"

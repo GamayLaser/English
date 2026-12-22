@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "b6b716d6cc13f5b44b8d6370c5d5b38f6a858481d41084a4ff7c9af1bc9ad300",
   "duration": 59.82,
-  "content": "Do\nyou two have any plans for the evening?\nWe were thinking of checking out a restaurant in the neighborhood.\nDo you have any suggestions?\nI know this really nice Italian place.\nThe food is fantastic and the decor is beautiful.\nI'd recommend giving it a try.\nActually, I'm not all that crazy about Italian food.\nI'm in the mood for something a bit lighter.\nIn that case, I know a great little bistro.\nThey make a really tasty seafood platter.\nThe fish is outstanding.\nIt sounds fantastic, but I'm allergic to seafood, so...\nOkay, well, let me think.\nOh,\nI know this great little place.\nIt's just a hole in the wall, but they do the most amazing sandwiches.\nYou gotta give them a try.\nElla, you took me there last time I visited, and I got food poisoning, remember?",
+  "content": "Do\nyou two have any plans for the evening?\nWe were thinking of checking out a restaurant in the neigbourhood.\nDo you have any suggestions?\nI know this really nice Italian place.\nThe food is fantastic, and the d′ecor is beautiful.\nI'd recommend giving it a try.\nActually, I'm not all that crazy about Italian food;\nI'm in the mood for something a bit lighter.\nIn that case, I know a great little bistro.\nThey make a really tasty seafood platter;\nthe fish is outstanding.\nIt sounds fantastic, but I'm allergic to seafood, so...\nOkay, well, let me think...\nOh,\nI know this great little place.\nIt's just a hole in the wall, but they do the most amazing sandwiches.\nYou gotta give them a try.\nElla, you took me there last time I visited, and I got food poisoning, remember?",
   "cues": [
     {
       "id": "englishpod-dialogue-0024-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0024-003",
-      "text": "We were thinking of checking out a restaurant in the neighborhood.",
+      "text": "We were thinking of checking out a restaurant in the neigbourhood.",
       "startSec": 9.4,
       "endSec": 12.22,
       "zh": "我们正想看看附近的一家餐厅。"
@@ -47,7 +47,7 @@
     },
     {
       "id": "englishpod-dialogue-0024-006",
-      "text": "The food is fantastic and the decor is beautiful.",
+      "text": "The food is fantastic, and the d′ecor is beautiful.",
       "startSec": 16.14,
       "endSec": 19.06,
       "zh": "食物很棒，装潢也很漂亮。"
@@ -61,7 +61,7 @@
     },
     {
       "id": "englishpod-dialogue-0024-008",
-      "text": "Actually, I'm not all that crazy about Italian food.",
+      "text": "Actually, I'm not all that crazy about Italian food;",
       "startSec": 21.42,
       "endSec": 24.34,
       "zh": "其实，我对意大利菜没那么感兴趣。"
@@ -82,14 +82,14 @@
     },
     {
       "id": "englishpod-dialogue-0024-011",
-      "text": "They make a really tasty seafood platter.",
+      "text": "They make a really tasty seafood platter;",
       "startSec": 29.54,
       "endSec": 31.62,
       "zh": "他们做的海鲜拼盘非常好吃。"
     },
     {
       "id": "englishpod-dialogue-0024-012",
-      "text": "The fish is outstanding.",
+      "text": "the fish is outstanding.",
       "startSec": 31.9,
       "endSec": 33.19,
       "zh": "鱼特别棒。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0024-014",
-      "text": "Okay, well, let me think.",
+      "text": "Okay, well, let me think...",
       "startSec": 38.12,
       "endSec": 40.16,
       "zh": "好吧，让我想想。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "0189f2e099dae5820c3788f40f7c7521656603758065e31f8df09e098ed29093",
   "duration": 80.692,
-  "content": "EnglishPod.com.\nLike every other citizen, I wish the new president and all who will labor with him Godspeed.\nI pray that the coming years will be blessed with peace and prosperity for all.\nOur people expect their president and the congress to find essential agreement on questions of great importance, the wise resolution of which will better shape the future of our great nation.\nMy own relations with congress began on a remote and tenuous basis when, long ago a member of the Senate appointed me to West Point.\nI then had the pleasure of building more intimate relationships with Congress during the war and the immediate post-war period.\nFinally we have progressed to the mutually interdependent relationship we've had during these past eight years.",
+  "content": "EnglishPod.com.\nLike every other citizen, I wish the new President, and all who will labor with him, Godspeed.\nI pray that the coming years will be blessed with peace and prosperity for all.\nOur people expect their President and the Congress to find essential agreement on questions of great importance, the wise resolution of which will better shape the future of our great nation.\nMy own relations with Congress began on a remote and tenuous basis when, long ago, a member of the Senate appointed me to West Point.\nI then had the pleasure of building more intimate relationship with Congress during the war and immediate post-war period.\nFinally, we have progressed to the mutually interdependent relationship we've had during these past eight years.",
   "cues": [
     {
       "id": "englishpod-dialogue-0121-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0121-002",
-      "text": "Like every other citizen, I wish the new president and all who will labor with him Godspeed.",
+      "text": "Like every other citizen, I wish the new President, and all who will labor with him, Godspeed.",
       "startSec": 29.96,
       "endSec": 35.16,
       "zh": "像每一位公民一样，我祝愿新总统以及所有将与他共事的人一帆风顺。"
@@ -33,28 +33,28 @@
     },
     {
       "id": "englishpod-dialogue-0121-004",
-      "text": "Our people expect their president and the congress to find essential agreement on questions of great importance, the wise resolution of which will better shape the future of our great nation.",
+      "text": "Our people expect their President and the Congress to find essential agreement on questions of great importance, the wise resolution of which will better shape the future of our great nation.",
       "startSec": 41.98,
       "endSec": 52.32,
       "zh": "我们的人民期望总统和国会在重大问题上达成基本共识，这些问题的明智解决将更好地塑造我们伟大国家的未来。"
     },
     {
       "id": "englishpod-dialogue-0121-005",
-      "text": "My own relations with congress began on a remote and tenuous basis when, long ago a member of the Senate appointed me to West Point.",
+      "text": "My own relations with Congress began on a remote and tenuous basis when, long ago, a member of the Senate appointed me to West Point.",
       "startSec": 53.3,
       "endSec": 61.78,
       "zh": "我与国会的关系始于一种遥远而脆弱的基础，那是很久以前，一位参议员任命我去西点军校。"
     },
     {
       "id": "englishpod-dialogue-0121-006",
-      "text": "I then had the pleasure of building more intimate relationships with Congress during the war and the immediate post-war period.",
+      "text": "I then had the pleasure of building more intimate relationship with Congress during the war and immediate post-war period.",
       "startSec": 62.78,
       "endSec": 68.8,
       "zh": "随后，在战争期间和战后初期，我有幸与国会建立了更密切的关系。"
     },
     {
       "id": "englishpod-dialogue-0121-007",
-      "text": "Finally we have progressed to the mutually interdependent relationship we've had during these past eight years.",
+      "text": "Finally, we have progressed to the mutually interdependent relationship we've had during these past eight years.",
       "startSec": 69.7,
       "endSec": 75.58,
       "zh": "最终，我们发展到了过去八年来这种相互依存的关系。"

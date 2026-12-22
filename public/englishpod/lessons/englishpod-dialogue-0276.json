@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "084a0bdc8276f278ce55cb8bcc68603ee000724558f5259216f9032e4c6e77ff",
   "duration": 45.061,
-  "content": "EnglishPod.com\nTellCo Mobile, how can I help you?\nYes, I'd like to activate my voicemail service, please.\nCertainly, sir.\nWe currently have a special promotion where we include voicemail services, call waiting, and also three-way calling.\nSure, that sounds great.\nAre there any other fees?\nNot at all.\nNo hidden fees or surcharges.\nIt is a flat monthly rate.\nI\nalso wanted to know if there's any call forwarding service.\nI am usually out of town and would like my calls to be forwarded to a local number.\nYes, of course.\nWe can activate all these services in about an hour.",
+  "content": "EnglishPod.com\nTelco Mobile, how can I help you?\nYes, I'd like to activate my voice mail service please.\nCertainly sir,\nwe currently have a special promotion where we include voice mail services, call waiting and also three way calling.\nSure that sounds great!\nAre there any other fees? A:\nNot at all.\nNo hidden fees or surcharges,\nit is a flat monthly rate. Perfect.\nI\nalso wanted to know if there is any call forwarding service?\nI am usually out of town and would like my calls to be forwarded to a local number.\nYes of course.\nWe can activate all these services in about an hour.",
   "cues": [
     {
       "id": "englishpod-dialogue-0276-001",
@@ -19,42 +19,42 @@
     },
     {
       "id": "englishpod-dialogue-0276-002",
-      "text": "TellCo Mobile, how can I help you?",
+      "text": "Telco Mobile, how can I help you?",
       "startSec": 5.79,
       "endSec": 8.21,
       "zh": "TellCo 移动，有什么可以帮您？"
     },
     {
       "id": "englishpod-dialogue-0276-003",
-      "text": "Yes, I'd like to activate my voicemail service, please.",
+      "text": "Yes, I'd like to activate my voice mail service please.",
       "startSec": 8.49,
       "endSec": 11.57,
       "zh": "是的，我想开通语音信箱服务。"
     },
     {
       "id": "englishpod-dialogue-0276-004",
-      "text": "Certainly, sir.",
+      "text": "Certainly sir,",
       "startSec": 11.71,
       "endSec": 12.63,
       "zh": "当然可以，先生。"
     },
     {
       "id": "englishpod-dialogue-0276-005",
-      "text": "We currently have a special promotion where we include voicemail services, call waiting, and also three-way calling.",
+      "text": "we currently have a special promotion where we include voice mail services, call waiting and also three way calling.",
       "startSec": 12.99,
       "endSec": 18.85,
       "zh": "我们现在有一个特别促销活动，包含语音信箱、呼叫等待和三方通话。"
     },
     {
       "id": "englishpod-dialogue-0276-006",
-      "text": "Sure, that sounds great.",
+      "text": "Sure that sounds great!",
       "startSec": 19.23,
       "endSec": 20.43,
       "zh": "好的，听起来不错。"
     },
     {
       "id": "englishpod-dialogue-0276-007",
-      "text": "Are there any other fees?",
+      "text": "Are there any other fees? A:",
       "startSec": 20.65,
       "endSec": 21.73,
       "zh": "还有其他费用吗？"
@@ -68,14 +68,14 @@
     },
     {
       "id": "englishpod-dialogue-0276-009",
-      "text": "No hidden fees or surcharges.",
+      "text": "No hidden fees or surcharges,",
       "startSec": 22.89,
       "endSec": 24.54,
       "zh": "没有隐藏费用或附加费。"
     },
     {
       "id": "englishpod-dialogue-0276-010",
-      "text": "It is a flat monthly rate.",
+      "text": "it is a flat monthly rate. Perfect.",
       "startSec": 24.57,
       "endSec": 26.09,
       "zh": "是固定的月费。"
@@ -89,7 +89,7 @@
     },
     {
       "id": "englishpod-dialogue-0276-012",
-      "text": "also wanted to know if there's any call forwarding service.",
+      "text": "also wanted to know if there is any call forwarding service?",
       "startSec": 27.43,
       "endSec": 30.43,
       "zh": "还想知道有没有呼叫转移服务。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0276-014",
-      "text": "Yes, of course.",
+      "text": "Yes of course.",
       "startSec": 35.82,
       "endSec": 36.62,
       "zh": "当然可以。"

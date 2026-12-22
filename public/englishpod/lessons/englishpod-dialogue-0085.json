@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "bdf70989a494edbde835b578b601914d07b9212ae1d2b9cae799fbfb82be305e",
   "duration": 79.987,
-  "content": "EnglishPod.com\nIt's time to play ball!\nRoger Vargas is up at bat.\nPitcher winds up and strike one.\nVery nice curve ball by the pitcher.\nThe catcher gives him the sign.\nHe winds up.\nAnd Vargas gets a line drive!\nThe players are scrambling to get the ball.\nVargas gets to first base and he's still going.\nThe outfielder throws it to second.\nVargas slides.\nHe's safe.\nGreat play.\nWe have a runner-on-third and up at bat is Brian Okami.\nThere's the pitch.\nHe hits it.\nIt's going, going.\nThat ball is gone.\nHome run by Okami.\nThat puts this team ahead by two as we are at the bottom of the fifth inning here at Richie Stadium.",
+  "content": "EnglishPod.com\nIt's time to play ball!\nRoger Vargas is up at bat. The\npitcher winds up and strike one! A\nvery nice curve ball by the pitcher.\nThe catcher gives him the sign,\nhe winds up\nand Vargas gets a line drive!\nThe players are scrambling to get the ball.\nVargas gets to first base and he's still going!\nThe outfielder throws it to second!\nVargas slides!\nHe's safe!\nGreat play!\nWe have a runner on third and up at bat is Brian Okami!\nThere's the pitch,\nhe hits it!\nIt's going, going,\nthat ball is gone!\nHome run by Okami!\nThat puts this team ahead by two as we are at the bottom of the fifth inning here at Richie Stadium!",
   "cues": [
     {
       "id": "englishpod-dialogue-0085-001",
@@ -26,42 +26,42 @@
     },
     {
       "id": "englishpod-dialogue-0085-003",
-      "text": "Roger Vargas is up at bat.",
+      "text": "Roger Vargas is up at bat. The",
       "startSec": 32.66,
       "endSec": 34.72,
       "zh": "罗杰·瓦加斯上场击球。"
     },
     {
       "id": "englishpod-dialogue-0085-004",
-      "text": "Pitcher winds up and strike one.",
+      "text": "pitcher winds up and strike one! A",
       "startSec": 35.1,
       "endSec": 37.4,
       "zh": "投手挥臂投球，一好球。"
     },
     {
       "id": "englishpod-dialogue-0085-005",
-      "text": "Very nice curve ball by the pitcher.",
+      "text": "very nice curve ball by the pitcher.",
       "startSec": 37.6,
       "endSec": 39.22,
       "zh": "投手投了一个非常漂亮的曲线球。"
     },
     {
       "id": "englishpod-dialogue-0085-006",
-      "text": "The catcher gives him the sign.",
+      "text": "The catcher gives him the sign,",
       "startSec": 39.68,
       "endSec": 40.84,
       "zh": "捕手给他打暗号。"
     },
     {
       "id": "englishpod-dialogue-0085-007",
-      "text": "He winds up.",
+      "text": "he winds up",
       "startSec": 41.3,
       "endSec": 42.0,
       "zh": "他挥臂准备投球。"
     },
     {
       "id": "englishpod-dialogue-0085-008",
-      "text": "And Vargas gets a line drive!",
+      "text": "and Vargas gets a line drive!",
       "startSec": 43.02,
       "endSec": 45.06,
       "zh": "瓦加斯打出了一记平直球！"
@@ -75,84 +75,84 @@
     },
     {
       "id": "englishpod-dialogue-0085-010",
-      "text": "Vargas gets to first base and he's still going.",
+      "text": "Vargas gets to first base and he's still going!",
       "startSec": 48.5,
       "endSec": 51.16,
       "zh": "瓦加斯跑到一垒，还在继续跑。"
     },
     {
       "id": "englishpod-dialogue-0085-011",
-      "text": "The outfielder throws it to second.",
+      "text": "The outfielder throws it to second!",
       "startSec": 51.54,
       "endSec": 53.14,
       "zh": "外野手把球扔向二垒。"
     },
     {
       "id": "englishpod-dialogue-0085-012",
-      "text": "Vargas slides.",
+      "text": "Vargas slides!",
       "startSec": 53.58,
       "endSec": 54.48,
       "zh": "瓦加斯滑垒。"
     },
     {
       "id": "englishpod-dialogue-0085-013",
-      "text": "He's safe.",
+      "text": "He's safe!",
       "startSec": 55.0,
       "endSec": 55.6,
       "zh": "他安全上垒。"
     },
     {
       "id": "englishpod-dialogue-0085-014",
-      "text": "Great play.",
+      "text": "Great play!",
       "startSec": 55.78,
       "endSec": 56.59,
       "zh": "漂亮的攻防。"
     },
     {
       "id": "englishpod-dialogue-0085-015",
-      "text": "We have a runner-on-third and up at bat is Brian Okami.",
+      "text": "We have a runner on third and up at bat is Brian Okami!",
       "startSec": 56.62,
       "endSec": 60.86,
       "zh": "我们有一名跑者在三垒，接下来上场击球的是布莱恩·奥卡米。"
     },
     {
       "id": "englishpod-dialogue-0085-016",
-      "text": "There's the pitch.",
+      "text": "There's the pitch,",
       "startSec": 61.46,
       "endSec": 62.18,
       "zh": "投球来了。"
     },
     {
       "id": "englishpod-dialogue-0085-017",
-      "text": "He hits it.",
+      "text": "he hits it!",
       "startSec": 62.52,
       "endSec": 63.3,
       "zh": "他击中了球。"
     },
     {
       "id": "englishpod-dialogue-0085-018",
-      "text": "It's going, going.",
+      "text": "It's going, going,",
       "startSec": 63.64,
       "endSec": 64.7,
       "zh": "球飞啊，飞啊。"
     },
     {
       "id": "englishpod-dialogue-0085-019",
-      "text": "That ball is gone.",
+      "text": "that ball is gone!",
       "startSec": 65.22,
       "endSec": 66.66,
       "zh": "球不见了。"
     },
     {
       "id": "englishpod-dialogue-0085-020",
-      "text": "Home run by Okami.",
+      "text": "Home run by Okami!",
       "startSec": 66.98,
       "endSec": 68.64,
       "zh": "奥卡米打出了本垒打。"
     },
     {
       "id": "englishpod-dialogue-0085-021",
-      "text": "That puts this team ahead by two as we are at the bottom of the fifth inning here at Richie Stadium.",
+      "text": "That puts this team ahead by two as we are at the bottom of the fifth inning here at Richie Stadium!",
       "startSec": 69.32,
       "endSec": 74.24,
       "zh": "在里奇体育场，第五局下半，这支球队领先两分。"

@@ -8,67 +8,67 @@
   "kind": "dg",
   "pdfSha256": "53e93e73ad963484940381925a7ea5fc50ef963038235c2eb41d8a6862d2f9ae",
   "duration": 96.705,
-  "content": "Your Honor, ladies and gentlemen of the jury,\nmy client Robert Malone has been accused of a crime he did not commit.\nThe prosecution has accused my client of being a pickpocket.\nI know we have heard the testimony of many people here today.\nPeople who claimed the defendant, my client, stole their wallets.\nI feel sorry for these victims.\nI really do.\nbut my client is innocent.\nLet's look at the facts.\nNumber one,\nthese so-called witnesses did not actually see the defendant steal anything.\nNumber two, when the police stopped him he did not have any of the stolen wallets.\nThere is no evidence.\nTherefore, ladies and gentlemen of the jury, I ask you to think carefully before giving your verdict.\nLook at the facts.\nLook at the evidence.\nMy client is innocent.\nLadies and gentlemen of the jury, have you reached a verdict?\nYes, Your Honor.\nOur verdict is not guilty.\nThank you so much.\nYou were great.\nThank you for all your hard work.\nYou're welcome, Robert.\nI knew you were innocent, so my job was easy.\nTake care of yourself, okay?\nThanks once again.\nHey, where's my wallet?\nLet's do it.",
+  "content": "Your honor, ladies and gentlemen of the jury,\nMy client, Robert Malone, has been accused of a crime he did not commit.\nThe prosecution has accused my client of being a pickpocket!\nI know we have heard the testimony of many people here today,....\nPeople who claim the defendant, my client, stole their wallets.\nI feel sorry for these victims,\nI really do.........\nBut my client is innocent!\nLet's look at the facts...\nNumber one,\nThese 'so-called' witnesses did not actually see the defendant steal anything..........\nTwo: When the police stopped him, he did not have any of the stolen wallets.\nThere is no evidence.\nTherefore, Ladies and Gentlemen of the jury, I ask you to think carefully before giving your verdict.\nLook at the facts.\nLook at the evidence.\nMy client is innocent!\nLadies and Gentlemen of the jury, have you reached a verdict? Jury member:\nYes, your honor.\nOur verdict is...... not guilty!\nThank you so much!\nYou were great!\nThank you for all your hard work!\nYou're welcome Robert!\nI knew you were innocent so my job was easy.\nTake care of yourself, okay?\nThanks once again...\nHey! Where's my wallet?\nLet's do it.",
   "cues": [
     {
       "id": "englishpod-dialogue-0204-001",
-      "text": "Your Honor, ladies and gentlemen of the jury,.",
+      "text": "Your honor, ladies and gentlemen of the jury,",
       "startSec": 5.22,
       "endSec": 8.8,
       "zh": "法官大人，陪审团的各位女士们、先生们，"
     },
     {
       "id": "englishpod-dialogue-0204-002",
-      "text": "my client Robert Malone has been accused of a crime he did not commit.",
+      "text": "My client, Robert Malone, has been accused of a crime he did not commit.",
       "startSec": 9.38,
       "endSec": 13.7,
       "zh": "我的当事人罗伯特·马龙被指控犯有一项他并未犯下的罪行。"
     },
     {
       "id": "englishpod-dialogue-0204-003",
-      "text": "The prosecution has accused my client of being a pickpocket.",
+      "text": "The prosecution has accused my client of being a pickpocket!",
       "startSec": 14.22,
       "endSec": 17.3,
       "zh": "控方指控我的当事人是一名扒手。"
     },
     {
       "id": "englishpod-dialogue-0204-004",
-      "text": "I know we have heard the testimony of many people here today.",
+      "text": "I know we have heard the testimony of many people here today,....",
       "startSec": 17.76,
       "endSec": 21.2,
       "zh": "我知道今天我们已经在这里听取了许多人的证词。"
     },
     {
       "id": "englishpod-dialogue-0204-005",
-      "text": "People who claimed the defendant, my client, stole their wallets.",
+      "text": "People who claim the defendant, my client, stole their wallets.",
       "startSec": 21.72,
       "endSec": 25.26,
       "zh": "这些人声称被告，也就是我的当事人，偷了他们的钱包。"
     },
     {
       "id": "englishpod-dialogue-0204-006",
-      "text": "I feel sorry for these victims.",
+      "text": "I feel sorry for these victims,",
       "startSec": 25.6,
       "endSec": 27.52,
       "zh": "我为这些受害者感到难过。"
     },
     {
       "id": "englishpod-dialogue-0204-007",
-      "text": "I really do.",
+      "text": "I really do.........",
       "startSec": 27.86,
       "endSec": 28.71,
       "zh": "我真的感到难过。"
     },
     {
       "id": "englishpod-dialogue-0204-008",
-      "text": "but my client is innocent.",
+      "text": "But my client is innocent!",
       "startSec": 28.74,
       "endSec": 31.38,
       "zh": "但我的当事人是无辜的。"
     },
     {
       "id": "englishpod-dialogue-0204-009",
-      "text": "Let's look at the facts.",
+      "text": "Let's look at the facts...",
       "startSec": 33.42,
       "endSec": 34.88,
       "zh": "让我们来看看事实。"
@@ -82,14 +82,14 @@
     },
     {
       "id": "englishpod-dialogue-0204-011",
-      "text": "these so-called witnesses did not actually see the defendant steal anything.",
+      "text": "These 'so-called' witnesses did not actually see the defendant steal anything..........",
       "startSec": 36.76,
       "endSec": 43.12,
       "zh": "这些所谓的目击者实际上并没有看到被告偷任何东西。"
     },
     {
       "id": "englishpod-dialogue-0204-012",
-      "text": "Number two, when the police stopped him he did not have any of the stolen wallets.",
+      "text": "Two: When the police stopped him, he did not have any of the stolen wallets.",
       "startSec": 43.78,
       "endSec": 48.74,
       "zh": "第二，当警察拦住他时，他身上并没有任何被偷的钱包。"
@@ -103,7 +103,7 @@
     },
     {
       "id": "englishpod-dialogue-0204-014",
-      "text": "Therefore, ladies and gentlemen of the jury, I ask you to think carefully before giving your verdict.",
+      "text": "Therefore, Ladies and Gentlemen of the jury, I ask you to think carefully before giving your verdict.",
       "startSec": 52.88,
       "endSec": 58.1,
       "zh": "因此，陪审团的各位女士们、先生们，我请你们在做出裁决之前仔细思考。"
@@ -124,63 +124,63 @@
     },
     {
       "id": "englishpod-dialogue-0204-017",
-      "text": "My client is innocent.",
+      "text": "My client is innocent!",
       "startSec": 62.2,
       "endSec": 64.6,
       "zh": "我的当事人是无辜的。"
     },
     {
       "id": "englishpod-dialogue-0204-018",
-      "text": "Ladies and gentlemen of the jury, have you reached a verdict?",
+      "text": "Ladies and Gentlemen of the jury, have you reached a verdict? Jury member:",
       "startSec": 66.72,
       "endSec": 69.76,
       "zh": "陪审团的各位女士们、先生们，你们达成裁决了吗？"
     },
     {
       "id": "englishpod-dialogue-0204-019",
-      "text": "Yes, Your Honor.",
+      "text": "Yes, your honor.",
       "startSec": 70.4,
       "endSec": 71.3,
       "zh": "是的，法官大人。"
     },
     {
       "id": "englishpod-dialogue-0204-020",
-      "text": "Our verdict is not guilty.",
+      "text": "Our verdict is...... not guilty!",
       "startSec": 71.76,
       "endSec": 73.64,
       "zh": "我们的裁决是无罪。"
     },
     {
       "id": "englishpod-dialogue-0204-021",
-      "text": "Thank you so much.",
+      "text": "Thank you so much!",
       "startSec": 74.92,
       "endSec": 76.6,
       "zh": "非常感谢。"
     },
     {
       "id": "englishpod-dialogue-0204-022",
-      "text": "You were great.",
+      "text": "You were great!",
       "startSec": 76.82,
       "endSec": 77.46,
       "zh": "你太棒了。"
     },
     {
       "id": "englishpod-dialogue-0204-023",
-      "text": "Thank you for all your hard work.",
+      "text": "Thank you for all your hard work!",
       "startSec": 77.94,
       "endSec": 79.5,
       "zh": "感谢你的辛勤工作。"
     },
     {
       "id": "englishpod-dialogue-0204-024",
-      "text": "You're welcome, Robert.",
+      "text": "You're welcome Robert!",
       "startSec": 80.14,
       "endSec": 81.18,
       "zh": "不客气，罗伯特。"
     },
     {
       "id": "englishpod-dialogue-0204-025",
-      "text": "I knew you were innocent, so my job was easy.",
+      "text": "I knew you were innocent so my job was easy.",
       "startSec": 81.42,
       "endSec": 83.74,
       "zh": "我知道你是无辜的，所以我的工作很轻松。"
@@ -194,14 +194,14 @@
     },
     {
       "id": "englishpod-dialogue-0204-027",
-      "text": "Thanks once again.",
+      "text": "Thanks once again...",
       "startSec": 85.68,
       "endSec": 87,
       "zh": "再次感谢。"
     },
     {
       "id": "englishpod-dialogue-0204-028",
-      "text": "Hey, where's my wallet?",
+      "text": "Hey! Where's my wallet?",
       "startSec": 90.36,
       "endSec": 92.19,
       "zh": "嘿，我的钱包呢？"

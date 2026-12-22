@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "f33256755adbc1b2bf2faec5cb8bbd509b0e000bb1a7bb08dc1dd16329cbe2b6",
   "duration": 41.221,
-  "content": "EnglishPod.com.\nWelcome to Owls Bakery!\nWhat can I get you?\nHi, let me get a dozen croissants, four blueberry muffins, and a loaf of sourdough bread.\nSure.\nWould you like to have the loaf sliced?\nNo, that's okay.\nDo you have any whole wheat bread?\nOh, we're out at the moment.\nMay I suggest some rye bread?\nSure, that sounds good.\nDo you have any cakes?\nWe have various birthday cakes and also some ice cream cakes.\nI'll just take a cheesecake.\nWill that be all?\nYes.\nYour total is $43.20.",
+  "content": "EnglishPod.com.\nWelcome to Al's Bakery.\nWhat can I get you?\nHi! Let me get a dozen croissants, four blueberry muffins and a loaf of sourdough bread.\nSure.\nWould you like to have the loaf sliced?\nNo, that's OK.\nDo you have any whole wheat bread?\nWe are out at the moment.\nMay I suggest some rye bread?\nSure that sounds good.\nDo you have any cakes?\nWe have various birthday cakes and also ice cream cakes.\nI'll just take a cheesecake.\nWill that be all?\nYes.\nYour total is $43.20.",
   "cues": [
     {
       "id": "englishpod-dialogue-0329-001",
@@ -19,7 +19,7 @@
     },
     {
       "id": "englishpod-dialogue-0329-002",
-      "text": "Welcome to Owls Bakery!",
+      "text": "Welcome to Al's Bakery.",
       "startSec": 6.34,
       "endSec": 7.84,
       "zh": "欢迎光临猫头鹰面包店！"
@@ -33,7 +33,7 @@
     },
     {
       "id": "englishpod-dialogue-0329-004",
-      "text": "Hi, let me get a dozen croissants, four blueberry muffins, and a loaf of sourdough bread.",
+      "text": "Hi! Let me get a dozen croissants, four blueberry muffins and a loaf of sourdough bread.",
       "startSec": 9.44,
       "endSec": 14.2,
       "zh": "你好，我要一打可颂、四个蓝莓松饼和一条酸面包。"
@@ -54,7 +54,7 @@
     },
     {
       "id": "englishpod-dialogue-0329-007",
-      "text": "No, that's okay.",
+      "text": "No, that's OK.",
       "startSec": 17.08,
       "endSec": 18.14,
       "zh": "不用了，谢谢。"
@@ -68,7 +68,7 @@
     },
     {
       "id": "englishpod-dialogue-0329-009",
-      "text": "Oh, we're out at the moment.",
+      "text": "We are out at the moment.",
       "startSec": 19.74,
       "endSec": 21.28,
       "zh": "哦，现在卖完了。"
@@ -82,7 +82,7 @@
     },
     {
       "id": "englishpod-dialogue-0329-011",
-      "text": "Sure, that sounds good.",
+      "text": "Sure that sounds good.",
       "startSec": 23.74,
       "endSec": 24.82,
       "zh": "好的，听起来不错。"
@@ -96,7 +96,7 @@
     },
     {
       "id": "englishpod-dialogue-0329-013",
-      "text": "We have various birthday cakes and also some ice cream cakes.",
+      "text": "We have various birthday cakes and also ice cream cakes.",
       "startSec": 26.16,
       "endSec": 29.74,
       "zh": "我们有各种生日蛋糕，还有一些冰淇淋蛋糕。"

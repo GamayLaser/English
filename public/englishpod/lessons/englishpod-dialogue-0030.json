@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "be915dc69350f265f2f43c78b0024a3f1ff96b0c95446ce3921091231c7cbc3c",
   "duration": 98.116,
-  "content": "EnglishPod.com\nOh, Arman, thank you for such a thoughtful invitation.\nIt's really very nice of you to invite us over for dinner.\nDon't you think so, Ellen?\nOh, yes, of course.\nWe'd love to come over.\nCan I bring anything?\nNo.\nDon't worry about it.\nI'll take care of everything.\nI'll see you tonight.\nCome with an appetite.\nI know I will.\nI don't want to go over to his place for dinner.\nHe gives me the creeps.\nWhy on earth did you accept?\nWell, come on, Ellen.\nIt'll be nice to get to know him.\nBesides, he's new to the neighborhood.\nAnd he'll be rude to decline his invitation.\nI guess so.\nYou always wrote me into things like this.\nYes.\nLadies.\nThank you for coming.\nYou look delicious.\nI mean, beautiful.\nPlease, come in.\nOh, Armhand, you are too kind.\nHow did I get myself into this?",
+  "content": "EnglishPod.com\nOh, Armand, thank you for such a thoughtful invitation!\nIt's really very nice of you to invite us over for dinner,\ndon't you think so, Ellen?\nOh, yes of course!\nWe'd love to come over.\nCan I bring anything?\nNo,\ndon't worry about it;\nI'll take care of everything.\nI'll see you tonight.\nCome with an appetite...\nI know I will!\nI don't want go over to his place for dinner!\nHe gives me the creeps!\nWhy on earth did you accept?\nOh come on Ellen,\nit will be nice to get to know him.\nBesides, he's new to the neighborhood,\nand it would be rude to decline his invitation.\nI guess so...\nYou always rope me into things like this!\nYes.\nLadies!\nThank you for coming!\nYou look\ndelicious... I mean beautiful.\nPlease come in.\nOh Oh Armand! You are too kind!\nHow did I get myself into this...",
   "cues": [
     {
       "id": "englishpod-dialogue-0030-001",
@@ -19,28 +19,28 @@
     },
     {
       "id": "englishpod-dialogue-0030-002",
-      "text": "Oh, Arman, thank you for such a thoughtful invitation.",
+      "text": "Oh, Armand, thank you for such a thoughtful invitation!",
       "startSec": 5.84,
       "endSec": 9.34,
       "zh": "哦，阿曼，谢谢你这么贴心的邀请。"
     },
     {
       "id": "englishpod-dialogue-0030-003",
-      "text": "It's really very nice of you to invite us over for dinner.",
+      "text": "It's really very nice of you to invite us over for dinner,",
       "startSec": 9.86,
       "endSec": 13.08,
       "zh": "你邀请我们过来吃晚饭真是太好了。"
     },
     {
       "id": "englishpod-dialogue-0030-004",
-      "text": "Don't you think so, Ellen?",
+      "text": "don't you think so, Ellen?",
       "startSec": 13.56,
       "endSec": 14.64,
       "zh": "你不觉得吗，艾伦？"
     },
     {
       "id": "englishpod-dialogue-0030-005",
-      "text": "Oh, yes, of course.",
+      "text": "Oh, yes of course!",
       "startSec": 15.34,
       "endSec": 16.68,
       "zh": "哦，是的，当然。"
@@ -61,14 +61,14 @@
     },
     {
       "id": "englishpod-dialogue-0030-008",
-      "text": "No.",
+      "text": "No,",
       "startSec": 19.6,
       "endSec": 19.92,
       "zh": "不用。"
     },
     {
       "id": "englishpod-dialogue-0030-009",
-      "text": "Don't worry about it.",
+      "text": "don't worry about it;",
       "startSec": 20.44,
       "endSec": 21.62,
       "zh": "别担心。"
@@ -89,28 +89,28 @@
     },
     {
       "id": "englishpod-dialogue-0030-012",
-      "text": "Come with an appetite.",
+      "text": "Come with an appetite...",
       "startSec": 26.72,
       "endSec": 28.06,
       "zh": "带着好胃口来吧。"
     },
     {
       "id": "englishpod-dialogue-0030-013",
-      "text": "I know I will.",
+      "text": "I know I will!",
       "startSec": 28.5,
       "endSec": 29.38,
       "zh": "我知道我会的。"
     },
     {
       "id": "englishpod-dialogue-0030-014",
-      "text": "I don't want to go over to his place for dinner.",
+      "text": "I don't want go over to his place for dinner!",
       "startSec": 34.68,
       "endSec": 36.7,
       "zh": "我不想去他家吃晚饭。"
     },
     {
       "id": "englishpod-dialogue-0030-015",
-      "text": "He gives me the creeps.",
+      "text": "He gives me the creeps!",
       "startSec": 37.1,
       "endSec": 38.36,
       "zh": "他让我觉得毛骨悚然。"
@@ -124,42 +124,42 @@
     },
     {
       "id": "englishpod-dialogue-0030-017",
-      "text": "Well, come on, Ellen.",
+      "text": "Oh come on Ellen,",
       "startSec": 40.66,
       "endSec": 41.58,
       "zh": "哎呀，别这样，艾伦。"
     },
     {
       "id": "englishpod-dialogue-0030-018",
-      "text": "It'll be nice to get to know him.",
+      "text": "it will be nice to get to know him.",
       "startSec": 42.18,
       "endSec": 43.42,
       "zh": "认识一下他也挺好的。"
     },
     {
       "id": "englishpod-dialogue-0030-019",
-      "text": "Besides, he's new to the neighborhood.",
+      "text": "Besides, he's new to the neighborhood,",
       "startSec": 43.46,
       "endSec": 45.44,
       "zh": "再说，他是新搬来的邻居。"
     },
     {
       "id": "englishpod-dialogue-0030-020",
-      "text": "And he'll be rude to decline his invitation.",
+      "text": "and it would be rude to decline his invitation.",
       "startSec": 46.0,
       "endSec": 48.28,
       "zh": "拒绝他的邀请会不礼貌的。"
     },
     {
       "id": "englishpod-dialogue-0030-021",
-      "text": "I guess so.",
+      "text": "I guess so...",
       "startSec": 48.84,
       "endSec": 49.9,
       "zh": "我想也是。"
     },
     {
       "id": "englishpod-dialogue-0030-022",
-      "text": "You always wrote me into things like this.",
+      "text": "You always rope me into things like this!",
       "startSec": 50.64,
       "endSec": 52.09,
       "zh": "你总是把我拉进这种事情里。"
@@ -173,49 +173,49 @@
     },
     {
       "id": "englishpod-dialogue-0030-024",
-      "text": "Ladies.",
+      "text": "Ladies!",
       "startSec": 65.32,
       "endSec": 66.12,
       "zh": "女士们。"
     },
     {
       "id": "englishpod-dialogue-0030-025",
-      "text": "Thank you for coming.",
+      "text": "Thank you for coming!",
       "startSec": 70.9,
       "endSec": 71.92,
       "zh": "谢谢你们能来。"
     },
     {
       "id": "englishpod-dialogue-0030-026",
-      "text": "You look delicious.",
+      "text": "You look",
       "startSec": 72.22,
       "endSec": 73.12,
       "zh": "你们看起来真可口。"
     },
     {
       "id": "englishpod-dialogue-0030-027",
-      "text": "I mean, beautiful.",
+      "text": "delicious... I mean beautiful.",
       "startSec": 73.74,
       "endSec": 74.72,
       "zh": "我是说，真漂亮。"
     },
     {
       "id": "englishpod-dialogue-0030-028",
-      "text": "Please, come in.",
+      "text": "Please come in.",
       "startSec": 75.2,
       "endSec": 76.46,
       "zh": "请进。"
     },
     {
       "id": "englishpod-dialogue-0030-029",
-      "text": "Oh, Armhand, you are too kind.",
+      "text": "Oh Oh Armand! You are too kind!",
       "startSec": 79.54,
       "endSec": 82.54,
       "zh": "哦，阿曼，你太客气了。"
     },
     {
       "id": "englishpod-dialogue-0030-030",
-      "text": "How did I get myself into this?",
+      "text": "How did I get myself into this...",
       "startSec": 83.0,
       "endSec": 84.82,
       "zh": "我怎么把自己弄到这种地步的？"

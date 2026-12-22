@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "c8b57906d17709d573d59276f1f1c53a4b743741e197e084d3fee22acfd9b9ae",
   "duration": 33.097,
-  "content": "EnglishPod.com\nCan I borrow five bucks?\nNo.\nCome on, I'll pay you back on Tuesday.\nLast time I lent you money, you never paid me back.\nI promise, if you lend me five dollars today, I will repay you in full next week.\nOkay, but I'm taking your skateboard as collateral.\nFine, can't believe you don't trust me.\nIt's nothing personal, just business.",
+  "content": "EnglishPod.com\nCan I borrow five bucks?\nNo!\nCome on! I'll pay you back on Tuesday.\nLast time I lent you money, you never paid me back.\nI promise if you lend me five dollars today, I will repay you in full next week.\nOk, but I'm taking your skateboard as collateral.\nFine! I can't believe you don't trust me.\nIt's nothing personal, just business.",
   "cues": [
     {
       "id": "englishpod-dialogue-0355-001",
@@ -26,14 +26,14 @@
     },
     {
       "id": "englishpod-dialogue-0355-003",
-      "text": "No.",
+      "text": "No!",
       "startSec": 9.34,
       "endSec": 9.7,
       "zh": "不行。"
     },
     {
       "id": "englishpod-dialogue-0355-004",
-      "text": "Come on, I'll pay you back on Tuesday.",
+      "text": "Come on! I'll pay you back on Tuesday.",
       "startSec": 10.06,
       "endSec": 11.96,
       "zh": "拜托，我周二就还你。"
@@ -47,21 +47,21 @@
     },
     {
       "id": "englishpod-dialogue-0355-006",
-      "text": "I promise, if you lend me five dollars today, I will repay you in full next week.",
+      "text": "I promise if you lend me five dollars today, I will repay you in full next week.",
       "startSec": 15.5,
       "endSec": 20.08,
       "zh": "我保证，如果你今天借我五美元，我下周全额还你。"
     },
     {
       "id": "englishpod-dialogue-0355-007",
-      "text": "Okay, but I'm taking your skateboard as collateral.",
+      "text": "Ok, but I'm taking your skateboard as collateral.",
       "startSec": 20.58,
       "endSec": 23.32,
       "zh": "好吧，但我要拿你的滑板作抵押。"
     },
     {
       "id": "englishpod-dialogue-0355-008",
-      "text": "Fine, can't believe you don't trust me.",
+      "text": "Fine! I can't believe you don't trust me.",
       "startSec": 23.74,
       "endSec": 25.92,
       "zh": "行，真不敢相信你不信任我。"

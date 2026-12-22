@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "9d4df86bfe37e3402483b1d0f9d61fc6f5b6322909b16eccd6fd75ab1ae405a6",
   "duration": 62.407,
-  "content": "EnglishPod.com\nCharlie, do you have a second?\nYeah, what's up?\nWell, I went and paid the bills today and you still haven't given me your half.\nYeah, I wanted to talk to you about that.\nI agreed we would go haves on all the bills, but frankly I think it's unfair.\nUnfair?\nWhy?\nWell, you have long hair and use the hairdryer every morning.\nI don't.\nYou leave your computer on all night downloading torrents.\nI don't.\nYou see what I'm getting at here?\nYou leave the air conditioner on day and night.\nYou also take 30-minute showers, which means you're using way more gas and water than me.\nWell, while we're on the subject, stop bringing your friends over for drinks every weekend.\nYou always leave a mess and keep me up all night.\nMaybe you should just move out and find another place.\nMaybe you should move out!",
+  "content": "EnglishPod.com\nCharlie, do you have a second?\nYeah what's up?\nWell, I went and paid the bills today and you still haven't given me your half.\nYeah I wanted to talk to you about that.\nI agreed we would go halves on allthe bills, but frankly I think it's unfair.\nUnfair!\nWhy?\nWell, you have long hair and use the hairdryer every morning.\nI don't.\nYou leave your computer on all night downloading torrents.\nI don't.\nYou see what I'm getting at here?\nYou leave the air conditioner on day and night!\nYou also take 30 minute showers which means you are using way more gas and water than me!\nWell, while we are at it, stop bringing your friends over for drinks every weekend.\nYou always leave a mess and keep me up all night!\nMaybe you should just move out and find another place.\nMaybe you should move out!",
   "cues": [
     {
       "id": "englishpod-dialogue-0206-001",
@@ -26,7 +26,7 @@
     },
     {
       "id": "englishpod-dialogue-0206-003",
-      "text": "Yeah, what's up?",
+      "text": "Yeah what's up?",
       "startSec": 9.68,
       "endSec": 10.82,
       "zh": "有啊，怎么了？"
@@ -40,21 +40,21 @@
     },
     {
       "id": "englishpod-dialogue-0206-005",
-      "text": "Yeah, I wanted to talk to you about that.",
+      "text": "Yeah I wanted to talk to you about that.",
       "startSec": 15.78,
       "endSec": 18.22,
       "zh": "对，我正想跟你谈谈这事。"
     },
     {
       "id": "englishpod-dialogue-0206-006",
-      "text": "I agreed we would go haves on all the bills, but frankly I think it's unfair.",
+      "text": "I agreed we would go halves on allthe bills, but frankly I think it's unfair.",
       "startSec": 18.66,
       "endSec": 22.94,
       "zh": "我同意过所有账单我们平摊，但说实话，我觉得这不公平。"
     },
     {
       "id": "englishpod-dialogue-0206-007",
-      "text": "Unfair?",
+      "text": "Unfair!",
       "startSec": 23.38,
       "endSec": 24.02,
       "zh": "不公平？"
@@ -103,28 +103,28 @@
     },
     {
       "id": "englishpod-dialogue-0206-014",
-      "text": "You leave the air conditioner on day and night.",
+      "text": "You leave the air conditioner on day and night!",
       "startSec": 35.28,
       "endSec": 37.64,
       "zh": "你空调日夜都开着。"
     },
     {
       "id": "englishpod-dialogue-0206-015",
-      "text": "You also take 30-minute showers, which means you're using way more gas and water than me.",
+      "text": "You also take 30 minute showers which means you are using way more gas and water than me!",
       "startSec": 37.78,
       "endSec": 42.3,
       "zh": "你还洗30分钟的澡，也就是说你用的燃气和水比我多得多。"
     },
     {
       "id": "englishpod-dialogue-0206-016",
-      "text": "Well, while we're on the subject, stop bringing your friends over for drinks every weekend.",
+      "text": "Well, while we are at it, stop bringing your friends over for drinks every weekend.",
       "startSec": 42.72,
       "endSec": 47.54,
       "zh": "嗯，既然说到这个，你每个周末都别带朋友回来喝酒了。"
     },
     {
       "id": "englishpod-dialogue-0206-017",
-      "text": "You always leave a mess and keep me up all night.",
+      "text": "You always leave a mess and keep me up all night!",
       "startSec": 48.02,
       "endSec": 50.52,
       "zh": "你总是弄得一团糟，还吵得我整晚睡不着。"

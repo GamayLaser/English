@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "d62fa2ecfbee0b4dc388c246b948bd9cb23e85ee34d7e7c6bcc66a602360d800",
   "duration": 49.659,
-  "content": "EnglishPod.com.\nOkay, next question.\nIf Eric asked you out on a date, what would you say?\nDuh, I would say yes.\nEric is the most popular kid in school.\nOkay, my turn.\nWhat would you do if you won the lottery?\nLet's see.\nIf I won the lottery, I would buy two tickets for trips around the world.\nIf you buy me a ticket, I'll go with you for sure.\nMy dad would freak out if I even mentioned a trip like that.\nAlright, this is a good one.\nWhat would your mom say if you told her that you're going to get married?\nIf I told her that, she would faint and have me committed.",
+  "content": "EnglishPod.com.\nOkay, next question.\nIf Eric asked you out on a date, what would you say?\nDuh! I would say yes!\nEric is the most popular kid in school!\nOkay, my turn.\nWhat would you do if you won the lottery?\nLet's see....\nIf I won the lottery, I would buy two tickets for a trip around the world.\nIf you buy me a ticket I will go with you for sure! A:\nMy dad will freak out if I even mention a trip like that!\nAlright this is a good one.\nWhat would your mom say if you told her you are going to get married?\nIf I told her that, she would faint and have me committed!",
   "cues": [
     {
       "id": "englishpod-dialogue-0131-001",
@@ -33,14 +33,14 @@
     },
     {
       "id": "englishpod-dialogue-0131-004",
-      "text": "Duh, I would say yes.",
+      "text": "Duh! I would say yes!",
       "startSec": 11.3,
       "endSec": 12.76,
       "zh": "废话，我当然会答应。"
     },
     {
       "id": "englishpod-dialogue-0131-005",
-      "text": "Eric is the most popular kid in school.",
+      "text": "Eric is the most popular kid in school!",
       "startSec": 13.3,
       "endSec": 15.1,
       "zh": "埃里克是学校里最受欢迎的男生。"
@@ -61,49 +61,49 @@
     },
     {
       "id": "englishpod-dialogue-0131-008",
-      "text": "Let's see.",
+      "text": "Let's see....",
       "startSec": 20.3,
       "endSec": 21.32,
       "zh": "让我想想。"
     },
     {
       "id": "englishpod-dialogue-0131-009",
-      "text": "If I won the lottery, I would buy two tickets for trips around the world.",
+      "text": "If I won the lottery, I would buy two tickets for a trip around the world.",
       "startSec": 21.9,
       "endSec": 26.12,
       "zh": "如果我中了彩票，我会买两张环球旅行的票。"
     },
     {
       "id": "englishpod-dialogue-0131-010",
-      "text": "If you buy me a ticket, I'll go with you for sure.",
+      "text": "If you buy me a ticket I will go with you for sure! A:",
       "startSec": 26.84,
       "endSec": 29.7,
       "zh": "如果你给我买一张票，我肯定跟你一起去。"
     },
     {
       "id": "englishpod-dialogue-0131-011",
-      "text": "My dad would freak out if I even mentioned a trip like that.",
+      "text": "My dad will freak out if I even mention a trip like that!",
       "startSec": 30.67,
       "endSec": 34.35,
       "zh": "我要是提一句这样的旅行，我爸准会抓狂。"
     },
     {
       "id": "englishpod-dialogue-0131-012",
-      "text": "Alright, this is a good one.",
+      "text": "Alright this is a good one.",
       "startSec": 34.57,
       "endSec": 35.97,
       "zh": "好，这个问题不错。"
     },
     {
       "id": "englishpod-dialogue-0131-013",
-      "text": "What would your mom say if you told her that you're going to get married?",
+      "text": "What would your mom say if you told her you are going to get married?",
       "startSec": 36.37,
       "endSec": 39.67,
       "zh": "如果你告诉你妈妈你要结婚了，她会怎么说？"
     },
     {
       "id": "englishpod-dialogue-0131-014",
-      "text": "If I told her that, she would faint and have me committed.",
+      "text": "If I told her that, she would faint and have me committed!",
       "startSec": 40.07,
       "endSec": 43.15,
       "zh": "我要是告诉她，她会晕过去，然后把我关进精神病院。"

@@ -8,7 +8,7 @@
   "kind": "dg",
   "pdfSha256": "a3a1ebbfd7760cebc0fcd054b42cff4767cf6c888e88963cd0980e125f7b2c10",
   "duration": 83.148,
-  "content": "EnglishPod.com\nHoney,\nthe baby's up again.\nIt's your turn.\nI went last night.\nFine.\nHello, little baby.\nWhy are you crying, little baby?\nI see.\nYou made a doodoo.\nWhat's going on, hun?\nWhy is the baby crying?\nThe little baby made a doodoo.\nWhat a good boy.\nLet's get this icky diaper off you.\nLook what I have here.\nMickey Mouse jammies.\nOopsie daisy.\nDid the widow baby just tinkle all over daddy?\nYes he did.\nYes he did.\nYou just made a wee wee all over daddy.\nHold still while I change his yucky diaper.\nOh look it's Nana.\nSay hi to Nana.\nHe's so adorable.\nI could just eat him off.\nOkay, say bye to Niana.\nTime to go beddy-bye.",
+  "content": "EnglishPod.com\nHoney,\nthe baby is up again.\nIt's your turn!\nI went last night.\nFine!\nHello widdle baby!\nWhy are you crying widdle baby? Oh,\nI see,\nyou made a doo-doo!\nWhat's going on hun?\nWhy is the baby crying?\nThe widdle baby made a doo -doo!\nWhat a good boy!\nLets get this icky diaper off you.\nLooky what I have here!\nMickey Mouse jammies!\nOopsie daisy.\nDid the widdle baby just tinkle all over daddy?\nYes he did!\nYes he did!\nYou just made a wee wee all over daddy!\nHold still while I change this yucky diaper. What going on in here?\nOh look it's nana!\nSay hi to nana!\nHe's so adorable!\nI could just eat him up!\nOk, say bye to nana!\nTime to go beddy - bye!",
   "cues": [
     {
       "id": "englishpod-dialogue-0118-001",
@@ -26,14 +26,14 @@
     },
     {
       "id": "englishpod-dialogue-0118-003",
-      "text": "the baby's up again.",
+      "text": "the baby is up again.",
       "startSec": 10.43,
       "endSec": 11.71,
       "zh": "宝宝又醒了。"
     },
     {
       "id": "englishpod-dialogue-0118-004",
-      "text": "It's your turn.",
+      "text": "It's your turn!",
       "startSec": 12.03,
       "endSec": 13.45,
       "zh": "轮到你了。"
@@ -47,42 +47,42 @@
     },
     {
       "id": "englishpod-dialogue-0118-006",
-      "text": "Fine.",
+      "text": "Fine!",
       "startSec": 15.25,
       "endSec": 16.05,
       "zh": "好吧。"
     },
     {
       "id": "englishpod-dialogue-0118-007",
-      "text": "Hello, little baby.",
+      "text": "Hello widdle baby!",
       "startSec": 19.78,
       "endSec": 21.62,
       "zh": "你好，小宝宝。"
     },
     {
       "id": "englishpod-dialogue-0118-008",
-      "text": "Why are you crying, little baby?",
+      "text": "Why are you crying widdle baby? Oh,",
       "startSec": 22.78,
       "endSec": 25.52,
       "zh": "你为什么哭呀，小宝宝？"
     },
     {
       "id": "englishpod-dialogue-0118-009",
-      "text": "I see.",
+      "text": "I see,",
       "startSec": 25.92,
       "endSec": 27.16,
       "zh": "我知道了。"
     },
     {
       "id": "englishpod-dialogue-0118-010",
-      "text": "You made a doodoo.",
+      "text": "you made a doo-doo!",
       "startSec": 27.4,
       "endSec": 28.54,
       "zh": "你拉臭臭了。"
     },
     {
       "id": "englishpod-dialogue-0118-011",
-      "text": "What's going on, hun?",
+      "text": "What's going on hun?",
       "startSec": 29.18,
       "endSec": 30.76,
       "zh": "怎么了，亲爱的？"
@@ -96,35 +96,35 @@
     },
     {
       "id": "englishpod-dialogue-0118-013",
-      "text": "The little baby made a doodoo.",
+      "text": "The widdle baby made a doo -doo!",
       "startSec": 33.4,
       "endSec": 35.34,
       "zh": "小宝宝拉臭臭了。"
     },
     {
       "id": "englishpod-dialogue-0118-014",
-      "text": "What a good boy.",
+      "text": "What a good boy!",
       "startSec": 36.28,
       "endSec": 37.82,
       "zh": "真是个好孩子。"
     },
     {
       "id": "englishpod-dialogue-0118-015",
-      "text": "Let's get this icky diaper off you.",
+      "text": "Lets get this icky diaper off you.",
       "startSec": 37.96,
       "endSec": 40.52,
       "zh": "我们把这脏兮兮的尿布换掉吧。"
     },
     {
       "id": "englishpod-dialogue-0118-016",
-      "text": "Look what I have here.",
+      "text": "Looky what I have here!",
       "startSec": 40.76,
       "endSec": 42.26,
       "zh": "看看我这儿有什么。"
     },
     {
       "id": "englishpod-dialogue-0118-017",
-      "text": "Mickey Mouse jammies.",
+      "text": "Mickey Mouse jammies!",
       "startSec": 42.8,
       "endSec": 44.2,
       "zh": "米老鼠睡衣。"
@@ -138,77 +138,77 @@
     },
     {
       "id": "englishpod-dialogue-0118-019",
-      "text": "Did the widow baby just tinkle all over daddy?",
+      "text": "Did the widdle baby just tinkle all over daddy?",
       "startSec": 46.14,
       "endSec": 48.96,
       "zh": "小宝宝是不是刚刚尿了爸爸一身？"
     },
     {
       "id": "englishpod-dialogue-0118-020",
-      "text": "Yes he did.",
+      "text": "Yes he did!",
       "startSec": 49.46,
       "endSec": 50.46,
       "zh": "是的，他尿了。"
     },
     {
       "id": "englishpod-dialogue-0118-021",
-      "text": "Yes he did.",
+      "text": "Yes he did!",
       "startSec": 50.84,
       "endSec": 51.96,
       "zh": "是的，他尿了。"
     },
     {
       "id": "englishpod-dialogue-0118-022",
-      "text": "You just made a wee wee all over daddy.",
+      "text": "You just made a wee wee all over daddy!",
       "startSec": 52.0,
       "endSec": 54.63,
       "zh": "你刚刚尿了爸爸一身。"
     },
     {
       "id": "englishpod-dialogue-0118-023",
-      "text": "Hold still while I change his yucky diaper.",
+      "text": "Hold still while I change this yucky diaper. What going on in here?",
       "startSec": 55.11,
       "endSec": 57.95,
       "zh": "别动，我来换掉这脏尿布。"
     },
     {
       "id": "englishpod-dialogue-0118-024",
-      "text": "Oh look it's Nana.",
+      "text": "Oh look it's nana!",
       "startSec": 62.3,
       "endSec": 63.86,
       "zh": "哦，看，是奶奶。"
     },
     {
       "id": "englishpod-dialogue-0118-025",
-      "text": "Say hi to Nana.",
+      "text": "Say hi to nana!",
       "startSec": 64.42,
       "endSec": 65.34,
       "zh": "跟奶奶打个招呼。"
     },
     {
       "id": "englishpod-dialogue-0118-026",
-      "text": "He's so adorable.",
+      "text": "He's so adorable!",
       "startSec": 66.87,
       "endSec": 68.37,
       "zh": "他太可爱了。"
     },
     {
       "id": "englishpod-dialogue-0118-027",
-      "text": "I could just eat him off.",
+      "text": "I could just eat him up!",
       "startSec": 68.77,
       "endSec": 71.53,
       "zh": "我真想咬他一口。"
     },
     {
       "id": "englishpod-dialogue-0118-028",
-      "text": "Okay, say bye to Niana.",
+      "text": "Ok, say bye to nana!",
       "startSec": 72.96,
       "endSec": 75.32,
       "zh": "好了，跟奶奶说再见。"
     },
     {
       "id": "englishpod-dialogue-0118-029",
-      "text": "Time to go beddy-bye.",
+      "text": "Time to go beddy - bye!",
       "startSec": 75.68,
       "endSec": 77.38,
       "zh": "该睡觉觉了。"
