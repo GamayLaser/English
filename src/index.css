@@ -1603,3 +1603,15 @@ body:has(.translation-exercise.is-docked) {
   text-underline-offset: 3px;
   cursor: help;
 }
+.liaison-weak {
+  opacity: 0.7;
+  cursor: help;
+}
+.liaison-flap {
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: var(--status-warning, #d97706);
+  text-underline-offset: 3px;
+  cursor: help;
+}

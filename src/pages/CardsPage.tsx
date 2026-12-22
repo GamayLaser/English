@@ -6,7 +6,7 @@ import { createPortal } from "react-dom";
 import { useCadenceDismiss } from "../features/navigation/cadenceBackStack";
 import type { VocabCategoryMeta, VocabEntry } from "@shared/schemas";
 import { Button, Card, EmptyState, FilterChip, Modal, SearchField, ZenCheckbox } from "../components/ui";
-import { LiaisonText } from "../components/reading/LiaisonText";
+import { LiaisonLegend, LiaisonText } from "../components/reading/LiaisonText";
 import { loadLiaisonEnabled, saveLiaisonEnabled } from "../features/reading/liaison";
 import { getHeadwordZh, loadMeaningZhMap, SHOW_VOCAB_ZH_KEY } from "../features/vocab/meaningZh";
 import SelectDropdown from "../components/ui/SelectDropdown";
@@ -855,6 +855,11 @@ export default function CardsPage({ mode, c }: { mode: VocabMode; c: ThemeColors
             </Button>
           </div>
         </div>
+        {mode === "sentence" && showLiaison && (
+          <div className="mt-1">
+            <LiaisonLegend />
+          </div>
+        )}
 
         {/* Active filters as removable chips */}
         {(filterCount > 0 || sortBy !== defaultSort || searchQuery.trim()) && (
